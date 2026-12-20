@@ -1,0 +1,1475 @@
+{
+  "schema": "dpick-transit-cards/v1",
+  "kind": "transit-cards-comparison",
+  "version": 1,
+  "generatedAt": "2026-12-20T16:13:57Z",
+  "generatedAtKst": "2026-12-21 01:13 KST",
+  "asOfDate": "2026-12-21",
+  "asOfNote": "모든 요금·조건은 2026-12-21 01:00~01:20 KST에 운영사·기관 공식 페이지를 web_fetch/web_search로 직접 확인했다(2차 자료는 sourceId에 표시). 2026년 10월 1일 기후동행카드 30일권 종료·9월 1일 기후동행패스 전환 등 2026년 하반기 변경을 반영했다.",
+  "site": "https://dpick.pages.dev",
+  "suggestedPath": "/guides/korea-transit-cards-2026",
+  "locales": [
+    "ko",
+    "th",
+    "en"
+  ],
+  "author": "una (@una78) 추가 과제 24 — 외국인 한국 교통카드(T-money·WOWPASS·기후동행카드·K-패스) 실측 비교표",
+  "purpose": "한국을 방문하는 외국인이 공항에서 5분 안에 자기 카드를 고를 수 있게 T-money·WOWPASS·기후동행카드·K-패스(모두의카드) 4종의 발급 비용·충전·환불·적용 지역·외국인 가입 조건을 한 표로 비교한다.",
+  "targetAudience": "한국을 방문하는 외국인 여행자(단기 관광객)와 한국 거주 외국인(ARC 보유)",
+  "fx": {
+    "baseDate": "2026-12-20",
+    "usdKrw": 1350.0,
+    "usdThb": 34.2,
+    "thbKrw": 39.47,
+    "source": "DPick 참고 환율 (1 USD = 1,350 KRW · 1 USD = 34.2 THB; 기존 여행 기사·round20과 동일)",
+    "note": {
+      "ko": "참고 환산입니다. 실제 결제·환전 환율과 다를 수 있습니다.",
+      "th": "อัตราอ้างอิงเพื่อความเข้าใจ อาจต่างจากอัตราจริงตอนแลกหรือจ่ายเงิน",
+      "en": "Reference conversion only; actual exchange/card rates may differ."
+    }
+  },
+  "disclaimer": {
+    "ko": "요금·수수료·환급 조건은 2026-12-21 기준 공식 안내를 확인해 정리한 참고값입니다. 운영사·서울시·정부 제도는 예고 없이 바뀔 수 있으므로 발급·충전·환불 전 공식 페이지에서 최신 조건을 확인하세요. 환전·결제·환산 금액은 참고용입니다.",
+    "th": "ค่าโดยสาร ค่าธรรมเนียม และเงื่อนไขการคืนเงินเป็นข้อมูลอ้างอิงที่ตรวจสอบจากประกาศทางการ ณ วันที่ 21 ธันวาคม 2569 (2026) ระบบและราคาอาจเปลี่ยนแปลงโดยไม่แจ้งล่วงหน้า โปรดตรวจสอบหน้าทางการก่อนออกบัตร เติมเงิน หรือขอคืน",
+    "en": "Fares, fees and refund terms are reference values checked against official guidance on 21 December 2026. Operators, the Seoul government and the national scheme may change without notice; confirm the latest terms on official pages before buying, topping up or claiming a refund."
+  },
+  "quickVerdict": {
+    "ko": "① 한국 전 지역 기본은 T-money(약 3,000원, 현금 충전) ② 환전·결제까지 필요하면 WOWPASS(6,000원, 외국인 전용) ③ 서울만 2~7일 + 하루 3회 이상 이동이면 기후동행카드 단기권(1일 5,000원~) ④ 한국 거주 외국인(ARC)은 모두의카드(K-패스)로 다음 달 환급.",
+    "th": "① เดินทางทั่วเกาหลีแบบพื้นฐานใช้ T-money (~3,000 วอน เติมเงินสด) ② ต้องการแลกเงินและจ่ายร้านค้าด้วยใช้ WOWPASS (6,000 วอน เฉพาะต่างชาติ) ③ อยู่แต่โซล 2–7 วันและนั่งวันละ 3 ครั้งขึ้นไปใช้บัตรรายวัน Climate Card (1 วัน 5,000 วอน~) ④ ชาวต่างชาติที่พำนักในเกาหลี (มี ARC) ใช้Everyone’s Card (K-Pass) รับเงินคืนเดือนถัดไป",
+    "en": "① Default for all of Korea: T-money (~KRW 3,000, cash top-up). ② Need cash exchange and card payments too: WOWPASS (KRW 6,000, foreigners only). ③ Seoul-only 2–7 days with 3+ rides a day: Climate Card short-term pass (from KRW 5,000/day). ④ Foreign residents with an ARC: Everyone's Card (K-Pass) for next-month cashback."
+  },
+  "fareBaseline": {
+    "asOf": "2026-12-21",
+    "sourceIds": [
+      "s_seoul_fare_subway",
+      "s_seoul_fare_bus",
+      "s_seoul_subway_en",
+      "s_visitseoul_bus"
+    ],
+    "seoulSubway": {
+      "adultCardKrw": 1550,
+      "adultSingleRideKrw": 1650,
+      "singleRideDepositKrw": 500,
+      "teenKrw": 900,
+      "childKrw": 550,
+      "earlyBird20pctKrw": 1240,
+      "note": "10 km까지 기본요금, 10~50 km 5 km마다 100원, 50 km 초과 8 km마다 100원. 조조할인: 첫차~06:30 첫 승차 20%."
+    },
+    "seoulBus": {
+      "trunkFeeder": 1500,
+      "circular": 1400,
+      "wideArea": 3000,
+      "lateNight": 2500,
+      "village": 1200,
+      "note": "서울 버스는 현금을 받지 않는다(카드 전용). 내릴 때도 반드시 태그."
+    },
+    "transfers": {
+      "ko": "하차 후 30분 이내(21:00~다음날 07:00 60분 이내), 최대 4회 환승(5회 승차). 10 km 초과분은 5 km마다 100원.",
+      "th": "เปลี่ยนสายภายใน 30 นาทีหลังลง (21:00–07:00 ภายใน 60 นาที) สูงสุด 4 ครั้ง (ขึ้น 5 ครั้ง) เกิน 10 กม. เพิ่ม 100 วอนต่อ 5 กม.",
+      "en": "Transfers within 30 min (60 min 21:00–07:00), up to 4 transfers (5 boardings). Over 10 km adds KRW 100 per 5 km."
+    }
+  },
+  "cards": [
+    {
+      "id": "tmoney",
+      "order": 1,
+      "name": {
+        "ko": "T-money (티머니)",
+        "th": "T-money (ทีมันนี่)",
+        "en": "T-money"
+      },
+      "shortName": {
+        "ko": "티머니",
+        "th": "ทีมันนี่",
+        "en": "T-money"
+      },
+      "brands": [
+        "T-money 기본 카드",
+        "T-money Travel Card (4,000원)",
+        "T-money Travel Card+ (6,000원)"
+      ],
+      "operator": "Tmoney Co., Ltd. (한국스마트카드 계열)",
+      "cardType": {
+        "ko": "선불 교통카드 (충전식, 익명)",
+        "th": "บัตรโดยสารแบบเติมเงินล่วงหน้า (ไม่ระบุชื่อ)",
+        "en": "Prepaid stored-value transit card (anonymous)"
+      },
+      "officialUrls": [
+        "https://pay.tmoney.co.kr/ncs/pct/ugd/ReadFrgnGd.dev",
+        "https://tmoney.co.kr/aeb/biz/bridge/foreignTravel.dev"
+      ],
+      "verifiedAt": "2026-12-21 01:15 KST",
+      "oneLiner": {
+        "ko": "한국 어디서나 통하는 기본 교통카드. 신분증·가입 없이 편의점에서 사서 현금으로 충전한다.",
+        "th": "บัตรโดยสารพื้นฐานที่ใช้ได้ทั่วเกาหลี ซื้อที่ร้านสะดวกซื้อโดยไม่ต้องใช้บัตรประชาชนหรือสมัครสมาชิก แล้วเติมเงินสด",
+        "en": "Korea's everywhere transit card. No ID or sign-up: buy at a convenience store and top up with cash."
+      },
+      "foreignerEligibility": {
+        "needsArc": false,
+        "needsPassport": false,
+        "needsKoreanPhone": false,
+        "summary": {
+          "ko": "외국인·관광객 누구나. 신분증·회원가입·앱 설치 없이 편의점에서 바로 구매·사용.",
+          "th": "ชาวต่างชาติและนักท่องเที่ยวทุกคน ซื้อและใช้ได้ทันทีที่ร้านสะดวกซื้อ ไม่ต้องใช้บัตรประชาชน สมัครสมาชิก หรือติดตั้งแอป",
+          "en": "Anyone, including tourists. No ID, registration, or app needed: buy and tap."
+        }
+      },
+      "howToGet": {
+        "priceKrw": {
+          "basic": 3000,
+          "travelCard": 4000,
+          "travelCardPlus": 6000,
+          "note": "기본 카드는 디자인에 따라 3,000~5,000원(공식 블로그 약 3,000원). 카드값은 충전금과 별도이며 환불되지 않는다."
+        },
+        "where": {
+          "ko": "GS25·CU·세븐일레븐·이마트24 등 편의점, 지하철역 고객센터·발매기. T-money Travel Card(4,000원)는 편의점과 인천공항 버스 매표소, Travel Card+(6,000원)는 편의점 판매. KOREA TOUR CARD는 판매 종료.",
+          "th": "ร้านสะดวกซื้อ GS25, CU, 7-Eleven, emart24 และเคาน์เตอร์/เครื่องออกบัตรในสถานีรถไฟฟ้า บัตร T-money Travel Card (4,000 วอน) มีขายที่ร้านสะดวกซื้อและเคาน์เตอร์รถบัสสนามบินอินชอน ส่วน Travel Card+ (6,000 วอน) ขายที่ร้านสะดวกซื้อ บัตร KOREA TOUR CARD เลิกจำหน่ายแล้ว",
+          "en": "GS25, CU, 7-Eleven, emart24 and subway information desks/vending machines. T-money Travel Card (KRW 4,000) is also sold at the ICN airport bus counter; Travel Card+ (KRW 6,000) at convenience stores. KOREA TOUR CARD is discontinued."
+        },
+        "discount": {
+          "ko": "18세 미만·청소년 할인은 편의점·역 고객센터에서 생년월일을 등록해야 받는다(신분증 제시). 어른이 할인 카드를 쓰면 기본운임의 30배 과태료.",
+          "th": "ส่วนลดเยาวชน/เด็กต้องลงทะเบียนวันเกิดที่ร้านสะดวกซื้อหรือศูนย์บริการสถานีพร้อมแสดงบัตรประชาชน หากผู้ใหญ่ใช้บัตรส่วนลดจะถูกปรับ 30 เท่าของค่าโดยสารพื้นฐาน",
+          "en": "Child/youth fares require registering the date of birth at a store or station desk with ID. Adults using a child/youth card face a fine of 30× the base fare."
+        }
+      },
+      "topUp": {
+        "methods": {
+          "ko": "편의점 계산대·역 발매기에서 원화 현금 충전. 1,000원 단위, 1회 1,000~90,000원, 카드당 최대 잔액 500,000원.",
+          "th": "เติมเงินสดวอนที่เคาน์เตอร์ร้านสะดวกซื้อหรือเครื่องเติมเงินในสถานี หน่วยละ 1,000 วอน ครั้งละ 1,000–90,000 วอน ยอดคงเหลือสูงสุด 500,000 วอนต่อบัตร",
+          "en": "Cash KRW at convenience store counters or station machines. In KRW 1,000 units, KRW 1,000–90,000 per top-up, max balance KRW 500,000 per card."
+        },
+        "unitKrw": 1000,
+        "minPerTopUpKrw": 1000,
+        "maxPerTopUpKrw": 90000,
+        "maxBalanceKrw": 500000,
+        "notes": {
+          "ko": "해외 발급 신용카드로 일반 T-money 충전은 어렵다(현금 기본). 2026-03-18부터 모바일 티머니 앱에서 마스터·아멕스·유니온페이(비자 제외) 해외카드 충전 가능(수수료 약 4.5%, 2차 자료 기준).",
+          "th": "การเติมเงินบัตร T-money ทั่วไปด้วยบัตรเครดิตต่างประเทศทำได้ยาก (ใช้เงินสดเป็นหลัก) ตั้งแต่ 18 มี.ค. 2026 เติมผ่านแอป Mobile T-money ด้วยบัตร Mastercard, Amex, UnionPay (ไม่รวม Visa) จากต่างประเทศได้ (ค่าธรรมเนียมประมาณ 4.5% ตามแหล่งข่าวรอง)",
+          "en": "General T-money top-up with overseas cards is difficult; cash is standard. Since 18 Mar 2026 the Mobile T-money app accepts overseas Mastercard, Amex and UnionPay (not Visa) with about a 4.5% fee (secondary source)."
+        },
+        "sourceIds": [
+          "s_tmoney_foreigner_guide",
+          "s_lacha_tmoney"
+        ]
+      },
+      "refund": {
+        "feeKrw": 500,
+        "cardCostRefundable": false,
+        "where": {
+          "ko": "편의점(잔액 한도 내), 지하철역 고객센터·티머니타운(서울역 10번 출구 서울시티타워 1층).",
+          "th": "ร้านสะดวกซื้อ (ภายในวงเงินที่กำหนด), ศูนย์บริการในสถานีรถไฟฟ้า และ Tmoney Town (ชั้น 1 อาคาร Seoul City Tower ทางออก 10 สถานีโซล)",
+          "en": "Convenience stores (within balance limits), subway station service centers and Tmoney Town (Seoul City Tower 1F, Seoul Station Exit 10)."
+        },
+        "limits": {
+          "ko": "편의점 환불: GS25·세븐일레븐 2만 원 이하, CU·이마트24 3만 원 이하(수수료 500원 공제). 부분환불은 티머니타운·역 서비스센터에서 10,000~50,000원을 10,000원 단위로.",
+          "th": "คืนเงินที่ร้านสะดวกซื้อ: GS25/7-Eleven ไม่เกิน 20,000 วอน, CU/emart24 ไม่เกิน 30,000 วอน (หักค่าธรรมเนียม 500 วอน) การคืนบางส่วนที่ Tmoney Town/ศูนย์บริการสถานี 10,000–50,000 วอน เป็นหน่วยละ 10,000 วอน",
+          "en": "Store refunds: GS25/7-Eleven under KRW 20,000; CU/emart24 under KRW 30,000 (KRW 500 fee). Partial refunds at Tmoney Town/station centers only, KRW 10,000–50,000 in KRW 10,000 units."
+        },
+        "notes": {
+          "ko": "카드 구입비는 환불되지 않는다. 잔액이 기본운임(1,550원) 미만이면 수수료가 붙지 않는다는 안내가 있다(2차 자료).",
+          "th": "ค่าบัตรไม่คืน ข้อมูลรองระบุว่าหากยอดคงเหลือต่ำกว่าค่าโดยสารพื้นฐาน (1,550 วอน) จะไม่หักค่าธรรมเนียม",
+          "en": "The card purchase price is never refunded. A secondary source notes no fee is charged when the balance is below the base fare (KRW 1,550)."
+        },
+        "sourceIds": [
+          "s_tmoney_foreigner_guide",
+          "s_wowpass_service_guide",
+          "s_lacha_tmoney"
+        ]
+      },
+      "coverage": {
+        "seoul": true,
+        "metroArea": true,
+        "nationwide": true,
+        "details": {
+          "ko": "전국 지하철·시내버스·마을버스, 카드 단말기가 있는 택시, 편의점 등 T-money 가맹점. 서울 지하철 기본요금(교통카드) 1,550원, 서울 간·지선버스 1,500원.",
+          "th": "รถไฟฟ้าและรถบัสทั่วประเทศ รวมถึงรถประจำทางท้องถิ่น แท็กซี่ที่มีเครื่องรับบัตร และร้านค้าที่ร่วมโครงการ T-money ค่าโดยสารพื้นฐานรถไฟฟ้าโซล (บัตร) 1,550 วอน รถบัสสายหลัก/สายรองโซล 1,500 วอน",
+          "en": "Subways and city/village buses nationwide, taxis with card readers, and T-money merchants. Seoul subway base fare (card) KRW 1,550; Seoul trunk/feeder bus KRW 1,500."
+        },
+        "exclusions": {
+          "ko": "별도 발권 열차(KTX·SRT 등), 고속·시외버스는 카드 승차 불가(T-money로 표를 살 수 있는 곳은 별도).",
+          "th": "รถไฟที่ต้องออกตั๋วแยก (KTX, SRT) และรถบัสระหว่างเมือง/ด่วนไม่สามารถแตะบัตรขึ้นได้",
+          "en": "Separately ticketed trains (KTX/SRT) and express/intercity buses cannot be boarded by tapping the card."
+        },
+        "sourceIds": [
+          "s_seoul_fare_subway",
+          "s_seoul_fare_bus",
+          "s_tmoney_blog_2026"
+        ]
+      },
+      "fares": {
+        "subwayBaseKrw": 1550,
+        "singleRideKrw": 1650,
+        "busTrunkFeederKrw": 1500,
+        "earlyBird20pctKrw": 1240,
+        "transferNote": {
+          "ko": "환승은 하차 후 30분 이내(21:00~다음날 07:00는 60분 이내), 최대 4회 환승(5회 승차)까지. 하차 태그를 잊으면 다음 승차 때 기본요금이 다시 붙는다.",
+          "th": "เปลี่ยนสายได้ภายใน 30 นาทีหลังลงรถ (21:00–07:00 ภายใน 60 นาที) สูงสุด 4 ครั้ง (ขึ้น 5 ครั้ง) หากลืมแตะขาออกจะถูกคิดค่าโดยสารพื้นฐานอีกครั้งในการขึ้นครั้งถัดไป",
+          "en": "Transfers within 30 min after alighting (60 min 21:00–07:00), up to 4 transfers (5 boardings). A missed tap-out adds another base fare on the next ride."
+        }
+      },
+      "pros": [
+        {
+          "ko": "신분증·가입 없이 편의점에서 5분이면 끝, 한국 전 지역에서 통일됨",
+          "th": "ซื้อที่ร้านสะดวกซื้อใน 5 นาที ไม่ต้องใช้บัตรประชาชนหรือสมัครสมาชิก ใช้ได้ทั่วเกาหลี",
+          "en": "Buy in 5 minutes at a convenience store with no ID or sign-up; works nationwide"
+        },
+        {
+          "ko": "카드값이 3,000원대로 가장 저렴하고 Travel Card는 관광 할인까지",
+          "th": "ค่าบัตรถูกที่สุดประมาณ 3,000 วอน และ Travel Card มีส่วนลดท่องเที่ยวด้วย",
+          "en": "Cheapest card (~KRW 3,000); the Travel Card adds tourism discounts"
+        },
+        {
+          "ko": "충전·환불이 편의점·역에서 현금으로 간단, 최대 50만 원까지 보관",
+          "th": "เติมและคืนเงินสดได้ง่ายที่ร้านสะดวกซื้อและสถานี เก็บเงินได้สูงสุด 500,000 วอน",
+          "en": "Simple cash top-up and refunds at stores and stations; holds up to KRW 500,000"
+        }
+      ],
+      "cautions": [
+        {
+          "ko": "대부분 현금 충전만 된다. 해외 카드 충전은 앱 경유(비자 제외)로 제한적",
+          "th": "เติมเงินสดเป็นหลัก บัตรต่างประเทศเติมผ่านแอปได้เฉพาะบางเครือข่าย (ไม่รวม Visa)",
+          "en": "Mostly cash top-up; overseas card top-up is app-only and limited (no Visa)"
+        },
+        {
+          "ko": "카드값은 환불 불가, 잔액 환불에 500원 수수료, 편의점 환불 한도가 있다",
+          "th": "ค่าบัตรคืนไม่ได้ เงินคืนมียอดหัก 500 วอน และร้านสะดวกซื้อคืนได้ไม่เกินวงเงินที่กำหนด",
+          "en": "Card cost is not refunded; KRW 500 refund fee; store refund caps apply"
+        },
+        {
+          "ko": "서울 버스는 현금을 받지 않는다 — 카드를 먼저 충전해야 한다",
+          "th": "รถบัสโซลไม่รับเงินสด ต้องเติมเงินบัตรก่อนขึ้นรถ",
+          "en": "Seoul buses accept no cash — top up the card before you board"
+        }
+      ],
+      "bestFor": {
+        "ko": "한국 어디든 이동하는 모든 여행자, 지방 도시·장기 체류의 기본 카드",
+        "th": "นักท่องเที่ยวทุกคนที่เดินทางทั่วเกาหลี และเป็นบัตรพื้นฐานสำหรับต่างจังหวัดหรือพำนักนาน",
+        "en": "Every Korea traveller, and the default card for regional cities or longer stays"
+      },
+      "sourceIds": [
+        "s_tmoney_foreigner_guide",
+        "s_tmoney_travel_card",
+        "s_tmoney_blog_2026",
+        "s_seoul_fare_subway",
+        "s_seoul_fare_bus"
+      ]
+    },
+    {
+      "id": "wowpass",
+      "order": 2,
+      "name": {
+        "ko": "WOWPASS (와우패스)",
+        "th": "WOWPASS (วาวพาส)",
+        "en": "WOWPASS"
+      },
+      "shortName": {
+        "ko": "와우패스",
+        "th": "วาวพาส",
+        "en": "WOWPASS"
+      },
+      "brands": [
+        "WOWPASS card (외국인 전용)",
+        "T-money 기능 내장 (잔액 별도)"
+      ],
+      "operator": "OrangeSquare (주식회사 오렌지스퀘어)",
+      "cardType": {
+        "ko": "외국인 전용 선불 환전·결제카드 + T-money 교통 잔액",
+        "th": "บัตรเติมเงินแลกเปลี่ยน/ชำระเงินสำหรับชาวต่างชาติ + ยอด T-money แยกต่างหาก",
+        "en": "Foreigner-only prepaid FX/payment card + separate T-money transit balance"
+      },
+      "officialUrls": [
+        "https://wowpass.oopy.io/en",
+        "https://www.wowpass.io/en/guide"
+      ],
+      "verifiedAt": "2026-12-21 01:15 KST",
+      "oneLiner": {
+        "ko": "현금 환전·오프라인 결제·T-money 교통까지 한 장. 외국인만 가입 가능(한국 국적 불가).",
+        "th": "แลกเงินสด จ่ายร้านค้าออฟไลน์ และใช้รถสาธารณะผ่าน T-money ในบัตรเดียว สมัครได้เฉพาะชาวต่างชาติ (สัญชาติเกาหลีไม่ได้)",
+        "en": "Cash exchange, offline card payments and T-money transit in one card. Foreigners only (not open to Korean nationals)."
+      },
+      "foreignerEligibility": {
+        "needsArc": false,
+        "needsPassport": true,
+        "needsKoreanPhone": false,
+        "summary": {
+          "ko": "여권 필요(발급 시 여권 스캔), 외국인 관광객 전용. 한국 국적자는 가입 불가. ARC 불필요.",
+          "th": "ต้องใช้หนังสือเดินทาง (สแกนตอนออกบัตร) เฉพาะนักท่องเที่ยวต่างชาติ สัญชาติเกาหลีสมัครไม่ได้ ไม่ต้องใช้ ARC",
+          "en": "Passport required (scanned at issuance); for foreign visitors only. Korean nationals cannot join. No ARC needed."
+        }
+      },
+      "howToGet": {
+        "priceKrw": {
+          "registration": 6000,
+          "promoNote": "공식 FAQ(2026-12-21 조회) 최초 회원등록비 6,000원(환불 불가). 앱·웹 예약 할인 프로모션 상시 진행(금액 변동).",
+          "note": "회원등록비는 충전금과 별도."
+        },
+        "where": {
+          "ko": "전국 공항·지하철역·호텔 등 WOWPASS 기기 340여 대, 앱·웹 사전예약 후 기기에서 수령(예약 코드). 인천공항 T1·T2 CU 지점 기기에서도 발급·충전(현금 환전·출금은 불가).",
+          "th": "ตู้ WOWPASS กว่า 340 ตู้ทั่วเกาหลี ทั้งสนามบิน สถานีรถไฟฟ้า และโรงแรม หรือจองผ่านแอป/เว็บแล้วออกรับที่ตู้ด้วยรหัสจอง ตู้ใน CU สนามบินอินชอน T1/T2 ออกบัตรและเติมเงินได้ (แลกเงินสด/ถอนเงินไม่ได้)",
+          "en": "About 340 WOWPASS kiosks at airports, subway stations and hotels nationwide, or pre-book in the app/web and collect with a code. ICN T1/T2 CU kiosks issue and top up (no cash exchange/withdrawal)."
+        },
+        "discount": {
+          "ko": "기기에서 \"Get a New Card\" → 여권 스캔 → 현금 투입 → 카드 수령 → 1회 꽂아 활성화 → 앱 등록 순. 테이블 결제는 IC 칩 꽂기, 교통은 카드 대기.",
+          "th": "ขั้นตอนที่ตู้: Get a New Card → สแกนพาสปอร์ต → ใส่เงินสด → รับบัตร → เสียบบัตรหนึ่งครั้งเพื่อเปิดใช้งาน → ลงทะเบียนในแอป ชำระเงินเสียบชิป IC ส่วนรถสาธารณะแตะบัตร",
+          "en": "At a kiosk: Get a New Card → scan passport → insert cash → receive card → insert once to activate → register in the app. Pay by inserting the IC chip; tap for transit."
+        }
+      },
+      "topUp": {
+        "methods": {
+          "ko": "① WOWPASS 기기에서 16개 통화 현금 무료 충전 ② 앱에서 해외 신용카드·모바일월렛 충전(트랜잭션당 최대 200,000원, 월 1,000,000원). 카드 최대 잔액 1,000,000원, 기기 일일 최대 2,000,000원·주간 최대 10,000,000원.",
+          "th": "① เติมเงินสด 16 สกุลเงินที่ตู้ WOWPASS ฟรี ② เติมผ่านแอปด้วยบัตรเครดิตต่างประเทศ/โมบายวอลเล็ต (สูงสุด 200,000 วอนต่อครั้ง และ 1,000,000 วอนต่อเดือน) ยอดคงเหลือสูงสุด 1,000,000 วอน ต่อวันที่ตู้สูงสุด 2,000,000 วอน ต่อสัปดาห์สูงสุด 10,000,000 วอน",
+          "en": "① Free cash top-up in 16 currencies at WOWPASS kiosks ② App top-up with overseas cards/mobile wallets (max KRW 200,000 per transaction, KRW 1,000,000 per month). Max card balance KRW 1,000,000; kiosk daily max KRW 2,000,000, weekly max KRW 10,000,000."
+        },
+        "maxBalanceKrw": 1000000,
+        "dailyMachineMaxKrw": 2000000,
+        "weeklyMachineMaxKrw": 10000000,
+        "appPerTxKrw": 200000,
+        "appMonthlyKrw": 1000000,
+        "tmoneyBalance": {
+          "ko": "T-money 잔액은 별도다. 지하철역 발매기·편의점에서 원화 현금으로 충전하거나, 앱에서 WOWPASS 잔액을 T-money로 이체(반대 방향 불가). 해외카드·모바일월렛으로 WOWPASS 잔액을 충전하는 방식이 아니라 T-money 잔액 충전은 현금/앱 이체.",
+          "th": "ยอด T-money แยกจากยอด WOWPASS เติมเงินสดวอนที่เครื่องสถานีหรือร้านสะดวกซื้อ หรือโอนจากยอด WOWPASS เข้ายอด T-money ผ่านแอป (โอนกลับไม่ได้)",
+          "en": "The T-money balance is separate: top up with KRW cash at station machines/stores, or transfer WOWPASS balance to T-money in the app (not reversible)."
+        },
+        "notes": {
+          "ko": "WOWPASS 잔액은 IC 결제용, T-money 잔액은 교통·일부 편의점용. 잔액 이체(친구) 기능 있음.",
+          "th": "ยอด WOWPASS ใช้จ่ายผ่านชิป IC ส่วนยอด T-money ใช้รถสาธารณะและร้านค้าบางแห่ง มีฟีเจอร์โอนยอดให้เพื่อน",
+          "en": "WOWPASS balance pays by IC chip; T-money balance is for transit and some stores. Balance transfers between users are supported."
+        },
+        "sourceIds": [
+          "s_wowpass_faq",
+          "s_wowpass_service_guide",
+          "s_wowpass_guide"
+        ]
+      },
+      "refund": {
+        "feeKrw": 500,
+        "cardCostRefundable": false,
+        "where": {
+          "ko": "T-money 잔액: 2만 원 미만 GS25·세븐일레븐 등 편의점, 3만 원 미만 CU·이마트24, 5만 원 미만 서울 지하철역 고객센터, 5만 원 이상 티머니타운(서울역 10번 출구, 평일 09:00~18:00). 수수료 500원.",
+          "th": "ยอด T-money: ต่ำกว่า 20,000 วอน คืนที่ GS25/7-Eleven และร้านสะดวกซื้อ, ต่ำกว่า 30,000 วอน CU/emart24, ต่ำกว่า 50,000 วอน ศูนย์บริการสถานีรถไฟฟ้าโซล, มากกว่า 50,000 วอน Tmoney Town (ทางออก 10 สถานีโซล จันทร์–ศุกร์ 09:00–18:00 น.) ค่าธรรมเนียม 500 วอน",
+          "en": "T-money balance: under KRW 20,000 at GS25/7-Eleven stores, under KRW 30,000 at CU/emart24, under KRW 50,000 at Seoul subway service centers, above KRW 50,000 at Tmoney Town (Seoul Station Exit 10, weekdays 09:00–18:00). Fee KRW 500."
+        },
+        "notes": {
+          "ko": "WOWPASS 잔액은 WOW Exchange 기기에서 1회 최대 100,000원 출금(수수료 1,000원). CU 공항 기기는 출금 불가. 재발급 시 WOWPASS 잔액은 새 카드로 자동 이체되지만 T-money 잔액은 이전 불가(분실 시 복구 불가). 재발급 수수료는 FAQ 항목별로 3,000원/4,000원 표기가 갈린다.",
+          "th": "ยอด WOWPASS ถอนเงินสดที่ตู้ WOW Exchange ได้ครั้งละไม่เกิน 100,000 วอน (ค่าธรรมเนียม 1,000 วอน) ตู้ใน CU สนามบินถอนไม่ได้ เมื่อออกบัตรใหม่ยอด WOWPASS โอนอัตโนมัติ แต่ยอด T-money โอนไม่ได้ (หายแล้วกู้คืนไม่ได้) ค่าออกบัตรใหม่ FAQ ระบุ 3,000/4,000 วอนไม่ตรงกัน",
+          "en": "WOWPASS balance can be withdrawn at WOW Exchange kiosks up to KRW 100,000 per time (KRW 1,000 fee); CU airport kiosks do not dispense cash. On reissue the WOWPASS balance transfers automatically but the T-money balance does not (lost = unrecoverable). The FAQ lists reissue at both KRW 3,000 and 4,000."
+        },
+        "sourceIds": [
+          "s_wowpass_faq",
+          "s_wowpass_service_guide"
+        ]
+      },
+      "coverage": {
+        "seoul": true,
+        "metroArea": true,
+        "nationwide": true,
+        "details": {
+          "ko": "WOWPASS 잔액: 전국 오프라인 가맹점(식당·카페·편의점·택시·백화점·면세점·병원·관광지). T-money 잔액: 전국 지하철·버스·택시·일부 편의점.",
+          "th": "ยอด WOWPASS: ร้านค้าออฟไลน์ทั่วเกาหลี (ร้านอาหาร คาเฟ่ ร้านสะดวกซื้อ แท็กซี่ ห้างสรรพสินค้า ดิวตี้ฟรี โรงพยาบาล สถานที่ท่องเที่ยว) ยอด T-money: รถไฟฟ้า รถบัส แท็กซี่ และร้านสะดวกซื้อบางแห่งทั่วประเทศ",
+          "en": "WOWPASS balance: offline merchants nationwide (restaurants, cafés, convenience stores, taxis, department stores, duty-free, clinics, attractions). T-money balance: subways, buses, taxis and some stores nationwide."
+        },
+        "exclusions": {
+          "ko": "온라인·배달앱 결제 불가, 현금만 받는 노점·지하상가 일부 불가. KTX 열차 내 5만 원 초과 결제는 PIN 필요. 공항·철도 승차권 자동발매는 T-money 잔액으로만.",
+          "th": "จ่ายออนไลน์และแอปส่งอาหารไม่ได้ แผงลอยเงินสดและบางโซนใต้ดินใช้ไม่ได้ การจ่ายบนรถไฟ KTX เกิน 50,000 วอนต้องใส่ PIN",
+          "en": "No online/delivery-app payments; cash-only stalls and some underground arcades excluded. KTX on-board payments over KRW 50,000 need a PIN."
+        },
+        "sourceIds": [
+          "s_wowpass_faq",
+          "s_wowpass_guide"
+        ]
+      },
+      "fares": {
+        "subwayBaseKrw": 1550,
+        "note": {
+          "ko": "T-money과 같은 요금·환승 체계. T-money 잔액이 없으면 교통 탑승 불가(잔액 별도 충전).",
+          "th": "ค่าโดยสารและระบบเปลี่ยนสายเหมือน T-money ต้องมียอด T-money แยกต่างหากจึงจะขึ้นรถได้",
+          "en": "Same fares and transfers as T-money. A separate T-money balance is required to ride."
+        }
+      },
+      "validity": {
+        "ko": "카드 유효기간은 발급일부터 6년, 잔액은 마지막 충전·재발급일부터 6년. 만료돼도 재발급 시 잔액 이전 가능(재발급 수수료).",
+        "th": "อายุบัตร 6 ปีนับจากวันออกบัตร ยอดเงินมีอายุ 6 ปีนับจากวันเติมหรือออกบัตรใหม่ครั้งล่าสุด เมื่อหมดอายุโอนยอดไปบัตรใหม่ได้ (มีค่าออกบัตรใหม่)",
+        "en": "Card valid 6 years from issuance; balance valid 6 years from the last top-up/reissue. On reissue, balance can transfer to a new card (reissue fee)."
+      },
+      "pros": [
+        {
+          "ko": "현금 환전(16개 통화)·결제·교통을 한 장으로, 환전·결제·충전 수수료 없음",
+          "th": "แลกเงินสด 16 สกุลเงิน จ่ายเงิน และใช้รถสาธารณะในบัตรเดียว ไม่มีค่าธรรมเนียมแลก/จ่าย/เติมเงิน",
+          "en": "Cash exchange (16 currencies), payments and transit in one card with no exchange/payment/top-up fees"
+        },
+        {
+          "ko": "공항·역·호텔 기기 340여 대에서 여권만으로 즉시 발급",
+          "th": "ออกบัตรทันทีที่ตู้กว่า 340 ตู้ในสนามบิน สถานี และโรงแรม ใช้เพียงพาสปอร์ต",
+          "en": "Instant issuance at ~340 kiosks with just a passport"
+        },
+        {
+          "ko": "한국 국적 불가라 외국인 여행자 전용 혜택·잔액 관리에 최적화",
+          "th": "เฉพาะชาวต่างชาติ จึงออกแบบมาเพื่อนักท่องเที่ยวต่างชาติโดยเฉพาะ",
+          "en": "Foreigner-only design tailored to visitors"
+        }
+      ],
+      "cautions": [
+        {
+          "ko": "최초 회원등록비 6,000원(환불 불가), 출금 수수료 1,000원, 잔액 이전·환불 규정을 미리 확인",
+          "th": "ค่าลงทะเบียนครั้งแรก 6,000 วอน (คืนไม่ได้) ค่าถอน 1,000 วอน และควรอ่านเงื่อนไขการโอน/คืนเงินก่อน",
+          "en": "KRW 6,000 non-refundable first registration fee; KRW 1,000 withdrawal fee; check transfer/refund rules"
+        },
+        {
+          "ko": "WOWPASS 잔액과 T-money 잔액이 따로라 교통을 쓰려면 T-money를 별도 충전",
+          "th": "ยอด WOWPASS กับ T-money แยกกัน ต้องเติม T-money ต่างหากเพื่อใช้รถสาธารณะ",
+          "en": "WOWPASS and T-money balances are separate — top up T-money separately for transit"
+        },
+        {
+          "ko": "온라인 결제 불가, 분실 시 T-money 잔액은 복구 불가",
+          "th": "จ่ายออนไลน์ไม่ได้ ถ้าบัตรหายยอด T-money กู้คืนไม่ได้",
+          "en": "No online payments; a lost T-money balance cannot be recovered"
+        }
+      ],
+      "bestFor": {
+        "ko": "현금 환전과 쇼핑 결제를 함께 하려는 외국인 여행자(2~7일 체류)",
+        "th": "นักท่องเที่ยวต่างชาติที่ต้องการแลกเงินและจ่ายร้านค้าด้วยบัตรเดียวกัน (พำนัก 2–7 วัน)",
+        "en": "Foreign visitors who want cash exchange and shop payments in one card (2–7 day stays)"
+      },
+      "sourceIds": [
+        "s_wowpass_faq",
+        "s_wowpass_guide",
+        "s_wowpass_service_guide"
+      ]
+    },
+    {
+      "id": "climate-card",
+      "order": 3,
+      "name": {
+        "ko": "기후동행카드 (Climate Card)",
+        "th": "บัตร Climate Card (บัตรโดยสารรายวันโซล)",
+        "en": "Climate Card"
+      },
+      "shortName": {
+        "ko": "기후동행카드",
+        "th": "Climate Card",
+        "en": "Climate Card"
+      },
+      "brands": [
+        "기후동행카드 단기권 (1·2·3·5·7일권)",
+        "기후동행패스 (서울 거주자용, 2026-09-01 출시)"
+      ],
+      "operator": "서울특별시 + Tmoney",
+      "cardType": {
+        "ko": "서울 대중교통 무제한 정기권(단기권) — 30일권은 2026-10-01 종료",
+        "th": "บัตรโดยสารรายวันไม่จำกัดเที่ยวในโซล (1/2/3/5/7 วัน) — บัตร 30 วันสิ้นสุดเมื่อ 1 ต.ค. 2026",
+        "en": "Unlimited Seoul transit short-term pass (1/2/3/5/7-day) — the 30-day pass ended 1 Oct 2026"
+      },
+      "officialUrls": [
+        "https://news.seoul.go.kr/traffic/archives/510651",
+        "https://english.seoul.go.kr/policy/transportation/climate-card/"
+      ],
+      "verifiedAt": "2026-12-21 01:15 KST",
+      "oneLiner": {
+        "ko": "서울 지하철·서울 버스를 충전한 기간 내 무제한. 30일권은 끝났고 관광객은 1·2·3·5·7일 단기권만 쓴다.",
+        "th": "นั่งรถไฟฟ้าและรถบัสโซลไม่จำกัดเที่ยวภายในระยะเวลาที่เลือก บัตร 30 วันสิ้นสุดแล้ว นักท่องเที่ยวใช้ได้เฉพาะบัตรรายวัน 1/2/3/5/7 วัน",
+        "en": "Unlimited Seoul subway and Seoul buses for the chosen period. The 30-day pass is gone; visitors use the 1/2/3/5/7-day short-term passes."
+      },
+      "foreignerEligibility": {
+        "needsArc": false,
+        "needsPassport": false,
+        "needsKoreanPhone": false,
+        "summary": {
+          "ko": "단기권은 외국인 관광객 누구나(ARC 불필요). 단, 기후동행패스(월 환급형)는 서울 거주자만 가능하고 외국인등록번호·본인인증이 필요하다.",
+          "th": "บัตรรายวันใช้ได้กับนักท่องเที่ยวทุกคน (ไม่ต้องใช้ ARC) แต่ Climate Pass (แบบคืนเงินรายเดือน) ใช้ได้เฉพาะผู้พำนักในโซล และต้องมีเลขทะเบียนชาวต่างชาติกับยืนยันตัวตน",
+          "en": "Short-term passes need no ARC. The postpaid Climate Pass is for Seoul residents only and requires a Foreign Resident Registration Number and identity verification."
+        }
+      },
+      "howToGet": {
+        "priceKrw": {
+          "cardPhysical": 3000,
+          "oneDay": 5000,
+          "twoDay": 8000,
+          "threeDay": 10000,
+          "fiveDay": 15000,
+          "sevenDay": 20000,
+          "youthSevenDay": 13000,
+          "note": "실물카드 3,000원 별도(카드값 환불 불가). 청소년 7일권 13,000원은 2026-12-31까지(자격 확인 필요). 1일권은 하루(첫차 04:00~막차)로 1,550원 기준 약 3.2회 초과 시 이득."
+        },
+        "where": {
+          "ko": "실물카드: 서울교통공사 1~8호선 역사 내 신형 교통카드 발매기, 9호선·우이신설선·신림선 역사 주변 편의점. 모바일카드: 안드로이드 12 이상에서 ‘모바일 티머니’·삼성월렛 앱으로 발급(계좌이체·본인명의 신용·체크카드).",
+          "th": "บัตรจริง: เครื่องออกบัตรรุ่นใหม่ในสถานีรถไฟฟ้าสาย 1–8 ของ Seoul Metro และร้านสะดวกซื้อใกล้สถานีสาย 9, Ui-Sinseol, Sillim บัตรมือถือ: Android 12 ขึ้นไป ผ่านแอป Mobile T-money หรือ Samsung Wallet (โอนเงิน/บัตรเครดิต-เดบิตชื่อตัวเอง)",
+          "en": "Physical card: new transit card vending machines inside Seoul Metro Lines 1–8 stations, and convenience stores near Line 9/Ui-Sinseol/Sillim stations. Mobile card: Android 12+ via Mobile T-money or Samsung Wallet (bank transfer or own credit/debit card)."
+        },
+        "registration": {
+          "ko": "실물카드는 카드 뒷면 QR로 ‘티머니 카드&페이’ 홈페이지에 반드시 등록(1인 1카드). 미등록 시 환불·따릉이 불가. 충전은 역 내 무인충전기(서울교통공사 1~8호선, 9호선, 우이신설선, 신림선, 김포골드라인) 또는 모바일 티머니 앱으로 실물카드 태그(NFC).",
+          "th": "บัตรจริงต้องลงทะเบียนผ่าน QR ด้านหลังบัตรที่เว็บไซต์ T-money Card & Pay (1 คน 1 บัตร) หากไม่ลงทะเบียนจะคืนเงินไม่ได้ เติมเงินได้ที่ตู้ในสถานีหรือผ่านแอป Mobile T-money โดยแตะบัตรจริง (NFC)",
+          "en": "Physical cards must be registered on the T-money Card & Pay website via the QR on the back (1 card per person); unregistered cards cannot get refunds. Charge at station kiosks or by tapping the card in the Mobile T-money app (NFC)."
+        }
+      },
+      "topUp": {
+        "methods": {
+          "ko": "단기권은 충전일=사용개시일(사전 충전 불가). 실물카드는 역 무인충전기에서 현금·국내 신용/체크카드(법인카드 불가), 2026-03-17부터 서울 1~8호선 273개 역 440대 발매기에서 해외 발급 비자·마스터·간편결제(카카오페이·네이버페이) 가능(평균 3.7% 서비스 이용료).",
+          "th": "บัตรรายวัน: วันที่เติมคือวันเริ่มใช้ (เติมล่วงหน้าไม่ได้) บัตรจริงเติมที่ตู้ในสถานีด้วยเงินสดหรือบัตรเครดิต/เดบิตเกาหลี และตั้งแต่วันที่ 17 มี.ค. 2026 เติมด้วยบัตร Visa/Mastercard จากต่างประเทศและพร้อมเพย์เกาหลี (KakaoPay, NaverPay) ได้ที่ตู้ 440 เครื่องใน 273 สถานีสาย 1–8 ของโซล (ค่าบริการเฉลี่ย 3.7%)",
+          "en": "Short-term: charging date = start of use (no advance charge). Physical cards charge at station kiosks with cash or Korean credit/debit cards; from 17 Mar 2026 overseas Visa/Mastercard and KakaoPay/NaverPay work at 440 machines in 273 Seoul Line 1–8 stations (average 3.7% service fee)."
+        },
+        "unitKrw": null,
+        "maxBalanceKrw": null,
+        "notes": {
+          "ko": "단기권은 충전한 기간이 끝난 뒤 다시 충전해야 한다. 기후동행패스(월 환급형)는 충전 개념이 아니라 카드사 후불·선불 등록 후 다음 달 환급.",
+          "th": "บัตรรายวันเติมใหม่ได้หลังหมดอายุเท่านั้น Climate Pass แบบคืนเงินรายเดือนเป็นการใช้บัตรแล้วรับเงินคืนเดือนถัดไป ไม่ใช่การเติมเงิน",
+          "en": "Short-term passes are recharged after the period expires. The postpaid Climate Pass is not topped up: it refunds fares the next month after card registration."
+        }
+      },
+      "refund": {
+        "feeKrw": 500,
+        "cardCostRefundable": false,
+        "where": {
+          "ko": "환불액 = 카드충전금 − 대중교통 실제 사용액 − 수수료 500원. 사용기간 안에만 신청(계좌 환불/카드 부분취소). 기간 만료 후 환불 불가. 국내 계좌가 없는 외국인은 티머니 본사(티타운) 방문해 현금 환불(여권 요구될 수 있음, 신청 후 3영업일 뒤 수령).",
+          "th": "ยอดคืน = เงินที่เติม – ค่าโดยสารที่ใช้จริง – ค่าธรรมเนียม 500 วอน ต้องขอคืนภายในระยะเวลาที่ใช้ (คืนเข้าบัญชี/ยกเลิกบางส่วนกับบัตร) หมดอายุแล้วคืนไม่ได้ นักท่องเที่ยวที่ไม่มีบัญชีเกาหลีต้องไปที่สำนักงาน Tmoney (T-Town) เพื่อรับเงินสด (อาจใช้พาสปอร์ต รอ 3 วันทำการ)",
+          "en": "Refund = charged amount − transit actually used − KRW 500 fee. Apply only within the use period (to bank account or card partial cancellation); no refunds after expiry. Foreigners without a Korean account go to T-money headquarters (T-Town) for a cash refund (passport may be required; collect after 3 business days)."
+        },
+        "sourceIds": [
+          "s_seoul_climate_short",
+          "s_tmoney_climate_guide",
+          "s_seoul_climate_en"
+        ]
+      },
+      "coverage": {
+        "seoul": true,
+        "metroArea": false,
+        "nationwide": false,
+        "details": {
+          "ko": "서울 지역 지하철 + 인천공항 T1·T2 하차(해당 역 승차는 불가), 서울시 면허 간선·지선·마을·순환·심야·반딧불이 버스(서울 밖 승하차도 가능). 김포공항역도 서울 지하철 내.",
+          "th": "รถไฟฟ้าในโซล + ลงที่สนามบินอินชอน T1/T2 (ขึ้นที่สนามบินไม่ได้) และรถบัสที่จดทะเบียนในโซล (สายหลัก สายรอง รถหมู่บ้าน รถเวียน รถกลางคืน) รวมทั้งขึ้น–ลงนอกโซลได้ สถานีสนามบินกิมโปอยู่ในเขตโซล",
+          "en": "Subways within Seoul + alighting at Incheon Airport T1/T2 (no boarding there), and Seoul-licensed trunk/feeder/village/circular/late-night buses (may board/alight outside Seoul). Gimpo Airport Station is within Seoul."
+        },
+        "exclusions": {
+          "ko": "Shinbundang Line, GTX, 서울 밖 지하철역, 광역·공항버스, 타 지역 면허버스. 이용범위 밖 역에서 하차하면 별도 운임이 징수된다.",
+          "th": "Shinbundang Line, GTX, สถานีรถไฟฟ้านอกโซล, รถบัสระหว่างเมือง/สนามบิน และรถบัสจังหวัดอื่น หากลงนอกเขตจะถูกเรียกเก็บค่าโดยสารเพิ่ม",
+          "en": "Shinbundang Line, GTX, subway stations outside Seoul, express/airport buses, and buses licensed elsewhere. Alighting outside the area is charged the full fare separately."
+        },
+        "sourceIds": [
+          "s_seoul_climate_short",
+          "s_seoul_climate_en"
+        ]
+      },
+      "fares": {
+        "passes": [
+          {
+            "days": 1,
+            "krw": 5000,
+            "usd": 3.7,
+            "thb": 127,
+            "breakEvenRides": 3.2
+          },
+          {
+            "days": 2,
+            "krw": 8000,
+            "usd": 5.93,
+            "thb": 203,
+            "breakEvenRides": 5.2
+          },
+          {
+            "days": 3,
+            "krw": 10000,
+            "usd": 7.41,
+            "thb": 253,
+            "breakEvenRides": 6.5
+          },
+          {
+            "days": 5,
+            "krw": 15000,
+            "usd": 11.11,
+            "thb": 380,
+            "breakEvenRides": 9.7
+          },
+          {
+            "days": 7,
+            "krw": 20000,
+            "usd": 14.81,
+            "thb": 507,
+            "breakEvenRides": 12.9
+          }
+        ],
+        "breakEvenNote": {
+          "ko": "회당 1,550원(서울 지하철 교통카드 기본요금) 기준 단순 손익분기 횟수. 실물카드 3,000원 별도. 버스 1,500원 기준도 비슷. 환승으로 여러 번 이동해도 1회로 계산될 수 있어 실제로는 더 빨리 이득.",
+          "th": "จำนวนเที่ยวคุ้มทุนเทียบกับค่าโดยสาร 1,550 วอนต่อครั้ง (ค่าบัตรจริง 3,000 วอนแยกต่างหาก) รถบัส 1,500 วอนก็ใกล้เคียง และการเปลี่ยนสายอาจนับเป็น 1 เที่ยว จึง คุ้มเร็วกว่าที่คำนวณ",
+          "en": "Simple break-even rides at the KRW 1,550 Seoul subway base fare (physical card KRW 3,000 extra). Bus fare is KRW 1,500; transfers can count as one ride, so it usually breaks even sooner."
+        }
+      },
+      "pros": [
+        {
+          "ko": "서울 지하철·서울 버스를 하루 몇 번만 타도 본전, 3일권은 하루 2번이면 이득",
+          "th": "يคุ้มง่าย เพียงนั่งรถไฟฟ้า/รถบัสโซลไม่กี่เที่ยวต่อวัน บัตร 3 วันคุ้มเมื่อนั่งวันละ 2 เที่ยวขึ้นไป",
+          "en": "Breaks even after a few Seoul rides a day; a 3-day pass wins at 2 rides/day"
+        },
+        {
+          "ko": "해외 발급 신용카드로 역 발매기에서 바로 구매·충전(2026-03-17~)",
+          "th": "ซื้อและเติมที่ตู้ในสถานีด้วยบัตรเครดิตต่างประเทศได้ทันที (ตั้งแต่ 17 มี.ค. 2026)",
+          "en": "Buy and charge at station machines with an overseas credit card (since 17 Mar 2026)"
+        },
+        {
+          "ko": "서울 관광이 서울 안에서 끝난다면 교통비를 쉽게 묶고 ARC 불필요",
+          "th": "สำหรับทริปที่อยู่แต่ในโซล ควบคุมงบเดินทางง่าย และไม่ต้องใช้ ARC",
+          "en": "Easy budget cap for Seoul-only trips; no ARC needed"
+        }
+      ],
+      "cautions": [
+        {
+          "ko": "30일권은 2026-10-01 종료 — 옛 가격·무제한 30일 정보는 틀린 것",
+          "th": "บัตร 30 วันสิ้นสุดเมื่อ 1 ต.ค. 2026 — ข้อมูลราคา 30 วันแบบเก่าใช้ไม่ได้แล้ว",
+          "en": "The 30-day pass ended 1 Oct 2026 — old 30-day unlimited info is outdated"
+        },
+        {
+          "ko": "서울 밖(경기·인천·부산·제주)과 GTX·신분당선은 불가, 범위 밖 하차 시 추가 운임",
+          "th": "นอกโซล (คยองกี อินชอน ปูซาน เชจู) และ GTX/Shinbundang Lineใช้ไม่ได้ หากลงนอกเขตต้องจ่ายเพิ่ม",
+          "en": "Not valid outside Seoul (Gyeonggi, Incheon, Busan, Jeju) or on GTX/신분당선; alighting outside costs extra"
+        },
+        {
+          "ko": "실물카드 등록 필수, 기간 만료 후 환불 불가, 국내 계좌 없으면 티머니 본사 방문",
+          "th": "ต้องลงทะเบียนบัตรจริง คืนเงินหลังหมดอายุไม่ได้ และหากไม่มีบัญชีเกาหลีต้องไปที่สำนักงาน Tmoney",
+          "en": "Physical card must be registered; no refunds after expiry; without a Korean bank account you must visit T-money HQ"
+        },
+        {
+          "ko": "12~2월 첫차·막차 시각은 계절에 따라 달라진다(첫차 04:00 기준)",
+          "th": "เวลาเที่ยวแรก–สุดท้ายของรถไฟฟ้าเปลี่ยนตามฤดูกาล (นับจากเที่ยวแรก 04:00 น.)",
+          "en": "First/last train times vary by season (pass starts from 04:00 first train)"
+        }
+      ],
+      "bestFor": {
+        "ko": "서울만 2~7일 집중 관광하며 하루 3회 이상 지하철·버스를 타는 여행자. 장기 체류·서울 거주자는 기후동행패스(모두의카드)로.",
+        "th": "นักท่องเที่ยวที่เที่ยวเฉพาะโซล 2–7 วันและนั่งรถไฟฟ้า/รถบัส 3 ครั้งขึ้นไปต่อวัน ส่วนผู้พำนักระยะยาวในโซลใช้ Climate Pass (Everyone’s Card)",
+        "en": "Visitors touring Seoul only for 2–7 days who ride 3+ times a day. Long-stay Seoul residents should use Climate Pass (Everyone's Card)."
+      },
+      "sourceIds": [
+        "s_seoul_climate_short",
+        "s_seoul_climate_en",
+        "s_tmoney_climate_guide",
+        "s_seoul_climate_foreign_card",
+        "s_seoul_climate_pass_faq"
+      ]
+    },
+    {
+      "id": "k-pass",
+      "order": 4,
+      "name": {
+        "ko": "K-패스 / 모두의카드 (구 K-패스)",
+        "th": "K-Pass / Everyone's Card (เดิมชื่อ K-Pass)",
+        "en": "K-Pass / Everyone's Card"
+      },
+      "shortName": {
+        "ko": "모두의카드(K-패스)",
+        "th": "โมดูอึยการ์ด (K-Pass)",
+        "en": "Everyone's Card (K-Pass)"
+      },
+      "brands": [
+        "모두의카드 (2026년부터 K-패스 명칭 변경·확대)",
+        "기후동행패스 (서울시 특화, 2026-09-01~)"
+      ],
+      "operator": "국토교통부 대도시권광역교통위원회 · 한국교통안전공단",
+      "cardType": {
+        "ko": "후불/선불 전용카드로 쓰고 다음 달 교통비를 환급받는 정부 지원 제도",
+        "th": "ระบบสนับสนุนค่าโดยสารของรัฐ ใช้บัตรเฉพาะ (แบบจ่ายทีหลัง/แบบเติมเงิน) แล้วรับเงินคืนเดือนถัดไป",
+        "en": "Government fare-refund scheme using a dedicated postpaid/prepaid card; cashback paid next month"
+      },
+      "officialUrls": [
+        "https://korea-pass.kr/"
+      ],
+      "verifiedAt": "2026-12-21 01:15 KST",
+      "oneLiner": {
+        "ko": "거주민이면 쓴 만큼 20~53.3%를 다음 달 돌려받는다(월 15회 이상). 외국인은 외국인등록증(ARC)과 한국 주소가 있어야 가입된다.",
+        "th": "ผู้พำนักในเกาหลีรับเงินคืน 20–53.3% ของค่าโดยสารเดือนถัดไป (ใช้ 15 ครั้งขึ้นไป/เดือน) ชาวต่างชาติต้องมี ARC และที่อยู่เกาหลีจึงสมัครได้",
+        "en": "Residents get 20–53.3% back next month (15+ rides a month). Foreigners need an ARC and a Korean address to join."
+      },
+      "foreignerEligibility": {
+        "needsArc": true,
+        "needsPassport": false,
+        "needsKoreanPhone": true,
+        "summary": {
+          "ko": "외국인등록번호(ARC) + 참여 지자체 주소지 + 본인인증 가능해야 가입. 관광객(단기 체류·ARC 없음)은 가입 불가. 주소지 자동 확인이 안 되면 ‘MY > 내 지자체 > 파일 업로드’에서 외국인 거주확인서를 올린다.",
+          "th": "ต้องมีเลขทะเบียนชาวต่างชาติ (ARC) + ที่อยู่ในเขตที่เข้าร่วม + ยืนยันตัวตนได้ นักท่องเที่ยวระยะสั้นที่ไม่มี ARC สมัครไม่ได้ หากตรวจที่อยู่อัตโนมัติไม่ผ่าน ให้อัปโหลดใบรับรองที่พำนักสำหรับชาวต่างชาติที่ MY > เขตของฉัน > อัปโหลดไฟล์",
+          "en": "Requires a Foreign Resident Registration Number (ARC), an address in a participating city, and identity verification. Tourists without an ARC cannot join. If address lookup fails, upload a Certificate of Domestic Residence for Foreigners under MY > My Local Government > Upload File."
+        },
+        "sourceIds": [
+          "s_seoul_climate_pass_faq",
+          "s_seoul_climate_pass_launch",
+          "s_koreatourismtimes_2026"
+        ]
+      },
+      "howToGet": {
+        "priceKrw": {
+          "cardFee": "카드사별 상이(신용·체크카드 발급 비용은 카드사 기준, 선불카드는 구매 비용)",
+          "note": "제도 가입 자체는 무료. 카드 발급 후 korea-pass.kr 또는 Everyone’s Card 앱에 회원가입·카드 등록 필수(등록 전 탑승분은 환급 없음)."
+        },
+        "where": {
+          "ko": "신용·체크카드는 신한·우리·하나·KB국민·삼성·현대·NH농협·BC·롯데·IBK기업·광주은행·케이뱅크·iM뱅크·카카오뱅크·카카오페이·네이버페이·코레일(모바일 레일플러스) 등 카드사. 선불카드는 편의점·지하철역·모바일(이즐·카카오페이·iM원패스). 기존 K-패스·알뜰교통카드도 그대로 사용 가능.",
+          "th": "บัตรเครดิต/เดบิตออกโดยบริษัทบัตร เช่น Shinhan, Woori, Hana, KB, Samsung, Hyundai, NH, BC, Lotte, IBK, Gwangju, K bank, iM, KakaoBank, KakaoPay, NaverPay, Korail บัตรเติมเงินซื้อที่ร้านสะดวกซื้อ/สถานีหรือออกผ่านมือถือ บัตร K-Pass และบัตรโดยสารประหยัดเดิมใช้ต่อได้",
+          "en": "Credit/debit cards from issuers such as Shinhan, Woori, Hana, KB, Samsung, Hyundai, NH, BC, Lotte, IBK, Gwangju Bank, K bank, iM, KakaoBank, KakaoPay, NaverPay and Korail; prepaid cards at stores/stations or mobile (EZL, KakaoPay, iM One Pass). Existing K-Pass/Alttleul cards keep working."
+        },
+        "steps": {
+          "ko": "① 카드 발급 ② korea-pass.kr/앱 회원가입(외국인등록번호 입력, 주소지 확인) ③ 카드 등록 ④ 대중교통 이용 ⑤ 다음 달 카드사 지급.",
+          "th": "① ออกบัตร ② สมัครที่ korea-pass.kr หรือแอป (ใส่เลขทะเบียนชาวต่างชาติ ตรวจที่อยู่) ③ ลงทะเบียนบัตร ④ ใช้รถสาธารณะ ⑤ รับเงินคืนเดือนถัดไปจากบริษัทบัตร",
+          "en": "① Get a card ② sign up on korea-pass.kr/app (enter the ARC number; verify address) ③ register the card ④ ride transit ⑤ receive cashback next month from the card issuer."
+        }
+      },
+      "topUp": {
+        "methods": {
+          "ko": "충전식 교통카드가 아니라 후불 카드이거나(신용·체크), 선불 전용카드(모두의카드)를 충전해 쓴다. 환급금은 카드사가 다음 달 카드 대금 차감·계좌 입금·마일리지 중 방식으로 지급(카드사별 상이).",
+          "th": "ไม่ใช่บัตรเติมเงินสำหรับรถสาธารณะแต่เป็นบัตรจ่ายทีหลัง (เครดิต/เดบิต) หรือบัตรเติมเงินEveryone’s Card เงินคืนจ่ายเดือนถัดไปตามวิธีของบริษัทบัตร (หักยอดบัตร/โอนเข้าบัญชี/ไมล์)",
+          "en": "Not a stored-value transit card: it is a postpaid credit/debit card or a topped-up prepaid Everyone's Card. Cashback arrives next month by the issuer's method (card credit, bank transfer, or mileage)."
+        },
+        "notes": {
+          "ko": "월 15회 이상 이용해야 환급(가입 첫 달은 예외). 이용 내역 반영은 평균 2~3일, 최대 14일.",
+          "th": "ต้องใช้ 15 ครั้งขึ้นไปต่อเดือนจึงได้เงินคืน (เดือนแรกที่สมัครยกเว้น) รายการใช้บริการใช้เวลาประมาณ 2–3 วัน สูงสุด 14 วัน",
+          "en": "Requires 15+ rides in a month (the first month is exempt). Ride records take about 2–3 days, up to 14 days, to appear."
+        }
+      },
+      "refund": {
+        "feeKrw": 0,
+        "cardCostRefundable": false,
+        "where": {
+          "ko": "환급률(정률형): 일반(35~64세)·청소년(13~18세) 20% / 청년(19~34세)·어르신(65세 이상)·두자녀 30% / 세자녀 이상 50% / 저소득 53.3%. 출퇴근 시차시간(05:30~06:30, 09:00~10:00, 16:00~17:00, 19:00~20:00 승차)에는 30%p 추가(2026년 12월 이용분까지).",
+          "th": "อัตราคืน (แบบร้อยละ): ทั่วไป (35–64 ปี)/เยาวชน (13–18 ปี) 20% / วัยรุ่น-ผู้เยาว์ (19–34 ปี)·ผู้สูงอายุ (65+)·ครอบครัว 2 บุตร 30% / 3 บุตรขึ้นไป 50% / รายได้น้อย 53.3% ช่วงเวลาเดินทางนอกชั่วโมงเร่งด่วน (05:30–06:30, 09:00–10:00, 16:00–17:00, 19:00–20:00) เพิ่ม 30 จุดเปอร์เซ็นต์ (ถึงเดือน ธ.ค. 2026)",
+          "en": "Percentage rates: general (35–64) and youth (13–18) 20%; young adults (19–34), seniors (65+) and 2-child parents 30%; 3+ children 50%; low-income 53.3%. Off-peak commute rides (05:30–06:30, 09:00–10:00, 16:00–17:00, 19:00–20:00 first boarding) add 30 percentage points (until Dec 2026 usage)."
+        },
+        "flatRate": {
+          "ko": "정액형(자동 비교, 더 큰 쪽 적용): 수도권 기준 일반 62,000 / 청년·어르신·두자녀 55,000 / 세자녀·저소득 45,000원 초과분 전액 환급(일반형, 1회 3,000원 미만), 플러스형은 100,000 / 90,000 / 80,000원. 지방·우대·특별지원지역은 기준금액이 더 낮다.",
+          "th": "แบบเหมาจ่าย (ระบบเลือกให้อัตโนมัติโดยเทียบกับแบบร้อยละ): เขตเมืองหลวง เกณฑ์ทั่วไป 62,000 / วัยรุ่น ผู้สูงอายุ 2 บุตร 55,000 / 3 บุตร รายได้น้อย 45,000 วอน (แบบทั่วไป เฉพาะเที่ยวละต่ำกว่า 3,000 วอน) แบบ Plus 100,000 / 90,000 / 80,000 วอน ต่างจังหวัดเกณฑ์ต่ำกว่า",
+          "en": "Flat-rate (auto-compared; the larger applies): Seoul metro area thresholds general KRW 62,000 / youth·senior·2-child KRW 55,000 / 3+ children·low-income KRW 45,000 for the general type (rides under KRW 3,000); Plus type KRW 100,000 / 90,000 / 80,000. Other regions have lower thresholds."
+        },
+        "notes": {
+          "ko": "기후동행패스(서울 거주자): 2026-09-01부터 Everyone’s Card에 서울 특화 혜택이 자동 적용 — 청년 19~39세, 기준금액은 위와 동일(62,000/55,000/45,000/45,000, 플러스 100,000/90,000/80,000/80,000). 서울 밖 거주자는 해당 지역 Everyone’s Card(예: 더경기패스)로.",
+          "th": "Climate Pass (ผู้พำนักโซล): ตั้งแต่วันที่ 1 ก.ย. 2026 สิทธิ์พิเศษโซลใช้กับEveryone’s Cardอัตโนมัติ — วัยรุ่น 19–39 ปี เกณฑ์เดียวกับข้างต้น ผู้อยู่นอกโซลใช้โครงการของจังหวัดตัวเอง (เช่น The Gyeonggi Pass)",
+          "en": "Climate Pass (Seoul residents): from 1 Sep 2026 Seoul benefits apply automatically to Everyone's Card — youth 19–39 and the same thresholds (62,000/55,000/45,000/45,000; Plus 100,000/90,000/80,000/80,000). Residents outside Seoul use their region's scheme (e.g., The Gyeonggi Pass)."
+        },
+        "sourceIds": [
+          "s_seoul_climate_pass_faq",
+          "s_seoul_climate_qa",
+          "s_molit_policy_2026",
+          "s_koreatourismtimes_2026",
+          "s_korea_pass"
+        ]
+      },
+      "coverage": {
+        "seoul": true,
+        "metroArea": true,
+        "nationwide": true,
+        "details": {
+          "ko": "거주지와 관계없이 전국에서 탄 만큼 환급: 시내·광역버스, 도시·광역철도(신분당선·GTX 포함), 공항철도, Hangang Bus. KTX·SRT·고속·시외·공항버스는 제외.",
+          "th": "ใช้บริการที่ไหนในเกาหลีก็ได้เงินคืนตามจริง: รถบัสในเมือง/รถบัสระหว่างเมือง รถไฟฟ้าในเมือง/ระหว่างเมือง (รวม Shinbundang Line, GTX) รถไฟฟ้าสนามบิน Hangang Bus ไม่รวม KTX, SRT, รถบัสด่วน/ระหว่างเมือง/สนามบิน",
+          "en": "Rides anywhere in Korea count: city and express buses, urban/wide-area rail (incl. Shinbundang Line and GTX), AREX and the Hangang Bus. Excluded: KTX, SRT, express/intercity/airport buses."
+        },
+        "exclusions": {
+          "ko": "KTX·SRT·시외·고속·공항버스, 별도 승차권 발권 수단.",
+          "th": "KTX, SRT, รถบัสระหว่างเมือง/ด่วน/สนามบิน และรถไฟที่ต้องออกตั๋วแยก",
+          "en": "KTX, SRT, intercity/express/airport buses and any separately ticketed service."
+        },
+        "sourceIds": [
+          "s_korea_pass",
+          "s_koreatourismtimes_2026"
+        ]
+      },
+      "fares": {
+        "note": {
+          "ko": "교통카드 요금은 T-money 등과 동일(서울 지하철 1,550원). 제도는 쓴 요금의 일부를 다음 달 돌려주는 방식.",
+          "th": "ค่าโดยสารเท่ากับบัตรอื่น (รถไฟฟ้าโซล 1,550 วอน) ระบบนี้คืนเงินบางส่วนของค่าโดยสารเดือนถัดไป",
+          "en": "Fares are the same as other cards (Seoul subway KRW 1,550); the scheme refunds part of what you paid the next month."
+        }
+      },
+      "pros": [
+        {
+          "ko": "많이 타면 많이 돌려받는다: 정률 20~53.3% + 정액형 자동 비교",
+          "th": "ยิ่งใช้มากยิ่งได้คืน: ร้อยละ 20–53.3% + ระบบเทียบแบบเหมาจ่ายอัตโนมัติ",
+          "en": "The more you ride, the more you get: 20–53.3% plus automatic flat-rate comparison"
+        },
+        {
+          "ko": "전국 대중교통 이용분이 환급 대상, 서울 거주자는 기후동행패스 혜택 자동 적용",
+          "th": "ใช้บริการทั่วประเทศได้เงินคืน ผู้พำนักโซลได้สิทธิ์ Climate Pass อัตโนมัติ",
+          "en": "Nationwide rides count; Seoul residents get Climate Pass benefits automatically"
+        },
+        {
+          "ko": "이미 K-패스·알뜰교통카드가 있으면 새 카드 없이 그대로 혜택",
+          "th": "หากมีบัตร K-Pass หรือบัตรประหยัดเดิมแล้ว ใช้ต่อได้เลยโดยไม่ต้องออกบัตรใหม่",
+          "en": "Existing K-Pass/Alttleul cards keep the same benefits with no new card"
+        }
+      ],
+      "cautions": [
+        {
+          "ko": "관광객(ARC 없음)은 가입 불가 — 단기 여행엔 해당 없음",
+          "th": "นักท่องเที่ยวที่ไม่มี ARC สมัครไม่ได้ — ไม่เกี่ยวกับทริประยะสั้น",
+          "en": "Tourists without an ARC cannot join — irrelevant for short visits"
+        },
+        {
+          "ko": "회원가입·카드 등록을 해야 환급. 미등록 카드는 0원",
+          "th": "ต้องสมัครสมาชิกและลงทะเบียนบัตรจึงได้เงินคืน บัตรที่ไม่ลงทะเบียนได้ 0 วอน",
+          "en": "You must register the card; unregistered rides refund KRW 0"
+        },
+        {
+          "ko": "월 15회 미만이면 그 달 0원, 다음 달 지급이라 미리 받을 수 없다",
+          "th": "ใช้น้อยกว่า 15 ครั้ง/เดือนได้ 0 วอน และจ่ายเดือนถัดไป",
+          "en": "Under 15 rides in a month pays KRW 0; the refund arrives the following month"
+        },
+        {
+          "ko": "정확한 기준금액·연령·시차시간 혜택은 2027년 달라질 수 있다(공식 앱 확인)",
+          "th": "เกณฑ์ จำนวนเงิน/อายุ/สิทธิ์ชั่วโมงเร่งด่วนอาจเปลี่ยนในปี 2027 (ตรวจในแอปทางการ)",
+          "en": "Thresholds, ages and off-peak bonuses may change in 2027 (check the official app)"
+        }
+      ],
+      "bestFor": {
+        "ko": "한국에 주소를 둔 장기 체류 외국인(유학·취업·결혼 등, ARC 보유). 서울 거주자는 기후동행패스 혜택 자동.",
+        "th": "ชาวต่างชาติที่พำนักระยะยาวในเกาหลีและมี ARC (นักเรียน แรงงาน สมรส) ส่วนผู้อยู่โซลได้สิทธิ์ Climate Pass อัตโนมัติ",
+        "en": "Long-stay foreigners with an ARC (students, workers, spouses). Seoul residents get Climate Pass benefits automatically."
+      },
+      "sourceIds": [
+        "s_korea_pass",
+        "s_seoul_climate_pass_faq",
+        "s_seoul_climate_pass_launch",
+        "s_molit_policy_2026",
+        "s_koreatourismtimes_2026"
+      ]
+    }
+  ],
+  "comparisonMatrix": {
+    "columns": [
+      "tmoney",
+      "wowpass",
+      "climate-card",
+      "k-pass"
+    ],
+    "rows": [
+      {
+        "id": "type",
+        "label": {
+          "ko": "종류",
+          "th": "ประเภท",
+          "en": "Type"
+        },
+        "values": {
+          "tmoney": {
+            "ko": "선불 교통카드",
+            "th": "บัตรเติมเงินรถสาธารณะ",
+            "en": "Prepaid transit card"
+          },
+          "wowpass": {
+            "ko": "선불 환전·결제 + T-money",
+            "th": "เติมเงินแลก/จ่าย + T-money",
+            "en": "Prepaid FX/payment + T-money"
+          },
+          "climate-card": {
+            "ko": "서울 무제한 단기권",
+            "th": "บัตรรายวันไม่จำกัดเที่ยวโซล",
+            "en": "Unlimited Seoul short-term pass"
+          },
+          "k-pass": {
+            "ko": "정부 교통비 환급(후불)",
+            "th": "คืนค่าโดยสารจากรัฐ (จ่ายทีหลัง)",
+            "en": "Government fare cashback (postpaid)"
+          }
+        }
+      },
+      {
+        "id": "issueCost",
+        "label": {
+          "ko": "발급 비용",
+          "th": "ค่าออกบัตร",
+          "en": "Issuance cost"
+        },
+        "values": {
+          "tmoney": {
+            "ko": "기본 약 3,000원 / Travel 4,000원 / Travel+ 6,000원",
+            "th": "ทั่วไป ~3,000 / Travel 4,000 / Travel+ 6,000 วอน",
+            "en": "Basic ~KRW 3,000 / Travel 4,000 / Travel+ 6,000"
+          },
+          "wowpass": {
+            "ko": "최초 회원등록비 6,000원(환불 불가)",
+            "th": "ค่าสมัครครั้งแรก 6,000 วอน (คืนไม่ได้)",
+            "en": "KRW 6,000 first registration (non-refundable)"
+          },
+          "climate-card": {
+            "ko": "실물카드 3,000원 + 단기권 5,000원~ (카드값 별도)",
+            "th": "บัตรจริง 3,000 + บัตรรายวัน 5,000 วอน~ (ค่าบัตรแยก)",
+            "en": "Physical card KRW 3,000 + pass from KRW 5,000"
+          },
+          "k-pass": {
+            "ko": "카드사별 상이(제도 가입 무료)",
+            "th": "แล้วแต่บริษัทบัตร (สมัครโครงการฟรี)",
+            "en": "Varies by issuer (scheme free)"
+          }
+        }
+      },
+      {
+        "id": "idRequired",
+        "label": {
+          "ko": "신분증",
+          "th": "เอกสารยืนยันตัวตน",
+          "en": "ID required"
+        },
+        "values": {
+          "tmoney": {
+            "ko": "없음",
+            "th": "ไม่ต้อง",
+            "en": "None"
+          },
+          "wowpass": {
+            "ko": "여권",
+            "th": "หนังสือเดินทาง",
+            "en": "Passport"
+          },
+          "climate-card": {
+            "ko": "없음(실물카드 등록만)",
+            "th": "ไม่ต้อง (ลงทะเบียนบัตรจริง)",
+            "en": "None (register physical card)"
+          },
+          "k-pass": {
+            "ko": "외국인등록증(ARC)+본인인증",
+            "th": "ARC + ยืนยันตัวตน",
+            "en": "ARC + identity verification"
+          }
+        }
+      },
+      {
+        "id": "arcRequired",
+        "label": {
+          "ko": "ARC 필요 여부",
+          "th": "ต้องใช้ ARC หรือไม่",
+          "en": "ARC needed?"
+        },
+        "values": {
+          "tmoney": {
+            "ko": "불필요",
+            "th": "ไม่ต้อง",
+            "en": "No"
+          },
+          "wowpass": {
+            "ko": "불필요(여권만)",
+            "th": "ไม่ต้อง (พาสปอร์ต)",
+            "en": "No (passport only)"
+          },
+          "climate-card": {
+            "ko": "단기권 불필요 / 기후동행패스 필요",
+            "th": "บัตรรายวันไม่ต้อง / Climate Pass ต้องใช้",
+            "en": "Short-term no / Climate Pass yes"
+          },
+          "k-pass": {
+            "ko": "필요(거주 외국인만)",
+            "th": "ต้องใช้ (เฉพาะผู้พำนัก)",
+            "en": "Yes (residents only)"
+          }
+        }
+      },
+      {
+        "id": "coverage",
+        "label": {
+          "ko": "적용 지역",
+          "th": "พื้นที่ใช้ได้",
+          "en": "Coverage"
+        },
+        "values": {
+          "tmoney": {
+            "ko": "전국",
+            "th": "ทั่วประเทศ",
+            "en": "Nationwide"
+          },
+          "wowpass": {
+            "ko": "결제 전국 오프라인 / 교통 전국",
+            "th": "จ่ายทั่วประเทศออฟไลน์ / รถสาธารณะทั่วประเทศ",
+            "en": "Payments nationwide offline / transit nationwide"
+          },
+          "climate-card": {
+            "ko": "서울 지하철·서울 버스(공항 T1·T2 하차 가능)",
+            "th": "รถไฟฟ้าโซล+รถบัสโซล (ลงสนามบิน T1/T2 ได้)",
+            "en": "Seoul subway + Seoul buses (alight at ICN T1/T2)"
+          },
+          "k-pass": {
+            "ko": "전국 대중교통 이용분 환급",
+            "th": "ใช้ทั่วประเทศได้เงินคืน",
+            "en": "Nationwide rides refunded"
+          }
+        }
+      },
+      {
+        "id": "topUp",
+        "label": {
+          "ko": "충전",
+          "th": "การเติมเงิน",
+          "en": "Top-up"
+        },
+        "values": {
+          "tmoney": {
+            "ko": "편의점·역 현금, 1,000원 단위, 최대 잔액 500,000원",
+            "th": "เงินสดที่ร้าน/สถานี หน่วย 1,000 วอน ยอดสูงสุด 500,000 วอน",
+            "en": "Cash at stores/stations, KRW 1,000 units, max KRW 500,000"
+          },
+          "wowpass": {
+            "ko": "기기 현금 16개 통화 무료 / 앱 해외카드, 최대 잔액 1,000,000원",
+            "th": "เงินสด 16 สกุลที่ตู้ / บัตรต่างประเทศในแอป ยอดสูงสุด 1,000,000 วอน",
+            "en": "Kiosk cash in 16 currencies / app overseas cards, max KRW 1,000,000"
+          },
+          "climate-card": {
+            "ko": "단기권·실물카드 충전(현금·국내외 카드), 사전 충전 불가",
+            "th": "เติมบัตรรายวัน/บัตรจริง (เงินสด/บัตรใน-ต่างประเทศ) เติมล่วงหน้าไม่ได้",
+            "en": "Charge pass/physical card (cash or domestic/overseas cards), no advance charge"
+          },
+          "k-pass": {
+            "ko": "충전 없음(후불) 또는 전용 선불카드 충전",
+            "th": "ไม่มีการเติม (จ่ายทีหลัง) หรือเติมบัตรเติมเงินเฉพาะ",
+            "en": "None (postpaid) or top up the dedicated prepaid card"
+          }
+        }
+      },
+      {
+        "id": "refund",
+        "label": {
+          "ko": "환불·환급",
+          "th": "การคืนเงิน",
+          "en": "Refund / cashback"
+        },
+        "values": {
+          "tmoney": {
+            "ko": "잔액 환불 수수료 500원, 카드값 불가",
+            "th": "คืนยอดเสีย 500 วอน ค่าบัตรไม่คืน",
+            "en": "KRW 500 fee; card cost not refunded"
+          },
+          "wowpass": {
+            "ko": "T-money 잔액 환불 500원 / WOWPASS 잔액은 기기 출금(수수료 1,000원)",
+            "th": "ยอด T-money คืนเสีย 500 วอน / ยอด WOWPASS ถอนที่ตู้ (เสีย 1,000 วอน)",
+            "en": "T-money balance refund KRW 500 fee / WOWPASS balance withdrawn at kiosk (KRW 1,000 fee)"
+          },
+          "climate-card": {
+            "ko": "사용액 차감 − 500원, 사용기간 내 신청, 만료 후 불가",
+            "th": "หักค่าโดยสารที่ใช้ − 500 วอน ขอคืนภายในระยะเวลา หมดอายุไม่ได้",
+            "en": "Charged − used − KRW 500; apply within the period; none after expiry"
+          },
+          "k-pass": {
+            "ko": "다음 달 환급(20~53.3% 또는 정액 초과분)",
+            "th": "เงินคืนเดือนถัดไป (ร้อยละ 20–53.3% หรือส่วนที่เกินเกณฑ์เหมาจ่าย)",
+            "en": "Next-month cashback (20–53.3% or flat-rate excess)"
+          }
+        }
+      },
+      {
+        "id": "foreigner",
+        "label": {
+          "ko": "외국인 가입 조건",
+          "th": "เงื่อนไขชาวต่างชาติ",
+          "en": "Foreigner eligibility"
+        },
+        "values": {
+          "tmoney": {
+            "ko": "누구나(제한 없음)",
+            "th": "ทุกคน (ไม่มีข้อจำกัด)",
+            "en": "Anyone (no restriction)"
+          },
+          "wowpass": {
+            "ko": "외국인만(한국 국적 불가), 여권",
+            "th": "เฉพาะชาวต่างชาติ (สัญชาติเกาหลีไม่ได้) พาสปอร์ต",
+            "en": "Foreigners only (no Korean nationals), passport"
+          },
+          "climate-card": {
+            "ko": "단기권 누구나 / 기후동행패스는 서울 거주자+ARC",
+            "th": "บัตรรายวันทุกคน / Climate Pass เฉพาะผู้อยู่โซล+ARC",
+            "en": "Short-term anyone / Climate Pass Seoul residents + ARC"
+          },
+          "k-pass": {
+            "ko": "ARC+한국 주소+본인인증, 만 13세 이상(2026-12-01~)",
+            "th": "ARC + ที่อยู่เกาหลี + ยืนยันตัวตน อายุ 13 ปีขึ้นไป (ตั้งแต่ 1 ธ.ค. 2026)",
+            "en": "ARC + Korean address + verification, age 13+ (from 1 Dec 2026)"
+          }
+        }
+      }
+    ]
+  },
+  "scenarios": [
+    {
+      "id": "sc-1",
+      "title": {
+        "ko": "서울 3일, 지하철·버스 하루 4회",
+        "th": "โซล 3 วัน นั่งรถไฟฟ้า/รถบัสวันละ 4 ครั้ง",
+        "en": "Seoul 3 days, 4 rides a day"
+      },
+      "pick": "climate-card",
+      "detail": {
+        "ko": "3일권 10,000원이 회당 1,550원 기준 6.5회로 본전 → 하루 4회면 12회로 이득. 실물카드 3,000원 포함 13,000원. 서울 밖 이동은 T-money 병행.",
+        "th": "บัตร 3 วัน 10,000 วอน คุ้มที่ 6.5 เที่ยว (1,550 วอน/เที่ยว) วันละ 4 ครั้งเป็น 12 เที่ยวจึงคุ้ม รวมค่าบัตร 3,000 วอนเป็น 13,000 วอน นอกโซลให้ใช้ T-money คู่กัน",
+        "en": "The 3-day pass at KRW 10,000 breaks even at 6.5 rides (KRW 1,550 each); 4 rides/day = 12 rides, so it wins. Add KRW 3,000 for the physical card. Carry T-money for trips outside Seoul."
+      },
+      "sourceIds": [
+        "s_seoul_climate_short",
+        "s_seoul_fare_subway"
+      ]
+    },
+    {
+      "id": "sc-2",
+      "title": {
+        "ko": "서울 1~2일, 하루 2회 이동",
+        "th": "โซล 1–2 วัน นั่งวันละ 2 ครั้ง",
+        "en": "Seoul 1–2 days, 2 rides a day"
+      },
+      "pick": "tmoney",
+      "detail": {
+        "ko": "2일 4회 = 6,200원 < 2일권 8,000원(+카드 3,000원). T-money가 유리. 1일 4회 이상이면 1일권 5,000원이 유리.",
+        "th": "2 วัน 4 เที่ยว = 6,200 วอน < บัตร 2 วัน 8,000 วอน (+ค่าบัตร 3,000) ใช้ T-money คุ้มกว่า ถ้าวันเดียว 4 เที่ยวขึ้นไปบัตร 1 วัน 5,000 วอนคุ้ม",
+        "en": "2 days × 2 rides = KRW 6,200 < 2-day pass KRW 8,000 (+KRW 3,000 card). T-money wins; with 4+ rides in one day the KRW 5,000 1-day pass wins."
+      },
+      "sourceIds": [
+        "s_seoul_fare_subway",
+        "s_seoul_climate_short"
+      ]
+    },
+    {
+      "id": "sc-3",
+      "title": {
+        "ko": "부산·경주·강릉·제주 지방 여행",
+        "th": "เที่ยวปูซาน คยองจู คังนึง เชจู",
+        "en": "Busan, Gyeongju, Gangneung, Jeju trip"
+      },
+      "pick": "tmoney",
+      "detail": {
+        "ko": "기후동행카드는 서울 전용, K-패스는 거주민 전용. 지방에서는 T-money가 정답. 환전·결제까지 필요하면 WOWPASS(T-money 기능 내장).",
+        "th": "Climate Card ใช้ได้เฉพาะโซล K-Pass เฉพาะผู้พำนัก ในต่างจังหวัด T-money คือคำตอบ หรือ WOWPASS หากต้องแลกเงิน/จ่ายร้านค้า (มีฟังก์ชัน T-money)",
+        "en": "Climate Card is Seoul-only and K-Pass is residents-only. T-money is the answer regionally; WOWPASS if you also need exchange/payments (it includes T-money)."
+      },
+      "sourceIds": [
+        "s_tmoney_foreigner_guide",
+        "s_wowpass_guide"
+      ]
+    },
+    {
+      "id": "sc-4",
+      "title": {
+        "ko": "현금 환전 + 쇼핑 결제를 한 장으로",
+        "th": "แลกเงินสด + จ่ายร้านค้าในบัตรเดียว",
+        "en": "Cash exchange + shop payments in one card"
+      },
+      "pick": "wowpass",
+      "detail": {
+        "ko": "공항 기기에서 여권으로 발급(6,000원), 16개 통화 현금 충전. 결제는 IC 칩, 교통은 T-money 잔액 별도 충전. 환전·결제 수수료 없음.",
+        "th": "ออกบัตรที่ตู้สนามบินด้วยพาสปอร์ต (6,000 วอน) เติมเงินสด 16 สกุล จ่ายร้านค้าเสียบชิป รถสาธารณะเติมยอด T-money แยก ไม่มีค่าธรรมเนียมแลก/จ่าย",
+        "en": "Issue at an airport kiosk with your passport (KRW 6,000) and top up cash in 16 currencies. Pay by IC chip; top up the separate T-money balance for transit. No exchange/payment fees."
+      },
+      "sourceIds": [
+        "s_wowpass_faq",
+        "s_wowpass_service_guide"
+      ]
+    },
+    {
+      "id": "sc-5",
+      "title": {
+        "ko": "한국 거주 외국인(유학·취업·결혼, ARC 보유)",
+        "th": "ชาวต่างชาติพำนักระยะยาวในเกาหลี (มี ARC)",
+        "en": "Foreign resident in Korea (ARC holder)"
+      },
+      "pick": "k-pass",
+      "detail": {
+        "ko": "Everyone’s Card(=K-패스) 가입 후 월 15회 이상 타면 다음 달 20~53.3% 환급. 서울 거주자는 기후동행패스 혜택(청년 19~39세) 자동. 단기 여행자에게는 해당 없음.",
+        "th": "สมัครEveryone’s Card (K-Pass) แล้วใช้ 15 ครั้งขึ้นไป/เดือน รับคืน 20–53.3% เดือนถัดไป ผู้อยู่โซลได้สิทธิ์ Climate Pass (วัยรุ่น 19–39 ปี) อัตโนมัติ ไม่เกี่ยวกับนักท่องเที่ยวระยะสั้น",
+        "en": "Join Everyone's Card (K-Pass): 15+ rides a month returns 20–53.3% next month. Seoul residents get Climate Pass benefits (youth 19–39) automatically. Not for short-term tourists."
+      },
+      "sourceIds": [
+        "s_seoul_climate_pass_faq",
+        "s_molit_policy_2026"
+      ]
+    }
+  ],
+  "changes2026": [
+    {
+      "date": "2026-01-01",
+      "title": {
+        "ko": "K-패스 → 모두의카드 개편",
+        "th": "K-Pass เปลี่ยนเป็น Everyone’s Card",
+        "en": "K-Pass becomes Everyone's Card"
+      },
+      "detail": {
+        "ko": "정률형(20~53.3%)에 더해 기준금액 초과분을 전액 환급하는 정액형(일반형·플러스형)이 도입돼 시스템이 더 유리한 쪽을 자동 적용.",
+        "th": "เพิ่มแบบเหมาจ่าย (ทั่วไป/พลัส) ที่คืนส่วนเกินเกณฑ์ทั้งหมด เทียบกับแบบร้อยละอัตโนมัติและใช้ยอดที่มากกว่า",
+        "en": "Added flat-rate types (general/plus) refunding everything above a threshold; the system automatically picks the larger of percentage vs flat-rate."
+      },
+      "sourceIds": [
+        "s_molit_policy_2026"
+      ]
+    },
+    {
+      "date": "2026-03-17",
+      "title": {
+        "ko": "기후동행카드 해외카드 결제",
+        "th": "จ่ายบัตรรายวัน Climate Card ด้วยบัตรต่างประเทศ",
+        "en": "Overseas cards for Climate Card"
+      },
+      "detail": {
+        "ko": "서울 1~8호선 273개 역 440대 신형 발매기에서 해외 발급 비자·마스터·간편결제로 단기권 구매·충전(평균 3.7% 이용료). 일회용 승차권도 즉시 가능.",
+        "th": "ตู้รุ่นใหม่ 440 เครื่องใน 273 สถานีสาย 1–8 รับ Visa/Mastercard ต่างประเทศและพร้อมเพย์ (ค่าบริการเฉลี่ย 3.7%) สำหรับบัตรรายวันและตั๋วเที่ยวเดียว",
+        "en": "New machines (440 units, 273 stations on Lines 1–8) accept overseas Visa/Mastercard and mobile pay (avg 3.7% fee) for short-term passes and single tickets."
+      },
+      "sourceIds": [
+        "s_seoul_climate_foreign_card"
+      ]
+    },
+    {
+      "date": "2026-09-01",
+      "title": {
+        "ko": "기후동행패스 출시 (서울 거주자)",
+        "th": "เปิดตัว Climate Pass (ผู้พำนักโซล)",
+        "en": "Climate Pass launches (Seoul residents)"
+      },
+      "detail": {
+        "ko": "Everyone’s Card(전국 환급)에 서울 특화 혜택(청년 19~39세, 기준금액 등)을 연계. 서울시민은 별도 카드 전환 없이 자동 적용. 외국인등록번호·본인인증이 되면 외국인도 Everyone’s Card 가입 가능.",
+        "th": "รวมสิทธิ์พิเศษโซล (วัยรุ่น 19–39 ปี เกณฑ์เงิน) เข้ากับEveryone’s Card ชาวโซลได้รับอัตโนมัติ ชาวต่างชาติสมัครได้หากมีเลขทะเบียนและยืนยันตัวตน",
+        "en": "Combines Everyone's Card with Seoul-specific benefits (youth 19–39, thresholds). Seoul residents get it automatically. Foreigners with a registration number and verification can join Everyone's Card."
+      },
+      "sourceIds": [
+        "s_seoul_climate_pass_launch",
+        "s_seoul_climate_pass_faq"
+      ]
+    },
+    {
+      "date": "2026-10-01",
+      "title": {
+        "ko": "기후동행카드 30일권 운영 종료",
+        "th": "บัตร 30 วัน Climate Card สิ้นสุด",
+        "en": "30-day Climate Card ends"
+      },
+      "detail": {
+        "ko": "선불 30일권은 2026-08-31까지 충전(마지막 사용 2026-09-29), 후불 기후동행카드는 2026-09-30까지 혜택. 10월 1일부터 일반 교통카드로 전환. 단기권(1·2·3·5·7일)은 계속 판매. 이용범위도 서울 지하철+공항 T1·T2 하차+서울 버스로 정리.",
+        "th": "บัตรPrepaid 30 วันเติมได้ถึง 31 ส.ค. 2026 (ใช้สุดท้าย 29 ก.ย.) บัตรจ่ายทีหลังสิ้นสุด 30 ก.ย. ตั้งแต่ 1 ต.ค. เปลี่ยนเป็นบัตรทั่วไป บัตรรายวัน 1/2/3/5/7 วันยังมีขาย ครอบคลุมรถไฟฟ้าโซล ลงสนามบิน T1/T2 และรถบัสโซล",
+        "en": "Prepaid 30-day passes could be charged until 31 Aug 2026 (last use 29 Sep); postpaid benefits ended 30 Sep. From 1 Oct cards became ordinary transit cards. Short-term passes continue; coverage is Seoul subway + ICN T1/T2 alighting + Seoul buses."
+      },
+      "sourceIds": [
+        "s_seoul_climate_en",
+        "s_seoul_climate_short"
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "title": {
+        "ko": "모두의카드 가입 연령 만 13세로 확대",
+        "th": "Everyone’s Card ขยายอายุ 13 ปีขึ้นไป",
+        "en": "Everyone's Card age lowered to 13"
+      },
+      "detail": {
+        "ko": "만 19세 이상에서 만 13세 이상으로 확대(만 13세는 보호자 동의). 청소년 환급률은 정률 20%, 정액 기준금액 62,000원.",
+        "th": "ขยายจาก 19 ปีเป็น 13 ปีขึ้นไป (อายุ 13 ต้องได้รับความยินยอมจากผู้ปกครอง) เยาวชนได้ร้อยละ 20 เกณฑ์เหมาจ่าย 62,000 วอน",
+        "en": "Lowered from 19 to 13+ (age 13 needs guardian consent). Youth rate is 20%; flat-rate threshold KRW 62,000."
+      },
+      "sourceIds": [
+        "s_seoul_climate_pass_faq",
+        "s_koreatourismtimes_2026"
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "title": {
+        "ko": "WOWPASS 공식 FAQ 회원등록비 6,000원",
+        "th": "ค่าสมัคร WOWPASS 6,000 วอนตาม FAQ ทางการ",
+        "en": "WOWPASS registration fee KRW 6,000 per official FAQ"
+      },
+      "detail": {
+        "ko": "2026-12-21 조회한 공식 FAQ 기준 최초 회원등록비 6,000원(환불 불가). 2025년 안내의 5,000원 표기는 옛 정보. 앱 예약 할인은 프로모션에 따라 달라진다.",
+        "th": "FAQ ทางการที่ตรวจ 21 ธ.ค. 2026 ระบุค่าสมัครครั้งแรก 6,000 วอน (คืนไม่ได้) ข้อมูล 5,000 วอนจากปี 2025 เป็นข้อมูลเก่า ส่วนลดจองผ่านแอปขึ้นกับโปรโมชัน",
+        "en": "Official FAQ checked 21 Dec 2026 lists KRW 6,000 first registration (non-refundable); the KRW 5,000 in 2025 guides is outdated. App booking discounts vary by promotion."
+      },
+      "sourceIds": [
+        "s_wowpass_faq"
+      ]
+    }
+  ],
+  "checklist": [
+    {
+      "ko": "공항에서 카드 살 때: 여권(있으면 편함)·현금 원화를 준비",
+      "th": "ตอนซื้อบัตรที่สนามบิน เตรียมพาสปอร์ตและเงินสดวอน",
+      "en": "At the airport: bring your passport (helpful) and some KRW cash"
+    },
+    {
+      "ko": "서울 버스는 현금 없이 카드만 — 탈 때와 내릴 때 모두 태그",
+      "th": "รถบัสโซลไม่รับเงินสด แตะบัตรทั้งขาขึ้นและขาลง",
+      "en": "Seoul buses are cashless — tap on AND off"
+    },
+    {
+      "ko": "카드 잔액을 다 쓰지 말고 출국 전 환불 한도 확인(편의점 2~3만 원)",
+      "th": "อย่าใช้หมดเกลี้ยง ตรวจวงเงินคืนที่ร้านสะดวกซื้อ (20,000–30,000 วอน) ก่อนกลับ",
+      "en": "Keep the balance small and check store refund caps (KRW 20,000–30,000) before departure"
+    },
+    {
+      "ko": "기후동행카드 실물카드는 등록 필수, 기간 만료 후 환불 불가",
+      "th": "บัตรจริง Climate Card ต้องลงทะเบียน และคืนเงินหลังหมดอายุไม่ได้",
+      "en": "Register a physical Climate Card; no refund after the pass expires"
+    },
+    {
+      "ko": "K-패스는 ARC·한국 주소가 있어야 가입 — 관광객은 해당 없음",
+      "th": "K-Pass ต้องมี ARC และที่อยู่เกาหลี — ไม่เกี่ยวกับนักท่องเที่ยว",
+      "en": "K-Pass needs an ARC and Korean address — not for tourists"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s_tmoney_foreigner_guide",
+      "org": "Tmoney",
+      "title": "Foreigner Guide — How to use the Tmoney card (top-up/refund rules)",
+      "url": "https://pay.tmoney.co.kr/ncs/pct/ugd/ReadFrgnGd.dev",
+      "checkedAt": "2026-12-21",
+      "method": "web_fetch"
+    },
+    {
+      "id": "s_tmoney_travel_card",
+      "org": "Tmoney",
+      "title": "TMONEY TRAVEL CARD (외국인 전용 카드: 4,000원 / Travel Card+ 6,000원)",
+      "url": "https://tmoney.co.kr/aeb/biz/bridge/foreignTravel.dev",
+      "checkedAt": "2026-12-21",
+      "method": "web_search"
+    },
+    {
+      "id": "s_tmoney_climate_guide",
+      "org": "Tmoney",
+      "title": "User Guide (Foreigner) — Climate card (단기권·환불)",
+      "url": "https://pay.tmoney.co.kr/ncs/pct/ugd/ReadClmtAcmpCardFrgnGd.dev",
+      "checkedAt": "2026-12-21",
+      "method": "web_search"
+    },
+    {
+      "id": "s_tmoney_blog_2026",
+      "org": "Tmoney 공식 블로그",
+      "title": "한국 도착 후 대중교통, 이것만 알면 돼요 — 외국인 교통카드 가이드 (2026-08-21)",
+      "url": "https://blog.tmoney.co.kr/%ea%b2%b0%ec%a0%9c%eb%a5%bc-%ea%b0%84%ed%8e%b8%ed%95%98%ea%b2%8c/%ed%8b%b0%eb%a8%b8%eb%8b%88-%ec%b9%b4%eb%93%9c/%ed%95%9c%ea%b5%ad-%eb%8f%84%ec%b0%a9-%ed%9b%84-%eb%8c%80%ec%a4%91%ea%b5%90%ed%86%b5-%ec%9d%b4%ea%b2%83%eb%a7%8c-%ec%95%8c%eb%a9%b4-%eb%90%bc%ec%9a%94-%ec%99%b8%ea%b5%ad%ec%9d%b8-%ea%b5%90/",
+      "checkedAt": "2026-12-21",
+      "method": "web_search"
+    },
+    {
+      "id": "s_wowpass_faq",
+      "org": "WOWPASS (OrangeSquare)",
+      "title": "WOWPASS Frequently Asked Questions (EN) — fees, limits, refund, validity",
+      "url": "https://wowpass.oopy.io/en",
+      "checkedAt": "2026-12-21",
+      "method": "web_fetch"
+    },
+    {
+      "id": "s_wowpass_guide",
+      "org": "WOWPASS",
+      "title": "Pay like a local in Korea — WOWPASS guide",
+      "url": "https://www.wowpass.io/en/guide",
+      "checkedAt": "2026-12-21",
+      "method": "web_search"
+    },
+    {
+      "id": "s_wowpass_service_guide",
+      "org": "WOWPASS",
+      "title": "WOWPASS Service Guide EN (Updated 2025-11-04) — issuance, T-money top-up, T-money refund tiers",
+      "url": "https://wowpass-event.oopy.io/8e7d0b2f-b0ec-41da-bec3-383d89f4345e",
+      "checkedAt": "2026-12-21",
+      "method": "web_search"
+    },
+    {
+      "id": "s_seoul_climate_en",
+      "org": "서울특별시 (English)",
+      "title": "Climate Card — notice on the discontinuation of the 30-day Climate Card & Climate Pass",
+      "url": "https://english.seoul.go.kr/policy/transportation/climate-card/",
+      "checkedAt": "2026-12-21",
+      "method": "web_fetch"
+    },
+    {
+      "id": "s_seoul_climate_short",
+      "org": "서울특별시 교통기획관",
+      "title": "기후동행카드(단기권) 소개 (수정일 2026-12-15) — 권종·이용범위·구매·환불",
+      "url": "https://news.seoul.go.kr/traffic/archives/510651",
+      "checkedAt": "2026-12-21",
+      "method": "web_fetch"
+    },
+    {
+      "id": "s_seoul_climate_foreign_card",
+      "org": "서울특별시",
+      "title": "기후동행카드·일회용 승차권, 현금없이 해외 신용카드로 구매가능해진다 (2026-03-16, 2026-03-17 시행)",
+      "url": "https://news.seoul.go.kr/traffic/archives/516544",
+      "checkedAt": "2026-12-21",
+      "method": "web_search"
+    },
+    {
+      "id": "s_seoul_climate_pass_faq",
+      "org": "서울특별시",
+      "title": "기후동행패스 FAQ (2026-09-01) — 외국인 가입·청년 연령·환급 기준",
+      "url": "https://news.seoul.go.kr/traffic/public/climatecard-faq/faq-climatepass",
+      "checkedAt": "2026-12-21",
+      "method": "web_search"
+    },
+    {
+      "id": "s_seoul_climate_pass_launch",
+      "org": "서울특별시 (English)",
+      "title": "SMG Steps Up Outreach Ahead of “Climate Pass” Launch on September 1 (2026-08-20) — Q&A incl. foreigners & K-Pass",
+      "url": "https://english.seoul.go.kr/smg-steps-up-outreach-ahead-of-climate-pass-launch-on-september-1-encouraging-early-card-conversion/",
+      "checkedAt": "2026-12-21",
+      "method": "web_search"
+    },
+    {
+      "id": "s_seoul_climate_qa",
+      "org": "서울특별시",
+      "title": "기후동행패스 환급 정보 (2026-09-16)",
+      "url": "https://news.seoul.go.kr/traffic/archives/518605",
+      "checkedAt": "2026-12-21",
+      "method": "web_search"
+    },
+    {
+      "id": "s_korea_pass",
+      "org": "국토교통부 대도시권광역교통위원회 · 한국교통안전공단",
+      "title": "Everyone’s Card (구 K-패스) 공식 누리집",
+      "url": "https://korea-pass.kr/",
+      "checkedAt": "2026-12-21",
+      "method": "web_fetch"
+    },
+    {
+      "id": "s_molit_policy_2026",
+      "org": "대한민국 정책브리핑",
+      "title": "대중교통비 할인의 주역 K-패스…'모두의 카드'로 변신 (2026-01-14)",
+      "url": "https://www.korea.kr/news/policyFocusView.do?newsId=148957978&pkgId=49500831",
+      "checkedAt": "2026-12-21",
+      "method": "web_search"
+    },
+    {
+      "id": "s_koreatourismtimes_2026",
+      "org": "한국관광타임즈",
+      "title": "교통비 20% 돌려주는 'Everyone’s Card', 외국인 주민도 가입된다 (2026-11-30)",
+      "url": "https://koreatourismtimes.com/article/2026-11-30/n14",
+      "checkedAt": "2026-12-21",
+      "method": "web_search"
+    },
+    {
+      "id": "s_seoul_fare_subway",
+      "org": "서울특별시 물가정보",
+      "title": "지하철 거리비례제 요금 (일반 1,550원·청소년 900원·어린이 550원·조조 20%)",
+      "url": "https://sftc.seoul.go.kr/seoul/mulga/main/contents.do?menuNo=200021",
+      "checkedAt": "2026-12-21",
+      "method": "web_fetch"
+    },
+    {
+      "id": "s_seoul_fare_bus",
+      "org": "서울특별시 물가정보",
+      "title": "버스 요금 (간·지선 1,500원·순환 1,400원·광역 3,000원·심야 2,500원·마을 1,200원)",
+      "url": "https://sftc.seoul.go.kr/seoul/mulga/main/contents.do?menuNo=200022",
+      "checkedAt": "2026-12-21",
+      "method": "web_search"
+    },
+    {
+      "id": "s_seoul_subway_en",
+      "org": "서울특별시 (English)",
+      "title": "Subway fares (as of 2025-06-28) — card 1,550 / single ride 1,650 / early bird 1,240",
+      "url": "https://english.seoul.go.kr/policy/transportation/modes-of-transport/subway/",
+      "checkedAt": "2026-12-21",
+      "method": "web_search"
+    },
+    {
+      "id": "s_visitseoul_bus",
+      "org": "서울관광재단 VisitSeoul",
+      "title": "서울 시내교통 — 버스 요금·현금없는 버스·하차 태그 (2026-06 기준)",
+      "url": "https://korean.visitseoul.net/getting-around-seoul/1183",
+      "checkedAt": "2026-12-21",
+      "method": "web_search"
+    },
+    {
+      "id": "s_airport_transfers",
+      "org": "DPick",
+      "title": "공항→시내 교통 비교 JSON (2026-12-21) — AREX·리무진·택시 요금 원문",
+      "url": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/data/dpick-airport-transfers-20261221.json",
+      "checkedAt": "2026-12-21",
+      "method": "file"
+    },
+    {
+      "id": "s_lacha_tmoney",
+      "org": "LACHA (2차 자료)",
+      "title": "T-money 카드 구매·충전·환불 총정리 (2026-07-26, 2026-08-19 갱신) — 편의점 환불 한도·모바일 티머니 해외카드 충전",
+      "url": "https://lacha.co.kr/korea-guide/ko/tmoney-charge-refund-foreigner/",
+      "checkedAt": "2026-12-21",
+      "method": "web_search"
+    }
+  ]
+}

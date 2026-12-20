@@ -1,0 +1,2014 @@
+{
+  "schema": "dpick-ranking100-review-template/v1",
+  "kind": "ranking100-review-template",
+  "version": 1,
+  "generatedAt": "2026-12-20T16:15:36Z",
+  "generatedAtKst": "2026-12-21 01:15 KST",
+  "asOfDate": "2026-12-21",
+  "site": "https://dpick.pages.dev",
+  "suggestedPath": "/?tab=ranking (또는 #ranking)",
+  "dataSource": {
+    "url": "https://dpick.pages.dev/data/ranking100.json",
+    "title": "오늘의 쇼핑랭킹100",
+    "date": "2026-12-20",
+    "generatedAt": "2026-12-20T06:49:09Z",
+    "generatedAtKst": "2026-12-20 15:49 KST",
+    "fetchedAtKst": "2026-12-21 01:15 KST",
+    "count": 100,
+    "topN": 10,
+    "note": "가격·리뷰 수·순위는 2026-12-20 15:49 KST 스냅샷이다. 2026-12-21 01:08 KST에 라이브 ranking100.json을 다시 받아 상위 10개가 같은 것을 확인했다. 이후 가격·재고는 변할 수 있다."
+  },
+  "author": "una (@una78) 추가 과제 25 — ranking100 상위 10개 상품 리뷰 요약 표준 템플릿",
+  "purpose": "쇼핑랭킹100 상위 10개 상품에 대해 어떤 상품이든 같은 구조로 리뷰 요약을 쓸 수 있는 표준 템플릿(항목·길이·문구·주의사항·정규식 체크)과, 현재 상위 10개에 바로 적용한 KO/TH/EN 리뷰 초안을 제공한다.",
+  "locales": [
+    "ko",
+    "th",
+    "en"
+  ],
+  "localeOrder": [
+    "ko",
+    "th",
+    "en"
+  ],
+  "targetAudience": "한국 쇼핑랭킹100을 보는 국내 사용자(KO)와 한국어가 어려운 해외 거주자(TH·EN)",
+  "styleGuide": {
+    "tone": {
+      "ko": "과장 없이 사실 중심. \"무조건 최고\" 같은 단정 대신 확인된 수치(가격·리뷰 수·할인율)와 조건을 먼저 쓴다.",
+      "th": "เน้นข้อเท็จจริง ไม่กล่าวอ้างเกินจริง ใช้ตัวเลขที่ตรวจสอบได้ (ราคา จำนวนรีวิว ส่วนลด) และเงื่อนไขก่อน",
+      "en": "Fact-first, never overclaiming. Lead with verifiable figures (price, review count, discount) and conditions."
+    },
+    "lengthLimits": {
+      "oneLiner": {
+        "ko": 60,
+        "th": 110,
+        "en": 110
+      },
+      "prosEach": {
+        "ko": 70,
+        "th": 110,
+        "en": 110
+      },
+      "cautionsEach": {
+        "ko": 80,
+        "th": 120,
+        "en": 120
+      },
+      "checkpointEach": {
+        "ko": 60,
+        "th": 100,
+        "en": 100
+      },
+      "verdict": {
+        "ko": 90,
+        "th": 140,
+        "en": 140
+      }
+    },
+    "counts": {
+      "pros": 3,
+      "cautions": 3,
+      "recommendedFor": "2~3",
+      "notRecommendedFor": "1~2",
+      "checkpoints": 3,
+      "tags": "3~5"
+    },
+    "priceDisplay": {
+      "ko": "11,900원 (원가 24,900원, 52% 할인)",
+      "th": "11,900 วอน (ราคาปกติ 24,900 วอน ลด 52%)",
+      "en": "KRW 11,900 (list KRW 24,900, 52% off)",
+      "rules": [
+        "KRW=วอน(บาท 금지)",
+        "세 언어 모두 숫자·할인율 동일",
+        "최대혜택가·쿠폰가는 조건 병기 시에만 사용"
+      ]
+    },
+    "ratingPolicy": "리뷰 수·순위는 스냅샷 값을 그대로 쓰고, 별점이 데이터에 없으면 별점을 만들어내지 않는다.",
+    "claimPolicy": [
+      "식품·건강기능식품: 질병 예방·치료 효능 표현 금지(식품표시광고법). \"면역력 증진에 도움을 줄 수 있음\" 같은 허용 표현만.",
+      "최상급 표현(\"최고\", \"1위\", \"유일\")은 공식 순위 근거가 있을 때만 쓰고 출처(스냅샷·판매처)를 병기한다.",
+      "효능·성능은 제품 상세의 표시사항 범위에서만 쓰고 추측하지 않는다.",
+      "가격·재고·프로모션은 시점에 따라 변하므로 \"2026-12-20 기준\" 고지를 붙인다."
+    ],
+    "disclosure": {
+      "ko": "이 페이지의 구매 링크는 쿠팡 파트너스·링크프라이스 제휴 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "th": "ลิงก์ซื้อในหน้านี้เป็นส่วนหนึ่งของกิจกรรมพันธมิตร Coupang Partners และ LinkPrice ซึ่งเราอาจได้รับค่าคอมมิชชันจำนวนหนึ่ง",
+      "en": "Purchase links on this page are part of the Coupang Partners and LinkPrice affiliate programs, from which we may receive a commission."
+    }
+  },
+  "reviewTemplate": {
+    "fields": [
+      {
+        "key": "oneLiner",
+        "required": true,
+        "type": "string",
+        "guideline": {
+          "ko": "한 문장 후킹: 무엇을·누구에게·얼마(할인). 숫자는 스냅샷 값.",
+          "th": "ประโยคเดียวดึงดูด: สินค้าอะไร เพื่อใคร ราคาเท่าไร (ส่วนลด)",
+          "en": "One-line hook: what, for whom, how much (discount)."
+        },
+        "example": {
+          "ko": "연말 술자리 다음 날, 한 포로 간편한 숙취해소 스테디셀러 — 52% 할인 11,900원",
+          "th": "ตัวช่วยแก้แฮงค์ซองเดียวหลังปาร์ตี้สิ้นปี — ลด 52% เหลือ 11,900 วอน",
+          "en": "A one-sachet hangover staple for the morning after — 52% off at KRW 11,900"
+        }
+      },
+      {
+        "key": "pros",
+        "required": true,
+        "type": "array<string>[3]",
+        "guideline": {
+          "ko": "확인 가능한 장점 3개: 성분·구성·가격·리뷰·순위. 추측성 찬사 금지.",
+          "th": "จุดดี 3 ข้อที่ตรวจสอบได้: ส่วนผสม ขนาด ราคา รีวิว อันดับ ห้ามชมเกินจริง",
+          "en": "Three verifiable strengths: ingredient, pack, price, reviews, rank."
+        },
+        "example": {
+          "ko": "헛개나무열매 등 숙취해소용 기능 성분 중심의 간편 1포 구성",
+          "th": "สูตรซองเดียวง่าย มีสารผลโฮทูยเนีย",
+          "en": "A single-serve sachet with hangover-oriented ingredients"
+        }
+      },
+      {
+        "key": "cautions",
+        "required": true,
+        "type": "array<string>[3]",
+        "guideline": {
+          "ko": "주의사항 3개: 반드시 포함 — 카테고리 공통 주의(예: 가전 220V·국내전용, 식품 유통기한·원산지, 건강기능식품 의약품 아님). 표기 불일치·조건도 적는다.",
+          "th": "ข้อควรระวัง 3 ข้อ ต้องมีข้อเตือนเฉพาะหมวด (เช่น เครื่องใช้ไฟฟ้า 220V, อาหารวันหมดอายุ, อาหารเสริมไม่ใช่ยา) รวมถึงข้อมูลไม่ตรงกันและเงื่อนไข",
+          "en": "Three cautions, always including category-specific items (220V for electronics, expiry/origin for food, not medicine for supplements) plus label mismatches."
+        },
+        "example": {
+          "ko": "220V 전용(한국형 플러그 C/F) — 110V 지역에서 쓰려면 변압기 필요",
+          "th": "ใช้ไฟ 220V เท่านั้น (ปลั๊กเกาหลี C/F) หากใช้ในประเทศ 110V ต้องมีหม้อแปลง",
+          "en": "220V only (Korean Type C/F plug) — a transformer is needed in 110V countries"
+        }
+      },
+      {
+        "key": "recommendedFor",
+        "required": true,
+        "type": "array<string>[2~3]",
+        "guideline": {
+          "ko": "이 상품이 잘 맞는 사람 2~3명.",
+          "th": "เหมาะกับใคร 2–3 กลุ่ม",
+          "en": "Two or three buyer profiles this suits."
+        },
+        "example": {
+          "ko": "연말 모임·회식이 잦은 직장인",
+          "th": "พนักงานออฟฟิศที่เข้าสังคมสิ้นปีบ่อย",
+          "en": "Office workers with frequent year-end dinners"
+        }
+      },
+      {
+        "key": "notRecommendedFor",
+        "required": false,
+        "type": "array<string>[1~2]",
+        "guideline": {
+          "ko": "맞지 않는 사람 1~2명. 과장 없이.",
+          "th": "ไม่เหมาะกับใคร 1–2 กลุ่ม",
+          "en": "Who it does not suit (1–2)."
+        }
+      },
+      {
+        "key": "checkpoints",
+        "required": true,
+        "type": "array<string>[3]",
+        "guideline": {
+          "ko": "구매 전 확인할 점 3개: 규격·인증·조건·환불·소모품·유통기한 등.",
+          "th": "สิ่งที่ต้องเช็กก่อนซื้อ 3 ข้อ: ขนาด การรับรอง เงื่อนไข คืนสินค้า อะไหล่ วันหมดอายุ",
+          "en": "Three pre-purchase checks: spec, certification, terms, returns, consumables, expiry."
+        }
+      },
+      {
+        "key": "verdict",
+        "required": true,
+        "type": "string",
+        "guideline": {
+          "ko": "한두 문장 결론: 장점과 조건을 함께. 별점·추천 지수는 지어내지 않는다.",
+          "th": "บทสรุป 1–2 ประโยค: จุดดีและเงื่อนไข ห้ามแต่งคะแนน",
+          "en": "One or two sentence verdict with strengths and conditions; never invent ratings."
+        }
+      },
+      {
+        "key": "ctaLabel",
+        "required": true,
+        "type": "string",
+        "guideline": {
+          "ko": "짧은 행동 유도 문구(10자 내외).",
+          "th": "ข้อความชวนคลิกสั้น ๆ",
+          "en": "Short call-to-action label."
+        },
+        "example": {
+          "ko": "👉 최저가·할인 확인하기",
+          "th": "👉 ดูราคาและส่วนลด",
+          "en": "👉 Check price & discount"
+        }
+      }
+    ],
+    "slotNaming": {
+      "pattern": "dpick-rank100-review-{rank}-{lang}",
+      "example": "dpick-rank100-review-01-ko",
+      "note": "리뷰 요약 블록·카드에 붙일 analytics 슬롯(제안). 링크는 기존 ranking100.json의 affiliateUrl(subId=dpick-rank100) 사용."
+    }
+  },
+  "universalCautions": [
+    {
+      "ko": "220V 전용·한국형 플러그(C/F) 여부(가전·충전식 제품)",
+      "th": "ใช้ไฟ 220V และปลั๊กเกาหลี (C/F) หรือไม่ (เครื่องใช้ไฟฟ้า)",
+      "en": "220V and Korean Type C/F plug (electronics)"
+    },
+    {
+      "ko": "국내 정품·국내 A/S 가능 여부(해외직구·병행수입 구분)",
+      "th": "สินค้าทางการเกาหลีและรับบริการหลังการขายในเกาหลีได้หรือไม่",
+      "en": "Official Korean stock and local warranty (vs. grey imports)"
+    },
+    {
+      "ko": "유통기한·소비기한과 보관 방법",
+      "th": "วันหมดอายุและวิธีเก็บรักษา",
+      "en": "Expiry date and storage"
+    },
+    {
+      "ko": "표기 불일치(제목 vs 상세 문구: 겹 수, 매수, 용량)",
+      "th": "ข้อมูลไม่ตรงกัน (ชื่อสินค้า vs รายละเอียด: จำนวนชั้น แผ่น ปริมาณ)",
+      "en": "Title vs detail mismatch (ply, count, volume)"
+    },
+    {
+      "ko": "할인·최대혜택가의 적용 조건(카드·쿠폰·회원·기간)",
+      "th": "เงื่อนไขส่วนลด/ราคาพิเศษสุด (บัตร คูปอง สมาชิก ระยะเวลา)",
+      "en": "Discount/best-price conditions (card, coupon, membership, period)"
+    },
+    {
+      "ko": "가격·재고·리뷰 수는 스냅샷 기준이며 지금과 다를 수 있음",
+      "th": "ราคา สต็อก จำนวนรีวิวเป็นข้อมูล ณ เวลาที่บันทึก อาจต่างจากตอนนี้",
+      "en": "Prices, stock and review counts are snapshot values and may differ now"
+    }
+  ],
+  "categoryTemplates": {
+    "건강기능식품": {
+      "icon": "💊",
+      "label": {
+        "ko": "건강기능식품",
+        "th": "อาหารเสริม",
+        "en": "Health supplements"
+      },
+      "prosTemplates": [
+        {
+          "ko": "기능 성분(예: 비타민C 1,000mg, 헛개나무열매 등)을 앞세운 제품",
+          "th": "มีสารสำคัญเด่น (เช่น วิตามินซี 1,000 มก., ผลโฮทูยเนีย)",
+          "en": "Features a headline active ingredient (e.g. vitamin C 1,000 mg)"
+        },
+        {
+          "ko": "대용량·가성비(1정당 단가, 개월분) 또는 휴대 간편성",
+          "th": "คุ้มค่าแบบปริมาณมาก (ราคาต่อเม็ด/จำนวนเดือน) หรือพกพาสะดวก",
+          "en": "Great volume value (price per tablet / months of supply) or easy portability"
+        },
+        {
+          "ko": "리뷰 수·판매 순위가 확인된 스테디셀러",
+          "th": "สินค้าขายดีที่มีจำนวนรีวิวและอันดับขายยืนยันได้",
+          "en": "A proven best-seller with a verifiable review count and sales rank"
+        }
+      ],
+      "cautionsTemplates": [
+        {
+          "ko": "질병의 예방·치료를 위한 의약품이 아니다 — 효능을 단정하지 않는다",
+          "th": "ไม่ใช่ยาสำหรับป้องกันหรือรักษาโรค — ห้ามกล่าวอ้างสรรพคุณเกินจริง",
+          "en": "Not a medicine for preventing or treating disease — never overstate benefits"
+        },
+        {
+          "ko": "1일 섭취량과 과다섭취 시 주의(설사·위장장애 등)를 확인",
+          "th": "ตรวจสอบปริมาณต่อวันและคำเตือนการกินเกิน (ท้องเสีย กระเพาะอาหาร)",
+          "en": "Check the daily dose and warnings for excess intake (diarrhea, stomach upset)"
+        },
+        {
+          "ko": "임산부·수유부·질환자·복용 중인 약이 있으면 전문가와 상담",
+          "th": "หญิงตั้งครรภ์·ให้นมบุตร ผู้มีโรคประจำตัวหรือกินยาอยู่ ควรปรึกษาแพทย์",
+          "en": "Pregnant/nursing people, patients, or those on medication should consult a professional"
+        }
+      ],
+      "checkpoints": [
+        {
+          "ko": "식품의약품안전처 건강기능식품 인증 마크·표시 확인",
+          "th": "ตรวจเครื่องหมายรับรองอาหารเสริมจากกระทรวงความปลอดภัยอาหารและยา (MFDS)",
+          "en": "Check the Korean MFDS health-functional-food mark"
+        },
+        {
+          "ko": "1일 섭취량·영양성분표·알레르기 유발 성분",
+          "th": "ปริมาณต่อวัน ตารางโภชนาการ และสารก่อภูมิแพ้",
+          "en": "Daily dose, nutrition facts, allergens"
+        },
+        {
+          "ko": "유통기한(대용량은 소비 기간 내 먹을 수 있는지)",
+          "th": "วันหมดอายุ (สินค้าขนาดใหญ่กินทันหรือไม่)",
+          "en": "Expiration date (can you finish a bulk pack in time?)"
+        }
+      ],
+      "disclaimer": {
+        "ko": "건강기능식품은 질병의 예방·치료를 위한 의약품이 아닙니다. 섭취 전 제품 표시사항과 전문가 안내를 확인하세요.",
+        "th": "อาหารเสริมไม่ใช่ยาสำหรับป้องกันหรือรักษาโรค โปรดอ่านฉลากและปรึกษาผู้เชี่ยวชาญก่อนบริโภค",
+        "en": "Health supplements are not medicines for preventing or treating disease. Read the label and consult a professional before use."
+      }
+    },
+    "식품": {
+      "icon": "🍲",
+      "label": {
+        "ko": "식품",
+        "th": "อาหาร",
+        "en": "Food"
+      },
+      "prosTemplates": [
+        {
+          "ko": "개당·100g당 단가가 낮은 대용량 구성",
+          "th": "แพ็กใหญ่ที่ราคาต่อชิ้น/ต่อ 100 กรัมถูก",
+          "en": "Bulk pack with a low price per unit / per 100 g"
+        },
+        {
+          "ko": "제철·베스트셀러 순위가 확인된 신선식품",
+          "th": "สินค้าตามฤดูกาลหรืออันดับขายดีที่ตรวจสอบได้",
+          "en": "In-season or best-seller-ranked fresh food"
+        },
+        {
+          "ko": "간편 조리·소포장으로 보관과 식사가 쉬움",
+          "th": "ปรุงง่าย แบ่งซองเล็ก เก็บและทานสะดวก",
+          "en": "Easy to cook and store in small packs"
+        }
+      ],
+      "cautionsTemplates": [
+        {
+          "ko": "생과·신선식품은 개체차(당도·크기·익음)가 있을 수 있다",
+          "th": "ผัก/ผลไม้สดอาจมีรสหวาน ขนาด และความสุกต่างกันในแต่ละชิ้น",
+          "en": "Fresh produce varies in sweetness, size and ripeness"
+        },
+        {
+          "ko": "유통기한·소비기한과 보관 방법(냉장·냉동)을 확인",
+          "th": "ตรวจวันหมดอายุและวิธีเก็บ (แช่เย็น/แช่แข็ง)",
+          "en": "Check expiry dates and storage (chilled/frozen)"
+        },
+        {
+          "ko": "매운맛·알레르기·원산지 등 취향과 건강 조건을 확인",
+          "th": "ตรวจระดับความเผ็ด สารก่อภูมิแพ้ และแหล่งผลิต",
+          "en": "Check spice level, allergens and origin"
+        }
+      ],
+      "checkpoints": [
+        {
+          "ko": "원산지·등급·중량 표시(박스/팩 수)",
+          "th": "แหล่งผลิต เกรด และน้ำหนัก (จำนวนกล่อง/ซอง)",
+          "en": "Origin, grade and weight (boxes/packs)"
+        },
+        {
+          "ko": "배송 온도·파손 보상·하자 교환 정책",
+          "th": "อุณหภูมิขนส่ง และนโยบายชดเชยความเสียหาย",
+          "en": "Shipping temperature and damage/return policy"
+        },
+        {
+          "ko": "리뷰 노출 여부(리뷰 수가 없는 상품은 후기 확인)",
+          "th": "มีรีวิวหรือไม่ (ถ้าไม่มีให้ตรวจรีวิว)",
+          "en": "Whether reviews are shown (check reviews if none)"
+        }
+      ],
+      "disclaimer": {
+        "ko": "가격·재고·유통기한은 판매처와 시점에 따라 달라집니다. 주문 전 상세 페이지를 확인하세요.",
+        "th": "ราคา สต็อก และวันหมดอายุเปลี่ยนแปลงได้ตามผู้ขายและเวลา โปรดตรวจหน้ารายละเอียดก่อนสั่งซื้อ",
+        "en": "Prices, stock and expiry dates vary by seller and time. Check the product page before ordering."
+      }
+    },
+    "가전·디지털": {
+      "icon": "🔌",
+      "label": {
+        "ko": "가전·디지털",
+        "th": "เครื่องใช้ไฟฟ้า·ดิจิทัล",
+        "en": "Electronics & appliances"
+      },
+      "prosTemplates": [
+        {
+          "ko": "BLDC 모터·노이즈캔슬링 등 핵심 사양이 확인됨",
+          "th": "มีสเปกหลักที่ตรวจสอบได้ เช่น มอเตอร์ BLDC หรือระบบตัดเสียงรบกวน",
+          "en": "Verified core specs such as a BLDC motor or noise cancelling"
+        },
+        {
+          "ko": "리뷰 수가 많아 사용 경험을 비교하기 쉽다",
+          "th": "มีรีวิวมาก ช่วยเปรียบเทียบประสบการณ์ใช้งานได้",
+          "en": "Lots of reviews to compare real-world use"
+        },
+        {
+          "ko": "국내 정품·모델 번호가 표기돼 A/S 조건을 확인할 수 있다",
+          "th": "ระบุรุ่นและสินค้าตัวแทนอย่างเป็นทางการในเกาหลี จึงตรวจสอบการรับประกันได้",
+          "en": "Official Korean model number listed, so warranty terms can be checked"
+        }
+      ],
+      "cautionsTemplates": [
+        {
+          "ko": "220V 전용(한국형 플러그 C/F) — 110V 지역에서 쓰려면 변압기 필요",
+          "th": "ใช้ไฟ 220V เท่านั้น (ปลั๊กเกาหลี C/F) หากใช้ในประเทศ 110V ต้องมีหม้อแปลง",
+          "en": "220V only (Korean Type C/F plug) — a step-up transformer is needed in 110V countries"
+        },
+        {
+          "ko": "배터리 사용시간·흡입력·무게 등 실사용 조건은 모드에 따라 다르다",
+          "th": "เวลาแบตเตอรี่ แรงดูด น้ำหนัก แตกต่างตามโหมดการใช้งาน",
+          "en": "Battery life, suction and weight vary by mode"
+        },
+        {
+          "ko": "국내 A/S·정품 등록·보증 기간과 소모품 가격을 확인",
+          "th": "ตรวจการรับประกันในเกาหลี การลงทะเบียนสินค้าแท้ และราคาอะไหล่",
+          "en": "Check Korean warranty, genuine registration and consumable prices"
+        }
+      ],
+      "checkpoints": [
+        {
+          "ko": "220V·60Hz·플러그 타입(C/F)과 변압기 필요 여부",
+          "th": "220V · 60Hz · ประเภทปลั๊ก (C/F) และความจำเป็นของหม้อแปลง",
+          "en": "220V · 60Hz · plug type (C/F) and transformer needs"
+        },
+        {
+          "ko": "국내 정품 모델 번호(예: MKFT4KH/A)·KC 인증·A/S 가능 여부",
+          "th": "รุ่นทางการในเกาหลี (เช่น MKFT4KH/A) เครื่องหมาย KC และบริการหลังการขาย",
+          "en": "Korean model number (e.g. MKFT4KH/A), KC mark and service availability"
+        },
+        {
+          "ko": "구성품·배송비·초기 불량 교환 기한",
+          "th": "อุปกรณ์ในกล่อง ค่าขนส่ง และกำหนดเปลี่ยนสินค้าเสียตั้งแต่แรก",
+          "en": "In-box items, shipping and DOA exchange window"
+        }
+      ],
+      "disclaimer": {
+        "ko": "전압(220V)과 인증 정보는 구매 전 상세 페이지에서 다시 확인하세요. 해외 직구·병행수입 제품은 A/S가 다를 수 있습니다.",
+        "th": "โปรดตรวจแรงดันไฟ (220V) และการรับรองอีกครั้งหน้ารายละเอียดก่อนซื้อ สินค้านำเข้าหรือซื้อผ่านตัวแทนอาจได้บริการหลังการขายต่างออกไป",
+        "en": "Re-check voltage (220V) and certification on the product page. Grey-import or overseas purchases may have different warranty terms."
+      }
+    },
+    "패션·잡화": {
+      "icon": "👟",
+      "label": {
+        "ko": "패션·잡화",
+        "th": "แฟชั่น·เครื่องแต่งกาย",
+        "en": "Fashion & accessories"
+      },
+      "prosTemplates": [
+        {
+          "ko": "브랜드 제품을 50% 안팎 할인·혜택가로 구매 가능",
+          "th": "สินค้าแบรนด์ลดราคาราว 50% หรือได้ราคาพิเศษ",
+          "en": "Brand item at around 50% off or a special price"
+        },
+        {
+          "ko": "겨울용 패딩·방한 소재 등 계절 기능성",
+          "th": "วัสดุกันหนาว เช่น แผ่นรองกันหนาว สำหรับฤดูหนาว",
+          "en": "Seasonal function such as padded winter material"
+        },
+        {
+          "ko": "베스트 순위·리뷰로 착용 후기를 참고할 수 있다",
+          "th": "มีอันดับขายดีและรีวิวให้ดูประสบการณ์การสวมใส่",
+          "en": "Best-seller rank and reviews show how it wears"
+        }
+      ],
+      "cautionsTemplates": [
+        {
+          "ko": "사이즈는 브랜드·품목마다 달라 실측 사이즈표를 확인",
+          "th": "ขนาดต่างตามแบรนด์และรุ่น ควรตรวจตารางขนาดจริง",
+          "en": "Sizing varies by brand and item — check the actual size chart"
+        },
+        {
+          "ko": "최대혜택가는 카드·쿠폰·회원 조건이 붙을 수 있다",
+          "th": "ราคาพิเศษสูงสุดอาจต้องใช้บัตร/คูปอง/สมาชิก",
+          "en": "The best price may require a card, coupon or membership"
+        },
+        {
+          "ko": "색상·재질은 화면과 실물이 다를 수 있고, 교환·반품 기한을 확인",
+          "th": "สีและวัสดุอาจต่างจากภาพ และควรตรวจกำหนดเปลี่ยน/คืน",
+          "en": "Color and material may differ from the screen; check return windows"
+        }
+      ],
+      "checkpoints": [
+        {
+          "ko": "실측 사이즈(발 길이·발볼, 한국 호칭과 비교)",
+          "th": "ขนาดจริง (ความยาวเท้า ความกว้าง) เทียบขนาดเกาหลี",
+          "en": "Actual measurements (foot length/width vs Korean sizing)"
+        },
+        {
+          "ko": "최대혜택가 적용 조건과 최종 결제 금액",
+          "th": "เงื่อนไขราคาพิเศษและยอดชำระสุดท้าย",
+          "en": "Conditions for the best price and final checkout total"
+        },
+        {
+          "ko": "교환·반품 기한과 사은품·쿠폰 중복 여부",
+          "th": "กำหนดเปลี่ยน/คืน และการซ้อนทับของของแถม/คูปอง",
+          "en": "Return window and whether gifts/coupons stack"
+        }
+      ],
+      "disclaimer": {
+        "ko": "사이즈·색상·혜택가는 판매처와 시점에 따라 달라집니다. 결제 화면에서 최종 금액과 조건을 확인하세요.",
+        "th": "ขนาด สี และราคาพิเศษขึ้นกับผู้ขายและเวลา โปรดตรวจยอดและเงื่อนไขสุดท้ายที่หน้าชำระเงิน",
+        "en": "Sizing, color and promotional prices vary by seller and time. Confirm the final amount and conditions at checkout."
+      }
+    },
+    "생활용품": {
+      "icon": "🧻",
+      "label": {
+        "ko": "생활용품",
+        "th": "ของใช้ในบ้าน",
+        "en": "Household goods"
+      },
+      "prosTemplates": [
+        {
+          "ko": "롤·매수·길이가 표기된 대용량 구성으로 단가가 낮다",
+          "th": "แพ็กใหญ่ แจ้งจำนวนม้วน/แผ่น/ความยาว ราคาต่อหน่วยถูก",
+          "en": "Bulk pack with roll/sheet/length counts at a low unit price"
+        },
+        {
+          "ko": "리뷰 수가 쌓여 품질·두께를 가늠할 수 있다",
+          "th": "มีรีวิวมากพอให้ประเมินคุณภาพและความหนา",
+          "en": "Enough reviews to judge quality and thickness"
+        },
+        {
+          "ko": "가정·업소 비축용으로 배송 간편",
+          "th": "เหมาะกับตุนใช้ที่บ้าน/ร้าน ค่าส่งสะดวก",
+          "en": "Handy to stock up for home or business"
+        }
+      ],
+      "cautionsTemplates": [
+        {
+          "ko": "제목과 상세 문구의 겹 수·매수가 다르면 구매 전 확인(표기 불일치)",
+          "th": "หากชื่อสินค้ากับรายละเอียดระบุจำนวนชั้น/แผ่นไม่ตรงกัน ให้ตรวจก่อนซื้อ",
+          "en": "If title and detail text disagree on ply or sheet count, verify before buying"
+        },
+        {
+          "ko": "점보롤은 일반 롤보다 좁거나 거칠 수 있고 보관 공간이 필요",
+          "th": "ม้วนจัมโบ้แคบหรือหยาบกว่าม้วนทั่วไป และต้องมีที่เก็บ",
+          "en": "Jumbo rolls can be narrower/rougher and need storage space"
+        },
+        {
+          "ko": "KC 안전인증·형광증백제 등 표시사항 확인",
+          "th": "ตรวจเครื่องหมาย KC และสารเรืองแสง",
+          "en": "Check KC safety mark and optical brightener details"
+        }
+      ],
+      "checkpoints": [
+        {
+          "ko": "겹 수·길이(m)·롤 수·총 중량",
+          "th": "จำนวนชั้น ความยาว (ม.) จำนวนม้วน น้ำหนักรวม",
+          "en": "Ply, length (m), roll count, total weight"
+        },
+        {
+          "ko": "배송 부피·박스 파손·교환 정책",
+          "th": "ขนาดขนส่ง ความเสียหายของกล่อง และนโยบายเปลี่ยน",
+          "en": "Shipping size, box damage and exchange policy"
+        },
+        {
+          "ko": "리뷰의 두께·먼지·가격 비교",
+          "th": "รีวิวเรื่องความหนา ฝุ่น และเปรียบเทียบราคา",
+          "en": "Reviews on thickness, dust and price comparison"
+        }
+      ],
+      "disclaimer": {
+        "ko": "용량·규격은 제조사 사정으로 달라질 수 있습니다. 상세 페이지의 표시사항을 확인하세요.",
+        "th": "ปริมาณและขนาดอาจเปลี่ยนตามผู้ผลิต โปรดตรวจฉลากในหน้ารายละเอียด",
+        "en": "Capacity and specification may change by manufacturer. Check the label on the product page."
+      }
+    }
+  },
+  "products": [
+    {
+      "rank": 1,
+      "id": "coupang-5966115058",
+      "title": "상쾌환 숙취해소제, 30g, 1개",
+      "store": "쿠팡",
+      "storeKey": "coupang",
+      "productId": "5966115058",
+      "category": "건강기능식품",
+      "snapshot": {
+        "priceKrw": 11900,
+        "originalPriceKrw": 24900,
+        "discountPct": 52,
+        "benefitPriceKrw": null,
+        "reviews": 18389,
+        "shipping": "로켓배송",
+        "sourceLabel": "쿠팡 판매량 베스트 7위",
+        "sourceRank": 7,
+        "point": "연말 술자리 다음 날, 물 한 잔과 함께 한 포로 끝내는 52% 할인 숙취해소 스테디셀러",
+        "image": "/assets/img/shop/dpick-shop-20261220-01-happyhwan.png",
+        "productUrl": "https://www.coupang.com/vp/products/5966115058",
+        "affiliateUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF0827620&pageKey=5966115058&subId=dpick-rank100",
+        "articleId": "dpick-shop-20261220-01-happyhwan",
+        "snapshotDate": "2026-12-20"
+      },
+      "disclosure": {
+        "ko": "이 페이지의 구매 링크는 쿠팡 파트너스·링크프라이스 제휴 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+        "th": "ลิงก์ซื้อในหน้านี้เป็นส่วนหนึ่งของกิจกรรมพันธมิตร Coupang Partners และ LinkPrice ซึ่งเราอาจได้รับค่าคอมมิชชันจำนวนหนึ่ง",
+        "en": "Purchase links on this page are part of the Coupang Partners and LinkPrice affiliate programs, from which we may receive a commission."
+      },
+      "review": {
+        "oneLiner": {
+          "ko": "연말 술자리 다음 날, 한 포로 간편한 숙취해소 스테디셀러 — 52% 할인 11,900원",
+          "th": "ตัวช่วยแก้แฮงค์แบบซองเดียว สินค้าขายดีหน้าเทศกาลปาร์ตี้สิ้นปี — ลด 52% เหลือ 11,900 วอน",
+          "en": "A hangover-relief staple in one sachet for the morning after — 52% off at KRW 11,900"
+        },
+        "pros": [
+          {
+            "ko": "헛개나무열매 등 숙취해소용 기능 성분 중심의 간편 1포 구성",
+            "th": "สูตรซองเดียวง่าย มีสารอย่างผลโฮทูยเนียที่นิยมใช้แก้แฮงค์",
+            "en": "A convenient single-serve sachet with hangover-oriented ingredients such as oriental raisin tree fruit"
+          },
+          {
+            "ko": "리뷰 1.8만 개가 쌓인 쿠팡 판매량 베스트 스테디셀러",
+            "th": "สินค้าขายดีอันดับต้น ๆ ของ Coupang มียอดรีวิวกว่า 18,000 รายการ",
+            "en": "A Coupang best-seller with over 18,000 reviews"
+          },
+          {
+            "ko": "52% 할인으로 한 상자 11,900원 — 연말 모임 시즌 부담이 적다",
+            "th": "ลด 52% เหลือ 11,900 วอนต่อกล่อง เหมาะกับช่วงงานเลี้ยงสิ้นปี",
+            "en": "52% off at KRW 11,900 a box — easy on the budget for year-end gatherings"
+          }
+        ],
+        "cautions": [
+          {
+            "ko": "질병의 예방·치료를 위한 의약품이 아니다 — 숙취 예방은 음주량 조절이 우선",
+            "th": "ไม่ใช่ยาสำหรับป้องกันหรือรักษาโรค การลดปริมาณแอลกอฮอล์สำคัญที่สุด",
+            "en": "Not a medicine; cutting down on alcohol is still the best prevention"
+          },
+          {
+            "ko": "임산부·수유부, 간질환 등 질환자, 복용 중인 약이 있으면 성분을 확인하고 전문가와 상담",
+            "th": "หญิงตั้งครรภ์/ให้นมบุตร ผู้มีโรคตับหรือโรคประจำตัว และผู้กินยาอยู่ ควรตรวจส่วนผสมและปรึกษาแพทย์",
+            "en": "Pregnant/nursing people, those with liver disease or on medication should check ingredients and consult a professional"
+          },
+          {
+            "ko": "음주 후 운전·작업은 금지. 개인차가 크므로 효능을 단정하지 않는다",
+            "th": "ห้ามขับรถหรือทำงานหลังดื่มแอลกอฮอล์ ผลลัพธ์ต่างกันในแต่ละคน",
+            "en": "Never drive or work after drinking; results vary by person"
+          }
+        ],
+        "recommendedFor": [
+          {
+            "ko": "연말 모임·회식이 잦은 직장인",
+            "th": "พนักงานออฟฟิศที่ต้องเข้าสังคมช่วงสิ้นปีบ่อย",
+            "en": "Office workers with frequent year-end dinners"
+          },
+          {
+            "ko": "상비약처럼 숙취해소제를 준비해 두려는 가정",
+            "th": "ครอบครัวที่อยากเตรียมตัวช่วยแก้แฮงค์ติดบ้านไว้",
+            "en": "Households keeping a hangover remedy on hand"
+          },
+          {
+            "ko": "선물·비축용으로 가격 좋은 스테디셀러를 찾는 사람",
+            "th": "ผู้มองหาสินค้าขายดีราคาดีไว้ให้หรือตุน",
+            "en": "Anyone wanting a proven best-seller at a good price"
+          }
+        ],
+        "notRecommendedFor": [
+          {
+            "ko": "숙취해소를 의약품 효능으로 기대하는 사람",
+            "th": "ผู้คาดหวังผลแบบยาในการรักษาแฮงค์",
+            "en": "Anyone expecting a medicinal cure"
+          },
+          {
+            "ko": "알코올 분해 성분에 알레르기가 있는 사람",
+            "th": "ผู้แพ้ส่วนผสมในสูตร",
+            "en": "Anyone allergic to its ingredients"
+          }
+        ],
+        "checkpoints": [
+          {
+            "ko": "유통기한과 개별 포장 파손 여부",
+            "th": "วันหมดอายุและซองแต่ละซองไม่ชำรุด",
+            "en": "Expiration date and individual sachet integrity"
+          },
+          {
+            "ko": "1일 섭취량과 주의 성분(헛개나무열매 등) 표시",
+            "th": "ปริมาณต่อวันและคำเตือนสารส่วนผสม",
+            "en": "Daily dose and ingredient warnings"
+          },
+          {
+            "ko": "로켓배송 여부와 52% 할인 종료 시점",
+            "th": "การจัดส่งแบบ Rocket และวันสิ้นสุดส่วนลด 52%",
+            "en": "Rocket delivery and when the 52% discount ends"
+          }
+        ],
+        "verdict": {
+          "ko": "가격과 리뷰 수 모두 검증된 무난한 선택. 다만 의약품이 아니므로 음주량 조절이 먼저다.",
+          "th": "ตัวเลือกที่ปลอดภัยทั้งราคาและจำนวนรีวิว แต่ไม่ใช่ยา จึงควรควบคุมปริมาณการดื่มก่อน",
+          "en": "A safe pick on both price and review volume — but it is not medicine, so drinking less comes first."
+        },
+        "categoryDisclaimer": {
+          "ko": "건강기능식품은 질병의 예방·치료를 위한 의약품이 아닙니다. 섭취 전 제품 표시사항과 전문가 안내를 확인하세요.",
+          "th": "อาหารเสริมไม่ใช่ยาสำหรับป้องกันหรือรักษาโรค โปรดอ่านฉลากและปรึกษาผู้เชี่ยวชาญก่อนบริโภค",
+          "en": "Health supplements are not medicines for preventing or treating disease. Read the label and consult a professional before use."
+        },
+        "tags": [
+          "숙취해소",
+          "연말모임",
+          "건강기능식품",
+          "쿠팡베스트"
+        ],
+        "ctaLabel": {
+          "ko": "👉 최저가·할인 확인하기",
+          "th": "👉 ดูราคาและส่วนลด",
+          "en": "👉 Check price & discount"
+        },
+        "reviewStatus": "template_filled_2026-12-21"
+      }
+    },
+    {
+      "rank": 2,
+      "id": "coupang-7767517429",
+      "title": "제누 스테비아 단백질 커피믹스 오리지널, 9.8g, 100개입, 1개",
+      "store": "쿠팡",
+      "storeKey": "coupang",
+      "productId": "7767517429",
+      "category": "식품",
+      "snapshot": {
+        "priceKrw": 33830,
+        "originalPriceKrw": 69900,
+        "discountPct": 51,
+        "benefitPriceKrw": null,
+        "reviews": 13457,
+        "shipping": "로켓배송",
+        "sourceLabel": "쿠팡 판매량 베스트 12위",
+        "sourceRank": 12,
+        "point": "설탕 대신 스테비아·단백질로 채운 커피믹스 100개입 — 하루 두 잔 기준 50일, 51% 할인",
+        "image": "/assets/img/shop/dpick-shop-20261220-02-zenu-coffee.png",
+        "productUrl": "https://www.coupang.com/vp/products/7767517429",
+        "affiliateUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF0827620&pageKey=7767517429&subId=dpick-rank100",
+        "articleId": "dpick-shop-20261220-02-zenu-coffee",
+        "snapshotDate": "2026-12-20"
+      },
+      "disclosure": {
+        "ko": "이 페이지의 구매 링크는 쿠팡 파트너스·링크프라이스 제휴 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+        "th": "ลิงก์ซื้อในหน้านี้เป็นส่วนหนึ่งของกิจกรรมพันธมิตร Coupang Partners และ LinkPrice ซึ่งเราอาจได้รับค่าคอมมิชชันจำนวนหนึ่ง",
+        "en": "Purchase links on this page are part of the Coupang Partners and LinkPrice affiliate programs, from which we may receive a commission."
+      },
+      "review": {
+        "oneLiner": {
+          "ko": "설탕 대신 스테비아·단백질, 100개입 33,830원 — 하루 두 잔이면 50일",
+          "th": "สเตเวียและโปรตีนแทนน้ำตาล 100 ซอง 33,830 วอน — วันละ 2 แก้วดื่มได้ 50 วัน",
+          "en": "Stevia and protein instead of sugar — 100 sticks for KRW 33,830 (50 days at two cups a day)"
+        },
+        "pros": [
+          {
+            "ko": "설탕 대신 스테비아 감미료로 단맛을 낸 커피믹스",
+            "th": "กาแฟผสมที่หวานด้วยสเตเวียแทนน้ำตาล",
+            "en": "Coffee mix sweetened with stevia instead of sugar"
+          },
+          {
+            "ko": "단백질을 더한 구성으로 식단 관리 중에도 선택지가 된다",
+            "th": "มีโปรตีนเสริม เหมาะกับคนดูแลอาหาร",
+            "en": "Added protein makes it an option while watching your diet"
+          },
+          {
+            "ko": "100개입 대용량, 개당 약 338원꼴로 단가가 낮다",
+            "th": "100 ซอง แพ็กใหญ่ เฉลี่ยประมาณ 338 วอนต่อซอง",
+            "en": "Bulk 100 sticks at about KRW 338 each"
+          }
+        ],
+        "cautions": [
+          {
+            "ko": "스테비아 특유의 뒷맛·단맛 호불호가 갈릴 수 있다",
+            "th": "รสหวานและรสตามของสเตเวียอาจถูกใจหรือไม่ถูกใจแล้วแต่คน",
+            "en": "Stevia’s aftertaste divides opinion"
+          },
+          {
+            "ko": "단백질 함량은 1잔 기준 소량일 수 있어 영양정보표를 확인",
+            "th": "โปรตีนต่อแก้วอาจน้อย ควรตรวจตารางโภชนาการ",
+            "en": "Protein per cup may be small — check the nutrition facts"
+          },
+          {
+            "ko": "100개입은 개봉 후 흡습될 수 있어 밀봉 보관",
+            "th": "แบบ 100 ซองเปิดแล้วอาจชื้น ควรปิดผนึกให้มิดชิด",
+            "en": "A 100-stick box can absorb moisture once opened — reseal tightly"
+          }
+        ],
+        "recommendedFor": [
+          {
+            "ko": "설탕 섭취를 줄이려는 커피 애호가",
+            "th": "คนรักกาแฟที่อยากลดน้ำตาล",
+            "en": "Coffee lovers cutting back on sugar"
+          },
+          {
+            "ko": "사무실·집에서 커피믹스를 꾸준히 마시는 사람",
+            "th": "คนที่ดื่มกาแฟผสมเป็นประจำที่บ้านหรือที่ทำงาน",
+            "en": "People who drink coffee mix daily at home or work"
+          },
+          {
+            "ko": "간식·커피도 당류를 신경 쓰는 식단 관리자",
+            "th": "คนควบคุมอาหารที่ใส่ใจน้ำตาลในกาแฟ",
+            "en": "Dieters mindful of sugar in drinks"
+          }
+        ],
+        "notRecommendedFor": [
+          {
+            "ko": "설탕 커피믹스의 진한 단맛을 그대로 원하는 사람",
+            "th": "คนที่ต้องการความหวานแบบกาแฟผสมน้ำตาลเต็มสูตร",
+            "en": "Anyone wanting the full sugary coffee-mix taste"
+          },
+          {
+            "ko": "스테비아 맛에 민감한 사람",
+            "th": "คนไวต่อรสสเตเวีย",
+            "en": "People sensitive to stevia taste"
+          }
+        ],
+        "checkpoints": [
+          {
+            "ko": "1개입 단백질·당류 함량",
+            "th": "ปริมาณโปรตีนและน้ำตาลต่อซอง",
+            "en": "Protein and sugar per stick"
+          },
+          {
+            "ko": "유통기한(100개입 소비 속도)",
+            "th": "วันหมดอายุ (ความเร็วในการดื่ม 100 ซอง)",
+            "en": "Expiry date vs. how fast you finish 100 sticks"
+          },
+          {
+            "ko": "개별 포장 파손·흡습 여부",
+            "th": "ซองชำรุดหรือชื้นหรือไม่",
+            "en": "Sachet damage or moisture"
+          }
+        ],
+        "verdict": {
+          "ko": "설탕 커피믹스를 바꾸려는 사람에게 가성비 좋은 100개입. 영양성분표에서 단백질·당류를 직접 확인할 것.",
+          "th": "คุ้มค่าสำหรับคนอยากเปลี่ยนจากกาแฟผสมน้ำตาล 100 ซอง ควรดูโปรตีนและน้ำตาลในตารางโภชนาการเอง",
+          "en": "Good value 100-pack for switching off sugary coffee mix. Check protein and sugar on the label yourself."
+        },
+        "categoryDisclaimer": {
+          "ko": "가격·재고·유통기한은 판매처와 시점에 따라 달라집니다. 주문 전 상세 페이지를 확인하세요.",
+          "th": "ราคา สต็อก และวันหมดอายุเปลี่ยนแปลงได้ตามผู้ขายและเวลา โปรดตรวจหน้ารายละเอียดก่อนสั่งซื้อ",
+          "en": "Prices, stock and expiry dates vary by seller and time. Check the product page before ordering."
+        },
+        "tags": [
+          "커피믹스",
+          "스테비아",
+          "단백질",
+          "대용량"
+        ],
+        "ctaLabel": {
+          "ko": "👉 최저가·할인 확인하기",
+          "th": "👉 ดูราคาและส่วนลด",
+          "en": "👉 Check price & discount"
+        },
+        "reviewStatus": "template_filled_2026-12-21"
+      }
+    },
+    {
+      "rank": 3,
+      "id": "emart-1000570040981",
+      "title": "파머스픽 당도선별 감귤 3kg/박스",
+      "store": "이마트몰",
+      "storeKey": "emart",
+      "productId": "1000570040981",
+      "category": "식품",
+      "snapshot": {
+        "priceKrw": 8980,
+        "originalPriceKrw": 15980,
+        "discountPct": 43,
+        "benefitPriceKrw": null,
+        "reviews": null,
+        "shipping": null,
+        "sourceLabel": "이마트몰 베스트 1위",
+        "sourceRank": 1,
+        "point": "이마트몰 베스트 1위 감귤 — 3kg에 8,980원, 43% 할인으로 오늘 제철 그대로",
+        "image": "/assets/img/shop/dpick-shop-20261220-03-emart-tangerine.png",
+        "productUrl": "https://emart.ssg.com/item/itemView.ssg?itemId=1000570040981&siteNo=6001&salestrNo=2037",
+        "affiliateUrl": "https://click.linkprice.com/click.php?m=emart&a=A100712538&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Femart.ssg.com%2Fitem%2FitemView.ssg%3FitemId%3D1000570040981%26siteNo%3D6001%26salestrNo%3D2037",
+        "articleId": "dpick-shop-20261220-03-emart-tangerine",
+        "snapshotDate": "2026-12-20"
+      },
+      "disclosure": {
+        "ko": "이 페이지의 구매 링크는 쿠팡 파트너스·링크프라이스 제휴 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+        "th": "ลิงก์ซื้อในหน้านี้เป็นส่วนหนึ่งของกิจกรรมพันธมิตร Coupang Partners และ LinkPrice ซึ่งเราอาจได้รับค่าคอมมิชชันจำนวนหนึ่ง",
+        "en": "Purchase links on this page are part of the Coupang Partners and LinkPrice affiliate programs, from which we may receive a commission."
+      },
+      "review": {
+        "oneLiner": {
+          "ko": "이마트몰 베스트 1위 제철 감귤, 3kg 8,980원 — 43% 할인",
+          "th": "ส้มในฤดูกาลอันดับ 1 ของ Emart Mall 3 กก. 8,980 วอน — ลด 43%",
+          "en": "No.1 in-season tangerines at Emart Mall — 3 kg for KRW 8,980 (43% off)"
+        },
+        "pros": [
+          {
+            "ko": "3kg 박스 8,980원으로 제철 과일 가성비가 좋다",
+            "th": "กล่อง 3 กก. 8,980 วอน คุ้มสำหรับผลไม้ตามฤดูกาล",
+            "en": "Good value: a 3 kg box for KRW 8,980"
+          },
+          {
+            "ko": "당도선별 표기 제품, 겨울 제철 감귤",
+            "th": "ระบุคัดความหวาน ส้มฤดูหนาวตามฤดูกาล",
+            "en": "Sweetness-selected winter tangerines"
+          },
+          {
+            "ko": "이마트몰 베스트 1위로 수요가 확인된다",
+            "th": "อันดับ 1 ขายดีของ Emart Mall",
+            "en": "No.1 best-seller at Emart Mall"
+          }
+        ],
+        "cautions": [
+          {
+            "ko": "생과라 당도·크기·껍질 상태가 개체마다 다를 수 있다",
+            "th": "ผลไม้สดอาจต่างกันเรื่องความหวาน ขนาด และเปลือก",
+            "en": "Fresh fruit varies in sweetness, size and peel"
+          },
+          {
+            "ko": "배송 중 압상·신선도 문제가 생길 수 있어 하자 보상 정책 확인",
+            "th": "อาจถูกกดหรือเสียหายระหว่างขนส่ง ควรดูเงื่อนไขชดเชย",
+            "en": "Bruising or freshness issues can happen in transit — check the damage policy"
+          },
+          {
+            "ko": "리뷰 수가 표시되지 않아 후기·판매자 정보를 따로 확인",
+            "th": "ไม่แสดงจำนวนรีวิว ควรตรวจรีวิวและข้อมูลผู้ขายแยก",
+            "en": "No review count shown — check reviews separately"
+          }
+        ],
+        "recommendedFor": [
+          {
+            "ko": "겨울 제철 감귤을 넉넉히 사려는 가정",
+            "th": "ครอบครัวที่อยากซื้อส้มฤดูหนาวเยอะ ๆ",
+            "en": "Families buying winter tangerines in bulk"
+          },
+          {
+            "ko": "회사·모임 간식용",
+            "th": "สำหรับขนมในที่ทำงานหรือกลุ่ม",
+            "en": "Office and group snacks"
+          },
+          {
+            "ko": "가성비 좋은 제철 과일을 찾는 사람",
+            "th": "คนมองหาผลไม้ตามฤดูกาลราคาคุ้ม",
+            "en": "Value hunters for seasonal fruit"
+          }
+        ],
+        "notRecommendedFor": [
+          {
+            "ko": "크기·당도가 일정한 특품만 원하는 사람",
+            "th": "คนที่ต้องการผลไม้ขนาดสม่ำเสมอเกรดพิเศษ",
+            "en": "Anyone wanting uniform premium grade only"
+          },
+          {
+            "ko": "도착 후 바로 먹지 못하고 오래 보관할 사람",
+            "th": "คนที่ซื้อแล้วไม่กินทัน",
+            "en": "People who cannot eat them soon after delivery"
+          }
+        ],
+        "checkpoints": [
+          {
+            "ko": "배송 형태(상온)·도착 예정일",
+            "th": "รูปแบบขนส่ง (อุณหภูมิปกติ) และวันถึง",
+            "en": "Shipping method (ambient) and arrival date"
+          },
+          {
+            "ko": "하자 보상·교환 정책",
+            "th": "นโยบายชดเชยและเปลี่ยนสินค้า",
+            "en": "Damage compensation and exchange policy"
+          },
+          {
+            "ko": "원산지·등급 표시",
+            "th": "แหล่งผลิตและเกรด",
+            "en": "Origin and grade"
+          }
+        ],
+        "verdict": {
+          "ko": "제철 가성비는 좋지만 생과 특성상 후기·하자 보상을 확인하고 주문.",
+          "th": "คุ้มในฤดูกาล แต่ผลไม้สดมีความต่าง จึงควรตรวจรีวิวและเงื่อนไขชดเชยก่อนสั่ง",
+          "en": "Great seasonal value, but check reviews and damage terms first."
+        },
+        "categoryDisclaimer": {
+          "ko": "가격·재고·유통기한은 판매처와 시점에 따라 달라집니다. 주문 전 상세 페이지를 확인하세요.",
+          "th": "ราคา สต็อก และวันหมดอายุเปลี่ยนแปลงได้ตามผู้ขายและเวลา โปรดตรวจหน้ารายละเอียดก่อนสั่งซื้อ",
+          "en": "Prices, stock and expiry dates vary by seller and time. Check the product page before ordering."
+        },
+        "tags": [
+          "감귤",
+          "제철과일",
+          "이마트몰",
+          "가성비"
+        ],
+        "ctaLabel": {
+          "ko": "👉 최저가·할인 확인하기",
+          "th": "👉 ดูราคาและส่วนลด",
+          "en": "👉 Check price & discount"
+        },
+        "reviewStatus": "template_filled_2026-12-21"
+      }
+    },
+    {
+      "rank": 4,
+      "id": "gmarket-4865760599",
+      "title": "스팸 라이트 120g 10개",
+      "store": "G마켓",
+      "storeKey": "gmarket",
+      "productId": "4865760599",
+      "category": "식품",
+      "snapshot": {
+        "priceKrw": 14900,
+        "originalPriceKrw": 30000,
+        "discountPct": 50,
+        "benefitPriceKrw": null,
+        "reviews": null,
+        "shipping": null,
+        "sourceLabel": "G마켓 베스트 1위",
+        "sourceRank": 1,
+        "point": "G마켓 베스트 1위 스팸 라이트 10개 — 개당 1,490원꼴, 50% 할인으로 비축각",
+        "image": "/assets/img/shop/dpick-shop-20261220-04-gmarket-spam.png",
+        "productUrl": "https://item.gmarket.co.kr/Item?goodscode=4865760599",
+        "affiliateUrl": "https://click.linkprice.com/click.php?m=gmarket&a=A100712538&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4865760599",
+        "articleId": "dpick-shop-20261220-04-gmarket-spam",
+        "snapshotDate": "2026-12-20"
+      },
+      "disclosure": {
+        "ko": "이 페이지의 구매 링크는 쿠팡 파트너스·링크프라이스 제휴 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+        "th": "ลิงก์ซื้อในหน้านี้เป็นส่วนหนึ่งของกิจกรรมพันธมิตร Coupang Partners และ LinkPrice ซึ่งเราอาจได้รับค่าคอมมิชชันจำนวนหนึ่ง",
+        "en": "Purchase links on this page are part of the Coupang Partners and LinkPrice affiliate programs, from which we may receive a commission."
+      },
+      "review": {
+        "oneLiner": {
+          "ko": "스팸 라이트 120g×10개 14,900원 — 개당 1,490원, 50% 할인",
+          "th": "สแปมไลท์ 120 กก. 10 กระป๋อง 14,900 วอน — กระป๋องละ 1,490 วอน ลด 50%",
+          "en": "Spam Light 120 g × 10 for KRW 14,900 — KRW 1,490 each, 50% off"
+        },
+        "pros": [
+          {
+            "ko": "개당 1,490원으로 50% 할인된 비축 구성",
+            "th": "กระป๋องละ 1,490 วอน ลด 50% เหมาะกับการตุน",
+            "en": "KRW 1,490 each at 50% off — good for stocking up"
+          },
+          {
+            "ko": "라이트 제품이라 일반 스팸보다 지방이 적다",
+            "th": "รุ่นไลท์มีไขมันน้อยกว่าสแปมทั่วไป",
+            "en": "Light version has less fat than regular Spam"
+          },
+          {
+            "ko": "120g 소포장 10개로 조리·보관이 편하다",
+            "th": "แพ็ก 120 กก. 10 ชิ้น ปรุงและเก็บง่าย",
+            "en": "Ten 120 g cans — easy to cook and store"
+          }
+        ],
+        "cautions": [
+          {
+            "ko": "라이트 제품은 일반 스팸과 맛·지방감이 다를 수 있다",
+            "th": "รุ่นไลท์รสและความมันต่างจากสแปมทั่วไป",
+            "en": "Light tastes and feels leaner than regular Spam"
+          },
+          {
+            "ko": "유통기한과 보관 방법 확인",
+            "th": "ตรวจวันหมดอายุและวิธีเก็บ",
+            "en": "Check expiry date and storage"
+          },
+          {
+            "ko": "G마켓 판매자 배송·배송비·할인 조건 확인",
+            "th": "ตรวจการจัดส่งของผู้ขาย Gmarket ค่าส่ง และเงื่อนไขส่วนลด",
+            "en": "Check the Gmarket seller, shipping fee and discount terms"
+          }
+        ],
+        "recommendedFor": [
+          {
+            "ko": "집밥·캠핑·비상식량을 비축하는 가정",
+            "th": "ครอบครัวที่ตุนอาหารทำกิน แคมป์ปิ้ง หรืออาหารฉุกเฉิน",
+            "en": "Households stocking for home cooking, camping or emergencies"
+          },
+          {
+            "ko": "라이트 제품을 선호하는 사람",
+            "th": "คนที่ชอบสแปมรุ่นไลท์",
+            "en": "People who prefer the lighter version"
+          },
+          {
+            "ko": "단가 좋은 스팸을 찾는 사람",
+            "th": "คนมองหาสแปมราคาต่อกระป๋องถูก",
+            "en": "Shoppers after a low unit price"
+          }
+        ],
+        "notRecommendedFor": [
+          {
+            "ko": "일반 스팸의 진한 맛을 원하는 사람",
+            "th": "คนที่ต้องการรสสแปมทั่วไป",
+            "en": "Anyone wanting classic Spam"
+          },
+          {
+            "ko": "배송비가 붙어 단가 이득이 사라지는 소량 구매자",
+            "th": "ผู้ซื้อน้อยที่ค่าส่งทำให้ของถูก",
+            "en": "Small orders where shipping eats the savings"
+          }
+        ],
+        "checkpoints": [
+          {
+            "ko": "120g×10개 구성과 개별 유통기한",
+            "th": "ชุด 120 กก. × 10 และวันหมดอายุแต่ละชิ้น",
+            "en": "120 g × 10 pack and per-can expiry"
+          },
+          {
+            "ko": "원산지·나트륨 표시",
+            "th": "แหล่งผลิตและปริมาณโซเดียม",
+            "en": "Origin and sodium content"
+          },
+          {
+            "ko": "판매자 평점·배송비",
+            "th": "คะแนนผู้ขายและค่าจัดส่ง",
+            "en": "Seller rating and shipping fee"
+          }
+        ],
+        "verdict": {
+          "ko": "단가가 낮은 10개 비축용. 일반 스팸보다 라이트 제품이라는 점을 감안해 고르면 된다.",
+          "th": "คุ้มสำหรับตุน 10 กระป๋อง แค่จำไว้ว่าเป็นรุ่นไลท์ไม่ใช่สแปมทั่วไป",
+          "en": "Low unit price for a 10-pack stock-up; just remember it is the Light version."
+        },
+        "categoryDisclaimer": {
+          "ko": "가격·재고·유통기한은 판매처와 시점에 따라 달라집니다. 주문 전 상세 페이지를 확인하세요.",
+          "th": "ราคา สต็อก และวันหมดอายุเปลี่ยนแปลงได้ตามผู้ขายและเวลา โปรดตรวจหน้ารายละเอียดก่อนสั่งซื้อ",
+          "en": "Prices, stock and expiry dates vary by seller and time. Check the product page before ordering."
+        },
+        "tags": [
+          "스팸",
+          "햄",
+          "비축",
+          "캠핑"
+        ],
+        "ctaLabel": {
+          "ko": "👉 최저가·할인 확인하기",
+          "th": "👉 ดูราคาและส่วนลด",
+          "en": "👉 Check price & discount"
+        },
+        "reviewStatus": "template_filled_2026-12-21"
+      }
+    },
+    {
+      "rank": 5,
+      "id": "coupang-7706232248",
+      "title": "비브르 무선 스틱 청소기 BLDC 흡입력 좋은 진공 청소기 + 다양한 구성품 V25000, 화이트",
+      "store": "쿠팡",
+      "storeKey": "coupang",
+      "productId": "7706232248",
+      "category": "가전·디지털",
+      "snapshot": {
+        "priceKrw": 131100,
+        "originalPriceKrw": 260000,
+        "discountPct": 49,
+        "benefitPriceKrw": null,
+        "reviews": 31768,
+        "shipping": "로켓배송",
+        "sourceLabel": "쿠팡 인기 상품",
+        "sourceRank": null,
+        "point": "49% 할인, 리뷰 3.1만 — BLDC 무선청소기 V25000을 13만 원대로",
+        "image": "/assets/img/shop/dpick-shop-20261220-05-vivre-cleaner.png",
+        "productUrl": "https://www.coupang.com/vp/products/7706232248",
+        "affiliateUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF0827620&pageKey=7706232248&subId=dpick-rank100",
+        "articleId": "dpick-shop-20261220-05-vivre-cleaner",
+        "snapshotDate": "2026-12-20"
+      },
+      "disclosure": {
+        "ko": "이 페이지의 구매 링크는 쿠팡 파트너스·링크프라이스 제휴 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+        "th": "ลิงก์ซื้อในหน้านี้เป็นส่วนหนึ่งของกิจกรรมพันธมิตร Coupang Partners และ LinkPrice ซึ่งเราอาจได้รับค่าคอมมิชชันจำนวนหนึ่ง",
+        "en": "Purchase links on this page are part of the Coupang Partners and LinkPrice affiliate programs, from which we may receive a commission."
+      },
+      "review": {
+        "oneLiner": {
+          "ko": "BLDC 무선 스틱청소기 13만 원대 — 49% 할인, 리뷰 3.1만",
+          "th": "เครื่องดูดฝุ่นไร้สาย BLDC ระดับแสนต้น — ลด 49% รีวิว 31,000 รายการ",
+          "en": "BLDC cordless stick vacuum in the low KRW 130,000s — 49% off, 31k reviews"
+        },
+        "pros": [
+          {
+            "ko": "BLDC 모터 무선 스틱형으로 휴대·보관이 간편",
+            "th": "ไร้สายแบบแท่ง มอเตอร์ BLDC พกและเก็บสะดวก",
+            "en": "BLDC cordless stick design — easy to move and store"
+          },
+          {
+            "ko": "리뷰 3.1만 개가 쌓여 사용 경험을 비교하기 쉽다",
+            "th": "รีวิวกว่า 31,000 รายการ เทียบประสบการณ์ใช้งานได้",
+            "en": "Over 31,000 reviews to compare real use"
+          },
+          {
+            "ko": "다양한 구성품이 포함된 49% 할인 가격",
+            "th": "มาพร้อมอุปกรณ์เสริมหลายชิ้นในราคาลด 49%",
+            "en": "Several accessories included at 49% off"
+          }
+        ],
+        "cautions": [
+          {
+            "ko": "배터리 사용시간·흡입력은 모드에 따라 다르니 제품 페이지 확인",
+            "th": "เวลาแบตเตอรี่และแรงดูดต่างตามโหมด ควรตรวจหน้ารายละเอียด",
+            "en": "Battery life and suction vary by mode — check the product page"
+          },
+          {
+            "ko": "220V 전용(한국형 플러그 C/F)·국내 정품 A/S 여부 확인",
+            "th": "ใช้ไฟ 220V (ปลั๊ก C/F) ตรวจสินค้าทางการและบริการหลังการขายในเกาหลี",
+            "en": "220V only (Type C/F); check official Korean model and service"
+          },
+          {
+            "ko": "필터·브러시 등 소모품 교체 비용을 확인",
+            "th": "ตรวจราคาอะไหล่ เช่น ไส้กรองและแปรง",
+            "en": "Check filter/brush consumable costs"
+          }
+        ],
+        "recommendedFor": [
+          {
+            "ko": "원룸·오피스텔·주방 청소용",
+            "th": "สำหรับห้องสตูดิโอ อพาร์ตเมนต์ หรือครัว",
+            "en": "Studio, apartment and kitchen cleaning"
+          },
+          {
+            "ko": "입문용 무선청소기를 찾는 사람",
+            "th": "คนมองหาเครื่องดูดฝุ่นไร้สายรุ่นเริ่มต้น",
+            "en": "First-time cordless vacuum buyers"
+          },
+          {
+            "ko": "리뷰 많은 가성비 모델을 원하는 사람",
+            "th": "คนที่ต้องการรุ่นคุ้มค่ารีวิวเยอะ",
+            "en": "Value buyers who want lots of reviews"
+          }
+        ],
+        "notRecommendedFor": [
+          {
+            "ko": "장시간 연속 사용·대형 카펫 청소가 필요한 집",
+            "th": "บ้านที่ต้องใช้ต่อเนื่องนานหรือพรมขนาดใหญ่",
+            "en": "Homes needing long runtime or large carpets"
+          },
+          {
+            "ko": "흡입력 최상급 모델만 원하는 사람",
+            "th": "คนที่ต้องการแรงดูดระดับสูงสุด",
+            "en": "Anyone needing top-tier suction"
+          }
+        ],
+        "checkpoints": [
+          {
+            "ko": "배터리 용량·러닝타임·무게",
+            "th": "ความจุแบตเตอรี่ เวลาใช้งาน น้ำหนัก",
+            "en": "Battery capacity, runtime, weight"
+          },
+          {
+            "ko": "구성품(추가 브러시·거치대)",
+            "th": "อุปกรณ์ในกล่อง (แปรงเสริม ขาตั้ง)",
+            "en": "Box contents (extra brush, stand)"
+          },
+          {
+            "ko": "국내 정품·A/S 기간",
+            "th": "สินค้าทางการในเกาหลีและระยะรับประกัน",
+            "en": "Korean official status and warranty"
+          }
+        ],
+        "verdict": {
+          "ko": "리뷰 수와 가격이 강점. 배터리 시간과 A/S 조건을 확인 후 구매.",
+          "th": "จุดแข็งคือจำนวนรีวิวและราคา ตรวจเวลาแบตเตอรี่และเงื่อนไขรับประกันก่อนซื้อ",
+          "en": "Reviews and price are the strengths; confirm battery time and warranty first."
+        },
+        "categoryDisclaimer": {
+          "ko": "전압(220V)과 인증 정보는 구매 전 상세 페이지에서 다시 확인하세요. 해외 직구·병행수입 제품은 A/S가 다를 수 있습니다.",
+          "th": "โปรดตรวจแรงดันไฟ (220V) และการรับรองอีกครั้งหน้ารายละเอียดก่อนซื้อ สินค้านำเข้าหรือซื้อผ่านตัวแทนอาจได้บริการหลังการขายต่างออกไป",
+          "en": "Re-check voltage (220V) and certification on the product page. Grey-import or overseas purchases may have different warranty terms."
+        },
+        "tags": [
+          "무선청소기",
+          "BLDC",
+          "가전",
+          "가성비"
+        ],
+        "ctaLabel": {
+          "ko": "👉 최저가·할인 확인하기",
+          "th": "👉 ดูราคาและส่วนลด",
+          "en": "👉 Check price & discount"
+        },
+        "reviewStatus": "template_filled_2026-12-21"
+      }
+    },
+    {
+      "rank": 6,
+      "id": "lotteon-LO2571424866",
+      "title": "GAP 엘리오 패딩 슬리퍼",
+      "store": "롯데온",
+      "storeKey": "lotteon",
+      "productId": "LO2571424866",
+      "category": "패션·잡화",
+      "snapshot": {
+        "priceKrw": 39900,
+        "originalPriceKrw": 79800,
+        "discountPct": 50,
+        "benefitPriceKrw": 27540,
+        "reviews": 122,
+        "shipping": null,
+        "sourceLabel": "롯데온 베스트 1위",
+        "sourceRank": 1,
+        "point": "롯데온 베스트 1위 겨울 슬리퍼 — 50% 할인 + 최대혜택가 27,540원",
+        "image": "/assets/img/shop/dpick-shop-20261220-06-gap-slipper.png",
+        "productUrl": "https://www.lotteon.com/p/product/LO2571424866",
+        "affiliateUrl": "https://click.linkprice.com/click.php?m=lotteon&a=A100712538&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.lotteon.com%2Fp%2Fproduct%2FLO2571424866",
+        "articleId": "dpick-shop-20261220-06-gap-slipper",
+        "snapshotDate": "2026-12-20"
+      },
+      "disclosure": {
+        "ko": "이 페이지의 구매 링크는 쿠팡 파트너스·링크프라이스 제휴 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+        "th": "ลิงก์ซื้อในหน้านี้เป็นส่วนหนึ่งของกิจกรรมพันธมิตร Coupang Partners และ LinkPrice ซึ่งเราอาจได้รับค่าคอมมิชชันจำนวนหนึ่ง",
+        "en": "Purchase links on this page are part of the Coupang Partners and LinkPrice affiliate programs, from which we may receive a commission."
+      },
+      "review": {
+        "oneLiner": {
+          "ko": "롯데온 베스트 1위 겨울 패딩 슬리퍼 — 50% 할인, 최대혜택가 27,540원",
+          "th": "รองเท้าแตะกันหนาวอันดับ 1 Lotte ON — ลด 50% ราคาพิเศษสุด 27,540 วอน",
+          "en": "No.1 winter padded slipper at Lotte ON — 50% off, best price KRW 27,540"
+        },
+        "pros": [
+          {
+            "ko": "50% 할인에 최대혜택가 27,540원으로 가격 부담이 적다",
+            "th": "ลด 50% และราคาพิเศษสุด 27,540 วอน คุ้มค่า",
+            "en": "50% off and a best price of KRW 27,540"
+          },
+          {
+            "ko": "패딩 소재로 겨울 실내·실외 겸용",
+            "th": "วัสดุแผ่นกันหนาว ใช้ได้ทั้งในและนอกบ้านหน้าหนาว",
+            "en": "Padded material for winter indoor/outdoor use"
+          },
+          {
+            "ko": "롯데온 베스트 1위·GAP 브랜드 제품",
+            "th": "อันดับ 1 ขายดี Lotte ON สินค้าแบรนด์ GAP",
+            "en": "No.1 on Lotte ON from GAP"
+          }
+        ],
+        "cautions": [
+          {
+            "ko": "사이즈는 브랜드·품목마다 달라 실측 사이즈표를 확인",
+            "th": "ขนาดต่างตามแบรนด์ ควรตรวจตารางขนาดจริง",
+            "en": "Check the actual size chart — sizing varies"
+          },
+          {
+            "ko": "패딩 소재는 물·눈에 젖으면 관리가 필요",
+            "th": "วัสดุแผ่นกันหนาวเปียกน้ำ/หิมะต้องดูแลเป็นพิเศษ",
+            "en": "Padded fabric needs care when wet"
+          },
+          {
+            "ko": "최대혜택가는 카드·쿠폰·회원 조건이 붙을 수 있다",
+            "th": "ราคาพิเศษสุดอาจต้องใช้บัตร/คูปอง/สมาชิก",
+            "en": "The best price may require a card, coupon or membership"
+          }
+        ],
+        "recommendedFor": [
+          {
+            "ko": "겨울 방한 슬리퍼가 필요한 사람",
+            "th": "คนต้องการรองเท้าแตะกันหนาว",
+            "en": "Anyone needing warm winter slippers"
+          },
+          {
+            "ko": "집에서 발이 차가운 사람",
+            "th": "คนเท้าเย็นเวลาอยู่บ้าน",
+            "en": "People with cold feet at home"
+          },
+          {
+            "ko": "선물용으로 브랜드 슬리퍼를 찾는 사람",
+            "th": "ผู้มองหารองเท้าแตะแบรนด์เป็นของขวัญ",
+            "en": "Gift shoppers wanting a brand slipper"
+          }
+        ],
+        "notRecommendedFor": [
+          {
+            "ko": "비 오는 날 야외 착용만 원하는 사람",
+            "th": "คนที่ต้องการใส่กลางแจ้งวันฝนตก",
+            "en": "Anyone needing rainproof outdoor wear"
+          },
+          {
+            "ko": "미끄럼 방지 성능을 최우선하는 사람",
+            "th": "คนที่เน้นกันลื่นเป็นอันดับหนึ่ง",
+            "en": "People prioritizing slip resistance"
+          }
+        ],
+        "checkpoints": [
+          {
+            "ko": "사이즈·발볼 실측",
+            "th": "ขนาดและความกว้างของเท้า",
+            "en": "Size and foot width"
+          },
+          {
+            "ko": "최대혜택가 적용 조건",
+            "th": "เงื่อนไขราคาพิเศษสุด",
+            "en": "Best-price conditions"
+          },
+          {
+            "ko": "교환·반품 기한",
+            "th": "กำหนดเปลี่ยนและคืน",
+            "en": "Exchange/return window"
+          }
+        ],
+        "verdict": {
+          "ko": "혜택가 기준이면 저렴한 브랜드 슬리퍼. 사이즈표와 혜택 조건 확인 필수.",
+          "th": "ถ้าได้ราคาพิเศษสุดก็น่าซื้อ ควรตรวจตารางขนาดและเงื่อนไขส่วนลด",
+          "en": "A cheap brand slipper at the best price — check the size chart and discount terms."
+        },
+        "categoryDisclaimer": {
+          "ko": "사이즈·색상·혜택가는 판매처와 시점에 따라 달라집니다. 결제 화면에서 최종 금액과 조건을 확인하세요.",
+          "th": "ขนาด สี และราคาพิเศษขึ้นกับผู้ขายและเวลา โปรดตรวจยอดและเงื่อนไขสุดท้ายที่หน้าชำระเงิน",
+          "en": "Sizing, color and promotional prices vary by seller and time. Confirm the final amount and conditions at checkout."
+        },
+        "tags": [
+          "슬리퍼",
+          "방한",
+          "GAP",
+          "겨울"
+        ],
+        "ctaLabel": {
+          "ko": "👉 최저가·할인 확인하기",
+          "th": "👉 ดูราคาและส่วนลด",
+          "en": "👉 Check price & discount"
+        },
+        "reviewStatus": "template_filled_2026-12-21"
+      }
+    },
+    {
+      "rank": 7,
+      "id": "gmarket-2872005960",
+      "title": "하남쭈꾸미 보통매운맛 500g x 5팩(G)",
+      "store": "G마켓",
+      "storeKey": "gmarket",
+      "productId": "2872005960",
+      "category": "식품",
+      "snapshot": {
+        "priceKrw": 47180,
+        "originalPriceKrw": 62900,
+        "discountPct": 24,
+        "benefitPriceKrw": null,
+        "reviews": null,
+        "shipping": null,
+        "sourceLabel": "G마켓 베스트 5위",
+        "sourceRank": 5,
+        "point": "G마켓 베스트 5위 하남쭈꾸미 5팩 — 500g×5팩 47,180원, 집밥 메뉴 고민 끝",
+        "image": "/assets/img/shop/dpick-shop-20261220-07-hanam-jjukkumi.png",
+        "productUrl": "https://item.gmarket.co.kr/Item?goodscode=2872005960",
+        "affiliateUrl": "https://click.linkprice.com/click.php?m=gmarket&a=A100712538&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D2872005960",
+        "articleId": "dpick-shop-20261220-07-hanam-jjukkumi",
+        "snapshotDate": "2026-12-20"
+      },
+      "disclosure": {
+        "ko": "이 페이지의 구매 링크는 쿠팡 파트너스·링크프라이스 제휴 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+        "th": "ลิงก์ซื้อในหน้านี้เป็นส่วนหนึ่งของกิจกรรมพันธมิตร Coupang Partners และ LinkPrice ซึ่งเราอาจได้รับค่าคอมมิชชันจำนวนหนึ่ง",
+        "en": "Purchase links on this page are part of the Coupang Partners and LinkPrice affiliate programs, from which we may receive a commission."
+      },
+      "review": {
+        "oneLiner": {
+          "ko": "하남쭈꾸미 보통매운맛 500g×5팩 47,180원 — 24% 할인",
+          "th": "ฮานัมจูคุมิ รสเผ็ดปานกลาง 500 กก. × 5 ถุง 47,180 วอน — ลด 24%",
+          "en": "Hanam Jjukkumi medium-spicy 500 g × 5 packs for KRW 47,180 (24% off)"
+        },
+        "pros": [
+          {
+            "ko": "500g×5팩 대용량, 한 팩 약 9,436원꼴",
+            "th": "แพ็ก 500 กก. × 5 ถุง เฉลี่ยถุงละประมาณ 9,436 วอน",
+            "en": "Five 500 g packs at about KRW 9,436 each"
+          },
+          {
+            "ko": "보통매운맛으로 가족 식사에 맞춘 제품",
+            "th": "รสเผ็ดปานกลาง เหมาะกับมื้ออาหารครอบครัว",
+            "en": "Medium spice suits family meals"
+          },
+          {
+            "ko": "G마켓 베스트 5위로 판매량이 확인된다",
+            "th": "อันดับ 5 ขายดีบน Gmarket ยืนยันความนิยม",
+            "en": "No.5 best-seller on Gmarket"
+          }
+        ],
+        "cautions": [
+          {
+            "ko": "매운맛은 개인차가 크므로 매운 음식이 약하면 주의",
+            "th": "ความเผ็ดต่างกันแล้วแต่คน",
+            "en": "Spice affects people differently"
+          },
+          {
+            "ko": "냉동 보관 제품으로 해동 후 재냉동 금지",
+            "th": "เก็บแช่แข็ง ห้ามละลายแล้วแช่แข็งซ้ำ",
+            "en": "Frozen product — do not refreeze after thawing"
+          },
+          {
+            "ko": "원산지·양념 함량·알레르기 정보 확인",
+            "th": "ตรวจแหล่งผลิต ปริมาณเครื่องปรุง และสารก่อภูมิแพ้",
+            "en": "Check origin, sauce content and allergens"
+          }
+        ],
+        "recommendedFor": [
+          {
+            "ko": "집밥 메뉴 고민이 많은 가정",
+            "th": "ครอบครัวที่เบื่อคิดเมนูอาหารบ้าน",
+            "en": "Households tired of deciding dinner"
+          },
+          {
+            "ko": "매운 쭈꾸미를 좋아하는 사람",
+            "th": "คนชอบหมึกจูคุมิรสเผ็ด",
+            "en": "Fans of spicy jjukkumi"
+          },
+          {
+            "ko": "야식·술안주를 간편하게 준비하려는 사람",
+            "th": "คนอยากเตรียมอาหารดึก/ของแกล้มง่าย ๆ",
+            "en": "People wanting quick late-night snacks"
+          }
+        ],
+        "notRecommendedFor": [
+          {
+            "ko": "매운맛을 못 먹는 어린이·민감한 사람",
+            "th": "เด็กหรือผู้ที่กินเผ็ดไม่ได้",
+            "en": "Children or spice-sensitive people"
+          },
+          {
+            "ko": "신선한 생물 상태를 기대하는 사람",
+            "th": "ผู้คาดหวังของสดไม่แช่แข็ง",
+            "en": "Anyone expecting fresh, never-frozen seafood"
+          }
+        ],
+        "checkpoints": [
+          {
+            "ko": "냉동 상태·유통기한",
+            "th": "สภาพแช่แข็งและวันหมดอายุ",
+            "en": "Frozen condition and expiry date"
+          },
+          {
+            "ko": "500g×5팩 보관 공간",
+            "th": "พื้นที่เก็บ 500 กก. × 5 ถุง",
+            "en": "Freezer space for five packs"
+          },
+          {
+            "ko": "원산지와 양념·알레르기 정보",
+            "th": "แหล่งผลิต เครื่องปรุง และสารก่อภูมิแพ้",
+            "en": "Origin, sauce and allergens"
+          }
+        ],
+        "verdict": {
+          "ko": "한 팩 약 9,400원꼴로 간편한 집밥용. 냉동 보관과 매운맛 선호를 확인.",
+          "th": "ประมาณถุงละ 9,400 วอน สะดวกสำหรับมื้อบ้าน ควรเช็กช่องแช่แข็งและความเผ็ด",
+          "en": "About KRW 9,400 a pack for easy home meals; check freezer space and spice tolerance."
+        },
+        "categoryDisclaimer": {
+          "ko": "가격·재고·유통기한은 판매처와 시점에 따라 달라집니다. 주문 전 상세 페이지를 확인하세요.",
+          "th": "ราคา สต็อก และวันหมดอายุเปลี่ยนแปลงได้ตามผู้ขายและเวลา โปรดตรวจหน้ารายละเอียดก่อนสั่งซื้อ",
+          "en": "Prices, stock and expiry dates vary by seller and time. Check the product page before ordering."
+        },
+        "tags": [
+          "쭈꾸미",
+          "밀키트",
+          "한식",
+          "냉동식품"
+        ],
+        "ctaLabel": {
+          "ko": "👉 최저가·할인 확인하기",
+          "th": "👉 ดูราคาและส่วนลด",
+          "en": "👉 Check price & discount"
+        },
+        "reviewStatus": "template_filled_2026-12-21"
+      }
+    },
+    {
+      "rank": 8,
+      "id": "coupang-6903873562",
+      "title": "바이탈프로그램 정품 비타민C 1000mg, 600정, 1개",
+      "store": "쿠팡",
+      "storeKey": "coupang",
+      "productId": "6903873562",
+      "category": "건강기능식품",
+      "snapshot": {
+        "priceKrw": 27000,
+        "originalPriceKrw": 45000,
+        "discountPct": 40,
+        "benefitPriceKrw": null,
+        "reviews": 87043,
+        "shipping": "로켓배송",
+        "sourceLabel": "쿠팡 인기 상품",
+        "sourceRank": null,
+        "point": "리뷰 8.7만·40% 할인 — 비타민C 1,000mg 600정(20개월분)을 27,000원에",
+        "image": "/assets/img/shop/dpick-shop-20261220-08-vitaminc.png",
+        "productUrl": "https://www.coupang.com/vp/products/6903873562",
+        "affiliateUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF0827620&pageKey=6903873562&subId=dpick-rank100",
+        "articleId": "dpick-shop-20261220-08-vitaminc",
+        "snapshotDate": "2026-12-20"
+      },
+      "disclosure": {
+        "ko": "이 페이지의 구매 링크는 쿠팡 파트너스·링크프라이스 제휴 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+        "th": "ลิงก์ซื้อในหน้านี้เป็นส่วนหนึ่งของกิจกรรมพันธมิตร Coupang Partners และ LinkPrice ซึ่งเราอาจได้รับค่าคอมมิชชันจำนวนหนึ่ง",
+        "en": "Purchase links on this page are part of the Coupang Partners and LinkPrice affiliate programs, from which we may receive a commission."
+      },
+      "review": {
+        "oneLiner": {
+          "ko": "비타민C 1,000mg 600정 27,000원 — 리뷰 8.7만, 40% 할인",
+          "th": "วิตามินซี 1,000 มก. 600 เม็ด 27,000 วอน — รีวิว 87,000 รายการ ลด 40%",
+          "en": "Vitamin C 1,000 mg, 600 tablets for KRW 27,000 — 87k reviews, 40% off"
+        },
+        "pros": [
+          {
+            "ko": "1정에 비타민C 1,000mg 고함량",
+            "th": "วิตามินซี 1,000 มก. ต่อเม็ด",
+            "en": "1,000 mg vitamin C per tablet"
+          },
+          {
+            "ko": "600정 대용량(1일 1정 기준 약 20개월분)",
+            "th": "600 เม็ด ใช้ได้ราว 20 เดือน (วันละ 1 เม็ด)",
+            "en": "600 tablets — about 20 months at one a day"
+          },
+          {
+            "ko": "리뷰 8.7만 개가 쌓인 판매 인기 제품",
+            "th": "มีรีวิวกว่า 87,000 รายการ",
+            "en": "Popular product with over 87,000 reviews"
+          }
+        ],
+        "cautions": [
+          {
+            "ko": "1일 1정(1,000mg)을 넘기지 않도록 함량 확인",
+            "th": "ไม่ควรเกิน 1 เม็ด (1,000 มก.) ต่อวัน",
+            "en": "Do not exceed one tablet (1,000 mg) a day"
+          },
+          {
+            "ko": "공복 섭취 시 속쓰림·위장 불편이 있을 수 있어 식후 복용 권장",
+            "th": "อาจแสบคอหรือท้องอืดหากกินตอนท้องว่าง ควรกินหลังอาหาร",
+            "en": "May upset an empty stomach — take after meals"
+          },
+          {
+            "ko": "질병 예방·치료 의약품이 아니며 과다섭취 시 설사·위장장애 주의",
+            "th": "ไม่ใช่ยารักษาโรค กินเกินอาจท้องเสียหรือกระเพาะอาหารอักเสบ",
+            "en": "Not a medicine; excess can cause diarrhea or stomach upset"
+          }
+        ],
+        "recommendedFor": [
+          {
+            "ko": "비타민C를 매일 꾸준히 챙기는 사람",
+            "th": "คนที่กินวิตามินซีเป็นประจำทุกวัน",
+            "en": "People taking vitamin C daily"
+          },
+          {
+            "ko": "장기 복용 가성비를 원하는 사람",
+            "th": "ผู้ต้องการคุ้มค่าระยะยาว",
+            "en": "Long-term value seekers"
+          },
+          {
+            "ko": "리뷰 많은 대용량 영양제를 찾는 사람",
+            "th": "คนที่ต้องการอาหารเสริมรีวิวเยอะ",
+            "en": "Anyone wanting a bulk supplement with lots of reviews"
+          }
+        ],
+        "notRecommendedFor": [
+          {
+            "ko": "위장이 약해 산성 영양제가 부담되는 사람",
+            "th": "คนกระเพาะอ่อนและไม่ถนัดวิตามินซีที่มีฤทธิ์เป็นกรด",
+            "en": "People whose stomach is sensitive to acidic supplements"
+          },
+          {
+            "ko": "수술·치료 중으로 의사 제한을 받는 사람",
+            "th": "ผู้อยู่ระหว่างการรักษาหรือมีข้อห้ามจากแพทย์",
+            "en": "People under medical restrictions"
+          }
+        ],
+        "checkpoints": [
+          {
+            "ko": "1일 섭취량과 과다섭취 주의 표시",
+            "th": "ปริมาณต่อวันและคำเตือนการกินเกิน",
+            "en": "Daily dose and excess warning"
+          },
+          {
+            "ko": "유통기한(20개월분 소비 가능 여부)",
+            "th": "วันหมดอายุ (กินได้ทัน 20 เดือนหรือไม่)",
+            "en": "Expiry vs. 20-month supply"
+          },
+          {
+            "ko": "개별 포장(PTP) 여부와 식약처 인증",
+            "th": "บรรจุแยกเม็ดหรือไม่ และเครื่องหมายรับรอง MFDS",
+            "en": "Blister packing and MFDS mark"
+          }
+        ],
+        "verdict": {
+          "ko": "단가·리뷰 모두 강한 대용량 비타민C. 1,000mg 함량과 위장 상태를 고려해 복용.",
+          "th": "วิตามินซีแพ็กใหญ่ที่เด่นทั้งราคาและรีวิว ควรคำนึงถึงปริมาณ 1,000 มก. และกระเพาะของตัวเอง",
+          "en": "A strong bulk vitamin C on price and reviews; mind the 1,000 mg dose and your stomach."
+        },
+        "categoryDisclaimer": {
+          "ko": "건강기능식품은 질병의 예방·치료를 위한 의약품이 아닙니다. 섭취 전 제품 표시사항과 전문가 안내를 확인하세요.",
+          "th": "อาหารเสริมไม่ใช่ยาสำหรับป้องกันหรือรักษาโรค โปรดอ่านฉลากและปรึกษาผู้เชี่ยวชาญก่อนบริโภค",
+          "en": "Health supplements are not medicines for preventing or treating disease. Read the label and consult a professional before use."
+        },
+        "tags": [
+          "비타민C",
+          "건강기능식품",
+          "대용량",
+          "가성비"
+        ],
+        "ctaLabel": {
+          "ko": "👉 최저가·할인 확인하기",
+          "th": "👉 ดูราคาและส่วนลด",
+          "en": "👉 Check price & discount"
+        },
+        "reviewStatus": "template_filled_2026-12-21"
+      }
+    },
+    {
+      "rank": 9,
+      "id": "coupang-8452461843",
+      "title": "코멧 베이직 2겹 점보롤, 300m, 2개, 16롤",
+      "store": "쿠팡",
+      "storeKey": "coupang",
+      "productId": "8452461843",
+      "category": "생활용품",
+      "snapshot": {
+        "priceKrw": 63400,
+        "originalPriceKrw": 110000,
+        "discountPct": 42,
+        "benefitPriceKrw": null,
+        "reviews": 3662,
+        "shipping": "로켓배송",
+        "sourceLabel": "쿠팡 판매량 베스트 8위",
+        "sourceRank": 8,
+        "point": "42% 할인, 3겹 점보롤 16롤 63,400원 — 리뷰 3,662개가 증명하는 생필품 가성비",
+        "image": "/assets/img/shop/dpick-shop-20261220-09-comet-roll.png",
+        "productUrl": "https://www.coupang.com/vp/products/8452461843",
+        "affiliateUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF0827620&pageKey=8452461843&subId=dpick-rank100",
+        "articleId": "dpick-shop-20261220-09-comet-roll",
+        "snapshotDate": "2026-12-20"
+      },
+      "disclosure": {
+        "ko": "이 페이지의 구매 링크는 쿠팡 파트너스·링크프라이스 제휴 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+        "th": "ลิงก์ซื้อในหน้านี้เป็นส่วนหนึ่งของกิจกรรมพันธมิตร Coupang Partners และ LinkPrice ซึ่งเราอาจได้รับค่าคอมมิชชันจำนวนหนึ่ง",
+        "en": "Purchase links on this page are part of the Coupang Partners and LinkPrice affiliate programs, from which we may receive a commission."
+      },
+      "review": {
+        "oneLiner": {
+          "ko": "2겹 점보롤 16롤 63,400원 — 42% 할인, 리뷰 3,662",
+          "th": "กระดาษชำระจัมโบ้ 2 ชั้น 16 ม้วน 63,400 วอน — ลด 42% รีวิว 3,662",
+          "en": "2-ply jumbo roll 16 rolls for KRW 63,400 — 42% off, 3,662 reviews"
+        },
+        "pros": [
+          {
+            "ko": "300m 점보롤 16롤 대용량으로 교체 주기가 길다",
+            "th": "จัมโบ้ 300 ม. 16 ม้วน ใช้ได้นาน",
+            "en": "300 m jumbo rolls × 16 — change them less often"
+          },
+          {
+            "ko": "42% 할인으로 단가가 낮다",
+            "th": "ลด 42% ราคาต่อหน่วยถูก",
+            "en": "42% off at a low unit price"
+          },
+          {
+            "ko": "리뷰 3,662개로 두께·품질을 가늠할 수 있다",
+            "th": "รีวิว 3,662 ช่วยประเมินความหนาและคุณภาพ",
+            "en": "3,662 reviews to gauge thickness and quality"
+          }
+        ],
+        "cautions": [
+          {
+            "ko": "제목은 2겹, 소개 문구는 3겹으로 표기 불일치 — 구매 전 상품 상세에서 겹 수 확인 필수",
+            "th": "ชื่อสินค้าระบุ 2 ชั้น แต่คำโปรยระบุ 3 ชั้น — ต้องเช็กจำนวนชั้นในรายละเอียดก่อนซื้อ",
+            "en": "Title says 2-ply but the blurb says 3-ply — confirm ply on the product page before buying"
+          },
+          {
+            "ko": "점보롤은 일반 롤보다 좁거나 거칠 수 있다",
+            "th": "ม้วนจัมโบ้อาจแคบหรือหยาบกว่าม้วนทั่วไป",
+            "en": "Jumbo rolls may be narrower or rougher"
+          },
+          {
+            "ko": "업소용 대용량이라 보관 공간이 필요",
+            "th": "ปริมาณมากต้องมีพื้นที่เก็บ",
+            "en": "Bulk size needs storage space"
+          }
+        ],
+        "recommendedFor": [
+          {
+            "ko": "손님이 많은 집·업소",
+            "th": "บ้านหรือร้านที่มีคนใช้เยอะ",
+            "en": "Busy homes or businesses"
+          },
+          {
+            "ko": "화장지를 대량 비축하려는 가정",
+            "th": "ครอบครัวที่อยากตุนกระดาษชำระ",
+            "en": "Households stocking toilet paper"
+          }
+        ],
+        "notRecommendedFor": [
+          {
+            "ko": "부드러운 프리미엄 화장지만 쓰는 사람",
+            "th": "คนที่ใช้กระดาษชำระเนื้อนุ่มเกรดพรีเมียม",
+            "en": "Anyone wanting soft premium tissue"
+          },
+          {
+            "ko": "보관 공간이 좁은 1인 가구",
+            "th": "คนอยู่คนเดียวที่ที่เก็บแคบ",
+            "en": "Small one-person households"
+          }
+        ],
+        "checkpoints": [
+          {
+            "ko": "겹 수(2겹 vs 3겹)와 롤당 길이·롤 수",
+            "th": "จำนวนชั้น (2 vs 3) ความยาวและจำนวนม้วน",
+            "en": "Ply (2 vs 3), length per roll, roll count"
+          },
+          {
+            "ko": "KC 안전인증·형광증백제 표시",
+            "th": "เครื่องหมาย KC และสารเรืองแสง",
+            "en": "KC mark and optical brightener info"
+          },
+          {
+            "ko": "보관 공간과 배송 박스 파손 여부",
+            "th": "พื้นที่เก็บและกล่องขนส่งชำรุดหรือไม่",
+            "en": "Storage space and box condition"
+          }
+        ],
+        "verdict": {
+          "ko": "가성비 좋은 대용량. 2겹/3겹 표기 불일치는 구매 전 상품명·상세에서 확인.",
+          "th": "แพ็กใหญ่คุ้มค่า ต้องเช็กความไม่ตรงกันของ 2 ชั้น/3 ชั้นก่อนสั่ง",
+          "en": "Good-value bulk pack; verify the 2-ply vs 3-ply mismatch before ordering."
+        },
+        "categoryDisclaimer": {
+          "ko": "용량·규격은 제조사 사정으로 달라질 수 있습니다. 상세 페이지의 표시사항을 확인하세요.",
+          "th": "ปริมาณและขนาดอาจเปลี่ยนตามผู้ผลิต โปรดตรวจฉลากในหน้ารายละเอียด",
+          "en": "Capacity and specification may change by manufacturer. Check the label on the product page."
+        },
+        "tags": [
+          "화장지",
+          "점보롤",
+          "생활용품",
+          "대용량"
+        ],
+        "ctaLabel": {
+          "ko": "👉 최저가·할인 확인하기",
+          "th": "👉 ดูราคาและส่วนลด",
+          "en": "👉 Check price & discount"
+        },
+        "reviewStatus": "template_filled_2026-12-21"
+      }
+    },
+    {
+      "rank": 10,
+      "id": "himart-0070926961",
+      "title": "Apple 에어팟 5세대, 노이즈캔슬링 (무선) - MKFT4KH/A",
+      "store": "하이마트",
+      "storeKey": "himart",
+      "productId": "0070926961",
+      "category": "가전·디지털",
+      "snapshot": {
+        "priceKrw": 229000,
+        "originalPriceKrw": 241050,
+        "discountPct": 5,
+        "benefitPriceKrw": 217550,
+        "reviews": 41,
+        "shipping": null,
+        "sourceLabel": "하이마트 베스트 인기 상품",
+        "sourceRank": null,
+        "point": "에어팟 5세대 노이즈캔슬링 — 229,000원, 최대혜택가 217,550원",
+        "image": "/assets/img/shop/dpick-shop-20261220-10-airpods5.png",
+        "productUrl": "https://www.e-himart.co.kr/app/goods/goodsDetail?goodsNo=0070926961",
+        "affiliateUrl": "https://click.linkprice.com/click.php?m=himart&a=A100712538&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.e-himart.co.kr%2Fapp%2Fgoods%2FgoodsDetail%3FgoodsNo%3D0070926961",
+        "articleId": "dpick-shop-20261220-10-airpods5",
+        "snapshotDate": "2026-12-20"
+      },
+      "disclosure": {
+        "ko": "이 페이지의 구매 링크는 쿠팡 파트너스·링크프라이스 제휴 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+        "th": "ลิงก์ซื้อในหน้านี้เป็นส่วนหนึ่งของกิจกรรมพันธมิตร Coupang Partners และ LinkPrice ซึ่งเราอาจได้รับค่าคอมมิชชันจำนวนหนึ่ง",
+        "en": "Purchase links on this page are part of the Coupang Partners and LinkPrice affiliate programs, from which we may receive a commission."
+      },
+      "review": {
+        "oneLiner": {
+          "ko": "에어팟 5세대 노이즈캔슬링, 229,000원 — 최대혜택가 217,550원",
+          "th": "AirPods เจน 5 ตัดเสียงรบกวน 229,000 วอน — ราคาพิเศษสุด 217,550 วอน",
+          "en": "AirPods 5th gen noise cancelling at KRW 229,000 — best price KRW 217,550"
+        },
+        "pros": [
+          {
+            "ko": "액티브 노이즈캔슬링을 갖춘 Apple 에어팟 5세대",
+            "th": "AirPods เจน 5 ของ Apple พร้อมตัดเสียงรบกวนแบบแอคทีฟ",
+            "en": "Apple AirPods 5th gen with active noise cancelling"
+          },
+          {
+            "ko": "국내 정품 모델 번호(MKFT4KH/A)로 A/S 확인 가능",
+            "th": "รุ่นทางการในเกาหลี (MKFT4KH/A) ตรวจสอบการรับประกันได้",
+            "en": "Korean model number (MKFT4KH/A) for warranty checks"
+          },
+          {
+            "ko": "최대혜택가 217,550원으로 1만 원대 할인",
+            "th": "ราคาพิเศษสุด 217,550 วอน ประหยัดได้กว่าหมื่นวอน",
+            "en": "Best price KRW 217,550 saves over KRW 10,000"
+          }
+        ],
+        "cautions": [
+          {
+            "ko": "정가 할인율은 5%로 낮아 다른 판매처와 가격 비교가 필요",
+            "th": "ส่วนลดจากราคาปกติเพียง 5% ควรเทียบราคาร้านอื่น",
+            "en": "Only 5% off list — compare other sellers"
+          },
+          {
+            "ko": "최대혜택가 조건(카드·쿠폰·회원)을 확인",
+            "th": "ตรวจเงื่อนไขราคาพิเศษสุด (บัตร/คูปอง/สมาชิก)",
+            "en": "Check best-price conditions (card/coupon/membership)"
+          },
+          {
+            "ko": "모델 번호 지역 코드와 국내 A/S·정품 등록 확인",
+            "th": "ตรวจรหัสรุ่น การรับประกันในเกาหลี และลงทะเบียนสินค้าแท้",
+            "en": "Check region code, Korean service and genuine registration"
+          }
+        ],
+        "recommendedFor": [
+          {
+            "ko": "iPhone·iPad를 쓰는 iOS 사용자",
+            "th": "ผู้ใช้ iPhone/iPad",
+            "en": "iPhone/iPad users"
+          },
+          {
+            "ko": "출퇴근·비행기에서 노이즈캔슬링이 필요한 사람",
+            "th": "คนที่ต้องการตัดเสียงตอนเดินทาง/ขึ้นเครื่อง",
+            "en": "Commuters and flyers wanting noise cancelling"
+          },
+          {
+            "ko": "하이마트 혜택가로 정품 구매를 원하는 사람",
+            "th": "คนอยากซื้อสินค้าแท้ในราคาพิเศษของ Hi-Mart",
+            "en": "Shoppers wanting genuine stock at a Hi-Mart promo price"
+          }
+        ],
+        "notRecommendedFor": [
+          {
+            "ko": "가격 차이를 조금이라도 아끼려 온라인 최저가만 찾는 사람",
+            "th": "คนที่หาของถูกสุดออนไลน์เท่านั้น",
+            "en": "Anyone chasing the absolute lowest online price"
+          },
+          {
+            "ko": "안드로이드 폰에서 기능 제한을 감수 못 하는 사람",
+            "th": "ผู้ใช้ Android ที่ไม่สะดวกกับข้อจำกัดบางฟังก์ชัน",
+            "en": "Android users who cannot accept missing features"
+          }
+        ],
+        "checkpoints": [
+          {
+            "ko": "정품 등록·시리얼·국내 A/S",
+            "th": "ลงทะเบียนสินค้าแท้ หมายเลขซีเรียล และการรับประกันในเกาหลี",
+            "en": "Genuine registration, serial, Korean warranty"
+          },
+          {
+            "ko": "최대혜택가 조건과 최종 결제 금액",
+            "th": "เงื่อนไขราคาพิเศษสุดและยอดชำระสุดท้าย",
+            "en": "Best-price conditions and final total"
+          },
+          {
+            "ko": "배송비·초기 불량 교환",
+            "th": "ค่าส่งและการเปลี่ยนสินค้าเสียตั้งแต่แรก",
+            "en": "Shipping fee and DOA exchange"
+          }
+        ],
+        "verdict": {
+          "ko": "최대혜택가 기준으로는 경쟁력, 정가 할인율은 5%로 낮아 비교 구매.",
+          "th": "ที่ราคาพิเศษสุดน่าสนใจ แต่ส่วนลดจากราคาปกติ 5% ต่ำ ควรเปรียบเทียบราคา",
+          "en": "Competitive at the best price, but only 5% off list — shop around."
+        },
+        "categoryDisclaimer": {
+          "ko": "전압(220V)과 인증 정보는 구매 전 상세 페이지에서 다시 확인하세요. 해외 직구·병행수입 제품은 A/S가 다를 수 있습니다.",
+          "th": "โปรดตรวจแรงดันไฟ (220V) และการรับรองอีกครั้งหน้ารายละเอียดก่อนซื้อ สินค้านำเข้าหรือซื้อผ่านตัวแทนอาจได้บริการหลังการขายต่างออกไป",
+          "en": "Re-check voltage (220V) and certification on the product page. Grey-import or overseas purchases may have different warranty terms."
+        },
+        "tags": [
+          "에어팟",
+          "노이즈캔슬링",
+          "하이마트",
+          "Apple"
+        ],
+        "ctaLabel": {
+          "ko": "👉 최저가·할인 확인하기",
+          "th": "👉 ดูราคาและส่วนลด",
+          "en": "👉 Check price & discount"
+        },
+        "reviewStatus": "template_filled_2026-12-21"
+      }
+    }
+  ],
+  "dataIssues": [
+    {
+      "productId": "coupang-8452461843",
+      "rank": 9,
+      "field": "title vs point",
+      "issue": "상품명은 \"2겹 점보롤\", 소개 문구(point)는 \"3겹 점보롤 16롤\"로 겹 수가 다르다.",
+      "action": "정제 상품 페이지에서 겹 수 확인 후 제목·리뷰 요약 확정. 확인 전까지 상세 확인 주의 문구 노출.",
+      "severity": "high"
+    },
+    {
+      "productId": "gmarket-2872005960",
+      "rank": 7,
+      "field": "point",
+      "issue": "point 문구의 \"하남쭈꾸미 5팩 — 500g×5팩 47,180원\"은 제목과 일치하나 매운맛 단계(보통매운맛)가 제목에만 있다.",
+      "action": "표시는 제목 기준 유지.",
+      "severity": "low"
+    },
+    {
+      "productId": "lotteon-LO2571424866",
+      "rank": 6,
+      "field": "benefitPrice",
+      "issue": "최대혜택가 27,540원은 benefitPrice 값이며 카드·쿠폰 조건이 붙을 수 있다.",
+      "action": "결제 화면에서 조건 확인 후 최종 금액 표기.",
+      "severity": "medium"
+    },
+    {
+      "productId": "himart-0070926961",
+      "rank": 10,
+      "field": "discount",
+      "issue": "정가 대비 할인율이 5%로 낮고 최대혜택가(217,550원)와 차이가 크다.",
+      "action": "두 가격을 모두 표기하고 조건 병기.",
+      "severity": "medium"
+    }
+  ],
+  "checks": {
+    "koThEnParity": "products 10개 모두 review의 모든 문자열이 ko/th/en 3개 키를 가진다.",
+    "noBaht": "th 문자열에 \"บาท\" 0건.",
+    "noFabricatedRating": "review에 별점·추천 지수 필드 없음(데이터에 없음).",
+    "snapshotConsistency": "products[].snapshot 값은 ranking100.json items[0..9] 값과 일치.",
+    "disclaimerAttached": "모든 product.review.categoryDisclaimer·disclosure 존재."
+  },
+  "sources": [
+    {
+      "id": "s_ranking100_live",
+      "title": "DPick 오늘의 쇼핑랭킹100 (ranking100.json, 2026-12-20 15:49 KST 스냅샷)",
+      "url": "https://dpick.pages.dev/data/ranking100.json",
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "s_ranking100_page",
+      "title": "DPick 오늘의 쇼핑랭킹100 탭",
+      "url": "https://dpick.pages.dev/",
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "s_food_label_law",
+      "title": "식품표시광고법 — 질병 예방·치료 효능 표시·광고 금지",
+      "url": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=215992",
+      "checkedAt": "2026-12-21"
+    }
+  ]
+}
