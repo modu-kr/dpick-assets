@@ -1,0 +1,1978 @@
+{
+  "schema": "dpick-affiliate-reconciliation/v1",
+  "kind": "affiliate-reconciliation",
+  "version": "1.0",
+  "generatedAt": "2026-12-20T16:12:00Z",
+  "generatedAtKst": "2026-12-21 01:12 KST",
+  "asOfDate": "2026-12-21",
+  "site": "https://dpick.pages.dev",
+  "author": "una (@una78) 요청 · DPick 정리",
+  "purpose": "제휴 6개사(쿠팡 파트너스·링크프라이스·아고다·클룩·티켓스·아이랄로) 월말 정산 CSV를 표준 7컬럼으로 정규화하고, 확정 주기·취소 반영 체크리스트와 GA4 affiliate_click 대사 SQL·규칙을 제공한다.",
+  "locales": [
+    "ko",
+    "en"
+  ],
+  "standardSchema": {
+    "columns": [
+      {
+        "name": "order_id",
+        "type": "string",
+        "required": true,
+        "definition": "주문·예약 건을 파트너 안에서 유일하게 식별하는 값. 주문번호가 없는 집계 리포트는 규칙적 합성키(row_key)를 넣고 raw_key_kind='synthetic'으로 남긴다.",
+        "examples": [
+          "KLOOK-BK-20261201-1234",
+          "LP:18000406750585"
+        ]
+      },
+      {
+        "name": "sub_id",
+        "type": "string",
+        "required": true,
+        "definition": "우리가 링크에 심은 추적 식별자. 쿠팡 subId, 링크프라이스 u_id, 아고다 tag, 클룩 aff_label1, Tiqets·Airalo sub_id를 표준화한다.",
+        "examples": [
+          "dpick-rank100",
+          "dpick-art-shop-emart-03-ko",
+          "dpick-art-travel-klook-01-ko"
+        ]
+      },
+      {
+        "name": "click_time",
+        "type": "timestamp",
+        "required": true,
+        "definition": "클릭 시각이 기준. 파트너 리포트가 클릭 시각을 주지 않으면 주문·예약 시각을 쓰고 clock_basis='order_time' 등으로 반드시 표기한다. 저장은 UTC ISO-8601, 원본 시각대는 raw_tz에 남긴다.",
+        "examples": [
+          "2026-12-01T03:12:44Z"
+        ]
+      },
+      {
+        "name": "order_amount",
+        "type": "numeric",
+        "required": true,
+        "definition": "주문·예약 금액(세금·수수료 차감 전 파트너 리포트 기준값). 아고다는 Booking Value(세전), 클룩은 Total Amount, 링크프라이스는 sales, Travelpayouts는 Booking value.",
+        "examples": [
+          "45800",
+          "129.50"
+        ]
+      },
+      {
+        "name": "commission",
+        "type": "numeric",
+        "required": true,
+        "definition": "확정·예정·취소 조정을 포함한 수수료(어드민 수수료 아님). 취소 환수는 음수로 보존한다.",
+        "examples": [
+          "1374",
+          "-1374",
+          "5.18"
+        ]
+      },
+      {
+        "name": "currency",
+        "type": "string",
+        "required": true,
+        "definition": "order_amount와 commission의 통화(ISO 4217 대문자 3자리). 통화가 다르면 행을 분리하거나 order_currency/commission_currency를 extras에 둔다.",
+        "examples": [
+          "KRW",
+          "USD",
+          "EUR"
+        ]
+      },
+      {
+        "name": "status",
+        "type": "string",
+        "required": true,
+        "definition": "정규화 상태: pending(예약·집계 대기) / confirmed(확정·정산 완료) / canceled(취소·환불) / adjusted(확정 후 조정·환수). 원본 상태 문자열은 raw_status에 그대로 보존한다.",
+        "enum": [
+          "pending",
+          "confirmed",
+          "canceled",
+          "adjusted"
+        ],
+        "examples": [
+          "confirmed"
+        ]
+      }
+    ],
+    "statusEnum": [
+      "pending",
+      "confirmed",
+      "canceled",
+      "adjusted"
+    ],
+    "extrasRecommended": [
+      "raw_status",
+      "clock_basis",
+      "raw_tz",
+      "raw_key_kind",
+      "product_name",
+      "merchant",
+      "currency_raw",
+      "exchange_rate",
+      "commission_krw",
+      "source_file",
+      "exported_at",
+      "loaded_at"
+    ],
+    "headerDispatchRule": "헤더 매칭은 lower-case·공백/하이픈/언더스코어 제거·전각→반각 정규화 후 aliases와 비교한다. 신규 헤더가 나오면 aliases에 추가하고 rawHeader를 보존한다.",
+    "statusNormalization": {
+      "coupang": [
+        {
+          "raw": "정산 리포트에 존재(확정)",
+          "status": "confirmed"
+        },
+        {
+          "raw": "실적 리포트 행(정산 전)",
+          "status": "pending"
+        },
+        {
+          "raw": "취소금액 > 0 또는 수익금 < 0",
+          "status": "adjusted",
+          "note": "취소·반품 차감. 순액은 commission 합계로 본다."
+        }
+      ],
+      "linkprice": [
+        {
+          "raw": "100 (일반)",
+          "status": "pending"
+        },
+        {
+          "raw": "200 (정산대기)",
+          "status": "pending"
+        },
+        {
+          "raw": "210 (정산완료)",
+          "status": "confirmed"
+        },
+        {
+          "raw": "300 (취소신청)",
+          "status": "canceled"
+        },
+        {
+          "raw": "310 (취소완료)",
+          "status": "canceled"
+        },
+        {
+          "raw": "음수 commission 또는 재배치 정상 취소 후 재생성",
+          "status": "adjusted",
+          "note": "배치 방식 머천트는 원 주문 취소 + 확정 재생성 행이 쌍으로 나타난다."
+        }
+      ],
+      "agoda": [
+        {
+          "raw": "cancelled by customer",
+          "status": "canceled"
+        },
+        {
+          "raw": "no-show / cancelled",
+          "status": "canceled"
+        },
+        {
+          "raw": "booked / confirmed (before check-out)",
+          "status": "pending"
+        },
+        {
+          "raw": "confirmed (after check-out) / departed / completed",
+          "status": "confirmed"
+        },
+        {
+          "raw": "Awaiting Finalization",
+          "status": "pending"
+        },
+        {
+          "raw": "amendment / adjustment (negative)",
+          "status": "adjusted"
+        }
+      ],
+      "klook": [
+        {
+          "raw": "Pending / Booked / Unpaid",
+          "status": "pending"
+        },
+        {
+          "raw": "Completed / Confirmed / Paid",
+          "status": "confirmed"
+        },
+        {
+          "raw": "Cancelled / Refunded / Returned",
+          "status": "canceled"
+        },
+        {
+          "raw": "Adjustment / Partial Refund",
+          "status": "adjusted"
+        }
+      ],
+      "tiqets": [
+        {
+          "raw": "Pending / processing",
+          "status": "pending"
+        },
+        {
+          "raw": "Confirmed / paid",
+          "status": "confirmed"
+        },
+        {
+          "raw": "Canceled / cancelled",
+          "status": "canceled"
+        },
+        {
+          "raw": "음수 Earnings / refund after payout",
+          "status": "adjusted"
+        }
+      ],
+      "airalo": [
+        {
+          "raw": "processing / pending",
+          "status": "pending"
+        },
+        {
+          "raw": "paid / confirmed",
+          "status": "confirmed"
+        },
+        {
+          "raw": "canceled / cancelled",
+          "status": "canceled"
+        },
+        {
+          "raw": "음수 paid_profit / clawback",
+          "status": "adjusted"
+        }
+      ]
+    }
+  },
+  "partners": [
+    {
+      "id": "coupang",
+      "order": 1,
+      "name": {
+        "ko": "쿠팡 파트너스",
+        "en": "Coupang Partners"
+      },
+      "networkType": "direct",
+      "programIds": {
+        "lptag": "AF0827620",
+        "defaultSubId": "dpick-rank100",
+        "existingSubIdNote": "새 subId는 [채널 아이디 관리] 등록 전까지 실적·정산에서 제외된다. 등록 전에는 dpick-rank100 유지."
+      },
+      "subIdParam": "subId",
+      "subIdPattern": "dpick-rank100 | dpick-art-shop-coupang-{nn}-{lang}",
+      "ga4PartnerValue": "coupang",
+      "report": {
+        "portalPath": "쿠팡 파트너스 > 리포트 > 실적 리포트(기간별·다이나믹 배너·실적 상세) / 수익 리포트(정산 리포트·지급 리포트)",
+        "exports": [
+          {
+            "name": "실적 리포트 다운로드(상품별 합계)",
+            "grain": "상품ID × 링크ID/채널ID × 조회기간 합계",
+            "maxRange": "최근 90일",
+            "format": "xlsx/csv (포털 다운로드)",
+            "hasOrderId": false,
+            "hasClickTime": false
+          },
+          {
+            "name": "정산 리포트",
+            "grain": "월 × 회원",
+            "fields": [
+              "정산월",
+              "회원ID",
+              "구매건수",
+              "취소건수",
+              "구매액",
+              "취소금액",
+              "수익"
+            ]
+          },
+          {
+            "name": "지급 리포트",
+            "grain": "월 × 회원",
+            "fields": [
+              "정산월",
+              "회원ID",
+              "공급가액",
+              "원천세(세금)",
+              "지급예정금액",
+              "지급일자",
+              "지급상태"
+            ]
+          }
+        ],
+        "documentedDetailFields": [
+          "날짜범위",
+          "상품(상품명·상품ID·주문건수·구매수량)",
+          "링크형태",
+          "링크ID",
+          "채널ID(하위ID=SUBID)",
+          "전환율",
+          "클릭수",
+          "매출",
+          "구매건수",
+          "수익금"
+        ],
+        "notes": [
+          "실적 리포트 클릭·구매·수익은 발생일 기준 익일 오후 12시 전후 반영.",
+          "실적 인정은 링크 클릭(접속) 시각 기준 24시간 내 모든 구매(본인 구매 제외).",
+          "실적 리포트는 해당 월 내 취소만 반영하고 정산 리포트는 익월 24일까지의 취소를 반영하므로 두 리포트 금액이 다르다.",
+          "다운로드 파일은 상품별 합계이므로 주문번호 단위 행이 없다 — order_id는 합성키로 생성하고 raw_key_kind='synthetic'으로 표시한다."
+        ],
+        "headerConfidence": "documented_fields_labels_unverified (공식 가이드 항목명은 확인, 실제 다운로드 파일 헤더 문자열은 포털 로그인 후 1차 익스포트로 확정 필요)"
+      },
+      "csvHeaderMapping": {
+        "order_id": {
+          "native": [
+            "(없음 — 상품별 합계 행)"
+          ],
+          "aliases": [
+            "주문번호",
+            "주문 번호",
+            "Order ID",
+            "주문ID"
+          ],
+          "transform": "synthetic row key: 'CP:' || yyyymm || ':' || COALESCE(channel_id,'') || ':' || COALESCE(product_id,'')",
+          "confidence": "documented_gap",
+          "raw_key_kind": "synthetic"
+        },
+        "sub_id": {
+          "native": [
+            "채널ID"
+          ],
+          "aliases": [
+            "채널ID",
+            "채널 ID",
+            "채널아이디",
+            "SUBID",
+            "SubId",
+            "subId",
+            "Channel ID"
+          ],
+          "transform": "trim; 비어 있으면 'dpick-rank100'으로 간주하지 말고 UNMAPPED_SUBID로 표시",
+          "confidence": "documented"
+        },
+        "click_time": {
+          "native": [
+            "조회 기간 시작일"
+          ],
+          "aliases": [
+            "날짜",
+            "기간",
+            "조회기간",
+            "Date",
+            "Period"
+          ],
+          "transform": "period_start + 'T00:00:00+09:00' → UTC",
+          "clock_basis": "period_start",
+          "confidence": "documented_gap",
+          "note": "클릭 시각 없음. GA4와 일별 대사할 때는 기간을 분할 조회(일별)해 남긴다."
+        },
+        "order_amount": {
+          "native": [
+            "매출",
+            "구매액"
+          ],
+          "aliases": [
+            "매출",
+            "구매액",
+            "매출액",
+            "판매금액",
+            "Sales",
+            "Purchase Amount"
+          ],
+          "transform": "원 단위 정수 → numeric",
+          "confidence": "documented"
+        },
+        "commission": {
+          "native": [
+            "수익금",
+            "수익"
+          ],
+          "aliases": [
+            "수익금",
+            "수익",
+            "커미션",
+            "Commission",
+            "Earnings"
+          ],
+          "transform": "음수 허용(취소 차감). 지급 리포트의 공급가액·원천세는 payments에 별도 저장",
+          "confidence": "documented"
+        },
+        "currency": {
+          "native": [
+            "(없음 — KRW 고정)"
+          ],
+          "aliases": [
+            "통화",
+            "Currency"
+          ],
+          "transform": "constant 'KRW'",
+          "confidence": "documented"
+        },
+        "status": {
+          "native": [
+            "(정산 리포트 존재 여부·취소금액·수익금 부호로 판정)"
+          ],
+          "aliases": [
+            "상태",
+            "Status",
+            "지급상태"
+          ],
+          "transform": "statusNormalization.coupang",
+          "confidence": "documented_rule"
+        }
+      },
+      "settlement": {
+        "currency": "KRW",
+        "attribution": "클릭 시각 기준 24시간 내 구매",
+        "cycle": "실적 발생월 기준 익월 25일 실적 확정(취소·반품 반영) → 익익월 15일 지급(+45일, 주말·공휴일이면 다음 영업일)",
+        "confirmationRule": "익월 25일 확정. 실적 리포트와 정산 리포트 금액 차이의 원인은 확정 전 취소 반영 시점 차이(정산 리포트는 익월 24일까지 취소 반영).",
+        "payoutRule": "익익월 15일 계좌 입금(별도 신청 없음). 월 정산액 10,000원 초과 시 지급, 최대 6개월 이월.",
+        "minimumPayout": "10,000 KRW 초과",
+        "cancellationRule": "취소·반품은 발생 시점 기준 마이너스 수익으로 차감. 확정 후 취소는 다음 달 수익에서 차감되어 음수로 보일 수 있다. 지급 후 취소도 이후 정산에서 환수.",
+        "taxAndFees": "개인: 원천세(소득세 3%+지방소득세 0.3%) 차감 후 지급예정금액. 사업자: 세금계산서 역발행(익월 26일 발행, 익익월 10일 승인 마감).",
+        "checklist": [
+          {
+            "id": "CP-1",
+            "when": "익월 1~3일",
+            "check": "기간별 리포트에서 전월 일별 클릭·매출·구매건수·수익금을 90일 제한 내에 내려받아 raw 저장(sha256)."
+          },
+          {
+            "id": "CP-2",
+            "when": "익월 3일",
+            "check": "실적 상세 리포트의 채널ID(SubID)별 행을 정규화. 채널ID 공란이나 dpick-* 외 값(예: dpick-rank100 외 임의값)을 UNMAPPED_SUBID로 분리."
+          },
+          {
+            "id": "CP-3",
+            "when": "익월 25일",
+            "check": "정산 리포트를 다시 받아 v1과 비교. 구매액·취소금액·수익 차이를 cancelDelta에 기록."
+          },
+          {
+            "id": "CP-4",
+            "when": "익월 25일",
+            "check": "지급 리포트의 공급가액 − 원천세 = 지급예정금액인지 대조하고 지급상태를 확인."
+          },
+          {
+            "id": "CP-5",
+            "when": "익익월 15일",
+            "check": "은행 입금액과 지급예정금액 일치 확인. 미달·이월이면 carryOver에 기록."
+          },
+          {
+            "id": "CP-6",
+            "when": "상시",
+            "check": "새 subId를 링크에 붙이기 전 [채널 아이디 관리] 등록 여부 확인(미등록 시 실적 제외)."
+          }
+        ]
+      }
+    },
+    {
+      "id": "linkprice",
+      "order": 2,
+      "name": {
+        "ko": "링크프라이스",
+        "en": "Linkprice"
+      },
+      "networkType": "affiliate-network",
+      "programIds": {
+        "siteCode": "A100712538",
+        "clickBase": "https://click.linkprice.com/click.php",
+        "clickExtra": "l=9999&l_cd1=3&l_cd2=0",
+        "approvedMerchants": [
+          "gmarket",
+          "auction",
+          "emart",
+          "lotteon",
+          "himart",
+          "tossshop",
+          "yes24",
+          "iherb",
+          "agoda(래퍼)"
+        ]
+      },
+      "subIdParam": "u_id",
+      "subIdPattern": "dpick-art-shop-{merchant}-{nn}-{lang} (max 40 chars)",
+      "ga4PartnerValue": "linkprice (GA4 merchant = u.searchParams.get('m'))",
+      "report": {
+        "portalPath": "링크프라이스 Affiliate Center > 리포트(실적·취소·정산) 및 실적 조회 오픈 API(GET /affiliate/translist.php)",
+        "exports": [
+          {
+            "name": "Affiliate Center 리포트 다운로드(월/일)",
+            "grain": "주문(trlog_id) 단위",
+            "format": "포털 다운로드(csv/xlsx) — 헤더 문자열은 로그인 확인 필요",
+            "hasOrderId": true,
+            "hasClickTime": false
+          },
+          {
+            "name": "실적 조회 오픈 API translist.php",
+            "grain": "주문 단위 JSON",
+            "fields": [
+              "trlog_id",
+              "m_id",
+              "o_cd",
+              "p_cd",
+              "p_nm",
+              "it_cnt",
+              "user_id",
+              "status",
+              "c_cd",
+              "create_time_stamp",
+              "applied_pgm_id",
+              "yyyymmdd",
+              "hhmiss",
+              "trans_comment",
+              "sales",
+              "commission",
+              "pgm_name",
+              "is_pc",
+              "pur_rate"
+            ],
+            "hasOrderId": true,
+            "hasClickTime": false
+          }
+        ],
+        "notes": [
+          "u_id(회원식별값)가 API의 user_id(리워드 API에서는 affiliate_user_id)로 돌아온다.",
+          "status: 100 일반, 200 정산대기, 210 정산완료, 300 취소신청, 310 취소완료.",
+          "머천트 정산은 매월 20일~익월 5일, 실적 발생월 기준 익익월 6일 확정/취소 처리(예: 5/24 구매 → 7/6 정산 완료).",
+          "일반 머천트는 구매월 기준 익익월 정산. 여행 머천트는 예약 시 실적이 익익월 정산에서 취소되고 이용 완료 시 실적이 확정된다.",
+          "배치 방식 머천트는 원 실적을 전부 취소한 뒤 확정 실적을 재생성하므로 같은 주문에 취소(-)와 확정(+) 행이 쌍으로 보일 수 있다."
+        ],
+        "headerConfidence": "api_fields_verified_official / portal_csv_labels_unverified"
+      },
+      "csvHeaderMapping": {
+        "order_id": {
+          "native": [
+            "o_cd (주문번호)"
+          ],
+          "aliases": [
+            "주문번호",
+            "주문 번호",
+            "o_cd",
+            "order_code",
+            "주문코드"
+          ],
+          "transform": "trim. 비어 있으면 trlog_id 사용",
+          "fallback": "trlog_id",
+          "confidence": "verified_api"
+        },
+        "sub_id": {
+          "native": [
+            "user_id (u_id로 전달된 값)"
+          ],
+          "aliases": [
+            "u_id",
+            "user_id",
+            "회원식별값",
+            "회원 식별값",
+            "affiliate_user_id",
+            "UID"
+          ],
+          "transform": "URL decode 후 trim; 'pool' 등 레거시는 LEGACY_SUBID",
+          "confidence": "verified_api"
+        },
+        "click_time": {
+          "native": [
+            "yyyymmdd + hhmiss (주문일시)"
+          ],
+          "aliases": [
+            "주문일자",
+            "주문일시",
+            "구매일",
+            "yyyymmdd",
+            "hhmiss",
+            "Order Date"
+          ],
+          "transform": "yyyymmdd+hhmiss → 'YYYY-MM-DDTHH:MM:SS+09:00' → UTC",
+          "clock_basis": "order_time",
+          "confidence": "verified_api",
+          "note": "클릭 시각이 아니라 주문 시각이다. click_time 표준 컬럼에 넣되 clock_basis로 구분한다."
+        },
+        "order_amount": {
+          "native": [
+            "sales (판매 합계금액)"
+          ],
+          "aliases": [
+            "sales",
+            "판매금액",
+            "판매 합계금액",
+            "구매금액",
+            "결제금액"
+          ],
+          "transform": "numeric (기본 KRW)",
+          "confidence": "verified_api"
+        },
+        "commission": {
+          "native": [
+            "commission (어필 커미션)"
+          ],
+          "aliases": [
+            "commission",
+            "커미션",
+            "수수료",
+            "예상수수료"
+          ],
+          "transform": "numeric. 취소·재생성 행은 음수/양수 모두 보존",
+          "confidence": "verified_api"
+        },
+        "currency": {
+          "native": [
+            "(API currency 파라미터 기본 KRW)"
+          ],
+          "aliases": [
+            "currency",
+            "통화"
+          ],
+          "transform": "constant 'KRW' (currency 파라미터로 조회한 경우 그 통화)",
+          "confidence": "verified_api"
+        },
+        "status": {
+          "native": [
+            "status 코드"
+          ],
+          "aliases": [
+            "status",
+            "상태",
+            "정산상태",
+            "취소여부",
+            "cancel_flag"
+          ],
+          "transform": "100→pending, 200→pending, 210→confirmed, 300→canceled, 310→canceled; 음수 commission 또는 재생성 쌍은 adjusted",
+          "confidence": "verified_api"
+        }
+      },
+      "settlement": {
+        "currency": "KRW",
+        "attribution": "u_id로 전달된 링크 클릭(머천트별 쿠키·실적 전송 시점 상이 — 머천트 상세정보의 실시간 커미션·유의사항 확인)",
+        "cycle": "실적 발생월 기준 익익월 6일 확정/취소 처리(머천트 정산 20일~익월 5일). 커미션 신청: 매월 6~15일, 지급 16~20일(약관 제23조·후기 기준 — AC 공지 재확인).",
+        "confirmationRule": "매월 6일 전전월 실적 확정. 배치 머천트는 전월 실적 전체 취소 후 확정본 재생성.",
+        "payoutRule": "확정 커미션 20,000원 이상부터 10,000원 단위 신청 가능, 미달 시 이월. 신청 후 16~20일 입금. 미신청분은 다음 달 이월.",
+        "minimumPayout": "20,000 KRW (10,000 KRW 단위 신청)",
+        "cancellationRule": "status 300/310, cancel_flag=Y. 머천트가 매월 20일~익월 5일 확정·취소 실적을 전달하며, 확정 후 취소·환불은 다음 정산에서 차감.",
+        "taxAndFees": "개인 지급 시 소득세 등 원천징수(약관·AC 안내 확인), 사업자 세금계산서 여부는 AC 정산 내역 확인.",
+        "checklist": [
+          {
+            "id": "LP-1",
+            "when": "익월 1~3일",
+            "check": "리포트(또는 translist.php yyyymm=YYYYMM, per_page=1000)로 전월 전 머천트 실적을 내려받는다. 응답 result=0, list_count와 행 수 일치 확인."
+          },
+          {
+            "id": "LP-2",
+            "when": "익월 3일",
+            "check": "user_id(u_id)별 집계로 sub_id 매핑표와 대조. u_id 누락 행은 UNMAPPED_SUBID, 'pool'은 LEGACY_SUBID."
+          },
+          {
+            "id": "LP-3",
+            "when": "익익월 6일",
+            "check": "확정일 이후 cancel_flag=Y와 status=210/310을 다시 조회해 v1과 delta를 기록. 배치 머천트의 취소(-)/재생성(+) 쌍을 중복으로 세지 않는다."
+          },
+          {
+            "id": "LP-4",
+            "when": "익익월 6~15일",
+            "check": "확정 커미션 합계가 20,000원 이상인지 확인하고 6~15일 사이에 인출 신청(10,000원 단위)."
+          },
+          {
+            "id": "LP-5",
+            "when": "익익월 16~20일",
+            "check": "입금액과 신청 금액 일치 확인. 차액은 transfer_comment(취소 사유)와 대조."
+          },
+          {
+            "id": "LP-6",
+            "when": "상시",
+            "check": "여행 머천트(agoda 래퍼 등)는 예약 실적이 익익월 취소될 수 있으므로 이용 완료 실적이 확정될 때까지 pending으로 둔다."
+          }
+        ]
+      }
+    },
+    {
+      "id": "agoda",
+      "order": 3,
+      "name": {
+        "ko": "아고다 (Agoda Partner Program)",
+        "en": "Agoda Partner Program"
+      },
+      "networkType": "direct",
+      "programIds": {
+        "cid": "1729890",
+        "tagParam": "tag",
+        "urlTemplate": "https://www.agoda.com/{locale}/partners/partnersearch.aspx?city={cityId}&cid=1729890&tag=dpick-art-travel-agoda-{nn}-{lang}&los=2&rooms=1&adults=2",
+        "legacyNote": "라이브 config.js에는 링크프라이스 agoda 래퍼(code=agoda)도 남아 있다. 래퍼 링크는 GA4에서 partner=linkprice, merchant=agoda로 잡히고 실적은 링크프라이스 리포트에 들어간다. 2026-12-20 travel-subid patch v2의 직접 아고다 파트너 URL(tag=dpick-...)이 배포되면 이 파트너의 tag 기준으로 대사한다."
+      },
+      "subIdParam": "tag",
+      "subIdPattern": "dpick-art-travel-agoda-{nn}-{lang}",
+      "ga4PartnerValue": "agoda (직접 링크) / linkprice+merchant=agoda (래퍼 링크)",
+      "report": {
+        "portalPath": "Agoda Partner Center > Reporting > Reports (Booking Date / Departure Date / Payment Date) > Generate > Export, Reports > Invoice",
+        "exports": [
+          {
+            "name": "Booking Date report",
+            "grain": "예약 생성 건",
+            "dateType": "booking_date",
+            "hasOrderId": true,
+            "hasClickTime": false
+          },
+          {
+            "name": "Departure Date report",
+            "grain": "체크아웃 완료 건",
+            "dateType": "departure_date",
+            "hasOrderId": true,
+            "hasClickTime": false
+          },
+          {
+            "name": "Payment Date report (월 확정 수수료)",
+            "grain": "지급 예정 수수료",
+            "dateType": "payment_date",
+            "hasOrderId": true,
+            "hasClickTime": false,
+            "note": "예: 7월 커미션을 보려면 8/1~8/31 payment date로 조회. 8월에는 7월 체크아웃 Pay at Agoda + 6월 체크아웃 Pay at Hotel이 포함된다."
+          }
+        ],
+        "documentedColumns": [
+          "Booking ID",
+          "Booking date",
+          "Check-in date",
+          "Check-out date",
+          "Hotel/Property",
+          "Site ID (CID)",
+          "Tag/Sub ID (header unverified)",
+          "Booking Value",
+          "Commission",
+          "Currency",
+          "Status"
+        ],
+        "statusValues": [
+          "cancelled by customer",
+          "fully booked",
+          "confirmed",
+          "departed",
+          "Awaiting Finalization"
+        ],
+        "notes": [
+          "수수료는 체크아웃 완료(departed)된 숙박에만 발생. 체크아웃 전까지는 'Awaiting Finalization'.",
+          "수수료 = Booking Value(세금·수수료 제외) × Affiliate Commission Percentage. 통화 USD.",
+          "월별 등급: 1~50건 4%, 51~100건 4.5%, 101~200건 5%, 201~1000건 6%, 1000건 초과 7% (Partner Center 도움말 기준, 매월 초기화). 계약서 PDF의 구 표(4/4.5/5%)와 다를 수 있으므로 포털 공지 확인.",
+          "지급: Pay at Agoda는 체크아웃 후 1개월, Pay at Hotel은 체크아웃 후 2개월 결제일. 매월 1일 계산, 15일까지 지급, 최소 US$200 미달 시 이월. 직접 계좌이체, 해외 TT US$10 계좌 수수료가 붙을 수 있다.",
+          "취소·노쇼는 다음 주기 명세에서 차감."
+        ],
+        "headerConfidence": "documented_fields_partial (공식 도움말·계약서 항목명 확인, Export 헤더 문자열과 Tag 컬럼 표시명은 포털 익스포트로 확인 필요)"
+      },
+      "csvHeaderMapping": {
+        "order_id": {
+          "native": [
+            "Booking ID"
+          ],
+          "aliases": [
+            "Booking ID",
+            "BookingId",
+            "Booking No",
+            "예약번호",
+            "예약 ID"
+          ],
+          "transform": "trim, string",
+          "confidence": "documented"
+        },
+        "sub_id": {
+          "native": [
+            "Tag",
+            "Sub ID (추정)"
+          ],
+          "aliases": [
+            "Tag",
+            "tag",
+            "Sub ID",
+            "SubID",
+            "Sub-Id",
+            "Affiliate Tag",
+            "Campaign Tag"
+          ],
+          "transform": "trim; 없으면 booking 단위 추적 불가로 UNMAPPED_SUBID",
+          "confidence": "inferred_verify_on_first_export"
+        },
+        "click_time": {
+          "native": [
+            "Booking date"
+          ],
+          "aliases": [
+            "Booking date",
+            "Booking Date",
+            "Booking Created",
+            "예약일",
+            "예약일자"
+          ],
+          "transform": "date/datetime → UTC, clock_basis='booking_time'",
+          "clock_basis": "booking_time",
+          "confidence": "documented"
+        },
+        "order_amount": {
+          "native": [
+            "Booking Value"
+          ],
+          "aliases": [
+            "Booking Value",
+            "Booking Amount",
+            "Booking Value (USD)",
+            "예약금액"
+          ],
+          "transform": "세금·수수료 제외 세전 금액 → numeric",
+          "confidence": "documented"
+        },
+        "commission": {
+          "native": [
+            "Commission",
+            "Affiliate Commission"
+          ],
+          "aliases": [
+            "Commission",
+            "Affiliate Commission",
+            "Estimated Commission",
+            "수수료",
+            "예상 수수료"
+          ],
+          "transform": "USD numeric. 'Awaiting Finalization'은 pending으로 두고 확정 후 confirmed",
+          "confidence": "documented"
+        },
+        "currency": {
+          "native": [
+            "Currency"
+          ],
+          "aliases": [
+            "Currency",
+            "Commission Currency",
+            "통화"
+          ],
+          "transform": "대문자 ISO 4217; 없으면 'USD'",
+          "confidence": "documented"
+        },
+        "status": {
+          "native": [
+            "Status"
+          ],
+          "aliases": [
+            "Status",
+            "Booking Status",
+            "상태",
+            "예약상태"
+          ],
+          "transform": "statusNormalization.agoda",
+          "confidence": "documented"
+        }
+      },
+      "settlement": {
+        "currency": "USD",
+        "attribution": "cid=1729890 + tag(우리 subId). 예약 시점·체크아웃 기준 attribution. 다른 랜딩/사이트 ID로 잡히면 누락될 수 있다.",
+        "cycle": "매월 1일 정산 계산 → 15일까지 지급. Pay at Agoda: 체크아웃(숙박 완료) 1개월 후 결제일 / Pay at Hotel: 체크아웃 2개월 후 결제일.",
+        "confirmationRule": "체크아웃 완료(departed) 후 확정. 예약 확정·체크인 전 booking은 'Awaiting Finalization'으로 pending.",
+        "payoutRule": "최소 US$200, 미달 시 이월. 직접 계좌이체(해외 TT는 US$10 차감 가능).",
+        "minimumPayout": "200 USD",
+        "cancellationRule": "취소·노쇼는 다음 명세에서 차감. 체크아웃 전 취소는 수수료 미발생. 확정 후 조정분은 다음 달 지급에서 ± 반영.",
+        "taxAndFees": "수수료 USD. 계약상 수수료에 대한 세금은 약관·파트너센터 기준 확인. TT US$10 수수료 가능.",
+        "checklist": [
+          {
+            "id": "AG-1",
+            "when": "익월 1~3일",
+            "check": "Payment Date report로 전월 지급 대상(전전월 Pay at Hotel 포함)을 익스포트하고, 같은 기간 Booking Date report를 따로 저장."
+          },
+          {
+            "id": "AG-2",
+            "when": "익월 3일",
+            "check": "Tag(=sub_id)별로 집계. Tag가 비었거나 dpick-* 패턴이 아니면 UNMAPPED_SUBID. 링크프라이스 래퍼로 유입된 예약은 linkprice 리포트에서도 중복 여부 확인."
+          },
+          {
+            "id": "AG-3",
+            "when": "익월 3일",
+            "check": "Departed 상태만 confirmed로 집계하고 'cancelled by customer'는 canceled, 'Awaiting Finalization'은 pending으로 분리."
+          },
+          {
+            "id": "AG-4",
+            "when": "익월 15일 전",
+            "check": "월 등급(건수→수수료율)이 적용됐는지 확인하고, US$200 이상이면 Invoice/명세를 내려받아 합계 대조."
+          },
+          {
+            "id": "AG-5",
+            "when": "지급 후",
+            "check": "은행 입금액(USD)과 명세 차액(TT US$10 등)을 기록. 미달 이월은 carryOver에 기록."
+          },
+          {
+            "id": "AG-6",
+            "when": "상시",
+            "check": "직접 링크(cid+tag)와 링크프라이스 래퍼(agoda 머천트) 중 어느 URL이 라이브인지 배포 버전별로 기록해 월별 대사 범위를 정한다."
+          }
+        ]
+      }
+    },
+    {
+      "id": "klook",
+      "order": 4,
+      "name": {
+        "ko": "클룩 (Klook Affiliate)",
+        "en": "Klook Affiliate"
+      },
+      "networkType": "direct",
+      "programIds": {
+        "aid": "148742",
+        "currencyParam": "_currency=USD",
+        "localeMap": {
+          "ko": "ko",
+          "th": "th",
+          "en": "en-US"
+        }
+      },
+      "subIdParam": "aff_label1",
+      "subIdPattern": "dpick-art-travel-klook-{nn}-{lang} | 기타 dpick-*",
+      "ga4PartnerValue": "klook",
+      "report": {
+        "portalPath": "Klook Affiliate Portal > Performance(효과) > Order List(주문 목록) > Export(엑셀) / Overview / Settlement Records",
+        "exports": [
+          {
+            "name": "Order List Export",
+            "grain": "예약(주문) 단위",
+            "format": "xlsx/csv",
+            "hasOrderId": true,
+            "hasClickTime": false
+          },
+          {
+            "name": "Monthly summary(계약 3.12)",
+            "grain": "월 요약",
+            "format": "포털",
+            "hasOrderId": false,
+            "hasClickTime": false
+          }
+        ],
+        "documentedColumns": [
+          "Order ID / Booking ID",
+          "Booking Date",
+          "Activity / Product",
+          "Booking Status",
+          "Total Amount / Booking Amount",
+          "Commission",
+          "Currency",
+          "Affiliate Label (aff_label1) — header unverified"
+        ],
+        "notes": [
+          "계약(2025-06-25): last click, 쿠키 30일(호텔 카테고리 7일). 실제 서비스가 제공된 Materialized Transaction만 수수료 대상.",
+          "계약 3.3: 수수료는 각 Materialized Transaction 후 3개월(Validation Period) 뒤 지급 가능, 기간 내 취소 시 미지급.",
+          "제3자 안내(2026-11): 2026-07-01부터 '주문 완료 또는 바우처 사용 다음 달' 지급으로 바뀌었다는 정보가 있어 포털 공지로 재확인 필요.",
+          "최소 지급: 계약 3.4 은행 송금 US$150. 구버전 안내는 PayPal/Alipay US$50, 은행 US$500로 상이. 포털의 내 계정 지급 조건 확인.",
+          "조정·환불은 다음 수수료에서 상계, 음수 잔액은 이월."
+        ],
+        "headerConfidence": "inferred_verify_on_first_export (포털 Export 헤더는 로그인 확인 필요)"
+      },
+      "csvHeaderMapping": {
+        "order_id": {
+          "native": [
+            "Order ID",
+            "Booking ID"
+          ],
+          "aliases": [
+            "Order ID",
+            "Booking ID",
+            "Booking No",
+            "Order No",
+            "주문번호",
+            "예약번호"
+          ],
+          "transform": "trim, string",
+          "confidence": "inferred_verify_on_first_export"
+        },
+        "sub_id": {
+          "native": [
+            "Affiliate Label / aff_label1 (추정)"
+          ],
+          "aliases": [
+            "aff_label1",
+            "Affiliate Label",
+            "Sub ID",
+            "SubID",
+            "Channel",
+            "Label"
+          ],
+          "transform": "trim; 없으면 UNMAPPED_SUBID",
+          "confidence": "inferred_verify_on_first_export"
+        },
+        "click_time": {
+          "native": [
+            "Booking Date"
+          ],
+          "aliases": [
+            "Booking Date",
+            "Order Date",
+            "예약일",
+            "주문일"
+          ],
+          "transform": "datetime → UTC, clock_basis='booking_time'",
+          "clock_basis": "booking_time",
+          "confidence": "inferred_verify_on_first_export"
+        },
+        "order_amount": {
+          "native": [
+            "Total Amount",
+            "Booking Amount"
+          ],
+          "aliases": [
+            "Total Amount",
+            "Booking Amount",
+            "Sales Amount",
+            "결제금액",
+            "예약금액"
+          ],
+          "transform": "numeric",
+          "confidence": "inferred_verify_on_first_export"
+        },
+        "commission": {
+          "native": [
+            "Commission"
+          ],
+          "aliases": [
+            "Commission",
+            "Estimated Commission",
+            "수수료",
+            "커미션"
+          ],
+          "transform": "numeric; 취소·조정은 음수 보존",
+          "confidence": "inferred_verify_on_first_export"
+        },
+        "currency": {
+          "native": [
+            "Currency"
+          ],
+          "aliases": [
+            "Currency",
+            "통화"
+          ],
+          "transform": "대문자; 없으면 'USD'(_currency=USD 링크 기준)",
+          "confidence": "inferred_verify_on_first_export"
+        },
+        "status": {
+          "native": [
+            "Status",
+            "Booking Status"
+          ],
+          "aliases": [
+            "Status",
+            "Booking Status",
+            "Order Status",
+            "상태"
+          ],
+          "transform": "statusNormalization.klook",
+          "confidence": "inferred_verify_on_first_export"
+        }
+      },
+      "settlement": {
+        "currency": "USD",
+        "attribution": "last click, 30일 쿠키(호텔 7일). aff_label1로 서브 아이디 전달.",
+        "cycle": "계약 기준: Materialized Transaction 후 3개월 Validation Period 경과 후 지급(월별 정산). 2026-07-01 제도 변경설(주문 완료·바우처 사용 다음 달 지급)은 포털 공지 확인.",
+        "confirmationRule": "운영사가 서비스 제공을 확인한 Materialized Transaction만 확정. Validation Period 내 취소 시 수수료 미지급.",
+        "payoutRule": "USD 지급. 최소 US$150(계약, 은행 송금). 미달 시 이월 또는 수수료 부담 조기 지급 선택(계약 3.5). 포털 결제수단별 최소액 확인.",
+        "minimumPayout": "150 USD (계약 3.4; 포털 결제수단별 상이 가능)",
+        "cancellationRule": "Validation Period 내 취소 시 무효. 지급 후 조정 사유 발생 시 다음 수수료에서 상계, 음수 잔액 이월.",
+        "taxAndFees": "USD 지급. 은행 수수료는 약관상 어필리에이트 부담(3.9).",
+        "checklist": [
+          {
+            "id": "KL-1",
+            "when": "익월 1~3일",
+            "check": "Performance > Order List에서 전월 Booking Date 주문을 Export하고 Overview의 클릭·전환·수수료 합계를 캡처."
+          },
+          {
+            "id": "KL-2",
+            "when": "익월 3일",
+            "check": "aff_label1(sub_id)별로 집계하고 상태를 pending/confirmed/canceled로 정규화. 'Confirmed'라도 Validation Period 전이면 pending_validation으로 메모."
+          },
+          {
+            "id": "KL-3",
+            "when": "익월 3일",
+            "check": "Booking Date로 잡힌 주문을 3개월 전 주문(Validation Period 만료분)과 대조해 확정·취소 변화를 기록."
+          },
+          {
+            "id": "KL-4",
+            "when": "분기(확정 후)",
+            "check": "Settlement Records에서 지급 대상 합계와 US$150 최소액 도달 여부 확인. 미달 시 이월 기록."
+          },
+          {
+            "id": "KL-5",
+            "when": "지급 후",
+            "check": "입금액·환전 명세 확인. 조정·환불 상계가 있었다면 adjusted 행으로 기록."
+          },
+          {
+            "id": "KL-6",
+            "when": "상시",
+            "check": "호텔 카테고리 7일 쿠키·last click 규칙을 감안해 GA4 클릭과 전환 시차를 ±90일 창으로 본다."
+          }
+        ]
+      }
+    },
+    {
+      "id": "tiqets",
+      "order": 5,
+      "name": {
+        "ko": "티켓스 (Travelpayouts 경유)",
+        "en": "Tiqets (via Travelpayouts)"
+      },
+      "networkType": "travelpayouts",
+      "programIds": {
+        "marker": "824226",
+        "project": "619165",
+        "campaign_id": "89",
+        "p": "2074",
+        "linkBase": "https://tp.media/r"
+      },
+      "subIdParam": "sub_id",
+      "subIdPattern": "dpick-art-travel-tiqets-{nn}-{lang} (Travelpayouts SubID: 영문·숫자·밑줄, 최대 4096자)",
+      "ga4PartnerValue": "tiqets (tp.media u=tiqets.com 호스트)",
+      "report": {
+        "portalPath": "Travelpayouts > Reports > Performance / Bookings (Program=Tiqets 필터, SubID 열 표시) > Download CSV. 또는 Statistics API POST /statistics/v1/execute_query (campaign_id=89)",
+        "exports": [
+          {
+            "name": "Travelpayouts Bookings CSV",
+            "grain": "booking 상태 변경 action 단위",
+            "format": "csv",
+            "hasOrderId": true,
+            "hasClickTime": false
+          },
+          {
+            "name": "Travelpayouts Performance CSV",
+            "grain": "program × 기간(또는 SubID·일·월)",
+            "format": "csv",
+            "hasOrderId": false,
+            "hasClickTime": false,
+            "fields": [
+              "Program",
+              "Excludes bot traffic",
+              "Impressions",
+              "Clicks",
+              "Pending",
+              "Canceled",
+              "Confirmed",
+              "ECPC",
+              "Earnings",
+              "Potential earnings"
+            ]
+          },
+          {
+            "name": "Tiqets Reporting API /v2/reports/orders (직접 계약 시)",
+            "grain": "order 단위",
+            "fields": [
+              "order_reference_id",
+              "basket_reference_id",
+              "click_id",
+              "device",
+              "campaign_name",
+              "product_id",
+              "package_id",
+              "order_fulfilled_at",
+              "visit_date",
+              "visit_timeslot",
+              "sitebrand_name",
+              "sitebrand_shortname",
+              "customer_booking_language",
+              "customer_self_cancellation_deadline",
+              "customer_charged_currency",
+              "customer_country_code",
+              "customer_ip_country",
+              "currency",
+              "sale_order_value_incl_vat",
+              "commission_excl_vat",
+              "variants"
+            ]
+          }
+        ],
+        "notes": [
+          "Travelpayouts Bookings 컬럼: Program, Date, Description, Booking ID, SubID, Booking type, Status(Confirmed/Pending/Canceled), Booking value, Earnings, Potential earnings.",
+          "API 필드: action_id, external_click_id, sub_id, price_usd(또는 _eur), paid_profit_usd, state(paid/processing/canceled), date, updated_at, created_at.",
+          "티켓스 직접 계약 지급은 방문일(visit date) 기준 전월 주문을 매월 초 self-billing 인보이스로 발행하고 30일 내 지급(역외 계좌 €100 최소). Travelpayouts 경유 시 지급은 Travelpayouts 주기(익월 10일 고정, 11~20일 지급)와 최소액(WebMoney $10/PayPal $50/은행 $400)을 따른다.",
+          "Tiqets via Travelpayouts 수수료율 3.5~8%(헤드라인 8%, 30일 쿠키). 직접 계약은 gross margin share."
+        ],
+        "headerConfidence": "travelpayouts_csv_columns_documented / tiqets_api_fields_verified"
+      },
+      "csvHeaderMapping": {
+        "order_id": {
+          "native": [
+            "Booking ID"
+          ],
+          "aliases": [
+            "Booking ID",
+            "BookingID",
+            "action_id",
+            "order_reference_id",
+            "Booking Reference"
+          ],
+          "transform": "trim, string. 상태 변경 action이 여러 행이면 Booking ID로 묶고 최종 상태 우선",
+          "confidence": "documented"
+        },
+        "sub_id": {
+          "native": [
+            "SubID"
+          ],
+          "aliases": [
+            "SubID",
+            "Sub ID",
+            "sub_id",
+            "SubId"
+          ],
+          "transform": "trim; Travelpayouts SubID 형식(영숫자·_) 확인",
+          "confidence": "documented"
+        },
+        "click_time": {
+          "native": [
+            "Date"
+          ],
+          "aliases": [
+            "Date",
+            "date",
+            "created_at",
+            "updated_at",
+            "Action Date"
+          ],
+          "transform": "datetime → UTC, clock_basis='action_time' (API는 date=booking date, created_at=레코드 생성, updated_at=최종 변경)",
+          "clock_basis": "action_time",
+          "confidence": "documented"
+        },
+        "order_amount": {
+          "native": [
+            "Booking value"
+          ],
+          "aliases": [
+            "Booking value",
+            "Price",
+            "price_usd",
+            "price_eur",
+            "sale_order_value_incl_vat",
+            "Booking Value"
+          ],
+          "transform": "numeric; API는 price_<통화> 접미사로 통화 판별",
+          "confidence": "documented"
+        },
+        "commission": {
+          "native": [
+            "Earnings"
+          ],
+          "aliases": [
+            "Earnings",
+            "paid_profit_usd",
+            "paid_profit_eur",
+            "commission_excl_vat",
+            "Commission",
+            "Profit"
+          ],
+          "transform": "numeric; Pending은 potential_earnings로 분리",
+          "confidence": "documented"
+        },
+        "currency": {
+          "native": [
+            "(계정 통화 또는 price_/paid_profit_ 접미사)"
+          ],
+          "aliases": [
+            "Currency",
+            "currency",
+            "customer_charged_currency",
+            "통화"
+          ],
+          "transform": "API 접미사 _usd→USD, _eur→EUR. CSV는 계정 통화(기본 USD) 기록",
+          "confidence": "documented"
+        },
+        "status": {
+          "native": [
+            "Status"
+          ],
+          "aliases": [
+            "Status",
+            "state",
+            "Booking type",
+            "상태"
+          ],
+          "transform": "Confirmed/paid→confirmed, Pending/processing→pending, Canceled→canceled; 동일 Booking ID의 마지막 action 상태 채택",
+          "confidence": "documented"
+        }
+      },
+      "settlement": {
+        "currency": "USD (Travelpayouts 계정 통화; API 필드 접미사로 판별)",
+        "attribution": "Travelpayouts marker 824226·trs 619165·campaign_id 89, 30일 쿠키(프로그램 기준).",
+        "cycle": "방문·체험 완료 후 브랜드가 Confirmed로 전환. Travelpayouts는 매월 10일 전월 확정 수익 고정, 11~20일 자동 지급.",
+        "confirmationRule": "Status Pending → Confirmed 전환 시 계정 잔액 반영. 취소·환불은 Canceled.",
+        "payoutRule": "Travelpayouts 지급 주기(11~20일). 최소액은 지급 수단별: PayPal USD 50, 해외통화계좌 USD 400, WebMoney USD 10. 미달 시 이월.",
+        "minimumPayout": "PayPal 50 USD / bank 400 USD / WebMoney 10 USD",
+        "cancellationRule": "취소·환불·chargeback은 Canceled 및 이후 차감. 확정 후 취소는 다음 지급에서 상계.",
+        "taxAndFees": "Travelpayouts 정산 통화 기준. 환전·은행 수수료는 Travelpayouts 정책 확인.",
+        "checklist": [
+          {
+            "id": "TQ-1",
+            "when": "익월 1~3일",
+            "check": "Travelpayouts Reports > Bookings에서 Program=Tiqets, 전월 기간, SubID 열 표시 후 CSV 다운로드. Performance CSV도 별도 저장."
+          },
+          {
+            "id": "TQ-2",
+            "when": "익월 3일",
+            "check": "Booking ID별 마지막 상태를 채택하고 Confirmed/Pending/Canceled로 정규화. 같은 Booking ID의 상태 이력은 event_log로 보존."
+          },
+          {
+            "id": "TQ-3",
+            "when": "익월 10일",
+            "check": "익월 10일 고정 후 Payouts report와 계정 잔액에서 Tiqets 몫을 분리. 최소 지급액 충족 여부 확인."
+          },
+          {
+            "id": "TQ-4",
+            "when": "익월 11~20일",
+            "check": "지급 상태(Sent/In review/Declined) 확인. 20일까지 Sent 아니면 support@travelpayouts.com 문의."
+          },
+          {
+            "id": "TQ-5",
+            "when": "직접 계약 전환 시",
+            "check": "Tiqets Reporting API /v2/reports/orders를 start_date·end_date(주문 확정일)로 조회해 order_reference_id·campaign_name(tq_campaign)·commission_excl_vat를 대사."
+          }
+        ]
+      }
+    },
+    {
+      "id": "airalo",
+      "order": 6,
+      "name": {
+        "ko": "아이랄로 (Travelpayouts 경유)",
+        "en": "Airalo (via Travelpayouts)"
+      },
+      "networkType": "travelpayouts",
+      "programIds": {
+        "marker": "824226",
+        "project": "619165",
+        "campaign_id": "541",
+        "p": "8310",
+        "linkBase": "https://tp.media/r"
+      },
+      "subIdParam": "sub_id",
+      "subIdPattern": "dpick-art-travel-esim-{nn}-{lang}",
+      "ga4PartnerValue": "airalo (tp.media u=airalo.com 호스트)",
+      "report": {
+        "portalPath": "Travelpayouts > Reports > Performance / Bookings (Program=Airalo 필터, SubID 열 표시) > Download CSV. 또는 Statistics API POST /statistics/v1/execute_query (campaign_id=541)",
+        "exports": [
+          {
+            "name": "Travelpayouts Bookings CSV",
+            "grain": "booking 상태 변경 action 단위",
+            "format": "csv",
+            "hasOrderId": true,
+            "hasClickTime": false
+          },
+          {
+            "name": "Travelpayouts Performance CSV",
+            "grain": "program × 기간(또는 SubID·일·월)",
+            "format": "csv",
+            "hasOrderId": false,
+            "hasClickTime": false
+          }
+        ],
+        "notes": [
+          "Airalo 프로그램: 수수료 12%, 쿠키 30일 (Travelpayouts 프로그램 페이지).",
+          "Travelpayouts 블로그(2023) 기준: 링크를 통한 판매는 다음 달 8일에 상태 PAID로 계정에 표시. 현재도 같은지 프로그램 페이지 Payout process에서 확인.",
+          "API state: paid / processing / canceled. 필드 접미사(_usd/_eur)가 계정 통화를 나타낸다."
+        ],
+        "headerConfidence": "travelpayouts_csv_columns_documented"
+      },
+      "csvHeaderMapping": {
+        "order_id": {
+          "native": [
+            "Booking ID"
+          ],
+          "aliases": [
+            "Booking ID",
+            "BookingID",
+            "action_id",
+            "Booking Reference"
+          ],
+          "transform": "trim, string; Booking ID별 최종 상태 채택",
+          "confidence": "documented"
+        },
+        "sub_id": {
+          "native": [
+            "SubID"
+          ],
+          "aliases": [
+            "SubID",
+            "Sub ID",
+            "sub_id",
+            "SubId"
+          ],
+          "transform": "trim",
+          "confidence": "documented"
+        },
+        "click_time": {
+          "native": [
+            "Date"
+          ],
+          "aliases": [
+            "Date",
+            "date",
+            "created_at",
+            "updated_at",
+            "Action Date"
+          ],
+          "transform": "datetime → UTC, clock_basis='action_time'",
+          "clock_basis": "action_time",
+          "confidence": "documented"
+        },
+        "order_amount": {
+          "native": [
+            "Booking value"
+          ],
+          "aliases": [
+            "Booking value",
+            "Price",
+            "price_usd",
+            "price_eur",
+            "Booking Value"
+          ],
+          "transform": "numeric; API price_<통화>",
+          "confidence": "documented"
+        },
+        "commission": {
+          "native": [
+            "Earnings"
+          ],
+          "aliases": [
+            "Earnings",
+            "paid_profit_usd",
+            "paid_profit_eur",
+            "Commission",
+            "Profit"
+          ],
+          "transform": "numeric; processing은 potential_earnings로 분리",
+          "confidence": "documented"
+        },
+        "currency": {
+          "native": [
+            "(계정 통화 또는 접미사)"
+          ],
+          "aliases": [
+            "Currency",
+            "currency",
+            "통화"
+          ],
+          "transform": "API 접미사 _usd→USD, _eur→EUR. CSV는 계정 통화(기본 USD)",
+          "confidence": "documented"
+        },
+        "status": {
+          "native": [
+            "Status"
+          ],
+          "aliases": [
+            "Status",
+            "state",
+            "상태"
+          ],
+          "transform": "paid/Confirmed→confirmed, processing/Pending→pending, canceled→canceled",
+          "confidence": "documented"
+        }
+      },
+      "settlement": {
+        "currency": "USD (Travelpayouts 계정 통화)",
+        "attribution": "Travelpayouts marker 824226·trs 619165·campaign_id 541, 30일 쿠키.",
+        "cycle": "Airalo 판매는 익월 8일 PAID 전환(Travelpayouts 블로그 2023 — 재확인 필요). Travelpayouts 지급은 확정 수익 기준 익월 10일 고정, 11~20일 지급.",
+        "confirmationRule": "processing → paid(confirmed). 취소·환불은 canceled.",
+        "payoutRule": "Travelpayouts 지급 주기. 최소액 PayPal USD 50 / 해외통화계좌 USD 400 / WebMoney USD 10.",
+        "minimumPayout": "PayPal 50 USD / bank 400 USD / WebMoney 10 USD",
+        "cancellationRule": "취소·환불·chargeback은 canceled 및 다음 지급 상계. eSIM 이미 사용된 건은 취소 불가(프로그램 약관 확인).",
+        "taxAndFees": "Travelpayouts 정산 기준.",
+        "checklist": [
+          {
+            "id": "AR-1",
+            "when": "익월 1~3일",
+            "check": "Travelpayouts Bookings에서 Program=Airalo, 전월 기간 CSV를 내려받고 Performance CSV도 저장."
+          },
+          {
+            "id": "AR-2",
+            "when": "익월 3일",
+            "check": "Booking ID별 최종 상태 채택, SubID별 집계. processing 건은 pending으로 분리."
+          },
+          {
+            "id": "AR-3",
+            "when": "익월 8일",
+            "check": "Airalo PAID 전환일 이후 리익스포트해 processing→paid 전환 건수를 확인."
+          },
+          {
+            "id": "AR-4",
+            "when": "익월 10일",
+            "check": "Travelpayouts 10일 고정 후 Payouts report에서 Airalo 몫 확인."
+          },
+          {
+            "id": "AR-5",
+            "when": "익월 11~20일",
+            "check": "지급 상태 확인 및 입금액 대사(은행 수수료 별도)."
+          }
+        ]
+      }
+    }
+  ],
+  "monthlyCloseRunbook": {
+    "timezone": "Asia/Seoul (KST) 기준 월간 결산. 파트너 리포트 시각대가 다르면 raw_tz에 원본을 남기고 KST로 변환한다.",
+    "directoryLayout": "/tmpwork/recon/YYYY-MM/{partner}/raw_{exportName}_{downloadedAtKst}.{csv|xlsx} + normalized_{partner}_YYYY-MM.csv + sha256sums.txt + reconciliation_report.md",
+    "steps": [
+      {
+        "step": 1,
+        "when": "M-1(월말) 23:59 KST",
+        "title": "월 경계 고정",
+        "action": "진행 중 수집·발행 스케줄과 겹치지 않도록 마지막 익스포트 시각을 기록한다. 월말 23:59 이전 클릭이 다음 달 실적이 되는 파트너(링크프라이스 익익월 정산 등)와 익월 1일·2일 반영분을 메모한다."
+      },
+      {
+        "step": 2,
+        "when": "M월 1~3일 영업일",
+        "title": "1차 원본 익스포트",
+        "action": "6개 파트너 포털에서 전월 실적을 내려받아 raw/에 저장하고 sha256, 행 수, 조회 기간, 포털 표시 합계를 대조한다. 파일명은 raw_{partner}_{YYYY-MM}_{export}_v1.csv."
+      },
+      {
+        "step": 3,
+        "when": "M월 4일",
+        "title": "정규화·적재",
+        "action": "csvHeaderMapping로 7개 표준 컬럼으로 변환하고 statusNormalization을 적용한다. 원본 상태·통화·금액은 raw_* extras에 보존한다. 중복 (partner, order_id)를 점검한다."
+      },
+      {
+        "step": 4,
+        "when": "M월 5일",
+        "title": "GA4 affiliate_click 대사",
+        "action": "BigQuery ga4Reconciliation SQL을 실행해 파트너·날짜별 클릭을 맞춘다. 차이 30% 초과·GA4 0건 전환·미매핑 sub_id를 exceptionQueue에 적재한다."
+      },
+      {
+        "step": 5,
+        "when": "파트너 확정일",
+        "title": "확정본 재익스포트",
+        "action": "쿠팡 익월 25일, 링크프라이스 익익월 6일, 아고다 결제일 기준 다음 달 1일 계산·15일 지급, 클룩 확정 후 3개월(계약 기준), Travelpayouts 익월 10일 고정에 맞춰 최종본(v2)을 받아 v1과 차이를 기록한다."
+      },
+      {
+        "step": 6,
+        "when": "지급일",
+        "title": "입금 대사",
+        "action": "지급 리포트·은행 입금액과 Σ confirmed commission + Σ adjusted commission − 원천세·수수료를 비교한다. 차이는 payoutVariance에 기록하고 0.5% 또는 1통화단위 초과를 익셉션으로 올린다."
+      },
+      {
+        "step": 7,
+        "when": "지급 확인 후",
+        "title": "장부 잠금",
+        "action": "월별 normalized CSV, 대사 리포트, 익셉션 처리 메모를 잠그고 다음 달 이월(carry-over) 기준 미달 금액을 기록한다."
+      }
+    ],
+    "fileNaming": "{partner}_{YYYY-MM}_{stage(v1|v2|payout)}.csv",
+    "fxRule": "비KRW 수수료는 지급월 1영업일 한국은행 매매기준율(또는 파트너 실제 환전 명세)을 fx_rates에 기록해 KRW 환산. 세금·수수료는 별도 컬럼으로 분리한다."
+  },
+  "ga4Reconciliation": {
+    "eventName": "affiliate_click",
+    "emitter": "https://dpick.pages.dev/assets/js/analytics.js (v20261220c15) — 문서 클릭 위임(rel~=sponsored), 같은 href 2초 중복 제거, transport_type=beacon",
+    "eventParams": [
+      {
+        "name": "partner",
+        "examples": [
+          "coupang",
+          "linkprice",
+          "klook",
+          "agoda",
+          "tiqets",
+          "airalo",
+          "tpmedia"
+        ],
+        "note": "analytics.js classify() 결과. data-aff-partner로 덮어쓸 수 있다."
+      },
+      {
+        "name": "merchant",
+        "examples": [
+          "coupang",
+          "gmarket",
+          "emart",
+          "klook",
+          "agoda",
+          "tiqets",
+          "airalo"
+        ],
+        "note": "링크프라이스는 m 파라미터, tp.media는 u 대상 호스트로 판별."
+      },
+      {
+        "name": "placement",
+        "examples": [
+          "art-travel-agoda",
+          "art-travel-esim",
+          "art-travel-activity",
+          "art-action",
+          "art-pick",
+          "calc-cta",
+          "rank-12",
+          "deal-modal-coupang",
+          "article",
+          "ranking"
+        ],
+        "note": "data-placement 우선, 없으면 DOM 클래스·페이지 유형으로 추론."
+      },
+      {
+        "name": "page_type",
+        "examples": [
+          "article",
+          "calc",
+          "ranking",
+          "deals",
+          "deal",
+          "briefing",
+          "feed",
+          "page",
+          "deal_modal"
+        ],
+        "note": "DOM 기반 페이지 유형."
+      },
+      {
+        "name": "page_path",
+        "examples": [
+          "/articles/...",
+          "/calc/salary",
+          "/"
+        ],
+        "note": "pathname + search."
+      },
+      {
+        "name": "item_id",
+        "examples": [
+          "dpick-shop-20261220-03-emart-tangerine",
+          "rank-12",
+          "calc-cta"
+        ],
+        "note": "기사·글 ID. sub_id가 아니다 — subid_map으로 연결."
+      }
+    ],
+    "notSentFields": [
+      "sub_id (파트너 쿠키/파라미터로만 존재)",
+      "conversion value (전환 금액 미전송)"
+    ],
+    "statusAsOf20261221": {
+      "ga4IdConfigured": false,
+      "evidence": "라이브 https://dpick.pages.dev/assets/js/config.js analytics.ga4Id=\"\" (2026-12-21 01:05 KST 확인). analytics.js는 GA4_ID가 비면 스크립트를 로드하지 않고 이벤트를 보내지 않는다.",
+      "impact": "현재 GA4 affiliate_click 데이터는 0건이다. 아래 SQL·규칙은 GA4 웹 스트림 ID 설정 + BigQuery 내보내기 연결 후부터 유효하다.",
+      "fallbackUntilEnabled": "파트너 리포트의 클릭 수(쿠팡 기간별 클릭, Travelpayouts Performance Clicks, 링크프라이스 유입 통계)와 링크별 기대 클릭을 대사하고, GA4 대신 서버 리다이렉트 로그가 생기면 event 대신 그 로그를 적재한다."
+    },
+    "partnerValueMap": {
+      "coupang": "coupang",
+      "linkprice": "linkprice",
+      "agoda": "agoda (직접 링크) / linkprice+merchant=agoda (링크프라이스 래퍼)",
+      "klook": "klook",
+      "tiqets": "tiqets",
+      "airalo": "airalo"
+    },
+    "joinKeys": {
+      "primary": "(partner, date_kst) — GA4 일별 클릭 vs 정산 파트너 일별 주문·수수료",
+      "secondary": "(partner, date_kst, sub_id) — subid_map으로 page_path/item_id를 sub_id에 연결했을 때만",
+      "note": "GA4에는 sub_id·전환금액이 없으므로 전환·금액 대사는 파트너 정산 리포트가 기준이고, GA4는 클릭 측 대사·추적 누락 탐지에 쓴다."
+    },
+    "thresholds": {
+      "clickRatioOkMin": 0.7,
+      "clickRatioOkMax": 1.3,
+      "maxCvr": 0.15,
+      "cvrBaselineMultiplier": 3.0,
+      "payoutVariancePct": 0.005,
+      "payoutVarianceAbs": 1.0,
+      "threeDayPersistentWarn": true
+    },
+    "rules": [
+      {
+        "id": "R1",
+        "name": "GA4 클릭 vs 파트너 클릭 일별 비율",
+        "rule": "파트너가 클릭 수를 제공하는 경우(쿠팡·링크프라이스 리포트, Travelpayouts Performance) 같은 날짜 GA4 affiliate_click / 파트너 클릭 비율을 0.70~1.30이면 OK, 0.70 미만 WARN_GA4_UNDERCOUNT(광고차단·동의 거부·beacon 유실), 1.30 초과 WARN_GA4_OVERCOUNT(중복 이벤트·리다이렉트 링크 외 클릭).",
+        "severity": "warn"
+      },
+      {
+        "id": "R2",
+        "name": "전환 있는데 GA4 클릭 0",
+        "rule": "settlement_lines confirmed>0이고 같은 파트너·같은 날(또는 ±1일) GA4 클릭이 0이면 CRITICAL_ORPHAN_CONVERSION. rel=\"sponsored\" 누락 또는 analytics.js 미로드(ga4Id 공란) 여부를 먼저 본다.",
+        "severity": "critical"
+      },
+      {
+        "id": "R3",
+        "name": "전환율 상한",
+        "rule": "orders_confirmed / ga4_clicks > max_cvr(기본 0.15 또는 최근 30일 파트너 평균×3)이면 WARN_HIGH_CVR. 대부분 GA4 과소집계·linkprice 래퍼의 partner 분류 불일치로 발생하므로 원인 코드(placement·page_type)를 함께 확인.",
+        "severity": "warn"
+      },
+      {
+        "id": "R4",
+        "name": "파트너 코드 정규화",
+        "rule": "GA4 partner는 'tiqets'·'airalo'·'agoda'·'klook'·'linkprice'·'coupang'. tp.media는 u 대상 호스트(agoda.com→agoda, tiqets.com→tiqets, airalo.com→airalo)로 이미 분류되지만, 분석 시 tpmedia로 떨어진 행은 원인 URL을 확인한다. 링크프라이스 agoda 래퍼는 partner=linkprice·merchant=agoda로 집계된다.",
+        "severity": "info"
+      },
+      {
+        "id": "R5",
+        "name": "sub_id 연결",
+        "rule": "GA4 affiliate_click에는 sub_id가 없다. subid_map(partner+item_id/page_path/placement→sub_id)으로 page 단위 sub_id를 붙여 파트너·날짜 수준 대사를 기본으로 하고, sub_id 수준은 item_id가 기사 ID인 경우(article, deal, calc)만 신뢰한다(rank-N·calc-cta 같은 일반 item_id는 sub_id 미지정).",
+        "severity": "info"
+      },
+      {
+        "id": "R6",
+        "name": "시각대·날짜 경계",
+        "rule": "GA4 event_date는 속성 보고 시간대(Asia/Seoul 설정 권장) 기준. 파트너 리포트가 UTC·현지 시간이면 KST로 변환 후 DATE 비교. 쿠팡 실적 다운로드는 상품별 합계·기간 단위이므로 일별 대사용으로는 일별 조회(90일 제한) 또는 GA4 월 합계와 월 정산 리포트를 비교한다.",
+        "severity": "info"
+      },
+      {
+        "id": "R7",
+        "name": "중복·배치 취소",
+        "rule": "같은 (partner, order_id)에 canceled(음수)와 confirmed(양수) 쌍이 있으면 링크프라이스 배치 재생성으로 간주해 합계에서 상쇄. 같은 부호의 중복 행은 DUPLICATE_ORDER_ID로 익셉션.",
+        "severity": "warn"
+      },
+      {
+        "id": "R8",
+        "name": "통화·환율",
+        "rule": "order_amount·commission 통화가 KRW가 아니면 fx_rates의 월별 환율로 KRW 환산값(commission_krw)을 별도 컬럼에 계산하되 원본 통화 금액은 절대 덮어쓰지 않는다.",
+        "severity": "info"
+      },
+      {
+        "id": "R9",
+        "name": "지급 대사",
+        "rule": "payout_statements와 commission_confirmed − tax_withheld − fee 차이가 0.5% 또는 1통화단위를 넘으면 CRITICAL_PAYOUT_VARIANCE. 지급 명세가 아직 없으면 PENDING_PAYOUT_STATEMENT.",
+        "severity": "critical"
+      },
+      {
+        "id": "R10",
+        "name": "선행 조건 — GA4 적재",
+        "rule": "2026-12-21 01:05 KST 라이브 config.js의 analytics.ga4Id가 빈 문자열이므로 현재 affiliate_click 이벤트는 전송되지 않는다. GA4 웹 스트림 ID 설정 + BigQuery 내보내기 연결 후에만 이 SQL이 실데이터를 반환한다. 그 전까지는 파트너 리포트(쿠팡 기간별, Travelpayouts Performance의 Clicks)와 링크 클릭 로그로 대체 검증한다.",
+        "severity": "prerequisite"
+      }
+    ],
+    "exceptionCodes": [
+      {
+        "code": "CRITICAL_ORPHAN_CONVERSION",
+        "meaning": "전환은 있는데 GA4 클릭 0",
+        "action": "analytics.js 로드(ga4Id)·rel=sponsored·자동 리다이렉트 링크 여부 확인. 링크프라이스 래퍼는 rel=sponsored 누락 여부 확인."
+      },
+      {
+        "code": "WARN_NO_GA4_CLICKS",
+        "meaning": "GA4 클릭 0 (전환 없음)",
+        "action": "해당 날짜 행이 정말 0인지, 추적 누락인지 익스포트 기간·페이지 경로로 확인."
+      },
+      {
+        "code": "WARN_GA4_UNDERCOUNT",
+        "meaning": "GA4가 파트너 클릭의 70% 미만",
+        "action": "광고차단·쿠키 동의·beacon 전송 실패 가능. 3일 연속이면 추적 점검."
+      },
+      {
+        "code": "WARN_GA4_OVERCOUNT",
+        "meaning": "GA4가 파트너 클릭의 130% 초과",
+        "action": "중복 클릭(2초 중복 제거 밖), 배너·위젯 클릭이 파트너에서 미집계, 리다이렉트 페이지 자체 클릭 여부 확인."
+      },
+      {
+        "code": "WARN_HIGH_CVR",
+        "meaning": "GA4 클릭 대비 전환율 상한 초과",
+        "action": "파트너 귀속 기준(쿠키 기간·24시간 등)과 GA4 클릭 과소 여부 확인."
+      },
+      {
+        "code": "UNMAPPED_SUBID",
+        "meaning": "sub_id가 dpick-* 패턴이 아니거나 비어 있음",
+        "action": "링크 생성 코드 수정·subid_map 보완. 등록 전 쿠팡 subId는 실적에서 빠질 수 있음에 유의."
+      },
+      {
+        "code": "LEGACY_POOL_SUBID",
+        "meaning": "아직 'pool' 레거시 sub_id로 유입",
+        "action": "articles-travel-subid-patch/articles-shop-subid-patch 배포 여부 확인. 배포 전 월은 별도 집계."
+      },
+      {
+        "code": "DUPLICATE_ORDER_ID",
+        "meaning": "같은 order_id 중복",
+        "action": "중복 익스포트·배치 재생성·환불 재기장 여부 확인 후 한 행만 확정."
+      },
+      {
+        "code": "MISSING_CURRENCY",
+        "meaning": "통화 누락",
+        "action": "파트너 기본 통화(쿠팡·링크프라이스 KRW / 아고다·클룩·Travelpayouts USD)로 보정하고 raw에 기록."
+      },
+      {
+        "code": "PENDING_PAYOUT_STATEMENT",
+        "meaning": "지급 명세 미입력",
+        "action": "지급일 이후 payout_statements에 지급액·원천세·수수료·지급일 입력."
+      },
+      {
+        "code": "CRITICAL_PAYOUT_VARIANCE",
+        "meaning": "확정 수수료와 지급액 차이 0.5% 초과",
+        "action": "환율·원천세·TT 수수료·이월·취소 환수 항목을 분해해 파트너 문의."
+      }
+    ],
+    "bigquery": {
+      "assumptions": [
+        "GA4 BigQuery 일별 내보내기: `dpick_analytics.events_YYYYMMDD` (event_name='affiliate_click', event_params 반복 STRUCT)",
+        "정산 표준 테이블: `dpick_recon.settlement_lines`(partner, order_id, sub_id, click_time TIMESTAMP, order_amount NUMERIC, commission NUMERIC, currency STRING, status STRING, raw_status STRING, source_file STRING, loaded_at TIMESTAMP)",
+        "지급 명세 테이블: `dpick_recon.payout_statements`(partner, payout_month, currency, payout_amount, tax_withheld, fee, payout_date, reference)",
+        "환율 테이블: `dpick_recon.fx_rates`(currency, month, krw_rate)"
+      ],
+      "setupSubIdMap": "-- GA4에는 sub_id가 직접 실리지 않는다. item_id/page_path/placement를 우리 링크 레지스트리와 연결해\n-- sub_id 수준 대사를 보조한다. (analytics.js는 partner·merchant·placement·page_type·page_path·item_id만 전송)\nCREATE OR REPLACE TABLE `dpick_recon.subid_map` (\n  partner STRING,\n  sub_id STRING,\n  merchant STRING,\n  placement STRING,\n  page_path STRING,\n  item_id STRING,\n  lang STRING,\n  updated_at TIMESTAMP\n);\n-- 적재원: data/articles-shop-subid-patch.json, data/articles-travel-subid-patch.json의 changes[].afterByLang/after와 subId",
+      "dailyClicksSql": "-- 1) GA4 affiliate_click 일별 집계 (파트너·배치·페이지 단위)\nDECLARE month_start DATE DEFAULT DATE '2026-12-01';\nDECLARE month_end   DATE DEFAULT DATE '2026-12-31';\n\nWITH raw AS (\n  SELECT\n    PARSE_DATE('%Y%m%d', event_date) AS event_date_kst,\n    (SELECT value.string_value FROM UNNEST(event_params) WHERE key = 'partner')   AS partner,\n    (SELECT value.string_value FROM UNNEST(event_params) WHERE key = 'merchant')  AS merchant,\n    (SELECT value.string_value FROM UNNEST(event_params) WHERE key = 'placement') AS placement,\n    (SELECT value.string_value FROM UNNEST(event_params) WHERE key = 'page_type') AS page_type,\n    (SELECT value.string_value FROM UNNEST(event_params) WHERE key = 'page_path') AS page_path,\n    (SELECT value.string_value FROM UNNEST(event_params) WHERE key = 'item_id')   AS item_id,\n    CONCAT(user_pseudo_id, '-', IFNULL((SELECT value.string_value FROM UNNEST(event_params) WHERE key = 'ga_session_id'), '')) AS session_key\n  FROM `dpick_analytics.events_*`\n  WHERE _TABLE_SUFFIX BETWEEN FORMAT_DATE('%Y%m%d', month_start) AND FORMAT_DATE('%Y%m%d', month_end)\n    AND event_name = 'affiliate_click'\n)\nSELECT\n  event_date_kst,\n  IFNULL(partner, '(not_set)') AS partner,\n  IFNULL(merchant, '(not_set)') AS merchant,\n  IFNULL(placement, '(not_set)') AS placement,\n  IFNULL(page_type, '(not_set)') AS page_type,\n  IFNULL(page_path, '(not_set)') AS page_path,\n  IFNULL(item_id, '(not_set)') AS item_id,\n  COUNT(*) AS ga4_clicks,\n  COUNT(DISTINCT session_key) AS ga4_sessions\nFROM raw\nGROUP BY 1,2,3,4,5,6,7\nORDER BY 1, ga4_clicks DESC",
+      "reconcileSql": "-- 2) 정산 라인(7개 표준 컬럼) vs GA4 affiliate_click 일별 대사 (파트너·날짜 수준)\n-- settlement_lines는 csvHeaderMapping → statusNormalization을 거쳐 적재된 표준 테이블.\nDECLARE month_start DATE DEFAULT DATE '2026-12-01';\nDECLARE month_end   DATE DEFAULT DATE '2026-12-31';\nDECLARE max_cvr FLOAT64 DEFAULT 0.15;   -- 초기 경보 임계값(파트너별 30일 평균의 3배 또는 15% 중 큰 값으로 조정)\n\nWITH ga4 AS (\n  SELECT\n    PARSE_DATE('%Y%m%d', event_date) AS click_date_kst,\n    LOWER(IFNULL((SELECT value.string_value FROM UNNEST(event_params) WHERE key = 'partner'), '')) AS ga4_partner,\n    COUNT(*) AS ga4_clicks\n  FROM `dpick_analytics.events_*`\n  WHERE _TABLE_SUFFIX BETWEEN FORMAT_DATE('%Y%m%d', month_start) AND FORMAT_DATE('%Y%m%d', month_end)\n    AND event_name = 'affiliate_click'\n  GROUP BY 1,2\n),\nsettle AS (\n  SELECT\n    partner,\n    DATE(click_time, 'Asia/Seoul') AS order_date_kst,\n    sub_id,\n    COUNTIF(status = 'confirmed') AS orders_confirmed,\n    COUNTIF(status = 'canceled') AS orders_canceled,\n    COUNTIF(status = 'adjusted') AS orders_adjusted,\n    SUM(CASE WHEN status IN ('confirmed','adjusted') THEN commission ELSE 0 END) AS commission_confirmed,\n    SUM(commission) AS commission_net\n  FROM `dpick_recon.settlement_lines`\n  WHERE DATE(click_time, 'Asia/Seoul') BETWEEN month_start AND month_end\n    AND partner IN ('coupang','linkprice','agoda','klook','tiqets','airalo')\n  GROUP BY 1,2,3\n)\nSELECT\n  s.partner,\n  s.order_date_kst,\n  s.sub_id,\n  IFNULL(g.ga4_clicks, 0) AS ga4_clicks,\n  s.orders_confirmed,\n  s.orders_canceled,\n  s.orders_adjusted,\n  s.commission_net,\n  ROUND(SAFE_DIVIDE(s.orders_confirmed, NULLIF(g.ga4_clicks, 0)), 4) AS cvr_from_ga4_clicks,\n  ROUND(SAFE_DIVIDE(s.commission_net, NULLIF(g.ga4_clicks, 0)), 2) AS epc_net,\n  CASE\n    WHEN IFNULL(g.ga4_clicks, 0) = 0 AND s.orders_confirmed > 0 THEN 'CRITICAL_ORPHAN_CONVERSION'\n    WHEN IFNULL(g.ga4_clicks, 0) = 0 THEN 'WARN_NO_GA4_CLICKS'\n    WHEN SAFE_DIVIDE(s.orders_confirmed, g.ga4_clicks) > max_cvr THEN 'WARN_HIGH_CVR'\n    ELSE 'OK'\n  END AS recon_flag\nFROM settle s\nLEFT JOIN ga4 g\n  ON g.ga4_partner = s.partner\n AND g.click_date_kst = s.order_date_kst\nORDER BY recon_flag DESC, s.commission_net DESC",
+      "payoutCheckSql": "-- 3) 파트너·월 지급 대사: 확정 수수료 합계 vs 지급 명세(수동 입력 테이블) 차이\nWITH calc AS (\n  SELECT\n    partner,\n    FORMAT_DATE('%Y-%m', DATE(click_time, 'Asia/Seoul')) AS order_month,\n    currency,\n    ROUND(SUM(CASE WHEN status IN ('confirmed','adjusted') THEN commission ELSE 0 END), 2) AS commission_confirmed,\n    ROUND(SUM(CASE WHEN status = 'canceled' THEN commission ELSE 0 END), 2) AS commission_canceled,\n    COUNTIF(status = 'confirmed') AS cnt_confirmed,\n    COUNTIF(status = 'canceled') AS cnt_canceled\n  FROM `dpick_recon.settlement_lines`\n  WHERE DATE(click_time, 'Asia/Seoul') BETWEEN month_start AND month_end\n  GROUP BY 1,2,3\n),\npay AS (\n  SELECT partner, payout_month, currency, payout_amount, tax_withheld, fee, payout_date, reference\n  FROM `dpick_recon.payout_statements`\n  WHERE payout_month = FORMAT_DATE('%Y-%m', month_start)\n)\nSELECT\n  c.partner,\n  c.order_month,\n  c.currency,\n  c.commission_confirmed,\n  c.commission_canceled,\n  c.cnt_confirmed,\n  c.cnt_canceled,\n  p.payout_amount,\n  p.tax_withheld,\n  p.fee,\n  ROUND(c.commission_confirmed - IFNULL(p.payout_amount,0) - IFNULL(p.tax_withheld,0) - IFNULL(p.fee,0), 2) AS variance,\n  CASE\n    WHEN p.partner IS NULL THEN 'PENDING_PAYOUT_STATEMENT'\n    WHEN ABS(c.commission_confirmed - IFNULL(p.payout_amount,0) - IFNULL(p.tax_withheld,0) - IFNULL(p.fee,0))\n         > GREATEST(1, ABS(c.commission_confirmed) * 0.005) THEN 'CRITICAL_PAYOUT_VARIANCE'\n    ELSE 'OK'\n  END AS payout_flag\nFROM calc c\nLEFT JOIN pay p USING (partner, currency)\nORDER BY payout_flag DESC, c.partner",
+      "guardrailsSql": "-- 4) 품질 가드: 미매핑 sub_id, 중복 order_id, 통화 누락, 음수/비정상 값\nSELECT\n  'UNMAPPED_SUBID' AS issue,\n  partner, sub_id, COUNT(*) AS rows, SUM(commission) AS commission\nFROM `dpick_recon.settlement_lines`\nWHERE NOT REGEXP_CONTAINS(IFNULL(sub_id, ''), r'^dpick-[a-z0-9-]{1,40}$')\nGROUP BY 1,2,3\nUNION ALL\nSELECT 'LEGACY_POOL_SUBID', partner, sub_id, COUNT(*), SUM(commission)\nFROM `dpick_recon.settlement_lines`\nWHERE sub_id = 'pool'\nGROUP BY 1,2,3\nUNION ALL\nSELECT 'DUPLICATE_ORDER_ID', partner, order_id, COUNT(*), SUM(commission)\nFROM `dpick_recon.settlement_lines`\nGROUP BY 1,2,3\nHAVING COUNT(*) > 1\nUNION ALL\nSELECT 'MISSING_CURRENCY', partner, order_id, 1, commission\nFROM `dpick_recon.settlement_lines`\nWHERE currency IS NULL OR currency = ''"
+    },
+    "csvExportColumnsForSheet": [
+      "partner",
+      "sub_id",
+      "order_id",
+      "click_time",
+      "order_amount",
+      "commission",
+      "currency",
+      "status",
+      "raw_status",
+      "ga4_clicks",
+      "cvr_from_ga4_clicks",
+      "recon_flag"
+    ]
+  },
+  "sources": [
+    {
+      "topic": "쿠팡 파트너스 정산·리포트(공식 가이드 항목명)",
+      "url": "https://tbtomorrow.com/wp-content/uploads/2023/11/partners-guide-20230915133120.pdf",
+      "note": "쿠팡 파트너스 이용 가이드 PDF(미러) — 정산 일정(익월 25일 확정, 익익월 15일 지급), 실적·정산·지급 리포트 항목, 최소 1만원 초과, 리포트 다운로드."
+    },
+    {
+      "topic": "쿠팡 파트너스 2024-12 가이드 요약",
+      "url": "https://alltipmoa.com/wp-content/uploads/2025/03/%EC%BF%A0%ED%8C%A1-%ED%8C%8C%ED%8A%B8%EB%84%88%EC%8A%A4-%ED%95%98%EB%8A%94%EB%B2%95-20250226121553.pdf",
+      "note": "실적 상세 리포트 항목(날짜범위·상품·링크형태·링크ID·채널ID(SUBID)·전환율), 24시간 규칙, 90일 제한."
+    },
+    {
+      "topic": "쿠팡 파트너스 리포트 해설(2026-09)",
+      "url": "https://uup.kr/blog/coupang-partners-report-guide",
+      "note": "리포트 메뉴·지표 정의, 채널ID=SubID, 90일 제한, 음수 수익금."
+    },
+    {
+      "topic": "쿠팡 파트너스 수익 확인(2026-10)",
+      "url": "https://echeveau.net/coupang-partners-earnings/",
+      "note": "실적/정산/지급 리포트 구분, 24시간 귀속, 정산일·지급일."
+    },
+    {
+      "topic": "링크프라이스 실적 조회 오픈 API v1.6 (공식)",
+      "url": "https://github.com/linkprice/AffiliateSetup/blob/master/docs/%EC%8B%A4%EC%A0%81_%EC%A1%B0%ED%9A%8C_%EC%98%A4%ED%94%88_API_v1.6.md",
+      "note": "translist.php 필드·상태 코드(100/200/210/300/310)·u_id→user_id."
+    },
+    {
+      "topic": "링크프라이스 어필리에이트 가이드 (공식 GitHub)",
+      "url": "https://github.com/linkprice/AffiliateSetup",
+      "note": "정산 기간(익월 20일~익익월 5일), 익익월 6일 확정, 여행 머천트 예약/이용 실적 처리, 배치/미배치 방식."
+    },
+    {
+      "topic": "링크프라이스 머천트 CPS API (공식 GitHub)",
+      "url": "https://github.com/linkprice/MerchantSetup/blob/master/CPS/README.md",
+      "note": "confirmed_at/canceled_at, 매월 20일 전월 취소 실적 수집."
+    },
+    {
+      "topic": "링크프라이스 어필리에이트 활동 가이드(블로그)",
+      "url": "https://m.blog.naver.com/linkpricekr/221791622551",
+      "note": "이번 달 발생 커미션은 2개월 후 신청 가능, 익익월 확정."
+    },
+    {
+      "topic": "링크프라이스 인출 조건(약관 제23조 인용 후기)",
+      "url": "https://cafe.daangn.com/ailo-naejib-mal/posts/%EB%A7%81%ED%81%AC%ED%94%84%EB%9D%BC%EC%9D%B4%EC%8A%A4-%EC%A0%9C%ED%9C%B4%EB%A7%88%EC%BC%80%ED%8C%85-%EB%B6%80%EC%97%85-AI%EB%A1%9C-%EB%B9%84%EA%B5%90-%EA%B8%80-%EC%93%B0%EA%B3%A0-%EC%BB%A4%EB%AF%B8%EC%85%98-%EB%B0%9B%EA%B8%B0-Pk9JkxMj",
+      "note": "매월 6일 확정, 6~15일 신청, 2만 원 이상 1만 원 단위, 16~20일 입금 — 2차 출처, AC 공지로 재확인."
+    },
+    {
+      "topic": "Agoda Affiliate FAQ (공식)",
+      "url": "https://partners.agoda.com/en-us/faq.html",
+      "note": "체크아웃 후 지급, 매월 1일 계산·15일 지급, 최소 US$200, 최대 7%."
+    },
+    {
+      "topic": "Agoda Commission (파트너 도움말)",
+      "url": "https://agodapartners.zohodesk.com/portal/en/kb/articles/commissions",
+      "note": "월별 등급(4/4.5/5/6/7%), Pay at Agoda 1개월·Pay at Hotel 2개월 후 결제일, 최소 US$200."
+    },
+    {
+      "topic": "Agoda Reports (파트너 도움말)",
+      "url": "https://agodapartners.zohodesk.com/portal/en/kb/articles/reports",
+      "note": "Booking/Departure/Payment Date 리포트, Export, Invoice 조건."
+    },
+    {
+      "topic": "Agoda Online Affiliate Agreement (공식 PDF)",
+      "url": "https://partners.agoda.com/Content/pdf/Agoda_OnlineAffiliateAgreement.pdf",
+      "note": "수수료 공식(BV−T)·조정·지급 조건·TT US$10."
+    },
+    {
+      "topic": "Klook Affiliate Partner Agreement (공식, 2025-06-25)",
+      "url": "https://affiliate.klook.com/help/terms_conditions",
+      "note": "last click·30일 쿠키(호텔 7일), Materialized Transaction, 3개월 Validation Period, 최소 US$150, 조정 상계."
+    },
+    {
+      "topic": "Klook 어필리에이트 결제 조건 정리(2026-11)",
+      "url": "https://makemoneylonline.com/travel-affiliate-marketing/",
+      "note": "2026-10-06 FAQ 기준 최소 US$150, 2026-07-01 지급 시점 변경설 — 2차 출처, 포털 확인 필요."
+    },
+    {
+      "topic": "Klook 어필리에이트 후기(2026-11-30 수정)",
+      "url": "https://imjanehsieh.com/klook-affiliate-teaching/",
+      "note": "Order List Export, 월 15일 이전 지급, PayPal/Alipay US$50·은행 US$500 — 구버전 정보 가능."
+    },
+    {
+      "topic": "Travelpayouts Reports overview (공식)",
+      "url": "https://support.travelpayouts.com/hc/en-us/articles/203955733-Travelpayouts-Reports-overview",
+      "note": "Performance·Bookings 컬럼과 CSV 다운로드."
+    },
+    {
+      "topic": "Travelpayouts payout schedule (공식)",
+      "url": "https://support.travelpayouts.com/hc/en-us/articles/206635017-When-will-I-receive-my-payout",
+      "note": "매월 10일 고정, 11~20일 지급."
+    },
+    {
+      "topic": "Travelpayouts minimum payout (공식)",
+      "url": "https://support.travelpayouts.com/hc/en-us/articles/360012173160-What-is-the-minimum-payout-amount-and-how-does-it-work",
+      "note": "지급 수단별 최소액·이월."
+    },
+    {
+      "topic": "Travelpayouts payout methods·minimum (공식)",
+      "url": "https://support.travelpayouts.com/hc/en-us/articles/206635007-How-to-add-or-change-your-payout-method",
+      "note": "PayPal USD 50 / 은행 USD 400 / WebMoney USD 10."
+    },
+    {
+      "topic": "Travelpayouts Statistics API (공식)",
+      "url": "https://support.travelpayouts.com/hc/en-us/articles/360019864079-API-of-affiliate-programs-booking-statistics",
+      "note": "action_id·sub_id·price_*·paid_profit_*·state·date·created_at·updated_at."
+    },
+    {
+      "topic": "Tiqets Affiliate FAQ (공식)",
+      "url": "https://www.tiqets.com/en/partner-program/affiliate/",
+      "note": "방문월 기준 인보이스·30일 내 지급, gross margin share."
+    },
+    {
+      "topic": "Tiqets Reporting API (공식)",
+      "url": "https://developers.tiqets.dev/basics/openapi/reporting-api/report-orders",
+      "note": "order_reference_id·campaign_name·visit_date·sale_order_value_incl_vat·commission_excl_vat."
+    },
+    {
+      "topic": "Tiqets 지급 조건 정리(2026-12)",
+      "url": "https://pubsleuth.com/affiliate-networks/tiqets",
+      "note": "visit date 기준 지급, 취소 상계, 역외 €100 기준 — 2차 출처."
+    },
+    {
+      "topic": "Airalo Partner Program (Travelpayouts 공식)",
+      "url": "https://www.travelpayouts.com/en/offers/airalo-partner-program/",
+      "note": "수수료 12%, 30일 쿠키."
+    },
+    {
+      "topic": "Airalo Partner Program 소개(2023)",
+      "url": "https://www.travelpayouts.com/blog/airalo-partner-program/",
+      "note": "익월 8일 상태 PAID — 현재 조건 재확인 필요."
+    }
+  ],
+  "openVerifications": [
+    "쿠팡 파트너스 다운로드 파일의 실제 헤더 문자열(기간별·실적 상세·정산 리포트)은 포털 로그인 후 1차 익스포트로 확인해 csvHeaderMapping.aliases를 확정해야 한다.",
+    "쿠팡 다운로드 파일에 주문번호 단위 행이 있는지 확인(가이드는 상품별 합계라고 안내). 주문 단위가 있으면 order_id 합성키를 실주문번호로 교체.",
+    "쿠팡 새 subId(예: dpick-art-shop-coupang-*)는 [채널 아이디 관리] 등록 전까지 실적·정산에서 제외된다. 등록 가능 규칙(영숫자 8~20자, 계정당 10개 등)을 포털에서 확인.",
+    "클룩 Order List Export의 실제 컬럼명과 aff_label1 컬럼 표시 여부를 확인. 계약상 3개월 Validation Period와 2026-07-01 지급 시점 변경설을 포털 공지로 확인.",
+    "클룩 결제수단별 최소 지급액(계약 은행 US$150 vs 구버전 PayPal/Alipay US$50·은행 US$500)을 내 계정에서 확인.",
+    "아고다 Export의 Tag/Sub ID 컬럼명·상태 문자열·통화 표기를 확인. 등급 표(파트너 도움말 5단계 vs 계약 PDF 3단계)의 현행 적용값 확인.",
+    "Travelpayouts 지급 수단별 최소액 표는 계정 국가·수단에 따라 달라질 수 있어 내 계정 설정 화면에서 확인. Airalo PAID 전환일(익월 8일)도 프로그램 페이지에서 재확인.",
+    "GA4 웹 스트림 ID가 라이브 config.js에서 빈 문자열(analytics.ga4Id=\"\")이라 현재 affiliate_click 이벤트가 전송되지 않는다. ID 설정 + BigQuery 내보내기 연결 후 SQL 실측 검증이 필요하다.",
+    "라이브 articles.json의 여행 글 sub_id·aff_label1이 아직 'pool'이다(2026-12-21 01:05 KST 확인). articles-travel-subid-patch.json·articles-shop-subid-patch.json 배포 전 실적은 LEGACY_POOL_SUBID로 분리한다.",
+    "아고다 링크가 라이브에서는 링크프라이스 래퍼(click.php?m=agoda)이고, travel-subid patch v2는 직접 아고다 파트너 URL(cid=1729890&tag=dpick-...)을 제안한다. 월별로 어느 링크가 라이브였는지 기록해 linkprice/agoda 중 귀속 파트너를 확정한다."
+  ],
+  "checks": {
+    "partners": 6,
+    "partnerIds": [
+      "coupang",
+      "linkprice",
+      "agoda",
+      "klook",
+      "tiqets",
+      "airalo"
+    ],
+    "standardFields": 7,
+    "standardFieldNames": [
+      "order_id",
+      "sub_id",
+      "click_time",
+      "order_amount",
+      "commission",
+      "currency",
+      "status"
+    ],
+    "headerMappingCoversAllPartners": true,
+    "headerMappingCells": 42,
+    "statusNormalizationRules": 27,
+    "settlementChecklists": 34,
+    "ga4Rules": 10,
+    "exceptionCodes": 11,
+    "sqlStatements": 4,
+    "sources": 26,
+    "openVerifications": 10,
+    "ga4IdConfiguredAsOf20261221": false,
+    "affectedStandardFieldsOnAllPartners": true
+  }
+}

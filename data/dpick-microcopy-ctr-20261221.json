@@ -1,0 +1,589 @@
+{
+  "schema": "dpick-microcopy-ctr/v1",
+  "kind": "microcopy-ctr",
+  "version": "1.0",
+  "generatedAt": "2026-12-20T16:08:00Z",
+  "generatedAtKst": "2026-12-21 01:08 KST",
+  "asOfDate": "2026-12-21",
+  "site": "https://dpick.pages.dev",
+  "author": "una (@una78) 요청 · DPick 정리",
+  "purpose": "첫 화면 히어로 서브카피(CTR 개선) + 신뢰 배지 5종 + 공정위·글로벌 제휴 확정형 고지 마이크로카피 6종(KO/TH/EN). 조건부·가능성 표현 0건.",
+  "locales": [
+    "ko",
+    "th",
+    "en"
+  ],
+  "localeOrder": [
+    "ko",
+    "en",
+    "th"
+  ],
+  "sourceOfTruth": {
+    "brand": {
+      "nameKo": "디픽",
+      "nameEn": "DPick",
+      "siteUrl": "https://dpick.pages.dev"
+    },
+    "affiliatePrograms": [
+      {
+        "id": "coupang-partners",
+        "name": "쿠팡 파트너스",
+        "partnerId": "AF0827620",
+        "subIdParam": "subId",
+        "defaultSubId": "dpick-rank100"
+      },
+      {
+        "id": "linkprice",
+        "name": "링크프라이스",
+        "siteCode": "A100712538",
+        "subIdParam": "u_id"
+      },
+      {
+        "id": "klook",
+        "name": "Klook",
+        "aid": "148742",
+        "subIdParam": "aff_label1"
+      },
+      {
+        "id": "tp-tiqets",
+        "name": "Tiqets (Travelpayouts)",
+        "marker": "824226",
+        "project": "619165",
+        "campaignId": "89",
+        "p": "2074",
+        "subIdParam": "sub_id"
+      },
+      {
+        "id": "tp-airalo",
+        "name": "Airalo (Travelpayouts)",
+        "marker": "824226",
+        "project": "619165",
+        "campaignId": "541",
+        "p": "8310",
+        "subIdParam": "sub_id"
+      },
+      {
+        "id": "agoda",
+        "name": "Agoda",
+        "cid": "1729890",
+        "subIdParam": "tag"
+      }
+    ],
+    "calculators": [
+      {
+        "id": "deposit",
+        "path": "/calc/deposit",
+        "ko": "예·적금 이자 계산기",
+        "en": "Deposit & savings interest calculator",
+        "th": "เครื่องคำนวณดอกเบี้ยเงินฝากและเงินออม"
+      },
+      {
+        "id": "minwage",
+        "path": "/calc/minwage",
+        "ko": "최저시급·주휴수당 계산기",
+        "en": "Minimum wage & weekly holiday pay calculator",
+        "th": "เครื่องคำนวณค่าแรงขั้นต่ำและค่าหยุดรายสัปดาห์"
+      },
+      {
+        "id": "salary",
+        "path": "/calc/salary",
+        "ko": "연봉 실수령액 계산기",
+        "en": "Salary take-home pay calculator",
+        "th": "เครื่องคำนวณเงินเดือนสุทธิ"
+      },
+      {
+        "id": "averaging",
+        "path": "/calc/averaging",
+        "ko": "주식 물타기 계산기",
+        "en": "Stock averaging-down calculator",
+        "th": "เครื่องคำนวณถัวเฉลี่ยราคาหุ้น"
+      },
+      {
+        "id": "compound",
+        "path": "/calc/compound",
+        "ko": "월배당·복리 시뮬레이터",
+        "en": "Monthly dividend & compound growth simulator",
+        "th": "เครื่องจำลองเงินปันผลรายเดือนและดอกเบี้ยทบต้น"
+      },
+      {
+        "id": "loan",
+        "path": "/calc/loan",
+        "ko": "대출 월 상환액 계산기",
+        "en": "Loan monthly payment calculator",
+        "th": "เครื่องคำนวณค่างวดเงินกู้รายเดือน"
+      },
+      {
+        "id": "acqtax",
+        "path": "/calc/acqtax",
+        "ko": "주택 취득세 계산기",
+        "en": "Home acquisition tax calculator",
+        "th": "เครื่องคำนวณภาษีการได้มาซึ่งอสังหาริมทรัพย์"
+      },
+      {
+        "id": "isa",
+        "path": "/calc/isa",
+        "ko": "ISA 절세 비교 계산기",
+        "en": "ISA tax-saving comparison calculator",
+        "th": "เครื่องคำนวณเปรียบเทียบภาษีบัญชี ISA"
+      },
+      {
+        "id": "card",
+        "path": "/calc/card",
+        "ko": "연말정산 카드 공제 계산기",
+        "en": "Year-end tax card deduction calculator",
+        "th": "เครื่องคำนวณค่าลดหย่อนบัตรเครดิตสำหรับลดหย่อนภาษีสิ้นปี"
+      },
+      {
+        "id": "severance",
+        "path": "/calc/severance",
+        "ko": "퇴직금 계산기",
+        "en": "Severance pay calculator",
+        "th": "เครื่องคำนวณเงินชดเชยการเลิกจ้าง"
+      }
+    ],
+    "updateScheduleKst": {
+      "dailyIssues": "08:15",
+      "communityAndDeals": "매 10분",
+      "ranking100": "12:30",
+      "note": "08:15는 '오늘의 이슈 10건' 기준. 랭킹100은 12:30 갱신(2026-12-20 growth-playbook). 배지 문구는 08:15로 고정하되 툴팁에 수집 주기를 밝힌다."
+    },
+    "reviewedAtKst": "2026-12-21 01:00~01:08 KST (라이브 config.js·articles.json·홈 HTML·dpick-calc-seo-20261220.json v4 확인)"
+  },
+  "styleRules": {
+    "disclosureStyle": "확정형 — '제공받습니다 / 지급받습니다 / 포함되어 있습니다'로 단정한다. 조건부·가능성·추측 표현은 쓰지 않는다.",
+    "bannedConditional": {
+      "ko": [
+        "수 있습니다",
+        "수 있다",
+        "있을 수",
+        "있을 수도",
+        "가능성",
+        "가능합니다",
+        "가능",
+        "제공받을 수",
+        "지급받을 수",
+        "포함될 수",
+        "예정",
+        "~경우",
+        "경우에 따라",
+        "일 수도"
+      ],
+      "en": [
+        "may ",
+        "might",
+        "could",
+        "possibly",
+        "can earn",
+        "potential",
+        "eligible for commission",
+        "we may",
+        "might receive",
+        "could receive",
+        "can receive"
+      ],
+      "th": [
+        "อาจ",
+        "อาจจะ",
+        "บางที",
+        "เป็นไปได้",
+        "สามารถรับ",
+        "อาจได้รับ"
+      ]
+    },
+    "thaiCurrencyRule": "태국어 문구에서 한국 원화는 'วอน'으로 표기하고 '원'·'บาท'를 혼용하지 않는다. (이 파일에는 통화 금액 없음)",
+    "disclosureVisibility": "링크와 같은 화면(스크롤 없이 보이거나 링크 바로 인접)에 명시, 접기·숨김·흐린 회색 금지, 최소 12px·명도 대비 4.5:1.",
+    "noMachineTranslationTone": "영어·태국어는 직역투를 피하고 현지 문장으로 다듬는다. 브랜드명(Coupang Partners·Linkprice·Klook·Travelpayouts·Tiqets·Airalo·Agoda)은 원표기 유지."
+  },
+  "hero": {
+    "id": "hero",
+    "placement": "홈 첫 화면 최상단(뷰포트 100vh 이내) — eyebrow 아래, CTA 버튼 위. 모바일에서는 eyebrow·subcopy·CTA·검색창 순서.",
+    "existingWorkingTitleNote": "현재 라이브 H1 카피('디픽 — 오늘의 이슈·핫딜·오늘의 쇼핑랭킹100·AI 브리핑·금융 계산기')는 유지하고, 이 파일의 subcopy는 그 아래 1~2줄 보조 문구로 넣는다.",
+    "eyebrow": {
+      "ko": "커뮤니티 인기글 · 실시간 핫딜 · AI 브리핑 · 금융 계산기 10종",
+      "en": "Community picks · Live hot deals · AI briefing · 10 finance calculators",
+      "th": "ข่าวชุมชน · ดีลร้อนสด · สรุปข่าว AI · เครื่องคำนวณการเงิน 10 ชนิด"
+    },
+    "subcopyVariants": [
+      {
+        "id": "hero-sub-a",
+        "label": "A / 기본·혜택형 (추천 기본값)",
+        "ctrHypothesis": "첫 화면에서 '한 화면에 다 있다 + 계산기 10종 무료'라는 구체적 혜택을 제시해 이탈을 줄인다.",
+        "ko": "오늘의 이슈와 핫딜, 꿀팁을 한 화면에. 연봉·퇴직금·취득세까지 무료 계산기 10종도 바로 씁니다.",
+        "en": "Today's top issues, hot deals, and tips on one screen — plus 10 free calculators for salary, severance pay, and property tax.",
+        "th": "ข่าวเด่น ดีลร้อน และเคล็ดลับของวันนี้ในหน้าเดียว พร้อมเครื่องคำนวณฟรี 10 ชนิดสำหรับเงินเดือน เงินชดเชย และภาษีบ้าน"
+      },
+      {
+        "id": "hero-sub-b",
+        "label": "B / 검색·목적형",
+        "ctrHypothesis": "'찾는 것만 3초'라는 목적 지향 문구로 검색창 클릭·계산기 진입을 늘린다.",
+        "ko": "찾는 것만 3초 만에 — 실측 요금 기반 핫딜, AI 브리핑, 2026년 기준 금융·생활 계산기 10종.",
+        "en": "Find it in seconds: measured deals, AI briefings, and 10 finance and lifestyle calculators updated for 2026.",
+        "th": "หาที่ต้องการในไม่กี่วินาที: ดีลจากราคาที่ตรวจสอบจริง สรุปข่าว AI และเครื่องคำนวณการเงินและชีวิต 10 ชนิด อัปเดตปี 2026"
+      },
+      {
+        "id": "hero-sub-c",
+        "label": "C / 신뢰·습관형 (재방문·시즌 캠페인)",
+        "ctrHypothesis": "08:15 갱신·공식 파트너 직링크라는 신뢰 신호로 재방문과 북마크를 유도한다.",
+        "ko": "매일 08:15 새로 올라오는 이슈 10건과 실측 핫딜. 공식 파트너 직링크만 모았습니다.",
+        "en": "10 fresh issues and measured deals every day at 08:15 KST — official partner direct links only.",
+        "th": "ข่าวใหม่ 10 เรื่องและดีลที่ตรวจสอบราคาจริงทุกวัน เวลา 08:15 น. (เกาหลี) ลิงก์พันธมิตรอย่างเป็นทางการเท่านั้น"
+      }
+    ],
+    "cta": {
+      "primary": {
+        "ko": "오늘의 핫딜 보기",
+        "en": "See today's deals",
+        "th": "ดูดีลร้อนวันนี้"
+      },
+      "secondary": {
+        "ko": "무료 계산기 10종",
+        "en": "Open 10 free calculators",
+        "th": "เปิดเครื่องคำนวณฟรี 10 ชนิด"
+      },
+      "searchPlaceholder": {
+        "ko": "계산기·상품·이슈 검색",
+        "en": "Search calculators, deals, and issues",
+        "th": "ค้นหาเครื่องคำนวณ ดีล และข่าว"
+      }
+    },
+    "trustFootnote": {
+      "ko": "공식 파트너 직링크 · 회원가입 없이 무료 · 모든 제휴 링크에 수수료 고지 표시",
+      "en": "Official partner links · Free, no sign-up · Affiliate disclosure on every partner link",
+      "th": "ลิงก์พันธมิตรอย่างเป็นทางการ · ฟรี ไม่ต้องสมัคร · มีคำชี้แจงค่าคอมมิชชันทุกจุดที่เป็นลิงก์พันธมิตร"
+    },
+    "constraints": {
+      "koMaxChars": 70,
+      "enMaxChars": 130,
+      "thMaxChars": 130,
+      "noExclamationStack": "느낌표는 1개 이하, 대문자 과다·'최저가 보장'·'실시간 보장'·'100% 무료' 같은 단정 과장 금지."
+    }
+  },
+  "trustBadges": [
+    {
+      "id": "measured-prices",
+      "order": 1,
+      "icon": "i-chart",
+      "claim": "실측 요금 기반",
+      "ko": {
+        "label": "실측 요금 기반",
+        "tooltip": "매일 수집한 공개 요금·상품 데이터를 그대로 보여드립니다. 표시된 가격은 이동 직전 파트너사 페이지에서 다시 확인하세요.",
+        "ariaLabel": "실측 요금 기반 안내 보기"
+      },
+      "en": {
+        "label": "Measured prices",
+        "tooltip": "Prices come from public price and product data we collect every day. Confirm the final price on the partner page before you buy.",
+        "ariaLabel": "About measured prices"
+      },
+      "th": {
+        "label": "ราคาตรวจสอบจริง",
+        "tooltip": "ราคามาจากข้อมูลราคาและสินค้าสาธารณะที่เราเก็บทุกวัน โปรดตรวจสอบราคาสุดท้ายที่หน้าพันธมิตรก่อนซื้อ",
+        "ariaLabel": "เกี่ยวกับราคาที่ตรวจสอบจริง"
+      },
+      "evidence": "디픽 핫딜 레이더·쇼핑랭킹100은 공개 피드/파트너 데이터를 매일 수집하며, 표시 가격은 수집 시점 기준임(2026-12-20 코드·데이터 확인).",
+      "guardrail": "'최저가 보장', '전 상품 최저가', '실시간 보장'처럼 검증할 수 없는 최상급 표현 금지."
+    },
+    {
+      "id": "official-partner-links",
+      "order": 2,
+      "icon": "i-shield",
+      "claim": "공식 파트너 직링크",
+      "ko": {
+        "label": "공식 파트너 직링크",
+        "tooltip": "쿠팡 파트너스·링크프라이스·클룩·Travelpayouts(티켓스·아이랄로)·아고다 공식 제휴 링크로만 연결합니다.",
+        "ariaLabel": "공식 파트너 직링크 안내 보기"
+      },
+      "en": {
+        "label": "Official partner direct links",
+        "tooltip": "We link only through official partner programs: Coupang Partners, Linkprice, Klook, Travelpayouts (Tiqets and Airalo), and Agoda.",
+        "ariaLabel": "About official partner direct links"
+      },
+      "th": {
+        "label": "ลิงก์พันธมิตรอย่างเป็นทางการ",
+        "tooltip": "เราเชื่อมผ่านโปรแกรมพันธมิตรอย่างเป็นทางการเท่านั้น: Coupang Partners, Linkprice, Klook, Travelpayouts (Tiqets และ Airalo) และ Agoda",
+        "ariaLabel": "เกี่ยวกับลิงก์พันธมิตรอย่างเป็นทางการ"
+      },
+      "evidence": "라이브 config.js·articles.json 확인(2026-12-21 01:00 KST): 쿠팡 lptag=AF0827620, 링크프라이스 a=A100712538, 클룩 aid=148742, Travelpayouts marker=824226·trs=619165, 아고다 cid=1729890.",
+      "guardrail": "공식 파트너가 아닌 제3자 리다이렉트·단축 링크를 '공식'이라고 표기하지 않는다."
+    },
+    {
+      "id": "daily-update-0815",
+      "order": 3,
+      "icon": "i-clock",
+      "claim": "매일 08:15 업데이트",
+      "ko": {
+        "label": "매일 08:15 업데이트",
+        "tooltip": "매일 08:15(KST) 오늘의 이슈 10건을 갱신하고, 커뮤니티·핫딜은 10분마다 새 글을 모읍니다.",
+        "ariaLabel": "업데이트 시간 안내 보기"
+      },
+      "en": {
+        "label": "Updated daily at 08:15 KST",
+        "tooltip": "Today's 10 issues refresh every day at 08:15 KST, and community posts and hot deals are collected every 10 minutes.",
+        "ariaLabel": "About update times"
+      },
+      "th": {
+        "label": "อัปเดตทุกวัน 08:15 น. (เกาหลี)",
+        "tooltip": "สรุปข่าวเด่น 10 เรื่องอัปเดตทุกวันเวลา 08:15 น. ตามเวลาเกาหลี และโพสต์ชุมชนกับดีลร้อนเก็บใหม่ทุก 10 นาที",
+        "ariaLabel": "เกี่ยวกับเวลาอัปเดต"
+      },
+      "evidence": "스케줄 액션 '📰 디픽 오리지널 이슈 10건 제작 전달'(매일 08:15) 및 growth-playbook 2026-12-20 §2-5-3 '08:15 오리지널 이슈 10건' 확인.",
+      "guardrail": "'실시간 업데이트'로 표기하지 않는다. 08:15는 이슈 10건 기준이며 커뮤니티·핫딜은 10분 주기 수집임을 툴팁에 밝힌다."
+    },
+    {
+      "id": "ai-briefing-disclaimer",
+      "order": 4,
+      "icon": "i-sparkles",
+      "claim": "AI 브리핑·면책",
+      "ko": {
+        "label": "AI 브리핑·면책",
+        "tooltip": "AI 브리핑은 수집한 실제 제목·키워드를 규칙 기반으로 요약한 참고용 정보이며, 투자·법률·세무 조언이 아닙니다. 사실관계는 원문에서 확인하세요.",
+        "ariaLabel": "AI 브리핑 면책 안내 보기"
+      },
+      "en": {
+        "label": "AI briefings, clearly labeled",
+        "tooltip": "AI briefings are rule-based summaries of collected headlines and keywords, for reference only. They are not investment, legal, or tax advice; verify facts with the original sources.",
+        "ariaLabel": "About AI briefing disclaimers"
+      },
+      "th": {
+        "label": "สรุปข่าว AI พร้อมข้อจำกัดความรับผิด",
+        "tooltip": "สรุปข่าว AI สรุปจากพาดหัวและคำค้นที่เก็บจริงด้วยกฎ ใช้เพื่อเป็นข้อมูลอ้างอิงเท่านั้น ไม่ใช่คำแนะนำด้านการลงทุน กฎหมาย หรือภาษี โปรดตรวจสอบข้อเท็จจริงจากต้นฉบับ",
+        "ariaLabel": "เกี่ยวกับข้อจำกัดความรับผิดของสรุปข่าว AI"
+      },
+      "evidence": "라이브 홈 'AI 브리핑 수집된 실제 인기글·뉴스·핫딜 제목과 키워드를 분석해 자동으로 정리했습니다. 투자 조언이 아닌 참고용 요약입니다.' 및 규칙 기반 요약 고지 확인.",
+      "guardrail": "'AI가 사실을 보증한다'는 표현, '전문가 조언' 표현 금지. 투자·법률·세무 면책을 항상 같은 화면에 둔다."
+    },
+    {
+      "id": "free-calculators-10",
+      "order": 5,
+      "icon": "i-calculator",
+      "claim": "무료 계산기 10종",
+      "ko": {
+        "label": "무료 계산기 10종",
+        "tooltip": "예·적금, 최저시급·주휴수당, 연봉 실수령액, 주식 물타기, 월배당·복리, 대출 상환액, 주택 취득세, ISA 절세, 연말정산 카드 공제, 퇴직금 — 가입 없이 무료.",
+        "ariaLabel": "무료 계산기 10종 목록 보기"
+      },
+      "en": {
+        "label": "10 free calculators",
+        "tooltip": "Deposit and savings interest, minimum wage and weekly holiday pay, salary take-home pay, stock averaging down, monthly dividend and compound growth, loan payments, home acquisition tax, ISA tax saving, year-end tax card deduction, and severance pay — all free, no sign-up.",
+        "ariaLabel": "List of 10 free calculators"
+      },
+      "th": {
+        "label": "เครื่องคำนวณฟรี 10 ชนิด",
+        "tooltip": "ดอกเบี้ยเงินฝากและเงินออม, ค่าแรงขั้นต่ำและค่าหยุดรายสัปดาห์, เงินเดือนสุทธิ, ถัวเฉลี่ยราคาหุ้น, เงินปันผลรายเดือนและดอกเบี้ยทบต้น, ค่างวดเงินกู้, ภาษีการได้มาซึ่งอสังหาริมทรัพย์, เปรียบเทียบภาษี ISA, ค่าลดหย่อนบัตรเครดิตสิ้นปี และเงินชดเชยการเลิกจ้าง — ฟรี ไม่ต้องสมัคร",
+        "ariaLabel": "รายการเครื่องคำนวณฟรี 10 ชนิด"
+      },
+      "evidence": "라이브 /calc/{id} 10종: deposit·minwage·salary·averaging·compound·loan·acqtax·isa·card·severance (dpick-calc-seo-20261220.json v4 기준).",
+      "guardrail": "'정확한 세금 확정'·'무조건 환급' 같은 결과 보장 표현 금지. 계산 결과는 참고용 추정치 고지를 함께 노출."
+    }
+  ],
+  "trustBadgeUsage": {
+    "recommendedOrder": [
+      "measured-prices",
+      "official-partner-links",
+      "daily-update-0815",
+      "ai-briefing-disclaimer",
+      "free-calculators-10"
+    ],
+    "placement": "히어로 CTA 아래 1줄(가로 스크롤 허용) 또는 검색창 아래 5칩. 모바일 2줄 이내, 각 칩은 label(굵게)+tooltip(탭/포커스 시 시트).",
+    "linkTargets": {
+      "free-calculators-10": "/calc 또는 첫 번째 계산기 /calc/salary",
+      "ai-briefing-disclaimer": "/#briefing",
+      "daily-update-0815": "/#issues"
+    },
+    "accessibility": "각 칩은 <button aria-label=ariaLabel>로 구현하고 tooltip 텍스트는 aria-describedby로 연결한다."
+  },
+  "disclosures": [
+    {
+      "id": "disclosure-coupang-partners",
+      "context": "쿠팡 파트너스 링크가 있는 모든 화면 — 쇼핑랭킹100, 핫딜 카드, 쿠팡 상품이 들어간 에디터 글·가이드 하단.",
+      "placement": "해당 섹션·글 하단에 본문과 같은 배경색으로, 링크 주변(첫 링크 500px 이내)에 항상 노출. 접기·숨김 금지.",
+      "appliesTo": [
+        "coupang-partners"
+      ],
+      "legalBasis": "표시광고법 제2조·제3조(기만적 표시광고 금지), 공정거래위원회 「추천·보증 등에 관한 표시·광고 심사지침」 — 경제적 이해관계를 소비자가 알기 쉽게 사전에 표시.",
+      "style": "confirmed",
+      "ko": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "en": "This post is part of the Coupang Partners program, and we receive a commission when a purchase is made through our links.",
+      "th": "โพสต์นี้เป็นส่วนหนึ่งของโปรแกรม Coupang Partners และเราได้รับค่าคอมมิชชันเมื่อมีการซื้อผ่านลิงก์ของเรา",
+      "doNotUse": [
+        "제공받을 수 있습니다",
+        "수수료를 받을 수도 있습니다",
+        "제휴 링크일 수 있습니다"
+      ],
+      "charCount": {
+        "ko": 48,
+        "en": 121,
+        "th": 102
+      }
+    },
+    {
+      "id": "disclosure-linkprice",
+      "context": "링크프라이스 승인 머천트(G마켓·옥션·이마트몰·롯데온·하이마트·토스쇼핑·예스24·아이허브) 링크가 있는 쇼핑 글·랭킹 카드 하단.",
+      "placement": "링크프라이스 링크가 첫 번째로 등장하는 섹션 하단 및 페이지 푸터 고지 영역.",
+      "appliesTo": [
+        "linkprice"
+      ],
+      "legalBasis": "표시광고법 제2조·제3조, 공정위 「추천·보증 등에 관한 표시·광고 심사지침」.",
+      "style": "confirmed",
+      "ko": "이 페이지의 일부 구매 링크는 링크프라이스 제휴 프로그램을 통해 연결되며, 구매가 확정되면 일정액의 수수료를 지급받습니다.",
+      "en": "Some purchase links on this page are provided through the Linkprice affiliate program, and we receive a commission when a purchase is completed.",
+      "th": "ลิงก์ซื้อบางส่วนในหน้านี้เชื่อมผ่านโปรแกรมพันธมิตร Linkprice และเราได้รับค่าคอมมิชชันเมื่อการซื้อเสร็จสมบูรณ์",
+      "doNotUse": [
+        "커미션을 지급 받을 수 있습니다",
+        "제휴 링크가 포함될 수 있습니다"
+      ],
+      "charCount": {
+        "ko": 68,
+        "en": 144,
+        "th": 109
+      }
+    },
+    {
+      "id": "disclosure-article-general",
+      "context": "에디터 오리지널 글·가이드(여행·생활·팁·브리핑) 상단 또는 하단의 공통 제휴 고지.",
+      "placement": "본문 시작 전 1줄(제목·날짜 아래) 또는 본문 끝 출처 블록 바로 위. 한 글에 하나 이상.",
+      "appliesTo": [
+        "coupang-partners",
+        "linkprice",
+        "klook",
+        "tp-tiqets",
+        "tp-airalo",
+        "agoda"
+      ],
+      "legalBasis": "표시광고법 제2조·제3조, 공정위 심사지침. 글로벌 독자에게는 미 FTC Endorsement Guides(16 CFR Part 255)의 'clear and conspicuous' 원칙을 함께 적용.",
+      "style": "confirmed",
+      "ko": "이 글에는 제휴 링크가 포함되어 있으며, 링크를 통한 구매가 확정되면 일정액의 수수료를 지급받습니다.",
+      "en": "This article contains affiliate links, and we receive a commission when a purchase through them is completed.",
+      "th": "บทความนี้มีลิงก์พันธมิตรอยู่ และเราได้รับค่าคอมมิชชันเมื่อการซื้อผ่านลิงก์นั้นเสร็จสมบูรณ์",
+      "doNotUse": [
+        "제휴 링크가 포함되어 있을 수 있습니다",
+        "일정액의 수수료를 받을 수 있습니다",
+        "may contain affiliate links"
+      ],
+      "charCount": {
+        "ko": 56,
+        "en": 109,
+        "th": 90
+      }
+    },
+    {
+      "id": "disclosure-travel-booking",
+      "context": "여행 글의 예약 CTA — 클룩·티켓스(Travelpayouts)·아이랄로(Travelpayouts)·아고다 호텔 검색 CTA.",
+      "placement": "예약 CTA 버튼 바로 아래 또는 같은 카드 안에 작은 글씨로 1~2줄. 각 파트너 링크마다 화면 내 1회 이상.",
+      "appliesTo": [
+        "klook",
+        "tp-tiqets",
+        "tp-airalo",
+        "agoda"
+      ],
+      "legalBasis": "표시광고법 제2조·제3조, 공정위 심사지침. 해외 독자 대상 글로벌 고지(영문·태국어) 병기.",
+      "style": "confirmed",
+      "ko": "이 글의 예약 링크는 클룩·티켓스·아이랄로·아고다 공식 제휴 프로그램을 통해 연결되며, 예약이 확정되면 일정액의 수수료를 지급받습니다.",
+      "en": "Booking links in this article connect through the official affiliate programs of Klook, Tiqets, Airalo, and Agoda, and we receive a commission when a booking is confirmed.",
+      "th": "ลิงก์จองในบทความนี้เชื่อมผ่านโปรแกรมพันธมิตรอย่างเป็นทางการของ Klook, Tiqets, Airalo และ Agoda และเราได้รับค่าคอมมิชชันเมื่อการจองได้รับการยืนยัน",
+      "doNotUse": [
+        "예약이 확정될 경우 수수료를 받을 수 있습니다",
+        "제휴 링크를 통해 예약하면 수수료를 받을 수도 있습니다"
+      ],
+      "charCount": {
+        "ko": 75,
+        "en": 171,
+        "th": 145
+      }
+    },
+    {
+      "id": "disclosure-calculator-recommend",
+      "context": "계산기 화면(/calc/{id}) 결과 하단의 추천 상품·제휴 CTA 카드.",
+      "placement": "계산 결과 카드 아래 추천 모듈 헤더 옆에 1줄, 또는 각 추천 카드 하단. '광고/제휴' 라벨과 함께.",
+      "appliesTo": [
+        "coupang-partners",
+        "linkprice",
+        "klook",
+        "tp-tiqets",
+        "tp-airalo",
+        "agoda"
+      ],
+      "legalBasis": "표시광고법 제2조·제3조, 공정위 심사지침 — 계산 결과와 광고(제휴 링크)를 시각적으로 구분하고 경제적 이해관계를 표시.",
+      "style": "confirmed",
+      "ko": "이 계산기 화면의 추천 링크에는 제휴 링크가 포함되어 있으며, 링크를 통한 구매가 확정되면 일정액의 수수료를 지급받습니다.",
+      "en": "Recommendation links on this calculator page include affiliate links, and we receive a commission when a purchase through them is completed.",
+      "th": "ลิงก์แนะนำในหน้าเครื่องคำนวณนี้มีลิงก์พันธมิตรอยู่ และเราได้รับค่าคอมมิชชันเมื่อการซื้อผ่านลิงก์นั้นเสร็จสมบูรณ์",
+      "doNotUse": [
+        "추천 상품은 광고가 아닐 수 있습니다",
+        "수수료를 받을 수 있는 링크입니다"
+      ],
+      "charCount": {
+        "ko": 68,
+        "en": 140,
+        "th": 112
+      }
+    },
+    {
+      "id": "disclosure-global-footer",
+      "context": "전역 푸터·이용약관·사이트 소개 인근의 글로벌 제휴 고지 (KO/EN/TH 서브패스 공통).",
+      "placement": "모든 페이지 푸터의 '수집 안내·저작권 안내' 옆에 고정. 언어 서브패스(/en/, /th/)에서는 해당 언어 문구를 우선 노출.",
+      "appliesTo": [
+        "coupang-partners",
+        "linkprice",
+        "klook",
+        "tp-tiqets",
+        "tp-airalo",
+        "agoda"
+      ],
+      "legalBasis": "표시광고법 제2조·제3조, 공정위 심사지침. 글로벌: US FTC Endorsement Guides 16 CFR Part 255, Thailand Consumer Protection Act B.E. 2522 §22–23(오인 유발 광고 금지) 취지 반영.",
+      "style": "confirmed",
+      "ko": "디픽은 쿠팡 파트너스·링크프라이스·클룩·Travelpayouts(티켓스·아이랄로)·아고다 공식 제휴 프로그램에 참여하고 있으며, 제휴 링크를 통한 구매·예약이 확정되면 일정액의 수수료를 지급받습니다. 링크 이동 후 표시되는 가격·조건은 해당 파트너사 페이지 기준입니다.",
+      "en": "DPick participates in the official affiliate programs of Coupang Partners, Linkprice, Klook, Travelpayouts (Tiqets and Airalo), and Agoda. We receive a commission when a purchase or booking through an affiliate link is confirmed. Prices and conditions shown after you follow a link are set by the partner site.",
+      "th": "DPick เข้าร่วมโปรแกรมพันธมิตรอย่างเป็นทางการของ Coupang Partners, Linkprice, Klook, Travelpayouts (Tiqets และ Airalo) และ Agoda เราได้รับค่าคอมมิชชันเมื่อการซื้อหรือการจองผ่านลิงก์พันธมิตรได้รับการยืนยัน ราคาและเงื่อนไขหลังคลิกลิงก์เป็นไปตามเว็บไซต์ของพันธมิตร",
+      "doNotUse": [
+        "제휴 링크가 포함될 수 있습니다",
+        "수수료를 지급받을 수 있습니다",
+        "we may earn a commission"
+      ],
+      "charCount": {
+        "ko": 150,
+        "en": 310,
+        "th": 260
+      }
+    }
+  ],
+  "implementation": {
+    "component": "footer/disclosure strip + link-adjacent inline note",
+    "suggestedCss": ".dp-disclosure{font-size:12px;line-height:1.55;color:var(--muted,#5b6470);background:var(--surface,#f7f8fa);border:1px solid var(--line,#e5e8ec);border-radius:10px;padding:10px 12px}",
+    "coupangRule": "쿠팡 파트너스 링크가 있는 섹션에는 반드시 disclosure-coupang-partners를 1회 이상 노출(쿠팡 파트너스 운영정책).",
+    "languageRule": "KO 문서에는 ko, EN 서브패스에는 en, TH 서브패스에는 th를 기본 노출하고, 푸터에는 현재 언어 + 전체 6개 고지 링크를 둔다.",
+    "abTestPlan": "hero-sub-a를 기본값으로 두고 7일 단위로 a/b/c를 33%씩 로테이션. 측정: 히어로 CTA 클릭률, 검색창 사용률, 계산기 첫 진입률."
+  },
+  "checks": {
+    "locales": [
+      "ko",
+      "th",
+      "en"
+    ],
+    "hero": {
+      "subcopyVariants": 3,
+      "allLocalesPresent": true,
+      "koMaxChars": 58,
+      "enMaxChars": 125,
+      "thMaxChars": 117
+    },
+    "trustBadges": {
+      "count": 5,
+      "allLocalesPresent": true
+    },
+    "disclosures": {
+      "count": 6,
+      "allLocalesPresent": true,
+      "conditionalHits": 0,
+      "thaiCurrencyMixedHits": 0
+    },
+    "calculatorsReferenced": 10,
+    "affiliateProgramsCovered": [
+      "coupang-partners",
+      "linkprice",
+      "klook",
+      "tp-tiqets",
+      "tp-airalo",
+      "agoda"
+    ]
+  }
+}
