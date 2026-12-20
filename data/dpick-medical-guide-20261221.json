@@ -1,0 +1,1261 @@
+{
+  "schema": "dpick-medical-guide/v1",
+  "kind": "medical-guide",
+  "version": 1,
+  "generatedAt": "2026-12-20T16:02:22Z",
+  "generatedAtKst": "2026-12-21 00:57 KST",
+  "asOfDate": "2026-12-21",
+  "site": "https://dpick.pages.dev",
+  "suggestedPath": "/guides/korea-medical-guide",
+  "locales": [
+    "ko",
+    "th",
+    "en"
+  ],
+  "author": "una (@una78) 요청 · DPick 정리",
+  "targetAudience": "외국인 여행자·국내 체류 외국인 (Foreign visitors and residents in Korea)",
+  "editorialPolicy": "본 가이드는 공공기관·공식 안내를 2026-12-21 기준으로 확인해 정리한 참고 자료입니다. 응급 상황에서는 안내보다 119 신고가 우선이며, 운영시간·요금·서류는 기관·병원·보험사 안내를 최종 확인하세요.",
+  "disclaimer": {
+    "ko": "이 가이드는 의료 진단이나 법률·보험 자문이 아닙니다. 운영시간·제도는 바뀔 수 있으므로 방문 전에 공식 채널에서 확인하세요. 응급 상황에서는 즉시 119에 전화하거나 가까운 응급실로 가세요.",
+    "th": "คู่มือนี้ไม่ใช่การวินิจฉัยทางการแพทย์หรือคำปรึกษาทางกฎหมาย/ประกันภัย เวลาให้บริการและเงื่อนไขอาจเปลี่ยนแปลง โปรดตรวจสอบกับช่องทางทางการอีกครั้งก่อนเดินทาง ในเหตุฉุกเฉินให้โทร 119 หรือไปห้องฉุกเฉินที่ใกล้ที่สุดทันที",
+    "en": "This guide is not medical advice, legal advice, or insurance advice. Hours and rules can change — confirm with the official channel before you go. In an emergency, call 119 or go to the nearest emergency room immediately."
+  },
+  "atAGlance": {
+    "ko": [
+      "의식 저하·호흡 곤란·경련·심한 출혈·가슴 통증 → 바로 119 (구급차 무료, 통역 연결)",
+      "감염병·질병 상담 → 1339 (365일 24시간, 국내 무료) · 외국인은 1345·1330 3자 통역",
+      "통역·체류·생활 안내 → 1345 (20개 언어, 평일 09:00~22:00) · 1330 (07:00~24:00, 8개 언어)",
+      "야간·주말 경증 소아 → 달빛어린이병원 (평일 18~23시, 토·일·공휴일 10~18시 최소 운영, E-Gen에서 확인)",
+      "야간·휴일 약국 → pharm114.kr(휴일지킴이약국)·공공심야약국, 24시간 편의점 안전상비의약품 11종",
+      "여행자보험 청구 → 진료비 영수증·세부내역서·진단서(또는 진료확인서)·처방전·약국 영수증을 출국 전에 수령"
+    ],
+    "th": [
+      "อาการฉุกเฉิน เช่น หมดสติ หายใจลำบาก ชัก เลือดออกมาก เจ็บหน้าอก → โทร 119 ทันที (รถพยาบาลฟรี มีบริการล่าม)",
+      "ปรึกษาโรคติดเชื้อ/โรคทั่วไป → 1339 (24 ชั่วโมงทุกวัน ฟรีในเกาหลี) · ชาวต่างชาติใช้ล่ามสามสายกับ 1345 หรือ 1330",
+      "ล่ามและข้อมูลการพำนัก/ชีวิตประจำวัน → 1345 (20 ภาษา วันจันทร์–ศุกร์ 09:00–22:00) · 1330 (07:00–24:00, 8 ภาษา)",
+      "เด็กเล็กอาการไม่รุนแรงในเวลากลางคืน/วันหยุด → โรงพยาบาลเด็ก달빛 (달빛어린이병원) เวลาขั้นต่ำวันธรรมดา 18:00–23:00, วันเสาร์–อาทิตย์/วันหยุด 10:00–18:00 ตรวจสอบใน E-Gen",
+      "ร้านขายยาดึก/วันหยุด → pharm114.kr (휴일지킴이약국) · ร้านขายยาดึกของรัฐ (공공심야약국) และยาสามัญประจำบ้าน 11 รายการในร้านสะดวกซื้อ 24 ชั่วโมง",
+      "เคลมประกันการเดินทาง → เก็บใบเสร็จค่ารักษา ใบรายละเอียดค่าใช้จ่าย ใบรับรองแพทย์ (หรือใบรับรองการรักษา) ใบสั่งยา และใบเสร็จร้านขายยา ก่อนออกจากเกาหลี"
+    ],
+    "en": [
+      "Emergency signs (unconscious, trouble breathing, seizure, heavy bleeding, chest pain) → call 119 (ambulance free, interpreter connection)",
+      "Infectious disease / illness advice → 1339 (24/7, free within Korea); foreigners can use 3-way interpretation with 1345 or 1330",
+      "Interpretation & living information → 1345 (20 languages, weekdays 09:00–22:00) · 1330 (07:00–24:00, 8 languages)",
+      "Mild pediatric illness at night/weekends → Moonlight Children’s Hospital (달빛어린이병원): minimum weekday 18:00–23:00, Sat/Sun/holidays 10:00–18:00 — find it on E-Gen",
+      "Night/holiday pharmacies → pharm114.kr (Holiday Pharmacy), public late-night pharmacies, and 11 OTC items at 24-hour convenience stores",
+      "Travel insurance claim → collect the medical bill/receipt, itemized bill, medical certificate (or certificate of treatment), prescription, and pharmacy receipt before you leave Korea"
+    ]
+  },
+  "emergencyNumbers": [
+    {
+      "id": "119",
+      "number": "119",
+      "display": "119",
+      "tel": "tel:119",
+      "name": {
+        "ko": "소방·구급 (응급 신고)",
+        "th": "ดับเพลิง·รถพยาบาล (แจ้งเหตุฉุกเฉิน)",
+        "en": "Fire & ambulance (emergency)"
+      },
+      "hours": {
+        "ko": "24시간 연중무휴",
+        "th": "24 ชั่วโมง ทุกวัน",
+        "en": "24/7, 365 days"
+      },
+      "whatFor": {
+        "ko": "의식 저하, 호흡 곤란, 경련, 심한 출혈, 가슴 통증, 중독, 큰 부상 등 생명이 위험한 상황. 구급차 요청과 응급처치 안내를 받습니다.",
+        "th": "อาการคุกคามชีวิต เช่น หมดสติ หายใจลำบาก ชัก เลือดออกหนัก เจ็บหน้าอก สารพิษ บาดเจ็บรุนแรง ใช้เรียกรถพยาบาลและขอคำแนะนำปฐมพยาบาล",
+        "en": "Life-threatening situations: unconsciousness, difficulty breathing, seizure, heavy bleeding, chest pain, poisoning, major injury. Request an ambulance and first-aid guidance."
+      },
+      "languages": {
+        "ko": "한국어가 어려우면 전화 연결 후 \"English please\" 또는 \"Interpreter please\"라고 말하세요. 상담원이 통역사와 연결해 줍니다(가능 언어·시간은 지역과 상황에 따라 다를 수 있음).",
+        "th": "ถ้าพูดภาษาเกาหลีไม่ได้ ให้พูดว่า \"English please\" หรือ \"Interpreter please\" หลังสายเชื่อมต่อ เจ้าหน้าที่จะต่อล่ามให้ (ภาษาที่ให้บริการและเวลาอาจแตกต่างตามพื้นที่และสถานการณ์)",
+        "en": "If you do not speak Korean, say “English please” or “Interpreter please” when the call connects. The operator will connect a professional interpreter (available languages and hours may vary by region and situation)."
+      },
+      "cost": {
+        "ko": "구급차 이용 무료",
+        "th": "รถพยาบาลฟรี",
+        "en": "Ambulance service is free"
+      },
+      "tips": {
+        "ko": [
+          "가능하면 주변 건물 이름·간판·GPS 위치를 알려 주세요.",
+          "통화를 끊지 말고 상담원 안내를 따르세요.",
+          "스마트폰에 「긴급신고 바로」 앱을 설치해 두면 그림·문자로도 신고할 수 있습니다(영어·중국어·일본어·베트남어·필리핀어 등).",
+          "의식·호흡·경련이 있으면 달빛어린이병원이 아니라 즉시 119·응급실입니다."
+        ],
+        "th": [
+          "บอกชื่ออาคาร ป้ายข้างทาง หรือตำแหน่ง GPS ถ้าทำได้",
+          "อย่าวางสายและทำตามคำแนะนำของเจ้าหน้าที่",
+          "ติดตั้งแอป “긴급신고 바로” ไว้ในสมาร์ทโฟนเพื่อแจ้งเหตุด้วยภาพหรือข้อความได้ (ภาษาอังกฤษ จีน ญี่ปุ่น เวียดนาม ฟิลิปปินส์ ฯลฯ)",
+          "หากมีอาการหมดสติ หายใจลำบาก หรือชัก ไม่ควรมาโรงพยาบาลเด็ก달빛 แต่ให้โทร 119 หรือไปห้องฉุกเฉินทันที"
+        ],
+        "en": [
+          "Give the name or signage of a nearby building and your GPS location if possible.",
+          "Stay on the line and follow the operator’s instructions.",
+          "Install the “Emergency Ready (긴급신고 바로)” app to report by picture or text (English, Chinese, Japanese, Vietnamese, Filipino, etc.).",
+          "For unconsciousness, breathing trouble, or seizures, do not go to a Moonlight Children’s Hospital — call 119 or go to an ER immediately."
+        ]
+      },
+      "sources": [
+        "s_visitkorea_emergency",
+        "s_seoul_medical"
+      ]
+    },
+    {
+      "id": "1339",
+      "number": "1339",
+      "display": "1339",
+      "tel": "tel:1339",
+      "name": {
+        "ko": "질병관리청 콜센터 (질병·감염병 상담)",
+        "th": "ศูนย์ให้คำปรึกษาโรคติดเชื้อ กรมควบคุมโรค (KDCA) 1339",
+        "en": "KDCA Call Center (disease & infectious disease advice)"
+      },
+      "hours": {
+        "ko": "365일 24시간",
+        "th": "24 ชั่วโมง ทุกวัน",
+        "en": "24/7, 365 days"
+      },
+      "whatFor": {
+        "ko": "감염병 의심, 예방접종·해외여행 질병 정보, 질병 상담·신고. 응급 구조 요청은 119가 우선입니다.",
+        "th": "สงสัยโรคติดเชื้อ ข้อมูลวัคซีน/การเดินทางระหว่างประเทศ และการปรึกษาหรือแจ้งโรคติดเชื้อ เรื่องฉุกเฉินให้โทร 119 เป็นอันดับแรก",
+        "en": "Suspected infectious disease, vaccination and travel-health information, disease advice and reporting. For emergency rescue, 119 comes first."
+      },
+      "languages": {
+        "ko": "외국인은 한국관광공사 관광통역안내센터(1330) 또는 법무부 외국인종합안내센터(1345)와의 3자 통화로 통역 상담을 받을 수 있습니다. 통역 기관의 언어별 운영시간을 확인하세요.",
+        "th": "ชาวต่างชาติได้รับบริการล่ามสามสายผ่านศูนย์ล่ามท่องเที่ยว 1330 (การท่องเที่ยวแห่งเกาหลี) หรือศูนย์ข้อมูลชาวต่างชาติ 1345 (กระทรวงยุติธรรม) โปรดเช็กเวลาที่ล่ามแต่ละภาษาทำงาน",
+        "en": "Foreigners can receive interpretation through a 3-way call with the Korea Tourism Organization’s Tourist Interpretation Center (1330) or the Ministry of Justice’s Foreigner Information Center (1345). Check each language’s hours."
+      },
+      "cost": {
+        "ko": "국내 통화 무료",
+        "th": "โทรฟรีภายในเกาหลี",
+        "en": "Toll-free within Korea"
+      },
+      "overseas": {
+        "ko": "해외에서 이용 시 +82-2-2633-1339 또는 +82-2-2163-5945 (유료)",
+        "th": "โทรจากต่างประเทศ: +82-2-2633-1339 หรือ +82-2-2163-5945 (มีค่าใช้จ่าย)",
+        "en": "From overseas: +82-2-2633-1339 or +82-2-2163-5945 (international rates apply)"
+      },
+      "note": {
+        "ko": "과거 응급의료정보센터 번호로 알려졌던 1339는 현재 질병관리청 콜센터입니다. 응급 상황은 119, 응급실·야간진료 병원 찾기는 응급의료포털 E-Gen(www.e-gen.or.kr)을 이용하세요.",
+        "th": "1339 เคยเป็นศูนย์ข้อมูลการแพทย์ฉุกเฉิน แต่ปัจจุบันเป็นศูนย์ให้คำปรึกษาของกรมควบคุมโรค (KDCA) สำหรับเหตุฉุกเฉินให้โทร 119 และค้นหาโรงพยาบาล/ห้องฉุกเฉินที่เปิดทำการผ่านพอร์ทัล E-Gen (www.e-gen.or.kr)",
+        "en": "1339 was formerly the Emergency Medical Information Center; it is now the KDCA Call Center. For emergencies call 119; to find an emergency room or night clinic use the E-Gen emergency medical portal (www.e-gen.or.kr)."
+      },
+      "sources": [
+        "s_kdca_1339",
+        "s_kdca_1339_en"
+      ]
+    },
+    {
+      "id": "1345",
+      "number": "1345",
+      "display": "1345",
+      "tel": "tel:1345",
+      "name": {
+        "ko": "외국인종합안내센터 (통역·체류·생활 안내)",
+        "th": "ศูนย์ข้อมูลชาวต่างชาติ 1345 (ล่าม·การพำนัก·การใช้ชีวิต)",
+        "en": "Foreigner Information Center 1345 (interpretation, stay, living info)"
+      },
+      "hours": {
+        "ko": "평일 09:00~22:00 (한국어·중국어·영어는 18:00 이후도 가능, 그 밖의 언어는 09:00~18:00)",
+        "th": "วันจันทร์–ศุกร์ 09:00–22:00 (ภาษาเกาหลี จีน อังกฤษ ถึง 22:00; ภาษาอื่น 09:00–18:00)",
+        "en": "Weekdays 09:00–22:00 (Korean, Chinese, English until 22:00; other languages 09:00–18:00)"
+      },
+      "whatFor": {
+        "ko": "출입국·체류 민원, 생활 편의 안내, 의료기관 등 공공기관 업무를 위한 3자 통역 지원. 병원·약국에서 말이 통하지 않을 때 1345와 3자 통화를 요청할 수 있습니다.",
+        "th": "ให้คำปรึกษาด้านตรวจคนเข้าเมือง/การพำนัก ข้อมูลการใช้ชีวิต และล่ามสามสายให้หน่วยงานรัฐ เช่น โรงพยาบาล เมื่อสื่อสารในโรงพยาบาลหรือร้านขายยาไม่ได้ สามารถขอให้โทรสามสายกับ 1345",
+        "en": "Immigration and stay inquiries, living information, and 3-way interpretation support for public institutions including medical facilities. If you cannot communicate at a hospital or pharmacy, ask to make a 3-way call with 1345."
+      },
+      "languages": {
+        "ko": "20개 언어 (한국어, 중국어, 영어, 베트남어, 태국어, 일본어, 몽골어, 인도네시아어, 프랑스어, 방글라데시어, 파키스탄어, 러시아어, 네팔어, 캄보디아어, 미얀마어, 독일어, 스페인어, 필리핀어, 아랍어, 싱할라어)",
+        "th": "20 ภาษา (เกาหลี จีน อังกฤษ เวียดนาม ไทย ญี่ปุ่น มองโกเลีย อินโดนีเซีย ฝรั่งเศส บังกลาเทศ ปากีสถาน รัสเซีย เนปาล กัมพูชา เมียนมา เยอรมัน สเปน ฟิลิปปินส์ อาหรับ สิงหล)",
+        "en": "20 languages (Korean, Chinese, English, Vietnamese, Thai, Japanese, Mongolian, Indonesian, French, Bengali, Urdu, Russian, Nepali, Khmer, Burmese, German, Spanish, Filipino, Arabic, Sinhala)"
+      },
+      "cost": {
+        "ko": "유료(통화 요금)",
+        "th": "มีค่าบริการตามอัตราโทรศัพท์",
+        "en": "Charged at normal call rates"
+      },
+      "overseas": {
+        "ko": "해외에서 이용 시 +82-2-1345",
+        "th": "จากต่างประเทศ: +82-2-1345",
+        "en": "From overseas: +82-2-1345"
+      },
+      "note": {
+        "ko": "주말·공휴일 통역은 언어별로 제한될 수 있으니, 급하면 119·1330을 함께 확인하세요. 법무부는 1345로 발신 전화를 하지 않습니다(보이스피싱 주의).",
+        "th": "ล่ามในวันหยุดสุดสัปดาห์อาจมีจำกัดในบางภาษา หากเร่งด่วนให้ลอง 119 หรือ 1330 ด้วย กระทรวงยุติธรรมจะไม่โทรออกจากหมายเลข 1345 (ระวังแก๊งคอลเซ็นเตอร์)",
+        "en": "Weekend/holiday interpretation may be limited for some languages; in an urgent case also try 119 or 1330. The Ministry of Justice does not call out from 1345 (watch for voice phishing)."
+      },
+      "sources": [
+        "s_moj_1345",
+        "s_kdca_1339",
+        "s_busan_mybusan"
+      ]
+    },
+    {
+      "id": "1330",
+      "number": "1330",
+      "display": "1330",
+      "tel": "tel:1330",
+      "name": {
+        "ko": "관광통역안내센터 (한국관광공사)",
+        "th": "ศูนย์ล่ามนักท่องเที่ยว 1330 (องค์การท่องเที่ยวเกาหลี)",
+        "en": "Tourist Interpretation Center 1330 (Korea Tourism Organization)"
+      },
+      "hours": {
+        "ko": "07:00~24:00",
+        "th": "07:00–24:00",
+        "en": "07:00–24:00"
+      },
+      "whatFor": {
+        "ko": "관광 안내와 외국어 통역. 병원 접수·약국·식당 등에서 한국어가 어려울 때 통역을 요청할 수 있습니다.",
+        "th": "ข้อมูลการท่องเที่ยวและล่ามภาษาต่างประเทศ ใช้ขอความช่วยเหลือด้านภาษาเมื่อติดต่อโรงพยาบาล ร้านขายยา ร้านอาหาร ฯลฯ",
+        "en": "Tourist information and foreign-language interpretation. Ask for help communicating at hospitals, pharmacies, restaurants, and more."
+      },
+      "languages": {
+        "ko": "8개 언어 (한국어, 영어, 일본어, 중국어, 러시아어, 태국어, 베트남어, 인도네시아어/말레이시아어)",
+        "th": "8 ภาษา (เกาหลี อังกฤษ ญี่ปุ่น จีน รัสเซีย ไทย เวียดนาม อินโดนีเซีย/มาเลเซีย)",
+        "en": "8 languages (Korean, English, Japanese, Chinese, Russian, Thai, Vietnamese, Indonesian/Malay)"
+      },
+      "cost": {
+        "ko": "유료(통화 요금)",
+        "th": "มีค่าบริการตามอัตราโทรศัพท์",
+        "en": "Charged at normal call rates"
+      },
+      "note": {
+        "ko": "태국어 통역 시간은 07:00~24:00 안에서 운영됩니다. 응급 상황에서는 119가 먼저입니다.",
+        "th": "บริการล่ามภาษาไทยตามเวลาทำการ 07:00–24:00 ในเหตุฉุกเฉินให้โทร 119 ก่อน",
+        "en": "Thai interpretation is available within 07:00–24:00. In an emergency, call 119 first."
+      },
+      "sources": [
+        "s_kdca_1339"
+      ]
+    },
+    {
+      "id": "112",
+      "number": "112",
+      "display": "112",
+      "tel": "tel:112",
+      "name": {
+        "ko": "경찰 신고 (범죄·분실·위험)",
+        "th": "ตำรวจ 112 (อาชญากรรม ของหาย อันตราย)",
+        "en": "Police 112 (crime, lost property, danger)"
+      },
+      "hours": {
+        "ko": "24시간 연중무휴",
+        "th": "24 ชั่วโมง ทุกวัน",
+        "en": "24/7"
+      },
+      "whatFor": {
+        "ko": "범죄 피해, 싸움, 스토킹, 분실, 신변 위험. 의료 응급은 119.",
+        "th": "อาชญากรรม การทะเลาะ การคุกคาม/สะกดรอย ของหาย หรืออันตรายต่อชีวิต เหตุฉุกเฉินทางการแพทย์โทร 119",
+        "en": "Crime, assault, stalking, lost property, personal danger. For medical emergencies call 119."
+      },
+      "note": {
+        "ko": "여권을 잃어버리면 112 신고 후 대사관·영사관과 1345에 연락하세요.",
+        "th": "หากหนังสือเดินทางหาย แจ้ง 112 แล้วติดต่อสถานทูต/สถานกงสุลและ 1345",
+        "en": "If your passport is lost, report to 112, then contact your embassy/consulate and 1345."
+      },
+      "sources": [
+        "s_visitkorea_emergency"
+      ]
+    },
+    {
+      "id": "129",
+      "number": "129",
+      "display": "129",
+      "tel": "tel:129",
+      "name": {
+        "ko": "보건복지상담센터 (복지·긴급지원 상담)",
+        "th": "ศูนย์ให้คำปรึกษาสาธารณสุขและสวัสดิการ 129 (สวัสดิการ/ช่วยเหลือฉุกเฉิน)",
+        "en": "Health & Welfare Call Center 129 (welfare and emergency support)"
+      },
+      "hours": {
+        "ko": "24시간 연중무휴",
+        "th": "24 ชั่วโมง ทุกวัน",
+        "en": "24/7"
+      },
+      "whatFor": {
+        "ko": "긴급복지, 의료비·생계 지원, 학대·방임 신고 상담. 진료 예약이나 응급 구급은 119·E-Gen을 이용하세요.",
+        "th": "สวัสดิการฉุกเฉิน ความช่วยเหลือค่ารักษา/ค่าครองชีพ การแจ้งการทารุณกรรม/ทอดทิ้ง การนัดหมายหรือเหตุฉุกเฉินทางการแพทย์ใช้ 119/E-Gen",
+        "en": "Emergency welfare, medical-cost and livelihood support, abuse/neglect reporting. For appointments or medical emergencies use 119/E-Gen."
+      },
+      "cost": {
+        "ko": "무료",
+        "th": "ฟรี",
+        "en": "Toll-free"
+      },
+      "sources": [
+        "s_pharm_public"
+      ]
+    },
+    {
+      "id": "1577-1000",
+      "number": "1577-1000",
+      "display": "1577-1000",
+      "tel": "tel:15771000",
+      "name": {
+        "ko": "국민건강보험공단 (NHIS)",
+        "th": "สำนักงานประกันสุขภาพแห่งชาติ (NHIS)",
+        "en": "National Health Insurance Service (NHIS)"
+      },
+      "hours": {
+        "ko": "평일 09:00~18:00",
+        "th": "วันจันทร์–ศุกร์ 09:00–18:00",
+        "en": "Weekdays 09:00–18:00"
+      },
+      "whatFor": {
+        "ko": "외국인 건강보험 가입·보험료·환급·진료비 청구 문의. 해외에서 이용 시 +82-33-811-2001.",
+        "th": "สอบถามการสมัครประกันสุขภาพสำหรับชาวต่างชาติ เบี้ยประกัน การคืนเงิน และการเรียกร้องค่ารักษา จากต่างประเทศ +82-33-811-2001",
+        "en": "Foreign resident enrollment, premiums, refunds, and medical-cost reimbursement. From overseas: +82-33-811-2001."
+      },
+      "sources": [
+        "s_nhis_foreigner",
+        "s_nhis_reimburse"
+      ]
+    }
+  ],
+  "triage": {
+    "title": {
+      "ko": "어디로 가야 할까 — 증상별 판단",
+      "th": "ไปที่ไหนดี — แยกตามอาการ",
+      "en": "Where to go — by symptom"
+    },
+    "emergency": {
+      "label": {
+        "ko": "즉시 119 또는 응급실",
+        "th": "โทร 119 หรือไปห้องฉุกเฉินทันที",
+        "en": "Call 119 or go to an ER now"
+      },
+      "items": {
+        "ko": [
+          "의식을 깨우기 어렵거나 축 처짐",
+          "숨쉬기 힘들거나 입술·얼굴이 푸르스름",
+          "경련·발작, 목이 뻣뻣하고 고열",
+          "가슴을 쥐어짜는 통증, 식은땀",
+          "갑자기 말이 어눌하거나 팔다리 힘이 빠짐(뇌졸중 의심)",
+          "멈추지 않는 출혈, 큰 외상·화상, 교통사고",
+          "약물·화학물질 과량 복용",
+          "임신 중 출혈·심한 복통",
+          "생후 3개월 미만 아기의 38℃ 이상 발열"
+        ],
+        "th": [
+          "เรียกไม่ตื่นหรือซึมมาก",
+          "หายใจลำบากหรือริมฝีปาก/ใบหน้าซีดเขียว",
+          "ชัก กระตุก คอแข็งร่วมกับไข้สูง",
+          "เจ็บแน่นหน้าอกเหมือนมีของหนักทับ เหงื่อออกเย็น",
+          "พูดไม่ชัดหรือแขนขาอ่อนแรงเฉียบพลัน (สงสัยโรคหลอดเลือดสมอง/Stroke)",
+          "เลือดออกไม่หยุด บาดเจ็บหนัก/ไฟไหม้/อุบัติเหตุรถ",
+          "กินยาหรือสารเคมีเกินขนาด",
+          "ตั้งครรภ์มีเลือดออกหรือปวดท้องรุนแรง",
+          "ทารกอายุต่ำกว่า 3 เดือนมีไข้ 38°C ขึ้นไป"
+        ],
+        "en": [
+          "Hard to wake or unusually drowsy",
+          "Trouble breathing or blue lips/face",
+          "Seizure, or stiff neck with high fever",
+          "Crushing chest pain or cold sweat",
+          "Sudden slurred speech or weakness on one side (possible stroke)",
+          "Bleeding that will not stop, major injury/burn, traffic accident",
+          "Overdose of medicine or chemicals",
+          "Bleeding or severe abdominal pain in pregnancy",
+          "Fever of 38°C or higher in a baby under 3 months"
+        ]
+      }
+    },
+    "clinic": {
+      "label": {
+        "ko": "비응급 — 진료 가능한 병원·달빛어린이병원·약국",
+        "th": "ไม่ฉุกเฉิน — คลินิก/โรงพยาบาลเด็ก달빛/ร้านขายยา",
+        "en": "Non-emergency — clinic, Moonlight Children’s Hospital, pharmacy"
+      },
+      "items": {
+        "ko": [
+          "감기·몸살·목 통증, 38℃ 안팎의 열",
+          "설사·구토가 있지만 물을 마실 수 있음",
+          "가벼운 상처·염좌·근육통",
+          "피부 발진·두드러기·벌레 물림",
+          "소화불량·속 쓰림·변비",
+          "충치·치통(치과 방문)"
+        ],
+        "th": [
+          "เป็นหวัด ปวดเมื่อย เจ็บคอ ไข้ประมาณ 38°C",
+          "ท้องเสีย/อาเจียนแต่ยังดื่มน้ำได้",
+          "บาดแผลเล็ก เคล็ดขัดยอก ปวดกล้ามเนื้อ",
+          "ผื่นคัน ลมพิษ แมลงกัด",
+          "อาหารไม่ย่อย แสบกระเพาะ ท้องผูก",
+          "ฟันผุ/ปวดฟัน (ไปคลินิกทันตกรรม)"
+        ],
+        "en": [
+          "Cold, aches, sore throat, fever around 38°C",
+          "Diarrhea/vomiting but able to drink fluids",
+          "Minor cuts, sprains, muscle pain",
+          "Rash, hives, insect bites",
+          "Indigestion, heartburn, constipation",
+          "Toothache or dental problems (visit a dental clinic)"
+        ]
+      }
+    },
+    "selfCare": {
+      "label": {
+        "ko": "자가 관리·편의점 약으로 충분한 경우",
+        "th": "ดูแลตัวเอง/ซื้อยาจากร้านสะดวกซื้อ",
+        "en": "Self-care with convenience-store medicine may be enough"
+      },
+      "items": {
+        "ko": [
+          "가벼운 두통·근육통·생리통(해열진통제)",
+          "가벼운 코감기·기침(종합감기약)",
+          "과식 후 소화불량(소화제)",
+          "뻐근한 근육(파스)"
+        ],
+        "th": [
+          "ปวดหัวเล็กน้อย ปวดกล้ามเนื้อ ปวดประจำเดือน(ยาแก้ปวดลดไข้)",
+          "หวัดเล็กน้อย/ไอ(ยาแก้หวัดรวม)",
+          "อาหารไม่ย่อยหลังกินมาก(ยาช่วยย่อย)",
+          "กล้ามเนื้อตึง(แผ่นแปะบรรเทาปวด)"
+        ],
+        "en": [
+          "Mild headache, muscle ache, period pain (pain reliever/antipyretic)",
+          "Mild cold or cough (combination cold medicine)",
+          "Indigestion after overeating (digestive aid)",
+          "Stiff muscles (pain-relief patch)"
+        ]
+      },
+      "warning": {
+        "ko": "고열이 3일 이상 지속되거나 증상이 악화되면 진료를 받으세요. 편의점 약은 처방약이 아니며, 1회 복용분·1포장 단위로만 살 수 있습니다.",
+        "th": "หากไข้สูงต่อเนื่องเกิน 3 วันหรืออาการแย่ลงให้ไปพบแพทย์ ยาในร้านสะดวกซื้อไม่ใช่ยาตามใบสั่งแพทย์ และขายได้ครั้งละ 1 โดส/1 แพ็กเท่านั้น",
+        "en": "See a doctor if high fever lasts more than 3 days or symptoms worsen. Convenience-store medicine is not prescription medicine and is sold in single-dose/single-pack units only."
+      }
+    }
+  },
+  "nightWeekend": {
+    "title": {
+      "ko": "야간·주말·공휴일 병원·약국 찾기",
+      "th": "ค้นหาโรงพยาบาล/ร้านขายยาช่วงกลางคืน วันหยุด และวันหยุดนักขัตฤกษ์",
+      "en": "Finding hospitals and pharmacies at night, weekends, and holidays"
+    },
+    "moonlightChildren": {
+      "name": {
+        "ko": "달빛어린이병원 (소아 야간·휴일 진료기관)",
+        "th": "โรงพยาบาลเด็ก달빛 (달빛어린이병원 — คลินิกเด็กกลางคืน/วันหยุด)",
+        "en": "Moonlight Children’s Hospital (pediatric night/holiday clinic)"
+      },
+      "who": {
+        "ko": "만 18세 이하 소아·청소년의 경증 질환(감기, 발열, 복통, 설사, 가벼운 상처·발진 등)",
+        "th": "เด็กและวัยรุ่นอายุไม่เกิน 18 ปี ที่มีอาการไม่รุนแรง (หวัด ไข้ ปวดท้อง ท้องเสีย บาดแผลเล็ก ผื่น)",
+        "en": "Children and teens 18 and under with mild illness (cold, fever, abdominal pain, diarrhea, minor cuts/rash)"
+      },
+      "hours": {
+        "ko": "운영시간은 병원마다 다릅니다. 2026년 운영지침 최소 기준은 평일 18:00~23:00, 토·일·공휴일(명절 포함) 10:00~18:00이며, 권장 운영시간은 평일 18:00~24:00, 휴일 09:00~22:00입니다. 일부 요일만 또는 여러 병원이 번갈아 운영할 수 있어 방문 전에 확인하세요.",
+        "th": "เวลาต่างกันตามโรงพยาบาล เกณฑ์ขั้นต่ำตามแนวปฏิบัติปี 2026 คือวันธรรมดา 18:00–23:00 และเสาร์–อาทิตย์/วันหยุดนักขัตฤกษ์ 10:00–18:00 เวลาแนะนำคือวันธรรมดา 18:00–24:00 วันหยุด 09:00–22:00 บางแห่งเปิดเฉพาะบางวันหรือสลับกันระหว่างโรงพยาบาล โปรดตรวจสอบก่อนไป",
+        "en": "Hours vary by hospital. The 2026 minimum guideline is weekday 18:00–23:00 and Sat/Sun/holidays 10:00–18:00; recommended hours are weekday 18:00–24:00 and holidays 09:00–22:00. Some clinics open only certain days or rotate among hospitals — check before you go."
+      },
+      "cost": {
+        "ko": "일반 외래와 달리 야간진료관리료가 더해져 본인부담이 조금 높을 수 있습니다. 응급의료관리료는 받지 않습니다.",
+        "th": "มีค่าบริหารการรักษากลางคืนเพิ่มขึ้นจากคลินิกทั่วไป จึงอาจจ่ายเองมากกว่าเล็กน้อย แต่ไม่คิดค่าบริการฉุกเฉิน",
+        "en": "A night-care management fee is added compared with a normal clinic visit, so your out-of-pocket cost may be a little higher. An emergency-room management fee is not charged."
+      },
+      "find": {
+        "ko": "응급의료포털 E-Gen(www.e-gen.or.kr/moonlight) 또는 스마트폰 앱 「응급의료정보제공」에서 지역별 병원·운영시간을 확인하세요.",
+        "th": "ตรวจสอบรายชื่อโรงพยาบาลและเวลาเปิดทำการตามพื้นที่ได้ที่พอร์ทัล E-Gen (www.e-gen.or.kr/moonlight) หรือแอป “응급의료정보제공” (Emergency Medical Information)",
+        "en": "Check the hospital list and hours by region on the E-Gen emergency medical portal (www.e-gen.or.kr/moonlight) or the “응급의료정보제공” mobile app."
+      },
+      "tips": {
+        "ko": [
+          "방문 전 전화로 오늘 진료 여부와 접수 마감 시각을 확인하세요.",
+          "신분증(여권)이나 건강보험증을 챙기세요.",
+          "의식·호흡 이상, 경련 등 응급 증상은 달빛어린이병원이 아니라 즉시 119·응급실입니다.",
+          "병원 근처의 협력약국·공공심야약국도 함께 확인해 두세요."
+        ],
+        "th": [
+          "โทรตรวจสอบก่อนไปว่าวันนี้เปิดหรือไม่และปิดรับลงทะเบียนกี่โมง",
+          "พกพาสปอร์ตหรือบัตรประกันสุขภาพ",
+          "อาการฉุกเฉิน เช่น หมดสติ หายใจลำบาก ชัก ไม่ใช่อาการสำหรับโรงพยาบาลเด็ก달빛 ให้โทร 119 หรือไปห้องฉุกเฉินทันที",
+          "ตรวจสอบร้านขายยาใกล้เคียงหรือร้านขายยาดึกของรัฐไว้ล่วงหน้าด้วย"
+        ],
+        "en": [
+          "Call ahead to confirm it is open today and what time registration closes.",
+          "Bring your passport or health insurance card.",
+          "Emergency signs such as unconsciousness, breathing trouble, or seizures are not for a Moonlight Children’s Hospital — call 119 or go to an ER immediately.",
+          "Also check nearby partner pharmacies or public late-night pharmacies."
+        ]
+      },
+      "sources": [
+        "s_momtem_moonlight",
+        "s_korea_moonlight",
+        "s_gyeonggi_moonlight"
+      ]
+    },
+    "emergencyRoom": {
+      "name": {
+        "ko": "응급실 (24시간)",
+        "th": "ห้องฉุกเฉิน (24 ชั่วโมง)",
+        "en": "Emergency room (24 hours)"
+      },
+      "how": {
+        "ko": "응급의료포털 E-Gen(www.e-gen.or.kr)의 「응급의료기관 찾기」에서 실시간 병상·진료 가능 여부를 확인하고, 119에 전화해 안내를 받을 수 있습니다. 대형병원은 국제진료센터(평일 주간)를 운영하지만 응급실은 24시간입니다.",
+        "th": "ค้นหาโรงพยาบาลที่รับผู้ป่วยฉุกเฉินได้และเตียงว่างได้ที่พอร์ทัล E-Gen (www.e-gen.or.kr) หรือโทร 119 เพื่อขอคำแนะนำ โรงพยาบาลใหญ่มีศูนย์การแพทย์ระหว่างประเทศ (วันธรรมดากลางวัน) แต่ห้องฉุกเฉินเปิด 24 ชั่วโมง",
+        "en": "Use “Find emergency medical institutions” on the E-Gen portal (www.e-gen.or.kr) to check available beds, or call 119 for guidance. Large hospitals run international clinics on weekday daytime hours, but emergency rooms are open 24 hours."
+      },
+      "note": {
+        "ko": "비응급 경증 환자가 응급실에 가면 대기와 비용 부담이 커질 수 있습니다. 위 triage 기준으로 판단하세요.",
+        "th": "ผู้ป่วยไม่ฉุกเฉินไปห้องฉุกเฉินอาจรอนานและเสียค่าใช้จ่ายสูงขึ้น โปรดพิจารณาตามเกณฑ์แยกอาการด้านบน",
+        "en": "Going to an ER for a non-emergency can mean longer waits and higher costs. Use the triage guide above."
+      },
+      "sources": [
+        "s_egen",
+        "s_pharm_public"
+      ]
+    },
+    "holidayPharmacy": {
+      "name": {
+        "ko": "휴일지킴이약국·공공심야약국",
+        "th": "ร้านขายยาเวรวันหยุด (휴일지킴이약국) และร้านขายยาดึกของรัฐ (공공심야약국)",
+        "en": "Holiday Pharmacy & public late-night pharmacy"
+      },
+      "how": {
+        "ko": "대한약사회 휴일지킴이약국(pharm114.kr)에서 날짜·시간·지역을 골라 21시 이후 야간, 일요일·공휴일, 24시간 운영 약국을 찾을 수 있습니다. 공공심야약국은 지자체 지원으로 밤 10시~새벽 1시경까지 운영하는 약국이 있습니다(지역마다 다름).",
+        "th": "เว็บไซต์휴일지킴이약국ของสมาคมเภสัชกรเกาหลี (pharm114.kr) ค้นหาร้านขายยาตามวันที่ เวลา และพื้นที่: เปิดหลัง 21:00, วันอาทิตย์/วันหยุด และร้านที่เปิด 24 ชั่วโมง ร้านขายยาดึกของรัฐได้รับเงินสนับสนุนจากท้องถิ่นและมักเปิดประมาณ 22:00–01:00 (แตกต่างตามพื้นที่)",
+        "en": "On the Korean Pharmaceutical Association’s Holiday Pharmacy site (pharm114.kr), choose a date, time, and region to find pharmacies open after 21:00, on Sundays/holidays, or 24 hours. Public late-night pharmacies supported by local governments typically open around 22:00–01:00 (varies by area)."
+      },
+      "tips": {
+        "ko": [
+          "목록은 정규 운영시간 기준이므로 임시 휴무가 있을 수 있습니다. 출발 전 전화로 확인하세요.",
+          "처방전이 필요한 전문의약품은 약국에서 살 수 없습니다. 병원·의원 진료 후 처방전을 받으세요.",
+          "약국에서 처방전 조제 시 여권(신분증)을 요구할 수 있습니다."
+        ],
+        "th": [
+          "รายชื่อเป็นเวลาเปิดทำการปกติ อาจมีการปิดชั่วคราว โปรดโทรสอบถามก่อนออกเดินทาง",
+          "ยาที่ต้องสั่งโดยแพทย์ซื้อจากร้านขายยาโดยไม่มีใบสั่งยาไม่ได้ ต้องไปตรวจที่โรงพยาบาล/คลินิกก่อน",
+          "ร้านขายยาอาจขอพาสปอร์ต (บัตรประชาชน) เมื่อจ่ายยาตามใบสั่งยา"
+        ],
+        "en": [
+          "The list is based on regular hours, so temporary closures are possible. Call before you go.",
+          "Prescription-only medicines cannot be bought at a pharmacy without a prescription — see a doctor first.",
+          "A pharmacy may ask for your passport (ID) when dispensing a prescription."
+        ]
+      },
+      "sources": [
+        "s_pharm114",
+        "s_pharm_public"
+      ]
+    },
+    "convenienceStore": {
+      "title": {
+        "ko": "24시간 편의점 안전상비의약품 (11종)",
+        "th": "ยาสามัญประจำบ้านในร้านสะดวกซื้อ 24 ชั่วโมง (11 รายการ)",
+        "en": "24-hour convenience-store OTC medicines (11 items)"
+      },
+      "intro": {
+        "ko": "약국이 닫힌 밤·휴일에 24시간 편의점에서 처방전 없이 살 수 있는 안전상비의약품은 4개 분류 11종입니다.",
+        "th": "ในช่วงกลางคืน/วันหยุดที่ร้านขายยาปิด ร้านสะดวกซื้อ 24 ชั่วโมงขายยาสามัญประจำบ้านที่ได้รับอนุญาต 11 รายการ ใน 4 กลุ่ม",
+        "en": "When pharmacies are closed at night or on holidays, 24-hour convenience stores sell 11 permitted OTC items in 4 groups, without a prescription."
+      },
+      "items": [
+        {
+          "group": {
+            "ko": "해열진통제",
+            "th": "ยาแก้ปวดลดไข้",
+            "en": "Pain reliever / antipyretic"
+          },
+          "products": {
+            "ko": "타이레놀정 500mg(아세트아미노펜), 어린이용 타이레놀 현탁액, 어린이 부루펜 시럽(이부프로펜)",
+            "th": "ไทลินอล 500mg (อะเซตามิโนเฟน), ยาไทลินอลชนิดน้ำสำหรับเด็ก, ชิลเดรนบูรูเฟนไซรัป (ไอบูโพรเฟน)",
+            "en": "Tylenol 500mg (acetaminophen), Children’s Tylenol suspension, Children’s Brufen syrup (ibuprofen)"
+          },
+          "note": {
+            "ko": "아세트아미노펜은 성인 1일 최대 4,000mg을 넘기지 말고 음주를 피하세요. 이부프로펜은 위·신장을 자극할 수 있습니다.",
+            "th": "อะเซตามิโนเฟนสำหรับผู้ใหญ่ไม่ควรเกิน 4,000 มก./วัน และควรหลีกเลี่ยงแอลกอฮอล์ ไอบูโพรเฟนอาจระคายกระเพาะและไตได้",
+            "en": "Adults should not exceed 4,000 mg/day of acetaminophen and should avoid alcohol. Ibuprofen can irritate the stomach and kidneys."
+          }
+        },
+        {
+          "group": {
+            "ko": "종합감기약",
+            "th": "ยาแก้หวัดรวม",
+            "en": "Combination cold medicine"
+          },
+          "products": {
+            "ko": "판콜에이 내복액, 판피린티정",
+            "th": "พานคอลเอ (판콜에이 내복액), พานพีรินที (판피린티정)",
+            "en": "Pancol-A liquid, Panpyrin-T tablets"
+          },
+          "note": {
+            "ko": "졸음을 유발할 수 있어 운전·기계 조작을 피하고, 다른 해열진통제와 겹쳐 복용하지 마세요.",
+            "th": "อาจทำให้ง่วงนอน หลีกเลี่ยงการขับขี่/ใช้เครื่องจักร และอย่ากินร่วมกับยาแก้ปวดลดไข้ชนิดอื่นโดยไม่จำเป็น",
+            "en": "May cause drowsiness — avoid driving or operating machinery and do not combine with other pain relievers without advice."
+          }
+        },
+        {
+          "group": {
+            "ko": "소화제",
+            "th": "ยาช่วยย่อย",
+            "en": "Digestive aids"
+          },
+          "products": {
+            "ko": "베아제정, 닥터베아제정, 훼스탈골드정, 훼스탈플러스정",
+            "th": "베아제정 (บีเอซ), 닥터베아제정 (ด็อกเตอร์บีเอซ), 훼스탈골드정 (เฟสทัลโกลด์), 훼스탈플러스정 (เฟสทัลพลัส)",
+            "en": "Bearse, Dr. Bearse, Festal Gold, Festal Plus"
+          },
+          "note": {
+            "ko": "효소제(판크레아틴 등)가 돼지고기·소고기 유래일 수 있어 해당 알레르기가 있으면 주의하세요.",
+            "th": "เอนไซม์ (เช่น pancreatin) อาจมาจากเนื้อหมู/เนื้อวัว ผู้ที่แพ้เนื้อหมู/เนื้อวัวควรระวัง",
+            "en": "Enzyme ingredients such as pancreatin may come from pork or beef — caution if you are allergic to either."
+          }
+        },
+        {
+          "group": {
+            "ko": "파스 (붙이는 진통제)",
+            "th": "แผ่นแปะบรรเทาปวด",
+            "en": "Pain-relief patches"
+          },
+          "products": {
+            "ko": "제일쿨파프, 신신파스아렉스",
+            "th": "제일쿨파프 (Jeil Cool Pap), 신신파스아렉스 (Sinsin Pas Arex) — แผ่นแปะบรรเทาปวด",
+            "en": "Jeil Cool Pap, Sinsin Pas Arex"
+          },
+          "note": {
+            "ko": "살리실산메틸 성분으로 피부 자극·알레르기 반응이 있을 수 있습니다.",
+            "th": "มีส่วนผสม methyl salicylate อาจทำให้ผิวระคายเคืองหรือแพ้ได้",
+            "en": "Contains methyl salicylate and may irritate skin or cause allergic reactions."
+          }
+        }
+      ],
+      "rules": {
+        "ko": [
+          "24시간 운영하는 편의점에서만 판매합니다.",
+          "1회 복용분·1포장 단위로만 구입할 수 있습니다.",
+          "만 12세 미만 어린이(초등학생 이하)에게는 판매하지 않습니다.",
+          "처방전이 필요한 전문의약품, 지사제·제산제·인공눈물 등은 편의점에서 살 수 없습니다.",
+          "포장의 효능·복용법·주의사항을 읽고, 복용 중인 약이 있으면 약사·의사와 상담하세요."
+        ],
+        "th": [
+          "ขายเฉพาะร้านสะดวกซื้อที่เปิด 24 ชั่วโมง",
+          "ซื้อได้ครั้งละ 1 โดส/1 แพ็ก",
+          "ไม่ขายให้เด็กอายุต่ำกว่า 12 ปี",
+          "ยาที่ต้องมีใบสั่งแพทย์ และยาเช่นยาแก้ท้องเสีย/ยาลดกรด/น้ำตาเทียม ไม่มีขายในร้านสะดวกซื้อ",
+          "อ่านสรรพคุณ วิธีใช้ และคำเตือนบนฉลาก หากกำลังกินยาอื่นอยู่ควรปรึกษาเภสัชกร/แพทย์"
+        ],
+        "en": [
+          "Sold only at 24-hour convenience stores.",
+          "Sold in single-dose / single-pack units only.",
+          "Not sold to children under 12.",
+          "Prescription drugs and items such as anti-diarrheals, antacids, and artificial tears are not available at convenience stores.",
+          "Read the label for uses, dosing, and warnings; ask a pharmacist or doctor if you take other medicines."
+        ]
+      },
+      "sources": [
+        "s_news1_otc",
+        "s_fntimes_otc",
+        "s_kbs_otc"
+      ]
+    }
+  },
+  "claimChecklist": {
+    "title": {
+      "ko": "진료비·보험금 청구 필수 서류 체크리스트",
+      "th": "เช็กลิสต์เอกสารจำเป็นสำหรับการเคลมค่ารักษา/ประกัน",
+      "en": "Essential documents checklist for medical and insurance claims"
+    },
+    "intro": {
+      "ko": "외국인 여행자는 국내 건강보험 적용을 받지 못해 진료비를 전액 본인이 낸 뒤 여행자보험으로 청구하는 경우가 많습니다. 보험사마다 요구 서류가 다르므로 출국 전에 병원에서 필요한 서류를 모두 받아 두는 것이 핵심입니다.",
+      "th": "นักท่องเที่ยวชาวต่างชาติส่วนใหญ่ไม่ได้รับความคุ้มครองประกันสุขภาพเกาหลี จึงจ่ายค่ารักษาเองทั้งหมดแล้วไปเคลมประกันการเดินทางภายหลัง เอกสารที่บริษัทประกันต้องการต่างกัน สิ่งสำคัญคือต้องขอเอกสารครบจากโรงพยาบาลก่อนออกจากเกาหลี",
+      "en": "Foreign visitors usually pay the full bill themselves and claim from travel insurance afterward. Insurers ask for different documents, so the key is to collect everything you need from the hospital before leaving Korea."
+    },
+    "steps": {
+      "ko": [
+        "치료 전·직후 보험사 긴급지원 번호로 연락해 필요 서류와 사전 승인 여부를 확인하세요(입원·수술은 사전 승인이 필요한 경우가 많음).",
+        "접수·결제할 때 \"해외 보험 청구용 영문 서류가 필요합니다\"라고 말하고, 보험사가 요구하는 서류 목록을 보여 주세요.",
+        "진료비 영수증·세부내역서·진단서(또는 진료확인서)를 받고, 진단명·질병분류코드(ICD-10)가 적혔는지 확인하세요.",
+        "처방약은 환자보관용 처방전과 약국 영수증을 함께 챙기세요.",
+        "모든 서류의 영문 이름 철자와 생년월일, 진료일자가 여권과 일치하는지 확인하고 사진·스캔본을 남기세요.",
+        "귀국 후 보험사 청구 절차와 청구 기한 안내에 따라 제출하세요."
+      ],
+      "th": [
+        "โทรสายด่วนบริษัทประกันก่อน/หลังการรักษาเพื่อตรวจสอบเอกสารที่ต้องใช้และการอนุมัติล่วงหน้า (การนอนโรงพยาบาล/ผ่าตัดมักต้องขออนุมัติก่อน)",
+        "ตอนลงทะเบียน/ชำระเงิน ให้บอกว่า “ต้องการเอกสารภาษาอังกฤษสำหรับเคลมประกันต่างประเทศ” และแสดงรายการเอกสารที่บริษัทประกันต้องการ",
+        "ขอใบเสร็จค่ารักษา ใบรายละเอียดค่าใช้จ่าย และใบรับรองแพทย์ (หรือใบรับรองการรักษา) ตรวจดูว่ามีชื่อการวินิจฉัยและรหัสโรค (ICD-10) หรือไม่",
+        "ยาตามใบสั่งยา: ขอใบสั่งยาฉบับคนไข้เก็บและใบเสร็จจากร้านขายยา",
+        "ตรวจชื่อภาษาอังกฤษ วันเกิด และวันที่รักษาในเอกสารทุกใบให้ตรงกับหนังสือเดินทาง และถ่ายรูป/สแกนเก็บไว้",
+        "หลังกลับประเทศ ให้ยื่นตามขั้นตอนและระยะเวลาที่บริษัทประกันกำหนด"
+      ],
+      "en": [
+        "Call your insurer’s assistance line before or right after treatment to confirm required documents and prior approval (hospitalization and surgery often need approval in advance).",
+        "At registration and payment, say “I need English documents for an overseas insurance claim” and show the insurer’s document list.",
+        "Get the medical bill/receipt, itemized statement, and medical certificate (or certificate of treatment); check that the diagnosis and ICD-10 code are written.",
+        "For prescribed medicine, collect both the patient copy of the prescription and the pharmacy receipt.",
+        "Check that the English name spelling, date of birth, and treatment dates match your passport on every document; keep photos or scans.",
+        "After returning home, submit according to your insurer’s claim procedure and deadline."
+      ]
+    },
+    "documents": [
+      {
+        "id": "receipt",
+        "ko": "진료비 계산서·영수증",
+        "en": "Medical bill / receipt",
+        "th": "ใบเสร็จค่ารักษาพยาบาล (ใบแจ้งหนี้)",
+        "where": {
+          "ko": "병원 원무·수납 창구",
+          "th": "เคาน์เตอร์ชำระเงินของโรงพยาบาล",
+          "en": "Hospital payment/administration desk"
+        },
+        "required": "core",
+        "note": {
+          "ko": "신용카드 전표·진료비납입확인서는 영수증 대체가 안 됩니다. 항목이 구분된 병원 발행 영수증이 필요합니다.",
+          "th": "สลิปบัตรเครดิตหรือใบยืนยันการชำระไม่ใช้แทนใบเสร็จได้ ต้องเป็นใบเสร็จที่โรงพยาบาลออกและแยกรายการ",
+          "en": "A credit-card slip or payment confirmation is not accepted in place of the receipt; you need the hospital-issued bill showing items."
+        }
+      },
+      {
+        "id": "itemized",
+        "ko": "진료비 세부내역서",
+        "en": "Itemized medical statement",
+        "th": "ใบรายละเอียดค่ารักษา (แยกแต่ละรายการ)",
+        "where": {
+          "ko": "병원 원무·수납 창구(별도 요청)",
+          "th": "เคาน์เตอร์ชำระเงิน/ธุรการของโรงพยาบาล (ขอแยก)",
+          "en": "Hospital payment or administration desk (request separately)"
+        },
+        "required": "core",
+        "note": {
+          "ko": "영수증과 별도로 요청해야 하는 경우가 많습니다. 비급여 항목이 있으면 특히 필요합니다.",
+          "th": "มักต้องขอแยกจากใบเสร็จ โดยเฉพาะเมื่อมีรายการที่ไม่อยู่ในความคุ้มครอง (비급여) จะจำเป็นมาก",
+          "en": "Often has to be requested separately from the receipt. Especially needed when there are non-covered items."
+        }
+      },
+      {
+        "id": "diagnosis",
+        "ko": "진단서 또는 진료확인서·소견서",
+        "en": "Medical certificate / certificate of treatment / doctor’s opinion",
+        "th": "ใบรับรองแพทย์ หรือ ใบรับรองการรักษา/ความเห็นแพทย์",
+        "where": {
+          "ko": "병원 제증명 창구·진료과",
+          "th": "เคาน์เตอร์ออกใบรับรองของโรงพยาบาล/แผนกที่รักษา",
+          "en": "Hospital certificate desk or treating department"
+        },
+        "required": "core",
+        "note": {
+          "ko": "진단명(가능하면 질병분류코드 ICD-10)이 있어야 합니다. 진료확인서로 대체 가능한 보험사도 많지만, 입원·고액 청구는 진단서를 요구할 수 있습니다. 발급 수수료가 있습니다.",
+          "th": "ต้องมีชื่อการวินิจฉัย (ถ้าได้รหัส ICD-10) บางบริษัทรับใบรับรองการรักษาแทนได้ แต่การนอนโรงพยาบาล/ยอดสูงอาจต้องใช้ใบรับรองแพทย์ มีค่าธรรมเนียมออกเอกสาร",
+          "en": "Must state the diagnosis (ideally the ICD-10 code). Many insurers accept a certificate of treatment instead, but hospitalization or high claims may require a medical certificate. An issuing fee applies."
+        }
+      },
+      {
+        "id": "prescription",
+        "ko": "처방전(환자보관용) 및 약국 영수증",
+        "en": "Patient copy of prescription & pharmacy receipt",
+        "th": "ใบสั่งยาฉบับคนไข้เก็บ และใบเสร็จร้านขายยา",
+        "where": {
+          "ko": "병원 진료 후, 약국",
+          "th": "โรงพยาบาลหลังตรวจ และร้านขายยา",
+          "en": "Hospital after consultation; pharmacy"
+        },
+        "required": "core",
+        "note": {
+          "ko": "약국에 넘기는 처방전 외에 환자보관용을 따로 받으세요. 약제비도 보험 청구 대상입니다.",
+          "th": "ขอใบสั่งยาฉบับคนไข้เก็บเพิ่มจากฉบับที่ให้ร้านขายยา ค่ายาก็สามารถเคลมได้",
+          "en": "Ask for the patient copy in addition to the one handed to the pharmacy. Medicine costs are also claimable."
+        }
+      },
+      {
+        "id": "admission",
+        "ko": "입·퇴원확인서",
+        "en": "Certificate of admission and discharge",
+        "th": "ใบรับรองการเข้า-ออกโรงพยาบาล",
+        "where": {
+          "ko": "병원 원무·제증명 창구",
+          "th": "เคาน์เตอร์ธุรการ/ออกใบรับรองของโรงพยาบาล",
+          "en": "Hospital administration / certificate desk"
+        },
+        "required": "conditional",
+        "note": {
+          "ko": "입원한 경우 필요합니다. 진단명과 입퇴원 기간이 적혀야 합니다.",
+          "th": "ใช้เมื่อนอนโรงพยาบาล ต้องมีชื่อการวินิจฉัยและวันที่เข้า-ออก",
+          "en": "Needed if you were admitted. Must show the diagnosis and admission/discharge dates."
+        }
+      },
+      {
+        "id": "results",
+        "ko": "검사 결과지·영상 판독문",
+        "en": "Test results / imaging report",
+        "th": "ผลตรวจ/ผลอ่านภาพถ่ายทางการแพทย์",
+        "where": {
+          "ko": "병원 진료과·영상의학과",
+          "th": "แผนกที่รักษา/รังสีวิทยา",
+          "en": "Treating department / radiology"
+        },
+        "required": "conditional",
+        "note": {
+          "ko": "CT·MRI·초음파 등 비급여 검사를 했다면 보험사가 요청할 수 있습니다.",
+          "th": "หากตรวจ CT/MRI/อัลตราซาวด์ (รายการที่ต้องจ่ายเอง) บริษัทประกันอาจขอ",
+          "en": "If you had non-covered tests such as CT, MRI, or ultrasound, the insurer may ask for these."
+        }
+      },
+      {
+        "id": "medicalrecord",
+        "ko": "의무기록 사본·초진차트",
+        "en": "Copy of medical record / initial chart",
+        "th": "สำเนาบันทึกการรักษา/เวชระเบียนครั้งแรก",
+        "where": {
+          "ko": "병원 의무기록실(신분증 필요)",
+          "th": "ฝ่ายเวชระเบียนของโรงพยาบาล (ต้องแสดงบัตร)",
+          "en": "Hospital medical records office (ID required)"
+        },
+        "required": "conditional",
+        "note": {
+          "ko": "보험사가 추가 심사로 요청할 때 발급받습니다.",
+          "th": "ออกให้เมื่อบริษัทประกันขอตรวจเพิ่มเติม",
+          "en": "Requested for additional review by the insurer."
+        }
+      },
+      {
+        "id": "passport",
+        "ko": "여권 사본(사진면·출입국 도장면) 또는 출입국사실증명서",
+        "en": "Passport copy (photo page & entry/exit stamps) or certificate of entry/exit",
+        "th": "สำเนาหนังสือเดินทาง (หน้าถ่ายรูปและหน้าตรวจลงตรา) หรือหนังสือรับรองการเข้า-ออกประเทศ",
+        "where": {
+          "ko": "본인 준비 / 출입국·외국인청, 정부24",
+          "th": "เตรียมเอง / สำนักงานตรวจคนเข้าเมือง หรือรัฐบาลออนไลน์",
+          "en": "Prepare yourself / immigration office or Government24"
+        },
+        "required": "common",
+        "note": {
+          "ko": "전자출입국으로 도장이 없으면 출입국사실증명서를 제출합니다. 해외여행 보험의 공통 서류입니다.",
+          "th": "หากเข้าออกอัตโนมัติไม่มีตรา ให้ใช้หนังสือรับรองการเข้า–ออกประเทศแทน เป็นเอกสารร่วมของประกันการเดินทาง",
+          "en": "If you used automated gates and have no stamp, submit a certificate of entry/exit. A common document for travel insurance."
+        }
+      },
+      {
+        "id": "claimform",
+        "ko": "보험금 청구서·개인정보 동의서·신분증 사본·통장 사본",
+        "en": "Claim form, privacy consent, ID copy, bank account copy",
+        "th": "แบบฟอร์มเคลม หนังสือยินยอมข้อมูลส่วนบุคคล สำเนาบัตรประชาชน และสำเนาสมุดบัญชีธนาคาร",
+        "where": {
+          "ko": "보험사 양식(홈페이지·앱)",
+          "th": "แบบฟอร์มของบริษัทประกัน (เว็บไซต์/แอป)",
+          "en": "Insurer’s form (website/app)"
+        },
+        "required": "common",
+        "note": {
+          "ko": "보험사마다 양식이 다르며, 앱·홈페이지 청구 시 일부 서류가 생략될 수 있습니다. 계좌 명의는 청구인과 같아야 합니다.",
+          "th": "แบบฟอร์มต่างกันตามบริษัท การเคลมผ่านแอป/เว็บอาจไม่ต้องใช้บางเอกสาร ชื่อบัญชีต้องตรงกับผู้เคลม",
+          "en": "Forms differ by insurer; some documents may be skipped for app/online claims. The account holder must match the claimant."
+        }
+      }
+    ],
+    "fees": {
+      "ko": "제증명 수수료 상한(보건복지부 고시): 일반·영문 진단서 각 20,000원, 진료확인서·입퇴원확인서·통원확인서 각 3,000원, 의무기록 사본 1~5페이지 1,000원/장. 병원은 상한 이하에서 정하며, 진단서 발급을 위한 재진료비는 별도입니다.",
+      "th": "เพดานค่าธรรมเนียมเอกสาร (ประกาศกระทรวงสาธารณสุข): ใบรับรองแพทย์ทั่วไปและภาษาอังกฤษ ฉบับละไม่เกิน 20,000 วอน, ใบรับรองการรักษา/เข้า-ออกโรงพยาบาล/ผู้ป่วยนอก ฉบับละ 3,000 วอน, สำเนาเวชระเบียนหน้า 1–5 หน้า 1,000 วอน/หน้า โรงพยาบาลกำหนดต่ำกว่าเพดานได้ และค่าตรวจซ้ำเพื่อออกใบรับรองคิดแยก",
+      "en": "Certificate fee caps (MOHW notice): general or English medical certificate 20,000 KRW each; certificate of treatment, admission/discharge, or outpatient confirmation 3,000 KRW each; medical record copies 1,000 KRW per page for pages 1–5. Hospitals set fees at or below the cap, and a new consultation to obtain a certificate is charged separately."
+    },
+    "phrases": [
+      {
+        "ko": "보험 청구용 서류가 필요합니다.",
+        "rom": "boheom cheonggu-yong seoryu-ga piryo-hamnida.",
+        "en": "I need documents for an insurance claim.",
+        "th": "ฉันต้องการเอกสารสำหรับเคลมประกัน"
+      },
+      {
+        "ko": "진료비 영수증과 세부내역서를 주세요.",
+        "rom": "jinryobi yeongsujeung-gwa sebunae-yeokseo-reul juseyo.",
+        "en": "Please give me the medical receipt and the itemized statement.",
+        "th": "ขอใบเสร็จค่ารักษาและใบรายละเอียดค่าใช้จ่าย"
+      },
+      {
+        "ko": "진단서를 영문으로 발급받을 수 있나요?",
+        "rom": "jindanseo-reul yeongmun-euro balgeup-badeul su innayo?",
+        "en": "Can I get the medical certificate in English?",
+        "th": "ขอใบรับรองแพทย์เป็นภาษาอังกฤษได้ไหม"
+      },
+      {
+        "ko": "환자보관용 처방전도 주세요.",
+        "rom": "hwanja-bogwan-yong cheobangjeon-do juseyo.",
+        "en": "Please also give me the patient copy of the prescription.",
+        "th": "ขอใบสั่งยาฉบับคนไข้เก็บด้วย"
+      },
+      {
+        "ko": "언제 받을 수 있나요? ○월 ○일에 출국합니다.",
+        "rom": "eonje badeul su innayo? ○wol ○il-e chulgu-khamnida.",
+        "en": "When can I get it? I am leaving Korea on (month/day).",
+        "th": "ได้รับเมื่อไหร่ ฉันจะออกจากเกาหลีวันที่ ○ เดือน ○"
+      },
+      {
+        "ko": "진단명과 질병분류코드를 적어 주실 수 있나요?",
+        "rom": "jindanmyeong-gwa jilbyeongbunryu-kodeu-reul jeogeo jusil su innayo?",
+        "en": "Could you include the diagnosis and the ICD-10 code?",
+        "th": "ช่วยระบุชื่อโรคและรหัส ICD-10 ได้ไหม"
+      }
+    ],
+    "nationalHealthInsurance": {
+      "title": {
+        "ko": "국내 체류 외국인 — 국민건강보험(NHIS)과 환급",
+        "th": "ชาวต่างชาติที่พำนักในเกาหลี — ประกันสุขภาพแห่งชาติ (NHIS) และการคืนเงิน",
+        "en": "Foreign residents in Korea — National Health Insurance (NHIS) and reimbursements"
+      },
+      "who": {
+        "ko": "국내에 6개월 이상 체류하는 외국인·재외국민은 건강보험 지역가입자로 당연가입됩니다(입국일부터 6개월 경과). 단, D-2(유학)·D-4-3(초중고)·E-9(비전문취업)·F-5(영주)·F-6(결혼이민)은 입국일(외국인등록일)부터 적용되고, 직장가입자는 사용자가 신고합니다. 단기 관광·방문(B, C 등)은 가입 대상이 아닙니다.",
+        "th": "ชาวต่างชาติและชาวเกาหลีต่างประเทศที่พำนักในเกาหลีตั้งแต่ 6 เดือนขึ้นไปจะสมัครเป็นผู้ประกันตนในพื้นที่ของ NHIS โดยอัตโนมัติ (นับ 6 เดือนจากวันเข้าเมือง) ยกเว้น D-2 (นักศึกษา), D-4-3 (นักเรียน), E-9 (แรงงานทั่วไป), F-5 (ถิ่นที่อยู่ถาวร), F-6 (แต่งงานกับคนเกาหลี) เริ่มตั้งแต่วันเข้าเมือง/ลงทะเบียนต่างชาติ ส่วนลูกจ้างมีนายจ้างยื่นสมัครให้ นักท่องเที่ยวระยะสั้น (B, C ฯลฯ) ไม่มีสิทธิ์สมัคร",
+        "en": "Foreigners and overseas Koreans staying in Korea for 6 months or longer automatically become regional subscribers of NHIS (after 6 months from entry). D-2 (students), D-4-3 (school students), E-9 (non-professional workers), F-5 (permanent residents), and F-6 (marriage migrants) are covered from entry (or alien registration), and employers register workplace subscribers. Short-term visitors (B, C, etc.) are not eligible."
+      },
+      "premium": {
+        "ko": "보험료는 매월 부과되며, 소득·재산에 따라 산정됩니다. 소득·재산이 적어도 전년도 11월 전체가입자 평균보험료 미만이면 평균보험료가 적용될 수 있습니다(2026년 적용 평균보험료: 장기요양보험료 포함 월 158,630원). F-5·F-6 등은 내국인과 같은 방식으로 산정합니다.",
+        "th": "ค่าเบี้ยประกันเรียกเก็บรายเดือนและคำนวณจากรายได้/ทรัพย์สิน หากต่ำกว่าค่าเฉลี่ยของผู้ประกันตนทั้งหมดในเดือนพฤศจิกายนปีก่อน อาจถูกคิดตามค่าเฉลี่ย (ค่าเฉลี่ยปี 2026 รวมค่าดูแลระยะยาว 158,630 วอน/เดือน) F-5/F-6 คำนวณเหมือนคนเกาหลี",
+        "en": "Premiums are billed monthly and based on income and assets. If your assessed premium is below the previous November’s average for all subscribers, the average premium may apply (2026 average incl. long-term care: 158,630 KRW/month). F-5/F-6 are assessed like Korean nationals."
+      },
+      "reimburse": {
+        "ko": "병원에서 진료비를 전액 본인이 냈거나(응급·비지정 의료기관 등) 공단에 청구되지 않았다면, 진료일로부터 3년 이내에 국민건강보험공단에 요양급여비용 환급을 청구할 수 있습니다. 필요 서류: 요양급여비용 청구서, 진료비 계산서·영수증, 진료확인서(또는 진단서), 신분증 사본, 통장 사본. 비급여·전액본인부담 항목이 실제로는 급여 대상인지 확인하려면 건강보험심사평가원에 「요양급여 대상 여부 확인」을 요청할 수 있습니다.",
+        "th": "หากคุณจ่ายค่ารักษาเต็มจำนวนเอง (เช่น ห้องฉุกเฉิน/สถานพยาบาลที่ไม่ใช่คู่สัญญา) หรือโรงพยาบาลไม่ได้เรียกเก็บจาก NHIS คุณสามารถขอคืนค่าใช้จ่ายได้ภายใน 3 ปีนับจากวันที่รักษา เอกสาร: แบบฟอร์มเรียกร้องค่าบริการทางการแพทย์, ใบเสร็จค่ารักษา, ใบรับรองการรักษา (หรือใบรับรองแพทย์), สำเนาบัตรประชาชน, สำเนาสมุดบัญชีธนาคาร หากสงสัยว่ารายการที่จ่ายเอง (비급여) ควรอยู่ในสิทธิ์ สามารถยื่นต่อ HIRA เพื่อตรวจสอบได้",
+        "en": "If you paid the full cost yourself (e.g., emergency care or a non-contracted provider) or the hospital did not bill NHIS, you can claim reimbursement from NHIS within 3 years of the treatment date. Documents: reimbursement claim form, medical bill/receipt, certificate of treatment (or medical certificate), ID copy, and bank account copy. If you think non-covered items should have been covered, ask HIRA (Health Insurance Review & Assessment Service) to review whether they qualify."
+      },
+      "contacts": {
+        "ko": [
+          "국민건강보험공단 1577-1000 (해외 +82-33-811-2001)",
+          "건강보험심사평가원(hira.or.kr) — 요양급여 대상 여부 확인 요청",
+          "필요 서류와 지사 방문·온라인 신청 방법은 NHIS 홈페이지와 1577-1000에서 확인"
+        ],
+        "th": [
+          "NHIS 1577-1000 (จากต่างประเทศ +82-33-811-2001)",
+          "HIRA (hira.or.kr) — ยื่นขอตรวจสอบว่าการรักษานั้นอยู่ในสิทธิ์หรือไม่",
+          "รายละเอียดเอกสารและการยื่นออนไลน์/ที่สาขาดูได้ที่เว็บ NHIS และ 1577-1000"
+        ],
+        "en": [
+          "NHIS 1577-1000 (from overseas +82-33-811-2001)",
+          "HIRA (hira.or.kr) — request a coverage review",
+          "Check documents and branch/online application details on the NHIS website or by calling 1577-1000"
+        ]
+      },
+      "sources": [
+        "s_nhis_foreigner",
+        "s_nhis_subscriber",
+        "s_nhis_reimburse",
+        "s_gov24_reimburse",
+        "s_hira_review"
+      ]
+    },
+    "sources": [
+      "s_kb_claim",
+      "s_hyundai_claim",
+      "s_heungkuk_claim",
+      "s_travelover_claim",
+      "s_openfact_cert",
+      "s_localmedi_claim"
+    ]
+  },
+  "telemedicineNote": {
+    "ko": "비대면 진료(전화·화상)는 국내에서 시행 중인 서비스가 있으나, 외국인·단기 체류자의 이용 가능 여부, 처방전 교부, 약국 전송 방식은 서비스·병원마다 다릅니다. 응급 상황에서는 비대면 진료를 기다리지 말고 119에 신고하세요. 이용 전에 한국어 지원 여부와 본인 확인 방법을 확인하세요.",
+    "th": "การรักษาทางไกล (โทรศัพท์/วิดีโอคอล) มีให้บริการในเกาหลี แต่สิทธิ์ของชาวต่างชาติ/ผู้พำนักระยะสั้น การออกใบสั่งยา และการส่งต่อไปยังร้านขายยาต่างกันตามบริการและโรงพยาบาล ในเหตุฉุกเฉินอย่ารอรับการรักษาทางไกล ให้โทร 119 ทันที ก่อนใช้บริการให้ตรวจสอบการรองรับภาษาเกาหลีและวิธีตรวจสอบตัวตน",
+    "en": "Telemedicine (phone/video) services exist in Korea, but eligibility for foreigners and short-term visitors, prescription issuance, and pharmacy transmission differ by service and hospital. In an emergency, do not wait for telemedicine — call 119. Confirm Korean-language support and identity verification before use."
+  },
+  "ctaSlots": [
+    {
+      "slot": "travel-insurance",
+      "placement": "medical-guide-insurance",
+      "status": "open",
+      "partner": null,
+      "label": {
+        "ko": "🛡️ 여행자보험 — 출국 전 보장 범위 확인하기",
+        "th": "🛡️ ประกันการเดินทาง — ตรวจสอบความคุ้มครองก่อนออกเดินทาง",
+        "en": "🛡️ Travel insurance — check your coverage before you fly"
+      },
+      "subLabel": {
+        "ko": "응급 의료비·입원·휴대품 보장 여부를 확인하세요",
+        "th": "ตรวจสอบความคุ้มครองค่ารักษาฉุกเฉิน การนอนโรงพยาบาล และทรัพย์สิน",
+        "en": "Check emergency medical, hospitalization, and baggage coverage"
+      },
+      "url": null,
+      "urlTemplate": null,
+      "subIdTemplate": "dpick-medical-insurance-{lang}",
+      "subIdParam": "sub_id",
+      "locales": [
+        "ko",
+        "th",
+        "en"
+      ],
+      "note": {
+        "ko": "제휴 프로그램 확정 전까지는 링크를 넣지 않는 빈 슬롯입니다. 프로그램 승인 시 lang별 subId(dpick-medical-insurance-ko/th/en)와 확정형 제휴 고지를 붙입니다.",
+        "th": "ช่องนี้ยังไม่ใส่ลิงก์จนกว่าโปรแกรมพันธมิตรจะได้รับการอนุมัติ เมื่ออนุมัติแล้วจะใส่ subId ตามภาษา (dpick-medical-insurance-ko/th/en) และข้อความเปิดเผยพันธมิตร",
+        "en": "Empty slot with no link until an affiliate program is approved. Once approved, fill lang subIds (dpick-medical-insurance-ko/th/en) and a definite affiliate disclosure."
+      },
+      "compliance": {
+        "ko": "보험 상품은 보험업법상 허용된 제휴 경로만 사용하고, \"보장 보장\" 같은 단정 표현을 쓰지 않습니다.",
+        "th": "ใช้เฉพาะช่องทางพันธมิตรที่กฎหมายประกันภัยอนุญาต และไม่ใช้ถ้อยคำรับประกันแบบเด็ดขาด",
+        "en": "Use only affiliate channels permitted under insurance law and avoid absolute guarantee wording."
+      }
+    },
+    {
+      "slot": "telemedicine",
+      "placement": "medical-guide-telemedicine",
+      "status": "open",
+      "partner": null,
+      "label": {
+        "ko": "📱 비대면 진료 앱 확인하기",
+        "th": "📱 ตรวจสอบแอปรักษาทางไกล",
+        "en": "📱 Check telemedicine apps"
+      },
+      "subLabel": {
+        "ko": "외국인 이용 가능 여부·한국어 지원 확인",
+        "th": "ตรวจสอบสิทธิ์ชาวต่างชาติและการรองรับภาษาเกาหลี",
+        "en": "Check foreigner eligibility and Korean-language support"
+      },
+      "url": null,
+      "urlTemplate": null,
+      "subIdTemplate": "dpick-medical-telemedicine-{lang}",
+      "subIdParam": "sub_id",
+      "locales": [
+        "ko",
+        "th",
+        "en"
+      ],
+      "note": {
+        "ko": "제휴 가능한 비대면 진료 서비스가 확정되면 연결합니다. 현재는 정보성 슬롯이며, 응급 시 119 우선 문구를 함께 노출합니다.",
+        "th": "จะเชื่อมเมื่อมีบริการรักษาทางไกลที่เป็นพันธมิตรได้ ตอนนี้เป็นช่องให้ข้อมูล และต้องแสดงข้อความ “ฉุกเฉินโทร 119” ด้วย",
+        "en": "Connect when a telemedicine affiliate is confirmed. For now this is an informational slot and must show the “emergency → 119” line."
+      },
+      "compliance": {
+        "ko": "의료광고 규제를 피하기 위해 치료 효과·완치 표현을 쓰지 않고, 서비스 제공자 확인 링크만 둡니다.",
+        "th": "หลีกเลี่ยงการโฆษณาทางการแพทย์เกินจริง ไม่ใช้คำว่า “รักษาหาย” ใช้เพียงลิงก์ไปยังผู้ให้บริการ",
+        "en": "Avoid medical-advertising claims such as cure or guaranteed results; link only to the provider’s own page."
+      }
+    },
+    {
+      "slot": "pharmacy-finder",
+      "placement": "medical-guide-pharmacy",
+      "status": "official-link",
+      "partner": "official",
+      "label": {
+        "ko": "💊 내 주변 야간·휴일 약국 찾기 (휴일지킴이약국)",
+        "th": "💊 ค้นหาร้านขายยาดึก/วันหยุดใกล้ฉัน (휴일지킴이약국)",
+        "en": "💊 Find a night/holiday pharmacy near me (Holiday Pharmacy)"
+      },
+      "url": "https://pharm114.kr/",
+      "altLinks": [
+        {
+          "label": {
+            "ko": "응급의료포털 E-Gen — 응급실·달빛어린이병원",
+            "th": "พอร์ทัล E-Gen — ห้องฉุกเฉิน/โรงพยาบาลเด็ก달빛",
+            "en": "E-Gen — emergency rooms & Moonlight Children’s Hospitals"
+          },
+          "url": "https://www.e-gen.or.kr/"
+        },
+        {
+          "label": {
+            "ko": "공공심야약국 찾기 (대한약사회)",
+            "th": "ค้นหาร้านขายยาดึกของรัฐ (สมาคมเภสัชกร)",
+            "en": "Public late-night pharmacies (Korean Pharmaceutical Association)"
+          },
+          "url": "https://www.xn--ob0ba47a632ez3cga.kr/"
+        }
+      ],
+      "subIdTemplate": "dpick-medical-pharmacy-{lang}",
+      "subIdParam": "sub_id",
+      "locales": [
+        "ko",
+        "th",
+        "en"
+      ],
+      "note": {
+        "ko": "공공기관·협회 공식 링크이므로 제휴 고지는 붙이지 않습니다. 운영시간은 변동될 수 있어 방문 전 전화 확인을 안내합니다.",
+        "th": "เป็นลิงก์ทางการของหน่วยงานรัฐ/สมาคม จึงไม่ต้องมีข้อความเปิดเผยพันธมิตร เวลาทำการอาจเปลี่ยน ควรโทรก่อนไป",
+        "en": "Official public/association links, so no affiliate disclosure. Hours can change — advise calling before visiting."
+      },
+      "compliance": {
+        "ko": "광고·제휴 링크 아님. 공식 기관 링크임을 명시합니다.",
+        "th": "ไม่ใช่ลิงก์โฆษณา/พันธมิตร ระบุว่าเป็นลิงก์หน่วยงานทางการ",
+        "en": "Not an ad or affiliate link; label it as an official organization link."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "s_kdca_1339",
+      "title": "질병관리청 1339콜센터 이용안내",
+      "org": "질병관리청 (KDCA)",
+      "url": "https://kdca.go.kr/kdca/2777/subview.do",
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "s_kdca_1339_en",
+      "title": "KDCA Call Center (1339) — For Foreigners",
+      "org": "KDCA",
+      "url": "https://www.kdca.go.kr/eng/4276/subview.do",
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "s_moj_1345",
+      "title": "외국인종합안내센터(1345) 이용안내",
+      "org": "법무부",
+      "url": "https://immigration.go.kr/immigration/1530/subview.do",
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "s_moj_1345_notice",
+      "title": "외국인이라면 꼭 기억해야 할 전화번호 <외국인종합안내센터 1345> (2025-11-03)",
+      "org": "법무부",
+      "url": "https://www.moj.go.kr/bbs/moj/189/600163/artclView.do",
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "s_visitkorea_emergency",
+      "title": "Disaster Safety Services for International Visitors in Korea (2025-10-02)",
+      "org": "한국관광공사 VisitKorea",
+      "url": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=248145",
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "s_seoul_medical",
+      "title": "Medical Facilities & Emergency Services — Seoul",
+      "org": "서울특별시 (world.seoul.go.kr)",
+      "url": "https://world.seoul.go.kr/service/living/medical-facilities/",
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "s_busan_mybusan",
+      "title": "정부기관 전화통역서비스 안내",
+      "org": "부산시 MyBusan",
+      "url": "https://mybusan.kr/sub3/sub3_1.php",
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "s_momtem_moonlight",
+      "title": "달빛어린이병원 운영시간·찾는 법·비용 (2026-12-08 확인, 보건복지부 2026년 운영지침 근거)",
+      "org": "맘템",
+      "url": "https://www.momtem.com/guide/night-clinic",
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "s_korea_moonlight",
+      "title": "야간·휴일에 아이가 아플 땐 ‘이곳’으로! — 달빛어린이병원",
+      "org": "대한민국 정책브리핑",
+      "url": "https://www.korea.kr/multi/visualNewsView.do?newsId=148922722",
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "s_gyeonggi_moonlight",
+      "title": "경기도 소아 야간·휴일 진료기관 운영 (2025-06-04)",
+      "org": "경기도 뉴스포털",
+      "url": "https://gnews.gg.go.kr/news/news_detail.do?number=202506040116259673C083&s_code=C083",
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "s_egen",
+      "title": "응급의료포털 E-Gen",
+      "org": "국립중앙의료원·보건복지부",
+      "url": "https://www.e-gen.or.kr/",
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "s_pharm114",
+      "title": "휴일지킴이약국",
+      "org": "대한약사회",
+      "url": "https://pharm114.kr/",
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "s_pharm_public",
+      "title": "공공심야약국 찾기",
+      "org": "대한약사회",
+      "url": "https://www.xn--ob0ba47a632ez3cga.kr/",
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "s_news1_otc",
+      "title": "연휴 때 쓸 '안전상비약' 24시 편의점서만 구매 가능해요 — 4개 질환군 13개 품목",
+      "org": "뉴스1 (2025-10-03)",
+      "url": "https://www.news1.kr/bio/pharmaceutical-bio/5933842",
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "s_fntimes_otc",
+      "title": "설 연휴 병원·약국 가기 힘들 때, 증상별 '편의점 상비약' 리스트 — 11개 품목",
+      "org": "한국금융신문 (2025-01-25)",
+      "url": "https://www.fntimes.com/html/view.php?ud=20250124183414786df2366790_18",
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "s_kbs_otc",
+      "title": "편의점 상비약 판매 품목 11개 — 업계·약사회 논의 (2025-08-20)",
+      "org": "KBS 뉴스",
+      "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8335455",
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "s_kb_claim",
+      "title": "필요서류 안내(해외여행) — 해외 입원/통원",
+      "org": "KB손해보험",
+      "url": "https://www.kbinsure.co.kr/CG205020007.ec",
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "s_hyundai_claim",
+      "title": "해외여행 보험금 청구 필요서류 안내",
+      "org": "현대해상",
+      "url": "https://m.hi.co.kr/serviceAction.do?menuId=100636",
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "s_heungkuk_claim",
+      "title": "구비서류안내 — 여행자보험",
+      "org": "흥국화재",
+      "url": "https://www.heungkukfire.co.kr/FRW/compensation/accidentDocInfo.do",
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "s_travelover_claim",
+      "title": "구비서류 안내 (여행자보험)",
+      "org": "트래블오버",
+      "url": "https://www.travelover.co.kr/claim/sub.html",
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "s_openfact_cert",
+      "title": "How to Get English Medical Certificates and Receipts in Korea (2026-12-13)",
+      "org": "OpenFact",
+      "url": "https://openfact.kr/en/health/korea-english-medical-certificate-receipt-insurance-claim-2026",
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "s_localmedi_claim",
+      "title": "Travel Insurance Claim Documents After a Hospital Visit in Korea",
+      "org": "LocalMedi",
+      "url": "https://localmedi.com/en/medical/travel-insurance-claim-documents-en.html",
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "s_nhis_foreigner",
+      "title": "국내체류 외국인 가입자 안내",
+      "org": "국민건강보험공단",
+      "url": "https://www.nhis.or.kr/nhis/minwon/wbhapa01000m01.do",
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "s_nhis_subscriber",
+      "title": "가입자관리 — 외국인·재외국민 건강보험제도",
+      "org": "국민건강보험공단",
+      "url": "https://www.nhis.or.kr/nhis/policy/wbhada02400m01.do",
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "s_nhis_reimburse",
+      "title": "본인부담금환급금 안내",
+      "org": "국민건강보험공단",
+      "url": "https://www.nhis.or.kr/nhis/policy/wbhada15300m01.do",
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "s_gov24_reimburse",
+      "title": "건강보험 본인 부담금 환급 (정부24)",
+      "org": "정부24",
+      "url": "https://www.gov.kr/portal/service/serviceInfo/PTR000050349",
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "s_hira_review",
+      "title": "요양급여 대상 여부의 확인 방법 및 절차 등에 관한 기준 (보건복지부고시 제2023-34호)",
+      "org": "건강보험심사평가원",
+      "url": "https://www.nhis.or.kr/lm/lmxsrv/law/lawFullContent.do?SEQ=1319",
+      "checkedAt": "2026-12-21"
+    }
+  ]
+}

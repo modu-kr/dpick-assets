@@ -1,0 +1,4014 @@
+{
+  "schema": "dpick-airport-transfers/v1",
+  "kind": "airport-transfers",
+  "version": 1,
+  "generatedAt": "2026-12-20T15:59:41Z",
+  "generatedAtKst": "2026-12-21 00:59 KST",
+  "asOfDate": "2026-12-21",
+  "site": "https://dpick.pages.dev",
+  "suggestedPath": "/guides/airport-transfers-korea",
+  "locales": [
+    "ko",
+    "th",
+    "en"
+  ],
+  "author": "una (@una78) 요청 · DPick 정리",
+  "targetAudience": "한국을 방문하는 외국인 여행자 (Foreign travelers visiting Korea)",
+  "fx": {
+    "baseDate": "2026-12-20",
+    "source": "exchangerate-api.com (open.er-api.com/v6/latest/USD, 2026-12-20 00:02 UTC)",
+    "usdKrw": 1342.84,
+    "usdThb": 34.2148,
+    "krwThb": 0.02548,
+    "thbKrw": 39.25,
+    "note": {
+      "ko": "참고 환산 환율입니다. 실제 카드·환전·결제 환율과 다를 수 있으며, THB·USD는 이해를 돕기 위한 반올림 값입니다.",
+      "th": "อัตราแลกเปลี่ยนอ้างอิง อาจต่างจากอัตราจริงตอนจ่าย/แลกเงิน ค่า THB/USD เป็นค่าปัดเศษเพื่อความเข้าใจ",
+      "en": "Reference conversion rates. Actual card/exchange rates may differ; THB/USD are rounded for readability."
+    },
+    "rounding": "USD 2 decimals under $100 (1 decimal above), THB nearest baht",
+    "sourceId": "s_fx"
+  },
+  "disclaimer": {
+    "ko": "요금·소요시간·운행시각은 2026-12-21 기준 공식·공개 자료를 확인해 정리한 참고값입니다. 교통 상황·환율·유가·제도 변경에 따라 달라질 수 있으므로 탑승 전 공식 안내를 확인하세요. 택시 요금은 미터·할증·통행료에 따라 달라지며, 공항 예상 요금은 보증금액이 아닙니다.",
+    "th": "ค่าโดยสาร เวลาเดินทาง และตารางเวลาเป็นข้อมูลอ้างอิงที่ตรวจสอบจากแหล่งทางการ/สาธารณะ ณ 2026-12-21 อาจเปลี่ยนแปลงตามการจราจร อัตราแลกเปลี่ยน น้ำมัน และนโยบาย โปรดตรวจสอบข้อมูลทางการก่อนเดินทาง ค่าแท็กซี่ขึ้นกับมิเตอร์ ส่วนเพิ่ม และค่าทางด่วน ราคาประมาณของสนามบินไม่ใช่ราคาประกัน",
+    "en": "Fares, travel times, and schedules are reference values compiled from official and public sources as of 2026-12-21. They may change with traffic, exchange rates, fuel, and policy — confirm with the official channel before you ride. Taxi fares depend on the meter, surcharges, and tolls; airport estimates are not guaranteed prices."
+  },
+  "subIdRule": {
+    "pattern": "dpick-airport-{city}-{merchant}-{slot}-{lang}",
+    "slots": {
+      "icn": "인천공항",
+      "pus": "김해공항(부산)",
+      "cju": "제주공항",
+      "esim": "전 공항 공통 eSIM"
+    },
+    "langs": [
+      "ko",
+      "th",
+      "en"
+    ],
+    "maxSubIdLength": 40,
+    "charset": "lowercase letters, digits, hyphen (same as DPick analytics sanitizeSubId)",
+    "params": {
+      "klook": "aff_label1",
+      "trip": "trip_sub1",
+      "tiqets": "sub_id",
+      "airalo": "sub_id"
+    },
+    "localeMap": {
+      "klook": {
+        "ko": "ko",
+        "th": "th",
+        "en": "en-US"
+      },
+      "trip": {
+        "ko": "ko",
+        "th": "ko",
+        "en": "en"
+      },
+      "tiqets": {
+        "ko": "ko",
+        "th": "en",
+        "en": "en"
+      },
+      "airalo": {
+        "ko": "en",
+        "th": "en",
+        "en": "en"
+      }
+    },
+    "note": {
+      "ko": "모든 subId는 40자 이하이며 ko/th/en 언어별로 분리했습니다. 사이트에서는 ctaSlots[].affiliateUrlTemplate 의 {subId} 또는 subIdByLang 값을 사용하세요.",
+      "th": "subId ทั้งหมดยาวไม่เกิน 40 ตัวอักษร แยกตามภาษา ko/th/en เว็บไซต์ใช้ค่าใน ctaSlots[].affiliateUrlTemplate ({subId}) หรือ subIdByLang",
+      "en": "All subIds are 40 characters or fewer and split by ko/th/en. The site should use the {subId} placeholder in ctaSlots[].affiliateUrlTemplate or subIdByLang."
+    },
+    "validation": "each subIdByLang value length <= 40 and [a-z0-9-] only"
+  },
+  "ctaSlots": [
+    {
+      "id": "klook-arex",
+      "partner": "klook",
+      "merchant": "klook",
+      "status": "verified-product-page",
+      "label": {
+        "ko": "🚄 클룩에서 AREX 공항철도 바우처 예매",
+        "th": "🚄 จองตั๋วรถไฟฟ้า AREX ผ่าน Klook",
+        "en": "🚄 Book AREX airport train voucher on Klook"
+      },
+      "param": "aff_label1",
+      "aid": "148742",
+      "currency": "USD",
+      "baseUrlByLocale": {
+        "ko": "https://www.klook.com/ko/activity/1163-airport-to-seoul-city-center-arex-train-incheon",
+        "th": "https://www.klook.com/th/activity/1163-airport-to-seoul-city-center-arex-train-incheon",
+        "en": "https://www.klook.com/en-US/activity/1163-airport-to-seoul-city-center-arex-train-incheon"
+      },
+      "affiliateUrlTemplate": {
+        "ko": "https://affiliate.klook.com/redirect?aid=148742&_currency=USD&k_site=https%3A%2F%2Fwww.klook.com%2Fko%2Factivity%2F1163-airport-to-seoul-city-center-arex-train-incheon&aff_label1={subId}",
+        "th": "https://affiliate.klook.com/redirect?aid=148742&_currency=USD&k_site=https%3A%2F%2Fwww.klook.com%2Fth%2Factivity%2F1163-airport-to-seoul-city-center-arex-train-incheon&aff_label1={subId}",
+        "en": "https://affiliate.klook.com/redirect?aid=148742&_currency=USD&k_site=https%3A%2F%2Fwww.klook.com%2Fen-US%2Factivity%2F1163-airport-to-seoul-city-center-arex-train-incheon&aff_label1={subId}"
+      },
+      "localeMap": {
+        "ko": "ko",
+        "th": "th",
+        "en": "en-US"
+      },
+      "subIdTemplate": "dpick-airport-icn-klook-arex-{lang}",
+      "subIdByLang": {
+        "ko": "dpick-airport-icn-klook-arex-ko",
+        "th": "dpick-airport-icn-klook-arex-th",
+        "en": "dpick-airport-icn-klook-arex-en"
+      },
+      "placement": "airport-transfer-cta",
+      "note": {
+        "ko": "인천공항↔서울역 AREX(직통·일반) 바우처. 클룩 앱에서 날짜·좌석 지정. 2026-12-21 확인 페이지 기준.",
+        "th": "บัตร AREX (ด่วนพิเศษ/ธรรมดา) สนามบินอินชอน↔สถานีโซล เลือกวันและที่นั่งในแอป Klook ตรวจสอบหน้าเว็บเมื่อ 2026-12-21",
+        "en": "AREX (Express/All-stop) voucher between Incheon Airport and Seoul Station; choose date and seat in the Klook app. Page checked 2026-12-21."
+      },
+      "sourceId": "s_klook_arex"
+    },
+    {
+      "id": "klook-icn-bus",
+      "partner": "klook",
+      "merchant": "klook",
+      "status": "verified-product-page",
+      "label": {
+        "ko": "🚌 클룩에서 인천공항 리무진 버스 티켓 예매",
+        "th": "🚌 จองตั๋วรถบัสลิมูซีนสนามบินอินชอนผ่าน Klook",
+        "en": "🚌 Book Incheon Airport limousine bus ticket on Klook"
+      },
+      "param": "aff_label1",
+      "aid": "148742",
+      "currency": "USD",
+      "baseUrlByLocale": {
+        "ko": "https://www.klook.com/ko/activity/121308-incheon-airport-limousine-bus-ticket",
+        "th": "https://www.klook.com/th/activity/121308-incheon-airport-limousine-bus-ticket",
+        "en": "https://www.klook.com/en-US/activity/121308-incheon-airport-limousine-bus-ticket"
+      },
+      "affiliateUrlTemplate": {
+        "ko": "https://affiliate.klook.com/redirect?aid=148742&_currency=USD&k_site=https%3A%2F%2Fwww.klook.com%2Fko%2Factivity%2F121308-incheon-airport-limousine-bus-ticket&aff_label1={subId}",
+        "th": "https://affiliate.klook.com/redirect?aid=148742&_currency=USD&k_site=https%3A%2F%2Fwww.klook.com%2Fth%2Factivity%2F121308-incheon-airport-limousine-bus-ticket&aff_label1={subId}",
+        "en": "https://affiliate.klook.com/redirect?aid=148742&_currency=USD&k_site=https%3A%2F%2Fwww.klook.com%2Fen-US%2Factivity%2F121308-incheon-airport-limousine-bus-ticket&aff_label1={subId}"
+      },
+      "localeMap": {
+        "ko": "ko",
+        "th": "th",
+        "en": "en-US"
+      },
+      "subIdTemplate": "dpick-airport-icn-klook-bus-{lang}",
+      "subIdByLang": {
+        "ko": "dpick-airport-icn-klook-bus-ko",
+        "th": "dpick-airport-icn-klook-bus-th",
+        "en": "dpick-airport-icn-klook-bus-en"
+      },
+      "placement": "airport-transfer-cta",
+      "note": {
+        "ko": "인천공항 리무진 버스(서울 시내 17개 노선) 티켓. 공항 매표소에서 실물 승차권 교환.",
+        "th": "ตั๋วรถบัสลิมูซีนสนามบินอินชอน (17 สายในโซล) แลกตั๋วจริงที่เคาน์เตอร์สนามบิน",
+        "en": "Incheon Airport limousine bus ticket (17 routes in Seoul); exchange for a physical ticket at the airport counter."
+      },
+      "sourceId": "s_klook_icn_bus"
+    },
+    {
+      "id": "klook-icn-private",
+      "partner": "klook",
+      "merchant": "klook",
+      "status": "verified-product-page",
+      "label": {
+        "ko": "🚕 클룩 인천공항 픽업·샌딩 (프라이빗 차량·택시)",
+        "th": "🚕 รถรับส่งส่วนตัว/แท็กซี่สนามบินอินชอนใน Klook",
+        "en": "🚕 Incheon Airport private transfer / taxi on Klook"
+      },
+      "param": "aff_label1",
+      "aid": "148742",
+      "currency": "USD",
+      "baseUrlByLocale": {
+        "ko": "https://www.klook.com/ko/airport-transfers/service/icn-incheon-international-airport",
+        "th": "https://www.klook.com/th/airport-transfers/service/icn-incheon-international-airport",
+        "en": "https://www.klook.com/en-US/airport-transfers/service/icn-incheon-international-airport"
+      },
+      "affiliateUrlTemplate": {
+        "ko": "https://affiliate.klook.com/redirect?aid=148742&_currency=USD&k_site=https%3A%2F%2Fwww.klook.com%2Fko%2Fairport-transfers%2Fservice%2Ficn-incheon-international-airport&aff_label1={subId}",
+        "th": "https://affiliate.klook.com/redirect?aid=148742&_currency=USD&k_site=https%3A%2F%2Fwww.klook.com%2Fth%2Fairport-transfers%2Fservice%2Ficn-incheon-international-airport&aff_label1={subId}",
+        "en": "https://affiliate.klook.com/redirect?aid=148742&_currency=USD&k_site=https%3A%2F%2Fwww.klook.com%2Fen-US%2Fairport-transfers%2Fservice%2Ficn-incheon-international-airport&aff_label1={subId}"
+      },
+      "localeMap": {
+        "ko": "ko",
+        "th": "th",
+        "en": "en-US"
+      },
+      "subIdTemplate": "dpick-airport-icn-klook-private-{lang}",
+      "subIdByLang": {
+        "ko": "dpick-airport-icn-klook-private-ko",
+        "th": "dpick-airport-icn-klook-private-th",
+        "en": "dpick-airport-icn-klook-private-en"
+      },
+      "placement": "airport-transfer-cta",
+      "note": {
+        "ko": "서울 도심 명동·홍대·강남 등 픽업/샌딩 최저가 ₩61,300부터(2026-12 확인). 공항 픽업 서비스 페이지.",
+        "th": "รถรับส่งส่วนตัวในโซล (มยองดง ฮงแด คังนัม ฯลฯ) เริ่มต้น ₩61,300 (ตรวจ 2026-12) หน้าบริการรับส่งสนามบิน",
+        "en": "Private transfers to Myeongdong, Hongdae, Gangnam, etc. from KRW 61,300 (checked 2026-12)."
+      },
+      "sourceId": "s_klook_icn_transfer"
+    },
+    {
+      "id": "klook-pus-private",
+      "partner": "klook",
+      "merchant": "klook",
+      "status": "verified-product-page",
+      "label": {
+        "ko": "🚕 클룩 김해공항 픽업·샌딩 (부산 프라이빗 차량)",
+        "th": "🚕 รถรับส่งส่วนตัวสนามบินกิมแฮใน Klook",
+        "en": "🚕 Gimhae Airport private transfer on Klook"
+      },
+      "param": "aff_label1",
+      "aid": "148742",
+      "currency": "USD",
+      "baseUrlByLocale": {
+        "ko": "https://www.klook.com/ko/airport-transfers/service/pus-gimhae-international-airport",
+        "th": "https://www.klook.com/th/airport-transfers/service/pus-gimhae-international-airport",
+        "en": "https://www.klook.com/en-US/airport-transfers/service/pus-gimhae-international-airport"
+      },
+      "affiliateUrlTemplate": {
+        "ko": "https://affiliate.klook.com/redirect?aid=148742&_currency=USD&k_site=https%3A%2F%2Fwww.klook.com%2Fko%2Fairport-transfers%2Fservice%2Fpus-gimhae-international-airport&aff_label1={subId}",
+        "th": "https://affiliate.klook.com/redirect?aid=148742&_currency=USD&k_site=https%3A%2F%2Fwww.klook.com%2Fth%2Fairport-transfers%2Fservice%2Fpus-gimhae-international-airport&aff_label1={subId}",
+        "en": "https://affiliate.klook.com/redirect?aid=148742&_currency=USD&k_site=https%3A%2F%2Fwww.klook.com%2Fen-US%2Fairport-transfers%2Fservice%2Fpus-gimhae-international-airport&aff_label1={subId}"
+      },
+      "localeMap": {
+        "ko": "ko",
+        "th": "th",
+        "en": "en-US"
+      },
+      "subIdTemplate": "dpick-airport-pus-klook-private-{lang}",
+      "subIdByLang": {
+        "ko": "dpick-airport-pus-klook-private-ko",
+        "th": "dpick-airport-pus-klook-private-th",
+        "en": "dpick-airport-pus-klook-private-en"
+      },
+      "placement": "airport-transfer-cta",
+      "note": {
+        "ko": "김해공항↔해운대·서면·광안리·남포동·부산역 픽업/샌딩. 2026-12 확인 페이지 기준 최저 US$35부터.",
+        "th": "รับส่งสนามบินกิมแฮ↔แฮอุนแด ซอมยอน ควังอัลลี นัมโพดง สถานีปูซาน เริ่มต้น US$35 (ตรวจ 2026-12)",
+        "en": "Gimhae Airport ↔ Haeundae, Seomyeon, Gwangalli, Nampo-dong, Busan Station from US$35 (checked 2026-12)."
+      },
+      "sourceId": "s_klook_pus_transfer"
+    },
+    {
+      "id": "klook-cju-private",
+      "partner": "klook",
+      "merchant": "klook",
+      "status": "verified-product-page",
+      "label": {
+        "ko": "🚕 클룩 제주공항 픽업·샌딩 (제주 프라이빗 차량)",
+        "th": "🚕 รถรับส่งส่วนตัวสนามบินเชจูใน Klook",
+        "en": "🚕 Jeju Airport private transfer on Klook"
+      },
+      "param": "aff_label1",
+      "aid": "148742",
+      "currency": "USD",
+      "baseUrlByLocale": {
+        "ko": "https://www.klook.com/ko/airport-transfers/service/cju-jeju-international-airport",
+        "th": "https://www.klook.com/th/airport-transfers/service/cju-jeju-international-airport",
+        "en": "https://www.klook.com/en-US/airport-transfers/service/cju-jeju-international-airport"
+      },
+      "affiliateUrlTemplate": {
+        "ko": "https://affiliate.klook.com/redirect?aid=148742&_currency=USD&k_site=https%3A%2F%2Fwww.klook.com%2Fko%2Fairport-transfers%2Fservice%2Fcju-jeju-international-airport&aff_label1={subId}",
+        "th": "https://affiliate.klook.com/redirect?aid=148742&_currency=USD&k_site=https%3A%2F%2Fwww.klook.com%2Fth%2Fairport-transfers%2Fservice%2Fcju-jeju-international-airport&aff_label1={subId}",
+        "en": "https://affiliate.klook.com/redirect?aid=148742&_currency=USD&k_site=https%3A%2F%2Fwww.klook.com%2Fen-US%2Fairport-transfers%2Fservice%2Fcju-jeju-international-airport&aff_label1={subId}"
+      },
+      "localeMap": {
+        "ko": "ko",
+        "th": "th",
+        "en": "en-US"
+      },
+      "subIdTemplate": "dpick-airport-cju-klook-private-{lang}",
+      "subIdByLang": {
+        "ko": "dpick-airport-cju-klook-private-ko",
+        "th": "dpick-airport-cju-klook-private-th",
+        "en": "dpick-airport-cju-klook-private-en"
+      },
+      "placement": "airport-transfer-cta",
+      "note": {
+        "ko": "제주공항↔제주시·중문·서귀포 프라이빗 픽업/샌딩. 노형동 최저가 ₩26,000, 중문·서귀포 ₩84,300부터(2026-12 확인).",
+        "th": "รถรับส่งส่วนตัวสนามบินเชจู↔เมืองเชจู จุงมุน ซอควิโป เริ่มต้น ₩26,000 (โนฮยองดง) และ ₩84,300 (จุงมุน/ซอควิโป) ตรวจ 2026-12",
+        "en": "Jeju Airport ↔ Jeju City, Jungmun, Seogwipo private transfers from KRW 26,000 (Nohyeong-dong) and KRW 84,300 (Jungmun/Seogwipo), checked 2026-12."
+      },
+      "sourceId": "s_klook_cju_transfer"
+    },
+    {
+      "id": "trip-arex",
+      "partner": "trip",
+      "merchant": "trip.com",
+      "status": "verified-page",
+      "label": {
+        "ko": "🚄 트립닷컴 AREX 인천–서울 공항철도 티켓",
+        "th": "🚄 ตั๋ว AREX สนามบินอินชอน–โซลบน Trip.com",
+        "en": "🚄 AREX Incheon–Seoul airport train ticket on Trip.com"
+      },
+      "param": "trip_sub1",
+      "allianceId": "11761380",
+      "sid": "338677410",
+      "tripSub3": "D22385918",
+      "baseUrl": "https://kr.trip.com/things-to-do/detail/109941358/",
+      "affiliateUrlTemplate": {
+        "ko": "https://kr.trip.com/things-to-do/detail/109941358/?Allianceid=11761380&SID=338677410&trip_sub1=dpick-airport-icn-trip-arex-ko&trip_sub3=D22385918",
+        "th": "https://kr.trip.com/things-to-do/detail/109941358/?Allianceid=11761380&SID=338677410&trip_sub1=dpick-airport-icn-trip-arex-th&trip_sub3=D22385918",
+        "en": "https://kr.trip.com/things-to-do/detail/109941358/?Allianceid=11761380&SID=338677410&trip_sub1=dpick-airport-icn-trip-arex-en&trip_sub3=D22385918"
+      },
+      "subIdTemplate": "dpick-airport-icn-trip-arex-{lang}",
+      "subIdByLang": {
+        "ko": "dpick-airport-icn-trip-arex-ko",
+        "th": "dpick-airport-icn-trip-arex-th",
+        "en": "dpick-airport-icn-trip-arex-en"
+      },
+      "localeMap": {
+        "ko": "ko",
+        "th": "ko",
+        "en": "en"
+      },
+      "placement": "airport-transfer-cta",
+      "note": {
+        "ko": "트립닷컴 AREX 상품 페이지(최저 10,580원~, 2026-12-20 업데이트). 교환 없이 QR 바로 사용 상품 포함.",
+        "th": "หน้าสินค้า AREX บน Trip.com (เริ่ม 10,580 วอน อัปเดต 2026-12-20) รวมสินค้าใช้ QR ได้ทันทีไม่ต้องแลก",
+        "en": "Trip.com AREX product page (from KRW 10,580, updated 2026-12-20); includes instant-QR products."
+      },
+      "sourceId": "s_trip_arex"
+    },
+    {
+      "id": "trip-icn-transfer",
+      "partner": "trip",
+      "merchant": "trip.com",
+      "status": "verified-page",
+      "label": {
+        "ko": "🚕 트립닷컴 인천공항 픽업·샌딩",
+        "th": "🚕 รถรับส่งสนามบินอินชอนบน Trip.com",
+        "en": "🚕 Incheon Airport transfers on Trip.com"
+      },
+      "param": "trip_sub1",
+      "allianceId": "11761380",
+      "sid": "338677410",
+      "tripSub3": "D22385918",
+      "baseUrl": "https://kr.trip.com/airport-transfers/airport-icn/",
+      "affiliateUrlTemplate": {
+        "ko": "https://kr.trip.com/airport-transfers/airport-icn/?Allianceid=11761380&SID=338677410&trip_sub1=dpick-airport-icn-trip-transfer-ko&trip_sub3=D22385918",
+        "th": "https://kr.trip.com/airport-transfers/airport-icn/?Allianceid=11761380&SID=338677410&trip_sub1=dpick-airport-icn-trip-transfer-th&trip_sub3=D22385918",
+        "en": "https://kr.trip.com/airport-transfers/airport-icn/?Allianceid=11761380&SID=338677410&trip_sub1=dpick-airport-icn-trip-transfer-en&trip_sub3=D22385918"
+      },
+      "subIdTemplate": "dpick-airport-icn-trip-transfer-{lang}",
+      "subIdByLang": {
+        "ko": "dpick-airport-icn-trip-transfer-ko",
+        "th": "dpick-airport-icn-trip-transfer-th",
+        "en": "dpick-airport-icn-trip-transfer-en"
+      },
+      "localeMap": {
+        "ko": "ko",
+        "th": "ko",
+        "en": "en"
+      },
+      "placement": "airport-transfer-cta",
+      "note": {
+        "ko": "트립닷컴 인천공항 픽업/샌딩 페이지(명동·강남·홍대 등 최저 101,949~109,000원, 2026-12 확인).",
+        "th": "หน้ารับส่งสนามบินอินชอนของ Trip.com (มยองดง คังนัม ฮงแด เริ่ม 101,949–109,000 วอน ตรวจ 2026-12)",
+        "en": "Trip.com Incheon Airport transfer page (Myeongdong, Gangnam, Hongdae from KRW 101,949–109,000, checked 2026-12)."
+      },
+      "sourceId": "s_trip_icn_transfer"
+    },
+    {
+      "id": "trip-pus-transfer",
+      "partner": "trip",
+      "merchant": "trip.com",
+      "status": "verified-page",
+      "label": {
+        "ko": "🚕 트립닷컴 김해공항 픽업·샌딩 (부산)",
+        "th": "🚕 รถรับส่งสนามบินกิมแฮ (ปูซาน) บน Trip.com",
+        "en": "🚕 Gimhae Airport transfers (Busan) on Trip.com"
+      },
+      "param": "trip_sub1",
+      "allianceId": "11761380",
+      "sid": "338677410",
+      "tripSub3": "D22385918",
+      "baseUrl": "https://kr.trip.com/airport-transfers/busan/airport-pus/",
+      "affiliateUrlTemplate": {
+        "ko": "https://kr.trip.com/airport-transfers/busan/airport-pus/?Allianceid=11761380&SID=338677410&trip_sub1=dpick-airport-pus-trip-transfer-ko&trip_sub3=D22385918",
+        "th": "https://kr.trip.com/airport-transfers/busan/airport-pus/?Allianceid=11761380&SID=338677410&trip_sub1=dpick-airport-pus-trip-transfer-th&trip_sub3=D22385918",
+        "en": "https://kr.trip.com/airport-transfers/busan/airport-pus/?Allianceid=11761380&SID=338677410&trip_sub1=dpick-airport-pus-trip-transfer-en&trip_sub3=D22385918"
+      },
+      "subIdTemplate": "dpick-airport-pus-trip-transfer-{lang}",
+      "subIdByLang": {
+        "ko": "dpick-airport-pus-trip-transfer-ko",
+        "th": "dpick-airport-pus-trip-transfer-th",
+        "en": "dpick-airport-pus-trip-transfer-en"
+      },
+      "localeMap": {
+        "ko": "ko",
+        "th": "ko",
+        "en": "en"
+      },
+      "placement": "airport-transfer-cta",
+      "note": {
+        "ko": "트립닷컴 김해공항 픽업/샌딩 페이지(서면·남포동·부산역 최저 US$43~47, 2026-12 확인).",
+        "th": "หน้ารับส่งสนามบินกิมแฮของ Trip.com (ซอมยอน นัมโพดง สถานีปูซาน เริ่ม US$43–47 ตรวจ 2026-12)",
+        "en": "Trip.com Gimhae Airport transfer page (Seomyeon, Nampo-dong, Busan Station from US$43–47, checked 2026-12)."
+      },
+      "sourceId": "s_trip_pus_transfer"
+    },
+    {
+      "id": "trip-cju-transfer",
+      "partner": "trip",
+      "merchant": "trip.com",
+      "status": "verified-page",
+      "label": {
+        "ko": "🚕 트립닷컴 제주공항 픽업·샌딩",
+        "th": "🚕 รถรับส่งสนามบินเชจูบน Trip.com",
+        "en": "🚕 Jeju Airport transfers on Trip.com"
+      },
+      "param": "trip_sub1",
+      "allianceId": "11761380",
+      "sid": "338677410",
+      "tripSub3": "D22385918",
+      "baseUrl": "https://kr.trip.com/airport-transfers/airport-cju/",
+      "affiliateUrlTemplate": {
+        "ko": "https://kr.trip.com/airport-transfers/airport-cju/?Allianceid=11761380&SID=338677410&trip_sub1=dpick-airport-cju-trip-transfer-ko&trip_sub3=D22385918",
+        "th": "https://kr.trip.com/airport-transfers/airport-cju/?Allianceid=11761380&SID=338677410&trip_sub1=dpick-airport-cju-trip-transfer-th&trip_sub3=D22385918",
+        "en": "https://kr.trip.com/airport-transfers/airport-cju/?Allianceid=11761380&SID=338677410&trip_sub1=dpick-airport-cju-trip-transfer-en&trip_sub3=D22385918"
+      },
+      "subIdTemplate": "dpick-airport-cju-trip-transfer-{lang}",
+      "subIdByLang": {
+        "ko": "dpick-airport-cju-trip-transfer-ko",
+        "th": "dpick-airport-cju-trip-transfer-th",
+        "en": "dpick-airport-cju-trip-transfer-en"
+      },
+      "localeMap": {
+        "ko": "ko",
+        "th": "ko",
+        "en": "en"
+      },
+      "placement": "airport-transfer-cta",
+      "note": {
+        "ko": "트립닷컴 제주공항 픽업/샌딩 페이지(최저 31,500원부터, 2026-12 확인).",
+        "th": "หน้ารับส่งสนามบินเชจูของ Trip.com (เริ่ม 31,500 วอน ตรวจ 2026-12)",
+        "en": "Trip.com Jeju Airport transfer page (from KRW 31,500, checked 2026-12)."
+      },
+      "sourceId": "s_trip_cju_transfer"
+    },
+    {
+      "id": "tiqets-arex",
+      "partner": "tiqets",
+      "merchant": "tiqets",
+      "status": "verified-product-page",
+      "label": {
+        "ko": "🎫 티켓스(Tiqets) AREX 인천공항→서울역 편도 티켓",
+        "th": "🎫 ตั๋ว AREX สนามบินอินชอน→สถานีโซล เที่ยวเดียวบน Tiqets",
+        "en": "🎫 Tiqets AREX Incheon Airport → Seoul Station one-way ticket"
+      },
+      "param": "sub_id",
+      "campaignId": "89",
+      "marker": "824226",
+      "p": "2074",
+      "trs": "619165",
+      "baseUrl": "https://www.tiqets.com/ko/seoul-attractions-c73067/tickets-for-seoul-station-airport-railroad-express-arex-from-incheon-airport-p1120944/",
+      "affiliateUrlTemplate": {
+        "ko": "https://tp.media/r?campaign_id=89&marker=824226&p=2074&sub_id=dpick-airport-icn-tiqets-arex-ko&trs=619165&u=https%3A%2F%2Fwww.tiqets.com%2Fko%2Fseoul-attractions-c73067%2Ftickets-for-seoul-station-airport-railroad-express-arex-from-incheon-airport-p1120944%2F",
+        "th": "https://tp.media/r?campaign_id=89&marker=824226&p=2074&sub_id=dpick-airport-icn-tiqets-arex-th&trs=619165&u=https%3A%2F%2Fwww.tiqets.com%2Fko%2Fseoul-attractions-c73067%2Ftickets-for-seoul-station-airport-railroad-express-arex-from-incheon-airport-p1120944%2F",
+        "en": "https://tp.media/r?campaign_id=89&marker=824226&p=2074&sub_id=dpick-airport-icn-tiqets-arex-en&trs=619165&u=https%3A%2F%2Fwww.tiqets.com%2Fko%2Fseoul-attractions-c73067%2Ftickets-for-seoul-station-airport-railroad-express-arex-from-incheon-airport-p1120944%2F"
+      },
+      "subIdTemplate": "dpick-airport-icn-tiqets-arex-{lang}",
+      "subIdByLang": {
+        "ko": "dpick-airport-icn-tiqets-arex-ko",
+        "th": "dpick-airport-icn-tiqets-arex-th",
+        "en": "dpick-airport-icn-tiqets-arex-en"
+      },
+      "localeMap": {
+        "ko": "ko",
+        "th": "en",
+        "en": "en"
+      },
+      "note": {
+        "ko": "티켓스는 한국어·영어 로케일만 운영(th는 en 폴백). 참고가 USD 9.56(약 1만 3천 원·약 327바트).",
+        "th": "Tiqets มีภาษาเกาหลี/อังกฤษ (th ใช้ en แทน) ราคาอ้างอิง USD 9.56 (ประมาณ 13,000 วอน / 327 บาท)",
+        "en": "Tiqets has Korean and English locales only (th falls back to en). Reference price USD 9.56 (about KRW 13,000 / THB 327)."
+      },
+      "placement": "airport-transfer-cta",
+      "sourceId": "s_tiqets_arex"
+    },
+    {
+      "id": "airalo-esim",
+      "partner": "airalo",
+      "merchant": "airalo",
+      "status": "verified-product-page",
+      "label": {
+        "ko": "📶 한국 여행 eSIM 5GB·7일 (Airalo)",
+        "th": "📶 eSIM เกาหลี 5GB 7 วัน (Airalo)",
+        "en": "📶 South Korea travel eSIM 5GB / 7 days (Airalo)"
+      },
+      "param": "sub_id",
+      "campaignId": "541",
+      "marker": "824226",
+      "p": "8310",
+      "trs": "619165",
+      "baseUrl": "https://www.airalo.com/south-korea-esim/jang-7days-5gb?currency=USD",
+      "affiliateUrlTemplate": {
+        "ko": "https://tp.media/r?campaign_id=541&marker=824226&p=8310&sub_id=dpick-airport-esim-airalo-ko&trs=619165&u=https%3A%2F%2Fwww.airalo.com%2Fsouth-korea-esim%2Fjang-7days-5gb%3Fcurrency%3DUSD",
+        "th": "https://tp.media/r?campaign_id=541&marker=824226&p=8310&sub_id=dpick-airport-esim-airalo-th&trs=619165&u=https%3A%2F%2Fwww.airalo.com%2Fsouth-korea-esim%2Fjang-7days-5gb%3Fcurrency%3DUSD",
+        "en": "https://tp.media/r?campaign_id=541&marker=824226&p=8310&sub_id=dpick-airport-esim-airalo-en&trs=619165&u=https%3A%2F%2Fwww.airalo.com%2Fsouth-korea-esim%2Fjang-7days-5gb%3Fcurrency%3DUSD"
+      },
+      "subIdTemplate": "dpick-airport-esim-airalo-{lang}",
+      "subIdByLang": {
+        "ko": "dpick-airport-esim-airalo-ko",
+        "th": "dpick-airport-esim-airalo-th",
+        "en": "dpick-airport-esim-airalo-en"
+      },
+      "localeMap": {
+        "ko": "en",
+        "th": "en",
+        "en": "en"
+      },
+      "note": {
+        "ko": "도착 즉시 지도·번역·택시 앱을 쓰기 위한 eSIM. 상품 페이지는 영어이며 참고가 USD 10.00(약 1만 3,500원·약 342바트).",
+        "th": "eSIM สำหรับใช้แผนที่ แปลภาษา และแอปแท็กซี่ทันทีหลังถึงเกาหลี หน้าสินค้าเป็นภาษาอังกฤษ ราคาอ้างอิง USD 10.00 (ประมาณ 13,500 วอน / 342 บาท)",
+        "en": "eSIM for maps, translation, and taxi apps right after arrival. Product page is in English; reference price USD 10.00 (about KRW 13,500 / THB 342)."
+      },
+      "placement": "airport-transfer-cta",
+      "sourceId": "s_airalo_esim"
+    }
+  ],
+  "routes": [
+    {
+      "id": "icn-seoul",
+      "airport": {
+        "code": "ICN",
+        "name": {
+          "ko": "인천국제공항",
+          "th": "สนามบินนานาชาติอินชอน",
+          "en": "Incheon International Airport"
+        },
+        "iata": "ICN",
+        "terminals": [
+          "T1",
+          "T2"
+        ]
+      },
+      "destination": {
+        "id": "seoul",
+        "name": {
+          "ko": "서울 도심 (서울역·명동·홍대·강남)",
+          "th": "ใจกลางโซล (สถานีโซล·มยองดง·ฮงแด·คังนัม)",
+          "en": "Seoul city center (Seoul Station, Myeongdong, Hongdae, Gangnam)"
+        }
+      },
+      "title": {
+        "ko": "인천공항(ICN) → 서울 도심 교통 비교",
+        "th": "อินชอน (ICN) → ใจกลางโซล: เปรียบเทียบการเดินทาง",
+        "en": "Incheon Airport (ICN) → Seoul: transport comparison"
+      },
+      "headline": {
+        "ko": "서울역·명동이면 AREX 직통(43분·13,000원), 홍대·공덕이면 AREX 일반(4,750원), 호텔 앞까지면 리무진(17,000~18,000원), 3~4인·심야면 택시(외국인 정액 70,000~140,000원).",
+        "th": "ถ้าพักสถานีโซล/มยองดง ใช้ AREX ด่วน (43 นาที 13,000 วอน); ฮงแด/อกด็อกใช้ AREX ธรรมดา (4,750 วอน); อยากถึงหน้าโรงแรมใช้ลิมูซีน (17,000–18,000 วอน); กลุ่ม 3–4 คน/ดึกใช้แท็กซี่ (เหมาต่างชาติ 70,000–140,000 วอน)",
+        "en": "Seoul Station/Myeongdong: AREX Express (43 min, KRW 13,000); Hongdae/Gongdeok: AREX All-stop (KRW 4,750); hotel door: limousine bus (KRW 17,000–18,000); groups of 3–4 or late night: taxi (foreigner fixed fare KRW 70,000–140,000)."
+      },
+      "bestFor": {
+        "ko": "서울 첫 도착·출국 전날 여행자",
+        "th": "เดินทางถึงโซลครั้งแรก/ก่อนวันออกเดินทาง",
+        "en": "First arrival in Seoul; travelers leaving the next day"
+      },
+      "cards": [
+        {
+          "id": "icn-arex-express",
+          "mode": "airport-rail",
+          "badge": {
+            "ko": "가장 빠름·지정좌석",
+            "th": "เร็วที่สุด·ที่นั่งกำหนด",
+            "en": "Fastest · reserved seat"
+          },
+          "name": {
+            "ko": "공항철도 AREX 직통열차 (Express)",
+            "th": "รถไฟฟ้าสนามบิน AREX ด่วนพิเศษ (Express)",
+            "en": "AREX Express Train"
+          },
+          "operator": "AREX 공항철도",
+          "fare": {
+            "krw": 13000,
+            "usd": 9.68,
+            "thb": 331,
+            "child": {
+              "krw": 9500,
+              "usd": 7.07,
+              "thb": 242
+            },
+            "note": {
+              "ko": "성인 편도. 13,000원은 할인 운임(정상운임 T1 18,500원·T2 19,100원). 어린이 9,500원.",
+              "th": "ผู้ใหญ่เที่ยวเดียว 13,000 วอนเป็นราคาลด (ราคาปกติ T1 18,500 / T2 19,100 วอน) เด็ก 9,500 วอน",
+              "en": "Adult one-way; KRW 13,000 is the discounted fare (regular T1 18,500 / T2 19,100). Child KRW 9,500."
+            }
+          },
+          "duration": {
+            "ko": "T1→서울역 43분 · T2→서울역 51분",
+            "th": "T1→สถานีโซล 43 นาที · T2→สถานีโซล 51 นาที",
+            "en": "T1→Seoul Station 43 min · T2→Seoul Station 51 min"
+          },
+          "schedule": {
+            "ko": "첫차 05시대·막차 22시대(탑승일 시각표 확인). 배차 약 20~40분.",
+            "th": "เที่ยวแรกช่วง 05:xx เที่ยวสุดท้ายช่วง 22:xx (ตรวจสอบตารางวันที่เดินทาง) ออกทุกประมาณ 20–40 นาที",
+            "en": "First train in the 05:00 hour, last in the 22:00 hour (check the timetable for your date). Every 20–40 min."
+          },
+          "boarding": {
+            "ko": "T1 지하 1층 교통센터 · T2 지하 1층 교통센터 · 서울역 지하 2층 직통열차 고객안내센터",
+            "th": "T1 ชั้น B1 ศูนย์คมนาคม · T2 ชั้น B1 ศูนย์คมนาคม · สถานีโซล ชั้น B2 เคาน์เตอร์ AREX Express",
+            "en": "T1 B1 Transportation Center · T2 B1 Transportation Center · Seoul Station B2 Express Train Service Center"
+          },
+          "pros": {
+            "ko": [
+              "교통 정체 영향 없는 무정차 43분",
+              "지정좌석·무료 Wi-Fi·열차 내 수하물 보관 공간",
+              "서울역에서 KTX·지하철 1·4호선 환승"
+            ],
+            "th": [
+              "ไม่ได้รับผลกระทบจากการจราจร วิ่งตรง 43 นาที",
+              "ที่นั่งกำหนด ฟรี Wi-Fi และมีพื้นที่วางกระเป๋าในขบวน",
+              "เปลี่ยนต่อ KTX/รถไฟใต้ดินสาย 1, 4 ที่สถานีโซล"
+            ],
+            "en": [
+              "No traffic; 43 min non-stop",
+              "Reserved seat, free Wi-Fi, luggage space on board",
+              "Transfer to KTX and subway Lines 1 and 4 at Seoul Station"
+            ]
+          },
+          "cons": {
+            "ko": [
+              "서울역까지만 운행 — 숙소까지 지하철·택시 환승 필요",
+              "별도 승차권 필요(교통카드 태그만으로 탑승 불가)",
+              "막차 이후 도착편은 택시·심야버스 이용"
+            ],
+            "th": [
+              "สิ้นสุดที่สถานีโซล — ต้องต่อรถไฟใต้ดิน/แท็กซี่ไปที่พัก",
+              "ต้องซื้อตั๋วแยก (แตะบัตรขนส่งเฉยๆ ไม่ได้)",
+              "เที่ยวบินถึงหลังเที่ยวสุดท้ายต้องใช้แท็กซี่/รถบัสกลางคืน"
+            ],
+            "en": [
+              "Ends at Seoul Station — you still need subway/taxi to your hotel",
+              "Needs a separate ticket (T-money tap alone does not work)",
+              "Late arrivals after the last train need a taxi or night bus"
+            ]
+          },
+          "recommendedFor": {
+            "ko": "서울역·명동·남대문 숙소, 시간을 아끼고 싶은 여행자",
+            "th": "ที่พักใกล้สถานีโซล/มยองดง/นัมแดมุน หรือผู้ที่อยากประหยัดเวลา",
+            "en": "Stays near Seoul Station, Myeongdong, or Namdaemun; travelers who value time"
+          },
+          "tips": {
+            "ko": [
+              "온라인(Klook·티켓스·트립닷컴)에서 미리 사면 QR로 바로 탑승하는 상품이 있습니다.",
+              "서울역 도심공항터미널 이용 가능 여부는 항공사·조건 확인.",
+              "좌석 지정은 예약 시 또는 현장 발권 시 확인."
+            ],
+            "th": [
+              "ซื้อออนไลน์ (Klook/Tiqets/Trip.com) มีสินค้าแบบใช้ QR ขึ้นได้ทันที",
+              "ตรวจสอบสิทธิ์ใช้ City Airport Terminal ที่สถานีโซลตามสายการบิน",
+              "เลือกที่นั่งตอนจองหรือตอนออกตั๋ว"
+            ],
+            "en": [
+              "Buying online (Klook, Tiqets, Trip.com) includes instant-QR products.",
+              "Check airline and conditions for the Seoul Station City Airport Terminal.",
+              "Confirm seat selection when booking or collecting tickets."
+            ]
+          },
+          "ctaIds": [
+            "klook-arex",
+            "trip-arex",
+            "tiqets-arex"
+          ],
+          "sources": [
+            "s_arex_official",
+            "s_newsis_arex",
+            "s_visitseoul_airport"
+          ]
+        },
+        {
+          "id": "icn-arex-allstop",
+          "mode": "airport-rail",
+          "badge": {
+            "ko": "최저가",
+            "th": "ถูกที่สุด",
+            "en": "Lowest fare"
+          },
+          "name": {
+            "ko": "공항철도 AREX 일반열차 (All-stop)",
+            "th": "รถไฟฟ้าสนามบิน AREX ขบวนธรรมดา (All-stop)",
+            "en": "AREX All-stop Train"
+          },
+          "operator": "AREX 공항철도",
+          "fare": {
+            "krw": 4750,
+            "usd": 3.54,
+            "thb": 121,
+            "note": {
+              "ko": "T1→서울역 성인 교통카드 4,750원 · T2→서울역 5,350원. 1회용 교통카드는 100원 추가, 보증금 500원은 도착역에서 환급.",
+              "th": "T1→สถานีโซล 4,750 วอน (บัตรขนส่ง) · T2→สถานีโซล 5,350 วอน บัตรใช้ครั้งเดียวเพิ่ม 100 วอน และคืนเงินมัดจำ 500 วอนที่ปลายทาง",
+              "en": "T1→Seoul Station KRW 4,750 with transit card · T2→Seoul Station KRW 5,350. Single-use cards cost KRW 100 more; the KRW 500 deposit is refunded at the destination."
+            }
+          },
+          "duration": {
+            "ko": "T1→서울역 약 59분 · T2→서울역 약 66분 (일부 열차 2~6분 추가)",
+            "th": "T1→สถานีโซลประมาณ 59 นาที · T2→สถานีโซลประมาณ 66 นาที (บางขบวนช้าลง 2–6 นาที)",
+            "en": "T1→Seoul Station about 59 min · T2→Seoul Station about 66 min (some trains 2–6 min longer)"
+          },
+          "schedule": {
+            "ko": "첫차 05시대~막차 23시대(탑승일 시간표 확인). 모든 역 정차.",
+            "th": "เที่ยวแรกช่วง 05:xx ถึงช่วง 23:xx (ตรวจสอบตารางวันที่เดินทาง) จอดทุกสถานี",
+            "en": "First in the 05:00 hour to last in the 23:00 hour (check timetable). Stops at all stations."
+          },
+          "pros": {
+            "ko": [
+              "4,750원으로 가장 저렴",
+              "홍대입구·공덕·디지털미디어시티·김포공항 등 중간역 하차 가능",
+              "티머니 등 교통카드 그대로 사용"
+            ],
+            "th": [
+              "ถูกที่สุด 4,750 วอน",
+              "ลงสถานีกลางทางได้ เช่น ฮงแดกู อกด็อก DMC สนามบินกิมโพ",
+              "ใช้บัตรขนส่ง T-money ได้เลย"
+            ],
+            "en": [
+              "Cheapest at KRW 4,750",
+              "Stop at Hongdae, Gongdeok, DMC, Gimpo Airport and other intermediate stations",
+              "Uses your T-money transit card directly"
+            ]
+          },
+          "cons": {
+            "ko": [
+              "자유석 — 혼잡 시간대 입석 가능",
+              "서울역까지 직통보다 약 16분 더 걸림"
+            ],
+            "th": [
+              "ไม่มีที่นั่งกำหนด — ชั่วโมงเร่งด่วนอาจต้องยืน",
+              "ช้ากว่าขบวนด่วนประมาณ 16 นาทีถึงสถานีโซล"
+            ],
+            "en": [
+              "Open seating — may stand at rush hour",
+              "About 16 minutes slower than Express to Seoul Station"
+            ]
+          },
+          "recommendedFor": {
+            "ko": "홍대·공덕·DMC 숙소, 가성비 여행자",
+            "th": "ที่พักฮงแด/อกด็อก/DMC หรือนักเดินทางงบประหยัด",
+            "en": "Stays in Hongdae, Gongdeok, or DMC; budget travelers"
+          },
+          "tips": {
+            "ko": [
+              "숙소가 홍대·공덕이면 서울역까지 갔다가 되돌아오지 말고 일반열차로 바로 가세요.",
+              "1회용 교통카드 구매 시 보증금 500원 환급 방법을 확인하세요."
+            ],
+            "th": [
+              "ถ้าพักฮงแด/อกด็อก อย่านั่งไปถึงสถานีโซลแล้วย้อนกลับ ใช้ขบวนธรรมดาลงสถานีนั้นได้เลย",
+              "หากใช้บัตรครั้งเดียว อย่าลืมคืนเงินมัดจำ 500 วอน"
+            ],
+            "en": [
+              "If you stay in Hongdae or Gongdeok, get off there instead of riding to Seoul Station and doubling back.",
+              "For single-use cards, remember the KRW 500 deposit refund."
+            ]
+          },
+          "ctaIds": [
+            "airalo-esim"
+          ],
+          "sources": [
+            "s_arex_official",
+            "s_newsis_arex",
+            "s_slowmap_arex"
+          ]
+        },
+        {
+          "id": "icn-airport-limousine",
+          "mode": "airport-bus",
+          "badge": {
+            "ko": "짐 많을 때·환승 없음",
+            "th": "กระเป๋าเยอะ·ไม่ต้องต่อรถ",
+            "en": "Lots of luggage · no transfer"
+          },
+          "name": {
+            "ko": "공항 리무진 버스 (6001·6015·6002·6701·6702·6703 등)",
+            "th": "รถบัสลิมูซีนสนามบิน (6001·6015·6002·6701·6702·6703 ฯลฯ)",
+            "en": "Airport limousine bus (6001, 6015, 6002, 6701, 6702, 6703, etc.)"
+          },
+          "operator": "공항리무진(60xx)·K공항리무진(67xx)",
+          "fare": {
+            "krw": {
+              "min": 17000,
+              "max": 18000
+            },
+            "usd": {
+              "min": 12.66,
+              "max": 13.4
+            },
+            "thb": {
+              "min": 433,
+              "max": 459
+            },
+            "isRange": true,
+            "note": {
+              "ko": "공항리무진 60xx 성인 17,000원 / K공항리무진 67xx 성인 18,000원 · 어린이 12,000원. 노선·운수사별 확인.",
+              "th": "ลิมูซีน 60xx ผู้ใหญ่ 17,000 วอน / K ลิมูซีน 67xx ผู้ใหญ่ 18,000 วอน · เด็ก 12,000 วอน แล้วแต่สาย/ผู้ให้บริการ",
+              "en": "Airport Limousine 60xx adult KRW 17,000 / K Airport Limousine 67xx adult KRW 18,000 · child KRW 12,000. Confirm by route/operator."
+            },
+            "child": 12000
+          },
+          "duration": {
+            "ko": "약 60~80분 · 교통 상황에 따라 90~120분(6001 명동 약 1시간 10~20분)",
+            "th": "ประมาณ 60–80 นาที · ตามสภาพจราจร 90–120 นาที (6001 ถึงมยองดงประมาณ 1 ชม. 10–20 นาที)",
+            "en": "About 60–80 min · 90–120 min in traffic (6001 to Myeongdong about 1 h 10–20 min)"
+          },
+          "schedule": {
+            "ko": "주요 노선: 6001 서울역·명동·동대문 / 6015 명동·공덕·마포 / 6002 홍대·종로·청량리 / 6701 시청·광화문 / 6702 남산·동대문 / 6703 강남·코엑스. 노선별 첫차·막차 확인.",
+            "th": "สายหลัก: 6001 สถานีโซล/มยองดง/ดงแดมุน · 6015 มยองดง/อกด็อก/มาพอ · 6002 ฮงแด/จงโน/ชองรยังจี · 6701 ศาลาว่าการ/ควังฮวามุน · 6702 นัมซาน/ดงแดมุน · 6703 คังนัม/COEX ตรวจเวลาเที่ยวแรก–สุดท้ายของแต่ละสาย",
+            "en": "Main routes: 6001 Seoul Station/Myeongdong/Dongdaemun · 6015 Myeongdong/Gongdeok/Mapo · 6002 Hongdae/Jongno/Cheongnyangni · 6701 City Hall/Gwanghwamun · 6702 Namsan/Dongdaemun · 6703 Gangnam/COEX. Check first/last times per route."
+          },
+          "boarding": {
+            "ko": "T1 1층 승차장(노선별 3~5번 출입구 부근, 예: 6001·6015 5B/5번) · T2 지하 1층 교통센터(예: 6001 29번·6015 28번). T2 출발 노선은 2026-03-05부터 T2 매표소·무인발권기에서 승차권 구매 필수.",
+            "th": "T1 ชั้น 1 สถานีรถบัส (เช่น 6001/6015 5B) · T2 ชั้น B1 ศูนย์คมนาคม (เช่น 6001 ช่อง 29, 6015 ช่อง 28) ตั้งแต่ 2026-03-05 สายที่ออกจาก T2 ต้องซื้อตั๋วที่เคาน์เตอร์/ตู้ T2",
+            "en": "T1 1F bus stops (e.g., 6001/6015 at 5B) · T2 B1 Transportation Center (e.g., 6001 stop 29, 6015 stop 28). Since 2026-03-05, T2-departing routes require a ticket from the T2 counter or kiosk."
+          },
+          "stops": {
+            "ko": [
+              "6001: 동대문·명동·서울역·신용산",
+              "6015: 명동·충정로·공덕·마포",
+              "6002: 청량리·동대문·종로·홍대·합정",
+              "6703: 강남·코엑스",
+              "심야: N6000·N6002·N6701·N6703"
+            ],
+            "th": [
+              "6001: ดงแดมุน มยองดง สถานีโซล ชินยงซาน",
+              "6015: มยองดง ชุงจองโน อกด็อก มาพอ",
+              "6002: ชองรยังจี ดงแดมุน จงโน ฮงแด ฮับจอง",
+              "6703: คังนัม COEX",
+              "กลางคืน: N6000 N6002 N6701 N6703"
+            ],
+            "en": [
+              "6001: Dongdaemun, Myeongdong, Seoul Station, Sinyongsan",
+              "6015: Myeongdong, Chungjeongno, Gongdeok, Mapo",
+              "6002: Cheongnyangni, Dongdaemun, Jongno, Hongdae, Hapjeong",
+              "6703: Gangnam, COEX",
+              "Night: N6000, N6002, N6701, N6703"
+            ]
+          },
+          "pros": {
+            "ko": [
+              "숙소·호텔 근처 정류장 하차 — 환승 없음",
+              "큰 캐리어를 버스 하부 수하물칸에 보관",
+              "좌석이 넓고 편함"
+            ],
+            "th": [
+              "ลงป้ายใกล้ที่พัก/โรงแรม — ไม่ต้องต่อรถ",
+              "กระเป๋าใหญ่เก็บในช่องใต้ท้องรถ",
+              "ที่นั่งกว้างสะดวก"
+            ],
+            "en": [
+              "Stop near your hotel — no transfer",
+              "Large suitcases go in the lower luggage hold",
+              "Wide, comfortable seats"
+            ]
+          },
+          "cons": {
+            "ko": [
+              "도로 정체에 취약 — 출퇴근·금요일 저녁 90~120분",
+              "T2 출발은 매표소·무인발권기에서 표를 먼저 사야 함",
+              "노선마다 정류장이 달라 숙소 주소와 대조 필요"
+            ],
+            "th": [
+              "ขึ้นกับรถติด — ชั่วโมงเร่งด่วน/ศุกร์เย็น 90–120 นาที",
+              "ขาออกจาก T2 ต้องซื้อตั๋วก่อนที่เคาน์เตอร์/ตู้",
+              "แต่ละสายจอดต่างกัน ต้องเทียบกับที่อยู่ที่พัก"
+            ],
+            "en": [
+              "Traffic can make it 90–120 min at rush hour or Friday evening",
+              "T2 departures need a ticket from the counter/kiosk first",
+              "Stops differ by route — compare with your hotel address"
+            ]
+          },
+          "recommendedFor": {
+            "ko": "캐리어가 많은 가족·단체, 환승 없이 호텔 앞까지 가고 싶을 때",
+            "th": "ครอบครัว/กลุ่มที่มีกระเป๋าเยอะ อยากไปถึงหน้าโรงแรมโดยไม่ต่อรถ",
+            "en": "Families or groups with luggage; travelers who want a no-transfer ride to the hotel area"
+          },
+          "tips": {
+            "ko": [
+              "짐이 많으면 AREX 직통보다 리무진이 편하지만, 시간이 빠듯하면 도로 정체를 감안하세요.",
+              "온라인(Klook)으로 예매하면 QR로 교환하는 상품이 있어요.",
+              "심야 도착이면 N시리즈(서울역·강남·홍대 등) 시간표를 확인하세요."
+            ],
+            "th": [
+              "กระเป๋าเยอะลิมูซีนสะดวกกว่า AREX ด่วน แต่ถ้าเวลากระชั้นต้องเผื่อรถติด",
+              "จองผ่าน Klook มีสินค้าแลกด้วย QR",
+              "ถ้าถึงดึกให้ตรวจสอบเวลาเที่ยวกลางคืน N6000/N6002/N6701/N6703"
+            ],
+            "en": [
+              "With lots of luggage the limousine is easier than AREX Express, but allow for traffic if your schedule is tight.",
+              "Klook tickets include QR-exchange products.",
+              "For late arrivals, check the N-series night schedules (Seoul Station, Gangnam, Hongdae, etc.)."
+            ]
+          },
+          "ctaIds": [
+            "klook-icn-bus",
+            "trip-icn-transfer"
+          ],
+          "sources": [
+            "s_airportlimousine",
+            "s_airport_bus_2026",
+            "s_visitseoul_airport",
+            "s_innerkorea_bus"
+          ]
+        },
+        {
+          "id": "icn-taxi-standard",
+          "mode": "taxi",
+          "badge": {
+            "ko": "문 앞까지·24시간",
+            "th": "ถึงหน้าประตู·24 ชม.",
+            "en": "Door to door · 24h"
+          },
+          "name": {
+            "ko": "일반(중형) 택시 — 미터기",
+            "th": "แท็กซี่ทั่วไป (ขนาดกลาง) — ใช้มิเตอร์",
+            "en": "Standard (mid-size) taxi — metered"
+          },
+          "operator": "서울·인천·경기 일반택시",
+          "fare": {
+            "krw": {
+              "min": 60000,
+              "max": 80000
+            },
+            "usd": {
+              "min": 44.68,
+              "max": 59.58
+            },
+            "thb": {
+              "min": 1529,
+              "max": 2038
+            },
+            "isRange": true,
+            "note": {
+              "ko": "미터 요금 추정(통행료 별도: 영종대교 인천공항 영업소 소형 3,200원). 교통·심야 할증에 따라 달라지며, 공항 공식 예상 요금표가 아닌 참고 범위입니다. Trip.com 안내 일반택시 약 80,000원·약 1시간.",
+              "th": "ค่ามิเตอร์ประมาณ (ค่าทางด่วนแยก: สะพานยองจง ด่านสนามบินอินชอน รถเล็ก 3,200 วอน) ขึ้นกับรถติดและส่วนเพิ่มกลางคืน เป็นช่วงอ้างอิง ไม่ใช่ราคาทางการของสนามบิน Trip.com ระบุแท็กซี่ทั่วไปประมาณ 80,000 วอน/1 ชม.",
+              "en": "Estimated metered fare (toll extra: Yeongjong Bridge, Incheon Airport toll gate, small car KRW 3,200). Varies with traffic and night surcharge; this is a reference range, not an official airport quote. Trip.com lists a standard taxi at about KRW 80,000 / 1 hour."
+            }
+          },
+          "duration": {
+            "ko": "약 60~90분(교통 상황에 따라)",
+            "th": "ประมาณ 60–90 นาที (ตามการจราจร)",
+            "en": "About 60–90 min (traffic dependent)"
+          },
+          "night": {
+            "ko": "심야할증(서울 일반택시): 22:00~23:00 +20%, 23:00~02:00 +40%, 02:00~04:00 +20% (인천공항 공식 안내). 기본요금 1.6km 4,800원, 131m당 100원.",
+            "th": "ส่วนเพิ่มกลางคืน (แท็กซี่โซล): 22:00–23:00 +20%, 23:00–02:00 +40%, 02:00–04:00 +20% (ข้อมูลสนามบินอินชอน) ค่าเริ่มต้น 1.6 กม. 4,800 วอน, 131 ม. ต่อ 100 วอน",
+            "en": "Night surcharge (Seoul standard taxi): 22:00–23:00 +20%, 23:00–02:00 +40%, 02:00–04:00 +20% (Incheon Airport official). Base KRW 4,800 for 1.6 km, KRW 100 per 131 m."
+          },
+          "boarding": {
+            "ko": "T1 5C·6C·6D / T2 7C 일반택시 승차장. 불법 콜밴 호객을 피하고 지정 승차장에서 탑승하세요.",
+            "th": "สถานีแท็กซี่ T1 5C·6C·6D / T2 7C หลีกเลี่ยงการชักชวนของรถตู้เถื่อน ขึ้นที่สถานีทางการเท่านั้น",
+            "en": "T1 5C, 6C, 6D / T2 7C standard taxi stops. Avoid illegal van touts; use the official taxi stand."
+          },
+          "pros": {
+            "ko": [
+              "문 앞까지 바로 이동, 24시간",
+              "3~4인 일행이면 1인당 부담이 작아짐",
+              "짐이 많거나 아이 동반 시 편함"
+            ],
+            "th": [
+              "ไปถึงหน้าประตู 24 ชั่วโมง",
+              "ไปกัน 3–4 คนจะตกคนละไม่มาก",
+              "กระเป๋าเยอะหรือมากับเด็กสะดวก"
+            ],
+            "en": [
+              "Door-to-door, 24 hours",
+              "Good value per person for groups of 3–4",
+              "Convenient with lots of luggage or kids"
+            ]
+          },
+          "cons": {
+            "ko": [
+              "정체 시 시간·요금 증가",
+              "통행료 별도",
+              "심야 할증 최대 40%"
+            ],
+            "th": [
+              "รถติดทำให้เวลา/ค่าโดยสารเพิ่ม",
+              "ค่าทางด่วนแยก",
+              "ส่วนเพิ่มกลางคืนสูงสุด 40%"
+            ],
+            "en": [
+              "Traffic adds time and fare",
+              "Toll is extra",
+              "Night surcharge up to 40%"
+            ]
+          },
+          "recommendedFor": {
+            "ko": "심야 도착, 3~4인 일행, 큰 캐리어 여러 개",
+            "th": "เที่ยวบินดึก กลุ่ม 3–4 คน กระเป๋าใหญ่หลายใบ",
+            "en": "Late-night arrival, groups of 3–4, several large suitcases"
+          },
+          "tips": {
+            "ko": [
+              "공식 승차장이 아닌 곳에서 호객하는 기사는 이용하지 마세요.",
+              "카드 결제 여부와 통행료 포함 여부를 출발 전에 확인하세요."
+            ],
+            "th": [
+              "อย่าขึ้นรถที่ชักชวนนอกสถานีทางการ",
+              "ถามก่อนออกรถว่ารับบัตรเครดิตไหมและค่าทางด่วนรวมหรือยัง"
+            ],
+            "en": [
+              "Do not take rides from touts outside the official stand.",
+              "Confirm card payment and whether the toll is included before departure."
+            ]
+          },
+          "ctaIds": [
+            "trip-icn-transfer"
+          ],
+          "sources": [
+            "s_icn_taxi",
+            "s_seoul_taxi_fare",
+            "s_trip_icn_city"
+          ]
+        },
+        {
+          "id": "icn-taxi-international",
+          "mode": "taxi",
+          "badge": {
+            "ko": "외국인 전용·정액",
+            "th": "สำหรับชาวต่างชาติ·เหมา",
+            "en": "Foreigner-only · fixed fare"
+          },
+          "name": {
+            "ko": "인터내셔널택시(외국인 전용) — 인천공항↔서울 구간 정액",
+            "th": "แท็กซี่อินเตอร์เนชันแนล (สำหรับชาวต่างชาติ) — ค่าโดยสารเหมา ICN↔โซล",
+            "en": "International Taxi (foreigner-only) — fixed ICN↔Seoul fare"
+          },
+          "operator": "서울시 공식 지정 인터내셔널택시 (1644-2255)",
+          "fare": null,
+          "fareTable": [
+            {
+              "zone": "A",
+              "districts": "강서구 (김포공항 포함)",
+              "medium": {
+                "krw": 70000,
+                "usd": 52.13,
+                "thb": 1784
+              },
+              "large": {
+                "krw": 100000,
+                "usd": 74.47,
+                "thb": 2548
+              }
+            },
+            {
+              "zone": "B",
+              "districts": "양천·구로·영등포·마포·은평·서대문",
+              "medium": {
+                "krw": 75000,
+                "usd": 55.85,
+                "thb": 1911
+              },
+              "large": {
+                "krw": 110000,
+                "usd": 81.92,
+                "thb": 2803
+              }
+            },
+            {
+              "zone": "C",
+              "districts": "금천·관악·동작·용산·중·종로",
+              "medium": {
+                "krw": 85000,
+                "usd": 63.3,
+                "thb": 2166
+              },
+              "large": {
+                "krw": 120000,
+                "usd": 89.36,
+                "thb": 3058
+              }
+            },
+            {
+              "zone": "D",
+              "districts": "서초·강남·성동·동대문·성북·강북",
+              "medium": {
+                "krw": 90000,
+                "usd": 67.02,
+                "thb": 2293
+              },
+              "large": {
+                "krw": 130000,
+                "usd": 96.81,
+                "thb": 3312
+              }
+            },
+            {
+              "zone": "E",
+              "districts": "송파·강동·광진·중랑·노원·도봉",
+              "medium": {
+                "krw": 95000,
+                "usd": 70.75,
+                "thb": 2421
+              },
+              "large": {
+                "krw": 140000,
+                "usd": 104.3,
+                "thb": 3567
+              }
+            }
+          ],
+          "fareNote": {
+            "ko": "서울시 구간요금제(통행료 포함, 차량 1대 편도). 중형 70,000~95,000원 / 대형·모범 100,000~140,000원. A~E 지역은 서울시 공식 표 기준. 서울 밖·시내 미터 운행은 별도 할증(외국인 +20% 등).",
+            "th": "อัตราเหมาตามโซนกรุงโซล (รวมค่าทางด่วน ต่อคัน เที่ยวเดียว) ขนาดกลาง 70,000–95,000 วอน / ใหญ่-โมบอม 100,000–140,000 วอน โซน A–E ตามตารางทางการของกรุงโซล นอกโซล/ใช้มิเตอร์ในเมืองมีส่วนเพิ่ม (ต่างชาติ +20% ฯลฯ)",
+            "en": "Seoul zone flat fare (toll included, per vehicle one-way). Medium KRW 70,000–95,000 / large-mobeom KRW 100,000–140,000. Zones A–E from the official Seoul table. Trips outside Seoul or city meter trips have extra surcharges (foreigner +20%, etc.)."
+          },
+          "duration": {
+            "ko": "약 60~90분(교통 상황에 따라)",
+            "th": "ประมาณ 60–90 นาที (ตามการจราจร)",
+            "en": "About 60–90 min (traffic dependent)"
+          },
+          "boarding": {
+            "ko": "T1 4C / T2 3C 인터내셔널·스마트 택시 승차장. 외국어(영어·중국어·일본어) 서비스 공식 지정.",
+            "th": "สถานี T1 4C / T2 3C (อินเตอร์เนชันแนล/สมาร์ทแท็กซี่) เจ้าหน้าที่รองรับภาษาอังกฤษ จีน ญี่ปุ่น",
+            "en": "T1 4C / T2 3C International & Smart Taxi stops. Official service with English, Chinese, and Japanese support."
+          },
+          "pros": {
+            "ko": [
+              "정액(통행료 포함)이라 요금 예측 가능",
+              "외국어 가능 기사 배정",
+              "T1·T2 공식 승차장 운영"
+            ],
+            "th": [
+              "เหมารวมค่าทางด่วน คาดค่าใช้จ่ายได้",
+              "มีคนขับที่สื่อสารภาษาอังกฤษ/จีน/ญี่ปุ่นได้",
+              "มีสถานีทางการทั้ง T1 และ T2"
+            ],
+            "en": [
+              "Fixed fare including toll — predictable",
+              "Drivers with foreign-language support",
+              "Official stands at both T1 and T2"
+            ]
+          },
+          "cons": {
+            "ko": [
+              "일반 미터 택시보다 비쌀 수 있음",
+              "외국인 전용이라 내국인 동행 시 이용 조건 확인 필요"
+            ],
+            "th": [
+              "อาจแพงกว่าแท็กซี่มิเตอร์ทั่วไป",
+              "เป็นบริการสำหรับชาวต่างชาติ หากมีคนเกาหลีร่วมทางให้ตรวจเงื่อนไข"
+            ],
+            "en": [
+              "May cost more than a metered taxi",
+              "Foreigner-only; check conditions if traveling with a Korean resident"
+            ]
+          },
+          "recommendedFor": {
+            "ko": "요금을 미리 확정하고 싶은 가족·소그룹, 외국어 소통이 필요한 여행자",
+            "th": "ครอบครัว/กลุ่มเล็กที่อยากรู้ค่าโดยสารแน่นอน และต้องการสื่อสารภาษาต่างประเทศ",
+            "en": "Families or small groups who want a fixed price and language support"
+          },
+          "tips": {
+            "ko": [
+              "예약·문의 1644-2255 또는 공식 사이트(intltaxi.co.kr)에서 현재 요금 확인.",
+              "서울 밖(경기·인천 외 지역)은 미터·할증이 붙으므로 탑승 전 확인."
+            ],
+            "th": [
+              "สอบถาม/จอง 1644-2255 หรือเว็บทางการ intltaxi.co.kr เพื่อตรวจราคาปัจจุบัน",
+              "นอกโซลมีมิเตอร์/ส่วนเพิ่ม ตรวจก่อนขึ้นรถ"
+            ],
+            "en": [
+              "Call 1644-2255 or check intltaxi.co.kr for current fares.",
+              "Outside Seoul, metered fares/surcharges apply — confirm before boarding."
+            ]
+          },
+          "ctaIds": [
+            "trip-icn-transfer",
+            "klook-icn-private"
+          ],
+          "sources": [
+            "s_seoul_taxi_fare",
+            "s_icn_taxi",
+            "s_intltaxi"
+          ]
+        },
+        {
+          "id": "icn-arex-ktx",
+          "mode": "rail-transfer",
+          "badge": {
+            "ko": "지방 KTX 연계",
+            "th": "ต่อ KTX ต่างจังหวัด",
+            "en": "KTX connection for other cities"
+          },
+          "name": {
+            "ko": "AREX + KTX 연계 (서울역 환승)",
+            "th": "AREX + KTX (เปลี่ยนที่สถานีโซล)",
+            "en": "AREX + KTX transfer at Seoul Station"
+          },
+          "operator": "AREX + KORAIL KTX",
+          "fare": null,
+          "fareNote": {
+            "ko": "인천공항에 KTX 직통 승강장은 없습니다. AREX(직통 13,000원/일반 4,750원)로 서울역까지 간 뒤 서울역 KTX 승강장으로 환승합니다. KTX 운임은 노선·열차 등급별로 코레일에서 확인하세요. 공항버스 6004·6014는 광명KTX역 연계(지방 KTX 이용 시 대안).",
+            "th": "ไม่มีสถานี KTX โดยตรงที่สนามบินอินชอน ใช้ AREX (ด่วน 13,000 / ธรรมดา 4,750 วอน) ไปสถานีโซล แล้วเปลี่ยนไปชานชาลา KTX ค่า KTX ตรวจที่ KORAIL ตามสาย/ชั้นรถ รถบัส 6004/6014 ต่อไปสถานีควังมยอง KTX เป็นอีกทางเลือก",
+            "en": "There is no direct KTX platform at Incheon Airport. Take AREX (Express KRW 13,000 / All-stop KRW 4,750) to Seoul Station, then transfer to the KTX platforms. Check KORAIL for KTX fares by route and class. Airport buses 6004 and 6014 connect to Gwangmyeong KTX Station as an alternative."
+          },
+          "duration": {
+            "ko": "서울역 환승 포함 부산행 약 3시간 30분~4시간대(AREX 43분 + 환승 + KTX 약 2시간대)",
+            "th": "ไปปูซานประมาณ 3 ชม. 30 นาที–4 ชม. รวมเปลี่ยนที่สถานีโซล (AREX 43 นาที + เปลี่ยน + KTX ประมาณ 2 ชม.)",
+            "en": "About 3 h 30 min–4 h to Busan including the Seoul Station transfer (AREX 43 min + transfer + KTX about 2 h)"
+          },
+          "pros": {
+            "ko": [
+              "부산·대구·광주 등 지방 도시로 갈 때 서울역에서 한 번에 환승",
+              "시간이 정확한 철도 중심"
+            ],
+            "th": [
+              "ไปต่างจังหวัด เช่น ปูซาน แดกู กวางจู เปลี่ยนต่อเดียวที่สถานีโซล",
+              "เวลาแน่นอน ใช้รถไฟเป็นหลัก"
+            ],
+            "en": [
+              "One transfer at Seoul Station for Busan, Daegu, Gwangju, and other cities",
+              "Time-reliable rail connection"
+            ]
+          },
+          "cons": {
+            "ko": [
+              "공항발 KTX 직통 없음 — 수하물 들고 서울역 환승",
+              "KTX 별도 예매·운임 필요"
+            ],
+            "th": [
+              "ไม่มี KTX จากสนามบินโดยตรง ต้องลากกระเป๋าเปลี่ยนที่สถานีโซล",
+              "ต้องจอง/จ่ายค่า KTX แยก"
+            ],
+            "en": [
+              "No direct KTX from the airport — transfer with luggage at Seoul Station",
+              "Separate KTX booking and fare required"
+            ]
+          },
+          "recommendedFor": {
+            "ko": "서울을 거쳐 지방 도시로 바로 이동하는 여행자",
+            "th": "ผู้ที่เดินทางต่อจากโซลไปต่างจังหวัดทันที",
+            "en": "Travelers heading straight from the airport to other Korean cities"
+          },
+          "tips": {
+            "ko": [
+              "서울역 KTX 승강장은 AREX 승강장에서 이동 거리가 있으니 환승 여유 20~30분을 두세요.",
+              "AREX 직통은 서울역 도착 후 KTX 표와 별도로 AREX 승차권이 필요합니다."
+            ],
+            "th": [
+              "ชานชาลา KTX ที่สถานีโซลต้องเดินพอสมควรจาก AREX เผื่อเวลาเปลี่ยน 20–30 นาที",
+              "AREX ด่วนต้องมีตั๋ว AREX แยกจากตั๋ว KTX"
+            ],
+            "en": [
+              "Allow 20–30 minutes to transfer from the AREX platforms to the KTX platforms at Seoul Station.",
+              "AREX Express requires its own ticket, separate from your KTX ticket."
+            ]
+          },
+          "ctaIds": [
+            "trip-icn-transfer",
+            "airalo-esim"
+          ],
+          "sources": [
+            "s_arex_official",
+            "s_visitseoul_airport",
+            "s_airportlimousine"
+          ]
+        }
+      ],
+      "routeTips": {
+        "ko": [
+          "공항 도착 후 입국심사·수하물 수령에 30~90분이 걸릴 수 있어 버스·KTX 예약 시 1~2시간 여유를 두세요.",
+          "AREX 막차 이후(22:48 T1·22:40 T2 출발 기준) 도착하면 심야 리무진(N6000·N6002·N6701·N6703)이나 택시를 이용하세요.",
+          "T1↔T2는 별도 건물(셔틀 필요)이니 항공권 터미널을 먼저 확인하세요."
+        ],
+        "th": [
+          "หลังลงเครื่อง ขั้นตอนเข้าเมือง+รับกระเป๋าอาจใช้ 30–90 นาที เผื่อเวลา 1–2 ชม. ก่อนจองรถบัส/KTX",
+          "ถ้าถึงหลังเที่ยวสุดท้าย AREX (T1 22:48/T2 22:40) ให้ใช้รถบัสกลางคืน N6000/N6002/N6701/N6703 หรือแท็กซี่",
+          "T1 กับ T2 เป็นคนละอาคาร (มีรถรับส่ง) ตรวจอาคารตามตั๋วก่อน"
+        ],
+        "en": [
+          "Immigration and baggage can take 30–90 min — allow 1–2 hours before booking a bus or KTX.",
+          "If you arrive after the last AREX (T1 22:48 / T2 22:40), take a night bus (N6000, N6002, N6701, N6703) or a taxi.",
+          "T1 and T2 are separate buildings (shuttle needed) — check your terminal first."
+        ]
+      },
+      "sources": [
+        "s_arex_official",
+        "s_visitseoul_airport",
+        "s_icn_taxi",
+        "s_seoul_taxi_fare",
+        "s_airportlimousine"
+      ]
+    },
+    {
+      "id": "pus-seomyeon",
+      "airport": {
+        "code": "PUS",
+        "name": {
+          "ko": "김해국제공항",
+          "th": "สนามบินนานาชาติกิมแฮ",
+          "en": "Gimhae International Airport"
+        },
+        "iata": "PUS"
+      },
+      "destination": {
+        "id": "seomyeon",
+        "name": {
+          "ko": "부산 서면·부전",
+          "th": "ซอมยอน·บูจอน ปูซาน",
+          "en": "Seomyeon & Bujeon, Busan"
+        }
+      },
+      "title": {
+        "ko": "김해공항(PUS) → 부산 서면·부전 교통 비교",
+        "th": "กิมแฮ (PUS) → ซอมยอน/บูจอน ปูซาน: เปรียบเทียบการเดินทาง",
+        "en": "Gimhae Airport (PUS) → Seomyeon/Bujeon, Busan: transport comparison"
+      },
+      "headline": {
+        "ko": "서면·부전 직행은 공항리무진 2(6,000원·50분), 최저가는 경전철+2호선(1,800원·30~40분), 3~4인이면 택시(약 18,000원·45분)가 편합니다.",
+        "th": "ไปซอมยอน/บูจอนตรงๆ ใช้ลิมูซีน 2 (6,000 วอน 50 นาที); ถูกสุดรถไฟฟ้าเบา+สาย 2 (1,800 วอน 30–40 นาที); กลุ่ม 3–4 คนใช้แท็กซี่ (ประมาณ 18,000 วอน 45 นาที) สะดวก",
+        "en": "Direct to Seomyeon/Bujeon: Airport Limousine 2 (KRW 6,000, 50 min); cheapest: light rail + Line 2 (KRW 1,800, 30–40 min); 3–4 people: taxi (about KRW 18,000, 45 min)."
+      },
+      "bestFor": {
+        "ko": "부산 서면 숙소, 부산 도심·서부산 이동",
+        "th": "ที่พักซอมยอน เมืองชั้นใน/ปูซานตะวันตก",
+        "en": "Seomyeon stays and central/west Busan"
+      },
+      "cards": [
+        {
+          "id": "pus-bus2-seomyeon",
+          "mode": "airport-bus",
+          "badge": {
+            "ko": "서면 직행·저렴",
+            "th": "ตรงซอมยอน·ถูก",
+            "en": "Direct to Seomyeon · cheap"
+          },
+          "name": {
+            "ko": "공항리무진 2 (서면·부전)",
+            "th": "รถบัสลิมูซีนสนามบิน 2 (ซอมยอน·บูจอน)",
+            "en": "Airport Limousine 2 (Seomyeon · Bujeon)"
+          },
+          "operator": "경남고속뉴부산관광 (070-4620-2727)",
+          "fare": {
+            "krw": 6000,
+            "usd": 4.47,
+            "thb": 153,
+            "child": {
+              "krw": 3000,
+              "usd": 2.23,
+              "thb": 76
+            },
+            "note": {
+              "ko": "성인 6,000원 · 청소년 4,800원 · 어린이 3,000원. 2026-01-05 개편으로 7,500원→6,000원 인하. 현금 불가(버스타고 앱 예매 또는 카드).",
+              "th": "ผู้ใหญ่ 6,000 วอน · เยาวชน 4,800 วอน · เด็ก 3,000 วอน ลดจาก 7,500 เป็น 6,000 วอนตั้งแต่ 2026-01-05 ไม่รับเงินสด (จองผ่านแอป Bus Tago หรือบัตร)",
+              "en": "Adult KRW 6,000 · youth KRW 4,800 · child KRW 3,000. Cut from KRW 7,500 to 6,000 on 2026-01-05. No cash (book on the Bus Tago app or pay by card)."
+            }
+          },
+          "duration": {
+            "ko": "약 50분 (15.7km)",
+            "th": "ประมาณ 50 นาที (15.7 กม.)",
+            "en": "About 50 min (15.7 km)"
+          },
+          "schedule": {
+            "ko": "공항 국제선 07:20~21:30 (하루 12회, 60~80분 간격) · 부전 출발 06:00~20:00. 국내선은 국제선 출발 5분 뒤.",
+            "th": "สนามบินขาเข้า 07:20–21:30 (12 เที่ยว/วัน ทุก 60–80 นาที) · ออกจากบูจอน 06:00–20:00 สายในประเทศออกหลังระหว่างประเทศ 5 นาที",
+            "en": "Airport international terminal 07:20–21:30 (12 trips/day, every 60–80 min) · from Bujeon 06:00–20:00. Domestic terminal departs 5 min after international."
+          },
+          "boarding": {
+            "ko": "김해공항 국제선·국내선 1층 3번 승차장(국내선 4번 게이트 앞 매표소).",
+            "th": "สนามบินกิมแฮ ประตู 3 ชั้น 1 (ระหว่างประเทศ/ในประเทศ) · เคาน์เตอร์ตั๋วหน้าเกต 4 อาคารในประเทศ",
+            "en": "Gimhae Airport 1F stop 3 (international/domestic); ticket booth in front of Gate 4 in the domestic terminal."
+          },
+          "stops": {
+            "ko": [
+              "김해공항 국제선 → 국내선 → 주례역 → 동의대역 → 서면역(롯데백화점) → 부전시장 → 부전역"
+            ],
+            "th": [
+              "สนามบินกิมแฮ ระหว่างประเทศ → ในประเทศ → สถานีจูรเย → สถานีดงอึยแด → สถานีซอมยอน (ห้างลอตเต้) → ตลาดบูจอน → สถานีบูจอน"
+            ],
+            "en": [
+              "Gimhae Airport Intl → Domestic → Jurye Station → Dong-eui Univ. Station → Seomyeon Station (Lotte Dept. Store) → Bujeon Market → Bujeon Station"
+            ]
+          },
+          "pros": {
+            "ko": [
+              "서면 중심가까지 환승 없이 직행",
+              "6,000원으로 저렴",
+              "수하물 1인 2개·30kg까지 무료"
+            ],
+            "th": [
+              "ตรงถึงใจกลางซอมยอนไม่ต้องต่อรถ",
+              "ถูก เพียง 6,000 วอน",
+              "กระเป๋า 2 ใบ/คน รวมไม่เกิน 30 กก. ฟรี"
+            ],
+            "en": [
+              "Direct to central Seomyeon without transfer",
+              "Cheap at KRW 6,000",
+              "Two luggage pieces per person up to 30 kg free"
+            ]
+          },
+          "cons": {
+            "ko": [
+              "배차 60~80분으로 길어 한 대 놓치면 오래 기다림",
+              "도로 정체 시 지연",
+              "무료 환승 불가, 현금 불가"
+            ],
+            "th": [
+              "รอบห่าง 60–80 นาที ถ้าพลาดต้องรอนาน",
+              "รถติดอาจล่าช้า",
+              "ไม่มีการต่อรถฟรี และไม่รับเงินสด"
+            ],
+            "en": [
+              "60–80 min headway — miss one and you wait long",
+              "Delays in traffic",
+              "No free transfers; no cash"
+            ]
+          },
+          "recommendedFor": {
+            "ko": "서면·부전 숙소, 가성비 여행자",
+            "th": "ที่พักซอมยอน/บูจอน นักเดินทางประหยัด",
+            "en": "Stays in Seomyeon or Bujeon; budget travelers"
+          },
+          "tips": {
+            "ko": [
+              "버스타고 앱으로 QR 예매를 하면 만석이어도 탑승 가능성이 높습니다(자율좌석제).",
+              "공항 출발 막차 21:30 — 늦은 도착이면 경전철·택시를 준비하세요."
+            ],
+            "th": [
+              "จอง QR ผ่านแอป Bus Tago ช่วยให้ได้ขึ้นรถแม้เต็ม (ที่นั่งไม่กำหนด)",
+              "เที่ยวสุดท้ายจากสนามบิน 21:30 ถ้าถึงช้าตรวจรถไฟฟ้าเบา/แท็กซี่"
+            ],
+            "en": [
+              "Book a QR ticket on the Bus Tago app — seats are unassigned and booking helps when full.",
+              "Last airport departure is 21:30; for late arrivals check the light rail or a taxi."
+            ]
+          },
+          "ctaIds": [
+            "klook-pus-private",
+            "trip-pus-transfer"
+          ],
+          "sources": [
+            "s_gimhae_limousine",
+            "s_busan_limousine_update",
+            "s_make2t_gimhae"
+          ]
+        },
+        {
+          "id": "pus-lightrail-seomyeon",
+          "mode": "light-rail+subway",
+          "badge": {
+            "ko": "최저가·정시성",
+            "th": "ถูกที่สุด·ตรงเวลา",
+            "en": "Cheapest · punctual"
+          },
+          "name": {
+            "ko": "부산김해경전철 + 도시철도 2호선 (공항역→사상→서면)",
+            "th": "รถไฟฟ้าเบาปูซาน–กิมแฮ + รถไฟใต้ดินสาย 2 (สถานีสนามบิน→ซาซัง→ซอมยอน)",
+            "en": "Busan–Gimhae Light Rail + subway Line 2 (Airport → Sasang → Seomyeon)"
+          },
+          "operator": "부산김해경전철·부산교통공사",
+          "fare": {
+            "krw": 1800,
+            "usd": 1.34,
+            "thb": 46,
+            "note": {
+              "ko": "교통카드 기준 약 1,800원(공항역→사상 경전철 1,600원+2호선 환승). 1회용 승차권은 별도 구입.",
+              "th": "บัตรขนส่งประมาณ 1,800 วอน (รถไฟฟ้าเบา สนามบิน→ซาซัง 1,600 วอน + เปลี่ยนสาย 2) ตั๋วครั้งเดียวซื้อแยก",
+              "en": "About KRW 1,800 with a transit card (light rail Airport→Sasang KRW 1,600 + Line 2 transfer). Single-use tickets are separate."
+            }
+          },
+          "duration": {
+            "ko": "약 30~40분 (공항역→사상 약 7분 + 2호선)",
+            "th": "ประมาณ 30–40 นาที (สนามบิน→ซาซัง 7 นาที + สาย 2)",
+            "en": "About 30–40 min (Airport→Sasang about 7 min + Line 2)"
+          },
+          "schedule": {
+            "ko": "공항역 사상행 첫차 05:31~05:33 · 막차 24:07~00:10(자료별 차이). 사상에서 2호선 막차 환승 시간 확인.",
+            "th": "สถานีสนามบินขาซัง เที่ยวแรก 05:31–05:33 · เที่ยวสุดท้าย 24:07–00:10 (ต่างกันตามแหล่งข้อมูล) ตรวจเที่ยวสุดท้ายสาย 2 ที่ซาซัง",
+            "en": "Airport→Sasang first 05:31–05:33 · last 24:07–00:10 (sources differ slightly). Check the last Line 2 connection at Sasang."
+          },
+          "boarding": {
+            "ko": "김해공항 국제선 3번 출입구 횡단보도 건너 오른쪽 약 30m(국내선 1번 출입구 앞). 공항역에서 사상행 승차.",
+            "th": "สนามบินกิมแฮ ทางออก 3 ข้ามทางม้าลายเลี้ยวขวาประมาณ 30 ม. (ในประเทศหน้าexit 1) ขึ้นขบวนไปซาซังที่สถานีสนามบิน",
+            "en": "Gimhae Airport international exit 3, cross the crosswalk and go about 30 m right (domestic: in front of exit 1). Take the Sasang-bound train at Airport Station."
+          },
+          "pros": {
+            "ko": [
+              "1,800원으로 가장 저렴",
+              "교통 정체 영향 없음",
+              "환승 1회로 서면 도착"
+            ],
+            "th": [
+              "ถูกที่สุด 1,800 วอน",
+              "ไม่ขึ้นกับรถติด",
+              "เปลี่ยนสายครั้งเดียวถึงซอมยอน"
+            ],
+            "en": [
+              "Cheapest at KRW 1,800",
+              "Not affected by traffic",
+              "One transfer to Seomyeon"
+            ]
+          },
+          "cons": {
+            "ko": [
+              "사상역에서 짐 들고 환승",
+              "막차 이후에는 택시",
+              "교통카드 필요(환승 30분 이내)"
+            ],
+            "th": [
+              "ต้องถือกระเป๋าเปลี่ยนที่ซาซัง",
+              "หลังเที่ยวสุดท้ายต้องใช้แท็กซี่",
+              "ต้องใช้บัตรขนส่ง (เปลี่ยนภายใน 30 นาที)"
+            ],
+            "en": [
+              "Transfer with luggage at Sasang",
+              "Taxi needed after the last train",
+              "Needs a transit card (transfer within 30 min)"
+            ]
+          },
+          "recommendedFor": {
+            "ko": "혼자 여행, 교통비를 아끼고 시간을 예측하고 싶을 때",
+            "th": "เดินทางคนเดียว ประหยัดค่าเดินทาง และต้องการเวลาที่แน่นอน",
+            "en": "Solo travelers, budget-minded travelers who want predictable timing"
+          },
+          "tips": {
+            "ko": [
+              "교통카드는 공항 편의점·자판기에서 구매·충전.",
+              "부산 도심 환승은 하차 후 30분 이내 같은 카드로 태그해야 할인·환승 적용."
+            ],
+            "th": [
+              "ซื้อ/เติมบัตรขนส่งที่ร้านสะดวกซื้อ/ตู้ในสนามบิน",
+              "เปลี่ยนสายในปูซานต้องแตะบัตรเดียวกันภายใน 30 นาทีหลังลงรถ"
+            ],
+            "en": [
+              "Buy and top up a transit card at airport convenience stores or machines.",
+              "In Busan, tap the same card within 30 minutes of alighting to get the transfer fare."
+            ]
+          },
+          "ctaIds": [
+            "airalo-esim"
+          ],
+          "sources": [
+            "s_bglrt_fare",
+            "s_gimhae_lightrail",
+            "s_humetro_route"
+          ]
+        },
+        {
+          "id": "pus-taxi-standard-seomyeon",
+          "mode": "taxi",
+          "badge": {
+            "ko": "문 앞까지",
+            "th": "ถึงหน้าประตู",
+            "en": "Door to door"
+          },
+          "name": {
+            "ko": "일반(중형) 택시 — 미터기",
+            "th": "แท็กซี่ทั่วไป (ขนาดกลาง) — ใช้มิเตอร์",
+            "en": "Standard (mid-size) taxi — metered"
+          },
+          "operator": "부산 일반택시",
+          "fare": {
+            "krw": 18000,
+            "usd": 13.4,
+            "thb": 459,
+            "note": {
+              "ko": "공항 공식 예상 요금(서면 롯데호텔 기준, 45분). 실제는 미터·교통·심야 할증에 따라 달라짐.",
+              "th": "ราคาประมาณทางการของสนามบิน (ถึงโรงแรมลอตเต้ ซอมยอน 45 นาที) จริงขึ้นกับมิเตอร์/รถติด/ส่วนเพิ่มกลางคืน",
+              "en": "Airport-published estimate (Seomyeon Lotte Hotel, 45 min). Actual fares vary with meter, traffic, and night surcharge."
+            }
+          },
+          "duration": {
+            "ko": "약 45분",
+            "th": "ประมาณ 45 นาที",
+            "en": "About 45 min"
+          },
+          "night": {
+            "ko": "심야 할증(일반택시): 23:00~24:00 +20%, 00:00~02:00 +30%, 02:00~04:00 +20%. 기본요금 2km 4,800원, 132m/33초당 100원. 사업구역 밖 30% 할증.",
+            "th": "ส่วนเพิ่มกลางคืน: 23:00–24:00 +20%, 00:00–02:00 +30%, 02:00–04:00 +20% ค่าเริ่มต้น 2 กม. 4,800 วอน, 132 ม./33 วิ ต่อ 100 วอน นอกเขต +30%",
+            "en": "Night surcharge: 23:00–24:00 +20%, 00:00–02:00 +30%, 02:00–04:00 +20%. Base KRW 4,800 for 2 km, KRW 100 per 132 m/33 sec. Outside the business zone +30%."
+          },
+          "boarding": {
+            "ko": "김해공항 국내선 4번 게이트 건너편 택시 승차장.",
+            "th": "สถานีแท็กซี่ตรงข้ามประตู 4 อาคารในประเทศ สนามบินกิมแฮ",
+            "en": "Gimhae Airport taxi stand across from Gate 4 of the domestic terminal."
+          },
+          "pros": {
+            "ko": [
+              "문 앞까지, 3~4인 나눠 타면 합리적",
+              "24시간",
+              "경전철·리무진보다 빠를 수 있음"
+            ],
+            "th": [
+              "ถึงหน้าประตู ไป 3–4 คนคุ้ม",
+              "24 ชั่วโมง",
+              "อาจเร็วกว่ารถไฟฟ้าเบา/ลิมูซีน"
+            ],
+            "en": [
+              "Door-to-door; good split for 3–4 people",
+              "24 hours",
+              "Can be faster than light rail or limousine"
+            ]
+          },
+          "cons": {
+            "ko": [
+              "교통 정체 시 요금·시간 증가",
+              "심야 할증",
+              "현금·카드 결제 확인"
+            ],
+            "th": [
+              "รถติดเพิ่มเวลา/ค่าโดยสาร",
+              "มีส่วนเพิ่มกลางคืน",
+              "ตรวจการรับบัตร/เงินสด"
+            ],
+            "en": [
+              "Traffic adds fare and time",
+              "Night surcharge",
+              "Confirm cash/card acceptance"
+            ]
+          },
+          "recommendedFor": {
+            "ko": "가족·소그룹, 심야 도착",
+            "th": "ครอบครัว/กลุ่มเล็ก เที่ยวบินดึก",
+            "en": "Families, small groups, late arrivals"
+          },
+          "tips": {
+            "ko": [
+              "공항 공식 예상치는 낮 시간 기준 — 밤에는 할증을 더하세요.",
+              "택시 승차장에서 지정 차량만 이용하세요."
+            ],
+            "th": [
+              "ราคาประมาณทางการเป็นเวลากลางวัน — กลางคืนบวกส่วนเพิ่ม",
+              "ขึ้นรถจากสถานีทางการเท่านั้น"
+            ],
+            "en": [
+              "Airport estimates are daytime — add the night surcharge at night.",
+              "Use only official taxis at the official stand."
+            ]
+          },
+          "ctaIds": [
+            "trip-pus-transfer",
+            "klook-pus-private"
+          ],
+          "sources": [
+            "s_gimhae_taxi",
+            "s_gimhae_limousine"
+          ]
+        },
+        {
+          "id": "pus-taxi-deluxe-seomyeon",
+          "mode": "taxi",
+          "badge": {
+            "ko": "모범·대형·9인승",
+            "th": "โมบอม/ใหญ่/9 ที่นั่ง",
+            "en": "Deluxe / large / 9-seat"
+          },
+          "name": {
+            "ko": "모범·대형택시 (7~9인승)",
+            "th": "แท็กซี่โมบอม/ขนาดใหญ่ (7–9 ที่นั่ง)",
+            "en": "Deluxe / large taxi (7–9 seats)"
+          },
+          "operator": "부산 모범·대형택시",
+          "fare": {
+            "krw": 32400,
+            "usd": 24.13,
+            "thb": 826,
+            "note": {
+              "ko": "공항 공식 예상 요금(모범택시, 서면 롯데호텔, 45분). 모범·대형은 심야·시외 할증 없음(기본 3km 7,500원, 140m/33초당 200원).",
+              "th": "ราคาประมาณทางการ (โมบอม ซอมยอน 45 นาที) โมบอม/ใหญ่ไม่มีส่วนเพิ่มกลางคืน/นอกเขต (เริ่ม 3 กม. 7,500 วอน, 140 ม./33 วิ ต่อ 200 วอน)",
+              "en": "Airport-published estimate (deluxe, Seomyeon Lotte Hotel, 45 min). Deluxe/large taxis have no night/outside surcharge (base KRW 7,500 for 3 km, KRW 200 per 140 m/33 sec)."
+            }
+          },
+          "duration": {
+            "ko": "약 45분",
+            "th": "ประมาณ 45 นาที",
+            "en": "About 45 min"
+          },
+          "night": {
+            "ko": "모범·대형택시는 심야·시외 할증이 없습니다(공항 안내 기준).",
+            "th": "แท็กซี่โมบอม/ใหญ่ไม่มีส่วนเพิ่มกลางคืน/นอกเขต (ตามข้อมูลสนามบิน)",
+            "en": "Deluxe/large taxis have no night or out-of-zone surcharge (airport guidance)."
+          },
+          "boarding": {
+            "ko": "김해공항 국내선 4번 게이트 건너편 택시 승차장(모범·대형 구역).",
+            "th": "สถานีแท็กซี่ตรงข้ามประตู 4 อาคารในประเทศ (ช่องโมบอม/ใหญ่)",
+            "en": "Gimhae Airport taxi stand across from Gate 4 (deluxe/large lane)."
+          },
+          "pros": {
+            "ko": [
+              "공간이 넓고 짐이 많을 때 좋음",
+              "심야 할증 없음",
+              "4인 이상 일행에 유리"
+            ],
+            "th": [
+              "ห้องโดยสารกว้าง เหมาะกับกระเป๋าเยอะ",
+              "ไม่มีส่วนเพิ่มกลางคืน",
+              "เหมาะกับกลุ่ม 4 คนขึ้นไป"
+            ],
+            "en": [
+              "Spacious for heavy luggage",
+              "No night surcharge",
+              "Good for groups of 4+"
+            ]
+          },
+          "cons": {
+            "ko": [
+              "일반택시의 약 1.8배 요금"
+            ],
+            "th": [
+              "ค่าโดยสารประมาณ 1.8 เท่าของแท็กซี่ทั่วไป"
+            ],
+            "en": [
+              "About 1.8× the standard taxi fare"
+            ]
+          },
+          "recommendedFor": {
+            "ko": "가족·단체, 골프·큰 캐리어, 심야 도착",
+            "th": "ครอบครัว/กลุ่ม กระเป๋ากอล์ฟ/ใบใหญ่ เที่ยวบินดึก",
+            "en": "Families, groups, golf bags/large luggage, late arrivals"
+          },
+          "tips": {
+            "ko": [
+              "모범·대형은 현장 대기 차량이 적을 수 있어 도착 전 예약을 고려하세요."
+            ],
+            "th": [
+              "รถโมบอม/ใหญ่อาจมีคิวน้อย ควรพิจารณาจองล่วงหน้า"
+            ],
+            "en": [
+              "Deluxe/large taxis may be scarce — consider pre-booking."
+            ]
+          },
+          "ctaIds": [
+            "klook-pus-private",
+            "trip-pus-transfer"
+          ],
+          "sources": [
+            "s_gimhae_taxi",
+            "s_gimhae_limousine"
+          ]
+        },
+        {
+          "id": "pus-ktx-busan-station",
+          "mode": "rail-transfer",
+          "badge": {
+            "ko": "KTX 부산역 연계",
+            "th": "ต่อ KTX สถานีปูซาน",
+            "en": "KTX Busan Station connection"
+          },
+          "name": {
+            "ko": "경전철+도시철도 1호선 (공항역→사상→서면→부산역)",
+            "th": "รถไฟฟ้าเบา+ใต้ดินสาย 1 (สนามบิน→ซาซัง→ซอมยอน→สถานีปูซาน)",
+            "en": "Light Rail + subway Line 1 (Airport → Sasang → Seomyeon → Busan Station)"
+          },
+          "operator": "부산김해경전철·부산교통공사",
+          "fare": {
+            "krw": 2100,
+            "usd": 1.56,
+            "thb": 54,
+            "note": {
+              "ko": "교통카드 2,100원(부산교통공사 사이버스테이션 공항역→부산역 조회). 현금 3,600원, 환승 2회, 약 38분 29초·17.1km.",
+              "th": "บัตรขนส่ง 2,100 วอน (ค้นเส้นทางสนามบิน→สถานีปูซานจากเว็บการรถไฟฟ้าปูซาน) เงินสด 3,600 วอน เปลี่ยน 2 ครั้ง 38 นาที 29 วินาที 17.1 กม.",
+              "en": "KRW 2,100 with transit card (Busan Metro cyber-station query Airport→Busan Station). Cash KRW 3,600, 2 transfers, about 38 min 29 sec, 17.1 km."
+            }
+          },
+          "duration": {
+            "ko": "약 38분 (환승 2회)",
+            "th": "ประมาณ 38 นาที (เปลี่ยน 2 ครั้ง)",
+            "en": "About 38 min (2 transfers)"
+          },
+          "pros": {
+            "ko": [
+              "부산역 KTX·SRT 연계로 서울·지방 이동",
+              "교통 정체 없음"
+            ],
+            "th": [
+              "ต่อ KTX/SRT ที่สถานีปูซานไปโซล/ต่างจังหวัด",
+              "ไม่ขึ้นกับรถติด"
+            ],
+            "en": [
+              "Connect to KTX/SRT at Busan Station for Seoul and other cities",
+              "No traffic"
+            ]
+          },
+          "cons": {
+            "ko": [
+              "환승 2회로 수하물 이동이 많음",
+              "부산역까지는 택시(약 60분·20,000원)나 리무진2+1호선이 더 편할 수 있음"
+            ],
+            "th": [
+              "เปลี่ยน 2 ครั้ง ถือกระเป๋าลำบาก",
+              "อาจสะดวกกว่าถ้าใช้แท็กซี่ (60 นาที/20,000 วอน) หรือลิมูซีน2+สาย 1"
+            ],
+            "en": [
+              "Two transfers with luggage",
+              "A taxi (about 60 min, KRW 20,000) or Limousine 2 + Line 1 may be easier to Busan Station"
+            ]
+          },
+          "recommendedFor": {
+            "ko": "부산역에서 KTX로 바로 이동하는 여행자",
+            "th": "ผู้ที่จะต่อ KTX ที่สถานีปูซานทันที",
+            "en": "Travelers connecting to KTX at Busan Station"
+          },
+          "tips": {
+            "ko": [
+              "KTX 시간에 맞춰 1시간 이상 여유를 두세요.",
+              "부산역행 택시는 공항 안내 남포동 기준 60분·20,000원(부산역 인근)."
+            ],
+            "th": [
+              "เผื่อเวลาอย่างน้อย 1 ชั่วโมงก่อนขบวน KTX",
+              "แท็กซี่ไปสถานีปูซานประมาณ 60 นาที 20,000 วอน (ใกล้เคานัมโพ)"
+            ],
+            "en": [
+              "Allow at least an hour before your KTX.",
+              "Taxi to Busan Station is about 60 min / KRW 20,000 (airport estimate near Nampo-dong)."
+            ]
+          },
+          "ctaIds": [
+            "trip-pus-transfer"
+          ],
+          "sources": [
+            "s_humetro_route",
+            "s_gimhae_taxi"
+          ]
+        }
+      ],
+      "routeTips": {
+        "ko": [
+          "공항리무진 2는 하루 12회(60~80분 간격)로 적으니 시간표를 확인하고, 버스타고 앱 예매를 권장합니다.",
+          "공항리무진·시내버스 모두 현금을 받지 않습니다. 교통카드나 앱 QR을 준비하세요."
+        ],
+        "th": [
+          "ลิมูซีน 2 มีเพียง 12 เที่ยว/วัน (ทุก 60–80 นาที) ตรวจเวลาและแนะนำจองผ่านแอป Bus Tago",
+          "ลิมูซีนและรถประจำทางไม่รับเงินสด เตรียมบัตรขนส่งหรือ QR ในแอป"
+        ],
+        "en": [
+          "Airport Limousine 2 runs only 12 times a day (every 60–80 min) — check the timetable and book via the Bus Tago app.",
+          "Neither the limousine nor city buses accept cash — prepare a transit card or app QR."
+        ]
+      },
+      "sources": [
+        "s_gimhae_limousine",
+        "s_busan_limousine_update",
+        "s_gimhae_taxi",
+        "s_bglrt_fare"
+      ]
+    },
+    {
+      "id": "pus-haeundae",
+      "airport": {
+        "code": "PUS",
+        "name": {
+          "ko": "김해국제공항",
+          "th": "สนามบินนานาชาติกิมแฮ",
+          "en": "Gimhae International Airport"
+        },
+        "iata": "PUS"
+      },
+      "destination": {
+        "id": "haeundae",
+        "name": {
+          "ko": "해운대·광안리·기장",
+          "th": "แฮอุนแด·ควังอัลลี·กีจัง",
+          "en": "Haeundae, Gwangalli & Gijang"
+        }
+      },
+      "title": {
+        "ko": "김해공항(PUS) → 해운대·광안리·기장 교통 비교",
+        "th": "กิมแฮ (PUS) → แฮอุนแด/ควังอัลลี/กีจัง: เปรียบเทียบการเดินทาง",
+        "en": "Gimhae Airport (PUS) → Haeundae/Gwangalli/Gijang: transport comparison"
+      },
+      "headline": {
+        "ko": "해운대 직행은 공항리무진 1(9,500원·장산 90분), 최저가는 경전철+2호선(1,600~1,800원·약 1시간), 짐 많으면 택시(일반 25,000원·모범 45,000원).",
+        "th": "ไปแฮอุนแดตรงๆ ใช้ลิมูซีน 1 (9,500 วอน ถึงจังซาน 90 นาที); ถูกสุดรถไฟฟ้าเบา+สาย 2 (1,600–1,800 วอน ~1 ชม.); กระเป๋าเยอะใช้แท็กซี่ (ทั่วไป 25,000 วอน/โมบอม 45,000 วอน)",
+        "en": "Direct to Haeundae: Airport Limousine 1 (KRW 9,500, 90 min to Jangsan); cheapest: light rail + Line 2 (KRW 1,600–1,800, about 1 h); lots of luggage: taxi (standard KRW 25,000 / deluxe KRW 45,000)."
+      },
+      "bestFor": {
+        "ko": "해운대 해변·센텀시티·기장 리조트 숙소",
+        "th": "ที่พักหาดแฮอุนแด/เซนทัมซิตี้/รีสอร์ตกีจัง",
+        "en": "Haeundae Beach, Centum City, and Gijang resort stays"
+      },
+      "cards": [
+        {
+          "id": "pus-bus1-haeundae",
+          "mode": "airport-bus",
+          "badge": {
+            "ko": "해운대 직행",
+            "th": "ตรงแฮอุนแด",
+            "en": "Direct to Haeundae"
+          },
+          "name": {
+            "ko": "공항리무진 1 (해운대·기장)",
+            "th": "รถบัสลิมูซีนสนามบิน 1 (แฮอุนแด·กีจัง)",
+            "en": "Airport Limousine 1 (Haeundae · Gijang)"
+          },
+          "operator": "경남고속뉴부산관광 (070-4620-2727)",
+          "fare": {
+            "krw": 9500,
+            "usd": 7.07,
+            "thb": 242,
+            "child": {
+              "krw": 4800,
+              "usd": 3.57,
+              "thb": 122
+            },
+            "note": {
+              "ko": "성인 9,500원 · 청소년 7,600원 · 어린이 4,800원. 현금 불가(버스타고 앱·카드).",
+              "th": "ผู้ใหญ่ 9,500 วอน · เยาวชน 7,600 วอน · เด็ก 4,800 วอน ไม่รับเงินสด (แอป Bus Tago/บัตร)",
+              "en": "Adult KRW 9,500 · youth KRW 7,600 · child KRW 4,800. No cash (Bus Tago app or card)."
+            }
+          },
+          "duration": {
+            "ko": "장산역 약 90분(34.4km) · 기장 약 110분(42.2km)",
+            "th": "ถึงสถานีจังซานประมาณ 90 นาที (34.4 กม.) · กีจังประมาณ 110 นาที (42.2 กม.)",
+            "en": "Jangsan Station about 90 min (34.4 km) · Gijang about 110 min (42.2 km)"
+          },
+          "schedule": {
+            "ko": "공항 국제선: 장산행 07:10~16:50(7회) · 기장행 10:10~21:40(16회) · 하루 21회. 국내선은 5분 뒤.",
+            "th": "ระหว่างประเทศ: ไปจังซาน 07:10–16:50 (7 เที่ยว) · ไปกีจัง 10:10–21:40 (16 เที่ยว) รวม 21 เที่ยว/วัน สายในประเทศออกหลัง 5 นาที",
+            "en": "International terminal: Jangsan 07:10–16:50 (7 trips) · Gijang 10:10–21:40 (16 trips) · 21 trips/day. Domestic departs 5 min later."
+          },
+          "boarding": {
+            "ko": "김해공항 국제선·국내선 1층 3번 승차장.",
+            "th": "สนามบินกิมแฮ ชั้น 1 ประตู 3 (ระหว่างประเทศ/ในประเทศ)",
+            "en": "Gimhae Airport 1F stop 3 (international/domestic)."
+          },
+          "stops": {
+            "ko": [
+              "남천동·신세계센텀시티·벡스코·해운대해수욕장·장산역 (기장행: 오시리아·아난티코브·반얀트리)"
+            ],
+            "th": [
+              "นัมชอนดง · ชินเซเก เซนทัมซิตี้ · BEXCO · หาดแฮอุนแด · สถานีจังซาน (ขบวนกีจัง: โอซิเรีย/Aananti Cove/Banyan Tree)"
+            ],
+            "en": [
+              "Namcheon-dong, Shinsegae Centum City, BEXCO, Haeundae Beach, Jangsan Station (Gijang trips: Osiria, Ananti Cove, Banyan Tree)"
+            ]
+          },
+          "pros": {
+            "ko": [
+              "해운대 해변까지 환승 없이 직행",
+              "광안대교 경유 경치 좋음",
+              "수하물 1인 2개·30kg 무료"
+            ],
+            "th": [
+              "ตรงถึงหาดแฮอุนแดไม่ต้องต่อรถ",
+              "วิ่งผ่านสะพานควังอัน วิวดี",
+              "กระเป๋า 2 ใบ/คน รวม 30 กก. ฟรี"
+            ],
+            "en": [
+              "Direct to Haeundae Beach without transfer",
+              "Crosses Gwangan Bridge with a view",
+              "Two luggage pieces per person up to 30 kg free"
+            ]
+          },
+          "cons": {
+            "ko": [
+              "기장행·장산행 종점 구분 필요",
+              "배차 간격이 시간대별로 큼(20~280분)",
+              "현금 불가·무료 환승 없음"
+            ],
+            "th": [
+              "ต้องแยกปลายทางกีจัง/จังซาน",
+              "รอบห่างมากในบางช่วง (20–280 นาที)",
+              "ไม่รับเงินสด/ไม่มีการต่อฟรี"
+            ],
+            "en": [
+              "Check whether the trip is Jangsan- or Gijang-bound",
+              "Headways can be long (20–280 min)",
+              "No cash; no free transfers"
+            ]
+          },
+          "recommendedFor": {
+            "ko": "해운대·센텀시티·기장 리조트 숙소",
+            "th": "ที่พักแฮอุนแด เซนทัมซิตี้ หรือรีสอร์ตกิจัง",
+            "en": "Stays in Haeundae, Centum City, or Gijang resorts"
+          },
+          "tips": {
+            "ko": [
+              "기장까지 가려면 반드시 기장행 시간표를 확인하세요(장산행은 장산역에서 종료).",
+              "버스타고 앱 예매를 권장합니다."
+            ],
+            "th": [
+              "ถ้าจะไปกีจังต้องดูเวลาเที่ยวไปกีจัง (เที่ยวไปจังซานสิ้นสุดที่สถานีจังซาน)",
+              "แนะนำจองผ่านแอป Bus Tago"
+            ],
+            "en": [
+              "To reach Gijang, check the Gijang-bound timetable (Jangsan trips end at Jangsan Station).",
+              "Book on the Bus Tago app to secure a seat."
+            ]
+          },
+          "ctaIds": [
+            "klook-pus-private",
+            "trip-pus-transfer"
+          ],
+          "sources": [
+            "s_gimhae_limousine",
+            "s_busan_limousine_update",
+            "s_make2t_gimhae"
+          ]
+        },
+        {
+          "id": "pus-lightrail-haeundae",
+          "mode": "light-rail+subway",
+          "badge": {
+            "ko": "최저가",
+            "th": "ถูกที่สุด",
+            "en": "Cheapest"
+          },
+          "name": {
+            "ko": "부산김해경전철 + 도시철도 2호선 (공항역→사상→해운대·장산)",
+            "th": "รถไฟฟ้าเบา + รถไฟใต้ดินสาย 2 (สนามบิน→ซาซัง→แฮอุนแด/จังซาน)",
+            "en": "Busan–Gimhae Light Rail + subway Line 2 (Airport → Sasang → Haeundae/Jangsan)"
+          },
+          "operator": "부산김해경전철·부산교통공사",
+          "fare": {
+            "krw": {
+              "min": 1600,
+              "max": 1800
+            },
+            "usd": {
+              "min": 1.19,
+              "max": 1.34
+            },
+            "thb": {
+              "min": 41,
+              "max": 46
+            },
+            "isRange": true,
+            "note": {
+              "ko": "교통카드 기준 1,600~1,800원(공항역→사상 1,600원, 해운대 방면 환승 시 거리 비례).",
+              "th": "บัตรขนส่ง 1,600–1,800 วอน (สนามบิน→ซาซัง 1,600 วอน ไปแฮอุนแดคิดตามระยะทาง)",
+              "en": "KRW 1,600–1,800 with transit card (Airport→Sasang KRW 1,600; distance-based to Haeundae)."
+            }
+          },
+          "duration": {
+            "ko": "약 1시간 (공항역→사상 7분 + 2호선 장산 방면)",
+            "th": "ประมาณ 1 ชั่วโมง (สนามบิน→ซาซัง 7 นาที + สาย 2 ไปจังซาน)",
+            "en": "About 1 hour (Airport→Sasang 7 min + Line 2 toward Jangsan)"
+          },
+          "schedule": {
+            "ko": "공항역 사상행 05:31~00:07 · 2호선 막차 환승 시간 확인.",
+            "th": "สถานีสนามบินขาซัง 05:31–00:07 · ตรวจเที่ยวสุดท้ายสาย 2",
+            "en": "Airport→Sasang 05:31–00:07 · check last Line 2 connection"
+          },
+          "pros": {
+            "ko": [
+              "1,600~1,800원으로 가장 저렴",
+              "교통 정체 없음",
+              "해운대·센텀시티·벡스코역 하차 가능"
+            ],
+            "th": [
+              "ถูกที่สุด 1,600–1,800 วอน",
+              "ไม่ติดรถ",
+              "ลงสถานี แฮอุนแด/เซนทัม/BEXCO ได้"
+            ],
+            "en": [
+              "Cheapest at KRW 1,600–1,800",
+              "No traffic",
+              "Stops at Haeundae, Centum City, BEXCO"
+            ]
+          },
+          "cons": {
+            "ko": [
+              "사상역 환승 1회, 약 1시간",
+              "짐 들고 이동이 부담"
+            ],
+            "th": [
+              "เปลี่ยนที่ซาซัง 1 ครั้ง ราว 1 ชม.",
+              "ถือกระเป๋าเดินทางไม่สะดวก"
+            ],
+            "en": [
+              "One transfer at Sasang, about 1 hour",
+              "Lugging luggage is a hassle"
+            ]
+          },
+          "recommendedFor": {
+            "ko": "혼자 여행, 교통비 절약",
+            "th": "เดินทางคนเดียว ประหยัดค่าเดินทาง",
+            "en": "Solo and budget travelers"
+          },
+          "tips": {
+            "ko": [
+              "교통카드 필수(환승 30분 이내)."
+            ],
+            "th": [
+              "ต้องใช้บัตรขนส่ง (เปลี่ยนภายใน 30 นาที)"
+            ],
+            "en": [
+              "Transit card required (transfer within 30 min)."
+            ]
+          },
+          "ctaIds": [
+            "airalo-esim"
+          ],
+          "sources": [
+            "s_bglrt_fare",
+            "s_gimhae_lightrail",
+            "s_soar_busan"
+          ]
+        },
+        {
+          "id": "pus-taxi-standard-haeundae",
+          "mode": "taxi",
+          "badge": {
+            "ko": "문 앞까지",
+            "th": "ถึงหน้าประตู",
+            "en": "Door to door"
+          },
+          "name": {
+            "ko": "일반(중형) 택시 — 미터기",
+            "th": "แท็กซี่ทั่วไป (ขนาดกลาง) — ใช้มิเตอร์",
+            "en": "Standard (mid-size) taxi — metered"
+          },
+          "operator": "부산 일반택시",
+          "fare": {
+            "krw": 25000,
+            "usd": 18.62,
+            "thb": 637,
+            "note": {
+              "ko": "공항 공식 예상 요금(해운대 파라다이스호텔 기준, 70분). 실제는 미터·교통·심야 할증에 따라 달라짐.",
+              "th": "ราคาประมาณทางการของสนามบิน (ถึงพาราไดซ์โฮเทล แฮอุนแด 70 นาที) จริงขึ้นกับมิเตอร์/รถติด/ส่วนเพิ่มกลางคืน",
+              "en": "Airport-published estimate (Haeundae Paradise Hotel, 70 min). Actual fares vary with meter, traffic, and night surcharge."
+            }
+          },
+          "duration": {
+            "ko": "약 70분 (광안리 동일)",
+            "th": "ประมาณ 70 นาที (ควังอัลลีเท่ากัน)",
+            "en": "About 70 min (same for Gwangalli)"
+          },
+          "night": {
+            "ko": "심야 할증(일반택시): 23:00~24:00 +20%, 00:00~02:00 +30%, 02:00~04:00 +20%. 기본요금 2km 4,800원, 132m/33초당 100원. 사업구역 밖 30% 할증.",
+            "th": "ส่วนเพิ่มกลางคืน: 23:00–24:00 +20%, 00:00–02:00 +30%, 02:00–04:00 +20% ค่าเริ่มต้น 2 กม. 4,800 วอน, 132 ม./33 วิ ต่อ 100 วอน นอกเขต +30%",
+            "en": "Night surcharge: 23:00–24:00 +20%, 00:00–02:00 +30%, 02:00–04:00 +20%. Base KRW 4,800 for 2 km, KRW 100 per 132 m/33 sec. Outside the business zone +30%."
+          },
+          "boarding": {
+            "ko": "김해공항 국내선 4번 게이트 건너편 택시 승차장.",
+            "th": "สถานีแท็กซี่ตรงข้ามประตู 4 อาคารในประเทศ สนามบินกิมแฮ",
+            "en": "Gimhae Airport taxi stand across from Gate 4 of the domestic terminal."
+          },
+          "pros": {
+            "ko": [
+              "문 앞까지, 3~4인 나눠 타면 합리적",
+              "24시간",
+              "경전철·리무진보다 빠를 수 있음"
+            ],
+            "th": [
+              "ถึงหน้าประตู ไป 3–4 คนคุ้ม",
+              "24 ชั่วโมง",
+              "อาจเร็วกว่ารถไฟฟ้าเบา/ลิมูซีน"
+            ],
+            "en": [
+              "Door-to-door; good split for 3–4 people",
+              "24 hours",
+              "Can be faster than light rail or limousine"
+            ]
+          },
+          "cons": {
+            "ko": [
+              "교통 정체 시 요금·시간 증가",
+              "심야 할증",
+              "현금·카드 결제 확인"
+            ],
+            "th": [
+              "รถติดเพิ่มเวลา/ค่าโดยสาร",
+              "มีส่วนเพิ่มกลางคืน",
+              "ตรวจการรับบัตร/เงินสด"
+            ],
+            "en": [
+              "Traffic adds fare and time",
+              "Night surcharge",
+              "Confirm cash/card acceptance"
+            ]
+          },
+          "recommendedFor": {
+            "ko": "가족·소그룹, 심야 도착",
+            "th": "ครอบครัว/กลุ่มเล็ก เที่ยวบินดึก",
+            "en": "Families, small groups, late arrivals"
+          },
+          "tips": {
+            "ko": [
+              "공항 공식 예상치는 낮 시간 기준 — 밤에는 할증을 더하세요.",
+              "택시 승차장에서 지정 차량만 이용하세요."
+            ],
+            "th": [
+              "ราคาประมาณทางการเป็นเวลากลางวัน — กลางคืนบวกส่วนเพิ่ม",
+              "ขึ้นรถจากสถานีทางการเท่านั้น"
+            ],
+            "en": [
+              "Airport estimates are daytime — add the night surcharge at night.",
+              "Use only official taxis at the official stand."
+            ]
+          },
+          "ctaIds": [
+            "trip-pus-transfer",
+            "klook-pus-private"
+          ],
+          "sources": [
+            "s_gimhae_taxi",
+            "s_gimhae_limousine"
+          ]
+        },
+        {
+          "id": "pus-taxi-deluxe-haeundae",
+          "mode": "taxi",
+          "badge": {
+            "ko": "모범·대형·9인승",
+            "th": "โมบอม/ใหญ่/9 ที่นั่ง",
+            "en": "Deluxe / large / 9-seat"
+          },
+          "name": {
+            "ko": "모범·대형택시 (7~9인승)",
+            "th": "แท็กซี่โมบอม/ขนาดใหญ่ (7–9 ที่นั่ง)",
+            "en": "Deluxe / large taxi (7–9 seats)"
+          },
+          "operator": "부산 모범·대형택시",
+          "fare": {
+            "krw": 45000,
+            "usd": 33.51,
+            "thb": 1147,
+            "note": {
+              "ko": "공항 공식 예상 요금(모범택시, 해운대 파라다이스호텔, 70분). 모범·대형은 심야·시외 할증 없음(기본 3km 7,500원, 140m/33초당 200원).",
+              "th": "ราคาประมาณทางการ (โมบอม แฮอุนแด 70 นาที) โมบอม/ใหญ่ไม่มีส่วนเพิ่มกลางคืน/นอกเขต (เริ่ม 3 กม. 7,500 วอน, 140 ม./33 วิ ต่อ 200 วอน)",
+              "en": "Airport-published estimate (deluxe, Haeundae Paradise Hotel, 70 min). Deluxe/large taxis have no night/outside surcharge (base KRW 7,500 for 3 km, KRW 200 per 140 m/33 sec)."
+            }
+          },
+          "duration": {
+            "ko": "약 70분",
+            "th": "ประมาณ 70 นาที",
+            "en": "About 70 min"
+          },
+          "night": {
+            "ko": "모범·대형택시는 심야·시외 할증이 없습니다(공항 안내 기준).",
+            "th": "แท็กซี่โมบอม/ใหญ่ไม่มีส่วนเพิ่มกลางคืน/นอกเขต (ตามข้อมูลสนามบิน)",
+            "en": "Deluxe/large taxis have no night or out-of-zone surcharge (airport guidance)."
+          },
+          "boarding": {
+            "ko": "김해공항 국내선 4번 게이트 건너편 택시 승차장(모범·대형 구역).",
+            "th": "สถานีแท็กซี่ตรงข้ามประตู 4 อาคารในประเทศ (ช่องโมบอม/ใหญ่)",
+            "en": "Gimhae Airport taxi stand across from Gate 4 (deluxe/large lane)."
+          },
+          "pros": {
+            "ko": [
+              "공간이 넓고 짐이 많을 때 좋음",
+              "심야 할증 없음",
+              "4인 이상 일행에 유리"
+            ],
+            "th": [
+              "ห้องโดยสารกว้าง เหมาะกับกระเป๋าเยอะ",
+              "ไม่มีส่วนเพิ่มกลางคืน",
+              "เหมาะกับกลุ่ม 4 คนขึ้นไป"
+            ],
+            "en": [
+              "Spacious for heavy luggage",
+              "No night surcharge",
+              "Good for groups of 4+"
+            ]
+          },
+          "cons": {
+            "ko": [
+              "일반택시의 약 1.8배 요금"
+            ],
+            "th": [
+              "ค่าโดยสารประมาณ 1.8 เท่าของแท็กซี่ทั่วไป"
+            ],
+            "en": [
+              "About 1.8× the standard taxi fare"
+            ]
+          },
+          "recommendedFor": {
+            "ko": "가족·단체, 골프·큰 캐리어, 심야 도착",
+            "th": "ครอบครัว/กลุ่ม กระเป๋ากอล์ฟ/ใบใหญ่ เที่ยวบินดึก",
+            "en": "Families, groups, golf bags/large luggage, late arrivals"
+          },
+          "tips": {
+            "ko": [
+              "모범·대형은 현장 대기 차량이 적을 수 있어 도착 전 예약을 고려하세요."
+            ],
+            "th": [
+              "รถโมบอม/ใหญ่อาจมีคิวน้อย ควรพิจารณาจองล่วงหน้า"
+            ],
+            "en": [
+              "Deluxe/large taxis may be scarce — consider pre-booking."
+            ]
+          },
+          "ctaIds": [
+            "klook-pus-private",
+            "trip-pus-transfer"
+          ],
+          "sources": [
+            "s_gimhae_taxi",
+            "s_gimhae_limousine"
+          ]
+        }
+      ],
+      "routeTips": {
+        "ko": [
+          "해운대·기장행은 장산역 종점과 기장(오시리아·아난티) 종점이 나뉩니다. 기장 숙소면 기장행 시간표를 확인하세요.",
+          "해운대행 공항 막차는 기장행 21:40이지만 장산행은 16:50에 끝납니다."
+        ],
+        "th": [
+          "รถไปแฮอุนแด/กีจังมีปลายทางสถานีจังซานและกีจัง (โอซิเรีย/อนันตี) แยกกัน ถ้าพักกีจังให้ดูเวลาเที่ยวไปกีจัง",
+          "เที่ยวสุดท้ายจากสนามบินไปกีจัง 21:40 แต่เที่ยวไปจังซานสิ้นสุด 16:50"
+        ],
+        "en": [
+          "Haeundae/Gijang trips end either at Jangsan Station or in Gijang (Osiria/Ananti). If staying in Gijang check the Gijang timetable.",
+          "The last airport trip toward Gijang is 21:40, but Jangsan trips end at 16:50."
+        ]
+      },
+      "sources": [
+        "s_gimhae_limousine",
+        "s_busan_limousine_update",
+        "s_gimhae_taxi",
+        "s_soar_busan"
+      ]
+    },
+    {
+      "id": "cju-jeju-city",
+      "airport": {
+        "code": "CJU",
+        "name": {
+          "ko": "제주국제공항",
+          "th": "สนามบินนานาชาติเชจู",
+          "en": "Jeju International Airport"
+        },
+        "iata": "CJU"
+      },
+      "destination": {
+        "id": "jeju-city",
+        "name": {
+          "ko": "제주시 (제주시청·연동·노형)",
+          "th": "เมืองเชจู (ศาลากลาง·ยอนดง·โนฮยอง)",
+          "en": "Jeju City (City Hall, Yeon-dong, Nohyeong)"
+        }
+      },
+      "title": {
+        "ko": "제주공항(CJU) → 제주시 교통 비교",
+        "th": "เชจู (CJU) → เมืองเชจู: เปรียบเทียบการเดินทาง",
+        "en": "Jeju Airport (CJU) → Jeju City: transport comparison"
+      },
+      "headline": {
+        "ko": "제주시는 시내버스 365번(1,150원·24~26분)이나 리무진 600번(1,300원)이 저렴하고, 택시는 제주시청 기준 9,000원(일반)·16,200원(모범) 안팎입니다. KTX는 없습니다.",
+        "th": "ในเมืองเชจูใช้รถบัส 365 (1,150 วอน 24–26 นาที) หรือลิมูซีน 600 (1,300 วอน) ถูก; แท็กซี่ถึงศาลากลางประมาณ 9,000 วอน (ทั่วไป)/16,200 วอน (โมบอม) ไม่มี KTX",
+        "en": "In Jeju City, bus 365 (KRW 1,150, 24–26 min) or limousine 600 (KRW 1,300) is cheap; taxi to City Hall is about KRW 9,000 (standard) / KRW 16,200 (deluxe). No KTX on Jeju."
+      },
+      "bestFor": {
+        "ko": "제주시·연동·노형 숙소",
+        "th": "ที่พักเมืองเชจู/ยอนดง/โนฮยอง",
+        "en": "Stays in Jeju City, Yeon-dong, Nohyeong"
+      },
+      "cards": [
+        {
+          "id": "cju-bus600-jejucity",
+          "mode": "airport-bus",
+          "badge": {
+            "ko": "리무진·저렴",
+            "th": "ลิมูซีน·ถูก",
+            "en": "Limousine · cheap"
+          },
+          "name": {
+            "ko": "공항 리무진 600 (제주시 구간)",
+            "th": "รถบัสลิมูซีนสนามบิน 600 (ช่วงเมืองเชจู)",
+            "en": "Airport Limousine 600 (Jeju City section)"
+          },
+          "operator": "제주관광공사·삼영교통 등",
+          "fare": {
+            "krw": 1300,
+            "usd": 0.97,
+            "thb": 33,
+            "note": {
+              "ko": "제주시 구간(썬호텔·롯데시티호텔·한라병원·정존마을) 어른 1,300원. 중고생 20%, 초등생 50% 할인.",
+              "th": "ช่วงเมืองเชจู (Sun Hotel, Lotte City Hotel, โรงพยาบาลฮัลลา, จองจอน) ผู้ใหญ่ 1,300 วอน มัธยมลด 20% ประถมลด 50%",
+              "en": "Jeju City section (Sun Hotel, Lotte City Hotel, Halla Hospital, Jeongjon Village) adult KRW 1,300. Middle/high school −20%, elementary −50%."
+            }
+          },
+          "duration": {
+            "ko": "약 10~20분 (썬호텔·한라병원)",
+            "th": "ประมาณ 10–20 นาที (Sun Hotel/โรงพยาบาลฮัลลา)",
+            "en": "About 10–20 min (Sun Hotel / Halla Hospital)"
+          },
+          "schedule": {
+            "ko": "공항 06:30~22:20 (하루 20회). 5번 게이트 앞 리무진 승차장.",
+            "th": "สนามบิน 06:30–22:20 (20 เที่ยว/วัน) สถานีลิมูซีนหน้าเกต 5",
+            "en": "Airport 06:30–22:20 (20 trips/day). Limousine stop in front of Gate 5."
+          },
+          "pros": {
+            "ko": [
+              "공항에서 신제주·연동 방면 저렴하게 이동",
+              "큰 캐리어 보관 가능",
+              "제주시 구간 1,300원"
+            ],
+            "th": [
+              "จากสนามบินไปซินเจจู/ยอนดง ราคาถูก",
+              "มีที่เก็บกระเป๋าใหญ่",
+              "ช่วงเมืองเชจู 1,300 วอน"
+            ],
+            "en": [
+              "Cheap ride from the airport toward Sinjeju/Yeon-dong",
+              "Space for large suitcases",
+              "KRW 1,300 within Jeju City"
+            ]
+          },
+          "cons": {
+            "ko": [
+              "중문·서귀포 방면이면 600번 전체 노선(50분 간격)",
+              "현금 승차 불가(교통카드)"
+            ],
+            "th": [
+              "ถ้าไปจุงมุน/ซอควิโปใช้สาย 600 ทั้งเส้น (ทุก 50 นาที)",
+              "ไม่รับเงินสด (ใช้บัตร)"
+            ],
+            "en": [
+              "For Jungmun/Seogwipo use the full 600 route (about every 50 min)",
+              "No cash (transit card)"
+            ]
+          },
+          "recommendedFor": {
+            "ko": "연동·노형·제주시 숙소",
+            "th": "ที่พักยอนดง/โนฮยอง/เมืองเชจู",
+            "en": "Stays in Yeon-dong, Nohyeong, or Jeju City"
+          },
+          "tips": {
+            "ko": [
+              "제주 노선버스는 2024-10-01부터 현금 승차가 안 되므로 교통카드를 준비하세요.",
+              "600번은 중문·서귀포까지 이어지는 노선입니다."
+            ],
+            "th": [
+              "รถโดยสารเชจูไม่รับเงินสดตั้งแต่ 2024-10-01 เตรียมบัตรขนส่ง",
+              "สาย 600 วิ่งต่อถึงจุงมุน/ซอควิโป"
+            ],
+            "en": [
+              "Jeju buses stopped accepting cash on 2024-10-01 — prepare a transit card.",
+              "Route 600 continues to Jungmun and Seogwipo."
+            ]
+          },
+          "ctaIds": [
+            "trip-cju-transfer",
+            "klook-cju-private"
+          ],
+          "sources": [
+            "s_jeju600",
+            "s_jeju_bus_atag"
+          ]
+        },
+        {
+          "id": "cju-citybus-jejucity",
+          "mode": "city-bus",
+          "badge": {
+            "ko": "최저가·배차 촘촘",
+            "th": "ถูกที่สุด·รถถี่",
+            "en": "Cheapest · frequent"
+          },
+          "name": {
+            "ko": "제주시내 간선버스 (315·316·325·365 등)",
+            "th": "รถบัสในเมืองเชจู (315·316·325·365 ฯลฯ)",
+            "en": "Jeju city bus (315, 316, 325, 365, etc.)"
+          },
+          "operator": "제주시 버스 운영사",
+          "fare": {
+            "krw": 1150,
+            "usd": 0.86,
+            "thb": 29,
+            "note": {
+              "ko": "교통카드 1,150원(현금 1,200원 표기, 현재 현금 승차 불가).",
+              "th": "บัตรขนส่ง 1,150 วอน (ระบุเงินสด 1,200 วอน แต่ปัจจุบันไม่รับเงินสด)",
+              "en": "KRW 1,150 with transit card (cash listed at KRW 1,200 but cash boarding is not accepted now)."
+            }
+          },
+          "duration": {
+            "ko": "제주시청까지 약 24~26분(365번 기준) · 연동·노형 약 24~30분",
+            "th": "ถึงศาลากลางเชจูประมาณ 24–26 นาที (สาย 365) · ยอนดง/โนฮยอง 24–30 นาที",
+            "en": "About 24–26 min to Jeju City Hall (route 365) · Yeon-dong/Nohyeong 24–30 min"
+          },
+          "schedule": {
+            "ko": "365번 용담·시청 방면 06:28~22:23 (6~12분 간격) · 연동·노형 방면 06:41~22:39. 3001 등 심야버스 22:00~24:10.",
+            "th": "สาย 365 ไปยงดัม/ศาลากลาง 06:28–22:23 (ทุก 6–12 นาที) · ไปยอนดง/โนฮยอง 06:41–22:39 รถกลางคืน 3001 ประมาณ 22:00–24:10",
+            "en": "Route 365 to Yongdam/City Hall 06:28–22:23 (every 6–12 min) · Yeon-dong/Nohyeong 06:41–22:39. Night routes such as 3001 about 22:00–24:10."
+          },
+          "boarding": {
+            "ko": "제주공항 1층 출입구별 승차장: 시청·제주대 방면 2번 출입구 앞 / 연동·노형 방면 4·5번 출입구 사이. 같은 번호도 방향에 따라 승차장이 달라요.",
+            "th": "สนามบินเชจู ชั้น 1: ไปศาลากลาง/มหาวิทยาลัยหน้าexit 2 · ไปยอนดง/โนฮยองระหว่าง exit 4–5 สายเดียวกันแต่คนละป้ายตามทิศ",
+            "en": "Jeju Airport 1F: City Hall/Jeju Nat’l Univ. in front of exit 2 · Yeon-dong/Nohyeong between exits 4–5. The same route number can use different stops by direction."
+          },
+          "pros": {
+            "ko": [
+              "1,150원으로 가장 저렴",
+              "365번은 6~12분 간격으로 자주 다님",
+              "24시간 가까운 시간대까지 운행"
+            ],
+            "th": [
+              "ถูกที่สุด 1,150 วอน",
+              "สาย 365 ออกทุก 6–12 นาที",
+              "มีรถถึงดึก"
+            ],
+            "en": [
+              "Cheapest at KRW 1,150",
+              "Route 365 runs every 6–12 min",
+              "Service runs until late"
+            ]
+          },
+          "cons": {
+            "ko": [
+              "큰 캐리어를 들고 타기 불편",
+              "같은 번호 반대 방향 주의",
+              "현금 불가"
+            ],
+            "th": [
+              "ถือกระเป๋าใหญ่ลำบาก",
+              "ระวังขึ้นผิดทิศของสายเดียวกัน",
+              "ไม่รับเงินสด"
+            ],
+            "en": [
+              "Hard with large suitcases",
+              "Watch the direction on the same route number",
+              "No cash"
+            ]
+          },
+          "recommendedFor": {
+            "ko": "제주시 숙소, 가벼운 여행자",
+            "th": "ที่พักเมืองเชจู นักเดินทางกระเป๋าน้อย",
+            "en": "Jeju City stays, light packers"
+          },
+          "tips": {
+            "ko": [
+              "교통카드는 공항 편의점·가게에서 구매·충전하세요."
+            ],
+            "th": [
+              "ซื้อ/เติมบัตรขนส่งที่ร้านสะดวกซื้อในสนามบิน"
+            ],
+            "en": [
+              "Buy and top up a transit card at airport convenience stores."
+            ]
+          },
+          "ctaIds": [
+            "airalo-esim"
+          ],
+          "sources": [
+            "s_jeju365",
+            "s_jeju_bus_atag"
+          ]
+        },
+        {
+          "id": "cju-taxi-standard-jejucity",
+          "mode": "taxi",
+          "badge": {
+            "ko": "문 앞까지",
+            "th": "ถึงหน้าประตู",
+            "en": "Door to door"
+          },
+          "name": {
+            "ko": "일반(중형) 택시 — 미터기",
+            "th": "แท็กซี่ทั่วไป (ขนาดกลาง) — ใช้มิเตอร์",
+            "en": "Standard (mid-size) taxi — metered"
+          },
+          "operator": "제주 일반택시",
+          "fare": {
+            "krw": 9000,
+            "usd": 6.7,
+            "thb": 229,
+            "note": {
+              "ko": "공항 공식 예상 요금(제주시청 기준, 30분). 실제는 미터·교통·심야에 따라 달라짐(참고로 시내 연동은 10~25분 7,000~15,000원 안팎).",
+              "th": "ราคาประมาณทางการ (ศาลากลางเชจู 30 นาที) จริงขึ้นกับมิเตอร์/รถติด/กลางคืน (ยอนดงประมาณ 10–25 นาที 7,000–15,000 วอน)",
+              "en": "Airport-published estimate (Jeju City Hall, 30 min). Actual varies with meter, traffic, and night (Yeon-dong is about 10–25 min, KRW 7,000–15,000)."
+            }
+          },
+          "duration": {
+            "ko": "약 10~30분",
+            "th": "ประมาณ 10–30 นาที",
+            "en": "About 10–30 min"
+          },
+          "night": {
+            "ko": "심야할증 23:00~04:00 +20%, 20km 초과 장거리 운임 +20%(중형). 기본요금 2km 4,300원, 126m/31초당 100원. 제주도 내 통행료 없음.",
+            "th": "ส่วนเพิ่มกลางคืน 23:00–04:00 +20%, ระยะเกิน 20 กม. เพิ่มค่าโดยสาร +20% (ขนาดกลาง) เริ่มต้น 2 กม. 4,300 วอน, 126 ม./31 วิ 100 วอน ไม่มีค่าทางด่วนในเกาะเชจู",
+            "en": "Night 23:00–04:00 +20%; long distance over 20 km +20% distance fare (mid-size). Base KRW 4,300 for 2 km, KRW 100 per 126 m/31 sec. No tolls on Jeju."
+          },
+          "boarding": {
+            "ko": "제주공항 국내선 도착층 1층 3번 게이트 건너편 택시 승차장.",
+            "th": "สถานีแท็กซี่ฝั่งตรงข้ามประตู 3 ชั้น 1 อาคารผู้โดยสารในประเทศ สนามบินเชจู",
+            "en": "Jeju Airport domestic arrivals 1F, across from Gate 3."
+          },
+          "pros": {
+            "ko": [
+              "문 앞까지, 24시간",
+              "3~4인 일행이면 유리",
+              "짐이 많을 때 편함"
+            ],
+            "th": [
+              "ถึงหน้าประตู 24 ชม.",
+              "กลุ่ม 3–4 คนคุ้ม",
+              "สะดวกเมื่อกระเป๋าเยอะ"
+            ],
+            "en": [
+              "Door-to-door, 24 hours",
+              "Good for 3–4 people",
+              "Convenient with luggage"
+            ]
+          },
+          "cons": {
+            "ko": [
+              "성수기·심야에 대기 줄",
+              "장거리·심야 할증"
+            ],
+            "th": [
+              "คิวยาวช่วงไฮซีซัน/กลางคืน",
+              "มีส่วนเพิ่มระยะไกล/กลางคืน"
+            ],
+            "en": [
+              "Long queues at peak/night",
+              "Long-distance and night surcharges"
+            ]
+          },
+          "recommendedFor": {
+            "ko": "가족·소그룹, 짐이 많을 때",
+            "th": "ครอบครัว/กลุ่มเล็ก กระเป๋าเยอะ",
+            "en": "Families, small groups, lots of luggage"
+          },
+          "tips": {
+            "ko": [
+              "호출 앱 예상요금과 미터기를 비교하세요.",
+              "장거리는 렌터카·리무진 버스와 비교해 보세요."
+            ],
+            "th": [
+              "เทียบราคาในแอปเรียกรถกับมิเตอร์",
+              "ระยะไกลให้เทียบกับรถเช่า/รถบัสลิมูซีน"
+            ],
+            "en": [
+              "Compare the ride-hailing app estimate with the meter.",
+              "Compare long trips with a rental car or limousine bus."
+            ]
+          },
+          "ctaIds": [
+            "trip-cju-transfer",
+            "klook-cju-private"
+          ],
+          "sources": [
+            "s_jeju_taxi_airport",
+            "s_jeju_taxi_zayeon",
+            "s_jeju600"
+          ]
+        },
+        {
+          "id": "cju-taxi-deluxe-jejucity",
+          "mode": "taxi",
+          "badge": {
+            "ko": "모범·대형",
+            "th": "โมบอม/ใหญ่",
+            "en": "Deluxe / large"
+          },
+          "name": {
+            "ko": "모범·대형택시 (7~11인승)",
+            "th": "แท็กซี่โมบอม/ขนาดใหญ่ (7–11 ที่นั่ง)",
+            "en": "Deluxe / large taxi (7–11 seats)"
+          },
+          "operator": "제주 모범·대형택시",
+          "fare": {
+            "krw": 16200,
+            "usd": 12.06,
+            "thb": 413,
+            "note": {
+              "ko": "공항 공식 예상 요금(제주시청 기준, 30분). 모범·대형 기본 2km 6,000원, 120~164m당 200원(자료별 상이), 심야 23~04시 +20%.",
+              "th": "ราคาประมาณทางการ (ศาลากลางเชจู 30 นาที) โมบอม/ใหญ่เริ่ม 2 กม. 6,000 วอน, 120–164 ม. ต่อ 200 วอน แล้วแต่แหล่ง, กลางคืน 23–04 น. +20%",
+              "en": "Airport-published estimate (Jeju City Hall, 30 min). Deluxe/large base KRW 6,000 for 2 km, KRW 200 per 120–164 m (sources differ); night 23:00–04:00 +20%."
+            }
+          },
+          "duration": {
+            "ko": "약 10~30분",
+            "th": "ประมาณ 10–30 นาที",
+            "en": "About 10–30 min"
+          },
+          "night": {
+            "ko": "심야 23:00~04:00 +20%. 모범·대형은 기본 2km 6,000원, 거리요금 120~164m당 200원(자료에 따라 상이).",
+            "th": "กลางคืน 23:00–04:00 +20% เริ่มต้น 2 กม. 6,000 วอน, 120–164 ม. ต่อ 200 วอน (ต่างกันตามแหล่ง)",
+            "en": "Night 23:00–04:00 +20%. Base KRW 6,000 for 2 km; KRW 200 per 120–164 m (sources differ)."
+          },
+          "boarding": {
+            "ko": "제주공항 국내선 1층 3번 게이트 건너편 모범·대형 승차장.",
+            "th": "สถานีแท็กซี่โมบอม/ใหญ่ฝั่งตรงข้ามประตู 3 ชั้น 1",
+            "en": "Jeju Airport 1F, deluxe/large taxi stand across from Gate 3."
+          },
+          "pros": {
+            "ko": [
+              "넓은 차량, 짐·인원이 많을 때",
+              "모범·대형은 장거리 추가 할증 없음"
+            ],
+            "th": [
+              "รถกว้าง สำหรับกระเป๋า/คนเยอะ",
+              "โมบอม/ใหญ่ไม่มีส่วนเพิ่มระยะไกล"
+            ],
+            "en": [
+              "Spacious for luggage/groups",
+              "No long-distance surcharge for deluxe/large"
+            ]
+          },
+          "cons": {
+            "ko": [
+              "일반택시보다 1.7~2배 비쌈"
+            ],
+            "th": [
+              "แพงกว่าทั่วไปประมาณ 1.7–2 เท่า"
+            ],
+            "en": [
+              "About 1.7–2× the standard fare"
+            ]
+          },
+          "recommendedFor": {
+            "ko": "가족·단체, 골프·큰 캐리어",
+            "th": "ครอบครัว/กลุ่ม กระเป๋ากอล์ฟ/ใหญ่",
+            "en": "Families, groups, golf bags/large luggage"
+          },
+          "tips": {
+            "ko": [
+              "대형승합(점보)은 기사 협의 정액인 경우가 많으니 탑승 전 요금을 확인하세요."
+            ],
+            "th": [
+              "รถตู้ใหญ่ (จัมโบ้) มักตกลงราคากับคนขับ ตรวจราคาก่อนขึ้น"
+            ],
+            "en": [
+              "Jumbo vans often use a negotiated flat fare — confirm before boarding."
+            ]
+          },
+          "ctaIds": [
+            "klook-cju-private",
+            "trip-cju-transfer"
+          ],
+          "sources": [
+            "s_jeju_taxi_airport",
+            "s_jeju_taxi_zayeon",
+            "s_jeju_taxi_interpark"
+          ]
+        }
+      ],
+      "routeTips": {
+        "ko": [
+          "제주는 2024-10-01부터 노선버스·리무진에서 현금을 받지 않습니다. 공항 편의점에서 교통카드를 사서 충전하세요.",
+          "심야 도착이면 600번 막차 22:20 이후 택시를 이용하세요. 제주 택시는 23:00~04:00 20% 할증."
+        ],
+        "th": [
+          "ตั้งแต่ 2024-10-01 รถบัส/ลิมูซีนเชจูไม่รับเงินสด ซื้อและเติมบัตรขนส่งที่ร้านสะดวกซื้อในสนามบิน",
+          "ถ้าถึงหลังลิมูซีน 600 เที่ยวสุดท้าย 22:20 ให้ใช้แท็กซี่ แท็กซี่เชจูเพิ่ม 20% ช่วง 23:00–04:00"
+        ],
+        "en": [
+          "Jeju buses and limousines have not accepted cash since 2024-10-01. Buy and top up a transit card at airport convenience stores.",
+          "After the last 600 at 22:20, take a taxi. Jeju taxis add 20% from 23:00 to 04:00."
+        ]
+      },
+      "sources": [
+        "s_jeju600",
+        "s_jeju_bus_atag",
+        "s_jeju_taxi_airport"
+      ]
+    },
+    {
+      "id": "cju-jungmun",
+      "airport": {
+        "code": "CJU",
+        "name": {
+          "ko": "제주국제공항",
+          "th": "สนามบินนานาชาติเชจู",
+          "en": "Jeju International Airport"
+        },
+        "iata": "CJU"
+      },
+      "destination": {
+        "id": "jungmun",
+        "name": {
+          "ko": "중문관광단지",
+          "th": "เขตท่องเที่ยวจุงมุน",
+          "en": "Jungmun Tourist Complex"
+        }
+      },
+      "title": {
+        "ko": "제주공항(CJU) → 중문관광단지 교통 비교",
+        "th": "เชจู (CJU) → จุงมุน: เปรียบเทียบการเดินทาง",
+        "en": "Jeju Airport (CJU) → Jungmun: transport comparison"
+      },
+      "headline": {
+        "ko": "중문 호텔단지는 리무진 600·601번(4,500원·약 1시간 11분)이 가장 편하고, 급행 182번(2,000~3,000원)은 더 저렴합니다. 택시는 일반 35,000원·모범 63,000원(공항 안내, 80분).",
+        "th": "โรงแรมจุงมุนใช้ลิมูซีน 600/601 (4,500 วอน ~1 ชม. 11 นาที) สะดวกที่สุด; รถด่วน 182 (2,000–3,000 วอน) ถูกกว่า แท็กซี่ทั่วไป 35,000 วอน/โมบอม 63,000 วอน (ข้อมูลสนามบิน 80 นาที)",
+        "en": "For Jungmun hotels, limousine 600/601 (KRW 4,500, about 1 h 11 min) is easiest; express 182 (KRW 2,000–3,000) is cheaper. Taxi: standard KRW 35,000 / deluxe KRW 63,000 (airport estimate, 80 min)."
+      },
+      "bestFor": {
+        "ko": "중문 리조트·호텔 숙소, 관광단지 일정",
+        "th": "ที่พักรีสอร์ต/โรงแรมจุงมุน",
+        "en": "Jungmun resorts and hotels"
+      },
+      "cards": [
+        {
+          "id": "cju-bus600-jungmun",
+          "mode": "airport-bus",
+          "badge": {
+            "ko": "중문 호텔 직행",
+            "th": "ตรงโรงแรมจุงมุน",
+            "en": "Direct to Jungmun hotels"
+          },
+          "name": {
+            "ko": "공항 리무진 600·601 (중문관광단지)",
+            "th": "รถบัสลิมูซีนสนามบิน 600·601 (จุงมุน)",
+            "en": "Airport Limousine 600 / 601 (Jungmun Tourist Complex)"
+          },
+          "operator": "제주 리무진버스",
+          "fare": {
+            "krw": 4500,
+            "usd": 3.35,
+            "thb": 115,
+            "note": {
+              "ko": "중문관광단지·제주국제컨벤션센터(ICC) 어른 4,500원. 600번은 서귀포칼호텔까지 이어지고 601번은 컨벤션센터 종점.",
+              "th": "จุงมุน/ICC ผู้ใหญ่ 4,500 วอน สาย 600 วิ่งต่อถึงโรงแรมซอควิโปคัล สาย 601 สิ้นสุดที่ ICC",
+              "en": "Jungmun / ICC adult KRW 4,500. Route 600 continues to Seogwipo KAL Hotel; route 601 ends at ICC."
+            }
+          },
+          "duration": {
+            "ko": "중문 컨벤션센터 약 1시간 11분(자료에 따라 약 55~70분)",
+            "th": "ถึง ICC ประมาณ 1 ชม. 11 นาที (บางแหล่ง 55–70 นาที)",
+            "en": "About 1 h 11 min to ICC (some sources 55–70 min)"
+          },
+          "schedule": {
+            "ko": "600번: 공항 06:30~22:20 (하루 20회, 낮 50분 간격) · 601번: 공항 06:00~21:02 (19회). 중문까지 합치면 22~30분 간격.",
+            "th": "600: สนามบิน 06:30–22:20 (20 เที่ยว/วัน กลางวันทุก 50 นาที) · 601: 06:00–21:02 (19 เที่ยว) รวมกับ 600 ไปจุงมุนทุก 22–30 นาที",
+            "en": "600: airport 06:30–22:20 (20 trips/day, every 50 min daytime) · 601: 06:00–21:02 (19 trips). Together about every 22–30 min to Jungmun."
+          },
+          "boarding": {
+            "ko": "제주공항 여객청사 1층 5번 게이트 앞 리무진 승차장.",
+            "th": "สถานีลิมูซีนหน้าเกต 5 ชั้น 1 อาคารผู้โดยสารสนามบินเชจู",
+            "en": "Jeju Airport 1F limousine stop in front of Gate 5."
+          },
+          "stops": {
+            "ko": [
+              "신제주 썬호텔·한라병원 → 동광환승정류소 → 중문관광단지 호텔·ICC → 대포·강정 → 서귀포칼호텔(600번)"
+            ],
+            "th": [
+              "ซันโฮเทล/โรงพยาบาลฮัลลา → ป้ายเปลี่ยนถ่ายดงกวัง → โรงแรมจุงมุน/ICC → แดโพ/คังจอง → โรงแรมซอควิโปคัล (600)"
+            ],
+            "en": [
+              "Sinjeju Sun Hotel / Halla Hospital → Donggwang transfer stop → Jungmun hotels / ICC → Daepo / Gangjeong → Seogwipo KAL Hotel (600)"
+            ]
+          },
+          "pros": {
+            "ko": [
+              "중문 호텔단지·ICC까지 환승 없이 직행",
+              "4,500원 고정 요금",
+              "캐리어 보관 공간"
+            ],
+            "th": [
+              "ตรงถึงโรงแรมจุงมุน/ICC ไม่ต้องต่อรถ",
+              "ราคา 4,500 วอน",
+              "มีที่เก็บกระเป๋า"
+            ],
+            "en": [
+              "Direct to Jungmun hotels and ICC",
+              "Flat KRW 4,500",
+              "Luggage space"
+            ]
+          },
+          "cons": {
+            "ko": [
+              "호텔마다 정류장 순서가 달라 하차 위치 확인",
+              "현금 불가 — 교통카드"
+            ],
+            "th": [
+              "โรงแรมแต่ละแห่งเรียงต่างกัน ตรวจป้ายลง",
+              "ไม่รับเงินสด — ใช้บัตร"
+            ],
+            "en": [
+              "Hotel stop order differs — check your stop",
+              "No cash — transit card"
+            ]
+          },
+          "recommendedFor": {
+            "ko": "중문관광단지 리조트·호텔 숙소",
+            "th": "ที่พักรีสอร์ต/โรงแรมในจุงมุน",
+            "en": "Resorts and hotels in Jungmun Tourist Complex"
+          },
+          "tips": {
+            "ko": [
+              "601번은 컨벤션센터까지만 가니 서귀포칼호텔까지 갈 땐 600번인지 확인하세요.",
+              "중문은 600·601번 외에 급행 182번(평화로)도 이용 가능."
+            ],
+            "th": [
+              "สาย 601 ไปถึงแค่ ICC ถ้าจะไปโรงแรมคัลต้องขึ้น 600",
+              "จุงมุนใช้รถด่วน 182 ได้เช่นกัน"
+            ],
+            "en": [
+              "Route 601 ends at ICC; check that it is a 600 if going to the KAL Hotel.",
+              "Express 182 also serves Jungmun."
+            ]
+          },
+          "ctaIds": [
+            "klook-cju-private",
+            "trip-cju-transfer"
+          ],
+          "sources": [
+            "s_jeju600",
+            "s_jeju_bus_atag"
+          ]
+        },
+        {
+          "id": "cju-bus182-jungmun",
+          "mode": "express-bus",
+          "badge": {
+            "ko": "급행·빠름",
+            "th": "รถด่วน·เร็ว",
+            "en": "Express · fast"
+          },
+          "name": {
+            "ko": "급행 182번 (공항→중문→서귀포)",
+            "th": "รถด่วน 182 (สนามบิน→จุงมุน→ซอควิโป)",
+            "en": "Express 182 (Airport → Jungmun → Seogwipo)"
+          },
+          "operator": "제주 급행버스",
+          "fare": {
+            "krw": {
+              "min": 2000,
+              "max": 3000
+            },
+            "usd": {
+              "min": 1.49,
+              "max": 2.23
+            },
+            "thb": {
+              "min": 51,
+              "max": 76
+            },
+            "isRange": true,
+            "note": {
+              "ko": "급행버스 교통카드 2,000원부터 거리 따라 최대 3,000원.",
+              "th": "รถด่วนบัตรขนส่งเริ่ม 2,000 วอน ตามระยะทางสูงสุด 3,000 วอน",
+              "en": "Express bus from KRW 2,000 with transit card, up to KRW 3,000 by distance."
+            }
+          },
+          "duration": {
+            "ko": "서귀포터미널 약 1시간 10분 (중문 경유)",
+            "th": "ถึงสถานีซอควิโปประมาณ 1 ชม. 10 นาที (ผ่านจุงมุน)",
+            "en": "About 1 h 10 min to Seogwipo Terminal (via Jungmun)"
+          },
+          "schedule": {
+            "ko": "공항 06:45~21:30 (하루 19회) · 4번 게이트 앞 5번 승차장.",
+            "th": "สนามบิน 06:45–21:30 (19 เที่ยว/วัน) · หน้าเกต 4 ช่อง 5",
+            "en": "Airport 06:45–21:30 (19 trips/day) · Gate 4, stop 5."
+          },
+          "pros": {
+            "ko": [
+              "리무진보다 빠르고 저렴",
+              "중문·서귀포 모두 경유"
+            ],
+            "th": [
+              "เร็วกว่าและถูกกว่าลิมูซีน",
+              "ผ่านทั้งจุงมุนและซอควิโป"
+            ],
+            "en": [
+              "Faster and cheaper than the limousine",
+              "Serves both Jungmun and Seogwipo"
+            ]
+          },
+          "cons": {
+            "ko": [
+              "일반 버스형 좌석 — 큰 캐리어 불편",
+              "급행버스도 현금 불가"
+            ],
+            "th": [
+              "ที่นั่งแบบรถประจำทาง — กระเป๋าใหญ่ไม่สะดวก",
+              "รถด่วนก็ไม่รับเงินสด"
+            ],
+            "en": [
+              "Regular bus seating — awkward for big suitcases",
+              "No cash on express buses either"
+            ]
+          },
+          "recommendedFor": {
+            "ko": "중문·서귀포로 가볍게 이동",
+            "th": "ไปจุงมุน/ซอควิโปแบบกระเป๋าน้อย",
+            "en": "Light travelers heading to Jungmun/Seogwipo"
+          },
+          "tips": {
+            "ko": [
+              "하차 태그를 해야 환승 할인이 적용됩니다."
+            ],
+            "th": [
+              "ต้องแตะบัตรขาออกเพื่อให้ได้ส่วนลดเปลี่ยนต่อ"
+            ],
+            "en": [
+              "Tap out to receive the transfer discount."
+            ]
+          },
+          "ctaIds": [
+            "airalo-esim"
+          ],
+          "sources": [
+            "s_jeju_bus_atag",
+            "s_jeju600"
+          ]
+        },
+        {
+          "id": "cju-taxi-standard-jungmun",
+          "mode": "taxi",
+          "badge": {
+            "ko": "문 앞까지",
+            "th": "ถึงหน้าประตู",
+            "en": "Door to door"
+          },
+          "name": {
+            "ko": "일반(중형) 택시 — 미터기",
+            "th": "แท็กซี่ทั่วไป (ขนาดกลาง) — ใช้มิเตอร์",
+            "en": "Standard (mid-size) taxi — metered"
+          },
+          "operator": "제주 일반택시",
+          "fare": {
+            "krw": 35000,
+            "usd": 26.06,
+            "thb": 892,
+            "note": {
+              "ko": "공항 공식 예상 요금(중문관광단지, 80분). 실제는 미터·장거리·심야 할증에 따라 달라짐(다른 자료 30,600~35,000원).",
+              "th": "ราคาประมาณทางการ (จุงมุน 80 นาที) จริงขึ้นกับมิเตอร์/ระยะไกล/กลางคืน (แหล่งอื่น 30,600–35,000 วอน)",
+              "en": "Airport-published estimate (Jungmun, 80 min). Actual varies with meter, long-distance, and night surcharge (other sources KRW 30,600–35,000)."
+            }
+          },
+          "duration": {
+            "ko": "약 50~80분",
+            "th": "ประมาณ 50–80 นาที",
+            "en": "About 50–80 min"
+          },
+          "night": {
+            "ko": "심야할증 23:00~04:00 +20%, 20km 초과 장거리 운임 +20%(중형). 기본요금 2km 4,300원, 126m/31초당 100원. 제주도 내 통행료 없음.",
+            "th": "ส่วนเพิ่มกลางคืน 23:00–04:00 +20%, ระยะเกิน 20 กม. เพิ่มค่าโดยสาร +20% (ขนาดกลาง) เริ่มต้น 2 กม. 4,300 วอน, 126 ม./31 วิ 100 วอน ไม่มีค่าทางด่วนในเกาะเชจู",
+            "en": "Night 23:00–04:00 +20%; long distance over 20 km +20% distance fare (mid-size). Base KRW 4,300 for 2 km, KRW 100 per 126 m/31 sec. No tolls on Jeju."
+          },
+          "boarding": {
+            "ko": "제주공항 국내선 도착층 1층 3번 게이트 건너편 택시 승차장.",
+            "th": "สถานีแท็กซี่ฝั่งตรงข้ามประตู 3 ชั้น 1 อาคารผู้โดยสารในประเทศ สนามบินเชจู",
+            "en": "Jeju Airport domestic arrivals 1F, across from Gate 3."
+          },
+          "pros": {
+            "ko": [
+              "문 앞까지, 24시간",
+              "3~4인 일행이면 유리",
+              "짐이 많을 때 편함"
+            ],
+            "th": [
+              "ถึงหน้าประตู 24 ชม.",
+              "กลุ่ม 3–4 คนคุ้ม",
+              "สะดวกเมื่อกระเป๋าเยอะ"
+            ],
+            "en": [
+              "Door-to-door, 24 hours",
+              "Good for 3–4 people",
+              "Convenient with luggage"
+            ]
+          },
+          "cons": {
+            "ko": [
+              "성수기·심야에 대기 줄",
+              "장거리·심야 할증"
+            ],
+            "th": [
+              "คิวยาวช่วงไฮซีซัน/กลางคืน",
+              "มีส่วนเพิ่มระยะไกล/กลางคืน"
+            ],
+            "en": [
+              "Long queues at peak/night",
+              "Long-distance and night surcharges"
+            ]
+          },
+          "recommendedFor": {
+            "ko": "가족·소그룹, 짐이 많을 때",
+            "th": "ครอบครัว/กลุ่มเล็ก กระเป๋าเยอะ",
+            "en": "Families, small groups, lots of luggage"
+          },
+          "tips": {
+            "ko": [
+              "호출 앱 예상요금과 미터기를 비교하세요.",
+              "장거리는 렌터카·리무진 버스와 비교해 보세요."
+            ],
+            "th": [
+              "เทียบราคาในแอปเรียกรถกับมิเตอร์",
+              "ระยะไกลให้เทียบกับรถเช่า/รถบัสลิมูซีน"
+            ],
+            "en": [
+              "Compare the ride-hailing app estimate with the meter.",
+              "Compare long trips with a rental car or limousine bus."
+            ]
+          },
+          "ctaIds": [
+            "trip-cju-transfer",
+            "klook-cju-private"
+          ],
+          "sources": [
+            "s_jeju_taxi_airport",
+            "s_jeju_taxi_zayeon",
+            "s_jeju600"
+          ]
+        },
+        {
+          "id": "cju-taxi-deluxe-jungmun",
+          "mode": "taxi",
+          "badge": {
+            "ko": "모범·대형",
+            "th": "โมบอม/ใหญ่",
+            "en": "Deluxe / large"
+          },
+          "name": {
+            "ko": "모범·대형택시 (7~11인승)",
+            "th": "แท็กซี่โมบอม/ขนาดใหญ่ (7–11 ที่นั่ง)",
+            "en": "Deluxe / large taxi (7–11 seats)"
+          },
+          "operator": "제주 모범·대형택시",
+          "fare": {
+            "krw": 63000,
+            "usd": 46.92,
+            "thb": 1605,
+            "note": {
+              "ko": "공항 공식 예상 요금(중문관광단지, 80분). 모범·대형 기준.",
+              "th": "ราคาประมาณทางการ (จุงมุน 80 นาที) อัตราโมบอม/ใหญ่",
+              "en": "Airport-published estimate (Jungmun, 80 min), deluxe/large."
+            }
+          },
+          "duration": {
+            "ko": "약 50~80분",
+            "th": "ประมาณ 50–80 นาที",
+            "en": "About 50–80 min"
+          },
+          "night": {
+            "ko": "심야 23:00~04:00 +20%. 모범·대형은 기본 2km 6,000원, 거리요금 120~164m당 200원(자료에 따라 상이).",
+            "th": "กลางคืน 23:00–04:00 +20% เริ่มต้น 2 กม. 6,000 วอน, 120–164 ม. ต่อ 200 วอน (ต่างกันตามแหล่ง)",
+            "en": "Night 23:00–04:00 +20%. Base KRW 6,000 for 2 km; KRW 200 per 120–164 m (sources differ)."
+          },
+          "boarding": {
+            "ko": "제주공항 국내선 1층 3번 게이트 건너편 모범·대형 승차장.",
+            "th": "สถานีแท็กซี่โมบอม/ใหญ่ฝั่งตรงข้ามประตู 3 ชั้น 1",
+            "en": "Jeju Airport 1F, deluxe/large taxi stand across from Gate 3."
+          },
+          "pros": {
+            "ko": [
+              "넓은 차량, 짐·인원이 많을 때",
+              "모범·대형은 장거리 추가 할증 없음"
+            ],
+            "th": [
+              "รถกว้าง สำหรับกระเป๋า/คนเยอะ",
+              "โมบอม/ใหญ่ไม่มีส่วนเพิ่มระยะไกล"
+            ],
+            "en": [
+              "Spacious for luggage/groups",
+              "No long-distance surcharge for deluxe/large"
+            ]
+          },
+          "cons": {
+            "ko": [
+              "일반택시보다 1.7~2배 비쌈"
+            ],
+            "th": [
+              "แพงกว่าทั่วไปประมาณ 1.7–2 เท่า"
+            ],
+            "en": [
+              "About 1.7–2× the standard fare"
+            ]
+          },
+          "recommendedFor": {
+            "ko": "가족·단체, 골프·큰 캐리어",
+            "th": "ครอบครัว/กลุ่ม กระเป๋ากอล์ฟ/ใหญ่",
+            "en": "Families, groups, golf bags/large luggage"
+          },
+          "tips": {
+            "ko": [
+              "대형승합(점보)은 기사 협의 정액인 경우가 많으니 탑승 전 요금을 확인하세요."
+            ],
+            "th": [
+              "รถตู้ใหญ่ (จัมโบ้) มักตกลงราคากับคนขับ ตรวจราคาก่อนขึ้น"
+            ],
+            "en": [
+              "Jumbo vans often use a negotiated flat fare — confirm before boarding."
+            ]
+          },
+          "ctaIds": [
+            "klook-cju-private",
+            "trip-cju-transfer"
+          ],
+          "sources": [
+            "s_jeju_taxi_airport",
+            "s_jeju_taxi_zayeon",
+            "s_jeju_taxi_interpark"
+          ]
+        }
+      ],
+      "routeTips": {
+        "ko": [
+          "서귀포칼호텔까지 갈 때는 601번(컨벤션센터 종점)이 아니라 600번인지 확인하세요.",
+          "중문은 20km가 넘어 택시 일반요금에 장거리 할증(거리요금 20% 증가)이 적용됩니다."
+        ],
+        "th": [
+          "ถ้าจะไปโรงแรมซอควิโปคัล ต้องขึ้น 600 ไม่ใช่ 601 (601 สิ้นสุดที่ ICC)",
+          "จุงมุนไกลเกิน 20 กม. แท็กซี่ทั่วไปมีส่วนเพิ่มระยะไกล (ค่าโดยสารต่อระยะ +20%)"
+        ],
+        "en": [
+          "To reach the Seogwipo KAL Hotel, take route 600, not 601 (which ends at ICC).",
+          "Jungmun is over 20 km, so standard taxis apply the long-distance surcharge (+20% distance fare)."
+        ]
+      },
+      "sources": [
+        "s_jeju600",
+        "s_jeju_bus_atag",
+        "s_jeju_taxi_airport",
+        "s_jeju_live_taxi"
+      ]
+    },
+    {
+      "id": "cju-seogwipo",
+      "airport": {
+        "code": "CJU",
+        "name": {
+          "ko": "제주국제공항",
+          "th": "สนามบินนานาชาติเชจู",
+          "en": "Jeju International Airport"
+        },
+        "iata": "CJU"
+      },
+      "destination": {
+        "id": "seogwipo",
+        "name": {
+          "ko": "서귀포시",
+          "th": "เมืองซอควิโป",
+          "en": "Seogwipo City"
+        }
+      },
+      "title": {
+        "ko": "제주공항(CJU) → 서귀포 교통 비교",
+        "th": "เชจู (CJU) → ซอควิโป: เปรียบเทียบการเดินทาง",
+        "en": "Jeju Airport (CJU) → Seogwipo: transport comparison"
+      },
+      "headline": {
+        "ko": "서귀포칼호텔·중문 경유는 600번(5,500원·1시간 43분), 서귀포터미널은 800·801번(5,000원·1시간 20분), 급행 181·182번은 3,000원 이하입니다. 택시는 약 38,000~45,000원(일반)·65,000원(모범).",
+        "th": "ไปโรงแรมคัล/ผ่านจุงมุนใช้ 600 (5,500 วอน 1 ชม. 43 นาที); สถานีซอควิโปใช้ 800/801 (5,000 วอน 1 ชม. 20 นาที); รถด่วน 181/182 ไม่เกิน 3,000 วอน แท็กซี่ประมาณ 38,000–45,000 วอน (ทั่วไป)/65,000 วอน (โมบอม)",
+        "en": "For the KAL Hotel via Jungmun, route 600 (KRW 5,500, 1 h 43 min); for Seogwipo Terminal, routes 800/801 (KRW 5,000, 1 h 20 min); express 181/182 is KRW 3,000 or less. Taxi about KRW 38,000–45,000 (standard) / KRW 65,000 (deluxe)."
+      },
+      "bestFor": {
+        "ko": "서귀포 시내·칼호텔·중문 경유 숙소",
+        "th": "ที่พักเมืองซอควิโป/โรงแรมคัล/ผ่านจุงมุน",
+        "en": "Seogwipo City, KAL Hotel, and stays via Jungmun"
+      },
+      "cards": [
+        {
+          "id": "cju-bus600-seogwipo",
+          "mode": "airport-bus",
+          "badge": {
+            "ko": "서귀포 호텔 직행",
+            "th": "ตรงโรงแรมซอควิโป",
+            "en": "Direct to Seogwipo hotels"
+          },
+          "name": {
+            "ko": "공항 리무진 600 (서귀포칼호텔)",
+            "th": "รถบัสลิมูซีนสนามบิน 600 (โรงแรมซอควิโปคัล)",
+            "en": "Airport Limousine 600 (Seogwipo KAL Hotel)"
+          },
+          "operator": "제주 리무진버스",
+          "fare": {
+            "krw": 5500,
+            "usd": 4.1,
+            "thb": 140,
+            "note": {
+              "ko": "서귀포칼호텔 어른 5,500원. 중고생 4,400원·초등생 2,800원.",
+              "th": "ถึงโรงแรมซอควิโปคัล ผู้ใหญ่ 5,500 วอน มัธยม 4,400 วอน ประถม 2,800 วอน",
+              "en": "Seogwipo KAL Hotel adult KRW 5,500; middle/high school KRW 4,400; elementary KRW 2,800."
+            }
+          },
+          "duration": {
+            "ko": "약 1시간 43분 (서귀포칼호텔)",
+            "th": "ประมาณ 1 ชม. 43 นาที (โรงแรมซอควิโปคัล)",
+            "en": "About 1 h 43 min (Seogwipo KAL Hotel)"
+          },
+          "schedule": {
+            "ko": "공항 06:30~22:20 (하루 20회, 낮 50분 간격). 5번 게이트 앞 리무진 승차장.",
+            "th": "สนามบิน 06:30–22:20 (20 เที่ยว/วัน กลางวันทุก 50 นาที) หน้าเกต 5",
+            "en": "Airport 06:30–22:20 (20 trips/day, every 50 min daytime). Gate 5 limousine stop."
+          },
+          "pros": {
+            "ko": [
+              "서귀포 숙소·호텔단지까지 환승 없이 직행",
+              "5,500원으로 저렴",
+              "큰 캐리어 적재"
+            ],
+            "th": [
+              "ตรงถึงโรงแรมซอควิโปไม่ต้องต่อรถ",
+              "ถูก 5,500 วอน",
+              "ใส่กระเป๋าใหญ่ได้"
+            ],
+            "en": [
+              "Direct to Seogwipo hotels",
+              "Cheap at KRW 5,500",
+              "Loads large suitcases"
+            ]
+          },
+          "cons": {
+            "ko": [
+              "1시간 43분으로 긴 편",
+              "현금 불가"
+            ],
+            "th": [
+              "ใช้เวลา 1 ชม. 43 นาที",
+              "ไม่รับเงินสด"
+            ],
+            "en": [
+              "1 h 43 min is long",
+              "No cash"
+            ]
+          },
+          "recommendedFor": {
+            "ko": "서귀포 시내·칼호텔 인근 숙소",
+            "th": "ที่พักในเมืองซอควิโป/ใกล้โรงแรมคัล",
+            "en": "Stays in Seogwipo City or near the KAL Hotel"
+          },
+          "tips": {
+            "ko": [
+              "서귀포에서 공항으로 갈 땐 서귀포칼호텔 20:35 막차(공항 22:27 도착)를 확인하세요.",
+              "서귀포터미널 쪽이면 800·801번이 더 가깝습니다."
+            ],
+            "th": [
+              "ขากลับจากซอควิโป เที่ยวสุดท้ายจากโรงแรมคัล 20:35 (ถึงสนามบิน 22:27)",
+              "ถ้าพักใกล้สถานีซอควิโปใช้ 800/801 สะดวกกว่า"
+            ],
+            "en": [
+              "From Seogwipo to the airport, the last 600 leaves the KAL Hotel at 20:35 (airport 22:27).",
+              "For the Seogwipo terminal, routes 800/801 are closer."
+            ]
+          },
+          "ctaIds": [
+            "klook-cju-private",
+            "trip-cju-transfer"
+          ],
+          "sources": [
+            "s_jeju600",
+            "s_jeju_bus_atag"
+          ]
+        },
+        {
+          "id": "cju-bus800-seogwipo",
+          "mode": "airport-bus",
+          "badge": {
+            "ko": "서귀포터미널·평화로",
+            "th": "สถานีซอควิโป·ถนนพยองฮวา",
+            "en": "Seogwipo Terminal · Pyeonghwa-ro"
+          },
+          "name": {
+            "ko": "공항 리무진 800·801 (서귀포터미널·서귀포등기소)",
+            "th": "รถบัสลิมูซีนสนามบิน 800·801 (สถานีซอควิโป/ที่ว่าการทะเบียนซอควิโป)",
+            "en": "Airport Limousine 800 / 801 (Seogwipo Terminal · Seogwipo Registry Office)"
+          },
+          "operator": "제주 리무진버스",
+          "fare": {
+            "krw": 5000,
+            "usd": 3.72,
+            "thb": 127,
+            "note": {
+              "ko": "서귀포 어른 5,000원(구간별 1,300~5,000원).",
+              "th": "ถึงซอควิโปผู้ใหญ่ 5,000 วอน (ตามช่วง 1,300–5,000 วอน)",
+              "en": "Seogwipo adult KRW 5,000 (KRW 1,300–5,000 by section)."
+            }
+          },
+          "duration": {
+            "ko": "약 1시간 20분 (중문 미경유)",
+            "th": "ประมาณ 1 ชม. 20 นาที (ไม่ผ่านจุงมุน)",
+            "en": "About 1 h 20 min (does not pass Jungmun)"
+          },
+          "schedule": {
+            "ko": "800번 공항 06:50~20:15 (14회) · 801번 공항 07:10~21:35 (15회) · 4번 게이트 앞 5번 승차장.",
+            "th": "800 สนามบิน 06:50–20:15 (14 เที่ยว) · 801 สนามบิน 07:10–21:35 (15 เที่ยว) · เกต 4 ช่อง 5",
+            "en": "800 airport 06:50–20:15 (14 trips) · 801 airport 07:10–21:35 (15 trips) · Gate 4, stop 5."
+          },
+          "pros": {
+            "ko": [
+              "서귀포 시내(터미널)까지 가장 빠른 리무진 루트",
+              "평화로 직행으로 경치·시간 안정",
+              "5,000원"
+            ],
+            "th": [
+              "ถึงสถานีซอควิโปเร็วที่สุดในบรรดาลิมูซีน",
+              "วิ่งถนนพยองฮวาเวลาแน่นอน",
+              "5,000 วอน"
+            ],
+            "en": [
+              "Fastest limousine route to Seogwipo town (terminal)",
+              "Direct via Pyeonghwa-ro",
+              "KRW 5,000"
+            ]
+          },
+          "cons": {
+            "ko": [
+              "중문 경유 안 함",
+              "저녁 일부 편은 공항 정차 조건 확인 필요(서귀포→공항 방향)"
+            ],
+            "th": [
+              "ไม่ผ่านจุงมุน",
+              "ขากลับบางเที่ยวช่วงเย็นอาจไม่แวะสนามบิน ต้องตรวจเงื่อนไข"
+            ],
+            "en": [
+              "Does not serve Jungmun",
+              "Some evening return trips may skip the airport — check conditions"
+            ]
+          },
+          "recommendedFor": {
+            "ko": "서귀포 버스터미널 인근·혁신도시 숙소",
+            "th": "ที่พักใกล้สถานีซอควิโป/เขตเมืองนวัตกรรม",
+            "en": "Stays near Seogwipo Bus Terminal or the Innovation City"
+          },
+          "tips": {
+            "ko": [
+              "서귀포에서 공항으로 올 때 19:35 이후 800번은 공항에 들르지 않는 경우가 있어 18:55(공항 20:07)를 마지막으로 계획하세요."
+            ],
+            "th": [
+              "ขากลับจากซอควิโป รอบหลัง 19:35 ของ 800 อาจไม่เข้า สนามบิน ให้ใช้รอบ 18:55 (ถึงสนามบิน 20:07) เป็นเที่ยวสุดท้าย"
+            ],
+            "en": [
+              "From Seogwipo, 800 trips after 19:35 may skip the airport; plan the 18:55 (airport 20:07) as the last reliable trip."
+            ]
+          },
+          "ctaIds": [
+            "airalo-esim"
+          ],
+          "sources": [
+            "s_jeju600",
+            "s_jeju_bus_atag"
+          ]
+        },
+        {
+          "id": "cju-bus181-seogwipo",
+          "mode": "express-bus",
+          "badge": {
+            "ko": "급행·최저가",
+            "th": "รถด่วน·ถูกที่สุด",
+            "en": "Express · cheapest"
+          },
+          "name": {
+            "ko": "급행 181·182번 (공항→서귀포)",
+            "th": "รถด่วน 181·182 (สนามบิน→ซอควิโป)",
+            "en": "Express 181 / 182 (Airport → Seogwipo)"
+          },
+          "operator": "제주 급행버스",
+          "fare": {
+            "krw": {
+              "min": 2000,
+              "max": 3000
+            },
+            "usd": {
+              "min": 1.49,
+              "max": 2.23
+            },
+            "thb": {
+              "min": 51,
+              "max": 76
+            },
+            "isRange": true,
+            "note": {
+              "ko": "급행버스 교통카드 2,000~3,000원(거리 비례, 최대 3,000원).",
+              "th": "รถด่วนบัตรขนส่ง 2,000–3,000 วอนตามระยะทาง สูงสุด 3,000 วอน",
+              "en": "Express bus KRW 2,000–3,000 with transit card (distance-based, max KRW 3,000)."
+            }
+          },
+          "duration": {
+            "ko": "181번 약 1시간 26분 · 182번 약 1시간 10분",
+            "th": "181 ประมาณ 1 ชม. 26 นาที · 182 ประมาณ 1 ชม. 10 นาที",
+            "en": "181 about 1 h 26 min · 182 about 1 h 10 min"
+          },
+          "schedule": {
+            "ko": "181번 공항 06:40~22:15 (19회) · 182번 공항 06:45~21:30 (19회).",
+            "th": "181 สนามบิน 06:40–22:15 (19 เที่ยว) · 182 06:45–21:30 (19 เที่ยว)",
+            "en": "181 airport 06:40–22:15 (19 trips) · 182 06:45–21:30 (19 trips)."
+          },
+          "pros": {
+            "ko": [
+              "3,000원 이하로 서귀포까지",
+              "배차·시간대가 넓음",
+              "182는 중문 경유"
+            ],
+            "th": [
+              "ไปซอควิโปไม่เกิน 3,000 วอน",
+              "มีเที่ยวหลากหลายถึงดึก",
+              "182 ผ่านจุงมุน"
+            ],
+            "en": [
+              "Reach Seogwipo for KRW 3,000 or less",
+              "Wide span of departures",
+              "182 serves Jungmun"
+            ]
+          },
+          "cons": {
+            "ko": [
+              "일반 좌석·큰 짐 불편",
+              "현금 불가"
+            ],
+            "th": [
+              "ที่นั่งธรรมดา กระเป๋าใหญ่ไม่สะดวก",
+              "ไม่รับเงินสด"
+            ],
+            "en": [
+              "Regular seats — awkward for big luggage",
+              "No cash"
+            ]
+          },
+          "recommendedFor": {
+            "ko": "서귀포행 가성비·시간 유연 여행자",
+            "th": "ไปซอควิโปแบบประหยัด/เวลายืดหยุ่น",
+            "en": "Budget and flexible travelers to Seogwipo"
+          },
+          "tips": {
+            "ko": [
+              "서귀포 시청·올레시장 방면은 181·182 정류장 확인."
+            ],
+            "th": [
+              "ไปศาลากลาง/ตลาดโอลเล ตรวจป้าย 181/182"
+            ],
+            "en": [
+              "Check 181/182 stops for City Hall or Olle Market."
+            ]
+          },
+          "ctaIds": [
+            "airalo-esim"
+          ],
+          "sources": [
+            "s_jeju_bus_atag",
+            "s_jeju600"
+          ]
+        },
+        {
+          "id": "cju-taxi-standard-seogwipo",
+          "mode": "taxi",
+          "badge": {
+            "ko": "문 앞까지",
+            "th": "ถึงหน้าประตู",
+            "en": "Door to door"
+          },
+          "name": {
+            "ko": "일반(중형) 택시 — 미터기",
+            "th": "แท็กซี่ทั่วไป (ขนาดกลาง) — ใช้มิเตอร์",
+            "en": "Standard (mid-size) taxi — metered"
+          },
+          "operator": "제주 일반택시",
+          "fare": {
+            "krw": {
+              "min": 38000,
+              "max": 45000
+            },
+            "usd": {
+              "min": 28.3,
+              "max": 33.51
+            },
+            "thb": {
+              "min": 968,
+              "max": 1147
+            },
+            "isRange": true,
+            "note": {
+              "ko": "장거리 할증(20km 초과) 포함 미터 추정. 공항 공식 표에는 중문(35,000원·80분)만 있고 서귀포는 미표기. 다른 자료 37,600~45,000원.",
+              "th": "ประมาณค่ามิเตอร์รวมส่วนเพิ่มระยะไกล (เกิน 20 กม.) ตารางทางการสนามบินมีเฉพาะจุงมุน (35,000 วอน/80 นาที) ไม่มีซอควิโป แหล่งอื่น 37,600–45,000 วอน",
+              "en": "Meter estimate including the long-distance surcharge (over 20 km). The airport table lists only Jungmun (KRW 35,000 / 80 min), not Seogwipo. Other sources: KRW 37,600–45,000."
+            }
+          },
+          "duration": {
+            "ko": "약 55~80분",
+            "th": "ประมาณ 55–80 นาที",
+            "en": "About 55–80 min"
+          },
+          "night": {
+            "ko": "심야할증 23:00~04:00 +20%, 20km 초과 장거리 운임 +20%(중형). 기본요금 2km 4,300원, 126m/31초당 100원. 제주도 내 통행료 없음.",
+            "th": "ส่วนเพิ่มกลางคืน 23:00–04:00 +20%, ระยะเกิน 20 กม. เพิ่มค่าโดยสาร +20% (ขนาดกลาง) เริ่มต้น 2 กม. 4,300 วอน, 126 ม./31 วิ 100 วอน ไม่มีค่าทางด่วนในเกาะเชจู",
+            "en": "Night 23:00–04:00 +20%; long distance over 20 km +20% distance fare (mid-size). Base KRW 4,300 for 2 km, KRW 100 per 126 m/31 sec. No tolls on Jeju."
+          },
+          "boarding": {
+            "ko": "제주공항 국내선 도착층 1층 3번 게이트 건너편 택시 승차장.",
+            "th": "สถานีแท็กซี่ฝั่งตรงข้ามประตู 3 ชั้น 1 อาคารผู้โดยสารในประเทศ สนามบินเชจู",
+            "en": "Jeju Airport domestic arrivals 1F, across from Gate 3."
+          },
+          "pros": {
+            "ko": [
+              "문 앞까지, 24시간",
+              "3~4인 일행이면 유리",
+              "짐이 많을 때 편함"
+            ],
+            "th": [
+              "ถึงหน้าประตู 24 ชม.",
+              "กลุ่ม 3–4 คนคุ้ม",
+              "สะดวกเมื่อกระเป๋าเยอะ"
+            ],
+            "en": [
+              "Door-to-door, 24 hours",
+              "Good for 3–4 people",
+              "Convenient with luggage"
+            ]
+          },
+          "cons": {
+            "ko": [
+              "성수기·심야에 대기 줄",
+              "장거리·심야 할증"
+            ],
+            "th": [
+              "คิวยาวช่วงไฮซีซัน/กลางคืน",
+              "มีส่วนเพิ่มระยะไกล/กลางคืน"
+            ],
+            "en": [
+              "Long queues at peak/night",
+              "Long-distance and night surcharges"
+            ]
+          },
+          "recommendedFor": {
+            "ko": "가족·소그룹, 짐이 많을 때",
+            "th": "ครอบครัว/กลุ่มเล็ก กระเป๋าเยอะ",
+            "en": "Families, small groups, lots of luggage"
+          },
+          "tips": {
+            "ko": [
+              "호출 앱 예상요금과 미터기를 비교하세요.",
+              "장거리는 렌터카·리무진 버스와 비교해 보세요."
+            ],
+            "th": [
+              "เทียบราคาในแอปเรียกรถกับมิเตอร์",
+              "ระยะไกลให้เทียบกับรถเช่า/รถบัสลิมูซีน"
+            ],
+            "en": [
+              "Compare the ride-hailing app estimate with the meter.",
+              "Compare long trips with a rental car or limousine bus."
+            ]
+          },
+          "ctaIds": [
+            "trip-cju-transfer",
+            "klook-cju-private"
+          ],
+          "sources": [
+            "s_jeju_taxi_airport",
+            "s_jeju_taxi_zayeon",
+            "s_jeju600"
+          ]
+        },
+        {
+          "id": "cju-taxi-deluxe-seogwipo",
+          "mode": "taxi",
+          "badge": {
+            "ko": "모범·대형",
+            "th": "โมบอม/ใหญ่",
+            "en": "Deluxe / large"
+          },
+          "name": {
+            "ko": "모범·대형택시 (7~11인승)",
+            "th": "แท็กซี่โมบอม/ขนาดใหญ่ (7–11 ที่นั่ง)",
+            "en": "Deluxe / large taxi (7–11 seats)"
+          },
+          "operator": "제주 모범·대형택시",
+          "fare": {
+            "krw": 65000,
+            "usd": 48.4,
+            "thb": 1656,
+            "note": {
+              "ko": "참고 추정(중형 약 37,600원의 약 1.7~1.8배). 모범·대형 택시 기준, 장거리 할증 없음(대형), 심야 +20%.",
+              "th": "ประมาณอ้างอิง (ประมาณ 1.7–1.8 เท่าของขนาดกลาง 37,600 วอน) อัตราโมบอม/ใหญ่ ไม่มีส่วนเพิ่มระยะไกล แต่กลางคืน +20%",
+              "en": "Reference estimate (about 1.7–1.8× the mid-size KRW 37,600). Deluxe/large fare; no long-distance surcharge for large taxis, night +20%."
+            }
+          },
+          "duration": {
+            "ko": "약 55~80분",
+            "th": "ประมาณ 55–80 นาที",
+            "en": "About 55–80 min"
+          },
+          "night": {
+            "ko": "심야 23:00~04:00 +20%. 모범·대형은 기본 2km 6,000원, 거리요금 120~164m당 200원(자료에 따라 상이).",
+            "th": "กลางคืน 23:00–04:00 +20% เริ่มต้น 2 กม. 6,000 วอน, 120–164 ม. ต่อ 200 วอน (ต่างกันตามแหล่ง)",
+            "en": "Night 23:00–04:00 +20%. Base KRW 6,000 for 2 km; KRW 200 per 120–164 m (sources differ)."
+          },
+          "boarding": {
+            "ko": "제주공항 국내선 1층 3번 게이트 건너편 모범·대형 승차장.",
+            "th": "สถานีแท็กซี่โมบอม/ใหญ่ฝั่งตรงข้ามประตู 3 ชั้น 1",
+            "en": "Jeju Airport 1F, deluxe/large taxi stand across from Gate 3."
+          },
+          "pros": {
+            "ko": [
+              "넓은 차량, 짐·인원이 많을 때",
+              "모범·대형은 장거리 추가 할증 없음"
+            ],
+            "th": [
+              "รถกว้าง สำหรับกระเป๋า/คนเยอะ",
+              "โมบอม/ใหญ่ไม่มีส่วนเพิ่มระยะไกล"
+            ],
+            "en": [
+              "Spacious for luggage/groups",
+              "No long-distance surcharge for deluxe/large"
+            ]
+          },
+          "cons": {
+            "ko": [
+              "일반택시보다 1.7~2배 비쌈"
+            ],
+            "th": [
+              "แพงกว่าทั่วไปประมาณ 1.7–2 เท่า"
+            ],
+            "en": [
+              "About 1.7–2× the standard fare"
+            ]
+          },
+          "recommendedFor": {
+            "ko": "가족·단체, 골프·큰 캐리어",
+            "th": "ครอบครัว/กลุ่ม กระเป๋ากอล์ฟ/ใหญ่",
+            "en": "Families, groups, golf bags/large luggage"
+          },
+          "tips": {
+            "ko": [
+              "대형승합(점보)은 기사 협의 정액인 경우가 많으니 탑승 전 요금을 확인하세요."
+            ],
+            "th": [
+              "รถตู้ใหญ่ (จัมโบ้) มักตกลงราคากับคนขับ ตรวจราคาก่อนขึ้น"
+            ],
+            "en": [
+              "Jumbo vans often use a negotiated flat fare — confirm before boarding."
+            ]
+          },
+          "ctaIds": [
+            "klook-cju-private",
+            "trip-cju-transfer"
+          ],
+          "sources": [
+            "s_jeju_taxi_airport",
+            "s_jeju_taxi_zayeon",
+            "s_jeju_taxi_interpark"
+          ]
+        }
+      ],
+      "routeTips": {
+        "ko": [
+          "서귀포에서 공항으로 돌아올 때 800번은 19:35 이후 편이 공항에 들르지 않을 수 있어 18:55(공항 20:07)를 마지막으로 잡으세요.",
+          "600번 서귀포칼호텔 막차는 20:35(공항 22:27 도착), 601번 컨벤션센터 막차는 21:43(공항 22:58)."
+        ],
+        "th": [
+          "ขากลับจากซอควิโป สาย 800 หลัง 19:35 อาจไม่แวะสนามบิน ให้ใช้ 18:55 (ถึงสนามบิน 20:07) เป็นเที่ยวสุดท้ายที่ชัวร์",
+          "600 จากโรงแรมคัลเที่ยวสุดท้าย 20:35 (ถึงสนามบิน 22:27); 601 จาก ICC 21:43 (ถึงสนามบิน 22:58)"
+        ],
+        "en": [
+          "Returning from Seogwipo, 800 trips after 19:35 may skip the airport — plan on the 18:55 (airport 20:07) as the last reliable trip.",
+          "Route 600 from the KAL Hotel ends at 20:35 (airport 22:27); 601 from ICC at 21:43 (airport 22:58)."
+        ]
+      },
+      "sources": [
+        "s_jeju600",
+        "s_jeju_bus_atag",
+        "s_jeju_taxi_interpark",
+        "s_jeju_taxi_zayeon",
+        "s_jeju_live_taxi"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s_arex_official",
+      "title": "AREX 직통열차 소개 · 일반열차 운임 안내",
+      "org": "공항철도 AREX",
+      "url": "https://www.airportrailroad.com/train/express/introduce",
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "s_newsis_arex",
+      "title": "공항 갈 때 뭐 타지?…공항철도 3가지 열차 비교 (2026-07-18)",
+      "org": "뉴시스",
+      "url": "https://www.newsis.com/view/NISX20260715_0003711028",
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "s_slowmap_arex",
+      "title": "공항철도 요금표와 소요시간, 직통·일반 비교 (2026-10-21)",
+      "org": "느린지도",
+      "url": "https://slowmap.kr/airport/transit/train/",
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "s_visitseoul_airport",
+      "title": "공항에서 시내로 — 인천공항 서울시내 교통 (2026-06 기준)",
+      "org": "서울관광재단 VisitSeoul",
+      "url": "https://korean.visitseoul.net/airport-to-seoul",
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "s_airportlimousine",
+      "title": "공항리무진 공식 노선·운임·시간표 안내",
+      "org": "공항리무진",
+      "url": "https://www.airportlimousine.co.kr/sub/sub01_01.php",
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "s_airport_bus_2026",
+      "title": "2026 인천공항 리무진버스 시간표·요금 총정리 (2026-11-05)",
+      "org": "make2t",
+      "url": "https://www.make2t.kr/2026/11/2026-incheon-airport-limousine-bus-timetable.html",
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "s_innerkorea_bus",
+      "title": "인천공항 리무진 버스 가이드: 서울·부산 이동법 (2026-11)",
+      "org": "Inner Korea",
+      "url": "https://innerkorea.com/guide/ko/incheon-airport-limousine-bus-guide",
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "s_icn_taxi",
+      "title": "인천국제공항 택시이용안내 (요금·승차장·할증)",
+      "org": "인천국제공항공사",
+      "url": "https://www.airport.kr/ap_ko/986/subview.do",
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "s_seoul_taxi_fare",
+      "title": "서울 택시요금 — 인터내셔널택시 구간요금제 인천공항↔서울시",
+      "org": "서울특별시",
+      "url": "https://news.seoul.go.kr/traffic/archives/1659",
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "s_intltaxi",
+      "title": "인터내셔널 택시 — 서울 공식 지정 택시 서비스",
+      "org": "서울시 지정 인터내셔널택시",
+      "url": "https://www.intltaxi.co.kr/?lang=ko",
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "s_trip_icn_city",
+      "title": "인천국제공항에서 서울까지 가는 방법 (AREX·리무진·국제택시)",
+      "org": "트립닷컴",
+      "url": "https://kr.trip.com/transport/airport-city/incheon-international-airport-to-seoul.html",
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "s_gimhae_limousine",
+      "title": "김해공항 리무진 버스 시간표·요금·정류장 (2026-12-10)",
+      "org": "dikr",
+      "url": "https://dikr.co.kr/%ea%b9%80%ed%95%b4%ea%b3%b5%ed%95%ad-%eb%a6%ac%eb%ac%b4%ec%a7%84-%eb%b2%84%ec%8a%a4-%ec%8b%9c%ea%b0%84%ed%91%9c-%ed%95%b4%ec%9a%b4%eb%8c%80%c2%b7%ec%84%9c%eb%a9%b4-%eb%85%b8%ec%84%a0-%ec%9a%94/",
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "s_busan_limousine_update",
+      "title": "김해공항 리무진버스 노선 및 요금 개편 안내 (2026-01-05 시행)",
+      "org": "웰로 / 부산광역시",
+      "url": "https://www.welfarehello.com/community/hometownNews/%EA%B9%80%ED%95%B4%EA%B3%B5%ED%95%AD-%EB%A6%AC%EB%AC%B4%EC%A7%84%EB%B2%84%EC%8A%A4-%EB%85%B8%EC%84%A0-%EB%B0%8F-%EC%9A%94%EA%B8%88-%EA%B0%9C%ED%8E%B8-%EC%95%88%EB%82%B4--d7d6f6a0-0edb-4980-b36e-1d43033aa7f4",
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "s_make2t_gimhae",
+      "title": "김해공항 리무진 버스 시간표｜해운대·서면 노선 요금 및 예매 (2026-12-11)",
+      "org": "make2t",
+      "url": "https://blog.make2t.kr/2026/12/gimhae-airport-limousine-busgimhae-airport-limousine-bus.html",
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "s_gimhae_taxi",
+      "title": "김해공항 택시 — 기본요금·구간별 예상요금·심야할증 (2026-11-14)",
+      "org": "다보리",
+      "url": "https://dabori.co.kr/taxi/gimhae-airport-taxi/",
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "s_gimhae_lightrail",
+      "title": "김해공항 경전철 타는 법 — 사상·대저 환승·부산역 (2026-11-12)",
+      "org": "LazyScheme",
+      "url": "https://go.lazyscheme.com/gimhae-airport-light-rail/",
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "s_bglrt_fare",
+      "title": "노선/운임검색 — 부산김해경전철 공항역~사상",
+      "org": "부산김해경전철",
+      "url": "http://www.bglrt.com/00011/00168/00012.web?endcode=917&flag=&startcode=901",
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "s_humetro_route",
+      "title": "사이버스테이션 — 김해공항역→부산역 경로·요금 조회",
+      "org": "부산교통공사",
+      "url": "https://work.humetro.busan.kr/homepage/cyberstation/map.do?cyber_kinds=1&e_name=%EB%B6%80%EC%82%B0&s_name=%EA%B3%B5%ED%95%AD",
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "s_soar_busan",
+      "title": "김해공항에서 부산 시내 가는 법 2026｜서면·해운대·남포동 (2026-11-17)",
+      "org": "SOAR",
+      "url": "https://soar.com.tw/ko/articles/busan-airport-to-city",
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "s_jeju600",
+      "title": "제주 600번 리무진버스 시간표와 요금, 601·800번 비교 (2026-12-19)",
+      "org": "제주닷컴",
+      "url": "https://www.jeju.com/blog/flight-jeju-limousine-bus-600",
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "s_jeju_bus_atag",
+      "title": "제주공항 버스 시간표와 요금 — 600·800·801·급행 181·182 (2026-11-17)",
+      "org": "지역한눈",
+      "url": "https://athatbuilding.com/jeju-airport-bus/",
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "s_jeju365",
+      "title": "제주공항에서 제주시 가는 법 — 365번 시간표·요금 (2026-12-17)",
+      "org": "EZKoreaTravel",
+      "url": "https://ezkoreatravel.com/ko/airports/jeju/jeju-city/",
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "s_jeju_taxi_airport",
+      "title": "제주공항 주요 구간별 요금 (한국공항공사 앱 안내)",
+      "org": "한국공항공사",
+      "url": "https://www.airport.co.kr/mKor/cms/frCon/index.do?CONTENTS_NO=7&MENU_ID=290",
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "s_jeju_taxi_zayeon",
+      "title": "제주공항 택시 승차장 위치와 요금 2026 (2026-10-31)",
+      "org": "비아루",
+      "url": "https://zayeon2.com/jeju-airport-taxi-guide/",
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "s_jeju_taxi_interpark",
+      "title": "제주공항 주요 구간별/택시 종류별 택시요금 정리",
+      "org": "인터파크투어 블로그",
+      "url": "https://interparktour.tistory.com/1218",
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "s_jeju_live_taxi",
+      "title": "Jeju Airport Taxi Fares 2026 — official tariff calculation",
+      "org": "Jeju Live",
+      "url": "https://jeju-live.com/en/charter/jeju-taxi-fares",
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "s_klook_arex",
+      "title": "AREX 인천국제공항 공항철도 바우처 (activity 1163)",
+      "org": "Klook",
+      "url": "https://www.klook.com/ko/activity/1163-airport-to-seoul-city-center-arex-train-incheon/",
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "s_klook_icn_bus",
+      "title": "인천공항 리무진 버스 티켓 (activity 121308)",
+      "org": "Klook",
+      "url": "https://www.klook.cn/zh-CN/activity/121308-incheon-airport-limousine-bus-ticket/",
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "s_trip_arex",
+      "title": "[교환 없이 바로 사용] Arex 인천서울공항철도 (product 109941358)",
+      "org": "Trip.com",
+      "url": "https://kr.trip.com/things-to-do/detail/109941358/",
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "s_trip_icn_transfer",
+      "title": "인천국제공항 픽업/샌딩",
+      "org": "Trip.com",
+      "url": "https://kr.trip.com/airport-transfers/airport-icn/",
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "s_trip_pus_transfer",
+      "title": "부산 공항 픽업/샌딩 (김해공항)",
+      "org": "Trip.com",
+      "url": "https://kr.trip.com/airport-transfers/busan/airport-pus/",
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "s_trip_cju_transfer",
+      "title": "제주국제공항 픽업/샌딩",
+      "org": "Trip.com",
+      "url": "https://kr.trip.com/airport-transfers/airport-cju/",
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "s_klook_pus_transfer",
+      "title": "Gimhae International Airport Transfers",
+      "org": "Klook",
+      "url": "https://www.klook.com/ko/airport-transfers/service/pus-gimhae-international-airport/",
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "s_klook_cju_transfer",
+      "title": "제주국제공항 공항 이동 서비스",
+      "org": "Klook",
+      "url": "https://www.klook.com/ko/airport-transfers/service/cju-jeju-international-airport/",
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "s_klook_icn_transfer",
+      "title": "인천공항 공항 이동 서비스",
+      "org": "Klook",
+      "url": "https://www.klook.com/ko/airport-transfers/service/icn-incheon-international-airport/",
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "s_tiqets_arex",
+      "title": "서울역: 인천공항에서 출발하는 공항철도 (AREX) 티켓 (P1120944)",
+      "org": "Tiqets (modu-kr partner pool)",
+      "url": "https://www.tiqets.com/ko/seoul-attractions-c73067/tickets-for-seoul-station-airport-railroad-express-arex-from-incheon-airport-p1120944/",
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "s_airalo_esim",
+      "title": "South Korea eSIM 5GB / 7 days (Airalo)",
+      "org": "Airalo (modu-kr partner pool)",
+      "url": "https://www.airalo.com/south-korea-esim/jang-7days-5gb",
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "s_fx",
+      "title": "ExchangeRate-API USD latest rates (2026-12-20 00:02 UTC)",
+      "org": "exchangerate-api.com",
+      "url": "https://open.er-api.com/v6/latest/USD",
+      "checkedAt": "2026-12-21"
+    }
+  ]
+}
