@@ -1,0 +1,2390 @@
+{
+  "schema": "dpick-una-pack/v1",
+  "kind": "una-articles-pack",
+  "generatedAt": "2026-12-20T15:25:00Z",
+  "generatedAtKst": "2026-12-20 00:25 KST (2026-12-21)",
+  "asOfDate": "2026-12-20",
+  "site": "https://dpick.pages.dev",
+  "author": "una (@una78) 원고 · DPick(모두) 패키징",
+  "source": [
+    "memory/clones/8daa6489-una78/pickle/2026-12-20-2307/received/0-round3-global-articles.md (guides 3편 KO/TH/EN)",
+    "memory/clones/8daa6489-una78/pickle/2026-12-20-2307/received/1-round2-th-en-growth-pack.md §2 (SEO 5편 기획)",
+    "dpick-calc-seo-20261220.json (v2 정정 수치) / dpick-travel-20261220.json"
+  ],
+  "count": 19,
+  "counts": {
+    "guides": 9,
+    "seo": 10,
+    "total": 19
+  },
+  "imagesNote": "images CLI 사용 credits 소진(energy_exhausted)으로 신규 생성 불가 → dpick-assets 기존 공용 WebP 재사용 (finance-tips-01/04/05, travel-02/03, inbound-kr-04).",
+  "articles": [
+    {
+      "id": "dpick-una-global-20261220-01-korea-net-salary-severance-calculator-2026-ko",
+      "kind": "tip",
+      "badge": "추천가이드",
+      "lang": "ko",
+      "title": "2026 한국 실수령액·국민연금·퇴직금 계산 가이드 — 외국인 직장인용",
+      "summary": "2026년 기준 세전 연봉 5,000만원·비과세 식대 월 20만원·부양가족 1명이면 월 실수령액은 약 3,533,169원(연 42,398,024원)입니다. 4대보험 요율, 소득세 구간, 퇴직금 공식(1일 평균임금×30일×재직일수÷365)을 외국인 직장인 눈높이로 정리했습니다.",
+      "points": [
+        "2026년 4대보험: 국민연금 9.5%(근로자 4.75%), 건강보험 7.19%(3.595%), 장기요양 0.9448%, 고용보험(실업급여) 1.8%(0.9%)",
+        "세전 연봉 5,000만원·식대 20만원·부양가족 1명 → 월 실수령 약 3,533,169원(연 42,398,024원)",
+        "퇴직금 = 1일 평균임금 × 30일 × (재직일수 ÷ 365), 계속근로 1년 이상·4주 평균 주 15시간 이상",
+        "2026 최저시급 10,320원 · 월 209시간 2,156,880원 · 주휴수당 82,560원(주 40시간)",
+        "2027년 국민연금 10%(근로자 5.0%), 최저시급 10,700원 예정"
+      ],
+      "slug": "korea-net-salary-severance-calculator-2026",
+      "path": "/articles/korea-net-salary-severance-calculator-2026",
+      "canonicalUrl": "https://dpick.pages.dev/articles/korea-net-salary-severance-calculator-2026",
+      "metaDescription": "2026년 4대보험 요율(국민연금 4.75%, 건강보험 3.595%)과 소득세, 퇴직금 공식을 외국인 직장인 눈높이로 정리하고 연봉 실수령액·퇴직금 계산기로 연결합니다.",
+      "alternates": {
+        "ko": "https://dpick.pages.dev/articles/korea-net-salary-severance-calculator-2026",
+        "th": "https://dpick.pages.dev/th/articles/korea-net-salary-severance-calculator-2026",
+        "en": "https://dpick.pages.dev/en/articles/korea-net-salary-severance-calculator-2026"
+      },
+      "disclosure": "이 글은 자체 계산기로 연결되며 제휴 링크가 포함될 수 있습니다. 제휴 링크를 통해 예약·구매가 이루어지면 디픽이 일정액의 커미션을 지급받습니다.",
+      "readMinutes": 9,
+      "publishedAt": "2026-12-20T14:50:00Z",
+      "body": [
+        {
+          "h": "한눈에 보기",
+          "p": "2026년 기준, 세전 연봉 5,000만 원·비과세 식대 월 20만 원·부양가족 1명이면 월 실수령액은 약 3,533,169원(연 42,398,024원)이고, 퇴직금은 1일 평균임금 × 30일 × (재직일수 ÷ 365)로 계산합니다.\n이 글은 2026년 4대보험 요율, 소득세 구간, 퇴직금 공식을 외국인 직장인 눈높이로 정리하고 디픽 계산기로 연결합니다 — 2026년 12월 20일 기준."
+        },
+        {
+          "h": "월 실수령액 한눈에 — 연봉 5,000만원과 1억원 비교",
+          "p": "실수령액은 세전 연봉, 부양가족 수, 비과세 식대에 따라 달라집니다. 디픽 연봉 실수령액 계산기의 두 가지 대표 예시를 비교하면 다음과 같습니다.\n표 · 연봉 5,000만원(식대 월 20만·부양 1명) vs 1억원(식대 월 20만·부양 2명)\n• 4대보험(연): 4,624,920원 · 8,604,360원\n• 소득세+지방소득세(연): 2,977,056원 · 13,091,432원\n• 총 공제(연): 7,601,976원 · 21,695,792원\n• 연 실수령: 42,398,024원 · 78,304,208원\n• 월 실수령: 3,533,169원 · 6,525,351원\n숫자는 공개된 요율로 계산한 추정치이며, 부양가족과 각종 공제에 따라 달라집니다."
+        },
+        {
+          "h": "2026년 4대보험 요율 — 근로자는 얼마를 내나",
+          "p": "2026년 근로자는 국민연금 4.75%, 건강보험 3.595%, 고용보험(실업급여) 0.9%를 부담하고, 장기요양보험료는 건강보험료의 약 13.14%(급여의 약 0.4724%)입니다. 산재보험과 고용안정·직업능력개발 사업은 사업주가 전액 부담하므로 급여에서 빠지지 않습니다.\n• 국민연금 9.5%(근로자 4.75%) — 기준소득월액 410,000~6,590,000원(2026.7.1~2027.6.30)\n• 건강보험 7.19%(근로자 3.595%)\n• 장기요양 0.9448% — 건강보험료의 13.14%\n• 고용보험(실업급여) 1.8%(근로자 0.9%)\n• 2027년 변경: 국민연금 10%(근로자 5.0%), 건강보험 7.19% 동결, 장기요양 요율은 미정"
+        },
+        {
+          "h": "소득세 — 6~45% 누진세율과 공제",
+          "p": "한국 소득세는 과세표준에 6~45%의 누진세율을 적용하고 지방소득세 10%를 더합니다. 디픽 계산기는 근로소득공제, 1인당 연 150만 원 기본공제, 국민연금 공제, 근로소득세액공제, 표준세액공제 130,000원을 반영합니다.\n• 1,400만원 이하 6% · 5,000만원 이하 15% · 8,800만원 이하 24% · 1.5억원 이하 35%\n• 3억원 이하 38% · 5억원 이하 40% · 10억원 이하 42% · 10억원 초과 45%\n비과세 식대는 월 20만 원 한도가 일반적이며(회사 규정에 따라 다름), 카드·의료비 등 추가 세액공제는 연말정산에서 정산합니다."
+        },
+        {
+          "h": "퇴직금 — 요건과 공식",
+          "p": "퇴직금(퇴직급여)은 계속근로 1년 이상, 4주 평균 주 15시간 이상 근무한 근로자에게 지급됩니다. 공식은 1일 평균임금 × 30일 × (재직일수 ÷ 365)입니다.\n• 평균임금 = 퇴직 전 3개월 임금 총액 ÷ 그 기간의 달력 일수(89~92일). 상여금·미사용 연차수당은 직전 1년 금액의 3/12을 가산\n• 평균임금이 통상임금보다 낮으면 통상임금으로 계산\n• 365일 미만 근무(또는 주 15시간 미만)는 지급 대상이 아님(계산기 0원)\n표 · 퇴직금 예시 2건 (2026-12-20 디픽 퇴직금 계산기 기준)\n• 예시 1: 2020-01-01~2026-12-31, 재직 2,557일·근속 7년, 3개월 급여 9,000,000원(92일) → 1일 평균 97,826원 → 세전 20,559,559원\n• 예시 2: 2016-03-02~2026-06-30, 재직 3,773일·근속 11년, 3개월 급여 9,900,000원+상여 600,000원+연차수당 100,000원=10,600,000원(91일) → 1일 평균 116,484원 → 세전 36,122,655원\n• 퇴직소득세: 예시 1 165,429원+지방소득세 16,542원=181,971원(세후 20,377,588원) / 예시 2 270,943원+27,094원=298,037원(세후 35,824,618원)\n퇴직금이 300만 원을 넘으면 IRP 계좌로 받는 것이 원칙이며, IRP로 받으면 퇴직소득세가 바로 떼이지 않고 이연됩니다. 연금으로 받으면 연금소득세 3.3~5.5%, 연금 외로 인출하면 퇴직소득세+10%가 적용됩니다."
+        },
+        {
+          "h": "2026 최저시급과 주휴수당",
+          "p": "2026년 최저시급은 10,320원입니다. 월 209시간 기준 세전 2,156,880원, 연 25,882,560원이며, 4대보험과 세금을 빼면 월 약 1,924,484원(식대 0원·부양가족 1명 기준)입니다.\n• 주휴수당: 주 15시간 이상 근무하고 개근하면 지급, 최대 8시간×시급(주 40시간 = 주 82,560원). 5인 미만 사업장도 적용\n• 2027년 최저시급은 10,700원(월 2,236,300원)으로 오릅니다"
+        },
+        {
+          "h": "정리 — 회사 급여명세서와 맞춰 볼 4가지",
+          "p": "• 급여명세서를 위 4대보험 요율과 비교 — 특히 국민연금은 기준소득월액으로 계산됩니다\n• 이름·계좌·보험 정보가 외국인등록증(ARC)과 같은지 확인\n• 근로계약서와 근무일 기록을 보관해 퇴직금 계산에 대비\n• 연말정산 때 카드 공제 등 추가 혜택을 디픽 카드 공제 계산기로 확인\n외국인 근로자의 국민연금 가입·급여는 국적과 체류자격에 따라 다를 수 있으니 회사나 국민연금공단에 확인하세요. 이 글은 법률·세무 자문이 아닙니다."
+        },
+        {
+          "h": "자주 묻는 질문 — 연봉 5,000만원 실수령액은?",
+          "p": "월 약 3,533,169원(연 42,398,024원)입니다. 비과세 식대 월 20만 원, 부양가족 1명 기준이며 4대보험 4,624,920원, 소득세·지방소득세 2,977,056원이 공제됩니다."
+        },
+        {
+          "h": "왜 국민연금이 월급의 4.75%와 조금 다른가요?",
+          "p": "국민연금은 매달 실제 급여가 아니라 해마다 정하는 기준소득월액(2026년 7월~2027년 6월 410,000~6,590,000원)으로 계산하기 때문입니다."
+        },
+        {
+          "h": "1년 미만 근무도 퇴직금을 받을 수 있나요?",
+          "p": "아니요. 계속근로 1년 이상이고 4주 평균 주 15시간 이상이어야 합니다. 계산기도 재직일수 365일 미만이면 0원으로 표시합니다."
+        },
+        {
+          "h": "퇴직금을 IRP로 받으면 무엇이 다른가요?",
+          "p": "IRP로 받으면 당장 세금을 떼지 않고 이연합니다. 연금으로 받으면 3.3~5.5%의 연금소득세, 연금 외로 찾으면 퇴직소득세+10%가 적용됩니다. 300만 원을 넘는 퇴직금은 IRP로 받는 것이 원칙입니다."
+        },
+        {
+          "h": "👉 직접 계산해 보기",
+          "p": "• 연봉 실수령액 계산기: https://dpick.pages.dev/?lang=ko#calc-salary\n• 퇴직금 계산기: https://dpick.pages.dev/?lang=ko#calc-severance\n• 최저시급·주휴수당 계산기: https://dpick.pages.dev/?lang=ko#calc-minwage\n• 연말정산 카드 공제 계산기: https://dpick.pages.dev/?lang=ko#calc-card"
+        },
+        {
+          "h": "참고",
+          "p": "모든 숫자는 2026년 12월 20일 기준 공개 법령·요율로 계산한 참고용 추정치입니다. 실제 금액은 급여명세서, 회사, 국민연금공단 또는 세무 전문가 확인을 우선하세요. 이 글에는 제휴 링크가 포함될 수 있습니다."
+        }
+      ],
+      "author": "una (@una78) 원고 · DPick 정리",
+      "asOfDate": "2026-12-20",
+      "image": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-finance-tips-20261220-01a.webp",
+      "images": [
+        "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-finance-tips-20261220-01a.webp",
+        "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-finance-tips-20261220-01b.webp"
+      ],
+      "imageAlt": [
+        "2026 실수령액을 보여 주는 스마트폰과 책상 위 급여명세서",
+        "책상 위 장부와 커피, 출근 준비"
+      ],
+      "imageCaption": [
+        "연봉 실수령액을 확인하는 직장인 (AI 연출 이미지)",
+        "월급 계산을 준비하는 책상 (AI 연출 이미지)"
+      ],
+      "imageMeta": [
+        {
+          "url": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-finance-tips-20261220-01a.webp",
+          "alt": "2026 실수령액을 보여 주는 스마트폰과 책상 위 급여명세서",
+          "caption": "연봉 실수령액을 확인하는 직장인 (AI 연출 이미지)"
+        },
+        {
+          "url": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-finance-tips-20261220-01b.webp",
+          "alt": "책상 위 장부와 커피, 출근 준비",
+          "caption": "월급 계산을 준비하는 책상 (AI 연출 이미지)"
+        }
+      ],
+      "relatedCalculator": [
+        "salary",
+        "severance",
+        "minwage",
+        "card"
+      ],
+      "actionLink": {
+        "label": "🧮 연봉 실수령액 계산기로 내 월급 확인하기",
+        "url": "https://dpick.pages.dev/?lang=ko#calc-salary",
+        "subLabel": "🧮 퇴직금 계산기 보기",
+        "subUrl": "https://dpick.pages.dev/?lang=ko#calc-severance",
+        "partner": "self",
+        "merchant": "dpick",
+        "placement": "art-inline-calc",
+        "note": "자체 계산기 무료 링크(제휴 아님). 결과는 참고용 추정치입니다."
+      }
+    },
+    {
+      "id": "dpick-una-global-20261220-01-korea-net-salary-severance-calculator-2026-th",
+      "kind": "tip",
+      "badge": "คู่มือแนะนำ",
+      "lang": "th",
+      "title": "เงินเดือนสุทธิเกาหลี 2569 + เงินชดเชยการออกจากงาน (퇴직금): วิธีคำนวณประกันสังคมและภาษี",
+      "summary": "พนักงานในเกาหลีปี 2569 เงินเดือนก่อนหักภาษี 50 ล้านวอน ค่าอาหารปลอดภาษี 200,000 วอน ผู้อยู่ในอุปการะ 1 คน เหลือเงินสุทธิประมาณ 3,533,169 วอนต่อเดือน — สรุปอัตราประกันสังคม 4 ประเภท ภาษีเงินได้ และสูตรเงินชดเชย (퇴직금) พร้อมเครื่องคำนวณฟรี",
+      "points": [
+        "อัตราประกันสังคม 4 ประเภท ปี 2569: NPS 9.5% (ลูกจ้าง 4.75%), ประกันสุขภาพ 7.19% (3.595%), ประกันการดูแลระยะยาว 0.9448%, ประกันการว่างงาน 1.8% (0.9%)",
+        "เงินเดือนก่อนหักภาษี 50 ล้านวอน + ค่าอาหารปลอดภาษี 200,000 วอน + ผู้อยู่ในอุปการะ 1 คน → เงินสุทธิ 3,533,169 วอน/เดือน (42,398,024 วอน/ปี)",
+        "เงินชดเชย (퇴직금) = ค่าจ้างเฉลี่ยรายวัน × 30 วัน × (จำนวนวันทำงาน ÷ 365) — ทำงานต่อเนื่อง 1 ปีขึ้นไป และเฉลี่ย 15 ชั่วโมง/สัปดาห์ขึ้นไป",
+        "ค่าจ้างขั้นต่ำ 2569 = 10,320 วอน/ชั่วโมง · เดือนละ 209 ชั่วโมง = 2,156,880 วอน · ค่าจ้างวันหยุดรายสัปดาห์ 82,560 วอน (สัปดาห์ละ 40 ชั่วโมง)",
+        "ปี 2570: NPS เพิ่มเป็น 10% (ลูกจ้าง 5.0%) และค่าจ้างขั้นต่ำ 10,700 วอน"
+      ],
+      "slug": "korea-net-salary-severance-calculator-2026",
+      "path": "/th/articles/korea-net-salary-severance-calculator-2026",
+      "canonicalUrl": "https://dpick.pages.dev/th/articles/korea-net-salary-severance-calculator-2026",
+      "metaDescription": "เงินเดือนสุทธิเกาหลี 2569 และเงินชดเชยการออกจากงาน (퇴직금): อัตราประกันสังคม 4 ประเภท NPS 4.75% ประกันสุขภาพ 3.595% ภาษีเงินได้ ตัวอย่างเงินเดือน 50 ล้านวอน และสูตร 퇴직금 พร้อมเครื่องคำนวณฟรี",
+      "alternates": {
+        "ko": "https://dpick.pages.dev/articles/korea-net-salary-severance-calculator-2026",
+        "th": "https://dpick.pages.dev/th/articles/korea-net-salary-severance-calculator-2026",
+        "en": "https://dpick.pages.dev/en/articles/korea-net-salary-severance-calculator-2026"
+      },
+      "disclosure": "บทความนี้มีลิงก์พันธมิตรแบบเสียค่าคอมมิชชัน เมื่อคุณซื้อผ่านลิงก์ดังกล่าว DPick ได้รับค่าคอมมิชชันจาก Coupang Partners และ LinkPrice โดยยอดชำระของคุณไม่เปลี่ยนแปลง",
+      "readMinutes": 10,
+      "publishedAt": "2026-12-20T14:50:00Z",
+      "body": [
+        {
+          "h": "สรุปสั้น",
+          "p": "พนักงานในเกาหลีที่ได้เงินเดือนก่อนหักภาษี 50,000,000 วอนต่อปี โดยมีค่าอาหารปลอดภาษีเดือนละ 200,000 วอน และมีผู้อยู่ในอุปการะ 1 คน จะได้รับเงินเดือนสุทธิประมาณเดือนละ 3,533,169 วอน (ปีละ 42,398,024 วอน) ในปี 2569 (2026) ส่วนเงินชดเชยการออกจากงาน (퇴직금) คิดจาก ค่าจ้างเฉลี่ยรายวัน × 30 วัน × (จำนวนวันทำงาน ÷ 365) เช่น ทำงานมา 7 ปีด้วยค่าจ้าง 3 เดือนล่าสุดรวม 9,000,000 วอน จะได้เงินชดเชยก่อนภาษี 20,559,559 วอน และเหลือหลังภาษี 20,377,588 วอน\nบทความนี้อธิบายอัตราประกันสังคม 4 ประเภทปี 2569 สูตรภาษีเงินได้ และสูตร 퇴직금 พร้อมตัวอย่างจากเครื่องคำนวณของ DPick — ข้อมูล ณ วันที่ 20 ธันวาคม 2569"
+        },
+        {
+          "h": "เงินเดือนสุทธิเหลือเท่าไหร่? คำตอบสั้นในตารางเดียว",
+          "p": "เงินเดือนสุทธิต่างกันตามเงินเดือนก่อนหักภาษี จำนวนผู้อยู่ในอุปการะ และค่าอาหารปลอดภาษี — ตารางนี้เปรียบเทียบ 2 ระดับเงินเดือนที่ใช้บ่อยที่สุดจากเครื่องคำนวณของ DPick\nตารางที่ 1 · เปรียบเทียบเงินเดือนสุทธิจากเงินเดือนก่อนหักภาษี 2 ระดับ (ปี 2569, ข้อมูลจากเครื่องคำนวณ DPick ณ 20 ธันวาคม 2569)\n• ค่าอาหารปลอดภาษีต่อเดือน — เงินเดือนก่อนหักภาษี 50,000,000 วอน: 200,000 วอน · เงินเดือนก่อนหักภาษี 100,000,000 วอน: 200,000 วอน\n• ผู้อยู่ในอุปการะ — เงินเดือนก่อนหักภาษี 50,000,000 วอน: 1 คน · เงินเดือนก่อนหักภาษี 100,000,000 วอน: 2 คน\n• ประกันสังคม 4 ประเภทต่อปี — เงินเดือนก่อนหักภาษี 50,000,000 วอน: 4,624,920 วอน · เงินเดือนก่อนหักภาษี 100,000,000 วอน: 8,604,360 วอน\n• ภาษีเงินได้ + ภาษีเงินได้ท้องถิ่นต่อปี — เงินเดือนก่อนหักภาษี 50,000,000 วอน: 2,977,056 วอน · เงินเดือนก่อนหักภาษี 100,000,000 วอน: 13,091,432 วอน\n• รวมที่หักต่อปี — เงินเดือนก่อนหักภาษี 50,000,000 วอน: 7,601,976 วอน · เงินเดือนก่อนหักภาษี 100,000,000 วอน: 21,695,792 วอน\n• เงินเดือนสุทธิต่อปี — เงินเดือนก่อนหักภาษี 50,000,000 วอน: 42,398,024 วอน · เงินเดือนก่อนหักภาษี 100,000,000 วอน: 78,304,208 วอน\n• เงินเดือนสุทธิต่อเดือน — เงินเดือนก่อนหักภาษี 50,000,000 วอน: 3,533,169 วอน · เงินเดือนก่อนหักภาษี 100,000,000 วอน: 6,525,351 วอน\nหมายเหตุ: ตัวเลขเป็นค่าประมาณจากอัตราที่เปิดเผย จำนวนผู้อยู่ในอุปการะและค่าลดหย่อนอื่นทำให้ผลลัพธ์เปลี่ยนได้"
+        },
+        {
+          "h": "ประกันสังคม 4 ประเภท ปี 2569: ลูกจ้างจ่ายเท่าไหร่",
+          "p": "ในปี 2569 ลูกจ้างในเกาหลีจ่ายประกันสังคม 4 ประเภทจากเงินเดือน ได้แก่ กองทุนบำเหน็จบำนาญแห่งชาติ (NPS) 4.75% ประกันสุขภาพแห่งชาติ 3.595% และประกันการว่างงาน 0.9% ส่วนประกันการดูแลระยะยาวคิดเป็นประมาณ 13.14% ของเบี้ยประกันสุขภาพ\nตารางที่ 2 · อัตราประกันสังคม 4 ประเภท ปี 2569 และส่วนที่ลูกจ้างจ่าย (ที่มา: เครื่องคำนวณเงินเดือนสุทธิ DPick)\n• กองทุนบำเหน็จบำนาญแห่งชาติ (NPS) — อัตรารวม: 9.5% · ส่วนที่ลูกจ้างจ่าย: 4.75% · หมายเหตุ: นายจ้างจ่าย 4.75% · คิดจากฐานรายได้รายเดือนสำหรับคำนวณเบี้ยประกัน 410,000–6,590,000 วอน (1 ก.ค. 2569–30 มิ.ย. 2570)\n• ประกันสุขภาพแห่งชาติ — อัตรารวม: 7.19% · ส่วนที่ลูกจ้างจ่าย: 3.595% · หมายเหตุ: นายจ้างจ่าย 3.595%\n• ประกันการดูแลระยะยาว — อัตรารวม: 0.9448% · ส่วนที่ลูกจ้างจ่าย: ประมาณ 13.14% ของเบี้ยประกันสุขภาพ (≈0.4724% ของเงินเดือน) · หมายเหตุ: คิดจากเบี้ยประกันสุขภาพ\n• ประกันการว่างงาน (실업급여) — อัตรารวม: 1.8% · ส่วนที่ลูกจ้างจ่าย: 0.9% · หมายเหตุ: นายจ้างจ่าย 0.9%\n• ประกันอุบัติเหตุจากการทำงาน และเงินสมทบสร้างเสถียรภาพการจ้างงาน — อัตรารวม: — · ส่วนที่ลูกจ้างจ่าย: 0% · หมายเหตุ: นายจ้างจ่ายทั้งหมด จึงไม่ถูกหักจากเงินเดือน\n• ทำไม NPS ถึงไม่เท่ากับ 4.75% ของเงินเดือนจริง? เพราะ NPS คิดจาก \"ฐานรายได้รายเดือนสำหรับคำนวณเบี้ยประกัน\" ที่กำหนดปีละครั้ง (ปี 2569 อยู่ที่ 410,000–6,590,000 วอน) ไม่ได้คิดจากเงินเดือนของเดือนนั้นโดยตรง\n• ปี 2570 (2027) จะเปลี่ยน: NPS เพิ่มเป็น 10% (ลูกจ้าง 5.0%) ประกันสุขภาพคงอัตรา 7.19% ส่วนประกันการดูแลระยะยาวยังไม่กำหนดอัตรา"
+        },
+        {
+          "h": "ภาษีเงินได้: คิดจากฐานภาษีแบบขั้นบันได 6–45%",
+          "p": "ภาษีเงินได้เกาหลีปี 2569 คิดแบบขั้นบันไดตั้งแต่ 6% ถึง 45% จากฐานภาษีหลังหักค่าลดหย่อน และมีภาษีเงินได้ท้องถิ่นเพิ่มอีก 10% ของภาษีที่คำนวณได้\nตารางที่ 3 · อัตราภาษีเงินได้บุคคลธรรมดาเกาหลี ปี 2569 (ที่มา: เครื่องคำนวณเงินเดือนสุทธิ DPick)\n• ไม่เกิน 14,000,000: 6%\n• เกิน 14,000,000 ถึง 50,000,000: 15%\n• เกิน 50,000,000 ถึง 88,000,000: 24%\n• เกิน 88,000,000 ถึง 150,000,000: 35%\n• เกิน 150,000,000 ถึง 300,000,000: 38%\n• เกิน 300,000,000 ถึง 500,000,000: 40%\n• เกิน 500,000,000 ถึง 1,000,000,000: 42%\n• เกิน 1,000,000,000: 45%\nเครื่องคำนวณของ DPick หักค่าลดหย่อนพื้นฐาน 1,500,000 วอนต่อผู้อยู่ในอุปการะ 1 คนต่อปี ค่าลดหย่อนค่าใช้จ่ายในการทำงาน เงินสมทบ NPS เครดิตภาษีเงินได้จากการทำงาน และเครดิตภาษีมาตรฐาน 130,000 วอน — ส่วนค่าลดหย่อนบัตรเครดิต ค่ารักษาพยาบาล และเงินสมทบประกันชีวิตจะถูกปรับตอนการคำนวณภาษีปลายปี (연말정산)"
+        },
+        {
+          "h": "เงินชดเชยการออกจากงาน (퇴직금): เงื่อนไขและสูตร",
+          "p": "เงินชดเชยการออกจากงาน (퇴직금) จ่ายให้ลูกจ้างที่ทำงานต่อเนื่องครบ 1 ปีขึ้นไป และมีชั่วโมงทำงานเฉลี่ยอย่างน้อย 15 ชั่วโมงต่อสัปดาห์ (เฉลี่ย 4 สัปดาห์) โดยใช้สูตร 1 วันค่าจ้างเฉลี่ย × 30 วัน × (จำนวนวันทำงาน ÷ 365)\n• ค่าจ้างเฉลี่ยรายวัน (평균임금) = ค่าจ้างรวม 3 เดือนก่อนออกจากงาน ÷ จำนวนวันทั้งหมดในช่วงนั้น (89–92 วัน)\n• โบนัสและค่าชดเชยวันลาพักร้อนประจำปี (연차수당) ที่ยังไม่ได้ใช้ของปีก่อนหน้า: เพิ่ม 3/12 ของยอดนั้นเข้าในค่าจ้าง 3 เดือน\n• ถ้าค่าจ้างเฉลี่ยต่ำกว่าค่าจ้างปกติ (통상임금) ให้ใช้ค่าจ้างปกติในการคำนวณ\n• ทำงานไม่ถึง 365 วัน หรือเฉลี่ยต่ำกว่า 15 ชั่วโมงต่อสัปดาห์ = ไม่มีสิทธิ์ (แสดงผล 0 วอน)\nตารางที่ 4 · เปรียบเทียบเงินชดเชยการออกจากงาน 2 กรณี (ที่มา: ตัวอย่างในเครื่องคำนวณ 퇴직금 DPick)\n• วันเข้าทำงาน – วันออกจากงาน — ตัวอย่าง 1: 2020-01-01 → 2026-12-31 · ตัวอย่าง 2: 2016-03-02 → 2026-06-30\n• จำนวนวันทำงาน — ตัวอย่าง 1: 2,557 วัน (근속연수 7 ปี — เศษของปีนับเป็น 1 ปี) · ตัวอย่าง 2: 3,773 วัน (근속연수 11 ปี — เศษของปีนับเป็น 1 ปี)\n• ค่าจ้าง 3 เดือนล่าสุด — ตัวอย่าง 1: 9,000,000 วอน (92 วัน: 2026-10-01~12-31) · ตัวอย่าง 2: 9,900,000 วอน + โบนัส 2,400,000 × 3/12 = 600,000 + ค่าชดเชยวันลาพักร้อน 400,000 × 3/12 = 100,000 → 10,600,000 วอน (91 วัน: 2026-04-01~06-30)\n• ค่าจ้างเฉลี่ยรายวัน — ตัวอย่าง 1: 97,826 วอน · ตัวอย่าง 2: 116,484 วอน\n• เงินชดเชยก่อนภาษี — ตัวอย่าง 1: 20,559,559 วอน · ตัวอย่าง 2: 36,122,655 วอน\n• ภาษีเงินได้จากการชดเชยการออกจากงาน + ภาษีท้องถิ่น — ตัวอย่าง 1: 165,429 + 16,542 = 181,971 วอน · ตัวอย่าง 2: 270,943 + 27,094 = 298,037 วอน\n• เงินชดเชยหลังภาษี (รับจริง) — ตัวอย่าง 1: 20,377,588 วอน · ตัวอย่าง 2: 35,824,618 วอน\nการคิดภาษีเงินได้จากการชดเชยการออกจากงาน (퇴직소득세): เอาเงินชดเชย − ค่าลดหย่อนตามจำนวนปีที่ทำงาน (근속연수공제) → หารด้วยจำนวนปีที่ทำงาน × 12 = ค่าจ้างรายปีเฉลี่ย (환산급여) → หักค่าลดหย่อนค่าจ้างรายปีเฉลี่ย → คูณอัตราภาษีขั้นบันได → หาร 12 × จำนวนปีที่ทำงาน + ภาษีท้องถิ่น 10%\nบัญชี IRP: ถ้าเงินชดเชยเกิน 3,000,000 วอน กฎหมายกำหนดให้รับผ่านบัญชี IRP (ยกเว้นบางกรณี) การรับผ่าน IRP จะยังไม่ถูกหักภาษีทันที (เลื่อนภาษีออกไป) เมื่อรับเป็นรายปีจะเสียภาษีเงินได้รายปี 3.3–5.5% แต่ถ้าถอนนอกเหนือจากการรับรายปีจะเสียภาษีชดเชยการออกจากงาน + 10%\n근속연수는 1년 미만 끝수도 1년으로 올림합니다(소득세법 제48조). 최근 3개월 일수는 퇴직일 다음 날부터 3개월 전(말일 보정)~퇴직일, 양끝 포함으로 계산합니다(예: 2026-12-31 퇴사 → 92일)."
+        },
+        {
+          "h": "ค่าจ้างขั้นต่ำและค่าจ้างวันหยุดพักผ่อนประจำสัปดาห์ ปี 2569",
+          "p": "ปี 2569 ค่าจ้างขั้นต่ำของเกาหลีคือ 10,320 วอนต่อชั่วโมง คิดเป็นเงินเดือนก่อนหักภาษี 2,156,880 วอนต่อเดือน (209 ชั่วโมง) และ 25,882,560 วอนต่อปี — หลังหักประกันสังคมและภาษี เหลือประมาณ 1,924,484 วอนต่อเดือน (กรณีค่าอาหารปลอดภาษี 0 วอน และผู้อยู่ในอุปการะ 1 คน)\n• ค่าจ้างในวันหยุดพักผ่อนประจำสัปดาห์ (주휴수당): จ่ายเมื่อทำงานอย่างน้อย 15 ชั่วโมงต่อสัปดาห์และมาครบทุกวันตามกำหนด สูงสุด 8 ชั่วโมง × ค่าจ้างรายชั่วโมง (ทำงาน 40 ชั่วโมง/สัปดาห์ = 82,560 วอน/สัปดาห์) ใช้กับที่ทำงานที่มีลูกจ้างไม่ถึง 5 คนด้วย\n• ปี 2570: ค่าจ้างขั้นต่ำจะเพิ่มเป็น 10,700 วอนต่อชั่วโมง (เงินเดือนก่อนหักภาษี 2,236,300 วอนต่อเดือน)"
+        },
+        {
+          "h": "สรุปจุดสำคัญ: เช็ก 4 อย่างก่อนเชื่อตัวเลขของบริษัท",
+          "p": "• เทียบใบจ่ายเงินเดือน (급여명세서) กับอัตราในตารางที่ 2 — โดยเฉพาะ NPS ที่คิดจากฐานรายได้รายเดือน\n• ตรวจว่าชื่อ–เลขบัญชี–ชื่อในระบบประกันตรงกับบัตรขึ้นทะเบียนชาวต่างชาติ (외국인등록증) ของคุณ\n• เก็บสัญญาจ้างและหลักฐานวันทำงานไว้สำหรับคำนวณ 퇴직금 (วันทำงานนับจากวันเข้าถึงวันออก)\n• ตรวจสิทธิประโยชน์ตอนคำนวณภาษีปลายปี (연말정산) เช่น ค่าลดหย่อนบัตรเครดิต ด้วยเครื่องคำนวณค่าลดหย่อนภาษีบัตรเครดิต\nหมายเหตุสำหรับชาวต่างชาติ: สิทธิประโยชน์และการจ่าย NPS อาจขึ้นอยู่กับสัญชาติและสถานะการพำนัก — ตรวจสอบกับบริษัทหรือกองทุนบำเหน็จบำนาญแห่งชาติ (NPS) บทความนี้ไม่ใช่คำแนะนำทางกฎหมายหรือภาษี"
+        },
+        {
+          "h": "เงินเดือน 50,000,000 วอน เหลือเท่าไหร่?",
+          "p": "ประมาณ 3,533,169 วอนต่อเดือน (42,398,024 วอนต่อปี) กรณีค่าอาหารปลอดภาษีเดือนละ 200,000 วอน ผู้อยู่ในอุปการะ 1 คน ตามอัตราปี 2569 — ประกันสังคม 4 ประเภทหัก 4,624,920 วอนต่อปี ภาษีเงินได้และภาษีท้องถิ่น 2,977,056 วอนต่อปี"
+        },
+        {
+          "h": "ทำไมเงินสมทบ NPS ถึงไม่เท่ากับ 4.75% ของเงินเดือน?",
+          "p": "เพราะ NPS คิดจากฐานรายได้รายเดือนสำหรับคำนวณเบี้ยประกันที่ประกาศปีละครั้ง (410,000–6,590,000 วอน) ไม่ได้คิดจากเงินเดือนของเดือนนั้นโดยตรง — เดือนที่มีโบนัสหรือปีที่เงินเดือนเปลี่ยนจึงต่างกันได้"
+        },
+        {
+          "h": "ทำงานไม่ถึง 1 ปี ได้เงินชดเชยการออกจากงานไหม?",
+          "p": "ไม่ได้ ต้องทำงานต่อเนื่องครบ 1 ปี และเฉลี่ยอย่างน้อย 15 ชั่วโมงต่อสัปดาห์ (4 สัปดาห์) — เครื่องคำนวณจะแสดง 0 วอนเมื่อจำนวนวันทำงานต่ำกว่า 365 วัน"
+        },
+        {
+          "h": "รับเงินชดเชยผ่าน IRP ต่างจากการรับเป็นเงินก้อนอย่างไร?",
+          "p": "ผ่าน IRP จะยังไม่ถูกหักภาษีทันที ถ้ารับเป็นรายปีจะเสียภาษี 3.3–5.5% แต่ถ้าถอนนอกเหนือจากการรับรายปีจะเสียภาษีชดเชยการออกจากงาน + 10% — และเงินชดเชยเกิน 3,000,000 วอนต้องรับผ่าน IRP เป็นหลัก"
+        },
+        {
+          "h": "👉 คำนวณของคุณเอง",
+          "p": "• 🧮 คำนวณเงินเดือนสุทธิ: https://dpick.pages.dev/?lang=th#calc-salary\n• 🧮 คำนวณเงินชดเชยการออกจากงาน (퇴직금): https://dpick.pages.dev/?lang=th#calc-severance\n• 🧮 คำนวณค่าจ้างขั้นต่ำและค่าจ้างวันหยุดพักผ่อนประจำสัปดาห์: https://dpick.pages.dev/?lang=th#calc-minwage\n• 🧮 เครื่องคำนวณค่าลดหย่อนภาษีบัตรเครดิต (연말정산): https://dpick.pages.dev/?lang=th#calc-card"
+        },
+        {
+          "h": "ข้อควรทราบ",
+          "p": "🛒 ดูดีลของใช้ในบ้านและสินค้าขายดีวันนี้ที่ Coupang (ลิงก์พันธมิตร)\nโพสต์นี้เป็นส่วนหนึ่งของกิจกรรม Coupang Partners และ DPick ได้รับค่าคอมมิชชันตามเงื่อนไขของโครงการ\nตัวเลขทั้งหมดเป็นค่าประมาณจากกฎหมายและอัตราที่เปิดเผย ณ วันที่ 20 ธันวาคม 2569 ควรตรวจสอบกับใบจ่ายเงินเดือน หน่วยงาน หรือผู้เชี่ยวชาญภาษีอีกครั้ง"
+        }
+      ],
+      "author": "una (@una78) 원고 · DPick 정리",
+      "asOfDate": "2026-12-20",
+      "image": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-finance-tips-20261220-01a.webp",
+      "images": [
+        "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-finance-tips-20261220-01a.webp",
+        "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-finance-tips-20261220-01b.webp"
+      ],
+      "imageAlt": [
+        "พนักงานตรวจสอบเงินเดือนสุทธิจากสมาร์ทโฟนบนโต๊ะทำงาน",
+        "โต๊ะทำงานกับสมุดบัญชีและกาแฟ"
+      ],
+      "imageCaption": [
+        "พนักงานตรวจสอบเงินเดือนสุทธิ (ภาพประกอบ AI)",
+        "โต๊ะทำงานสำหรับคำนวณเงินเดือน (ภาพประกอบ AI)"
+      ],
+      "imageMeta": [
+        {
+          "url": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-finance-tips-20261220-01a.webp",
+          "alt": "พนักงานตรวจสอบเงินเดือนสุทธิจากสมาร์ทโฟนบนโต๊ะทำงาน",
+          "caption": "พนักงานตรวจสอบเงินเดือนสุทธิ (ภาพประกอบ AI)"
+        },
+        {
+          "url": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-finance-tips-20261220-01b.webp",
+          "alt": "โต๊ะทำงานกับสมุดบัญชีและกาแฟ",
+          "caption": "โต๊ะทำงานสำหรับคำนวณเงินเดือน (ภาพประกอบ AI)"
+        }
+      ],
+      "relatedCalculator": [
+        "salary",
+        "severance",
+        "minwage",
+        "card"
+      ],
+      "actionLink": {
+        "label": "🧮 คำนวณเงินเดือนสุทธิของฉัน",
+        "url": "https://dpick.pages.dev/?lang=th#calc-salary",
+        "subLabel": "🧮 คำนวณเงินชดเชยการออกจากงาน",
+        "subUrl": "https://dpick.pages.dev/?lang=th#calc-severance",
+        "partner": "self",
+        "merchant": "dpick",
+        "placement": "art-inline-calc",
+        "note": "자체 계산기 무료 링크(제휴 아님). 결과는 참고용 추정치입니다."
+      }
+    },
+    {
+      "id": "dpick-una-global-20261220-01-korea-net-salary-severance-calculator-2026-en",
+      "kind": "tip",
+      "badge": "Guide",
+      "lang": "en",
+      "title": "Korea Net Salary & Severance Pay Guide 2026: NPS, 4 Insurances, and Take-Home Pay",
+      "summary": "In 2026, a KRW 50,000,000 salary with a KRW 200,000 tax-free meal allowance and 1 dependent leaves about KRW 3,533,169 a month. 2026 insurance rates, tax brackets, and the severance formula — with free calculators.",
+      "points": [
+        "2026 4 insurances: NPS 9.5% (employee 4.75%), health 7.19% (3.595%), long-term care 0.9448%, employment (unemployment) 1.8% (0.9%)",
+        "KRW 50,000,000 salary + KRW 200,000 tax-free meal allowance + 1 dependent → about KRW 3,533,169 a month (KRW 42,398,024 a year)",
+        "Severance = average daily wage × 30 days × (days worked ÷ 365); needs 1 year of continuous service and 15+ hours a week on average",
+        "2026 minimum wage KRW 10,320/hour · 209 hours/month = KRW 2,156,880 · weekly holiday pay KRW 82,560 (40 hours/week)",
+        "From 2027: NPS 10% (employee 5.0%) and minimum wage KRW 10,700"
+      ],
+      "slug": "korea-net-salary-severance-calculator-2026",
+      "path": "/en/articles/korea-net-salary-severance-calculator-2026",
+      "canonicalUrl": "https://dpick.pages.dev/en/articles/korea-net-salary-severance-calculator-2026",
+      "metaDescription": "2026 Korea net salary and severance pay guide for foreign workers: NPS 4.75%, health insurance 3.595%, income tax brackets, worked examples, and free calculators.",
+      "alternates": {
+        "ko": "https://dpick.pages.dev/articles/korea-net-salary-severance-calculator-2026",
+        "th": "https://dpick.pages.dev/th/articles/korea-net-salary-severance-calculator-2026",
+        "en": "https://dpick.pages.dev/en/articles/korea-net-salary-severance-calculator-2026"
+      },
+      "disclosure": "This article contains affiliate links. When you buy through them, DPick earns a commission from Coupang Partners and LinkPrice. The amount you pay does not change.",
+      "readMinutes": 10,
+      "publishedAt": "2026-12-20T14:50:00Z",
+      "body": [
+        {
+          "h": "At a glance",
+          "p": "In Korea in 2026, an employee on a KRW 50,000,000 pre-tax salary with a KRW 200,000 monthly tax-free meal allowance and 1 dependent takes home about KRW 3,533,169 per month (KRW 42,398,024 per year). Severance pay (퇴직금) is calculated as average daily wage × 30 days × (days worked ÷ 365): 7 years of service on KRW 9,000,000 for the last 3 months gives KRW 20,559,559 before tax and KRW 20,377,588 after tax.\nThis guide explains the 2026 four-insurance rates, the income tax brackets, and the severance formula, with worked examples from DPick's calculators — data as of 20 December 2026."
+        },
+        {
+          "h": "Net salary at a glance: two salary levels compared",
+          "p": "Take-home pay changes with the pre-tax salary, the number of dependents, and the tax-free meal allowance. The table compares two common cases from DPick's net salary calculator.\nTable 1 · Net pay comparison at two pre-tax salary levels (2026, DPick net salary calculator, as of 20 Dec 2026)\n• Tax-free meal allowance per month — KRW 50,000,000 pre-tax: KRW 200,000 · KRW 100,000,000 pre-tax: KRW 200,000\n• Dependents — KRW 50,000,000 pre-tax: 1 · KRW 100,000,000 pre-tax: 2\n• 4 statutory insurances per year — KRW 50,000,000 pre-tax: KRW 4,624,920 · KRW 100,000,000 pre-tax: KRW 8,604,360\n• Income tax + local income tax per year — KRW 50,000,000 pre-tax: KRW 2,977,056 · KRW 100,000,000 pre-tax: KRW 13,091,432\n• Total deductions per year — KRW 50,000,000 pre-tax: KRW 7,601,976 · KRW 100,000,000 pre-tax: KRW 21,695,792\n• Net pay per year — KRW 50,000,000 pre-tax: KRW 42,398,024 · KRW 100,000,000 pre-tax: KRW 78,304,208\n• Net pay per month — KRW 50,000,000 pre-tax: KRW 3,533,169 · KRW 100,000,000 pre-tax: KRW 6,525,351"
+        },
+        {
+          "h": "The 4 insurances in 2026: what the employee actually pays",
+          "p": "In 2026 an employee pays 4.75% for the National Pension Service (NPS), 3.595% for National Health Insurance, about 13.14% of the health premium for long-term care insurance, and 0.9% for employment (unemployment) insurance.\nTable 2 · 2026 four-insurance rates and the employee's share (source: DPick net salary calculator)\n• National Pension (NPS) — Total rate: 9.5% · Employee share: 4.75% · Notes: Employer pays 4.75% · based on the monthly standard income base of KRW 410,000–6,590,000 (1 Jul 2026–30 Jun 2027)\n• National Health Insurance — Total rate: 7.19% · Employee share: 3.595% · Notes: Employer pays 3.595%\n• Long-term care insurance — Total rate: 0.9448% · Employee share: ~13.14% of the health premium (≈0.4724% of salary) · Notes: Calculated from the health premium\n• Employment insurance (unemployment benefit) — Total rate: 1.8% · Employee share: 0.9% · Notes: Employer pays 0.9%\n• Industrial accident insurance and employment-stability levies — Total rate: — · Employee share: 0% · Notes: Paid entirely by the employer; not deducted from wages\n• Why is NPS not exactly 4.75% of my monthly salary? NPS uses a \"monthly standard income base\" announced once a year (KRW 410,000–6,590,000 for 2026), not the salary of that particular month.\n• What changes in 2027: NPS rises to 10% (employee 5.0%), health insurance stays at 7.19%, and the long-term care rate is not yet set."
+        },
+        {
+          "h": "Income tax: progressive brackets from 6% to 45%",
+          "p": "Korean income tax in 2026 runs from 6% to 45% on taxable income after deductions, plus a local income tax of 10% of the calculated tax.\nTable 3 · 2026 Korean personal income tax rates (source: DPick net salary calculator)\n• Up to 14,000,000: 6%\n• Over 14,000,000 to 50,000,000: 15%\n• Over 50,000,000 to 88,000,000: 24%\n• Over 88,000,000 to 150,000,000: 35%\n• Over 150,000,000 to 300,000,000: 38%\n• Over 300,000,000 to 500,000,000: 40%\n• Over 500,000,000 to 1,000,000,000: 42%\n• Over 1,000,000,000: 45%\nDPick's calculator applies the basic deduction of KRW 1,500,000 per dependent per year, the earned income deduction, NPS contributions, the earned income tax credit, and the standard tax credit of KRW 130,000. Credit card, medical, and other deductions are settled in the February year-end tax adjustment (연말정산)."
+        },
+        {
+          "h": "Severance pay (퇴직금): eligibility and formula",
+          "p": "Severance pay is due to employees who have worked continuously for 1 year or more and averaged at least 15 hours per week (over 4 weeks), using 1 day's average wage × 30 days × (days worked ÷ 365).\n• Average daily wage = total wages for the last 3 months ÷ calendar days in that period (89–92 days)\n• Bonus and unused annual-leave pay from the previous year: add 3/12 of each to the 3-month wage total\n• If the average wage is lower than the ordinary wage, use the ordinary wage\n• Under 365 days, or under 15 hours per week on average: no statutory severance (the calculator shows KRW 0)\nTable 4 · Two severance pay examples (source: DPick severance calculator)\n• Hire date – leave date — Example 1: 2020-01-01 → 2026-12-31 · Example 2: 2016-03-02 → 2026-06-30\n• Days worked — Example 1: 2,557 days (service years 7 — any part-year rounds up to 1 year) · Example 2: 3,773 days (service years 11 — any part-year rounds up to 1 year)\n• Last 3 months' wages — Example 1: KRW 9,000,000 (92 days: 1 Oct–31 Dec 2026) · Example 2: KRW 9,900,000 + bonus KRW 2,400,000 × 3/12 = 600,000 + leave pay KRW 400,000 × 3/12 = 100,000 → KRW 10,600,000 (91 days: 1 Apr–30 Jun 2026)\n• Average daily wage — Example 1: KRW 97,826 · Example 2: KRW 116,484\n• Severance before tax — Example 1: KRW 20,559,559 · Example 2: KRW 36,122,655\n• Severance income tax + local tax — Example 1: 165,429 + 16,542 = KRW 181,971 · Example 2: 270,943 + 27,094 = KRW 298,037\n• Severance after tax — Example 1: KRW 20,377,588 · Example 2: KRW 35,824,618\nSeverance income tax is computed in steps: severance − service-years deduction → ÷ service years × 12 = annualized salary → − annualized salary deduction → × the progressive rate → ÷ 12 × service years + 10% local tax.\nIRP account: if severance exceeds KRW 3,000,000, the law generally requires payment into an IRP account. Money received through an IRP is not taxed immediately; pension payments are taxed at 3.3–5.5%, while lump-sum withdrawals outside a pension are taxed at the severance rate plus 10%."
+        },
+        {
+          "h": "2026 minimum wage and weekly holiday pay",
+          "p": "The 2026 minimum wage is KRW 10,320 per hour — KRW 2,156,880 per month before tax (209 hours) and KRW 25,882,560 per year. After the 4 insurances and tax, take-home is about KRW 1,924,484 per month (no tax-free meal allowance, 1 dependent).\n• Weekly holiday pay (주휴수당): paid when you work at least 15 hours a week and attend every scheduled day — up to 8 hours × the hourly wage (40 hours/week = KRW 82,560 per week). It also applies to workplaces with fewer than 5 employees.\n• 2027: the minimum wage rises to KRW 10,700 per hour (KRW 2,236,300 per month before tax)."
+        },
+        {
+          "h": "Key checks before you trust the payroll figure",
+          "p": "• Compare your payslip (급여명세서) with Table 2 — especially NPS, which uses the monthly standard income base\n• Check that your name and account details match your Alien Registration Card (외국인등록증)\n• Keep your employment contract and work-day records for the severance calculation (days count from hire date to leave date)\n• Use the credit card deduction calculator for the year-end tax adjustment (연말정산)\nNote for foreign workers: NPS coverage and benefits can vary with nationality and residence status — check with your employer or the NPS. This article is not legal or tax advice."
+        },
+        {
+          "h": "What is the take-home pay on a KRW 50,000,000 salary?",
+          "p": "About KRW 3,533,169 per month (KRW 42,398,024 per year) with a KRW 200,000 monthly tax-free meal allowance and 1 dependent, at 2026 rates — KRW 4,624,920 per year for the 4 insurances and KRW 2,977,056 for income and local tax."
+        },
+        {
+          "h": "Why is NPS not exactly 4.75% of my salary?",
+          "p": "Because NPS is calculated on the monthly standard income base set once a year (KRW 410,000–6,590,000), not on the salary of each month."
+        },
+        {
+          "h": "Do I get severance pay if I worked less than 1 year?",
+          "p": "No. You need 1 year of continuous employment and an average of at least 15 hours per week (over 4 weeks). The calculator returns KRW 0 when days worked are below 365."
+        },
+        {
+          "h": "How is receiving severance through an IRP different from a lump sum?",
+          "p": "Through an IRP, tax is deferred; pension payments are taxed at 3.3–5.5%, while a withdrawal outside a pension pays the severance rate plus 10%. Severance over KRW 3,000,000 must generally be paid into an IRP."
+        },
+        {
+          "h": "👉 Run your own numbers",
+          "p": "• 🧮 Net salary calculator: https://dpick.pages.dev/?lang=en#calc-salary\n• 🧮 Severance pay calculator: https://dpick.pages.dev/?lang=en#calc-severance\n• 🧮 Minimum wage & weekly holiday pay calculator: https://dpick.pages.dev/?lang=en#calc-minwage\n• 🧮 Year-end credit card deduction calculator: https://dpick.pages.dev/?lang=en#calc-card"
+        },
+        {
+          "h": "Notes",
+          "p": "🛒 See today's home & living deals and bestsellers on Coupang (affiliate link)\nThis post is part of the Coupang Partners program, and DPick receives a commission under the program.\nAll figures are estimates based on published 2026 rates as of 20 December 2026. Check your payslip, the relevant authority, or a tax professional before relying on them."
+        }
+      ],
+      "author": "una (@una78) 원고 · DPick 정리",
+      "asOfDate": "2026-12-20",
+      "image": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-finance-tips-20261220-01a.webp",
+      "images": [
+        "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-finance-tips-20261220-01a.webp",
+        "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-finance-tips-20261220-01b.webp"
+      ],
+      "imageAlt": [
+        "An office worker checking net salary on a smartphone at a desk",
+        "A desk with a ledger, glasses and coffee"
+      ],
+      "imageCaption": [
+        "An employee checking take-home pay (AI illustrative image)",
+        "A desk set up for salary calculations (AI illustrative image)"
+      ],
+      "imageMeta": [
+        {
+          "url": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-finance-tips-20261220-01a.webp",
+          "alt": "An office worker checking net salary on a smartphone at a desk",
+          "caption": "An employee checking take-home pay (AI illustrative image)"
+        },
+        {
+          "url": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-finance-tips-20261220-01b.webp",
+          "alt": "A desk with a ledger, glasses and coffee",
+          "caption": "A desk set up for salary calculations (AI illustrative image)"
+        }
+      ],
+      "relatedCalculator": [
+        "salary",
+        "severance",
+        "minwage",
+        "card"
+      ],
+      "actionLink": {
+        "label": "🧮 Calculate my net salary",
+        "url": "https://dpick.pages.dev/?lang=en#calc-salary",
+        "subLabel": "🧮 Calculate my severance pay",
+        "subUrl": "https://dpick.pages.dev/?lang=en#calc-severance",
+        "partner": "self",
+        "merchant": "dpick",
+        "placement": "art-inline-calc",
+        "note": "자체 계산기 무료 링크(제휴 아님). 결과는 참고용 추정치입니다."
+      }
+    },
+    {
+      "id": "dpick-una-global-20261220-02-bangkok-trip-checklist-hotel-cruise-esim-ko",
+      "kind": "travel",
+      "badge": "여행",
+      "lang": "ko",
+      "title": "방콕 여행 전 호텔·크루즈·eSIM 한 번에 준비하는 체크리스트",
+      "summary": "방콕 여행 전에는 호텔(아고다), 짜오프라야 디너 크루즈와 왕궁 투어(클룩), 태국 eSIM 5GB·7일(아이랄로)을 먼저 예약하세요. 2026-12-20 참고가로 투어 USD 16.05 + 크루즈 USD 43.79 + eSIM USD 7.00 = USD 66.84(약 9만 원)이며, 호텔·스파·공항 픽업은 별도입니다.",
+      "points": [
+        "왕궁·왓 프라깨우 반나절 가이드 투어 USD 16.05(약 2만 2천 원)",
+        "짜오프라야 프린세스 디너 크루즈(어퍼 덱) USD 43.79(약 5만 9천 원)",
+        "렛츠 릴렉스 스파 USD 23.35 · 태국 eSIM 5GB·7일 USD 7.00",
+        "투어+크루즈+eSIM = USD 66.84(약 9만 원), 호텔·스파·공항 픽업은 별도",
+        "사원 복장: 어깨·무릎 가리기, 사원 안에서는 모자 벗기"
+      ],
+      "slug": "bangkok-trip-checklist-hotel-cruise-esim",
+      "path": "/articles/bangkok-trip-checklist-hotel-cruise-esim",
+      "canonicalUrl": "https://dpick.pages.dev/articles/bangkok-trip-checklist-hotel-cruise-esim",
+      "metaDescription": "방콕 여행 전 호텔(아고다)·짜오프라야 디너 크루즈와 왕궁 투어(클룩)·eSIM(아이랄로)을 한 번에 준비하는 체크리스트. 2026-12-20 참고가 기준.",
+      "alternates": {
+        "ko": "https://dpick.pages.dev/articles/bangkok-trip-checklist-hotel-cruise-esim",
+        "th": "https://dpick.pages.dev/th/articles/bangkok-trip-checklist-hotel-cruise-esim",
+        "en": "https://dpick.pages.dev/en/articles/bangkok-trip-checklist-hotel-cruise-esim"
+      },
+      "disclosure": "이 포스팅은 클룩(Klook)·아이랄로(Airalo)·아고다(Agoda) 제휴마케팅 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. 제휴 링크를 통해 예약·구매가 이루어지면 일정액의 커미션을 지급받습니다.",
+      "readMinutes": 7,
+      "publishedAt": "2026-12-20T14:55:00Z",
+      "body": [
+        {
+          "h": "한눈에 보기",
+          "p": "방콕 여행 전에는 호텔(아고다), 짜오프라야 디너 크루즈와 왕궁 투어(클룩), 태국 eSIM 5GB·7일(아이랄로) 세 가지를 먼저 예약하세요. 2026-12-20 참고가로 투어 USD 16.05 + 크루즈 USD 43.79 + eSIM USD 7.00 = USD 66.84(약 9만 원)이고, 호텔·스파·공항 픽업은 별도입니다."
+        },
+        {
+          "h": "예약 3종 한 번에 보기",
+          "p": "가격은 모두 2026년 12월 20일 기준 참고가(1달러=1,350원·1달러=34.2바트)이며 날짜·좌석·환율에 따라 달라집니다.\n• 왕궁·왓 프라깨우 반나절 가이드 투어 — USD 16.05(약 2만 2천 원·약 549바트)\n• 렛츠 릴렉스 스파(센트럴월드) — USD 23.35(약 3만 2천 원·약 799바트)\n• 짜오프라야 프린세스 디너 크루즈(어퍼 덱) — USD 43.79(약 5만 9천 원·약 1,498바트)\n• 태국 eSIM 5GB·7일 — USD 7.00(약 9,500원·약 239바트)\n• 방콕 호텔 — 날짜·위치에 따라 다름(아고다에서 비교)\n• 공항 픽업 — 심야 도착이라면 비교해 두는 것이 좋음(가격은 업체별 상이)"
+        },
+        {
+          "h": "방콕 하루 동선 — 오전 왕궁, 한낮 스파, 해 질 녘 크루즈",
+          "p": "• 오전: 방콕 왕궁과 왓 프라깨우는 입구부터 줄이 길고 복장 규정이 까다로워 반나절 가이드 투어로 입장과 동선을 맡기면 편합니다. 어깨와 무릎을 가리는 옷을 입고 사원 안에서는 모자를 벗으세요.\n• 한낮: 센트럴월드 안 렛츠 릴렉스 스파에서 타이 마사지·아로마 오일 마사지로 더위를 피하세요. 인기 시간대는 미리 예약하는 편이 안전합니다.\n• 저녁: 해가 기울면 짜오프라야강으로 가 디너 크루즈(어퍼 덱)를 타고 강 양쪽 사원과 빌딩의 불빛을 봅니다. 일몰 무렵 출항편이 인기가 많습니다."
+        },
+        {
+          "h": "출발 전 체크리스트",
+          "p": "• 투어·크루즈 날짜와 좌석 등급, 호텔 픽업 포함 여부를 결제 전에 확인\n• 어깨·무릎을 가리는 복장과 얇은 가디건, 선크림, 모기 기피제\n• 태국 eSIM 5GB·7일을 출국 전 설치하고 현지 도착 후 활성화\n• 환율 1달러=1,350원·2026-12-20 기준 참고가임을 기억하고 결제 화면 최종 금액 확인"
+        },
+        {
+          "h": "정리 — 핵심 포인트",
+          "p": "• 호텔·투어/크루즈·eSIM 세 가지를 미리 예약\n• 결제 전 날짜·좌석 등급·픽업 여부 확인\n• 왕궁에서는 어깨·무릎 가리기, 사원 안 모자 벗기\n• 가격은 참고값이며 예약 시점에 달라짐"
+        },
+        {
+          "h": "자주 묻는 질문 — 짜오프라야 디너 크루즈는 미리 예약해야 하나요?",
+          "p": "일몰 출항편이 가장 인기가 많아 날짜와 좌석 등급을 먼저 확인하고 결제하세요. 호텔 픽업 포함 여부도 예약 전에 확인하는 것이 좋습니다."
+        },
+        {
+          "h": "왕궁·왓 프라깨우에는 어떤 옷을 입고 가야 하나요?",
+          "p": "어깨와 무릎을 가리는 복장이 필요하고 사원 안에서는 모자를 벗어야 합니다. 얇은 가디건을 하나 챙기세요."
+        },
+        {
+          "h": "태국 eSIM 5GB·7일은 얼마인가요?",
+          "p": "2026년 12월 20일 기준 참고가 USD 7.00(약 9,500원)입니다."
+        },
+        {
+          "h": "참고가는 언제까지 유효한가요?",
+          "p": "2026년 12월 20일, 1달러=1,350원 기준 참고값입니다. 실제 가격과 환율은 예약 날짜·시점에 따라 달라집니다."
+        },
+        {
+          "h": "👉 미리 예약하기",
+          "p": "• 🏨 방콕 호텔 가격 비교 (아고다): https://dpick.pages.dev/articles/bangkok-trip-checklist-hotel-cruise-esim\n• ✈️ 짜오프라야 디너 크루즈 (클룩): 방콕 편의 제휴 링크 확인\n• 📶 태국 eSIM 5GB·7일 (아이랄로): 방콕 편의 제휴 링크 확인\n• 📖 오리지널 여행기: https://dpick.pages.dev/articles/dpick-travel-20261220-03-bangkok-chaophraya-cruise"
+        },
+        {
+          "h": "참고",
+          "p": "아고다 링크는 아고다 일반 예약 기준 제휴 링크이며, 아고다 자체 할인코드·프로모션·패키지 예약은 제휴 수수료 대상에서 제외됩니다. 가격·환율은 2026년 12월 20일 기준(1달러=1,350원) 참고값으로 예약 시점에 달라질 수 있습니다.\n이 글은 클룩(Klook)·아이랄로(Airalo)·아고다(Agoda) 제휴마케팅 활동의 일환으로, 링크를 통한 예약 시 디픽이 일정액의 수수료를 받습니다."
+        }
+      ],
+      "author": "una (@una78) 원고 · DPick 정리",
+      "asOfDate": "2026-12-20",
+      "image": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-travel-20261220-03a.webp",
+      "images": [
+        "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-travel-20261220-03a.webp",
+        "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-travel-20261220-03b.webp"
+      ],
+      "imageAlt": [
+        "짜오프라야강 위 디너 크루즈 배와 왓 아룬의 일몰",
+        "스파 타월과 꽃, 아로마 오일"
+      ],
+      "imageCaption": [
+        "짜오프라야 디너 크루즈와 왓 아룬 일몰 (AI 연출 이미지)",
+        "렛츠 릴렉스 스파 분위기 (AI 연출 이미지)"
+      ],
+      "imageMeta": [
+        {
+          "url": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-travel-20261220-03a.webp",
+          "alt": "짜오프라야강 위 디너 크루즈 배와 왓 아룬의 일몰",
+          "caption": "짜오프라야 디너 크루즈와 왓 아룬 일몰 (AI 연출 이미지)"
+        },
+        {
+          "url": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-travel-20261220-03b.webp",
+          "alt": "스파 타월과 꽃, 아로마 오일",
+          "caption": "렛츠 릴렉스 스파 분위기 (AI 연출 이미지)"
+        }
+      ],
+      "actionLink": {
+        "label": "✈️ 짜오프라야 프린세스 디너 크루즈(어퍼 덱) 예약하기",
+        "url": "https://affiliate.klook.com/redirect?aid=148742&_currency=USD&k_site=https%3A%2F%2Fwww.klook.com%2Fko%2Factivity%2F88680-upper-deck-seat-chao-phraya-princess-cruise-bangkok&aff_label1=dpick-una-travel-klook-02-ko",
+        "partner": "klook",
+        "merchant": "klook",
+        "placement": "art-travel-activity",
+        "subId": "dpick-una-travel-klook-02-ko",
+        "locale": "ko",
+        "subIdTemplate": "dpick-una-travel-klook-02-{lang}",
+        "note": "클룩 \"방콕 차오프라야 프린세스 디너 크루즈(어퍼 덱)\" 참고가 USD 43.79(약 5만 9천 원·약 1,498바트). 1달러=1,350원·34.2바트 기준."
+      },
+      "stayCta": {
+        "label": "🏨 방콕 호텔 가격 비교하기 (아고다)",
+        "url": "https://www.agoda.com/ko-kr/partners/partnersearch.aspx?city=9395&cid=1729890&tag=dpick-una-travel-agoda-02-ko&los=2&rooms=1&adults=2",
+        "partner": "agoda",
+        "merchant": "agoda",
+        "placement": "art-travel-agoda",
+        "subId": "dpick-una-travel-agoda-02-ko",
+        "city": "방콕",
+        "agodaCityId": 9395,
+        "locale": "ko-kr",
+        "urlTemplate": "https://www.agoda.com/{locale}/partners/partnersearch.aspx?city=9395&cid=1729890&tag=dpick-una-travel-agoda-02-{lang}&los=2&rooms=1&adults=2",
+        "locales": {
+          "ko": "ko-kr",
+          "th": "th-th",
+          "en": "en-us"
+        },
+        "note": "아고다 일반 예약 기준 제휴 링크입니다. 아고다 자체 할인코드·프로모션·패키지 예약은 제휴 수수료 대상에서 제외됩니다. 도시 딥링크: 방콕(city=9395), 2026-12-20 /ko-kr/search 200 OK 확인."
+      },
+      "extraLink": {
+        "label": "📶 태국 여행 eSIM 5GB·7일 보기",
+        "url": "https://tp.media/r?campaign_id=541&marker=824226&p=8310&sub_id=dpick-una-travel-esim-02-ko&trs=619165&u=https%3A%2F%2Fwww.airalo.com%2Fthailand-esim%2Fmaew-in-7days-5gb%3Fcurrency%3DUSD",
+        "partner": "airalo",
+        "merchant": "airalo",
+        "placement": "art-travel-esim",
+        "subId": "dpick-una-travel-esim-02-ko",
+        "locale": "en",
+        "subIdTemplate": "dpick-una-travel-esim-02-{lang}",
+        "note": "아이랄로 태국 eSIM 5GB·7일 참고가 USD 7.00(약 9,500원·약 239바트)."
+      },
+      "relatedCalculator": []
+    },
+    {
+      "id": "dpick-una-global-20261220-02-bangkok-trip-checklist-hotel-cruise-esim-th",
+      "kind": "travel",
+      "badge": "ท่องเที่ยว",
+      "lang": "th",
+      "title": "เช็กอีกรอบก่อนไปกรุงเทพฯ: จองโรงแรม ล่องเรือดินเนอร์เจ้าพระยา และ eSIM ให้ครบในที่เดียว",
+      "summary": "ก่อนไปกรุงเทพฯ จองล่วงหน้า 3 อย่าง: โรงแรม (Agoda) ทัวร์พระบรมมหาราชวัง + ล่องเรือดินเนอร์เจ้าพระยา (Klook) และ eSIM ไทย 5GB/7 วัน (Airalo) — ราคาอ้างอิง ณ 20 ธันวาคม 2569 รวม 3 อย่าง USD 66.84",
+      "points": [
+        "ทัวร์พระบรมมหาราชวัง + วัดพระแก้ว USD 16.05 · ล่องเรือดินเนอร์เจ้าพระยา (อัพเปอร์เด็ค) USD 43.79",
+        "สปา Let's Relax USD 23.35 · eSIM ไทย 5GB/7 วัน USD 7.00",
+        "รวม 3 อย่าง (ทัวร์ + ล่องเรือ + eSIM) USD 66.84 · โรงแรม สปา และรับจากสนามบินแยกต่างหาก",
+        "แต่งกายเข้าพระบรมมหาราชวัง: ปิดไหล่และเข่า ไม่สวมหมวกในวัด"
+      ],
+      "slug": "bangkok-trip-checklist-hotel-cruise-esim",
+      "path": "/th/articles/bangkok-trip-checklist-hotel-cruise-esim",
+      "canonicalUrl": "https://dpick.pages.dev/th/articles/bangkok-trip-checklist-hotel-cruise-esim",
+      "metaDescription": "เช็กอีกรอบก่อนไปกรุงเทพฯ: โรงแรม (Agoda) ล่องเรือดินเนอร์เจ้าพระยา + ทัวร์พระบรมมหาราชวัง (Klook) และ eSIM 5GB/7 วัน (Airalo) ราคาอ้างอิง ณ 20 ธ.ค. 2569 รวม 3 อย่าง USD 66.84",
+      "alternates": {
+        "ko": "https://dpick.pages.dev/articles/bangkok-trip-checklist-hotel-cruise-esim",
+        "th": "https://dpick.pages.dev/th/articles/bangkok-trip-checklist-hotel-cruise-esim",
+        "en": "https://dpick.pages.dev/en/articles/bangkok-trip-checklist-hotel-cruise-esim"
+      },
+      "disclosure": "บทความนี้เป็นส่วนหนึ่งของกิจกรรมการตลาดพันธมิตรกับ Klook, Airalo และ Agoda เมื่อคุณจองผ่านลิงก์ DPick ได้รับค่าคอมมิชชันจากพันธมิตรเหล่านั้น",
+      "readMinutes": 7,
+      "publishedAt": "2026-12-20T14:55:00Z",
+      "body": [
+        {
+          "h": "สรุปสั้น",
+          "p": "ก่อนไปกรุงเทพฯ มี 3 อย่างที่ควรจองล่วงหน้า: (1) โรงแรม–ที่พักผ่าน Agoda, (2) ล่องเรือดินเนอร์เจ้าพระยาพร้อมทัวร์พระบรมมหาราชวังผ่าน Klook และ (3) eSIM ไทย 5GB ใช้ได้ 7 วันผ่าน Airalo — ราคาอ้างอิง ณ วันที่ 20 ธันวาคม 2569 สำหรับ ทัวร์ + ล่องเรือ + eSIM รวมกันคือ USD 66.84 (ประมาณ 90,000 วอน ที่ 1 USD = 1,350 วอน)"
+        },
+        {
+          "h": "ตารางเช็ก 3 อย่างก่อนจอง",
+          "p": "ตารางที่ 1 · สิ่งที่ต้องจองก่อนไปกรุงเทพฯ ราคาอ้างอิงและแพลตฟอร์ม (ที่มา: บทความกรุงเทพฯ ของ DPick, 20 ธันวาคม 2569)\n• โรงแรม/ที่พักในกรุงเทพฯ — แพลตฟอร์ม: Agoda · ราคาอ้างอิง (20 ธ.ค. 2569): ขึ้นอยู่กับโรงแรมและวันที่ · ประมาณเป็นวอน: — · หมายเหตุ: เลือกย่านตามเส้นทาง: ริมแม่น้ำเจ้าพระยา (ใกล้พระบรมมหาราชวังและท่าเรือ) หรือย่านสยาม (Central World)\n• ทัวร์พระบรมมหาราชวังและวัดพระแก้วครึ่งวัน (มีไกด์) — แพลตฟอร์ม: Klook · ราคาอ้างอิง (20 ธ.ค. 2569): USD 16.05 · ประมาณเป็นวอน: ประมาณ 22,000 วอน · หมายเหตุ: แต่งกายปิดไหล่และเข่า ถอดหมวกในวัด\n• สปา Let's Relax (Central World) — แพลตฟอร์ม: จองล่วงหน้า (บทความนี้ไม่ได้ใส่ลิงก์จองสปา) · ราคาอ้างอิง (20 ธ.ค. 2569): USD 23.35 · ประมาณเป็นวอน: ประมาณ 32,000 วอน · หมายเหตุ: ช่วงเวลายอดนิยมมักเต็ม ควรจองก่อนไป\n• ล่องเรือดินเนอร์เจ้าพระยา (Chao Phraya Princess, ชั้นบน Upper Deck) — แพลตฟอร์ม: Klook · ราคาอ้างอิง (20 ธ.ค. 2569): USD 43.79 · ประมาณเป็นวอน: ประมาณ 59,000 วอน · หมายเหตุ: รอบพระอาทิตย์ตกยอดนิยม · ตรวจวัน ชั้นที่นั่ง และรถรับจากโรงแรมก่อนจ่ายเงิน\n• eSIM ไทย 5GB / 7 วัน — แพลตฟอร์ม: Airalo · ราคาอ้างอิง (20 ธ.ค. 2569): USD 7.00 · ประมาณเป็นวอน: ประมาณ 9,500 วอน · หมายเหตุ: —\n• รถรับส่งสนามบิน (ทางเลือก) — แพลตฟอร์ม: เปรียบเทียบก่อนจอง · ราคาอ้างอิง (20 ธ.ค. 2569): บทความไม่ได้ระบุราคา · ประมาณเป็นวอน: — · หมายเหตุ: เหมาะถ้าเครื่องลงดึก\n• รวม (ทัวร์ + ล่องเรือ + eSIM) — แพลตฟอร์ม: — · ราคาอ้างอิง (20 ธ.ค. 2569): USD 66.84 · ประมาณเป็นวอน: ประมาณ 90,000 วอน · หมายเหตุ: ไม่รวมโรงแรม สปา และรถรับส่ง"
+        },
+        {
+          "h": "แพลน 1 วัน: เช้า–กลางวัน–เย็น",
+          "p": "ตารางที่ 2 · แพลนกรุงเทพฯ 1 วันจากบทความ DPick\n• เช้า — กิจกรรม: พระบรมมหาราชวังและวัดพระแก้ว กับไกด์ครึ่งวัน · ค่าใช้จ่ายอ้างอิง: USD 16.05 · หมายเหตุ: เข้าคิวยาวและมีข้อกำหนดการแต่งกาย\n• กลางวัน — กิจกรรม: สปา Let's Relax ที่ Central World · ค่าใช้จ่ายอ้างอิง: USD 23.35 · หมายเหตุ: หลบร้อนและสะดวกเพราะอยู่ในห้าง\n• เย็น — กิจกรรม: ล่องเรือดินเนอร์เจ้าพระยา (Upper Deck) · ค่าใช้จ่ายอ้างอิง: USD 43.79 · หมายเหตุ: รอบพระอาทิตย์ตกยอดนิยม มองวิวสองฝั่งแม่น้ำ\nรายละเอียดเส้นทางทั้งหมด (จุดแวะ พิกัดเวลา และภาพประกอบ) อยู่ในบทความต้นฉบับ: \"ทริปแรกในกรุงเทพฯ: พระบรมมหาราชวังตอนกลางวันและล่องเรือดินเนอร์เจ้าพระยาตอนกลางคืน\" (ต้นฉบับภาษาเกาหลี: 방콕 첫 여행, 왕궁의 낮과 짜오프라야 디너 크루즈의 밤)"
+        },
+        {
+          "h": "เช็กลิสต์ก่อนออกเดินทาง",
+          "p": "ตารางที่ 3 · เช็กลิสต์ก่อนเดินทางไปกรุงเทพฯ\n• 1 — รายการ: วันที่และชั้นที่นั่ง · รายละเอียด: ตรวจวันเดินทาง ชั้นที่นั่ง และรอบเวลาก่อนชำระเงิน\n• 2 — รายการ: รถรับจากโรงแรม · รายละเอียด: ตรวจว่าแพ็กเกจรวมรถรับส่งจากโรงแรมหรือไม่\n• 3 — รายการ: ชุดแต่งกาย · รายละเอียด: เสื้อที่ปิดไหล่และปิดเข่า (เตรียมเสื้อคลุมบาง ๆ)\n• 4 — รายการ: ของใช้ส่วนตัว · รายละเอียด: ครีมกันแดด สเปรย์กันยุง\n• 5 — รายการ: eSIM · รายละเอียด: แพ็กเกจ 5GB ใช้ได้ 7 วัน ราคาอ้างอิง USD 7.00\n• 6 — รายการ: งบประมาณ · รายละเอียด: ราคาอ้างอิง ณ 20 ธันวาคม 2569 (1 USD = 1,350 วอน) อาจเปลี่ยนตามวันและเวลาที่จอง"
+        },
+        {
+          "h": "สรุปจุดสำคัญ",
+          "p": "• จองโรงแรม ทัวร์-เรือ และ eSIM ล่วงหน้า 3 อย่างนี้ก่อนเดินทาง\n• ตรวจวันที่ ชั้นที่นั่ง และรถรับส่งก่อนชำระเงินทุกครั้ง\n• แต่งกายปิดไหล่และเข่าไปพระบรมมหาราชวัง และถอดหมวกในวัด\n• ราคาในบทความเป็นราคาอ้างอิง ไม่ใช่ราคารับประกัน — ตรวจราคาจริงตอนจอง"
+        },
+        {
+          "h": "ต้องจองล่องเรือดินเนอร์เจ้าพระยาล่วงหน้าไหม?",
+          "p": "รอบพระอาทิตย์ตกเป็นรอบยอดนิยม จึงควรตรวจวันและที่นั่งก่อนจ่ายเงิน — บทความต้นฉบับแนะนำให้ตรวจวัน ชั้นที่นั่ง และรถรับจากโรงแรมให้ครบก่อนจอง"
+        },
+        {
+          "h": "ใส่ชุดอะไรไปพระบรมมหาราชวังและวัดพระแก้ว?",
+          "p": "ต้องปิดไหล่และเข่า และถอดหมวกเมื่ออยู่ในวัด — เตรียมเสื้อคลุมบาง ๆ ไปด้วย"
+        },
+        {
+          "h": "eSIM ไทย 5GB ใช้ได้ 7 วันราคาเท่าไหร่?",
+          "p": "ราคาอ้างอิง USD 7.00 (ประมาณ 9,500 วอน) ณ วันที่ 20 ธันวาคม 2569"
+        },
+        {
+          "h": "ราคาอ้างอิงในบทความใช้ได้ถึงเมื่อไหร่?",
+          "p": "ข้อมูล ณ วันที่ 20 ธันวาคม 2569 ที่ 1 USD = 1,350 วอน — ราคาจริงและอัตราแลกเปลี่ยนอาจต่างไปตามวันและเวลาที่จอง"
+        },
+        {
+          "h": "👉 จองล่วงหน้า",
+          "p": "• 🏨 เปรียบเทียบราคาโรงแรมกรุงเทพ (Agoda)\n• ✈️ จองล่องเรือดินเนอร์เจ้าพระยา (Klook)\n• 📶 eSIM ไทย 5GB 7 วัน (Airalo)\n• 📖 อ่านบทความฉบับเต็ม: ทริปแรกในกรุงเทพฯ — พระบรมมหาราชวังตอนกลางวันและล่องเรือดินเนอร์เจ้าพระยาตอนกลางคืน"
+        },
+        {
+          "h": "ข้อควรทราบ",
+          "p": "ลิงก์ Agoda เป็นลิงก์พันธมิตรสำหรับการจองมาตรฐานของ Agoda การจองด้วยโค้ดส่วนลด โปรโมชัน หรือแพ็กเกจของ Agoda เองไม่อยู่ในขอบเขตค่าคอมมิชชัน\nราคาและอัตราแลกเปลี่ยนอ้างอิง ณ วันที่ 20 ธันวาคม 2569 (1 USD = 1,350 วอน) อาจเปลี่ยนแปลงได้เมื่อจองจริง\nบทความนี้เป็นส่วนหนึ่งของกิจกรรมการตลาดพันธมิตรกับ Klook, Airalo และ Agoda เมื่อคุณจองผ่านลิงก์ DPick ได้รับค่าคอมมิชชันจากพันธมิตรเหล่านั้น"
+        }
+      ],
+      "author": "una (@una78) 원고 · DPick 정리",
+      "asOfDate": "2026-12-20",
+      "image": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-travel-20261220-03a.webp",
+      "images": [
+        "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-travel-20261220-03a.webp",
+        "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-travel-20261220-03b.webp"
+      ],
+      "imageAlt": [
+        "เรือล่องเรือดินเนอร์บนแม่น้ำเจ้าพระยาช่วงพระอาทิตย์ตกกับวัดอรุณ",
+        "ผ้าขนหนูสปา ดอกไม้ และน้ำมันอโรมาส"
+      ],
+      "imageCaption": [
+        "ล่องเรือดินเนอร์เจ้าพระยากับวัดอรุณยามเย็น (ภาพประกอบ AI)",
+        "บรรยากาศสปา (ภาพประกอบ AI)"
+      ],
+      "imageMeta": [
+        {
+          "url": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-travel-20261220-03a.webp",
+          "alt": "เรือล่องเรือดินเนอร์บนแม่น้ำเจ้าพระยาช่วงพระอาทิตย์ตกกับวัดอรุณ",
+          "caption": "ล่องเรือดินเนอร์เจ้าพระยากับวัดอรุณยามเย็น (ภาพประกอบ AI)"
+        },
+        {
+          "url": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-travel-20261220-03b.webp",
+          "alt": "ผ้าขนหนูสปา ดอกไม้ และน้ำมันอโรมาส",
+          "caption": "บรรยากาศสปา (ภาพประกอบ AI)"
+        }
+      ],
+      "actionLink": {
+        "label": "✈️ จองล่องเรือดินเนอร์เจ้าพระยา (Klook)",
+        "url": "https://affiliate.klook.com/redirect?aid=148742&_currency=USD&k_site=https%3A%2F%2Fwww.klook.com%2Fth%2Factivity%2F88680-upper-deck-seat-chao-phraya-princess-cruise-bangkok&aff_label1=dpick-una-travel-klook-02-th",
+        "partner": "klook",
+        "merchant": "klook",
+        "placement": "art-travel-activity",
+        "subId": "dpick-una-travel-klook-02-th",
+        "locale": "th",
+        "subIdTemplate": "dpick-una-travel-klook-02-{lang}",
+        "note": "클룩 \"방콕 차오프라야 프린세스 디너 크루즈(어퍼 덱)\" 참고가 USD 43.79(약 5만 9천 원·약 1,498바트). 1달러=1,350원·34.2바트 기준."
+      },
+      "stayCta": {
+        "label": "🏨 เปรียบเทียบราคาโรงแรมกรุงเทพ (Agoda)",
+        "url": "https://www.agoda.com/th-th/partners/partnersearch.aspx?city=9395&cid=1729890&tag=dpick-una-travel-agoda-02-th&los=2&rooms=1&adults=2",
+        "partner": "agoda",
+        "merchant": "agoda",
+        "placement": "art-travel-agoda",
+        "subId": "dpick-una-travel-agoda-02-th",
+        "city": "방콕",
+        "agodaCityId": 9395,
+        "locale": "th-th",
+        "urlTemplate": "https://www.agoda.com/{locale}/partners/partnersearch.aspx?city=9395&cid=1729890&tag=dpick-una-travel-agoda-02-{lang}&los=2&rooms=1&adults=2",
+        "locales": {
+          "ko": "ko-kr",
+          "th": "th-th",
+          "en": "en-us"
+        },
+        "note": "아고다 일반 예약 기준 제휴 링크입니다. 아고다 자체 할인코드·프로모션·패키지 예약은 제휴 수수료 대상에서 제외됩니다. 도시 딥링크: 방콕(city=9395), 2026-12-20 /ko-kr/search 200 OK 확인."
+      },
+      "extraLink": {
+        "label": "📶 eSIM ไทย 5GB 7 วัน (Airalo)",
+        "url": "https://tp.media/r?campaign_id=541&marker=824226&p=8310&sub_id=dpick-una-travel-esim-02-th&trs=619165&u=https%3A%2F%2Fwww.airalo.com%2Fthailand-esim%2Fmaew-in-7days-5gb%3Fcurrency%3DUSD",
+        "partner": "airalo",
+        "merchant": "airalo",
+        "placement": "art-travel-esim",
+        "subId": "dpick-una-travel-esim-02-th",
+        "locale": "en",
+        "subIdTemplate": "dpick-una-travel-esim-02-{lang}",
+        "note": "아이랄로 태국 eSIM 5GB·7일 참고가 USD 7.00(약 9,500원·약 239바트)."
+      },
+      "relatedCalculator": []
+    },
+    {
+      "id": "dpick-una-global-20261220-02-bangkok-trip-checklist-hotel-cruise-esim-en",
+      "kind": "travel",
+      "badge": "Travel",
+      "lang": "en",
+      "title": "Bangkok Pre-Trip Checklist: Hotel, Chao Phraya Dinner Cruise & eSIM in One Place",
+      "summary": "Book three things before Bangkok: hotel (Agoda), the Grand Palace tour and Chao Phraya Princess dinner cruise (Klook), and a Thailand eSIM 5GB/7 days (Airalo). Reference prices of 20 Dec 2026: tour USD 16.05 + cruise USD 43.79 + eSIM USD 7.00 = USD 66.84.",
+      "points": [
+        "Grand Palace & Wat Phra Kaew half-day guided tour USD 16.05",
+        "Chao Phraya Princess dinner cruise (upper deck) USD 43.79",
+        "Let's Relax spa USD 23.35 · Thailand eSIM 5GB/7 days USD 7.00",
+        "Tour + cruise + eSIM = USD 66.84; hotel, spa and airport pickup are separate",
+        "Temple dress code: cover shoulders and knees, no hats inside temples"
+      ],
+      "slug": "bangkok-trip-checklist-hotel-cruise-esim",
+      "path": "/en/articles/bangkok-trip-checklist-hotel-cruise-esim",
+      "canonicalUrl": "https://dpick.pages.dev/en/articles/bangkok-trip-checklist-hotel-cruise-esim",
+      "metaDescription": "Bangkok pre-trip checklist: hotel, Chao Phraya Princess dinner cruise, Grand Palace tour, and a 5GB/7-day eSIM — reference prices as of 20 Dec 2026 (USD 66.84 for tour + cruise + eSIM).",
+      "alternates": {
+        "ko": "https://dpick.pages.dev/articles/bangkok-trip-checklist-hotel-cruise-esim",
+        "th": "https://dpick.pages.dev/th/articles/bangkok-trip-checklist-hotel-cruise-esim",
+        "en": "https://dpick.pages.dev/en/articles/bangkok-trip-checklist-hotel-cruise-esim"
+      },
+      "disclosure": "This article is part of affiliate marketing with Klook, Airalo, and Agoda. DPick earns a commission when you book through our links.",
+      "readMinutes": 7,
+      "publishedAt": "2026-12-20T14:55:00Z",
+      "body": [
+        {
+          "h": "At a glance",
+          "p": "Book three things before you fly to Bangkok: (1) your hotel through Agoda, (2) the Chao Phraya Princess dinner cruise with a Grand Palace tour through Klook, and (3) a Thailand 5GB/7-day eSIM through Airalo. At reference prices as of 20 December 2026, the tour + cruise + eSIM come to USD 66.84 (about KRW 90,000 at USD 1 = KRW 1,350)."
+        },
+        {
+          "h": "The three-booking checklist",
+          "p": "Table 1 · What to book before Bangkok: reference prices and platforms (source: DPick Bangkok article, 20 Dec 2026)\n• Bangkok hotel / accommodation — Platform: Agoda · Reference price (20 Dec 2026): Depends on hotel and dates · Approx. in KRW: — · Notes: Choose by route: riverside (near the Grand Palace and piers) or Siam (Central World)\n• Grand Palace & Wat Phra Kaew half-day guided tour — Platform: Klook · Reference price (20 Dec 2026): USD 16.05 · Approx. in KRW: about KRW 22,000 · Notes: Cover shoulders and knees; remove hats inside temples\n• Let's Relax Spa (Central World) — Platform: Book ahead (no spa booking button in this article) · Reference price (20 Dec 2026): USD 23.35 · Approx. in KRW: about KRW 32,000 · Notes: Popular time slots fill up — book before you go\n• Chao Phraya dinner cruise (Chao Phraya Princess, upper deck) — Platform: Klook · Reference price (20 Dec 2026): USD 43.79 · Approx. in KRW: about KRW 59,000 · Notes: Sunset departures are popular · check date, seat class, and hotel pickup before paying\n• Thailand eSIM 5GB / 7 days — Platform: Airalo · Reference price (20 Dec 2026): USD 7.00 · Approx. in KRW: about KRW 9,500 · Notes: —\n• Airport pickup (optional) — Platform: Compare before booking · Reference price (20 Dec 2026): No price given in the article · Approx. in KRW: — · Notes: Useful for late-night arrivals\n• Total (tour + cruise + eSIM) — Platform: — · Reference price (20 Dec 2026): USD 66.84 · Approx. in KRW: about KRW 90,000 · Notes: Excludes hotel, spa, and airport pickup"
+        },
+        {
+          "h": "One-day plan: morning, midday, evening",
+          "p": "Table 2 · One-day Bangkok plan from the DPick article\n• Morning — Activity: Grand Palace & Wat Phra Kaew half-day guided tour · Reference cost: USD 16.05 · Note: Long queues and a dress code\n• Midday — Activity: Let's Relax Spa at Central World · Reference cost: USD 23.35 · Note: Escape the heat; inside a mall, so easy to reach\n• Evening — Activity: Chao Phraya dinner cruise (upper deck) · Reference cost: USD 43.79 · Note: Sunset departures are popular; river views on both sides\nFor the full route (stops, timing, and photos), read the original feature: \"Bangkok First Trip: The Grand Palace by Day and a Chao Phraya Dinner Cruise by Night\" (Korean original: 방콕 첫 여행, 왕궁의 낮과 짜오프라야 디너 크루즈의 밤)."
+        },
+        {
+          "h": "Pre-departure checklist",
+          "p": "Table 3 · Pre-departure checklist for Bangkok\n• 1 — Item: Date and seat class · Detail: Check the date, seat class, and departure time before paying\n• 2 — Item: Hotel pickup · Detail: Check whether the package includes hotel pickup\n• 3 — Item: Clothing · Detail: Top and bottoms that cover shoulders and knees (bring a light cover-up)\n• 4 — Item: Personal items · Detail: Sunscreen, mosquito repellent\n• 5 — Item: eSIM · Detail: 5GB / 7 days, reference price USD 7.00\n• 6 — Item: Budget · Detail: Reference prices as of 20 December 2026 (USD 1 = KRW 1,350); they change with dates and booking time"
+        },
+        {
+          "h": "Key takeaways",
+          "p": "• Book three things ahead: hotel, tour/cruise, and eSIM\n• Always check the date, seat class, and pickup before paying\n• Cover shoulders and knees at the Grand Palace; remove hats inside temples\n• Prices in this article are references, not guarantees — confirm at booking"
+        },
+        {
+          "h": "Should I book the Chao Phraya dinner cruise in advance?",
+          "p": "Sunset departures are the most popular, so check the date and seat class before paying. The original article advises confirming the date, seat class, and hotel pickup before booking."
+        },
+        {
+          "h": "What should I wear to the Grand Palace and Wat Phra Kaew?",
+          "p": "Clothing that covers shoulders and knees, and no hats inside temples. Bring a light cover-up."
+        },
+        {
+          "h": "How much is the 5GB/7-day Thailand eSIM?",
+          "p": "Reference price USD 7.00 (about KRW 9,500) as of 20 December 2026."
+        },
+        {
+          "h": "How long are these reference prices valid?",
+          "p": "They are as of 20 December 2026 at USD 1 = KRW 1,350. Actual prices and exchange rates vary with the date and time of booking."
+        },
+        {
+          "h": "👉 Book ahead",
+          "p": "• 🏨 Compare Bangkok hotel prices (Agoda)\n• ✈️ Book the Chao Phraya dinner cruise (Klook)\n• 📶 Thailand eSIM 5GB / 7 days (Airalo)\n• 📖 Read the full feature: Bangkok First Trip — The Grand Palace by Day and a Chao Phraya Dinner Cruise by Night"
+        },
+        {
+          "h": "Notes",
+          "p": "Our Agoda link is an affiliate link for standard Agoda bookings. Bookings made with Agoda's own discount codes, promotions, or packages are excluded from commission.\nPrices and exchange rates are references as of 20 December 2026 (USD 1 = KRW 1,350) and may change at booking.\nThis article is part of affiliate marketing with Klook, Airalo, and Agoda. DPick earns a commission when you book through our links."
+        }
+      ],
+      "author": "una (@una78) 원고 · DPick 정리",
+      "asOfDate": "2026-12-20",
+      "image": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-travel-20261220-03a.webp",
+      "images": [
+        "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-travel-20261220-03a.webp",
+        "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-travel-20261220-03b.webp"
+      ],
+      "imageAlt": [
+        "A Chao Phraya dinner cruise boat passing Wat Arun at sunset",
+        "Spa towels, flowers and aroma oil"
+      ],
+      "imageCaption": [
+        "Chao Phraya dinner cruise at sunset (AI illustrative image)",
+        "Let's Relax spa setting (AI illustrative image)"
+      ],
+      "imageMeta": [
+        {
+          "url": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-travel-20261220-03a.webp",
+          "alt": "A Chao Phraya dinner cruise boat passing Wat Arun at sunset",
+          "caption": "Chao Phraya dinner cruise at sunset (AI illustrative image)"
+        },
+        {
+          "url": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-travel-20261220-03b.webp",
+          "alt": "Spa towels, flowers and aroma oil",
+          "caption": "Let's Relax spa setting (AI illustrative image)"
+        }
+      ],
+      "actionLink": {
+        "label": "✈️ Book the Chao Phraya dinner cruise (Klook)",
+        "url": "https://affiliate.klook.com/redirect?aid=148742&_currency=USD&k_site=https%3A%2F%2Fwww.klook.com%2Fen-US%2Factivity%2F88680-upper-deck-seat-chao-phraya-princess-cruise-bangkok&aff_label1=dpick-una-travel-klook-02-en",
+        "partner": "klook",
+        "merchant": "klook",
+        "placement": "art-travel-activity",
+        "subId": "dpick-una-travel-klook-02-en",
+        "locale": "en-US",
+        "subIdTemplate": "dpick-una-travel-klook-02-{lang}",
+        "note": "클룩 \"방콕 차오프라야 프린세스 디너 크루즈(어퍼 덱)\" 참고가 USD 43.79(약 5만 9천 원·약 1,498바트). 1달러=1,350원·34.2바트 기준."
+      },
+      "stayCta": {
+        "label": "🏨 Compare Bangkok hotel prices (Agoda)",
+        "url": "https://www.agoda.com/en-us/partners/partnersearch.aspx?city=9395&cid=1729890&tag=dpick-una-travel-agoda-02-en&los=2&rooms=1&adults=2",
+        "partner": "agoda",
+        "merchant": "agoda",
+        "placement": "art-travel-agoda",
+        "subId": "dpick-una-travel-agoda-02-en",
+        "city": "방콕",
+        "agodaCityId": 9395,
+        "locale": "en-us",
+        "urlTemplate": "https://www.agoda.com/{locale}/partners/partnersearch.aspx?city=9395&cid=1729890&tag=dpick-una-travel-agoda-02-{lang}&los=2&rooms=1&adults=2",
+        "locales": {
+          "ko": "ko-kr",
+          "th": "th-th",
+          "en": "en-us"
+        },
+        "note": "아고다 일반 예약 기준 제휴 링크입니다. 아고다 자체 할인코드·프로모션·패키지 예약은 제휴 수수료 대상에서 제외됩니다. 도시 딥링크: 방콕(city=9395), 2026-12-20 /ko-kr/search 200 OK 확인."
+      },
+      "extraLink": {
+        "label": "📶 Thailand eSIM 5GB / 7 days (Airalo)",
+        "url": "https://tp.media/r?campaign_id=541&marker=824226&p=8310&sub_id=dpick-una-travel-esim-02-en&trs=619165&u=https%3A%2F%2Fwww.airalo.com%2Fthailand-esim%2Fmaew-in-7days-5gb%3Fcurrency%3DUSD",
+        "partner": "airalo",
+        "merchant": "airalo",
+        "placement": "art-travel-esim",
+        "subId": "dpick-una-travel-esim-02-en",
+        "locale": "en",
+        "subIdTemplate": "dpick-una-travel-esim-02-{lang}",
+        "note": "아이랄로 태국 eSIM 5GB·7일 참고가 USD 7.00(약 9,500원·약 239바트)."
+      },
+      "relatedCalculator": []
+    },
+    {
+      "id": "dpick-una-global-20261220-03-korea-online-shopping-foreigner-checklist-ko",
+      "kind": "tip",
+      "badge": "추천가이드",
+      "lang": "ko",
+      "title": "한국 살면서 쿠팡·롯데온 쇼핑할 때 외국인 체크포인트 (220V·KC·결제·배송)",
+      "summary": "한국에서 쿠팡·롯데온으로 쇼핑하기 전 확인할 네 가지: (1) 220V·60Hz C/F형 둥근 2핀 플러그, (2) 전기용품 KC 인증, (3) 본인 명의 한국 휴대폰 인증과 국내 카드·계좌(또는 쿠페이), (4) 한국 내 주소. 최대혜택가와 오늘의 쇼핑랭킹100 읽는 법까지 정리했습니다.",
+      "points": [
+        "한국 전기 220V·60Hz, C/F형 둥근 2핀 — 평평한 A/B 플러그는 어댑터 필요",
+        "전기용품은 KC 인증 마크·인증번호 확인",
+        "쿠팡·롯데온 가입·결제는 본인 명의 한국 휴대폰 인증 + 국내 카드·계좌(또는 쿠페이)",
+        "배송은 한국 내 주소(한글·동·호수까지)만 가능",
+        "최대혜택가 = 카드·쿠폰 혜택을 더한 가격, 내 카드·쿠폰이 없으면 그 가격이 아님"
+      ],
+      "slug": "korea-online-shopping-foreigner-checklist",
+      "path": "/articles/korea-online-shopping-foreigner-checklist",
+      "canonicalUrl": "https://dpick.pages.dev/articles/korea-online-shopping-foreigner-checklist",
+      "metaDescription": "한국에 사는 외국인이 쿠팡·롯데온에서 전기용품과 생활용품을 살 때 볼 것: 220V·KC 인증·본인인증/결제·국내 배송·최대혜택가·랭킹100 확인 순서.",
+      "alternates": {
+        "ko": "https://dpick.pages.dev/articles/korea-online-shopping-foreigner-checklist",
+        "th": "https://dpick.pages.dev/th/articles/korea-online-shopping-foreigner-checklist",
+        "en": "https://dpick.pages.dev/en/articles/korea-online-shopping-foreigner-checklist"
+      },
+      "disclosure": "이 포스팅은 쿠팡 파트너스·링크프라이스 제휴마케팅 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. 제휴 링크를 통해 구매가 이루어지면 일정액의 커미션을 지급받습니다.",
+      "readMinutes": 8,
+      "publishedAt": "2026-12-20T15:00:00Z",
+      "body": [
+        {
+          "h": "한눈에 보기",
+          "p": "쿠팡·롯데온에서 물건을 사기 전에 네 가지를 확인하세요: (1) 한국 전기는 220V·60Hz, C/F형 둥근 2핀 플러그, (2) 전기용품은 KC 인증 마크·인증번호 확인, (3) 가입·결제는 본인 명의 한국 휴대폰 본인인증과 국내 카드/계좌 또는 쿠페이(해외카드는 Visa·Mastercard·JCB만 쿠페이로 가능), (4) 배송은 한국 내 주소(한글·동·호수까지)로만 됩니다. 화면의 최대혜택가(카드·쿠폰 혜택을 더한 가격)는 내 카드·쿠폰이 없으면 그 가격이 아닐 수 있습니다."
+        },
+        {
+          "h": "220V·플러그 — 한국과 태국은 무엇이 다른가",
+          "p": "한국은 220V 60Hz, C/F형 둥근 2핀 플러그를 씁니다. 태국(220~230V, 50Hz, A/B/C/O형)과 전압은 비슷해 220V 기기는 쓸 수 있지만, 평평한 A/B 플러그는 변환 어댑터가 필요하고 모터·타이머처럼 주파수에 민감한 기기는 50/60Hz 겸용 라벨을 확인하세요.\n• 전압: 한국 220V · 태국 220~230V\n• 주파수: 한국 60Hz · 태국 50Hz\n• 플러그: 한국 C/F형 ↔ 태국 A/B/C/O형\n• 110V 전용 기기는 한국에서 사용 금지"
+        },
+        {
+          "h": "KC 인증 — 전기용품은 마크와 인증번호 확인",
+          "p": "KC(Korea Certification)는 2009년 7월 1일 통합된 한국의 국가 인증 마크입니다. 전기용품(AC 50~1000V)은 안전인증·자율안전확인·공급자적합성확인 중 하나를 적용받습니다. 디픽 쇼핑 기사에 실제로 적힌 KC 번호 예시를 보면 다음과 같습니다.\n• 한일의료기 전기요 HL-D205(25) — HH071257-25036\n• 샤오미 휴대용 청소기 SSXCQ01XY — R-R-XY2-SSXCQ01XY\n• 필립스 에어프라이어 2000 시리즈 4.2L(NA220/00) — SU071697-24002\n(예시일 뿐이며, 구매 전 상품 페이지에서 인증번호를 다시 확인하세요.)"
+        },
+        {
+          "h": "가입·결제 — 본인인증, 한국 카드, 쿠페이",
+          "p": "한국 온라인 쇼핑은 본인 명의 한국 휴대폰 본인인증에서 시작합니다. 외국인등록증(ARC)과 본인 명의 한국 휴대폰이 있어야 가입·결제가 수월하며, 선불폰·회사 명의 번호는 인증이 되지 않는 경우가 많습니다.\n• 쿠팡: 이메일 가입+휴대폰 인증, 이름은 ARC와 정확히 일치(공백·특수문자 제거, 대문자). 국내 카드·쿠페이·가상계좌, 해외카드는 Visa·Mastercard·JCB만 쿠페이 경유(본인 명의, 최대 3장)\n• 롯데온: L.POINT·Lotte Members 계정+한국 휴대폰 인증, 국내 카드·L.PAY 중심, 해외카드 거절이 잦음\n※ 결제·회원 제도는 제3자 안내(2026년 11~12월) 기준이므로 각 플랫폼 공식 고객센터에서 다시 확인하세요."
+        },
+        {
+          "h": "배송 — 한국 주소와 최종 금액 확인",
+          "p": "쿠팡·롯데온은 한국 내 배송만 합니다. 도로명·건물·동·호수까지 한글로 적은 주소와 한국 휴대폰 번호를 준비하고, 결제 화면에서 최종 금액을 확인하세요. 로켓배송처럼 \"내일 도착·무료배송\" 표시가 있는 상품도 받을 때 상자·물품 파손 여부를 확인하는 것이 좋습니다."
+        },
+        {
+          "h": "최대혜택가와 오늘의 쇼핑랭킹100 읽기",
+          "p": "최대혜택가(ราคารวมส่วนลดสูงสุด)는 카드·쿠폰 혜택을 모두 더한 가격이라 내 카드·쿠폰이 없으면 실제 결제액이 더 높을 수 있습니다. 오늘의 쇼핑랭킹100은 쿠팡·G마켓·이마트몰·롯데온·하이마트·예스24·아이허브의 인기 상품 100선을 매일 정리한 목록입니다.\n• GAP 엘리오 패딩 슬리퍼(롯데온) — 39,900원(50% 할인) → 최대혜택가 27,540원\n• 에어팟 5 ANC(하이마트) — 229,000원 → 최대혜택가 217,550원\n• 상쾌환 숙취해소제 30g(쿠팡) — 24,900원 → 11,900원(52% 할인)\n(가격은 2026-12-20 화면 기준이며 시간에 따라 달라집니다.)"
+        },
+        {
+          "h": "정리 — 확인 순서 6가지",
+          "p": "• 플러그/전압: 220V와 50/60Hz 라벨 확인, 평평한 A/B 플러그는 C/F 어댑터\n• KC: 전기용품은 마크와 인증번호를 상품 페이지에서 재확인\n• 계정: ARC+본인 명의 한국 휴대폰, 이름 일치\n• 결제: 본인 명의 국내 카드·계좌 또는 쿠페이(해외카드는 Visa·Mastercard·JCB)\n• 주소: 한국 주소를 동·호수까지, 결제 전 최종 금액 확인\n• 가격: 최대혜택가는 카드·쿠폰이 있어야 받을 수 있는 가격"
+        },
+        {
+          "h": "자주 묻는 질문 — 외국인도 쿠팡에서 살 수 있나요?",
+          "p": "한국에 거주하며 ARC와 본인 명의 한국 휴대폰이 있으면 가입·결제할 수 있습니다. 쿠페이와 해외카드 이용 조건은 위 표를 확인하세요."
+        },
+        {
+          "h": "태국 플러그를 한국 콘센트에 꽂을 수 있나요?",
+          "p": "둥근 C형은 그대로 쓸 수 있고, 평평한 A/B형은 C/F 어댑터가 필요합니다. 전압은 220V로 같지만 주파수에 민감한 기기는 50/60Hz 라벨을 확인하세요."
+        },
+        {
+          "h": "KC 마크란 무엇인가요?",
+          "p": "Korea Certification — 한국이 법으로 정한 제품(전기용품 AC 50~1000V 포함)에 요구하는 통합 인증 마크로, 2009년 7월 1일 단일 마크로 통합되었습니다."
+        },
+        {
+          "h": "최대혜택가는 정가와 어떻게 다른가요?",
+          "p": "카드·쿠폰 혜택을 최대로 적용한 가격입니다. 해당 카드나 쿠폰이 없으면 더 낼 수 있으니 결제 화면에서 최종 금액을 확인하세요."
+        },
+        {
+          "h": "👉 더 보기",
+          "p": "• 오늘의 쇼핑랭킹100: https://dpick.pages.dev/?lang=ko#ranking\n• 연말정산 카드 공제 계산기: https://dpick.pages.dev/?lang=ko#calc-card\n• 연봉 실수령액 계산기: https://dpick.pages.dev/?lang=ko#calc-salary"
+        },
+        {
+          "h": "참고",
+          "p": "이 글은 쿠팡 파트너스·링크프라이스 제휴마케팅 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n가격·프로모션·스톡은 2026년 12월 20일 기준이며 달라질 수 있습니다. 결제·회원 제도는 제3자 안내 기준으로 공식 고객센터 확인이 필요합니다."
+        }
+      ],
+      "author": "una (@una78) 원고 · DPick 정리",
+      "asOfDate": "2026-12-20",
+      "image": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-inbound-kr-20261220-04a.webp",
+      "images": [
+        "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-inbound-kr-20261220-04a.webp",
+        "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-inbound-kr-20261220-04b.webp"
+      ],
+      "imageAlt": [
+        "서울 성수동 겨울 쇼핑 거리",
+        "코엑스 스타필드 도서관 내부"
+      ],
+      "imageCaption": [
+        "서울 성수동 쇼핑 거리 (AI 연출 이미지)",
+        "서울 코엑스 몰 내부 (AI 연출 이미지)"
+      ],
+      "imageMeta": [
+        {
+          "url": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-inbound-kr-20261220-04a.webp",
+          "alt": "서울 성수동 겨울 쇼핑 거리",
+          "caption": "서울 성수동 쇼핑 거리 (AI 연출 이미지)"
+        },
+        {
+          "url": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-inbound-kr-20261220-04b.webp",
+          "alt": "코엑스 스타필드 도서관 내부",
+          "caption": "서울 코엑스 몰 내부 (AI 연출 이미지)"
+        }
+      ],
+      "relatedCalculator": [
+        "card"
+      ],
+      "actionLink": {
+        "label": "🏆 오늘의 쇼핑랭킹100 보기",
+        "url": "https://dpick.pages.dev/?lang=ko#ranking",
+        "partner": "self",
+        "merchant": "dpick",
+        "placement": "art-inline-ranking",
+        "note": "자체 섹션 링크(제휴 아님). 매일 100선을 갱신합니다."
+      },
+      "coupangBanner": {
+        "widgetId": 1069301,
+        "subId": "dpick-art-banner-ko",
+        "caption": "🛒 오늘의 생활·살림 특가 (쿠팡 파트너스)",
+        "note": "쿠팡 파트너스 위젯 id 1069301(생활·살림). iframe 내부 문구는 한국어로 남으므로 현지어 캡션 1줄을 함께 표시."
+      }
+    },
+    {
+      "id": "dpick-una-global-20261220-03-korea-online-shopping-foreigner-checklist-th",
+      "kind": "tip",
+      "badge": "คู่มือแนะนำ",
+      "lang": "th",
+      "title": "ช้อป Coupang และ Lotte On ในเกาหลีแบบคนต่างชาติ: เช็ก 220V, KC, การชำระเงิน และการจัดส่งก่อนกดสั่ง",
+      "summary": "ก่อนสั่งซื้อบน Coupang หรือ Lotte On ในเกาหลี เช็ก 4 อย่าง: ไฟฟ้า 220V 60Hz ปลั๊กแบบ C/F, เครื่องหมาย KC, การยืนยันตัวตนด้วยเบอร์เกาหลีในชื่อตัวเอง + บัตร/บัญชีเกาหลี, และการจัดส่งภายในเกาหลี — พร้อมวิธีอ่านราคา 최대혜택가",
+      "points": [
+        "ไฟฟ้าเกาหลี 220V 60Hz ปลั๊ก C/F ขากลม — ปลั๊กขาแบน A/B ต้องใช้หัวแปลง",
+        "เครื่องใช้ไฟฟ้าต้องมีเครื่องหมาย KC และเลขรับรอง",
+        "สมัคร/ชำระเงินต้องยืนยันตัวตนด้วยเบอร์โทรเกาหลีในชื่อตัวเอง + บัตร/บัญชีเกาหลี (หรือ Coupay)",
+        "จัดส่งได้เฉพาะที่อยู่ภายในเกาหลี (ภาษาเกาหลี ถึงเลขห้อง)",
+        "최대혜택가 = ราคารวมส่วนลดบัตร/คูปอง — ถ้าไม่มีบัตรหรือคูปองนั้น อาจไม่ได้ราคานี้"
+      ],
+      "slug": "korea-online-shopping-foreigner-checklist",
+      "path": "/th/articles/korea-online-shopping-foreigner-checklist",
+      "canonicalUrl": "https://dpick.pages.dev/th/articles/korea-online-shopping-foreigner-checklist",
+      "metaDescription": "ช้อป Coupang และ Lotte On ในเกาหลี: เช็กปลั๊ก 220V 60Hz แบบ C/F, เครื่องหมาย KC, การยืนยันตัวตนและวิธีชำระเงิน, การจัดส่งในเกาหลี และวิธีอ่านราคา 최대혜택가 พร้อมลิงก์ 100 อันดับช้อปปิ้งวันนี้",
+      "alternates": {
+        "ko": "https://dpick.pages.dev/articles/korea-online-shopping-foreigner-checklist",
+        "th": "https://dpick.pages.dev/th/articles/korea-online-shopping-foreigner-checklist",
+        "en": "https://dpick.pages.dev/en/articles/korea-online-shopping-foreigner-checklist"
+      },
+      "disclosure": "บทความนี้มีลิงก์พันธมิตรแบบเสียค่าคอมมิชชัน เมื่อคุณซื้อผ่านลิงก์ดังกล่าว DPick ได้รับค่าคอมมิชชันจาก Coupang Partners และ LinkPrice โดยยอดชำระของคุณไม่เปลี่ยนแปลง",
+      "readMinutes": 9,
+      "publishedAt": "2026-12-20T15:00:00Z",
+      "body": [
+        {
+          "h": "สรุปสั้น",
+          "p": "ก่อนกดสั่งซื้อจาก Coupang หรือ Lotte On ในเกาหลี ให้เช็ก 4 อย่างนี้: (1) ไฟฟ้าเกาหลีเป็น 220V 60Hz ปลั๊กแบบ C/F (ขากลม 2 ขา), (2) เครื่องใช้ไฟฟ้าต้องมีเครื่องหมาย KC, (3) การสมัครและชำระเงินส่วนใหญ่ต้องยืนยันตัวตนด้วยเบอร์โทรเกาหลีในชื่อตัวเอง และใช้บัตร/บัญชีเกาหลี (หรือ Coupay), (4) การจัดส่งเป็นแบบในเกาหลีและต้องกรอกที่อยู่ภาษาเกาหลีให้ครบถึงเลขห้อง — ราคาที่เห็นเช่น '최대혜택가' (ราคาสุทธิหลังใช้สิทธิประโยชน์สูงสุด) อาจไม่ใช่ราคาที่คุณจ่ายจริงถ้าคุณไม่มีบัตรหรือคูปองนั้น"
+        },
+        {
+          "h": "ไฟฟ้า 220V และปลั๊ก: ไทยกับเกาหลีต่างกันตรงไหน",
+          "p": "ทั้งไทยและเกาหลีใช้ไฟ 220V โดยทั่วไปจึงใช้เครื่องใช้ไฟฟ้า 220V ของไทยในเกาหลีได้ แต่ปลั๊กต่างกันและความถี่ไฟต่างกัน (เกาหลี 60Hz ไทย 50Hz)\nตารางที่ 1 · เปรียบเทียบระบบไฟและปลั๊ก เกาหลี–ไทย (ข้อมูลมาตรฐานไฟฟ้า: IEC/Panasonic — ดู ภาคผนวก A ไม่ใช่ข้อมูลจาก DPick)\n• แรงดันไฟฟ้า — เกาหลี: 220V · ไทย: 220–230V · สิ่งที่ต้องทำ: เครื่องใช้ไฟฟ้า 220V ของไทยใช้ได้\n• ความถี่ — เกาหลี: 60Hz · ไทย: 50Hz · สิ่งที่ต้องทำ: เช็กฉลากเครื่องใช้ไฟฟ้าที่ไวต่อความถี่ (เช่น มอเตอร์ ตัวจับเวลา) ว่ารองรับ 50/60Hz\n• ปลั๊ก/เต้ารับ — เกาหลี: แบบ C, F (ขากลม 2 ขา) · ไทย: แบบ A, B, C, O (ขาแบน A/B พบบ่อย) · สิ่งที่ต้องทำ: ปลั๊กขาแบนต้องใช้หัวแปลงเป็น C/F\n• เครื่องที่รองรับเฉพาะ 110V — เกาหลี: ห้ามใช้ · ไทย: — · สิ่งที่ต้องทำ: ตรวจฉลากก่อนใช้งาน"
+        },
+        {
+          "h": "เครื่องหมาย KC: ดูตรงไหนก่อนซื้อเครื่องใช้ไฟฟ้า",
+          "p": "KC (Korea Certification) คือเครื่องหมายรับรองรวมของเกาหลีสำหรับสินค้าที่กฎหมายกำหนด รวมถึงเครื่องใช้ไฟฟ้าระบบ AC 50–1000V — ก่อนซื้อให้ดูเครื่องหมาย KC และเลขรับรองบนหน้าสินค้า\n• เริ่มใช้เครื่องหมาย KC รวมเป็นหนึ่งเดียวเมื่อวันที่ 1 กรกฎาคม 2552 (2009) โดยรวมเครื่องหมายรับรองภาคบังคับเดิม 13 ชนิดเข้าด้วยกัน (KATS)\n• เครื่องใช้ไฟฟ้าแบ่งตามความเสี่ยง เช่น ระบบใบรับรองความปลอดภัย (안전인증) ระบบยืนยันความปลอดภัยด้วยตนเอง (자율안전확인) และถ้อยแถลงของผู้ผลิต (공급자적합성확인)\n• ตัวอย่างจากบทความช้อปปิ้งของ DPick ที่ระบุเลข KC ไว้:\nตารางที่ 2 · ตัวอย่างเลข KC ที่ปรากฏในบทความช้อปปิ้งของ DPick (20 ธันวาคม 2569) — เป็นตัวอย่าง ไม่ใช่การรับรองสินค้าโดย DPick ควรตรวจเลขในหน้าสินค้าจริงอีกครั้ง\n• ฮีตเตอร์ไฟฟ้า Hanil Medical HL-D205(25) — เลข/รหัส KC: HH071257-25036 · หมายเหตุ: KC 전기용품 안전인증\n• เครื่องดูดฝุ่นพกพา Xiaomi SSXCQ01XY — เลข/รหัส KC: R-R-XY2-SSXCQ01XY · หมายเหตุ: KC 인증번호\n• หม้อทอดไร้น้ำมัน Philips 2000 Series 4.2L (NA220/00) — เลข/รหัส KC: SU071697-24002 · หมายเหตุ: KC 인증번호"
+        },
+        {
+          "h": "การสมัครและชำระเงิน: 본인인증, บัตรเกาหลี, Coupay",
+          "p": "การช้อปปิ้งออนไลน์ในเกาหลีเกือบทั้งหมดเริ่มที่ การยืนยันตัวตนผ่านมือถือในชื่อตัวเอง (본인인증) — ผู้ที่อาศัยในเกาหลีและมีบัตรขึ้นทะเบียนชาวต่างชาติ (외국인등록증, ARC) กับเบอร์โทรเกาหลีในชื่อตัวเองจะสมัครและผูกบัญชีได้ ส่วนเบอร์เติมเงิน (prepaid) หรือเบอร์บริษัทมักใช้ยืนยันตัวตนไม่ได้\nตารางที่ 3 · สรุปการสมัครและชำระเงินบน Coupang และ Lotte On (ข้อมูลจากคู่มือภายนอกช่วง พ.ย.–ธ.ค. 2569 — ดู ภาคผนวก A ควรตรวจสอบกับหน้าช่วยเหลือทางการของแต่ละแพลตฟอร์มอีกครั้งก่อนใช้งาน)\n• Coupang — บัญชี/การยืนยันตัวตน: สมัครด้วยอีเมล + ยืนยันมือถือ · ชื่อต้องตรงกับ ARC (ตัดอักขระพิเศษ ตัดช่องว่าง ตัวพิมพ์ใหญ่ทั้งหมด) · วิธีชำระเงิน: บัตรเครดิต/เดบิตเกาหลี, Coupay, บัญชีเสมือน (무통장입금) · บัตรต่างประเทศ VISA/Mastercard/JCB ใช้ผ่าน Coupay ในชื่อเดียวกัน (สูงสุด 3 ใบ) · ข้อควรระวัง: สมัครโดยไม่ยืนยันตัวตนได้แต่ใช้บริการได้จำกัด (เช่น 정기배송) · ห้ามใช้บัตรหรือบัญชีของคนอื่น\n• Lotte On — บัญชี/การยืนยันตัวตน: สมัครผ่าน L.POINT/Lotte Members + ยืนยันเบอร์โทรเกาหลี · วิธีชำระเงิน: ระบบอิงบัตรเกาหลี/L.PAY · บัตรต่างประเทศมักถูกปฏิเสธ · ข้อควรระวัง: หน้าร้านและบริการลูกค้าเป็นภาษาเกาหลี · จัดส่งเฉพาะในเกาหลี"
+        },
+        {
+          "h": "การจัดส่ง: ที่อยู่ในเกาหลีและราคาสุดท้าย",
+          "p": "Coupang และ Lotte On จัดส่งภายในเกาหลีเท่านั้น — เตรียมที่อยู่ภาษาเกาหลีให้ครบถึงเลขห้อง (동·호수) และตรวจราคาสุดท้ายในหน้าชำระเงินอีกครั้ง\nตารางที่ 4 · ขั้นตอนการจัดส่งที่ต้องเช็ก (ราคาและเงื่อนไขอ้างอิง ณ 20 ธันวาคม 2569)\n• ที่อยู่: บ้านเลขที่/ถนน/อาคาร/เลขห้อง (동·호수) เป็นภาษาเกาหลี\n• ผู้รับ: ชื่อผู้รับและเบอร์โทรเกาหลี\n• ค่าจัดส่ง: ฟรีหรือไม่ — บางรายการเช่น 로켓배송 (บริการจัดส่ง Rocket Delivery) ระบุ \"ส่งถึงพรุ่งนี้ · จัดส่งฟรี\"\n• ราคาสุดท้าย: ราคาสินค้า − ส่วนลดบัตร/คูปอง + ค่าจัดส่ง (ตรวจที่หน้าชำระเงิน)\n• หลังรับของ: ตรวจสภาพสินค้าและกล่องก่อนเปิดใช้งาน\nหมายเหตุ: หากเห็นแบนเนอร์หรือปุ่มภาษาเกาหลีในหน้าที่เป็นภาษาไทย นั่นคือวิดเจ็ตโฆษณาของ Coupang Partners ที่ระบบแปลไม่ครอบคลุม — ไม่ใช่ความผิดพลาดของหน้าสินค้า"
+        },
+        {
+          "h": "อ่าน '최대혜택가' และราคาใน 100 อันดับช้อปปิ้งวันนี้",
+          "p": "'최대혜택가' (ราคาสุทธิหลังใช้สิทธิประโยชน์สูงสุด) คือราคาหลังรวมส่วนลดบัตรและคูปองทั้งหมด — ถ้าคุณไม่มีบัตรหรือคูปองนั้น ราคาที่จ่ายจริงอาจสูงกว่านี้ ตารางนี้คือตัวอย่างจาก 100 อันดับช้อปปิ้งวันนี้ (오늘의 쇼핑랭킹100) ซึ่งรวบรวม 100 สินค้าขายดีจาก Coupang, Gmarket, Emart Mall, Lotte On, Hi-Mart, Yes24 และ iHerb เมื่อวันที่ 20 ธันวาคม 2569\nตารางที่ 5 · ตัวอย่างสินค้าใน 100 อันดับช้อปปิ้งวันนี้ของ DPick (20 ธันวาคม 2569) — ราคาที่แสดงบนหน้าเว็บ ณ วันนั้น อาจเปลี่ยนแปลงตามเวลา\n• GAP Elio padded slipper — ร้านค้า: Lotte On (อันดับ 1 แฟชั่นชาย) · ราคาที่แสดง: 39,900 วอน (ลด 50%) · ราคาลด/최대혜택가: 최대혜택가 27,540 วอน · หมายเหตุ: ราคารวมสิทธิประโยชน์บัตร+คูปอง\n• AirPods 5 ANC — ร้านค้า: Hi-Mart · ราคาที่แสดง: 229,000 วอน · ราคาลด/최대혜택가: 최대혜택가 217,550 วอน · หมายเหตุ: —\n• Sangkwaehwan (상쾌환) 숙취해소제 30g — ร้านค้า: Coupang · ราคาที่แสดง: ปกติ 24,900 วอน · ราคาลด/최대혜택가: 11,900 วอน (ลด 52%) · หมายเหตุ: —\n• เจนู สเตเวีย โปรตีน กาแฟมิกซ์ 100 ซอง — ร้านค้า: — · ราคาที่แสดง: 69,900 วอน · ราคาลด/최대혜택가: 33,830 วอน (ลด 51%) · หมายเหตุ: —\n• ส้มเขียวหวาน 3 กก. (Farmers Pick) — ร้านค้า: Emart Mall (เบสต์ 1) · ราคาที่แสดง: 15,980 วอน · ราคาลด/최대혜택가: 8,980 วอน (ลด 43%) · หมายเหตุ: —\n• สแปม ไลท์ 120g × 10 — ร้านค้า: Gmarket (เบสต์ 1) · ราคาที่แสดง: 30,000 วอน · ราคาลด/최대혜택가: 14,900 วอน (ลด 50%) · หมายเหตุ: ซองละประมาณ 1,490 วอน\n• เครื่องดูดฝุ่นไร้สาย V25000 (Vivre) — ร้านค้า: — · ราคาที่แสดง: 260,000 วอน · ราคาลด/최대혜택가: 131,100 วอน (ลด 49%) · หมายเหตุ: —\n• หมึกย่าง Hanam Jjukkumi (한남쭈꾸미) 500g × 5 — ร้านค้า: Gmarket (เบสต์ 5) · ราคาที่แสดง: 62,900 วอน · ราคาลด/최대혜택가: 47,180 วอน (ลด 24%) · หมายเหตุ: —\n• วิตามินซี 1000mg 600 เม็ด — ร้านค้า: — · ราคาที่แสดง: 45,000 วอน · ราคาลด/최대혜택가: 27,000 วอน (ลด 40%) · หมายเหตุ: เม็ดละ 45 วอน (20 เดือน)\n• กระดาษชำระ Comet Basic Jumbo Roll 300m × 16 — ร้านค้า: — · ราคาที่แสดง: 110,000 วอน · ราคาลด/최대혜택가: 63,400 วอน (ลด 42%) · หมายเหตุ: —\n• California Gold Nutrition Gold C 240 เม็ด — ร้านค้า: iHerb (เบสต์ 1) · ราคาที่แสดง: 21,082 วอน · ราคาลด/최대혜택가: 17,920 วอน (ลด 15%) · หมายเหตุ: เม็ดละ 75 วอน\n• หนังสือ \"서늘한 대화\" (정재승) — ร้านค้า: Yes24 (เบสต์ 1) · ราคาที่แสดง: ปกติ 22,000 วอน · ราคาลด/최대혜택가: 19,800 วอน (ลด 10%) · หมายเหตุ: —"
+        },
+        {
+          "h": "สรุปจุดสำคัญ: เช็กตามลำดับนี้",
+          "p": "• ปลั๊ก/ไฟ: 220V และฉลาก 50/60Hz · ปลั๊กขาแบน A/B ต้องใช้หัวแปลง C/F\n• KC: เครื่องใช้ไฟฟ้าต้องมีเครื่องหมาย KC + เลขรับรอง และตรวจเลขในหน้าสินค้าจริง\n• บัญชี: ARC + เบอร์โทรเกาหลีในชื่อตัวเอง และชื่อต้องตรงกันทุกที่\n• การชำระเงิน: บัตร/บัญชีเกาหลีในชื่อตัวเอง หรือ Coupay (บัตรต่างประเทศเฉพาะ VISA/Mastercard/JCB)\n• ที่อยู่: ที่อยู่เกาหลีครบถึงเลขห้อง · ตรวจราคาสุดท้ายก่อนจ่าย\n• ราคา: '최대혜택가' คือราคารวมสิทธิประโยชน์บัตร/คูปอง — ไม่ใช่ราคาที่ทุกคนจ่ายได้"
+        },
+        {
+          "h": "คนต่างชาติซื้อของบน Coupang ได้ไหม?",
+          "p": "ได้ หากอาศัยอยู่ในเกาหลีและมี ARC กับเบอร์โทรเกาหลีในชื่อตัวเองสำหรับการยืนยันตัวตน — การใช้ Coupay และบัตรต่างประเทศมีเงื่อนไขเพิ่มเติมตามตารางที่ 3"
+        },
+        {
+          "h": "หัวปลั๊กไทยใช้กับเต้ารับเกาหลีได้ไหม?",
+          "p": "ถ้าเป็นปลั๊กขากลมแบบ C ใช้ได้เลย ถ้าเป็นขาแบนแบบ A/B ต้องใช้หัวแปลงเป็น C/F — แรงดัน 220V ใช้กันได้ แต่ควรเช็กฉลากเครื่องใช้ไฟฟ้าว่ารองรับ 50/60Hz สำหรับเครื่องที่ไวต่อความถี่"
+        },
+        {
+          "h": "เครื่องหมาย KC คืออะไร?",
+          "p": "Korea Certification — เครื่องหมายรับรองรวมของเกาหลีสำหรับสินค้าที่กฎหมายกำหนด รวมถึงเครื่องใช้ไฟฟ้า AC 50–1000V เริ่มใช้เป็นเครื่องหมายเดียวเมื่อ 1 กรกฎาคม 2552"
+        },
+        {
+          "h": "'최대혜택가' ต่างจากราคาปกติอย่างไร?",
+          "p": "เป็นราคาหลังใช้สิทธิประโยชน์สูงสุด (ส่วนลดบัตร + คูปอง) — ราคาที่คุณจ่ายจริงอาจสูงกว่านี้หากไม่ใช้บัตรหรือคูปองนั้น ควรตรวจที่หน้าชำระเงิน"
+        },
+        {
+          "h": "👉 ดูต่อ",
+          "p": "• 🏆 ดู 100 อันดับช้อปปิ้งวันนี้ (อัปเดตทุกวัน): https://dpick.pages.dev/?lang=th#ranking\n• 🛒 ดูดีลวันนี้บน Coupang (ลิงก์พันธมิตร)\n• 💳 เครื่องคำนวณค่าลดหย่อนภาษีบัตรเครดิต (연말정산): https://dpick.pages.dev/?lang=th#calc-card"
+        },
+        {
+          "h": "ข้อควรทราบ",
+          "p": "🛒 ดูดีลของใช้ในบ้านและสินค้าขายดีวันนี้ที่ Coupang (ลิงก์พันธมิตร)\nโพสต์นี้เป็นส่วนหนึ่งของกิจกรรม Coupang Partners และ DPick ได้รับค่าคอมมิชชันตามเงื่อนไขของโครงการ\nราคา·โปรโมชัน·สต็อกอ้างอิง ณ วันที่ 20 ธันวาคม 2569 อาจเปลี่ยนแปลงได้ ควรตรวจสอบราคาสุดท้ายที่หน้าชำระเงินก่อนสั่งซื้อ"
+        }
+      ],
+      "author": "una (@una78) 원고 · DPick 정리",
+      "asOfDate": "2026-12-20",
+      "image": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-inbound-kr-20261220-04a.webp",
+      "images": [
+        "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-inbound-kr-20261220-04a.webp",
+        "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-inbound-kr-20261220-04b.webp"
+      ],
+      "imageAlt": [
+        "ถนนช้อปปิ้งย่านซองซู กรุงโซล ในฤดูหนาว",
+        "ภายในหอสมุดสตาร์ฟิลด์ โคเอ็กซ์"
+      ],
+      "imageCaption": [
+        "ย่านช้อปปิ้งซองซู กรุงโซล (ภาพประกอบ AI)",
+        "ภายในห้างโคเอ็กซ์ (ภาพประกอบ AI)"
+      ],
+      "imageMeta": [
+        {
+          "url": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-inbound-kr-20261220-04a.webp",
+          "alt": "ถนนช้อปปิ้งย่านซองซู กรุงโซล ในฤดูหนาว",
+          "caption": "ย่านช้อปปิ้งซองซู กรุงโซล (ภาพประกอบ AI)"
+        },
+        {
+          "url": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-inbound-kr-20261220-04b.webp",
+          "alt": "ภายในหอสมุดสตาร์ฟิลด์ โคเอ็กซ์",
+          "caption": "ภายในห้างโคเอ็กซ์ (ภาพประกอบ AI)"
+        }
+      ],
+      "relatedCalculator": [
+        "card"
+      ],
+      "actionLink": {
+        "label": "🏆 ดู 100 อันดับช้อปปิ้งวันนี้",
+        "url": "https://dpick.pages.dev/?lang=th#ranking",
+        "partner": "self",
+        "merchant": "dpick",
+        "placement": "art-inline-ranking",
+        "note": "자체 섹션 링크(제휴 아님). 매일 100선을 갱신합니다."
+      },
+      "coupangBanner": {
+        "widgetId": 1069301,
+        "subId": "dpick-art-banner-th",
+        "caption": "🛒 ดูดีลของใช้ในบ้านและสินค้าขายดีวันนี้ที่ Coupang (ลิงก์พันธมิตร)",
+        "note": "쿠팡 파트너스 위젯 id 1069301(생활·살림). iframe 내부 문구는 한국어로 남으므로 현지어 캡션 1줄을 함께 표시."
+      }
+    },
+    {
+      "id": "dpick-una-global-20261220-03-korea-online-shopping-foreigner-checklist-en",
+      "kind": "tip",
+      "badge": "Guide",
+      "lang": "en",
+      "title": "Shopping on Coupang & Lotte On in Korea: Foreigner Checklist for 220V, KC, Payment, and Delivery",
+      "summary": "Before ordering on Coupang or Lotte On in Korea, check four things: 220V/60Hz Type C/F plugs, the KC mark, phone verification and payment in your own Korean name, and a Korean delivery address — plus how to read 최대혜택가 prices.",
+      "points": [
+        "Korea uses 220V, 60Hz, Type C/F round pins — flat A/B plugs need an adapter",
+        "Electrical appliances need the KC mark and certification number",
+        "Sign-up and payment need Korean phone verification in your own name + a Korean card/account (or Coupay)",
+        "Delivery is within Korea only, to a Korean address with unit number",
+        "최대혜택가 = price after card/coupon benefits — not everyone pays that price"
+      ],
+      "slug": "korea-online-shopping-foreigner-checklist",
+      "path": "/en/articles/korea-online-shopping-foreigner-checklist",
+      "canonicalUrl": "https://dpick.pages.dev/en/articles/korea-online-shopping-foreigner-checklist",
+      "metaDescription": "Foreigner checklist for shopping on Coupang and Lotte On in Korea: 220V/60Hz Type C/F plugs, the KC mark, Korean phone verification, payment, delivery, and how to read 최대혜택가 prices.",
+      "alternates": {
+        "ko": "https://dpick.pages.dev/articles/korea-online-shopping-foreigner-checklist",
+        "th": "https://dpick.pages.dev/th/articles/korea-online-shopping-foreigner-checklist",
+        "en": "https://dpick.pages.dev/en/articles/korea-online-shopping-foreigner-checklist"
+      },
+      "disclosure": "This article contains affiliate links. When you buy through them, DPick earns a commission from Coupang Partners and LinkPrice. The amount you pay does not change.",
+      "readMinutes": 9,
+      "publishedAt": "2026-12-20T15:00:00Z",
+      "body": [
+        {
+          "h": "At a glance",
+          "p": "Before you order from Coupang or Lotte On in Korea, check four things: (1) Korea uses 220V, 60Hz, Type C/F round-pin sockets; (2) electrical appliances need the KC mark; (3) sign-up and payment usually require phone identity verification (본인인증) with a Korean number in your own name, plus a Korean card or bank account (or Coupay); and (4) delivery is within Korea to a Korean address with your unit number. A price like 최대혜택가 (\"maximum benefit price\") may not be what you actually pay without that card or coupon."
+        },
+        {
+          "h": "220V power and plugs: Thailand vs Korea",
+          "p": "Both countries use 220V, so Thai 220V appliances generally work in Korea — but plugs and frequency differ (Korea 60Hz, Thailand 50Hz).\nTable 1 · Korea–Thailand power and plug comparison (electrical standards: IEC/Panasonic — see Appendix A; not DPick data)\n• Voltage — Korea: 220V · Thailand: 220–230V · What to do: Thai 220V appliances work in Korea\n• Frequency — Korea: 60Hz · Thailand: 50Hz · What to do: Check the label of frequency-sensitive appliances (motors, timers) for 50/60Hz\n• Plug / socket — Korea: Type C, F (two round pins) · Thailand: Type A, B, C, O (flat A/B common) · What to do: Flat-pin plugs need a C/F adapter\n• 110V-only appliances — Korea: Do not use · Thailand: — · What to do: Check the label before use"
+        },
+        {
+          "h": "The KC mark: what to check before buying an appliance",
+          "p": "KC (Korea Certification) is Korea's unified certification mark for products required by law, including electrical appliances rated AC 50–1000V. Before you buy, look for the KC mark and the certification number on the product page.\n• Introduced as a single mark on 1 July 2009, merging 13 existing mandatory certification marks (KATS)\n• Electrical appliances are managed by risk level: safety certification (안전인증), self-regulatory safety confirmation (자율안전확인), and supplier's declaration of conformity (공급자적합성확인)\n• Examples with KC numbers published in DPick's shopping articles:\nTable 2 · Sample KC numbers from DPick shopping articles (20 Dec 2026) — examples, not a DPick endorsement; re-check on the actual product page\n• Hanil Medical electric blanket HL-D205(25) — KC number: HH071257-25036 · Note: KC electrical safety certification\n• Xiaomi mini vacuum SSXCQ01XY — KC number: R-R-XY2-SSXCQ01XY · Note: KC certification number\n• Philips 2000 Series air fryer 4.2L (NA220/00) — KC number: SU071697-24002 · Note: KC certification number"
+        },
+        {
+          "h": "Sign-up and payment: 본인인증, Korean cards, Coupay",
+          "p": "Online shopping in Korea almost always starts with phone identity verification (본인인증) in your own name. If you live in Korea with an Alien Registration Card (외국인등록증, ARC) and a Korean phone line in your own name, you can register and link accounts. Prepaid or company phones often cannot pass the check.\nTable 3 · Coupang and Lotte On sign-up and payment summary (based on third-party guides, Nov–Dec 2026 — see Appendix A; re-check the platforms' official help pages before use)\n• Coupang — Account / verification: Email sign-up + phone verification · name must match your ARC (no special characters, no spaces, all capitals) · Payment: Korean credit/debit cards, Coupay, virtual account (무통장입금) · foreign Visa/Mastercard/JCB cards only through Coupay, in your own name (up to 3) · Watch out for: Without verification, some services are limited (e.g., subscription delivery) · never use someone else's card or account\n• Lotte On — Account / verification: L.POINT/Lotte Members account + Korean phone verification · Payment: Built around Korean cards and L.PAY · foreign cards are often declined · Watch out for: Store and customer service are in Korean · domestic delivery only"
+        },
+        {
+          "h": "Delivery: a Korean address and the final price",
+          "p": "Coupang and Lotte On deliver within Korea only — prepare your Korean address down to the unit number (동·호수), and check the final price on the checkout page.\nTable 4 · Delivery checks (prices and terms as of 20 Dec 2026)\n• Address: Street number, street, building, unit (동·호수) in Korean\n• Recipient: Name and Korean phone number\n• Shipping fee: Free or not — some items such as 로켓배송 (Rocket Delivery) state \"arrives tomorrow · free shipping\"\n• Final price: Item price − card/coupon discounts + shipping (check at checkout)\n• After delivery: Check the item and box before use\nNote: Korean-language banners or buttons on a Thai or English page are Coupang Partners ad widgets that the site's translation does not cover — not an error in the product page."
+        },
+        {
+          "h": "Reading 최대혜택가 and today's Shopping Ranking 100 prices",
+          "p": "최대혜택가 (\"maximum benefit price\") is the price after stacking card and coupon discounts — if you don't have that card or coupon, you may pay more. The table shows examples from today's Shopping Ranking 100 (오늘의 쇼핑랭킹100), which lists 100 bestsellers from Coupang, Gmarket, Emart Mall, Lotte On, Hi-Mart, Yes24, and iHerb on 20 December 2026.\nTable 5 · Sample items from DPick's Shopping Ranking 100 (20 Dec 2026) — prices shown on that day and subject to change\n• GAP Elio padded slipper — Seller: Lotte On (No. 1 in men's fashion) · Listed price: KRW 39,900 (50% off) · Discounted / 최대혜택가: 최대혜택가 KRW 27,540 · Note: Card + coupon benefits included\n• AirPods 5 ANC — Seller: Hi-Mart · Listed price: KRW 229,000 · Discounted / 최대혜택가: 최대혜택가 KRW 217,550 · Note: —\n• Sangkwaehwan (상쾌환) hangover relief 30g — Seller: Coupang · Listed price: List KRW 24,900 · Discounted / 최대혜택가: KRW 11,900 (52% off) · Note: —\n• ZENU stevia protein coffee mix, 100 sticks — Seller: — · Listed price: KRW 69,900 · Discounted / 최대혜택가: KRW 33,830 (51% off) · Note: —\n• Farmers Pick tangerines 3 kg — Seller: Emart Mall (No. 1) · Listed price: KRW 15,980 · Discounted / 최대혜택가: KRW 8,980 (43% off) · Note: —\n• Spam Light 120g × 10 — Seller: Gmarket (No. 1) · Listed price: KRW 30,000 · Discounted / 최대혜택가: KRW 14,900 (50% off) · Note: About KRW 1,490 per can\n• Vivre cordless vacuum V25000 — Seller: — · Listed price: KRW 260,000 · Discounted / 최대혜택가: KRW 131,100 (49% off) · Note: —\n• Hanam Jjukkumi 500g × 5 — Seller: Gmarket (No. 5) · Listed price: KRW 62,900 · Discounted / 최대혜택가: KRW 47,180 (24% off) · Note: —\n• Vitamin C 1000mg, 600 tablets — Seller: — · Listed price: KRW 45,000 · Discounted / 최대혜택가: KRW 27,000 (40% off) · Note: KRW 45 per tablet (20 months)\n• Comet Basic Jumbo Roll 300m × 16 — Seller: — · Listed price: KRW 110,000 · Discounted / 최대혜택가: KRW 63,400 (42% off) · Note: —\n• California Gold Nutrition Gold C, 240 tablets — Seller: iHerb (No. 1) · Listed price: KRW 21,082 · Discounted / 최대혜택가: KRW 17,920 (15% off) · Note: KRW 75 per tablet\n• \"서늘한 대화\" by Jeong Jae-seung (book) — Seller: Yes24 (No. 1) · Listed price: List KRW 22,000 · Discounted / 최대혜택가: KRW 19,800 (10% off) · Note: —"
+        },
+        {
+          "h": "Key checks, in order",
+          "p": "• Plug/power: 220V and a 50/60Hz label · flat-pin A/B plugs need a C/F adapter\n• KC: an appliance needs the KC mark and number — re-check the number on the product page\n• Account: ARC + Korean phone in your own name; names must match everywhere\n• Payment: Korean card/account in your own name, or Coupay (foreign cards: VISA/Mastercard/JCB only)\n• Address: Korean address with unit number · check the final price before paying\n• Price: 최대혜택가 includes card/coupon benefits — not everyone pays that price"
+        },
+        {
+          "h": "Can foreigners shop on Coupang?",
+          "p": "Yes, if you live in Korea and have an ARC plus a Korean phone in your own name for verification. Coupay and foreign cards have additional conditions — see Table 3."
+        },
+        {
+          "h": "Do Thai plugs fit Korean outlets?",
+          "p": "Round Type C plugs fit directly. Flat Type A/B plugs need a C/F adapter. Voltage is 220V in both countries, but check the label for 50/60Hz on frequency-sensitive appliances."
+        },
+        {
+          "h": "What is the KC mark?",
+          "p": "Korea Certification — Korea's unified certification mark for products required by law, including electrical appliances rated AC 50–1000V. It became a single mark on 1 July 2009."
+        },
+        {
+          "h": "How is 최대혜택가 different from the regular price?",
+          "p": "It is the price after maximum card and coupon benefits. If you don't have that card or coupon, you may pay more — always check the checkout page."
+        },
+        {
+          "h": "👉 Keep going",
+          "p": "• 🏆 Today's Shopping Ranking 100 (updated daily): https://dpick.pages.dev/?lang=en#ranking\n• 🛒 Today's deals on Coupang (affiliate link)\n• 💳 Year-end credit card deduction calculator: https://dpick.pages.dev/?lang=en#calc-card"
+        },
+        {
+          "h": "Notes",
+          "p": "🛒 See today's home & living deals and bestsellers on Coupang (affiliate link)\nThis post is part of the Coupang Partners program, and DPick receives a commission under the program.\nPrices, promotions, and stock are references as of 20 December 2026 and may change. Check the final amount on the checkout page before ordering."
+        }
+      ],
+      "author": "una (@una78) 원고 · DPick 정리",
+      "asOfDate": "2026-12-20",
+      "image": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-inbound-kr-20261220-04a.webp",
+      "images": [
+        "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-inbound-kr-20261220-04a.webp",
+        "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-inbound-kr-20261220-04b.webp"
+      ],
+      "imageAlt": [
+        "A winter shopping street in Seongsu, Seoul",
+        "The Starfield Library inside COEX, Seoul"
+      ],
+      "imageCaption": [
+        "Seongsu shopping street, Seoul (AI illustrative image)",
+        "COEX mall interior, Seoul (AI illustrative image)"
+      ],
+      "imageMeta": [
+        {
+          "url": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-inbound-kr-20261220-04a.webp",
+          "alt": "A winter shopping street in Seongsu, Seoul",
+          "caption": "Seongsu shopping street, Seoul (AI illustrative image)"
+        },
+        {
+          "url": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-inbound-kr-20261220-04b.webp",
+          "alt": "The Starfield Library inside COEX, Seoul",
+          "caption": "COEX mall interior, Seoul (AI illustrative image)"
+        }
+      ],
+      "relatedCalculator": [
+        "card"
+      ],
+      "actionLink": {
+        "label": "🏆 View today's Shopping Ranking 100",
+        "url": "https://dpick.pages.dev/?lang=en#ranking",
+        "partner": "self",
+        "merchant": "dpick",
+        "placement": "art-inline-ranking",
+        "note": "자체 섹션 링크(제휴 아님). 매일 100선을 갱신합니다."
+      },
+      "coupangBanner": {
+        "widgetId": 1069301,
+        "subId": "dpick-art-banner-en",
+        "caption": "🛒 Today's home & living deals on Coupang (affiliate link)",
+        "note": "쿠팡 파트너스 위젯 id 1069301(생활·살림). iframe 내부 문구는 한국어로 남으므로 현지어 캡션 1줄을 함께 표시."
+      }
+    },
+    {
+      "id": "dpick-una-seo-20261220-01-bangkok-hotel-chaophraya-dinner-cruise-th",
+      "kind": "travel",
+      "badge": "ท่องเที่ยว",
+      "lang": "th",
+      "title": "โรงแรมกรุงเทพราคาถูก + ล่องเรือดินเนอร์เจ้าพระยา: แพลนเที่ยวกรุงเทพ 1 วัน",
+      "summary": "เที่ยวกรุงเทพ 1 วัน: เช้าทัวร์พระบรมมหาราชวัง (อ้างอิง USD 16.05) กลางวันพักสปา (USD 23.35) เย็นล่องเรือดินเนอร์เจ้าพระยา (USD 43.79) — พักโซนริมเจ้าพระยาแล้วค่อยเข้าวัง ราคาอ้างอิง ณ 20 ธันวาคม 2569",
+      "points": [
+        "ทัวร์พระบรมมหาราชวัง + วัดพระแก้ว USD 16.05 · สปา USD 23.35 · ล่องเรือดินเนอร์เจ้าพระยา (อัพเปอร์เด็ค) USD 43.79",
+        "eSIM ไทย 5GB/7 วัน USD 7.00 — รวมทัวร์ + ล่องเรือ + eSIM = USD 66.84",
+        "โซนโรงแรม: ริมเจ้าพระยาเหมาะกับวันวัด–ล่องเรือ / สยาม–เซ็นทรัลเวิลด์เหมาะกับช้อปปิ้งและสปา / สุขุมวิทเหมาะกับร้านอาหารและรถไฟฟ้า",
+        "แต่งกายปิดไหล่และเข่าเข้า พระบรมมหาราชวัง และไม่สวมหมวกในวัด"
+      ],
+      "image": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-travel-20261220-03a.webp",
+      "images": [
+        "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-travel-20261220-03a.webp",
+        "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-travel-20261220-03b.webp"
+      ],
+      "imageAlt": [
+        "เรือล่องเรือดินเนอร์บนแม่น้ำเจ้าพระยาช่วงพระอาทิตย์ตกกับวัดอรุณ",
+        "ผ้าขนหนูสปาและน้ำมันอโรม่า"
+      ],
+      "imageCaption": [
+        "ล่องเรือดินเนอร์เจ้าพระยาและวัดอรุณยามเย็น (ภาพประกอบ AI)",
+        "สปาในกรุงเทพ (ภาพประกอบ AI)"
+      ],
+      "imageMeta": [
+        {
+          "url": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-travel-20261220-03a.webp",
+          "alt": "เรือล่องเรือดินเนอร์บนแม่น้ำเจ้าพระยาช่วงพระอาทิตย์ตกกับวัดอรุณ",
+          "caption": "ล่องเรือดินเนอร์เจ้าพระยาและวัดอรุณยามเย็น (ภาพประกอบ AI)"
+        },
+        {
+          "url": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-travel-20261220-03b.webp",
+          "alt": "ผ้าขนหนูสปาและน้ำมันอโรม่า",
+          "caption": "สปาในกรุงเทพ (ภาพประกอบ AI)"
+        }
+      ],
+      "slug": "bangkok-hotel-chaophraya-dinner-cruise",
+      "path": "/th/articles/bangkok-hotel-chaophraya-dinner-cruise",
+      "canonicalUrl": "https://dpick.pages.dev/th/articles/bangkok-hotel-chaophraya-dinner-cruise",
+      "metaDescription": "เปรียบเทียบทำเลโรงแรมกรุงเทพ ราคาอ้างอิงล่องเรือดินเนอร์เจ้าพระยา และแพลน 1 วัน: พระบรมมหาราชวัง–วัดพระแก้ว–สปา–ล่องเรือ (ราคาอ้างอิง ณ 20 ธ.ค. 2569)",
+      "disclosure": "บทความนี้เป็นส่วนหนึ่งของกิจกรรมการตลาดพันธมิตรกับ Klook, Airalo และ Agoda เมื่อคุณจองผ่านลิงก์ DPick ได้รับค่าคอมมิชชันจากพันธมิตรเหล่านั้น",
+      "readMinutes": 6,
+      "publishedAt": "2026-12-20T15:05:00Z",
+      "body": [
+        {
+          "h": "สรุปสั้น",
+          "p": "เที่ยวกรุงเทพ 1 วัน: เช้าทัวร์พระบรมมหาราชวัง (อ้างอิง USD 16.05) กลางวันพักสปา (USD 23.35) เย็นล่องเรือดินเนอร์เจ้าพระยา (USD 43.79) — พักโซนริมเจ้าพระยาแล้วค่อยเข้าวัง\nราคาอ้างอิง ณ 20 ธันวาคม 2569 · 1 USD = 1,350 วอน · 1 USD = 34.2 บาท\n• ทัวร์พระบรมมหาราชวัง + วัดพระแก้ว (ครึ่งวัน พร้อมไกด์): USD 16.05 (ประมาณ 22,000 วอน)\n• สปา Let's Relax (เซ็นทรัลเวิลด์): USD 23.35 (ประมาณ 32,000 วอน)\n• ล่องเรือดินเนอร์เจ้าพระยา Princess (อัพเปอร์เด็ค): USD 43.79 (ประมาณ 59,000 วอน)\n• eSIM ไทย 5GB / 7 วัน: USD 7.00 (ประมาณ 9,500 วอน)\n• โรงแรม: ราคาตามวันและทำเล (เปรียบเทียบใน Agoda) · สปาและรับส่งสนามบินแยกต่างหาก"
+        },
+        {
+          "h": "โซนโรงแรมกรุงเทพที่เลือกง่าย: ริมเจ้าพระยา vs สยาม vs สุขุมวิท",
+          "p": "เลือกโซนโรงแรมตามแผนของวันแรกได้เลย — ริมเจ้าพระยาอยู่ใกล้วัดและท่าเรือล่องเรือ เดินทางไปพระบรมมหาราชวังตอนเช้าแล้วกลับมาขึ้นเรือตอนเย็นได้สะดวก\n• ริมเจ้าพระยา: เหมาะกับทริปวันเดียวที่เน้นวัด + ล่องเรือดินเนอร์\n• สยาม–เซ็นทรัลเวิลด์: ใกล้ห้างสรรพสินค้าและสปาในห้าง เหมาะกับวันที่ต้องการพักระหว่างวัน\n• สุขุมวิท: มีร้านอาหารและรถไฟฟ้า BTS ไปได้หลายโซน\nราคาโรงแรมขึ้นอยู่กับวันและทำเล ไม่มีราคาตายตัวในบทความนี้ — เปรียบเทียบราคาล่าสุดใน Agoda (ลิงก์ด้านล่าง)"
+        },
+        {
+          "h": "ราคาอ้างอิง: ล่องเรือดินเนอร์เจ้าพระยา USD 43.79 · ทัวร์พระบรมมหาราชวัง USD 16.05 · สปา USD 23.35",
+          "p": "ตารางราคาอ้างอิงจากบทความของ DPick (ณ 20 ธันวาคม 2569 · 1 USD = 1,350 วอน · 1 USD = 34.2 บาท)\n• ทัวร์พระบรมมหาราชวัง + วัดพระแก้ว (ครึ่งวัน มีไกด์): USD 16.05 — ประมาณ 22,000 วอน · 549 บาท\n• สปา Let's Relax: USD 23.35 — ประมาณ 32,000 วอน · 799 บาท\n• ล่องเรือดินเนอร์เจ้าพระยา Princess (อัพเปอร์เด็ค): USD 43.79 — ประมาณ 59,000 วอน · 1,498 บาท\n• eSIM ไทย 5GB / 7 วัน: USD 7.00 — ประมาณ 9,500 วอน · 239 บาท\n• รวมทัวร์ + ล่องเรือ + eSIM: USD 66.84 — ประมาณ 90,000 วอน · 2,286 บาท\nราคาและอัตราแลกเปลี่ยนเปลี่ยนแปลงได้ตามวันและเวลาที่จอง ควรตรวจสอบยอดสุดท้ายก่อนชำระเงิน"
+        },
+        {
+          "h": "แพลน 1 วัน: เช้า–กลางวัน–เย็น",
+          "p": "• เช้า — พระบรมมหาราชวังและวัดพระแก้ว: แนะนำทัวร์ครึ่งวันแบบมีไกด์เพื่อให้การเข้าชมเป็นระเบียบและไม่ต้องต่อคิวยาว แต่งกายปิดไหล่และเข่า และไม่สวมหมวกในวัด\n• กลางวัน — สปา: ช่วงเที่ยงแดดร้อน พักที่ Let's Relax ในเซ็นทรัลเวิลด์ด้วยนวดไทยหรือน้ำมันหอมระเหย (อ้างอิง USD 23.35) ควรจองล่วงหน้าในเวลาโพลาร์\n• เย็น — ล่องเรือดินเนอร์เจ้าพระยา: ขึ้นเรือ Princess ที่อัพเปอร์เด็ค ดูไฟวัดและตึกริมสองฝั่งแม่น้ำ ไฟล่องเรือช่วงอาทิตย์ตกเป็นรอบที่นิยมที่สุด"
+        },
+        {
+          "h": "สรุปจุดสำคัญ",
+          "p": "• จองโรงแรมในโซนที่เหมาะกับแผนของวันแรก และเปรียบเทียบราคาก่อน\n• ทัวร์พระบรมมหาราชวัง อ้างอิง USD 16.05 · สปา USD 23.35 · ล่องเรือ USD 43.79\n• ตรวจวัน ที่นั่ง และการรับจากโรงแรมก่อนชำระเงิน\n• eSIM ไทย 5GB/7 วัน อ้างอิง USD 7.00 — ติดตั้งก่อนออกเดินทาง\n• ราคาเป็นราคาอ้างอิง ไม่ใช่ราคารับประกัน — ตรวจสอบอีกครั้งตอนจอง"
+        },
+        {
+          "h": "จองล่องเรือดินเนอร์เจ้าพระยาล่วงหน้าไหม?",
+          "p": "รอบพระอาทิตย์ตกเป็นรอบที่คนนิยมที่สุด ควรตรวจสอบวันและระดับที่นั่งก่อนชำระเงิน และเช็กว่าแพ็กเกจรวมรับจากโรงแรมหรือไม่"
+        },
+        {
+          "h": "แต่งตัวอย่างไรไปพระบรมมหาราชวังและวัดพระแก้ว?",
+          "p": "ต้องสวมเสื้อผ้าที่ปิดไหล่และเข่า และไม่สวมหมวกในวัด ควรพกผ้าคลุมบาง ๆ ติดตัวไว้"
+        },
+        {
+          "h": "eSIM ไทย 5GB/7 วันราคาเท่าไหร่?",
+          "p": "ราคาอ้างอิง ณ 20 ธันวาคม 2569 คือ USD 7.00 (ประมาณ 9,500 วอน)"
+        },
+        {
+          "h": "ราคาอ้างอิงในบทความใช้ได้ถึงเมื่อไหร่?",
+          "p": "ราคาอ้างอิง ณ 20 ธันวาคม 2569 (1 USD = 1,350 วอน) ราคาจริงและอัตราแลกเปลี่ยนเปลี่ยนแปลงตามวันและเวลาที่จอง"
+        },
+        {
+          "h": "👉 จองล่วงหน้า",
+          "p": "• 🏨 เปรียบเทียบราคาโรงแรมกรุงเทพ (Agoda)\n• ✈️ จองล่องเรือดินเนอร์เจ้าพระยา (Klook)\n• 📶 eSIM ไทย 5GB / 7 วัน (Airalo)\n• 📖 อ่านบทความต้นฉบับ: บทความกรุงเทพของ DPick"
+        },
+        {
+          "h": "ข้อควรทราบ",
+          "p": "ลิงก์ Agoda เป็นลิงก์พันธมิตรสำหรับการจองมาตรฐานของ Agoda การจองด้วยโค้ดส่วนลด โปรโมชัน หรือแพ็กเกจของ Agoda เองไม่อยู่ในขอบเขตค่าคอมมิชชัน\nราคาและอัตราแลกเปลี่ยนเป็นราคาอ้างอิง ณ 20 ธันวาคม 2569 (1 USD = 1,350 วอน) และอาจเปลี่ยนแปลงเมื่อจอง\nบทความนี้เป็นส่วนหนึ่งของกิจกรรมการตลาดพันธมิตรกับ Klook, Airalo และ Agoda เมื่อคุณจองผ่านลิงก์ DPick ได้รับค่าคอมมิชชันจากพันธมิตรเหล่านั้น"
+        }
+      ],
+      "author": "una (@una78) 원고 · DPick 정리",
+      "asOfDate": "2026-12-20",
+      "alternates": {
+        "ko": "https://dpick.pages.dev/articles/dpick-travel-20261220-03-bangkok-chaophraya-cruise",
+        "th": "https://dpick.pages.dev/th/articles/bangkok-hotel-chaophraya-dinner-cruise",
+        "en": "https://dpick.pages.dev/en/articles/bangkok-hotel-chaophraya-dinner-cruise"
+      },
+      "actionLink": {
+        "label": "✈️ จองล่องเรือดินเนอร์เจ้าพระยา (Klook)",
+        "url": "https://affiliate.klook.com/redirect?aid=148742&_currency=USD&k_site=https%3A%2F%2Fwww.klook.com%2Fth%2Factivity%2F88680-upper-deck-seat-chao-phraya-princess-cruise-bangkok&aff_label1=dpick-una-seo-klook-01-th",
+        "partner": "klook",
+        "merchant": "klook",
+        "placement": "art-travel-activity",
+        "subId": "dpick-una-seo-klook-01-th",
+        "locale": "th",
+        "subIdTemplate": "dpick-una-seo-klook-01-{lang}",
+        "note": "클룩 \"방콕 차오프라야 프린세스 디너 크루즈(어퍼 덱)\" 참고가 USD 43.79(약 5만 9천 원·약 1,498바트)."
+      },
+      "stayCta": {
+        "label": "🏨 เปรียบเทียบราคาโรงแรมกรุงเทพ (Agoda)",
+        "url": "https://www.agoda.com/th-th/partners/partnersearch.aspx?city=9395&cid=1729890&tag=dpick-una-seo-agoda-01-th&los=2&rooms=1&adults=2",
+        "partner": "agoda",
+        "merchant": "agoda",
+        "placement": "art-travel-agoda",
+        "subId": "dpick-una-seo-agoda-01-th",
+        "city": "방콕",
+        "agodaCityId": 9395,
+        "locale": "th-th",
+        "urlTemplate": "https://www.agoda.com/{locale}/partners/partnersearch.aspx?city=9395&cid=1729890&tag=dpick-una-seo-agoda-01-{lang}&los=2&rooms=1&adults=2",
+        "locales": {
+          "th": "th-th",
+          "en": "en-us"
+        },
+        "note": "아고다 일반 예약 기준 제휴 링크. 도시 딥링크: 방콕(city=9395) — /ko-kr/search 200 OK 확인(2026-12-20)."
+      },
+      "extraLink": {
+        "label": "📶 eSIM ไทย 5GB 7 วัน (Airalo)",
+        "url": "https://tp.media/r?campaign_id=541&marker=824226&p=8310&sub_id=dpick-una-seo-esim-01-th&trs=619165&u=https%3A%2F%2Fwww.airalo.com%2Fthailand-esim%2Fmaew-in-7days-5gb%3Fcurrency%3DUSD",
+        "partner": "airalo",
+        "merchant": "airalo",
+        "placement": "art-travel-esim",
+        "subId": "dpick-una-seo-esim-01-th",
+        "locale": "en",
+        "note": "아이랄로 태국 eSIM 5GB·7일 참고가 USD 7.00."
+      }
+    },
+    {
+      "id": "dpick-una-seo-20261220-01-bangkok-hotel-chaophraya-dinner-cruise-en",
+      "kind": "travel",
+      "badge": "Travel",
+      "lang": "en",
+      "title": "Bangkok Hotel Deals & Chao Phraya Princess Dinner Cruise: A One-Day Plan",
+      "summary": "A one-day Bangkok plan: Grand Palace & Wat Phra Kaew tour (ref. USD 16.05) in the morning, a spa break (USD 23.35) at midday, and the Chao Phraya Princess dinner cruise (USD 43.79) at sunset — stay near the river first. Reference prices as of 20 Dec 2026.",
+      "points": [
+        "Grand Palace & Wat Phra Kaew tour USD 16.05 · spa USD 23.35 · Chao Phraya Princess dinner cruise (upper deck) USD 43.79",
+        "Thailand eSIM 5GB/7 days USD 7.00 — tour + cruise + eSIM = USD 66.84",
+        "Where to stay: riverside for temple + cruise day / Siam–CentralWorld for shopping and spa / Sukhumvit for dining and BTS access",
+        "Temple dress code: cover shoulders and knees; no hats inside temples"
+      ],
+      "image": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-travel-20261220-03a.webp",
+      "images": [
+        "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-travel-20261220-03a.webp",
+        "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-travel-20261220-03b.webp"
+      ],
+      "imageAlt": [
+        "A Chao Phraya dinner cruise boat passing Wat Arun at sunset",
+        "Spa towels and aroma oil"
+      ],
+      "imageCaption": [
+        "Chao Phraya dinner cruise at sunset (AI illustrative image)",
+        "Bangkok spa setting (AI illustrative image)"
+      ],
+      "imageMeta": [
+        {
+          "url": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-travel-20261220-03a.webp",
+          "alt": "A Chao Phraya dinner cruise boat passing Wat Arun at sunset",
+          "caption": "Chao Phraya dinner cruise at sunset (AI illustrative image)"
+        },
+        {
+          "url": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-travel-20261220-03b.webp",
+          "alt": "Spa towels and aroma oil",
+          "caption": "Bangkok spa setting (AI illustrative image)"
+        }
+      ],
+      "slug": "bangkok-hotel-chaophraya-dinner-cruise",
+      "path": "/en/articles/bangkok-hotel-chaophraya-dinner-cruise",
+      "canonicalUrl": "https://dpick.pages.dev/en/articles/bangkok-hotel-chaophraya-dinner-cruise",
+      "metaDescription": "Where to stay in Bangkok, reference prices for the Chao Phraya Princess dinner cruise and Grand Palace tour, and a one-day route — reference prices as of 20 Dec 2026.",
+      "disclosure": "This article is part of affiliate marketing with Klook, Airalo, and Agoda. DPick earns a commission when you book through our links.",
+      "readMinutes": 6,
+      "publishedAt": "2026-12-20T15:05:00Z",
+      "body": [
+        {
+          "h": "At a glance",
+          "p": "A one-day Bangkok plan: Grand Palace tour (ref. USD 16.05) in the morning, a spa break (USD 23.35) at midday, and the Chao Phraya dinner cruise (USD 43.79) at sunset — stay near the river first.\nReference prices as of 20 December 2026 · USD 1 = KRW 1,350 · USD 1 = THB 34.2\n• Grand Palace & Wat Phra Kaew half-day guided tour: USD 16.05 (about KRW 22,000)\n• Let's Relax spa (CentralWorld): USD 23.35 (about KRW 32,000)\n• Chao Phraya Princess dinner cruise (upper deck): USD 43.79 (about KRW 59,000)\n• Thailand eSIM 5GB / 7 days: USD 7.00 (about KRW 9,500)\n• Hotel: price depends on date and area (compare on Agoda) · spa and airport pickup are separate"
+        },
+        {
+          "h": "Where to stay in Bangkok: riverside vs Siam vs Sukhumvit",
+          "p": "Pick the area for your first day — the riverside puts you close to the temples and the cruise pier, so you can tour the Grand Palace in the morning and board the boat in the evening.\n• Riverside: best for a one-day temple + dinner-cruise trip\n• Siam–CentralWorld: malls and in-mall spas for a midday break\n• Sukhumvit: restaurants and BTS access to several districts\nHotel rates vary by date and area; this article does not quote a fixed hotel price — compare live prices on Agoda (link below)."
+        },
+        {
+          "h": "Reference prices: dinner cruise USD 43.79 · Grand Palace tour USD 16.05 · spa USD 23.35",
+          "p": "Reference prices from DPick's Bangkok feature (as of 20 December 2026 · USD 1 = KRW 1,350 · USD 1 = THB 34.2)\n• Grand Palace & Wat Phra Kaew half-day guided tour: USD 16.05 — about KRW 22,000 · THB 549\n• Let's Relax spa: USD 23.35 — about KRW 32,000 · THB 799\n• Chao Phraya Princess dinner cruise (upper deck): USD 43.79 — about KRW 59,000 · THB 1,498\n• Thailand eSIM 5GB / 7 days: USD 7.00 — about KRW 9,500 · THB 239\n• Tour + cruise + eSIM: USD 66.84 — about KRW 90,000 · THB 2,286\nPrices and exchange rates change with the date and booking time; check the final amount before paying."
+        },
+        {
+          "h": "One-day plan: morning, midday, evening",
+          "p": "• Morning — Grand Palace & Wat Phra Kaew: a half-day guided tour keeps entry and routing simple. Cover shoulders and knees, and take off hats inside the temple.\n• Midday — spa: escape the heat at Let's Relax in CentralWorld with a Thai or aroma-oil massage (ref. USD 23.35). Popular time slots fill up, so book ahead.\n• Evening — Chao Phraya dinner cruise: board the Princess upper deck to see temples and towers lit along both banks. The sunset departure is the most popular."
+        },
+        {
+          "h": "Key points",
+          "p": "• Pick a hotel area that fits your day plan and compare prices first\n• Grand Palace tour ref. USD 16.05 · spa USD 23.35 · dinner cruise USD 43.79\n• Confirm date, seat class and hotel pickup before paying\n• Thailand eSIM 5GB/7 days ref. USD 7.00 — install it before you fly\n• Prices are references, not guarantees — check again at booking"
+        },
+        {
+          "h": "Should I book the Chao Phraya dinner cruise in advance?",
+          "p": "Sunset departures are the most popular, so check the date and seat class before paying, and confirm whether hotel pickup is included."
+        },
+        {
+          "h": "What should I wear to the Grand Palace and Wat Phra Kaew?",
+          "p": "Clothing that covers shoulders and knees, and no hats inside temples. Bring a light cover-up."
+        },
+        {
+          "h": "How much is the 5GB/7-day Thailand eSIM?",
+          "p": "The reference price as of 20 December 2026 is USD 7.00 (about KRW 9,500)."
+        },
+        {
+          "h": "How long are these reference prices valid?",
+          "p": "They are as of 20 December 2026 at USD 1 = KRW 1,350. Actual prices and exchange rates vary with the date and time of booking."
+        },
+        {
+          "h": "👉 Book ahead",
+          "p": "• 🏨 Compare Bangkok hotel prices (Agoda)\n• ✈️ Book the Chao Phraya dinner cruise (Klook)\n• 📶 Thailand eSIM 5GB / 7 days (Airalo)\n• 📖 Read the full Bangkok feature on DPick"
+        },
+        {
+          "h": "Notes",
+          "p": "Our Agoda link is an affiliate link for standard Agoda bookings. Bookings made with Agoda's own discount codes, promotions, or packages are excluded from commission.\nPrices and exchange rates are references as of 20 December 2026 (USD 1 = KRW 1,350) and may change at booking.\nThis article is part of affiliate marketing with Klook, Airalo, and Agoda. DPick earns a commission when you book through our links."
+        }
+      ],
+      "author": "una (@una78) 원고 · DPick 정리",
+      "asOfDate": "2026-12-20",
+      "alternates": {
+        "ko": "https://dpick.pages.dev/articles/dpick-travel-20261220-03-bangkok-chaophraya-cruise",
+        "th": "https://dpick.pages.dev/th/articles/bangkok-hotel-chaophraya-dinner-cruise",
+        "en": "https://dpick.pages.dev/en/articles/bangkok-hotel-chaophraya-dinner-cruise"
+      },
+      "actionLink": {
+        "label": "✈️ Book the Chao Phraya dinner cruise (Klook)",
+        "url": "https://affiliate.klook.com/redirect?aid=148742&_currency=USD&k_site=https%3A%2F%2Fwww.klook.com%2Fen-US%2Factivity%2F88680-upper-deck-seat-chao-phraya-princess-cruise-bangkok&aff_label1=dpick-una-seo-klook-01-en",
+        "partner": "klook",
+        "merchant": "klook",
+        "placement": "art-travel-activity",
+        "subId": "dpick-una-seo-klook-01-en",
+        "locale": "en-US",
+        "subIdTemplate": "dpick-una-seo-klook-01-{lang}",
+        "note": "클룩 \"방콕 차오프라야 프린세스 디너 크루즈(어퍼 덱)\" 참고가 USD 43.79(약 5만 9천 원·약 1,498바트)."
+      },
+      "stayCta": {
+        "label": "🏨 Compare Bangkok hotel prices (Agoda)",
+        "url": "https://www.agoda.com/en-us/partners/partnersearch.aspx?city=9395&cid=1729890&tag=dpick-una-seo-agoda-01-en&los=2&rooms=1&adults=2",
+        "partner": "agoda",
+        "merchant": "agoda",
+        "placement": "art-travel-agoda",
+        "subId": "dpick-una-seo-agoda-01-en",
+        "city": "방콕",
+        "agodaCityId": 9395,
+        "locale": "en-us",
+        "urlTemplate": "https://www.agoda.com/{locale}/partners/partnersearch.aspx?city=9395&cid=1729890&tag=dpick-una-seo-agoda-01-{lang}&los=2&rooms=1&adults=2",
+        "locales": {
+          "th": "th-th",
+          "en": "en-us"
+        },
+        "note": "아고다 일반 예약 기준 제휴 링크. 도시 딥링크: 방콕(city=9395) — /ko-kr/search 200 OK 확인(2026-12-20)."
+      },
+      "extraLink": {
+        "label": "📶 Thailand eSIM 5GB / 7 days (Airalo)",
+        "url": "https://tp.media/r?campaign_id=541&marker=824226&p=8310&sub_id=dpick-una-seo-esim-01-en&trs=619165&u=https%3A%2F%2Fwww.airalo.com%2Fthailand-esim%2Fmaew-in-7days-5gb%3Fcurrency%3DUSD",
+        "partner": "airalo",
+        "merchant": "airalo",
+        "placement": "art-travel-esim",
+        "subId": "dpick-una-seo-esim-01-en",
+        "locale": "en",
+        "note": "아이랄로 태국 eSIM 5GB·7일 참고가 USD 7.00."
+      }
+    },
+    {
+      "id": "dpick-una-seo-20261220-02-osaka-amazing-pass-guide-th",
+      "kind": "travel",
+      "badge": "ท่องเที่ยว",
+      "lang": "th",
+      "title": "บัตร Osaka Amazing Pass วิธีใช้ + แพลนเที่ยวโอซาก้า 1 วัน",
+      "summary": "บัตร Osaka Amazing Pass อ้างอิง USD 20.30 ครอบคลุมรถไฟใต้ดินและรถบัสในเมืองโอซาก้าแบบไม่จำกัด และแหล่งท่องเที่ยวสำคัญบางแห่งฟรี — แพลน 1 วัน: ปราสาทโอซาก้า → โดทงโบริ → Harukas 300 (อ้างอิง USD 10.45)",
+      "points": [
+        "บัตร Osaka Amazing Pass อ้างอิง USD 20.30 (ประมาณ 27,000 วอน · 694 บาท)",
+        "Harukas 300 อ้างอิง USD 10.45 · USJ Express Pass (ทางเลือก) USD 60.59 · eSIM 3GB/7วัน USD 7.00",
+        "ปราสาทโอซาก้า (เช้า) → โดทงโบริ (บ่าย) → Harukas 300 (เย็น)",
+        "ตรวจว่าสิ่งที่รวม/ไม่รวมในบัตรก่อนซื้อ และเตรียม QR หรือวิธีแลกบัตร"
+      ],
+      "image": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-travel-20261220-02a.webp",
+      "images": [
+        "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-travel-20261220-02a.webp",
+        "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-travel-20261220-02b.webp"
+      ],
+      "imageAlt": [
+        "ปราสาทโอซาก้ายามเช้ากับคูเมืองและกำแพงหิน",
+        "วิวเมืองโอซาก้าจากหอชมวิวฮารุกัส 300 ตอนกลางคืน"
+      ],
+      "imageCaption": [
+        "ปราสาทโอซาก้า (ภาพประกอบ AI)",
+        "หอชมวิวฮารุกัส 300 (ภาพประกอบ AI)"
+      ],
+      "imageMeta": [
+        {
+          "url": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-travel-20261220-02a.webp",
+          "alt": "ปราสาทโอซาก้ายามเช้ากับคูเมืองและกำแพงหิน",
+          "caption": "ปราสาทโอซาก้า (ภาพประกอบ AI)"
+        },
+        {
+          "url": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-travel-20261220-02b.webp",
+          "alt": "วิวเมืองโอซาก้าจากหอชมวิวฮารุกัส 300 ตอนกลางคืน",
+          "caption": "หอชมวิวฮารุกัส 300 (ภาพประกอบ AI)"
+        }
+      ],
+      "slug": "osaka-amazing-pass-guide",
+      "path": "/th/articles/osaka-amazing-pass-guide",
+      "canonicalUrl": "https://dpick.pages.dev/th/articles/osaka-amazing-pass-guide",
+      "metaDescription": "บัตร Osaka Amazing Pass คืออะไร ใช้ยังไง ราคาอ้างอิง USD 20.30 และแพลน 1 วัน: ปราสาทโอซาก้า → โดทงโบริ → Harukas 300 (ราคาอ้างอิง ณ 20 ธ.ค. 2569)",
+      "disclosure": "บทความนี้เป็นส่วนหนึ่งของกิจกรรมการตลาดพันธมิตรกับ Klook, Airalo และ Agoda เมื่อคุณจองผ่านลิงก์ DPick ได้รับค่าคอมมิชชันจากพันธมิตรเหล่านั้น",
+      "readMinutes": 6,
+      "publishedAt": "2026-12-20T15:10:00Z",
+      "body": [
+        {
+          "h": "สรุปสั้น",
+          "p": "บัตร Osaka Amazing Pass อ้างอิง USD 20.30 ครอบคลุมรถไฟใต้ดินและรถบัสในเมืองโอซาก้าแบบไม่จำกัด และแหล่งท่องเที่ยวสำคัญบางแห่งฟรี — แพลน 1 วัน: ปราสาทโอซาก้า → โดทงโบริ → Harukas 300 (อ้างอิง USD 10.45)\nราคาอ้างอิง ณ 20 ธันวาคม 2569 · 1 USD = 1,350 วอน · 1 USD = 34.2 บาท\n• บัตร Osaka Amazing Pass: USD 20.30 (ประมาณ 27,000 วอน)\n• Harukas 300 (หอชมวิว): USD 10.45 (ประมาณ 14,000 วอน)\n• eSIM ญี่ปุ่น 3GB / 7 วัน: USD 7.00 (ประมาณ 9,500 วอน)\n• USJ Express Pass (ทางเลือก): USD 60.59 (ประมาณ 82,000 วอน)"
+        },
+        {
+          "h": "บัตร Osaka Amazing Pass ครอบคลุมอะไร",
+          "p": "บัตร Osaka Amazing Pass คือบัตรท่องเที่ยวที่รวมการเดินทางในเมืองกับสิทธิเข้าชมสถานที่ — ใช้ขึ้นรถไฟใต้ดินและรถบัสในเมืองโอซาก้าได้แบบไม่จำกัดภายในวันที่กำหนด และมีสิทธิเข้าชมฟรีหรือส่วนลดแหล่งท่องเที่ยวสำคัญบางแห่ง\n• เดินทาง: รถไฟใต้ดินและรถบัสในเมืองโอซาก้าแบบไม่จำกัด\n• สถานที่: สิทธิเข้าชมฟรี/ลดราคาบางแห่ง (ตรวจรายการปัจจุบันก่อนใช้)\n• เหมาะกับวันเดียวที่เที่ยวในเมือง: ปราสาทโอซาก้า → โดทงโบริ → Harukas 300\n• ราคาอ้างอิงในคลุก: USD 20.30 (ประมาณ 27,000 วอน · 694 บาท)"
+        },
+        {
+          "h": "วิธีใช้และสิ่งที่ต้องเช็กก่อนซื้อ",
+          "p": "• ตรวจว่าบัตรที่ซื้อระบุวันใช้งานได้และวิธีรับบัตร: QR โค้ดหรือแลกบัตรที่จุดรับ\n• ตรวจสิ่งที่รวม/ไม่รวม — บางสถานที่ต้องซื้อตั๋วแยก\n• ตรวจเวลาเปิด–ปิดของสถานที่ในวันที่จะไป\n• เก็บหลักฐานการจองและใบยืนยันไว้ในมือถือ\nรายละเอียดการใช้งานและเงื่อนไขอาจเปลี่ยนตามผู้ให้บริการ ควรตรวจสอบในหน้าสินค้าของ Klook ก่อนซื้อ"
+        },
+        {
+          "h": "แพลน 1 วัน: ปราสาทโอซาก้า (เช้า) → โดทงโบริ (บ่าย) → Harukas 300 (เย็น)",
+          "p": "• เช้า — ปราสาทโอซาก้า: ไปถึงใกล้เวลาเปิดเพื่อเลี่ยงฝูงคน เดินรอบคูเมืองและกำแพงหิน ถ่ายรูปปราสาทยามเช้าได้สวย\n• บ่าย — โดทงโบริ: กินข้าวเที่ยงแถวโดทงโบริหรือตลาดคุโรмон แล้วเดินเล่นย่านเมือง เดินทางสั้น ๆ ได้สะดวกด้วยบัตร\n• เย็น — Harukas 300: ขึ้นหอชมวิวบนตึกอาเบโนะ ฮารุกัส (อ้างอิง USD 10.45 หรือประมาณ 14,000 วอน) ดูเมืองโอซาก้าจากชั้น 60\n• ถ้าชอบสวนสนุก: USJ Express Pass (อ้างอิง USD 60.59) ซื้อแยกต่างหากจากบัตรเข้าสวนสนุก"
+        },
+        {
+          "h": "สรุปจุดสำคัญ",
+          "p": "• บัตร Osaka Amazing Pass อ้างอิง USD 20.30 — เดินทางไม่จำกัด + สิทธิเข้าชมบางแห่ง\n• Harukas 300 อ้างอิง USD 10.45 · USJ Express Pass ทางเลือก USD 60.59\n• eSIM ญี่ปุ่น 3GB/7 วัน อ้างอิง USD 7.00 — จองโรงแรมในโอซาก้าเปรียบเทียบได้ใน Agoda\n• ราคาเป็นราคาอ้างอิง ณ 20 ธันวาคม 2569 ตรวจสอบราคาสุดท้ายก่อนชำระ"
+        },
+        {
+          "h": "บัตร Osaka Amazing Pass ใช้ยังไง",
+          "p": "ซื้อบัตรแล้วใช้ตามวิธีที่หน้าสินค้าบอก (QR หรือแลกบัตร) ตรวจวันที่ใช้งานและเวลาของสถานที่ในวันนั้นก่อนออกเดินทาง"
+        },
+        {
+          "h": "บัตร Osaka Amazing Pass ราคาเท่าไหร่",
+          "p": "ราคาอ้างอิงใน Klook ณ 20 ธันวาคม 2569 คือ USD 20.30 (ประมาณ 27,000 วอน)"
+        },
+        {
+          "h": "เที่ยวโอซาก้า 1 วันต้องซื้อ eSIM ไหม",
+          "p": "ควรมีอินเทอร์เน็ตสำหรับแผนที่และตารางรถไฟ — eSIM ญี่ปุ่น 3GB/7 วัน อ้างอิง USD 7.00 (ประมาณ 9,500 วอน)"
+        },
+        {
+          "h": "👉 จองบัตรและตั๋ว",
+          "p": "• 🎫 จองบัตร Osaka Amazing Pass (Klook)\n• 🌆 Harukas 300: ดูราคาในหน้าสินค้า Klook\n• 📶 eSIM ญี่ปุ่น 3GB / 7 วัน (Airalo)\n• 🏨 เปรียบเทียบโรงแรมโอซาก้า (Agoda)"
+        },
+        {
+          "h": "ข้อควรทราบ",
+          "p": "ลิงก์ Agoda เป็นลิงก์พันธมิตรสำหรับการจองมาตรฐานของ Agoda การจองด้วยโค้ดส่วนลด โปรโมชัน หรือแพ็กเกจของ Agoda เองไม่อยู่ในขอบเขตค่าคอมมิชชัน\nราคาและอัตราแลกเปลี่ยนเป็นราคาอ้างอิง ณ 20 ธันวาคม 2569 (1 USD = 1,350 วอน) และอาจเปลี่ยนแปลงเมื่อจอง\nบทความนี้เป็นส่วนหนึ่งของกิจกรรมการตลาดพันธมิตรกับ Klook, Airalo และ Agoda เมื่อคุณจองผ่านลิงก์ DPick ได้รับค่าคอมมิชชันจากพันธมิตรเหล่านั้น"
+        }
+      ],
+      "author": "una (@una78) 원고 · DPick 정리",
+      "asOfDate": "2026-12-20",
+      "alternates": {
+        "ko": "https://dpick.pages.dev/articles/dpick-travel-20261220-02-osaka-amazing-pass",
+        "th": "https://dpick.pages.dev/th/articles/osaka-amazing-pass-guide",
+        "en": "https://dpick.pages.dev/en/articles/osaka-amazing-pass-guide"
+      },
+      "actionLink": {
+        "label": "🎫 จองบัตร Osaka Amazing Pass (Klook)",
+        "url": "https://affiliate.klook.com/redirect?aid=148742&_currency=USD&k_site=https%3A%2F%2Fwww.klook.com%2Fth%2Factivity%2F82312-amazing-pass-osaka&aff_label1=dpick-una-seo-klook-02-th",
+        "partner": "klook",
+        "merchant": "klook",
+        "placement": "art-travel-activity",
+        "subId": "dpick-una-seo-klook-02-th",
+        "locale": "th",
+        "subIdTemplate": "dpick-una-seo-klook-02-{lang}",
+        "note": "클룩 \"오사카 주유패스\" 참고가 USD 20.30(약 2만 7천 원·약 694바트)."
+      },
+      "stayCta": {
+        "label": "🏨 เปรียบเทียบราคาโรงแรมโอซาก้า (Agoda)",
+        "url": "https://www.agoda.com/th-th/partners/partnersearch.aspx?city=9590&cid=1729890&tag=dpick-una-seo-agoda-02-th&los=2&rooms=1&adults=2",
+        "partner": "agoda",
+        "merchant": "agoda",
+        "placement": "art-travel-agoda",
+        "subId": "dpick-una-seo-agoda-02-th",
+        "city": "오사카",
+        "agodaCityId": 9590,
+        "locale": "th-th",
+        "urlTemplate": "https://www.agoda.com/{locale}/partners/partnersearch.aspx?city=9590&cid=1729890&tag=dpick-una-seo-agoda-02-{lang}&los=2&rooms=1&adults=2",
+        "locales": {
+          "th": "th-th",
+          "en": "en-us"
+        },
+        "note": "아고다 일반 예약 기준 제휴 링크. 도시 딥링크: 오사카(city=9590) — /ko-kr/search 200 OK 확인(2026-12-20)."
+      },
+      "extraLink": {
+        "label": "📶 eSIM ญี่ปุ่น 3GB 7 วัน (Airalo)",
+        "url": "https://tp.media/r?campaign_id=541&marker=824226&p=8310&sub_id=dpick-una-seo-esim-02-th&trs=619165&u=https%3A%2F%2Fwww.airalo.com%2Fjapan-esim%2Fmoshi-moshi-7days-3gb%3Fcurrency%3DUSD",
+        "partner": "airalo",
+        "merchant": "airalo",
+        "placement": "art-travel-esim",
+        "subId": "dpick-una-seo-esim-02-th",
+        "locale": "en",
+        "note": "아이랄로 일본 eSIM 3GB·7일 참고가 USD 7.00."
+      }
+    },
+    {
+      "id": "dpick-una-seo-20261220-02-osaka-amazing-pass-guide-en",
+      "kind": "travel",
+      "badge": "Travel",
+      "lang": "en",
+      "title": "Osaka Amazing Pass: How to Use It + One-Day Itinerary",
+      "summary": "The Osaka Amazing Pass (reference USD 20.30) covers unlimited Osaka city subway and bus rides plus free entry to selected attractions — a one-day route: Osaka Castle → Dotonbori → Harukas 300 (ref. USD 10.45).",
+      "points": [
+        "Osaka Amazing Pass reference USD 20.30 (about KRW 27,000 · THB 694)",
+        "Harukas 300 USD 10.45 · optional USJ Express Pass USD 60.59 · eSIM 3GB/7 days USD 7.00",
+        "Route: Osaka Castle (morning) → Dotonbori (afternoon) → Harukas 300 (evening)",
+        "Check what the pass includes and excludes, and have your QR / redemption method ready"
+      ],
+      "image": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-travel-20261220-02a.webp",
+      "images": [
+        "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-travel-20261220-02a.webp",
+        "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-travel-20261220-02b.webp"
+      ],
+      "imageAlt": [
+        "Osaka Castle in the morning light with its moat and stone walls",
+        "Osaka city view from the Harukas 300 observatory at night"
+      ],
+      "imageCaption": [
+        "Osaka Castle (AI illustrative image)",
+        "Harukas 300 observatory (AI illustrative image)"
+      ],
+      "imageMeta": [
+        {
+          "url": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-travel-20261220-02a.webp",
+          "alt": "Osaka Castle in the morning light with its moat and stone walls",
+          "caption": "Osaka Castle (AI illustrative image)"
+        },
+        {
+          "url": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-travel-20261220-02b.webp",
+          "alt": "Osaka city view from the Harukas 300 observatory at night",
+          "caption": "Harukas 300 observatory (AI illustrative image)"
+        }
+      ],
+      "slug": "osaka-amazing-pass-guide",
+      "path": "/en/articles/osaka-amazing-pass-guide",
+      "canonicalUrl": "https://dpick.pages.dev/en/articles/osaka-amazing-pass-guide",
+      "metaDescription": "What the Osaka Amazing Pass covers, how to use it, reference price USD 20.30, and a one-day route from Osaka Castle to Dotonbori and Harukas 300.",
+      "disclosure": "This article is part of affiliate marketing with Klook, Airalo, and Agoda. DPick earns a commission when you book through our links.",
+      "readMinutes": 6,
+      "publishedAt": "2026-12-20T15:10:00Z",
+      "body": [
+        {
+          "h": "At a glance",
+          "p": "The Osaka Amazing Pass (ref. USD 20.30) covers unlimited Osaka city subway and bus rides plus free entry to selected attractions — a one-day route: Osaka Castle → Dotonbori → Harukas 300 (ref. USD 10.45).\nReference prices as of 20 December 2026 · USD 1 = KRW 1,350 · USD 1 = THB 34.2\n• Osaka Amazing Pass: USD 20.30 (about KRW 27,000)\n• Harukas 300 observatory: USD 10.45 (about KRW 14,000)\n• Japan eSIM 3GB / 7 days: USD 7.00 (about KRW 9,500)\n• Optional USJ Express Pass: USD 60.59 (about KRW 82,000)"
+        },
+        {
+          "h": "What the Osaka Amazing Pass covers",
+          "p": "The Osaka Amazing Pass is a sightseeing pass that bundles city transport with attraction benefits — unlimited subway and bus rides in Osaka on the chosen day, plus free or discounted entry to selected attractions.\n• Transport: unlimited Osaka city subway and bus rides\n• Attractions: free or discounted entry at selected sites (check the current list before you go)\n• Best for a one-day city day: Osaka Castle → Dotonbori → Harukas 300\n• Reference price on Klook: USD 20.30 (about KRW 27,000 · THB 694)"
+        },
+        {
+          "h": "How to use it and what to check before buying",
+          "p": "• Check that the pass lets you pick a date and how it is redeemed: QR code or card exchange\n• Check what is included and excluded — some attractions need a separate ticket\n• Check opening hours of the attractions on your day\n• Keep your booking confirmation on your phone\nTerms and usage can change by provider — check the Klook product page before buying."
+        },
+        {
+          "h": "One-day plan: Osaka Castle (morning) → Dotonbori (afternoon) → Harukas 300 (evening)",
+          "p": "• Morning — Osaka Castle: arrive near opening to beat the crowds. Walk the moat and stone walls and photograph the main keep in morning light.\n• Afternoon — Dotonbori: lunch around Dotonbori or Kuromon Market, then stroll the district — short hops are easy with the pass.\n• Evening — Harukas 300: head up the observatory in the Abeno Harukas tower (ref. USD 10.45, about KRW 14,000) for a 60th-floor view of Osaka.\n• Theme park fans: the USJ Express Pass (ref. USD 60.59) is separate from park admission."
+        },
+        {
+          "h": "Key points",
+          "p": "• Osaka Amazing Pass ref. USD 20.30 — unlimited rides + selected attraction entry\n• Harukas 300 ref. USD 10.45 · optional USJ Express Pass USD 60.59\n• Japan eSIM 3GB/7 days ref. USD 7.00 · compare Osaka hotels on Agoda\n• Prices are references as of 20 December 2026 — check the final price before paying"
+        },
+        {
+          "h": "How do you use the Osaka Amazing Pass?",
+          "p": "Buy the pass and follow the redemption method on the product page (QR or card exchange). Check the valid date and attraction hours for that day before you head out."
+        },
+        {
+          "h": "How much does the Osaka Amazing Pass cost?",
+          "p": "The reference price on Klook as of 20 December 2026 is USD 20.30 (about KRW 27,000)."
+        },
+        {
+          "h": "Do I need an eSIM for a one-day Osaka trip?",
+          "p": "It helps to have data for maps and train schedules — Japan eSIM 3GB/7 days is ref. USD 7.00 (about KRW 9,500)."
+        },
+        {
+          "h": "👉 Book pass and tickets",
+          "p": "• 🎫 Book the Osaka Amazing Pass (Klook)\n• 🌆 Harukas 300: see the Klook product page for prices\n• 📶 Japan eSIM 3GB / 7 days (Airalo)\n• 🏨 Compare Osaka hotels (Agoda)"
+        },
+        {
+          "h": "Notes",
+          "p": "Our Agoda link is an affiliate link for standard Agoda bookings. Bookings made with Agoda's own discount codes, promotions, or packages are excluded from commission.\nPrices and exchange rates are references as of 20 December 2026 (USD 1 = KRW 1,350) and may change at booking.\nThis article is part of affiliate marketing with Klook, Airalo, and Agoda. DPick earns a commission when you book through our links."
+        }
+      ],
+      "author": "una (@una78) 원고 · DPick 정리",
+      "asOfDate": "2026-12-20",
+      "alternates": {
+        "ko": "https://dpick.pages.dev/articles/dpick-travel-20261220-02-osaka-amazing-pass",
+        "th": "https://dpick.pages.dev/th/articles/osaka-amazing-pass-guide",
+        "en": "https://dpick.pages.dev/en/articles/osaka-amazing-pass-guide"
+      },
+      "actionLink": {
+        "label": "🎫 Book the Osaka Amazing Pass (Klook)",
+        "url": "https://affiliate.klook.com/redirect?aid=148742&_currency=USD&k_site=https%3A%2F%2Fwww.klook.com%2Fen-US%2Factivity%2F82312-amazing-pass-osaka&aff_label1=dpick-una-seo-klook-02-en",
+        "partner": "klook",
+        "merchant": "klook",
+        "placement": "art-travel-activity",
+        "subId": "dpick-una-seo-klook-02-en",
+        "locale": "en-US",
+        "subIdTemplate": "dpick-una-seo-klook-02-{lang}",
+        "note": "클룩 \"오사카 주유패스\" 참고가 USD 20.30(약 2만 7천 원·약 694바트)."
+      },
+      "stayCta": {
+        "label": "🏨 Compare Osaka hotels (Agoda)",
+        "url": "https://www.agoda.com/en-us/partners/partnersearch.aspx?city=9590&cid=1729890&tag=dpick-una-seo-agoda-02-en&los=2&rooms=1&adults=2",
+        "partner": "agoda",
+        "merchant": "agoda",
+        "placement": "art-travel-agoda",
+        "subId": "dpick-una-seo-agoda-02-en",
+        "city": "오사카",
+        "agodaCityId": 9590,
+        "locale": "en-us",
+        "urlTemplate": "https://www.agoda.com/{locale}/partners/partnersearch.aspx?city=9590&cid=1729890&tag=dpick-una-seo-agoda-02-{lang}&los=2&rooms=1&adults=2",
+        "locales": {
+          "th": "th-th",
+          "en": "en-us"
+        },
+        "note": "아고다 일반 예약 기준 제휴 링크. 도시 딥링크: 오사카(city=9590) — /ko-kr/search 200 OK 확인(2026-12-20)."
+      },
+      "extraLink": {
+        "label": "📶 Japan eSIM 3GB / 7 days (Airalo)",
+        "url": "https://tp.media/r?campaign_id=541&marker=824226&p=8310&sub_id=dpick-una-seo-esim-02-en&trs=619165&u=https%3A%2F%2Fwww.airalo.com%2Fjapan-esim%2Fmoshi-moshi-7days-3gb%3Fcurrency%3DUSD",
+        "partner": "airalo",
+        "merchant": "airalo",
+        "placement": "art-travel-esim",
+        "subId": "dpick-una-seo-esim-02-en",
+        "locale": "en",
+        "note": "아이랄로 일본 eSIM 3GB·7일 참고가 USD 7.00."
+      }
+    },
+    {
+      "id": "dpick-una-seo-20261220-03-korea-net-salary-calculator-2026-th",
+      "kind": "tip",
+      "badge": "คู่มือแนะนำ",
+      "lang": "th",
+      "title": "คำนวณเงินเดือนสุทธิเกาหลี 2569 (연봉 실수령액) — หักประกันสังคมและภาษีแล้วเหลือเท่าไหร่",
+      "summary": "เงินเดือนสุทธิเกาหลีปี 2569 = เงินเดือนก่อนหักภาษี − ประกันสังคม 4 ประเภท (กองทุนบำเหน็จบำนาญแห่งชาติ 4.75%, ประกันสุขภาพ 7.19% ฯลฯ) − ภาษีเงินได้ → ดูยอดต่อเดือนได้จากเครื่องคำนวณด้านล่าง (ไม่ต้องสมัครสมาชิก)",
+      "points": [
+        "กองทุนบำเหน็จบำนาญแห่งชาติ (NPS) 9.5% (ลูกจ้าง 4.75%) · ประกันสุขภาพ 7.19% (3.595%) · ประกันการว่างงาน 0.9%",
+        "ค่าจ้างขั้นต่ำปี 2569: 10,320 วอน/ชั่วโมง · เดือนละ 209 ชั่วโมง = 2,156,880 วอน",
+        "เงินเดือน 50 ล้านวอน + ค่าอาหารปลอดภาษี 200,000 วอน + ผู้อยู่ในอุปการะ 1 คน → สุทธิ 3,533,169 วอน/เดือน",
+        "ค่าลดหย่อนพื้นฐาน 1,500,000 วอนต่อคนต่อปี · เครดิตภาษีมาตรฐาน 130,000 วอน · ภาษีเงินได้ท้องถิ่น 10%"
+      ],
+      "image": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-finance-tips-20261220-01a.webp",
+      "images": [
+        "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-finance-tips-20261220-01a.webp",
+        "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-finance-tips-20261220-01b.webp"
+      ],
+      "imageAlt": [
+        "พนักงานตรวจสอบเงินเดือนสุทธิจากสมาร์ทโฟนบนโต๊ะทำงาน",
+        "โต๊ะทำงานกับสมุดบัญชีและกาแฟ"
+      ],
+      "imageCaption": [
+        "ตรวจสอบเงินเดือนสุทธิด้วยเครื่องคำนวณ (ภาพประกอบ AI)",
+        "โต๊ะทำงานสำหรับคำนวณเงินเดือน (ภาพประกอบ AI)"
+      ],
+      "imageMeta": [
+        {
+          "url": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-finance-tips-20261220-01a.webp",
+          "alt": "พนักงานตรวจสอบเงินเดือนสุทธิจากสมาร์ทโฟนบนโต๊ะทำงาน",
+          "caption": "ตรวจสอบเงินเดือนสุทธิด้วยเครื่องคำนวณ (ภาพประกอบ AI)"
+        },
+        {
+          "url": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-finance-tips-20261220-01b.webp",
+          "alt": "โต๊ะทำงานกับสมุดบัญชีและกาแฟ",
+          "caption": "โต๊ะทำงานสำหรับคำนวณเงินเดือน (ภาพประกอบ AI)"
+        }
+      ],
+      "slug": "korea-net-salary-calculator-2026",
+      "path": "/th/articles/korea-net-salary-calculator-2026",
+      "canonicalUrl": "https://dpick.pages.dev/th/articles/korea-net-salary-calculator-2026",
+      "metaDescription": "เครื่องคำนวณเงินเดือนสุทธิเกาหลีปี 2569: อัตราประกันสังคม 4 ประเภท (กองทุนบำเหน็จบำนาญแห่งชาติ 4.75%, ประกันสุขภาพ 7.19% ฯลฯ) และภาษีเงินได้ พร้อมลิงก์ไปเครื่องคำนวณ",
+      "disclosure": "บทความนี้มีลิงก์พันธมิตร เมื่อคุณซื้อผ่านลิงก์ DPick ได้รับค่าคอมมิชชันจาก Coupang Partners และ LinkPrice โดยยอดชำระของคุณไม่เปลี่ยนแปลง",
+      "readMinutes": 5,
+      "publishedAt": "2026-12-20T15:15:00Z",
+      "body": [
+        {
+          "h": "สรุปสั้น",
+          "p": "เงินเดือนสุทธิเกาหลีปี 2569 = เงินเดือนก่อนหักภาษี − ประกันสังคม 4 ประเภท (กองทุนบำเหน็จบำนาญแห่งชาติ 4.75%, ประกันสุขภาพ 7.19% ฯลฯ) − ภาษีเงินได้ → ดูยอดต่อเดือนได้จากเครื่องคำนวณด้านล่าง (ไม่ต้องสมัครสมาชิก)\nอัตราปี 2026 ตามเครื่องคำนวณ DPick (ณ 20 ธันวาคม 2569)\n• กองทุนบำเหน็จบำนาญแห่งชาติ (NPS): 9.5% (ลูกจ้าง 4.75%)\n• ประกันสุขภาพแห่งชาติ: 7.19% (ลูกจ้าง 3.595%)\n• ประกันการว่างงาน: 1.8% (ลูกจ้าง 0.9%)\n• ค่าจ้างขั้นต่ำปี 2569: 10,320 วอน/ชั่วโมง · เดือนละ 209 ชั่วโมง = 2,156,880 วอน"
+        },
+        {
+          "h": "ประกันสังคม 4 ประเภทและอัตราปี 2569",
+          "p": "ลูกจ้างในเกาหลีจ่ายประกันสังคม 4 ประเภทจากเงินเดือน โดยคิดจากฐานรายได้รายเดือนสำหรับคำนวณเบี้ยประกัน (NPS) และเงินเดือนของเดือนนั้น ๆ\n• กองทุนบำเหน็จบำนาญแห่งชาติ (NPS) 9.5% — ลูกจ้าง 4.75% · ฐานรายได้รายเดือน 410,000–6,590,000 วอน (1 ก.ค. 2569–30 มิ.ย. 2570)\n• ประกันสุขภาพแห่งชาติ 7.19% — ลูกจ้าง 3.595%\n• ประกันการดูแลระยะยาว 0.9448% — ประมาณ 13.14% ของเบี้ยประกันสุขภาพ\n• ประกันการว่างงาน (실업급여) 1.8% — ลูกจ้าง 0.9%\n• ประกันอุบัติเหตุจากการทำงานและเงินสมทบสร้างเสถียรภาพการจ้างงาน — นายจ้างจ่ายทั้งหมด\nทำไม NPS ถึงไม่เท่ากับ 4.75% ของเงินเดือนจริง? เพราะ NPS คิดจากฐานรายได้รายเดือนที่ประกาศปีละครั้ง ไม่ใช่เงินเดือนของเดือนนั้นโดยตรง\nปี 2570 (2027): NPS เพิ่มเป็น 10% (ลูกจ้าง 5.0%) ประกันสุขภาพคงอัตรา 7.19% ส่วนประกันการดูแลระยะยาวยังไม่กำหนดอัตรา"
+        },
+        {
+          "h": "วิธีคำนวณเงินเดือนสุทธิ",
+          "p": "เครื่องคำนวณของ DPick เริ่มจากเงินเดือนก่อนหักภาษี หักค่าอาหารปลอดภาษี (비과세 식대) แล้วคำนวณตามลำดับ:\n• 4 ประกัน사회: NPS (ฐานรายได้รายเดือน 410,000–6,590,000 วอน × 4.75%), ประกันสุขภาพ 3.595%, ประกันการดูแลระยะยาว, ประกันการว่างงาน 0.9%\n• ภาษีเงินได้: ค่าลดหย่อนจากการทำงาน + ค่าลดหย่อนพื้นฐาน 1,500,000 วอนต่อผู้อยู่ในอุปการะ 1 คนต่อปี + เงินสมทบ NPS → ฐานภาษี → อัตราขั้นบันได 6–45%\n• เครดิตภาษี: เครดิตภาษีรายได้จากการทำงาน + เครดิตภาษีมาตรฐาน 130,000 วอน → ภาษีเงินได้ + ภาษีท้องถิ่น 10%\nตัวอย่าง: เงินเดือนก่อนหักภาษี 50,000,000 วอน + ค่าอาหารปลอดภาษี 200,000 วอน/เดือน + ผู้อยู่ในอุปการะ 1 คน → ประกันสังคม 4 ประเภท 4,624,920 วอน/ปี · ภาษีเงินได้+ท้องถิ่น 2,977,056 วอน/ปี · รวมหัก 7,601,976 วอน → เงินสุทธิ 42,398,024 วอน/ปี (3,533,169 วอน/เดือน)"
+        },
+        {
+          "h": "เงินได้ปลอดภาษี: ค่าอาหารปลอดภาษีและโบนัส — วิธีกรอกในเครื่องคำนวณ",
+          "p": "• ค่าอาหารปลอดภาษี (비과세 식대): กรอกเป็นยอดต่อเดือน วงเงินปลอดภาษีทั่วไป 200,000 วอน/เดือน (ขึ้นกับนโยบายบริษัท)\n• โบนัส: เครื่องคำนวณนี้คิดจากเงินเดือนก่อนหักภาษีต่อปี หากมีโบนัสให้บวกในยอดเงินเดือนรวมหรือใช้เป็นตัวเลขก่อนหักภาษีต่อปี\n• ผู้อยู่ในอุปการะ: นับรวมตัวเอง 1 คน และเพิ่มตามจำนวนผู้อยู่ในอุปการะ\n• ภาษีจากการใช้บัตรเครดิต ค่ารักษาพยาบาล เบี้ยประกัน จะปรับตอนการคำนวณภาษีปลายปี (연말정산)"
+        },
+        {
+          "h": "สรุปจุดสำคัญ: เอกสารที่ต้องเช็กกับนายจ้าง",
+          "p": "• เทียบสลิปเงินเดือนกับอัตราประกันสังคม 4 ประเภทปี 2569 — โดยเฉพาะ NPS ที่คิดจากฐานรายได้รายเดือน\n• ตรวจว่าชื่อ เลขบัญชี และข้อมูลประกันตรงกับบัตรขึ้นทะเบียนชาวต่างชาติ (외국인등록증)\n• เก็บสัญญาจ้างและหลักฐานวันทำงานไว้สำหรับคำนวณเงินชดเชย (퇴직금)\n• ตรวจสิทธิประโยชน์ตอนคำนวณภาษีปลายปี เช่น ค่าลดหย่อนบัตรเครดิต — ใช้เครื่องคำนวณค่าลดหย่อนภาษีบัตรเครดิต\n• ค่าจ้างขั้นต่ำ 2569 = 10,320 วอน/ชั่วโมง (209 ชั่วโมง = 2,156,880 วอน/เดือน)\nสิทธิประโยชน์และการจ่าย NPS ของชาวต่างชาติอาจขึ้นอยู่กับสัญชาติและสถานะการพำนัก — ตรวจสอบกับบริษัทหรือ NPS บทความนี้ไม่ใช่คำแนะนำทางกฎหมายหรือภาษี"
+        },
+        {
+          "h": "เงินเดือน 50,000,000 วอน เหลือเท่าไหร่?",
+          "p": "ประมาณ 3,533,169 วอนต่อเดือน (42,398,024 วอนต่อปี) กรณีค่าอาหารปลอดภาษีเดือนละ 200,000 วอน ผู้อยู่ในอุปการะ 1 คน ตามอัตราปี 2569"
+        },
+        {
+          "h": "ทำไมเงินสมทบ NPS ถึงไม่เท่ากับ 4.75% ของเงินเดือน?",
+          "p": "เพราะ NPS คิดจากฐานรายได้รายเดือนสำหรับคำนวณเบี้ยประกันที่ประกาศปีละครั้ง (410,000–6,590,000 วอน) ไม่ได้คิดจากเงินเดือนของเดือนนั้นโดยตรง"
+        },
+        {
+          "h": "👉 คำนวณเงินเดือนสุทธิของฉัน",
+          "p": "• 🧮 เครื่องคำนวณเงินเดือนสุทธิ: https://dpick.pages.dev/?lang=th#calc-salary\n• 🧮 เครื่องคำนวณเงินชดเชยการออกจากงาน: https://dpick.pages.dev/?lang=th#calc-severance\n• 🧮 เครื่องคำนวณค่าจ้างขั้นต่ำ: https://dpick.pages.dev/?lang=th#calc-minwage\n• 💳 เครื่องคำนวณค่าลดหย่อนภาษีบัตรเครดิต: https://dpick.pages.dev/?lang=th#calc-card"
+        },
+        {
+          "h": "ข้อควรทราบ",
+          "p": "ตัวเลขทั้งหมดเป็นค่าประมาณจากอัตราและกฎหมายที่เปิดเผย ณ 20 ธันวาคม 2569 ควรตรวจสอบกับใบจ่ายเงินเดือน หน่วยงาน หรือผู้เชี่ยวชาญภาษีอีกครั้ง\nบทความนี้มีลิงก์พันธมิตร เมื่อคุณซื้อผ่านลิงก์ DPick ได้รับค่าคอมมิชชันจาก Coupang Partners และ LinkPrice โดยยอดชำระของคุณไม่เปลี่ยนแปลง"
+        }
+      ],
+      "author": "una (@una78) 원고 · DPick 정리",
+      "asOfDate": "2026-12-20",
+      "alternates": {
+        "th": "https://dpick.pages.dev/th/articles/korea-net-salary-calculator-2026",
+        "en": "https://dpick.pages.dev/en/articles/korea-net-salary-calculator-2026",
+        "x-default": "https://dpick.pages.dev/en/articles/korea-net-salary-calculator-2026"
+      },
+      "relatedCalculator": [
+        "salary"
+      ],
+      "actionLink": {
+        "label": "🧮 เครื่องคำนวณเงินเดือนสุทธิ",
+        "url": "https://dpick.pages.dev/?lang=th#calc-salary",
+        "subLabel": "🧮 เครื่องคำนวณเงินชดเชยการออกจากงาน",
+        "subUrl": "https://dpick.pages.dev/?lang=th#calc-severance",
+        "partner": "self",
+        "merchant": "dpick",
+        "placement": "art-inline-calc",
+        "note": "자체 계산기 무료 링크(제휴 아님)."
+      },
+      "coupangBanner": {
+        "widgetId": 1069301,
+        "subId": "dpick-calc-living-th",
+        "note": "계산기 결과 하단 finance 버킷 쿠팡 배너(subId에 -{lang})."
+      }
+    },
+    {
+      "id": "dpick-una-seo-20261220-03-korea-net-salary-calculator-2026-en",
+      "kind": "tip",
+      "badge": "Guide",
+      "lang": "en",
+      "title": "Korea Net Salary Calculator 2026: Take-Home Pay After Insurance & Tax",
+      "summary": "Korea 2026 net salary = pre-tax salary − the 4 statutory insurances (NPS 4.75%, NHIS 7.19%, etc.) − income tax. Use the free calculator below to see your monthly take-home pay — no sign-up.",
+      "points": [
+        "National Pension (NPS) 9.5% (employee 4.75%) · health insurance 7.19% (3.595%) · employment (unemployment) 0.9%",
+        "2026 minimum wage: KRW 10,320/hour · 209 hours/month = KRW 2,156,880",
+        "KRW 50,000,000 salary + KRW 200,000 tax-free meal allowance + 1 dependent → KRW 3,533,169/month take-home",
+        "Basic deduction KRW 1,500,000 per dependent per year · standard tax credit KRW 130,000 · local income tax 10%"
+      ],
+      "image": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-finance-tips-20261220-01a.webp",
+      "images": [
+        "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-finance-tips-20261220-01a.webp",
+        "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-finance-tips-20261220-01b.webp"
+      ],
+      "imageAlt": [
+        "An office worker checking net salary on a smartphone at a desk",
+        "A desk with a ledger, glasses and coffee"
+      ],
+      "imageCaption": [
+        "Checking take-home pay with a calculator (AI illustrative image)",
+        "A desk set up for salary calculations (AI illustrative image)"
+      ],
+      "imageMeta": [
+        {
+          "url": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-finance-tips-20261220-01a.webp",
+          "alt": "An office worker checking net salary on a smartphone at a desk",
+          "caption": "Checking take-home pay with a calculator (AI illustrative image)"
+        },
+        {
+          "url": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-finance-tips-20261220-01b.webp",
+          "alt": "A desk with a ledger, glasses and coffee",
+          "caption": "A desk set up for salary calculations (AI illustrative image)"
+        }
+      ],
+      "slug": "korea-net-salary-calculator-2026",
+      "path": "/en/articles/korea-net-salary-calculator-2026",
+      "canonicalUrl": "https://dpick.pages.dev/en/articles/korea-net-salary-calculator-2026",
+      "metaDescription": "Free 2026 Korea net salary calculator — see monthly take-home pay after the 4 statutory insurances (NPS 4.75%, NHIS 7.19%) and income tax. No sign-up.",
+      "disclosure": "This article contains affiliate links. When you buy through them, DPick earns a commission from Coupang Partners and LinkPrice. You pay the same price.",
+      "readMinutes": 5,
+      "publishedAt": "2026-12-20T15:15:00Z",
+      "body": [
+        {
+          "h": "At a glance",
+          "p": "Korea 2026 net salary = pre-tax salary − the 4 statutory insurances (NPS 4.75%, NHIS 7.19%, etc.) − income tax. Use the free calculator below to see your monthly take-home pay — no sign-up.\n2026 rates per DPick's calculator (as of 20 December 2026)\n• National Pension Service (NPS): 9.5% (employee 4.75%)\n• National Health Insurance: 7.19% (employee 3.595%)\n• Employment (unemployment) insurance: 1.8% (employee 0.9%)\n• 2026 minimum wage: KRW 10,320/hour · 209 hours/month = KRW 2,156,880"
+        },
+        {
+          "h": "The 4 insurances and 2026 rates",
+          "p": "Employees in Korea pay four statutory insurances from their salary — NPS is based on a monthly standard income base, the others on monthly pay.\n• National Pension (NPS) 9.5% — employee 4.75% · monthly standard income KRW 410,000–6,590,000 (1 Jul 2026–30 Jun 2027)\n• National Health Insurance 7.19% — employee 3.595%\n• Long-term care insurance 0.9448% — about 13.14% of the health premium\n• Employment insurance (unemployment benefit) 1.8% — employee 0.9%\n• Industrial accident insurance and employment-stability levies — paid entirely by the employer\nWhy is NPS not exactly 4.75% of my monthly salary? Because NPS uses the monthly standard income base announced once a year, not the salary of that particular month.\nFrom 2027: NPS rises to 10% (employee 5.0%), health insurance stays at 7.19%, and the long-term care rate is not yet set."
+        },
+        {
+          "h": "How net salary is calculated",
+          "p": "DPick's calculator starts from the pre-tax salary, subtracts the tax-free meal allowance, and then applies:\n• 4 insurances: NPS (standard monthly income KRW 410,000–6,590,000 × 4.75%), health 3.595%, long-term care, employment 0.9%\n• Income tax: earned income deduction + basic deduction KRW 1,500,000 per dependent per year + NPS contributions → taxable income → progressive rates 6–45%\n• Tax credits: earned income tax credit + standard tax credit KRW 130,000 → income tax + 10% local income tax\nExample: KRW 50,000,000 salary + KRW 200,000 monthly tax-free meal allowance + 1 dependent → 4 insurances KRW 4,624,920/year · income + local tax KRW 2,977,056/year · total deductions KRW 7,601,976 → net KRW 42,398,024/year (KRW 3,533,169/month)."
+        },
+        {
+          "h": "Tax-free pay: meal allowance and bonuses — what to enter",
+          "p": "• Tax-free meal allowance: enter the monthly amount — the common ceiling is KRW 200,000/month (depends on company policy)\n• Bonus: the calculator works from annual pre-tax salary; add bonuses into the annual figure\n• Dependents: include yourself (1) plus the number of dependents\n• Credit card, medical and insurance deductions are settled in the February year-end tax adjustment (연말정산)"
+        },
+        {
+          "h": "Key points: documents to check with your employer",
+          "p": "• Compare your payslip with the 2026 rates above — especially NPS, which uses the monthly standard income base\n• Check that your name, account and insurance details match your Alien Registration Card (외국인등록증)\n• Keep your employment contract and work-day records for the severance calculation (퇴직금)\n• Check year-end tax benefits such as the credit card deduction with the credit card deduction calculator\n• 2026 minimum wage KRW 10,320/hour (209 hours = KRW 2,156,880/month)\nNPS coverage and benefits for foreign workers can vary with nationality and residence status — check with your employer or the NPS. This article is not legal or tax advice."
+        },
+        {
+          "h": "What is the take-home pay on a KRW 50,000,000 salary?",
+          "p": "About KRW 3,533,169 per month (KRW 42,398,024 per year) with a KRW 200,000 monthly tax-free meal allowance and 1 dependent, at 2026 rates."
+        },
+        {
+          "h": "Why is NPS not exactly 4.75% of my salary?",
+          "p": "Because NPS is calculated on the monthly standard income base set once a year (KRW 410,000–6,590,000), not on the salary of each month."
+        },
+        {
+          "h": "👉 Calculate my net salary",
+          "p": "• 🧮 Net salary calculator: https://dpick.pages.dev/?lang=en#calc-salary\n• 🧮 Severance pay calculator: https://dpick.pages.dev/?lang=en#calc-severance\n• 🧮 Minimum wage & weekly holiday pay calculator: https://dpick.pages.dev/?lang=en#calc-minwage\n• 💳 Year-end credit card deduction calculator: https://dpick.pages.dev/?lang=en#calc-card"
+        },
+        {
+          "h": "Notes",
+          "p": "All figures are estimates based on published 2026 rates as of 20 December 2026. Check your payslip, the relevant authority, or a tax professional before relying on them.\nThis article contains affiliate links. When you buy through them, DPick earns a commission from Coupang Partners and LinkPrice. You pay the same price."
+        }
+      ],
+      "author": "una (@una78) 원고 · DPick 정리",
+      "asOfDate": "2026-12-20",
+      "alternates": {
+        "th": "https://dpick.pages.dev/th/articles/korea-net-salary-calculator-2026",
+        "en": "https://dpick.pages.dev/en/articles/korea-net-salary-calculator-2026",
+        "x-default": "https://dpick.pages.dev/en/articles/korea-net-salary-calculator-2026"
+      },
+      "relatedCalculator": [
+        "salary"
+      ],
+      "actionLink": {
+        "label": "🧮 Net salary calculator",
+        "url": "https://dpick.pages.dev/?lang=en#calc-salary",
+        "subLabel": "🧮 Severance pay calculator",
+        "subUrl": "https://dpick.pages.dev/?lang=en#calc-severance",
+        "partner": "self",
+        "merchant": "dpick",
+        "placement": "art-inline-calc",
+        "note": "자체 계산기 무료 링크(제휴 아님)."
+      },
+      "coupangBanner": {
+        "widgetId": 1069301,
+        "subId": "dpick-calc-living-en",
+        "note": "계산기 결과 하단 finance 버킷 쿠팡 배너(subId에 -{lang})."
+      }
+    },
+    {
+      "id": "dpick-una-seo-20261220-04-korea-severance-pay-minimum-wage-calculator-th",
+      "kind": "tip",
+      "badge": "คู่มือแนะนำ",
+      "lang": "th",
+      "title": "คำนวณเงินชดเชย เกาหลี (퇴직금) + ค่าจ้างขั้นต่ำ 2569 และค่าจ้างวันหยุดรายสัปดาห์",
+      "summary": "ค่าจ้างขั้นต่ำเกาหลีปี 2569 = 10,320 วอน/ชั่วโมง (คำนวณเดือน 209 ชั่วโมง = 2,156,880 วอน) และเงินชดเชย (퇴직금) = ค่าจ้างเฉลี่ย × 30 วัน × (จำนวนวันทำงาน ÷ 365) — ทำงาน 1 ปีขึ้นไปและเฉลี่ย 15 ชั่วโมง/สัปดาห์ขึ้นไป",
+      "points": [
+        "ค่าจ้างขั้นต่ำ 2569: 10,320 วอน/ชั่วโมง · 209 ชั่วโมง/เดือน = 2,156,880 วอน · ค่าจ้างวันหยุดรายสัปดาห์ 82,560 วอน (สัปดาห์ละ 40 ชั่วโมง)",
+        "เงินชดเชย = ค่าจ้างเฉลี่ยรายวัน × 30 วัน × (จำนวนวันทำงาน ÷ 365), ตัวหาร 365 วัน",
+        "ค่าจ้างเฉลี่ยรายวัน = ค่าจ้าง 3 เดือนล่าสุด (91–92 วัน) + โบนัส/ค่าละพักร้อน × 3/12",
+        "근속연수 (อายุงาน) ปัดเศษไม่ถึง 1 ปีเป็น 1 ปี · ภาษีเงินได้จากการชดเชย + ภาษีท้องถิ่น 10%",
+        "ปี 2570: ค่าจ้างขั้นต่ำ 10,700 วอน/ชั่วโมง (2,236,300 วอน/เดือน)"
+      ],
+      "image": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-finance-tips-20261220-04a.webp",
+      "images": [
+        "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-finance-tips-20261220-04a.webp",
+        "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-finance-tips-20261220-04b.webp"
+      ],
+      "imageAlt": [
+        "พนักงานถือกล่องข้าวของออกจากออฟฟิศ",
+        "พนักงานนั่งดูกราฟที่แล็ปท็อป"
+      ],
+      "imageCaption": [
+        "วันออกจากงานและการรับเงินชดเชย (ภาพประกอบ AI)",
+        "การวางแผนการเงินหลังออกจากงาน (ภาพประกอบ AI)"
+      ],
+      "imageMeta": [
+        {
+          "url": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-finance-tips-20261220-04a.webp",
+          "alt": "พนักงานถือกล่องข้าวของออกจากออฟฟิศ",
+          "caption": "วันออกจากงานและการรับเงินชดเชย (ภาพประกอบ AI)"
+        },
+        {
+          "url": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-finance-tips-20261220-04b.webp",
+          "alt": "พนักงานนั่งดูกราฟที่แล็ปท็อป",
+          "caption": "การวางแผนการเงินหลังออกจากงาน (ภาพประกอบ AI)"
+        }
+      ],
+      "slug": "korea-severance-pay-minimum-wage-calculator",
+      "path": "/th/articles/korea-severance-pay-minimum-wage-calculator",
+      "canonicalUrl": "https://dpick.pages.dev/th/articles/korea-severance-pay-minimum-wage-calculator",
+      "metaDescription": "ค่าจ้างขั้นต่ำเกาหลีปี 2569 = 10,320 วอน/ชั่วโมง (คำนวณเดือน 209 ชั่วโมง) ค่าจ้างวันหยุดรายสัปดาห์ และสูตรเงินชดเชย (퇴직금): ค่าจ้างเฉลี่ย × 30 วัน × (จำนวนวันทำงาน ÷ 365)",
+      "disclosure": "บทความนี้มีลิงก์พันธมิตร เมื่อคุณซื้อผ่านลิงก์ DPick ได้รับค่าคอมมิชชันจาก Coupang Partners และ LinkPrice โดยยอดชำระของคุณไม่เปลี่ยนแปลง",
+      "readMinutes": 6,
+      "publishedAt": "2026-12-20T15:20:00Z",
+      "body": [
+        {
+          "h": "สรุปสั้น",
+          "p": "ค่าจ้างขั้นต่ำเกาหลีปี 2569 = 10,320 วอน/ชั่วโมง (คำนวณเดือน 209 ชั่วโมง) และเงินชดเชย (퇴직금) = ค่าจ้างเฉลี่ย × 30 วัน × (จำนวนวันทำงาน ÷ 365)\nตามเครื่องคำนวณ DPick ปี 2026 (ณ 20 ธันวาคม 2569)\n• ค่าจ้างขั้นต่ำ 2569: 10,320 วอน/ชั่วโมง\n• ชั่วโมงเฉลี่ยต่อเดือน: 209 ชั่วโมง (2,156,880 วอน)\n• ตัวคูณเงินชดเชย: 30 วัน\n• ตัวหาร: 365 วัน\n• ปี 2570: ค่าจ้างขั้นต่ำ 10,700 วอน/ชั่วโมง (2,236,300 วอน/เดือน)"
+        },
+        {
+          "h": "ค่าจ้างขั้นต่ำปี 2569: 10,320 วอน/ชั่วโมง และค่าจ้างวันหยุดรายสัปดาห์",
+          "p": "ปี 2569 ค่าจ้างขั้นต่ำของเกาหลีคือ 10,320 วอนต่อชั่วโมง คิดเป็นเงินเดือนก่อนหักภาษี 2,156,880 วอนต่อเดือน (209 ชั่วโมง) และ 25,882,560 วอนต่อปี — หลังหักประกันสังคมและภาษีเหลือประมาณ 1,924,484 วอนต่อเดือน (กรณีค่าอาหารปลอดภาษี 0 วอน และผู้อยู่ในอุปการะ 1 คน)\n• ค่าจ้างวันหยุดรายสัปดาห์ (주휴수당): จ่ายเมื่อทำงานอย่างน้อย 15 ชั่วโมงต่อสัปดาห์และมาครบทุกวันตามกำหนด สูงสุด 8 ชั่วโมง × ค่าจ้างรายชั่วโมง (ทำงาน 40 ชั่วโมง/สัปดาห์ = 82,560 วอน/สัปดาห์) ใช้กับที่ทำงานที่มีลูกจ้างไม่ถึง 5 คนด้วย\n• ปี 2570: ค่าจ้างขั้นต่ำจะเพิ่มเป็น 10,700 วอนต่อชั่วโมง (2,236,300 วอนต่อเดือน)"
+        },
+        {
+          "h": "เงินชดเชยเมื่อออกจากงาน (퇴직금): สูตรและการคำนวณ",
+          "p": "เงินชดเชยจ่ายให้ลูกจ้างที่ทำงานต่อเนื่องครบ 1 ปีขึ้นไป และมีชั่วโมงทำงานเฉลี่ยอย่างน้อย 15 ชั่วโมงต่อสัปดาห์ (เฉลี่ย 4 สัปดาห์) โดยใช้สูตร 1 วันค่าจ้างเฉลี่ย × 30 วัน × (จำนวนวันทำงาน ÷ 365)\n• ค่าจ้างเฉลี่ยรายวัน (평균임금) = ค่าจ้างรวม 3 เดือนก่อนออกจากงาน ÷ จำนวนวันทั้งหมดในช่วงนั้น (91–92 วัน)\n• โบนัสและค่าชดเชยวันลาพักร้อนประจำปี (연차수당) ที่ยังไม่ได้ใช้ของปีก่อนหน้า: เพิ่ม 3/12 ของยอดนั้นเข้าในค่าจ้าง 3 เดือน\n• ถ้าค่าจ้างเฉลี่ยต่ำกว่าค่าจ้างปกติ (통상임금) ให้ใช้ค่าจ้างปกติในการคำนวณ\n• ทำงานไม่ถึง 365 วัน หรือเฉลี่ยต่ำกว่า 15 ชั่วโมงต่อสัปดาห์ = ไม่มีสิทธิ์ (แสดงผล 0 วอน)\nตัวอย่าง 1: 2020-01-01 → 2026-12-31 · ทำงาน 2,557 วัน (근속연수 7 ปี) · ค่าจ้าง 3 เดือน 9,000,000 วอน (92 วัน) → ค่าจ้างเฉลี่ยรายวัน 97,826 วอน → เงินชดเชยก่อนภาษี 20,559,559 วอน\nตัวอย่าง 2: 2016-03-02 → 2026-06-30 · ทำงาน 3,773 วัน (근속연수 11 ปี) · 9,900,000 + โบนัส 600,000 + ค่าละพักร้อน 100,000 = 10,600,000 วอน (91 วัน) → ค่าจ้างเฉลี่ยรายวัน 116,484 วอน → เงินชดเชยก่อนภาษี 36,122,655 วอน"
+        },
+        {
+          "h": "ภาษีเงินได้จากการชดเชยการออกจากงาน (퇴직소득세) และบัญชี IRP",
+          "p": "ภาษีเงินได้จากการชดเชยคิดเป็นขั้น: เงินชดเชย − ค่าลดหย่อนตามจำนวนปีที่ทำงาน (근속연수공제) → ÷ จำนวนปีที่ทำงาน × 12 = ค่าจ้างรายปีเฉลี่ย (환산급여) → หักค่าลดหย่อนค่าจ้างรายปีเฉลี่ย → คูณอัตราภาษีขั้นบันได → ÷ 12 × จำนวนปีที่ทำงาน + ภาษีท้องถิ่น 10%\n근속연수는 1년 미만 끝수도 1년으로 올림합니다(소득세법 제48조). 최근 3개월 일수는 퇴직일 다음 날부터 3개월 전(말일 보정)~퇴직일, 양끝 포함으로 계산합니다.\n• ตัวอย่าง 1: ภาษี 165,429 + 16,542 = 181,971 วอน → รับจริง 20,377,588 วอน\n• ตัวอย่าง 2: ภาษี 270,943 + 27,094 = 298,037 วอน → รับจริง 35,824,618 วอน\nบัญชี IRP: ถ้าเงินชดเชยเกิน 3,000,000 วอน กฎหมายกำหนดให้รับผ่านบัญชี IRP (ยกเว้นบางกรณี) การรับผ่าน IRP จะยังไม่ถูกหักภาษีทันที เมื่อรับเป็นรายปีจะเสียภาษีเงินได้รายปี 3.3–5.5% แต่ถ้าถอนนอกเหนือจากการรับรายปีจะเสียภาษีชดเชยการออกจากงาน + 10%"
+        },
+        {
+          "h": "สรุปจุดสำคัญ: สัญญาจ้าง สลิปเงินเดือน และหลักฐานอายุงาน",
+          "p": "• เก็บสัญญาจ้างและหลักฐานวันทำงาน — จำนวนวันทำงานนับจากวันเข้าวันออก\n• ตรวจค่าจ้าง 3 เดือนล่าสุดและโบนัส/วันลาพักร้อนที่ยังไม่ได้ใช้ (เพิ่ม 3/12)\n• ตรวจว่าอายุงาน (근속연수) ปัดเศษไม่ถึง 1 ปีเป็น 1 ปีเต็ม\n• วางแผนบัญชี IRP สำหรับเงินชดเชยที่เกิน 3,000,000 วอน\n• ดูสิทธิค่าจ้างวันหยุดรายสัปดาห์และค่าจ้างขั้นต่ำ 2569 = 10,320 วอน/ชั่วโมง"
+        },
+        {
+          "h": "ทำงานไม่ถึง 1 ปี ได้เงินชดเชยไหม?",
+          "p": "ไม่ได้ — ต้องทำงานต่อเนื่องครบ 1 ปี และเฉลี่ยอย่างน้อย 15 ชั่วโมงต่อสัปดาห์ (4 สัปดาห์) เครื่องคำนวณจะแสดง 0 วอนเมื่อจำนวนวันทำงานต่ำกว่า 365 วัน"
+        },
+        {
+          "h": "รับเงินชดเชยผ่าน IRP ต่างจากการรับเป็นเงินก้อนอย่างไร?",
+          "p": "ผ่าน IRP จะยังไม่ถูกหักภาษีทันที ถ้ารับเป็นรายปีจะเสียภาษี 3.3–5.5% แต่ถ้าถอนนอกเหนือจากการรับรายปีจะเสียภาษีชดเชยการออกจากงาน + 10% — เงินชดเชยเกิน 3,000,000 วอนต้องรับผ่าน IRP เป็นหลัก"
+        },
+        {
+          "h": "👉 คำนวณของคุณเอง",
+          "p": "• 🧮 คำนวณเงินชดเชยการออกจากงาน (퇴직금): https://dpick.pages.dev/?lang=th#calc-severance\n• 🧮 คำนวณค่าจ้างขั้นต่ำและค่าจ้างวันหยุดพักผ่อนประจำสัปดาห์: https://dpick.pages.dev/?lang=th#calc-minwage\n• 🧮 คำนวณเงินเดือนสุทธิ: https://dpick.pages.dev/?lang=th#calc-salary"
+        },
+        {
+          "h": "ข้อควรทราบ",
+          "p": "ตัวเลขทั้งหมดเป็นค่าประมาณจากกฎหมายและอัตราที่เปิดเผย ณ 20 ธันวาคม 2569 ควรตรวจสอบกับสลิปเงินเดือน หน่วยงาน หรือผู้เชี่ยวชาญภาษีอีกครั้ง\nบทความนี้มีลิงก์พันธมิตร เมื่อคุณซื้อผ่านลิงก์ DPick ได้รับค่าคอมมิชชันจาก Coupang Partners และ LinkPrice โดยยอดชำระของคุณไม่เปลี่ยนแปลง"
+        }
+      ],
+      "author": "una (@una78) 원고 · DPick 정리",
+      "asOfDate": "2026-12-20",
+      "alternates": {
+        "th": "https://dpick.pages.dev/th/articles/korea-severance-pay-minimum-wage-calculator",
+        "en": "https://dpick.pages.dev/en/articles/korea-severance-pay-minimum-wage-calculator",
+        "x-default": "https://dpick.pages.dev/en/articles/korea-severance-pay-minimum-wage-calculator"
+      },
+      "relatedCalculator": [
+        "severance",
+        "minwage"
+      ],
+      "actionLink": {
+        "label": "🧮 เครื่องคำนวณเงินชดเชยการออกจากงาน",
+        "url": "https://dpick.pages.dev/?lang=th#calc-severance",
+        "subLabel": "🧮 เครื่องคำนวณค่าจ้างขั้นต่ำและค่าจ้างวันหยุดรายสัปดาห์",
+        "subUrl": "https://dpick.pages.dev/?lang=th#calc-minwage",
+        "partner": "self",
+        "merchant": "dpick",
+        "placement": "art-inline-calc",
+        "note": "자체 계산기 무료 링크(제휴 아님)."
+      },
+      "coupangBanner": {
+        "widgetId": 1069301,
+        "subId": "dpick-calc-living-th",
+        "note": "계산기 결과 하단 finance 버킷 쿠팡 배너(subId에 -{lang})."
+      }
+    },
+    {
+      "id": "dpick-una-seo-20261220-04-korea-severance-pay-minimum-wage-calculator-en",
+      "kind": "tip",
+      "badge": "Guide",
+      "lang": "en",
+      "title": "Korea Severance Pay & 2026 Minimum Wage Calculator Guide",
+      "summary": "The 2026 Korea minimum wage is KRW 10,320/hour (209 hours = KRW 2,156,880/month) and statutory severance pay (퇴직금) = average daily wage × 30 days × (days worked ÷ 365) — after 1 year of service and 15+ hours a week on average.",
+      "points": [
+        "2026 minimum wage: KRW 10,320/hour · 209 hours/month = KRW 2,156,880 · weekly holiday pay KRW 82,560 (40 hours/week)",
+        "Severance = average daily wage × 30 days × (days worked ÷ 365); divisor 365",
+        "Average daily wage = last 3 months' wages (91–92 days) + bonus/unused leave × 3/12",
+        "Service years: any part-year rounds up to a full year · severance income tax + 10% local tax",
+        "From 2027: minimum wage KRW 10,700/hour (KRW 2,236,300/month)"
+      ],
+      "image": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-finance-tips-20261220-04a.webp",
+      "images": [
+        "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-finance-tips-20261220-04a.webp",
+        "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-finance-tips-20261220-04b.webp"
+      ],
+      "imageAlt": [
+        "An employee carrying a box of belongings out of the office",
+        "A worker looking at a chart on a laptop"
+      ],
+      "imageCaption": [
+        "Leaving a job and receiving severance pay (AI illustrative image)",
+        "Planning finances after leaving a job (AI illustrative image)"
+      ],
+      "imageMeta": [
+        {
+          "url": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-finance-tips-20261220-04a.webp",
+          "alt": "An employee carrying a box of belongings out of the office",
+          "caption": "Leaving a job and receiving severance pay (AI illustrative image)"
+        },
+        {
+          "url": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-finance-tips-20261220-04b.webp",
+          "alt": "A worker looking at a chart on a laptop",
+          "caption": "Planning finances after leaving a job (AI illustrative image)"
+        }
+      ],
+      "slug": "korea-severance-pay-minimum-wage-calculator",
+      "path": "/en/articles/korea-severance-pay-minimum-wage-calculator",
+      "canonicalUrl": "https://dpick.pages.dev/en/articles/korea-severance-pay-minimum-wage-calculator",
+      "metaDescription": "2026 Korea minimum wage 10,320 KRW/hour, weekly holiday pay on a 209-hour month, and the legal severance formula — with free calculators.",
+      "disclosure": "This article contains affiliate links. When you buy through them, DPick earns a commission from Coupang Partners and LinkPrice. You pay the same price.",
+      "readMinutes": 6,
+      "publishedAt": "2026-12-20T15:20:00Z",
+      "body": [
+        {
+          "h": "At a glance",
+          "p": "The 2026 Korea minimum wage is KRW 10,320/hour (209 hours = KRW 2,156,880/month) and statutory severance pay (퇴직금) = average daily wage × 30 days × (days worked ÷ 365) — after 1 year of service and 15+ hours a week on average.\nPer DPick's 2026 calculators (as of 20 December 2026)\n• 2026 minimum wage: KRW 10,320/hour\n• Average monthly hours: 209 (KRW 2,156,880)\n• Severance multiplier: 30 days\n• Divisor: 365 days\n• From 2027: minimum wage KRW 10,700/hour (KRW 2,236,300/month)"
+        },
+        {
+          "h": "2026 minimum wage: KRW 10,320/hour and weekly holiday pay",
+          "p": "The 2026 minimum wage is KRW 10,320 per hour — KRW 2,156,880 per month before tax (209 hours) and KRW 25,882,560 per year. After the 4 insurances and tax, take-home is about KRW 1,924,484 per month (no tax-free meal allowance, 1 dependent).\n• Weekly holiday pay (주휴수당): paid when you work at least 15 hours a week and attend every scheduled day — up to 8 hours × the hourly wage (40 hours/week = KRW 82,560 per week). It also applies to workplaces with fewer than 5 employees.\n• 2027: the minimum wage rises to KRW 10,700 per hour (KRW 2,236,300 per month before tax)."
+        },
+        {
+          "h": "Severance pay (퇴직금): formula and worked examples",
+          "p": "Severance pay is due to employees who have worked continuously for 1 year or more and averaged at least 15 hours per week (over 4 weeks), using 1 day's average wage × 30 days × (days worked ÷ 365).\n• Average daily wage = total wages for the last 3 months ÷ calendar days in that period (91–92 days)\n• Bonus and unused annual-leave pay from the previous year: add 3/12 of each to the 3-month wage total\n• If the average wage is lower than the ordinary wage, use the ordinary wage\n• Under 365 days, or under 15 hours per week on average: no statutory severance (the calculator shows KRW 0)\nExample 1: 2020-01-01 → 2026-12-31 · 2,557 days (service years 7) · wages KRW 9,000,000 for 3 months (92 days) → average daily wage KRW 97,826 → severance before tax KRW 20,559,559\nExample 2: 2016-03-02 → 2026-06-30 · 3,773 days (service years 11) · KRW 9,900,000 + bonus 600,000 + leave pay 100,000 = KRW 10,600,000 (91 days) → average daily wage KRW 116,484 → severance before tax KRW 36,122,655"
+        },
+        {
+          "h": "Severance income tax (퇴직소득세) and the IRP account",
+          "p": "Severance income tax is computed in steps: severance − service-years deduction → ÷ service years × 12 = annualized salary → − annualized salary deduction → × the progressive rate → ÷ 12 × service years + 10% local tax.\nService years round any part-year up to a full year (Income Tax Act §48). The 3-month wage period is counted back from the day after the retirement date (month-end adjusted) through the leave date, inclusive.\n• Example 1: tax 165,429 + 16,542 = KRW 181,971 → after tax KRW 20,377,588\n• Example 2: tax 270,943 + 27,094 = KRW 298,037 → after tax KRW 35,824,618\nIRP account: if severance exceeds KRW 3,000,000, the law generally requires payment into an IRP account. Money received through an IRP is not taxed immediately; pension payments are taxed at 3.3–5.5%, while lump-sum withdrawals outside a pension are taxed at the severance rate plus 10%."
+        },
+        {
+          "h": "Key points: contract, payslips and proof of service",
+          "p": "• Keep your employment contract and work-day records — days count from hire date to leave date\n• Check the last 3 months' wages and bonus/unused leave (add 3/12)\n• Service years round any part-year up to a full year\n• Plan an IRP account for severance over KRW 3,000,000\n• Check weekly holiday pay and the 2026 minimum wage of KRW 10,320/hour"
+        },
+        {
+          "h": "Do I get severance pay if I worked less than 1 year?",
+          "p": "No. You need 1 year of continuous employment and an average of at least 15 hours per week (over 4 weeks). The calculator returns KRW 0 when days worked are below 365."
+        },
+        {
+          "h": "How is receiving severance through an IRP different from a lump sum?",
+          "p": "Through an IRP, tax is deferred; pension payments are taxed at 3.3–5.5%, while a withdrawal outside a pension pays the severance rate plus 10%. Severance over KRW 3,000,000 must generally be paid into an IRP."
+        },
+        {
+          "h": "👉 Run your own numbers",
+          "p": "• 🧮 Severance pay calculator: https://dpick.pages.dev/?lang=en#calc-severance\n• 🧮 Minimum wage & weekly holiday pay calculator: https://dpick.pages.dev/?lang=en#calc-minwage\n• 🧮 Net salary calculator: https://dpick.pages.dev/?lang=en#calc-salary"
+        },
+        {
+          "h": "Notes",
+          "p": "All figures are estimates based on published 2026 laws and rates as of 20 December 2026. Check your payslip, the relevant authority, or a tax professional before relying on them.\nThis article contains affiliate links. When you buy through them, DPick earns a commission from Coupang Partners and LinkPrice. You pay the same price."
+        }
+      ],
+      "author": "una (@una78) 원고 · DPick 정리",
+      "asOfDate": "2026-12-20",
+      "alternates": {
+        "th": "https://dpick.pages.dev/th/articles/korea-severance-pay-minimum-wage-calculator",
+        "en": "https://dpick.pages.dev/en/articles/korea-severance-pay-minimum-wage-calculator",
+        "x-default": "https://dpick.pages.dev/en/articles/korea-severance-pay-minimum-wage-calculator"
+      },
+      "relatedCalculator": [
+        "severance",
+        "minwage"
+      ],
+      "actionLink": {
+        "label": "🧮 Severance pay calculator",
+        "url": "https://dpick.pages.dev/?lang=en#calc-severance",
+        "subLabel": "🧮 Minimum wage & weekly holiday pay calculator",
+        "subUrl": "https://dpick.pages.dev/?lang=en#calc-minwage",
+        "partner": "self",
+        "merchant": "dpick",
+        "placement": "art-inline-calc",
+        "note": "자체 계산기 무료 링크(제휴 아님)."
+      },
+      "coupangBanner": {
+        "widgetId": 1069301,
+        "subId": "dpick-calc-living-en",
+        "note": "계산기 결과 하단 finance 버킷 쿠팡 배너(subId에 -{lang})."
+      }
+    },
+    {
+      "id": "dpick-una-seo-20261220-05-korea-housing-acquisition-tax-calculator-th",
+      "kind": "tip",
+      "badge": "คู่มือแนะนำ",
+      "lang": "th",
+      "title": "เครื่องคำนวณภาษีโอนกรรมสิทธิ์ที่อยู่อาศัยเกาหลี (취득세) — อัตราตามช่วง 600/900 ล้านวอน และลดหย่อนบ้านหลังแรก",
+      "summary": "ภาษีโอนกรรมสิทธิ์บ้านเกาหลีปี 2569: ไม่เกิน 600 ล้านวอน 1%, 600–900 ล้านวอน (ราคาซื้อ×2 ÷ 300 ล้านวอน − 3)%, เกิน 900 ล้านวอน 3% — บวกภาษีการศึกษาท้องถิ่นและภาษีพิเศษชนบท (เกิน 85 ㎡ 0.2%) พร้อมลดหย่อนบ้านหลังแรกสูงสุด 2–3 ล้านวอน",
+      "points": [
+        "อัตราปี 2569: ไม่เกิน 600 ล้านวอน 1% · 600–900 ล้านวอน (ราคาซื้อ×2 ÷ 300 ล้านวอน − 3)% · เกิน 900 ล้านวอน 3%",
+        "ภาษีการศึกษาท้องถิ่น = 10% ของภาษีโอนกรรมสิทธิ์ (อัตราเพิ่ม 0.4% ของราคา) · ภาษีพิเศษชนบท 0.2% เมื่อเกิน 85 ㎡",
+        "ลดหย่อนบ้านหลังแรก: วงเงิน 2 ล้าน/3 ล้านวอน · ราคาไม่เกิน 1.2 พันล้านวอน · ผู้ซื้อต้องมีสัญชาติเกาหลีและคู่สมรสไม่มีบ้าน",
+        "ตัวอย่าง: 500 ล้านวอน 84 ㎡ → 5,500,000 วอน · 700 ล้านวอน 84 ㎡ + ลดหย่อน 2 ล้าน → 10,859,000 วอน"
+      ],
+      "image": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-finance-tips-20261220-05a.webp",
+      "images": [
+        "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-finance-tips-20261220-05a.webp",
+        "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-finance-tips-20261220-05b.webp"
+      ],
+      "imageAlt": [
+        "คู่รักถือกุญแจบ้านใหม่ในห้องว่าง",
+        "เอกสารสัญญา กุญแจบ้าน และเครื่องคิดเลขบนโต๊ะ"
+      ],
+      "imageCaption": [
+        "บ้านหลังแรกและภาษีโอนกรรมสิทธิ์ (ภาพประกอบ AI)",
+        "เอกสารและเครื่องคิดเลขสำหรับคำนวณภาษีบ้าน (ภาพประกอบ AI)"
+      ],
+      "imageMeta": [
+        {
+          "url": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-finance-tips-20261220-05a.webp",
+          "alt": "คู่รักถือกุญแจบ้านใหม่ในห้องว่าง",
+          "caption": "บ้านหลังแรกและภาษีโอนกรรมสิทธิ์ (ภาพประกอบ AI)"
+        },
+        {
+          "url": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-finance-tips-20261220-05b.webp",
+          "alt": "เอกสารสัญญา กุญแจบ้าน และเครื่องคิดเลขบนโต๊ะ",
+          "caption": "เอกสารและเครื่องคิดเลขสำหรับคำนวณภาษีบ้าน (ภาพประกอบ AI)"
+        }
+      ],
+      "slug": "korea-housing-acquisition-tax-calculator",
+      "path": "/th/articles/korea-housing-acquisition-tax-calculator",
+      "canonicalUrl": "https://dpick.pages.dev/th/articles/korea-housing-acquisition-tax-calculator",
+      "metaDescription": "อัตราภาษีโอนกรรมสิทธิ์ที่อยู่อาศัยเกาหลีปี 2569: ไม่เกิน 600 ล้านวอน 1% / 600–900 ล้านวอน (ราคาซื้อ×2 ÷ 300 ล้านวอน − 3)% / เกิน 900 ล้านวอน 3% + ภาษีการศึกษาท้องถิ่น + ภาษีพิเศษชนบท 85 ㎡",
+      "disclosure": "บทความนี้มีลิงก์พันธมิตร เมื่อคุณซื้อผ่านลิงก์ DPick ได้รับค่าคอมมิชชันจาก Coupang Partners และ LinkPrice โดยยอดชำระของคุณไม่เปลี่ยนแปลง",
+      "readMinutes": 6,
+      "publishedAt": "2026-12-20T15:25:00Z",
+      "body": [
+        {
+          "h": "สรุปสั้น",
+          "p": "ภาษีโอนกรรมสิทธิ์บ้านเกาหลีปี 2569: ไม่เกิน 600 ล้านวอน 1%, 600–900 ล้านวอน (ราคาซื้อ×2 ÷ 300 ล้านวอน − 3)%, เกิน 900 ล้านวอน 3% — บวกภาษีการศึกษาท้องถิ่นและภาษีพิเศษชนบท (เกิน 85 ㎡ 0.2%)\nตามเครื่องคำนวณ DPick ปี 2026 (ณ 20 ธันวาคม 2569)\n• ยอดซื้อ ≤ 600 ล้านวอน: 1%\n• 600–900 ล้านวอน: (ราคาซื้อ×2 ÷ 300 ล้านวอน − 3)%\n• มากกว่า 900 ล้านวอน: 3%\n• ภาษีพิเศษชนบท (เกิน 85 ㎡): 0.2%\n• ลดหย่อนบ้านหลังแรก: สูงสุด 2 ล้าน / 3 ล้านวอน"
+        },
+        {
+          "h": "อัตราภาษีปี 2569 ตามช่วงราคา",
+          "p": "อัตราภาษีโอนกรรมสิทธิ์บ้านสำหรับผู้ซื้อ 1 หลัง (ตามตารางด้านล่าง) แบ่งตามราคาซื้อ:\n• ไม่เกิน 600 ล้านวอน: 1%\n• เกิน 600 ถึง 900 ล้านวอน: (ราคาซื้อ × 2 ÷ 300 ล้านวอน − 3)% — 650 ล้าน 1.33%, 700 ล้าน 1.67%, 800 ล้าน 2.33%, 900 ล้าน 3%\n• เกิน 900 ล้านวอน: 3%\n• หลายหลัง: พื้นที่ควบคุมพิเศษ 2 หลัง 8% · 3 หลังขึ้นไป 12% / นอกพื้นที่ควบคุม 2 หลังอัตราปกติ · 3 หลัง 8% · 4 หลังขึ้นไป 12%\n• ภาษีโอนกรรมสิทธิ์ = ราคาซื้อ × อัตรา (ตัดเศษต่ำกว่า 10 วอน)"
+        },
+        {
+          "h": "ภาษีการศึกษาท้องถิ่น + ภาษีพิเศษพื้นที่ชนบท 0.2% (เกิน 85 ตร.ม.)",
+          "p": "นอกจากภาษีหลัก ยังมีภาษีการศึกษาท้องถิ่นและภาษีพิเศษชนบท:\n• ภาษีการศึกษาท้องถิ่น: อัตราปกติ = ภาษีโอนกรรมสิทธิ์ × 10% (อัตราภาษี × 50% × 20%); อัตราเพิ่ม (8%/12%) = ราคาซื้อ × 0.4%\n• ภาษีพิเศษชนบท: ที่อยู่อาศัยเกิน 85 ㎡ อัตราทั่วไป 0.2%, อัตราเพิ่ม 8% = 0.6%, อัตราเพิ่ม 12% = 1.0% (ไม่เกิน 85 ㎡ ได้รับการยกเว้น)\n• ตัวอย่าง: 500 ล้านวอน 84 ㎡ 1 หลัง → ภาษี 5,000,000 + ภาษีการศึกษา 500,000 = 5,500,000 วอน (84 ㎡ ไม่มีภาษีพิเศษชนบท)\n• 500 ล้านวอน 100 ㎡ → เพิ่มภาษีพิเศษชนบท 1,000,000 → 6,500,000 วอน · 1 พันล้านวอน 100 ㎡ → 33,000,000 + 2,000,000 = 35,000,000 วอน"
+        },
+        {
+          "h": "การลดหย่อนบ้านหลังแรก: วงเงิน 2,000,000 / 3,000,000 วอน",
+          "p": "เงื่อนไข (ณ 2026, ถึง 31 ธันวาคม 2028): ผู้ซื้อต้องเป็นคนสัญชาติเกาหลี (본인) และคู่สมรสไม่มีประวัติถือกรรมสิทธิ์ที่อยู่อาศัย ราคาไม่เกิน 1.2 พันล้านวอน ซื้อเพื่ออยู่อาศัยจริงโดยมีค่าตอบแทน (ไม่รวมการให้โดยมีภาระหนี้ / ผู้เยาว์)\n• วงเงิน: ทั่วไป 2,000,000 วอน / กรณี 60 ㎡ ลงมาและราคาไม่เกิน 300 ล้าน (พื้นที่ 수도권 600 ล้าน) ไม่ใช่คอนโด หรือพื้นที่ประชากรลดลง 3,000,000 วอน\n• หากภาษีที่คำนวณได้ ≤ วงเงิน → ได้รับยกเว้นภาษีโอนกรรมสิทธิ์ทั้งหมด และภาษีการศึกษาท้องถิ่นเป็น 0\n• หากใช้เพียงบางส่วน → ภาษีการศึกษาท้องถิ่นยังคิดจากภาษีโอนกรรมสิทธิ์ก่อนลดหย่อน\n• เกิน 85 ㎡ → เพิ่ม 20% ของภาษีที่ลดหย่อนได้เข้าในภาษีพิเศษชนบท\n• ภายใน 3 ปี หากขาย ให้ หรือให้เช่า จะถูกเรียกเก็บภาษีที่ลดหย่อนคืน\n• ตัวอย่าง: 700 ล้านวอน 84 ㎡ 1 หลัง + ลดหย่อน 2 ล้าน → ภาษี 11,690,000 − 2,000,000 = 9,690,000 + ภาษีการศึกษา 1,169,000 = 10,859,000 วอน (ถ้าไม่ลดหย่อน 12,859,000 วอน)"
+        },
+        {
+          "h": "สรุปจุดสำคัญ: ค่าใช้จ่ายหลังซื้อ (ค่าธรรมเนียม โอน ภาษี)",
+          "p": "• ตรวจอัตราตามช่วงราคา 600/900 ล้านวอน และภาษีการศึกษาท้องถิ่น\n• ตรวจว่าเกิน 85 ㎡ หรือไม่ → ภาษีพิเศษชนบท 0.2%\n• ตรวจเงื่อนไขลดหย่อนบ้านหลังแรก — สัญชาติเกาหลี ไม่มีบ้านทั้งคู่ ราคาไม่เกิน 1.2 พันล้านวอน\n• ตรวจผลกระทบของการลดหย่อนต่อภาษีการศึกษาท้องถิ่นและภาษีพิเศษชนบท\n• ใช้เครื่องคำนวณด้านล่างเพื่อยืนยันอีกครั้งก่อนวางแผนการเงิน"
+        },
+        {
+          "h": "อพาร์ตเมนต์ 700 ล้านวอน เสียภาษีเท่าไหร่?",
+          "p": "อัตราในช่วง 600–900 ล้านวอน = (700 ล้าน × 2 ÷ 300 ล้าน − 3)% = 1.67% → ภาษีโอนกรรมสิทธิ์ 11,690,000 วอน + ภาษีการศึกษาท้องถิ่น 1,169,000 วอน = 12,859,000 วอน (หากได้ลดหย่อนบ้านหลังแรก 2 ล้าน → 10,859,000 วอน)"
+        },
+        {
+          "h": "ลดหย่อนบ้านหลังแรกได้เท่าไหร่?",
+          "p": "สูงสุด 2,000,000 วอน (หรือ 3,000,000 วอน สำหรับ 60 ㎡ ลงมา/พื้นที่ประชากรลดลง ฯลฯ) และใช้ได้ถึง 31 ธันวาคม 2028"
+        },
+        {
+          "h": "👉 คำนวณภาษีบ้านของคุณ",
+          "p": "• 🧮 เครื่องคำนวณภาษีโอนกรรมสิทธิ์ที่อยู่อาศัย: https://dpick.pages.dev/?lang=th#calc-acqtax\n• 🧮 เครื่องคำนวณเงินกู้ที่อยู่อาศัย: https://dpick.pages.dev/?lang=th#calc-loan\n• 🧮 เครื่องคำนวณ ISA: https://dpick.pages.dev/?lang=th#calc-isa"
+        },
+        {
+          "h": "ข้อควรทราบ",
+          "p": "อัตราและเงื่อนไขเป็นตามเครื่องคำนวณ DPick ณ 20 ธันวาคม 2569 ควรตรวจสอบกับเว็บไซต์ WeTax หรือหน่วยงานภาษีท้องถิ่นก่อนยื่นจริง\nบทความนี้มีลิงก์พันธมิตร เมื่อคุณซื้อผ่านลิงก์ DPick ได้รับค่าคอมมิชชันจาก Coupang Partners และ LinkPrice โดยยอดชำระของคุณไม่เปลี่ยนแปลง"
+        }
+      ],
+      "author": "una (@una78) 원고 · DPick 정리",
+      "asOfDate": "2026-12-20",
+      "alternates": {
+        "th": "https://dpick.pages.dev/th/articles/korea-housing-acquisition-tax-calculator",
+        "en": "https://dpick.pages.dev/en/articles/korea-housing-acquisition-tax-calculator",
+        "x-default": "https://dpick.pages.dev/en/articles/korea-housing-acquisition-tax-calculator"
+      },
+      "relatedCalculator": [
+        "acqtax"
+      ],
+      "actionLink": {
+        "label": "🧮 เครื่องคำนวณภาษีโอนกรรมสิทธิ์ที่อยู่อาศัย",
+        "url": "https://dpick.pages.dev/?lang=th#calc-acqtax",
+        "subLabel": "🧮 เครื่องคำนวณเงินกู้ที่อยู่อาศัย",
+        "subUrl": "https://dpick.pages.dev/?lang=th#calc-loan",
+        "partner": "self",
+        "merchant": "dpick",
+        "placement": "art-inline-calc",
+        "note": "자체 계산기 무료 링크(제휴 아님)."
+      },
+      "coupangBanner": {
+        "widgetId": 1069301,
+        "subId": "dpick-calc-living-th",
+        "note": "계산기 결과 하단 finance 버킷 쿠팡 배너(subId에 -{lang})."
+      }
+    },
+    {
+      "id": "dpick-una-seo-20261220-05-korea-housing-acquisition-tax-calculator-en",
+      "kind": "tip",
+      "badge": "Guide",
+      "lang": "en",
+      "title": "Korea Housing Acquisition Tax Calculator: 2026 Rates & First-Time Buyer Relief",
+      "summary": "Korea 2026 housing acquisition tax: 1% up to KRW 600M, (price × 2 ÷ KRW 300M − 3)% from 600M to 900M, and 3% above 900M — plus local education tax and rural surtax (0.2% over 85㎡), and first-time buyer relief up to KRW 2–3 million.",
+      "points": [
+        "2026 rates: 1% up to KRW 600M · (price × 2 ÷ KRW 300M − 3)% for 600–900M · 3% above 900M",
+        "Local education tax = 10% of acquisition tax (0.4% of price for heavy rates) · rural surtax 0.2% over 85㎡",
+        "First-time buyer relief: cap KRW 2M/3M · price ≤ KRW 1.2B · buyer must be a Korean national, spouse never owned a home",
+        "Examples: KRW 500M 84㎡ → KRW 5,500,000 · KRW 700M 84㎡ with KRW 2M relief → KRW 10,859,000"
+      ],
+      "image": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-finance-tips-20261220-05a.webp",
+      "images": [
+        "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-finance-tips-20261220-05a.webp",
+        "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-finance-tips-20261220-05b.webp"
+      ],
+      "imageAlt": [
+        "A couple holding the keys to their new home in an empty room",
+        "Property documents, keys and a calculator on a desk"
+      ],
+      "imageCaption": [
+        "First home and acquisition tax (AI illustrative image)",
+        "Documents and a calculator for housing tax (AI illustrative image)"
+      ],
+      "imageMeta": [
+        {
+          "url": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-finance-tips-20261220-05a.webp",
+          "alt": "A couple holding the keys to their new home in an empty room",
+          "caption": "First home and acquisition tax (AI illustrative image)"
+        },
+        {
+          "url": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-finance-tips-20261220-05b.webp",
+          "alt": "Property documents, keys and a calculator on a desk",
+          "caption": "Documents and a calculator for housing tax (AI illustrative image)"
+        }
+      ],
+      "slug": "korea-housing-acquisition-tax-calculator",
+      "path": "/en/articles/korea-housing-acquisition-tax-calculator",
+      "canonicalUrl": "https://dpick.pages.dev/en/articles/korea-housing-acquisition-tax-calculator",
+      "metaDescription": "2026 Korea acquisition tax brackets (1% up to 600M KRW, sliding rate to 900M, 3% above), local education tax, rural surtax over 85㎡, and first-time buyer relief — free calculator.",
+      "disclosure": "This article contains affiliate links. When you buy through them, DPick earns a commission from Coupang Partners and LinkPrice. You pay the same price.",
+      "readMinutes": 6,
+      "publishedAt": "2026-12-20T15:25:00Z",
+      "body": [
+        {
+          "h": "At a glance",
+          "p": "Korea 2026 housing acquisition tax: 1% up to KRW 600M, (price × 2 ÷ KRW 300M − 3)% from 600M to 900M, and 3% above 900M — plus local education tax and rural surtax (0.2% over 85㎡), and first-time buyer relief up to KRW 2–3 million.\nPer DPick's 2026 calculator (as of 20 December 2026)\n• Purchase price ≤ KRW 600M: 1%\n• KRW 600–900M: (price × 2 ÷ KRW 300M − 3)%\n• Above KRW 900M: 3%\n• Rural surtax (over 85㎡): 0.2%\n• First-time buyer relief: up to KRW 2M / 3M"
+        },
+        {
+          "h": "2026 rates by price band",
+          "p": "Acquisition tax rates for a single home purchase follow the price band:\n• Up to KRW 600M: 1%\n• Over KRW 600M to KRW 900M: (price × 2 ÷ KRW 300M − 3)% — KRW 650M 1.33%, KRW 700M 1.67%, KRW 800M 2.33%, KRW 900M 3%\n• Above KRW 900M: 3%\n• Multiple homes: adjusted area 2 homes 8% · 3+ homes 12% / non-adjusted 2 homes standard rate · 3 homes 8% · 4+ homes 12%\n• Acquisition tax = price × rate (cut below KRW 10)"
+        },
+        {
+          "h": "Local education tax + rural surtax 0.2% (over 85㎡)",
+          "p": "On top of the main tax there are two surtaxes:\n• Local education tax: standard rate = acquisition tax × 10% (rate × 50% × 20%); heavy rates (8%/12%) = price × 0.4%\n• Rural surtax: residential over 85㎡ — 0.2% standard, 0.6% at the 8% heavy rate, 1.0% at the 12% heavy rate (none at 85㎡ or below)\n• Example: KRW 500M, 84㎡, 1 home → tax KRW 5,000,000 + local education KRW 500,000 = KRW 5,500,000 (no rural surtax at 84㎡)\n• KRW 500M, 100㎡ → add rural surtax KRW 1,000,000 → KRW 6,500,000 · KRW 1B, 100㎡ → KRW 33,000,000 + KRW 2,000,000 = KRW 35,000,000"
+        },
+        {
+          "h": "First-time buyer relief: cap KRW 2,000,000 / 3,000,000",
+          "p": "Conditions (2026, until 31 December 2028): the buyer must be a Korean national (본인) and neither the buyer nor the spouse has ever owned a home; price up to KRW 1.2 billion; purchase for own residence with consideration (excludes debt-assumed gifts and minors).\n• Cap: KRW 2,000,000 in general / KRW 3,000,000 for 60㎡ or less and price up to KRW 300M (KRW 600M in the capital area) non-apartment or in a population-declining area\n• If the computed tax ≤ cap → full exemption from acquisition tax and local education tax is 0\n• If only partly used → local education tax stays based on the pre-relief acquisition tax\n• Over 85㎡ → add 20% of the relieved tax to the rural surtax\n• If sold, gifted or rented out within 3 years → the relief is clawed back\n• Example: KRW 700M, 84㎡, 1 home with KRW 2M relief → tax KRW 11,690,000 − 2,000,000 = 9,690,000 + local education KRW 1,169,000 = KRW 10,859,000 (KRW 12,859,000 without relief)."
+        },
+        {
+          "h": "Key points: costs after buying (fees, registration, tax)",
+          "p": "• Check the 600M/900M rate bands and local education tax\n• Check whether the area is over 85㎡ → rural surtax 0.2%\n• Check first-time relief conditions — Korean national, neither spouse ever owned a home, price ≤ KRW 1.2B\n• Check how relief affects local education tax and rural surtax\n• Confirm with the calculator below before planning your budget"
+        },
+        {
+          "h": "What is the acquisition tax on a KRW 700 million apartment?",
+          "p": "For the 600–900M band the rate is (KRW 700M × 2 ÷ KRW 300M − 3)% = 1.67% → acquisition tax KRW 11,690,000 + local education tax KRW 1,169,000 = KRW 12,859,000 (with KRW 2M first-time relief → KRW 10,859,000)."
+        },
+        {
+          "h": "How much is the first-time buyer relief?",
+          "p": "Up to KRW 2,000,000 (or KRW 3,000,000 for 60㎡ or less / population-declining areas, etc.), available until 31 December 2028."
+        },
+        {
+          "h": "👉 Calculate your housing tax",
+          "p": "• 🧮 Housing acquisition tax calculator: https://dpick.pages.dev/?lang=en#calc-acqtax\n• 🧮 Home loan calculator: https://dpick.pages.dev/?lang=en#calc-loan\n• 🧮 ISA calculator: https://dpick.pages.dev/?lang=en#calc-isa"
+        },
+        {
+          "h": "Notes",
+          "p": "Rates and conditions follow DPick's calculator as of 20 December 2026. Confirm with WeTax or your local tax office before filing.\nThis article contains affiliate links. When you buy through them, DPick earns a commission from Coupang Partners and LinkPrice. You pay the same price."
+        }
+      ],
+      "author": "una (@una78) 원고 · DPick 정리",
+      "asOfDate": "2026-12-20",
+      "alternates": {
+        "th": "https://dpick.pages.dev/th/articles/korea-housing-acquisition-tax-calculator",
+        "en": "https://dpick.pages.dev/en/articles/korea-housing-acquisition-tax-calculator",
+        "x-default": "https://dpick.pages.dev/en/articles/korea-housing-acquisition-tax-calculator"
+      },
+      "relatedCalculator": [
+        "acqtax"
+      ],
+      "actionLink": {
+        "label": "🧮 Housing acquisition tax calculator",
+        "url": "https://dpick.pages.dev/?lang=en#calc-acqtax",
+        "subLabel": "🧮 Home loan calculator",
+        "subUrl": "https://dpick.pages.dev/?lang=en#calc-loan",
+        "partner": "self",
+        "merchant": "dpick",
+        "placement": "art-inline-calc",
+        "note": "자체 계산기 무료 링크(제휴 아님)."
+      },
+      "coupangBanner": {
+        "widgetId": 1069301,
+        "subId": "dpick-calc-living-en",
+        "note": "계산기 결과 하단 finance 버킷 쿠팡 배너(subId에 -{lang})."
+      }
+    }
+  ]
+}

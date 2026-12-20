@@ -1,6 +1,6 @@
 {
-  "version": "2026-12-20",
-  "purpose": "DPick /api/tr dynamic translation glossary & fixed-term table (for Worker prompt / post-processing)",
+  "version": "2026-12-20.2",
+  "purpose": "DPick /api/tr dynamic translation glossary & fixed-term table (for Worker prompt / post-processing) — v2: merged round6 patch (travel batch2 terms, review-momo terms, math/currency protection, postprocess rules)",
   "rules": [
     "고유명사·브랜드·커뮤니티명·언론사명은 직역하지 말고 아래 표의 표기를 그대로 쓴다. (예: 보배드림→'สมบัติ', 뽐뿌→'โม้' 금지)",
     "통화 단위 '원'은 태국어에서 반드시 'วอน'으로만 쓴다. 'บาท'(바트)로 바꾸지 않는다. 'วอนวอน'처럼 중복되지 않게 한다.",
@@ -8,7 +8,16 @@
     "순위의 '위'는 태국어 'อันดับ', 영어 'No.{n}'/'#{n}'으로 옮긴다. 'รถเก๋ง'(승용차)으로 오역하지 않는다.",
     "체크포인트는 '검문소'가 아니라 '핵심 점검 항목'의 뜻으로 옮긴다. (en: Key points, th: จุดสำคัญ)",
     "최대혜택가'는 카드·쿠폰 혜택을 모두 더한 최종 가격이다. (en: Best Price After Discounts, th: ราคารวมส่วนลดสูงสุด)",
-    "'재테크'는 Financial Technology(핀테크)가 아니라 개인 자산관리다. (en: Personal Finance)"
+    "'재테크'는 Financial Technology(핀테크)가 아니라 개인 자산관리다. (en: Personal Finance)",
+    "수식 기호 보호: '× ÷ − → ^ %p ≤ ㎡'가 든 문자열은 번역기가 변형하지 않게 원문을 유지하거나 후처리를 적용한다. '÷→หารด้วย', '×→คูณ', '−→ลบ'(공백 사이), '→→ดังนั้น', '%p→เปอร์เซ็นต์พอยต์', '^'·'≤'·'㎡'는 그대로 둔다. (÷가 'ให้คุณ' 같은 동사로 바뀐 실측 사례 있음)",
+    "화폐·수식 보호(기존 rules[1] 보강): 금액의 '원'은 태국어 'วอน'으로만 쓰고 'บาท'·'KRW'·'ล้านบาท'로 바꾸지 않으며 'วอนวอน'처럼 중복하지 않는다. 새 fixed_terms에 원·만원·억원을 다시 추가하지 말고(이미 fixed_terms에 있음) postprocess 안전망만 적용한다.",
+    "여행 고유명사는 공식 로마자를 병기한다: Susukino(ซูสึกิโนะ), Tsudome, Ningle Terrace, Nishi 1-11 chome, Jingisukan, My Khe Beach, Jozankei, Beppu Hells Tour. 음차만 하거나 인명·직역으로 바꾸지 않는다(징기스칸→Genghis Khan, 스스키노→ซูซูกิโนะ, 조잔케이→โจซังเค 금지).",
+    "여행 용어 직역 금지: 호캉스→'พักหนาว' 금지('พักผ่อนในโรงแรม (สเตย์เคชั่น)'), 오도리 西1丁目→'ตะวันตก 1-โช' 금지('นิชิ 1 โชเมะ'), '교통카드 기준'→'ขึ้นอยู่กับบัตรโดยสาร' 금지('เมื่อใช้บัตรโดยสาร'), '전용'을 개인 소유('private')로 옮기지 않는다(투숙객 무료 맥락).",
+    "연출 이미지 고지: 'AI 연출 이미지'·'참고용 연출 이미지'는 'ภาพประกอบเชิงสาธิต (สร้างด้วย AI …)'로 옮기고 'ภาพอ้างอิง'·'reference image'처럼 AI·연출 의미를 지우지 않는다. (1탄 원문 'AI 연출 이미지' 복원)",
+    "제휴 고지: 조건부 표현('제공받을 수 있습니다', '지급될 수 있으며', 'อาจให้', 'อาจได้รับ', 'may receive') 금지. 확정형만 쓴다. th.json·en.json의 조건부 고지 2키는 i18n_replacements의 확정형으로 값만 교체한다. 태국어 'DPIC' 오타 금지.",
+    "금융·세무·법령 용어는 뜻으로 옮기고 직역·다른 제도 혼동을 금지한다(fixed_terms 표기 우선). 생애최초 감면→'ส่วนลด'(할인), 취득세→'ภาษีการซื้อกิจการ'(기업 인수세), 조정대상지역→'พื้นที่ที่ต้องปรับเปลี่ยน', 물타기→'การทดสอบ'(시험), ISA 의무가입 3년 전 해지→'3 ปีก่อนสมัครสมาชิก'(뜻 반전) 금지.",
+    "쇼핑·안전 용어: 전기요→'ผ้าห่มไฟฟ้า'(담요) 금지, 상부급수식→'ระบบรดน้ำบน' 금지, 보조배터리→'พาวเวอร์แบงก์', A/S→'ศูนย์บริการหลังการขาย', 연출 이미지→'ภาพประกอบเชิงสาธิต (AI)'. KC 인증번호·모델명·라틴 단위(mAh·W·ml·cm·mm·kg·L·V·Hz)는 번역·변형하지 않는다.",
+    "출력에 한국어 원문이나 영어 문장을 남기지 않는다(브랜드·공식 로마자·법령명 예외). 단음절 배지·아이콘 글자(뽐·클·보배 등)는 번역하지 않는다."
   ],
   "keep_original_terms": {
     "디픽": "DPick",
@@ -63,30 +72,938 @@
     "이텐울프": "ETENWOLF",
     "도코": "DOCO",
     "스팸": "Spam",
-    "GAP": "GAP"
+    "GAP": "GAP",
+    "AREX": "AREX",
+    "아이랄로": "Airalo",
+    "티켓스": "Tiqets",
+    "유후인노모리": "Yufuin no Mori",
+    "위택스": "WeTax"
   },
   "fixed_terms": [
-    {"ko": "원", "en": "KRW", "th": "วอน", "ja": "ウォン", "zh": "韩元", "vi": "won", "fr": "wons", "ru": "вон", "lo": "ວອນ", "km": "វ៉ុន", "forbid_th": ["บาท"]},
-    {"ko": "만원", "en": "10,000 KRW", "th": "10,000 วอน", "ja": "1万ウォン", "zh": "1万韩元", "vi": "10.000 won", "fr": "10 000 wons", "ru": "10 000 вон", "lo": "10,000 ວອນ", "km": "10,000 វ៉ុន", "forbid_th": ["บาท"]},
-    {"ko": "억원", "en": "100 million KRW", "th": "100 ล้านวอน", "ja": "1億ウォン", "zh": "1亿韩元", "vi": "100 triệu won", "fr": "100 millions de wons", "ru": "100 млн вон", "lo": "100 ລ້ານວອນ", "km": "100 លានវ៉ុន", "forbid_th": ["ล้านล้านวอน"]},
-    {"ko": "위(순위)", "en": "No.{n}", "th": "อันดับ {n}", "forbid_th": ["รถเก๋ง"], "note": "순위 접미사 '위'는 อันดับ"},
-    {"ko": "최대혜택가", "en": "Best Price After Discounts", "th": "ราคารวมส่วนลดสูงสุด", "ja": "最大特典価格", "zh": "最大优惠价", "vi": "Giá tốt nhất sau ưu đãi", "fr": "Meilleur prix après remises", "ru": "Лучшая цена с учётом скидок", "lo": "ລາຄາສຸດປະໂຫຍດສູງສຸດ", "km": "តម្លៃក្រោយចុះថ្លៃខ្ពស់បំផុត"},
-    {"ko": "체크포인트", "en": "Key points", "th": "จุดสำคัญ", "ja": "チェックポイント", "zh": "要点", "vi": "Điểm quan trọng", "fr": "Points clés", "ru": "Ключевые моменты", "lo": "ຈຸດສຳຄັນ", "km": "ចំណុចសំខាន់"},
-    {"ko": "재테크", "en": "Personal Finance", "th": "การเงินส่วนบุคคล", "ja": "資産運用", "zh": "理财", "vi": "Tài chính cá nhân", "fr": "Finances personnelles", "ru": "Личные финансы", "lo": "ການເງິນສ່ວນຕົວ", "km": "ហិរញ្ញវត្ថុផ្ទាល់ខ្លួន"},
-    {"ko": "댓글순", "en": "Most Commented", "th": "เรียงตามความคิดเห็น", "ja": "コメント順", "zh": "评论最多", "vi": "Nhiều bình luận nhất", "fr": "Les plus commentés", "ru": "По комментариям", "lo": "ຮຽງຕາມຄຳເຫັນ", "km": "តាមចំនួនមតិ"},
-    {"ko": "최근 본 글", "en": "Recently Viewed", "th": "บทความที่ดูล่าสุด", "ja": "最近見た記事", "zh": "最近浏览", "vi": "Đã xem gần đây", "fr": "Consultés récemment", "ru": "Недавно просмотренные", "lo": "ບົດຄວາມທີ່ເບິ່ງລ່າສຸດ", "km": "បានមើលថ្មីៗ"},
-    {"ko": "핫딜", "en": "Hot Deal", "th": "ดีลเด็ด", "ja": "ホットディール", "zh": "特卖", "vi": "Ưu đãi hot", "fr": "Bon plan", "ru": "Горячее предложение", "lo": "ຂໍ້ສະເໜີຮ້ອນ", "km": "ការផ្តល់ជូនពិសេស"},
-    {"ko": "과세표준", "en": "taxable income", "th": "รายได้ที่ต้องเสียภาษี"},
-    {"ko": "원천징수", "en": "withholding tax", "th": "ภาษีหัก ณ ที่จ่าย"},
-    {"ko": "비과세", "en": "tax-free", "th": "ยกเว้นภาษี"},
-    {"ko": "소득공제", "en": "income tax deduction", "th": "ค่าลดหย่อนภาษีเงินได้"},
-    {"ko": "세액공제", "en": "tax credit", "th": "เครดิตภาษี"},
-    {"ko": "취득세", "en": "acquisition tax", "th": "ภาษีโอนกรรมสิทธิ์"},
-    {"ko": "퇴직금", "en": "severance pay", "th": "เงินชดเชยการเกษียณ"},
-    {"ko": "주휴수당", "en": "weekly holiday pay", "th": "ค่าจ้างวันหยุดรายสัปดาห์"},
-    {"ko": "실수령액", "en": "take-home pay", "th": "เงินรับสุทธิ"},
-    {"ko": "연말정산", "en": "year-end tax settlement", "th": "การคำนวณภาษีสิ้นปี"},
-    {"ko": "KC 안전인증", "en": "KC safety certification", "th": "การรับรองความปลอดภัย KC"},
-    {"ko": "식품의약품안전처", "en": "Ministry of Food and Drug Safety", "th": "กระทรวงความปลอดภัยอาหารและยา"}
-  ]
+    {
+      "ko": "원",
+      "en": "KRW",
+      "th": "วอน",
+      "ja": "ウォン",
+      "zh": "韩元",
+      "vi": "won",
+      "fr": "wons",
+      "ru": "вон",
+      "lo": "ວອນ",
+      "km": "វ៉ុន",
+      "forbid_th": [
+        "บาท"
+      ]
+    },
+    {
+      "ko": "만원",
+      "en": "10,000 KRW",
+      "th": "10,000 วอน",
+      "ja": "1万ウォン",
+      "zh": "1万韩元",
+      "vi": "10.000 won",
+      "fr": "10 000 wons",
+      "ru": "10 000 вон",
+      "lo": "10,000 ວອນ",
+      "km": "10,000 វ៉ុន",
+      "forbid_th": [
+        "บาท"
+      ]
+    },
+    {
+      "ko": "억원",
+      "en": "100 million KRW",
+      "th": "100 ล้านวอน",
+      "ja": "1億ウォン",
+      "zh": "1亿韩元",
+      "vi": "100 triệu won",
+      "fr": "100 millions de wons",
+      "ru": "100 млн вон",
+      "lo": "100 ລ້ານວອນ",
+      "km": "100 លានវ៉ុន",
+      "forbid_th": [
+        "ล้านล้านวอน"
+      ]
+    },
+    {
+      "ko": "위(순위)",
+      "en": "No.{n}",
+      "th": "อันดับ {n}",
+      "forbid_th": [
+        "รถเก๋ง"
+      ],
+      "note": "순위 접미사 '위'는 อันดับ"
+    },
+    {
+      "ko": "최대혜택가",
+      "en": "Best Price After Discounts",
+      "th": "ราคารวมส่วนลดสูงสุด",
+      "ja": "最大特典価格",
+      "zh": "最大优惠价",
+      "vi": "Giá tốt nhất sau ưu đãi",
+      "fr": "Meilleur prix après remises",
+      "ru": "Лучшая цена с учётом скидок",
+      "lo": "ລາຄາສຸດປະໂຫຍດສູງສຸດ",
+      "km": "តម្លៃក្រោយចុះថ្លៃខ្ពស់បំផុត"
+    },
+    {
+      "ko": "체크포인트",
+      "en": "Key points",
+      "th": "จุดสำคัญ",
+      "ja": "チェックポイント",
+      "zh": "要点",
+      "vi": "Điểm quan trọng",
+      "fr": "Points clés",
+      "ru": "Ключевые моменты",
+      "lo": "ຈຸດສຳຄັນ",
+      "km": "ចំណុចសំខាន់"
+    },
+    {
+      "ko": "재테크",
+      "en": "Personal Finance",
+      "th": "การเงินส่วนบุคคล",
+      "ja": "資産運用",
+      "zh": "理财",
+      "vi": "Tài chính cá nhân",
+      "fr": "Finances personnelles",
+      "ru": "Личные финансы",
+      "lo": "ການເງິນສ່ວນຕົວ",
+      "km": "ហិរញ្ញវត្ថុផ្ទាល់ខ្លួន"
+    },
+    {
+      "ko": "댓글순",
+      "en": "Most Commented",
+      "th": "เรียงตามความคิดเห็น",
+      "ja": "コメント順",
+      "zh": "评论最多",
+      "vi": "Nhiều bình luận nhất",
+      "fr": "Les plus commentés",
+      "ru": "По комментариям",
+      "lo": "ຮຽງຕາມຄຳເຫັນ",
+      "km": "តាមចំនួនមតិ"
+    },
+    {
+      "ko": "최근 본 글",
+      "en": "Recently Viewed",
+      "th": "บทความที่ดูล่าสุด",
+      "ja": "最近見た記事",
+      "zh": "最近浏览",
+      "vi": "Đã xem gần đây",
+      "fr": "Consultés récemment",
+      "ru": "Недавно просмотренные",
+      "lo": "ບົດຄວາມທີ່ເບິ່ງລ່າສຸດ",
+      "km": "បានមើលថ្មីៗ"
+    },
+    {
+      "ko": "핫딜",
+      "en": "Hot Deal",
+      "th": "ดีลเด็ด",
+      "ja": "ホットディール",
+      "zh": "特卖",
+      "vi": "Ưu đãi hot",
+      "fr": "Bon plan",
+      "ru": "Горячее предложение",
+      "lo": "ຂໍ້ສະເໜີຮ້ອນ",
+      "km": "ការផ្តល់ជូនពិសេស"
+    },
+    {
+      "ko": "과세표준",
+      "en": "taxable income",
+      "th": "รายได้ที่ต้องเสียภาษี"
+    },
+    {
+      "ko": "원천징수",
+      "en": "withholding tax",
+      "th": "ภาษีหัก ณ ที่จ่าย"
+    },
+    {
+      "ko": "비과세",
+      "en": "tax-free",
+      "th": "ยกเว้นภาษี"
+    },
+    {
+      "ko": "소득공제",
+      "en": "income tax deduction",
+      "th": "ค่าลดหย่อนภาษีเงินได้"
+    },
+    {
+      "ko": "세액공제",
+      "en": "tax credit",
+      "th": "เครดิตภาษี"
+    },
+    {
+      "ko": "취득세",
+      "en": "acquisition tax",
+      "th": "ภาษีโอนกรรมสิทธิ์",
+      "forbid_th": [
+        "ภาษีการซื้อกิจการ",
+        "ภาษีการได้มา"
+      ],
+      "note": "표기 확정: ภาษีโอนกรรมสิทธิ์ (평수 표기 통일). 금지: ภาษีการซื้อกิจการ·ภาษีการได้มา"
+    },
+    {
+      "ko": "퇴직금",
+      "en": "severance pay",
+      "th": "เงินชดเชยการเกษียณ"
+    },
+    {
+      "ko": "주휴수당",
+      "en": "weekly holiday pay",
+      "th": "ค่าจ้างวันหยุดรายสัปดาห์"
+    },
+    {
+      "ko": "실수령액",
+      "en": "take-home pay",
+      "th": "เงินรับสุทธิ"
+    },
+    {
+      "ko": "연말정산",
+      "en": "year-end tax settlement",
+      "th": "การคำนวณภาษีสิ้นปี"
+    },
+    {
+      "ko": "KC 안전인증",
+      "en": "KC safety certification",
+      "th": "การรับรองความปลอดภัย KC"
+    },
+    {
+      "ko": "식품의약품안전처",
+      "en": "Ministry of Food and Drug Safety",
+      "th": "กระทรวงความปลอดภัยอาหารและยา"
+    },
+    {
+      "ko": "호캉스",
+      "en": "staycation",
+      "th": "พักผ่อนในโรงแรม (สเตย์เคชั่น)",
+      "forbid_th": [
+        "พักหนาว"
+      ],
+      "note": "/api/tr th 실측 'พักหนาว'(추운 숙박) 오역. 보고서 권장 'พักผ่อนในโรงแรม'·'สเตย์เคชั่น'. en 'staycation'은 실측 정상.",
+      "source": "review-travel-batch2-20261220.md §4-1",
+      "status": "confirmed"
+    },
+    {
+      "ko": "료칸",
+      "en": "ryokan",
+      "th": "เรียวกัง (โรงแรมแบบญี่ปุ่น)",
+      "note": "보고서 §4-1 '용어집 공백' 지적. en 실측 'ryokan' 정상. th 표기는 제안 — 태국어 원어민 검수 권장.",
+      "source": "review-travel-batch2-20261220.md §4-1·§6",
+      "status": "proposed"
+    },
+    {
+      "ko": "노천탕",
+      "en": "open-air bath",
+      "th": "บ่อน้ำร้อนกลางแจ้ง (ออนเซ็นกลางแจ้ง)",
+      "note": "용어집 공백 지적. en 실측 'open-air bath' 정상. th 표기는 제안 — 태국어 원어민 검수 권장.",
+      "source": "review-travel-batch2-20261220.md §4-1·§6",
+      "status": "proposed"
+    },
+    {
+      "ko": "스스키노",
+      "en": "Susukino",
+      "th": "ซูสึกิโนะ (Susukino)",
+      "forbid_th": [
+        "ซูซูกิโนะ"
+      ],
+      "note": "실측 'ซูซูกิโนะ'(스즈키처럼 읽힘). 보고서: 공식 'ซูสึกิโนะ'·Susukino 병기 필요.",
+      "source": "review-travel-batch2-20261220.md §4-1·§5-6",
+      "status": "confirmed"
+    },
+    {
+      "ko": "징기스칸",
+      "en": "Jingisukan (grilled lamb)",
+      "th": "จิงงิสคัง (เนื้อย่างแกะ)",
+      "forbid_th": [
+        "เจงกิสข่าน"
+      ],
+      "forbid_en": [
+        "Genghis Khan"
+      ],
+      "note": "실측 th 'เจงกิสข่าน'/en 'Genghis Khan'(인명) → 홋카이도 양고기 구이 요리 의미 소실. 보고서: 공식 로마자 Jingisukan 병기, '징기스칸(양고기 구이)' 설명 필요. th 음차·en 설명은 제안.",
+      "source": "review-travel-batch2-20261220.md §4-1·§5-6",
+      "status": "proposed"
+    },
+    {
+      "ko": "조잔케이",
+      "en": "Jozankei",
+      "th": "โจซันเค (Jozankei)",
+      "forbid_th": [
+        "โจซังเค"
+      ],
+      "note": "실측 'โจซังเค'. 보고서: 태국어 표기 부정확(โจซันเค) — 공식 영문 Jozankei 병기.",
+      "source": "review-travel-batch2-20261220.md §4-1",
+      "status": "confirmed"
+    },
+    {
+      "ko": "서1초",
+      "en": "Nishi 1-chome",
+      "th": "นิชิ 1 โชเมะ",
+      "forbid_th": [
+        "ตะวันตก 1-โช",
+        "1-โช"
+      ],
+      "note": "오도리 회장 西1丁目. 실측 'ตะวันตก 1-โช'/'1-โช'. 보고서 권장 'นิชิ 1-11 โชเมะ / Nishi 1-11 chome'. 범위 '서1~11초'는 'นิชิ 1-11 โชเมะ / Nishi 1-11 chome'로 쓴다.",
+      "source": "review-travel-batch2-20261220.md §4-1",
+      "status": "confirmed"
+    },
+    {
+      "ko": "쓰도무",
+      "en": "Tsudome",
+      "th": "สึโดเมะ (Tsudome)",
+      "forbid_th": [
+        "สึโดมุ"
+      ],
+      "forbid_en": [
+        "Tsudomu"
+      ],
+      "note": "실측 'สึโดมุ'/'Tsudomu'. 보고서: 공식 로마자 Tsudome. th 'สึโดเมะ'는 제안.",
+      "source": "review-travel-batch2-20261220.md §4-1",
+      "status": "proposed"
+    },
+    {
+      "ko": "숲의 요정 테라스",
+      "en": "Ningle Terrace",
+      "th": "นิ่งเกิลเทอเรซ (Ningle Terrace)",
+      "forbid_th": [
+        "ระเบียงป่านางฟ้า"
+      ],
+      "forbid_en": [
+        "Forest Fairy Terrace"
+      ],
+      "note": "실측 'ระเบียงป่านางฟ้า'/'Forest Fairy Terrace'. 보고서: 공식 명칭 Ningle Terrace(닝글 테라스) 누락. th 표기는 제안.",
+      "source": "review-travel-batch2-20261220.md §4-1",
+      "status": "proposed"
+    },
+    {
+      "ko": "미케비치 해변 리조트",
+      "en": "My Khe Beach Resort",
+      "th": "รีสอร์ตหาดมีเค (My Khe Beach)",
+      "forbid_en": [
+        "My Khe Beach Beach Resort"
+      ],
+      "note": "실측 en 'My Khe Beach Beach Resort'(Beach 중복), th는 번역 실패(원문 유지). 보고서: 원문에 공식명 My Khe Beach 병기 권장. th 표기는 제안.",
+      "source": "review-travel-batch2-20261220.md §4-1",
+      "status": "proposed"
+    },
+    {
+      "ko": "지옥순례 지대",
+      "en": "Beppu Hells Tour (Jigoku Meguri)",
+      "th": "ทัวร์นรกเบ็ปปุ (Beppu Hells Tour)",
+      "forbid_en": [
+        "Hell Pilgrimage Zone"
+      ],
+      "note": "벳부 地獄めぐり. 실측 en 'Beppu's Hell Pilgrimage Zone'(직역), th 번역 실패. 보고서: 'Beppu Hells Tour'가 통용. th 표기는 제안.",
+      "source": "review-travel-batch2-20261220.md §4-1",
+      "status": "proposed"
+    },
+    {
+      "ko": "참고용 연출 이미지",
+      "en": "AI-generated illustrative image (not an actual photo)",
+      "th": "ภาพประกอบเชิงสาธิตที่สร้างด้วย AI (ไม่ใช่ภาพถ่ายจริง)",
+      "forbid_th": [
+        "ภาพอ้างอิงเพื่อช่วยให้เข้าใจ"
+      ],
+      "forbid_en": [
+        "reference image to aid understanding"
+      ],
+      "note": "2탄 JSON 원문 '본 이미지는 이해를 돕기 위한 참고용 연출 이미지입니다.' 실측 th 'ภาพอ้างอิงเพื่อช่วยให้เข้าใจ'/en 'reference image to aid understanding' → AI·연출 의미 소실. 보고서: 1탄처럼 'AI 연출 이미지'로 되돌리고 용어집 고정. review-momo #70 '연출 이미지' 표기를 여행 문맥에 맞게 조정한 제안.",
+      "source": "review-travel-batch2-20261220.md §4-5·§5-4",
+      "status": "proposed"
+    },
+    {
+      "ko": "AI 연출 이미지",
+      "en": "AI-generated illustrative image",
+      "th": "ภาพประกอบเชิงสาธิตที่สร้างด้วย AI",
+      "note": "1탄 여행 기사 원문. 2탄에서 'AI'가 빠짐(보고서 §4-5). '연출 이미지'와 같은 규칙.",
+      "source": "review-travel-batch2-20261220.md §4-5",
+      "status": "proposed"
+    },
+    {
+      "ko": "공항철도",
+      "en": "Airport Railroad (AREX)",
+      "th": "รถไฟสนามบิน (AREX)",
+      "note": "실측 th 'รถไฟสนามบิน AREX'/en 'Airport Railroad AREX' 정상. 약어 AREX는 keep_original_terms로 유지. '인천공항철도'도 동일.",
+      "source": "review-travel-batch2-20261220.md §4-1",
+      "status": "confirmed"
+    },
+    {
+      "ko": "교통카드 기준",
+      "en": "with a transit card",
+      "th": "เมื่อใช้บัตรโดยสาร",
+      "forbid_th": [
+        "ขึ้นอยู่กับบัตรโดยสาร"
+      ],
+      "forbid_en": [
+        "based on transportation card"
+      ],
+      "note": "실측 'ขึ้นอยู่กับบัตรโดยสาร'(교통카드에 따라)/'based on transportation card' → '기준'을 의존으로 오역. 보고서: 'เมื่อใช้บัตรโดยสาร' 등으로.",
+      "source": "review-travel-batch2-20261220.md §4-1",
+      "status": "confirmed"
+    },
+    {
+      "ko": "전용 선베드",
+      "en": "sunbed for guests (free)",
+      "th": "เตียงอาบแดดสำหรับผู้เข้าพัก (ใช้ฟรี)",
+      "forbid_en": [
+        "private sunbed"
+      ],
+      "note": "실측 en 'private sunbed' → '전용'이 개인 소유로 읽힘. 보고서: '전용(투숙객 무료)' 맥락 보완. th/en 제안.",
+      "source": "review-travel-batch2-20261220.md §4-1",
+      "status": "proposed"
+    },
+    {
+      "ko": "한라산",
+      "en": "Hallasan Mountain",
+      "th": "ภูเขาฮัลลาซาน (Hallasan)",
+      "note": "용어집 공백 지적. 실측 th 'ฮัลลาซาน', en 'Hallasan Mountain'.",
+      "source": "review-travel-batch2-20261220.md §4-1·§6",
+      "status": "proposed"
+    },
+    {
+      "ko": "영실",
+      "en": "Yeongsil",
+      "th": "ยองซิล (Yeongsil)",
+      "note": "한라산 코스명. 보고서: 같은 문장 안 태국어 음차·영문 로마자 혼용 → 공식 로마자 하나로 고정. 실측 th 'ยองซิล', en 'Yeongsil'.",
+      "source": "review-travel-batch2-20261220.md §4-1",
+      "status": "proposed"
+    },
+    {
+      "ko": "성판악",
+      "en": "Seongpanak",
+      "th": "ซองพนัก (Seongpanak)",
+      "note": "실측 th 'ซองพนัก', en 'Seongpanak'. 공식 로마자 병기.",
+      "source": "review-travel-batch2-20261220.md §4-1",
+      "status": "proposed"
+    },
+    {
+      "ko": "관음사",
+      "en": "Gwaneumsa",
+      "th": "วัดกวานึมซา (Gwaneumsa)",
+      "note": "실측 th 'วัดกวานึมซา', en 'Gwaneumsa Temple'.",
+      "source": "review-travel-batch2-20261220.md §4-1",
+      "status": "proposed"
+    },
+    {
+      "ko": "어리목",
+      "en": "Eorimok",
+      "th": "ออริมก (Eorimok)",
+      "note": "실측 th 'ออริมก', en 'Eorimok'. 공식 로마자 병기.",
+      "source": "review-travel-batch2-20261220.md §4-1",
+      "status": "proposed"
+    },
+    {
+      "ko": "바나힐",
+      "en": "Ba Na Hills",
+      "th": "บานาฮิลล์ (Ba Na Hills)",
+      "note": "용어집 공백 지적. en 로마자·th 음차 제안 — 원어민 검수 권장.",
+      "source": "review-travel-batch2-20261220.md §4-1·§6",
+      "status": "proposed"
+    },
+    {
+      "ko": "다낭",
+      "en": "Da Nang",
+      "th": "ดานัง (Da Nang)",
+      "note": "용어집 공백 지적. 표기 제안.",
+      "source": "review-travel-batch2-20261220.md §4-1·§6",
+      "status": "proposed"
+    },
+    {
+      "ko": "호이안",
+      "en": "Hoi An",
+      "th": "ฮอยอัน (Hoi An)",
+      "note": "용어집 공백 지적. 표기 제안.",
+      "source": "review-travel-batch2-20261220.md §4-1·§6",
+      "status": "proposed"
+    },
+    {
+      "ko": "유후인",
+      "en": "Yufuin",
+      "th": "ยูฟุอิน (Yufuin)",
+      "note": "용어집 공백 지적. 표기 제안.",
+      "source": "review-travel-batch2-20261220.md §4-1·§6",
+      "status": "proposed"
+    },
+    {
+      "ko": "벳부",
+      "en": "Beppu",
+      "th": "เบ็ปปุ (Beppu)",
+      "note": "용어집 공백 지적. 표기 제안.",
+      "source": "review-travel-batch2-20261220.md §4-1·§6",
+      "status": "proposed"
+    },
+    {
+      "ko": "다자이후",
+      "en": "Dazaifu",
+      "th": "ดาไซฟุ (Dazaifu)",
+      "note": "용어집 공백 지적. 표기 제안.",
+      "source": "review-travel-batch2-20261220.md §4-1·§6",
+      "status": "proposed"
+    },
+    {
+      "ko": "삿포로",
+      "en": "Sapporo",
+      "th": "ซัปโปโร (Sapporo)",
+      "note": "용어집 공백 지적. 표기 제안.",
+      "source": "review-travel-batch2-20261220.md §4-1·§6",
+      "status": "proposed"
+    },
+    {
+      "ko": "비에이",
+      "en": "Biei",
+      "th": "บิเอ (Biei)",
+      "note": "용어집 공백 지적. 표기 제안.",
+      "source": "review-travel-batch2-20261220.md §4-1·§6",
+      "status": "proposed"
+    },
+    {
+      "ko": "후라노",
+      "en": "Furano",
+      "th": "ฟุราโนะ (Furano)",
+      "note": "용어집 공백 지적. 표기 제안.",
+      "source": "review-travel-batch2-20261220.md §4-1·§6",
+      "status": "proposed"
+    },
+    {
+      "ko": "생애최초 감면",
+      "th": "การยกเว้น/ลดหย่อนภาษีสำหรับผู้ซื้อบ้านหลังแรก",
+      "forbid_th": [
+        "ส่วนลดครั้งแรกในชีวิต"
+      ],
+      "note": "GTX 실측 'ส่วนลด'(할인) — 세금 감면 아님. round2 B23 패치 문장 표기 'การลดหย่อนบ้านหลังแรก'와 택일 필요(중복 수정 금지). §7-3 후처리 표기는 'การยกเว้น/ลดหย่อนภาษีบ้านหลังแรก'.",
+      "source": "review-momo-json-20261220.md §7-1 #47",
+      "status": "confirmed"
+    },
+    {
+      "ko": "농어촌특별세",
+      "ko_alias": [
+        "농특세"
+      ],
+      "th": "ภาษีพัฒนาชนบทพิเศษ",
+      "forbid_th": [
+        "ภาษีพิเศษในพื้นที่ชนบท"
+      ],
+      "note": "준말 '농특세'도 같은 값으로 고정(§3-1 D: 준말 그대로 옮기지 말 것). 보고서 권장값의 괄호 한국어는 원문 그대로 th에 두고, 한글 제거본을 th_clean에 병기(QA D1 한글 잔존 대응 — 배포 시 th_clean 권장, 팀 결정).",
+      "source": "review-momo-json-20261220.md §7-1 #49",
+      "status": "confirmed",
+      "th_clean": "ภาษีพัฒนาชนบทพิเศษ",
+      "th_with_korean_gloss": "ภาษีพัฒนาชนบทพิเศษ (농어촌특별세)"
+    },
+    {
+      "ko": "지방교육세",
+      "th": "ภาษีการศึกษาท้องถิ่น",
+      "note": "GTX 미실측. 보고서 권장값의 괄호 한국어는 원문 그대로 th에 두고, 한글 제거본을 th_clean에 병기(QA D1 한글 잔존 대응 — 배포 시 th_clean 권장, 팀 결정).",
+      "source": "review-momo-json-20261220.md §7-1 #50",
+      "status": "confirmed",
+      "th_clean": "ภาษีการศึกษาท้องถิ่น",
+      "th_with_korean_gloss": "ภาษีการศึกษาท้องถิ่น (지방교육세)"
+    },
+    {
+      "ko": "조정대상지역",
+      "th": "เขตพื้นที่ควบคุมพิเศษ",
+      "forbid_th": [
+        "พื้นที่ที่ต้องปรับเปลี่ยน"
+      ],
+      "source": "review-momo-json-20261220.md §7-1 #51",
+      "status": "confirmed",
+      "th_clean": "เขตพื้นที่ควบคุมพิเศษ",
+      "note": "보고서 권장값의 괄호 한국어는 원문 그대로 th에 두고, 한글 제거본을 th_clean에 병기(QA D1 한글 잔존 대응 — 배포 시 th_clean 권장, 팀 결정).",
+      "th_with_korean_gloss": "เขตพื้นที่ควบคุมพิเศษ (조정대상지역)"
+    },
+    {
+      "ko": "부담부증여",
+      "th": "การให้โดยมีภาระหนี้ติดมาด้วย",
+      "note": "GTX 문장 붕괴. §7-1 #52 권장값 중 앞부분.",
+      "source": "review-momo-json-20261220.md §7-1 #52",
+      "status": "confirmed"
+    },
+    {
+      "ko": "유상취득",
+      "th": "การได้มาโดยมีค่าตอบแทน",
+      "note": "§7-1 #52 권장값 중 뒷부분.",
+      "source": "review-momo-json-20261220.md §7-1 #52",
+      "status": "confirmed"
+    },
+    {
+      "ko": "추징",
+      "th": "ถูกเรียกเก็บคืน",
+      "forbid_th": [
+        "ถูกรวบรวม"
+      ],
+      "note": "감면·세제혜택 문맥. GTX 'ถูกรวบรวม'(모으다) 오역. 보고서 권장값의 괄호 한국어는 원문 그대로 th에 두고, 한글 제거본을 th_clean에 병기(QA D1 한글 잔존 대응 — 배포 시 th_clean 권장, 팀 결정).",
+      "source": "review-momo-json-20261220.md §7-1 #53",
+      "status": "confirmed",
+      "th_clean": "ถูกเรียกเก็บคืน",
+      "th_with_korean_gloss": "ถูกเรียกเก็บคืน (추징)"
+    },
+    {
+      "ko": "의무가입 3년",
+      "th": "ระยะเวลาบังคับ 3 ปี",
+      "note": "GTX '3 ปีก่อนสมัครสมาชิก'(가입 3년 전) — 뜻 반전.",
+      "source": "review-momo-json-20261220.md §7-1 #54",
+      "status": "confirmed"
+    },
+    {
+      "ko": "금융소득종합과세",
+      "th": "การรวมเงินได้ทางการเงินเพื่อเสียภาษี",
+      "forbid_th": [
+        "ภาษีเงินได้ทางการเงินเบ็ดเสร็จ"
+      ],
+      "source": "review-momo-json-20261220.md §7-1 #55",
+      "status": "confirmed",
+      "th_clean": "การรวมเงินได้ทางการเงินเพื่อเสียภาษี",
+      "note": "보고서 권장값의 괄호 한국어는 원문 그대로 th에 두고, 한글 제거본을 th_clean에 병기(QA D1 한글 잔존 대응 — 배포 시 th_clean 권장, 팀 결정).",
+      "th_with_korean_gloss": "การรวมเงินได้ทางการเงินเพื่อเสียภาษี (금융소득종합과세)"
+    },
+    {
+      "ko": "증권거래세",
+      "th": "ภาษีการซื้อขายหลักทรัพย์",
+      "source": "review-momo-json-20261220.md §7-1 #56",
+      "status": "confirmed"
+    },
+    {
+      "ko": "양도소득세",
+      "th": "ภาษีกำไรจากการขายทรัพย์สิน",
+      "source": "review-momo-json-20261220.md §7-1 #56",
+      "status": "confirmed"
+    },
+    {
+      "ko": "원리금균등",
+      "th": "ผ่อนเงินต้น+ดอกเบี้ยเท่ากันทุกเดือน",
+      "source": "review-momo-json-20261220.md §7-1 #57",
+      "status": "confirmed"
+    },
+    {
+      "ko": "원금균등",
+      "th": "ผ่อนเงินต้นเท่ากันทุกเดือน",
+      "source": "review-momo-json-20261220.md §7-1 #57",
+      "status": "confirmed"
+    },
+    {
+      "ko": "만기일시",
+      "th": "ผ่อนเฉพาะดอกเบี้ยแล้วชำระเงินต้นเมื่อครบกำหนด",
+      "source": "review-momo-json-20261220.md §7-1 #57",
+      "status": "confirmed"
+    },
+    {
+      "ko": "거치 기간",
+      "th": "ระยะปลอดเงินต้น",
+      "note": "GTX 'ระยะเวลาผ่อนผัน'. 보고서 권장값의 괄호 한국어는 원문 그대로 th에 두고, 한글 제거본을 th_clean에 병기(QA D1 한글 잔존 대응 — 배포 시 th_clean 권장, 팀 결정).",
+      "source": "review-momo-json-20261220.md §7-1 #58",
+      "status": "confirmed",
+      "th_clean": "ระยะปลอดเงินต้น",
+      "th_with_korean_gloss": "ระยะปลอดเงินต้น (거치기간)"
+    },
+    {
+      "ko": "전세대출",
+      "th": "สินเชื่อจอนเซ (เงินกู้เงินประกันการเช่าแบบจ่ายก้อนเดียว)",
+      "note": "GTX 'jeonse' 로마자 잔존·주택담보대출과 혼동.",
+      "source": "review-momo-json-20261220.md §7-1 #59",
+      "status": "confirmed"
+    },
+    {
+      "ko": "전세",
+      "th": "จอนเซ (เงินประกันการเช่าแบบจ่ายก้อนเดียว)",
+      "note": "§7-1 #59 권장값은 전세대출 기준. 전세(임대차 보증금 제도)를 대출과 구분하기 위한 제안 표기(round2 §3-7 '전세 = 대출이 아닌 임대차 보증금 제도').",
+      "source": "review-momo-json-20261220.md §7-1 #59",
+      "status": "proposed"
+    },
+    {
+      "ko": "물타기",
+      "th": "การเฉลี่ยราคาหุ้น",
+      "note": "GTX 'การทดสอบ'(시험) 오역. §7-3 후처리 표기는 'การเฉลี่ยราคาหุ้น'. 보고서 권장값의 괄호 한국어는 원문 그대로 th에 두고, 한글 제거본을 th_clean에 병기(QA D1 한글 잔존 대응 — 배포 시 th_clean 권장, 팀 결정).",
+      "source": "review-momo-json-20261220.md §7-1 #60",
+      "status": "confirmed",
+      "th_clean": "การเฉลี่ยราคาหุ้น",
+      "th_with_korean_gloss": "การเฉลี่ยราคาหุ้น (물타기)"
+    },
+    {
+      "ko": "평단가",
+      "th": "ราคาเฉลี่ยต่อหุ้น",
+      "source": "review-momo-json-20261220.md §7-1 #60",
+      "status": "confirmed"
+    },
+    {
+      "ko": "본전",
+      "th": "จุดเท่าทุน",
+      "source": "review-momo-json-20261220.md §7-1 #60",
+      "status": "confirmed"
+    },
+    {
+      "ko": "실효세율",
+      "th": "อัตราภาษีที่แท้จริง",
+      "note": "GTX 500 오류.",
+      "source": "review-momo-json-20261220.md §7-1 #61",
+      "status": "confirmed"
+    },
+    {
+      "ko": "실수령 비중",
+      "th": "สัดส่วนเงินรับสุทธิ",
+      "source": "review-momo-json-20261220.md §7-1 #61",
+      "status": "confirmed"
+    },
+    {
+      "ko": "위택스(WeTax)",
+      "ko_alias": [
+        "위택스"
+      ],
+      "en": "WeTax",
+      "th": "ระบบ WeTax",
+      "note": "위택스는 keep_original_terms에도 추가(WeTax 유지). 보고서 권장값의 괄호 한국어는 원문 그대로 th에 두고, 한글 제거본을 th_clean에 병기(QA D1 한글 잔존 대응 — 배포 시 th_clean 권장, 팀 결정).",
+      "source": "review-momo-json-20261220.md §7-1 #62",
+      "status": "confirmed",
+      "th_clean": "ระบบ WeTax",
+      "th_with_korean_gloss": "ระบบ WeTax (위택스)"
+    },
+    {
+      "ko": "회사·은행·국민건강보험공단 고지",
+      "th": "หนังสือแจ้งจากบริษัท ธนาคาร และสำนักงานประกันสุขภาพแห่งชาติ",
+      "note": "GTX 미실측.",
+      "source": "review-momo-json-20261220.md §7-1 #63",
+      "status": "confirmed"
+    },
+    {
+      "ko": "전기요",
+      "th": "ผืนรองไฟฟ้า/แผ่นทำความร้อนไฟฟ้าแบบปูเตียง",
+      "forbid_th": [
+        "ผ้าห่มไฟฟ้า"
+      ],
+      "note": "GTX 'ผ้าห่มไฟฟ้า'(electric blanket) 오역 — 실제로는 까는 요(매트). '담요' 아님을 명시. 보고서 권장값의 괄호 한국어는 원문 그대로 th에 두고, 한글 제거본을 th_clean에 병기(QA D1 한글 잔존 대응 — 배포 시 th_clean 권장, 팀 결정).",
+      "source": "review-momo-json-20261220.md §7-2 #64",
+      "status": "confirmed",
+      "th_clean": "ผืนรองไฟฟ้า/แผ่นทำความร้อนไฟฟ้าแบบปูเตียง",
+      "th_with_korean_gloss": "ผืนรองไฟฟ้า/แผ่นทำความร้อนไฟฟ้าแบบปูเตียง (전기요)"
+    },
+    {
+      "ko": "상부급수식",
+      "th": "ระบบเติมน้ำจากด้านบน",
+      "forbid_th": [
+        "ระบบรดน้ำบน"
+      ],
+      "source": "review-momo-json-20261220.md §7-2 #65",
+      "status": "confirmed",
+      "th_clean": "ระบบเติมน้ำจากด้านบน",
+      "note": "보고서 권장값의 괄호 한국어는 원문 그대로 th에 두고, 한글 제거본을 th_clean에 병기(QA D1 한글 잔존 대응 — 배포 시 th_clean 권장, 팀 결정).",
+      "th_with_korean_gloss": "ระบบเติมน้ำจากด้านบน (상부급수식)"
+    },
+    {
+      "ko": "조절기",
+      "th": "ปุ่มควบคุมอุณหภูมิ",
+      "note": "GTX 'ตัวควบคุม'. 보고서 권장값의 괄호 한국어는 원문 그대로 th에 두고, 한글 제거본을 th_clean에 병기(QA D1 한글 잔존 대응 — 배포 시 th_clean 권장, 팀 결정).",
+      "source": "review-momo-json-20261220.md §7-2 #66",
+      "status": "confirmed",
+      "th_clean": "ปุ่มควบคุมอุณหภูมิ",
+      "th_with_korean_gloss": "ปุ่มควบคุมอุณหภูมิ (조절기)"
+    },
+    {
+      "ko": "저온화상",
+      "th": "แผลไหม้จากความร้อนต่ำ",
+      "source": "review-momo-json-20261220.md §7-2 #67",
+      "status": "confirmed",
+      "th_clean": "แผลไหม้จากความร้อนต่ำ",
+      "note": "보고서 권장값의 괄호 한국어는 원문 그대로 th에 두고, 한글 제거본을 th_clean에 병기(QA D1 한글 잔존 대응 — 배포 시 th_clean 권장, 팀 결정).",
+      "th_with_korean_gloss": "แผลไหม้จากความร้อนต่ำ (저온화상)"
+    },
+    {
+      "ko": "와우회원",
+      "th": "สมาชิก Coupang Wow",
+      "forbid_th": [
+        "สมาชิก WoW"
+      ],
+      "note": "GTX 'สมาชิก WoW' — WoW는 게임 명칭으로 읽힘.",
+      "source": "review-momo-json-20261220.md §7-2 #68",
+      "status": "confirmed"
+    },
+    {
+      "ko": "와우할인가",
+      "th": "ราคา Wow",
+      "forbid_th": [
+        "ราคาส่วนลดของ WoW"
+      ],
+      "source": "review-momo-json-20261220.md §7-2 #68",
+      "status": "confirmed"
+    },
+    {
+      "ko": "카드 즉시할인",
+      "th": "ส่วนลดทันทีเมื่อชำระด้วยบัตรเครดิต",
+      "source": "review-momo-json-20261220.md §7-2 #69",
+      "status": "confirmed"
+    },
+    {
+      "ko": "연출 이미지",
+      "th": "ภาพประกอบเชิงสาธิต (สร้างด้วย AI ไม่ใช่ภาพสินค้าจริง)",
+      "forbid_th": [
+        "ภาพอ้างอิง"
+      ],
+      "note": "GTX 'ภาพอ้างอิง' — AI·연출 의미 소실. 여행 문구 '참고용 연출 이미지'는 여행 fixed_terms 항목 참조.",
+      "source": "review-momo-json-20261220.md §7-2 #70",
+      "status": "confirmed"
+    },
+    {
+      "ko": "A/S 센터",
+      "th": "ศูนย์บริการหลังการขาย",
+      "note": "GTX 'A/S Center' — 영문 약어 잔존.",
+      "source": "review-momo-json-20261220.md §7-2 #71",
+      "status": "confirmed"
+    },
+    {
+      "ko": "상품평",
+      "th": "รีวิวสินค้า",
+      "source": "review-momo-json-20261220.md §7-2 #72",
+      "status": "confirmed"
+    },
+    {
+      "ko": "평점",
+      "th": "คะแนนเฉลี่ย",
+      "source": "review-momo-json-20261220.md §7-2 #72",
+      "status": "confirmed"
+    },
+    {
+      "ko": "부동액",
+      "th": "น้ำยาหล่อเย็น",
+      "source": "review-momo-json-20261220.md §7-2 #73",
+      "status": "confirmed",
+      "th_clean": "น้ำยาหล่อเย็น",
+      "note": "보고서 권장값의 괄호 한국어는 원문 그대로 th에 두고, 한글 제거본을 th_clean에 병기(QA D1 한글 잔존 대응 — 배포 시 th_clean 권장, 팀 결정).",
+      "th_with_korean_gloss": "น้ำยาหล่อเย็น (부동액)"
+    },
+    {
+      "ko": "냉각수",
+      "th": "น้ำหล่อเย็น",
+      "source": "review-momo-json-20261220.md §7-2 #73",
+      "status": "confirmed",
+      "th_clean": "น้ำหล่อเย็น",
+      "note": "보고서 권장값의 괄호 한국어는 원문 그대로 th에 두고, 한글 제거본을 th_clean에 병기(QA D1 한글 잔존 대응 — 배포 시 th_clean 권장, 팀 결정).",
+      "th_with_korean_gloss": "น้ำหล่อเย็น (냉각수)"
+    },
+    {
+      "ko": "보조배터리",
+      "th": "พาวเวอร์แบงก์",
+      "note": "GTX 'แบตเตอรี่เสริม'. 보고서 권장값의 괄호 한국어는 원문 그대로 th에 두고, 한글 제거본을 th_clean에 병기(QA D1 한글 잔존 대응 — 배포 시 th_clean 권장, 팀 결정).",
+      "source": "review-momo-json-20261220.md §7-2 #74",
+      "status": "confirmed",
+      "th_clean": "พาวเวอร์แบงก์",
+      "th_with_korean_gloss": "พาวเวอร์แบงก์ (보조배터리)"
+    },
+    {
+      "ko": "정가",
+      "th": "ราคาปกติ",
+      "note": "round2 #38 표기와 동일.",
+      "source": "review-momo-json-20261220.md §7-2 #75",
+      "status": "confirmed"
+    },
+    {
+      "ko": "일반판매가",
+      "th": "ราคาขายทั่วไป",
+      "source": "review-momo-json-20261220.md §7-2 #75",
+      "status": "proposed",
+      "note": "보고서 #75 권장값 'ราคาขาย 일반'에 한글 '일반'이 남아 있어 QA D1(한글 잔존)에 걸림 → 'ราคาขายทั่วไป'(일반 판매가)로 정리 제안."
+    },
+    {
+      "ko": "품절 임박",
+      "th": "ใกล้สินค้าหมด",
+      "source": "review-momo-json-20261220.md §7-2 #76",
+      "status": "confirmed"
+    }
+  ],
+  "postprocess": {
+    "note": "glossary-for-api-tr.json에는 후처리 필드가 없으므로 Worker/i18n.js postFixTh(usableTr)에 붙일 안전망. round2 §1-8 postFixTh와 review-momo §7-3에 추가. 수식 기호가 있는 문장은 번역 제외 또는 아래 치환.",
+    "th_replace": [
+      {
+        "pattern": "/÷/g",
+        "replace": "หารด้วย"
+      },
+      {
+        "pattern": "/×/g",
+        "replace": "คูณ"
+      },
+      {
+        "pattern": "/(?<=\\s)−(?=\\s)/g",
+        "replace": "ลบ"
+      },
+      {
+        "pattern": "/→/g",
+        "replace": "ดังนั้น"
+      },
+      {
+        "pattern": "/%p/g",
+        "replace": "เปอร์เซ็นต์พอยต์"
+      },
+      {
+        "pattern": "/(\\d[\\d,.\\s]*)\\s*บาท/g",
+        "replace": "$1 วอน"
+      },
+      {
+        "pattern": "/ล้านบาท/g",
+        "replace": "ล้านวอน"
+      },
+      {
+        "pattern": "/(\\d[\\d,.\\s]*)\\s*KRW/g",
+        "replace": "$1 วอน"
+      },
+      {
+        "pattern": "/วอน\\s*วอน/g",
+        "replace": "วอน"
+      },
+      {
+        "pattern": "/KRW/g",
+        "replace": "วอน"
+      },
+      {
+        "pattern": "/ภาพอ้างอิง/g",
+        "replace": "ภาพประกอบเชิงสาธิต (AI)"
+      }
+    ],
+    "guarded_th_replace": [
+      {
+        "pattern": "/(\\d[\\d,.\\s]*)\\s*บาท/g",
+        "replace": "$1 วอน",
+        "condition": "src에 /\\d[\\d,.\\s]*(?:만|억|조)?\\s*원/ 가 있을 때만 (round2 §1-8 postFixTh)"
+      }
+    ],
+    "preserve_tokens": [
+      "^",
+      "≤",
+      "㎡"
+    ],
+    "forbid_th_global": [
+      "DPIC",
+      "พักหนาว",
+      "ซูซูกิโนะ",
+      "เจงกิสข่าน",
+      "โจซังเค",
+      "ตะวันตก 1-โช",
+      "1-โช",
+      "สึโดมุ",
+      "ระเบียงป่านางฟ้า",
+      "ภาพอ้างอิง",
+      "ขึ้นอยู่กับบัตรโดยสาร",
+      "ส่วนลดครั้งแรกในชีวิต",
+      "พื้นที่ที่ต้องปรับเปลี่ยน",
+      "ภาษีเงินได้ทางการเงินเบ็ดเสร็จ",
+      "ภาษีการซื้อกิจการ",
+      "ภาษีการได้มา",
+      "ภาษีพิเศษในพื้นที่ชนบท",
+      "ผ้าห่มไฟฟ้า",
+      "ระบบรดน้ำบน",
+      "สมาชิก WoW",
+      "ราคาส่วนลดของ WoW"
+    ]
+  },
+  "i18n_key_replacements": {
+    "note": "키는 그대로 두고 값만 교체한다. 대상: cdn-patch-20261220/th.json·en.json(1,311키) 또는 라이브 /assets/i18n/. TH 값에 DPIC 오타·조건부 표현 금지.",
+    "th.json": {
+      "쿠팡 파트너스 활동으로 일정 수수료를 제공받을 수 있습니다.": "กิจกรรมของ Coupang Partners และ DPick ได้รับค่าคอมมิชชันจากคำสั่งซื้อที่ผ่านลิงก์",
+      "제휴(쿠팡 파트너스·링크프라이스) 링크를 통해 구매하면 디픽에 일정 수수료가 지급될 수 있으며, 구매자 결제 금액에는 영향이 없습니다.": "หากคุณซื้อผ่านลิงก์พันธมิตร (Coupang Partners, LinkPrice) DPick ได้รับค่าคอมมิชชันจากผู้ให้บริการพันธมิตร โดยจำนวนเงินที่ผู้ซื้อชำระไม่เปลี่ยนแปลง"
+    },
+    "en.json": {
+      "쿠팡 파트너스 활동으로 일정 수수료를 제공받을 수 있습니다.": "As a Coupang Partners participant, DPick earns a commission on qualifying purchases through these links.",
+      "제휴(쿠팡 파트너스·링크프라이스) 링크를 통해 구매하면 디픽에 일정 수수료가 지급될 수 있으며, 구매자 결제 금액에는 영향이 없습니다.": "When you buy through affiliate links (Coupang Partners, LinkPrice), DPick earns a commission from the partner. The amount you pay does not change."
+    }
+  },
+  "decisions": {
+    "취득세": "ภาษีโอนกรรมสิทธิ์ (기존 glossary 유지, ภาษีการซื้อกิจการ·ภาษีการได้มา 금지어 추가)",
+    "생애최초 감면": "การยกเว้น/ลดหย่อนภาษีสำหรับผู้ซื้อบ้านหลังแรก (una round6 patch 값)",
+    "연출 이미지": "상품 문맥 = ภาพประกอบเชิงสาธิต (สร้างด้วย AI ไม่ใช่ภาพสินค้าจริง) / 여행 문맥 = ภาพประกอบเชิงสาธิตที่สร้างด้วย AI·참고용 연출 이미지 항목으로 분리",
+    "th_clean": "th_clean이 있는 15개 항목은 th 값으로 th_clean 채택 (원 괄호 한국어 표기는 th_with_korean_gloss에 보존)"
+  }
 }
