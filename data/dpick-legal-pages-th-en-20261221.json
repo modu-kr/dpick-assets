@@ -1,0 +1,1549 @@
+{
+  "schema": "dpick-legal-pages/v1",
+  "kind": "legal-pages-i18n",
+  "version": "1.0",
+  "generatedAt": "2026-12-20T16:07:48Z",
+  "generatedAtKst": "2026-12-21 01:07 KST",
+  "asOfDate": "2026-12-21",
+  "site": "https://dpick.pages.dev",
+  "author": "DPick (모두) — una (@una78) 추가 과제 17",
+  "source": "https://dpick.pages.dev/{about,contact,privacy,terms} 라이브 KO HTML (2026-12-21 KST 실측, assets v=20261220c15)",
+  "purpose": "디픽 안내 4페이지(/about·/contact·/privacy·/terms)의 TH/EN 구조화 번역 JSON. 페이지별 메타·제목·본문 블록(문단·목록·표·버튼)·공유 UI(내비·푸터·이메일 보안버튼)와 7개 제휴사(아고다·클룩·티켓스·아이랄로·쿠팡 파트너스·링크프라이스·애드픽) 확정형 제휴 고지를 포함한다.",
+  "count": {
+    "pages": 4,
+    "locales": [
+      "en",
+      "th"
+    ],
+    "blocks": {
+      "about": 16,
+      "contact": 8,
+      "privacy": 26,
+      "terms": 24
+    },
+    "blocksTotal": 74
+  },
+  "paths": [
+    {
+      "ko": "/about",
+      "en": "/en/about",
+      "th": "/th/about",
+      "liveStatus": "KO live / EN·TH static pending (제안 경로: round14 §2-6)"
+    },
+    {
+      "ko": "/contact",
+      "en": "/en/contact",
+      "th": "/th/contact",
+      "liveStatus": "KO live / EN·TH static pending"
+    },
+    {
+      "ko": "/privacy",
+      "en": "/en/privacy",
+      "th": "/th/privacy",
+      "liveStatus": "KO live / EN·TH static pending"
+    },
+    {
+      "ko": "/terms",
+      "en": "/en/terms",
+      "th": "/th/terms",
+      "liveStatus": "KO live / EN·TH static pending"
+    }
+  ],
+  "conventions": {
+    "locales": "ko = 라이브 원문(기준), en = 영어 번역, th = 태국어 번역. 모든 블록·항목·표 셀은 ko/en/th 3언어 키를 가진다.",
+    "thaiCurrency": "한국 원화(KRW)는 태국어에서 반드시 'วอน'으로만 쓴다. 태국 바트 표기·KRW·중복 단위 표기 금지. 이 4페이지 원문에는 금액이 없으므로 번역문에도 금액 표기는 없다(추후 금액이 추가되면 'วอน'으로 표기).",
+    "englishCurrency": "KRW amounts, if added later, use \"KRW\" with original digits (e.g., 10,000,000 KRW).",
+    "numbersAndDates": "연도·날짜·면적·조문 번호는 원문 그대로. 날짜는 원문의 그레고리력 연도를 유지한다(2026년 12월 1일 → December 1, 2026 / 1 ธันวาคม 2026).",
+    "brand": "브랜드 디픽(DPick)은 EN/TH에서 DPick로 통일. Google AdSense·Coupang Partners·LinkPrice·WETAX 등 제휴사·서비스 상표는 공식 표기를 유지한다.",
+    "toneTh": "정중하고 부드러운 일상체. 딱딱한 โปรด/กรุณา 반복을 피하고, 확정형 고지는 ได้รับ(받습니다)로 단정한다.",
+    "toneEn": "Clear, plain legal English. Keep the Korean legal meaning; no stiff literal translation.",
+    "inlineLinks": "블록의 inlineLinks는 해당 문단·목록 안에서 링크가 걸리는 라벨(ko/en/th)과 href를 담는다."
+  },
+  "requiredAffiliateDisclosure": {
+    "required": true,
+    "appliesToPaths": [
+      "/about",
+      "/contact",
+      "/privacy",
+      "/terms"
+    ],
+    "canonicalSentence": {
+      "ko": "이 서비스에는 제휴 링크가 포함되어 있으며, 디픽은 제휴 파트너(아고다·클룩·티켓스·아이랄로·쿠팡 파트너스·링크프라이스·애드픽)를 통해 이루어진 구매에 대해 일정액의 수수료를 지급받습니다. 제휴 링크를 통한 구매로 이용자에게 추가 비용이 발생하지 않습니다.",
+      "en": "This service contains affiliate links. DPick receives a commission on purchases made through our affiliate partners — Agoda, Klook, Tiqets, Airalo, Coupang Partners, LinkPrice, and AdPick. Buying through these links does not add any cost to you.",
+      "th": "บริการนี้มีลิงก์พันธมิตรอยู่ และ DPick ได้รับค่าคอมมิชชันสำหรับการซื้อที่เกิดผ่านพันธมิตรของเรา ได้แก่ Agoda, Klook, Tiqets, Airalo, Coupang Partners, LinkPrice และ AdPick โดยการซื้อผ่านลิงก์พันธมิตรไม่ทำให้คุณต้องจ่ายเพิ่ม"
+    },
+    "shortForm": {
+      "ko": "이 글에는 제휴 링크가 포함되어 있으며, 디픽은 일정액의 수수료를 지급받습니다.",
+      "en": "This page contains affiliate links, and DPick receives a commission on qualifying purchases.",
+      "th": "หน้านี้มีลิงก์พันธมิตร และ DPick ได้รับค่าคอมมิชชันจากคำสั่งซื้อที่เข้าเงื่อนไข"
+    },
+    "requiredPartnerKeys": [
+      "agoda",
+      "klook",
+      "tiqets",
+      "airalo",
+      "coupang",
+      "linkprice",
+      "adpick"
+    ],
+    "partners": [
+      {
+        "key": "agoda",
+        "ko": "아고다",
+        "en": "Agoda",
+        "th": "Agoda"
+      },
+      {
+        "key": "klook",
+        "ko": "클룩",
+        "en": "Klook",
+        "th": "Klook"
+      },
+      {
+        "key": "tiqets",
+        "ko": "티켓스",
+        "en": "Tiqets",
+        "th": "Tiqets"
+      },
+      {
+        "key": "airalo",
+        "ko": "아이랄로",
+        "en": "Airalo",
+        "th": "Airalo"
+      },
+      {
+        "key": "coupang",
+        "ko": "쿠팡 파트너스",
+        "en": "Coupang Partners",
+        "th": "Coupang Partners"
+      },
+      {
+        "key": "linkprice",
+        "ko": "링크프라이스",
+        "en": "LinkPrice",
+        "th": "LinkPrice"
+      },
+      {
+        "key": "adpick",
+        "ko": "애드픽",
+        "en": "AdPick",
+        "th": "AdPick"
+      }
+    ],
+    "placement": {
+      "/about": "광고 및 제휴 안내 섹션 (about-affiliate-disclosure-required)",
+      "/privacy": "4. 제3자 서비스 및 광고 섹션 끝 (privacy-affiliate-disclosure-required)",
+      "/terms": "제7조 (광고 및 제휴) 2항 뒤 (terms-affiliate-disclosure-required)",
+      "/contact": "페이지 하단 또는 운영 정보 아래 노출 권장 (본 JSON의 contact 블록에는 원문 그대로 두고, 공통 고지로 사용)"
+    },
+    "koSourceGapNote": "KO 라이브 /about·/privacy·/terms 는 Google AdSense 와 쿠팡 파트너스만 명시하고 아고다·클룩·티켓스·아이랄로·링크프라이스·애드픽은 빠져 있다(una round9 QW-03). EN/TH 번역에는 확정형으로 7개 제휴사를 모두 포함했고, KO 원문도 canonicalSentence 로 보완 배포할 것을 권장한다.",
+    "conditionalPolicy": {
+      "rule": "제휴 고지에는 조건부 표현(예: 제공받을 수 있습니다, 지급될 수 있으며, may receive, could earn, อาจได้รับ, อาจให้)을 쓰지 않고 확정형(제공받습니다 / receives / ได้รับ)만 쓴다.",
+      "forbiddenPatterns": [
+        "제공받을 수 있",
+        "지급될 수 있",
+        "받을 수 있습니다",
+        "may receive",
+        "might receive",
+        "could receive",
+        "may earn",
+        "may get",
+        "อาจได้รับ",
+        "อาจจะได้รับ",
+        "อาจให้"
+      ]
+    }
+  },
+  "shared": {
+    "brand": {
+      "name": {
+        "ko": "디픽",
+        "en": "DPick",
+        "th": "DPick"
+      },
+      "nameEn": "DPick",
+      "fullName": {
+        "ko": "디픽 (DPick)",
+        "en": "DPick",
+        "th": "DPick"
+      }
+    },
+    "nav": {
+      "ariaLabel": {
+        "ko": "안내 페이지",
+        "en": "Information pages",
+        "th": "หน้าข้อมูล"
+      },
+      "items": [
+        {
+          "href": "/about",
+          "label": {
+            "ko": "서비스 소개",
+            "en": "About",
+            "th": "เกี่ยวกับเรา"
+          }
+        },
+        {
+          "href": "/contact",
+          "label": {
+            "ko": "문의하기",
+            "en": "Contact",
+            "th": "ติดต่อเรา"
+          }
+        },
+        {
+          "href": "/privacy",
+          "label": {
+            "ko": "개인정보",
+            "en": "Privacy",
+            "th": "ความเป็นส่วนตัว"
+          }
+        },
+        {
+          "href": "/terms",
+          "label": {
+            "ko": "이용약관",
+            "en": "Terms of Use",
+            "th": "ข้อกำหนดการใช้งาน"
+          }
+        }
+      ],
+      "homeButton": {
+        "ko": "홈으로 돌아가기",
+        "en": "Back to Home",
+        "th": "กลับหน้าแรก"
+      }
+    },
+    "footer": {
+      "copyright": {
+        "ko": "© 2026 디픽 (DPick). All rights reserved.",
+        "en": "© 2026 DPick. All rights reserved.",
+        "th": "© 2026 DPick สงวนลิขสิทธิ์ทั้งหมด"
+      },
+      "links": [
+        {
+          "href": "/",
+          "label": {
+            "ko": "홈",
+            "en": "Home",
+            "th": "หน้าแรก"
+          }
+        },
+        {
+          "href": "/about",
+          "label": {
+            "ko": "서비스 소개",
+            "en": "About",
+            "th": "เกี่ยวกับเรา"
+          }
+        },
+        {
+          "href": "/privacy",
+          "label": {
+            "ko": "개인정보처리방침",
+            "en": "Privacy Policy",
+            "th": "นโยบายความเป็นส่วนตัว"
+          }
+        },
+        {
+          "href": "/terms",
+          "label": {
+            "ko": "이용약관",
+            "en": "Terms of Use",
+            "th": "ข้อกำหนดการใช้งาน"
+          }
+        },
+        {
+          "href": "/contact",
+          "label": {
+            "ko": "문의하기",
+            "en": "Contact",
+            "th": "ติดต่อเรา"
+          }
+        }
+      ]
+    },
+    "emailGuard": {
+      "buttonLabel": {
+        "ko": "이메일 보기 (보안문자 확인)",
+        "en": "View email (verify security code)",
+        "th": "ดูอีเมล (ยืนยันรหัสในภาพ)"
+      },
+      "buttonMain": {
+        "ko": "이메일 보기",
+        "en": "View email",
+        "th": "ดูอีเมล"
+      },
+      "buttonHint": {
+        "ko": "(보안문자 확인)",
+        "en": "(verify security code)",
+        "th": "(ยืนยันรหัสในภาพ)"
+      },
+      "script": "/assets/js/email-guard.js"
+    },
+    "ogDefaults": {
+      "siteName": {
+        "ko": "디픽 (DPick)",
+        "en": "DPick",
+        "th": "DPick"
+      },
+      "image": "https://dpick.pages.dev/assets/og.png",
+      "imageAlt": {
+        "ko": "디픽 (DPick) — 오늘의 이슈·핫딜·AI 브리핑·금융 계산기",
+        "en": "DPick — Today's issues, hot deals, AI Briefing, and finance calculators",
+        "th": "DPick — ประเด็นร้อนวันนี้ ดีลเด็ด สรุป AI และเครื่องคำนวณการเงิน"
+      }
+    }
+  },
+  "pages": {
+    "about": {
+      "path": "/about",
+      "canonical": "https://dpick.pages.dev/about",
+      "suggestedLocalizedPaths": {
+        "en": "/en/about",
+        "th": "/th/about"
+      },
+      "sourceHtml": "tmpwork/dpick-legal-work/live_about.html",
+      "sourceHtmlSha256": "5011c9716a418222154896141a40cef42a66881757ef00b9923106b0d2597ee3",
+      "title": {
+        "ko": "서비스 소개 — 디픽 (DPick)",
+        "en": "About — DPick",
+        "th": "เกี่ยวกับเรา — DPick"
+      },
+      "metaDescription": {
+        "ko": "디픽(DPick)은 커뮤니티 인기글, 경제·IT 뉴스, 실시간 핫딜을 모아보고 AI 브리핑과 금융·생활 계산기 10종을 제공하는 종합 커뮤니티 큐레이션 플랫폼입니다.",
+        "en": "DPick is a community curation platform that brings together trending community posts, economy and IT news, and real-time hot deals, plus AI Briefings and 10 finance and everyday calculators.",
+        "th": "DPick คือแพลตฟอร์มคัดสรรเนื้อหาชุมชนที่รวมโพสต์ยอดนิยม ข่าวเศรษฐกิจและไอที และดีลเด็ดแบบเรียลไทม์ไว้ในที่เดียว พร้อมสรุป AI และเครื่องคำนวณการเงินและชีวิตประจำวัน 10 แบบ"
+      },
+      "ogTitle": {
+        "ko": "서비스 소개 — 디픽 (DPick)",
+        "en": "About — DPick",
+        "th": "เกี่ยวกับเรา — DPick"
+      },
+      "ogDescription": {
+        "ko": "디픽(DPick)은 커뮤니티 인기글, 경제·IT 뉴스, 실시간 핫딜을 모아보고 AI 브리핑과 금융·생활 계산기 10종을 제공하는 종합 커뮤니티 큐레이션 플랫폼입니다.",
+        "en": "DPick brings together trending community posts, economy and IT news, and real-time hot deals, with AI Briefings and 10 finance and everyday calculators.",
+        "th": "DPick รวมโพสต์ยอดนิยม ข่าวเศรษฐกิจและไอที และดีลเด็ดแบบเรียลไทม์ พร้อมสรุป AI และเครื่องคำนวณการเงินและชีวิตประจำวัน 10 แบบ"
+      },
+      "h1": {
+        "ko": "서비스 소개",
+        "en": "About DPick",
+        "th": "เกี่ยวกับ DPick"
+      },
+      "metaLine": {
+        "ko": "디픽 (DPick) · 종합 커뮤니티 큐레이션 & 금융·생활 계산기 · 최종 업데이트 2026년 12월",
+        "en": "DPick · Community curation & finance and everyday calculators · Last updated December 2026",
+        "th": "DPick · คัดสรรเนื้อหาชุมชนและเครื่องคำนวณการเงินและชีวิตประจำวัน · อัปเดตล่าสุด ธันวาคม 2026"
+      },
+      "blocks": [
+        {
+          "id": "about-what-h2",
+          "type": "h2",
+          "ko": "디픽은 무엇인가요?",
+          "en": "What is DPick?",
+          "th": "DPick คืออะไร?"
+        },
+        {
+          "id": "about-what-p1",
+          "type": "p",
+          "ko": "디픽(DPick)은 대한민국의 주요 커뮤니티와 경제·산업 매체의 공개 피드에서 \"지금 뜨는 글\"을 한곳에 모아 보여주는 종합 커뮤니티 큐레이션 서비스입니다. 커뮤니티 인기글, 실시간 이슈, IT·AI, 재테크, 부동산, 꿀팁, 여행, 경제 뉴스, 핫딜, 생활·유머 정보를 카테고리별로 빠르게 훑어볼 수 있습니다.",
+          "en": "DPick is a community curation service that gathers what is trending right now from public feeds of major Korean communities and economy and industry outlets in one place. Browse community favorites, real-time issues, IT and AI, personal finance, real estate, tips, travel, economy news, hot deals, and everyday and humor posts by category at a glance.",
+          "th": "DPick เป็นบริการคัดสรรเนื้อหาชุมชนที่รวบรวม \"เรื่องฮิตตอนนี้\" จากฟีดสาธารณะของชุมชนและสื่อเศรษฐกิจและอุตสาหกรรมชั้นนำของเกาหลีไว้ในที่เดียว คุณเลื่อนดูได้เร็วตามหมวดหมู่ ทั้งโพสต์ยอดนิยมในชุมชน ประเด็นร้อน ไอทีและ AI การเงินส่วนบุคคล อสังหาริมทรัพย์ เคล็ดลับ การท่องเที่ยว ข่าวเศรษฐกิจ ดีลเด็ด และเรื่องใช้ชีวิตกับเรื่องขำขัน"
+        },
+        {
+          "id": "about-what-p2",
+          "type": "p",
+          "ko": "또한 10분마다 자동으로 생성되는 AI 브리핑으로 오늘의 핵심 이슈와 핫 키워드를 한눈에 확인하고, 2026년 최신 세법·요금을 반영한 금융·생활 계산기 10종으로 연봉 실수령액, 주휴수당, 취득세, 퇴직금, 대출 상환액 등을 바로 계산할 수 있습니다.",
+          "en": "You can also check today's key issues and trending keywords at a glance in the AI Briefing, generated automatically every 10 minutes. And our 10 finance and everyday calculators reflect 2026 tax rules and rates, so you can instantly work out your net annual salary, weekly holiday pay, property acquisition tax, severance pay, loan repayments, and more.",
+          "th": "นอกจากนี้ คุณยังดูประเด็นสำคัญและคำค้นยอดนิยมของวันนี้ได้ในพริบตาผ่านสรุป AI ที่สร้างอัตโนมัติทุก 10 นาที และใช้เครื่องคำนวณการเงินและชีวิตประจำวัน 10 แบบที่อัปเดตกฎหมายภาษีและอัตราค่าบริการปี 2026 คำนวณเงินเดือนสุทธิ ค่าจ้างวันหยุดรายสัปดาห์ ภาษีโอนกรรมสิทธิ์ เงินชดเชยการออกจากงาน ยอดผ่อนกู้ และอื่นๆ ได้ทันที"
+        },
+        {
+          "id": "about-features-h2",
+          "type": "h2",
+          "ko": "주요 기능",
+          "en": "Key features",
+          "th": "ฟีเจอร์เด่น"
+        },
+        {
+          "id": "about-features-ul",
+          "type": "ul",
+          "items": [
+            {
+              "ko": "커뮤니티 인기글 — 카테고리·출처·키워드·검색 필터, 인기순·최신순·댓글순 정렬, 북마크 저장(브라우저에 저장)",
+              "en": "Community favorites — filter by category, source, keyword, or search; sort by popular, latest, or most commented; save bookmarks (stored in your browser)",
+              "th": "โพสต์ยอดนิยมในชุมชน — กรองตามหมวดหมู่ แหล่งที่มา คำค้น หรือค้นหา เรียงตามยอดนิยม ล่าสุด หรือคอมเมนต์มากสุด บันทึกบุ๊กมาร์กไว้ในเบราว์เซอร์ของคุณ"
+            },
+            {
+              "ko": "핫딜 레이더 — 커뮤니티에서 반응이 좋은 실시간 핫딜과 오늘의 딜 키워드",
+              "en": "Hot Deal Radar — real-time hot deals getting buzz in the community and today's deal keywords",
+              "th": "เรดาร์ดีลเด็ด — ดีลเด็ดเรียลไทม์ที่คนในชุมชนตอบรับดี และคำค้นดีลประจำวัน"
+            },
+            {
+              "ko": "AI 브리핑 — 수집된 실제 제목·키워드 통계를 바탕으로 한 오늘의 요약 카드와 핫 키워드 랭킹",
+              "en": "AI Briefing — today's summary cards and trending keyword rankings based on statistics from collected titles and keywords",
+              "th": "สรุป AI — การ์ดสรุปประจำวันและอันดับคำค้นยอดนิยมจากสถิติชื่อเรื่องและคำค้นที่รวบรวมจริง"
+            },
+            {
+              "ko": "금융·생활 계산기 10종 — 예·적금 이자, 2026 최저시급·주휴수당, 연봉 실수령액, 주식 물타기, 월배당·복리, 대출 상환액, 주택 취득세, ISA 절세, 연말정산 카드 공제, 퇴직금",
+              "en": "10 finance and everyday calculators — deposit and savings interest, 2026 minimum wage and weekly holiday pay, net annual salary, stock average-down, monthly dividend and compound growth, loan repayments, property acquisition tax, ISA tax savings, year-end tax card deduction, and severance pay",
+              "th": "เครื่องคำนวณการเงินและชีวิตประจำวัน 10 แบบ — ดอกเบี้ยเงินฝากและเงินออม ค่าจ้างขั้นต่ำและค่าจ้างวันหยุดรายสัปดาห์ปี 2026 เงินเดือนสุทธิ การเฉลี่ยราคาหุ้น ปันผลรายเดือนและดอกเบี้ยทบต้น ยอดผ่อนกู้ ภาษีโอนกรรมสิทธิ์บ้าน ประหยัดภาษี ISA ค่าลดหย่อนภาษีบัตรเครดิตตอนยื่นภาษีสิ้นปี และเงินชดเชยการออกจากงาน"
+            }
+          ]
+        },
+        {
+          "id": "about-sources-h2",
+          "type": "h2",
+          "anchor": "sources",
+          "ko": "수집 출처",
+          "en": "Sources",
+          "th": "แหล่งที่รวบรวม"
+        },
+        {
+          "id": "about-sources-p1",
+          "type": "p",
+          "ko": "디픽은 누구나 자유롭게 열람할 수 있는 공개 RSS·Atom 피드와 robots.txt가 목록 수집을 허용하는 공개 게시판 목록 페이지만을 수집합니다(로그인·차단 우회 없음). 2026년 12월 기준 주요 수집 출처는 다음과 같으며, 사정에 따라 변경될 수 있습니다.",
+          "en": "DPick collects only public RSS and Atom feeds that anyone can read freely and public board listing pages whose robots.txt allows list collection — no logins and no bypassing blocks. As of December 2026, the main sources are below, and they may change over time.",
+          "th": "DPick รวบรวมเฉพาะฟีด RSS และ Atom สาธารณะที่ใครก็เปิดดูได้ และหน้าแสดงรายการของกระดานสาธารณะที่ robots.txt อนุญาตให้เก็บรายการเท่านั้น (ไม่มีการล็อกอินหรือเลี่ยงการบล็อก) ณ เดือนธันวาคม 2026 แหล่งที่รวบรวมหลักมีดังนี้ และอาจเปลี่ยนแปลงได้ตามสถานการณ์"
+        },
+        {
+          "id": "about-sources-table",
+          "type": "table",
+          "headers": [
+            {
+              "ko": "구분",
+              "en": "Type",
+              "th": "ประเภท"
+            },
+            {
+              "ko": "출처",
+              "en": "Sources",
+              "th": "แหล่งที่มา"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "ko": "커뮤니티",
+                "en": "Communities",
+                "th": "ชุมชน"
+              },
+              {
+                "ko": "클리앙(새로운소식·모두의공원·알뜰구매), 뽐뿌 공식 RSS(핫딜·쇼핑·해외·오프라인·유머·자유게시판), 보배드림(베스트·유머), 더쿠 핫게, 개드립 베스트, 인스티즈 이슈, 인벤 오픈이슈갤러리",
+                "en": "Clien (News · Everyone's Park · Bargain Buys), Ppomppu official RSS (Hot Deals · Shopping · Overseas · Offline · Humor · Free Board), Bobaedream (Best · Humor), Theqoo Hot, DogDrip Best, Instiz Issue, Inven Open Issue Gallery",
+                "th": "Clien (ข่าวสาร · สวนรวมพล · ช้อปถูก), Ppomppu RSS ทางการ (ดีลเด็ด · ช้อปปิ้ง · ต่างประเทศ · ออฟไลน์ · ตลก · กระดานอิสระ), Bobaedream (ยอดนิยม · ตลก), Theqoo Hot, DogDrip Best, Instiz Issue, Inven Open Issue Gallery"
+              }
+            ],
+            [
+              {
+                "ko": "꿀팁·여행",
+                "en": "Tips & Travel",
+                "th": "เคล็ดลับและการท่องเที่ยว"
+              },
+              {
+                "ko": "뽐뿌 공식 RSS(여행포럼·맛집정보·캠핑포럼·요리·레시피·인테리어·DIY포럼)",
+                "en": "Ppomppu official RSS (Travel Forum · Restaurant Info · Camping Forum · Cooking · Recipes · Interior · DIY Forum)",
+                "th": "Ppomppu RSS ทางการ (ฟอรัมท่องเที่ยว · ข้อมูลร้านอาหาร · ฟอรัมตั้งแคมป์ · ทำอาหาร · สูตรอาหาร · ของตกแต่งบ้าน · ฟอรัม DIY)"
+              }
+            ],
+            [
+              {
+                "ko": "경제 뉴스",
+                "en": "Economy news",
+                "th": "ข่าวเศรษฐกิจ"
+              },
+              {
+                "ko": "연합뉴스, 매일경제, 한겨레, 경향신문",
+                "en": "Yonhap News, Maeil Business Newspaper, Hankyoreh, Kyunghyang Shinmun",
+                "th": "Yonhap News, Maeil Business Newspaper, Hankyoreh, Kyunghyang Shinmun"
+              }
+            ],
+            [
+              {
+                "ko": "IT·AI",
+                "en": "IT & AI",
+                "th": "ไอทีและ AI"
+              },
+              {
+                "ko": "AI타임스, 블로터, 전자신문, GeekNews, Hacker News",
+                "en": "AI Times, Bloter, ETNews, GeekNews, Hacker News",
+                "th": "AI Times, Bloter, ETNews, GeekNews, Hacker News"
+              }
+            ],
+            [
+              {
+                "ko": "재테크",
+                "en": "Personal finance",
+                "th": "การเงินส่วนบุคคล"
+              },
+              {
+                "ko": "블록미디어",
+                "en": "BlockMedia",
+                "th": "BlockMedia"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "about-sources-p2",
+          "type": "p",
+          "ko": "robots.txt가 목록 수집을 차단하거나 해외 네트워크 환경에서 접속이 제한되는 출처는 수집 대상에서 제외합니다. 수집 현황은 AI 브리핑의 \"수집 소스 현황\"에서 확인할 수 있습니다.",
+          "en": "Sources whose robots.txt blocks list collection, or that restrict access from overseas networks, are excluded. You can check the collection status under \"Collection source status\" in the AI Briefing.",
+          "th": "แหล่งที่ robots.txt ห้ามเก็บรายการ หรือจำกัดการเข้าถึงจากเครือข่ายต่างประเทศจะไม่ถูกรวบรวม ดูสถานะการรวบรวมได้ที่ \"สถานะแหล่งที่มา\" ในสรุป AI",
+          "inlineLinks": [
+            {
+              "href": "/#briefing",
+              "ko": "AI 브리핑",
+              "en": "AI Briefing",
+              "th": "สรุป AI"
+            }
+          ]
+        },
+        {
+          "id": "about-copyright-h2",
+          "type": "h2",
+          "anchor": "copyright",
+          "ko": "저작권 및 운영 원칙",
+          "en": "Copyright and operating principles",
+          "th": "หลักเรื่องลิขสิทธิ์และการดูแลเนื้อหา"
+        },
+        {
+          "id": "about-copyright-ul",
+          "type": "ul",
+          "items": [
+            {
+              "ko": "디픽은 제목, 출처, 카테고리, 키워드 태그, 게시 시각, 원문 링크만 표시합니다. 본문과 이미지 등 저작물은 저장·복제·재배포하지 않습니다.",
+              "en": "DPick displays only the title, source, category, keyword tags, posting time, and original link. We do not store, copy, or redistribute content such as article bodies or images.",
+              "th": "DPick แสดงเฉพาะชื่อเรื่อง แหล่งที่มา หมวดหมู่ แท็กคำค้น เวลาโพสต์ และลิงก์ต้นฉบับเท่านั้น เราไม่บันทึก คัดลอก หรือเผยแพร่เนื้อหา เช่น เนื้อหาเต็มหรือรูปภาพ"
+            },
+            {
+              "ko": "모든 항목은 클릭 시 원문 사이트의 게시글로 새 탭으로 이동하며, 저작권은 원작성자와 원문 매체에 있습니다.",
+              "en": "Clicking any item opens the original post on the source site in a new tab. Copyright belongs to the original authors and outlets.",
+              "th": "เมื่อคลิกที่รายการใดก็ตาม ระบบจะเปิดโพสต์ต้นฉบับบนเว็บไซต์ต้นทางในแท็บใหม่ ลิขสิทธิ์เป็นของผู้เขียนและสื่อต้นฉบับ"
+            },
+            {
+              "ko": "원문 내용의 정확성·최신성은 원문 매체에서 확인해야 하며, 디픽은 수집된 제목 정보의 정확성을 보장하지 않습니다.",
+              "en": "Check the accuracy and currency of the original content at the source outlet; DPick does not guarantee the accuracy of collected title information.",
+              "th": "โปรดตรวจสอบความถูกต้องและความเป็นปัจจุบันของเนื้อหาต้นฉบับที่สื่อต้นทาง DPick ไม่รับประกันความถูกต้องของข้อมูลชื่อเรื่องที่รวบรวม"
+            },
+            {
+              "ko": "수집을 원치 않는 매체·작성자는 문의하기로 알려주시면 확인 후 수집 목록에서 제외합니다.",
+              "en": "Outlets or authors who do not want their content collected can let us know through Contact, and we will review it and remove it from our collection.",
+              "th": "สื่อหรือผู้เขียนที่ไม่ต้องการให้รวบรวมเนื้อหา แจ้งเราผ่านหน้าติดต่อเราได้ เราจะตรวจสอบแล้วนำออกจากรายการรวบรวม"
+            }
+          ],
+          "inlineLinks": [
+            {
+              "href": "/contact",
+              "ko": "문의하기",
+              "en": "Contact",
+              "th": "ติดต่อเรา"
+            }
+          ]
+        },
+        {
+          "id": "about-ads-h2",
+          "type": "h2",
+          "ko": "광고 및 제휴 안내",
+          "en": "Advertising and affiliate disclosure",
+          "th": "การโฆษณาและการเปิดเผยลิงก์พันธมิตร"
+        },
+        {
+          "id": "about-ads-p-live",
+          "type": "p",
+          "ko": "디픽은 서비스 운영을 위해 Google AdSense 광고 및 쿠팡 파트너스 활동을 통해 일정액의 수수료를 제공받습니다. 광고·제휴 영역에는 해당 사실을 표시하며, 광고주가 서비스의 콘텐츠를 결정하지 않습니다.",
+          "en": "DPick receives a commission from Google AdSense ads and Coupang Partners activities to support the operation of the Service. Advertising and affiliate areas are labeled as such, and advertisers do not determine the content of the Service.",
+          "th": "DPick ได้รับค่าคอมมิชชันจากโฆษณา Google AdSense และกิจกรรม Coupang Partners เพื่อดูแลบริการ พื้นที่โฆษณาและลิงก์พันธมิตรจะระบุให้ทราบ และผู้ลงโฆษณาไม่ได้เป็นผู้กำหนดเนื้อหาของบริการ"
+        },
+        {
+          "id": "about-affiliate-disclosure-required",
+          "type": "disclosure",
+          "required": true,
+          "status": "new-required-for-ko-source",
+          "note": "KO 라이브 문단은 AdSense·쿠팡만 명시한다. QW-03에 따라 아고다·클룩·티켓스·아이랄로·쿠팡 파트너스·링크프라이스·애드픽을 모두 포함한 확정형 고지를 이 블록으로 추가한다.",
+          "ko": "이 서비스에는 제휴 링크가 포함되어 있으며, 디픽은 제휴 파트너(아고다·클룩·티켓스·아이랄로·쿠팡 파트너스·링크프라이스·애드픽)를 통해 이루어진 구매에 대해 일정액의 수수료를 지급받습니다. 제휴 링크를 통한 구매로 이용자에게 추가 비용이 발생하지 않습니다.",
+          "en": "This service contains affiliate links. DPick receives a commission on purchases made through our affiliate partners — Agoda, Klook, Tiqets, Airalo, Coupang Partners, LinkPrice, and AdPick. Buying through these links does not add any cost to you.",
+          "th": "บริการนี้มีลิงก์พันธมิตรอยู่ และ DPick ได้รับค่าคอมมิชชันสำหรับการซื้อที่เกิดผ่านพันธมิตรของเรา ได้แก่ Agoda, Klook, Tiqets, Airalo, Coupang Partners, LinkPrice และ AdPick โดยการซื้อผ่านลิงก์พันธมิตรไม่ทำให้คุณต้องจ่ายเพิ่ม"
+        },
+        {
+          "id": "about-disclaimer-h2",
+          "type": "h2",
+          "ko": "면책 안내",
+          "en": "Disclaimer",
+          "th": "ข้อจำกัดความรับผิด"
+        },
+        {
+          "id": "about-disclaimer-p",
+          "type": "p",
+          "ko": "디픽의 AI 브리핑과 금융·생활 계산기 결과는 공개된 정보와 법령·요율을 바탕으로 한 참고용 자료이며, 투자·법률·세무·의료 등 전문적인 자문이 아닙니다. 중요한 결정 전에는 반드시 공식 기관·금융기관·세무 전문가의 확인을 받으시기 바랍니다.",
+          "en": "DPick's AI Briefing and calculator results are reference materials based on public information, laws, and rates. They are not professional advice on investment, legal, tax, or medical matters. Before any important decision, please confirm with the relevant official agency, financial institution, or tax professional.",
+          "th": "สรุป AI และผลลัพธ์จากเครื่องคำนวณการเงินและชีวิตประจำวันของ DPick เป็นข้อมูลอ้างอิงจากข้อมูลสาธารณะ กฎหมาย และอัตราต่างๆ ไม่ใช่คำปรึกษาเฉพาะทางด้านการลงทุน กฎหมาย ภาษี หรือการแพทย์ ก่อนตัดสินใจเรื่องสำคัญ โปรดตรวจสอบกับหน่วยงานทางการ สถาบันการเงิน หรือผู้เชี่ยวชาญด้านภาษีทุกครั้ง"
+        }
+      ]
+    },
+    "contact": {
+      "path": "/contact",
+      "canonical": "https://dpick.pages.dev/contact",
+      "suggestedLocalizedPaths": {
+        "en": "/en/contact",
+        "th": "/th/contact"
+      },
+      "sourceHtml": "tmpwork/dpick-legal-work/live_contact.html",
+      "sourceHtmlSha256": "60be0b57270e44f1f7ee9024757ddd69192c843849baed421e190eb1f61e6aa6",
+      "title": {
+        "ko": "문의하기 — 디픽 (DPick)",
+        "en": "Contact — DPick",
+        "th": "ติดต่อเรา — DPick"
+      },
+      "metaDescription": {
+        "ko": "디픽(DPick) 문의하기: 수집 제외 요청, 오류 제보, 광고·제휴 문의 안내.",
+        "en": "Contact DPick: how to request exclusion from collection, report an error, or ask about advertising and affiliates.",
+        "th": "ติดต่อ DPick: แจ้งขอไม่ให้รวบรวมเนื้อหา รายงานข้อผิดพลาด หรือสอบถามเรื่องโฆษณาและพันธมิตร"
+      },
+      "ogTitle": {
+        "ko": "문의하기 — 디픽 (DPick)",
+        "en": "Contact — DPick",
+        "th": "ติดต่อเรา — DPick"
+      },
+      "ogDescription": {
+        "ko": "디픽(DPick) 문의하기: 수집 제외 요청, 오류 제보, 광고·제휴 문의 안내.",
+        "en": "Contact DPick: requests to exclude content, error reports, and advertising and affiliate inquiries.",
+        "th": "ติดต่อ DPick: ขอไม่ให้รวบรวมเนื้อหา แจ้งข้อผิดพลาด และสอบถามเรื่องโฆษณาและพันธมิตร"
+      },
+      "h1": {
+        "ko": "문의하기",
+        "en": "Contact Us",
+        "th": "ติดต่อเรา"
+      },
+      "metaLine": {
+        "ko": "디픽 (DPick) 운영팀 · 평일 기준 1~2일 이내 답변",
+        "en": "DPick team · Replies within 1–2 business days",
+        "th": "ทีม DPick · ตอบกลับภายใน 1–2 วันทำการ"
+      },
+      "blocks": [
+        {
+          "id": "contact-intro-p",
+          "type": "p",
+          "ko": "서비스 이용 중 불편한 점, 오류 제보, 수집 제외 요청, 광고·제휴 문의는 아래 이메일로 연락해 주세요. 확인 후 순차적으로 답변드립니다.",
+          "en": "For any inconvenience while using the Service, error reports, requests to exclude content from collection, or advertising and affiliate inquiries, please email us below. We will review your message and reply in order.",
+          "th": "หากพบปัญหาการใช้งาน แจ้งข้อผิดพลาด ขอไม่ให้รวบรวมเนื้อหา หรือสอบถามเรื่องโฆษณาและพันธมิตร โปรดติดต่อทางอีเมลด้านล่าง เราจะตรวจสอบและตอบกลับตามลำดับ"
+        },
+        {
+          "id": "contact-email-h2",
+          "type": "h2",
+          "ko": "이메일 문의",
+          "en": "Email",
+          "th": "ติดต่อทางอีเมล"
+        },
+        {
+          "id": "contact-email-button",
+          "type": "email-guard-button",
+          "ko": "이메일 보기 (보안문자 확인)",
+          "en": "View email (verify security code)",
+          "th": "ดูอีเมล (ยืนยันรหัสในภาพ)"
+        },
+        {
+          "id": "contact-email-hint",
+          "type": "note",
+          "ko": "스팸 수집을 막기 위해 보안문자를 확인한 뒤 이메일 주소를 표시합니다.",
+          "en": "To prevent spam harvesting, we show the email address after you verify the security code.",
+          "th": "เพื่อป้องกันการเก็บอีเมลโดยสแปม ระบบจะแสดงที่อยู่อีเมลหลังคุณยืนยันรหัสในภาพแล้ว"
+        },
+        {
+          "id": "contact-types-h2",
+          "type": "h2",
+          "ko": "문의 유형별 안내",
+          "en": "Inquiry types",
+          "th": "ประเภทเรื่องที่ติดต่อ"
+        },
+        {
+          "id": "contact-types-table",
+          "type": "table",
+          "headers": [
+            {
+              "ko": "유형",
+              "en": "Type",
+              "th": "ประเภท"
+            },
+            {
+              "ko": "안내",
+              "en": "How to inquire",
+              "th": "รายละเอียด"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "ko": "수집 제외 요청",
+                "en": "Request to exclude content",
+                "th": "ขอไม่ให้รวบรวมเนื้อหา"
+              },
+              {
+                "ko": "제목에 [수집 제외]를 붙여 매체명·게시판·URL을 알려주시면 확인 후 수집 소스에서 제외합니다.",
+                "en": "Put [Exclude] in the subject line and tell us the outlet name, board, and URL. We will review it and remove it from our collection sources.",
+                "th": "ใส่ [ขอไม่รวบรวม] ในหัวเรื่อง และแจ้งชื่อสื่อ กระดาน และ URL เราจะตรวจสอบแล้วนำออกจากแหล่งที่รวบรวม"
+              }
+            ],
+            [
+              {
+                "ko": "저작권·권리 침해",
+                "en": "Copyright or rights infringement",
+                "th": "ลิขสิทธิ์หรือการละเมิดสิทธิ"
+              },
+              {
+                "ko": "해당 원문 URL과 사유를 함께 보내주시면 신속히 검토·조치합니다. (디픽은 제목과 원문 링크만 표시합니다.)",
+                "en": "Send us the original URL and the reason, and we will review and act promptly. (DPick displays only titles and links to the original sources.)",
+                "th": "ส่ง URL ต้นฉบับและเหตุผลมาให้เรา เราจะตรวจสอบและดำเนินการโดยเร็ว (DPick แสดงเฉพาะชื่อเรื่องและลิงก์ต้นฉบับเท่านั้น)"
+              }
+            ],
+            [
+              {
+                "ko": "계산기 오류 제보",
+                "en": "Calculator error report",
+                "th": "แจ้งข้อผิดพลาดของเครื่องคำนวณ"
+              },
+              {
+                "ko": "계산기 이름과 입력값, 예상 결과를 적어주시면 검증 후 반영합니다.",
+                "en": "Tell us the calculator name, the values you entered, and the result you expected. We will verify and fix it.",
+                "th": "แจ้งชื่อเครื่องคำนวณ ข้อมูลที่กรอก และผลลัพธ์ที่คาดไว้ เราจะตรวจสอบและแก้ไขให้"
+              }
+            ],
+            [
+              {
+                "ko": "광고·제휴",
+                "en": "Advertising & affiliates",
+                "th": "โฆษณาและพันธมิตร"
+              },
+              {
+                "ko": "광고 상품명, 기간, 예산 범위를 함께 보내주세요.",
+                "en": "Please include the product name, period, and budget range.",
+                "th": "โปรดระบุชื่อสินค้า ระยะเวลา และงบประมาณที่จะใช้"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "contact-info-h2",
+          "type": "h2",
+          "ko": "운영 정보",
+          "en": "Operator information",
+          "th": "ข้อมูลผู้ให้บริการ"
+        },
+        {
+          "id": "contact-info-ul",
+          "type": "ul",
+          "items": [
+            {
+              "ko": "서비스명: 디픽 (DPick)",
+              "en": "Service: DPick",
+              "th": "ชื่อบริการ: DPick"
+            },
+            {
+              "ko": "사이트: https://dpick.pages.dev",
+              "en": "Website: https://dpick.pages.dev",
+              "th": "เว็บไซต์: https://dpick.pages.dev"
+            },
+            {
+              "ko": "주요 기능: 커뮤니티 인기글 큐레이션, 핫딜 레이더, AI 브리핑, 금융·생활 계산기 10종",
+              "en": "Key features: community curation, Hot Deal Radar, AI Briefing, 10 finance and everyday calculators",
+              "th": "ฟีเจอร์เด่น: คัดสรรโพสต์ชุมชน เรดาร์ดีลเด็ด สรุป AI เครื่องคำนวณการเงินและชีวิตประจำวัน 10 แบบ"
+            },
+            {
+              "ko": "개인정보 처리: 개인정보처리방침 · 이용 조건: 이용약관",
+              "en": "Privacy: Privacy Policy · Terms: Terms of Use",
+              "th": "การคุ้มครองข้อมูล: นโยบายความเป็นส่วนตัว · เงื่อนไข: ข้อกำหนดการใช้งาน"
+            }
+          ],
+          "inlineLinks": [
+            {
+              "href": "/privacy",
+              "ko": "개인정보처리방침",
+              "en": "Privacy Policy",
+              "th": "นโยบายความเป็นส่วนตัว"
+            },
+            {
+              "href": "/terms",
+              "ko": "이용약관",
+              "en": "Terms of Use",
+              "th": "ข้อกำหนดการใช้งาน"
+            }
+          ]
+        }
+      ]
+    },
+    "privacy": {
+      "path": "/privacy",
+      "canonical": "https://dpick.pages.dev/privacy",
+      "suggestedLocalizedPaths": {
+        "en": "/en/privacy",
+        "th": "/th/privacy"
+      },
+      "sourceHtml": "tmpwork/dpick-legal-work/live_privacy.html",
+      "sourceHtmlSha256": "a41a364270e5fcb463c94da3e89dbe58f176221a0c47a9c235509c015ea13cba",
+      "title": {
+        "ko": "개인정보처리방침 — 디픽 (DPick)",
+        "en": "Privacy Policy — DPick",
+        "th": "นโยบายความเป็นส่วนตัว — DPick"
+      },
+      "metaDescription": {
+        "ko": "디픽(DPick) 개인정보처리방침: 수집하는 정보, 쿠키·광고(AI AdSense, 쿠팡 파트너스), 보유 기간, 이용자 권리 안내.",
+        "en": "DPick Privacy Policy: information we collect, cookies and advertising (Google AdSense, Coupang Partners), retention periods, and your rights.",
+        "th": "นโยบายความเป็นส่วนตัวของ DPick: ข้อมูลที่เก็บรวบรวม คุกกี้และโฆษณา (Google AdSense, Coupang Partners) ระยะเวลาการเก็บรักษา และสิทธิของผู้ใช้"
+      },
+      "ogTitle": {
+        "ko": "개인정보처리방침 — 디픽 (DPick)",
+        "en": "Privacy Policy — DPick",
+        "th": "นโยบายความเป็นส่วนตัว — DPick"
+      },
+      "ogDescription": {
+        "ko": "디픽(DPick) 개인정보처리방침: 수집하는 정보, 쿠키·광고, 보유 기간, 이용자 권리 안내.",
+        "en": "DPick Privacy Policy: the information we collect, cookies and advertising, retention periods, and your rights.",
+        "th": "นโยบายความเป็นส่วนตัวของ DPick: ข้อมูลที่เก็บรวบรวม คุกกี้และโฆษณา ระยะเวลาการเก็บรักษา และสิทธิของผู้ใช้"
+      },
+      "h1": {
+        "ko": "개인정보처리방침",
+        "en": "Privacy Policy",
+        "th": "นโยบายความเป็นส่วนตัว"
+      },
+      "metaLine": {
+        "ko": "디픽 (DPick) · 시행일 2026년 12월 1일 · 최종 업데이트 2026년 12월 19일",
+        "en": "DPick · Effective December 1, 2026 · Last updated December 19, 2026",
+        "th": "DPick · มีผลตั้งแต่ 1 ธันวาคม 2026 · อัปเดตล่าสุด 19 ธันวาคม 2026"
+      },
+      "blocks": [
+        {
+          "id": "privacy-intro-p",
+          "type": "p",
+          "ko": "디픽(DPick, 이하 \"서비스\")은 이용자의 개인정보를 중요하게 생각하며, 「개인정보 보호법」 등 관련 법령을 준수합니다. 본 방침은 서비스가 어떤 정보를 어떻게 처리하는지 알려드립니다.",
+          "en": "DPick (the \"Service\") values your privacy and complies with applicable laws, including the Personal Information Protection Act of Korea. This policy explains what information the Service processes and how.",
+          "th": "DPick (ต่อไปนี้เรียกว่า \"บริการ\") ให้ความสำคัญกับข้อมูลส่วนบุคคลของผู้ใช้ และปฏิบัติตามกฎหมายที่เกี่ยวข้อง รวมถึงพระราชบัญญัติคุ้มครองข้อมูลส่วนบุคคลของเกาหลี นโยบายนี้อธิบายว่าบริการเก็บและใช้ข้อมูลอะไรบ้างและอย่างไร"
+        },
+        {
+          "id": "privacy-s1-h2",
+          "type": "h2",
+          "ko": "1. 수집하는 정보",
+          "en": "1. Information we collect",
+          "th": "1. ข้อมูลที่เก็บรวบรวม"
+        },
+        {
+          "id": "privacy-s1-p1",
+          "type": "p",
+          "ko": "디픽은 회원가입·로그인 기능이 없으며, 이름·주민등록번호·전화번호·주소 등 개인을 식별하는 정보를 직접 수집하지 않습니다.",
+          "en": "DPick has no sign-up or login, and does not directly collect information that identifies you, such as your name, resident registration number, phone number, or address.",
+          "th": "DPick ไม่มีระบบสมัครสมาชิกหรือล็อกอิน และไม่เก็บข้อมูลที่ระบุตัวตนได้ เช่น ชื่อ เลขทะเบียนราษฎร เบอร์โทรศัพท์ หรือที่อยู่ โดยตรง"
+        },
+        {
+          "id": "privacy-s1-table",
+          "type": "table",
+          "headers": [
+            {
+              "ko": "구분",
+              "en": "Type",
+              "th": "ประเภท"
+            },
+            {
+              "ko": "내용",
+              "en": "Details",
+              "th": "รายละเอียด"
+            },
+            {
+              "ko": "수집 방법",
+              "en": "How it is collected",
+              "th": "วิธีเก็บรวบรวม"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "ko": "자동 수집 정보",
+                "en": "Automatically collected",
+                "th": "ข้อมูลที่เก็บอัตโนมัติ"
+              },
+              {
+                "ko": "접속 IP, 브라우저·기기 정보, 방문 일시, 접속 기록, 쿠키",
+                "en": "IP address, browser and device information, visit time, access logs, cookies",
+                "th": "IP แอดเดรส ข้อมูลเบราว์เซอร์และอุปกรณ์ เวลาเข้าใช้งาน บันทึกการเข้าถึง คุกกี้"
+              },
+              {
+                "ko": "서비스 이용 과정에서 자동 생성",
+                "en": "Generated automatically while you use the Service",
+                "th": "สร้างขึ้นอัตโนมัติระหว่างการใช้งานบริการ"
+              }
+            ],
+            [
+              {
+                "ko": "이용자 설정 정보",
+                "en": "Your settings",
+                "th": "การตั้งค่าของผู้ใช้"
+              },
+              {
+                "ko": "다크 모드 설정, 간편 보기 설정, 북마크 목록",
+                "en": "Dark mode setting, simple view setting, bookmarks",
+                "th": "การตั้งค่าโหมดมืด การตั้งค่ามุมมองแบบเรียบง่าย รายการบุ๊กมาร์ก"
+              },
+              {
+                "ko": "이용자 브라우저의 localStorage에만 저장(서버 전송 없음)",
+                "en": "Stored only in localStorage in your browser (not sent to the server)",
+                "th": "เก็บไว้ใน localStorage ของเบราว์เซอร์คุณเท่านั้น (ไม่ส่งไปยังเซิร์ฟเวอร์)"
+              }
+            ],
+            [
+              {
+                "ko": "문의 정보",
+                "en": "Inquiry information",
+                "th": "ข้อมูลการติดต่อ"
+              },
+              {
+                "ko": "이메일 문의 시 발신자 이메일 주소와 문의 내용",
+                "en": "When you send an email inquiry, your email address and the content of your inquiry",
+                "th": "เมื่อติดต่อทางอีเมล ที่อยู่อีเมลผู้ส่งและเนื้อหาที่สอบถาม"
+              },
+              {
+                "ko": "이용자가 자발적으로 제공",
+                "en": "Provided voluntarily by you",
+                "th": "ผู้ใช้ให้ไว้เองโดยสมัครใจ"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "privacy-s1-p2",
+          "type": "p",
+          "ko": "북마크와 화면 설정은 이용자의 브라우저(localStorage)에만 저장되며 서버로 전송하거나 보관하지 않습니다. 브라우저 데이터를 삭제하면 함께 삭제됩니다.",
+          "en": "Bookmarks and display settings are stored only in your browser (localStorage) and are not sent to or kept on our servers. They are deleted when you clear your browser data.",
+          "th": "บุ๊กมาร์กและการตั้งค่าหน้าจอจะอยู่ในเบราว์เซอร์ของคุณ (localStorage) เท่านั้น เราไม่ส่งหรือเก็บไว้บนเซิร์ฟเวอร์ และจะถูกลบไปด้วยเมื่อคุณล้างข้อมูลเบราว์เซอร์"
+        },
+        {
+          "id": "privacy-s2-h2",
+          "type": "h2",
+          "ko": "2. 개인정보의 이용 목적",
+          "en": "2. How we use information",
+          "th": "2. วัตถุประสงค์ในการใช้ข้อมูล"
+        },
+        {
+          "id": "privacy-s2-ul",
+          "type": "ul",
+          "items": [
+            {
+              "ko": "서비스 제공·운영 및 이용 통계 분석을 통한 서비스 품질 개선",
+              "en": "Providing and operating the Service, and improving its quality through usage analytics",
+              "th": "ให้บริการและดูแลระบบ และปรับปรุงคุณภาพบริการด้วยการวิเคราะห์สถิติการใช้งาน"
+            },
+            {
+              "ko": "문의 응대 및 공지 전달",
+              "en": "Responding to inquiries and delivering notices",
+              "th": "ตอบกลับข้อสอบถามและส่งประกาศแจ้ง"
+            },
+            {
+              "ko": "광고·제휴 콘텐츠의 게재(이용자가 동의한 범위 또는 법령상 허용 범위)",
+              "en": "Showing advertising and affiliate content (within the scope you consent to or the law permits)",
+              "th": "แสดงโฆษณาและเนื้อหาพันธมิตร (ภายในขอบเขตที่คุณยินยอมหรือที่กฎหมายอนุญาต)"
+            },
+            {
+              "ko": "부정 이용 방지 및 보안 유지",
+              "en": "Preventing misuse and keeping the Service secure",
+              "th": "ป้องกันการใช้งานในทางที่ผิดและรักษาความปลอดภัย"
+            }
+          ]
+        },
+        {
+          "id": "privacy-s3-h2",
+          "type": "h2",
+          "ko": "3. 쿠키 및 유사 기술",
+          "en": "3. Cookies and similar technologies",
+          "th": "3. คุกกี้และเทคโนโลยีที่คล้ายคลึงกัน"
+        },
+        {
+          "id": "privacy-s3-p1",
+          "type": "p",
+          "ko": "서비스는 이용 편의(다크 모드, 간편 보기, 북마크)를 위해 브라우저의 localStorage를 사용합니다. 또한 향후 광고 게재를 위해 제3자(Google 등)가 쿠키를 사용할 수 있습니다.",
+          "en": "The Service uses your browser's localStorage for convenience features (dark mode, simple view, bookmarks). Third parties such as Google also use cookies to serve advertising.",
+          "th": "บริการใช้ localStorage ของเบราว์เซอร์เพื่อความสะดวกในการใช้งาน (โหมดมืด มุมมองแบบเรียบง่าย บุ๊กมาร์ก) นอกจากนี้ บุคคลที่สาม เช่น Google อาจใช้คุกกี้เพื่อแสดงโฆษณา"
+        },
+        {
+          "id": "privacy-s3-p2",
+          "type": "p",
+          "ko": "이용자는 브라우저 설정에서 쿠키 저장을 거부하거나 삭제할 수 있습니다. 다만 이 경우 일부 편의 기능(설정 저장, 북마크 유지)이 제한될 수 있습니다.",
+          "en": "You can refuse or delete cookies in your browser settings. In that case, some convenience features (saving settings and keeping bookmarks) may be limited.",
+          "th": "คุณสามารถปฏิเสธหรือลบคุกกี้ได้ในการตั้งค่าเบราว์เซอร์ แต่หากทำเช่นนั้น ฟีเจอร์อำนวยความสะดวกบางส่วน (การบันทึกการตั้งค่า การเก็บบุ๊กมาร์ก) อาจถูกจำกัด"
+        },
+        {
+          "id": "privacy-s4-h2",
+          "type": "h2",
+          "ko": "4. 제3자 서비스 및 광고",
+          "en": "4. Third-party services and advertising",
+          "th": "4. บริการของบุคคลที่สามและโฆษณา"
+        },
+        {
+          "id": "privacy-s4-ul",
+          "type": "ul",
+          "items": [
+            {
+              "ko": "Google AdSense: 서비스에 Google AdSense 광고가 게재될 수 있습니다. Google은 쿠키를 사용하여 이용자의 이전 방문 기록을 기반으로 광고를 표시할 수 있으며, 맞춤형 광고를 원하지 않으면 Google 광고 설정에서 거부할 수 있습니다. 자세한 내용은 Google 개인정보처리방침 및 광고 안내를 참고하세요.",
+              "en": "Google AdSense: The Service may show Google AdSense ads. Google may use cookies to show ads based on your previous visits, and you can opt out of personalized ads in Google Ad Settings. For details, see Google's Privacy Policy and advertising information.",
+              "th": "Google AdSense: บริการอาจแสดงโฆษณา Google AdSense Google อาจใช้คุกกี้เพื่อแสดงโฆษณาตามการเข้าชมก่อนหน้า และคุณสามารถปิดโฆษณาแบบปรับให้เข้ากับบุคคลได้ในการตั้งค่าโฆษณาของ Google ดูรายละเอียดได้ในนโยบายความเป็นส่วนตัวและข้อมูลโฆษณาของ Google"
+            },
+            {
+              "ko": "쿠팡 파트너스: 핫딜 탭의 일부 링크는 쿠팡 파트너스 활동의 일환으로, 이용자가 링크를 통해 구매하면 서비스 운영자가 일정액의 수수료를 제공받습니다. 이는 이용자에게 추가 비용을 발생시키지 않습니다.",
+              "en": "Coupang Partners: Some links in the Hot Deals tab are part of Coupang Partners activities. When you buy through a link, the Service operator receives a commission. This does not add any cost to you.",
+              "th": "Coupang Partners: ลิงก์บางส่วนในแท็บดีลเด็ดเป็นส่วนหนึ่งของกิจกรรม Coupang Partners หากคุณซื้อผ่านลิงก์ ผู้ดูแลบริการจะได้รับค่าคอมมิชชัน และไม่ทำให้คุณมีค่าใช้จ่ายเพิ่มขึ้น"
+            },
+            {
+              "ko": "호스팅: 서비스는 Cloudflare, Inc.의 정적 호스팅(Cloudflare Pages/Workers)을 이용하며, 접속 과정에서 Cloudflare가 보안·성능을 위해 접속 기록을 처리할 수 있습니다.",
+              "en": "Hosting: The Service uses static hosting from Cloudflare, Inc. (Cloudflare Pages/Workers). During connections, Cloudflare may process access logs for security and performance.",
+              "th": "โฮสติ้ง: บริการใช้โฮสติ้งแบบสแตติกของ Cloudflare, Inc. (Cloudflare Pages/Workers) และระหว่างการเข้าถึง Cloudflare อาจประมวลผลบันทึกการเชื่อมต่อเพื่อความปลอดภัยและประสิทธิภาพ"
+            }
+          ],
+          "inlineLinks": [
+            {
+              "href": "https://adssettings.google.com",
+              "ko": "Google 광고 설정",
+              "en": "Google Ad Settings",
+              "th": "การตั้งค่าโฆษณาของ Google"
+            },
+            {
+              "href": "https://policies.google.com/technologies/ads?hl=ko",
+              "hrefByLocale": {
+                "ko": "https://policies.google.com/technologies/ads?hl=ko",
+                "en": "https://policies.google.com/technologies/ads?hl=en",
+                "th": "https://policies.google.com/technologies/ads?hl=th"
+              },
+              "ko": "Google 개인정보처리방침 및 광고 안내",
+              "en": "Google's Privacy Policy and advertising information",
+              "th": "นโยบายความเป็นส่วนตัวและข้อมูลโฆษณาของ Google"
+            }
+          ]
+        },
+        {
+          "id": "privacy-affiliate-disclosure-required",
+          "type": "disclosure",
+          "required": true,
+          "status": "new-required-for-ko-source",
+          "note": "제3자 서비스 및 광고 섹션에 아고다·클룩·티켓스·아이랄로·쿠팡 파트너스·링크프라이스·애드픽 확정형 고지를 추가한다.",
+          "ko": "이 서비스에는 제휴 링크가 포함되어 있으며, 디픽은 제휴 파트너(아고다·클룩·티켓스·아이랄로·쿠팡 파트너스·링크프라이스·애드픽)를 통해 이루어진 구매에 대해 일정액의 수수료를 지급받습니다. 제휴 링크를 통한 구매로 이용자에게 추가 비용이 발생하지 않습니다.",
+          "en": "This service contains affiliate links. DPick receives a commission on purchases made through our affiliate partners — Agoda, Klook, Tiqets, Airalo, Coupang Partners, LinkPrice, and AdPick. Buying through these links does not add any cost to you.",
+          "th": "บริการนี้มีลิงก์พันธมิตรอยู่ และ DPick ได้รับค่าคอมมิชชันสำหรับการซื้อที่เกิดผ่านพันธมิตรของเรา ได้แก่ Agoda, Klook, Tiqets, Airalo, Coupang Partners, LinkPrice และ AdPick โดยการซื้อผ่านลิงก์พันธมิตรไม่ทำให้คุณต้องจ่ายเพิ่ม"
+        },
+        {
+          "id": "privacy-s5-h2",
+          "type": "h2",
+          "ko": "5. 개인정보의 보유 및 파기",
+          "en": "5. Retention and deletion",
+          "th": "5. การเก็บรักษาและการทำลายข้อมูล"
+        },
+        {
+          "id": "privacy-s5-ul",
+          "type": "ul",
+          "items": [
+            {
+              "ko": "문의 이메일 등 이용자가 제공한 정보는 문의 처리 완료 후 3년 이내(관련 법령에 보존 의무가 있는 경우 해당 기간) 파기합니다.",
+              "en": "Information you provide, such as inquiry emails, is deleted within 3 years after the inquiry is handled (or after the period required by law, if a retention duty applies).",
+              "th": "ข้อมูลที่คุณให้ไว้ เช่น อีเมลสอบถาม จะถูกลบภายใน 3 ปีหลังดำเนินการกับเรื่องนั้นเสร็จ (หรือตามระยะเวลาที่กฎหมายกำหนด หากมีหน้าที่ต้องเก็บรักษา)"
+            },
+            {
+              "ko": "자동 수집되는 접속 기록은 서비스 운영·보안 목적에 필요한 기간 동안 보관 후 지체 없이 파기합니다.",
+              "en": "Automatically collected access logs are kept only for the period needed to operate and secure the Service, then deleted without delay.",
+              "th": "บันทึกการเข้าถึงที่เก็บอัตโนมัติจะเก็บไว้เท่าที่จำเป็นต่อการดูแลและความปลอดภัยของบริการ แล้วทำลายโดยทันทีเมื่อครบกำหนด"
+            },
+            {
+              "ko": "파기 방법: 전자적 파일은 복구할 수 없는 방법으로 삭제합니다.",
+              "en": "Deletion method: Electronic files are deleted in a way that cannot be recovered.",
+              "th": "วิธีทำลาย: ไฟล์อิเล็กทรอนิกส์จะถูกลบด้วยวิธีการที่กู้คืนไม่ได้"
+            }
+          ]
+        },
+        {
+          "id": "privacy-s6-h2",
+          "type": "h2",
+          "ko": "6. 정보의 제3자 제공",
+          "en": "6. Sharing with third parties",
+          "th": "6. การเปิดเผยข้อมูลแก่บุคคลที่สาม"
+        },
+        {
+          "id": "privacy-s6-p",
+          "type": "p",
+          "ko": "서비스는 이용자의 개인정보를 제3자에게 판매하거나 제공하지 않습니다. 다만 이용자가 문의 등으로 자발적으로 제공한 정보는 문의 응대 목적으로만 사용하며, 법령에 따라 요구되는 경우를 제외하고 외부에 제공하지 않습니다.",
+          "en": "The Service does not sell or provide your personal information to third parties. Information you voluntarily provide, such as in an inquiry, is used only to respond to that inquiry and is not shared externally except where required by law.",
+          "th": "บริการไม่ขายหรือให้ข้อมูลส่วนบุคคลของคุณแก่บุคคลที่สาม ข้อมูลที่คุณให้ไว้เอง เช่น ในการสอบถาม จะใช้เพื่อตอบกลับเรื่องนั้นเท่านั้น และจะไม่เปิดเผยให้ภายนอก เว้นแต่กฎหมายกำหนด"
+        },
+        {
+          "id": "privacy-s7-h2",
+          "type": "h2",
+          "ko": "7. 이용자의 권리",
+          "en": "7. Your rights",
+          "th": "7. สิทธิของผู้ใช้"
+        },
+        {
+          "id": "privacy-s7-ul",
+          "type": "ul",
+          "items": [
+            {
+              "ko": "이용자는 언제든지 자신의 브라우저에 저장된 설정·북마크 데이터를 삭제할 수 있습니다.",
+              "en": "You can delete the settings and bookmark data stored in your browser at any time.",
+              "th": "คุณลบข้อมูลการตั้งค่าและบุ๊กมาร์กที่เก็บในเบราว์เซอร์ของคุณได้ทุกเมื่อ"
+            },
+            {
+              "ko": "문의를 통해 제공한 정보의 열람·정정·삭제를 요청할 수 있으며, 서비스는 지체 없이 조치합니다.",
+              "en": "You can request access to, correction of, or deletion of information you provided through an inquiry, and the Service will act without delay.",
+              "th": "คุณขอตรวจสอบ แก้ไข หรือลบข้อมูลที่ให้ไว้ผ่านการสอบถามได้ และบริการจะดำเนินการโดยไม่ล่าช้า"
+            },
+            {
+              "ko": "맞춤형 광고 수신을 원하지 않는 경우 위 Google 광고 설정에서 거부할 수 있습니다.",
+              "en": "If you do not want personalized ads, you can opt out in Google Ad Settings above.",
+              "th": "หากไม่ต้องการรับโฆษณาแบบปรับให้เข้ากับบุคคล คุณสามารถปฏิเสธได้ในการตั้งค่าโฆษณาของ Google ด้านบน"
+            }
+          ]
+        },
+        {
+          "id": "privacy-s8-h2",
+          "type": "h2",
+          "ko": "8. 개인정보 보호책임자 및 문의",
+          "en": "8. Privacy contact",
+          "th": "8. ผู้รับผิดชอบและช่องทางติดต่อเรื่องข้อมูลส่วนบุคคล"
+        },
+        {
+          "id": "privacy-s8-p",
+          "type": "p",
+          "ko": "개인정보 처리에 관한 문의·불만·권리 행사는 아래로 연락해 주세요.",
+          "en": "For questions, complaints, or to exercise your rights regarding personal information, contact us below.",
+          "th": "หากมีคำถาม ข้อร้องเรียน หรือต้องการใช้สิทธิเกี่ยวกับข้อมูลส่วนบุคคล โปรดติดต่อตามช่องทางด้านล่าง"
+        },
+        {
+          "id": "privacy-s8-ul",
+          "type": "ul",
+          "items": [
+            {
+              "ko": "운영: 디픽 (DPick)",
+              "en": "Operator: DPick",
+              "th": "ผู้ให้บริการ: DPick"
+            },
+            {
+              "ko": "이메일: 이메일 보기 (보안문자 확인)",
+              "en": "Email: View email (verify security code)",
+              "th": "อีเมล: ดูอีเมล (ยืนยันรหัสในภาพ)"
+            },
+            {
+              "ko": "문의 페이지: /contact",
+              "en": "Contact page: /contact",
+              "th": "หน้าติดต่อ: /contact"
+            }
+          ],
+          "inlineLinks": [
+            {
+              "href": "/contact",
+              "ko": "/contact",
+              "en": "/contact",
+              "th": "/contact"
+            }
+          ]
+        },
+        {
+          "id": "privacy-s9-h2",
+          "type": "h2",
+          "ko": "9. 방침의 변경",
+          "en": "9. Changes to this policy",
+          "th": "9. การเปลี่ยนแปลงนโยบาย"
+        },
+        {
+          "id": "privacy-s9-p",
+          "type": "p",
+          "ko": "본 방침은 법령·서비스 변경에 따라 개정될 수 있으며, 개정 시 서비스 내 공지 또는 본 페이지를 통해 시행일 7일 전부터 알립니다.",
+          "en": "This policy may be revised as laws or the Service change. We will announce revisions at least 7 days before they take effect through a notice in the Service or on this page.",
+          "th": "นโยบายนี้อาจปรับปรุงตามการเปลี่ยนแปลงของกฎหมายหรือบริการ และเมื่อปรับปรุง เราจะแจ้งผ่านประกาศในบริการหรือหน้านี้ล่วงหน้าอย่างน้อย 7 วันก่อนมีผลบังคับใช้"
+        },
+        {
+          "id": "privacy-s10-h2",
+          "type": "h2",
+          "ko": "10. 고지의 의무",
+          "en": "10. Notice",
+          "th": "10. การแจ้งให้ทราบ"
+        },
+        {
+          "id": "privacy-s10-p",
+          "type": "p",
+          "ko": "본 개인정보처리방침은 2026년 12월 1일부터 적용됩니다.",
+          "en": "This Privacy Policy applies from December 1, 2026.",
+          "th": "นโยบายความเป็นส่วนตัวฉบับนี้มีผลตั้งแต่ 1 ธันวาคม 2026"
+        }
+      ]
+    },
+    "terms": {
+      "path": "/terms",
+      "canonical": "https://dpick.pages.dev/terms",
+      "suggestedLocalizedPaths": {
+        "en": "/en/terms",
+        "th": "/th/terms"
+      },
+      "sourceHtml": "tmpwork/dpick-legal-work/live_terms.html",
+      "sourceHtmlSha256": "8ac2bbfc905b91da0630eebfa23d657610a40a66032224dcd2744edf34774bc3",
+      "title": {
+        "ko": "이용약관 — 디픽 (DPick)",
+        "en": "Terms of Use — DPick",
+        "th": "ข้อกำหนดการใช้งาน — DPick"
+      },
+      "metaDescription": {
+        "ko": "디픽(DPick) 서비스 이용약관: 서비스 내용, 이용자의 의무, 저작권, 면책, 약관의 변경.",
+        "en": "DPick Terms of Use: service description, user obligations, copyright, disclaimers, and changes to the terms.",
+        "th": "ข้อกำหนดการใช้งาน DPick: รายละเอียดบริการ หน้าที่ของผู้ใช้ ลิขสิทธิ์ ข้อจำกัดความรับผิด และการเปลี่ยนแปลงข้อกำหนด"
+      },
+      "ogTitle": {
+        "ko": "이용약관 — 디픽 (DPick)",
+        "en": "Terms of Use — DPick",
+        "th": "ข้อกำหนดการใช้งาน — DPick"
+      },
+      "ogDescription": {
+        "ko": "디픽(DPick) 서비스 이용약관: 서비스 내용, 이용자의 의무, 저작권, 면책, 약관의 변경.",
+        "en": "DPick Terms of Use: service description, user obligations, copyright, disclaimers, and changes.",
+        "th": "ข้อกำหนดการใช้งาน DPick: รายละเอียดบริการ หน้าที่ของผู้ใช้ ลิขสิทธิ์ ข้อจำกัดความรับผิด และการเปลี่ยนแปลงข้อกำหนด"
+      },
+      "h1": {
+        "ko": "이용약관",
+        "en": "Terms of Use",
+        "th": "ข้อกำหนดการใช้งาน"
+      },
+      "metaLine": {
+        "ko": "디픽 (DPick) · 시행일 2026년 12월 1일 · 최종 업데이트 2026년 12월 19일",
+        "en": "DPick · Effective December 1, 2026 · Last updated December 19, 2026",
+        "th": "DPick · มีผลตั้งแต่ 1 ธันวาคม 2026 · อัปเดตล่าสุด 19 ธันวาคม 2026"
+      },
+      "blocks": [
+        {
+          "id": "terms-a1-h2",
+          "type": "h2",
+          "ko": "제1조 (목적)",
+          "en": "Article 1 (Purpose)",
+          "th": "ข้อ 1 (วัตถุประสงค์)"
+        },
+        {
+          "id": "terms-a1-p",
+          "type": "p",
+          "ko": "본 약관은 디픽(DPick, 이하 \"서비스\")이 제공하는 종합 커뮤니티 큐레이션, AI 브리핑, 금융·생활 계산기 등 모든 서비스의 이용 조건과 절차, 이용자와 서비스의 권리·의무를 규정합니다.",
+          "en": "These Terms set out the conditions and procedures for using all services provided by DPick (the \"Service\"), including community curation, AI Briefing, and finance and everyday calculators, and the rights and obligations of users and the Service.",
+          "th": "ข้อกำหนดนี้กำหนดเงื่อนไขและขั้นตอนการใช้บริการทั้งหมดของ DPick (ต่อไปนี้เรียกว่า \"บริการ\") รวมถึงการคัดสรรเนื้อหาชุมชน สรุป AI และเครื่องคำนวณการเงินและชีวิตประจำวัน ตลอดจนสิทธิและหน้าที่ของผู้ใช้และผู้ให้บริการ"
+        },
+        {
+          "id": "terms-a2-h2",
+          "type": "h2",
+          "ko": "제2조 (서비스의 내용)",
+          "en": "Article 2 (Service)",
+          "th": "ข้อ 2 (รายละเอียดบริการ)"
+        },
+        {
+          "id": "terms-a2-ol",
+          "type": "ol",
+          "items": [
+            {
+              "ko": "서비스는 공개된 커뮤니티·언론·매체의 공개 피드에서 제목·출처·시각·원문 링크만을 수집해 보여주는 큐레이션 서비스입니다.",
+              "en": "The Service is a curation service that collects and displays only the title, source, time, and original link from public feeds of open communities, press, and media.",
+              "th": "บริการเป็นบริการคัดสรรเนื้อหาที่รวบรวมและแสดงเฉพาะชื่อเรื่อง แหล่งที่มา เวลา และลิงก์ต้นฉบับ จากฟีดสาธารณะของชุมชน สื่อมวลชน และสำนักข่าวที่เปิดเผย"
+            },
+            {
+              "ko": "서비스는 수집된 데이터를 바탕으로 자동 생성되는 요약 정보(AI 브리핑)와 금융·생활 계산기 등을 제공합니다.",
+              "en": "The Service provides automatically generated summaries (AI Briefing) based on collected data, as well as finance and everyday calculators.",
+              "th": "บริการให้ข้อมูลสรุปที่สร้างอัตโนมัติ (สรุป AI) จากข้อมูลที่รวบรวม รวมถึงเครื่องคำนวณการเงินและชีวิตประจำวัน"
+            },
+            {
+              "ko": "서비스는 회원가입 없이 누구나 무료로 이용할 수 있습니다.",
+              "en": "Anyone can use the Service free of charge without signing up.",
+              "th": "ทุกคนใช้บริการได้ฟรีโดยไม่ต้องสมัครสมาชิก"
+            }
+          ]
+        },
+        {
+          "id": "terms-a3-h2",
+          "type": "h2",
+          "ko": "제3조 (서비스 이용)",
+          "en": "Article 3 (Using the Service)",
+          "th": "ข้อ 3 (การใช้บริการ)"
+        },
+        {
+          "id": "terms-a3-ol",
+          "type": "ol",
+          "items": [
+            {
+              "ko": "이용자는 서비스를 자유롭게 열람하고, 원문 링크를 통해 해당 원문 사이트로 이동할 수 있습니다.",
+              "en": "You may browse the Service freely and follow original links to the source sites.",
+              "th": "คุณสามารถเรียกดูบริการได้อย่างอิสระ และไปยังเว็บไซต์ต้นฉบับผ่านลิงก์ต้นฉบับได้"
+            },
+            {
+              "ko": "이용자는 북마크·화면 설정 등을 자신의 브라우저에 저장할 수 있습니다.",
+              "en": "You may save bookmarks and display settings in your own browser.",
+              "th": "คุณสามารถบันทึกบุ๊กมาร์กและการตั้งค่าหน้าจอไว้ในเบราว์เซอร์ของคุณได้"
+            },
+            {
+              "ko": "서비스는 운영상·기술상 필요에 따라 일부 기능을 변경·중단할 수 있으며, 정기 점검·시스템 장애·통신 장애 등으로 서비스가 일시 중단될 수 있습니다.",
+              "en": "The Service may change or discontinue some features as needed for operation or technical reasons, and may be temporarily unavailable due to scheduled maintenance, system failures, or network issues.",
+              "th": "บริการอาจเปลี่ยนแปลงหรือหยุดให้บริการบางฟีเจอร์ตามความจำเป็นด้านการดำเนินงานหรือด้านเทคนิค และอาจหยุดให้บริการชั่วคราวเนื่องจากงานบำรุงรักษาตามกำหนด ระบบขัดข้อง หรือเครือข่ายขัดข้อง"
+            }
+          ]
+        },
+        {
+          "id": "terms-a4-h2",
+          "type": "h2",
+          "ko": "제4조 (이용자의 의무 및 금지행위)",
+          "en": "Article 4 (User obligations and prohibited conduct)",
+          "th": "ข้อ 4 (หน้าที่ของผู้ใช้และการกระทำที่ห้าม)"
+        },
+        {
+          "id": "terms-a4-p",
+          "type": "p",
+          "ko": "이용자는 다음 행위를 해서는 안 됩니다.",
+          "en": "You must not do any of the following.",
+          "th": "คุณต้องไม่กระทำการดังต่อไปนี้"
+        },
+        {
+          "id": "terms-a4-ul",
+          "type": "ul",
+          "items": [
+            {
+              "ko": "서비스의 정상적인 운영을 방해하는 행위(과도한 요청, 자동화된 대량 수집·복제 등)",
+              "en": "Interfering with the normal operation of the Service (excessive requests, automated mass collection or copying, etc.)",
+              "th": "รบกวนการทำงานปกติของบริการ (เช่น ส่งคำขอมากเกินไป เก็บหรือคัดลอกข้อมูลจำนวนมากโดยอัตโนมัติ)"
+            },
+            {
+              "ko": "서비스가 표시하는 원문 링크 외의 방법으로 수집 데이터를 무단 복제·재배포하는 행위",
+              "en": "Copying or redistributing collected data without permission by any means other than the original links shown by the Service",
+              "th": "คัดลอกหรือเผยแพร่ข้อมูลที่รวบรวมไว้ซ้ำโดยไม่ได้รับอนุญาต ด้วยวิธีอื่นนอกเหนือจากลิงก์ต้นฉบับที่บริการแสดง"
+            },
+            {
+              "ko": "타인의 권리(저작권, 명예, 개인정보 등)를 침해하는 행위",
+              "en": "Infringing the rights of others (copyright, reputation, personal information, etc.)",
+              "th": "ละเมิดสิทธิของผู้อื่น (ลิขสิทธิ์ ชื่อเสียง ข้อมูลส่วนบุคคล ฯลฯ)"
+            },
+            {
+              "ko": "관련 법령에 위반되는 행위",
+              "en": "Violating applicable laws and regulations",
+              "th": "การกระทำที่ขัดต่อกฎหมายที่เกี่ยวข้อง"
+            }
+          ]
+        },
+        {
+          "id": "terms-a5-h2",
+          "type": "h2",
+          "ko": "제5조 (저작권 및 원문 권리)",
+          "en": "Article 5 (Copyright and source rights)",
+          "th": "ข้อ 5 (ลิขสิทธิ์และสิทธิในต้นฉบับ)"
+        },
+        {
+          "id": "terms-a5-ol",
+          "type": "ol",
+          "items": [
+            {
+              "ko": "서비스가 수집·표시하는 게시글·기사의 본문과 이미지에 대한 저작권은 원작성자 및 원문 매체에 있습니다.",
+              "en": "Copyright in the body and images of posts and articles collected and displayed by the Service belongs to the original authors and outlets.",
+              "th": "ลิขสิทธิ์ในเนื้อหาและรูปภาพของโพสต์และบทความที่บริการรวบรวมและแสดงเป็นของผู้เขียนต้นฉบับและสื่อต้นฉบับ"
+            },
+            {
+              "ko": "서비스는 제목·출처·시각·키워드 태그·원문 링크만을 표시하며, 본문과 이미지를 복제하지 않습니다.",
+              "en": "The Service displays only the title, source, time, keyword tags, and original link, and does not copy article bodies or images.",
+              "th": "บริการแสดงเฉพาะชื่อเรื่อง แหล่งที่มา เวลา แท็กคำค้น และลิงก์ต้นฉบับ และไม่คัดลอกเนื้อหาหรือรูปภาพ"
+            },
+            {
+              "ko": "서비스의 디자인, 편집 구성, 계산기 로직 및 자체 제작 콘텐츠에 대한 저작권은 서비스 운영자에게 있습니다.",
+              "en": "Copyright in the Service's design, editorial layout, calculator logic, and original content belongs to the Service operator.",
+              "th": "ลิขสิทธิ์ในงานออกแบบ การจัดวางเนื้อหา ตรรกะของเครื่องคำนวณ และเนื้อหาที่ผลิตเองของบริการเป็นของผู้ให้บริการ"
+            },
+            {
+              "ko": "권리자는 문의하기를 통해 수집·표시 중단을 요청할 수 있으며, 서비스는 확인 후 신속하게 조치합니다.",
+              "en": "Rights holders may request that collection and display stop through Contact, and the Service will check and act promptly.",
+              "th": "เจ้าของสิทธิ์สามารถขอให้หยุดรวบรวมและแสดงเนื้อหาผ่านหน้าติดต่อเราได้ และบริการจะตรวจสอบและดำเนินการโดยเร็ว"
+            }
+          ],
+          "inlineLinks": [
+            {
+              "href": "/contact",
+              "ko": "문의하기",
+              "en": "Contact",
+              "th": "ติดต่อเรา"
+            }
+          ]
+        },
+        {
+          "id": "terms-a6-h2",
+          "type": "h2",
+          "ko": "제6조 (정보의 정확성 및 면책)",
+          "en": "Article 6 (Accuracy and disclaimer)",
+          "th": "ข้อ 6 (ความถูกต้องของข้อมูลและข้อจำกัดความรับผิด)"
+        },
+        {
+          "id": "terms-a6-ol",
+          "type": "ol",
+          "items": [
+            {
+              "ko": "서비스가 제공하는 제목·요약·키워드·계산 결과는 참고용 정보이며, 서비스는 그 정확성·완전성·최신성을 보장하지 않습니다.",
+              "en": "The titles, summaries, keywords, and calculation results provided by the Service are for reference, and the Service does not guarantee their accuracy, completeness, or currency.",
+              "th": "ชื่อเรื่อง บทสรุป คำค้น และผลการคำนวณที่บริการให้เป็นข้อมูลอ้างอิง และบริการไม่รับประกันความถูกต้อง ครบถ้วน หรือเป็นปัจจุบัน"
+            },
+            {
+              "ko": "AI 브리핑은 수집된 제목과 키워드 통계를 규칙에 따라 자동 요약한 것으로, 원문의 내용과 다를 수 있습니다. 사실관계는 반드시 원문에서 확인해야 합니다.",
+              "en": "The AI Briefing is an automatic summary of collected titles and keyword statistics generated by rules, and may differ from the original content. Always verify facts at the original source.",
+              "th": "สรุป AI เกิดจากการสรุปชื่อเรื่องและสถิติคำค้นที่รวบรวมโดยอัตโนมัติตามกฎ อาจแตกต่างจากเนื้อหาต้นฉบับ โปรดตรวจสอบข้อเท็จจริงจากต้นฉบับทุกครั้ง"
+            },
+            {
+              "ko": "금융·생활 계산기의 결과는 입력값과 공개된 법령·요율을 기준으로 한 추정치이며, 투자·법률·세무·부동산 등 전문적인 자문이 아닙니다. 서비스는 계산 결과를 신뢰하여 행한 결정으로 인한 손해에 대해 책임을 지지 않습니다.",
+              "en": "Calculator results are estimates based on your inputs and published laws and rates, and are not professional advice on investment, legal, tax, or real estate matters. The Service is not liable for losses from decisions made in reliance on the results.",
+              "th": "ผลจากเครื่องคำนวณการเงินและชีวิตประจำวันเป็นค่าประมาณจากข้อมูลที่คุณกรอกและกฎหมาย/อัตราที่ประกาศใช้จริง ไม่ใช่คำปรึกษาเฉพาะทางด้านการลงทุน กฎหมาย ภาษี หรืออสังหาริมทรัพย์ บริการไม่รับผิดชอบต่อความเสียหายจากการตัดสินใจโดยอาศัยผลการคำนวณ"
+            },
+            {
+              "ko": "서비스는 외부 원문 사이트의 콘텐츠·이용 가능 여부·보안에 대해 책임을 지지 않습니다.",
+              "en": "The Service is not responsible for the content, availability, or security of external source sites.",
+              "th": "บริการไม่รับผิดชอบต่อเนื้อหา ความพร้อมใช้งาน หรือความปลอดภัยของเว็บไซต์ต้นฉบับภายนอก"
+            }
+          ]
+        },
+        {
+          "id": "terms-a7-h2",
+          "type": "h2",
+          "ko": "제7조 (광고 및 제휴)",
+          "en": "Article 7 (Advertising and affiliates)",
+          "th": "ข้อ 7 (โฆษณาและพันธมิตร)"
+        },
+        {
+          "id": "terms-a7-ol",
+          "type": "ol",
+          "items": [
+            {
+              "ko": "서비스는 운영을 위해 Google AdSense 등 제3자 광고를 게재할 수 있습니다.",
+              "en": "The Service may display third-party ads, such as Google AdSense, to support its operation.",
+              "th": "บริการอาจแสดงโฆษณาของบุคคลที่สาม เช่น Google AdSense เพื่อสนับสนุนการดำเนินงาน"
+            },
+            {
+              "ko": "서비스의 일부 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. 해당 영역에는 이를 표시합니다.",
+              "en": "Some links on the Service are part of Coupang Partners activities, and we receive a commission from them. These areas are labeled accordingly.",
+              "th": "ลิงก์บางส่วนในบริการเป็นส่วนหนึ่งของกิจกรรม Coupang Partners และเราได้รับค่าคอมมิชชันตามกิจกรรมนั้น พื้นที่ดังกล่าวจะระบุไว้ให้ทราบ"
+            },
+            {
+              "ko": "광고·제휴 링크를 통한 거래는 이용자와 해당 사업자 간에 이루어지며, 서비스는 거래의 당사자가 아닙니다.",
+              "en": "Transactions through ads or affiliate links take place between you and the relevant business, and the Service is not a party to the transaction.",
+              "th": "ธุรกรรมผ่านโฆษณาหรือลิงก์พันธมิตรเกิดขึ้นระหว่างคุณกับผู้ประกอบการรายนั้น และบริการไม่ได้เป็นคู่สัญญาในการซื้อขาย"
+            }
+          ]
+        },
+        {
+          "id": "terms-affiliate-disclosure-required",
+          "type": "disclosure",
+          "required": true,
+          "status": "new-required-for-ko-source",
+          "note": "제7조 (광고 및 제휴)에 아고다·클룩·티켓스·아이랄로·쿠팡 파트너스·링크프라이스·애드픽 확정형 고지를 추가한다.",
+          "ko": "이 서비스에는 제휴 링크가 포함되어 있으며, 디픽은 제휴 파트너(아고다·클룩·티켓스·아이랄로·쿠팡 파트너스·링크프라이스·애드픽)를 통해 이루어진 구매에 대해 일정액의 수수료를 지급받습니다. 제휴 링크를 통한 구매로 이용자에게 추가 비용이 발생하지 않습니다.",
+          "en": "This service contains affiliate links. DPick receives a commission on purchases made through our affiliate partners — Agoda, Klook, Tiqets, Airalo, Coupang Partners, LinkPrice, and AdPick. Buying through these links does not add any cost to you.",
+          "th": "บริการนี้มีลิงก์พันธมิตรอยู่ และ DPick ได้รับค่าคอมมิชชันสำหรับการซื้อที่เกิดผ่านพันธมิตรของเรา ได้แก่ Agoda, Klook, Tiqets, Airalo, Coupang Partners, LinkPrice และ AdPick โดยการซื้อผ่านลิงก์พันธมิตรไม่ทำให้คุณต้องจ่ายเพิ่ม"
+        },
+        {
+          "id": "terms-a8-h2",
+          "type": "h2",
+          "ko": "제8조 (개인정보 보호)",
+          "en": "Article 8 (Privacy)",
+          "th": "ข้อ 8 (การคุ้มครองข้อมูลส่วนบุคคล)"
+        },
+        {
+          "id": "terms-a8-p",
+          "type": "p",
+          "ko": "서비스의 개인정보 처리에 관한 사항은 개인정보처리방침에서 정합니다.",
+          "en": "Matters concerning the Service's processing of personal information are set out in the Privacy Policy.",
+          "th": "รายละเอียดเกี่ยวกับการประมวลผลข้อมูลส่วนบุคคลของบริการกำหนดไว้ในนโยบายความเป็นส่วนตัว",
+          "inlineLinks": [
+            {
+              "href": "/privacy",
+              "ko": "개인정보처리방침",
+              "en": "Privacy Policy",
+              "th": "นโยบายความเป็นส่วนตัว"
+            }
+          ]
+        },
+        {
+          "id": "terms-a9-h2",
+          "type": "h2",
+          "ko": "제9조 (약관의 변경)",
+          "en": "Article 9 (Changes to the Terms)",
+          "th": "ข้อ 9 (การเปลี่ยนแปลงข้อกำหนด)"
+        },
+        {
+          "id": "terms-a9-p",
+          "type": "p",
+          "ko": "서비스는 필요한 경우 본 약관을 변경할 수 있으며, 변경 시 시행일 7일 전부터 서비스 내 공지 또는 본 페이지를 통해 알립니다. 변경된 약관은 공지된 시행일부터 효력이 발생합니다.",
+          "en": "The Service may change these Terms when necessary. We will announce changes at least 7 days before the effective date through a notice in the Service or on this page. The revised Terms take effect on the announced date.",
+          "th": "บริการอาจเปลี่ยนแปลงข้อกำหนดนี้เมื่อจำเป็น โดยจะแจ้งล่วงหน้าอย่างน้อย 7 วันก่อนวันมีผลบังคับใช้ผ่านประกาศในบริการหรือหน้านี้ ข้อกำหนดที่แก้ไขแล้วมีผลตั้งแต่วันมีผลบังคับใช้ที่ประกาศไว้"
+        },
+        {
+          "id": "terms-a10-h2",
+          "type": "h2",
+          "ko": "제10조 (문의처)",
+          "en": "Article 10 (Contact)",
+          "th": "ข้อ 10 (ช่องทางติดต่อ)"
+        },
+        {
+          "id": "terms-a10-p",
+          "type": "p",
+          "ko": "서비스 이용·저작권·수집 제외 등에 관한 문의는 이메일 보기 (보안문자 확인) 또는 문의하기로 연락해 주세요.",
+          "en": "For inquiries about using the Service, copyright, or exclusion from collection, please contact us via View email (verify security code) or Contact.",
+          "th": "หากมีคำถามเกี่ยวกับการใช้บริการ ลิขสิทธิ์ หรือการขอไม่ให้รวบรวมเนื้อหา โปรดติดต่อเราผ่าน ดูอีเมล (ยืนยันรหัสในภาพ) หรือหน้าติดต่อเรา",
+          "inlineLinks": [
+            {
+              "href": "/contact",
+              "ko": "문의하기",
+              "en": "Contact",
+              "th": "ติดต่อเรา"
+            }
+          ]
+        },
+        {
+          "id": "terms-a11-h2",
+          "type": "h2",
+          "ko": "제11조 (준거법 및 분쟁 해결)",
+          "en": "Article 11 (Governing law and dispute resolution)",
+          "th": "ข้อ 11 (กฎหมายที่ใช้บังคับและการระงับข้อพิพาท)"
+        },
+        {
+          "id": "terms-a11-p",
+          "type": "p",
+          "ko": "본 약관은 대한민국 법령에 따라 해석·적용되며, 서비스와 이용자 간 분쟁은 관련 법령에 따른 관할 법원에서 해결합니다.",
+          "en": "These Terms are governed by and construed under the laws of the Republic of Korea, and disputes between the Service and users will be resolved in the competent court under applicable law.",
+          "th": "ข้อกำหนดนี้ตีความและบังคับใช้ตามกฎหมายของสาธารณรัฐเกาหลี และข้อพิพาทระหว่างบริการกับผู้ใช้จะได้รับการแก้ไขในศาลที่มีเขตอำนาจตามกฎหมายที่เกี่ยวข้อง"
+        }
+      ]
+    }
+  },
+  "notes": [
+    "KO 라이브 /about 메타·privacy 메타에 \"AI AdSense\" 오타가 있다(프라이버시 meta description). EN/TH 번역은 Google AdSense로 바로잡았다. KO 메타도 같은 수정을 권장.",
+    "KO 라이브 /about \"광고 및 제휴 안내\"는 Google AdSense·쿠팡 파트너스만 명시한다. EN/TH에는 7개 제휴사 전부를 확정형으로 포함한 about-affiliate-disclosure-required 블록을 두었다(QW-03).",
+    "una round9 QW-04(GA4·Cloudflare Web Analytics 고지)는 계측 토큰 활성화 시 /privacy에 수집 항목을 추가하라는 권고다. 본 번역 JSON은 현재 라이브 KO 원문을 그대로 옮겼고, GA4 관련 문장은 넣지 않았다(원문에 없음).",
+    "EN/TH 페이지 경로(/en/about 등)는 round14 §2-6 제안 경로다. 실제 배포 전 사이트 라우팅 규칙에 맞춰 조정한다.",
+    "이메일 주소는 원문과 마찬가지로 평문을 두지 않는다. email-guard.js 버튼 라벨만 번역하고 주소는 클라이언트에서 보안문자 확인 후 표시한다."
+  ],
+  "validation": {
+    "allLocalizedFieldsFilled": true,
+    "missingFields": [],
+    "blockCounts": {
+      "about": 16,
+      "contact": 8,
+      "privacy": 26,
+      "terms": 24
+    },
+    "thaiBahtCount": 0,
+    "thaiWonCount": 0,
+    "thaiKRWCount": 0,
+    "thaiCjkKoreanOrCyrillicStrings": 0,
+    "disclosureConditionalHits": 0,
+    "disclosureConditionalDetails": [],
+    "affiliateConditionalPhrasesAllEnTh": [],
+    "requiredPartnerNamesInCanonicalEn": {
+      "agoda": true,
+      "klook": true,
+      "tiqets": true,
+      "airalo": true,
+      "coupang": true,
+      "linkprice": true,
+      "adpick": true
+    },
+    "requiredPartnerNamesInCanonicalTh": {
+      "agoda": true,
+      "klook": true,
+      "tiqets": true,
+      "airalo": true,
+      "coupang": true,
+      "linkprice": true,
+      "adpick": true
+    },
+    "requiredPartnersAllPresent": true
+  }
+}
