@@ -1,0 +1,764 @@
+{
+  "schema": "dpick-error-fallback-copy/v1",
+  "kind": "error-fallback-copy",
+  "version": "1.0",
+  "generatedAt": "2026-12-20T16:15:00Z",
+  "generatedAtKst": "2026-12-21 01:16 KST",
+  "asOfDate": "2026-12-21",
+  "site": "https://dpick.pages.dev",
+  "author": "una (@una78) 요청 · DPick 정리",
+  "locales": [
+    "ko",
+    "en",
+    "th"
+  ],
+  "localeOrder": [
+    "ko",
+    "en",
+    "th"
+  ],
+  "purpose": "디픽의 404(Not Found), 500/503(서버·API 오류), 오프라인·네트워크 지연, 번역 폴백(태국어/영어 번역 없음) 상황에서 쓰는 KO/TH/EN 마이크로카피와 인기 복구 동선 버튼 4종(쇼핑랭킹100·핫딜 레이더·금융 계산기 허브·홈), 구현·접근성·SEO 규칙.",
+  "targetStates": [
+    "404 Not Found",
+    "500 / 503 API error",
+    "offline / slow network",
+    "translation fallback"
+  ],
+  "toneRules": {
+    "principle": "상황을 1문장으로 담백하게 알리고, 다음 행동 1개를 버튼으로 제시한다. 탓하거나 겁주지 않고, 해결됐다고 거짓말하지 않는다.",
+    "do": [
+      "무슨 일이 일어났는지 쉬운 말로 먼저 말한다 (예: \"페이지를 찾을 수 없어요\").",
+      "사용자가 할 수 있는 일을 구체적으로 준다 (다시 시도, 연결 확인, 홈으로).",
+      "보고 있던 화면의 주소·입력값을 유지하고 다시 시도할 수 있게 한다.",
+      "기술 용어는 꼭 필요할 때만 괄호·보조줄로 둔다 (예: \"오류 코드 500\").",
+      "태국어는 정중하고 부드러운 일상체(ค่ะ/ครับ)로, 영어는 짧고 명료하게 쓴다."
+    ],
+    "dont": [
+      "사용자 입력이나 기기 탓을 하지 않는다 (\"잘못 입력하셨습니다\" 금지).",
+      "\"잠시만 기다려 주세요\"만 띄워 두거나 무한 로딩·자동 새로고침을 반복하지 않는다.",
+      "내부 스택트레이스·서버 주소·DB 오류 문구를 그대로 노출하지 않는다.",
+      "\"곧 복구됩니다\"처럼 확인하지 못한 시간 약속을 하지 않는다.",
+      "번역이 없는 페이지를 다른 언어로 조용히 바꿔치기하거나 홈으로 강제 이동하지 않는다.",
+      "오류 화면에 광고·제휴 링크를 섞지 않는다 (복구 동선만)."
+    ]
+  },
+  "sharedUi": {
+    "statusBadge": {
+      "ko": "디픽 안내",
+      "en": "DPick notice",
+      "th": "ประกาศจาก DPick"
+    },
+    "retryLabel": {
+      "ko": "다시 시도",
+      "en": "Try again",
+      "th": "ลองอีกครั้ง"
+    },
+    "homeLabel": {
+      "ko": "홈으로 가기",
+      "en": "Go to home",
+      "th": "กลับหน้าแรก"
+    },
+    "backLabel": {
+      "ko": "이전 화면으로",
+      "en": "Go back",
+      "th": "ย้อนกลับ"
+    },
+    "searchPlaceholder": {
+      "ko": "찾는 글·상품·계산기 검색",
+      "en": "Search articles, products, calculators",
+      "th": "ค้นหาบทความ สินค้า เครื่องคำนวณ"
+    },
+    "searchSubmit": {
+      "ko": "검색",
+      "en": "Search",
+      "th": "ค้นหา"
+    },
+    "searchNoResult": {
+      "ko": "검색 결과가 없어요. 다른 키워드로 다시 찾거나 아래 인기 화면으로 이동해 보세요.",
+      "en": "No results. Try another keyword or open one of the popular screens below.",
+      "th": "ไม่พบผลลัพธ์ ลองใช้คำอื่น หรือเลือกหน้าที่นิยมด้านล่าง"
+    },
+    "autoRetryHint": {
+      "ko": "연결되면 자동으로 다시 불러 옵니다.",
+      "en": "We will reload automatically when the connection returns.",
+      "th": "เมื่อเชื่อมต่อได้ ระบบจะโหลดใหม่อัตโนมัติ"
+    },
+    "errorCodeLabel": {
+      "ko": "오류 코드",
+      "en": "Error code",
+      "th": "รหัสข้อผิดพลาด"
+    },
+    "supportLink": {
+      "ko": "문의하기",
+      "en": "Contact us",
+      "th": "ติดต่อเรา"
+    },
+    "supportHref": "/contact",
+    "technicalDetailsToggle": {
+      "ko": "기술 정보 보기",
+      "en": "Show technical details",
+      "th": "ดูข้อมูลทางเทคนิค"
+    }
+  },
+  "states": [
+    {
+      "id": "not-found-404",
+      "order": 1,
+      "kind": "404",
+      "httpStatus": 404,
+      "icon": "i-compass",
+      "eyebrow": {
+        "ko": "404 · 페이지를 찾을 수 없어요",
+        "en": "404 · Page not found",
+        "th": "404 · ไม่พบหน้านี้"
+      },
+      "title": {
+        "ko": "이 주소의 페이지는 없거나 옮겨졌어요",
+        "en": "This page is gone or has moved",
+        "th": "หน้านี้ไม่มีอยู่หรือถูกย้ายไปแล้ว"
+      },
+      "body": {
+        "ko": "주소가 바뀌었거나 지난 글이 정리되었을 수 있어요. 당황하지 말고, 아래에서 지금 인기 있는 화면으로 바로 이동하거나 검색해 보세요.",
+        "en": "The link may have changed or the article may have been removed. Search, or jump straight to a popular screen below.",
+        "th": "ลิงก์อาจเปลี่ยนไปแล้วหรือบทความถูกนำออกไป ลองค้นหา หรือไปยังหน้าที่นิยมด้านล่างได้เลย"
+      },
+      "primaryAction": {
+        "label": {
+          "ko": "홈으로 가기",
+          "en": "Go to home",
+          "th": "กลับหน้าแรก"
+        },
+        "href": "/",
+        "icon": "i-home"
+      },
+      "secondaryAction": {
+        "label": {
+          "ko": "쇼핑랭킹100 보기",
+          "en": "See Shopping Ranking 100",
+          "th": "ดูอันดับช้อปปิ้ง 100"
+        },
+        "href": "/#ranking",
+        "icon": "i-basket"
+      },
+      "tips": {
+        "title": {
+          "ko": "이런 경우에 이 화면이 보여요",
+          "en": "Why you may see this page",
+          "th": "สาเหตุที่อาจเจอหน้านี้"
+        },
+        "items": [
+          {
+            "ko": "주소를 직접 입력하다가 글자가 바뀐 경우",
+            "en": "A typo when typing the address",
+            "th": "พิมพ์ที่อยู่ผิดหนึ่งตัวอักษร"
+          },
+          {
+            "ko": "오래된 링크를 눌렀는데 그 글이 만료·삭제된 경우",
+            "en": "An old link to an article that expired or was removed",
+            "th": "ลิงก์เก่าที่บทความหมดอายุหรือถูกลบ"
+          },
+          {
+            "ko": "딜·이슈처럼 기간이 지나 정리된 페이지인 경우",
+            "en": "A deal or issue page that was cleared after its period",
+            "th": "หน้าโปรโมชั่นหรือข่าวที่ถูกเคลียร์เมื่อหมดช่วงเวลา"
+          }
+        ]
+      },
+      "searchEnabled": true,
+      "recoveryOrder": [
+        "ranking100",
+        "deals",
+        "calc",
+        "home"
+      ],
+      "meta": {
+        "robots": "noindex, follow",
+        "httpStatusRequired": 404,
+        "canonical": "self (no canonical to home)",
+        "note": {
+          "ko": "없는 주소는 홈 HTML을 200으로 돌려주는 소프트 404가 아니라 실제 HTTP 404로 응답하고, 홈으로 canonical을 걸지 않습니다.",
+          "en": "Unknown URLs must return a real HTTP 404 (not a 200 soft-404 home fallback) and must not set the home page as canonical.",
+          "th": "URL ที่ไม่มีอยู่ต้องตอบ HTTP 404 จริง ไม่ใช่ส่งหน้าแรกแบบ 200 (soft-404) และไม่ตั้ง canonical เป็นหน้าแรก"
+        },
+        "soft404AuditNote": "2026-12-20 SEO 점검에서 없는 경로가 200 + 홈 HTML로 폴백하는 soft-404가 확인됨(단 /deal/*는 Worker 404 정상). 이 카피 사용 시 서버·Worker에서 404 상태를 함께 반환할 것."
+      },
+      "analyticsEvent": {
+        "name": "dpick_error_view",
+        "params": {
+          "error_type": "404",
+          "path": "{path}",
+          "referrer": "{referrer}"
+        }
+      }
+    },
+    {
+      "id": "server-error-500-503",
+      "order": 2,
+      "kind": "server-api-error",
+      "httpStatus": [
+        500,
+        503
+      ],
+      "icon": "i-alert",
+      "eyebrow": {
+        "ko": "500 · 잠시 문제가 생겼어요",
+        "en": "500 · Something went wrong",
+        "th": "500 · เกิดข้อผิดพลาดชั่วคราว"
+      },
+      "title": {
+        "ko": "지금 이 화면을 불러오지 못했어요",
+        "en": "We could not load this screen right now",
+        "th": "ตอนนี้โหลดหน้านี้ไม่ได้"
+      },
+      "title503": {
+        "ko": "지금은 잠시 점검 중이에요",
+        "en": "We are doing a quick maintenance",
+        "th": "ขณะนี้อยู่ระหว่างปรับปรุงระบบชั่วคราว"
+      },
+      "body": {
+        "ko": "디픽 서버가 일시적으로 응답하지 않았어요. 보시던 주소는 그대로 두었으니, 잠시 뒤 아래 버튼으로 다시 시도해 주세요. 다시 시도해도 계속되면 아래 인기 화면이나 검색을 이용할 수 있어요.",
+        "en": "The DPick server did not respond for a moment. Your address is unchanged — press Try again in a moment. If it keeps happening, use a popular screen or search below.",
+        "th": "เซิร์ฟเวอร์ DPick ไม่ตอบสนองชั่วคราว ที่อยู่หน้าเดิมยังอยู่ กดปุ่มลองอีกครั้งด้านล่างได้เลย ถ้ายังไม่ได้ ลองใช้หน้าด้านล่างหรือค้นหา"
+      },
+      "body503": {
+        "ko": "더 나은 화면을 위해 짧게 점검하고 있어요. 점검 중에도 쇼핑랭킹100·핫딜·계산기 같은 인기 화면은 이용할 수 있어요. 아래 버튼으로 다시 확인해 주세요.",
+        "en": "We are doing a short maintenance to improve the site. Popular screens such as Shopping Ranking 100, Hot Deals, and calculators are still available. Check again with the button below.",
+        "th": "เรากำลังปรับปรุงระบบสั้น ๆ เพื่อให้เว็บดีขึ้น หน้าด้านล่าง เช่น อันดับช้อปปิ้ง 100 ดีลร้อน และเครื่องคำนวณยังใช้ได้ กดปุ่มด้านล่างเพื่อตรวจสอบอีกครั้ง"
+      },
+      "primaryAction": {
+        "label": {
+          "ko": "다시 시도",
+          "en": "Try again",
+          "th": "ลองอีกครั้ง"
+        },
+        "action": "retry",
+        "icon": "i-refresh"
+      },
+      "secondaryAction": {
+        "label": {
+          "ko": "홈으로 가기",
+          "en": "Go to home",
+          "th": "กลับหน้าแรก"
+        },
+        "href": "/",
+        "icon": "i-home"
+      },
+      "tertiaryAction": {
+        "label": {
+          "ko": "문의하기",
+          "en": "Contact us",
+          "th": "ติดต่อเรา"
+        },
+        "href": "/contact"
+      },
+      "detailLineTemplate": {
+        "ko": "오류 코드 {code} · {time} 기준",
+        "en": "Error code {code} · as of {time}",
+        "th": "รหัสข้อผิดพลาด {code} · ณ เวลา {time}"
+      },
+      "tips": {
+        "title": {
+          "ko": "이렇게 해 보세요",
+          "en": "Try this",
+          "th": "ลองทำแบบนี้"
+        },
+        "items": [
+          {
+            "ko": "아래 \"다시 시도\"를 누르면 같은 주소를 다시 불러옵니다. 화면에 입력하던 내용은 지워지지 않아요.",
+            "en": "Press Try again to reload the same address. Text you were typing in the form is kept.",
+            "th": "กด \"ลองอีกครั้ง\" ด้านล่างเพื่อโหลดที่อยู่เดิมใหม่ ข้อความที่พิมพ์ไว้ในฟอร์มจะไม่หาย"
+          },
+          {
+            "ko": "두 번 다시 시도해서 계속 같은 오류가 나오면 잠시 뒤 다시 방문하거나 홈에서 다른 화면을 보세요.",
+            "en": "If the same error appears after two tries, come back a little later or browse another screen from Home.",
+            "th": "ถ้าลองซ้ำสองครั้งแล้วยังเจอข้อผิดพลาดเดิม ให้กลับมาใหม่ภายหลังหรือดูหน้าอื่นจากหน้าแรก"
+          },
+          {
+            "ko": "오류 코드를 적어 두면 문의할 때 빠르게 확인할 수 있어요.",
+            "en": "Note the error code so we can check faster when you contact us.",
+            "th": "บันทึกรหัสข้อผิดพลาดไว้ จะช่วยให้ตรวจสอบได้เร็วขึ้นเมื่อติดต่อเรา"
+          }
+        ]
+      },
+      "searchEnabled": true,
+      "recoveryOrder": [
+        "home",
+        "ranking100",
+        "deals",
+        "calc"
+      ],
+      "retryPolicy": {
+        "autoRetryCount": 1,
+        "autoRetryDelayMs": 3000,
+        "manualRetry": true,
+        "maxAutoRetries": 2,
+        "backoffMs": [
+          3000,
+          10000
+        ],
+        "keepFormValues": true,
+        "loopGuard": "2회 실패 후 자동 재시도 중단, 버튼 수동 재시도만 허용"
+      },
+      "meta": {
+        "robots": "noindex, follow",
+        "httpStatusRequired": [
+          500,
+          503
+        ],
+        "retryAfterHeader": "503 점검 중에는 Retry-After(초) 헤더를 함께 보낸다.",
+        "noStackTrace": true
+      },
+      "analyticsEvent": {
+        "name": "dpick_error_view",
+        "params": {
+          "error_type": "{code}",
+          "path": "{path}",
+          "retry_count": "{retryCount}"
+        }
+      }
+    },
+    {
+      "id": "offline-network",
+      "order": 3,
+      "kind": "offline",
+      "httpStatus": null,
+      "icon": "i-broadcast",
+      "eyebrow": {
+        "ko": "오프라인 · 연결이 끊겼어요",
+        "en": "Offline · No connection",
+        "th": "ออฟไลน์ · การเชื่อมต่อหลุด"
+      },
+      "title": {
+        "ko": "인터넷에 연결되어 있지 않아요",
+        "en": "You are offline right now",
+        "th": "ตอนนี้ไม่ได้เชื่อมต่ออินเทอร์เน็ต"
+      },
+      "titleSlow": {
+        "ko": "연결이 아주 느려요",
+        "en": "Your connection is very slow",
+        "th": "การเชื่อมต่อช้ามาก"
+      },
+      "body": {
+        "ko": "이미 기기에 저장된 화면은 계속 볼 수 있지만, 새 글·가격·환율은 연결이 돌아오면 불러옵니다. 와이파이나 모바일 데이터가 켜져 있는지 확인한 뒤 다시 시도해 주세요.",
+        "en": "Screens already saved on your device still work, but new articles, prices, and rates will load when you are back online. Check Wi-Fi or mobile data, then try again.",
+        "th": "หน้าที่บันทึกไว้ในอุปกรณ์ยังดูได้ แต่บทความ ราคา และอัตราแลกเปลี่ยนใหม่จะโหลดเมื่อเชื่อมต่อกลับมา ตรวจสอบ Wi-Fi หรือข้อมูลมือถือแล้วลองอีกครั้ง"
+      },
+      "bodySlow": {
+        "ko": "연결 상태가 불안정해 화면이 늦게 뜨고 있어요. 기다리지 않고 아래 인기 화면으로 이동하거나, 연결이 안정된 뒤 다시 시도해 주세요.",
+        "en": "The connection is unstable, so the screen is taking longer. Jump to a popular screen below, or try again when the connection is steadier.",
+        "th": "การเชื่อมต่อไม่เสถียร หน้าจอจึงโหลดช้า ลองไปยังหน้าด้านล่างหรือลองใหม่เมื่อสัญญาณดีขึ้น"
+      },
+      "primaryAction": {
+        "label": {
+          "ko": "다시 연결 시도",
+          "en": "Reconnect",
+          "th": "ลองเชื่อมต่ออีกครั้ง"
+        },
+        "action": "retry",
+        "icon": "i-refresh"
+      },
+      "secondaryAction": {
+        "label": {
+          "ko": "홈으로 가기",
+          "en": "Go to home",
+          "th": "กลับหน้าแรก"
+        },
+        "href": "/",
+        "icon": "i-home"
+      },
+      "tips": {
+        "title": {
+          "ko": "연결을 확인해 보세요",
+          "en": "Check your connection",
+          "th": "ตรวจสอบการเชื่อมต่อ"
+        },
+        "items": [
+          {
+            "ko": "와이파이 또는 모바일 데이터가 켜져 있는지 확인하세요. 비행기 모드가 켜져 있으면 꺼 주세요.",
+            "en": "Check that Wi-Fi or mobile data is on. Turn off airplane mode if it is active.",
+            "th": "ตรวจสอบว่า Wi-Fi หรือข้อมูลมือถือเปิดอยู่ ปิดโหมดเครื่องบินถ้าเปิดไว้"
+          },
+          {
+            "ko": "공항·카페·호텔 와이파이는 한 번 더 로그인해야 할 수 있어요.",
+            "en": "Airport, cafe, or hotel Wi-Fi may need you to sign in again.",
+            "th": "Wi-Fi ในสนามบิน คาเฟ่ หรือโรงแรมอาจต้องเข้าสู่ระบบอีกครั้ง"
+          },
+          {
+            "ko": "모바일 데이터 한도가 남아 있는지 확인하세요.",
+            "en": "Check that you still have mobile data left.",
+            "th": "ตรวจสอบว่ายังมีข้อมูลมือถือเหลืออยู่"
+          },
+          {
+            "ko": "연결이 돌아오면 이 화면을 자동으로 다시 불러옵니다.",
+            "en": "We will reload this screen automatically when you are back online.",
+            "th": "เมื่อเชื่อมต่อกลับมา ระบบจะโหลดหน้านี้ใหม่อัตโนมัติ"
+          }
+        ]
+      },
+      "autoReloadOnOnline": true,
+      "recoveryOrder": [
+        "home",
+        "ranking100",
+        "deals",
+        "calc"
+      ],
+      "meta": {
+        "robots": "noindex, follow",
+        "note": {
+          "ko": "Service Worker가 오프라인 폴백 문서를 제공하고, 브라우저 online 이벤트가 오면 원래 주소를 다시 요청한다.",
+          "en": "The service worker serves the offline fallback document and retries the original URL when the browser fires the online event.",
+          "th": "Service Worker แสดงหน้า fallback ออฟไลน์ และเมื่อเบราว์เซอร์ส่งอีเวนต์ online จะลองโหลด URL เดิมอีกครั้ง"
+        }
+      },
+      "analyticsEvent": {
+        "name": "dpick_error_view",
+        "params": {
+          "error_type": "offline",
+          "path": "{path}",
+          "effective_type": "{effectiveType}"
+        }
+      }
+    },
+    {
+      "id": "translation-fallback",
+      "order": 4,
+      "kind": "translation-fallback",
+      "httpStatus": 200,
+      "icon": "i-doc",
+      "eyebrow": {
+        "ko": "언어 안내 · 번역 준비 중",
+        "en": "Language notice · Translation pending",
+        "th": "แจ้งภาษา · กำลังเตรียมคำแปล"
+      },
+      "title": {
+        "ko": "이 페이지는 아직 요청하신 언어로 번역되지 않았어요",
+        "en": "This page is not translated into your language yet",
+        "th": "หน้านี้ยังไม่มีคำแปลในภาษาที่คุณขอ"
+      },
+      "titleEn": {
+        "ko": "아직 이 페이지의 영어 번역이 없어요",
+        "en": "This page is not available in English yet",
+        "th": "หน้านี้ยังไม่มีคำแปลภาษาอังกฤษ"
+      },
+      "titleTh": {
+        "ko": "아직 이 페이지의 태국어 번역이 없어요",
+        "en": "This page is not available in Thai yet",
+        "th": "หน้านี้ยังไม่มีคำแปลภาษาไทย"
+      },
+      "body": {
+        "ko": "요청하신 언어로 된 번역이 아직 없어 한국어 원문을 그대로 보여드립니다. 원문 내용과 링크는 그대로 사용할 수 있고, 다른 언어 번역이 준비되면 이 안내는 사라집니다.",
+        "en": "We do not have a translation in your language yet, so we are showing the original Korean article. The content and links still work, and this notice disappears once the translation is ready.",
+        "th": "ยังไม่มีคำแปลในภาษาที่คุณขอ จึงแสดงบทความต้นฉบับภาษาเกาหลีให้อ่าน เนื้อหาและลิงก์ใช้งานได้ตามปกติ และข้อความนี้จะหายไปเมื่อคำแปลพร้อม"
+      },
+      "bannerVariant": {
+        "template": {
+          "ko": "이 페이지는 아직 {requestedLang} 번역이 없어 {shownLang} 원문으로 표시합니다.",
+          "en": "This page is not yet available in {requestedLang}, so the {shownLang} original is shown.",
+          "th": "หน้านี้ยังไม่มีคำแปลภาษา {requestedLang} จึงแสดงต้นฉบับภาษา {shownLang}"
+        },
+        "note": {
+          "ko": "본문을 가리지 않는 상단 얇은 안내 띠(높이 40~44px, 닫기 가능). 닫아도 같은 세션에서는 다시 띄우지 않고, 번역이 준비되면 자동으로 사라진다.",
+          "en": "A slim top bar (40–44px, dismissible) that does not cover the article. Once dismissed, it stays hidden for the session; it disappears when the translation ships.",
+          "th": "แถบด้านบนบาง ๆ (40–44px ปิดได้) ไม่บังเนื้อหา เมื่อปิดแล้วจะไม่แสดงซ้ำในเซสชันนี้ และจะหายไปเมื่อคำแปลพร้อม"
+        },
+        "backupTemplate": {
+          "ko": "이 페이지는 아직 {requestedLang} 번역이 없어 {shownLang} 원문으로 표시합니다.",
+          "en": "This page is not yet available in {requestedLang}, so the {shownLang} original is shown.",
+          "th": "หน้านี้ยังไม่มีคำแปลภาษา {requestedLang} จึงแสดงต้นฉบับภาษา {shownLang}"
+        }
+      },
+      "primaryAction": {
+        "label": {
+          "ko": "한국어 원문으로 계속 보기",
+          "en": "Continue in Korean original",
+          "th": "อ่านต้นฉบับภาษาเกาหลีต่อ"
+        },
+        "action": "dismiss",
+        "icon": "i-doc"
+      },
+      "secondaryAction": {
+        "label": {
+          "ko": "영어로 보기",
+          "en": "Read in English",
+          "th": "อ่านเป็นภาษาอังกฤษ"
+        },
+        "href": "?lang=en",
+        "icon": "i-compass",
+        "showWhen": "en translation exists"
+      },
+      "tertiaryAction": {
+        "label": {
+          "ko": "홈으로 가기",
+          "en": "Go to home",
+          "th": "กลับหน้าแรก"
+        },
+        "href": "/",
+        "icon": "i-home"
+      },
+      "languageOptions": [
+        {
+          "code": "ko",
+          "label": "한국어",
+          "native": "한국어"
+        },
+        {
+          "code": "en",
+          "label": "English",
+          "native": "English"
+        },
+        {
+          "code": "th",
+          "label": "ไทย",
+          "native": "ไทย"
+        }
+      ],
+      "searchEnabled": false,
+      "recoveryOrder": [
+        "home",
+        "ranking100",
+        "deals",
+        "calc"
+      ],
+      "meta": {
+        "robots": "index, follow, max-image-preview:large (원문과 동일)",
+        "httpStatus": 200,
+        "languageRule": {
+          "ko": "번역이 실제로 있는 언어만 hreflang·언어 스위처에 노출한다. 없는 언어는 서로 다른 URL로 자동 리디렉트하지 않는다.",
+          "en": "Expose only languages with a real translation in hreflang and the language switcher. Never auto-redirect a missing language to another URL.",
+          "th": "แสดง hreflang และตัวเลือกภาษาเฉพาะภาษาที่มีคำแปลจริงเท่านั้น ไม่เปลี่ยน URL อัตโนมัติเมื่อไม่มีคำแปล"
+        },
+        "noticePosition": "상단 얇은 안내 띠 또는 본문 첫 단락 위 (광고·제목 아래에 숨기지 않음)",
+        "langAttribute": "shown language의 lang 속성(ko)을 유지하고, 요청 언어는 안내 띠에만 표시"
+      },
+      "analyticsEvent": {
+        "name": "dpick_language_fallback",
+        "params": {
+          "requested_lang": "{requested}",
+          "shown_lang": "{shown}",
+          "path": "{path}",
+          "action": "notice_view|dismiss|switch_en"
+        }
+      }
+    }
+  ],
+  "recoveryLinks": [
+    {
+      "id": "ranking100",
+      "order": 1,
+      "label": {
+        "ko": "오늘의 쇼핑랭킹100",
+        "en": "Today’s Shopping Ranking 100",
+        "th": "อันดับช้อปปิ้ง 100 วันนี้"
+      },
+      "description": {
+        "ko": "쿠팡·G마켓·이마트몰·롯데온·하이마트·예스24·아이허브 인기 상품 100선",
+        "en": "Top 100 popular products from Coupang, Gmarket, Emart, Lotte On, Hi-mart, YES24, and iHerb",
+        "th": "100 สินค้ายอดนิยมจาก Coupang Gmarket Emart Lotte On Hi-mart YES24 และ iHerb"
+      },
+      "href": "/#ranking",
+      "icon": "i-basket",
+      "utmContent": "recovery-ranking100"
+    },
+    {
+      "id": "deals",
+      "order": 2,
+      "label": {
+        "ko": "핫딜 레이더",
+        "en": "Hot Deal Radar",
+        "th": "เรดาร์ดีลร้อน"
+      },
+      "description": {
+        "ko": "매 10분 갱신되는 실시간 핫딜·특가",
+        "en": "Live hot deals refreshed every 10 minutes",
+        "th": "ดีลร้อนและราคาพิเศษอัปเดตทุก 10 นาที"
+      },
+      "href": "/#deals",
+      "icon": "i-flame",
+      "utmContent": "recovery-deals"
+    },
+    {
+      "id": "calc",
+      "order": 3,
+      "label": {
+        "ko": "금융 계산기 허브",
+        "en": "Finance calculator hub",
+        "th": "ศูนย์เครื่องคำนวณการเงิน"
+      },
+      "description": {
+        "ko": "연봉 실수령액·퇴직금·취득세·연말정산 등 무료 계산기 10종",
+        "en": "10 free calculators: take-home pay, severance, acquisition tax, year-end tax, and more",
+        "th": "เครื่องคำนวณฟรี 10 ชนิด: เงินเดือนสุทธิ เงินชดเชย ภาษีโอนบ้าน ลดหย่อนสิ้นปี ฯลฯ"
+      },
+      "href": "/#calc",
+      "icon": "i-percent",
+      "utmContent": "recovery-calc"
+    },
+    {
+      "id": "home",
+      "order": 4,
+      "label": {
+        "ko": "홈",
+        "en": "Home",
+        "th": "หน้าแรก"
+      },
+      "description": {
+        "ko": "오늘의 이슈·커뮤니티 인기글·AI 브리핑",
+        "en": "Today’s issues, community picks, and AI briefing",
+        "th": "ข่าวเด่นวันนี้ กระทู้ยอดนิยม และสรุปข่าว AI"
+      },
+      "href": "/",
+      "icon": "i-home",
+      "utmContent": "recovery-home"
+    }
+  ],
+  "searchFallback": {
+    "enabledStates": [
+      "not-found-404",
+      "server-error-500-503"
+    ],
+    "placeholder": {
+      "ko": "찾는 글·상품·계산기 검색",
+      "en": "Search articles, products, calculators",
+      "th": "ค้นหาบทความ สินค้า เครื่องคำนวณ"
+    },
+    "hint": {
+      "ko": "예: 연봉 실수령액, 연말정산, 에어팟, 도쿄 여행",
+      "en": "e.g. salary calculator, year-end tax, AirPods, Tokyo trip",
+      "th": "เช่น เงินเดือนสุทธิ ลดหย่อนสิ้นปี AirPods เที่ยวโตเกียว"
+    },
+    "empty": {
+      "ko": "검색 결과가 없어요. 다른 키워드로 다시 찾거나 인기 화면으로 이동해 보세요.",
+      "en": "No results. Try another keyword or open a popular screen.",
+      "th": "ไม่พบผลลัพธ์ ลองคำอื่นหรือไปยังหน้าที่นิยม"
+    },
+    "action": {
+      "label": {
+        "ko": "검색",
+        "en": "Search",
+        "th": "ค้นหา"
+      },
+      "hrefTemplate": "/?q={query}"
+    }
+  },
+  "implementation": {
+    "component": "ErrorState (props: state, lang, path, errorCode, retryCount, requestedLang, shownLang)",
+    "suggestedCss": ".dp-error{padding:40px 20px;text-align:center;max-width:560px;margin:0 auto}.dp-error-badge{display:inline-block;font-size:13px;font-weight:700;letter-spacing:.02em;color:#5b6470;background:#f3f5f8;border-radius:999px;padding:6px 10px}.dp-error h1{font-size:22px;line-height:1.35;margin:14px 0 8px}.dp-error p{font-size:15px;line-height:1.6;color:#4a5260}.dp-error-actions{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin:18px 0}.dp-error-chip{border:1px solid #e3e7ec;border-radius:12px;padding:10px 12px;text-align:left;font-size:14px}.dp-lang-banner{min-height:40px;display:flex;align-items:center;gap:8px;padding:8px 12px;font-size:13px;background:#fff8e6;border-bottom:1px solid #f0e0b5}",
+    "headingFocus": "오류 화면이 뜨면 H1에 focus를 이동(tabindex=-1)하되 스크롤 점프는 하지 않는다.",
+    "ariaLive": {
+      "fullPage": "role=\"alert\"는 오프라인 전환·500 오류처럼 갑자기 바뀐 한 번만. 그 외에는 role=\"status\" aria-live=\"polite\".",
+      "banner": "번역 폴백 띠는 role=\"status\" aria-live=\"polite\", 닫기 버튼에 aria-label=\"언어 안내 닫기\".",
+      "reconnectToast": "연결 복구 토스트는 \"다시 연결되었습니다\" role=\"status\", 3초 후 자동 숨김."
+    },
+    "documentTitle": {
+      "ko": "{상태 제목} · 디픽",
+      "en": "{state title} · DPick",
+      "th": "{ชื่อสถานะ} · DPick"
+    },
+    "httpStatusRules": {
+      "404": "실제 HTTP 404 + meta robots noindex,follow. 홈 HTML 200 폴백 금지.",
+      "500": "HTTP 500. 스택트레이스·내부 경로 비노출. noindex,follow.",
+      "503": "HTTP 503 + Retry-After 헤더. 점검 문구(title503) 사용.",
+      "offline": "HTTP 없음(클라이언트). Service Worker는 200 fallback 문서를 제공하고 noindex 메타를 넣는다.",
+      "translationFallback": "HTTP 200 유지. 원문 lang 속성 유지, hreflang은 실제 번역이 있는 언어만."
+    },
+    "retry": {
+      "auto": "online 이벤트 또는 3초 뒤 1회 자동 재시도, 2회 실패 후 중단",
+      "manual": "버튼 클릭 시 같은 URL·입력값 유지, 재시도 횟수 표시",
+      "networkTimeoutMs": 12000
+    },
+    "noAdsOnErrorPages": true,
+    "analyticsEvents": [
+      {
+        "name": "dpick_error_view",
+        "when": "상태 화면 노출",
+        "params": [
+          "error_type",
+          "path",
+          "retry_count",
+          "requested_lang"
+        ]
+      },
+      {
+        "name": "dpick_error_action",
+        "when": "복구 버튼·다시 시도·검색 클릭",
+        "params": [
+          "error_type",
+          "action",
+          "target"
+        ]
+      },
+      {
+        "name": "dpick_language_fallback",
+        "when": "번역 폴백 안내 노출·닫기·언어 전환",
+        "params": [
+          "requested_lang",
+          "shown_lang",
+          "action"
+        ]
+      }
+    ],
+    "copyInsertionNotes": [
+      "수치·날짜는 넣지 않는다(오류 화면은 시간이 지나도 맞아야 함).",
+      "브랜드명은 한국어·영어 모두 \"디픽/DPick\"만 쓰고 제휴사 이름을 오류 화면에 올리지 않는다.",
+      "재시도 버튼은 누르는 즉시 로딩 상태(aria-busy)로 바뀌고 중복 클릭을 막는다.",
+      "번역 폴백에서 \"번역 중입니다\"라고 단정하지 말고 \"아직 번역이 없어요\"로 현재 상태를 말한다."
+    ]
+  },
+  "checks": {
+    "locales": [
+      "ko",
+      "en",
+      "th"
+    ],
+    "localizedBlocks": 72,
+    "missingLocalizedFields": [],
+    "statesCount": 4,
+    "stateIds": [
+      "not-found-404",
+      "server-error-500-503",
+      "offline-network",
+      "translation-fallback"
+    ],
+    "recoveryLinksCount": 4,
+    "recoveryLinkIds": [
+      "ranking100",
+      "deals",
+      "calc",
+      "home"
+    ],
+    "recoveryOrderByState": {
+      "not-found-404": [
+        "ranking100",
+        "deals",
+        "calc",
+        "home"
+      ],
+      "server-error-500-503": [
+        "home",
+        "ranking100",
+        "deals",
+        "calc"
+      ],
+      "offline-network": [
+        "home",
+        "ranking100",
+        "deals",
+        "calc"
+      ],
+      "translation-fallback": [
+        "home",
+        "ranking100",
+        "deals",
+        "calc"
+      ]
+    },
+    "conditionalPhraseHits": [],
+    "httpStatusRule": "404 real 404; 500 real 500; 503 + Retry-After; offline SW fallback; translation fallback 200",
+    "noAdsOnErrorPages": true,
+    "notes": [
+      "제휴 링크·광고는 오류 화면에 넣지 않는다. 복구 동선 4종은 내부 링크만 쓴다.",
+      "404 화면은 meta robots noindex,follow이며 홈으로 canonical을 걸지 않는다(soft-404 방지).",
+      "태국어 문구에는 화폐 금액 없음."
+    ]
+  }
+}

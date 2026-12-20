@@ -1,0 +1,1464 @@
+{
+  "schema": "dpick-tax-refund-guide/v1",
+  "kind": "tax-refund-guide",
+  "version": 1,
+  "generatedAt": "2026-12-20T16:12:00Z",
+  "generatedAtKst": "2026-12-21 01:12 KST",
+  "asOfDate": "2026-12-21",
+  "site": "https://dpick.pages.dev",
+  "suggestedPath": "/guides/korea-tax-refund",
+  "suggestedAltPaths": [
+    "/guides/korea-tax-refund-guide",
+    "/en/guides/korea-tax-refund",
+    "/th/guides/korea-tax-refund"
+  ],
+  "locales": [
+    "ko",
+    "th",
+    "en"
+  ],
+  "localeOrder": [
+    "ko",
+    "en",
+    "th"
+  ],
+  "author": "una (@una78) 요청 · DPick 정리",
+  "targetAudience": [
+    "한국 방문 외국인 관광객 (체류 6개월 미만)",
+    "해외 거주 재외동포 (해외 2년 이상, 체류 3개월 이하)",
+    "한국 여행 전후 쇼핑·환급 절차를 확인하는 여행자"
+  ],
+  "purpose": "외국인 한국 면세(Duty Free)와 사후면세(Tax Refund) 구분, 최소 구매금액·즉시환급/일반환급 한도, 시내환급·공항 키오스크·세관 반출확인·우편함·모바일 절차, 운영사, 환급 불가 품목, 자주 묻는 질문을 KO/TH/EN으로 정리한 참고 가이드.",
+  "editorialPolicy": "모든 금액·한도·기한은 2026-12-21(KST) 기준으로 국가법령정보센터 「외국인관광객 등에 대한 부가가치세 및 개별소비세 특례규정」(시행 2026-01-02)과 한국관광공사 VISITKOREA·서울관광재단·환급창구운영사업자(Global Blue, GLOBAL TAX FREE 등) 공식 안내를 대조해 정리했습니다. 법령·운영사 정책은 바뀔 수 있으므로 구매·출국 전 공식 안내와 매장 환급전표를 최종 확인하세요. 환급액 예시는 운영사 공개 요율표 기준 예시이며 보증 금액이 아닙니다.",
+  "disclaimer": {
+    "ko": "이 가이드는 일반 정보 제공을 목적으로 하며 세무·법률 자문이 아닙니다. 환급 대상·한도·창구 운영시간·운영사 수수료는 법령 개정과 운영사 사정으로 달라질 수 있습니다. 실제 환급 가능 여부와 금액은 매장 환급전표, 환급창구운영사업자, 출국항 세관의 최종 안내를 따릅니다.",
+    "en": "This guide is for general information only and is not tax or legal advice. Eligibility, limits, counter hours, and operator fees can change with laws and operator policies. The final refund decision and amount are set by the store refund voucher, the refund operator, and customs at your departure port.",
+    "th": "คู่มือนี้เป็นข้อมูลทั่วไปเท่านั้น ไม่ใช่คำปรึกษาด้านภาษีหรือกฎหมาย สิทธิ์ วงเงิน เวลาเปิดเคาน์เตอร์ และค่าธรรมเนียมผู้ให้บริการอาจเปลี่ยนแปลงได้ตามกฎหมายและนโยบายของผู้นำเนินการ เงินคืนและสิทธิ์ขั้นสุดท้ายเป็นไปตามใบเสร็จคืนภาษีของร้าน ผู้ให้บริการคืนภาษี และศุลกากร ณ ด่านออกจากประเทศ"
+  },
+  "keyFacts": {
+    "minimumPurchasePerReceipt": {
+      "value": 15000,
+      "currency": "KRW",
+      "text": {
+        "ko": "1회 결제(세금 포함) 15,000원 이상",
+        "en": "KRW 15,000 or more per transaction (tax included)",
+        "th": "ยอดซื้อต่อครั้ง (รวมภาษี) ตั้งแต่ 15,000 วอนขึ้นไป"
+      }
+    },
+    "immediateRefundPerTransaction": {
+      "lt": 1000000,
+      "currency": "KRW",
+      "text": {
+        "ko": "즉시환급: 1회 결제 100만원 미만 (100만원 정확히는 불가)",
+        "en": "Immediate refund: under KRW 1,000,000 per transaction (exactly KRW 1,000,000 does not qualify)",
+        "th": "คืนภาษีทันที: ต่อครั้งต่ำกว่า 1,000,000 วอน (ยอดพอดี 1,000,000 วอนไม่ได้)"
+      }
+    },
+    "immediateRefundCumulative": {
+      "lte": 5000000,
+      "currency": "KRW",
+      "text": {
+        "ko": "즉시환급 누계: 입국 후 총 거래가액 500만원 이하",
+        "en": "Immediate refund cumulative cap: KRW 5,000,000 or less per entry",
+        "th": "ยอดสะสมคืนภาษีทันที: ไม่เกิน 5,000,000 วอนต่อการเข้าประเทศหนึ่งครั้ง"
+      }
+    },
+    "downtownRefundLimit": {
+      "lte": 6000000,
+      "currency": "KRW",
+      "text": {
+        "ko": "시내환급: 전자판매확인서 1회 600만원 이하",
+        "en": "Downtown refund: up to KRW 6,000,000 per receipt",
+        "th": "คืนภาษีในเมือง: ใบเสร็จต่อครั้งไม่เกิน 6,000,000 วอน"
+      }
+    },
+    "exportDeadline": {
+      "days": 90,
+      "text": {
+        "ko": "구매일로부터 3개월 이내 국외 반출",
+        "en": "Take the goods out of Korea within 3 months of purchase",
+        "th": "นำสินค้าออกนอกเกาหลีภายใน 3 เดือนนับจากวันซื้อ"
+      }
+    },
+    "refundClock": {
+      "text": {
+        "ko": "부가가치세는 가격에 포함된 1/11(약 9.1%)이고, 운영사 수수료를 뺀 실제 환급률은 대체로 구매액의 5~8% 수준",
+        "en": "VAT inside the price is 1/11 (about 9.1%), and after the operator fee you typically receive about 5–8% of the purchase price",
+        "th": "ภาษีมูลค่าเพิ่มที่รวมในราคาคือ 1/11 (ประมาณ 9.1%) และหลังหักค่าธรรมเนียมผู้ให้บริการจะได้รับคืนประมาณ 5–8% ของยอดซื้อ"
+      }
+    }
+  },
+  "atAGlance": {
+    "ko": [
+      "한국 쇼핑은 ① 공항·시내 면세점(Duty Free, 세금 뺀 가격·입국 면세한도 USD 800)과 ② Tax Free·Tax Refund 매장(세금 포함 가격으로 사고 출국 때 환급)이 다릅니다.",
+      "환급 최소 금액은 1회 결제 15,000원 이상(세금 포함)입니다. 14,999원 영수증은 대상이 아닙니다.",
+      "매장에서 바로 빼 주는 즉시환급은 1회 100만원 미만, 입국 후 누계 500만원 이하만 됩니다. 100만원 이상·누계 초과분은 일반환급으로 출국 때 받습니다.",
+      "출국 전 세관 반출확인은 즉시환급·시내환급·공항환급 모두 필요합니다. 물건을 캐리어에 넣기 전에 세관·키오스크에 먼저 확인받으세요.",
+      "공항: 체크인 전 3층 세관·자동확인 키오스크 → 탑승수속·수하물 위탁 → 출국장 안 환급 창구/키오스크. 인천공항 T1 환급 창구는 3층 28번 게이트 부근(유인 07:00~22:00, 무인 24시간), T2는 3층 225·249·274번 게이트 부근(유인 07:30~21:30, 무인 24시간).",
+      "시내환급은 여권·환급전표·신용카드가 필요하고 1회 600만원 이하만 됩니다. 현금 환급 시 신용카드 담보가 필요하며, 출국 때 세관 반출확인을 빠뜨리면 담보 카드로 청구됩니다.",
+      "환급 불가: 조리·소비한 음식과 음료, 개봉·사용한 물품, 서비스(마사지·식사 등), 면세점 물품, 담배, 중독성 의약품, 총포·도검·화약류, 문화재, 법령상 수출 제한 물품, 부가세율 0% 품목(도서·우표·생식품 등).",
+      "환급 대행사: Global Blue, GLOBAL TAX FREE, CubeRefund, Easy Tax Refund(KICC), NICE TAX FREE, KTP(Korea Tax Free Payment). 시내 창구는 해당 운영사 전표만, 공항·항만 공동 창구는 모든 운영사 전표를 처리합니다.",
+      "실제 환급액은 부가세 전액이 아닙니다. 가격에 포함된 부가세(결제액÷11)에서 국세청장이 승인한 운영사 수수료를 뺍니다. 예: 10만원 구매 시 부가세 약 9,091원 중 환급 약 7,000원(글로벌텍스프리 공개 요율표 예시).",
+      "문의: 관광통역안내 1330, 외국인종합안내 1345, 관세청 125, 국세청 126."
+    ],
+    "th": [
+      "ช้อปปิ้งในเกาหลีมีสองแบบ: ① ร้านดิวตี้ฟรี (Duty Free) ที่สนามบิน/ในเมืองขายราคาไม่รวมภาษี (免税วงเงินนำเข้า USD 800) และ ② ร้าน Tax Free / Tax Refund ที่ซื้อราคารวมภาษีแล้วขอคืนตอนออกจากประเทศ",
+      "ยอดซื้อขั้นต่ำที่ขอคืนได้คือ 15,000 วอนขึ้นไปต่อใบเสร็จ (รวมภาษี) ใบเสร็จ 14,999 วอนไม่เข้าเงื่อนไข",
+      "การคืนทันทีที่ร้าน (Immediate Refund) ใช้ได้เมื่อต่อครั้งต่ำกว่า 1,000,000 วอน และยอดสะสมหลังเข้าประเทศไม่เกิน 5,000,000 วอน ยอดตั้งแต่ 1,000,000 วอนหรือเกินวงเงินสะสมต้องขอคืนแบบคืนภาษีทั่วไป (general refund) ตอนออกจากประเทศ",
+      "ทุกวิธี รวมถึงคืนทันทีและคืนในเมือง ต้องให้ศุลกากรตรวจการนำออกก่อนออกจากประเทศ ให้ตรวจก่อนโหลดกระเป๋าเข้าเครื่อง",
+      "สนามบิน: ขั้นตอนคือตรวจศุลกากร/ตู้ตรวจอัตโนมัติก่อนเช็กอิน → เช็กอินและฝากกระเป๋า → รับเงินที่เคาน์เตอร์หรือตู้คืนภาษีในเขตผู้โดยสารขาออก สนามบินอินชอน T1 เคาน์เตอร์คืนภาษีอยู่โซนประตู 28 ชั้น 3 (เจ้าหน้าที่ 07:00–22:00, ตู้อัตโนมัติ 24 ชม.) และ T2 อยู่โซนประตู 225, 249, 274 ชั้น 3 (เจ้าหน้าที่ 07:30–21:30, ตู้อัตโนมัติ 24 ชม.)",
+      "การคืนในเมืองต้องใช้หนังสือเดินทาง ใบเสร็จคืนภาษี และบัตรเครดิต และใช้ได้กับใบเสร็จต่อครั้งไม่เกิน 6,000,000 วอน การรับเป็นเงินสดต้องใช้บัตรเครดิตค้ำประกัน และถ้าลืมให้ศุลกากรตรวจตอนออก ระบบจะเรียกเก็บจากบัตรค้ำประกัน",
+      "ขอคืนไม่ได้: อาหาร เครื่องดื่มที่ปรุงหรือบริโภคแล้ว สินค้าที่เปิดใช้แล้ว บริการ (นวด อาหาร ฯลฯ) สินค้าดิวตี้ฟรี ยาสูบ ยาเสพติด/ยาที่ทำให้ติด อาวุธ ปืน ดาบ วัตถุระเบิด โบราณวัตถุ สินค้าที่กฎหมายห้ามส่งออก และสินค้าอัตราภาษี 0% (หนังสือ แสตมป์ อาหารสด ฯลฯ)",
+      "ผู้ให้บริการคืนภาษี: Global Blue, GLOBAL TAX FREE, CubeRefund, Easy Tax Refund (KICC), NICE TAX FREE, KTP (Korea Tax Free Payment) เคาน์เตอร์ในเมืองรับเฉพาะใบเสร็จของผู้ให้บริการนั้น ส่วนเคาน์เตอร์ร่วมที่สนามบินและท่าเรือรับได้ทุกผู้ให้บริการ",
+      "เงินคืนจริงไม่ใช่ภาษีทั้งก้อน ภาษีที่รวมในราคาคือยอดซื้อ ÷ 11 แล้วหักค่าธรรมเนียมที่ได้รับอนุมัติจากกรมสรรพากร ตัวอย่าง: ซื้อ 100,000 วอน ภาษีประมาณ 9,091 วอน คืนประมาณ 7,000 วอน (ตัวอย่างตารางอัตราของ GLOBAL TAX FREE)",
+      "สอบถาม: สายด่วนนักท่องเที่ยว 1330, ศูนย์ข้อมูลชาวต่างชาติ 1345, กรมศุลกากร 125, กรมสรรพากร 126"
+    ],
+    "en": [
+      "Korea has two different shopping systems: ① duty-free shops (airport/downtown, tax-free price; import allowance USD 800) and ② Tax Free / Tax Refund stores (you pay the tax-inclusive price and claim the refund when you leave).",
+      "The minimum purchase for a refund is KRW 15,000 or more per receipt, tax included. A KRW 14,999 receipt does not qualify.",
+      "Immediate refund at the store is limited to under KRW 1,000,000 per transaction and KRW 5,000,000 or less in total per entry. Amounts of KRW 1,000,000 or more, or above the cumulative cap, use the general refund at departure.",
+      "Every method — immediate, downtown, or airport — needs customs export confirmation before you leave Korea. Get customs to check the goods before you put them in checked luggage.",
+      "Airport flow: customs/self-verification kiosk on the departure floor before check-in → check in and drop bags → collect the refund at a counter or kiosk inside the departure area. Incheon T1: refund counter near Gate 28, 3F (staffed 07:00–22:00, kiosk 24h). T2: near Gates 225, 249, 274, 3F (staffed 07:30–21:30, kiosk 24h).",
+      "Downtown refund needs your passport, refund voucher, and a credit card, and applies to receipts up to KRW 6,000,000. Cash refunds require a credit-card deposit; if you skip customs confirmation at departure, the deposit card is charged.",
+      "Not refundable: cooked or consumed food and drinks, opened/used items, services (massage, meals, etc.), duty-free goods, tobacco, addictive medicines, firearms/swords/explosives, cultural properties, export-restricted goods, and zero-rated items (books, stamps, fresh food, etc.).",
+      "Refund operators: Global Blue, GLOBAL TAX FREE, CubeRefund, Easy Tax Refund (KICC), NICE TAX FREE, KTP (Korea Tax Free Payment). Downtown counters process only their own vouchers; shared airport/port counters process all operators.",
+      "The refund is not the full VAT. VAT inside the price is the price ÷ 11, minus an operator fee approved by the National Tax Service. Example: on a KRW 100,000 purchase, VAT is about KRW 9,091 and the refund is about KRW 7,000 (GLOBAL TAX FREE published rate table example).",
+      "Help: Korea Travel Hotline 1330, Foreigner Information 1345, Korea Customs 125, National Tax Service 126."
+    ]
+  },
+  "eligibility": {
+    "title": {
+      "ko": "누가 환급받을 수 있나",
+      "en": "Who is eligible",
+      "th": "ใครขอคืนภาษีได้บ้าง"
+    },
+    "eligible": [
+      {
+        "id": "foreign-tourist",
+        "label": {
+          "ko": "한국 체류 6개월 미만 외국인 관광객",
+          "en": "Foreign tourists staying in Korea for less than 6 months",
+          "th": "นักท่องเที่ยวชาวต่างชาติที่พำนักในเกาหลีน้อยกว่า 6 เดือน"
+        },
+        "detail": {
+          "ko": "「외국환거래법」상 비거주자로, 국내에서 소득이 없어야 합니다.",
+          "en": "You must be a non-resident under the Foreign Exchange Transactions Act and have no income earned in Korea.",
+          "th": "ต้องเป็นผู้ไม่มีถิ่นที่อยู่ตามกฎหมายธุรกรรมแลกเปลี่ยนเงินตราต่างประเทศ และไม่มีรายได้ในเกาหลี"
+        }
+      },
+      {
+        "id": "overseas-korean",
+        "label": {
+          "ko": "재외동포(해외 거주 2년 이상, 한국 체류 3개월 이하)",
+          "en": "Overseas Koreans (resident abroad 2+ years, staying in Korea 3 months or less)",
+          "th": "ชาวเกาหลีโพ้นทะเล (อยู่ต่างประเทศ 2 ปีขึ้นไป และพำนักในเกาหลีไม่เกิน 3 เดือน)"
+        },
+        "detail": {
+          "ko": "영주권·유학·취업·연수 등으로 해외에 2년 이상 거주한 국민이 한국에 3개월 이하로 머무는 경우입니다.",
+          "en": "Korean nationals who lived abroad for 2+ years (permanent residence, study, work, training, etc.) and stay in Korea for 3 months or less.",
+          "th": "ชาวเกาหลีที่พำนักต่างประเทศ 2 ปีขึ้นไป (ถิ่นที่อยู่ การเรียน การทำงาน การฝึกงาน ฯลฯ) และกลับมาเกาหลีไม่เกิน 3 เดือน"
+        }
+      }
+    ],
+    "notEligible": [
+      {
+        "ko": "한국 체류 6개월 이상 장기 체류자",
+        "en": "Long-term residents staying 6 months or more",
+        "th": "ผู้พำนักระยะยาวตั้งแต่ 6 เดือนขึ้นไป"
+      },
+      {
+        "ko": "주한 외교관, 주한미군 장병·군무원",
+        "en": "Diplomats in Korea and USFK service members/civilian employees",
+        "th": "นักการทูตประจำเกาหลี และทหาร/เจ้าหน้าที่พลเรือนสหรัฐประจำเกาหลี"
+      },
+      {
+        "ko": "한국에서 급여·소득을 받는 취업자(국내 법인 급여 등)",
+        "en": "People employed and earning income in Korea (salary from a Korean company, etc.)",
+        "th": "ผู้ทำงานและมีรายได้ในเกาหลี (เงินเดือนจากบริษัทเกาหลี ฯลฯ)"
+      },
+      {
+        "ko": "법인 명의 구매 또는 대리인을 통한 구매",
+        "en": "Purchases under a company name or through an agent",
+        "th": "การซื้อในนามนิติบุคคลหรือผ่านตัวแทน"
+      },
+      {
+        "ko": "국내 거주자(화교 등)와 유학 중 방학으로 잠시 귀국한 경우 등 체류 자격상 거주자로 분류되는 사람",
+        "en": "Domestic residents (including long-term residents) and students classified as residents",
+        "th": "ผู้พำนักถาวรในเกาหลี (รวมนักเรียนที่ถือเป็นผู้พำนัก)"
+      }
+    ],
+    "requiredDocuments": [
+      {
+        "ko": "여권(원본) — 매장 결제와 세관 확인 때마다 제시",
+        "en": "Original passport — show it at checkout and at customs",
+        "th": "หนังสือเดินทางตัวจริง — แสดงทุกครั้งที่ชำระเงินและที่ศุลกากร"
+      },
+      {
+        "ko": "환급전표(Tax Refund Voucher) 또는 물품판매확인서",
+        "en": "Tax refund voucher or goods sales confirmation",
+        "th": "ใบเสร็จคืนภาษี (Tax Refund Voucher) หรือใบยืนยันการขายสินค้า"
+      },
+      {
+        "ko": "구매 영수증(요청 시)",
+        "en": "Purchase receipt (if requested)",
+        "th": "ใบเสร็จรับเงิน (หากเจ้าหน้าที่ขอ)"
+      },
+      {
+        "ko": "시내환급 시: 국제 신용카드(VISA·Mastercard·JCB·AMEX 등)",
+        "en": "For downtown refund: an international credit card (VISA, Mastercard, JCB, AMEX, etc.)",
+        "th": "การคืนในเมือง: บัตรเครดิตต่างประเทศ (VISA, Mastercard, JCB, AMEX ฯลฯ)"
+      },
+      {
+        "ko": "출국 시: 미개봉·미사용 물품 원본",
+        "en": "At departure: the unused, unopened goods themselves",
+        "th": "ตอนออกจากประเทศ: ตัวสินค้าที่ยังไม่เปิด/ยังไม่ใช้"
+      }
+    ]
+  },
+  "keyNumbers": [
+    {
+      "id": "minimum",
+      "label": {
+        "ko": "최소 구매금액",
+        "en": "Minimum purchase",
+        "th": "ยอดซื้อขั้นต่ำ"
+      },
+      "value": "KRW 15,000",
+      "detail": {
+        "ko": "1회 결제(세금 포함) 15,000원 이상. 14,999원은 대상 아님.",
+        "en": "KRW 15,000 or more per transaction, tax included. KRW 14,999 does not qualify.",
+        "th": "ยอดซื้อต่อครั้งรวมภาษี 15,000 วอนขึ้นไป ยอด 14,999 วอนไม่เข้าเงื่อนไข"
+      },
+      "basis": "특례규정 제3조·시행규칙 제2조, KTO"
+    },
+    {
+      "id": "immediate-per-txn",
+      "label": {
+        "ko": "즉시환급 1회 한도",
+        "en": "Immediate refund per transaction",
+        "th": "วงเงินคืนทันทีต่อครั้ง"
+      },
+      "value": "< KRW 1,000,000",
+      "detail": {
+        "ko": "100만원 미만. 100만원 정확히는 즉시환급 불가.",
+        "en": "Under KRW 1,000,000. Exactly KRW 1,000,000 is not eligible for immediate refund.",
+        "th": "ต่ำกว่า 1,000,000 วอน ยอดพอดี 1,000,000 วอนไม่ได้รับคืนทันที"
+      },
+      "basis": "특례규정 제6조제2항"
+    },
+    {
+      "id": "immediate-total",
+      "label": {
+        "ko": "즉시환급 누계 한도",
+        "en": "Immediate refund cumulative cap",
+        "th": "วงเงินคืนทันทีสะสม"
+      },
+      "value": "≤ KRW 5,000,000",
+      "detail": {
+        "ko": "입국 후 즉시환급을 받은 총 거래가액 500만원 이하.",
+        "en": "Total transaction amount with immediate refunds after entry: KRW 5,000,000 or less.",
+        "th": "ยอดซื้อที่ได้รับคืนทันทีสะสมหลังเข้าประเทศไม่เกิน 5,000,000 วอน"
+      },
+      "basis": "특례규정 제6조제2항"
+    },
+    {
+      "id": "downtown",
+      "label": {
+        "ko": "시내환급 1회 한도",
+        "en": "Downtown refund per receipt",
+        "th": "วงเงินคืนภาษีในเมืองต่อใบเสร็จ"
+      },
+      "value": "≤ KRW 6,000,000",
+      "detail": {
+        "ko": "전자판매확인서 1회 600만원 이하. 여권·환급전표·신용카드 필요.",
+        "en": "Up to KRW 6,000,000 per receipt. Passport, voucher, and credit card required.",
+        "th": "ไม่เกิน 6,000,000 วอนต่อใบเสร็จ ต้องมีหนังสือเดินทาง ใบเสร็จคืนภาษี และบัตรเครดิต"
+      },
+      "basis": "KTO, 특례규정 제10조의2"
+    },
+    {
+      "id": "airport",
+      "label": {
+        "ko": "공항·항만 일반환급 한도",
+        "en": "Airport/port general refund",
+        "th": "การคืนภาษีที่สนามบิน/ท่าเรือ"
+      },
+      "value": {
+        "ko": "금액 상한 없음",
+        "en": "No upper limit",
+        "th": "ไม่มีวงเงินสูงสุด"
+      },
+      "detail": {
+        "ko": "15,000원 이상이면 구매 금액 상한 없이 환급 창구·키오스크에서 신청.",
+        "en": "Purchases of KRW 15,000 or more are eligible with no upper limit at refund counters or kiosks.",
+        "th": "ยอดซื้อตั้งแต่ 15,000 วอนขึ้นไปไม่มีวงเงินสูงสุด ขอคืนที่เคาน์เตอร์หรือตู้คืนภาษี"
+      },
+      "basis": "KTO"
+    },
+    {
+      "id": "export-deadline",
+      "label": {
+        "ko": "국외 반출 기한",
+        "en": "Export deadline",
+        "th": "กำหนดนำออกนอกประเทศ"
+      },
+      "value": {
+        "ko": "구매일부터 3개월",
+        "en": "3 months from purchase",
+        "th": "ภายใน 3 เดือนนับจากวันซื้อ"
+      },
+      "detail": {
+        "ko": "구매일부터 3개월 이내 미개봉·미사용 상태로 국외 반출.",
+        "en": "Export the unused, unopened goods within 3 months of purchase.",
+        "th": "นำสินค้าที่ยังไม่เปิด/ยังไม่ใช้ออกนอกเกาหลีภายใน 3 เดือนนับจากวันซื้อ"
+      },
+      "basis": "특례규정 제6조·제9조"
+    }
+  ],
+  "refundMethods": [
+    {
+      "id": "immediate",
+      "order": 1,
+      "name": {
+        "ko": "매장 즉시환급",
+        "en": "Immediate refund at the store",
+        "th": "คืนภาษีทันทีที่ร้าน"
+      },
+      "short": {
+        "ko": "계산할 때 세금을 뺀 가격으로 결제",
+        "en": "Pay the tax-deducted price at checkout",
+        "th": "ชำระราคาที่หักภาษีแล้วตอนจ่ายเงิน"
+      },
+      "limit": {
+        "ko": "1회 15,000원 이상 100만원 미만, 입국 후 누계 500만원 이하",
+        "en": "KRW 15,000+ per transaction, under KRW 1,000,000; cumulative KRW 5,000,000 or less per entry",
+        "th": "ต่อครั้งตั้งแต่ 15,000 วอนและต่ำกว่า 1,000,000 วอน สะสมไม่เกิน 5,000,000 วอนต่อการเข้าประเทศ"
+      },
+      "where": {
+        "ko": "Tax Free 로고가 붙은 백화점·대형마트·일부 편의점·약국·화장품 매장 등",
+        "en": "Tax Free stores such as department stores, hypermarkets, some convenience stores, pharmacies, and cosmetics shops",
+        "th": "ร้าน Tax Free เช่น ห้างสรรพสินค้า ซูเปอร์มาร์เก็ต ร้านสะดวกซื้อบางสาขา ร้านขายยา และร้านเครื่องสำอาง"
+      },
+      "steps": [
+        {
+          "ko": "계산대에서 여권을 제시하고 즉시환급을 요청합니다.",
+          "en": "Show your passport at checkout and ask for an immediate refund.",
+          "th": "แสดงหนังสือเดินทางที่แคชเชียร์และแจ้งขอคืนภาษีทันที"
+        },
+        {
+          "ko": "직원이 여권으로 자격을 확인하면 세금을 뺀 금액을 결제합니다.",
+          "en": "Staff verify eligibility with your passport; you pay the tax-deducted amount.",
+          "th": "พนักงานตรวจสิทธิ์ด้วยหนังสือเดินทาง แล้วชำระยอดที่หักภาษี"
+        },
+        {
+          "ko": "물품과 여권·전표를 챙겨 출국합니다. 출국 때 세관 반출확인 대상입니다.",
+          "en": "Keep the goods, passport, and voucher for departure. The goods are subject to customs export confirmation.",
+          "th": "เก็บสินค้า หนังสือเดินทาง และใบเสร็จไว้ ตอนออกต้องให้ศุลกากรตรวจการนำออก"
+        }
+      ],
+      "notes": [
+        {
+          "ko": "즉시환급은 별도 환급 창구에서 다시 받는 절차는 없지만, 출국 시 세관 확인과 3개월 내 반출 요건은 그대로 적용됩니다.",
+          "en": "There is no separate refund counter claim, but the customs confirmation and 3-month export rules still apply.",
+          "th": "ไม่ต้องไปขอเงินคืนที่เคาน์เตอร์อีก แต่ยังต้องให้ศุลกากรตรวจและนำออกภายใน 3 เดือน"
+        },
+        {
+          "ko": "산 날부터 3개월 안에 반출하지 않은 물품이 있으면 이후 구매분에는 즉시환급이 적용되지 않습니다.",
+          "en": "If any goods are not exported within 3 months, later purchases are not eligible for immediate refund.",
+          "th": "ถ้ามีสินค้าที่ไม่ได้นำออกภายใน 3 เดือนจากการซื้อครั้งก่อน การซื้อครั้งต่อไปจะไม่ได้รับคืนทันที"
+        },
+        {
+          "ko": "100만원 정확히 결제한 경우는 즉시환급이 되지 않습니다. 99만원대로 나누거나 일반환급 서류를 요청하세요.",
+          "en": "A transaction of exactly KRW 1,000,000 does not qualify. Split it below KRW 1,000,000 or ask for a general refund voucher.",
+          "th": "ยอดพอดี 1,000,000 วอนไม่ได้คืนทันที ให้แยกยอดให้ต่ำกว่า 1,000,000 วอนหรือขอใบเสร็จคืนแบบคืนภาษีทั่วไป"
+        }
+      ]
+    },
+    {
+      "id": "airport",
+      "order": 2,
+      "name": {
+        "ko": "공항·항만 일반환급",
+        "en": "Airport/port general refund",
+        "th": "คืนภาษีที่สนามบิน/ท่าเรือ (แบบทั่วไป)"
+      },
+      "short": {
+        "ko": "세금 포함 가격으로 산 뒤 출국 때 세관 확인 후 환급",
+        "en": "Pay the tax-inclusive price, get customs confirmation at departure, then claim the refund",
+        "th": "ซื้อราคารวมภาษี แล้วให้ศุลกากรตรวจตอนออกจากประเทศก่อนรับเงินคืน"
+      },
+      "limit": {
+        "ko": "15,000원 이상, 금액 상한 없음",
+        "en": "KRW 15,000+, no upper limit",
+        "th": "ตั้งแต่ 15,000 วอนขึ้นไป ไม่มีวงเงินสูงสุด"
+      },
+      "where": {
+        "ko": "출국항 세관·자동확인 키오스크 → 출국장 안 환급 창구·키오스크. 창구가 없으면 우편함 사용",
+        "en": "Departure customs desk or self-verification kiosk → refund counter/kiosk inside the departure area. Use the mailbox if no counter is available",
+        "th": "เคาน์เตอร์ศุลกากรหรือตู้ตรวจอัตโนมัติ → เคาน์เตอร์/ตู้คืนภาษีในเขตผู้โดยสารขาออก ถ้าไม่มีเคาน์เตอร์ให้ใช้ตู้ไปรษณีย์"
+      },
+      "steps": [
+        {
+          "ko": "매장에서 여권을 제시하고 환급전표(Tax Refund Voucher)를 받습니다. 매장에서 출국할 때까지 보관합니다.",
+          "en": "Show your passport at the store and collect the tax refund voucher. Keep it until departure.",
+          "th": "แสดงหนังสือเดินทางที่ร้านและขอใบเสร็จคืนภาษี (Tax Refund Voucher) เก็บไว้จนกว่าจะออกจากประเทศ"
+        },
+        {
+          "ko": "공항 도착 후 체크인 전에 세관 또는 자동확인 키오스크에서 여권·환급전표·구매 물품을 제시하고 반출확인을 받습니다. 수하물을 먼저 부치지 마세요.",
+          "en": "At the airport, before check-in, present your passport, voucher, and goods to customs or a self-verification kiosk. Do not check in the goods first.",
+          "th": "ถึงสนามบินแล้วก่อนเช็กอิน ให้นำหนังสือเดินทาง ใบเสร็จ และสินค้าไปให้ศุลกากรหรือตู้ตรวจอัตโนมัติตรวจ อย่าเพิ่งฝากกระเป๋า"
+        },
+        {
+          "ko": "탑승수속·수하물 위탁 후 출국장 안 환급 창구나 무인 키오스크에서 환급을 받습니다. 통화는 원·달러·위안·엔 등 현장 안내를 따릅니다.",
+          "en": "After check-in and bag drop, collect the refund at the counter or kiosk inside the departure area. Available currencies (KRW, USD, CNY, JPY, etc.) follow the counter.",
+          "th": "หลังเช็กอินและฝากกระเป๋า รับเงินคืนที่เคาน์เตอร์หรือตู้ในเขตขาออก สกุลเงิน (วอน ดอลลาร์ หยวน เยน ฯลฯ) ตามที่หน้างานให้บริการ"
+        },
+        {
+          "ko": "환급 창구가 없거나 닫혀 있으면 봉투에 구매자 정보·환급 방법을 적어 우편함에 넣습니다. 신용카드 등으로 1~2개월 뒤 입금됩니다.",
+          "en": "If the counter is closed or unavailable, fill in the purchaser and refund details on the envelope and drop it in the mailbox. It is credited to your card in about 1–2 months.",
+          "th": "ถ้าเคาน์เตอร์ปิดหรือไม่มี ให้กรอกข้อมูลผู้ซื้อและวิธีรับเงินในซองแล้วหย่อนลงตู้ไปรษณีย์ เงินจะเข้าบัตรภายในประมาณ 1–2 เดือน"
+        }
+      ],
+      "notes": [
+        {
+          "ko": "인천공항 T1: 세관은 3층 E·J 카운터 부근, 환급 창구는 3층 28번 게이트 부근(유인 07:00~22:00, 무인 24시간). T2: 세관 3층 F·G 카운터 부근, 환급 창구 3층 225·249·274번 게이트 부근(유인 07:30~21:30, 무인 24시간).",
+          "en": "Incheon T1: customs near counters E and J on 3F; refund counter near Gate 28 on 3F (staffed 07:00–22:00, kiosk 24h). T2: customs near F and G on 3F; refund counters near Gates 225, 249, 274 on 3F (staffed 07:30–21:30, kiosk 24h).",
+          "th": "อินชอน T1: ศุลกากรชั้น 3 ใกล้เคาน์เตอร์ E, J เคาน์เตอร์คืนภาษีชั้น 3 ใกล้ประตู 28 (เจ้าหน้าที่ 07:00–22:00 ตู้ 24 ชม.) T2: ศุลกากรชั้น 3 ใกล้ F, G เคาน์เตอร์คืนภาษีชั้น 3 ใกล้ประตู 225, 249, 274 (เจ้าหน้าที่ 07:30–21:30 ตู้ 24 ชม.)"
+        },
+        {
+          "ko": "김포공항: 세관 2층 1번 게이트 부근, 환급 창구 3층 36번 게이트 부근(유인 06:30~20:00, 무인 24시간). 김해공항: 세관 2층 B24 체크인 카운터 부근, 환급 창구 2층 4번 게이트 부근(유인 06:30~21:00, 무인 24시간). 제주공항: 세관 3층 5번 게이트 부근, 환급 창구 3층 16번 게이트 부근(유인 06:00~22:00).",
+          "en": "Gimpo: customs near Gate 1 on 2F; refund counter near Gate 36 on 3F (staffed 06:30–20:00, kiosk 24h). Gimhae: customs near check-in counter B24 on 2F; refund counter near Gate 4 on 2F (staffed 06:30–21:00, kiosk 24h). Jeju: customs near Gate 5 on 3F; refund counter near Gate 16 on 3F (staffed 06:00–22:00).",
+          "th": "กิมโป: ศุลกากรชั้น 2 ใกล้ประตู 1 เคาน์เตอร์คืนภาษีชั้น 3 ใกล้ประตู 36 (เจ้าหน้าที่ 06:30–20:00 ตู้ 24 ชม.) กิมแฮ: ศุลกากรชั้น 2 ใกล้เคาน์เตอร์เช็กอิน B24 เคาน์เตอร์คืนภาษีชั้น 2 ใกล้ประตู 4 (เจ้าหน้าที่ 06:30–21:00 ตู้ 24 ชม.) เชจู: ศุลกากรชั้น 3 ใกล้ประตู 5 เคาน์เตอร์คืนภาษีชั้น 3 ใกล้ประตู 16 (เจ้าหน้าที่ 06:00–22:00)"
+        },
+        {
+          "ko": "위 위치·운영시간은 2026-12-21 KTO 안내 기준이며, 공항·운영사 사정으로 바뀔 수 있습니다. 출발 전 공항 공식 안내를 확인하세요.",
+          "en": "Locations and hours are per KTO as of 2026-12-21 and can change by airport or operator. Check the airport’s official guide before you fly.",
+          "th": "ตำแหน่งและเวลาเป็นข้อมูล KTO ณ 2026-12-21 อาจเปลี่ยนตามสนามบินและผู้ให้บริการ ตรวจสอบประกาศทางการก่อนเดินทาง"
+        },
+        {
+          "ko": "다른 공항·항구는 환급 창구 대신 우편함을 운영합니다. 세관 확인 후 우편함에 넣으면 카드·알리페이·위챗페이 등으로 환급됩니다.",
+          "en": "Other airports and ports use a mailbox instead of a refund counter. After customs confirmation, drop the voucher in the mailbox for a refund to card, Alipay, WeChat Pay, etc.",
+          "th": "สนามบินและท่าเรืออื่นใช้ตู้ไปรษณีย์แทนเคาน์เตอร์ หลังศุลกากรตรวจแล้วหย่อนใบเสร็จ เงินจะคืนเข้าบัตร Alipay WeChat Pay ฯลฯ"
+        }
+      ]
+    },
+    {
+      "id": "downtown",
+      "order": 3,
+      "name": {
+        "ko": "시내(도심) 환급",
+        "en": "Downtown refund",
+        "th": "คืนภาษีในเมือง"
+      },
+      "short": {
+        "ko": "출국 전 시내 창구·무인 키오스크에서 먼저 환급",
+        "en": "Get the refund in the city before departure at a staffed counter or kiosk",
+        "th": "รับเงินคืนในเมืองก่อนออกจากประเทศที่เคาน์เตอร์หรือตู้ในเมือง"
+      },
+      "limit": {
+        "ko": "1회 600만원 이하, 15,000원 이상",
+        "en": "Up to KRW 6,000,000 per receipt, KRW 15,000+",
+        "th": "ต่อใบเสร็จไม่เกิน 6,000,000 วอน และตั้งแต่ 15,000 วอน"
+      },
+      "where": {
+        "ko": "서울 명동·동대문·홍대 등 시내 환급 데스크, 백화점 내 데스크, 무인 환급 키오스크",
+        "en": "Downtown refund desks (Myeongdong, Dongdaemun, Hongdae, department stores, etc.) and unmanned kiosks",
+        "th": "เคาน์เตอร์คืนภาษีในเมือง (มยองดง ทงแดมุน ฮงแด ห้างสรรพสินค้า ฯลฯ) และตู้คืนภาษีอัตโนมัติ"
+      },
+      "steps": [
+        {
+          "ko": "여권, 환급전표, 국제 신용카드를 준비합니다.",
+          "en": "Bring your passport, refund voucher, and international credit card.",
+          "th": "เตรียมหนังสือเดินทาง ใบเสร็จคืนภาษี และบัตรเครดิตต่างประเทศ"
+        },
+        {
+          "ko": "해당 운영사의 시내 창구·키오스크에서 환급을 신청합니다. 시내 창구는 그 운영사 전표만 처리합니다.",
+          "en": "Apply at that operator’s downtown desk or kiosk. Downtown desks process only their own operator’s vouchers.",
+          "th": "ยื่นขอคืนที่เคาน์เตอร์หรือตู้ของผู้ให้บริการรายนั้น เคาน์เตอร์ในเมืองรับเฉพาะใบเสร็จของผู้ให้บริการนั้น"
+        },
+        {
+          "ko": "현금으로 받으면 신용카드 담보가 필요합니다. 카드·알리페이·위챗페이 입금은 며칠~2~3주 걸릴 수 있습니다.",
+          "en": "Cash refunds need a credit-card deposit. Card, Alipay, or WeChat Pay refunds can take days to 2–3 weeks.",
+          "th": "ถ้ารับเงินสดต้องใช้บัตรเครดิตค้ำประกัน การคืนเข้าบัตร Alipay หรือ WeChat Pay อาจใช้เวลาหลายวันถึง 2–3 สัปดาห์"
+        },
+        {
+          "ko": "출국할 때 반드시 세관 또는 자동확인 키오스크에서 물품·여권·환급전표(또는 환급 증명)로 반출확인을 받습니다. Global Blue는 환급 후 21일 이내(유니온페이 15일) 출국 세관 확인을 안내합니다.",
+          "en": "At departure you must get customs or a kiosk to confirm export with the goods, passport, and refund voucher/receipt. Global Blue advises customs confirmation within 21 days of the refund (15 days for UnionPay).",
+          "th": "ตอนออกจากประเทศต้องให้ศุลกากรหรือตู้ตรวจยืนยันการนำออกด้วยสินค้า หนังสือเดินทาง และใบเสร็จ/หลักฐานคืนภาษี Global Blue แนะนำให้ยืนยันที่ศุลกากรภายใน 21 วันหลังรับคืน (UnionPay 15 วัน)"
+        },
+        {
+          "ko": "세관 확인을 빠뜨리면 담보로 잡힌 신용카드에 환급액이 청구될 수 있습니다.",
+          "en": "If you skip customs confirmation, the refund amount can be charged to the credit card held as deposit.",
+          "th": "ถ้าลืมให้ศุลกากรตรวจ ระบบอาจเรียกเก็บเงินคืนจากบัตรเครดิตที่ใช้ค้ำประกัน"
+        }
+      ],
+      "notes": [
+        {
+          "ko": "시내환급은 공항까지 갈 시간이 없거나 현금이 급할 때 유용하지만, 출국 당일 세관 확인 동선을 꼭 남겨 두세요.",
+          "en": "Downtown refund is useful if you need cash early, but you must still leave time for customs confirmation on departure day.",
+          "th": "การคืนในเมืองเหมาะเมื่อต้องการเงินสดเร็ว แต่ต้องเผื่อเวลาให้ศุลกากรตรวจในวันออกจากประเทศ"
+        },
+        {
+          "ko": "시내 창구에서 받은 환급은 운영사가 자기 전표만 처리하므로, 여러 운영사 전표를 한 번에 처리하려면 공항·항만 공동 창구를 이용하세요.",
+          "en": "Downtown desks handle only their own operator’s vouchers; for vouchers from several operators, use the shared airport/port counters.",
+          "th": "เคาน์เตอร์ในเมืองรับเฉพาะของผู้ให้บริการตนเอง หากมีหลายผู้ให้บริการให้ไปเคาน์เตอร์ร่วมที่สนามบิน/ท่าเรือ"
+        }
+      ]
+    },
+    {
+      "id": "mailbox",
+      "order": 4,
+      "name": {
+        "ko": "우편함 환급",
+        "en": "Mailbox refund",
+        "th": "คืนภาษีทางตู้ไปรษณีย์"
+      },
+      "short": {
+        "ko": "세관 확인 후 봉투에 넣어 신청",
+        "en": "After customs confirmation, drop the voucher in the mailbox",
+        "th": "หลังศุลกากรตรวจแล้วหย่อนในตู้ไปรษณีย์"
+      },
+      "limit": {
+        "ko": "15,000원 이상",
+        "en": "KRW 15,000+",
+        "th": "ตั้งแต่ 15,000 วอน"
+      },
+      "where": {
+        "ko": "환급 창구가 없는 공항·항구(청주·무안·양양·대구공항, 군산·속초항 등) 및 창구 운영시간 밖",
+        "en": "Airports/ports without a counter (Cheongju, Muan, Yangyang, Daegu, Gunsan, Sokcho, etc.) and outside counter hours",
+        "th": "สนามบิน/ท่าเรือที่ไม่มีเคาน์เตอร์ (ชองจู มูอัน ยางยาง แดกู ท่าเรือคุนซัน โซกโช ฯลฯ) และนอกเวลาเคาน์เตอร์"
+      },
+      "steps": [
+        {
+          "ko": "세관에서 반출확인을 받은 환급전표 봉투에 구매자 정보와 환급 방법(카드·알리페이·위챗페이 등)을 적습니다.",
+          "en": "On the envelope of the customs-confirmed voucher, write the purchaser details and refund method (card, Alipay, WeChat Pay, etc.).",
+          "th": "กรอกข้อมูลผู้ซื้อและวิธีรับเงิน (บัตร Alipay WeChat Pay ฯลฯ) บนซองใบเสร็จที่ศุลกากรตรวจแล้ว"
+        },
+        {
+          "ko": "우편함에 넣습니다.",
+          "en": "Drop it in the mailbox.",
+          "th": "หย่อนลงตู้ไปรษณีย์"
+        },
+        {
+          "ko": "운영사가 확인한 뒤 신용카드 등으로 환급금이 입금됩니다(보통 1~2개월).",
+          "en": "The operator processes it and credits the refund to your card (usually 1–2 months).",
+          "th": "ผู้ให้บริการตรวจสอบแล้วจะคืนเงินเข้าบัตร (ปกติประมาณ 1–2 เดือน)"
+        }
+      ],
+      "notes": [
+        {
+          "ko": "봉투 정보가 빠지거나 잘못되면 환급이 거절될 수 있습니다. 영수증과 전표 사진을 남겨 두세요.",
+          "en": "Missing or wrong envelope details can cause rejection. Keep photos of the receipt and voucher.",
+          "th": "ข้อมูลในซองขาดหรือผิดอาจถูกปฏิเสธ เก็บรูปใบเสร็จและใบเสร็จคืนภาษีไว้"
+        }
+      ]
+    },
+    {
+      "id": "mobile",
+      "order": 5,
+      "name": {
+        "ko": "모바일 환급",
+        "en": "Mobile refund",
+        "th": "คืนภาษีผ่านมือถือ"
+      },
+      "short": {
+        "ko": "세관 확인 후 운영사 앱·모바일 사이트로 신청",
+        "en": "After customs confirmation, apply via the operator’s app or mobile site",
+        "th": "หลังศุลกากรตรวจแล้วยื่นผ่านแอปหรือเว็บมือถือของผู้ให้บริการ"
+      },
+      "limit": {
+        "ko": "15,000원 이상",
+        "en": "KRW 15,000+",
+        "th": "ตั้งแต่ 15,000 วอน"
+      },
+      "where": {
+        "ko": "환급창구운영사업자(Global Blue, GLOBAL TAX FREE, Easy Tax Refund 등) 앱·모바일 환급 사이트",
+        "en": "Refund operator apps/mobile sites (Global Blue, GLOBAL TAX FREE, Easy Tax Refund, etc.)",
+        "th": "แอปหรือเว็บมือถือของผู้ให้บริการ (Global Blue, GLOBAL TAX FREE, Easy Tax Refund ฯลฯ)"
+      },
+      "steps": [
+        {
+          "ko": "매장에서 받은 환급전표와 여권 번호를 준비합니다.",
+          "en": "Prepare the refund voucher from the store and your passport number.",
+          "th": "เตรียมใบเสร็จคืนภาษีจากร้านและเลขหนังสือเดินทาง"
+        },
+        {
+          "ko": "출국 때 세관 반출확인을 받습니다.",
+          "en": "Get customs export confirmation at departure.",
+          "th": "ให้ศุลกากรตรวจการนำออกตอนออกจากประเทศ"
+        },
+        {
+          "ko": "운영사 앱/사이트에서 환급전표를 제출하고 카드·지갑으로 환급을 받습니다.",
+          "en": "Submit the voucher in the operator’s app/site and receive the refund to your card or wallet.",
+          "th": "ส่งใบเสร็จในแอป/เว็บของผู้ให้บริการ แล้วรับเงินคืนเข้าบัตรหรือวอลเล็ต"
+        }
+      ],
+      "notes": [
+        {
+          "ko": "Global Blue는 공항·항구 공공 와이파이에서 모바일 세관 확인 서비스를 안내하지만, 모든 운영사·공항에서 지원하지는 않습니다. 현장 안내를 우선하세요.",
+          "en": "Global Blue notes a mobile customs-verification service on airport/port public Wi-Fi, but not every operator or airport supports it. Follow on-site signs.",
+          "th": "Global Blue มีบริการยืนยันศุลกากรผ่านมือถือเมื่อใช้ Wi-Fi สาธารณะที่สนามบิน/ท่าเรือ แต่ไม่ใช่ทุกผู้ให้บริการหรือทุกสนามบินที่รองรับ ให้ดูประกาศหน้างาน"
+        }
+      ]
+    }
+  ],
+  "customsValidation": {
+    "title": {
+      "ko": "세관 반출확인 — 가장 중요한 단계",
+      "en": "Customs export confirmation — the critical step",
+      "th": "การตรวจการนำออกโดยศุลกากร — ขั้นตอนสำคัญที่สุด"
+    },
+    "summary": {
+      "ko": "환급을 받았거나 받으려는 외국인 관광객은 출국할 때 출국항 관할 세관장에게 구입 물품과 물품판매확인서(또는 환급전표) 1부를 제시하고 확인을 받아야 합니다. 세관 확인이 없으면 환급은 지급되지 않습니다.",
+      "en": "A foreign tourist who received or will receive a tax refund must present the purchased goods and the sales confirmation/refund voucher to the head of customs at the departure port. Without customs confirmation, no refund is paid.",
+      "th": "นักท่องเที่ยวต่างชาติที่ได้รับหรือจะได้รับเงินคืนภาษีต้องนำสินค้าและใบยืนยันการขาย/ใบเสร็จคืนภาษีไปแสดงต่อศุลกากร ณ ด่านออกจากประเทศ หากไม่มีการตรวจของศุลกากรจะไม่ได้รับเงินคืน"
+    },
+    "flowAirport": [
+      {
+        "ko": "① 공항 도착 → ② 체크인 전 세관·자동확인 키오스크에서 물품·여권·환급전표 제시 → ③ 반출확인(도장 또는 전산 확인) → ④ 탑승수속·수하물 위탁 → ⑤ 출국장 안 환급 창구·키오스크에서 환급 수령(또는 우편함)",
+        "en": "① Arrive at the airport → ② Before check-in, show goods, passport, and refund voucher at customs or a self-verification kiosk → ③ Receive export confirmation (stamp or electronic) → ④ Check in and drop bags → ⑤ Collect the refund at a counter/kiosk inside the departure area (or use the mailbox)",
+        "th": "① ถึงสนามบิน → ② ก่อนเช็กอิน แสดงสินค้า หนังสือเดินทาง และใบเสร็จต่อศุลกากรหรือตู้ตรวจ → ③ รับการยืนยันการนำออก (ประทับตราหรือบันทึกอิเล็กทรอนิกส์) → ④ เช็กอินและฝากกระเป๋า → ⑤ รับเงินคืนที่เคาน์เตอร์/ตู้ในเขตขาออก (หรือใช้ตู้ไปรษณีย์)"
+      },
+      {
+        "ko": "세관이 물품 검사를 요청할 수 있습니다. 출국 당일에는 환급 대상 물품을 기내 반입 수하물 또는 바로 꺼낼 수 있는 캐리어에 넣으세요.",
+        "en": "Customs may inspect the goods. On departure day, keep refundable items in your carry-on or in a bag you can open easily.",
+        "th": "ศุลกากรอาจขอดูสินค้า ในวันออกจากประเทศให้เก็บสินค้าที่ขอคืนไว้ในกระเป๋าถือขึ้นเครื่องหรือกระเป๋าที่เปิดได้ง่าย"
+      },
+      {
+        "ko": "세관 확인을 받은 전표에는 유효기간(Export Expiry)이 있습니다. 기한 안에 재출국할 때 다시 제시하면 확인받을 수 있습니다(운영사·전표 기준).",
+        "en": "Confirmed vouchers have an export expiry date. If you re-enter and leave again within that period, you can present the goods and voucher again (per operator/voucher terms).",
+        "th": "ใบเสร็จที่ตรวจแล้วมีวันหมดอายุ (Export Expiry) หากกลับเข้าและออกใหม่ภายในกำหนด สามารถนำสินค้าและใบเสร็จมาแสดงอีกครั้งได้ (ตามเงื่อนไขผู้ให้บริการและใบเสร็จ)"
+      }
+    ],
+    "faq": [
+      {
+        "q": {
+          "ko": "즉시환급받은 물건도 세관 확인이 필요한가요?",
+          "en": "Do immediate-refund items also need customs confirmation?",
+          "th": "สินค้าที่ได้รับคืนทันทีต้องให้ศุลกากรตรวจด้วยไหม?"
+        },
+        "a": {
+          "ko": "네. 출국할 때 물품을 제시하고 확인을 받아야 합니다. 세관이 검사할 수 있으므로 물건을 캐리어에 먼저 넣지 마세요.",
+          "en": "Yes. You must present the goods at departure. Customs may inspect them, so do not put them in checked luggage first.",
+          "th": "ต้องนำสินค้าไปแสดงและรับการตรวจตอนออกจากประเทศ ศุลกากรอาจขอดู จึงอย่าเพิ่งใส่กระเป๋าโหลด"
+        }
+      },
+      {
+        "q": {
+          "ko": "세관 확인을 못 받으면 어떻게 되나요?",
+          "en": "What happens if I miss customs confirmation?",
+          "th": "ถ้าไม่ได้ให้ศุลกากรตรวจจะเกิดอะไรขึ้น?"
+        },
+        "a": {
+          "ko": "일반환급은 지급되지 않습니다. 시내환급에서 현금을 이미 받았다면 담보 신용카드로 청구될 수 있습니다. 전표 유효기간 안에 재출국 때 다시 시도할 수 있습니다.",
+          "en": "The general refund is not paid. If you already received cash downtown, the deposit credit card may be charged. You can try again on a later departure within the voucher’s export expiry.",
+          "th": "แบบคืนภาษีทั่วไปจะไม่ได้รับเงิน ถ้ารับเงินสดในเมืองไปแล้ว อาจถูกเรียกเก็บจากบัตรเครดิตค้ำประกัน สามารถลองใหม่ตอนออกครั้งถัดไปภายในวันหมดอายุของใบเสร็จ"
+        }
+      }
+    ]
+  },
+  "refundAmount": {
+    "title": {
+      "ko": "얼마 돌려받나",
+      "en": "How much you get back",
+      "th": "ได้รับเงินคืนเท่าไหร่"
+    },
+    "explainer": {
+      "ko": "한국 가격표에는 부가가치세 10%가 이미 포함되어 있습니다. 결제액에서 세금을 계산하면 결제액 × 10/110 = 결제액 ÷ 11(약 9.09%)이고, 여기서 환급창구운영사업자가 국세청장이 승인한 수수료를 뺍니다. 그래서 실제 환급률은 구매액의 대략 5~8%이며 금액·운영사·수령 방법에 따라 다릅니다.",
+      "en": "Korean shelf prices already include 10% VAT. The VAT inside the price is the price × 10/110 = the price ÷ 11 (about 9.09%). The refund operator then deducts a fee approved by the National Tax Service, so the actual refund is roughly 5–8% of the purchase price and varies by amount, operator, and payout method.",
+      "th": "ป้ายราคาในเกาหลีรวมภาษีมูลค่าเพิ่ม 10% ไว้แล้ว ภาษีในราคาคือราคา × 10/110 = ราคา ÷ 11 (ประมาณ 9.09%) จากนั้นผู้ให้บริการหักค่าธรรมเนียมที่กรมสรรพากรอนุมัติ เงินคืนจริงจึงประมาณ 5–8% ของยอดซื้อ ขึ้นกับจำนวนเงิน ผู้ให้บริการ และช่องทางรับเงิน"
+    },
+    "formula": "VAT = price ÷ 11; refund = VAT − operator fee (approved by NTS)",
+    "exampleNote": {
+      "ko": "아래는 GLOBAL TAX FREE 공개 요율표 구간 예시(2026-05 IR 자료·공개 요율표 기준)이며 다른 운영사는 다를 수 있습니다. 카드·모바일 입금은 현금보다 적을 수 있습니다. 실제 금액은 환급전표에 적힌 금액을 따릅니다.",
+      "en": "The table below is an example from GLOBAL TAX FREE’s published rate table (2026-05 IR material and rate table); other operators may differ. Card/mobile payouts can be less than cash. The amount on your refund voucher is final.",
+      "th": "ตารางด้านล่างเป็นตัวอย่างจากตารางอัตราของ GLOBAL TAX FREE (เอกสาร IR 05/2026 และตารางอัตราที่เผยแพร่) ผู้ให้บริการอื่นอาจต่างกัน การรับเข้าบัตร/มือถืออาจน้อยกว่าเงินสด ยอดบนใบเสร็จคืนภาษีเป็นยอดสุดท้าย"
+    },
+    "examples": [
+      {
+        "purchase": 15000,
+        "vat": 1364,
+        "refund": 1000,
+        "pct": 6.67
+      },
+      {
+        "purchase": 30000,
+        "vat": 2727,
+        "refund": 2000,
+        "pct": 6.67
+      },
+      {
+        "purchase": 50000,
+        "vat": 4545,
+        "refund": 3000,
+        "pct": 6.0
+      },
+      {
+        "purchase": 100000,
+        "vat": 9091,
+        "refund": 7000,
+        "pct": 7.0
+      },
+      {
+        "purchase": 300000,
+        "vat": 27273,
+        "refund": 19000,
+        "pct": 6.33
+      },
+      {
+        "purchase": 500000,
+        "vat": 45455,
+        "refund": 35000,
+        "pct": 7.0
+      },
+      {
+        "purchase": 1000000,
+        "vat": 90909,
+        "refund": 75000,
+        "pct": 7.5
+      },
+      {
+        "purchase": 2000000,
+        "vat": 181818,
+        "refund": 150000,
+        "pct": 7.5
+      },
+      {
+        "purchase": 5000000,
+        "vat": 454545,
+        "refund": 390000,
+        "pct": 7.8
+      },
+      {
+        "purchase": 6000000,
+        "vat": 545455,
+        "refund": 490900,
+        "pct": 8.18
+      }
+    ],
+    "cliffNote": {
+      "ko": "요율표는 구간형이라 29,999원(환급 1,000원)과 30,000원(환급 2,000원), 99,999원(5,000원)과 100,000원(7,000원)처럼 1원 차이로 환급액이 크게 달라지는 지점이 있습니다. 100만원 이상은 매장 즉시환급이 되지 않습니다.",
+      "en": "The rate table is tiered: KRW 29,999 (refund KRW 1,000) vs KRW 30,000 (KRW 2,000), or KRW 99,999 (KRW 5,000) vs KRW 100,000 (KRW 7,000) show how one won can change the refund. From KRW 1,000,000, store immediate refund is no longer available.",
+      "th": "ตารางอัตราเป็นแบบขั้นบันได เช่น 29,999 วอน (คืน 1,000 วอน) กับ 30,000 วอน (คืน 2,000 วอน) หรือ 99,999 วอน (5,000 วอน) กับ 100,000 วอน (7,000 วอน) ต่างกันแค่วอนเดียวเงินคืนต่างกันมาก ตั้งแต่ 1,000,000 วอนขึ้นไปไม่สามารถคืนทันทีที่ร้านได้"
+    },
+    "noRefundCases": [
+      {
+        "ko": "부가세 면제·0% 품목(도서·우표·생식품 등)",
+        "en": "VAT-exempt / zero-rated items (books, stamps, fresh food, etc.)",
+        "th": "สินค้าปลอดภาษี/อัตรา 0% (หนังสือ แสตมป์ อาหารสด ฯลฯ)"
+      },
+      {
+        "ko": "서비스·소비한 음식과 음료",
+        "en": "Services and consumed food or drinks",
+        "th": "บริการและอาหารเครื่องดื่มที่บริโภคแล้ว"
+      },
+      {
+        "ko": "면세점에서 산 물품",
+        "en": "Duty-free purchases",
+        "th": "สินค้าที่ซื้อจากร้านดิวตี้ฟรี"
+      },
+      {
+        "ko": "개봉·사용한 물품",
+        "en": "Opened or used items",
+        "th": "สินค้าที่เปิดหรือใช้แล้ว"
+      }
+    ]
+  },
+  "items": {
+    "refundableExamples": {
+      "title": {
+        "ko": "환급 대상이 되는 대표 물품",
+        "en": "Typical refundable goods",
+        "th": "สินค้าที่ขอคืนได้โดยทั่วไป"
+      },
+      "list": [
+        {
+          "ko": "의류·신발·가방·액세서리",
+          "en": "Clothing, shoes, bags, accessories",
+          "th": "เสื้อผ้า รองเท้า กระเป๋า เครื่องประดับ"
+        },
+        {
+          "ko": "화장품·향수",
+          "en": "Cosmetics, perfume",
+          "th": "เครื่องสำอาง น้ำหอม"
+        },
+        {
+          "ko": "가전제품·생활용품",
+          "en": "Home appliances and household goods",
+          "th": "เครื่องใช้ไฟฟ้าและของใช้ในบ้าน"
+        },
+        {
+          "ko": "인삼·홍삼 등 과세 물품",
+          "en": "Ginseng, red ginseng, and other taxable goods",
+          "th": "โสม โสมแดง และสินค้าที่ต้องเสียภาษีอื่น ๆ"
+        },
+        {
+          "ko": "개봉·사용하지 않은 상태로 휴대 반출 가능한 물품",
+          "en": "Items you can carry out unused and unopened",
+          "th": "สินค้าที่ยังไม่เปิด/ยังไม่ใช้และสามารถนำติดตัวออกไปได้"
+        }
+      ],
+      "accommodation": {
+        "ko": "숙박: 특례 적용 숙박시설에서 외국인 개별관광객(FIT)이 부가세 포함 요금으로 최대 30박까지 이용한 객실 요금(요금에 포함된 조식 포함). 30박 초과, 별도 구매 조식·서비스 요금, 단체관광객(package tour)은 제외됩니다.",
+        "en": "Accommodation: for foreign individual tourists (FIT), room charges at special accommodation facilities with VAT included, up to 30 nights (including breakfast if included in the room rate). Stays over 30 nights, separately purchased breakfast/services, and group tourists (package tours) are excluded.",
+        "th": "ที่พัก: สำหรับนักท่องเที่ยวต่างชาติแบบรายบุคคล (FIT) ค่าห้องพักในที่พักตามมาตรการพิเศษรวมภาษี ไม่เกิน 30 คืน (รวมอาหารเช้าที่รวมในค่าห้อง) ส่วนที่เกิน 30 คืน อาหารเช้าหรือบริการที่ซื้อแยก และทัวร์กลุ่มไม่รวม"
+      }
+    },
+    "notRefundable": {
+      "title": {
+        "ko": "환급 불가 품목·서비스",
+        "en": "Items and services you cannot refund",
+        "th": "สินค้าและบริการที่ขอคืนไม่ได้"
+      },
+      "list": [
+        {
+          "id": "food-drink",
+          "label": {
+            "ko": "조리·소비한 음식과 음료 (식음료·소비 완료품)",
+            "en": "Cooked or consumed food and drinks (food & beverage items already consumed)",
+            "th": "อาหารและเครื่องดื่มที่ปรุงหรือบริโภคแล้ว (อาหารเครื่องดื่มที่ใช้หมดแล้ว)"
+          },
+          "detail": {
+            "ko": "식당·카페·길거리 음식처럼 먹고 남기거나 소비한 것은 세관이 물품으로 확인할 수 없어 환급 대상이 아닙니다. 포장·미개봉 식품도 면세점·부가세 0% 품목이면 제외됩니다.",
+            "en": "Food you ate or drank (restaurants, cafes, street food) cannot be verified by customs as goods, so it is not refundable. Packaged unopened food can also be excluded if it is duty-free or zero-rated.",
+            "th": "อาหารที่รับประทานหรือดื่มแล้ว (ร้านอาหาร คาเฟ่ อาหารข้างทาง) ศุลกากรไม่สามารถตรวจเป็นสินค้าได้จึงขอคืนไม่ได้ อาหาร packaged ที่ยังไม่เปิดอาจไม่รวมหากเป็นสินค้าดิวตี้ฟรีหรืออัตราภาษี 0%"
+          },
+          "evidence": "KTO not eligible: cooked food; Global Blue zero-rated items"
+        },
+        {
+          "id": "opened-used",
+          "label": {
+            "ko": "개봉·사용한 물품",
+            "en": "Opened or used items",
+            "th": "สินค้าที่เปิดหรือใช้แล้ว"
+          },
+          "detail": {
+            "ko": "출국 전에 뜯거나 쓴 물품은 환급 대상에서 빠집니다.",
+            "en": "Items opened or used before departure are not eligible.",
+            "th": "สินค้าที่เปิดหรือใช้งานก่อนออกจากประเทศไม่เข้าเงื่อนไข"
+          },
+          "evidence": "KTO"
+        },
+        {
+          "id": "services",
+          "label": {
+            "ko": "서비스 (마사지·식사 등)",
+            "en": "Services (massage, meals, etc.)",
+            "th": "บริการ (นวด อาหาร ฯลฯ)"
+          },
+          "detail": {
+            "ko": "물품으로 반출 확인을 할 수 없는 서비스는 환급 대상이 아닙니다.",
+            "en": "Services that cannot be verified as exported goods are not refundable.",
+            "th": "บริการที่ไม่สามารถตรวจเป็นสินค้านำออกไม่ได้"
+          },
+          "evidence": "KTO, Global Blue"
+        },
+        {
+          "id": "duty-free",
+          "label": {
+            "ko": "면세점(Duty Free)에서 산 물품",
+            "en": "Goods bought at duty-free shops",
+            "th": "สินค้าที่ซื้อจากร้านดิวตี้ฟรี"
+          },
+          "detail": {
+            "ko": "면세점 물품은 처음부터 세금이 빠진 가격이라 Tax Refund 대상이 아닙니다. 입국 면세한도는 USD 800 기준입니다.",
+            "en": "Duty-free goods are already sold tax-free and are not eligible for Tax Refund. The import allowance is USD 800.",
+            "th": "สินค้าดิวตี้ฟรีขายราคาไม่รวมภาษีอยู่แล้ว จึงไม่อยู่ในระบบ Tax Refund วงเงินปลอดภาษีนำเข้าอยู่ที่ USD 800"
+          },
+          "evidence": "KTO"
+        },
+        {
+          "id": "tobacco",
+          "label": {
+            "ko": "담배",
+            "en": "Tobacco",
+            "th": "ยาสูบ"
+          },
+          "detail": {
+            "ko": "Global Blue는 담배를 환급 불가 품목으로 안내합니다.",
+            "en": "Global Blue lists tobacco as not refundable.",
+            "th": "Global Blue ระบุว่ายาสูบขอคืนไม่ได้"
+          },
+          "evidence": "Global Blue Korea"
+        },
+        {
+          "id": "controlled",
+          "label": {
+            "ko": "중독성·습관성 의약품",
+            "en": "Addictive or habit-forming medicines",
+            "th": "ยาที่ทำให้ติดหรือยาที่ใช้เป็นประจำ"
+          },
+          "detail": {
+            "ko": "약사법상 중독성·습관성 의약품 등은 대상 재화에서 제외됩니다.",
+            "en": "Addictive/habit-forming medicines under the Pharmaceutical Affairs Act are excluded.",
+            "th": "ยาที่ทำให้ติดหรือใช้เป็นประจำตามกฎหมายยาไม่รวมอยู่ในสินค้าที่ขอคืน"
+          },
+          "evidence": "특례규정 제3조"
+        },
+        {
+          "id": "prohibited",
+          "label": {
+            "ko": "총포·도검·화약류, 문화재, 법령상 수출 제한 물품",
+            "en": "Firearms, swords, explosives, cultural properties, export-restricted goods",
+            "th": "อาวุธปืน ดาบ วัตถุระเบิด โบราณวัตถุ และสินค้าที่กฎหมายจำกัดการส่งออก"
+          },
+          "detail": {
+            "ko": "법령에 따라 거래·수출이 제한되는 물품은 환급 대상이 아닙니다.",
+            "en": "Goods restricted by law cannot be refunded.",
+            "th": "สินค้าที่กฎหมายจำกัดการซื้อขายหรือส่งออกขอคืนไม่ได้"
+          },
+          "evidence": "특례규정 제3조, KTO"
+        },
+        {
+          "id": "zero-rated",
+          "label": {
+            "ko": "부가세율 0% 품목 (도서·우표·생식품 등)",
+            "en": "Zero-rated items (books, stamps, fresh food, etc.)",
+            "th": "สินค้าอัตราภาษี 0% (หนังสือ แสตมป์ อาหารสด ฯลฯ)"
+          },
+          "detail": {
+            "ko": "Global Blue는 부가가치세율이 0%인 품목을 환급 불가로 안내합니다.",
+            "en": "Global Blue lists items with a 0% VAT rate as not refundable.",
+            "th": "Global Blue ระบุว่าสินค้าอัตราภาษี 0% ขอคืนไม่ได้"
+          },
+          "evidence": "Global Blue Korea"
+        }
+      ]
+    }
+  },
+  "operators": [
+    {
+      "id": "global-blue",
+      "name": "Global Blue",
+      "koreaName": "글로벌블루",
+      "url": "https://www.globalblue.com/ko/shoppers/how-to-shop-tax-free/destinations/south-korea",
+      "note": {
+        "ko": "공항·시내 환급 데스크·키오스크. 도심 환급 후 21일 내(유니온페이 15일) 출국 세관 확인 안내.",
+        "en": "Airport and downtown refund desks/kiosks. Advises customs confirmation within 21 days of a downtown refund (15 days for UnionPay).",
+        "th": "เคาน์เตอร์/ตู้คืนภาษีในสนามบินและในเมือง แนะนำให้ยืนยันศุลกากรภายใน 21 วันหลังคืนในเมือง (UnionPay 15 วัน)"
+      },
+      "status": "operator-official"
+    },
+    {
+      "id": "global-tax-free",
+      "name": "GLOBAL TAX FREE",
+      "koreaName": "글로벌텍스프리",
+      "url": "https://web.gtfetrs.com/",
+      "phone": "02-518-0837",
+      "note": {
+        "ko": "국내 1위 사업자(2005년 설립). 시내 유인 환급소·무인 키오스크·공항 환급 창구 운영. 요율표 공개.",
+        "en": "Korea’s largest operator (founded 2005), with staffed downtown desks, kiosks, and airport counters. Publishes a refund rate table.",
+        "th": "ผู้ให้บริการรายใหญ่ที่สุดในเกาหลี (ก่อตั้ง 2005) มีเคาน์เตอร์ในเมือง ตู้คืนภาษี และเคาน์เตอร์สนามบิน เผยแพร่ตารางอัตราคืนเงิน"
+      },
+      "status": "operator-official"
+    },
+    {
+      "id": "cube-refund",
+      "name": "CubeRefund",
+      "koreaName": "큐브리펀드",
+      "url": "https://www.cuberefund.com/",
+      "phone": "02-6925-2033",
+      "note": {
+        "ko": "국세청 지정 환급창구운영사업자. 롯데정보통신 계열(2010년 설립).",
+        "en": "NTS-designated refund operator, affiliated with Lotte Information & Communication (founded 2010).",
+        "th": "ผู้ให้บริการคืนภาษีที่ได้รับแต่งตั้งจากกรมสรรพากร ในเครือ Lotte Information & Communication (ก่อตั้ง 2010)"
+      },
+      "status": "operator-official"
+    },
+    {
+      "id": "easy-tax-refund",
+      "name": "Easy Tax Refund",
+      "koreaName": "이지택스리펀드",
+      "url": "https://www.easytaxrefund.co.kr/",
+      "note": {
+        "ko": "KICC(한국정보통신) 운영. 매장 환급전표·시내·공항 환급 안내.",
+        "en": "Operated by KICC (Korea Information & Communications). Store vouchers and downtown/airport refund guidance.",
+        "th": "ดำเนินการโดย KICC (Korea Information & Communications) ให้บริการใบเสร็จคืนภาษีที่ร้านและคืนเงินในเมือง/สนามบิน"
+      },
+      "status": "operator-official"
+    },
+    {
+      "id": "nice-tax-free",
+      "name": "NICE TAX FREE",
+      "koreaName": "나이스택스프리",
+      "url": "https://www.nicetaxfree.co.kr/",
+      "phone": "02-2187-2700",
+      "note": {
+        "ko": "나이스정보통신 운영. 국세청 지정 환급창구운영사업자.",
+        "en": "Operated by NICE Information & Communication; an NTS-designated refund operator.",
+        "th": "ดำเนินการโดย NICE Information & Communication เป็นผู้ให้บริการคืนภาษีที่กรมสรรพากรแต่งตั้ง"
+      },
+      "status": "operator-official"
+    },
+    {
+      "id": "ktp",
+      "name": "KTP (Korea Tax Free Payment)",
+      "koreaName": "KTP",
+      "url": "https://www.ktaxpay.com/",
+      "note": {
+        "ko": "KTO가 안내하는 환급창구운영사업자 중 하나.",
+        "en": "One of the refund operators listed by KTO.",
+        "th": "หนึ่งในผู้ให้บริการคืนภาษีที่ KTO แนะนำ"
+      },
+      "status": "operator-official"
+    }
+  ],
+  "mistakes": {
+    "title": {
+      "ko": "자주 하는 실수 8가지",
+      "en": "8 common mistakes",
+      "th": "ข้อผิดพลาดที่พบบ่อย 8 ข้อ"
+    },
+    "items": [
+      {
+        "ko": "수하물을 먼저 부치고 세관 확인을 못 받음 → 물건을 꺼낼 수 없어 환급 불가. 체크인 전에 세관부터.",
+        "en": "Checking in bags before customs confirmation → you cannot show the goods and lose the refund. Visit customs before check-in.",
+        "th": "ฝากกระเป๋าก่อนตรวจศุลกากร → เปิดกระเป๋าไม่ได้และอดเงินคืน ให้ไปศุลกากรก่อนเช็กอิน"
+      },
+      {
+        "ko": "14,999원처럼 15,000원 미만 영수증을 모아 합산하려 함 → 영수증(거래) 단위로 15,000원 이상이어야 함.",
+        "en": "Trying to combine receipts below KRW 15,000 → each transaction/receipt must be KRW 15,000 or more.",
+        "th": "พยายามรวมใบเสร็จที่ต่ำกว่า 15,000 วอน → ต้องมียอดตั้งแต่ 15,000 วอนต่อใบเสร็จ/ต่อครั้ง"
+      },
+      {
+        "ko": "100만원 정확히 결제 → 즉시환급 불가. 99만원대로 나누거나 일반환급 전표 요청.",
+        "en": "Paying exactly KRW 1,000,000 → not eligible for immediate refund. Split below KRW 1,000,000 or ask for a general refund voucher.",
+        "th": "จ่ายพอดี 1,000,000 วอน → ไม่ได้คืนทันที ให้แยกยอดให้ต่ำกว่า 1,000,000 วอนหรือขอใบเสร็จทั่วไป"
+      },
+      {
+        "ko": "즉시환급 누계 500만원 초과 → 이후 매장에서 즉시환급 불가. 남은 구매는 일반환급으로.",
+        "en": "Going over the KRW 5,000,000 immediate-refund cumulative cap → later store purchases cannot use immediate refund; use general refund.",
+        "th": "ยอดคืนทันทีสะสมเกิน 5,000,000 วอน → ครั้งต่อไปคืนทันทีที่ร้านไม่ได้ ต้องใช้แบบทั่วไป"
+      },
+      {
+        "ko": "물건을 개봉·사용 → 환급 불가. 출국할 때까지 미개봉·미사용으로 보관.",
+        "en": "Opening or using the goods → no refund. Keep them unused and unopened until departure.",
+        "th": "เปิดหรือใช้สินค้า → ขอคืนไม่ได้ เก็บไว้ไม่เปิดไม่ใช้จนกว่าจะออกจากประเทศ"
+      },
+      {
+        "ko": "3개월 반출 기한 초과 → 환급 불가. 또한 미반출 물품이 있으면 이후 구매분 즉시환급도 제한.",
+        "en": "Missing the 3-month export deadline → no refund. Un-exported goods also block immediate refunds on later purchases.",
+        "th": "เลยกำหนดนำออก 3 เดือน → ขอคืนไม่ได้ และถ้ามีสินค้าที่ไม่ได้นำออกจะกระทบการคืนทันทีครั้งต่อไป"
+      },
+      {
+        "ko": "시내환급 후 출국 세관 확인 생략 → 담보 신용카드로 청구될 수 있음.",
+        "en": "Skipping customs confirmation after a downtown refund → the deposit credit card can be charged.",
+        "th": "รับคืนในเมืองแล้วไม่ให้ศุลกากรตรวจตอนออก → อาจถูกเรียกเก็บจากบัตรค้ำประกัน"
+      },
+      {
+        "ko": "국내 취업·체류 6개월 이상인데 관광객 기준으로 구매 → 환급 대상 아님.",
+        "en": "Buying as a tourist while employed in Korea or staying 6+ months → not eligible.",
+        "th": "ซื้อในฐานะนักท่องเที่ยวทั้งที่ทำงานในเกาหลีหรือพำนักเกิน 6 เดือน → ไม่เข้าเงื่อนไข"
+      }
+    ]
+  },
+  "faq": [
+    {
+      "id": "q1",
+      "q": {
+        "ko": "최소 얼마 이상 사야 세금 환급을 받나요?",
+        "en": "What is the minimum purchase for a tax refund?",
+        "th": "ต้องซื้อขั้นต่ำเท่าไหร่จึงขอคืนภาษีได้?"
+      },
+      "a": {
+        "ko": "1회 결제(세금 포함) 15,000원 이상입니다. 14,999원은 대상이 아닙니다. 같은 매장에서 한 번에 결제한 영수증 단위로 확인하세요.",
+        "en": "KRW 15,000 or more per transaction, tax included. KRW 14,999 does not qualify. Check each receipt/transaction.",
+        "th": "ยอดซื้อต่อครั้งรวมภาษีตั้งแต่ 15,000 วอนขึ้นไป ยอด 14,999 วอนไม่เข้าเงื่อนไข ให้ดูตามใบเสร็จต่อครั้ง"
+      }
+    },
+    {
+      "id": "q2",
+      "q": {
+        "ko": "즉시환급 한도는 얼마인가요?",
+        "en": "What are the immediate refund limits?",
+        "th": "วงเงินคืนทันทีเท่าไหร่?"
+      },
+      "a": {
+        "ko": "1회 결제 100만원 미만, 입국 후 즉시환급을 받은 총 거래가액 500만원 이하입니다. 2024년 1월 1일 구입분부터 1회 100만원·총 500만원으로 시행 중입니다.",
+        "en": "Under KRW 1,000,000 per transaction and KRW 5,000,000 or less in total immediate-refund purchases per entry. This doubled from the old limits for purchases from 1 Jan 2024.",
+        "th": "ต่อครั้งต่ำกว่า 1,000,000 วอน และยอดสะสมหลังเข้าประเทศไม่เกิน 5,000,000 วอน (ใช้ตั้งแต่การซื้อวันที่ 1 ม.ค. 2024)"
+      }
+    },
+    {
+      "id": "q3",
+      "q": {
+        "ko": "100만원짜리 물건을 샀는데 즉시환급이 안 됐어요.",
+        "en": "I bought a KRW 1,000,000 item but got no immediate refund.",
+        "th": "ซื้อสินค้า 1,000,000 วอนแต่ไม่ได้รับคืนทันที"
+      },
+      "a": {
+        "ko": "법령상 100만원 \"미만\"만 즉시환급 대상이라 정확히 100만원은 안 됩니다. 일반환급 전표를 받아 출국 때 세관 확인 후 환급받으세요. 다음에는 99만원대로 나누어 결제하세요.",
+        "en": "The law covers “under” KRW 1,000,000, so exactly KRW 1,000,000 does not qualify. Ask for a general refund voucher and claim at departure after customs confirmation. Next time, split the payment below KRW 1,000,000.",
+        "th": "กฎหมายกำหนด \"ต่ำกว่า\" 1,000,000 วอน ยอดพอดีจึงไม่ได้ ขอใบเสร็จแบบทั่วไปแล้วไปรับคืนตอนออกหลังศุลกากรตรวจ ครั้งหน้าควรแยกยอดให้ต่ำกว่า 1,000,000 วอน"
+      }
+    },
+    {
+      "id": "q4",
+      "q": {
+        "ko": "시내환급과 공항환급은 무엇이 다른가요?",
+        "en": "How do downtown and airport refunds differ?",
+        "th": "คืนในเมืองกับคืนที่สนามบินต่างกันอย่างไร?"
+      },
+      "a": {
+        "ko": "시내환급은 여권·환급전표·신용카드로 시내 창구·키오스크에서 600만원 이하 전표를 먼저 환급받는 방식입니다(현금은 카드 담보). 공항환급은 출국 때 세관 확인 후 공항 창구·키오스크에서 받으며 금액 상한이 없습니다. 두 방식 모두 출국 때 세관 반출확인이 필요합니다.",
+        "en": "Downtown refund lets you claim receipts up to KRW 6,000,000 early with a passport, voucher, and credit card (cash needs a card deposit). Airport refund is claimed after customs confirmation with no upper limit. Both need customs export confirmation at departure.",
+        "th": "การคืนในเมืองใช้หนังสือเดินทาง ใบเสร็จ และบัตรเครดิต รับเงินที่เคาน์เตอร์/ตู้ในเมืองสำหรับใบเสร็จไม่เกิน 6,000,000 วอน (เงินสดต้องใช้บัตรค้ำ) ส่วนสนามบินรับหลังศุลกากรตรวจและไม่มีวงเงินสูงสุด ทั้งสองแบบต้องให้ศุลกากรตรวจตอนออก"
+      }
+    },
+    {
+      "id": "q5",
+      "q": {
+        "ko": "공항에서 정확히 어떤 순서로 움직이나요?",
+        "en": "What is the exact airport order of steps?",
+        "th": "ที่สนามบินต้องทำตามลำดับไหน?"
+      },
+      "a": {
+        "ko": "체크인 전 세관·자동확인 키오스크에서 물품·여권·환급전표를 제시해 반출확인을 받습니다. 그다음 체크인·수하물 위탁을 하고, 출국장 안 환급 창구·키오스크에서 환급을 받습니다. 물건을 먼저 부치면 검사 때 꺼낼 수 없으니 주의하세요.",
+        "en": "Before check-in, show the goods, passport, and voucher to customs or a kiosk. Then check in, drop bags, and collect the refund at the counter/kiosk inside the departure area. If you check bags first, you cannot show the goods.",
+        "th": "ก่อนเช็กอิน แสดงสินค้า หนังสือเดินทาง และใบเสร็จที่ศุลกากรหรือตู้ตรวจ หลังจากนั้นเช็กอินและฝากกระเป๋า แล้วรับเงินคืนที่เคาน์เตอร์/ตู้ในเขตขาออก อย่าฝากกระเป๋าก่อนเพราะจะเปิดให้ตรวจไม่ได้"
+      }
+    },
+    {
+      "id": "q6",
+      "q": {
+        "ko": "실제로 얼마를 돌려받나요? 10%인가요?",
+        "en": "How much do I actually get back? Is it 10%?",
+        "th": "ได้รับเงินคืนจริงเท่าไหร่? 10% หรือเปล่า?"
+      },
+      "a": {
+        "ko": "아닙니다. 가격에 포함된 부가세는 결제액÷11(약 9.09%)이고, 운영사 수수료를 빼면 보통 구매액의 5~8%입니다. 10만원 구매 시 부가세 약 9,091원, 환급 약 7,000원(운영사 요율표 예시)입니다.",
+        "en": "No. VAT inside the price is the price ÷ 11 (about 9.09%); after the operator fee you typically get 5–8% of the purchase price. On KRW 100,000, VAT is about KRW 9,091 and the refund about KRW 7,000 (operator rate table example).",
+        "th": "ไม่ใช่ ภาษีในราคาคือยอดซื้อ ÷ 11 (ประมาณ 9.09%) หลังหักค่าธรรมเนียมจะได้ประมาณ 5–8% ของยอดซื้อ ซื้อ 100,000 วอน ภาษีประมาณ 9,091 วอน คืนประมาณ 7,000 วอน (ตัวอย่างตารางอัตรา)"
+      }
+    },
+    {
+      "id": "q7",
+      "q": {
+        "ko": "음식이나 음료도 환급되나요?",
+        "en": "Can I get a refund on food or drinks?",
+        "th": "อาหารหรือเครื่องดื่มขอคืนได้ไหม?"
+      },
+      "a": {
+        "ko": "조리·소비한 음식과 음료, 개봉·사용한 물품은 환급 대상이 아닙니다. 포장·미개봉 과세 물품(인삼·홍삼 등)은 가능하지만, 면세점 물품이나 부가세율 0% 품목은 제외됩니다. 숙박은 특례 숙박시설에서 FIT 최대 30박까지 별도 기준으로 환급됩니다.",
+        "en": "Cooked or consumed food and drinks, and opened/used items, are not eligible. Packaged unopened taxable goods (ginseng, red ginseng, etc.) can qualify; duty-free and zero-rated items are excluded. Accommodation has a separate rule: FIT room charges at special facilities up to 30 nights.",
+        "th": "อาหารและเครื่องดื่มที่ปรุงหรือบริโภคแล้ว สินค้าที่เปิดใช้แล้วขอคืนไม่ได้ สินค้าบรรจุภัณฑ์ที่ยังไม่เปิดและเป็นสินค้าที่ต้องเสียภาษี (โสม โสมแดง ฯลฯ) ขอคืนได้ แต่สินค้าดิวตี้ฟรีและอัตราภาษี 0% ไม่รวม ส่วนที่พักมีมาตรการแยกสำหรับ FIT ไม่เกิน 30 คืน"
+      }
+    },
+    {
+      "id": "q8",
+      "q": {
+        "ko": "산 지 3개월이 지나면 어떻게 되나요?",
+        "en": "What if more than 3 months have passed since purchase?",
+        "th": "ถ้าซื้อเกิน 3 เดือนแล้วจะทำอย่างไร?"
+      },
+      "a": {
+        "ko": "구매일로부터 3개월 이내에 국외로 반출해야 환급받을 수 있습니다. 기한을 넘기면 환급 대상에서 빠지고, 반출하지 않은 물품이 있으면 그 후 구매분에 대해 즉시환급이 제한됩니다.",
+        "en": "You must export the goods within 3 months of purchase. After that, no refund is paid, and un-exported goods block immediate refunds on later purchases.",
+        "th": "ต้องนำสินค้าออกนอกเกาหลีภายใน 3 เดือนนับจากวันซื้อ หากเกินกำหนดจะขอคืนไม่ได้ และหากมีสินค้าที่ยังไม่ได้นำออกจะทำให้การคืนทันทีครั้งต่อไปถูกจำกัด"
+      }
+    },
+    {
+      "id": "q9",
+      "q": {
+        "ko": "현금과 카드 중 어느 쪽이 유리한가요?",
+        "en": "Is cash or card better?",
+        "th": "รับเงินสดหรือเข้าบัตรดีกว่า?"
+      },
+      "a": {
+        "ko": "현금은 바로 받지만 시내환급에서는 국제 신용카드 담보가 필요합니다. 카드·알리페이·위챗페이 입금은 며칠에서 2~3주 걸리고 수수료가 더 붙을 수 있습니다. 금액·운영사별 요율을 환급전표에서 확인하세요.",
+        "en": "Cash is immediate but a downtown cash refund needs a credit-card deposit. Card, Alipay, and WeChat Pay credits take days to 2–3 weeks and can carry extra fees. Check the refund voucher for the amount and operator rate.",
+        "th": "เงินสดได้รับทันทีแต่การคืนในเมืองต้องใช้บัตรเครดิตค้ำประกัน การคืนเข้าบัตร Alipay หรือ WeChat Pay ใช้เวลาหลายวันถึง 2–3 สัปดาห์และอาจมีค่าธรรมเนียมเพิ่ม ตรวจสอบยอดและอัตราในใบเสร็จคืนภาษี"
+      }
+    },
+    {
+      "id": "q10",
+      "q": {
+        "ko": "유학생이나 한국에서 일하는 외국인도 환급되나요?",
+        "en": "Can students or foreigners working in Korea get a refund?",
+        "th": "นักเรียนหรือชาวต่างชาติที่ทำงานในเกาหลีขอคืนได้ไหม?"
+      },
+      "a": {
+        "ko": "한국에서 급여·소득이 있는 취업자와 체류 6개월 이상 장기 체류자는 환급 대상이 아닙니다. 유학생도 원칙적으로 국내 거주자로 분류되어 환급 대상이 아닙니다. 여행 목적으로 짧게 머무는 외국인 관광객과 요건을 충족하는 재외동포만 대상입니다.",
+        "en": "People employed and earning income in Korea and long-term residents staying 6+ months are not eligible. International students are generally classified as residents and are not eligible. Only short-stay foreign tourists and qualifying overseas Koreans are covered.",
+        "th": "ผู้ทำงานมีรายได้ในเกาหลีและผู้พำนักระยะยาว 6 เดือนขึ้นไปไม่เข้าเงื่อนไข นักเรียนต่างชาติถือเป็นผู้พำนักโดยทั่วไปจึงไม่เข้าเงื่อนไข เฉพาะนักท่องเที่ยวต่างชาติที่พำนักสั้นและชาวเกาหลีโพ้นทะเลที่เข้าเงื่อนไข"
+      }
+    }
+  ],
+  "phrasebook": {
+    "title": {
+      "ko": "매장·세관에서 쓰는 한국어 6문장",
+      "en": "6 Korean phrases for stores and customs",
+      "th": "ประโยคเกาหลี 6 ประโยคสำหรับร้านและศุลกากร"
+    },
+    "items": [
+      {
+        "ko": "택스 리펀드 되나요? 여권 여기 있습니다.",
+        "romaja": "Taeksu ripeondeu doenayo? Yeogwon yeogi isseumnida.",
+        "en": "Do you offer a tax refund? Here is my passport.",
+        "th": "ที่นี่คืนภาษี (แท็กส์รีฟันด์) ไหมคะ/ครับ นี่หนังสือเดินทาง"
+      },
+      {
+        "ko": "환급 전표 주세요.",
+        "romaja": "Hwangeup jeonpyo juseyo.",
+        "en": "Please give me the tax refund voucher.",
+        "th": "ขอใบเสร็จคืนภาษี (ฮวันกึบ จอนพโย) ค่ะ/ครับ"
+      },
+      {
+        "ko": "즉시환급으로 해 주세요.",
+        "romaja": "Jeuksi hwangeup-euro hae juseyo.",
+        "en": "Immediate refund, please.",
+        "th": "ขอแบบคืนทันที (ชึกชี ฮวันกึบ) ค่ะ/ครับ"
+      },
+      {
+        "ko": "세관 반출 확인은 어디서 하나요?",
+        "romaja": "Segwan banchul hwagin-eun eodiseo hanayo?",
+        "en": "Where do I get customs export confirmation?",
+        "th": "ตรวจการนำออกที่ศุลกากรตรงไหนคะ/ครับ? (เซกวัน บันชุล ฮวากิน)"
+      },
+      {
+        "ko": "환급 창구가 어디인가요?",
+        "romaja": "Hwangeup changgu-ga eodin-gayo?",
+        "en": "Where is the refund counter?",
+        "th": "เคาน์เตอร์คืนภาษีอยู่ที่ไหนคะ/ครับ? (ฮวันกึบ ชังกู)"
+      },
+      {
+        "ko": "이 물건은 환급 대상인가요?",
+        "romaja": "I mulgeon-eun hwangeup daesang-ingayo?",
+        "en": "Is this item eligible for a refund?",
+        "th": "สินค้าชิ้นนี้ขอคืนภาษีได้ไหมคะ/ครับ? (อี มุลกอน ฮวันกึบ แดซัง)"
+      }
+    ]
+  },
+  "ctaSlots": [
+    {
+      "id": "dpick-tax-refund-checklist",
+      "slot": "internal-guide",
+      "partner": "internal",
+      "status": "internal-link",
+      "label": {
+        "ko": "🧾 출국 전 택스리펀드 체크리스트 보기",
+        "en": "🧾 Open the pre-departure tax refund checklist",
+        "th": "🧾 ดูเช็กลิสต์คืนภาษีก่อนออกจากประเทศ"
+      },
+      "url": "https://dpick.pages.dev/guides/korea-tax-refund",
+      "subIdTemplate": null,
+      "note": {
+        "ko": "가이드 배포 후 연결. 미배포 시 /#calc 또는 홈으로 연결.",
+        "en": "Link after the guide page ships. Until then, link to /#calc or home.",
+        "th": "เชื่อมหลังหน้าแนะนำเผยแพร่ ก่อนนั้นลิงก์ไป /#calc หรือหน้าแรก"
+      },
+      "disclosureRequired": false
+    },
+    {
+      "id": "dpick-ranking",
+      "slot": "internal-ranking",
+      "partner": "internal",
+      "status": "internal-link",
+      "label": {
+        "ko": "🛒 오늘의 쇼핑랭킹100 보기",
+        "en": "🛒 See today’s Shopping Ranking 100",
+        "th": "🛒 ดูอันดับช้อปปิ้ง 100 วันนี้"
+      },
+      "url": "https://dpick.pages.dev/?utm_source=guide&utm_medium=internal&utm_campaign=korea-tax-refund#ranking",
+      "note": {
+        "ko": "환급 대상 쇼핑 품목 탐색용 내부 링크. 쿠팡 파트너스·링크프라이스 고지를 함께 노출.",
+        "en": "Internal link for browsing refundable shopping items; show the Coupang Partners/Linkprice disclosure.",
+        "th": "ลิงก์ภายในสำหรับดูสินค้าที่ขอคืนได้ ต้องแสดงข้อความเปิดเผย Coupang Partners/Linkprice ด้วย"
+      },
+      "disclosureRequired": false
+    },
+    {
+      "id": "klook-korea-railpass",
+      "partner": "klook",
+      "merchant": "klook",
+      "status": "verified-product-page",
+      "param": "aff_label1",
+      "aid": "148742",
+      "currency": "USD",
+      "baseUrl": "https://www.klook.com/en-US/activity/2847-korea-rail-pass-seoul",
+      "affiliateUrlTemplate": {
+        "ko": "https://affiliate.klook.com/redirect?aid=148742&_currency=USD&k_site=https%3A%2F%2Fwww.klook.com%2Fen-US%2Factivity%2F2847-korea-rail-pass-seoul&aff_label1={subId}",
+        "th": "https://affiliate.klook.com/redirect?aid=148742&_currency=USD&k_site=https%3A%2F%2Fwww.klook.com%2Fen-US%2Factivity%2F2847-korea-rail-pass-seoul&aff_label1={subId}",
+        "en": "https://affiliate.klook.com/redirect?aid=148742&_currency=USD&k_site=https%3A%2F%2Fwww.klook.com%2Fen-US%2Factivity%2F2847-korea-rail-pass-seoul&aff_label1={subId}"
+      },
+      "subIdTemplate": "dpick-tax-refund-railpass-{lang}",
+      "subIdByLang": {
+        "ko": "dpick-tax-refund-railpass-ko",
+        "th": "dpick-tax-refund-railpass-th",
+        "en": "dpick-tax-refund-railpass-en"
+      },
+      "label": {
+        "ko": "🚄 KORAIL PASS(외국인 전용 철도 패스) 클룩에서 보기",
+        "en": "🚄 View the KORAIL PASS (foreign visitor rail pass) on Klook",
+        "th": "🚄 ดู KORAIL PASS (พาสรถไฟสำหรับชาวต่างชาติ) บน Klook"
+      },
+      "note": {
+        "ko": "택스리펀드와 별개 상품. 환급 절차 안내 뒤 이동·여행 상품 슬롯으로만 배치.",
+        "en": "A separate travel product. Place only as a travel-product slot after the refund instructions.",
+        "th": "สินค้าท่องเที่ยวแยกต่างหาก วางเป็นช่องสินค้าท่องเที่ยวหลังคำแนะนำคืนภาษีเท่านั้น"
+      },
+      "disclosureRequired": true,
+      "disclosure": "이 글에는 제휴 링크가 포함되어 있으며, 링크를 통한 구매가 확정되면 일정액의 수수료를 지급받습니다."
+    },
+    {
+      "id": "airalo-esim",
+      "partner": "airalo",
+      "merchant": "airalo",
+      "status": "verified-product-page",
+      "param": "sub_id",
+      "campaignId": "541",
+      "marker": "824226",
+      "p": "8310",
+      "trs": "619165",
+      "baseUrl": "https://www.airalo.com/south-korea-esim/jang-7days-5gb?currency=USD",
+      "affiliateUrlTemplate": {
+        "ko": "https://tp.media/r?campaign_id=541&marker=824226&p=8310&sub_id=dpick-tax-refund-esim-ko&trs=619165&u=https%3A%2F%2Fwww.airalo.com%2Fsouth-korea-esim%2Fjang-7days-5gb%3Fcurrency%3DUSD",
+        "th": "https://tp.media/r?campaign_id=541&marker=824226&p=8310&sub_id=dpick-tax-refund-esim-th&trs=619165&u=https%3A%2F%2Fwww.airalo.com%2Fsouth-korea-esim%2Fjang-7days-5gb%3Fcurrency%3DUSD",
+        "en": "https://tp.media/r?campaign_id=541&marker=824226&p=8310&sub_id=dpick-tax-refund-esim-en&trs=619165&u=https%3A%2F%2Fwww.airalo.com%2Fsouth-korea-esim%2Fjang-7days-5gb%3Fcurrency%3DUSD"
+      },
+      "subIdTemplate": "dpick-tax-refund-esim-{lang}",
+      "subIdByLang": {
+        "ko": "dpick-tax-refund-esim-ko",
+        "th": "dpick-tax-refund-esim-th",
+        "en": "dpick-tax-refund-esim-en"
+      },
+      "label": {
+        "ko": "📶 한국 여행 eSIM 5GB·7일 (Airalo)",
+        "en": "📶 South Korea travel eSIM 5GB / 7 days (Airalo)",
+        "th": "📶 eSIM เกาหลี 5GB 7 วัน (Airalo)"
+      },
+      "note": {
+        "ko": "출국 전 세관 확인·환급 안내를 보며 데이터가 필요할 때 쓰는 이동 통신 슬롯.",
+        "en": "A connectivity slot for travelers who need data while checking refund steps before departure.",
+        "th": "ช่องอินเทอร์เน็ตสำหรับนักท่องเที่ยวที่ต้องการใช้เน็ตระหว่างตรวจขั้นตอนคืนภาษีก่อนออกจากประเทศ"
+      },
+      "disclosureRequired": true,
+      "disclosure": "이 글에는 제휴 링크가 포함되어 있으며, 링크를 통한 구매가 확정되면 일정액의 수수료를 지급받습니다."
+    }
+  ],
+  "relatedDpick": [
+    {
+      "label": {
+        "ko": "오늘의 쇼핑랭킹100",
+        "en": "Today’s Shopping Ranking 100",
+        "th": "อันดับช้อปปิ้ง 100 วันนี้"
+      },
+      "href": "/#ranking"
+    },
+    {
+      "label": {
+        "ko": "핫딜 레이더",
+        "en": "Hot Deal Radar",
+        "th": "เรดาร์ดีลร้อน"
+      },
+      "href": "/#deals"
+    },
+    {
+      "label": {
+        "ko": "금융 계산기 10종",
+        "en": "10 finance calculators",
+        "th": "เครื่องคำนวณการเงิน 10 ชนิด"
+      },
+      "href": "/#calc"
+    },
+    {
+      "label": {
+        "ko": "외국인 한국 교통카드 비교",
+        "en": "Korea transit card comparison for foreigners",
+        "th": "เปรียบเทียบบัตรโดยสารเกาหลีสำหรับชาวต่างชาติ"
+      },
+      "href": "/articles/kr-essentials-compare-2026"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s_law_special",
+      "title": "외국인관광객 등에 대한 부가가치세 및 개별소비세 특례규정 (시행 2026.1.2., 대통령령 제35947호)",
+      "org": "국가법령정보센터",
+      "url": "https://www.law.go.kr/LSW/lsInfoP.do?ancYnChk=0&efYd=20260102&lsiSeq=280877",
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "s_kto_tax_refund",
+      "title": "Comprehensive Tax Refund Guide (2025-10-20)",
+      "org": "한국관광공사 VISITKOREA",
+      "url": "https://english.visitkorea.or.kr/svc/contents/infoHtmlView.do?vcontsId=248765",
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "s_kto_ja_system",
+      "title": "免税制度と税金還付 (환급창구운영사업자 로고·안내)",
+      "org": "한국관광공사 VISITKOREA",
+      "url": "https://english.visitkorea.or.kr/svc/contents/infoBscView.do?vcontsId=140928",
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "s_visitseoul",
+      "title": "Tax Refund — The Official Travel Guide to Seoul",
+      "org": "서울관광재단 VisitSeoul",
+      "url": "https://english.visitseoul.net/Tax-Refund/Tax-Refund",
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "s_globalblue",
+      "title": "한국의 면세 쇼핑 (최소 지출·환급 불가 품목·도심 환급 21일)",
+      "org": "Global Blue",
+      "url": "https://www.globalblue.com/ko/shoppers/how-to-shop-tax-free/destinations/south-korea",
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "s_gtf_faq",
+      "title": "글로벌텍스프리 자주 묻는 질문 (시내환급·세관반출신고)",
+      "org": "GLOBAL TAX FREE",
+      "url": "https://web.gtfetrs.com/faqPage?lang=ko",
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "s_gtf_ir_2026",
+      "title": "GLOBAL TAX FREE Investor Relations Book (2026-05-15) — 환급수수료·한도 자료",
+      "org": "GLOBAL TAX FREE / KRX KIND",
+      "url": "https://kind.krx.co.kr/external/dst/irReference/18598/GTF_IRBOOK_260515.pdf",
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "s_medicalkorea_faq",
+      "title": "부가가치세 환급 창구 위치(도심) 및 운영사 연락처 (2025-06-05)",
+      "org": "한국보건산업진흥원 MEDICALKOREA",
+      "url": "https://www.medicalkorea.or.kr/korp/notice/faqView.do?faqSn=139",
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "s_kto_convenience_2026",
+      "title": "How to Get an Immediate Tax Refund at Convenience Stores (2026-12-04)",
+      "org": "한국관광공사 VISITKOREA",
+      "url": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=1597173",
+      "checkedAt": "2026-12-21"
+    }
+  ],
+  "checks": {
+    "locales": [
+      "ko",
+      "en",
+      "th"
+    ],
+    "allLocalizedFieldsPresent": true,
+    "keyNumbersCount": 6,
+    "refundMethodsCount": 5,
+    "operatorsCount": 6,
+    "notRefundableCount": 8,
+    "faqCount": 10,
+    "phrasebookCount": 6,
+    "ctaSlots": 4,
+    "sourcesCount": 9,
+    "immediateLimitChecked": "single < KRW 1,000,000 / cumulative <= KRW 5,000,000 (law.go.kr 2026-01-02)",
+    "minimumChecked": "KRW 15,000 per transaction (KTO / 특례규정)",
+    "downtownLimitChecked": "KRW 6,000,000 per receipt (KTO)",
+    "conditionalDisclosureHits": [],
+    "disclosureTextsScanned": 2,
+    "bodyConditionalMatchesNotDisclosure": [
+      "받을 수 있습니다"
+    ],
+    "thaiBahtMixedHits": 0,
+    "officialSourcesCheckedAt": "2026-12-21 KST"
+  }
+}

@@ -1,0 +1,2834 @@
+{
+  "schema": "dpick-kr-holiday-booking-calendar/v1",
+  "kind": "kr-holiday-booking-calendar",
+  "version": 1,
+  "generatedAt": "2026-12-20T16:18:00Z",
+  "generatedAtKst": "2026-12-21 01:18 KST",
+  "asOfDate": "2026-12-21",
+  "site": "https://dpick.pages.dev",
+  "suggestedPath": "/guides/korea-holiday-booking-calendar-2026-2027",
+  "suggestedAltPaths": [
+    "/guides/korea-holiday-calendar",
+    "/en/guides/korea-holiday-booking-calendar",
+    "/th/guides/korea-holiday-booking-calendar"
+  ],
+  "locales": [
+    "ko",
+    "th",
+    "en"
+  ],
+  "localeOrder": [
+    "ko",
+    "en",
+    "th"
+  ],
+  "author": "una (@una78) 요청 · DPick 정리",
+  "purpose": "2026~2027 한국 공휴일·대체공휴일·연휴를 공식 월력요항과 법령 기준으로 정리하고, 항공권·숙소·KTX의 D-90/D-60/D-30 예약 타이밍과 추천 제휴 슬롯을 KO/TH/EN으로 제공하는 여행 캘린더.",
+  "targetAudience": [
+    "한국인 해외·국내 여행 계획자",
+    "한국을 방문하는 태국·영어권 여행자",
+    "명절·연휴에 KTX·항공권·숙소를 예약하려는 여행자"
+  ],
+  "editorialPolicy": "2026년·2027년 공휴일 날짜는 우주항공청 「2026년 월력요항」(2025-06-30), 「2027년 월력요항」(2026-06-29), 한국천문연구원 달력자료, 「관공서의 공휴일에 관한 규정」(2026-04-30 개정)으로 확인했습니다. 2026년 5월 1일 노동절·7월 17일 제헌절은 2026년부터 공휴일이 된 날로 반영했고, 2026년 6월 3일 지방선거일을 포함했습니다. D-90/D-60/D-30 예약 시점은 공식 규정이 아닌 일반적 여행 예약 권장 기준이며, KTX 일반 승차권 2개월 전 07:00 규칙과 KORAIL 명절 특별예매만 공식 제도입니다.",
+  "disclaimer": {
+    "ko": "이 캘린더는 2026-12-21(KST) 기준 공식 자료로 정리한 참고 정보입니다. 임시공휴일·선거일·열차 운행계획·항공 운임·숙소 요금은 발표·시점에 따라 달라질 수 있습니다. 예약 전 코레일·항공사·숙소·정부 공식 안내의 최신 조건을 확인하세요. D-90/D-60/D-30은 일반적인 권장 시점으로, 가격·좌석을 보장하지 않습니다.",
+    "en": "This calendar is reference information compiled from official sources as of Dec 21, 2026 (KST). Temporary holidays, election days, train schedules, airfares, and hotel rates can change. Confirm the latest terms with Korail, airlines, hotels, and government notices before booking. D-90/D-60/D-30 are general planning guidelines and do not guarantee prices or seats.",
+    "th": "ปฏิทินนี้เป็นข้อมูลอ้างอิงที่รวบรวมจากแหล่งทางการ ณ วันที่ 21 ธ.ค. 2026 (KST) วันหยุดพิเศษ วันเลือกตั้ง ตารางรถไฟ ค่าตั๋ว และราคาโรงแรมอาจเปลี่ยนแปลงได้ โปรดตรวจสอบเงื่อนไขล่าสุดกับ Korail สายการบิน โรงแรม และประกาศทางการก่อนจอง D-90/D-60/D-30 เป็นแนวทางทั่วไป ไม่รับประกันราคาหรือที่นั่ง"
+  },
+  "dataBasis": {
+    "officialHolidaySources": [
+      {
+        "id": "s_kasa_2027",
+        "name": "우주항공청 「2027년 월력요항」 (2026-06-29)"
+      },
+      {
+        "id": "s_kasa_2026",
+        "name": "우주항공청 「2026년 월력요항」 (2025-06-30)"
+      },
+      {
+        "id": "s_kasi_2027",
+        "name": "한국천문연구원 2027년 달력자료"
+      },
+      {
+        "id": "s_kasi_2026",
+        "name": "한국천문연구원 2026년 달력자료"
+      },
+      {
+        "id": "s_law_holiday",
+        "name": "관공서의 공휴일에 관한 규정 (2026-04-30 개정)"
+      },
+      {
+        "id": "s_mpm_labor_constitution",
+        "name": "인사혁신처 (2026-04-29) 노동절·제헌절 공휴일 지정"
+      }
+    ],
+    "substitutionRules": {
+      "summary": {
+        "ko": "국경일(3·1절·제헌절·광복절·개천절·한글날), 부처님오신날, 노동절, 어린이날, 기독탄신일이 토요일·일요일·다른 공휴일과 겹치면 다음 첫 비공휴일이 대체공휴일입니다. 설날·추석 연휴는 일요일과 겹칠 때만 대체공휴일이 생기고 토요일 겹침은 대체하지 않습니다. 1월 1일과 현충일은 대체공휴일이 없습니다.",
+        "en": "National holidays (March 1, Constitution Day, Liberation Day, National Foundation Day, Hangeul Day), Buddha’s Birthday, Labor Day, Children’s Day, and Christmas get the next non-holiday as a substitute when they fall on Saturday, Sunday, or another holiday. Seollal and Chuseok breaks get a substitute only for a Sunday overlap, not Saturday. New Year’s Day and Memorial Day have no substitute.",
+        "th": "วันชาติ (1 มี.ค. วันรัฐธรรมนูญ วันปลดปล่อย วันก่อตั้งชาติ วันฮันกึล) วันวิสาขบูชา วันแรงงาน วันเด็ก และคริสต์มาส หากตรงเสาร์ อาทิตย์ หรือวันหยุดอื่น จะมีวันหยุดชดเชยเป็นวันถัดไปที่ไม่ใช่วันหยุด วันตรุษจีนและชูซอกชดเชยเฉพาะเมื่อตรงวันอาทิตย์ ไม่ชดเชยเมื่อตรงเสาร์ วันที่ 1 ม.ค. และวันรำลึกทหารผ่านศึกไม่มีวันชดเชย"
+      },
+      "legalBasis": "관공서의 공휴일에 관한 규정 제3조 (대통령령 제36290호, 2026-04-30 개정)",
+      "examples": [
+        {
+          "ko": "2026년: 3/1(일)→3/2 대체, 5/24(일)→5/25 대체, 8/15(토)→8/17 대체, 10/3(토)→10/5 대체. 6/6(토) 현충일·9/26(토) 추석 연휴는 대체 없음.",
+          "en": "2026: Mar 1 (Sun)→Mar 2, May 24 (Sun)→May 25, Aug 15 (Sat)→Aug 17, Oct 3 (Sat)→Oct 5. No substitute for Memorial Day Jun 6 (Sat) or the Chuseok Saturday Sep 26.",
+          "th": "ปี 2026: 1 มี.ค. (อาทิตย์)→2 มี.ค., 24 พ.ค. (อาทิตย์)→25 พ.ค., 15 ส.ค. (เสาร์)→17 ส.ค., 3 ต.ค. (เสาร์)→5 ต.ค. ไม่มีชดเชยวันรำลึกทหารผ่านศึก 6 มิ.ย. (เสาร์) และชูซอก 26 ก.ย. (เสาร์)"
+        },
+        {
+          "ko": "2027년: 2/7(일) 설날→2/9(화) 대체, 5/1(토) 노동절→5/3(월), 7/17(토) 제헌절→7/19(월), 8/15(일) 광복절→8/16(월), 10/3(일) 개천절→10/4(월), 10/9(토) 한글날→10/11(월), 12/25(토) 성탄절→12/27(월).",
+          "en": "2027: Feb 7 (Sun) Seollal→Feb 9 (Tue), May 1 (Sat) Labor Day→May 3 (Mon), Jul 17 (Sat) Constitution Day→Jul 19 (Mon), Aug 15 (Sun) Liberation Day→Aug 16 (Mon), Oct 3 (Sun) National Foundation Day→Oct 4 (Mon), Oct 9 (Sat) Hangeul Day→Oct 11 (Mon), Dec 25 (Sat) Christmas→Dec 27 (Mon).",
+          "th": "ปี 2027: ตรุษจีน 7 ก.พ. (อาทิตย์)→9 ก.พ. (อังคาร), วันแรงงาน 1 พ.ค. (เสาร์)→3 พ.ค. (จันทร์), วันรัฐธรรมนูญ 17 ก.ค. (เสาร์)→19 ก.ค. (จันทร์), วันปลดปล่อย 15 ส.ค. (อาทิตย์)→16 ส.ค. (จันทร์), วันก่อตั้งชาติ 3 ต.ค. (อาทิตย์)→4 ต.ค. (จันทร์), วันฮันกึล 9 ต.ค. (เสาร์)→11 ต.ค. (จันทร์), คริสต์มาส 25 ธ.ค. (เสาร์)→27 ธ.ค. (จันทร์)"
+        }
+      ]
+    },
+    "temporaryHolidayStatus": {
+      "ko": "2026-12-21 현재 2027년 임시공휴일은 지정된 바 없습니다. 정부가 국무회의를 거쳐 지정하면 날짜가 추가됩니다.",
+      "en": "As of Dec 21, 2026, no 2027 temporary holiday has been designated. If the government designates one through the Cabinet, it will be added.",
+      "th": "ณ 21 ธ.ค. 2026 ยังไม่มีการกำหนดวันหยุดพิเศษปี 2027 หากรัฐบาลกำหนดผ่านคณะรัฐมนตรีจะเพิ่มเข้ามา"
+    },
+    "newIn2026": {
+      "ko": "노동절(5/1)과 제헌절(7/17)이 2026년부터 공휴일이 됐고 대체공휴일도 적용됩니다. 2026년에는 6월 3일 제9회 전국동시지방선거일이 임기만료 선거일 공휴일로 포함됩니다.",
+      "en": "Labor Day (May 1) and Constitution Day (Jul 17) became public holidays from 2026 with substitute holidays. The 9th nationwide local election on June 3, 2026 was a term-end election public holiday.",
+      "th": "วันแรงงาน (1 พ.ค.) และวันรัฐธรรมนูญ (17 ก.ค.) เป็นวันหยุดราชการตั้งแต่ปี 2026 และมีวันชดเชย วันเลือกตั้งท้องถิ่นครั้งที่ 9 วันที่ 3 มิ.ย. 2026 เป็นวันหยุดตามวาระ"
+    }
+  },
+  "yearSummary": {
+    "2026": {
+      "holidayEntries": 22,
+      "weekdayEntries": 16,
+      "substituteHolidays": 4,
+      "electionDays": 1,
+      "remainingIn2026": [
+        {
+          "date": "2026-12-25",
+          "name": {
+            "ko": "기독탄신일 (성탄절)",
+            "en": "Christmas Day",
+            "th": "วันคริสต์มาส"
+          }
+        }
+      ],
+      "note": {
+        "ko": "2026년은 오늘(12/21) 기준 대부분 지났고 12/25 성탄절만 남았습니다. 2026년 5월 1일 노동절·7월 17일 제헌절이 2026년부터 공휴일이 됐습니다.",
+        "en": "Most of 2026 has passed as of Dec 21; only Christmas Dec 25 remains. Labor Day (May 1) and Constitution Day (Jul 17) became public holidays in 2026.",
+        "th": "ผ่านมาเกือบทั้งปี 2026 แล้ว ณ 21 ธ.ค. เหลือเพียงวันคริสต์มาส 25 ธ.ค. ปี 2026 มีวันแรงงาน (1 พ.ค.) และวันรัฐธรรมนูญ (17 ก.ค.) เป็นวันหยุดราชการเพิ่ม"
+      },
+      "quickPattern": {
+        "ko": "설 2/16~18 · 추석 9/24~26 · 대체 3/2·5/25·8/17·10/5",
+        "en": "Seollal Feb 16–18 · Chuseok Sep 24–26 · substitutes Mar 2, May 25, Aug 17, Oct 5",
+        "th": "ตรุษจีน 16–18 ก.พ. · ชูซอก 24–26 ก.ย. · ชดเชย 2 มี.ค., 25 พ.ค., 17 ส.ค., 5 ต.ค."
+      }
+    },
+    "2027": {
+      "holidayEntries": 24,
+      "substituteHolidays": 7,
+      "threePlusDayBreaks": 10,
+      "fiveDayWorkweekDaysOff": 119,
+      "note": {
+        "ko": "2027년 관공서 공휴일은 일요일 포함 72일(우주항공청 월력요항 기준), 주5일제 실질 휴일은 119일, 3일 이상 연휴는 10번입니다. 가장 긴 공식 연휴는 설 2/6~9 4일이고, 연차 2일을 더하면 추석 9/11~19 9일이 최장입니다.",
+        "en": "In 2027 there are 72 public holidays including Sundays (KASA calendar), 119 actual days off under a five-day workweek, and 10 breaks of 3+ days. The longest official break is Seollal Feb 6–9 (4 days); with two leave days, Chuseok Sep 11–19 becomes 9 days.",
+        "th": "ปี 2027 มีวันหยุดราชการรวมวันอาทิตย์ 72 วัน (ตามปฏิทิน KASA) วันหยุดจริงแบบทำงาน 5 วัน 119 วัน และวันหยุดยาว 3 วันขึ้นไป 10 ครั้ง วันหยุดราชการยาวที่สุดคือตรุษจีน 6–9 ก.พ. 4 วัน และถ้าเพิ่มวันลา 2 วัน ชูซอก 11–19 ก.ย. จะยาว 9 วัน"
+      },
+      "quickPattern": {
+        "ko": "설 2/6~9(4일) · 3·1절 2/27~3/1 · 노동절 5/1~3 · 제헌절 7/17~19 · 광복절 8/14~16 · 추석 9/14~16 · 개천절 10/2~4 · 한글날 10/9~11 · 성탄절 12/25~27 · 부처님오신날 5/13",
+        "en": "Seollal Feb 6–9 (4 days) · Mar 1 Feb 27–Mar 1 · Labor Day May 1–3 · Constitution Day Jul 17–19 · Liberation Day Aug 14–16 · Chuseok Sep 14–16 · Foundation Day Oct 2–4 · Hangeul Day Oct 9–11 · Christmas Dec 25–27 · Buddha’s Birthday May 13",
+        "th": "ตรุษจีน 6–9 ก.พ. (4 วัน) · 1 มี.ค. 27 ก.พ.–1 มี.ค. · แรงงาน 1–3 พ.ค. · รัฐธรรมนูญ 17–19 ก.ค. · ปลดปล่อย 14–16 ส.ค. · ชูซอก 14–16 ก.ย. · ก่อตั้งชาติ 2–4 ต.ค. · ฮันกึล 9–11 ต.ค. · คริสต์มาส 25–27 ธ.ค. · วิสาขบูชา 13 พ.ค."
+      }
+    }
+  },
+  "holidays": [
+    {
+      "date": "2026-01-01",
+      "year": 2026,
+      "weekday": "Thu",
+      "weekdayKo": "목",
+      "weekdayTh": "พฤ",
+      "name": {
+        "ko": "1월 1일 (신정)",
+        "en": "New Year’s Day",
+        "th": "วันขึ้นปีใหม่"
+      },
+      "type": "public-holiday",
+      "substituteFor": null,
+      "isPast": true,
+      "note": {
+        "ko": "대체공휴일 없음",
+        "en": "No substitute holiday",
+        "th": "ไม่มีวันหยุดชดเชย"
+      }
+    },
+    {
+      "date": "2026-02-16",
+      "year": 2026,
+      "weekday": "Mon",
+      "weekdayKo": "월",
+      "weekdayTh": "จ",
+      "name": {
+        "ko": "설날 연휴 (설 전날)",
+        "en": "Seollal holiday (day before)",
+        "th": "วันหยุดตรุษจีน (วันก่อน)"
+      },
+      "type": "public-holiday",
+      "substituteFor": null,
+      "isPast": true,
+      "note": {
+        "ko": "음력 12월 말일",
+        "en": "Lunar Dec 29 (2026)",
+        "th": "วันสุดท้ายของเดือน 12 ตามจันทรคติ"
+      }
+    },
+    {
+      "date": "2026-02-17",
+      "year": 2026,
+      "weekday": "Tue",
+      "weekdayKo": "화",
+      "weekdayTh": "อ",
+      "name": {
+        "ko": "설날",
+        "en": "Seollal (Lunar New Year)",
+        "th": "วันตรุษจีน (ซอลลัล)"
+      },
+      "type": "public-holiday",
+      "substituteFor": null,
+      "isPast": true,
+      "note": {
+        "ko": "음력 1월 1일",
+        "en": "Lunar Jan 1",
+        "th": "วันขึ้น 1 ค่ำ เดือน 1 ตามจันทรคติ"
+      }
+    },
+    {
+      "date": "2026-02-18",
+      "year": 2026,
+      "weekday": "Wed",
+      "weekdayKo": "수",
+      "weekdayTh": "พ",
+      "name": {
+        "ko": "설날 연휴 (설 다음 날)",
+        "en": "Seollal holiday (day after)",
+        "th": "วันหยุดตรุษจีน (วันถัดไป)"
+      },
+      "type": "public-holiday",
+      "substituteFor": null,
+      "isPast": true,
+      "note": {
+        "ko": "음력 1월 2일",
+        "en": "Lunar Jan 2",
+        "th": "วันขึ้น 2 ค่ำ เดือน 1 ตามจันทรคติ"
+      }
+    },
+    {
+      "date": "2026-03-01",
+      "year": 2026,
+      "weekday": "Sun",
+      "weekdayKo": "일",
+      "weekdayTh": "อา",
+      "name": {
+        "ko": "3·1절",
+        "en": "March 1 Independence Movement Day",
+        "th": "วันเคลื่อนไหวเอกราช 1 มีนาคม"
+      },
+      "type": "public-holiday",
+      "substituteFor": null,
+      "isPast": true,
+      "note": {
+        "ko": "일요일과 겹침",
+        "en": "Falls on Sunday",
+        "th": "ตรงกับวันอาทิตย์"
+      }
+    },
+    {
+      "date": "2026-03-02",
+      "year": 2026,
+      "weekday": "Mon",
+      "weekdayKo": "월",
+      "weekdayTh": "จ",
+      "name": {
+        "ko": "대체공휴일 (3·1절)",
+        "en": "Substitute holiday (March 1)",
+        "th": "วันหยุดชดเชย (1 มีนาคม)"
+      },
+      "type": "substitute-holiday",
+      "substituteFor": "3·1절",
+      "isPast": true,
+      "note": {
+        "ko": "3·1절이 일요일과 겹쳐 지정",
+        "en": "Substitute for March 1 falling on Sunday",
+        "th": "ชดเชยวันเคลื่อนไหวเอกราชที่ตรงวันอาทิตย์"
+      }
+    },
+    {
+      "date": "2026-05-01",
+      "year": 2026,
+      "weekday": "Fri",
+      "weekdayKo": "금",
+      "weekdayTh": "ศ",
+      "name": {
+        "ko": "노동절",
+        "en": "Labor Day",
+        "th": "วันแรงงาน"
+      },
+      "type": "public-holiday",
+      "substituteFor": null,
+      "isPast": true,
+      "note": {
+        "ko": "2026년부터 관공서 공휴일(대체공휴일 적용)",
+        "en": "Public holiday from 2026 (substitute applies)",
+        "th": "เป็นวันหยุดราชการตั้งแต่ปี 2026 (มีวันชดเชย)"
+      }
+    },
+    {
+      "date": "2026-05-05",
+      "year": 2026,
+      "weekday": "Tue",
+      "weekdayKo": "화",
+      "weekdayTh": "อ",
+      "name": {
+        "ko": "어린이날",
+        "en": "Children’s Day",
+        "th": "วันเด็ก"
+      },
+      "type": "public-holiday",
+      "substituteFor": null,
+      "isPast": true,
+      "note": null
+    },
+    {
+      "date": "2026-05-24",
+      "year": 2026,
+      "weekday": "Sun",
+      "weekdayKo": "일",
+      "weekdayTh": "อา",
+      "name": {
+        "ko": "부처님오신날",
+        "en": "Buddha’s Birthday",
+        "th": "วันวิสาขบูชา"
+      },
+      "type": "public-holiday",
+      "substituteFor": null,
+      "isPast": true,
+      "note": {
+        "ko": "음력 4월 8일, 일요일과 겹침",
+        "en": "Lunar Apr 8; falls on Sunday",
+        "th": "วันขึ้น 8 ค่ำ เดือน 4 ตรงกับวันอาทิตย์"
+      }
+    },
+    {
+      "date": "2026-05-25",
+      "year": 2026,
+      "weekday": "Mon",
+      "weekdayKo": "월",
+      "weekdayTh": "จ",
+      "name": {
+        "ko": "대체공휴일 (부처님오신날)",
+        "en": "Substitute holiday (Buddha’s Birthday)",
+        "th": "วันหยุดชดเชย (วันวิสาขบูชา)"
+      },
+      "type": "substitute-holiday",
+      "substituteFor": "부처님오신날",
+      "isPast": true,
+      "note": null
+    },
+    {
+      "date": "2026-06-03",
+      "year": 2026,
+      "weekday": "Wed",
+      "weekdayKo": "수",
+      "weekdayTh": "พ",
+      "name": {
+        "ko": "제9회 전국동시지방선거일",
+        "en": "9th Nationwide Local Election Day",
+        "th": "วันเลือกตั้งท้องถิ่นทั่วประเทศ ครั้งที่ 9"
+      },
+      "type": "election-day",
+      "substituteFor": null,
+      "isPast": true,
+      "note": {
+        "ko": "「공직선거법」상 임기만료 선거일",
+        "en": "Term-end election day under the Public Official Election Act",
+        "th": "วันเลือกตั้งเมื่อครบวาระตามกฎหมายการเลือกตั้ง"
+      }
+    },
+    {
+      "date": "2026-06-06",
+      "year": 2026,
+      "weekday": "Sat",
+      "weekdayKo": "토",
+      "weekdayTh": "ส",
+      "name": {
+        "ko": "현충일",
+        "en": "Memorial Day",
+        "th": "วันรำลึกทหารผ่านศึก"
+      },
+      "type": "public-holiday",
+      "substituteFor": null,
+      "isPast": true,
+      "note": {
+        "ko": "토요일과 겹침, 대체공휴일 없음",
+        "en": "Falls on Saturday; no substitute",
+        "th": "ตรงกับวันเสาร์ ไม่มีวันชดเชย"
+      }
+    },
+    {
+      "date": "2026-07-17",
+      "year": 2026,
+      "weekday": "Fri",
+      "weekdayKo": "금",
+      "weekdayTh": "ศ",
+      "name": {
+        "ko": "제헌절",
+        "en": "Constitution Day",
+        "th": "วันรัฐธรรมนูญ"
+      },
+      "type": "public-holiday",
+      "substituteFor": null,
+      "isPast": true,
+      "note": {
+        "ko": "2026년부터 18년 만에 공휴일 복원",
+        "en": "Restored as a public holiday in 2026 after 18 years",
+        "th": "กลับมาเป็นวันหยุดราชการอีกครั้งในปี 2026 หลังห่างไป 18 ปี"
+      }
+    },
+    {
+      "date": "2026-08-15",
+      "year": 2026,
+      "weekday": "Sat",
+      "weekdayKo": "토",
+      "weekdayTh": "ส",
+      "name": {
+        "ko": "광복절",
+        "en": "Liberation Day",
+        "th": "วันปลดปล่อยชาติ"
+      },
+      "type": "public-holiday",
+      "substituteFor": null,
+      "isPast": true,
+      "note": {
+        "ko": "토요일과 겹침",
+        "en": "Falls on Saturday",
+        "th": "ตรงกับวันเสาร์"
+      }
+    },
+    {
+      "date": "2026-08-17",
+      "year": 2026,
+      "weekday": "Mon",
+      "weekdayKo": "월",
+      "weekdayTh": "จ",
+      "name": {
+        "ko": "대체공휴일 (광복절)",
+        "en": "Substitute holiday (Liberation Day)",
+        "th": "วันหยุดชดเชย (วันปลดปล่อยชาติ)"
+      },
+      "type": "substitute-holiday",
+      "substituteFor": "광복절",
+      "isPast": true,
+      "note": null
+    },
+    {
+      "date": "2026-09-24",
+      "year": 2026,
+      "weekday": "Thu",
+      "weekdayKo": "목",
+      "weekdayTh": "พฤ",
+      "name": {
+        "ko": "추석 연휴 (추석 전날)",
+        "en": "Chuseok holiday (day before)",
+        "th": "วันหยุดชูซอก (วันก่อน)"
+      },
+      "type": "public-holiday",
+      "substituteFor": null,
+      "isPast": true,
+      "note": {
+        "ko": "음력 8월 14일",
+        "en": "Lunar Aug 14",
+        "th": "วันขึ้น 14 ค่ำ เดือน 8 ตามจันทรคติ"
+      }
+    },
+    {
+      "date": "2026-09-25",
+      "year": 2026,
+      "weekday": "Fri",
+      "weekdayKo": "금",
+      "weekdayTh": "ศ",
+      "name": {
+        "ko": "추석",
+        "en": "Chuseok (Korean Thanksgiving)",
+        "th": "วันชูซอก (ไหว้พระจันทร์)"
+      },
+      "type": "public-holiday",
+      "substituteFor": null,
+      "isPast": true,
+      "note": {
+        "ko": "음력 8월 15일",
+        "en": "Lunar Aug 15",
+        "th": "วันขึ้น 15 ค่ำ เดือน 8 ตามจันทรคติ"
+      }
+    },
+    {
+      "date": "2026-09-26",
+      "year": 2026,
+      "weekday": "Sat",
+      "weekdayKo": "토",
+      "weekdayTh": "ส",
+      "name": {
+        "ko": "추석 연휴 (추석 다음 날)",
+        "en": "Chuseok holiday (day after)",
+        "th": "วันหยุดชูซอก (วันถัดไป)"
+      },
+      "type": "public-holiday",
+      "substituteFor": null,
+      "isPast": true,
+      "note": {
+        "ko": "토요일과 겹침, 대체공휴일 없음(설·추석은 일요일 겹침만 대체)",
+        "en": "Falls on Saturday; no substitute (lunar holidays substitute only for Sunday overlap)",
+        "th": "ตรงกับวันเสาร์ ไม่มีวันชดเชย (ชูซอกชดเชยเฉพาะตรงวันอาทิตย์)"
+      }
+    },
+    {
+      "date": "2026-10-03",
+      "year": 2026,
+      "weekday": "Sat",
+      "weekdayKo": "토",
+      "weekdayTh": "ส",
+      "name": {
+        "ko": "개천절",
+        "en": "National Foundation Day",
+        "th": "วันก่อตั้งชาติ"
+      },
+      "type": "public-holiday",
+      "substituteFor": null,
+      "isPast": true,
+      "note": {
+        "ko": "토요일과 겹침",
+        "en": "Falls on Saturday",
+        "th": "ตรงกับวันเสาร์"
+      }
+    },
+    {
+      "date": "2026-10-05",
+      "year": 2026,
+      "weekday": "Mon",
+      "weekdayKo": "월",
+      "weekdayTh": "จ",
+      "name": {
+        "ko": "대체공휴일 (개천절)",
+        "en": "Substitute holiday (National Foundation Day)",
+        "th": "วันหยุดชดเชย (วันก่อตั้งชาติ)"
+      },
+      "type": "substitute-holiday",
+      "substituteFor": "개천절",
+      "isPast": true,
+      "note": null
+    },
+    {
+      "date": "2026-10-09",
+      "year": 2026,
+      "weekday": "Fri",
+      "weekdayKo": "금",
+      "weekdayTh": "ศ",
+      "name": {
+        "ko": "한글날",
+        "en": "Hangeul Day",
+        "th": "วันฮันกึล"
+      },
+      "type": "public-holiday",
+      "substituteFor": null,
+      "isPast": true,
+      "note": null
+    },
+    {
+      "date": "2026-12-25",
+      "year": 2026,
+      "weekday": "Fri",
+      "weekdayKo": "금",
+      "weekdayTh": "ศ",
+      "name": {
+        "ko": "기독탄신일",
+        "en": "Christmas Day",
+        "th": "วันคริสต์มาส"
+      },
+      "type": "public-holiday",
+      "substituteFor": null,
+      "isPast": false,
+      "note": {
+        "ko": "2026년 남은 마지막 공휴일",
+        "en": "The last remaining public holiday of 2026",
+        "th": "วันหยุดราชการสุดท้ายที่เหลือของปี 2026"
+      }
+    },
+    {
+      "date": "2027-01-01",
+      "year": 2027,
+      "weekday": "Fri",
+      "weekdayKo": "금",
+      "weekdayTh": "ศ",
+      "name": {
+        "ko": "1월 1일 (신정)",
+        "en": "New Year’s Day",
+        "th": "วันขึ้นปีใหม่"
+      },
+      "type": "public-holiday",
+      "substituteFor": null,
+      "isPast": false,
+      "note": {
+        "ko": "대체공휴일 없음",
+        "en": "No substitute holiday",
+        "th": "ไม่มีวันหยุดชดเชย"
+      }
+    },
+    {
+      "date": "2027-02-06",
+      "year": 2027,
+      "weekday": "Sat",
+      "weekdayKo": "토",
+      "weekdayTh": "ส",
+      "name": {
+        "ko": "설날 연휴 (설 전날)",
+        "en": "Seollal holiday (day before)",
+        "th": "วันหยุดตรุษจีน (วันก่อน)"
+      },
+      "type": "public-holiday",
+      "substituteFor": null,
+      "isPast": false,
+      "note": {
+        "ko": "토요일과 겹침, 설·추석은 일요일 겹침만 대체",
+        "en": "Falls on Saturday; lunar holidays substitute only for Sunday overlap",
+        "th": "ตรงกับวันเสาร์ ชูซอก/ซอลลัลชดเชยเฉพาะตรงวันอาทิตย์"
+      }
+    },
+    {
+      "date": "2027-02-07",
+      "year": 2027,
+      "weekday": "Sun",
+      "weekdayKo": "일",
+      "weekdayTh": "อา",
+      "name": {
+        "ko": "설날",
+        "en": "Seollal (Lunar New Year)",
+        "th": "วันตรุษจีน (ซอลลัล)"
+      },
+      "type": "public-holiday",
+      "substituteFor": null,
+      "isPast": false,
+      "note": {
+        "ko": "음력 1월 1일, 일요일",
+        "en": "Lunar Jan 1; falls on Sunday",
+        "th": "วันขึ้น 1 ค่ำ เดือน 1 ตรงกับวันอาทิตย์"
+      }
+    },
+    {
+      "date": "2027-02-08",
+      "year": 2027,
+      "weekday": "Mon",
+      "weekdayKo": "월",
+      "weekdayTh": "จ",
+      "name": {
+        "ko": "설날 연휴 (설 다음 날)",
+        "en": "Seollal holiday (day after)",
+        "th": "วันหยุดตรุษจีน (วันถัดไป)"
+      },
+      "type": "public-holiday",
+      "substituteFor": null,
+      "isPast": false,
+      "note": {
+        "ko": "음력 1월 2일",
+        "en": "Lunar Jan 2",
+        "th": "วันขึ้น 2 ค่ำ เดือน 1 ตามจันทรคติ"
+      }
+    },
+    {
+      "date": "2027-02-09",
+      "year": 2027,
+      "weekday": "Tue",
+      "weekdayKo": "화",
+      "weekdayTh": "อ",
+      "name": {
+        "ko": "대체공휴일 (설날)",
+        "en": "Substitute holiday (Seollal)",
+        "th": "วันหยุดชดเชย (ซอลลัล)"
+      },
+      "type": "substitute-holiday",
+      "substituteFor": "설날",
+      "isPast": false,
+      "note": {
+        "ko": "설날이 일요일과 겹쳐 연휴 다음 첫 비공휴일인 화요일 지정",
+        "en": "Seollal falls on Sunday; the first non-holiday after the break, Tuesday, is the substitute",
+        "th": "ซอลลัลตรงวันอาทิตย์ วันอังคารถัดจากวันหยุดจึงเป็นวันชดเชย"
+      }
+    },
+    {
+      "date": "2027-03-01",
+      "year": 2027,
+      "weekday": "Mon",
+      "weekdayKo": "월",
+      "weekdayTh": "จ",
+      "name": {
+        "ko": "3·1절",
+        "en": "March 1 Independence Movement Day",
+        "th": "วันเคลื่อนไหวเอกราช 1 มีนาคม"
+      },
+      "type": "public-holiday",
+      "substituteFor": null,
+      "isPast": false,
+      "note": null
+    },
+    {
+      "date": "2027-05-01",
+      "year": 2027,
+      "weekday": "Sat",
+      "weekdayKo": "토",
+      "weekdayTh": "ส",
+      "name": {
+        "ko": "노동절",
+        "en": "Labor Day",
+        "th": "วันแรงงาน"
+      },
+      "type": "public-holiday",
+      "substituteFor": null,
+      "isPast": false,
+      "note": {
+        "ko": "토요일과 겹침",
+        "en": "Falls on Saturday",
+        "th": "ตรงกับวันเสาร์"
+      }
+    },
+    {
+      "date": "2027-05-03",
+      "year": 2027,
+      "weekday": "Mon",
+      "weekdayKo": "월",
+      "weekdayTh": "จ",
+      "name": {
+        "ko": "대체공휴일 (노동절)",
+        "en": "Substitute holiday (Labor Day)",
+        "th": "วันหยุดชดเชย (วันแรงงาน)"
+      },
+      "type": "substitute-holiday",
+      "substituteFor": "노동절",
+      "isPast": false,
+      "note": null
+    },
+    {
+      "date": "2027-05-05",
+      "year": 2027,
+      "weekday": "Wed",
+      "weekdayKo": "수",
+      "weekdayTh": "พ",
+      "name": {
+        "ko": "어린이날",
+        "en": "Children’s Day",
+        "th": "วันเด็ก"
+      },
+      "type": "public-holiday",
+      "substituteFor": null,
+      "isPast": false,
+      "note": null
+    },
+    {
+      "date": "2027-05-13",
+      "year": 2027,
+      "weekday": "Thu",
+      "weekdayKo": "목",
+      "weekdayTh": "พฤ",
+      "name": {
+        "ko": "부처님오신날",
+        "en": "Buddha’s Birthday",
+        "th": "วันวิสาขบูชา"
+      },
+      "type": "public-holiday",
+      "substituteFor": null,
+      "isPast": false,
+      "note": {
+        "ko": "음력 4월 8일",
+        "en": "Lunar Apr 8",
+        "th": "วันขึ้น 8 ค่ำ เดือน 4 ตามจันทรคติ"
+      }
+    },
+    {
+      "date": "2027-06-06",
+      "year": 2027,
+      "weekday": "Sun",
+      "weekdayKo": "일",
+      "weekdayTh": "อา",
+      "name": {
+        "ko": "현충일",
+        "en": "Memorial Day",
+        "th": "วันรำลึกทหารผ่านศึก"
+      },
+      "type": "public-holiday",
+      "substituteFor": null,
+      "isPast": false,
+      "note": {
+        "ko": "일요일과 겹침, 대체공휴일 없음",
+        "en": "Falls on Sunday; no substitute",
+        "th": "ตรงกับวันอาทิตย์ ไม่มีวันชดเชย"
+      }
+    },
+    {
+      "date": "2027-07-17",
+      "year": 2027,
+      "weekday": "Sat",
+      "weekdayKo": "토",
+      "weekdayTh": "ส",
+      "name": {
+        "ko": "제헌절",
+        "en": "Constitution Day",
+        "th": "วันรัฐธรรมนูญ"
+      },
+      "type": "public-holiday",
+      "substituteFor": null,
+      "isPast": false,
+      "note": {
+        "ko": "토요일과 겹침",
+        "en": "Falls on Saturday",
+        "th": "ตรงกับวันเสาร์"
+      }
+    },
+    {
+      "date": "2027-07-19",
+      "year": 2027,
+      "weekday": "Mon",
+      "weekdayKo": "월",
+      "weekdayTh": "จ",
+      "name": {
+        "ko": "대체공휴일 (제헌절)",
+        "en": "Substitute holiday (Constitution Day)",
+        "th": "วันหยุดชดเชย (วันรัฐธรรมนูญ)"
+      },
+      "type": "substitute-holiday",
+      "substituteFor": "제헌절",
+      "isPast": false,
+      "note": null
+    },
+    {
+      "date": "2027-08-15",
+      "year": 2027,
+      "weekday": "Sun",
+      "weekdayKo": "일",
+      "weekdayTh": "อา",
+      "name": {
+        "ko": "광복절",
+        "en": "Liberation Day",
+        "th": "วันปลดปล่อยชาติ"
+      },
+      "type": "public-holiday",
+      "substituteFor": null,
+      "isPast": false,
+      "note": {
+        "ko": "일요일과 겹침",
+        "en": "Falls on Sunday",
+        "th": "ตรงกับวันอาทิตย์"
+      }
+    },
+    {
+      "date": "2027-08-16",
+      "year": 2027,
+      "weekday": "Mon",
+      "weekdayKo": "월",
+      "weekdayTh": "จ",
+      "name": {
+        "ko": "대체공휴일 (광복절)",
+        "en": "Substitute holiday (Liberation Day)",
+        "th": "วันหยุดชดเชย (วันปลดปล่อยชาติ)"
+      },
+      "type": "substitute-holiday",
+      "substituteFor": "광복절",
+      "isPast": false,
+      "note": null
+    },
+    {
+      "date": "2027-09-14",
+      "year": 2027,
+      "weekday": "Tue",
+      "weekdayKo": "화",
+      "weekdayTh": "อ",
+      "name": {
+        "ko": "추석 연휴 (추석 전날)",
+        "en": "Chuseok holiday (day before)",
+        "th": "วันหยุดชูซอก (วันก่อน)"
+      },
+      "type": "public-holiday",
+      "substituteFor": null,
+      "isPast": false,
+      "note": {
+        "ko": "음력 8월 14일",
+        "en": "Lunar Aug 14",
+        "th": "วันขึ้น 14 ค่ำ เดือน 8 ตามจันทรคติ"
+      }
+    },
+    {
+      "date": "2027-09-15",
+      "year": 2027,
+      "weekday": "Wed",
+      "weekdayKo": "수",
+      "weekdayTh": "พ",
+      "name": {
+        "ko": "추석",
+        "en": "Chuseok (Korean Thanksgiving)",
+        "th": "วันชูซอก (ไหว้พระจันทร์)"
+      },
+      "type": "public-holiday",
+      "substituteFor": null,
+      "isPast": false,
+      "note": {
+        "ko": "음력 8월 15일",
+        "en": "Lunar Aug 15",
+        "th": "วันขึ้น 15 ค่ำ เดือน 8 ตามจันทรคติ"
+      }
+    },
+    {
+      "date": "2027-09-16",
+      "year": 2027,
+      "weekday": "Thu",
+      "weekdayKo": "목",
+      "weekdayTh": "พฤ",
+      "name": {
+        "ko": "추석 연휴 (추석 다음 날)",
+        "en": "Chuseok holiday (day after)",
+        "th": "วันหยุดชูซอก (วันถัดไป)"
+      },
+      "type": "public-holiday",
+      "substituteFor": null,
+      "isPast": false,
+      "note": {
+        "ko": "음력 8월 16일",
+        "en": "Lunar Aug 16",
+        "th": "วันขึ้น 16 ค่ำ เดือน 8 ตามจันทรคติ"
+      }
+    },
+    {
+      "date": "2027-10-03",
+      "year": 2027,
+      "weekday": "Sun",
+      "weekdayKo": "일",
+      "weekdayTh": "อา",
+      "name": {
+        "ko": "개천절",
+        "en": "National Foundation Day",
+        "th": "วันก่อตั้งชาติ"
+      },
+      "type": "public-holiday",
+      "substituteFor": null,
+      "isPast": false,
+      "note": {
+        "ko": "일요일과 겹침",
+        "en": "Falls on Sunday",
+        "th": "ตรงกับวันอาทิตย์"
+      }
+    },
+    {
+      "date": "2027-10-04",
+      "year": 2027,
+      "weekday": "Mon",
+      "weekdayKo": "월",
+      "weekdayTh": "จ",
+      "name": {
+        "ko": "대체공휴일 (개천절)",
+        "en": "Substitute holiday (National Foundation Day)",
+        "th": "วันหยุดชดเชย (วันก่อตั้งชาติ)"
+      },
+      "type": "substitute-holiday",
+      "substituteFor": "개천절",
+      "isPast": false,
+      "note": null
+    },
+    {
+      "date": "2027-10-09",
+      "year": 2027,
+      "weekday": "Sat",
+      "weekdayKo": "토",
+      "weekdayTh": "ส",
+      "name": {
+        "ko": "한글날",
+        "en": "Hangeul Day",
+        "th": "วันฮันกึล"
+      },
+      "type": "public-holiday",
+      "substituteFor": null,
+      "isPast": false,
+      "note": {
+        "ko": "토요일과 겹침",
+        "en": "Falls on Saturday",
+        "th": "ตรงกับวันเสาร์"
+      }
+    },
+    {
+      "date": "2027-10-11",
+      "year": 2027,
+      "weekday": "Mon",
+      "weekdayKo": "월",
+      "weekdayTh": "จ",
+      "name": {
+        "ko": "대체공휴일 (한글날)",
+        "en": "Substitute holiday (Hangeul Day)",
+        "th": "วันหยุดชดเชย (วันฮันกึล)"
+      },
+      "type": "substitute-holiday",
+      "substituteFor": "한글날",
+      "isPast": false,
+      "note": null
+    },
+    {
+      "date": "2027-12-25",
+      "year": 2027,
+      "weekday": "Sat",
+      "weekdayKo": "토",
+      "weekdayTh": "ส",
+      "name": {
+        "ko": "기독탄신일",
+        "en": "Christmas Day",
+        "th": "วันคริสต์มาส"
+      },
+      "type": "public-holiday",
+      "substituteFor": null,
+      "isPast": false,
+      "note": {
+        "ko": "토요일과 겹침",
+        "en": "Falls on Saturday",
+        "th": "ตรงกับวันเสาร์"
+      }
+    },
+    {
+      "date": "2027-12-27",
+      "year": 2027,
+      "weekday": "Mon",
+      "weekdayKo": "월",
+      "weekdayTh": "จ",
+      "name": {
+        "ko": "대체공휴일 (기독탄신일)",
+        "en": "Substitute holiday (Christmas Day)",
+        "th": "วันหยุดชดเชย (วันคริสต์มาส)"
+      },
+      "type": "substitute-holiday",
+      "substituteFor": "기독탄신일",
+      "isPast": false,
+      "note": null
+    }
+  ],
+  "longWeekends": [
+    {
+      "id": "lw-2026-seollal",
+      "year": 2026,
+      "label": {
+        "ko": "2026 설 연휴",
+        "en": "2026 Seollal break",
+        "th": "วันหยุดตรุษจีน 2026"
+      },
+      "start": "2026-02-14",
+      "end": "2026-02-18",
+      "days": 5,
+      "officialDays": 3,
+      "kind": "lunar",
+      "isPast": true,
+      "leaveNote": {
+        "ko": "공휴일 3일(2/16~18) + 주말(2/14~15)",
+        "en": "3 public holidays (Feb 16–18) + weekend (Feb 14–15)",
+        "th": "วันหยุด 3 วัน (16–18 ก.พ.) + สุดสัปดาห์ (14–15 ก.พ.)"
+      },
+      "peak": 5
+    },
+    {
+      "id": "lw-2026-march1",
+      "year": 2026,
+      "label": {
+        "ko": "2026 3·1절 연휴",
+        "en": "2026 March 1 weekend",
+        "th": "วันหยุด 1 มีนาคม 2026"
+      },
+      "start": "2026-02-28",
+      "end": "2026-03-02",
+      "days": 3,
+      "officialDays": 1,
+      "kind": "national",
+      "isPast": true,
+      "leaveNote": {
+        "ko": "토·일 + 3·1절 대체공휴일(3/2)",
+        "en": "Sat/Sun + March 1 substitute (Mar 2)",
+        "th": "เสาร์–อาทิตย์ + วันชดเชย 1 มีนาคม (2 มี.ค.)"
+      },
+      "peak": 4
+    },
+    {
+      "id": "lw-2026-buddha",
+      "year": 2026,
+      "label": {
+        "ko": "2026 부처님오신날 연휴",
+        "en": "2026 Buddha’s Birthday weekend",
+        "th": "วันหยุดวิสาขบูชา 2026"
+      },
+      "start": "2026-05-23",
+      "end": "2026-05-25",
+      "days": 3,
+      "officialDays": 1,
+      "kind": "national",
+      "isPast": true,
+      "leaveNote": {
+        "ko": "토 + 부처님오신날(5/24) + 대체공휴일(5/25)",
+        "en": "Sat + Buddha’s Birthday (May 24) + substitute (May 25)",
+        "th": "เสาร์ + วันวิสาขบูชา (24 พ.ค.) + วันชดเชย (25 พ.ค.)"
+      },
+      "peak": 4
+    },
+    {
+      "id": "lw-2026-liberation",
+      "year": 2026,
+      "label": {
+        "ko": "2026 광복절 연휴",
+        "en": "2026 Liberation Day weekend",
+        "th": "วันหยุดวันปลดปล่อย 2026"
+      },
+      "start": "2026-08-15",
+      "end": "2026-08-17",
+      "days": 3,
+      "officialDays": 1,
+      "kind": "national",
+      "isPast": true,
+      "leaveNote": {
+        "ko": "광복절(8/15) + 일 + 대체공휴일(8/17)",
+        "en": "Liberation Day (Aug 15) + Sun + substitute (Aug 17)",
+        "th": "วันปลดปล่อย (15 ส.ค.) + อาทิตย์ + วันชดเชย (17 ส.ค.)"
+      },
+      "peak": 4
+    },
+    {
+      "id": "lw-2026-chuseok",
+      "year": 2026,
+      "label": {
+        "ko": "2026 추석 연휴",
+        "en": "2026 Chuseok break",
+        "th": "วันหยุดชูซอก 2026"
+      },
+      "start": "2026-09-24",
+      "end": "2026-09-27",
+      "days": 4,
+      "officialDays": 3,
+      "kind": "lunar",
+      "isPast": true,
+      "leaveNote": {
+        "ko": "추석 연휴 3일(9/24~26) + 일요일(9/27)",
+        "en": "Chuseok 3 days (Sep 24–26) + Sunday (Sep 27)",
+        "th": "ชูซอก 3 วัน (24–26 ก.ย.) + วันอาทิตย์ (27 ก.ย.)"
+      },
+      "peak": 5
+    },
+    {
+      "id": "lw-2026-foundation",
+      "year": 2026,
+      "label": {
+        "ko": "2026 개천절 연휴",
+        "en": "2026 National Foundation Day weekend",
+        "th": "วันหยุดวันก่อตั้งชาติ 2026"
+      },
+      "start": "2026-10-03",
+      "end": "2026-10-05",
+      "days": 3,
+      "officialDays": 1,
+      "kind": "national",
+      "isPast": true,
+      "leaveNote": {
+        "ko": "개천절(10/3) + 일 + 대체공휴일(10/5)",
+        "en": "National Foundation Day (Oct 3) + Sun + substitute (Oct 5)",
+        "th": "วันก่อตั้งชาติ (3 ต.ค.) + อาทิตย์ + วันชดเชย (5 ต.ค.)"
+      },
+      "peak": 4
+    },
+    {
+      "id": "lw-2026-hangeul",
+      "year": 2026,
+      "label": {
+        "ko": "2026 한글날 연휴",
+        "en": "2026 Hangeul Day weekend",
+        "th": "วันหยุดวันฮันกึล 2026"
+      },
+      "start": "2026-10-09",
+      "end": "2026-10-11",
+      "days": 3,
+      "officialDays": 1,
+      "kind": "national",
+      "isPast": true,
+      "leaveNote": {
+        "ko": "한글날(10/9) + 토·일",
+        "en": "Hangeul Day (Oct 9) + Sat/Sun",
+        "th": "วันฮันกึล (9 ต.ค.) + เสาร์–อาทิตย์"
+      },
+      "peak": 4
+    },
+    {
+      "id": "lw-2026-christmas",
+      "year": 2026,
+      "label": {
+        "ko": "2026 성탄절 연휴",
+        "en": "2026 Christmas weekend",
+        "th": "วันหยุดคริสต์มาส 2026"
+      },
+      "start": "2026-12-25",
+      "end": "2026-12-27",
+      "days": 3,
+      "officialDays": 1,
+      "kind": "national",
+      "isPast": false,
+      "leaveNote": {
+        "ko": "성탄절(12/25) + 토·일. 2026년에 남은 유일한 연휴.",
+        "en": "Christmas (Dec 25) + Sat/Sun. The only remaining long weekend in 2026.",
+        "th": "คริสต์มาส (25 ธ.ค.) + เสาร์–อาทิตย์ เป็นวันหยุดยาวสุดท้ายที่เหลือของปี 2026"
+      },
+      "peak": 4
+    },
+    {
+      "id": "lw-2027-newyear",
+      "year": 2027,
+      "label": {
+        "ko": "2027 신정 연휴",
+        "en": "2027 New Year weekend",
+        "th": "วันหยุดปีใหม่ 2027"
+      },
+      "start": "2027-01-01",
+      "end": "2027-01-03",
+      "days": 3,
+      "officialDays": 1,
+      "kind": "national",
+      "isPast": false,
+      "leaveNote": {
+        "ko": "1/1(금) + 토·일",
+        "en": "Jan 1 (Fri) + Sat/Sun",
+        "th": "1 ม.ค. (ศุกร์) + เสาร์–อาทิตย์"
+      },
+      "peak": 4
+    },
+    {
+      "id": "lw-2027-seollal",
+      "year": 2027,
+      "label": {
+        "ko": "2027 설 연휴",
+        "en": "2027 Seollal break",
+        "th": "วันหยุดตรุษจีน 2027"
+      },
+      "start": "2027-02-06",
+      "end": "2027-02-09",
+      "days": 4,
+      "officialDays": 4,
+      "kind": "lunar",
+      "isPast": false,
+      "leaveNote": {
+        "ko": "설날 2/7(일), 연휴 2/6~8 + 대체공휴일 2/9(화). 연차 1일(2/5 또는 2/10) → 5일, 연차 3일(2/10~12) → 2/6~14 9일.",
+        "en": "Seollal Feb 7 (Sun); break Feb 6–8 + substitute Feb 9 (Tue). 1 day of leave (Feb 5 or 10) → 5 days; 3 days (Feb 10–12) → Feb 6–14, 9 days.",
+        "th": "ซอลลัล 7 ก.พ. (อาทิตย์) หยุด 6–8 ก.พ. + ชดเชย 9 ก.พ. (อังคาร) ลา 1 วัน (5 หรือ 10 ก.พ.) → 5 วัน ลา 3 วัน (10–12 ก.พ.) → 6–14 ก.พ. 9 วัน"
+      },
+      "peak": 5,
+      "official": true
+    },
+    {
+      "id": "lw-2027-march1",
+      "year": 2027,
+      "label": {
+        "ko": "2027 3·1절 연휴",
+        "en": "2027 March 1 weekend",
+        "th": "วันหยุด 1 มีนาคม 2027"
+      },
+      "start": "2027-02-27",
+      "end": "2027-03-01",
+      "days": 3,
+      "officialDays": 1,
+      "kind": "national",
+      "isPast": false,
+      "leaveNote": {
+        "ko": "2/27(토)~3/1(월). 연차 1일(2/26) → 4일.",
+        "en": "Feb 27 (Sat) – Mar 1 (Mon). 1 day of leave (Feb 26) → 4 days.",
+        "th": "27 ก.พ. (เสาร์) – 1 มี.ค. (จันทร์) ลา 1 วัน (26 ก.พ.) → 4 วัน"
+      },
+      "peak": 4,
+      "official": true
+    },
+    {
+      "id": "lw-2027-may",
+      "year": 2027,
+      "label": {
+        "ko": "2027 노동절·어린이날 연휴",
+        "en": "2027 Labor Day & Children’s Day break",
+        "th": "วันหยุดแรงงานและวันเด็ก 2027"
+      },
+      "start": "2027-05-01",
+      "end": "2027-05-03",
+      "days": 3,
+      "officialDays": 2,
+      "kind": "national",
+      "isPast": false,
+      "leaveNote": {
+        "ko": "5/1(토) 노동절 + 5/2(일) + 5/3(월) 대체공휴일. 연차 1일(5/4) → 5/1~5/5 5일, 연차 3일(5/4·6·7) → 5/1~9 9일.",
+        "en": "May 1 (Sat) Labor Day + May 2 (Sun) + May 3 (Mon) substitute. 1 day of leave (May 4) → May 1–5, 5 days; 3 days (May 4, 6, 7) → May 1–9, 9 days.",
+        "th": "1 พ.ค. (เสาร์) วันแรงงาน + 2 พ.ค. (อาทิตย์) + 3 พ.ค. (จันทร์) ชดเชย ลา 1 วัน (4 พ.ค.) → 1–5 พ.ค. 5 วัน ลา 3 วัน (4, 6, 7 พ.ค.) → 1–9 พ.ค. 9 วัน"
+      },
+      "peak": 5,
+      "official": true
+    },
+    {
+      "id": "lw-2027-buddha",
+      "year": 2027,
+      "label": {
+        "ko": "2027 부처님오신날 연휴(연차)",
+        "en": "2027 Buddha’s Birthday long weekend (with leave)",
+        "th": "วันหยุดวิสาชบูชา 2027 (ใช้วันลา)"
+      },
+      "start": "2027-05-13",
+      "end": "2027-05-16",
+      "days": 4,
+      "officialDays": 1,
+      "kind": "leave-option",
+      "isPast": false,
+      "leaveNote": {
+        "ko": "5/13(목) 부처님오신날 + 연차 5/14(금) + 주말 → 4일. 공휴일은 1일뿐.",
+        "en": "May 13 (Thu) Buddha’s Birthday + leave May 14 (Fri) + weekend → 4 days. Only 1 public holiday.",
+        "th": "13 พ.ค. (พฤหัสฯ) วิสาขบูชา + ลา 14 พ.ค. (ศุกร์) + สุดสัปดาห์ → 4 วัน วันหยุดราชการมีเพียง 1 วัน"
+      },
+      "peak": 4
+    },
+    {
+      "id": "lw-2027-constitution",
+      "year": 2027,
+      "label": {
+        "ko": "2027 제헌절 연휴",
+        "en": "2027 Constitution Day weekend",
+        "th": "วันหยุดวันรัฐธรรมนูญ 2027"
+      },
+      "start": "2027-07-17",
+      "end": "2027-07-19",
+      "days": 3,
+      "officialDays": 1,
+      "kind": "national",
+      "isPast": false,
+      "leaveNote": {
+        "ko": "7/17(토)~7/19(월). 연차 1일(7/16) → 4일.",
+        "en": "Jul 17 (Sat) – Jul 19 (Mon). 1 day of leave (Jul 16) → 4 days.",
+        "th": "17 ก.ค. (เสาร์) – 19 ก.ค. (จันทร์) ลา 1 วัน (16 ก.ค.) → 4 วัน"
+      },
+      "peak": 4,
+      "official": true
+    },
+    {
+      "id": "lw-2027-liberation",
+      "year": 2027,
+      "label": {
+        "ko": "2027 광복절 연휴",
+        "en": "2027 Liberation Day weekend",
+        "th": "วันหยุดปลดปล่อยชาติ 2027"
+      },
+      "start": "2027-08-14",
+      "end": "2027-08-16",
+      "days": 3,
+      "officialDays": 1,
+      "kind": "national",
+      "isPast": false,
+      "leaveNote": {
+        "ko": "8/14(토)~8/16(월) 대체공휴일. 연차 1일(8/13) → 4일.",
+        "en": "Aug 14 (Sat) – Aug 16 (Mon) substitute. 1 day of leave (Aug 13) → 4 days.",
+        "th": "14 ส.ค. (เสาร์) – 16 ส.ค. (จันทร์) ชดเชย ลา 1 วัน (13 ส.ค.) → 4 วัน"
+      },
+      "peak": 4,
+      "official": true
+    },
+    {
+      "id": "lw-2027-chuseok",
+      "year": 2027,
+      "label": {
+        "ko": "2027 추석 연휴",
+        "en": "2027 Chuseok break",
+        "th": "วันหยุดชูซอก 2027"
+      },
+      "start": "2027-09-14",
+      "end": "2027-09-16",
+      "days": 3,
+      "officialDays": 3,
+      "kind": "lunar",
+      "isPast": false,
+      "leaveNote": {
+        "ko": "추석 9/15(수), 연휴 9/14~16. 연차 1일(9/13 또는 9/17) → 6일, 연차 2일(9/13·17) → 9/11~19 9일(2027년 최장).",
+        "en": "Chuseok Sep 15 (Wed), break Sep 14–16. 1 day of leave (Sep 13 or 17) → 6 days; 2 days (Sep 13 & 17) → Sep 11–19, 9 days (longest of 2027).",
+        "th": "ชูซอก 15 ก.ย. (พุธ) หยุด 14–16 ก.ย. ลา 1 วัน (13 หรือ 17 ก.ย.) → 6 วัน ลา 2 วัน (13 และ 17 ก.ย.) → 11–19 ก.ย. 9 วัน (ยาวที่สุดในปี 2027)"
+      },
+      "peak": 5,
+      "official": true
+    },
+    {
+      "id": "lw-2027-foundation",
+      "year": 2027,
+      "label": {
+        "ko": "2027 개천절 연휴",
+        "en": "2027 National Foundation Day weekend",
+        "th": "วันหยุดวันก่อตั้งชาติ 2027"
+      },
+      "start": "2027-10-02",
+      "end": "2027-10-04",
+      "days": 3,
+      "officialDays": 1,
+      "kind": "national",
+      "isPast": false,
+      "leaveNote": {
+        "ko": "10/2(토)~10/4(월) 대체공휴일. 연차 1일(10/1) → 4일.",
+        "en": "Oct 2 (Sat) – Oct 4 (Mon) substitute. 1 day of leave (Oct 1) → 4 days.",
+        "th": "2 ต.ค. (เสาร์) – 4 ต.ค. (จันทร์) ชดเชย ลา 1 วัน (1 ต.ค.) → 4 วัน"
+      },
+      "peak": 5,
+      "official": true
+    },
+    {
+      "id": "lw-2027-hangeul",
+      "year": 2027,
+      "label": {
+        "ko": "2027 한글날 연휴",
+        "en": "2027 Hangeul Day weekend",
+        "th": "วันหยุดวันฮันกึล 2027"
+      },
+      "start": "2027-10-09",
+      "end": "2027-10-11",
+      "days": 3,
+      "officialDays": 1,
+      "kind": "national",
+      "isPast": false,
+      "leaveNote": {
+        "ko": "10/9(토)~10/11(월) 대체공휴일. 연차 1일(10/8) → 4일.",
+        "en": "Oct 9 (Sat) – Oct 11 (Mon) substitute. 1 day of leave (Oct 8) → 4 days.",
+        "th": "9 ต.ค. (เสาร์) – 11 ต.ค. (จันทร์) ชดเชย ลา 1 วัน (8 ต.ค.) → 4 วัน"
+      },
+      "peak": 5,
+      "official": true
+    },
+    {
+      "id": "lw-2027-christmas",
+      "year": 2027,
+      "label": {
+        "ko": "2027 성탄절 연휴",
+        "en": "2027 Christmas weekend",
+        "th": "วันหยุดคริสต์มาส 2027"
+      },
+      "start": "2027-12-25",
+      "end": "2027-12-27",
+      "days": 3,
+      "officialDays": 1,
+      "kind": "national",
+      "isPast": false,
+      "leaveNote": {
+        "ko": "12/25(토)~12/27(월) 대체공휴일. 연차 1일(12/24) → 4일.",
+        "en": "Dec 25 (Sat) – Dec 27 (Mon) substitute. 1 day of leave (Dec 24) → 4 days.",
+        "th": "25 ธ.ค. (เสาร์) – 27 ธ.ค. (จันทร์) ชดเชย ลา 1 วัน (24 ธ.ค.) → 4 วัน"
+      },
+      "peak": 4,
+      "official": true
+    }
+  ],
+  "peakSeasons": [
+    {
+      "id": "peak-2026-yearend",
+      "name": {
+        "ko": "연말·신정 성수기",
+        "en": "Year-end & New Year peak",
+        "th": "ฤดูหนาวปลายปี–ปีใหม่"
+      },
+      "start": "2026-12-24",
+      "end": "2027-01-03",
+      "level": 5,
+      "why": {
+        "ko": "성탄절(12/25)과 신정(1/1) 사이, 겨울 스키 시즌 시작. 국제선·호텔·KTX 수요가 몰립니다.",
+        "en": "Between Christmas (Dec 25) and New Year (Jan 1) with ski season starting. High demand for flights, hotels, and KTX.",
+        "th": "ระหว่างคริสต์มาส (25 ธ.ค.) ถึงปีใหม่ (1 ม.ค.) เริ่มฤดูสกี ความต้องการตั๋วเครื่องบิน โรงแรม และ KTX สูง"
+      },
+      "advice": {
+        "ko": "오늘(12/21) 기준 이미 D-10 안팎입니다. 남은 좌석과 무료취소 숙소를 중심으로 보고, 공항철도·리무진·eSIM은 출발 전에 미리 준비하세요.",
+        "en": "As of Dec 21 you are already around D-10. Focus on remaining seats and free-cancellation hotels, and prepare airport rail, limousine, and eSIM before departure.",
+        "th": "ณ 21 ธ.ค. เหลือประมาณ D-10 ให้ดูที่นั่งที่เหลือและโรงแรมยกเลิกฟรี และเตรียมรถไฟฟ้าสนามบิน รถลิมูซีน และ eSIM ล่วงหน้า"
+      },
+      "isPast": false
+    },
+    {
+      "id": "peak-2027-winter-ski",
+      "name": {
+        "ko": "겨울 스키·방학 주말 성수기",
+        "en": "Winter ski & school-break weekends",
+        "th": "สุดสัปดาห์ฤดูสกี–ปิดเทอมฤดูหนาว"
+      },
+      "start": "2027-01-08",
+      "end": "2027-02-28",
+      "level": 3,
+      "why": {
+        "ko": "강원 스키장·겨울 방학 주말 수요. 주중은 비교적 여유롭고 주말·설 연휴 전후가 붐빕니다.",
+        "en": "Weekend demand for Gangwon ski resorts and winter school break. Weekdays are calmer; weekends and the Seollal period are busy.",
+        "th": "ความต้องการสุดสัปดาห์ที่รีสอร์ตสกีคังวอนและช่วงปิดเทอมฤดูหนาว วันธรรมดาเบากว่า สุดสัปดาห์และช่วงตรุษจีนแน่น"
+      },
+      "advice": {
+        "ko": "설 연휴(2/5~9)와 겹치는 주말은 D-60 전에 숙소와 교통을 잡아 두세요. 스키장 리프트·셔틀은 별도 예약이 필요할 수 있습니다.",
+        "en": "For weekends near Seollal (Feb 5–9), book stays and transport before D-60. Ski lifts and shuttles may need separate reservations.",
+        "th": "สุดสัปดาห์ใกล้ตรุษจีน (5–9 ก.พ.) ควรจองที่พักและรถก่อน D-60 ลิฟต์สกีและรถรับส่งอาจต้องจองแยก"
+      },
+      "isPast": false
+    },
+    {
+      "id": "peak-2027-seollal",
+      "name": {
+        "ko": "2027 설 연휴 성수기",
+        "en": "2027 Seollal peak",
+        "th": "ฤดูหนาวตรุษจีน 2027"
+      },
+      "start": "2027-02-05",
+      "end": "2027-02-10",
+      "level": 5,
+      "why": {
+        "ko": "설 연휴 2/6~9(4일). 귀성·귀경 KTX와 항공권, 국내외 숙소가 가장 먼저 매진되는 기간입니다.",
+        "en": "Seollal break Feb 6–9 (4 days). Homecoming KTX, flights, and domestic/international stays sell out first.",
+        "th": "วันหยุดตรุษจีน 6–9 ก.พ. (4 วัน) ตั๋ว KTX เที่ยวกลับบ้าน เครื่องบิน และที่พักในประเทศ/ต่างประเทศเต็มก่อน"
+      },
+      "advice": {
+        "ko": "국제선은 D-90~D-60, 국내선·숙소는 D-60, KTX는 1월 중 명절 특별예매 공지가 핵심입니다(날짜 미발표).",
+        "en": "International flights D-90 to D-60, domestic flights and stays by D-60; for KTX, watch the January special-booking notice (date TBA).",
+        "th": "เที่ยวบินระหว่างประเทศ D-90 ถึง D-60 เที่ยวบินในประเทศและที่พักภายใน D-60 ส่วน KTX ต้องรอประกาศจองพิเศษในเดือน ม.ค. (ยังไม่ระบุวัน)"
+      },
+      "isPast": false
+    },
+    {
+      "id": "peak-2027-march1",
+      "name": {
+        "ko": "3·1절 연휴 성수기",
+        "en": "March 1 weekend peak",
+        "th": "วันหยุด 1 มีนาคม"
+      },
+      "start": "2027-02-27",
+      "end": "2027-03-01",
+      "level": 4,
+      "why": {
+        "ko": "2/27~3/1 3일 연휴. 국내 단거리 여행과 주변국 항공권 수요가 오릅니다.",
+        "en": "Three-day weekend Feb 27–Mar 1. Short domestic trips and nearby-country flights rise.",
+        "th": "วันหยุดยาว 27 ก.พ.–1 มี.ค. 3 วัน ความต้องการเดินทางใกล้ ๆ และเที่ยวบินประเทศเพื่อนบ้านเพิ่ม"
+      },
+      "advice": {
+        "ko": "D-90(2026-11-29)이 지났으니 지금은 D-60~D-30 구간입니다. 숙소 무료취소 기한과 KTX 2개월 전 오픈일(출발일 같은 날짜 07:00)을 확인하세요.",
+        "en": "D-90 (Nov 29, 2026) has passed; you are in the D-60 to D-30 window. Check hotel free-cancellation deadlines and the KTX 2-month opening (same calendar date, 07:00).",
+        "th": "เลย D-90 (29 พ.ย. 2026) มาแล้ว ตอนนี้อยู่ในช่วง D-60 ถึง D-30 ตรวจสอบกำหนดยกเลิกฟรีของโรงแรมและวันเปิดจอง KTX ล่วงหน้า 2 เดือน (วันเดียวกัน เวลา 07:00)"
+      },
+      "isPast": false
+    },
+    {
+      "id": "peak-2027-blossom",
+      "name": {
+        "ko": "봄 벚꽃 성수기(일반적)",
+        "en": "Spring cherry blossom season (general)",
+        "th": "ฤดูซากุระฤดูใบไม้ผลิ (ทั่วไป)"
+      },
+      "start": "2027-03-26",
+      "end": "2027-04-11",
+      "level": 4,
+      "why": {
+        "ko": "지역별 개화 시기에 따라 다르지만, 3월 말~4월 중순 주말은 진해·경주·서울·제주 숙소와 KTX가 붐빕니다. 공식 공휴일은 아닌 일반적 여행 성수기입니다.",
+        "en": "Timing varies by region, but late-March to mid-April weekends are busy for Jinhae, Gyeongju, Seoul, and Jeju stays and KTX. This is a general travel season, not an official holiday.",
+        "th": "ช่วงเวลาต่างกันตามภูมิภาค แต่สุดสัปดาห์ปลาย มี.ค.–กลาง เม.ย. ที่จินแฮ คยองจู โซล เชจู ที่พักและ KTX แน่น เป็นฤดูท่องเที่ยวทั่วไป ไม่ใช่วันหยุดราชการ"
+      },
+      "advice": {
+        "ko": "개화 시기에 맞춰 일정을 고정하지 말고 무료취소 숙소를 먼저 잡은 뒤 D-30에 확정하세요.",
+        "en": "Do not lock the itinerary to peak bloom; reserve a free-cancellation stay first and confirm around D-30.",
+        "th": "อย่าล็อกแผนตามวันดอกไม้บานสูงสุด ให้จองที่พักยกเลิกฟรีก่อนแล้วยืนยันตอน D-30"
+      },
+      "isPast": false
+    },
+    {
+      "id": "peak-2027-may",
+      "name": {
+        "ko": "2027 5월 황금연휴 성수기",
+        "en": "2027 May golden holidays peak",
+        "th": "วันหยุดยาวเดือนพฤษภาคม 2027"
+      },
+      "start": "2027-05-01",
+      "end": "2027-05-05",
+      "level": 5,
+      "why": {
+        "ko": "노동절 대체공휴일(5/3)과 어린이날(5/5) 사이 5/4 하루만 연차를 쓰면 5일 연휴. 항공권·해외 숙소·KTX가 가장 빠르게 오릅니다.",
+        "en": "With one day of leave (May 4) between the Labor Day substitute (May 3) and Children’s Day (May 5), you get a 5-day break. Flights, overseas stays, and KTX sell fast.",
+        "th": "ลาวันที่ 4 พ.ค. วันเดียวคั่นระหว่างวันชดเชยวันแรงงาน (3 พ.ค.) กับวันเด็ก (5 พ.ค.) ได้หยุด 5 วัน เที่ยวบิน ที่พักต่างประเทศ และ KTX ขึ้นเร็วที่สุด"
+      },
+      "advice": {
+        "ko": "D-90은 2027-01-31입니다. 1월 말부터 항공권 가격 알림을 걸고, D-90~D-60에 직항·무료취소 숙소를 확보한 뒤 D-30에 확정하세요.",
+        "en": "D-90 is Jan 31, 2027. Set fare alerts in late January, secure nonstop flights and free-cancellation stays in the D-90 to D-60 window, then confirm at D-30.",
+        "th": "D-90 คือ 31 ม.ค. 2027 ตั้งแจ้งเตือนราคาตั๋วปลาย ม.ค. จองเที่ยวบินตรงและที่พักยกเลิกฟรีในช่วง D-90 ถึง D-60 แล้วยืนยันตอน D-30"
+      },
+      "isPast": false
+    },
+    {
+      "id": "peak-2027-buddha",
+      "name": {
+        "ko": "부처님오신날 연휴 성수기",
+        "en": "Buddha’s Birthday long weekend",
+        "th": "วันหยุดวิสาขบูชา 2027"
+      },
+      "start": "2027-05-13",
+      "end": "2027-05-16",
+      "level": 4,
+      "why": {
+        "ko": "5/13(목) 공휴일과 5/14(금) 연차로 4일. 5월 첫째 주에 이어 두 번째 봄 여행 수요가 생깁니다.",
+        "en": "May 13 (Thu) holiday plus leave on May 14 (Fri) makes 4 days — a second spring travel wave after early May.",
+        "th": "วันหยุด 13 พ.ค. (พฤหัสฯ) บวกวันลา 14 พ.ค. (ศุกร์) เป็น 4 วัน ต่อจากคลื่นท่องเที่ยวต้นเดือน พ.ค."
+      },
+      "advice": {
+        "ko": "5월 첫째 주보다 여유가 있지만 인기 노선·호텔은 D-60 전에 잡는 편이 좋습니다.",
+        "en": "Calmer than early May, but book popular routes and hotels before D-60.",
+        "th": "เบากว่าต้นเดือน พ.ค. แต่เส้นทางและโรงแรมยอดนิยมควรจองก่อน D-60"
+      },
+      "isPast": false
+    },
+    {
+      "id": "peak-2027-summer",
+      "name": {
+        "ko": "2027 여름 휴가 성수기",
+        "en": "2027 Summer vacation peak",
+        "th": "ฤดูร้อน–วันหยุดพักร้อน 2027"
+      },
+      "start": "2027-07-24",
+      "end": "2027-08-16",
+      "level": 4,
+      "why": {
+        "ko": "여름 성수기와 광복절 대체공휴일(8/14~16). 해외·국내 해변 휴양지 항공권·숙소가 비쌉니다.",
+        "en": "Summer peak with the Liberation Day substitute weekend (Aug 14–16). Flights and stays for beach destinations are expensive.",
+        "th": "ฤดูร้อนพร้อมวันหยุดชดเชยวันปลดปล่อย (14–16 ส.ค.) ตั๋วและที่พักชายทะเลใน/ต่างประเทศแพง"
+      },
+      "advice": {
+        "ko": "D-90(2027-04-25) 전에 항공권을 잡고, 숙소는 무료취소로 D-60에 확정하는 흐름이 좋습니다.",
+        "en": "Book flights before D-90 (Apr 25, 2027) and confirm a free-cancellation stay at D-60.",
+        "th": "จองเที่ยวบินก่อน D-90 (25 เม.ย. 2027) และยืนยันที่พักยกเลิกฟรีที่ D-60"
+      },
+      "isPast": false
+    },
+    {
+      "id": "peak-2027-chuseok",
+      "name": {
+        "ko": "2027 추석 연휴 성수기",
+        "en": "2027 Chuseok peak",
+        "th": "ฤดูชูซอก 2027"
+      },
+      "start": "2027-09-11",
+      "end": "2027-09-19",
+      "level": 5,
+      "why": {
+        "ko": "추석 연휴 9/14~16. 연차 2일(9/13·17)로 9/11~19 9일을 쉴 수 있어 2027년 가장 긴 여행 수요가 생기는 기간입니다.",
+        "en": "Chuseok Sep 14–16. Two days of leave (Sep 13 & 17) make a 9-day break, Sep 11–19 — the year’s longest travel window.",
+        "th": "ชูซอก 14–16 ก.ย. ลา 2 วัน (13 และ 17 ก.ย.) ได้หยุด 9 วัน 11–19 ก.ย. เป็นช่วงเดินทางยาวที่สุดของปี"
+      },
+      "advice": {
+        "ko": "D-90은 2027-06-13(9/11 출발 기준)입니다. 항공권은 6월 중에, KTX는 추석 명절 특별예매 공지를 확인하세요(일반 2개월 전은 7/14~16).",
+        "en": "D-90 is Jun 13, 2027 (for a Sep 11 start). Book flights in June; for KTX, watch the Chuseok special-booking notice (regular 2-month opening is Jul 14–16).",
+        "th": "D-90 คือ 13 มิ.ย. 2027 (สำหรับเริ่ม 11 ก.ย.) จองเที่ยวบินในเดือน มิ.ย. ส่วน KTX รอประกาศจองพิเศษชูซอก (แบบปกติเปิด 14–16 ก.ค.)"
+      },
+      "isPast": false
+    },
+    {
+      "id": "peak-2027-october",
+      "name": {
+        "ko": "2027 10월 황금연휴 성수기",
+        "en": "2027 October golden holiday peak",
+        "th": "วันหยุดยาวตุลาคม 2027"
+      },
+      "start": "2027-10-02",
+      "end": "2027-10-11",
+      "level": 5,
+      "why": {
+        "ko": "개천절 연휴(10/2~4)와 한글날 연휴(10/9~11)가 일주일 간격으로 이어집니다. 10/7~8 연차 2일을 쓰면 10/2~11 최대 10일이 됩니다.",
+        "en": "The National Foundation Day weekend (Oct 2–4) and Hangeul Day weekend (Oct 9–11) are a week apart. With leave on Oct 7–8, you can stretch Oct 2–11 to 10 days.",
+        "th": "วันหยุดวันก่อตั้งชาติ (2–4 ต.ค.) และวันฮันกึล (9–11 ต.ค.) ห่างกันหนึ่งสัปดาห์ ลา 7–8 ต.ค. 2 วัน จะหยุด 2–11 ต.ค. ได้ถึง 10 วัน"
+      },
+      "advice": {
+        "ko": "10월 여행은 D-90(2027-07-04)이 지나기 전에 항공권을 확보하고, 숙소는 D-60에 확정하세요.",
+        "en": "For October travel, secure flights before D-90 (Jul 4, 2027) and confirm stays at D-60.",
+        "th": "ท่องเที่ยวตุลาคมควรจองเที่ยวบินก่อน D-90 (4 ก.ค. 2027) และยืนยันที่พักที่ D-60"
+      },
+      "isPast": false
+    },
+    {
+      "id": "peak-2027-christmas",
+      "name": {
+        "ko": "2027 성탄절 연휴 성수기",
+        "en": "2027 Christmas weekend peak",
+        "th": "วันหยุดคริสต์มาส 2027"
+      },
+      "start": "2027-12-24",
+      "end": "2027-12-27",
+      "level": 4,
+      "why": {
+        "ko": "성탄절(12/25)과 대체공휴일(12/27), 연차 1일(12/24)로 4일. 연말 휴가와 겹쳐 항공권·호텔이 오릅니다.",
+        "en": "Christmas (Dec 25), substitute (Dec 27), and one day of leave (Dec 24) make 4 days. Year-end demand pushes flights and hotels up.",
+        "th": "คริสต์มาส (25 ธ.ค.) วันชดเชย (27 ธ.ค.) และลาวันเดียว (24 ธ.ค.) เป็น 4 วัน ความต้องการปลายปีดันราคาตั๋วและโรงแรมขึ้น"
+      },
+      "advice": {
+        "ko": "D-90(2027-09-25)부터 계획을 시작하고 D-60(2027-10-25) 전에 항공권을 확보하세요.",
+        "en": "Start planning at D-90 (Sep 25, 2027) and book flights before D-60 (Oct 25, 2027).",
+        "th": "เริ่มวางแผนที่ D-90 (25 ก.ย. 2027) และจองเที่ยวบินก่อน D-60 (25 ต.ค. 2027)"
+      },
+      "isPast": false
+    }
+  ],
+  "bookingTiming": {
+    "note": {
+      "ko": "D-90/D-60/D-30은 공식 규정이 아닌 일반적인 권장 기준입니다. KTX 일반 승차권 2개월 전 07:00 규칙과 명절 특별예매만 코레일·국토교통부 공식 제도입니다.",
+      "en": "D-90/D-60/D-30 are general recommendations, not official rules. Only the KTX 2-month 07:00 rule and holiday special booking are official Korail/MOLIT policies.",
+      "th": "D-90/D-60/D-30 เป็นแนวทางทั่วไป ไม่ใช่กฎทางการ มีเพียงกฎ KTX ล่วงหน้า 2 เดือน 07:00 และการจองพิเศษวันหยุดที่เป็นทางการของ Korail/กระทรวงที่ดิน"
+    },
+    "rules": [
+      {
+        "id": "intl-flight",
+        "product": {
+          "ko": "국제선 항공권",
+          "en": "International flights",
+          "th": "ตั๋วเครื่องบินระหว่างประเทศ"
+        },
+        "d90": {
+          "ko": "성수기 직항·귀성·귀경 편은 이 구간에 잡는 것이 가장 안전합니다. 가격은 이후 오르는 경우가 많습니다.",
+          "en": "The safest window for nonstop and holiday-direction flights. Fares tend to rise after this.",
+          "th": "ช่วงที่ปลอดภัยที่สุดสำหรับเที่ยวบินตรงและเที่ยวบินช่วงวันหยุด ราคามักขึ้นหลังจากนี้"
+        },
+        "d60": {
+          "ko": "성수기 예약 마지막 권장선. 이 시점까지 좌석·환불 조건을 확정하세요.",
+          "en": "Last recommended window for peak travel; lock seats and refund terms by here.",
+          "th": "ช่วงสุดท้ายที่แนะนำสำหรับฤดูท่องเที่ยว ยืนยันที่นั่งและเงื่อนไขคืนเงินภายในนี้"
+        },
+        "d30": {
+          "ko": "잔여석·가격을 다시 확인하고, 취소·변경 수수료와 수하물 규정을 봅니다. 직항이 비싸면 경유·다른 공항을 비교하세요.",
+          "en": "Recheck seats and fares, and review change/cancel fees and baggage rules. If nonstop is too expensive, compare connections and other airports.",
+          "th": "ตรวจที่นั่งและราคาอีกครั้ง ดูค่าธรรมเนียมเปลี่ยน/ยกเลิกและกระเป๋า ถ้าตรงแพงให้เทียบเที่ยวต่อและสนามบินอื่น"
+        },
+        "tools": [
+          "가격 알림",
+          "환불 가능 요금제",
+          "경유·인접 공항 비교"
+        ]
+      },
+      {
+        "id": "domestic-flight",
+        "product": {
+          "ko": "국내선 항공권",
+          "en": "Domestic flights",
+          "th": "ตั๋วเครื่องบินในประเทศ"
+        },
+        "d90": {
+          "ko": "설·추석 등 명절 성수기는 국제선과 같이 미리 확인하는 편이 좋습니다.",
+          "en": "For Seollal/Chuseok peak, check as early as international flights.",
+          "th": "ช่วงตรุษจีน/ชูซอก ควรเช็กเร็วเหมือนเที่ยวบินระหว่างประเทศ"
+        },
+        "d60": {
+          "ko": "김포·김해·제주 노선은 이 구간에 좌석이 빠르게 줄어듭니다.",
+          "en": "Gimpo, Gimhae, and Jeju seats drop quickly in this window.",
+          "th": "ที่นั่งเส้นกิมโป กิมแฮ เชจูลดเร็วในช่วงนี้"
+        },
+        "d30": {
+          "ko": "남은 좌석과 수하물 포함 여부를 확인하세요. 가격이 급등할 수 있습니다.",
+          "en": "Check remaining seats and whether baggage is included; fares can spike.",
+          "th": "ตรวจที่นั่งที่เหลือและรวมกระเป๋าหรือไม่ ราคาอาจพุ่งขึ้น"
+        },
+        "tools": [
+          "국내선 환불 규정",
+          "공항철도·리무진 연결"
+        ]
+      },
+      {
+        "id": "hotel",
+        "product": {
+          "ko": "숙소",
+          "en": "Accommodation",
+          "th": "ที่พัก"
+        },
+        "d90": {
+          "ko": "무료취소 숙소를 먼저 잡아 두고, 일정이 바뀌면 기한 안에 취소합니다.",
+          "en": "Reserve a free-cancellation stay early and cancel within the deadline if plans change.",
+          "th": "จองที่พักยกเลิกฟรีก่อน แล้วยกเลิกภายในกำหนดหากแผนเปลี่ยน"
+        },
+        "d60": {
+          "ko": "성수기 인기 지역·역세권·공항 근처 숙소는 이 시점에 가격이 오릅니다.",
+          "en": "Prices for popular areas, station-side, and airport hotels rise by this point.",
+          "th": "ราคาที่พักย่านยอดนิยม ใกล้สถานี หรือใกล้สนามบินจะขึ้นในช่วงนี้"
+        },
+        "d30": {
+          "ko": "무료취소 마감일·체크인 시간·조식 포함 여부를 확정하고, 필요하면 더 나은 조건으로 바꾸세요.",
+          "en": "Confirm free-cancellation deadlines, check-in time, and breakfast, and switch to a better deal if needed.",
+          "th": "ยืนยันวันยกเลิกฟรี เวลาเช็กอิน และอาหารเช้า เปลี่ยนถ้ามีข้อเสนอดีกว่า"
+        },
+        "tools": [
+          "무료취소 필터",
+          "역·공항 접근성",
+          "조식 포함 조건"
+        ]
+      },
+      {
+        "id": "ktx",
+        "product": {
+          "ko": "KTX·철도",
+          "en": "KTX & rail",
+          "th": "KTX และรถไฟ"
+        },
+        "d90": {
+          "ko": "명절 연휴 열차는 별도 명절 특별예매 일정이 공지됩니다(예: 2027 설은 1월 중). 일반 규칙보다 공지를 먼저 보세요.",
+          "en": "Holiday trains follow a separate special-booking notice (e.g., Seollal 2027 in January). Watch the notice rather than the regular rule.",
+          "th": "ขบวนวันหยุดจะใช้ประกาศจองพิเศษแยก (เช่น ตรุษจีน 2027 ในเดือน ม.ค.) ให้ดูประกาศก่อนกฎทั่วไป"
+        },
+        "d60": {
+          "ko": "일반 승차권은 출발 2개월 전 같은 날짜 오전 7시부터 판매합니다(2026-10-01 시행).",
+          "en": "Regular tickets open at 07:00 exactly two calendar months before departure (effective Oct 1, 2026).",
+          "th": "ตั๋วทั่วไปเปิดขาย 07:00 น. ของวันเดียวกันย้อนหลัง 2 เดือนก่อนออกเดินทาง (เริ่ม 1 ต.ค. 2026)"
+        },
+        "d30": {
+          "ko": "잔여석은 예매 후 취소표가 풀리는 시간을 노리고, 명절에는 결제 기한을 꼭 지키세요(미결제 자동 취소).",
+          "en": "Watch for cancelled seats; during holidays, pay by the deadline or the booking is auto-cancelled.",
+          "th": "จับตาที่นั่งที่ยกเลิกคืน วันหยุดต้องชำระภายในกำหนด ไม่งั้นถูกยกเลิกอัตโนมัติ"
+        },
+        "tools": [
+          "코레일+ 앱·통합회원",
+          "결제 기한",
+          "명절 특별예매 공지"
+        ]
+      },
+      {
+        "id": "activities",
+        "product": {
+          "ko": "입장권·투어·액티비티",
+          "en": "Tickets, tours & activities",
+          "th": "ตั๋วเข้าชม ทัวร์ และกิจกรรม"
+        },
+        "d90": {
+          "ko": "인기 전망대·공연·테마파크는 날짜 지정 상품이 빨리 매진됩니다.",
+          "en": "Date-specific tickets for popular observatories, shows, and theme parks sell out quickly.",
+          "th": "ตั๋วระบุวันสำหรับจุดชมวิว การแสดง และสวนสนุกยอดนิยมเต็มเร็ว"
+        },
+        "d60": {
+          "ko": "성수기 주말·명절 날짜는 이 구간에 미리 예약하는 것이 좋습니다.",
+          "en": "Book peak weekends and holiday dates in this window.",
+          "th": "จองวันหยุดสุดสัปดาห์และวันนักขัตฤกษ์ในช่วงนี้"
+        },
+        "d30": {
+          "ko": "날짜·시간·취소 규정을 확인하고 바우처를 저장하세요.",
+          "en": "Confirm date, time, and cancellation terms; save the voucher.",
+          "th": "ยืนยันวัน เวลา เงื่อนไขยกเลิก และบันทึกบัตรกำนัล"
+        },
+        "tools": [
+          "날짜 지정 상품",
+          "QR 바우처"
+        ]
+      },
+      {
+        "id": "esim",
+        "product": {
+          "ko": "여행 eSIM",
+          "en": "Travel eSIM",
+          "th": "eSIM ท่องเที่ยว"
+        },
+        "d90": {
+          "ko": "아직 이르지만 기기 eSIM 지원 여부와 데이터 용량을 미리 확인할 수 있습니다.",
+          "en": "Early, but you can check device eSIM support and data needs now.",
+          "th": "ยังเร็ว แต่เช็กได้ว่ารองรับ eSIM และต้องการเน็ตเท่าไหร่"
+        },
+        "d60": {
+          "ko": "길게 머무는 여행은 요금제를 비교해 두세요.",
+          "en": "For longer stays, compare plans.",
+          "th": "สำหรับการพำนักยาว ให้เทียบแพ็กเกจไว้"
+        },
+        "d30": {
+          "ko": "D-3~출발 당일 설치가 가장 안전합니다. 공항 와이파이에서 QR를 스캔하고 출국 전에 활성화 여부를 확인하세요.",
+          "en": "Install D-3 to departure day; scan the QR on airport Wi-Fi and check activation before you fly.",
+          "th": "ติดตั้ง D-3 ถึงวันเดินทาง สแกน QR ด้วย Wi-Fi สนามบินและตรวจการเปิดใช้งานก่อนบิน"
+        },
+        "tools": [
+          "기기 eSIM 호환 확인",
+          "설치 QR·백업"
+        ]
+      },
+      {
+        "id": "airport-transfer",
+        "product": {
+          "ko": "공항철도·리무진·픽업",
+          "en": "Airport rail, limousine & pickup",
+          "th": "รถไฟฟ้าสนามบิน รถลิมูซีน และรถรับส่ง"
+        },
+        "d90": {
+          "ko": "공항철도·리무진은 예약이 필요 없지만, 인기 시간대 픽업은 미리 확인해 두세요.",
+          "en": "Airport rail and limousines need no reservation, but check popular pickup slots early.",
+          "th": "รถไฟฟ้าและลิมูซีนไม่ต้องจอง แต่รถรับส่งช่วงเวลายอดนิยมควรเช็กไว้"
+        },
+        "d60": {
+          "ko": "성수기·심야 도착이면 리무진 막차 시간과 픽업 가능 여부를 확인하세요.",
+          "en": "For peak or late-night arrivals, check the last limousine and pickup availability.",
+          "th": "ถ้ามาถึงช่วงพีคหรือดึก ตรวจรถลิมูซีนเที่ยวสุดท้ายและรถรับส่ง"
+        },
+        "d30": {
+          "ko": "AREX·리무진·픽업 상품을 D-30~D-7 사이에 예약하고 탑승 위치를 저장하세요.",
+          "en": "Book AREX, limousine, or pickup between D-30 and D-7 and save the boarding spot.",
+          "th": "จอง AREX ลิมูซีน หรือรถรับส่งระหว่าง D-30 ถึง D-7 และบันทึกจุดขึ้นรถ"
+        },
+        "tools": [
+          "AREX 직통·일반",
+          "리무진 노선",
+          "심야버스"
+        ]
+      },
+      {
+        "id": "insurance",
+        "product": {
+          "ko": "여행자보험",
+          "en": "Travel insurance",
+          "th": "ประกันการเดินทาง"
+        },
+        "d90": {
+          "ko": "고가 항공권·숙소를 결제할 때는 취소 보장이 있는지 먼저 확인하세요.",
+          "en": "Before paying for expensive flights/stays, check cancellation cover.",
+          "th": "ก่อนจ่ายตั๋ว/ที่พักราคาสูง เช็กความคุ้มครองยกเลิก"
+        },
+        "d60": {
+          "ko": "활동(스키·트레킹·수상)을 계획하면 그 활동이 보장 범위인지 확인하세요.",
+          "en": "If you plan activities (ski, trekking, water), check they are covered.",
+          "th": "ถ้าวางแผนกิจกรรม (สกี เดินป่า ทางน้ำ) ตรวจว่าได้รับความคุ้มครอง"
+        },
+        "d30": {
+          "ko": "출국 전에 가입하고 보험 증권·긴급 연락처를 오프라인으로 저장하세요.",
+          "en": "Buy before departure and save the policy and emergency number offline.",
+          "th": "ซื้อก่อนออกเดินทาง และบันทึกกรมธรรม์กับเบอร์ฉุกเฉินไว้แบบออฟไลน์"
+        },
+        "tools": [
+          "보장 범위",
+          "긴급 연락처"
+        ]
+      }
+    ],
+    "byEvent": [
+      {
+        "id": "evt-year-end-2026",
+        "name": {
+          "ko": "2026 연말·신정",
+          "en": "2026 Year-end & New Year",
+          "th": "ปลายปี 2026–ปีใหม่"
+        },
+        "travelStart": "2026-12-24",
+        "holidayStart": "2026-12-25",
+        "holidayEnd": "2027-01-03",
+        "peakId": "peak-2026-yearend",
+        "ktxTarget": null,
+        "d90": "2026-09-25",
+        "d60": "2026-10-25",
+        "d30": "2026-11-24",
+        "daysLeft": 3,
+        "window": {
+          "ko": "D-30 이내 — 잔여석·취소표·체크인 준비",
+          "en": "Within D-30 — remaining seats, cancellations, check-in prep",
+          "th": "ภายใน D-30 — ที่นั่งเหลือ รอที่นั่งยกเลิก เตรียมเช็กอิน"
+        },
+        "isPast": false,
+        "actionNow": {
+          "ko": "오늘(2026-12-21) 기준 D-3. 남은 좌석·무료취소 숙소를 확인하고, 공항철도·리무진·eSIM은 출발 전에 준비하세요.",
+          "en": "As of Dec 21, 2026 this is D-3. Check remaining seats and free-cancellation hotels; prepare airport rail, limousine, and eSIM before departure.",
+          "th": "ณ 21 ธ.ค. 2026 เหลือ D-3 ตรวจที่นั่งและโรงแรมยกเลิกฟรี และเตรียมรถไฟฟ้า ลิมูซีน และ eSIM ก่อนเดินทาง"
+        }
+      },
+      {
+        "id": "evt-seollal-2027",
+        "name": {
+          "ko": "2027 설 연휴",
+          "en": "2027 Seollal",
+          "th": "ตรุษจีน 2027"
+        },
+        "travelStart": "2027-02-05",
+        "holidayStart": "2027-02-06",
+        "holidayEnd": "2027-02-09",
+        "peakId": "peak-2027-seollal",
+        "ktxTarget": "2027-02-05~2027-02-09",
+        "d90": "2026-11-07",
+        "d60": "2026-12-07",
+        "d30": "2027-01-06",
+        "daysLeft": 46,
+        "window": {
+          "ko": "D-60~D-30 — 숙소 확정·KTX 공지 확인 구간",
+          "en": "D-60 to D-30 — confirm stays and watch KTX notices",
+          "th": "D-60 ถึง D-30 — ยืนยันที่พักและติดตามประกาศ KTX"
+        },
+        "isPast": false,
+        "actionNow": {
+          "ko": "오늘 기준 D-46. 항공권은 D-60 구간에 들어섰으니 이번 주에 직항·귀성편 좌석과 환불 조건을 확인하세요. 숙소는 무료취소로 잡고, KTX 2/5~9 열차는 2027년 1월 명절 특별예매 공지를 기다립니다(날짜 미발표).",
+          "en": "As of Dec 21 this is D-46. Flights are now in the D-60 window — check nonstop and holiday-direction seats and refund terms this week. Reserve a free-cancellation stay and watch for the January 2027 KTX special-booking notice for Feb 5–9 trains (date TBA).",
+          "th": "ณ 21 ธ.ค. เหลือ D-46 เที่ยวบินอยู่ในช่วง D-60 ควรเช็กที่นั่งเที่ยวบินตรง/เที่ยวกลับบ้านและเงื่อนไขคืนเงินสัปดาห์นี้ จองที่พักยกเลิกฟรี และติดตามประกาศจองพิเศษ KTX 5–9 ก.พ. ในเดือน ม.ค. 2027 (ยังไม่ระบุวัน)"
+        }
+      },
+      {
+        "id": "evt-march1-2027",
+        "name": {
+          "ko": "2027 3·1절 연휴",
+          "en": "2027 March 1 weekend",
+          "th": "วันหยุด 1 มีนาคม 2027"
+        },
+        "travelStart": "2027-02-27",
+        "holidayStart": "2027-02-27",
+        "holidayEnd": "2027-03-01",
+        "peakId": "peak-2027-march1",
+        "ktxTarget": null,
+        "d90": "2026-11-29",
+        "d60": "2026-12-29",
+        "d30": "2027-01-28",
+        "daysLeft": 68,
+        "window": {
+          "ko": "D-90~D-60 — 항공권·숙소 본격 예약 구간",
+          "en": "D-90 to D-60 — main booking window for flights and stays",
+          "th": "D-90 ถึง D-60 — ช่วงจองตั๋วและที่พักหลัก"
+        },
+        "isPast": false,
+        "actionNow": {
+          "ko": "오늘 기준 D-68. 항공권·숙소를 D-60 구간에서 확인하고, KTX는 출발 2개월 전 같은 날짜 07:00 오픈을 달력에 표시하세요.",
+          "en": "As of Dec 21 this is D-68. Check flights and stays in the D-60 window, and mark the KTX opening at 07:00 two calendar months before departure.",
+          "th": "ณ 21 ธ.ค. เหลือ D-68 ตรวจเที่ยวบินและที่พักในช่วง D-60 และจดวันเปิดจอง KTX 07:00 ย้อนหลัง 2 เดือน"
+        }
+      },
+      {
+        "id": "evt-may-2027",
+        "name": {
+          "ko": "2027 5월 황금연휴",
+          "en": "2027 May golden holidays",
+          "th": "วันหยุดยาวพฤษภาคม 2027"
+        },
+        "travelStart": "2027-05-01",
+        "holidayStart": "2027-05-01",
+        "holidayEnd": "2027-05-05",
+        "peakId": "peak-2027-may",
+        "ktxTarget": null,
+        "d90": "2027-01-31",
+        "d60": "2027-03-02",
+        "d30": "2027-04-01",
+        "daysLeft": 131,
+        "window": {
+          "ko": "D-90 이전 — 가격 알림·일정 후보 점검",
+          "en": "Before D-90 — set alerts and shortlist dates",
+          "th": "ก่อน D-90 — ตั้งแจ้งเตือนและคัดวันไว้"
+        },
+        "isPast": false,
+        "actionNow": {
+          "ko": "오늘 기준 D-131. 아직 D-90 이전이므로 항공권 가격 알림을 걸고 후보 일정을 추려 두세요. D-90(2027-01-31)부터 본격 예약 구간입니다.",
+          "en": "As of Dec 21 this is D-131, before D-90. Set fare alerts and shortlist dates; the main booking window opens at D-90 (Jan 31, 2027).",
+          "th": "ณ 21 ธ.ค. เหลือ D-131 ยังก่อน D-90 ให้ตั้งแจ้งเตือนราคาและคัดวันไว้ ช่วงจองหลักเริ่ม D-90 (31 ม.ค. 2027)"
+        }
+      },
+      {
+        "id": "evt-buddha-2027",
+        "name": {
+          "ko": "2027 부처님오신날 연휴",
+          "en": "2027 Buddha’s Birthday weekend",
+          "th": "วิสาขบูชา 2027"
+        },
+        "travelStart": "2027-05-13",
+        "holidayStart": "2027-05-13",
+        "holidayEnd": "2027-05-16",
+        "peakId": "peak-2027-buddha",
+        "ktxTarget": null,
+        "d90": "2027-02-12",
+        "d60": "2027-03-14",
+        "d30": "2027-04-13",
+        "daysLeft": 143,
+        "window": {
+          "ko": "D-90 이전 — 가격 알림·일정 후보 점검",
+          "en": "Before D-90 — set alerts and shortlist dates",
+          "th": "ก่อน D-90 — ตั้งแจ้งเตือนและคัดวันไว้"
+        },
+        "isPast": false,
+        "actionNow": {
+          "ko": "오늘 기준 D-143. D-90(2027-02-12) 전에 일정을 정하고 항공권·숙소 가격을 살펴보세요.",
+          "en": "As of Dec 21 this is D-143. Set dates before D-90 (Feb 12, 2027) and watch flight and stay prices.",
+          "th": "ณ 21 ธ.ค. เหลือ D-143 กำหนดวันก่อน D-90 (12 ก.พ. 2027) และดูราคาตั๋วกับที่พัก"
+        }
+      },
+      {
+        "id": "evt-summer-2027",
+        "name": {
+          "ko": "2027 여름 성수기",
+          "en": "2027 Summer peak",
+          "th": "ฤดูร้อน 2027"
+        },
+        "travelStart": "2027-07-24",
+        "holidayStart": "2027-07-24",
+        "holidayEnd": "2027-08-16",
+        "peakId": "peak-2027-summer",
+        "ktxTarget": null,
+        "d90": "2027-04-25",
+        "d60": "2027-05-25",
+        "d30": "2027-06-24",
+        "daysLeft": 215,
+        "window": {
+          "ko": "D-90 이전 — 가격 알림·일정 후보 점검",
+          "en": "Before D-90 — set alerts and shortlist dates",
+          "th": "ก่อน D-90 — ตั้งแจ้งเตือนและคัดวันไว้"
+        },
+        "isPast": false,
+        "actionNow": {
+          "ko": "오늘 기준 D-215. 여름 휴가 후보 지역을 정하고 D-90(2027-04-25) 전에 항공권을 잡는 계획을 세우세요.",
+          "en": "As of Dec 21 this is D-215. Pick candidate summer destinations and plan to book flights before D-90 (Apr 25, 2027).",
+          "th": "ณ 21 ธ.ค. เหลือ D-215 เลือกจุดหมายฤดูร้อนและวางแผนจองตั๋วก่อน D-90 (25 เม.ย. 2027)"
+        }
+      },
+      {
+        "id": "evt-chuseok-2027",
+        "name": {
+          "ko": "2027 추석 연휴(연차 포함)",
+          "en": "2027 Chuseok (with leave)",
+          "th": "ชูซอก 2027 (รวมวันลา)"
+        },
+        "travelStart": "2027-09-11",
+        "holidayStart": "2027-09-14",
+        "holidayEnd": "2027-09-16",
+        "peakId": "peak-2027-chuseok",
+        "ktxTarget": "2027-09-14~2027-09-16",
+        "d90": "2027-06-13",
+        "d60": "2027-07-13",
+        "d30": "2027-08-12",
+        "daysLeft": 264,
+        "window": {
+          "ko": "D-90 이전 — 가격 알림·일정 후보 점검",
+          "en": "Before D-90 — set alerts and shortlist dates",
+          "th": "ก่อน D-90 — ตั้งแจ้งเตือนและคัดวันไว้"
+        },
+        "isPast": false,
+        "actionNow": {
+          "ko": "오늘 기준 D-264. 추석 연차 2일(9/13·17) 조합으로 9/11~19 9일을 예약해 두면 좋습니다. 항공권은 D-90(2027-06-13) 전에, KTX는 명절 특별예매 공지를 확인하세요.",
+          "en": "As of Dec 21 this is D-264. Consider leave on Sep 13 & 17 for a Sep 11–19 nine-day trip. Book flights before D-90 (Jun 13, 2027) and watch the KTX holiday notice.",
+          "th": "ณ 21 ธ.ค. เหลือ D-264 ลา 13 และ 17 ก.ย. เพื่อหยุด 11–19 ก.ย. 9 วัน จองเที่ยวบินก่อน D-90 (13 มิ.ย. 2027) และติดตามประกาศ KTX ชูซอก"
+        }
+      },
+      {
+        "id": "evt-october-2027",
+        "name": {
+          "ko": "2027 10월 황금연휴",
+          "en": "2027 October golden holidays",
+          "th": "วันหยุดยาวตุลาคม 2027"
+        },
+        "travelStart": "2027-10-02",
+        "holidayStart": "2027-10-02",
+        "holidayEnd": "2027-10-11",
+        "peakId": "peak-2027-october",
+        "ktxTarget": null,
+        "d90": "2027-07-04",
+        "d60": "2027-08-03",
+        "d30": "2027-09-02",
+        "daysLeft": 285,
+        "window": {
+          "ko": "D-90 이전 — 가격 알림·일정 후보 점검",
+          "en": "Before D-90 — set alerts and shortlist dates",
+          "th": "ก่อน D-90 — ตั้งแจ้งเตือนและคัดวันไว้"
+        },
+        "isPast": false,
+        "actionNow": {
+          "ko": "오늘 기준 D-285. 10/7~8 연차 2일을 쓰면 10/2~11 열흘 일정도 가능합니다. D-90(2027-07-04) 전에 항공권을 확보하세요.",
+          "en": "As of Dec 21 this is D-285. With leave on Oct 7–8, Oct 2–11 becomes a 10-day trip. Secure flights before D-90 (Jul 4, 2027).",
+          "th": "ณ 21 ธ.ค. เหลือ D-285 ลา 7–8 ต.ค. 2 วัน จะหยุด 2–11 ต.ค. ได้ 10 วัน จองเที่ยวบินก่อน D-90 (4 ก.ค. 2027)"
+        }
+      },
+      {
+        "id": "evt-christmas-2027",
+        "name": {
+          "ko": "2027 성탄절 연휴",
+          "en": "2027 Christmas weekend",
+          "th": "คริสต์มาส 2027"
+        },
+        "travelStart": "2027-12-24",
+        "holidayStart": "2027-12-25",
+        "holidayEnd": "2027-12-27",
+        "peakId": "peak-2027-christmas",
+        "ktxTarget": null,
+        "d90": "2027-09-25",
+        "d60": "2027-10-25",
+        "d30": "2027-11-24",
+        "daysLeft": 368,
+        "window": {
+          "ko": "D-90 이전 — 가격 알림·일정 후보 점검",
+          "en": "Before D-90 — set alerts and shortlist dates",
+          "th": "ก่อน D-90 — ตั้งแจ้งเตือนและคัดวันไว้"
+        },
+        "isPast": false,
+        "actionNow": {
+          "ko": "오늘 기준 D-368. 연말 항공권은 D-90(2027-09-25)부터, 숙소는 D-60(2027-10-25)까지 확정하는 흐름이 좋습니다.",
+          "en": "As of Dec 21 this is D-368. Plan year-end flights from D-90 (Sep 25, 2027) and confirm stays by D-60 (Oct 25, 2027).",
+          "th": "ณ 21 ธ.ค. เหลือ D-368 วางแผนตั๋วปลายปีที่ D-90 (25 ก.ย. 2027) และยืนยันที่พักที่ D-60 (25 ต.ค. 2027)"
+        }
+      }
+    ]
+  },
+  "ktx": {
+    "generalRule": {
+      "summary": {
+        "ko": "2026-10-01부터 KTX·ITX·무궁화 등 일반 승차권은 출발 2개월 전 같은 날짜 오전 07:00부터 예매할 수 있습니다.",
+        "en": "From Oct 1, 2026, regular tickets for KTX, ITX, Mugunghwa, etc. open at 07:00 on the same calendar date two months before departure.",
+        "th": "ตั้งแต่วันที่ 1 ต.ค. 2026 ตั๋วรถไฟทั่วไป (KTX, ITX, มูกุงฮวา ฯลฯ) เปิดขายเวลา 07:00 ของวันเดียวกันย้อนหลัง 2 เดือนก่อนออกเดินทาง"
+      },
+      "changedFrom": {
+        "ko": "이전에는 출발 1개월 전부터였습니다.",
+        "en": "Previously it was one month before departure.",
+        "th": "ก่อนหน้านี้เปิดขายล่วงหน้า 1 เดือน"
+      },
+      "bookingChannels": {
+        "ko": "코레일+ 앱, 코레일 홈페이지, 역 창구·자동발매기",
+        "en": "Korail+ app, Korail website, station counters and machines",
+        "th": "แอป Korail+ เว็บไซต์ Korail เคาน์เตอร์และตู้ขายตั๋วที่สถานี"
+      },
+      "note": {
+        "ko": "고속철도 통합(2026년 9월) 이후 수서역 출발 열차도 코레일+에서 조회·예매합니다. 열차 운행계획 변경·임시열차는 별도 공지 시각에 열릴 수 있습니다.",
+        "en": "After the high-speed rail integration (Sep 2026), Suseo departures are also searched and booked on Korail+. Schedule changes and temporary trains may open at separately announced times.",
+        "th": "หลังรวมรถไฟความเร็วสูง (ก.ย. 2026) ขบวนจากซูซอค้นหาและจองผ่าน Korail+ ได้ ขบวนที่เปลี่ยนแผนหรือขบวนชั่วคราวอาจเปิดตามเวลาที่ประกาศแยก"
+      },
+      "sourceIds": [
+        "s_molit_2months",
+        "s_korail_faq"
+      ]
+    },
+    "seollal2027": {
+      "targetTrains": "2027-02-05 ~ 2027-02-09",
+      "status": {
+        "ko": "2027년 1월 중 별도 명절 예매 시행(구체 날짜·노선별 일정·결제 기한 미발표, 2026-12-21 확인)",
+        "en": "Separate holiday booking during January 2027 (exact dates, route schedule, payment deadline not yet announced; checked 2026-12-21)",
+        "th": "จะเปิดจองพิเศษช่วงเดือน ม.ค. 2027 (วัน เวลาตามเส้นทาง และกำหนดชำระยังไม่ประกาศ ณ 21 ธ.ค. 2026)"
+      },
+      "note": {
+        "ko": "2월 5일~9일 운행 열차는 일반 \"2개월 전 오전 7시\" 규칙이 아니라 명절 특별예매 대상입니다. 2월 4일 이전·2월 10일 이후 열차는 일반 규칙(출발 2개월 전 07:00)을 따릅니다.",
+        "en": "Trains running Feb 5–9 follow the holiday special booking, not the regular \"two months before at 07:00\" rule. Trains before Feb 4 and after Feb 10 follow the regular rule.",
+        "th": "ขบวนวันที่ 5–9 ก.พ. ใช้การจองพิเศษวันหยุด ไม่ใช่กฎปกติ \"2 เดือนก่อน 07:00\" ขบวนก่อน 4 ก.พ. และหลัง 10 ก.พ. ใช้กฎปกติ"
+      },
+      "lastYearPattern": {
+        "seollal2026": {
+          "ko": "2026 설: 교통약자 1/15~16, 일반 1/19~21(노선별), 결제 1/22~25, 잔여석 1/21 15시부터",
+          "en": "Seollal 2026: priority booking Jan 15–16, general Jan 19–21 by route, payment Jan 22–25, remaining seats from Jan 21 15:00",
+          "th": "ตรุษจีน 2026: กลุ่มเปราะบาง 15–16 ม.ค. ทั่วไป 19–21 ม.ค. (ตามเส้นทาง) ชำระ 22–25 ม.ค. ที่นั่งเหลือตั้งแต่ 21 ม.ค. 15:00"
+        },
+        "chuseok2026": {
+          "ko": "2026 추석: 교통약자 9/3~4, 일반 9/7~11(노선·열차별), 결제 9/12~15, 잔여석 9/11 15시부터",
+          "en": "Chuseok 2026: priority Sep 3–4, general Sep 7–11 by route/train, payment Sep 12–15, remaining seats from Sep 11 15:00",
+          "th": "ชูซอก 2026: กลุ่มเปราะบาง 3–4 ก.ย. ทั่วไป 7–11 ก.ย. (ตามเส้นทาง/ขบวน) ชำระ 12–15 ก.ย. ที่นั่งเหลือตั้งแต่ 11 ก.ย. 15:00"
+        },
+        "estimatedFirstDay": {
+          "ko": "예년 간격(명절 22~33일 전 시작)을 대입하면 1월 초·중순이지만, 확정이 아닌 참고 추정입니다. 반드시 코레일 공지 확인.",
+          "en": "Applying past gaps (first booking 22–33 days before) suggests early to mid-January, but this is an estimate, not confirmed. Check the Korail notice.",
+          "th": "ใช้ช่วงเวลาปีที่แล้ว (เริ่มก่อน 22–33 วัน) คาดว่าต้นถึงกลาง ม.ค. แต่เป็นการประมาณ ยังไม่ยืนยัน ต้องตรวจประกาศ Korail"
+        }
+      },
+      "prepareNow": [
+        {
+          "ko": "코레일+ 통합회원 전환·로그인 확인, 회원번호·비밀번호 기억하기",
+          "en": "Confirm your Korail+ integrated membership and login",
+          "th": "ตรวจสมาชิก Korail+ และเข้าสู่ระบบ"
+        },
+        {
+          "ko": "코레일+ 앱 최신 버전 설치, 결제수단 등록",
+          "en": "Install the latest Korail+ app and register a payment method",
+          "th": "ติดตั้งแอป Korail+ เวอร์ชันล่าสุดและผูกวิธีชำระเงิน"
+        },
+        {
+          "ko": "가는 날·오는 날, 인원, 1·2·3순위 열차 시간을 메모",
+          "en": "Note travel dates, party size, and first/second/third-choice trains",
+          "th": "จดวันไป–กลับ จำนวนคน และขบวนตัวเลือก 1–2–3"
+        },
+        {
+          "ko": "공지가 나오면 내 노선의 일반 예매일과 결제 기한 확인(미결제 자동 취소)",
+          "en": "When the notice appears, check your route’s general booking day and payment deadline (unpaid bookings auto-cancel)",
+          "th": "เมื่อประกาศออก ตรวจวันจองเส้นทางและกำหนดชำระ (ไม่ชำระถูกยกเลิกอัตโนมัติ)"
+        }
+      ],
+      "sourceIds": [
+        "s_korail_2027_notice",
+        "s_korail_2026_notice",
+        "s_molit_2months"
+      ]
+    },
+    "chuseok2027": {
+      "targetTrains": "2027-09-14 ~ 2027-09-16",
+      "status": {
+        "ko": "추석 명절 특별예매 일정은 미발표. 일반 2개월 전 규칙이면 출발일 같은 날짜 07:00(9/14 출발 → 2027-07-14 07:00)이지만, 명절은 별도 공지를 따릅니다.",
+        "en": "Chuseok holiday booking schedule not yet announced. Under the regular 2-month rule, Sep 14 departure would open at 07:00 on Jul 14, 2027, but holiday trains follow a separate notice.",
+        "th": "ยังไม่ประกาศกำหนดจองพิเศษชูซอก ตามกฎ 2 เดือน ขบวน 14 ก.ย. จะเปิด 07:00 วันที่ 14 ก.ค. 2027 แต่ขบวนวันหยุดใช้ประกาศแยก"
+      },
+      "sourceIds": [
+        "s_molit_2months",
+        "s_korail_faq"
+      ]
+    },
+    "tips": [
+      {
+        "ko": "출발일 같은 날짜 2개월 전 오전 7시가 일반 승차권 오픈 시각입니다(예: 2027-02-04 출발 → 2026-12-04 07:00). 월말 출발은 달력에 같은 날짜가 없어 열림 날이 달라질 수 있습니다.",
+        "en": "Regular tickets open at 07:00 two calendar months before departure (e.g., Feb 4, 2027 departure → Dec 4, 2026 07:00). For month-end dates without the same date two months later, the opening day may differ.",
+        "th": "ตั๋วปกติเปิด 07:00 ย้อนหลัง 2 เดือนตามวันในปฏิทิน (เช่น ออก 4 ก.พ. 2027 → 4 ธ.ค. 2026 07:00) วันที่สิ้นเดือนที่ไม่มีวันเดียวกันอาจเปิดต่างออกไป"
+      },
+      {
+        "ko": "명절 예매는 노선별로 날짜가 나뉘는 경우가 많습니다. 내가 타는 구간이 며칠에 열리는지 먼저 확인하세요.",
+        "en": "Holiday bookings are often split by route and day. First check which day your route opens.",
+        "th": "การจองวันหยุดมักแบ่งวันตามเส้นทาง ตรวจก่อนว่าเส้นทางของเราเปิดวันไหน"
+      },
+      {
+        "ko": "예매 후 결제 기한을 넘기면 자동 취소됩니다. 지난 2026 설은 일반 예매 후 1/25까지 결제였습니다.",
+        "en": "Unpaid bookings are auto-cancelled after the deadline. For Seollal 2026, payment was due by Jan 25.",
+        "th": "จองแล้วไม่ชำระภายในกำหนดจะถูกยกเลิกอัตโนมัติ ตรุษจีน 2026 ชำระถึง 25 ม.ค."
+      },
+      {
+        "ko": "코레일 철도고객센터 1588-7788에서 예매 일정·결제를 확인할 수 있습니다.",
+        "en": "Call Korail’s rail customer center at 1588-7788 for booking schedules and payment.",
+        "th": "สอบถามกำหนดจองและการชำระได้ที่ศูนย์ลูกค้ารถไฟ Korail 1588-7788"
+      }
+    ]
+  },
+  "affiliateSlots": [
+    {
+      "id": "klook-korea-railpass",
+      "partner": "klook",
+      "merchant": "klook",
+      "status": "verified-product-page",
+      "param": "aff_label1",
+      "aid": "148742",
+      "currency": "USD",
+      "baseUrl": "https://www.klook.com/en-US/activity/2847-korea-rail-pass-seoul",
+      "affiliateUrlTemplate": {
+        "ko": "https://affiliate.klook.com/redirect?aid=148742&_currency=USD&k_site=https%3A%2F%2Fwww.klook.com%2Fen-US%2Factivity%2F2847-korea-rail-pass-seoul&aff_label1={subId}",
+        "th": "https://affiliate.klook.com/redirect?aid=148742&_currency=USD&k_site=https%3A%2F%2Fwww.klook.com%2Fen-US%2Factivity%2F2847-korea-rail-pass-seoul&aff_label1={subId}",
+        "en": "https://affiliate.klook.com/redirect?aid=148742&_currency=USD&k_site=https%3A%2F%2Fwww.klook.com%2Fen-US%2Factivity%2F2847-korea-rail-pass-seoul&aff_label1={subId}"
+      },
+      "subIdTemplate": "dpick-holiday-railpass-{lang}",
+      "subIdByLang": {
+        "ko": "dpick-holiday-railpass-ko",
+        "th": "dpick-holiday-railpass-th",
+        "en": "dpick-holiday-railpass-en"
+      },
+      "label": {
+        "ko": "🚄 KORAIL PASS(외국인 전용 철도 패스) 클룩에서 보기",
+        "en": "🚄 View the KORAIL PASS (foreign visitor rail pass) on Klook",
+        "th": "🚄 ดู KORAIL PASS (พาสรถไฟสำหรับชาวต่างชาติ) บน Klook"
+      },
+      "placement": "holiday-calendar-ktx",
+      "note": {
+        "ko": "외국인 단기 여행자는 KORAIL PASS가 유리할 수 있으나, 설·추석 명절 좌석은 별도 예매·좌석 지정이 필요할 수 있습니다. 상품 페이지에서 사용 기간·좌석 조건을 확인하세요.",
+        "en": "Foreign short-stay travelers may benefit from KORAIL PASS, but holiday seats may still need separate reservations/seat assignments. Check validity and seat rules on the product page.",
+        "th": "นักท่องเที่ยวต่างชาติระยะสั้นอาจประหยัดด้วย KORAIL PASS แต่ที่นั่งช่วงตรุษจีน/ชูซอกอาจต้องจอง/เลือกที่นั่งแยก ตรวจเงื่อนไขบนหน้าสินค้า"
+      },
+      "disclosureRequired": true,
+      "sourceId": "s_klook_railpass"
+    },
+    {
+      "id": "klook-arex",
+      "partner": "klook",
+      "merchant": "klook",
+      "status": "verified-product-page",
+      "param": "aff_label1",
+      "aid": "148742",
+      "currency": "USD",
+      "baseUrlByLocale": {
+        "ko": "https://www.klook.com/ko/activity/1163-airport-to-seoul-city-center-arex-train-incheon",
+        "th": "https://www.klook.com/th/activity/1163-airport-to-seoul-city-center-arex-train-incheon",
+        "en": "https://www.klook.com/en-US/activity/1163-airport-to-seoul-city-center-arex-train-incheon"
+      },
+      "affiliateUrlTemplate": {
+        "ko": "https://affiliate.klook.com/redirect?aid=148742&_currency=USD&k_site=https%3A%2F%2Fwww.klook.com%2Fko%2Factivity%2F1163-airport-to-seoul-city-center-arex-train-incheon&aff_label1={subId}",
+        "th": "https://affiliate.klook.com/redirect?aid=148742&_currency=USD&k_site=https%3A%2F%2Fwww.klook.com%2Fth%2Factivity%2F1163-airport-to-seoul-city-center-arex-train-incheon&aff_label1={subId}",
+        "en": "https://affiliate.klook.com/redirect?aid=148742&_currency=USD&k_site=https%3A%2F%2Fwww.klook.com%2Fen-US%2Factivity%2F1163-airport-to-seoul-city-center-arex-train-incheon&aff_label1={subId}"
+      },
+      "subIdTemplate": "dpick-holiday-klook-arex-{lang}",
+      "subIdByLang": {
+        "ko": "dpick-holiday-klook-arex-ko",
+        "th": "dpick-holiday-klook-arex-th",
+        "en": "dpick-holiday-klook-arex-en"
+      },
+      "label": {
+        "ko": "🚄 클룩에서 AREX 공항철도 바우처 보기",
+        "en": "🚄 View AREX airport train vouchers on Klook",
+        "th": "🚄 ดูบัตร AREX รถไฟฟ้าสนามบินบน Klook"
+      },
+      "placement": "holiday-calendar-airport",
+      "note": {
+        "ko": "인천공항↔서울역 AREX(직통·일반) 바우처. 명절·성수기에는 운행 시간표가 바뀔 수 있으니 당일 공항 안내를 확인하세요.",
+        "en": "AREX (Express/All-stop) voucher Incheon Airport ↔ Seoul Station. Holiday schedules can change — check airport notices on the day.",
+        "th": "บัตร AREX (ด่วนพิเศษ/ธรรมดา) สนามบินอินชอน↔สถานีโซล ตารางวันหยุดอาจเปลี่ยน ตรวจประกาศสนามบินวันเดินทาง"
+      },
+      "disclosureRequired": true,
+      "sourceId": "s_klook_arex"
+    },
+    {
+      "id": "agoda-stay",
+      "partner": "agoda",
+      "merchant": "agoda",
+      "status": "affiliate-id-present",
+      "param": "tag",
+      "cid": "1729890",
+      "cityOptions": [
+        {
+          "id": "seoul",
+          "name": {
+            "ko": "서울",
+            "en": "Seoul",
+            "th": "โซล"
+          },
+          "cityId": "14690"
+        },
+        {
+          "id": "jeju",
+          "name": {
+            "ko": "제주",
+            "en": "Jeju",
+            "th": "เชจู"
+          },
+          "cityId": "16901"
+        }
+      ],
+      "urlTemplate": "https://www.agoda.com/{locale}/partners/partnersearch.aspx?city={cityId}&cid=1729890&tag=dpick-holiday-agoda-{lang}&los=2&rooms=1&adults=2",
+      "localeMap": {
+        "ko": "ko-kr",
+        "th": "th-th",
+        "en": "en-us"
+      },
+      "subIdTemplate": "dpick-holiday-agoda-{lang}",
+      "subIdByLang": {
+        "ko": "dpick-holiday-agoda-ko",
+        "th": "dpick-holiday-agoda-th",
+        "en": "dpick-holiday-agoda-en"
+      },
+      "label": {
+        "ko": "🏨 설·추석 연휴 숙소 가격 비교 (아고다)",
+        "en": "🏨 Compare holiday stays on Agoda",
+        "th": "🏨 เทียบราคาที่พักช่วงวันหยุดบน Agoda"
+      },
+      "placement": "holiday-calendar-stay",
+      "note": {
+        "ko": "일반 예약 기준 제휴 링크이며 아고다 자체 할인코드·패키지 예약은 수수료 대상에서 제외됩니다. 날짜·인원을 바꾸면 해당 조건으로 다시 확인하세요. 기본 도시 ID는 서울(14690)·제주(16901), 도시를 바꿀 때는 아고다 파트너 검색 라우터의 city ID를 사용합니다.",
+        "en": "Affiliate link for regular bookings; Agoda’s own promo codes and package bookings are excluded from commission. Change dates/guests to check your conditions. Default city IDs: Seoul (14690) and Jeju (16901); for other cities use the Agoda partner-search city ID.",
+        "th": "ลิงก์พันธมิตรสำหรับการจองปกติ รหัสส่วนลดและแพ็กเกจของ Agoda เองไม่รวมค่าคอมมิชชัน เปลี่ยนวัน/จำนวนคนเพื่อตรวจเงื่อนไข เมืองเริ่มต้น: โซล (14690) เชจู (16901) เมืองอื่นใช้ city ID ของหน้าค้นหาพันธมิตร Agoda"
+      },
+      "disclosureRequired": true,
+      "sourceId": "s_agoda_partner"
+    },
+    {
+      "id": "airalo-esim",
+      "partner": "airalo",
+      "merchant": "airalo",
+      "status": "verified-product-page",
+      "param": "sub_id",
+      "campaignId": "541",
+      "marker": "824226",
+      "p": "8310",
+      "trs": "619165",
+      "baseUrl": "https://www.airalo.com/south-korea-esim/jang-7days-5gb?currency=USD",
+      "affiliateUrlTemplate": {
+        "ko": "https://tp.media/r?campaign_id=541&marker=824226&p=8310&sub_id=dpick-holiday-esim-ko&trs=619165&u=https%3A%2F%2Fwww.airalo.com%2Fsouth-korea-esim%2Fjang-7days-5gb%3Fcurrency%3DUSD",
+        "th": "https://tp.media/r?campaign_id=541&marker=824226&p=8310&sub_id=dpick-holiday-esim-th&trs=619165&u=https%3A%2F%2Fwww.airalo.com%2Fsouth-korea-esim%2Fjang-7days-5gb%3Fcurrency%3DUSD",
+        "en": "https://tp.media/r?campaign_id=541&marker=824226&p=8310&sub_id=dpick-holiday-esim-en&trs=619165&u=https%3A%2F%2Fwww.airalo.com%2Fsouth-korea-esim%2Fjang-7days-5gb%3Fcurrency%3DUSD"
+      },
+      "subIdTemplate": "dpick-holiday-esim-{lang}",
+      "subIdByLang": {
+        "ko": "dpick-holiday-esim-ko",
+        "th": "dpick-holiday-esim-th",
+        "en": "dpick-holiday-esim-en"
+      },
+      "label": {
+        "ko": "📶 한국 여행 eSIM 5GB·7일 (Airalo)",
+        "en": "📶 South Korea travel eSIM 5GB / 7 days (Airalo)",
+        "th": "📶 eSIM เกาหลี 5GB 7 วัน (Airalo)"
+      },
+      "placement": "holiday-calendar-esim",
+      "note": {
+        "ko": "도착 즉시 지도·번역·교통 앱을 쓰기 위한 eSIM. 상품 페이지는 영어이며 참고가 USD 10.00.",
+        "en": "eSIM for maps, translation, and transit apps right after arrival. Product page in English; reference price USD 10.00.",
+        "th": "eSIM สำหรับแผนที่ แปลภาษา และแอปขนส่งหลังถึงเกาหลี หน้าสินค้าภาษาอังกฤษ ราคาอ้างอิง USD 10.00"
+      },
+      "disclosureRequired": true,
+      "sourceId": "s_airalo_esim"
+    },
+    {
+      "id": "trip-arex",
+      "partner": "trip",
+      "merchant": "trip.com",
+      "status": "verified-page",
+      "param": "trip_sub1",
+      "allianceId": "11761380",
+      "sid": "338677410",
+      "tripSub3": "D22385918",
+      "baseUrl": "https://kr.trip.com/things-to-do/detail/109941358/",
+      "affiliateUrlTemplate": {
+        "ko": "https://kr.trip.com/things-to-do/detail/109941358/?Allianceid=11761380&SID=338677410&trip_sub1=dpick-holiday-trip-arex-ko&trip_sub3=D22385918",
+        "th": "https://kr.trip.com/things-to-do/detail/109941358/?Allianceid=11761380&SID=338677410&trip_sub1=dpick-holiday-trip-arex-th&trip_sub3=D22385918",
+        "en": "https://kr.trip.com/things-to-do/detail/109941358/?Allianceid=11761380&SID=338677410&trip_sub1=dpick-holiday-trip-arex-en&trip_sub3=D22385918"
+      },
+      "subIdTemplate": "dpick-holiday-trip-arex-{lang}",
+      "subIdByLang": {
+        "ko": "dpick-holiday-trip-arex-ko",
+        "th": "dpick-holiday-trip-arex-th",
+        "en": "dpick-holiday-trip-arex-en"
+      },
+      "label": {
+        "ko": "🚄 트립닷컴 AREX 인천–서울 공항철도 티켓",
+        "en": "🚄 AREX Incheon–Seoul airport train ticket on Trip.com",
+        "th": "🚄 ตั๋ว AREX สนามบินอินชอน–โซลบน Trip.com"
+      },
+      "placement": "holiday-calendar-airport",
+      "note": {
+        "ko": "트립닷컴 AREX 상품 페이지(최저 10,580원~, 2026-12-20 업데이트). QR 바로 사용 상품 포함.",
+        "en": "Trip.com AREX product page (from KRW 10,580, updated 2026-12-20); includes instant-QR products.",
+        "th": "หน้าสินค้า AREX บน Trip.com (เริ่ม 10,580 วอน อัปเดต 20 ธ.ค. 2026) รวมสินค้าใช้ QR ได้ทันที"
+      },
+      "disclosureRequired": true,
+      "sourceId": "s_trip_arex"
+    }
+  ],
+  "requiredAffiliateDisclosure": {
+    "ko": "이 글의 예약 링크는 클룩·아고다·트립닷컴·Travelpayouts(아이랄로) 공식 제휴 프로그램을 통해 연결되며, 예약이 확정되면 일정액의 수수료를 지급받습니다.",
+    "en": "Booking links in this article connect through the official affiliate programs of Klook, Agoda, Trip.com, and Travelpayouts (Airalo), and we receive a commission when a booking is confirmed.",
+    "th": "ลิงก์การจองในบทความนี้เชื่อมผ่านโปรแกรมพันธมิตรอย่างเป็นทางการของ Klook, Agoda, Trip.com และ Travelpayouts (Airalo) และเราได้รับค่าคอมมิชชันเมื่อการจองได้รับการยืนยัน"
+  },
+  "disclosureRules": {
+    "confirmedStyle": true,
+    "placement": {
+      "ko": "제휴 슬롯 바로 아래 또는 섹션 하단에 링크와 같은 화면으로 노출(접기·숨김 금지).",
+      "en": "Show directly below the affiliate slot or at the section end in the same view as the link (no collapse or hiding).",
+      "th": "แสดงใต้ช่องพันธมิตรหรือท้ายส่วนในหน้าจอเดียวกับลิงก์ (ห้ามซ่อนหรือยุบ)"
+    },
+    "banned": [
+      "제공받을 수 있습니다",
+      "지급받을 수 있습니다",
+      "수수료를 받을 수도 있습니다",
+      "may receive",
+      "might receive",
+      "could receive",
+      "อาจได้รับ",
+      "อาจจะได้รับ"
+    ],
+    "note": {
+      "ko": "D-90/D-60/D-30 설명 안에는 제휴 링크를 넣지 않고, 별도 슬롯에만 넣습니다.",
+      "en": "Do not put affiliate links inside the D-90/D-60/D-30 guidance; use them only in the separate slots.",
+      "th": "ไม่ใส่ลิงก์พันธมิตรในคำอธิบาย D-90/D-60/D-30 ใส่เฉพาะช่องแยกต่างหาก"
+    },
+    "affiliatePrograms": [
+      "klook",
+      "agoda",
+      "trip",
+      "airalo"
+    ]
+  },
+  "faq": [
+    {
+      "id": "q1",
+      "q": {
+        "ko": "2027년 설 연휴는 언제이고 며칠 쉬나요?",
+        "en": "When is the 2027 Seollal break and how long is it?",
+        "th": "วันหยุดตรุษจีน 2027 คือเมื่อไหร่ หยุดกี่วัน?"
+      },
+      "a": {
+        "ko": "설날은 2027년 2월 7일(일)이고, 설 연휴는 2월 6일(토)~8일(월)에 대체공휴일 2월 9일(화)을 더해 4일입니다. 설날이 일요일과 겹쳐 연휴 다음 첫 비공휴일인 화요일이 대체공휴일이 됐습니다. 연차 1일(2/5 또는 2/10)을 쓰면 5일, 연차 3일(2/10~12)을 쓰면 2/6~14 9일입니다.",
+        "en": "Seollal is Sunday, Feb 7, 2027. The break is Feb 6 (Sat) – Feb 8 (Mon), plus the substitute holiday Feb 9 (Tue), for 4 days. Because Seollal falls on a Sunday, the first non-holiday Tuesday is the substitute. One day of leave (Feb 5 or 10) makes 5 days; three days (Feb 10–12) makes Feb 6–14, 9 days.",
+        "th": "ตรุษจีนคือวันอาทิตย์ที่ 7 ก.พ. 2027 หยุด 6 ก.พ. (เสาร์) – 8 ก.พ. (จันทร์) บวกวันชดเชย 9 ก.พ. (อังคาร) รวม 4 วัน เพราะตรุษจีนตรงวันอาทิตย์ วันอังคารถัดไปจึงเป็นวันชดเชย ลา 1 วัน (5 หรือ 10 ก.พ.) ได้ 5 วัน ลา 3 วัน (10–12 ก.พ.) ได้ 6–14 ก.พ. 9 วัน"
+      }
+    },
+    {
+      "id": "q2",
+      "q": {
+        "ko": "2027년에 3일 이상 연휴는 모두 몇 번인가요?",
+        "en": "How many 3+ day weekends are there in 2027?",
+        "th": "ปี 2027 มีวันหยุดยาว 3 วันขึ้นไปกี่ครั้ง?"
+      },
+      "a": {
+        "ko": "주 5일제 기준 10번입니다: ① 1/1~3 ② 2/6~9 설날(4일) ③ 2/27~3/1 3·1절 ④ 5/1~3 노동절 ⑤ 7/17~19 제헌절 ⑥ 8/14~16 광복절 ⑦ 9/14~16 추석 ⑧ 10/2~4 개천절 ⑨ 10/9~11 한글날 ⑩ 12/25~27 성탄절. 부처님오신날(5/13 목)은 연차 5/14를 쓰면 4일이 됩니다.",
+        "en": "There are 10 under a five-day workweek: ① Jan 1–3 ② Feb 6–9 Seollal (4 days) ③ Feb 27–Mar 1 ④ May 1–3 ⑤ Jul 17–19 ⑥ Aug 14–16 ⑦ Sep 14–16 ⑧ Oct 2–4 ⑨ Oct 9–11 ⑩ Dec 25–27. Buddha’s Birthday (Thu May 13) becomes 4 days with leave on May 14.",
+        "th": "นับแบบทำงาน 5 วัน มี 10 ครั้ง: ① 1–3 ม.ค. ② 6–9 ก.พ. ตรุษจีน (4 วัน) ③ 27 ก.พ.–1 มี.ค. ④ 1–3 พ.ค. ⑤ 17–19 ก.ค. ⑥ 14–16 ส.ค. ⑦ 14–16 ก.ย. ⑧ 2–4 ต.ค. ⑨ 9–11 ต.ค. ⑩ 25–27 ธ.ค. วันวิสาขบูชา (13 พ.ค. พฤหัสฯ) ลา 14 พ.ค. ได้ 4 วัน"
+      }
+    },
+    {
+      "id": "q3",
+      "q": {
+        "ko": "연차를 가장 효율적으로 쓰는 날은?",
+        "en": "Where is annual leave most effective?",
+        "th": "ใช้วันลาคุ้มที่สุดเมื่อไหร่?"
+      },
+      "a": {
+        "ko": "추석이 1순위입니다. 9/13(월)·9/17(금) 연차 2일로 9/11~19 9일을 쉽니다. 5월은 5/4(화) 연차 1일로 5/1~5/5 5일, 연차 3일(5/4·6·7)로 5/1~9 9일입니다. 5/14(금) 연차 1일이면 부처님오신날 5/13~16 4일입니다.",
+        "en": "Chuseok is the best: two leave days (Sep 13 & 17) give Sep 11–19, 9 days. In May, one leave day (May 4) gives May 1–5, 5 days; three days (May 4, 6, 7) gives May 1–9, 9 days. One leave day on May 14 gives May 13–16, 4 days around Buddha’s Birthday.",
+        "th": "ชูซอกคุ้มที่สุด: ลา 2 วัน (13 และ 17 ก.ย.) ได้หยุด 11–19 ก.ย. 9 วัน เดือนพฤษภาคม ลา 1 วัน (4 พ.ค.) ได้ 1–5 พ.ค. 5 วัน ลา 3 วัน (4, 6, 7 พ.ค.) ได้ 1–9 พ.ค. 9 วัน ลา 14 พ.ค. 1 วัน ได้ 13–16 พ.ค. 4 วัน"
+      }
+    },
+    {
+      "id": "q4",
+      "q": {
+        "ko": "KTX는 언제부터 예매할 수 있나요?",
+        "en": "When can I book KTX tickets?",
+        "th": "จองตั๋ว KTX ได้เมื่อไหร่?"
+      },
+      "a": {
+        "ko": "일반 승차권은 2026년 10월 1일부터 출발 2개월 전 같은 날짜 오전 07:00에 열립니다. 다만 2027년 설 연휴(2/5~9) 운행 열차는 2027년 1월 중 별도 명절 예매로 팔립니다. 구체 날짜·노선별 일정·결제 기한은 2026-12-21 현재 미발표이니 코레일 공지사항과 코레일+ 앱 팝업을 확인하세요.",
+        "en": "Regular tickets open at 07:00 on the same calendar date two months before departure (since Oct 1, 2026). However, trains running Feb 5–9, 2027 (Seollal) go on sale through a separate holiday booking during January 2027. Exact dates, route schedule, and payment deadline were not announced as of Dec 21, 2026 — check the Korail notice board and Korail+ app.",
+        "th": "ตั๋วปกติเปิดขาย 07:00 ของวันเดียวกันย้อนหลัง 2 เดือน (ตั้งแต่ 1 ต.ค. 2026) แต่ขบวนวันที่ 5–9 ก.พ. 2027 (ตรุษจีน) จะเปิดจองแยกในเดือน ม.ค. 2027 วันตามเส้นทางและกำหนดชำระยังไม่ประกาศ ณ 21 ธ.ค. 2026 ให้ตรวจประกาศ Korail และแอป Korail+"
+      }
+    },
+    {
+      "id": "q5",
+      "q": {
+        "ko": "2027 설 항공권은 지금(12월 21일) 사야 하나요?",
+        "en": "Should I buy my 2027 Seollal flight now (Dec 21)?",
+        "th": "ควรซื้อตั๋วเครื่องบินตรุษจีน 2027 ตอนนี้ (21 ธ.ค.) ไหม?"
+      },
+      "a": {
+        "ko": "2027 설 연휴 첫날(2/5) 기준 D-90은 2026-11-07, D-60은 2026-12-07, D-30은 2027-01-06입니다. 오늘은 D-46으로 D-60~D-30 구간입니다. 직항·귀성·귀경 편은 이미 좋은 좌석이 빠졌을 수 있으니 지금 원하는 시간대의 남은 좌석과 환불 조건을 확인하고, D-30 전에는 확정하는 것이 좋습니다.",
+        "en": "For a Feb 5, 2027 start, D-90 was Nov 7, 2026; D-60 was Dec 7, 2026; D-30 is Jan 6, 2027. Today is D-46, in the D-60 to D-30 window. Good seats on nonstop and homecoming flights may already be gone, so check remaining seats at your preferred times and refund terms now, and confirm before D-30.",
+        "th": "สำหรับเริ่ม 5 ก.พ. 2027: D-90 คือ 7 พ.ย. 2026, D-60 คือ 7 ธ.ค. 2026, D-30 คือ 6 ม.ค. 2027 วันนี้เหลือ D-46 อยู่ในช่วง D-60 ถึง D-30 ที่นั่งดีในเที่ยวบินตรง/เที่ยวกลับบ้านอาจหมดแล้ว ตรวจที่นั่งที่เหลือและเงื่อนไขคืนเงินตอนนี้ และยืนยันก่อน D-30"
+      }
+    },
+    {
+      "id": "q6",
+      "q": {
+        "ko": "숙소는 D-90·D-60·D-30 중 언제 잡는 게 좋나요?",
+        "en": "When should I book a hotel: D-90, D-60, or D-30?",
+        "th": "ควรจองที่พักตอน D-90 D-60 หรือ D-30?"
+      },
+      "a": {
+        "ko": "D-90에는 무료취소 가능한 숙소를 먼저 잡아 두고, D-60에는 인기 지역·역세권·공항 근처 가격을 다시 보고 더 나은 조건이 있으면 바꿉니다. D-30에는 무료취소 마감일 전에 최종 확정하세요. 날짜가 확실한 명절·연휴는 늦게 잡을수록 가격이 오르고 선택지가 줄어듭니다.",
+        "en": "At D-90 reserve a free-cancellation stay; at D-60 compare prices in popular, station-side, and airport areas and switch if there is a better deal; at D-30 confirm before the free-cancellation deadline. For fixed holiday dates, prices rise and options shrink the longer you wait.",
+        "th": "D-90 จองที่พักยกเลิกฟรีไว้ก่อน D-60 เทียบราคาย่านยอดนิยม ใกล้สถานี/สนามบิน และเปลี่ยนถ้ามีข้อเสนอดีกว่า D-30 ยืนยันก่อนวันยกเลิกฟรี สำหรับวันหยุดวันตายตัว ยิ่งช้ายิ่งแพงและตัวเลือกน้อยลง"
+      }
+    },
+    {
+      "id": "q7",
+      "q": {
+        "ko": "2027년 임시공휴일이 정해졌나요?",
+        "en": "Are any extra holidays set for 2027?",
+        "th": "มีวันหยุดพิเศษชั่วคราวสำหรับปี 2027 แล้วหรือยัง?"
+      },
+      "a": {
+        "ko": "2026-12-21 현재 확정된 2027년 임시공휴일은 없습니다. 정부가 국무회의를 거쳐 지정하면 날짜와 교통 수요가 달라질 수 있으므로, 정확한 날짜는 발표 후 공식 안내를 확인하세요. 2026년에는 6월 3일 전국동시지방선거일이 임기만료 선거일로 공휴일이었습니다.",
+        "en": "As of Dec 21, 2026 no extra 2027 temporary holiday has been designated. If the government designates one through the Cabinet, dates and travel demand can change — check the official announcement. In 2026, June 3 (local election day) was a public holiday as a term-end election day.",
+        "th": "ณ 21 ธ.ค. 2026 ยังไม่มีการประกาศวันหยุดพิเศษปี 2027 หากรัฐบาลประกาศผ่านคณะรัฐมนตรี วันและความต้องการเดินทางอาจเปลี่ยน ให้ตรวจประกาศทางการ ปี 2026 วันที่ 3 มิ.ย. เป็นวันเลือกตั้งท้องถิ่นซึ่งเป็นวันหยุดตามวาระ"
+      }
+    },
+    {
+      "id": "q8",
+      "q": {
+        "ko": "2026년에 남은 공휴일은 언제인가요?",
+        "en": "What public holiday is left in 2026?",
+        "th": "ปี 2026 เหลือวันหยุดราชการอะไรบ้าง?"
+      },
+      "a": {
+        "ko": "2026년 12월 25일(금) 성탄절 하나입니다. 12/25~27 3일 연휴이고, 대체공휴일이 아닌 정규 공휴일입니다. 2026년에는 5월 1일 노동절과 7월 17일 제헌절이 2026년부터 공휴일로 새로 포함됐습니다.",
+        "en": "Only Christmas Day, Friday Dec 25, 2026. It makes a three-day weekend Dec 25–27 and is a regular public holiday. Labor Day (May 1) and Constitution Day (Jul 17) became public holidays in 2026.",
+        "th": "เหลือวันคริสต์มาส ศุกร์ 25 ธ.ค. 2026 วันเดียว เป็นวันหยุดยาว 25–27 ธ.ค. 3 วัน และเป็นวันหยุดปกติ ปี 2026 มีวันแรงงาน (1 พ.ค.) และวันรัฐธรรมนูญ (17 ก.ค.) เป็นวันหยุดราชการเพิ่ม"
+      }
+    },
+    {
+      "id": "q9",
+      "q": {
+        "ko": "설 연휴에 KORAIL PASS를 쓰면 좌석을 자동으로 잡을 수 있나요?",
+        "en": "Does a KORAIL PASS give me an automatic seat on Seollal trains?",
+        "th": "ใช้ KORAIL PASS แล้วได้ที่นั่งอัตโนมัติในช่วงตรุษจีนไหม?"
+      },
+      "a": {
+        "ko": "패스에 따라 좌석 지정이 필요할 수 있고, 명절 성수기는 별도 예매·좌석 지정이 제한될 수 있습니다. 패스 상품 페이지의 사용 기간·좌석 조건을 확인하고, 명절 열차는 코레일의 명절 특별예매 공지도 함께 확인하세요.",
+        "en": "Depending on the pass, seat reservation may be required, and holiday seat assignment can be limited. Check the pass’s validity and seat rules, and also watch Korail’s holiday booking notice.",
+        "th": "พาสบางประเภทต้องสำรองที่นั่ง และช่วงวันหยุดการเลือกที่นั่งอาจถูกจำกัด ตรวจเงื่อนไขบนหน้าสินค้า และติดตามประกาศจองพิเศษวันหยุดของ Korail ด้วย"
+      }
+    },
+    {
+      "id": "q10",
+      "q": {
+        "ko": "성수기 예약을 실패하지 않으려면 무엇을 준비해야 하나요?",
+        "en": "How do I avoid missing out on peak-season bookings?",
+        "th": "ทำอย่างไรไม่ให้พลาดการจองช่วงพีค?"
+      },
+      "a": {
+        "ko": "① 날짜를 1~2일 앞뒤로 유연하게 두고 ② 환불 가능 요금제·무료취소 숙소를 먼저 확보 ③ 항공권 가격 알림과 KTX 2개월 전 07:00 오픈을 달력에 표시 ④ 명절 KTX는 코레일 공지가 나오면 바로 노선별 예매일 확인 ⑤ eSIM·공항철도·리무진은 D-30~D-7에 미리 준비하세요.",
+        "en": "① Keep dates flexible by 1–2 days ② secure refundable fares and free-cancellation stays first ③ set fare alerts and mark the KTX 2-month 07:00 opening ④ for holiday KTX, check your route’s booking day as soon as Korail’s notice appears ⑤ prepare eSIM, airport rail, and limousine at D-30 to D-7.",
+        "th": "① ยืดหยุ่นวันไป–กลับ 1–2 วัน ② จองตั๋วคืนเงินได้และที่พักยกเลิกฟรีก่อน ③ ตั้งแจ้งเตือนราคาและจดวันเปิดจอง KTX 07:00 ย้อนหลัง 2 เดือน ④ KTX วันหยุดให้ดูวันจองตามเส้นทางทันทีที่ประกาศ Korail ออก ⑤ เตรียม eSIM รถไฟฟ้า/ลิมูซีนสนามบินในช่วง D-30 ถึง D-7"
+      }
+    }
+  ],
+  "relatedDpick": [
+    {
+      "label": {
+        "ko": "오늘의 쇼핑랭킹100",
+        "en": "Today’s Shopping Ranking 100",
+        "th": "อันดับช้อปปิ้ง 100 วันนี้"
+      },
+      "href": "/#ranking"
+    },
+    {
+      "label": {
+        "ko": "핫딜 레이더",
+        "en": "Hot Deal Radar",
+        "th": "เรดาร์ดีลร้อน"
+      },
+      "href": "/#deals"
+    },
+    {
+      "label": {
+        "ko": "금융 계산기 허브",
+        "en": "Finance calculator hub",
+        "th": "ศูนย์เครื่องคำนวณการเงิน"
+      },
+      "href": "/#calc"
+    },
+    {
+      "label": {
+        "ko": "외국인 한국 교통카드 비교",
+        "en": "Korea transit card comparison",
+        "th": "เปรียบเทียบบัตรโดยสารเกาหลี"
+      },
+      "href": "/articles/kr-essentials-compare-2026"
+    },
+    {
+      "label": {
+        "ko": "한국 면세·택스리펀드 가이드",
+        "en": "Korea tax refund guide",
+        "th": "คู่มือคืนภาษีเกาหลี"
+      },
+      "href": "/guides/korea-tax-refund"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s_kasa_2027",
+      "title": "「2027년 월력요항」 발표 (2026-06-29)",
+      "org": "우주항공청",
+      "url": "https://www.kasa.go.kr/prog/plcyBrf/brief/kor/sub01_01_04/view.do?plcyBrfNo=431",
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "s_kasa_2026",
+      "title": "「2026년 월력요항」 발표 (2025-06-30)",
+      "org": "우주항공청",
+      "url": "https://www.kasa.go.kr/prog/bbsArticle/BBSMSTR_000000000010/view.do?bbsId=B000000000010&nttId=B000000001860Pe2zT3",
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "s_kasi_2027",
+      "title": "2027년 달력자료 (국경일과 공휴일·음력)",
+      "org": "한국천문연구원 천문우주지식정보",
+      "url": "https://astro.kasi.re.kr/kor/life/post/calendarData?search_year=2027",
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "s_kasi_2026",
+      "title": "2026년 달력자료 (국경일과 공휴일·음력)",
+      "org": "한국천문연구원 천문우주지식정보",
+      "url": "https://astro.kasi.re.kr/kor/life/post/calendarData?search_year=2026",
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "s_law_holiday",
+      "title": "관공서의 공휴일에 관한 규정 (대통령령 제36290호, 2026-04-30 개정, 2026-05-01 시행)",
+      "org": "국가법령정보센터",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?ancYnChk=0&chrClsCd=010202&efYd=20260501&lsiSeq=285779",
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "s_mpm_labor_constitution",
+      "title": "올해부터 노동절, 제헌절 공휴일로 (2026-04-29)",
+      "org": "인사혁신처",
+      "url": "https://www.gov.kr/portal/ntnadmNews/4732472",
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "s_korea_kr_2026",
+      "title": "「2026년 월력요항」 발표 (2025-06-30)",
+      "org": "대한민국 정책브리핑",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156738544",
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "s_molit_2months",
+      "title": "철도여행 2개월 전부터 준비하세요 — 10월 1일부터 KTX 등 철도 승차권 예매기간 2개월 전으로 확대 (2026-09-20)",
+      "org": "국토교통부",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156782517",
+      "checkedAt": "2026-12-21",
+      "secondary": "https://www.molit.go.kr/USR/NEWS/m_71/dtl.jsp?lcmspage=1&id=95092440"
+    },
+    {
+      "id": "s_korail_faq",
+      "title": "코레일 승차권 FAQ — 열차 출발 2개월 전 오전 7시부터 구매",
+      "org": "한국철도공사",
+      "url": "https://www.korail.com/ticket/guest/notice",
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "s_korail_2027_notice",
+      "title": "2027년 설 연휴기간 승차권 예매 안내 — 2/5~9 열차, 2027년 1월 중 별도 시행 (2026-12-14~19 보도)",
+      "org": "한국철도공사 / 보도 정리",
+      "url": "https://www.korail.com/ticket/guest/notice",
+      "checkedAt": "2026-12-21",
+      "status": "exact-date-not-announced"
+    },
+    {
+      "id": "s_korail_2026_notice",
+      "title": "2026년 설·추석 명절 승차권 예매 실제 일정 (교통약자·일반·결제 기한)",
+      "org": "한국철도공사 보도자료 정리",
+      "url": "https://www.korail.com/ticket/guest/notice",
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "s_klook_railpass",
+      "title": "KORAIL PASS (외국인 전용 철도 패스) — Klook 상품 2847",
+      "org": "Klook",
+      "url": "https://www.klook.com/en-US/activity/2847-korea-rail-pass-seoul",
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "s_klook_arex",
+      "title": "AREX airport train voucher — Klook 상품 1163",
+      "org": "Klook",
+      "url": "https://www.klook.com/ko/activity/1163-airport-to-seoul-city-center-arex-train-incheon",
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "s_trip_arex",
+      "title": "AREX 인천–서울 공항철도 티켓 (2026-12-20 업데이트)",
+      "org": "트립닷컴",
+      "url": "https://kr.trip.com/things-to-do/detail/109941358/",
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "s_airalo_esim",
+      "title": "Airalo South Korea eSIM 5GB/7days",
+      "org": "Airalo",
+      "url": "https://www.airalo.com/south-korea-esim/jang-7days-5gb?currency=USD",
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "s_agoda_partner",
+      "title": "Agoda 파트너 검색 라우터 (partnersearch.aspx, cid 1729890)",
+      "org": "Agoda",
+      "url": "https://www.agoda.com/ko-kr/partners/partnersearch.aspx?city=14690&cid=1729890",
+      "checkedAt": "2026-12-21"
+    }
+  ],
+  "checks": {
+    "locales": [
+      "ko",
+      "en",
+      "th"
+    ],
+    "localizedBlocks": 290,
+    "missingLocalizedFields": [],
+    "holidays2026": 22,
+    "holidays2027": 24,
+    "substituteHolidays2026": 4,
+    "substituteHolidays2027": 7,
+    "substituteDates2027": [
+      "2027-02-09",
+      "2027-05-03",
+      "2027-07-19",
+      "2027-08-16",
+      "2027-10-04",
+      "2027-10-11",
+      "2027-12-27"
+    ],
+    "longWeekends2026": 8,
+    "longWeekends2027": 11,
+    "peakSeasons": 11,
+    "bookingRules": 8,
+    "eventsWithDday": 9,
+    "affiliateSlots": 5,
+    "faqCount": 10,
+    "conditionalPhraseHits": [],
+    "thaiBahtHits": 0,
+    "weekdayChecksPassed": true,
+    "ddayChecksPassed": true,
+    "keyVerified": {
+      "seollal2027": "2027-02-06~09 (설날 2/7 일요일, 대체공휴일 2/9 화요일)",
+      "seollal2026": "2026-02-16~18",
+      "chuseok2026": "2026-09-24~26",
+      "chuseok2027": "2027-09-14~16",
+      "buddha2027": "2027-05-13",
+      "laborDayFrom2026": true,
+      "constitutionDayFrom2026": true,
+      "electionDay2026": "2026-06-03",
+      "ktxGeneralRule": "departure 2 months before, 07:00 (from 2026-10-01)",
+      "ktxSeollal2027": "2027-02-05~09 trains, separate booking in January 2027 (exact date TBA)"
+    },
+    "asOfKst": "2026-12-21"
+  }
+}
