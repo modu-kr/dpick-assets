@@ -1,0 +1,918 @@
+{
+ "schema": "dpick-seasons-packing/v1",
+ "kind": "seasons-packing-guides",
+ "status": "skeleton",
+ "generatedAt": "2026-12-20T16:05:00Z",
+ "generatedAtKst": "2026-12-21 01:05 KST",
+ "asOfDate": "2026-12-21",
+ "site": "https://dpick.pages.dev",
+ "author": "una (@una78) 기획 · DPick 정리",
+ "source": [
+  "una (@una78) 비서 추가 과제 7번 — 한국 4계절 여행 패킹·필수품 쿠팡 연계 가이드 4편 기획·JSON 골격 (2026-12-21 00:48 KST)",
+  "dpick-assets/data/dpick-coupang-20261220.json (쿠팡 파트너스 표기·링크·확정형 고지 규격)",
+  "dpick-seo/probe/data_ranking100.json (쿠팡 파트너스 subId dpick-rank100 운용 규칙)"
+ ],
+ "count": 4,
+ "seasons": [
+  "winter",
+  "spring",
+  "summer",
+  "autumn"
+ ],
+ "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+ "disclosureStyle": "공정위 확정형 — \"제공받습니다\"로 단정한다. 조건부·가능성 표현은 쓰지 않는다.",
+ "tracking": {
+  "partner": "coupang",
+  "partnerId": "AF0827620",
+  "subId": "dpick-rank100",
+  "subIdPolicy": "기존 안전장치 subId dpick-rank100을 그대로 유지한다. 쿠팡 파트너스 채널 아이디는 [채널 아이디 관리]에 등록된 값만 클릭·실적 리포트에 집계되며, 새 subId는 등록 전까지 정산에서 제외된다.",
+  "affiliateUrlTemplate": "https://link.coupang.com/re/AFFSDP?lptag=AF0827620&pageKey={pageKey}&subId=dpick-rank100",
+  "searchUrlTemplate": "https://www.coupang.com/np/search?q={query}",
+  "slotStatus": "slot_pending_verified_product",
+  "slotFillRule": "추천 슬롯은 실제 쿠팡 판매 페이지를 확인한 뒤 pageKey·itemId·affiliateUrl을 채우고 verifiedAt(YYYY-MM-DD)을 기록한다. 확인 전에는 pageKey·itemId·affiliateUrl을 null로 두고 status를 slot_pending_verified_product로 유지한다."
+ },
+ "rules": {
+  "languages": [
+   "ko",
+   "th",
+   "en"
+  ],
+  "titleAndSummary": "title·summary·slot label·ctaLabel·imageAlt는 ko·th·en 3언어를 모두 채운다.",
+  "recommendedItems": "편당 4~5개 쿠팡 연결 슬롯. 각 슬롯은 subId dpick-rank100의 affiliateUrlTemplate을 들고 있고, pageKey 확인 후 affiliateUrl로 채운다.",
+  "images": "편당 2장(a=히어로, b=디테일). 16:9 1344×756 WebP, 자연광 실사 에디토리얼 톤. 텍스트·로고·브랜드명·워터마크 금지. 생성 전에는 status를 pending_generation으로 둔다.",
+  "altStyle": "기사 제목 복붙 금지. 실제 이미지 묘사(무엇이·어디에·어떤 분위기) 15~80자, 마침표 없이. 3언어 모두 서로 다른 문장으로 쓴다.",
+  "aiImageNotice": "본 이미지는 이해를 돕기 위한 참고용 연출 이미지입니다.",
+  "paths": "slug·path는 배포 전 계획값이다. 사이트 배포 시점에 라이브 경로와 맞춘다."
+ },
+ "nextSteps": [
+  "추천 슬롯 18개에 실제 쿠팡 상품 pageKey·itemId를 채우고 verifiedAt을 기록한다(subId는 dpick-rank100 유지).",
+  "연출 이미지 8장(a·b × 4편)을 imagePrompt로 생성해 1344×756 WebP로 변환하고 images[].status를 ready로 바꾼다.",
+  "본문 원고와 3언어 번역을 채워 articles.json에 편입하고, 사이트 발행 후 커밋 핀 URL·IndexNow를 확인한다."
+ ],
+ "checks": {
+  "articleCount": 4,
+  "seasons": [
+   "winter",
+   "spring",
+   "summer",
+   "autumn"
+  ],
+  "recommendedItemSlots": 18,
+  "slotsWithProtectedSubId": 18,
+  "verifiedProductLinks": 0,
+  "pendingSlots": 18,
+  "articlesWithConfirmedDisclosure": 4,
+  "conditionalDisclosureCount": 0,
+  "imageAltPerArticle": 2,
+  "imagePromptPerArticle": 2,
+  "imageAltLanguages": [
+   "ko",
+   "th",
+   "en"
+  ]
+ },
+ "articles": [
+  {
+   "id": "dpick-seasons-packing-20261221-01-winter",
+   "order": 1,
+   "season": "winter",
+   "seasonKo": "겨울",
+   "kind": "guide",
+   "badge": "계절 패킹",
+   "slug": "korea-winter-travel-packing-list",
+   "path": "/articles/korea-winter-travel-packing-list",
+   "langs": [
+    "ko",
+    "th",
+    "en"
+   ],
+   "title": {
+    "ko": "한국 겨울 여행 패킹 리스트 — 방한·핫팩·아이젠·보습 4가지 필수품",
+    "th": "เช็กลิสต์กระเป๋าเที่ยวเกาหลีฤดูหนาว — เสื้อกันหนาว ฮอตแพ็ก เดือยกันลื่น และมอยส์เจอร์ไรเซอร์",
+    "en": "Korea Winter Travel Packing List: Cold-Weather Gear, Hot Packs, Ice Cleats & Moisturizer"
+   },
+   "summary": {
+    "ko": "한국 겨울은 영하권 바람과 건조한 실내가 함께 찾아온다. 야외 활동용 방한모자·장갑·귀도리, 핫팩, 빙판길용 아이젠, 핸드크림·립밤 같은 보습 필수품을 챙기면 추위와 건조함을 한 번에 줄인다.",
+    "th": "หน้าหนาวของเกาหลีมาพร้อมลมหนาวติดลบและอากาศแห้งในห้อง หมวก ถุงมือ และที่ปิดหูกันหนาว ฮอตแพ็ก เดือยกันลื่นสำหรับทางน้ำแข็ง รวมถึงครีมทามือและลิปบาล์ม ช่วยรับมือกับทั้งความหนาวและความแห้งได้ในคราวเดียว",
+    "en": "Korean winters bring below-freezing wind and dry indoor air. A cold-weather hat, gloves and ear warmers, hot packs, ice cleats for slippery paths, and moisturizer such as hand cream and lip balm cover both problems in one packing list."
+   },
+   "tags": [
+    "한국 겨울 여행",
+    "겨울 패킹 리스트",
+    "방한용품",
+    "핫팩",
+    "아이젠",
+    "보습",
+    "쿠팡 추천"
+   ],
+   "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+   "recommendedItems": [
+    {
+     "slot": "winter-01",
+     "order": 1,
+     "group": "방한",
+     "label": {
+      "ko": "방한모자·장갑·귀도리",
+      "th": "หมวกไหมพรม ถุงมือ และที่ปิดหูกันหนาว",
+      "en": "Winter hat, gloves & ear warmers"
+     },
+     "searchQuery": "겨울 방한모자 장갑 귀도리",
+     "searchUrl": "https://www.coupang.com/np/search?q=%EA%B2%A8%EC%9A%B8%20%EB%B0%A9%ED%95%9C%EB%AA%A8%EC%9E%90%20%EC%9E%A5%EA%B0%91%20%EA%B7%80%EB%8F%84%EB%A6%AC",
+     "ctaLabel": {
+      "ko": "🛒 겨울 방한모자·장갑 쿠팡에서 보기",
+      "th": "🛒 หมวกและถุงมือกันหนาวใน Coupang",
+      "en": "🛒 Winter hat & gloves on Coupang"
+     },
+     "checkTip": "바람을 막는 소재와 기모·플리스 안감, 장갑의 터치 기능을 확인한다.",
+     "coupang": {
+      "partner": "coupang",
+      "partnerId": "AF0827620",
+      "subId": "dpick-rank100",
+      "pageKey": null,
+      "itemId": null,
+      "affiliateUrl": null,
+      "affiliateUrlTemplate": "https://link.coupang.com/re/AFFSDP?lptag=AF0827620&pageKey={pageKey}&subId=dpick-rank100",
+      "status": "slot_pending_verified_product"
+     },
+     "verifiedAt": null
+    },
+    {
+     "slot": "winter-02",
+     "order": 2,
+     "group": "핫팩",
+     "label": {
+      "ko": "붙이는 핫팩·주머니 핫팩",
+      "th": "ฮอตแพ็กแบบแปะและแบบพกพา",
+      "en": "Adhesive & pocket hot packs"
+     },
+     "searchQuery": "핫팩 붙이는 주머니 대용량",
+     "searchUrl": "https://www.coupang.com/np/search?q=%ED%95%AB%ED%8C%A9%20%EB%B6%99%EC%9D%B4%EB%8A%94%20%EC%A3%BC%EB%A8%B8%EB%8B%88%20%EB%8C%80%EC%9A%A9%EB%9F%89",
+     "ctaLabel": {
+      "ko": "🛒 핫팩 쿠팡에서 보기",
+      "th": "🛒 ฮอตแพ็กใน Coupang",
+      "en": "🛒 Hot packs on Coupang"
+     },
+     "checkTip": "최고 온도와 지속 시간 표기, 사용 시 주의문구를 확인한다.",
+     "coupang": {
+      "partner": "coupang",
+      "partnerId": "AF0827620",
+      "subId": "dpick-rank100",
+      "pageKey": null,
+      "itemId": null,
+      "affiliateUrl": null,
+      "affiliateUrlTemplate": "https://link.coupang.com/re/AFFSDP?lptag=AF0827620&pageKey={pageKey}&subId=dpick-rank100",
+      "status": "slot_pending_verified_product"
+     },
+     "verifiedAt": null
+    },
+    {
+     "slot": "winter-03",
+     "order": 3,
+     "group": "아이젠",
+     "label": {
+      "ko": "등산용 아이젠",
+      "th": "เดือยกันลื่นสำหรับรองเท้า",
+      "en": "Ice cleats for hiking"
+     },
+     "searchQuery": "등산 아이젠 체인 스파이크",
+     "searchUrl": "https://www.coupang.com/np/search?q=%EB%93%B1%EC%82%B0%20%EC%95%84%EC%9D%B4%EC%A0%A0%20%EC%B2%B4%EC%9D%B8%20%EC%8A%A4%ED%8C%8C%EC%9D%B4%ED%81%AC",
+     "ctaLabel": {
+      "ko": "🛒 아이젠 쿠팡에서 보기",
+      "th": "🛒 เดือยกันลื่นใน Coupang",
+      "en": "🛒 Ice cleats on Coupang"
+     },
+     "checkTip": "운동화·등산화에 맞는 체결 방식과 사이즈, 스파이크 재질을 확인한다.",
+     "coupang": {
+      "partner": "coupang",
+      "partnerId": "AF0827620",
+      "subId": "dpick-rank100",
+      "pageKey": null,
+      "itemId": null,
+      "affiliateUrl": null,
+      "affiliateUrlTemplate": "https://link.coupang.com/re/AFFSDP?lptag=AF0827620&pageKey={pageKey}&subId=dpick-rank100",
+      "status": "slot_pending_verified_product"
+     },
+     "verifiedAt": null
+    },
+    {
+     "slot": "winter-04",
+     "order": 4,
+     "group": "보습",
+     "label": {
+      "ko": "핸드크림·립밤",
+      "th": "ครีมทามือและลิปบาล์ม",
+      "en": "Hand cream & lip balm"
+     },
+     "searchQuery": "겨울 핸드크림 립밤 세트",
+     "searchUrl": "https://www.coupang.com/np/search?q=%EA%B2%A8%EC%9A%B8%20%ED%95%B8%EB%93%9C%ED%81%AC%EB%A6%BC%20%EB%A6%BD%EB%B0%A4%20%EC%84%B8%ED%8A%B8",
+     "ctaLabel": {
+      "ko": "🛒 핸드크림·립밤 쿠팡에서 보기",
+      "th": "🛒 ครีมทามือและลิปบาล์มใน Coupang",
+      "en": "🛒 Hand cream & lip balm on Coupang"
+     },
+     "checkTip": "향이 강하지 않은 제품인지, 기내 반입이 되는 용량인지 확인한다.",
+     "coupang": {
+      "partner": "coupang",
+      "partnerId": "AF0827620",
+      "subId": "dpick-rank100",
+      "pageKey": null,
+      "itemId": null,
+      "affiliateUrl": null,
+      "affiliateUrlTemplate": "https://link.coupang.com/re/AFFSDP?lptag=AF0827620&pageKey={pageKey}&subId=dpick-rank100",
+      "status": "slot_pending_verified_product"
+     },
+     "verifiedAt": null
+    },
+    {
+     "slot": "winter-05",
+     "order": 5,
+     "group": "방한",
+     "label": {
+      "ko": "기모 방한 양말",
+      "th": "ถุงเท้ากันหนาวแบบบุฟลีซ",
+      "en": "Fleece-lined winter socks"
+     },
+     "searchQuery": "겨울 기모 방한 양말",
+     "searchUrl": "https://www.coupang.com/np/search?q=%EA%B2%A8%EC%9A%B8%20%EA%B8%B0%EB%AA%A8%20%EB%B0%A9%ED%95%9C%20%EC%96%91%EB%A7%90",
+     "ctaLabel": {
+      "ko": "🛒 기모 방한 양말 쿠팡에서 보기",
+      "th": "🛒 ถุงเท้ากันหนาวใน Coupang",
+      "en": "🛒 Winter socks on Coupang"
+     },
+     "checkTip": "기모·울 혼방 여부와 발목 높이, 두께를 확인한다.",
+     "coupang": {
+      "partner": "coupang",
+      "partnerId": "AF0827620",
+      "subId": "dpick-rank100",
+      "pageKey": null,
+      "itemId": null,
+      "affiliateUrl": null,
+      "affiliateUrlTemplate": "https://link.coupang.com/re/AFFSDP?lptag=AF0827620&pageKey={pageKey}&subId=dpick-rank100",
+      "status": "slot_pending_verified_product"
+     },
+     "verifiedAt": null
+    }
+   ],
+   "imageAlt": [
+    {
+     "ko": "겨울 아침 창가에 열어 둔 캐리어와 패딩·비니·장갑·핫팩·핸드크림",
+     "th": "กระเป๋าเดินทางเปิดอยู่ริมหน้าต่างฤดูหนาว พร้อมเสื้อกันหนาวหนา หมวกไหมพรม ถุงมือ ฮอตแพ็ก และครีมทามือ",
+     "en": "Open suitcase by a winter window with a padded coat, beanie, gloves, hot packs and hand cream"
+    },
+    {
+     "ko": "나무 벤치 위 아이젠과 핫팩, 비니·장갑, 창밖 눈길",
+     "th": "เดือยกันลื่น ฮอตแพ็ก หมวกไหมพรม ถุงมือ และหลอดครีมทามือวางบนม้านั่งไม้ข้างหน้าต่างที่เห็นหิมะ",
+     "en": "Ice cleats, hot packs, beanie, gloves and hand cream on a wooden bench by a snowy window"
+    }
+   ],
+   "imagePrompt": [
+    "Photoreal editorial travel photograph, 16:9 landscape composition, soft natural winter morning light through a large window. An open hard-shell suitcase sits on a light wooden bedroom floor, neatly packed with a thick padded winter coat, a wool beanie, knitted gloves, fleece ear warmers, a few flat adhesive hot packs and a tube of hand cream placed on top. Cool blue-grey morning tones with a warm lamp accent, soft shadows, shallow depth of field, realistic fabric textures, shot on 35mm film look. No people, no readable text, no letters, no numbers, no logos, no brand names, no watermarks.",
+    "Photoreal editorial still life photograph, 16:9 landscape composition, crisp natural winter daylight from a window. On a dark wooden bench: a pair of rubber ice cleats with small metal spikes, a neat stack of adhesive hot packs, a wool beanie with gloves, and an open tube of hand cream. In the blurred background, a snowy residential street seen through frosted glass. Realistic textures, muted navy and cream palette, soft shadows, shallow depth of field, shot on 35mm film look. No people, no readable text, no letters, no numbers, no logos, no brand names, no watermarks."
+   ],
+   "images": [
+    {
+     "slot": "a",
+     "role": "hero",
+     "altIndex": 0,
+     "promptIndex": 0,
+     "cdnPath": "assets/img/dpick-seasons-packing-20261221-01a.webp",
+     "width": 1344,
+     "height": 756,
+     "format": "webp",
+     "status": "pending_generation"
+    },
+    {
+     "slot": "b",
+     "role": "detail",
+     "altIndex": 1,
+     "promptIndex": 1,
+     "cdnPath": "assets/img/dpick-seasons-packing-20261221-01b.webp",
+     "width": 1344,
+     "height": 756,
+     "format": "webp",
+     "status": "pending_generation"
+    }
+   ],
+   "aiImageNotice": "본 이미지는 이해를 돕기 위한 참고용 연출 이미지입니다.",
+   "imageStatus": "pending_generation",
+   "publishedAt": null
+  },
+  {
+   "id": "dpick-seasons-packing-20261221-02-spring",
+   "order": 2,
+   "season": "spring",
+   "seasonKo": "봄",
+   "kind": "guide",
+   "badge": "계절 패킹",
+   "slug": "korea-spring-travel-packing-list",
+   "path": "/articles/korea-spring-travel-packing-list",
+   "langs": [
+    "ko",
+    "th",
+    "en"
+   ],
+   "title": {
+    "ko": "한국 봄 여행 패킹 리스트 — 황사·미세먼지 마스크, 경량 자켓, 피크닉 준비물",
+    "th": "เช็กลิสต์กระเป๋าเที่ยวเกาหลีฤดูใบไม้ผลิ — หน้ากากกันฝุ่น เสื้อแจ็กเก็ตน้ำหนักเบา และของปิกนิก",
+    "en": "Korea Spring Travel Packing List: Yellow Dust Masks, Light Jacket & Picnic Essentials"
+   },
+   "summary": {
+    "ko": "한국 봄은 포근한 날씨와 황사·미세먼지가 번갈아 찾아온다. 보건용 마스크와 경량 자켓을 챙기고, 주말 피크닉용 돗자리와 보냉백까지 더하면 봄나들이 준비가 끝난다.",
+    "th": "ฤดูใบไม้ผลิของเกาหลีมีทั้งอากาศอบอุ่นและฝุ่นเหลืองกับฝุ่นละเอียดที่ผลัดกันมา เตรียมหน้ากากอนามัยสำหรับฝุ่นและเสื้อแจ็กเก็ตน้ำหนักเบา พร้อมเสื่อปิกนิกและกระเป๋าเก็บความเย็นสำหรับวันหยุด ก็พร้อมออกเที่ยว",
+    "en": "Korean spring swings between mild sunshine and yellow dust or fine dust. Pack a certified particulate mask and a light jacket, then add a picnic mat and a cooler bag for weekend outings."
+   },
+   "tags": [
+    "한국 봄 여행",
+    "봄 패킹 리스트",
+    "황사 마스크",
+    "미세먼지",
+    "경량 자켓",
+    "피크닉",
+    "쿠팡 추천"
+   ],
+   "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+   "recommendedItems": [
+    {
+     "slot": "spring-01",
+     "order": 1,
+     "group": "황사·미세먼지",
+     "label": {
+      "ko": "보건용 마스크(KF94)",
+      "th": "หน้ากากอนามัยกันฝุ่น (KF94)",
+      "en": "Particulate mask (KF94)"
+     },
+     "searchQuery": "KF94 보건용 마스크 대형",
+     "searchUrl": "https://www.coupang.com/np/search?q=KF94%20%EB%B3%B4%EA%B1%B4%EC%9A%A9%20%EB%A7%88%EC%8A%A4%ED%81%AC%20%EB%8C%80%ED%98%95",
+     "ctaLabel": {
+      "ko": "🛒 보건용 마스크 쿠팡에서 보기",
+      "th": "🛒 หน้ากากกันฝุ่นใน Coupang",
+      "en": "🛒 Particulate masks on Coupang"
+     },
+     "checkTip": "KF94 등 보건용 등급 표기와 얼굴에 맞는 사이즈를 확인한다.",
+     "coupang": {
+      "partner": "coupang",
+      "partnerId": "AF0827620",
+      "subId": "dpick-rank100",
+      "pageKey": null,
+      "itemId": null,
+      "affiliateUrl": null,
+      "affiliateUrlTemplate": "https://link.coupang.com/re/AFFSDP?lptag=AF0827620&pageKey={pageKey}&subId=dpick-rank100",
+      "status": "slot_pending_verified_product"
+     },
+     "verifiedAt": null
+    },
+    {
+     "slot": "spring-02",
+     "order": 2,
+     "group": "경량자켓",
+     "label": {
+      "ko": "경량 자켓·바람막이",
+      "th": "เสื้อแจ็กเก็ตน้ำหนักเบาและเสื้อกันลม",
+      "en": "Light jacket & windbreaker"
+     },
+     "searchQuery": "봄 경량 바람막이 자켓",
+     "searchUrl": "https://www.coupang.com/np/search?q=%EB%B4%84%20%EA%B2%BD%EB%9F%89%20%EB%B0%94%EB%9E%8C%EB%A7%89%EC%9D%B4%20%EC%9E%90%EC%BC%93",
+     "ctaLabel": {
+      "ko": "🛒 경량 자켓 쿠팡에서 보기",
+      "th": "🛒 เสื้อแจ็กเก็ตน้ำหนักเบาใน Coupang",
+      "en": "🛒 Light jackets on Coupang"
+     },
+     "checkTip": "방수·방풍 여부와 접어 넣었을 때의 크기, 사이즈를 확인한다.",
+     "coupang": {
+      "partner": "coupang",
+      "partnerId": "AF0827620",
+      "subId": "dpick-rank100",
+      "pageKey": null,
+      "itemId": null,
+      "affiliateUrl": null,
+      "affiliateUrlTemplate": "https://link.coupang.com/re/AFFSDP?lptag=AF0827620&pageKey={pageKey}&subId=dpick-rank100",
+      "status": "slot_pending_verified_product"
+     },
+     "verifiedAt": null
+    },
+    {
+     "slot": "spring-03",
+     "order": 3,
+     "group": "피크닉",
+     "label": {
+      "ko": "피크닉 매트·돗자리",
+      "th": "เสื่อปิกนิกแบบกันน้ำ",
+      "en": "Picnic mat"
+     },
+     "searchQuery": "야외 피크닉 매트 방수 돗자리",
+     "searchUrl": "https://www.coupang.com/np/search?q=%EC%95%BC%EC%99%B8%20%ED%94%BC%ED%81%AC%EB%8B%89%20%EB%A7%A4%ED%8A%B8%20%EB%B0%A9%EC%88%98%20%EB%8F%97%EC%9E%90%EB%A6%AC",
+     "ctaLabel": {
+      "ko": "🛒 피크닉 매트 쿠팡에서 보기",
+      "th": "🛒 เสื่อปิกนิกใน Coupang",
+      "en": "🛒 Picnic mats on Coupang"
+     },
+     "checkTip": "방수 바닥면과 접었을 때의 크기·무게, 수납 가방 포함 여부를 확인한다.",
+     "coupang": {
+      "partner": "coupang",
+      "partnerId": "AF0827620",
+      "subId": "dpick-rank100",
+      "pageKey": null,
+      "itemId": null,
+      "affiliateUrl": null,
+      "affiliateUrlTemplate": "https://link.coupang.com/re/AFFSDP?lptag=AF0827620&pageKey={pageKey}&subId=dpick-rank100",
+      "status": "slot_pending_verified_product"
+     },
+     "verifiedAt": null
+    },
+    {
+     "slot": "spring-04",
+     "order": 4,
+     "group": "피크닉",
+     "label": {
+      "ko": "피크닉 보냉백·아이스팩",
+      "th": "กระเป๋าเก็บความเย็นและเจลความเย็น",
+      "en": "Cooler bag & ice packs"
+     },
+     "searchQuery": "피크닉 보냉백 아이스팩",
+     "searchUrl": "https://www.coupang.com/np/search?q=%ED%94%BC%ED%81%AC%EB%8B%89%20%EB%B3%B4%EB%83%89%EB%B0%B1%20%EC%95%84%EC%9D%B4%EC%8A%A4%ED%8C%A9",
+     "ctaLabel": {
+      "ko": "🛒 피크닉 보냉백 쿠팡에서 보기",
+      "th": "🛒 กระเป๋าเก็บความเย็นใน Coupang",
+      "en": "🛒 Cooler bags on Coupang"
+     },
+     "checkTip": "수납 용량과 지퍼 마감, 보냉 지속 시간 표기를 확인한다.",
+     "coupang": {
+      "partner": "coupang",
+      "partnerId": "AF0827620",
+      "subId": "dpick-rank100",
+      "pageKey": null,
+      "itemId": null,
+      "affiliateUrl": null,
+      "affiliateUrlTemplate": "https://link.coupang.com/re/AFFSDP?lptag=AF0827620&pageKey={pageKey}&subId=dpick-rank100",
+      "status": "slot_pending_verified_product"
+     },
+     "verifiedAt": null
+    }
+   ],
+   "imageAlt": [
+    {
+     "ko": "봄볕 드는 창가에 놓인 열린 가방과 경량 자켓, 마스크, 피크닉 매트",
+     "th": "กระเป๋าเปิดวางริมหน้าต่างฤดูใบไม้ผลิ พร้อมเสื้อแจ็กเก็ตน้ำหนักเบา หน้ากากอนามัย และเสื่อปิกนิก",
+     "en": "Open bag by a spring window with a light jacket, particulate mask and picnic mat"
+    },
+    {
+     "ko": "벚꽃 보이는 잔디밭 돗자리 위 도시락과 보냉백, 마스크",
+     "th": "เสื่อปิกนิกบนสนามหญ้าที่มองเห็นดอกซากุระ พร้อมกล่องข้าว กระเป๋าเก็บความเย็น และหน้ากากอนามัย",
+     "en": "Picnic mat on grass near cherry blossoms with a lunch box, cooler bag and mask"
+    }
+   ],
+   "imagePrompt": [
+    "Photoreal editorial travel photograph, 16:9 landscape composition, bright natural spring sunlight through sheer curtains. An open canvas weekender bag sits on a wooden chair next to a window, with a folded light windbreaker jacket, a pack of white particulate masks, a rolled waterproof picnic mat and a compact cooler bag spilling out. Soft pink blossom branches visible outside the window, fresh pastel palette, realistic textile textures, shallow depth of field, shot on 35mm film look. No people, no readable text, no letters, no numbers, no logos, no brand names, no watermarks.",
+    "Photoreal editorial lifestyle photograph, 16:9 landscape composition, warm natural afternoon sunlight dappled through cherry blossom branches. A waterproof picnic mat spread on park grass in the foreground with a simple wooden lunch box, a small cooler bag, a thermos cup and a folded white particulate mask resting on the corner. Soft petals on the grass, fresh green and pale pink palette, realistic textures, shallow depth of field, shot on 35mm film look. No people, no readable text, no letters, no numbers, no logos, no brand names, no watermarks."
+   ],
+   "images": [
+    {
+     "slot": "a",
+     "role": "hero",
+     "altIndex": 0,
+     "promptIndex": 0,
+     "cdnPath": "assets/img/dpick-seasons-packing-20261221-02a.webp",
+     "width": 1344,
+     "height": 756,
+     "format": "webp",
+     "status": "pending_generation"
+    },
+    {
+     "slot": "b",
+     "role": "detail",
+     "altIndex": 1,
+     "promptIndex": 1,
+     "cdnPath": "assets/img/dpick-seasons-packing-20261221-02b.webp",
+     "width": 1344,
+     "height": 756,
+     "format": "webp",
+     "status": "pending_generation"
+    }
+   ],
+   "aiImageNotice": "본 이미지는 이해를 돕기 위한 참고용 연출 이미지입니다.",
+   "imageStatus": "pending_generation",
+   "publishedAt": null
+  },
+  {
+   "id": "dpick-seasons-packing-20261221-03-summer",
+   "order": 3,
+   "season": "summer",
+   "seasonKo": "여름",
+   "kind": "guide",
+   "badge": "계절 패킹",
+   "slug": "korea-summer-travel-packing-list",
+   "path": "/articles/korea-summer-travel-packing-list",
+   "langs": [
+    "ko",
+    "th",
+    "en"
+   ],
+   "title": {
+    "ko": "한국 여름 여행 패킹 리스트 — 장마 우산, 휴대용 선풍기, 아쿠아슈즈, 선케어",
+    "th": "เช็กลิสต์กระเป๋าเที่ยวเกาหลีฤดูร้อน — ช่วงฤดูฝน พัดลมพกพา รองเท้าเล่นน้ำ และผลิตภัณฑ์กันแดด",
+    "en": "Korea Summer Travel Packing List: Rainy Season Gear, Portable Fan, Aqua Shoes & Sun Care"
+   },
+   "summary": {
+    "ko": "한국 여름은 장마와 폭염이 이어져 비와 더위를 함께 대비해야 한다. 휴대용 선풍기, 아쿠아슈즈, 선크림·선스틱 같은 선케어와 접이식 우산·방수팩을 함께 챙기면 장마철 이동과 물놀이가 편해진다.",
+    "th": "ฤดูร้อนของเกาหลีมีทั้งฤดูฝนและคลื่นความร้อน จึงต้องเตรียมรับทั้งฝนและแดด พัดลมพกพา รองเท้าเล่นน้ำ ผลิตภัณฑ์กันแดดอย่างครีมกันแดดและสติ๊กกันแดด พร้อมร่มพับและกระเป๋ากันน้ำ ช่วยให้เดินทางช่วงฝนและเล่นน้ำสะดวกขึ้น",
+    "en": "Korean summer brings monsoon rain followed by heat waves, so the bag has to cover both. A portable fan, aqua shoes, sun care such as sunscreen and a sun stick, plus a foldable umbrella and a waterproof pouch make rainy-season travel and water play easier."
+   },
+   "tags": [
+    "한국 여름 여행",
+    "여름 패킹 리스트",
+    "장마",
+    "휴대용 선풍기",
+    "아쿠아슈즈",
+    "선케어",
+    "쿠팡 추천"
+   ],
+   "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+   "recommendedItems": [
+    {
+     "slot": "summer-01",
+     "order": 1,
+     "group": "장마",
+     "label": {
+      "ko": "장마 접이식 우산·우비",
+      "th": "ร่มพับและเสื้อกันฝนสำหรับฤดูฝน",
+      "en": "Foldable umbrella & raincoat"
+     },
+     "searchQuery": "장마 접이식 우산 자동",
+     "searchUrl": "https://www.coupang.com/np/search?q=%EC%9E%A5%EB%A7%88%20%EC%A0%91%EC%9D%B4%EC%8B%9D%20%EC%9A%B0%EC%82%B0%20%EC%9E%90%EB%8F%99",
+     "ctaLabel": {
+      "ko": "🛒 장마 우산·우비 쿠팡에서 보기",
+      "th": "🛒 ร่มและเสื้อกันฝนใน Coupang",
+      "en": "🛒 Umbrellas & raincoats on Coupang"
+     },
+     "checkTip": "자동 개폐 여부와 무게, 방수 처리, 우비는 사이즈를 확인한다.",
+     "coupang": {
+      "partner": "coupang",
+      "partnerId": "AF0827620",
+      "subId": "dpick-rank100",
+      "pageKey": null,
+      "itemId": null,
+      "affiliateUrl": null,
+      "affiliateUrlTemplate": "https://link.coupang.com/re/AFFSDP?lptag=AF0827620&pageKey={pageKey}&subId=dpick-rank100",
+      "status": "slot_pending_verified_product"
+     },
+     "verifiedAt": null
+    },
+    {
+     "slot": "summer-02",
+     "order": 2,
+     "group": "장마",
+     "label": {
+      "ko": "방수팩·방수 파우치",
+      "th": "กระเป๋ากันน้ำสำหรับมือถือ",
+      "en": "Waterproof pouch"
+     },
+     "searchQuery": "휴대폰 방수팩 지갑형",
+     "searchUrl": "https://www.coupang.com/np/search?q=%ED%9C%B4%EB%8C%80%ED%8F%B0%20%EB%B0%A9%EC%88%98%ED%8C%A9%20%EC%A7%80%EA%B0%91%ED%98%95",
+     "ctaLabel": {
+      "ko": "🛒 방수팩 쿠팡에서 보기",
+      "th": "🛒 กระเป๋ากันน้ำใน Coupang",
+      "en": "🛒 Waterproof pouches on Coupang"
+     },
+     "checkTip": "카메라 구멍 유무와 휴대폰 크기에 맞는지, 잠금 방식이 이중인지 확인한다.",
+     "coupang": {
+      "partner": "coupang",
+      "partnerId": "AF0827620",
+      "subId": "dpick-rank100",
+      "pageKey": null,
+      "itemId": null,
+      "affiliateUrl": null,
+      "affiliateUrlTemplate": "https://link.coupang.com/re/AFFSDP?lptag=AF0827620&pageKey={pageKey}&subId=dpick-rank100",
+      "status": "slot_pending_verified_product"
+     },
+     "verifiedAt": null
+    },
+    {
+     "slot": "summer-03",
+     "order": 3,
+     "group": "휴대용선풍기",
+     "label": {
+      "ko": "휴대용 선풍기",
+      "th": "พัดลมพกพา",
+      "en": "Portable fan"
+     },
+     "searchQuery": "휴대용 선풍기 무선 목걸이",
+     "searchUrl": "https://www.coupang.com/np/search?q=%ED%9C%B4%EB%8C%80%EC%9A%A9%20%EC%84%A0%ED%92%8D%EA%B8%B0%20%EB%AC%B4%EC%84%A0%20%EB%AA%A9%EA%B1%B8%EC%9D%B4",
+     "ctaLabel": {
+      "ko": "🛒 휴대용 선풍기 쿠팡에서 보기",
+      "th": "🛒 พัดลมพกพาใน Coupang",
+      "en": "🛒 Portable fans on Coupang"
+     },
+     "checkTip": "배터리 용량과 사용 시간, KC 안전확인 표기 여부, 무게를 확인한다.",
+     "coupang": {
+      "partner": "coupang",
+      "partnerId": "AF0827620",
+      "subId": "dpick-rank100",
+      "pageKey": null,
+      "itemId": null,
+      "affiliateUrl": null,
+      "affiliateUrlTemplate": "https://link.coupang.com/re/AFFSDP?lptag=AF0827620&pageKey={pageKey}&subId=dpick-rank100",
+      "status": "slot_pending_verified_product"
+     },
+     "verifiedAt": null
+    },
+    {
+     "slot": "summer-04",
+     "order": 4,
+     "group": "아쿠아슈즈",
+     "label": {
+      "ko": "아쿠아슈즈",
+      "th": "รองเท้าเล่นน้ำ (อควาชูส์)",
+      "en": "Aqua shoes"
+     },
+     "searchQuery": "아쿠아슈즈 남녀공용 물놀이",
+     "searchUrl": "https://www.coupang.com/np/search?q=%EC%95%84%EC%BF%A0%EC%95%84%EC%8A%88%EC%A6%88%20%EB%82%A8%EB%85%80%EA%B3%B5%EC%9A%A9%20%EB%AC%BC%EB%86%80%EC%9D%B4",
+     "ctaLabel": {
+      "ko": "🛒 아쿠아슈즈 쿠팡에서 보기",
+      "th": "🛒 รองเท้าเล่นน้ำใน Coupang",
+      "en": "🛒 Aqua shoes on Coupang"
+     },
+     "checkTip": "바닥 미끄럼 방지 패턴과 발에 맞는 사이즈, 배수 구조를 확인한다.",
+     "coupang": {
+      "partner": "coupang",
+      "partnerId": "AF0827620",
+      "subId": "dpick-rank100",
+      "pageKey": null,
+      "itemId": null,
+      "affiliateUrl": null,
+      "affiliateUrlTemplate": "https://link.coupang.com/re/AFFSDP?lptag=AF0827620&pageKey={pageKey}&subId=dpick-rank100",
+      "status": "slot_pending_verified_product"
+     },
+     "verifiedAt": null
+    },
+    {
+     "slot": "summer-05",
+     "order": 5,
+     "group": "선케어",
+     "label": {
+      "ko": "선크림·선스틱",
+      "th": "ครีมกันแดดและสติ๊กกันแดด",
+      "en": "Sunscreen & sun stick"
+     },
+     "searchQuery": "선크림 선스틱 SPF50",
+     "searchUrl": "https://www.coupang.com/np/search?q=%EC%84%A0%ED%81%AC%EB%A6%BC%20%EC%84%A0%EC%8A%A4%ED%8B%B1%20SPF50",
+     "ctaLabel": {
+      "ko": "🛒 선케어 제품 쿠팡에서 보기",
+      "th": "🛒 ผลิตภัณฑ์กันแดดใน Coupang",
+      "en": "🛒 Sun care on Coupang"
+     },
+     "checkTip": "SPF·PA 지수와 피부 타입, 워터프루프 여부, 휴대 가능한 용량을 확인한다.",
+     "coupang": {
+      "partner": "coupang",
+      "partnerId": "AF0827620",
+      "subId": "dpick-rank100",
+      "pageKey": null,
+      "itemId": null,
+      "affiliateUrl": null,
+      "affiliateUrlTemplate": "https://link.coupang.com/re/AFFSDP?lptag=AF0827620&pageKey={pageKey}&subId=dpick-rank100",
+      "status": "slot_pending_verified_product"
+     },
+     "verifiedAt": null
+    }
+   ],
+   "imageAlt": [
+    {
+     "ko": "장마철 창가에 세워 둔 접이식 우산과 방수팩, 휴대용 선풍기, 선크림",
+     "th": "ร่มพับ กระเป๋ากันน้ำ พัดลมพกพา และครีมกันแดดวางริมหน้าต่างช่วงฤดูฝน",
+     "en": "Foldable umbrella, waterproof pouch, portable fan and sunscreen by a rainy window"
+    },
+    {
+     "ko": "여름 바닷가에서 물놀이하는 발과 아쿠아슈즈, 옆에 선스틱",
+     "th": "เท้าที่สวมรองเท้าเล่นน้ำในทะเลฤดูร้อน ข้าง ๆ มีสติ๊กกันแดด",
+     "en": "Feet in aqua shoes at a summer beach beside a sun stick"
+    }
+   ],
+   "imagePrompt": [
+    "Photoreal editorial travel photograph, 16:9 landscape composition, diffused natural daylight on a rainy summer day. By a window streaked with raindrops: a compact folded umbrella with a wrist strap leaning against the sill, a translucent waterproof phone pouch, a small handheld portable fan, and a tube and stick of sunscreen arranged on a light wooden table. Humid green foliage blurred outside, fresh teal and white palette, realistic water droplets, shallow depth of field, shot on 35mm film look. No people, no readable text, no letters, no numbers, no logos, no brand names, no watermarks.",
+    "Photoreal editorial travel photograph, 16:9 landscape composition, bright natural summer sunlight on a calm beach shoreline. Close view of bare feet wearing simple dark aqua shoes stepping through shallow clear water, with a sun stick and folded towel resting on a rock nearby in the blurred foreground. Sparkling water, warm sand tones, realistic wet textures, shallow depth of field, shot on 35mm film look. No faces, no people in frame except legs and feet, no readable text, no letters, no numbers, no logos, no brand names, no watermarks."
+   ],
+   "images": [
+    {
+     "slot": "a",
+     "role": "hero",
+     "altIndex": 0,
+     "promptIndex": 0,
+     "cdnPath": "assets/img/dpick-seasons-packing-20261221-03a.webp",
+     "width": 1344,
+     "height": 756,
+     "format": "webp",
+     "status": "pending_generation"
+    },
+    {
+     "slot": "b",
+     "role": "detail",
+     "altIndex": 1,
+     "promptIndex": 1,
+     "cdnPath": "assets/img/dpick-seasons-packing-20261221-03b.webp",
+     "width": 1344,
+     "height": 756,
+     "format": "webp",
+     "status": "pending_generation"
+    }
+   ],
+   "aiImageNotice": "본 이미지는 이해를 돕기 위한 참고용 연출 이미지입니다.",
+   "imageStatus": "pending_generation",
+   "publishedAt": null
+  },
+  {
+   "id": "dpick-seasons-packing-20261221-04-autumn",
+   "order": 4,
+   "season": "autumn",
+   "seasonKo": "가을",
+   "kind": "guide",
+   "badge": "계절 패킹",
+   "slug": "korea-autumn-travel-packing-list",
+   "path": "/articles/korea-autumn-travel-packing-list",
+   "langs": [
+    "ko",
+    "th",
+    "en"
+   ],
+   "title": {
+    "ko": "한국 가을 여행 패킹 리스트 — 단풍산행, 보온병, 경량패딩",
+    "th": "เช็กลิสต์กระเป๋าเที่ยวเกาหลีฤดูใบไม้ร่วง — เดินป่าชมใบไม้แดง กระบอกน้ำเก็บความร้อน และเสื้อดาวน์ไลต์น้ำหนักเบา",
+    "en": "Korea Autumn Travel Packing List: Foliage Hikes, Insulated Bottle & Light Down Jacket"
+   },
+   "summary": {
+    "ko": "한국 가을은 단풍 산행과 선선한 도심 산책을 함께 즐기기 좋은 계절이다. 트레킹 스틱·등산 양말, 보온병, 경량패딩을 챙기면 아침저녁으로 쌀쌀한 산행길이 한결 든든하다.",
+    "th": "ฤดูใบไม้ร่วงของเกาหลีเหมาะกับการเดินป่าชมใบไม้แดงและเดินเล่นในเมืองที่อากาศเย็นสบาย ไม้เท้าเดินป่าและถุงเท้าสำหรับเดินเขา กระบอกน้ำเก็บความร้อน และเสื้อดาวน์ไลต์น้ำหนักเบา ช่วยให้การเดินเขาช่วงเช้าหรือเย็นซึ่งอากาศเย็นสบายขึ้นมาก",
+    "en": "Korean autumn is made for foliage hikes and cool city walks. Trekking poles, hiking socks, an insulated bottle and a light down jacket keep a chilly morning or evening on the trail comfortable."
+   },
+   "tags": [
+    "한국 가을 여행",
+    "가을 패킹 리스트",
+    "단풍산행",
+    "보온병",
+    "경량패딩",
+    "트레킹",
+    "쿠팡 추천"
+   ],
+   "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+   "recommendedItems": [
+    {
+     "slot": "autumn-01",
+     "order": 1,
+     "group": "단풍산행",
+     "label": {
+      "ko": "등산 트레킹 스틱",
+      "th": "ไม้เท้าเดินป่า",
+      "en": "Trekking poles"
+     },
+     "searchQuery": "등산 트레킹 스틱 경량 2개",
+     "searchUrl": "https://www.coupang.com/np/search?q=%EB%93%B1%EC%82%B0%20%ED%8A%B8%EB%A0%88%ED%82%B9%20%EC%8A%A4%ED%8B%B1%20%EA%B2%BD%EB%9F%89%202%EA%B0%9C",
+     "ctaLabel": {
+      "ko": "🛒 트레킹 스틱 쿠팡에서 보기",
+      "th": "🛒 ไม้เท้าเดินป่าใน Coupang",
+      "en": "🛒 Trekking poles on Coupang"
+     },
+     "checkTip": "길이 조절 범위와 잠금 방식, 무게, 2개 구성 여부를 확인한다.",
+     "coupang": {
+      "partner": "coupang",
+      "partnerId": "AF0827620",
+      "subId": "dpick-rank100",
+      "pageKey": null,
+      "itemId": null,
+      "affiliateUrl": null,
+      "affiliateUrlTemplate": "https://link.coupang.com/re/AFFSDP?lptag=AF0827620&pageKey={pageKey}&subId=dpick-rank100",
+      "status": "slot_pending_verified_product"
+     },
+     "verifiedAt": null
+    },
+    {
+     "slot": "autumn-02",
+     "order": 2,
+     "group": "단풍산행",
+     "label": {
+      "ko": "등산 양말",
+      "th": "ถุงเท้าสำหรับเดินป่า",
+      "en": "Hiking socks"
+     },
+     "searchQuery": "등산 양말 쿠션 중목",
+     "searchUrl": "https://www.coupang.com/np/search?q=%EB%93%B1%EC%82%B0%20%EC%96%91%EB%A7%90%20%EC%BF%A0%EC%85%98%20%EC%A4%91%EB%AA%A9",
+     "ctaLabel": {
+      "ko": "🛒 등산 양말 쿠팡에서 보기",
+      "th": "🛒 ถุงเท้าเดินป่าใน Coupang",
+      "en": "🛒 Hiking socks on Coupang"
+     },
+     "checkTip": "쿠션 위치와 발목 높이, 소재(울·합성섬유)를 확인한다.",
+     "coupang": {
+      "partner": "coupang",
+      "partnerId": "AF0827620",
+      "subId": "dpick-rank100",
+      "pageKey": null,
+      "itemId": null,
+      "affiliateUrl": null,
+      "affiliateUrlTemplate": "https://link.coupang.com/re/AFFSDP?lptag=AF0827620&pageKey={pageKey}&subId=dpick-rank100",
+      "status": "slot_pending_verified_product"
+     },
+     "verifiedAt": null
+    },
+    {
+     "slot": "autumn-03",
+     "order": 3,
+     "group": "보온병",
+     "label": {
+      "ko": "진공 보온병",
+      "th": "กระบอกน้ำเก็บความร้อนแบบสุญญากาศ",
+      "en": "Vacuum insulated bottle"
+     },
+     "searchQuery": "진공 보온병 대용량",
+     "searchUrl": "https://www.coupang.com/np/search?q=%EC%A7%84%EA%B3%B5%20%EB%B3%B4%EC%98%A8%EB%B3%91%20%EB%8C%80%EC%9A%A9%EB%9F%89",
+     "ctaLabel": {
+      "ko": "🛒 보온병 쿠팡에서 보기",
+      "th": "🛒 กระบอกน้ำเก็บความร้อนใน Coupang",
+      "en": "🛒 Insulated bottles on Coupang"
+     },
+     "checkTip": "보온·보냉 지속 시간과 용량, 입구 넓이, 밀폐 구조를 확인한다.",
+     "coupang": {
+      "partner": "coupang",
+      "partnerId": "AF0827620",
+      "subId": "dpick-rank100",
+      "pageKey": null,
+      "itemId": null,
+      "affiliateUrl": null,
+      "affiliateUrlTemplate": "https://link.coupang.com/re/AFFSDP?lptag=AF0827620&pageKey={pageKey}&subId=dpick-rank100",
+      "status": "slot_pending_verified_product"
+     },
+     "verifiedAt": null
+    },
+    {
+     "slot": "autumn-04",
+     "order": 4,
+     "group": "경량패딩",
+     "label": {
+      "ko": "경량패딩",
+      "th": "เสื้อดาวน์ไลต์น้ำหนักเบา",
+      "en": "Light down jacket"
+     },
+     "searchQuery": "경량패딩 남녀공용",
+     "searchUrl": "https://www.coupang.com/np/search?q=%EA%B2%BD%EB%9F%89%ED%8C%A8%EB%94%A9%20%EB%82%A8%EB%85%80%EA%B3%B5%EC%9A%A9",
+     "ctaLabel": {
+      "ko": "🛒 경량패딩 쿠팡에서 보기",
+      "th": "🛒 เสื้อดาวน์ไลต์ใน Coupang",
+      "en": "🛒 Light down jackets on Coupang"
+     },
+     "checkTip": "충전재 표기와 무게, 접어 넣었을 때의 크기, 사이즈를 확인한다.",
+     "coupang": {
+      "partner": "coupang",
+      "partnerId": "AF0827620",
+      "subId": "dpick-rank100",
+      "pageKey": null,
+      "itemId": null,
+      "affiliateUrl": null,
+      "affiliateUrlTemplate": "https://link.coupang.com/re/AFFSDP?lptag=AF0827620&pageKey={pageKey}&subId=dpick-rank100",
+      "status": "slot_pending_verified_product"
+     },
+     "verifiedAt": null
+    }
+   ],
+   "imageAlt": [
+    {
+     "ko": "단풍 든 산길 벤치에 놓인 트레킹 스틱, 보온병, 경량패딩, 등산 양말",
+     "th": "ไม้เท้าเดินป่า กระบอกน้ำเก็บความร้อน เสื้อดาวน์ไลต์ และถุงเท้าบนม้านั่งริมทางเดินป่าที่ใบไม้เปลี่ยนสี",
+     "en": "Trekking poles, insulated bottle, light down jacket and hiking socks on an autumn trail bench"
+    },
+    {
+     "ko": "가을 숲길을 오르는 등산객의 발과 트레킹 스틱, 손에 든 보온병",
+     "th": "เท้าของนักเดินป่าพร้อมไม้เท้าเดินป่าและกระบอกน้ำเก็บความร้อนบนเส้นทางป่าใบไม้ร่วง",
+     "en": "Hiker's feet with trekking poles and an insulated bottle on a fallen-leaf forest trail"
+    }
+   ],
+   "imagePrompt": [
+    "Photoreal editorial travel photograph, 16:9 landscape composition, golden natural autumn afternoon light filtering through maple trees. On a rustic wooden bench beside a mountain trail: a pair of lightweight trekking poles, a matte vacuum insulated bottle, a folded light down jacket and a pair of hiking socks. Fallen red and orange maple leaves on the bench and ground, warm amber palette, realistic textures, shallow depth of field, shot on 35mm film look. No people, no readable text, no letters, no numbers, no logos, no brand names, no watermarks.",
+    "Photoreal editorial travel photograph, 16:9 landscape composition, soft natural autumn sunlight in a mountainside forest. Low-angle view of a hiker's legs in outdoor trousers and hiking boots walking along a trail covered with red and yellow leaves, one hand holding a pair of trekking poles and a small insulated bottle. Misty mountain valley blurred in the background, warm earthy palette, realistic textures, shallow depth of field, shot on 35mm film look. No face visible, no people in frame except legs and hand, no readable text, no letters, no numbers, no logos, no brand names, no watermarks."
+   ],
+   "images": [
+    {
+     "slot": "a",
+     "role": "hero",
+     "altIndex": 0,
+     "promptIndex": 0,
+     "cdnPath": "assets/img/dpick-seasons-packing-20261221-04a.webp",
+     "width": 1344,
+     "height": 756,
+     "format": "webp",
+     "status": "pending_generation"
+    },
+    {
+     "slot": "b",
+     "role": "detail",
+     "altIndex": 1,
+     "promptIndex": 1,
+     "cdnPath": "assets/img/dpick-seasons-packing-20261221-04b.webp",
+     "width": 1344,
+     "height": 756,
+     "format": "webp",
+     "status": "pending_generation"
+    }
+   ],
+   "aiImageNotice": "본 이미지는 이해를 돕기 위한 참고용 연출 이미지입니다.",
+   "imageStatus": "pending_generation",
+   "publishedAt": null
+  }
+ ]
+}
