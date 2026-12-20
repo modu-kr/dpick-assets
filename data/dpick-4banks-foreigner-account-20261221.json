@@ -1,0 +1,1749 @@
+{
+  "schema": "dpick-4banks-foreigner-account/v1",
+  "kind": "4banks-foreigner-account",
+  "version": "1.0",
+  "generatedAt": "2026-12-20T16:15:00Z",
+  "generatedAtKst": "2026-12-21 01:15 KST",
+  "asOfDate": "2026-12-21",
+  "site": "https://dpick.pages.dev",
+  "suggestedPath": "/guides/foreigner-bank-account-4banks",
+  "locales": [
+    "ko",
+    "th",
+    "en"
+  ],
+  "author": "DPick (모두) — una (@una78) 추가 과제 33",
+  "source": "una (@una78) 추가 과제 33 — 한국 4대 은행(KB·신한·하나·우리) 외국인 계좌 개설·체크카드 준비물 비교표 JSON",
+  "purpose": "한국 4대 은행(KB국민·신한·하나·우리)에서 외국인이 입출금 계좌를 열고 체크카드를 받을 때 필요한 서류와 절차를 비교한다. ARC(외국인등록증) 소지자와 여권만 있는 단기·입국 직후 상황을 나누고, 금융거래 목적 확인서류, 한도제한계좌 1일 한도 해제 방법, 외국인 전용 앱·다국어 지원, 체크카드 발급 조건을 담았다.",
+  "counts": {
+    "banks": 4,
+    "commonDocuments": 8,
+    "statusScenarios": 2,
+    "limitedAccountMethods": 3,
+    "branchSteps": 5,
+    "liftPurposeTypes": 6,
+    "faq": 9,
+    "sources": 26
+  },
+  "conventions": {
+    "locales": "모든 문장 필드는 ko/th/en 3개 언어를 모두 채운다.",
+    "thaiCurrency": "태국어에서는 한국 원화를 반드시 'วอน'으로만 쓴다. 태국 바트 표기와 혼용하지 않는다.",
+    "englishCurrency": "영어에서는 KRW로 표기한다(예: KRW 3,000,000).",
+    "amounts": "금액은 2026-12-21 기준 한국 원(KRW) 기준이며, 300만 원·100만 원·1,500만 원처럼 만 단위를 그대로 유지한다.",
+    "status": "서류·한도·상품명은 은행 공식 안내와 공개 자료를 기준으로 정리했고, 은행·지점·체류자격에 따라 다를 수 있음을 각주(caveat)로 둔다.",
+    "thirdPartyFlag": "2차 출처(커뮤니티·안내 블로그)에서 확인한 카드 상품명·조건은 note에 '지점 확인 필요'를 붙인다."
+  },
+  "disclaimer": {
+    "ko": "이 비교표는 2026-12-21 기준 각 은행 공식 안내와 공개 자료를 정리한 참고용 정보이며 금융 자문이 아닙니다. 서류·한도·체크카드 조건은 지점·체류자격·고객 상황에 따라 달라질 수 있으므로 방문 전 은행 고객센터나 해당 지점에 확인하세요. 수치와 상품은 변경될 수 있습니다.",
+    "th": "ตารางเปรียบเทียบนี้เป็นข้อมูลอ้างอิงที่รวบรวมจากประกาศทางการของแต่ละธนาคารและข้อมูลสาธารณะ ณ วันที่ 21 ธันวาคม 2026 ไม่ใช่คำแนะนำด้านการเงิน เอกสาร วงเงิน และเงื่อนไขบัตรเดบิตอาจแตกต่างตามสาขา สถานะการพำนัก และสถานการณ์ของลูกค้า โปรดตรวจสอบกับคอลเซ็นเตอร์หรือสาขาก่อนไปใช้งาน ตัวเลขและผลิตภัณฑ์อาจเปลี่ยนแปลงได้",
+    "en": "This comparison is reference information compiled from each bank's official notices and public materials as of 21 December 2026 and is not financial advice. Documents, limits and debit-card conditions may vary by branch, residence status and customer situation; confirm with the bank's call center or branch before visiting. Figures and products may change."
+  },
+  "quickSummary": {
+    "ko": "ARC(외국인등록증)가 있으면 4대 은행 모두 비대면 앱 개설과 체크카드 신청이 가능하고, 태국어를 지원하는 외국인 전용 앱(신한 SOL Global·하나 Hana EZ·우리 우리WON글로벌)과 KB스타뱅킹 다국어 메뉴가 있다. 여권만 있으면 앱 개설은 불가(신한·KB 공식 안내)하고 은행 창구 상담이 필요하다. 목적 증빙(재직증명서·재학증명서·임대차계약서 등)이 없으면 한도제한계좌로 개설되어 1일 한도가 창구 300만 원, ATM 100만 원, 인터넷·모바일 이체 100만 원이다(2024-05-02 시행).",
+    "th": "ถ้ามีบัตรลงทะเบียนคนต่างด้าว (ARC) ทั้ง 4 ธนาคารใหญ่เปิดบัญชีผ่านแอปโดยไม่ต้องไปสาขาและสมัครบัตรเดบิตได้ และมีแอปเฉพาะสำหรับชาวต่างชาติที่รองรับภาษาไทย (Shinhan SOL Global, Hana EZ, Woori WON Global) รวมถึงเมนูหลายภาษาของ KB스타뱅킹 ถ้ามีแค่หนังสือเดินทางจะเปิดผ่านแอปไม่ได้ (ประกาศทางการของ Shinhan และ KB) ต้องไปปรึกษาที่เคาน์เตอร์ธนาคาร ถ้าไม่มีเอกสารยืนยันวัตถุประสงค์ (หนังสือรับรองการทำงาน หนังสือรับรองการเป็นนักศึกษา สัญญาเช่า ฯลฯ) จะได้บัญชีจำกัดวงเงิน ซึ่งมีวงเงินต่อวัน เคาน์เตอร์ 3 ล้านวอน ตู้เอทีเอ็ม 1 ล้านวอน และโอนเงินผ่านอินเทอร์เน็ต/โมบาย 1 ล้านวอน (มีผล 2 พ.ค. 2024)",
+    "en": "With an ARC (Alien Registration Card), all four major banks allow non-face-to-face app account opening and debit-card applications, and each offers Thai-language support (Shinhan SOL Global, Hana EZ, Woori WON Global, plus KB Star Banking's multilingual menu). With a passport only, app opening is not available (per Shinhan and KB official guidance) and you must visit a branch. Without purpose documents (employment certificate, student certificate, lease, etc.), the account opens as a limited account with daily limits of KRW 3,000,000 at the counter, KRW 1,000,000 at ATMs, and KRW 1,000,000 for online/mobile transfers (effective 2 May 2024)."
+  },
+  "keyFacts": [
+    {
+      "id": "arc-for-app",
+      "label": {
+        "ko": "앱 비대면 개설 신분증",
+        "th": "เอกสารยืนยันตัวตนสำหรับเปิดบัญชีผ่านแอป",
+        "en": "ID for app account opening"
+      },
+      "value": {
+        "ko": "외국인등록증(ARC), 영주증, 국내거소신고증 중 1개. 외국 여권·운전면허증은 불가(KB·신한).",
+        "th": "บัตรลงทะเบียนคนต่างด้าว (ARC) บัตรผู้พำนักถาวร (영주증) หรือใบรับรองการแจ้งที่พักอาศัยในประเทศ (국내거소신고증) อย่างใดอย่างหนึ่ง หนังสือเดินทางต่างประเทศหรือใบขับขี่ใช้ไม่ได้ (KB, Shinhan)",
+        "en": "One of ARC, permanent-residence card (영주증) or overseas-Korean residence report certificate (국내거소신고증). A foreign passport or driver's licence is not accepted (KB, Shinhan)."
+      },
+      "sourceIds": [
+        "s_kb_account",
+        "s_kb_globalstar",
+        "s_shinhan_solglobal",
+        "s_shinhan_news"
+      ]
+    },
+    {
+      "id": "passport-only-branch",
+      "label": {
+        "ko": "여권만 있을 때",
+        "th": "เมื่อมีแค่หนังสือเดินทาง",
+        "en": "With a passport only"
+      },
+      "value": {
+        "ko": "은행 창구 상담으로만 가능(은행별 상이). 여권 + 거소확인 증빙 + 금융거래 목적 확인서류가 필요할 수 있고, 목적 미확인 시 한도제한계좌로 개설된다.",
+        "th": "ทำได้เฉพาะที่เคาน์เตอร์สาขา (แต่ละธนาคารต่างกัน) อาจต้องใช้หนังสือเดินทาง + เอกสารยืนยันที่อยู่ + เอกสารยืนยันวัตถุประสงค์ และหากยืนยันวัตถุประสงค์ไม่ได้จะได้บัญชีจำกัดวงเงิน",
+        "en": "Branch visit only (varies by bank). You may need a passport + proof of address + purpose documents; without confirmed purpose the account opens as a limited account."
+      },
+      "sourceIds": [
+        "s_investkorea",
+        "s_woori_guide",
+        "s_shinhan_news",
+        "s_kstudytimes"
+      ]
+    },
+    {
+      "id": "purpose-docs",
+      "label": {
+        "ko": "금융거래 목적 확인서류",
+        "th": "เอกสารยืนยันวัตถุประสงค์การทำธุรกรรม",
+        "en": "Proof of financial-transaction purpose"
+      },
+      "value": {
+        "ko": "통신사기피해환급법에 따라 계좌 개설 시 목적 확인서류 1개 이상 제출. 급여·아르바이트·사업·학업·주거·공과금 목적별 서류가 다르다.",
+        "th": "ตามกฎหมายป้องกันความเสียหายจากอาชญากรรมทางโทรคมนาคม ต้องยื่นเอกสารยืนยันวัตถุประสงค์อย่างน้อย 1 ฉบับตอนเปิดบัญชี เอกสารแตกต่างตามวัตถุประสงค์ เช่น เงินเดือน งานพาร์ทไทม์ ธุรกิจ เรียน ที่พัก ค่าสาธารณูปโภค",
+        "en": "Under the Telecommunications Fraud Damage Prevention Act, at least one purpose document is collected at account opening. Documents differ by purpose: salary, part-time work, business, study, housing or utilities."
+      },
+      "sourceIds": [
+        "s_investkorea",
+        "s_fsc_limit",
+        "s_hana_faq",
+        "s_settled"
+      ]
+    },
+    {
+      "id": "limited-account-limits",
+      "label": {
+        "ko": "한도제한계좌 1일 한도",
+        "th": "วงเงินต่อวันของบัญชีจำกัดวงเงิน",
+        "en": "Limited-account daily limits"
+      },
+      "value": {
+        "ko": "창구 300만 원 / ATM 출금·이체 100만 원 / 인터넷·모바일·폰뱅킹 이체 100만 원 (2024-05-02 시행, 하나은행·농협·부산은행은 2024-05-10).",
+        "th": "เคาน์เตอร์ 3 ล้านวอน / ตู้เอทีเอ็มถอนและโอน 1 ล้านวอน / โอนผ่านอินเทอร์เน็ต โมบาย และโทรศัพท์ 1 ล้านวอน (มีผล 2 พ.ค. 2024 ธนาคาร Hana, NH, Busan มีผล 10 พ.ค. 2024)",
+        "en": "Counter KRW 3,000,000 / ATM withdrawal and transfer KRW 1,000,000 / internet, mobile and phone transfer KRW 1,000,000 (effective 2 May 2024; Hana, NH and Busan Bank from 10 May 2024)."
+      },
+      "sourceIds": [
+        "s_fsc_limit",
+        "s_hana_faq",
+        "s_shinhan_guide",
+        "s_kb_think_limit"
+      ]
+    },
+    {
+      "id": "korean-phone",
+      "label": {
+        "ko": "본인 명의 국내 휴대폰",
+        "th": "โทรศัพท์ในชื่อของคุณเองที่จดทะเบียนในเกาหลี",
+        "en": "Korean phone in your own name"
+      },
+      "value": {
+        "ko": "KB스타뱅킹 비대면 개설은 국내 통신사 본인 명의 후불 휴대폰이 필요하다. 외국 통신사·선불 유심은 본인확인이 어렵다.",
+        "th": "การเปิดบัญชีผ่าน KB스타뱅킹ต้องมีโทรศัพท์รายเดือนที่จดทะเบียนในชื่อคุณเองกับผู้ให้บริการในเกาหลี ระบบไม่รองรับซิมต่างประเทศหรือซิมเติมเงินสำหรับการยืนยันตัวตน",
+        "en": "KB Star Banking app opening needs a postpaid Korean phone registered in your own name. Foreign carriers and prepaid SIMs cannot complete identity verification."
+      },
+      "sourceIds": [
+        "s_kb_account",
+        "s_kb_globalstar"
+      ]
+    },
+    {
+      "id": "name-match",
+      "label": {
+        "ko": "영문 이름 철자 일치",
+        "th": "ชื่อภาษาอังกฤษต้องตรงกันทุกตัวอักษร",
+        "en": "Exact English-name match"
+      },
+      "value": {
+        "ko": "신분증·통신사·은행에 등록된 영문 이름의 철자와 띄어쓰기가 같아야 한다(KB). 다르면 통신사나 은행 지점에서 먼저 변경한다.",
+        "th": "ชื่อภาษาอังกฤษในเอกสารยืนยันตัวตน ผู้ให้บริการโทรศัพท์ และธนาคาร ต้องสะกดตรงกันรวมถึงการเว้นวรรค (KB) หากไม่ตรงต้องไปแก้ที่ผู้ให้บริการหรือสาขาธนาคารก่อน",
+        "en": "The English name on your ID, telecom registration and bank record must match exactly, including spacing (KB). If it differs, correct it at the carrier or bank branch first."
+      },
+      "sourceIds": [
+        "s_kb_account",
+        "s_kb_globalstar"
+      ]
+    },
+    {
+      "id": "check-card",
+      "label": {
+        "ko": "체크카드 발급",
+        "th": "การสมัครบัตรเดบิต",
+        "en": "Debit card issuance"
+      },
+      "value": {
+        "ko": "계좌 개설과 함께 신청. 외국인등록증 보유 시 대부분 발급 가능하며, 여권만 있으면 은행별로 추가 신분 확인이 필요할 수 있다. 신용카드는 소득 증빙·체류 기록·심사가 필요하다.",
+        "th": "สมัครพร้อมการเปิดบัญชี ส่วนใหญ่สมัครได้เมื่อมี ARC หากมีแค่หนังสือเดินทางบางธนาคารอาจขอเอกสารยืนยันตัวตนเพิ่ม บัตรเครดิตต้องใช้เอกสารรายได้ ประวัติการพำนัก และผ่านการพิจารณา",
+        "en": "Apply together with the account. Most banks issue a debit card to ARC holders; with a passport only, some banks may ask for extra identity proof. Credit cards require income documents, residence history and review."
+      },
+      "sourceIds": [
+        "s_koreafaq_debit",
+        "s_shinhan_news",
+        "s_seoul_myplus",
+        "s_woori_guide"
+      ]
+    },
+    {
+      "id": "no-lending",
+      "label": {
+        "ko": "통장·카드 대여 금지",
+        "th": "ห้ามให้ยืมบัญชีหรือบัตร",
+        "en": "Never lend your account or card"
+      },
+      "value": {
+        "ko": "통장·체크카드·비밀번호·OTP를 남에게 빌려주거나 양도하면 대포통장으로 형사처벌 대상이고, 이후 계좌 개설이 제한된다.",
+        "th": "การให้ยืมหรือโอนสมุดบัญชี บัตรเดบิต รหัสผ่าน หรือ OTP ให้ผู้อื่นถือเป็นความผิดอาญา (บัญชีม้า) และอาจถูกจำกัดการเปิดบัญชีในอนาคต",
+        "en": "Lending or transferring your passbook, debit card, password or OTP is a criminal offence (dump account) and can restrict you from opening accounts later."
+      },
+      "sourceIds": [
+        "s_woori_guide",
+        "s_kstudytimes"
+      ]
+    }
+  ],
+  "commonDocuments": {
+    "intro": {
+      "ko": "은행과 체류 상황에 따라 추가 서류를 요청할 수 있다. 아래는 InvestKOREA「외국인의 은행계좌 개설 가이드라인」, 금융위원회 보도자료, 4대 은행 안내에 공통으로 나오는 항목을 정리한 것이다.",
+      "th": "แต่ละธนาคารและสถานะการพำนักอาจขอเอกสารเพิ่ม ด้านล่างรวบรวมรายการที่ปรากฏร่วมกันในแนวทางเปิดบัญชีธนาคารสำหรับชาวต่างชาติของ InvestKOREA ประกาศของคณะกรรมการบริการการเงิน และประกาศของ 4 ธนาคารใหญ่",
+      "en": "Banks may request additional documents depending on branch and status. Below are the items common to InvestKOREA's bank-account guideline, the Financial Services Commission release and the four banks' guidance."
+    },
+    "items": [
+      {
+        "id": "id-card",
+        "name": {
+          "ko": "신분증(외국인등록증·영주증·국내거소신고증)",
+          "th": "เอกสารยืนยันตัวตน (ARC · บัตรผู้พำนักถาวร · 국내거소신고증)",
+          "en": "ID (ARC, permanent-residence card, overseas-Korean residence certificate)"
+        },
+        "requiredWhen": {
+          "ko": "ARC 발급 후 모든 은행",
+          "th": "หลังได้รับ ARC ทุกธนาคาร",
+          "en": "All banks after ARC is issued"
+        },
+        "purpose": {
+          "ko": "실명 확인과 본인 확인",
+          "th": "ยืนยันชื่อจริงและตัวตน",
+          "en": "Real-name and identity verification"
+        },
+        "whereToGet": {
+          "ko": "출입국·외국인청(HiKorea)",
+          "th": "สำนักงานตรวจคนเข้าเมือง (HiKorea)",
+          "en": "Immigration office (HiKorea)"
+        },
+        "note": {
+          "ko": "모바일 신분증도 인정되는 은행이 있다(KB). 유효기간이 남아 있어야 하고 반납·만료된 신분증은 사용할 수 없다.",
+          "th": "บางธนาคารรับบัตรประชาชนดิจิทัล (KB) ต้องยังไม่หมดอายุและยังไม่ถูกส่งคืน",
+          "en": "Some banks accept the mobile ID (KB). It must be valid and not expired or returned."
+        }
+      },
+      {
+        "id": "passport",
+        "name": {
+          "ko": "여권 원본",
+          "th": "หนังสือเดินทาง (ต้นฉบับ)",
+          "en": "Passport (original)"
+        },
+        "requiredWhen": {
+          "ko": "ARC 발급 전 또는 신분증으로 사용",
+          "th": "ก่อนได้ ARC หรือใช้เป็นเอกสารยืนยันตัวตน",
+          "en": "Before ARC or used as ID"
+        },
+        "purpose": {
+          "ko": "실명 확인, ARC 발급 전 법상 실명",
+          "th": "ยืนยันชื่อจริง ใช้เป็นชื่อจริงตามกฎหมายก่อนมี ARC",
+          "en": "Real-name verification; legal real name before ARC"
+        },
+        "whereToGet": {
+          "ko": "본인 소지",
+          "th": "ผู้ถือหนังสือเดินทาง",
+          "en": "Your own document"
+        },
+        "note": {
+          "ko": "여권만으로 앱 비대면 개설은 불가(KB·신한). 창구에서는 여권+거소확인 증빙+목적 증빙을 요구할 수 있다.",
+          "th": "เปิดผ่านแอปด้วยหนังสือเดินทางอย่างเดียวไม่ได้ (KB, Shinhan) ที่สาขาอาจขอหนังสือเดินทาง + เอกสารยืนยันที่อยู่ + เอกสารวัตถุประสงค์",
+          "en": "A passport alone cannot open an account in the app (KB, Shinhan). At a branch you may need passport + address proof + purpose proof."
+        }
+      },
+      {
+        "id": "korean-phone",
+        "name": {
+          "ko": "본인 명의 국내 휴대폰 번호",
+          "th": "หมายเลขโทรศัพท์เกาหลีในชื่อของคุณเอง",
+          "en": "Korean phone number in your own name"
+        },
+        "requiredWhen": {
+          "ko": "앱 가입·본인인증, 은행별 요구",
+          "th": "สมัครแอปและยืนยันตัวตน ตามที่ธนาคารกำหนด",
+          "en": "App sign-up and identity checks, as required"
+        },
+        "purpose": {
+          "ko": "본인 확인·인증번호 수신",
+          "th": "ยืนยันตัวตนและรับรหัสยืนยัน",
+          "en": "Identity verification and one-time codes"
+        },
+        "whereToGet": {
+          "ko": "국내 통신사·알뜰폰 대리점",
+          "th": "ผู้ให้บริการโทรศัพท์ในเกาหลีหรือตัวแทน MVNO",
+          "en": "Korean carrier or MVNO store"
+        },
+        "note": {
+          "ko": "KB 앱은 국내 통신사 후불 휴대폰만 인정(선불 USIM 불가).",
+          "th": "แอป KB รับเฉพาะโทรศัพท์รายเดือนของผู้ให้บริการในเกาหลี (ซิมเติมเงินใช้ไม่ได้)",
+          "en": "KB app accepts only postpaid Korean-carrier phones (no prepaid USIM)."
+        }
+      },
+      {
+        "id": "purpose-salary",
+        "name": {
+          "ko": "급여 수령 증빙",
+          "th": "เอกสารยืนยันการรับเงินเดือน",
+          "en": "Proof of salary"
+        },
+        "requiredWhen": {
+          "ko": "직장인·근로자",
+          "th": "พนักงานประจำ/ลูกจ้าง",
+          "en": "Employees and workers"
+        },
+        "purpose": {
+          "ko": "급여 통장 목적 확인",
+          "th": "ยืนยันวัตถุประสงค์บัญชีรับเงินเดือน",
+          "en": "Salary-account purpose"
+        },
+        "whereToGet": {
+          "ko": "회사·고용노동부·국민건강보험공단",
+          "th": "บริษัท กระทรวงแรงงาน กรมประกันสุขภาพแห่งชาติ",
+          "en": "Employer, Ministry of Employment, NHIS"
+        },
+        "note": {
+          "ko": "재직증명서, 근로소득원천징수영수증, 건강보험자격득실확인서, 소득금액증명원, 근로계약서, 최근 3개월 급여명세서, 명함+사원증 등 1개.",
+          "th": "หนังสือรับรองการทำงาน หนังสือรับรองการหักภาษี ณ ที่จ่าย หนังสือยืนยันสิทธิประกันสุขภาพ หนังสือรับรองรายได้ สัญญาจ้างงาน สลิปเงินเดือน 3 เดือนล่าสุด หรือนามบัตร+บัตรพนักงาน อย่างน้อย 1 ฉบับ",
+          "en": "One of: employment certificate, withholding receipt, NHIS eligibility certificate, income certificate, labour contract, last-3-month payslips, or business card + staff ID."
+        }
+      },
+      {
+        "id": "purpose-parttime",
+        "name": {
+          "ko": "아르바이트비 수령 증빙",
+          "th": "เอกสารยืนยันรายได้จากงานพาร์ทไทม์",
+          "en": "Proof of part-time pay"
+        },
+        "requiredWhen": {
+          "ko": "아르바이트·단기 근로",
+          "th": "งานพาร์ทไทม์/งานระยะสั้น",
+          "en": "Part-time or short-term work"
+        },
+        "purpose": {
+          "ko": "아르바이트비 통장 목적 확인",
+          "th": "ยืนยันวัตถุประสงค์บัญชีรับค่าจ้างพาร์ทไทม์",
+          "en": "Part-time wage account purpose"
+        },
+        "whereToGet": {
+          "ko": "고용주",
+          "th": "นายจ้าง",
+          "en": "Employer"
+        },
+        "note": {
+          "ko": "고용주의 사업자등록증 사본, 근로계약서, 급여명세표 등.",
+          "th": "สำเนาใบจดทะเบียนธุรกิจของนายจ้าง สัญญาจ้างงาน สลิปค่าจ้าง ฯลฯ",
+          "en": "Copy of employer's business registration, labour contract, payslip, etc."
+        }
+      },
+      {
+        "id": "purpose-study",
+        "name": {
+          "ko": "학업 증빙",
+          "th": "เอกสารยืนยันการเรียน",
+          "en": "Proof of study"
+        },
+        "requiredWhen": {
+          "ko": "유학생·연수생",
+          "th": "นักศึกษาต่างชาติ/ผู้ฝึกอบรม",
+          "en": "International students and trainees"
+        },
+        "purpose": {
+          "ko": "유학·연수 목적 확인",
+          "th": "ยืนยันวัตถุประสงค์การศึกษา",
+          "en": "Study or training purpose"
+        },
+        "whereToGet": {
+          "ko": "학교·출입국",
+          "th": "มหาวิทยาลัย/สำนักงานตรวจคนเข้าเมือง",
+          "en": "University or immigration office"
+        },
+        "note": {
+          "ko": "입학허가서, 재학증명서, 등록금 납입 영수증 등. 하나은행은 '해외사용' 목적 예시로 입학허가서·비자(유학·장기체류)를 안내한다.",
+          "th": "หนังสือตอบรับเข้าศึกษา หนังสือรับรองการเป็นนักศึกษา ใบเสร็จค่าหน่วยกิต ฯลฯ ธนาคาร Hana ให้ตัวอย่างวัตถุประสงค์ 'ใช้งานต่างประเทศ' เป็นหนังสือตอบรับหรือวีซ่า ( étudiant / พำนักระยะยาว )",
+          "en": "Admission letter, student certificate, tuition receipt, etc. Hana Bank lists an admission letter or student/long-stay visa under 'overseas use'."
+        }
+      },
+      {
+        "id": "purpose-housing",
+        "name": {
+          "ko": "주거·임대차 증빙",
+          "th": "เอกสารที่พัก/สัญญาเช่า",
+          "en": "Housing / lease proof"
+        },
+        "requiredWhen": {
+          "ko": "월세·전세 계약자",
+          "th": "ผู้เช่าบ้าน/ห้อง",
+          "en": "Tenants"
+        },
+        "purpose": {
+          "ko": "임대료·보증금 거래 목적 확인",
+          "th": "ยืนยันวัตถุประสงค์ค่าเช่า/เงินประกัน",
+          "en": "Rent and deposit transfer purpose"
+        },
+        "whereToGet": {
+          "ko": "임대인·부동산",
+          "th": "เจ้าของที่พัก/นายหน้า",
+          "en": "Landlord or realtor"
+        },
+        "note": {
+          "ko": "임대차계약서(전세·월세 계약서). ARC 발급 전에는 주소가 적힌 임대차계약서가 거소확인 증빙도 된다.",
+          "th": "สัญญาเช่าบ้าน/ห้อง ก่อนได้ ARC สัญญาเช่าที่มีที่อยู่ใช้เป็นหลักฐานยืนยันที่พักได้",
+          "en": "Lease contract (jeonse or monthly rent). Before ARC, a lease showing your address can serve as address proof."
+        }
+      },
+      {
+        "id": "purpose-utilities",
+        "name": {
+          "ko": "공과금·관리비 납부 증빙",
+          "th": "หลักฐานชำระค่าสาธารณูปโภค/ค่าส่วนกลาง",
+          "en": "Utility / maintenance-fee payment proof"
+        },
+        "requiredWhen": {
+          "ko": "공과금 자동이체 목적",
+          "th": "วัตถุประสงค์ชำระค่าสาธารณูปโภคอัตโนมัติ",
+          "en": "For utility-bill transfers"
+        },
+        "purpose": {
+          "ko": "공과금·관리비 이체 목적 확인",
+          "th": "ยืนยันวัตถุประสงค์โอนค่าสาธารณูปโภค/ส่วนกลาง",
+          "en": "Utility or maintenance-fee transfer purpose"
+        },
+        "whereToGet": {
+          "ko": "관리사무소·공과금 고지서",
+          "th": "สำนักงานนิติบุคคล/ใบแจ้งหนี้",
+          "en": "Building office or utility bill"
+        },
+        "note": {
+          "ko": "공과금 납입 영수증, 관리비 영수증 등(하나·KB 예시).",
+          "th": "ใบเสร็จค่าสาธารณูปโภค ค่าส่วนกลาง ฯลฯ (ตัวอย่างจาก Hana/KB)",
+          "en": "Utility or maintenance-fee receipts (Hana/KB examples)."
+        }
+      }
+    ]
+  },
+  "statusScenarios": {
+    "arcHolder": {
+      "title": {
+        "ko": "ARC(외국인등록증) 소지자",
+        "th": "ผู้ถือ ARC (บัตรลงทะเบียนคนต่างด้าว)",
+        "en": "ARC (Alien Registration Card) holder"
+      },
+      "subtitle": {
+        "ko": "ARC 발급 후 — 지점 + 비대면 앱 모두 가능",
+        "th": "หลังได้รับ ARC — ทำได้ทั้งที่สาขาและผ่านแอป",
+        "en": "After ARC — both branch and app channels available"
+      },
+      "points": [
+        {
+          "ko": "신분증: 외국인등록증 원본(또는 영주증·국내거소신고증). 모바일 신분증을 쓰는 은행도 있다.",
+          "th": "เอกสารยืนยันตัวตน: บัตรลงทะเบียนคนต่างด้าวตัวจริง (หรือ 영주증/국내거소신고증) บางธนาคารใช้บัตรดิจิทัลได้",
+          "en": "ID: original ARC (or permanent-residence card / overseas-Korean residence certificate). Some banks accept the mobile ID."
+        },
+        {
+          "ko": "모바일 앱 개설: KB스타뱅킹(만 19세 이상), 신한 SOL Global(영상통화 인증 가능), 하나 Hana EZ(ARC+여권), 우리 우리WON글로벌(계좌 신규).",
+          "th": "เปิดบัญชีผ่านแอป: KB스타뱅킹 (อายุ 19 ปีขึ้นไป), Shinhan SOL Global (ยืนยันผ่านวิดีโอคอลได้), Hana EZ (ARC+หนังสือเดินทาง), Woori WON Global (เปิดบัญชีใหม่)",
+          "en": "App opening: KB Star Banking (19+), Shinhan SOL Global (video-call verification available), Hana EZ (ARC + passport), Woori WON Global (new account)."
+        },
+        {
+          "ko": "신분증 이름이 통신사·은행 기록과 철자·띄어쓰기까지 같아야 한다(KB). 다르면 먼저 변경.",
+          "th": "ชื่อในบัตรต้องตรงกับผู้ให้บริการโทรศัพท์และธนาคารทั้งการสะกดและการเว้นวรรค (KB) ถ้าไม่ตรงให้แก้ก่อน",
+          "en": "The name on your ID must match telecom and bank records, including spacing (KB). Fix mismatches first."
+        },
+        {
+          "ko": "목적 증빙이 있으면 일반 계좌 심사 가능. 없으면 한도제한계좌로 개설될 수 있다.",
+          "th": "ถ้ามีเอกสารวัตถุประสงค์อาจพิจารณาเปิดบัญชีทั่วไป ถ้าไม่มีอาจได้บัญชีจำกัดวงเงิน",
+          "en": "With purpose documents you may be approved for a regular account; without them the account may open as a limited account."
+        },
+        {
+          "ko": "체크카드도 계좌 개설 때 함께 신청한다. 후불교통·해외겸용(Visa/Mastercard) 여부를 선택한다.",
+          "th": "สมัครบัตรเดบิตพร้อมเปิดบัญชี เลือกฟีเจอร์บัตรโดยสารจ่ายภายหลังและบัตรใช้ต่างประเทศ (Visa/Mastercard) ได้",
+          "en": "Apply for a debit card at the same time. Choose postpaid transit and overseas-use (Visa/Mastercard) options."
+        }
+      ]
+    },
+    "passportOnly": {
+      "title": {
+        "ko": "여권 소지자(ARC 발급 전·단기 체류)",
+        "th": "ผู้ถือหนังสือเดินทาง (ก่อนได้ ARC / พำนักระยะสั้น)",
+        "en": "Passport holder (before ARC / short stay)"
+      },
+      "subtitle": {
+        "ko": "은행 창구 상담 필요 — 은행별 기준 확인",
+        "th": "ต้องปรึกษาที่เคาน์เตอร์สาขา — ตรวจสอบเกณฑ์แต่ละธนาคาร",
+        "en": "Branch consultation required — check each bank's rules"
+      },
+      "points": [
+        {
+          "ko": "앱 비대면 개설은 불가: KB스타뱅킹은 외국인등록증·영주증·국내거소신고증만 인정하고 외국 여권은 불가. 신한 SOL Global도 한국 발급 외국인 신분증만 가능하다고 안내한다.",
+          "th": "เปิดบัญชีผ่านแอปไม่ได้: KB스타뱅킹รับเฉพาะ ARC, ใบพำนักถาวร หรือ 국내거소신고증 ไม่รับหนังสือเดินทางต่างประเทศ และ Shinhan SOL Global ระบุว่าต้องมีเอกสารยืนยันตัวตนที่ออกในเกาหลีเท่านั้น",
+          "en": "App opening is unavailable: KB Star Banking accepts only ARC, permanent-residence card or domestic residence certificate, not a foreign passport; Shinhan SOL Global also states Korean-issued foreigner ID is required."
+        },
+        {
+          "ko": "은행 창구에서는 여권을 받는 은행이 있다(우리은행: 여권 또는 외국인등록증). 방문 전 지점에 전화해 여권으로 가능한 계좌와 서류를 묻는다.",
+          "th": "ที่สาขาบางธนาคารรับหนังสือเดินทาง (Woori: หนังสือเดินทางหรือ ARC) โทรสอบถามสาขาก่อนว่าบัญชีแบบใดเปิดด้วยหนังสือเดินทางได้และต้องใช้เอกสารอะไร",
+          "en": "Some banks accept a passport at the branch (Woori: passport or ARC). Call the branch first to ask which account and documents are accepted with a passport."
+        },
+        {
+          "ko": "ARC 발급 전에는 주소 확인이 어려워 거소확인 증빙서류(주소가 기재된 재직증명서, 공과금 영수증, 사업자등록증, 호텔 바우처, 병원 예약 내역 등 1개)를 추가로 요구한다(InvestKOREA).",
+          "th": "ก่อนได้ ARC การยืนยันที่อยู่ทำได้ยาก จึงต้องมีเอกสารยืนยันที่พัก 1 ฉบับ (หนังสือรับรองการทำงานที่ระบุที่อยู่ ใบเสร็จค่าสาธารณูปโภค ใบจดทะเบียนธุรกิจ บัตรกำนัลโรงแรม ใบนัดโรงพยาบาล ฯลฯ) (InvestKOREA)",
+          "en": "Before ARC, address is hard to verify, so one address-proof document is additionally collected (employment certificate showing address, utility receipt, business registration, hotel voucher, hospital booking, etc.) (InvestKOREA)."
+        },
+        {
+          "ko": "금융거래 목적 확인서류를 함께 낸다. 증빙이 미비하면 한도제한계좌로 개설된다.",
+          "th": "ยื่นเอกสารยืนยันวัตถุประสงค์ด้วย หากเอกสารไม่ครบจะได้บัญชีจำกัดวงเงิน",
+          "en": "Submit purpose documents as well. If incomplete, the account opens as a limited account."
+        },
+        {
+          "ko": "나중에 ARC를 받으면 여권과 ARC를 모두 들고 은행에 방문해 등록 번호를 ARC 번호로 변경한다(우리은행 안내).",
+          "th": "เมื่อได้ ARC แล้ว ให้นำหนังสือเดินทางและ ARC ไปที่ธนาคารเพื่อเปลี่ยนเลขทะเบียนเป็นเลข ARC (แนวทาง Woori)",
+          "en": "Once the ARC arrives, visit the bank with both passport and ARC to update the registered number to the ARC number (Woori guidance)."
+        },
+        {
+          "ko": "호텔 바우처 주소를 쓸 수 있는지, 회사 기숙사 주소가 인정되는지는 지점에 확인한다.",
+          "th": "สอบถามสาขาว่าสามารถใช้ที่อยู่ตามบัตรกำนัลโรงแรมหรือที่อยู่หอพักบริษัทได้หรือไม่",
+          "en": "Ask the branch whether a hotel-voucher address or company-dormitory address is accepted."
+        }
+      ]
+    }
+  },
+  "limitedAccount": {
+    "title": {
+      "ko": "한도제한계좌(금융거래한도계좌) 완전 정리",
+      "th": "สรุปบัญชีจำกัดวงเงิน (한도제한계좌 / 금융거래한도계좌)",
+      "en": "Limited account (한도제한계좌 / 금융거래한도계좌) explained"
+    },
+    "names": {
+      "ko": "KB국민은행은 '한도제한계좌', 하나은행은 '금융거래한도계좌'라고 부른다. 같은 제도다.",
+      "th": "KB국민เรียกว่า '한도제한계좌' ธนาคาร Hana เรียกว่า '금융거래한도계좌' เป็นมาตรการเดียวกัน",
+      "en": "KB calls it 한도제한계좌; Hana calls it 금융거래한도계좌. It is the same system."
+    },
+    "why": {
+      "ko": "전기통신금융사기(보이스피싱)와 대포통장을 막기 위해 입출금 통장 신규 시 금융거래 목적을 확인한다. 목적이 확인되지 않으면 개설을 거절하거나 한도제한계좌로 개설할 수 있다(전기통신금융사기 피해 방지 및 피해금 환급에 관한 특별법 제2조의6). 외국인만의 제도가 아니고 내국인 신규 계좌에도 적용된다.",
+      "th": "เพื่อป้องกันการฉ้อโกงทางโทรคมนาคมและบัญชีม้า ธนาคารต้องตรวจสอบวัตถุประสงค์การทำธุรกรรมเมื่อเปิดบัญชีเงินฝาก หากยืนยันไม่ได้อาจปฏิเสธการเปิดบัญชีหรือเปิดเป็นบัญชีจำกัดวงเงิน (พระราชบัญญัติพิเศษว่าด้วยการป้องกันความเสียหายจากการฉ้อโกงทางโทรคมนาคมและมาตรา 2-6) ไม่ได้ใช้เฉพาะชาวต่างชาติ ใช้กับบัญชีใหม่ของคนเกาหลีด้วย",
+      "en": "To prevent voice-phishing and dump accounts, banks check the purpose of a new deposit account. If purpose is not confirmed, they may refuse opening or open a limited account (Special Act on Prevention of Telecommunications Fraud, Article 2-6). It applies to new Korean accounts too, not only foreigners."
+    },
+    "dailyLimits": [
+      {
+        "method": {
+          "ko": "은행 창구 거래",
+          "th": "เคาน์เตอร์ธนาคาร",
+          "en": "Bank counter"
+        },
+        "amountWon": 3000000,
+        "display": {
+          "ko": "1일 300만 원",
+          "th": "3 ล้านวอนต่อวัน",
+          "en": "KRW 3,000,000 per day"
+        }
+      },
+      {
+        "method": {
+          "ko": "자동화기기(ATM) 출금·이체",
+          "th": "ตู้เอทีเอ็ม ถอน/โอน",
+          "en": "ATM withdrawal and transfer"
+        },
+        "amountWon": 1000000,
+        "display": {
+          "ko": "1일 100만 원",
+          "th": "1 ล้านวอนต่อวัน",
+          "en": "KRW 1,000,000 per day"
+        }
+      },
+      {
+        "method": {
+          "ko": "인터넷·모바일·폰뱅킹 이체",
+          "th": "โอนผ่านอินเทอร์เน็ต โมบาย และโทรศัพท์",
+          "en": "Internet, mobile and phone transfer"
+        },
+        "amountWon": 1000000,
+        "display": {
+          "ko": "1일 100만 원",
+          "th": "1 ล้านวอนต่อวัน",
+          "en": "KRW 1,000,000 per day"
+        }
+      }
+    ],
+    "effective": {
+      "ko": "2024-05-02 시행. 하나은행·농협·부산은행은 2024-05-10부터 적용했다. 이미 갖고 있던 한도제한계좌에도 별도 신청 없이 적용됐고, 인터넷전문은행은 자체 한도(ATM·전자금융 100만~200만 원)를 유지한다.",
+      "th": "มีผล 2 พ.ค. 2024 ธนาคาร Hana, NH และ Busan มีผล 10 พ.ค. 2024 บัญชีจำกัดวงเงินเดิมได้รับวงเงินใหม่โดยไม่ต้องสมัครเพิ่ม ธนาคารออนไลน์ยังใช้วงเงินของตัวเอง (ตู้เอทีเอ็ม/อิเล็กทรอนิกส์ 1–2 ล้านวอน)",
+      "en": "Effective 2 May 2024; Hana, NH and Busan Bank from 10 May 2024. Existing limited accounts received the new limits automatically. Internet-only banks keep their own limits (ATM/electronic KRW 1–2 million)."
+    },
+    "howToLift": [
+      {
+        "ko": "1단계 — 목적 증빙 준비: 급여통장이면 재직증명서·근로계약서·급여명세서, 유학생이면 재학증명서·등록금 납입 영수증, 월세·전세면 임대차계약서, 공과금이면 납부 영수증, 사업자면 사업자등록증·거래계약서.",
+        "th": "ขั้นที่ 1 — เตรียมเอกสารวัตถุประสงค์: บัญชีเงินเดือนใช้หนังสือรับรองการทำงาน สัญญาจ้าง สลิปเงินเดือน; นักศึกษาใช้หนังสือรับรองการเป็นนักศึกษา ใบเสร็จค่าหน่วยกิต; ค่าเช่าใช้สัญญาเช่า; ค่าสาธารณูปโภคใช้ใบเสร็จ; ร้านค้าใช้ใบจดทะเบียนธุรกิจและสัญญาซื้อขาย",
+        "en": "Step 1 — Prepare purpose documents: salary account (employment certificate, labour contract, payslips), student (student certificate, tuition receipt), rent (lease), utilities (receipts), business (business registration, supply contract)."
+      },
+      {
+        "ko": "2단계 — 신청: 지점 방문, 또는 은행 앱·팩스. 예: 하나은행은 하나원큐 앱 '예적금 > 예금관리 > 금융거래한도계좌 한도해제' 또는 팩스·지점. KB는 일부 조건을 채우면 KB스타뱅킹에서 신청 가능.",
+        "th": "ขั้นที่ 2 — ยื่นคำขอ: ที่สาขา หรือผ่านแอป/แฟกซ์ เช่น Hana ใช้แอป Hana OneQ 'เงินฝาก > จัดการเงินฝาก > ปลดล็อกวงเงินบัญชีจำกัดวงเงิน' หรือแฟกซ์/สาขา KB สามารถยื่นผ่าน KB스타뱅킹 ได้หากเข้าเงื่อนไขบางข้อ",
+        "en": "Step 2 — Apply: visit a branch, or use the bank app/fax. E.g. Hana: Hana OneQ app 'Deposits > Manage deposits > Lift limited-account limit', or fax/branch. KB allows KB Star Banking for some qualifying conditions."
+      },
+      {
+        "ko": "3단계 — 심사: 은행이 서류와 거래 내역을 보고 목적이 충분하다고 판단하면 해제한다. 서류를 내도 거절될 수 있고 추가 서류를 요청할 수 있다(KB 안내).",
+        "th": "ขั้นที่ 3 — พิจารณา: ธนาคารตรวจเอกสารและประวัติธุรกรรม หากเห็นว่าวัตถุประสงค์ชัดเจนจึงปลดล็อก อาจถูกปฏิเสธหรือขอเอกสารเพิ่ม (KB)",
+        "en": "Step 3 — Review: the bank lifts the limit if documents and transaction history show sufficient purpose. It may still refuse or ask for more documents (KB)."
+      },
+      {
+        "ko": "KB 비대면 해제 조건 예시(2026-09-07 기준): KB스타클럽 VVIP·VIP·그랜드, 전월 말 기준 3개월 연속 건별 150만 원 이상 급여이체, 3개월 연속 건별 50만 원 이상 연금 수령, KB able Plus 통장 주식거래 실적 중 하나.",
+        "th": "ตัวอย่างเงื่อนไขปลดล็อกผ่านแอปของ KB (ณ 7 ก.ย. 2026): ระดับ KB Star Club VVIP/VIP/Grand, เงินเดือนเข้าบัญชีครั้งละ 1.5 ล้านวอนขึ้นไปติดกัน 3 เดือน, รับบำนาญครั้งละ 5 แสนวอนขึ้นไปติดกัน 3 เดือน, หรือซื้อขายหุ้นผ่านบัญชี KB able Plus",
+        "en": "KB app-lift examples (as of 7 Sep 2026): KB Star Club VVIP/VIP/Grand, salary transfers of at least KRW 1.5 million each for 3 consecutive months, pension of at least KRW 500,000 each for 3 consecutive months, or stock trading via KB able Plus."
+      }
+    ],
+    "notes": [
+      {
+        "ko": "한도제한은 입금이 아니라 출금·이체·ATM 인출 쪽에 걸린다.",
+        "th": "วงเงินจำกัดใช้กับการถอน โอน และตู้เอทีเอ็ม ไม่จำกัดการฝากเงิน",
+        "en": "The limit applies to withdrawals, transfers and ATM cash, not deposits."
+      },
+      {
+        "ko": "최근 20영업일 안에 다른 은행에서 입출금 계좌를 새로 만들었다면 신규 개설이 제한될 수 있다(하나은행 FAQ).",
+        "th": "หากเปิดบัญชีเงินฝากใหม่ที่ธนาคารอื่นภายใน 20 วันทำการล่าสุด อาจถูกจำกัดการเปิดบัญชีใหม่ (FAQ Hana)",
+        "en": "If you opened a new deposit account at another bank within the last 20 business days, new opening may be restricted (Hana FAQ)."
+      },
+      {
+        "ko": "은행·고객 위험도·거래 이력에 따라 실제 한도가 달라질 수 있다.",
+        "th": "วงเงินจริงอาจแตกต่างตามธนาคาร ระดับความเสี่ยง และประวัติธุรกรรม",
+        "en": "Actual limits may vary by bank, customer risk and transaction history."
+      },
+      {
+        "ko": "큰돈을 급히 보내야 하면 창구 거래(1일 300만 원)를 쓰거나 송금 전에 미리 해제를 신청한다.",
+        "th": "หากต้องโอนเงินก้อนใหญ่เร่งด่วน ให้ใช้เคาน์เตอร์ (3 ล้านวอน/วัน) หรือยื่นขอปลดล็อกล่วงหน้า",
+        "en": "For urgent large transfers, use the counter (KRW 3 million/day) or apply to lift the limit in advance."
+      }
+    ]
+  },
+  "banks": [
+    {
+      "id": "kb",
+      "order": 1,
+      "name": {
+        "ko": "KB국민은행",
+        "th": "ธนาคาร KB국민 (KB Kookmin Bank)",
+        "en": "KB Kookmin Bank"
+      },
+      "tagline": {
+        "ko": "영업점 최다 · KB스타뱅킹 다국어 · KB Global Star 통장",
+        "th": "สาขามากที่สุด · KB스타뱅킹 หลายภาษา · บัญชี KB Global Star",
+        "en": "Largest branch network · multilingual KB Star Banking · KB Global Star account"
+      },
+      "app": {
+        "name": "KB스타뱅킹",
+        "languages": {
+          "ko": "다국어 페이지에서 태국어 포함 11개 언어(2024-10-29 공식 발표: 영어·중국어·일본어·캄보디아어·베트남어·태국어·러시아어·몽골어·미얀마어·인도네시아어·네팔어), 이후 지원 언어 확대. 외국어 전용 고객센터 1599-4477은 9개 언어(영어·중국어·일본어·베트남어·러시아어·캄보디아어·인도네시아어·태국어·몽골어).",
+          "th": "หน้าเมนูหลายภาษารองรับ 11 ภาษา รวมภาษาไทย (ประกาศทางการ 29 ต.ค. 2024: อังกฤษ จีน ญี่ปุ่น กัมพูชา เวียดนาม ไทย รัสเซีย มองโกเลีย พม่า อินโดนีเซีย เนปาล) และมีการขยายเพิ่มภายหลัง คอลเซ็นเตอร์ต่างชาติ 1599-4477 รองรับ 9 ภาษา (อังกฤษ จีน ญี่ปุ่น เวียดนาม รัสเซีย กัมพูชา อินโดนีเซีย ไทย มองโกเลีย)",
+          "en": "Multilingual pages support 11 languages including Thai (official announcement 29 Oct 2024: English, Chinese, Japanese, Khmer, Vietnamese, Thai, Russian, Mongolian, Burmese, Indonesian, Nepali) and later expanded. The foreign-language call center 1599-4477 covers 9 languages (English, Chinese, Japanese, Vietnamese, Russian, Khmer, Indonesian, Thai, Mongolian)."
+        },
+        "features": [
+          {
+            "ko": "계좌·거래내역 조회, 환율 조회",
+            "th": "ดูบัญชีและประวัติธุรกรรม ดูอัตราแลกเปลี่ยน",
+            "en": "Account and transaction history, exchange rates"
+          },
+          {
+            "ko": "거래외국환은행 지정 신청, 해외송금(365일 24시간 모바일)",
+            "th": "ยื่นขอแต่งตั้งธนาคารทำธุรกรรมเงินตราต่างประเทศ โอนเงินต่างประเทศ (24 ชั่วโมงทุกวันผ่านโมบาย)",
+            "en": "Designated foreign-exchange bank registration, overseas remittance (24/7 mobile)"
+          },
+          {
+            "ko": "KB국민인증서 로그인·발급",
+            "th": "ลงทะเบียนและออกใบรับรอง KB국민",
+            "en": "KB Kookmin certificate login and issuance"
+          }
+        ],
+        "note": {
+          "ko": "한국에서 처음 통장을 만드는 외국인은 지점 방문 상담을 먼저 권장한다(KB).",
+          "th": "KB แนะนำให้ชาวต่างชาติที่เปิดบัญชีครั้งแรกในเกาหลีไปปรึกษาที่สาขาก่อน",
+          "en": "KB recommends first-time foreign account holders consult a branch first."
+        }
+      },
+      "idAcceptance": {
+        "arcHolder": {
+          "ko": "외국인등록증·영주증·국내거소신고증·여권·국내발급 운전면허증 중 1개(지점, KB Global Star 기준). 모바일 신분증도 가능.",
+          "th": "ARC, ใบพำนักถาวร, 국내거소신고증, หนังสือเดินทาง หรือใบขับขี่ที่ออกในเกาหลี อย่างใดอย่างหนึ่ง (สาขา ตามเกณฑ์ KB Global Star) บัตรดิจิทัลใช้ได้",
+          "en": "One of ARC, permanent-residence card, domestic residence certificate, passport or Korean driver's licence at a branch (KB Global Star guidance). Mobile ID accepted."
+        },
+        "passportOnly": {
+          "ko": "지점 상담 가능(여권). 앱 개설은 여권 불가. 거소확인 증빙과 목적 증빙을 함께 요구할 수 있다.",
+          "th": "ปรึกษาที่สาขาได้ด้วยหนังสือเดินทาง แต่เปิดผ่านแอปไม่ได้ อาจต้องใช้เอกสารยืนยันที่อยู่และวัตถุประสงค์",
+          "en": "Branch consultation possible with a passport; app opening with passport is not. Address and purpose proof may be requested."
+        }
+      },
+      "nonFaceToFace": {
+        "available": true,
+        "who": {
+          "ko": "국내 거주 만 19세 이상 외국인(비거주자 제외)",
+          "th": "ชาวต่างชาติอายุ 19 ปีขึ้นไปที่อาศัยในเกาหลี (ไม่รวมผู้ไม่พำนัก)",
+          "en": "Foreign residents aged 19+ (non-residents excluded)"
+        },
+        "requires": [
+          {
+            "ko": "신분증: 외국인등록증·영주증·국내거소신고증(외국 여권·운전면허증 불가)",
+            "th": "เอกสารยืนยันตัวตน: ARC, ใบพำนักถาวร หรือ 국내거소신고증 (หนังสือเดินทางต่างประเทศ/ใบขับขี่ใช้ไม่ได้)",
+            "en": "ID: ARC, permanent-residence card or domestic residence certificate (foreign passport/driver's licence not accepted)"
+          },
+          {
+            "ko": "국내 통신사 본인 명의 후불 휴대폰(외국 통신사·선불 USIM 불가)",
+            "th": "โทรศัพท์รายเดือนในชื่อคุณเองจากผู้ให้บริการในเกาหลี (ซิมต่างชาติ/เติมเงินใช้ไม่ได้)",
+            "en": "Postpaid phone in your own name from a Korean carrier (foreign carrier/prepaid USIM not accepted)"
+          },
+          {
+            "ko": "본인 명의 국내 입출금 통장 계좌번호 1개(타행 가능) — 1원 인증",
+            "th": "เลขบัญชีเงินฝากในชื่อคุณเอง 1 บัญชี (ธนาคารอื่นได้) เพื่อยืนยันด้วยการโอน 1 วอน",
+            "en": "One Korean deposit account in your own name (any bank) for the KRW 1 verification"
+          }
+        ],
+        "note": {
+          "ko": "신분증·통신사·은행 이름이 철자와 띄어쓰기까지 같아야 한다. 신분증 유효기간이 남아 있어야 한다.",
+          "th": "ชื่อในเอกสาร ผู้ให้บริการโทรศัพท์ และธนาคาร ต้องตรงกันทั้งการสะกดและการเว้นวรรค และเอกสารต้องยังไม่หมดอายุ",
+          "en": "The name must match exactly across ID, carrier and bank including spacing; ID must be valid."
+        }
+      },
+      "products": [
+        {
+          "ko": "KB Global Star 통장: 외국인 전용 입출금 통장. 지점 환전 환율 50% 우대, 해외송금 수수료 50% 우대, 급여이체·카드 결제·해외송금 실적에 따라 이체·ATM 수수료 면제.",
+          "th": "บัญชี KB Global Star: บัญชีเงินฝากสำหรับชาวต่างชาติ แลกเปลี่ยนเงินที่สาขาลดค่าธรรมเนียม 50% โอนต่างประเทศลด 50% และยกเว้นค่าธรรมเนียมโอน/ตู้เอทีเอ็มตามเงื่อนไขเงินเดือน/บัตร/การโอน",
+          "en": "KB Global Star account: foreigner-only deposit account. 50% exchange-rate discount at branches, 50% off overseas remittance fees, transfer/ATM fee waivers based on salary, card or remittance activity."
+        },
+        {
+          "ko": "KB Global Star 적금: 월 1천 원~50만 원, 12개월, 우대조건 충족 시 최고 연 5.5%(2026-08-21 기준, 세금공제 전).",
+          "th": "เงินฝากสะสม KB Global Star: เดือนละ 1,000–500,000 วอน ระยะ 12 เดือน ดอกเบี้ยสูงสุด 5.5% ต่อปีเมื่อเข้าเงื่อนไข (ณ 21 ส.ค. 2026 ก่อนหักภาษี)",
+          "en": "KB Global Star savings: KRW 1,000–500,000 per month, 12 months, up to 5.5% p.a. with conditions (as of 21 Aug 2026, before tax)."
+        }
+      ],
+      "checkCard": {
+        "name": {
+          "ko": "KB국민체크카드",
+          "th": "บัตรเดบิต KB국민",
+          "en": "KB Kookmin debit card"
+        },
+        "eligibility": {
+          "ko": "계좌 개설 시 함께 신청. 외국인은 실명확인증표와 계좌가 필요하며 카드사·지점 심사를 거친다.",
+          "th": "สมัครพร้อมเปิดบัญชี ชาวต่างชาติต้องมีเอกสารยืนยันชื่อจริงและบัญชี และผ่านการพิจารณาของบริษัทบัตร/สาขา",
+          "en": "Apply with the account. Foreigners need real-name ID and an account, subject to card-company/branch review."
+        },
+        "features": {
+          "ko": "KB Global Star 통장의 카드 결제 실적으로 이체·ATM 수수료 면제 가능(KB국민체크카드 포함). 카드 종류·후불교통·해외겸용 여부는 지점에서 확인.",
+          "th": "ยอดใช้จ่ายบัตรนับเป็นเงื่อนไขยกเว้นค่าธรรมเนียมบัญชี KB Global Star (รวมบัตรเดบิต KB국민) ตรวจสอบชนิดบัตร บัตรโดยสารจ่ายภายหลัง และบัตรใช้ต่างประเทศที่สาขา",
+          "en": "Card spending counts toward KB Global Star fee waivers (KB Kookmin debit included). Confirm card type, postpaid transit and overseas-use options at the branch."
+        },
+        "note": {
+          "ko": "KB Global Star 통장 준비물: 지점은 신분증(ARC·영주증·국내거소신고증·여권·국내발급 운전면허증), 앱은 ARC·영주증·국내거소신고증+본인 명의 휴대폰+타행 통장.",
+          "th": "เอกสารบัญชี KB Global Star: ที่สาขาใช้เอกสารยืนยันตัวตน (ARC, ใบพำนักถาวร, 국내거소신고증, หนังสือเดินทาง, ใบขับขี่เกาหลี); ผ่านแอปใช้ ARC/ใบพำนักถาวร/국내거소신고증 + โทรศัพท์ในชื่อตัวเอง + บัญชีธนาคารอื่น",
+          "en": "KB Global Star documents: branch needs ID (ARC, permanent-residence card, domestic residence certificate, passport, Korean licence); app needs ARC/permanent-residence/domestic residence certificate + own phone + another bank account."
+        }
+      },
+      "customerCenter": {
+        "phone": "1588-9999",
+        "multilingualPhone": "1599-4477",
+        "hours": {
+          "ko": "대표 1588-9999 / 외국어 1599-4477",
+          "th": "ตัวแทน 1588-9999 / ต่างชาติ 1599-4477",
+          "en": "Main 1588-9999 / foreign languages 1599-4477"
+        },
+        "languages": {
+          "ko": "외국어 상담 9개 언어(영어·중국어·일본어·베트남어·러시아어·캄보디아어·인도네시아어·태국어·몽골어), 지점에서 통역 요청 가능.",
+          "th": "คอลเซ็นเตอร์ต่างชาติ 9 ภาษา (อังกฤษ จีน ญี่ปุ่น เวียดนาม รัสเซีย กัมพูชา อินโดนีเซีย ไทย มองโกเลีย) ขอล่ามผ่านสาขาได้",
+          "en": "Foreign-language support in 9 languages (English, Chinese, Japanese, Vietnamese, Russian, Khmer, Indonesian, Thai, Mongolian); interpretation can be requested at branches."
+        }
+      },
+      "tips": [
+        {
+          "ko": "영문 이름 철자·띄어쓰기가 통신사·신분증과 다르면 가입이 막힌다. 먼저 통신사나 지점에서 이름을 맞춘다.",
+          "th": "หากการสะกดหรือเว้นวรรคชื่ออังกฤษไม่ตรงกับผู้ให้บริการหรือเอกสาร ระบบจะไม่ผ่าน ให้แก้ชื่อที่ผู้ให้บริการหรือสาขาก่อน",
+          "en": "If English-name spelling/spacing differs from carrier or ID, sign-up is blocked. Fix the name at the carrier or branch first."
+        },
+        {
+          "ko": "글로벌통장은 통장 표기를 영어 또는 한글 중 선택할 수 있다.",
+          "th": "สมุดบัญชีแบบ Global เลือกพิมพ์ชื่อภาษาอังกฤษหรือเกาหลีได้",
+          "en": "The Global passbook lets you choose English or Korean lettering."
+        }
+      ],
+      "sourceIds": [
+        "s_kb_account",
+        "s_kb_globalstar",
+        "s_kb_multilingual",
+        "s_fsc_limit",
+        "s_kb_think_limit",
+        "s_kstudytimes"
+      ]
+    },
+    {
+      "id": "shinhan",
+      "order": 2,
+      "name": {
+        "ko": "신한은행",
+        "th": "ธนาคารชินฮัน (Shinhan Bank)",
+        "en": "Shinhan Bank"
+      },
+      "tagline": {
+        "ko": "외국인 전용 앱 SOL Global 16개 언어 · 영상통화 비대면 개설",
+        "th": "แอปเฉพาะชาวต่างชาติ SOL Global 16 ภาษา · เปิดบัญชีออนไลน์ด้วยวิดีโอคอล",
+        "en": "Foreigner-only SOL Global app in 16 languages · video-call app opening"
+      },
+      "app": {
+        "name": "SOL Global (SOL 글로벌)",
+        "languages": {
+          "ko": "16개국 언어 지원(한국어·영어·중국어·일본어·베트남어·태국어·캄보디아어·러시아어·필리핀어·인도네시아어·우즈베키스탄어·몽골어·미얀마어·방글라데시어·네팔어·싱할라어 등).",
+          "th": "รองรับ 16 ภาษา (เกาหลี อังกฤษ จีน ญี่ปุ่น เวียดนาม ไทย กัมพูชา รัสเซีย ฟิลิปปินส์ อินโดนีเซีย อุซเบก มองโกเลีย พม่า บังกลาเทศ เนปาล สิงหล ฯลฯ)",
+          "en": "Supports 16 languages (Korean, English, Chinese, Japanese, Vietnamese, Thai, Khmer, Russian, Filipino, Indonesian, Uzbek, Mongolian, Burmese, Bangla, Nepali, Sinhala, etc.)."
+        },
+        "features": [
+          {
+            "ko": "비대면 입출금·예적금 신규, 외국인 체크카드 신청",
+            "th": "เปิดบัญชีเงินฝาก/เงินฝากสะสมออนไลน์ สมัครบัตรเดบิตสำหรับชาวต่างชาติ",
+            "en": "Online deposit/savings opening, foreigner debit-card application"
+          },
+          {
+            "ko": "영상통화 실명확인(국내 계좌가 없어도 가능), 타행 계좌 1원 입금 인증",
+            "th": "ยืนยันชื่อจริงผ่านวิดีโอคอล (ใช้ได้แม้ยังไม่มีบัญชีในเกาหลี) หรือโอน 1 วอนจากบัญชีธนาคารอื่น",
+            "en": "Video-call identity check (available even without a Korean account) or KRW 1 transfer from another bank"
+          },
+          {
+            "ko": "해외송금, 거래외국환은행 등록, 외국인등록증 등록·관리, 비대면 대출",
+            "th": "โอนเงินต่างประเทศ ขึ้นทะเบียนธนาคารแลกเปลี่ยน ลงทะเบียน/จัดการ ARC สินเชื่อออนไลน์",
+            "en": "Overseas remittance, foreign-exchange bank registration, ARC registration/management, online loans"
+          }
+        ],
+        "note": {
+          "ko": "여권만으로는 비대면 개설이 불가능하다고 공식 안내한다.",
+          "th": "ประกาศทางการระบุว่าหนังสือเดินทางอย่างเดียวเปิดบัญชีออนไลน์ไม่ได้",
+          "en": "Official guidance says a passport alone cannot open an account online."
+        }
+      },
+      "idAcceptance": {
+        "arcHolder": {
+          "ko": "외국인등록증·국내거소신고증·영주증 중 1개(지점·앱 공통).",
+          "th": "ARC, 국내거소신고증 หรือ 영주증 อย่างใดอย่างหนึ่ง (สาขาและแอป)",
+          "en": "One of ARC, domestic residence certificate or permanent-residence card (branch and app)."
+        },
+        "passportOnly": {
+          "ko": "지점 방문만 가능. 여권 지참 후 지점에서 개설 가능 여부·서류 확인.",
+          "th": "ไปสาขาเท่านั้น นำหนังสือเดินทางไปและสอบถามเอกสาร/ความเป็นไปได้ที่สาขา",
+          "en": "Branch only. Bring your passport and ask the branch about eligibility and documents."
+        }
+      },
+      "nonFaceToFace": {
+        "available": true,
+        "who": {
+          "ko": "한국에서 발급된 외국인 신분증(외국인등록증·국내거소신고증·영주증) 보유 외국인",
+          "th": "ชาวต่างชาติที่ถือเอกสารยืนยันตัวตนที่ออกในเกาหลี (ARC, 국내거소신고증, ใบพำนักถาวร)",
+          "en": "Foreigners holding Korean-issued foreigner ID (ARC, domestic residence certificate, permanent-residence card)"
+        },
+        "requires": [
+          {
+            "ko": "본인 명의 휴대전화(문자 인증)",
+            "th": "โทรศัพท์ในชื่อตัวเอง (ยืนยันด้วย SMS)",
+            "en": "Phone in your own name (SMS verification)"
+          },
+          {
+            "ko": "신분증 촬영(빛 반사 없이)",
+            "th": "ถ่ายภาพเอกสารยืนยันตัวตน (ไม่มีแสงสะท้อน)",
+            "en": "Photo of ID (no glare)"
+          },
+          {
+            "ko": "타행 계좌 1원 입금 인증 또는 한국 계좌가 없으면 상담원 영상통화",
+            "th": "ยืนยันด้วยโอน 1 วอนจากบัญชีอื่น หรือวิดีโอคอลกับเจ้าหน้าที่หากไม่มีบัญชีในเกาหลี",
+            "en": "KRW 1 transfer from another bank, or video call with an agent if you have no Korean account"
+          },
+          {
+            "ko": "공공마이데이터로 거주지 등 정보 검증, 약관 동의·비밀번호 설정",
+            "th": "ตรวจสอบข้อมูลที่อยู่ผ่าน MyData สาธารณะ ยอมรับเงื่อนไข ตั้งรหัสผ่าน",
+            "en": "Verify address etc. via public MyData, accept terms and set a password"
+          }
+        ],
+        "note": {
+          "ko": "계좌 개설 마지막 단계에서 외국인 체크카드를 함께 신청할 수 있다. 카드는 영업일 기준 3~5일 내 등록 주소로 배송된다. 후불교통·해외결제(VISA 등)는 상품별 선택.",
+          "th": "ขั้นสุดท้ายสมัครบัตรเดบิตพร้อมกันได้ บัตรจัดส่งภายใน 3–5 วันทำการ ฟีเจอร์บัตรโดยสารจ่ายภายหลังและบัตรใช้ต่างประเทศ (VISA ฯลฯ) ขึ้นกับสินค้า",
+          "en": "At the last step you can apply for a foreigner debit card; delivery takes 3–5 business days to the registered address. Postpaid transit/overseas payment (VISA etc.) depends on the product."
+        }
+      },
+      "products": [
+        {
+          "ko": "외국인 전용 앱 하나로 입출금·예적금·카드·해외송금·대출까지 처리(2026-10 기준 16개 언어).",
+          "th": "แอปเดียวสำหรับเงินฝาก เงินออม บัตร โอนต่างประเทศ และสินเชื่อ (ณ ต.ค. 2026 รองรับ 16 ภาษา)",
+          "en": "One foreigner-only app for deposits, savings, cards, remittance and loans (16 languages as of Oct 2026)."
+        }
+      ],
+      "checkCard": {
+        "name": {
+          "ko": "SOL Global 체크카드(신한카드)",
+          "th": "บัตรเดบิต SOL Global (บัตร신한)",
+          "en": "SOL Global debit card (Shinhan Card)"
+        },
+        "eligibility": {
+          "ko": "외국인등록증 소지자(만 12세 이상, 12~13세는 법정대리인 동의). 2차 출처 기준이므로 지점·앱에서 최신 조건 확인.",
+          "th": "ผู้ถือ ARC (อายุ 12 ปีขึ้นไป อายุ 12–13 ต้องได้รับความยินยอมจากผู้ปกครอง) เป็นข้อมูลจากแหล่งทุติยภูมิ โปรดตรวจเงื่อนไขล่าสุดที่สาขา/แอป",
+          "en": "ARC holders (age 12+; 12–13 need guardian consent). Secondary source — confirm the latest terms at branch/app."
+        },
+        "features": {
+          "ko": "연회비 없음, Visa 해외겸용·컨택리스, 후불교통 선택 가능. 전월 실적 조건부 캐시백(후불교통·휴대폰 요금 10%, 월 최대 5천~1만 원).",
+          "th": "ไม่มีค่าธรรมเนียมรายปี ใช้ Visa ต่างประเทศได้ ไม่ต้องแตะ เลือกบัตรโดยสารจ่ายภายหลังได้ แคชแบ็กตามเงื่อนไขยอดใช้จ่ายเดือนก่อน (ขนส่ง/ค่าโทร 10% สูงสุด 5,000–10,000 วอน/เดือน)",
+          "en": "No annual fee, Visa overseas/contactless, optional postpaid transit. Conditional cashback (10% on postpaid transit and mobile bills, max KRW 5,000–10,000/month)."
+        },
+        "note": {
+          "ko": "카드 혜택·발급 대상은 바뀔 수 있으므로 신청 전 신한카드 상품 페이지·지점에서 확인한다.",
+          "th": "สิทธิประโยชน์และคุณสมบัติอาจเปลี่ยน โปรดตรวจหน้าผลิตภัณฑ์บัตร신한หรือสาขาก่อนสมัคร",
+          "en": "Benefits and eligibility can change; check the Shinhan Card product page or branch before applying."
+        }
+      },
+      "customerCenter": {
+        "phone": "1577-8380",
+        "multilingualPhone": "1577-8380",
+        "hours": {
+          "ko": "평일 09:00~18:00, 주말·공휴일 휴무(외국인 전용 상담센터)",
+          "th": "วันจันทร์–ศุกร์ 09:00–18:00 เสาร์–อาทิตย์และวันหยุดนักขัตฤกษ์ปิด (คอลเซ็นเตอร์สำหรับชาวต่างชาติ)",
+          "en": "Weekdays 09:00–18:00; closed weekends/holidays (foreigner-only call center)"
+        },
+        "languages": {
+          "ko": "외국인 전용 상담센터(1577-8380)",
+          "th": "คอลเซ็นเตอร์สำหรับชาวต่างชาติ (1577-8380)",
+          "en": "Foreigner-only call center (1577-8380)"
+        }
+      },
+      "tips": [
+        {
+          "ko": "한국 계좌가 없어도 영상통화로 실명확인을 할 수 있다.",
+          "th": "แม้ยังไม่มีบัญชีในเกาหลี สามารถยืนยันตัวตนผ่านวิดีโอคอลได้",
+          "en": "Even without a Korean account, you can verify identity by video call."
+        },
+        {
+          "ko": "비대면으로 열면 한도제한계좌로 시작될 수 있으니 목적 증빙을 준비한다.",
+          "th": "บัญชีที่เปิดออนไลน์อาจเริ่มเป็นบัญชีจำกัดวงเงิน ควรเตรียมเอกสารวัตถุประสงค์",
+          "en": "An app-opened account may start as a limited account; prepare purpose documents."
+        }
+      ],
+      "sourceIds": [
+        "s_shinhan_guide",
+        "s_shinhan_news",
+        "s_shinhan_news2",
+        "s_shinhan_solglobal",
+        "s_koreafaq_debit",
+        "s_tfcom"
+      ]
+    },
+    {
+      "id": "hana",
+      "order": 3,
+      "name": {
+        "ko": "하나은행",
+        "th": "ธนาคารฮานา (Hana Bank)",
+        "en": "Hana Bank"
+      },
+      "tagline": {
+        "ko": "외국인 전용 Hana EZ 16개 언어 · 일요영업점 17곳 · 해외송금 강점",
+        "th": "Hana EZ เฉพาะชาวต่างชาติ 16 ภาษา · สาขาเปิดวันอาทิตย์ 17 แห่ง · จุดแข็งโอนเงินต่างประเทศ",
+        "en": "Foreigner-only Hana EZ in 16 languages · 17 Sunday branches · strong remittance"
+      },
+      "app": {
+        "name": "Hana EZ (하나이지)",
+        "languages": {
+          "ko": "16개국 언어(한국어+15개 언어: 영어·중국어·일본어·베트남어·태국어·캄보디아어·필리핀어·인도네시아어·몽골어·미얀마어·방글라데시어·네팔어·러시아어·우즈베키스탄어·싱할라어 등). 다국어 채팅·전화 상담.",
+          "th": "16 ภาษา (เกาหลี + 15: อังกฤษ จีน ญี่ปุ่น เวียดนาม ไทย กัมพูชา ฟิลิปปินส์ อินโดนีเซีย มองโกเลีย พม่า บังกลาเทศ เนปาล รัสเซีย อุซเบก สิงหล ฯลฯ) มีแชตและโทรศัพท์หลายภาษา",
+          "en": "16 languages (Korean + 15: English, Chinese, Japanese, Vietnamese, Thai, Khmer, Filipino, Indonesian, Mongolian, Burmese, Bangla, Nepali, Russian, Uzbek, Sinhala, etc.). Multilingual chat and phone support."
+        },
+        "features": [
+          {
+            "ko": "외국인 비대면 계좌 개설(외국인등록증+여권), easy-one 해외송금 전용 계좌",
+            "th": "เปิดบัญชีออนไลน์ (ARC+หนังสือเดินทาง) บัญชีโอนต่างประเทศ easy-one",
+            "en": "Online account opening (ARC + passport), easy-one remittance account"
+          },
+          {
+            "ko": "해외송금, 환율 알림, 거래외국환은행 지정 조회·변경·등록",
+            "th": "โอนเงินต่างประเทศ แจ้งเตือนอัตราแลกเปลี่ยน ตรวจ/แก้ไข/ขึ้นทะเบียนธนาคารแลกเปลี่ยน",
+            "en": "Remittance, exchange alerts, foreign-exchange bank lookup/change/registration"
+          },
+          {
+            "ko": "고객확인등록, 여권번호 변경, 공과금 납부(전기·수도·건강보험료), 증명서 발급(거래내역서·잔액증명서·외국인등록사실증명서·건강보험자격득실확인서)",
+            "th": "ลงทะเบียนยืนยันตัวตน เปลี่ยนเลขหนังสือเดินทาง ชำระค่าสาธารณูปโภค (ไฟฟ้า น้ำ ประกันสุขภาพ) ออกหนังสือรับรอง (รายการธุรกรรม ยอดคงเหลือ ใบรับรองการลงทะเบียนคนต่างด้าว หนังสือยืนยันสิทธิประกันสุขภาพ)",
+            "en": "Customer verification, passport-number change, utility payments (electricity, water, NHIS), certificates (transaction history, balance, alien registration fact, NHIS eligibility)"
+          },
+          {
+            "ko": "MileEZ 리워드, 다국어 실시간 채팅(09:00~20:00)·전화 상담(09:00~18:00, 평일)",
+            "th": "รางวัล MileEZ แชตสดหลายภาษา (09:00–20:00) และโทรศัพท์ (09:00–18:00 วันธรรมดา)",
+            "en": "MileEZ rewards, multilingual live chat (09:00–20:00) and phone support (09:00–18:00 weekdays)"
+          }
+        ],
+        "note": {
+          "ko": "입국 전 외국인도 회원가입 없이 한국 생활·교통·관광 정보를 볼 수 있다(2025-11 개편).",
+          "th": "ชาวต่างชาติก่อนเดินทางเข้าเกาหลีสามารถดูข้อมูลการใช้ชีวิต การเดินทาง และท่องเที่ยวได้โดยไม่ต้องสมัครสมาชิก (ปรับปรุง พ.ย. 2025)",
+          "en": "Foreigners before arrival can view Korean life, transport and tourism information without signing up (Nov 2025 update)."
+        }
+      },
+      "idAcceptance": {
+        "arcHolder": {
+          "ko": "외국인등록증 또는 영주증(지점), Hana EZ 비대면은 외국인등록증+여권.",
+          "th": "ARC หรือ 영주증 (สาขา); Hana EZ ออนไลน์ใช้ ARC+หนังสือเดินทาง",
+          "en": "ARC or permanent-residence card (branch); Hana EZ online uses ARC + passport."
+        },
+        "passportOnly": {
+          "ko": "지점 방문 상담. 여권으로 가능한 계좌·계류 서류를 확인.",
+          "th": "ปรึกษาที่สาขา ตรวจสอบบัญชี/เอกสารที่ใช้หนังสือเดินทางได้",
+          "en": "Branch consultation; confirm which account and documents accept a passport."
+        }
+      },
+      "nonFaceToFace": {
+        "available": true,
+        "who": {
+          "ko": "외국인등록증 보유자(Hana EZ 비대면 계좌 개설)",
+          "th": "ผู้ถือ ARC (เปิดบัญชีผ่าน Hana EZ)",
+          "en": "ARC holders (Hana EZ online opening)"
+        },
+        "requires": [
+          {
+            "ko": "외국인등록증과 여권",
+            "th": "ARC และหนังสือเดินทาง",
+            "en": "ARC and passport"
+          },
+          {
+            "ko": "휴대폰 인증과 계좌 인증",
+            "th": "ยืนยันโทรศัพท์และบัญชี",
+            "en": "Phone and account verification"
+          }
+        ],
+        "note": {
+          "ko": "Hana EZ 앱 안내: 영업점 방문 없이 외국인등록증과 여권만으로 입출금통장과 easy-one 해외송금 전용 계좌개설. 세부 조건은 앱에서 확인.",
+          "th": "แอป Hana EZ ระบุว่าเปิดบัญชีเงินฝากและบัญชี easy-one โอนต่างประเทศได้ด้วย ARC และหนังสือเดินทางโดยไม่ต้องไปสาขา รายละเอียดตรวจในแอป",
+          "en": "Hana EZ states deposit and easy-one remittance accounts can be opened with ARC and passport without visiting a branch. Check details in the app."
+        }
+      },
+      "products": [
+        {
+          "ko": "해외송금·환율·외국환 업무 강점. 하나 EZ에서 거래외국환은행 지정과 여권번호 변경을 원스톱 처리.",
+          "th": "จุดแข็งด้านโอนเงินต่างประเทศ อัตราแลกเปลี่ยน และธุรกรรมเงินตราต่างประเทศ ตั้งธนาคารแลกเปลี่ยนและเปลี่ยนเลขหนังสือเดินทางได้ในขั้นตอนเดียวผ่าน Hana EZ",
+          "en": "Strong in remittance, FX and foreign-exchange services; Hana EZ handles foreign-exchange bank designation and passport-number change in one flow."
+        }
+      ],
+      "checkCard": {
+        "name": {
+          "ko": "하나은행 체크카드",
+          "th": "บัตรเดบิตธนาคาร Hana",
+          "en": "Hana Bank debit card"
+        },
+        "eligibility": {
+          "ko": "계좌 개설 시 함께 신청 가능. 외국인 실명확인증표가 필요하며 상품·지점 심사에 따라 달라진다.",
+          "th": "สมัครพร้อมเปิดบัญชีได้ ต้องมีเอกสารยืนยันชื่อจริง ขึ้นอยู่กับผลิตภัณฑ์และการพิจารณาของสาขา",
+          "en": "Apply with the account. Foreigner real-name ID required; depends on product and branch review."
+        },
+        "features": {
+          "ko": "Hana EZ에서 체크카드 사용 내역을 확인할 수 있다. 후불교통·해외겸용 여부는 가입 상품에서 확인.",
+          "th": "ดูรายการใช้จ่ายบัตรเดบิตได้ใน Hana EZ ตรวจสอบฟีเจอร์ขนส่งจ่ายภายหลัง/ใช้ต่างประเทศจากผลิตภัณฑ์ที่สมัคร",
+          "en": "View debit-card transactions in Hana EZ. Check postpaid transit/overseas use for the chosen product."
+        },
+        "note": {
+          "ko": "외국인 전용 카드 이름은 지점에서 확인한다. 현장에서 '외국인등록증으로 만들 수 있는 체크카드'를 물어보면 확실하다.",
+          "th": "สอบถามชื่อบัตรสำหรับชาวต่างชาติที่สาขา ถามว่า 'บัตรเดบิตที่ทำด้วย ARC ได้คือรุ่นไหน' จะแน่นอนที่สุด",
+          "en": "Ask the branch for foreigner-eligible card names: 'Which debit cards can I get with my ARC?'"
+        }
+      },
+      "customerCenter": {
+        "phone": "1599-1847",
+        "multilingualPhone": "1599-6111",
+        "hours": {
+          "ko": "채팅 09:00~20:00 / 전화 09:00~18:00 (평일)",
+          "th": "แชต 09:00–20:00 / โทร 09:00–18:00 (วันธรรมดา)",
+          "en": "Chat 09:00–20:00 / phone 09:00–18:00 (weekdays)"
+        },
+        "languages": {
+          "ko": "다국어 상담 16개국 언어",
+          "th": "ที่ปรึกษาหลายภาษา 16 ภาษา",
+          "en": "Multilingual support in 16 languages"
+        }
+      },
+      "tips": [
+        {
+          "ko": "전국 일요영업점 17곳과 명동 이지원 센터(외국인 전용 창구)를 운영한다.",
+          "th": "มีสาขาเปิดวันอาทิตย์ 17 แห่งทั่วประเทศ และศูนย์ EZ Center เมียงดง (เคาน์เตอร์เฉพาะชาวต่างชาติ)",
+          "en": "Operates 17 Sunday branches nationwide and the Myeongdong EZ Center (foreigner-only counter)."
+        },
+        {
+          "ko": "여권번호가 바뀌면 Hana EZ에서 비대면 변경 후 거래외국환은행 지정까지 처리한다.",
+          "th": "หากเลขหนังสือเดินทางเปลี่ยน เปลี่ยนผ่าน Hana EZ ได้ และตั้งธนาคารแลกเปลี่ยนต่อได้",
+          "en": "If your passport number changes, update it in Hana EZ and complete foreign-exchange bank designation together."
+        }
+      ],
+      "sourceIds": [
+        "s_hana_ez_news",
+        "s_hana_ez_app",
+        "s_hana_ez_haniseoul",
+        "s_hana_faq",
+        "s_fsc_limit",
+        "s_hana_appstore"
+      ]
+    },
+    {
+      "id": "woori",
+      "order": 4,
+      "name": {
+        "ko": "우리은행",
+        "th": "ธนาคารวูรี (Woori Bank)",
+        "en": "Woori Bank"
+      },
+      "tagline": {
+        "ko": "우리WON글로벌 17개국어 · 출국만기보험금 지급신청 · 여권으로 창구 개설",
+        "th": "Woori WON Global 17 ภาษา · ยื่นขอเงินประกัน출국 · เปิดบัญชีที่สาขาด้วยหนังสือเดินทาง",
+        "en": "Woori WON Global in 17 languages · departure insurance claim · branch opening with passport"
+      },
+      "app": {
+        "name": "우리WON글로벌 (Woori WON Global)",
+        "languages": {
+          "ko": "17개국 언어(한국어·영어·중국어·일본어·베트남어·몽골어·태국어·인도네시아어·러시아어·캄보디아어·필리핀어·우즈베키스탄어·스리랑카어·방글라데시어·파키스탄어·네팔어·미얀마어).",
+          "th": "17 ภาษา (เกาหลี อังกฤษ จีน ญี่ปุ่น เวียดนาม มองโกเลีย ไทย อินโดนีเซีย รัสเซีย กัมพูชา ฟิลิปปินส์ อุซเบก ศรีลังกา บังกลาเทศ ปากีสถาน เนปาล พม่า)",
+          "en": "17 languages (Korean, English, Chinese, Japanese, Vietnamese, Mongolian, Thai, Indonesian, Russian, Khmer, Filipino, Uzbek, Sinhala, Bangla, Pakistani, Nepali, Burmese)."
+        },
+        "features": [
+          {
+            "ko": "계좌 신규·계좌조회·국내이체·해외송금",
+            "th": "เปิดบัญชี ดูบัญชี โอนในประเทศ โอนต่างประเทศ",
+            "en": "Account opening, balance, domestic transfer, remittance"
+          },
+          {
+            "ko": "출국만기보험금 지급신청, 외국인등록증 등기우편 배송 조회",
+            "th": "ยื่นขอรับเงินประกัน출국 (출국만기보험금) ตรวจสอบการจัดส่ง ARC ทางไปรษณีย์ลงทะเบียน",
+            "en": "Departure-insurance claim, ARC registered-mail tracking"
+          },
+          {
+            "ko": "스마트환율계산기·환율조회, 외국인특화영업점·일요영업점 안내, 언어별 전화상담",
+            "th": "เครื่องคิดเลขอัตราแลกเปลี่ยน ดูอัตราแลกเปลี่ยน ข้อมูลสาขาเฉพาะชาวต่างชาติ/สาขาวันอาทิตย์ ที่ปรึกษาทางโทรศัพท์ตามภาษา",
+            "en": "Smart FX calculator and rates, foreigner-specialty/Sunday branch info, language-specific phone support"
+          },
+          {
+            "ko": "우리글로벌퀵송금·모바일머니그램·우리ONE해외송금·다이렉트 해외송금",
+            "th": "บริการโอนต่างประเทศ Woori Global Quick, Mobile MoneyGram, Woori ONE, Direct",
+            "en": "Woori Global Quick, Mobile MoneyGram, Woori ONE and Direct remittance"
+          }
+        ],
+        "note": {
+          "ko": "일반 비대면 채널은 외국인 거래가 불가라고 명시되어 있고, 외국인은 우리WON글로벌의 '계좌 신규'를 이용한다.",
+          "th": "ช่องทางออนไลน์ทั่วไประบุว่าไม่รับชาวต่างชาติ ชาวต่างชาติใช้ 'เปิดบัญชีใหม่' ใน Woori WON Global",
+          "en": "The general online channel states it does not serve foreigners; foreigners use 'new account' in Woori WON Global."
+        }
+      },
+      "idAcceptance": {
+        "arcHolder": {
+          "ko": "여권 또는 외국인등록증(지점). 여권으로 만든 통장은 ARC 발급 후 여권+ARC 둘 다 지참해 번호 변경.",
+          "th": "หนังสือเดินทางหรือ ARC (สาขา) บัญชีที่เปิดด้วยหนังสือเดินทางเมื่อได้ ARC แล้วให้นำทั้งสองอย่างไปเปลี่ยนเลข",
+          "en": "Passport or ARC (branch). If opened with a passport, bring both passport and ARC after ARC issuance to change the number."
+        },
+        "passportOnly": {
+          "ko": "지점에서 여권으로 상담 가능(은행 창구). 우리WON글로벌 비대면 가입 요건은 비공개이므로 1599-2288로 확인.",
+          "th": "ปรึกษาที่สาขาด้วยหนังสือเดินทางได้ เงื่อนไขสมัครออนไลน์ Woori WON Global ไม่ได้เผยแพร่ ตรวจสอบที่ 1599-2288",
+          "en": "Branch consultation with a passport is possible. Woori WON Global online requirements are not published; call 1599-2288."
+        }
+      },
+      "nonFaceToFace": {
+        "available": true,
+        "who": {
+          "ko": "우리WON글로벌 앱 이용 외국인 고객('계좌 신규' 기능)",
+          "th": "ชาวต่างชาติที่ใช้แอป Woori WON Global (ฟังก์ชัน 'เปิดบัญชีใหม่')",
+          "en": "Foreign customers using Woori WON Global ('new account' function)"
+        },
+        "requires": [
+          {
+            "ko": "가입 요건·제출서류는 은행이 공개하지 않았다. 외국인 전용 콜센터 1599-2288(평일 09:00~18:00)로 확인 권장.",
+            "th": "เงื่อนไขและเอกสารไม่ได้เปิดเผย แนะนำโทร 1599-2288 (จันทร์–ศุกร์ 09:00–18:00)",
+            "en": "Requirements and documents are not published; call the foreigner-only call center 1599-2288 (weekdays 09:00–18:00)."
+          },
+          {
+            "ko": "비대면으로 열면 한도제한계좌로 개설된다.",
+            "th": "บัญชีที่เปิดออนไลน์จะเป็นบัญชีจำกัดวงเงิน",
+            "en": "An online-opened account is a limited account."
+          }
+        ],
+        "note": {
+          "ko": "일반 우리은행 비대면 실명확인 채널 이용 고객은 '대한민국 국적의 만 17세 이상 개인고객(외국인 거래불가)'으로 명시되어 있다.",
+          "th": "ช่องทางยืนยันตัวตนออนไลน์ทั่วไปของ Woori ระบุผู้ใช้เป็น 'บุคคลสัญชาติเกาหลีอายุ 17 ปีขึ้นไป (ชาวต่างชาติทำรายการไม่ได้)'",
+          "en": "Woori's general online real-name channel states it is for 'Korean nationals aged 17+ (foreigners not accepted)'."
+        }
+      },
+      "products": [
+        {
+          "ko": "외국인 특화 앱에서 출국만기보험금 지급신청과 외국인등록증 등기우편 배송조회를 제공한다.",
+          "th": "แอปเฉพาะชาวต่างชาติให้ยื่นขอเงินประกัน출국และตรวจสอบการจัดส่ง ARC ทางไปรษณีย์ลงทะเบียน",
+          "en": "The foreigner app offers departure-insurance claims and ARC registered-mail tracking."
+        }
+      ],
+      "checkCard": {
+        "name": {
+          "ko": "우리은행 체크카드(예: 우리 V Expat 체크카드, Korea Daypass 체크카드)",
+          "th": "บัตรเดบิต Woori (เช่น Woori V Expat, Korea Daypass)",
+          "en": "Woori Bank debit card (e.g. Woori V Expat, Korea Daypass)"
+        },
+        "eligibility": {
+          "ko": "우리은행 고객. 외국인등록증 또는 여권+추가 신분증(자국 신용카드·한국 공과금 영수증 등)이 필요할 수 있다(2026-10 2차 출처).",
+          "th": "ลูกค้า Woori ต้องมี ARC หรือหนังสือเดินทาง + เอกสารยืนยันตัวตนเพิ่ม (บัตรเครดิตประเทศตัวเอง/ใบเสร็จค่าสาธารณูปโภคเกาหลี ฯลฯ) (แหล่งทุติยภูมิ ต.ค. 2026)",
+          "en": "Woori customers. ARC, or passport + extra ID (home credit card, Korean utility receipt, etc.) may be required (Oct 2026 secondary source)."
+        },
+        "features": {
+          "ko": "V Expat: 해외 ATM 출금, 선불 T-money 겸용(2차 출처). Korea Daypass: 후불교통(2차 출처). 상품 라인업이 바뀌었을 수 있어 지점에서 현재 발급 가능한 카드를 확인한다.",
+          "th": "V Expat: ถอนเงินตู้เอทีเอ็มต่างประเทศ ใช้ T-money เติมเงินได้ (แหล่งทุติยภูมิ) Korea Daypass: บัตรโดยสารจ่ายภายหลัง (แหล่งทุติยภูมิ) ไลน์อัปอาจเปลี่ยน ตรวจสอบบัตรที่ออกได้ปัจจุบันที่สาขา",
+          "en": "V Expat: overseas ATM withdrawals, prepaid T-money combo (secondary). Korea Daypass: postpaid transit (secondary). Lineup may have changed; confirm current cards at the branch."
+        },
+        "note": {
+          "ko": "우리카드 고객센터 1588-9955에서도 확인 가능. 통장 개설 때 함께 신청하면 한 번에 끝난다.",
+          "th": "ตรวจสอบได้ที่คอลเซ็นเตอร์บัตร Woori 1588-9955 สมัครพร้อมเปิดบัญชีได้ในครั้งเดียว",
+          "en": "Can also check with Woori Card 1588-9955. Apply with the account to finish in one visit."
+        }
+      },
+      "customerCenter": {
+        "phone": "1588-5000 / 1599-5000",
+        "multilingualPhone": "1599-2288",
+        "hours": {
+          "ko": "외국인 전용 1599-2288: 평일 09:00~18:00",
+          "th": "เฉพาะชาวต่างชาติ 1599-2288: วันธรรมดา 09:00–18:00",
+          "en": "Foreigner-only 1599-2288: weekdays 09:00–18:00"
+        },
+        "languages": {
+          "ko": "외국인 상담: 영어·중국어·베트남어·우즈베크어·러시아어·태국어·몽골어·일본어 등 8개 언어 직접 응대, 캄보디아어·인도네시아어·필리핀어는 연결, 앱은 17개 언어.",
+          "th": "ที่ปรึกษาต่างชาติ: อังกฤษ จีน เวียดนาม อุซเบก รัสเซีย ไทย มองโกเลีย ญี่ปุ่น (8 ภาษา) ส่วนกัมพูชา อินโดนีเซีย ฟิลิปปินส์ต่อสายได้ แอปรองรับ 17 ภาษา",
+          "en": "Foreigner line: English, Chinese, Vietnamese, Uzbek, Russian, Thai, Mongolian, Japanese (8 languages direct); Khmer, Indonesian, Filipino via transfer; app has 17 languages."
+        }
+      },
+      "tips": [
+        {
+          "ko": "여권으로 만든 계좌는 ARC를 받으면 여권+ARC를 들고 방문해 번호를 바꾼다.",
+          "th": "บัญชีที่เปิดด้วยหนังสือเดินทาง เมื่อได้ ARC ให้นำหนังสือเดินทางและ ARC ไปเปลี่ยนเลขที่ธนาคาร",
+          "en": "For an account opened with a passport, visit with passport and ARC after ARC issuance to update the number."
+        },
+        {
+          "ko": "해외송금 한도(은행 안내): 취득경위 입증서류가 없으면 연간 미화 5만 달러 거래외국환은행 지정 후 송금, 증빙이 있으면 증빙 금액 내 송금.",
+          "th": "วงเงินโอนต่างประเทศ (แนวทางธนาคาร): หากไม่มีเอกสารพิสูจน์ที่มาของเงิน ต้องขึ้นทะเบียนธนาคารแลกเปลี่ยนแบบ annual USD 50,000 แล้วโอนได้ หากมีหลักฐานโอนได้ภายในวงเงินหลักฐาน",
+          "en": "Remittance limit (bank guidance): without source-of-funds documents, up to USD 50,000/year after foreign-exchange bank registration; with documents, within the documented amount."
+        },
+        {
+          "ko": "처음 갈 때 인터넷뱅킹·모바일뱅킹·체크카드를 함께 신청한다. 나중에 따로 가면 한 번 더 방문해야 한다.",
+          "th": "ครั้งแรกให้สมัครอินเทอร์เน็ตแบงก์กิ้ง โมบายแบงก์กิ้ง และบัตรเดบิตพร้อมกัน ไม่อย่างนั้นต้องไปอีกรอบ",
+          "en": "Apply for internet/mobile banking and the debit card on the first visit; otherwise you will need a second visit."
+        }
+      ],
+      "sourceIds": [
+        "s_woori_global",
+        "s_woori_news",
+        "s_woori_appstore",
+        "s_woori_guide",
+        "s_woori_dxtalk",
+        "s_koreafaq_debit"
+      ]
+    }
+  ],
+  "branchSteps": [
+    {
+      "step": 1,
+      "title": {
+        "ko": "전화로 지점 확인",
+        "th": "โทรตรวจสอบสาขา",
+        "en": "Check the branch by phone"
+      },
+      "body": {
+        "ko": "외국인 업무를 처리하는 지점인지, 외국어 상담·통역이 가능한지, 내 체류자격에 필요한 서류가 무엇인지 먼저 묻는다. 4대 은행 모두 외국어·외국인 전용 상담 번호가 있다.",
+        "th": "ถามก่อนว่าสาขานั้นรับธุรกิจชาวต่างชาติหรือไม่ มีที่ปรึกษาหรือล่ามภาษาต่างประเทศหรือไม่ และต้องใช้เอกสารอะไรตามสถานะการพำนักของคุณ ทั้ง 4 ธนาคารมีเบอร์ให้คำปรึกษาสำหรับชาวต่างชาติ",
+        "en": "Ask whether the branch handles foreigner business, offers foreign-language help, and which documents your status needs. All four banks have foreign-language or foreigner-only lines."
+      }
+    },
+    {
+      "step": 2,
+      "title": {
+        "ko": "서류 준비",
+        "th": "เตรียมเอกสาร",
+        "en": "Prepare documents"
+      },
+      "body": {
+        "ko": "신분증 원본(ARC 또는 여권), 거소확인·금융거래 목적 확인서류 1개 이상, 본인 명의 국내 휴대폰. 이름 철자와 띄어쓰기를 신분증과 맞춘다.",
+        "th": "เอกสารยืนยันตัวตนตัวจริง (ARC หรือหนังสือเดินทาง) เอกสารยืนยันที่อยู่/วัตถุประสงค์อย่างน้อย 1 ฉบับ และโทรศัพท์เกาหลีในชื่อตัวเอง ตรวจชื่อให้สะกดและเว้นวรรคตรงกับเอกสาร",
+        "en": "Original ID (ARC or passport), at least one address/purpose document, and your own Korean phone. Match name spelling and spacing to your ID."
+      }
+    },
+    {
+      "step": 3,
+      "title": {
+        "ko": "방문·대기",
+        "th": "ไปสาขาและรับคิว",
+        "en": "Visit and take a number"
+      },
+      "body": {
+        "ko": "은행 창구는 보통 평일 09:00~16:00. 외국인 고객이 많은 지점은 대기가 길 수 있어 오전 방문을 권장한다.",
+        "th": "เคาน์เตอร์ธนาคารโดยทั่วไปเปิดวันจันทร์–ศุกร์ 09:00–16:00 สาขาที่มีชาวต่างชาติเยอะอาจรอนาน แนะนำไปช่วงเช้า",
+        "en": "Bank counters are usually open weekdays 09:00–16:00. Branches with many foreign customers can have long waits; go in the morning."
+      }
+    },
+    {
+      "step": 4,
+      "title": {
+        "ko": "신청서·확인",
+        "th": "กรอกใบสมัครและตรวจสอบ",
+        "en": "Application and checks"
+      },
+      "body": {
+        "ko": "번호표를 뽑고 계좌 개설을 요청한다. 신청서에 등록번호·생년월일·주소·연락처·서명을 쓰고, 신분증 원본과 목적 증빙을 제시한다. 이름은 성(Family Name)과 이름(Given Name)을 나눠 정확히 적는다.",
+        "th": "กดบัตรคิวและแจ้งว่าเปิดบัญชี กรอกเลขทะเบียน วันเกิด ที่อยู่ เบอร์ติดต่อ และลงชื่อ ยื่นเอกสารตัวจริงและหลักฐานวัตถุประสงค์ เขียนชื่อแยกนามสกุล (Family Name) และชื่อ (Given Name) ให้ถูกต้อง",
+        "en": "Take a queue number and ask to open an account. Fill in registration number, birth date, address, phone and signature; show original ID and purpose documents. Write Family Name and Given Name separately and accurately."
+      }
+    },
+    {
+      "step": 5,
+      "title": {
+        "ko": "부가 서비스·확인",
+        "th": "บริการเสริมและตรวจสอบ",
+        "en": "Add-ons and confirmation"
+      },
+      "body": {
+        "ko": "체크카드, 인터넷·모바일뱅킹, 인증서, 해외송금(거래외국환은행 지정)까지 한 번에 신청한다. 나오기 전에 ① 일반/한도제한계좌 여부 ② 1일 한도 ③ 모바일뱅킹 가입 여부 ④ 통장 영문 이름 철자 ⑤ 한도 해제에 필요한 서류를 확인한다.",
+        "th": "สมัครบัตรเดบิต อินเทอร์เน็ต/โมบายแบงก์กิ้ง ใบรับรอง และโอนต่างประเทศ (ขึ้นทะเบียนธนาคารแลกเปลี่ยน) ให้ครบในครั้งเดียว ก่อนออกถามว่า ① เป็นบัญชีทั่วไปหรือบัญชีจำกัดวงเงิน ② วงเงินต่อวัน ③ สมัครโมบายแบงก์กิ้งแล้วหรือยัง ④ ชื่ออังกฤษในสมุดบัญชีถูกต้องไหม ⑤ ต้องใช้เอกสารอะไรเพื่อปลดล็อกวงเงิน",
+        "en": "Apply for debit card, internet/mobile banking, certificate and remittance (foreign-exchange bank registration) in one visit. Before leaving confirm: ① regular or limited account ② daily limit ③ mobile banking enrolled ④ English name on passbook ⑤ documents needed to lift the limit."
+      }
+    }
+  ],
+  "liftDocuments": [
+    {
+      "purpose": {
+        "ko": "급여 수령",
+        "th": "รับเงินเดือน",
+        "en": "Salary"
+      },
+      "docs": {
+        "ko": "재직증명서, 근로계약서, 급여명세서, 근로소득원천징수영수증, 건강보험자격득실확인서, 명함+사원증 등",
+        "th": "หนังสือรับรองการทำงาน สัญญาจ้าง สลิปเงินเดือน หนังสือรับรองการหักภาษี ณ ที่จ่าย หนังสือยืนยันสิทธิประกันสุขภาพ นามบัตร+บัตรพนักงาน ฯลฯ",
+        "en": "Employment certificate, labour contract, payslips, withholding receipt, NHIS eligibility certificate, business card + staff ID, etc."
+      }
+    },
+    {
+      "purpose": {
+        "ko": "아르바이트비 수령",
+        "th": "รับค่าจ้างพาร์ทไทม์",
+        "en": "Part-time pay"
+      },
+      "docs": {
+        "ko": "고용주의 사업자등록증 사본, 근로계약서, 급여명세표",
+        "th": "สำเนาใบจดทะเบียนธุรกิจของนายจ้าง สัญญาจ้างงาน สลิปค่าจ้าง",
+        "en": "Employer's business-registration copy, labour contract, payslip"
+      }
+    },
+    {
+      "purpose": {
+        "ko": "사업자금·사업",
+        "th": "เงินทุนธุรกิจ/ประกอบธุรกิจ",
+        "en": "Business funds"
+      },
+      "docs": {
+        "ko": "사업자등록증, 사업 관련 거래계약서, (전자)세금계산서, 재무제표 등",
+        "th": "ใบจดทะเบียนธุรกิจ สัญญาธุรกิจ ใบกำกับภาษี งบการเงิน ฯลฯ",
+        "en": "Business registration, business contract, tax invoices, financial statements, etc."
+      }
+    },
+    {
+      "purpose": {
+        "ko": "학업·연수",
+        "th": "การศึกษา/ฝึกอบรม",
+        "en": "Study / training"
+      },
+      "docs": {
+        "ko": "재학증명서, 입학허가서, 등록금 납입 영수증, 비자(유학·장기체류) 등",
+        "th": "หนังสือรับรองการเป็นนักศึกษา หนังสือตอบรับ ใบเสร็จค่าหน่วยกิต วีซ่านักเรียน/พำนักระยะยาว ฯลฯ",
+        "en": "Student certificate, admission letter, tuition receipt, student/long-stay visa, etc."
+      }
+    },
+    {
+      "purpose": {
+        "ko": "주거(월세·전세)",
+        "th": "ที่พัก (ค่าเช่า/เงินประกัน)",
+        "en": "Housing (rent/deposit)"
+      },
+      "docs": {
+        "ko": "임대차계약서, 보증금·월세 이체 내역",
+        "th": "สัญญาเช่า ประวัติการโอนค่าเช่า/เงินประกัน",
+        "en": "Lease contract, deposit/rent transfer records"
+      }
+    },
+    {
+      "purpose": {
+        "ko": "공과금·관리비",
+        "th": "ค่าสาธารณูปโภค/ค่าส่วนกลาง",
+        "en": "Utilities / maintenance"
+      },
+      "docs": {
+        "ko": "공과금 납입 영수증, 관리비 영수증",
+        "th": "ใบเสร็จค่าสาธารณูปโภค ใบเสร็จค่าส่วนกลาง",
+        "en": "Utility payment receipt, maintenance-fee receipt"
+      }
+    }
+  ],
+  "branchChecklist": {
+    "title": {
+      "ko": "지점을 나서기 전 5가지 질문",
+      "th": "5 คำถามก่อนออกจากสาขา",
+      "en": "Five questions before leaving the branch"
+    },
+    "items": [
+      {
+        "ko": "이 계좌는 일반 계좌인가요, 한도제한계좌인가요?",
+        "th": "บัญชีนี้เป็นบัญชีทั่วไปหรือบัญชีจำกัดวงเงิน",
+        "en": "Is this a regular account or a limited account?"
+      },
+      {
+        "ko": "이 계좌의 하루 한도는 얼마인가요?",
+        "th": "วงเงินต่อวันของบัญชีนี้เท่าไหร่",
+        "en": "What is the daily limit on this account?"
+      },
+      {
+        "ko": "지금 인터넷뱅킹·모바일뱅킹도 가입해 주실 수 있나요?",
+        "th": "สมัครอินเทอร์เน็ต/โมบายแบงก์กิ้งให้เลยได้ไหม",
+        "en": "Can you enroll me in internet/mobile banking now?"
+      },
+      {
+        "ko": "통장에 제 영문 이름 철자가 맞게 적혔나요?",
+        "th": "ชื่อภาษาอังกฤษในสมุดบัญชีสะกดถูกต้องไหม",
+        "en": "Is my English name spelled correctly on the passbook?"
+      },
+      {
+        "ko": "한도를 풀려면 어떤 서류가 필요한가요?",
+        "th": "ต้องใช้เอกสารอะไรเพื่อปลดล็อกวงเงิน",
+        "en": "Which documents are needed to lift the limit?"
+      }
+    ]
+  },
+  "faq": [
+    {
+      "q": {
+        "ko": "여권만으로 한국 은행 계좌를 만들 수 있나요?",
+        "th": "ใช้แค่หนังสือเดินทางเปิดบัญชีธนาคารเกาหลีได้ไหม",
+        "en": "Can I open a Korean bank account with just my passport?"
+      },
+      "a": {
+        "ko": "앱 비대면 개설은 불가능합니다. KB스타뱅킹은 외국인등록증·영주증·국내거소신고증만 인정하고 외국 여권은 받지 않으며, 신한 SOL Global도 한국에서 발급한 외국인 신분증이 있어야 비대면 개설이 됩니다. 다만 은행 창구에서는 여권으로 상담·개설이 가능한 은행이 있습니다(우리은행은 여권 또는 외국인등록증 안내). InvestKOREA 가이드라인은 여권·본국 신분증에 더해 거소확인 증빙(주소가 적힌 재직증명서, 공과금 영수증, 임대차계약서, 호텔 바우처, 병원 예약 내역 등 1개)과 금융거래 목적 확인서류를 요구합니다. 방문 전 지점에 전화해 확인하세요.",
+        "th": "เปิดผ่านแอปไม่ได้ KB스타뱅킹รับเฉพาะ ARC, ใบพำนักถาวร, 국내거소신고증 ไม่รับหนังสือเดินทางต่างประเทศ และ Shinhan SOL Global ก็ต้องมีเอกสารยืนยันตัวตนที่ออกในเกาหลี อย่างไรก็ตามที่เคาน์เตอร์สาขาบางธนาคารเปิดด้วยหนังสือเดินทางได้ (Woori ระบุหนังสือเดินทางหรือ ARC) แนวทาง InvestKOREA กำหนดให้ใช้หนังสือเดินทาง/เอกสารประเทศตัวเอง พร้อมเอกสารยืนยันที่พัก 1 ฉบับ (หนังสือรับรองการทำงานที่ระบุที่อยู่ ใบเสร็จค่าสาธารณูปโภค สัญญาเช่า บัตรกำนัลโรงแรม ใบนัดโรงพยาบาล ฯลฯ) และเอกสารวัตถุประสงค์ โทรตรวจสอบสาขาก่อนไป",
+        "en": "App opening is not available. KB Star Banking accepts only ARC, permanent-residence card or domestic residence certificate, not a foreign passport, and Shinhan SOL Global also requires Korean-issued foreigner ID. Some banks can open an account with a passport at a branch (Woori lists passport or ARC). InvestKOREA's guideline requires a passport/home-country ID plus one address-proof document (employment certificate showing address, utility receipt, lease, hotel voucher, hospital booking, etc.) and purpose documents. Call the branch before visiting."
+      },
+      "sourceIds": [
+        "s_kb_account",
+        "s_shinhan_news",
+        "s_investkorea",
+        "s_woori_guide"
+      ]
+    },
+    {
+      "q": {
+        "ko": "한도제한계좌의 1일 한도는 얼마인가요?",
+        "th": "บัญชีจำกัดวงเงินมีวงเงินต่อวันเท่าไหร่",
+        "en": "What are the daily limits of a limited account?"
+      },
+      "a": {
+        "ko": "2024년 5월 2일부터 창구 거래 1일 300만 원, 자동화기기(ATM) 출금·이체 1일 100만 원, 인터넷·모바일·폰뱅킹 이체 1일 100만 원입니다(하나은행·농협·부산은행은 2024년 5월 10일). 인터넷전문은행은 자체 한도(ATM·전자금융 100만~200만 원)를 씁니다. 한도는 출금·이체·인출에 적용되고 입금에는 적용되지 않습니다.",
+        "th": "ตั้งแต่วันที่ 2 พ.ค. 2024 เคาน์เตอร์ 3 ล้านวอนต่อวัน ตู้เอทีเอ็มถอน/โอน 1 ล้านวอนต่อวัน และโอนผ่านอินเทอร์เน็ต โมบาย โทรศัพท์ 1 ล้านวอนต่อวัน (Hana, NH, Busan มีผล 10 พ.ค. 2024) ธนาคารออนไลน์ใช้วงเงินของตัวเอง (ตู้เอทีเอ็ม/อิเล็กทรอนิกส์ 1–2 ล้านวอน) วงเงินจำกัดการถอนและโอน ไม่จำกัดการฝาก",
+        "en": "Since 2 May 2024: counter KRW 3,000,000/day, ATM withdrawal and transfer KRW 1,000,000/day, internet/mobile/phone transfer KRW 1,000,000/day (Hana, NH and Busan Bank from 10 May 2024). Internet-only banks keep their own limits (ATM/electronic KRW 1–2 million). The limits apply to withdrawals and transfers, not deposits."
+      },
+      "sourceIds": [
+        "s_fsc_limit",
+        "s_hana_faq",
+        "s_shinhan_guide"
+      ]
+    },
+    {
+      "q": {
+        "ko": "한도제한은 어떻게 푸나요?",
+        "th": "ปลดล็อกวงเงินจำกัดได้อย่างไร",
+        "en": "How do I lift the limited-account cap?"
+      },
+      "a": {
+        "ko": "계좌를 어떤 목적으로 쓰는지 보여 주는 서류를 은행에 내고 해제를 신청합니다. 급여통장이면 재직증명서·근로계약서·급여명세서, 유학생이면 재학증명서·등록금 납입 영수증, 월세·전세면 임대차계약서, 공과금이면 납부 영수증, 사업자면 사업자등록증·거래계약서가 대표적입니다. 지점 방문 외에 앱·팩스로 신청할 수 있는 은행도 있습니다(하나은행 하나원큐 앱, KB스타뱅킹 조건부). 서류를 내도 은행 심사에서 거절될 수 있고 추가 서류를 요청받을 수 있습니다.",
+        "th": "ยื่นเอกสารแสดงวัตถุประสงค์การใช้บัญชีและขอปลดล็อก เช่น บัญชีเงินเดือนใช้หนังสือรับรองการทำงาน สัญญาจ้าง สลิปเงินเดือน; นักศึกษาใช้หนังสือรับรองการเป็นนักศึกษา ใบเสร็จค่าหน่วยกิต; ค่าเช่าใช้สัญญาเช่า; ค่าสาธารณูปโภคใช้ใบเสร็จ; ร้านค้าใช้ใบจดทะเบียนธุรกิจ/สัญญาธุรกิจ บางธนาคารยื่นผ่านแอปหรือแฟกซ์ได้ (Hana OneQ, KB스타뱅킹 ตามเงื่อนไข) แม้ยื่นเอกสารครบ ธนาคารอาจปฏิเสธหรือขอเอกสารเพิ่มได้",
+        "en": "Submit documents showing the account's purpose and apply to lift the limit. Typical examples: salary (employment certificate, labour contract, payslips), student (student certificate, tuition receipt), rent (lease), utilities (receipts), business (business registration, contract). Some banks allow app/fax applications (Hana OneQ app; KB Star Banking under conditions). Even with documents, the bank may refuse or request more."
+      },
+      "sourceIds": [
+        "s_hana_faq",
+        "s_kb_think_limit",
+        "s_settled",
+        "s_fsc_limit"
+      ]
+    },
+    {
+      "q": {
+        "ko": "외국인도 체크카드를 바로 받을 수 있나요?",
+        "th": "ชาวต่างชาติสมัครบัตรเดบิตได้ทันทีไหม",
+        "en": "Can foreigners get a debit card right away?"
+      },
+      "a": {
+        "ko": "계좌 개설과 함께 체크카드를 신청할 수 있고, 외국인등록증이 있으면 대부분 발급이 가능합니다. 신한은 비대면 계좌 개설 마지막 단계에서 외국인 체크카드를 신청할 수 있고 카드는 영업일 기준 3~5일 내 등록 주소로 배송됩니다(후불교통·VISA 해외결제는 상품별 선택). 우리은행은 외국인등록증, 또는 여권+추가 신분증(자국 신용카드·한국 공과금 영수증 등)으로 외국인 체크카드를 안내합니다. 신용카드는 소득 증빙과 국내 체류·거래 기록, 카드사 심사가 필요해 첫 카드는 체크카드가 현실적입니다.",
+        "th": "สมัครบัตรเดบิตพร้อมเปิดบัญชีได้ และถ้ามี ARC ส่วนใหญ่สมัครได้ Shinhan สมัครบัตรเดบิตต่างชาติได้ในขั้นสุดท้ายของการเปิดบัญชีออนไลน์ บัตรจัดส่งภายใน 3–5 วันทำการ (บัตรโดยสารจ่ายภายหลัง/VISA ต่างประเทศเลือกตามผลิตภัณฑ์) Woori ให้ข้อมูลบัตรเดบิตต่างชาติด้วย ARC หรือหนังสือเดินทาง + เอกสารเพิ่ม (บัตรเครดิตประเทศตัวเอง/ใบเสร็จค่าสาธารณูปโภคเกาหลี ฯลฯ) บัตรเครดิตต้องใช้เอกสารรายได้ ประวัติพำนัก/ธุรกรรม และการพิจารณาของบริษัทบัตร บัตรแรกที่ทำได้จริงคือบัตรเดบิต",
+        "en": "You can apply for a debit card together with the account, and most banks issue one to ARC holders. Shinhan allows the foreigner debit-card application at the last step of online account opening; the card is delivered in 3–5 business days to the registered address (postpaid transit/VISA overseas options vary by product). Woori lists foreigner debit cards with an ARC, or passport plus extra ID (home credit card, Korean utility receipt, etc.). Credit cards require income documents, Korean residence/transaction history and card-company review, so a debit card is the practical first card."
+      },
+      "sourceIds": [
+        "s_shinhan_news",
+        "s_koreafaq_debit",
+        "s_seoul_myplus",
+        "s_woori_guide"
+      ]
+    },
+    {
+      "q": {
+        "ko": "KB스타뱅킹·신한 SOL Global·하나 Hana EZ·우리WON글로벌 중 무엇을 쓰면 되나요?",
+        "th": "ควรใช้แอป KB스타뱅킹, Shinhan SOL Global, Hana EZ หรือ Woori WON Global",
+        "en": "Which app should I use: KB Star Banking, Shinhan SOL Global, Hana EZ or Woori WON Global?"
+      },
+      "a": {
+        "ko": "네 모두 태국어를 지원합니다. 한국어가 편하지 않으면 외국인 전용 앱인 신한 SOL Global(16개 언어), 하나 Hana EZ(16개 언어), 우리 우리WON글로벌(17개 언어)이 메뉴가 더 단순합니다. KB스타뱅킹은 다국어 페이지(태국어 포함)에서 계좌·거래내역 조회, 환율 조회, 거래외국환은행 지정, 해외송금, KB국민인증서 로그인을 쓸 수 있습니다. 해외송금이 잦으면 하나, 출국만기보험금 신청까지 앱에서 하려면 우리, 여권만 있고 지점 방문이 필요하면 아무 은행이나 가능한 계좌·서류를 먼저 전화로 확인하세요.",
+        "th": "ทั้งสี่รองรับภาษาไทย ถ้าไม่ถนัดภาษาเกาหลี แอปเฉพาะชาวต่างชาติอย่าง Shinhan SOL Global (16 ภาษา), Hana EZ (16 ภาษา) และ Woori WON Global (17 ภาษา) มีเมนูเรียบง่ายกว่า KB스타뱅킹ใช้หน้าเมนูหลายภาษา (รวมไทย) ดูบัญชี/ประวัติ อัตราแลกเปลี่ยน ขึ้นทะเบียนธนาคารแลกเปลี่ยน โอนต่างประเทศ และลงชื่อด้วยใบรับรอง KB국민 ถ้าโอนต่างประเทศบ่อยเลือก Hana ถ้าอยากยื่นเงินประกันออกผ่านแอปเลือก Woori ถ้ามีแค่หนังสือเดินทางและต้องไปสาขา ให้โทรถามทั้งสี่ธนาคารว่าบัญชีไหน/เอกสารอะไรทำได้ก่อน",
+        "en": "All four support Thai. If Korean is difficult, the foreigner-only apps — Shinhan SOL Global (16 languages), Hana EZ (16), Woori WON Global (17) — have simpler menus. KB Star Banking's multilingual pages (including Thai) cover account/transaction history, exchange rates, foreign-exchange bank registration, remittance and KB Kookmin certificate login. If you remit often, Hana; to file a departure-insurance claim in the app, Woori; with a passport only and a branch visit, call the banks first to confirm which account and documents work."
+      },
+      "sourceIds": [
+        "s_kb_multilingual",
+        "s_shinhan_solglobal",
+        "s_hana_ez_app",
+        "s_woori_appstore"
+      ]
+    },
+    {
+      "q": {
+        "ko": "ARC를 받은 뒤 여권으로 만든 계좌는 어떻게 하나요?",
+        "th": "หลังได้ ARC ต้องทำอย่างไรกับบัญชีที่เปิดด้วยหนังสือเดินทาง",
+        "en": "What happens to a passport-opened account after I get my ARC?"
+      },
+      "a": {
+        "ko": "계좌는 계속 쓸 수 있지만, 은행에 등록된 신분 번호를 여권번호에서 외국인등록번호로 바꾸는 것이 원칙입니다. 금융실명법 시행령상 외국인의 실명은 등록외국인기록표의 성명·등록번호이고, ARC가 발급되지 않은 사람만 여권 등이 실명으로 인정됩니다. 우리은행은 여권으로 계좌를 연 고객이 ARC를 받으면 여권과 ARC를 모두 가지고 오라고 안내합니다. 여권과 ARC를 지참해 지점에 방문해 변경하세요.",
+        "th": "บัญชียังใช้ต่อได้ แต่โดยหลักต้องเปลี่ยนเลขประจำตัวที่ธนาคารลงทะเบียนจากเลขหนังสือเดินทางเป็นเลข ARC ตามกฎหมายชื่อจริงของชาวต่างชาติคือชื่อและเลขในทะเบียนคนต่างด้าว และหนังสือเดินทางใช้ได้เฉพาะก่อนมี ARC Woori แนะนำให้นำหนังสือเดินทางและ ARC ทั้งสองอย่างไปที่สาขาเพื่อเปลี่ยนข้อมูล",
+        "en": "The account remains usable, but the registered ID number should be changed from the passport number to the ARC number. Under the enforcement decree of the Financial Real-Name Act, a foreigner's legal name is the name and number in the alien registration record; a passport is accepted only before ARC issuance. Woori asks customers to bring both passport and ARC to the branch for the change."
+      },
+      "sourceIds": [
+        "s_kstudytimes",
+        "s_woori_dxtalk",
+        "s_mitra_passport"
+      ]
+    },
+    {
+      "q": {
+        "ko": "우리은행 일반 앱으로는 계좌를 못 여나요?",
+        "th": "เปิดบัญชีผ่านแอป 일반ของ Woori ไม่ได้หรือ",
+        "en": "Can I open an account in Woori's regular app?"
+      },
+      "a": {
+        "ko": "우리은행 일반 비대면 계좌 개설 채널은 '대한민국 국적의 만 17세 이상 개인고객(외국인 거래불가)'으로 안내되어 외국인은 이용할 수 없습니다. 대신 외국인 전용 앱 우리WON글로벌에 '계좌 신규' 기능이 있고 17개 언어를 지원합니다. 비대면 개설 요건과 제출서류는 은행이 공개하지 않았으므로 외국인 전용 상담 1599-2288(평일 09:00~18:00)로 확인하세요. 비대면으로 열면 한도제한계좌로 개설됩니다.",
+        "th": "ช่องทางเปิดบัญชีออนไลน์ทั่วไปของ Woori ระบุว่าเป็น 'บุคคลสัญชาติเกาหลีอายุ 17 ปีขึ้นไป (ชาวต่างชาติทำรายการไม่ได้)' แต่แอปเฉพาะชาวต่างชาติ Woori WON Global มีฟังก์ชัน 'เปิดบัญชีใหม่' และรองรับ 17 ภาษา เงื่อนไขและเอกสารไม่ได้เผยแพร่ ให้โทร 1599-2288 (จันทร์–ศุกร์ 09:00–18:00) บัญชีที่เปิดออนไลน์จะเป็นบัญชีจำกัดวงเงิน",
+        "en": "Woori's regular online account channel states it is for 'Korean nationals aged 17+ (foreigners not accepted)'. The foreigner-only Woori WON Global app has a 'new account' function in 17 languages. Requirements and documents are not published; call 1599-2288 (weekdays 09:00–18:00). Online-opened accounts are limited accounts."
+      },
+      "sourceIds": [
+        "s_woori_dxtalk",
+        "s_woori_global",
+        "s_woori_appstore"
+      ]
+    },
+    {
+      "q": {
+        "ko": "통장이나 체크카드를 남에게 빌려주면 어떻게 되나요?",
+        "th": "ให้ยืมสมุดบัญชีหรือบัตรเดบิตให้ผู้อื่นจะเกิดอะไรขึ้น",
+        "en": "What happens if I lend my passbook or debit card?"
+      },
+      "a": {
+        "ko": "통장·체크카드·비밀번호·OTP를 남에게 빌려주거나 양도하는 것은 대포통장으로 형사처벌 대상이며, 외국인도 예외가 아닙니다. '아는 사람이 잠깐 쓰겠다'는 부탁이 가장 흔한 경로입니다. 계좌가 사기이용계좌로 쓰이면 거래 한도 축소와 신규 계좌 개설 제한이 이어지고, 한국 체류에 불이익이 생길 수 있습니다. 통장과 카드는 어떤 경우에도 빌려주지 말고, 쓰지 않는 카드는 해지하거나 분실 신고하세요.",
+        "th": "การให้ยืมหรือโอนสมุดบัญชี บัตรเดบิต รหัสผ่าน หรือ OTP ถือเป็นความผิดอาญาในฐานะบัญชีม้า และใช้กับชาวต่างชาติด้วย คำขอ 'ให้ยืมใช้แป๊บเดียว' เป็นช่องทางที่พบบ่อยที่สุด หากบัญชีถูกใช้เป็นบัญชีรับเงินฉ้อโกง จะถูกลดวงเงินและจำกัดการเปิดบัญชีใหม่ และอาจส่งผลเสียต่อการพำนักในเกาหลี ห้ามให้ยืมเด็ดขาด หากไม่ใช้บัตรแล้วให้ยกเลิกหรือแจ้งหาย",
+        "en": "Lending or transferring your passbook, debit card, password or OTP is a criminal offence as a dump account, and applies to foreigners too. 'Let me borrow it for a bit' is the most common route. If the account is used for fraud, limits are cut and new account opening is restricted, which can hurt your stay in Korea. Never lend them; cancel unused cards or report them lost."
+      },
+      "sourceIds": [
+        "s_woori_guide",
+        "s_kstudytimes",
+        "s_hana_faq"
+      ]
+    },
+    {
+      "q": {
+        "ko": "외국인 해외송금 한도는 얼마인가요?",
+        "th": "วงเงินโอนเงินต่างประเทศของชาวต่างชาติเท่าไหร่",
+        "en": "What is the overseas remittance limit for foreigners?"
+      },
+      "a": {
+        "ko": "우리은행 안내 기준, 취득경위 입증서류가 없으면 연간 미화 5만 달러 한도로 거래외국환은행 지정(지정항목 08)을 한 뒤 송금할 수 있고, 급여명세서·외환매입증명서 등 입증서류가 있으면 그 증빙 금액 내에서 송금할 수 있습니다. 은행·체류자격·목적에 따라 기준이 다르므로 거래 은행에 확인하세요. 국내 송금 앱(한패스·센트비·와이어바알리 등)의 수수료·한도와 비교해 보는 것도 좋습니다.",
+        "th": "ตามแนวทาง Woori หากไม่มีเอกสารพิสูจน์ที่มาของเงิน จะขึ้นทะเบียนธนาคารแลกเปลี่ยน (รหัส 08) ในวงเงินไม่เกิน 50,000 ดอลลาร์สหรัฐต่อปีแล้วจึงโอนได้ หากมีเอกสารเช่น สลิปเงินเดือน ใบรับรองการซื้อเงินตราต่างประเทศ จะโอนได้ภายในวงเงินตามเอกสาร เกณฑ์ต่างกันตามธนาคาร สถานะการพำนัก และวัตถุประสงค์ ตรวจสอบกับธนาคารที่ใช้ และลองเปรียบเทียบค่าธรรมเนียม/วงเงินกับแอปโอนเงินในเกาหลี (Hanpass, SentBe, WireBarley ฯลฯ)",
+        "en": "Per Woori guidance: without source-of-funds documents, you can register a foreign-exchange bank (item 08) for up to USD 50,000 per year and remit; with documents such as payslips or foreign-exchange purchase certificates, you can remit within the documented amount. Rules vary by bank, status and purpose — check with your bank. It is worth comparing fees and limits with Korean remittance apps (Hanpass, SentBe, WireBarley, etc.)."
+      },
+      "sourceIds": [
+        "s_woori_dxtalk",
+        "s_woori_guide"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s_investkorea",
+      "title": "외국인의 은행계좌 개설 가이드라인 (2024.08)",
+      "org": "InvestKOREA (대한무역투자진흥공사)",
+      "url": "https://www.investkorea.org/ik-kr/bbs/i-276/down.do?atfile_sn=1&bbs_id=30&data_ty_cd=A&ntt_sn=490610",
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "s_fsc_limit",
+      "title": "보도자료: 2024.5.2.부터 한도제한계좌 이체·ATM 거래한도 30만원→100만원 상향",
+      "org": "금융위원회",
+      "url": "https://www.fsc.go.kr/no010101/82205",
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "s_kb_account",
+      "title": "외국인 계좌 개설 방법 | KB국민은행에서 금융생활 시작해요 (2026.06.02 심의)",
+      "org": "KB국민은행 KB Think",
+      "url": "https://kbthink.com/saving-guide/foreigner-account.html",
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "s_kb_globalstar",
+      "title": "외국인 통장 개설부터 적금 가입까지 | KB Global Star 혜택 총정리 (2026.08.21 기준)",
+      "org": "KB국민은행 KB Think",
+      "url": "https://kbthink.com/savings/basics/kb-global-star-savings.html",
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "s_kb_multilingual",
+      "title": "KB스타뱅킹, 다국어 서비스 지원 언어 및 기능 확대 (2024.10.29)",
+      "org": "뉴스핌",
+      "url": "https://ir.newspim.com/news/view/20241029000455",
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "s_kb_think_limit",
+      "title": "한도제한계좌 해제 안내(2026.09.07 기준, 2차 인용) 및 KB Think 안내",
+      "org": "KB국민은행 / 쉬운재테크 정리",
+      "url": "https://www.easyzetec.com/blog/limit-restricted-account-release-purpose-proof-documents",
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "s_shinhan_guide",
+      "title": "외국인 은행 계좌 개설 가이드: 필요 서류부터 한도제한계좌 해제까지 (2026.09.17)",
+      "org": "신한은행 SOL Git",
+      "url": "https://solgit.shinhan.com/sc26090570.html",
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "s_shinhan_news",
+      "title": "외국인 계좌개설: 은행 방문 없이 모바일로 끝내는 비대면 통장 만들기 (2026.09.23)",
+      "org": "신한은행 외환고객솔루션부 (SOL Git)",
+      "url": "https://solgit.shinhan.com/sc26090275.html",
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "s_shinhan_news2",
+      "title": "외국인도 비대면으로 척척! 신한 SOL글로벌 하나로 끝내는 스마트 뱅킹 (2026.10.07)",
+      "org": "신한은행 SOL Git",
+      "url": "https://solgit.shinhan.com/sc26080031.html",
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "s_shinhan_solglobal",
+      "title": "SOL Global 앱 — 외국인을 위한 금융 SOLution (16개 언어)",
+      "org": "SHINHAN BANK (App Store)",
+      "url": "https://apps.apple.com/kr/app/sol-global/id1190468026",
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "s_tfcom",
+      "title": "영상통화 인증도 안내하는 신한은행 외국인 계좌개설의 준비물 (2026.11.01)",
+      "org": "TF",
+      "url": "https://www.tfcom.kr/2026/11/blog-post.html",
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "s_hana_faq",
+      "title": "자주하는 질문: 금융거래한도계좌란? 한도·해제 방법",
+      "org": "하나은행",
+      "url": "https://www.hanabank.com/cont/customer/customer01/index,1,list,4.jsp",
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "s_hana_ez_news",
+      "title": "하나은행, Hana EZ 고도화로 외국인 디지털금융 강화 (2026.01.21)",
+      "org": "이데일리",
+      "url": "https://www.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=03096326645320016",
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "s_hana_ez_app",
+      "title": "Hana EZ 하나은행 해외송금 전용 다국어 뱅킹 앱",
+      "org": "하나은행 (App Store)",
+      "url": "https://apps.apple.com/kr/app/hana-ez-%ED%95%98%EB%82%98%EC%9D%80%ED%96%89-%ED%95%B4%EC%99%B8%EC%86%A1%EA%B8%88-%EC%A0%84%EC%9A%A9-%EB%8B%A4%EA%B5%AD%EC%96%B4-%EB%B1%85%ED%82%B9/id1472964746",
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "s_hana_ez_haniseoul",
+      "title": "하나은행 Hana EZ 앱 완벽 가이드: 16개 다국어 지원·해외 송금 팁",
+      "org": "HaniSeoul",
+      "url": "https://www.haniseoul.com/ko/blogs/hana-ez-foreigner-app",
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "s_hana_appstore",
+      "title": "하나은행 Hana EZ 출시·개편 기사 (2025.11.24)",
+      "org": "이데일리",
+      "url": "https://www.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=04313206642369000",
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "s_woori_global",
+      "title": "우리WON글로벌 — 외국인 전용 모바일 뱅킹",
+      "org": "우리은행",
+      "url": "https://svc.wooribank.com/svc/Dream?withyou=SFSBK0014",
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "s_woori_news",
+      "title": "우리은행, 17개 언어 지원 외국인 전용 '우리WON글로벌' 출시 (2023.11.09)",
+      "org": "뉴스핌",
+      "url": "https://www.newspim.com/news/view/20231109000251",
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "s_woori_appstore",
+      "title": "우리WON글로벌 앱",
+      "org": "우리은행 (App Store)",
+      "url": "https://apps.apple.com/kr/app/%EC%9A%B0%EB%A6%ACwon%EA%B8%80%EB%A1%9C%EB%B2%8C/id667834896",
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "s_woori_dxtalk",
+      "title": "우리은행 외국인 계좌 개설 방법과 필요 서류 (2026.09.16 갱신)",
+      "org": "한국 살기 (dxtalk)",
+      "url": "https://korea.dxtalk.net/wooribank-account-open/",
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "s_woori_guide",
+      "title": "우리은행 외국인 안내(Banking Guide for Foreign Customers)·비거주자 송금 한도 (2차 정리)",
+      "org": "한국 살기 (dxtalk)",
+      "url": "https://korea.dxtalk.net/wooribank-account-open/",
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "s_koreafaq_debit",
+      "title": "Korean Debit Card for Foreigners: You Need a Residence Card First (2026.10.25)",
+      "org": "Korea FAQ",
+      "url": "https://koreafaq.com/korean-debit-card-for-foreigners/",
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "s_kstudytimes",
+      "title": "유학생 은행 계좌 개설, 외국인등록증 전후로 달라진다 (2026.11.02)",
+      "org": "K-Study Times",
+      "url": "https://kstudytimes.kr/news/visa/2026/11/bank-account-international-students-korea-arc-limit?lang=ko",
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "s_settled",
+      "title": "외국인 은행 계좌 개설 방법 2026: 준비 서류·한도제한계좌 (2026.10.06)",
+      "org": "Settled in Korea",
+      "url": "https://settledinkorea.com/ko/foreigner-bank-account/",
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "s_seoul_myplus",
+      "title": "금융·은행 — 계좌 개설·체크카드·간편 해외송금",
+      "org": "My Seoul Plus (서울시 외국인 생활정보)",
+      "url": "https://global.seoul.go.kr/hmpg/finf/elsi/bank/contPageDetail.do?conts_no=D33ECD427008493587BA03F2F9A86699",
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "s_mitra_passport",
+      "title": "여권으로 만든 통장 — 외국인등록증이 나오면 번호를 바꾸고 모바일뱅킹을 쓸 수 있습니다 (2026.10.13)",
+      "org": "Mitra Korea",
+      "url": "https://mitrakorea.com/ko/bank-passport-to-arc",
+      "checkedAt": "2026-12-21"
+    }
+  ]
+}

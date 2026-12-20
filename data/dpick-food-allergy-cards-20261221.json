@@ -1,0 +1,2009 @@
+{
+  "schema": "dpick-food-allergy-cards/v1",
+  "kind": "food-allergy-cards",
+  "version": "1.0",
+  "generatedAt": "2026-12-20T16:20:00Z",
+  "generatedAtKst": "2026-12-21 01:20 KST",
+  "asOfDate": "2026-12-21",
+  "site": "https://dpick.pages.dev",
+  "suggestedPath": "/guides/korea-food-allergy-cards",
+  "locales": [
+    "ko",
+    "th",
+    "en"
+  ],
+  "author": "DPick (모두) — una (@una78) 추가 과제 34",
+  "source": "una (@una78) 추가 과제 34 — 서울·부산·제주 맛집·카페·야시장 외국인 실전 팁 & 알레르기 주문 카드 문구 JSON",
+  "purpose": "한국을 여행하는 외국인(특히 태국인)이 서울·부산·제주에서 식당·카페·야시장·포장마차를 이용할 때 알아야 할 주문 에티켓과, 알레르기·식이제한 10종을 직원에게 그대로 보여줄 수 있는 큰 한국어 주문 카드 문구(TH/EN 번역 포함)를 제공한다.",
+  "counts": {
+    "cities": 3,
+    "diningEtiquette": 10,
+    "marketTips": 8,
+    "allergyCards": 10,
+    "phrases": 18,
+    "emergencyNumbers": 3,
+    "sources": 12
+  },
+  "conventions": {
+    "locales": "모든 문장 필드는 ko/th/en 3개 언어로 제공한다. bigText는 ko/th/en 줄 수를 같게 맞춘다.",
+    "showCard": "하기드(bigText.ko)가 가장 크게 인쇄되어 직원에게 보여주는 본문이다. th/en은 손님이 뜻을 확인하는 번역이며, 직원에게는 한국어 문구를 먼저 보여준다.",
+    "thaiCurrency": "태국어에서 한국 원화는 반드시 'วอน'으로만 쓰고 태국 바트 표기는 쓰지 않는다.",
+    "allergySafety": "알레르기 카드는 의학적 진단이 아니며, 교차오염 가능성은 직원이 확인해야 한다. 심한 알레르기(아나필락시스)는 119 신고가 우선이다.",
+    "citation": "식당 에티켓·시장 정보는 공개 관광 안내와 현지 관행을 정리한 편집 정보이며, 가격·영업시간은 방문 시점에 확인해야 한다."
+  },
+  "disclaimer": {
+    "ko": "이 문서는 한국 식당·카페·야시장 이용 예절과 알레르기 주문 문구를 정리한 참고 자료이며 의학·식품 안전 자문이 아닙니다. 같은 주방·조리대·튀김기름을 공유하면 미량·교차오염이 생길 수 있으므로 직원에게 재료와 조리 과정을 확인하세요. 심한 알레르기 증상(호흡 곤란, 얼굴·목 부종, 혼절)이 나타나면 즉시 119에 신고하고 처방받은 에피네프린 자가주사기를 사용하세요.",
+    "th": "เอกสารนี้เป็นข้อมูลอ้างอิงเกี่ยวกับมารยาทการใช้ร้านอาหาร ร้านกาแฟ และตลาดกลางคืนในเกาหลี รวมถึงข้อความสั่งอาหารสำหรับผู้แพ้อาหาร ไม่ใช่คำแนะนำทางการแพทย์หรือความปลอดภัยอาหาร การใช้อุปกรณ์ทำครัว น้ำมันทอด และพื้นที่เตรียมอาหารร่วมกันอาจทำให้มีการปนเปื้อนข้ามได้ ควรสอบถามวัตถุดิบและขั้นตอนการทำกับพนักงาน หากมีอาการแพ้รุนแรง (หายใจลำบาก หน้าบวม/คอบวม หมดสติ) ให้โทร 119 ทันทีและใช้เครื่องฉีดอีพิเนฟรินที่แพทย์สั่ง",
+    "en": "This document is reference material on Korean restaurant, cafe and night-market etiquette and allergy ordering phrases; it is not medical or food-safety advice. Shared kitchens, prep surfaces and fryer oil can cause trace or cross-contamination, so confirm ingredients and preparation with staff. For severe allergic symptoms (breathing difficulty, swelling of face/throat, fainting), call 119 immediately and use a prescribed epinephrine auto-injector."
+  },
+  "quickSummary": {
+    "ko": "한국 식당은 보통 1인 1메뉴이고 물·반찬은 셀프인 곳이 많으며, 키오스크·테이블오더가 늘고 있고 팁은 없다. 야시장·포장마차는 현금과 계좌이체(토스·카카오페이 등)를 함께 준비하면 좋다. 알레르기·식이제한은 '큰 한국어 문구 카드'를 직원에게 보여주고, 숨은 재료(육수·액젓·간장·튀김옷·마요네즈)를 함께 확인한다. 돼지고기·소고기·갑각류·생선·견과류·유제품·계란·밀/글루텐·알코올·매운맛 10종 카드를 제공한다.",
+    "th": "ร้านอาหารเกาหลีส่วนใหญ่สั่งอย่างน้อยคนละ 1 เมนู น้ำและเครื่องเคียงมักเป็นแบบบริการตัวเอง ร้านেনhancingത്തിൽใช้คีออสก์หรือTable Order มากขึ้น และไม่มีธรรมเนียมทิป ตลาดกลางคืนและแผงลอยควรเตรียมทั้งเงินสดและการโอนผ่านบัญชี (Toss, KakaoPay ฯลฯ) อาหารแพ้/ข้อจำกัดการกิน ให้ยื่นการ์ดข้อความภาษาเกาหลีตัวใหญ่ให้พนักงานดู และตรวจสอบส่วนผสมที่ซ่อนอยู่ (น้ำซุป น้ำปลา ซีอิ๊ว แป้งทอด มายองเนส) การ์ด 10 แบบ: งดหมู งดเนื้อวัว งดสัตว์เปลือกแข็ง งดปลา งดถั่วและเมล็ดไม้ งดนม งดไข่ งดข้าวสาลี/กลูเตน งดแอลกอฮอล์ และไม่เผ็ด",
+    "en": "Korean restaurants usually expect one menu item per person, water and side dishes are often self-service, kiosks and table-order tablets are common, and there is no tipping. At night markets and street stalls, bring both cash and a bank-transfer app (Toss, KakaoPay, etc.). For allergies or dietary limits, show staff the large Korean text card and check hidden ingredients (broth, fish sauce, soy sauce, batter, mayonnaise). Ten cards are provided: no pork, no beef, no crustaceans, no fish, no nuts, no dairy, no egg, no wheat/gluten, no alcohol and mild/not spicy."
+  },
+  "howToUse": {
+    "title": {
+      "ko": "알레르기 카드 사용법",
+      "th": "วิธีใช้การ์ดแพ้อาหาร",
+      "en": "How to use the allergy cards"
+    },
+    "steps": [
+      {
+        "ko": "인쇄: 카드 한 장에 한 가지 제한만 담는다. A5 또는 A4 반 접기, 한국어 문구를 가장 크게(36pt 이상) 인쇄하고 TH/EN은 작게 아래에 둔다.",
+        "th": "การพิมพ์: หนึ่งการ์ดหนึ่งข้อจำกัด พิมพ์ขนาด A5 หรือ A4 พับครึ่ง ข้อความภาษาเกาหลีตัวใหญ่ที่สุด (36pt ขึ้นไป) ส่วนไทย/อังกฤษตัวเล็กด้านล่าง",
+        "en": "Print: one restriction per card. A5 or folded A4; Korean text largest (36pt+), Thai/English smaller below."
+      },
+      {
+        "ko": "주문 전에 카드를 먼저 보여주고, 직원이 읽을 시간을 준다. '알레르기'는 생명과 관련될 수 있음을 손짓으로 강조해도 좋다.",
+        "th": "ก่อนสั่งให้ยื่นการ์ดให้พนักงานดูก่อนและรอให้อ่าน อาจใช้ท่าทางเน้นว่าเป็นเรื่องภูมิแพ้ที่รุนแรงได้",
+        "en": "Show the card before ordering and let staff read it. You may gesture to stress that an allergy can be serious."
+      },
+      {
+        "ko": "직원이 재료를 확인하면 '고맙습니다'라고 하고, 불확실하면 다른 메뉴를 고른다. 같은 튀김기름·조리대를 쓰는지도 묻는다.",
+        "th": "เมื่อพนักงานตรวจแล้วให้กล่าวขอบคุณ หากยังไม่แน่ใจให้เลือกเมนูอื่น และถามเรื่องน้ำมันทอด/พื้นที่เตรียมอาหารร่วม",
+        "en": "When staff confirm, say thank you; if unsure, choose another dish. Also ask about shared fryer oil or prep surfaces."
+      },
+      {
+        "ko": "심한 알레르기는 동행자에게도 카드 사진을 공유하고, 에피네프린 자가주사기가 있으면 소지한다. 증상 발생 시 119.",
+        "th": "ภูมิแพ้รุนแรงให้แชร์รูปการ์ดให้เพื่อนร่วมทาง และพกเครื่องฉีดอีพิเนฟรินถ้ามี อาการ 발생시 119",
+        "en": "For severe allergies, share a photo of the card with travel companions and carry an epinephrine auto-injector if prescribed. Call 119 if symptoms occur."
+      }
+    ]
+  },
+  "diningEtiquette": [
+    {
+      "id": "one-person-one-menu",
+      "order": 1,
+      "title": {
+        "ko": "1인 1메뉴",
+        "th": "สั่งอย่างน้อยคนละ 1 เมนู",
+        "en": "One menu item per person"
+      },
+      "what": {
+        "ko": "대부분 식당·카페는 손님 한 명당 메뉴 1개를 주문하는 것이 기본이다. 카페도 1인 1음료를 요구하는 곳이 많다. 국밥·냉면·찌개·덮밥은 각자 한 그릇, 고기구이·찌개는 함께 나눠 먹는다.",
+        "th": "ร้านอาหารและคาเฟ่ส่วนใหญ่คาดหวังให้สั่งอย่างน้อยคนละ 1 เมนู คาเฟ่ก็มักให้สั่งเครื่องดื่มคนละ 1 แก้ว กุกบับ/แนงมยอน/ชีกี/ข้าวหน้าต่างๆ สั่งคนละชาม ส่วนปิ้งย่างและชีกีกินร่วมกันได้",
+        "en": "Most restaurants and cafes expect one menu item per person; many cafes require one drink each. Soup/noodle/stew/rice-bowl dishes are individual; grilled meat and stews are shared."
+      },
+      "tip": {
+        "ko": "'1인 1메뉴'는 화면·벽에 적혀 있는 경우가 많다. 배가 덜 고프면 포장하거나 소분 메뉴를 고른다.",
+        "th": "มักมีป้าย '1 คน 1 เมนู' ติดไว้ หากไม่หิวมากให้สั่งแบบห่อกลับหรือเลือกเมนูเล็ก",
+        "en": "Signs often state 'one menu per person'. If not hungry, take away or pick a smaller dish."
+      }
+    },
+    {
+      "id": "water-banchan-self",
+      "order": 2,
+      "title": {
+        "ko": "물·반찬 셀프",
+        "th": "น้ำและเครื่องเคียงบริการตัวเอง",
+        "en": "Self-service water and side dishes"
+      },
+      "what": {
+        "ko": "물컵·정수기·반찬 리필 코너가 홀 한쪽에 있는 곳이 많다. 직원에게 말하지 않고 직접 가져오면 된다. 상추·깻잎·쌈장·마늘도 셀프인 경우가 있다.",
+        "th": "หลายร้านมีที่กดน้ำ แก้วน้ำ และมุมเติมเครื่องเคียง (반찬) ไว้ในร้าน ลุกไปตักเองได้เลย ผักกาดหอม ใบงา ซอส 쌈장 กระเทียม ก็บริการตัวเองเช่นกัน",
+        "en": "Many places have a water dispenser, cups and a side-dish refill corner in the dining area; help yourself. Lettuce, perilla leaves, ssamjang and garlic may also be self-service."
+      },
+      "tip": {
+        "ko": "반찬은 무료 리필이 보통이지만, 남기지 말고 먹을 만큼만 가져온다. 1인 1메뉴 규칙과 함께 운영된다.",
+        "th": "เครื่องเคียงเติมได้ฟรีโดยทั่วไป แต่ตักเท่าที่กินและไม่เหลือทิ้ง",
+        "en": "Side dishes are usually free to refill, but take only what you'll eat."
+      }
+    },
+    {
+      "id": "kiosk-table-order",
+      "order": 3,
+      "title": {
+        "ko": "키오스크·테이블오더",
+        "th": "คีออสก์และแท็บเล็ตสั่งอาหารที่โต๊ะ",
+        "en": "Kiosks and table-order tablets"
+      },
+      "what": {
+        "ko": "패스트푸드·분식·카페·일부 식당은 입구 키오스크로 주문·결제한다. 테이블오더는 탭에 메뉴가 떠 있고, 주문 후 직원이 가져다준다. 화면에 한국어만 있는 경우가 많으니 번역 앱이나 메뉴 사진을 활용한다.",
+        "th": "ร้านฟาสต์ฟู้ด ร้านบุนชิก คาเฟ่ และร้านอาหารบางแห่งใช้คีออสก์ที่ทางเข้าสั่งและจ่ายเงิน ส่วน Table Order เป็นแท็บเล็ตบนโต๊ะ สั่งแล้วพนักงานเสิร์ฟมา หน้าจอมักมีแต่ภาษาเกาหลี ใช้แอปแปลหรือรูปเมนูช่วยได้",
+        "en": "Fast-food, bunsik and cafe chains, and some restaurants use entrance kiosks for ordering and payment. Table-order tablets show the menu and staff deliver the food. Screens are often Korean-only; use a translation app or photos."
+      },
+      "tip": {
+        "ko": "키오스크에서 '포장(Take out)'과 '매장(Eat in)'을 먼저 고른다. 카드·계좌이체·일부 현금. 주문번호를 받으면 화면에 번호가 뜰 때 수령한다.",
+        "th": "ที่คีออสก์เลือก 'ห่อกลับ' หรือ 'ทานที่ร้าน' ก่อน จ่ายด้วยบัตร โอน หรือเงินสดบางร้าน รับเลขคิวแล้วรอเมื่อมีเลขขึ้นหน้าจอ",
+        "en": "On the kiosk choose take-out or eat-in first. Pay by card, transfer or sometimes cash. Take the order number and wait for it on screen."
+      }
+    },
+    {
+      "id": "no-tipping",
+      "order": 4,
+      "title": {
+        "ko": "팁 문화 없음",
+        "th": "ไม่มีธรรมเนียมทิป",
+        "en": "No tipping culture"
+      },
+      "what": {
+        "ko": "한국 식당·카페·택시에는 팁이 없다. 계산서에 봉사료가 붙는 경우도 거의 없고, 가격에 부가가치세가 포함된 경우가 많다. 팁을 얹지 않아도 서비스 불만이 생기지 않는다.",
+        "th": "ร้านอาหาร คาเฟ่ และแท็กซี่เกาหลีไม่มีธรรมเนียมทิป ใบเสร็จแทบไม่เคยมีค่าบริการเพิ่ม และราคามักรวม VAT แล้ว ไม่ต้องทิปก็ไม่ถือว่าผิด",
+        "en": "No tipping at Korean restaurants, cafes or taxis. Service charges are rare and prices often include VAT. Not tipping causes no issue."
+      },
+      "tip": {
+        "ko": "단체·호텔 레스토랑 등 일부만 서비스 차지가 있을 수 있으니 계산서 항목을 확인한다.",
+        "th": "ร้านอาหารโรงแรมหรือกลุ่ม 큰손님บางแห่งอาจมีค่าบริการ ตรวจใบเสร็จก่อนจ่าย",
+        "en": "A few hotel restaurants or large groups may add a service charge; check the bill."
+      }
+    },
+    {
+      "id": "takeout-delivery",
+      "order": 5,
+      "title": {
+        "ko": "포장·배달",
+        "th": "ห่อกลับและสั่งเดลิเวอรี",
+        "en": "Takeout and delivery"
+      },
+      "what": {
+        "ko": "포장은 '포장해 주세요' 또는 '테이크아웃이요'라고 한다. 배달은 배달의민족·요기요·쿠팡이츠 앱을 쓰며 외국인 재원은 본인 인증·결제수단이 필요해 막힐 수 있다. 편의점·길거리 음식도 대부분 포장 가능하다.",
+        "th": "สั่งห่อกลับพูดว่า '포장해 주세요' หรือ '테이크아웃이요' เดลิเวอรีใช้แอป 배달의민족, 요기요, 쿠팡이츠 ซึ่งชาวต่างชาติอาจติดขั้นตอนยืนยันตัวตน/ช่องทางจ่าย ร้านสะดวกซื้อและอาหารข้างทางมักห่อกลับได้",
+        "en": "For takeout say '포장해 주세요' or 'takeout'. Delivery uses Baemin, Yogiyo or Coupang Eats apps, where foreigners may hit identity/payment hurdles. Convenience stores and street food usually allow takeout."
+      },
+      "tip": {
+        "ko": "포장 용기값이 붙을 수 있다. 음식 알레르기가 있으면 포장 전에도 카드를 보여준다.",
+        "th": "อาจมีค่ากล่อง อาหารแพ้ก็ยื่นการ์ดก่อนห่อเช่นกัน",
+        "en": "A container fee may apply. Show the allergy card even for takeout."
+      }
+    },
+    {
+      "id": "paying-receipt",
+      "order": 6,
+      "title": {
+        "ko": "계산·영수증",
+        "th": "การชำระเงินและใบเสร็จ",
+        "en": "Paying and receipts"
+      },
+      "what": {
+        "ko": "식당은 보통 테이블에서 계산하거나 출구 카운터에서 계산한다. '계산해 주세요'라고 말하고, 카드·현금·계좌이체(토스·카카오페이 등)를 쓴다. 영수증은 요청하면 받는다.",
+        "th": "ร้านอาหารมักคิดเงินที่โต๊ะหรือเคาน์เตอร์ทางออก พูดว่า '계산해 주세요' จ่ายบัตร เงินสด หรือโอน (Toss, KakaoPay ฯลฯ) ขอใบเสร็จได้",
+        "en": "Restaurants usually take payment at the table or exit counter. Say '계산해 주세요' and pay by card, cash or transfer (Toss, KakaoPay, etc.). Ask for a receipt if needed."
+      },
+      "tip": {
+        "ko": "택스리펀(사후면세) 매장에서는 여권을 보여주고 물품판매확인서를 요청한다. 1회 1만5천 원 이상.",
+        "th": "ร้าน Tax Refund ให้แสดงหนังสือเดินทางและขอใบยืนยันการขายสินค้า (ขั้นต่ำ 15,000 วอนต่อครั้ง)",
+        "en": "At Tax Refund shops, show your passport and ask for the sales confirmation slip (from KRW 15,000 per purchase)."
+      }
+    },
+    {
+      "id": "sharing-grill",
+      "order": 7,
+      "title": {
+        "ko": "함께 먹는 문화(찌개·고기구이)",
+        "th": "วัฒนธรรมกินร่วมกัน (ชีกี·ปิ้งย่าง)",
+        "en": "Sharing culture (stew, BBQ)"
+      },
+      "what": {
+        "ko": "찌개·불고기·삼겹살·닭갈비는 가운데 큰 그릇·그릴에서 함께 먹고, 밥·국물은 각자 그릇에 덜어 먹는다. 고기는 직원이 잘라 주거나 직접 굽는다.",
+        "th": "ชีกี บุลโกกิ ซัมกยอบซัล ดักกัลบี วางกลางโต๊ะแล้วแบ่งกันกิน ข้าวและน้ำซุปตักใส่ชามตัวเอง เนื้อพนักงานตัดให้หรือย่างเอง",
+        "en": "Stew, bulgogi, samgyeopsal and dakgalbi are shared from a central pot or grill; rice and soup go into individual bowls. Staff may cut meat or you grill it."
+      },
+      "tip": {
+        "ko": "알레르기가 있으면 공용 그릴·집게·젓가락 교차오염을 확인한다. 소스(쌈장·간장·겨자)에 밀·대두·갑각류가 있을 수 있다.",
+        "th": "ถ้าแพ้อาหารให้ระวังการปนเปื้อนจากตะเกียบ/ที่คีบ/กระทะร่วม ซอส (ซัมจัง ซีอิ๊ว มัสตาร์ด) อาจมีข้าวสาลี ถั่วเหลือง หรือสัตว์เปลือกแข็ง",
+        "en": "With allergies, be mindful of shared grill/tongs/chopsticks. Sauces (ssamjang, soy, mustard) may contain wheat, soy or crustaceans."
+      }
+    },
+    {
+      "id": "waiting-queue",
+      "order": 8,
+      "title": {
+        "ko": "웨이팅·번호표",
+        "th": "รอคิวและบัตรคิว",
+        "en": "Waiting and queue numbers"
+      },
+      "what": {
+        "ko": "인기 식당은 입구 번호표 기계나 캐치테이블·테이블링 앱으로 대기한다. 이름·전화번호를 입력해야 하고, 호명 시 한국어 이름 발음이 어려울 수 있어 번호를 보여달라고 하면 좋다.",
+        "th": "ร้านดังใช้เครื่องออกคิวหน้าประตูหรือแอป Catchtable/Tableing ต้องกรอกชื่อและเบอร์โทร เวลาเรียกชื่อเกาหลีอาจออกเสียงยาก ให้ขอดูเลขคิวก็ได้",
+        "en": "Popular restaurants use a queue machine or Catchtable/Tableing apps. You enter a name and phone; Korean name pronunciation can be hard, so ask them to show the number."
+      },
+      "tip": {
+        "ko": "웨이팅이 길면 포장·다른 지점·비피크 시간대를 고려한다.",
+        "th": "ถ้ารอนานให้พิจารณาห่อกลับ สาขาอื่น หรือไปช่วงไม่พีค",
+        "en": "If the wait is long, consider takeout, another branch or off-peak hours."
+      }
+    },
+    {
+      "id": "alcohol-id",
+      "order": 9,
+      "title": {
+        "ko": "주류·신분증",
+        "th": "แอลกอฮอล์และบัตรประชาชน",
+        "en": "Alcohol and ID"
+      },
+      "what": {
+        "ko": "한국 성인 기준은 만 19세다. 술을 사거나 주문할 때 여권·외국인등록증 등 신분증을 요구할 수 있다. 식당에서 술을 마셔도 되지만 운전은 금지(혈중알코올 0.03% 이상 처벌).",
+        "th": "เกาหลีถือผู้ใหญ่ที่อายุ 19 ปีขึ้นไป การซื้อ/สั่งแอลกอฮอล์อาจขอหนังสือเดินทางหรือ ARC ขับรถหลังดื่มห้ามเด็ดขาด (แอลกอฮอล์ในเลือด 0.03% ขึ้นไปถือความผิด)",
+        "en": "Adulthood in Korea is age 19+. Buying or ordering alcohol may require a passport or ARC. Drinking at restaurants is fine, but never drive after drinking (0.03% BAC or more is punishable)."
+      },
+      "tip": {
+        "ko": "알코올 성분 자체를 피해야 하면 '알코올 제외' 카드를 보여주고 요리용 맛술·청주도 확인한다.",
+        "th": "หากต้องเลี่ยงแอลกอฮอล์จริง ให้ยื่นการ์ด 'งดแอลกอฮอล์' และตรวจน้ำปรุง/청주ด้วย",
+        "en": "If you must avoid alcohol itself, show the no-alcohol card and check cooking mirin/cheongju too."
+      }
+    },
+    {
+      "id": "tipping-not-tip-convenience",
+      "order": 10,
+      "title": {
+        "ko": "편의점·커피·길거리 간식",
+        "th": "ร้านสะดวกซื้อ กาแฟ และของกินเล่นข้างทาง",
+        "en": "Convenience stores, coffee and street snacks"
+      },
+      "what": {
+        "ko": "편의점은 계산대에서 바로 결제하고, 전자레인지·온수기를 무료로 쓴다. 길거리 간식(어묵·떡볶이·호떡·붕어빵)은 개수·가격을 말하고 현금·계좌이체·카드로 결제한다. 카페는 대부분 선불 주문이다.",
+        "th": "ร้านสะดวกซื้อจ่ายที่เคาน์เตอร์ ใช้ไมโครเวฟ/น้ำร้อนฟรี อาหารข้างทาง (ออ묵 ต๊อกบกกี โฮต็อก ปลาทอง) บอกจำนวน/ราคา จ่ายเงินสด โอน หรือบัตร คาเฟ่มักสั่งและจ่ายก่อน",
+        "en": "Convenience stores take payment at the counter and offer free microwaves/hot water. For street snacks (eomuk, tteokbokki, hotteok, bungeoppang) say the quantity/price and pay cash, transfer or card. Cafes are usually pay-first."
+      },
+      "tip": {
+        "ko": "어묵 국물은 셀프인 경우가 많다. 젓가락·컵은 반납 구역에 돌려놓는다.",
+        "th": "น้ำซุปออ묵มักบริการตัวเอง เก็บตะเกียบ/แก้วไว้จุดคืน",
+        "en": "Eomuk broth is often self-service. Return chopsticks and cups to the return spot."
+      }
+    }
+  ],
+  "cityGuides": {
+    "seoul": {
+      "id": "seoul",
+      "order": 1,
+      "name": {
+        "ko": "서울",
+        "th": "โซล",
+        "en": "Seoul"
+      },
+      "tagline": {
+        "ko": "광장시장·명동·홍대·성수 카페거리·을지로 노포",
+        "th": "ตลาดกวังจัง · เมียงดง · ฮงแด · คาเฟ่ย่านซองซู · ร้านเก่าย่านอึลจีโร",
+        "en": "Gwangjang Market · Myeongdong · Hongdae · Seongsu cafes · Euljiro old restaurants"
+      },
+      "areas": [
+        {
+          "name": {
+            "ko": "광장시장(종로)",
+            "th": "ตลาดกวังจัง (จงโน)",
+            "en": "Gwangjang Market (Jongno)"
+          },
+          "what": {
+            "ko": "빈대떡·마약김밥·칼국수·육회 골목. 야시장 분위기와 노포를 한 번에 볼 수 있고, 현금·계좌이체를 함께 준비한다.",
+            "th": "ซอย빈แดต็อก มายากกิมบับ คัลกุกซู และ육회 บรรยากาศตลาดกลางคืนและร้านเก่า ควรเตรียมเงินสดและพร้อมโอน",
+            "en": "Bindaetteok, mayak gimbap, kalguksu and yukhoe alleys; night-market feel and old shops. Bring cash and a transfer app."
+          },
+          "tip": {
+            "ko": "점심 전 오전 방문이 덜 붐빈다. 육회·전·국수는 계란·밀·돼지고기·소고기 재료 확인.",
+            "th": "ไปช่วงเช้าก่อนเที่ยงคนน้อย ตรวจส่วนผสมไข่ ข้าวสาลี หมู เนื้อวัวใน육회/빈대ต็อก/กุกซู",
+            "en": "Mornings before lunch are quieter. Check egg, wheat, pork or beef in yukhoe, pancakes and noodles."
+          }
+        },
+        {
+          "name": {
+            "ko": "명동·남대문시장",
+            "th": "เมียงดง · ตลาดนัมแดมุน",
+            "en": "Myeongdong · Namdaemun Market"
+          },
+          "what": {
+            "ko": "길거리 간식(붕어빵·계란빵·닭꼬치·회오리감자)과 화장품·환전소 밀집. 남대문시장은 먹자골목과 잡화.",
+            "th": "ของกินข้างทาง (ปลาทอง ไข่빵 ไก่ย่าง มันฝรั่งเกลียว) ร้านเครื่องสำอางและร้านแลกเงิน ตลาดนัมแดมุนมีซอยอาหารและของใช้",
+            "en": "Street snacks (bungeoppang, egg bread, chicken skewers, tornado potato), cosmetics and money changers; Namdaemun has food alleys and goods."
+          },
+          "tip": {
+            "ko": "계란빵은 계란 알레르기 카드 필수. 명동 환전소는 현금·여권 필요.",
+            "th": "ไข่빵ต้องใช้การ์ดแพ้ไข่ ร้านแลกเงินเมียงดงใช้เงินสดและหนังสือเดินทาง",
+            "en": "Egg bread needs the egg-allergy card. Myeongdong money changers need cash and passport."
+          }
+        },
+        {
+          "name": {
+            "ko": "홍대·연남동·망원동",
+            "th": "ฮงแด · ยอนนัมดง · มังวอนดง",
+            "en": "Hongdae · Yeonnam · Mangwon"
+          },
+          "what": {
+            "ko": "카페·베이커리·고기집·포차가 많고 야간 활기가 길다. 망원시장은 먹자골목과 한강 공원이 가깝다.",
+            "th": "คาเฟ่ เบเกอรี่ ร้านปิ้งย่าง และ포차เยอะ ช่วงกลางคันคึกคัก길다 ตลาดมังวอนมีซอยอาหารใกล้สวนริมแม่น้ำฮัน",
+            "en": "Cafes, bakeries, BBQ and pocha; lively late. Mangwon Market has food alleys near the Han River park."
+          },
+          "tip": {
+            "ko": "베이커리·카페는 밀·유제품·계란·견과류 카드를 함께 보여준다. 주말 저녁 웨이팅이 길다.",
+            "th": "เบเกอรี่/คาเฟ่ให้ยื่นการ์ดข้าวสาลี นม ไข่ ถั่วพร้อมกัน คืนวันเสาร์-อาทิตย์รอนาน",
+            "en": "Show wheat, dairy, egg and nut cards at bakeries/cafes. Weekend evenings have long waits."
+          }
+        },
+        {
+          "name": {
+            "ko": "성수·을지로·익선동",
+            "th": "ซองซู · อึลจีโร · อิกซอนดง",
+            "en": "Seongsu · Euljiro · Ikseondong"
+          },
+          "what": {
+            "ko": "성수는 창고형 카페·팝업, 을지로는 노가리골목·노포, 익선동은 한옥 카페·식당.",
+            "th": "ซองซูมีคาเฟ่ในโกดังและป็อปอัป อึลจีโรมีซอยโนกาวิและร้านเก่า อิกซอนดงมีคาเฟ่/ร้านอาหารในบ้านฮันอก",
+            "en": "Seongsu has warehouse cafes and pop-ups; Euljiro has nogari alleys and old eateries; Ikseondong has hanok cafes and restaurants."
+          },
+          "tip": {
+            "ko": "을지로 노포는 현금·계좌이체만 받는 곳이 있다. 늦은 밤에는 택시·지하철 막차 확인.",
+            "th": "ร้านเก่าย่านอึลจีโรบางร้านรับเงินสด/โอนเท่านั้น ดึกๆ ตรวจแท็กซี่/รถไฟเที่ยวสุดท้าย",
+            "en": "Some Euljiro old shops take only cash/transfer. Late at night check taxis and last trains."
+          }
+        }
+      ],
+      "mustTry": {
+        "ko": "삼겹살·치킨·떡볶이·김밥·분식·냉면·국밥·빈대떡·마약김밥·카페 디저트",
+        "th": "หมูย่าง ไก่ทอด ต๊อกบกกี กิมบับ บุนชิก แนงมยอน กุกบับ บินแดต็อก มายากกิมบับ ขนมคาเฟ่",
+        "en": "Samgyeopsal, chicken, tteokbokki, gimbap, bunsik, naengmyeon, gukbap, bindaetteok, mayak gimbap, cafe desserts"
+      },
+      "tips": [
+        {
+          "ko": "지하철 1~9호선과 버스가 편리하다. T-money 카드 하나로 지하철·버스를 환승할 수 있다.",
+          "th": "รถไฟใต้ดินสาย 1–9 และรถบัสสะดวก บัตร T-money ใบเดียวใช้ต่อรถไฟ/บัสได้",
+          "en": "Subway lines 1–9 and buses are convenient; one T-money card covers subway/bus transfers."
+        },
+        {
+          "ko": "인기 식당은 캐치테이블·테이블링 앱으로 원격 대기한다.",
+          "th": "ร้านดังใช้แอป Catchtable/Tableing รอคิวจากระยะไกลได้",
+          "en": "Popular restaurants use Catchtable/Tableing for remote waiting."
+        }
+      ],
+      "sourceIds": [
+        "s_visitseoul_food",
+        "s_visitkorea_food"
+      ]
+    },
+    "busan": {
+      "id": "busan",
+      "order": 2,
+      "name": {
+        "ko": "부산",
+        "th": "ปูซาน",
+        "en": "Busan"
+      },
+      "tagline": {
+        "ko": "자갈치시장·국제시장·BIFF광장·부평깡통시장·전포 카페거리",
+        "th": "ตลาดจากัลชี · ตลาดกุกเจ · ลาน BIFF · ตลาดคังทง · คาเฟ่ย่านจอนโพ",
+        "en": "Jagalchi Market · Gukje Market · BIFF Square · Bupyeong Kkangtong Market · Jeonpo cafes"
+      },
+      "areas": [
+        {
+          "name": {
+            "ko": "자갈치시장·남포동",
+            "th": "ตลาดจากัลชี · นัมโพดง",
+            "en": "Jagalchi Market · Nampo-dong"
+          },
+          "what": {
+            "ko": "1층에서 해산물을 골라 사고 2층 식당에서 회·매운탕으로 먹는 방식. 국제시장·BIFF광장·씨앗호떡이 걸어서 이어진다.",
+            "th": "เลือกซื้ออาหารทะเลชั้น 1 แล้วให้ร้านชั้น 2 ทำโฮ/แกงเผ็ด หรือกินที่ร้าน ตลาดกุกเจ ลาน BIFF และ씨앗โฮต็อกเดินถึงกัน",
+            "en": "Pick seafood on the 1st floor and eat hoe/spicy stew at a 2nd-floor restaurant. Gukje Market, BIFF Square and seed hotteok are walkable."
+          },
+          "tip": {
+            "ko": "생선·갑각류·조개 알레르기는 카드를 먼저 보여주고 같은 칼·도마를 쓰는지 확인. 시장은 현금·계좌이체 준비.",
+            "th": "แพ้ปลา/สัตว์เปลือกแข็ง/หอย ให้ยื่นการ์ดก่อนและถามเรื่องมีด/เขียงร่วม เตรียมเงินสด/โอน",
+            "en": "For fish/crustacean/shellfish allergies show the card and ask about shared knives/boards. Bring cash/transfer."
+          }
+        },
+        {
+          "name": {
+            "ko": "서면·전포·부전",
+            "th": "ซอมยอน · จอนโพ · บูจอน",
+            "en": "Seomyeon · Jeonpo · Bujeon"
+          },
+          "what": {
+            "ko": "돼지국밥 골목, 전포 카페거리, 서면 포차·먹자골목. 저녁 늦게까지 영업하는 곳이 많다.",
+            "th": "ซอยทเวจีกุกบับ ย่านคาเฟ่จอนโพ อาหารกลางคืน/ซอยกินดื่มซอมยอน หลายร้านเปิดถึงดึก",
+            "en": "Pork-soup alley, Jeonpo cafe street, Seomyeon pocha and food alleys; many open late."
+          },
+          "tip": {
+            "ko": "돼지국밥은 돼지고기·사골 육수 카드 확인 필수. 밀면은 밀·메밀 확인.",
+            "th": "ทเวจีกุกบับใช้การ์ดหมู+น้ำซุปกระดูกหมู มิลมยอนตรวจข้าวสาลี/บักวีต",
+            "en": "Pork soup needs the pork and bone-broth card. Milmyeon: check wheat/buckwheat."
+          }
+        },
+        {
+          "name": {
+            "ko": "해운대·광안리·기장",
+            "th": "แฮอุนแด · ควังอันลี · คีจัง",
+            "en": "Haeundae · Gwanganri · Gijang"
+          },
+          "what": {
+            "ko": "해변 카페·횟집·해산물 구이·기장 시장. 광안리는 야경과 포장마차, 해운대는 블루라인파크와 카페.",
+            "th": "คาเฟ่ริมหาด ร้านโฮ/ย่างซีฟู้ด ตลาดคีจัง ควังอันลีมีวิวกลางคืนและแผงลอย แฮอุนแดมี Blue Line Park และคาเฟ่",
+            "en": "Beach cafes, raw-fish shops, grilled seafood and Gijang market; Gwanganri has night views and stalls; Haeundae has Blue Line Park and cafes."
+          },
+          "tip": {
+            "ko": "해산물 구이는 갑각류·생선·조개 카드를 함께 보여준다.",
+            "th": "ซี่ฟู้ดย่างให้ยื่นการ์ดสัตว์เปลือกแข็ง ปลา หอยพร้อมกัน",
+            "en": "Show crustacean, fish and shellfish cards together for grilled seafood."
+          }
+        },
+        {
+          "name": {
+            "ko": "부평깡통시장·송도",
+            "th": "ตลาดคังทงบูพยอง · ซงโด",
+            "en": "Bupyeong Kkangtong Market · Songdo"
+          },
+          "what": {
+            "ko": "저녁 야시장(부평깡통시장)과 송도 해변 카페·케이블카. 야시장은 길거리 음식 비중이 높다.",
+            "th": "ตลาดกลางคืนบูพยองคังทงกับคาเฟ่ริมทะเลซงโด/กระเช้า ตลาดกลางคืนมีอาหารข้างทางเยอะ",
+            "en": "Evening night market (Bupyeong Kkangtong) and Songdo beach cafes/cable car. The night market is mostly street food."
+          },
+          "tip": {
+            "ko": "야시장은 현금을 챙기고, 떡볶이·튀김의 밀·갑각류·계란을 확인한다.",
+            "th": "ตลาดกลางคืนเตรียมเงินสด ตรวจข้าวสาลี สัตว์เปลือกแข็ง ไข่ในต๊อกบกกี/ของทอด",
+            "en": "Bring cash; check wheat, crustaceans and egg in tteokbokki/fried snacks."
+          }
+        }
+      ],
+      "mustTry": {
+        "ko": "돼지국밥·밀면·어묵·씨앗호떡·해산물(회·구이)·비빔당면·계란빵",
+        "th": "ทเวจีกุกบับ มิลมยอน ออ묵 ซีอัดโฮต็อก ซีฟู้ด (โฮ/ย่าง) บิบิมดังมยอน ไข่빵",
+        "en": "Dwaeji gukbap, milmyeon, eomuk, seed hotteok, seafood (hoe/grilled), bibim dangmyeon, egg bread"
+      },
+      "tips": [
+        {
+          "ko": "T-money 카드로 부산 지하철·버스를 탈 수 있다. 해운대·광안리·서면은 지하철로 연결된다.",
+          "th": "บัตร T-money ใช้รถไฟใต้ดิน/บัสรถปูซานได้ แฮอุนแด ควังอันลี ซอมยอนเชื่อมกันด้วยรถไฟใต้ดิน",
+          "en": "T-money works on Busan subway/buses; Haeundae, Gwanganri and Seomyeon are connected by metro."
+        },
+        {
+          "ko": "자갈치시장 2층 식당은 상차림비·조리비가 따로 붙을 수 있다.",
+          "th": "ร้านชั้น 2 ของตลาดจากัลชีอาจมีค่าตั้งโต๊ะ/ค่าทำอาหารแยก",
+          "en": "2nd-floor Jagalchi restaurants may add table and cooking fees."
+        }
+      ],
+      "sourceIds": [
+        "s_visitbusan",
+        "s_visitkorea_food"
+      ]
+    },
+    "jeju": {
+      "id": "jeju",
+      "order": 3,
+      "name": {
+        "ko": "제주",
+        "th": "เชจู",
+        "en": "Jeju"
+      },
+      "tagline": {
+        "ko": "동문시장·서귀포 매일올레시장·흑돼지거리·애월·성산 카페",
+        "th": "ตลาดทงมุน · ตลาดโอลเลซอกวีโพ · ถนนหมูดำ · คาเฟ่แอกอล/ซองซาน",
+        "en": "Dongmun Market · Seogwipo Olle Market · Black-pork street · Aewol/Seongsan cafes"
+      },
+      "areas": [
+        {
+          "name": {
+            "ko": "제주시·동문시장·흑돼지거리",
+            "th": "เมืองเชจู · ตลาดทงมุน · ถนนหมูดำ",
+            "en": "Jeju City · Dongmun Market · Black-pork street"
+          },
+          "what": {
+            "ko": "동문시장 야시장, 흑돼지거리, 고기국수·전복죽 맛집이 모여 있다. 공항과 가깝다.",
+            "th": "ตลาดกลางคืนทงมุน ถนนหมูดำ ร้านโคกีกุกซู/โจ๊กเป๋าฮื้อ ใกล้สนามบิน",
+            "en": "Dongmun night market, black-pork street, pork-noodle and abalone-porridge spots; close to the airport."
+          },
+          "tip": {
+            "ko": "흑돼지는 돼지고기 카드, 고기국수는 돼지고기·밀 카드 확인. 시장은 현금·계좌이체.",
+            "th": "หมูดำใช้การ์ดหมู โคกีกุกซูตรวจหมู+ข้าวสาลี ตลาดเตรียมเงินสด/โอน",
+            "en": "Black pork: pork card; pork noodles: pork and wheat cards. Market: cash/transfer."
+          }
+        },
+        {
+          "name": {
+            "ko": "서귀포·매일올레시장·중문",
+            "th": "ซอกวีโพ · ตลาด매일올레 · จุงมุน",
+            "en": "Seogwipo · Maeil Olle Market · Jungmun"
+          },
+          "what": {
+            "ko": "매일올레시장 야시장과 먹자골목, 중문 리조트·해변 카페, 천지연·정방폭포 주변 식당.",
+            "th": "ตลาดกลางคืนแมอิลโอลเลและซอยอาหาร คาเฟ่ริมหาด/รีสอร์ทจุงมุน ร้านรอบน้ำตก천지ยอน/จองบัง",
+            "en": "Maeil Olle night market and food alleys, Jungmun resort/beach cafes and restaurants near Cheonjiyeon/Jeongbang falls."
+          },
+          "tip": {
+            "ko": "야시장은 좌석이 적어 포장 후 해변·숙소에서 먹기도 한다.",
+            "th": "ตลาดกลางคืนที่นั่งน้อย บางคนห่อกลับไปกินที่หาด/ที่พัก",
+            "en": "Night-market seating is limited; many take food away to the beach or lodging."
+          }
+        },
+        {
+          "name": {
+            "ko": "애월·한림·성산·함덕",
+            "th": "แอกอล · ฮัลลิม · ซองซาน · ฮัมด็อก",
+            "en": "Aewol · Hallim · Seongsan · Hamdeok"
+          },
+          "what": {
+            "ko": "바다 전망 카페·베이커리·흑돼지·해산물. 자가용이 편하고 뚜벅이는 버스 100번대 급행을 쓴다.",
+            "th": "คาเฟ่วิวทะเล เบเกอรี่ หมูดำ ซีฟู้ด รถยนต์สะดวก คนไม่ขับรถใช้บัสด่วนสาย 100 กว่า",
+            "en": "Sea-view cafes, bakeries, black pork and seafood. A car is convenient; without one use the 100-series express buses."
+          },
+          "tip": {
+            "ko": "카페 베이커리는 밀·유제품·계란·견과류 카드를 함께 보여준다. 겨울 바람이 강해 테라스 자리 확인.",
+            "th": "คาเฟ่/เบเกอรี่ให้ยื่นการ์ดข้าวสาลี นม ไข่ ถั่วพร้อมกัน ลมหนาวแรงตรวจที่นั่งระเบียง",
+            "en": "Cafe bakeries: show wheat, dairy, egg and nut cards together. Winter wind is strong; check terrace seats."
+          }
+        }
+      ],
+      "mustTry": {
+        "ko": "흑돼지·고기국수·전복죽·갈치구이·몸국·빙떡·감귤·한라봉",
+        "th": "หมูดำ โคกีกุกซู โจ๊กเป๋าฮื้อ ปลาดาบเงินย่าง มมกุก บิงต็อก ส้ม/ฮัลลาบง",
+        "en": "Black pork, pork noodles, abalone porridge, grilled hairtail, momguk, bingtteok, tangerines/hallabong"
+      },
+      "tips": [
+        {
+          "ko": "제주는 지하철·기차가 없다. 렌터카는 제네바 1949 국제운전면허증(IDP)과 원면허가 필요하다.",
+          "th": "เชจูไม่มีรถไฟใต้ดิน/รถไฟ รถเช่าต้องมีใบขับขี่สากลอนุสัญญา 1949 และใบขับขี่ต้นฉบับ",
+          "en": "Jeju has no subway or train. Rental cars need a 1949 Geneva IDP and home licence."
+        },
+        {
+          "ko": "시장·해안 식당은 현금이 아직 흔하다. 카드·계좌이체 여부를 먼저 물어본다.",
+          "th": "ร้านตลาด/ริมทะเลยังใช้เงินสดบ่อย ถามก่อนว่ารับบัตร/โอนไหม",
+          "en": "Cash is still common at markets and coastal restaurants; ask about card/transfer first."
+        }
+      ],
+      "sourceIds": [
+        "s_visitjeju",
+        "s_visitkorea_food"
+      ]
+    }
+  },
+  "marketTips": {
+    "title": {
+      "ko": "야시장·포장마차 실전 팁",
+      "th": "เคล็ดลับตลาดกลางคืนและแผงลอย",
+      "en": "Night-market and street-stall tips"
+    },
+    "items": [
+      {
+        "id": "cash-transfer",
+        "title": {
+          "ko": "현금 + 계좌이체 둘 다 준비",
+          "th": "เตรียมทั้งเงินสดและการโอน",
+          "en": "Bring both cash and transfer"
+        },
+        "body": {
+          "ko": "노점은 카드 단말기가 없거나 간이 결제만 되는 곳이 있다. 1만 원권·5만 원권 현금과 토스·카카오페이 등 계좌이체를 둘 다 준비한다. 계좌번호를 바로 불러 주는 곳도 있다.",
+          "th": "แผงลอยบางร้านไม่มีเครื่องรูดบัตรหรือรับเฉพาะจ่ายง่ายๆ เตรียมธนบัตร 10,000/50,000 วอน และพร้อมโอนผ่าน Toss/KakaoPay บางร้านให้โอนเข้าบัญชีโดยตรง",
+          "en": "Some stalls lack card terminals or accept only simple payments. Bring KRW 10,000/50,000 notes and a transfer app such as Toss/KakaoPay; some vendors accept direct bank transfer."
+        }
+      },
+      {
+        "id": "price-per-piece",
+        "title": {
+          "ko": "가격은 '개당·1인분' 기준으로 확인",
+          "th": "ตรวจราคาต่อชิ้น/ต่อจาน",
+          "en": "Check price per piece/portion"
+        },
+        "body": {
+          "ko": "'2개 5,000원', '3개 10,000원'처럼 개수 묶음 가격이 흔하다. 주문할 때 개수와 금액을 손으로 가리키며 확인하면 실수가 없다.",
+          "th": "ราคาแบบ '2 ชิ้น 5,000 วอน' '3 ชิ้น 10,000 วอน' พบบ่อย ตอนสั่งชี้จำนวนและราคาให้ดูจะไม่พลาด",
+          "en": "Bundle prices like 2 for KRW 5,000 or 3 for KRW 10,000 are common. Point to the quantity and price when ordering."
+        }
+      },
+      {
+        "id": "where-to-sit",
+        "title": {
+          "ko": "자리·먹는 장소",
+          "th": "ที่นั่ง/จุดกิน",
+          "en": "Seating and eating spot"
+        },
+        "body": {
+          "ko": "포장마차는 가운데 테이블에 앉아 주문하고, 야시장은 공용 테이블·벤치가 있거나 근처 공원·해변에서 먹는다. 길거리 음식은 서서 먹는 곳도 있다.",
+          "th": "แผงลอยนั่งโต๊ะกลางแล้วสั่ง ตลาดกลางคืนมีโต๊ะรวม/ม้านั่ง หรือพาไปกินที่สวน/หาดใกล้ๆ อาหารข้างทางบางที่ยืนกิน",
+          "en": "At pocha sit at the central tables and order; night markets have shared tables/benches, or eat at a nearby park/beach. Some street food is eaten standing."
+        }
+      },
+      {
+        "id": "pay-first-or-later",
+        "title": {
+          "ko": "선불·후불 확인",
+          "th": "ตรวจว่าจ่ายก่อนหรือจ่ายหลัง",
+          "en": "Pay first or after"
+        },
+        "body": {
+          "ko": "노점에 따라 주문할 때 먼저 결제하거나 다 먹고 계산한다. '먼저 드시고 계산하세요'라고 하면 다 먹은 뒤 계산을 요청한다.",
+          "th": "บางแผงจ่ายตอนสั่ง บางแห่งกินเสร็จแล้วค่อยจ่าย หากได้ยิน 'กินก่อนแล้วค่อยจ่าย' ให้เรียกจ่ายตอนกินเสร็จ",
+          "en": "Some stalls take payment at order, others after eating. If told to pay after, ask for the bill when finished."
+        }
+      },
+      {
+        "id": "hygiene-allergy",
+        "title": {
+          "ko": "알레르기·위생",
+          "th": "ภูมิแพ้และสุขอนามัย",
+          "en": "Allergy and hygiene"
+        },
+        "body": {
+          "ko": "야시장은 같은 기름·그릴·집게를 여러 음식에 쓴다. 심한 알레르기라면 알레르기 카드를 보여주고, 재료가 단순하고 완전히 익힌 메뉴를 고른다. 비린내·상한 냄새가 나면 먹지 않는다.",
+          "th": "ตลาดกลางคืนใช้น้ำมัน/เตา/ที่คีบร่วมกันหลายเมนู หากแพ้รุนแรงให้ยื่นการ์ดและเลือกเมนูวัตถุดิบน้อย/สุกเต็มที่ ถ้ามีกลิ่นคาว/เน่าให้ไม่กิน",
+          "en": "Night markets share oil, grills and tongs across many foods. For severe allergies, show the card and choose simple, fully cooked items. Skip food with off smells."
+        }
+      },
+      {
+        "id": "tipping-market",
+        "title": {
+          "ko": "팁 없음",
+          "th": "ไม่มีทิป",
+          "en": "No tipping"
+        },
+        "body": {
+          "ko": "야시장·포장마차도 팁을 주지 않는다. 잔돈이 없으면 둥글게 말하지 말고 카드·계좌이체를 쓰거나 잔돈을 미리 준비한다.",
+          "th": "ตลาดกลางคืน/แผงลอยไม่มีทิป หากไม่มีเงินทอน wykorzystation? ลองจ่ายบัตร/โอนหรือเตรียมเงินทอนไว้",
+          "en": "No tipping at night markets or stalls. If you lack change, use card/transfer or prepare small notes."
+        }
+      },
+      {
+        "id": "alcohol-market",
+        "title": {
+          "ko": "포장마차 술·물",
+          "th": "แอลกอฮอล์และน้ำในแผงลอย",
+          "en": "Alcohol and water at pocha"
+        },
+        "body": {
+          "ko": "포장마차는 소주·맥주·생탁과 어묵·오뎅·닭발·곱창 등을 판다. 물은 유료(생수)인 경우가 있고, 국물은 셀프인 곳도 있다. 술을 피해야 하면 '알코올 제외' 카드 확인.",
+          "th": "แผงลอยขายโซจู เบียร์ ออ묵 ไก่ย่าง 닭발/곱창 น้ำเปล่าอาจมีค่าใช้จ่าย น้ำซุปบริการตัวเอง ถ้าต้องเลี่ยงแอลกอฮอล์ใช้การ์ด 'งดแอลกอฮอล์'",
+          "en": "Pocha sell soju, beer, eomuk, chicken feet and intestines. Bottled water may be paid; broth may be self-service. If avoiding alcohol, show the no-alcohol card."
+        }
+      },
+      {
+        "id": "prices-change",
+        "title": {
+          "ko": "영업시간·가격 변동",
+          "th": "เวลาเปิดและราคาเปลี่ยนได้",
+          "en": "Hours and prices change"
+        },
+        "body": {
+          "ko": "시장 영업시간과 가격은 계절·날씨·물가에 따라 바뀐다. 방문 전 네이버지도·카카오맵에서 영업 여부를 확인하고, 가격은 현장 표지를 기준으로 한다.",
+          "th": "เวลาและราคาในตลาดเปลี่ยนตามฤดูกาล/อากาศ/ราคาวัตถุดิบ เช็ก네이버지도/카카오맵ก่อนไป และยึดป้ายราคาหน้างาน",
+          "en": "Market hours and prices vary by season, weather and costs. Check Naver Map/Kakao Map before visiting and trust on-site price signs."
+        }
+      }
+    ]
+  },
+  "allergyCards": [
+    {
+      "id": "no-pork",
+      "order": 1,
+      "emoji": "🐖",
+      "category": "allergy",
+      "tags": [
+        "pork",
+        "dietary",
+        "religious"
+      ],
+      "title": {
+        "ko": "돼지고기 제외",
+        "th": "งดหมู",
+        "en": "No pork"
+      },
+      "bigText": {
+        "ko": [
+          "⚠️ 돼지고기 알레르기가 있습니다.",
+          "돼지고기(삼겹살·수육·보쌈·햄·베이컨·소시지·돈가스 포함)를 절대 넣지 말아 주세요.",
+          "돼지고기 육수(사골)와 돼지기름도 안 됩니다."
+        ],
+        "th": [
+          "⚠️ ฉันแพ้เนื้อหมู",
+          "ห้ามใส่เนื้อหมู (รวม 삼겹살 เนื้อต้ม 보쌈 แฮม เบคอน ไส้กรอก หมูชุบเกล็ดขนมปังทอด) เด็ดขาด",
+          "น้ำซุปกระดูกหมู (ซาโกล) และมันหมูก็ไม่ได้"
+        ],
+        "en": [
+          "⚠️ I have a pork allergy.",
+          "Please do not put any pork (including samgyeopsal, boiled pork, bossam, ham, bacon, sausage and tonkatsu).",
+          "Pork bone broth (sagol) and pork fat are also not allowed."
+        ]
+      },
+      "sayKo": "돼지고기 알레르기가 있어요. 돼지고기랑 돼지 육수, 돼지기름 빼 주세요.",
+      "staffQuestion": {
+        "ko": "이 메뉴에 돼지고기, 돼지 육수, 돼지기름이 들어가나요?",
+        "th": "เมนูนี้มีเนื้อหมู น้ำซุปกระดูกหมู หรือมันหมูไหม",
+        "en": "Does this dish contain pork, pork broth or pork fat?"
+      },
+      "hiddenIngredients": {
+        "ko": [
+          "삼겹살",
+          "목살",
+          "수육",
+          "보쌈",
+          "족발",
+          "순대",
+          "햄",
+          "베이컨",
+          "소시지",
+          "돈가스",
+          "사골육수",
+          "라드(돼지기름)",
+          "돼지 뼈 육수"
+        ],
+        "th": [
+          "삼겹살",
+          "목살",
+          "เนื้อต้ม 수육",
+          "보쌈",
+          "족발",
+          "순대",
+          "แฮม",
+          "เบคอน",
+          "ไส้กรอก",
+          "돈가스",
+          "น้ำซุปกระดูกหมู 사골",
+          "มันหมู (ลาร์ด)",
+          "น้ำซุปกระดูกหมู"
+        ],
+        "en": [
+          "samgyeopsal (pork belly)",
+          "pork neck",
+          "boiled pork",
+          "bossam",
+          "jokbal (pig trotters)",
+          "sundae (blood sausage)",
+          "ham",
+          "bacon",
+          "sausage",
+          "tonkatsu",
+          "sagol (pork-bone broth)",
+          "lard",
+          "pork bone broth"
+        ]
+      },
+      "safeOrderTips": {
+        "ko": [
+          "국물·찌개는 육수 종류를 먼저 묻는다.",
+          "삼겹살집은 공용 그릴·집게·앞치마 교차오염을 주의한다.",
+          "채소·두부·해산물 위주 메뉴를 고른다."
+        ],
+        "th": [
+          "ชีกี/ซุปให้ถามชนิดน้ำซุปก่อน",
+          "ร้านปิ้งย่างระวังการปนเปื้อนจากกระทะ/ที่คีบ/ผ้ากันเปื้อนร่วม",
+          "เลือกเมนูผัก เต้าหู้ ซีฟู้ด"
+        ],
+        "en": [
+          "Ask what broth is used for soups and stews.",
+          "At BBQ places watch shared grills, tongs and aprons.",
+          "Choose vegetable, tofu or seafood dishes."
+        ]
+      },
+      "crossContamination": {
+        "ko": "같은 그릴·조리대·기름을 쓰면 미량이 묻을 수 있다. 직원에게 확인하고, 심하면 다른 메뉴·다른 식당으로.",
+        "th": "หากใช้เตา พื้นที่เตรียม หรือน้ำมันร่วมกันอาจมีเศษหมูติดมา ควรถามพนักงาน หากแพ้รุนแรงให้เปลี่ยนเมนู/ร้าน",
+        "en": "Shared grills, prep surfaces or oil can carry traces. Ask staff; if the allergy is severe, choose another dish or restaurant."
+      }
+    },
+    {
+      "id": "no-beef",
+      "order": 2,
+      "emoji": "🐄",
+      "category": "allergy",
+      "tags": [
+        "beef",
+        "dietary",
+        "religious"
+      ],
+      "title": {
+        "ko": "소고기 제외",
+        "th": "งดเนื้อวัว",
+        "en": "No beef"
+      },
+      "bigText": {
+        "ko": [
+          "⚠️ 소고기 알레르기가 있습니다.",
+          "소고기(갈비·불고기·육회·곱창·대창 포함)를 절대 넣지 말아 주세요.",
+          "소뼈 육수(사골·곰탕·설렁탕)도 안 됩니다."
+        ],
+        "th": [
+          "⚠️ ฉันแพ้เนื้อวัว",
+          "ห้ามใส่เนื้อวัว (รวม 갈비 บุลโกกิ เนื้อดิบ 육회 ลำไส้วัว) เด็ดขาด",
+          "น้ำซุปกระดูกวัว (ซาโกล โคมทัง ซอลลองทัง) ก็ไม่ได้"
+        ],
+        "en": [
+          "⚠️ I have a beef allergy.",
+          "Please do not put any beef (including galbi, bulgogi, yukhoe, gopchang and daechang).",
+          "Beef bone broth (sagol, gomtang, seolleongtang) is also not allowed."
+        ]
+      },
+      "sayKo": "소고기 알레르기가 있어요. 소고기랑 소뼈 육수 빼 주세요.",
+      "staffQuestion": {
+        "ko": "이 메뉴에 소고기나 소뼈 육수가 들어가나요?",
+        "th": "เมนูนี้มีเนื้อวัวหรือน้ำซุปกระดูกวัวไหม",
+        "en": "Does this dish contain beef or beef-bone broth?"
+      },
+      "hiddenIngredients": {
+        "ko": [
+          "소고기",
+          "갈비",
+          "불고기",
+          "육회",
+          "곱창",
+          "대창",
+          "소간",
+          "사골육수",
+          "곰탕·설렁탕 육수",
+          "비프 스톡",
+          "소기름(텔로우)"
+        ],
+        "th": [
+          "เนื้อวัว",
+          "갈비",
+          "บุลโกกิ",
+          "육회",
+          "곱창",
+          "대창",
+          "ตับวัว",
+          "น้ำซุปกระดูกวัว 사골",
+          "น้ำซุปโคมทัง/ซอลลองทัง",
+          "น้ำสต๊อกเนื้อวัว",
+          "ไขมันวัว"
+        ],
+        "en": [
+          "beef",
+          "galbi",
+          "bulgogi",
+          "yukhoe (raw beef)",
+          "gopchang (beef intestines)",
+          "daechang",
+          "beef liver",
+          "sagol broth",
+          "gomtang/seolleongtang broth",
+          "beef stock",
+          "tallow"
+        ]
+      },
+      "safeOrderTips": {
+        "ko": [
+          "국밥집에서 '소뼈 육수'와 '돼지 육수'를 구분해 확인한다.",
+          "갈비탕·곰탕·설렁탕·육회·곱창은 피한다.",
+          "소스에 소기름·비프 스톡이 있는지 확인한다."
+        ],
+        "th": [
+          "ร้านกุกกับต้องแยกระหว่างน้ำซุปกระดูกวัวกับกระดูกหมู",
+          "เลี่ยง갈비탕 โคมทัง ซอลลองทัง 육회 곱창",
+          "ตรวจซอสว่ามีไขมันวัว/น้ำสต๊อกเนื้อวัว"
+        ],
+        "en": [
+          "At gukbap shops, distinguish beef-bone broth from pork broth.",
+          "Avoid galbitang, gomtang, seolleongtang, yukhoe and gopchang.",
+          "Check sauces for tallow or beef stock."
+        ]
+      },
+      "crossContamination": {
+        "ko": "같은 국솥·그릴을 쓰면 소고기 육수가 섞일 수 있다. 직원에게 확인한다.",
+        "th": "หม้อซุป/เตาร่วมกันอาจมีน้ำซุปเนื้อวัวปน ควรถามพนักงาน",
+        "en": "Shared soup pots or grills can mix beef broth. Ask staff."
+      }
+    },
+    {
+      "id": "no-crustaceans",
+      "order": 3,
+      "emoji": "🦐",
+      "category": "allergy",
+      "tags": [
+        "shellfish",
+        "crustacean"
+      ],
+      "title": {
+        "ko": "갑각류 제외",
+        "th": "งดสัตว์เปลือกแข็ง (กุ้ง ปู กุ้งมังกร)",
+        "en": "No crustaceans"
+      },
+      "bigText": {
+        "ko": [
+          "⚠️ 갑각류 알레르기가 있습니다.",
+          "새우·게·랍스터·가재 등 갑각류를 절대 넣지 말아 주세요.",
+          "새우젓·게장·갑각류 육수도 안 됩니다."
+        ],
+        "th": [
+          "⚠️ ฉันแพ้สัตว์เปลือกแข็ง (กุ้ง ปู ฯลฯ)",
+          "ห้ามใส่กุ้ง ปู กุ้งมังกร กั้ง หรือสัตว์เปลือกแข็งอื่นๆ เด็ดขาด",
+          "กุ้งเค็ม 새우젓 ปูเค็ม 게장 และน้ำซุปจากสัตว์เปลือกแข็งก็ไม่ได้"
+        ],
+        "en": [
+          "⚠️ I have a crustacean (shellfish) allergy.",
+          "Please do not put any shrimp, crab, lobster, crayfish or other crustaceans.",
+          "Shrimp paste (saeujeot), soy-marinated crab (gejang) and crustacean broth are also not allowed."
+        ]
+      },
+      "sayKo": "갑각류 알레르기가 있어요. 새우·게·새우젓·게장 빼 주세요.",
+      "staffQuestion": {
+        "ko": "이 메뉴에 새우·게·새우젓·게장이 들어가나요?",
+        "th": "เมนูนี้มีกุ้ง ปู กุ้งเค็ม หรือปูเค็มไหม",
+        "en": "Does this dish contain shrimp, crab, shrimp paste or marinated crab?"
+      },
+      "hiddenIngredients": {
+        "ko": [
+          "새우",
+          "게",
+          "간장게장",
+          "양념게장",
+          "랍스터",
+          "가재",
+          "크랩",
+          "새우젓",
+          "새우튀김",
+          "새우 육수",
+          "게 살·게 껍질"
+        ],
+        "th": [
+          "กุ้ง",
+          "ปู",
+          "ปูเค็ม 게장",
+          "ปูเค็ม양념",
+          "กุ้งมังกร",
+          "กั้ง/เครย์ฟิช",
+          "ปูกระป๋อง",
+          "กุ้งเค็ม 새우젓",
+          "กุ้งชุบแป้งทอด",
+          "น้ำซุปกุ้ง",
+          "เนื้อปู/เปลือกปู"
+        ],
+        "en": [
+          "shrimp",
+          "crab",
+          "ganjang gejang (soy-marinated crab)",
+          "yangnyeom gejang (spicy crab)",
+          "lobster",
+          "crayfish",
+          "crab stick",
+          "saeujeot (salted shrimp)",
+          "fried shrimp",
+          "shrimp broth",
+          "crab meat/shell"
+        ]
+      },
+      "safeOrderTips": {
+        "ko": [
+          "김치·찌개·젓갈·전·튀김에 새우젓이나 게가 들어가기 쉽다.",
+          "조개·굴·홍합은 갑각류와 별개 알레르기이므로 함께 확인한다.",
+          "새우·게 요리는 같은 도마·웍을 쓰는지 확인한다."
+        ],
+        "th": [
+          "กิมจิ ชีกี  젓갈/전/ของทอดมักมีกุ้งเค็มหรือปู",
+          "หอย/หอยนางรม/หอยแมลงภู่เป็นภูมิแพ้คนละชนิด ตรวจด้วย",
+          "เมนูกุ้ง/ปูถามเรื่องเขียง/กระทะร่วม"
+        ],
+        "en": [
+          "Kimchi, stews, jeotgal, pancakes and fried food often contain salted shrimp or crab.",
+          "Clams, oysters and mussels are a separate allergy — check those too.",
+          "Ask whether shrimp/crab dishes share boards or woks."
+        ]
+      },
+      "crossContamination": {
+        "ko": "해산물 조리대·튀김기름·국물을 공유하면 미량이 묻을 수 있다. 심한 알레르기는 해산물 전문점을 피한다.",
+        "th": "พื้นที่ทำซีฟู้ด น้ำมันทอด หรือน้ำซุปร่วมกันอาจมีเศษปน หากแพ้รุนแรงให้เลี่ยงร้านซีฟู้ด",
+        "en": "Shared seafood prep areas, fryer oil or broth can carry traces. With severe allergy, avoid seafood restaurants."
+      }
+    },
+    {
+      "id": "no-fish",
+      "order": 4,
+      "emoji": "🐟",
+      "category": "allergy",
+      "tags": [
+        "fish",
+        "seafood"
+      ],
+      "title": {
+        "ko": "생선 제외",
+        "th": "งดปลา",
+        "en": "No fish"
+      },
+      "bigText": {
+        "ko": [
+          "⚠️ 생선 알레르기가 있습니다.",
+          "생선(회·구이·조림·튀김 포함)을 절대 넣지 말아 주세요.",
+          "멸치육수·액젓·어묵·참치액도 안 됩니다."
+        ],
+        "th": [
+          "⚠️ ฉันแพ้ปลา",
+          "ห้ามใส่ปลา (รวมปลาดิบ ปลาย่าง ปลาเคี่ยว ปลาชุบแป้งทอด) เด็ดขาด",
+          "น้ำซุปปลาเล็ก 멸치 น้ำปลา/น้ำกุ้งเค็ม 액젓 ลูกชิ้นปลา 어묵 และน้ำมันทูน่า 참치액 ก็ไม่ได้"
+        ],
+        "en": [
+          "⚠️ I have a fish allergy.",
+          "Please do not put any fish (including raw fish, grilled, braised or fried fish).",
+          "Anchovy broth (myeolchi), fish sauce (aekjeot), fish cakes (eomuk) and tuna extract are also not allowed."
+        ]
+      },
+      "sayKo": "생선 알레르기가 있어요. 생선, 멸치육수, 액젓, 어묵 빼 주세요.",
+      "staffQuestion": {
+        "ko": "이 메뉴에 생선·멸치육수·액젓·어묵이 들어가나요?",
+        "th": "เมนูนี้มีปลา น้ำซุปปลาเล็ก น้ำปลา/젓갈 ลูกชิ้นปลาไหม",
+        "en": "Does this dish contain fish, anchovy broth, fish sauce or fish cake?"
+      },
+      "hiddenIngredients": {
+        "ko": [
+          "생선",
+          "회",
+          "구이",
+          "조림",
+          "튀김",
+          "멸치(멸치육수)",
+          "액젓",
+          "젓갈",
+          "어묵(어육)",
+          "참치액",
+          "가쓰오부시",
+          "피시소스"
+        ],
+        "th": [
+          "ปลา",
+          "ปลาดิบ",
+          "ปลาย่าง",
+          "ปลาเคี่ยว",
+          "ปลาทอด",
+          "ปลาเล็ก멸치/น้ำซุป멸치",
+          "น้ำปลา/น้ำกุ้งเค็ม 액젓",
+          "젓갈",
+          "ลูกชิ้นปลา 어묵",
+          "น้ำมันทูน่า 참치액",
+          "โบนิตโตะ/กัตสึโอบูชิ",
+          "น้ำปลา"
+        ],
+        "en": [
+          "fish",
+          "raw fish (hoe)",
+          "grilled fish",
+          "braised fish",
+          "fried fish",
+          "anchovy (myeolchi broth)",
+          "aekjeot (fish sauce)",
+          "jeotgal (salted seafood)",
+          "eomuk (fish cake)",
+          "tuna extract",
+          "katsuobushi (bonito flakes)",
+          "fish sauce"
+        ]
+      },
+      "safeOrderTips": {
+        "ko": [
+          "국물 요리는 멸치·다시마 육수 여부를 묻는다. 다시마(해초)는 별개다.",
+          "어묵·맛살·참치캔이 들어간 분식·찌개를 확인한다.",
+          "정육 메뉴·채식 메뉴를 고른다."
+        ],
+        "th": [
+          "ซุปให้ถามว่าใช้น้ำซุปปลาเล็ก/สาหร่ายหรือไม่ สาหร่ายเป็นคนละชนิด",
+          "ตรวจบุนชิก/ชีกีที่มีลูกชิ้นปลา ปูอัด ทูน่ากระป๋อง",
+          "เลือกเมนูเนื้อสัตว์/เจ"
+        ],
+        "en": [
+          "Ask whether soup uses anchovy-kelp broth (kelp is different).",
+          "Check bunsik/stews for fish cake, crab stick or canned tuna.",
+          "Choose meat or vegetarian dishes."
+        ]
+      },
+      "crossContamination": {
+        "ko": "같은 육수·튀김기름·그릴에서 생선이 섞일 수 있다. 직원에게 확인한다.",
+        "th": "น้ำซุป/น้ำมันทอด/เตาร่วมกันอาจมีปลาปน ควรถามพนักงาน",
+        "en": "Fish can mix in shared broth, fryer oil or grills. Ask staff."
+      }
+    },
+    {
+      "id": "no-nuts",
+      "order": 5,
+      "emoji": "🥜",
+      "category": "allergy",
+      "tags": [
+        "nuts",
+        "peanut",
+        "tree nuts",
+        "seed"
+      ],
+      "title": {
+        "ko": "견과류 제외",
+        "th": "งดถั่วและเมล็ดไม้ (ถั่วลิสง วอลนัท อัลมอนด์ ฯลฯ)",
+        "en": "No nuts (peanut, tree nuts)"
+      },
+      "bigText": {
+        "ko": [
+          "⚠️ 견과류 알레르기가 있습니다.",
+          "땅콩·호두·아몬드·잣·캐슈넛·피스타치오 등 견과류를 절대 넣지 말아 주세요.",
+          "견과 오일과 같은 조리기구 사용도 피해 주세요."
+        ],
+        "th": [
+          "⚠️ ฉันแพ้ถั่วและเมล็ดไม้",
+          "ห้ามใส่ถั่วลิสง วอลนัท อัลมอนด์ เม็ดสน เม็ดมะม่วงหิมพานต์ พิสตาชิโอ และถั่วอื่นๆ เด็ดขาด",
+          "กรุณาหลีกเลี่ยงน้ำมันจากถั่วและการใช้อุปกรณ์ทำอาหารร่วมกันด้วย"
+        ],
+        "en": [
+          "⚠️ I have a nut allergy.",
+          "Please do not put peanuts, walnuts, almonds, pine nuts, cashews, pistachios or any other nuts.",
+          "Please also avoid nut oils and shared cooking utensils."
+        ]
+      },
+      "sayKo": "견과류 알레르기가 있어요. 땅콩·호두·아몬드·잣 넣지 말아 주세요.",
+      "staffQuestion": {
+        "ko": "이 메뉴에 땅콩·호두·아몬드·잣·견과 오일이 들어가나요?",
+        "th": "เมนูนี้มีถั่วลิสง วอลนัท อัลมอนด์ เม็ดสน หรือน้ำมันจากถั่วไหม",
+        "en": "Does this dish contain peanuts, walnuts, almonds, pine nuts or nut oil?"
+      },
+      "hiddenIngredients": {
+        "ko": [
+          "땅콩",
+          "호두",
+          "아몬드",
+          "잣",
+          "캐슈넛",
+          "피스타치오",
+          "마카다미아",
+          "헤이즐넛",
+          "견과 오일",
+          "땅콩버터",
+          "호두과자",
+          "견과 토핑"
+        ],
+        "th": [
+          "ถั่วลิสง",
+          "วอลนัท",
+          "อัลมอนด์",
+          "เม็ดสน",
+          "เม็ดมะม่วงหิมพานต์",
+          "พิสตาชิโอ",
+          "แมคคาเดเมีย",
+          "เฮเซลนัท",
+          "น้ำมันถั่ว",
+          "เนยถั่วลิสง",
+          "ขนม 호두과자",
+          "ท็อปปิ้งถั่ว"
+        ],
+        "en": [
+          "peanut",
+          "walnut",
+          "almond",
+          "pine nut",
+          "cashew",
+          "pistachio",
+          "macadamia",
+          "hazelnut",
+          "nut oil",
+          "peanut butter",
+          "hodu-gwaja (walnut pastry)",
+          "nut topping"
+        ]
+      },
+      "safeOrderTips": {
+        "ko": [
+          "참깨는 견과류와 다른 알레르기다. 참깨 알레르기가 있으면 '참깨(깨)도 빼 주세요'를 함께 말한다.",
+          "빵·화채·강정·잡채·호두과자·아이스크림 토핑을 확인한다.",
+          "견과 오일로 볶은 나물·볶음도 확인한다."
+        ],
+        "th": [
+          "งาคนละชนิดกับถั่ว หากแพ้งาให้บอก '기참깨(깨)도 빼 주세요' ด้วย",
+          "ตรวจขนมปัง ฮวาแช คังจ็อง จับแช โฮดูกวาจา ท็อปปิ้งไอศกรีม",
+          "ตรวจผัดที่ใช้น้ำมันถั่ว"
+        ],
+        "en": [
+          "Sesame is a separate allergy; also say 'please remove sesame (참깨)' if needed.",
+          "Check bread, fruit punch, gangjeong, japchae, walnut pastries and ice-cream toppings.",
+          "Check vegetables stir-fried in nut oil."
+        ]
+      },
+      "crossContamination": {
+        "ko": "같은 조리대·볶음팬·빵집 머신을 공유하면 미량이 묻을 수 있다. 심한 견과 알레르기는 베이커리·견과가 많이 나오는 식당을 피한다.",
+        "th": "พื้นที่เตรียม/กระทะ/เครื่องเบเกอรี่ร่วมกันอาจมีเศษถั่ว แนะนำเลี่ยงร้านเบเกอรี่หากแพ้รุนแรง",
+        "en": "Shared prep surfaces, pans or bakery machines can carry traces. With severe nut allergy, avoid bakeries and nut-heavy restaurants."
+      }
+    },
+    {
+      "id": "no-dairy",
+      "order": 6,
+      "emoji": "🥛",
+      "category": "allergy",
+      "tags": [
+        "dairy",
+        "milk",
+        "lactose"
+      ],
+      "title": {
+        "ko": "유제품 제외",
+        "th": "งดนมและผลิตภัณฑ์จากนม",
+        "en": "No dairy"
+      },
+      "bigText": {
+        "ko": [
+          "⚠️ 유제품 알레르기가 있습니다.",
+          "우유·치즈·버터·생크림·요거트를 절대 넣지 말아 주세요.",
+          "라떼·아이스크림·분유 성분도 안 됩니다."
+        ],
+        "th": [
+          "⚠️ ฉันแพ้นมและผลิตภัณฑ์จากนม",
+          "ห้ามใส่นม ชีส เนย ครีมสด โยเกิร์ต เด็ดขาด",
+          "ลาเต้ ไอศกรีม และนมผงก็ไม่ได้"
+        ],
+        "en": [
+          "⚠️ I have a dairy allergy.",
+          "Please do not put milk, cheese, butter, fresh cream or yogurt.",
+          "Latte, ice cream and milk-powder ingredients are also not allowed."
+        ]
+      },
+      "sayKo": "유제품 알레르기가 있어요. 우유·치즈·버터·생크림 빼 주세요.",
+      "staffQuestion": {
+        "ko": "이 메뉴에 우유·치즈·버터·생크림이 들어가나요?",
+        "th": "เมนูนี้มีนม ชีส เนย หรือครีมสดไหม",
+        "en": "Does this dish contain milk, cheese, butter or cream?"
+      },
+      "hiddenIngredients": {
+        "ko": [
+          "우유",
+          "치즈",
+          "버터",
+          "생크림",
+          "요거트",
+          "분유",
+          "유청",
+          "연유",
+          "라떼",
+          "아이스크림",
+          "크림소스",
+          "버터구이"
+        ],
+        "th": [
+          "นม",
+          "ชีส",
+          "เนย",
+          "ครีมสด",
+          "โยเกิร์ต",
+          "นมผง",
+          "หางนม/เวย์",
+          "นมข้นหวาน",
+          "ลาเต้",
+          "ไอศกรีม",
+          "ซอสครีม",
+          "ย่างเนย"
+        ],
+        "en": [
+          "milk",
+          "cheese",
+          "butter",
+          "fresh cream",
+          "yogurt",
+          "milk powder",
+          "whey",
+          "condensed milk",
+          "latte",
+          "ice cream",
+          "cream sauce",
+          "butter-grilled"
+        ]
+      },
+      "safeOrderTips": {
+        "ko": [
+          "카페 음료는 아메리카노·녹차 등 우유 없는 음료로 고른다. 옵션 '우유 대신 두유'는 두유 알레르기도 확인.",
+          "치즈·버터가 올라간 구이·떡볶이·라면(치즈토핑)을 확인한다.",
+          "크림소스·베이크드 메뉴를 피한다."
+        ],
+        "th": [
+          "คาเฟ่เลือกอเมริกาโน่/ชาเขียวไม่ใส่นม ถ้าเปลี่ยนเป็นนมถั่วเหลืองให้ตรวจภูมิแพ้ถั่วเหลืองด้วย",
+          "ตรวจปิ้งย่าง/ต๊อกบกกี/รามยอนที่มีชีส/เนย",
+          "เลี่ยงเมนูซอสครีม/เบก"
+        ],
+        "en": [
+          "At cafes choose Americano/green tea without milk; if soy milk is offered check soy allergy too.",
+          "Check grilled dishes, tteokbokki and ramyeon with cheese/butter toppings.",
+          "Avoid cream sauces and baked dishes."
+        ]
+      },
+      "crossContamination": {
+        "ko": "같은 그릴·커피 머신의 스팀봉·빵집 공정에서 미량이 묻을 수 있다. 직원에게 확인한다.",
+        "th": "เตา/ไอน้ำเครื่องกาแฟ/สายการผลิตเบเกอรี่อาจมีนมปน ควรถามพนักงาน",
+        "en": "Shared grills, coffee steam wands or bakery lines can carry traces. Ask staff."
+      }
+    },
+    {
+      "id": "no-egg",
+      "order": 7,
+      "emoji": "🥚",
+      "category": "allergy",
+      "tags": [
+        "egg"
+      ],
+      "title": {
+        "ko": "계란 제외",
+        "th": "งดไข่",
+        "en": "No egg"
+      },
+      "bigText": {
+        "ko": [
+          "⚠️ 계란 알레르기가 있습니다.",
+          "계란(달걀)을 절대 넣지 말아 주세요. 계란찜·계란말이·김밥 계란도 안 됩니다.",
+          "마요네즈·튀김옷·전·빵에 든 계란도 확인해 주세요."
+        ],
+        "th": [
+          "⚠️ ฉันแพ้ไข่",
+          "ห้ามใส่ไข่ (รวมไข่นึ่ง 계란찜 ไข่ม้วน 계란말이 ไข่ในกิมบับ) เด็ดขาด",
+          "กรุณาตรวจไข่ในมายองเนส แป้งทอด แพนเค้กเกาหลี 전 และขนมปังด้วย"
+        ],
+        "en": [
+          "⚠️ I have an egg allergy.",
+          "Please do not put any egg (including steamed egg, rolled omelette and gimbap egg).",
+          "Please also check egg in mayonnaise, frying batter, jeon (pancakes) and bread."
+        ]
+      },
+      "sayKo": "계란 알레르기가 있어요. 계란, 마요네즈, 튀김옷 빼 주세요.",
+      "staffQuestion": {
+        "ko": "이 메뉴에 계란·마요네즈·계란 튀김옷이 들어가나요?",
+        "th": "เมนูนี้มีไข่ มายองเนส หรือแป้งชุบไข่ไหม",
+        "en": "Does this dish contain egg, mayonnaise or egg batter?"
+      },
+      "hiddenIngredients": {
+        "ko": [
+          "계란",
+          "달걀",
+          "계란찜",
+          "계란말이",
+          "계란프라이",
+          "마요네즈",
+          "튀김옷",
+          "전(부침개)",
+          "빵",
+          "케이크",
+          "머랭",
+          "오믈렛"
+        ],
+        "th": [
+          "ไข่",
+          "ไข่ไก่",
+          "ไข่นึ่ง 계란찜",
+          "ไข่ม้วน 계란말이",
+          "ไข่ดาว",
+          "มายองเนส",
+          "แป้งชุบไข่",
+          "แพนเค้กเกาหลี 전",
+          "ขนมปัง",
+          "เค้ก",
+          "เมอแรง",
+          "ออมเล็ต"
+        ],
+        "en": [
+          "egg",
+          "steamed egg (gyeranjjim)",
+          "rolled omelette (gyeranmari)",
+          "fried egg",
+          "mayonnaise",
+          "frying batter",
+          "jeon (Korean pancake)",
+          "bread",
+          "cake",
+          "meringue",
+          "omelette"
+        ]
+      },
+      "safeOrderTips": {
+        "ko": [
+          "분식·김밥·라면·튀김·전 메뉴는 계란 함유를 확인한다.",
+          "값싼 마요네즈는 달걀 성분이 있으므로 '노란 소스'를 확인한다.",
+          "구이·국밥·회를 위주로 주문한다."
+        ],
+        "th": [
+          "บุนชิก/กิมบับ/รามยอน/ของทอด/แพนเค้กต้องตรวจไข่",
+          "มายองเนสทั่วไปมีไข่ ตรวจซอสสีเหลือง",
+          "สั่งปิ้งย่าง/กุกบับ/ปลาดิบ"
+        ],
+        "en": [
+          "Check egg in bunsik, gimbap, ramyeon, fried food and jeon.",
+          "Regular mayonnaise contains egg — check yellow sauces.",
+          "Order grilled meat, gukbap or raw fish."
+        ]
+      },
+      "crossContamination": {
+        "ko": "같은 부침판·튀김기름·도마를 공유하면 미량이 묻을 수 있다. 직원에게 확인한다.",
+        "th": "กระทะ/น้ำมันทอด/เขียงร่วมกันอาจมีไข่ปน ควรถามพนักงาน",
+        "en": "Shared griddles, fryer oil or boards can carry traces. Ask staff."
+      }
+    },
+    {
+      "id": "no-wheat-gluten",
+      "order": 8,
+      "emoji": "🌾",
+      "category": "allergy",
+      "tags": [
+        "wheat",
+        "gluten",
+        "celiac"
+      ],
+      "title": {
+        "ko": "밀·글루텐 제외",
+        "th": "งดข้าวสาลี/กลูเตน",
+        "en": "No wheat / gluten"
+      },
+      "bigText": {
+        "ko": [
+          "⚠️ 밀·글루텐 알레르기가 있습니다.",
+          "밀가루(면·만두피·튀김옷·빵·제면)를 절대 넣지 말아 주세요.",
+          "간장·고추장·된장·어묵에도 밀이 들어갈 수 있으니 확인해 주세요."
+        ],
+        "th": [
+          "⚠️ ฉันแพ้ข้าวสาลี/กลูเตน",
+          "ห้ามใช้แป้งสาลี (เส้น เปลือกเกี๊ยว แป้งทอด ขนมปัง เส้นสด) เด็ดขาด",
+          "ซีอิ๊ว โคชูจัง เทวจัง และลูกชิ้นปลา 어묵 อาจมีข้าวสาลี โปรดตรวจสอบ"
+        ],
+        "en": [
+          "⚠️ I have a wheat/gluten allergy.",
+          "Please do not use wheat flour (noodles, dumpling wrappers, batter, bread, fresh noodles).",
+          "Soy sauce, gochujang, doenjang and fish cake may contain wheat — please check."
+        ]
+      },
+      "sayKo": "밀·글루텐 알레르기가 있어요. 밀가루, 면, 간장, 튀김옷 빼 주세요.",
+      "staffQuestion": {
+        "ko": "이 메뉴에 밀가루·간장·고추장·튀김옷이 들어가나요?",
+        "th": "เมนูนี้มีแป้งสาลี ซีอิ๊ว โคชูจัง หรือแป้งทอดไหม",
+        "en": "Does this dish contain wheat flour, soy sauce, gochujang or batter?"
+      },
+      "hiddenIngredients": {
+        "ko": [
+          "밀가루",
+          "면(라면·우동·국수·칼국수·파스타)",
+          "만두피",
+          "튀김옷",
+          "빵",
+          "케이크",
+          "어묵",
+          "간장",
+          "고추장",
+          "된장",
+          "카레가루",
+          "밀전병"
+        ],
+        "th": [
+          "แป้งสาลี",
+          "เส้น (รามยอน อูดง กุกซู คัลกุกซู พาสต้า)",
+          "เปลือกเกี๊ยว",
+          "แป้งทอด",
+          "ขนมปัง",
+          "เค้ก",
+          "ลูกชิ้นปลา 어묵",
+          "ซีอิ๊ว",
+          "โคชูจัง",
+          "เทวจัง",
+          "ผงกะหรี่",
+          "แผ่นแป้ง밀밀전병"
+        ],
+        "en": [
+          "wheat flour",
+          "noodles (ramyeon, udon, guksu, kalguksu, pasta)",
+          "dumpling wrappers",
+          "frying batter",
+          "bread",
+          "cake",
+          "fish cake (eomuk)",
+          "soy sauce",
+          "gochujang",
+          "doenjang",
+          "curry powder",
+          "wheat flatbread"
+        ]
+      },
+      "safeOrderTips": {
+        "ko": [
+          "국수·만두·튀김·빵·카레는 밀가루가 기본이다. 밥·고기·회·채소 요리를 고른다.",
+          "간장 대신 소금으로 달라고 요청한다.",
+          "고추장·된장 양념도 밀 함유 가능성을 확인한다."
+        ],
+        "th": [
+          "กุกซู เกี๊ยว ของทอด ขนมปัง แกงกะหรี่มีแป้งสาลีเป็นพื้นฐาน เลือกข้าว/เนื้อ/ปลาดิบ/ผัก",
+          "ขอ 'ไม่ใส่ซีอิ๊ว ใช้เกลือแทน'",
+          "ตรวจเครื่องปรุงโคชูจัง/เทวจังว่ามีข้าวสาลี"
+        ],
+        "en": [
+          "Noodles, dumplings, fried food, bread and curry are wheat-based; choose rice, meat, raw fish or vegetables.",
+          "Ask for salt instead of soy sauce.",
+          "Check gochujang/doenjang sauces for wheat."
+        ]
+      },
+      "crossContamination": {
+        "ko": "같은 면솥·튀김기름·만두찜기를 쓰면 글루텐이 묻을 수 있다. 셀리악병처럼 심하면 별도 조리 가능 여부를 확인한다.",
+        "th": "หม้อต้มเส้น/น้ำมันทอด/นึ่งเกี๊ยวร่วมกันอาจมีกลูเตนปน หากแพ้รุนแรงให้ถามว่าทำแยกได้ไหม",
+        "en": "Shared noodle pots, fryer oil or dumpling steamers can carry gluten. With severe coeliac-type risk, ask whether separate preparation is possible."
+      }
+    },
+    {
+      "id": "no-alcohol",
+      "order": 9,
+      "emoji": "🍶",
+      "category": "dietary",
+      "tags": [
+        "alcohol",
+        "medication",
+        "pregnancy"
+      ],
+      "title": {
+        "ko": "알코올 제외",
+        "th": "งดแอลกอฮอล์",
+        "en": "No alcohol"
+      },
+      "bigText": {
+        "ko": [
+          "⚠️ 알코올이 들어간 음식은 못 먹습니다.",
+          "소주·맥주·청주·맛술 등 알코올을 절대 넣지 말아 주세요.",
+          "요리용 맛술·청주·와인도 안 됩니다."
+        ],
+        "th": [
+          "⚠️ ฉันกินอาหารที่มีแอลกอฮอล์ไม่ได้",
+          "ห้ามใส่โซจู เบียร์ เชองจู มัตซูล (เหล้าปรุงอาหาร) หรือแอลกอฮอล์อื่นๆ เด็ดขาด",
+          "เหล้าปรุงอาหาร มัตซูล เชองจู และไวน์สำหรับทำอาหารก็ไม่ได้"
+        ],
+        "en": [
+          "⚠️ I cannot eat food containing alcohol.",
+          "Please do not add soju, beer, cheongju, cooking mirin or any alcohol.",
+          "Cooking mirin, cheongju and cooking wine are also not allowed."
+        ]
+      },
+      "sayKo": "알코올이 들어간 음식은 못 먹어요. 맛술·청주·소주 넣지 말아 주세요.",
+      "staffQuestion": {
+        "ko": "이 메뉴에 맛술·청주·소주·와인 같은 알코올이 들어가나요?",
+        "th": "เมนูนี้มีมัตซูล เชองจู โซจู หรือไวน์ไหม",
+        "en": "Does this dish contain cooking mirin, cheongju, soju or wine?"
+      },
+      "hiddenIngredients": {
+        "ko": [
+          "소주",
+          "맥주",
+          "막걸리",
+          "청주",
+          "맛술(미림)",
+          "요리용 와인",
+          "럼·보드카 소스",
+          "발효주",
+          "술에 절인 음식"
+        ],
+        "th": [
+          "โซจู",
+          "เบียร์",
+          "มักกอลลี",
+          "เชองจู",
+          "มัตซูล (มิริน)",
+          "ไวน์ทำอาหาร",
+          "ซอสรัม/วอดก้า",
+          "เหล้าหมัก",
+          "อาหารหมักเหล้า"
+        ],
+        "en": [
+          "soju",
+          "beer",
+          "makgeolli",
+          "cheongju",
+          "mirin (cooking sake)",
+          "cooking wine",
+          "rum/vodka sauce",
+          "fermented alcohol",
+          "alcohol-marinated food"
+        ]
+      },
+      "safeOrderTips": {
+        "ko": [
+          "복용약·임신·알코올 알레르기로 피하는 경우 '알레르기입니다'라고 설명하면 더 확실하다.",
+          "찌개·조림·불고기·전골에 맛술이 들어가기 쉽다.",
+          "주류 메뉴와 같은 잔·공병을 쓰지 않도록 요청한다."
+        ],
+        "th": [
+          "กรณีแพ้ยา/ตั้งครรภ์/แพ้แอลกอฮอล์ ให้บอกว่า 'แพ้' จะชัดกว่า",
+          "ชีกี/เคี่ยว/บูลโกกิ/전골มักใส่มัตซูล",
+          "ขอไม่ใช้แก้ว/ขวดเดียวกับเครื่องดื่มแอลกอฮอล์"
+        ],
+        "en": [
+          "If avoiding for medication, pregnancy or alcohol allergy, saying 'allergy' is clearer.",
+          "Stews, braises, bulgogi and hot pots often contain mirin.",
+          "Ask staff not to use the same glass/bottle as alcoholic drinks."
+        ]
+      },
+      "crossContamination": {
+        "ko": "같은 국물·소스에 맛술이 들어 있을 수 있다. 직원에게 확인한다.",
+        "th": "น้ำซุป/ซอสร่วมกันอาจมีมัตซูลอยู่ ควรถามพนักงาน",
+        "en": "Shared broth or sauces may contain mirin. Ask staff."
+      }
+    },
+    {
+      "id": "mild-not-spicy",
+      "order": 10,
+      "emoji": "🌶️",
+      "category": "preference",
+      "tags": [
+        "spicy",
+        "preference",
+        "kids"
+      ],
+      "title": {
+        "ko": "매운맛 제외(안 맵게)",
+        "th": "งดเผ็ด (เอาแบบไม่เผ็ด)",
+        "en": "No spice (mild)"
+      },
+      "bigText": {
+        "ko": [
+          "⚠️ 매운 음식을 못 먹습니다. 맵지 않게 해 주세요.",
+          "고추·고춧가루·고추장·청양고추를 넣지 말아 주세요.",
+          "덜 맵게 또는 안 맵게로 부탁드립니다."
+        ],
+        "th": [
+          "⚠️ ฉันกินเผ็ดไม่ได้ กรุณาทำแบบไม่เผ็ด",
+          "ห้ามใส่พริก ผงพริก โคชูจัง หรือพริก청양 เด็ดขาด",
+          "ขอแบบเผ็ดน้อยหรือไม่เผ็ดเลย"
+        ],
+        "en": [
+          "⚠️ I cannot eat spicy food. Please make it mild.",
+          "Please do not add chili, chili powder, gochujang or cheongyang chili.",
+          "Please make it less spicy or not spicy at all."
+        ]
+      },
+      "sayKo": "매운 거 못 먹어요. 안 맵게 해 주세요. 고춧가루 빼 주세요.",
+      "staffQuestion": {
+        "ko": "이 메뉴는 안 맵게 만들 수 있나요? 고춧가루를 완전히 빼 주세요.",
+        "th": "เมนูนี้ทำไม่เผ็ดได้ไหม กรุณาไม่ใส่ผงพริกเลย",
+        "en": "Can this dish be made mild? Please leave out chili powder completely."
+      },
+      "hiddenIngredients": {
+        "ko": [
+          "고춧가루",
+          "고추장",
+          "청양고추",
+          "매운 김치",
+          "떡볶이 양념",
+          "매운 라면",
+          "매운 소스",
+          "고추기름"
+        ],
+        "th": [
+          "ผงพริก",
+          "โคชูจัง",
+          "พริก청양",
+          "กิมจิเผ็ด",
+          "ซอสต๊อกบกกี",
+          "รามยอนเผ็ด",
+          "ซอสเผ็ด",
+          "น้ำมันพริก"
+        ],
+        "en": [
+          "chili powder (gochugaru)",
+          "gochujang",
+          "cheongyang chili",
+          "spicy kimchi",
+          "tteokbokki sauce",
+          "spicy ramyeon",
+          "spicy sauce",
+          "chili oil"
+        ]
+      },
+      "safeOrderTips": {
+        "ko": [
+          "한국에서 '안 맵게'도 기본 고춧가루가 들어가는 경우가 있어 '고춧가루를 아예 빼 주세요'라고 함께 말한다.",
+          "김치·반찬도 매울 수 있으니 '김치 빼 주세요'를 요청한다.",
+          "된장찌개·간장게장·회·구이·백반처럼 순한 메뉴를 고른다."
+        ],
+        "th": [
+          "ที่เกาหลี 'ไม่เผ็ด' อาจยังใส่ผงพริกเล็กน้อย ให้พูดว่า 'ไม่ใส่ผงพริกเลย'",
+          "กิมจิ/เครื่องเคียงก็เผ็ดได้ ขอ 'ไม่ใส่กิมจิ'",
+          "เลือกเทวจังชีกี ปูเค็มซีอิ๊ว ปลาดิบ ปิ้งย่าง ข้าวต้มแบบอ่อน"
+        ],
+        "en": [
+          "In Korea 'mild' may still include chili powder, so add 'please leave out chili powder completely'.",
+          "Kimchi and side dishes can be spicy too — ask to leave kimchi out.",
+          "Choose mild dishes like doenjang stew, soy-marinated crab, raw fish, grilled meat or baekban."
+        ]
+      },
+      "crossContamination": {
+        "ko": "알레르기보다 선호 등급이지만, 같은 국솥·양념통을 쓰면 매운맛이 섞일 수 있다. 산부인과·복용약 등 매운맛을 피해야 하는 이유가 있으면 직원에게 알린다.",
+        "th": "เป็นระดับความชอบมากกว่าภูมิแพ้ แต่หม้อ/ถังปรุงร่วมกันอาจมีรสเผ็ดปน หากต้องเลี่ยงเพราะตั้งครรภ์/ยา ให้แจ้งพนักงาน",
+        "en": "This is a preference rather than an allergy, but shared pots or sauce containers can carry spice. Tell staff if you must avoid spice for pregnancy or medication."
+      }
+    }
+  ],
+  "phrasebook": {
+    "title": {
+      "ko": "식당·시장에서 쓰는 한국어 한마디",
+      "th": "วลีเกาหลีที่ใช้ในร้านอาหาร/ตลาด",
+      "en": "Korean phrases for restaurants and markets"
+    },
+    "items": [
+      {
+        "ko": "저는 ○○ 알레르기가 있어요.",
+        "roman": "Jeoneun ○○ allergy-ga isseoyo.",
+        "th": "ฉันแพ้ ○○",
+        "en": "I'm allergic to ○○."
+      },
+      {
+        "ko": "이거 ○○ 들어가나요?",
+        "roman": "Igeo ○○ deureoganayo?",
+        "th": "อันนี้มี ○○ ไหม",
+        "en": "Does this contain ○○?"
+      },
+      {
+        "ko": "○○ 빼 주세요.",
+        "roman": "○○ ppae juseyo.",
+        "th": "กรุณาไม่ใส่ ○○",
+        "en": "Please leave out ○○."
+      },
+      {
+        "ko": "안 맵게 해 주세요.",
+        "roman": "An maepge hae juseyo.",
+        "th": "กรุณาทำไม่เผ็ด",
+        "en": "Please make it mild."
+      },
+      {
+        "ko": "덜 맵게 해 주세요.",
+        "roman": "Deol maepge hae juseyo.",
+        "th": "กรุณาทำเผ็ดน้อยลง",
+        "en": "Please make it less spicy."
+      },
+      {
+        "ko": "고춧가루 빼 주세요.",
+        "roman": "Gochutgaru ppae juseyo.",
+        "th": "กรุณาไม่ใส่ผงพริก",
+        "en": "Please leave out chili powder."
+      },
+      {
+        "ko": "물 좀 주세요.",
+        "roman": "Mul jom juseyo.",
+        "th": "ขอน้ำหน่อย",
+        "en": "Water, please."
+      },
+      {
+        "ko": "반찬 더 주세요.",
+        "roman": "Banchan deo juseyo.",
+        "th": "ขอเครื่องเคียงเพิ่ม",
+        "en": "More side dishes, please."
+      },
+      {
+        "ko": "포장해 주세요.",
+        "roman": "Pojanghae juseyo.",
+        "th": "ขอห่อกลับ",
+        "en": "Takeaway, please."
+      },
+      {
+        "ko": "계산해 주세요.",
+        "roman": "Gyesanhae juseyo.",
+        "th": "คิดเงินด้วย",
+        "en": "The bill, please."
+      },
+      {
+        "ko": "카드 돼요?",
+        "roman": "Kadeu dwaeyo?",
+        "th": "รับบัตรไหม",
+        "en": "Do you accept cards?"
+      },
+      {
+        "ko": "현금으로 할게요.",
+        "roman": "Hyeongeum-euro halgeyo.",
+        "th": "จ่ายเงินสด",
+        "en": "I'll pay in cash."
+      },
+      {
+        "ko": "계좌이체할게요.",
+        "roman": "Gyejwa-iche-halgeyo.",
+        "th": "จะโอนผ่านบัญชี",
+        "en": "I'll pay by bank transfer."
+      },
+      {
+        "ko": "혼자예요.",
+        "roman": "Honjayaeyo.",
+        "th": "มาคนเดียว",
+        "en": "Just one person."
+      },
+      {
+        "ko": "두 명이요.",
+        "roman": "Du myeong-iyo.",
+        "th": "สองคน",
+        "en": "Two people."
+      },
+      {
+        "ko": "여기요 / 잠시만요.",
+        "roman": "Yeogiyo / Jamsimanyo.",
+        "th": "เรียกพนักงาน",
+        "en": "Excuse me (calling staff)."
+      },
+      {
+        "ko": "이거 매워요?",
+        "roman": "Igeo maewoyo?",
+        "th": "อันนี้เผ็ดไหม",
+        "en": "Is this spicy?"
+      },
+      {
+        "ko": "재료 확인해 주세요.",
+        "roman": "Jaeryo hwagin-hae juseyo.",
+        "th": "กรุณาตรวจวัตถุดิบให้ด้วย",
+        "en": "Please check the ingredients."
+      }
+    ]
+  },
+  "emergency": {
+    "title": {
+      "ko": "심한 알레르기·응급 상황",
+      "th": "ภูมิแพ้รุนแรง/เหตุฉุกเฉิน",
+      "en": "Severe allergy and emergencies"
+    },
+    "numbers": [
+      {
+        "number": "119",
+        "name": {
+          "ko": "구급·화재 응급 신고",
+          "th": "รถพยาบาล/ดับเพลิง",
+          "en": "Ambulance / fire"
+        },
+        "note": {
+          "ko": "의식 저하, 호흡 곤란, 얼굴·목 부종, 혼절 등 생명이 위험하면 즉시 119. 통역이 필요하면 'English please' 또는 'Interpreter please'라고 말한다.",
+          "th": "หากหมดสติ หายใจลำบาก หน้าบวม/คอบวม ให้โทร 119 ทันที หากต้องใช้ล่ามพูดว่า 'English please' หรือ 'Interpreter please'",
+          "en": "Call 119 immediately for unconsciousness, breathing difficulty, face/throat swelling or collapse. Say 'English please' or 'Interpreter please' for interpretation."
+        }
+      },
+      {
+        "number": "1330",
+        "name": {
+          "ko": "한국관광공사 관광통역안내",
+          "th": "สายด่วนท่องเที่ยวเกาหลี (1330)",
+          "en": "Korea Travel Hotline"
+        },
+        "note": {
+          "ko": "여행 중 음식·관광·교통 문의와 통역 안내. 24시간(항공편 상황 등에 따라 변동).",
+          "th": "ปรึกษาเรื่องอาหาร ท่องเที่ยว การเดินทาง และล่าม เปิด 24 ชั่วโมง",
+          "en": "Food, travel and transport questions and interpretation; 24 hours."
+        }
+      },
+      {
+        "number": "1345",
+        "name": {
+          "ko": "출입국·외국인 종합안내센터",
+          "th": "ศูนย์ให้คำปรึกษาคนต่างด้าว (1345)",
+          "en": "Immigration Contact Center"
+        },
+        "note": {
+          "ko": "체류·비자·외국인등록 문의. 긴급 의료와는 별개.",
+          "th": "สอบถามเรื่องวีซ่า/พำนัก/ARC ไม่เกี่ยวกับการแพทย์ฉุกเฉิน",
+          "en": "Stay, visa and ARC questions; not for medical emergencies."
+        }
+      }
+    ],
+    "steps": [
+      {
+        "ko": "호흡 곤란·얼굴/목 부종·혼절·전신 두드러기·구토가 심하면 즉시 119에 신고한다.",
+        "th": "หากหายใจลำบาก หน้า/คอบวม หมดสติ ผื่นลมพิษทั่วตัวหรืออาเจียนรุนแรง ให้โทร 119 ทันที",
+        "en": "Call 119 immediately for breathing trouble, face/throat swelling, fainting, widespread hives or heavy vomiting."
+      },
+      {
+        "ko": "처방받은 에피네프린 자가주사기가 있으면 허벅지 바깥쪽에 사용하고, 사용 후에도 119·병원 진료를 받는다.",
+        "th": "หากมีเครื่องฉีดอีพิเนฟรินที่แพทย์สั่ง ให้ฉีดที่ต้นขาด้านนอก และแม้ดีขึ้นต้องไปโรงพยาบาล/โทร 119",
+        "en": "Use a prescribed epinephrine auto-injector in the outer thigh if available, and still call 119/go to hospital."
+      },
+      {
+        "ko": "동행자에게 알레르기 카드와 주치의 연락처를 공유하고, 한국어로 '알레르기'와 원인 음식을 메모해 보여준다.",
+        "th": "แชร์การ์ดแพ้อาหารและเบอร์แพทย์ให้เพื่อนร่วมทาง และจดชื่ออาหารที่แพ้เป็นภาษาเกาหลีให้ดู",
+        "en": "Share the allergy card and doctor's contact with companions, and write the allergen in Korean to show."
+      },
+      {
+        "ko": "응급실에서는 외국인 환자 통역 지원이 가능한 병원을 1330·1345에 문의할 수 있다.",
+        "th": "สอบถามโรงพยาบาลที่มีล่ามสำหรับผู้ป่วยต่างชาติได้ที่ 1330/1345",
+        "en": "Ask 1330/1345 about hospitals with interpretation for foreign patients."
+      }
+    ]
+  },
+  "printSpec": {
+    "title": {
+      "ko": "카드 인쇄 사양",
+      "th": "สเปกการพิมพ์การ์ด",
+      "en": "Card print specification"
+    },
+    "items": [
+      {
+        "ko": "크기: A5(148×210mm) 또는 A4 반 접기. 한 장에 한 가지 제한만.",
+        "th": "ขนาด: A5 (148×210 มม.) หรือ A4 พับครึ่ง หนึ่งใบต่อหนึ่งข้อจำกัด",
+        "en": "Size: A5 (148×210 mm) or folded A4. One restriction per card."
+      },
+      {
+        "ko": "한국어 문구: 36pt 이상 굵은 고딕, 경고 아이콘 ⚠️를 맨 앞에. TH/EN은 14~18pt로 아래에.",
+        "th": "ข้อความเกาหลี: ตัวหนา 36pt ขึ้นไป ใส่ ⚠️ ข้างหน้า ไทย/อังกฤษ 14–18pt ด้านล่าง",
+        "en": "Korean text: bold 36pt+, with ⚠️ first. Thai/English at 14–18pt below."
+      },
+      {
+        "ko": "색: 빨간 테두리와 흰 배경, 검은 글씨로 대비를 높인다.",
+        "th": "สี: กรอบแดง พื้นขาว ตัวอักษรดำ เพื่อคอนทราสต์",
+        "en": "Colors: red border, white background, black text for contrast."
+      },
+      {
+        "ko": "코팅하거나 휴대폰 잠금화면·사진 앨범에 저장해 바로 보여줄 수 있게 한다.",
+        "th": "เคลือบหรือบันทึกในมือถือ/อัลบั้มภาพเพื่อเปิดให้ดูได้ทันที",
+        "en": "Laminate or save on your phone lock screen/album to show instantly."
+      },
+      {
+        "ko": "카드 뒷면에 119와 1330, 동행자 연락처, 원인 음식의 한국어 표기를 적는다.",
+        "th": "ด้านหลังการ์ดเขียน 119, 1330, เบอร์เพื่อนร่วมทาง และชื่ออาหารที่แพ้เป็นภาษาเกาหลี",
+        "en": "On the back write 119, 1330, companion contact and the allergen in Korean."
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": "s_visitkorea_food",
+      "title": "VisitKorea — 한국 음식·식문화 안내",
+      "org": "한국관광공사",
+      "url": "https://english.visitkorea.or.kr/",
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "s_visitseoul_food",
+      "title": "Visit Seoul — 서울 음식·시장·교통 안내",
+      "org": "서울시 Visit Seoul",
+      "url": "https://english.visitseoul.net/",
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "s_visitbusan",
+      "title": "Visit Busan — 부산 공식 관광 안내",
+      "org": "부산관광공사",
+      "url": "https://visitbusan.net/en/index.do",
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "s_visitjeju",
+      "title": "Visit Jeju — 제주 공식 관광 안내",
+      "org": "제주관광공사",
+      "url": "https://www.visitjeju.net/",
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "s_visitkorea_tax",
+      "title": "VisitKorea — Tax Refund Guide",
+      "org": "한국관광공사",
+      "url": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=248765",
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "s_visitseoul_tax",
+      "title": "Visit Seoul — Tax Refund",
+      "org": "서울시 Visit Seoul",
+      "url": "https://english.visitseoul.net/Tax-Refund",
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "s_119",
+      "title": "119 응급신고",
+      "org": "소방청",
+      "url": "https://www.119.go.kr/",
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "s_1330",
+      "title": "1330 한국관광공사 관광통역안내",
+      "org": "한국관광공사",
+      "url": "https://www.visitkorea.or.kr/",
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "s_1345",
+      "title": "1345 출입국·외국인 종합안내센터",
+      "org": "법무부",
+      "url": "https://www.immigration.go.kr/",
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "s_haniseoul_jeju",
+      "title": "HaniSeoul — คู่มือท่องเที่ยวเกาะเชจู / ปูซาน",
+      "org": "HaniSeoul",
+      "url": "https://www.haniseoul.com/th/travels/korea/jeju-travel-guide",
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "s_oyeon_busan",
+      "title": "OYEON — เที่ยวปูซาน 2026 / เชจู",
+      "org": "OYEON",
+      "url": "https://oyeon.me/articles/busan-first-time-guide/",
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "s_trablind_busan",
+      "title": "Trablind — แผนเที่ยวปูซาน 3 วัน 2026",
+      "org": "Trablind",
+      "url": "https://trablind.com/th/busan-itinerary-5/",
+      "checkedAt": "2026-12-21"
+    }
+  ]
+}

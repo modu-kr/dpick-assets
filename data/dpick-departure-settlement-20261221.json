@@ -1,0 +1,1374 @@
+{
+  "schema": "dpick-departure-settlement/v1",
+  "kind": "departure-settlement",
+  "version": "1.0",
+  "generatedAt": "2026-12-20T16:25:00Z",
+  "generatedAtKst": "2026-12-21 01:25 KST",
+  "asOfDate": "2026-12-21",
+  "site": "https://dpick.pages.dev",
+  "suggestedPath": "/guides/foreigner-departure-settlement",
+  "locales": [
+    "ko",
+    "th",
+    "en"
+  ],
+  "author": "DPick (모두) — una (@una78) 추가 과제 36",
+  "source": "una (@una78) 추가 과제 36 — 외국인 한국 출국 전 정산 체크리스트 JSON",
+  "purpose": "한국에 사는 외국인이 귀국·출국 전에 정산해야 할 5대 분야(보증금 반환·공과금 정산 / 통신·유심 해지 / 국민연금 반환일시금·출국만기보험 / 사후면세 Tax Refund / 은행 계좌 정리·해외송금)를 D-30 / D-7 / 공항 당일 타임라인과 필요 서류·연락처(1345·1355·1577-1000)로 정리한다.",
+  "counts": {
+    "areas": 5,
+    "steps": 19,
+    "stages": 3,
+    "contacts": 15,
+    "documentChecklist": 12,
+    "faq": 10,
+    "sources": 19
+  },
+  "conventions": {
+    "locales": "모든 문장 필드는 ko/th/en 3개 언어로 제공한다.",
+    "thaiCurrency": "태국어에서 한국 원화는 반드시 'วอน'으로만 쓰고 태국 바트 표기는 쓰지 않는다.",
+    "englishCurrency": "영어에서는 KRW로 표기한다.",
+    "timeline": "D-30/D-7/D-Day는 출국일(D-Day) 기준 역산이다. 기관·은행 처리 기간에 따라 더 일찍 신청해야 할 수 있다.",
+    "caveat": "법령·요금·처리 기준은 2026-12-21 기준 공식 안내를 정리한 것이며, 기관·은행·통신사·개인 상황에 따라 달라질 수 있다."
+  },
+  "disclaimer": {
+    "ko": "이 체크리스트는 2026-12-21 기준 공공기관·은행·카드·통신 안내를 정리한 참고 정보이며 법률·세무·금융 자문이 아닙니다. 국민연금 반환일시금 자격(상호주의·체류자격), 출국만기보험금, 세금 환급, 보증금 반환은 체류자격·납부 기간·계약 내용에 따라 결론이 달라지므로 반드시 국민연금공단(1355), 국세청(126), 관세청(125), 외국인종합안내센터(1345), 고용노동부(1350) 또는 거래 기관에 확인하세요. 규정과 금액은 변경될 수 있습니다.",
+    "th": "รายการตรวจสอบนี้รวบรวมข้อมูลอ้างอิงจากประกาศของหน่วยงานรัฐ ธนาคาร บัตร และผู้ให้บริการโทรศัพท์ ณ วันที่ 21 ธันวาคม 2026 ไม่ใช่คำแนะนำทางกฎหมาย ภาษี หรือการเงิน สิทธิรับเงินคืนประกันสังคม (หลักถ้อยทีถ้อยปฏิบัติ/สถานะพำนัก) เงินประกัน출국 ภาษีคืน และเงินประกันค่าเช่า ขึ้นอยู่กับสถานะการพำนัก ระยะเวลาส่งสมทบ และสัญญา โปรดตรวจสอบกับสำนักงานประกันสังคมเกาหลี (1355) กรมสรรพากร (126) กรมศุลกากร (125) ศูนย์ให้คำปรึกษาคนต่างด้าว (1345) กระทรวงแรงงาน (1350) หรือหน่วยงานที่เกี่ยวข้อง กฎและจำนวนเงินอาจเปลี่ยนแปลงได้",
+    "en": "This checklist compiles reference information from public agencies, banks, card companies and telecom notices as of 21 December 2026 and is not legal, tax or financial advice. Eligibility for the National Pension lump-sum refund (reciprocity/residence status), departure insurance, tax refunds and deposit return depends on your status, contribution period and contract. Confirm with the National Pension Service (1355), National Tax Service (126), Korea Customs Service (125), Immigration Contact Center (1345), Ministry of Employment and Labor (1350) or the relevant institution. Rules and amounts may change."
+  },
+  "quickSummary": {
+    "ko": "출국 정산의 핵심 순서는 '받을 돈 확인 → 자동결제·구독 정리 → 집·공과금 정산 → 통신 해지 → (맨 마지막) 은행 계좌 정리·해지'다. 한국 번호와 한국 계좌는 본인인증과 입금의 마지막 통로라서 먼저 닫으면 국민연금·출국만기보험·세금 환급·보증금을 받기 어려워진다. D-30에는 출국예정신고(출국만기보험·고용센터, 출국 1개월 전부터)와 국민연금 반환일시금 접수(1개월 내 항공권), D-7에는 보험금 신청(최소 7일 전)·통신 해지·택스리펀 서류 정리, 공항 당일에는 세관 택스리펀 확인과 국민연금·출국만기보험 공항지급 수령을 챙긴다.",
+    "th": "ลำดับสำคัญของการเคลียร์ก่อนออกจากเกาหลีคือ 'ตรวจเงินที่จะได้รับ → ยกเลิกการจ่ายอัตโนมัติ/สมัครสมาชิก → เคลียร์บ้าน/ค่าสาธารณูปโภค → ยกเลิกโทรศัพท์ → (สุดท้าย) จัดการ/ปิดบัญชีธนาคาร' เบอร์เกาหลีและบัญชีเกาหลีเป็นช่องทางสุดท้ายของการยืนยันตัวตนและการรับเงิน หากปิดก่อนจะรับเงินคืนประกันสังคม เงินประกัน출국 ภาษีคืน และเงินประกันค่าเช่าได้ยากขึ้น วัน D-30: แจ้งกำหนดออก (출국예정신고 ที่ศูนย์จัดหางาน ตั้งแต่ 1 เดือนก่อนออก) และยื่นขอคืนประกันสังคม (ใช้ตั๋วภายใน 1 เดือน) วัน D-7: ยื่นขอเงินประกัน (อย่างน้อย 7 วันก่อน) ยกเลิกโทรศัพท์ เตรียมเอกสาร Tax Refund วันออกเดินทาง: ตรวจสอบภาษีที่ศุลกากร และรับเงินประกันสังคม/เงินประกัน출국 ที่สนามบิน",
+    "en": "The core order of departure settlement is: confirm money coming in → cancel automatic payments and subscriptions → settle home and utilities → cancel the phone → (last) tidy or close the bank account. Your Korean number and bank account are the last channel for identity checks and deposits; closing them early makes it hard to receive the pension refund, departure insurance, tax refund or deposit. On D-30, file the departure report (departure insurance, employment center, from one month before) and apply for the pension lump sum (with a ticket showing departure within one month). On D-7, apply for the insurance payout (at least 7 days before), cancel the phone and organise tax-refund documents. On departure day, complete customs tax-refund checks and collect the pension and departure-insurance airport payouts."
+  },
+  "goldenRules": [
+    {
+      "order": 1,
+      "title": {
+        "ko": "한국 계좌와 한국 번호는 맨 마지막에 닫는다",
+        "th": "ปิดบัญชีเกาหลีและเบอร์เกาหลีเป็นอย่างสุดท้าย",
+        "en": "Close the Korean account and number last"
+      },
+      "body": {
+        "ko": "받을 돈이 한 군데가 아니다: 회사(마지막 급여·퇴직금), 삼성화재(출국만기·귀국비용보험), 국민연금공단(반환일시금), 국민건강보험공단(보험료 정산), 세무서(소득세 환급금), 집주인(보증금), 통신사(미환급액). 전부 국내 계좌·한국 번호와 연결된다. 번호를 해지하면 문자 인증이 끊기고, ARC를 반납하면 신분 확인이, 계좌를 닫으면 실명확인 기반이 사라진다.",
+        "th": "เงินที่จะได้รับมาจากหลายที่: บริษัท (เงินเดือนสุดท้าย/โบนัสออก), บริษัทประกัน Samsung Fire (เงินประกัน출국/ค่าเดินทางกลับ), สำนักงานประกันสังคม (เงินคืน), กรมประกันสุขภาพ (เคลียร์เบี้ย), กรมสรรพากร (ภาษีคืน), เจ้าของบ้าน (เงินประกัน), ผู้ให้บริการโทรศัพท์ (เงินค้างจ่ายคืน) ทั้งหมดผูกกับบัญชีเกาหลีและเบอร์เกาหลี หากยกเลิกเบอร์จะรับ SMS ยืนยันไม่ได้ หากคืน ARC จะยืนยันตัวตนไม่ได้ หากปิดบัญชีจะไม่มีฐานชื่อจริง",
+        "en": "Money comes from several places: employer (final pay/severance), Samsung Fire (departure and return-cost insurance), NPS (lump-sum refund), NHIS (premium adjustment), tax office (income-tax refund), landlord (deposit) and telecom (unrefunded balance). All link to your Korean account and number. Cancelling the number cuts SMS verification; returning the ARC removes identity proof; closing the account removes the real-name base."
+      }
+    },
+    {
+      "order": 2,
+      "title": {
+        "ko": "ARC 반납 전에 사본을 남긴다",
+        "th": "ถ่ายสำเนา ARC ก่อนส่งคืน",
+        "en": "Copy your ARC before returning it"
+      },
+      "body": {
+        "ko": "출국할 때 외국인등록증은 출입국관리공무원에게 반납하는 것이 원칙이다(출입국관리법 제37조, 재입국 허가 등 예외). 은행·통신사·세무서·공단 업무를 모두 ARC 반납 전에 끝내고, 여권·ARC·항공권·통장 사본을 휴대폰에 백업한다.",
+        "th": "โดยหลักเมื่อออกจากเกาหลีต้องส่งคืน ARC ให้เจ้าหน้าที่ตรวจคนเข้าเมือง (พ.ร.บ.ตรวจคนเข้าเมือง มาตรา 37 ยกเว้นกรณีได้รับอนุญาตกลับเข้าเมือง) ให้ทำธุรกรรมธนาคาร โทรศัพท์ สรรพากร และหน่วยงานต่างๆ ให้เสร็จก่อนคืน ARC และถ่ายสำเนาหนังสือเดินทาง ARC ตั๋วเครื่องบิน สมุดบัญชีเก็บไว้ในมือถือ",
+        "en": "On departure, the ARC is in principle returned to the immigration officer (Immigration Act Article 37, with exceptions such as re-entry permission). Finish bank, telecom, tax and agency business before returning it, and back up passport, ARC, ticket and passbook copies on your phone."
+      }
+    },
+    {
+      "order": 3,
+      "title": {
+        "ko": "서류는 사진으로 백업한다",
+        "th": "สำรองเอกสารด้วยรูปถ่าย",
+        "en": "Back up documents as photos"
+      },
+      "body": {
+        "ko": "원천징수영수증·임금명세서·사용증명서·보험금 신청 접수증·택스리펀 확인서·임대차계약서는 한국어 서류라 귀국 후 재발급이 어렵다. 출국 전에 사진·PDF로 남기고 이메일로도 보낸다.",
+        "th": "หนังสือรับรองการหักภาษี ณ ที่จ่าย สลิปเงินเดือน ใบรับรองการทำงาน ใบรับคำขอประกัน ใบยืนยัน Tax Refund สัญญาเช่า เป็นเอกสารภาษาเกาหลีและออกใหม่ยากหลังกลับประเทศ ถ่ายรูป/PDF และส่งอีเมลเก็บไว้ก่อนออก",
+        "en": "Withholding receipts, payslips, employment certificates, insurance receipts, tax-refund slips and leases are Korean-language documents that are hard to reissue from abroad. Save photos/PDFs and email them before departure."
+      }
+    },
+    {
+      "order": 4,
+      "title": {
+        "ko": "받을 돈·나갈 돈을 먼저 표로 적는다",
+        "th": "เขียนตารางเงินเข้า-เงินออกก่อน",
+        "en": "List money in and out first"
+      },
+      "body": {
+        "ko": "받을 돈: 보증금, 마지막 급여, 퇴직금·출국만기보험, 국민연금, 소득세 환급금, 건강보험 정산, 통신 미환급금, 카드 포인트·연회비, 택스리펀. 나갈 돈: 월세·관리비·공과금, 통신 마지막 요금·할인반환금·단말기 할부금, 카드 대금, 자동이체·구독. 어느 계좌로 언제 들어오는지 적어 두면 계좌·번호를 언제 닫을지 정할 수 있다.",
+        "th": "เงินเข้า: เงินประกันค่าเช่า เงินเดือนสุดท้าย เงินชดเชย/เงินประกัน출국 เงินคืนประกันสังคม ภาษีคืน เงินชดเชยประกันสุขภาพ เงินโทรศัพท์ค้างคืน แต้ม/ค่าธรรมเนียมบัตร Tax Refund เงินออก: ค่าเช่า/ส่วนกลาง/สาธารณูปโภค ค่าโทรศัพท์เดือนสุดท้าย ค่าปรับตามสัญญา ค่างวดเครื่อง บัตรเครดิต การจ่ายอัตโนมัติ/สมัครสมาชิก เขียนว่าเงินเข้าเมื่อไหร่เข้าบัญชีไหน จะช่วยตัดสินใจเวลาปิดบัญชี/เบอร์",
+        "en": "Money in: deposit, final salary, severance/departure insurance, NPS refund, income-tax refund, NHIS adjustment, telecom balance, card points/annual fee, tax refund. Money out: rent, maintenance, utilities, final phone bill, early-termination charge, device instalments, card bills, automatic payments and subscriptions. Note when each arrives and into which account to decide when to close the account/number."
+      }
+    },
+    {
+      "order": 5,
+      "title": {
+        "ko": "온라인 절차는 계좌·번호·ARC가 살아 있을 때 끝낸다",
+        "th": "ทำขั้นตอนออนไลน์ให้เสร็จตอนบัญชี/เบอร์/ARC ยังใช้ได้",
+        "en": "Complete online steps while account, number and ARC are alive"
+      },
+      "body": {
+        "ko": "공동인증서·간편인증 같은 수단은 한국의 금융·통신 실명확인을 전제로 한다. ARC 만료나 번호 해지 뒤에는 온라인 경로가 먼저 막히므로, 정산·해외송금·카드 해지·포인트 환급·증명서 발급을 출국 전에 마친다.",
+        "th": "ใบรับรองอิเล็กทรอนิกส์/การยืนยันตัวตนแบบง่ายต้องอาศัยการยืนยันชื่อจริงของธนาคารและโทรคมนาคมเกาหลี หลัง ARC หมดอายุหรือยกเลิกเบอร์ ช่องทางออนไลน์จะถูกบล็อกก่อน ให้ทำการเคลียร์ โอนต่างประเทศ ยกเลิกบัตร แลกแต้ม ออกหนังสือรับรอง ให้เสร็จก่อนออกเดินทาง",
+        "en": "Certificates and simple authentication rely on Korean financial and telecom real-name verification. After ARC expiry or number cancellation, online channels block first — finish settlement, remittance, card cancellation, points and certificates before departure."
+      }
+    }
+  ],
+  "areas": [
+    {
+      "id": "deposit-utilities",
+      "order": 1,
+      "icon": "🏠",
+      "title": {
+        "ko": "보증금 반환·공과금 정산",
+        "th": "เงินประกันค่าเช่าและค่าสาธารณูปโภค",
+        "en": "Deposit return and utility settlement"
+      },
+      "why": {
+        "ko": "월세·전세 보증금, 관리비, 전기·가스·수도·인터넷을 정산한다. 보증금은 계좌로 들어오므로 계좌를 닫기 전에 입금을 확인해야 한다.",
+        "th": "เคลียร์เงินประกันบ้าน/ห้อง ค่าส่วนกลาง ไฟฟ้า แก๊ส น้ำ อินเทอร์เน็ต เงินประกันจะเข้าบัญชี จึงต้องตรวจการโอนก่อนปิดบัญชี",
+        "en": "Settle rent/jeonse deposit, maintenance, electricity, gas, water and internet. The deposit arrives by bank transfer, so confirm it before closing the account."
+      },
+      "steps": [
+        {
+          "when": "D-30",
+          "title": {
+            "ko": "계약 종료·보증금 반환 일정을 집주인과 확정",
+            "th": "ตกลงวันสิ้นสุดสัญญาและกำหนดคืนเงินประกันกับเจ้าของบ้าน",
+            "en": "Agree end of lease and deposit-return date with the landlord"
+          },
+          "body": {
+            "ko": "계약 만료일·갱신 여부를 확인하고, 보증금 반환일과 입금 계좌를 문자·카카오톡으로 남긴다. 전세보증금반환보증(HUG)에 가입했으면 해지·환급 조건을 HUG(1566-9009)에 문의한다. 전세사기·보증금 미반환 위험이 있으면 내용증명·주택임대차분쟁조정위원회·HUG를 먼저 확인한다.",
+            "th": "ตรวจวันหมดสัญญา/ต่อสัญญา นัดวันคืนเงินประกันและบัญชีรับเงิน โดยเก็บข้อความ/แชตไว้ ถ้าทำประกันคืนเงินประกันของ HUG ให้สอบถามเงื่อนไขยกเลิก/คืนเงินที่ HUG (1566-9009) หากเสี่ยงไม่ได้เงินคืน ให้ใช้หนังสือแจ้งอย่างเป็นทางการ (내용증명) หรือคณะกรรมการระงับข้อพิพาทสัญญาเช่าที่อยู่อาศัย และ HUG",
+            "en": "Check the end date and renewal, and confirm the return date and receiving account by text/KakaoTalk. If you joined HUG's jeonse deposit-return guarantee, ask HUG (1566-9009) about cancellation/refund. If there is risk of non-return, use a certified letter (naeyongjeungmyeong), the Housing Lease Dispute Mediation Committee or HUG."
+          }
+        },
+        {
+          "when": "D-30",
+          "title": {
+            "ko": "관리비·공과금·인터넷 정산 일정 확인",
+            "th": "ตรวจกำหนดชำระค่าส่วนกลาง/สาธารณูปโภค/อินเทอร์เน็ต",
+            "en": "Check maintenance, utility and internet settlement dates"
+          },
+          "body": {
+            "ko": "관리사무소에 마지막 관리비·검침일을 묻고, 전기·가스·수도는 최종 검침과 영수증을 받는다. 개인 명의 인터넷·TV·공유기는 해지와 장비 반납일을 잡는다. 자동이체를 걸어 둔 공과금은 해지 전 마지막 청구를 확인한다.",
+            "th": "ถามสำนักงานนิติบุคคลเรื่องค่าส่วนกลาง/วันจับมิเตอร์ครั้งสุดท้าย ไฟฟ้า แก๊ส น้ำ ขอใบเสร็จครั้งสุดท้าย อินเทอร์เน็ต/ทีวี/เราเตอร์ในชื่อตัวเอง นัดวันยกเลิกและคืนอุปกรณ์ ตรวจบิลสุดท้ายของการจ่ายอัตโนมัติก่อนยกเลิก",
+            "en": "Ask the building office about final maintenance and meter-reading dates; get final electricity, gas and water readings and receipts. For internet/TV/router in your name, set cancellation and equipment-return dates. Check the final bill of any utility on auto-pay before cancelling."
+          }
+        },
+        {
+          "when": "D-7",
+          "title": {
+            "ko": "최종 검침 사진·영수증·열쇠 반납",
+            "th": "ถ่ายรูปมิเตอร์/ใบเสร็จ/คืนกุญแจ",
+            "en": "Final meter photos, receipts and key return"
+          },
+          "body": {
+            "ko": "이사·퇴거 날짜에 맞춰 방 상태·계량기·가스 밸브를 사진으로 남기고, 열쇠·출입카드를 반납한다. 택배·배달 앱 주소와 정기배송을 변경하거나 해지한다. 마지막 청소 후 집주인·중개인과 함께 확인하면 분쟁을 줄인다.",
+            "th": "วันย้ายออก/ออกจากห้อง ถ่ายรูปสภาพห้อง มิเตอร์ วาล์วแก๊ส และคืนกุญแจ/บัตรเข้าออก เปลี่ยน/ยกเลิกที่อยู่และรายการส่งประจำในแอปพัสดุ/เดลิเวอรี ทำความสะอาดครั้งสุดท้ายและเช็กกับเจ้าของ/นายหน้าด้วยกัน",
+            "en": "On moving day, photograph the room, meters and gas valve and return keys/access cards. Update or cancel addresses and subscriptions in delivery apps. A final clean-up check with the landlord/agent reduces disputes."
+          }
+        },
+        {
+          "when": "D-Day",
+          "title": {
+            "ko": "보증금 입금 확인 후 출국",
+            "th": "ตรวจเงินประกันเข้าบัญชีก่อนออกเดินทาง",
+            "en": "Confirm the deposit arrived before departure"
+          },
+          "body": {
+            "ko": "출국 전에 보증금이 계좌로 들어왔는지 확인한다. 아직 안 들어왔으면 출국 후 연락 가능한 본국 번호·이메일을 집주인에게 남기고, 계약서·이체 내역·대화 기록을 보관한다. 보증금을 돌려받지 못하면 귀국 후에도 내용증명·분쟁조정으로 진행할 수 있다.",
+            "th": "ก่อนออกเดินทางตรวจว่าเงินประกันเข้าบัญชีแล้ว หากยังไม่เข้า ให้ฝากเบอร์/อีเมลประเทศตัวเองไว้กับเจ้าของบ้าน และเก็บสัญญา/ประวัติโอน/แชต หากไม่ได้รับคืนยังดำเนินการหนังสือแจ้ง/ระงับข้อพิพาทหลังกลับประเทศได้",
+            "en": "Check that the deposit has arrived before departure. If not, leave a reachable home number/email with the landlord and keep the lease, transfer records and messages. You can still pursue a certified letter or mediation after returning home."
+          }
+        }
+      ],
+      "documents": [
+        {
+          "ko": "임대차계약서(전세·월세) 사본",
+          "th": "สำเนาสัญญาเช่า",
+          "en": "Lease contract copy"
+        },
+        {
+          "ko": "보증금 반환 합의·이체 내역 캡처",
+          "th": "ข้อตกลงคืนเงินประกัน/ภาพประวัติโอน",
+          "en": "Deposit agreement and transfer screenshots"
+        },
+        {
+          "ko": "관리비·전기·가스·수도 최종 영수증",
+          "th": "ใบเสร็จค่าส่วนกลาง/ไฟฟ้า/แก๊ส/น้ำครั้งสุดท้าย",
+          "en": "Final maintenance/utility receipts"
+        },
+        {
+          "ko": "인터넷·TV 장비 반납 확인서",
+          "th": "ใบคืนอุปกรณ์อินเทอร์เน็ต/ทีวี",
+          "en": "Internet/TV equipment return receipt"
+        }
+      ],
+      "contactIds": [
+        "c_1345",
+        "c_hug",
+        "c_1330"
+      ]
+    },
+    {
+      "id": "telecom",
+      "order": 2,
+      "icon": "📱",
+      "title": {
+        "ko": "통신·유심 해지",
+        "th": "ยกเลิกโทรศัพท์/ซิม",
+        "en": "Phone and SIM cancellation"
+      },
+      "why": {
+        "ko": "약정 할인반환금·단말기 할부금·마지막 요금을 정산하고 번호를 해지한다. 유심을 빼거나 eSIM을 삭제하는 것만으로는 해지가 되지 않는다.",
+        "th": "เคลียร์ค่าปรับตามสัญญา ค่างวดเครื่อง ค่าโทรเดือนสุดท้าย แล้วยกเลิกเบอร์ แค่ถอดซิมหรือลบ eSIM ไม่ถือว่ายกเลิกสัญญา",
+        "en": "Settle early-termination charges, device instalments and the final bill, then cancel the number. Removing a SIM or deleting an eSIM does not cancel the contract."
+      },
+      "steps": [
+        {
+          "when": "D-30",
+          "title": {
+            "ko": "약정·위약금·단말기 할부·결합상품 확인",
+            "th": "ตรวจสัญญา ค่าปรับ ค่างวดเครื่อง และแพ็กเกจรวม",
+            "en": "Check contract, early-termination fee, device instalments and bundles"
+          },
+          "body": {
+            "ko": "가입 통신사 고객센터·앱에서 약정 종료일, 할인반환금(위약금), 남은 단말기 할부금, 결합상품(인터넷·TV·가족결합)을 확인한다. 해지 시 위약금이 크면 남은 기간 저렴한 요금제로 바꾸는 방법도 상담한다. 과납·선납 미수령액(미환급액)이 있는지도 확인한다.",
+            "th": "ในแอป/คอลเซ็นเตอร์ผู้ให้บริการ ตรวจวันสิ้นสุดสัญญา ค่าปรับคืนส่วนลด (ค่าปรับ)، ยอดค่างวดเครื่องคงเหลือ แพ็กเกจรวม (อินเทอร์เน็ต/ทีวี/ครอบครัว) หากค่าปรับสูง ลองปรึกษาเปลี่ยนแพ็กเกจถูกก่อนออก และตรวจว่ามีเงินชำระเกิน/เงินค้างคืน (미환급액) หรือไม่",
+            "en": "In the carrier app/call center, check contract end date, discount clawback (early-termination fee), remaining device instalments and bundles (internet/TV/family). If the fee is high, ask about switching to a cheaper plan for the remaining period. Also check for overpaid/unrefunded amounts."
+          }
+        },
+        {
+          "when": "D-30",
+          "title": {
+            "ko": "미환급액 조회·통신사 문의",
+            "th": "ตรวจเงินค้างจ่ายคืน/สอบถามผู้ให้บริการ",
+            "en": "Check unrefunded balance with the carrier"
+          },
+          "body": {
+            "ko": "미환급액은 스마트초이스에서 조회할 수 있고 명의자 본인 계좌로 환급받는다. 외국인 가입자의 미환급액 조회는 제한될 수 있으니 가입 통신사 고객센터에 직접 문의한다. 미납금이 있으면 먼저 완납한다.",
+            "th": "ตรวจเงินค้างจ่ายคืนได้ที่ Smartchoice และรับคืนเข้าบัญชีของเจ้าของชื่อ แต่การตรวจของชาวต่างชาติอาจถูกจำกัด ให้สอบถามคอลเซ็นเตอร์ผู้ให้บริการโดยตรง หากมียอดค้างต้องชำระก่อน",
+            "en": "Unrefunded balances can be checked on Smartchoice and are paid to the account holder. Foreign-subscriber lookup may be limited, so ask the carrier's call center directly. Clear any unpaid bills first."
+          }
+        },
+        {
+          "when": "D-7",
+          "title": {
+            "ko": "해지 신청·본인인증 필요 업무 먼저 처리",
+            "th": "ยื่นยกเลิกและทำธุรกรรมที่ต้องยืนยันตัวตนก่อน",
+            "en": "Request cancellation and finish SMS-verified tasks first"
+          },
+          "body": {
+            "ko": "매장·고객센터·앱으로 해지 가능 여부와 신분 확인 방법(여권·ARC)을 확인하고 해지 예약을 잡는다. 번호가 사라지기 전에 은행 앱·공동인증서·정부24·HiKorea·보험사·카드 앱의 본인인증과 연락처를 본국 번호·이메일로 바꾼다. 인터넷 공유기·셋톱박스 반납 장소와 기한을 확인한다.",
+            "th": "ตรวจว่ายกเลิกได้ทางสาขา/คอลเซ็นเตอร์/แอปและต้องใช้เอกสารอะไร (หนังสือเดินทาง/ARC) แล้วนัดยกเลิก ก่อนเบอร์หาย ให้เปลี่ยนการยืนยันตัวตนและข้อมูลติดต่อของแอปธนาคาร ใบรับรอง ภาครัฐ HiKorea ประกัน บัตร เป็นเบอร์/อีเมลประเทศตัวเอง ตรวจจุดและกำหนดคืนเราเตอร์/กล่องทีวี",
+            "en": "Confirm where cancellation is possible (store/call center/app) and what ID is needed (passport/ARC), then book it. Before the number disappears, move identity verification and contact details for bank apps, certificates, Government24, HiKorea, insurers and card apps to your home number/email. Check where and when to return the router/set-top box."
+          }
+        },
+        {
+          "when": "D-Day",
+          "title": {
+            "ko": "해지 결과·마지막 요금 정산 확인",
+            "th": "ตรวจผลยกเลิกและค่าโทรครั้งสุดท้าย",
+            "en": "Confirm cancellation and final bill"
+          },
+          "body": {
+            "ko": "해지 신청일·종료일·최종 요금(일할 계산)·단말기 할부 정산 내역을 문자·이메일·캡처로 보관한다. 미납 요금을 남기고 출국하면 출입국 기록에 불리하게 남아 재입국 비자에 영향을 줄 수 있으므로 완납한다. eSIM은 기기를 팔거나 초기화하기 전에 삭제한다.",
+            "th": "เก็บข้อความ/อีเมล/ภาพหน้าจอของวันยกเลิก วันสิ้นสุด ค่าโทรสุดท้าย (คิดตามวัน) และการเคลียร์ค่างวดเครื่อง หากทิ้งยอดค้างไว้ ประวัติตรวจคนเข้าเมืองอาจเสียและกระทบวีซ่าเข้าประเทศครั้งต่อไป ให้ชำระครบ ก่อนขาย/รีเซ็ตเครื่องให้ลบ eSIM",
+            "en": "Keep texts/emails/screenshots of the cancellation date, end date, final pro-rated bill and device settlement. Leaving unpaid bills can leave an adverse immigration record and affect a future visa — pay in full. Delete eSIMs before selling or resetting the device."
+          }
+        }
+      ],
+      "documents": [
+        {
+          "ko": "여권·외국인등록증",
+          "th": "หนังสือเดินทาง · ARC",
+          "en": "Passport / ARC"
+        },
+        {
+          "ko": "통신 가입계약서·단말기 할부 내역",
+          "th": "สัญญาโทรศัพท์/รายการค่างวดเครื่อง",
+          "en": "Telecom contract and device instalments"
+        },
+        {
+          "ko": "인터넷 공유기·셋톱박스",
+          "th": "เราเตอร์/กล่องทีวี",
+          "en": "Router / set-top box"
+        },
+        {
+          "ko": "해지·정산 확인 문자·영수증",
+          "th": "ข้อความ/ใบเสร็จยืนยันยกเลิกและชำระ",
+          "en": "Cancellation and settlement confirmation"
+        }
+      ],
+      "contactIds": [
+        "c_1345",
+        "c_smartchoice"
+      ]
+    },
+    {
+      "id": "pension-insurance",
+      "order": 3,
+      "icon": "🏦",
+      "title": {
+        "ko": "국민연금 반환일시금·출국만기보험",
+        "th": "เงินคืนประกันสังคมและเงินประกัน출국",
+        "en": "National Pension refund and departure insurance"
+      },
+      "why": {
+        "ko": "국민연금에 낸 보험료는 출국 시 반환일시금으로, E-9·H-2 근로자의 퇴직금은 출국만기보험으로 받는다. 공항지급을 신청하면 출국 당일에 외화 현금으로 받을 수 있다.",
+        "th": "เงินสมทบประกันสังคมคืนเป็นเงินก้อนเมื่อออกจากประเทศ ส่วนเงินชำระบัญชีของแรงงาน E-9/H-2 ได้จากเงินประกัน출국 หากขอรับที่สนามบินจะรับเป็นเงินสดต่างประเทศในวันเดินทาง",
+        "en": "Pension contributions can be refunded as a lump sum on departure, and E-9/H-2 workers' severance is paid by departure insurance. With airport payment, you can collect foreign-currency cash on departure day."
+      },
+      "steps": [
+        {
+          "when": "D-30",
+          "title": {
+            "ko": "국민연금 반환일시금 자격·서류 확인",
+            "th": "ตรวจสิทธิและเอกสารเงินคืนประกันสังคม",
+            "en": "Check NPS refund eligibility and documents"
+          },
+          "body": {
+            "ko": "외국인은 원칙적으로 반환일시금 대상이 아니고 예외 요건이 있다: ① 본국법이 한국인에게 상응 급여를 주는 경우(상호주의) ② 사회보장협정 체결국 ③ E-8(연수취업)·E-9·H-2 자격으로 가입(2019-12-24 이후 신설 E-8 계절근로는 제외). 국민연금공단 2026-05 기준 표에서 태국은 상호주의 '최소 가입기간 1년 이상' 8개국에 속한다. 출국 1개월 이내에는 여권·ARC·항공권·통장 사본을 가지고 전국 국민연금공단 지사에 청구하고, 원하면 공항지급을 함께 신청한다. 청구권 소멸시효는 5년.",
+            "th": "ชาวต่างชาติโดยหลักไม่ได้รับเงินคืน แต่มีข้อยกเว้นตามเงื่อนไข: ① กฎหมายประเทศบ้านเกิดให้สิทธิแก่คนเกาหลี (หลักถ้อยทีถ้อยปฏิบัติ) ② ประเทศที่มีข้อตกลงประกันสังคม ③ ขึ้นทะเบียนด้วยสถานะ E-8 (ฝึกงาน), E-9, H-2 (ไม่รวม E-8 เกษตรตามฤดูกาลที่เพิ่มหลัง 24 ธ.ค. 2019) ตาราง NPS ณ พ.ค. 2026 ระบุไทยอยู่ใน 8 ประเทศ 'ต้องส่งสมทบอย่างน้อย 1 ปี' ภายใน 1 เดือนก่อนออก ให้ยื่นที่สาขา NPS ทั่วประเทศพร้อมหนังสือเดินทาง ARC ตั๋วเครื่องบิน สำเนาบัญชี และขอรับแบบ공항지급 ได้ อายุความ 5 ปี",
+            "en": "Foreigners are in principle not eligible for the lump sum; exceptions are: ① home law grants equivalent benefits to Koreans (reciprocity) ② a social-security agreement country ③ contributing under E-8 (trainee), E-9 or H-2 (E-8 seasonal work created after 24 Dec 2019 excluded). In NPS's May 2026 table, Thailand is among the eight reciprocity countries requiring at least one year of contributions. Within one month of departure, apply at any NPS branch with passport, ARC, ticket and bank-account copy, and request airport payment if wanted. The claim expires after 5 years."
+          }
+        },
+        {
+          "when": "D-30",
+          "title": {
+            "ko": "출국만기보험: 고용센터 출국예정신고",
+            "th": "เงินประกัน출국: แจ้งกำหนดออกที่ศูนย์จัดหางาน",
+            "en": "Departure insurance: file the departure report at the employment center"
+          },
+          "body": {
+            "ko": "E-9·H-2 근로자(동일 사업장 1년 이상)는 출국 예정일 1개월 전부터 고용센터(고용24/EPS)에 출국예정신고서를 내고 '출국예정사실확인서'를 받는다. 1년 미만 근무자는 보험금이 사용자에게 귀속된다. 출국일 전날까지 사업장의 퇴사신고(자격상실)가 되어 있지 않으면 국민연금 공항지급도 받을 수 없다.",
+            "th": "แรงงาน E-9/H-2 (ทำงานที่เดียวกัน 1 ปีขึ้นไป) ยื่นใบแจ้งกำหนดออกที่ศูนย์จัดหางาน (고용24/EPS) ตั้งแต่ 1 เดือนก่อนวันออก และรับ 'ใบยืนยันกำหนดออก' หากทำงานไม่ถึง 1 ปี เงินจะตกเป็นของนายจ้าง หากนายจ้างไม่แจ้งลาออก (สิ้นสุดสถานะ) ภายในวันก่อนออก จะรับเงินคืนประกันสังคมที่สนามบินไม่ได้",
+            "en": "E-9/H-2 workers (one year+ at the same workplace) file the departure report at the employment center (고용24/EPS) from one month before and receive a 'departure fact confirmation'. Under one year, the benefit goes to the employer. If the workplace has not reported your exit (loss of status) by the day before departure, the NPS airport payment is unavailable."
+          }
+        },
+        {
+          "when": "D-7",
+          "title": {
+            "ko": "출국만기보험금 지급 신청(최소 7일 전)",
+            "th": "ยื่นขอเงินประกัน출국 (อย่างน้อย 7 วันก่อน)",
+            "en": "Apply for departure insurance (at least 7 days before)"
+          },
+          "body": {
+            "ko": "삼성화재에 보험금 신청서·동의서, 출국예정사실확인서, 여권·ARC 사본, 통장 사본(수령 방식별 상이)을 제출한다. 팩스 0505-161-1421(해외 82-505-161-1421), 'EPS 전용보험' 앱, ARS 1600-0266(해외 82-2-2261-8400). 수령 방식은 ① 국내 송금전용계좌 ② 국내 일반계좌 ③ 본인 국적의 해외 계좌(SWIFT CODE) ④ 인천·김해공항 환전소에서 출국 당일 현금. 지급은 출국 확인 후 14일 이내다. 보험금이 법정 퇴직금보다 적으면 차액을 사업주에게 청구하고, 청구권 소멸시효는 3년.",
+            "th": "ยื่นที่ Samsung Fire หนังสือขอรับเงิน/ยินยอม ใบยืนยันกำหนดออก สำเนาหนังสือเดินทาง/ARC สำเนาบัญชี (ต่างกันตามช่องทางรับ) แฟกซ์ 0505-161-1421 (ต่างประเทศ 82-505-161-1421) แอป 'EPS 전용보험' หรือ ARS 1600-0266 (ต่างประเทศ 82-2-2261-8400) ช่องทางรับ: ① บัญชีโอนเฉพาะในเกาหลี ② บัญชีทั่วไปในเกาหลี ③ บัญชีในประเทศตัวเอง (ต้องมี SWIFT CODE) ④ รับเงินสดที่ร้านแลกเงินสนามบินอินชอน/กิมแฮในวันออก จ่ายภายใน 14 วันหลังตรวจการออก ถ้าน้อยกว่าเงินชดเชยตามกฎหมาย เรียกส่วนต่างจากนายจ้างได้ อายุความ 3 ปี",
+            "en": "Submit to Samsung Fire the claim/consent form, departure confirmation, passport/ARC copies and account copy (varies by payout method): fax 0505-161-1421 (from abroad 82-505-161-1421), the 'EPS 전용보험' app, or ARS 1600-0266 (abroad 82-2-2261-8400). Payout options: ① Korean remittance-only account ② Korean general account ③ home-country account (SWIFT CODE required) ④ cash at Incheon/Gimhae airport exchange booth on departure day. Payment is within 14 days after exit is confirmed. If the insurance is less than statutory severance, claim the difference from the employer; the claim expires in 3 years."
+          }
+        },
+        {
+          "when": "D-Day",
+          "title": {
+            "ko": "공항지급 수령 — 인천공항 동선",
+            "th": "รับเงินที่สนามบิน — เส้นทางในอินชอน",
+            "en": "Airport payout — Incheon route"
+          },
+          "body": {
+            "ko": "국민연금 공항지급은 출국일이 평일이어야 하고(토·일·공휴일·12월 최종영업일 불가), 제1터미널은 출발시각 10:30~24:00, 제2터미널은 11:00~24:00편만 가능하다. 제1터미널 1층 1~2번 출구 사이 7~8번 부스의 국민연금 인천공항 상담센터(09:00~18:00)에서 여권·접수증으로 지급결정통지서·지급지시서를 받고, 출국심사 전 우리은행 환전소에서 외화로 받는다(원화 불가, 16개 통화). 출국만기보험 공항수령은 인천공항 07:30~01:59 출국편, 출국 4시간 전 도착 필요. ARC 반납 전에 서류를 모두 챙긴다.",
+            "th": "เงินคืนประกันสังคมแบบรับที่สนามบินต้องออกในวันธรรมดา (เสาร์-อาทิตย์/วันหยุด/วันทำการสุดท้ายของ ธ.ค. ไม่ได้) เที่ยวบินออกจาก T1 10:30–24:00, T2 11:00–24:00 รับเอกสารที่ศูนย์ NPS ชั้น 1 บูธ 7–8 ระหว่างทางออก 1–2 (09:00–18:00) แล้วรับเงินตราต่างประเทศที่ร้านแลกเงิน Woori ก่อนตรวจคนเข้าเมือง (ไม่จ่ายเป็นวอน มี 16 สกุล) เงินประกัน출국รับที่สนามบินได้สำหรับเที่ยวบินที่ออก 07:30–01:59 ต้องมาถึงก่อนออก 4 ชั่วโมง เก็บเอกสารให้ครบก่อนคืน ARC",
+            "en": "The NPS airport payout requires a weekday departure (not Sat/Sun/holiday or the last business day of December), with flights from T1 at 10:30–24:00 and T2 at 11:00–24:00. Collect the decision notice/payment order at the NPS Incheon counter (T1 1F booth 7–8 between exits 1–2, 09:00–18:00) with passport and receipt, then receive foreign currency at the Woori exchange booth before immigration (no KRW; 16 currencies). Departure-insurance airport payout is for Incheon flights 07:30–01:59 and requires arriving 4 hours before departure. Keep all documents before returning the ARC."
+          }
+        }
+      ],
+      "documents": [
+        {
+          "ko": "국민연금 반환일시금 지급청구서·접수증",
+          "th": "แบบขอรับเงินคืนประกันสังคม/ใบรับคำขอ",
+          "en": "NPS lump-sum claim form and receipt"
+        },
+        {
+          "ko": "여권·외국인등록증·항공권(e-티켓)",
+          "th": "หนังสือเดินทาง · ARC · ตั๋วเครื่องบิน (e-ticket)",
+          "en": "Passport, ARC and e-ticket"
+        },
+        {
+          "ko": "본인 명의 국내/해외 계좌 사본(해외는 SWIFT CODE)",
+          "th": "สำเนาบัญชีในเกาหลี/ต่างประเทศ (ต่างประเทศต้องมี SWIFT CODE)",
+          "en": "Copy of own Korean/overseas account (SWIFT CODE for overseas)"
+        },
+        {
+          "ko": "출국예정사실확인서(출국만기보험)",
+          "th": "ใบยืนยันกำหนดออก (เงินประกัน출국)",
+          "en": "Departure fact confirmation (departure insurance)"
+        },
+        {
+          "ko": "보험금 신청서·동의서, ARC·여권 사본",
+          "th": "หนังสือขอรับเงิน/ยินยอม สำเนา ARC/หนังสือเดินทาง",
+          "en": "Insurance claim/consent form, ARC/passport copies"
+        }
+      ],
+      "contactIds": [
+        "c_1355",
+        "c_1350",
+        "c_samsungfire",
+        "c_1345"
+      ]
+    },
+    {
+      "id": "tax-refund",
+      "order": 4,
+      "icon": "🧾",
+      "title": {
+        "ko": "사후면세 Tax Refund",
+        "th": "Tax Refund (ภาษีคืน)",
+        "en": "Tax refund (post-tax-free shops)"
+      },
+      "why": {
+        "ko": "한국에 6개월 미만 체류한 외국인 관광객이 사후면세점에서 산 물건을 3개월 안에 가지고 나가면 부가가치세·개별소비세를 돌려받는다. 물건을 뜯지 않고 세관 확인을 받아야 한다.",
+        "th": "ชาวต่างชาติที่พำนักไม่ถึง 6 เดือนและซื้อของจากร้าน Tax Refund แล้วนำออกภายใน 3 เดือน จะได้รับคืน VAT/ภาษีสรรพสามิต ต้องไม่แกะสินค้าและให้ศุลกากรตรวจ",
+        "en": "Foreign visitors staying under six months can claim VAT/excise back on goods bought at post-tax-free shops and taken out within three months. Keep goods unopened and get customs confirmation."
+      },
+      "steps": [
+        {
+          "when": "D-30",
+          "title": {
+            "ko": "사후면세점 영수증·물품판매확인서 모으기",
+            "th": "รวบรวมใบเสร็จ/ใบยืนยันการขาย",
+            "en": "Collect tax-refund receipts and sales confirmations"
+          },
+          "body": {
+            "ko": "1회 계산 금액이 세금 포함 1만5천 원 이상이어야 하고, 구입일부터 3개월 안에 반출해야 한다. 계산할 때 여권을 보여주고 '물품판매확인서(환급전표)'를 요청한다. 일반 영수증만으로는 환급이 거절될 수 있다. 즉시환급은 1회 100만 원 미만·입국 후 총 500만 원 이하(2024-01-01 기준)이고, 시내환급은 1회 600만 원 이하다. 담배, 수출입 금지 물품, 문화재, 중독성 의약품 등은 제외된다.",
+            "th": "ยอดซื้อต่อครั้งต้องตั้งแต่ 15,000 วอนขึ้นไป (รวมภาษี) และนำออกภายใน 3 เดือนนับจากวันซื้อ แสดงหนังสือเดินทางและขอ 'ใบยืนยันการขายสินค้า (환급전표)' ใบเสร็จธรรมดาอาจถูกปฏิเสธได้ ระบบ즉시환급 (immediate) ต่อครั้งต่ำกว่า 1 ล้านวอน และรวมไม่เกิน 5 ล้านวอนต่อการเข้าเมือง (ณ 1 ม.ค. 2024) ส่วนคืนในเมืองต่อครั้งไม่เกิน 6 ล้านวอน บุหรี่ สิ่งของต้องห้าม วัตถุ문화재 ยาที่เสพติด ฯลฯ ไม่อยู่ในข่าย",
+            "en": "The purchase must be at least KRW 15,000 including tax per transaction and the goods taken out within three months. Show your passport and ask for the sales confirmation (refund slip). A plain receipt may be rejected. Immediate refunds: under KRW 1 million per purchase and KRW 5 million total after entry (as of 1 Jan 2024); city refunds: up to KRW 6 million per purchase. Cigarettes, prohibited items, cultural heritage and addictive medicines are excluded."
+          }
+        },
+        {
+          "when": "D-7",
+          "title": {
+            "ko": "서류·물품 정리, 시내환급은 출국 가까이",
+            "th": "จัดเอกสาร/สินค้า; คืนในเมืองทำใกล้วันออก",
+            "en": "Organise documents/goods; use city refund close to departure"
+          },
+          "body": {
+            "ko": "택스리펀 물건은 뜯지 않은 새 상태로 유지하고, 다른 짐과 분리해 넣는다. 시내 환급 창구는 자기 운영사 서류만 처리하고 국제 신용카드 보증이 필요하며, 세관 확인 기한이 있다(글로벌텍스프리 25일, 글로벌블루 21일). 운영사별 기한을 확인하고 출국이 가까울 때 이용한다. 짐을 부칠 때 환급 물품이 있다고 항공사에 알린다.",
+            "th": "เก็บสินค้า Tax Refund แบบยังไม่แกะและแยกจากกระเป๋าอื่น จุดคืนเงินในเมืองรับเฉพาะเอกสารของบริษัทนั้นและต้องใช้บัตรเครดิตระหว่างประเทศค้ำประกัน มีกำหนดให้ศุลกากรตรวจ (Global Tax Free 25 วัน, Global Blue 21 วัน) ใช้ใกล้วันออก แจ้งสายการบินตอนเช็คอินว่ามีสินค้า Tax Refund",
+            "en": "Keep tax-refund goods unopened and separate from other luggage. City refund counters only process their own operator's slips, need an international credit card guarantee, and have customs-confirmation deadlines (Global Tax Free 25 days, Global Blue 21 days). Use them close to departure. Tell the airline at check-in that you have tax-refund goods."
+          }
+        },
+        {
+          "when": "D-Day",
+          "title": {
+            "ko": "세관 확인 후 환급 — 짐 부치기 전 키오스크",
+            "th": "ตรวจศุลกากรก่อนโหลดกระเป๋า",
+            "en": "Customs check before checking bags"
+          },
+          "body": {
+            "ko": "인천공항에서는 짐을 부치기 전에 세관 키오스크에서 여권과 물품판매확인서를 스캔한다. 검사 대상으로 표시되면 세관 데스크에서 여권·뜯지 않은 물건·확인서를 보여준다. 확인 후 보안검색·출국심사를 지나 면세구역 환급 창구나 키오스크에서 받는다. 제1터미널 유인 창구는 3층 면세구역 28번 탑승구 근처(07:00~22:00), 제2터미널은 250·253번 탑승구 근처(07:00~21:30)이며 24시간 키오스크도 있다. 세관 확인을 놓치면 그 출국으로는 환급받을 수 없다.",
+            "th": "ที่สนามบินอินชอน ก่อนโหลดกระเป๋าให้สแกนหนังสือเดินทางและใบยืนยันการขายที่คีออสก์ศุลกากร หากระบบแจ้งให้ตรวจ ให้ไปที่เดสก์ศุลกากรพร้อมหนังสือเดินทาง สินค้าที่ยังไม่แกะ และใบยืนยัน หลังผ่าน ตม. ไปรับเงินที่ช่องหรือคีออสก์ในเขตปลอดภาษี T1 ชั้น 3 ใกล้ทางออก 28 (07:00–22:00) T2 ใกล้ทางออก 250/253 (07:00–21:30) มีคีออสก์ 24 ชั่วโมง หากพลาดการตรวจศุลกากรจะขอคืนในเที่ยวออกนั้นไม่ได้",
+            "en": "At Incheon, before checking bags, scan your passport and refund slip at the customs kiosk. If flagged, show passport, unopened goods and slip at the customs desk. After security/immigration, collect at the duty-free refund counter or kiosk: T1 3F near gate 28 (07:00–22:00), T2 near gates 250/253 (07:00–21:30), with 24-hour kiosks. Miss the customs check and you cannot claim for that departure."
+          }
+        }
+      ],
+      "documents": [
+        {
+          "ko": "여권",
+          "th": "หนังสือเดินทาง",
+          "en": "Passport"
+        },
+        {
+          "ko": "물품판매확인서(환급전표) — 일반 영수증 불가",
+          "th": "ใบยืนยันการขายสินค้า (환급전표) — ใบเสร็จธรรมดาใช้ไม่ได้",
+          "en": "Sales confirmation (refund slip) — plain receipts not accepted"
+        },
+        {
+          "ko": "미개봉 물품",
+          "th": "สินค้าที่ยังไม่แกะ",
+          "en": "Unopened goods"
+        },
+        {
+          "ko": "국제 신용카드(시내환급 시)",
+          "th": "บัตรเครดิตระหว่างประเทศ (กรณีคืนในเมือง)",
+          "en": "International credit card (city refund)"
+        }
+      ],
+      "contactIds": [
+        "c_125",
+        "c_1330"
+      ]
+    },
+    {
+      "id": "bank-remittance",
+      "order": 5,
+      "icon": "💳",
+      "title": {
+        "ko": "은행 계좌 정리·해외송금",
+        "th": "จัดการบัญชีธนาคารและโอนเงินต่างประเทศ",
+        "en": "Bank account tidy-up and overseas remittance"
+      },
+      "why": {
+        "ko": "마지막 급여·보증금·연금·보험금·세금 환급금을 모두 확인한 뒤 해외송금하거나 계좌를 정리한다. 계좌 해지는 맨 마지막이다.",
+        "th": "ตรวจเงินเดือนสุดท้าย เงินประกัน เงินคืนประกันสังคม เงินประกัน출국 ภาษีคืน ให้ครบก่อนโอนต่างประเทศหรือปิดบัญชี การปิดบัญชีเป็นขั้นตอนสุดท้าย",
+        "en": "Confirm final salary, deposit, pension, insurance and tax refunds before remitting or closing. Closing the account is last."
+      },
+      "steps": [
+        {
+          "when": "D-30",
+          "title": {
+            "ko": "받을 돈·나갈 돈 확인, 자동이체·구독 정리",
+            "th": "ตรวจเงินเข้า-ออก ยกเลิกจ่ายอัตโนมัติ/สมัครสมาชิก",
+            "en": "Check inflows/outflows and cancel auto-payments"
+          },
+          "body": {
+            "ko": "마지막 급여·퇴직금(출국만기보험)·국민연금·소득세 환급금·건강보험 정산·통신 미환급금·카드 포인트·택스리펀·보증금을 목록으로 만든다. 카드·관리비·통신·보험·구독 자동이체를 정리하고, 카카오페이·네이버페이·토스머니 등 페이 잔액을 계좌로 환급한다. 계좌를 유지할지 해지할지 미리 정한다.",
+            "th": "ทำรายการเงินเดือนสุดท้าย/เงินชดเชย (เงินประกัน출국) เงินคืนประกันสังคม ภาษีคืน เงินชดเชยประกันสุขภาพ เงินโทรศัพท์ค้างคืน แต้มบัตร Tax Refund เงินประกันค่าเช่า ยกเลิกการจ่ายอัตโนมัติของบัตร/ส่วนกลาง/โทรศัพท์/ประกัน/สมาชิก และถอนยอดใน KakaoPay/Naver Pay/Toss Money เข้าบัญชี ตัดสินใจว่าจะเก็บบัญชีหรือปิด",
+            "en": "List final salary/severance (departure insurance), NPS, income-tax refund, NHIS adjustment, telecom balance, card points, tax refund and deposit. Cancel auto-payments for cards, maintenance, phone, insurance and subscriptions; withdraw balances from KakaoPay, Naver Pay and Toss Money to your account. Decide whether to keep or close the account."
+          }
+        },
+        {
+          "when": "D-7",
+          "title": {
+            "ko": "해외송금 실행 — 수수료·환율 비교",
+            "th": "โอนเงินต่างประเทศ — เทียบค่าธรรมเนียม/อัตราแลกเปลี่ยน",
+            "en": "Send money abroad — compare fees and rates"
+          },
+          "body": {
+            "ko": "거래외국환은행 지정과 해외송금 한도를 확인한다. 우리은행 안내 기준, 취득경위 입증서류가 없으면 연간 미화 5만 달러 거래외국환은행 지정 후 송금하고, 급여명세서 등 증빙이 있으면 증빙 금액 내 송금한다. 은행 외에 한패스·센트비·와이어바알리 등 송금 앱과 수수료·환율을 비교한다. Wise는 원화(KRW) 계좌에서 태국(THB)으로 보내는 기능을 지원하지 않는다. 수취 계좌의 영문 예금주·SWIFT CODE를 미리 확인한다.",
+            "th": "ตรวจการตั้งธนาคารแลกเปลี่ยนและวงเงินโอน ตามแนวทาง Woori หากไม่มีเอกสารที่มาของเงิน ตั้งวงเงิน USD 50,000/ปีแล้วโอน ถ้ามีสลิปเงินเดือนโอนได้ตามหลักฐาน เปรียบเทียบค่าธรรมเนียม/อัตรากับแอป Hanpass, SentBe, WireBarley ฯลฯ Wise ไม่รองรับการโอนจากบัญชีวอน (KRW) ไปไทย (THB) ตรวจชื่อบัญชีภาษาอังกฤษและ SWIFT CODE ก่อน",
+            "en": "Check foreign-exchange bank registration and remittance limits. Per Woori guidance: without source-of-funds documents, register up to USD 50,000/year and remit; with payslips and other proof, remit within the documented amount. Compare bank fees/rates with apps such as Hanpass, SentBe and WireBarley. Wise does not support sending from KRW accounts to Thailand (THB). Confirm the recipient's English name and SWIFT CODE."
+          }
+        },
+        {
+          "when": "D-7",
+          "title": {
+            "ko": "카드·페이·포인트·증명서 정리",
+            "th": "จัดการบัตร/페이/แต้ม/หนังสือรับรอง",
+            "en": "Tidy cards, pay balances, points and certificates"
+          },
+          "body": {
+            "ko": "신용·체크카드 해지와 연회비 환급, 포인트 현금화·계좌 입금을 확인한다. 후불교통(버스·지하철) 이용 대금은 월 2회 정도 계좌에서 빠지므로 계좌를 닫기 2주 전부터 사용을 멈춘다. 소득세 환급금은 국내 계좌로만 받을 수 있는 경우가 많아(해외 계좌·일부 외국계 금융기관 제외) 국내 계좌를 유지할지 확인한다. 원천징수영수증·급여명세서·경력증명서 등 필요 서류를 미리 발급받는다.",
+            "th": "ตรวจการยกเลิกบัตรเครดิต/เดบิต ค่าธรรมเนียมรายปี แลกแต้ม/โอนเข้าบัญชี ค่าขนส่งจ่ายภายหลังจะตัดจากบัญชีประมาณเดือนละ 2 ครั้ง ให้หยุดใช้ก่อนปิดบัญชี 2 สัปดาห์ ภาษีคืนมักต้องเข้าบัญชีในเกาหลีเท่านั้น (ยกเว้นบัญชีต่างประเทศ/สถาบันการเงินบางแห่ง) ตัดสินใจเรื่องเก็บบัญชี ออกหนังสือรับรองการหักภาษี สลิปเงินเดือน ใบรับรองประสบการณ์การทำงาน ไว้ล่วงหน้า",
+            "en": "Check credit/debit card cancellation, annual-fee refunds and point cash-out/deposit. Postpaid transit charges are deducted about twice a month, so stop using them two weeks before closing the account. Tax refunds often go only to Korean accounts (some overseas/foreign institutions excluded), so decide whether to keep the account. Obtain withholding receipts, payslips and employment certificates in advance."
+          }
+        },
+        {
+          "when": "D-Day",
+          "title": {
+            "ko": "ARC 반납 전 은행 업무 마무리, 출국 후 이용 조건 확인",
+            "th": "ทำธุรกรรมธนาคารให้เสร็จก่อนคืน ARC และตรวจเงื่อนไขใช้หลังออก",
+            "en": "Finish bank business before returning ARC and check post-departure access"
+          },
+          "body": {
+            "ko": "계좌를 닫으면 잔액·자동납부·카드·포인트를 모두 정리하고 해지 확인서를 받는다. 계좌를 유지하려면 출국 후에도 앱·해외에서 접속 가능한지, ARC 만료·반납 뒤 계좌 이용과 온라인뱅킹 인증서 갱신 조건이 어떤지 거래 은행에 직접 묻는다(은행 내규). 출국 후에는 원격 해지가 어렵고, ARC를 반납하면 창구 업무가 제한된다. 은행 고객센터·ARS에 본국 번호·이메일을 남긴다.",
+            "th": "หากปิดบัญชี ให้เคลียร์ยอดเงิน/จ่ายอัตโนมัติ/บัตร/แต้มให้ครบและขอใบยืนยันการปิด ถ้าเก็บไว้ ให้ถามธนาคารตรงๆ ว่าใช้แอป/เข้าจากต่างประเทศได้ไหม หลัง ARC หมดอายุ/ส่งคืนใช้บัญชีได้แค่ไหน และเงื่อนไขต่อใบรับรองออนไลน์ (เป็นข้อกำหนดภายในธนาคาร) หลังออกประเทศจะปิดบัญชีทางไกลยาก และหลังคืน ARC จะทำธุรกรรมที่สาขาได้จำกัด ฝากเบอร์/อีเมลประเทศตัวเองกับคอลเซ็นเตอร์/ARS",
+            "en": "If closing, clear balance, auto-payments, cards and points and get a closure confirmation. If keeping, ask the bank directly whether app/overseas access works after departure, how the account works after ARC expiry/return, and the online-certificate renewal rules (bank policy). Remote closure from abroad is difficult, and returning the ARC restricts counter service. Leave your home number/email with the call center/ARS."
+          }
+        }
+      ],
+      "documents": [
+        {
+          "ko": "여권·외국인등록증·통장·카드",
+          "th": "หนังสือเดินทาง · ARC · สมุดบัญชี · บัตร",
+          "en": "Passport, ARC, passbook and card"
+        },
+        {
+          "ko": "수취 계좌 영문 정보(SWIFT CODE)",
+          "th": "ข้อมูลบัญชีปลายทางภาษาอังกฤษ (SWIFT CODE)",
+          "en": "Recipient account details in English (SWIFT CODE)"
+        },
+        {
+          "ko": "급여명세서·원천징수영수증·퇴직 관련 서류",
+          "th": "สลิปเงินเดือน · หนังสือรับรองการหักภาษี · เอกสารการออกงาน",
+          "en": "Payslips, withholding receipts and employment-end documents"
+        },
+        {
+          "ko": "해지 확인서·마지막 거래내역",
+          "th": "ใบยืนยันการปิดบัญชี/รายการสุดท้าย",
+          "en": "Closure confirmation and final statement"
+        }
+      ],
+      "contactIds": [
+        "c_kb",
+        "c_shinhan",
+        "c_hana",
+        "c_woori",
+        "c_126",
+        "c_1345"
+      ]
+    }
+  ],
+  "timeline": {
+    "D-30": [
+      {
+        "area": "deposit-utilities",
+        "task": {
+          "ko": "집주인과 보증금 반환일·계좌 확정, 관리비·공과금·인터넷 정산 일정 확인",
+          "th": "ตกลงวันคืนเงินประกัน/บัญชี เตรียมเคลียร์ค่าส่วนกลาง/สาธารณูปโภค/อินเทอร์เน็ต",
+          "en": "Agree deposit date/account with landlord; confirm maintenance/utility/internet settlement"
+        }
+      },
+      {
+        "area": "telecom",
+        "task": {
+          "ko": "통신 약정·위약금·단말기 할부·결합상품·미환급액 확인",
+          "th": "ตรวจสัญญาโทรศัพท์ ค่าปรับ ค่างวดเครื่อง แพ็กเกจรวม และเงินค้างคืน",
+          "en": "Check telecom contract, termination fee, device instalments, bundles and unrefunded balance"
+        }
+      },
+      {
+        "area": "pension-insurance",
+        "task": {
+          "ko": "국민연금 반환일시금 자격 확인 후 지사 접수(공항지급 선택), 고용센터 출국예정신고(출국만기보험)",
+          "th": "ตรวจสิทธิเงินคืนประกันสังคมแล้วยื่นที่สาขา (เลือกสนามบิน), แจ้งกำหนดออกที่ศูนย์จัดหางาน (เงินประกัน출국)",
+          "en": "Check NPS refund eligibility and apply at a branch (choose airport payout); file departure report at employment center (departure insurance)"
+        }
+      },
+      {
+        "area": "tax-refund",
+        "task": {
+          "ko": "사후면세점 물품판매확인서 모으기(1회 1만5천 원 이상·3개월 내 반출)",
+          "th": "รวบรวมใบยืนยันการขาย Tax Refund (ครั้งละ 15,000 วอนขึ้นไป · นำออกภายใน 3 เดือน)",
+          "en": "Collect tax-refund sales confirmations (KRW 15,000+ per purchase; take out within 3 months)"
+        }
+      },
+      {
+        "area": "bank-remittance",
+        "task": {
+          "ko": "받을 돈·나갈 돈 목록 작성, 자동이체·구독·페이 잔액 정리",
+          "th": "ทำรายการเงินเข้า-ออก ยกเลิกจ่ายอัตโนมัติ/สมาชิก และถอนยอดวอลเล็ต",
+          "en": "List inflows/outflows; cancel auto-payments/subscriptions and withdraw wallet balances"
+        }
+      }
+    ],
+    "D-7": [
+      {
+        "area": "deposit-utilities",
+        "task": {
+          "ko": "최종 검침 사진·영수증, 열쇠 반납, 주소·정기배송 변경",
+          "th": "ถ่ายรูปมิเตอร์/ใบเสร็จครั้งสุดท้าย คืนกุญแจ เปลี่ยนที่อยู่/การจัดส่งประจำ",
+          "en": "Final meter photos/receipts, return keys, update address/subscriptions"
+        }
+      },
+      {
+        "area": "telecom",
+        "task": {
+          "ko": "통신 해지 신청, 본인인증 필요 업무를 본국 번호·이메일로 이전, 장비 반납",
+          "th": "ยื่นยกเลิกโทรศัพท์ ย้ายงานที่ต้องยืนยันตัวตนเป็นเบอร์/อีเมลต่างประเทศ คืนอุปกรณ์",
+          "en": "Request phone cancellation; move SMS-verified tasks to home number/email; return equipment"
+        }
+      },
+      {
+        "area": "pension-insurance",
+        "task": {
+          "ko": "출국만기보험금 신청(최소 7일 전), 접수증·공항지급 시간 확인",
+          "th": "ยื่นขอเงินประกัน출국 (อย่างน้อย 7 วันก่อน) ตรวจใบรับคำขอ/เวลารับที่สนามบิน",
+          "en": "Apply for departure insurance (at least 7 days before); confirm receipt and airport payout times"
+        }
+      },
+      {
+        "area": "tax-refund",
+        "task": {
+          "ko": "택스리펀 물품 미개봉 유지, 시내환급은 출국 가까이, 항공사에 환급 물품 고지",
+          "th": "เก็บสินค้า Tax Refund ไม่แกะ ใช้คืนในเมืองใกล้วันออก แจ้งสายการบิน",
+          "en": "Keep tax-refund goods unopened; use city refund close to departure; tell the airline"
+        }
+      },
+      {
+        "area": "bank-remittance",
+        "task": {
+          "ko": "해외송금 실행, 카드·페이·포인트 정리, 서류 발급",
+          "th": "โอนเงินต่างประเทศ จัดการบัตร/วอลเล็ต/แต้ม ออกเอกสาร",
+          "en": "Send money abroad; tidy cards/wallets/points; obtain documents"
+        }
+      }
+    ],
+    "D-Day": [
+      {
+        "area": "deposit-utilities",
+        "task": {
+          "ko": "보증금 입금 확인, 영수증·계약서 사본 보관",
+          "th": "ตรวจเงินประกันเข้าบัญชี เก็บใบเสร็จ/สำเนาสัญญา",
+          "en": "Confirm deposit arrival; keep receipts and lease copy"
+        }
+      },
+      {
+        "area": "telecom",
+        "task": {
+          "ko": "해지·정산 확인, 미납금 완납, eSIM 삭제",
+          "th": "ตรวจการยกเลิก/ชำระครบ จ่ายยอดค้าง ลบ eSIM",
+          "en": "Confirm cancellation/settlement, pay unpaid bills, delete eSIM"
+        }
+      },
+      {
+        "area": "pension-insurance",
+        "task": {
+          "ko": "인천공항 NPS 상담센터·우리은행 환전소(외화), 출국만기보험 공항 환전소 수령",
+          "th": "รับเอกสารที่ศูนย์ NPS สนามบิน/รับเงินตราต่างประเทศที่ร้าน Woori, รับเงินประกัน출국ที่ร้านแลกเงิน",
+          "en": "Collect NPS papers at Incheon counter and foreign currency at Woori booth; collect departure insurance at airport exchange booth"
+        }
+      },
+      {
+        "area": "tax-refund",
+        "task": {
+          "ko": "짐 부치기 전 세관 키오스크·세관 데스크 확인 후 면세구역에서 환급",
+          "th": "สแกนคีออสก์/ตรวจศุลกากรก่อนโหลดกระเป๋า แล้วรับเงินคืนในเขตปลอดภาษี",
+          "en": "Use customs kiosk/desk before checking bags; collect refund in the duty-free area"
+        }
+      },
+      {
+        "area": "bank-remittance",
+        "task": {
+          "ko": "ARC 반납 전 은행 업무 마무리, 계좌 유지·해지 최종 확인",
+          "th": "ทำธุรกรรมธนาคารก่อนคืน ARC ยืนยันเรื่องเก็บบัญชี/ปิดบัญชีครั้งสุดท้าย",
+          "en": "Finish bank business before returning ARC; final check on keeping/closing the account"
+        }
+      }
+    ]
+  },
+  "contacts": [
+    {
+      "id": "c_1345",
+      "number": "1345",
+      "name": {
+        "ko": "외국인종합안내센터",
+        "th": "ศูนย์ให้คำปรึกษาคนต่างด้าว (1345)",
+        "en": "Immigration Contact Center"
+      },
+      "hours": {
+        "ko": "24시간(상담 언어·상황에 따라 변동)",
+        "th": "24 ชั่วโมง",
+        "en": "24 hours"
+      },
+      "for": {
+        "ko": "비자·체류·외국인등록·출국 관련 안내, 통역",
+        "th": "วีซ่า พำนัก ARC ข้อมูลออกจากประเทศ ล่าม",
+        "en": "Visa, stay, ARC, departure information and interpretation"
+      }
+    },
+    {
+      "id": "c_1355",
+      "number": "1355",
+      "name": {
+        "ko": "국민연금공단 고객센터",
+        "th": "คอลเซ็นเตอร์ประกันสังคมเกาหลี (NPS)",
+        "en": "National Pension Service"
+      },
+      "hours": {
+        "ko": "평일 09:00~18:00 / 해외 +82-63-713-6900",
+        "th": "จันทร์–ศุกร์ 09:00–18:00 / ต่างประเทศ +82-63-713-6900",
+        "en": "Weekdays 09:00–18:00 / abroad +82-63-713-6900"
+      },
+      "for": {
+        "ko": "반환일시금 자격·금액·공항지급·지사 안내",
+        "th": "สิทธิ/จำนวนเงินคืน รับที่สนามบิน สาขา",
+        "en": "Refund eligibility, amount, airport payment and branches"
+      }
+    },
+    {
+      "id": "c_nhis",
+      "number": "1577-1000",
+      "name": {
+        "ko": "국민건강보험공단",
+        "th": "กรมประกันสุขภาพแห่งชาติ (NHIS)",
+        "en": "National Health Insurance Service"
+      },
+      "hours": {
+        "ko": "평일 09:00~18:00",
+        "th": "จันทร์–ศุกร์ 09:00–18:00",
+        "en": "Weekdays 09:00–18:00"
+      },
+      "for": {
+        "ko": "건강보험 자격상실·보험료 정산·환급",
+        "th": "สิ้นสุดสิทธิ/เคลียร์เบี้ย/เงินคืนประกันสุขภาพ",
+        "en": "NHIS loss of eligibility, premium adjustment and refunds"
+      }
+    },
+    {
+      "id": "c_1350",
+      "number": "1350",
+      "name": {
+        "ko": "고용노동부 고객상담센터",
+        "th": "คอลเซ็นเตอร์กระทรวงแรงงาน (1350)",
+        "en": "Ministry of Employment and Labor"
+      },
+      "hours": {
+        "ko": "평일 09:00~18:00",
+        "th": "จันทร์–ศุกร์ 09:00–18:00",
+        "en": "Weekdays 09:00–18:00"
+      },
+      "for": {
+        "ko": "퇴직금·출국만기보험 차액·임금 체불 상담",
+        "th": "เงินชดเชย ส่วนต่างเงินประกัน출국 ค่าจ้างค้างจ่าย",
+        "en": "Severance, departure-insurance shortfall, unpaid wages"
+      }
+    },
+    {
+      "id": "c_126",
+      "number": "126",
+      "name": {
+        "ko": "국세청 국세상담센터",
+        "th": "ศูนย์ให้คำปรึกษาสรรพากร (126)",
+        "en": "National Tax Service"
+      },
+      "hours": {
+        "ko": "평일 09:00~18:00",
+        "th": "จันทร์–ศุกร์ 09:00–18:00",
+        "en": "Weekdays 09:00–18:00"
+      },
+      "for": {
+        "ko": "소득세 환급금·19% 단일세율·연말정산",
+        "th": "ภาษีคืน 19% อัตราคงที่ การคำนวณภาษีสิ้นปี",
+        "en": "Income-tax refund, 19% flat tax, year-end settlement"
+      }
+    },
+    {
+      "id": "c_125",
+      "number": "125",
+      "name": {
+        "ko": "관세청 고객지원센터",
+        "th": "ศูนย์บริการกรมศุลกากร (125)",
+        "en": "Korea Customs Service"
+      },
+      "hours": {
+        "ko": "평일 09:00~18:00",
+        "th": "จันทร์–ศุกร์ 09:00–18:00",
+        "en": "Weekdays 09:00–18:00"
+      },
+      "for": {
+        "ko": "사후면세 Tax Refund·세관 반출 확인",
+        "th": "Tax Refund การตรวจศุลกากรขาออก",
+        "en": "Tax refund and customs export confirmation"
+      }
+    },
+    {
+      "id": "c_119",
+      "number": "119",
+      "name": {
+        "ko": "119 응급신고",
+        "th": "119 เหตุดุกเฉิน",
+        "en": "Emergency 119"
+      },
+      "hours": {
+        "ko": "24시간",
+        "th": "24 ชั่วโมง",
+        "en": "24 hours"
+      },
+      "for": {
+        "ko": "응급 의료·화재",
+        "th": "การแพทย์ฉุกเฉิน/ไฟไหม้",
+        "en": "Medical emergency and fire"
+      }
+    },
+    {
+      "id": "c_1330",
+      "number": "1330",
+      "name": {
+        "ko": "한국관광공사 관광통역안내",
+        "th": "สายด่วนท่องเที่ยวเกาหลี (1330)",
+        "en": "Korea Travel Hotline"
+      },
+      "hours": {
+        "ko": "24시간(상황에 따라 변동)",
+        "th": "24 ชั่วโมง",
+        "en": "24 hours"
+      },
+      "for": {
+        "ko": "여행·교통·택스리펀 문의와 통역",
+        "th": "สอบถามท่องเที่ยว/เดินทาง/Tax Refund และล่าม",
+        "en": "Travel, transport, tax-refund questions and interpretation"
+      }
+    },
+    {
+      "id": "c_hug",
+      "number": "1566-9009",
+      "name": {
+        "ko": "HUG 주택도시보증공사",
+        "th": "HUG ประกันเงินประกันค่าเช่า",
+        "en": "HUG (Korea Housing & Urban Guarantee)"
+      },
+      "hours": {
+        "ko": "평일 09:00~18:00",
+        "th": "จันทร์–ศุกร์ 09:00–18:00",
+        "en": "Weekdays 09:00–18:00"
+      },
+      "for": {
+        "ko": "전세보증금반환보증 해지·보증료·보증금 미반환",
+        "th": "ยกเลิกประกันคืนเงินประกัน ค่าธรรมเนียม การไม่คืนเงินประกัน",
+        "en": "Jeonse deposit guarantee cancellation, fees, non-return"
+      }
+    },
+    {
+      "id": "c_samsungfire",
+      "number": "1600-0266 / 02-2261-8400 (해외 82-2-2261-8400)",
+      "name": {
+        "ko": "삼성화재 외국인근로자보험",
+        "th": "ประกันแรงงานต่างชาติ Samsung Fire",
+        "en": "Samsung Fire foreign-worker insurance"
+      },
+      "hours": {
+        "ko": "평일 09:00~18:00 / 팩스 0505-161-1421(해외 82-505-161-1421)",
+        "th": "จันทร์–ศุกร์ 09:00–18:00 / แฟกซ์ 0505-161-1421 (ต่างประเทศ 82-505-161-1421)",
+        "en": "Weekdays 09:00–18:00 / fax 0505-161-1421 (abroad 82-505-161-1421)"
+      },
+      "for": {
+        "ko": "출국만기보험금·귀국비용보험금 신청·수령",
+        "th": "ขอรับเงินประกัน출국/ค่าเดินทางกลับ",
+        "en": "Departure and return-cost insurance claims and payout"
+      }
+    },
+    {
+      "id": "c_smartchoice",
+      "number": "스마트초이스(www.smartchoice.or.kr)",
+      "name": {
+        "ko": "스마트초이스 — 통신 미환급액·할인반환금 안내",
+        "th": "Smartchoice — เงินโทรศัพท์ค้างคืน/ค่าปรับ",
+        "en": "Smartchoice — telecom unrefunded balance and termination fee"
+      },
+      "hours": {
+        "ko": "웹 조회(외국인 조회 제한 시 통신사 문의)",
+        "th": "เว็บ (ชาวต่างชาติอาจถูกจำกัด ให้ถามผู้ให้บริการ)",
+        "en": "Web (if restricted for foreigners, ask the carrier)"
+      },
+      "for": {
+        "ko": "통신 미환급액·실제 정산액 확인",
+        "th": "ตรวจเงินค้างคืน/ยอดชำระจริง",
+        "en": "Telecom unrefunded balance and final settlement"
+      }
+    },
+    {
+      "id": "c_kb",
+      "number": "1588-9999 / 외국어 1599-4477",
+      "name": {
+        "ko": "KB국민은행",
+        "th": "ธนาคาร KB국민",
+        "en": "KB Kookmin Bank"
+      },
+      "hours": {
+        "ko": "외국어 9개 언어(태국어 포함)",
+        "th": "9 ภาษา (รวมไทย)",
+        "en": "9 languages incl. Thai"
+      },
+      "for": {
+        "ko": "계좌·해외송금·한도·해지",
+        "th": "บัญชี/โอนต่างประเทศ/วงเงิน/ปิดบัญชี",
+        "en": "Accounts, remittance, limits, closure"
+      }
+    },
+    {
+      "id": "c_shinhan",
+      "number": "1577-8380",
+      "name": {
+        "ko": "신한은행 외국인 전용 상담센터",
+        "th": "คอลเซ็นเตอร์Shinhan สำหรับชาวต่างชาติ",
+        "en": "Shinhan Bank foreigner line"
+      },
+      "hours": {
+        "ko": "평일 09:00~18:00",
+        "th": "จันทร์–ศุกร์ 09:00–18:00",
+        "en": "Weekdays 09:00–18:00"
+      },
+      "for": {
+        "ko": "SOL Global·계좌·카드·해외송금",
+        "th": "SOL Global/บัญชี/บัตร/โอนต่างประเทศ",
+        "en": "SOL Global, accounts, cards, remittance"
+      }
+    },
+    {
+      "id": "c_hana",
+      "number": "1599-1847 / 다국어 1599-6111",
+      "name": {
+        "ko": "하나은행",
+        "th": "ธนาคาร Hana",
+        "en": "Hana Bank"
+      },
+      "hours": {
+        "ko": "채팅 09:00~20:00 / 전화 09:00~18:00(평일)",
+        "th": "แชต 09:00–20:00 / โทร 09:00–18:00 (วันธรรมดา)",
+        "en": "Chat 09:00–20:00 / phone 09:00–18:00 (weekdays)"
+      },
+      "for": {
+        "ko": "Hana EZ·계좌·카드·해외송금",
+        "th": "Hana EZ/บัญชี/บัตร/โอนต่างประเทศ",
+        "en": "Hana EZ, accounts, cards, remittance"
+      }
+    },
+    {
+      "id": "c_woori",
+      "number": "1599-2288",
+      "name": {
+        "ko": "우리은행 외국인 전용 상담",
+        "th": "Woori คอลเซ็นเตอร์ต่างชาติ",
+        "en": "Woori Bank foreigner line"
+      },
+      "hours": {
+        "ko": "평일 09:00~18:00",
+        "th": "จันทร์–ศุกร์ 09:00–18:00",
+        "en": "Weekdays 09:00–18:00"
+      },
+      "for": {
+        "ko": "우리WON글로벌·출국만기보험금·계좌",
+        "th": "Woori WON Global/เงินประกัน출국/บัญชี",
+        "en": "Woori WON Global, departure insurance, accounts"
+      }
+    }
+  ],
+  "documentChecklist": {
+    "title": {
+      "ko": "출국 전 서류·사본 체크리스트(모두 사진 백업)",
+      "th": "รายการเอกสาร/สำเนาก่อนออก (ถ่ายสำรองทั้งหมด)",
+      "en": "Document and copy checklist (back up all as photos)"
+    },
+    "items": [
+      {
+        "ko": "여권 원본과 사본(사진 페이지·비자·입국도장)",
+        "th": "หนังสือเดินทางตัวจริง/สำเนา (หน้าข้อมูล วีซ่า ประทับเข้าเมือง)",
+        "en": "Passport original and copies (bio page, visa, entry stamp)"
+      },
+      {
+        "ko": "외국인등록증(ARC) 앞뒷면 사본 — 반납 전 촬영",
+        "th": "สำเนา ARC หน้า-หลัง — ถ่ายก่อนส่งคืน",
+        "en": "ARC front/back copies — photograph before returning"
+      },
+      {
+        "ko": "항공권 e-티켓(출국 1개월 내 증빙)",
+        "th": "ตั๋วเครื่องบิน e-ticket (หลักฐานออกภายใน 1 เดือน)",
+        "en": "E-ticket (proof of departure within one month)"
+      },
+      {
+        "ko": "임대차계약서·보증금 이체 내역·관리비 영수증",
+        "th": "สัญญาเช่า/ประวัติโอนเงินประกัน/ใบเสร็จค่าส่วนกลาง",
+        "en": "Lease, deposit transfer records, maintenance receipts"
+      },
+      {
+        "ko": "여권·ARC·통장 사본(국내/해외 계좌, SWIFT CODE)",
+        "th": "สำเนาหนังสือเดินทาง/ARC/บัญชี (ในเกาหลี/ต่างประเทศ, SWIFT CODE)",
+        "en": "Passport/ARC/account copies (Korean/overseas, SWIFT CODE)"
+      },
+      {
+        "ko": "급여명세서·원천징수영수증·근로계약서·경력증명서",
+        "th": "สลิปเงินเดือน/หนังสือรับรองการหักภาษี/สัญญาจ้าง/ใบรับรองประสบการณ์",
+        "en": "Payslips, withholding receipts, labour contract, employment certificate"
+      },
+      {
+        "ko": "국민연금 반환일시금 청구서·접수증",
+        "th": "แบบขอรับเงินคืนประกันสังคม/ใบรับคำขอ",
+        "en": "NPS claim form and receipt"
+      },
+      {
+        "ko": "출국예정사실확인서·출국만기보험금 신청서·접수증",
+        "th": "ใบยืนยันกำหนดออก/หนังสือขอรับเงินประกัน출국/ใบรับคำขอ",
+        "en": "Departure confirmation, departure-insurance claim and receipt"
+      },
+      {
+        "ko": "물품판매확인서(택스리펀 환급전표)와 미개봉 물품",
+        "th": "ใบยืนยันการขาย (Tax Refund slip) และสินค้าที่ยังไม่แกะ",
+        "en": "Tax-refund sales confirmations and unopened goods"
+      },
+      {
+        "ko": "카드 해지·포인트·연회비 확인서, 통신 해지·정산 확인",
+        "th": "ใบยืนยันยกเลิกบัตร/แต้ม/ค่าธรรมเนียม และยกเลิก/ชำระโทรศัพท์",
+        "en": "Card cancellation/points/annual-fee confirmations and telecom settlement"
+      },
+      {
+        "ko": "건강보험 자격상실·보험료 정산 내역",
+        "th": "รายการสิ้นสุดสิทธิ/เคลียร์เบี้ยประกันสุขภาพ",
+        "en": "NHIS loss-of-eligibility and premium adjustment records"
+      },
+      {
+        "ko": "본국 번호·이메일을 각 기관·은행·통신사에 등록",
+        "th": "ลงทะเบียนเบอร์/อีเมลประเทศตัวเองกับหน่วยงาน/ธนาคาร/ผู้ให้บริการ",
+        "en": "Register home number/email with agencies, banks and carriers"
+      }
+    ]
+  },
+  "faq": [
+    {
+      "q": {
+        "ko": "출국 며칠 전부터 준비해야 하나요?",
+        "th": "ควรเริ่มเตรียมก่อนออกกี่วัน",
+        "en": "How many days before departure should I start?"
+      },
+      "a": {
+        "ko": "출국 30일 전(D-30)부터 시작하는 것이 안전합니다. 출국만기보험 출국예정신고는 출국 예정일 1개월 전부터 가능하고, 국민연금 반환일시금은 1개월 내 출국 예정임을 증명하는 항공권으로 출국 전 접수할 수 있습니다. 출국만기보험금 신청은 최소 7일 전까지, 통신 해지·택스리펀 서류 정리·해외송금은 D-7에, 세관 확인·공항지급 수령은 공항 당일에 합니다.",
+        "th": "เริ่มที่ D-30 ปลอดภัยที่สุด การแจ้งกำหนดออกเพื่อเงินประกัน출국ทำได้ตั้งแต่ 1 เดือนก่อนวันออก เงินคืนประกันสังคมยื่นล่วงหน้าด้วยตั๋วที่แสดงว่าจะออกภายใน 1 เดือนได้ ขอเงินประกัน출국อย่างน้อย 7 วันก่อน ยกเลิกโทรศัพท์ เตรียม Tax Refund โอนเงินช่วง D-7 และตรวจศุลกากร/รับเงินที่สนามบินในวันเดินทาง",
+        "en": "Start at D-30. The departure-insurance report opens one month before departure, and the NPS refund can be filed before departure with a ticket showing departure within one month. Apply for departure insurance at least 7 days before; handle telecom cancellation, tax-refund documents and remittance around D-7; do customs checks and airport payouts on departure day."
+      },
+      "sourceIds": [
+        "s_samsungfire",
+        "s_nps_airport",
+        "s_eps"
+      ]
+    },
+    {
+      "q": {
+        "ko": "가장 먼저 닫으면 안 되는 것은 무엇인가요?",
+        "th": "ห้ามปิดอะไรก่อนเป็นอันดับแรก",
+        "en": "What must I not close first?"
+      },
+      "a": {
+        "ko": "한국 휴대폰 번호와 한국 은행 계좌입니다. 받을 돈(출국만기보험금·국민연금 반환일시금·소득세 환급금·보증금·통신 미환급금)이 국내 계좌로 들어오고, 은행 앱·공단·보험사·세무서 연락이 한국 번호로 옵니다. 번호를 해지하면 문자 인증이 끊기고, ARC를 반납하면 신분 확인이, 계좌를 닫으면 실명확인 기반이 사라집니다. 순서는 '받을 돈 확인 → 자동결제 정리 → 집·공과금 → 통신 해지 → 맨 마지막 계좌 정리·해지'입니다.",
+        "th": "เบอร์โทรศัพท์เกาหลีและบัญชีธนาคารเกาหลี เงินที่จะได้รับ (เงินประกัน출국 เงินคืนประกันสังคม ภาษีคืน เงินประกันค่าเช่า เงินโทรศัพท์ค้างคืน) เข้าบัญชีในเกาหลี และการติดต่อธนาคาร/หน่วยงาน/ประกัน/สรรพากรมาที่เบอร์เกาหลี หากยกเลิกเบอร์จะไม่ได้ SMS หากคืน ARC จะยืนยันตัวตนไม่ได้ หากปิดบัญชีจะไม่มีฐานชื่อจริง ลำดับ: ตรวจเงินเข้า → ยกเลิกจ่ายอัตโนมัติ → บ้าน/สาธารณูปโภค → ยกเลิกโทรศัพท์ → สุดท้ายจัดการ/ปิดบัญชี",
+        "en": "Your Korean phone number and Korean bank account. Money coming to you (departure insurance, NPS refund, income-tax refund, deposit, telecom balance) goes to a Korean account, and bank/agency/insurer/tax contacts go to your Korean number. Cancelling the number cuts SMS verification; returning the ARC removes identity proof; closing the account removes the real-name base. Order: confirm inflows → cancel auto-payments → home/utilities → phone cancellation → tidy/close the account last."
+      },
+      "sourceIds": [
+        "s_lacha",
+        "s_fulbright"
+      ]
+    },
+    {
+      "q": {
+        "ko": "태국 국적도 국민연금 반환일시금을 받을 수 있나요?",
+        "th": "คนไทยได้เงินคืนประกันสังคมไหม",
+        "en": "Can Thai nationals receive the NPS lump-sum refund?"
+      },
+      "a": {
+        "ko": "국민연금공단 2026년 5월 기준 반환일시금 지급 대상국 표에서 태국은 '상응성 인정, 최소 가입기간 1년 이상' 8개국(그레나다·요르단·세인트빈센트그라나딘·짐바브웨·카메룬·태국·부탄·라오스)에 들어 있습니다. 즉 태국 국적은 상호주의로 최소 1년 이상 국민연금에 납부한 경우 반환일시금을 받을 수 있습니다. 국적과 관계없이 E-8(연수취업)·E-9(비전문취업)·H-2(방문취업) 자격으로 가입한 경우는 가입기간과 관계없이 지급 대상입니다(2019-12-24 이후 신설 E-8 계절근로는 제외). 본인 자격·금액은 1355나 가까운 국민연금공단 지사에서 확인하세요.",
+        "th": "ตารางประเทศที่ได้รับเงินคืนของ NPS ณ พ.ค. 2026 ระบุไทยอยู่ใน 8 ประเทศ 'ยอมรับหลักถ้อยทีถ้อยปฏิบัติ ต้องส่งสมทบอย่างน้อย 1 ปี' (เกรเนดา จอร์แดน เซนต์วินเซนต์และเกรนาดีนส์ ซิมบับเว แคเมอรูน ไทย ภูฏาน ลาว) คือคนไทยได้รับเงินคืนเมื่อส่งสมทบอย่างน้อย 1 ปี และไม่ว่าสัญชาติใด หากขึ้นทะเบียนด้วย E-8 (ฝึกงาน) E-9 (แรงงานทั่วไป) หรือ H-2 (เยี่ยมครอบครัว/ทำงาน) จะได้โดยไม่ต้องครบ 1 ปี (ไม่รวม E-8 เกษตรตามฤดูกาลหลัง 24 ธ.ค. 2019) ตรวจสิทธิ/จำนวนเงินได้ที่ 1355 หรือสาขา NPS",
+        "en": "In NPS's May 2026 country table, Thailand is among the eight 'reciprocity, minimum one year of contributions' countries (Grenada, Jordan, Saint Vincent and the Grenadines, Zimbabwe, Cameroon, Thailand, Bhutan, Laos). Thai nationals can receive the refund after at least one year of contributions. Regardless of nationality, those contributing under E-8 (trainee), E-9 or H-2 (visit/work) are eligible regardless of period (E-8 seasonal work created after 24 Dec 2019 excluded). Confirm your eligibility/amount with 1355 or an NPS branch."
+      },
+      "sourceIds": [
+        "s_nps_foreign",
+        "s_nps_airport",
+        "s_koreamoa_nps"
+      ]
+    },
+    {
+      "q": {
+        "ko": "국민연금 반환일시금을 인천공항에서 받을 수 있나요?",
+        "th": "รับเงินคืนประกันสังคมที่สนามบินอินชอนได้ไหม",
+        "en": "Can I receive the NPS refund at Incheon Airport?"
+      },
+      "a": {
+        "ko": "가능하지만 조건이 있습니다. 인천공항을 통해 1개월 이내 본국으로 출국 예정인 외국인 수급권자가 대상이고, 출국일 전날까지 사업장의 퇴사신고(자격상실)가 되어 있어야 하며, 출국일이 토요일·일요일·공휴일·12월 최종영업일이면 불가능합니다. 제1터미널은 비행기 출발 예정 시각이 10:30~24:00, 제2터미널은 11:00~24:00인 경우 가능합니다. 출국 전 지사에서 미리 청구·공항지급 신청을 하고 접수증을 받은 뒤, 출국 당일 제1터미널 1층 7~8번 부스의 국민연금 인천공항 상담센터(09:00~18:00)에서 여권·접수증으로 지급결정통지서·지급지시서를 받아 출국심사 전 우리은행 환전소에서 달러·유로·엔·위안 등 16개 통화로 받습니다(원화 불가).",
+        "th": "ได้แต่มีเงื่อนไข เฉพาะผู้มีสิทธิชาวต่างชาติที่จะออกจากเกาหลีผ่านอินชอนภายใน 1 เดือน นายจ้างต้องแจ้งออก (สิ้นสุดสถานะ) ก่อนวันออก และวันออกต้องไม่ใช่เสาร์-อาทิตย์ วันหยุด หรือวันทำการสุดท้ายของ ธ.ค. เที่ยวบินจาก T1 ต้องออก 10:30–24:00, T2 11:00–24:00 ต้องยื่นขอและเลือก공항지급ที่สาขาล่วงหน้า รับใบรับคำขอ แล้วในวันออกไปที่ศูนย์ NPS ชั้น 1 บูธ 7–8 (09:00–18:00) รับหนังสือสั่งจ่าย แล้วรับเงินที่ร้านแลกเงิน Woori ก่อนตรวจคนเข้าเมือง เป็นดอลลาร์ ยูโร เยน หยวน ฯลฯ 16 สกุล (ไม่จ่ายเป็นวอน)",
+        "en": "Yes, with conditions: eligible foreigners departing through Incheon within one month, the workplace must report your exit before the day before departure, and the departure day cannot be Sat/Sun, a holiday or the last business day of December. Flights from T1 must depart 10:30–24:00 and from T2 11:00–24:00. Apply and request airport payment at a branch in advance, get the receipt, then on departure day visit the NPS Incheon counter (T1 1F booth 7–8, 09:00–18:00) with passport and receipt, receive the payment order, and collect USD/EUR/JPY/CNY etc. in 16 currencies at the Woori booth before immigration (no KRW)."
+      },
+      "sourceIds": [
+        "s_nps_airport",
+        "s_nps_foreign"
+      ]
+    },
+    {
+      "q": {
+        "ko": "출국만기보험금은 어떻게 받고, 얼마나 되나요?",
+        "th": "เงินประกัน출국รับอย่างไร ได้เท่าไหร่",
+        "en": "How do I get departure insurance and how much is it?"
+      },
+      "a": {
+        "ko": "E-9·H-2 근로자를 고용한 사업주가 월 통상임금의 8.3%를 삼성화재에 매월 납부하고, 같은 사업장에서 1년 이상 일한 근로자가 출국(일시적 출국 제외)·사망·체류자격 변경 때 받습니다. 1년 미만 근무 후 나가면 보험금은 사용자에게 귀속됩니다. 출국 예정일 1개월 전부터 고용센터에 출국예정신고를 해 '출국예정사실확인서'를 받고, 최소 7일 전까지 삼성화재에 보험금을 신청합니다. 수령 방식은 국내 송금전용계좌·국내 일반계좌·본인 국적의 해외 계좌(SWIFT CODE)·공항 환전소 현금 중 선택이며, 출국 확인 후 14일 이내에 지급됩니다. 보험금이 법정 퇴직금보다 적으면 차액은 사업주가 지급해야 하니 퇴직금 계산기로 비교해 보세요. 청구권 소멸시효는 3년입니다.",
+        "th": "นายจ้างของแรงงาน E-9/H-2 ส่งสมทบ 8.3% ของค่าจ้างรายเดือนให้ Samsung Fire ทุกเดือน และลูกจ้างที่ทำงานที่เดียวกัน 1 ปีขึ้นไปจะได้รับเมื่อออกจากเกาหลี (ยกเว้นออกชั่วคราว) เสียชีวิต หรือเปลี่ยนสถานะพำนัก หากทำงานไม่ถึง 1 ปี เงินตกเป็นของนายจ้าง ตั้งแต่ 1 เดือนก่อนออกให้แจ้งกำหนดออกที่ศูนย์จัดหางานรับ 'ใบยืนยันกำหนดออก' แล้วยื่นขอเงินที่ Samsung Fire อย่างน้อย 7 วันก่อน รับได้ทางบัญชีโอนเฉพาะ/บัญชีเกาหลี/บัญชีประเทศตัวเอง (SWIFT CODE)/เงินสดที่ร้านแลกเงินสนามบิน จ่ายภายใน 14 วันหลังตรวจการออก หากน้อยกว่าเงินชดเชยตามกฎหมาย นายจ้างต้องจ่ายส่วนต่าง ลองเทียบกับเครื่องคำนวณเงินชดเชย อายุความ 3 ปี",
+        "en": "The employer of E-9/H-2 workers pays 8.3% of monthly ordinary wage to Samsung Fire; a worker with one year+ at the same workplace receives it on departure (excluding temporary exits), death or status change. Under one year, it goes to the employer. From one month before departure, file the departure report at the employment center to get the departure confirmation, then apply to Samsung Fire at least 7 days before. Payout options: Korean remittance-only account, Korean general account, home-country account (SWIFT CODE) or cash at the airport exchange booth; paid within 14 days after exit is confirmed. If it is less than statutory severance, the employer must pay the difference — compare with the severance calculator. The claim expires in 3 years."
+      },
+      "sourceIds": [
+        "s_eps",
+        "s_samsungfire",
+        "s_koreamoa_severance"
+      ]
+    },
+    {
+      "q": {
+        "ko": "택스리펀은 얼마부터 받을 수 있고 언제까지 해야 하나요?",
+        "th": "Tax Refund เริ่มเท่าไหร่และต้องทำเมื่อไหร่",
+        "en": "What is the minimum tax refund and when must I claim?"
+      },
+      "a": {
+        "ko": "사후면세점에서 1회 계산 금액이 세금 포함 1만5천 원 이상이면 대상이고, 구입일부터 3개월 안에 물건을 가지고 출국해야 합니다. 계산할 때 여권을 보여주고 물품판매확인서를 받으세요. 즉시환급은 1회 100만 원 미만·입국 후 총 500만 원 이하, 시내환급은 1회 600만 원 이하이며, 공항·항구 환급은 1회 상한이 없습니다(2024-01-01 기준). 출국 당일에는 짐을 부치기 전에 세관 키오스크에서 여권과 확인서를 스캔하고, 검사 대상이면 세관 데스크에서 미개봉 물건을 보여준 뒤 출국심사 후 면세구역에서 환급받습니다. 세관 확인을 놓치면 그 출국으로는 받을 수 없습니다.",
+        "th": "ยอดซื้อต่อครั้งที่ร้าน Tax Refund ตั้งแต่ 15,000 วอน (รวมภาษี) และต้องนำสินค้าออกภายใน 3 เดือนนับจากวันซื้อ แสดงหนังสือเดินทางและขอใบยืนยันการขาย ระบบ 즉시환급ต่อครั้งต่ำกว่า 1 ล้านวอนและรวมไม่เกิน 5 ล้านวอนต่อการเข้าเมือง คืนในเมืองต่อครั้งไม่เกิน 6 ล้านวอน ส่วนสนามบิน/ท่าเรือไม่มีเพดานต่อครั้ง (ณ 1 ม.ค. 2024) วันออกเดินทางก่อนโหลดกระเป๋าให้สแกนที่คีออสก์ศุลกากร หากถูกตรวจให้ไปที่เดสก์พร้อมสินค้ายังไม่แกะ แล้วรับเงินในเขตปลอดภาษีหลังผ่าน ตม. หากพลาดการตรวจจะขอคืนในเที่ยวนั้นไม่ได้",
+        "en": "Purchases of KRW 15,000+ including tax per transaction at post-tax-free shops qualify, and goods must be taken out within three months. Show your passport and get the sales confirmation. Immediate refunds: under KRW 1 million per purchase and KRW 5 million total after entry; city refunds up to KRW 6 million per purchase; airport/port refunds have no per-purchase cap (as of 1 Jan 2024). On departure day, before checking bags, scan passport and slip at the customs kiosk; if flagged, show unopened goods at the customs desk, then collect after immigration in the duty-free area. Missing the customs check means no refund for that departure."
+      },
+      "sourceIds": [
+        "s_tax_law",
+        "s_visitseoul_tax",
+        "s_rankthree_tax"
+      ]
+    },
+    {
+      "q": {
+        "ko": "보증금을 돌려받지 못하면 어떻게 하나요?",
+        "th": "ถ้าไม่ได้รับเงินประกันค่าเช่าคืนทำอย่างไร",
+        "en": "What if my deposit is not returned?"
+      },
+      "a": {
+        "ko": "임대차계약서·보증금 이체 내역·집주인과의 문자·카카오톡·사진을 모아 두고, 내용증명으로 반환을 요구합니다. HUG 전세보증금반환보증에 가입했다면 HUG(1566-9009)에 보증금 미반환 사고로 문의하세요. 주택임대차분쟁조정위원회 조정, 대한법률구조공단 법률 상담, 소액 사건은 지급명령 등 법적 절차를 고려할 수 있습니다. 출국 후에는 한국 연락처·본국 이메일·계좌를 남겨 두어야 연락과 반환이 가능합니다.",
+        "th": "เก็บสัญญาเช่า ประวัติโอนเงินประกัน ข้อความ/แชต/รูปกับเจ้าของบ้าน แล้วส่งหนังสือแจ้งอย่างเป็นทางการ (내용증명) เพื่อขอคืน หากทำประกันคืนเงินประกันของ HUG ให้แจ้งเหตุไม่คืนเงินที่ HUG (1566-9009) พิจารณาการไกล่เกลี่ยของคณะกรรมการระงับข้อพิพาทสัญญาเช่าที่อยู่อาศัย ปรึกษากฎหมายกับ Korea Legal Aid Corporation หรือใช้กระบวนการทางศาลสำหรับคดีเล็กน้อย หลังออกไปแล้วต้องเหลือช่องทางติดต่อทั้งในเกาหลี อีเมล และบัญชี",
+        "en": "Keep the lease, deposit transfer records, texts/KakaoTalk and photos, and demand return by certified letter. If you joined HUG's jeonse deposit-return guarantee, contact HUG (1566-9009) about the non-return. Consider the Housing Lease Dispute Mediation Committee, Korea Legal Aid Corporation advice, or a payment order for small claims. After departure, leave Korean contact details, your home email and account so contact and return remain possible."
+      },
+      "sourceIds": [
+        "s_lacha",
+        "s_hug_page"
+      ]
+    },
+    {
+      "q": {
+        "ko": "통신을 해지하지 않고 나가면 어떻게 되나요?",
+        "th": "ถ้าไม่ายกเลิกโทรศัพท์ก่อนออกจะเป็นอย่างไร",
+        "en": "What happens if I leave without cancelling my phone?"
+      },
+      "a": {
+        "ko": "요금이 계속 나오거나 미납으로 남을 수 있고, 미납 통신요금이 출입국 기록에 남아 재입국 비자 발급에 불리하게 작용할 수 있습니다. 유심을 빼거나 eSIM을 삭제하는 것만으로는 해지되지 않으므로, 반드시 통신사에 해지 신청을 하고 마지막 요금을 완납하세요. 과납·선납한 미환급액은 스마트초이스 또는 통신사 고객센터에서 확인해 명의자 계좌로 돌려받고, 해지·정산 확인 문자를 보관하세요.",
+        "th": "ค่าโทรอาจยังเรียกเก็บต่อหรือกลายเป็นยอดค้าง และยอดค้างอาจขึ้นประวัติตรวจคนเข้าเมืองจนกระทบวีซ่าเข้าประเทศครั้งหน้า การถอดซิมหรือลบ eSIM ไม่ถือว่ายกเลิก ต้องแจ้งผู้ให้บริการยกเลิกและชำระค่าโทรครั้งสุดท้ายให้ครบ เงินชำระเกิน/ค้างคืนตรวจที่ Smartchoice หรือคอลเซ็นเตอร์และรับคืนเข้าบัญชีเจ้าของชื่อ เก็บข้อความยืนยันการยกเลิก/ชำระ",
+        "en": "Bills may keep coming or remain unpaid, and unpaid telecom charges can appear in immigration records and hurt a future visa application. Removing a SIM or deleting an eSIM does not cancel the contract — request cancellation and pay the final bill in full. Check overpaid/unrefunded amounts on Smartchoice or with the carrier and receive them into the account holder's account; keep the cancellation and settlement confirmation."
+      },
+      "sourceIds": [
+        "s_lacha",
+        "s_fulbright",
+        "s_smartchoice"
+      ]
+    },
+    {
+      "q": {
+        "ko": "출국 후에도 한국 은행 계좌를 유지할 수 있나요?",
+        "th": "หลังออกจากเกาหลีเก็บรักษาบัญชีธนาคารเกาหลีไว้ได้ไหม",
+        "en": "Can I keep my Korean bank account after leaving?"
+      },
+      "a": {
+        "ko": "가능 여부와 조건은 은행 내규·계좌 상태에 따라 다르므로 거래 은행에 직접 물어보세요. 외국인등록증 유효기간이 끝나거나 반납된 뒤 계좌를 어디까지 쓸 수 있는지는 은행별 기준이 다릅니다. 계좌를 유지하려면 출국 후에도 온라인·해외에서 접속할 수 있도록 온라인뱅킹 인증서 갱신 방법, 본국 번호·이메일 등록, 장기 미사용 시 휴면 처리 기준을 확인하세요. 반대로 해지한다면 마지막 급여·연금·보험금·세금 환급금·보증금 입금과 카드·자동이체를 모두 정리한 뒤 ARC 반납 전에 창구에서 해지하는 것이 안전합니다. 출국 후에는 원격 해지가 어렵습니다.",
+        "th": "ทำได้หรือไม่และเงื่อนไขขึ้นกับข้อกำหนดธนาคาร/สถานะบัญชี ต้องถามธนาคารที่ใช้ หลัง ARC หมดอายุหรือถูกส่งคืน การใช้บัญชีได้แค่ไหนต่างกันแต่ละธนาคาร หากเก็บบัญชี ให้ตรวจวิธีต่ออายุใบรับรองออนไลน์ การลงทะเบียนเบอร์/อีเมลต่างประเทศ และเกณฑ์บัญชีไม่เคลื่อนไหว ให้ทำก่อนออก หากจะปิด ให้เคลียร์เงินเดือนสุดท้าย เงินคืนประกันสังคม เงินประกัน출국 ภาษีคืน เงินประกันค่าเช่า ค่าบัตร/จ่ายอัตโนมัติ ให้ครบแล้วปิดที่สาขาก่อนคืน ARC หลังออกไปจะปิดทางไกลได้ยาก",
+        "en": "Whether and how you can keep it depends on bank policy and account status; ask your bank. Banks differ on how far an account can be used after ARC expiry or return. If keeping it, check how to renew the online certificate, register home number/email and what counts as inactivity after departure. If closing, clear final salary, pension, insurance, tax refund and deposit inflows plus cards and auto-payments, then close at a branch before returning the ARC. Remote closure from abroad is difficult."
+      },
+      "sourceIds": [
+        "s_lacha",
+        "s_fulbright",
+        "s_woori_guide"
+      ]
+    },
+    {
+      "q": {
+        "ko": "외국인등록증(ARC)은 출국할 때 반납하나요?",
+        "th": "ตอนออกจากเกาหลีต้องคืน ARC ไหม",
+        "en": "Do I return my ARC on departure?"
+      },
+      "a": {
+        "ko": "외국인등록을 한 사람이 출국할 때에는 출입국관리공무원에게 외국인등록증을 반납하는 것이 원칙입니다(출입국관리법 제37조). 재입국허가를 받고 허가기간 내 재입국하는 경우, 복수사증·재입국허가 면제 대상으로 체류기간 내 재입국하는 경우, 난민여행증명서로 유효기간 내 재입국하는 경우 등은 예외입니다. 반납 전에 ARC 앞뒷면 사본을 남기고, 은행·통신·세무·공단 업무를 모두 끝내 두세요.",
+        "th": "โดยหลักผู้ที่ลงทะเบียนคนต่างด้าวเมื่อออกจากเกาหลีต้องส่งคืน ARC ให้เจ้าหน้าที่ตรวจคนเข้าเมือง (พ.ร.บ.ตรวจคนเข้าเมือง มาตรา 37) ยกเว้นกรณีได้รับอนุญาตกลับเข้าเมืองภายในอายุ วีซ่าหลายเที่ยว/ยกเว้นใบอนุญาตกลับเข้าเมือง และหนังสือเดินทางผู้ลี้ภัยที่กลับภายในอายุ ถ่ายสำเนา ARC หน้า-หลังก่อนคืน และทำธุรกรรมธนาคาร/โทรศัพท์/สรรพากร/หน่วยงานให้เสร็จก่อน",
+        "en": "In principle, a registered foreigner returns the ARC to the immigration officer on departure (Immigration Act Article 37). Exceptions include re-entry permission holders re-entering within the permit period, multiple-visa/re-entry-exemption holders within their stay, and refugee travel document holders within validity. Copy both sides of the ARC and finish bank, telecom, tax and agency business before returning it."
+      },
+      "sourceIds": [
+        "s_lacha",
+        "s_1345"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s_nps_foreign",
+      "title": "국민연금 — 외국인에 대한 급여(반환일시금 수급요건·대상국 2026.05 기준)",
+      "org": "국민연금공단",
+      "url": "https://nps.or.kr/pnsinfo/ntpsklg/getOHAF0084M0.do",
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "s_nps_airport",
+      "title": "국민연금 — 외국인 반환일시금 공항지급서비스",
+      "org": "국민연금공단",
+      "url": "https://www.nps.or.kr/pnsinfo/ntpsklg/getOHAF0100M0.do",
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "s_nps_onair",
+      "title": "본국으로 귀환한다면 국민연금 '반환일시금' 잊지 마세요",
+      "org": "국민연금 온에어",
+      "url": "https://www.npsonair.kr/advantages/3164",
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "s_koreamoa_nps",
+      "title": "외국인 국민연금 반환일시금 안내 (2026-09-30)",
+      "org": "코리아모아",
+      "url": "https://koreamoa.co.kr/ko/guides/nps-refund/",
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "s_samsungfire",
+      "title": "출국만기보험금 신청(수령) 절차 안내",
+      "org": "삼성화재 외국인근로자보험",
+      "url": "https://www.samsungfire.com/foreign/P_E07_07_05_001.html",
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "s_eps",
+      "title": "외국인고용관리시스템 — 출국만기보험 안내",
+      "org": "고용노동부·한국산업인력공단 EPS",
+      "url": "https://www.eps.go.kr/eo/EmployPerSystem.eo?tabGb=06",
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "s_koreamoa_severance",
+      "title": "퇴직금·출국만기보험(외국인근로자) 신청 서류·지급 시기",
+      "org": "코리아모아",
+      "url": "https://koreamoa.co.kr/ko/guides/severance-departure-insurance/",
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "s_tax_law",
+      "title": "외국인관광객 등에 대한 부가가치세 및 개별소비세 특례규정 시행규칙(2026-01-02 시행)",
+      "org": "국가법령정보센터",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?efYd=20260102&lsiSeq=282663",
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "s_visitseoul_tax",
+      "title": "Tax Refund — Visit Seoul",
+      "org": "서울시 Visit Seoul",
+      "url": "https://english.visitseoul.net/Tax-Refund",
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "s_rankthree_tax",
+      "title": "외국인 관광객 택스리펀 방법(2026): 즉시환급·공항 환급·시내 환급 비교",
+      "org": "Rank Three",
+      "url": "https://rankthree.com/ko/korea-tax-refund-immediate-airport-downtown",
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "s_lacha",
+      "title": "귀국 전 마지막 30일 정산 순서표 — 무엇을 먼저 닫으면 안 되나",
+      "org": "LACHA",
+      "url": "https://lacha.co.kr/korea-guide/ko/leaving-korea-final-settlement-checklist/",
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "s_fulbright",
+      "title": "U.S. Grantee Handbook: Leaving Korea — Closing Accounts",
+      "org": "Fulbright Korea",
+      "url": "https://www.fulbright.or.kr/en/handbook/leaving-korea/",
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "s_hug_page",
+      "title": "HUG 전세보증금반환보증 — 보증 조건·보증료·1566-9009",
+      "org": "주택도시보증공사(HUG)",
+      "url": "https://www.khug.or.kr/khmb/m/hg/gg/relax/relaxsub3.jsp",
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "s_woori_guide",
+      "title": "우리은행 외국인 계좌 개설·비거주자 송금 한도 (2차 정리)",
+      "org": "한국 살기 (dxtalk)",
+      "url": "https://korea.dxtalk.net/wooribank-account-open/",
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "s_smartchoice",
+      "title": "스마트초이스 — 통신 미환급액·할인반환금 안내",
+      "org": "한국통신사업자연합회",
+      "url": "https://www.smartchoice.or.kr/",
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "s_1345",
+      "title": "출입국·외국인 종합안내센터(1345)",
+      "org": "법무부",
+      "url": "https://www.immigration.go.kr/",
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "s_119",
+      "title": "119 응급신고",
+      "org": "소방청",
+      "url": "https://www.119.go.kr/",
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "s_nhis",
+      "title": "국민건강보험공단 1577-1000",
+      "org": "국민건강보험공단",
+      "url": "https://www.nhis.or.kr/",
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "s_customs",
+      "title": "관세청 고객지원센터 125",
+      "org": "관세청",
+      "url": "https://www.customs.go.kr/",
+      "checkedAt": "2026-12-21"
+    }
+  ]
+}
