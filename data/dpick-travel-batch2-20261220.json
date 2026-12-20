@@ -18,16 +18,16 @@
     ],
     "actionLink": {
       "label": "🚄 인천공항 → 서울역 편도 공항철도(AREX) 티켓 보기",
-      "url": "https://tp.media/r?campaign_id=89&marker=824226&p=2074&sub_id=dpick-art-travel-tiqets-01-ko&trs=619165&u=https%3A%2F%2Fwww.tiqets.com%2Fko%2Fseoul-attractions-c73067%2Ftickets-for-seoul-station-airport-railroad-express-arex-from-incheon-airport-p1120944%2F",
+      "url": "https://tp.media/r?campaign_id=89&marker=824226&p=2074&sub_id=dpick-art-travel-tiqets-06-ko&trs=619165&u=https%3A%2F%2Fwww.tiqets.com%2Fko%2Fseoul-attractions-c73067%2Ftickets-for-seoul-station-airport-railroad-express-arex-from-incheon-airport-p1120944%2F",
       "subLabel": "📶 한국 여행 eSIM 5GB·7일 보기",
-      "subUrl": "https://tp.media/r?campaign_id=541&marker=824226&p=8310&sub_id=dpick-art-travel-esim-01-ko&trs=619165&u=https%3A%2F%2Fwww.airalo.com%2Fsouth-korea-esim%2Fjang-7days-5gb%3Fcurrency%3DUSD",
+      "subUrl": "https://tp.media/r?campaign_id=541&marker=824226&p=8310&sub_id=dpick-art-travel-airalo-06-ko&trs=619165&u=https%3A%2F%2Fwww.airalo.com%2Fsouth-korea-esim%2Fjang-7days-5gb%3Fcurrency%3DUSD",
       "note": "메인 상품: 티켓스 \"서울역: 인천공항에서 출발하는 공항철도 (AREX) 티켓\"(인천공항 출발 → 서울역 편도, 환불 불가) 참고가 USD 9.56(약 1만 3천 원·약 327바트). 서브 상품: 아이랄로 South Korea eSIM 5GB·7일 참고가 USD 10.00(약 1만 3,500원·약 342바트). 환율 1달러=1,350원·1달러=34.2바트 기준이며 날짜·옵션·환율에 따라 달라집니다. 티켓스는 태국어 로케일이 없어 th에서는 /en/ 페이지로 연결합니다.",
       "partner": "tiqets",
       "merchant": "tiqets",
       "placement": "art-travel-activity",
-      "subId": "dpick-art-travel-tiqets-01-ko",
+      "subId": "dpick-art-travel-tiqets-06-ko",
       "locale": "ko",
-      "subIdTemplate": "dpick-art-travel-tiqets-01-{lang}",
+      "subIdTemplate": "dpick-art-travel-tiqets-06-{lang}",
       "locales": {
         "ko": "ko",
         "th": "en",
@@ -36,22 +36,22 @@
       "subPartner": "airalo",
       "subMerchant": "airalo",
       "subPlacement": "art-travel-esim",
-      "subSubId": "dpick-art-travel-esim-01-ko",
+      "subSubId": "dpick-art-travel-airalo-06-ko",
       "subLocale": "en",
-      "subIdTemplateSub": "dpick-art-travel-esim-01-{lang}"
+      "subIdTemplateSub": "dpick-art-travel-airalo-06-{lang}"
     },
     "stayCta": {
       "label": "🏨 서울 명동·홍대 호텔 가격 비교하기 (아고다)",
-      "url": "https://www.agoda.com/ko-kr/partners/partnersearch.aspx?city=14690&cid=1729890&tag=dpick-art-travel-agoda-01-ko&los=2&rooms=1&adults=2",
+      "url": "https://www.agoda.com/ko-kr/partners/partnersearch.aspx?city=14690&cid=1729890&tag=dpick-art-travel-agoda-06-ko&los=2&rooms=1&adults=2",
       "partner": "agoda",
       "merchant": "agoda",
       "placement": "art-travel-agoda",
       "note": "아고다 일반 예약 기준 제휴 링크입니다. 아고다 자체 할인코드·프로모션·패키지 예약은 제휴 수수료 대상에서 제외됩니다. 링크프라이스 경유(click.php?tu=)는 아고다 도시 딥링크를 버리고 홈으로 착지하는 것이 2026-12-20 실측으로 확인되어, 아고다 파트너 검색 라우터(partnersearch.aspx)에 도시 ID·로케일·cid·tag(subId)를 직접 넣은 딥링크를 사용합니다. 리다이렉트 착지 확인: /ko-kr/search?city=14690 → \"서울\" 검색 화면 200 OK.",
-      "subId": "dpick-art-travel-agoda-01-ko",
+      "subId": "dpick-art-travel-agoda-06-ko",
       "city": "서울",
       "agodaCityId": 14690,
       "locale": "ko-kr",
-      "urlTemplate": "https://www.agoda.com/{locale}/partners/partnersearch.aspx?city=14690&cid=1729890&tag=dpick-art-travel-agoda-01-{lang}&los=2&rooms=1&adults=2",
+      "urlTemplate": "https://www.agoda.com/{locale}/partners/partnersearch.aspx?city=14690&cid=1729890&tag=dpick-art-travel-agoda-06-{lang}&los=2&rooms=1&adults=2",
       "locales": {
         "ko": "ko-kr",
         "th": "th-th",
@@ -115,7 +115,7 @@
         "caption": "인천공항과 서울역을 잇는 공항철도 AREX 열차 차내 (AI 연출 이미지)"
       }
     ],
-    "revision": "v2 (2026-12-20) — una(@una78) review-travel-batch2 반영: 아고다 도시 딥링크·subId·alt/캡션·사실 정정·외국인 안내·통화 병기"
+    "revision": "v3 (2026-12-21) — una(@una78) round13·round16 반영: subId 06~10 재번호(02b→07b)·esim→airalo 토큰 통일·stayCta.partner=agoda 확인"
   },
   {
     "id": "dpick-travel-batch2-20261220-02-jeju-winter-tangerine-hallasan",
@@ -137,16 +137,16 @@
     ],
     "actionLink": {
       "label": "🚐 제주 유네스코 유적지 1일 투어 예약하기",
-      "url": "https://affiliate.klook.com/redirect?aid=148742&_currency=USD&k_site=https%3A%2F%2Fwww.klook.com%2Fko%2Factivity%2F346-eastern-jeju-discovery-jeju&aff_label1=dpick-art-travel-klook-02-ko",
+      "url": "https://affiliate.klook.com/redirect?aid=148742&_currency=USD&k_site=https%3A%2F%2Fwww.klook.com%2Fko%2Factivity%2F346-eastern-jeju-discovery-jeju&aff_label1=dpick-art-travel-klook-07-ko",
       "subLabel": "🌿 제주 생각하는 정원 입장권 보기",
-      "subUrl": "https://affiliate.klook.com/redirect?aid=148742&_currency=USD&k_site=https%3A%2F%2Fwww.klook.com%2Fko%2Factivity%2F101944-spirited-garden-ticket-in-jeju&aff_label1=dpick-art-travel-klook-02b-ko",
-      "note": "메인 상품: 클룩 \"제주 1일 투어 (유네스코 유적지 & 노쇼핑)\" 참고가 USD 51.35(약 6만 9천 원·약 1,756바트). 서브 상품: 클룩 \"제주도 생각하는 정원 입장권\" 참고가 USD 8.95(약 1만 2천 원·약 306바트). 환율 1달러=1,350원·1달러=34.2바트 기준이며 날짜·옵션·환율에 따라 달라집니다. 같은 기사 안에서 투어와 정원 입장권을 구분하도록 서브 링크 subId는 dpick-art-travel-klook-02b-ko를 씁니다.",
+      "subUrl": "https://affiliate.klook.com/redirect?aid=148742&_currency=USD&k_site=https%3A%2F%2Fwww.klook.com%2Fko%2Factivity%2F101944-spirited-garden-ticket-in-jeju&aff_label1=dpick-art-travel-klook-07b-ko",
+      "note": "메인 상품: 클룩 \"제주 1일 투어 (유네스코 유적지 & 노쇼핑)\" 참고가 USD 51.35(약 6만 9천 원·약 1,756바트). 서브 상품: 클룩 \"제주도 생각하는 정원 입장권\" 참고가 USD 8.95(약 1만 2천 원·약 306바트). 환율 1달러=1,350원·1달러=34.2바트 기준이며 날짜·옵션·환율에 따라 달라집니다. 같은 기사 안에서 투어와 정원 입장권을 구분하도록 서브 링크 subId는 dpick-art-travel-klook-07b-ko를 씁니다.",
       "partner": "klook",
       "merchant": "klook",
       "placement": "art-travel-activity",
-      "subId": "dpick-art-travel-klook-02-ko",
+      "subId": "dpick-art-travel-klook-07-ko",
       "locale": "ko",
-      "subIdTemplate": "dpick-art-travel-klook-02-{lang}",
+      "subIdTemplate": "dpick-art-travel-klook-07-{lang}",
       "locales": {
         "ko": "ko",
         "th": "th",
@@ -155,22 +155,22 @@
       "subPartner": "klook",
       "subMerchant": "klook",
       "subPlacement": "art-travel-activity",
-      "subSubId": "dpick-art-travel-klook-02b-ko",
+      "subSubId": "dpick-art-travel-klook-07b-ko",
       "subLocale": "ko",
-      "subIdTemplateSub": "dpick-art-travel-klook-02b-{lang}"
+      "subIdTemplateSub": "dpick-art-travel-klook-07b-{lang}"
     },
     "stayCta": {
       "label": "🏨 제주 호텔·숙소 가격 비교하기 (아고다)",
-      "url": "https://www.agoda.com/ko-kr/partners/partnersearch.aspx?city=16901&cid=1729890&tag=dpick-art-travel-agoda-02-ko&los=2&rooms=1&adults=2",
+      "url": "https://www.agoda.com/ko-kr/partners/partnersearch.aspx?city=16901&cid=1729890&tag=dpick-art-travel-agoda-07-ko&los=2&rooms=1&adults=2",
       "partner": "agoda",
       "merchant": "agoda",
       "placement": "art-travel-agoda",
       "note": "아고다 일반 예약 기준 제휴 링크입니다. 아고다 자체 할인코드·프로모션·패키지 예약은 제휴 수수료 대상에서 제외됩니다. 도시 딥링크: 제주(city=16901) /ko-kr/search 200 OK 확인(2026-12-20).",
-      "subId": "dpick-art-travel-agoda-02-ko",
+      "subId": "dpick-art-travel-agoda-07-ko",
       "city": "제주",
       "agodaCityId": 16901,
       "locale": "ko-kr",
-      "urlTemplate": "https://www.agoda.com/{locale}/partners/partnersearch.aspx?city=16901&cid=1729890&tag=dpick-art-travel-agoda-02-{lang}&los=2&rooms=1&adults=2",
+      "urlTemplate": "https://www.agoda.com/{locale}/partners/partnersearch.aspx?city=16901&cid=1729890&tag=dpick-art-travel-agoda-07-{lang}&los=2&rooms=1&adults=2",
       "locales": {
         "ko": "ko-kr",
         "th": "th-th",
@@ -216,13 +216,13 @@
     ],
     "extraLink": {
       "label": "📶 한국 여행 eSIM 5GB·7일 보기",
-      "url": "https://tp.media/r?campaign_id=541&marker=824226&p=8310&sub_id=dpick-art-travel-esim-02-ko&trs=619165&u=https%3A%2F%2Fwww.airalo.com%2Fsouth-korea-esim%2Fjang-7days-5gb%3Fcurrency%3DUSD",
+      "url": "https://tp.media/r?campaign_id=541&marker=824226&p=8310&sub_id=dpick-art-travel-airalo-07-ko&trs=619165&u=https%3A%2F%2Fwww.airalo.com%2Fsouth-korea-esim%2Fjang-7days-5gb%3Fcurrency%3DUSD",
       "partner": "airalo",
       "merchant": "airalo",
       "placement": "art-travel-esim",
-      "subId": "dpick-art-travel-esim-02-ko",
+      "subId": "dpick-art-travel-airalo-07-ko",
       "locale": "en",
-      "subIdTemplate": "dpick-art-travel-esim-02-{lang}",
+      "subIdTemplate": "dpick-art-travel-airalo-07-{lang}",
       "note": "제주 편에 빠져 있던 eSIM 안내·링크 보강: 아이랄로 South Korea eSIM 5GB·7일 참고가 USD 10.00(약 1만 3,500원·약 342바트)."
     },
     "imageAlt": [
@@ -245,7 +245,7 @@
         "caption": "한라산 설경 능선 (AI 연출 이미지)"
       }
     ],
-    "revision": "v2 (2026-12-20) — una(@una78) review-travel-batch2 반영: 아고다 도시 딥링크·subId·alt/캡션·사실 정정·외국인 안내·통화 병기"
+    "revision": "v3 (2026-12-21) — una(@una78) round13·round16 반영: subId 06~10 재번호(02b→07b)·esim→airalo 토큰 통일·stayCta.partner=agoda 확인"
   },
   {
     "id": "dpick-travel-batch2-20261220-03-fukuoka-yufuin-onsen-ryokan",
@@ -267,16 +267,16 @@
     ],
     "actionLink": {
       "label": "🚌 유후인·벳부·다자이후 1일 버스투어(한국어 가이드) 예약하기",
-      "url": "https://affiliate.klook.com/redirect?aid=148742&_currency=USD&k_site=https%3A%2F%2Fwww.klook.com%2Fko%2Factivity%2F83595-fukuoka-yufuin-bus-tour&aff_label1=dpick-art-travel-klook-03-ko",
+      "url": "https://affiliate.klook.com/redirect?aid=148742&_currency=USD&k_site=https%3A%2F%2Fwww.klook.com%2Fko%2Factivity%2F83595-fukuoka-yufuin-bus-tour&aff_label1=dpick-art-travel-klook-08-ko",
       "subLabel": "📶 일본 여행 eSIM 10GB·7일 보기",
-      "subUrl": "https://tp.media/r?campaign_id=541&marker=824226&p=8310&sub_id=dpick-art-travel-esim-03-ko&trs=619165&u=https%3A%2F%2Fwww.airalo.com%2Fjapan-esim%2Fmoshi-moshi-7days-10gb%3Fcurrency%3DUSD",
+      "subUrl": "https://tp.media/r?campaign_id=541&marker=824226&p=8310&sub_id=dpick-art-travel-airalo-08-ko&trs=619165&u=https%3A%2F%2Fwww.airalo.com%2Fjapan-esim%2Fmoshi-moshi-7days-10gb%3Fcurrency%3DUSD",
       "note": "메인 상품: 클룩 \"유후인·벳부·다자이후·후쿠오카 1일 버스투어\"(한국어 가이드 전용, 간식·입장료 포함) 참고가 USD 37.15(약 5만 원·약 1,271바트). 주의: 이 상품은 한국어 가이드로 진행되며 일본어·영어 가이드 상품이 아닙니다. 서브 상품: 아이랄로 일본 eSIM 10GB·7일 참고가 USD 13.00(약 1만 8천 원·약 445바트). 환율 1달러=1,350원·1달러=34.2바트 기준이며 날짜·옵션·환율에 따라 달라집니다.",
       "partner": "klook",
       "merchant": "klook",
       "placement": "art-travel-activity",
-      "subId": "dpick-art-travel-klook-03-ko",
+      "subId": "dpick-art-travel-klook-08-ko",
       "locale": "ko",
-      "subIdTemplate": "dpick-art-travel-klook-03-{lang}",
+      "subIdTemplate": "dpick-art-travel-klook-08-{lang}",
       "locales": {
         "ko": "ko",
         "th": "th",
@@ -285,22 +285,22 @@
       "subPartner": "airalo",
       "subMerchant": "airalo",
       "subPlacement": "art-travel-esim",
-      "subSubId": "dpick-art-travel-esim-03-ko",
+      "subSubId": "dpick-art-travel-airalo-08-ko",
       "subLocale": "en",
-      "subIdTemplateSub": "dpick-art-travel-esim-03-{lang}"
+      "subIdTemplateSub": "dpick-art-travel-airalo-08-{lang}"
     },
     "stayCta": {
       "label": "🏨 후쿠오카·유후인 호텔·료칸 가격 비교하기 (아고다)",
-      "url": "https://www.agoda.com/ko-kr/partners/partnersearch.aspx?city=16527&cid=1729890&tag=dpick-art-travel-agoda-03-ko&los=2&rooms=1&adults=2",
+      "url": "https://www.agoda.com/ko-kr/partners/partnersearch.aspx?city=16527&cid=1729890&tag=dpick-art-travel-agoda-08-ko&los=2&rooms=1&adults=2",
       "partner": "agoda",
       "merchant": "agoda",
       "placement": "art-travel-agoda",
       "note": "아고다 일반 예약 기준 제휴 링크입니다. 아고다 자체 할인코드·프로모션·패키지 예약은 제휴 수수료 대상에서 제외됩니다. 기본 링크는 후쿠오카(city=16527) 검색이며, 유후인 료칸은 altCity 링크(city=106058)를 사용합니다. 둘 다 /ko-kr/search 200 OK 확인(2026-12-20).",
-      "subId": "dpick-art-travel-agoda-03-ko",
+      "subId": "dpick-art-travel-agoda-08-ko",
       "city": "후쿠오카",
       "agodaCityId": 16527,
       "locale": "ko-kr",
-      "urlTemplate": "https://www.agoda.com/{locale}/partners/partnersearch.aspx?city=16527&cid=1729890&tag=dpick-art-travel-agoda-03-{lang}&los=2&rooms=1&adults=2",
+      "urlTemplate": "https://www.agoda.com/{locale}/partners/partnersearch.aspx?city=16527&cid=1729890&tag=dpick-art-travel-agoda-08-{lang}&los=2&rooms=1&adults=2",
       "locales": {
         "ko": "ko-kr",
         "th": "th-th",
@@ -309,8 +309,8 @@
       "altCity": {
         "name": "유후인(Yufuin)",
         "agodaCityId": 106058,
-        "url": "https://www.agoda.com/ko-kr/partners/partnersearch.aspx?city=106058&cid=1729890&tag=dpick-art-travel-agoda-03-ko&los=2&rooms=1&adults=2",
-        "urlTemplate": "https://www.agoda.com/{locale}/partners/partnersearch.aspx?city=106058&cid=1729890&tag=dpick-art-travel-agoda-03-{lang}&los=2&rooms=1&adults=2",
+        "url": "https://www.agoda.com/ko-kr/partners/partnersearch.aspx?city=106058&cid=1729890&tag=dpick-art-travel-agoda-08-ko&los=2&rooms=1&adults=2",
+        "urlTemplate": "https://www.agoda.com/{locale}/partners/partnersearch.aspx?city=106058&cid=1729890&tag=dpick-art-travel-agoda-08-{lang}&los=2&rooms=1&adults=2",
         "note": "유후인 료칸 숙소 검색용 도시 딥링크(city=106058, /ko-kr/search cityName \"유후\" 확인)."
       }
     },
@@ -371,7 +371,7 @@
         "caption": "유후인 강변 료칸 마을 (AI 연출 이미지)"
       }
     ],
-    "revision": "v2 (2026-12-20) — una(@una78) review-travel-batch2 반영: 아고다 도시 딥링크·subId·alt/캡션·사실 정정·외국인 안내·통화 병기"
+    "revision": "v3 (2026-12-21) — una(@una78) round13·round16 반영: subId 06~10 재번호(02b→07b)·esim→airalo 토큰 통일·stayCta.partner=agoda 확인"
   },
   {
     "id": "dpick-travel-batch2-20261220-04-danang-hoian-resort-banahill",
@@ -394,35 +394,35 @@
     ],
     "actionLink": {
       "label": "🎡 다낭 명소·투어·티켓 보기 (Trip.com)",
-      "url": "https://www.trip.com/things-to-do/list?searchkey=1356&searchtype=1&Allianceid=11761380&SID=338677410&trip_sub1=dpick-art-travel-trip-04-ko&trip_sub3=D22385918",
+      "url": "https://www.trip.com/things-to-do/list?searchkey=1356&searchtype=1&Allianceid=11761380&SID=338677410&trip_sub1=dpick-art-travel-trip-09-ko&trip_sub3=D22385918",
       "subLabel": "📶 베트남 여행 eSIM 10GB·7일 보기",
-      "subUrl": "https://tp.media/r?campaign_id=541&marker=824226&p=8310&sub_id=dpick-art-travel-esim-04-ko&trs=619165&u=https%3A%2F%2Fwww.airalo.com%2Fvietnam-esim%2Fxinchao-in-7days-10gb%3Fcurrency%3DUSD",
+      "subUrl": "https://tp.media/r?campaign_id=541&marker=824226&p=8310&sub_id=dpick-art-travel-airalo-09-ko&trs=619165&u=https%3A%2F%2Fwww.airalo.com%2Fvietnam-esim%2Fxinchao-in-7days-10gb%3Fcurrency%3DUSD",
       "note": "메인 상품: 트립닷컴 \"다낭 명소·투어·티켓\" 목록 페이지(바나힐·호이안 투어 등 검색). 상품 딥링크가 아닌 목록 페이지이므로 날짜·상품명을 확인해 예약해야 합니다. 서브 상품: 아이랄로 베트남 eSIM 10GB·7일 참고가 USD 16.00(약 2만 2천 원·약 547바트). 환율 1달러=1,350원·1달러=34.2바트 기준이며 날짜·옵션·환율에 따라 달라집니다. GA4에서 클룩으로 오분류되지 않도록 partner=trip, merchant=trip.com 메타를 추가했습니다.",
       "partner": "trip",
       "merchant": "trip.com",
       "placement": "art-travel-activity",
-      "subId": "dpick-art-travel-trip-04-ko",
+      "subId": "dpick-art-travel-trip-09-ko",
       "locale": "ko",
-      "subIdTemplate": "dpick-art-travel-trip-04-{lang}",
+      "subIdTemplate": "dpick-art-travel-trip-09-{lang}",
       "subPartner": "airalo",
       "subMerchant": "airalo",
       "subPlacement": "art-travel-esim",
-      "subSubId": "dpick-art-travel-esim-04-ko",
+      "subSubId": "dpick-art-travel-airalo-09-ko",
       "subLocale": "en",
-      "subIdTemplateSub": "dpick-art-travel-esim-04-{lang}"
+      "subIdTemplateSub": "dpick-art-travel-airalo-09-{lang}"
     },
     "stayCta": {
       "label": "🏨 다낭·호이안 리조트·호텔 가격 비교하기 (아고다)",
-      "url": "https://www.agoda.com/ko-kr/partners/partnersearch.aspx?city=16440&cid=1729890&tag=dpick-art-travel-agoda-04-ko&los=2&rooms=1&adults=2",
+      "url": "https://www.agoda.com/ko-kr/partners/partnersearch.aspx?city=16440&cid=1729890&tag=dpick-art-travel-agoda-09-ko&los=2&rooms=1&adults=2",
       "partner": "agoda",
       "merchant": "agoda",
       "placement": "art-travel-agoda",
       "note": "아고다 일반 예약 기준 제휴 링크입니다. 아고다 자체 할인코드·프로모션·패키지 예약은 제휴 수수료 대상에서 제외됩니다. 기본 링크는 다낭(city=16440) 검색이며, 호이안 숙소는 altCity 링크(city=16552)를 사용합니다. 둘 다 /ko-kr/search 200 OK 확인(2026-12-20).",
-      "subId": "dpick-art-travel-agoda-04-ko",
+      "subId": "dpick-art-travel-agoda-09-ko",
       "city": "다낭",
       "agodaCityId": 16440,
       "locale": "ko-kr",
-      "urlTemplate": "https://www.agoda.com/{locale}/partners/partnersearch.aspx?city=16440&cid=1729890&tag=dpick-art-travel-agoda-04-{lang}&los=2&rooms=1&adults=2",
+      "urlTemplate": "https://www.agoda.com/{locale}/partners/partnersearch.aspx?city=16440&cid=1729890&tag=dpick-art-travel-agoda-09-{lang}&los=2&rooms=1&adults=2",
       "locales": {
         "ko": "ko-kr",
         "th": "th-th",
@@ -431,8 +431,8 @@
       "altCity": {
         "name": "호이안(Hoi An)",
         "agodaCityId": 16552,
-        "url": "https://www.agoda.com/ko-kr/partners/partnersearch.aspx?city=16552&cid=1729890&tag=dpick-art-travel-agoda-04-ko&los=2&rooms=1&adults=2",
-        "urlTemplate": "https://www.agoda.com/{locale}/partners/partnersearch.aspx?city=16552&cid=1729890&tag=dpick-art-travel-agoda-04-{lang}&los=2&rooms=1&adults=2",
+        "url": "https://www.agoda.com/ko-kr/partners/partnersearch.aspx?city=16552&cid=1729890&tag=dpick-art-travel-agoda-09-ko&los=2&rooms=1&adults=2",
+        "urlTemplate": "https://www.agoda.com/{locale}/partners/partnersearch.aspx?city=16552&cid=1729890&tag=dpick-art-travel-agoda-09-{lang}&los=2&rooms=1&adults=2",
         "note": "호이안 숙소 검색용 도시 딥링크(city=16552, /ko-kr/search cityName \"호이안\" 확인)."
       }
     },
@@ -493,7 +493,7 @@
         "caption": "바나힐 골든브릿지 — 실물과 다른 AI 연출 형상 (AI 연출 이미지)"
       }
     ],
-    "revision": "v2 (2026-12-20) — una(@una78) review-travel-batch2 반영: 아고다 도시 딥링크·subId·alt/캡션·사실 정정·외국인 안내·통화 병기"
+    "revision": "v3 (2026-12-21) — una(@una78) round13·round16 반영: subId 06~10 재번호(02b→07b)·esim→airalo 토큰 통일·stayCta.partner=agoda 확인"
   },
   {
     "id": "dpick-travel-batch2-20261220-05-sapporo-snow-festival-biei-tour",
@@ -514,16 +514,16 @@
     ],
     "actionLink": {
       "label": "🚌 비에이·후라노 겨울 일일투어 예약하기",
-      "url": "https://affiliate.klook.com/redirect?aid=148742&_currency=USD&k_site=https%3A%2F%2Fwww.klook.com%2Fko%2Factivity%2F105219-asahikawa-zoo-ningle-terrace-shirahige-waterfall-day-tour-private-tour-sapporo&aff_label1=dpick-art-travel-klook-05-ko",
+      "url": "https://affiliate.klook.com/redirect?aid=148742&_currency=USD&k_site=https%3A%2F%2Fwww.klook.com%2Fko%2Factivity%2F105219-asahikawa-zoo-ningle-terrace-shirahige-waterfall-day-tour-private-tour-sapporo&aff_label1=dpick-art-travel-klook-10-ko",
       "subLabel": "📶 일본 여행 eSIM 10GB·7일 보기",
-      "subUrl": "https://tp.media/r?campaign_id=541&marker=824226&p=8310&sub_id=dpick-art-travel-esim-05-ko&trs=619165&u=https%3A%2F%2Fwww.airalo.com%2Fjapan-esim%2Fmoshi-moshi-7days-10gb%3Fcurrency%3DUSD",
-      "note": "메인 상품: 클룩 \"겨울 한정·홋카이도 비에이 후라노 파노라마 일일 투어(삿포로 출발)\" 참고가 USD 46.39(약 6만 3천 원·약 1,587바트). 서브 상품: 아이랄로 일본 eSIM 10GB·7일 참고가 USD 13.00(약 1만 8천 원·약 445바트) — 3편과 같은 상품이지만 subId(dpick-art-travel-esim-05-ko)로 기사를 구분합니다. 환율 1달러=1,350원·1달러=34.2바트 기준이며 날짜·옵션·환율에 따라 달라집니다.",
+      "subUrl": "https://tp.media/r?campaign_id=541&marker=824226&p=8310&sub_id=dpick-art-travel-airalo-10-ko&trs=619165&u=https%3A%2F%2Fwww.airalo.com%2Fjapan-esim%2Fmoshi-moshi-7days-10gb%3Fcurrency%3DUSD",
+      "note": "메인 상품: 클룩 \"겨울 한정·홋카이도 비에이 후라노 파노라마 일일 투어(삿포로 출발)\" 참고가 USD 46.39(약 6만 3천 원·약 1,587바트). 서브 상품: 아이랄로 일본 eSIM 10GB·7일 참고가 USD 13.00(약 1만 8천 원·약 445바트) — 3편과 같은 상품이지만 subId(dpick-art-travel-airalo-10-ko)로 기사를 구분합니다. 환율 1달러=1,350원·1달러=34.2바트 기준이며 날짜·옵션·환율에 따라 달라집니다.",
       "partner": "klook",
       "merchant": "klook",
       "placement": "art-travel-activity",
-      "subId": "dpick-art-travel-klook-05-ko",
+      "subId": "dpick-art-travel-klook-10-ko",
       "locale": "ko",
-      "subIdTemplate": "dpick-art-travel-klook-05-{lang}",
+      "subIdTemplate": "dpick-art-travel-klook-10-{lang}",
       "locales": {
         "ko": "ko",
         "th": "th",
@@ -532,22 +532,22 @@
       "subPartner": "airalo",
       "subMerchant": "airalo",
       "subPlacement": "art-travel-esim",
-      "subSubId": "dpick-art-travel-esim-05-ko",
+      "subSubId": "dpick-art-travel-airalo-10-ko",
       "subLocale": "en",
-      "subIdTemplateSub": "dpick-art-travel-esim-05-{lang}"
+      "subIdTemplateSub": "dpick-art-travel-airalo-10-{lang}"
     },
     "stayCta": {
       "label": "🏨 삿포로 호텔·숙소 가격 비교하기 (아고다)",
-      "url": "https://www.agoda.com/ko-kr/partners/partnersearch.aspx?city=3435&cid=1729890&tag=dpick-art-travel-agoda-05-ko&los=2&rooms=1&adults=2",
+      "url": "https://www.agoda.com/ko-kr/partners/partnersearch.aspx?city=3435&cid=1729890&tag=dpick-art-travel-agoda-10-ko&los=2&rooms=1&adults=2",
       "partner": "agoda",
       "merchant": "agoda",
       "placement": "art-travel-agoda",
       "note": "아고다 일반 예약 기준 제휴 링크입니다. 아고다 자체 할인코드·프로모션·패키지 예약은 제휴 수수료 대상에서 제외됩니다. 도시 딥링크: 삿포로(city=3435) /ko-kr/search 200 OK 확인(2026-12-20).",
-      "subId": "dpick-art-travel-agoda-05-ko",
+      "subId": "dpick-art-travel-agoda-10-ko",
       "city": "삿포로",
       "agodaCityId": 3435,
       "locale": "ko-kr",
-      "urlTemplate": "https://www.agoda.com/{locale}/partners/partnersearch.aspx?city=3435&cid=1729890&tag=dpick-art-travel-agoda-05-{lang}&los=2&rooms=1&adults=2",
+      "urlTemplate": "https://www.agoda.com/{locale}/partners/partnersearch.aspx?city=3435&cid=1729890&tag=dpick-art-travel-agoda-10-{lang}&los=2&rooms=1&adults=2",
       "locales": {
         "ko": "ko-kr",
         "th": "th-th",
@@ -611,6 +611,6 @@
         "caption": "비에이 눈 덮인 언덕의 나무 한 그루 (AI 연출 이미지)"
       }
     ],
-    "revision": "v2 (2026-12-20) — una(@una78) review-travel-batch2 반영: 아고다 도시 딥링크·subId·alt/캡션·사실 정정·외국인 안내·통화 병기"
+    "revision": "v3 (2026-12-21) — una(@una78) round13·round16 반영: subId 06~10 재번호(02b→07b)·esim→airalo 토큰 통일·stayCta.partner=agoda 확인"
   }
 ]

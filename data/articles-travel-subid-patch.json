@@ -1,12 +1,12 @@
 {
   "schema": "dpick-patch/travel-subid-v1",
-  "generatedAt": "2026-12-20T14:41:06Z",
-  "generatedAtKst": "2026-12-20 23:41 KST",
+  "generatedAt": "2026-12-20T15:52:00Z",
+  "generatedAtKst": "2026-12-21 00:52 KST",
   "source": "https://dpick.pages.dev/data/articles.json",
   "sourceMd5": "4fc6ca8ae4633fd6033fed6859d788f5",
   "scope": {
     "included": "여행 1탄 5편 (도쿄·오사카·방콕·타이베이·싱가포르) + 공통 규칙",
-    "excluded": "여행 2탄 5편 — 다른 에이전트가 v2 패치로 수정 중이므로 충돌 방지를 위해 제외 (동일 규칙을 공통 규칙에 적어 두었으니 2탄 패치와 값이 같으면 그대로 적용 가능)",
+    "excluded": "여행 2탄 5편 — 2026-12-21 00:50 KST dpick-travel-batch2-20261220.json v3 에서 subId 06~10(02b→07b)·esim→airalo 토큰으로 재번호 완료. 1탄 01~05 와 겹침 0 (동일 규칙은 공통 rules 에 유지)",
     "fields": [
       "actionLink.url",
       "actionLink.subUrl",
@@ -235,7 +235,8 @@
           "ko": "ko-kr",
           "th": "th-th",
           "en": "en-us"
-        }
+        },
+        "stayCta.partner": "agoda"
       }
     },
     {
@@ -339,7 +340,8 @@
           "ko": "ko-kr",
           "th": "th-th",
           "en": "en-us"
-        }
+        },
+        "stayCta.partner": "agoda"
       }
     },
     {
@@ -443,7 +445,8 @@
           "ko": "ko-kr",
           "th": "th-th",
           "en": "en-us"
-        }
+        },
+        "stayCta.partner": "agoda"
       }
     },
     {
@@ -547,7 +550,8 @@
           "ko": "ko-kr",
           "th": "th-th",
           "en": "en-us"
-        }
+        },
+        "stayCta.partner": "agoda"
       }
     },
     {
@@ -651,7 +655,8 @@
           "ko": "ko-kr",
           "th": "th-th",
           "en": "en-us"
-        }
+        },
+        "stayCta.partner": "agoda"
       }
     }
   ],
@@ -661,6 +666,11 @@
     "poolOccurrencesAfter": 0,
     "uniqueKoSubIds": 15,
     "uniqueAgodaUrls": 15,
-    "allSubIdsWithin40Chars": true
-  }
+    "allSubIdsWithin40Chars": true,
+    "batch1SubIdRange": "01~05",
+    "batch2SubIdRange": "06~10 (02b->07b)",
+    "overlapWithBatch2SubIds": 0,
+    "stayCtaPartnerNewField": "agoda"
+  },
+  "revision": "v2 (2026-12-21 00:52 KST) — 라이브 stayCta.partner=\"linkprice\" 를 newFields[\"stayCta.partner\"]=\"agoda\" 로 덮어쓰기, 여행 2탄 06~10(02b→07b) 재번호와 1탄(01~05) 교차 중복 0 검증"
 }
