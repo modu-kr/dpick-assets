@@ -1,20 +1,20 @@
 {
-  "version": "2026-12-20.2",
-  "purpose": "DPick /api/tr dynamic translation glossary & fixed-term table (for Worker prompt / post-processing) — v2: merged round6 patch (travel batch2 terms, review-momo terms, math/currency protection, postprocess rules)",
+  "version": "2026-12-20.3",
+  "purpose": "DPick /api/tr dynamic translation glossary & fixed-term table (for Worker prompt / post-processing) — v2: merged round6 patch (travel batch2 terms, review-momo terms, math/currency protection, postprocess rules) · v2.1(2026-12-21): round11 F7 — th_replace 바트 정규식 뒤 공백 캡처 제거(2칸 공백 방지), rules[5] 따옴표·rules[12] 키 이름·postprocess.note 정정",
   "rules": [
     "고유명사·브랜드·커뮤니티명·언론사명은 직역하지 말고 아래 표의 표기를 그대로 쓴다. (예: 보배드림→'สมบัติ', 뽐뿌→'โม้' 금지)",
     "통화 단위 '원'은 태국어에서 반드시 'วอน'으로만 쓴다. 'บาท'(바트)로 바꾸지 않는다. 'วอนวอน'처럼 중복되지 않게 한다.",
     "금액의 자릿수를 바꾸지 않는다. 200만원=2,000,000원(태국어 2 ล้านวอน), 2,000만원=20,000,000원(20 ล้านวอน), 12억원=1,200,000,000원(1.2 พันล้านวอน).",
     "순위의 '위'는 태국어 'อันดับ', 영어 'No.{n}'/'#{n}'으로 옮긴다. 'รถเก๋ง'(승용차)으로 오역하지 않는다.",
     "체크포인트는 '검문소'가 아니라 '핵심 점검 항목'의 뜻으로 옮긴다. (en: Key points, th: จุดสำคัญ)",
-    "최대혜택가'는 카드·쿠폰 혜택을 모두 더한 최종 가격이다. (en: Best Price After Discounts, th: ราคารวมส่วนลดสูงสุด)",
+    "'최대혜택가'는 카드·쿠폰 혜택을 모두 더한 최종 가격이다. (en: Best Price After Discounts, th: ราคารวมส่วนลดสูงสุด)",
     "'재테크'는 Financial Technology(핀테크)가 아니라 개인 자산관리다. (en: Personal Finance)",
     "수식 기호 보호: '× ÷ − → ^ %p ≤ ㎡'가 든 문자열은 번역기가 변형하지 않게 원문을 유지하거나 후처리를 적용한다. '÷→หารด้วย', '×→คูณ', '−→ลบ'(공백 사이), '→→ดังนั้น', '%p→เปอร์เซ็นต์พอยต์', '^'·'≤'·'㎡'는 그대로 둔다. (÷가 'ให้คุณ' 같은 동사로 바뀐 실측 사례 있음)",
     "화폐·수식 보호(기존 rules[1] 보강): 금액의 '원'은 태국어 'วอน'으로만 쓰고 'บาท'·'KRW'·'ล้านบาท'로 바꾸지 않으며 'วอนวอน'처럼 중복하지 않는다. 새 fixed_terms에 원·만원·억원을 다시 추가하지 말고(이미 fixed_terms에 있음) postprocess 안전망만 적용한다.",
     "여행 고유명사는 공식 로마자를 병기한다: Susukino(ซูสึกิโนะ), Tsudome, Ningle Terrace, Nishi 1-11 chome, Jingisukan, My Khe Beach, Jozankei, Beppu Hells Tour. 음차만 하거나 인명·직역으로 바꾸지 않는다(징기스칸→Genghis Khan, 스스키노→ซูซูกิโนะ, 조잔케이→โจซังเค 금지).",
     "여행 용어 직역 금지: 호캉스→'พักหนาว' 금지('พักผ่อนในโรงแรม (สเตย์เคชั่น)'), 오도리 西1丁目→'ตะวันตก 1-โช' 금지('นิชิ 1 โชเมะ'), '교통카드 기준'→'ขึ้นอยู่กับบัตรโดยสาร' 금지('เมื่อใช้บัตรโดยสาร'), '전용'을 개인 소유('private')로 옮기지 않는다(투숙객 무료 맥락).",
     "연출 이미지 고지: 'AI 연출 이미지'·'참고용 연출 이미지'는 'ภาพประกอบเชิงสาธิต (สร้างด้วย AI …)'로 옮기고 'ภาพอ้างอิง'·'reference image'처럼 AI·연출 의미를 지우지 않는다. (1탄 원문 'AI 연출 이미지' 복원)",
-    "제휴 고지: 조건부 표현('제공받을 수 있습니다', '지급될 수 있으며', 'อาจให้', 'อาจได้รับ', 'may receive') 금지. 확정형만 쓴다. th.json·en.json의 조건부 고지 2키는 i18n_replacements의 확정형으로 값만 교체한다. 태국어 'DPIC' 오타 금지.",
+    "제휴 고지: 조건부 표현('제공받을 수 있습니다', '지급될 수 있으며', 'อาจให้', 'อาจได้รับ', 'may receive') 금지. 확정형만 쓴다. th.json·en.json의 조건부 고지 2키는 i18n_key_replacements의 확정형으로 값만 교체한다. 태국어 'DPIC' 오타 금지.",
     "금융·세무·법령 용어는 뜻으로 옮기고 직역·다른 제도 혼동을 금지한다(fixed_terms 표기 우선). 생애최초 감면→'ส่วนลด'(할인), 취득세→'ภาษีการซื้อกิจการ'(기업 인수세), 조정대상지역→'พื้นที่ที่ต้องปรับเปลี่ยน', 물타기→'การทดสอบ'(시험), ISA 의무가입 3년 전 해지→'3 ปีก่อนสมัครสมาชิก'(뜻 반전) 금지.",
     "쇼핑·안전 용어: 전기요→'ผ้าห่มไฟฟ้า'(담요) 금지, 상부급수식→'ระบบรดน้ำบน' 금지, 보조배터리→'พาวเวอร์แบงก์', A/S→'ศูนย์บริการหลังการขาย', 연출 이미지→'ภาพประกอบเชิงสาธิต (AI)'. KC 인증번호·모델명·라틴 단위(mAh·W·ml·cm·mm·kg·L·V·Hz)는 번역·변형하지 않는다.",
     "출력에 한국어 원문이나 영어 문장을 남기지 않는다(브랜드·공식 로마자·법령명 예외). 단음절 배지·아이콘 글자(뽐·클·보배 등)는 번역하지 않는다."
@@ -906,7 +906,7 @@
     }
   ],
   "postprocess": {
-    "note": "glossary-for-api-tr.json에는 후처리 필드가 없으므로 Worker/i18n.js postFixTh(usableTr)에 붙일 안전망. round2 §1-8 postFixTh와 review-momo §7-3에 추가. 수식 기호가 있는 문장은 번역 제외 또는 아래 치환.",
+    "note": "Worker/i18n.js postFixTh(usableTr)에 적용할 후처리 안전망(이 glossary의 postprocess 필드). round2 §1-8 postFixTh와 review-momo §7-3에 추가. 수식 기호가 있는 문장은 번역 제외 또는 아래 치환.",
     "th_replace": [
       {
         "pattern": "/÷/g",
@@ -929,7 +929,7 @@
         "replace": "เปอร์เซ็นต์พอยต์"
       },
       {
-        "pattern": "/(\\d[\\d,.\\s]*)\\s*บาท/g",
+        "pattern": "/(\\d[\\d,.]*)\\s*บาท/g",
         "replace": "$1 วอน"
       },
       {
@@ -955,7 +955,7 @@
     ],
     "guarded_th_replace": [
       {
-        "pattern": "/(\\d[\\d,.\\s]*)\\s*บาท/g",
+        "pattern": "/(\\d[\\d,.]*)\\s*บาท/g",
         "replace": "$1 วอน",
         "condition": "src에 /\\d[\\d,.\\s]*(?:만|억|조)?\\s*원/ 가 있을 때만 (round2 §1-8 postFixTh)"
       }
