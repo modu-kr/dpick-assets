@@ -1,0 +1,474 @@
+{
+  "schema": "dpick-assets-manifest/v1",
+  "version": "2026-12-21.1",
+  "generatedAtKst": "2026-12-21 01:36 KST",
+  "repository": "modu-kr/dpick-assets",
+  "branch": "main",
+  "baseCommitBeforeManifest": "b2e58b2ac3dfd97cae581bf66e85cc2ccef9e20a",
+  "cdnBasePinned": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@{commit_sha}/{path}",
+  "cdnBaseMain": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/{path}",
+  "rawBaseMain": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/{path}",
+  "counts": {
+    "totalRemoteBlobsBeforeManifest": 171,
+    "dataJsonFiles": 50,
+    "assetMediaFiles": 120,
+    "localSeoMarkdownGuides": 27
+  },
+  "dataInventory": [
+    {
+      "path": "data/adpick-malls-20261220.json",
+      "sizeBytes": 1139,
+      "gitBlobSha": "c3a1b16c92de0739fe64d43e6879fbfb65dbbff3",
+      "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/adpick-malls-20261220.json"
+    },
+    {
+      "path": "data/articles-disclosure-alt-patch.json",
+      "sizeBytes": 35256,
+      "gitBlobSha": "e87fc96c432663c802574bcafcaa522f80827352",
+      "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/articles-disclosure-alt-patch.json"
+    },
+    {
+      "path": "data/articles-shop-subid-patch.json",
+      "sizeBytes": 31287,
+      "gitBlobSha": "a649c623b4b66a71460ade3005f64b220c0e3304",
+      "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/articles-shop-subid-patch.json"
+    },
+    {
+      "path": "data/articles-travel-subid-patch.json",
+      "sizeBytes": 37448,
+      "gitBlobSha": "67d6a62d81c97815b220138717bc33d69a04a187",
+      "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/articles-travel-subid-patch.json"
+    },
+    {
+      "path": "data/calc-foreigner-notes-patch.json",
+      "sizeBytes": 23668,
+      "gitBlobSha": "4d93b1164479202a62f2370d79e2764beec53d1e",
+      "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/calc-foreigner-notes-patch.json"
+    },
+    {
+      "path": "data/dpick-4banks-foreigner-account-20261221.json",
+      "sizeBytes": 146166,
+      "gitBlobSha": "a9cf7a1709f6e57ba52ffd36b639c217e76b0cc8",
+      "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/dpick-4banks-foreigner-account-20261221.json"
+    },
+    {
+      "path": "data/dpick-5cities-courses-20261221.json",
+      "sizeBytes": 539628,
+      "gitBlobSha": "a4c694e9758575218fb3ccc5bcdfcffe2b986290",
+      "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/dpick-5cities-courses-20261221.json"
+    },
+    {
+      "path": "data/dpick-adpick-20261220.json",
+      "sizeBytes": 37028,
+      "gitBlobSha": "08d1d8d347c09ddda61ebd071293df409e393e2c",
+      "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/dpick-adpick-20261220.json"
+    },
+    {
+      "path": "data/dpick-affiliate-reconciliation-20261221.json",
+      "sizeBytes": 87932,
+      "gitBlobSha": "29ba74f6b4d961924c519521c852dd225c2180d0",
+      "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/dpick-affiliate-reconciliation-20261221.json"
+    },
+    {
+      "path": "data/dpick-airport-transfers-20261221.json",
+      "sizeBytes": 207336,
+      "gitBlobSha": "60c6220852cbc94b32cc575312bace05e6ea4adc",
+      "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/dpick-airport-transfers-20261221.json"
+    },
+    {
+      "path": "data/dpick-ali-20261220.json",
+      "sizeBytes": 21727,
+      "gitBlobSha": "f2b93305160ade01c149e208da2899be36d51ca1",
+      "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/dpick-ali-20261220.json"
+    },
+    {
+      "path": "data/dpick-ali-batch2-20261220.json",
+      "sizeBytes": 27941,
+      "gitBlobSha": "8046c5dd5e235a5230ea719a8a33f2a70c69ae2c",
+      "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/dpick-ali-batch2-20261220.json"
+    },
+    {
+      "path": "data/dpick-calc-seo-20261220.json",
+      "sizeBytes": 189940,
+      "gitBlobSha": "9d696ac607efca5a4fcf2298150a562850c3c1c5",
+      "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/dpick-calc-seo-20261220.json"
+    },
+    {
+      "path": "data/dpick-coupang-20261220.json",
+      "sizeBytes": 32928,
+      "gitBlobSha": "38cf3a8be2e131ddb2e13382665ad1074997f8d4",
+      "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/dpick-coupang-20261220.json"
+    },
+    {
+      "path": "data/dpick-departure-settlement-20261221.json",
+      "sizeBytes": 124879,
+      "gitBlobSha": "e7890253fbc179c5b8aa4fc7568e33fb8982e3d0",
+      "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/dpick-departure-settlement-20261221.json"
+    },
+    {
+      "path": "data/dpick-error-fallback-copy-20261221.json",
+      "sizeBytes": 35785,
+      "gitBlobSha": "e64b958c109446b86c5a088b763274202ddae1f8",
+      "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/dpick-error-fallback-copy-20261221.json"
+    },
+    {
+      "path": "data/dpick-finance-tips-20261220.json",
+      "sizeBytes": 48373,
+      "gitBlobSha": "b898ecfbd95e8beb02f50bcac6808e83bf961735",
+      "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/dpick-finance-tips-20261220.json"
+    },
+    {
+      "path": "data/dpick-food-allergy-cards-20261221.json",
+      "sizeBytes": 114329,
+      "gitBlobSha": "1eda4403ef7586b01fdaf15e3df7b3b117d358d2",
+      "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/dpick-food-allergy-cards-20261221.json"
+    },
+    {
+      "path": "data/dpick-foreigner-faq-30-20261221.json",
+      "sizeBytes": 112933,
+      "gitBlobSha": "b51b7db8fd2533f057089eacbb598c05c28c2f27",
+      "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/dpick-foreigner-faq-30-20261221.json"
+    },
+    {
+      "path": "data/dpick-i18n-format-rules-20261221.json",
+      "sizeBytes": 57310,
+      "gitBlobSha": "afb4e6a1f1ac7325fbfe89def22cf0988566d122",
+      "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/dpick-i18n-format-rules-20261221.json"
+    },
+    {
+      "path": "data/dpick-iherb-20261220.json",
+      "sizeBytes": 45342,
+      "gitBlobSha": "cbbc4b37f3f84482c731fc8d8125f30cd5d9b955",
+      "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/dpick-iherb-20261220.json"
+    },
+    {
+      "path": "data/dpick-inbound-kr-20261220.json",
+      "sizeBytes": 31087,
+      "gitBlobSha": "08c7c5066e5fb9129254d22ddacfbcf07d84c337",
+      "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/dpick-inbound-kr-20261220.json"
+    },
+    {
+      "path": "data/dpick-issues-20261220.json",
+      "sizeBytes": 46116,
+      "gitBlobSha": "2bf05d3b9974070972a113bdc15338c375e6945c",
+      "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/dpick-issues-20261220.json"
+    },
+    {
+      "path": "data/dpick-kr-essentials-compare-20261221.json",
+      "sizeBytes": 143709,
+      "gitBlobSha": "44050e727824e870658fb697295be9415c23e07d",
+      "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/dpick-kr-essentials-compare-20261221.json"
+    },
+    {
+      "path": "data/dpick-kr-holiday-booking-calendar-2026-2027.json",
+      "sizeBytes": 145783,
+      "gitBlobSha": "4f960dbfb6cd44610d0792adfe66c595f88f680a",
+      "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/dpick-kr-holiday-booking-calendar-2026-2027.json"
+    },
+    {
+      "path": "data/dpick-legal-pages-th-en-20261221.json",
+      "sizeBytes": 106804,
+      "gitBlobSha": "4908ef49123c30973a79f2cb8b80b1cd7c8a1fd1",
+      "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/dpick-legal-pages-th-en-20261221.json"
+    },
+    {
+      "path": "data/dpick-medical-guide-20261221.json",
+      "sizeBytes": 93680,
+      "gitBlobSha": "1a31125efd6cfab25561966bf7e142d9949b81d3",
+      "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/dpick-medical-guide-20261221.json"
+    },
+    {
+      "path": "data/dpick-microcopy-ctr-20261221.json",
+      "sizeBytes": 33183,
+      "gitBlobSha": "bee09af59c1c1b521995c59680faa468001e9a91",
+      "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/dpick-microcopy-ctr-20261221.json"
+    },
+    {
+      "path": "data/dpick-ranking100-review-template-20261221.json",
+      "sizeBytes": 113633,
+      "gitBlobSha": "53168e62585228f4081a200091402c031b72f6f4",
+      "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/dpick-ranking100-review-template-20261221.json"
+    },
+    {
+      "path": "data/dpick-seasons-packing-4-20261221.json",
+      "sizeBytes": 45862,
+      "gitBlobSha": "04a4a84beb947d2b4bd568b0f63d88c75044f5cd",
+      "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/dpick-seasons-packing-4-20261221.json"
+    },
+    {
+      "path": "data/dpick-tax-refund-guide-20261221.json",
+      "sizeBytes": 109991,
+      "gitBlobSha": "23182cfa41d5bd5264724602ec8eb2396ca6e700",
+      "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/dpick-tax-refund-guide-20261221.json"
+    },
+    {
+      "path": "data/dpick-transit-cards-20261221.json",
+      "sizeBytes": 107256,
+      "gitBlobSha": "bd6d7c19ba818d30b4fd13007dd084853d5bde6f",
+      "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/dpick-transit-cards-20261221.json"
+    },
+    {
+      "path": "data/dpick-travel-20261220.json",
+      "sizeBytes": 26784,
+      "gitBlobSha": "43afd574b4ac42242795e84c5011d7c19fa87c69",
+      "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/dpick-travel-20261220.json"
+    },
+    {
+      "path": "data/dpick-travel-batch2-20261220.json",
+      "sizeBytes": 53863,
+      "gitBlobSha": "4e08698bd9afec38db6bc1bfbd8ffdde067b7721",
+      "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/dpick-travel-batch2-20261220.json"
+    },
+    {
+      "path": "data/dpick-una-pack-20261220.json",
+      "sizeBytes": 279593,
+      "gitBlobSha": "6fee2b196dd6e910d7afa0adb1a31bb3e04e1c16",
+      "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/dpick-una-pack-20261220.json"
+    },
+    {
+      "path": "data/i18n-patch-20261220/README.md",
+      "sizeBytes": 7294,
+      "gitBlobSha": "c687b9220967088f418a75e7bd09112906134515",
+      "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/i18n-patch-20261220/README.md"
+    },
+    {
+      "path": "data/i18n-patch-20261220/en.json",
+      "sizeBytes": 99022,
+      "gitBlobSha": "f4548dd3550aaa556815d81d55a5d44de6944a3d",
+      "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/i18n-patch-20261220/en.json"
+    },
+    {
+      "path": "data/i18n-patch-20261220/fr.json",
+      "sizeBytes": 109010,
+      "gitBlobSha": "1098aa32a319f5856d5429c020ac16e11c092eaa",
+      "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/i18n-patch-20261220/fr.json"
+    },
+    {
+      "path": "data/i18n-patch-20261220/glossary-es-fr-de-60-20261221.json",
+      "sizeBytes": 30992,
+      "gitBlobSha": "369cdd904174b75a8a8317586a35c57864edbfc2",
+      "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/i18n-patch-20261220/glossary-es-fr-de-60-20261221.json"
+    },
+    {
+      "path": "data/i18n-patch-20261220/glossary-for-api-tr.json",
+      "sizeBytes": 48421,
+      "gitBlobSha": "62240cf93b70a1dba0f9fb8a391a6c2ee5694a05",
+      "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/i18n-patch-20261220/glossary-for-api-tr.json"
+    },
+    {
+      "path": "data/i18n-patch-20261220/glossary-vi-ja-zh-100-20261221.json",
+      "sizeBytes": 35604,
+      "gitBlobSha": "d8639ab0200ac4531e74f419bcdabe7e6c52b0cb",
+      "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/i18n-patch-20261220/glossary-vi-ja-zh-100-20261221.json"
+    },
+    {
+      "path": "data/i18n-patch-20261220/ja.json",
+      "sizeBytes": 104681,
+      "gitBlobSha": "10ed445b0b2a88f47bdb3b2c8c7337ebab739e20",
+      "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/i18n-patch-20261220/ja.json"
+    },
+    {
+      "path": "data/i18n-patch-20261220/km.json",
+      "sizeBytes": 173396,
+      "gitBlobSha": "363b4e0fc489c5d8fdd2cfaa381340aaea2da03d",
+      "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/i18n-patch-20261220/km.json"
+    },
+    {
+      "path": "data/i18n-patch-20261220/ko.json",
+      "sizeBytes": 96534,
+      "gitBlobSha": "a2a8329f52f738671dbc86a6d56d93121a5bed7a",
+      "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/i18n-patch-20261220/ko.json"
+    },
+    {
+      "path": "data/i18n-patch-20261220/lo.json",
+      "sizeBytes": 159681,
+      "gitBlobSha": "93a7a2fea111442df7f30cab7e66d236bfa37bbf",
+      "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/i18n-patch-20261220/lo.json"
+    },
+    {
+      "path": "data/i18n-patch-20261220/ru.json",
+      "sizeBytes": 140809,
+      "gitBlobSha": "428d67e08c5929c56d401eaa9f8a655cf962765d",
+      "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/i18n-patch-20261220/ru.json"
+    },
+    {
+      "path": "data/i18n-patch-20261220/th.json",
+      "sizeBytes": 164807,
+      "gitBlobSha": "15d75c4e7191cac81d8e98ad072606c10dbd1870",
+      "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/i18n-patch-20261220/th.json"
+    },
+    {
+      "path": "data/i18n-patch-20261220/vi.json",
+      "sizeBytes": 111802,
+      "gitBlobSha": "3624d1ed0fbf7e5ef743c10068e0b4b829e9221f",
+      "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/i18n-patch-20261220/vi.json"
+    },
+    {
+      "path": "data/i18n-patch-20261220/zh.json",
+      "sizeBytes": 91679,
+      "gitBlobSha": "d1b322e5edf7eecf98f85d51174a030596fe18a3",
+      "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/i18n-patch-20261220/zh.json"
+    },
+    {
+      "path": "data/image-migration-map.json",
+      "sizeBytes": 41964,
+      "gitBlobSha": "5f25ebf23e6459e19eb688054cab26e140c176de",
+      "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/image-migration-map.json"
+    }
+  ],
+  "assetInventorySummary": {
+    "totalCount": 120,
+    "totalBytes": 13380946,
+    "paths": [
+      "assets/i18n/.gitkeep",
+      "assets/img/dpick-adpick-20261220-01a.webp",
+      "assets/img/dpick-adpick-20261220-01b.webp",
+      "assets/img/dpick-adpick-20261220-02a.webp",
+      "assets/img/dpick-adpick-20261220-02b.webp",
+      "assets/img/dpick-adpick-20261220-03a.webp",
+      "assets/img/dpick-adpick-20261220-03b.webp",
+      "assets/img/dpick-adpick-20261220-04a.webp",
+      "assets/img/dpick-adpick-20261220-04b.webp",
+      "assets/img/dpick-adpick-20261220-05a.webp",
+      "assets/img/dpick-adpick-20261220-05b.webp",
+      "assets/img/dpick-ali-20261220-01.webp",
+      "assets/img/dpick-ali-20261220-02.webp",
+      "assets/img/dpick-ali-20261220-03.webp",
+      "assets/img/dpick-ali-20261220-04.webp",
+      "assets/img/dpick-ali-20261220-05.webp",
+      "assets/img/dpick-ali-batch2-20261220-01a.webp",
+      "assets/img/dpick-ali-batch2-20261220-01b.webp",
+      "assets/img/dpick-ali-batch2-20261220-02a.webp",
+      "assets/img/dpick-ali-batch2-20261220-02b.webp",
+      "assets/img/dpick-ali-batch2-20261220-03a.webp",
+      "assets/img/dpick-ali-batch2-20261220-03b.webp",
+      "assets/img/dpick-ali-batch2-20261220-04a.webp",
+      "assets/img/dpick-ali-batch2-20261220-04b.webp",
+      "assets/img/dpick-ali-batch2-20261220-05a.webp",
+      "assets/img/dpick-ali-batch2-20261220-05b.webp",
+      "assets/img/dpick-coupang-20261220-01a.webp",
+      "assets/img/dpick-coupang-20261220-01b.webp",
+      "assets/img/dpick-coupang-20261220-02a.webp",
+      "assets/img/dpick-coupang-20261220-02b.webp",
+      "assets/img/dpick-coupang-20261220-03a.webp",
+      "assets/img/dpick-coupang-20261220-03b.webp",
+      "assets/img/dpick-coupang-20261220-04a.webp",
+      "assets/img/dpick-coupang-20261220-04b.webp",
+      "assets/img/dpick-coupang-20261220-05a.webp",
+      "assets/img/dpick-coupang-20261220-05b.webp",
+      "assets/img/dpick-coupang-20261220-06a.webp",
+      "assets/img/dpick-coupang-20261220-06b.webp",
+      "assets/img/dpick-finance-tips-20261220-01a.webp",
+      "assets/img/dpick-finance-tips-20261220-01b.webp",
+      "assets/img/dpick-finance-tips-20261220-02a.webp",
+      "assets/img/dpick-finance-tips-20261220-02b.webp",
+      "assets/img/dpick-finance-tips-20261220-03a.webp",
+      "assets/img/dpick-finance-tips-20261220-03b.webp",
+      "assets/img/dpick-finance-tips-20261220-04a.webp",
+      "assets/img/dpick-finance-tips-20261220-04b.webp",
+      "assets/img/dpick-finance-tips-20261220-05a.webp",
+      "assets/img/dpick-finance-tips-20261220-05b.webp",
+      "assets/img/dpick-iherb-20261220-01a.webp",
+      "assets/img/dpick-iherb-20261220-01b.webp",
+      "assets/img/dpick-iherb-20261220-02a.webp",
+      "assets/img/dpick-iherb-20261220-02b.webp",
+      "assets/img/dpick-iherb-20261220-03a.webp",
+      "assets/img/dpick-iherb-20261220-03b.webp",
+      "assets/img/dpick-iherb-20261220-04a.webp",
+      "assets/img/dpick-iherb-20261220-04b.webp",
+      "assets/img/dpick-iherb-20261220-05a.webp",
+      "assets/img/dpick-iherb-20261220-05b.webp",
+      "assets/img/dpick-inbound-kr-20261220-01a.webp",
+      "assets/img/dpick-inbound-kr-20261220-01b.webp",
+      "assets/img/dpick-inbound-kr-20261220-02a.webp",
+      "assets/img/dpick-inbound-kr-20261220-02b.webp",
+      "assets/img/dpick-inbound-kr-20261220-03a.webp",
+      "assets/img/dpick-inbound-kr-20261220-03b.webp",
+      "assets/img/dpick-inbound-kr-20261220-04a.webp",
+      "assets/img/dpick-inbound-kr-20261220-04b.webp",
+      "assets/img/dpick-issue-20261220-01.webp",
+      "assets/img/dpick-issue-20261220-02.webp",
+      "assets/img/dpick-issue-20261220-03.webp",
+      "assets/img/dpick-issue-20261220-04.webp",
+      "assets/img/dpick-issue-20261220-05.webp",
+      "assets/img/dpick-issue-20261220-06.webp",
+      "assets/img/dpick-issue-20261220-07.webp",
+      "assets/img/dpick-issue-20261220-08.webp",
+      "assets/img/dpick-issue-20261220-09.webp",
+      "assets/img/dpick-issue-20261220-10.webp",
+      "assets/img/dpick-original-20261220-morning-brief.webp",
+      "assets/img/dpick-original-20261220-pickle-invite.webp",
+      "assets/img/dpick-original-20261220-winter-car-care.webp",
+      "assets/img/dpick-original-20261220-year-end-checklist.webp",
+      "assets/img/dpick-promo-square.webp",
+      "assets/img/dpick-ranking100-hero.webp",
+      "assets/img/dpick-shop-20261220-01.webp",
+      "assets/img/dpick-shop-20261220-02.webp",
+      "assets/img/dpick-shop-20261220-03.webp",
+      "assets/img/dpick-shop-20261220-04-spam.webp",
+      "assets/img/dpick-shop-20261220-04.webp",
+      "assets/img/dpick-shop-20261220-05.webp",
+      "assets/img/dpick-shop-20261220-06.webp",
+      "assets/img/dpick-shop-20261220-07.webp",
+      "assets/img/dpick-shop-20261220-08.webp",
+      "assets/img/dpick-shop-20261220-09.webp",
+      "assets/img/dpick-shop-20261220-10.webp",
+      "assets/img/dpick-shop-20261220-11.webp",
+      "assets/img/dpick-shop-20261220-12.webp",
+      "assets/img/dpick-shop-beauty.webp",
+      "assets/img/dpick-shop-food.webp",
+      "assets/img/dpick-shop-living.webp",
+      "assets/img/dpick-shop-tech.webp",
+      "assets/img/dpick-shop-travel.webp",
+      "assets/img/dpick-travel-20261220-01a.webp",
+      "assets/img/dpick-travel-20261220-01b.webp",
+      "assets/img/dpick-travel-20261220-02a.webp",
+      "assets/img/dpick-travel-20261220-02b.webp",
+      "assets/img/dpick-travel-20261220-03a.webp",
+      "assets/img/dpick-travel-20261220-03b.webp",
+      "assets/img/dpick-travel-20261220-04a.webp",
+      "assets/img/dpick-travel-20261220-04b.webp",
+      "assets/img/dpick-travel-20261220-05a.webp",
+      "assets/img/dpick-travel-20261220-05b.webp",
+      "assets/img/dpick-travel-batch2-20261220-01a.webp",
+      "assets/img/dpick-travel-batch2-20261220-01b.webp",
+      "assets/img/dpick-travel-batch2-20261220-02a.webp",
+      "assets/img/dpick-travel-batch2-20261220-02b.webp",
+      "assets/img/dpick-travel-batch2-20261220-03a.webp",
+      "assets/img/dpick-travel-batch2-20261220-03b.webp",
+      "assets/img/dpick-travel-batch2-20261220-04a.webp",
+      "assets/img/dpick-travel-batch2-20261220-04b.webp",
+      "assets/img/dpick-travel-batch2-20261220-05a.webp",
+      "assets/img/dpick-travel-batch2-20261220-05b.webp"
+    ]
+  },
+  "localSeoMarkdownInventory": [
+    "README-seo-tool.md",
+    "admin-kv-qa-master-spec.md",
+    "blog-8-posts.md",
+    "calc-10-seo-guide.md",
+    "calc-10-share-cards-20261221.md",
+    "calc-5-thumbnail-prompts-20261221.md",
+    "competitor-benchmark-10-20261221.md",
+    "coupang-6-cvr-ab-pack-20261221.md",
+    "coupang-subid-redesign-20261221.md",
+    "faqpage-jsonld-5sets-20261221.md",
+    "foreigner-emergency-checklist-20261221.md",
+    "global-viral-20-posts.md",
+    "growth-playbook-20261220.md",
+    "high-cpc-5-guides-plan-20261221.md",
+    "littly-conversion-board-20261221.md",
+    "littly-setup-pack.md",
+    "new-affiliates-2027q1-10-20261221.md",
+    "ranking100-foreigner-tips-20-20261221.md",
+    "round6-conflict-resolution.md",
+    "season-calendar-2027q1-12posts.md",
+    "shortform-15-scripts.md",
+    "sns-7day-ko-th-en-calendar.md",
+    "th-natural-tone-30-20261221.md",
+    "th-search-typos-aliases-30-20261221.md",
+    "threads-30-posts.md",
+    "vertical-2x3-thumbnails-10-20261221.md",
+    "weekly-push-4issues-20261221.md"
+  ]
+}
