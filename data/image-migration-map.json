@@ -1,0 +1,720 @@
+{
+  "schema": "dpick-image-migration-map/v1",
+  "generatedAt": "2026-12-20T14:41:06Z",
+  "generatedAtKst": "2026-12-20 23:41 KST",
+  "source": "https://dpick.pages.dev/data/articles.json",
+  "sourceMd5": "4fc6ca8ae4633fd6033fed6859d788f5",
+  "sourceArticles": 28,
+  "cdnBase": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/",
+  "note": "라이브 articles.json의 기사 이미지 33개(28편: PNG 28장 + 평면 WebP 5장)를 modu-kr/dpick-assets main의 평면 WebP 33장과 1:1 매핑한다. 치환 규칙: /assets/img/articles/*.png → assets/img/<basename>.webp, /assets/img/shop/dpick-shop-YYYYMMDD-NN-<slug>.png → assets/img/dpick-shop-YYYYMMDD-NN.webp (슬러그 제거). 예외: dpick-shop-20261220-04-gmarket-spam 은 교체 이미지 dpick-shop-20261220-04-spam.webp 로 매핑.",
+  "matchingRules": [
+    "articles/<name>.png -> assets/img/<name>.webp",
+    "shop/dpick-shop-YYYYMMDD-NN-<slug>.png -> assets/img/dpick-shop-YYYYMMDD-NN.webp (slug dropped)",
+    "shop/dpick-ali-YYYYMMDD-NN.webp -> assets/img/dpick-ali-YYYYMMDD-NN.webp (same name)",
+    "replaced: shop/dpick-shop-20261220-04-gmarket-spam.png -> assets/img/dpick-shop-20261220-04-spam.webp"
+  ],
+  "stats": {
+    "liveImageCount": 33,
+    "livePngCount": 28,
+    "livePngBytes": 41686421,
+    "liveWebpCount": 5,
+    "liveWebpBytes": 423944,
+    "liveTotalBytes": 42110365,
+    "cdnWebpCount": 33,
+    "cdnTotalBytes": 3569676,
+    "cdnTotalBytesBeforeSpamReplacement": 3587354,
+    "reductionRatioApprox": 11.8,
+    "replacedImageCount": 1
+  },
+  "deprecated": [
+    {
+      "cdnPath": "assets/img/dpick-shop-20261220-04.webp",
+      "cdnUrl": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-shop-20261220-04.webp",
+      "replacedBy": "assets/img/dpick-shop-20261220-04-spam.webp",
+      "note": "구 경로 파일도 새 SPAM 이미지로 덮어쓴다. 새 매핑/신규 코드는 dpick-shop-20261220-04-spam.webp 를 사용."
+    }
+  ],
+  "aiImageNote": "기존 33장은 모두 이해를 돕기 위한 AI 연출 이미지다. 특히 교체한 SPAM 이미지는 실제 상품 패키지·구성과 다를 수 있다는 AI 연출 이미지 고지를 함께 표기해야 한다.",
+  "mappings": [
+    {
+      "index": 1,
+      "articleId": "dpick-issue-20261220-01",
+      "livePath": "/assets/img/articles/dpick-issue-20261220-01.png",
+      "liveUrl": "https://dpick.pages.dev/assets/img/articles/dpick-issue-20261220-01.png",
+      "liveContentType": "image/png",
+      "liveBytes": 1357410,
+      "cdnPath": "assets/img/dpick-issue-20261220-01.webp",
+      "cdnUrl": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-issue-20261220-01.webp",
+      "cdnContentType": "image/webp",
+      "cdnBytes": 71634,
+      "cdnSha256": "7091ad65daea08414f9ef132a24762d3c231e9a75ce0f79def2c31ca17088691",
+      "cdnHttp": 200,
+      "replaced": false
+    },
+    {
+      "index": 2,
+      "articleId": "dpick-issue-20261220-02",
+      "livePath": "/assets/img/articles/dpick-issue-20261220-02.png",
+      "liveUrl": "https://dpick.pages.dev/assets/img/articles/dpick-issue-20261220-02.png",
+      "liveContentType": "image/png",
+      "liveBytes": 1453273,
+      "cdnPath": "assets/img/dpick-issue-20261220-02.webp",
+      "cdnUrl": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-issue-20261220-02.webp",
+      "cdnContentType": "image/webp",
+      "cdnBytes": 102256,
+      "cdnSha256": "90a05199168b3fc236467da3d6aebfe954879b38352f09421bece1a30388db31",
+      "cdnHttp": 200,
+      "replaced": false
+    },
+    {
+      "index": 3,
+      "articleId": "dpick-shop-20261220-01-happyhwan",
+      "livePath": "/assets/img/shop/dpick-shop-20261220-01-happyhwan.png",
+      "liveUrl": "https://dpick.pages.dev/assets/img/shop/dpick-shop-20261220-01-happyhwan.png",
+      "liveContentType": "image/png",
+      "liveBytes": 1173503,
+      "cdnPath": "assets/img/dpick-shop-20261220-01.webp",
+      "cdnUrl": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-shop-20261220-01.webp",
+      "cdnContentType": "image/webp",
+      "cdnBytes": 54718,
+      "cdnSha256": "3b0a76c79d197e138191316e27757be080ad6986b7e43d203cab1a230d8eaa3e",
+      "cdnHttp": 200,
+      "replaced": false
+    },
+    {
+      "index": 4,
+      "articleId": "dpick-shop-20261220-02-zenu-coffee",
+      "livePath": "/assets/img/shop/dpick-shop-20261220-02-zenu-coffee.png",
+      "liveUrl": "https://dpick.pages.dev/assets/img/shop/dpick-shop-20261220-02-zenu-coffee.png",
+      "liveContentType": "image/png",
+      "liveBytes": 1330406,
+      "cdnPath": "assets/img/dpick-shop-20261220-02.webp",
+      "cdnUrl": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-shop-20261220-02.webp",
+      "cdnContentType": "image/webp",
+      "cdnBytes": 77180,
+      "cdnSha256": "c2243d948ec9c35fc60bd7aca35e51156d6ce59f7799e2b4265caad30366a235",
+      "cdnHttp": 200,
+      "replaced": false
+    },
+    {
+      "index": 5,
+      "articleId": "dpick-shop-20261220-03-emart-tangerine",
+      "livePath": "/assets/img/shop/dpick-shop-20261220-03-emart-tangerine.png",
+      "liveUrl": "https://dpick.pages.dev/assets/img/shop/dpick-shop-20261220-03-emart-tangerine.png",
+      "liveContentType": "image/png",
+      "liveBytes": 1496492,
+      "cdnPath": "assets/img/dpick-shop-20261220-03.webp",
+      "cdnUrl": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-shop-20261220-03.webp",
+      "cdnContentType": "image/webp",
+      "cdnBytes": 105104,
+      "cdnSha256": "065ba0b07c0546e347029fe04a5fe6fce8a74ef45110cda2fbaeecc83e073d7a",
+      "cdnHttp": 200,
+      "replaced": false
+    },
+    {
+      "index": 6,
+      "articleId": "dpick-shop-20261220-04-gmarket-spam",
+      "livePath": "/assets/img/shop/dpick-shop-20261220-04-gmarket-spam.png",
+      "liveUrl": "https://dpick.pages.dev/assets/img/shop/dpick-shop-20261220-04-gmarket-spam.png",
+      "liveContentType": "image/png",
+      "liveBytes": 1610295,
+      "cdnPath": "assets/img/dpick-shop-20261220-04-spam.webp",
+      "cdnUrl": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-shop-20261220-04-spam.webp",
+      "cdnContentType": "image/webp",
+      "cdnBytes": 109236,
+      "cdnSha256": "89bbd615f159e953138338a2c1ffbe42b8c73a3eba7a7398c4d39065e349f9af",
+      "cdnHttp": 200,
+      "replaced": true,
+      "supersedes": {
+        "cdnPath": "assets/img/dpick-shop-20261220-04.webp",
+        "cdnUrl": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-shop-20261220-04.webp",
+        "reason": "기존 평면 WebP(dpick-shop-20261220-04.webp)는 SPAM 캔이 주인공이 아닌 한식 상차림이라 SPAM 캔이 돋보이는 자연광 식탁·선물세트 연출 이미지로 교체. 구 경로에도 같은 새 이미지를 덮어써 구 경로를 쓰는 화면도 함께 교정한다(매핑은 캐시 영향이 없는 신규 파일명을 가리킨다)."
+      },
+      "replacement": {
+        "file": "dpick-shop-20261220-04-spam.webp",
+        "format": "image/webp",
+        "quality": 82,
+        "width": 1344,
+        "height": 756,
+        "aspect": "16:9",
+        "aiGenerated": true,
+        "modelPromptSummary": "자연광 드는 나무 식탁 위 SPAM 캔 3개(2개 적층·1개 오픈)와 슬라이스 햄 접시, 공깃밥·김치·계란후라이·크라프트 선물 상자, 16:9 에디토리얼 실사 스타일",
+        "aiImageDisclosure": "본 이미지는 이해를 돕기 위한 AI 연출 이미지이며 실제 상품의 패키지·구성과 다를 수 있습니다.",
+        "alt": "자연광 드는 나무 식탁 위, 열린 SPAM 캔과 슬라이스 햄·공깃밥·김치·계란후라이·크라프트 선물 상자",
+        "sourcePngLocal": "tmpwork/dpick-img-review/dpick-shop-20261220-04-spam.png (1344×756, 1,454,818 bytes)",
+        "visualCheck": "read_file 육안 검수 완료: SPAM 로고가 선명한 파란·노란 캔 2개 적층 + 1개 오픈, 접시 햄 슬라이스, 자연광 창가, 선물 상자 — 워터마크·오버레이 텍스트 없음."
+      }
+    },
+    {
+      "index": 7,
+      "articleId": "dpick-shop-20261220-05-vivre-cleaner",
+      "livePath": "/assets/img/shop/dpick-shop-20261220-05-vivre-cleaner.png",
+      "liveUrl": "https://dpick.pages.dev/assets/img/shop/dpick-shop-20261220-05-vivre-cleaner.png",
+      "liveContentType": "image/png",
+      "liveBytes": 1227909,
+      "cdnPath": "assets/img/dpick-shop-20261220-05.webp",
+      "cdnUrl": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-shop-20261220-05.webp",
+      "cdnContentType": "image/webp",
+      "cdnBytes": 70166,
+      "cdnSha256": "f6c9686a3d21d3d337b4aaa191e484be5c40cf9ae589903d5f21762147dc5b59",
+      "cdnHttp": 200,
+      "replaced": false
+    },
+    {
+      "index": 8,
+      "articleId": "dpick-shop-20261220-06-gap-slipper",
+      "livePath": "/assets/img/shop/dpick-shop-20261220-06-gap-slipper.png",
+      "liveUrl": "https://dpick.pages.dev/assets/img/shop/dpick-shop-20261220-06-gap-slipper.png",
+      "liveContentType": "image/png",
+      "liveBytes": 1398968,
+      "cdnPath": "assets/img/dpick-shop-20261220-06.webp",
+      "cdnUrl": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-shop-20261220-06.webp",
+      "cdnContentType": "image/webp",
+      "cdnBytes": 81058,
+      "cdnSha256": "38228ed1562027e771bc60bc620aff7ed62f3700aa17fcb84996d7b0bec79b60",
+      "cdnHttp": 200,
+      "replaced": false
+    },
+    {
+      "index": 9,
+      "articleId": "dpick-shop-20261220-07-hanam-jjukkumi",
+      "livePath": "/assets/img/shop/dpick-shop-20261220-07-hanam-jjukkumi.png",
+      "liveUrl": "https://dpick.pages.dev/assets/img/shop/dpick-shop-20261220-07-hanam-jjukkumi.png",
+      "liveContentType": "image/png",
+      "liveBytes": 1742424,
+      "cdnPath": "assets/img/dpick-shop-20261220-07.webp",
+      "cdnUrl": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-shop-20261220-07.webp",
+      "cdnContentType": "image/webp",
+      "cdnBytes": 160950,
+      "cdnSha256": "31313c63e51d39439c485a29e843c7e867572dd3f920ae839932a45a59bbccba",
+      "cdnHttp": 200,
+      "replaced": false
+    },
+    {
+      "index": 10,
+      "articleId": "dpick-shop-20261220-08-vitaminc",
+      "livePath": "/assets/img/shop/dpick-shop-20261220-08-vitaminc.png",
+      "liveUrl": "https://dpick.pages.dev/assets/img/shop/dpick-shop-20261220-08-vitaminc.png",
+      "liveContentType": "image/png",
+      "liveBytes": 1179895,
+      "cdnPath": "assets/img/dpick-shop-20261220-08.webp",
+      "cdnUrl": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-shop-20261220-08.webp",
+      "cdnContentType": "image/webp",
+      "cdnBytes": 53764,
+      "cdnSha256": "65a7a17e188f5c99e7fd1bd0a153c660a6dcf304430903c50f02b047c691f0bd",
+      "cdnHttp": 200,
+      "replaced": false
+    },
+    {
+      "index": 11,
+      "articleId": "dpick-shop-20261220-09-comet-roll",
+      "livePath": "/assets/img/shop/dpick-shop-20261220-09-comet-roll.png",
+      "liveUrl": "https://dpick.pages.dev/assets/img/shop/dpick-shop-20261220-09-comet-roll.png",
+      "liveContentType": "image/png",
+      "liveBytes": 1170394,
+      "cdnPath": "assets/img/dpick-shop-20261220-09.webp",
+      "cdnUrl": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-shop-20261220-09.webp",
+      "cdnContentType": "image/webp",
+      "cdnBytes": 50414,
+      "cdnSha256": "2343ea8e71a5704567be7935d347445277def0f36b54dd21e62a32ea517da241",
+      "cdnHttp": 200,
+      "replaced": false
+    },
+    {
+      "index": 12,
+      "articleId": "dpick-shop-20261220-10-airpods5",
+      "livePath": "/assets/img/shop/dpick-shop-20261220-10-airpods5.png",
+      "liveUrl": "https://dpick.pages.dev/assets/img/shop/dpick-shop-20261220-10-airpods5.png",
+      "liveContentType": "image/png",
+      "liveBytes": 1358792,
+      "cdnPath": "assets/img/dpick-shop-20261220-10.webp",
+      "cdnUrl": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-shop-20261220-10.webp",
+      "cdnContentType": "image/webp",
+      "cdnBytes": 84164,
+      "cdnSha256": "48d7209162bc8360a7248efee2dbf43afb3426c487ca558dc7ed2b99abf2690a",
+      "cdnHttp": 200,
+      "replaced": false
+    },
+    {
+      "index": 13,
+      "articleId": "dpick-shop-20261220-11-iherb-goldc",
+      "livePath": "/assets/img/shop/dpick-shop-20261220-11-iherb-goldc.png",
+      "liveUrl": "https://dpick.pages.dev/assets/img/shop/dpick-shop-20261220-11-iherb-goldc.png",
+      "liveContentType": "image/png",
+      "liveBytes": 1393965,
+      "cdnPath": "assets/img/dpick-shop-20261220-11.webp",
+      "cdnUrl": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-shop-20261220-11.webp",
+      "cdnContentType": "image/webp",
+      "cdnBytes": 92718,
+      "cdnSha256": "cf827d0cb6f4e7c4a4238f82dafcd93fbb52ddc17d2594feef7b8f2ba8e52765",
+      "cdnHttp": 200,
+      "replaced": false
+    },
+    {
+      "index": 14,
+      "articleId": "dpick-shop-20261220-12-seoneulhan-dialogue",
+      "livePath": "/assets/img/shop/dpick-shop-20261220-12-seoneulhan-dialogue.png",
+      "liveUrl": "https://dpick.pages.dev/assets/img/shop/dpick-shop-20261220-12-seoneulhan-dialogue.png",
+      "liveContentType": "image/png",
+      "liveBytes": 1524609,
+      "cdnPath": "assets/img/dpick-shop-20261220-12.webp",
+      "cdnUrl": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-shop-20261220-12.webp",
+      "cdnContentType": "image/webp",
+      "cdnBytes": 107478,
+      "cdnSha256": "a93455283adc79f1b85088ebdf971d259fbfeec11e32e70ab47bf7bfbd48b206",
+      "cdnHttp": 200,
+      "replaced": false
+    },
+    {
+      "index": 15,
+      "articleId": "dpick-original-20261220-pickle-invite",
+      "livePath": "/assets/img/articles/dpick-original-20261220-pickle-invite.png",
+      "liveUrl": "https://dpick.pages.dev/assets/img/articles/dpick-original-20261220-pickle-invite.png",
+      "liveContentType": "image/png",
+      "liveBytes": 1196522,
+      "cdnPath": "assets/img/dpick-original-20261220-pickle-invite.webp",
+      "cdnUrl": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-original-20261220-pickle-invite.webp",
+      "cdnContentType": "image/webp",
+      "cdnBytes": 59538,
+      "cdnSha256": "aacd1599a55a3b2412aa9933673a67a898731c9b79d76e408416bb88d63f25b2",
+      "cdnHttp": 200,
+      "replaced": false
+    },
+    {
+      "index": 16,
+      "articleId": "dpick-original-20261220-winter-car-care",
+      "livePath": "/assets/img/articles/dpick-original-20261220-winter-car-care.png",
+      "liveUrl": "https://dpick.pages.dev/assets/img/articles/dpick-original-20261220-winter-car-care.png",
+      "liveContentType": "image/png",
+      "liveBytes": 1717297,
+      "cdnPath": "assets/img/dpick-original-20261220-winter-car-care.webp",
+      "cdnUrl": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-original-20261220-winter-car-care.webp",
+      "cdnContentType": "image/webp",
+      "cdnBytes": 164046,
+      "cdnSha256": "e51a5104704e4ee10db1567aa49504a194f57b120cd025f29462159cf91061e9",
+      "cdnHttp": 200,
+      "replaced": false
+    },
+    {
+      "index": 17,
+      "articleId": "dpick-original-20261220-year-end-checklist",
+      "livePath": "/assets/img/articles/dpick-original-20261220-year-end-checklist.png",
+      "liveUrl": "https://dpick.pages.dev/assets/img/articles/dpick-original-20261220-year-end-checklist.png",
+      "liveContentType": "image/png",
+      "liveBytes": 1345897,
+      "cdnPath": "assets/img/dpick-original-20261220-year-end-checklist.webp",
+      "cdnUrl": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-original-20261220-year-end-checklist.webp",
+      "cdnContentType": "image/webp",
+      "cdnBytes": 85684,
+      "cdnSha256": "d4632bcd1d9f690112609379e30abb4706cdbc99a7dbc2acd833050ed00abed0",
+      "cdnHttp": 200,
+      "replaced": false
+    },
+    {
+      "index": 18,
+      "articleId": "dpick-original-20261220-morning-brief",
+      "livePath": "/assets/img/articles/dpick-original-20261220-morning-brief.png",
+      "liveUrl": "https://dpick.pages.dev/assets/img/articles/dpick-original-20261220-morning-brief.png",
+      "liveContentType": "image/png",
+      "liveBytes": 1337029,
+      "cdnPath": "assets/img/dpick-original-20261220-morning-brief.webp",
+      "cdnUrl": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-original-20261220-morning-brief.webp",
+      "cdnContentType": "image/webp",
+      "cdnBytes": 65786,
+      "cdnSha256": "a459ad7a6ff6993bedfb484857b7013853fe06fa958e56b59cea3ff9193b3da5",
+      "cdnHttp": 200,
+      "replaced": false
+    },
+    {
+      "index": 19,
+      "articleId": "dpick-travel-20261220-01-tokyo-disney-winter",
+      "livePath": "/assets/img/articles/dpick-travel-20261220-01a.png",
+      "liveUrl": "https://dpick.pages.dev/assets/img/articles/dpick-travel-20261220-01a.png",
+      "liveContentType": "image/png",
+      "liveBytes": 1514690,
+      "cdnPath": "assets/img/dpick-travel-20261220-01a.webp",
+      "cdnUrl": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-travel-20261220-01a.webp",
+      "cdnContentType": "image/webp",
+      "cdnBytes": 116064,
+      "cdnSha256": "005841b717cbd1c5accb0885c2e344e6a28688b67a3e088835b5869e8e62dd59",
+      "cdnHttp": 200,
+      "replaced": false
+    },
+    {
+      "index": 20,
+      "articleId": "dpick-travel-20261220-01-tokyo-disney-winter",
+      "livePath": "/assets/img/articles/dpick-travel-20261220-01b.png",
+      "liveUrl": "https://dpick.pages.dev/assets/img/articles/dpick-travel-20261220-01b.png",
+      "liveContentType": "image/png",
+      "liveBytes": 1760820,
+      "cdnPath": "assets/img/dpick-travel-20261220-01b.webp",
+      "cdnUrl": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-travel-20261220-01b.webp",
+      "cdnContentType": "image/webp",
+      "cdnBytes": 165574,
+      "cdnSha256": "cd0f272225d2bedf52109ffd371844668939cb455226eaf7e8073da03aeae177",
+      "cdnHttp": 200,
+      "replaced": false
+    },
+    {
+      "index": 21,
+      "articleId": "dpick-travel-20261220-02-osaka-amazing-pass",
+      "livePath": "/assets/img/articles/dpick-travel-20261220-02a.png",
+      "liveUrl": "https://dpick.pages.dev/assets/img/articles/dpick-travel-20261220-02a.png",
+      "liveContentType": "image/png",
+      "liveBytes": 1918800,
+      "cdnPath": "assets/img/dpick-travel-20261220-02a.webp",
+      "cdnUrl": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-travel-20261220-02a.webp",
+      "cdnContentType": "image/webp",
+      "cdnBytes": 228520,
+      "cdnSha256": "26f23f30fead4224f62bb85258a6628b6c956246a294c5d5e7f47cfdbad586d4",
+      "cdnHttp": 200,
+      "replaced": false
+    },
+    {
+      "index": 22,
+      "articleId": "dpick-travel-20261220-02-osaka-amazing-pass",
+      "livePath": "/assets/img/articles/dpick-travel-20261220-02b.png",
+      "liveUrl": "https://dpick.pages.dev/assets/img/articles/dpick-travel-20261220-02b.png",
+      "liveContentType": "image/png",
+      "liveBytes": 1562107,
+      "cdnPath": "assets/img/dpick-travel-20261220-02b.webp",
+      "cdnUrl": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-travel-20261220-02b.webp",
+      "cdnContentType": "image/webp",
+      "cdnBytes": 109748,
+      "cdnSha256": "4c82c7691e1e14db44e6a63077f60e18523a05f46cf15d9b5b1f63fa93b05d49",
+      "cdnHttp": 200,
+      "replaced": false
+    },
+    {
+      "index": 23,
+      "articleId": "dpick-travel-20261220-03-bangkok-chaophraya-cruise",
+      "livePath": "/assets/img/articles/dpick-travel-20261220-03a.png",
+      "liveUrl": "https://dpick.pages.dev/assets/img/articles/dpick-travel-20261220-03a.png",
+      "liveContentType": "image/png",
+      "liveBytes": 1574472,
+      "cdnPath": "assets/img/dpick-travel-20261220-03a.webp",
+      "cdnUrl": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-travel-20261220-03a.webp",
+      "cdnContentType": "image/webp",
+      "cdnBytes": 148172,
+      "cdnSha256": "f3ed810e81565bc4a3300b044f5f9acc9eeae2ca2f1f7a4268747f5bb678e0f8",
+      "cdnHttp": 200,
+      "replaced": false
+    },
+    {
+      "index": 24,
+      "articleId": "dpick-travel-20261220-03-bangkok-chaophraya-cruise",
+      "livePath": "/assets/img/articles/dpick-travel-20261220-03b.png",
+      "liveUrl": "https://dpick.pages.dev/assets/img/articles/dpick-travel-20261220-03b.png",
+      "liveContentType": "image/png",
+      "liveBytes": 1499597,
+      "cdnPath": "assets/img/dpick-travel-20261220-03b.webp",
+      "cdnUrl": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-travel-20261220-03b.webp",
+      "cdnContentType": "image/webp",
+      "cdnBytes": 111100,
+      "cdnSha256": "e1fc02a6eb7eda084239db64f97c039b3944417edd6c57426d4b549ceb82c7e9",
+      "cdnHttp": 200,
+      "replaced": false
+    },
+    {
+      "index": 25,
+      "articleId": "dpick-travel-20261220-04-taipei-101-maokong",
+      "livePath": "/assets/img/articles/dpick-travel-20261220-04a.png",
+      "liveUrl": "https://dpick.pages.dev/assets/img/articles/dpick-travel-20261220-04a.png",
+      "liveContentType": "image/png",
+      "liveBytes": 1663967,
+      "cdnPath": "assets/img/dpick-travel-20261220-04a.webp",
+      "cdnUrl": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-travel-20261220-04a.webp",
+      "cdnContentType": "image/webp",
+      "cdnBytes": 144512,
+      "cdnSha256": "4d67ff6cde7b4bcb14b97740da172a22c9f04db70d5951e6fa51d7149d8a3b5c",
+      "cdnHttp": 200,
+      "replaced": false
+    },
+    {
+      "index": 26,
+      "articleId": "dpick-travel-20261220-04-taipei-101-maokong",
+      "livePath": "/assets/img/articles/dpick-travel-20261220-04b.png",
+      "liveUrl": "https://dpick.pages.dev/assets/img/articles/dpick-travel-20261220-04b.png",
+      "liveContentType": "image/png",
+      "liveBytes": 2116595,
+      "cdnPath": "assets/img/dpick-travel-20261220-04b.webp",
+      "cdnUrl": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-travel-20261220-04b.webp",
+      "cdnContentType": "image/webp",
+      "cdnBytes": 271010,
+      "cdnSha256": "09d622cf010bf696294e7f7e2c249f00b5dd3e330d8db01c8f1dd8ed9293bced",
+      "cdnHttp": 200,
+      "replaced": false
+    },
+    {
+      "index": 27,
+      "articleId": "dpick-travel-20261220-05-singapore-uss-night-safari",
+      "livePath": "/assets/img/articles/dpick-travel-20261220-05a.png",
+      "liveUrl": "https://dpick.pages.dev/assets/img/articles/dpick-travel-20261220-05a.png",
+      "liveContentType": "image/png",
+      "liveBytes": 1283697,
+      "cdnPath": "assets/img/dpick-travel-20261220-05a.webp",
+      "cdnUrl": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-travel-20261220-05a.webp",
+      "cdnContentType": "image/webp",
+      "cdnBytes": 85608,
+      "cdnSha256": "e09e2e4961f0a3c27a901cf1d7a56c0ed1e49d3a31311bc3ce3d0edd24af5f28",
+      "cdnHttp": 200,
+      "replaced": false
+    },
+    {
+      "index": 28,
+      "articleId": "dpick-travel-20261220-05-singapore-uss-night-safari",
+      "livePath": "/assets/img/articles/dpick-travel-20261220-05b.png",
+      "liveUrl": "https://dpick.pages.dev/assets/img/articles/dpick-travel-20261220-05b.png",
+      "liveContentType": "image/png",
+      "liveBytes": 1776596,
+      "cdnPath": "assets/img/dpick-travel-20261220-05b.webp",
+      "cdnUrl": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-travel-20261220-05b.webp",
+      "cdnContentType": "image/webp",
+      "cdnBytes": 169530,
+      "cdnSha256": "d1533132ac42e14d224d7001415b13c0ef54f3e49acb0438c0a73d6acf1a6306",
+      "cdnHttp": 200,
+      "replaced": false
+    },
+    {
+      "index": 29,
+      "articleId": "dpick-ali-20261220-01-baseus-45w-powerbank",
+      "livePath": "/assets/img/shop/dpick-ali-20261220-01.webp",
+      "liveUrl": "https://dpick.pages.dev/assets/img/shop/dpick-ali-20261220-01.webp",
+      "liveContentType": "image/webp",
+      "liveBytes": 65410,
+      "cdnPath": "assets/img/dpick-ali-20261220-01.webp",
+      "cdnUrl": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-ali-20261220-01.webp",
+      "cdnContentType": "image/webp",
+      "cdnBytes": 65410,
+      "cdnSha256": "20f61ef6d2daf478ab35ca2457bc299482031fd526687b0dcd75da13b81171a7",
+      "cdnHttp": 200,
+      "replaced": false
+    },
+    {
+      "index": 30,
+      "articleId": "dpick-ali-20261220-02-etenwolf-zephyr-s3-inflator",
+      "livePath": "/assets/img/shop/dpick-ali-20261220-02.webp",
+      "liveUrl": "https://dpick.pages.dev/assets/img/shop/dpick-ali-20261220-02.webp",
+      "liveContentType": "image/webp",
+      "liveBytes": 185956,
+      "cdnPath": "assets/img/dpick-ali-20261220-02.webp",
+      "cdnUrl": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-ali-20261220-02.webp",
+      "cdnContentType": "image/webp",
+      "cdnBytes": 185956,
+      "cdnSha256": "a5ad9c0b75ca228cbbdfa230a770a93c12c78bb7d60d3d33fc54657c2099850e",
+      "cdnHttp": 200,
+      "replaced": false
+    },
+    {
+      "index": 31,
+      "articleId": "dpick-ali-20261220-03-baseus-bowie-mc2-air",
+      "livePath": "/assets/img/shop/dpick-ali-20261220-03.webp",
+      "liveUrl": "https://dpick.pages.dev/assets/img/shop/dpick-ali-20261220-03.webp",
+      "liveContentType": "image/webp",
+      "liveBytes": 35778,
+      "cdnPath": "assets/img/dpick-ali-20261220-03.webp",
+      "cdnUrl": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-ali-20261220-03.webp",
+      "cdnContentType": "image/webp",
+      "cdnBytes": 35778,
+      "cdnSha256": "7d0d347d34a35882b1e73bc93d0f472f92544961e1232367c0ba18e2b2552258",
+      "cdnHttp": 200,
+      "replaced": false
+    },
+    {
+      "index": 32,
+      "articleId": "dpick-ali-20261220-04-doco-high-speed-hairdryer",
+      "livePath": "/assets/img/shop/dpick-ali-20261220-04.webp",
+      "liveUrl": "https://dpick.pages.dev/assets/img/shop/dpick-ali-20261220-04.webp",
+      "liveContentType": "image/webp",
+      "liveBytes": 49610,
+      "cdnPath": "assets/img/dpick-ali-20261220-04.webp",
+      "cdnUrl": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-ali-20261220-04.webp",
+      "cdnContentType": "image/webp",
+      "cdnBytes": 49610,
+      "cdnSha256": "2d9c867ed02b54bc4f476ded9e7bd3f9c2b38ad2f3c24346421386939d5e34f2",
+      "cdnHttp": 200,
+      "replaced": false
+    },
+    {
+      "index": 33,
+      "articleId": "dpick-ali-20261220-05-timemore-basic3-coffee-scale",
+      "livePath": "/assets/img/shop/dpick-ali-20261220-05.webp",
+      "liveUrl": "https://dpick.pages.dev/assets/img/shop/dpick-ali-20261220-05.webp",
+      "liveContentType": "image/webp",
+      "liveBytes": 87190,
+      "cdnPath": "assets/img/dpick-ali-20261220-05.webp",
+      "cdnUrl": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-ali-20261220-05.webp",
+      "cdnContentType": "image/webp",
+      "cdnBytes": 87190,
+      "cdnSha256": "976fb10014d496137c27a0b59f97b822e2b7d999f0c12f77d70bd1bc93295e7d",
+      "cdnHttp": 200,
+      "replaced": false
+    }
+  ],
+  "byLivePath": {
+    "/assets/img/articles/dpick-issue-20261220-01.png": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-issue-20261220-01.webp",
+    "/assets/img/articles/dpick-issue-20261220-02.png": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-issue-20261220-02.webp",
+    "/assets/img/shop/dpick-shop-20261220-01-happyhwan.png": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-shop-20261220-01.webp",
+    "/assets/img/shop/dpick-shop-20261220-02-zenu-coffee.png": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-shop-20261220-02.webp",
+    "/assets/img/shop/dpick-shop-20261220-03-emart-tangerine.png": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-shop-20261220-03.webp",
+    "/assets/img/shop/dpick-shop-20261220-04-gmarket-spam.png": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-shop-20261220-04-spam.webp",
+    "/assets/img/shop/dpick-shop-20261220-05-vivre-cleaner.png": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-shop-20261220-05.webp",
+    "/assets/img/shop/dpick-shop-20261220-06-gap-slipper.png": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-shop-20261220-06.webp",
+    "/assets/img/shop/dpick-shop-20261220-07-hanam-jjukkumi.png": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-shop-20261220-07.webp",
+    "/assets/img/shop/dpick-shop-20261220-08-vitaminc.png": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-shop-20261220-08.webp",
+    "/assets/img/shop/dpick-shop-20261220-09-comet-roll.png": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-shop-20261220-09.webp",
+    "/assets/img/shop/dpick-shop-20261220-10-airpods5.png": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-shop-20261220-10.webp",
+    "/assets/img/shop/dpick-shop-20261220-11-iherb-goldc.png": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-shop-20261220-11.webp",
+    "/assets/img/shop/dpick-shop-20261220-12-seoneulhan-dialogue.png": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-shop-20261220-12.webp",
+    "/assets/img/articles/dpick-original-20261220-pickle-invite.png": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-original-20261220-pickle-invite.webp",
+    "/assets/img/articles/dpick-original-20261220-winter-car-care.png": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-original-20261220-winter-car-care.webp",
+    "/assets/img/articles/dpick-original-20261220-year-end-checklist.png": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-original-20261220-year-end-checklist.webp",
+    "/assets/img/articles/dpick-original-20261220-morning-brief.png": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-original-20261220-morning-brief.webp",
+    "/assets/img/articles/dpick-travel-20261220-01a.png": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-travel-20261220-01a.webp",
+    "/assets/img/articles/dpick-travel-20261220-01b.png": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-travel-20261220-01b.webp",
+    "/assets/img/articles/dpick-travel-20261220-02a.png": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-travel-20261220-02a.webp",
+    "/assets/img/articles/dpick-travel-20261220-02b.png": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-travel-20261220-02b.webp",
+    "/assets/img/articles/dpick-travel-20261220-03a.png": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-travel-20261220-03a.webp",
+    "/assets/img/articles/dpick-travel-20261220-03b.png": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-travel-20261220-03b.webp",
+    "/assets/img/articles/dpick-travel-20261220-04a.png": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-travel-20261220-04a.webp",
+    "/assets/img/articles/dpick-travel-20261220-04b.png": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-travel-20261220-04b.webp",
+    "/assets/img/articles/dpick-travel-20261220-05a.png": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-travel-20261220-05a.webp",
+    "/assets/img/articles/dpick-travel-20261220-05b.png": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-travel-20261220-05b.webp",
+    "/assets/img/shop/dpick-ali-20261220-01.webp": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-ali-20261220-01.webp",
+    "/assets/img/shop/dpick-ali-20261220-02.webp": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-ali-20261220-02.webp",
+    "/assets/img/shop/dpick-ali-20261220-03.webp": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-ali-20261220-03.webp",
+    "/assets/img/shop/dpick-ali-20261220-04.webp": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-ali-20261220-04.webp",
+    "/assets/img/shop/dpick-ali-20261220-05.webp": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-ali-20261220-05.webp"
+  },
+  "byCdnPath": {
+    "assets/img/dpick-issue-20261220-01.webp": "https://dpick.pages.dev/assets/img/articles/dpick-issue-20261220-01.png",
+    "assets/img/dpick-issue-20261220-02.webp": "https://dpick.pages.dev/assets/img/articles/dpick-issue-20261220-02.png",
+    "assets/img/dpick-shop-20261220-01.webp": "https://dpick.pages.dev/assets/img/shop/dpick-shop-20261220-01-happyhwan.png",
+    "assets/img/dpick-shop-20261220-02.webp": "https://dpick.pages.dev/assets/img/shop/dpick-shop-20261220-02-zenu-coffee.png",
+    "assets/img/dpick-shop-20261220-03.webp": "https://dpick.pages.dev/assets/img/shop/dpick-shop-20261220-03-emart-tangerine.png",
+    "assets/img/dpick-shop-20261220-04-spam.webp": "https://dpick.pages.dev/assets/img/shop/dpick-shop-20261220-04-gmarket-spam.png",
+    "assets/img/dpick-shop-20261220-05.webp": "https://dpick.pages.dev/assets/img/shop/dpick-shop-20261220-05-vivre-cleaner.png",
+    "assets/img/dpick-shop-20261220-06.webp": "https://dpick.pages.dev/assets/img/shop/dpick-shop-20261220-06-gap-slipper.png",
+    "assets/img/dpick-shop-20261220-07.webp": "https://dpick.pages.dev/assets/img/shop/dpick-shop-20261220-07-hanam-jjukkumi.png",
+    "assets/img/dpick-shop-20261220-08.webp": "https://dpick.pages.dev/assets/img/shop/dpick-shop-20261220-08-vitaminc.png",
+    "assets/img/dpick-shop-20261220-09.webp": "https://dpick.pages.dev/assets/img/shop/dpick-shop-20261220-09-comet-roll.png",
+    "assets/img/dpick-shop-20261220-10.webp": "https://dpick.pages.dev/assets/img/shop/dpick-shop-20261220-10-airpods5.png",
+    "assets/img/dpick-shop-20261220-11.webp": "https://dpick.pages.dev/assets/img/shop/dpick-shop-20261220-11-iherb-goldc.png",
+    "assets/img/dpick-shop-20261220-12.webp": "https://dpick.pages.dev/assets/img/shop/dpick-shop-20261220-12-seoneulhan-dialogue.png",
+    "assets/img/dpick-original-20261220-pickle-invite.webp": "https://dpick.pages.dev/assets/img/articles/dpick-original-20261220-pickle-invite.png",
+    "assets/img/dpick-original-20261220-winter-car-care.webp": "https://dpick.pages.dev/assets/img/articles/dpick-original-20261220-winter-car-care.png",
+    "assets/img/dpick-original-20261220-year-end-checklist.webp": "https://dpick.pages.dev/assets/img/articles/dpick-original-20261220-year-end-checklist.png",
+    "assets/img/dpick-original-20261220-morning-brief.webp": "https://dpick.pages.dev/assets/img/articles/dpick-original-20261220-morning-brief.png",
+    "assets/img/dpick-travel-20261220-01a.webp": "https://dpick.pages.dev/assets/img/articles/dpick-travel-20261220-01a.png",
+    "assets/img/dpick-travel-20261220-01b.webp": "https://dpick.pages.dev/assets/img/articles/dpick-travel-20261220-01b.png",
+    "assets/img/dpick-travel-20261220-02a.webp": "https://dpick.pages.dev/assets/img/articles/dpick-travel-20261220-02a.png",
+    "assets/img/dpick-travel-20261220-02b.webp": "https://dpick.pages.dev/assets/img/articles/dpick-travel-20261220-02b.png",
+    "assets/img/dpick-travel-20261220-03a.webp": "https://dpick.pages.dev/assets/img/articles/dpick-travel-20261220-03a.png",
+    "assets/img/dpick-travel-20261220-03b.webp": "https://dpick.pages.dev/assets/img/articles/dpick-travel-20261220-03b.png",
+    "assets/img/dpick-travel-20261220-04a.webp": "https://dpick.pages.dev/assets/img/articles/dpick-travel-20261220-04a.png",
+    "assets/img/dpick-travel-20261220-04b.webp": "https://dpick.pages.dev/assets/img/articles/dpick-travel-20261220-04b.png",
+    "assets/img/dpick-travel-20261220-05a.webp": "https://dpick.pages.dev/assets/img/articles/dpick-travel-20261220-05a.png",
+    "assets/img/dpick-travel-20261220-05b.webp": "https://dpick.pages.dev/assets/img/articles/dpick-travel-20261220-05b.png",
+    "assets/img/dpick-ali-20261220-01.webp": "https://dpick.pages.dev/assets/img/shop/dpick-ali-20261220-01.webp",
+    "assets/img/dpick-ali-20261220-02.webp": "https://dpick.pages.dev/assets/img/shop/dpick-ali-20261220-02.webp",
+    "assets/img/dpick-ali-20261220-03.webp": "https://dpick.pages.dev/assets/img/shop/dpick-ali-20261220-03.webp",
+    "assets/img/dpick-ali-20261220-04.webp": "https://dpick.pages.dev/assets/img/shop/dpick-ali-20261220-04.webp",
+    "assets/img/dpick-ali-20261220-05.webp": "https://dpick.pages.dev/assets/img/shop/dpick-ali-20261220-05.webp"
+  },
+  "byArticleId": {
+    "dpick-issue-20261220-01": [
+      "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-issue-20261220-01.webp"
+    ],
+    "dpick-issue-20261220-02": [
+      "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-issue-20261220-02.webp"
+    ],
+    "dpick-shop-20261220-01-happyhwan": [
+      "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-shop-20261220-01.webp"
+    ],
+    "dpick-shop-20261220-02-zenu-coffee": [
+      "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-shop-20261220-02.webp"
+    ],
+    "dpick-shop-20261220-03-emart-tangerine": [
+      "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-shop-20261220-03.webp"
+    ],
+    "dpick-shop-20261220-04-gmarket-spam": [
+      "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-shop-20261220-04-spam.webp"
+    ],
+    "dpick-shop-20261220-05-vivre-cleaner": [
+      "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-shop-20261220-05.webp"
+    ],
+    "dpick-shop-20261220-06-gap-slipper": [
+      "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-shop-20261220-06.webp"
+    ],
+    "dpick-shop-20261220-07-hanam-jjukkumi": [
+      "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-shop-20261220-07.webp"
+    ],
+    "dpick-shop-20261220-08-vitaminc": [
+      "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-shop-20261220-08.webp"
+    ],
+    "dpick-shop-20261220-09-comet-roll": [
+      "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-shop-20261220-09.webp"
+    ],
+    "dpick-shop-20261220-10-airpods5": [
+      "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-shop-20261220-10.webp"
+    ],
+    "dpick-shop-20261220-11-iherb-goldc": [
+      "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-shop-20261220-11.webp"
+    ],
+    "dpick-shop-20261220-12-seoneulhan-dialogue": [
+      "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-shop-20261220-12.webp"
+    ],
+    "dpick-original-20261220-pickle-invite": [
+      "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-original-20261220-pickle-invite.webp"
+    ],
+    "dpick-original-20261220-winter-car-care": [
+      "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-original-20261220-winter-car-care.webp"
+    ],
+    "dpick-original-20261220-year-end-checklist": [
+      "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-original-20261220-year-end-checklist.webp"
+    ],
+    "dpick-original-20261220-morning-brief": [
+      "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-original-20261220-morning-brief.webp"
+    ],
+    "dpick-travel-20261220-01-tokyo-disney-winter": [
+      "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-travel-20261220-01a.webp",
+      "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-travel-20261220-01b.webp"
+    ],
+    "dpick-travel-20261220-02-osaka-amazing-pass": [
+      "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-travel-20261220-02a.webp",
+      "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-travel-20261220-02b.webp"
+    ],
+    "dpick-travel-20261220-03-bangkok-chaophraya-cruise": [
+      "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-travel-20261220-03a.webp",
+      "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-travel-20261220-03b.webp"
+    ],
+    "dpick-travel-20261220-04-taipei-101-maokong": [
+      "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-travel-20261220-04a.webp",
+      "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-travel-20261220-04b.webp"
+    ],
+    "dpick-travel-20261220-05-singapore-uss-night-safari": [
+      "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-travel-20261220-05a.webp",
+      "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-travel-20261220-05b.webp"
+    ],
+    "dpick-ali-20261220-01-baseus-45w-powerbank": [
+      "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-ali-20261220-01.webp"
+    ],
+    "dpick-ali-20261220-02-etenwolf-zephyr-s3-inflator": [
+      "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-ali-20261220-02.webp"
+    ],
+    "dpick-ali-20261220-03-baseus-bowie-mc2-air": [
+      "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-ali-20261220-03.webp"
+    ],
+    "dpick-ali-20261220-04-doco-high-speed-hairdryer": [
+      "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-ali-20261220-04.webp"
+    ],
+    "dpick-ali-20261220-05-timemore-basic3-coffee-scale": [
+      "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-ali-20261220-05.webp"
+    ]
+  },
+  "cdnChecks": {
+    "checkedAtKst": "2026-12-20 23:41 KST",
+    "http200": 33,
+    "note": "푸시 후 33개 cdnUrl(+교체 이미지)을 다시 GET해 200/바이트를 검증한다."
+  }
+}

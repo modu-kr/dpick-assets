@@ -1,0 +1,572 @@
+{
+  "schema": "dpick-patch/disclosure-alt-v1",
+  "generatedAt": "2026-12-20T14:41:06Z",
+  "generatedAtKst": "2026-12-20 23:41 KST",
+  "source": "https://dpick.pages.dev/data/articles.json",
+  "sourceMd5": "4fc6ca8ae4633fd6033fed6859d788f5",
+  "scope": "라이브 articles.json 28편 중 disclosure 누락 6편 보완 + 기존 28편 이미지 33장 전수 alt 문구",
+  "rules": {
+    "disclosureStyle": "공정위 확정형: \"제공받습니다\" / \"지급받습니다\" 로 단정. 조건부 표현(\"~받을 수 있습니다\", \"~될 수 있습니다\") 금지.",
+    "bannedConditionalPhrases": [
+      "제공받을 수",
+      "지급될 수",
+      "지급 받을 수",
+      "받을 수 있",
+      "있을 수 있",
+      "수 있으며"
+    ],
+    "altStyle": "기사 제목 복붙 금지. 실제 이미지 묘사(무엇이·어디에·어떤 분위기) 15~80자, 마침표 없이.",
+    "altKeying": "imageAlt 배열은 [image, ...images] 순서와 평행(1장 기사는 길이 1). imageMeta 는 라이브 경로와 이미지 이전 후 CDN 경로를 함께 담는다.",
+    "aiImageNote": "33장 모두 AI 연출 이미지. 교체 SPAM 이미지(shop-04)는 실제 패키지·구성과 다를 수 있다는 AI 연출 이미지 고지를 disclosure 또는 이미지 주변에 병기."
+  },
+  "disclosurePatches": [
+    {
+      "id": "dpick-issue-20261220-01",
+      "before": null,
+      "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "basis": "JSON disclosure 없음. 라이브 HTML에 쿠팡 파트너스 배너 iframe(trackingCode=AF0827620·subId=dpick-art-banner)와 하단 고지(p.cp-dyn-note)가 28/28 페이지에 렌더됨 → JSON에도 같은 확정형 쿠팡 파트너스 고지를 추가."
+    },
+    {
+      "id": "dpick-issue-20261220-02",
+      "before": null,
+      "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "basis": "JSON disclosure 없음. 라이브 HTML 쿠팡 파트너스 배너·하단 고지 렌더 확인 → 확정형 고지 추가."
+    },
+    {
+      "id": "dpick-original-20261220-pickle-invite",
+      "before": null,
+      "disclosure": "이 포스팅에는 피클(Pickle) 친구 초대 링크가 포함되어 있으며, 링크를 통해 친구가 가입을 마치면 초대한 사람과 가입한 사람 모두 전체 초기화 티켓을 지급받습니다. 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "basis": "actionLink.url 이 초대 보상 링크(https://pickle.com/i/FCN9P2HT3QDN, HTML rel=\"sponsored\")이고 친구가 초대 링크로 가입을 마치면 양쪽 모두 전체 초기화 티켓을 받는 경제적 이해관계가 있음. JSON disclosure 없음 → 초대 보상 사실을 확정형(\"지급받습니다\")으로 명시하고, 28/28 페이지에 붙는 쿠팡 파트너스 배너 고지도 함께 확정형으로 추가."
+    },
+    {
+      "id": "dpick-original-20261220-winter-car-care",
+      "before": null,
+      "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "basis": "JSON disclosure 없음. 라이브 HTML 쿠팡 파트너스 배너·하단 고지 렌더 확인 → 확정형 고지 추가."
+    },
+    {
+      "id": "dpick-original-20261220-year-end-checklist",
+      "before": null,
+      "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "basis": "JSON disclosure 없음. 라이브 HTML 쿠팡 파트너스 배너·하단 고지 렌더 확인 → 확정형 고지 추가."
+    },
+    {
+      "id": "dpick-original-20261220-morning-brief",
+      "before": null,
+      "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "basis": "JSON disclosure 없음. 라이브 HTML 쿠팡 파트너스 배너·하단 고지 렌더 확인 → 확정형 고지 추가."
+    }
+  ],
+  "altPatches": [
+    {
+      "id": "dpick-issue-20261220-01",
+      "imageAlt": [
+        "스마트폰으로 쇼핑 화면을 보는 손과 탁자 위 택배 상자·신용카드"
+      ],
+      "imageMeta": [
+        {
+          "livePath": "/assets/img/articles/dpick-issue-20261220-01.png",
+          "cdnPath": "assets/img/dpick-issue-20261220-01.webp",
+          "cdnUrl": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-issue-20261220-01.webp",
+          "alt": "스마트폰으로 쇼핑 화면을 보는 손과 탁자 위 택배 상자·신용카드"
+        }
+      ]
+    },
+    {
+      "id": "dpick-issue-20261220-02",
+      "imageAlt": [
+        "카페 창가에서 한 손으로 초경량 은색 노트북을 든 여성과 커피잔"
+      ],
+      "imageMeta": [
+        {
+          "livePath": "/assets/img/articles/dpick-issue-20261220-02.png",
+          "cdnPath": "assets/img/dpick-issue-20261220-02.webp",
+          "cdnUrl": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-issue-20261220-02.webp",
+          "alt": "카페 창가에서 한 손으로 초경량 은색 노트북을 든 여성과 커피잔"
+        }
+      ]
+    },
+    {
+      "id": "dpick-shop-20261220-01-happyhwan",
+      "imageAlt": [
+        "햇살 드는 주방 조리대 위의 물 한 잔, 파란색 박스와 스틱 2개, 레몬 꿀차"
+      ],
+      "imageMeta": [
+        {
+          "livePath": "/assets/img/shop/dpick-shop-20261220-01-happyhwan.png",
+          "cdnPath": "assets/img/dpick-shop-20261220-01.webp",
+          "cdnUrl": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-shop-20261220-01.webp",
+          "alt": "햇살 드는 주방 조리대 위의 물 한 잔, 파란색 박스와 스틱 2개, 레몬 꿀차"
+        }
+      ]
+    },
+    {
+      "id": "dpick-shop-20261220-02-zenu-coffee",
+      "imageAlt": [
+        "창가 나무 상 위의 거품 라테 한 잔과 검정·빨강 커피믹스 스틱, 원두"
+      ],
+      "imageMeta": [
+        {
+          "livePath": "/assets/img/shop/dpick-shop-20261220-02-zenu-coffee.png",
+          "cdnPath": "assets/img/dpick-shop-20261220-02.webp",
+          "cdnUrl": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-shop-20261220-02.webp",
+          "alt": "창가 나무 상 위의 거품 라테 한 잔과 검정·빨강 커피믹스 스틱, 원두"
+        }
+      ]
+    },
+    {
+      "id": "dpick-shop-20261220-03-emart-tangerine",
+      "imageAlt": [
+        "탁자 위에 놓인 귤 상자와 귤 바구니, 껍질 깐 감귤"
+      ],
+      "imageMeta": [
+        {
+          "livePath": "/assets/img/shop/dpick-shop-20261220-03-emart-tangerine.png",
+          "cdnPath": "assets/img/dpick-shop-20261220-03.webp",
+          "cdnUrl": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-shop-20261220-03.webp",
+          "alt": "탁자 위에 놓인 귤 상자와 귤 바구니, 껍질 깐 감귤"
+        }
+      ]
+    },
+    {
+      "id": "dpick-shop-20261220-04-gmarket-spam",
+      "imageAlt": [
+        "자연광 드는 나무 식탁 위, 열린 SPAM 캔과 슬라이스 햄·공깃밥·김치·계란후라이·크라프트 선물 상자"
+      ],
+      "imageMeta": [
+        {
+          "livePath": "/assets/img/shop/dpick-shop-20261220-04-gmarket-spam.png",
+          "cdnPath": "assets/img/dpick-shop-20261220-04-spam.webp",
+          "cdnUrl": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-shop-20261220-04-spam.webp",
+          "alt": "자연광 드는 나무 식탁 위, 열린 SPAM 캔과 슬라이스 햄·공깃밥·김치·계란후라이·크라프트 선물 상자"
+        }
+      ]
+    },
+    {
+      "id": "dpick-shop-20261220-05-vivre-cleaner",
+      "imageAlt": [
+        "햇살 드는 거실 원목 마루에 세워진 흰색 스틱형 무선청소기"
+      ],
+      "imageMeta": [
+        {
+          "livePath": "/assets/img/shop/dpick-shop-20261220-05-vivre-cleaner.png",
+          "cdnPath": "assets/img/dpick-shop-20261220-05.webp",
+          "cdnUrl": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-shop-20261220-05.webp",
+          "alt": "햇살 드는 거실 원목 마루에 세워진 흰색 스틱형 무선청소기"
+        }
+      ]
+    },
+    {
+      "id": "dpick-shop-20261220-06-gap-slipper",
+      "imageAlt": [
+        "크림색 니트 러그 위에 놓인 갈색 패딩 겨울 슬리퍼 한 켤레"
+      ],
+      "imageMeta": [
+        {
+          "livePath": "/assets/img/shop/dpick-shop-20261220-06-gap-slipper.png",
+          "cdnPath": "assets/img/dpick-shop-20261220-06.webp",
+          "cdnUrl": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-shop-20261220-06.webp",
+          "alt": "크림색 니트 러그 위에 놓인 갈색 패딩 겨울 슬리퍼 한 켤레"
+        }
+      ]
+    },
+    {
+      "id": "dpick-shop-20261220-07-hanam-jjukkumi",
+      "imageAlt": [
+        "검은 팬에 담긴 빨간 양념 쭈꾸미 볶음과 쌈채소·공깃밥"
+      ],
+      "imageMeta": [
+        {
+          "livePath": "/assets/img/shop/dpick-shop-20261220-07-hanam-jjukkumi.png",
+          "cdnPath": "assets/img/dpick-shop-20261220-07.webp",
+          "cdnUrl": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-shop-20261220-07.webp",
+          "alt": "검은 팬에 담긴 빨간 양념 쭈꾸미 볶음과 쌈채소·공깃밥"
+        }
+      ]
+    },
+    {
+      "id": "dpick-shop-20261220-08-vitaminc",
+      "imageAlt": [
+        "밝은 주방 조리대 위의 노란색 영양제 상자와 흰 정제, 물 한 잔, 오렌지 조각"
+      ],
+      "imageMeta": [
+        {
+          "livePath": "/assets/img/shop/dpick-shop-20261220-08-vitaminc.png",
+          "cdnPath": "assets/img/dpick-shop-20261220-08.webp",
+          "cdnUrl": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-shop-20261220-08.webp",
+          "alt": "밝은 주방 조리대 위의 노란색 영양제 상자와 흰 정제, 물 한 잔, 오렌지 조각"
+        }
+      ]
+    },
+    {
+      "id": "dpick-shop-20261220-09-comet-roll",
+      "imageAlt": [
+        "흰 타일 선반 위에 쌓아 둔 화장지 롤과 접은 수건, 작은 화분"
+      ],
+      "imageMeta": [
+        {
+          "livePath": "/assets/img/shop/dpick-shop-20261220-09-comet-roll.png",
+          "cdnPath": "assets/img/dpick-shop-20261220-09.webp",
+          "cdnUrl": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-shop-20261220-09.webp",
+          "alt": "흰 타일 선반 위에 쌓아 둔 화장지 롤과 접은 수건, 작은 화분"
+        }
+      ]
+    },
+    {
+      "id": "dpick-shop-20261220-10-airpods5",
+      "imageAlt": [
+        "빗방울 맺힌 창가 책상 위의 흰색 무선 이어폰과 충전 케이스, 아이스커피"
+      ],
+      "imageMeta": [
+        {
+          "livePath": "/assets/img/shop/dpick-shop-20261220-10-airpods5.png",
+          "cdnPath": "assets/img/dpick-shop-20261220-10.webp",
+          "cdnUrl": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-shop-20261220-10.webp",
+          "alt": "빗방울 맺힌 창가 책상 위의 흰색 무선 이어폰과 충전 케이스, 아이스커피"
+        }
+      ]
+    },
+    {
+      "id": "dpick-shop-20261220-11-iherb-goldc",
+      "imageAlt": [
+        "창가 나무 쟁반 위의 흰색 영양제 병과 아몬드 한 그릇, 차 한 잔, 알약"
+      ],
+      "imageMeta": [
+        {
+          "livePath": "/assets/img/shop/dpick-shop-20261220-11-iherb-goldc.png",
+          "cdnPath": "assets/img/dpick-shop-20261220-11.webp",
+          "cdnUrl": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-shop-20261220-11.webp",
+          "alt": "창가 나무 쟁반 위의 흰색 영양제 병과 아몬드 한 그릇, 차 한 잔, 알약"
+        }
+      ]
+    },
+    {
+      "id": "dpick-shop-20261220-12-seoneulhan-dialogue",
+      "imageAlt": [
+        "눈 내린 창가 곁의 파란 표지 책과 차 한 잔, 돋보기 안경, 담요가 덮인 남색 의자"
+      ],
+      "imageMeta": [
+        {
+          "livePath": "/assets/img/shop/dpick-shop-20261220-12-seoneulhan-dialogue.png",
+          "cdnPath": "assets/img/dpick-shop-20261220-12.webp",
+          "cdnUrl": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-shop-20261220-12.webp",
+          "alt": "눈 내린 창가 곁의 파란 표지 책과 차 한 잔, 돋보기 안경, 담요가 덮인 남색 의자"
+        }
+      ]
+    },
+    {
+      "id": "dpick-original-20261220-pickle-invite",
+      "imageAlt": [
+        "스마트폰의 채팅형 AI 비서 화면을 들여다보는 사람과 창가 책상의 커피잔"
+      ],
+      "imageMeta": [
+        {
+          "livePath": "/assets/img/articles/dpick-original-20261220-pickle-invite.png",
+          "cdnPath": "assets/img/dpick-original-20261220-pickle-invite.webp",
+          "cdnUrl": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-original-20261220-pickle-invite.webp",
+          "alt": "스마트폰의 채팅형 AI 비서 화면을 들여다보는 사람과 창가 책상의 커피잔"
+        }
+      ]
+    },
+    {
+      "id": "dpick-original-20261220-winter-car-care",
+      "imageAlt": [
+        "눈 덮인 주차장에서 회색 SUV의 열린 보닛을 살피는 남성과 점프스타터"
+      ],
+      "imageMeta": [
+        {
+          "livePath": "/assets/img/articles/dpick-original-20261220-winter-car-care.png",
+          "cdnPath": "assets/img/dpick-original-20261220-winter-car-care.webp",
+          "cdnUrl": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-original-20261220-winter-car-care.webp",
+          "alt": "눈 덮인 주차장에서 회색 SUV의 열린 보닛을 살피는 남성과 점프스타터"
+        }
+      ]
+    },
+    {
+      "id": "dpick-original-20261220-year-end-checklist",
+      "imageAlt": [
+        "원목 책상 위의 빈 탁상달력과 남색 다이어리, 만년필, 카드 두 장"
+      ],
+      "imageMeta": [
+        {
+          "livePath": "/assets/img/articles/dpick-original-20261220-year-end-checklist.png",
+          "cdnPath": "assets/img/dpick-original-20261220-year-end-checklist.webp",
+          "cdnUrl": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-original-20261220-year-end-checklist.webp",
+          "alt": "원목 책상 위의 빈 탁상달력과 남색 다이어리, 만년필, 카드 두 장"
+        }
+      ]
+    },
+    {
+      "id": "dpick-original-20261220-morning-brief",
+      "imageAlt": [
+        "창가 나무 탁자 위의 라테 한 잔과 격자 타일이 뜬 태블릿, 펜"
+      ],
+      "imageMeta": [
+        {
+          "livePath": "/assets/img/articles/dpick-original-20261220-morning-brief.png",
+          "cdnPath": "assets/img/dpick-original-20261220-morning-brief.webp",
+          "cdnUrl": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-original-20261220-morning-brief.webp",
+          "alt": "창가 나무 탁자 위의 라테 한 잔과 격자 타일이 뜬 태블릿, 펜"
+        }
+      ]
+    },
+    {
+      "id": "dpick-travel-20261220-01-tokyo-disney-winter",
+      "imageAlt": [
+        "황혼의 전망대 난간에 기대어 도심 야경을 바라보는 여성과 멀리 보이는 도쿄 타워",
+        "가로등이 켜진 물가 산책로와 유럽풍 건물, 뒤로 보이는 산"
+      ],
+      "imageMeta": [
+        {
+          "livePath": "/assets/img/articles/dpick-travel-20261220-01a.png",
+          "cdnPath": "assets/img/dpick-travel-20261220-01a.webp",
+          "cdnUrl": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-travel-20261220-01a.webp",
+          "alt": "황혼의 전망대 난간에 기대어 도심 야경을 바라보는 여성과 멀리 보이는 도쿄 타워"
+        },
+        {
+          "livePath": "/assets/img/articles/dpick-travel-20261220-01b.png",
+          "cdnPath": "assets/img/dpick-travel-20261220-01b.webp",
+          "cdnUrl": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-travel-20261220-01b.webp",
+          "alt": "가로등이 켜진 물가 산책로와 유럽풍 건물, 뒤로 보이는 산"
+        }
+      ]
+    },
+    {
+      "id": "dpick-travel-20261220-02-osaka-amazing-pass",
+      "imageAlt": [
+        "해 질 무렵 해자를 사이에 둔 오사카성 천수각과 돌담 산책로를 걷는 사람",
+        "밤하늘 아래 대형 창밖으로 펼쳐진 도시 야경을 내려다보는 사람"
+      ],
+      "imageMeta": [
+        {
+          "livePath": "/assets/img/articles/dpick-travel-20261220-02a.png",
+          "cdnPath": "assets/img/dpick-travel-20261220-02a.webp",
+          "cdnUrl": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-travel-20261220-02a.webp",
+          "alt": "해 질 무렵 해자를 사이에 둔 오사카성 천수각과 돌담 산책로를 걷는 사람"
+        },
+        {
+          "livePath": "/assets/img/articles/dpick-travel-20261220-02b.png",
+          "cdnPath": "assets/img/dpick-travel-20261220-02b.webp",
+          "cdnUrl": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-travel-20261220-02b.webp",
+          "alt": "밤하늘 아래 대형 창밖으로 펼쳐진 도시 야경을 내려다보는 사람"
+        }
+      ]
+    },
+    {
+      "id": "dpick-travel-20261220-03-bangkok-chaophraya-cruise",
+      "imageAlt": [
+        "노을 진 강 위를 지나는 불 켜진 디너 크루즈 보트와 강 건너 왓 아룬 사원",
+        "하얀 난초와 향초, 접은 타월, 마사지 스톤이 놓인 타이 스파 소품 테이블"
+      ],
+      "imageMeta": [
+        {
+          "livePath": "/assets/img/articles/dpick-travel-20261220-03a.png",
+          "cdnPath": "assets/img/dpick-travel-20261220-03a.webp",
+          "cdnUrl": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-travel-20261220-03a.webp",
+          "alt": "노을 진 강 위를 지나는 불 켜진 디너 크루즈 보트와 강 건너 왓 아룬 사원"
+        },
+        {
+          "livePath": "/assets/img/articles/dpick-travel-20261220-03b.png",
+          "cdnPath": "assets/img/dpick-travel-20261220-03b.webp",
+          "cdnUrl": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-travel-20261220-03b.webp",
+          "alt": "하얀 난초와 향초, 접은 타월, 마사지 스톤이 놓인 타이 스파 소품 테이블"
+        }
+      ]
+    },
+    {
+      "id": "dpick-travel-20261220-04-taipei-101-maokong",
+      "imageAlt": [
+        "초록 숲 너머 해 질 녘 도심과 구름 사이로 솟은 타이베이 101 빌딩",
+        "초록빛 계단식 차밭 위를 가로지르는 마오콩 곤돌라 케이블카"
+      ],
+      "imageMeta": [
+        {
+          "livePath": "/assets/img/articles/dpick-travel-20261220-04a.png",
+          "cdnPath": "assets/img/dpick-travel-20261220-04a.webp",
+          "cdnUrl": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-travel-20261220-04a.webp",
+          "alt": "초록 숲 너머 해 질 녘 도심과 구름 사이로 솟은 타이베이 101 빌딩"
+        },
+        {
+          "livePath": "/assets/img/articles/dpick-travel-20261220-04b.png",
+          "cdnPath": "assets/img/dpick-travel-20261220-04b.webp",
+          "cdnUrl": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-travel-20261220-04b.webp",
+          "alt": "초록빛 계단식 차밭 위를 가로지르는 마오콩 곤돌라 케이블카"
+        }
+      ]
+    },
+    {
+      "id": "dpick-travel-20261220-05-singapore-uss-night-safari",
+      "imageAlt": [
+        "해 질 무렵 마리나 베이 수면에 비친 마리나 베이 샌즈 호텔과 도심 스카이라인",
+        "어두운 열대 숲 오솔길에서 관람차 옆에 서 있는 말레이맥"
+      ],
+      "imageMeta": [
+        {
+          "livePath": "/assets/img/articles/dpick-travel-20261220-05a.png",
+          "cdnPath": "assets/img/dpick-travel-20261220-05a.webp",
+          "cdnUrl": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-travel-20261220-05a.webp",
+          "alt": "해 질 무렵 마리나 베이 수면에 비친 마리나 베이 샌즈 호텔과 도심 스카이라인"
+        },
+        {
+          "livePath": "/assets/img/articles/dpick-travel-20261220-05b.png",
+          "cdnPath": "assets/img/dpick-travel-20261220-05b.webp",
+          "cdnUrl": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-travel-20261220-05b.webp",
+          "alt": "어두운 열대 숲 오솔길에서 관람차 옆에 서 있는 말레이맥"
+        }
+      ]
+    },
+    {
+      "id": "dpick-ali-20261220-01-baseus-45w-powerbank",
+      "imageAlt": [
+        "카페 나무 테이블 위의 검은색 미니 보조배터리와 스마트폰, 커피 한 잔"
+      ],
+      "imageMeta": [
+        {
+          "livePath": "/assets/img/shop/dpick-ali-20261220-01.webp",
+          "cdnPath": "assets/img/dpick-ali-20261220-01.webp",
+          "cdnUrl": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-ali-20261220-01.webp",
+          "alt": "카페 나무 테이블 위의 검은색 미니 보조배터리와 스마트폰, 커피 한 잔"
+        }
+      ]
+    },
+    {
+      "id": "dpick-ali-20261220-02-etenwolf-zephyr-s3-inflator",
+      "imageAlt": [
+        "가을빛 아스팔트 위 자동차 타이어에 호스를 연결한 주황색 휴대용 공기압 충전기"
+      ],
+      "imageMeta": [
+        {
+          "livePath": "/assets/img/shop/dpick-ali-20261220-02.webp",
+          "cdnPath": "assets/img/dpick-ali-20261220-02.webp",
+          "cdnUrl": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-ali-20261220-02.webp",
+          "alt": "가을빛 아스팔트 위 자동차 타이어에 호스를 연결한 주황색 휴대용 공기압 충전기"
+        }
+      ]
+    },
+    {
+      "id": "dpick-ali-20261220-03-baseus-bowie-mc2-air",
+      "imageAlt": [
+        "흰 대리석 테이블 위의 검은색 오픈형 이어클립과 흰색 충전 케이스, 아이스커피"
+      ],
+      "imageMeta": [
+        {
+          "livePath": "/assets/img/shop/dpick-ali-20261220-03.webp",
+          "cdnPath": "assets/img/dpick-ali-20261220-03.webp",
+          "cdnUrl": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-ali-20261220-03.webp",
+          "alt": "흰 대리석 테이블 위의 검은색 오픈형 이어클립과 흰색 충전 케이스, 아이스커피"
+        }
+      ]
+    },
+    {
+      "id": "dpick-ali-20261220-04-doco-high-speed-hairdryer",
+      "imageAlt": [
+        "밝은 욕실에서 분홍색 원통형 고속 헤어드라이어를 손에 든 모습과 나무 빗"
+      ],
+      "imageMeta": [
+        {
+          "livePath": "/assets/img/shop/dpick-ali-20261220-04.webp",
+          "cdnPath": "assets/img/dpick-ali-20261220-04.webp",
+          "cdnUrl": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-ali-20261220-04.webp",
+          "alt": "밝은 욕실에서 분홍색 원통형 고속 헤어드라이어를 손에 든 모습과 나무 빗"
+        }
+      ]
+    },
+    {
+      "id": "dpick-ali-20261220-05-timemore-basic3-coffee-scale",
+      "imageAlt": [
+        "원목 주방 조리대에서 검은 디지털 커피 스케일 위 드리퍼에 물을 붓는 모습"
+      ],
+      "imageMeta": [
+        {
+          "livePath": "/assets/img/shop/dpick-ali-20261220-05.webp",
+          "cdnPath": "assets/img/dpick-ali-20261220-05.webp",
+          "cdnUrl": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-ali-20261220-05.webp",
+          "alt": "원목 주방 조리대에서 검은 디지털 커피 스케일 위 드리퍼에 물을 붓는 모습"
+        }
+      ]
+    }
+  ],
+  "altByLivePath": {
+    "/assets/img/articles/dpick-issue-20261220-01.png": "스마트폰으로 쇼핑 화면을 보는 손과 탁자 위 택배 상자·신용카드",
+    "/assets/img/articles/dpick-issue-20261220-02.png": "카페 창가에서 한 손으로 초경량 은색 노트북을 든 여성과 커피잔",
+    "/assets/img/shop/dpick-shop-20261220-01-happyhwan.png": "햇살 드는 주방 조리대 위의 물 한 잔, 파란색 박스와 스틱 2개, 레몬 꿀차",
+    "/assets/img/shop/dpick-shop-20261220-02-zenu-coffee.png": "창가 나무 상 위의 거품 라테 한 잔과 검정·빨강 커피믹스 스틱, 원두",
+    "/assets/img/shop/dpick-shop-20261220-03-emart-tangerine.png": "탁자 위에 놓인 귤 상자와 귤 바구니, 껍질 깐 감귤",
+    "/assets/img/shop/dpick-shop-20261220-04-gmarket-spam.png": "자연광 드는 나무 식탁 위, 열린 SPAM 캔과 슬라이스 햄·공깃밥·김치·계란후라이·크라프트 선물 상자",
+    "/assets/img/shop/dpick-shop-20261220-05-vivre-cleaner.png": "햇살 드는 거실 원목 마루에 세워진 흰색 스틱형 무선청소기",
+    "/assets/img/shop/dpick-shop-20261220-06-gap-slipper.png": "크림색 니트 러그 위에 놓인 갈색 패딩 겨울 슬리퍼 한 켤레",
+    "/assets/img/shop/dpick-shop-20261220-07-hanam-jjukkumi.png": "검은 팬에 담긴 빨간 양념 쭈꾸미 볶음과 쌈채소·공깃밥",
+    "/assets/img/shop/dpick-shop-20261220-08-vitaminc.png": "밝은 주방 조리대 위의 노란색 영양제 상자와 흰 정제, 물 한 잔, 오렌지 조각",
+    "/assets/img/shop/dpick-shop-20261220-09-comet-roll.png": "흰 타일 선반 위에 쌓아 둔 화장지 롤과 접은 수건, 작은 화분",
+    "/assets/img/shop/dpick-shop-20261220-10-airpods5.png": "빗방울 맺힌 창가 책상 위의 흰색 무선 이어폰과 충전 케이스, 아이스커피",
+    "/assets/img/shop/dpick-shop-20261220-11-iherb-goldc.png": "창가 나무 쟁반 위의 흰색 영양제 병과 아몬드 한 그릇, 차 한 잔, 알약",
+    "/assets/img/shop/dpick-shop-20261220-12-seoneulhan-dialogue.png": "눈 내린 창가 곁의 파란 표지 책과 차 한 잔, 돋보기 안경, 담요가 덮인 남색 의자",
+    "/assets/img/articles/dpick-original-20261220-pickle-invite.png": "스마트폰의 채팅형 AI 비서 화면을 들여다보는 사람과 창가 책상의 커피잔",
+    "/assets/img/articles/dpick-original-20261220-winter-car-care.png": "눈 덮인 주차장에서 회색 SUV의 열린 보닛을 살피는 남성과 점프스타터",
+    "/assets/img/articles/dpick-original-20261220-year-end-checklist.png": "원목 책상 위의 빈 탁상달력과 남색 다이어리, 만년필, 카드 두 장",
+    "/assets/img/articles/dpick-original-20261220-morning-brief.png": "창가 나무 탁자 위의 라테 한 잔과 격자 타일이 뜬 태블릿, 펜",
+    "/assets/img/articles/dpick-travel-20261220-01a.png": "황혼의 전망대 난간에 기대어 도심 야경을 바라보는 여성과 멀리 보이는 도쿄 타워",
+    "/assets/img/articles/dpick-travel-20261220-01b.png": "가로등이 켜진 물가 산책로와 유럽풍 건물, 뒤로 보이는 산",
+    "/assets/img/articles/dpick-travel-20261220-02a.png": "해 질 무렵 해자를 사이에 둔 오사카성 천수각과 돌담 산책로를 걷는 사람",
+    "/assets/img/articles/dpick-travel-20261220-02b.png": "밤하늘 아래 대형 창밖으로 펼쳐진 도시 야경을 내려다보는 사람",
+    "/assets/img/articles/dpick-travel-20261220-03a.png": "노을 진 강 위를 지나는 불 켜진 디너 크루즈 보트와 강 건너 왓 아룬 사원",
+    "/assets/img/articles/dpick-travel-20261220-03b.png": "하얀 난초와 향초, 접은 타월, 마사지 스톤이 놓인 타이 스파 소품 테이블",
+    "/assets/img/articles/dpick-travel-20261220-04a.png": "초록 숲 너머 해 질 녘 도심과 구름 사이로 솟은 타이베이 101 빌딩",
+    "/assets/img/articles/dpick-travel-20261220-04b.png": "초록빛 계단식 차밭 위를 가로지르는 마오콩 곤돌라 케이블카",
+    "/assets/img/articles/dpick-travel-20261220-05a.png": "해 질 무렵 마리나 베이 수면에 비친 마리나 베이 샌즈 호텔과 도심 스카이라인",
+    "/assets/img/articles/dpick-travel-20261220-05b.png": "어두운 열대 숲 오솔길에서 관람차 옆에 서 있는 말레이맥",
+    "/assets/img/shop/dpick-ali-20261220-01.webp": "카페 나무 테이블 위의 검은색 미니 보조배터리와 스마트폰, 커피 한 잔",
+    "/assets/img/shop/dpick-ali-20261220-02.webp": "가을빛 아스팔트 위 자동차 타이어에 호스를 연결한 주황색 휴대용 공기압 충전기",
+    "/assets/img/shop/dpick-ali-20261220-03.webp": "흰 대리석 테이블 위의 검은색 오픈형 이어클립과 흰색 충전 케이스, 아이스커피",
+    "/assets/img/shop/dpick-ali-20261220-04.webp": "밝은 욕실에서 분홍색 원통형 고속 헤어드라이어를 손에 든 모습과 나무 빗",
+    "/assets/img/shop/dpick-ali-20261220-05.webp": "원목 주방 조리대에서 검은 디지털 커피 스케일 위 드리퍼에 물을 붓는 모습"
+  },
+  "altByCdnPath": {
+    "assets/img/dpick-issue-20261220-01.webp": "스마트폰으로 쇼핑 화면을 보는 손과 탁자 위 택배 상자·신용카드",
+    "assets/img/dpick-issue-20261220-02.webp": "카페 창가에서 한 손으로 초경량 은색 노트북을 든 여성과 커피잔",
+    "assets/img/dpick-shop-20261220-01.webp": "햇살 드는 주방 조리대 위의 물 한 잔, 파란색 박스와 스틱 2개, 레몬 꿀차",
+    "assets/img/dpick-shop-20261220-02.webp": "창가 나무 상 위의 거품 라테 한 잔과 검정·빨강 커피믹스 스틱, 원두",
+    "assets/img/dpick-shop-20261220-03.webp": "탁자 위에 놓인 귤 상자와 귤 바구니, 껍질 깐 감귤",
+    "assets/img/dpick-shop-20261220-04-spam.webp": "자연광 드는 나무 식탁 위, 열린 SPAM 캔과 슬라이스 햄·공깃밥·김치·계란후라이·크라프트 선물 상자",
+    "assets/img/dpick-shop-20261220-05.webp": "햇살 드는 거실 원목 마루에 세워진 흰색 스틱형 무선청소기",
+    "assets/img/dpick-shop-20261220-06.webp": "크림색 니트 러그 위에 놓인 갈색 패딩 겨울 슬리퍼 한 켤레",
+    "assets/img/dpick-shop-20261220-07.webp": "검은 팬에 담긴 빨간 양념 쭈꾸미 볶음과 쌈채소·공깃밥",
+    "assets/img/dpick-shop-20261220-08.webp": "밝은 주방 조리대 위의 노란색 영양제 상자와 흰 정제, 물 한 잔, 오렌지 조각",
+    "assets/img/dpick-shop-20261220-09.webp": "흰 타일 선반 위에 쌓아 둔 화장지 롤과 접은 수건, 작은 화분",
+    "assets/img/dpick-shop-20261220-10.webp": "빗방울 맺힌 창가 책상 위의 흰색 무선 이어폰과 충전 케이스, 아이스커피",
+    "assets/img/dpick-shop-20261220-11.webp": "창가 나무 쟁반 위의 흰색 영양제 병과 아몬드 한 그릇, 차 한 잔, 알약",
+    "assets/img/dpick-shop-20261220-12.webp": "눈 내린 창가 곁의 파란 표지 책과 차 한 잔, 돋보기 안경, 담요가 덮인 남색 의자",
+    "assets/img/dpick-original-20261220-pickle-invite.webp": "스마트폰의 채팅형 AI 비서 화면을 들여다보는 사람과 창가 책상의 커피잔",
+    "assets/img/dpick-original-20261220-winter-car-care.webp": "눈 덮인 주차장에서 회색 SUV의 열린 보닛을 살피는 남성과 점프스타터",
+    "assets/img/dpick-original-20261220-year-end-checklist.webp": "원목 책상 위의 빈 탁상달력과 남색 다이어리, 만년필, 카드 두 장",
+    "assets/img/dpick-original-20261220-morning-brief.webp": "창가 나무 탁자 위의 라테 한 잔과 격자 타일이 뜬 태블릿, 펜",
+    "assets/img/dpick-travel-20261220-01a.webp": "황혼의 전망대 난간에 기대어 도심 야경을 바라보는 여성과 멀리 보이는 도쿄 타워",
+    "assets/img/dpick-travel-20261220-01b.webp": "가로등이 켜진 물가 산책로와 유럽풍 건물, 뒤로 보이는 산",
+    "assets/img/dpick-travel-20261220-02a.webp": "해 질 무렵 해자를 사이에 둔 오사카성 천수각과 돌담 산책로를 걷는 사람",
+    "assets/img/dpick-travel-20261220-02b.webp": "밤하늘 아래 대형 창밖으로 펼쳐진 도시 야경을 내려다보는 사람",
+    "assets/img/dpick-travel-20261220-03a.webp": "노을 진 강 위를 지나는 불 켜진 디너 크루즈 보트와 강 건너 왓 아룬 사원",
+    "assets/img/dpick-travel-20261220-03b.webp": "하얀 난초와 향초, 접은 타월, 마사지 스톤이 놓인 타이 스파 소품 테이블",
+    "assets/img/dpick-travel-20261220-04a.webp": "초록 숲 너머 해 질 녘 도심과 구름 사이로 솟은 타이베이 101 빌딩",
+    "assets/img/dpick-travel-20261220-04b.webp": "초록빛 계단식 차밭 위를 가로지르는 마오콩 곤돌라 케이블카",
+    "assets/img/dpick-travel-20261220-05a.webp": "해 질 무렵 마리나 베이 수면에 비친 마리나 베이 샌즈 호텔과 도심 스카이라인",
+    "assets/img/dpick-travel-20261220-05b.webp": "어두운 열대 숲 오솔길에서 관람차 옆에 서 있는 말레이맥",
+    "assets/img/dpick-ali-20261220-01.webp": "카페 나무 테이블 위의 검은색 미니 보조배터리와 스마트폰, 커피 한 잔",
+    "assets/img/dpick-ali-20261220-02.webp": "가을빛 아스팔트 위 자동차 타이어에 호스를 연결한 주황색 휴대용 공기압 충전기",
+    "assets/img/dpick-ali-20261220-03.webp": "흰 대리석 테이블 위의 검은색 오픈형 이어클립과 흰색 충전 케이스, 아이스커피",
+    "assets/img/dpick-ali-20261220-04.webp": "밝은 욕실에서 분홍색 원통형 고속 헤어드라이어를 손에 든 모습과 나무 빗",
+    "assets/img/dpick-ali-20261220-05.webp": "원목 주방 조리대에서 검은 디지털 커피 스케일 위 드리퍼에 물을 붓는 모습"
+  },
+  "spamImageDisclosureAddendum": {
+    "articleId": "dpick-shop-20261220-04-gmarket-spam",
+    "recommendedDisclosure": "이 포스팅은 제휴마케팅이 포함된 광고로 커미션을 지급 받습니다. (G마켓 · 링크프라이스 제휴) 본 이미지는 이해를 돕기 위한 AI 연출 이미지이며 실제 상품의 패키지·구성과 다를 수 있습니다.",
+    "note": "shop-04 기존 disclosure 뒤에 AI 연출 이미지 고지 한 문장을 덧붙이는 선택 패치(선택 적용). 이미지 교체(SPAM 캔)와 함께 노출하면 오인 여지를 줄인다."
+  },
+  "checks": {
+    "disclosurePatched": 6,
+    "disclosureConditionalCount": 0,
+    "altPatchedArticles": 28,
+    "altPatchedImages": 33,
+    "altEqualsTitleCount": 0,
+    "uniqueAlts": 33
+  }
+}

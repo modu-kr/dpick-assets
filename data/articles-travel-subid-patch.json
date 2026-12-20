@@ -1,0 +1,666 @@
+{
+  "schema": "dpick-patch/travel-subid-v1",
+  "generatedAt": "2026-12-20T14:41:06Z",
+  "generatedAtKst": "2026-12-20 23:41 KST",
+  "source": "https://dpick.pages.dev/data/articles.json",
+  "sourceMd5": "4fc6ca8ae4633fd6033fed6859d788f5",
+  "scope": {
+    "included": "여행 1탄 5편 (도쿄·오사카·방콕·타이베이·싱가포르) + 공통 규칙",
+    "excluded": "여행 2탄 5편 — 다른 에이전트가 v2 패치로 수정 중이므로 충돌 방지를 위해 제외 (동일 규칙을 공통 규칙에 적어 두었으니 2탄 패치와 값이 같으면 그대로 적용 가능)",
+    "fields": [
+      "actionLink.url",
+      "actionLink.subUrl",
+      "stayCta.url"
+    ]
+  },
+  "rules": {
+    "subIdPattern": "dpick-art-travel-{merchant}-{nn}-{lang}",
+    "maxSubIdLength": 40,
+    "langs": [
+      "ko",
+      "th",
+      "en"
+    ],
+    "removeValues": [
+      "pool"
+    ],
+    "merchants": {
+      "klook": {
+        "label": "Klook",
+        "param": "aff_label1",
+        "placement": "art-travel-activity",
+        "localeMap": {
+          "ko": "ko",
+          "th": "th",
+          "en": "en-US"
+        },
+        "note": "k_site 경로 로케일: ko/th/en-US"
+      },
+      "tiqets": {
+        "label": "Tiqets (via Travelpayouts tp.media)",
+        "param": "sub_id",
+        "placement": "art-travel-activity",
+        "localeMap": {
+          "ko": "ko",
+          "th": "en",
+          "en": "en"
+        },
+        "note": "Tiqets 는 th 로케일이 없어(/th/ 301 → /en/) th 는 en 폴백"
+      },
+      "esim": {
+        "label": "Airalo eSIM (via Travelpayouts tp.media)",
+        "param": "sub_id",
+        "placement": "art-travel-esim",
+        "localeMap": {
+          "ko": "en",
+          "th": "en",
+          "en": "en"
+        },
+        "note": "상품 URL 은 영어 슬러그 유지, sub_id 만 언어·기사별 고유화"
+      },
+      "agoda": {
+        "label": "Agoda (partner search)",
+        "param": "tag",
+        "placement": "art-travel-agoda",
+        "localeMap": {
+          "ko": "ko-kr",
+          "th": "th-th",
+          "en": "en-us"
+        },
+        "urlTemplate": "https://www.agoda.com/{locale}/partners/partnersearch.aspx?city={cityId}&cid=1729890&tag=dpick-art-travel-agoda-{nn}-{lang}&los=2&rooms=1&adults=2"
+      },
+      "trip": {
+        "label": "Trip.com (여행 2탄 전용, 참고)",
+        "param": "trip_sub1",
+        "placement": "art-travel-activity",
+        "pattern": "dpick-art-travel-trip-{nn}-{lang}",
+        "note": "2탄 v2 패치에서 trip_sub1=dpick-art-travel-trip-04-ko 로 이미 반영됨"
+      }
+    },
+    "keepParams": {
+      "klook": [
+        "aid=148742",
+        "_currency=USD"
+      ],
+      "tp.media": [
+        "campaign_id",
+        "marker=824226",
+        "p",
+        "trs=619165",
+        "u"
+      ],
+      "agoda": [
+        "city",
+        "cid=1729890",
+        "los=2",
+        "rooms=1",
+        "adults=2"
+      ]
+    },
+    "agodaDeepLinkPolicy": "동일 아고다 URL 5편(1탄)·5편(2탄)을 도시 ID 딥링크 + 로케일(ko-kr/th-th/en-us)로 분리하고 tag 에 기사·언어별 subId 를 넣는다. linkprice click.php 래퍼는 도시 딥링크를 버리고 홈으로 착지하므로 아고다 직접 파트너 검색 URL 을 사용한다(2026-12-20 실측·배치2 v2 와 동일).",
+    "applyNote": "이 패치는 각 change.after(ko) 를 해당 field 에 덮어쓰고, 언어별 페이지에는 afterByLang[lang] 을 사용한다. newFields 의 메타(partner/merchant/placement/subId 등)는 선택 적용이며 analytics.js 의 제휴사 분류에 필요하다."
+  },
+  "agodaCityIds": {
+    "batch1": {
+      "01": {
+        "city": "도쿄",
+        "cityId": 5085,
+        "verified": "https://www.agoda.com/ko-kr/search?city=5085 → 200, cityName \"도쿄 / 동경\""
+      },
+      "02": {
+        "city": "오사카",
+        "cityId": 9590,
+        "verified": "https://www.agoda.com/ko-kr/search?city=9590 → 200, cityName \"오사카\""
+      },
+      "03": {
+        "city": "방콕",
+        "cityId": 9395,
+        "verified": "https://www.agoda.com/ko-kr/search?city=9395 → 200, cityName \"방콕\""
+      },
+      "04": {
+        "city": "타이베이",
+        "cityId": 4951,
+        "verified": "https://www.agoda.com/ko-kr/search?city=4951 → 200, cityName \"타이베이\""
+      },
+      "05": {
+        "city": "싱가포르",
+        "cityId": 4064,
+        "verified": "https://www.agoda.com/ko-kr/search?city=4064 → 200, cityName \"싱가포르\""
+      }
+    },
+    "localeSampleChecks": [
+      "https://www.agoda.com/th-th/search?city=9395 → 200, cityName \"กรุงเทพ\"",
+      "https://www.agoda.com/en-us/search?city=5085 → 200, cityName \"Tokyo\""
+    ]
+  },
+  "articles": [
+    {
+      "nn": "01",
+      "id": "dpick-travel-20261220-01-tokyo-disney-winter",
+      "city": {
+        "ko": "도쿄",
+        "en": "Tokyo",
+        "agodaCityId": 5085
+      },
+      "changes": [
+        {
+          "field": "actionLink.url",
+          "merchant": "klook",
+          "partner": "klook",
+          "placement": "art-travel-activity",
+          "subIdParam": "aff_label1",
+          "before": "https://affiliate.klook.com/redirect?aid=148742&_currency=USD&k_site=https%3A%2F%2Fwww.klook.com%2Fko%2Factivity%2F695-tokyo-disney-resort-1-day-pass-tokyo&aff_label1=pool",
+          "after": "https://affiliate.klook.com/redirect?aid=148742&_currency=USD&k_site=https%3A%2F%2Fwww.klook.com%2Fko%2Factivity%2F695-tokyo-disney-resort-1-day-pass-tokyo&aff_label1=dpick-art-travel-klook-01-ko",
+          "afterByLang": {
+            "ko": "https://affiliate.klook.com/redirect?aid=148742&_currency=USD&k_site=https%3A%2F%2Fwww.klook.com%2Fko%2Factivity%2F695-tokyo-disney-resort-1-day-pass-tokyo&aff_label1=dpick-art-travel-klook-01-ko",
+            "th": "https://affiliate.klook.com/redirect?aid=148742&_currency=USD&k_site=https%3A%2F%2Fwww.klook.com%2Fth%2Factivity%2F695-tokyo-disney-resort-1-day-pass-tokyo&aff_label1=dpick-art-travel-klook-01-th",
+            "en": "https://affiliate.klook.com/redirect?aid=148742&_currency=USD&k_site=https%3A%2F%2Fwww.klook.com%2Fen-US%2Factivity%2F695-tokyo-disney-resort-1-day-pass-tokyo&aff_label1=dpick-art-travel-klook-01-en"
+          },
+          "subId": "dpick-art-travel-klook-01-ko",
+          "subIdTemplate": "dpick-art-travel-klook-01-{lang}",
+          "localeMap": {
+            "ko": "ko",
+            "th": "th",
+            "en": "en-US"
+          },
+          "note": "k_site 의 /ko/ 경로를 언어별 로케일(ko/th/en-US)로 분기하고 aff_label1=pool 을 제거"
+        },
+        {
+          "field": "actionLink.subUrl",
+          "merchant": "esim",
+          "merchantLabel": "Airalo (eSIM)",
+          "partner": "airalo",
+          "placement": "art-travel-esim",
+          "subIdParam": "sub_id",
+          "before": "https://tp.media/r?campaign_id=541&marker=824226&p=8310&sub_id=pool&trs=619165&u=https%3A%2F%2Fwww.airalo.com%2Fjapan-esim%2Fmoshi-moshi-7days-10gb%3Fcurrency%3DUSD",
+          "after": "https://tp.media/r?campaign_id=541&marker=824226&p=8310&sub_id=dpick-art-travel-esim-01-ko&trs=619165&u=https%3A%2F%2Fwww.airalo.com%2Fjapan-esim%2Fmoshi-moshi-7days-10gb%3Fcurrency%3DUSD",
+          "afterByLang": {
+            "ko": "https://tp.media/r?campaign_id=541&marker=824226&p=8310&sub_id=dpick-art-travel-esim-01-ko&trs=619165&u=https%3A%2F%2Fwww.airalo.com%2Fjapan-esim%2Fmoshi-moshi-7days-10gb%3Fcurrency%3DUSD",
+            "th": "https://tp.media/r?campaign_id=541&marker=824226&p=8310&sub_id=dpick-art-travel-esim-01-th&trs=619165&u=https%3A%2F%2Fwww.airalo.com%2Fjapan-esim%2Fmoshi-moshi-7days-10gb%3Fcurrency%3DUSD",
+            "en": "https://tp.media/r?campaign_id=541&marker=824226&p=8310&sub_id=dpick-art-travel-esim-01-en&trs=619165&u=https%3A%2F%2Fwww.airalo.com%2Fjapan-esim%2Fmoshi-moshi-7days-10gb%3Fcurrency%3DUSD"
+          },
+          "subId": "dpick-art-travel-esim-01-ko",
+          "subIdTemplate": "dpick-art-travel-esim-01-{lang}",
+          "localeMap": {
+            "ko": "en",
+            "th": "en",
+            "en": "en"
+          },
+          "note": "Airalo 상품 URL 은 글로벌 영어 슬러그라 경로는 유지하고 sub_id 만 기사·언어별로 고유화한다."
+        },
+        {
+          "field": "stayCta.url",
+          "merchant": "agoda",
+          "partner": "agoda",
+          "placement": "art-travel-agoda",
+          "subIdParam": "tag",
+          "before": "https://click.linkprice.com/click.php?m=agoda&a=A100712538&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.agoda.com%2Fko-kr%2Fpartners%2Fpartnersearch.aspx",
+          "after": "https://www.agoda.com/ko-kr/partners/partnersearch.aspx?city=5085&cid=1729890&tag=dpick-art-travel-agoda-01-ko&los=2&rooms=1&adults=2",
+          "afterByLang": {
+            "ko": "https://www.agoda.com/ko-kr/partners/partnersearch.aspx?city=5085&cid=1729890&tag=dpick-art-travel-agoda-01-ko&los=2&rooms=1&adults=2",
+            "th": "https://www.agoda.com/th-th/partners/partnersearch.aspx?city=5085&cid=1729890&tag=dpick-art-travel-agoda-01-th&los=2&rooms=1&adults=2",
+            "en": "https://www.agoda.com/en-us/partners/partnersearch.aspx?city=5085&cid=1729890&tag=dpick-art-travel-agoda-01-en&los=2&rooms=1&adults=2"
+          },
+          "subId": "dpick-art-travel-agoda-01-ko",
+          "subIdTemplate": "dpick-art-travel-agoda-01-{lang}",
+          "localeMap": {
+            "ko": "ko-kr",
+            "th": "th-th",
+            "en": "en-us"
+          },
+          "city": {
+            "ko": "도쿄",
+            "en": "Tokyo",
+            "agodaCityId": 5085
+          },
+          "urlTemplate": "https://www.agoda.com/{locale}/partners/partnersearch.aspx?city=5085&cid=1729890&tag=dpick-art-travel-agoda-01-{lang}&los=2&rooms=1&adults=2",
+          "note": "기존 5편 완전 동일 URL(linkprice click.php?tu=agoda.com/ko-kr/partners/partnersearch.aspx)을 도시 ID(city) + 언어별 로케일(ko-kr/th-th/en-us) + 기사별 tag 로 분리. linkprice 래퍼는 아고다 딥링크를 버리고 홈으로 착지하여(2026-12-20 실측, 배치2 v2 와 동일 판단) 아고다 직접 파트너 검색 URL 을 사용한다."
+        }
+      ],
+      "newFields": {
+        "actionLink.partner": "klook",
+        "actionLink.merchant": "klook",
+        "actionLink.placement": "art-travel-activity",
+        "actionLink.subPartner": "airalo",
+        "actionLink.subMerchant": "airalo",
+        "actionLink.subPlacement": "art-travel-esim",
+        "actionLink.subId": "dpick-art-travel-klook-01-ko",
+        "actionLink.subSubId": "dpick-art-travel-esim-01-ko",
+        "stayCta.subId": "dpick-art-travel-agoda-01-ko",
+        "stayCta.city": "도쿄",
+        "stayCta.agodaCityId": 5085,
+        "stayCta.locale": "ko-kr",
+        "stayCta.urlTemplate": "https://www.agoda.com/{locale}/partners/partnersearch.aspx?city=5085&cid=1729890&tag=dpick-art-travel-agoda-01-{lang}&los=2&rooms=1&adults=2",
+        "stayCta.locales": {
+          "ko": "ko-kr",
+          "th": "th-th",
+          "en": "en-us"
+        }
+      }
+    },
+    {
+      "nn": "02",
+      "id": "dpick-travel-20261220-02-osaka-amazing-pass",
+      "city": {
+        "ko": "오사카",
+        "en": "Osaka",
+        "agodaCityId": 9590
+      },
+      "changes": [
+        {
+          "field": "actionLink.url",
+          "merchant": "klook",
+          "partner": "klook",
+          "placement": "art-travel-activity",
+          "subIdParam": "aff_label1",
+          "before": "https://affiliate.klook.com/redirect?aid=148742&_currency=USD&k_site=https%3A%2F%2Fwww.klook.com%2Fko%2Factivity%2F82312-amazing-pass-osaka&aff_label1=pool",
+          "after": "https://affiliate.klook.com/redirect?aid=148742&_currency=USD&k_site=https%3A%2F%2Fwww.klook.com%2Fko%2Factivity%2F82312-amazing-pass-osaka&aff_label1=dpick-art-travel-klook-02-ko",
+          "afterByLang": {
+            "ko": "https://affiliate.klook.com/redirect?aid=148742&_currency=USD&k_site=https%3A%2F%2Fwww.klook.com%2Fko%2Factivity%2F82312-amazing-pass-osaka&aff_label1=dpick-art-travel-klook-02-ko",
+            "th": "https://affiliate.klook.com/redirect?aid=148742&_currency=USD&k_site=https%3A%2F%2Fwww.klook.com%2Fth%2Factivity%2F82312-amazing-pass-osaka&aff_label1=dpick-art-travel-klook-02-th",
+            "en": "https://affiliate.klook.com/redirect?aid=148742&_currency=USD&k_site=https%3A%2F%2Fwww.klook.com%2Fen-US%2Factivity%2F82312-amazing-pass-osaka&aff_label1=dpick-art-travel-klook-02-en"
+          },
+          "subId": "dpick-art-travel-klook-02-ko",
+          "subIdTemplate": "dpick-art-travel-klook-02-{lang}",
+          "localeMap": {
+            "ko": "ko",
+            "th": "th",
+            "en": "en-US"
+          },
+          "note": "k_site 의 /ko/ 경로를 언어별 로케일(ko/th/en-US)로 분기하고 aff_label1=pool 을 제거"
+        },
+        {
+          "field": "actionLink.subUrl",
+          "merchant": "esim",
+          "merchantLabel": "Airalo (eSIM)",
+          "partner": "airalo",
+          "placement": "art-travel-esim",
+          "subIdParam": "sub_id",
+          "before": "https://tp.media/r?campaign_id=541&marker=824226&p=8310&sub_id=pool&trs=619165&u=https%3A%2F%2Fwww.airalo.com%2Fjapan-esim%2Fmoshi-moshi-7days-3gb%3Fcurrency%3DUSD",
+          "after": "https://tp.media/r?campaign_id=541&marker=824226&p=8310&sub_id=dpick-art-travel-esim-02-ko&trs=619165&u=https%3A%2F%2Fwww.airalo.com%2Fjapan-esim%2Fmoshi-moshi-7days-3gb%3Fcurrency%3DUSD",
+          "afterByLang": {
+            "ko": "https://tp.media/r?campaign_id=541&marker=824226&p=8310&sub_id=dpick-art-travel-esim-02-ko&trs=619165&u=https%3A%2F%2Fwww.airalo.com%2Fjapan-esim%2Fmoshi-moshi-7days-3gb%3Fcurrency%3DUSD",
+            "th": "https://tp.media/r?campaign_id=541&marker=824226&p=8310&sub_id=dpick-art-travel-esim-02-th&trs=619165&u=https%3A%2F%2Fwww.airalo.com%2Fjapan-esim%2Fmoshi-moshi-7days-3gb%3Fcurrency%3DUSD",
+            "en": "https://tp.media/r?campaign_id=541&marker=824226&p=8310&sub_id=dpick-art-travel-esim-02-en&trs=619165&u=https%3A%2F%2Fwww.airalo.com%2Fjapan-esim%2Fmoshi-moshi-7days-3gb%3Fcurrency%3DUSD"
+          },
+          "subId": "dpick-art-travel-esim-02-ko",
+          "subIdTemplate": "dpick-art-travel-esim-02-{lang}",
+          "localeMap": {
+            "ko": "en",
+            "th": "en",
+            "en": "en"
+          },
+          "note": "Airalo 상품 URL 은 글로벌 영어 슬러그라 경로는 유지하고 sub_id 만 기사·언어별로 고유화한다."
+        },
+        {
+          "field": "stayCta.url",
+          "merchant": "agoda",
+          "partner": "agoda",
+          "placement": "art-travel-agoda",
+          "subIdParam": "tag",
+          "before": "https://click.linkprice.com/click.php?m=agoda&a=A100712538&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.agoda.com%2Fko-kr%2Fpartners%2Fpartnersearch.aspx",
+          "after": "https://www.agoda.com/ko-kr/partners/partnersearch.aspx?city=9590&cid=1729890&tag=dpick-art-travel-agoda-02-ko&los=2&rooms=1&adults=2",
+          "afterByLang": {
+            "ko": "https://www.agoda.com/ko-kr/partners/partnersearch.aspx?city=9590&cid=1729890&tag=dpick-art-travel-agoda-02-ko&los=2&rooms=1&adults=2",
+            "th": "https://www.agoda.com/th-th/partners/partnersearch.aspx?city=9590&cid=1729890&tag=dpick-art-travel-agoda-02-th&los=2&rooms=1&adults=2",
+            "en": "https://www.agoda.com/en-us/partners/partnersearch.aspx?city=9590&cid=1729890&tag=dpick-art-travel-agoda-02-en&los=2&rooms=1&adults=2"
+          },
+          "subId": "dpick-art-travel-agoda-02-ko",
+          "subIdTemplate": "dpick-art-travel-agoda-02-{lang}",
+          "localeMap": {
+            "ko": "ko-kr",
+            "th": "th-th",
+            "en": "en-us"
+          },
+          "city": {
+            "ko": "오사카",
+            "en": "Osaka",
+            "agodaCityId": 9590
+          },
+          "urlTemplate": "https://www.agoda.com/{locale}/partners/partnersearch.aspx?city=9590&cid=1729890&tag=dpick-art-travel-agoda-02-{lang}&los=2&rooms=1&adults=2",
+          "note": "기존 5편 완전 동일 URL(linkprice click.php?tu=agoda.com/ko-kr/partners/partnersearch.aspx)을 도시 ID(city) + 언어별 로케일(ko-kr/th-th/en-us) + 기사별 tag 로 분리. linkprice 래퍼는 아고다 딥링크를 버리고 홈으로 착지하여(2026-12-20 실측, 배치2 v2 와 동일 판단) 아고다 직접 파트너 검색 URL 을 사용한다."
+        }
+      ],
+      "newFields": {
+        "actionLink.partner": "klook",
+        "actionLink.merchant": "klook",
+        "actionLink.placement": "art-travel-activity",
+        "actionLink.subPartner": "airalo",
+        "actionLink.subMerchant": "airalo",
+        "actionLink.subPlacement": "art-travel-esim",
+        "actionLink.subId": "dpick-art-travel-klook-02-ko",
+        "actionLink.subSubId": "dpick-art-travel-esim-02-ko",
+        "stayCta.subId": "dpick-art-travel-agoda-02-ko",
+        "stayCta.city": "오사카",
+        "stayCta.agodaCityId": 9590,
+        "stayCta.locale": "ko-kr",
+        "stayCta.urlTemplate": "https://www.agoda.com/{locale}/partners/partnersearch.aspx?city=9590&cid=1729890&tag=dpick-art-travel-agoda-02-{lang}&los=2&rooms=1&adults=2",
+        "stayCta.locales": {
+          "ko": "ko-kr",
+          "th": "th-th",
+          "en": "en-us"
+        }
+      }
+    },
+    {
+      "nn": "03",
+      "id": "dpick-travel-20261220-03-bangkok-chaophraya-cruise",
+      "city": {
+        "ko": "방콕",
+        "en": "Bangkok",
+        "agodaCityId": 9395
+      },
+      "changes": [
+        {
+          "field": "actionLink.url",
+          "merchant": "klook",
+          "partner": "klook",
+          "placement": "art-travel-activity",
+          "subIdParam": "aff_label1",
+          "before": "https://affiliate.klook.com/redirect?aid=148742&_currency=USD&k_site=https%3A%2F%2Fwww.klook.com%2Fko%2Factivity%2F88680-upper-deck-seat-chao-phraya-princess-cruise-bangkok&aff_label1=pool",
+          "after": "https://affiliate.klook.com/redirect?aid=148742&_currency=USD&k_site=https%3A%2F%2Fwww.klook.com%2Fko%2Factivity%2F88680-upper-deck-seat-chao-phraya-princess-cruise-bangkok&aff_label1=dpick-art-travel-klook-03-ko",
+          "afterByLang": {
+            "ko": "https://affiliate.klook.com/redirect?aid=148742&_currency=USD&k_site=https%3A%2F%2Fwww.klook.com%2Fko%2Factivity%2F88680-upper-deck-seat-chao-phraya-princess-cruise-bangkok&aff_label1=dpick-art-travel-klook-03-ko",
+            "th": "https://affiliate.klook.com/redirect?aid=148742&_currency=USD&k_site=https%3A%2F%2Fwww.klook.com%2Fth%2Factivity%2F88680-upper-deck-seat-chao-phraya-princess-cruise-bangkok&aff_label1=dpick-art-travel-klook-03-th",
+            "en": "https://affiliate.klook.com/redirect?aid=148742&_currency=USD&k_site=https%3A%2F%2Fwww.klook.com%2Fen-US%2Factivity%2F88680-upper-deck-seat-chao-phraya-princess-cruise-bangkok&aff_label1=dpick-art-travel-klook-03-en"
+          },
+          "subId": "dpick-art-travel-klook-03-ko",
+          "subIdTemplate": "dpick-art-travel-klook-03-{lang}",
+          "localeMap": {
+            "ko": "ko",
+            "th": "th",
+            "en": "en-US"
+          },
+          "note": "k_site 의 /ko/ 경로를 언어별 로케일(ko/th/en-US)로 분기하고 aff_label1=pool 을 제거"
+        },
+        {
+          "field": "actionLink.subUrl",
+          "merchant": "esim",
+          "merchantLabel": "Airalo (eSIM)",
+          "partner": "airalo",
+          "placement": "art-travel-esim",
+          "subIdParam": "sub_id",
+          "before": "https://tp.media/r?campaign_id=541&marker=824226&p=8310&sub_id=pool&trs=619165&u=https%3A%2F%2Fwww.airalo.com%2Fthailand-esim%2Fmaew-in-7days-5gb%3Fcurrency%3DUSD",
+          "after": "https://tp.media/r?campaign_id=541&marker=824226&p=8310&sub_id=dpick-art-travel-esim-03-ko&trs=619165&u=https%3A%2F%2Fwww.airalo.com%2Fthailand-esim%2Fmaew-in-7days-5gb%3Fcurrency%3DUSD",
+          "afterByLang": {
+            "ko": "https://tp.media/r?campaign_id=541&marker=824226&p=8310&sub_id=dpick-art-travel-esim-03-ko&trs=619165&u=https%3A%2F%2Fwww.airalo.com%2Fthailand-esim%2Fmaew-in-7days-5gb%3Fcurrency%3DUSD",
+            "th": "https://tp.media/r?campaign_id=541&marker=824226&p=8310&sub_id=dpick-art-travel-esim-03-th&trs=619165&u=https%3A%2F%2Fwww.airalo.com%2Fthailand-esim%2Fmaew-in-7days-5gb%3Fcurrency%3DUSD",
+            "en": "https://tp.media/r?campaign_id=541&marker=824226&p=8310&sub_id=dpick-art-travel-esim-03-en&trs=619165&u=https%3A%2F%2Fwww.airalo.com%2Fthailand-esim%2Fmaew-in-7days-5gb%3Fcurrency%3DUSD"
+          },
+          "subId": "dpick-art-travel-esim-03-ko",
+          "subIdTemplate": "dpick-art-travel-esim-03-{lang}",
+          "localeMap": {
+            "ko": "en",
+            "th": "en",
+            "en": "en"
+          },
+          "note": "Airalo 상품 URL 은 글로벌 영어 슬러그라 경로는 유지하고 sub_id 만 기사·언어별로 고유화한다."
+        },
+        {
+          "field": "stayCta.url",
+          "merchant": "agoda",
+          "partner": "agoda",
+          "placement": "art-travel-agoda",
+          "subIdParam": "tag",
+          "before": "https://click.linkprice.com/click.php?m=agoda&a=A100712538&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.agoda.com%2Fko-kr%2Fpartners%2Fpartnersearch.aspx",
+          "after": "https://www.agoda.com/ko-kr/partners/partnersearch.aspx?city=9395&cid=1729890&tag=dpick-art-travel-agoda-03-ko&los=2&rooms=1&adults=2",
+          "afterByLang": {
+            "ko": "https://www.agoda.com/ko-kr/partners/partnersearch.aspx?city=9395&cid=1729890&tag=dpick-art-travel-agoda-03-ko&los=2&rooms=1&adults=2",
+            "th": "https://www.agoda.com/th-th/partners/partnersearch.aspx?city=9395&cid=1729890&tag=dpick-art-travel-agoda-03-th&los=2&rooms=1&adults=2",
+            "en": "https://www.agoda.com/en-us/partners/partnersearch.aspx?city=9395&cid=1729890&tag=dpick-art-travel-agoda-03-en&los=2&rooms=1&adults=2"
+          },
+          "subId": "dpick-art-travel-agoda-03-ko",
+          "subIdTemplate": "dpick-art-travel-agoda-03-{lang}",
+          "localeMap": {
+            "ko": "ko-kr",
+            "th": "th-th",
+            "en": "en-us"
+          },
+          "city": {
+            "ko": "방콕",
+            "en": "Bangkok",
+            "agodaCityId": 9395
+          },
+          "urlTemplate": "https://www.agoda.com/{locale}/partners/partnersearch.aspx?city=9395&cid=1729890&tag=dpick-art-travel-agoda-03-{lang}&los=2&rooms=1&adults=2",
+          "note": "기존 5편 완전 동일 URL(linkprice click.php?tu=agoda.com/ko-kr/partners/partnersearch.aspx)을 도시 ID(city) + 언어별 로케일(ko-kr/th-th/en-us) + 기사별 tag 로 분리. linkprice 래퍼는 아고다 딥링크를 버리고 홈으로 착지하여(2026-12-20 실측, 배치2 v2 와 동일 판단) 아고다 직접 파트너 검색 URL 을 사용한다."
+        }
+      ],
+      "newFields": {
+        "actionLink.partner": "klook",
+        "actionLink.merchant": "klook",
+        "actionLink.placement": "art-travel-activity",
+        "actionLink.subPartner": "airalo",
+        "actionLink.subMerchant": "airalo",
+        "actionLink.subPlacement": "art-travel-esim",
+        "actionLink.subId": "dpick-art-travel-klook-03-ko",
+        "actionLink.subSubId": "dpick-art-travel-esim-03-ko",
+        "stayCta.subId": "dpick-art-travel-agoda-03-ko",
+        "stayCta.city": "방콕",
+        "stayCta.agodaCityId": 9395,
+        "stayCta.locale": "ko-kr",
+        "stayCta.urlTemplate": "https://www.agoda.com/{locale}/partners/partnersearch.aspx?city=9395&cid=1729890&tag=dpick-art-travel-agoda-03-{lang}&los=2&rooms=1&adults=2",
+        "stayCta.locales": {
+          "ko": "ko-kr",
+          "th": "th-th",
+          "en": "en-us"
+        }
+      }
+    },
+    {
+      "nn": "04",
+      "id": "dpick-travel-20261220-04-taipei-101-maokong",
+      "city": {
+        "ko": "타이베이",
+        "en": "Taipei",
+        "agodaCityId": 4951
+      },
+      "changes": [
+        {
+          "field": "actionLink.url",
+          "merchant": "tiqets",
+          "partner": "tiqets",
+          "placement": "art-travel-activity",
+          "subIdParam": "sub_id",
+          "before": "https://tp.media/r?campaign_id=89&marker=824226&p=2074&sub_id=pool&trs=619165&u=https%3A%2F%2Fwww.tiqets.com%2Fko%2Ftaipei-attractions-c79181%2Ftickets-for-taipei-101-observatory-p977510%2F",
+          "after": "https://tp.media/r?campaign_id=89&marker=824226&p=2074&sub_id=dpick-art-travel-tiqets-04-ko&trs=619165&u=https%3A%2F%2Fwww.tiqets.com%2Fko%2Ftaipei-attractions-c79181%2Ftickets-for-taipei-101-observatory-p977510%2F",
+          "afterByLang": {
+            "ko": "https://tp.media/r?campaign_id=89&marker=824226&p=2074&sub_id=dpick-art-travel-tiqets-04-ko&trs=619165&u=https%3A%2F%2Fwww.tiqets.com%2Fko%2Ftaipei-attractions-c79181%2Ftickets-for-taipei-101-observatory-p977510%2F",
+            "th": "https://tp.media/r?campaign_id=89&marker=824226&p=2074&sub_id=dpick-art-travel-tiqets-04-th&trs=619165&u=https%3A%2F%2Fwww.tiqets.com%2Fen%2Ftaipei-attractions-c79181%2Ftickets-for-taipei-101-observatory-p977510%2F",
+            "en": "https://tp.media/r?campaign_id=89&marker=824226&p=2074&sub_id=dpick-art-travel-tiqets-04-en&trs=619165&u=https%3A%2F%2Fwww.tiqets.com%2Fen%2Ftaipei-attractions-c79181%2Ftickets-for-taipei-101-observatory-p977510%2F"
+          },
+          "subId": "dpick-art-travel-tiqets-04-ko",
+          "subIdTemplate": "dpick-art-travel-tiqets-04-{lang}",
+          "localeMap": {
+            "ko": "ko",
+            "th": "en",
+            "en": "en"
+          },
+          "note": "Tiqets 는 /th/ 가 301 → /en/ 로 넘어가므로 th 는 /en/ 폴백을 사용. sub_id=pool 제거."
+        },
+        {
+          "field": "actionLink.subUrl",
+          "merchant": "esim",
+          "merchantLabel": "Airalo (eSIM)",
+          "partner": "airalo",
+          "placement": "art-travel-esim",
+          "subIdParam": "sub_id",
+          "before": "https://tp.media/r?campaign_id=541&marker=824226&p=8310&sub_id=pool&trs=619165&u=https%3A%2F%2Fwww.airalo.com%2Ftaiwan-esim%2Fxie-xie-7days-5gb%3Fcurrency%3DUSD",
+          "after": "https://tp.media/r?campaign_id=541&marker=824226&p=8310&sub_id=dpick-art-travel-esim-04-ko&trs=619165&u=https%3A%2F%2Fwww.airalo.com%2Ftaiwan-esim%2Fxie-xie-7days-5gb%3Fcurrency%3DUSD",
+          "afterByLang": {
+            "ko": "https://tp.media/r?campaign_id=541&marker=824226&p=8310&sub_id=dpick-art-travel-esim-04-ko&trs=619165&u=https%3A%2F%2Fwww.airalo.com%2Ftaiwan-esim%2Fxie-xie-7days-5gb%3Fcurrency%3DUSD",
+            "th": "https://tp.media/r?campaign_id=541&marker=824226&p=8310&sub_id=dpick-art-travel-esim-04-th&trs=619165&u=https%3A%2F%2Fwww.airalo.com%2Ftaiwan-esim%2Fxie-xie-7days-5gb%3Fcurrency%3DUSD",
+            "en": "https://tp.media/r?campaign_id=541&marker=824226&p=8310&sub_id=dpick-art-travel-esim-04-en&trs=619165&u=https%3A%2F%2Fwww.airalo.com%2Ftaiwan-esim%2Fxie-xie-7days-5gb%3Fcurrency%3DUSD"
+          },
+          "subId": "dpick-art-travel-esim-04-ko",
+          "subIdTemplate": "dpick-art-travel-esim-04-{lang}",
+          "localeMap": {
+            "ko": "en",
+            "th": "en",
+            "en": "en"
+          },
+          "note": "Airalo 상품 URL 은 글로벌 영어 슬러그라 경로는 유지하고 sub_id 만 기사·언어별로 고유화한다."
+        },
+        {
+          "field": "stayCta.url",
+          "merchant": "agoda",
+          "partner": "agoda",
+          "placement": "art-travel-agoda",
+          "subIdParam": "tag",
+          "before": "https://click.linkprice.com/click.php?m=agoda&a=A100712538&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.agoda.com%2Fko-kr%2Fpartners%2Fpartnersearch.aspx",
+          "after": "https://www.agoda.com/ko-kr/partners/partnersearch.aspx?city=4951&cid=1729890&tag=dpick-art-travel-agoda-04-ko&los=2&rooms=1&adults=2",
+          "afterByLang": {
+            "ko": "https://www.agoda.com/ko-kr/partners/partnersearch.aspx?city=4951&cid=1729890&tag=dpick-art-travel-agoda-04-ko&los=2&rooms=1&adults=2",
+            "th": "https://www.agoda.com/th-th/partners/partnersearch.aspx?city=4951&cid=1729890&tag=dpick-art-travel-agoda-04-th&los=2&rooms=1&adults=2",
+            "en": "https://www.agoda.com/en-us/partners/partnersearch.aspx?city=4951&cid=1729890&tag=dpick-art-travel-agoda-04-en&los=2&rooms=1&adults=2"
+          },
+          "subId": "dpick-art-travel-agoda-04-ko",
+          "subIdTemplate": "dpick-art-travel-agoda-04-{lang}",
+          "localeMap": {
+            "ko": "ko-kr",
+            "th": "th-th",
+            "en": "en-us"
+          },
+          "city": {
+            "ko": "타이베이",
+            "en": "Taipei",
+            "agodaCityId": 4951
+          },
+          "urlTemplate": "https://www.agoda.com/{locale}/partners/partnersearch.aspx?city=4951&cid=1729890&tag=dpick-art-travel-agoda-04-{lang}&los=2&rooms=1&adults=2",
+          "note": "기존 5편 완전 동일 URL(linkprice click.php?tu=agoda.com/ko-kr/partners/partnersearch.aspx)을 도시 ID(city) + 언어별 로케일(ko-kr/th-th/en-us) + 기사별 tag 로 분리. linkprice 래퍼는 아고다 딥링크를 버리고 홈으로 착지하여(2026-12-20 실측, 배치2 v2 와 동일 판단) 아고다 직접 파트너 검색 URL 을 사용한다."
+        }
+      ],
+      "newFields": {
+        "actionLink.partner": "tiqets",
+        "actionLink.merchant": "tiqets",
+        "actionLink.placement": "art-travel-activity",
+        "actionLink.subPartner": "airalo",
+        "actionLink.subMerchant": "airalo",
+        "actionLink.subPlacement": "art-travel-esim",
+        "actionLink.subId": "dpick-art-travel-tiqets-04-ko",
+        "actionLink.subSubId": "dpick-art-travel-esim-04-ko",
+        "stayCta.subId": "dpick-art-travel-agoda-04-ko",
+        "stayCta.city": "타이베이",
+        "stayCta.agodaCityId": 4951,
+        "stayCta.locale": "ko-kr",
+        "stayCta.urlTemplate": "https://www.agoda.com/{locale}/partners/partnersearch.aspx?city=4951&cid=1729890&tag=dpick-art-travel-agoda-04-{lang}&los=2&rooms=1&adults=2",
+        "stayCta.locales": {
+          "ko": "ko-kr",
+          "th": "th-th",
+          "en": "en-us"
+        }
+      }
+    },
+    {
+      "nn": "05",
+      "id": "dpick-travel-20261220-05-singapore-uss-night-safari",
+      "city": {
+        "ko": "싱가포르",
+        "en": "Singapore",
+        "agodaCityId": 4064
+      },
+      "changes": [
+        {
+          "field": "actionLink.url",
+          "merchant": "tiqets",
+          "partner": "tiqets",
+          "placement": "art-travel-activity",
+          "subIdParam": "sub_id",
+          "before": "https://tp.media/r?campaign_id=89&marker=824226&p=2074&sub_id=pool&trs=619165&u=https%3A%2F%2Fwww.tiqets.com%2Fko%2Funiversal-studios-singapore-tickets-l146309%2F",
+          "after": "https://tp.media/r?campaign_id=89&marker=824226&p=2074&sub_id=dpick-art-travel-tiqets-05-ko&trs=619165&u=https%3A%2F%2Fwww.tiqets.com%2Fko%2Funiversal-studios-singapore-tickets-l146309%2F",
+          "afterByLang": {
+            "ko": "https://tp.media/r?campaign_id=89&marker=824226&p=2074&sub_id=dpick-art-travel-tiqets-05-ko&trs=619165&u=https%3A%2F%2Fwww.tiqets.com%2Fko%2Funiversal-studios-singapore-tickets-l146309%2F",
+            "th": "https://tp.media/r?campaign_id=89&marker=824226&p=2074&sub_id=dpick-art-travel-tiqets-05-th&trs=619165&u=https%3A%2F%2Fwww.tiqets.com%2Fen%2Funiversal-studios-singapore-tickets-l146309%2F",
+            "en": "https://tp.media/r?campaign_id=89&marker=824226&p=2074&sub_id=dpick-art-travel-tiqets-05-en&trs=619165&u=https%3A%2F%2Fwww.tiqets.com%2Fen%2Funiversal-studios-singapore-tickets-l146309%2F"
+          },
+          "subId": "dpick-art-travel-tiqets-05-ko",
+          "subIdTemplate": "dpick-art-travel-tiqets-05-{lang}",
+          "localeMap": {
+            "ko": "ko",
+            "th": "en",
+            "en": "en"
+          },
+          "note": "Tiqets 는 /th/ 가 301 → /en/ 로 넘어가므로 th 는 /en/ 폴백을 사용. sub_id=pool 제거."
+        },
+        {
+          "field": "actionLink.subUrl",
+          "merchant": "esim",
+          "merchantLabel": "Airalo (eSIM)",
+          "partner": "airalo",
+          "placement": "art-travel-esim",
+          "subIdParam": "sub_id",
+          "before": "https://tp.media/r?campaign_id=541&marker=824226&p=8310&sub_id=pool&trs=619165&u=https%3A%2F%2Fwww.airalo.com%2Fsingapore-esim%2Fconnect-lah-in-7days-10gb%3Fcurrency%3DUSD",
+          "after": "https://tp.media/r?campaign_id=541&marker=824226&p=8310&sub_id=dpick-art-travel-esim-05-ko&trs=619165&u=https%3A%2F%2Fwww.airalo.com%2Fsingapore-esim%2Fconnect-lah-in-7days-10gb%3Fcurrency%3DUSD",
+          "afterByLang": {
+            "ko": "https://tp.media/r?campaign_id=541&marker=824226&p=8310&sub_id=dpick-art-travel-esim-05-ko&trs=619165&u=https%3A%2F%2Fwww.airalo.com%2Fsingapore-esim%2Fconnect-lah-in-7days-10gb%3Fcurrency%3DUSD",
+            "th": "https://tp.media/r?campaign_id=541&marker=824226&p=8310&sub_id=dpick-art-travel-esim-05-th&trs=619165&u=https%3A%2F%2Fwww.airalo.com%2Fsingapore-esim%2Fconnect-lah-in-7days-10gb%3Fcurrency%3DUSD",
+            "en": "https://tp.media/r?campaign_id=541&marker=824226&p=8310&sub_id=dpick-art-travel-esim-05-en&trs=619165&u=https%3A%2F%2Fwww.airalo.com%2Fsingapore-esim%2Fconnect-lah-in-7days-10gb%3Fcurrency%3DUSD"
+          },
+          "subId": "dpick-art-travel-esim-05-ko",
+          "subIdTemplate": "dpick-art-travel-esim-05-{lang}",
+          "localeMap": {
+            "ko": "en",
+            "th": "en",
+            "en": "en"
+          },
+          "note": "Airalo 상품 URL 은 글로벌 영어 슬러그라 경로는 유지하고 sub_id 만 기사·언어별로 고유화한다."
+        },
+        {
+          "field": "stayCta.url",
+          "merchant": "agoda",
+          "partner": "agoda",
+          "placement": "art-travel-agoda",
+          "subIdParam": "tag",
+          "before": "https://click.linkprice.com/click.php?m=agoda&a=A100712538&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.agoda.com%2Fko-kr%2Fpartners%2Fpartnersearch.aspx",
+          "after": "https://www.agoda.com/ko-kr/partners/partnersearch.aspx?city=4064&cid=1729890&tag=dpick-art-travel-agoda-05-ko&los=2&rooms=1&adults=2",
+          "afterByLang": {
+            "ko": "https://www.agoda.com/ko-kr/partners/partnersearch.aspx?city=4064&cid=1729890&tag=dpick-art-travel-agoda-05-ko&los=2&rooms=1&adults=2",
+            "th": "https://www.agoda.com/th-th/partners/partnersearch.aspx?city=4064&cid=1729890&tag=dpick-art-travel-agoda-05-th&los=2&rooms=1&adults=2",
+            "en": "https://www.agoda.com/en-us/partners/partnersearch.aspx?city=4064&cid=1729890&tag=dpick-art-travel-agoda-05-en&los=2&rooms=1&adults=2"
+          },
+          "subId": "dpick-art-travel-agoda-05-ko",
+          "subIdTemplate": "dpick-art-travel-agoda-05-{lang}",
+          "localeMap": {
+            "ko": "ko-kr",
+            "th": "th-th",
+            "en": "en-us"
+          },
+          "city": {
+            "ko": "싱가포르",
+            "en": "Singapore",
+            "agodaCityId": 4064
+          },
+          "urlTemplate": "https://www.agoda.com/{locale}/partners/partnersearch.aspx?city=4064&cid=1729890&tag=dpick-art-travel-agoda-05-{lang}&los=2&rooms=1&adults=2",
+          "note": "기존 5편 완전 동일 URL(linkprice click.php?tu=agoda.com/ko-kr/partners/partnersearch.aspx)을 도시 ID(city) + 언어별 로케일(ko-kr/th-th/en-us) + 기사별 tag 로 분리. linkprice 래퍼는 아고다 딥링크를 버리고 홈으로 착지하여(2026-12-20 실측, 배치2 v2 와 동일 판단) 아고다 직접 파트너 검색 URL 을 사용한다."
+        }
+      ],
+      "newFields": {
+        "actionLink.partner": "tiqets",
+        "actionLink.merchant": "tiqets",
+        "actionLink.placement": "art-travel-activity",
+        "actionLink.subPartner": "airalo",
+        "actionLink.subMerchant": "airalo",
+        "actionLink.subPlacement": "art-travel-esim",
+        "actionLink.subId": "dpick-art-travel-tiqets-05-ko",
+        "actionLink.subSubId": "dpick-art-travel-esim-05-ko",
+        "stayCta.subId": "dpick-art-travel-agoda-05-ko",
+        "stayCta.city": "싱가포르",
+        "stayCta.agodaCityId": 4064,
+        "stayCta.locale": "ko-kr",
+        "stayCta.urlTemplate": "https://www.agoda.com/{locale}/partners/partnersearch.aspx?city=4064&cid=1729890&tag=dpick-art-travel-agoda-05-{lang}&los=2&rooms=1&adults=2",
+        "stayCta.locales": {
+          "ko": "ko-kr",
+          "th": "th-th",
+          "en": "en-us"
+        }
+      }
+    }
+  ],
+  "checks": {
+    "articlesPatched": 5,
+    "changesCount": 15,
+    "poolOccurrencesAfter": 0,
+    "uniqueKoSubIds": 15,
+    "uniqueAgodaUrls": 15,
+    "allSubIdsWithin40Chars": true
+  }
+}
