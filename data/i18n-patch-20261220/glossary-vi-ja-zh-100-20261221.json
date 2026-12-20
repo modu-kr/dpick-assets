@@ -1,0 +1,990 @@
+{
+  "schema": "dpick-glossary/v1",
+  "kind": "glossary-i18n",
+  "version": "2026-12-21.1",
+  "generatedAt": "2026-12-20T15:55:00Z",
+  "generatedAtKst": "2026-12-21 00:55 KST",
+  "asOfDate": "2026-12-21",
+  "site": "https://dpick.pages.dev",
+  "source": "una (@una78) 추가 과제 10 — 다국어 확장 용어집 핵심 100단어 (VI/JA/ZH)",
+  "purpose": "DPick 다국어 확장(베트남어·일본어·중국어 간체)용 핵심 100단어 고정 용어집. 금융·세금·부동산·여행 4개 분야 25단어씩, 용어별 오역·혼동 주의(doNotConfuseNote) 포함.",
+  "baseReference": "data/i18n-patch-20261220/glossary-for-api-tr.json",
+  "count": 100,
+  "languages": [
+    "vi",
+    "ja",
+    "zh"
+  ],
+  "categories": [
+    {
+      "key": "finance",
+      "label_ko": "금융",
+      "label_vi": "Tài chính",
+      "label_ja": "金融",
+      "label_zh": "金融",
+      "count": 25
+    },
+    {
+      "key": "tax",
+      "label_ko": "세금",
+      "label_vi": "Thuế",
+      "label_ja": "税金",
+      "label_zh": "税务",
+      "count": 25
+    },
+    {
+      "key": "real_estate",
+      "label_ko": "부동산",
+      "label_vi": "Bất động sản",
+      "label_ja": "不動産",
+      "label_zh": "房地产",
+      "count": 25
+    },
+    {
+      "key": "travel",
+      "label_ko": "여행",
+      "label_vi": "Du lịch",
+      "label_ja": "旅行",
+      "label_zh": "旅行",
+      "count": 25
+    }
+  ],
+  "categoryKeyMap": {
+    "금융": "finance",
+    "세금": "tax",
+    "부동산": "real_estate",
+    "여행": "travel"
+  },
+  "rules": [
+    "고유명사·브랜드·제도명(DPick, ISA, eSIM, K-ETA, 전세(jeonse) 등)은 표의 표기를 그대로 쓴다.",
+    "통화 단위 '원'은 베트남어 'won', 일본어 'ウォン', 중국어 '韩元'으로만 쓴다. 'đồng/VND', '円/元/人民币'로 바꾸지 않는다.",
+    "금액의 자릿수를 바꾸지 않는다. 200만원 = 2.000.000 won(vi) / 200万ウォン(ja) / 200万韩元(zh), 2,000만원 = 20.000.000 won / 2,000万ウォン / 2,000万韩元, 12억원 = 1.200.000.000 won / 12億ウォン / 12亿韩元.",
+    "연도는 원문의 그레고리력 연도를 그대로 쓴다. '2026'을 '2569'(불력), '令和8', '丙午' 등으로 바꾸지 않는다.",
+    "한국 고유 제도(전세, 확정일자, 대항력, 우선변제권, 전입신고, 주택청약 등)는 음차+짧은 설명으로 옮기고 현지 제도명으로 임의 치환하지 않는다. (예: 전세→普通租赁 금지)",
+    "소득공제와 세액공제, 예금과 적금, 전세와 월세, 취득세와 재산세, 단일세율과 누진세율을 섞지 않는다. 표의 doNotConfuseNote를 우선한다.",
+    "수식 기호 보호: '× ÷ − → ^ %p ≤ ㎡'가 든 문자열은 번역기가 변형하지 않게 원문을 유지하거나 후처리를 적용한다.",
+    "중국어는 간체(simplified)로 쓴다. 번체·병음 병기 금지(제도명 첫 등장의 괄호 설명 제외).",
+    "일본어 금융·부동산 용어는 ローン(소비자 대출)·融資(금융기관 대출), 預金(예금)·積立預金(적금), マンション(아파트), 登記事項証明書(등기부등본)로 통일한다.",
+    "베트남어 금융·부동산 용어는 'jeonse (thuê nhà đặt cọc lớn)'처럼 한국 제도명을 첫 등장에만 풀어 쓴다.",
+    "금액·퍼센트·수량을 새로 만들거나 반올림하지 않는다. 원문에 없는 수치를 보충하지 않는다."
+  ],
+  "languageNotes": {
+    "vi": "KRW는 'won'(소문자, 숫자 뒤). VND 단위 'đồng'으로 바꾸지 않는다. 한국 제도명은 첫 등장에만 괄호 설명.",
+    "ja": "KRW는 'ウォン'. 한국 고유 제도는 가타카나 음차+괄호 설명. 소비자 대출은 ローン, 은행 대출은 融資.",
+    "zh": "KRW는 '韩元'. 간체 전용. 한국 고유 제도는 음차+괄호 설명(예: 全租房（Jeonse）)."
+  },
+  "keep_original_terms": {
+    "DPick": "DPick",
+    "ISA": "ISA",
+    "eSIM": "eSIM",
+    "USIM": "USIM",
+    "SIM": "SIM",
+    "VAT": "VAT",
+    "K-ETA": "K-ETA",
+    "HUG": "HUG",
+    "MVNO": "MVNO",
+    "SWIFT": "SWIFT"
+  },
+  "terms": [
+    {
+      "id": "FIN-01",
+      "term_ko": "예금",
+      "category": "금융",
+      "vi": "tiền gửi",
+      "ja": "預金",
+      "zh": "存款",
+      "doNotConfuseNote": "목돈을 맡기는 예금. 적금(매월 납입)과 구분하고, 중국어 存款은 예금, 零存整取·定期储蓄은 적금 쪽이다."
+    },
+    {
+      "id": "FIN-02",
+      "term_ko": "적금",
+      "category": "금융",
+      "vi": "tiết kiệm gửi góp",
+      "ja": "積立預金",
+      "zh": "零存整取",
+      "doNotConfuseNote": "매월 일정액을 납입하는 적금. 일본어 定期預金·중국어 定期存款은 예금이므로 섞지 않는다."
+    },
+    {
+      "id": "FIN-03",
+      "term_ko": "이자",
+      "category": "금융",
+      "vi": "tiền lãi",
+      "ja": "利息",
+      "zh": "利息",
+      "doNotConfuseNote": "원금에 붙는 이자. 금리(金利/利率)와 구분해 '이자율'로 바꿔 쓰지 않는다."
+    },
+    {
+      "id": "FIN-04",
+      "term_ko": "원금",
+      "category": "금융",
+      "vi": "tiền gốc",
+      "ja": "元本",
+      "zh": "本金",
+      "doNotConfuseNote": "이자의 기준이 되는 원금. 금융 문맥의 일본어는 元本으로 통일한다(元金은 구어적)."
+    },
+    {
+      "id": "FIN-05",
+      "term_ko": "금리",
+      "category": "금융",
+      "vi": "lãi suất",
+      "ja": "金利",
+      "zh": "利率",
+      "doNotConfuseNote": "연이율(%)인지 함께 옮긴다. '이자'와 혼동 금지."
+    },
+    {
+      "id": "FIN-06",
+      "term_ko": "단리",
+      "category": "금융",
+      "vi": "lãi đơn",
+      "ja": "単利",
+      "zh": "单利",
+      "doNotConfuseNote": "복리(lãi kép/複利/复利)와 대비되는 단리."
+    },
+    {
+      "id": "FIN-07",
+      "term_ko": "복리",
+      "category": "금융",
+      "vi": "lãi kép",
+      "ja": "複利",
+      "zh": "复利",
+      "doNotConfuseNote": "'kép'·'複'·'复'를 빠뜨리면 단리가 되므로 주의."
+    },
+    {
+      "id": "FIN-08",
+      "term_ko": "세후이자",
+      "category": "금융",
+      "vi": "lãi sau thuế",
+      "ja": "税引後利息",
+      "zh": "税后利息",
+      "doNotConfuseNote": "세전이자(税引前利息 / lãi trước thuế / 税前利息)와 구분."
+    },
+    {
+      "id": "FIN-09",
+      "term_ko": "이자소득세",
+      "category": "금융",
+      "vi": "thuế thu nhập từ lãi",
+      "ja": "利子所得税",
+      "zh": "利息所得税",
+      "doNotConfuseNote": "2026년 15.4%(지방소득세 포함). '소득세'를 빼고 'thuế lãi' 등으로 축약하지 않는다."
+    },
+    {
+      "id": "FIN-10",
+      "term_ko": "ISA",
+      "category": "금융",
+      "vi": "ISA (tài khoản quản lý tài sản tổng hợp cá nhân)",
+      "ja": "ISA（個人総合資産管理口座）",
+      "zh": "ISA（个人综合资产管理账户）",
+      "doNotConfuseNote": "제도명·브랜드 'ISA'는 원문을 유지하고, 첫 등장에만 괄호로 풀어 쓴다."
+    },
+    {
+      "id": "FIN-11",
+      "term_ko": "비과세",
+      "category": "금융",
+      "vi": "miễn thuế",
+      "ja": "非課税",
+      "zh": "免税",
+      "doNotConfuseNote": "세금 자체가 없는 비과세. 면세(관세·부가세 면제)와 구분하고, 중국어는 免税로 통일."
+    },
+    {
+      "id": "FIN-12",
+      "term_ko": "과세",
+      "category": "금융",
+      "vi": "chịu thuế",
+      "ja": "課税",
+      "zh": "应税",
+      "doNotConfuseNote": "비과세(非課税/免税)와 대비. '과세 대상'은 'đối tượng chịu thuế'."
+    },
+    {
+      "id": "FIN-13",
+      "term_ko": "소득공제",
+      "category": "금융",
+      "vi": "khoản giảm trừ thu nhập",
+      "ja": "所得控除",
+      "zh": "收入扣除",
+      "doNotConfuseNote": "과세표준을 줄이는 소득공제. 세액공제(税額控除/税额抵免)와 반드시 구분한다."
+    },
+    {
+      "id": "FIN-14",
+      "term_ko": "세액공제",
+      "category": "금융",
+      "vi": "khoản khấu trừ thuế",
+      "ja": "税額控除",
+      "zh": "税额抵免",
+      "doNotConfuseNote": "산출세액에서 직접 빼는 세액공제. 소득공제(所得控除/收入扣除)로 옮기지 않는다."
+    },
+    {
+      "id": "FIN-15",
+      "term_ko": "연말정산",
+      "category": "금융",
+      "vi": "quyết toán thuế cuối năm",
+      "ja": "年末調整",
+      "zh": "年终汇算清缴",
+      "doNotConfuseNote": "근로자가 회사와 연 1회 정산. 종합소득세(総合所得税/综合所得税)와 구분한다."
+    },
+    {
+      "id": "FIN-16",
+      "term_ko": "원천징수",
+      "category": "금융",
+      "vi": "khấu trừ thuế tại nguồn",
+      "ja": "源泉徴収",
+      "zh": "代扣代缴",
+      "doNotConfuseNote": "급여를 지급할 때 회사가 미리 떼는 세금. 중국어 预扣预缴도 같은 뜻."
+    },
+    {
+      "id": "FIN-17",
+      "term_ko": "대출",
+      "category": "금융",
+      "vi": "khoản vay",
+      "ja": "ローン",
+      "zh": "贷款",
+      "doNotConfuseNote": "일본어는 소비자 대출에 ローン, 금융기관 대출에 融資. '貸出'로 직역하지 않는다."
+    },
+    {
+      "id": "FIN-18",
+      "term_ko": "원리금균등상환",
+      "category": "금융",
+      "vi": "trả góp đều cả gốc và lãi",
+      "ja": "元利均等返済",
+      "zh": "等额本息",
+      "doNotConfuseNote": "매월 납입액이 일정한 방식. 원금균등상환(等额本金)과 구분한다."
+    },
+    {
+      "id": "FIN-19",
+      "term_ko": "원금균등상환",
+      "category": "금융",
+      "vi": "trả gốc đều, lãi giảm dần",
+      "ja": "元金均等返済",
+      "zh": "等额本金",
+      "doNotConfuseNote": "원금을 균등 분할하고 이자가 줄어드는 방식. 원리금균등상환(等额本息)과 구분한다."
+    },
+    {
+      "id": "FIN-20",
+      "term_ko": "만기일시상환",
+      "category": "금융",
+      "vi": "trả gốc một lần khi đáo hạn",
+      "ja": "満期一括返済",
+      "zh": "到期一次还本",
+      "doNotConfuseNote": "이자는 기간 중 지급, 원금은 만기에 한 번에 상환."
+    },
+    {
+      "id": "FIN-21",
+      "term_ko": "전세대출",
+      "category": "금융",
+      "vi": "khoản vay thuê nhà đặt cọc lớn (jeonse)",
+      "ja": "チョンセローン（全税ローン）",
+      "zh": "全租押金贷款",
+      "doNotConfuseNote": "전세(jeonse) 보증금 마련용 대출. 일반 월세·주택담보대출로 옮기지 않는다."
+    },
+    {
+      "id": "FIN-22",
+      "term_ko": "물타기",
+      "category": "금융",
+      "vi": "bình quân giá xuống",
+      "ja": "買い増しによる平均取得単価の引き下げ（ナンピン）",
+      "zh": "补仓摊低成本",
+      "doNotConfuseNote": "주식 평단가를 낮추려 추가 매수. '물을 타다'로 직역하지 않는다(JA ナンピン, ZH 补仓)."
+    },
+    {
+      "id": "FIN-23",
+      "term_ko": "평단가",
+      "category": "금융",
+      "vi": "giá bình quân",
+      "ja": "平均取得単価",
+      "zh": "平均成本价",
+      "doNotConfuseNote": "1주당 평균 매입가. '평균 단가'로 풀어 쓰고 '평단'으로 축약 가능."
+    },
+    {
+      "id": "FIN-24",
+      "term_ko": "신용점수",
+      "category": "금융",
+      "vi": "điểm tín dụng",
+      "ja": "信用スコア",
+      "zh": "信用评分",
+      "doNotConfuseNote": "한국 신용평가사 점수(1~1000). 신용등급(信用等級/信用等级)과 혼동하지 않는다."
+    },
+    {
+      "id": "FIN-25",
+      "term_ko": "해외송금",
+      "category": "금융",
+      "vi": "chuyển tiền ra nước ngoài",
+      "ja": "海外送金",
+      "zh": "海外汇款",
+      "doNotConfuseNote": "국내 계좌이체(国内振込/转账)와 구분한다."
+    },
+    {
+      "id": "TAX-01",
+      "term_ko": "소득세",
+      "category": "세금",
+      "vi": "thuế thu nhập",
+      "ja": "所得税",
+      "zh": "所得税",
+      "doNotConfuseNote": "지방소득세(地方所得税)와 분리해 표기한다."
+    },
+    {
+      "id": "TAX-02",
+      "term_ko": "지방소득세",
+      "category": "세금",
+      "vi": "thuế thu nhập địa phương",
+      "ja": "地方所得税",
+      "zh": "地方所得税",
+      "doNotConfuseNote": "소득세의 10% 수준. 일본어 住民税(한국 주민세)와 혼동하지 않는다."
+    },
+    {
+      "id": "TAX-03",
+      "term_ko": "근로소득",
+      "category": "세금",
+      "vi": "thu nhập từ tiền lương",
+      "ja": "給与所得",
+      "zh": "工资薪金所得",
+      "doNotConfuseNote": "사업소득(事業所得/经营所得)과 구분. '근로'를 労務로만 옮기지 않는다."
+    },
+    {
+      "id": "TAX-04",
+      "term_ko": "사업소득",
+      "category": "세금",
+      "vi": "thu nhập từ hoạt động kinh doanh",
+      "ja": "事業所得",
+      "zh": "经营所得",
+      "doNotConfuseNote": "프리랜서 3.3% 원천징수 대상. 근로소득(給与所得/工资薪金所得)과 구분한다."
+    },
+    {
+      "id": "TAX-05",
+      "term_ko": "종합소득세",
+      "category": "세금",
+      "vi": "thuế thu nhập tổng hợp",
+      "ja": "総合所得税",
+      "zh": "综合所得税",
+      "doNotConfuseNote": "매년 5월 확정신고. 연말정산(年末調整/年终汇算清缴)과 구분한다."
+    },
+    {
+      "id": "TAX-06",
+      "term_ko": "과세표준",
+      "category": "세금",
+      "vi": "thu nhập chịu thuế (cơ sở tính thuế)",
+      "ja": "課税標準",
+      "zh": "应纳税所得额",
+      "doNotConfuseNote": "소득에서 공제를 뺀 금액. 일본어 課税標準, 중국어 应纳税所得额에 해당한다."
+    },
+    {
+      "id": "TAX-07",
+      "term_ko": "누진세율",
+      "category": "세금",
+      "vi": "biểu thuế lũy tiến",
+      "ja": "累進税率",
+      "zh": "超额累进税率",
+      "doNotConfuseNote": "6~45% 구간 세율. 단일세율(単一税率/单一税率)과 구분한다."
+    },
+    {
+      "id": "TAX-08",
+      "term_ko": "단일세율",
+      "category": "세금",
+      "vi": "thuế suất cố định",
+      "ja": "単一税率",
+      "zh": "单一税率",
+      "doNotConfuseNote": "외국인 근로자 19% 특례. '플랫세율' 같은 한국식 표현을 쓰지 않는다."
+    },
+    {
+      "id": "TAX-09",
+      "term_ko": "소득금액증명원",
+      "category": "세금",
+      "vi": "giấy chứng nhận số tiền thu nhập",
+      "ja": "所得金額証明書",
+      "zh": "收入金额证明",
+      "doNotConfuseNote": "국세청 홈택스 발급. 영주·대출용 소득 증빙."
+    },
+    {
+      "id": "TAX-10",
+      "term_ko": "납세증명서",
+      "category": "세금",
+      "vi": "giấy chứng nhận đã nộp thuế",
+      "ja": "納税証明書",
+      "zh": "完税证明",
+      "doNotConfuseNote": "국세·지방세 완납 증명. 소득금액증명원(所得金額証明書/收入金额证明)과 구분한다."
+    },
+    {
+      "id": "TAX-11",
+      "term_ko": "부가가치세",
+      "category": "세금",
+      "vi": "thuế giá trị gia tăng (VAT)",
+      "ja": "付加価値税（VAT）",
+      "zh": "增值税",
+      "doNotConfuseNote": "한국 부가세 10%. 일본어 消費税로 바꾸면 제도가 달라지므로 주의한다."
+    },
+    {
+      "id": "TAX-12",
+      "term_ko": "취득세",
+      "category": "세금",
+      "vi": "thuế trước bạ nhà đất (thuế chuyển nhượng quyền sở hữu)",
+      "ja": "取得税（不動産取得税）",
+      "zh": "契税（取得税）",
+      "doNotConfuseNote": "집을 살 때 내는 세금. 태국어 ภาษีโอนกรรมสิทธิ์와 같은 개념. 재산세(財産税)와 구분한다."
+    },
+    {
+      "id": "TAX-13",
+      "term_ko": "재산세",
+      "category": "세금",
+      "vi": "thuế tài sản",
+      "ja": "財産税（固定資産税）",
+      "zh": "财产税",
+      "doNotConfuseNote": "매년 7·9월 부과하는 보유세. 일본어 固定資産税에 가깝다."
+    },
+    {
+      "id": "TAX-14",
+      "term_ko": "종합부동산세",
+      "category": "세금",
+      "vi": "thuế tổng hợp bất động sản",
+      "ja": "総合不動産税",
+      "zh": "综合房产税",
+      "doNotConfuseNote": "고가·다주택 보유세. 재산세와 함께 고지된다."
+    },
+    {
+      "id": "TAX-15",
+      "term_ko": "양도소득세",
+      "category": "세금",
+      "vi": "thuế thu nhập từ chuyển nhượng bất động sản",
+      "ja": "譲渡所得税",
+      "zh": "财产转让所得税",
+      "doNotConfuseNote": "1세대 1주택 비과세와 대비. 중국어 二手房交易税로 옮기지 않는다."
+    },
+    {
+      "id": "TAX-16",
+      "term_ko": "상속세",
+      "category": "세금",
+      "vi": "thuế thừa kế",
+      "ja": "相続税",
+      "zh": "遗产税",
+      "doNotConfuseNote": "증여세(贈与税/赠与税)와 구분한다."
+    },
+    {
+      "id": "TAX-17",
+      "term_ko": "증여세",
+      "category": "세금",
+      "vi": "thuế quà tặng",
+      "ja": "贈与税",
+      "zh": "赠与税",
+      "doNotConfuseNote": "상속세(相続税/遗产税)와 구분한다."
+    },
+    {
+      "id": "TAX-18",
+      "term_ko": "1세대 1주택 비과세",
+      "category": "세금",
+      "vi": "miễn thuế nhà ở duy nhất của một hộ",
+      "ja": "1世帯1住宅の非課税（譲渡益特例）",
+      "zh": "一户一宅免税",
+      "doNotConfuseNote": "거주 2년 등 요건이 붙는다. '1가구 1주택'과 혼용 가능."
+    },
+    {
+      "id": "TAX-19",
+      "term_ko": "생애최초 감면",
+      "category": "세금",
+      "vi": "giảm trừ cho người mua nhà lần đầu",
+      "ja": "生涯初回の不動産取得税軽減",
+      "zh": "首次购房减免",
+      "doNotConfuseNote": "2026.1.1 이후 취득분은 대한민국 국민 본인만 대상. 외국인 배우자는 무주택 판정에 포함된다."
+    },
+    {
+      "id": "TAX-20",
+      "term_ko": "월세 세액공제",
+      "category": "세금",
+      "vi": "khấu trừ thuế tiền thuê nhà",
+      "ja": "家賃の税額控除",
+      "zh": "房租税额扣除",
+      "doNotConfuseNote": "총급여 8,000만원 이하 등 요건. 외국인은 등록상 체류지와 계약서 주소가 같아야 한다."
+    },
+    {
+      "id": "TAX-21",
+      "term_ko": "의료비 세액공제",
+      "category": "세금",
+      "vi": "khấu trừ thuế chi phí y tế",
+      "ja": "医療費控除（税額控除）",
+      "zh": "医疗费税额扣除",
+      "doNotConfuseNote": "일본어 医療費控除는 소득공제이지만 한국은 세액공제이므로 괄호로 구분한다."
+    },
+    {
+      "id": "TAX-22",
+      "term_ko": "기부금 세액공제",
+      "category": "세금",
+      "vi": "khấu trừ thuế khoản quyên góp",
+      "ja": "寄附金税額控除",
+      "zh": "捐赠税额扣除",
+      "doNotConfuseNote": "기부금 영수증이 있어야 한다."
+    },
+    {
+      "id": "TAX-23",
+      "term_ko": "가산세",
+      "category": "세금",
+      "vi": "tiền phạt chậm nộp thuế (phụ thu)",
+      "ja": "加算税",
+      "zh": "滞纳金（加算税）",
+      "doNotConfuseNote": "신고·납부 지연에 붙는 가산 세액. 벌금(罰金/罚款)으로 옮기지 않는다."
+    },
+    {
+      "id": "TAX-24",
+      "term_ko": "조세조약",
+      "category": "세금",
+      "vi": "hiệp định tránh đánh thuế hai lần",
+      "ja": "租税条約",
+      "zh": "税收协定",
+      "doNotConfuseNote": "국적국과의 이중과세 방지 협약. '조세협약'과 혼용 가능."
+    },
+    {
+      "id": "TAX-25",
+      "term_ko": "외국인 기술자 감면",
+      "category": "세금",
+      "vi": "giảm thuế cho chuyên gia nước ngoài",
+      "ja": "外国人技術者の税額軽減",
+      "zh": "外国技术人员税收减免",
+      "doNotConfuseNote": "요건 충족 외국인 기술자의 소득세 50%(70%) 감면. 외국인 근로자 19% 단일세율과 별개다."
+    },
+    {
+      "id": "RE-01",
+      "term_ko": "부동산",
+      "category": "부동산",
+      "vi": "bất động sản",
+      "ja": "不動産",
+      "zh": "房地产",
+      "doNotConfuseNote": "집·땅 전반. 중국어는 房地产·不动产 모두 쓰나 房地产로 통일한다."
+    },
+    {
+      "id": "RE-02",
+      "term_ko": "주택",
+      "category": "부동산",
+      "vi": "nhà ở",
+      "ja": "住宅",
+      "zh": "住宅",
+      "doNotConfuseNote": "사람이 사는 주거용 건물. 상가·빌딩(건물)과 구분한다."
+    },
+    {
+      "id": "RE-03",
+      "term_ko": "아파트",
+      "category": "부동산",
+      "vi": "chung cư",
+      "ja": "マンション",
+      "zh": "公寓",
+      "doNotConfuseNote": "한국 아파트는 일본어 マンション(공동주택), アパート는 저층 연립에 가깝다."
+    },
+    {
+      "id": "RE-04",
+      "term_ko": "오피스텔",
+      "category": "부동산",
+      "vi": "căn hộ officetel",
+      "ja": "オフィステル",
+      "zh": "商住两用房（Officetel）",
+      "doNotConfuseNote": "사무·주거 겸용. 주거용 오피스텔만 주택임대차보호법 적용 여부를 확인한다."
+    },
+    {
+      "id": "RE-05",
+      "term_ko": "원룸",
+      "category": "부동산",
+      "vi": "nhà trọ một phòng (one-room)",
+      "ja": "ワンルーム",
+      "zh": "单间",
+      "doNotConfuseNote": "보증금·월세 원룸. 일본어 1K·ワンルーム에 가깝다."
+    },
+    {
+      "id": "RE-06",
+      "term_ko": "전세",
+      "category": "부동산",
+      "vi": "thuê nhà đặt cọc lớn (jeonse)",
+      "ja": "チョンセ（全税）",
+      "zh": "全租房（Jeonse）",
+      "doNotConfuseNote": "보증금 100% 방식. 월세와 구분하고 음차+짧은 설명을 병기한다. 일반 임대로 바꾸지 않는다."
+    },
+    {
+      "id": "RE-07",
+      "term_ko": "월세",
+      "category": "부동산",
+      "vi": "tiền thuê nhà trả hàng tháng",
+      "ja": "家賃（月極）",
+      "zh": "月租",
+      "doNotConfuseNote": "보증금+월세. 일본어 月極은 주차장에도 쓰이므로 家賃과 함께 쓴다."
+    },
+    {
+      "id": "RE-08",
+      "term_ko": "반전세",
+      "category": "부동산",
+      "vi": "bán jeonse (thuê kết hợp đặt cọc và trả hàng tháng)",
+      "ja": "半チョンセ（保証金＋月額家賃）",
+      "zh": "半全租（押金加月租）",
+      "doNotConfuseNote": "보증금 일부+월세. '반월세'로 옮기면 다른 제도가 된다."
+    },
+    {
+      "id": "RE-09",
+      "term_ko": "보증금",
+      "category": "부동산",
+      "vi": "tiền đặt cọc",
+      "ja": "保証金",
+      "zh": "押金",
+      "doNotConfuseNote": "계약 해지 시 돌려받는 보증금. 중국어 保证金·押金."
+    },
+    {
+      "id": "RE-10",
+      "term_ko": "관리비",
+      "category": "부동산",
+      "vi": "phí quản lý",
+      "ja": "管理費",
+      "zh": "物业费",
+      "doNotConfuseNote": "아파트·오피스텔 관리비. 전기·가스 등 공과금과 구분한다."
+    },
+    {
+      "id": "RE-11",
+      "term_ko": "전입신고",
+      "category": "부동산",
+      "vi": "khai báo chuyển đến ở",
+      "ja": "転入届",
+      "zh": "迁入申报",
+      "doNotConfuseNote": "외국인은 체류지 변경신고(출입국)가 전입신고를 갈음한다. '주소 이전 보고'로 뭉뚱그리지 않는다."
+    },
+    {
+      "id": "RE-12",
+      "term_ko": "확정일자",
+      "category": "부동산",
+      "vi": "ngày xác nhận hợp đồng thuê nhà",
+      "ja": "確定日付",
+      "zh": "合同确定日期",
+      "doNotConfuseNote": "임대차계약서에 받는 날짜 확인. 우선변제권 요건. 중국어 确定日期로 풀어 쓴다."
+    },
+    {
+      "id": "RE-13",
+      "term_ko": "대항력",
+      "category": "부동산",
+      "vi": "quyền chống lại người thứ ba",
+      "ja": "対抗力",
+      "zh": "对抗第三人效力",
+      "doNotConfuseNote": "집 인도+전입신고(외국인은 체류지 변경신고)로 생긴다. '대항'을 対抗으로 직역한 개념어."
+    },
+    {
+      "id": "RE-14",
+      "term_ko": "우선변제권",
+      "category": "부동산",
+      "vi": "quyền ưu tiên thanh toán",
+      "ja": "優先弁済権",
+      "zh": "优先受偿权",
+      "doNotConfuseNote": "대항력+확정일자로 생기는 우선 변제 권리. '우선변제'를 優先返済로 옮기지 않는다."
+    },
+    {
+      "id": "RE-15",
+      "term_ko": "계약갱신요구권",
+      "category": "부동산",
+      "vi": "quyền yêu cầu gia hạn hợp đồng thuê",
+      "ja": "契約更新請求権",
+      "zh": "合同续约请求权",
+      "doNotConfuseNote": "최초 2년 후 1회 2년 갱신 요구. 인상은 5% 상한."
+    },
+    {
+      "id": "RE-16",
+      "term_ko": "전월세신고제",
+      "category": "부동산",
+      "vi": "chế độ khai báo hợp đồng thuê nhà",
+      "ja": "賃貸借契約申告制",
+      "zh": "租赁合同申报制",
+      "doNotConfuseNote": "보증금 6,000만원 초과 또는 월세 30만원 초과, 30일 내 공동신고."
+    },
+    {
+      "id": "RE-17",
+      "term_ko": "전세보증금 반환보증",
+      "category": "부동산",
+      "vi": "bảo hiểm hoàn trả tiền đặt cọc thuê nhà (jeonse)",
+      "ja": "チョンセ保証金返還保証",
+      "zh": "全租押金返还保证",
+      "doNotConfuseNote": "HUG 등 공공보증. 외국인도 가입 가능하나 전입·확정일자, 계약기간 1/2 전 신청 등 요건이 있다."
+    },
+    {
+      "id": "RE-18",
+      "term_ko": "등기부등본",
+      "category": "부동산",
+      "vi": "bản sao đăng ký tài sản (sổ đăng ký bất động sản)",
+      "ja": "登記事項証明書（登記簿謄本）",
+      "zh": "不动产登记簿誊本",
+      "doNotConfuseNote": "정식 명칭은 등기사항전부증명서. 일본어 登記事項証明書로 통일한다."
+    },
+    {
+      "id": "RE-19",
+      "term_ko": "근저당",
+      "category": "부동산",
+      "vi": "thế chấp ngân hàng (quyền thế chấp)",
+      "ja": "根抵当権",
+      "zh": "最高额抵押",
+      "doNotConfuseNote": "집에 설정된 은행 대출 담보. 선순위채권 확인에 쓰인다."
+    },
+    {
+      "id": "RE-20",
+      "term_ko": "매매",
+      "category": "부동산",
+      "vi": "mua bán",
+      "ja": "売買",
+      "zh": "买卖",
+      "doNotConfuseNote": "소유권 이전 매매. 전세·월세(임대차)와 구분한다."
+    },
+    {
+      "id": "RE-21",
+      "term_ko": "임대인",
+      "category": "부동산",
+      "vi": "người cho thuê",
+      "ja": "賃貸人（大家）",
+      "zh": "出租人（房东）",
+      "doNotConfuseNote": "집주인. 임차인(賃借人/承租人)과 구분한다."
+    },
+    {
+      "id": "RE-22",
+      "term_ko": "임차인",
+      "category": "부동산",
+      "vi": "người thuê",
+      "ja": "賃借人（入居者）",
+      "zh": "承租人（租客）",
+      "doNotConfuseNote": "세입자. 외국인 임차인도 주택임대차보호법 보호를 받는다."
+    },
+    {
+      "id": "RE-23",
+      "term_ko": "공인중개사",
+      "category": "부동산",
+      "vi": "môi giới bất động sản",
+      "ja": "宅地建物取引士（不動産業者）",
+      "zh": "房产中介",
+      "doNotConfuseNote": "일본어 宅建士(宅地建物取引士), 중국어 房产中介. '공인'을 公認으로 직역하지 않는다."
+    },
+    {
+      "id": "RE-24",
+      "term_ko": "주택청약",
+      "category": "부동산",
+      "vi": "đăng ký mua nhà (cheongyak)",
+      "ja": "住宅請約",
+      "zh": "住宅认购",
+      "doNotConfuseNote": "청약통장·청약제도. 외국인은 국적·거주 요건을 따로 확인해야 한다."
+    },
+    {
+      "id": "RE-25",
+      "term_ko": "전세사기",
+      "category": "부동산",
+      "vi": "lừa đảo tiền đặt cọc thuê nhà (jeonse)",
+      "ja": "チョンセ詐欺",
+      "zh": "全租诈骗",
+      "doNotConfuseNote": "보증금 미반환 사기. '사기'를 단순 lừa đảo로만 축약하지 않는다."
+    },
+    {
+      "id": "TRV-01",
+      "term_ko": "여권",
+      "category": "여행",
+      "vi": "hộ chiếu",
+      "ja": "パスポート（旅券）",
+      "zh": "护照",
+      "doNotConfuseNote": "일본어는 パスポート가 일반적. 旅券도 공식 용어로 쓸 수 있다."
+    },
+    {
+      "id": "TRV-02",
+      "term_ko": "비자",
+      "category": "여행",
+      "vi": "thị thực (visa)",
+      "ja": "ビザ（査証）",
+      "zh": "签证",
+      "doNotConfuseNote": "비자=visa. 일본어 ビザ, 중국어 签证."
+    },
+    {
+      "id": "TRV-03",
+      "term_ko": "무비자",
+      "category": "여행",
+      "vi": "miễn thị thực",
+      "ja": "ビザ免除",
+      "zh": "免签",
+      "doNotConfuseNote": "무비자 입국과 비자 면제를 구분해 쓴다."
+    },
+    {
+      "id": "TRV-04",
+      "term_ko": "항공권",
+      "category": "여행",
+      "vi": "vé máy bay",
+      "ja": "航空券",
+      "zh": "机票",
+      "doNotConfuseNote": "왕복·편도 구분을 함께 옮긴다."
+    },
+    {
+      "id": "TRV-05",
+      "term_ko": "왕복 항공권",
+      "category": "여행",
+      "vi": "vé máy bay khứ hồi",
+      "ja": "往復航空券",
+      "zh": "往返机票",
+      "doNotConfuseNote": "편도(片道/单程)와 대비."
+    },
+    {
+      "id": "TRV-06",
+      "term_ko": "편도 항공권",
+      "category": "여행",
+      "vi": "vé máy bay một chiều",
+      "ja": "片道航空券",
+      "zh": "单程机票",
+      "doNotConfuseNote": "왕복(往復/往返)과 대비."
+    },
+    {
+      "id": "TRV-07",
+      "term_ko": "직항",
+      "category": "여행",
+      "vi": "bay thẳng (chuyến bay trực tiếp)",
+      "ja": "直行便",
+      "zh": "直飞",
+      "doNotConfuseNote": "경유(経由/中转)와 구분. 직항=non-stop."
+    },
+    {
+      "id": "TRV-08",
+      "term_ko": "경유",
+      "category": "여행",
+      "vi": "quá cảnh",
+      "ja": "経由",
+      "zh": "中转",
+      "doNotConfuseNote": "환승(乗り継ぎ/转机)과 구분: 경유는 경유지 경유 자체."
+    },
+    {
+      "id": "TRV-09",
+      "term_ko": "환승",
+      "category": "여행",
+      "vi": "chuyển chuyến",
+      "ja": "乗り継ぎ",
+      "zh": "转机",
+      "doNotConfuseNote": "환승 공항·대기시간을 함께 옮긴다."
+    },
+    {
+      "id": "TRV-10",
+      "term_ko": "수하물",
+      "category": "여행",
+      "vi": "hành lý",
+      "ja": "手荷物（預け荷物）",
+      "zh": "行李",
+      "doNotConfuseNote": "기내 수하물(機内持込/随身行李)와 위탁 수하물(受託手荷物/托运行李) 구분."
+    },
+    {
+      "id": "TRV-11",
+      "term_ko": "기내 수하물",
+      "category": "여행",
+      "vi": "hành lý xách tay",
+      "ja": "機内持込手荷物",
+      "zh": "随身行李",
+      "doNotConfuseNote": "위탁 수하물(受託手荷物/托运行李)과 구분."
+    },
+    {
+      "id": "TRV-12",
+      "term_ko": "위탁 수하물",
+      "category": "여행",
+      "vi": "hành lý ký gửi",
+      "ja": "受託手荷物（預け荷物）",
+      "zh": "托运行李",
+      "doNotConfuseNote": "기내 수하물(機内持込/随身行李)과 구분."
+    },
+    {
+      "id": "TRV-13",
+      "term_ko": "체크인",
+      "category": "여행",
+      "vi": "làm thủ tục nhận chuyến bay",
+      "ja": "チェックイン",
+      "zh": "值机",
+      "doNotConfuseNote": "공항 체크인. 호텔 체크인과 문맥을 구분한다."
+    },
+    {
+      "id": "TRV-14",
+      "term_ko": "탑승권",
+      "category": "여행",
+      "vi": "thẻ lên máy bay",
+      "ja": "搭乗券",
+      "zh": "登机牌",
+      "doNotConfuseNote": "e-티켓(電子航空券/电子客票)과 구분."
+    },
+    {
+      "id": "TRV-15",
+      "term_ko": "eSIM",
+      "category": "여행",
+      "vi": "eSIM",
+      "ja": "eSIM",
+      "zh": "eSIM",
+      "doNotConfuseNote": "원문 eSIM 유지. '이심'으로 음차하지 않는다."
+    },
+    {
+      "id": "TRV-16",
+      "term_ko": "로밍",
+      "category": "여행",
+      "vi": "chuyển vùng quốc tế",
+      "ja": "ローミング",
+      "zh": "国际漫游",
+      "doNotConfuseNote": "eSIM·현지 유심과 구분한다."
+    },
+    {
+      "id": "TRV-17",
+      "term_ko": "유심",
+      "category": "여행",
+      "vi": "thẻ SIM",
+      "ja": "SIMカード",
+      "zh": "SIM卡",
+      "doNotConfuseNote": "USIM·eSIM과 혼동하지 않는다."
+    },
+    {
+      "id": "TRV-18",
+      "term_ko": "호텔",
+      "category": "여행",
+      "vi": "khách sạn",
+      "ja": "ホテル",
+      "zh": "酒店",
+      "doNotConfuseNote": "숙소 전반과 구분해 호텔만 가리킨다."
+    },
+    {
+      "id": "TRV-19",
+      "term_ko": "리조트",
+      "category": "여행",
+      "vi": "khu nghỉ dưỡng",
+      "ja": "リゾート",
+      "zh": "度假村",
+      "doNotConfuseNote": "호텔과 구분한다."
+    },
+    {
+      "id": "TRV-20",
+      "term_ko": "성수기",
+      "category": "여행",
+      "vi": "mùa cao điểm",
+      "ja": "ハイシーズン（繁忙期）",
+      "zh": "旺季",
+      "doNotConfuseNote": "비수기(閑散期/淡季)와 대비."
+    },
+    {
+      "id": "TRV-21",
+      "term_ko": "환전",
+      "category": "여행",
+      "vi": "đổi tiền",
+      "ja": "両替",
+      "zh": "换汇",
+      "doNotConfuseNote": "환율(為替レート/汇率)과 구분한다."
+    },
+    {
+      "id": "TRV-22",
+      "term_ko": "여행자보험",
+      "category": "여행",
+      "vi": "bảo hiểm du lịch",
+      "ja": "海外旅行保険",
+      "zh": "旅行保险",
+      "doNotConfuseNote": "한국에서는 여행자보험·해외여행보험. 일본어 海外旅行保険으로 통일."
+    },
+    {
+      "id": "TRV-23",
+      "term_ko": "무료 취소",
+      "category": "여행",
+      "vi": "hủy miễn phí",
+      "ja": "無料キャンセル",
+      "zh": "免费取消",
+      "doNotConfuseNote": "취소 수수료(キャンセル料/取消费)와 구분."
+    },
+    {
+      "id": "TRV-24",
+      "term_ko": "취소 수수료",
+      "category": "여행",
+      "vi": "phí hủy",
+      "ja": "キャンセル料",
+      "zh": "取消费",
+      "doNotConfuseNote": "무료 취소와 대비. '수수료'를 手数料로만 옮기지 않는다."
+    },
+    {
+      "id": "TRV-25",
+      "term_ko": "공항 픽업",
+      "category": "여행",
+      "vi": "đưa đón sân bay",
+      "ja": "空港送迎",
+      "zh": "机场接送",
+      "doNotConfuseNote": "공항철도·택시와 구분하는 사전 예약 픽업 서비스."
+    }
+  ]
+}

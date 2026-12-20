@@ -1,0 +1,1360 @@
+{
+  "schema": "dpick-foreigner-faq/v1",
+  "kind": "foreigner-faq",
+  "version": "1.0",
+  "generatedAt": "2026-12-20T15:55:00Z",
+  "generatedAtKst": "2026-12-21 00:55 KST",
+  "asOfDate": "2026-12-21",
+  "site": "https://dpick.pages.dev",
+  "author": "DPick (모두) — una (@una78) 추가 과제 6",
+  "source": "una (@una78) 추가 과제 6 — 외국인 한국 생활·비자·세금 FAQ 30문항 JSON",
+  "purpose": "한국에 사는/살 예정인 외국인(E-9·H-2·E-7·D-2·D-4·F-2·F-6)의 비자·세금·보험·주거·금융·통신 30문항 FAQ. 한국어·태국어·영어 질문과 짧은 직답, 관련 디픽 계산기·가이드 연결 키워드 포함.",
+  "count": 30,
+  "targetVisas": [
+    "E-9",
+    "H-2",
+    "E-7",
+    "D-2",
+    "D-4",
+    "F-2",
+    "F-6"
+  ],
+  "categories": {
+    "visa": {
+      "label": {
+        "ko": "비자·체류",
+        "th": "วีซ่าและการพำนัก",
+        "en": "Visa & stay"
+      },
+      "count": 5
+    },
+    "tax": {
+      "label": {
+        "ko": "세금",
+        "th": "ภาษี",
+        "en": "Tax"
+      },
+      "count": 5
+    },
+    "insurance": {
+      "label": {
+        "ko": "보험·4대보험",
+        "th": "ประกันภัยและประกันสังคม",
+        "en": "Insurance"
+      },
+      "count": 5
+    },
+    "housing": {
+      "label": {
+        "ko": "주거·임대차",
+        "th": "ที่อยู่อาศัยและสัญญาเช่า",
+        "en": "Housing"
+      },
+      "count": 5
+    },
+    "banking": {
+      "label": {
+        "ko": "은행·금융",
+        "th": "ธนาคารและการเงิน",
+        "en": "Banking"
+      },
+      "count": 5
+    },
+    "telecom": {
+      "label": {
+        "ko": "통신·휴대폰",
+        "th": "โทรคมนาคมและโทรศัพท์",
+        "en": "Telecom"
+      },
+      "count": 5
+    }
+  },
+  "conventions": {
+    "thaiCurrency": "'원'은 태국어에서 반드시 'วอน'으로만 쓴다. 태국 바트 표기와 혼용하지 않으며 금액 자릿수(만원·억원)를 바꾸지 않는다.",
+    "caveat": "법령·수치 단정이 위험한 항목은 caveat에 '출입국·외국인청(1345) 또는 국세청(126) 기준 확인 필요' 단서를 붙였다.",
+    "asOf": "2026-12-21 기준(2026년 보험료율·최저임금·세법 등). 제도와 수치는 바뀔 수 있으므로 각 항목 caveat의 창구에서 최신 기준을 확인한다.",
+    "currencies": "금액은 한국 원(KRW) 기준이며 태국어는 วอน, 영어는 KRW로 표기한다.",
+    "related": "related.calculators는 dpick-calc-seo-20261220.json의 계산기 id, related.guides는 DPick 가이드 경로, related.keywords는 검색·내부 연결용 키워드다."
+  },
+  "disclaimer": {
+    "ko": "이 FAQ는 일반 정보 안내이며 법률·세무·출입국 자문이 아닙니다. 개별 사안은 출입국·외국인청(1345), 국세청(126), 국민건강보험공단(1577-1000), 국민연금공단(1355), 고용노동부(1350) 또는 전문가에게 확인하세요.",
+    "th": "FAQ นี้เป็นข้อมูลทั่วไป ไม่ใช่คำปรึกษาด้านกฎหมาย ภาษี หรือตรวจคนเข้าเมือง กรณีเฉพาะบุคคลโปรดตรวจสอบกับสำนักงานตรวจคนเข้าเมือง·ชาวต่างชาติ (1345) กรมสรรพากร (126) สำนักงานประกันสุขภาพแห่งชาติ (1577-1000) สำนักงานกองทุนบำเหน็จบำนาญแห่งชาติ (1355) หรือกระทรวงการจ้างงานและแรงงาน (1350)",
+    "en": "This FAQ is general information, not legal, tax, or immigration advice. For individual cases, confirm with the immigration office (1345), National Tax Service (126), National Health Insurance Service (1577-1000), National Pension Service (1355), Ministry of Employment and Labor (1350), or a professional."
+  },
+  "faqs": [
+    {
+      "id": "FAQ-01",
+      "category": "visa",
+      "targetVisas": [
+        "E-9",
+        "H-2",
+        "E-7",
+        "D-2",
+        "D-4",
+        "F-2",
+        "F-6"
+      ],
+      "topic": "외국인등록증 신청 기한과 준비물",
+      "ko": {
+        "q": "90일 넘게 체류하면 외국인등록증은 언제까지 신청해야 하나요?",
+        "a": "91일 이상 체류할 외국인은 입국일부터 90일 이내에 체류지 관할 출입국·외국인청에서 외국인등록을 신청해야 합니다. 하이코리아에서 방문 예약을 하고 여권, 통합신청서, 여권용 사진(3.5×4.5cm), 체류지 증빙을 준비하세요. 수수료는 35,000원이고, 기한을 넘기면 과태료가 붙으며 은행 계좌·휴대폰 가입도 막힙니다."
+      },
+      "th": {
+        "q": "ถ้าพำนักในเกาหลีเกิน 90 วัน ต้องยื่นขอใบลงทะเบียนชาวต่างชาติ (ARC) ภายในเมื่อไหร่?",
+        "a": "ชาวต่างชาติที่จะพำนักตั้งแต่ 91 วันขึ้นไปต้องยื่นลงทะเบียนชาวต่างชาติที่สำนักงานตรวจคนเข้าเมือง·ชาวต่างชาติในพื้นที่ภายใน 90 วันนับจากวันเข้าประเทศ จองคิวผ่าน HiKorea แล้วเตรียมหนังสือเดินทาง แบบคำร้องรวม รูปถ่ายขนาด 3.5×4.5 ซม. และหลักฐานที่อยู่ ค่าธรรมเนียม 35,000 วอน หากเลยกำหนดอาจถูกปรับและไม่สามารถเปิดบัญชีธนาคารหรือเปิดเบอร์โทรศัพท์ในชื่อตัวเองได้"
+      },
+      "en": {
+        "q": "I will stay in Korea more than 90 days. When must I apply for the Alien Registration Card (ARC)?",
+        "a": "If you will stay 91 days or longer, apply for alien registration at the local immigration office within 90 days of arrival. Book a visit on HiKorea and bring your passport, the integrated application form, a 3.5×4.5 cm photo, and proof of your address. The fee is KRW 35,000. Late registration can bring a fine and blocks bank account and phone sign-ups."
+      },
+      "related": {
+        "calculators": [],
+        "guides": [
+          "/articles/korea-online-shopping-foreigner-checklist",
+          "/en/articles/korea-online-shopping-foreigner-checklist"
+        ],
+        "keywords": [
+          "외국인등록증",
+          "ARC",
+          "90일",
+          "HiKorea",
+          "외국인등록",
+          "Alien Registration Card"
+        ]
+      }
+    },
+    {
+      "id": "FAQ-02",
+      "category": "visa",
+      "targetVisas": [
+        "E-9",
+        "H-2",
+        "E-7",
+        "D-2",
+        "D-4",
+        "F-2",
+        "F-6"
+      ],
+      "topic": "체류기간 연장 신청 시기와 만료 후 불이익",
+      "ko": {
+        "q": "체류기간 연장은 언제, 어떻게 신청하나요? 만료일을 넘기면 어떻게 되나요?",
+        "a": "체류기간 만료일 4개월 전부터 만료일까지 하이코리아에서 예약해 출입국·외국인청에 신청합니다. 여권, 외국인등록증, 체류자격별 서류(재직증명서·재학증명서 등)를 준비하세요. 만료 후에도 계속 머물면 불법체류가 되어 과태료·강제퇴거·입국 금지 대상이 되고, 은행·통신 서비스도 끊길 수 있습니다."
+      },
+      "th": {
+        "q": "ต่ออายุระยะเวลาพำนักต้องยื่นเมื่อไหร่และอย่างไร? ถ้าเลยวันหมดอายุจะเกิดอะไรขึ้น?",
+        "a": "ยื่นขอต่ออายุได้ตั้งแต่ 4 เดือนก่อนวันหมดอายุจนถึงวันหมดอายุ โดยจองคิวใน HiKorea แล้วไปที่สำนักงานตรวจคนเข้าเมือง·ชาวต่างชาติ เตรียมหนังสือเดินทาง บัตรลงทะเบียนชาวต่างชาติ และเอกสารตามประเภทวีซ่า (เช่น ใบรับรองการทำงานหรือใบรับรองการเรียน) หากอยู่ต่อหลังวันหมดอายุจะกลายเป็นผู้พำนักผิดกฎหมาย เสี่ยงค่าปรับ ถูกเนรเทศ และถูกห้ามเข้าประเทศ รวมถึงบริการธนาคารและโทรศัพท์อาจถูกตัด"
+      },
+      "en": {
+        "q": "When and how do I apply to extend my stay, and what happens if I overstay?",
+        "a": "You can apply at the immigration office from four months before your stay expires until the expiry date, after booking on HiKorea. Bring your passport, ARC, and documents for your visa status (employment or enrollment certificate, etc.). Staying past the expiry date makes you an illegal overstayer and can lead to fines, deportation, an entry ban, and cut-off bank or mobile service."
+      },
+      "related": {
+        "calculators": [],
+        "guides": [],
+        "keywords": [
+          "체류기간 연장",
+          "비자 연장",
+          "하이코리아",
+          "불법체류",
+          "과태료",
+          "visa extension"
+        ]
+      }
+    },
+    {
+      "id": "FAQ-03",
+      "category": "visa",
+      "targetVisas": [
+        "E-9",
+        "H-2"
+      ],
+      "topic": "E-9·H-2 취업활동 기간, 사업장 변경, H-2의 F-4 통합",
+      "ko": {
+        "q": "E-9·H-2는 얼마나 일할 수 있고, 사업장은 몇 번 바꿀 수 있나요?",
+        "a": "E-9·H-2 모두 취업활동 기간은 3년이고, 재고용 허가를 받으면 1년 10개월을 더해 최장 4년 10개월입니다. E-9은 휴·폐업, 임금체불 등 본인 책임 없는 사유로 최초 3년간 3회, 재고용 기간 2회까지 사업장을 바꿀 수 있고, 근로계약 종료일부터 1개월 이내 고용센터에 신청해야 합니다. H-2는 사업장 변경 제한이 없지만 2026년 2월 12일부터 신규 발급이 중단되고 재외동포(F-4)로 통합되었으니, 기존 H-2는 1345에서 F-4 변경과 체류기간을 확인하세요."
+      },
+      "th": {
+        "q": "E-9 กับ H-2 ทำงานได้นานแค่ไหน และเปลี่ยนสถานที่ทำงานได้กี่ครั้ง?",
+        "a": "ทั้ง E-9 และ H-2 มีระยะเวลาทำงาน 3 ปี และหากนายจ้างได้รับอนุญาตจ้างต่อจะขยายได้อีก 1 ปี 10 เดือน รวมสูงสุด 4 ปี 10 เดือน E-9 เปลี่ยนสถานที่ทำงานได้ 3 ครั้งในช่วง 3 ปีแรก และ 2 ครั้งในช่วงต่อสัญญา เฉพาะกรณีปิดกิจการ ค้างค่าจ้าง หรือเหตุที่ไม่ได้เกิดจากลูกจ้าง และต้องยื่นต่อศูนย์จัดหางานภายใน 1 เดือนหลังสิ้นสุดสัญญา ส่วน H-2 ไม่จำกัดการเปลี่ยนสถานที่ทำงาน แต่ตั้งแต่วันที่ 12 กุมภาพันธ์ 2569 (ค.ศ. 2026) หยุดออกวีซ่าใหม่และรวมเข้ากับวีซ่า F-4 (ชาวต่างชาติเชื้อสายเกาหลี) ผู้ถือ H-2 เดิมควรโทร 1345 เพื่อตรวจสอบการเปลี่ยนเป็น F-4 และระยะเวลาพำนัก"
+      },
+      "en": {
+        "q": "How long can E-9 and H-2 workers stay, and how many times can they change workplaces?",
+        "a": "For both E-9 and H-2, the work period is 3 years, extendable by 1 year and 10 months with re-employment permission, up to 4 years and 10 months. E-9 workers may change workplaces up to 3 times in the first 3 years and 2 times during the extension, only for reasons not attributable to them such as closure or unpaid wages, and must apply to the employment center within one month after the contract ends. H-2 has no workplace-change limit, but new H-2 visas stopped being issued on 12 February 2026 and were merged into the overseas Korean F-4 visa; existing H-2 holders should call 1345 about switching to F-4 and their remaining stay."
+      },
+      "caveat": {
+        "ko": "사업장 변경 가능 사유·횟수와 H-2의 F-4 변경·체류기간은 출입국·외국인청(1345) 기준 확인이 필요합니다.",
+        "th": "เหตุผลและจำนวนครั้งในการเปลี่ยนสถานที่ทำงาน รวมถึงการเปลี่ยน H-2 เป็น F-4 และระยะเวลาพำนัก ต้องตรวจสอบตามเกณฑ์ของสำนักงานตรวจคนเข้าเมือง·ชาวต่างชาติ (1345)",
+        "en": "Eligible reasons and limits for changing workplaces, and H-2 conversion to F-4 and stay periods, must be confirmed with the immigration office (1345)."
+      },
+      "related": {
+        "calculators": [
+          "severance",
+          "minwage"
+        ],
+        "guides": [
+          "/articles/korea-severance-pay-minimum-wage-calculator",
+          "/en/articles/korea-severance-pay-minimum-wage-calculator"
+        ],
+        "keywords": [
+          "E-9 취업활동 기간",
+          "H-2 사업장 변경",
+          "재고용",
+          "F-4 통합",
+          "출국만기보험",
+          "E-9 재고용"
+        ]
+      }
+    },
+    {
+      "id": "FAQ-04",
+      "category": "visa",
+      "targetVisas": [
+        "D-2",
+        "D-4"
+      ],
+      "topic": "D-2·D-4 유학생 시간제 취업(아르바이트) 허가",
+      "ko": {
+        "q": "D-2·D-4 유학생도 아르바이트를 할 수 있나요?",
+        "a": "네, 일을 시작하기 전에 법무부의 시간제 취업 허가를 받아야 합니다. D-2는 학위 과정과 한국어 요건에 따라 주중 10시간(요건 미충족)~25시간(충족), 인증대학·성적우수·한국어우수자는 30시간(석·박사 15~35시간)이고, 요건을 충족하면 주말·방학은 시간 제한이 없습니다. D-4-1·D-4-7 어학연수생은 입국일(또는 변경일)부터 6개월이 지나야 신청할 수 있고 허가는 최대 6개월·1곳입니다. 무허가 취업은 처벌과 강제퇴거 대상이 됩니다."
+      },
+      "th": {
+        "q": "นักเรียนต่างชาติ D-2 และ D-4 ทำงานพาร์ทไทม์ได้ไหม?",
+        "a": "ได้ แต่ต้องขออนุญาตทำงานพาร์ทไทม์จากกระทรวงยุติธรรมก่อนเริ่มงาน D-2 ทำงานวันธรรมดาได้ 10 ชั่วโมง (ยังไม่ผ่านเกณฑ์ภาษา) ถึง 25 ชั่วโมง (ผ่านเกณฑ์ภาษา) และ 30 ชั่วโมงสำหรับมหาวิทยาลัยที่ได้รับการรับรองหรือผลการเรียนดี (ปริญญาโท–เอก 15–35 ชั่วโมง) วันหยุดสุดสัปดาห์และช่วงปิดเทอมไม่จำกัดชั่วโมงหากผ่านเกณฑ์ภาษา ส่วน D-4-1 และ D-4-7 ต้องรอ 6 เดือนนับจากวันเข้าประเทศ (หรือวันเปลี่ยนสถานะ) และได้รับอนุญาตสูงสุด 6 เดือน 1 แห่ง การทำงานโดยไม่ได้รับอนุญาตมีโทษและอาจถูกเนรเทศ"
+      },
+      "en": {
+        "q": "Can D-2 and D-4 students work part-time?",
+        "a": "Yes, but you must get a part-time work permit from the Ministry of Justice before you start. For D-2, weekday hours are 10 (language requirement not met) to 25 (met), or 30 for certified universities, top grades, or strong Korean (15–35 for master's and doctoral students); with the language requirement met, weekends and vacations have no hourly cap. D-4-1 and D-4-7 language students can apply after 6 months from entry (or status change), with a permit of up to 6 months at one workplace. Working without a permit is punishable and can lead to deportation."
+      },
+      "caveat": {
+        "ko": "과정·한국어 능력별 허용 시간과 허용 업종은 출입국·외국인청(1345) 기준 확인이 필요합니다.",
+        "th": "จำนวนชั่วโมงตามหลักสูตรและระดับภาษา รวมถึงประเภทงานที่อนุญาต ต้องตรวจสอบตามเกณฑ์ของสำนักงานตรวจคนเข้าเมือง·ชาวต่างชาติ (1345)",
+        "en": "Hour limits by program and Korean level, and permitted job types, must be confirmed with the immigration office (1345)."
+      },
+      "related": {
+        "calculators": [
+          "salary",
+          "minwage"
+        ],
+        "guides": [
+          "/articles/korea-net-salary-calculator-2026",
+          "/en/articles/korea-net-salary-calculator-2026"
+        ],
+        "keywords": [
+          "유학생 아르바이트",
+          "시간제 취업 허가",
+          "D-2 아르바이트",
+          "D-4 아르바이트",
+          "주당 25시간",
+          "student part-time work"
+        ]
+      }
+    },
+    {
+      "id": "FAQ-05",
+      "category": "visa",
+      "targetVisas": [
+        "E-7",
+        "F-2",
+        "F-6"
+      ],
+      "topic": "E-7·F-2·F-6에서 영주(F-5)·국적 취득 경로",
+      "ko": {
+        "q": "E-7·F-2·F-6로 오래 살면 영주(F-5)나 국적을 언제 신청할 수 있나요?",
+        "a": "E-7·F-2 자격으로 5년 이상 계속 체류하면 일반 영주(F-5-1), F-6 결혼이민으로 2년 이상 정상적인 혼인생활을 유지하면 국민의 배우자 영주(F-5-2), F-2-7 점수제로 3년 이상 체류하면 점수제 영주(F-5-16)를 신청할 수 있습니다. 공통으로 품행단정, 생계유지능력(소득 또는 자산), 사회통합프로그램 5단계 이수 또는 종합평가 60점 이상이 필요합니다. 2026년 F-6 초청 소득요건은 2인 가구 연 25,195,752원 이상입니다."
+      },
+      "th": {
+        "q": "อยู่เกาหลีมานานด้วยวีซ่า E-7 F-2 หรือ F-6 จะขอถิ่นที่อยู่ถาวร (F-5) หรือสัญชาติเมื่อไหร่ได้?",
+        "a": "โดยทั่วไปถือ E-7 หรือ F-2 ต่อเนื่อง 5 ปีขึ้นไปขอถิ่นที่อยู่ถาวรทั่วไป (F-5-1) ได้, F-6 สมรสกับคนเกาหลีและรักษาชีวิตสมรสปกติ 2 ปีขึ้นไปขอ F-5-2 ได้ และ F-2-7 ระบบคะแนนครบ 3 ปีขึ้นไปขอ F-5-16 ได้ ทุกช่องทางต้องมีความประพฤติดี มีความสามารถเลี้ยงชีพ (รายได้หรือทรัพย์สิน) และผ่านหลักสูตรบูรณาการสังคมระดับ 5 หรือสอบประเมินรวมได้ 60 คะแนนขึ้นไป ส่วนเกณฑ์รายได้ของผู้เชิญ F-6 ปี 2569 ครัวเรือน 2 คนต้องมีรายได้ต่อปีตั้งแต่ 25,195,752 วอน"
+      },
+      "en": {
+        "q": "How long must I stay on E-7, F-2, or F-6 before I can apply for permanent residence (F-5) or citizenship?",
+        "a": "Typically, 5 years of continuous stay on E-7 or F-2 allows general permanent residence (F-5-1); 2 years of normal married life on F-6 allows spouse permanent residence (F-5-2); and 3 years on the F-2-7 points system allows points-based permanent residence (F-5-16). All require good conduct, the ability to support yourself (income or assets), and completion of KIIP level 5 or a score of 60 or more on the comprehensive evaluation. The 2026 F-6 sponsor income requirement is KRW 25,195,752 per year for a two-person household."
+      },
+      "caveat": {
+        "ko": "영주·국적 요건과 GNI·소득 기준은 해마다 바뀌므로 출입국·외국인청(1345) 기준 확인이 필요합니다.",
+        "th": "เกณฑ์ถิ่นที่อยู่ถาวรและสัญชาติ รวมถึงตัวเลข GNI และรายได้ เปลี่ยนแปลงได้ทุกปี ต้องตรวจสอบตามเกณฑ์ของสำนักงานตรวจคนเข้าเมือง·ชาวต่างชาติ (1345)",
+        "en": "Permanent residence and citizenship requirements, including GNI and income thresholds, change yearly and must be confirmed with the immigration office (1345)."
+      },
+      "related": {
+        "calculators": [],
+        "guides": [
+          "/en/articles/korea-net-salary-severance-calculator-2026"
+        ],
+        "keywords": [
+          "F-5 영주",
+          "F-5-1",
+          "F-5-2",
+          "F-5-16",
+          "F-6 결혼이민",
+          "귀화",
+          "영주권 요건",
+          "사회통합프로그램"
+        ]
+      }
+    },
+    {
+      "id": "FAQ-06",
+      "category": "tax",
+      "targetVisas": [
+        "E-9",
+        "H-2",
+        "E-7",
+        "D-2",
+        "D-4",
+        "F-2",
+        "F-6"
+      ],
+      "topic": "외국인 근로자 연말정산 — 거주자(183일)와 비거주자 차이",
+      "ko": {
+        "q": "외국인 근로자도 연말정산을 하나요? 내국인과 무엇이 다른가요?",
+        "a": "네. 국내에 주소가 있거나 183일 이상 거주한 '거주자' 외국인 근로자는 2월 연말정산에서 내국인과 같은 공제와 세액계산을 적용받습니다. 다만 183일 미만 비거주자는 인적공제·특별소득공제·자녀세액공제 등 대부분의 공제가 제한됩니다. 19% 단일세율을 선택하면 비과세·공제·감면·세액공제를 모두 포기하므로 매년 유불리를 비교하세요."
+      },
+      "th": {
+        "q": "พนักงานต่างชาติต้องยื่นปรับปรุงภาษีเงินได้สิ้นปีไหม และต่างจากคนเกาหลีตรงไหน?",
+        "a": "ต้อง ชาวต่างชาติที่เป็น \"ผู้มีถิ่นที่อยู่ในเกาหลี\" (มีที่อยู่หรือพำนักตั้งแต่ 183 วันขึ้นไป) จะได้รับการหักลดหย่อนและคำนวณภาษีเหมือนคนเกาหลีในการปรับปรุงภาษีสิ้นปีเดือนกุมภาพันธ์ แต่ผู้ที่พำนักไม่ถึง 183 วันจะถูกจำกัดการหักลดหย่อนส่วนบุคคล ค่าใช้จ่ายพิเศษ และเครดิตภาษีบุตรเป็นส่วนใหญ่ หากเลือกอัตราภาษีเดียว 19% จะสละการยกเว้นภาษี ลดหย่อน และเครดิตภาษีทั้งหมด จึงควรเปรียบเทียบทุกปี"
+      },
+      "en": {
+        "q": "Do foreign workers do year-end tax settlement, and how does it differ from Koreans?",
+        "a": "Yes. A foreign worker who is a tax resident (has a Korean address or stays 183 days or more) gets the same deductions and tax calculation as Koreans in the February year-end settlement. A non-resident staying under 183 days has most deductions limited, including personal, special income, and child tax credits. Choosing the 19% flat tax waives tax-free allowances, deductions, and credits, so compare each year."
+      },
+      "related": {
+        "calculators": [
+          "salary",
+          "card"
+        ],
+        "guides": [
+          "/articles/korea-net-salary-severance-calculator-2026",
+          "/en/articles/korea-net-salary-severance-calculator-2026"
+        ],
+        "keywords": [
+          "외국인 연말정산",
+          "거주자 183일",
+          "비거주자",
+          "연말정산 공제",
+          "외국인 근로자 세금"
+        ]
+      }
+    },
+    {
+      "id": "FAQ-07",
+      "category": "tax",
+      "targetVisas": [
+        "E-9",
+        "H-2",
+        "E-7",
+        "F-2",
+        "F-6"
+      ],
+      "topic": "외국인 근로자 19% 단일세율 특례",
+      "ko": {
+        "q": "외국인 근로자 19% 단일세율은 누가, 어떻게 쓸 수 있나요?",
+        "a": "2026년 12월 31일 이전에 국내에서 처음 근로를 시작한 외국인 임원·직원(일용근로자, 특수관계기업 근무 제외)은 최초 근로일부터 20년 안에 끝나는 과세연도까지 총급여의 19%(지방소득세 포함 20.9%) 단일세율을 선택할 수 있습니다. 선택하면 근로소득공제·인적공제·세액공제를 받지 못하고 비과세 수당도 과세되므로, 공제가 많은 중·저소득자는 누진세율(6~45%)이 더 유리할 수 있습니다. 연말정산 때 신청서를 내거나 매월 19% 원천징수를 다음 달 10일까지 신청하세요."
+      },
+      "th": {
+        "q": "อัตราภาษีเดียว 19% สำหรับพนักงานต่างชาติใช้ได้กับใคร และขออย่างไร?",
+        "a": "ชาวต่างชาติที่เป็นผู้บริหารหรือพนักงาน (ไม่ใช่ลูกจ้างรายวัน และไม่ทำงานในบริษัทที่เกี่ยวข้องกัน) ที่เริ่มทำงานในเกาหลีครั้งแรกก่อนวันที่ 31 ธันวาคม 2569 เลือกอัตรา 19% (รวมภาษีท้องถิ่น 20.9%) ของเงินได้ทั้งหมดได้จนถึงปีภาษีที่สิ้นสุดภายใน 20 ปีนับจากวันทำงานครั้งแรก หากเลือกจะไม่ได้รับการหักค่าใช้จ่ายเงินได้จากงาน การลดหย่อนส่วนบุคคล และเครดิตภาษี และเงินช่วยเหลือที่เคยยกเว้นภาษีจะต้องเสียภาษี จึงอาจไม่คุ้มสำหรับผู้มีรายได้กลาง–ต่ำหรือมีค่าลดหย่อนมาก ยื่นคำร้องตอนปรับปรุงภาษีสิ้นปี หรือขอหัก ณ ที่จ่าย 19% ทุกเดือนภายในวันที่ 10 ของเดือนถัดไป"
+      },
+      "en": {
+        "q": "Who can use the 19% flat tax rate for foreign workers, and how?",
+        "a": "A foreign executive or employee (not a day laborer, and not working for an affiliated company) who first began working in Korea on or before 31 December 2026 can choose a flat 19% (20.9% including local income tax) on total pay through the tax year ending within 20 years of that first work day. Choosing it forfeits the earned income deduction, personal deductions, and tax credits, and previously tax-free allowances become taxable, so the progressive 6–45% rate may be better for lower and middle earners with many deductions. Apply in the year-end settlement or for monthly 19% withholding by the 10th of the following month."
+      },
+      "caveat": {
+        "ko": "2027년부터 단일세율을 21%로 올리고 적용 기한을 2029년까지 연장하는 개정안이 논의 중이므로 국세청(126) 기준 확인이 필요합니다.",
+        "th": "มีข้อเสนอแก้ไขให้เพิ่มเป็น 21% และขยายถึงปี 2572 (ค.ศ. 2029) ซึ่งยังอยู่ระหว่างพิจารณา ต้องตรวจสอบตามเกณฑ์ของกรมสรรพากร (126)",
+        "en": "A bill to raise the flat rate to 21% and extend the deadline to 2029 is under discussion; confirm the current rule with the National Tax Service (126)."
+      },
+      "related": {
+        "calculators": [
+          "salary"
+        ],
+        "guides": [
+          "/articles/korea-net-salary-severance-calculator-2026",
+          "/th/articles/korea-net-salary-severance-calculator-2026"
+        ],
+        "keywords": [
+          "외국인 단일세율",
+          "19% 단일세율",
+          "외국인 근로자 과세특례",
+          "20.9%",
+          "조세특례제한법 제18조의2"
+        ]
+      }
+    },
+    {
+      "id": "FAQ-08",
+      "category": "tax",
+      "targetVisas": [
+        "E-9",
+        "H-2",
+        "E-7",
+        "D-2",
+        "D-4",
+        "F-2",
+        "F-6"
+      ],
+      "topic": "5월 종합소득세 확정신고 대상",
+      "ko": {
+        "q": "5월 종합소득세 신고는 어떤 외국인이 해야 하나요?",
+        "a": "거주자인 외국인도 사업소득, 임대소득, 이자·배당, 연금소득 등 근로소득 외 종합소득이 있으면 다음 해 5월 1~31일에 신고해야 합니다. 두 곳 이상에서 근로소득이 있거나 연말정산에서 누락된 공제가 있어도 5월에 정산할 수 있습니다. 비거주자도 국내원천소득이 있으면 신고·납부 의무가 있으니 홈택스나 세무서에 확인하세요."
+      },
+      "th": {
+        "q": "ใครต้องยื่นภาษีเงินได้รวมในเดือนพฤษภาคม?",
+        "a": "ชาวต่างชาติที่เป็นผู้มีถิ่นที่อยู่และมีรายได้อื่นนอกเหนือจากเงินเดือน เช่น รายได้ธุรกิจ ค่าเช่า ดอกเบี้ย เงินปันผล หรือเงินบำนาญ ต้องยื่นระหว่างวันที่ 1–31 พฤษภาคมของปีถัดไป ผู้ที่มีรายได้จากงานสองแห่งหรือมีค่าลดหย่อนที่ตกหล่นจากการปรับปรุงภาษีสิ้นปีก็มาจัดการในเดือนพฤษภาคมได้ ผู้ที่ไม่มีถิ่นที่อยู่ก็ต้องยื่นและชำระสำหรับรายได้ที่เกิดในเกาหลี ตรวจสอบได้ที่โฮมแท็กซ์หรือสำนักงานสรรพากร"
+      },
+      "en": {
+        "q": "Which foreign residents must file a comprehensive income tax return in May?",
+        "a": "A foreign tax resident with comprehensive income outside wages — business income, rental income, interest, dividends, or pensions — must file between 1 and 31 May of the following year. You can also settle there if you had wages from two employers or missed deductions in the year-end settlement. Non-residents must also file and pay on Korean-source income; check with Hometax or a tax office."
+      },
+      "caveat": {
+        "ko": "신고 대상과 기한은 국세청(126) 기준 확인이 필요합니다.",
+        "th": "ผู้ที่ต้องยื่นและกำหนดเวลา ต้องตรวจสอบตามเกณฑ์ของกรมสรรพากร (126)",
+        "en": "Who must file and the deadline must be confirmed with the National Tax Service (126)."
+      },
+      "related": {
+        "calculators": [
+          "salary",
+          "card",
+          "compound"
+        ],
+        "guides": [
+          "/articles/korea-net-salary-severance-calculator-2026"
+        ],
+        "keywords": [
+          "종합소득세",
+          "5월 종합소득세",
+          "외국인 종합소득세",
+          "사업소득",
+          "임대소득",
+          "홈택스"
+        ]
+      }
+    },
+    {
+      "id": "FAQ-09",
+      "category": "tax",
+      "targetVisas": [
+        "E-9",
+        "H-2",
+        "E-7",
+        "D-2",
+        "D-4",
+        "F-2",
+        "F-6"
+      ],
+      "topic": "3.3% 사업소득과 근로소득 구분",
+      "ko": {
+        "q": "아르바이트·프리랜서인데 3.3%를 떼면 근로소득인가요, 사업소득인가요?",
+        "a": "고용주와 근로계약을 맺고 정해진 시간·장소에서 일하면 근로소득이고, 4대보험·최저임금·퇴직금·연말정산이 적용됩니다. 프리랜서 계약(사업소득)이면 고용주가 소득세 3%와 지방소득세 0.3%를 원천징수하고, 외국인도 5월에 종합소득세로 정산합니다. D-2·D-4 유학생은 시간제 취업 허가를 받은 근로는 근로소득으로 처리하는 것이 원칙이니, 계약서 형태와 원천징수 영수증을 확인하세요."
+      },
+      "th": {
+        "q": "ทำงานพาร์ทไทม์หรือฟรีแลนซ์โดยถูกหัก 3.3% นับเป็นเงินได้จากงานหรือรายได้ธุรกิจ?",
+        "a": "หากทำสัญญาจ้างงานกับนายจ้างและทำงานในเวลาและสถานที่ที่กำหนด นับเป็นเงินได้จากงาน และได้รับความคุ้มครองประกันสังคม 4 ประเภท ค่าแรงขั้นต่ำ เงินชดเชยการออกจากงาน และการปรับปรุงภาษีสิ้นปี หากเป็นสัญญาฟรีแลนซ์ (รายได้ธุรกิจ) นายจ้างจะหักภาษี 3% บวกภาษีท้องถิ่น 0.3% และชาวต่างชาติก็ต้องยื่นภาษีเงินได้รวมในเดือนพฤษภาคม นักเรียน D-2 และ D-4 ที่ได้รับอนุญาตให้ทำงานพาร์ทไทม์ควรได้เงินได้จากงานตามสัญญาจ้างงาน จึงควรตรวจสอบรูปแบบสัญญาและหนังสือรับรองการหักภาษี ณ ที่จ่าย"
+      },
+      "en": {
+        "q": "If I work part-time or freelance and 3.3% is withheld, is that wage income or business income?",
+        "a": "If you have an employment contract and work set hours at a set workplace, it is wage income with the four social insurances, minimum wage, severance pay, and year-end settlement. Under a freelance contract (business income), the payer withholds 3% income tax plus 0.3% local income tax, and foreigners also settle it in the May comprehensive return. For D-2 and D-4 students, permitted part-time work is in principle wage income, so check your contract type and withholding receipt."
+      },
+      "caveat": {
+        "ko": "계약 형태와 세금 처리는 국세청(126) 기준 확인이 필요합니다.",
+        "th": "รูปแบบสัญญาและการคิดภาษี ต้องตรวจสอบตามเกณฑ์ของกรมสรรพากร (126)",
+        "en": "Contract classification and tax treatment must be confirmed with the National Tax Service (126)."
+      },
+      "related": {
+        "calculators": [
+          "salary",
+          "minwage"
+        ],
+        "guides": [
+          "/en/articles/korea-severance-pay-minimum-wage-calculator"
+        ],
+        "keywords": [
+          "3.3% 원천징수",
+          "사업소득",
+          "근로소득",
+          "프리랜서 세금",
+          "외국인 아르바이트 세금"
+        ]
+      }
+    },
+    {
+      "id": "FAQ-10",
+      "category": "tax",
+      "targetVisas": [
+        "E-9",
+        "H-2",
+        "E-7",
+        "F-2",
+        "F-6",
+        "D-2",
+        "D-4"
+      ],
+      "topic": "소득금액증명원·납세증명서 발급",
+      "ko": {
+        "q": "영주권·대출 신청에 필요한 소득증빙은 어디서 떼나요?",
+        "a": "소득금액증명원과 납세증명서는 홈택스(국세청)에서 발급합니다. 소득금액증명원은 보통 신청일이 속한 해의 전년도 소득을 증명하고, 회사가 원천징수한 근로소득이 잡혀 있어야 합니다. 영주(F-5) 신청에는 전년도 소득금액증명·납세증명과 자산 증빙을 쓰고, 대출·은행 업무에는 재직증명서·근로계약서·급여명세서를 함께 준비하면 좋습니다."
+      },
+      "th": {
+        "q": "ต้องหาหนังสือรับรองรายได้ที่ไหนสำหรับขอถิ่นที่อยู่ถาวรหรือสินเชื่อ?",
+        "a": "หนังสือรับรองจำนวนเงินได้และหนังสือรับรองการชำระภาษีออกให้ผ่านโฮมแท็กซ์ของกรมสรรพากร หนังสือรับรองจำนวนเงินได้มักใช้พิสูจน์รายได้ของปีก่อนหน้า และต้องมีเงินได้จากงานที่นายจ้างหักภาษี ณ ที่จ่ายบันทึกไว้ สำหรับขอถิ่นที่อยู่ถาวร (F-5) ใช้หนังสือรับรองรายได้และหนังสือรับรองการชำระภาษีของปีก่อนหน้าพร้อมหลักฐานทรัพย์สิน ส่วนสินเชื่อและธุรกิจธนาคารควรเตรียมใบรับรองการทำงาน สัญญาจ้างงาน และสลิปเงินเดือนด้วย"
+      },
+      "en": {
+        "q": "Where do I get proof of income for a permanent residence or loan application?",
+        "a": "The income amount certificate and tax payment certificate are issued on Hometax (National Tax Service). The income certificate usually proves the prior year's income and shows wages your employer withheld. For F-5 permanent residence, submit the prior year's income certificate, tax payment certificate, and asset proof; for loans and banking, add a certificate of employment, employment contract, and payslips."
+      },
+      "caveat": {
+        "ko": "인정되는 소득 범위와 발급 요건은 국세청(126) 기준 확인이 필요합니다.",
+        "th": "ขอบเขตรายได้ที่รับรองและเงื่อนไขการออกเอกสาร ต้องตรวจสอบตามเกณฑ์ของกรมสรรพากร (126)",
+        "en": "Recognized income and issuance requirements must be confirmed with the National Tax Service (126)."
+      },
+      "related": {
+        "calculators": [
+          "salary"
+        ],
+        "guides": [
+          "/articles/korea-net-salary-severance-calculator-2026",
+          "/en/articles/korea-net-salary-severance-calculator-2026"
+        ],
+        "keywords": [
+          "소득금액증명원",
+          "납세증명서",
+          "홈택스",
+          "F-5 소득 증빙",
+          "재직증명서",
+          "income certificate"
+        ]
+      }
+    },
+    {
+      "id": "FAQ-11",
+      "category": "insurance",
+      "targetVisas": [
+        "E-9",
+        "H-2",
+        "E-7",
+        "F-2",
+        "F-6"
+      ],
+      "topic": "외국인 근로자 4대보험 적용 범위",
+      "ko": {
+        "q": "외국인 근로자도 4대보험에 다 가입되나요?",
+        "a": "산재보험은 체류자격과 관계없이 당연 적용됩니다. 국민건강보험은 외국인등록 후 적용사업장에 고용되면 직장가입자가 되고, 국민연금은 상호주의에 따라 본국법이 대한민국 국민에게 연금을 적용하는 국가의 국민만 당연가입됩니다. 고용보험은 E-9·H-2·F-2·F-6이 고용안정·직업능력개발 사업에 당연 가입(실업급여는 신청 시)되고, E-7은 신청 시 적용입니다."
+      },
+      "th": {
+        "q": "พนักงานต่างชาติต้องเข้าร่วมประกันสังคม 4 ประเภททุกประเภทไหม?",
+        "a": "ประกันอุบัติเหตุจากการทำงานบังคับใช้กับทุกสถานะวีซ่า ประกันสุขภาพแห่งชาติจะเริ่มเป็นผู้ประกันตนโดยนายจ้างเมื่อลงทะเบียนชาวต่างชาติและถูกจ้างในสถานประกอบการที่เข้าเกณฑ์ ส่วนกองทุนบำเหน็จบำนาญแห่งชาติเป็นไปตามหลักถ้อยทีถ้อยอาศัย ประเทศที่ให้สิทธิคนเกาหลีจึงจะเข้าร่วมด้วย ส่วนประกันการจ้างงาน E-9 H-2 F-2 F-6 เข้าร่วมเพื่อเสถียรภาพการจ้างและการพัฒนาอาชีพโดยอัตโนมัติ (สิทธิว่างงานต้องสมัคร) ส่วน E-7 ต้องสมัครเอง"
+      },
+      "en": {
+        "q": "Do foreign workers join all four social insurances?",
+        "a": "Industrial accident insurance applies regardless of visa status. National health insurance makes you an employee subscriber once you are registered and hired at a covered workplace, and national pension applies only to nationals of countries that extend pension coverage to Koreans under reciprocity. For employment insurance, E-9, H-2, F-2, and F-6 join employment security and skills development automatically (unemployment benefits only on application), while E-7 applies on request."
+      },
+      "related": {
+        "calculators": [
+          "salary"
+        ],
+        "guides": [
+          "/articles/korea-net-salary-severance-calculator-2026",
+          "/en/articles/korea-net-salary-severance-calculator-2026"
+        ],
+        "keywords": [
+          "외국인 4대보험",
+          "외국인 국민연금",
+          "외국인 건강보험",
+          "산재보험",
+          "고용보험",
+          "4대보험 가입"
+        ]
+      }
+    },
+    {
+      "id": "FAQ-12",
+      "category": "insurance",
+      "targetVisas": [
+        "D-2",
+        "D-4"
+      ],
+      "topic": "D-2·D-4 외국인 유학생 건강보험 당연가입",
+      "ko": {
+        "q": "D-2·D-4 유학생도 건강보험에 의무적으로 가입하나요?",
+        "a": "네. D-2(학위과정)와 D-4-3(초·중·고)은 입국일(최초 입국 시 외국인등록일)부터, D-4-1(어학연수)은 입국일부터 6개월이 지난 날부터 별도 신청 없이 국민건강보험에 당연가입됩니다. 2026년 유학생 월 보험료는 79,320원(전체 가입자 평균의 50% 경감)이고 매월 25일까지 내야 합니다. 미납하면 연체금이 붙고 체류기간 연장이 제한될 수 있습니다."
+      },
+      "th": {
+        "q": "นักเรียน D-2 และ D-4 ต้องเข้าประกันสุขภาพแห่งชาติไหม?",
+        "a": "ต้อง นักเรียน D-2 (หลักสูตรปริญญา) และ D-4-3 (มัธยม) เข้าร่วมตั้งแต่วันเข้าประเทศ (วันลงทะเบียนชาวต่างชาติครั้งแรก) ส่วน D-4-1 (เรียนภาษา) เข้าร่วมตั้งแต่วันที่ครบ 6 เดือนนับจากวันเข้าประเทศ โดยไม่ต้องสมัครเอง ปี 2569 ค่าเบี้ยประกันรายเดือนของนักเรียนต่างชาติคือ 79,320 วอน (ลดลง 50% จากค่าเฉลี่ยผู้ประกันตนทั้งหมด) และต้องชำระภายในวันที่ 25 ของทุกเดือน หากค้างชำระจะมีดอกเบี้ยและอาจถูกจำกัดการต่ออายุการพำนัก"
+      },
+      "en": {
+        "q": "Must D-2 and D-4 international students enroll in national health insurance?",
+        "a": "Yes. D-2 degree students and D-4-3 school students are automatically enrolled from the date of entry (the initial alien registration date), and D-4-1 language students from six months after entry, with no separate application. In 2026 the monthly student premium is KRW 79,320 (50% off the average subscriber premium), due by the 25th each month. Non-payment adds arrears and can restrict your stay extension."
+      },
+      "caveat": {
+        "ko": "유학생 보험료는 매년 바뀌므로 국민건강보험공단(1577-1000) 확인이 필요합니다.",
+        "th": "ค่าเบี้ยประกันของนักเรียนต่างชาติเปลี่ยนแปลงทุกปี ตรวจสอบกับสำนักงานประกันสุขภาพแห่งชาติ (1577-1000)",
+        "en": "The student premium changes yearly; confirm it with the National Health Insurance Service (1577-1000)."
+      },
+      "related": {
+        "calculators": [],
+        "guides": [
+          "/en/articles/korea-net-salary-calculator-2026"
+        ],
+        "keywords": [
+          "유학생 건강보험",
+          "D-2 건강보험",
+          "D-4 건강보험",
+          "79,320원",
+          "건강보험 당연가입",
+          "international student NHIS"
+        ]
+      }
+    },
+    {
+      "id": "FAQ-13",
+      "category": "insurance",
+      "targetVisas": [
+        "E-9",
+        "H-2",
+        "E-7",
+        "F-2",
+        "F-6"
+      ],
+      "topic": "국민연금 상호주의와 출국 반환일시금",
+      "ko": {
+        "q": "외국인 근로자 국민연금은 국적에 따라 다른가요? 출국할 때 돌려받나요?",
+        "a": "네. 국민연금법 제126조 상호주의에 따라 본국법이 대한민국 국민에게 국민연금에 상응하는 연금을 적용하지 않으면 가입에서 제외될 수 있습니다. 2026년 3월 국민연금공단 조사에서 태국은 '사업장 당연적용·지역 적용제외' 국가라 직장 근로자는 국민연금(2026년 9.5%, 근로자 4.75%)에 가입하고 지역가입자는 제외됩니다. 네팔·미얀마·방글라데시 등 사업장·지역 모두 적용제외인 국가의 근로자는 국민연금을 떼지 않습니다. 출국 시 반환일시금은 E-8·E-9·H-2이면 국적과 무관하게 지급되고, 태국은 최소 1년 이상 가입해야 받습니다."
+      },
+      "th": {
+        "q": "กองทุนบำเหน็จบำนาญแห่งชาติของพนักงานต่างชาติแตกต่างตามสัญชาติไหม? ตอนออกจากประเทศขอคืนได้ไหม?",
+        "a": "แตกต่าง ตามหลักถ้อยทีถ้อยอาศัยในมาตรา 126 ของกฎหมายกองทุนบำเหน็จบำนาญแห่งชาติ หากกฎหมายของประเทศต้นทางไม่ให้สิทธิคนเกาหลีในลักษณะเดียวกัน ชาวต่างชาติอาจไม่ต้องเข้าร่วม จากการสำรวจของกองทุนบำเหน็จบำนาญแห่งชาติเมื่อเดือนมีนาคม 2569 ประเทศไทยเป็นประเทศที่ \"บังคับใช้ในสถานประกอบการ แต่ยกเว้นผู้สมัครตามพื้นที่\" ดังนั้นลูกจ้างในสถานประกอบการเข้าร่วมกองทุน (ปี 2569 อัตรา 9.5% ลูกจ้างจ่าย 4.75%) ส่วนผู้สมัครตามพื้นที่ไม่ต้องเข้าร่วม ประเทศที่ยกเว้นทั้งสองแบบ เช่น เนปาล เมียนมา บังกลาเทศ ลูกจ้างจะไม่ถูกหักเงินสมทบ เมื่อออกจากประเทศ เงินคืนก้อนเดียวจะจ่ายให้ E-8 E-9 H-2 ทุกสัญชาติ และสำหรับประเทศไทยต้องสมทบอย่างน้อย 1 ปีจึงจะได้รับ"
+      },
+      "en": {
+        "q": "Does national pension for foreign workers depend on nationality? Can I get a refund when I leave?",
+        "a": "Yes. Under the reciprocity rule in Article 126 of the National Pension Act, you may be excluded if your home country does not extend a comparable pension to Koreans. In the March 2026 National Pension Service survey, Thailand was a workplace-mandatory, regional-excluded country, so employees join (9.5% in 2026, 4.75% employee share) while regional subscribers are excluded. Workers from countries excluded for both, such as Nepal, Myanmar, and Bangladesh, pay no pension. On departure, a lump-sum refund is paid to E-8, E-9, and H-2 regardless of nationality, and Thailand requires at least one year of contributions."
+      },
+      "caveat": {
+        "ko": "국가별 분류와 반환일시금 기준은 바뀔 수 있으니 국민연금공단(1355)에서 확인하세요.",
+        "th": "การจัดกลุ่มประเทศและเงื่อนไขเงินคืนอาจเปลี่ยนแปลง ตรวจสอบกับสำนักงานกองทุนบำเหน็จบำนาญแห่งชาติ (1355)",
+        "en": "Country classifications and refund rules can change; confirm with the National Pension Service (1355)."
+      },
+      "related": {
+        "calculators": [
+          "salary"
+        ],
+        "guides": [
+          "/articles/korea-net-salary-severance-calculator-2026",
+          "/th/articles/korea-net-salary-severance-calculator-2026"
+        ],
+        "keywords": [
+          "외국인 국민연금 상호주의",
+          "국민연금 반환일시금",
+          "태국 국민연금",
+          "E-9 국민연금",
+          "국민연금 4.75%",
+          "NPS reciprocity"
+        ]
+      }
+    },
+    {
+      "id": "FAQ-14",
+      "category": "insurance",
+      "targetVisas": [
+        "E-9",
+        "H-2",
+        "E-7",
+        "F-2",
+        "F-6"
+      ],
+      "topic": "건강보험 직장가입·지역가입 6개월 기준과 장기요양 제외",
+      "ko": {
+        "q": "직장이 없거나 퇴사하면 건강보험료는 어떻게 되나요?",
+        "a": "적용사업장에 고용되면 입사일부터 직장가입자로 보험료(2026년 보험료율 7.19%, 근로자·사업주 50%씩)를 냅니다. 직장가입자가 아니면 입국일부터 6개월이 지난 날 지역가입자가 되며, F-5·F-6·D-2·D-4-3·E-9 등은 입국일부터 가입됩니다. 2026년 외국인 지역가입자 평균 보험료는 건강보험 140,210원+장기요양 18,420원=158,630원이고, E-9·H-2는 장기요양보험 제외를 신청할 수 있습니다. 퇴사했다고 보험료가 자동으로 끝나는 것은 아닙니다."
+      },
+      "th": {
+        "q": "ถ้าไม่มีงานหรือลาออกแล้ว เบี้ยประกันสุขภาพจะจ่ายอย่างไร?",
+        "a": "เมื่อถูกจ้างในสถานประกอบการที่เข้าเกณฑ์จะเป็นผู้ประกันตนโดยนายจ้างตั้งแต่วันเริ่มงาน โดยจ่ายเบี้ย (ปี 2569 อัตรา 7.19% นายจ้างและลูกจ้างจ่ายฝ่ายละ 50%) หากไม่ใช่ผู้ประกันตนโดยนายจ้าง จะเป็นผู้ประกันตนตามพื้นที่ตั้งแต่วันที่ครบ 6 เดือนนับจากวันเข้าประเทศ ส่วน F-5 F-6 D-2 D-4-3 E-9 เข้าร่วมตั้งแต่วันเข้าประเทศ ปี 2569 ค่าเฉลี่ยผู้ประกันตนตามพื้นที่ชาวต่างชาติคือประกันสุขภาพ 140,210 วอน บวกประกันการดูแลระยะยาว 18,420 วอน รวม 158,630 วอน และ E-9 H-2 ขอยกเว้นประกันการดูแลระยะยาวได้ การลาออกไม่ได้ทำให้หมดหน้าที่จ่ายเบี้ยโดยอัตโนมัติ"
+      },
+      "en": {
+        "q": "What happens to my health insurance premium if I have no job or leave my job?",
+        "a": "If you are employed at a covered workplace, you pay as an employee subscriber from your first day (2026 rate 7.19%, split 50/50 with the employer). Otherwise you become a regional subscriber six months after entry; F-5, F-6, D-2, D-4-3, and E-9 join from entry. In 2026 the average foreign regional premium is KRW 140,210 for health plus KRW 18,420 for long-term care, totaling KRW 158,630, and E-9 and H-2 workers can apply to opt out of long-term care. Leaving a job does not automatically end your premium."
+      },
+      "caveat": {
+        "ko": "보험료율과 기준은 매년 바뀌므로 국민건강보험공단(1577-1000)에서 확인하세요.",
+        "th": "อัตราและเกณฑ์เปลี่ยนทุกปี ตรวจสอบกับสำนักงานประกันสุขภาพแห่งชาติ (1577-1000)",
+        "en": "Rates and thresholds change yearly; confirm with the National Health Insurance Service (1577-1000)."
+      },
+      "related": {
+        "calculators": [
+          "salary"
+        ],
+        "guides": [
+          "/en/articles/korea-net-salary-severance-calculator-2026"
+        ],
+        "keywords": [
+          "외국인 건강보험료",
+          "지역가입 6개월",
+          "직장가입 7.19%",
+          "장기요양보험 제외",
+          "158,630원",
+          "NHIS foreigner"
+        ]
+      }
+    },
+    {
+      "id": "FAQ-15",
+      "category": "insurance",
+      "targetVisas": [
+        "E-9",
+        "H-2",
+        "E-7",
+        "F-2",
+        "F-6"
+      ],
+      "topic": "E-9·H-2 출국만기보험과 E-7·F-2·F-6 법정 퇴직금",
+      "ko": {
+        "q": "E-9·H-2의 출국만기보험과 E-7·F-2·F-6의 퇴직금은 어떻게 다른가요?",
+        "a": "E-9·H-2는 법정 퇴직금 대신 출국만기보험으로 받습니다. 사용자가 매월 고용허가서상 월 통상임금의 8.3%를 납입하고, 같은 사업장에서 1년 이상 근무한 뒤 출국하면 출국한 때부터 14일 이내에 적립금을 받습니다. 보험금이 법정 퇴직금보다 적으면 사용자가 차액을 지급해야 합니다. E-7·F-2·F-6 등은 한국인과 같이 1년 이상·4주 평균 주 15시간 이상 일하면 퇴직금(1일 평균임금×30일×재직일수÷365)을 퇴직 후 14일 이내에 받습니다."
+      },
+      "th": {
+        "q": "ประกันเงินสำรองเมื่อออกจากประเทศของ E-9 H-2 ต่างจากเงินชดเชยการออกจากงานของ E-7 F-2 F-6 อย่างไร?",
+        "a": "E-9 และ H-2 ได้รับเงินผ่านประกันเงินสำรองเมื่อออกจากประเทศแทนเงินชดเชยตามกฎหมาย นายจ้างนำส่ง 8.3% ของค่าจ้างปกติรายเดือนตามใบอนุญาตจ้างทุกเดือน เมื่อทำงานในสถานประกอบการเดิมครบ 1 ปีขึ้นไปแล้วออกจากประเทศ จะได้รับเงินสะสมภายใน 14 วันนับจากวันที่ออกจากประเทศ หากเงินประกันน้อยกว่าเงินชดเชยตามกฎหมาย นายจ้างต้องจ่ายส่วนต่างให้ ส่วน E-7 F-2 F-6 เป็นต้น ได้รับเงินชดเชยเหมือนคนเกาหลีเมื่อทำงานครบ 1 ปีและเฉลี่ยอย่างน้อย 15 ชั่วโมงต่อสัปดาห์ใน 4 สัปดาห์ (ค่าจ้างเฉลี่ยต่อวัน × 30 วัน × จำนวนวันทำงาน ÷ 365) ภายใน 14 วันหลังลาออก"
+      },
+      "en": {
+        "q": "How does the departure maturity insurance for E-9 and H-2 differ from severance pay for E-7, F-2, and F-6?",
+        "a": "E-9 and H-2 workers receive departure maturity insurance instead of statutory severance. The employer pays 8.3% of the monthly ordinary wage stated in the employment permit each month, and after one year at the same workplace the worker receives the savings within 14 days of departure. If the insurance payout is less than statutory severance, the employer must pay the difference. E-7, F-2, F-6 workers and others get statutory severance like Koreans after one year and an average of 15 hours a week over four weeks (daily average wage × 30 days × days worked ÷ 365), within 14 days of leaving."
+      },
+      "caveat": {
+        "ko": "법정 퇴직금과의 차액 계산·지급은 고용노동부(1350)에서 확인하세요.",
+        "th": "การคำนวณและจ่ายส่วนต่างจากเงินชดเชยตามกฎหมาย ตรวจสอบกับกระทรวงการจ้างงานและแรงงาน (1350)",
+        "en": "Check the difference against statutory severance with the Ministry of Employment and Labor (1350)."
+      },
+      "related": {
+        "calculators": [
+          "severance"
+        ],
+        "guides": [
+          "/articles/korea-severance-pay-minimum-wage-calculator",
+          "/en/articles/korea-severance-pay-minimum-wage-calculator"
+        ],
+        "keywords": [
+          "출국만기보험",
+          "E-9 퇴직금",
+          "H-2 퇴직금",
+          "외국인 퇴직금",
+          "8.3%",
+          "departure maturity insurance"
+        ]
+      }
+    },
+    {
+      "id": "FAQ-16",
+      "category": "housing",
+      "targetVisas": [
+        "E-9",
+        "H-2",
+        "E-7",
+        "D-2",
+        "D-4",
+        "F-2",
+        "F-6"
+      ],
+      "topic": "체류지 변경신고(전입신고)·확정일자·대항력",
+      "ko": {
+        "q": "이사하면 전입신고는 어떻게 하고, 보증금은 어떻게 보호하나요?",
+        "a": "외국인은 주민등록 전입신고 대신 전입한 날부터 15일 이내에 체류지 변경신고를 합니다(주민센터·출입국·외국인청 또는 하이코리아). 외국인등록과 체류지 변경신고는 전입신고를 갈음하므로, 집을 인도받고 신고를 마치면 다음 날부터 대항력이 생깁니다. 임대차계약서를 가지고 주민센터에서 확정일자를 받으면 우선변제권까지 갖춥니다. 기한을 넘기면 100만원 이하 벌금 대상이고, 이사 당일 신고와 확정일자를 함께 처리하세요."
+      },
+      "th": {
+        "q": "ย้ายบ้านต้องแจ้งที่อยู่ใหม่อย่างไร และปกป้องเงินมัดจำอย่างไร?",
+        "a": "ชาวต่างชาติแจ้งเปลี่ยนที่พำนักภายใน 15 วันนับจากวันย้ายเข้า (ที่สำนักงานเขต/ศูนย์บริการประชาชน สำนักงานตรวจคนเข้าเมือง หรือ HiKorea) แทนการแจ้งย้ายเข้าทะเบียนราษฎร การลงทะเบียนชาวต่างชาติและการแจ้งเปลี่ยนที่พำนักถือแทนการแจ้งย้ายเข้า ดังนั้นเมื่อรับมอบบ้านและแจ้งแล้ว สิทธิต่อสู้บุคคลภายนอกจะเริ่มตั้งแต่วันถัดไป นำสัญญาเช่าไปขอวันรับรองสัญญาที่ศูนย์บริการประชาชนเพื่อให้ได้สิทธิได้รับชำระก่อนเจ้าหนี้รายอื่น หากเลยกำหนดมีโทษปรับไม่เกิน 1 ล้านวอน ควรแจ้งและขอวันรับรองในวันย้ายเข้าทันที"
+      },
+      "en": {
+        "q": "When I move, how do I report my new address and protect my deposit?",
+        "a": "Foreigners report a change of residence within 15 days of moving in (at the community center, immigration office, or HiKorea) instead of a resident registration move-in report. Alien registration and the change-of-residence report replace the move-in report, so your right to oppose third parties starts the day after you take possession and report. Getting a confirmed date on the lease at the community center also gives you priority repayment. Missing the deadline carries a fine of up to KRW 1 million; report and get the confirmed date on moving day."
+      },
+      "related": {
+        "calculators": [
+          "loan"
+        ],
+        "guides": [],
+        "keywords": [
+          "체류지 변경신고",
+          "전입신고",
+          "확정일자",
+          "대항력",
+          "우선변제권",
+          "외국인 이사",
+          "임대차 보호"
+        ]
+      }
+    },
+    {
+      "id": "FAQ-17",
+      "category": "housing",
+      "targetVisas": [
+        "E-9",
+        "H-2",
+        "E-7",
+        "D-2",
+        "D-4",
+        "F-2",
+        "F-6"
+      ],
+      "topic": "전월세신고제와 계약갱신요구권",
+      "ko": {
+        "q": "전월세 신고는 누가 하나요? 계약갱신요구권도 외국인에게 적용되나요?",
+        "a": "수도권·광역시·세종시에서 보증금 6,000만원 초과 또는 월세 30만원 초과인 주택 임대차계약은 계약 체결일부터 30일 이내 임대인과 임차인이 공동으로 신고해야 합니다(외국인도 동일). 외국인 임차인도 주택임대차보호법 보호를 받아 최초 2년 임대차 후 1회 2년 계약갱신을 요구할 수 있고, 차임·보증금 증감 없이 갱신할 때는 5%를 넘는 인상을 청구할 수 없습니다."
+      },
+      "th": {
+        "q": "ใครต้องแจ้งสัญญาเช่าที่อยู่อาศัย และสิทธิขอต่อสัญญาเช่าใช้กับชาวต่างชาติไหม?",
+        "a": "ในเขตเมืองหลวง เขตมหานคร และเมืองเซจง สัญญาเช่าที่มีเงินมัดจำเกิน 60 ล้านวอน หรือค่าเช่าเกิน 300,000 วอนต่อเดือน ต้องแจ้งร่วมกันระหว่างผู้ให้เช่าและผู้เช่าภายใน 30 วันนับจากวันทำสัญญา (ชาวต่างชาติก็เหมือนกัน) ผู้เช่าชาวต่างชาติได้รับความคุ้มครองตามกฎหมายเช่าที่อยู่อาศัยเช่นกัน สามารถขอต่อสัญญาอีก 2 ปีได้ 1 ครั้งหลังสัญญาแรก 2 ปี และในกรณีต่อสัญญาโดยไม่มีการตกลงค่าเช่าใหม่ ผู้ให้เช่าจะเรียกเพิ่มเกิน 5% ไม่ได้"
+      },
+      "en": {
+        "q": "Who reports a housing lease, and does the right to renew apply to foreigners?",
+        "a": "In the capital area, metropolitan cities, and Sejong, a housing lease with a deposit over KRW 60 million or monthly rent over KRW 300,000 must be jointly reported by landlord and tenant within 30 days of signing (foreigners included). Foreign tenants are also protected by the Housing Lease Protection Act: you can request one 2-year renewal after the first 2-year term, and a renewal with no new agreement on rent cannot raise the rent by more than 5%."
+      },
+      "related": {
+        "calculators": [
+          "loan"
+        ],
+        "guides": [],
+        "keywords": [
+          "전월세 신고제",
+          "임대차 신고",
+          "계약갱신요구권",
+          "5% 상한",
+          "주택임대차보호법",
+          "외국인 세입자"
+        ]
+      }
+    },
+    {
+      "id": "FAQ-18",
+      "category": "housing",
+      "targetVisas": [
+        "E-9",
+        "H-2",
+        "E-7",
+        "D-2",
+        "D-4",
+        "F-2",
+        "F-6"
+      ],
+      "topic": "외국인 전세보증금 반환보증(HUG)",
+      "ko": {
+        "q": "외국인도 전세보증금 반환보증에 가입할 수 있나요?",
+        "a": "네. HUG 전세보증금반환보증은 개인·법인·외국인 모두 가입할 수 있습니다. 외국인등록증(또는 거소신고증), 체류지 변경신고와 확정일자를 갖춘 계약, 실제 거주, 계약기간 1년 이상, 보증금 수도권 7억원·그 외 지역 5억원 이하 등의 요건을 모두 갖춰야 합니다. 신청은 잔금일과 전입신고일 중 늦은 날부터 계약기간의 1/2이 지나기 전에 HUG·위탁은행·모바일 앱으로 하세요."
+      },
+      "th": {
+        "q": "ชาวต่างชาติทำประกันคืนเงินมัดจำการเช่า ได้ไหม?",
+        "a": "ได้ ประกันคืนเงินมัดจำการเช่าของ HUG เปิดให้บุคคลทั่วไป นิติบุคคล และชาวต่างชาติสมัครได้ ต้องมีบัตรลงทะเบียนชาวต่างชาติ (หรือใบรับรองการแจ้งที่พักอาศัย), สัญญาที่มีการแจ้งเปลี่ยนที่พำนักและวันรับรองสัญญา, อยู่อาศัยจริง, ระยะสัญญา 1 ปีขึ้นไป, เงินมัดจำไม่เกิน 700 ล้านวอนในเขตเมืองหลวงหรือ 500 ล้านวอนในภูมิภาคอื่น ยื่นขอได้ตั้งแต่เงินงวดสุดท้ายหรือวันแจ้งย้ายเข้า (แล้วแต่วันใดช้ากว่า) จนถึงก่อนครึ่งหนึ่งของระยะสัญญา ผ่าน HUG ธนาคารที่ได้รับมอบหมาย หรือแอปมือถือ"
+      },
+      "en": {
+        "q": "Can foreigners join a jeonse deposit return guarantee?",
+        "a": "Yes. HUG's jeonse deposit return guarantee is open to individuals, companies, and foreigners. You need an ARC (or residence card), a lease reported as a change of residence with a confirmed date, actual occupancy, a term of at least one year, and a deposit of up to KRW 700 million in the capital area or KRW 500 million elsewhere. Apply between the later of the balance-payment date and the move-in report date and halfway through the lease term, via HUG, a partner bank, or the mobile app."
+      },
+      "caveat": {
+        "ko": "보증금 상한·선순위채권·신청기한 등 세부 요건은 HUG(1566-9009) 확인이 필요합니다.",
+        "th": "เงื่อนไขวงเงินมัดจำ สิทธิเรียกร้องก่อนหน้า และกำหนดเวลาสมัคร ตรวจสอบกับ HUG (1566-9009)",
+        "en": "The deposit cap, senior claims, and application deadline must be confirmed with HUG (1566-9009)."
+      },
+      "related": {
+        "calculators": [
+          "loan"
+        ],
+        "guides": [],
+        "keywords": [
+          "전세보증금 반환보증",
+          "HUG",
+          "외국인 전세보증",
+          "보증금 보호",
+          "확정일자",
+          "jeonse guarantee"
+        ]
+      }
+    },
+    {
+      "id": "FAQ-19",
+      "category": "housing",
+      "targetVisas": [
+        "E-7",
+        "F-2",
+        "F-6"
+      ],
+      "topic": "외국인 주택 취득세와 생애최초 감면(국민 한정)",
+      "ko": {
+        "q": "외국인이 집을 사면 취득세는 얼마인가요? 생애최초 감면도 받나요?",
+        "a": "외국인도 1주택 취득 시 취득세율 1~3%(6억원 이하 1%, 6~9억원 구간은 계산식 적용, 9억원 초과 3%)를 똑같이 적용받습니다. 다만 2026년 1월 1일 이후 취득분부터 생애최초 주택 취득세 감면은 '대한민국 국민' 본인만 받을 수 있어 외국 국적자는 대상이 아닙니다. 외국인은 부동산 거래신고 외에 외국인등록번호로 취득 신고·납부를 해야 하니 관할 주민센터·세무서에 확인하세요."
+      },
+      "th": {
+        "q": "ชาวต่างชาติซื้อบ้านเสียภาษีโอนกรรมสิทธิ์เท่าไหร่? ได้รับการยกเว้นสำหรับผู้ซื้อบ้านหลังแรกไหม?",
+        "a": "ชาวต่างชาติเสียภาษีโอนกรรมสิทธิ์บ้านหลังแรกในอัตรา 1–3% เหมือนกัน (ไม่เกิน 600 ล้านวอน 1%, ช่วง 600–900 ล้านวอนใช้สูตรคำนวณ, เกิน 900 ล้านวอน 3%) แต่สำหรับการได้มาหลังวันที่ 1 มกราคม 2569 การยกเว้น/ลดหย่อนภาษีสำหรับผู้ซื้อบ้านหลังแรกใช้ได้เฉพาะ \"คนสัญชาติเกาหลี\" เท่านั้น ชาวต่างชาติจึงไม่เข้าเกณฑ์ นอกจากแจ้งการซื้อขายอสังหาริมทรัพย์แล้ว ชาวต่างชาติต้องแจ้งและชำระภาษีด้วยเลขประจำตัวชาวต่างชาติ ตรวจสอบกับศูนย์บริการประชาชนหรือสำนักงานสรรพากรในพื้นที่"
+      },
+      "en": {
+        "q": "How much acquisition tax does a foreigner pay on a home, and can foreigners get the first-home relief?",
+        "a": "Foreigners pay the same 1–3% acquisition tax on a first home (1% up to KRW 600 million, a formula for KRW 600–900 million, 3% above KRW 900 million). However, for homes acquired on or after 1 January 2026, the first-home acquisition tax relief is limited to Korean nationals, so foreign nationals do not qualify. Foreigners must also file and pay using their alien registration number in addition to the real estate transaction report; check with the local community center or tax office."
+      },
+      "caveat": {
+        "ko": "세율과 감면 요건은 국세청(126) 및 관할 지방자치단체 기준 확인이 필요합니다.",
+        "th": "อัตราภาษีและเงื่อนไขการยกเว้นต้องตรวจสอบตามเกณฑ์ของกรมสรรพากร (126) และหน่วยงานท้องถิ่นที่เกี่ยวข้อง",
+        "en": "Tax rates and relief conditions must be confirmed with the National Tax Service (126) and the local government."
+      },
+      "related": {
+        "calculators": [
+          "acqtax"
+        ],
+        "guides": [
+          "/articles/korea-housing-acquisition-tax-calculator",
+          "/en/articles/korea-housing-acquisition-tax-calculator"
+        ],
+        "keywords": [
+          "외국인 취득세",
+          "생애최초 감면",
+          "대한민국 국민 한정",
+          "주택 취득세",
+          "6억 9억",
+          "부동산 거래신고"
+        ]
+      }
+    },
+    {
+      "id": "FAQ-20",
+      "category": "housing",
+      "targetVisas": [
+        "E-9",
+        "H-2",
+        "E-7",
+        "F-2",
+        "F-6"
+      ],
+      "topic": "외국인 근로자 월세 세액공제",
+      "ko": {
+        "q": "외국인 근로자도 월세 세액공제를 받을 수 있나요?",
+        "a": "네. 외국인등록(또는 국내거소신고)을 한 무주택 세대주이면서 총급여 8,000만원(종합소득금액 7,000만원) 이하이면 외국인 근로자도 월세액 세액공제를 받을 수 있습니다. 임대차계약서 주소와 체류지(외국인등록상 주소)가 같아야 하고, 국민주택 규모 또는 기준시가 4억원 이하 주택이어야 합니다. 총급여 5,500만원 이하는 17%, 5,500만원 초과~8,000만원 이하는 15%를 연 1,000만원 한도로 공제합니다. 임대차계약서·월세 이체 내역·체류지 증빙을 연말정산 때 회사에 제출하세요."
+      },
+      "th": {
+        "q": "พนักงานต่างชาติขอเครดิตภาษีค่าเช่าบ้านได้ไหม?",
+        "a": "ได้ ชาวต่างชาติที่ลงทะเบียนชาวต่างชาติ (หรือแจ้งที่พักอาศัยในประเทศ) และเป็นหัวหน้าครัวเรือนที่ไม่มีบ้านของตัวเอง มีเงินได้ทั้งปีไม่เกิน 80 ล้านวอน (เงินได้รวมไม่เกิน 70 ล้านวอน) ก็ขอเครดิตภาษีค่าเช่าบ้านได้ ที่อยู่ตามสัญญาเช่าต้องตรงกับที่พำนักในทะเบียนชาวต่างชาติ และเป็นบ้านขนาดมาตรฐานหรือราคาประเมินไม่เกิน 400 ล้านวอน เครดิต 17% สำหรับเงินได้ทั้งปีไม่เกิน 55 ล้านวอน และ 15% สำหรับ 55–80 ล้านวอน สูงสุดปีละ 10 ล้านวอน เตรียมสัญญาเช่า หลักฐานการโอนค่าเช่า และหลักฐานที่พำนัก ยื่นตอนปรับปรุงภาษีสิ้นปี"
+      },
+      "en": {
+        "q": "Can foreign workers claim the monthly rent tax credit?",
+        "a": "Yes. A registered foreigner (or overseas Korean with a domestic residence report) who is a homeowner-free household head with total pay of KRW 80 million or less (comprehensive income KRW 70 million or less) can claim the rent tax credit. The lease address must match your registered residence, and the home must be national-housing size or valued at KRW 400 million or less. The credit is 17% of rent for pay up to KRW 55 million and 15% for KRW 55–80 million, capped at KRW 10 million of rent a year. Submit the lease, rent transfer records, and residence proof in the year-end settlement."
+      },
+      "caveat": {
+        "ko": "공제 요건과 소득 기준은 국세청(126) 기준 확인이 필요합니다.",
+        "th": "เงื่อนไขเครดิตและเกณฑ์รายได้ ต้องตรวจสอบตามเกณฑ์ของกรมสรรพากร (126)",
+        "en": "Credit requirements and income limits must be confirmed with the National Tax Service (126)."
+      },
+      "related": {
+        "calculators": [
+          "salary",
+          "card"
+        ],
+        "guides": [
+          "/en/articles/korea-net-salary-calculator-2026"
+        ],
+        "keywords": [
+          "외국인 월세 세액공제",
+          "월세 세액공제",
+          "무주택 세대주",
+          "총급여 8000만원",
+          "체류지 주소 일치",
+          "rent tax credit"
+        ]
+      }
+    },
+    {
+      "id": "FAQ-21",
+      "category": "banking",
+      "targetVisas": [
+        "E-9",
+        "H-2",
+        "E-7",
+        "D-2",
+        "D-4",
+        "F-2",
+        "F-6"
+      ],
+      "topic": "외국인 은행 계좌 개설과 한도제한계좌",
+      "ko": {
+        "q": "은행 계좌를 개설하려면 무엇이 필요한가요?",
+        "a": "여권과 외국인등록증(또는 모바일 외국인등록증), 그리고 계좌 용도를 증명하는 서류(재직증명서·근로계약서·급여명세서·재학증명서 등)를 준비하세요. 거래 목적을 증명하지 못하면 창구 300만원, ATM·인터넷뱅킹 100만원 한도의 한도제한계좌로만 개설될 수 있고, 나중에 서류를 내면 일반 계좌로 전환됩니다. 카카오뱅크 외국인통장은 만 19세 이상이고 본인 명의의 후불 휴대폰이 있어야 합니다."
+      },
+      "th": {
+        "q": "เปิดบัญชีธนาคารต้องเตรียมอะไรบ้าง?",
+        "a": "เตรียมหนังสือเดินทาง บัตรลงทะเบียนชาวต่างชาติ (หรือบัตรลงทะเบียนชาวต่างชาติแบบมือถือ) และเอกสารยืนยันวัตถุประสงค์ของบัญชี (ใบรับรองการทำงาน สัญญาจ้างงาน สลิปเงินเดือน ใบรับรองการเรียน ฯลฯ) หากพิสูจน์วัตถุประสงค์ไม่ได้ อาจเปิดได้เพียงบัญชีจำกัดวงเงิน (วงเงินที่เคาน์เตอร์ 3 ล้านวอน, ตู้เอทีเอ็มและอินเทอร์เน็ต 1 ล้านวอนต่อวัน) และเมื่อยื่นเอกสารภายหลังสามารถเปลี่ยนเป็นบัญชีทั่วไปได้ บัญชีสำหรับชาวต่างชาติของ KakaoBank ต้องอายุ 19 ปีขึ้นไปและมีเบอร์โทรศัพท์แบบรายเดือนในชื่อตัวเอง"
+      },
+      "en": {
+        "q": "What do I need to open a Korean bank account?",
+        "a": "Bring your passport, ARC (or mobile ARC), and proof of the account's purpose (employment certificate, contract, payslips, enrollment certificate, etc.). Without proof of purpose you may only get a limited account capped at KRW 3 million at a branch and KRW 1 million via ATM or online banking, which can be upgraded later with documents. The KakaoBank foreigner account requires you to be 19 or older and have a postpaid phone in your own name."
+      },
+      "related": {
+        "calculators": [
+          "deposit"
+        ],
+        "guides": [
+          "/articles/korea-online-shopping-foreigner-checklist",
+          "/en/articles/korea-online-shopping-foreigner-checklist"
+        ],
+        "keywords": [
+          "외국인 계좌 개설",
+          "한도제한계좌",
+          "외국인등록증",
+          "카카오뱅크 외국인통장",
+          "재직증명서",
+          "bank account foreigner"
+        ]
+      }
+    },
+    {
+      "id": "FAQ-22",
+      "category": "banking",
+      "targetVisas": [
+        "E-9",
+        "H-2",
+        "E-7",
+        "D-2",
+        "D-4",
+        "F-2",
+        "F-6"
+      ],
+      "topic": "모바일 외국인등록증과 본인인증",
+      "ko": {
+        "q": "모바일 외국인등록증으로 은행 업무를 볼 수 있나요?",
+        "a": "네. 2025년 3월 21일부터 모바일 외국인등록증으로 신한·하나·iM·부산·전북·제주은행의 대면 업무(계좌 개설 등)를 처리할 수 있고, 실물 외국인등록증을 갈음합니다. 다만 은행·업무 범위는 달라질 수 있으니 방문 전에 확인하세요. 은행 앱 가입과 본인인증에는 본인 명의의 후불 휴대폰 번호가 필요하고, 알뜰폰이라면 인증 화면에서 '알뜰폰(MVNO)'을 선택해야 합니다."
+      },
+      "th": {
+        "q": "ใช้บัตรลงทะเบียนชาวต่างชาติแบบมือถือทำธุรกรรมธนาคารได้ไหม?",
+        "a": "ได้ ตั้งแต่วันที่ 21 มีนาคม 2568 บัตรลงทะเบียนชาวต่างชาติแบบมือถือใช้ทำธุรกรรมที่เคาน์เตอร์ของธนาคาร Shinhan, Hana, iM, Busan, Jeonbuk และ Jeju (เช่น เปิดบัญชี) และใช้แทนบัตรจริงได้ แต่วงธุรกรรมและธนาคารอาจแตกต่างกัน ควรสอบถามก่อนไป การสมัครแอปธนาคารและการยืนยันตัวตนต้องมีเบอร์โทรศัพท์แบบรายเดือนในชื่อตัวเอง และหากใช้ MVNO (โทรศัพท์ราคาประหยัด) ต้องเลือกช่อง MVNO ในหน้ายืนยันตัวตน"
+      },
+      "en": {
+        "q": "Can I use the mobile ARC for bank business?",
+        "a": "Yes. Since 21 March 2025, the mobile ARC has been accepted for in-person services such as account opening at Shinhan, Hana, iM, Busan, Jeonbuk, and Jeju banks, and replaces the physical card. Bank and service coverage can vary, so check before visiting. Bank apps and identity verification need a postpaid phone number in your own name, and on an MVNO you must choose the MVNO option on the verification screen."
+      },
+      "related": {
+        "calculators": [],
+        "guides": [],
+        "keywords": [
+          "모바일 외국인등록증",
+          "모바일 신분증",
+          "외국인 본인인증",
+          "알뜰폰 MVNO",
+          "은행 계좌",
+          "mobile ARC"
+        ]
+      }
+    },
+    {
+      "id": "FAQ-23",
+      "category": "banking",
+      "targetVisas": [
+        "E-9",
+        "H-2",
+        "E-7",
+        "F-2",
+        "F-6"
+      ],
+      "topic": "외국인 신용카드·체크카드 발급",
+      "ko": {
+        "q": "외국인도 신용카드·체크카드를 만들 수 있나요?",
+        "a": "네. 외국인등록증과 국내 소득 증빙(재직증명서·급여명세서·근로계약서 등)이 있으면 신용카드를 신청할 수 있지만, 국내 신용 이력이 없으면 한도가 낮거나 심사가 까다로울 수 있습니다. 처음에는 은행 계좌와 연결된 체크카드를 만드는 것이 쉽고, 급여 이체·자동이체 실적을 쌓으면 신용카드 발급에 도움이 됩니다. 카드사별 외국인 발급 기준이 다르므로 상담 후 신청하세요."
+      },
+      "th": {
+        "q": "ชาวต่างชาติทำบัตรเครดิตหรือบัตรเดบิตได้ไหม?",
+        "a": "ได้ หากมีบัตรลงทะเบียนชาวต่างชาติและหลักฐานรายได้ในเกาหลี (ใบรับรองการทำงาน สลิปเงินเดือน สัญญาจ้างงาน ฯลฯ) สามารถสมัครบัตรเครดิตได้ แต่หากไม่มีประวัติเครดิตในเกาหลี วงเงินอาจต่ำหรือการอนุมัติยากขึ้น เริ่มจากบัตรเดบิตที่ผูกกับบัญชีธนาคารจะง่ายกว่า และการฝากเงินเดือนหรือตั้งตัดบัญชีอัตโนมัติจะช่วยให้สมัครบัตรเครดิตง่ายขึ้น เงื่อนไขของชาวต่างชาติแต่ละบริษัทแตกต่างกัน ควรปรึกษาก่อนสมัคร"
+      },
+      "en": {
+        "q": "Can foreigners get a credit or debit card?",
+        "a": "Yes. With an ARC and proof of Korean income (employment certificate, payslips, contract, etc.) you can apply for a credit card, though without a Korean credit history the limit may be low or the review stricter. A debit card linked to your bank account is easier to start with, and salary deposits or automatic payments help with a credit card later. Each card issuer has different rules for foreigners, so ask first."
+      },
+      "related": {
+        "calculators": [
+          "card"
+        ],
+        "guides": [],
+        "keywords": [
+          "외국인 신용카드",
+          "외국인 체크카드",
+          "외국인 카드 발급",
+          "신용 이력",
+          "급여 이체",
+          "credit card foreigner"
+        ]
+      }
+    },
+    {
+      "id": "FAQ-24",
+      "category": "banking",
+      "targetVisas": [
+        "E-9",
+        "H-2",
+        "E-7",
+        "F-2",
+        "F-6"
+      ],
+      "topic": "외국인 ISA 가입과 예금자보호 1억원",
+      "ko": {
+        "q": "외국인도 ISA 계좌를 만들 수 있나요? 예금은 얼마까지 보호되나요?",
+        "a": "ISA는 19세 이상 세법상 거주자(국내 주소가 있거나 183일 이상 거소)면 외국인도 가입할 수 있습니다. 2026년 중개형 ISA는 연 납입한도 2,000만원, 비과세 한도 200만원(서민형 400만원)이고, 외국인은 외국인등록증·소득금액증명원 등을 준비해 지점에서 개설하는 경우가 많습니다. 예금은 2025년 9월 1일부터 1인당 원금과 이자를 합해 1억원까지 예금자보호가 적용되고, 이자소득에는 15.4% 세금이 붙습니다."
+      },
+      "th": {
+        "q": "ชาวต่างชาติเปิดบัญชี ISA ได้ไหม? เงินฝากได้รับการคุ้มครองเท่าไหร่?",
+        "a": "บัญชี ISA เปิดได้สำหรับผู้มีถิ่นที่อยู่ทางภาษี (มีที่อยู่หรือพำนักในเกาหลี 183 วันขึ้นไป) อายุ 19 ปีขึ้นไป ชาวต่างชาติก็เปิดได้ ปี 2569 บัญชี ISA แบบตัวกลางมีวงเงินฝากปีละ 20 ล้านวอน และยกเว้นภาษี 2 ล้านวอน (แบบผู้มีรายได้น้อย 4 ล้านวอน) ชาวต่างชาติมักต้องเตรียมบัตรลงทะเบียนชาวต่างชาติและหนังสือรับรองรายได้ไปเปิดที่สาขา ตั้งแต่วันที่ 1 กันยายน 2568 เงินฝากได้รับการคุ้มครองเงินต้นและดอกเบี้ยรวมกันไม่เกิน 100 ล้านวอนต่อคน และดอกเบี้ยเงินฝากเสียภาษี 15.4%"
+      },
+      "en": {
+        "q": "Can foreigners open an ISA, and how much of a deposit is protected?",
+        "a": "An ISA is open to tax residents aged 19 or older (a Korean address or 183 days of residence), including foreigners. In 2026 a brokerage ISA allows KRW 20 million of deposits a year with a KRW 2 million tax-free allowance (KRW 4 million for low-income savers), and foreigners often open one at a branch with an ARC and income certificate. Since 1 September 2025, deposits are protected up to KRW 100 million per person including principal and interest, and interest income is taxed at 15.4%."
+      },
+      "caveat": {
+        "ko": "ISA 자격·한도와 세금은 국세청(126) 및 금융기관 확인이 필요합니다.",
+        "th": "สิทธิและวงเงิน ISA รวมถึงภาษี ต้องตรวจสอบตามเกณฑ์ของกรมสรรพากร (126) และสถาบันการเงิน",
+        "en": "ISA eligibility, limits, and tax must be confirmed with the National Tax Service (126) and your financial institution."
+      },
+      "related": {
+        "calculators": [
+          "isa",
+          "deposit",
+          "compound"
+        ],
+        "guides": [],
+        "keywords": [
+          "외국인 ISA",
+          "ISA 가입 조건",
+          "거주자 183일",
+          "예금자보호 1억원",
+          "이자소득세 15.4%",
+          "ISA foreigner"
+        ]
+      }
+    },
+    {
+      "id": "FAQ-25",
+      "category": "banking",
+      "targetVisas": [
+        "E-9",
+        "H-2",
+        "E-7",
+        "D-2",
+        "D-4",
+        "F-2",
+        "F-6"
+      ],
+      "topic": "해외송금·환전과 대리 송금 주의",
+      "ko": {
+        "q": "번 돈을 본국으로 송금하거나 환전하려면 어떻게 하나요?",
+        "a": "은행 앱이나 영업점에서 본인 명의 계좌로 해외송금을 신청할 수 있고, 외국인등록증과 받는 사람의 계좌 정보(영문 이름·계좌번호·SWIFT 코드)가 필요합니다. 환율과 수수료는 은행·앱마다 다르니 같은 금액이라도 비교해 보내고, 환전은 은행·공항·환전소의 환율을 비교하세요. 급여를 대신 보내주는 대리 송금이나 타인 계좌 대여는 금융사기·외환법 위반이 될 수 있으니 본인 계좌만 쓰세요."
+      },
+      "th": {
+        "q": "จะโอนเงินกลับประเทศหรือแลกเงินอย่างไร?",
+        "a": "โอนเงินต่างประเทศผ่านแอปหรือสาขาธนาคารได้จากบัญชีในชื่อตัวเอง ต้องใช้บัตรลงทะเบียนชาวต่างชาติและข้อมูลบัญชีผู้รับ (ชื่อภาษาอังกฤษ เลขที่บัญชี รหัส SWIFT) อัตราแลกเปลี่ยนและค่าธรรมเนียมแต่ละธนาคารและแอปไม่เท่ากัน ควรเปรียบเทียบก่อนโอน และเปรียบเทียบอัตราแลกเปลี่ยนระหว่างธนาคาร สนามบิน และร้านแลกเงิน การโอนแทนกันหรือให้คนอื่นยืมบัญชีอาจเข้าข่ายฉ้อโกงทางการเงินหรือผิดกฎหมายควบคุมการแลกเปลี่ยนเงิน ควรใช้บัญชีของตัวเองเท่านั้น"
+      },
+      "en": {
+        "q": "How do I send money home or exchange currency?",
+        "a": "You can send money abroad from your own account via a bank app or branch; you need your ARC and the recipient's details (name in English, account number, SWIFT code). Exchange rates and fees differ by bank and app, so compare before sending, and compare bank, airport, and exchange-office rates for currency. Sending money for someone else or lending your account can constitute financial fraud or violate foreign exchange rules, so use only your own account."
+      },
+      "related": {
+        "calculators": [
+          "deposit"
+        ],
+        "guides": [],
+        "keywords": [
+          "외국인 해외송금",
+          "본국 송금",
+          "환전",
+          "SWIFT",
+          "대리 송금 금지",
+          "remittance foreigner"
+        ]
+      }
+    },
+    {
+      "id": "FAQ-26",
+      "category": "telecom",
+      "targetVisas": [
+        "E-9",
+        "H-2",
+        "E-7",
+        "D-2",
+        "D-4",
+        "F-2",
+        "F-6"
+      ],
+      "topic": "입국 직후 여권 선불 SIM·eSIM (90일 제한)",
+      "ko": {
+        "q": "외국인등록증이 나오기 전에 휴대폰을 쓸 수 있나요?",
+        "a": "네. 여권만으로 공항·통신사 매장에서 선불 SIM·eSIM을 개통해 전화와 데이터를 바로 쓸 수 있습니다. 다만 여권으로 개통한 선불 번호는 가입일부터 90일까지만 유효하고, 대리점 방문 개통만 되며 회선은 1개로 제한됩니다. 외국인등록증을 받으면 통신사 매장에서 명의 정보를 바꿔 같은 번호를 계속 쓰고 후불 요금제로 전환할 수 있습니다."
+      },
+      "th": {
+        "q": "ใช้โทรศัพท์ได้ก่อนได้รับบัตรลงทะเบียนชาวต่างชาติไหม?",
+        "a": "ได้ ใช้หนังสือเดินทางอย่างเดียวเปิดซิมเติมเงินหรือ eSIM ได้ที่สนามบินหรือร้านผู้ให้บริการโทรศัพท์ ใช้โทรและอินเทอร์เน็ตได้ทันที แต่เบอร์เติมเงินที่เปิดด้วยหนังสือเดินทางใช้ได้เพียง 90 วันนับจากวันสมัคร ต้องเปิดที่ร้านเท่านั้น และจำกัด 1 เลขหมาย เมื่อได้รับบัตรลงทะเบียนชาวต่างชาติแล้ว นำไปเปลี่ยนข้อมูลชื่อที่ร้านเพื่อใช้เบอร์เดิมต่อและเปลี่ยนเป็นแบบรายเดือนได้"
+      },
+      "en": {
+        "q": "Can I use a phone before my ARC arrives?",
+        "a": "Yes. With just your passport you can activate a prepaid SIM or eSIM at the airport or a carrier store and use calls and data right away. A passport-activated prepaid number is valid for only 90 days, must be opened in person at a store, and is limited to one line. After you get your ARC, update your name details at the store to keep the same number and switch to a postpaid plan."
+      },
+      "related": {
+        "calculators": [],
+        "guides": [
+          "/articles/korea-online-shopping-foreigner-checklist",
+          "/en/articles/korea-online-shopping-foreigner-checklist"
+        ],
+        "keywords": [
+          "외국인 선불 유심",
+          "여권 개통",
+          "eSIM",
+          "90일",
+          "외국인등록증 명의변경",
+          "prepaid SIM foreigner"
+        ]
+      }
+    },
+    {
+      "id": "FAQ-27",
+      "category": "telecom",
+      "targetVisas": [
+        "E-9",
+        "H-2",
+        "E-7",
+        "D-2",
+        "D-4",
+        "F-2",
+        "F-6"
+      ],
+      "topic": "외국인등록증 발급 후 후불·알뜰폰 선택",
+      "ko": {
+        "q": "외국인등록증이 나오면 휴대폰 요금제를 어떤 걸 쓰는 게 좋나요?",
+        "a": "외국인등록증이 있으면 후불·선불 요금제와 알뜰폰(MVNO) 가입이 가능하고, 본인 명의 한국 계좌나 한국 발급 카드로 자동이체를 걸 수 있습니다. 알뜰폰은 통신 3사 망을 빌려 쓰면서 월 2만원 안팎의 저렴한 요금제가 많아 장기 체류 외국인에게 유리합니다. 후불 가입 시 남은 체류기간이 90일 이상인지, 통신사별 회선 수 제한이 있는지 미리 확인하세요."
+      },
+      "th": {
+        "q": "เมื่อได้บัตรลงทะเบียนชาวต่างชาติแล้ว ควรใช้แพ็กเกจโทรศัพท์แบบไหน?",
+        "a": "เมื่อมีบัตรลงทะเบียนชาวต่างชาติแล้ว สมัครได้ทั้งแบบรายเดือน แบบเติมเงิน และ MVNO (โทรศัพท์ราคาประหยัด) โดยผูกตัดบัญชีกับบัญชีหรือบัตรที่ออกในเกาหลีในชื่อตัวเองได้ MVNO ใช้เครือข่ายของ 3 ค่ายหลักและมีแพ็กเกจประมาณเดือนละ 20,000 วอน ซึ่งคุ้มสำหรับชาวต่างชาติที่พำนักระยะยาว ก่อนสมัครแบบรายเดือนควรตรวจสอบว่าวันหมดอายุการพำนักเหลือ 90 วันขึ้นไป และมีข้อจำกัดจำนวนเลขหมายของแต่ละค่ายหรือไม่"
+      },
+      "en": {
+        "q": "After my ARC arrives, which mobile plan should I use?",
+        "a": "With an ARC you can sign up for postpaid, prepaid, or an MVNO (low-cost carrier) and set up automatic payment from your Korean account or card. MVNOs use the three major networks and often cost around KRW 20,000 a month, which suits long-stay foreigners. Before choosing postpaid, check that at least 90 days remain on your stay and whether the carrier limits the number of lines."
+      },
+      "related": {
+        "calculators": [],
+        "guides": [],
+        "keywords": [
+          "외국인 알뜰폰",
+          "외국인 후불 요금제",
+          "MVNO",
+          "본인 명의 휴대폰",
+          "체류기간 90일",
+          "postpaid MVNO foreigner"
+        ]
+      }
+    },
+    {
+      "id": "FAQ-28",
+      "category": "telecom",
+      "targetVisas": [
+        "E-9",
+        "H-2",
+        "E-7",
+        "D-2",
+        "D-4",
+        "F-2",
+        "F-6"
+      ],
+      "topic": "타인 명의 휴대폰 개통·대여 금지",
+      "ko": {
+        "q": "한국인 친구 명의로 휴대폰을 개통해 쓰면 안 되나요?",
+        "a": "안 됩니다. 전기통신사업법은 통신 서비스를 타인의 통신용으로 제공하는 것을 금지하고, 위반하면 1년 이하 징역 또는 5천만원 이하 벌금에 처할 수 있습니다. 본인 명의가 아니면 은행·정부 서비스 본인인증이 막히고 요금 분쟁·명의 도용에 휘말리기 쉬우니, 여권으로 선불이라도 반드시 본인 명의로 개통하세요."
+      },
+      "th": {
+        "q": "เปิดโทรศัพท์ในชื่อเพื่อนคนเกาหลีแล้วใช้ได้ไหม?",
+        "a": "ไม่ได้ กฎหมายกิจการโทรคมนาคมห้ามให้บริการโทรคมนาคมเพื่อใช้แทนผู้อื่น หากฝ่าฝืนมีโทษจำคุกไม่เกิน 1 ปีหรือปรับไม่เกิน 50 ล้านวอน หากไม่ใช่ชื่อตัวเองจะไม่สามารถยืนยันตัวตนกับธนาคารหรือบริการภาครัฐ และเสี่ยงต่อข้อพิพาทเรื่องค่าบริการหรือการแอบอ้างชื่อ ควรเปิดเบอร์ในชื่อตัวเองเสมอ แม้จะเป็นแบบเติมเงินด้วยหนังสือเดินทางก็ตาม"
+      },
+      "en": {
+        "q": "Can I open a phone in a Korean friend's name and use it?",
+        "a": "No. The Telecommunications Business Act prohibits providing telecom service for another person's use, punishable by up to one year in prison or a fine of up to KRW 50 million. A number not in your name blocks bank and government identity verification and invites billing disputes or identity misuse, so always open the line in your own name, even as a passport-based prepaid."
+      },
+      "related": {
+        "calculators": [],
+        "guides": [],
+        "keywords": [
+          "타인 명의 휴대폰",
+          "명의 대여",
+          "전기통신사업법",
+          "대포폰",
+          "본인 명의",
+          "phone in another name"
+        ]
+      }
+    },
+    {
+      "id": "FAQ-29",
+      "category": "telecom",
+      "targetVisas": [
+        "E-9",
+        "H-2",
+        "E-7",
+        "D-2",
+        "D-4",
+        "F-2",
+        "F-6"
+      ],
+      "topic": "본인인증 실패 원인과 해결",
+      "ko": {
+        "q": "한국 휴대폰 번호가 있는데도 은행 앱 본인인증이 안 됩니다. 왜 그런가요?",
+        "a": "여권으로 개통한 선불 번호나 가족·친구 명의 번호는 본인인증이 되지 않습니다. 외국인등록증으로 개통한 본인 명의 후불 번호가 필요하고, 알뜰폰은 인증 화면에서 '알뜰폰(MVNO)'을 선택해야 합니다. 이름은 외국인등록증의 영문 표기(대문자·하이픈 포함)와 띄어쓰기까지 똑같이 입력하고, 외국인등록증을 갱신했다면 시스템 반영에 며칠이 걸릴 수 있으니 기다렸다가 다시 시도하세요."
+      },
+      "th": {
+        "q": "มีเบอร์โทรเกาหลีแล้วแต่ยืนยันตัวตนในแอปธนาคารไม่ได้ เพราะอะไร?",
+        "a": "เบอร์เติมเงินที่เปิดด้วยหนังสือเดินทาง หรือเบอร์ในชื่อครอบครัว/เพื่อน ไม่สามารถยืนยันตัวตนได้ ต้องใช้เบอร์แบบรายเดือนในชื่อตัวเองที่เปิดด้วยบัตรลงทะเบียนชาวต่างชาติ และหากเป็น MVNO ต้องเลือกช่อง MVNO ในหน้ายืนยันตัวตน ชื่อต้องพิมพ์ให้ตรงกับภาษาอังกฤษในบัตรลงทะเบียนชาวต่างชาติ (รวมตัวพิมพ์ใหญ่และขีดกลาง) และช่องว่าง หากเพิ่งต่ออายุบัตร ระบบอาจใช้เวลาหลายวันจึงจะอัปเดต ควรลองใหม่ภายหลัง"
+      },
+      "en": {
+        "q": "I have a Korean phone number, but bank app verification fails. Why?",
+        "a": "A prepaid number opened with a passport, or a number in a family member's or friend's name, cannot verify you. You need a postpaid number in your own name opened with your ARC, and on an MVNO you must pick the MVNO option on the verification screen. Enter your name exactly as printed in English on the ARC, including capitals, hyphens, and spacing. If you recently renewed your ARC, the system can take a few days to update, so try again later."
+      },
+      "related": {
+        "calculators": [],
+        "guides": [],
+        "keywords": [
+          "외국인 본인인증",
+          "PASS 인증",
+          "알뜰폰 MVNO 선택",
+          "외국인등록증 영문 이름",
+          "은행 앱 인증"
+        ]
+      }
+    },
+    {
+      "id": "FAQ-30",
+      "category": "telecom",
+      "targetVisas": [
+        "E-9",
+        "H-2",
+        "E-7",
+        "D-2",
+        "D-4",
+        "F-2",
+        "F-6"
+      ],
+      "topic": "외국어 상담·긴급 전화번호",
+      "ko": {
+        "q": "한국어가 어려울 때 도움받을 수 있는 전화번호는?",
+        "a": "외국인종합안내센터 1345는 24시간 다국어로 비자·체류·생활 상담을 해 주고, 관광안내는 1330, 국세는 126, 국민연금 1355, 건강보험 1577-1000, 고용·노동 1350입니다. SKT 외국어 상담 080-252-5011(영·중·일), KT 080-448-0100(영·중·베·러)도 이용하세요. 긴급상황은 112(경찰)·119(화재·구급)이고, 말이 어려우면 1345에 통역 연결을 요청하세요."
+      },
+      "th": {
+        "q": "ถ้าภาษาเกาหลียาก มีเบอร์ไหนให้ความช่วยเหลือบ้าง?",
+        "a": "ศูนย์ให้คำปรึกษาชาวต่างชาติ 1345 ให้บริการตลอด 24 ชั่วโมงหลายภาษาเรื่องวีซ่า การพำนัก และชีวิตประจำวัน, ข้อมูลท่องเที่ยว 1330, ภาษี 126, กองทุนบำเหน็จบำนาญแห่งชาติ 1355, ประกันสุขภาพ 1577-1000, แรงงาน 1350 ส่วนสายสนับสนุนต่างชาติของ SKT 080-252-5011 (อังกฤษ จีน ญี่ปุ่น) และ KT 080-448-0100 (อังกฤษ จีน เวียดนาม รัสเซีย) ก็ใช้ได้ ในกรณีฉุกเฉินโทร 112 (ตำรวจ) หรือ 119 (ไฟไหม้ รถพยาบาล) และหากสื่อสารไม่ได้ ขอให้ 1345 ช่วยต่อล่ามได้"
+      },
+      "en": {
+        "q": "What numbers can help when Korean is difficult?",
+        "a": "The Foreigner Information Center 1345 gives 24-hour multilingual advice on visas, stay, and daily life. Tourism is 1330, tax 126, national pension 1355, health insurance 1577-1000, and employment 1350. SKT's foreign-language line is 080-252-5011 (English, Chinese, Japanese) and KT's is 080-448-0100 (English, Chinese, Vietnamese, Russian). For emergencies call 112 (police) or 119 (fire, ambulance), and ask 1345 for an interpreter if you cannot communicate."
+      },
+      "related": {
+        "calculators": [],
+        "guides": [],
+        "keywords": [
+          "1345",
+          "외국인종합안내센터",
+          "1330",
+          "126",
+          "1355",
+          "1577-1000",
+          "1350",
+          "외국어 상담"
+        ]
+      }
+    }
+  ]
+}
