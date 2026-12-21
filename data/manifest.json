@@ -1,20 +1,20 @@
 {
   "schema": "dpick-assets-manifest/v1",
-  "version": "2026-12-21.8",
-  "generatedAtKst": "2026-12-21 18:53 KST",
+  "version": "2026-12-21.9",
+  "generatedAtKst": "2026-12-21 20:17 KST",
   "repository": "modu-kr/dpick-assets",
   "branch": "main",
-  "baseCommitBeforeManifest": "b17f819ac0ad6bea844c7731070f4b9fdd70a1ad",
+  "baseCommitBeforeManifest": "e80c61619b04201bb5ed1805c7914d6cf68f61a3",
   "cdnBasePinned": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@{commit_sha}/{path}",
   "cdnBaseMain": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/{path}",
   "rawBaseMain": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/{path}",
   "counts": {
-    "totalRemoteBlobsExcludingManifest": 268,
-    "dataInventoryItems": 63,
-    "dataJsonFiles": 62,
+    "totalRemoteBlobsExcludingManifest": 271,
+    "dataInventoryItems": 64,
+    "dataJsonFiles": 63,
     "dataOtherFiles": 1,
-    "assetInventoryItems": 204,
-    "assetMediaFiles": 203,
+    "assetInventoryItems": 206,
+    "assetMediaFiles": 205,
     "assetOtherFiles": 1,
     "localSeoMarkdownGuides": 27,
     "note": "dataJsonFiles/assetMediaFiles는 실제 파일 수(JSON/WebP)이고, *InventoryItems는 README.md·.gitkeep을 포함한 인벤토리 항목 수다. dataInventory/assetInventorySummary는 data/manifest.json 자신을 제외한다."
@@ -163,6 +163,12 @@
       "sizeBytes": 53951,
       "gitBlobSha": "b6c5eeba2cb307dbd08f2310b62d8749819c700d",
       "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/dpick-gov-batch3-20261221.json"
+    },
+    {
+      "path": "data/dpick-gov-batch4-20261228.json",
+      "sizeBytes": 32074,
+      "gitBlobSha": "a90d4ad119b86635efae1d730e41daa8e4aface0",
+      "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/dpick-gov-batch4-20261228.json"
     },
     {
       "path": "data/dpick-gov-pilot-20261221.json",
@@ -400,8 +406,8 @@
     }
   ],
   "assetInventorySummary": {
-    "totalCount": 204,
-    "totalBytes": 22400846,
+    "totalCount": 206,
+    "totalBytes": 22536546,
     "paths": [
       "assets/2026-12-21/adpick2-01-1.webp",
       "assets/2026-12-21/adpick2-01-2.webp",
@@ -453,6 +459,8 @@
       "assets/2026-12-21/dpick-gov-20261221-05b.webp",
       "assets/2026-12-21/dpick-gov-20261221-06a.webp",
       "assets/2026-12-21/dpick-gov-20261221-06b.webp",
+      "assets/2026-12-21/dpick-gov-20261228-07a.webp",
+      "assets/2026-12-21/dpick-gov-20261228-07b.webp",
       "assets/2026-12-21/dpick-money-20261221-esim-01a.webp",
       "assets/2026-12-21/dpick-money-20261221-esim-01b.webp",
       "assets/2026-12-21/dpick-money-20261221-insurance-01a.webp",
