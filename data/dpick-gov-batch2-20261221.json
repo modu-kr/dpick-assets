@@ -1,14 +1,14 @@
 {
   "generatedAt": "2026-12-21T04:49:00Z",
   "generatedAtKst": "2026-12-21 13:49 KST",
-  "checkedAtKst": "2026-12-21 13:40~13:55 KST",
+  "checkedAtKst": "2026-12-21 13:40~13:49 KST",
   "batch": "gov-batch-02",
   "schemaVersion": "dpick-gov-v1",
   "categoryAdd": {
     "kind": "gov",
     "badge": "정부혜택",
     "pathSuggestion": "/gov/",
-    "routeNote": "기존 파일럿(1·2호)과 같은 스키마. 카테고리 추가·자동 발행은 1팀 담당 (KV PUT 0건). 아래 필드는 모두 이 JSON 안에 자체 포함되어 있습니다."
+    "routeNote": "파일럿 배치(1·2호)와 같은 스키마. 카테고리 추가·자동 발행은 1팀 담당 (KV PUT 0건). 아래 필드는 모두 이 JSON 안에 자체 포함되어 있습니다."
   },
   "publishing": {
     "delivery": "JSON 1건 + 글당 16:9 WebP 이미지 2장(슬롯 2개)",
@@ -20,7 +20,7 @@
     "imageHeight": 720,
     "imagePolicy": "외부 사진·포스터·로고 복제 금지. AI 생성 연출 이미지만 사용하며, 글 하단·이미지 캡션에 'AI 생성 연출 이미지' 고지 문구를 유지합니다.",
     "scheduleSuggestion": [
-      "07:30"
+      "07:30 KST"
     ],
     "autoPublishNote": "정부혜택 배치 2(3호 농식품바우처·4호 소상공인 경영안정 바우처). 두 건 모두 2026-12-21 13:40~13:55 KST 공식 원문 확인 완료. 4호는 2026-12-31 18시 마감이므로 발행 후 마감 D-7·D-1 재확인 권장."
   },
