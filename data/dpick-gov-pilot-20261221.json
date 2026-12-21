@@ -1,0 +1,455 @@
+{
+  "generatedAt": "2026-12-21T04:38:42Z",
+  "generatedAtKst": "2026-12-21 13:38 KST",
+  "checkedAtKst": "2026-12-21 13:20~13:25 KST",
+  "batch": "round28-gov-pilot-01",
+  "schemaVersion": "dpick-gov-v1",
+  "categoryAdd": {
+    "kind": "gov",
+    "badge": "정부혜택",
+    "pathSuggestion": "/gov/",
+    "routeNote": "chris 님 측에서 카테고리 추가·자동 발행 담당 (KV PUT 0건). 아래 필드는 모두 이 JSON 안에 자체 포함되어 있습니다."
+  },
+  "publishing": {
+    "delivery": "JSON 1건 + 글당 16:9 WebP 이미지 2장(슬롯 2개)",
+    "kvPut": 0,
+    "imagesPerArticle": 2,
+    "imageFormat": "webp",
+    "imageAspectRatio": "16:9",
+    "imageWidth": 1280,
+    "imageHeight": 720,
+    "imagePolicy": "외부 사진·포스터·로고 복제 금지. AI 생성 연출 이미지만 사용하며, 글 하단·이미지 캡션에 'AI 생성 연출 이미지' 고지 문구를 유지합니다.",
+    "scheduleSuggestion": [
+      "07:30"
+    ],
+    "autoPublishNote": "정부혜택 카테고리 첫 파일럿 2편. 발행 전 공식 출처 URL 재확인 권장."
+  },
+  "compliance": {
+    "factCheckRule": "추측·불확실한 금액/기간 금지. 공식 정부·공공기관 원문에서 확인된 값만 기재.",
+    "legalRule": "저작권·초상권: 공식 출처의 사실만 추출해 새로 작성, 외부 본문·사진 무단 복제 금지. 표시광고법: 허위·과장·단정 표현 금지. 개인정보: 신청자·타인의 개인정보 및 chris 님·가족 신상정보 비노출.",
+    "disclaimer": "이 글은 공개된 공식 자료를 바탕으로 디픽이 정리한 정보 안내이며, 지원 대상·금액·기간은 변경되거나 예산 소진으로 조기 마감될 수 있습니다. 신청 전 반드시 공식 기관 안내를 확인하세요.",
+    "affiliate": "정부혜택 파일럿 글에는 제휴 링크·광고성 CTA를 넣지 않습니다."
+  },
+  "articles": [
+    {
+      "id": "dpick-gov-20261221-01-kosaf-2027-1st",
+      "kind": "gov",
+      "badge": "정부혜택",
+      "title": "2027학년도 1학기 국가장학금 1차 신청 — 1월 7일 18시 마감, 가 구간 연 600만 원",
+      "summary": "2027학년도 1학기 국가장학금 1차 신청이 2027년 1월 7일(목) 오후 6시까지다. 2027년 1학기부터 학자금 지원구간이 가~마 5개 구간으로 바뀌며, 기초·차상위는 등록금 전액, 가 구간은 연 600만 원(학기 300만 원)까지 지원된다. 신청은 학생 본인이 한국장학재단 누리집이나 모바일 앱에서 한다.",
+      "points": [
+        "신청 기간: 2026년 11월 24일(화) 09:00 ~ 2027년 1월 7일(목) 18:00. 마감일을 제외한 기간에는 24시간 신청 가능",
+        "신청 대상: 신입생(고3·재수생 등 입학예정자), 재학생, 복학생, 편입생, 재입학생 등 모든 대학생. 재학생은 1차 신청이 원칙",
+        "2027년 Ⅰ유형 연간 지원 예정 단가: 기초·차상위 등록금 전액 / 가 600만 원 / 나 440만 원 / 다 360만 원 / 라 100만 원 / 마 미지원",
+        "서류 제출 및 가구원 정보제공 동의: 2026년 11월 24일 09:00 ~ 2027년 1월 14일(목) 18:00까지 완료",
+        "지방 국립대 전액 장학금(지역균형 발전 장학금)도 국가장학금 신청을 통해서만 지원"
+      ],
+      "image": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@00d9488e897e5d002b5b9e305bfadae0a6526f3a/assets/2026-12-21/dpick-gov-20261221-01a.webp",
+      "images": [
+        {
+          "slot": 1,
+          "role": "hero",
+          "file": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@00d9488e897e5d002b5b9e305bfadae0a6526f3a/assets/2026-12-21/dpick-gov-20261221-01a.webp",
+          "suggestedFile": "dpick-gov-20261221-01a.webp",
+          "format": "webp",
+          "aspectRatio": "16:9",
+          "width": 1280,
+          "height": 720,
+          "prompt": "Clean modern editorial illustration for a Korean university scholarship guide: a young university student in a navy cardigan sits at a wooden desk in a bright room, looking at a simple paper checklist with a checkmark; open laptop, stacked books, notebook, cup of coffee; soft winter morning light from a window; calm navy blue, warm beige and soft yellow palette; flat vector-like illustration, gentle shapes; horizontal 16:9 composition with empty copy space on the right; absolutely no text, no letters, no numbers, no logos, no government emblem, no flag, no real person likeness.",
+          "negativePrompt": "text, letters, numbers, logos, government emblem, flag, watermark, real person likeness, photorealistic ID card, phone UI screenshot, clutter",
+          "alt": "겨울 아침 책상에서 장학금 신청 체크리스트를 확인하는 대학생 일러스트(연출 이미지)",
+          "caption": "장학금 신청을 준비하는 대학생 모습 (AI 생성 연출 이미지)",
+          "url": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@00d9488e897e5d002b5b9e305bfadae0a6526f3a/assets/2026-12-21/dpick-gov-20261221-01a.webp",
+          "urlMain": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/2026-12-21/dpick-gov-20261221-01a.webp",
+          "bytes": 68828,
+          "sha256": "e08b0387c3e7c0a4141548c9746fc50581d4d2ef8e94b5528c318f12e9785701"
+        },
+        {
+          "slot": 2,
+          "role": "body",
+          "file": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@00d9488e897e5d002b5b9e305bfadae0a6526f3a/assets/2026-12-21/dpick-gov-20261221-01b.webp",
+          "suggestedFile": "dpick-gov-20261221-01b.webp",
+          "format": "webp",
+          "aspectRatio": "16:9",
+          "width": 1280,
+          "height": 720,
+          "prompt": "Simple three-step editorial infographic illustration on a clean light background: step 1 a laptop with a blank login form, step 2 a certificate ribbon with a digital signature pen, step 3 a family consent checklist with three checkmarks; connected left to right by soft arrows; pastel blue, mint and coral accents; flat modern vector style; 16:9 horizontal layout; no text, no letters, no numbers, no logos, no government emblem, no real person likeness.",
+          "negativePrompt": "text, letters, numbers, logos, government emblem, watermark, complex background, photorealistic screenshot",
+          "alt": "온라인 신청·전자서명·가구원 동의 세 단계를 표현한 일러스트(연출 이미지)",
+          "caption": "학생 신청, 서류 제출, 가구원 동의 세 단계 (AI 생성 연출 이미지)",
+          "url": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@00d9488e897e5d002b5b9e305bfadae0a6526f3a/assets/2026-12-21/dpick-gov-20261221-01b.webp",
+          "urlMain": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/2026-12-21/dpick-gov-20261221-01b.webp",
+          "bytes": 42204,
+          "sha256": "f7a3fb8b0b27012c40089b344cd852ca02f671e2681ba84b7b5c3b78616e3a82"
+        }
+      ],
+      "imageNotice": "본 이미지는 이해를 돕기 위한 AI 생성 연출 이미지입니다.",
+      "benefitTable": {
+        "title": "한눈에 보는 2027학년도 1학기 국가장학금 1차 신청 정보",
+        "rows": [
+          {
+            "label": "신청 대상",
+            "value": "신입생(고3·재수생 등 입학예정자), 재학생, 복학생, 편입생, 재입학생 등 모든 대학생",
+            "note": "재학생은 1차 신청이 원칙이며, 재학 중 2회에 한해 2차 신청으로 수혜 가능"
+          },
+          {
+            "label": "지원 금액",
+            "value": "Ⅰ유형 연간 예정 단가: 기초·차상위 등록금 전액 / 가 구간 600만 원 / 나 구간 440만 원 / 다 구간 360만 원 / 라 구간 100만 원 / 마 구간 미지원",
+            "note": "학기 최대는 가 300만·나 220만·다 180만·라 50만 원. 등록금 범위 안에서 지원. 다자녀 첫째·둘째는 연간 가 610만·나 505만·다 465만·라 135만 원, 셋째 이상은 가~다 구간 전액·라 구간 200만 원"
+          },
+          {
+            "label": "신청 기간",
+            "value": "2026년 11월 24일(화) 09:00 ~ 2027년 1월 7일(목) 18:00",
+            "note": "서류 제출 및 가구원 정보제공 동의: 2026년 11월 24일 09:00 ~ 2027년 1월 14일(목) 18:00"
+          },
+          {
+            "label": "신청 방법",
+            "value": "학생 본인이 한국장학재단 누리집 또는 모바일 앱 '한국장학재단'에서 신청",
+            "note": "공동인증서·금융인증서·간편인증 중 하나의 전자서명수단 준비. 마감일을 제외한 기간에는 24시간 신청 가능"
+          },
+          {
+            "label": "공식 신청 URL",
+            "value": "https://www.kosaf.go.kr",
+            "note": "한국장학재단 누리집. 모바일 앱 '한국장학재단'에서도 신청 가능"
+          }
+        ]
+      },
+      "cautions": [
+        "마감 이후에는 국가장학금을 신청할 수 없습니다. 마감일인 2027년 1월 7일은 18시에 끝나므로 미리 신청하세요.",
+        "학생 신청만으로는 부족합니다. 서류 제출 대상자는 온라인으로 서류를 제출하고, 가구원(부모 또는 배우자) 정보제공 동의까지 2027년 1월 14일 18시까지 완료해야 심사가 진행됩니다.",
+        "재학생은 1차 신청이 원칙입니다. 2차 신청은 재학 중 2회에 한해 구제신청이 자동 적용됩니다.",
+        "정부24의 국가장학금 Ⅰ유형 안내(2026년 7월 28일 최종수정)에는 지원 대상이 '대한민국 국적을 소지한 국내대학 학생'으로 적혀 있습니다. 국적·학적·성적 등 세부 요건은 신청 전 한국장학재단 공고에서 확인하세요.",
+        "2027년 학자금 지원구간 경곗값은 한국장학재단이 추후 확정해 안내할 예정입니다. 2026년 기준 경곗값을 2027년 기준으로 적용하지 말고, 신청 전 재단 안내를 확인하세요.",
+        "지원 금액은 연간 지원 예정 단가입니다. 실제 지급액은 해당 학기 등록금과 다른 장학금 수혜 여부에 따라 달라질 수 있습니다.",
+        "문의: 한국장학재단 상담센터 1599-2000"
+      ],
+      "checkedAtKst": "2026-12-21 13:22 KST",
+      "sources": [
+        {
+          "organization": "교육부",
+          "title": "보도자료 「신청은 미리! 등록금 걱정은 멀리! 2027학년도 1학기 국가장학금 신청하세요」",
+          "url": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&boardSeq=107785&lev=0",
+          "publishedDate": "2026-11-23",
+          "checkedAtKst": "2026-12-21 13:22 KST",
+          "usedFor": "신청 기간·대상·2027년 Ⅰ유형·다자녀 지원 단가·5구간 개편·지방국립대 전액 장학금·국가근로장학금 동시 신청·문의처"
+        },
+        {
+          "organization": "대한민국 정책브리핑(교육부)",
+          "title": "카드뉴스 「국가장학금 지원, 오늘부터 신청하세요!」",
+          "url": "https://www.korea.kr/multi/visualNewsView.do?newsId=148976349",
+          "publishedDate": "2026-11-24",
+          "checkedAtKst": "2026-12-21 13:22 KST",
+          "usedFor": "신청 기간·24시간 신청(마감일 18시 종료)·신청 대상·전자서명수단·서류 제출·가구원 동의 기간·문의처"
+        },
+        {
+          "organization": "국민콜110(정부민원안내)",
+          "title": "자주묻는질문 「2027년 1학기 1차 국가장학금 신청」",
+          "url": "https://110.go.kr/data/counselView.do?curPage=1&num=A01_721202",
+          "publishedDate": "2026-11-23",
+          "checkedAtKst": "2026-12-21 13:22 KST",
+          "usedFor": "신청기간·서류 제출 및 가구원 동의 기간·신청 방법·문의처"
+        },
+        {
+          "organization": "복지로",
+          "title": "［이슈］ 2027학년도 1학기 국가장학금 신청 시작",
+          "url": "https://www.bokjiro.go.kr/ssis-tbu/cms/pc/news/news/1310662_1114.html",
+          "publishedDate": "2026-11-22",
+          "checkedAtKst": "2026-12-21 13:22 KST",
+          "usedFor": "5구간 개편(1~3→가, 4~6→나, 7~8→다, 9→라, 10→마)·지방 국립대 전액 장학금·예비 신입생 신청"
+        },
+        {
+          "organization": "정부24",
+          "title": "국가장학금 Ⅰ유형 (학생직접지원형) 서비스 안내 (최종수정 2026-07-28)",
+          "url": "https://www.gov.kr/portal/service/serviceInfo/SD0000004508",
+          "publishedDate": "2026-07-28",
+          "checkedAtKst": "2026-12-21 13:22 KST",
+          "usedFor": "국적 요건 등 주의사항 확인"
+        },
+        {
+          "organization": "한국장학재단",
+          "title": "한국장학재단 누리집(공식 신청처)",
+          "url": "https://www.kosaf.go.kr",
+          "publishedDate": null,
+          "checkedAtKst": "2026-12-21 13:22 KST",
+          "usedFor": "공식 신청 URL"
+        }
+      ],
+      "body": [
+        {
+          "h": "1월 7일 18시 마감, 재학생은 1차 신청이 원칙",
+          "p": "2027학년도 1학기 국가장학금 1차 신청은 2026년 11월 24일(화) 오전 9시에 시작해 2027년 1월 7일(목) 오후 6시에 끝난다. 신청 대상은 신입생(고3·재수생 등 입학예정자), 재학생, 복학생, 편입생, 재입학생 등 모든 대학생이다. 재학생은 1차 신청이 원칙이고, 2차 신청은 재학 중 2회에 한해 구제신청이 자동으로 적용된다. 대학 최종 합격 여부나 입학 대학이 정해지지 않은 예비 신입생도 이번 1차 기간에 미리 신청할 수 있다. 마감일을 제외한 기간에는 24시간 신청할 수 있지만, 마감일인 1월 7일은 오후 6시에 신청이 닫힌다."
+        },
+        {
+          "h": "2027년부터 '가~마' 5구간…가 구간 연 600만 원",
+          "p": "2027년 1학기부터 학자금 지원구간이 기존 10구간에서 지급 단가에 따라 가·나·다·라·마 5개 구간으로 바뀐다. 1~3구간은 가, 4~6구간은 나, 7~8구간은 다, 9구간은 라, 10구간은 마 구간이다. 2027년 국가장학금 Ⅰ유형의 연간 지원 예정 단가는 기초생활수급자·차상위계층 등록금 전액, 가 구간 600만 원, 나 구간 440만 원, 다 구간 360만 원, 라 구간 100만 원이고 마 구간은 미지원이다. 학기 기준으로는 가 300만 원, 나 220만 원, 다 180만 원, 라 50만 원까지이며, 실제 지원액은 그 학기 등록금 범위 안에서 정해진다. 다자녀 장학금은 첫째·둘째가 가 610만 원, 나 505만 원, 다 465만 원, 라 135만 원(연간)이고, 셋째 이상은 가~다 구간 등록금 전액, 라 구간 200만 원이다."
+        },
+        {
+          "h": "신청은 학생 본인이, 전자서명수단 준비",
+          "p": "신청은 반드시 학생 본인이 한국장학재단 누리집(www.kosaf.go.kr)이나 모바일 앱 '한국장학재단'에서 한다. 신청서 작성에 공동인증서, 금융인증서, 간편인증 중 하나의 전자서명수단이 필요하다. 지원 대상이 되려면 '학생 신청 → 서류 제출(대상자) → 가구원 정보제공 동의' 절차를 모두 마쳐야 한다. 서류 제출과 가구원 동의는 2026년 11월 24일 오전 9시부터 2027년 1월 14일(목) 오후 6시까지 가능하다. 서류 제출 대상자는 신청 후 2~3일 뒤 한국장학재단 누리집이나 앱에서 제출 필요 서류를 확인할 수 있다."
+        },
+        {
+          "h": "놓치기 쉬운 것 — 서류·가구원 동의, 지방 국립대 전액 장학금",
+          "p": "신청만 하고 서류 제출이나 가구원 동의를 마치지 않으면 국가장학금을 받을 수 없으므로, 신청 후 상태를 꼭 확인해야 한다. 2027학년도부터 새로 도입되는 지방 국립대 전액 장학금(지역균형 발전 장학금)도 국가장학금 신청을 통해서만 지원받을 수 있으니, 지방 국립대 진학을 희망하는 예비 신입생은 이번 1차 기간에 반드시 신청하는 것이 좋다. 이번 1차 기간에는 국가근로장학금도 함께 신청할 수 있다. 자세한 상담은 한국장학재단 상담센터(1599-2000)나 전국 청년창업센터·지역센터에서 받을 수 있다. 다만 정부24의 국가장학금 Ⅰ유형 안내에는 지원 대상이 '대한민국 국적을 소지한 국내대학 학생'으로 적혀 있으므로, 국적·학적·성적 요건은 신청 전 한국장학재단 공고에서 확인해야 한다."
+        }
+      ],
+      "disclosure": "이 글은 공개된 공식 자료를 바탕으로 디픽이 정리한 정보 안내이며, 지원 대상·금액·기간은 변경될 수 있으므로 신청 전 반드시 공식 기관 안내를 확인하세요. 이 글에는 제휴 링크가 포함되지 않습니다.",
+      "readMinutes": 4,
+      "publishedAt": "2026-12-21T05:00:00Z",
+      "keywords": [
+        "2027 국가장학금",
+        "국가장학금 1차 신청",
+        "국가장학금 신청 기간",
+        "국가장학금 지원 금액",
+        "학자금 지원구간 5구간",
+        "한국장학재단"
+      ],
+      "imageMain": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/2026-12-21/dpick-gov-20261221-01a.webp",
+      "imagesMain": [
+        "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/2026-12-21/dpick-gov-20261221-01a.webp",
+        "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/2026-12-21/dpick-gov-20261221-01b.webp"
+      ],
+      "imageUrls": [
+        "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@00d9488e897e5d002b5b9e305bfadae0a6526f3a/assets/2026-12-21/dpick-gov-20261221-01a.webp",
+        "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@00d9488e897e5d002b5b9e305bfadae0a6526f3a/assets/2026-12-21/dpick-gov-20261221-01b.webp"
+      ],
+      "imageUrlsMain": [
+        "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/2026-12-21/dpick-gov-20261221-01a.webp",
+        "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/2026-12-21/dpick-gov-20261221-01b.webp"
+      ],
+      "imageAlt": [
+        "겨울 아침 책상에서 장학금 신청 체크리스트를 확인하는 대학생 일러스트(연출 이미지)",
+        "온라인 신청·전자서명·가구원 동의 세 단계를 표현한 일러스트(연출 이미지)"
+      ],
+      "imageCaption": [
+        "장학금 신청을 준비하는 대학생 모습 (AI 생성 연출 이미지)",
+        "학생 신청, 서류 제출, 가구원 동의 세 단계 (AI 생성 연출 이미지)"
+      ],
+      "imageMeta": [
+        {
+          "url": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@00d9488e897e5d002b5b9e305bfadae0a6526f3a/assets/2026-12-21/dpick-gov-20261221-01a.webp",
+          "urlMain": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/2026-12-21/dpick-gov-20261221-01a.webp",
+          "alt": "겨울 아침 책상에서 장학금 신청 체크리스트를 확인하는 대학생 일러스트(연출 이미지)",
+          "caption": "장학금 신청을 준비하는 대학생 모습 (AI 생성 연출 이미지)"
+        },
+        {
+          "url": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@00d9488e897e5d002b5b9e305bfadae0a6526f3a/assets/2026-12-21/dpick-gov-20261221-01b.webp",
+          "urlMain": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/2026-12-21/dpick-gov-20261221-01b.webp",
+          "alt": "온라인 신청·전자서명·가구원 동의 세 단계를 표현한 일러스트(연출 이미지)",
+          "caption": "학생 신청, 서류 제출, 가구원 동의 세 단계 (AI 생성 연출 이미지)"
+        }
+      ]
+    },
+    {
+      "id": "dpick-gov-20261221-02-energy-voucher-2026",
+      "kind": "gov",
+      "badge": "정부혜택",
+      "title": "2026년 에너지바우처, 12월 31일 신청 마감 — 1인 29만 5,200원~4인 이상 70만 1,300원",
+      "summary": "2026년도 에너지바우처 신청이 2026년 12월 31일(목)까지다. 생계·의료·주거·교육급여 중 하나를 받으면서 세대원에 노인·영유아·장애인·임산부 등이 있으면 대상이 된다. 세대원 수에 따라 1인 29만 5,200원부터 4인 이상 70만 1,300원까지 지원되며, 2027년 5월 31일까지 전기·도시가스·지역난방·등유·LPG·연탄 구입에 쓸 수 있다.",
+      "points": [
+        "신청 기간: 2026년 6월 15일(월) ~ 2026년 12월 31일(목). 주민등록상 거주지 읍·면·동 행정복지센터 방문 또는 복지로 온라인 신청",
+        "소득기준(기초생활보장 생계·의료·주거·교육급여 수급)과 세대원 특성기준을 모두 충족해야 함",
+        "2026년도 지원 금액(총액): 1인 295,200원 / 2인 407,500원 / 3인 532,700원 / 4인 이상 701,300원. 월별 금액이 아님",
+        "하·동절기 구분 없이 2026년 7월 1일 ~ 2027년 5월 31일 사용. 동절기에는 요금차감 또는 국민행복카드 중 하나 선택",
+        "전년도 수급자 중 정보 변동이 없으면 자동 신청. 이사·세대원 변동이 있으면 신규·재신청 필요"
+      ],
+      "image": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@00d9488e897e5d002b5b9e305bfadae0a6526f3a/assets/2026-12-21/dpick-gov-20261221-02a.webp",
+      "images": [
+        {
+          "slot": 1,
+          "role": "hero",
+          "file": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@00d9488e897e5d002b5b9e305bfadae0a6526f3a/assets/2026-12-21/dpick-gov-20261221-02a.webp",
+          "suggestedFile": "dpick-gov-20261221-02a.webp",
+          "format": "webp",
+          "aspectRatio": "16:9",
+          "width": 1280,
+          "height": 720,
+          "prompt": "Warm winter editorial illustration of a small Korean apartment living room at dusk: a pair of hands holding a utility bill next to a wall thermostat and a warm radiator, a steaming cup of tea on a low wooden table, a folded blanket on a sofa; soft orange lamp light against deep blue winter evening through the window; cozy, hopeful mood; flat modern illustration; horizontal 16:9 composition with empty copy space on the upper left; absolutely no text, no letters, no numbers, no logos, no government emblem, no real person likeness.",
+          "negativePrompt": "text, letters, numbers, logos, government emblem, flag, watermark, real person likeness, photorealistic bill, clutter",
+          "alt": "겨울 저녁 따뜻한 방 안에서 난방비 고지서를 확인하는 모습 일러스트(연출 이미지)",
+          "caption": "겨울철 난방비를 확인하는 모습 (AI 생성 연출 이미지)",
+          "url": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@00d9488e897e5d002b5b9e305bfadae0a6526f3a/assets/2026-12-21/dpick-gov-20261221-02a.webp",
+          "urlMain": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/2026-12-21/dpick-gov-20261221-02a.webp",
+          "bytes": 104000,
+          "sha256": "428ef7bdeab48452e8fa51eccbfc0813630bf729f14d7dcce1f819f3c2b3f605"
+        },
+        {
+          "slot": 2,
+          "role": "body",
+          "file": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@00d9488e897e5d002b5b9e305bfadae0a6526f3a/assets/2026-12-21/dpick-gov-20261221-02b.webp",
+          "suggestedFile": "dpick-gov-20261221-02b.webp",
+          "format": "webp",
+          "aspectRatio": "16:9",
+          "width": 1280,
+          "height": 720,
+          "prompt": "Clean split-panel editorial illustration comparing two ways to use a winter energy voucher: left panel a virtual card next to a utility bill with a meter icon, right panel a physical prepaid card held in a hand; a small checkmark above one option; floating energy icons such as an electric plug, gas flame and radiator in soft round shapes; balanced pastel blue and warm orange palette; flat modern vector style; 16:9 horizontal layout; no text, no letters, no numbers, no logos, no government emblem, no real person likeness.",
+          "negativePrompt": "text, letters, numbers, logos, government emblem, watermark, photorealistic credit card, brand logo",
+          "alt": "요금차감과 국민행복카드 두 가지 이용 방식을 비교한 일러스트(연출 이미지)",
+          "caption": "요금차감(가상카드)과 국민행복카드(실물카드) 중 선택 (AI 생성 연출 이미지)",
+          "url": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@00d9488e897e5d002b5b9e305bfadae0a6526f3a/assets/2026-12-21/dpick-gov-20261221-02b.webp",
+          "urlMain": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/2026-12-21/dpick-gov-20261221-02b.webp",
+          "bytes": 63820,
+          "sha256": "ca7b354834ba292c17eb5443397024a752fabcb3eca69a3d40e452be5fc12879"
+        }
+      ],
+      "imageNotice": "본 이미지는 이해를 돕기 위한 AI 생성 연출 이미지입니다.",
+      "benefitTable": {
+        "title": "한눈에 보는 2026년도 에너지바우처 신청 정보",
+        "rows": [
+          {
+            "label": "신청 대상",
+            "value": "기초생활보장 생계·의료·주거·교육급여 중 하나 이상 수급 세대 중, 본인 또는 세대원이 노인(1961-12-31 이전 출생)·영유아(2019-01-01 이후 출생 7세 이하 취학 전 아동)·장애인·임산부(임신 중 또는 분만 후 6개월 미만)·중증·희귀·중증난치질환자·한부모가족·소년소녀가정·다자녀 세대(19세 미만 자녀 2명 이상) 중 어느 하나에 해당하는 세대",
+            "note": "소득기준과 세대원 특성기준을 모두 충족해야 함"
+          },
+          {
+            "label": "지원 금액",
+            "value": "1인 세대 295,200원 / 2인 세대 407,500원 / 3인 세대 532,700원 / 4인 이상 세대 701,300원 (2026년도 총 지원금액)",
+            "note": "월별 금액이 아님. 하·동절기 구분 없이 2026-07-01~2027-05-31 사용 가능. 연탄전환 에너지바우처는 별도 기준으로 576,000원"
+          },
+          {
+            "label": "신청 기간",
+            "value": "2026년 6월 15일(월) ~ 2026년 12월 31일(목)",
+            "note": "12월 말 포인트 생성 처리기간에는 신청·재신청이 2~3일 일시 중단될 수 있음"
+          },
+          {
+            "label": "신청 방법",
+            "value": "주민등록상 거주지 읍·면·동 행정복지센터 방문(본인 또는 대리인) 또는 복지로(www.bokjiro.go.kr) 온라인 신청",
+            "note": "대리 신청은 세대원 또는 친족(8촌 이내 혈족, 4촌 이내 인척)이 위임장·신분증 준비. 온라인 대리 신청은 불가"
+          },
+          {
+            "label": "공식 신청 URL",
+            "value": "https://www.bokjiro.go.kr",
+            "note": "정부24 서비스 안내: https://www.gov.kr/portal/service/serviceInfo/B55353000001 · 에너지바우처 누리집: https://www.energyv.or.kr"
+          }
+        ]
+      },
+      "cautions": [
+        "기초생활보장 급여 수급 세대라도 세대원 특성기준(노인·영유아·장애인·임산부·중증질환자 등)을 함께 충족해야 합니다.",
+        "세대원 모두가 보장시설 수급자인 경우는 제외됩니다. 긴급복지지원법에 따른 동절기 연료비(2026년 10월~2027년 3월) 지원, 2026년도 연탄쿠폰, 2026년도 연탄전환 에너지바우처 수급자(세대)는 동절기 에너지바우처와 중복 지원할 수 없습니다.",
+        "전년도 수급자도 이사, 세대원 수 변동 등 정보 변경이 있으면 자동 신청되지 않을 수 있어 신규·재신청이 필요합니다.",
+        "한국에너지공단은 12월 말 포인트 생성 처리기간에 신청·재신청이 2~3일 중단될 수 있다고 안내합니다. 정확한 중단일은 공지로 확인하고, 마감 직전까지 미루지 마세요.",
+        "요금차감(가상카드) 방식은 동절기에 전기·도시가스·지역난방 중 1개 에너지원만 선택할 수 있습니다. 동절기에는 요금차감과 국민행복카드(실물카드) 중 한 가지만 선택합니다.",
+        "지원 금액은 2026년도 총액입니다. 2027년도 사업의 기간·금액은 별도 공고를 확인하세요.",
+        "문의: 에너지바우처 통합상담센터 1600-3190"
+      ],
+      "checkedAtKst": "2026-12-21 13:24 KST",
+      "sources": [
+        {
+          "organization": "정부24",
+          "title": "에너지바우처 서비스 안내 (최종수정 2026-11-11)",
+          "url": "https://www.gov.kr/portal/service/serviceInfo/B55353000001",
+          "publishedDate": "2026-11-11",
+          "checkedAtKst": "2026-12-21 13:24 KST",
+          "usedFor": "신청기간·지원대상·지원금액·신청방법·구비서류·접수기관·문의처"
+        },
+        {
+          "organization": "한국에너지공단 에너지바우처 누리집",
+          "title": "에너지바우처란? (지원대상·금액·신청 및 사용기간)",
+          "url": "https://www.energyv.or.kr/info/support_info.do",
+          "publishedDate": null,
+          "checkedAtKst": "2026-12-21 13:24 KST",
+          "usedFor": "지원대상·세대원별 금액·신청/사용기간·지원 제외·중복 지원 불가·신청 중단기간"
+        },
+        {
+          "organization": "한국에너지공단 에너지바우처 누리집",
+          "title": "에너지바우처 신청안내",
+          "url": "https://www.energyv.or.kr/info/apl_info.do",
+          "publishedDate": null,
+          "checkedAtKst": "2026-12-21 13:24 KST",
+          "usedFor": "자동신청·신규/재신청·대리인 범위·방문/온라인 신청 방법·신청기간·신청서류"
+        },
+        {
+          "organization": "한국에너지공단",
+          "title": "보도자료 「에너지바우처로 따뜻한 겨울 준비하세요」",
+          "url": "https://www.energy.or.kr/front/board/View3.do?boardMngNo=3&boardNo=10025025",
+          "publishedDate": "2026-09-30",
+          "checkedAtKst": "2026-12-21 13:24 KST",
+          "usedFor": "2026년 12월 31일까지 신청·지원 금액·동절기 사용 시작·요금차감/국민행복카드 방식"
+        },
+        {
+          "organization": "복지로",
+          "title": "공지사항 「2026년 에너지바우처 신청 안내」",
+          "url": "https://www.bokjiro.go.kr/ssis-tbu/cms/pc/customer/notice/1309896_1141.html",
+          "publishedDate": "2026-06-11",
+          "checkedAtKst": "2026-12-21 13:24 KST",
+          "usedFor": "온라인 신청기간·지원대상·제출서류·대리신청은 방문만 가능·문의처"
+        },
+        {
+          "organization": "복지로",
+          "title": "복지로(공식 온라인 신청처)",
+          "url": "https://www.bokjiro.go.kr",
+          "publishedDate": null,
+          "checkedAtKst": "2026-12-21 13:24 KST",
+          "usedFor": "공식 온라인 신청 URL"
+        }
+      ],
+      "body": [
+        {
+          "h": "12월 31일 마감 — 생계·의료·주거·교육급여 수급 세대 중 세대원 요건",
+          "p": "2026년도 에너지바우처 신청은 2026년 6월 15일(월)부터 12월 31일(목)까지다. 기초생활보장 급여 중 생계·의료·주거·교육급여 중 하나 이상을 받으면서(소득기준), 본인 또는 같은 주민등록표에 있는 세대원이 노인(1961년 12월 31일 이전 출생), 영유아(2019년 1월 1일 이후 출생한 7세 이하 취학 전 아동), 장애인, 임산부(임신 중이거나 분만 후 6개월 미만), 중증·희귀·중증난치질환자, 한부모가족, 소년소녀가정(가정위탁보호 아동 포함), 다자녀 세대(19세 미만 자녀 2명 이상) 중 어느 하나에 해당해야 대상이 된다. 전년도에 바우처를 받은 세대는 정보 변동이 없고 자격을 계속 충족하면 별도 신청 없이 자동으로 신청된다. 이사하거나 세대원이 늘거나 줄었다면 신규·재신청을 해야 한다."
+        },
+        {
+          "h": "세대원 수에 따른 지원 금액 — 월별이 아닌 총액",
+          "p": "2026년도 에너지바우처는 세대원 수에 따라 1인 세대 295,200원, 2인 세대 407,500원, 3인 세대 532,700원, 4인 이상 세대 701,300원을 지원한다. 월별 금액이 아니라 2026년도 총 지원금액이다. 하·동절기 구분 없이 2026년 7월 1일부터 2027년 5월 31일까지 전기, 도시가스, 지역난방, 등유, LPG, 연탄 구입에 쓸 수 있고, 여름에 쓰고 남은 금액도 겨울 난방비로 쓸 수 있다. 동절기 사용기간은 요금차감 방식이 2026년 10월 1일부터, 국민행복카드(실물카드) 방식이 2026년 10월 3일부터 2027년 5월 31일까지다. 연탄 보일러를 비연탄 보일러로 바꾼 세대를 위한 연탄전환 에너지바우처는 별도 기준으로 576,000원을 지원한다."
+        },
+        {
+          "h": "신청 방법 — 주민센터 방문 또는 복지로",
+          "p": "신청은 주민등록상 거주지 읍·면·동 행정복지센터를 방문하거나 복지로(www.bokjiro.go.kr)에서 온라인으로 한다. 대상자 본인이 하거나, 주민등록표 등본상 세대원 또는 친족(8촌 이내 혈족, 4촌 이내 인척)이 위임장과 신분증을 갖고 대리 신청할 수 있다. 대리 신청은 방문만 가능하고 온라인 대리 신청은 되지 않는다. 방문 시 에너지이용권 발급 신청서(읍·면·동 비치)를 쓰고, 요금차감(가상카드) 방식을 신청하면 전기·도시가스·지역난방 요금고지서(아파트는 관리비 고지서)를 준비한다. 동절기에는 요금차감(전기·도시가스·지역난방 중 1개 선택)과 국민행복카드 중 한 가지를 선택한다."
+        },
+        {
+          "h": "중복 지원 제한과 연말 신청 중단 주의",
+          "p": "세대원 모두가 보장시설 수급자인 경우는 제외된다. 긴급복지지원법에 따라 2026년 10월~2027년 3월 동절기 연료비를 지원받거나, 2026년도 연탄쿠폰을 발급받았거나, 2026년도 연탄전환 에너지바우처를 발급받은 세대는 동절기 에너지바우처와 중복해서 받을 수 없다. 한국에너지공단은 12월 말 포인트 생성 처리기간에 신청·재신청이 2~3일 동안 일시 중단될 수 있다고 안내하므로, 처음 신청하는 세대는 마감 직전까지 미루지 말고 미리 신청하는 것이 안전하다. 자격 확인이나 신청 방법은 에너지바우처 통합상담센터(1600-3190) 또는 에너지바우처 누리집(www.energyv.or.kr)에서 확인할 수 있다."
+        }
+      ],
+      "disclosure": "이 글은 공개된 공식 자료를 바탕으로 디픽이 정리한 정보 안내이며, 지원 대상·금액·기간은 변경되거나 예산 소진으로 조기 마감될 수 있으므로 신청 전 반드시 공식 기관 안내를 확인하세요. 이 글에는 제휴 링크가 포함되지 않습니다.",
+      "readMinutes": 4,
+      "publishedAt": "2026-12-21T06:00:00Z",
+      "keywords": [
+        "에너지바우처",
+        "2026 에너지바우처",
+        "동절기 에너지바우처",
+        "에너지바우처 신청 기간",
+        "에너지바우처 지원 금액",
+        "에너지바우처 12월 31일"
+      ],
+      "imageMain": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/2026-12-21/dpick-gov-20261221-02a.webp",
+      "imagesMain": [
+        "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/2026-12-21/dpick-gov-20261221-02a.webp",
+        "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/2026-12-21/dpick-gov-20261221-02b.webp"
+      ],
+      "imageUrls": [
+        "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@00d9488e897e5d002b5b9e305bfadae0a6526f3a/assets/2026-12-21/dpick-gov-20261221-02a.webp",
+        "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@00d9488e897e5d002b5b9e305bfadae0a6526f3a/assets/2026-12-21/dpick-gov-20261221-02b.webp"
+      ],
+      "imageUrlsMain": [
+        "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/2026-12-21/dpick-gov-20261221-02a.webp",
+        "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/2026-12-21/dpick-gov-20261221-02b.webp"
+      ],
+      "imageAlt": [
+        "겨울 저녁 따뜻한 방 안에서 난방비 고지서를 확인하는 모습 일러스트(연출 이미지)",
+        "요금차감과 국민행복카드 두 가지 이용 방식을 비교한 일러스트(연출 이미지)"
+      ],
+      "imageCaption": [
+        "겨울철 난방비를 확인하는 모습 (AI 생성 연출 이미지)",
+        "요금차감(가상카드)과 국민행복카드(실물카드) 중 선택 (AI 생성 연출 이미지)"
+      ],
+      "imageMeta": [
+        {
+          "url": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@00d9488e897e5d002b5b9e305bfadae0a6526f3a/assets/2026-12-21/dpick-gov-20261221-02a.webp",
+          "urlMain": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/2026-12-21/dpick-gov-20261221-02a.webp",
+          "alt": "겨울 저녁 따뜻한 방 안에서 난방비 고지서를 확인하는 모습 일러스트(연출 이미지)",
+          "caption": "겨울철 난방비를 확인하는 모습 (AI 생성 연출 이미지)"
+        },
+        {
+          "url": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@00d9488e897e5d002b5b9e305bfadae0a6526f3a/assets/2026-12-21/dpick-gov-20261221-02b.webp",
+          "urlMain": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/2026-12-21/dpick-gov-20261221-02b.webp",
+          "alt": "요금차감과 국민행복카드 두 가지 이용 방식을 비교한 일러스트(연출 이미지)",
+          "caption": "요금차감(가상카드)과 국민행복카드(실물카드) 중 선택 (AI 생성 연출 이미지)"
+        }
+      ]
+    }
+  ],
+  "imageCommitSha": "00d9488e897e5d002b5b9e305bfadae0a6526f3a",
+  "cdnBasePinned": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@00d9488e897e5d002b5b9e305bfadae0a6526f3a",
+  "cdnBaseMain": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main",
+  "imagesGeneratedAtKst": "2026-12-21 13:38 KST"
+}
