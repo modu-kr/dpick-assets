@@ -1,0 +1,639 @@
+{
+  "schema": "dpick-high-rpm-blocks/v1",
+  "batch": "high-rpm-blocks-20261221",
+  "generatedAtKst": "2026-12-21 18:33 KST",
+  "author": "DPick",
+  "status": "draft_pre_approval",
+  "active": false,
+  "notice": "고RPM 해외 제휴 4사(SafetyWing·Saily·DiscoverCars·WireBarley)의 KO/TH/EN 안내 블록 초안이다. 4사 모두 2026-12-21 기준 미승인·미계약 상태이므로 최상위·파트너·블록·슬롯·페이지 고지 초안 전부에 active:false를 명시했다. active:false 인 동안 화면 렌더·제휴 고지·rel=sponsored·data-aff-* 속성을 붙이지 않는다.",
+  "globalRules": {
+    "activePolicy": "승인·계약 완료와 실제 링크(대시보드 원문) 확인 전에는 active:true 로 바꾸지 않는다.",
+    "disclosurePolicy": "제휴 고지는 KO/TH/EN 모두 확정형 문구만 사용한다. 조건부·완곡·과장 표현 금지.",
+    "disclosurePlacement": "CTA 바로 옆(버튼 아래 1줄 또는 섹션 하단) + 페이지 하단 통합 고지, 두 곳 모두.",
+    "partnerNameRule": "고지에 적은 파트너 이름은 그 페이지에 실제로 있는 제휴 링크와 일치해야 한다.",
+    "linkPolicy": "미승인·빈 값이면 일반 아웃바운드(target=_blank, rel=noopener noreferrer)로 렌더한다. 승인 후에만 rel=\"sponsored noopener noreferrer\" + data-aff-partner·data-aff-merchant·data-aff-subid·data-aff-locale·data-placement 를 붙인다.",
+    "placeholderPolicy": "{{...}} 토큰은 제휴사 대시보드에서 발급받은 실제 값으로만 치환한다. 추정 URL·ID·파라미터명을 만들어 넣지 않는다.",
+    "preApprovalRel": "noopener noreferrer",
+    "postApprovalRel": "sponsored noopener noreferrer",
+    "affiliateAttrs": [
+      "data-aff-partner",
+      "data-aff-merchant",
+      "data-aff-subid",
+      "data-aff-locale",
+      "data-placement"
+    ],
+    "subIdRule": "dpick-{placement}-{merchant}-{id}-{lang} — 소문자·숫자·하이픈, 최대 40자",
+    "piiPolicy": "개인 이름·핸들·연락처·계좌·이메일을 넣지 않는다. author·발행자는 중립 표기 DPick 만 쓴다.",
+    "indexPolicy": "active:false 초안이므로 사이트 JSON-LD·sitemap·articles.json에 넣지 않는다."
+  },
+  "httpCheckAtKst": "2026-12-21 18:33 KST",
+  "httpChecks": {
+    "safetywing": {
+      "https://safetywing.com/nomad-insurance": 200,
+      "https://safetywing.com/ambassador": 200,
+      "https://safetywing.com/signup?product=ambassador": 200
+    },
+    "discovercars": {
+      "https://www.discovercars.com/affiliate": 200,
+      "https://www.discovercars.com/ko/south-korea/incheon/icn": 200,
+      "https://www.discovercars.com/th/south-korea/incheon/icn": 200,
+      "https://www.discovercars.com/south-korea/incheon/icn": 200,
+      "https://www.discovercars.com/ko/south-korea": 200,
+      "https://www.discovercars.com/ko/south-korea/jeju": 200,
+      "https://www.discovercars.com/ko/south-korea/seoul/downtown": 200,
+      "https://www.discovercars.com/th/south-korea/jeju": 200,
+      "https://www.discovercars.com/th/south-korea/seoul/downtown": 200,
+      "https://www.discovercars.com/south-korea": 200,
+      "https://www.discovercars.com/south-korea/jeju": 200,
+      "https://www.discovercars.com/south-korea/seoul/downtown": 200
+    },
+    "saily": {
+      "https://saily.com/esim-south-korea/": 403,
+      "https://saily.com/affiliate/": 403,
+      "https://affiliates.saily.com/signup": 403,
+      "note": "자동 GET 이 봇 차단으로 403을 반환. 2026-12-21 조사 기록에서 공식 페이지 존재가 확인된 URL 이다(가격·존재를 이 파일에서 새로 확인하지는 않음)."
+    },
+    "wirebarley": {
+      "https://www.wirebarley.com/ko/reward": 403,
+      "https://www.wirebarley.com/en/reward": 403,
+      "https://www.wirebarley.com/ko/": 403,
+      "https://www.wirebarley.com/en/": 403,
+      "note": "자동 GET 이 봇 차단으로 403을 반환. 2026-12-21 조사 기록에서 공식 페이지 존재가 확인된 URL 이다."
+    }
+  },
+  "partners": [
+    {
+      "key": "safetywing",
+      "name": "SafetyWing",
+      "program": "SafetyWing Ambassador",
+      "category": "travel-medical-insurance",
+      "active": false,
+      "approvalStatus": "unapproved",
+      "approvalNote": "신청 전(온라인 가입 폼 제출 가능). 승인·계약·대시보드 링크 확인 전에는 이 블록을 렌더하지 않는다.",
+      "placement": {
+        "page": "/korea-travel-insurance",
+        "pageKind": "money-page",
+        "slots": [
+          {
+            "slot": "insure-table",
+            "placement": "insure-table",
+            "subIdTemplate": "dpick-insure-safetywing-01-{lang}",
+            "role": "비교표 SafetyWing 행 CTA (주 CTA)",
+            "active": false
+          },
+          {
+            "slot": "insure-nomad",
+            "placement": "insure-nomad",
+            "subIdTemplate": "dpick-insure-safetywing-02-{lang}",
+            "role": "장기 체류·디지털 노마드 섹션 CTA",
+            "active": false
+          },
+          {
+            "slot": "insure-cta",
+            "placement": "insure-cta",
+            "subIdTemplate": "dpick-insure-safetywing-03-{lang}",
+            "role": "FAQ 아래 하단 CTA",
+            "active": false
+          }
+        ]
+      },
+      "officialUrls": {
+        "programPage": "https://safetywing.com/ambassador",
+        "signupForm": "https://safetywing.com/signup?product=ambassador",
+        "landing": "https://safetywing.com/nomad-insurance",
+        "faq": "https://safetywing.com/nomad-insurance/faq"
+      },
+      "link": {
+        "preApproval": {
+          "href": "https://safetywing.com/nomad-insurance",
+          "rel": "noopener noreferrer",
+          "target": "_blank",
+          "note": "승인 전에는 제휴 링크가 아니므로 rel=sponsored·data-aff-* 속성·제휴 고지를 붙이지 않는다."
+        },
+        "postApprovalTemplate": "{{SAFETYWING_DASHBOARD_REFERRAL_URL}}",
+        "postApprovalOptionalParam": "{{SAFETYWING_SUBID_PARAM}}={{SUB_ID}} (대시보드에서 서브ID 파라미터가 확인된 경우에만 부착)",
+        "postApprovalNote": "대시보드에 표시된 추천 링크 원문만 사용한다. 추정 URL·앰버서더 ID를 만들어 넣지 않는다. approved 시 rel=\"sponsored noopener noreferrer\" + data-aff-partner=\"safetywing\"·data-aff-merchant=\"safetywing\"·data-aff-subid·data-aff-locale.",
+        "siteLanguage": "영어만 제공(공식 사이트 /ko·/th 없음)"
+      },
+      "block": {
+        "ko": {
+          "active": false,
+          "lang": "ko",
+          "eyebrow": "해외 여행자보험 · SafetyWing",
+          "title": "SafetyWing Nomad Insurance — 장기 여행·디지털 노마드용 해외 의료보험",
+          "summary": "SafetyWing Nomad Insurance는 해외 체류·여행 중 새로 생긴 질병과 부상의 응급 의료비를 담보하는 여행 의료보험(Essential)과, 정기·예방 진료까지 넓힌 글로벌 건강보험(Complete)으로 나뉩니다. 디픽은 보험사·보험대리점이 아니며 보험 계약의 당사자가 아닙니다. 가입 자격과 담보 범위는 SafetyWing 공식 약관에서 확인하세요.",
+          "facts": [
+            "Essential: 28일마다 자동 갱신(최대 364일), 전체 한도 US$250,000, 공제금 없음. 10~39세 US$62.72/4주(공식 FAQ, 2026-12-21 기준).",
+            "Complete: 연 한도 US$1.5M, 정기·예방 진료 연 US$350, 정신건강 10회. 18~39세 US$177.50/월, 12개월 약정.",
+            "가입 연령: Essential 생후 14일~69세 · Complete 18~64세. 170개국 이상 대상(공식 FAQ).",
+            "Essential은 목적지에 본국(home country)이 포함되면 담보하지 않으며, 본국 체류는 최대 30일까지입니다. 기존 질환·임신·암은 Essential에 포함되지 않습니다.",
+            "SafetyWing 공식 사이트는 영어로 제공됩니다."
+          ],
+          "cta": {
+            "label": "SafetyWing 공식 약관·자격 확인",
+            "hrefPreApproval": "https://safetywing.com/nomad-insurance",
+            "hrefPostApprovalTemplate": "{{SAFETYWING_DASHBOARD_REFERRAL_URL}}"
+          },
+          "disclosure": "이 페이지에는 SafetyWing 앰버서더 프로그램의 제휴 링크가 포함되어 있으며, 링크를 통해 보험 가입(신청)이 완료되면 디픽은 SafetyWing으로부터 일정액의 수수료를 제공받습니다.",
+          "requiredNotice": "디픽은 보험사·보험대리점이 아니며 보험 계약의 당사자가 아닙니다.",
+          "finePrint": "보험 인수·담보 범위·보험료는 가입 시점의 SafetyWing 공식 약관과 공식 페이지에서 확인하세요. 가격과 조건은 변동될 수 있습니다."
+        },
+        "th": {
+          "active": false,
+          "lang": "th",
+          "eyebrow": "ประกันเดินทางต่างประเทศ · SafetyWing",
+          "title": "SafetyWing Nomad Insurance — ประกันค่ารักษาพยาบาลต่างประเทศสำหรับเดินทางระยะยาวและดิจิทัลโนแมด",
+          "summary": "SafetyWing Nomad Insurance แบ่งเป็น Essential ซึ่งคุ้มครองค่ารักษาพยาบาลฉุกเฉินจากโรคและการบาดเจ็บใหม่ระหว่างเดินทางต่างประเทศ และ Complete ซึ่งเป็นประกันสุขภาพระดับโลกที่ครอบคลุมการตรวจสุขภาพประจำปีและการป้องกันโรค DPick ไม่ใช่บริษัทประกันหรือตัวแทนประกัน และไม่ใช่คู่สัญญาในกรมธรรม์ โปรดตรวจสอบคุณสมบัติและขอบเขตความคุ้มครองในเงื่อนไขทางการของ SafetyWing",
+          "facts": [
+            "Essential: ต่ออายุอัตโนมัติทุก 28 วัน (สูงสุด 364 วัน) วงเงินรวม US$250,000 ไม่มีค่าเสียหายส่วนแรก อายุ 10–39 ปี US$62.72/4 สัปดาห์ (คำถามที่พบบ่อยทางการ ณ 2026-12-21)",
+            "Complete: วงเงินรายปี US$1.5M การตรวจสุขภาพประจำปี/ป้องกันโรค US$350/ปี สุขภาพจิต 10 ครั้ง อายุ 18–39 ปี US$177.50/เดือน สัญญา 12 เดือน",
+            "อายุสมัคร: Essential 14 วัน–69 ปี · Complete 18–64 ปี รองรับ 170 ประเทศขึ้นไป (คำถามที่พบบ่อยทางการ)",
+            "Essential ไม่คุ้มครองหากจุดหมายรวมประเทศบ้านเกิด (home country) และพำนักในประเทศบ้านเกิดได้สูงสุด 30 วัน โรคที่เป็นอยู่ก่อน การตั้งครรภ์ และมะเร็งไม่อยู่ใน Essential",
+            "เว็บไซต์ทางการของ SafetyWing ให้บริการเป็นภาษาอังกฤษเท่านั้น"
+          ],
+          "cta": {
+            "label": "ตรวจสอบเงื่อนไขและคุณสมบัติที่หน้าเว็บทางการ SafetyWing",
+            "hrefPreApproval": "https://safetywing.com/nomad-insurance",
+            "hrefPostApprovalTemplate": "{{SAFETYWING_DASHBOARD_REFERRAL_URL}}"
+          },
+          "disclosure": "หน้านี้มีลิงก์พันธมิตรของโปรแกรม Ambassador ของ SafetyWing เมื่อมีการสมัครหรือซื้อประกันผ่านลิงก์นี้ DPick ได้รับค่าคอมมิชชันจำนวนหนึ่งจาก SafetyWing",
+          "requiredNotice": "DPick ไม่ใช่บริษัทประกันหรือตัวแทนประกัน และไม่ใช่คู่สัญญาในกรมธรรม์",
+          "finePrint": "การอนุมัติกรมธรรม์ ขอบเขตความคุ้มครอง และเบี้ยประกัน โปรดตรวจสอบในเงื่อนไขทางการและหน้าเว็บทางการของ SafetyWing ณ เวลาที่สมัคร ราคาและเงื่อนไขอาจเปลี่ยนแปลงได้"
+        },
+        "en": {
+          "active": false,
+          "lang": "en",
+          "eyebrow": "Travel medical insurance · SafetyWing",
+          "title": "SafetyWing Nomad Insurance — travel medical cover for long trips and digital nomads",
+          "summary": "SafetyWing Nomad Insurance comes in two plans: Essential, travel medical insurance for emergency costs from new illness or injury during a trip abroad, and Complete, global health insurance that adds routine and preventive care. DPick is not an insurer or an insurance agency and is not a party to any insurance contract. Check eligibility and coverage in SafetyWing's official terms.",
+          "facts": [
+            "Essential: auto-renews every 28 days (up to 364 days), US$250,000 overall limit, no deductible. US$62.72 per 4 weeks for ages 10–39 (official FAQ, as of 2026-12-21).",
+            "Complete: US$1.5M annual limit, US$350/year routine and preventive care, 10 mental health visits. US$177.50/month for ages 18–39, 12-month commitment.",
+            "Eligibility: Essential 14 days–69 years · Complete 18–64. 170+ countries (official FAQ).",
+            "Essential does not cover a destination that includes your home country; home-country stays are covered up to 30 days. Pre-existing conditions, maternity and cancer are not included in Essential.",
+            "SafetyWing's official site is provided in English only."
+          ],
+          "cta": {
+            "label": "Check terms and eligibility on the official SafetyWing page",
+            "hrefPreApproval": "https://safetywing.com/nomad-insurance",
+            "hrefPostApprovalTemplate": "{{SAFETYWING_DASHBOARD_REFERRAL_URL}}"
+          },
+          "disclosure": "This page contains affiliate links from the SafetyWing Ambassador Program. DPick receives a commission from SafetyWing when an application or purchase is completed through these links.",
+          "requiredNotice": "DPick is not an insurer or an insurance agency and is not a party to any insurance contract.",
+          "finePrint": "Underwriting, coverage and premiums are set out in SafetyWing's official terms and official pages at the time of application. Prices and terms may change."
+        }
+      },
+      "activationRules": [
+        "승인·계약 완료 및 대시보드 추천 링크 원문 확인 후에만 active:true로 전환한다.",
+        "config.js affiliates.safetywing.enabled=true·referralUrl 입력 전에는 링크를 조립하지 않는다.",
+        "유료광고 유입 금지·제공 소재만 사용(공식 도움말) — 콘텐츠는 자체 작성하되 공식 상품 정보만 인용한다.",
+        "Essential의 본국 목적지 담보를 암시하는 문구를 쓰지 않는다."
+      ]
+    },
+    {
+      "key": "saily",
+      "name": "Saily",
+      "program": "Saily Affiliate Program",
+      "category": "esim",
+      "active": false,
+      "approvalStatus": "unapproved",
+      "approvalNote": "신청 전(affiliates.saily.com 폼 제출 가능, 심사 통상 2영업일). 승인 전에는 이 블록을 렌더하지 않는다.",
+      "placement": {
+        "page": "/esim-korea",
+        "pageKind": "money-page",
+        "slots": [
+          {
+            "slot": "esim-table",
+            "placement": "esim-table",
+            "subIdTemplate": "dpick-esim-saily-01-{lang}",
+            "role": "비교표 Saily 행 버튼 (주 CTA)",
+            "active": false
+          },
+          {
+            "slot": "esim-hero",
+            "placement": "esim-hero",
+            "subIdTemplate": "dpick-esim-saily-02-{lang}",
+            "role": "히어로/핵심 요약 카드 CTA",
+            "active": false
+          },
+          {
+            "slot": "esim-cta",
+            "placement": "esim-cta",
+            "subIdTemplate": "dpick-esim-saily-03-{lang}",
+            "role": "FAQ 아래 하단 CTA",
+            "active": false
+          }
+        ]
+      },
+      "officialUrls": {
+        "programPage": "https://saily.com/affiliate/",
+        "signupForm": "https://affiliates.saily.com/signup",
+        "terms": "https://affiliates.saily.com/terms",
+        "landing": "https://saily.com/esim-south-korea/"
+      },
+      "link": {
+        "preApproval": {
+          "href": "https://saily.com/esim-south-korea/",
+          "rel": "noopener noreferrer",
+          "target": "_blank",
+          "note": "승인 전에는 일반 아웃바운드 링크. rel=sponsored·data-aff-*·제휴 고지 없음."
+        },
+        "postApprovalTemplate": "{{SAILY_DASHBOARD_TRACKING_LINK}}",
+        "postApprovalOptionalParam": "대시보드 추적 링크에 서브ID 파라미터가 있으면 부착(후보: aff_sub — 미확인). Travelpayouts 경유 시: https://tp.media/r?campaign_id={{SAILY_TP_CAMPAIGN_ID}}&marker={{SAILY_TP_MARKER}}&p={{SAILY_TP_P}}&trs={{SAILY_TP_TRS}}&sub_id={{SUB_ID}}&u={{URLENCODED_DEST}} (값은 링크 빌더가 만든 것만, 기존 Airalo 값 재사용 금지)",
+        "postApprovalNote": "대시보드(또는 Travelpayouts 링크 빌더)가 발급한 링크 원문만 사용한다. 추정 파라미터명·캠페인 ID를 만들어 넣지 않는다.",
+        "siteLanguage": "앱은 한국어 포함 17개 언어(태국어 없음). 제휴 페이지·약관은 영어."
+      },
+      "block": {
+        "ko": {
+          "active": false,
+          "lang": "ko",
+          "eyebrow": "한국 eSIM · Saily",
+          "title": "Saily 한국 eSIM — 앱에서 설치·활성화하는 여행용 데이터 요금제",
+          "summary": "Saily는 한국 여행·체류에 필요한 eSIM 데이터 요금제를 제공합니다. 앱에서 요금제를 고르고 eSIM을 설치·활성화하는 방식이며, 요금과 제공 데이터는 Saily 공식 페이지에서 확인하세요.",
+          "facts": [
+            "한국(eSIM South Korea) 요금제를 Saily 공식 페이지와 앱에서 확인할 수 있습니다. 2026-12-21 조사 시점 공식 페이지에 US$3.99부터 표기되어 있었습니다(가격 변동 가능).",
+            "Saily 앱은 한국어를 포함한 17개 언어를 지원합니다(태국어는 지원하지 않습니다).",
+            "eSIM 설치·활성화 방법과 기기 호환 여부는 Saily 공식 앱 안내를 따릅니다.",
+            "Saily 웹사이트의 제휴·약관 페이지는 영어로 제공됩니다."
+          ],
+          "cta": {
+            "label": "Saily 공식 페이지에서 확인",
+            "hrefPreApproval": "https://saily.com/esim-south-korea/",
+            "hrefPostApprovalTemplate": "{{SAILY_DASHBOARD_TRACKING_LINK}}"
+          },
+          "disclosure": "이 페이지에는 Saily 제휴 프로그램의 제휴 링크가 포함되어 있으며, 링크를 통해 구매가 완료되면 디픽은 Saily로부터 일정액의 수수료를 제공받습니다.",
+          "requiredNotice": null,
+          "finePrint": "요금·데이터 제공량·적용 국가는 구매 시점의 Saily 공식 페이지와 앱에서 확인하세요. 가격과 조건은 변동될 수 있습니다."
+        },
+        "th": {
+          "active": false,
+          "lang": "th",
+          "eyebrow": "eSIM เกาหลี · Saily",
+          "title": "Saily eSIM เกาหลี — แพ็กเกจอินเทอร์เน็ตสำหรับเดินทางที่ติดตั้งและเปิดใช้งานในแอป",
+          "summary": "Saily ให้บริการแพ็กเกจอินเทอร์เน็ตแบบ eSIM สำหรับการเดินทางและพักอาศัยในเกาหลี เลือกแพ็กเกจและติดตั้ง-เปิดใช้งาน eSIM ได้ในแอป โปรดตรวจสอบราคาและปริมาณข้อมูลที่หน้าเว็บทางการ Saily",
+          "facts": [
+            "ดูแพ็กเกจเกาหลีใต้ (eSIM South Korea) ได้ที่หน้าเว็บทางการและแอป Saily ณ วันที่ 21 ธันวาคม 2026 หน้าเว็บทางการแสดงราคาเริ่มต้นที่ US$3.99 (ราคาอาจเปลี่ยนแปลงได้)",
+            "แอป Saily รองรับ 17 ภาษา รวมทั้งภาษาเกาหลี (ไม่รองรับภาษาไทย)",
+            "วิธีติดตั้งและเปิดใช้งาน eSIM รวมถึงความเข้ากันได้ของอุปกรณ์ โปรดเป็นไปตามคู่มือในแอปทางการ Saily",
+            "หน้าเว็บพันธมิตรและเงื่อนไขของ Saily ให้บริการเป็นภาษาอังกฤษ"
+          ],
+          "cta": {
+            "label": "ตรวจสอบที่หน้าเว็บทางการ Saily",
+            "hrefPreApproval": "https://saily.com/esim-south-korea/",
+            "hrefPostApprovalTemplate": "{{SAILY_DASHBOARD_TRACKING_LINK}}"
+          },
+          "disclosure": "หน้านี้มีลิงก์พันธมิตรของโปรแกรมพันธมิตร Saily เมื่อมีการซื้อแพ็กเกจผ่านลิงก์นี้ DPick ได้รับค่าคอมมิชชันจำนวนหนึ่งจาก Saily",
+          "requiredNotice": null,
+          "finePrint": "ราคา ปริมาณข้อมูล และประเทศที่ใช้งานได้ โปรดตรวจสอบที่หน้าเว็บทางการและแอป Saily ณ เวลาที่ซื้อ ราคาและเงื่อนไขอาจเปลี่ยนแปลงได้"
+        },
+        "en": {
+          "active": false,
+          "lang": "en",
+          "eyebrow": "Korea eSIM · Saily",
+          "title": "Saily Korea eSIM — a travel data plan you install and activate in the app",
+          "summary": "Saily offers eSIM data plans for travelling or staying in Korea. Pick a plan and install and activate the eSIM in the app; check prices and data allowances on Saily's official page.",
+          "facts": [
+            "Korea (eSIM South Korea) plans are listed on Saily's official page and app. As of 2026-12-21 the official page showed prices from US$3.99 (prices may change).",
+            "The Saily app supports 17 languages including Korean (Thai is not supported).",
+            "Installation, activation and device compatibility follow the instructions in Saily's official app.",
+            "Saily's affiliate and terms pages are provided in English."
+          ],
+          "cta": {
+            "label": "Check on the official Saily page",
+            "hrefPreApproval": "https://saily.com/esim-south-korea/",
+            "hrefPostApprovalTemplate": "{{SAILY_DASHBOARD_TRACKING_LINK}}"
+          },
+          "disclosure": "This page contains affiliate links from the Saily affiliate program. DPick receives a commission from Saily when a purchase is completed through these links.",
+          "requiredNotice": null,
+          "finePrint": "Prices, data allowances and supported countries are set out on Saily's official page and app at the time of purchase. Prices and terms may change."
+        }
+      },
+      "activationRules": [
+        "승인 및 대시보드(또는 Travelpayouts) 추적 링크 원문 확인 후에만 active:true로 전환한다.",
+        "쿠팡 배너 iframe 안에 Saily 링크를 넣지 않는다(약관 2.6.1 iframe 쿠키 스터핑 금지).",
+        "쿠폰·프로모 코드를 승인 없이 게시하지 않는다.",
+        "이메일 뉴스레터에 Saily 링크를 넣지 않는다."
+      ]
+    },
+    {
+      "key": "discovercars",
+      "name": "DiscoverCars.com",
+      "program": "DiscoverCars Affiliate Program (Post Affiliate Pro)",
+      "category": "car-rental",
+      "active": false,
+      "approvalStatus": "unapproved",
+      "approvalNote": "신청 전(/ko/affiliate·/th/affiliate 폼 제출 가능). 승인·a_aid·파라미터명 확인 전에는 이 블록을 렌더하지 않는다.",
+      "layoutNote": "KO/TH/EN 머니페이지('/esim-korea'·'/korea-transport' 등)의 본문 안에만 둔다. 광고 지면(AdSense 슬롯·부트 배너·스티키 레일)이나 SNS 직접 링크로 쓰지 않는다.",
+      "placement": {
+        "page": "/korea-transport",
+        "pageKind": "money-page",
+        "slots": [
+          {
+            "slot": "transport-rental",
+            "placement": "transport-rental",
+            "subIdTemplate": "dpick-transport-discovercars-01-{lang}",
+            "role": "렌터카 비교표 DiscoverCars 행 (주 CTA)",
+            "active": false
+          },
+          {
+            "slot": "transport-jeju",
+            "placement": "transport-jeju",
+            "subIdTemplate": "dpick-transport-discovercars-02-{lang}",
+            "role": "제주 렌터카 섹션 CTA",
+            "active": false
+          },
+          {
+            "slot": "transport-seoul",
+            "placement": "transport-seoul",
+            "subIdTemplate": "dpick-transport-discovercars-03-{lang}",
+            "role": "서울 도심·김포 섹션 CTA",
+            "active": false
+          },
+          {
+            "slot": "transport-cta",
+            "placement": "transport-cta",
+            "subIdTemplate": "dpick-transport-discovercars-04-{lang}",
+            "role": "FAQ 아래 하단 CTA",
+            "active": false
+          }
+        ]
+      },
+      "officialUrls": {
+        "programPage": "https://www.discovercars.com/affiliate",
+        "programPageKo": "https://www.discovercars.com/ko/affiliate",
+        "programPageTh": "https://www.discovercars.com/th/affiliate",
+        "terms": "https://www.discovercars.com/affiliate-conditions",
+        "affiliatePanelLogin": "https://discover-car-hire.postaffiliatepro.com/affiliates/login.php"
+      },
+      "landingByLang": {
+        "incheon": {
+          "ko": "https://www.discovercars.com/ko/south-korea/incheon/icn",
+          "th": "https://www.discovercars.com/th/south-korea/incheon/icn",
+          "en": "https://www.discovercars.com/south-korea/incheon/icn"
+        },
+        "jeju": {
+          "ko": "https://www.discovercars.com/ko/south-korea/jeju",
+          "th": "https://www.discovercars.com/th/south-korea/jeju",
+          "en": "https://www.discovercars.com/south-korea/jeju"
+        },
+        "seoul": {
+          "ko": "https://www.discovercars.com/ko/south-korea/seoul/downtown",
+          "th": "https://www.discovercars.com/th/south-korea/seoul/downtown",
+          "en": "https://www.discovercars.com/south-korea/seoul/downtown"
+        },
+        "all": {
+          "ko": "https://www.discovercars.com/ko/south-korea",
+          "th": "https://www.discovercars.com/th/south-korea",
+          "en": "https://www.discovercars.com/south-korea"
+        }
+      },
+      "link": {
+        "preApproval": {
+          "href": "https://www.discovercars.com/ko/south-korea/incheon/icn",
+          "rel": "noopener noreferrer",
+          "target": "_blank",
+          "note": "승인 전에는 일반 아웃바운드 링크. 언어별 landingByLang 의 해당 언어 URL을 쓴다(영어는 /en 없이 기본 경로)."
+        },
+        "postApprovalTemplate": "{landing}?a_aid={{DISCOVERCARS_A_AID}}&chan=dpick&data1={{SUB_ID}}",
+        "postApprovalNote": "a_aid는 패널에서 확인한 제휴사 ID. 파라미터명(chan·data1)은 Post Affiliate Pro 기본값이며 패널에서 최종 확인 후 다르면 맞춘다. 모든 CTA에 a_aid 를 붙인다.",
+        "siteLanguage": "한국어(/ko)·태국어(/th) 현지화 페이지 제공."
+      },
+      "block": {
+        "ko": {
+          "active": false,
+          "lang": "ko",
+          "eyebrow": "한국 렌터카 · DiscoverCars",
+          "title": "DiscoverCars — 인천공항·제주·서울 렌터카 업체 요금 비교",
+          "summary": "DiscoverCars는 여러 렌터카 업체의 요금을 한 화면에서 비교하는 예약 서비스입니다. 인천공항·제주·서울 도심 등 지역별 페이지가 한국어와 태국어로 제공됩니다. 차량 조건과 취소 규정은 예약 전에 DiscoverCars 공식 페이지에서 확인하세요.",
+          "facts": [
+            "인천공항(ICN)·제주·서울 도심 렌터카 페이지가 있습니다.",
+            "한국어(/ko)와 태국어(/th) 페이지가 제공됩니다.",
+            "외국인 운전자는 국제운전면허증(IDP)과 자국 면허 등 필요 서류를 DiscoverCars 공식 페이지에서 확인해야 합니다.",
+            "요금·보험·취소 규정은 차량과 업체마다 다르므로 예약 전에 공식 페이지에서 확인하세요."
+          ],
+          "cta": {
+            "label": "인천공항 렌터카 요금 비교",
+            "hrefPreApproval": "https://www.discovercars.com/ko/south-korea/incheon/icn",
+            "hrefPostApprovalTemplate": "https://www.discovercars.com/ko/south-korea/incheon/icn?a_aid={{DISCOVERCARS_A_AID}}&chan=dpick&data1={{SUB_ID}}"
+          },
+          "disclosure": "이 페이지에는 DiscoverCars.com 제휴 프로그램의 제휴 링크가 포함되어 있으며, 링크를 통해 렌터카 예약이 완료되면 디픽은 DiscoverCars.com으로부터 일정액의 수수료를 제공받습니다.",
+          "requiredNotice": null,
+          "finePrint": "렌터카 요금·보험·취소 규정은 차량과 업체에 따라 달라집니다. 예약 전에 DiscoverCars 공식 페이지에서 확인하세요."
+        },
+        "th": {
+          "active": false,
+          "lang": "th",
+          "eyebrow": "รถเช่าเกาหลี · DiscoverCars",
+          "title": "DiscoverCars — เปรียบเทียบราคารถเช่าที่สนามบินอินชอน เชจู และโซล",
+          "summary": "DiscoverCars เป็นบริการจองรถเช่าที่เปรียบเทียบราคาจากบริษัทให้เช่าหลายแห่งในหน้าเดียว มีหน้าตามภูมิภาคทั้งสนามบินอินชอน เชจู และใจกลางโซล ให้บริการเป็นภาษาเกาหลีและภาษาไทย โปรดตรวจสอบเงื่อนไขรถและนโยบายการยกเลิกที่หน้าเว็บทางการ DiscoverCars ก่อนจอง",
+          "facts": [
+            "มีหน้าสำหรับรถเช่าสนามบินอินชอน (ICN) เชจู และใจกลางโซล",
+            "มีหน้าเว็บภาษาเกาหลี (/ko) และภาษาไทย (/th)",
+            "ผู้ขับขี่ชาวต่างชาติต้องตรวจสอบเอกสารที่ต้องใช้ เช่น ใบอนุญาตขับขี่ระหว่างประเทศ (IDP) และใบอนุญาตประเทศต้นทาง ที่หน้าเว็บทางการ DiscoverCars",
+            "ราคา ประกันภัย และนโยบายการยกเลิกแตกต่างกันตามรถและบริษัท โปรดตรวจสอบที่หน้าเว็บทางการก่อนจอง"
+          ],
+          "cta": {
+            "label": "เปรียบเทียบราคารถเช่าสนามบินอินชอน",
+            "hrefPreApproval": "https://www.discovercars.com/th/south-korea/incheon/icn",
+            "hrefPostApprovalTemplate": "https://www.discovercars.com/th/south-korea/incheon/icn?a_aid={{DISCOVERCARS_A_AID}}&chan=dpick&data1={{SUB_ID}}"
+          },
+          "disclosure": "หน้านี้มีลิงก์พันธมิตรของโปรแกรมพันธมิตร DiscoverCars.com เมื่อการจองรถเช่าเสร็จสมบูรณ์ผ่านลิงก์นี้ DPick ได้รับค่าคอมมิชชันจำนวนหนึ่งจาก DiscoverCars.com",
+          "requiredNotice": null,
+          "finePrint": "ราคา ประกันภัย และนโยบายการยกเลิกของรถเช่าขึ้นอยู่กับรถและบริษัท โปรดตรวจสอบที่หน้าเว็บทางการ DiscoverCars ก่อนจอง"
+        },
+        "en": {
+          "active": false,
+          "lang": "en",
+          "eyebrow": "Korea car rental · DiscoverCars",
+          "title": "DiscoverCars — compare car rental prices at Incheon Airport, Jeju and Seoul",
+          "summary": "DiscoverCars is a booking service that compares car rental offers from multiple rental companies on one screen. Region pages for Incheon Airport, Jeju and downtown Seoul are available in Korean and Thai. Check vehicle terms and cancellation rules on DiscoverCars' official page before booking.",
+          "facts": [
+            "Rental pages for Incheon Airport (ICN), Jeju and downtown Seoul are available.",
+            "Korean (/ko) and Thai (/th) pages are provided.",
+            "Foreign drivers should check required documents such as an International Driving Permit (IDP) and their home-country licence on DiscoverCars' official page.",
+            "Rates, insurance and cancellation rules vary by vehicle and company; check the official page before booking."
+          ],
+          "cta": {
+            "label": "Compare Incheon Airport car rental prices",
+            "hrefPreApproval": "https://www.discovercars.com/south-korea/incheon/icn",
+            "hrefPostApprovalTemplate": "https://www.discovercars.com/south-korea/incheon/icn?a_aid={{DISCOVERCARS_A_AID}}&chan=dpick&data1={{SUB_ID}}"
+          },
+          "disclosure": "This page contains affiliate links from the DiscoverCars.com affiliate program. DPick receives a commission from DiscoverCars.com when a car rental booking is completed through these links.",
+          "requiredNotice": null,
+          "finePrint": "Car rental rates, insurance and cancellation rules vary by vehicle and company. Check DiscoverCars' official page before booking."
+        }
+      },
+      "activationRules": [
+        "승인 및 패널에서 a_aid·파라미터명(chan·data1) 확인 후에만 active:true로 전환한다.",
+        "디스플레이·PPC·소셜 미디어 광고 유입은 불지급(약관 3.4·3.5·3.7) → 자연검색·콘텐츠 지면에만 배치한다.",
+        "리뷰·쿠폰 사이트·광고 지면·SNS 직행 링크에 DiscoverCars 링크를 두지 않는다.",
+        "모든 CTA에 a_aid를 붙이고, 브랜드 키워드 입찰·브랜드명 SNS 페이지는 금지한다."
+      ]
+    },
+    {
+      "key": "wirebarley",
+      "name": "WireBarley",
+      "program": "WireBarley Rewards (agent)",
+      "category": "remittance",
+      "active": false,
+      "approvalStatus": "unapproved",
+      "approvalNote": "계약 전(폼 제출 → 미팅 → 계약). 계약·초대 링크 확인 전에는 제휴 블록이 아니라 일반 아웃바운드 안내만 렌더한다.",
+      "placement": {
+        "page": "/calc/remit",
+        "pageKind": "calculator",
+        "slots": [
+          {
+            "slot": "calc-remit-hero",
+            "placement": "calc-remit",
+            "subIdTemplate": "dpick-calc-remit-wirebarley-02-{lang}",
+            "role": "결과 히어로 아래 안내 칩(계약 전: 일반 링크·'공식 앱에서 확인' 문구만)",
+            "active": false
+          },
+          {
+            "slot": "calc-remit-cta",
+            "placement": "calc-remit",
+            "subIdTemplate": "dpick-calc-remit-wirebarley-01-{lang}",
+            "role": "광고 슬롯 아래 CTA 블록 (주 CTA, 계약 후)",
+            "active": false
+          }
+        ]
+      },
+      "officialUrls": {
+        "programPageKo": "https://www.wirebarley.com/ko/reward",
+        "programPageEn": "https://www.wirebarley.com/en/reward",
+        "inviteCodeHelp": "https://help.wirebarley.com/ko/support/solutions/articles/156000309497",
+        "homeKo": "https://www.wirebarley.com/ko/",
+        "homeEn": "https://www.wirebarley.com/en/"
+      },
+      "link": {
+        "preApproval": {
+          "href": "https://www.wirebarley.com/ko/",
+          "hrefByLang": {
+            "ko": "https://www.wirebarley.com/ko/",
+            "th": "https://www.wirebarley.com/en/",
+            "en": "https://www.wirebarley.com/en/"
+          },
+          "rel": "noopener noreferrer",
+          "target": "_blank",
+          "note": "계약 전에는 제휴(초대) 링크가 아니다. rel=sponsored·제휴 고지·수수료 고지를 붙이지 않고 data-calc-link=\"wirebarley\" 정도로만 클릭을 집계한다. 태국어 페이지가 없어 TH·EN은 영어 페이지로 보낸다."
+        },
+        "postApprovalTemplate": "{{WIREBARLEY_PARTNER_INVITE_LINK}}",
+        "postApprovalNote": "계약 후 파트너 페이지에서 받은 초대 링크 원문만 사용한다. 초대코드 기반이라 링크 파라미터·서브ID 파라미터는 없다(GA4 sub_id만 기록). approved 시 rel=\"sponsored noopener noreferrer\" + data-aff-partner=\"wirebarley\"·data-aff-merchant=\"wirebarley\"·data-aff-subid·data-aff-locale.",
+        "siteLanguage": "한국어·영어(베트남어·일본어·인도네시아어도). 태국어 페이지 없음."
+      },
+      "block": {
+        "ko": {
+          "active": false,
+          "lang": "ko",
+          "eyebrow": "해외 송금 · WireBarley",
+          "title": "와이어바알리 — 해외 송금 수수료·환율 확인",
+          "summary": "와이어바알리는 해외 송금 서비스입니다. 송금 수수료와 적용 환율은 와이어바알리 공식 앱에서 확인하세요. 이 계산 결과는 송금 업체 순위와 무관하며, 디픽은 금융상품을 권유하지 않습니다.",
+          "facts": [
+            "송금 수수료·환율·도착 시간은 와이어바알리 공식 앱에서 확인합니다.",
+            "리워드 프로그램 초대코드는 프로그램 참여자에게 발급되는 코드이며, 친구 초대 쿠폰과는 별개입니다.",
+            "공식 사이트는 한국어·영어(등)로 제공되며 태국어 페이지는 없습니다."
+          ],
+          "cta": {
+            "label": "와이어바알리로 오늘 환율 확인",
+            "labelPreContract": "와이어바알리 공식 앱",
+            "hrefPreApproval": "https://www.wirebarley.com/ko/",
+            "hrefPostApprovalTemplate": "{{WIREBARLEY_PARTNER_INVITE_LINK}}"
+          },
+          "disclosure": "이 페이지에는 와이어바알리 리워드 프로그램의 제휴(초대) 링크가 포함되어 있으며, 링크를 통해 회원가입·송금이 이루어지면 디픽은 와이어바알리로부터 일정 비율의 리워드를 제공받습니다.",
+          "requiredNotice": "이 제휴 링크는 계산 결과 순위와 무관합니다.",
+          "finePrint": "환율·수수료·도착 시간은 와이어바알리 공식 앱에서 확인하세요. 이 제휴 링크는 계산 결과 순위와 무관합니다."
+        },
+        "th": {
+          "active": false,
+          "lang": "th",
+          "eyebrow": "โอนเงินต่างประเทศ · WireBarley",
+          "title": "WireBarley — ตรวจสอบค่าธรรมเนียมและอัตราแลกเปลี่ยนการโอนเงินต่างประเทศ",
+          "summary": "WireBarley เป็นบริการโอนเงินต่างประเทศ ค่าธรรมเนียมและอัตราแลกเปลี่ยนโปรดตรวจสอบในแอปทางการ WireBarley ผลการคำนวณนี้ไม่เกี่ยวข้องกับอันดับผู้ให้บริการโอนเงิน และ DPick ไม่ได้แนะนำผลิตภัณฑ์ทางการเงิน",
+          "facts": [
+            "ค่าธรรมเนียม อัตราแลกเปลี่ยน และระยะเวลาการโอน โปรดตรวจสอบในแอปทางการ WireBarley",
+            "รหัสแนะนำของโปรแกรมรางวัลออกให้ผู้ร่วมโปรแกรมเท่านั้น และแยกจากคูปองแนะนำเพื่อน",
+            "เว็บไซต์ทางการให้บริการเป็นภาษาเกาหลีและอังกฤษ (ฯลฯ) ไม่มีหน้าภาษาไทย"
+          ],
+          "cta": {
+            "label": "ตรวจสอบอัตราแลกเปลี่ยนวันนี้ที่ WireBarley",
+            "labelPreContract": "แอปทางการ WireBarley",
+            "hrefPreApproval": "https://www.wirebarley.com/en/",
+            "hrefPostApprovalTemplate": "{{WIREBARLEY_PARTNER_INVITE_LINK}}"
+          },
+          "disclosure": "หน้านี้มีลิงก์แนะนำของโปรแกรมรางวัล WireBarley เมื่อมีการสมัครสมาชิกหรือโอนเงินผ่านลิงก์นี้ DPick ได้รับรางวัลตามสัดส่วนจำนวนหนึ่งจาก WireBarley",
+          "requiredNotice": "ลิงก์พันธมิตรนี้ไม่เกี่ยวข้องกับอันดับผลการคำนวณ",
+          "finePrint": "อัตราแลกเปลี่ยน ค่าธรรมเนียม และระยะเวลาการโอน โปรดตรวจสอบในแอปทางการ WireBarley ลิงก์พันธมิตรนี้ไม่เกี่ยวข้องกับอันดับผลการคำนวณ"
+        },
+        "en": {
+          "active": false,
+          "lang": "en",
+          "eyebrow": "Overseas remittance · WireBarley",
+          "title": "WireBarley — check overseas transfer fees and exchange rates",
+          "summary": "WireBarley is an overseas remittance service. Check transfer fees and exchange rates in the official WireBarley app. This calculator result is independent of remittance provider rankings, and DPick does not recommend financial products.",
+          "facts": [
+            "Transfer fees, exchange rates and arrival times are shown in the official WireBarley app.",
+            "Reward programme invite codes are issued to programme participants and are separate from the friend-referral coupon.",
+            "The official site is available in Korean and English (among others); there is no Thai page."
+          ],
+          "cta": {
+            "label": "Check today's exchange rate on WireBarley",
+            "labelPreContract": "Official WireBarley app",
+            "hrefPreApproval": "https://www.wirebarley.com/en/",
+            "hrefPostApprovalTemplate": "{{WIREBARLEY_PARTNER_INVITE_LINK}}"
+          },
+          "disclosure": "This page contains referral links from the WireBarley Rewards Program. DPick receives a reward from WireBarley when a sign-up or transfer is completed through these links.",
+          "requiredNotice": "These affiliate links are independent of the calculator ranking.",
+          "finePrint": "Exchange rates, fees and arrival times are shown in the official WireBarley app. This affiliate link is independent of the calculator ranking."
+        }
+      },
+      "activationRules": [
+        "계약 후 파트너 페이지에서 초대 링크 원문을 받은 뒤에만 active:true로 전환한다.",
+        "계약 전에는 rel=\"sponsored\"·제휴 고지·수수료 고지 금지. 일반 아웃바운드 링크로만 둔다.",
+        "리워드 비율·수수료를 콘텐츠에서 단정하지 않는다(공식 앱 확인 안내).",
+        "계산 결과 순위와 무관한 제휴 CTA임을 표시한다."
+      ]
+    }
+  ],
+  "pageDisclosureDrafts": [
+    {
+      "page": "/esim-korea",
+      "active": false,
+      "note": "활성화 시점에 실제 링크가 있는 파트너만 나열한다(현재 활성: Airalo — Saily 활성화 후 이 문안 사용).",
+      "ko": "이 페이지에는 Airalo·Klook·Saily 제휴 링크가 포함되어 있으며, 링크를 통해 구매가 완료되면 디픽은 해당 제휴사로부터 일정액의 수수료를 제공받습니다.",
+      "th": "หน้านี้มีลิงก์พันธมิตรของ Airalo, Klook และ Saily เมื่อมีการซื้อผ่านลิงก์เหล่านี้ DPick ได้รับค่าคอมมิชชันจำนวนหนึ่งจากผู้ให้บริการแต่ละราย",
+      "en": "This page contains affiliate links from Airalo, Klook, and Saily. DPick receives a commission from the relevant partner when a purchase is completed through these links."
+    },
+    {
+      "page": "/korea-transport",
+      "active": false,
+      "note": "활성화 시점에 실제 링크가 있는 파트너만 나열한다(현재 활성: Klook — DiscoverCars 활성화 후 이 문안 사용).",
+      "ko": "이 페이지에는 Klook·Trip.com·DiscoverCars.com 제휴 링크가 포함되어 있으며, 링크를 통해 예약이 완료되면 디픽은 해당 제휴사로부터 일정액의 수수료를 제공받습니다.",
+      "th": "หน้านี้มีลิงก์พันธมิตรของ Klook, Trip.com และ DiscoverCars.com เมื่อการจองผ่านลิงก์เหล่านี้เสร็จสมบูรณ์ DPick ได้รับค่าคอมมิชชันจำนวนหนึ่งจากผู้ให้บริการแต่ละราย",
+      "en": "This page contains affiliate links from Klook, Trip.com, and DiscoverCars.com. DPick receives a commission from the relevant partner when a booking is completed through these links."
+    },
+    {
+      "page": "/korea-travel-insurance",
+      "active": false,
+      "note": "활성화 시점에 실제 링크가 있는 파트너만 나열한다(현재 활성 0 — SafetyWing 활성화 후 이 문안 사용).",
+      "ko": "이 페이지에는 SafetyWing 제휴 링크가 포함되어 있으며, 링크를 통해 보험 가입(신청)이 완료되면 디픽은 SafetyWing으로부터 일정액의 수수료를 제공받습니다. 디픽은 보험사·보험대리점이 아니며 보험 계약의 당사자가 아닙니다.",
+      "th": "หน้านี้มีลิงก์พันธมิตรของ SafetyWing เมื่อมีการสมัครหรือซื้อประกันผ่านลิงก์นี้ DPick ได้รับค่าคอมมิชชันจำนวนหนึ่งจาก SafetyWing DPick ไม่ใช่บริษัทประกันหรือตัวแทนประกัน และไม่ใช่คู่สัญญาในกรมธรรม์",
+      "en": "This page contains affiliate links from SafetyWing. DPick receives a commission from SafetyWing when an application or purchase is completed through these links. DPick is not an insurer or an insurance agency and is not a party to any insurance contract."
+    },
+    {
+      "page": "/calc/remit",
+      "active": false,
+      "note": "계약 후 WireBarley 활성화 시에만 사용.",
+      "ko": "이 페이지에는 와이어바알리 리워드 프로그램의 제휴(초대) 링크가 포함되어 있으며, 링크를 통해 회원가입·송금이 이루어지면 디픽은 와이어바알리로부터 일정 비율의 리워드를 제공받습니다. 이 제휴 링크는 계산 결과 순위와 무관합니다.",
+      "th": "หน้านี้มีลิงก์แนะนำของโปรแกรมรางวัล WireBarley เมื่อมีการสมัครสมาชิกหรือโอนเงินผ่านลิงก์นี้ DPick ได้รับรางวัลตามสัดส่วนจำนวนหนึ่งจาก WireBarley ลิงก์พันธมิตรนี้ไม่เกี่ยวข้องกับอันดับผลการคำนวณ",
+      "en": "This page contains referral links from the WireBarley Rewards Program. DPick receives a reward from WireBarley when a sign-up or transfer is completed through these links. These affiliate links are independent of the calculator ranking."
+    }
+  ],
+  "activationChecklist": [
+    "1. 제휴사 승인·계약 완료 및 대시보드 링크 원문 확보.",
+    "2. config.js affiliates.<key>.enabled=true 와 링크 원문 입력(추정값 금지).",
+    "3. {{...}} 토큰을 실제 값으로 치환한 뒤 링크 1개를 실제로 열어 착지·리다이렉트를 확인.",
+    "4. 해당 블록·슬롯의 active:true 전환 및 disclosure·requiredNotice·finePrint 를 함께 렌더.",
+    "5. 페이지 하단 통합 고지(pageDisclosureDrafts)의 파트너 목록을 실제 활성 링크와 대조.",
+    "6. 조건부 표현·과장 표현·PII 0건 스캔 후 배포."
+  ]
+}

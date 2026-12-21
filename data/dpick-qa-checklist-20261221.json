@@ -1,0 +1,594 @@
+{
+  "schema": "dpick-qa-checklist/v1",
+  "batch": "qa-checklist-20261221",
+  "generatedAtKst": "2026-12-21 18:33 KST",
+  "author": "DPick",
+  "site": "https://dpick.pages.dev",
+  "languages": [
+    "ko",
+    "th",
+    "en"
+  ],
+  "purpose": "2026-12-21 라이브 QA 후속 조치 체크리스트: (1) 공개 CSS/JS 주석 내부 표기 정리, (2) 쿠팡 파트너스 subId 10자 이하 영숫자 대체 매핑안, (3) 머니페이지 TH/EN sources[] 다국어 렌더러 적용 규칙.",
+  "maskingNote": "이 파일에는 정리 대상인 내부 호칭·회차 표기를 공개 JSON 자체에 다시 노출하지 않도록 해당 부분만 JSON \\uXXXX 이스케이프로 적었다(JSON 파서로 읽으면 원래 문자열이 복원된다). scanRules.regex 는 같은 단어를 [ ] 문자클래스로 적어 원문 없이도 검색된다.",
+  "liveCheck": {
+    "fetchedAtKst": "2026-12-21 18:25 KST",
+    "method": "GET only · https://dpick.pages.dev 공개 자산",
+    "homeVersionQuery": "v=20261221a4",
+    "moneyPagesVersionQuery": "v=20261221a3",
+    "files": {
+      "analytics.js": {
+        "url": "https://dpick.pages.dev/assets/js/analytics.js",
+        "bytes": 13993,
+        "sha256_16": "32306b562f98217b",
+        "lines": 335
+      },
+      "app.css": {
+        "url": "https://dpick.pages.dev/assets/css/app.css",
+        "bytes": 201937,
+        "sha256_16": "e5cd19ad9def84a8",
+        "lines": 3255
+      },
+      "app.js": {
+        "url": "https://dpick.pages.dev/assets/js/app.js",
+        "bytes": 184660,
+        "sha256_16": "a2cd39622699631b",
+        "lines": 3449
+      },
+      "article.js": {
+        "url": "https://dpick.pages.dev/assets/js/article.js",
+        "bytes": 7646,
+        "sha256_16": "47a43a618f02f920",
+        "lines": 182
+      },
+      "calculators.js": {
+        "url": "https://dpick.pages.dev/assets/js/calculators.js",
+        "bytes": 86025,
+        "sha256_16": "2e654bc587860dac",
+        "lines": 1040
+      },
+      "config.js": {
+        "url": "https://dpick.pages.dev/assets/js/config.js",
+        "bytes": 14321,
+        "sha256_16": "bd606562a9200918",
+        "lines": 229
+      },
+      "email-guard.js": {
+        "url": "https://dpick.pages.dev/assets/js/email-guard.js",
+        "bytes": 16945,
+        "sha256_16": "c936b1b2ab3cfc85",
+        "lines": 415
+      },
+      "i18n.js": {
+        "url": "https://dpick.pages.dev/assets/js/i18n.js",
+        "bytes": 72440,
+        "sha256_16": "2711bf66b78b9e8b",
+        "lines": 990
+      },
+      "money.css": {
+        "url": "https://dpick.pages.dev/assets/css/money.css",
+        "bytes": 10795,
+        "sha256_16": "11e3577416ff0927",
+        "lines": 223
+      }
+    }
+  },
+  "scanRules": [
+    {
+      "id": "R1-internal-round",
+      "name": "내부 작업 회차 표기(영문)",
+      "regex": "round\\s*\\d+",
+      "scope": "comments",
+      "note": "CSS transition 시간 표기(예: 0.18s) 앞 글자가 우연히 회차 표기와 닮아 보일 수 있으나 주석이 아니므로 오탐이다. 반드시 주석(`//`, `/* */`)만 검사한다."
+    },
+    {
+      "id": "R2-internal-round-ko",
+      "name": "내부 작업 회차 표기(한글)",
+      "regex": "라[운]드\\s*\\d*",
+      "scope": "comments",
+      "note": ""
+    },
+    {
+      "id": "R3-qa-item-id",
+      "name": "내부 QA 항목 번호",
+      "regex": "\\b[PR][0-2][-_]\\d{2}\\b",
+      "scope": "comments",
+      "note": "예: P1-02 · P2-08 · R13-03. 기능 설명으로 바꾸면 된다."
+    },
+    {
+      "id": "R4-assistant-names",
+      "name": "내부 호칭(비서·팀원 이름 3종)",
+      "regex": "모[모]|지[니]|유[나]",
+      "scope": "comments",
+      "note": "이 체크리스트 파일 자체에는 원문을 그대로 적지 않았다(마스킹 안내 참조)."
+    },
+    {
+      "id": "R5-team-number",
+      "name": "팀 번호 표기",
+      "regex": "[123]팀",
+      "scope": "comments",
+      "note": ""
+    },
+    {
+      "id": "R6-handles-contacts",
+      "name": "개인 핸들·연락처",
+      "regex": "@chri[s]chan\\w*|@un[a]78|un[a]72007200|chan1985022[8]|\\bchri[s]\\b",
+      "scope": "any",
+      "note": "기사 ID `…-christmas-…` 처럼 부분 문자열 오탐 가능 → 단어 경계로 검사."
+    },
+    {
+      "id": "R7-internal-paths",
+      "name": "내부 저장소·로컬 경로",
+      "regex": "audit-dpic[k]|tmpwor[k]|/workspac[e]|memory[/]|work/dpick-cf-pro[d]|docs/glossar[y]",
+      "scope": "comments",
+      "note": ""
+    },
+    {
+      "id": "R8-pii-contact-shapes",
+      "name": "개인정보 형태(전화·이메일·주민번호)",
+      "regex": "0\\d{1,2}-\\d{3,4}-\\d{4}|\\+8[2]|010-?\\d{4}-?\\d{4}|\\b\\d{6}-\\d{7}\\b|[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\\.[A-Za-z]{2,}",
+      "scope": "any",
+      "note": "히트 0건이어야 한다."
+    }
+  ],
+  "scanResult": {
+    "scope": "liveCheck.files 전체의 주석(JS //·/* */, CSS /* */) 및 any 전수",
+    "hitFilesByRule": {
+      "R3-qa-item-id": {
+        "analytics.js": 1,
+        "article.js": 1
+      },
+      "R4-assistant-names": {
+        "app.js": 1
+      },
+      "R7-internal-paths": {
+        "app.js": 1,
+        "i18n.js": 1
+      },
+      "R1-internal-round": {
+        "article.js": 1,
+        "config.js": 4
+      }
+    },
+    "summary": "R1(config.js 4·article.js 1) · R3(article.js 1·analytics.js 1) · R4(app.js 1) · R7(app.js 1·i18n.js 1). R2·R5·R6·R8 0건."
+  },
+  "falsePositives": [
+    "기사 ID·subId의 `dpick-una-…` 토큰은 내부 핸들이 아니라 기존 기사·제휴 추적 식별자다(변경 금지).",
+    "영문 `christmas` 의 앞부분 5글자와 겹치는 부분은 기사 ID(`…analog-tv-christmas-ornament-lamp`)의 부분 문자열이다.",
+    "`백사장`·`모래사장` 의 `사장`, `달라\uc9c0\ub2c8` 의 `\uc9c0\ub2c8` 처럼 일반 단어 안의 부분 문자열은 오탐이다.",
+    "CSS transition 시간 표기(예: 0.18s) 일부는 우연히 회차 표기와 닮아 보일 수 있으나 주석이 아니므로 오탐이다(scope=comments 로 제외).",
+    "`v20261220c15`·`v20261221a3`·`v20261221a4` 같은 배포 버전 표기는 공개 자산 버전 문자열이므로 유지한다(내부 회차 표기가 아님)."
+  ],
+  "publicCommentCleanup": {
+    "summary": "P2-2. 필수 5건(config.js 3 · article.js 1 · app.js 1) + 선택 정리 3건(analytics.js · app.js · i18n.js) + 권장 1건(config.js 제휴 조건 주석 5줄). app.css의 이전 지적 1건은 현 라이브에서 이미 해소.",
+    "items": [
+      {
+        "id": "P2-2-01",
+        "file": "/assets/js/config.js",
+        "line": 107,
+        "severity": "P2",
+        "status": "open",
+        "ruleIds": [
+          "R1-internal-round"
+        ],
+        "currentText": "  // 4) 해외 고단가 제휴 4사 (\u0072\u006f\u0075\u006e\u0064\u0032\u0039) — 승인·계약 완료 전에는 enabled:false / 빈 값 유지",
+        "issue": "공개 JS 주석에 내부 작업 회차 표기.",
+        "replacement": "  // 4) 해외 고단가 제휴 4사 — 승인·계약 완료 전에는 enabled:false / 빈 값 유지",
+        "note": "동작 무관. 같은 블록 108~112행 주석은 그대로 둔다."
+      },
+      {
+        "id": "P2-2-02",
+        "file": "/assets/js/config.js",
+        "line": 183,
+        "severity": "P2",
+        "status": "open",
+        "ruleIds": [
+          "R1-internal-round"
+        ],
+        "currentText": "// \u0072\u006f\u0075\u006e\u0064\u0032\u0039: 제휴 subId 생성 — \u0072\u006f\u0075\u006e\u0064\u0031\u0033 규칙(dpick-{placement}-{merchant}-{id}-{lang})·40자",
+        "issue": "주석 한 줄에 내부 회차 표기 2개(\u0072\u006f\u0075\u006e\u0064\u0032\u0039·\u0072\u006f\u0075\u006e\u0064\u0031\u0033).",
+        "replacement": "// 제휴 subId 생성 — dpick-{placement}-{merchant}-{id}-{lang} 규칙·최대 40자",
+        "note": "함수 이름·정규식 로직 변경 없음."
+      },
+      {
+        "id": "P2-2-03",
+        "file": "/assets/js/config.js",
+        "line": 189,
+        "severity": "P2",
+        "status": "open",
+        "ruleIds": [
+          "R1-internal-round"
+        ],
+        "currentText": "// \u0072\u006f\u0075\u006e\u0064\u0032\u0039: 승인된 제휴 링크 조립. 미승인(enabled:false·값 없음)이면 \"\" 반환 → 호출부는 일반 링크로 폴백.",
+        "issue": "공개 JS 주석에 내부 작업 회차 표기.",
+        "replacement": "// 승인된 제휴 링크 조립. 미승인(enabled:false·값 없음)이면 \"\" 반환 → 호출부는 일반 링크로 폴백.",
+        "note": ""
+      },
+      {
+        "id": "P2-2-04",
+        "file": "/assets/js/article.js",
+        "line": 68,
+        "severity": "P2",
+        "status": "open",
+        "ruleIds": [
+          "R1-internal-round",
+          "R3-qa-item-id"
+        ],
+        "currentText": "  // \u0072\u006f\u0075\u006e\u0064\u0032\u0036 P1-02: 링크 전환 시 data-aff-locale·data-aff-subid(템플릿)도 함께 갱신한다.",
+        "issue": "공개 JS 주석에 내부 회차 표기·QA 항목 번호.",
+        "replacement": "  // 링크 전환 시 data-aff-locale·data-aff-subid(템플릿)도 함께 갱신한다.",
+        "note": "applyLocaleLinks() 함수 위 주석."
+      },
+      {
+        "id": "P2-2-05",
+        "file": "/assets/js/app.js",
+        "line": 1846,
+        "severity": "P2",
+        "status": "open",
+        "ruleIds": [
+          "R4-assistant-names"
+        ],
+        "currentText": "      // TH/EN 전용 \uc720\ub098 글로벌 글은 한국어 오리지널 목록(메인·브리핑)에서 제외한다.",
+        "issue": "공개 JS 주석에 내부 호칭. 이번 라이브(v=20261221a4) 배포에서 새로 보인 항목.",
+        "replacement": "      // TH/EN 전용 글로벌 글은 한국어 오리지널 목록(메인·브리핑)에서 제외한다.",
+        "note": "오리지널 목록 필터 함수 안. 동작 무관."
+      },
+      {
+        "id": "P2-2-06",
+        "file": "/assets/css/app.css",
+        "line": 2966,
+        "severity": "info",
+        "status": "resolved_in_live",
+        "ruleIds": [],
+        "currentText": "/* 오늘의 쇼핑랭킹100 — 실사 이미지 */",
+        "issue": "직전 QA에서 지적된 주석 문구. 2026-12-21 18:25 KST 현재 라이브에서 이미 제거됨.",
+        "replacement": "",
+        "note": "추가 조치 불필요. 회귀 방지용 기록."
+      },
+      {
+        "id": "P2-2-07",
+        "file": "/assets/js/analytics.js",
+        "line": 220,
+        "severity": "low",
+        "status": "open",
+        "ruleIds": [
+          "R3-qa-item-id"
+        ],
+        "currentText": "    // 같은 사이트(내부 이동)는 제휴 클릭으로 집계하지 않는다(P2-08).",
+        "issue": "내부 QA 항목 번호가 주석에 남음(선택 정리).",
+        "replacement": "    // 같은 사이트(내부 이동)는 제휴 클릭으로 집계하지 않는다.",
+        "note": ""
+      },
+      {
+        "id": "P2-2-08",
+        "file": "/assets/js/app.js",
+        "line": 256,
+        "severity": "low",
+        "status": "open",
+        "ruleIds": [
+          "R7-internal-paths"
+        ],
+        "currentText": "  //   · 키워드 목록은 work/dpick-cf-prod/worker.js TAG_RULES 와 동일하게 유지한다.",
+        "issue": "내부 작업 경로가 주석에 남음(선택 정리).",
+        "replacement": "  //   · 키워드 목록은 서버 worker.js TAG_RULES 와 동일하게 유지한다.",
+        "note": ""
+      },
+      {
+        "id": "P2-2-09",
+        "file": "/assets/js/i18n.js",
+        "line": 85,
+        "severity": "low",
+        "status": "open",
+        "ruleIds": [
+          "R7-internal-paths"
+        ],
+        "currentText": "  // --- DPick 용어집 후처리 (docs/glossary_for_api_tr.json 병합본 · TH 전용) ---",
+        "issue": "내부 문서 경로가 주석에 남음(선택 정리).",
+        "replacement": "  // --- DPick 용어집 후처리 (TH 전용) ---",
+        "note": ""
+      },
+      {
+        "id": "P2-2-10",
+        "file": "/assets/js/config.js",
+        "line": 115,
+        "severity": "recommended",
+        "status": "open",
+        "ruleIds": [],
+        "currentText": "    // ① SafetyWing Ambassador — ~10% of premium, 364일 창, 갱신 포함",
+        "issue": "공개 JS 주석에 제휴사 수수료율·조건이 적혀 있음. 제휴 조건은 사용자용 콘텐츠·공개 소스에 두지 않는 것이 내부 기준과 맞다(같은 이유로 아래 128·146·147·161행도 함께 정리 권장).",
+        "replacement": "    // ① SafetyWing Ambassador — 승인·계약 완료 후 enabled:true로 전환",
+        "note": "같은 블록 주석 4곳: 128행(Saily 15%·30일·$100·$1,000), 146행(DiscoverCars 70%/30%·365일·$200·익월 10일), 147행(광고 유입 불지급 약관 번호), 161행(WireBarley 계약 후 활성). 수수료율·정산 조건은 내부 문서에만 둔다."
+      }
+    ]
+  },
+  "coupangSubIdMapping": {
+    "status": "guide_only_pre_registration",
+    "guideDisclaimer": "실제 등록 전 가이드용 표시다. 파트너스 [채널 아이디 관리]에서 실제 규칙·등록 가능 개수·대소문자 구분을 확인하기 전에는 라이브 값을 바꾸지 않는다.",
+    "constraint": {
+      "subIdRule": "영문/숫자만, 10자 이하(대시보드·가이드 기준). 하이픈·한글 불가로 본다.",
+      "channelIdRuleObserved": "파트너스 [채널 아이디 관리]는 8~20자 영숫자·최대 10개로 알려져 있음(로그인 확인 필요).",
+      "appliedRule": "^[a-z0-9]{8,10}$",
+      "rationale": "10자 이하(subId)와 8~20자(채널 ID) 두 규칙을 모두 만족하는 교집합. 소문자로 통일.",
+      "maxChannelIds": 10
+    },
+    "currentUsage": {
+      "value": "dpick-rank100",
+      "length": 13,
+      "containsHyphen": true,
+      "articlesJsonOccurrences": 21,
+      "articlesJsonArticleCount": 13,
+      "ranking100JsonOccurrences": 50,
+      "totalOccurrences": 71,
+      "problems": [
+        "13자·하이픈 포함 → 10자 이하 영숫자 규칙에 맞지 않을 소지.",
+        "기사 13편과 랭킹100 쿠팡 상품 50개가 모두 같은 값 → 쿠팡 리포트에서 어느 지면이 전환했는지 구분 불가."
+      ]
+    },
+    "recommendedPlanA": {
+      "name": "권장안 A — 채널 ID 최대 10개 한도에 맞춘 10코드",
+      "codeCount": 10,
+      "codes": [
+        {
+          "code": "dpickw01",
+          "length": 8,
+          "alphanumeric": true,
+          "scope": "article",
+          "articleId": "dpick-coupang-winter-20261221-01-alorikorea-wm503-handwarmer",
+          "pageKey": "8369854157",
+          "product": "알로코리아 알밤 충전식 손난로 보조배터리 WM503",
+          "currentValue": "dpick-rank100",
+          "occurrences": 2,
+          "meaning": "겨울 쿠팡 기사 01번 전용"
+        },
+        {
+          "code": "dpickw02",
+          "length": 8,
+          "alphanumeric": true,
+          "scope": "article",
+          "articleId": "dpick-coupang-winter-20261221-02-anotherd-peach-fleece-pajama",
+          "pageKey": "7670734906",
+          "product": "어나더디 피치기모 커플 잠옷 세트",
+          "currentValue": "dpick-rank100",
+          "occurrences": 2,
+          "meaning": "겨울 쿠팡 기사 02번 전용"
+        },
+        {
+          "code": "dpickw03",
+          "length": 8,
+          "alphanumeric": true,
+          "scope": "article",
+          "articleId": "dpick-coupang-winter-20261221-03-ufa-ekw915ws-waffle-maker",
+          "pageKey": "66046395",
+          "product": "유파 EKW-915WS 와플메이커",
+          "currentValue": "dpick-rank100",
+          "occurrences": 2,
+          "meaning": "겨울 쿠팡 기사 03번 전용"
+        },
+        {
+          "code": "dpickw04",
+          "length": 8,
+          "alphanumeric": true,
+          "scope": "article",
+          "articleId": "dpick-coupang-winter-20261221-04-philips-hd9318-cordless-kettle",
+          "pageKey": "2068932759",
+          "product": "필립스 HD9318/00 무선 주전자",
+          "currentValue": "dpick-rank100",
+          "occurrences": 2,
+          "meaning": "겨울 쿠팡 기사 04번 전용"
+        },
+        {
+          "code": "dpickw05",
+          "length": 8,
+          "alphanumeric": true,
+          "scope": "article",
+          "articleId": "dpick-coupang-winter-20261221-05-relaxspa-j230-neck-massager",
+          "pageKey": "8370192568",
+          "product": "릴렉스파 3D텐션 목어깨 마사지기 J230",
+          "currentValue": "dpick-rank100",
+          "occurrences": 2,
+          "meaning": "겨울 쿠팡 기사 05번 전용"
+        },
+        {
+          "code": "dpickw06",
+          "length": 8,
+          "alphanumeric": true,
+          "scope": "article",
+          "articleId": "dpick-coupang-winter-20261221-06-hululu-heated-car-seat",
+          "pageKey": "9775824391",
+          "product": "HULULU 등받이 일체형 12V 온열시트",
+          "currentValue": "dpick-rank100",
+          "occurrences": 2,
+          "meaning": "겨울 쿠팡 기사 06번 전용"
+        },
+        {
+          "code": "dpickw07",
+          "length": 8,
+          "alphanumeric": true,
+          "scope": "article",
+          "articleId": "dpick-coupang-winter-20261221-07-shinil-sehw800s-quartz-heater",
+          "pageKey": "7790267623",
+          "product": "신일 SEH-W800S 800W 석영관히터",
+          "currentValue": "dpick-rank100",
+          "occurrences": 2,
+          "meaning": "겨울 쿠팡 기사 07번 전용"
+        },
+        {
+          "code": "dpickw08",
+          "length": 8,
+          "alphanumeric": true,
+          "scope": "article",
+          "articleId": "dpick-coupang-winter-20261221-08-analog-tv-christmas-ornament-lamp",
+          "pageKey": "6845001075",
+          "product": "아날로그 TV 오르골 무드등 1978-2B",
+          "currentValue": "dpick-rank100",
+          "occurrences": 2,
+          "meaning": "겨울 쿠팡 기사 08번 전용"
+        },
+        {
+          "code": "dpickshop",
+          "length": 9,
+          "alphanumeric": true,
+          "scope": "articles-group",
+          "articleIds": [
+            "dpick-shop-20261220-01-happyhwan",
+            "dpick-shop-20261220-02-zenu-coffee",
+            "dpick-shop-20261220-05-vivre-cleaner",
+            "dpick-shop-20261220-08-vitaminc",
+            "dpick-shop-20261220-09-comet-roll"
+          ],
+          "pageKeys": [
+            "5966115058",
+            "7767517429",
+            "7706232248",
+            "6903873562",
+            "8452461843"
+          ],
+          "products": [
+            "상쾌환 숙취해소제",
+            "제누 스테비아 단백질 커피믹스",
+            "비브르 BLDC 무선청소기 V25000",
+            "비타민C 1000mg 600정",
+            "코멧 베이직 점보롤 16롤"
+          ],
+          "currentValue": "dpick-rank100",
+          "occurrences": 5,
+          "meaning": "쇼핑 기사(2026-12-20) 5편 공통(채널 ID 10개 한도 안에 넣기 위한 묶음)"
+        },
+        {
+          "code": "dpickr100",
+          "length": 9,
+          "alphanumeric": true,
+          "scope": "ranking100",
+          "articleId": null,
+          "pageKey": null,
+          "product": "오늘의 쇼핑랭킹100 쿠팡 상품 50개",
+          "currentValue": "dpick-rank100",
+          "occurrences": 50,
+          "meaning": "쇼핑랭킹100 쿠팡 상품 전체 공통(현행 dpick-rank100 일괄 대체)"
+        }
+      ]
+    },
+    "optionalSplits": [
+      {
+        "group": "쇼핑 기사 5편 개별 분리(선택)",
+        "codes": [
+          {
+            "code": "dpicks01",
+            "length": 8,
+            "alphanumeric": true,
+            "articleId": "dpick-shop-20261220-01-happyhwan",
+            "pageKey": "5966115058",
+            "product": "상쾌환 숙취해소제",
+            "occurrences": 1,
+            "meaning": "쇼핑 기사(2026-12-20) 01번 전용"
+          },
+          {
+            "code": "dpicks02",
+            "length": 8,
+            "alphanumeric": true,
+            "articleId": "dpick-shop-20261220-02-zenu-coffee",
+            "pageKey": "7767517429",
+            "product": "제누 스테비아 단백질 커피믹스",
+            "occurrences": 1,
+            "meaning": "쇼핑 기사(2026-12-20) 02번 전용"
+          },
+          {
+            "code": "dpicks05",
+            "length": 8,
+            "alphanumeric": true,
+            "articleId": "dpick-shop-20261220-05-vivre-cleaner",
+            "pageKey": "7706232248",
+            "product": "비브르 BLDC 무선청소기 V25000",
+            "occurrences": 1,
+            "meaning": "쇼핑 기사(2026-12-20) 05번 전용"
+          },
+          {
+            "code": "dpicks08",
+            "length": 8,
+            "alphanumeric": true,
+            "articleId": "dpick-shop-20261220-08-vitaminc",
+            "pageKey": "6903873562",
+            "product": "비타민C 1000mg 600정",
+            "occurrences": 1,
+            "meaning": "쇼핑 기사(2026-12-20) 08번 전용"
+          },
+          {
+            "code": "dpicks09",
+            "length": 8,
+            "alphanumeric": true,
+            "articleId": "dpick-shop-20261220-09-comet-roll",
+            "pageKey": "8452461843",
+            "product": "코멧 베이직 점보롤 16롤",
+            "occurrences": 1,
+            "meaning": "쇼핑 기사(2026-12-20) 09번 전용"
+          }
+        ],
+        "note": "채널 ID를 10개 넘게 등록할 수 있거나 다른 코드를 줄일 수 있을 때만 dpickshop 대신 사용."
+      },
+      {
+        "group": "랭킹100·핫딜 세분화(선택)",
+        "codes": [
+          {
+            "code": "dpicktop10",
+            "length": 10,
+            "alphanumeric": true,
+            "meaning": "쇼핑랭킹100 상위 10위 전용으로 나눌 때"
+          },
+          {
+            "code": "dpickbest",
+            "length": 9,
+            "alphanumeric": true,
+            "meaning": "베스트·추천 영역 전용"
+          },
+          {
+            "code": "dpickdeal",
+            "length": 9,
+            "alphanumeric": true,
+            "meaning": "핫딜·특가 CTA 전용"
+          }
+        ],
+        "note": "현재 10개 한도에서는 위 권장안 A로 이미 한도가 찼다. 한도가 늘거나 다른 코드를 대체할 때만 쓴다."
+      }
+    ],
+    "applySteps": [
+      "1. 쿠팡 파트너스 로그인 → [채널 아이디 관리]에서 실제 규칙(글자수·허용문자·최대 개수·대소문자)과 dpick-rank100 등록 가능 여부를 확인한다.",
+      "2. 권장안 A의 10개 코드(dpickw01~dpickw08·dpickshop·dpickr100)를 채널 ID로 등록한다. 한도가 남으면 optionalSplits의 개별 코드(dpicks01·dpicks02·dpicks05·dpicks08·dpicks09 또는 dpicktop10·dpickbest·dpickdeal)로 세분화한다.",
+      "3. articles.json의 해당 기사 actionLink.url의 subId 파라미터와 정적 HTML의 data-aff-subid 값을 코드별로 교체한다.",
+      "4. ranking100.json의 쿠팡 상품 50건 affiliateUrl의 subId를 dpickr100으로 교체한다.",
+      "5. 교체 후 라이브에서 `dpick-rank100` 잔존 0건, 코드별 10자 이하 영숫자, 링크 200/리다이렉트를 확인한다."
+    ],
+    "validation": {
+      "rule": "^[a-z0-9]{8,10}$",
+      "allCodesPass": true,
+      "codeCount": 10,
+      "unique": true,
+      "maxLength": 9,
+      "minLength": 8
+    }
+  },
+  "moneySourcesI18nRenderer": {
+    "dataFile": "data/dpick-money-pages-20261221.json",
+    "fieldConvention": "{field}_{lang} — label_ko/th/en · checkedAtKst_ko/th/en · verified_ko/th/en (기존 label·checkedAtKst·verified 는 한국어 원문 그대로 보존)",
+    "lookupOrder": "sources[].{field}_{lang} → sources[].{field}",
+    "languages": [
+      "ko",
+      "th",
+      "en"
+    ],
+    "rendererSnippet": "// 디픽 머니페이지 sources[] 다국어 렌더러 규칙 (data/dpick-money-pages-20261221.json)\nfunction dpickSrcField(src, field, lang) {\n  return (src && (src[field + \"_\" + lang] || src[field])) || \"\";\n}\nfunction dpickRenderSources(srcs, lang) {\n  var prefix = { ko: \"확인 \", th: \"ตรวจสอบ \", en: \"Checked \" }[lang] || \"\";\n  return srcs.map(function (s) {\n    var label = dpickSrcField(s, \"label\", lang);\n    var checked = dpickSrcField(s, \"checkedAtKst\", lang);\n    var used = dpickSrcField(s, \"verified\", lang);\n    var labelHtml = s.url\n      ? '<a href=\"' + s.url + '\" target=\"_blank\" rel=\"noopener noreferrer\">' + label + '</a>'\n      : '<span class=\"mp-src-plain\">' + label + '</span>';\n    return '<li>' + labelHtml + '<span class=\"src-meta\">' + prefix + checked + '</span><span class=\"src-used\">' + used + '</span></li>';\n  }).join(\"\");\n}",
+    "acceptanceCriteria": [
+      "TH/EN 머니페이지 6장의 art-sources 블록 안 한글(가-힣) 0자.",
+      "KO 머니페이지 3장의 출처 블록 문자열은 변경 전과 동일.",
+      "art-sources 바깥의 한글은 기존처럼 브랜드(디픽)·언어 전환 라벨(한국어)만 남는다.",
+      "source 65건 모두 label_th/en · checkedAtKst_th/en · verified_th/en 이 비어 있지 않다."
+    ],
+    "before": {
+      "thEnSourcesBlockHangulChars": {
+        "esim-korea": 752,
+        "korea-transport": 1089,
+        "korea-travel-insurance": 580
+      },
+      "note": "직전 QA 실측값. TH/EN 6장 모두 동일."
+    }
+  }
+}

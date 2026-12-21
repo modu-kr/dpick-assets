@@ -3,8 +3,8 @@
     "title": "🌏 핵심 머니페이지 3종 배포용 JSON 패키지",
     "batch": "money-pages-20261221",
     "schemaVersion": "dpick-money-pages-v1",
-    "generatedAt": "2026-12-21T13:56:15+09:00",
-    "generatedAtKst": "2026-12-21 13:56 KST",
+    "generatedAt": "2026-12-21T18:29:59+09:00",
+    "generatedAtKst": "2026-12-21 18:29 KST",
     "checkedAtKst": "2026-12-21 13:40~13:55 KST",
     "site": "https://dpick.pages.dev",
     "languages": [
@@ -29,7 +29,9 @@
     "pages": 3,
     "staticHtmlPages": 9,
     "author": "DPick",
-    "publisher": "DPick"
+    "publisher": "DPick",
+    "sourceI18nUpdatedAtKst": "2026-12-21 18:29 KST",
+    "sourceI18nStatus": "complete (th/en) — ko originals preserved"
   },
   "globalRules": {
     "authorPolicy": {
@@ -5196,7 +5198,16 @@
       "label": "Airalo South Korea eSIM (USD)",
       "url": "https://www.airalo.com/south-korea-esim?currency=USD",
       "checkedAtKst": "2026-12-21 13:45 KST (재확인) ",
-      "verified": "무제한 3/5/7/10/15/30일 가격(US$11/17/22/29/42/59), 망 SK, 고정 데이터 탭 진입"
+      "verified": "무제한 3/5/7/10/15/30일 가격(US$11/17/22/29/42/59), 망 SK, 고정 데이터 탭 진입",
+      "label_ko": "Airalo South Korea eSIM (USD)",
+      "label_th": "Airalo eSIM เกาหลีใต้ (USD)",
+      "label_en": "Airalo South Korea eSIM (USD)",
+      "checkedAtKst_ko": "2026-12-21 13:45 KST (재확인) ",
+      "checkedAtKst_th": "2026-12-21 13:45 KST (ตรวจสอบซ้ำ)",
+      "checkedAtKst_en": "2026-12-21 13:45 KST (re-checked)",
+      "verified_ko": "무제한 3/5/7/10/15/30일 가격(US$11/17/22/29/42/59), 망 SK, 고정 데이터 탭 진입",
+      "verified_th": "ราคาแพ็กเกจไม่จำกัด 3/5/7/10/15/30 วัน (US$11/17/22/29/42/59) เครือข่าย SK เข้าที่แท็บข้อมูลแบบคงที่แล้ว",
+      "verified_en": "Unlimited 3/5/7/10/15/30-day prices (US$11/17/22/29/42/59), SK network, fixed-data tab accessed"
     },
     {
       "id": "S30-02",
@@ -5205,7 +5216,16 @@
       "label": "Airalo South Korea fixed-data plan page",
       "url": "https://www.airalo.com/south-korea-esim/jang-7days-5gb?currency=USD",
       "checkedAtKst": "2026-12-21 00:51 KST",
-      "verified": "고정 데이터 3/7/15/30일 전 가격(1GB/3일 $4 ~ 50GB/30일 $45)"
+      "verified": "고정 데이터 3/7/15/30일 전 가격(1GB/3일 $4 ~ 50GB/30일 $45)",
+      "label_ko": "Airalo South Korea fixed-data plan page",
+      "label_th": "หน้าแพ็กเกจข้อมูลแบบคงที่ Airalo เกาหลีใต้",
+      "label_en": "Airalo South Korea fixed-data plan page",
+      "checkedAtKst_ko": "2026-12-21 00:51 KST",
+      "checkedAtKst_th": "2026-12-21 00:51 KST",
+      "checkedAtKst_en": "2026-12-21 00:51 KST",
+      "verified_ko": "고정 데이터 3/7/15/30일 전 가격(1GB/3일 $4 ~ 50GB/30일 $45)",
+      "verified_th": "ราคาข้อมูลแบบคงที่ทุกแพ็กเกจ 3/7/15/30 วัน (1GB/3 วัน $4 ถึง 50GB/30 วัน $45)",
+      "verified_en": "All fixed-data prices for 3/7/15/30 days (1GB/3 days $4 to 50GB/30 days $45)"
     },
     {
       "id": "S30-03",
@@ -5214,7 +5234,16 @@
       "label": "Airalo Unlimited Data Plans — Fair Use Policy",
       "url": "https://www.airalo.com/m/resources/unlimited-data-plans-fair-use-policy/",
       "checkedAtKst": "2026-12-21 13:46 KST",
-      "verified": "하루 3GB 초과 시 1Mbps, 24시간마다 리셋, 테더링 기기 수 제한 없음"
+      "verified": "하루 3GB 초과 시 1Mbps, 24시간마다 리셋, 테더링 기기 수 제한 없음",
+      "label_ko": "Airalo Unlimited Data Plans — Fair Use Policy",
+      "label_th": "แผนข้อมูลไม่จำกัดของ Airalo — นโยบายการใช้งานอย่างเป็นธรรม (Fair Use Policy)",
+      "label_en": "Airalo Unlimited Data Plans — Fair Use Policy",
+      "checkedAtKst_ko": "2026-12-21 13:46 KST",
+      "checkedAtKst_th": "2026-12-21 13:46 KST",
+      "checkedAtKst_en": "2026-12-21 13:46 KST",
+      "verified_ko": "하루 3GB 초과 시 1Mbps, 24시간마다 리셋, 테더링 기기 수 제한 없음",
+      "verified_th": "เกิน 3GB ต่อวันลดเป็น 1Mbps รีเซ็ตทุก 24 ชั่วโมง ไม่จำกัดจำนวนอุปกรณ์ที่แชร์เน็ต",
+      "verified_en": "1Mbps after 3GB per day, resets every 24 hours, no limit on the number of tethered devices"
     },
     {
       "id": "S30-04",
@@ -5223,7 +5252,16 @@
       "label": "Ubigi eSIM South Korea",
       "url": "https://cellulardata.ubigi.com/esim-south-korea/",
       "checkedAtKst": "2026-12-21 13:46 KST (페이지 표기 Last update: Dec 15, 2026)",
-      "verified": "1GB/7일 $3, 3GB/7일 $7, 10GB/7일 $12, 10GB/30일 $14, 25GB/30일 $25, 무제한 7/15/30일 $25/$34/$49, 월정액 20GB $14, 연간 60GB $49, 망 LGU+·SK Telecom, Smart Start, 테더링 포함"
+      "verified": "1GB/7일 $3, 3GB/7일 $7, 10GB/7일 $12, 10GB/30일 $14, 25GB/30일 $25, 무제한 7/15/30일 $25/$34/$49, 월정액 20GB $14, 연간 60GB $49, 망 LGU+·SK Telecom, Smart Start, 테더링 포함",
+      "label_ko": "Ubigi eSIM South Korea",
+      "label_th": "Ubigi eSIM เกาหลีใต้",
+      "label_en": "Ubigi eSIM South Korea",
+      "checkedAtKst_ko": "2026-12-21 13:46 KST (페이지 표기 Last update: Dec 15, 2026)",
+      "checkedAtKst_th": "2026-12-21 13:46 KST (หน้าเว็บระบุ Last update: Dec 15, 2026)",
+      "checkedAtKst_en": "2026-12-21 13:46 KST (page notes Last update: Dec 15, 2026)",
+      "verified_ko": "1GB/7일 $3, 3GB/7일 $7, 10GB/7일 $12, 10GB/30일 $14, 25GB/30일 $25, 무제한 7/15/30일 $25/$34/$49, 월정액 20GB $14, 연간 60GB $49, 망 LGU+·SK Telecom, Smart Start, 테더링 포함",
+      "verified_th": "1GB/7 วัน $3, 3GB/7 วัน $7, 10GB/7 วัน $12, 10GB/30 วัน $14, 25GB/30 วัน $25, ไม่จำกัด 7/15/30 วัน $25/$34/$49, รายเดือน 20GB $14, รายปี 60GB $49 เครือข่าย LGU+·SK Telecom, Smart Start รวมการแชร์เน็ต",
+      "verified_en": "1GB/7 days $3, 3GB/7 days $7, 10GB/7 days $12, 10GB/30 days $14, 25GB/30 days $25, unlimited 7/15/30 days $25/$34/$49, monthly plan 20GB $14, annual 60GB $49, networks LGU+·SK Telecom, Smart Start, tethering included"
     },
     {
       "id": "S30-05",
@@ -5232,7 +5270,16 @@
       "label": "Ubigi unlimited 7 days",
       "url": "https://cellulardata.ubigi.com/rates-and-coverage/south-korea-data-plans/south-korea-unlimited-7-days/",
       "checkedAtKst": "2026-12-21 00:59 KST (검색 스니펫)",
-      "verified": "FUP 25GB 후 2Mbps"
+      "verified": "FUP 25GB 후 2Mbps",
+      "label_ko": "Ubigi unlimited 7 days",
+      "label_th": "Ubigi แบบไม่จำกัด 7 วัน",
+      "label_en": "Ubigi unlimited 7 days",
+      "checkedAtKst_ko": "2026-12-21 00:59 KST (검색 스니펫)",
+      "checkedAtKst_th": "2026-12-21 00:59 KST (ตัวอย่างจากผลการค้นหา)",
+      "checkedAtKst_en": "2026-12-21 00:59 KST (search snippet)",
+      "verified_ko": "FUP 25GB 후 2Mbps",
+      "verified_th": "FUP 25GB หลังจากนั้น 2Mbps",
+      "verified_en": "2Mbps after 25GB FUP"
     },
     {
       "id": "S30-06",
@@ -5241,7 +5288,16 @@
       "label": "Ubigi unlimited 30 days",
       "url": "https://cellulardata.ubigi.com/rates-and-coverage/south-korea-data-plans/south-korea-unlimited-30-days/",
       "checkedAtKst": "2026-12-21 00:59 KST (검색 스니펫)",
-      "verified": "FUP 60GB 후 2Mbps"
+      "verified": "FUP 60GB 후 2Mbps",
+      "label_ko": "Ubigi unlimited 30 days",
+      "label_th": "Ubigi แบบไม่จำกัด 30 วัน",
+      "label_en": "Ubigi unlimited 30 days",
+      "checkedAtKst_ko": "2026-12-21 00:59 KST (검색 스니펫)",
+      "checkedAtKst_th": "2026-12-21 00:59 KST (ตัวอย่างจากผลการค้นหา)",
+      "checkedAtKst_en": "2026-12-21 00:59 KST (search snippet)",
+      "verified_ko": "FUP 60GB 후 2Mbps",
+      "verified_th": "FUP 60GB หลังจากนั้น 2Mbps",
+      "verified_en": "2Mbps after 60GB FUP"
     },
     {
       "id": "S30-07",
@@ -5250,7 +5306,16 @@
       "label": "SK Telecom 외국인 eSIM",
       "url": "https://www.skroaming.com/esim/esim",
       "checkedAtKst": "2026-12-21 00:49 KST",
-      "verified": "상품 6종·시작가(LTE 데이터 1일 6,500 / 5G 1일 9,500 등)"
+      "verified": "상품 6종·시작가(LTE 데이터 1일 6,500 / 5G 1일 9,500 등)",
+      "label_ko": "SK Telecom 외국인 eSIM",
+      "label_th": "SK Telecom eSIM สำหรับชาวต่างชาติ",
+      "label_en": "SK Telecom foreigner eSIM",
+      "checkedAtKst_ko": "2026-12-21 00:49 KST",
+      "checkedAtKst_th": "2026-12-21 00:49 KST",
+      "checkedAtKst_en": "2026-12-21 00:49 KST",
+      "verified_ko": "상품 6종·시작가(LTE 데이터 1일 6,500 / 5G 1일 9,500 등)",
+      "verified_th": "สินค้า 6 แบบ ราคาเริ่มต้น (LTE ข้อมูล 1 วัน 6,500 / 5G 1 วัน 9,500 ฯลฯ)",
+      "verified_en": "6 products; starting prices (LTE data 1 day 6,500 / 5G 1 day 9,500, etc.)"
     },
     {
       "id": "S30-08",
@@ -5259,7 +5324,16 @@
       "label": "SKT LTE eSIM Royal Palace Pass 상세",
       "url": "https://www.skroaming.com/esim/detail/palace-all-3day",
       "checkedAtKst": "2026-12-21 00:49 KST",
-      "verified": "기간별 요금(3~90일), LTE 100Mbps 무제한, 여권 인증 08~22시, 궁궐패스·T-money, 한국 카드 불가, QR 180일"
+      "verified": "기간별 요금(3~90일), LTE 100Mbps 무제한, 여권 인증 08~22시, 궁궐패스·T-money, 한국 카드 불가, QR 180일",
+      "label_ko": "SKT LTE eSIM Royal Palace Pass 상세",
+      "label_th": "รายละเอียด SKT LTE eSIM Royal Palace Pass",
+      "label_en": "SKT LTE eSIM Royal Palace Pass details",
+      "checkedAtKst_ko": "2026-12-21 00:49 KST",
+      "checkedAtKst_th": "2026-12-21 00:49 KST",
+      "checkedAtKst_en": "2026-12-21 00:49 KST",
+      "verified_ko": "기간별 요금(3~90일), LTE 100Mbps 무제한, 여권 인증 08~22시, 궁궐패스·T-money, 한국 카드 불가, QR 180일",
+      "verified_th": "ราคาตามระยะเวลา (3–90 วัน) LTE 100Mbps ไม่จำกัด ยืนยันตัวตนด้วยหนังสือเดินทาง 08:00–22:00 บัตรผ่านพระราชวัง·T-money ใช้บัตรเกาหลีไม่ได้ QR ใช้ได้ 180 วัน",
+      "verified_en": "Rates by duration (3–90 days), unlimited LTE at 100Mbps, passport verification 08:00–22:00, palace pass·T-money, Korean cards not accepted, QR valid 180 days"
     },
     {
       "id": "S30-09",
@@ -5268,7 +5342,16 @@
       "label": "SKT 5G eSIM Royal Palace Pass 상세",
       "url": "https://www.skroaming.com/esim/detail/5g-palace-all-3day",
       "checkedAtKst": "2026-12-21 00:49 KST",
-      "verified": "5G 최대 200Mbps·테더링 1GB/일, 기간별 요금"
+      "verified": "5G 최대 200Mbps·테더링 1GB/일, 기간별 요금",
+      "label_ko": "SKT 5G eSIM Royal Palace Pass 상세",
+      "label_th": "รายละเอียด SKT 5G eSIM Royal Palace Pass",
+      "label_en": "SKT 5G eSIM Royal Palace Pass details",
+      "checkedAtKst_ko": "2026-12-21 00:49 KST",
+      "checkedAtKst_th": "2026-12-21 00:49 KST",
+      "checkedAtKst_en": "2026-12-21 00:49 KST",
+      "verified_ko": "5G 최대 200Mbps·테더링 1GB/일, 기간별 요금",
+      "verified_th": "5G สูงสุด 200Mbps แชร์เน็ต 1GB/วัน ราคาตามระยะเวลา",
+      "verified_en": "5G up to 200Mbps, tethering 1GB/day, rates by duration"
     },
     {
       "id": "S30-10",
@@ -5277,7 +5360,16 @@
       "label": "SKT 로밍센터 안내",
       "url": "https://www.skroaming.com/roaming/info",
       "checkedAtKst": "2026-12-21 00:52 KST",
-      "verified": "인천 T1/T2·김해·김포 위치·운영시간"
+      "verified": "인천 T1/T2·김해·김포 위치·운영시간",
+      "label_ko": "SKT 로밍센터 안내",
+      "label_th": "ข้อมูลศูนย์โรมมิ่ง SKT",
+      "label_en": "SKT roaming center information",
+      "checkedAtKst_ko": "2026-12-21 00:52 KST",
+      "checkedAtKst_th": "2026-12-21 00:52 KST",
+      "checkedAtKst_en": "2026-12-21 00:52 KST",
+      "verified_ko": "인천 T1/T2·김해·김포 위치·운영시간",
+      "verified_th": "ตำแหน่งและเวลาทำการ อินชอน T1/T2·คิมแฮ·คิมโป",
+      "verified_en": "Incheon T1/T2·Gimhae·Gimpo locations and opening hours"
     },
     {
       "id": "S30-11",
@@ -5286,7 +5378,16 @@
       "label": "KT eSIM 상품",
       "url": "https://roaming.kt.com/kor/esim",
       "checkedAtKst": "2026-12-21 00:51 KST",
-      "verified": "Data·Data&Voice·Data&Travel 전 기간 요금, 11GB/일 후 5Mbps, 구매처, 여권 인증, 한국 카드 불가, 90일 설치"
+      "verified": "Data·Data&Voice·Data&Travel 전 기간 요금, 11GB/일 후 5Mbps, 구매처, 여권 인증, 한국 카드 불가, 90일 설치",
+      "label_ko": "KT eSIM 상품",
+      "label_th": "ผลิตภัณฑ์ KT eSIM",
+      "label_en": "KT eSIM products",
+      "checkedAtKst_ko": "2026-12-21 00:51 KST",
+      "checkedAtKst_th": "2026-12-21 00:51 KST",
+      "checkedAtKst_en": "2026-12-21 00:51 KST",
+      "verified_ko": "Data·Data&Voice·Data&Travel 전 기간 요금, 11GB/일 후 5Mbps, 구매처, 여권 인증, 한국 카드 불가, 90일 설치",
+      "verified_th": "ราคาทุกระยะเวลาของ Data·Data&Voice·Data&Travel หลังจาก 11GB/วันเหลือ 5Mbps แหล่งจำหน่าย ยืนยันหนังสือเดินทาง ใช้บัตรเกาหลีไม่ได้ ติดตั้งภายใน 90 วัน",
+      "verified_en": "Rates for all durations of Data·Data&Voice·Data&Travel; 5Mbps after 11GB/day; where to buy; passport verification; Korean cards not accepted; install within 90 days"
     },
     {
       "id": "S30-12",
@@ -5295,7 +5396,16 @@
       "label": "KT 로밍센터(픽업) 안내",
       "url": "https://roaming.kt.com/kor/main",
       "checkedAtKst": "2026-12-21 00:52 KST",
-      "verified": "인천 T1/T2·김포 위치·운영시간(김해 상세 미확인)"
+      "verified": "인천 T1/T2·김포 위치·운영시간(김해 상세 미확인)",
+      "label_ko": "KT 로밍센터(픽업) 안내",
+      "label_th": "ข้อมูลศูนย์โรมมิ่ง KT (รับสินค้า)",
+      "label_en": "KT roaming center (pickup) information",
+      "checkedAtKst_ko": "2026-12-21 00:52 KST",
+      "checkedAtKst_th": "2026-12-21 00:52 KST",
+      "checkedAtKst_en": "2026-12-21 00:52 KST",
+      "verified_ko": "인천 T1/T2·김포 위치·운영시간(김해 상세 미확인)",
+      "verified_th": "ตำแหน่งและเวลาทำการ อินชอน T1/T2·คิมโป (รายละเอียดคิมแฮยังไม่ได้ยืนยัน)",
+      "verified_en": "Incheon T1/T2·Gimpo locations and opening hours (Gimhae details unverified)"
     },
     {
       "id": "S30-13",
@@ -5304,7 +5414,16 @@
       "label": "LG U+ 한국 eSIM",
       "url": "https://www.lguplus.com/korea-sim/kor/pc/product/esim?tab=data",
       "checkedAtKst": "2026-12-21 00:50 KST",
-      "verified": "LTE/5G 전 기간 요금(2일부터), Data+Voice 동일 요금·공항 전용, 여권당 3개, 결제 후 60일 내 사용, eSIM 환불·재발급 불가"
+      "verified": "LTE/5G 전 기간 요금(2일부터), Data+Voice 동일 요금·공항 전용, 여권당 3개, 결제 후 60일 내 사용, eSIM 환불·재발급 불가",
+      "label_ko": "LG U+ 한국 eSIM",
+      "label_th": "LG U+ eSIM เกาหลี",
+      "label_en": "LG U+ Korea eSIM",
+      "checkedAtKst_ko": "2026-12-21 00:50 KST",
+      "checkedAtKst_th": "2026-12-21 00:50 KST",
+      "checkedAtKst_en": "2026-12-21 00:50 KST",
+      "verified_ko": "LTE/5G 전 기간 요금(2일부터), Data+Voice 동일 요금·공항 전용, 여권당 3개, 결제 후 60일 내 사용, eSIM 환불·재발급 불가",
+      "verified_th": "ราคา LTE/5G ทุกระยะเวลา (เริ่ม 2 วัน) Data+Voice ราคาเดียวกันและเฉพาะสนามบิน 3 สิทธิ์ต่อหนังสือเดินทาง ใช้ได้ภายใน 60 วันหลังชำระเงิน eSIM ไม่สามารถคืนเงินหรือออกใหม่ได้",
+      "verified_en": "LTE/5G rates for all durations (from 2 days), Data+Voice at the same price and airport-only, 3 per passport, use within 60 days of payment, no eSIM refunds or reissue"
     },
     {
       "id": "S30-14",
@@ -5313,7 +5432,16 @@
       "label": "LG U+ 한국 유심(데이터+전화)",
       "url": "https://www.lguplus.com/korea-sim/kor/pc/product/simcard?tab=data-voice",
       "checkedAtKst": "2026-12-21 00:50 KST",
-      "verified": "1일 6,500원 포함 1~5일 요금, 음성 충전 20/40/60/80분"
+      "verified": "1일 6,500원 포함 1~5일 요금, 음성 충전 20/40/60/80분",
+      "label_ko": "LG U+ 한국 유심(데이터+전화)",
+      "label_th": "ซิม LG U+ เกาหลี (ข้อมูล+โทร)",
+      "label_en": "LG U+ Korea SIM (data + voice)",
+      "checkedAtKst_ko": "2026-12-21 00:50 KST",
+      "checkedAtKst_th": "2026-12-21 00:50 KST",
+      "checkedAtKst_en": "2026-12-21 00:50 KST",
+      "verified_ko": "1일 6,500원 포함 1~5일 요금, 음성 충전 20/40/60/80분",
+      "verified_th": "ราคา 1–5 วัน รวมแบบ 1 วัน 6,500 วอน เติมเวลาโทร 20/40/60/80 นาที",
+      "verified_en": "1–5 day rates including 1 day at KRW 6,500; voice top-ups of 20/40/60/80 minutes"
     },
     {
       "id": "S30-15",
@@ -5322,7 +5450,16 @@
       "label": "LG U+ 공항 고객센터 안내",
       "url": "https://www.lguplus.com/korea-sim/kor/pc/support/customer-service?tab=icn-t1",
       "checkedAtKst": "2026-12-21 00:55 KST",
-      "verified": "인천 T1/T2·김포 게이트별 운영시간(김해 미확인)"
+      "verified": "인천 T1/T2·김포 게이트별 운영시간(김해 미확인)",
+      "label_ko": "LG U+ 공항 고객센터 안내",
+      "label_th": "ข้อมูลศูนย์บริการลูกค้า LG U+ สนามบิน",
+      "label_en": "LG U+ airport customer center information",
+      "checkedAtKst_ko": "2026-12-21 00:55 KST",
+      "checkedAtKst_th": "2026-12-21 00:55 KST",
+      "checkedAtKst_en": "2026-12-21 00:55 KST",
+      "verified_ko": "인천 T1/T2·김포 게이트별 운영시간(김해 미확인)",
+      "verified_th": "เวลาทำการตามประตู อินชอน T1/T2·คิมโป (คิมแฮยังไม่ได้ยืนยัน)",
+      "verified_en": "Opening hours by gate at Incheon T1/T2·Gimpo (Gimhae unverified)"
     },
     {
       "id": "S30-16",
@@ -5331,7 +5468,16 @@
       "label": "티플러스 티플 외국인 7GB+3Mbps_평생요금",
       "url": "https://tplusmobile.com/main/rate/plan_details?seq=4B2DE9CAEC1BDC2D68DD543E1064B98B636EE493BBF4751FD4EF175B5AEB00E510A8516C92D4D7B012FF732A06AF9F0235947CD19E52ECA6993787ADAD3675C6",
       "checkedAtKst": "2026-12-21 00:57 KST",
-      "verified": "외국인 전용·LG U+·월 13,900원(정가 29,700원)·7GB+3Mbps·500분/500건·셀프개통"
+      "verified": "외국인 전용·LG U+·월 13,900원(정가 29,700원)·7GB+3Mbps·500분/500건·셀프개통",
+      "label_ko": "티플러스 티플 외국인 7GB+3Mbps_평생요금",
+      "label_th": "Tplus Tple แพ็กเกจตลอดชีพสำหรับชาวต่างชาติ 7GB+3Mbps",
+      "label_en": "Tplus Tple foreigner 7GB+3Mbps lifetime plan",
+      "checkedAtKst_ko": "2026-12-21 00:57 KST",
+      "checkedAtKst_th": "2026-12-21 00:57 KST",
+      "checkedAtKst_en": "2026-12-21 00:57 KST",
+      "verified_ko": "외국인 전용·LG U+·월 13,900원(정가 29,700원)·7GB+3Mbps·500분/500건·셀프개통",
+      "verified_th": "เฉพาะชาวต่างชาติ เครือข่าย LG U+ 13,900 วอน/เดือน (ราคาปกติ 29,700) 7GB+3Mbps 500 นาที/500 ข้อความ เปิดใช้งานด้วยตนเอง",
+      "verified_en": "Foreigners only, LG U+ network, KRW 13,900/month (list 29,700), 7GB+3Mbps, 500 min/500 texts, self-activation"
     },
     {
       "id": "S30-17",
@@ -5340,7 +5486,16 @@
       "label": "LG헬로모바일 외국인 전용 요금제 보도자료",
       "url": "https://www.lg.co.kr/media/release/30796",
       "checkedAtKst": "2026-12-21 00:56 KST",
-      "verified": "월 22,900원·7GB+3Mbps·셀프개통 조건"
+      "verified": "월 22,900원·7GB+3Mbps·셀프개통 조건",
+      "label_ko": "LG헬로모바일 외국인 전용 요금제 보도자료",
+      "label_th": "ข่าวประชาสัมพันธ์แพ็กเกจเฉพาะชาวต่างชาติ LG HelloMobile",
+      "label_en": "LG HelloMobile foreigner-only plan press release",
+      "checkedAtKst_ko": "2026-12-21 00:56 KST",
+      "checkedAtKst_th": "2026-12-21 00:56 KST",
+      "checkedAtKst_en": "2026-12-21 00:56 KST",
+      "verified_ko": "월 22,900원·7GB+3Mbps·셀프개통 조건",
+      "verified_th": "22,900 วอน/เดือน 7GB+3Mbps เงื่อนไขการเปิดใช้งานด้วยตนเอง",
+      "verified_en": "KRW 22,900/month, 7GB+3Mbps, self-activation conditions"
     },
     {
       "id": "S30-18",
@@ -5349,7 +5504,16 @@
       "label": "LG헬로모바일 유심 요금제 목록",
       "url": "https://direct.lghellovision.net/rate/rateViewUsim.do?pgNum=0301&rateGubun=U&telecomGubun=LGU&menuGubun=LTE",
       "checkedAtKst": "2026-12-21 00:56 KST",
-      "verified": "목록 페이지"
+      "verified": "목록 페이지",
+      "label_ko": "LG헬로모바일 유심 요금제 목록",
+      "label_th": "รายการแพ็กเกจซิม LG HelloMobile",
+      "label_en": "LG HelloMobile SIM plan list",
+      "checkedAtKst_ko": "2026-12-21 00:56 KST",
+      "checkedAtKst_th": "2026-12-21 00:56 KST",
+      "checkedAtKst_en": "2026-12-21 00:56 KST",
+      "verified_ko": "목록 페이지",
+      "verified_th": "หน้ารายการ",
+      "verified_en": "List page"
     },
     {
       "id": "S30-19",
@@ -5358,7 +5522,16 @@
       "label": "시월모바일 Global 평생 500분7GB+",
       "url": "https://siwolmobile.com/rateplan_view.do?type=T002&subtype=&no=2521",
       "checkedAtKst": "2026-12-21 00:57 KST (평생요금제닷컴 2026-12-20 22:59 대조)",
-      "verified": "월 16,500원·7GB+3Mbps·500분/500건·유심 무료·eSIM 2,750원"
+      "verified": "월 16,500원·7GB+3Mbps·500분/500건·유심 무료·eSIM 2,750원",
+      "label_ko": "시월모바일 Global 평생 500분7GB+",
+      "label_th": "Siwol Mobile Global แบบตลอดชีพ 500 นาที 7GB+",
+      "label_en": "Siwol Mobile Global lifetime 500 min 7GB+",
+      "checkedAtKst_ko": "2026-12-21 00:57 KST (평생요금제닷컴 2026-12-20 22:59 대조)",
+      "checkedAtKst_th": "2026-12-21 00:57 KST (เทียบกับ Pyeongsaengyogeumje.com 2026-12-20 22:59)",
+      "checkedAtKst_en": "2026-12-21 00:57 KST (cross-checked with Pyeongsaengyogeumje.com 2026-12-20 22:59)",
+      "verified_ko": "월 16,500원·7GB+3Mbps·500분/500건·유심 무료·eSIM 2,750원",
+      "verified_th": "16,500 วอน/เดือน 7GB+3Mbps 500 นาที/500 ข้อความ ซิมฟรี eSIM 2,750 วอน",
+      "verified_en": "KRW 16,500/month, 7GB+3Mbps, 500 min/500 texts, free SIM, eSIM KRW 2,750"
     },
     {
       "id": "S30-20",
@@ -5367,7 +5540,16 @@
       "label": "친구모바일 M 알뜰 1.5GB 100분",
       "url": "https://chingumobile.com/ko/plans/detail/1849",
       "checkedAtKst": "2026-12-21 00:57 KST (평생요금제닷컴 2026-12-20 22:39 대조)",
-      "verified": "월 5,500원·1.5GB·100분/100건·183일 유지"
+      "verified": "월 5,500원·1.5GB·100분/100건·183일 유지",
+      "label_ko": "친구모바일 M 알뜰 1.5GB 100분",
+      "label_th": "Chingu Mobile M Alteul 1.5GB 100 นาที",
+      "label_en": "Chingu Mobile M Alteul 1.5GB 100 min",
+      "checkedAtKst_ko": "2026-12-21 00:57 KST (평생요금제닷컴 2026-12-20 22:39 대조)",
+      "checkedAtKst_th": "2026-12-21 00:57 KST (เทียบกับ Pyeongsaengyogeumje.com 2026-12-20 22:39)",
+      "checkedAtKst_en": "2026-12-21 00:57 KST (cross-checked with Pyeongsaengyogeumje.com 2026-12-20 22:39)",
+      "verified_ko": "월 5,500원·1.5GB·100분/100건·183일 유지",
+      "verified_th": "5,500 วอน/เดือน 1.5GB 100 นาที/100 ข้อความ ใช้งานต่อได้ 183 วัน",
+      "verified_en": "KRW 5,500/month, 1.5GB, 100 min/100 texts, kept for 183 days"
     },
     {
       "id": "S30-21",
@@ -5376,7 +5558,16 @@
       "label": "kt M모바일 통화 맘껏 10GB",
       "url": "https://www.ktmmobile.com/rate/rateProductDetail.do?rateAdsvcCd=PL21CL644&rateAdsvcGdncSeq=207",
       "checkedAtKst": "2026-12-21 00:58 KST",
-      "verified": "월 10,400원(정가 26,400원)·10GB·통화/문자 무제한·유심 6,600원"
+      "verified": "월 10,400원(정가 26,400원)·10GB·통화/문자 무제한·유심 6,600원",
+      "label_ko": "kt M모바일 통화 맘껏 10GB",
+      "label_th": "kt M Mobile โทรไม่จำกัด 10GB",
+      "label_en": "kt M Mobile unlimited calls 10GB",
+      "checkedAtKst_ko": "2026-12-21 00:58 KST",
+      "checkedAtKst_th": "2026-12-21 00:58 KST",
+      "checkedAtKst_en": "2026-12-21 00:58 KST",
+      "verified_ko": "월 10,400원(정가 26,400원)·10GB·통화/문자 무제한·유심 6,600원",
+      "verified_th": "10,400 วอน/เดือน (ราคาปกติ 26,400) 10GB โทร/ข้อความไม่จำกัด ซิม 6,600 วอน",
+      "verified_en": "KRW 10,400/month (list 26,400), 10GB, unlimited calls/texts, SIM KRW 6,600"
     },
     {
       "id": "S30-22",
@@ -5385,7 +5576,16 @@
       "label": "kt M모바일 외국인 상담사 개통 안내",
       "url": "https://www.ktmmobile.com/appForm/appFormDesignView.do?prdtIndCd=",
       "checkedAtKst": "2026-12-21 00:51 KST (검색 스니펫)",
-      "verified": "외국인은 상담사 개통만 가능"
+      "verified": "외국인은 상담사 개통만 가능",
+      "label_ko": "kt M모바일 외국인 상담사 개통 안내",
+      "label_th": "ข้อมูลการเปิดใช้งานสำหรับชาวต่างชาติผ่านเจ้าหน้าที่ kt M Mobile",
+      "label_en": "kt M Mobile foreigner activation via agent",
+      "checkedAtKst_ko": "2026-12-21 00:51 KST (검색 스니펫)",
+      "checkedAtKst_th": "2026-12-21 00:51 KST (ตัวอย่างจากผลการค้นหา)",
+      "checkedAtKst_en": "2026-12-21 00:51 KST (search snippet)",
+      "verified_ko": "외국인은 상담사 개통만 가능",
+      "verified_th": "ชาวต่างชาติเปิดใช้งานได้ผ่านเจ้าหน้าที่เท่านั้น",
+      "verified_en": "Foreigners can only activate through a customer service agent"
     },
     {
       "id": "S30-23",
@@ -5394,7 +5594,16 @@
       "label": "U+유모바일 LTE (4GB/통화기본)",
       "url": "https://www.uplusumobile.com/product/pric/pricDetail?devKdCd=003&seq=299&upPpnCd=003",
       "checkedAtKst": "2026-12-21 00:58 KST",
-      "verified": "월 7,500원(정가 33,500원)·4GB·통화/문자 기본제공"
+      "verified": "월 7,500원(정가 33,500원)·4GB·통화/문자 기본제공",
+      "label_ko": "U+유모바일 LTE (4GB/통화기본)",
+      "label_th": "U+ Umo Mobile LTE (4GB/โทรพื้นฐาน)",
+      "label_en": "U+ Umo Mobile LTE (4GB/basic calls)",
+      "checkedAtKst_ko": "2026-12-21 00:58 KST",
+      "checkedAtKst_th": "2026-12-21 00:58 KST",
+      "checkedAtKst_en": "2026-12-21 00:58 KST",
+      "verified_ko": "월 7,500원(정가 33,500원)·4GB·통화/문자 기본제공",
+      "verified_th": "7,500 วอน/เดือน (ราคาปกติ 33,500) 4GB รวมการโทร/ข้อความพื้นฐาน",
+      "verified_en": "KRW 7,500/month (list 33,500), 4GB, basic calls/texts included"
     },
     {
       "id": "S30-24",
@@ -5403,7 +5612,16 @@
       "label": "U+유모바일 외국인 가입 안내",
       "url": "https://support.uplusumobile.com/hc/ko/articles/4411561657615",
       "checkedAtKst": "2026-12-21 00:51 KST (검색 스니펫)",
-      "verified": "외국인 본인확인 후 온라인·전화상담 신청, 셀프개통 불가"
+      "verified": "외국인 본인확인 후 온라인·전화상담 신청, 셀프개통 불가",
+      "label_ko": "U+유모바일 외국인 가입 안내",
+      "label_th": "คู่มือสมัครสำหรับชาวต่างชาติ U+ Umo Mobile",
+      "label_en": "U+ Umo Mobile foreigner sign-up guide",
+      "checkedAtKst_ko": "2026-12-21 00:51 KST (검색 스니펫)",
+      "checkedAtKst_th": "2026-12-21 00:51 KST (ตัวอย่างจากผลการค้นหา)",
+      "checkedAtKst_en": "2026-12-21 00:51 KST (search snippet)",
+      "verified_ko": "외국인 본인확인 후 온라인·전화상담 신청, 셀프개통 불가",
+      "verified_th": "สมัครออนไลน์หรือทางโทรศัพท์หลังยืนยันตัวตน เปิดใช้งานด้วยตนเองไม่ได้",
+      "verified_en": "Apply online or by phone after identity verification; no self-activation"
     },
     {
       "id": "S30-25",
@@ -5412,7 +5630,16 @@
       "label": "KT LTE 웰컴_선불(외국인 전용)",
       "url": "https://globalshop.kt.com/mobile/mobileLteWelcomePrepaid.do",
       "checkedAtKst": "2026-12-21 00:54 KST (검색 스니펫)",
-      "verified": "30일 35,000/45,000/55,000원, 1/3/5GB, 200분/200건, 여권만, 최대 90일"
+      "verified": "30일 35,000/45,000/55,000원, 1/3/5GB, 200분/200건, 여권만, 최대 90일",
+      "label_ko": "KT LTE 웰컴_선불(외국인 전용)",
+      "label_th": "KT LTE Welcome แบบเติมเงิน (เฉพาะชาวต่างชาติ)",
+      "label_en": "KT LTE Welcome prepaid (foreigners only)",
+      "checkedAtKst_ko": "2026-12-21 00:54 KST (검색 스니펫)",
+      "checkedAtKst_th": "2026-12-21 00:54 KST (ตัวอย่างจากผลการค้นหา)",
+      "checkedAtKst_en": "2026-12-21 00:54 KST (search snippet)",
+      "verified_ko": "30일 35,000/45,000/55,000원, 1/3/5GB, 200분/200건, 여권만, 최대 90일",
+      "verified_th": "30 วัน 35,000/45,000/55,000 วอน 1/3/5GB 200 นาที/200 ข้อความ ใช้หนังสือเดินทางเท่านั้น สูงสุด 90 วัน",
+      "verified_en": "30 days KRW 35,000/45,000/55,000, 1/3/5GB, 200 min/200 texts, passport only, up to 90 days"
     },
     {
       "id": "S30-26",
@@ -5421,7 +5648,16 @@
       "label": "KT 상품 페이지 LTE 웰컴_선불",
       "url": "https://product.kt.com/wDic/productDetail.do?ItemCode=1612",
       "checkedAtKst": "2026-12-21 00:54 KST (검색 스니펫)",
-      "verified": "외국인 전용·30일 단위 충전"
+      "verified": "외국인 전용·30일 단위 충전",
+      "label_ko": "KT 상품 페이지 LTE 웰컴_선불",
+      "label_th": "หน้าสินค้า KT LTE Welcome แบบเติมเงิน",
+      "label_en": "KT product page LTE Welcome prepaid",
+      "checkedAtKst_ko": "2026-12-21 00:54 KST (검색 스니펫)",
+      "checkedAtKst_th": "2026-12-21 00:54 KST (ตัวอย่างจากผลการค้นหา)",
+      "checkedAtKst_en": "2026-12-21 00:54 KST (search snippet)",
+      "verified_ko": "외국인 전용·30일 단위 충전",
+      "verified_th": "เฉพาะชาวต่างชาติ เติมเป็นรอบ 30 วัน",
+      "verified_en": "Foreigners only, top-up in 30-day units"
     },
     {
       "id": "S30-27",
@@ -5430,7 +5666,16 @@
       "label": "평생요금제닷컴 외국인 가입 가능 목록(교차 확인)",
       "url": "https://pyungyo.com/filter/foreigner-ok/",
       "checkedAtKst": "2026-12-21 00:56 KST",
-      "verified": "외국인 전용 평생요금제 교차 확인"
+      "verified": "외국인 전용 평생요금제 교차 확인",
+      "label_ko": "평생요금제닷컴 외국인 가입 가능 목록(교차 확인)",
+      "label_th": "รายการแพ็กเกจที่ชาวต่างชาติสมัครได้จาก Pyeongsaengyogeumje.com (ตรวจสอบไขว้)",
+      "label_en": "Pyeongsaengyogeumje.com foreigner-eligible list (cross-check)",
+      "checkedAtKst_ko": "2026-12-21 00:56 KST",
+      "checkedAtKst_th": "2026-12-21 00:56 KST",
+      "checkedAtKst_en": "2026-12-21 00:56 KST",
+      "verified_ko": "외국인 전용 평생요금제 교차 확인",
+      "verified_th": "ตรวจสอบไขว้แพ็กเกจตลอดชีพสำหรับชาวต่างชาติ",
+      "verified_en": "Cross-checked lifetime plans for foreigners"
     },
     {
       "id": "S30-28",
@@ -5439,7 +5684,16 @@
       "label": "라쿠카라차 공항 유심·eSIM 가이드(교차 확인)",
       "url": "https://lacha.co.kr/korea-guide/ko/korea-sim-esim-airport/",
       "checkedAtKst": "2026-12-21 00:51 KST (검색 스니펫)",
-      "verified": "3사 공통 LTE 요금 교차 확인"
+      "verified": "3사 공통 LTE 요금 교차 확인",
+      "label_ko": "라쿠카라차 공항 유심·eSIM 가이드(교차 확인)",
+      "label_th": "คู่มือซิม/eSIM สนามบิน Raku Karacha (ตรวจสอบไขว้)",
+      "label_en": "Raku Karacha airport SIM·eSIM guide (cross-check)",
+      "checkedAtKst_ko": "2026-12-21 00:51 KST (검색 스니펫)",
+      "checkedAtKst_th": "2026-12-21 00:51 KST (ตัวอย่างจากผลการค้นหา)",
+      "checkedAtKst_en": "2026-12-21 00:51 KST (search snippet)",
+      "verified_ko": "3사 공통 LTE 요금 교차 확인",
+      "verified_th": "ตรวจสอบไขว้ราคา LTE ร่วมของ 3 เครือข่าย",
+      "verified_en": "Cross-checked common LTE rates of the 3 carriers"
     },
     {
       "id": "S30-29",
@@ -5448,7 +5702,16 @@
       "label": "공항철도 AREX 직통열차 소개",
       "url": "https://www.airportrailroad.com/train/express/introduce",
       "checkedAtKst": "2026-12-21 13:42 KST",
-      "verified": "성인 13,000원(정상 18,500/19,100원), 어린이 9,500원, 서울역~T1 43분·T2 51분, 무정차, 승차권 별도, 할인표"
+      "verified": "성인 13,000원(정상 18,500/19,100원), 어린이 9,500원, 서울역~T1 43분·T2 51분, 무정차, 승차권 별도, 할인표",
+      "label_ko": "공항철도 AREX 직통열차 소개",
+      "label_th": "ภาพรวมรถไฟด่วน AREX สนามบิน",
+      "label_en": "Airport Railroad AREX Express Train overview",
+      "checkedAtKst_ko": "2026-12-21 13:42 KST",
+      "checkedAtKst_th": "2026-12-21 13:42 KST",
+      "checkedAtKst_en": "2026-12-21 13:42 KST",
+      "verified_ko": "성인 13,000원(정상 18,500/19,100원), 어린이 9,500원, 서울역~T1 43분·T2 51분, 무정차, 승차권 별도, 할인표",
+      "verified_th": "ผู้ใหญ่ 13,000 วอน (ราคาปกติ 18,500/19,100) เด็ก 9,500 วอน สถานีโซล–T1 43 นาที T2 51 นาที ไม่จอดกลางทาง ตั๋วแยกต่างหาก ตารางส่วนลด",
+      "verified_en": "Adult KRW 13,000 (regular 18,500/19,100), child 9,500, Seoul Station–T1 43 min, T2 51 min, non-stop, separate ticket, discount table"
     },
     {
       "id": "S30-30",
@@ -5457,7 +5720,16 @@
       "label": "공항철도 AREX 일반열차 운임안내",
       "url": "https://www.airportrailroad.com/train/normal/fare",
       "checkedAtKst": "2026-12-21 13:42 KST",
-      "verified": "서울역~T1 4,750원·~T2 5,350원(교통카드), 홍대입구 4,650원, 기본임율 1,550원, 1회용 교통카드 +100원·보증금 500원. 소요시간 59/66분·홍대입구 정차는 2026-10 공식 확인 기준"
+      "verified": "서울역~T1 4,750원·~T2 5,350원(교통카드), 홍대입구 4,650원, 기본임율 1,550원, 1회용 교통카드 +100원·보증금 500원. 소요시간 59/66분·홍대입구 정차는 2026-10 공식 확인 기준",
+      "label_ko": "공항철도 AREX 일반열차 운임안내",
+      "label_th": "ข้อมูลค่าโดยสารรถไฟ AREX แบบจอดทุกสถานี",
+      "label_en": "Airport Railroad AREX all-stop train fare guide",
+      "checkedAtKst_ko": "2026-12-21 13:42 KST",
+      "checkedAtKst_th": "2026-12-21 13:42 KST",
+      "checkedAtKst_en": "2026-12-21 13:42 KST",
+      "verified_ko": "서울역~T1 4,750원·~T2 5,350원(교통카드), 홍대입구 4,650원, 기본임율 1,550원, 1회용 교통카드 +100원·보증금 500원. 소요시간 59/66분·홍대입구 정차는 2026-10 공식 확인 기준",
+      "verified_th": "สถานีโซล–T1 4,750 วอน –T2 5,350 วอน (บัตรโดยสาร) ฮงแดอิบกู 4,650 วอน ค่าโดยสารพื้นฐาน 1,550 วอน บัตรโดยสารใช้ครั้งเดียว +100 วอน เงินมัดจำ 500 วอน เวลาเดินทาง 59/66 นาที การจอดฮงแดอิบกูยืนยันทางการเมื่อ ต.ค. 2026",
+      "verified_en": "Seoul Station–T1 KRW 4,750, –T2 5,350 (transit card), Hongik Univ. 4,650, base fare 1,550, single-use transit card +100 with 500 KRW deposit. Travel time 59/66 min; Hongik Univ. stop as officially confirmed in Oct 2026"
     },
     {
       "id": "S30-31",
@@ -5466,7 +5738,16 @@
       "label": "서울시 기후동행카드(단기권) 소개",
       "url": "https://news.seoul.go.kr/traffic/archives/510651",
       "checkedAtKst": "2026-12-21 13:43 KST (수정일 2026-12-15)",
-      "verified": "1일 5,000·2일 8,000·3일 10,000·5일 15,000·7일 20,000원, 실물카드 3,000원, 이용범위·제외, 인천공항 T1/T2 하차 가능·승차 불가, 환불식"
+      "verified": "1일 5,000·2일 8,000·3일 10,000·5일 15,000·7일 20,000원, 실물카드 3,000원, 이용범위·제외, 인천공항 T1/T2 하차 가능·승차 불가, 환불식",
+      "label_ko": "서울시 기후동행카드(단기권) 소개",
+      "label_th": "ภาพรวม Climate Card กรุงโซล (ตั๋วระยะสั้น)",
+      "label_en": "Seoul Climate Card (short-term pass) overview",
+      "checkedAtKst_ko": "2026-12-21 13:43 KST (수정일 2026-12-15)",
+      "checkedAtKst_th": "2026-12-21 13:43 KST (แก้ไขล่าสุด 2026-12-15)",
+      "checkedAtKst_en": "2026-12-21 13:43 KST (last modified 2026-12-15)",
+      "verified_ko": "1일 5,000·2일 8,000·3일 10,000·5일 15,000·7일 20,000원, 실물카드 3,000원, 이용범위·제외, 인천공항 T1/T2 하차 가능·승차 불가, 환불식",
+      "verified_th": "1 วัน 5,000 · 2 วัน 8,000 · 3 วัน 10,000 · 5 วัน 15,000 · 7 วัน 20,000 วอน บัตรจริง 3,000 วอน ขอบเขตและข้อยกเว้น สนามบินอินชอน T1/T2 ลงได้แต่ขึ้นไม่ได้ แบบขอคืนเงินได้",
+      "verified_en": "1 day 5,000 · 2 days 8,000 · 3 days 10,000 · 5 days 15,000 · 7 days 20,000 KRW, physical card 3,000, coverage and exclusions, Incheon Airport T1/T2 alight only (no boarding), refundable"
     },
     {
       "id": "S30-32",
@@ -5475,7 +5756,16 @@
       "label": "서울시 영문 Climate Card 안내",
       "url": "https://english.seoul.go.kr/policy/transportation/climate-card/",
       "checkedAtKst": "2026-12-21 13:44 KST",
-      "verified": "30일권 2026-08-31 충전 종료, 기후동행패스 2026-09-01 출시 예정, 외국인등록번호로 korea-pass.kr 계정 가능, 서울 거주자 대상"
+      "verified": "30일권 2026-08-31 충전 종료, 기후동행패스 2026-09-01 출시 예정, 외국인등록번호로 korea-pass.kr 계정 가능, 서울 거주자 대상",
+      "label_ko": "서울시 영문 Climate Card 안내",
+      "label_th": "คู่มือ Climate Card ภาษาอังกฤษของกรุงโซล",
+      "label_en": "Seoul English Climate Card guide",
+      "checkedAtKst_ko": "2026-12-21 13:44 KST",
+      "checkedAtKst_th": "2026-12-21 13:44 KST",
+      "checkedAtKst_en": "2026-12-21 13:44 KST",
+      "verified_ko": "30일권 2026-08-31 충전 종료, 기후동행패스 2026-09-01 출시 예정, 외국인등록번호로 korea-pass.kr 계정 가능, 서울 거주자 대상",
+      "verified_th": "ตั๋ว 30 วันเติมเงินได้ถึง 2026-08-31 Climate Card Pass จะเปิดตัว 2026-09-01 เปิดบัญชี korea-pass.kr ด้วยเลขทะเบียนชาวต่างชาติได้ สำหรับผู้พักอาศัยในโซล",
+      "verified_en": "30-day pass top-ups end 2026-08-31; Climate Card Pass to launch 2026-09-01; korea-pass.kr accounts available with a foreigner registration number; for Seoul residents"
     },
     {
       "id": "S30-33",
@@ -5484,7 +5774,16 @@
       "label": "서울시 기후동행카드(30일권) 운영종료 FAQ",
       "url": "https://news.seoul.go.kr/traffic/public/climatecard-faq/faq-stop",
       "checkedAtKst": "2026-12-21 13:44 KST",
-      "verified": "30일권 2026-10-01 운영 종료, 단기권 지속 운영"
+      "verified": "30일권 2026-10-01 운영 종료, 단기권 지속 운영",
+      "label_ko": "서울시 기후동행카드(30일권) 운영종료 FAQ",
+      "label_th": "คำถามที่พบบ่อยการสิ้นสุดบริการ Climate Card กรุงโซล (ตั๋ว 30 วัน)",
+      "label_en": "Seoul Climate Card (30-day) end-of-service FAQ",
+      "checkedAtKst_ko": "2026-12-21 13:44 KST",
+      "checkedAtKst_th": "2026-12-21 13:44 KST",
+      "checkedAtKst_en": "2026-12-21 13:44 KST",
+      "verified_ko": "30일권 2026-10-01 운영 종료, 단기권 지속 운영",
+      "verified_th": "ตั๋ว 30 วันสิ้นสุด 2026-10-01 ตั๋วระยะสั้นยังให้บริการต่อ",
+      "verified_en": "30-day pass ended 2026-10-01; short-term passes continue"
     },
     {
       "id": "S30-34",
@@ -5493,7 +5792,16 @@
       "label": "티머니 외국인 이용안내 (Foreigner Guide)",
       "url": "https://pay.tmoney.co.kr/ncs/pct/ugd/ReadFrgnGd.dev",
       "checkedAtKst": "2026-12-21 13:44 KST",
-      "verified": "충전 1,000원 단위 1,000~90,000원·잔액 최대 500,000원, 환불 수수료 500원·카드값 미환불, 부분환불 조건, 판매처"
+      "verified": "충전 1,000원 단위 1,000~90,000원·잔액 최대 500,000원, 환불 수수료 500원·카드값 미환불, 부분환불 조건, 판매처",
+      "label_ko": "티머니 외국인 이용안내 (Foreigner Guide)",
+      "label_th": "คู่มือการใช้งานสำหรับชาวต่างชาติ T-money",
+      "label_en": "Tmoney foreigner guide",
+      "checkedAtKst_ko": "2026-12-21 13:44 KST",
+      "checkedAtKst_th": "2026-12-21 13:44 KST",
+      "checkedAtKst_en": "2026-12-21 13:44 KST",
+      "verified_ko": "충전 1,000원 단위 1,000~90,000원·잔액 최대 500,000원, 환불 수수료 500원·카드값 미환불, 부분환불 조건, 판매처",
+      "verified_th": "เติมเงินทีละ 1,000 วอน จาก 1,000–90,000 วอน ยอดคงเหลือสูงสุด 500,000 วอน ค่าธรรมเนียมคืนเงิน 500 วอน (ไม่คืนราคาบัตร) เงื่อนไขการคืนเงินบางส่วน จุดจำหน่าย",
+      "verified_en": "Top-ups in KRW 1,000 units from 1,000 to 90,000, max balance 500,000, refund fee 500 (card price not refunded), partial refund conditions, where to buy"
     },
     {
       "id": "S30-35",
@@ -5502,7 +5810,16 @@
       "label": "티머니 Travel Card (외국인용)",
       "url": "https://tmoney.co.kr/aeb/biz/bridge/foreignTravel.dev",
       "checkedAtKst": "2026-12-21 13:44 KST",
-      "verified": "Travel Card 4,000원·Travel Card+ 6,000원(WOWPASS IC 결제), 판매처(편의점·인천공항 버스매표소)"
+      "verified": "Travel Card 4,000원·Travel Card+ 6,000원(WOWPASS IC 결제), 판매처(편의점·인천공항 버스매표소)",
+      "label_ko": "티머니 Travel Card (외국인용)",
+      "label_th": "Tmoney Travel Card (สำหรับชาวต่างชาติ)",
+      "label_en": "Tmoney Travel Card (for foreigners)",
+      "checkedAtKst_ko": "2026-12-21 13:44 KST",
+      "checkedAtKst_th": "2026-12-21 13:44 KST",
+      "checkedAtKst_en": "2026-12-21 13:44 KST",
+      "verified_ko": "Travel Card 4,000원·Travel Card+ 6,000원(WOWPASS IC 결제), 판매처(편의점·인천공항 버스매표소)",
+      "verified_th": "Travel Card 4,000 วอน Travel Card+ 6,000 วอน (ชำระผ่าน WOWPASS IC) จุดจำหน่าย (ร้านสะดวกซื้อ เคาน์เตอร์ตั๋วรถบัสสนามบินอินชอน)",
+      "verified_en": "Travel Card KRW 4,000, Travel Card+ 6,000 (WOWPASS IC payment), vendors (convenience stores, Incheon Airport bus ticket offices)"
     },
     {
       "id": "S30-36",
@@ -5511,7 +5828,16 @@
       "label": "티머니 기후동행카드 외국인 이용안내",
       "url": "https://pay.tmoney.co.kr/ncs/pct/ugd/ReadClmtAcmpCardFrgnGd.dev",
       "checkedAtKst": "2026-12-21 13:44 KST",
-      "verified": "기후동행카드 실물 3,000원, 단기권 구매·충전·환불 절차(해외 발급 카드 수수료 가능, 사용기간 내 환불 신청)"
+      "verified": "기후동행카드 실물 3,000원, 단기권 구매·충전·환불 절차(해외 발급 카드 수수료 가능, 사용기간 내 환불 신청)",
+      "label_ko": "티머니 기후동행카드 외국인 이용안내",
+      "label_th": "คู่มือใช้ Climate Card สำหรับชาวต่างชาติ T-money",
+      "label_en": "Tmoney Climate Card foreigner guide",
+      "checkedAtKst_ko": "2026-12-21 13:44 KST",
+      "checkedAtKst_th": "2026-12-21 13:44 KST",
+      "checkedAtKst_en": "2026-12-21 13:44 KST",
+      "verified_ko": "기후동행카드 실물 3,000원, 단기권 구매·충전·환불 절차(해외 발급 카드 수수료 가능, 사용기간 내 환불 신청)",
+      "verified_th": "บัตร Climate Card แบบจริง 3,000 วอน ขั้นตอนซื้อ เติมเงิน และคืนเงินตั๋วระยะสั้น (บัตรออกต่างประเทศอาจมีค่าธรรมเนียม ขอคืนเงินภายในระยะเวลาใช้งาน)",
+      "verified_en": "Climate Card physical card KRW 3,000; short-term pass purchase, top-up and refund steps (fees possible for cards issued abroad; request a refund within the valid period)"
     },
     {
       "id": "S30-37",
@@ -5520,7 +5846,16 @@
       "label": "WOWPASS 공식 FAQ",
       "url": "https://wowpass.oopy.io/kr",
       "checkedAtKst": "2026-12-21 13:45 KST",
-      "verified": "최초 가입비 6,000원(반환 불가), 출금 1회 1,000원·최대 10만원, 충전 한도, 공항 기기 위치·기능 제한, 한국 국적자 사용 불가, 16개 통화"
+      "verified": "최초 가입비 6,000원(반환 불가), 출금 1회 1,000원·최대 10만원, 충전 한도, 공항 기기 위치·기능 제한, 한국 국적자 사용 불가, 16개 통화",
+      "label_ko": "WOWPASS 공식 FAQ",
+      "label_th": "คำถามที่พบบ่อยอย่างเป็นทางการ WOWPASS",
+      "label_en": "WOWPASS official FAQ",
+      "checkedAtKst_ko": "2026-12-21 13:45 KST",
+      "checkedAtKst_th": "2026-12-21 13:45 KST",
+      "checkedAtKst_en": "2026-12-21 13:45 KST",
+      "verified_ko": "최초 가입비 6,000원(반환 불가), 출금 1회 1,000원·최대 10만원, 충전 한도, 공항 기기 위치·기능 제한, 한국 국적자 사용 불가, 16개 통화",
+      "verified_th": "ค่าสมัครครั้งแรก 6,000 วอน (ไม่คืนเงิน) ถอนครั้งละ 1,000 วอน สูงสุด 100,000 วอน วงเงินเติมเงิน ตำแหน่งและข้อจำกัดเครื่องที่สนามบิน ใช้ไม่ได้กับสัญชาติเกาหลี รองรับ 16 สกุลเงิน",
+      "verified_en": "Initial sign-up fee KRW 6,000 (non-refundable), KRW 1,000 per withdrawal up to 100,000, top-up limits, airport kiosk locations and function limits, not available to Korean nationals, 16 currencies"
     },
     {
       "id": "S30-38",
@@ -5529,7 +5864,16 @@
       "label": "WOWPASS 공식 제품 페이지",
       "url": "https://www.wowpass.io/ko/product",
       "checkedAtKst": "2026-12-21 13:45 KST",
-      "verified": "WOWPASS 기기 예약가 5,500원(정가 6,000원 표기), 공항 패키지"
+      "verified": "WOWPASS 기기 예약가 5,500원(정가 6,000원 표기), 공항 패키지",
+      "label_ko": "WOWPASS 공식 제품 페이지",
+      "label_th": "หน้าสินค้าอย่างเป็นทางการ WOWPASS",
+      "label_en": "WOWPASS official product page",
+      "checkedAtKst_ko": "2026-12-21 13:45 KST",
+      "checkedAtKst_th": "2026-12-21 13:45 KST",
+      "checkedAtKst_en": "2026-12-21 13:45 KST",
+      "verified_ko": "WOWPASS 기기 예약가 5,500원(정가 6,000원 표기), 공항 패키지",
+      "verified_th": "ราคาจองเครื่อง WOWPASS 5,500 วอน (แสดงราคาปกติ 6,000 วอน) แพ็กเกจสนามบิน",
+      "verified_en": "WOWPASS kiosk pre-order price KRW 5,500 (list price shown as 6,000), airport package"
     },
     {
       "id": "S30-39",
@@ -5538,7 +5882,16 @@
       "label": "인천국제공항 서울 심야버스 안내",
       "url": "https://airinfo.airport.kr/ap_ko/979/subview.do",
       "checkedAtKst": "2026-12-21 13:45 KST",
-      "verified": "N6000·N6002 성인 17,000원·어린이 10,000원, N6701·N6703 성인 18,000원·어린이 12,000원, 운행시각·정류장"
+      "verified": "N6000·N6002 성인 17,000원·어린이 10,000원, N6701·N6703 성인 18,000원·어린이 12,000원, 운행시각·정류장",
+      "label_ko": "인천국제공항 서울 심야버스 안내",
+      "label_th": "คู่มือรถบัสกลางคืนสนามบินอินชอน–โซล",
+      "label_en": "Incheon Airport Seoul late-night bus guide",
+      "checkedAtKst_ko": "2026-12-21 13:45 KST",
+      "checkedAtKst_th": "2026-12-21 13:45 KST",
+      "checkedAtKst_en": "2026-12-21 13:45 KST",
+      "verified_ko": "N6000·N6002 성인 17,000원·어린이 10,000원, N6701·N6703 성인 18,000원·어린이 12,000원, 운행시각·정류장",
+      "verified_th": "N6000·N6002 ผู้ใหญ่ 17,000 วอน เด็ก 10,000 วอน N6701·N6703 ผู้ใหญ่ 18,000 วอน เด็ก 12,000 วอน เวลาเดินรถและป้ายหยุด",
+      "verified_en": "N6000·N6002 adult 17,000 / child 10,000 KRW; N6701·N6703 adult 18,000 / child 12,000; timetable and stops"
     },
     {
       "id": "S30-40",
@@ -5547,7 +5900,16 @@
       "label": "공항리무진(주) 노선·요금 안내",
       "url": "https://www.airportlimousine.co.kr/sub/sub01_01.php",
       "checkedAtKst": "2026-12-21 13:46 KST",
-      "verified": "6001·6002 등 노선, 성인 17,000원·어린이 12,000원 요금 틀, 탑승 안내(기후동행카드·해외 발급 카드 차내 결제 불가)"
+      "verified": "6001·6002 등 노선, 성인 17,000원·어린이 12,000원 요금 틀, 탑승 안내(기후동행카드·해외 발급 카드 차내 결제 불가)",
+      "label_ko": "공항리무진(주) 노선·요금 안내",
+      "label_th": "เส้นทางและค่าโดยสาร Airport Limousine",
+      "label_en": "Airport Limousine routes and fares",
+      "checkedAtKst_ko": "2026-12-21 13:46 KST",
+      "checkedAtKst_th": "2026-12-21 13:46 KST",
+      "checkedAtKst_en": "2026-12-21 13:46 KST",
+      "verified_ko": "6001·6002 등 노선, 성인 17,000원·어린이 12,000원 요금 틀, 탑승 안내(기후동행카드·해외 발급 카드 차내 결제 불가)",
+      "verified_th": "เส้นทาง 6001·6002 ฯลฯ ตารางราคาผู้ใหญ่ 17,000 วอน เด็ก 12,000 วอน คู่มือขึ้นรถ (ชำระ Climate Card หรือบัตรออกต่างประเทศบนรถไม่ได้)",
+      "verified_en": "Routes including 6001·6002, adult 17,000 / child 12,000 KRW fare table, boarding guide (Climate Card and cards issued abroad cannot be used on board)"
     },
     {
       "id": "S30-41",
@@ -5556,7 +5918,16 @@
       "label": "인천국제공항 택시이용안내",
       "url": "https://www.airport.kr/ap_ko/986/subview.do",
       "checkedAtKst": "2026-12-21 13:46 KST (자동 갱신 13:40:17)",
-      "verified": "서울·인천 일반택시 기본 4,800원, 모범·대형 7,000원, 심야할증 22~23/02~04시 20%·23~02시 40%, 승차장 5C·6C·6D/7C, 인터내셔널택시 4C/3C"
+      "verified": "서울·인천 일반택시 기본 4,800원, 모범·대형 7,000원, 심야할증 22~23/02~04시 20%·23~02시 40%, 승차장 5C·6C·6D/7C, 인터내셔널택시 4C/3C",
+      "label_ko": "인천국제공항 택시이용안내",
+      "label_th": "คู่มือใช้บริการแท็กซี่สนามบินอินชอน",
+      "label_en": "Incheon Airport taxi guide",
+      "checkedAtKst_ko": "2026-12-21 13:46 KST (자동 갱신 13:40:17)",
+      "checkedAtKst_th": "2026-12-21 13:46 KST (อัปเดตอัตโนมัติ 13:40:17)",
+      "checkedAtKst_en": "2026-12-21 13:46 KST (auto-updated 13:40:17)",
+      "verified_ko": "서울·인천 일반택시 기본 4,800원, 모범·대형 7,000원, 심야할증 22~23/02~04시 20%·23~02시 40%, 승차장 5C·6C·6D/7C, 인터내셔널택시 4C/3C",
+      "verified_th": "แท็กซี่ทั่วไป โซล·อินชอน เริ่มต้น 4,800 วอน แบบดีลักซ์·รถใหญ่ 7,000 วอน ค่าบริการกลางคืน 22–23 และ 02–04 น. +20% · 23–02 น. +40% จุดขึ้นรถ 5C·6C·6D/7C International Taxi 4C/3C",
+      "verified_en": "Seoul·Incheon standard taxi base 4,800, deluxe·large 7,000; late-night surcharge 20% at 22–23 and 02–04, 40% at 23–02; pick-up 5C·6C·6D/7C; International Taxi 4C/3C"
     },
     {
       "id": "S30-42",
@@ -5565,7 +5936,16 @@
       "label": "서울시 택시요금",
       "url": "https://news.seoul.go.kr/traffic/archives/1659",
       "checkedAtKst": "2026-12-21 13:47 KST (수정일 2026-10-14)",
-      "verified": "중형 기본 4,800원·131m당 100원, 심야 할증, 인터내셔널택시 구간요금(중형 A 70,000 ~ E 95,000원, 모범·대형 100,000~140,000원, 통행료 포함)"
+      "verified": "중형 기본 4,800원·131m당 100원, 심야 할증, 인터내셔널택시 구간요금(중형 A 70,000 ~ E 95,000원, 모범·대형 100,000~140,000원, 통행료 포함)",
+      "label_ko": "서울시 택시요금",
+      "label_th": "ค่าโดยสารแท็กซี่กรุงโซล",
+      "label_en": "Seoul taxi fares",
+      "checkedAtKst_ko": "2026-12-21 13:47 KST (수정일 2026-10-14)",
+      "checkedAtKst_th": "2026-12-21 13:47 KST (แก้ไขล่าสุด 2026-10-14)",
+      "checkedAtKst_en": "2026-12-21 13:47 KST (last modified 2026-10-14)",
+      "verified_ko": "중형 기본 4,800원·131m당 100원, 심야 할증, 인터내셔널택시 구간요금(중형 A 70,000 ~ E 95,000원, 모범·대형 100,000~140,000원, 통행료 포함)",
+      "verified_th": "ขนาดกลางเริ่มต้น 4,800 วอน 100 วอนต่อ 131 ม. ค่าบริการกลางคืน ค่าโดยสารตามโซน International Taxi (กลาง A 70,000 ถึง E 95,000 วอน ดีลักซ์·ใหญ่ 100,000–140,000 รวมค่าทางด่วน)",
+      "verified_en": "Medium base 4,800, 100 per 131 m, late-night surcharge, International Taxi zone fares (medium A 70,000 to E 95,000; deluxe·large 100,000–140,000, tolls included)"
     },
     {
       "id": "S30-43",
@@ -5574,7 +5954,16 @@
       "label": "한국도로교통공단 국제운전면허증 안내",
       "url": "https://www.safedriving.or.kr/diGuide/selectDiGuide10.do",
       "checkedAtKst": "2026-12-21 13:47 KST",
-      "verified": "제네바·비엔나 협약국 IDP 입국일부터 1년간 인정, 유사 국제면허 불가, 영문 이름 일치 필요"
+      "verified": "제네바·비엔나 협약국 IDP 입국일부터 1년간 인정, 유사 국제면허 불가, 영문 이름 일치 필요",
+      "label_ko": "한국도로교통공단 국제운전면허증 안내",
+      "label_th": "คู่มือใบอนุญาตขับขี่ระหว่างประเทศ Korea Road Traffic Authority",
+      "label_en": "Korea Road Traffic Authority international driving permit guide",
+      "checkedAtKst_ko": "2026-12-21 13:47 KST",
+      "checkedAtKst_th": "2026-12-21 13:47 KST",
+      "checkedAtKst_en": "2026-12-21 13:47 KST",
+      "verified_ko": "제네바·비엔나 협약국 IDP 입국일부터 1년간 인정, 유사 국제면허 불가, 영문 이름 일치 필요",
+      "verified_th": "IDP จากประเทศภาคีอนุสัญญาเจนีวา·เวียนนายอมรับ 1 ปีนับจากวันเข้าเมือง ใบอนุญาตระหว่างประเทศแบบคล้ายกันใช้ไม่ได้ ชื่อภาษาอังกฤษต้องตรงกัน",
+      "verified_en": "IDP from Geneva·Vienna Convention countries valid for 1 year from entry; similar international permits not accepted; English name must match"
     },
     {
       "id": "S30-44",
@@ -5583,7 +5972,16 @@
       "label": "법제처 찾기쉬운 생활법령 — 외국의 국제운전면허증으로 대한민국에서 운전",
       "url": "https://www.easylaw.go.kr/CSA/template/hwp/csm/668/1-1-2-17/parsed/content.view.html",
       "checkedAtKst": "2026-12-21 13:47 KST (2026-11-15 기준)",
-      "verified": "도로교통법 제96조, 협약국 IDP 입국일부터 1년, 렌터카 운전 가능, 무면허운전 1년 이하 징역 또는 300만원 이하 벌금, 태국은 제네바·비엔나 협약국"
+      "verified": "도로교통법 제96조, 협약국 IDP 입국일부터 1년, 렌터카 운전 가능, 무면허운전 1년 이하 징역 또는 300만원 이하 벌금, 태국은 제네바·비엔나 협약국",
+      "label_ko": "법제처 찾기쉬운 생활법령 — 외국의 국제운전면허증으로 대한민국에서 운전",
+      "label_th": "กฎหมายสำหรับชีวิตประจำวันของสำนักกฎหมายเกาหลี — ขับรถในเกาหลีด้วยใบอนุญาตขับขี่ระหว่างประเทศต่างชาติ",
+      "label_en": "Korean Law Information Center easy living law — driving in Korea with a foreign international driving permit",
+      "checkedAtKst_ko": "2026-12-21 13:47 KST (2026-11-15 기준)",
+      "checkedAtKst_th": "2026-12-21 13:47 KST (ณ วันที่ 2026-11-15)",
+      "checkedAtKst_en": "2026-12-21 13:47 KST (as of 2026-11-15)",
+      "verified_ko": "도로교통법 제96조, 협약국 IDP 입국일부터 1년, 렌터카 운전 가능, 무면허운전 1년 이하 징역 또는 300만원 이하 벌금, 태국은 제네바·비엔나 협약국",
+      "verified_th": "พ.ร.บ.จราจรทางบก มาตรา 96 IDP จากประเทศภาคีใช้ได้ 1 ปีนับจากวันเข้าเมือง ขับรถเช่าได้ ขับรถโดยไม่มีใบอนุญาตระวางโทษจำคุกไม่เกิน 1 ปีหรือปรับไม่เกิน 3 ล้านวอน ประเทศไทยเป็นภาคีอนุสัญญาเจนีวา·เวียนนา",
+      "verified_en": "Road Traffic Act Article 96; IDP from Convention countries valid 1 year from entry; rental cars allowed; unlicensed driving up to 1 year imprisonment or fine up to KRW 3 million; Thailand is a Geneva·Vienna Convention country"
     },
     {
       "id": "S30-45",
@@ -5592,7 +5990,16 @@
       "label": "제주통합렌트카 이용안내",
       "url": "https://www.jejualliance.com/guide",
       "checkedAtKst": "2026-12-21 13:48 KST",
-      "verified": "만 21세 이상·면허 취득 1년 이상, 외국인은 제네바 협약 IDP(발급 후 1년 이내)·로컬 면허·여권, 한국어 소통·국내 연락처 요구, 업체별 규정 상이"
+      "verified": "만 21세 이상·면허 취득 1년 이상, 외국인은 제네바 협약 IDP(발급 후 1년 이내)·로컬 면허·여권, 한국어 소통·국내 연락처 요구, 업체별 규정 상이",
+      "label_ko": "제주통합렌트카 이용안내",
+      "label_th": "คู่มือเช่ารถแบบรวมเกาะเชจู",
+      "label_en": "Jeju Integrated Rent-a-Car guide",
+      "checkedAtKst_ko": "2026-12-21 13:48 KST",
+      "checkedAtKst_th": "2026-12-21 13:48 KST",
+      "checkedAtKst_en": "2026-12-21 13:48 KST",
+      "verified_ko": "만 21세 이상·면허 취득 1년 이상, 외국인은 제네바 협약 IDP(발급 후 1년 이내)·로컬 면허·여권, 한국어 소통·국내 연락처 요구, 업체별 규정 상이",
+      "verified_th": "อายุ 21 ปีขึ้นไปและมีใบอนุญาตมาแล้ว 1 ปี ชาวต่างชาติต้องมี IDP อนุสัญญาเจนีวา (ออกไม่เกิน 1 ปี) ใบอนุญาตท้องถิ่น หนังสือเดินทาง ต้องสื่อสารภาษาเกาหลีและมีผู้ติดต่อในประเทศ กฎต่างกันแต่ละบริษัท",
+      "verified_en": "Age 21+ and license held 1+ year; foreigners need a Geneva Convention IDP (within 1 year of issue), local license, passport; Korean communication and a domestic contact required; rules vary by company"
     },
     {
       "id": "S30-46",
@@ -5601,7 +6008,16 @@
       "label": "Visit Jeju — Driving Legally in South Korea",
       "url": "https://www.visitjeju.net/en/themtour/view?contentsid=CNTS_200000000012777&menuId=DOM_000005000000000221",
       "checkedAtKst": "2026-12-21 13:48 KST (2026-04-07 업데이트)",
-      "verified": "일반적으로 만 21세 이상·운전 경력 1년 이상, 일부 업체 대형차 만 26세 이상·3년 이상, IDP·여권·자국 면허"
+      "verified": "일반적으로 만 21세 이상·운전 경력 1년 이상, 일부 업체 대형차 만 26세 이상·3년 이상, IDP·여권·자국 면허",
+      "label_ko": "Visit Jeju — Driving Legally in South Korea",
+      "label_th": "Visit Jeju — การขับรถอย่างถูกกฎหมายในเกาหลีใต้",
+      "label_en": "Visit Jeju — Driving Legally in South Korea",
+      "checkedAtKst_ko": "2026-12-21 13:48 KST (2026-04-07 업데이트)",
+      "checkedAtKst_th": "2026-12-21 13:48 KST (อัปเดต 2026-04-07)",
+      "checkedAtKst_en": "2026-12-21 13:48 KST (updated 2026-04-07)",
+      "verified_ko": "일반적으로 만 21세 이상·운전 경력 1년 이상, 일부 업체 대형차 만 26세 이상·3년 이상, IDP·여권·자국 면허",
+      "verified_th": "โดยทั่วไปอายุ 21 ปีขึ้นไปและประสบการณ์ขับรถ 1 ปีขึ้นไป บางบริษัทรถใหญ่ต้องอายุ 26 ปีขึ้นไปและประสบการณ์ 3 ปีขึ้นไป IDP หนังสือเดินทาง ใบอนุญาตประเทศต้นทาง",
+      "verified_en": "Generally age 21+ and 1+ year driving experience; some companies require 26+ and 3+ years for large cars; IDP, passport, home-country license"
     },
     {
       "id": "S30-47",
@@ -5610,7 +6026,16 @@
       "label": "제주OK렌터카 대여가이드",
       "url": "https://www.jejuokrent.co.kr/home/rentalInfo/list.do?rental-info1=",
       "checkedAtKst": "2026-12-21 13:48 KST",
-      "verified": "외국인 만 21세 이상(대형·RV·승합 만 26세 이상), IDP CLASS B, 자국 면허 1년 이상, 외국인 예약 시 완전면책 필수(업체 예시)"
+      "verified": "외국인 만 21세 이상(대형·RV·승합 만 26세 이상), IDP CLASS B, 자국 면허 1년 이상, 외국인 예약 시 완전면책 필수(업체 예시)",
+      "label_ko": "제주OK렌터카 대여가이드",
+      "label_th": "คู่มือเช่ารถ Jeju OK Rent-a-Car",
+      "label_en": "Jeju OK Rent-a-Car rental guide",
+      "checkedAtKst_ko": "2026-12-21 13:48 KST",
+      "checkedAtKst_th": "2026-12-21 13:48 KST",
+      "checkedAtKst_en": "2026-12-21 13:48 KST",
+      "verified_ko": "외국인 만 21세 이상(대형·RV·승합 만 26세 이상), IDP CLASS B, 자국 면허 1년 이상, 외국인 예약 시 완전면책 필수(업체 예시)",
+      "verified_th": "ชาวต่างชาติอายุ 21 ปีขึ้นไป (รถใหญ่·RV·รถตู้ 26 ปีขึ้นไป) IDP Class B ใบอนุญาตประเทศต้นทางมาแล้ว 1 ปีขึ้นไป การจองของชาวต่างชาติต้องซื้อความคุ้มครองเต็มรูปแบบ (ตัวอย่างจากบริษัท)",
+      "verified_en": "Foreigners age 21+ (large·RV·van 26+), IDP Class B, home license held 1+ year, full coverage required for foreigner bookings (company example)"
     },
     {
       "id": "S30-48",
@@ -5619,7 +6044,16 @@
       "label": "Klook AREX 인천국제공항 공항철도 바우처 (ko)",
       "url": "https://www.klook.com/ko/activity/1163-airport-to-seoul-city-center-arex-train-incheon/",
       "checkedAtKst": "2026-12-21 13:48 KST",
-      "verified": "상품 1163 존재, 인천공항→서울역 직통열차, 43분, 앱 활성화, 아동(6~12세) 성인과 동일가, 0~5세 좌석 불필요 시 무료"
+      "verified": "상품 1163 존재, 인천공항→서울역 직통열차, 43분, 앱 활성화, 아동(6~12세) 성인과 동일가, 0~5세 좌석 불필요 시 무료",
+      "label_ko": "Klook AREX 인천국제공항 공항철도 바우처 (ko)",
+      "label_th": "คูปอง Klook AREX รถไฟสนามบินอินชอน (ko)",
+      "label_en": "Klook AREX Incheon Airport Railroad voucher (ko)",
+      "checkedAtKst_ko": "2026-12-21 13:48 KST",
+      "checkedAtKst_th": "2026-12-21 13:48 KST",
+      "checkedAtKst_en": "2026-12-21 13:48 KST",
+      "verified_ko": "상품 1163 존재, 인천공항→서울역 직통열차, 43분, 앱 활성화, 아동(6~12세) 성인과 동일가, 0~5세 좌석 불필요 시 무료",
+      "verified_th": "มีสินค้า 1163 รถไฟด่วนสนามบินอินชอน→สถานีโซล 43 นาที เปิดใช้งานในแอป เด็ก (6–12 ปี) ราคาเท่าผู้ใหญ่ 0–5 ปีฟรีหากไม่ต้องการที่นั่ง",
+      "verified_en": "Product 1163 exists; Incheon Airport→Seoul Station express train; 43 min; activated in app; child (6–12) same price as adult; ages 0–5 free if no seat needed"
     },
     {
       "id": "S30-49",
@@ -5628,7 +6062,16 @@
       "label": "Klook AREX 바우처 (th)",
       "url": "https://www.klook.com/th/activity/1163-airport-to-seoul-city-center-arex-train-incheon/",
       "checkedAtKst": "2026-12-21 13:49 KST",
-      "verified": "태국어 로케일 페이지 200, 동일 상품 내용 확인"
+      "verified": "태국어 로케일 페이지 200, 동일 상품 내용 확인",
+      "label_ko": "Klook AREX 바우처 (th)",
+      "label_th": "คูปอง Klook AREX (th)",
+      "label_en": "Klook AREX voucher (th)",
+      "checkedAtKst_ko": "2026-12-21 13:49 KST",
+      "checkedAtKst_th": "2026-12-21 13:49 KST",
+      "checkedAtKst_en": "2026-12-21 13:49 KST",
+      "verified_ko": "태국어 로케일 페이지 200, 동일 상품 내용 확인",
+      "verified_th": "หน้าภาษาไทยตอบกลับ 200 ยืนยันรายละเอียดสินค้าเดียวกัน",
+      "verified_en": "Thai-locale page returned 200; same product details confirmed"
     },
     {
       "id": "S30-50",
@@ -5637,7 +6080,16 @@
       "label": "공항철도 보도자료 — 카카오 T 직통열차 예매 개시",
       "url": "https://www.arex.or.kr/contentView.do?contentNo=CT202509220000000001&etcNo=&menuNo=MN202602270000000001",
       "checkedAtKst": "2026-12-21 13:49 KST",
-      "verified": "카카오 T 직통열차 12,500원(정가 13,000원), 2024년 Klook API 연계"
+      "verified": "카카오 T 직통열차 12,500원(정가 13,000원), 2024년 Klook API 연계",
+      "label_ko": "공항철도 보도자료 — 카카오 T 직통열차 예매 개시",
+      "label_th": "ข่าวประชาสัมพันธ์รถไฟสนามบิน — เปิดจองรถไฟด่วนผ่าน Kakao T",
+      "label_en": "Airport Railroad press release — Kakao T express train booking launched",
+      "checkedAtKst_ko": "2026-12-21 13:49 KST",
+      "checkedAtKst_th": "2026-12-21 13:49 KST",
+      "checkedAtKst_en": "2026-12-21 13:49 KST",
+      "verified_ko": "카카오 T 직통열차 12,500원(정가 13,000원), 2024년 Klook API 연계",
+      "verified_th": "รถไฟด่วน Kakao T 12,500 วอน (ราคาปกติ 13,000 วอน) เชื่อมต่อ Klook API ในปี 2024",
+      "verified_en": "Kakao T express train KRW 12,500 (regular 13,000), Klook API integration in 2024"
     },
     {
       "id": "S30-51",
@@ -5646,7 +6098,16 @@
       "label": "SafetyWing Nomad Insurance FAQ",
       "url": "https://safetywing.com/nomad-insurance/faq",
       "checkedAtKst": "2026-12-21 13:50 KST",
-      "verified": "Essential US$62.72/4주(10~39세), Complete US$177.50/월(18~39세), 공제금 없음, 170+ 국가, 가입 연령 Essential 생후 14일~69세·Complete 18~64세, 본국 목적지 제외·홈컨트리 최대 30일, 기존 질환·임신·암 미포함, Essential 최대 364일·청구 60일"
+      "verified": "Essential US$62.72/4주(10~39세), Complete US$177.50/월(18~39세), 공제금 없음, 170+ 국가, 가입 연령 Essential 생후 14일~69세·Complete 18~64세, 본국 목적지 제외·홈컨트리 최대 30일, 기존 질환·임신·암 미포함, Essential 최대 364일·청구 60일",
+      "label_ko": "SafetyWing Nomad Insurance FAQ",
+      "label_th": "SafetyWing Nomad Insurance คำถามที่พบบ่อย",
+      "label_en": "SafetyWing Nomad Insurance FAQ",
+      "checkedAtKst_ko": "2026-12-21 13:50 KST",
+      "checkedAtKst_th": "2026-12-21 13:50 KST",
+      "checkedAtKst_en": "2026-12-21 13:50 KST",
+      "verified_ko": "Essential US$62.72/4주(10~39세), Complete US$177.50/월(18~39세), 공제금 없음, 170+ 국가, 가입 연령 Essential 생후 14일~69세·Complete 18~64세, 본국 목적지 제외·홈컨트리 최대 30일, 기존 질환·임신·암 미포함, Essential 최대 364일·청구 60일",
+      "verified_th": "Essential US$62.72/4 สัปดาห์ (อายุ 10–39 ปี) Complete US$177.50/เดือน (18–39 ปี) ไม่มีค่าเสียหายส่วนแรก 170+ ประเทศ อายุสมัคร Essential 14 วัน–69 ปี · Complete 18–64 ปี ไม่รวมประเทศบ้านเกิดเป็นจุดหมาย · อยู่ประเทศบ้านเกิดได้สูงสุด 30 วัน ไม่รวมโรคที่เป็นอยู่ก่อน·การตั้งครรภ์·มะเร็ง Essential สูงสุด 364 วัน · เคลมภายใน 60 วัน",
+      "verified_en": "Essential US$62.72/4 weeks (ages 10–39), Complete US$177.50/month (18–39), no deductible, 170+ countries, eligibility Essential 14 days–69 years · Complete 18–64, home country excluded as destination · home country max 30 days, pre-existing conditions·pregnancy·cancer not covered, Essential max 364 days · claims within 60 days"
     },
     {
       "id": "S30-52",
@@ -5655,7 +6116,16 @@
       "label": "SafetyWing Nomad Insurance 제품 페이지",
       "url": "https://safetywing.com/nomad-insurance",
       "checkedAtKst": "2026-12-21 13:50 KST",
-      "verified": "Essential US$250,000 전체 한도, 응급 치과 최대 US$1,000, 수하물 US$500/개·US$3,000/플랜, Complete US$177.50/월(18~39세), 12개월 약정"
+      "verified": "Essential US$250,000 전체 한도, 응급 치과 최대 US$1,000, 수하물 US$500/개·US$3,000/플랜, Complete US$177.50/월(18~39세), 12개월 약정",
+      "label_ko": "SafetyWing Nomad Insurance 제품 페이지",
+      "label_th": "หน้าสินค้า SafetyWing Nomad Insurance",
+      "label_en": "SafetyWing Nomad Insurance product page",
+      "checkedAtKst_ko": "2026-12-21 13:50 KST",
+      "checkedAtKst_th": "2026-12-21 13:50 KST",
+      "checkedAtKst_en": "2026-12-21 13:50 KST",
+      "verified_ko": "Essential US$250,000 전체 한도, 응급 치과 최대 US$1,000, 수하물 US$500/개·US$3,000/플랜, Complete US$177.50/월(18~39세), 12개월 약정",
+      "verified_th": "Essential วงเงินรวม US$250,000 ทันตกรรมฉุกเฉินสูงสุด US$1,000 สัมภาระ US$500/ชิ้น · US$3,000/แผน Complete US$177.50/เดือน (18–39 ปี) สัญญา 12 เดือน",
+      "verified_en": "Essential US$250,000 overall limit, emergency dental up to US$1,000, baggage US$500/item · US$3,000/plan, Complete US$177.50/month (18–39), 12-month commitment"
     },
     {
       "id": "S30-53",
@@ -5664,7 +6134,16 @@
       "label": "SafetyWing 블로그 — Essential vs Complete",
       "url": "https://www.safetywing.com/blog/nomad-essential-vs-nomad-complete/",
       "checkedAtKst": "2026-12-21 13:51 KST (검색 스니펫, 2026-10-19)",
-      "verified": "Complete 연 US$1.5M 한도, 정기·예방 진료 연 US$350, 정신건강 10회, 임신 US$2,500(10개월 대기), 암 US$1.5M, 175개국"
+      "verified": "Complete 연 US$1.5M 한도, 정기·예방 진료 연 US$350, 정신건강 10회, 임신 US$2,500(10개월 대기), 암 US$1.5M, 175개국",
+      "label_ko": "SafetyWing 블로그 — Essential vs Complete",
+      "label_th": "บล็อก SafetyWing — Essential vs Complete",
+      "label_en": "SafetyWing blog — Essential vs Complete",
+      "checkedAtKst_ko": "2026-12-21 13:51 KST (검색 스니펫, 2026-10-19)",
+      "checkedAtKst_th": "2026-12-21 13:51 KST (ตัวอย่างจากผลการค้นหา, 2026-10-19)",
+      "checkedAtKst_en": "2026-12-21 13:51 KST (search snippet, 2026-10-19)",
+      "verified_ko": "Complete 연 US$1.5M 한도, 정기·예방 진료 연 US$350, 정신건강 10회, 임신 US$2,500(10개월 대기), 암 US$1.5M, 175개국",
+      "verified_th": "Complete วงเงินรายปี US$1.5M การตรวจสุขภาพประจำปี·ป้องกัน US$350/ปี สุขภาพจิต 10 ครั้ง การตั้งครรภ์ US$2,500 (รอ 10 เดือน) มะเร็ง US$1.5M 175 ประเทศ",
+      "verified_en": "Complete annual limit US$1.5M, routine·preventive care US$350/year, mental health 10 visits, pregnancy US$2,500 (10-month waiting period), cancer US$1.5M, 175 countries"
     },
     {
       "id": "S30-54",
@@ -5673,7 +6152,16 @@
       "label": "EKTA Traveling Insurance — 요금제",
       "url": "https://ektatraveling.com/travel-insurance/",
       "checkedAtKst": "2026-12-21 13:51 KST",
-      "verified": "Start US$0.99~1.37/일·한도 US$50,000·자기부담금 25%, Gold US$1.75~2.40/일·한도 US$150,000·공제금 0%, Max+ US$5.90~8.08/일, 최소 2일, COVID-19 한도 10%, 전 국가 시민·0~100세"
+      "verified": "Start US$0.99~1.37/일·한도 US$50,000·자기부담금 25%, Gold US$1.75~2.40/일·한도 US$150,000·공제금 0%, Max+ US$5.90~8.08/일, 최소 2일, COVID-19 한도 10%, 전 국가 시민·0~100세",
+      "label_ko": "EKTA Traveling Insurance — 요금제",
+      "label_th": "EKTA Traveling Insurance — แพ็กเกจ",
+      "label_en": "EKTA Traveling Insurance — plans",
+      "checkedAtKst_ko": "2026-12-21 13:51 KST",
+      "checkedAtKst_th": "2026-12-21 13:51 KST",
+      "checkedAtKst_en": "2026-12-21 13:51 KST",
+      "verified_ko": "Start US$0.99~1.37/일·한도 US$50,000·자기부담금 25%, Gold US$1.75~2.40/일·한도 US$150,000·공제금 0%, Max+ US$5.90~8.08/일, 최소 2일, COVID-19 한도 10%, 전 국가 시민·0~100세",
+      "verified_th": "Start US$0.99–1.37/วัน · วงเงิน US$50,000 · ค่าเสียหายส่วนแรก 25% Gold US$1.75–2.40/วัน · วงเงิน US$150,000 · ไม่มีค่าเสียหายส่วนแรก Max+ US$5.90–8.08/วัน ขั้นต่ำ 2 วัน COVID-19 วงเงิน 10% ทุกสัญชาติ · อายุ 0–100 ปี",
+      "verified_en": "Start US$0.99–1.37/day · limit US$50,000 · 25% excess, Gold US$1.75–2.40/day · limit US$150,000 · no excess, Max+ US$5.90–8.08/day, minimum 2 days, COVID-19 limit 10%, citizens of all countries · ages 0–100"
     },
     {
       "id": "S30-55",
@@ -5682,7 +6170,16 @@
       "label": "Travelpayouts — EKTA Affiliate Program",
       "url": "https://www.travelpayouts.com/en/offers/ekta-affiliate-program/",
       "checkedAtKst": "2026-12-21 13:51 KST (페이지 표기 2021-12-24)",
-      "verified": "수수료 20%, 일일 US$0.99 시작"
+      "verified": "수수료 20%, 일일 US$0.99 시작",
+      "label_ko": "Travelpayouts — EKTA Affiliate Program",
+      "label_th": "Travelpayouts — โปรแกรมพันธมิตร EKTA",
+      "label_en": "Travelpayouts — EKTA Affiliate Program",
+      "checkedAtKst_ko": "2026-12-21 13:51 KST (페이지 표기 2021-12-24)",
+      "checkedAtKst_th": "2026-12-21 13:51 KST (หน้าเว็บระบุ 2021-12-24)",
+      "checkedAtKst_en": "2026-12-21 13:51 KST (page notes 2021-12-24)",
+      "verified_ko": "수수료 20%, 일일 US$0.99 시작",
+      "verified_th": "ค่าคอมมิชชัน 20% แผนรายวันเริ่ม US$0.99",
+      "verified_en": "20% commission, daily plans from US$0.99"
     },
     {
       "id": "S30-56",
@@ -5691,7 +6188,16 @@
       "label": "국민건강보험 — 국내체류 외국인 가입자 안내",
       "url": "https://www.nhis.or.kr/nhis/minwon/wbhapa01000m01.do?article.offset=0&articleLimit=12&articleNo=10946854&mode=view",
       "checkedAtKst": "2026-12-21 13:52 KST (최초등록 2024-12-31)",
-      "verified": "6개월 이상 체류 외국인 지역가입자 당연가입(2019-07-16~), D-2·D-4-3·E-9·F-5·F-6 입국일 취득, 2026년 평균보험료(장기요양 포함) 158,630원, 가입 대상 체류자격 코드, 상실 사유"
+      "verified": "6개월 이상 체류 외국인 지역가입자 당연가입(2019-07-16~), D-2·D-4-3·E-9·F-5·F-6 입국일 취득, 2026년 평균보험료(장기요양 포함) 158,630원, 가입 대상 체류자격 코드, 상실 사유",
+      "label_ko": "국민건강보험 — 국내체류 외국인 가입자 안내",
+      "label_th": "ประกันสุขภาพแห่งชาติ — คู่มือผู้ประกันตนชาวต่างชาติที่พักในเกาหลี",
+      "label_en": "National Health Insurance — guide for foreign residents in Korea",
+      "checkedAtKst_ko": "2026-12-21 13:52 KST (최초등록 2024-12-31)",
+      "checkedAtKst_th": "2026-12-21 13:52 KST (ลงทะเบียนครั้งแรก 2024-12-31)",
+      "checkedAtKst_en": "2026-12-21 13:52 KST (first registered 2024-12-31)",
+      "verified_ko": "6개월 이상 체류 외국인 지역가입자 당연가입(2019-07-16~), D-2·D-4-3·E-9·F-5·F-6 입국일 취득, 2026년 평균보험료(장기요양 포함) 158,630원, 가입 대상 체류자격 코드, 상실 사유",
+      "verified_th": "ชาวต่างชาติที่พักตั้งแต่ 6 เดือนขึ้นไปเป็นผู้ประกันตนตามพื้นที่โดยอัตโนมัติ (ตั้งแต่ 2019-07-16) D-2·D-4-3·E-9·F-5·F-6 เริ่มตั้งแต่วันเข้าเมือง ค่าเบี้ยเฉลี่ยปี 2026 (รวมการดูแลระยะยาว) 158,630 วอน รหัสสถานะการพักที่เข้าเกณฑ์ เหตุสิ้นสุดสิทธิ",
+      "verified_en": "Foreigners staying 6+ months are automatically regional subscribers (from 2019-07-16); D-2·D-4-3·E-9·F-5·F-6 from date of entry; 2026 average premium (incl. long-term care) KRW 158,630; eligible residence status codes; grounds for loss of coverage"
     },
     {
       "id": "S30-57",
@@ -5700,7 +6206,16 @@
       "label": "국민건강보험 — 외국인·재외국민 가입자관리",
       "url": "https://www.nhis.or.kr/nhis/policy/wbhada02400m01.do",
       "checkedAtKst": "2026-12-21 13:52 KST",
-      "verified": "지역가입 대상(6개월 이상 체류, A·B·C·G-1 제외, G-1-6·G-1-12 포함), 피부양자 요건(2024-04-03 이후 6개월 이상 거주 등)"
+      "verified": "지역가입 대상(6개월 이상 체류, A·B·C·G-1 제외, G-1-6·G-1-12 포함), 피부양자 요건(2024-04-03 이후 6개월 이상 거주 등)",
+      "label_ko": "국민건강보험 — 외국인·재외국민 가입자관리",
+      "label_th": "ประกันสุขภาพแห่งชาติ — การจัดการผู้ประกันตนชาวต่างชาติและชาวเกาหลีโพ้นทะเล",
+      "label_en": "National Health Insurance — foreign nationals and overseas Koreans subscriber management",
+      "checkedAtKst_ko": "2026-12-21 13:52 KST",
+      "checkedAtKst_th": "2026-12-21 13:52 KST",
+      "checkedAtKst_en": "2026-12-21 13:52 KST",
+      "verified_ko": "지역가입 대상(6개월 이상 체류, A·B·C·G-1 제외, G-1-6·G-1-12 포함), 피부양자 요건(2024-04-03 이후 6개월 이상 거주 등)",
+      "verified_th": "เกณฑ์ผู้ประกันตนตามพื้นที่ (พัก 6 เดือนขึ้นไป ยกเว้น A·B·C·G-1 รวม G-1-6·G-1-12) เงื่อนไขผู้อยู่ในอุปการะ (เช่น พักอาศัย 6 เดือนขึ้นไปหลัง 2024-04-03)",
+      "verified_en": "Regional subscriber eligibility (stay 6+ months; A·B·C·G-1 excluded; G-1-6·G-1-12 included); dependent requirements (e.g., residing 6+ months after 2024-04-03)"
     },
     {
       "id": "S30-58",
@@ -5709,7 +6224,16 @@
       "label": "국민건강보험 — 보험료 부과 및 납부",
       "url": "https://www.nhis.or.kr/nhis/policy/wbhada02500m01.do",
       "checkedAtKst": "2026-12-21 13:52 KST",
-      "verified": "외국인 평균보험료 적용, 소득·재산 산정, 체류자격별 경감"
+      "verified": "외국인 평균보험료 적용, 소득·재산 산정, 체류자격별 경감",
+      "label_ko": "국민건강보험 — 보험료 부과 및 납부",
+      "label_th": "ประกันสุขภาพแห่งชาติ — การประเมินและชำระเบี้ย",
+      "label_en": "National Health Insurance — premium assessment and payment",
+      "checkedAtKst_ko": "2026-12-21 13:52 KST",
+      "checkedAtKst_th": "2026-12-21 13:52 KST",
+      "checkedAtKst_en": "2026-12-21 13:52 KST",
+      "verified_ko": "외국인 평균보험료 적용, 소득·재산 산정, 체류자격별 경감",
+      "verified_th": "ใช้ค่าเบี้ยเฉลี่ยกับชาวต่างชาติ คำนวณจากรายได้·ทรัพย์สิน ส่วนลดตามสถานะการพัก",
+      "verified_en": "Average premium applied to foreigners, income·property assessment, reductions by residence status"
     },
     {
       "id": "S30-59",
@@ -5718,7 +6242,16 @@
       "label": "서울시 글로벌센터 — Insurance",
       "url": "https://world.seoul.go.kr/service/living/insurance/",
       "checkedAtKst": "2026-12-21 13:53 KST",
-      "verified": "NHIS 6개월 이상 체류 시 지역가입자 당연가입, 면제 비자(A·B·C·G1 등)"
+      "verified": "NHIS 6개월 이상 체류 시 지역가입자 당연가입, 면제 비자(A·B·C·G1 등)",
+      "label_ko": "서울시 글로벌센터 — Insurance",
+      "label_th": "Seoul Global Center — ประกันภัย",
+      "label_en": "Seoul Global Center — Insurance",
+      "checkedAtKst_ko": "2026-12-21 13:53 KST",
+      "checkedAtKst_th": "2026-12-21 13:53 KST",
+      "checkedAtKst_en": "2026-12-21 13:53 KST",
+      "verified_ko": "NHIS 6개월 이상 체류 시 지역가입자 당연가입, 면제 비자(A·B·C·G1 등)",
+      "verified_th": "NHIS บังคับเป็นผู้ประกันตนตามพื้นที่เมื่อพัก 6 เดือนขึ้นไป วีซ่าปลอดภาระ (A·B·C·G1 ฯลฯ)",
+      "verified_en": "NHIS mandatory regional subscription for stays of 6+ months; exempt visas (A·B·C·G1, etc.)"
     },
     {
       "id": "S30-60",
@@ -5727,7 +6260,16 @@
       "label": "노랑풍선 여행자보험 안내(KB손해보험)",
       "url": "https://pkg.ybtour.co.kr/common/travelerInsuInfo.yb",
       "checkedAtKst": "2026-12-21 13:53 KST",
-      "verified": "KB손해보험 단체 여행자보험 — 외국 국적자는 국내거소번호 또는 외국인등록번호 소지 시 가입 가능(2026-11-01 이후 출발 고객 기준)"
+      "verified": "KB손해보험 단체 여행자보험 — 외국 국적자는 국내거소번호 또는 외국인등록번호 소지 시 가입 가능(2026-11-01 이후 출발 고객 기준)",
+      "label_ko": "노랑풍선 여행자보험 안내(KB손해보험)",
+      "label_th": "คู่มือประกันเดินทาง Norang Poongseon (KB Insurance)",
+      "label_en": "Norang Poongseon travel insurance guide (KB Insurance)",
+      "checkedAtKst_ko": "2026-12-21 13:53 KST",
+      "checkedAtKst_th": "2026-12-21 13:53 KST",
+      "checkedAtKst_en": "2026-12-21 13:53 KST",
+      "verified_ko": "KB손해보험 단체 여행자보험 — 외국 국적자는 국내거소번호 또는 외국인등록번호 소지 시 가입 가능(2026-11-01 이후 출발 고객 기준)",
+      "verified_th": "ประกันเดินทางกลุ่ม KB Insurance — ชาวต่างชาติสมัครได้เมื่อมีเลขที่พำนักในประเทศหรือเลขทะเบียนชาวต่างชาติ (สำหรับผู้เดินทางหลัง 2026-11-01)",
+      "verified_en": "KB Insurance group travel insurance — foreign nationals eligible with a domestic residence number or alien registration number (for departures after 2026-11-01)"
     },
     {
       "id": "S30-61",
@@ -5736,7 +6278,16 @@
       "label": "연합뉴스 — 롯데손보·크리에이트립 외국인 국내여행보험 출시(2023-04-24)",
       "url": "https://www.yna.co.kr/view/AKR20230424032700002",
       "checkedAtKst": "2026-12-21 13:54 KST (기사 발행 2023-04-24)",
-      "verified": "여권번호로 가입하는 외국인 단기 관광객용 국내여행보험 출시 보도(현재 판매 여부 미확인)"
+      "verified": "여권번호로 가입하는 외국인 단기 관광객용 국내여행보험 출시 보도(현재 판매 여부 미확인)",
+      "label_ko": "연합뉴스 — 롯데손보·크리에이트립 외국인 국내여행보험 출시(2023-04-24)",
+      "label_th": "Yonhap News — Lotte Insurance·Creatrip เปิดตัวประกันเดินทางในประเทศสำหรับชาวต่างชาติ (2023-04-24)",
+      "label_en": "Yonhap News — Lotte Insurance·Creatrip launch domestic travel insurance for foreigners (2023-04-24)",
+      "checkedAtKst_ko": "2026-12-21 13:54 KST (기사 발행 2023-04-24)",
+      "checkedAtKst_th": "2026-12-21 13:54 KST (เผยแพร่บทความ 2023-04-24)",
+      "checkedAtKst_en": "2026-12-21 13:54 KST (article published 2023-04-24)",
+      "verified_ko": "여권번호로 가입하는 외국인 단기 관광객용 국내여행보험 출시 보도(현재 판매 여부 미확인)",
+      "verified_th": "รายงานการเปิดตัวประกันเดินทางในประเทศสำหรับนักท่องเที่ยวต่างชาติระยะสั้น สมัครด้วยเลขหนังสือเดินทาง (ยังไม่ได้ยืนยันว่าจำหน่ายอยู่หรือไม่)",
+      "verified_en": "Report on the launch of domestic travel insurance for short-term foreign tourists, enrolled with a passport number (current availability unverified)"
     },
     {
       "id": "S30-62",
@@ -5745,7 +6296,16 @@
       "label": "eSIM·알뜰폰 비교 매트릭스",
       "url": null,
       "checkedAtKst": "2026-12-21 01:05 KST 작성",
-      "verified": "eSIM·공항 SIM·알뜰폰 가격·조건 원자료(2026-12-21 같은 날 재확인 후 사용)"
+      "verified": "eSIM·공항 SIM·알뜰폰 가격·조건 원자료(2026-12-21 같은 날 재확인 후 사용)",
+      "label_ko": "eSIM·알뜰폰 비교 매트릭스",
+      "label_th": "ตารางเปรียบเทียบ eSIM·MVNO",
+      "label_en": "eSIM·MVNO comparison matrix",
+      "checkedAtKst_ko": "2026-12-21 01:05 KST 작성",
+      "checkedAtKst_th": "2026-12-21 01:05 KST (จัดทำ)",
+      "checkedAtKst_en": "2026-12-21 01:05 KST (created)",
+      "verified_ko": "eSIM·공항 SIM·알뜰폰 가격·조건 원자료(2026-12-21 같은 날 재확인 후 사용)",
+      "verified_th": "ข้อมูลต้นทางราคาและเงื่อนไข eSIM·ซิมสนามบิน·MVNO (ตรวจสอบซ้ำและใช้งานวันเดียวกัน 2026-12-21)",
+      "verified_en": "Source data for eSIM·airport SIM·MVNO prices and terms (re-checked and used the same day, 2026-12-21)"
     },
     {
       "id": "S30-63",
@@ -5754,7 +6314,16 @@
       "label": "고단가 수익원 연구",
       "url": null,
       "checkedAtKst": "2026-12-21 00:50~00:58 KST 작성",
-      "verified": "머니페이지 TOP 5, 제휴 요율·쿠키·제약(DiscoverCars 유료광고 불지급, SafetyWing 10% recurring·364일·유료광고 금지, EKTA 20%·30일 등)"
+      "verified": "머니페이지 TOP 5, 제휴 요율·쿠키·제약(DiscoverCars 유료광고 불지급, SafetyWing 10% recurring·364일·유료광고 금지, EKTA 20%·30일 등)",
+      "label_ko": "고단가 수익원 연구",
+      "label_th": "งานวิจัยแหล่งรายได้ RPM สูง",
+      "label_en": "High-RPM revenue source research",
+      "checkedAtKst_ko": "2026-12-21 00:50~00:58 KST 작성",
+      "checkedAtKst_th": "2026-12-21 00:50–00:58 KST (จัดทำ)",
+      "checkedAtKst_en": "2026-12-21 00:50–00:58 KST (created)",
+      "verified_ko": "머니페이지 TOP 5, 제휴 요율·쿠키·제약(DiscoverCars 유료광고 불지급, SafetyWing 10% recurring·364일·유료광고 금지, EKTA 20%·30일 등)",
+      "verified_th": "หน้า Money TOP 5 อัตราค่าคอมมิชชัน·คุกกี้·ข้อจำกัด (DiscoverCars ไม่จ่ายสำหรับโฆษณาแบบชำระเงิน SafetyWing 10% แบบต่ออายุ·364 วัน·ห้ามโฆษณาแบบชำระเงิน EKTA 20%·30 วัน ฯลฯ)",
+      "verified_en": "Money page TOP 5, affiliate rates·cookies·restrictions (DiscoverCars no payout for paid ads; SafetyWing 10% recurring·364 days·paid ads prohibited; EKTA 20%·30 days, etc.)"
     },
     {
       "id": "S30-64",
@@ -5763,7 +6332,16 @@
       "label": "제휴 추적 매트릭스",
       "url": null,
       "checkedAtKst": "2026-12-21 00:05 KST 작성",
-      "verified": "subId 명명 규칙(dpick-{{placement}}-{{merchant}}-{{id}}-{{lang}}, 40자), Klook affiliate.klook.com/redirect 형식, Airalo tp.media 형식, Klook 로케일 맵"
+      "verified": "subId 명명 규칙(dpick-{{placement}}-{{merchant}}-{{id}}-{{lang}}, 40자), Klook affiliate.klook.com/redirect 형식, Airalo tp.media 형식, Klook 로케일 맵",
+      "label_ko": "제휴 추적 매트릭스",
+      "label_th": "ตารางติดตามพันธมิตร",
+      "label_en": "Affiliate tracking matrix",
+      "checkedAtKst_ko": "2026-12-21 00:05 KST 작성",
+      "checkedAtKst_th": "2026-12-21 00:05 KST (จัดทำ)",
+      "checkedAtKst_en": "2026-12-21 00:05 KST (created)",
+      "verified_ko": "subId 명명 규칙(dpick-{{placement}}-{{merchant}}-{{id}}-{{lang}}, 40자), Klook affiliate.klook.com/redirect 형식, Airalo tp.media 형식, Klook 로케일 맵",
+      "verified_th": "กฎการตั้งชื่อ subId (dpick-{{placement}}-{{merchant}}-{{id}}-{{lang}}, 40 ตัวอักษร) รูปแบบ Klook affiliate.klook.com/redirect รูปแบบ Airalo tp.media แผนที่ภาษาของ Klook",
+      "verified_en": "subId naming rule (dpick-{{placement}}-{{merchant}}-{{id}}-{{lang}}, 40 chars), Klook affiliate.klook.com/redirect format, Airalo tp.media format, Klook locale map"
     },
     {
       "id": "S30-65",
@@ -5772,7 +6350,16 @@
       "label": "다국어 SEO·hreflang·JSON-LD 스펙",
       "url": null,
       "checkedAtKst": "2026-12-21 00:05 KST 작성",
-      "verified": "언어별 경로(/th, /en), self-canonical+hreflang 4줄, Article+FAQPage JSON-LD 규칙, FAQ 화면 일치 원칙"
+      "verified": "언어별 경로(/th, /en), self-canonical+hreflang 4줄, Article+FAQPage JSON-LD 규칙, FAQ 화면 일치 원칙",
+      "label_ko": "다국어 SEO·hreflang·JSON-LD 스펙",
+      "label_th": "สเปก SEO หลายภาษา·hreflang·JSON-LD",
+      "label_en": "Multilingual SEO·hreflang·JSON-LD spec",
+      "checkedAtKst_ko": "2026-12-21 00:05 KST 작성",
+      "checkedAtKst_th": "2026-12-21 00:05 KST (จัดทำ)",
+      "checkedAtKst_en": "2026-12-21 00:05 KST (created)",
+      "verified_ko": "언어별 경로(/th, /en), self-canonical+hreflang 4줄, Article+FAQPage JSON-LD 규칙, FAQ 화면 일치 원칙",
+      "verified_th": "เส้นทางตามภาษา (/th, /en) self-canonical + hreflang 4 บรรทัด กฎ Article+FAQPage JSON-LD หลักการให้ FAQ ตรงกับหน้าเว็บ",
+      "verified_en": "Per-language paths (/th, /en), self-canonical + 4 hreflang lines, Article+FAQPage JSON-LD rules, FAQ must match the visible page"
     }
   ],
   "unverified": [
@@ -6045,10 +6632,53 @@
       "hrefParamMismatch": 0
     },
     "issues": [],
-    "warnings": []
+    "warnings": [],
+    "sourceI18n": {
+      "totalSources": 65,
+      "labelThEn": 65,
+      "checkedAtKstThEn": 65,
+      "verifiedThEn": 65,
+      "hangulInThEnFields": 0,
+      "thEnFieldsNonEmpty": true
+    }
   },
   "imageCommitSha": "c54331e8054e8b77671686ac5c70480445c8da14",
   "cdnBasePinned": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@c54331e8054e8b77671686ac5c70480445c8da14",
   "cdnBaseMain": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main",
-  "imagesGeneratedAtKst": "2026-12-21 13:56 KST"
+  "imagesGeneratedAtKst": "2026-12-21 13:56 KST",
+  "sourceI18nSpec": {
+    "schema": "dpick-source-i18n-v1",
+    "appliesTo": "sources[]",
+    "languages": [
+      "ko",
+      "th",
+      "en"
+    ],
+    "suffixConvention": "{field}_{lang} — field ∈ {label, checkedAtKst, verified}, lang ∈ {ko, th, en}",
+    "fieldsPerSource": [
+      "label",
+      "label_ko",
+      "label_th",
+      "label_en",
+      "checkedAtKst",
+      "checkedAtKst_ko",
+      "checkedAtKst_th",
+      "checkedAtKst_en",
+      "verified",
+      "verified_ko",
+      "verified_th",
+      "verified_en"
+    ],
+    "existingFieldsPreserved": true,
+    "koAliases": "label_ko = label, checkedAtKst_ko = checkedAtKst, verified_ko = verified (원문 필드는 수정하지 않고 그대로 보존)",
+    "lookupOrder": "sources[].{field}_{lang} → sources[].{field} → sources[].{field}_ko (fallback ko)",
+    "rendererRule": "TH/EN 페이지는 sources[].label_{lang}·checkedAtKst_{lang}·verified_{lang} 만 출력한다. 기존 label·checkedAtKst·verified 는 한국어 원문이므로 TH/EN 페이지에 그대로 출력하지 않는다. 해당 언어 필드가 없을 때만 기존 필드로 폴백한다.",
+    "renderPrefixes": {
+      "ko": "확인 ",
+      "th": "ตรวจสอบ ",
+      "en": "Checked "
+    },
+    "internalSources": "type === 'internal'(url null) 항목도 같은 규칙으로 번역 필드를 제공한다. 링크 없이 텍스트로 렌더하는 현행 동작은 그대로다.",
+    "compatibilityNote": "머니페이지 2탄 소스에서 쓰는 verified_ko·verified_th·verified_en 명명과 같은 규칙이다. label_*·checkedAtKst_* 도 동일하게 _{lang} 접미사를 쓴다."
+  }
 }
