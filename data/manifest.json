@@ -1,20 +1,20 @@
 {
   "schema": "dpick-assets-manifest/v1",
-  "version": "2026-12-21.3",
-  "generatedAtKst": "2026-12-21 13:46 KST",
+  "version": "2026-12-21.4",
+  "generatedAtKst": "2026-12-21 14:01 KST",
   "repository": "modu-kr/dpick-assets",
   "branch": "main",
-  "baseCommitBeforeManifest": "6a2a9c1a7542197bd4b911171f37d408a6ff0d8d",
+  "baseCommitBeforeManifest": "ac4687b9467f3fa8afbe50c4f0df34e5deb2cc25",
   "cdnBasePinned": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@{commit_sha}/{path}",
   "cdnBaseMain": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/{path}",
   "rawBaseMain": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/{path}",
   "counts": {
-    "totalRemoteBlobsExcludingManifest": 244,
-    "dataInventoryItems": 57,
-    "dataJsonFiles": 56,
+    "totalRemoteBlobsExcludingManifest": 256,
+    "dataInventoryItems": 59,
+    "dataJsonFiles": 58,
     "dataOtherFiles": 1,
-    "assetInventoryItems": 186,
-    "assetMediaFiles": 185,
+    "assetInventoryItems": 196,
+    "assetMediaFiles": 195,
     "assetOtherFiles": 1,
     "localSeoMarkdownGuides": 27,
     "note": "dataJsonFiles/assetMediaFiles는 실제 파일 수(JSON/WebP)이고, *InventoryItems는 README.md·.gitkeep을 포함한 인벤토리 항목 수다. dataInventory/assetInventorySummary는 data/manifest.json 자신을 제외한다."
@@ -153,9 +153,15 @@
       "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/dpick-foreigner-faq-30-20261221.json"
     },
     {
+      "path": "data/dpick-gov-batch2-20261221.json",
+      "sizeBytes": 45716,
+      "gitBlobSha": "f7e3c56eb79743199ab511eedcb2f168f66b8d43",
+      "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/dpick-gov-batch2-20261221.json"
+    },
+    {
       "path": "data/dpick-gov-pilot-20261221.json",
-      "sizeBytes": 38640,
-      "gitBlobSha": "63af3344701295c187dd03220e2f6a8a776b48ca",
+      "sizeBytes": 38612,
+      "gitBlobSha": "d6f8866099ecd6b0ae9ca4712d33f5cbdfd2bca4",
       "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/dpick-gov-pilot-20261221.json"
     },
     {
@@ -202,8 +208,8 @@
     },
     {
       "path": "data/dpick-legal-pages-th-en-20261221.json",
-      "sizeBytes": 106761,
-      "gitBlobSha": "a89d58dae6b77dc4c748c1ea91ea2bab38f541ae",
+      "sizeBytes": 106796,
+      "gitBlobSha": "673966b6cf0300ba557f6fac622dbf07ab01f062",
       "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/dpick-legal-pages-th-en-20261221.json"
     },
     {
@@ -225,6 +231,12 @@
       "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/dpick-microcopy-ctr-20261221.json"
     },
     {
+      "path": "data/dpick-money-pages-20261221.json",
+      "sizeBytes": 388730,
+      "gitBlobSha": "5a43ff6db309eb728b5fc85b38d47fa0a417cf0e",
+      "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/dpick-money-pages-20261221.json"
+    },
+    {
       "path": "data/dpick-morning-20261221.json",
       "sizeBytes": 13868,
       "gitBlobSha": "44da01d24c66ea9569165b965298308ce0a429e8",
@@ -232,8 +244,8 @@
     },
     {
       "path": "data/dpick-ranking100-review-template-20261221.json",
-      "sizeBytes": 114445,
-      "gitBlobSha": "781b41e278d4edc94a50df95b13a8c629a501074",
+      "sizeBytes": 114412,
+      "gitBlobSha": "642dabc4b2fb96a45d9543c169052eb6e95d296b",
       "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/dpick-ranking100-review-template-20261221.json"
     },
     {
@@ -364,8 +376,8 @@
     }
   ],
   "assetInventorySummary": {
-    "totalCount": 186,
-    "totalBytes": 21137254,
+    "totalCount": 196,
+    "totalBytes": 21894098,
     "paths": [
       "assets/2026-12-21/adpick2-01-1.webp",
       "assets/2026-12-21/adpick2-01-2.webp",
@@ -409,6 +421,16 @@
       "assets/2026-12-21/dpick-gov-20261221-01b.webp",
       "assets/2026-12-21/dpick-gov-20261221-02a.webp",
       "assets/2026-12-21/dpick-gov-20261221-02b.webp",
+      "assets/2026-12-21/dpick-gov-20261221-03a.webp",
+      "assets/2026-12-21/dpick-gov-20261221-03b.webp",
+      "assets/2026-12-21/dpick-gov-20261221-04a.webp",
+      "assets/2026-12-21/dpick-gov-20261221-04b.webp",
+      "assets/2026-12-21/dpick-money-20261221-esim-01a.webp",
+      "assets/2026-12-21/dpick-money-20261221-esim-01b.webp",
+      "assets/2026-12-21/dpick-money-20261221-insurance-01a.webp",
+      "assets/2026-12-21/dpick-money-20261221-insurance-01b.webp",
+      "assets/2026-12-21/dpick-money-20261221-transport-01a.webp",
+      "assets/2026-12-21/dpick-money-20261221-transport-01b.webp",
       "assets/2026-12-21/lunch-tip-1.webp",
       "assets/2026-12-21/lunch-tip-2.webp",
       "assets/i18n/.gitkeep",
