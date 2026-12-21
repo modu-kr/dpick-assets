@@ -30,7 +30,6 @@
     "staticHtmlPages": 9,
     "author": "DPick",
     "publisher": "DPick",
-    "internalSourcesExcluded": 4,
     "sourceI18nUpdatedAtKst": "2026-12-21 18:35 KST",
     "sourceI18nStatus": "complete (th/en) — ko originals preserved"
   },
@@ -6552,13 +6551,6 @@
     "warnings": [],
     "sourceI18n": {
       "totalSources": 61,
-      "internalSourcesRemoved": 4,
-      "removedInternalIds": [
-        "S30-62",
-        "S30-63",
-        "S30-64",
-        "S30-65"
-      ],
       "labelThEn": 61,
       "checkedAtKstThEn": 61,
       "verifiedThEn": 61,
@@ -6603,7 +6595,7 @@
       "th": "ตรวจสอบ ",
       "en": "Checked "
     },
-    "internalSources": "공개 sources[] 에 internal 항목은 없다(내부 연구 메모 4건 삭제). 렌더러에서도 type/scope == 'internal' 이거나 url 이 http(s)가 아니면 어느 언어에서도 제외한다.",
+    "internalSources": "공개 sources[] 에 internal 항목은 없다. 렌더러에서도 type/scope == 'internal' 이거나 url 이 http(s)가 아니면 어느 언어에서도 제외한다.",
     "compatibilityNote": "머니페이지 2탄 소스에서 쓰는 verified_ko·verified_th·verified_en 명명과 같은 규칙이다. label_*·checkedAtKst_* 도 동일하게 _{lang} 접미사를 쓴다."
   }
 }

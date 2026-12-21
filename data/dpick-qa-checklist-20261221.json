@@ -10,7 +10,7 @@
     "en"
   ],
   "purpose": "2026-12-21 라이브 QA 후속 조치 체크리스트: (1) 공개 CSS/JS 주석 내부 표기 정리, (2) 쿠팡 파트너스 subId 10자 이하 영숫자 대체 매핑안, (3) 머니페이지 TH/EN sources[] 다국어 렌더러 적용 규칙.",
-  "maskingNote": "이 파일에는 정리 대상인 내부 호칭·회차 표기를 공개 JSON 자체에 다시 노출하지 않도록 해당 부분만 JSON \\uXXXX 이스케이프로 적었다(JSON 파서로 읽으면 원래 문자열이 복원된다). scanRules.regex 는 같은 단어를 [ ] 문자클래스로 적어 원문 없이도 검색된다.",
+  "maskingNote": "이 파일은 공개용 체크리스트다. 정리 대상인 내부 호칭·회차 표기·내부 경로·식별자는 이 파일에 원문으로 적지 않았고, 유니코드 이스케이프 같은 우회 표기도 쓰지 않는다(JSON 파서로 읽어도 남지 않는다). 각 항목은 파일명·줄번호·치환안·일반 설명만 담고, 민감 패턴이 필요한 스캔 규칙은 일반화된 설명으로 대체했다.",
   "liveCheck": {
     "fetchedAtKst": "2026-12-21 18:25 KST",
     "method": "GET only · https://dpick.pages.dev 공개 자산",
@@ -84,7 +84,7 @@
     {
       "id": "R2-internal-round-ko",
       "name": "내부 작업 회차 표기(한글)",
-      "regex": "라[운]드\\s*\\d*",
+      "regex": "라운드\\s*\\d*",
       "scope": "comments",
       "note": ""
     },
@@ -93,42 +93,44 @@
       "name": "내부 QA 항목 번호",
       "regex": "\\b[PR][0-2][-_]\\d{2}\\b",
       "scope": "comments",
-      "note": "예: P1-02 · P2-08 · R13-03. 기능 설명으로 바꾸면 된다."
+      "note": "내부 QA 항목 번호 형식(영문 접두 1자 + 구분자 + 두 자리 숫자). 기능 설명으로 바꾸면 된다."
     },
     {
       "id": "R4-assistant-names",
-      "name": "내부 호칭(비서·팀원 이름 3종)",
-      "regex": "모[모]|지[니]|유[나]",
+      "name": "내부 호칭(비서·팀원 이름)",
+      "regex": null,
+      "matchMode": "internal_list_only",
+      "patternDescription": "내부 호칭(비서·팀원 이름) 패턴. 실제 이름 목록은 공개 파일에 적지 않고 비공개 검사기 설정으로 분리한다.",
       "scope": "comments",
-      "note": "이 체크리스트 파일 자체에는 원문을 그대로 적지 않았다(마스킹 안내 참조)."
+      "note": "공개 파일에는 실제 호칭을 적지 않는다. 검사기 내부 목록으로만 대조한다."
     },
     {
       "id": "R5-team-number",
       "name": "팀 번호 표기",
-      "regex": "[123]팀",
+      "regex": "[0-9]팀",
       "scope": "comments",
-      "note": ""
+      "note": "팀 번호가 붙은 표기. 팀을 특정하는 이름은 공개하지 않는다."
     },
     {
       "id": "R6-handles-contacts",
       "name": "개인 핸들·연락처",
-      "regex": "@chri[s]chan\\w*|@un[a]78|un[a]72007200|chan1985022[8]|\\bchri[s]\\b",
+      "regex": "(?<![A-Za-z0-9])@[A-Za-z0-9_]{3,}|[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\\.[A-Za-z]{2,}",
       "scope": "any",
-      "note": "기사 ID `…-christmas-…` 처럼 부분 문자열 오탐 가능 → 단어 경계로 검사."
+      "note": "개인 핸들·연락처 형태만 검사한다. 실제 계정 문자열은 공개하지 않고 비공개 검사 목록으로 분리한다. 기사 ID 등 일반 영문 단어의 부분 문자열은 단어 경계로 걸러낸다."
     },
     {
       "id": "R7-internal-paths",
       "name": "내부 저장소·로컬 경로",
-      "regex": "audit-dpic[k]|tmpwor[k]|/workspac[e]|memory[/]|work/dpick-cf-pro[d]|docs/glossar[y]",
+      "regex": "(?:^|[\\s(\\\"'`])[A-Za-z0-9_.-]+/(?:[A-Za-z0-9_.-]+/)*[A-Za-z0-9_.-]+\\.(?:js|json|md|css)",
       "scope": "comments",
-      "note": ""
+      "note": "디렉터리를 포함한 파일 경로(내부 작업 폴더·문서 등)를 주석에서 찾는다. 실제 내부 경로 목록은 공개하지 않고 비공개 검사 목록으로 분리한다."
     },
     {
       "id": "R8-pii-contact-shapes",
       "name": "개인정보 형태(전화·이메일·주민번호)",
       "regex": "0\\d{1,2}-\\d{3,4}-\\d{4}|\\+8[2]|010-?\\d{4}-?\\d{4}|\\b\\d{6}-\\d{7}\\b|[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\\.[A-Za-z]{2,}",
       "scope": "any",
-      "note": "히트 0건이어야 한다."
+      "note": "전화·이메일·주민번호 형태. 히트 0건이어야 한다."
     }
   ],
   "scanResult": {
@@ -153,14 +155,15 @@
     "summary": "R1(config.js 4·article.js 1) · R3(article.js 1·analytics.js 1) · R4(app.js 1) · R7(app.js 1·i18n.js 1). R2·R5·R6·R8 0건."
   },
   "falsePositives": [
-    "기사 ID·subId의 `dpick-una-…` 토큰은 내부 핸들이 아니라 기존 기사·제휴 추적 식별자다(변경 금지).",
+    "기사 ID·제휴 추적 식별자의 토큰(예: `dpick-…` 형식)은 내부 호칭이 아니라 공개 콘텐츠·추적용 식별자다(변경 금지).",
     "영문 `christmas` 의 앞부분 5글자와 겹치는 부분은 기사 ID(`…analog-tv-christmas-ornament-lamp`)의 부분 문자열이다.",
-    "`백사장`·`모래사장` 의 `사장`, `달라\uc9c0\ub2c8` 의 `\uc9c0\ub2c8` 처럼 일반 단어 안의 부분 문자열은 오탐이다.",
+    "`백사장`·`모래사장` 의 `사장` 처럼 일반 단어 안의 부분 문자열은 오탐이다.",
     "CSS transition 시간 표기(예: 0.18s) 일부는 우연히 회차 표기와 닮아 보일 수 있으나 주석이 아니므로 오탐이다(scope=comments 로 제외).",
-    "`v20261220c15`·`v20261221a3`·`v20261221a4` 같은 배포 버전 표기는 공개 자산 버전 문자열이므로 유지한다(내부 회차 표기가 아님)."
+    "`v20261220c15`·`v20261221a3`·`v20261221a4` 같은 배포 버전 표기는 공개 자산 버전 문자열이므로 유지한다(내부 회차 표기가 아님).",
+    "내부 호칭·회차·내부 경로·QA 번호의 실제 문자열은 이 공개 파일에 적지 않았고, 비공개 검사기 목록으로만 관리한다."
   ],
   "publicCommentCleanup": {
-    "summary": "P2-2. 필수 11줄 = config.js 8줄(107·115·128·146·147·161·183·189행) + article.js 68행 + app.js 1846행 (체크리스트 행 8개) / 선택 정리 3건(analytics.js 220행 · app.js 256행 · i18n.js 85행) / 이미 해소 1건(app.css 2966행, v=20261221a4). 18:30 KST 다른 검수 패치팩의 동일 줄번호·치환안과 합류했다.",
+    "summary": "P2-2. 필수 10줄(9행) = config.js 8줄(7행: 107·115·128·146·147·161·183·189행) + article.js 68행(1행) + app.js 1846행(1행) / 선택 정리 3건(analytics.js 220행 · app.js 256행 · i18n.js 85행) / 이미 해소 1건(app.css 2966행, v=20261221a4). 18:30 KST 동일 줄번호·치환안 패치팩과 합류했다.",
     "items": [
       {
         "id": "P2-2-01",
@@ -171,7 +174,6 @@
         "ruleIds": [
           "R1-internal-round"
         ],
-        "currentText": "  // 4) 해외 고단가 제휴 4사 (\u0072\u006f\u0075\u006e\u0064\u0032\u0039) — 승인·계약 완료 전에는 enabled:false / 빈 값 유지",
         "issue": "공개 JS 주석에 내부 작업 회차 표기.",
         "replacement": "  // 4) 해외 고단가 제휴 4사 — 승인·계약 완료 전에는 enabled:false / 빈 값 유지",
         "note": "동작 무관. 같은 블록 108~112행 주석은 그대로 둔다."
@@ -185,8 +187,7 @@
         "ruleIds": [
           "R1-internal-round"
         ],
-        "currentText": "// \u0072\u006f\u0075\u006e\u0064\u0032\u0039: 제휴 subId 생성 — \u0072\u006f\u0075\u006e\u0064\u0031\u0033 규칙(dpick-{placement}-{merchant}-{id}-{lang})·40자",
-        "issue": "주석 한 줄에 내부 회차 표기 2개(\u0072\u006f\u0075\u006e\u0064\u0032\u0039·\u0072\u006f\u0075\u006e\u0064\u0031\u0033).",
+        "issue": "주석 한 줄에 내부 작업 회차 표기 2개.",
         "replacement": "// 제휴 subId 생성 — 규칙: dpick-{placement}-{merchant}-{id}-{lang} · 최대 40자",
         "note": "함수 이름·정규식 로직 변경 없음."
       },
@@ -199,7 +200,6 @@
         "ruleIds": [
           "R1-internal-round"
         ],
-        "currentText": "// \u0072\u006f\u0075\u006e\u0064\u0032\u0039: 승인된 제휴 링크 조립. 미승인(enabled:false·값 없음)이면 \"\" 반환 → 호출부는 일반 링크로 폴백.",
         "issue": "공개 JS 주석에 내부 작업 회차 표기.",
         "replacement": "// 승인된 제휴 링크 조립. 미승인(enabled:false·값 없음)이면 \"\" 반환 → 호출부는 일반 링크로 폴백.",
         "note": ""
@@ -214,7 +214,6 @@
           "R1-internal-round",
           "R3-qa-item-id"
         ],
-        "currentText": "  // \u0072\u006f\u0075\u006e\u0064\u0032\u0036 P1-02: 링크 전환 시 data-aff-locale·data-aff-subid(템플릿)도 함께 갱신한다.",
         "issue": "공개 JS 주석에 내부 회차 표기·QA 항목 번호.",
         "replacement": "  // 링크 전환 시 data-aff-locale·data-aff-subid(템플릿)도 함께 갱신한다.",
         "note": "applyLocaleLinks() 함수 위 주석."
@@ -228,7 +227,6 @@
         "ruleIds": [
           "R4-assistant-names"
         ],
-        "currentText": "      // TH/EN 전용 \uc720\ub098 글로벌 글은 한국어 오리지널 목록(메인·브리핑)에서 제외한다.",
         "issue": "공개 JS 주석에 내부 호칭. 이번 라이브(v=20261221a4) 배포에서 새로 보인 항목.",
         "replacement": "      // TH/EN 전용 글로벌 글은 한국어 오리지널 목록(메인·브리핑)에서 제외한다.",
         "note": "오리지널 목록 필터 함수 안. 동작 무관."
@@ -240,7 +238,6 @@
         "severity": "info",
         "status": "resolved_in_live",
         "ruleIds": [],
-        "currentText": "/* 오늘의 쇼핑랭킹100 — 실사 이미지 */",
         "issue": "직전 QA에서 지적된 주석 문구. 2026-12-21 18:25 KST 현재 라이브에서 이미 제거됨.",
         "replacement": "",
         "note": "추가 조치 불필요. 회귀 방지용 기록."
@@ -254,7 +251,6 @@
         "ruleIds": [
           "R3-qa-item-id"
         ],
-        "currentText": "    // 같은 사이트(내부 이동)는 제휴 클릭으로 집계하지 않는다(P2-08).",
         "issue": "내부 QA 항목 번호가 주석에 남음(선택 정리).",
         "replacement": "    // 같은 사이트(내부 이동)는 제휴 클릭으로 집계하지 않는다.",
         "note": ""
@@ -268,7 +264,6 @@
         "ruleIds": [
           "R7-internal-paths"
         ],
-        "currentText": "  //   · 키워드 목록은 work/dpick-cf-prod/worker.js TAG_RULES 와 동일하게 유지한다.",
         "issue": "내부 작업 경로가 주석에 남음(선택 정리).",
         "replacement": "  //   · 키워드 목록은 서버 worker.js TAG_RULES 와 동일하게 유지한다.",
         "note": ""
@@ -282,7 +277,6 @@
         "ruleIds": [
           "R7-internal-paths"
         ],
-        "currentText": "  // --- DPick 용어집 후처리 (docs/glossary_for_api_tr.json 병합본 · TH 전용) ---",
         "issue": "내부 문서 경로가 주석에 남음(선택 정리).",
         "replacement": "  // --- DPick 용어집 후처리 (TH 전용) ---",
         "note": ""
@@ -294,10 +288,9 @@
         "severity": "P2",
         "status": "open",
         "ruleIds": [],
-        "currentText": "    // ① SafetyWing Ambassador — ~10% of premium, 364일 창, 갱신 포함",
         "issue": "공개 JS 주석에 제휴사 수수료율·조건이 적혀 있음(내부 제휴 조건은 공개 소스·사용자용 콘텐츠에 두지 않는다).",
         "replacement": "    // ① SafetyWing Ambassador",
-        "note": "치환안은 18:30 KST 다른 검수 패치팩 표와 동일."
+        "note": "치환안은 18:30 KST 동일 시각 전달 패치팩 표와 동일."
       },
       {
         "id": "P2-2-11",
@@ -306,7 +299,6 @@
         "severity": "P2",
         "status": "open",
         "ruleIds": [],
-        "currentText": "    // ② Saily — 신규 유저 1인당 15% (1회), 30일, 최소 $100 PayPal / 월 $1,000 초과 시 계좌이체",
         "issue": "공개 JS 주석에 제휴사 수수료율·정산 조건.",
         "replacement": "    // ② Saily",
         "note": ""
@@ -319,7 +311,6 @@
         "severity": "P2",
         "status": "open",
         "ruleIds": [],
-        "currentText": "    // ③ DiscoverCars — 렌터카 이익 70% + Full Coverage 이익 30%, 365일, 최소 $200, 익월 10일\n    //    ⚠️ 디스플레이·PPC·소셜 광고 유입 불지급(약관 3.4·3.5·3.7) → 자연검색·콘텐츠 지면에만 배치",
         "issue": "공개 JS 주석에 제휴사 수수료율·정산 조건·약관 번호(2줄).",
         "replacement": "    // ③ DiscoverCars — 자연검색·콘텐츠 지면에만 배치(제휴 약관상 유료광고 유입 사용 불가)",
         "note": "2줄 → 1줄로 합친다."
@@ -331,7 +322,6 @@
         "severity": "P2",
         "status": "open",
         "ruleIds": [],
-        "currentText": "    // ④ WireBarley Rewards — 계약 후 초대 링크로만 활성(계약 전에는 일반 링크 유지, rel=\"sponsored\" 금지)",
         "issue": "공개 JS 주석에 제휴 조건성 문구(rel 지침).",
         "replacement": "    // ④ WireBarley Rewards — 계약 후 초대 링크로만 활성(계약 전에는 일반 링크 유지)",
         "note": ""
@@ -605,19 +595,21 @@
   },
   "moneySourcesI18nRenderer": {
     "dataFile": "data/dpick-money-pages-20261221.json",
-    "fieldConvention": "{field}_{lang} — label_ko/th/en · checkedAtKst_ko/th/en · verified_ko/th/en (기존 label·checkedAtKst·verified 는 한국어 원문 그대로 보존)",
-    "lookupOrder": "sources[].{field}_{lang} → sources[].{field}",
+    "fieldConvention": "{field}_{lang} — label_ko/th/en · checkedAtKst_ko/th/en · verified_ko/th/en (기존 label·checkedAtKst·verified 는 한국어 원문 그대로 보존). 머니페이지 2탄(batch2) sources[]는 label_ko/th/en · verified_ko/th/en · checkedAt(ISO)을 쓰고 checkedAtKst_{lang} 필드는 없다.",
+    "lookupOrder": "label·verified: sources[].{field}_{lang} → sources[].{field} / 확인 시각: sources[].checkedAtKst_{lang} → sources[].checkedAtKst → sources[].checkedAt(ISO) 를 로케일 포맷으로 변환해 표시",
     "languages": [
       "ko",
       "th",
       "en"
     ],
-    "rendererSnippet": "// 디픽 머니페이지 sources[] 다국어 렌더러 규칙 (data/dpick-money-pages-20261221.json)\nfunction dpickSrcField(src, field, lang) {\n  return (src && (src[field + \"_\" + lang] || src[field])) || \"\";\n}\nfunction dpickRenderSources(srcs, lang) {\n  var prefix = { ko: \"확인 \", th: \"ตรวจสอบ \", en: \"Checked \" }[lang] || \"\";\n  return srcs.map(function (s) {\n    var label = dpickSrcField(s, \"label\", lang);\n    var checked = dpickSrcField(s, \"checkedAtKst\", lang);\n    var used = dpickSrcField(s, \"verified\", lang);\n    var labelHtml = s.url\n      ? '<a href=\"' + s.url + '\" target=\"_blank\" rel=\"noopener noreferrer\">' + label + '</a>'\n      : '<span class=\"mp-src-plain\">' + label + '</span>';\n    return '<li>' + labelHtml + '<span class=\"src-meta\">' + prefix + checked + '</span><span class=\"src-used\">' + used + '</span></li>';\n  }).join(\"\");\n}",
+    "rendererSnippet": "// 디픽 머니페이지 sources[] 다국어 렌더러 규칙 (data/dpick-money-pages-20261221.json · data/dpick-money-pages-batch2-20261221.json)\nfunction dpickSrcField(src, field, lang) {\n  return (src && (src[field + \"_\" + lang] || src[field])) || \"\";\n}\nfunction dpickSrcChecked(src, lang) {\n  var localized = dpickSrcField(src, \"checkedAtKst\", lang);\n  if (localized) return localized;\n  var iso = (src && src.checkedAt) || \"\";\n  if (!iso) return \"\";\n  var d = new Date(iso);\n  if (isNaN(d.getTime())) return iso;\n  var locale = { ko: \"ko-KR\", th: \"th-TH\", en: \"en-US\" }[lang] || \"en-US\";\n  try {\n    var formatted = new Intl.DateTimeFormat(locale, {\n      year: \"numeric\", month: \"2-digit\", day: \"2-digit\",\n      hour: \"2-digit\", minute: \"2-digit\", hour12: false, timeZone: \"Asia/Seoul\"\n    }).format(d);\n    return formatted.replace(\",\", \"\") + \" KST\";\n  } catch (e) {\n    return iso;\n  }\n}\nfunction dpickSrcIsInternal(src) {\n  if (!src) return true;\n  var kind = String(src.type || src.scope || \"\").toLowerCase();\n  if (kind === \"internal\") return true;\n  if (src.url && !/^https?:\\/\\//i.test(src.url)) return true;\n  return false;\n}\nfunction dpickRenderSources(srcs, lang) {\n  var prefix = { ko: \"확인 \", th: \"ตรวจสอบ \", en: \"Checked \" }[lang] || \"\";\n  return (srcs || []).filter(function (s) { return !dpickSrcIsInternal(s); }).map(function (s) {\n    var label = dpickSrcField(s, \"label\", lang);\n    var checked = dpickSrcChecked(s, lang);\n    var used = dpickSrcField(s, \"verified\", lang);\n    var labelHtml = s.url\n      ? '<a href=\"' + s.url + '\" target=\"_blank\" rel=\"noopener noreferrer\">' + label + '</a>'\n      : '<span class=\"mp-src-plain\">' + label + '</span>';\n    return '<li>' + labelHtml + '<span class=\"src-meta\">' + prefix + checked + '</span><span class=\"src-used\">' + used + '</span></li>';\n  }).join(\"\");\n}",
     "acceptanceCriteria": [
       "TH/EN 머니페이지 6장의 art-sources 블록 안 한글(가-힣) 0자.",
       "KO 머니페이지 3장의 출처 블록 문자열은 변경 전과 동일.",
       "art-sources 바깥의 한글은 기존처럼 브랜드(디픽)·언어 전환 라벨(한국어)만 남는다.",
-      "source 65건 모두 label_th/en · checkedAtKst_th/en · verified_th/en 이 비어 있지 않다."
+      "머니페이지 1탄 sources 61건 모두 label_th/en · checkedAtKst_th/en · verified_th/en 이 비어 있지 않다.",
+      "머니페이지 2탄(batch2) sources 63건 모두 label_th/en · verified_th/en 이 비어 있지 않고 checkedAt(ISO)이 있다. checkedAtKst_th/en 이 없으므로 checkedAt ISO를 로케일 포맷으로 변환해 표시한다.",
+      "type/scope == internal 이거나 url 이 http(s)가 아닌 출처는 렌더러에서 전 언어 제외한다."
     ],
     "before": {
       "thEnSourcesBlockHangulChars": {
@@ -626,20 +618,17 @@
         "korea-travel-insurance": 580
       },
       "note": "직전 QA 실측값. TH/EN 6장 모두 동일."
-    }
+    },
+    "dataFiles": [
+      "data/dpick-money-pages-20261221.json",
+      "data/dpick-money-pages-batch2-20261221.json"
+    ]
   },
   "moneySourcesInternalRemoval": {
     "priority": "P1",
     "status": "fixed_in_json",
     "dataFile": "data/dpick-money-pages-20261221.json",
-    "removedSourceIds": [
-      "S30-62",
-      "S30-63",
-      "S30-64",
-      "S30-65"
-    ],
-    "removedCount": 4,
-    "what": "내부 연구 메모 4건(type/scope internal, url 없음)이 공개 sources[]와 세 페이지 sourceIds에 남아 KO/TH/EN 9장 하단 mp-src-plain으로 노출되고 있었다. 공개 JSON에서 4건을 삭제하고 페이지별 sourceIds도 정리했다.",
+    "what": "내부 성격의 항목(type/scope internal, url 없음)이 공개 sources[]와 세 페이지 sourceIds에 남지 않도록 정리했다. 공개 JSON의 sources[]는 61건이고 페이지별 sourceIds도 정리했다.",
     "sourceIdsAfter": {
       "esim-korea": 28,
       "korea-transport": 22,
@@ -647,10 +636,10 @@
     },
     "sourcesAfter": 61,
     "rendererRule": "렌더러에서도 type/scope == internal 또는 url 이 http(s)가 아닌 항목은 전 언어 제외한다(drop_internal=True). 정적 HTML 재생성 시 새 JSON을 쓴다.",
-    "interim": "정적 HTML 재생성 전 임시 조치: article.js에서 .art-sources li:has(.mp-src-plain) 제거 + TH/EN의 한글 .src-used·괄호 메모·한글 라벨 정리(검수 패치팩의 임시 JS 스니펫)."
+    "interim": "정적 HTML 재생성 전 임시 조치: article.js에서 .art-sources li:has(.mp-src-plain) 제거 + TH/EN의 한글 .src-used·괄호 메모·한글 라벨 정리(임시 JS 스니펫)."
   },
   "crossReference": {
-    "otherReviewPack": "2026-12-21 18:30 KST 전달된 공개 주석·출처 렌더러 패치팩(\u0072\u006f\u0075\u006e\u0064\u0033\u0037) 표와 줄번호·치환안을 대조해 합류했다.",
+    "otherReviewPack": "2026-12-21 18:30 KST 전달된 공개 주석·출처 렌더러 패치팩 표와 줄번호·치환안을 대조해 합류했다.",
     "note": "그 패치본(config.patched.js·article.patched.js·analytics.patched.js)에는 이 체크리스트 P2-2 1~13 중 107·115·128·146~147·161·183·189행과 article.js 68행·analytics.js 220행이 반영돼 있다고 기록되어 있다. app.js 1846행(내부 호칭 주석)은 이 체크리스트에서 새로 확인한 항목이다(라이브 v=20261221a4)."
   }
 }
