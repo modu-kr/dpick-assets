@@ -6,9 +6,9 @@
  "generatedAtKst": "2026-12-21 01:05 KST",
  "asOfDate": "2026-12-21",
  "site": "https://dpick.pages.dev",
- "author": "una (@una78) 기획 · DPick 정리",
+ "author": "DPick",
  "source": [
-  "una (@una78) 비서 추가 과제 7번 — 한국 4계절 여행 패킹·필수품 쿠팡 연계 가이드 4편 기획·JSON 골격 (2026-12-21 00:48 KST)",
+  "한국 4계절 여행 패킹·필수품 쿠팡 연계 가이드 4편 기획·JSON 골격 (2026-12-21 00:48 KST)",
   "dpick-assets/data/dpick-coupang-20261220.json (쿠팡 파트너스 표기·링크·확정형 고지 규격)",
   "dpick-seo/probe/data_ranking100.json (쿠팡 파트너스 subId dpick-rank100 운용 규칙)"
  ],
@@ -19,7 +19,11 @@
   "summer",
   "autumn"
  ],
- "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+ "disclosure": {
+  "ko": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+  "th": "โพสต์นี้เป็นส่วนหนึ่งของโปรแกรม Coupang Partners และเราได้รับค่าคอมมิชชันเมื่อมีการซื้อผ่านลิงก์ของเรา",
+  "en": "This post is part of the Coupang Partners program, and we receive a commission when a purchase is made through our links."
+ },
  "disclosureStyle": "공정위 확정형 — \"제공받습니다\"로 단정한다. 조건부·가능성 표현은 쓰지 않는다.",
  "tracking": {
   "partner": "coupang",
@@ -42,7 +46,8 @@
   "images": "편당 2장(a=히어로, b=디테일). 16:9 1344×756 WebP, 자연광 실사 에디토리얼 톤. 텍스트·로고·브랜드명·워터마크 금지. 생성 전에는 status를 pending_generation으로 둔다.",
   "altStyle": "기사 제목 복붙 금지. 실제 이미지 묘사(무엇이·어디에·어떤 분위기) 15~80자, 마침표 없이. 3언어 모두 서로 다른 문장으로 쓴다.",
   "aiImageNotice": "본 이미지는 이해를 돕기 위한 참고용 연출 이미지입니다.",
-  "paths": "slug·path는 배포 전 계획값이다. 사이트 배포 시점에 라이브 경로와 맞춘다."
+  "paths": "slug·path는 배포 전 계획값이다. 사이트 배포 시점에 라이브 경로와 맞춘다.",
+  "disclosure": "disclosure는 ko·th·en 3언어 객체로 두고 확정형(\"제공받습니다\" / \"we receive\" / \"ได้รับ\")만 쓴다."
  },
  "nextSteps": [
   "추천 슬롯 18개에 실제 쿠팡 상품 pageKey·itemId를 채우고 verifiedAt을 기록한다(subId는 dpick-rank100 유지).",
@@ -105,7 +110,11 @@
     "보습",
     "쿠팡 추천"
    ],
-   "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+   "disclosure": {
+    "ko": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+    "th": "โพสต์นี้เป็นส่วนหนึ่งของโปรแกรม Coupang Partners และเราได้รับค่าคอมมิชชันเมื่อมีการซื้อผ่านลิงก์ของเรา",
+    "en": "This post is part of the Coupang Partners program, and we receive a commission when a purchase is made through our links."
+   },
    "recommendedItems": [
     {
      "slot": "winter-01",
@@ -330,7 +339,11 @@
     "피크닉",
     "쿠팡 추천"
    ],
-   "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+   "disclosure": {
+    "ko": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+    "th": "โพสต์นี้เป็นส่วนหนึ่งของโปรแกรม Coupang Partners และเราได้รับค่าคอมมิชชันเมื่อมีการซื้อผ่านลิงก์ของเรา",
+    "en": "This post is part of the Coupang Partners program, and we receive a commission when a purchase is made through our links."
+   },
    "recommendedItems": [
     {
      "slot": "spring-01",
@@ -526,7 +539,11 @@
     "선케어",
     "쿠팡 추천"
    ],
-   "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+   "disclosure": {
+    "ko": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+    "th": "โพสต์นี้เป็นส่วนหนึ่งของโปรแกรม Coupang Partners และเราได้รับค่าคอมมิชชันเมื่อมีการซื้อผ่านลิงก์ของเรา",
+    "en": "This post is part of the Coupang Partners program, and we receive a commission when a purchase is made through our links."
+   },
    "recommendedItems": [
     {
      "slot": "summer-01",
@@ -751,7 +768,11 @@
     "트레킹",
     "쿠팡 추천"
    ],
-   "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+   "disclosure": {
+    "ko": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+    "th": "โพสต์นี้เป็นส่วนหนึ่งของโปรแกรม Coupang Partners และเราได้รับค่าคอมมิชชันเมื่อมีการซื้อผ่านลิงก์ของเรา",
+    "en": "This post is part of the Coupang Partners program, and we receive a commission when a purchase is made through our links."
+   },
    "recommendedItems": [
     {
      "slot": "autumn-01",
