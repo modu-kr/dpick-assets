@@ -1,7 +1,7 @@
 {
   "schema": "dpick-qa-checklist/v1",
   "batch": "qa-checklist-20261221",
-  "generatedAtKst": "2026-12-21 18:33 KST",
+  "generatedAtKst": "2026-12-21 18:36 KST",
   "author": "DPick",
   "site": "https://dpick.pages.dev",
   "languages": [
@@ -160,7 +160,7 @@
     "`v20261220c15`·`v20261221a3`·`v20261221a4` 같은 배포 버전 표기는 공개 자산 버전 문자열이므로 유지한다(내부 회차 표기가 아님)."
   ],
   "publicCommentCleanup": {
-    "summary": "P2-2. 필수 5건(config.js 3 · article.js 1 · app.js 1) + 선택 정리 3건(analytics.js · app.js · i18n.js) + 권장 1건(config.js 제휴 조건 주석 5줄). app.css의 이전 지적 1건은 현 라이브에서 이미 해소.",
+    "summary": "P2-2. 필수 11줄 = config.js 8줄(107·115·128·146·147·161·183·189행) + article.js 68행 + app.js 1846행 (체크리스트 행 8개) / 선택 정리 3건(analytics.js 220행 · app.js 256행 · i18n.js 85행) / 이미 해소 1건(app.css 2966행, v=20261221a4). 18:30 KST 다른 검수 패치팩의 동일 줄번호·치환안과 합류했다.",
     "items": [
       {
         "id": "P2-2-01",
@@ -187,7 +187,7 @@
         ],
         "currentText": "// \u0072\u006f\u0075\u006e\u0064\u0032\u0039: 제휴 subId 생성 — \u0072\u006f\u0075\u006e\u0064\u0031\u0033 규칙(dpick-{placement}-{merchant}-{id}-{lang})·40자",
         "issue": "주석 한 줄에 내부 회차 표기 2개(\u0072\u006f\u0075\u006e\u0064\u0032\u0039·\u0072\u006f\u0075\u006e\u0064\u0031\u0033).",
-        "replacement": "// 제휴 subId 생성 — dpick-{placement}-{merchant}-{id}-{lang} 규칙·최대 40자",
+        "replacement": "// 제휴 subId 생성 — 규칙: dpick-{placement}-{merchant}-{id}-{lang} · 최대 40자",
         "note": "함수 이름·정규식 로직 변경 없음."
       },
       {
@@ -291,13 +291,50 @@
         "id": "P2-2-10",
         "file": "/assets/js/config.js",
         "line": 115,
-        "severity": "recommended",
+        "severity": "P2",
         "status": "open",
         "ruleIds": [],
         "currentText": "    // ① SafetyWing Ambassador — ~10% of premium, 364일 창, 갱신 포함",
-        "issue": "공개 JS 주석에 제휴사 수수료율·조건이 적혀 있음. 제휴 조건은 사용자용 콘텐츠·공개 소스에 두지 않는 것이 내부 기준과 맞다(같은 이유로 아래 128·146·147·161행도 함께 정리 권장).",
-        "replacement": "    // ① SafetyWing Ambassador — 승인·계약 완료 후 enabled:true로 전환",
-        "note": "같은 블록 주석 4곳: 128행(Saily 15%·30일·$100·$1,000), 146행(DiscoverCars 70%/30%·365일·$200·익월 10일), 147행(광고 유입 불지급 약관 번호), 161행(WireBarley 계약 후 활성). 수수료율·정산 조건은 내부 문서에만 둔다."
+        "issue": "공개 JS 주석에 제휴사 수수료율·조건이 적혀 있음(내부 제휴 조건은 공개 소스·사용자용 콘텐츠에 두지 않는다).",
+        "replacement": "    // ① SafetyWing Ambassador",
+        "note": "치환안은 18:30 KST 다른 검수 패치팩 표와 동일."
+      },
+      {
+        "id": "P2-2-11",
+        "file": "/assets/js/config.js",
+        "line": 128,
+        "severity": "P2",
+        "status": "open",
+        "ruleIds": [],
+        "currentText": "    // ② Saily — 신규 유저 1인당 15% (1회), 30일, 최소 $100 PayPal / 월 $1,000 초과 시 계좌이체",
+        "issue": "공개 JS 주석에 제휴사 수수료율·정산 조건.",
+        "replacement": "    // ② Saily",
+        "note": ""
+      },
+      {
+        "id": "P2-2-12",
+        "file": "/assets/js/config.js",
+        "line": 146,
+        "lineRange": "146-147",
+        "severity": "P2",
+        "status": "open",
+        "ruleIds": [],
+        "currentText": "    // ③ DiscoverCars — 렌터카 이익 70% + Full Coverage 이익 30%, 365일, 최소 $200, 익월 10일\n    //    ⚠️ 디스플레이·PPC·소셜 광고 유입 불지급(약관 3.4·3.5·3.7) → 자연검색·콘텐츠 지면에만 배치",
+        "issue": "공개 JS 주석에 제휴사 수수료율·정산 조건·약관 번호(2줄).",
+        "replacement": "    // ③ DiscoverCars — 자연검색·콘텐츠 지면에만 배치(제휴 약관상 유료광고 유입 사용 불가)",
+        "note": "2줄 → 1줄로 합친다."
+      },
+      {
+        "id": "P2-2-13",
+        "file": "/assets/js/config.js",
+        "line": 161,
+        "severity": "P2",
+        "status": "open",
+        "ruleIds": [],
+        "currentText": "    // ④ WireBarley Rewards — 계약 후 초대 링크로만 활성(계약 전에는 일반 링크 유지, rel=\"sponsored\" 금지)",
+        "issue": "공개 JS 주석에 제휴 조건성 문구(rel 지침).",
+        "replacement": "    // ④ WireBarley Rewards — 계약 후 초대 링크로만 활성(계약 전에는 일반 링크 유지)",
+        "note": ""
       }
     ]
   },
@@ -590,5 +627,30 @@
       },
       "note": "직전 QA 실측값. TH/EN 6장 모두 동일."
     }
+  },
+  "moneySourcesInternalRemoval": {
+    "priority": "P1",
+    "status": "fixed_in_json",
+    "dataFile": "data/dpick-money-pages-20261221.json",
+    "removedSourceIds": [
+      "S30-62",
+      "S30-63",
+      "S30-64",
+      "S30-65"
+    ],
+    "removedCount": 4,
+    "what": "내부 연구 메모 4건(type/scope internal, url 없음)이 공개 sources[]와 세 페이지 sourceIds에 남아 KO/TH/EN 9장 하단 mp-src-plain으로 노출되고 있었다. 공개 JSON에서 4건을 삭제하고 페이지별 sourceIds도 정리했다.",
+    "sourceIdsAfter": {
+      "esim-korea": 28,
+      "korea-transport": 22,
+      "korea-travel-insurance": 11
+    },
+    "sourcesAfter": 61,
+    "rendererRule": "렌더러에서도 type/scope == internal 또는 url 이 http(s)가 아닌 항목은 전 언어 제외한다(drop_internal=True). 정적 HTML 재생성 시 새 JSON을 쓴다.",
+    "interim": "정적 HTML 재생성 전 임시 조치: article.js에서 .art-sources li:has(.mp-src-plain) 제거 + TH/EN의 한글 .src-used·괄호 메모·한글 라벨 정리(검수 패치팩의 임시 JS 스니펫)."
+  },
+  "crossReference": {
+    "otherReviewPack": "2026-12-21 18:30 KST 전달된 공개 주석·출처 렌더러 패치팩(\u0072\u006f\u0075\u006e\u0064\u0033\u0037) 표와 줄번호·치환안을 대조해 합류했다.",
+    "note": "그 패치본(config.patched.js·article.patched.js·analytics.patched.js)에는 이 체크리스트 P2-2 1~13 중 107·115·128·146~147·161·183·189행과 article.js 68행·analytics.js 220행이 반영돼 있다고 기록되어 있다. app.js 1846행(내부 호칭 주석)은 이 체크리스트에서 새로 확인한 항목이다(라이브 v=20261221a4)."
   }
 }

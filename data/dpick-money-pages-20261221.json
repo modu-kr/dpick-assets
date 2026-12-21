@@ -3,8 +3,8 @@
     "title": "🌏 핵심 머니페이지 3종 배포용 JSON 패키지",
     "batch": "money-pages-20261221",
     "schemaVersion": "dpick-money-pages-v1",
-    "generatedAt": "2026-12-21T18:29:59+09:00",
-    "generatedAtKst": "2026-12-21 18:29 KST",
+    "generatedAt": "2026-12-21T18:35:45+09:00",
+    "generatedAtKst": "2026-12-21 18:35 KST",
     "checkedAtKst": "2026-12-21 13:40~13:55 KST",
     "site": "https://dpick.pages.dev",
     "languages": [
@@ -24,13 +24,14 @@
       "usdKrw": 1350,
       "note": "디픽 참고 환율(실시간 환율 아님). USD 가격은 공식 페이지 ?currency=USD 확인값."
     },
-    "sourceCount": 65,
+    "sourceCount": 61,
     "unverifiedCount": 30,
     "pages": 3,
     "staticHtmlPages": 9,
     "author": "DPick",
     "publisher": "DPick",
-    "sourceI18nUpdatedAtKst": "2026-12-21 18:29 KST",
+    "internalSourcesExcluded": 4,
+    "sourceI18nUpdatedAtKst": "2026-12-21 18:35 KST",
     "sourceI18nStatus": "complete (th/en) — ko originals preserved"
   },
   "globalRules": {
@@ -1854,11 +1855,7 @@
         "S30-25",
         "S30-26",
         "S30-27",
-        "S30-28",
-        "S30-62",
-        "S30-63",
-        "S30-64",
-        "S30-65"
+        "S30-28"
       ],
       "unverifiedIds": [
         "U30-01",
@@ -3417,11 +3414,7 @@
         "S30-47",
         "S30-48",
         "S30-49",
-        "S30-50",
-        "S30-62",
-        "S30-63",
-        "S30-64",
-        "S30-65"
+        "S30-50"
       ],
       "unverifiedIds": [
         "U30-09",
@@ -4823,11 +4816,7 @@
         "S30-58",
         "S30-59",
         "S30-60",
-        "S30-61",
-        "S30-62",
-        "S30-63",
-        "S30-64",
-        "S30-65"
+        "S30-61"
       ],
       "unverifiedIds": [
         "U30-19",
@@ -6288,78 +6277,6 @@
       "verified_ko": "여권번호로 가입하는 외국인 단기 관광객용 국내여행보험 출시 보도(현재 판매 여부 미확인)",
       "verified_th": "รายงานการเปิดตัวประกันเดินทางในประเทศสำหรับนักท่องเที่ยวต่างชาติระยะสั้น สมัครด้วยเลขหนังสือเดินทาง (ยังไม่ได้ยืนยันว่าจำหน่ายอยู่หรือไม่)",
       "verified_en": "Report on the launch of domestic travel insurance for short-term foreign tourists, enrolled with a passport number (current availability unverified)"
-    },
-    {
-      "id": "S30-62",
-      "scope": "internal",
-      "type": "internal",
-      "label": "eSIM·알뜰폰 비교 매트릭스",
-      "url": null,
-      "checkedAtKst": "2026-12-21 01:05 KST 작성",
-      "verified": "eSIM·공항 SIM·알뜰폰 가격·조건 원자료(2026-12-21 같은 날 재확인 후 사용)",
-      "label_ko": "eSIM·알뜰폰 비교 매트릭스",
-      "label_th": "ตารางเปรียบเทียบ eSIM·MVNO",
-      "label_en": "eSIM·MVNO comparison matrix",
-      "checkedAtKst_ko": "2026-12-21 01:05 KST 작성",
-      "checkedAtKst_th": "2026-12-21 01:05 KST (จัดทำ)",
-      "checkedAtKst_en": "2026-12-21 01:05 KST (created)",
-      "verified_ko": "eSIM·공항 SIM·알뜰폰 가격·조건 원자료(2026-12-21 같은 날 재확인 후 사용)",
-      "verified_th": "ข้อมูลต้นทางราคาและเงื่อนไข eSIM·ซิมสนามบิน·MVNO (ตรวจสอบซ้ำและใช้งานวันเดียวกัน 2026-12-21)",
-      "verified_en": "Source data for eSIM·airport SIM·MVNO prices and terms (re-checked and used the same day, 2026-12-21)"
-    },
-    {
-      "id": "S30-63",
-      "scope": "internal",
-      "type": "internal",
-      "label": "고단가 수익원 연구",
-      "url": null,
-      "checkedAtKst": "2026-12-21 00:50~00:58 KST 작성",
-      "verified": "머니페이지 TOP 5, 제휴 요율·쿠키·제약(DiscoverCars 유료광고 불지급, SafetyWing 10% recurring·364일·유료광고 금지, EKTA 20%·30일 등)",
-      "label_ko": "고단가 수익원 연구",
-      "label_th": "งานวิจัยแหล่งรายได้ RPM สูง",
-      "label_en": "High-RPM revenue source research",
-      "checkedAtKst_ko": "2026-12-21 00:50~00:58 KST 작성",
-      "checkedAtKst_th": "2026-12-21 00:50–00:58 KST (จัดทำ)",
-      "checkedAtKst_en": "2026-12-21 00:50–00:58 KST (created)",
-      "verified_ko": "머니페이지 TOP 5, 제휴 요율·쿠키·제약(DiscoverCars 유료광고 불지급, SafetyWing 10% recurring·364일·유료광고 금지, EKTA 20%·30일 등)",
-      "verified_th": "หน้า Money TOP 5 อัตราค่าคอมมิชชัน·คุกกี้·ข้อจำกัด (DiscoverCars ไม่จ่ายสำหรับโฆษณาแบบชำระเงิน SafetyWing 10% แบบต่ออายุ·364 วัน·ห้ามโฆษณาแบบชำระเงิน EKTA 20%·30 วัน ฯลฯ)",
-      "verified_en": "Money page TOP 5, affiliate rates·cookies·restrictions (DiscoverCars no payout for paid ads; SafetyWing 10% recurring·364 days·paid ads prohibited; EKTA 20%·30 days, etc.)"
-    },
-    {
-      "id": "S30-64",
-      "scope": "internal",
-      "type": "internal",
-      "label": "제휴 추적 매트릭스",
-      "url": null,
-      "checkedAtKst": "2026-12-21 00:05 KST 작성",
-      "verified": "subId 명명 규칙(dpick-{{placement}}-{{merchant}}-{{id}}-{{lang}}, 40자), Klook affiliate.klook.com/redirect 형식, Airalo tp.media 형식, Klook 로케일 맵",
-      "label_ko": "제휴 추적 매트릭스",
-      "label_th": "ตารางติดตามพันธมิตร",
-      "label_en": "Affiliate tracking matrix",
-      "checkedAtKst_ko": "2026-12-21 00:05 KST 작성",
-      "checkedAtKst_th": "2026-12-21 00:05 KST (จัดทำ)",
-      "checkedAtKst_en": "2026-12-21 00:05 KST (created)",
-      "verified_ko": "subId 명명 규칙(dpick-{{placement}}-{{merchant}}-{{id}}-{{lang}}, 40자), Klook affiliate.klook.com/redirect 형식, Airalo tp.media 형식, Klook 로케일 맵",
-      "verified_th": "กฎการตั้งชื่อ subId (dpick-{{placement}}-{{merchant}}-{{id}}-{{lang}}, 40 ตัวอักษร) รูปแบบ Klook affiliate.klook.com/redirect รูปแบบ Airalo tp.media แผนที่ภาษาของ Klook",
-      "verified_en": "subId naming rule (dpick-{{placement}}-{{merchant}}-{{id}}-{{lang}}, 40 chars), Klook affiliate.klook.com/redirect format, Airalo tp.media format, Klook locale map"
-    },
-    {
-      "id": "S30-65",
-      "scope": "internal",
-      "type": "internal",
-      "label": "다국어 SEO·hreflang·JSON-LD 스펙",
-      "url": null,
-      "checkedAtKst": "2026-12-21 00:05 KST 작성",
-      "verified": "언어별 경로(/th, /en), self-canonical+hreflang 4줄, Article+FAQPage JSON-LD 규칙, FAQ 화면 일치 원칙",
-      "label_ko": "다국어 SEO·hreflang·JSON-LD 스펙",
-      "label_th": "สเปก SEO หลายภาษา·hreflang·JSON-LD",
-      "label_en": "Multilingual SEO·hreflang·JSON-LD spec",
-      "checkedAtKst_ko": "2026-12-21 00:05 KST 작성",
-      "checkedAtKst_th": "2026-12-21 00:05 KST (จัดทำ)",
-      "checkedAtKst_en": "2026-12-21 00:05 KST (created)",
-      "verified_ko": "언어별 경로(/th, /en), self-canonical+hreflang 4줄, Article+FAQPage JSON-LD 규칙, FAQ 화면 일치 원칙",
-      "verified_th": "เส้นทางตามภาษา (/th, /en) self-canonical + hreflang 4 บรรทัด กฎ Article+FAQPage JSON-LD หลักการให้ FAQ ตรงกับหน้าเว็บ",
-      "verified_en": "Per-language paths (/th, /en), self-canonical + 4 hreflang lines, Article+FAQPage JSON-LD rules, FAQ must match the visible page"
     }
   ],
   "unverified": [
@@ -6634,12 +6551,20 @@
     "issues": [],
     "warnings": [],
     "sourceI18n": {
-      "totalSources": 65,
-      "labelThEn": 65,
-      "checkedAtKstThEn": 65,
-      "verifiedThEn": 65,
+      "totalSources": 61,
+      "internalSourcesRemoved": 4,
+      "removedInternalIds": [
+        "S30-62",
+        "S30-63",
+        "S30-64",
+        "S30-65"
+      ],
+      "labelThEn": 61,
+      "checkedAtKstThEn": 61,
+      "verifiedThEn": 61,
       "hangulInThEnFields": 0,
-      "thEnFieldsNonEmpty": true
+      "thEnFieldsNonEmpty": true,
+      "allSourcesHttpUrl": true
     }
   },
   "imageCommitSha": "c54331e8054e8b77671686ac5c70480445c8da14",
@@ -6678,7 +6603,7 @@
       "th": "ตรวจสอบ ",
       "en": "Checked "
     },
-    "internalSources": "type === 'internal'(url null) 항목도 같은 규칙으로 번역 필드를 제공한다. 링크 없이 텍스트로 렌더하는 현행 동작은 그대로다.",
+    "internalSources": "공개 sources[] 에 internal 항목은 없다(내부 연구 메모 4건 삭제). 렌더러에서도 type/scope == 'internal' 이거나 url 이 http(s)가 아니면 어느 언어에서도 제외한다.",
     "compatibilityNote": "머니페이지 2탄 소스에서 쓰는 verified_ko·verified_th·verified_en 명명과 같은 규칙이다. label_*·checkedAtKst_* 도 동일하게 _{lang} 접미사를 쓴다."
   }
 }

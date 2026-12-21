@@ -8,7 +8,7 @@
     "kind": "gov",
     "badge": "정부혜택",
     "pathSuggestion": "/gov/",
-    "routeNote": "파일럿 배치(1·2호)와 같은 스키마. 카테고리 추가·자동 발행은 1팀 담당 (KV PUT 0건). 아래 필드는 모두 이 JSON 안에 자체 포함되어 있습니다."
+    "routeNote": "파일럿 배치(1·2호)와 같은 스키마. 카테고리 추가·자동 발행은 배포 담당 (KV PUT 0건). 아래 필드는 모두 이 JSON 안에 자체 포함되어 있습니다."
   },
   "publishing": {
     "delivery": "JSON 1건 + 글당 16:9 WebP 이미지 2장(슬롯 2개)",
@@ -447,5 +447,6 @@
   "imageCommitSha": "b2d6d4c9d1a3c2c74d7a8897dc25aecec500255e",
   "cdnBasePinned": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@b2d6d4c9d1a3c2c74d7a8897dc25aecec500255e",
   "cdnBaseMain": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main",
-  "imagesGeneratedAtKst": "2026-12-21 13:49 KST"
+  "imagesGeneratedAtKst": "2026-12-21 13:49 KST",
+  "neutralizedAtKst": "2026-12-21 18:36 KST"
 }
