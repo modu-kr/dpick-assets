@@ -1,20 +1,20 @@
 {
   "schema": "dpick-assets-manifest/v1",
-  "version": "2026-12-23.1",
-  "generatedAtKst": "2026-12-22 17:27 KST",
+  "version": "2026-12-24.1",
+  "generatedAtKst": "2026-12-22 17:42 KST",
   "repository": "modu-kr/dpick-assets",
   "branch": "main",
-  "baseCommitBeforeManifest": "db81856b204d0a5a3375c360c393cd5a618d9ee5",
+  "baseCommitBeforeManifest": "d3f4b9ac7106cdcf3f9a8e8e245430a64b17681c",
   "cdnBasePinned": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@{commit_sha}/{path}",
   "cdnBaseMain": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/{path}",
   "rawBaseMain": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/{path}",
   "counts": {
-    "totalRemoteBlobsExcludingManifest": 323,
-    "dataInventoryItems": 70,
-    "dataJsonFiles": 69,
+    "totalRemoteBlobsExcludingManifest": 361,
+    "dataInventoryItems": 74,
+    "dataJsonFiles": 73,
     "dataOtherFiles": 1,
-    "assetInventoryItems": 252,
-    "assetMediaFiles": 251,
+    "assetInventoryItems": 286,
+    "assetMediaFiles": 285,
     "assetOtherFiles": 1,
     "note": "dataJsonFiles/assetMediaFiles는 실제 파일 수(JSON/WebP)이고, *InventoryItems는 README.md·.gitkeep을 포함한 인벤토리 항목 수다. dataInventory/assetInventorySummary는 data/manifest.json 자신을 제외한다."
   },
@@ -158,6 +158,12 @@
       "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/dpick-foreigner-faq-30-20261221.json"
     },
     {
+      "path": "data/dpick-gov-08-09.json",
+      "sizeBytes": 43781,
+      "gitBlobSha": "f10689d354188e63ed87d960ab8cabc731f46d6e",
+      "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/dpick-gov-08-09.json"
+    },
+    {
       "path": "data/dpick-gov-batch2-20261221.json",
       "sizeBytes": 45764,
       "gitBlobSha": "c08e7897f0a17b9467f4fe4b191cb8e8743b910f",
@@ -228,6 +234,12 @@
       "sizeBytes": 63853,
       "gitBlobSha": "dcb1eb5c0140151293836fda14987d541248d22a",
       "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/dpick-issues-20261223.json"
+    },
+    {
+      "path": "data/dpick-issues-20261224.json",
+      "sizeBytes": 69067,
+      "gitBlobSha": "6eea896620d40fc885d65f7b78fad12af2283f52",
+      "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/dpick-issues-20261224.json"
     },
     {
       "path": "data/dpick-kr-essentials-compare-20261221.json",
@@ -302,6 +314,12 @@
       "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/dpick-morning-20261223.json"
     },
     {
+      "path": "data/dpick-morning-20261224.json",
+      "sizeBytes": 12234,
+      "gitBlobSha": "7e3dd5a1cc1539f67428c3ea18701f5563eb8f35",
+      "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/dpick-morning-20261224.json"
+    },
+    {
       "path": "data/dpick-qa-checklist-20261221.json",
       "sizeBytes": 29447,
       "gitBlobSha": "4a0f0f26e8c30a3abbdc6ab88fa1e62d996106cc",
@@ -312,6 +330,12 @@
       "sizeBytes": 114363,
       "gitBlobSha": "6cbb0da6a9fa4dd8ddbaf2448ed113d6a8d0b663",
       "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/dpick-ranking100-review-template-20261221.json"
+    },
+    {
+      "path": "data/dpick-season-guides-2027.json",
+      "sizeBytes": 51662,
+      "gitBlobSha": "f3d02a9ea03398a808bec8cef7ae8096c1a65c51",
+      "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/dpick-season-guides-2027.json"
     },
     {
       "path": "data/dpick-seasons-packing-4-20261221.json",
@@ -441,8 +465,8 @@
     }
   ],
   "assetInventorySummary": {
-    "totalCount": 252,
-    "totalBytes": 27694990,
+    "totalCount": 286,
+    "totalBytes": 30040772,
     "paths": [
       "assets/2026-12-21/adpick2-01-1.webp",
       "assets/2026-12-21/adpick2-01-2.webp",
@@ -558,6 +582,10 @@
       "assets/img/dpick-finance-tips-20261220-04b.webp",
       "assets/img/dpick-finance-tips-20261220-05a.webp",
       "assets/img/dpick-finance-tips-20261220-05b.webp",
+      "assets/img/dpick-gov-20261229-08-youth-rent-2027-a.webp",
+      "assets/img/dpick-gov-20261229-08-youth-rent-2027-b.webp",
+      "assets/img/dpick-gov-20261230-09-livelihood-benefit-2027-a.webp",
+      "assets/img/dpick-gov-20261230-09-livelihood-benefit-2027-b.webp",
       "assets/img/dpick-iherb-20261220-01a.webp",
       "assets/img/dpick-iherb-20261220-01b.webp",
       "assets/img/dpick-iherb-20261220-02a.webp",
@@ -646,6 +674,26 @@
       "assets/img/dpick-issue-20261223-09-2.webp",
       "assets/img/dpick-issue-20261223-10-1.webp",
       "assets/img/dpick-issue-20261223-10-2.webp",
+      "assets/img/dpick-issue-20261224-01-1.webp",
+      "assets/img/dpick-issue-20261224-01-2.webp",
+      "assets/img/dpick-issue-20261224-02-1.webp",
+      "assets/img/dpick-issue-20261224-02-2.webp",
+      "assets/img/dpick-issue-20261224-03-1.webp",
+      "assets/img/dpick-issue-20261224-03-2.webp",
+      "assets/img/dpick-issue-20261224-04-1.webp",
+      "assets/img/dpick-issue-20261224-04-2.webp",
+      "assets/img/dpick-issue-20261224-05-1.webp",
+      "assets/img/dpick-issue-20261224-05-2.webp",
+      "assets/img/dpick-issue-20261224-06-1.webp",
+      "assets/img/dpick-issue-20261224-06-2.webp",
+      "assets/img/dpick-issue-20261224-07-1.webp",
+      "assets/img/dpick-issue-20261224-07-2.webp",
+      "assets/img/dpick-issue-20261224-08-1.webp",
+      "assets/img/dpick-issue-20261224-08-2.webp",
+      "assets/img/dpick-issue-20261224-09-1.webp",
+      "assets/img/dpick-issue-20261224-09-2.webp",
+      "assets/img/dpick-issue-20261224-10-1.webp",
+      "assets/img/dpick-issue-20261224-10-2.webp",
       "assets/img/dpick-original-20261220-morning-brief.webp",
       "assets/img/dpick-original-20261220-pickle-invite.webp",
       "assets/img/dpick-original-20261220-winter-car-care.webp",
@@ -656,8 +704,18 @@
       "assets/img/dpick-original-20261222-morning-briefing-2.webp",
       "assets/img/dpick-original-20261223-morning-briefing-1.webp",
       "assets/img/dpick-original-20261223-morning-briefing-2.webp",
+      "assets/img/dpick-original-20261224-morning-briefing-1.webp",
+      "assets/img/dpick-original-20261224-morning-briefing-2.webp",
       "assets/img/dpick-promo-square.webp",
       "assets/img/dpick-ranking100-hero.webp",
+      "assets/img/dpick-season-guide-2027-01-lunar-gift-set-1.webp",
+      "assets/img/dpick-season-guide-2027-01-lunar-gift-set-2.webp",
+      "assets/img/dpick-season-guide-2027-02-yearend-tax-checklist-1.webp",
+      "assets/img/dpick-season-guide-2027-02-yearend-tax-checklist-2.webp",
+      "assets/img/dpick-season-guide-2027-03-new-semester-laptop-tablet-1.webp",
+      "assets/img/dpick-season-guide-2027-03-new-semester-laptop-tablet-2.webp",
+      "assets/img/dpick-season-guide-2027-04-lunar-travel-winter-gear-1.webp",
+      "assets/img/dpick-season-guide-2027-04-lunar-travel-winter-gear-2.webp",
       "assets/img/dpick-shop-20261220-01.webp",
       "assets/img/dpick-shop-20261220-02.webp",
       "assets/img/dpick-shop-20261220-03.webp",
