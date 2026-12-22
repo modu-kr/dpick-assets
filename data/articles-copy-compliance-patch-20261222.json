@@ -115,5 +115,5 @@
       "beforeSummary": "사회적 증명 표현 삭제"
     }
   ],
-  "applyNote": "각 항목의 before 문자열을 after로 치환한다. 기사 페이지 HTML 제목·OG/JSON-LD도 articles.json에서 생성되는 경우 함께 반영한다."
+  "applyNote": "해당 id(articleTitlePatches) 또는 rank+id(rankingPointPatches) 항목의 기사 제목·point를 after로 치환한다. 기사 페이지 HTML 제목·OG/JSON-LD도 articles.json에서 생성되는 경우 함께 반영한다."
 }
