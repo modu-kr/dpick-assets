@@ -1,20 +1,20 @@
 {
   "schema": "dpick-assets-manifest/v1",
-  "version": "2026-12-22.6",
-  "generatedAtKst": "2026-12-22 13:41 KST",
+  "version": "2026-12-23.1",
+  "generatedAtKst": "2026-12-22 17:27 KST",
   "repository": "modu-kr/dpick-assets",
   "branch": "main",
-  "baseCommitBeforeManifest": "5c9958088da2aec42eb7c5dc42a8d2634fbdf576",
+  "baseCommitBeforeManifest": "db81856b204d0a5a3375c360c393cd5a618d9ee5",
   "cdnBasePinned": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@{commit_sha}/{path}",
   "cdnBaseMain": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/{path}",
   "rawBaseMain": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/{path}",
   "counts": {
-    "totalRemoteBlobsExcludingManifest": 299,
-    "dataInventoryItems": 68,
-    "dataJsonFiles": 67,
+    "totalRemoteBlobsExcludingManifest": 323,
+    "dataInventoryItems": 70,
+    "dataJsonFiles": 69,
     "dataOtherFiles": 1,
-    "assetInventoryItems": 230,
-    "assetMediaFiles": 229,
+    "assetInventoryItems": 252,
+    "assetMediaFiles": 251,
     "assetOtherFiles": 1,
     "note": "dataJsonFiles/assetMediaFiles는 실제 파일 수(JSON/WebP)이고, *InventoryItems는 README.md·.gitkeep을 포함한 인벤토리 항목 수다. dataInventory/assetInventorySummary는 data/manifest.json 자신을 제외한다."
   },
@@ -224,6 +224,12 @@
       "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/dpick-issues-20261222.json"
     },
     {
+      "path": "data/dpick-issues-20261223.json",
+      "sizeBytes": 63853,
+      "gitBlobSha": "dcb1eb5c0140151293836fda14987d541248d22a",
+      "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/dpick-issues-20261223.json"
+    },
+    {
       "path": "data/dpick-kr-essentials-compare-20261221.json",
       "sizeBytes": 143702,
       "gitBlobSha": "5cd3f66a57c9d28aa85ff10e2564e1aaae6ee98a",
@@ -288,6 +294,12 @@
       "sizeBytes": 18469,
       "gitBlobSha": "a013caeb5104ade12d46521d7cdaf2e82dff2157",
       "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/dpick-morning-20261222.json"
+    },
+    {
+      "path": "data/dpick-morning-20261223.json",
+      "sizeBytes": 20426,
+      "gitBlobSha": "32a95035908ccff5152285a711f830c57caad335",
+      "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/dpick-morning-20261223.json"
     },
     {
       "path": "data/dpick-qa-checklist-20261221.json",
@@ -429,8 +441,8 @@
     }
   ],
   "assetInventorySummary": {
-    "totalCount": 230,
-    "totalBytes": 25016952,
+    "totalCount": 252,
+    "totalBytes": 27694990,
     "paths": [
       "assets/2026-12-21/adpick2-01-1.webp",
       "assets/2026-12-21/adpick2-01-2.webp",
@@ -614,6 +626,26 @@
       "assets/img/dpick-issue-20261222-09-2.webp",
       "assets/img/dpick-issue-20261222-10-1.webp",
       "assets/img/dpick-issue-20261222-10-2.webp",
+      "assets/img/dpick-issue-20261223-01-1.webp",
+      "assets/img/dpick-issue-20261223-01-2.webp",
+      "assets/img/dpick-issue-20261223-02-1.webp",
+      "assets/img/dpick-issue-20261223-02-2.webp",
+      "assets/img/dpick-issue-20261223-03-1.webp",
+      "assets/img/dpick-issue-20261223-03-2.webp",
+      "assets/img/dpick-issue-20261223-04-1.webp",
+      "assets/img/dpick-issue-20261223-04-2.webp",
+      "assets/img/dpick-issue-20261223-05-1.webp",
+      "assets/img/dpick-issue-20261223-05-2.webp",
+      "assets/img/dpick-issue-20261223-06-1.webp",
+      "assets/img/dpick-issue-20261223-06-2.webp",
+      "assets/img/dpick-issue-20261223-07-1.webp",
+      "assets/img/dpick-issue-20261223-07-2.webp",
+      "assets/img/dpick-issue-20261223-08-1.webp",
+      "assets/img/dpick-issue-20261223-08-2.webp",
+      "assets/img/dpick-issue-20261223-09-1.webp",
+      "assets/img/dpick-issue-20261223-09-2.webp",
+      "assets/img/dpick-issue-20261223-10-1.webp",
+      "assets/img/dpick-issue-20261223-10-2.webp",
       "assets/img/dpick-original-20261220-morning-brief.webp",
       "assets/img/dpick-original-20261220-pickle-invite.webp",
       "assets/img/dpick-original-20261220-winter-car-care.webp",
@@ -622,6 +654,8 @@
       "assets/img/dpick-original-20261221-morning-briefing-2.webp",
       "assets/img/dpick-original-20261222-morning-briefing-1.webp",
       "assets/img/dpick-original-20261222-morning-briefing-2.webp",
+      "assets/img/dpick-original-20261223-morning-briefing-1.webp",
+      "assets/img/dpick-original-20261223-morning-briefing-2.webp",
       "assets/img/dpick-promo-square.webp",
       "assets/img/dpick-ranking100-hero.webp",
       "assets/img/dpick-shop-20261220-01.webp",
