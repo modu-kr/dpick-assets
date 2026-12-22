@@ -1,17 +1,17 @@
 {
   "schema": "dpick-assets-manifest/v1",
-  "version": "2026-12-24.1",
-  "generatedAtKst": "2026-12-22 17:42 KST",
+  "version": "2026-12-24.2",
+  "generatedAtKst": "2026-12-22 18:30 KST",
   "repository": "modu-kr/dpick-assets",
   "branch": "main",
-  "baseCommitBeforeManifest": "d3f4b9ac7106cdcf3f9a8e8e245430a64b17681c",
+  "baseCommitBeforeManifest": "178c18878be5cb1ddc772fd270c3a45265e6e815",
   "cdnBasePinned": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@{commit_sha}/{path}",
   "cdnBaseMain": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/{path}",
   "rawBaseMain": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/{path}",
   "counts": {
-    "totalRemoteBlobsExcludingManifest": 361,
-    "dataInventoryItems": 74,
-    "dataJsonFiles": 73,
+    "totalRemoteBlobsExcludingManifest": 362,
+    "dataInventoryItems": 75,
+    "dataJsonFiles": 74,
     "dataOtherFiles": 1,
     "assetInventoryItems": 286,
     "assetMediaFiles": 285,
@@ -54,6 +54,12 @@
       "sizeBytes": 23608,
       "gitBlobSha": "9b24150613a16a4d2ea32135f38274ed6cb85eba",
       "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/calc-foreigner-notes-patch.json"
+    },
+    {
+      "path": "data/coupang-fallback-pool.json",
+      "sizeBytes": 50784,
+      "gitBlobSha": "d485ee35ef3186b9c66c4512fe09bc5add63a7c6",
+      "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/coupang-fallback-pool.json"
     },
     {
       "path": "data/dpick-4banks-foreigner-account-20261221.json",
