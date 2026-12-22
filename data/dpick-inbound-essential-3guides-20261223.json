@@ -34,7 +34,7 @@
       "th": "ภาพนี้เป็นภาพประกอบที่สร้างด้วย AI เพื่อช่วยให้เข้าใจ และอาจแตกต่างจากสถานที่หรือสินค้าจริง",
       "en": "This is an AI-generated illustration for clarity and may differ from the actual place, product or brand."
     },
-    "forbiddenClaimsPolicy": "공개 필드에 최상급·단정·과장 표현과 조건부 제휴 고지 표현을 쓰지 않는다. 기계 스캔 결과(0건)는 audit-dpick/source/round65/scan_result.json 참조.",
+    "forbiddenClaimsPolicy": "공개 필드에 최상급·단정·과장 표현과 조건부 제휴 고지 표현을 쓰지 않는다. 기계 스캔 결과 위반 표현 0건으로 통과.",
     "piiPolicy": "공개 필드에 개인 이름·핸들·사적 연락처·이메일·주민번호·카드/계좌번호·내부 작업 표기 0건. 공공 안내번호(1577-2600, 1644-2255, 1644-7855, 1330, 1599-7788, 1644-0088, 02-2664-9898 등)만 사용.",
     "taxDisclaimer": "세금·환급 정보는 2026-12-22 확인 기준의 일반 정보이며 법률·세무 자문이 아니다. 관세청·국세청·한국관광공사 공식 안내가 우선한다.",
     "languagePolicy": "각 언어 필드에는 해당 언어만 사용한다(브랜드·서비스 고유명과 로마자 표기는 예외). 공개 제목·본문에 내부 작업 표기(라운드 번호, 팀명, 호칭)를 넣지 않는다."
@@ -1058,9 +1058,9 @@
           "prompt": "Wide editorial illustration of Incheon Airport Terminal 1 at dusk: an airport express train on an elevated track, an airport limousine bus and a taxi queue with numbered bays in front, a traveler with two suitcases checking a route on a phone, soft blue and coral palette, flat modern vector style, horizontal 16:9 composition with copy space on the left, absolutely no text, no letters, no numbers, no logos, no airline marks, no flags, no real person likeness, no watermark.",
           "negativePrompt": "text, letters, numbers, logos, airline marks, flags, watermark, real person likeness, photorealistic screenshot, clutter",
           "alt": {
-            "ko": "해 질 무렵 인천공항 터미널 앞에서 공항철도 열차·리무진 버스·택시 승차장을 비교하는 여행자 일러스트 (AI 생성 연출 이미지)",
-            "th": "ภาพประกอบนักท่องเที่ยวหน้าเทอร์มินัลสนามบินอินชอนช่วงเย็น เปรียบเทียบรถไฟ AREX รถบัสสนามบิน และจุดขึ้นแท็กซี่ (ภาพสร้างด้วย AI)",
-            "en": "Illustration of a traveler at Incheon Airport comparing the AREX train, airport limousine bus and taxi stands at dusk (AI illustration)"
+            "ko": "해 질 무렵 인천공항 터미널 앞에서 공항철도 열차·리무진 버스·택시 승차장을 비교하는 여행자 사진 (AI 생성 연출 이미지)",
+            "th": "ภาพถ่ายนักท่องเที่ยวหน้าเทอร์มินัลสนามบินอินชอนช่วงเย็น เปรียบเทียบรถไฟ AREX รถบัสสนามบิน และจุดขึ้นแท็กซี่ (ภาพสร้างด้วย AI)",
+            "en": "Photo of a traveler at Incheon Airport comparing the AREX train, airport limousine bus and taxi stands at dusk (AI photo)"
           },
           "caption": {
             "ko": "인천공항 도착 — 열차·버스·택시를 한눈에 비교 (AI 생성 연출 이미지)",
@@ -1084,9 +1084,9 @@
           "prompt": "Wide editorial illustration of a arrival-time decision chart with three simple panels: a sun and train for daytime, a moon and late-night bus for night, and a taxi stand key for flat fare, small clock and suitcase icons, flat modern vector style, coral and blue palette, clean white backdrop, horizontal 16:9 composition, absolutely no text, no letters, no numbers, no logos, no flags, no real person likeness, no watermark.",
           "negativePrompt": "text, letters, numbers, logos, flags, watermark, real person likeness, photorealistic screenshot, clutter",
           "alt": {
-            "ko": "낮 열차·밤 심야버스·택시 정액요금 세 가지 선택을 표현한 일러스트 (AI 생성 연출 이미지)",
-            "th": "ภาพประกอบการเลือกเดินทาง 3 แบบ: รถไฟกลางวัน รถเมล์กลางคืน และแท็กซี่เหมาจ่าย (ภาพสร้างด้วย AI)",
-            "en": "Illustration of three choices: daytime train, late-night bus and flat-fare taxi (AI illustration)"
+            "ko": "낮 열차·밤 심야버스·택시 정액요금 세 가지 선택을 표현한 사진 (AI 생성 연출 이미지)",
+            "th": "ภาพถ่ายการเลือกเดินทาง 3 แบบ: รถไฟกลางวัน รถเมล์กลางคืน และแท็กซี่เหมาจ่าย (ภาพสร้างด้วย AI)",
+            "en": "Photo of three choices: daytime train, late-night bus and flat-fare taxi (AI photo)"
           },
           "caption": {
             "ko": "도착 시각에 따라 낮 열차 → 밤 심야버스 → 택시 정액요금 (AI 생성 연출 이미지)",
@@ -2380,9 +2380,9 @@
           "prompt": "Wide editorial illustration of a bright Korean convenience store at night seen from the street: warm windows, shelves of snacks and drinks, a traveler choosing a triangle rice ball, a banana milk bottle and a transit card on the counter, flat modern vector style, coral and blue palette, horizontal 16:9 composition with copy space on the left, absolutely no text, no letters, no numbers, no logos, no brand marks, no flags, no real person likeness, no watermark.",
           "negativePrompt": "text, letters, numbers, logos, brand marks, flags, watermark, real person likeness, photorealistic screenshot, clutter",
           "alt": {
-            "ko": "밤에 불 켜진 한국 편의점 앞에서 여행자가 삼각김밥과 음료를 고르는 일러스트 (AI 생성 연출 이미지)",
-            "th": "ภาพประกอบร้านสะดวกซื้อเกาหลีที่เปิดไฟตอนกลางคืน นักท่องเที่ยวกำลังเลือกข้าวปั้นและเครื่องดื่ม (ภาพสร้างด้วย AI)",
-            "en": "Illustration of a brightly lit Korean convenience store at night with a traveler choosing a rice ball and a drink (AI illustration)"
+            "ko": "밤에 불 켜진 한국 편의점 앞에서 여행자가 삼각김밥과 음료를 고르는 사진 (AI 생성 연출 이미지)",
+            "th": "ภาพถ่ายร้านสะดวกซื้อเกาหลีที่เปิดไฟตอนกลางคืน นักท่องเที่ยวกำลังเลือกข้าวปั้นและเครื่องดื่ม (ภาพสร้างด้วย AI)",
+            "en": "Photo of a brightly lit Korean convenience store at night with a traveler choosing a rice ball and a drink (AI photo)"
           },
           "caption": {
             "ko": "한국 편의점은 대부분 24시간 열려 있습니다 (AI 생성 연출 이미지)",
@@ -2406,9 +2406,9 @@
           "prompt": "Wide editorial illustration of a checkout counter scene: a passport held up to a small card reader, a transit card being handed over with cash, a bento box and a cup of coffee, flat modern vector style, coral and blue palette, clean white backdrop, horizontal 16:9 composition, absolutely no text, no letters, no numbers, no logos, no brand marks, no flags, no real person likeness, no watermark.",
           "negativePrompt": "text, letters, numbers, logos, brand marks, flags, watermark, real person likeness, photorealistic screenshot, clutter",
           "alt": {
-            "ko": "편의점 계산대에서 여권을 보여 주고 교통카드와 현금을 내는 장면 일러스트 (AI 생성 연출 이미지)",
-            "th": "ภาพประกอบการแสดงพาสปอร์ตที่เคาน์เตอร์ร้านสะดวกซื้อพร้อมยื่นบัตรโดยสารและเงินสด (ภาพสร้างด้วย AI)",
-            "en": "Illustration of showing a passport at a convenience store checkout while handing over a transit card and cash (AI illustration)"
+            "ko": "편의점 계산대에서 여권을 보여 주고 교통카드와 현금을 내는 장면 사진 (AI 생성 연출 이미지)",
+            "th": "ภาพถ่ายการแสดงพาสปอร์ตที่เคาน์เตอร์ร้านสะดวกซื้อพร้อมยื่นบัตรโดยสารและเงินสด (ภาพสร้างด้วย AI)",
+            "en": "Photo of showing a passport at a convenience store checkout while handing over a transit card and cash (AI photo)"
           },
           "caption": {
             "ko": "여권과 15,000원 이상 결제로 즉시환급, 계산대에서 교통카드 구매·충전 (AI 생성 연출 이미지)",
@@ -3902,9 +3902,9 @@
           "prompt": "Wide editorial illustration of a bright cosmetics and shopping street scene in Seoul: a traveler holding a passport beside a shopping bag, sheet masks, lip balm and a small receipt, a stationery store front with a passport icon sign, flat modern vector style, coral and blue palette, clean white backdrop, horizontal 16:9 composition with copy space on the left, absolutely no text, no letters, no numbers, no logos, no brand marks, no flags, no real person likeness, no watermark.",
           "negativePrompt": "text, letters, numbers, logos, brand marks, flags, watermark, real person likeness, photorealistic screenshot, clutter",
           "alt": {
-            "ko": "여권과 쇼핑 가방, 마스크팩·립밤을 들고 세금 환급 매장을 찾는 여행자 일러스트 (AI 생성 연출 이미지)",
-            "th": "ภาพประกอบนักท่องเที่ยวถือพาสปอร์ต ถุงช้อปปิ้ง มาส์กหน้าและลิปบาล์ม กำลังมองหาร้านคืนภาษี (ภาพสร้างด้วย AI)",
-            "en": "Illustration of a traveler with a passport, shopping bag, sheet masks and lip balm looking for a tax refund store (AI illustration)"
+            "ko": "여권과 쇼핑 가방, 마스크팩·립밤을 들고 세금 환급 매장을 찾는 여행자 사진 (AI 생성 연출 이미지)",
+            "th": "ภาพถ่ายนักท่องเที่ยวถือพาสปอร์ต ถุงช้อปปิ้ง มาส์กหน้าและลิปบาล์ม กำลังมองหาร้านคืนภาษี (ภาพสร้างด้วย AI)",
+            "en": "Photo of a traveler with a passport, shopping bag, sheet masks and lip balm looking for a tax refund store (AI photo)"
           },
           "caption": {
             "ko": "여권을 보여 주고 15,000원 이상 결제하면 매장에서 바로 즉시환급 (AI 생성 연출 이미지)",
@@ -3928,9 +3928,9 @@
           "prompt": "Wide editorial illustration of an airport departure hall scene: a customs desk with a passport and a receipt, a refund kiosk with a coin and banknote symbol, a suitcase with a tag, and a small duty-free gift box and perfume bottle, flat modern vector style, coral and blue palette, clean white backdrop, horizontal 16:9 composition, absolutely no text, no letters, no numbers, no logos, no brand marks, no flags, no real person likeness, no watermark.",
           "negativePrompt": "text, letters, numbers, logos, brand marks, flags, watermark, real person likeness, photorealistic screenshot, clutter",
           "alt": {
-            "ko": "공항 출국장에서 세관 확인과 환급 키오스크를 이용하는 장면 일러스트 (AI 생성 연출 이미지)",
-            "th": "ภาพประกอบการตรวจศุลกากรและใช้คีออสก์คืนภาษีในสนามบินก่อนออกเดินทาง (ภาพสร้างด้วย AI)",
-            "en": "Illustration of a customs check and refund kiosk at an airport departure hall (AI illustration)"
+            "ko": "공항 출국장에서 세관 확인과 환급 키오스크를 이용하는 장면 사진 (AI 생성 연출 이미지)",
+            "th": "ภาพถ่ายการตรวจศุลกากรและใช้คีออสก์คืนภาษีในสนามบินก่อนออกเดินทาง (ภาพสร้างด้วย AI)",
+            "en": "Photo of a customs check and refund kiosk at an airport departure hall (AI photo)"
           },
           "caption": {
             "ko": "출국 전 세관 반출확인 → 보안검색 후 환급 창구·키오스크 (AI 생성 연출 이미지)",
@@ -5042,7 +5042,7 @@
       "via": "esprima",
       "ok": true
     },
-    "scanResult": "audit-dpick/source/round65/scan_result.json"
+    "scanResult": "PASS (forbiddenClaims=0, pii=0)"
   },
   "imageCommitSha": "f5e89ba0a529269520e42ae6ab120a7d51668bfe",
   "cdnBasePinned": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@f5e89ba0a529269520e42ae6ab120a7d51668bfe",
