@@ -169,8 +169,8 @@
    "status": "official_only"
   }
  ],
- "round20Alignment": {
-  "source": "디픽 내부 실측 자료(2026-12-21, eSIM·선불유심 비교)",
+ "referenceCheck": {
+  "source": "디픽 실측 비교 자료(2026-12-21, eSIM·선불유심 비교)",
   "checkedAt": "2026-12-21 00:48~01:05 KST",
   "aligned": [
    "환율 1 USD = 1,350 KRW(디픽 참고 환율) 동일 적용",
@@ -334,8 +334,8 @@
     "en": "For 1–10 days of data only, Airalo 5GB/7 days (US$10) or Ubigi 10GB/7 days (US$12) is 40–60% cheaper than the carriers' ₩35,000 week. Need a Korean 010 number and calls/texts? SKT LTE palace pass (from ₩12,000/2 days) or KT Data & Voice (₩23,500/3 days, ~60 min). Once you have an ARC for a long stay, MVNO plans start at ₩7,500/month.",
     "th": "ถ้าต้องการแค่เน็ต 1–10 วัน Airalo 5GB/7 วัน (10 ดอลลาร์) หรือ Ubigi 10GB/7 วัน (12 ดอลลาร์) ถูกกว่าแพ็ก 7 วันของ 3 ค่าย (35,000 วอน) 40–60% ถ้าต้องการเบอร์ 010 โทร/ข้อความ เลือก SKT LTE Palace (เริ่ม 12,000 วอน/2 วัน) หรือ KT Data & Voice (23,500 วอน/3 วัน ~60 นาที) ถ้าพักยาวหลังได้ ARC แพ็ก MVNO เริ่ม 7,500 วอน/เดือน"
    },
-   "round20CrossReference": {
-    "source": "디픽 내부 실측 자료(2026-12-21, eSIM·선불유심 비교)",
+   "crossReference": {
+    "source": "디픽 실측 비교 자료(2026-12-21, eSIM·선불유심 비교)",
     "fxAligned": "1 USD = 1,350 KRW (디픽 참고 환율) — 디픽 기존 실측과 동일",
     "affiliate": "제휴 확인은 Airalo(campaign_id=541)뿐 — Airalo만 rel=\"sponsored\" + subId. Ubigi·SKT·KT·LG U+·KT 웰컴_선불은 data-outbound 직링크",
     "plannedGuide": "/guides/korea-sim — 이 비교표는 여행 필수품 페이지용 별도 subId 슬롯 사용"

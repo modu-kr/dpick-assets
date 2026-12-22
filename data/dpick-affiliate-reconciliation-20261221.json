@@ -1492,7 +1492,7 @@
   ],
   "monthlyCloseRunbook": {
     "timezone": "Asia/Seoul (KST) 기준 월간 결산. 파트너 리포트 시각대가 다르면 raw_tz에 원본을 남기고 KST로 변환한다.",
-    "directoryLayout": "/tmpwork/recon/YYYY-MM/{partner}/raw_{exportName}_{downloadedAtKst}.{csv|xlsx} + normalized_{partner}_YYYY-MM.csv + sha256sums.txt + reconciliation_report.md",
+    "directoryLayout": "recon/YYYY-MM/{partner}/raw_{exportName}_{downloadedAtKst}.{csv|xlsx} + normalized_{partner}_YYYY-MM.csv + sha256sums.txt + reconciliation_report.md",
     "steps": [
       {
         "step": 1,

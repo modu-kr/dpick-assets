@@ -1,0 +1,119 @@
+{
+  "schema": "dpick-patch/copy-compliance-v1",
+  "generatedAtKst": "2026-12-22 13:05 KST",
+  "source": {
+    "articles": "https://dpick.pages.dev/data/articles.json",
+    "ranking100": "https://dpick.pages.dev/data/ranking100.json"
+  },
+  "sourceSnapshotKst": {
+    "articles": "2026-12-21 13:55 KST",
+    "ranking100": "2026-12-22 08:31 KST"
+  },
+  "scope": "라이브 articles.json·ranking100.json 문구 보완: 상쾌환·iHerb Gold C 기사 제목 2건(효능·사회적 증명 표현 제거) + ranking100 point 15건(사회적 증명 표현 삭제 14건, 효능 단정 문구 교체 1건)",
+  "policy": "제품명·용량·할인율·가격·리뷰 수 등 확인 가능한 사실 중심으로 표기하고, 효능 단정·사회적 증명 표현은 쓰지 않는다.",
+  "articleTitlePatches": [
+    {
+      "id": "dpick-shop-20261220-01-happyhwan",
+      "after": "상쾌환 숙취해소제 30g 52% 할인 (11,900원) — 정가 24,900원·리뷰 18,389개",
+      "beforeSummary": "현재 라이브 제목(효능 단정·사회적 증명 표현 포함) — 아래 id로 대조"
+    },
+    {
+      "id": "dpick-shop-20261220-11-iherb-goldc",
+      "after": "아이허브 Gold C 비타민C 1,000mg 240정, 17,920원 — 리뷰 39만여 개·1정당 75원꼴",
+      "beforeSummary": "현재 라이브 제목(효능 단정·사회적 증명 표현 포함) — 아래 id로 대조"
+    }
+  ],
+  "rankingPointPatches": [
+    {
+      "rank": 2,
+      "id": "coupang-5966115058",
+      "after": "52% 할인 11,900원 — 상쾌환 숙취해소제 30g, 리뷰 1.8만 개 스테디셀러",
+      "beforeSummary": "효능 단정 문구 교체"
+    },
+    {
+      "rank": 22,
+      "id": "iherb-64009",
+      "after": "22% 할인가 25,037원 — 리뷰 17.5만 개 스테디셀러",
+      "beforeSummary": "사회적 증명 표현 삭제"
+    },
+    {
+      "rank": 27,
+      "id": "iherb-16567",
+      "after": "15% 할인가 23,975원 — 리뷰 22.4만 개 스테디셀러",
+      "beforeSummary": "사회적 증명 표현 삭제"
+    },
+    {
+      "rank": 35,
+      "id": "coupang-7851718089",
+      "after": "31,760원 — 리뷰 8.4만 개 스테디셀러",
+      "beforeSummary": "사회적 증명 표현 삭제"
+    },
+    {
+      "rank": 37,
+      "id": "coupang-9192487666",
+      "after": "35,780원 — 리뷰 5.9만 개 스테디셀러",
+      "beforeSummary": "사회적 증명 표현 삭제"
+    },
+    {
+      "rank": 38,
+      "id": "emart-1000043901189",
+      "after": "1,980원 — 리뷰 82.1만 개 스테디셀러",
+      "beforeSummary": "사회적 증명 표현 삭제"
+    },
+    {
+      "rank": 40,
+      "id": "emart-0000008333648",
+      "after": "4,150원 — 리뷰 55.1만 개 스테디셀러",
+      "beforeSummary": "사회적 증명 표현 삭제"
+    },
+    {
+      "rank": 42,
+      "id": "emart-1000007545408",
+      "after": "2,480원 — 리뷰 49.5만 개 스테디셀러",
+      "beforeSummary": "사회적 증명 표현 삭제"
+    },
+    {
+      "rank": 43,
+      "id": "emart-1000040538045",
+      "after": "3,480원 — 리뷰 40.7만 개 스테디셀러",
+      "beforeSummary": "사회적 증명 표현 삭제"
+    },
+    {
+      "rank": 46,
+      "id": "emart-1000277628967",
+      "after": "1,890원 — 리뷰 34.9만 개 스테디셀러",
+      "beforeSummary": "사회적 증명 표현 삭제"
+    },
+    {
+      "rank": 47,
+      "id": "emart-1000051612209",
+      "after": "980원 — 리뷰 29.1만 개 스테디셀러",
+      "beforeSummary": "사회적 증명 표현 삭제"
+    },
+    {
+      "rank": 48,
+      "id": "emart-1000262703594",
+      "after": "1,280원 — 리뷰 21.7만 개 스테디셀러",
+      "beforeSummary": "사회적 증명 표현 삭제"
+    },
+    {
+      "rank": 52,
+      "id": "iherb-82852",
+      "after": "16,521원 — 리뷰 8.3만 개 스테디셀러",
+      "beforeSummary": "사회적 증명 표현 삭제"
+    },
+    {
+      "rank": 53,
+      "id": "iherb-90185",
+      "after": "42,449원 — 리뷰 8.1만 개 스테디셀러",
+      "beforeSummary": "사회적 증명 표현 삭제"
+    },
+    {
+      "rank": 55,
+      "id": "iherb-13870",
+      "after": "33,626원 — 리뷰 6.6만 개 스테디셀러",
+      "beforeSummary": "사회적 증명 표현 삭제"
+    }
+  ],
+  "applyNote": "각 항목의 before 문자열을 after로 치환한다. 기사 페이지 HTML 제목·OG/JSON-LD도 articles.json에서 생성되는 경우 함께 반영한다."
+}
