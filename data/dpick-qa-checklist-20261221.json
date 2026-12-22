@@ -3,7 +3,7 @@
   "batch": "qa-checklist-20261221",
   "generatedAtKst": "2026-12-21 18:36 KST",
   "author": "DPick",
-  "site": "https://dpick.pages.dev",
+  "site": "https://dpick.net",
   "languages": [
     "ko",
     "th",
@@ -13,60 +13,60 @@
   "maskingNote": "이 파일은 공개용 체크리스트다. 정리 대상인 내부 호칭·회차 표기·내부 경로·식별자는 이 파일에 원문으로 적지 않았고, 유니코드 이스케이프 같은 우회 표기도 쓰지 않는다(JSON 파서로 읽어도 남지 않는다). 각 항목은 파일명·줄번호·치환안·일반 설명만 담고, 민감 패턴이 필요한 스캔 규칙은 일반화된 설명으로 대체했다.",
   "liveCheck": {
     "fetchedAtKst": "2026-12-21 18:25 KST",
-    "method": "GET only · https://dpick.pages.dev 공개 자산",
+    "method": "GET only · https://dpick.net 공개 자산",
     "homeVersionQuery": "v=20261221a4",
     "moneyPagesVersionQuery": "v=20261221a3",
     "files": {
       "analytics.js": {
-        "url": "https://dpick.pages.dev/assets/js/analytics.js",
+        "url": "https://dpick.net/assets/js/analytics.js",
         "bytes": 13993,
         "sha256_16": "32306b562f98217b",
         "lines": 335
       },
       "app.css": {
-        "url": "https://dpick.pages.dev/assets/css/app.css",
+        "url": "https://dpick.net/assets/css/app.css",
         "bytes": 201937,
         "sha256_16": "e5cd19ad9def84a8",
         "lines": 3255
       },
       "app.js": {
-        "url": "https://dpick.pages.dev/assets/js/app.js",
+        "url": "https://dpick.net/assets/js/app.js",
         "bytes": 184660,
         "sha256_16": "a2cd39622699631b",
         "lines": 3449
       },
       "article.js": {
-        "url": "https://dpick.pages.dev/assets/js/article.js",
+        "url": "https://dpick.net/assets/js/article.js",
         "bytes": 7646,
         "sha256_16": "47a43a618f02f920",
         "lines": 182
       },
       "calculators.js": {
-        "url": "https://dpick.pages.dev/assets/js/calculators.js",
+        "url": "https://dpick.net/assets/js/calculators.js",
         "bytes": 86025,
         "sha256_16": "2e654bc587860dac",
         "lines": 1040
       },
       "config.js": {
-        "url": "https://dpick.pages.dev/assets/js/config.js",
+        "url": "https://dpick.net/assets/js/config.js",
         "bytes": 14321,
         "sha256_16": "bd606562a9200918",
         "lines": 229
       },
       "email-guard.js": {
-        "url": "https://dpick.pages.dev/assets/js/email-guard.js",
+        "url": "https://dpick.net/assets/js/email-guard.js",
         "bytes": 16945,
         "sha256_16": "c936b1b2ab3cfc85",
         "lines": 415
       },
       "i18n.js": {
-        "url": "https://dpick.pages.dev/assets/js/i18n.js",
+        "url": "https://dpick.net/assets/js/i18n.js",
         "bytes": 72440,
         "sha256_16": "2711bf66b78b9e8b",
         "lines": 990
       },
       "money.css": {
-        "url": "https://dpick.pages.dev/assets/css/money.css",
+        "url": "https://dpick.net/assets/css/money.css",
         "bytes": 10795,
         "sha256_16": "11e3577416ff0927",
         "lines": 223
@@ -602,11 +602,11 @@
       "th",
       "en"
     ],
-    "rendererSnippet": "// 디픽 머니페이지 sources[] 다국어 렌더러 규칙 (data/dpick-money-pages-20261221.json · data/dpick-money-pages-batch2-20261221.json)\nfunction dpickSrcField(src, field, lang) {\n  return (src && (src[field + \"_\" + lang] || src[field])) || \"\";\n}\nfunction dpickSrcChecked(src, lang) {\n  var localized = dpickSrcField(src, \"checkedAtKst\", lang);\n  if (localized) return localized;\n  var iso = (src && src.checkedAt) || \"\";\n  if (!iso) return \"\";\n  var d = new Date(iso);\n  if (isNaN(d.getTime())) return iso;\n  var locale = { ko: \"ko-KR\", th: \"th-TH\", en: \"en-US\" }[lang] || \"en-US\";\n  try {\n    var formatted = new Intl.DateTimeFormat(locale, {\n      year: \"numeric\", month: \"2-digit\", day: \"2-digit\",\n      hour: \"2-digit\", minute: \"2-digit\", hour12: false, timeZone: \"Asia/Seoul\"\n    }).format(d);\n    return formatted.replace(\",\", \"\") + \" KST\";\n  } catch (e) {\n    return iso;\n  }\n}\nfunction dpickSrcIsInternal(src) {\n  if (!src) return true;\n  var kind = String(src.type || src.scope || \"\").toLowerCase();\n  if (kind === \"internal\") return true;\n  if (src.url && !/^https?:\\/\\//i.test(src.url)) return true;\n  return false;\n}\nfunction dpickRenderSources(srcs, lang) {\n  var prefix = { ko: \"확인 \", th: \"ตรวจสอบ \", en: \"Checked \" }[lang] || \"\";\n  return (srcs || []).filter(function (s) { return !dpickSrcIsInternal(s); }).map(function (s) {\n    var label = dpickSrcField(s, \"label\", lang);\n    var checked = dpickSrcChecked(s, lang);\n    var used = dpickSrcField(s, \"verified\", lang);\n    var labelHtml = s.url\n      ? '<a href=\"' + s.url + '\" target=\"_blank\" rel=\"noopener noreferrer\">' + label + '</a>'\n      : '<span class=\"mp-src-plain\">' + label + '</span>';\n    return '<li>' + labelHtml + '<span class=\"src-meta\">' + prefix + checked + '</span><span class=\"src-used\">' + used + '</span></li>';\n  }).join(\"\");\n}",
+    "rendererSnippet": "// 디픽넷 머니페이지 sources[] 다국어 렌더러 규칙 (data/dpick-money-pages-20261221.json · data/dpick-money-pages-batch2-20261221.json)\nfunction dpickSrcField(src, field, lang) {\n  return (src && (src[field + \"_\" + lang] || src[field])) || \"\";\n}\nfunction dpickSrcChecked(src, lang) {\n  var localized = dpickSrcField(src, \"checkedAtKst\", lang);\n  if (localized) return localized;\n  var iso = (src && src.checkedAt) || \"\";\n  if (!iso) return \"\";\n  var d = new Date(iso);\n  if (isNaN(d.getTime())) return iso;\n  var locale = { ko: \"ko-KR\", th: \"th-TH\", en: \"en-US\" }[lang] || \"en-US\";\n  try {\n    var formatted = new Intl.DateTimeFormat(locale, {\n      year: \"numeric\", month: \"2-digit\", day: \"2-digit\",\n      hour: \"2-digit\", minute: \"2-digit\", hour12: false, timeZone: \"Asia/Seoul\"\n    }).format(d);\n    return formatted.replace(\",\", \"\") + \" KST\";\n  } catch (e) {\n    return iso;\n  }\n}\nfunction dpickSrcIsInternal(src) {\n  if (!src) return true;\n  var kind = String(src.type || src.scope || \"\").toLowerCase();\n  if (kind === \"internal\") return true;\n  if (src.url && !/^https?:\\/\\//i.test(src.url)) return true;\n  return false;\n}\nfunction dpickRenderSources(srcs, lang) {\n  var prefix = { ko: \"확인 \", th: \"ตรวจสอบ \", en: \"Checked \" }[lang] || \"\";\n  return (srcs || []).filter(function (s) { return !dpickSrcIsInternal(s); }).map(function (s) {\n    var label = dpickSrcField(s, \"label\", lang);\n    var checked = dpickSrcChecked(s, lang);\n    var used = dpickSrcField(s, \"verified\", lang);\n    var labelHtml = s.url\n      ? '<a href=\"' + s.url + '\" target=\"_blank\" rel=\"noopener noreferrer\">' + label + '</a>'\n      : '<span class=\"mp-src-plain\">' + label + '</span>';\n    return '<li>' + labelHtml + '<span class=\"src-meta\">' + prefix + checked + '</span><span class=\"src-used\">' + used + '</span></li>';\n  }).join(\"\");\n}",
     "acceptanceCriteria": [
       "TH/EN 머니페이지 6장의 art-sources 블록 안 한글(가-힣) 0자.",
       "KO 머니페이지 3장의 출처 블록 문자열은 변경 전과 동일.",
-      "art-sources 바깥의 한글은 기존처럼 브랜드(디픽)·언어 전환 라벨(한국어)만 남는다.",
+      "art-sources 바깥의 한글은 기존처럼 브랜드(디픽넷)·언어 전환 라벨(한국어)만 남는다.",
       "머니페이지 1탄 sources 61건 모두 label_th/en · checkedAtKst_th/en · verified_th/en 이 비어 있지 않다.",
       "머니페이지 2탄(batch2) sources 63건 모두 label_th/en · verified_th/en 이 비어 있지 않고 checkedAt(ISO)이 있다. checkedAtKst_th/en 이 없으므로 checkedAt ISO를 로케일 포맷으로 변환해 표시한다.",
       "type/scope == internal 이거나 url 이 http(s)가 아닌 출처는 렌더러에서 전 언어 제외한다."

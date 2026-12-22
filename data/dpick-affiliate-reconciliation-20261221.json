@@ -5,7 +5,7 @@
   "generatedAt": "2026-12-20T16:12:00Z",
   "generatedAtKst": "2026-12-21 01:12 KST",
   "asOfDate": "2026-12-21",
-  "site": "https://dpick.pages.dev",
+  "site": "https://dpick.net",
   "author": "DPick",
   "purpose": "제휴 6개사(쿠팡 파트너스·링크프라이스·아고다·클룩·티켓스·아이랄로) 월말 정산 CSV를 표준 7컬럼으로 정규화하고, 확정 주기·취소 반영 체크리스트와 GA4 affiliate_click 대사 SQL·규칙을 제공한다.",
   "locales": [
@@ -1542,7 +1542,7 @@
   },
   "ga4Reconciliation": {
     "eventName": "affiliate_click",
-    "emitter": "https://dpick.pages.dev/assets/js/analytics.js (v20261220c15) — 문서 클릭 위임(rel~=sponsored), 같은 href 2초 중복 제거, transport_type=beacon",
+    "emitter": "https://dpick.net/assets/js/analytics.js (v20261220c15) — 문서 클릭 위임(rel~=sponsored), 같은 href 2초 중복 제거, transport_type=beacon",
     "eventParams": [
       {
         "name": "partner",
@@ -1626,7 +1626,7 @@
     ],
     "statusAsOf20261221": {
       "ga4IdConfigured": false,
-      "evidence": "라이브 https://dpick.pages.dev/assets/js/config.js analytics.ga4Id=\"\" (2026-12-21 01:05 KST 확인). analytics.js는 GA4_ID가 비면 스크립트를 로드하지 않고 이벤트를 보내지 않는다.",
+      "evidence": "라이브 https://dpick.net/assets/js/config.js analytics.ga4Id=\"\" (2026-12-21 01:05 KST 확인). analytics.js는 GA4_ID가 비면 스크립트를 로드하지 않고 이벤트를 보내지 않는다.",
       "impact": "현재 GA4 affiliate_click 데이터는 0건이다. 아래 SQL·규칙은 GA4 웹 스트림 ID 설정 + BigQuery 내보내기 연결 후부터 유효하다.",
       "fallbackUntilEnabled": "파트너 리포트의 클릭 수(쿠팡 기간별 클릭, Travelpayouts Performance Clicks, 링크프라이스 유입 통계)와 링크별 기대 클릭을 대사하고, GA4 대신 서버 리다이렉트 로그가 생기면 event 대신 그 로그를 적재한다."
     },

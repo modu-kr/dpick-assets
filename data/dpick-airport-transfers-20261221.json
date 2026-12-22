@@ -5,7 +5,7 @@
   "generatedAt": "2026-12-20T15:59:41Z",
   "generatedAtKst": "2026-12-21 00:59 KST",
   "asOfDate": "2026-12-21",
-  "site": "https://dpick.pages.dev",
+  "site": "https://dpick.net",
   "suggestedPath": "/guides/airport-transfers-korea",
   "locales": [
     "ko",
@@ -33,6 +33,21 @@
     "ko": "요금·소요시간·운행시각은 2026-12-21 기준 공식·공개 자료를 확인해 정리한 참고값입니다. 교통 상황·환율·유가·제도 변경에 따라 달라질 수 있으므로 탑승 전 공식 안내를 확인하세요. 택시 요금은 미터·할증·통행료에 따라 달라지며, 공항 예상 요금은 보증금액이 아닙니다.",
     "th": "ค่าโดยสาร เวลาเดินทาง และตารางเวลาเป็นข้อมูลอ้างอิงที่ตรวจสอบจากแหล่งทางการ/สาธารณะ ณ 2026-12-21 อาจเปลี่ยนแปลงตามการจราจร อัตราแลกเปลี่ยน น้ำมัน และนโยบาย โปรดตรวจสอบข้อมูลทางการก่อนเดินทาง ค่าแท็กซี่ขึ้นกับมิเตอร์ ส่วนเพิ่ม และค่าทางด่วน ราคาประมาณของสนามบินไม่ใช่ราคาประกัน",
     "en": "Fares, travel times, and schedules are reference values compiled from official and public sources as of 2026-12-21. They may change with traffic, exchange rates, fuel, and policy — confirm with the official channel before you ride. Taxi fares depend on the meter, surcharges, and tolls; airport estimates are not guaranteed prices."
+  },
+  "disclosure": {
+    "ko": "이 페이지에는 클룩(Klook)·트립닷컴(Trip.com)·티켓스(Tiqets)·아이랄로(Airalo) 제휴 마케팅 링크가 포함되어 있으며, 디픽넷은 독자가 해당 링크를 통해 예약·구매를 완료할 경우 해당 제휴사로부터 일정액의 수수료를 제공받습니다.",
+    "th": "หน้านี้มีลิงก์ affiliate marketing ของ Klook, Trip.com, Tiqets และ Airalo และ DPick ได้รับค่าคอมมิชชันจำนวนหนึ่งจากผู้ให้บริการเมื่อผู้เยี่ยมชมทำการจองหรือซื้อสำเร็จผ่านลิงก์ดังกล่าว",
+    "en": "This page contains affiliate marketing links from Klook, Trip.com, Tiqets and Airalo. DPick receives a commission from the relevant partner when a visitor completes a booking or purchase through these links."
+  },
+  "ctaLabel": {
+    "ko": "판매처에서 가격 확인",
+    "th": "ตรวจสอบราคาที่ผู้ให้บริการ",
+    "en": "Check price at the provider"
+  },
+  "priceNotice": {
+    "ko": "요금·재고·운행 조건은 판매처와 시점에 따라 달라질 수 있으니 예약 전 판매처에서 확인하세요.",
+    "th": "ค่าโดยสาร สต็อก และเงื่อนไขการให้บริการอาจเปลี่ยนแปลงตามผู้ให้บริการและช่วงเวลา โปรดตรวจสอบกับผู้ให้บริการก่อนจอง",
+    "en": "Fares, availability and service conditions may vary by provider and date; please confirm with the provider before booking."
   },
   "subIdRule": {
     "pattern": "dpick-airport-{city}-{merchant}-{slot}-{lang}",

@@ -6,7 +6,7 @@
     "generatedAt": "2026-12-21T18:35:45+09:00",
     "generatedAtKst": "2026-12-21 18:35 KST",
     "checkedAtKst": "2026-12-21 13:40~13:55 KST",
-    "site": "https://dpick.pages.dev",
+    "site": "https://dpick.net",
     "languages": [
       "ko",
       "th",
@@ -14,15 +14,15 @@
     ],
     "defaultLanguage": "ko",
     "urlRule": {
-      "ko": "https://dpick.pages.dev/{slug} (접두 없음)",
-      "th": "https://dpick.pages.dev/th/{slug}",
-      "en": "https://dpick.pages.dev/en/{slug}",
+      "ko": "https://dpick.net/{slug} (접두 없음)",
+      "th": "https://dpick.net/th/{slug}",
+      "en": "https://dpick.net/en/{slug}",
       "trailingSlash": "없음(언어 홈만 /th/·/en/)",
       "note": "DPick URL 스펙: 한국어는 접두 없음, 영어 /en, 태국어 /th, hreflang 4줄(ko·th·en·x-default=ko)."
     },
     "fxReference": {
       "usdKrw": 1350,
-      "note": "디픽 참고 환율(실시간 환율 아님). USD 가격은 공식 페이지 ?currency=USD 확인값."
+      "note": "디픽넷 참고 환율(실시간 환율 아님). USD 가격은 공식 페이지 ?currency=USD 확인값."
     },
     "sourceCount": 61,
     "unverifiedCount": 30,
@@ -55,7 +55,7 @@
         "อาจได้",
         "може отримати"
       ],
-      "koExample": "이 페이지에는 제휴 마케팅 링크가 포함되어 있으며, 디픽은 독자가 해당 링크를 통해 구매를 완료할 경우 제휴 수수료를 제공받습니다.",
+      "koExample": "이 페이지에는 제휴 마케팅 링크가 포함되어 있으며, 디픽넷은 독자가 해당 링크를 통해 구매를 완료할 경우 제휴 수수료를 제공받습니다.",
       "thExample": "หน้านี้มีลิงก์พันธมิตร (affiliate) และ DPick ได้รับค่าคอมมิชชันเมื่อผู้อ่านทำการซื้อผ่านลิงก์ดังกล่าว",
       "enExample": "This page contains affiliate links. DPick receives a commission when a reader completes a purchase through these links."
     },
@@ -85,24 +85,24 @@
   "publishing": {
     "delivery": "JSON 1건 + 페이지당 16:9 WebP 이미지 2장 슬롯(총 6장). KV PUT 0건(정적 HTML 9장).",
     "staticUrls": [
-      "https://dpick.pages.dev/esim-korea",
-      "https://dpick.pages.dev/th/esim-korea",
-      "https://dpick.pages.dev/en/esim-korea",
-      "https://dpick.pages.dev/korea-transport",
-      "https://dpick.pages.dev/th/korea-transport",
-      "https://dpick.pages.dev/en/korea-transport",
-      "https://dpick.pages.dev/korea-travel-insurance",
-      "https://dpick.pages.dev/th/korea-travel-insurance",
-      "https://dpick.pages.dev/en/korea-travel-insurance"
+      "https://dpick.net/esim-korea",
+      "https://dpick.net/th/esim-korea",
+      "https://dpick.net/en/esim-korea",
+      "https://dpick.net/korea-transport",
+      "https://dpick.net/th/korea-transport",
+      "https://dpick.net/en/korea-transport",
+      "https://dpick.net/korea-travel-insurance",
+      "https://dpick.net/th/korea-travel-insurance",
+      "https://dpick.net/en/korea-travel-insurance"
     ],
     "pages": [
       {
         "slug": "esim-korea",
         "priority": "P1",
         "urls": {
-          "ko": "https://dpick.pages.dev/esim-korea",
-          "th": "https://dpick.pages.dev/th/esim-korea",
-          "en": "https://dpick.pages.dev/en/esim-korea"
+          "ko": "https://dpick.net/esim-korea",
+          "th": "https://dpick.net/th/esim-korea",
+          "en": "https://dpick.net/en/esim-korea"
         },
         "readMinutes": 6
       },
@@ -110,9 +110,9 @@
         "slug": "korea-transport",
         "priority": "P1",
         "urls": {
-          "ko": "https://dpick.pages.dev/korea-transport",
-          "th": "https://dpick.pages.dev/th/korea-transport",
-          "en": "https://dpick.pages.dev/en/korea-transport"
+          "ko": "https://dpick.net/korea-transport",
+          "th": "https://dpick.net/th/korea-transport",
+          "en": "https://dpick.net/en/korea-transport"
         },
         "readMinutes": 7
       },
@@ -120,9 +120,9 @@
         "slug": "korea-travel-insurance",
         "priority": "P2",
         "urls": {
-          "ko": "https://dpick.pages.dev/korea-travel-insurance",
-          "th": "https://dpick.pages.dev/th/korea-travel-insurance",
-          "en": "https://dpick.pages.dev/en/korea-travel-insurance"
+          "ko": "https://dpick.net/korea-travel-insurance",
+          "th": "https://dpick.net/th/korea-travel-insurance",
+          "en": "https://dpick.net/en/korea-travel-insurance"
         },
         "readMinutes": 7
       }
@@ -190,14 +190,14 @@
       "priority": "P1",
       "pageType": "money-page",
       "urls": {
-        "ko": "https://dpick.pages.dev/esim-korea",
-        "th": "https://dpick.pages.dev/th/esim-korea",
-        "en": "https://dpick.pages.dev/en/esim-korea"
+        "ko": "https://dpick.net/esim-korea",
+        "th": "https://dpick.net/th/esim-korea",
+        "en": "https://dpick.net/en/esim-korea"
       },
       "readMinutes": 6,
       "meta": {
         "ko": {
-          "title": "한국 eSIM 비교 2026 — Airalo·Ubigi·공항 SIM 가격·개통 방법 | 디픽 (DPick)",
+          "title": "한국 eSIM 비교 2026 — Airalo·Ubigi·공항 SIM 가격·개통 방법 | 디픽넷 (DPick)",
           "description": "2026년 12월 21일 기준 한국 여행·체류용 eSIM 가격을 비교합니다. Airalo 5GB/7일 US$10, Ubigi 10GB/7일 US$12, 공항 통신 3사 LTE 7일 35,000원. 무제한 속도 제한(FUP)·010 번호·수령 방법·설치 체크리스트까지 정리했습니다.",
           "keywords": [
             "한국 eSIM",
@@ -215,19 +215,19 @@
             "en_US"
           ],
           "inLanguage": "ko-KR",
-          "canonical": "https://dpick.pages.dev/esim-korea",
+          "canonical": "https://dpick.net/esim-korea",
           "robots": "index, follow, max-image-preview:large",
           "hreflang": {
-            "ko": "https://dpick.pages.dev/esim-korea",
-            "th": "https://dpick.pages.dev/th/esim-korea",
-            "en": "https://dpick.pages.dev/en/esim-korea",
-            "x-default": "https://dpick.pages.dev/esim-korea"
+            "ko": "https://dpick.net/esim-korea",
+            "th": "https://dpick.net/th/esim-korea",
+            "en": "https://dpick.net/en/esim-korea",
+            "x-default": "https://dpick.net/esim-korea"
           },
           "og": {
             "type": "article",
             "site_name": "DPick",
-            "url": "https://dpick.pages.dev/esim-korea",
-            "title": "한국 eSIM 비교 2026 — Airalo·Ubigi·공항 SIM 가격·개통 방법 | 디픽 (DPick)",
+            "url": "https://dpick.net/esim-korea",
+            "title": "한국 eSIM 비교 2026 — Airalo·Ubigi·공항 SIM 가격·개통 방법 | 디픽넷 (DPick)",
             "description": "2026년 12월 21일 기준 한국 여행·체류용 eSIM 가격을 비교합니다. Airalo 5GB/7일 US$10, Ubigi 10GB/7일 US$12, 공항 통신 3사 LTE 7일 35,000원. 무제한 속도 제한(FUP)·010 번호·수령 방법·설치 체크리스트까지 정리했습니다.",
             "locale": "ko_KR",
             "locale_alternate": [
@@ -256,18 +256,18 @@
             "en_US"
           ],
           "inLanguage": "th",
-          "canonical": "https://dpick.pages.dev/th/esim-korea",
+          "canonical": "https://dpick.net/th/esim-korea",
           "robots": "index, follow, max-image-preview:large",
           "hreflang": {
-            "ko": "https://dpick.pages.dev/esim-korea",
-            "th": "https://dpick.pages.dev/th/esim-korea",
-            "en": "https://dpick.pages.dev/en/esim-korea",
-            "x-default": "https://dpick.pages.dev/esim-korea"
+            "ko": "https://dpick.net/esim-korea",
+            "th": "https://dpick.net/th/esim-korea",
+            "en": "https://dpick.net/en/esim-korea",
+            "x-default": "https://dpick.net/esim-korea"
           },
           "og": {
             "type": "article",
             "site_name": "DPick",
-            "url": "https://dpick.pages.dev/th/esim-korea",
+            "url": "https://dpick.net/th/esim-korea",
             "title": "eSIM เกาหลี 2026 — เทียบราคา Airalo, Ubigi และซิมสนามบิน | DPick",
             "description": "เทียบราคา eSIM เกาหลี ณ 21 ธ.ค. 2026: Airalo 5GB/7 วัน 10 ดอลลาร์สหรัฐ, Ubigi 10GB 12 ดอลลาร์สหรัฐ, ซิมค่ายเกาหลี 7 วัน 35,000 วอน พร้อมเงื่อนไข FUP เบอร์ 010 และวิธีติดตั้ง",
             "locale": "th_TH",
@@ -297,18 +297,18 @@
             "th_TH"
           ],
           "inLanguage": "en",
-          "canonical": "https://dpick.pages.dev/en/esim-korea",
+          "canonical": "https://dpick.net/en/esim-korea",
           "robots": "index, follow, max-image-preview:large",
           "hreflang": {
-            "ko": "https://dpick.pages.dev/esim-korea",
-            "th": "https://dpick.pages.dev/th/esim-korea",
-            "en": "https://dpick.pages.dev/en/esim-korea",
-            "x-default": "https://dpick.pages.dev/esim-korea"
+            "ko": "https://dpick.net/esim-korea",
+            "th": "https://dpick.net/th/esim-korea",
+            "en": "https://dpick.net/en/esim-korea",
+            "x-default": "https://dpick.net/esim-korea"
           },
           "og": {
             "type": "article",
             "site_name": "DPick",
-            "url": "https://dpick.pages.dev/en/esim-korea",
+            "url": "https://dpick.net/en/esim-korea",
             "title": "Korea eSIM Comparison 2026 — Airalo, Ubigi & Airport SIM Prices | DPick",
             "description": "Korea eSIM prices (Dec 21, 2026): Airalo 5GB/7 days $10, Ubigi 10GB/7 days $12, carrier airport SIM 7 days KRW 35,000. FUP limits, 010 numbers and setup.",
             "locale": "en_US",
@@ -947,7 +947,7 @@
           ],
           "notes": {
             "ko": [
-              "1 USD = 1,350원은 디픽 참고 환율이며 실제 카드사 결제 환율과 다를 수 있습니다.",
+              "1 USD = 1,350원은 디픽넷 참고 환율이며 실제 카드사 결제 환율과 다를 수 있습니다.",
               "통신 3사 공항 LTE 요금은 1일 6,500·2일 12,000·3일 18,000·5일 27,500·7일 35,000·10일 38,500·15일 55,000·30일 71,500원으로 거의 같습니다. LG U+ eSIM에는 1일권이 없습니다.",
               "SKT 궁궐패스 혜택(12곳 입장·T-money)은 2026년 12월 31일까지 등록·사용 조건입니다."
             ],
@@ -1463,7 +1463,7 @@
         ]
       },
       "disclosure": {
-        "ko": "이 페이지에는 제휴 마케팅 링크가 포함되어 있으며, 디픽은 독자가 해당 링크를 통해 구매를 완료할 경우 제휴 수수료를 제공받습니다. 가격과 조건은 2026년 12월 21일 공식 페이지 기준이며 환율과 프로모션에 따라 달라질 수 있습니다.",
+        "ko": "이 페이지에는 제휴 마케팅 링크가 포함되어 있으며, 디픽넷은 독자가 해당 링크를 통해 구매를 완료할 경우 제휴 수수료를 제공받습니다. 가격과 조건은 2026년 12월 21일 공식 페이지 기준이며 환율과 프로모션에 따라 달라질 수 있습니다.",
         "th": "หน้านี้มีลิงก์พันธมิตร (affiliate) และ DPick ได้รับค่าคอมมิชชันเมื่อผู้อ่านทำการซื้อผ่านลิงก์ดังกล่าว ราคาและเงื่อนไขตรวจสอบจากหน้าทางการเมื่อวันที่ 21 ธันวาคม 2026 และอาจเปลี่ยนแปลงตามอัตราแลกเปลี่ยนหรือโปรโมชัน",
         "en": "This page contains affiliate links. DPick receives a commission when a reader completes a purchase through these links. Prices and terms were checked on official pages on December 21, 2026 and may change with exchange rates or promotions."
       },
@@ -1893,15 +1893,15 @@
         }
       ],
       "hreflang": {
-        "ko": "https://dpick.pages.dev/esim-korea",
-        "th": "https://dpick.pages.dev/th/esim-korea",
-        "en": "https://dpick.pages.dev/en/esim-korea",
-        "x-default": "https://dpick.pages.dev/esim-korea"
+        "ko": "https://dpick.net/esim-korea",
+        "th": "https://dpick.net/th/esim-korea",
+        "en": "https://dpick.net/en/esim-korea",
+        "x-default": "https://dpick.net/esim-korea"
       },
       "canonicalByLang": {
-        "ko": "https://dpick.pages.dev/esim-korea",
-        "th": "https://dpick.pages.dev/th/esim-korea",
-        "en": "https://dpick.pages.dev/en/esim-korea"
+        "ko": "https://dpick.net/esim-korea",
+        "th": "https://dpick.net/th/esim-korea",
+        "en": "https://dpick.net/en/esim-korea"
       },
       "jsonLd": {
         "ko": {
@@ -1909,7 +1909,7 @@
           "@graph": [
             {
               "@type": "Article",
-              "@id": "https://dpick.pages.dev/esim-korea#article",
+              "@id": "https://dpick.net/esim-korea#article",
               "headline": "한국 eSIM·유심 비교 2026 — 5GB/7일 가격과 개통 방법",
               "description": "2026년 12월 21일 기준 한국 여행·체류용 eSIM 가격을 비교합니다. Airalo 5GB/7일 US$10, Ubigi 10GB/7일 US$12, 공항 통신 3사 LTE 7일 35,000원. 무제한 속도 제한(FUP)·010 번호·수령 방법·설치 체크리스트까지 정리했습니다.",
               "datePublished": "2026-12-21T05:00:00Z",
@@ -1920,20 +1920,20 @@
               "author": {
                 "@type": "Organization",
                 "name": "DPick",
-                "url": "https://dpick.pages.dev/"
+                "url": "https://dpick.net/"
               },
               "publisher": {
                 "@type": "Organization",
                 "name": "DPick",
-                "url": "https://dpick.pages.dev/",
+                "url": "https://dpick.net/",
                 "logo": {
                   "@type": "ImageObject",
-                  "url": "https://dpick.pages.dev/assets/icon-512.png"
+                  "url": "https://dpick.net/assets/icon-512.png"
                 }
               },
               "mainEntityOfPage": {
                 "@type": "WebPage",
-                "@id": "https://dpick.pages.dev/esim-korea"
+                "@id": "https://dpick.net/esim-korea"
               },
               "image": [
                 "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@c54331e8054e8b77671686ac5c70480445c8da14/assets/2026-12-21/dpick-money-20261221-esim-01a.webp",
@@ -1942,12 +1942,12 @@
               "isPartOf": {
                 "@type": "WebSite",
                 "name": "DPick",
-                "url": "https://dpick.pages.dev/"
+                "url": "https://dpick.net/"
               }
             },
             {
               "@type": "FAQPage",
-              "@id": "https://dpick.pages.dev/esim-korea#faq",
+              "@id": "https://dpick.net/esim-korea#faq",
               "inLanguage": "ko-KR",
               "mainEntity": [
                 {
@@ -2015,7 +2015,7 @@
           "@graph": [
             {
               "@type": "Article",
-              "@id": "https://dpick.pages.dev/th/esim-korea#article",
+              "@id": "https://dpick.net/th/esim-korea#article",
               "headline": "eSIM เกาหลี เทียบราคา 2026 — ราคา 5GB/7 วัน และวิธีเปิดใช้งาน",
               "description": "เทียบราคา eSIM เกาหลี ณ 21 ธ.ค. 2026: Airalo 5GB/7 วัน 10 ดอลลาร์สหรัฐ, Ubigi 10GB 12 ดอลลาร์สหรัฐ, ซิมค่ายเกาหลี 7 วัน 35,000 วอน พร้อมเงื่อนไข FUP เบอร์ 010 และวิธีติดตั้ง",
               "datePublished": "2026-12-21T05:00:00Z",
@@ -2026,20 +2026,20 @@
               "author": {
                 "@type": "Organization",
                 "name": "DPick",
-                "url": "https://dpick.pages.dev/"
+                "url": "https://dpick.net/"
               },
               "publisher": {
                 "@type": "Organization",
                 "name": "DPick",
-                "url": "https://dpick.pages.dev/",
+                "url": "https://dpick.net/",
                 "logo": {
                   "@type": "ImageObject",
-                  "url": "https://dpick.pages.dev/assets/icon-512.png"
+                  "url": "https://dpick.net/assets/icon-512.png"
                 }
               },
               "mainEntityOfPage": {
                 "@type": "WebPage",
-                "@id": "https://dpick.pages.dev/th/esim-korea"
+                "@id": "https://dpick.net/th/esim-korea"
               },
               "image": [
                 "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@c54331e8054e8b77671686ac5c70480445c8da14/assets/2026-12-21/dpick-money-20261221-esim-01a.webp",
@@ -2048,12 +2048,12 @@
               "isPartOf": {
                 "@type": "WebSite",
                 "name": "DPick",
-                "url": "https://dpick.pages.dev/"
+                "url": "https://dpick.net/"
               }
             },
             {
               "@type": "FAQPage",
-              "@id": "https://dpick.pages.dev/th/esim-korea#faq",
+              "@id": "https://dpick.net/th/esim-korea#faq",
               "inLanguage": "th",
               "mainEntity": [
                 {
@@ -2121,7 +2121,7 @@
           "@graph": [
             {
               "@type": "Article",
-              "@id": "https://dpick.pages.dev/en/esim-korea#article",
+              "@id": "https://dpick.net/en/esim-korea#article",
               "headline": "Korea eSIM Comparison 2026: 5GB/7-Day Prices & Setup",
               "description": "Korea eSIM prices (Dec 21, 2026): Airalo 5GB/7 days $10, Ubigi 10GB/7 days $12, carrier airport SIM 7 days KRW 35,000. FUP limits, 010 numbers and setup.",
               "datePublished": "2026-12-21T05:00:00Z",
@@ -2132,20 +2132,20 @@
               "author": {
                 "@type": "Organization",
                 "name": "DPick",
-                "url": "https://dpick.pages.dev/"
+                "url": "https://dpick.net/"
               },
               "publisher": {
                 "@type": "Organization",
                 "name": "DPick",
-                "url": "https://dpick.pages.dev/",
+                "url": "https://dpick.net/",
                 "logo": {
                   "@type": "ImageObject",
-                  "url": "https://dpick.pages.dev/assets/icon-512.png"
+                  "url": "https://dpick.net/assets/icon-512.png"
                 }
               },
               "mainEntityOfPage": {
                 "@type": "WebPage",
-                "@id": "https://dpick.pages.dev/en/esim-korea"
+                "@id": "https://dpick.net/en/esim-korea"
               },
               "image": [
                 "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@c54331e8054e8b77671686ac5c70480445c8da14/assets/2026-12-21/dpick-money-20261221-esim-01a.webp",
@@ -2154,12 +2154,12 @@
               "isPartOf": {
                 "@type": "WebSite",
                 "name": "DPick",
-                "url": "https://dpick.pages.dev/"
+                "url": "https://dpick.net/"
               }
             },
             {
               "@type": "FAQPage",
-              "@id": "https://dpick.pages.dev/en/esim-korea#faq",
+              "@id": "https://dpick.net/en/esim-korea#faq",
               "inLanguage": "en",
               "mainEntity": [
                 {
@@ -2229,14 +2229,14 @@
       "priority": "P1",
       "pageType": "money-page",
       "urls": {
-        "ko": "https://dpick.pages.dev/korea-transport",
-        "th": "https://dpick.pages.dev/th/korea-transport",
-        "en": "https://dpick.pages.dev/en/korea-transport"
+        "ko": "https://dpick.net/korea-transport",
+        "th": "https://dpick.net/th/korea-transport",
+        "en": "https://dpick.net/en/korea-transport"
       },
       "readMinutes": 7,
       "meta": {
         "ko": {
-          "title": "인천공항→서울 이동·교통카드·렌터카 총정리 2026 | 디픽 (DPick)",
+          "title": "인천공항→서울 이동·교통카드·렌터카 총정리 2026 | 디픽넷 (DPick)",
           "description": "인천공항에서 서울까지 AREX 직통 13,000원·43분, 일반열차 교통카드 4,750원. T-money·WOWPASS·기후동행카드 단기권 요금과 외국인 렌터카 국제운전면허증 조건을 2026년 12월 21일 공식 자료 기준으로 정리했습니다.",
           "keywords": [
             "인천공항 서울 이동",
@@ -2256,19 +2256,19 @@
             "en_US"
           ],
           "inLanguage": "ko-KR",
-          "canonical": "https://dpick.pages.dev/korea-transport",
+          "canonical": "https://dpick.net/korea-transport",
           "robots": "index, follow, max-image-preview:large",
           "hreflang": {
-            "ko": "https://dpick.pages.dev/korea-transport",
-            "th": "https://dpick.pages.dev/th/korea-transport",
-            "en": "https://dpick.pages.dev/en/korea-transport",
-            "x-default": "https://dpick.pages.dev/korea-transport"
+            "ko": "https://dpick.net/korea-transport",
+            "th": "https://dpick.net/th/korea-transport",
+            "en": "https://dpick.net/en/korea-transport",
+            "x-default": "https://dpick.net/korea-transport"
           },
           "og": {
             "type": "article",
             "site_name": "DPick",
-            "url": "https://dpick.pages.dev/korea-transport",
-            "title": "인천공항→서울 이동·교통카드·렌터카 총정리 2026 | 디픽 (DPick)",
+            "url": "https://dpick.net/korea-transport",
+            "title": "인천공항→서울 이동·교통카드·렌터카 총정리 2026 | 디픽넷 (DPick)",
             "description": "인천공항에서 서울까지 AREX 직통 13,000원·43분, 일반열차 교통카드 4,750원. T-money·WOWPASS·기후동행카드 단기권 요금과 외국인 렌터카 국제운전면허증 조건을 2026년 12월 21일 공식 자료 기준으로 정리했습니다.",
             "locale": "ko_KR",
             "locale_alternate": [
@@ -2299,18 +2299,18 @@
             "en_US"
           ],
           "inLanguage": "th",
-          "canonical": "https://dpick.pages.dev/th/korea-transport",
+          "canonical": "https://dpick.net/th/korea-transport",
           "robots": "index, follow, max-image-preview:large",
           "hreflang": {
-            "ko": "https://dpick.pages.dev/korea-transport",
-            "th": "https://dpick.pages.dev/th/korea-transport",
-            "en": "https://dpick.pages.dev/en/korea-transport",
-            "x-default": "https://dpick.pages.dev/korea-transport"
+            "ko": "https://dpick.net/korea-transport",
+            "th": "https://dpick.net/th/korea-transport",
+            "en": "https://dpick.net/en/korea-transport",
+            "x-default": "https://dpick.net/korea-transport"
           },
           "og": {
             "type": "article",
             "site_name": "DPick",
-            "url": "https://dpick.pages.dev/th/korea-transport",
+            "url": "https://dpick.net/th/korea-transport",
             "title": "จากสนามบินอินชอนเข้าโซล + บัตรโดยสาร + เช่ารถเกาหลี 2026 | DPick",
             "description": "จากสนามบินอินชอนเข้าโซล: รถไฟ AREX ด่วน 13,000 วอน 43 นาที ขบวนธรรมดา 4,750 วอน พร้อมค่า T-money, WOWPASS, บัตร Climate Card แบบรายวัน และเงื่อนไขใบขับขี่นานาชาติสำหรับเช่ารถ ณ วันที่ 21 ธันวาคม 2026",
             "locale": "th_TH",
@@ -2342,18 +2342,18 @@
             "th_TH"
           ],
           "inLanguage": "en",
-          "canonical": "https://dpick.pages.dev/en/korea-transport",
+          "canonical": "https://dpick.net/en/korea-transport",
           "robots": "index, follow, max-image-preview:large",
           "hreflang": {
-            "ko": "https://dpick.pages.dev/korea-transport",
-            "th": "https://dpick.pages.dev/th/korea-transport",
-            "en": "https://dpick.pages.dev/en/korea-transport",
-            "x-default": "https://dpick.pages.dev/korea-transport"
+            "ko": "https://dpick.net/korea-transport",
+            "th": "https://dpick.net/th/korea-transport",
+            "en": "https://dpick.net/en/korea-transport",
+            "x-default": "https://dpick.net/korea-transport"
           },
           "og": {
             "type": "article",
             "site_name": "DPick",
-            "url": "https://dpick.pages.dev/en/korea-transport",
+            "url": "https://dpick.net/en/korea-transport",
             "title": "Incheon Airport to Seoul, Transit Cards & Korea Car Rental 2026 | DPick",
             "description": "Incheon Airport to Seoul: AREX Express KRW 13,000 in 43 min, all-stop train KRW 4,750. T-money, WOWPASS and Climate Card fares plus IDP rules for rental cars (Dec 21, 2026).",
             "locale": "en_US",
@@ -3050,7 +3050,7 @@
         ]
       },
       "disclosure": {
-        "ko": "이 페이지에는 클룩(Klook) 제휴 마케팅 링크가 포함되어 있으며, 디픽은 독자가 해당 링크를 통해 구매를 완료할 경우 제휴 수수료를 제공받습니다. 렌터카 제휴사(디스커버카즈·QEEQ·트립닷컴)는 제휴 승인 전까지 링크를 넣지 않습니다. 요금과 조건은 2026년 12월 21일 공식 자료 기준이며 변동될 수 있습니다.",
+        "ko": "이 페이지에는 클룩(Klook) 제휴 마케팅 링크가 포함되어 있으며, 디픽넷은 독자가 해당 링크를 통해 구매를 완료할 경우 제휴 수수료를 제공받습니다. 렌터카 제휴사(디스커버카즈·QEEQ·트립닷컴)는 제휴 승인 전까지 링크를 넣지 않습니다. 요금과 조건은 2026년 12월 21일 공식 자료 기준이며 변동될 수 있습니다.",
         "th": "หน้านี้มีลิงก์พันธมิตรของ Klook และ DPick ได้รับค่าคอมมิชชันเมื่อผู้อ่านทำการซื้อผ่านลิงก์ดังกล่าว ลิงก์พันธมิตรรถเช่า (DiscoverCars · QEEQ · Trip.com) จะยังไม่ใส่จนกว่าจะได้รับอนุมัติพันธมิตร ค่าโดยสารและเงื่อนไขเป็นข้อมูลทางการ ณ วันที่ 21 ธันวาคม 2026 และอาจเปลี่ยนแปลงได้",
         "en": "This page contains Klook affiliate links, and DPick receives a commission when a reader completes a purchase through these links. Rental-car affiliate links (DiscoverCars, QEEQ, Trip.com) will not be added until partner approval. Fares and terms reflect official sources as of December 21, 2026 and may change."
       },
@@ -3455,15 +3455,15 @@
         }
       ],
       "hreflang": {
-        "ko": "https://dpick.pages.dev/korea-transport",
-        "th": "https://dpick.pages.dev/th/korea-transport",
-        "en": "https://dpick.pages.dev/en/korea-transport",
-        "x-default": "https://dpick.pages.dev/korea-transport"
+        "ko": "https://dpick.net/korea-transport",
+        "th": "https://dpick.net/th/korea-transport",
+        "en": "https://dpick.net/en/korea-transport",
+        "x-default": "https://dpick.net/korea-transport"
       },
       "canonicalByLang": {
-        "ko": "https://dpick.pages.dev/korea-transport",
-        "th": "https://dpick.pages.dev/th/korea-transport",
-        "en": "https://dpick.pages.dev/en/korea-transport"
+        "ko": "https://dpick.net/korea-transport",
+        "th": "https://dpick.net/th/korea-transport",
+        "en": "https://dpick.net/en/korea-transport"
       },
       "jsonLd": {
         "ko": {
@@ -3471,7 +3471,7 @@
           "@graph": [
             {
               "@type": "Article",
-              "@id": "https://dpick.pages.dev/korea-transport#article",
+              "@id": "https://dpick.net/korea-transport#article",
               "headline": "인천공항→서울 이동 비교 (AREX·공항버스·택시) + 교통카드·렌터카 2026",
               "description": "인천공항에서 서울까지 AREX 직통 13,000원·43분, 일반열차 교통카드 4,750원. T-money·WOWPASS·기후동행카드 단기권 요금과 외국인 렌터카 국제운전면허증 조건을 2026년 12월 21일 공식 자료 기준으로 정리했습니다.",
               "datePublished": "2026-12-21T05:00:00Z",
@@ -3482,20 +3482,20 @@
               "author": {
                 "@type": "Organization",
                 "name": "DPick",
-                "url": "https://dpick.pages.dev/"
+                "url": "https://dpick.net/"
               },
               "publisher": {
                 "@type": "Organization",
                 "name": "DPick",
-                "url": "https://dpick.pages.dev/",
+                "url": "https://dpick.net/",
                 "logo": {
                   "@type": "ImageObject",
-                  "url": "https://dpick.pages.dev/assets/icon-512.png"
+                  "url": "https://dpick.net/assets/icon-512.png"
                 }
               },
               "mainEntityOfPage": {
                 "@type": "WebPage",
-                "@id": "https://dpick.pages.dev/korea-transport"
+                "@id": "https://dpick.net/korea-transport"
               },
               "image": [
                 "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@c54331e8054e8b77671686ac5c70480445c8da14/assets/2026-12-21/dpick-money-20261221-transport-01a.webp",
@@ -3504,12 +3504,12 @@
               "isPartOf": {
                 "@type": "WebSite",
                 "name": "DPick",
-                "url": "https://dpick.pages.dev/"
+                "url": "https://dpick.net/"
               }
             },
             {
               "@type": "FAQPage",
-              "@id": "https://dpick.pages.dev/korea-transport#faq",
+              "@id": "https://dpick.net/korea-transport#faq",
               "inLanguage": "ko-KR",
               "mainEntity": [
                 {
@@ -3569,7 +3569,7 @@
           "@graph": [
             {
               "@type": "Article",
-              "@id": "https://dpick.pages.dev/th/korea-transport#article",
+              "@id": "https://dpick.net/th/korea-transport#article",
               "headline": "จากสนามบินอินชอนเข้าโซล + บัตรโดยสารและเช่ารถเกาหลี 2026",
               "description": "จากสนามบินอินชอนเข้าโซล: รถไฟ AREX ด่วน 13,000 วอน 43 นาที ขบวนธรรมดา 4,750 วอน พร้อมค่า T-money, WOWPASS, บัตร Climate Card แบบรายวัน และเงื่อนไขใบขับขี่นานาชาติสำหรับเช่ารถ ณ วันที่ 21 ธันวาคม 2026",
               "datePublished": "2026-12-21T05:00:00Z",
@@ -3580,20 +3580,20 @@
               "author": {
                 "@type": "Organization",
                 "name": "DPick",
-                "url": "https://dpick.pages.dev/"
+                "url": "https://dpick.net/"
               },
               "publisher": {
                 "@type": "Organization",
                 "name": "DPick",
-                "url": "https://dpick.pages.dev/",
+                "url": "https://dpick.net/",
                 "logo": {
                   "@type": "ImageObject",
-                  "url": "https://dpick.pages.dev/assets/icon-512.png"
+                  "url": "https://dpick.net/assets/icon-512.png"
                 }
               },
               "mainEntityOfPage": {
                 "@type": "WebPage",
-                "@id": "https://dpick.pages.dev/th/korea-transport"
+                "@id": "https://dpick.net/th/korea-transport"
               },
               "image": [
                 "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@c54331e8054e8b77671686ac5c70480445c8da14/assets/2026-12-21/dpick-money-20261221-transport-01a.webp",
@@ -3602,12 +3602,12 @@
               "isPartOf": {
                 "@type": "WebSite",
                 "name": "DPick",
-                "url": "https://dpick.pages.dev/"
+                "url": "https://dpick.net/"
               }
             },
             {
               "@type": "FAQPage",
-              "@id": "https://dpick.pages.dev/th/korea-transport#faq",
+              "@id": "https://dpick.net/th/korea-transport#faq",
               "inLanguage": "th",
               "mainEntity": [
                 {
@@ -3667,7 +3667,7 @@
           "@graph": [
             {
               "@type": "Article",
-              "@id": "https://dpick.pages.dev/en/korea-transport#article",
+              "@id": "https://dpick.net/en/korea-transport#article",
               "headline": "Incheon Airport to Seoul & Korea Car Rental Guide 2026",
               "description": "Incheon Airport to Seoul: AREX Express KRW 13,000 in 43 min, all-stop train KRW 4,750. T-money, WOWPASS and Climate Card fares plus IDP rules for rental cars (Dec 21, 2026).",
               "datePublished": "2026-12-21T05:00:00Z",
@@ -3678,20 +3678,20 @@
               "author": {
                 "@type": "Organization",
                 "name": "DPick",
-                "url": "https://dpick.pages.dev/"
+                "url": "https://dpick.net/"
               },
               "publisher": {
                 "@type": "Organization",
                 "name": "DPick",
-                "url": "https://dpick.pages.dev/",
+                "url": "https://dpick.net/",
                 "logo": {
                   "@type": "ImageObject",
-                  "url": "https://dpick.pages.dev/assets/icon-512.png"
+                  "url": "https://dpick.net/assets/icon-512.png"
                 }
               },
               "mainEntityOfPage": {
                 "@type": "WebPage",
-                "@id": "https://dpick.pages.dev/en/korea-transport"
+                "@id": "https://dpick.net/en/korea-transport"
               },
               "image": [
                 "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@c54331e8054e8b77671686ac5c70480445c8da14/assets/2026-12-21/dpick-money-20261221-transport-01a.webp",
@@ -3700,12 +3700,12 @@
               "isPartOf": {
                 "@type": "WebSite",
                 "name": "DPick",
-                "url": "https://dpick.pages.dev/"
+                "url": "https://dpick.net/"
               }
             },
             {
               "@type": "FAQPage",
-              "@id": "https://dpick.pages.dev/en/korea-transport#faq",
+              "@id": "https://dpick.net/en/korea-transport#faq",
               "inLanguage": "en",
               "mainEntity": [
                 {
@@ -3767,14 +3767,14 @@
       "priority": "P2",
       "pageType": "money-page",
       "urls": {
-        "ko": "https://dpick.pages.dev/korea-travel-insurance",
-        "th": "https://dpick.pages.dev/th/korea-travel-insurance",
-        "en": "https://dpick.pages.dev/en/korea-travel-insurance"
+        "ko": "https://dpick.net/korea-travel-insurance",
+        "th": "https://dpick.net/th/korea-travel-insurance",
+        "en": "https://dpick.net/en/korea-travel-insurance"
       },
       "readMinutes": 7,
       "meta": {
         "ko": {
-          "title": "한국 출국·방문 여행자보험 비교 2026 — 외국인·장기체류자 안내 | 디픽 (DPick)",
+          "title": "한국 출국·방문 여행자보험 비교 2026 — 외국인·장기체류자 안내 | 디픽넷 (DPick)",
           "description": "2026년 12월 21일 공식 자료 기준으로 SafetyWing Nomad Insurance, EKTA 요금·한도와 국민건강보험(NHIS) 외국인 가입 기준을 정리했습니다. 한국 거주 외국인의 해외여행·본국 방문, 한국 방문 외국인의 단기 체류 보험을 비교합니다.",
           "keywords": [
             "한국 여행자보험",
@@ -3793,19 +3793,19 @@
             "en_US"
           ],
           "inLanguage": "ko-KR",
-          "canonical": "https://dpick.pages.dev/korea-travel-insurance",
+          "canonical": "https://dpick.net/korea-travel-insurance",
           "robots": "index, follow, max-image-preview:large",
           "hreflang": {
-            "ko": "https://dpick.pages.dev/korea-travel-insurance",
-            "th": "https://dpick.pages.dev/th/korea-travel-insurance",
-            "en": "https://dpick.pages.dev/en/korea-travel-insurance",
-            "x-default": "https://dpick.pages.dev/korea-travel-insurance"
+            "ko": "https://dpick.net/korea-travel-insurance",
+            "th": "https://dpick.net/th/korea-travel-insurance",
+            "en": "https://dpick.net/en/korea-travel-insurance",
+            "x-default": "https://dpick.net/korea-travel-insurance"
           },
           "og": {
             "type": "article",
             "site_name": "DPick",
-            "url": "https://dpick.pages.dev/korea-travel-insurance",
-            "title": "한국 출국·방문 여행자보험 비교 2026 — 외국인·장기체류자 안내 | 디픽 (DPick)",
+            "url": "https://dpick.net/korea-travel-insurance",
+            "title": "한국 출국·방문 여행자보험 비교 2026 — 외국인·장기체류자 안내 | 디픽넷 (DPick)",
             "description": "2026년 12월 21일 공식 자료 기준으로 SafetyWing Nomad Insurance, EKTA 요금·한도와 국민건강보험(NHIS) 외국인 가입 기준을 정리했습니다. 한국 거주 외국인의 해외여행·본국 방문, 한국 방문 외국인의 단기 체류 보험을 비교합니다.",
             "locale": "ko_KR",
             "locale_alternate": [
@@ -3834,18 +3834,18 @@
             "en_US"
           ],
           "inLanguage": "th",
-          "canonical": "https://dpick.pages.dev/th/korea-travel-insurance",
+          "canonical": "https://dpick.net/th/korea-travel-insurance",
           "robots": "index, follow, max-image-preview:large",
           "hreflang": {
-            "ko": "https://dpick.pages.dev/korea-travel-insurance",
-            "th": "https://dpick.pages.dev/th/korea-travel-insurance",
-            "en": "https://dpick.pages.dev/en/korea-travel-insurance",
-            "x-default": "https://dpick.pages.dev/korea-travel-insurance"
+            "ko": "https://dpick.net/korea-travel-insurance",
+            "th": "https://dpick.net/th/korea-travel-insurance",
+            "en": "https://dpick.net/en/korea-travel-insurance",
+            "x-default": "https://dpick.net/korea-travel-insurance"
           },
           "og": {
             "type": "article",
             "site_name": "DPick",
-            "url": "https://dpick.pages.dev/th/korea-travel-insurance",
+            "url": "https://dpick.net/th/korea-travel-insurance",
             "title": "ประกันเดินทางสำหรับคนต่างชาติในเกาหลี 2026 — เทียบแผนและเงื่อนไข | DPick",
             "description": "สรุปค่าเบี้ย SafetyWing Nomad Insurance และ EKTA พร้อมเงื่อนไข NHIS สำหรับชาวต่างชาติ ณ 21 ธันวาคม 2026 ทั้งคนต่างชาติที่พักในเกาหลีและผู้มาเยือนระยะสั้น",
             "locale": "th_TH",
@@ -3875,18 +3875,18 @@
             "th_TH"
           ],
           "inLanguage": "en",
-          "canonical": "https://dpick.pages.dev/en/korea-travel-insurance",
+          "canonical": "https://dpick.net/en/korea-travel-insurance",
           "robots": "index, follow, max-image-preview:large",
           "hreflang": {
-            "ko": "https://dpick.pages.dev/korea-travel-insurance",
-            "th": "https://dpick.pages.dev/th/korea-travel-insurance",
-            "en": "https://dpick.pages.dev/en/korea-travel-insurance",
-            "x-default": "https://dpick.pages.dev/korea-travel-insurance"
+            "ko": "https://dpick.net/korea-travel-insurance",
+            "th": "https://dpick.net/th/korea-travel-insurance",
+            "en": "https://dpick.net/en/korea-travel-insurance",
+            "x-default": "https://dpick.net/korea-travel-insurance"
           },
           "og": {
             "type": "article",
             "site_name": "DPick",
-            "url": "https://dpick.pages.dev/en/korea-travel-insurance",
+            "url": "https://dpick.net/en/korea-travel-insurance",
             "title": "Travel Insurance for Foreigners in Korea 2026 — Plans & NHIS Guide | DPick",
             "description": "SafetyWing Nomad Insurance and EKTA prices and limits plus NHIS rules for foreigners in Korea, from official sources checked December 21, 2026. For residents and visitors.",
             "locale": "en_US",
@@ -4595,7 +4595,7 @@
         ]
       },
       "disclosure": {
-        "ko": "이 글은 공개된 공식 자료를 바탕으로 디픽이 정리한 정보 안내이며, 보험 상품의 가입·보상 여부는 각 보험사 약관과 심사에 따릅니다. 이 글에는 현재 제휴 마케팅 링크가 포함되어 있지 않습니다.",
+        "ko": "이 글은 공개된 공식 자료를 바탕으로 디픽넷이 정리한 정보 안내이며, 보험 상품의 가입·보상 여부는 각 보험사 약관과 심사에 따릅니다. 이 글에는 현재 제휴 마케팅 링크가 포함되어 있지 않습니다.",
         "th": "บทความนี้ DPick สรุปจากแหล่งทางการที่เปิดเผย การสมัครและการจ่ายเงินประกันขึ้นอยู่กับเงื่อนไขและการพิจารณาของบริษัทประกันแต่ละแห่ง ปัจจุบันบทความนี้ไม่มีลิงก์พันธมิตร",
         "en": "DPick prepared this guide from public official sources; eligibility and claims depend on each insurer's policy terms and review. This article currently contains no affiliate marketing links."
       },
@@ -4673,7 +4673,7 @@
         "disclosureIncluded": true,
         "disclosureNote": "현재 활성 제휴 링크 0개 → disclosure(제휴 링크 없음)를 렌더. 제휴 링크 활성화 시 activationDisclosure로 교체하고 확정형 제휴 고지를 함께 표시한다.",
         "activationDisclosure": {
-          "ko": "이 페이지에는 제휴 마케팅 링크가 포함되어 있으며, 디픽은 독자가 해당 링크를 통해 가입을 완료할 경우 제휴 수수료를 제공받습니다.",
+          "ko": "이 페이지에는 제휴 마케팅 링크가 포함되어 있으며, 디픽넷은 독자가 해당 링크를 통해 가입을 완료할 경우 제휴 수수료를 제공받습니다.",
           "th": "หน้านี้มีลิงก์พันธมิตร และ DPick ได้รับค่าคอมมิชชันเมื่อผู้อ่านสมัครผ่านลิงก์ดังกล่าว",
           "en": "This page contains affiliate links, and DPick receives a commission when a reader completes a sign-up through these links."
         },
@@ -4846,15 +4846,15 @@
         }
       ],
       "hreflang": {
-        "ko": "https://dpick.pages.dev/korea-travel-insurance",
-        "th": "https://dpick.pages.dev/th/korea-travel-insurance",
-        "en": "https://dpick.pages.dev/en/korea-travel-insurance",
-        "x-default": "https://dpick.pages.dev/korea-travel-insurance"
+        "ko": "https://dpick.net/korea-travel-insurance",
+        "th": "https://dpick.net/th/korea-travel-insurance",
+        "en": "https://dpick.net/en/korea-travel-insurance",
+        "x-default": "https://dpick.net/korea-travel-insurance"
       },
       "canonicalByLang": {
-        "ko": "https://dpick.pages.dev/korea-travel-insurance",
-        "th": "https://dpick.pages.dev/th/korea-travel-insurance",
-        "en": "https://dpick.pages.dev/en/korea-travel-insurance"
+        "ko": "https://dpick.net/korea-travel-insurance",
+        "th": "https://dpick.net/th/korea-travel-insurance",
+        "en": "https://dpick.net/en/korea-travel-insurance"
       },
       "jsonLd": {
         "ko": {
@@ -4862,7 +4862,7 @@
           "@graph": [
             {
               "@type": "Article",
-              "@id": "https://dpick.pages.dev/korea-travel-insurance#article",
+              "@id": "https://dpick.net/korea-travel-insurance#article",
               "headline": "한국 출국·방문 여행자보험 비교 2026 — 외국인·장기체류자 안내",
               "description": "2026년 12월 21일 공식 자료 기준으로 SafetyWing Nomad Insurance, EKTA 요금·한도와 국민건강보험(NHIS) 외국인 가입 기준을 정리했습니다. 한국 거주 외국인의 해외여행·본국 방문, 한국 방문 외국인의 단기 체류 보험을 비교합니다.",
               "datePublished": "2026-12-21T05:00:00Z",
@@ -4873,20 +4873,20 @@
               "author": {
                 "@type": "Organization",
                 "name": "DPick",
-                "url": "https://dpick.pages.dev/"
+                "url": "https://dpick.net/"
               },
               "publisher": {
                 "@type": "Organization",
                 "name": "DPick",
-                "url": "https://dpick.pages.dev/",
+                "url": "https://dpick.net/",
                 "logo": {
                   "@type": "ImageObject",
-                  "url": "https://dpick.pages.dev/assets/icon-512.png"
+                  "url": "https://dpick.net/assets/icon-512.png"
                 }
               },
               "mainEntityOfPage": {
                 "@type": "WebPage",
-                "@id": "https://dpick.pages.dev/korea-travel-insurance"
+                "@id": "https://dpick.net/korea-travel-insurance"
               },
               "image": [
                 "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@c54331e8054e8b77671686ac5c70480445c8da14/assets/2026-12-21/dpick-money-20261221-insurance-01a.webp",
@@ -4895,12 +4895,12 @@
               "isPartOf": {
                 "@type": "WebSite",
                 "name": "DPick",
-                "url": "https://dpick.pages.dev/"
+                "url": "https://dpick.net/"
               }
             },
             {
               "@type": "FAQPage",
-              "@id": "https://dpick.pages.dev/korea-travel-insurance#faq",
+              "@id": "https://dpick.net/korea-travel-insurance#faq",
               "inLanguage": "ko-KR",
               "mainEntity": [
                 {
@@ -4968,7 +4968,7 @@
           "@graph": [
             {
               "@type": "Article",
-              "@id": "https://dpick.pages.dev/th/korea-travel-insurance#article",
+              "@id": "https://dpick.net/th/korea-travel-insurance#article",
               "headline": "ประกันเดินทางสำหรับคนต่างชาติในเกาหลี 2026 — คนพักอาศัยและผู้มาเยือน",
               "description": "สรุปค่าเบี้ย SafetyWing Nomad Insurance และ EKTA พร้อมเงื่อนไข NHIS สำหรับชาวต่างชาติ ณ 21 ธันวาคม 2026 ทั้งคนต่างชาติที่พักในเกาหลีและผู้มาเยือนระยะสั้น",
               "datePublished": "2026-12-21T05:00:00Z",
@@ -4979,20 +4979,20 @@
               "author": {
                 "@type": "Organization",
                 "name": "DPick",
-                "url": "https://dpick.pages.dev/"
+                "url": "https://dpick.net/"
               },
               "publisher": {
                 "@type": "Organization",
                 "name": "DPick",
-                "url": "https://dpick.pages.dev/",
+                "url": "https://dpick.net/",
                 "logo": {
                   "@type": "ImageObject",
-                  "url": "https://dpick.pages.dev/assets/icon-512.png"
+                  "url": "https://dpick.net/assets/icon-512.png"
                 }
               },
               "mainEntityOfPage": {
                 "@type": "WebPage",
-                "@id": "https://dpick.pages.dev/th/korea-travel-insurance"
+                "@id": "https://dpick.net/th/korea-travel-insurance"
               },
               "image": [
                 "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@c54331e8054e8b77671686ac5c70480445c8da14/assets/2026-12-21/dpick-money-20261221-insurance-01a.webp",
@@ -5001,12 +5001,12 @@
               "isPartOf": {
                 "@type": "WebSite",
                 "name": "DPick",
-                "url": "https://dpick.pages.dev/"
+                "url": "https://dpick.net/"
               }
             },
             {
               "@type": "FAQPage",
-              "@id": "https://dpick.pages.dev/th/korea-travel-insurance#faq",
+              "@id": "https://dpick.net/th/korea-travel-insurance#faq",
               "inLanguage": "th",
               "mainEntity": [
                 {
@@ -5074,7 +5074,7 @@
           "@graph": [
             {
               "@type": "Article",
-              "@id": "https://dpick.pages.dev/en/korea-travel-insurance#article",
+              "@id": "https://dpick.net/en/korea-travel-insurance#article",
               "headline": "Travel Insurance from Korea 2026: Plans for Foreign Residents & Visitors",
               "description": "SafetyWing Nomad Insurance and EKTA prices and limits plus NHIS rules for foreigners in Korea, from official sources checked December 21, 2026. For residents and visitors.",
               "datePublished": "2026-12-21T05:00:00Z",
@@ -5085,20 +5085,20 @@
               "author": {
                 "@type": "Organization",
                 "name": "DPick",
-                "url": "https://dpick.pages.dev/"
+                "url": "https://dpick.net/"
               },
               "publisher": {
                 "@type": "Organization",
                 "name": "DPick",
-                "url": "https://dpick.pages.dev/",
+                "url": "https://dpick.net/",
                 "logo": {
                   "@type": "ImageObject",
-                  "url": "https://dpick.pages.dev/assets/icon-512.png"
+                  "url": "https://dpick.net/assets/icon-512.png"
                 }
               },
               "mainEntityOfPage": {
                 "@type": "WebPage",
-                "@id": "https://dpick.pages.dev/en/korea-travel-insurance"
+                "@id": "https://dpick.net/en/korea-travel-insurance"
               },
               "image": [
                 "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@c54331e8054e8b77671686ac5c70480445c8da14/assets/2026-12-21/dpick-money-20261221-insurance-01a.webp",
@@ -5107,12 +5107,12 @@
               "isPartOf": {
                 "@type": "WebSite",
                 "name": "DPick",
-                "url": "https://dpick.pages.dev/"
+                "url": "https://dpick.net/"
               }
             },
             {
               "@type": "FAQPage",
-              "@id": "https://dpick.pages.dev/en/korea-travel-insurance#faq",
+              "@id": "https://dpick.net/en/korea-travel-insurance#faq",
               "inLanguage": "en",
               "mainEntity": [
                 {
@@ -6304,7 +6304,7 @@
       "id": "U30-04",
       "scope": "esim",
       "item": "통신 3사·알뜰폰 제휴 링크 유무",
-      "why": "현재 디픽에 해당 제휴 없음",
+      "why": "현재 디픽넷에 해당 제휴 없음",
       "how": "각 사 제휴 프로그램 확인(없으면 직링크 유지)"
     },
     {
@@ -6360,7 +6360,7 @@
       "id": "U30-12",
       "scope": "transport",
       "item": "DiscoverCars·QEEQ·Trip.com 렌터카 제휴 승인·딥링크",
-      "why": "조사 기준 신규 가입 필요, 현재 디픽 제휴 계정·링크 미확인",
+      "why": "조사 기준 신규 가입 필요, 현재 디픽넷 제휴 계정·링크 미확인",
       "how": "각 제휴 프로그램 가입·승인 후 대시보드 링크 발급"
     },
     {
@@ -6415,7 +6415,7 @@
     {
       "id": "U30-20",
       "scope": "insurance",
-      "item": "SafetyWing·EKTA·Insubuy의 디픽 제휴 승인 여부",
+      "item": "SafetyWing·EKTA·Insubuy의 디픽넷 제휴 승인 여부",
       "why": "기존 조사는 신규 가입 필요로 정리, 현재 Travelpayouts 계정 내 EKTA 노출·승인 여부 미확인",
       "how": "Travelpayouts 대시보드에서 EKTA·Insubuy 승인 확인, SafetyWing Ambassador 별도 신청"
     },

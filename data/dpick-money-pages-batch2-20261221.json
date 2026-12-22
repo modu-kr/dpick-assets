@@ -7,7 +7,7 @@
   "generatedAt": "2026-12-21T18:38:00+09:00",
   "generatedAtKst": "2026-12-21 18:38 KST",
   "checkedAtKst": "2026-12-21 18:22~18:38 KST",
-  "site": "https://dpick.pages.dev",
+  "site": "https://dpick.net",
   "languages": [
    "ko",
    "th",
@@ -15,15 +15,15 @@
   ],
   "defaultLanguage": "ko",
   "urlRule": {
-   "ko": "https://dpick.pages.dev/{slug} (접두 없음)",
-   "th": "https://dpick.pages.dev/th/{slug}",
-   "en": "https://dpick.pages.dev/en/{slug}",
+   "ko": "https://dpick.net/{slug} (접두 없음)",
+   "th": "https://dpick.net/th/{slug}",
+   "en": "https://dpick.net/en/{slug}",
    "trailingSlash": "없음(언어 홈만 /th/·/en/)",
    "note": "한국어는 접두 없음, 영어 /en, 태국어 /th, hreflang 4줄(ko·th·en·x-default=ko). /calc/living-cost는 기존 /calc/{id} 경로 규칙과 같은 경로형 slug다."
   },
   "fxReference": {
    "usdKrw": 1350,
-   "note": "디픽 참고 환율(실시간 환율 아님). USD 가격은 공식 페이지 ?currency=USD 확인값."
+   "note": "디픽넷 참고 환율(실시간 환율 아님). USD 가격은 공식 페이지 ?currency=USD 확인값."
   },
   "sourceCount": 63,
   "unverifiedCount": 18,
@@ -57,7 +57,7 @@
     "อาจจะได้รับ",
     "อาจได้"
    ],
-   "koExample": "이 페이지에는 제휴 마케팅 링크가 포함되어 있으며, 디픽은 독자가 해당 링크를 통해 구매를 완료할 경우 제휴 수수료를 제공받습니다.",
+   "koExample": "이 페이지에는 제휴 마케팅 링크가 포함되어 있으며, 디픽넷은 독자가 해당 링크를 통해 구매를 완료할 경우 제휴 수수료를 제공받습니다.",
    "thExample": "หน้านี้มีลิงก์พันธมิตร (affiliate) และ DPick ได้รับค่าคอมมิชชันเมื่อผู้อ่านทำการซื้อให้เสร็จสิ้นผ่านลิงก์ดังกล่าว",
    "enExample": "This page contains affiliate links. DPick receives a commission when a reader completes a purchase through these links."
   },
@@ -89,21 +89,21 @@
  "publishing": {
   "delivery": "JSON 1건 + 페이지당 16:9 WebP 이미지 2장 슬롯(총 4장). KV PUT 0건(정적 HTML 6장).",
   "staticUrls": [
-   "https://dpick.pages.dev/calc/living-cost",
-   "https://dpick.pages.dev/th/calc/living-cost",
-   "https://dpick.pages.dev/en/calc/living-cost",
-   "https://dpick.pages.dev/start-korea",
-   "https://dpick.pages.dev/th/start-korea",
-   "https://dpick.pages.dev/en/start-korea"
+   "https://dpick.net/calc/living-cost",
+   "https://dpick.net/th/calc/living-cost",
+   "https://dpick.net/en/calc/living-cost",
+   "https://dpick.net/start-korea",
+   "https://dpick.net/th/start-korea",
+   "https://dpick.net/en/start-korea"
   ],
   "pages": [
    {
     "slug": "calc/living-cost",
     "priority": "P1",
     "urls": {
-     "ko": "https://dpick.pages.dev/calc/living-cost",
-     "th": "https://dpick.pages.dev/th/calc/living-cost",
-     "en": "https://dpick.pages.dev/en/calc/living-cost"
+     "ko": "https://dpick.net/calc/living-cost",
+     "th": "https://dpick.net/th/calc/living-cost",
+     "en": "https://dpick.net/en/calc/living-cost"
     },
     "readMinutes": 8
    },
@@ -111,9 +111,9 @@
     "slug": "start-korea",
     "priority": "P2",
     "urls": {
-     "ko": "https://dpick.pages.dev/start-korea",
-     "th": "https://dpick.pages.dev/th/start-korea",
-     "en": "https://dpick.pages.dev/en/start-korea"
+     "ko": "https://dpick.net/start-korea",
+     "th": "https://dpick.net/th/start-korea",
+     "en": "https://dpick.net/en/start-korea"
     },
     "readMinutes": 9
    }
@@ -182,7 +182,7 @@
    "readMinutes": 8,
    "meta": {
     "ko": {
-     "title": "한국 한 달 생활비 계산 2026 — 월급·4대보험·월세·송금 비교 | 디픽 (DPick)",
+     "title": "한국 한 달 생활비 계산 2026 — 월급·4대보험·월세·송금 비교 | 디픽넷 (DPick)",
      "description": "2026년 12월 21일 공식 자료 기준으로 한국 생활비를 계산합니다. 2026 최저임금 월 2,156,880원, 4대보험 근로자 부담률, 전기·도시가스·수도 요금, 서울 원룸 월세, 한국→태국 해외송금 수수료를 비교합니다.",
      "keywords": [
       "한국 한달 생활비",
@@ -200,19 +200,19 @@
       "en_US"
      ],
      "inLanguage": "ko-KR",
-     "canonical": "https://dpick.pages.dev/calc/living-cost",
+     "canonical": "https://dpick.net/calc/living-cost",
      "robots": "index, follow, max-image-preview:large",
      "hreflang": {
-      "ko": "https://dpick.pages.dev/calc/living-cost",
-      "th": "https://dpick.pages.dev/th/calc/living-cost",
-      "en": "https://dpick.pages.dev/en/calc/living-cost",
-      "x-default": "https://dpick.pages.dev/calc/living-cost"
+      "ko": "https://dpick.net/calc/living-cost",
+      "th": "https://dpick.net/th/calc/living-cost",
+      "en": "https://dpick.net/en/calc/living-cost",
+      "x-default": "https://dpick.net/calc/living-cost"
      },
      "og": {
       "type": "article",
       "site_name": "DPick",
-      "url": "https://dpick.pages.dev/calc/living-cost",
-      "title": "한국 한 달 생활비 계산 2026 — 월급·4대보험·월세·송금 비교 | 디픽 (DPick)",
+      "url": "https://dpick.net/calc/living-cost",
+      "title": "한국 한 달 생활비 계산 2026 — 월급·4대보험·월세·송금 비교 | 디픽넷 (DPick)",
       "description": "2026년 12월 21일 공식 자료 기준으로 한국 생활비를 계산합니다. 2026 최저임금 월 2,156,880원, 4대보험 근로자 부담률, 전기·도시가스·수도 요금, 서울 원룸 월세, 한국→태국 해외송금 수수료를 비교합니다.",
       "locale": "ko_KR",
       "locale_alternate": [
@@ -241,18 +241,18 @@
       "en_US"
      ],
      "inLanguage": "th-TH",
-     "canonical": "https://dpick.pages.dev/th/calc/living-cost",
+     "canonical": "https://dpick.net/th/calc/living-cost",
      "robots": "index, follow, max-image-preview:large",
      "hreflang": {
-      "ko": "https://dpick.pages.dev/calc/living-cost",
-      "th": "https://dpick.pages.dev/th/calc/living-cost",
-      "en": "https://dpick.pages.dev/en/calc/living-cost",
-      "x-default": "https://dpick.pages.dev/calc/living-cost"
+      "ko": "https://dpick.net/calc/living-cost",
+      "th": "https://dpick.net/th/calc/living-cost",
+      "en": "https://dpick.net/en/calc/living-cost",
+      "x-default": "https://dpick.net/calc/living-cost"
      },
      "og": {
       "type": "article",
       "site_name": "DPick",
-      "url": "https://dpick.pages.dev/th/calc/living-cost",
+      "url": "https://dpick.net/th/calc/living-cost",
       "title": "ค่าครองชีพเกาหลี 2026 — เงินเดือน ประกันสังคม ค่าเช่า ค่าส่งเงิน | DPick",
       "description": "คำนวณค่าครองชีพต่อเดือนในเกาหลีจากแหล่งทางการ ณ วันที่ 21 ธันวาคม 2026: ค่าแรงขั้นต่ำ 2,156,880 วอน ประกันสังคม 4 ประเภท ค่าไฟ แก๊ส ค่าน้ำ ค่าเช่าห้องในโซล และค่าธรรมเนียมโอนเงินกลับไทย",
       "locale": "th_TH",
@@ -282,18 +282,18 @@
       "th_TH"
      ],
      "inLanguage": "en-US",
-     "canonical": "https://dpick.pages.dev/en/calc/living-cost",
+     "canonical": "https://dpick.net/en/calc/living-cost",
      "robots": "index, follow, max-image-preview:large",
      "hreflang": {
-      "ko": "https://dpick.pages.dev/calc/living-cost",
-      "th": "https://dpick.pages.dev/th/calc/living-cost",
-      "en": "https://dpick.pages.dev/en/calc/living-cost",
-      "x-default": "https://dpick.pages.dev/calc/living-cost"
+      "ko": "https://dpick.net/calc/living-cost",
+      "th": "https://dpick.net/th/calc/living-cost",
+      "en": "https://dpick.net/en/calc/living-cost",
+      "x-default": "https://dpick.net/calc/living-cost"
      },
      "og": {
       "type": "article",
       "site_name": "DPick",
-      "url": "https://dpick.pages.dev/en/calc/living-cost",
+      "url": "https://dpick.net/en/calc/living-cost",
       "title": "Cost of Living in Korea 2026 — Monthly Budget & Remittance | DPick",
       "description": "Calculate your monthly cost of living in Korea from official data checked December 21, 2026: minimum wage, social insurance, electricity, gas, water, Seoul studio rent and remittance fees to Thailand.",
       "locale": "en_US",
@@ -1435,7 +1435,7 @@
      "notes": {
       "ko": [
        "수수료가 낮아도 적용 환율이 불리하면 최종 수취액이 줄어듭니다. 같은 원화 금액을 보낼 때 각 서비스의 최종 수취액과 실효 환율을 비교하세요.",
-       "WireBarley는 현재 디픽 제휴 승인 전이라 이 페이지에서 제휴 링크로 연결하지 않습니다. 위 금액은 공식 화면·보도 확인값이며 환율·쿠폰·수수료는 시점에 따라 달라집니다.",
+       "WireBarley는 현재 디픽넷 제휴 승인 전이라 이 페이지에서 제휴 링크로 연결하지 않습니다. 위 금액은 공식 화면·보도 확인값이며 환율·쿠폰·수수료는 시점에 따라 달라집니다.",
        "한국에서 해외로 보내는 무증빙 송금 한도는 금융권 합산 연 US$50,000으로 안내됩니다. 송금 서비스·고객 조건에 따라 달라질 수 있습니다.",
        "Wise는 한국 원화 은행계좌에서 해외로 직접 충전·송금할 수 없습니다(Wise 계좌에 이미 보유한 KRW만 해외 송금 가능).",
        "시중은행 수수료는 금액 구간·채널·환율 우대에 따라 달라지며, 위 KB 환율은 2026-12-18 764회차 고시값입니다."
@@ -1518,7 +1518,7 @@
       "paragraphs": [
        "해외송금 비용은 ① 송금 수수료 ② 적용 환율과 시장 환율의 차이(환율 스프레드) ③ 수취 은행 수수료로 나뉩니다. 수수료가 0원이어도 적용 환율이 불리하면 받는 돈이 적을 수 있습니다.",
        "2026년 12월 21일 공식 안내 기준으로 WireBarley는 한국발 50만원 이상 수수료가 면제(50만원 미만 최대 5,000원), Hanpass는 무료~건당 최대 5,000원, E9pay는 태국 계좌송금 건당 5,000원입니다. 외국인·비거주자의 SentBe 한도는 건당 US$5,000·연 US$50,000입니다.",
-       "송금 전 각 앱에서 같은 원화 금액을 넣고 태국 계좌에 도착하는 바트를 비교하세요. WireBarley는 현재 디픽 제휴 승인 전이므로 이 페이지에서는 제휴 링크를 제공하지 않고 공식 안내만 소개합니다.",
+       "송금 전 각 앱에서 같은 원화 금액을 넣고 태국 계좌에 도착하는 바트를 비교하세요. WireBarley는 현재 디픽넷 제휴 승인 전이므로 이 페이지에서는 제휴 링크를 제공하지 않고 공식 안내만 소개합니다.",
        "은행도 비교 대상입니다. 신한은행의 100바트 해외송금은 외국인 거주자 개인 전용으로 SOL Global 앱에서 건당 수수료 100 THB, 건당·1일 50만 THB, 연 US$5만 한도이며 Kasikorn 영업시간 내 1시간 내 입금됩니다. KB국민은행은 USD 5,000 상당 이하 3,000원·초과 5,000원에 전신료 5,000원, 신한은행 일반 해외송금은 5,000~25,000원에 전신료 8,000원, 카카오뱅크는 4,900원(전신료 면제, 태국 중개·수취 수수료는 수취인 부담)입니다. Wise는 한국 원화 계좌에서 해외로 직접 충전·송금할 수 없습니다."
       ]
      },
@@ -1677,7 +1677,7 @@
    },
    "cautions": {
     "ko": [
-     "이 글은 공개된 공식 자료를 바탕으로 디픽이 정리한 정보 안내이며, 투자·세무·법률 자문이 아닙니다.",
+     "이 글은 공개된 공식 자료를 바탕으로 디픽넷이 정리한 정보 안내이며, 투자·세무·법률 자문이 아닙니다.",
      "최저임금·보험료율·요금·환율·월세는 2026년 12월 21일 확인 시점 기준이며 변경될 수 있습니다.",
      "가계동향조사 금액은 전국 1인 이상 가구당 월평균으로 1인 가구 기준이 아니며, 지역·소득·가구 구성에 따라 달라집니다.",
      "해외송금 수수료·환율·한도는 앱 신청 화면의 최종 확인값이 우선하고, 외국인 한도는 국적·체류자격·은행에 따라 다릅니다.",
@@ -1803,7 +1803,7 @@
     ]
    },
    "disclosure": {
-    "ko": "이 페이지에는 제휴 마케팅 링크가 포함되어 있으며, 디픽은 독자가 해당 링크를 통해 구매를 완료할 경우 제휴 수수료를 제공받습니다. 가격과 조건은 2026년 12월 21일 공식 페이지 기준이며 변동될 수 있습니다.",
+    "ko": "이 페이지에는 제휴 마케팅 링크가 포함되어 있으며, 디픽넷은 독자가 해당 링크를 통해 구매를 완료할 경우 제휴 수수료를 제공받습니다. 가격과 조건은 2026년 12월 21일 공식 페이지 기준이며 변동될 수 있습니다.",
     "th": "หน้านี้มีลิงก์พันธมิตร (affiliate) และ DPick ได้รับค่าคอมมิชชันเมื่อผู้อ่านทำการซื้อให้เสร็จสิ้นผ่านลิงก์ดังกล่าว ราคาและเงื่อนไขเป็นไปตามหน้าทางการ ณ วันที่ 21 ธันวาคม 2026 และอาจเปลี่ยนแปลงได้",
     "en": "This page contains affiliate links. DPick receives a commission when a reader completes a purchase through these links. Prices and terms reflect official pages as of December 21, 2026 and may change."
    },
@@ -2055,20 +2055,20 @@
     }
    ],
    "urls": {
-    "ko": "https://dpick.pages.dev/calc/living-cost",
-    "th": "https://dpick.pages.dev/th/calc/living-cost",
-    "en": "https://dpick.pages.dev/en/calc/living-cost"
+    "ko": "https://dpick.net/calc/living-cost",
+    "th": "https://dpick.net/th/calc/living-cost",
+    "en": "https://dpick.net/en/calc/living-cost"
    },
    "hreflang": {
-    "ko": "https://dpick.pages.dev/calc/living-cost",
-    "th": "https://dpick.pages.dev/th/calc/living-cost",
-    "en": "https://dpick.pages.dev/en/calc/living-cost",
-    "x-default": "https://dpick.pages.dev/calc/living-cost"
+    "ko": "https://dpick.net/calc/living-cost",
+    "th": "https://dpick.net/th/calc/living-cost",
+    "en": "https://dpick.net/en/calc/living-cost",
+    "x-default": "https://dpick.net/calc/living-cost"
    },
    "canonicalByLang": {
-    "ko": "https://dpick.pages.dev/calc/living-cost",
-    "th": "https://dpick.pages.dev/th/calc/living-cost",
-    "en": "https://dpick.pages.dev/en/calc/living-cost"
+    "ko": "https://dpick.net/calc/living-cost",
+    "th": "https://dpick.net/th/calc/living-cost",
+    "en": "https://dpick.net/en/calc/living-cost"
    },
    "sourceIds": [
     "S39-01",
@@ -2139,7 +2139,7 @@
      "@graph": [
       {
        "@type": "Article",
-       "@id": "https://dpick.pages.dev/calc/living-cost#article",
+       "@id": "https://dpick.net/calc/living-cost#article",
        "headline": "한국 생활비·송금 가이드 2026 — 월급에서 얼마가 남을까",
        "description": "2026년 12월 21일 공식 자료 기준으로 한국 생활비를 계산합니다. 2026 최저임금 월 2,156,880원, 4대보험 근로자 부담률, 전기·도시가스·수도 요금, 서울 원룸 월세, 한국→태국 해외송금 수수료를 비교합니다.",
        "datePublished": "2026-12-21T09:38:00Z",
@@ -2150,20 +2150,20 @@
        "author": {
         "@type": "Organization",
         "name": "DPick",
-        "url": "https://dpick.pages.dev/"
+        "url": "https://dpick.net/"
        },
        "publisher": {
         "@type": "Organization",
         "name": "DPick",
-        "url": "https://dpick.pages.dev/",
+        "url": "https://dpick.net/",
         "logo": {
          "@type": "ImageObject",
-         "url": "https://dpick.pages.dev/assets/icon-512.png"
+         "url": "https://dpick.net/assets/icon-512.png"
         }
        },
        "mainEntityOfPage": {
         "@type": "WebPage",
-        "@id": "https://dpick.pages.dev/calc/living-cost"
+        "@id": "https://dpick.net/calc/living-cost"
        },
        "image": [
         "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@9e9c44bd73c9da1af5c266dd2087303551f950ed/assets/2026-12-21/dpick-money-20261221-livingcost-01a.webp",
@@ -2172,12 +2172,12 @@
        "isPartOf": {
         "@type": "WebSite",
         "name": "DPick",
-        "url": "https://dpick.pages.dev/"
+        "url": "https://dpick.net/"
        }
       },
       {
        "@type": "FAQPage",
-       "@id": "https://dpick.pages.dev/calc/living-cost#faq",
+       "@id": "https://dpick.net/calc/living-cost#faq",
        "inLanguage": "ko-KR",
        "mainEntity": [
         {
@@ -2253,7 +2253,7 @@
      "@graph": [
       {
        "@type": "Article",
-       "@id": "https://dpick.pages.dev/th/calc/living-cost#article",
+       "@id": "https://dpick.net/th/calc/living-cost#article",
        "headline": "ค่าครองชีพและวิธีคำนวณเงินส่งกลับบ้านในเกาหลี 2026 — เงินเดือนเหลือเท่าไร",
        "description": "คำนวณค่าครองชีพต่อเดือนในเกาหลีจากแหล่งทางการ ณ วันที่ 21 ธันวาคม 2026: ค่าแรงขั้นต่ำ 2,156,880 วอน ประกันสังคม 4 ประเภท ค่าไฟ แก๊ส ค่าน้ำ ค่าเช่าห้องในโซล และค่าธรรมเนียมโอนเงินกลับไทย",
        "datePublished": "2026-12-21T09:38:00Z",
@@ -2264,20 +2264,20 @@
        "author": {
         "@type": "Organization",
         "name": "DPick",
-        "url": "https://dpick.pages.dev/"
+        "url": "https://dpick.net/"
        },
        "publisher": {
         "@type": "Organization",
         "name": "DPick",
-        "url": "https://dpick.pages.dev/",
+        "url": "https://dpick.net/",
         "logo": {
          "@type": "ImageObject",
-         "url": "https://dpick.pages.dev/assets/icon-512.png"
+         "url": "https://dpick.net/assets/icon-512.png"
         }
        },
        "mainEntityOfPage": {
         "@type": "WebPage",
-        "@id": "https://dpick.pages.dev/th/calc/living-cost"
+        "@id": "https://dpick.net/th/calc/living-cost"
        },
        "image": [
         "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@9e9c44bd73c9da1af5c266dd2087303551f950ed/assets/2026-12-21/dpick-money-20261221-livingcost-01a.webp",
@@ -2286,12 +2286,12 @@
        "isPartOf": {
         "@type": "WebSite",
         "name": "DPick",
-        "url": "https://dpick.pages.dev/"
+        "url": "https://dpick.net/"
        }
       },
       {
        "@type": "FAQPage",
-       "@id": "https://dpick.pages.dev/th/calc/living-cost#faq",
+       "@id": "https://dpick.net/th/calc/living-cost#faq",
        "inLanguage": "th-TH",
        "mainEntity": [
         {
@@ -2367,7 +2367,7 @@
      "@graph": [
       {
        "@type": "Article",
-       "@id": "https://dpick.pages.dev/en/calc/living-cost#article",
+       "@id": "https://dpick.net/en/calc/living-cost#article",
        "headline": "Korea Living Cost & Remittance Guide 2026: How Much Is Left From Your Paycheck",
        "description": "Calculate your monthly cost of living in Korea from official data checked December 21, 2026: minimum wage, social insurance, electricity, gas, water, Seoul studio rent and remittance fees to Thailand.",
        "datePublished": "2026-12-21T09:38:00Z",
@@ -2378,20 +2378,20 @@
        "author": {
         "@type": "Organization",
         "name": "DPick",
-        "url": "https://dpick.pages.dev/"
+        "url": "https://dpick.net/"
        },
        "publisher": {
         "@type": "Organization",
         "name": "DPick",
-        "url": "https://dpick.pages.dev/",
+        "url": "https://dpick.net/",
         "logo": {
          "@type": "ImageObject",
-         "url": "https://dpick.pages.dev/assets/icon-512.png"
+         "url": "https://dpick.net/assets/icon-512.png"
         }
        },
        "mainEntityOfPage": {
         "@type": "WebPage",
-        "@id": "https://dpick.pages.dev/en/calc/living-cost"
+        "@id": "https://dpick.net/en/calc/living-cost"
        },
        "image": [
         "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@9e9c44bd73c9da1af5c266dd2087303551f950ed/assets/2026-12-21/dpick-money-20261221-livingcost-01a.webp",
@@ -2400,12 +2400,12 @@
        "isPartOf": {
         "@type": "WebSite",
         "name": "DPick",
-        "url": "https://dpick.pages.dev/"
+        "url": "https://dpick.net/"
        }
       },
       {
        "@type": "FAQPage",
-       "@id": "https://dpick.pages.dev/en/calc/living-cost#faq",
+       "@id": "https://dpick.net/en/calc/living-cost#faq",
        "inLanguage": "en-US",
        "mainEntity": [
         {
@@ -2485,7 +2485,7 @@
    "readMinutes": 9,
    "meta": {
     "ko": {
-     "title": "한국 첫 90일 체크리스트 2026 — 외국인등록·은행·휴대폰·건강보험 | 디픽 (DPick)",
+     "title": "한국 첫 90일 체크리스트 2026 — 외국인등록·은행·휴대폰·건강보험 | 디픽넷 (DPick)",
      "description": "한국 입국 후 90일 동안 할 일을 2026년 12월 21일 공식 자료 기준으로 정리했습니다. 외국인등록 90일·수수료 35,000원, 체류지 변경 15일, 은행 계좌, 휴대폰, 국민건강보험(NHIS), 국민연금, 연말정산·송금까지 단계별로 확인하세요.",
      "keywords": [
       "한국 입국 후 할 일",
@@ -2503,19 +2503,19 @@
       "en_US"
      ],
      "inLanguage": "ko-KR",
-     "canonical": "https://dpick.pages.dev/start-korea",
+     "canonical": "https://dpick.net/start-korea",
      "robots": "index, follow, max-image-preview:large",
      "hreflang": {
-      "ko": "https://dpick.pages.dev/start-korea",
-      "th": "https://dpick.pages.dev/th/start-korea",
-      "en": "https://dpick.pages.dev/en/start-korea",
-      "x-default": "https://dpick.pages.dev/start-korea"
+      "ko": "https://dpick.net/start-korea",
+      "th": "https://dpick.net/th/start-korea",
+      "en": "https://dpick.net/en/start-korea",
+      "x-default": "https://dpick.net/start-korea"
      },
      "og": {
       "type": "article",
       "site_name": "DPick",
-      "url": "https://dpick.pages.dev/start-korea",
-      "title": "한국 첫 90일 체크리스트 2026 — 외국인등록·은행·휴대폰·건강보험 | 디픽 (DPick)",
+      "url": "https://dpick.net/start-korea",
+      "title": "한국 첫 90일 체크리스트 2026 — 외국인등록·은행·휴대폰·건강보험 | 디픽넷 (DPick)",
       "description": "한국 입국 후 90일 동안 할 일을 2026년 12월 21일 공식 자료 기준으로 정리했습니다. 외국인등록 90일·수수료 35,000원, 체류지 변경 15일, 은행 계좌, 휴대폰, 국민건강보험(NHIS), 국민연금, 연말정산·송금까지 단계별로 확인하세요.",
       "locale": "ko_KR",
       "locale_alternate": [
@@ -2544,18 +2544,18 @@
       "en_US"
      ],
      "inLanguage": "th-TH",
-     "canonical": "https://dpick.pages.dev/th/start-korea",
+     "canonical": "https://dpick.net/th/start-korea",
      "robots": "index, follow, max-image-preview:large",
      "hreflang": {
-      "ko": "https://dpick.pages.dev/start-korea",
-      "th": "https://dpick.pages.dev/th/start-korea",
-      "en": "https://dpick.pages.dev/en/start-korea",
-      "x-default": "https://dpick.pages.dev/start-korea"
+      "ko": "https://dpick.net/start-korea",
+      "th": "https://dpick.net/th/start-korea",
+      "en": "https://dpick.net/en/start-korea",
+      "x-default": "https://dpick.net/start-korea"
      },
      "og": {
       "type": "article",
       "site_name": "DPick",
-      "url": "https://dpick.pages.dev/th/start-korea",
+      "url": "https://dpick.net/th/start-korea",
       "title": "90 วันแรกในเกาหลี 2026 — ขึ้นทะเบียน เปิดบัญชี มือถือ ประกัน | DPick",
       "description": "รายการที่ต้องทำภายใน 90 วันหลังเข้าเกาหลีจากแหล่งทางการ ณ วันที่ 21 ธันวาคม 2026: ขึ้นทะเบียนคนต่างด้าว 90 วัน (35,000 วอน) แจ้งย้ายที่พัก 15 วัน เปิดบัญชี มือถือ ประกันสุขภาพ (NHIS) และประกันบำนาญ",
       "locale": "th_TH",
@@ -2585,18 +2585,18 @@
       "th_TH"
      ],
      "inLanguage": "en-US",
-     "canonical": "https://dpick.pages.dev/en/start-korea",
+     "canonical": "https://dpick.net/en/start-korea",
      "robots": "index, follow, max-image-preview:large",
      "hreflang": {
-      "ko": "https://dpick.pages.dev/start-korea",
-      "th": "https://dpick.pages.dev/th/start-korea",
-      "en": "https://dpick.pages.dev/en/start-korea",
-      "x-default": "https://dpick.pages.dev/start-korea"
+      "ko": "https://dpick.net/start-korea",
+      "th": "https://dpick.net/th/start-korea",
+      "en": "https://dpick.net/en/start-korea",
+      "x-default": "https://dpick.net/start-korea"
      },
      "og": {
       "type": "article",
       "site_name": "DPick",
-      "url": "https://dpick.pages.dev/en/start-korea",
+      "url": "https://dpick.net/en/start-korea",
       "title": "First 90 Days in Korea 2026 — ARC, Bank, Phone & Insurance | DPick",
       "description": "First 90 days in Korea, from official sources checked December 21, 2026: alien registration in 90 days (KRW 35,000), address change in 15 days, bank account, phone, NHIS, pension and tax.",
       "locale": "en_US",
@@ -3897,7 +3897,7 @@
    },
    "cautions": {
     "ko": [
-     "이 글은 공개된 공식 자료를 바탕으로 디픽이 정리한 일반 정보이며 법률·행정·세무·노무 자문이 아닙니다. 비자·체류 결정은 출입국·외국인청과 1345에서 확인하세요.",
+     "이 글은 공개된 공식 자료를 바탕으로 디픽넷이 정리한 일반 정보이며 법률·행정·세무·노무 자문이 아닙니다. 비자·체류 결정은 출입국·외국인청과 1345에서 확인하세요.",
      "수수료·요금·보험료·기한은 2026년 12월 21일 공식 자료 기준이며 변경될 수 있습니다.",
      "외국인등록·체류지 변경 기한을 넘기면 과태료·범칙금이 부과될 수 있고, 등록증을 소지하지 않아도 최대 100만원 범칙금 대상이 될 수 있습니다.",
      "은행은 거래 목적 증빙에 따라 계좌 개설을 거절하거나 한도제한계좌로 개설할 수 있습니다. 서류 인정 기준은 은행마다 다릅니다.",
@@ -4023,7 +4023,7 @@
     ]
    },
    "disclosure": {
-    "ko": "이 페이지에는 제휴 마케팅 링크가 포함되어 있으며, 디픽은 독자가 해당 링크를 통해 구매를 완료할 경우 제휴 수수료를 제공받습니다. 가격과 조건은 2026년 12월 21일 공식 페이지 기준이며 변동될 수 있습니다.",
+    "ko": "이 페이지에는 제휴 마케팅 링크가 포함되어 있으며, 디픽넷은 독자가 해당 링크를 통해 구매를 완료할 경우 제휴 수수료를 제공받습니다. 가격과 조건은 2026년 12월 21일 공식 페이지 기준이며 변동될 수 있습니다.",
     "th": "หน้านี้มีลิงก์พันธมิตร (affiliate) และ DPick ได้รับค่าคอมมิชชันเมื่อผู้อ่านทำการซื้อให้เสร็จสิ้นผ่านลิงก์ดังกล่าว ราคาและเงื่อนไขเป็นไปตามหน้าทางการ ณ วันที่ 21 ธันวาคม 2026 และอาจเปลี่ยนแปลงได้",
     "en": "This page contains affiliate links. DPick receives a commission when a reader completes a purchase through these links. Prices and terms reflect official pages as of December 21, 2026 and may change."
    },
@@ -4368,20 +4368,20 @@
     }
    ],
    "urls": {
-    "ko": "https://dpick.pages.dev/start-korea",
-    "th": "https://dpick.pages.dev/th/start-korea",
-    "en": "https://dpick.pages.dev/en/start-korea"
+    "ko": "https://dpick.net/start-korea",
+    "th": "https://dpick.net/th/start-korea",
+    "en": "https://dpick.net/en/start-korea"
    },
    "hreflang": {
-    "ko": "https://dpick.pages.dev/start-korea",
-    "th": "https://dpick.pages.dev/th/start-korea",
-    "en": "https://dpick.pages.dev/en/start-korea",
-    "x-default": "https://dpick.pages.dev/start-korea"
+    "ko": "https://dpick.net/start-korea",
+    "th": "https://dpick.net/th/start-korea",
+    "en": "https://dpick.net/en/start-korea",
+    "x-default": "https://dpick.net/start-korea"
    },
    "canonicalByLang": {
-    "ko": "https://dpick.pages.dev/start-korea",
-    "th": "https://dpick.pages.dev/th/start-korea",
-    "en": "https://dpick.pages.dev/en/start-korea"
+    "ko": "https://dpick.net/start-korea",
+    "th": "https://dpick.net/th/start-korea",
+    "en": "https://dpick.net/en/start-korea"
    },
    "sourceIds": [
     "S39-27",
@@ -4446,7 +4446,7 @@
      "@graph": [
       {
        "@type": "Article",
-       "@id": "https://dpick.pages.dev/start-korea#article",
+       "@id": "https://dpick.net/start-korea#article",
        "headline": "한국 첫 90일 정착 체크리스트 2026 — 외국인등록·은행·휴대폰·보험",
        "description": "한국 입국 후 90일 동안 할 일을 2026년 12월 21일 공식 자료 기준으로 정리했습니다. 외국인등록 90일·수수료 35,000원, 체류지 변경 15일, 은행 계좌, 휴대폰, 국민건강보험(NHIS), 국민연금, 연말정산·송금까지 단계별로 확인하세요.",
        "datePublished": "2026-12-21T09:38:00Z",
@@ -4457,20 +4457,20 @@
        "author": {
         "@type": "Organization",
         "name": "DPick",
-        "url": "https://dpick.pages.dev/"
+        "url": "https://dpick.net/"
        },
        "publisher": {
         "@type": "Organization",
         "name": "DPick",
-        "url": "https://dpick.pages.dev/",
+        "url": "https://dpick.net/",
         "logo": {
          "@type": "ImageObject",
-         "url": "https://dpick.pages.dev/assets/icon-512.png"
+         "url": "https://dpick.net/assets/icon-512.png"
         }
        },
        "mainEntityOfPage": {
         "@type": "WebPage",
-        "@id": "https://dpick.pages.dev/start-korea"
+        "@id": "https://dpick.net/start-korea"
        },
        "image": [
         "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@9e9c44bd73c9da1af5c266dd2087303551f950ed/assets/2026-12-21/dpick-money-20261221-startkorea-01a.webp",
@@ -4479,12 +4479,12 @@
        "isPartOf": {
         "@type": "WebSite",
         "name": "DPick",
-        "url": "https://dpick.pages.dev/"
+        "url": "https://dpick.net/"
        }
       },
       {
        "@type": "FAQPage",
-       "@id": "https://dpick.pages.dev/start-korea#faq",
+       "@id": "https://dpick.net/start-korea#faq",
        "inLanguage": "ko-KR",
        "mainEntity": [
         {
@@ -4560,7 +4560,7 @@
      "@graph": [
       {
        "@type": "Article",
-       "@id": "https://dpick.pages.dev/th/start-korea#article",
+       "@id": "https://dpick.net/th/start-korea#article",
        "headline": "รายการตรวจสอบ 90 วันแรกในเกาหลี 2026 — ขึ้นทะเบียนคนต่างด้าว ธนาคาร มือถือ ประกัน",
        "description": "รายการที่ต้องทำภายใน 90 วันหลังเข้าเกาหลีจากแหล่งทางการ ณ วันที่ 21 ธันวาคม 2026: ขึ้นทะเบียนคนต่างด้าว 90 วัน (35,000 วอน) แจ้งย้ายที่พัก 15 วัน เปิดบัญชี มือถือ ประกันสุขภาพ (NHIS) และประกันบำนาญ",
        "datePublished": "2026-12-21T09:38:00Z",
@@ -4571,20 +4571,20 @@
        "author": {
         "@type": "Organization",
         "name": "DPick",
-        "url": "https://dpick.pages.dev/"
+        "url": "https://dpick.net/"
        },
        "publisher": {
         "@type": "Organization",
         "name": "DPick",
-        "url": "https://dpick.pages.dev/",
+        "url": "https://dpick.net/",
         "logo": {
          "@type": "ImageObject",
-         "url": "https://dpick.pages.dev/assets/icon-512.png"
+         "url": "https://dpick.net/assets/icon-512.png"
         }
        },
        "mainEntityOfPage": {
         "@type": "WebPage",
-        "@id": "https://dpick.pages.dev/th/start-korea"
+        "@id": "https://dpick.net/th/start-korea"
        },
        "image": [
         "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@9e9c44bd73c9da1af5c266dd2087303551f950ed/assets/2026-12-21/dpick-money-20261221-startkorea-01a.webp",
@@ -4593,12 +4593,12 @@
        "isPartOf": {
         "@type": "WebSite",
         "name": "DPick",
-        "url": "https://dpick.pages.dev/"
+        "url": "https://dpick.net/"
        }
       },
       {
        "@type": "FAQPage",
-       "@id": "https://dpick.pages.dev/th/start-korea#faq",
+       "@id": "https://dpick.net/th/start-korea#faq",
        "inLanguage": "th-TH",
        "mainEntity": [
         {
@@ -4674,7 +4674,7 @@
      "@graph": [
       {
        "@type": "Article",
-       "@id": "https://dpick.pages.dev/en/start-korea#article",
+       "@id": "https://dpick.net/en/start-korea#article",
        "headline": "First 90 Days in Korea: ARC, Bank Account, Phone & Insurance Checklist 2026",
        "description": "First 90 days in Korea, from official sources checked December 21, 2026: alien registration in 90 days (KRW 35,000), address change in 15 days, bank account, phone, NHIS, pension and tax.",
        "datePublished": "2026-12-21T09:38:00Z",
@@ -4685,20 +4685,20 @@
        "author": {
         "@type": "Organization",
         "name": "DPick",
-        "url": "https://dpick.pages.dev/"
+        "url": "https://dpick.net/"
        },
        "publisher": {
         "@type": "Organization",
         "name": "DPick",
-        "url": "https://dpick.pages.dev/",
+        "url": "https://dpick.net/",
         "logo": {
          "@type": "ImageObject",
-         "url": "https://dpick.pages.dev/assets/icon-512.png"
+         "url": "https://dpick.net/assets/icon-512.png"
         }
        },
        "mainEntityOfPage": {
         "@type": "WebPage",
-        "@id": "https://dpick.pages.dev/en/start-korea"
+        "@id": "https://dpick.net/en/start-korea"
        },
        "image": [
         "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@9e9c44bd73c9da1af5c266dd2087303551f950ed/assets/2026-12-21/dpick-money-20261221-startkorea-01a.webp",
@@ -4707,12 +4707,12 @@
        "isPartOf": {
         "@type": "WebSite",
         "name": "DPick",
-        "url": "https://dpick.pages.dev/"
+        "url": "https://dpick.net/"
        }
       },
       {
        "@type": "FAQPage",
-       "@id": "https://dpick.pages.dev/en/start-korea#faq",
+       "@id": "https://dpick.net/en/start-korea#faq",
        "inLanguage": "en-US",
        "mainEntity": [
         {
@@ -5710,7 +5710,7 @@
    "id": "U39-06",
    "scope": "living",
    "item": "WireBarley 제휴 승인 여부",
-   "why": "현재 디픽 제휴 계정·승인 링크가 확인되지 않아 pending으로 분리했다.",
+   "why": "현재 디픽넷 제휴 계정·승인 링크가 확인되지 않아 pending으로 분리했다.",
    "how": "WireBarley 제휴 프로그램 가입·승인 후 발급 링크 확인"
   },
   {

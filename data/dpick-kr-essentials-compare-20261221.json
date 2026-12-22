@@ -5,14 +5,14 @@
  "generatedAtKst": "2026-12-21 01:00 KST",
  "asOfDate": "2026-12-21",
  "asOfNote": "요금·조건은 2026-12-21 00:55 KST 전후에 각 운영사·기관 공식 페이지에서 확인한 값입니다.",
- "site": "https://dpick.pages.dev",
+ "site": "https://dpick.net",
  "slug": "kr-essentials-compare-2026",
  "path": "/articles/kr-essentials-compare-2026",
- "canonicalUrl": "https://dpick.pages.dev/articles/kr-essentials-compare-2026",
+ "canonicalUrl": "https://dpick.net/articles/kr-essentials-compare-2026",
  "alternates": {
-  "ko": "https://dpick.pages.dev/articles/kr-essentials-compare-2026",
-  "en": "https://dpick.pages.dev/en/articles/kr-essentials-compare-2026",
-  "th": "https://dpick.pages.dev/th/articles/kr-essentials-compare-2026"
+  "ko": "https://dpick.net/articles/kr-essentials-compare-2026",
+  "en": "https://dpick.net/en/articles/kr-essentials-compare-2026",
+  "th": "https://dpick.net/th/articles/kr-essentials-compare-2026"
  },
  "locales": [
   "ko",
@@ -39,14 +39,14 @@
   "usdKrw": 1350.0,
   "thbKrw": 39.47,
   "usdThb": 34.2,
-  "source": "디픽 참고 환율(기존 여행 기사·eSIM 비교 실측과 동일: 1 USD = 1,350 KRW, 1 USD = 34.2 THB). 실시간 환율이 아니며, 2026-12-20 하나은행 매매기준율은 1 USD = 1,345 KRW·1 THB = 39.28 KRW였습니다.",
+  "source": "디픽넷 참고 환율(기존 여행 기사·eSIM 비교 실측과 동일: 1 USD = 1,350 KRW, 1 USD = 34.2 THB). 실시간 환율이 아니며, 2026-12-20 하나은행 매매기준율은 1 USD = 1,345 KRW·1 THB = 39.28 KRW였습니다.",
   "asOf": "2026-12-21",
   "note": "환산 참고용. 실제 결제·환전 시점의 환율과 카드사 수수료에 따라 달라집니다. (예: 13,000원 ÷ 1,350 = US$9.63, 12,000원 ÷ 1,350 × 34.2 = ฿304)"
  },
  "disclosure": "이 글에는 제휴 링크가 포함되어 있으며 일정액의 수수료를 지급받습니다.",
  "disclosureEn": "This page contains affiliate links, and we receive a commission when a booking or purchase is made through them.",
  "disclosureTh": "หน้านี้มีลิงก์พันธมิตร และเราได้รับค่าคอมมิชชันเมื่อมีการจองหรือซื้อผ่านลิงก์ดังกล่าว",
- "editorialPolicy": "모든 요금·조건은 2026-12-21 00:55 KST 전후에 각 운영사·기관의 공식 페이지에서 직접 확인한 값입니다(통신 eSIM·선불유심 섹션은 2026-12-21 00:48~01:05 KST 디픽 실측과 동일). 공식 페이지에서 확인하지 못한 요금은 추정하지 않고 priceStatus=\"official_confirmation_required\"로 표시했습니다. 환율은 디픽 참고 환율(1달러=1,350원, 1달러=34.2바트) 기준의 참고 환산입니다.",
+ "editorialPolicy": "모든 요금·조건은 2026-12-21 00:55 KST 전후에 각 운영사·기관의 공식 페이지에서 직접 확인한 값입니다(통신 eSIM·선불유심 섹션은 2026-12-21 00:48~01:05 KST 디픽넷 실측과 동일). 공식 페이지에서 확인하지 못한 요금은 추정하지 않고 priceStatus=\"official_confirmation_required\"로 표시했습니다. 환율은 디픽넷 참고 환율(1달러=1,350원, 1달러=34.2바트) 기준의 참고 환산입니다.",
  "legalDisclaimer": "요금·운임·혜택·운행시간은 운영사 사정과 환율에 따라 달라질 수 있습니다. 결제·예약 전 공식 판매처에서 최종 금액과 조건을 확인하세요. 이 페이지의 제휴 링크를 통해 예약·구매가 이루어지면 일정액의 수수료를 지급받습니다. 계산·환산 값은 참고용입니다.",
  "keywords": [
   "한국 여행 필수품 비교",
@@ -104,7 +104,7 @@
    "klook-pass-seoul-official",
    "korea-tour-card"
   ],
-  "rule": "제휴가 확인된 항목만 rel=\"sponsored\" + data-aff-*(subId·partner·merchant·locale·placement)를 출력하고, 나머지는 rel 없이 data-outbound로 구분합니다(디픽 기존 규칙과 동일)."
+  "rule": "제휴가 확인된 항목만 rel=\"sponsored\" + data-aff-*(subId·partner·merchant·locale·placement)를 출력하고, 나머지는 rel 없이 data-outbound로 구분합니다(디픽넷 기존 규칙과 동일)."
  },
  "activeAffiliatePrograms": [
   {
@@ -170,10 +170,10 @@
   }
  ],
  "referenceCheck": {
-  "source": "디픽 실측 비교 자료(2026-12-21, eSIM·선불유심 비교)",
+  "source": "디픽넷 실측 비교 자료(2026-12-21, eSIM·선불유심 비교)",
   "checkedAt": "2026-12-21 00:48~01:05 KST",
   "aligned": [
-   "환율 1 USD = 1,350 KRW(디픽 참고 환율) 동일 적용",
+   "환율 1 USD = 1,350 KRW(디픽넷 참고 환율) 동일 적용",
    "Airalo·Ubigi 가격표(고정 12종·무제한 6종 / 고정 5종·무제한 3종·월정액·연간) 실측값과 동일",
    "SKT·KT·LG U+ 공항 선불 eSIM·USIM 요금표 및 FUP·공항 카운터 시간 반영",
    "KT LTE 웰컴_선불 3종 반영",
@@ -335,8 +335,8 @@
     "th": "ถ้าต้องการแค่เน็ต 1–10 วัน Airalo 5GB/7 วัน (10 ดอลลาร์) หรือ Ubigi 10GB/7 วัน (12 ดอลลาร์) ถูกกว่าแพ็ก 7 วันของ 3 ค่าย (35,000 วอน) 40–60% ถ้าต้องการเบอร์ 010 โทร/ข้อความ เลือก SKT LTE Palace (เริ่ม 12,000 วอน/2 วัน) หรือ KT Data & Voice (23,500 วอน/3 วัน ~60 นาที) ถ้าพักยาวหลังได้ ARC แพ็ก MVNO เริ่ม 7,500 วอน/เดือน"
    },
    "crossReference": {
-    "source": "디픽 실측 비교 자료(2026-12-21, eSIM·선불유심 비교)",
-    "fxAligned": "1 USD = 1,350 KRW (디픽 참고 환율) — 디픽 기존 실측과 동일",
+    "source": "디픽넷 실측 비교 자료(2026-12-21, eSIM·선불유심 비교)",
+    "fxAligned": "1 USD = 1,350 KRW (디픽넷 참고 환율) — 디픽넷 기존 실측과 동일",
     "affiliate": "제휴 확인은 Airalo(campaign_id=541)뿐 — Airalo만 rel=\"sponsored\" + subId. Ubigi·SKT·KT·LG U+·KT 웰컴_선불은 data-outbound 직링크",
     "plannedGuide": "/guides/korea-sim — 이 비교표는 여행 필수품 페이지용 별도 subId 슬롯 사용"
    },
@@ -587,7 +587,7 @@
        "thb": 2018
       }
      ],
-     "priceNote": "Airalo 공식 페이지에서 USD 통화(?currency=USD)로 확인한 2026-12-21 기준 가격(2026-12-21 디픽 실측 00:50 KST와 동일). 기본 표시 통화는 EUR이며 달러 가격은 통화 선택에 따라 달라질 수 있습니다.",
+     "priceNote": "Airalo 공식 페이지에서 USD 통화(?currency=USD)로 확인한 2026-12-21 기준 가격(2026-12-21 디픽넷 실측 00:50 KST와 동일). 기본 표시 통화는 EUR이며 달러 가격은 통화 선택에 따라 달라질 수 있습니다.",
      "conditions": [
       "대상 네트워크: SK (Airalo 공식 페이지 표시)",
       "무제한 요금제 FUP: 3GB/일 초과 시 1Mbps, 24시간마다 리셋, 테더링 제한 없음(공식 FUP)",
@@ -640,7 +640,7 @@
      },
      "urlPlaceholder": "https://cellulardata.ubigi.com/esim-south-korea/",
      "urlTemplate": null,
-     "urlTemplateNote": "제휴 링크 없음 — 직링크(data-outbound). 우비기 어필리에이트 프로그램(Impact) 존재는 확인했으나 디픽 추적 링크가 없어 기존 실측과 같이 비제휴 직링크로 둡니다. subId는 향후 제휴 발급 시 예약 슬롯입니다.",
+     "urlTemplateNote": "제휴 링크 없음 — 직링크(data-outbound). 우비기 어필리에이트 프로그램(Impact) 존재는 확인했으나 디픽넷 추적 링크가 없어 기존 실측과 같이 비제휴 직링크로 둡니다. subId는 향후 제휴 발급 시 예약 슬롯입니다.",
      "subIdParam": null,
      "subIdTemplate": "dpick-ess-ubigi-02-{lang}",
      "subId": {
@@ -778,7 +778,7 @@
        "thb": 1676
       }
      ],
-     "priceNote": "Ubigi 공식 페이지(2026-12-21 확인, 페이지 표기 'Last update: Dec 15, 2026', 2026-12-21 디픽 실측 00:50 KST와 동일).",
+     "priceNote": "Ubigi 공식 페이지(2026-12-21 확인, 페이지 표기 'Last update: Dec 15, 2026', 2026-12-21 디픽넷 실측 00:50 KST와 동일).",
      "conditions": [
       "대상 네트워크: LGU+, SK Telecom",
       "Smart Start: 도착해 망에 연결하면 자동 활성화",
@@ -956,7 +956,7 @@
        "thb": 2065
       }
      ],
-     "priceNote": "SKT 공식 외국인 eSIM 페이지(skroaming.com/esim/esim) 실측(2026-12-21 00:49~00:52 KST, 디픽). eSIM과 SIM 가격 동일.",
+     "priceNote": "SKT 공식 외국인 eSIM 페이지(skroaming.com/esim/esim) 실측(2026-12-21 00:49~00:52 KST, 디픽넷). eSIM과 SIM 가격 동일.",
      "conditions": [
       "LTE 100Mbps·용량 제한 없음 / 5G 최대 200Mbps·테더링 1GB/일",
       "2일권부터 010 번호·음성·문자 포함: 수신 무료(여권 인증 후), 발신은 충전 후(국내 4.4원/초, SMS 33원)",
@@ -1138,7 +1138,7 @@
        "thb": 1629
       }
      ],
-     "priceNote": "KT 공식 외국인 eSIM 페이지(roaming.kt.com/kor/esim) 실측(2026-12-21 00:51~00:52 KST, 디픽, 부가세 포함).",
+     "priceNote": "KT 공식 외국인 eSIM 페이지(roaming.kt.com/kor/esim) 실측(2026-12-21 00:51~00:52 KST, 디픽넷, 부가세 포함).",
      "conditions": [
       "모든 상품 010 번호. 데이터 11GB/일 고속 후 5Mbps 무제한(매일 0시 11GB 충전)",
       "Data eSIM: 온라인·공항 로밍센터 구매 / Data & Voice·Data & Travel: 공항 로밍센터 현장 구매(음성·문자는 입국확인 후 수신 무료)",
@@ -1330,7 +1330,7 @@
        "thb": 139
       }
      ],
-     "priceNote": "LG U+ 공식 외국인 eSIM·유심 페이지 실측(2026-12-21 00:50~00:55 KST, 디픽). Data + Voice eSIM은 Data와 같은 요금에 음성은 별도 충전입니다.",
+     "priceNote": "LG U+ 공식 외국인 eSIM·유심 페이지 실측(2026-12-21 00:50~00:55 KST, 디픽넷). Data + Voice eSIM은 Data와 같은 요금에 음성은 별도 충전입니다.",
      "conditions": [
       "LTE·5G 무제한(속도 제한 없음 표기, 비정상 대용량 시 제어). eSIM Data에는 1일권 없음(LG U+ 실물 유심만 1일 6,500원)",
       "Data + Voice eSIM: 공항 카운터에서 여권 확인 후 QR, 010 번호·수신 무료, 발신은 음성 충전(20분 5,500원~)",
@@ -1438,7 +1438,7 @@
        "thb": 1393
       }
      ],
-     "priceNote": "KT 공식 LTE 웰컴_선불 페이지 실측(2026-12-21, 디픽). 유심비 별도(2차 출처 7,700원).",
+     "priceNote": "KT 공식 LTE 웰컴_선불 페이지 실측(2026-12-21, 디픽넷). 유심비 별도(2차 출처 7,700원).",
      "conditions": [
       "여권만으로 가입(ARC 불필요). 외국인등록번호가 없으면 최대 90일, 매장 실명확인 시 연장",
       "실물 USIM(선불) — eSIM 여부 미확인. 30일 단위 충전",
@@ -3137,8 +3137,8 @@
    "verifiedAt": "2026-12-21 00:55 KST"
   },
   {
-   "label": "디픽 eSIM·선불유심·알뜰폰 비교 실측 원자료",
-   "url": "https://dpick.pages.dev/guides/korea-sim",
+   "label": "디픽넷 eSIM·선불유심·알뜰폰 비교 실측 원자료",
+   "url": "https://dpick.net/guides/korea-sim",
    "verifiedAt": "2026-12-21 01:05 KST"
   },
   {

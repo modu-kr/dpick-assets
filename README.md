@@ -1,6 +1,6 @@
 # dpick-assets
 
-Static assets, WebP images, articles JSON, and i18n translations for **DPick** (`https://dpick.pages.dev`).
+Static assets, WebP images, articles JSON, and i18n translations for **DPick** (`https://dpick.net`).
 
 ## Structure
 - `assets/img/` — WebP editorial images

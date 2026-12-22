@@ -5,10 +5,10 @@
   "generatedAt": "2026-12-20T16:07:48Z",
   "generatedAtKst": "2026-12-21 01:07 KST",
   "asOfDate": "2026-12-21",
-  "site": "https://dpick.pages.dev",
+  "site": "https://dpick.net",
   "author": "DPick",
-  "source": "https://dpick.pages.dev/{about,contact,privacy,terms} 라이브 KO HTML (2026-12-21 KST 실측, assets v=20261220c15)",
-  "purpose": "디픽 안내 4페이지(/about·/contact·/privacy·/terms)의 TH/EN 구조화 번역 JSON. 페이지별 메타·제목·본문 블록(문단·목록·표·버튼)·공유 UI(내비·푸터·이메일 보안버튼)와 7개 제휴사(아고다·클룩·티켓스·아이랄로·쿠팡 파트너스·링크프라이스·애드픽) 확정형 제휴 고지를 포함한다.",
+  "source": "https://dpick.net/{about,contact,privacy,terms} 라이브 KO HTML (2026-12-21 KST 실측, assets v=20261220c15)",
+  "purpose": "디픽넷 안내 4페이지(/about·/contact·/privacy·/terms)의 TH/EN 구조화 번역 JSON. 페이지별 메타·제목·본문 블록(문단·목록·표·버튼)·공유 UI(내비·푸터·이메일 보안버튼)와 7개 제휴사(아고다·클룩·티켓스·아이랄로·쿠팡 파트너스·링크프라이스·애드픽) 확정형 제휴 고지를 포함한다.",
   "count": {
     "pages": 4,
     "locales": [
@@ -54,7 +54,7 @@
     "thaiCurrency": "한국 원화(KRW)는 태국어에서 반드시 'วอน'으로만 쓴다. 태국 바트 표기·KRW·중복 단위 표기 금지. 이 4페이지 원문에는 금액이 없으므로 번역문에도 금액 표기는 없다(추후 금액이 추가되면 'วอน'으로 표기).",
     "englishCurrency": "KRW amounts, if added later, use \"KRW\" with original digits (e.g., 10,000,000 KRW).",
     "numbersAndDates": "연도·날짜·면적·조문 번호는 원문 그대로. 날짜는 원문의 그레고리력 연도를 유지한다(2026년 12월 1일 → December 1, 2026 / 1 ธันวาคม 2026).",
-    "brand": "브랜드 디픽(DPick)은 EN/TH에서 DPick로 통일. Google AdSense·Coupang Partners·LinkPrice·WETAX 등 제휴사·서비스 상표는 공식 표기를 유지한다.",
+    "brand": "브랜드 디픽넷(DPick)은 EN/TH에서 DPick로 통일. Google AdSense·Coupang Partners·LinkPrice·WETAX 등 제휴사·서비스 상표는 공식 표기를 유지한다.",
     "toneTh": "정중하고 부드러운 일상체. 딱딱한 โปรด/กรุณา 반복을 피하고, 확정형 고지는 ได้รับ(받습니다)로 단정한다.",
     "toneEn": "Clear, plain legal English. Keep the Korean legal meaning; no stiff literal translation.",
     "inlineLinks": "블록의 inlineLinks는 해당 문단·목록 안에서 링크가 걸리는 라벨(ko/en/th)과 href를 담는다."
@@ -68,12 +68,12 @@
       "/terms"
     ],
     "canonicalSentence": {
-      "ko": "이 서비스에는 제휴 링크가 포함되어 있으며, 디픽은 제휴 파트너(아고다·클룩·티켓스·아이랄로·쿠팡 파트너스·링크프라이스·애드픽)를 통해 이루어진 구매에 대해 일정액의 수수료를 지급받습니다. 제휴 링크를 통한 구매로 이용자에게 추가 비용이 발생하지 않습니다.",
+      "ko": "이 서비스에는 제휴 링크가 포함되어 있으며, 디픽넷은 제휴 파트너(아고다·클룩·티켓스·아이랄로·쿠팡 파트너스·링크프라이스·애드픽)를 통해 이루어진 구매에 대해 일정액의 수수료를 지급받습니다. 제휴 링크를 통한 구매로 이용자에게 추가 비용이 발생하지 않습니다.",
       "en": "This service contains affiliate links. DPick receives a commission on purchases made through our affiliate partners — Agoda, Klook, Tiqets, Airalo, Coupang Partners, LinkPrice, and AdPick. Buying through these links does not add any cost to you.",
       "th": "บริการนี้มีลิงก์พันธมิตรอยู่ และ DPick ได้รับค่าคอมมิชชันสำหรับการซื้อที่เกิดผ่านพันธมิตรของเรา ได้แก่ Agoda, Klook, Tiqets, Airalo, Coupang Partners, LinkPrice และ AdPick โดยการซื้อผ่านลิงก์พันธมิตรไม่ทำให้คุณต้องจ่ายเพิ่ม"
     },
     "shortForm": {
-      "ko": "이 글에는 제휴 링크가 포함되어 있으며, 디픽은 일정액의 수수료를 지급받습니다.",
+      "ko": "이 글에는 제휴 링크가 포함되어 있으며, 디픽넷은 일정액의 수수료를 지급받습니다.",
       "en": "This page contains affiliate links, and DPick receives a commission on qualifying purchases.",
       "th": "หน้านี้มีลิงก์พันธมิตร และ DPick ได้รับค่าคอมมิชชันจากคำสั่งซื้อที่เข้าเงื่อนไข"
     },
@@ -157,13 +157,13 @@
   "shared": {
     "brand": {
       "name": {
-        "ko": "디픽",
+        "ko": "디픽넷",
         "en": "DPick",
         "th": "DPick"
       },
       "nameEn": "DPick",
       "fullName": {
-        "ko": "디픽 (DPick)",
+        "ko": "디픽넷 (DPick)",
         "en": "DPick",
         "th": "DPick"
       }
@@ -216,7 +216,7 @@
     },
     "footer": {
       "copyright": {
-        "ko": "© 2026 디픽 (DPick). All rights reserved.",
+        "ko": "© 2026 디픽넷 (DPick). All rights reserved.",
         "en": "© 2026 DPick. All rights reserved.",
         "th": "© 2026 DPick สงวนลิขสิทธิ์ทั้งหมด"
       },
@@ -283,13 +283,13 @@
     },
     "ogDefaults": {
       "siteName": {
-        "ko": "디픽 (DPick)",
+        "ko": "디픽넷 (DPick)",
         "en": "DPick",
         "th": "DPick"
       },
-      "image": "https://dpick.pages.dev/assets/og.png",
+      "image": "https://dpick.net/assets/og.png",
       "imageAlt": {
-        "ko": "디픽 (DPick) — 오늘의 이슈·핫딜·AI 브리핑·금융 계산기",
+        "ko": "디픽넷 (DPick) — 오늘의 이슈·핫딜·AI 브리핑·금융 계산기",
         "en": "DPick — Today's issues, hot deals, AI Briefing, and finance calculators",
         "th": "DPick — ประเด็นร้อนวันนี้ ดีลเด็ด สรุป AI และเครื่องคำนวณการเงิน"
       }
@@ -298,7 +298,7 @@
   "pages": {
     "about": {
       "path": "/about",
-      "canonical": "https://dpick.pages.dev/about",
+      "canonical": "https://dpick.net/about",
       "suggestedLocalizedPaths": {
         "en": "/en/about",
         "th": "/th/about"
@@ -306,22 +306,22 @@
       "sourceHtml": "live-snapshot",
       "sourceHtmlSha256": "5011c9716a418222154896141a40cef42a66881757ef00b9923106b0d2597ee3",
       "title": {
-        "ko": "서비스 소개 — 디픽 (DPick)",
+        "ko": "서비스 소개 — 디픽넷 (DPick)",
         "en": "About — DPick",
         "th": "เกี่ยวกับเรา — DPick"
       },
       "metaDescription": {
-        "ko": "디픽(DPick)은 커뮤니티 인기글, 경제·IT 뉴스, 실시간 핫딜을 모아보고 AI 브리핑과 금융·생활 계산기 10종을 제공하는 종합 커뮤니티 큐레이션 플랫폼입니다.",
+        "ko": "디픽넷(DPick)은 커뮤니티 인기글, 경제·IT 뉴스, 실시간 핫딜을 모아보고 AI 브리핑과 금융·생활 계산기 10종을 제공하는 종합 커뮤니티 큐레이션 플랫폼입니다.",
         "en": "DPick is a community curation platform that brings together trending community posts, economy and IT news, and real-time hot deals, plus AI Briefings and 10 finance and everyday calculators.",
         "th": "DPick คือแพลตฟอร์มคัดสรรเนื้อหาชุมชนที่รวมโพสต์ยอดนิยม ข่าวเศรษฐกิจและไอที และดีลเด็ดแบบเรียลไทม์ไว้ในที่เดียว พร้อมสรุป AI และเครื่องคำนวณการเงินและชีวิตประจำวัน 10 แบบ"
       },
       "ogTitle": {
-        "ko": "서비스 소개 — 디픽 (DPick)",
+        "ko": "서비스 소개 — 디픽넷 (DPick)",
         "en": "About — DPick",
         "th": "เกี่ยวกับเรา — DPick"
       },
       "ogDescription": {
-        "ko": "디픽(DPick)은 커뮤니티 인기글, 경제·IT 뉴스, 실시간 핫딜을 모아보고 AI 브리핑과 금융·생활 계산기 10종을 제공하는 종합 커뮤니티 큐레이션 플랫폼입니다.",
+        "ko": "디픽넷(DPick)은 커뮤니티 인기글, 경제·IT 뉴스, 실시간 핫딜을 모아보고 AI 브리핑과 금융·생활 계산기 10종을 제공하는 종합 커뮤니티 큐레이션 플랫폼입니다.",
         "en": "DPick brings together trending community posts, economy and IT news, and real-time hot deals, with AI Briefings and 10 finance and everyday calculators.",
         "th": "DPick รวมโพสต์ยอดนิยม ข่าวเศรษฐกิจและไอที และดีลเด็ดแบบเรียลไทม์ พร้อมสรุป AI และเครื่องคำนวณการเงินและชีวิตประจำวัน 10 แบบ"
       },
@@ -331,7 +331,7 @@
         "th": "เกี่ยวกับ DPick"
       },
       "metaLine": {
-        "ko": "디픽 (DPick) · 종합 커뮤니티 큐레이션 & 금융·생활 계산기 · 최종 업데이트 2026년 12월",
+        "ko": "디픽넷 (DPick) · 종합 커뮤니티 큐레이션 & 금융·생활 계산기 · 최종 업데이트 2026년 12월",
         "en": "DPick · Community curation & finance and everyday calculators · Last updated December 2026",
         "th": "DPick · คัดสรรเนื้อหาชุมชนและเครื่องคำนวณการเงินและชีวิตประจำวัน · อัปเดตล่าสุด ธันวาคม 2026"
       },
@@ -339,23 +339,23 @@
         {
           "id": "about-what-h2",
           "type": "h2",
-          "ko": "디픽은 무엇인가요?",
+          "ko": "디픽넷은 무엇인가요?",
           "en": "What is DPick?",
           "th": "DPick คืออะไร?"
         },
         {
           "id": "about-what-p1",
           "type": "p",
-          "ko": "디픽(DPick)은 대한민국의 주요 커뮤니티와 경제·산업 매체의 공개 피드에서 \"지금 뜨는 글\"을 한곳에 모아 보여주는 종합 커뮤니티 큐레이션 서비스입니다. 커뮤니티 인기글, 실시간 이슈, IT·AI, 재테크, 부동산, 꿀팁, 여행, 경제 뉴스, 핫딜, 생활·유머 정보를 카테고리별로 빠르게 훑어볼 수 있습니다.",
+          "ko": "디픽넷(DPick)은 대한민국의 주요 커뮤니티와 경제·산업 매체의 공개 피드에서 \"지금 뜨는 글\"을 한곳에 모아 보여주는 종합 커뮤니티 큐레이션 서비스입니다. 커뮤니티 인기글, 실시간 이슈, IT·AI, 재테크, 부동산, 꿀팁, 여행, 경제 뉴스, 핫딜, 생활·유머 정보를 카테고리별로 빠르게 훑어볼 수 있습니다.",
           "en": "DPick is a community curation service that gathers what is trending right now from public feeds of major Korean communities and economy and industry outlets in one place. Browse community favorites, real-time issues, IT and AI, personal finance, real estate, tips, travel, economy news, hot deals, and everyday and humor posts by category at a glance.",
           "th": "DPick เป็นบริการคัดสรรเนื้อหาชุมชนที่รวบรวม \"เรื่องฮิตตอนนี้\" จากฟีดสาธารณะของชุมชนและสื่อเศรษฐกิจและอุตสาหกรรมชั้นนำของเกาหลีไว้ในที่เดียว คุณเลื่อนดูได้เร็วตามหมวดหมู่ ทั้งโพสต์ยอดนิยมในชุมชน ประเด็นร้อน ไอทีและ AI การเงินส่วนบุคคล อสังหาริมทรัพย์ เคล็ดลับ การท่องเที่ยว ข่าวเศรษฐกิจ ดีลเด็ด และเรื่องใช้ชีวิตกับเรื่องขำขัน"
         },
         {
           "id": "about-what-p2",
           "type": "p",
-          "ko": "또한 10분마다 자동으로 생성되는 AI 브리핑으로 오늘의 핵심 이슈와 핫 키워드를 한눈에 확인하고, 2026년 최신 세법·요금을 반영한 금융·생활 계산기 10종으로 연봉 실수령액, 주휴수당, 취득세, 퇴직금, 대출 상환액 등을 바로 계산할 수 있습니다.",
-          "en": "You can also check today's key issues and trending keywords at a glance in the AI Briefing, generated automatically every 10 minutes. And our 10 finance and everyday calculators reflect 2026 tax rules and rates, so you can instantly work out your net annual salary, weekly holiday pay, property acquisition tax, severance pay, loan repayments, and more.",
-          "th": "นอกจากนี้ คุณยังดูประเด็นสำคัญและคำค้นยอดนิยมของวันนี้ได้ในพริบตาผ่านสรุป AI ที่สร้างอัตโนมัติทุก 10 นาที และใช้เครื่องคำนวณการเงินและชีวิตประจำวัน 10 แบบที่อัปเดตกฎหมายภาษีและอัตราค่าบริการปี 2026 คำนวณเงินเดือนสุทธิ ค่าจ้างวันหยุดรายสัปดาห์ ภาษีโอนกรรมสิทธิ์ เงินชดเชยการออกจากงาน ยอดผ่อนกู้ และอื่นๆ ได้ทันที"
+          "ko": "또한 30분마다 자동으로 생성되는 AI 브리핑으로 오늘의 핵심 이슈와 핫 키워드를 한눈에 확인하고, 2026년 최신 세법·요금을 반영한 금융·생활 계산기 10종으로 연봉 실수령액, 주휴수당, 취득세, 퇴직금, 대출 상환액 등을 바로 계산할 수 있습니다.",
+          "en": "You can also check today's key issues and trending keywords at a glance in the AI Briefing, generated automatically every 30 minutes. And our 10 finance and everyday calculators reflect 2026 tax rules and rates, so you can instantly work out your net annual salary, weekly holiday pay, property acquisition tax, severance pay, loan repayments, and more.",
+          "th": "นอกจากนี้ คุณยังดูประเด็นสำคัญและคำค้นยอดนิยมของวันนี้ได้ในพริบตาผ่านสรุป AI ที่สร้างอัตโนมัติทุก 30 นาที และใช้เครื่องคำนวณการเงินและชีวิตประจำวัน 10 แบบที่อัปเดตกฎหมายภาษีและอัตราค่าบริการปี 2026 คำนวณเงินเดือนสุทธิ ค่าจ้างวันหยุดรายสัปดาห์ ภาษีโอนกรรมสิทธิ์ เงินชดเชยการออกจากงาน ยอดผ่อนกู้ และอื่นๆ ได้ทันที"
         },
         {
           "id": "about-features-h2",
@@ -401,7 +401,7 @@
         {
           "id": "about-sources-p1",
           "type": "p",
-          "ko": "디픽은 누구나 자유롭게 열람할 수 있는 공개 RSS·Atom 피드와 robots.txt가 목록 수집을 허용하는 공개 게시판 목록 페이지만을 수집합니다(로그인·차단 우회 없음). 2026년 12월 기준 주요 수집 출처는 다음과 같으며, 사정에 따라 변경될 수 있습니다.",
+          "ko": "디픽넷은 누구나 자유롭게 열람할 수 있는 공개 RSS·Atom 피드와 robots.txt가 목록 수집을 허용하는 공개 게시판 목록 페이지만을 수집합니다(로그인·차단 우회 없음). 2026년 12월 기준 주요 수집 출처는 다음과 같으며, 사정에 따라 변경될 수 있습니다.",
           "en": "DPick collects only public RSS and Atom feeds that anyone can read freely and public board listing pages whose robots.txt allows list collection — no logins and no bypassing blocks. As of December 2026, the main sources are below, and they may change over time.",
           "th": "DPick รวบรวมเฉพาะฟีด RSS และ Atom สาธารณะที่ใครก็เปิดดูได้ และหน้าแสดงรายการของกระดานสาธารณะที่ robots.txt อนุญาตให้เก็บรายการเท่านั้น (ไม่มีการล็อกอินหรือเลี่ยงการบล็อก) ณ เดือนธันวาคม 2026 แหล่งที่รวบรวมหลักมีดังนี้ และอาจเปลี่ยนแปลงได้ตามสถานการณ์"
         },
@@ -511,7 +511,7 @@
           "type": "ul",
           "items": [
             {
-              "ko": "디픽은 제목, 출처, 카테고리, 키워드 태그, 게시 시각, 원문 링크만 표시합니다. 본문과 이미지 등 저작물은 저장·복제·재배포하지 않습니다.",
+              "ko": "디픽넷은 제목, 출처, 카테고리, 키워드 태그, 게시 시각, 원문 링크만 표시합니다. 본문과 이미지 등 저작물은 저장·복제·재배포하지 않습니다.",
               "en": "DPick displays only the title, source, category, keyword tags, posting time, and original link. We do not store, copy, or redistribute content such as article bodies or images.",
               "th": "DPick แสดงเฉพาะชื่อเรื่อง แหล่งที่มา หมวดหมู่ แท็กคำค้น เวลาโพสต์ และลิงก์ต้นฉบับเท่านั้น เราไม่บันทึก คัดลอก หรือเผยแพร่เนื้อหา เช่น เนื้อหาเต็มหรือรูปภาพ"
             },
@@ -521,7 +521,7 @@
               "th": "เมื่อคลิกที่รายการใดก็ตาม ระบบจะเปิดโพสต์ต้นฉบับบนเว็บไซต์ต้นทางในแท็บใหม่ ลิขสิทธิ์เป็นของผู้เขียนและสื่อต้นฉบับ"
             },
             {
-              "ko": "원문 내용의 정확성·최신성은 원문 매체에서 확인해야 하며, 디픽은 수집된 제목 정보의 정확성을 보장하지 않습니다.",
+              "ko": "원문 내용의 정확성·최신성은 원문 매체에서 확인해야 하며, 디픽넷은 수집된 제목 정보의 정확성을 보장하지 않습니다.",
               "en": "Check the accuracy and currency of the original content at the source outlet; DPick does not guarantee the accuracy of collected title information.",
               "th": "โปรดตรวจสอบความถูกต้องและความเป็นปัจจุบันของเนื้อหาต้นฉบับที่สื่อต้นทาง DPick ไม่รับประกันความถูกต้องของข้อมูลชื่อเรื่องที่รวบรวม"
             },
@@ -550,7 +550,7 @@
         {
           "id": "about-ads-p-live",
           "type": "p",
-          "ko": "디픽은 서비스 운영을 위해 Google AdSense 광고 및 쿠팡 파트너스 활동을 통해 일정액의 수수료를 제공받습니다. 광고·제휴 영역에는 해당 사실을 표시하며, 광고주가 서비스의 콘텐츠를 결정하지 않습니다.",
+          "ko": "디픽넷은 서비스 운영을 위해 Google AdSense 광고 및 쿠팡 파트너스 활동을 통해 일정액의 수수료를 제공받습니다. 광고·제휴 영역에는 해당 사실을 표시하며, 광고주가 서비스의 콘텐츠를 결정하지 않습니다.",
           "en": "DPick receives a commission from Google AdSense ads and Coupang Partners activities to support the operation of the Service. Advertising and affiliate areas are labeled as such, and advertisers do not determine the content of the Service.",
           "th": "DPick ได้รับค่าคอมมิชชันจากโฆษณา Google AdSense และกิจกรรม Coupang Partners เพื่อดูแลบริการ พื้นที่โฆษณาและลิงก์พันธมิตรจะระบุให้ทราบ และผู้ลงโฆษณาไม่ได้เป็นผู้กำหนดเนื้อหาของบริการ"
         },
@@ -560,7 +560,7 @@
           "required": true,
           "status": "new-required-for-ko-source",
           "note": "KO 라이브 문단은 AdSense·쿠팡만 명시한다. DPick 정책 기준에 따라 아고다·클룩·티켓스·아이랄로·쿠팡 파트너스·링크프라이스·애드픽을 모두 포함한 확정형 고지를 이 블록으로 추가한다.",
-          "ko": "이 서비스에는 제휴 링크가 포함되어 있으며, 디픽은 제휴 파트너(아고다·클룩·티켓스·아이랄로·쿠팡 파트너스·링크프라이스·애드픽)를 통해 이루어진 구매에 대해 일정액의 수수료를 지급받습니다. 제휴 링크를 통한 구매로 이용자에게 추가 비용이 발생하지 않습니다.",
+          "ko": "이 서비스에는 제휴 링크가 포함되어 있으며, 디픽넷은 제휴 파트너(아고다·클룩·티켓스·아이랄로·쿠팡 파트너스·링크프라이스·애드픽)를 통해 이루어진 구매에 대해 일정액의 수수료를 지급받습니다. 제휴 링크를 통한 구매로 이용자에게 추가 비용이 발생하지 않습니다.",
           "en": "This service contains affiliate links. DPick receives a commission on purchases made through our affiliate partners — Agoda, Klook, Tiqets, Airalo, Coupang Partners, LinkPrice, and AdPick. Buying through these links does not add any cost to you.",
           "th": "บริการนี้มีลิงก์พันธมิตรอยู่ และ DPick ได้รับค่าคอมมิชชันสำหรับการซื้อที่เกิดผ่านพันธมิตรของเรา ได้แก่ Agoda, Klook, Tiqets, Airalo, Coupang Partners, LinkPrice และ AdPick โดยการซื้อผ่านลิงก์พันธมิตรไม่ทำให้คุณต้องจ่ายเพิ่ม"
         },
@@ -574,7 +574,7 @@
         {
           "id": "about-disclaimer-p",
           "type": "p",
-          "ko": "디픽의 AI 브리핑과 금융·생활 계산기 결과는 공개된 정보와 법령·요율을 바탕으로 한 참고용 자료이며, 투자·법률·세무·의료 등 전문적인 자문이 아닙니다. 중요한 결정 전에는 반드시 공식 기관·금융기관·세무 전문가의 확인을 받으시기 바랍니다.",
+          "ko": "디픽넷의 AI 브리핑과 금융·생활 계산기 결과는 공개된 정보와 법령·요율을 바탕으로 한 참고용 자료이며, 투자·법률·세무·의료 등 전문적인 자문이 아닙니다. 중요한 결정 전에는 반드시 공식 기관·금융기관·세무 전문가의 확인을 받으시기 바랍니다.",
           "en": "DPick's AI Briefing and calculator results are reference materials based on public information, laws, and rates. They are not professional advice on investment, legal, tax, or medical matters. Before any important decision, please confirm with the relevant official agency, financial institution, or tax professional.",
           "th": "สรุป AI และผลลัพธ์จากเครื่องคำนวณการเงินและชีวิตประจำวันของ DPick เป็นข้อมูลอ้างอิงจากข้อมูลสาธารณะ กฎหมาย และอัตราต่างๆ ไม่ใช่คำปรึกษาเฉพาะทางด้านการลงทุน กฎหมาย ภาษี หรือการแพทย์ ก่อนตัดสินใจเรื่องสำคัญ โปรดตรวจสอบกับหน่วยงานทางการ สถาบันการเงิน หรือผู้เชี่ยวชาญด้านภาษีทุกครั้ง"
         }
@@ -582,7 +582,7 @@
     },
     "contact": {
       "path": "/contact",
-      "canonical": "https://dpick.pages.dev/contact",
+      "canonical": "https://dpick.net/contact",
       "suggestedLocalizedPaths": {
         "en": "/en/contact",
         "th": "/th/contact"
@@ -590,22 +590,22 @@
       "sourceHtml": "live-snapshot",
       "sourceHtmlSha256": "60be0b57270e44f1f7ee9024757ddd69192c843849baed421e190eb1f61e6aa6",
       "title": {
-        "ko": "문의하기 — 디픽 (DPick)",
+        "ko": "문의하기 — 디픽넷 (DPick)",
         "en": "Contact — DPick",
         "th": "ติดต่อเรา — DPick"
       },
       "metaDescription": {
-        "ko": "디픽(DPick) 문의하기: 수집 제외 요청, 오류 제보, 광고·제휴 문의 안내.",
+        "ko": "디픽넷(DPick) 문의하기: 수집 제외 요청, 오류 제보, 광고·제휴 문의 안내.",
         "en": "Contact DPick: how to request exclusion from collection, report an error, or ask about advertising and affiliates.",
         "th": "ติดต่อ DPick: แจ้งขอไม่ให้รวบรวมเนื้อหา รายงานข้อผิดพลาด หรือสอบถามเรื่องโฆษณาและพันธมิตร"
       },
       "ogTitle": {
-        "ko": "문의하기 — 디픽 (DPick)",
+        "ko": "문의하기 — 디픽넷 (DPick)",
         "en": "Contact — DPick",
         "th": "ติดต่อเรา — DPick"
       },
       "ogDescription": {
-        "ko": "디픽(DPick) 문의하기: 수집 제외 요청, 오류 제보, 광고·제휴 문의 안내.",
+        "ko": "디픽넷(DPick) 문의하기: 수집 제외 요청, 오류 제보, 광고·제휴 문의 안내.",
         "en": "Contact DPick: requests to exclude content, error reports, and advertising and affiliate inquiries.",
         "th": "ติดต่อ DPick: ขอไม่ให้รวบรวมเนื้อหา แจ้งข้อผิดพลาด และสอบถามเรื่องโฆษณาและพันธมิตร"
       },
@@ -615,7 +615,7 @@
         "th": "ติดต่อเรา"
       },
       "metaLine": {
-        "ko": "디픽 (DPick) 운영팀 · 평일 기준 1~2일 이내 답변",
+        "ko": "디픽넷 (DPick) 운영팀 · 평일 기준 1~2일 이내 답변",
         "en": "DPick team · Replies within 1–2 business days",
         "th": "ทีม DPick · ตอบกลับภายใน 1–2 วันทำการ"
       },
@@ -690,7 +690,7 @@
                 "th": "ลิขสิทธิ์หรือการละเมิดสิทธิ"
               },
               {
-                "ko": "해당 원문 URL과 사유를 함께 보내주시면 신속히 검토·조치합니다. (디픽은 제목과 원문 링크만 표시합니다.)",
+                "ko": "해당 원문 URL과 사유를 함께 보내주시면 신속히 검토·조치합니다. (디픽넷은 제목과 원문 링크만 표시합니다.)",
                 "en": "Send us the original URL and the reason, and we will review and act promptly. (DPick displays only titles and links to the original sources.)",
                 "th": "ส่ง URL ต้นฉบับและเหตุผลมาให้เรา เราจะตรวจสอบและดำเนินการโดยเร็ว (DPick แสดงเฉพาะชื่อเรื่องและลิงก์ต้นฉบับเท่านั้น)"
               }
@@ -733,14 +733,14 @@
           "type": "ul",
           "items": [
             {
-              "ko": "서비스명: 디픽 (DPick)",
+              "ko": "서비스명: 디픽넷 (DPick)",
               "en": "Service: DPick",
               "th": "ชื่อบริการ: DPick"
             },
             {
-              "ko": "사이트: https://dpick.pages.dev",
-              "en": "Website: https://dpick.pages.dev",
-              "th": "เว็บไซต์: https://dpick.pages.dev"
+              "ko": "사이트: https://dpick.net",
+              "en": "Website: https://dpick.net",
+              "th": "เว็บไซต์: https://dpick.net"
             },
             {
               "ko": "주요 기능: 커뮤니티 인기글 큐레이션, 핫딜 레이더, AI 브리핑, 금융·생활 계산기 10종",
@@ -772,7 +772,7 @@
     },
     "privacy": {
       "path": "/privacy",
-      "canonical": "https://dpick.pages.dev/privacy",
+      "canonical": "https://dpick.net/privacy",
       "suggestedLocalizedPaths": {
         "en": "/en/privacy",
         "th": "/th/privacy"
@@ -780,22 +780,22 @@
       "sourceHtml": "live-snapshot",
       "sourceHtmlSha256": "a41a364270e5fcb463c94da3e89dbe58f176221a0c47a9c235509c015ea13cba",
       "title": {
-        "ko": "개인정보처리방침 — 디픽 (DPick)",
+        "ko": "개인정보처리방침 — 디픽넷 (DPick)",
         "en": "Privacy Policy — DPick",
         "th": "นโยบายความเป็นส่วนตัว — DPick"
       },
       "metaDescription": {
-        "ko": "디픽(DPick) 개인정보처리방침: 수집하는 정보, 쿠키·광고(AI AdSense, 쿠팡 파트너스), 보유 기간, 이용자 권리 안내.",
+        "ko": "디픽넷(DPick) 개인정보처리방침: 수집하는 정보, 쿠키·광고(AI AdSense, 쿠팡 파트너스), 보유 기간, 이용자 권리 안내.",
         "en": "DPick Privacy Policy: information we collect, cookies and advertising (Google AdSense, Coupang Partners), retention periods, and your rights.",
         "th": "นโยบายความเป็นส่วนตัวของ DPick: ข้อมูลที่เก็บรวบรวม คุกกี้และโฆษณา (Google AdSense, Coupang Partners) ระยะเวลาการเก็บรักษา และสิทธิของผู้ใช้"
       },
       "ogTitle": {
-        "ko": "개인정보처리방침 — 디픽 (DPick)",
+        "ko": "개인정보처리방침 — 디픽넷 (DPick)",
         "en": "Privacy Policy — DPick",
         "th": "นโยบายความเป็นส่วนตัว — DPick"
       },
       "ogDescription": {
-        "ko": "디픽(DPick) 개인정보처리방침: 수집하는 정보, 쿠키·광고, 보유 기간, 이용자 권리 안내.",
+        "ko": "디픽넷(DPick) 개인정보처리방침: 수집하는 정보, 쿠키·광고, 보유 기간, 이용자 권리 안내.",
         "en": "DPick Privacy Policy: the information we collect, cookies and advertising, retention periods, and your rights.",
         "th": "นโยบายความเป็นส่วนตัวของ DPick: ข้อมูลที่เก็บรวบรวม คุกกี้และโฆษณา ระยะเวลาการเก็บรักษา และสิทธิของผู้ใช้"
       },
@@ -805,7 +805,7 @@
         "th": "นโยบายความเป็นส่วนตัว"
       },
       "metaLine": {
-        "ko": "디픽 (DPick) · 시행일 2026년 12월 1일 · 최종 업데이트 2026년 12월 19일",
+        "ko": "디픽넷 (DPick) · 시행일 2026년 12월 1일 · 최종 업데이트 2026년 12월 19일",
         "en": "DPick · Effective December 1, 2026 · Last updated December 19, 2026",
         "th": "DPick · มีผลตั้งแต่ 1 ธันวาคม 2026 · อัปเดตล่าสุด 19 ธันวาคม 2026"
       },
@@ -813,7 +813,7 @@
         {
           "id": "privacy-intro-p",
           "type": "p",
-          "ko": "디픽(DPick, 이하 \"서비스\")은 이용자의 개인정보를 중요하게 생각하며, 「개인정보 보호법」 등 관련 법령을 준수합니다. 본 방침은 서비스가 어떤 정보를 어떻게 처리하는지 알려드립니다.",
+          "ko": "디픽넷(DPick, 이하 \"서비스\")은 이용자의 개인정보를 중요하게 생각하며, 「개인정보 보호법」 등 관련 법령을 준수합니다. 본 방침은 서비스가 어떤 정보를 어떻게 처리하는지 알려드립니다.",
           "en": "DPick (the \"Service\") values your privacy and complies with applicable laws, including the Personal Information Protection Act of Korea. This policy explains what information the Service processes and how.",
           "th": "DPick (ต่อไปนี้เรียกว่า \"บริการ\") ให้ความสำคัญกับข้อมูลส่วนบุคคลของผู้ใช้ และปฏิบัติตามกฎหมายที่เกี่ยวข้อง รวมถึงพระราชบัญญัติคุ้มครองข้อมูลส่วนบุคคลของเกาหลี นโยบายนี้อธิบายว่าบริการเก็บและใช้ข้อมูลอะไรบ้างและอย่างไร"
         },
@@ -827,7 +827,7 @@
         {
           "id": "privacy-s1-p1",
           "type": "p",
-          "ko": "디픽은 회원가입·로그인 기능이 없으며, 이름·주민등록번호·전화번호·주소 등 개인을 식별하는 정보를 직접 수집하지 않습니다.",
+          "ko": "디픽넷은 회원가입·로그인 기능이 없으며, 이름·주민등록번호·전화번호·주소 등 개인을 식별하는 정보를 직접 수집하지 않습니다.",
           "en": "DPick has no sign-up or login, and does not directly collect information that identifies you, such as your name, resident registration number, phone number, or address.",
           "th": "DPick ไม่มีระบบสมัครสมาชิกหรือล็อกอิน และไม่เก็บข้อมูลที่ระบุตัวตนได้ เช่น ชื่อ เลขทะเบียนราษฎร เบอร์โทรศัพท์ หรือที่อยู่ โดยตรง"
         },
@@ -1019,7 +1019,7 @@
           "required": true,
           "status": "new-required-for-ko-source",
           "note": "제3자 서비스 및 광고 섹션에 아고다·클룩·티켓스·아이랄로·쿠팡 파트너스·링크프라이스·애드픽 확정형 고지를 추가한다.",
-          "ko": "이 서비스에는 제휴 링크가 포함되어 있으며, 디픽은 제휴 파트너(아고다·클룩·티켓스·아이랄로·쿠팡 파트너스·링크프라이스·애드픽)를 통해 이루어진 구매에 대해 일정액의 수수료를 지급받습니다. 제휴 링크를 통한 구매로 이용자에게 추가 비용이 발생하지 않습니다.",
+          "ko": "이 서비스에는 제휴 링크가 포함되어 있으며, 디픽넷은 제휴 파트너(아고다·클룩·티켓스·아이랄로·쿠팡 파트너스·링크프라이스·애드픽)를 통해 이루어진 구매에 대해 일정액의 수수료를 지급받습니다. 제휴 링크를 통한 구매로 이용자에게 추가 비용이 발생하지 않습니다.",
           "en": "This service contains affiliate links. DPick receives a commission on purchases made through our affiliate partners — Agoda, Klook, Tiqets, Airalo, Coupang Partners, LinkPrice, and AdPick. Buying through these links does not add any cost to you.",
           "th": "บริการนี้มีลิงก์พันธมิตรอยู่ และ DPick ได้รับค่าคอมมิชชันสำหรับการซื้อที่เกิดผ่านพันธมิตรของเรา ได้แก่ Agoda, Klook, Tiqets, Airalo, Coupang Partners, LinkPrice และ AdPick โดยการซื้อผ่านลิงก์พันธมิตรไม่ทำให้คุณต้องจ่ายเพิ่ม"
         },
@@ -1112,7 +1112,7 @@
           "type": "ul",
           "items": [
             {
-              "ko": "운영: 디픽 (DPick)",
+              "ko": "운영: 디픽넷 (DPick)",
               "en": "Operator: DPick",
               "th": "ผู้ให้บริการ: DPick"
             },
@@ -1168,7 +1168,7 @@
     },
     "terms": {
       "path": "/terms",
-      "canonical": "https://dpick.pages.dev/terms",
+      "canonical": "https://dpick.net/terms",
       "suggestedLocalizedPaths": {
         "en": "/en/terms",
         "th": "/th/terms"
@@ -1176,22 +1176,22 @@
       "sourceHtml": "live-snapshot",
       "sourceHtmlSha256": "8ac2bbfc905b91da0630eebfa23d657610a40a66032224dcd2744edf34774bc3",
       "title": {
-        "ko": "이용약관 — 디픽 (DPick)",
+        "ko": "이용약관 — 디픽넷 (DPick)",
         "en": "Terms of Use — DPick",
         "th": "ข้อกำหนดการใช้งาน — DPick"
       },
       "metaDescription": {
-        "ko": "디픽(DPick) 서비스 이용약관: 서비스 내용, 이용자의 의무, 저작권, 면책, 약관의 변경.",
+        "ko": "디픽넷(DPick) 서비스 이용약관: 서비스 내용, 이용자의 의무, 저작권, 면책, 약관의 변경.",
         "en": "DPick Terms of Use: service description, user obligations, copyright, disclaimers, and changes to the terms.",
         "th": "ข้อกำหนดการใช้งาน DPick: รายละเอียดบริการ หน้าที่ของผู้ใช้ ลิขสิทธิ์ ข้อจำกัดความรับผิด และการเปลี่ยนแปลงข้อกำหนด"
       },
       "ogTitle": {
-        "ko": "이용약관 — 디픽 (DPick)",
+        "ko": "이용약관 — 디픽넷 (DPick)",
         "en": "Terms of Use — DPick",
         "th": "ข้อกำหนดการใช้งาน — DPick"
       },
       "ogDescription": {
-        "ko": "디픽(DPick) 서비스 이용약관: 서비스 내용, 이용자의 의무, 저작권, 면책, 약관의 변경.",
+        "ko": "디픽넷(DPick) 서비스 이용약관: 서비스 내용, 이용자의 의무, 저작권, 면책, 약관의 변경.",
         "en": "DPick Terms of Use: service description, user obligations, copyright, disclaimers, and changes.",
         "th": "ข้อกำหนดการใช้งาน DPick: รายละเอียดบริการ หน้าที่ของผู้ใช้ ลิขสิทธิ์ ข้อจำกัดความรับผิด และการเปลี่ยนแปลงข้อกำหนด"
       },
@@ -1201,7 +1201,7 @@
         "th": "ข้อกำหนดการใช้งาน"
       },
       "metaLine": {
-        "ko": "디픽 (DPick) · 시행일 2026년 12월 1일 · 최종 업데이트 2026년 12월 19일",
+        "ko": "디픽넷 (DPick) · 시행일 2026년 12월 1일 · 최종 업데이트 2026년 12월 19일",
         "en": "DPick · Effective December 1, 2026 · Last updated December 19, 2026",
         "th": "DPick · มีผลตั้งแต่ 1 ธันวาคม 2026 · อัปเดตล่าสุด 19 ธันวาคม 2026"
       },
@@ -1216,7 +1216,7 @@
         {
           "id": "terms-a1-p",
           "type": "p",
-          "ko": "본 약관은 디픽(DPick, 이하 \"서비스\")이 제공하는 종합 커뮤니티 큐레이션, AI 브리핑, 금융·생활 계산기 등 모든 서비스의 이용 조건과 절차, 이용자와 서비스의 권리·의무를 규정합니다.",
+          "ko": "본 약관은 디픽넷(DPick, 이하 \"서비스\")이 제공하는 종합 커뮤니티 큐레이션, AI 브리핑, 금융·생활 계산기 등 모든 서비스의 이용 조건과 절차, 이용자와 서비스의 권리·의무를 규정합니다.",
           "en": "These Terms set out the conditions and procedures for using all services provided by DPick (the \"Service\"), including community curation, AI Briefing, and finance and everyday calculators, and the rights and obligations of users and the Service.",
           "th": "ข้อกำหนดนี้กำหนดเงื่อนไขและขั้นตอนการใช้บริการทั้งหมดของ DPick (ต่อไปนี้เรียกว่า \"บริการ\") รวมถึงการคัดสรรเนื้อหาชุมชน สรุป AI และเครื่องคำนวณการเงินและชีวิตประจำวัน ตลอดจนสิทธิและหน้าที่ของผู้ใช้และผู้ให้บริการ"
         },
@@ -1424,7 +1424,7 @@
           "required": true,
           "status": "new-required-for-ko-source",
           "note": "제7조 (광고 및 제휴)에 아고다·클룩·티켓스·아이랄로·쿠팡 파트너스·링크프라이스·애드픽 확정형 고지를 추가한다.",
-          "ko": "이 서비스에는 제휴 링크가 포함되어 있으며, 디픽은 제휴 파트너(아고다·클룩·티켓스·아이랄로·쿠팡 파트너스·링크프라이스·애드픽)를 통해 이루어진 구매에 대해 일정액의 수수료를 지급받습니다. 제휴 링크를 통한 구매로 이용자에게 추가 비용이 발생하지 않습니다.",
+          "ko": "이 서비스에는 제휴 링크가 포함되어 있으며, 디픽넷은 제휴 파트너(아고다·클룩·티켓스·아이랄로·쿠팡 파트너스·링크프라이스·애드픽)를 통해 이루어진 구매에 대해 일정액의 수수료를 지급받습니다. 제휴 링크를 통한 구매로 이용자에게 추가 비용이 발생하지 않습니다.",
           "en": "This service contains affiliate links. DPick receives a commission on purchases made through our affiliate partners — Agoda, Klook, Tiqets, Airalo, Coupang Partners, LinkPrice, and AdPick. Buying through these links does not add any cost to you.",
           "th": "บริการนี้มีลิงก์พันธมิตรอยู่ และ DPick ได้รับค่าคอมมิชชันสำหรับการซื้อที่เกิดผ่านพันธมิตรของเรา ได้แก่ Agoda, Klook, Tiqets, Airalo, Coupang Partners, LinkPrice และ AdPick โดยการซื้อผ่านลิงก์พันธมิตรไม่ทำให้คุณต้องจ่ายเพิ่ม"
         },

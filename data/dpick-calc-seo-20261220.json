@@ -4,12 +4,12 @@
  "generatedAt": "2026-12-20T14:45:00Z",
  "generatedAtKst": "2026-12-20 23:45 KST",
  "asOfDate": "2026-12-20",
- "site": "https://dpick.pages.dev",
+ "site": "https://dpick.net",
  "locale": "ko-KR",
  "targetBasePath": "/calc",
- "sourceCalculators": "https://dpick.pages.dev/assets/js/calculators.js",
- "sourceArticlesIndex": "https://dpick.pages.dev/data/articles.json",
- "sourceLlmsTxt": "https://dpick.pages.dev/llms.txt",
+ "sourceCalculators": "https://dpick.net/assets/js/calculators.js",
+ "sourceArticlesIndex": "https://dpick.net/data/articles.json",
+ "sourceLlmsTxt": "https://dpick.net/llms.txt",
  "count": 10,
  "editorialPolicy": "모든 계산 기준·세율·한도는 2026년 12월 20일 기준 공개 법령·고시·공식 기관 안내로 확인한 값입니다. 개별 계산 예시는 라이브 계산기(calculators.js)의 계산 로직으로 산출한 값과 일치하며, acqtax의 6억 초과~9억 이하 예시만 법령 공식에 따라 정상 수치로 작성했습니다.",
  "legalDisclaimer": "모든 계산 결과는 입력값과 공개된 법령·요율을 기준으로 한 참고용 추정치입니다. 실제 금액은 금융기관·행정기관 고지 또는 세무 전문가 확인을 우선하세요. 투자·대출 관련 내용은 권유가 아니며 원금 손실 위험이 있습니다.",
@@ -167,7 +167,7 @@
    "id": "deposit",
    "order": 1,
    "title": "예·적금 이자 계산기",
-   "seoTitle": "예·적금 이자 계산기 2026 — 단리·복리 세후 이자·만기 수령액 비교 | 디픽",
+   "seoTitle": "예·적금 이자 계산기 2026 — 단리·복리 세후 이자·만기 수령액 비교 | 디픽넷",
    "metaDescription": "2026년 기준 세율(일반과세 15.4%·세금우대 9.5%·비과세 0%)로 목돈 예금과 매월 적금의 세전·세후 이자, 만기 수령액을 단리·복리로 계산합니다. 실제 수령액과 세금을 미리 확인하세요.",
    "h1": "예·적금 이자 계산기 — 세후 이자는 얼마일까",
    "oneLiner": "목돈 예금과 매월 적립식 적금의 세전·세후 이자를 단리·복리로 계산하고, 일반과세(15.4%)·세금우대(9.5%)·비과세(0%)별 만기 수령액을 한눈에 비교합니다.",
@@ -409,7 +409,7 @@
      {
       "id": "dpick-original-20261220-year-end-checklist",
       "title": "연말~내년 초 놓치기 쉬운 생활비·세금 체크리스트 4가지",
-      "url": "https://dpick.pages.dev/articles/dpick-original-20261220-year-end-checklist",
+      "url": "https://dpick.net/articles/dpick-original-20261220-year-end-checklist",
       "kind": "tip",
       "badge": "생활꿀팁"
      }
@@ -422,34 +422,34 @@
       "id": "salary",
       "title": "연봉 실수령액 계산기",
       "path": "/calc/salary",
-      "url": "https://dpick.pages.dev/calc/salary",
-      "hashUrl": "https://dpick.pages.dev/#calc-salary"
+      "url": "https://dpick.net/calc/salary",
+      "hashUrl": "https://dpick.net/#calc-salary"
      },
      {
       "id": "compound",
       "title": "월배당·복리 시뮬레이터",
       "path": "/calc/compound",
-      "url": "https://dpick.pages.dev/calc/compound",
-      "hashUrl": "https://dpick.pages.dev/#calc-compound"
+      "url": "https://dpick.net/calc/compound",
+      "hashUrl": "https://dpick.net/#calc-compound"
      },
      {
       "id": "isa",
       "title": "ISA 절세 비교 계산기",
       "path": "/calc/isa",
-      "url": "https://dpick.pages.dev/calc/isa",
-      "hashUrl": "https://dpick.pages.dev/#calc-isa"
+      "url": "https://dpick.net/calc/isa",
+      "hashUrl": "https://dpick.net/#calc-isa"
      }
     ],
     "section": {
      "id": "calc",
      "label": "금융·생활 계산기 10종",
-     "url": "https://dpick.pages.dev/#calc"
+     "url": "https://dpick.net/#calc"
     },
     "categoryLinks": [
      {
       "id": "재테크",
       "label": "재테크·주식",
-      "url": "https://dpick.pages.dev/#community",
+      "url": "https://dpick.net/#community",
       "filter": "재테크"
      }
     ]
@@ -457,14 +457,14 @@
    "reviewBy": "2027-01-31",
    "slug": "deposit",
    "path": "/calc/deposit",
-   "canonicalUrl": "https://dpick.pages.dev/calc/deposit",
+   "canonicalUrl": "https://dpick.net/calc/deposit",
    "appHash": "#calc-deposit",
-   "legacyHashUrl": "https://dpick.pages.dev/#calc-deposit",
+   "legacyHashUrl": "https://dpick.net/#calc-deposit",
    "faqJsonLd": {
     "@context": "https://schema.org",
     "@type": "FAQPage",
-    "@id": "https://dpick.pages.dev/calc/deposit#faq",
-    "url": "https://dpick.pages.dev/calc/deposit",
+    "@id": "https://dpick.net/calc/deposit#faq",
+    "url": "https://dpick.net/calc/deposit",
     "name": "예·적금 이자 계산기 자주 묻는 질문",
     "inLanguage": "ko-KR",
     "dateModified": "2026-12-20",
@@ -514,25 +514,25 @@
    "breadcrumbJsonLd": {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
-    "@id": "https://dpick.pages.dev/calc/deposit#breadcrumb",
+    "@id": "https://dpick.net/calc/deposit#breadcrumb",
     "itemListElement": [
      {
       "@type": "ListItem",
       "position": 1,
       "name": "홈",
-      "item": "https://dpick.pages.dev/"
+      "item": "https://dpick.net/"
      },
      {
       "@type": "ListItem",
       "position": 2,
       "name": "금융·생활 계산기",
-      "item": "https://dpick.pages.dev/#calc"
+      "item": "https://dpick.net/#calc"
      },
      {
       "@type": "ListItem",
       "position": 3,
       "name": "예·적금 이자 계산기",
-      "item": "https://dpick.pages.dev/calc/deposit"
+      "item": "https://dpick.net/calc/deposit"
      }
     ]
    },
@@ -543,7 +543,7 @@
    "id": "minwage",
    "order": 2,
    "title": "최저시급·주휴수당 계산기",
-   "seoTitle": "2026 최저시급 10,320원 · 주휴수당·월급 계산기 | 디픽",
+   "seoTitle": "2026 최저시급 10,320원 · 주휴수당·월급 계산기 | 디픽넷",
    "metaDescription": "2026년 최저시급 10,320원 기준으로 주휴수당, 주급, 월급(209시간), 연봉을 계산합니다. 주 15시간 이상 개근 시 주휴수당과 최저임금 미달 여부도 바로 확인하세요.",
    "h1": "최저시급·주휴수당 계산기 — 2026년 최저임금 10,320원",
    "oneLiner": "2026년 최저시급 10,320원을 기준으로 주휴수당·주급·월급(209시간)·연봉을 한 번에 계산하고, 내 시급이 최저임금 이상인지 확인합니다.",
@@ -758,27 +758,27 @@
       "id": "salary",
       "title": "연봉 실수령액 계산기",
       "path": "/calc/salary",
-      "url": "https://dpick.pages.dev/calc/salary",
-      "hashUrl": "https://dpick.pages.dev/#calc-salary"
+      "url": "https://dpick.net/calc/salary",
+      "hashUrl": "https://dpick.net/#calc-salary"
      },
      {
       "id": "severance",
       "title": "퇴직금 계산기",
       "path": "/calc/severance",
-      "url": "https://dpick.pages.dev/calc/severance",
-      "hashUrl": "https://dpick.pages.dev/#calc-severance"
+      "url": "https://dpick.net/calc/severance",
+      "hashUrl": "https://dpick.net/#calc-severance"
      }
     ],
     "section": {
      "id": "calc",
      "label": "금융·생활 계산기 10종",
-     "url": "https://dpick.pages.dev/#calc"
+     "url": "https://dpick.net/#calc"
     },
     "categoryLinks": [
      {
       "id": "재테크",
       "label": "재테크·주식",
-      "url": "https://dpick.pages.dev/#community",
+      "url": "https://dpick.net/#community",
       "filter": "재테크"
      }
     ]
@@ -786,14 +786,14 @@
    "reviewBy": "2026-12-31",
    "slug": "minwage",
    "path": "/calc/minwage",
-   "canonicalUrl": "https://dpick.pages.dev/calc/minwage",
+   "canonicalUrl": "https://dpick.net/calc/minwage",
    "appHash": "#calc-minwage",
-   "legacyHashUrl": "https://dpick.pages.dev/#calc-minwage",
+   "legacyHashUrl": "https://dpick.net/#calc-minwage",
    "faqJsonLd": {
     "@context": "https://schema.org",
     "@type": "FAQPage",
-    "@id": "https://dpick.pages.dev/calc/minwage#faq",
-    "url": "https://dpick.pages.dev/calc/minwage",
+    "@id": "https://dpick.net/calc/minwage#faq",
+    "url": "https://dpick.net/calc/minwage",
     "name": "최저시급·주휴수당 계산기 자주 묻는 질문",
     "inLanguage": "ko-KR",
     "dateModified": "2026-12-20",
@@ -843,25 +843,25 @@
    "breadcrumbJsonLd": {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
-    "@id": "https://dpick.pages.dev/calc/minwage#breadcrumb",
+    "@id": "https://dpick.net/calc/minwage#breadcrumb",
     "itemListElement": [
      {
       "@type": "ListItem",
       "position": 1,
       "name": "홈",
-      "item": "https://dpick.pages.dev/"
+      "item": "https://dpick.net/"
      },
      {
       "@type": "ListItem",
       "position": 2,
       "name": "금융·생활 계산기",
-      "item": "https://dpick.pages.dev/#calc"
+      "item": "https://dpick.net/#calc"
      },
      {
       "@type": "ListItem",
       "position": 3,
       "name": "최저시급·주휴수당 계산기",
-      "item": "https://dpick.pages.dev/calc/minwage"
+      "item": "https://dpick.net/calc/minwage"
      }
     ]
    },
@@ -872,7 +872,7 @@
    "id": "salary",
    "order": 3,
    "title": "연봉 실수령액 계산기",
-   "seoTitle": "연봉 실수령액 계산기 2026 — 4대보험·소득세 반영 월 실수령액 | 디픽",
+   "seoTitle": "연봉 실수령액 계산기 2026 — 4대보험·소득세 반영 월 실수령액 | 디픽넷",
    "metaDescription": "2026년 4대보험 요율(국민연금 4.75%, 건강보험 3.595% 등)과 근로소득세를 반영해 연봉의 월·연 실수령액을 계산합니다. 비과세 식대와 부양가족 수에 따른 차이도 바로 비교하세요.",
    "h1": "연봉 실수령액 계산기 — 세후 월급이 얼마일까",
    "oneLiner": "2026년 4대보험 요율(국민연금 4.75%, 건강보험 3.595% 등)과 근로소득세·근로소득세액공제·표준세액공제를 반영해 연봉의 월·연 실수령액을 추정합니다.",
@@ -1093,7 +1093,7 @@
      {
       "id": "dpick-original-20261220-year-end-checklist",
       "title": "연말~내년 초 놓치기 쉬운 생활비·세금 체크리스트 4가지",
-      "url": "https://dpick.pages.dev/articles/dpick-original-20261220-year-end-checklist",
+      "url": "https://dpick.net/articles/dpick-original-20261220-year-end-checklist",
       "kind": "tip",
       "badge": "생활꿀팁"
      }
@@ -1106,41 +1106,41 @@
       "id": "minwage",
       "title": "최저시급·주휴수당 계산기",
       "path": "/calc/minwage",
-      "url": "https://dpick.pages.dev/calc/minwage",
-      "hashUrl": "https://dpick.pages.dev/#calc-minwage"
+      "url": "https://dpick.net/calc/minwage",
+      "hashUrl": "https://dpick.net/#calc-minwage"
      },
      {
       "id": "card",
       "title": "연말정산 카드 공제 계산기",
       "path": "/calc/card",
-      "url": "https://dpick.pages.dev/calc/card",
-      "hashUrl": "https://dpick.pages.dev/#calc-card"
+      "url": "https://dpick.net/calc/card",
+      "hashUrl": "https://dpick.net/#calc-card"
      },
      {
       "id": "loan",
       "title": "대출 월 상환액 계산기",
       "path": "/calc/loan",
-      "url": "https://dpick.pages.dev/calc/loan",
-      "hashUrl": "https://dpick.pages.dev/#calc-loan"
+      "url": "https://dpick.net/calc/loan",
+      "hashUrl": "https://dpick.net/#calc-loan"
      },
      {
       "id": "isa",
       "title": "ISA 절세 비교 계산기",
       "path": "/calc/isa",
-      "url": "https://dpick.pages.dev/calc/isa",
-      "hashUrl": "https://dpick.pages.dev/#calc-isa"
+      "url": "https://dpick.net/calc/isa",
+      "hashUrl": "https://dpick.net/#calc-isa"
      }
     ],
     "section": {
      "id": "calc",
      "label": "금융·생활 계산기 10종",
-     "url": "https://dpick.pages.dev/#calc"
+     "url": "https://dpick.net/#calc"
     },
     "categoryLinks": [
      {
       "id": "재테크",
       "label": "재테크·주식",
-      "url": "https://dpick.pages.dev/#community",
+      "url": "https://dpick.net/#community",
       "filter": "재테크"
      }
     ]
@@ -1148,14 +1148,14 @@
    "reviewBy": "2027-01-31",
    "slug": "salary",
    "path": "/calc/salary",
-   "canonicalUrl": "https://dpick.pages.dev/calc/salary",
+   "canonicalUrl": "https://dpick.net/calc/salary",
    "appHash": "#calc-salary",
-   "legacyHashUrl": "https://dpick.pages.dev/#calc-salary",
+   "legacyHashUrl": "https://dpick.net/#calc-salary",
    "faqJsonLd": {
     "@context": "https://schema.org",
     "@type": "FAQPage",
-    "@id": "https://dpick.pages.dev/calc/salary#faq",
-    "url": "https://dpick.pages.dev/calc/salary",
+    "@id": "https://dpick.net/calc/salary#faq",
+    "url": "https://dpick.net/calc/salary",
     "name": "연봉 실수령액 계산기 자주 묻는 질문",
     "inLanguage": "ko-KR",
     "dateModified": "2026-12-20",
@@ -1213,25 +1213,25 @@
    "breadcrumbJsonLd": {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
-    "@id": "https://dpick.pages.dev/calc/salary#breadcrumb",
+    "@id": "https://dpick.net/calc/salary#breadcrumb",
     "itemListElement": [
      {
       "@type": "ListItem",
       "position": 1,
       "name": "홈",
-      "item": "https://dpick.pages.dev/"
+      "item": "https://dpick.net/"
      },
      {
       "@type": "ListItem",
       "position": 2,
       "name": "금융·생활 계산기",
-      "item": "https://dpick.pages.dev/#calc"
+      "item": "https://dpick.net/#calc"
      },
      {
       "@type": "ListItem",
       "position": 3,
       "name": "연봉 실수령액 계산기",
-      "item": "https://dpick.pages.dev/calc/salary"
+      "item": "https://dpick.net/calc/salary"
      }
     ]
    },
@@ -1242,7 +1242,7 @@
    "id": "averaging",
    "order": 4,
    "title": "주식 물타기 계산기",
-   "seoTitle": "주식 물타기 계산기 — 평단가·본전 상승률·목표가 계산 | 디픽",
+   "seoTitle": "주식 물타기 계산기 — 평단가·본전 상승률·목표가 계산 | 디픽넷",
    "metaDescription": "추가 매수 후 새 평균 단가, 총 투자금, 현재가 기준 손익률, 본전까지 필요한 상승률, 목표 수익률 도달가를 계산합니다. 현재가·-10%·-20% 추가 매수 시나리오도 비교하세요.",
    "h1": "주식 물타기 계산기 — 새 평단과 본전까지 몇 %일까",
    "oneLiner": "추가 매수 후 낮아지는 평균 단가, 총 투자금, 본전까지 필요한 상승률, 목표 수익률 도달가를 한 번에 계산합니다.",
@@ -1465,27 +1465,27 @@
       "id": "compound",
       "title": "월배당·복리 시뮬레이터",
       "path": "/calc/compound",
-      "url": "https://dpick.pages.dev/calc/compound",
-      "hashUrl": "https://dpick.pages.dev/#calc-compound"
+      "url": "https://dpick.net/calc/compound",
+      "hashUrl": "https://dpick.net/#calc-compound"
      },
      {
       "id": "isa",
       "title": "ISA 절세 비교 계산기",
       "path": "/calc/isa",
-      "url": "https://dpick.pages.dev/calc/isa",
-      "hashUrl": "https://dpick.pages.dev/#calc-isa"
+      "url": "https://dpick.net/calc/isa",
+      "hashUrl": "https://dpick.net/#calc-isa"
      }
     ],
     "section": {
      "id": "calc",
      "label": "금융·생활 계산기 10종",
-     "url": "https://dpick.pages.dev/#calc"
+     "url": "https://dpick.net/#calc"
     },
     "categoryLinks": [
      {
       "id": "재테크",
       "label": "재테크·주식",
-      "url": "https://dpick.pages.dev/#community",
+      "url": "https://dpick.net/#community",
       "filter": "재테크"
      }
     ]
@@ -1493,14 +1493,14 @@
    "reviewBy": "2027-06-30",
    "slug": "averaging",
    "path": "/calc/averaging",
-   "canonicalUrl": "https://dpick.pages.dev/calc/averaging",
+   "canonicalUrl": "https://dpick.net/calc/averaging",
    "appHash": "#calc-averaging",
-   "legacyHashUrl": "https://dpick.pages.dev/#calc-averaging",
+   "legacyHashUrl": "https://dpick.net/#calc-averaging",
    "faqJsonLd": {
     "@context": "https://schema.org",
     "@type": "FAQPage",
-    "@id": "https://dpick.pages.dev/calc/averaging#faq",
-    "url": "https://dpick.pages.dev/calc/averaging",
+    "@id": "https://dpick.net/calc/averaging#faq",
+    "url": "https://dpick.net/calc/averaging",
     "name": "주식 물타기 계산기 자주 묻는 질문",
     "inLanguage": "ko-KR",
     "dateModified": "2026-12-20",
@@ -1550,25 +1550,25 @@
    "breadcrumbJsonLd": {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
-    "@id": "https://dpick.pages.dev/calc/averaging#breadcrumb",
+    "@id": "https://dpick.net/calc/averaging#breadcrumb",
     "itemListElement": [
      {
       "@type": "ListItem",
       "position": 1,
       "name": "홈",
-      "item": "https://dpick.pages.dev/"
+      "item": "https://dpick.net/"
      },
      {
       "@type": "ListItem",
       "position": 2,
       "name": "금융·생활 계산기",
-      "item": "https://dpick.pages.dev/#calc"
+      "item": "https://dpick.net/#calc"
      },
      {
       "@type": "ListItem",
       "position": 3,
       "name": "주식 물타기 계산기",
-      "item": "https://dpick.pages.dev/calc/averaging"
+      "item": "https://dpick.net/calc/averaging"
      }
     ]
    },
@@ -1579,7 +1579,7 @@
    "id": "compound",
    "order": 5,
    "title": "월배당·복리 시뮬레이터",
-   "seoTitle": "월배당·복리 계산기 — 배당 재투자·ISA 세후 시뮬레이션 | 디픽",
+   "seoTitle": "월배당·복리 계산기 — 배당 재투자·ISA 세후 시뮬레이션 | 디픽넷",
    "metaDescription": "초기 투자금과 매월 적립금, 연 가격상승률·배당수익률을 넣어 1~30년 복리 성장과 배당 재투자 효과를 세후로 시뮬레이션합니다. 일반과세(15.4%)·ISA(9.9%)·비과세를 비교하세요.",
    "h1": "월배당·복리 시뮬레이터 — 배당 재투자로 얼마가 될까",
    "oneLiner": "초기 투자금과 매월 적립금, 연 가격상승률·배당수익률을 넣어 1~30년 복리 성장과 배당 재투자(세후) 효과를 시뮬레이션합니다.",
@@ -1808,7 +1808,7 @@
      {
       "id": "dpick-original-20261220-year-end-checklist",
       "title": "연말~내년 초 놓치기 쉬운 생활비·세금 체크리스트 4가지",
-      "url": "https://dpick.pages.dev/articles/dpick-original-20261220-year-end-checklist",
+      "url": "https://dpick.net/articles/dpick-original-20261220-year-end-checklist",
       "kind": "tip",
       "badge": "생활꿀팁"
      }
@@ -1821,34 +1821,34 @@
       "id": "deposit",
       "title": "예·적금 이자 계산기",
       "path": "/calc/deposit",
-      "url": "https://dpick.pages.dev/calc/deposit",
-      "hashUrl": "https://dpick.pages.dev/#calc-deposit"
+      "url": "https://dpick.net/calc/deposit",
+      "hashUrl": "https://dpick.net/#calc-deposit"
      },
      {
       "id": "isa",
       "title": "ISA 절세 비교 계산기",
       "path": "/calc/isa",
-      "url": "https://dpick.pages.dev/calc/isa",
-      "hashUrl": "https://dpick.pages.dev/#calc-isa"
+      "url": "https://dpick.net/calc/isa",
+      "hashUrl": "https://dpick.net/#calc-isa"
      },
      {
       "id": "averaging",
       "title": "주식 물타기 계산기",
       "path": "/calc/averaging",
-      "url": "https://dpick.pages.dev/calc/averaging",
-      "hashUrl": "https://dpick.pages.dev/#calc-averaging"
+      "url": "https://dpick.net/calc/averaging",
+      "hashUrl": "https://dpick.net/#calc-averaging"
      }
     ],
     "section": {
      "id": "calc",
      "label": "금융·생활 계산기 10종",
-     "url": "https://dpick.pages.dev/#calc"
+     "url": "https://dpick.net/#calc"
     },
     "categoryLinks": [
      {
       "id": "재테크",
       "label": "재테크·주식",
-      "url": "https://dpick.pages.dev/#community",
+      "url": "https://dpick.net/#community",
       "filter": "재테크"
      }
     ]
@@ -1856,14 +1856,14 @@
    "reviewBy": "2027-06-30",
    "slug": "compound",
    "path": "/calc/compound",
-   "canonicalUrl": "https://dpick.pages.dev/calc/compound",
+   "canonicalUrl": "https://dpick.net/calc/compound",
    "appHash": "#calc-compound",
-   "legacyHashUrl": "https://dpick.pages.dev/#calc-compound",
+   "legacyHashUrl": "https://dpick.net/#calc-compound",
    "faqJsonLd": {
     "@context": "https://schema.org",
     "@type": "FAQPage",
-    "@id": "https://dpick.pages.dev/calc/compound#faq",
-    "url": "https://dpick.pages.dev/calc/compound",
+    "@id": "https://dpick.net/calc/compound#faq",
+    "url": "https://dpick.net/calc/compound",
     "name": "월배당·복리 시뮬레이터 자주 묻는 질문",
     "inLanguage": "ko-KR",
     "dateModified": "2026-12-20",
@@ -1913,25 +1913,25 @@
    "breadcrumbJsonLd": {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
-    "@id": "https://dpick.pages.dev/calc/compound#breadcrumb",
+    "@id": "https://dpick.net/calc/compound#breadcrumb",
     "itemListElement": [
      {
       "@type": "ListItem",
       "position": 1,
       "name": "홈",
-      "item": "https://dpick.pages.dev/"
+      "item": "https://dpick.net/"
      },
      {
       "@type": "ListItem",
       "position": 2,
       "name": "금융·생활 계산기",
-      "item": "https://dpick.pages.dev/#calc"
+      "item": "https://dpick.net/#calc"
      },
      {
       "@type": "ListItem",
       "position": 3,
       "name": "월배당·복리 시뮬레이터",
-      "item": "https://dpick.pages.dev/calc/compound"
+      "item": "https://dpick.net/calc/compound"
      }
     ]
    },
@@ -1942,7 +1942,7 @@
    "id": "loan",
    "order": 6,
    "title": "대출 월 상환액 계산기",
-   "seoTitle": "대출 월 상환액 계산기 — 원리금균등·원금균등·만기일시 비교 | 디픽",
+   "seoTitle": "대출 월 상환액 계산기 — 원리금균등·원금균등·만기일시 비교 | 디픽넷",
    "metaDescription": "전세대출·주택담보대출의 원리금균등·원금균등·만기일시 상환 방식을 비교하고 월 상환액, 총 이자, 거치 기간·보증료 포함 총 비용을 계산합니다.",
    "h1": "대출 월 상환액 계산기 — 상환 방식별 이자 비교",
    "oneLiner": "전세대출·주택담보대출의 원리금균등·원금균등·만기일시 상환 방식을 비교하고 월 상환액과 총 이자, 보증료 포함 총 비용을 계산합니다.",
@@ -2164,14 +2164,14 @@
      {
       "id": "dpick-original-20261220-year-end-checklist",
       "title": "연말~내년 초 놓치기 쉬운 생활비·세금 체크리스트 4가지",
-      "url": "https://dpick.pages.dev/articles/dpick-original-20261220-year-end-checklist",
+      "url": "https://dpick.net/articles/dpick-original-20261220-year-end-checklist",
       "kind": "tip",
       "badge": "생활꿀팁"
      },
      {
       "id": "dpick-original-20261220-winter-car-care",
       "title": "겨울철 한파 대비 자동차 배터리·타이어·블랙박스 관리 핵심 4가지",
-      "url": "https://dpick.pages.dev/articles/dpick-original-20261220-winter-car-care",
+      "url": "https://dpick.net/articles/dpick-original-20261220-winter-car-care",
       "kind": "tip",
       "badge": "생활꿀팁"
      }
@@ -2185,40 +2185,40 @@
       "id": "salary",
       "title": "연봉 실수령액 계산기",
       "path": "/calc/salary",
-      "url": "https://dpick.pages.dev/calc/salary",
-      "hashUrl": "https://dpick.pages.dev/#calc-salary"
+      "url": "https://dpick.net/calc/salary",
+      "hashUrl": "https://dpick.net/#calc-salary"
      },
      {
       "id": "acqtax",
       "title": "주택 취득세 계산기",
       "path": "/calc/acqtax",
-      "url": "https://dpick.pages.dev/calc/acqtax",
-      "hashUrl": "https://dpick.pages.dev/#calc-acqtax"
+      "url": "https://dpick.net/calc/acqtax",
+      "hashUrl": "https://dpick.net/#calc-acqtax"
      },
      {
       "id": "card",
       "title": "연말정산 카드 공제 계산기",
       "path": "/calc/card",
-      "url": "https://dpick.pages.dev/calc/card",
-      "hashUrl": "https://dpick.pages.dev/#calc-card"
+      "url": "https://dpick.net/calc/card",
+      "hashUrl": "https://dpick.net/#calc-card"
      }
     ],
     "section": {
      "id": "calc",
      "label": "금융·생활 계산기 10종",
-     "url": "https://dpick.pages.dev/#calc"
+     "url": "https://dpick.net/#calc"
     },
     "categoryLinks": [
      {
       "id": "재테크",
       "label": "재테크·주식",
-      "url": "https://dpick.pages.dev/#community",
+      "url": "https://dpick.net/#community",
       "filter": "재테크"
      },
      {
       "id": "부동산",
       "label": "부동산·청약",
-      "url": "https://dpick.pages.dev/#community",
+      "url": "https://dpick.net/#community",
       "filter": "부동산"
      }
     ]
@@ -2226,14 +2226,14 @@
    "reviewBy": "2027-01-31",
    "slug": "loan",
    "path": "/calc/loan",
-   "canonicalUrl": "https://dpick.pages.dev/calc/loan",
+   "canonicalUrl": "https://dpick.net/calc/loan",
    "appHash": "#calc-loan",
-   "legacyHashUrl": "https://dpick.pages.dev/#calc-loan",
+   "legacyHashUrl": "https://dpick.net/#calc-loan",
    "faqJsonLd": {
     "@context": "https://schema.org",
     "@type": "FAQPage",
-    "@id": "https://dpick.pages.dev/calc/loan#faq",
-    "url": "https://dpick.pages.dev/calc/loan",
+    "@id": "https://dpick.net/calc/loan#faq",
+    "url": "https://dpick.net/calc/loan",
     "name": "대출 월 상환액 계산기 자주 묻는 질문",
     "inLanguage": "ko-KR",
     "dateModified": "2026-12-20",
@@ -2283,25 +2283,25 @@
    "breadcrumbJsonLd": {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
-    "@id": "https://dpick.pages.dev/calc/loan#breadcrumb",
+    "@id": "https://dpick.net/calc/loan#breadcrumb",
     "itemListElement": [
      {
       "@type": "ListItem",
       "position": 1,
       "name": "홈",
-      "item": "https://dpick.pages.dev/"
+      "item": "https://dpick.net/"
      },
      {
       "@type": "ListItem",
       "position": 2,
       "name": "금융·생활 계산기",
-      "item": "https://dpick.pages.dev/#calc"
+      "item": "https://dpick.net/#calc"
      },
      {
       "@type": "ListItem",
       "position": 3,
       "name": "대출 월 상환액 계산기",
-      "item": "https://dpick.pages.dev/calc/loan"
+      "item": "https://dpick.net/calc/loan"
      }
     ]
    },
@@ -2312,7 +2312,7 @@
    "id": "acqtax",
    "order": 7,
    "title": "주택 취득세 계산기",
-   "seoTitle": "주택 취득세 계산기 2026 — 6억·9억 세율·생애최초 감면·농특세 | 디픽",
+   "seoTitle": "주택 취득세 계산기 2026 — 6억·9억 세율·생애최초 감면·농특세 | 디픽넷",
    "metaDescription": "2026년 지방세법 기준으로 주택 매매 취득세(6억 이하 1%·6억~9억 1~3%·9억 초과 3%), 지방교육세, 85㎡ 초과 농어촌특별세 0.2%, 생애최초 감면(최대 200만~300만원)을 계산합니다.",
    "h1": "주택 취득세 계산기 — 매매가·주택 수·생애최초 감면 반영",
    "oneLiner": "주택 매매가격과 전용면적, 주택 수에 따라 취득세·지방교육세·농어촌특별세를 계산하고 생애최초 감면(최대 200만~300만원)을 반영합니다.",
@@ -2554,33 +2554,33 @@
       "id": "loan",
       "title": "대출 월 상환액 계산기",
       "path": "/calc/loan",
-      "url": "https://dpick.pages.dev/calc/loan",
-      "hashUrl": "https://dpick.pages.dev/#calc-loan"
+      "url": "https://dpick.net/calc/loan",
+      "hashUrl": "https://dpick.net/#calc-loan"
      },
      {
       "id": "salary",
       "title": "연봉 실수령액 계산기",
       "path": "/calc/salary",
-      "url": "https://dpick.pages.dev/calc/salary",
-      "hashUrl": "https://dpick.pages.dev/#calc-salary"
+      "url": "https://dpick.net/calc/salary",
+      "hashUrl": "https://dpick.net/#calc-salary"
      }
     ],
     "section": {
      "id": "calc",
      "label": "금융·생활 계산기 10종",
-     "url": "https://dpick.pages.dev/#calc"
+     "url": "https://dpick.net/#calc"
     },
     "categoryLinks": [
      {
       "id": "부동산",
       "label": "부동산·청약",
-      "url": "https://dpick.pages.dev/#community",
+      "url": "https://dpick.net/#community",
       "filter": "부동산"
      },
      {
       "id": "재테크",
       "label": "재테크·주식",
-      "url": "https://dpick.pages.dev/#community",
+      "url": "https://dpick.net/#community",
       "filter": "재테크"
      }
     ]
@@ -2588,14 +2588,14 @@
    "reviewBy": "2027-06-30",
    "slug": "acqtax",
    "path": "/calc/acqtax",
-   "canonicalUrl": "https://dpick.pages.dev/calc/acqtax",
+   "canonicalUrl": "https://dpick.net/calc/acqtax",
    "appHash": "#calc-acqtax",
-   "legacyHashUrl": "https://dpick.pages.dev/#calc-acqtax",
+   "legacyHashUrl": "https://dpick.net/#calc-acqtax",
    "faqJsonLd": {
     "@context": "https://schema.org",
     "@type": "FAQPage",
-    "@id": "https://dpick.pages.dev/calc/acqtax#faq",
-    "url": "https://dpick.pages.dev/calc/acqtax",
+    "@id": "https://dpick.net/calc/acqtax#faq",
+    "url": "https://dpick.net/calc/acqtax",
     "name": "주택 취득세 계산기 자주 묻는 질문",
     "inLanguage": "ko-KR",
     "dateModified": "2026-12-20",
@@ -2653,25 +2653,25 @@
    "breadcrumbJsonLd": {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
-    "@id": "https://dpick.pages.dev/calc/acqtax#breadcrumb",
+    "@id": "https://dpick.net/calc/acqtax#breadcrumb",
     "itemListElement": [
      {
       "@type": "ListItem",
       "position": 1,
       "name": "홈",
-      "item": "https://dpick.pages.dev/"
+      "item": "https://dpick.net/"
      },
      {
       "@type": "ListItem",
       "position": 2,
       "name": "금융·생활 계산기",
-      "item": "https://dpick.pages.dev/#calc"
+      "item": "https://dpick.net/#calc"
      },
      {
       "@type": "ListItem",
       "position": 3,
       "name": "주택 취득세 계산기",
-      "item": "https://dpick.pages.dev/calc/acqtax"
+      "item": "https://dpick.net/calc/acqtax"
      }
     ]
    },
@@ -2682,7 +2682,7 @@
    "id": "isa",
    "order": 8,
    "title": "ISA 절세 비교 계산기",
-   "seoTitle": "ISA 절세 비교 계산기 2026 — 비과세 200만·서민형 400만 절세액 | 디픽",
+   "seoTitle": "ISA 절세 비교 계산기 2026 — 비과세 200만·서민형 400만 절세액 | 디픽넷",
    "metaDescription": "중개형 ISA(일반형 비과세 200만원·서민형 400만원, 초과분 9.9% 분리과세)와 일반계좌(15.4%)의 세금과 절세액을 같은 수익률로 비교합니다. 연 2,000만원·총 1억원 한도 반영.",
    "h1": "ISA 절세 비교 계산기 — 일반계좌보다 세금을 얼마나 아낄까",
    "oneLiner": "중개형 ISA(비과세 200만원·서민형 400만원, 초과분 9.9% 분리과세)와 일반계좌(15.4%)의 세금·절세액을 같은 수익률로 비교합니다.",
@@ -2889,7 +2889,7 @@
      {
       "id": "dpick-original-20261220-year-end-checklist",
       "title": "연말~내년 초 놓치기 쉬운 생활비·세금 체크리스트 4가지",
-      "url": "https://dpick.pages.dev/articles/dpick-original-20261220-year-end-checklist",
+      "url": "https://dpick.net/articles/dpick-original-20261220-year-end-checklist",
       "kind": "tip",
       "badge": "생활꿀팁"
      }
@@ -2902,34 +2902,34 @@
       "id": "compound",
       "title": "월배당·복리 시뮬레이터",
       "path": "/calc/compound",
-      "url": "https://dpick.pages.dev/calc/compound",
-      "hashUrl": "https://dpick.pages.dev/#calc-compound"
+      "url": "https://dpick.net/calc/compound",
+      "hashUrl": "https://dpick.net/#calc-compound"
      },
      {
       "id": "deposit",
       "title": "예·적금 이자 계산기",
       "path": "/calc/deposit",
-      "url": "https://dpick.pages.dev/calc/deposit",
-      "hashUrl": "https://dpick.pages.dev/#calc-deposit"
+      "url": "https://dpick.net/calc/deposit",
+      "hashUrl": "https://dpick.net/#calc-deposit"
      },
      {
       "id": "card",
       "title": "연말정산 카드 공제 계산기",
       "path": "/calc/card",
-      "url": "https://dpick.pages.dev/calc/card",
-      "hashUrl": "https://dpick.pages.dev/#calc-card"
+      "url": "https://dpick.net/calc/card",
+      "hashUrl": "https://dpick.net/#calc-card"
      }
     ],
     "section": {
      "id": "calc",
      "label": "금융·생활 계산기 10종",
-     "url": "https://dpick.pages.dev/#calc"
+     "url": "https://dpick.net/#calc"
     },
     "categoryLinks": [
      {
       "id": "재테크",
       "label": "재테크·주식",
-      "url": "https://dpick.pages.dev/#community",
+      "url": "https://dpick.net/#community",
       "filter": "재테크"
      }
     ]
@@ -2937,14 +2937,14 @@
    "reviewBy": "2027-01-31",
    "slug": "isa",
    "path": "/calc/isa",
-   "canonicalUrl": "https://dpick.pages.dev/calc/isa",
+   "canonicalUrl": "https://dpick.net/calc/isa",
    "appHash": "#calc-isa",
-   "legacyHashUrl": "https://dpick.pages.dev/#calc-isa",
+   "legacyHashUrl": "https://dpick.net/#calc-isa",
    "faqJsonLd": {
     "@context": "https://schema.org",
     "@type": "FAQPage",
-    "@id": "https://dpick.pages.dev/calc/isa#faq",
-    "url": "https://dpick.pages.dev/calc/isa",
+    "@id": "https://dpick.net/calc/isa#faq",
+    "url": "https://dpick.net/calc/isa",
     "name": "ISA 절세 비교 계산기 자주 묻는 질문",
     "inLanguage": "ko-KR",
     "dateModified": "2026-12-20",
@@ -2994,25 +2994,25 @@
    "breadcrumbJsonLd": {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
-    "@id": "https://dpick.pages.dev/calc/isa#breadcrumb",
+    "@id": "https://dpick.net/calc/isa#breadcrumb",
     "itemListElement": [
      {
       "@type": "ListItem",
       "position": 1,
       "name": "홈",
-      "item": "https://dpick.pages.dev/"
+      "item": "https://dpick.net/"
      },
      {
       "@type": "ListItem",
       "position": 2,
       "name": "금융·생활 계산기",
-      "item": "https://dpick.pages.dev/#calc"
+      "item": "https://dpick.net/#calc"
      },
      {
       "@type": "ListItem",
       "position": 3,
       "name": "ISA 절세 비교 계산기",
-      "item": "https://dpick.pages.dev/calc/isa"
+      "item": "https://dpick.net/calc/isa"
      }
     ]
    },
@@ -3023,7 +3023,7 @@
    "id": "card",
    "order": 9,
    "title": "연말정산 카드 공제 계산기",
-   "seoTitle": "연말정산 카드 소득공제 계산기 2026 — 한도·공제율·절세액 | 디픽",
+   "seoTitle": "연말정산 카드 소득공제 계산기 2026 — 한도·공제율·절세액 | 디픽넷",
    "metaDescription": "2026년 귀속 연말정산 카드 소득공제를 계산합니다. 신용 15%·체크 30%·전통시장·대중교통 40%, 기본 한도 300만원(자녀 1명 350만·2명 이상 400만원), 추가 한도까지 반영합니다.",
    "h1": "연말정산 카드 공제 계산기 — 내 카드 사용액으로 얼마 돌려받을까",
    "oneLiner": "2026년 귀속 연말정산에서 신용카드·체크카드·현금영수증·전통시장·대중교통 사용액으로 예상 카드 소득공제액과 세금 절감 추정액을 계산합니다.",
@@ -3244,14 +3244,14 @@
      {
       "id": "dpick-original-20261220-year-end-checklist",
       "title": "연말~내년 초 놓치기 쉬운 생활비·세금 체크리스트 4가지",
-      "url": "https://dpick.pages.dev/articles/dpick-original-20261220-year-end-checklist",
+      "url": "https://dpick.net/articles/dpick-original-20261220-year-end-checklist",
       "kind": "tip",
       "badge": "생활꿀팁"
      },
      {
       "id": "dpick-original-20261220-winter-car-care",
       "title": "겨울철 한파 대비 자동차 배터리·타이어·블랙박스 관리 핵심 4가지",
-      "url": "https://dpick.pages.dev/articles/dpick-original-20261220-winter-car-care",
+      "url": "https://dpick.net/articles/dpick-original-20261220-winter-car-care",
       "kind": "tip",
       "badge": "생활꿀팁"
      }
@@ -3264,27 +3264,27 @@
       "id": "salary",
       "title": "연봉 실수령액 계산기",
       "path": "/calc/salary",
-      "url": "https://dpick.pages.dev/calc/salary",
-      "hashUrl": "https://dpick.pages.dev/#calc-salary"
+      "url": "https://dpick.net/calc/salary",
+      "hashUrl": "https://dpick.net/#calc-salary"
      },
      {
       "id": "isa",
       "title": "ISA 절세 비교 계산기",
       "path": "/calc/isa",
-      "url": "https://dpick.pages.dev/calc/isa",
-      "hashUrl": "https://dpick.pages.dev/#calc-isa"
+      "url": "https://dpick.net/calc/isa",
+      "hashUrl": "https://dpick.net/#calc-isa"
      }
     ],
     "section": {
      "id": "calc",
      "label": "금융·생활 계산기 10종",
-     "url": "https://dpick.pages.dev/#calc"
+     "url": "https://dpick.net/#calc"
     },
     "categoryLinks": [
      {
       "id": "재테크",
       "label": "재테크·주식",
-      "url": "https://dpick.pages.dev/#community",
+      "url": "https://dpick.net/#community",
       "filter": "재테크"
      }
     ]
@@ -3292,14 +3292,14 @@
    "reviewBy": "2027-02-28",
    "slug": "card",
    "path": "/calc/card",
-   "canonicalUrl": "https://dpick.pages.dev/calc/card",
+   "canonicalUrl": "https://dpick.net/calc/card",
    "appHash": "#calc-card",
-   "legacyHashUrl": "https://dpick.pages.dev/#calc-card",
+   "legacyHashUrl": "https://dpick.net/#calc-card",
    "faqJsonLd": {
     "@context": "https://schema.org",
     "@type": "FAQPage",
-    "@id": "https://dpick.pages.dev/calc/card#faq",
-    "url": "https://dpick.pages.dev/calc/card",
+    "@id": "https://dpick.net/calc/card#faq",
+    "url": "https://dpick.net/calc/card",
     "name": "연말정산 카드 공제 계산기 자주 묻는 질문",
     "inLanguage": "ko-KR",
     "dateModified": "2026-12-20",
@@ -3349,25 +3349,25 @@
    "breadcrumbJsonLd": {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
-    "@id": "https://dpick.pages.dev/calc/card#breadcrumb",
+    "@id": "https://dpick.net/calc/card#breadcrumb",
     "itemListElement": [
      {
       "@type": "ListItem",
       "position": 1,
       "name": "홈",
-      "item": "https://dpick.pages.dev/"
+      "item": "https://dpick.net/"
      },
      {
       "@type": "ListItem",
       "position": 2,
       "name": "금융·생활 계산기",
-      "item": "https://dpick.pages.dev/#calc"
+      "item": "https://dpick.net/#calc"
      },
      {
       "@type": "ListItem",
       "position": 3,
       "name": "연말정산 카드 공제 계산기",
-      "item": "https://dpick.pages.dev/calc/card"
+      "item": "https://dpick.net/calc/card"
      }
     ]
    },
@@ -3378,7 +3378,7 @@
    "id": "severance",
    "order": 10,
    "title": "퇴직금 계산기",
-   "seoTitle": "퇴직금 계산기 2026 — 평균임금·퇴직소득세·세후 실수령액 | 디픽",
+   "seoTitle": "퇴직금 계산기 2026 — 평균임금·퇴직소득세·세후 실수령액 | 디픽넷",
    "metaDescription": "입사일·퇴사일과 최근 3개월 급여, 상여금·연차수당으로 법정 퇴직금(평균임금×30일×재직일수÷365)과 퇴직소득세·지방소득세를 뺀 세후 실수령액을 계산합니다.",
    "h1": "퇴직금 계산기 — 세전 퇴직금과 퇴직소득세 후 실수령액",
    "oneLiner": "입사일·퇴사일과 최근 3개월 급여로 법정 퇴직금(평균임금 × 30일 × 재직일수 ÷ 365)을 계산하고, 퇴직소득세·지방소득세를 뺀 세후 실수령액을 보여줍니다.",
@@ -3619,34 +3619,34 @@
       "id": "salary",
       "title": "연봉 실수령액 계산기",
       "path": "/calc/salary",
-      "url": "https://dpick.pages.dev/calc/salary",
-      "hashUrl": "https://dpick.pages.dev/#calc-salary"
+      "url": "https://dpick.net/calc/salary",
+      "hashUrl": "https://dpick.net/#calc-salary"
      },
      {
       "id": "minwage",
       "title": "최저시급·주휴수당 계산기",
       "path": "/calc/minwage",
-      "url": "https://dpick.pages.dev/calc/minwage",
-      "hashUrl": "https://dpick.pages.dev/#calc-minwage"
+      "url": "https://dpick.net/calc/minwage",
+      "hashUrl": "https://dpick.net/#calc-minwage"
      },
      {
       "id": "deposit",
       "title": "예·적금 이자 계산기",
       "path": "/calc/deposit",
-      "url": "https://dpick.pages.dev/calc/deposit",
-      "hashUrl": "https://dpick.pages.dev/#calc-deposit"
+      "url": "https://dpick.net/calc/deposit",
+      "hashUrl": "https://dpick.net/#calc-deposit"
      }
     ],
     "section": {
      "id": "calc",
      "label": "금융·생활 계산기 10종",
-     "url": "https://dpick.pages.dev/#calc"
+     "url": "https://dpick.net/#calc"
     },
     "categoryLinks": [
      {
       "id": "재테크",
       "label": "재테크·주식",
-      "url": "https://dpick.pages.dev/#community",
+      "url": "https://dpick.net/#community",
       "filter": "재테크"
      }
     ]
@@ -3654,14 +3654,14 @@
    "reviewBy": "2027-06-30",
    "slug": "severance",
    "path": "/calc/severance",
-   "canonicalUrl": "https://dpick.pages.dev/calc/severance",
+   "canonicalUrl": "https://dpick.net/calc/severance",
    "appHash": "#calc-severance",
-   "legacyHashUrl": "https://dpick.pages.dev/#calc-severance",
+   "legacyHashUrl": "https://dpick.net/#calc-severance",
    "faqJsonLd": {
     "@context": "https://schema.org",
     "@type": "FAQPage",
-    "@id": "https://dpick.pages.dev/calc/severance#faq",
-    "url": "https://dpick.pages.dev/calc/severance",
+    "@id": "https://dpick.net/calc/severance#faq",
+    "url": "https://dpick.net/calc/severance",
     "name": "퇴직금 계산기 자주 묻는 질문",
     "inLanguage": "ko-KR",
     "dateModified": "2026-12-20",
@@ -3719,25 +3719,25 @@
    "breadcrumbJsonLd": {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
-    "@id": "https://dpick.pages.dev/calc/severance#breadcrumb",
+    "@id": "https://dpick.net/calc/severance#breadcrumb",
     "itemListElement": [
      {
       "@type": "ListItem",
       "position": 1,
       "name": "홈",
-      "item": "https://dpick.pages.dev/"
+      "item": "https://dpick.net/"
      },
      {
       "@type": "ListItem",
       "position": 2,
       "name": "금융·생활 계산기",
-      "item": "https://dpick.pages.dev/#calc"
+      "item": "https://dpick.net/#calc"
      },
      {
       "@type": "ListItem",
       "position": 3,
       "name": "퇴직금 계산기",
-      "item": "https://dpick.pages.dev/calc/severance"
+      "item": "https://dpick.net/calc/severance"
      }
     ]
    },

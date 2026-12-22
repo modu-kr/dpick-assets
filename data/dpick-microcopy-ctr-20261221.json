@@ -5,7 +5,7 @@
   "generatedAt": "2026-12-20T16:08:00Z",
   "generatedAtKst": "2026-12-21 01:08 KST",
   "asOfDate": "2026-12-21",
-  "site": "https://dpick.pages.dev",
+  "site": "https://dpick.net",
   "author": "DPick",
   "purpose": "첫 화면 히어로 서브카피(CTR 개선) + 신뢰 배지 5종 + 공정위·글로벌 제휴 확정형 고지 마이크로카피 6종(KO/TH/EN). 조건부·가능성 표현 0건.",
   "locales": [
@@ -20,9 +20,9 @@
   ],
   "sourceOfTruth": {
     "brand": {
-      "nameKo": "디픽",
+      "nameKo": "디픽넷",
       "nameEn": "DPick",
-      "siteUrl": "https://dpick.pages.dev"
+      "siteUrl": "https://dpick.net"
     },
     "affiliatePrograms": [
       {
@@ -145,7 +145,7 @@
     ],
     "updateScheduleKst": {
       "dailyIssues": "08:15",
-      "communityAndDeals": "매 10분",
+      "communityAndDeals": "매 30분",
       "ranking100": "12:30",
       "note": "08:15는 '오늘의 이슈 10건' 기준. 랭킹100은 12:30 갱신(2026-12-20 growth-playbook). 배지 문구는 08:15로 고정하되 툴팁에 수집 주기를 밝힌다."
     },
@@ -199,7 +199,7 @@
   "hero": {
     "id": "hero",
     "placement": "홈 첫 화면 최상단(뷰포트 100vh 이내) — eyebrow 아래, CTA 버튼 위. 모바일에서는 eyebrow·subcopy·CTA·검색창 순서.",
-    "existingWorkingTitleNote": "현재 라이브 H1 카피('디픽 — 오늘의 이슈·핫딜·오늘의 쇼핑랭킹100·AI 브리핑·금융 계산기')는 유지하고, 이 파일의 subcopy는 그 아래 1~2줄 보조 문구로 넣는다.",
+    "existingWorkingTitleNote": "현재 라이브 H1 카피('디픽넷 — 오늘의 이슈·핫딜·오늘의 쇼핑랭킹100·AI 브리핑·금융 계산기')는 유지하고, 이 파일의 subcopy는 그 아래 1~2줄 보조 문구로 넣는다.",
     "eyebrow": {
       "ko": "커뮤니티 인기글 · 실시간 핫딜 · AI 브리핑 · 금융 계산기 10종",
       "en": "Community picks · Live hot deals · AI briefing · 10 finance calculators",
@@ -281,7 +281,7 @@
         "tooltip": "ราคามาจากข้อมูลราคาและสินค้าสาธารณะที่เราเก็บทุกวัน โปรดตรวจสอบราคาสุดท้ายที่หน้าพันธมิตรก่อนซื้อ",
         "ariaLabel": "เกี่ยวกับราคาที่ตรวจสอบจริง"
       },
-      "evidence": "디픽 핫딜 레이더·쇼핑랭킹100은 공개 피드/파트너 데이터를 매일 수집하며, 표시 가격은 수집 시점 기준임(2026-12-20 코드·데이터 확인).",
+      "evidence": "디픽넷 핫딜 레이더·쇼핑랭킹100은 공개 피드/파트너 데이터를 매일 수집하며, 표시 가격은 수집 시점 기준임(2026-12-20 코드·데이터 확인).",
       "guardrail": "'가격 보장', '전 상품 최저 가격', '실시간 보장'처럼 검증할 수 없는 최상급 표현 금지."
     },
     {
@@ -314,21 +314,21 @@
       "claim": "매일 08:15 업데이트",
       "ko": {
         "label": "매일 08:15 업데이트",
-        "tooltip": "매일 08:15(KST) 오늘의 이슈 10건을 갱신하고, 커뮤니티·핫딜은 10분마다 새 글을 모읍니다.",
+        "tooltip": "매일 08:15(KST) 오늘의 이슈 10건을 갱신하고, 커뮤니티·핫딜은 30분마다 새 글을 모읍니다.",
         "ariaLabel": "업데이트 시간 안내 보기"
       },
       "en": {
         "label": "Updated daily at 08:15 KST",
-        "tooltip": "Today's 10 issues refresh every day at 08:15 KST, and community posts and hot deals are collected every 10 minutes.",
+        "tooltip": "Today's 10 issues refresh every day at 08:15 KST, and community posts and hot deals are collected every 30 minutes.",
         "ariaLabel": "About update times"
       },
       "th": {
         "label": "อัปเดตทุกวัน 08:15 น. (เกาหลี)",
-        "tooltip": "สรุปข่าวเด่น 10 เรื่องอัปเดตทุกวันเวลา 08:15 น. ตามเวลาเกาหลี และโพสต์ชุมชนกับดีลร้อนเก็บใหม่ทุก 10 นาที",
+        "tooltip": "สรุปข่าวเด่น 10 เรื่องอัปเดตทุกวันเวลา 08:15 น. ตามเวลาเกาหลี และโพสต์ชุมชนกับดีลร้อนเก็บใหม่ทุก 30 นาที",
         "ariaLabel": "เกี่ยวกับเวลาอัปเดต"
       },
-      "evidence": "스케줄 액션 '📰 디픽 오리지널 이슈 10건 제작 전달'(매일 08:15) 및 growth-playbook 2026-12-20 §2-5-3 '08:15 오리지널 이슈 10건' 확인.",
-      "guardrail": "'실시간 업데이트'로 표기하지 않는다. 08:15는 이슈 10건 기준이며 커뮤니티·핫딜은 10분 주기 수집임을 툴팁에 밝힌다."
+      "evidence": "스케줄 액션 '📰 디픽넷 오리지널 이슈 10건 제작 전달'(매일 08:15) 및 growth-playbook 2026-12-20 §2-5-3 '08:15 오리지널 이슈 10건' 확인.",
+      "guardrail": "'실시간 업데이트'로 표기하지 않는다. 08:15는 이슈 10건 기준이며 커뮤니티·핫딜은 30분 주기 수집임을 툴팁에 밝힌다."
     },
     {
       "id": "ai-briefing-disclaimer",
@@ -533,7 +533,7 @@
       ],
       "legalBasis": "표시광고법 제2조·제3조, 공정위 심사지침. 글로벌: US FTC Endorsement Guides 16 CFR Part 255, Thailand Consumer Protection Act B.E. 2522 §22–23(오인 유발 광고 금지) 취지 반영.",
       "style": "confirmed",
-      "ko": "디픽은 쿠팡 파트너스·링크프라이스·클룩·Travelpayouts(티켓스·아이랄로)·아고다 공식 제휴 프로그램에 참여하고 있으며, 제휴 링크를 통한 구매·예약이 확정되면 일정액의 수수료를 지급받습니다. 링크 이동 후 표시되는 가격·조건은 해당 파트너사 페이지 기준입니다.",
+      "ko": "디픽넷은 쿠팡 파트너스·링크프라이스·클룩·Travelpayouts(티켓스·아이랄로)·아고다 공식 제휴 프로그램에 참여하고 있으며, 제휴 링크를 통한 구매·예약이 확정되면 일정액의 수수료를 지급받습니다. 링크 이동 후 표시되는 가격·조건은 해당 파트너사 페이지 기준입니다.",
       "en": "DPick participates in the official affiliate programs of Coupang Partners, Linkprice, Klook, Travelpayouts (Tiqets and Airalo), and Agoda. We receive a commission when a purchase or booking through an affiliate link is confirmed. Prices and conditions shown after you follow a link are set by the partner site.",
       "th": "DPick เข้าร่วมโปรแกรมพันธมิตรอย่างเป็นทางการของ Coupang Partners, Linkprice, Klook, Travelpayouts (Tiqets และ Airalo) และ Agoda เราได้รับค่าคอมมิชชันเมื่อการซื้อหรือการจองผ่านลิงก์พันธมิตรได้รับการยืนยัน ราคาและเงื่อนไขหลังคลิกลิงก์เป็นไปตามเว็บไซต์ของพันธมิตร",
       "doNotUse": [
