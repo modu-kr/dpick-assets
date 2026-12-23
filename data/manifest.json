@@ -1,20 +1,20 @@
 {
   "schema": "dpick-assets-manifest/v1",
-  "version": "2026-12-27.15",
-  "generatedAtKst": "2026-12-23 22:16 KST",
+  "version": "2026-12-27.16",
+  "generatedAtKst": "2026-12-24 06:46 KST",
   "repository": "modu-kr/dpick-assets",
   "branch": "main",
-  "baseCommitBeforeManifest": "056ec55bd56872a1fe68d8175357deb778e9a0cd",
+  "baseCommitBeforeManifest": "38d2e98f1cb93040123fa091647b695b261c830c",
   "cdnBasePinned": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@{commit_sha}/{path}",
   "cdnBaseMain": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/{path}",
   "rawBaseMain": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/{path}",
   "counts": {
-    "totalRemoteBlobsExcludingManifest": 530,
-    "dataInventoryItems": 88,
-    "dataJsonFiles": 87,
+    "totalRemoteBlobsExcludingManifest": 540,
+    "dataInventoryItems": 89,
+    "dataJsonFiles": 88,
     "dataOtherFiles": 1,
-    "assetInventoryItems": 441,
-    "assetMediaFiles": 440,
+    "assetInventoryItems": 450,
+    "assetMediaFiles": 449,
     "assetOtherFiles": 1,
     "note": "dataJsonFiles/assetMediaFiles는 실제 파일 수(JSON/WebP)이고, *InventoryItems는 README.md·.gitkeep을 포함한 인벤토리 항목 수다. dataInventory/assetInventorySummary는 data/manifest.json 자신을 제외한다."
   },
@@ -123,15 +123,21 @@
     },
     {
       "path": "data/dpick-content-batch1-20261223.json",
-      "sizeBytes": 161124,
-      "gitBlobSha": "1ebc96f929c5efc4b06b1e85d408ba08f6a7861e",
+      "sizeBytes": 161308,
+      "gitBlobSha": "4d82461c7b46249e0f6c7abcbce6a9d4842c415f",
       "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/dpick-content-batch1-20261223.json"
     },
     {
       "path": "data/dpick-content-batch2-20261223.json",
-      "sizeBytes": 190727,
-      "gitBlobSha": "601dec98ee229ee5bd0c6b93277d384654cf0484",
+      "sizeBytes": 193445,
+      "gitBlobSha": "70a289b177dca1c5c148a3f0df3c8b75cc18a483",
       "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/dpick-content-batch2-20261223.json"
+    },
+    {
+      "path": "data/dpick-content-batch3-20261223.json",
+      "sizeBytes": 182910,
+      "gitBlobSha": "59cfd9f67c888424d2ad0390bee3fb1a5d4f68f1",
+      "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/dpick-content-batch3-20261223.json"
     },
     {
       "path": "data/dpick-coupang-20261220.json",
@@ -549,8 +555,8 @@
     }
   ],
   "assetInventorySummary": {
-    "totalCount": 441,
-    "totalBytes": 39879640,
+    "totalCount": 450,
+    "totalBytes": 40946854,
     "paths": [
       "assets/2026-12-21/adpick2-01-1.webp",
       "assets/2026-12-21/adpick2-01-2.webp",
@@ -633,9 +639,18 @@
       "assets/2026-12-23/dpick-original-20261223-solo-living-01-kitchen.webp",
       "assets/2026-12-23/dpick-original-20261223-solo-living-02-cleaning.webp",
       "assets/2026-12-23/dpick-original-20261223-solo-living-03-homecafe.webp",
+      "assets/2026-12-23/dpick-original-20261223-tax-salary-routine-01-desk.webp",
+      "assets/2026-12-23/dpick-original-20261223-tax-salary-routine-02-ledger.webp",
+      "assets/2026-12-23/dpick-original-20261223-tax-salary-routine-03-planning.webp",
+      "assets/2026-12-23/dpick-original-20261223-trend-brief-01-flatlay.webp",
+      "assets/2026-12-23/dpick-original-20261223-trend-brief-02-popup.webp",
+      "assets/2026-12-23/dpick-original-20261223-trend-brief-03-nightcafe.webp",
       "assets/2026-12-23/dpick-travel-20261223-foreigner-korea-01-arrival.webp",
       "assets/2026-12-23/dpick-travel-20261223-foreigner-korea-02-airport-train.webp",
       "assets/2026-12-23/dpick-travel-20261223-foreigner-korea-03-tax-refund.webp",
+      "assets/2026-12-23/dpick-travel-20261223-weekend-story-01-coast.webp",
+      "assets/2026-12-23/dpick-travel-20261223-weekend-story-02-hanok-alley.webp",
+      "assets/2026-12-23/dpick-travel-20261223-weekend-story-03-stay.webp",
       "assets/2026-12-23/lunch-tip-1.webp",
       "assets/i18n/.gitkeep",
       "assets/img/dpick-adpick-20261220-01a.webp",
