@@ -1,20 +1,20 @@
 {
   "schema": "dpick-assets-manifest/v1",
-  "version": "2026-12-27.12",
-  "generatedAtKst": "2026-12-23 16:52 KST",
+  "version": "2026-12-27.13",
+  "generatedAtKst": "2026-12-23 21:23 KST",
   "repository": "modu-kr/dpick-assets",
   "branch": "main",
-  "baseCommitBeforeManifest": "8095a1d511c038d23d42885af22e499a5bbf2ef8",
+  "baseCommitBeforeManifest": "225b16a0e012c9d7e71ac9f8a91afd9c53ccc317",
   "cdnBasePinned": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@{commit_sha}/{path}",
   "cdnBaseMain": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/{path}",
   "rawBaseMain": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/{path}",
   "counts": {
-    "totalRemoteBlobsExcludingManifest": 509,
+    "totalRemoteBlobsExcludingManifest": 510,
     "dataInventoryItems": 86,
     "dataJsonFiles": 85,
     "dataOtherFiles": 1,
-    "assetInventoryItems": 422,
-    "assetMediaFiles": 421,
+    "assetInventoryItems": 423,
+    "assetMediaFiles": 422,
     "assetOtherFiles": 1,
     "note": "dataJsonFiles/assetMediaFiles는 실제 파일 수(JSON/WebP)이고, *InventoryItems는 README.md·.gitkeep을 포함한 인벤토리 항목 수다. dataInventory/assetInventorySummary는 data/manifest.json 자신을 제외한다."
   },
@@ -537,8 +537,8 @@
     }
   ],
   "assetInventorySummary": {
-    "totalCount": 422,
-    "totalBytes": 38093264,
+    "totalCount": 423,
+    "totalBytes": 38170826,
     "paths": [
       "assets/2026-12-21/adpick2-01-1.webp",
       "assets/2026-12-21/adpick2-01-2.webp",
@@ -911,6 +911,7 @@
       "assets/img/dpick-travel-batch2-20261220-04b.webp",
       "assets/img/dpick-travel-batch2-20261220-05a.webp",
       "assets/img/dpick-travel-batch2-20261220-05b.webp",
+      "assets/inbound/korean-name-generator-16x9.webp",
       "assets/playground/img/corners/babyname-16x9.webp",
       "assets/playground/img/corners/balance-16x9.webp",
       "assets/playground/img/corners/flowerlang-16x9.webp",
