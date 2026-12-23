@@ -1,20 +1,20 @@
 {
   "schema": "dpick-assets-manifest/v1",
-  "version": "2026-12-27.6",
-  "generatedAtKst": "2026-12-23 13:45 KST",
+  "version": "2026-12-27.7",
+  "generatedAtKst": "2026-12-23 14:45 KST",
   "repository": "modu-kr/dpick-assets",
   "branch": "main",
-  "baseCommitBeforeManifest": "c76ddffface0695a87ac343934568f93b0ed1066",
+  "baseCommitBeforeManifest": "7613754dd842e45b5d0a70c18f4b03530a558fcc",
   "cdnBasePinned": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@{commit_sha}/{path}",
   "cdnBaseMain": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/{path}",
   "rawBaseMain": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/{path}",
   "counts": {
-    "totalRemoteBlobsExcludingManifest": 464,
+    "totalRemoteBlobsExcludingManifest": 470,
     "dataInventoryItems": 86,
     "dataJsonFiles": 85,
     "dataOtherFiles": 1,
-    "assetInventoryItems": 377,
-    "assetMediaFiles": 376,
+    "assetInventoryItems": 383,
+    "assetMediaFiles": 382,
     "assetOtherFiles": 1,
     "note": "dataJsonFiles/assetMediaFiles는 실제 파일 수(JSON/WebP)이고, *InventoryItems는 README.md·.gitkeep을 포함한 인벤토리 항목 수다. dataInventory/assetInventorySummary는 data/manifest.json 자신을 제외한다."
   },
@@ -537,8 +537,8 @@
     }
   ],
   "assetInventorySummary": {
-    "totalCount": 377,
-    "totalBytes": 35226384,
+    "totalCount": 383,
+    "totalBytes": 35793140,
     "paths": [
       "assets/2026-12-21/adpick2-01-1.webp",
       "assets/2026-12-21/adpick2-01-2.webp",
@@ -916,7 +916,13 @@
       "assets/playground/img/corners/match-16x9.webp",
       "assets/playground/img/corners/personality-16x9.webp",
       "assets/playground/img/corners/psych-16x9.webp",
-      "assets/playground/img/corners/roulette-16x9.webp"
+      "assets/playground/img/corners/roulette-16x9.webp",
+      "assets/playground/img/personality/q01.webp",
+      "assets/playground/img/personality/q02.webp",
+      "assets/playground/img/personality/q03.webp",
+      "assets/playground/img/personality/q04.webp",
+      "assets/playground/img/personality/q05.webp",
+      "assets/playground/img/personality/q06.webp"
     ]
   }
 }
