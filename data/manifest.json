@@ -1,20 +1,20 @@
 {
   "schema": "dpick-assets-manifest/v1",
-  "version": "2026-12-27.5",
-  "generatedAtKst": "2026-12-23 12:55 KST",
+  "version": "2026-12-27.6",
+  "generatedAtKst": "2026-12-23 13:45 KST",
   "repository": "modu-kr/dpick-assets",
   "branch": "main",
-  "baseCommitBeforeManifest": "118de3e9fed74c6fb3413115f1d19da3b7358a76",
+  "baseCommitBeforeManifest": "c76ddffface0695a87ac343934568f93b0ed1066",
   "cdnBasePinned": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@{commit_sha}/{path}",
   "cdnBaseMain": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/{path}",
   "rawBaseMain": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/{path}",
   "counts": {
-    "totalRemoteBlobsExcludingManifest": 457,
+    "totalRemoteBlobsExcludingManifest": 464,
     "dataInventoryItems": 86,
     "dataJsonFiles": 85,
     "dataOtherFiles": 1,
-    "assetInventoryItems": 371,
-    "assetMediaFiles": 370,
+    "assetInventoryItems": 377,
+    "assetMediaFiles": 376,
     "assetOtherFiles": 1,
     "note": "dataJsonFiles/assetMediaFiles는 실제 파일 수(JSON/WebP)이고, *InventoryItems는 README.md·.gitkeep을 포함한 인벤토리 항목 수다. dataInventory/assetInventorySummary는 data/manifest.json 자신을 제외한다."
   },
@@ -537,8 +537,8 @@
     }
   ],
   "assetInventorySummary": {
-    "totalCount": 371,
-    "totalBytes": 35087582,
+    "totalCount": 377,
+    "totalBytes": 35226384,
     "paths": [
       "assets/2026-12-21/adpick2-01-1.webp",
       "assets/2026-12-21/adpick2-01-2.webp",
@@ -910,7 +910,13 @@
       "assets/img/dpick-travel-batch2-20261220-04a.webp",
       "assets/img/dpick-travel-batch2-20261220-04b.webp",
       "assets/img/dpick-travel-batch2-20261220-05a.webp",
-      "assets/img/dpick-travel-batch2-20261220-05b.webp"
+      "assets/img/dpick-travel-batch2-20261220-05b.webp",
+      "assets/playground/img/corners/fortune-16x9.webp",
+      "assets/playground/img/corners/lotto-16x9.webp",
+      "assets/playground/img/corners/match-16x9.webp",
+      "assets/playground/img/corners/personality-16x9.webp",
+      "assets/playground/img/corners/psych-16x9.webp",
+      "assets/playground/img/corners/roulette-16x9.webp"
     ]
   }
 }
