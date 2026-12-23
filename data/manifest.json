@@ -1,20 +1,20 @@
 {
   "schema": "dpick-assets-manifest/v1",
-  "version": "2026-12-27.8",
-  "generatedAtKst": "2026-12-23 14:46 KST",
+  "version": "2026-12-27.9",
+  "generatedAtKst": "2026-12-23 14:59 KST",
   "repository": "modu-kr/dpick-assets",
   "branch": "main",
-  "baseCommitBeforeManifest": "74e766778a8dbf8768461e1bdf8f78f63642827d",
+  "baseCommitBeforeManifest": "6e3cf67fdd404e749905ecb9449f1b5794b2c1f7",
   "cdnBasePinned": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@{commit_sha}/{path}",
   "cdnBaseMain": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/{path}",
   "rawBaseMain": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/{path}",
   "counts": {
-    "totalRemoteBlobsExcludingManifest": 476,
+    "totalRemoteBlobsExcludingManifest": 486,
     "dataInventoryItems": 86,
     "dataJsonFiles": 85,
     "dataOtherFiles": 1,
-    "assetInventoryItems": 389,
-    "assetMediaFiles": 388,
+    "assetInventoryItems": 399,
+    "assetMediaFiles": 398,
     "assetOtherFiles": 1,
     "note": "dataJsonFiles/assetMediaFiles는 실제 파일 수(JSON/WebP)이고, *InventoryItems는 README.md·.gitkeep을 포함한 인벤토리 항목 수다. dataInventory/assetInventorySummary는 data/manifest.json 자신을 제외한다."
   },
@@ -537,8 +537,8 @@
     }
   ],
   "assetInventorySummary": {
-    "totalCount": 389,
-    "totalBytes": 36163476,
+    "totalCount": 399,
+    "totalBytes": 36483804,
     "paths": [
       "assets/2026-12-21/adpick2-01-1.webp",
       "assets/2026-12-21/adpick2-01-2.webp",
@@ -928,7 +928,17 @@
       "assets/playground/img/personality/q09.webp",
       "assets/playground/img/personality/q10.webp",
       "assets/playground/img/personality/q11.webp",
-      "assets/playground/img/personality/q12.webp"
+      "assets/playground/img/personality/q12.webp",
+      "assets/playground/img/youtube/cook-1.webp",
+      "assets/playground/img/youtube/cook-2.webp",
+      "assets/playground/img/youtube/growth-1.webp",
+      "assets/playground/img/youtube/growth-2.webp",
+      "assets/playground/img/youtube/healing-1.webp",
+      "assets/playground/img/youtube/healing-2.webp",
+      "assets/playground/img/youtube/life-1.webp",
+      "assets/playground/img/youtube/life-2.webp",
+      "assets/playground/img/youtube/plant-1.webp",
+      "assets/playground/img/youtube/plant-2.webp"
     ]
   }
 }
