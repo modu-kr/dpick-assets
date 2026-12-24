@@ -1,20 +1,20 @@
 {
   "schema": "dpick-assets-manifest/v1",
-  "version": "2026-12-27.30",
-  "generatedAtKst": "2026-12-25 04:22 KST",
+  "version": "2026-12-27.31",
+  "generatedAtKst": "2026-12-25 05:18 KST",
   "repository": "modu-kr/dpick-assets",
   "branch": "main",
-  "baseCommitBeforeManifest": "52e6e9970943fed50c2e60aacca36d44de6ef3f7",
+  "baseCommitBeforeManifest": "18a4fc70dcb75d730784a56ea200f880f054fde8",
   "cdnBasePinned": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@{commit_sha}/{path}",
   "cdnBaseMain": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/{path}",
   "rawBaseMain": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/{path}",
   "counts": {
-    "totalRemoteBlobsExcludingManifest": 859,
-    "dataInventoryItems": 104,
-    "dataJsonFiles": 103,
+    "totalRemoteBlobsExcludingManifest": 875,
+    "dataInventoryItems": 107,
+    "dataJsonFiles": 106,
     "dataOtherFiles": 1,
-    "assetInventoryItems": 754,
-    "assetMediaFiles": 747,
+    "assetInventoryItems": 767,
+    "assetMediaFiles": 760,
     "assetOtherFiles": 7,
     "note": "dataJsonFiles/assetMediaFiles는 실제 파일 수(JSON/WebP)이고, *InventoryItems는 README.md·.gitkeep을 포함한 인벤토리 항목 수다. dataInventory/assetInventorySummary는 data/manifest.json 자신을 제외한다."
   },
@@ -60,6 +60,12 @@
       "sizeBytes": 50742,
       "gitBlobSha": "9db75dded0cf9d3e16d0e0b059952c810db9d54e",
       "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/coupang-fallback-pool.json"
+    },
+    {
+      "path": "data/dpick-3guides-20261225.json",
+      "sizeBytes": 135501,
+      "gitBlobSha": "7eb3b3590976b80d963a8df264f37e6703552d0a",
+      "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/dpick-3guides-20261225.json"
     },
     {
       "path": "data/dpick-4banks-foreigner-account-20261221.json",
@@ -150,6 +156,12 @@
       "sizeBytes": 51280,
       "gitBlobSha": "6d69318e9e705cd057e1fafe33646e8e83916551",
       "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/dpick-coupang-winter-20261221.json"
+    },
+    {
+      "path": "data/dpick-deals-curated-20261225.json",
+      "sizeBytes": 52685,
+      "gitBlobSha": "96fbcb039c027a50e684c331074ea915de408d19",
+      "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/dpick-deals-curated-20261225.json"
     },
     {
       "path": "data/dpick-departure-settlement-20261221.json",
@@ -609,8 +621,8 @@
     },
     {
       "path": "data/playground-nukki-scenes-7-12.json",
-      "sizeBytes": 16911,
-      "gitBlobSha": "3da1539bb87d8e5350f6ab48218b088abf5dd39c",
+      "sizeBytes": 17181,
+      "gitBlobSha": "5a41203803a64db3dba95cec7c91608e4cfc8008",
       "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/playground-nukki-scenes-7-12.json"
     },
     {
@@ -642,11 +654,17 @@
       "sizeBytes": 184879,
       "gitBlobSha": "00632980bf3a7694cf203c7c3c8a348987bc3a6b",
       "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/playground-spot-p1-fix-batch2.json"
+    },
+    {
+      "path": "data/playground-spot-p1-fix-batch3.json",
+      "sizeBytes": 124475,
+      "gitBlobSha": "153dffcb3c2f341d47c991493a4d7d389150a3a7",
+      "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/playground-spot-p1-fix-batch3.json"
     }
   ],
   "assetInventorySummary": {
-    "totalCount": 472,
-    "totalBytes": 44128346,
+    "totalCount": 481,
+    "totalBytes": 44739584,
     "paths": [
       "assets/2026-12-21/adpick2-01-1.webp",
       "assets/2026-12-21/adpick2-01-2.webp",
@@ -764,6 +782,15 @@
       "assets/2027-01-06/dpick-gov-20270106-13a.webp",
       "assets/2027-01-06/dpick-gov-20270106-13b.webp",
       "assets/i18n/.gitkeep",
+      "assets/img/articles/dpick-original-20261225-air-purifier-humidifier-compare-1.webp",
+      "assets/img/articles/dpick-original-20261225-air-purifier-humidifier-compare-2.webp",
+      "assets/img/articles/dpick-original-20261225-air-purifier-humidifier-compare-3.webp",
+      "assets/img/articles/dpick-original-20261225-clothing-care-compare-1.webp",
+      "assets/img/articles/dpick-original-20261225-clothing-care-compare-2.webp",
+      "assets/img/articles/dpick-original-20261225-clothing-care-compare-3.webp",
+      "assets/img/articles/dpick-original-20261225-parking-cma-isa-2027-1.webp",
+      "assets/img/articles/dpick-original-20261225-parking-cma-isa-2027-2.webp",
+      "assets/img/articles/dpick-original-20261225-parking-cma-isa-2027-3.webp",
       "assets/img/dpick-adpick-20261220-01a.webp",
       "assets/img/dpick-adpick-20261220-01b.webp",
       "assets/img/dpick-adpick-20261220-02a.webp",
@@ -1121,7 +1148,7 @@
       "assets/playground/img/youtube/plant-1.webp",
       "assets/playground/img/youtube/plant-2.webp"
     ],
-    "totalAssetItems": 754,
-    "totalAssetBytes": 111254128
+    "totalAssetItems": 767,
+    "totalAssetBytes": 112719366
   }
 }
