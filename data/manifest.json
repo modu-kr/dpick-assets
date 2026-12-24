@@ -1,20 +1,20 @@
 {
   "schema": "dpick-assets-manifest/v1",
-  "version": "2026-12-27.19",
-  "generatedAtKst": "2026-12-24 08:39 KST",
+  "version": "2026-12-27.20",
+  "generatedAtKst": "2026-12-24 09:40 KST",
   "repository": "modu-kr/dpick-assets",
   "branch": "main",
-  "baseCommitBeforeManifest": "60127218c6a0a4b3c3723878eaab3a6d2eb023c7",
+  "baseCommitBeforeManifest": "cf8f3cda566c47e5ccf9f9e449cca0d84fcb2bac",
   "cdnBasePinned": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@{commit_sha}/{path}",
   "cdnBaseMain": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/{path}",
   "rawBaseMain": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/{path}",
   "counts": {
-    "totalRemoteBlobsExcludingManifest": 540,
-    "dataInventoryItems": 89,
-    "dataJsonFiles": 88,
+    "totalRemoteBlobsExcludingManifest": 617,
+    "dataInventoryItems": 91,
+    "dataJsonFiles": 90,
     "dataOtherFiles": 1,
-    "assetInventoryItems": 450,
-    "assetMediaFiles": 449,
+    "assetInventoryItems": 525,
+    "assetMediaFiles": 524,
     "assetOtherFiles": 1,
     "note": "dataJsonFiles/assetMediaFiles는 실제 파일 수(JSON/WebP)이고, *InventoryItems는 README.md·.gitkeep을 포함한 인벤토리 항목 수다. dataInventory/assetInventorySummary는 data/manifest.json 자신을 제외한다."
   },
@@ -552,6 +552,18 @@
       "sizeBytes": 41514,
       "gitBlobSha": "be91fcdb862bfc260d4d370ce538b65171ab0424",
       "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/image-migration-map.json"
+    },
+    {
+      "path": "data/playground-hidden-batch1.json",
+      "sizeBytes": 65597,
+      "gitBlobSha": "48d0d61d98239a317ff04096746e81afa5c9f562",
+      "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/playground-hidden-batch1.json"
+    },
+    {
+      "path": "data/playground-spot-batch1.json",
+      "sizeBytes": 142359,
+      "gitBlobSha": "7c2934ebf61227efe92686d9d856f1470b56b508",
+      "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/playground-spot-batch1.json"
     }
   ],
   "assetInventorySummary": {
@@ -1008,6 +1020,8 @@
       "assets/playground/img/youtube/life-2.webp",
       "assets/playground/img/youtube/plant-1.webp",
       "assets/playground/img/youtube/plant-2.webp"
-    ]
+    ],
+    "totalAssetItems": 525,
+    "totalAssetBytes": 58307044
   }
 }
