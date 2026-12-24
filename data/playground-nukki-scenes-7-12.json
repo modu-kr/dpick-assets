@@ -1,0 +1,367 @@
+{
+  "project": "디픽넷 놀이터 누끼 정품 컷아웃 + 교묘 숨김 (scene7~12)",
+  "version": "nukki-7-12-20261224",
+  "generatedAt": "2026-12-24",
+  "canvas": {
+    "width": 1248,
+    "height": 1872
+  },
+  "sceneCount": 6,
+  "targetCount": 30,
+  "scenes": [
+    {
+      "sceneId": "scene7",
+      "title": "고양이 카페 창가 테이블과 햇살 캣타워",
+      "basePath": "assets/playground/img/nukki/scene7_base.webp",
+      "hiddenPath": "assets/playground/img/nukki/scene7_hidden.webp",
+      "reviewPath": "assets/playground/img/nukki/scene7_review.jpg",
+      "targets": [
+        {
+          "id": "scene7_t1",
+          "name": "분홍 털실 뭉치",
+          "difficulty": "어려움",
+          "spritePath": "assets/playground/img/nukki/sprites/scene7_t1.webp",
+          "cx": 0.4984,
+          "cy": 0.578,
+          "ringRadiusPx": 68,
+          "occlusionNote": "부분 가림 — 테이블 위 주전자 뒤에 놓여 주전자 몸통·손잡이(손잡이 구멍 사이로 살짝 보임)·오른쪽 찻잔·책 더미 뒤로 일부가 가려짐"
+        },
+        {
+          "id": "scene7_t2",
+          "name": "물고기 쿠션",
+          "difficulty": "쉬움",
+          "spritePath": "assets/playground/img/nukki/sprites/scene7_t2.webp",
+          "cx": 0.8253,
+          "cy": 0.7949,
+          "ringRadiusPx": 118,
+          "occlusionNote": "자연 안착 — 캣타워 앞 햇살 드는 마룻바닥(러그 가장자리)에 놓여 접촉 그림자와 드롭 섀도로 바닥에 안착"
+        },
+        {
+          "id": "scene7_t3",
+          "name": "방울 목걸이",
+          "difficulty": "중",
+          "spritePath": "assets/playground/img/nukki/sprites/scene7_t3.webp",
+          "cx": 0.3566,
+          "cy": 0.7254,
+          "ringRadiusPx": 112,
+          "occlusionNote": "부분 가림 — 라탄 의자 좌석 위에 놓여, 윗고리 오른쪽 부분이 의자 팔걸이 곡선과 세로 기둥 뒤로 가려지고 방울과 아래 고리만 보임"
+        },
+        {
+          "id": "scene7_t4",
+          "name": "캣닢 미니 화분",
+          "difficulty": "중",
+          "spritePath": "assets/playground/img/nukki/sprites/scene7_t4.webp",
+          "cx": 0.7332,
+          "cy": 0.2821,
+          "ringRadiusPx": 104,
+          "occlusionNote": "자연 안착 — 캣타워 꼭대기 방석 위에 올려져 방석 접촉 그림자로 안착"
+        },
+        {
+          "id": "scene7_t5",
+          "name": "나무 쥐 장난감",
+          "difficulty": "어려움",
+          "spritePath": "assets/playground/img/nukki/sprites/scene7_t5.webp",
+          "cx": 0.3606,
+          "cy": 0.8558,
+          "ringRadiusPx": 104,
+          "occlusionNote": "부분 가림 — 의자 뒷다리 뒤 마룻바닥에서 머리 쪽만 빼꼼, 몸통과 꼬리는 의자 다리 뒤로 가려짐"
+        }
+      ]
+    },
+    {
+      "sceneId": "scene8",
+      "title": "비 오는 날 기차역 대합실 나무 벤치와 우산꽂이",
+      "basePath": "assets/playground/img/nukki/scene8_base.webp",
+      "hiddenPath": "assets/playground/img/nukki/scene8_hidden.webp",
+      "reviewPath": "assets/playground/img/nukki/scene8_review.jpg",
+      "targets": [
+        {
+          "id": "scene8_t1",
+          "name": "노란 접이식 우산",
+          "difficulty": "어려움",
+          "spritePath": "assets/playground/img/nukki/sprites/scene8_t1.webp",
+          "cx": 0.3766,
+          "cy": 0.5502,
+          "ringRadiusPx": 95,
+          "occlusionNote": "부분 가림 — 나무 벤치 등받이 뒤에 세워 두어, 등받이 위로 손잡이와 접힌 윗부분만 보이고 아래 절반은 등받이 뒤로 가려짐"
+        },
+        {
+          "id": "scene8_t2",
+          "name": "빨간 가죽 가방",
+          "difficulty": "중",
+          "spritePath": "assets/playground/img/nukki/sprites/scene8_t2.webp",
+          "cx": 0.5729,
+          "cy": 0.7308,
+          "ringRadiusPx": 64,
+          "occlusionNote": "부분 가림 — 벤치 오른쪽 앞다리 뒤 바닥에 놓여, 윗부분과 오른쪽이 벤치 다리·좌석 앞전 뒤로 가려짐"
+        },
+        {
+          "id": "scene8_t3",
+          "name": "황동 회중시계",
+          "difficulty": "어려움",
+          "spritePath": "assets/playground/img/nukki/sprites/scene8_t3.webp",
+          "cx": 0.1506,
+          "cy": 0.734,
+          "ringRadiusPx": 50,
+          "occlusionNote": "부분 가림 — 벤치 왼쪽 좌석 구석에 놓여 왼쪽 부분이 팔걸이 기둥 뒤로 가려지고, 오른쪽 아래 모서리는 접힌 담요에 살짝 겹쳐 보임"
+        },
+        {
+          "id": "scene8_t4",
+          "name": "열차표 펀치",
+          "difficulty": "중",
+          "spritePath": "assets/playground/img/nukki/sprites/scene8_t4.webp",
+          "cx": 0.5112,
+          "cy": 0.688,
+          "ringRadiusPx": 84,
+          "occlusionNote": "자연 안착 — 벤치 오른쪽 좌석 판 위에 놓여 접촉 그림자·드롭 섀도로 안착"
+        },
+        {
+          "id": "scene8_t5",
+          "name": "스테인리스 보온병",
+          "difficulty": "쉬움",
+          "spritePath": "assets/playground/img/nukki/sprites/scene8_t5.webp",
+          "cx": 0.7212,
+          "cy": 0.6902,
+          "ringRadiusPx": 86,
+          "occlusionNote": "자연 안착 — 난로 옆 마룻바닥에 세워져 접촉 그림자로 안착"
+        }
+      ]
+    },
+    {
+      "sceneId": "scene9",
+      "title": "골목길 오래된 꽃집 유리창과 드라이플라워 선반",
+      "basePath": "assets/playground/img/nukki/scene9_base.webp",
+      "hiddenPath": "assets/playground/img/nukki/scene9_hidden.webp",
+      "reviewPath": "assets/playground/img/nukki/scene9_review.jpg",
+      "targets": [
+        {
+          "id": "scene9_t1",
+          "name": "양철 물뿌리개",
+          "difficulty": "쉬움",
+          "spritePath": "assets/playground/img/nukki/sprites/scene9_t1.webp",
+          "cx": 0.7561,
+          "cy": 0.8375,
+          "ringRadiusPx": 122,
+          "occlusionNote": "자연 안착 — 가게 앞 자갈길(계단 오른쪽, 꽃바구니 옆)에 내려놓은 양철 물뿌리개. 접촉 그림자·드롭 섀도·주변 색온도 매칭 적용."
+        },
+        {
+          "id": "scene9_t2",
+          "name": "원예용 전지가위",
+          "difficulty": "어려움",
+          "spritePath": "assets/playground/img/nukki/sprites/scene9_t2.webp",
+          "cx": 0.1766,
+          "cy": 0.6045,
+          "ringRadiusPx": 73,
+          "occlusionNote": "부분 가림 — 문간 안 양철 양동이에 거꾸로 꽂혀 손잡이만 밖으로 나온 전지가위. 양동이 앞면과 왼쪽 문설주 뒤로 날·몸통이 가려짐."
+        },
+        {
+          "id": "scene9_t3",
+          "name": "리본 묶인 라벤더 다발",
+          "difficulty": "어려움",
+          "spritePath": "assets/playground/img/nukki/sprites/scene9_t3.webp",
+          "cx": 0.5954,
+          "cy": 0.3517,
+          "ringRadiusPx": 119,
+          "occlusionNote": "부분 가림 — 창문 안 오른쪽 창살 뒤에 매달린 라벤더 다발. 세로 창살(B)·오른쪽 창틀·가로 창살 뒤로 좌우와 가운데 일부가 가려짐."
+        },
+        {
+          "id": "scene9_t4",
+          "name": "테라코타 미니 화분",
+          "difficulty": "중",
+          "spritePath": "assets/playground/img/nukki/sprites/scene9_t4.webp",
+          "cx": 0.3377,
+          "cy": 0.819,
+          "ringRadiusPx": 68,
+          "occlusionNote": "자연 안착 — 가게 앞 돌계단 아래 칸(노란 꽃 화분 오른쪽)에 놓은 테라코타 미니 화분. 접촉 그림자 적용."
+        },
+        {
+          "id": "scene9_t5",
+          "name": "유리병꽃",
+          "difficulty": "중",
+          "spritePath": "assets/playground/img/nukki/sprites/scene9_t5.webp",
+          "cx": 0.2858,
+          "cy": 0.5177,
+          "ringRadiusPx": 98,
+          "occlusionNote": "부분 가림 — 카운터 위 흰 주전자 뒤 선반에 놓인 유리병꽃. 흰 주전자 몸통·손잡이와 검은 문기둥 뒤로 일부가 가려짐."
+        }
+      ]
+    },
+    {
+      "sceneId": "scene10",
+      "title": "겨울밤 다락방 재봉실과 빈티지 재봉틀",
+      "basePath": "assets/playground/img/nukki/scene10_base.webp",
+      "hiddenPath": "assets/playground/img/nukki/scene10_hidden.webp",
+      "reviewPath": "assets/playground/img/nukki/scene10_review.jpg",
+      "targets": [
+        {
+          "id": "scene10_t1",
+          "name": "나무 실패(실타래)",
+          "difficulty": "중",
+          "spritePath": "assets/playground/img/nukki/sprites/scene10_t1.webp",
+          "cx": 0.3307,
+          "cy": 0.6196,
+          "ringRadiusPx": 85,
+          "occlusionNote": "자연 안착 — 실패 상자 앞 테이블에 세워둔 나무 실패(실타래). 실 끝이 살짝 풀려 테이블 위로 늘어짐, 접촉 그림자 적용."
+        },
+        {
+          "id": "scene10_t2",
+          "name": "토마토 핀쿠션과 바늘",
+          "difficulty": "쉬움",
+          "spritePath": "assets/playground/img/nukki/sprites/scene10_t2.webp",
+          "cx": 0.5367,
+          "cy": 0.6644,
+          "ringRadiusPx": 81,
+          "occlusionNote": "자연 안착 — 테이블 한가운데 놓인 토마토 핀쿠션과 바늘. 옆의 재단 가위 손잡이와 살짝 겹침, 접촉 그림자 적용."
+        },
+        {
+          "id": "scene10_t3",
+          "name": "재단 가위",
+          "difficulty": "중",
+          "spritePath": "assets/playground/img/nukki/sprites/scene10_t3.webp",
+          "cx": 0.629,
+          "cy": 0.6457,
+          "ringRadiusPx": 123,
+          "occlusionNote": "부분 가림 — 재봉틀 나무 받침대 밑으로 날 끝이 들어간 재단 가위. 받침대 앞면 아래로 날 절반이 가려짐."
+        },
+        {
+          "id": "scene10_t4",
+          "name": "놋쇠 골무",
+          "difficulty": "어려움",
+          "spritePath": "assets/playground/img/nukki/sprites/scene10_t4.webp",
+          "cx": 0.5381,
+          "cy": 0.5477,
+          "ringRadiusPx": 54,
+          "occlusionNote": "부분 가림 — 기름 램프 오른쪽 뒤에 세워둔 놋쇠 골무. 램프 주둥이 실루엣 뒤로 왼쪽 절반이 가려짐."
+        },
+        {
+          "id": "scene10_t5",
+          "name": "돌돌 말린 줄자",
+          "difficulty": "중",
+          "spritePath": "assets/playground/img/nukki/sprites/scene10_t5.webp",
+          "cx": 0.7472,
+          "cy": 0.6981,
+          "ringRadiusPx": 87,
+          "occlusionNote": "부분 가림 — 접어둔 원단 더미 왼쪽 뒤로 말려 들어간 줄자. 꽃무늬·빨간 체크·녹색 격자 원단에 오른쪽이 가려짐."
+        }
+      ]
+    },
+    {
+      "sceneId": "scene11",
+      "title": "해질녘 등대 아래 바다 소라·조개 잡화상자",
+      "basePath": "assets/playground/img/nukki/scene11_base.webp",
+      "hiddenPath": "assets/playground/img/nukki/scene11_hidden.webp",
+      "targets": [
+        {
+          "id": "scene11_t1",
+          "name": "분홍 소라껍데기",
+          "difficulty": "어려움",
+          "spritePath": "assets/playground/img/nukki/sprites/scene11_t1.webp",
+          "cx": 0.4733,
+          "cy": 0.747,
+          "ringRadiusPx": 76,
+          "occlusionNote": "상자 안 조개·유리 조각 더미에 섞여 앞판(나무 테두리)에 아래 1/4이 가려진 분홍 소라고둥. 분홍빛과 나선형 껍데기가 상자 속 다른 조개들과 비슷해 눈에 잘 띄지 않음."
+        },
+        {
+          "id": "scene11_t2",
+          "name": "황동 나침반",
+          "difficulty": "쉬움",
+          "spritePath": "assets/playground/img/nukki/sprites/scene11_t2.webp",
+          "cx": 0.644,
+          "cy": 0.5947,
+          "ringRadiusPx": 88,
+          "occlusionNote": "열린 상자 뚜껑 안쪽 나뭇결 판 위에 자연스럽게 올려진 황동 나침반(글자 없는 무문자 다이얼). 뚜껑 나무색과 비슷한 황동톤이라 색 대비는 낮지만 모양은 온전히 보임."
+        },
+        {
+          "id": "scene11_t3",
+          "name": "유리병 속 종이배",
+          "difficulty": "중",
+          "spritePath": "assets/playground/img/nukki/sprites/scene11_t3.webp",
+          "cx": 0.6942,
+          "cy": 0.8924,
+          "ringRadiusPx": 107,
+          "occlusionNote": "양동이 왼쪽 모래 위에 옆으로 누운 유리병. 병 목과 코르크 부분이 양동이 벽 뒤로 가려짐(부분 가림). 투명 유리 안에 접은 종이배가 보임."
+        },
+        {
+          "id": "scene11_t4",
+          "name": "낡은 쌍안경",
+          "difficulty": "중",
+          "spritePath": "assets/playground/img/nukki/sprites/scene11_t4.webp",
+          "cx": 0.2377,
+          "cy": 0.7976,
+          "ringRadiusPx": 111,
+          "occlusionNote": "표류목 통나무 뒤 모래에 놓여 통나무 갈라진 가지에 아래쪽 절반(약 25%)이 가려진 쌍안경. 위쪽 렌즈와 경통만 통나무 위로 삐져나와 있음."
+        },
+        {
+          "id": "scene11_t5",
+          "name": "닻 모양 열쇠고리",
+          "difficulty": "중",
+          "spritePath": "assets/playground/img/nukki/sprites/scene11_t5.webp",
+          "cx": 0.7068,
+          "cy": 0.8107,
+          "ringRadiusPx": 88,
+          "occlusionNote": "상자 오른쪽 옆면에 감긴 밧줄 고리에 걸려 늘어진 황동 닻 열쇠고리. 짙은 나무 옆면 위라 색 대비가 낮고 상자 밧줄과 같은 줄에 자연스럽게 붙어 있음."
+        }
+      ],
+      "reviewPath": "assets/playground/img/nukki/scene11_review.jpg"
+    },
+    {
+      "sceneId": "scene12",
+      "title": "봄날 벚꽃 아래 야외 피크닉 돗자리와 바구니",
+      "basePath": "assets/playground/img/nukki/scene12_base.webp",
+      "hiddenPath": "assets/playground/img/nukki/scene12_hidden.webp",
+      "targets": [
+        {
+          "id": "scene12_t1",
+          "name": "라탄 피크닉 바구니",
+          "difficulty": "쉬움",
+          "spritePath": "assets/playground/img/nukki/sprites/scene12_t1.webp",
+          "cx": 0.0831,
+          "cy": 0.628,
+          "ringRadiusPx": 84,
+          "occlusionNote": "돗자리 왼쪽 위 모서리에 자연스럽게 놓인 라탄 피크닉 바구니(가림 없음). 초록 리본이 달린 손잡이와 뚜껑, 몸통 전체가 보이지만 돗자리 체크무늬와 비슷한 따뜻한 색이라 눈에 잘 띄지 않음."
+        },
+        {
+          "id": "scene12_t2",
+          "name": "딸기 타르트 접시",
+          "difficulty": "중",
+          "spritePath": "assets/playground/img/nukki/sprites/scene12_t2.webp",
+          "cx": 0.1375,
+          "cy": 0.8133,
+          "ringRadiusPx": 82,
+          "occlusionNote": "찻주전자 앞 돗자리 위에 자연스럽게 놓인 딸기 타르트 접시(가림 없음). 접시와 타르트 전체가 보이지만 주전자·마카롱 접시와 비슷한 크림색 톤이라 배경에 섞임."
+        },
+        {
+          "id": "scene12_t3",
+          "name": "빈티지 필름 카메라",
+          "difficulty": "어려움",
+          "spritePath": "assets/playground/img/nukki/sprites/scene12_t3.webp",
+          "cx": 0.9468,
+          "cy": 0.7688,
+          "ringRadiusPx": 66,
+          "occlusionNote": "책 세 권 더미 오른쪽 뒤에 놓여 몸통 왼쪽 절반이 책 더미 모서리에 가려진 빈티지 필름 카메라(부분 가림, 약 42% 가림). 렌즈와 상단 다이얼 부분만 책 오른쪽으로 삐져나와 있음."
+        },
+        {
+          "id": "scene12_t4",
+          "name": "린넨 손수건",
+          "difficulty": "어려움",
+          "spritePath": "assets/playground/img/nukki/sprites/scene12_t4.webp",
+          "cx": 0.2702,
+          "cy": 0.8554,
+          "ringRadiusPx": 90,
+          "occlusionNote": "크림색 니트 쿠션 왼쪽 모서리 밑에 반쯤 끼워져 오른쪽 절반이 쿠션에 가려진 하늘색 린넨 손수건(부분 가림, 약 43% 가림). 자수 테두리와 왼쪽 접힌 부분만 돗자리 위로 드러나 있음."
+        },
+        {
+          "id": "scene12_t5",
+          "name": "나무 숟가락",
+          "difficulty": "중",
+          "spritePath": "assets/playground/img/nukki/sprites/scene12_t5.webp",
+          "cx": 0.3725,
+          "cy": 0.7058,
+          "ringRadiusPx": 54,
+          "occlusionNote": "찻잔 뒤에 세워져 컵 입구 위로 숟가락 볼(오목한 머리) 윗부분만 내민 나무 숟가락(부분 가림, 약 45% 가림). 자루는 찻잔 몸통에 가려져 보이지 않음."
+        }
+      ],
+      "reviewPath": "assets/playground/img/nukki/scene12_review.jpg"
+    }
+  ]
+}
