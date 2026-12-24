@@ -1,0 +1,2417 @@
+{
+  "meta": {
+    "title": "디픽넷 놀이터 숨은그림 찾기 3차 배치 (hidden-76~100)",
+    "version": "batch3-20261224",
+    "generatedAt": "2026-12-24",
+    "generator": "DPick Games Pro asset set — AI generated originals",
+    "scenes": 25,
+    "totalTargets": 196,
+    "cdnBasePath": "assets/playground/img/",
+    "coordinateSystem": {
+      "x": "이미지 가로 기준 0~1 (왼쪽=0, 오른쪽=1)",
+      "y": "이미지 세로 기준 0~1 (위=0, 아래=1)",
+      "r": "클릭 허용 반경 — 이미지 가로(width) 기준 0~1. 픽셀 반지름 = r * width"
+    },
+    "notice": "모든 그림은 AI로 새로 생성한 오리지널 일러스트입니다. 글자·워터마크·로고·손가락 기형·타사 캐릭터 0건 육안 검수 완료."
+  },
+  "scenes": [
+    {
+      "id": "hidden-76",
+      "title": "화로 불빛 환한 전통 대장간",
+      "desc": "숯불이 타오르는 화로와 쇠모루, 벽에 걸린 낫과 쟁기, 공구가 늘어선 작업대가 있는 전통 대장간. 쇳조각과 도구 사이에 숨은 물건을 찾는다.",
+      "difficulty": "hard",
+      "image": "hidden/hidden-76.png",
+      "imageWebp": "hidden/hidden-76.webp",
+      "width": 768,
+      "height": 1024,
+      "aspect": "3:4",
+      "targetCount": 7,
+      "targetIds": [
+        "hammer",
+        "screwdriver",
+        "magnifier",
+        "key",
+        "tape_measure",
+        "wristwatch",
+        "flashlight"
+      ],
+      "targets": [
+        {
+          "toolId": "hammer",
+          "name": "망치",
+          "key": "red_handle_hammer",
+          "x": 0.408,
+          "y": 0.822,
+          "r": 0.05,
+          "note": "모루 받침 나무에 기대어 놓인 빨간 손잡이 망치"
+        },
+        {
+          "toolId": "screwdriver",
+          "name": "드라이버",
+          "key": "green_screwdriver",
+          "x": 0.82,
+          "y": 0.736,
+          "r": 0.05,
+          "note": "작업대 위 초록 손잡이 드라이버"
+        },
+        {
+          "toolId": "magnifier",
+          "name": "돋보기",
+          "key": "magnifying",
+          "x": 0.928,
+          "y": 0.798,
+          "r": 0.045,
+          "note": "작업대 오른쪽 끝에 놓인 둥근 돋보기"
+        },
+        {
+          "toolId": "key",
+          "name": "열쇠",
+          "key": "brass_key",
+          "x": 0.77,
+          "y": 0.345,
+          "r": 0.035,
+          "note": "기둥 못에 걸린 황동 열쇠"
+        },
+        {
+          "toolId": "tape_measure",
+          "name": "줄자",
+          "key": "yellow_tape",
+          "x": 0.668,
+          "y": 0.345,
+          "r": 0.04,
+          "note": "벽 선반 위 노란 줄자"
+        },
+        {
+          "toolId": "wristwatch",
+          "name": "손목시계",
+          "key": "wristwatch",
+          "x": 0.31,
+          "y": 0.432,
+          "r": 0.04,
+          "note": "창턱에 놓인 갈색 가죽줄 손목시계"
+        },
+        {
+          "toolId": "flashlight",
+          "name": "손전등",
+          "key": "blue_flashlight",
+          "x": 0.112,
+          "y": 0.855,
+          "r": 0.045,
+          "note": "석탄 자루 위에 놓인 파란 손전등"
+        }
+      ],
+      "imageBytes": 204484,
+      "sha256": "f40c42876dc822038f87446f3eb85c3f1d6e5a7d64b54875d6ccb0b83d5ed49c"
+    },
+    {
+      "id": "hidden-77",
+      "title": "햇살 드는 현악기 수리 공방",
+      "desc": "바이올린과 첼로, 기타가 벽과 작업대에 걸린 햇살 드는 현악기 수리 공방. 톱밥과 공구, 악기 부품 사이에 숨은 물건을 찾는다.",
+      "difficulty": "hard",
+      "image": "hidden/hidden-77.png",
+      "imageWebp": "hidden/hidden-77.webp",
+      "width": 768,
+      "height": 1024,
+      "aspect": "3:4",
+      "targetCount": 7,
+      "targetIds": [
+        "key",
+        "wristwatch",
+        "tape_measure",
+        "screwdriver",
+        "glasses",
+        "magnifier",
+        "feather"
+      ],
+      "targets": [
+        {
+          "toolId": "key",
+          "name": "열쇠",
+          "key": "brass_key",
+          "x": 0.29,
+          "y": 0.45,
+          "r": 0.035,
+          "note": "공구판 고리에 걸린 황동 열쇠"
+        },
+        {
+          "toolId": "wristwatch",
+          "name": "손목시계",
+          "key": "wristwatch",
+          "x": 0.922,
+          "y": 0.482,
+          "r": 0.04,
+          "note": "창턱에 놓인 갈색 가죽줄 손목시계"
+        },
+        {
+          "toolId": "tape_measure",
+          "name": "줄자",
+          "key": "yellow_tape",
+          "x": 0.136,
+          "y": 0.505,
+          "r": 0.04,
+          "note": "작업대 왼쪽 선반의 노란 줄자"
+        },
+        {
+          "toolId": "screwdriver",
+          "name": "드라이버",
+          "key": "green_screwdriver",
+          "x": 0.385,
+          "y": 0.732,
+          "r": 0.05,
+          "note": "작업대 위 초록 손잡이 드라이버"
+        },
+        {
+          "toolId": "glasses",
+          "name": "안경",
+          "key": "round_glasses",
+          "x": 0.435,
+          "y": 0.524,
+          "r": 0.045,
+          "note": "악보대 위 둥근 갈색 뿔테 안경"
+        },
+        {
+          "toolId": "magnifier",
+          "name": "돋보기",
+          "key": "magnifying",
+          "x": 0.68,
+          "y": 0.56,
+          "r": 0.045,
+          "note": "작업대 위 둥근 돋보기"
+        },
+        {
+          "toolId": "feather",
+          "name": "깃털",
+          "key": "green_feather",
+          "x": 0.717,
+          "y": 0.898,
+          "r": 0.045,
+          "note": "러그 위 초록 깃털"
+        }
+      ],
+      "imageBytes": 199388,
+      "sha256": "552d10b78f1934763c3ce52d3084feb22abdd9eaf6eb5ca3a50f24d1ed5e6fd5"
+    },
+    {
+      "id": "hidden-78",
+      "title": "겨울 얼음 호수 낚시 텐트 앞",
+      "desc": "얼음 구멍 옆에 세운 천막 텐트와 썰매, 접이식 의자가 놓인 겨울 얼음 호수. 눈과 낚시 장비 사이에 숨은 물건을 찾는다.",
+      "difficulty": "hard",
+      "image": "hidden/hidden-78.png",
+      "imageWebp": "hidden/hidden-78.webp",
+      "width": 864,
+      "height": 1152,
+      "aspect": "3:4",
+      "targetCount": 8,
+      "targetIds": [
+        "whistle",
+        "key",
+        "flashlight",
+        "mug",
+        "compass",
+        "wristwatch",
+        "spoon",
+        "water_bottle"
+      ],
+      "targets": [
+        {
+          "toolId": "whistle",
+          "name": "호루라기",
+          "key": "silver_whistle",
+          "x": 0.484,
+          "y": 0.413,
+          "r": 0.035,
+          "note": "텐트 지퍼끈에 달린 은색 호루라기"
+        },
+        {
+          "toolId": "key",
+          "name": "열쇠",
+          "key": "brass_key",
+          "x": 0.352,
+          "y": 0.585,
+          "r": 0.03,
+          "note": "텐트 말뚝 옆 얼음 위 황동 열쇠"
+        },
+        {
+          "toolId": "flashlight",
+          "name": "손전등",
+          "key": "blue_flashlight",
+          "x": 0.432,
+          "y": 0.703,
+          "r": 0.045,
+          "note": "낚시 구멍 옆 얼음 위 파란 손전등"
+        },
+        {
+          "toolId": "mug",
+          "name": "머그컵",
+          "key": "blue_mug",
+          "x": 0.365,
+          "y": 0.775,
+          "r": 0.045,
+          "note": "썰매 위 별무늬 하늘색 머그컵"
+        },
+        {
+          "toolId": "compass",
+          "name": "나침반",
+          "key": "brass_compass",
+          "x": 0.303,
+          "y": 0.808,
+          "r": 0.045,
+          "note": "썰매 위 황동 나침반"
+        },
+        {
+          "toolId": "wristwatch",
+          "name": "손목시계",
+          "key": "wristwatch",
+          "x": 0.783,
+          "y": 0.73,
+          "r": 0.04,
+          "note": "접이식 의자 위 갈색 가죽줄 손목시계"
+        },
+        {
+          "toolId": "spoon",
+          "name": "숟가락",
+          "key": "metal_spoon",
+          "x": 0.641,
+          "y": 0.775,
+          "r": 0.04,
+          "note": "얼음 위 법랑그릇에 담긴 은빛 숟가락"
+        },
+        {
+          "toolId": "water_bottle",
+          "name": "물병",
+          "key": "blue_bottle",
+          "x": 0.911,
+          "y": 0.832,
+          "r": 0.04,
+          "note": "눈밭에 서 있는 파란 물병"
+        }
+      ],
+      "imageBytes": 201340,
+      "sha256": "58a8f2ea3da5c3c4839102e1e44c1e25f449461bfafac5f69c314319f6f9d70b"
+    },
+    {
+      "id": "hidden-79",
+      "title": "수련 핀 연못과 나무 다리 정원",
+      "desc": "수련과 잉어가 있는 연못과 아치형 나무 다리, 석등과 화분이 놓인 정원. 꽃과 풀숲 사이에 숨은 물건을 찾는다.",
+      "difficulty": "hard",
+      "image": "hidden/hidden-79.png",
+      "imageWebp": "hidden/hidden-79.webp",
+      "width": 768,
+      "height": 1024,
+      "aspect": "3:4",
+      "targetCount": 8,
+      "targetIds": [
+        "scissors",
+        "magnifier",
+        "key",
+        "paper_airplane",
+        "feather",
+        "glasses",
+        "clothespin",
+        "water_bottle"
+      ],
+      "targets": [
+        {
+          "toolId": "scissors",
+          "name": "가위",
+          "key": "red_scissors",
+          "x": 0.355,
+          "y": 0.842,
+          "r": 0.05,
+          "note": "화분에 꽂힌 빨간 손잡이 가위"
+        },
+        {
+          "toolId": "magnifier",
+          "name": "돋보기",
+          "key": "magnifying",
+          "x": 0.606,
+          "y": 0.318,
+          "r": 0.04,
+          "note": "나무 다리 난간 위 둥근 돋보기"
+        },
+        {
+          "toolId": "key",
+          "name": "열쇠",
+          "key": "brass_key",
+          "x": 0.73,
+          "y": 0.417,
+          "r": 0.035,
+          "note": "나무 다리 기둥에 걸린 황동 열쇠"
+        },
+        {
+          "toolId": "paper_airplane",
+          "name": "종이비행기",
+          "key": "paper_plane",
+          "x": 0.785,
+          "y": 0.428,
+          "r": 0.045,
+          "note": "나무 다리 마루 위 흰 종이비행기"
+        },
+        {
+          "toolId": "feather",
+          "name": "깃털",
+          "key": "green_feather",
+          "x": 0.562,
+          "y": 0.566,
+          "r": 0.045,
+          "note": "갈대 사이에 놓인 초록 깃털"
+        },
+        {
+          "toolId": "glasses",
+          "name": "안경",
+          "key": "round_glasses",
+          "x": 0.79,
+          "y": 0.632,
+          "r": 0.045,
+          "note": "석등 선반 위 둥근 갈색 뿔테 안경"
+        },
+        {
+          "toolId": "clothespin",
+          "name": "빨래집게",
+          "key": "wooden_clip",
+          "x": 0.945,
+          "y": 0.575,
+          "r": 0.035,
+          "note": "화단 말뚝에 집힌 나무 빨래집게"
+        },
+        {
+          "toolId": "water_bottle",
+          "name": "물병",
+          "key": "blue_bottle",
+          "x": 0.937,
+          "y": 0.803,
+          "r": 0.04,
+          "note": "물뿌리개 옆에 놓인 파란 물병"
+        }
+      ],
+      "imageBytes": 183412,
+      "sha256": "60afc10d0b8028543c720c622b5b64e04fdaeda53003f81145d601e270c22815"
+    },
+    {
+      "id": "hidden-80",
+      "title": "골목길 수제 향초·비누 공방 선반",
+      "desc": "알록달록한 수제 비누와 향초, 유리병과 몰드가 선반마다 빼곡한 골목길 공방. 병과 상자 사이에 숨은 물건을 찾는다.",
+      "difficulty": "hard",
+      "image": "hidden/hidden-80.png",
+      "imageWebp": "hidden/hidden-80.webp",
+      "width": 768,
+      "height": 1024,
+      "aspect": "3:4",
+      "targetCount": 8,
+      "targetIds": [
+        "tape_measure",
+        "key",
+        "mug",
+        "scissors",
+        "glasses",
+        "tongs",
+        "wristwatch",
+        "spoon"
+      ],
+      "targets": [
+        {
+          "toolId": "tape_measure",
+          "name": "줄자",
+          "key": "yellow_tape",
+          "x": 0.179,
+          "y": 0.462,
+          "r": 0.04,
+          "note": "아래 선반 위 노란 줄자"
+        },
+        {
+          "toolId": "key",
+          "name": "열쇠",
+          "key": "brass_key",
+          "x": 0.503,
+          "y": 0.412,
+          "r": 0.035,
+          "note": "벽 고리에 걸린 황동 열쇠"
+        },
+        {
+          "toolId": "mug",
+          "name": "머그컵",
+          "key": "blue_mug",
+          "x": 0.272,
+          "y": 0.566,
+          "r": 0.045,
+          "note": "도구를 꽂아 둔 별무늬 하늘색 머그컵"
+        },
+        {
+          "toolId": "scissors",
+          "name": "가위",
+          "key": "red_scissors",
+          "x": 0.318,
+          "y": 0.677,
+          "r": 0.045,
+          "note": "도구 통에 꽂힌 빨간 손잡이 가위"
+        },
+        {
+          "toolId": "glasses",
+          "name": "안경",
+          "key": "round_glasses",
+          "x": 0.448,
+          "y": 0.878,
+          "r": 0.045,
+          "note": "작업대 위 둥근 갈색 뿔테 안경"
+        },
+        {
+          "toolId": "tongs",
+          "name": "집게",
+          "key": "kitchen_tongs",
+          "x": 0.651,
+          "y": 0.803,
+          "r": 0.045,
+          "note": "작업대 위 은빛 주방 집게"
+        },
+        {
+          "toolId": "wristwatch",
+          "name": "손목시계",
+          "key": "wristwatch",
+          "x": 0.822,
+          "y": 0.717,
+          "r": 0.04,
+          "note": "선반 위 갈색 가죽줄 손목시계"
+        },
+        {
+          "toolId": "spoon",
+          "name": "숟가락",
+          "key": "metal_spoon",
+          "x": 0.66,
+          "y": 0.462,
+          "r": 0.035,
+          "note": "벽에 걸린 은빛 숟가락"
+        }
+      ],
+      "imageBytes": 203602,
+      "sha256": "478e77444c690b1d06abe955a1585f69c43e9b759396d38e4d01a130e9dca49b"
+    },
+    {
+      "id": "hidden-81",
+      "title": "바닷가 모래사장 파라솔과 망루 아래",
+      "desc": "줄무늬 파라솔과 나무 망루, 타월과 모래성이 있는 바닷가 모래사장. 조개껍질과 해변 소품 사이에 숨은 물건을 찾는다.",
+      "difficulty": "hard",
+      "image": "hidden/hidden-81.png",
+      "imageWebp": "hidden/hidden-81.webp",
+      "width": 864,
+      "height": 1152,
+      "aspect": "3:4",
+      "targetCount": 8,
+      "targetIds": [
+        "whistle",
+        "compass",
+        "clothespin",
+        "glasses",
+        "key",
+        "wristwatch",
+        "water_bottle",
+        "comb"
+      ],
+      "targets": [
+        {
+          "toolId": "whistle",
+          "name": "호루라기",
+          "key": "silver_whistle",
+          "x": 0.779,
+          "y": 0.391,
+          "r": 0.035,
+          "note": "망루 난간에 달린 은색 호루라기"
+        },
+        {
+          "toolId": "compass",
+          "name": "나침반",
+          "key": "brass_compass",
+          "x": 0.697,
+          "y": 0.337,
+          "r": 0.04,
+          "note": "망루 마루 위 황동 나침반"
+        },
+        {
+          "toolId": "clothespin",
+          "name": "빨래집게",
+          "key": "wooden_clip",
+          "x": 0.378,
+          "y": 0.566,
+          "r": 0.035,
+          "note": "파라솔 기둥에 집은 나무 빨래집게"
+        },
+        {
+          "toolId": "glasses",
+          "name": "안경",
+          "key": "round_glasses",
+          "x": 0.415,
+          "y": 0.72,
+          "r": 0.045,
+          "note": "모래사장 타월 위 둥근 갈색 뿔테 안경"
+        },
+        {
+          "toolId": "key",
+          "name": "열쇠",
+          "key": "brass_key",
+          "x": 0.392,
+          "y": 0.915,
+          "r": 0.03,
+          "note": "모래성 옆 모래 위 황동 열쇠"
+        },
+        {
+          "toolId": "wristwatch",
+          "name": "손목시계",
+          "key": "wristwatch",
+          "x": 0.717,
+          "y": 0.6,
+          "r": 0.04,
+          "note": "아이스박스 위 갈색 가죽줄 손목시계"
+        },
+        {
+          "toolId": "water_bottle",
+          "name": "물병",
+          "key": "blue_bottle",
+          "x": 0.579,
+          "y": 0.686,
+          "r": 0.04,
+          "note": "타월 옆 모래에 선 파란 물병"
+        },
+        {
+          "toolId": "comb",
+          "name": "빗",
+          "key": "yellow_comb",
+          "x": 0.863,
+          "y": 0.769,
+          "r": 0.04,
+          "note": "비치백 옆 모래 위 노란 빗"
+        }
+      ],
+      "imageBytes": 187796,
+      "sha256": "304adf0a0416b47f158ba4b5e585de7083d7eb27d8a30d1edcf6030339edbb17"
+    },
+    {
+      "id": "hidden-82",
+      "title": "가을 감나무 아래 시골 정자 마루",
+      "desc": "감이 주렁주렁 열린 감나무와 기와지붕 나무 정자, 감을 말리는 줄과 소반이 놓인 가을 마루. 바구니와 소품 사이에 숨은 물건을 찾는다.",
+      "difficulty": "hard",
+      "image": "hidden/hidden-82.png",
+      "imageWebp": "hidden/hidden-82.webp",
+      "width": 768,
+      "height": 1024,
+      "aspect": "3:4",
+      "targetCount": 7,
+      "targetIds": [
+        "key",
+        "mug",
+        "spoon",
+        "glasses",
+        "magnifier",
+        "scissors",
+        "feather"
+      ],
+      "targets": [
+        {
+          "toolId": "key",
+          "name": "열쇠",
+          "key": "brass_key",
+          "x": 0.187,
+          "y": 0.53,
+          "r": 0.035,
+          "note": "기둥 고리에 걸린 황동 열쇠"
+        },
+        {
+          "toolId": "mug",
+          "name": "머그컵",
+          "key": "blue_mug",
+          "x": 0.362,
+          "y": 0.66,
+          "r": 0.045,
+          "note": "소반 위 별무늬 하늘색 머그컵"
+        },
+        {
+          "toolId": "spoon",
+          "name": "숟가락",
+          "key": "metal_spoon",
+          "x": 0.432,
+          "y": 0.674,
+          "r": 0.04,
+          "note": "소반 위 은빛 숟가락"
+        },
+        {
+          "toolId": "glasses",
+          "name": "안경",
+          "key": "round_glasses",
+          "x": 0.34,
+          "y": 0.778,
+          "r": 0.045,
+          "note": "마루 위 책에 놓인 둥근 갈색 뿔테 안경"
+        },
+        {
+          "toolId": "magnifier",
+          "name": "돋보기",
+          "key": "magnifying",
+          "x": 0.686,
+          "y": 0.737,
+          "r": 0.045,
+          "note": "화분 옆 마루 위 둥근 돋보기"
+        },
+        {
+          "toolId": "scissors",
+          "name": "가위",
+          "key": "red_scissors",
+          "x": 0.773,
+          "y": 0.754,
+          "r": 0.045,
+          "note": "바구니 옆 마루 위 빨간 손잡이 가위"
+        },
+        {
+          "toolId": "feather",
+          "name": "깃털",
+          "key": "green_feather",
+          "x": 0.651,
+          "y": 0.781,
+          "r": 0.045,
+          "note": "마루 위 초록 깃털"
+        }
+      ],
+      "imageBytes": 202706,
+      "sha256": "b94896f0f22fea70dc7646b81d2a6eb4dcfee68735af0efaa4b0497a3bb6aaba"
+    },
+    {
+      "id": "hidden-83",
+      "title": "아늑한 동네 책방 다락 코너",
+      "desc": "하늘창 햇살이 드는 경사진 다락, 책이 빼곡한 책장과 안락의자, 잠든 고양이가 있는 동네 책방 다락 코너. 책과 소품 사이에 숨은 물건을 찾는다.",
+      "difficulty": "hard",
+      "image": "hidden/hidden-83.png",
+      "imageWebp": "hidden/hidden-83.webp",
+      "width": 768,
+      "height": 1024,
+      "aspect": "3:4",
+      "targetCount": 8,
+      "targetIds": [
+        "paper_airplane",
+        "key",
+        "magnifier",
+        "glasses",
+        "feather",
+        "mug",
+        "wristwatch",
+        "remote"
+      ],
+      "targets": [
+        {
+          "toolId": "paper_airplane",
+          "name": "종이비행기",
+          "key": "paper_plane",
+          "x": 0.706,
+          "y": 0.295,
+          "r": 0.045,
+          "note": "책 더미 위 흰 종이비행기"
+        },
+        {
+          "toolId": "key",
+          "name": "열쇠",
+          "key": "brass_key",
+          "x": 0.778,
+          "y": 0.443,
+          "r": 0.035,
+          "note": "책장 칸 책 사이 황동 열쇠"
+        },
+        {
+          "toolId": "magnifier",
+          "name": "돋보기",
+          "key": "magnifying",
+          "x": 0.246,
+          "y": 0.508,
+          "r": 0.04,
+          "note": "책장 위 둥근 돋보기"
+        },
+        {
+          "toolId": "glasses",
+          "name": "안경",
+          "key": "round_glasses",
+          "x": 0.116,
+          "y": 0.818,
+          "r": 0.045,
+          "note": "책 더미 위 둥근 갈색 뿔테 안경"
+        },
+        {
+          "toolId": "feather",
+          "name": "깃털",
+          "key": "green_feather",
+          "x": 0.322,
+          "y": 0.885,
+          "r": 0.045,
+          "note": "펼친 책 위 초록 깃털"
+        },
+        {
+          "toolId": "mug",
+          "name": "머그컵",
+          "key": "blue_mug",
+          "x": 0.424,
+          "y": 0.644,
+          "r": 0.04,
+          "note": "곁탁자 쟁반 위 별무늬 하늘색 머그컵"
+        },
+        {
+          "toolId": "wristwatch",
+          "name": "손목시계",
+          "key": "wristwatch",
+          "x": 0.789,
+          "y": 0.676,
+          "r": 0.04,
+          "note": "안락의자 팔걸이에 놓인 갈색 가죽줄 손목시계"
+        },
+        {
+          "toolId": "remote",
+          "name": "리모컨",
+          "key": "tv_remote",
+          "x": 0.714,
+          "y": 0.903,
+          "r": 0.04,
+          "note": "러그 위 알록달록 리모컨"
+        }
+      ],
+      "imageBytes": 203798,
+      "sha256": "f5f9e2760937ebf46bbc00f8ff9e8ebca221fa69d5660ec871e4bfb4ab419061"
+    },
+    {
+      "id": "hidden-84",
+      "title": "숲속 등산로 바위 약수터 쉼터",
+      "desc": "바위틈에서 물이 흐르는 약수터와 나무 쉼터 벤치, 배낭과 등산 스틱이 놓인 숲속 등산로. 이끼와 양치식물 사이에 숨은 물건을 찾는다.",
+      "difficulty": "hard",
+      "image": "hidden/hidden-84.png",
+      "imageWebp": "hidden/hidden-84.webp",
+      "width": 768,
+      "height": 1024,
+      "aspect": "3:4",
+      "targetCount": 8,
+      "targetIds": [
+        "key",
+        "water_bottle",
+        "compass",
+        "glasses",
+        "wristwatch",
+        "whistle",
+        "flashlight",
+        "feather"
+      ],
+      "targets": [
+        {
+          "toolId": "key",
+          "name": "열쇠",
+          "key": "brass_key",
+          "x": 0.858,
+          "y": 0.447,
+          "r": 0.035,
+          "note": "쉼터 기둥 고리에 걸린 황동 열쇠"
+        },
+        {
+          "toolId": "water_bottle",
+          "name": "물병",
+          "key": "blue_bottle",
+          "x": 0.326,
+          "y": 0.766,
+          "r": 0.04,
+          "note": "약수터 바위 위 파란 물병"
+        },
+        {
+          "toolId": "compass",
+          "name": "나침반",
+          "key": "brass_compass",
+          "x": 0.533,
+          "y": 0.617,
+          "r": 0.04,
+          "note": "벤치 위 황동 나침반"
+        },
+        {
+          "toolId": "glasses",
+          "name": "안경",
+          "key": "round_glasses",
+          "x": 0.623,
+          "y": 0.612,
+          "r": 0.045,
+          "note": "벤치 위 둥근 갈색 뿔테 안경"
+        },
+        {
+          "toolId": "wristwatch",
+          "name": "손목시계",
+          "key": "wristwatch",
+          "x": 0.74,
+          "y": 0.722,
+          "r": 0.04,
+          "note": "배낭 위 갈색 가죽줄 손목시계"
+        },
+        {
+          "toolId": "whistle",
+          "name": "호루라기",
+          "key": "silver_whistle",
+          "x": 0.728,
+          "y": 0.768,
+          "r": 0.03,
+          "note": "배낭 끈에 달린 은색 호루라기"
+        },
+        {
+          "toolId": "flashlight",
+          "name": "손전등",
+          "key": "blue_flashlight",
+          "x": 0.819,
+          "y": 0.781,
+          "r": 0.04,
+          "note": "배낭 옆주머니에 꽂힌 파란 손전등"
+        },
+        {
+          "toolId": "feather",
+          "name": "깃털",
+          "key": "green_feather",
+          "x": 0.717,
+          "y": 0.9,
+          "r": 0.045,
+          "note": "이끼 위 초록 깃털"
+        }
+      ],
+      "imageBytes": 167054,
+      "sha256": "7419e51126b9948e8a60d86f4ee0c6d4cca60f9281c01ff3698b13be798d7519"
+    },
+    {
+      "id": "hidden-85",
+      "title": "피클과 잼 항아리 가득한 식료품 저장실",
+      "desc": "피클과 잼, 절인 채소가 담긴 유리병이 선반마다 가득한 식료품 저장실. 병과 바구니 사이에 숨은 물건을 찾는다.",
+      "difficulty": "hard",
+      "image": "hidden/hidden-85.png",
+      "imageWebp": "hidden/hidden-85.webp",
+      "width": 768,
+      "height": 1024,
+      "aspect": "3:4",
+      "targetCount": 8,
+      "targetIds": [
+        "spoon",
+        "scissors",
+        "tongs",
+        "key",
+        "glasses",
+        "water_bottle",
+        "clothespin",
+        "mug"
+      ],
+      "targets": [
+        {
+          "toolId": "spoon",
+          "name": "숟가락",
+          "key": "metal_spoon",
+          "x": 0.166,
+          "y": 0.594,
+          "r": 0.04,
+          "note": "선반 위 은빛 숟가락"
+        },
+        {
+          "toolId": "scissors",
+          "name": "가위",
+          "key": "red_scissors",
+          "x": 0.207,
+          "y": 0.652,
+          "r": 0.04,
+          "note": "식기통에 꽂힌 빨간 손잡이 가위"
+        },
+        {
+          "toolId": "tongs",
+          "name": "집게",
+          "key": "kitchen_tongs",
+          "x": 0.306,
+          "y": 0.708,
+          "r": 0.045,
+          "note": "선반 위 은빛 주방 집게"
+        },
+        {
+          "toolId": "key",
+          "name": "열쇠",
+          "key": "brass_key",
+          "x": 0.663,
+          "y": 0.555,
+          "r": 0.035,
+          "note": "선반 기둥 고리에 걸린 황동 열쇠"
+        },
+        {
+          "toolId": "glasses",
+          "name": "안경",
+          "key": "round_glasses",
+          "x": 0.842,
+          "y": 0.628,
+          "r": 0.045,
+          "note": "접힌 천 위 둥근 갈색 뿔테 안경"
+        },
+        {
+          "toolId": "water_bottle",
+          "name": "물병",
+          "key": "blue_bottle",
+          "x": 0.632,
+          "y": 0.891,
+          "r": 0.04,
+          "note": "바닥에 선 파란 물병"
+        },
+        {
+          "toolId": "clothespin",
+          "name": "빨래집게",
+          "key": "wooden_clip",
+          "x": 0.579,
+          "y": 0.28,
+          "r": 0.035,
+          "note": "병 천을 집은 나무 빨래집게"
+        },
+        {
+          "toolId": "mug",
+          "name": "머그컵",
+          "key": "blue_mug",
+          "x": 0.609,
+          "y": 0.448,
+          "r": 0.04,
+          "note": "숟가락을 꽂아 둔 별무늬 하늘색 머그컵"
+        }
+      ],
+      "imageBytes": 199788,
+      "sha256": "5fce2e6814ccd201c9c1d538aa723af119b8fb09bad0d4ab5131f9a23d2647fa"
+    },
+    {
+      "id": "hidden-86",
+      "title": "별이 빛나는 사막 오아시스 야영지",
+      "desc": "은하수가 쏟아지는 밤하늘과 야자수 오아시스, 모닥불과 텐트가 있는 사막 야영지. 랜턴 불빛과 짐 사이에 숨은 물건을 찾는다.",
+      "difficulty": "hard",
+      "image": "hidden/hidden-86.png",
+      "imageWebp": "hidden/hidden-86.webp",
+      "width": 768,
+      "height": 1024,
+      "aspect": "3:4",
+      "targetCount": 8,
+      "targetIds": [
+        "flashlight",
+        "water_bottle",
+        "compass",
+        "whistle",
+        "mug",
+        "spoon",
+        "wristwatch",
+        "key"
+      ],
+      "targets": [
+        {
+          "toolId": "flashlight",
+          "name": "손전등",
+          "key": "blue_flashlight",
+          "x": 0.182,
+          "y": 0.745,
+          "r": 0.045,
+          "note": "모래 위 파란 손전등"
+        },
+        {
+          "toolId": "water_bottle",
+          "name": "물병",
+          "key": "blue_bottle",
+          "x": 0.398,
+          "y": 0.783,
+          "r": 0.04,
+          "note": "모닥불 옆 파란 물병"
+        },
+        {
+          "toolId": "compass",
+          "name": "나침반",
+          "key": "brass_compass",
+          "x": 0.372,
+          "y": 0.91,
+          "r": 0.04,
+          "note": "러그 위 황동 나침반"
+        },
+        {
+          "toolId": "whistle",
+          "name": "호루라기",
+          "key": "silver_whistle",
+          "x": 0.434,
+          "y": 0.662,
+          "r": 0.03,
+          "note": "텐트 로프에 달린 은색 호루라기"
+        },
+        {
+          "toolId": "mug",
+          "name": "머그컵",
+          "key": "blue_mug",
+          "x": 0.858,
+          "y": 0.608,
+          "r": 0.04,
+          "note": "바위 위 별무늬 하늘색 머그컵"
+        },
+        {
+          "toolId": "spoon",
+          "name": "숟가락",
+          "key": "metal_spoon",
+          "x": 0.603,
+          "y": 0.685,
+          "r": 0.035,
+          "note": "모닥불 냄비에 담긴 은빛 숟가락"
+        },
+        {
+          "toolId": "wristwatch",
+          "name": "손목시계",
+          "key": "wristwatch",
+          "x": 0.71,
+          "y": 0.833,
+          "r": 0.04,
+          "note": "통나무 의자 위 갈색 가죽줄 손목시계"
+        },
+        {
+          "toolId": "key",
+          "name": "열쇠",
+          "key": "brass_key",
+          "x": 0.927,
+          "y": 0.835,
+          "r": 0.035,
+          "note": "나무 상자 위 황동 열쇠"
+        }
+      ],
+      "imageBytes": 200272,
+      "sha256": "b364614e84d51b10e75fd0f4dca2c94ca8ca393c560869659743658be8e681ea"
+    },
+    {
+      "id": "hidden-87",
+      "title": "햇살 드는 시골 운동장 그네와 벤치",
+      "desc": "나무 그늘 아래 낡은 그네와 벤치, 자전거와 학교 건물이 보이는 시골 운동장. 책가방과 도시락 사이에 숨은 물건을 찾는다.",
+      "difficulty": "hard",
+      "image": "hidden/hidden-87.png",
+      "imageWebp": "hidden/hidden-87.webp",
+      "width": 768,
+      "height": 1024,
+      "aspect": "3:4",
+      "targetCount": 8,
+      "targetIds": [
+        "wristwatch",
+        "key",
+        "paper_airplane",
+        "comb",
+        "spoon",
+        "glasses",
+        "water_bottle",
+        "whistle"
+      ],
+      "targets": [
+        {
+          "toolId": "wristwatch",
+          "name": "손목시계",
+          "key": "wristwatch",
+          "x": 0.224,
+          "y": 0.708,
+          "r": 0.04,
+          "note": "그네 판 위 갈색 가죽줄 손목시계"
+        },
+        {
+          "toolId": "key",
+          "name": "열쇠",
+          "key": "brass_key",
+          "x": 0.188,
+          "y": 0.896,
+          "r": 0.03,
+          "note": "그네 받침대에 놓인 황동 열쇠"
+        },
+        {
+          "toolId": "paper_airplane",
+          "name": "종이비행기",
+          "key": "paper_plane",
+          "x": 0.339,
+          "y": 0.905,
+          "r": 0.045,
+          "note": "운동장 바닥 흰 종이비행기"
+        },
+        {
+          "toolId": "comb",
+          "name": "빗",
+          "key": "yellow_comb",
+          "x": 0.688,
+          "y": 0.725,
+          "r": 0.04,
+          "note": "책가방 옆 노란 빗"
+        },
+        {
+          "toolId": "spoon",
+          "name": "숟가락",
+          "key": "metal_spoon",
+          "x": 0.773,
+          "y": 0.705,
+          "r": 0.035,
+          "note": "도시락에 꽂힌 은빛 숟가락"
+        },
+        {
+          "toolId": "glasses",
+          "name": "안경",
+          "key": "round_glasses",
+          "x": 0.826,
+          "y": 0.779,
+          "r": 0.045,
+          "note": "벤치 위 책에 놓인 둥근 갈색 뿔테 안경"
+        },
+        {
+          "toolId": "water_bottle",
+          "name": "물병",
+          "key": "blue_bottle",
+          "x": 0.934,
+          "y": 0.764,
+          "r": 0.04,
+          "note": "벤치 위 파란 물병"
+        },
+        {
+          "toolId": "whistle",
+          "name": "호루라기",
+          "key": "silver_whistle",
+          "x": 0.895,
+          "y": 0.837,
+          "r": 0.035,
+          "note": "벤치 위 은색 호루라기"
+        }
+      ],
+      "imageBytes": 203488,
+      "sha256": "f060632f69f14f22637117732142376b6951c28ca7c293a00ed5ff9271c61f00"
+    },
+    {
+      "id": "hidden-88",
+      "title": "항구 어시장 붉은 바구니와 그물 코너",
+      "desc": "얼음 위 생선을 담은 붉은 바구니와 그물, 부표와 저울이 놓인 항구 어시장 코너. 바구니와 상자 사이에 숨은 물건을 찾는다.",
+      "difficulty": "hard",
+      "image": "hidden/hidden-88.png",
+      "imageWebp": "hidden/hidden-88.webp",
+      "width": 768,
+      "height": 1024,
+      "aspect": "3:4",
+      "targetCount": 8,
+      "targetIds": [
+        "key",
+        "spoon",
+        "clothespin",
+        "wristwatch",
+        "mug",
+        "tongs",
+        "glasses",
+        "compass"
+      ],
+      "targets": [
+        {
+          "toolId": "key",
+          "name": "열쇠",
+          "key": "brass_key",
+          "x": 0.152,
+          "y": 0.36,
+          "r": 0.035,
+          "note": "기둥 고리에 걸린 황동 열쇠"
+        },
+        {
+          "toolId": "spoon",
+          "name": "숟가락",
+          "key": "metal_spoon",
+          "x": 0.418,
+          "y": 0.485,
+          "r": 0.035,
+          "note": "카운터 그릇에 담긴 은빛 숟가락"
+        },
+        {
+          "toolId": "clothespin",
+          "name": "빨래집게",
+          "key": "wooden_clip",
+          "x": 0.918,
+          "y": 0.17,
+          "r": 0.035,
+          "note": "그물을 집은 나무 빨래집게"
+        },
+        {
+          "toolId": "wristwatch",
+          "name": "손목시계",
+          "key": "wristwatch",
+          "x": 0.589,
+          "y": 0.352,
+          "r": 0.04,
+          "note": "기둥에 걸린 갈색 가죽줄 손목시계"
+        },
+        {
+          "toolId": "mug",
+          "name": "머그컵",
+          "key": "blue_mug",
+          "x": 0.548,
+          "y": 0.46,
+          "r": 0.04,
+          "note": "카운터 위 별무늬 하늘색 머그컵"
+        },
+        {
+          "toolId": "tongs",
+          "name": "집게",
+          "key": "kitchen_tongs",
+          "x": 0.224,
+          "y": 0.681,
+          "r": 0.045,
+          "note": "붉은 바구니 위 은빛 주방 집게"
+        },
+        {
+          "toolId": "glasses",
+          "name": "안경",
+          "key": "round_glasses",
+          "x": 0.33,
+          "y": 0.8,
+          "r": 0.045,
+          "note": "나무 상자 위 둥근 갈색 뿔테 안경"
+        },
+        {
+          "toolId": "compass",
+          "name": "나침반",
+          "key": "brass_compass",
+          "x": 0.503,
+          "y": 0.888,
+          "r": 0.05,
+          "note": "나무 상자 위 펼쳐진 황동 나침반"
+        }
+      ],
+      "imageBytes": 202080,
+      "sha256": "e609cad06e6cfef0fa62e4f7a93431aac3bce03f38a4c3c1f7799c70bf9e8963"
+    },
+    {
+      "id": "hidden-89",
+      "title": "산속 폭포 아래 나무 정자와 징검다리",
+      "desc": "이끼 낀 바위를 타고 폭포가 떨어지는 산속 연못과 나무 정자, 징검다리. 정자 마루와 바위, 물가 곳곳에 숨은 소품을 찾는다.",
+      "image": "hidden/hidden-89.png",
+      "imageWebp": "hidden/hidden-89.webp",
+      "width": 768,
+      "height": 1024,
+      "aspect": "3:4",
+      "targetCount": 8,
+      "difficulty": "hard",
+      "theme": "storybook-watercolor",
+      "targetIds": [
+        "compass",
+        "water_bottle",
+        "mug",
+        "glasses",
+        "key",
+        "feather",
+        "paper_airplane",
+        "magnifier"
+      ],
+      "targets": [
+        {
+          "toolId": "compass",
+          "name": "나침반",
+          "key": "brass_compass",
+          "x": 0.686,
+          "y": 0.604,
+          "r": 0.045,
+          "note": "정자 마루 벤치 위 황동 나침반"
+        },
+        {
+          "toolId": "water_bottle",
+          "name": "물병",
+          "key": "blue_bottle",
+          "x": 0.384,
+          "y": 0.803,
+          "r": 0.032,
+          "note": "징검다리 옆 바위에 선 파란 물병"
+        },
+        {
+          "toolId": "mug",
+          "name": "머그컵",
+          "key": "blue_mug",
+          "x": 0.799,
+          "y": 0.667,
+          "r": 0.04,
+          "note": "정자 마루 오른쪽 별무늬 하늘색 머그컵"
+        },
+        {
+          "toolId": "glasses",
+          "name": "안경",
+          "key": "round_glasses",
+          "x": 0.894,
+          "y": 0.6,
+          "r": 0.038,
+          "note": "정자 난간 위 둥근 갈색 뿔테 안경"
+        },
+        {
+          "toolId": "key",
+          "name": "열쇠",
+          "key": "brass_key",
+          "x": 0.848,
+          "y": 0.528,
+          "r": 0.03,
+          "note": "정자 기둥에 걸린 황동 열쇠"
+        },
+        {
+          "toolId": "feather",
+          "name": "깃털",
+          "key": "green_feather",
+          "x": 0.237,
+          "y": 0.76,
+          "r": 0.035,
+          "note": "폭포 왼쪽 이끼 낀 바위 위 초록 깃털"
+        },
+        {
+          "toolId": "paper_airplane",
+          "name": "종이비행기",
+          "key": "paper_plane",
+          "x": 0.608,
+          "y": 0.777,
+          "r": 0.037,
+          "note": "징검다리 돌 위 흰 종이비행기"
+        },
+        {
+          "toolId": "magnifier",
+          "name": "돋보기",
+          "key": "magnifying",
+          "x": 0.498,
+          "y": 0.701,
+          "r": 0.04,
+          "note": "연못가 바위 위 둥근 돋보기"
+        }
+      ]
+    },
+    {
+      "id": "hidden-90",
+      "title": "골목길 작은 수제 가죽 구두방 작업대",
+      "desc": "가죽과 구두 라스트, 실패, 완성된 구두가 빼곡한 골목길 수제 구두방 작업대. 작업대와 선반, 벽 도구 사이에 숨은 소품을 찾는다.",
+      "image": "hidden/hidden-90.png",
+      "imageWebp": "hidden/hidden-90.webp",
+      "width": 768,
+      "height": 1024,
+      "aspect": "3:4",
+      "targetCount": 8,
+      "difficulty": "hard",
+      "theme": "storybook-watercolor",
+      "targetIds": [
+        "hammer",
+        "scissors",
+        "magnifier",
+        "wristwatch",
+        "key",
+        "glasses",
+        "tape_measure",
+        "screwdriver"
+      ],
+      "targets": [
+        {
+          "toolId": "hammer",
+          "name": "망치",
+          "key": "red_handle_hammer",
+          "x": 0.347,
+          "y": 0.746,
+          "r": 0.045,
+          "note": "작업대 위 빨간 손잡이 망치"
+        },
+        {
+          "toolId": "scissors",
+          "name": "가위",
+          "key": "red_scissors",
+          "x": 0.567,
+          "y": 0.759,
+          "r": 0.045,
+          "note": "작업대 위 가죽 조각 옆 빨간 가위"
+        },
+        {
+          "toolId": "magnifier",
+          "name": "돋보기",
+          "key": "magnifying",
+          "x": 0.324,
+          "y": 0.816,
+          "r": 0.04,
+          "note": "작업대 앞쪽 둥근 돋보기"
+        },
+        {
+          "toolId": "wristwatch",
+          "name": "손목시계",
+          "key": "wristwatch",
+          "x": 0.145,
+          "y": 0.881,
+          "r": 0.045,
+          "note": "작업대 왼쪽 가죽 위 갈색 가죽줄 손목시계"
+        },
+        {
+          "toolId": "key",
+          "name": "열쇠",
+          "key": "brass_key",
+          "x": 0.808,
+          "y": 0.373,
+          "r": 0.03,
+          "note": "출입구 오른쪽 벽에 걸린 황동 열쇠"
+        },
+        {
+          "toolId": "glasses",
+          "name": "안경",
+          "key": "round_glasses",
+          "x": 0.932,
+          "y": 0.538,
+          "r": 0.04,
+          "note": "오른쪽 작업대 위 둥근 갈색 뿔테 안경"
+        },
+        {
+          "toolId": "tape_measure",
+          "name": "줄자",
+          "key": "yellow_tape",
+          "x": 0.352,
+          "y": 0.587,
+          "r": 0.04,
+          "note": "구두 선반 모서리에 걸친 노란 줄자"
+        },
+        {
+          "toolId": "screwdriver",
+          "name": "드라이버",
+          "key": "green_screwdriver",
+          "x": 0.162,
+          "y": 0.286,
+          "r": 0.03,
+          "note": "왼쪽 벽 선반 위 초록 손잡이 드라이버"
+        }
+      ]
+    },
+    {
+      "id": "hidden-91",
+      "title": "햇살 드는 스테인드글라스 유리 공방",
+      "desc": "색유리 판과 반쯤 완성된 스테인드글라스 액자가 놓인 햇살 드는 유리 공방. 작업대와 선반, 창턱 곳곳에 숨은 소품을 찾는다.",
+      "image": "hidden/hidden-91.png",
+      "imageWebp": "hidden/hidden-91.webp",
+      "width": 768,
+      "height": 1024,
+      "aspect": "3:4",
+      "targetCount": 8,
+      "difficulty": "hard",
+      "theme": "storybook-watercolor",
+      "targetIds": [
+        "mug",
+        "tape_measure",
+        "screwdriver",
+        "magnifier",
+        "glasses",
+        "scissors",
+        "feather",
+        "key"
+      ],
+      "targets": [
+        {
+          "toolId": "mug",
+          "name": "머그컵",
+          "key": "blue_mug",
+          "x": 0.758,
+          "y": 0.534,
+          "r": 0.042,
+          "note": "창턱 위 별무늬 하늘색 머그컵"
+        },
+        {
+          "toolId": "tape_measure",
+          "name": "줄자",
+          "key": "yellow_tape",
+          "x": 0.874,
+          "y": 0.563,
+          "r": 0.035,
+          "note": "오른쪽 선반 위 노란 줄자"
+        },
+        {
+          "toolId": "screwdriver",
+          "name": "드라이버",
+          "key": "green_screwdriver",
+          "x": 0.718,
+          "y": 0.716,
+          "r": 0.035,
+          "note": "작업대 위 초록 손잡이 드라이버"
+        },
+        {
+          "toolId": "magnifier",
+          "name": "돋보기",
+          "key": "magnifying",
+          "x": 0.469,
+          "y": 0.745,
+          "r": 0.04,
+          "note": "작업대 위 둥근 돋보기"
+        },
+        {
+          "toolId": "glasses",
+          "name": "안경",
+          "key": "round_glasses",
+          "x": 0.729,
+          "y": 0.755,
+          "r": 0.04,
+          "note": "작업대 위 둥근 갈색 뿔테 안경"
+        },
+        {
+          "toolId": "scissors",
+          "name": "가위",
+          "key": "red_scissors",
+          "x": 0.249,
+          "y": 0.92,
+          "r": 0.045,
+          "note": "작업대 왼쪽 아래 빨간 가위"
+        },
+        {
+          "toolId": "feather",
+          "name": "깃털",
+          "key": "green_feather",
+          "x": 0.463,
+          "y": 0.894,
+          "r": 0.035,
+          "note": "펼친 스케치북 옆 초록 깃털"
+        },
+        {
+          "toolId": "key",
+          "name": "열쇠",
+          "key": "brass_key",
+          "x": 0.1,
+          "y": 0.397,
+          "r": 0.03,
+          "note": "왼쪽 벽 도구판에 걸린 황동 열쇠"
+        }
+      ]
+    },
+    {
+      "id": "hidden-92",
+      "title": "해 질 녘 기차역 앞 벤치와 화분 코너",
+      "desc": "노을 진 시골 간이역 승강장의 나무 벤치와 화분 코너. 벤치와 화분, 창턱 주변에 숨은 소품을 찾는다.",
+      "image": "hidden/hidden-92.png",
+      "imageWebp": "hidden/hidden-92.webp",
+      "width": 768,
+      "height": 1024,
+      "aspect": "3:4",
+      "targetCount": 8,
+      "difficulty": "hard",
+      "theme": "storybook-watercolor",
+      "targetIds": [
+        "mug",
+        "wristwatch",
+        "compass",
+        "paper_airplane",
+        "key",
+        "water_bottle",
+        "whistle",
+        "clothespin"
+      ],
+      "targets": [
+        {
+          "toolId": "mug",
+          "name": "머그컵",
+          "key": "blue_mug",
+          "x": 0.48,
+          "y": 0.647,
+          "r": 0.04,
+          "note": "벤치 위 별무늬 하늘색 머그컵"
+        },
+        {
+          "toolId": "wristwatch",
+          "name": "손목시계",
+          "key": "wristwatch",
+          "x": 0.289,
+          "y": 0.681,
+          "r": 0.035,
+          "note": "벤치 팔걸이에 얹힌 갈색 가죽줄 손목시계"
+        },
+        {
+          "toolId": "compass",
+          "name": "나침반",
+          "key": "brass_compass",
+          "x": 0.422,
+          "y": 0.686,
+          "r": 0.035,
+          "note": "벤치 위 황동 나침반"
+        },
+        {
+          "toolId": "paper_airplane",
+          "name": "종이비행기",
+          "key": "paper_plane",
+          "x": 0.26,
+          "y": 0.729,
+          "r": 0.04,
+          "note": "벤치 왼쪽에 놓인 흰 종이비행기"
+        },
+        {
+          "toolId": "key",
+          "name": "열쇠",
+          "key": "brass_key",
+          "x": 0.297,
+          "y": 0.81,
+          "r": 0.03,
+          "note": "벤치 아래 고리에 걸린 황동 열쇠"
+        },
+        {
+          "toolId": "water_bottle",
+          "name": "물병",
+          "key": "blue_bottle",
+          "x": 0.15,
+          "y": 0.885,
+          "r": 0.032,
+          "note": "화분 옆에 선 파란 물병"
+        },
+        {
+          "toolId": "whistle",
+          "name": "호루라기",
+          "key": "silver_whistle",
+          "x": 0.214,
+          "y": 0.527,
+          "r": 0.03,
+          "note": "역사 창턱에 놓인 은색 호루라기"
+        },
+        {
+          "toolId": "clothespin",
+          "name": "빨래집게",
+          "key": "wooden_clip",
+          "x": 0.24,
+          "y": 0.814,
+          "r": 0.03,
+          "note": "벤치 앞 화분 테두리에 집힌 나무 빨래집게"
+        }
+      ]
+    },
+    {
+      "id": "hidden-93",
+      "title": "가을 포도밭 수확 바구니와 오두막",
+      "desc": "포도가 주렁주렁 열린 가을 포도밭과 수확 작업대, 작은 오두막. 바구니와 작업대, 오두막 창가에 숨은 소품을 찾는다.",
+      "image": "hidden/hidden-93.png",
+      "imageWebp": "hidden/hidden-93.webp",
+      "width": 768,
+      "height": 1024,
+      "aspect": "3:4",
+      "targetCount": 8,
+      "difficulty": "hard",
+      "theme": "storybook-watercolor",
+      "targetIds": [
+        "key",
+        "glasses",
+        "scissors",
+        "spoon",
+        "mug",
+        "clothespin",
+        "water_bottle",
+        "feather"
+      ],
+      "targets": [
+        {
+          "toolId": "key",
+          "name": "열쇠",
+          "key": "brass_key",
+          "x": 0.192,
+          "y": 0.414,
+          "r": 0.03,
+          "note": "오두막 문에 걸린 황동 열쇠"
+        },
+        {
+          "toolId": "glasses",
+          "name": "안경",
+          "key": "round_glasses",
+          "x": 0.39,
+          "y": 0.437,
+          "r": 0.04,
+          "note": "오두막 창턱 위 둥근 갈색 뿔테 안경"
+        },
+        {
+          "toolId": "scissors",
+          "name": "가위",
+          "key": "red_scissors",
+          "x": 0.451,
+          "y": 0.664,
+          "r": 0.04,
+          "note": "수확 작업대 위 빨간 가위"
+        },
+        {
+          "toolId": "spoon",
+          "name": "숟가락",
+          "key": "silver_spoon",
+          "x": 0.584,
+          "y": 0.631,
+          "r": 0.035,
+          "note": "작업대 위 은빛 숟가락"
+        },
+        {
+          "toolId": "mug",
+          "name": "머그컵",
+          "key": "blue_mug",
+          "x": 0.648,
+          "y": 0.599,
+          "r": 0.04,
+          "note": "작업대 위 별무늬 하늘색 머그컵"
+        },
+        {
+          "toolId": "clothespin",
+          "name": "빨래집게",
+          "key": "wooden_clip",
+          "x": 0.347,
+          "y": 0.825,
+          "r": 0.03,
+          "note": "앞쪽 포도 바구니 손잡이에 집힌 나무 빨래집게"
+        },
+        {
+          "toolId": "water_bottle",
+          "name": "물병",
+          "key": "blue_bottle",
+          "x": 0.426,
+          "y": 0.885,
+          "r": 0.032,
+          "note": "바구니 옆 흙바닥에 선 파란 물병"
+        },
+        {
+          "toolId": "feather",
+          "name": "깃털",
+          "key": "green_feather",
+          "x": 0.741,
+          "y": 0.881,
+          "r": 0.035,
+          "note": "작업대 아래 낙엽 사이 초록 깃털"
+        }
+      ]
+    },
+    {
+      "id": "hidden-94",
+      "title": "아늑한 동네 찻집 다구 진열 선반",
+      "desc": "다기와 찻잎 병, 주전자가 가득한 아늑한 동네 찻집. 진열 선반과 찻상 곳곳에 숨은 소품을 찾는다.",
+      "image": "hidden/hidden-94.png",
+      "imageWebp": "hidden/hidden-94.webp",
+      "width": 768,
+      "height": 1024,
+      "aspect": "3:4",
+      "targetCount": 7,
+      "difficulty": "hard",
+      "theme": "storybook-watercolor",
+      "targetIds": [
+        "mug",
+        "spoon",
+        "tongs",
+        "glasses",
+        "magnifier",
+        "key",
+        "wristwatch"
+      ],
+      "targets": [
+        {
+          "toolId": "mug",
+          "name": "머그컵",
+          "key": "blue_mug",
+          "x": 0.272,
+          "y": 0.745,
+          "r": 0.042,
+          "note": "찻상 왼쪽 별무늬 하늘색 머그컵"
+        },
+        {
+          "toolId": "spoon",
+          "name": "숟가락",
+          "key": "silver_spoon",
+          "x": 0.17,
+          "y": 0.543,
+          "r": 0.03,
+          "note": "찻잎 유리병에 꽂힌 은빛 숟가락"
+        },
+        {
+          "toolId": "tongs",
+          "name": "집게",
+          "key": "kitchen_tongs",
+          "x": 0.422,
+          "y": 0.784,
+          "r": 0.035,
+          "note": "찻상 쟁반 위 은빛 집게"
+        },
+        {
+          "toolId": "glasses",
+          "name": "안경",
+          "key": "round_glasses",
+          "x": 0.584,
+          "y": 0.846,
+          "r": 0.038,
+          "note": "찻상 위 책 옆 둥근 갈색 뿔테 안경"
+        },
+        {
+          "toolId": "magnifier",
+          "name": "돋보기",
+          "key": "magnifying",
+          "x": 0.241,
+          "y": 0.453,
+          "r": 0.038,
+          "note": "찻집 선반 위 둥근 돋보기"
+        },
+        {
+          "toolId": "key",
+          "name": "열쇠",
+          "key": "brass_key",
+          "x": 0.45,
+          "y": 0.414,
+          "r": 0.03,
+          "note": "선반 기둥에 걸린 황동 열쇠"
+        },
+        {
+          "toolId": "wristwatch",
+          "name": "손목시계",
+          "key": "wristwatch",
+          "x": 0.741,
+          "y": 0.846,
+          "r": 0.038,
+          "note": "찻상 오른쪽 갈색 가죽줄 손목시계"
+        }
+      ]
+    },
+    {
+      "id": "hidden-95",
+      "title": "밤하늘 별똥별 내리는 산 정상 전망 데크",
+      "desc": "쏟아지는 별똥별과 은하수 아래 산 정상 전망 데크. 벤치와 난간, 배낭 주변에 숨은 소품을 찾는다.",
+      "image": "hidden/hidden-95.png",
+      "imageWebp": "hidden/hidden-95.webp",
+      "width": 768,
+      "height": 1024,
+      "aspect": "3:4",
+      "targetCount": 8,
+      "difficulty": "hard",
+      "theme": "storybook-watercolor",
+      "targetIds": [
+        "compass",
+        "mug",
+        "wristwatch",
+        "key",
+        "water_bottle",
+        "flashlight",
+        "whistle",
+        "feather"
+      ],
+      "targets": [
+        {
+          "toolId": "compass",
+          "name": "나침반",
+          "key": "brass_compass",
+          "x": 0.312,
+          "y": 0.697,
+          "r": 0.05,
+          "note": "전망대 탁자 위 열린 황동 나침반"
+        },
+        {
+          "toolId": "mug",
+          "name": "머그컵",
+          "key": "blue_mug",
+          "x": 0.191,
+          "y": 0.72,
+          "r": 0.04,
+          "note": "탁자 위 별무늬 하늘색 머그컵"
+        },
+        {
+          "toolId": "wristwatch",
+          "name": "손목시계",
+          "key": "wristwatch",
+          "x": 0.828,
+          "y": 0.595,
+          "r": 0.035,
+          "note": "난간 위 갈색 가죽줄 손목시계"
+        },
+        {
+          "toolId": "key",
+          "name": "열쇠",
+          "key": "brass_key",
+          "x": 0.851,
+          "y": 0.668,
+          "r": 0.03,
+          "note": "난간 기둥에 걸린 황동 열쇠"
+        },
+        {
+          "toolId": "water_bottle",
+          "name": "물병",
+          "key": "blue_bottle",
+          "x": 0.498,
+          "y": 0.807,
+          "r": 0.032,
+          "note": "배낭 옆 데크에 선 파란 물병"
+        },
+        {
+          "toolId": "flashlight",
+          "name": "손전등",
+          "key": "blue_flashlight",
+          "x": 0.231,
+          "y": 0.933,
+          "r": 0.04,
+          "note": "데크 왼쪽 아래 파란 손전등"
+        },
+        {
+          "toolId": "whistle",
+          "name": "호루라기",
+          "key": "silver_whistle",
+          "x": 0.341,
+          "y": 0.881,
+          "r": 0.03,
+          "note": "배낭 끈에 달린 은색 호루라기"
+        },
+        {
+          "toolId": "feather",
+          "name": "깃털",
+          "key": "green_feather",
+          "x": 0.851,
+          "y": 0.898,
+          "r": 0.038,
+          "note": "데크 오른쪽 아래 초록 깃털"
+        }
+      ]
+    },
+    {
+      "id": "hidden-96",
+      "title": "봄날 돌담과 들꽃이 핀 섬 마을 골목",
+      "desc": "이끼 낀 돌담과 들꽃, 빨래줄이 어우러진 봄날 섬 마을 골목. 담장과 대문, 빨래줄 주변에 숨은 소품을 찾는다.",
+      "image": "hidden/hidden-96.png",
+      "imageWebp": "hidden/hidden-96.webp",
+      "width": 768,
+      "height": 1024,
+      "aspect": "3:4",
+      "targetCount": 8,
+      "difficulty": "hard",
+      "theme": "storybook-watercolor",
+      "targetIds": [
+        "paper_airplane",
+        "compass",
+        "glasses",
+        "key",
+        "mug",
+        "water_bottle",
+        "feather",
+        "clothespin"
+      ],
+      "targets": [
+        {
+          "toolId": "paper_airplane",
+          "name": "종이비행기",
+          "key": "paper_plane",
+          "x": 0.237,
+          "y": 0.829,
+          "r": 0.042,
+          "note": "돌담 위 흰 종이비행기"
+        },
+        {
+          "toolId": "compass",
+          "name": "나침반",
+          "key": "brass_compass",
+          "x": 0.307,
+          "y": 0.712,
+          "r": 0.035,
+          "note": "돌담 위 황동 나침반"
+        },
+        {
+          "toolId": "glasses",
+          "name": "안경",
+          "key": "round_glasses",
+          "x": 0.631,
+          "y": 0.554,
+          "r": 0.035,
+          "note": "담장 위 둥근 갈색 뿔테 안경"
+        },
+        {
+          "toolId": "key",
+          "name": "열쇠",
+          "key": "brass_key",
+          "x": 0.752,
+          "y": 0.66,
+          "r": 0.03,
+          "note": "나무 대문에 걸린 황동 열쇠"
+        },
+        {
+          "toolId": "mug",
+          "name": "머그컵",
+          "key": "blue_mug",
+          "x": 0.862,
+          "y": 0.583,
+          "r": 0.038,
+          "note": "오른쪽 담장 위 별무늬 하늘색 머그컵"
+        },
+        {
+          "toolId": "water_bottle",
+          "name": "물병",
+          "key": "blue_bottle",
+          "x": 0.168,
+          "y": 0.534,
+          "r": 0.03,
+          "note": "집 앞 화분 옆 파란 물병"
+        },
+        {
+          "toolId": "feather",
+          "name": "깃털",
+          "key": "green_feather",
+          "x": 0.677,
+          "y": 0.884,
+          "r": 0.035,
+          "note": "골목 들꽃 사이 초록 깃털"
+        },
+        {
+          "toolId": "clothespin",
+          "name": "빨래집게",
+          "key": "wooden_clip",
+          "x": 0.552,
+          "y": 0.302,
+          "r": 0.03,
+          "note": "빨래줄에 걸린 이불을 집은 나무 빨래집게"
+        }
+      ]
+    },
+    {
+      "id": "hidden-97",
+      "title": "빈티지 카메라와 사진 액자가 놓인 작업실",
+      "desc": "빈티지 카메라와 렌즈, 액자가 가득한 사진 작업실. 작업대와 선반, 벽면 곳곳에 숨은 소품을 찾는다.",
+      "image": "hidden/hidden-97.png",
+      "imageWebp": "hidden/hidden-97.webp",
+      "width": 768,
+      "height": 1024,
+      "aspect": "3:4",
+      "targetCount": 8,
+      "difficulty": "hard",
+      "theme": "storybook-watercolor",
+      "targetIds": [
+        "magnifier",
+        "scissors",
+        "screwdriver",
+        "tape_measure",
+        "glasses",
+        "key",
+        "flashlight",
+        "wristwatch"
+      ],
+      "targets": [
+        {
+          "toolId": "magnifier",
+          "name": "돋보기",
+          "key": "magnifying",
+          "x": 0.463,
+          "y": 0.794,
+          "r": 0.04,
+          "note": "작업대 위 둥근 돋보기"
+        },
+        {
+          "toolId": "scissors",
+          "name": "가위",
+          "key": "red_scissors",
+          "x": 0.359,
+          "y": 0.846,
+          "r": 0.04,
+          "note": "작업대 위 빨간 가위"
+        },
+        {
+          "toolId": "screwdriver",
+          "name": "드라이버",
+          "key": "green_screwdriver",
+          "x": 0.266,
+          "y": 0.933,
+          "r": 0.035,
+          "note": "작업대 아래 상자 위 초록 손잡이 드라이버"
+        },
+        {
+          "toolId": "tape_measure",
+          "name": "줄자",
+          "key": "yellow_tape",
+          "x": 0.523,
+          "y": 0.582,
+          "r": 0.04,
+          "note": "선반에 걸린 노란 줄자"
+        },
+        {
+          "toolId": "glasses",
+          "name": "안경",
+          "key": "round_glasses",
+          "x": 0.694,
+          "y": 0.66,
+          "r": 0.038,
+          "note": "데스크 위 둥근 갈색 뿔테 안경"
+        },
+        {
+          "toolId": "key",
+          "name": "열쇠",
+          "key": "brass_key",
+          "x": 0.44,
+          "y": 0.493,
+          "r": 0.03,
+          "note": "벽 선반에 걸린 황동 열쇠"
+        },
+        {
+          "toolId": "flashlight",
+          "name": "손전등",
+          "key": "blue_flashlight",
+          "x": 0.839,
+          "y": 0.291,
+          "r": 0.032,
+          "note": "위쪽 선반 위 파란 손전등"
+        },
+        {
+          "toolId": "wristwatch",
+          "name": "손목시계",
+          "key": "wristwatch",
+          "x": 0.741,
+          "y": 0.742,
+          "r": 0.035,
+          "note": "작업대 오른쪽 갈색 가죽줄 손목시계"
+        }
+      ]
+    },
+    {
+      "id": "hidden-98",
+      "title": "강변 갈대밭 나무 데크 산책로",
+      "desc": "황금빛 갈대밭을 가로지르는 강변 나무 데크 산책로. 벤치와 난간, 데크 바닥에 숨은 소품을 찾는다.",
+      "image": "hidden/hidden-98.png",
+      "imageWebp": "hidden/hidden-98.webp",
+      "width": 768,
+      "height": 1024,
+      "aspect": "3:4",
+      "targetCount": 8,
+      "difficulty": "hard",
+      "theme": "storybook-watercolor",
+      "targetIds": [
+        "compass",
+        "key",
+        "whistle",
+        "glasses",
+        "clothespin",
+        "feather",
+        "water_bottle",
+        "paper_airplane"
+      ],
+      "targets": [
+        {
+          "toolId": "compass",
+          "name": "나침반",
+          "key": "brass_compass",
+          "x": 0.492,
+          "y": 0.618,
+          "r": 0.035,
+          "note": "데크 벤치 위 황동 나침반"
+        },
+        {
+          "toolId": "key",
+          "name": "열쇠",
+          "key": "brass_key",
+          "x": 0.556,
+          "y": 0.657,
+          "r": 0.032,
+          "note": "벤치 위 황동 열쇠"
+        },
+        {
+          "toolId": "whistle",
+          "name": "호루라기",
+          "key": "silver_whistle",
+          "x": 0.642,
+          "y": 0.618,
+          "r": 0.03,
+          "note": "난간 기둥에 달린 은색 호루라기"
+        },
+        {
+          "toolId": "glasses",
+          "name": "안경",
+          "key": "round_glasses",
+          "x": 0.783,
+          "y": 0.568,
+          "r": 0.035,
+          "note": "난간 위 둥근 갈색 뿔테 안경"
+        },
+        {
+          "toolId": "clothespin",
+          "name": "빨래집게",
+          "key": "wooden_clip",
+          "x": 0.79,
+          "y": 0.657,
+          "r": 0.03,
+          "note": "난간에 집힌 나무 빨래집게"
+        },
+        {
+          "toolId": "feather",
+          "name": "깃털",
+          "key": "green_feather",
+          "x": 0.827,
+          "y": 0.729,
+          "r": 0.038,
+          "note": "난간 사이 갈대 곁 초록 깃털"
+        },
+        {
+          "toolId": "water_bottle",
+          "name": "물병",
+          "key": "blue_bottle",
+          "x": 0.604,
+          "y": 0.764,
+          "r": 0.032,
+          "note": "벤치 아래 데크에 선 파란 물병"
+        },
+        {
+          "toolId": "paper_airplane",
+          "name": "종이비행기",
+          "key": "paper_plane",
+          "x": 0.359,
+          "y": 0.894,
+          "r": 0.042,
+          "note": "데크 바닥 위 흰 종이비행기"
+        }
+      ]
+    },
+    {
+      "id": "hidden-99",
+      "title": "햇살 좋은 베란다 화분과 빨래 건조대 창가",
+      "desc": "화분과 빨래 건조대, 작은 원탁이 놓인 햇살 좋은 베란다. 선반과 건조대, 탁자 주변에 숨은 소품을 찾는다.",
+      "image": "hidden/hidden-99.png",
+      "imageWebp": "hidden/hidden-99.webp",
+      "width": 768,
+      "height": 1024,
+      "aspect": "3:4",
+      "targetCount": 8,
+      "difficulty": "hard",
+      "theme": "storybook-watercolor",
+      "targetIds": [
+        "scissors",
+        "key",
+        "toothbrush",
+        "water_bottle",
+        "mug",
+        "magnifier",
+        "feather",
+        "clothespin"
+      ],
+      "targets": [
+        {
+          "toolId": "scissors",
+          "name": "가위",
+          "key": "red_scissors",
+          "x": 0.475,
+          "y": 0.43,
+          "r": 0.035,
+          "note": "화분에 꽂힌 빨간 가위"
+        },
+        {
+          "toolId": "key",
+          "name": "열쇠",
+          "key": "brass_key",
+          "x": 0.556,
+          "y": 0.408,
+          "r": 0.03,
+          "note": "화분 선반에 걸린 황동 열쇠"
+        },
+        {
+          "toolId": "toothbrush",
+          "name": "칫솔",
+          "key": "blue_toothbrush",
+          "x": 0.967,
+          "y": 0.53,
+          "r": 0.03,
+          "note": "창턱 컵에 꽂힌 파란 손잡이 칫솔"
+        },
+        {
+          "toolId": "water_bottle",
+          "name": "물병",
+          "key": "blue_bottle",
+          "x": 0.822,
+          "y": 0.616,
+          "r": 0.032,
+          "note": "둥근 탁자 위 파란 물병"
+        },
+        {
+          "toolId": "mug",
+          "name": "머그컵",
+          "key": "blue_mug",
+          "x": 0.88,
+          "y": 0.664,
+          "r": 0.04,
+          "note": "둥근 탁자 위 별무늬 하늘색 머그컵"
+        },
+        {
+          "toolId": "magnifier",
+          "name": "돋보기",
+          "key": "magnifying",
+          "x": 0.741,
+          "y": 0.661,
+          "r": 0.035,
+          "note": "둥근 탁자 위 둥근 돋보기"
+        },
+        {
+          "toolId": "feather",
+          "name": "깃털",
+          "key": "green_feather",
+          "x": 0.54,
+          "y": 0.565,
+          "r": 0.035,
+          "note": "화분 선반 아래 잎 사이 초록 깃털"
+        },
+        {
+          "toolId": "clothespin",
+          "name": "빨래집게",
+          "key": "wooden_clip",
+          "x": 0.31,
+          "y": 0.53,
+          "r": 0.03,
+          "note": "빨래 건조대에 집힌 나무 빨래집게"
+        }
+      ]
+    },
+    {
+      "id": "hidden-100",
+      "title": "눈 내리는 숲속 작은 우체통과 통나무 집 앞",
+      "desc": "눈이 소복이 쌓인 숲속 통나무 집과 빨간 우체통, 눈 덮인 벤치. 우체통 기둥과 벤치, 창턱 주변에 숨은 소품을 찾는다.",
+      "image": "hidden/hidden-100.png",
+      "imageWebp": "hidden/hidden-100.webp",
+      "width": 768,
+      "height": 1024,
+      "aspect": "3:4",
+      "targetCount": 8,
+      "difficulty": "hard",
+      "theme": "storybook-watercolor",
+      "targetIds": [
+        "compass",
+        "flashlight",
+        "key",
+        "whistle",
+        "paper_airplane",
+        "mug",
+        "wristwatch",
+        "feather"
+      ],
+      "targets": [
+        {
+          "toolId": "compass",
+          "name": "나침반",
+          "key": "brass_compass",
+          "x": 0.486,
+          "y": 0.499,
+          "r": 0.035,
+          "note": "통나무집 창턱 위 황동 나침반"
+        },
+        {
+          "toolId": "flashlight",
+          "name": "손전등",
+          "key": "blue_flashlight",
+          "x": 0.631,
+          "y": 0.615,
+          "r": 0.035,
+          "note": "현관 계단 위 파란 손전등"
+        },
+        {
+          "toolId": "key",
+          "name": "열쇠",
+          "key": "brass_key",
+          "x": 0.446,
+          "y": 0.79,
+          "r": 0.03,
+          "note": "우체통 기둥에 걸린 황동 열쇠"
+        },
+        {
+          "toolId": "whistle",
+          "name": "호루라기",
+          "key": "silver_whistle",
+          "x": 0.486,
+          "y": 0.812,
+          "r": 0.03,
+          "note": "우체통 기둥 옆에 달린 은색 호루라기"
+        },
+        {
+          "toolId": "paper_airplane",
+          "name": "종이비행기",
+          "key": "paper_plane",
+          "x": 0.631,
+          "y": 0.786,
+          "r": 0.04,
+          "note": "눈 덮인 벤치 위 흰 종이비행기"
+        },
+        {
+          "toolId": "mug",
+          "name": "머그컵",
+          "key": "blue_mug",
+          "x": 0.729,
+          "y": 0.795,
+          "r": 0.042,
+          "note": "벤치 위 별무늬 하늘색 머그컵"
+        },
+        {
+          "toolId": "wristwatch",
+          "name": "손목시계",
+          "key": "wristwatch",
+          "x": 0.804,
+          "y": 0.812,
+          "r": 0.038,
+          "note": "벤치 위 갈색 가죽줄 손목시계"
+        },
+        {
+          "toolId": "feather",
+          "name": "깃털",
+          "key": "green_feather",
+          "x": 0.775,
+          "y": 0.664,
+          "r": 0.035,
+          "note": "장작더미 앞 눈 위 초록 깃털"
+        }
+      ]
+    }
+  ]
+}
