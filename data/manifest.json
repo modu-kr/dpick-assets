@@ -1,20 +1,20 @@
 {
   "schema": "dpick-assets-manifest/v1",
-  "version": "2026-12-27.26",
-  "generatedAtKst": "2026-12-24 17:10 KST",
+  "version": "2026-12-27.27",
+  "generatedAtKst": "2026-12-24 20:53 KST",
   "repository": "modu-kr/dpick-assets",
   "branch": "main",
-  "baseCommitBeforeManifest": "afc0508fc84d5042ab03955b4b107c4cbe67e85b",
+  "baseCommitBeforeManifest": "6cc1eb749bff930a1042bac3de04baa64e8aca35",
   "cdnBasePinned": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@{commit_sha}/{path}",
   "cdnBaseMain": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/{path}",
   "rawBaseMain": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/{path}",
   "counts": {
-    "totalRemoteBlobsExcludingManifest": 834,
-    "dataInventoryItems": 99,
-    "dataJsonFiles": 98,
+    "totalRemoteBlobsExcludingManifest": 837,
+    "dataInventoryItems": 100,
+    "dataJsonFiles": 99,
     "dataOtherFiles": 1,
-    "assetInventoryItems": 734,
-    "assetMediaFiles": 733,
+    "assetInventoryItems": 736,
+    "assetMediaFiles": 735,
     "assetOtherFiles": 1,
     "note": "dataJsonFiles/assetMediaFiles는 실제 파일 수(JSON/WebP)이고, *InventoryItems는 README.md·.gitkeep을 포함한 인벤토리 항목 수다. dataInventory/assetInventorySummary는 data/manifest.json 자신을 제외한다."
   },
@@ -440,6 +440,12 @@
       "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/dpick-ranking100-review-template-20261221.json"
     },
     {
+      "path": "data/dpick-recommend-20261224.json",
+      "sizeBytes": 92936,
+      "gitBlobSha": "4236b05657ee6f5bd7413ba77b387a57112a0cd8",
+      "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/dpick-recommend-20261224.json"
+    },
+    {
       "path": "data/dpick-season-guides-2027.json",
       "sizeBytes": 51698,
       "gitBlobSha": "92ddd064b916871dfed85a683dc2ef4a2fc2d3e1",
@@ -615,8 +621,8 @@
     }
   ],
   "assetInventorySummary": {
-    "totalCount": 461,
-    "totalBytes": 43261764,
+    "totalCount": 463,
+    "totalBytes": 43434316,
     "paths": [
       "assets/2026-12-21/adpick2-01-1.webp",
       "assets/2026-12-21/adpick2-01-2.webp",
@@ -723,6 +729,8 @@
       "assets/2026-12-24/festival-3.webp",
       "assets/2026-12-24/lunch-tip-1.webp",
       "assets/2026-12-24/lunch-tip-2.webp",
+      "assets/2026-12-24/recommend-mat-1.webp",
+      "assets/2026-12-24/recommend-mat-2.webp",
       "assets/i18n/.gitkeep",
       "assets/img/dpick-adpick-20261220-01a.webp",
       "assets/img/dpick-adpick-20261220-01b.webp",
@@ -1080,7 +1088,7 @@
       "assets/playground/img/youtube/plant-1.webp",
       "assets/playground/img/youtube/plant-2.webp"
     ],
-    "totalAssetItems": 734,
-    "totalAssetBytes": 108438502
+    "totalAssetItems": 736,
+    "totalAssetBytes": 108611054
   }
 }
