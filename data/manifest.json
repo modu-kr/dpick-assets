@@ -1,20 +1,20 @@
 {
   "schema": "dpick-assets-manifest/v1",
-  "version": "2026-12-27.22",
-  "generatedAtKst": "2026-12-24 10:11 KST",
+  "version": "2026-12-27.23",
+  "generatedAtKst": "2026-12-24 12:54 KST",
   "repository": "modu-kr/dpick-assets",
   "branch": "main",
-  "baseCommitBeforeManifest": "325a7025fd00fb197aac4173b3429a03b73743f6",
+  "baseCommitBeforeManifest": "4c627381f19f4df6a69f17d0b3cf7cade68516d0",
   "cdnBasePinned": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@{commit_sha}/{path}",
   "cdnBaseMain": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/{path}",
   "rawBaseMain": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/{path}",
   "counts": {
-    "totalRemoteBlobsExcludingManifest": 771,
-    "dataInventoryItems": 95,
-    "dataJsonFiles": 94,
+    "totalRemoteBlobsExcludingManifest": 774,
+    "dataInventoryItems": 96,
+    "dataJsonFiles": 95,
     "dataOtherFiles": 1,
-    "assetInventoryItems": 675,
-    "assetMediaFiles": 674,
+    "assetInventoryItems": 677,
+    "assetMediaFiles": 676,
     "assetOtherFiles": 1,
     "note": "dataJsonFiles/assetMediaFiles는 실제 파일 수(JSON/WebP)이고, *InventoryItems는 README.md·.gitkeep을 포함한 인벤토리 항목 수다. dataInventory/assetInventorySummary는 data/manifest.json 자신을 제외한다."
   },
@@ -344,6 +344,12 @@
       "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/dpick-lunch-20261223.json"
     },
     {
+      "path": "data/dpick-lunch-20261224.json",
+      "sizeBytes": 81231,
+      "gitBlobSha": "04f4c22b660321fcbd138a9b0f2c375d7944964d",
+      "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/dpick-lunch-20261224.json"
+    },
+    {
       "path": "data/dpick-medical-guide-20261221.json",
       "sizeBytes": 93644,
       "gitBlobSha": "3b61ec86ca722cd1d19d838d765fc209abd614e8",
@@ -591,8 +597,8 @@
     }
   ],
   "assetInventorySummary": {
-    "totalCount": 450,
-    "totalBytes": 41801210,
+    "totalCount": 452,
+    "totalBytes": 41994304,
     "paths": [
       "assets/2026-12-21/adpick2-01-1.webp",
       "assets/2026-12-21/adpick2-01-2.webp",
@@ -688,6 +694,8 @@
       "assets/2026-12-23/dpick-travel-20261223-weekend-story-02-hanok-alley.webp",
       "assets/2026-12-23/dpick-travel-20261223-weekend-story-03-stay.webp",
       "assets/2026-12-23/lunch-tip-1.webp",
+      "assets/2026-12-24/lunch-tip-1.webp",
+      "assets/2026-12-24/lunch-tip-2.webp",
       "assets/i18n/.gitkeep",
       "assets/img/dpick-adpick-20261220-01a.webp",
       "assets/img/dpick-adpick-20261220-01b.webp",
@@ -1045,7 +1053,7 @@
       "assets/playground/img/youtube/plant-1.webp",
       "assets/playground/img/youtube/plant-2.webp"
     ],
-    "totalAssetItems": 675,
-    "totalAssetBytes": 92427594
+    "totalAssetItems": 677,
+    "totalAssetBytes": 92620688
   }
 }
