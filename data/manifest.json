@@ -1,20 +1,20 @@
 {
   "schema": "dpick-assets-manifest/v1",
-  "version": "2026-12-27.20",
-  "generatedAtKst": "2026-12-24 09:40 KST",
+  "version": "2026-12-27.21",
+  "generatedAtKst": "2026-12-24 09:58 KST",
   "repository": "modu-kr/dpick-assets",
   "branch": "main",
-  "baseCommitBeforeManifest": "cf8f3cda566c47e5ccf9f9e449cca0d84fcb2bac",
+  "baseCommitBeforeManifest": "d017a876e4aaa12424ed6bcfe60c0a1d8e28bcae",
   "cdnBasePinned": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@{commit_sha}/{path}",
   "cdnBaseMain": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/{path}",
   "rawBaseMain": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/{path}",
   "counts": {
-    "totalRemoteBlobsExcludingManifest": 617,
-    "dataInventoryItems": 91,
-    "dataJsonFiles": 90,
+    "totalRemoteBlobsExcludingManifest": 694,
+    "dataInventoryItems": 93,
+    "dataJsonFiles": 92,
     "dataOtherFiles": 1,
-    "assetInventoryItems": 525,
-    "assetMediaFiles": 524,
+    "assetInventoryItems": 600,
+    "assetMediaFiles": 599,
     "assetOtherFiles": 1,
     "note": "dataJsonFiles/assetMediaFiles는 실제 파일 수(JSON/WebP)이고, *InventoryItems는 README.md·.gitkeep을 포함한 인벤토리 항목 수다. dataInventory/assetInventorySummary는 data/manifest.json 자신을 제외한다."
   },
@@ -560,10 +560,22 @@
       "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/playground-hidden-batch1.json"
     },
     {
+      "path": "data/playground-hidden-batch2.json",
+      "sizeBytes": 68861,
+      "gitBlobSha": "166a3f46d546ca95894f863bddadd357fc5a8a3e",
+      "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/playground-hidden-batch2.json"
+    },
+    {
       "path": "data/playground-spot-batch1.json",
       "sizeBytes": 142359,
       "gitBlobSha": "7c2934ebf61227efe92686d9d856f1470b56b508",
       "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/playground-spot-batch1.json"
+    },
+    {
+      "path": "data/playground-spot-batch2.json",
+      "sizeBytes": 144552,
+      "gitBlobSha": "9efa6fe3bf5999e7800a09ee8cf858c7744f74dd",
+      "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/playground-spot-batch2.json"
     }
   ],
   "assetInventorySummary": {
@@ -1021,7 +1033,7 @@
       "assets/playground/img/youtube/plant-1.webp",
       "assets/playground/img/youtube/plant-2.webp"
     ],
-    "totalAssetItems": 525,
-    "totalAssetBytes": 58307044
+    "totalAssetItems": 600,
+    "totalAssetBytes": 75328278
   }
 }
