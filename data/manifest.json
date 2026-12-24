@@ -1,20 +1,20 @@
 {
   "schema": "dpick-assets-manifest/v1",
-  "version": "2026-12-27.29",
-  "generatedAtKst": "2026-12-24 20:58 KST",
+  "version": "2026-12-27.30",
+  "generatedAtKst": "2026-12-25 04:22 KST",
   "repository": "modu-kr/dpick-assets",
   "branch": "main",
-  "baseCommitBeforeManifest": "e6e4705a1ff63d6613ed6ba04c7954707c790690",
+  "baseCommitBeforeManifest": "52e6e9970943fed50c2e60aacca36d44de6ef3f7",
   "cdnBasePinned": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@{commit_sha}/{path}",
   "cdnBaseMain": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/{path}",
   "rawBaseMain": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/{path}",
   "counts": {
-    "totalRemoteBlobsExcludingManifest": 858,
+    "totalRemoteBlobsExcludingManifest": 859,
     "dataInventoryItems": 104,
     "dataJsonFiles": 103,
     "dataOtherFiles": 1,
-    "assetInventoryItems": 753,
-    "assetMediaFiles": 746,
+    "assetInventoryItems": 754,
+    "assetMediaFiles": 747,
     "assetOtherFiles": 7,
     "note": "dataJsonFiles/assetMediaFiles는 실제 파일 수(JSON/WebP)이고, *InventoryItems는 README.md·.gitkeep을 포함한 인벤토리 항목 수다. dataInventory/assetInventorySummary는 data/manifest.json 자신을 제외한다."
   },
@@ -645,8 +645,8 @@
     }
   ],
   "assetInventorySummary": {
-    "totalCount": 471,
-    "totalBytes": 43936382,
+    "totalCount": 472,
+    "totalBytes": 44128346,
     "paths": [
       "assets/2026-12-21/adpick2-01-1.webp",
       "assets/2026-12-21/adpick2-01-2.webp",
@@ -1092,6 +1092,7 @@
       "assets/playground/img/hiddenscenes/hscene-03.webp",
       "assets/playground/img/hiddenscenes/hscene-04.webp",
       "assets/playground/img/hiddenscenes/hscene-05.webp",
+      "assets/playground/img/hiddenscenes/hstart-fairy-bg.webp",
       "assets/playground/img/personality/q01.webp",
       "assets/playground/img/personality/q02.webp",
       "assets/playground/img/personality/q03.webp",
@@ -1120,7 +1121,7 @@
       "assets/playground/img/youtube/plant-1.webp",
       "assets/playground/img/youtube/plant-2.webp"
     ],
-    "totalAssetItems": 753,
-    "totalAssetBytes": 111062164
+    "totalAssetItems": 754,
+    "totalAssetBytes": 111254128
   }
 }
