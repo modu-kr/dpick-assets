@@ -1,20 +1,20 @@
 {
   "schema": "dpick-assets-manifest/v1",
-  "version": "2026-12-27.23",
-  "generatedAtKst": "2026-12-24 12:54 KST",
+  "version": "2026-12-27.24",
+  "generatedAtKst": "2026-12-24 13:39 KST",
   "repository": "modu-kr/dpick-assets",
   "branch": "main",
-  "baseCommitBeforeManifest": "4c627381f19f4df6a69f17d0b3cf7cade68516d0",
+  "baseCommitBeforeManifest": "cc81d5378e76a5ce2f4b1d5b01b5f317fb84a798",
   "cdnBasePinned": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@{commit_sha}/{path}",
   "cdnBaseMain": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/{path}",
   "rawBaseMain": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/{path}",
   "counts": {
-    "totalRemoteBlobsExcludingManifest": 774,
-    "dataInventoryItems": 96,
-    "dataJsonFiles": 95,
+    "totalRemoteBlobsExcludingManifest": 823,
+    "dataInventoryItems": 97,
+    "dataJsonFiles": 96,
     "dataOtherFiles": 1,
-    "assetInventoryItems": 677,
-    "assetMediaFiles": 676,
+    "assetInventoryItems": 725,
+    "assetMediaFiles": 724,
     "assetOtherFiles": 1,
     "note": "dataJsonFiles/assetMediaFiles는 실제 파일 수(JSON/WebP)이고, *InventoryItems는 README.md·.gitkeep을 포함한 인벤토리 항목 수다. dataInventory/assetInventorySummary는 data/manifest.json 자신을 제외한다."
   },
@@ -578,6 +578,12 @@
       "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/playground-hidden-batch3.json"
     },
     {
+      "path": "data/playground-nukki-scenes-7-12.json",
+      "sizeBytes": 16911,
+      "gitBlobSha": "3da1539bb87d8e5350f6ab48218b088abf5dd39c",
+      "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/playground-nukki-scenes-7-12.json"
+    },
+    {
       "path": "data/playground-spot-batch1.json",
       "sizeBytes": 142359,
       "gitBlobSha": "7c2934ebf61227efe92686d9d856f1470b56b508",
@@ -1053,7 +1059,7 @@
       "assets/playground/img/youtube/plant-1.webp",
       "assets/playground/img/youtube/plant-2.webp"
     ],
-    "totalAssetItems": 677,
-    "totalAssetBytes": 92620688
+    "totalAssetItems": 725,
+    "totalAssetBytes": 107171042
   }
 }
