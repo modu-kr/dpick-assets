@@ -1,21 +1,21 @@
 {
   "schema": "dpick-assets-manifest/v1",
-  "version": "2026-12-27.28",
-  "generatedAtKst": "2026-12-24 20:57 KST",
+  "version": "2026-12-27.29",
+  "generatedAtKst": "2026-12-24 20:58 KST",
   "repository": "modu-kr/dpick-assets",
   "branch": "main",
-  "baseCommitBeforeManifest": "00862cd193980d8c08e8a691e48cbda5eca10ea4",
+  "baseCommitBeforeManifest": "e6e4705a1ff63d6613ed6ba04c7954707c790690",
   "cdnBasePinned": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@{commit_sha}/{path}",
   "cdnBaseMain": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/{path}",
   "rawBaseMain": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/{path}",
   "counts": {
-    "totalRemoteBlobsExcludingManifest": 840,
-    "dataInventoryItems": 101,
-    "dataJsonFiles": 100,
+    "totalRemoteBlobsExcludingManifest": 858,
+    "dataInventoryItems": 104,
+    "dataJsonFiles": 103,
     "dataOtherFiles": 1,
-    "assetInventoryItems": 738,
-    "assetMediaFiles": 737,
-    "assetOtherFiles": 1,
+    "assetInventoryItems": 753,
+    "assetMediaFiles": 746,
+    "assetOtherFiles": 7,
     "note": "dataJsonFiles/assetMediaFiles는 실제 파일 수(JSON/WebP)이고, *InventoryItems는 README.md·.gitkeep을 포함한 인벤토리 항목 수다. dataInventory/assetInventorySummary는 data/manifest.json 자신을 제외한다."
   },
   "dataInventory": [
@@ -428,6 +428,12 @@
       "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/dpick-morning-20261227.json"
     },
     {
+      "path": "data/dpick-pickle-invite-pack-20261224.json",
+      "sizeBytes": 94782,
+      "gitBlobSha": "6c8c04cc117b85ceb15478d59a54deda98a99093",
+      "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/dpick-pickle-invite-pack-20261224.json"
+    },
+    {
       "path": "data/dpick-pickle-seo-20261224.json",
       "sizeBytes": 102767,
       "gitBlobSha": "05d2815ee63f730ba0208bdc28017397a3ee4457",
@@ -624,11 +630,23 @@
       "sizeBytes": 139356,
       "gitBlobSha": "f28446cca65ec970d82792d6b9a575d8915fa86f",
       "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/playground-spot-batch3.json"
+    },
+    {
+      "path": "data/playground-spot-p1-fix-batch1.json",
+      "sizeBytes": 57251,
+      "gitBlobSha": "95cf2a32455bfaa34aede559bc416b6e90f4adbc",
+      "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/playground-spot-p1-fix-batch1.json"
+    },
+    {
+      "path": "data/playground-spot-p1-fix-batch2.json",
+      "sizeBytes": 184879,
+      "gitBlobSha": "00632980bf3a7694cf203c7c3c8a348987bc3a6b",
+      "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/playground-spot-p1-fix-batch2.json"
     }
   ],
   "assetInventorySummary": {
-    "totalCount": 465,
-    "totalBytes": 43543038,
+    "totalCount": 471,
+    "totalBytes": 43936382,
     "paths": [
       "assets/2026-12-21/adpick2-01-1.webp",
       "assets/2026-12-21/adpick2-01-2.webp",
@@ -727,6 +745,10 @@
       "assets/2026-12-24/dpick-original-20261224-muse-code-01-desk-laptop.webp",
       "assets/2026-12-24/dpick-original-20261224-muse-code-02-hourglass-card.webp",
       "assets/2026-12-24/dpick-original-20261224-muse-code-03-cafe-evening.webp",
+      "assets/2026-12-24/dpick-original-20261224-pickle-invite-start-01-kitchen-counter.webp",
+      "assets/2026-12-24/dpick-original-20261224-pickle-invite-start-02-entryway-parcel.webp",
+      "assets/2026-12-24/dpick-original-20261224-pickle-solo-work-01-home-office-desk.webp",
+      "assets/2026-12-24/dpick-original-20261224-pickle-solo-work-02-evening-office-window.webp",
       "assets/2026-12-24/dpick-original-20261224-pickle-start-01-morning-table.webp",
       "assets/2026-12-24/dpick-original-20261224-pickle-start-02-sofa-tea.webp",
       "assets/2026-12-24/dpick-original-20261224-pickle-start-03-hourglass.webp",
@@ -737,6 +759,8 @@
       "assets/2026-12-24/lunch-tip-2.webp",
       "assets/2026-12-24/recommend-mat-1.webp",
       "assets/2026-12-24/recommend-mat-2.webp",
+      "assets/2027-01-05/dpick-gov-20270105-12a.webp",
+      "assets/2027-01-05/dpick-gov-20270105-12b.webp",
       "assets/2027-01-06/dpick-gov-20270106-13a.webp",
       "assets/2027-01-06/dpick-gov-20270106-13b.webp",
       "assets/i18n/.gitkeep",
@@ -1096,7 +1120,7 @@
       "assets/playground/img/youtube/plant-1.webp",
       "assets/playground/img/youtube/plant-2.webp"
     ],
-    "totalAssetItems": 738,
-    "totalAssetBytes": 108719776
+    "totalAssetItems": 753,
+    "totalAssetBytes": 111062164
   }
 }

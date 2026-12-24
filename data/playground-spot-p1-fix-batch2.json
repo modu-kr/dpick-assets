@@ -1,0 +1,7205 @@
+{
+  "schema": "dpick-playground-spot-p1-fix/v1",
+  "generatedAtKst": "2026-12-24 20:58 KST",
+  "imagesCommitSha": "e6e4705a1ff63d6613ed6ba04c7954707c790690",
+  "count": 30,
+  "sets": [
+    "spot-12",
+    "spot-75",
+    "spot-14",
+    "spot-70",
+    "spot-29",
+    "spot-54",
+    "spot-18",
+    "spot-82",
+    "spot-25",
+    "spot-74",
+    "spot-45",
+    "spot-52",
+    "spot-55",
+    "spot-30",
+    "spot-84",
+    "spot-95",
+    "spot-47",
+    "spot-13",
+    "spot-64",
+    "spot-88",
+    "spot-65",
+    "spot-49",
+    "spot-34",
+    "spot-22",
+    "spot-10",
+    "spot-41",
+    "spot-69",
+    "spot-97",
+    "spot-86",
+    "spot-98"
+  ],
+  "pairs": [
+    {
+      "id": "spot-12",
+      "title": "저녁 노을 지는 루프탑 캠핑 테라스",
+      "scene": "노을 지는 도시가 보이는 루프탑 캠핑 테라스. 돔 텐트와 캠핑 의자, 화로, 쿨러박스가 놓여 있다.",
+      "difficulty": "medium",
+      "difficultyScore": 9,
+      "width": 1152,
+      "height": 864,
+      "aspect": "4:3",
+      "imageA": "spot/spot-12-A.png",
+      "imageB": "/assets/playground/img/spot/spot-12-B.webp",
+      "imageA_webp": "spot/spot-12-A.webp",
+      "imageB_webp": "spot/spot-12-B.webp",
+      "diffCount": 5,
+      "diffs": [
+        {
+          "id": 1,
+          "key": "greenchair",
+          "label": "캠핑 의자 색 (왼쪽)",
+          "description": "빨간 캠핑 의자가 초록색 의자로 바뀌었어요.",
+          "x": 0.352,
+          "y": 0.625,
+          "r": 0.051,
+          "bbox": [
+            0.301,
+            0.563,
+            0.421,
+            0.686
+          ],
+          "hotspots": [
+            {
+              "x": 0.352,
+              "y": 0.625,
+              "r": 0.051
+            },
+            {
+              "x": 0.37,
+              "y": 0.625,
+              "r": 0.051
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "key": "purplechair",
+          "label": "캠핑 의자 색 (오른쪽)",
+          "description": "파란 캠핑 의자가 보라색 의자로 바뀌었어요.",
+          "x": 0.667,
+          "y": 0.627,
+          "r": 0.051,
+          "bbox": [
+            0.616,
+            0.566,
+            0.736,
+            0.689
+          ],
+          "hotspots": [
+            {
+              "x": 0.667,
+              "y": 0.627,
+              "r": 0.051
+            },
+            {
+              "x": 0.685,
+              "y": 0.627,
+              "r": 0.051
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "key": "cooler",
+          "label": "쿨러박스 색",
+          "description": "청록색 쿨러박스가 분홍색 쿨러박스로 바뀌었어요.",
+          "x": 0.65,
+          "y": 0.874,
+          "r": 0.052,
+          "bbox": [
+            0.598,
+            0.811,
+            0.707,
+            0.936
+          ],
+          "hotspots": [
+            {
+              "x": 0.65,
+              "y": 0.874,
+              "r": 0.052
+            },
+            {
+              "x": 0.655,
+              "y": 0.874,
+              "r": 0.052
+            }
+          ]
+        },
+        {
+          "id": 4,
+          "key": "cookies",
+          "label": "테이블 간식",
+          "description": "접시 위 프레첼이 초코칩 쿠키로 바뀌었어요.",
+          "x": 0.543,
+          "y": 0.726,
+          "r": 0.032,
+          "bbox": [
+            0.52,
+            0.71,
+            0.566,
+            0.741
+          ],
+          "hotspots": [
+            {
+              "x": 0.543,
+              "y": 0.726,
+              "r": 0.032
+            }
+          ]
+        },
+        {
+          "id": 5,
+          "key": "flowers_gone",
+          "label": "화단 꽃 사라짐",
+          "description": "화단 상자에 가득하던 꽃들이 사라지고 초록 잎만 남았어요.",
+          "x": 0.9284,
+          "y": 0.5967,
+          "r": 0.038,
+          "bbox": [
+            0.8429,
+            0.5532,
+            0.9965,
+            0.6458
+          ],
+          "hotspots": [
+            {
+              "x": 0.9284,
+              "y": 0.5967,
+              "r": 0.038
+            },
+            {
+              "x": 0.8764,
+              "y": 0.5997,
+              "r": 0.038
+            },
+            {
+              "x": 0.9564,
+              "y": 0.6027,
+              "r": 0.038
+            }
+          ]
+        }
+      ],
+      "verification": {
+        "threshold": 26,
+        "changedRatioThreshold26": 0.03437,
+        "outsideROIChangedRatio": 0.001673,
+        "semanticClusterCount": 5,
+        "pixelFragmentCount": 5,
+        "strayPixelsOutsideROI": 1665,
+        "diffPixelsInBBox": [
+          9020,
+          6928,
+          10936,
+          799,
+          4861
+        ],
+        "method": "PNG 픽셀 차이(임계값 26/255) 분석 + A/B 육안 대조 (P1 색변경 1건을 완전 삭제로 재제작)",
+        "verifiedAt": "2026-12-24",
+        "quality": 84,
+        "changedRatioThreshold26WebP": 0.034853,
+        "outsideROIChangedRatioWebP": 0.001812,
+        "diffPixelsInBBoxWebP": [
+          9049,
+          7096,
+          11022,
+          815,
+          4904
+        ],
+        "sizeKB_A": 295,
+        "sizeKB_B": 177
+      },
+      "outsideROIChangedRatio": 0.001673,
+      "outsideROIChangedRatioWebP": 0.001812,
+      "cdnImageB": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@e6e4705a1ff63d6613ed6ba04c7954707c790690/assets/playground/img/spot/spot-12-B.webp"
+    },
+    {
+      "id": "spot-75",
+      "title": "봄날 유채꽃밭과 바람개비 언덕",
+      "scene": "파란 하늘 아래 노란 유채꽃이 만발한 봄날 언덕. 나무 울타리를 따라 빨강·파랑·보라·초록·주황 바람개비들이 꽂혀 있고, 큰 나무 아래에는 나무 벤치가 있다. 오른쪽 잔디에는 빨간 체크 돗자리와 피크닉 바구니가 놓여 있고, 멀리 풍차와 시냇물, 나비들이 보인다.",
+      "width": 1152,
+      "height": 864,
+      "aspect": "4:3",
+      "imageA": "spot/spot-75-A.png",
+      "imageB": "/assets/playground/img/spot/spot-75-B.webp",
+      "imageA_webp": "spot/spot-75-A.webp",
+      "imageB_webp": "spot/spot-75-B.webp",
+      "diffCount": 5,
+      "diffs": [
+        {
+          "id": 1,
+          "key": "windmill_gone",
+          "label": "풍차 사라짐",
+          "description": "언덕 위에 서 있던 풍차가 통째로 사라지고 하늘과 초록 언덕만 남았어요.",
+          "x": 0.1821,
+          "y": 0.3908,
+          "r": 0.048,
+          "bbox": [
+            0.1406,
+            0.2963,
+            0.2274,
+            0.4641
+          ],
+          "hotspots": [
+            {
+              "x": 0.1821,
+              "y": 0.3908,
+              "r": 0.048
+            },
+            {
+              "x": 0.1861,
+              "y": 0.3458,
+              "r": 0.048
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "key": "bench_color",
+          "label": "나무 벤치 색",
+          "description": "큰 나무 아래 나무 벤치가 보라색으로 바뀌었어요.",
+          "x": 0.713,
+          "y": 0.343,
+          "r": 0.035,
+          "bbox": [
+            0.6502,
+            0.3218,
+            0.7752,
+            0.4074
+          ],
+          "hotspots": [
+            {
+              "x": 0.713,
+              "y": 0.343,
+              "r": 0.035
+            },
+            {
+              "x": 0.713,
+              "y": 0.386,
+              "r": 0.035
+            },
+            {
+              "x": 0.754,
+              "y": 0.343,
+              "r": 0.035
+            },
+            {
+              "x": 0.754,
+              "y": 0.386,
+              "r": 0.035
+            },
+            {
+              "x": 0.671,
+              "y": 0.343,
+              "r": 0.035
+            },
+            {
+              "x": 0.671,
+              "y": 0.386,
+              "r": 0.035
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "key": "pinwheel_color",
+          "label": "바람개비 색",
+          "description": "가운데 앞쪽 보라색 바람개비가 빨간색으로 바뀌었어요.",
+          "x": 0.402,
+          "y": 0.586,
+          "r": 0.032,
+          "bbox": [
+            0.3637,
+            0.5671,
+            0.4141,
+            0.6424
+          ],
+          "hotspots": [
+            {
+              "x": 0.402,
+              "y": 0.586,
+              "r": 0.032
+            },
+            {
+              "x": 0.402,
+              "y": 0.624,
+              "r": 0.032
+            },
+            {
+              "x": 0.376,
+              "y": 0.586,
+              "r": 0.032
+            },
+            {
+              "x": 0.376,
+              "y": 0.624,
+              "r": 0.032
+            }
+          ]
+        },
+        {
+          "id": 4,
+          "key": "basket_color",
+          "label": "소풍 바구니 색",
+          "description": "돗자리 위 피크닉 바구니가 갈색에서 초록색으로 바뀌었어요.",
+          "x": 0.886,
+          "y": 0.477,
+          "r": 0.026,
+          "bbox": [
+            0.8203,
+            0.4502,
+            0.908,
+            0.5556
+          ],
+          "hotspots": [
+            {
+              "x": 0.886,
+              "y": 0.477,
+              "r": 0.026
+            },
+            {
+              "x": 0.842,
+              "y": 0.477,
+              "r": 0.026
+            }
+          ]
+        },
+        {
+          "id": 5,
+          "key": "blanket_color",
+          "label": "피크닉 돗자리 색",
+          "description": "빨간 체크 돗자리가 파란 체크 돗자리로 바뀌었어요.",
+          "x": 0.838,
+          "y": 0.572,
+          "r": 0.027,
+          "bbox": [
+            0.717,
+            0.485,
+            0.9583,
+            0.6007
+          ],
+          "hotspots": [
+            {
+              "x": 0.838,
+              "y": 0.572,
+              "r": 0.027
+            },
+            {
+              "x": 0.789,
+              "y": 0.572,
+              "r": 0.027
+            },
+            {
+              "x": 0.886,
+              "y": 0.572,
+              "r": 0.027
+            },
+            {
+              "x": 0.741,
+              "y": 0.572,
+              "r": 0.027
+            },
+            {
+              "x": 0.934,
+              "y": 0.572,
+              "r": 0.027
+            },
+            {
+              "x": 0.789,
+              "y": 0.514,
+              "r": 0.027
+            },
+            {
+              "x": 0.741,
+              "y": 0.514,
+              "r": 0.027
+            }
+          ]
+        }
+      ],
+      "difficulty": "medium",
+      "outsideROIChangedRatio": 0.000146,
+      "verification": {
+        "threshold": 26,
+        "changedRatioThreshold26": 0.026558,
+        "outsideROIChangedRatio": 0.000146,
+        "semanticClusterCount": 5,
+        "pixelFragmentCount": 5,
+        "strayPixelsOutsideROI": 145,
+        "diffPixelsInBBox": [
+          6355,
+          4698,
+          2228,
+          5851,
+          12452
+        ],
+        "method": "PNG 픽셀 차이(임계값 26/255) 분석 + A/B 육안 대조 (P1 색변경 1건을 완전 삭제로 재제작)",
+        "verifiedAt": "2026-12-24",
+        "quality": 84,
+        "changedRatioThreshold26WebP": 0.026936,
+        "outsideROIChangedRatioWebP": 0.000475,
+        "diffPixelsInBBoxWebP": [
+          6361,
+          4644,
+          2247,
+          5876,
+          12522
+        ],
+        "sizeKB_A": 245,
+        "sizeKB_B": 251
+      },
+      "tier": "batch2",
+      "outsideROIChangedRatioWebP": 0.000475,
+      "cdnImageB": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@e6e4705a1ff63d6613ed6ba04c7954707c790690/assets/playground/img/spot/spot-75-B.webp"
+    },
+    {
+      "id": "spot-14",
+      "title": "장난감과 블록 가득한 아이 놀이방",
+      "scene": "블록 성과 기차, 곰 인형과 로봇, 놀이 텐트가 있는 알록달록한 아이 놀이방.",
+      "difficulty": "medium",
+      "difficultyScore": 11,
+      "width": 1152,
+      "height": 864,
+      "aspect": "4:3",
+      "imageA": "spot/spot-14-A.png",
+      "imageB": "/assets/playground/img/spot/spot-14-B.webp",
+      "imageA_webp": "spot/spot-14-A.webp",
+      "imageB_webp": "spot/spot-14-B.webp",
+      "diffCount": 5,
+      "diffs": [
+        {
+          "id": 1,
+          "key": "tent",
+          "label": "놀이 텐트 색",
+          "description": "청록색 놀이 텐트가 분홍색 텐트로 바뀌었어요.",
+          "x": 0.829,
+          "y": 0.435,
+          "r": 0.075,
+          "bbox": [
+            0.684,
+            0.335,
+            0.973,
+            0.734
+          ],
+          "hotspots": [
+            {
+              "x": 0.829,
+              "y": 0.435,
+              "r": 0.075
+            },
+            {
+              "x": 0.829,
+              "y": 0.535,
+              "r": 0.075
+            },
+            {
+              "x": 0.829,
+              "y": 0.634,
+              "r": 0.075
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "key": "balloon",
+          "label": "풍선 색",
+          "description": "왼쪽의 노란 풍선이 보라색 풍선으로 바뀌었어요.",
+          "x": 0.204,
+          "y": 0.168,
+          "r": 0.036,
+          "bbox": [
+            0.171,
+            0.12,
+            0.236,
+            0.232
+          ],
+          "hotspots": [
+            {
+              "x": 0.204,
+              "y": 0.168,
+              "r": 0.036
+            },
+            {
+              "x": 0.204,
+              "y": 0.184,
+              "r": 0.036
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "key": "ball",
+          "label": "공 무늬",
+          "description": "빨강·노랑 줄무늬 공이 파랑·흰색 줄무늬 공으로 바뀌었어요.",
+          "x": 0.651,
+          "y": 0.76,
+          "r": 0.038,
+          "bbox": [
+            0.613,
+            0.714,
+            0.702,
+            0.807
+          ],
+          "hotspots": [
+            {
+              "x": 0.651,
+              "y": 0.76,
+              "r": 0.038
+            },
+            {
+              "x": 0.664,
+              "y": 0.76,
+              "r": 0.038
+            }
+          ]
+        },
+        {
+          "id": 4,
+          "key": "teddy",
+          "label": "곰 인형 색",
+          "description": "선반 위 갈색 곰 인형이 분홍 곰 인형으로 바뀌었어요.",
+          "x": 0.279,
+          "y": 0.347,
+          "r": 0.035,
+          "bbox": [
+            0.247,
+            0.3,
+            0.311,
+            0.41
+          ],
+          "hotspots": [
+            {
+              "x": 0.279,
+              "y": 0.347,
+              "r": 0.035
+            },
+            {
+              "x": 0.279,
+              "y": 0.363,
+              "r": 0.035
+            }
+          ]
+        },
+        {
+          "id": 5,
+          "key": "robot_gone",
+          "label": "로봇 장난감 사라짐",
+          "description": "선반 위에 서 있던 로봇 장난감이 사라지고 빈 선반과 벽만 남았어요.",
+          "x": 0.3477,
+          "y": 0.3979,
+          "r": 0.036,
+          "bbox": [
+            0.3142,
+            0.2824,
+            0.3802,
+            0.419
+          ],
+          "hotspots": [
+            {
+              "x": 0.3477,
+              "y": 0.3979,
+              "r": 0.036
+            },
+            {
+              "x": 0.3517,
+              "y": 0.3289,
+              "r": 0.036
+            }
+          ]
+        }
+      ],
+      "verification": {
+        "threshold": 26,
+        "changedRatioThreshold26": 0.088437,
+        "outsideROIChangedRatio": 0.003624,
+        "semanticClusterCount": 5,
+        "pixelFragmentCount": 5,
+        "strayPixelsOutsideROI": 3607,
+        "diffPixelsInBBox": [
+          61882,
+          6088,
+          5824,
+          5484,
+          5348
+        ],
+        "method": "PNG 픽셀 차이(임계값 26/255) 분석 + A/B 육안 대조 (P1 색변경 1건을 완전 삭제로 재제작)",
+        "verifiedAt": "2026-12-24",
+        "quality": 84,
+        "changedRatioThreshold26WebP": 0.088557,
+        "outsideROIChangedRatioWebP": 0.003669,
+        "diffPixelsInBBoxWebP": [
+          61884,
+          6140,
+          5877,
+          5445,
+          5366
+        ],
+        "sizeKB_A": 235,
+        "sizeKB_B": 146
+      },
+      "outsideROIChangedRatio": 0.003624,
+      "outsideROIChangedRatioWebP": 0.003669,
+      "cdnImageB": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@e6e4705a1ff63d6613ed6ba04c7954707c790690/assets/playground/img/spot/spot-14-B.webp"
+    },
+    {
+      "id": "spot-70",
+      "title": "야외 조각 정원 분수대 앞 벤치",
+      "scene": "햇살 좋은 공원의 야외 조각 정원. 가운데 큰 석조 분수대에서 물이 쏟아지고, 주변 화단과 다듬은 둥근 울타리 너머로 흰 대리석 조각상들이 페데스탈 위에 서 있다. 분수대 앞에는 나무 벤치가 놓여 있고, 오른쪽에는 꽃이 넘치는 돌 화분, 왼쪽 아래에는 작은 돌 새 목욕대가 있다.",
+      "width": 1152,
+      "height": 864,
+      "aspect": "4:3",
+      "imageA": "spot/spot-70-A.png",
+      "imageB": "/assets/playground/img/spot/spot-70-B.webp",
+      "imageA_webp": "spot/spot-70-A.webp",
+      "imageB_webp": "spot/spot-70-B.webp",
+      "diffCount": 5,
+      "diffs": [
+        {
+          "id": 1,
+          "key": "bench_color",
+          "label": "분수대 앞 벤치 색",
+          "description": "분수대 앞 나무 벤치가 빨간색으로 바뀌었어요.",
+          "x": 0.63,
+          "y": 0.685,
+          "r": 0.07,
+          "bbox": [
+            0.5156,
+            0.6424,
+            0.7439,
+            0.8113
+          ],
+          "hotspots": [
+            {
+              "x": 0.63,
+              "y": 0.685,
+              "r": 0.07
+            },
+            {
+              "x": 0.63,
+              "y": 0.769,
+              "r": 0.07
+            },
+            {
+              "x": 0.706,
+              "y": 0.685,
+              "r": 0.07
+            },
+            {
+              "x": 0.706,
+              "y": 0.769,
+              "r": 0.07
+            },
+            {
+              "x": 0.554,
+              "y": 0.685,
+              "r": 0.07
+            },
+            {
+              "x": 0.554,
+              "y": 0.769,
+              "r": 0.07
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "key": "fountain_water_color",
+          "label": "분수 물 색",
+          "description": "분수 대야의 물이 하늘색에서 분홍색으로 바뀌었어요.",
+          "x": 0.501,
+          "y": 0.626,
+          "r": 0.032,
+          "bbox": [
+            0.3168,
+            0.5799,
+            0.6849,
+            0.6412
+          ],
+          "hotspots": [
+            {
+              "x": 0.501,
+              "y": 0.626,
+              "r": 0.032
+            },
+            {
+              "x": 0.501,
+              "y": 0.595,
+              "r": 0.032
+            },
+            {
+              "x": 0.427,
+              "y": 0.626,
+              "r": 0.032
+            },
+            {
+              "x": 0.427,
+              "y": 0.595,
+              "r": 0.032
+            },
+            {
+              "x": 0.574,
+              "y": 0.626,
+              "r": 0.032
+            },
+            {
+              "x": 0.574,
+              "y": 0.595,
+              "r": 0.032
+            },
+            {
+              "x": 0.354,
+              "y": 0.626,
+              "r": 0.032
+            },
+            {
+              "x": 0.354,
+              "y": 0.595,
+              "r": 0.032
+            },
+            {
+              "x": 0.648,
+              "y": 0.626,
+              "r": 0.032
+            },
+            {
+              "x": 0.648,
+              "y": 0.595,
+              "r": 0.032
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "key": "statue_color",
+          "label": "조각상 색",
+          "description": "왼쪽 앞 흰 대리석 조각상이 청록색으로 바뀌었어요.",
+          "x": 0.076,
+          "y": 0.477,
+          "r": 0.038,
+          "bbox": [
+            0.059,
+            0.3484,
+            0.1285,
+            0.6053
+          ],
+          "hotspots": [
+            {
+              "x": 0.076,
+              "y": 0.477,
+              "r": 0.038
+            },
+            {
+              "x": 0.111,
+              "y": 0.477,
+              "r": 0.038
+            },
+            {
+              "x": 0.076,
+              "y": 0.528,
+              "r": 0.038
+            },
+            {
+              "x": 0.111,
+              "y": 0.528,
+              "r": 0.038
+            },
+            {
+              "x": 0.076,
+              "y": 0.425,
+              "r": 0.038
+            },
+            {
+              "x": 0.111,
+              "y": 0.425,
+              "r": 0.038
+            },
+            {
+              "x": 0.076,
+              "y": 0.58,
+              "r": 0.038
+            },
+            {
+              "x": 0.111,
+              "y": 0.58,
+              "r": 0.038
+            },
+            {
+              "x": 0.076,
+              "y": 0.374,
+              "r": 0.038
+            },
+            {
+              "x": 0.111,
+              "y": 0.374,
+              "r": 0.038
+            }
+          ]
+        },
+        {
+          "id": 4,
+          "key": "urn_flowers_gone",
+          "label": "돌 화분 꽃 사라짐",
+          "description": "오른쪽 돌 화분에 핀 꽃들이 모두 사라지고 초록 잎과 덩굴만 남았어요.",
+          "x": 0.8691,
+          "y": 0.6018,
+          "r": 0.044,
+          "bbox": [
+            0.8316,
+            0.5463,
+            0.9609,
+            0.6528
+          ],
+          "hotspots": [
+            {
+              "x": 0.8691,
+              "y": 0.6018,
+              "r": 0.044
+            },
+            {
+              "x": 0.9211,
+              "y": 0.5988,
+              "r": 0.044
+            }
+          ]
+        },
+        {
+          "id": 5,
+          "key": "birdbath_color",
+          "label": "새 목욕대 색",
+          "description": "왼쪽 아래 작은 돌 새 목욕대가 노란색으로 바뀌었어요.",
+          "x": 0.148,
+          "y": 0.727,
+          "r": 0.054,
+          "bbox": [
+            0.1241,
+            0.6887,
+            0.2214,
+            0.8438
+          ],
+          "hotspots": [
+            {
+              "x": 0.148,
+              "y": 0.727,
+              "r": 0.054
+            },
+            {
+              "x": 0.197,
+              "y": 0.727,
+              "r": 0.054
+            },
+            {
+              "x": 0.148,
+              "y": 0.805,
+              "r": 0.054
+            },
+            {
+              "x": 0.197,
+              "y": 0.805,
+              "r": 0.054
+            }
+          ]
+        }
+      ],
+      "difficulty": "easy",
+      "outsideROIChangedRatio": 0.000275,
+      "verification": {
+        "threshold": 26,
+        "changedRatioThreshold26": 0.045143,
+        "outsideROIChangedRatio": 0.000275,
+        "semanticClusterCount": 5,
+        "pixelFragmentCount": 5,
+        "strayPixelsOutsideROI": 274,
+        "diffPixelsInBBox": [
+          17205,
+          10812,
+          11190,
+          1796,
+          3655
+        ],
+        "method": "PNG 픽셀 차이(임계값 26/255) 분석 + A/B 육안 대조 (P1 색변경 1건을 완전 삭제로 재제작)",
+        "verifiedAt": "2026-12-24",
+        "quality": 84,
+        "changedRatioThreshold26WebP": 0.045474,
+        "outsideROIChangedRatioWebP": 0.000334,
+        "diffPixelsInBBoxWebP": [
+          17415,
+          10836,
+          11214,
+          1841,
+          3624
+        ],
+        "sizeKB_A": 293,
+        "sizeKB_B": 303
+      },
+      "tier": "batch2",
+      "outsideROIChangedRatioWebP": 0.000334,
+      "cdnImageB": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@e6e4705a1ff63d6613ed6ba04c7954707c790690/assets/playground/img/spot/spot-70-B.webp"
+    },
+    {
+      "id": "spot-29",
+      "title": "식물원 유리 돔 분수대",
+      "scene": "빅토리아풍 유리 돔 식물원. 가운데 둥근 분수대를 중심으로 바나나 나무와 야자수, 걸이 화분, 돌 벤치가 햇살을 받는다.",
+      "difficulty": "medium",
+      "width": 1152,
+      "height": 864,
+      "aspect": "4:3",
+      "imageA": "spot/spot-29-A.png",
+      "imageB": "/assets/playground/img/spot/spot-29-B.webp",
+      "imageA_webp": "spot/spot-29-A.webp",
+      "imageB_webp": "spot/spot-29-B.webp",
+      "diffCount": 5,
+      "outsideROIChangedRatio": 0.000109,
+      "verification": {
+        "threshold": 26,
+        "changedRatioThreshold26": 0.030431,
+        "outsideROIChangedRatio": 0.000109,
+        "semanticClusterCount": 5,
+        "pixelFragmentCount": 9,
+        "strayPixelsOutsideROI": 108,
+        "diffPixelsInBBox": [
+          14976,
+          4605,
+          1647,
+          1393,
+          7560
+        ],
+        "method": "PNG 픽셀 차이(임계값 26/255) 분석 + A/B 육안 대조 (P1 색변경 1건을 완전 삭제로 재제작)",
+        "verifiedAt": "2026-12-24",
+        "quality": 84,
+        "changedRatioThreshold26WebP": 0.030526,
+        "outsideROIChangedRatioWebP": 0.000237,
+        "diffPixelsInBBoxWebP": [
+          14992,
+          4517,
+          1676,
+          1359,
+          7603
+        ],
+        "sizeKB_A": 335,
+        "sizeKB_B": 345
+      },
+      "diffs": [
+        {
+          "id": 1,
+          "key": "bench_material",
+          "label": "벤치 재질",
+          "description": "오른쪽 돌 벤치가 짙은 갈색 나무 벤치로 바뀌었어요.",
+          "x": 0.859,
+          "y": 0.621,
+          "r": 0.073,
+          "bbox": [
+            0.739,
+            0.576,
+            0.898,
+            0.753
+          ],
+          "hotspots": [
+            {
+              "x": 0.859,
+              "y": 0.621,
+              "r": 0.073
+            },
+            {
+              "x": 0.779,
+              "y": 0.621,
+              "r": 0.073
+            },
+            {
+              "x": 0.859,
+              "y": 0.709,
+              "r": 0.073
+            },
+            {
+              "x": 0.779,
+              "y": 0.709,
+              "r": 0.073
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "key": "banana_plant_color",
+          "label": "바나나 잎 색",
+          "description": "왼쪽 가운데 큰 바나나 잎 식물이 초록색에서 황금색으로 바뀌었어요.",
+          "x": 0.362,
+          "y": 0.407,
+          "r": 0.072,
+          "bbox": [
+            0.25,
+            0.363,
+            0.399,
+            0.538
+          ],
+          "hotspots": [
+            {
+              "x": 0.362,
+              "y": 0.407,
+              "r": 0.072
+            },
+            {
+              "x": 0.287,
+              "y": 0.407,
+              "r": 0.072
+            },
+            {
+              "x": 0.362,
+              "y": 0.495,
+              "r": 0.072
+            },
+            {
+              "x": 0.287,
+              "y": 0.495,
+              "r": 0.072
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "key": "fountain_statue",
+          "label": "분수 조각상 색",
+          "description": "분수대 위 조각상이 회색 돌에서 황금빛 청동으로 바뀌었어요.",
+          "x": 0.497,
+          "y": 0.547,
+          "r": 0.032,
+          "bbox": [
+            0.481,
+            0.485,
+            0.513,
+            0.609
+          ],
+          "hotspots": [
+            {
+              "x": 0.497,
+              "y": 0.547,
+              "r": 0.032
+            },
+            {
+              "x": 0.497,
+              "y": 0.588,
+              "r": 0.032
+            },
+            {
+              "x": 0.497,
+              "y": 0.506,
+              "r": 0.032
+            }
+          ]
+        },
+        {
+          "id": 4,
+          "key": "hanging_basket_left",
+          "label": "왼쪽 걸이 화분",
+          "description": "왼쪽 위 걸이 화분의 화분이 파란색, 꽃이 노란색으로 바뀌었어요.",
+          "x": 0.173,
+          "y": 0.295,
+          "r": 0.042,
+          "bbox": [
+            0.115,
+            0.214,
+            0.192,
+            0.376
+          ],
+          "hotspots": [
+            {
+              "x": 0.173,
+              "y": 0.295,
+              "r": 0.042
+            },
+            {
+              "x": 0.135,
+              "y": 0.295,
+              "r": 0.042
+            },
+            {
+              "x": 0.173,
+              "y": 0.241,
+              "r": 0.042
+            },
+            {
+              "x": 0.135,
+              "y": 0.241,
+              "r": 0.042
+            },
+            {
+              "x": 0.173,
+              "y": 0.349,
+              "r": 0.042
+            },
+            {
+              "x": 0.135,
+              "y": 0.349,
+              "r": 0.042
+            }
+          ]
+        },
+        {
+          "id": 5,
+          "key": "hanging_basket_right_gone",
+          "label": "오른쪽 걸이 화분 사라짐",
+          "description": "오른쪽 위 천장에 사슬로 매달려 있던 걸이 화분이 통째로 사라졌어요.",
+          "x": 0.8472,
+          "y": 0.2965,
+          "r": 0.052,
+          "bbox": [
+            0.7977,
+            0.103,
+            0.8924,
+            0.36
+          ],
+          "hotspots": [
+            {
+              "x": 0.8472,
+              "y": 0.2965,
+              "r": 0.052
+            },
+            {
+              "x": 0.8432,
+              "y": 0.1795,
+              "r": 0.052
+            }
+          ]
+        }
+      ],
+      "tier": "batch1",
+      "outsideROIChangedRatioWebP": 0.000237,
+      "cdnImageB": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@e6e4705a1ff63d6613ed6ba04c7954707c790690/assets/playground/img/spot/spot-29-B.webp"
+    },
+    {
+      "id": "spot-54",
+      "title": "전통 한옥 디저트 찻상",
+      "scene": "맑은 낮 햇살의 한옥 마당과 마루. 낮은 찻상에 떡과 한과, 주전자를 차리고 단풍나무와 장독대가 정겨운 풍경이다.",
+      "difficulty": "medium",
+      "width": 1152,
+      "height": 864,
+      "aspect": "4:3",
+      "imageA": "spot/spot-54-A.png",
+      "imageB": "/assets/playground/img/spot/spot-54-B.webp",
+      "imageA_webp": "spot/spot-54-A.webp",
+      "imageB_webp": "spot/spot-54-B.webp",
+      "diffCount": 5,
+      "outsideROIChangedRatio": 0.000202,
+      "verification": {
+        "threshold": 26,
+        "changedRatioThreshold26": 0.046186,
+        "outsideROIChangedRatio": 0.000202,
+        "semanticClusterCount": 5,
+        "pixelFragmentCount": 8,
+        "strayPixelsOutsideROI": 201,
+        "diffPixelsInBBox": [
+          39511,
+          2084,
+          1132,
+          2422,
+          620
+        ],
+        "method": "PNG 픽셀 차이(임계값 26/255) 분석 + A/B 육안 대조 (P1 색변경 1건을 완전 삭제로 재제작)",
+        "verifiedAt": "2026-12-24",
+        "quality": 84,
+        "changedRatioThreshold26WebP": 0.046662,
+        "outsideROIChangedRatioWebP": 0.00028,
+        "diffPixelsInBBoxWebP": [
+          39866,
+          2096,
+          1166,
+          2413,
+          624
+        ],
+        "sizeKB_A": 250,
+        "sizeKB_B": 257
+      },
+      "diffs": [
+        {
+          "id": 1,
+          "key": "maple_leaves_color",
+          "label": "단풍나무 잎 색",
+          "description": "오른쪽 단풍나무 잎이 빨간색에서 노란색으로 바뀌었어요.",
+          "x": 0.857,
+          "y": 0.322,
+          "r": 0.075,
+          "bbox": [
+            0.715,
+            0.123,
+            0.999,
+            0.521
+          ],
+          "hotspots": [
+            {
+              "x": 0.857,
+              "y": 0.322,
+              "r": 0.075
+            },
+            {
+              "x": 0.952,
+              "y": 0.322,
+              "r": 0.075
+            },
+            {
+              "x": 0.857,
+              "y": 0.454,
+              "r": 0.075
+            },
+            {
+              "x": 0.952,
+              "y": 0.454,
+              "r": 0.075
+            },
+            {
+              "x": 0.763,
+              "y": 0.322,
+              "r": 0.075
+            },
+            {
+              "x": 0.857,
+              "y": 0.189,
+              "r": 0.075
+            },
+            {
+              "x": 0.952,
+              "y": 0.189,
+              "r": 0.075
+            },
+            {
+              "x": 0.763,
+              "y": 0.454,
+              "r": 0.075
+            },
+            {
+              "x": 0.763,
+              "y": 0.189,
+              "r": 0.075
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "key": "left_cushion_color",
+          "label": "왼쪽 방석 색",
+          "description": "찻상 왼쪽 둥근 방석이 베이지색에서 보라색으로 바뀌었어요.",
+          "x": 0.197,
+          "y": 0.737,
+          "r": 0.032,
+          "bbox": [
+            0.18,
+            0.718,
+            0.249,
+            0.756
+          ],
+          "hotspots": [
+            {
+              "x": 0.197,
+              "y": 0.737,
+              "r": 0.032
+            },
+            {
+              "x": 0.232,
+              "y": 0.737,
+              "r": 0.032
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "key": "shoes_color",
+          "label": "마당 신발 색",
+          "description": "마루 아래 돌계단 위 흰 신발이 빨간 신발로 바뀌었어요.",
+          "x": 0.292,
+          "y": 0.81,
+          "r": 0.032,
+          "bbox": [
+            0.279,
+            0.791,
+            0.331,
+            0.829
+          ],
+          "hotspots": [
+            {
+              "x": 0.292,
+              "y": 0.81,
+              "r": 0.032
+            },
+            {
+              "x": 0.318,
+              "y": 0.81,
+              "r": 0.032
+            }
+          ]
+        },
+        {
+          "id": 4,
+          "key": "broom_gone",
+          "label": "빗자루 사라짐",
+          "description": "기둥에 기대어 있던 빗자루가 사라졌어요.",
+          "x": 0.5975,
+          "y": 0.708,
+          "r": 0.032,
+          "bbox": [
+            0.572,
+            0.5625,
+            0.6241,
+            0.7488
+          ],
+          "hotspots": [
+            {
+              "x": 0.5975,
+              "y": 0.708,
+              "r": 0.032
+            },
+            {
+              "x": 0.5855,
+              "y": 0.624,
+              "r": 0.032
+            }
+          ]
+        },
+        {
+          "id": 5,
+          "key": "teapot_color",
+          "label": "찻주전자 색",
+          "description": "찻상 위 흰 주전자가 파란색으로 바뀌었어요.",
+          "x": 0.284,
+          "y": 0.65,
+          "r": 0.032,
+          "bbox": [
+            0.268,
+            0.634,
+            0.299,
+            0.666
+          ],
+          "hotspots": [
+            {
+              "x": 0.284,
+              "y": 0.65,
+              "r": 0.032
+            }
+          ]
+        }
+      ],
+      "tier": "batch2",
+      "outsideROIChangedRatioWebP": 0.00028,
+      "cdnImageB": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@e6e4705a1ff63d6613ed6ba04c7954707c790690/assets/playground/img/spot/spot-54-B.webp"
+    },
+    {
+      "id": "spot-18",
+      "title": "과일과 채소가 풍성한 동네 청과물 가게",
+      "scene": "초록빛 차양이 달린 동네 청과물 가게. 사과·감·수박·포도·배·참외가 담긴 나무 상자와 채소 바구니가 빼곡하고, 한쪽 나무 상자 위에는 얼룩 고양이가 잠들어 있다. 국수 가게 같은 한옥 기와지붕 처마와 문간이 보인다.",
+      "difficulty": "hard",
+      "difficultyScore": 16,
+      "width": 1152,
+      "height": 864,
+      "aspect": "4:3",
+      "imageA": "spot/spot-18-A.png",
+      "imageB": "/assets/playground/img/spot/spot-18-B.webp",
+      "imageA_webp": "spot/spot-18-A.webp",
+      "imageB_webp": "spot/spot-18-B.webp",
+      "diffCount": 5,
+      "diffs": [
+        {
+          "id": 1,
+          "key": "grapes",
+          "label": "매달린 열매 다발",
+          "description": "가게 안 천장에 매달린 빨간 열매 다발이 보라색 포도송이로 바뀌었어요.",
+          "x": 0.269,
+          "y": 0.262,
+          "r": 0.032,
+          "bbox": [
+            0.249,
+            0.219,
+            0.29,
+            0.318
+          ],
+          "hotspots": [
+            {
+              "x": 0.269,
+              "y": 0.262,
+              "r": 0.032
+            },
+            {
+              "x": 0.269,
+              "y": 0.275,
+              "r": 0.032
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "key": "scale",
+          "label": "저울 접시 색",
+          "description": "줄에 매달린 저울의 황동색 접시가 은색으로 바뀌었어요.",
+          "x": 0.317,
+          "y": 0.418,
+          "r": 0.032,
+          "bbox": [
+            0.285,
+            0.405,
+            0.358,
+            0.432
+          ],
+          "hotspots": [
+            {
+              "x": 0.317,
+              "y": 0.418,
+              "r": 0.032
+            },
+            {
+              "x": 0.326,
+              "y": 0.418,
+              "r": 0.032
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "key": "pears",
+          "label": "바구니 배 색",
+          "description": "오른쪽 바구니에 담긴 노란 배들이 초록색 배로 바뀌었어요.",
+          "x": 0.757,
+          "y": 0.506,
+          "r": 0.032,
+          "bbox": [
+            0.725,
+            0.477,
+            0.814,
+            0.536
+          ],
+          "hotspots": [
+            {
+              "x": 0.757,
+              "y": 0.506,
+              "r": 0.032
+            },
+            {
+              "x": 0.782,
+              "y": 0.506,
+              "r": 0.032
+            }
+          ]
+        },
+        {
+          "id": 4,
+          "key": "cat_gone",
+          "label": "상자 위 고양이 사라짐",
+          "description": "나무 상자 위에서 잠들어 있던 얼룩 고양이가 사라지고 빈 상자 윗면만 남았어요.",
+          "x": 0.9228,
+          "y": 0.7178,
+          "r": 0.037,
+          "bbox": [
+            0.8333,
+            0.6713,
+            0.9592,
+            0.7604
+          ],
+          "hotspots": [
+            {
+              "x": 0.9228,
+              "y": 0.7178,
+              "r": 0.037
+            },
+            {
+              "x": 0.8708,
+              "y": 0.7148,
+              "r": 0.037
+            }
+          ]
+        },
+        {
+          "id": 5,
+          "key": "can",
+          "label": "물뿌리개 색",
+          "description": "고양이 옆 바닥의 은색 물뿌리개가 파란색으로 바뀌었어요.",
+          "x": 0.83,
+          "y": 0.809,
+          "r": 0.032,
+          "bbox": [
+            0.798,
+            0.773,
+            0.863,
+            0.845
+          ],
+          "hotspots": [
+            {
+              "x": 0.83,
+              "y": 0.809,
+              "r": 0.032
+            },
+            {
+              "x": 0.831,
+              "y": 0.809,
+              "r": 0.032
+            }
+          ]
+        }
+      ],
+      "verification": {
+        "threshold": 26,
+        "changedRatioThreshold26": 0.018975,
+        "outsideROIChangedRatio": 0.001138,
+        "semanticClusterCount": 5,
+        "pixelFragmentCount": 6,
+        "strayPixelsOutsideROI": 1133,
+        "diffPixelsInBBox": [
+          2517,
+          1348,
+          3765,
+          6979,
+          3144
+        ],
+        "method": "PNG 픽셀 차이(임계값 26/255) 분석 + A/B 육안 대조 (P1 색변경 1건을 완전 삭제로 재제작)",
+        "verifiedAt": "2026-12-24",
+        "quality": 84,
+        "changedRatioThreshold26WebP": 0.019086,
+        "outsideROIChangedRatioWebP": 0.001328,
+        "diffPixelsInBBoxWebP": [
+          2514,
+          1286,
+          3755,
+          6985,
+          3135
+        ],
+        "sizeKB_A": 406,
+        "sizeKB_B": 274
+      },
+      "outsideROIChangedRatio": 0.001138,
+      "outsideROIChangedRatioWebP": 0.001328,
+      "cdnImageB": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@e6e4705a1ff63d6613ed6ba04c7954707c790690/assets/playground/img/spot/spot-18-B.webp"
+    },
+    {
+      "id": "spot-82",
+      "title": "가을 노란 은행나무 가로수길 벤치",
+      "scene": "노란 은행잎이 가득한 가을 가로수길. 빨간 우체통과 자전거, 가로등과 벤치, 나무 휴지통이 노란 길가에 놓여 있다.",
+      "difficulty": "medium",
+      "width": 1152,
+      "height": 864,
+      "aspect": "4:3",
+      "imageA": "spot/spot-82-A.png",
+      "imageB": "/assets/playground/img/spot/spot-82-B.webp",
+      "imageA_webp": "spot/spot-82-A.webp",
+      "imageB_webp": "spot/spot-82-B.webp",
+      "diffCount": 5,
+      "outsideROIChangedRatio": 0.000237,
+      "verification": {
+        "threshold": 26,
+        "changedRatioThreshold26": 0.047062,
+        "outsideROIChangedRatio": 0.000237,
+        "semanticClusterCount": 5,
+        "pixelFragmentCount": 8,
+        "strayPixelsOutsideROI": 236,
+        "diffPixelsInBBox": [
+          13528,
+          8260,
+          5123,
+          1965,
+          17730
+        ],
+        "method": "PNG 픽셀 차이(임계값 26/255) 분석 + A/B 육안 대조 (P1 색변경 1건을 완전 삭제로 재제작)",
+        "verifiedAt": "2026-12-24",
+        "quality": 84,
+        "changedRatioThreshold26WebP": 0.046981,
+        "outsideROIChangedRatioWebP": 0.000584,
+        "diffPixelsInBBoxWebP": [
+          13095,
+          8291,
+          5019,
+          1991,
+          17785
+        ],
+        "sizeKB_A": 293,
+        "sizeKB_B": 297
+      },
+      "diffs": [
+        {
+          "id": 1,
+          "key": "tree_trunk_color",
+          "label": "왼쪽 은행나무 줄기 색",
+          "description": "왼쪽 큰 은행나무의 갈색 줄기가 보라색으로 바뀌었어요.",
+          "x": 0.155,
+          "y": 0.244,
+          "r": 0.075,
+          "bbox": [
+            0.037,
+            0.046,
+            0.273,
+            0.442
+          ],
+          "hotspots": [
+            {
+              "x": 0.155,
+              "y": 0.244,
+              "r": 0.075
+            },
+            {
+              "x": 0.077,
+              "y": 0.244,
+              "r": 0.075
+            },
+            {
+              "x": 0.234,
+              "y": 0.244,
+              "r": 0.075
+            },
+            {
+              "x": 0.155,
+              "y": 0.376,
+              "r": 0.075
+            },
+            {
+              "x": 0.077,
+              "y": 0.376,
+              "r": 0.075
+            },
+            {
+              "x": 0.155,
+              "y": 0.112,
+              "r": 0.075
+            },
+            {
+              "x": 0.077,
+              "y": 0.112,
+              "r": 0.075
+            },
+            {
+              "x": 0.234,
+              "y": 0.376,
+              "r": 0.075
+            },
+            {
+              "x": 0.234,
+              "y": 0.112,
+              "r": 0.075
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "key": "postbox_color",
+          "label": "우체통 색",
+          "description": "길가의 빨간 우체통이 하늘색으로 바뀌었어요.",
+          "x": 0.217,
+          "y": 0.666,
+          "r": 0.04,
+          "bbox": [
+            0.199,
+            0.571,
+            0.271,
+            0.825
+          ],
+          "hotspots": [
+            {
+              "x": 0.217,
+              "y": 0.666,
+              "r": 0.04
+            },
+            {
+              "x": 0.253,
+              "y": 0.666,
+              "r": 0.04
+            },
+            {
+              "x": 0.217,
+              "y": 0.602,
+              "r": 0.04
+            },
+            {
+              "x": 0.253,
+              "y": 0.602,
+              "r": 0.04
+            },
+            {
+              "x": 0.217,
+              "y": 0.73,
+              "r": 0.04
+            },
+            {
+              "x": 0.253,
+              "y": 0.73,
+              "r": 0.04
+            },
+            {
+              "x": 0.217,
+              "y": 0.793,
+              "r": 0.04
+            },
+            {
+              "x": 0.253,
+              "y": 0.793,
+              "r": 0.04
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "key": "trash_bin_color",
+          "label": "휴지통 색",
+          "description": "오른쪽 아래 나무 휴지통이 노란색으로 바뀌었어요.",
+          "x": 0.889,
+          "y": 0.868,
+          "r": 0.051,
+          "bbox": [
+            0.866,
+            0.743,
+            0.958,
+            0.91
+          ],
+          "hotspots": [
+            {
+              "x": 0.889,
+              "y": 0.868,
+              "r": 0.051
+            },
+            {
+              "x": 0.935,
+              "y": 0.868,
+              "r": 0.051
+            },
+            {
+              "x": 0.889,
+              "y": 0.785,
+              "r": 0.051
+            },
+            {
+              "x": 0.935,
+              "y": 0.785,
+              "r": 0.051
+            }
+          ]
+        },
+        {
+          "id": 4,
+          "key": "street_lamp_color",
+          "label": "가로등 불빛 색",
+          "description": "가로등의 둥근 유리등이 크림색에서 초록색으로 바뀌었어요.",
+          "x": 0.74,
+          "y": 0.314,
+          "r": 0.032,
+          "bbox": [
+            0.706,
+            0.299,
+            0.752,
+            0.361
+          ],
+          "hotspots": [
+            {
+              "x": 0.74,
+              "y": 0.314,
+              "r": 0.032
+            },
+            {
+              "x": 0.717,
+              "y": 0.314,
+              "r": 0.032
+            },
+            {
+              "x": 0.74,
+              "y": 0.345,
+              "r": 0.032
+            },
+            {
+              "x": 0.717,
+              "y": 0.345,
+              "r": 0.032
+            }
+          ]
+        },
+        {
+          "id": 5,
+          "key": "bicycle_gone",
+          "label": "자전거 사라짐",
+          "description": "돌담에 기대어 세워져 있던 자전거가 사라졌어요.",
+          "x": 0.3645,
+          "y": 0.6672,
+          "r": 0.07,
+          "bbox": [
+            0.283,
+            0.5637,
+            0.4097,
+            0.7998
+          ],
+          "hotspots": [
+            {
+              "x": 0.3645,
+              "y": 0.6672,
+              "r": 0.07
+            },
+            {
+              "x": 0.3645,
+              "y": 0.6012,
+              "r": 0.07
+            },
+            {
+              "x": 0.3645,
+              "y": 0.7572,
+              "r": 0.07
+            }
+          ]
+        }
+      ],
+      "tier": "batch3",
+      "outsideROIChangedRatioWebP": 0.000584,
+      "cdnImageB": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@e6e4705a1ff63d6613ed6ba04c7954707c790690/assets/playground/img/spot/spot-82-B.webp"
+    },
+    {
+      "id": "spot-25",
+      "title": "북적이는 주말 플리마켓 천막",
+      "scene": "주말마다 열리는 북적이는 야외 플리마켓 골목. 알록달록한 천막 아래 빈티지 소품, 책, 도자기, 화분, 골동품, 옷걸이가 가득한 좌판이 이어지고 사람들이 구경하고 있다.",
+      "difficulty": "hard",
+      "difficultyScore": 16,
+      "width": 1152,
+      "height": 864,
+      "aspect": "4:3",
+      "imageA": "spot/spot-25-A.png",
+      "imageB": "/assets/playground/img/spot/spot-25-B.webp",
+      "imageA_webp": "spot/spot-25-A.webp",
+      "imageB_webp": "spot/spot-25-B.webp",
+      "diffCount": 5,
+      "diffs": [
+        {
+          "id": 1,
+          "key": "book",
+          "label": "책 표지 색",
+          "description": "왼쪽 좌판 위 책 더미의 맨 위 빨간 책이 초록 책으로 바뀌었어요.",
+          "x": 0.062,
+          "y": 0.629,
+          "r": 0.032,
+          "bbox": [
+            0.03,
+            0.613,
+            0.098,
+            0.644
+          ],
+          "hotspots": [
+            {
+              "x": 0.062,
+              "y": 0.629,
+              "r": 0.032
+            },
+            {
+              "x": 0.066,
+              "y": 0.629,
+              "r": 0.032
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "key": "cat_gone",
+          "label": "상자 위 고양이 사라짐",
+          "description": "나무 상자 위에서 잠자던 고양이가 사라지고 빈 상자 윗면만 남았어요.",
+          "x": 0.4371,
+          "y": 0.694,
+          "r": 0.032,
+          "bbox": [
+            0.4036,
+            0.6655,
+            0.4688,
+            0.7118
+          ],
+          "hotspots": [
+            {
+              "x": 0.4371,
+              "y": 0.694,
+              "r": 0.032
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "key": "hatband",
+          "label": "가운데 여성 밀짚모자 띠 색",
+          "description": "가운데 여성의 밀짚모자에 두른 빨간 띠가 파란 띠로 바뀌었어요.",
+          "x": 0.494,
+          "y": 0.475,
+          "r": 0.032,
+          "bbox": [
+            0.48,
+            0.47,
+            0.509,
+            0.481
+          ],
+          "hotspots": [
+            {
+              "x": 0.494,
+              "y": 0.475,
+              "r": 0.032
+            }
+          ]
+        },
+        {
+          "id": 4,
+          "key": "alarm",
+          "label": "자명종 색",
+          "description": "오른쪽 좌판 끝 빨간 자명종이 파란 자명종으로 바뀌었어요.",
+          "x": 0.974,
+          "y": 0.698,
+          "r": 0.032,
+          "bbox": [
+            0.949,
+            0.655,
+            0.999,
+            0.727
+          ],
+          "hotspots": [
+            {
+              "x": 0.974,
+              "y": 0.698,
+              "r": 0.032
+            },
+            {
+              "x": 0.974,
+              "y": 0.684,
+              "r": 0.032
+            }
+          ]
+        },
+        {
+          "id": 5,
+          "key": "satchel",
+          "label": "가죽 가방 색",
+          "description": "오른쪽 위 천막 기둥에 걸린 갈색 가죽 가방이 진초록색으로 바뀌었어요.",
+          "x": 0.966,
+          "y": 0.423,
+          "r": 0.032,
+          "bbox": [
+            0.939,
+            0.38,
+            0.993,
+            0.467
+          ],
+          "hotspots": [
+            {
+              "x": 0.966,
+              "y": 0.423,
+              "r": 0.032
+            },
+            {
+              "x": 0.966,
+              "y": 0.424,
+              "r": 0.032
+            }
+          ]
+        }
+      ],
+      "verification": {
+        "threshold": 26,
+        "changedRatioThreshold26": 0.008223,
+        "outsideROIChangedRatio": 0.000116,
+        "semanticClusterCount": 5,
+        "pixelFragmentCount": 4,
+        "strayPixelsOutsideROI": 115,
+        "diffPixelsInBBox": [
+          1107,
+          1743,
+          186,
+          1823,
+          3211
+        ],
+        "method": "PNG 픽셀 차이(임계값 26/255) 분석 + A/B 육안 대조 (P1 색변경 1건을 완전 삭제로 재제작)",
+        "verifiedAt": "2026-12-24",
+        "quality": 84,
+        "changedRatioThreshold26WebP": 0.00831,
+        "outsideROIChangedRatioWebP": 0.000186,
+        "diffPixelsInBBoxWebP": [
+          1114,
+          1748,
+          177,
+          1888,
+          3159
+        ],
+        "sizeKB_A": 355,
+        "sizeKB_B": 251
+      },
+      "outsideROIChangedRatio": 0.000116,
+      "outsideROIChangedRatioWebP": 0.000186,
+      "cdnImageB": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@e6e4705a1ff63d6613ed6ba04c7954707c790690/assets/playground/img/spot/spot-25-B.webp"
+    },
+    {
+      "id": "spot-74",
+      "title": "숲속 통나무 오두막 현관과 장작더미",
+      "scene": "햇살이 잎 사이로 비치는 숲속 통나무 오두막. 현관에는 나무 흔들의자와 장화가 놓여 있고, 문 옆 등불과 빨간 체크 커튼이 달린 창문이 있다. 계단 옆에는 금속 양동이, 오른쪽에는 장작더미와 도끼가 박힌 장작 받침, 나무 벤치와 새집이 있고, 숲바닥에는 빨간 버섯이 보인다.",
+      "width": 1152,
+      "height": 864,
+      "aspect": "4:3",
+      "imageA": "spot/spot-74-A.png",
+      "imageB": "/assets/playground/img/spot/spot-74-B.webp",
+      "imageA_webp": "spot/spot-74-A.webp",
+      "imageB_webp": "spot/spot-74-B.webp",
+      "diffCount": 5,
+      "diffs": [
+        {
+          "id": 1,
+          "key": "axe_handle_color",
+          "label": "도끼 자루 색",
+          "description": "장작 받침에 박힌 도끼의 나무 자루가 빨간색으로 바뀌었어요.",
+          "x": 0.756,
+          "y": 0.706,
+          "r": 0.032,
+          "bbox": [
+            0.7144,
+            0.691,
+            0.7977,
+            0.75
+          ],
+          "hotspots": [
+            {
+              "x": 0.756,
+              "y": 0.706,
+              "r": 0.032
+            },
+            {
+              "x": 0.756,
+              "y": 0.735,
+              "r": 0.032
+            },
+            {
+              "x": 0.728,
+              "y": 0.706,
+              "r": 0.032
+            },
+            {
+              "x": 0.728,
+              "y": 0.735,
+              "r": 0.032
+            },
+            {
+              "x": 0.784,
+              "y": 0.706,
+              "r": 0.032
+            },
+            {
+              "x": 0.784,
+              "y": 0.735,
+              "r": 0.032
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "key": "lantern_glow",
+          "label": "문 옆 등불 불빛",
+          "description": "오두막 문 옆 등불의 불빛이 노란색에서 초록색으로 바뀌었어요.",
+          "x": 0.475,
+          "y": 0.478,
+          "r": 0.032,
+          "bbox": [
+            0.4436,
+            0.4317,
+            0.4861,
+            0.4931
+          ],
+          "hotspots": [
+            {
+              "x": 0.475,
+              "y": 0.478,
+              "r": 0.032
+            },
+            {
+              "x": 0.475,
+              "y": 0.447,
+              "r": 0.032
+            },
+            {
+              "x": 0.454,
+              "y": 0.478,
+              "r": 0.032
+            },
+            {
+              "x": 0.454,
+              "y": 0.447,
+              "r": 0.032
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "key": "curtain_gone",
+          "label": "오른쪽 창 커튼 사라짐",
+          "description": "창문 오른쪽 칸에 드리워져 있던 체크무늬 커튼이 사라지고 어두운 유리창만 남았어요.",
+          "x": 0.5656,
+          "y": 0.4583,
+          "r": 0.032,
+          "bbox": [
+            0.5521,
+            0.4178,
+            0.5764,
+            0.5405
+          ],
+          "hotspots": [
+            {
+              "x": 0.5656,
+              "y": 0.4583,
+              "r": 0.032
+            },
+            {
+              "x": 0.5656,
+              "y": 0.4973,
+              "r": 0.032
+            }
+          ]
+        },
+        {
+          "id": 4,
+          "key": "bucket_color",
+          "label": "양동이 색",
+          "description": "현관 계단 옆 금속 양동이가 노란색으로 바뀌었어요.",
+          "x": 0.595,
+          "y": 0.708,
+          "r": 0.032,
+          "bbox": [
+            0.5833,
+            0.6898,
+            0.6311,
+            0.7639
+          ],
+          "hotspots": [
+            {
+              "x": 0.595,
+              "y": 0.708,
+              "r": 0.032
+            },
+            {
+              "x": 0.619,
+              "y": 0.708,
+              "r": 0.032
+            },
+            {
+              "x": 0.595,
+              "y": 0.745,
+              "r": 0.032
+            },
+            {
+              "x": 0.619,
+              "y": 0.745,
+              "r": 0.032
+            }
+          ]
+        },
+        {
+          "id": 5,
+          "key": "rocking_chair_color",
+          "label": "흔들의자 색",
+          "description": "현관 위 나무 흔들의자가 보라색으로 바뀌었어요.",
+          "x": 0.302,
+          "y": 0.54,
+          "r": 0.045,
+          "bbox": [
+            0.2812,
+            0.5046,
+            0.3637,
+            0.647
+          ],
+          "hotspots": [
+            {
+              "x": 0.302,
+              "y": 0.54,
+              "r": 0.045
+            },
+            {
+              "x": 0.302,
+              "y": 0.611,
+              "r": 0.045
+            },
+            {
+              "x": 0.343,
+              "y": 0.54,
+              "r": 0.045
+            },
+            {
+              "x": 0.343,
+              "y": 0.611,
+              "r": 0.045
+            }
+          ]
+        }
+      ],
+      "difficulty": "medium",
+      "outsideROIChangedRatio": 4.3e-05,
+      "verification": {
+        "threshold": 26,
+        "changedRatioThreshold26": 0.010343,
+        "outsideROIChangedRatio": 4.3e-05,
+        "semanticClusterCount": 5,
+        "pixelFragmentCount": 6,
+        "strayPixelsOutsideROI": 43,
+        "diffPixelsInBBox": [
+          1041,
+          1071,
+          1504,
+          2648,
+          3988
+        ],
+        "method": "PNG 픽셀 차이(임계값 26/255) 분석 + A/B 육안 대조 (P1 색변경 1건을 완전 삭제로 재제작)",
+        "verifiedAt": "2026-12-24",
+        "quality": 84,
+        "changedRatioThreshold26WebP": 0.010305,
+        "outsideROIChangedRatioWebP": 0.000118,
+        "diffPixelsInBBoxWebP": [
+          1059,
+          1060,
+          1509,
+          2677,
+          3835
+        ],
+        "sizeKB_A": 285,
+        "sizeKB_B": 295
+      },
+      "tier": "batch2",
+      "outsideROIChangedRatioWebP": 0.000118,
+      "cdnImageB": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@e6e4705a1ff63d6613ed6ba04c7954707c790690/assets/playground/img/spot/spot-74-B.webp"
+    },
+    {
+      "id": "spot-45",
+      "title": "비 내리는 버스 정류장 쉼터",
+      "scene": "빗줄기 내리는 거리, 유리 지붕 버스 정류장 쉼터. 나무 벤치 아래 회색 고양이가 앉아 있고, 빨간 우산이 기대어져 있으며, 흰 화분과 물웅덩이의 종이배, 파란 정류장 표지판이 보인다.",
+      "width": 1152,
+      "height": 864,
+      "aspect": "4:3",
+      "imageA": "spot/spot-45-A.png",
+      "imageB": "/assets/playground/img/spot/spot-45-B.webp",
+      "imageA_webp": "spot/spot-45-A.webp",
+      "imageB_webp": "spot/spot-45-B.webp",
+      "diffCount": 5,
+      "diffs": [
+        {
+          "id": 1,
+          "key": "umbrella_gone",
+          "label": "쉼터 우산 사라짐",
+          "description": "쉼터 벤치에 기대어 있던 우산이 사라지고, 젖은 바닥에 비치던 우산 그림자도 없어졌어요.",
+          "x": 0.266,
+          "y": 0.597,
+          "r": 0.033,
+          "bbox": [
+            0.2543,
+            0.5509,
+            0.3212,
+            0.941
+          ],
+          "hotspots": [
+            {
+              "x": 0.266,
+              "y": 0.597,
+              "r": 0.033
+            },
+            {
+              "x": 0.266,
+              "y": 0.747,
+              "r": 0.033
+            },
+            {
+              "x": 0.277,
+              "y": 0.678,
+              "r": 0.033
+            },
+            {
+              "x": 0.266,
+              "y": 0.793,
+              "r": 0.033
+            },
+            {
+              "x": 0.277,
+              "y": 0.84,
+              "r": 0.033
+            },
+            {
+              "x": 0.301,
+              "y": 0.609,
+              "r": 0.033
+            },
+            {
+              "x": 0.301,
+              "y": 0.897,
+              "r": 0.033
+            },
+            {
+              "x": 0.2543,
+              "y": 0.551,
+              "r": 0.033
+            },
+            {
+              "x": 0.266,
+              "y": 0.909,
+              "r": 0.033
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "key": "cat_color",
+          "label": "벤치 아래 고양이 색",
+          "description": "벤치 아래 회색 고양이가 주황 고양이로 바뀌었어요.",
+          "x": 0.339,
+          "y": 0.784,
+          "r": 0.039,
+          "bbox": [
+            0.3194,
+            0.713,
+            0.3958,
+            0.8079
+          ],
+          "hotspots": [
+            {
+              "x": 0.339,
+              "y": 0.784,
+              "r": 0.039
+            },
+            {
+              "x": 0.377,
+              "y": 0.784,
+              "r": 0.039
+            },
+            {
+              "x": 0.339,
+              "y": 0.737,
+              "r": 0.039
+            },
+            {
+              "x": 0.377,
+              "y": 0.737,
+              "r": 0.039
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "key": "sign_color",
+          "label": "정류장 표지판 색",
+          "description": "기둥 위 파란 원형 표지판이 빨간색으로 바뀌었어요.",
+          "x": 0.683,
+          "y": 0.169,
+          "r": 0.048,
+          "bbox": [
+            0.6606,
+            0.1377,
+            0.7483,
+            0.2639
+          ],
+          "hotspots": [
+            {
+              "x": 0.683,
+              "y": 0.169,
+              "r": 0.048
+            },
+            {
+              "x": 0.726,
+              "y": 0.169,
+              "r": 0.048
+            },
+            {
+              "x": 0.683,
+              "y": 0.232,
+              "r": 0.048
+            },
+            {
+              "x": 0.726,
+              "y": 0.232,
+              "r": 0.048
+            }
+          ]
+        },
+        {
+          "id": 4,
+          "key": "pot_color",
+          "label": "화분 색",
+          "description": "흰 화분이 테라코타 주황색으로 바뀌었어요.",
+          "x": 0.535,
+          "y": 0.725,
+          "r": 0.032,
+          "bbox": [
+            0.4913,
+            0.6586,
+            0.5495,
+            0.7905
+          ],
+          "hotspots": [
+            {
+              "x": 0.535,
+              "y": 0.725,
+              "r": 0.032
+            },
+            {
+              "x": 0.506,
+              "y": 0.725,
+              "r": 0.032
+            },
+            {
+              "x": 0.535,
+              "y": 0.681,
+              "r": 0.032
+            },
+            {
+              "x": 0.506,
+              "y": 0.681,
+              "r": 0.032
+            },
+            {
+              "x": 0.535,
+              "y": 0.769,
+              "r": 0.032
+            },
+            {
+              "x": 0.506,
+              "y": 0.769,
+              "r": 0.032
+            }
+          ]
+        },
+        {
+          "id": 5,
+          "key": "paper_boat_gone",
+          "label": "웅덩이 종이배",
+          "description": "물웅덩이에 떠 있던 흰 종이배가 사라졌어요.",
+          "x": 0.696,
+          "y": 0.901,
+          "r": 0.037,
+          "bbox": [
+            0.6484,
+            0.8333,
+            0.7431,
+            0.9236
+          ],
+          "hotspots": [
+            {
+              "x": 0.696,
+              "y": 0.901,
+              "r": 0.037
+            },
+            {
+              "x": 0.696,
+              "y": 0.856,
+              "r": 0.037
+            },
+            {
+              "x": 0.727,
+              "y": 0.901,
+              "r": 0.037
+            },
+            {
+              "x": 0.664,
+              "y": 0.901,
+              "r": 0.037
+            },
+            {
+              "x": 0.727,
+              "y": 0.856,
+              "r": 0.037
+            },
+            {
+              "x": 0.664,
+              "y": 0.856,
+              "r": 0.037
+            }
+          ]
+        }
+      ],
+      "difficulty": "easy",
+      "outsideROIChangedRatio": 1.9e-05,
+      "verification": {
+        "threshold": 26,
+        "changedRatioThreshold26": 0.027374,
+        "outsideROIChangedRatio": 1.9e-05,
+        "semanticClusterCount": 5,
+        "pixelFragmentCount": 6,
+        "strayPixelsOutsideROI": 19,
+        "diffPixelsInBBox": [
+          6907,
+          4347,
+          8686,
+          4155,
+          3146
+        ],
+        "method": "PNG 픽셀 차이(임계값 26/255) 분석 + A/B 육안 대조 (P1 색변경 diff를 삭제/교체로 재제작)",
+        "verifiedAt": "2026-12-24",
+        "quality": 84,
+        "changedRatioThreshold26WebP": 0.027431,
+        "outsideROIChangedRatioWebP": 3.2e-05,
+        "diffPixelsInBBoxWebP": [
+          6900,
+          4356,
+          8720,
+          4154,
+          3156
+        ],
+        "sizeKB_A": 222,
+        "sizeKB_B": 225
+      },
+      "tier": "batch1",
+      "outsideROIChangedRatioWebP": 3.2e-05,
+      "cdnImageB": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@e6e4705a1ff63d6613ed6ba04c7954707c790690/assets/playground/img/spot/spot-45-B.webp"
+    },
+    {
+      "id": "spot-52",
+      "title": "노을 지는 등산로 통나무 쉼터",
+      "scene": "노을이 붉게 물든 산길. 통나무 지붕 쉼터와 벤치, 랜턴과 배낭, 돌탑과 장작더미가 저녁 빛을 받는다.",
+      "difficulty": "easy",
+      "width": 1152,
+      "height": 864,
+      "aspect": "4:3",
+      "imageA": "spot/spot-52-A.png",
+      "imageB": "/assets/playground/img/spot/spot-52-B.webp",
+      "imageA_webp": "spot/spot-52-A.webp",
+      "imageB_webp": "spot/spot-52-B.webp",
+      "diffCount": 5,
+      "outsideROIChangedRatio": 0.00011,
+      "verification": {
+        "threshold": 26,
+        "changedRatioThreshold26": 0.081104,
+        "outsideROIChangedRatio": 0.00011,
+        "semanticClusterCount": 5,
+        "pixelFragmentCount": 5,
+        "strayPixelsOutsideROI": 109,
+        "diffPixelsInBBox": [
+          50934,
+          10568,
+          8594,
+          3990,
+          6530
+        ],
+        "method": "PNG 픽셀 차이(임계값 26/255) 분석 + A/B 육안 대조 (P1 색변경 diff를 삭제/교체로 재제작)",
+        "verifiedAt": "2026-12-24",
+        "quality": 84,
+        "changedRatioThreshold26WebP": 0.081641,
+        "outsideROIChangedRatioWebP": 0.000256,
+        "diffPixelsInBBoxWebP": [
+          51206,
+          10753,
+          8593,
+          3917,
+          6536
+        ],
+        "sizeKB_A": 270,
+        "sizeKB_B": 276
+      },
+      "diffs": [
+        {
+          "id": 1,
+          "key": "shelter_roof_color",
+          "label": "통나무 쉼터 지붕 색",
+          "description": "쉼터의 통나무 지붕이 갈색에서 파란색으로 바뀌었어요.",
+          "x": 0.609,
+          "y": 0.452,
+          "r": 0.073,
+          "bbox": [
+            0.389,
+            0.319,
+            0.918,
+            0.497
+          ],
+          "hotspots": [
+            {
+              "x": 0.609,
+              "y": 0.452,
+              "r": 0.073
+            },
+            {
+              "x": 0.609,
+              "y": 0.364,
+              "r": 0.073
+            },
+            {
+              "x": 0.697,
+              "y": 0.452,
+              "r": 0.073
+            },
+            {
+              "x": 0.697,
+              "y": 0.364,
+              "r": 0.073
+            },
+            {
+              "x": 0.521,
+              "y": 0.452,
+              "r": 0.073
+            },
+            {
+              "x": 0.521,
+              "y": 0.364,
+              "r": 0.073
+            },
+            {
+              "x": 0.785,
+              "y": 0.452,
+              "r": 0.073
+            },
+            {
+              "x": 0.785,
+              "y": 0.364,
+              "r": 0.073
+            },
+            {
+              "x": 0.433,
+              "y": 0.452,
+              "r": 0.073
+            },
+            {
+              "x": 0.433,
+              "y": 0.364,
+              "r": 0.073
+            },
+            {
+              "x": 0.873,
+              "y": 0.452,
+              "r": 0.073
+            },
+            {
+              "x": 0.873,
+              "y": 0.364,
+              "r": 0.073
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "key": "cairn_color",
+          "label": "돌탑 색",
+          "description": "오솔길 왼쪽 돌탑이 회색에서 빨간색으로 바뀌었어요.",
+          "x": 0.176,
+          "y": 0.795,
+          "r": 0.069,
+          "bbox": [
+            0.145,
+            0.66,
+            0.271,
+            0.84
+          ],
+          "hotspots": [
+            {
+              "x": 0.176,
+              "y": 0.795,
+              "r": 0.069
+            },
+            {
+              "x": 0.239,
+              "y": 0.795,
+              "r": 0.069
+            },
+            {
+              "x": 0.176,
+              "y": 0.705,
+              "r": 0.069
+            },
+            {
+              "x": 0.239,
+              "y": 0.705,
+              "r": 0.069
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "key": "backpack_color",
+          "label": "배낭 색",
+          "description": "쉼터 기둥에 기댄 배낭이 올리브색에서 보라색으로 바뀌었어요.",
+          "x": 0.671,
+          "y": 0.773,
+          "r": 0.051,
+          "bbox": [
+            0.648,
+            0.667,
+            0.74,
+            0.809
+          ],
+          "hotspots": [
+            {
+              "x": 0.671,
+              "y": 0.773,
+              "r": 0.051
+            },
+            {
+              "x": 0.717,
+              "y": 0.773,
+              "r": 0.051
+            },
+            {
+              "x": 0.671,
+              "y": 0.702,
+              "r": 0.051
+            },
+            {
+              "x": 0.717,
+              "y": 0.702,
+              "r": 0.051
+            }
+          ]
+        },
+        {
+          "id": 4,
+          "key": "lantern_glow_color",
+          "label": "랜턴 불빛 색",
+          "description": "벤치 위 랜턴 불빛이 노란색에서 초록색으로 바뀌었어요.",
+          "x": 0.571,
+          "y": 0.642,
+          "r": 0.037,
+          "bbox": [
+            0.512,
+            0.574,
+            0.59,
+            0.664
+          ],
+          "hotspots": [
+            {
+              "x": 0.571,
+              "y": 0.642,
+              "r": 0.037
+            },
+            {
+              "x": 0.532,
+              "y": 0.642,
+              "r": 0.037
+            },
+            {
+              "x": 0.571,
+              "y": 0.597,
+              "r": 0.037
+            },
+            {
+              "x": 0.532,
+              "y": 0.597,
+              "r": 0.037
+            }
+          ]
+        },
+        {
+          "id": 5,
+          "key": "firewood_gone",
+          "label": "장작더미 사라짐",
+          "description": "쉼터 오른쪽 통나무 벽에 쌓여 있던 장작더미가 사라졌어요.",
+          "x": 0.842,
+          "y": 0.733,
+          "r": 0.048,
+          "bbox": [
+            0.7743,
+            0.6829,
+            0.8993,
+            0.8032
+          ],
+          "hotspots": [
+            {
+              "x": 0.842,
+              "y": 0.733,
+              "r": 0.048
+            },
+            {
+              "x": 0.825,
+              "y": 0.801,
+              "r": 0.048
+            },
+            {
+              "x": 0.892,
+              "y": 0.717,
+              "r": 0.048
+            }
+          ]
+        }
+      ],
+      "tier": "batch2",
+      "outsideROIChangedRatioWebP": 0.000256,
+      "cdnImageB": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@e6e4705a1ff63d6613ed6ba04c7954707c790690/assets/playground/img/spot/spot-52-B.webp"
+    },
+    {
+      "id": "spot-55",
+      "title": "비 온 뒤 골목 우산 가게 앞",
+      "scene": "비가 갠 뒤 젖은 골목. 우산 가게 앞에 알록달록 우산이 걸리고 자전거와 나무통, 창턱의 고양이, 무지개가 보인다.",
+      "difficulty": "medium",
+      "width": 1152,
+      "height": 864,
+      "aspect": "4:3",
+      "imageA": "spot/spot-55-A.png",
+      "imageB": "/assets/playground/img/spot/spot-55-B.webp",
+      "imageA_webp": "spot/spot-55-A.webp",
+      "imageB_webp": "spot/spot-55-B.webp",
+      "diffCount": 5,
+      "outsideROIChangedRatio": 0.00018,
+      "verification": {
+        "threshold": 26,
+        "changedRatioThreshold26": 0.015486,
+        "outsideROIChangedRatio": 0.00018,
+        "semanticClusterCount": 5,
+        "pixelFragmentCount": 6,
+        "strayPixelsOutsideROI": 179,
+        "diffPixelsInBBox": [
+          4700,
+          2647,
+          2337,
+          4403,
+          1148
+        ],
+        "method": "PNG 픽셀 차이(임계값 26/255) 분석 + A/B 육안 대조 (P1 색변경 diff를 삭제/교체로 재제작)",
+        "verifiedAt": "2026-12-24",
+        "quality": 84,
+        "changedRatioThreshold26WebP": 0.015637,
+        "outsideROIChangedRatioWebP": 0.000285,
+        "diffPixelsInBBoxWebP": [
+          4708,
+          2656,
+          2351,
+          4421,
+          1144
+        ],
+        "sizeKB_A": 264,
+        "sizeKB_B": 269
+      },
+      "diffs": [
+        {
+          "id": 1,
+          "key": "door_umbrella_color",
+          "label": "가게 앞 우산 색",
+          "description": "출입문 위에 매달린 빨간 우산이 보라색으로 바뀌었어요.",
+          "x": 0.347,
+          "y": 0.336,
+          "r": 0.046,
+          "bbox": [
+            0.32,
+            0.308,
+            0.425,
+            0.42
+          ],
+          "hotspots": [
+            {
+              "x": 0.347,
+              "y": 0.336,
+              "r": 0.046
+            },
+            {
+              "x": 0.399,
+              "y": 0.336,
+              "r": 0.046
+            },
+            {
+              "x": 0.347,
+              "y": 0.392,
+              "r": 0.046
+            },
+            {
+              "x": 0.399,
+              "y": 0.392,
+              "r": 0.046
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "key": "left_umbrella_color",
+          "label": "왼쪽 우산 색",
+          "description": "왼쪽 차양 아래 노란 우산이 분홍색으로 바뀌었어요.",
+          "x": 0.192,
+          "y": 0.41,
+          "r": 0.032,
+          "bbox": [
+            0.132,
+            0.387,
+            0.213,
+            0.433
+          ],
+          "hotspots": [
+            {
+              "x": 0.192,
+              "y": 0.41,
+              "r": 0.032
+            },
+            {
+              "x": 0.152,
+              "y": 0.41,
+              "r": 0.032
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "key": "barrel_color",
+          "label": "나무통 색",
+          "description": "자전거 옆 나무통이 갈색에서 빨간색으로 바뀌었어요.",
+          "x": 0.64,
+          "y": 0.712,
+          "r": 0.032,
+          "bbox": [
+            0.605,
+            0.65,
+            0.651,
+            0.733
+          ],
+          "hotspots": [
+            {
+              "x": 0.64,
+              "y": 0.712,
+              "r": 0.032
+            },
+            {
+              "x": 0.617,
+              "y": 0.712,
+              "r": 0.032
+            },
+            {
+              "x": 0.64,
+              "y": 0.671,
+              "r": 0.032
+            },
+            {
+              "x": 0.617,
+              "y": 0.671,
+              "r": 0.032
+            }
+          ]
+        },
+        {
+          "id": 4,
+          "key": "flower_gone",
+          "label": "왼쪽 아래 꽃 사라짐",
+          "description": "왼쪽 아래 화분에 피어 있던 빨간 꽃송이들이 모두 사라지고 초록 잎만 남았어요.",
+          "x": 0.044,
+          "y": 0.83,
+          "r": 0.042,
+          "bbox": [
+            0.0,
+            0.7859,
+            0.1042,
+            0.8866
+          ],
+          "hotspots": [
+            {
+              "x": 0.044,
+              "y": 0.83,
+              "r": 0.042
+            },
+            {
+              "x": 0.088,
+              "y": 0.845,
+              "r": 0.042
+            },
+            {
+              "x": 0.0,
+              "y": 0.845,
+              "r": 0.042
+            }
+          ]
+        },
+        {
+          "id": 5,
+          "key": "cat_color",
+          "label": "창턱 고양이 색",
+          "description": "창턱에 잠든 주황 고양이가 흰 고양이로 바뀌었어요.",
+          "x": 0.525,
+          "y": 0.593,
+          "r": 0.032,
+          "bbox": [
+            0.504,
+            0.573,
+            0.545,
+            0.612
+          ],
+          "hotspots": [
+            {
+              "x": 0.525,
+              "y": 0.593,
+              "r": 0.032
+            }
+          ]
+        }
+      ],
+      "tier": "batch2",
+      "outsideROIChangedRatioWebP": 0.000285,
+      "cdnImageB": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@e6e4705a1ff63d6613ed6ba04c7954707c790690/assets/playground/img/spot/spot-55-B.webp"
+    },
+    {
+      "id": "spot-30",
+      "title": "기차 플랫폼 벤치와 시계탑",
+      "scene": "한적한 옛 기차역 승강장. 나무 벤치와 여행 가방, 우편 자루를 실은 손수레, 신호등이 있고 벽돌 시계탑이 서 있다.",
+      "difficulty": "hard",
+      "width": 1152,
+      "height": 864,
+      "aspect": "4:3",
+      "imageA": "spot/spot-30-A.png",
+      "imageB": "/assets/playground/img/spot/spot-30-B.webp",
+      "imageA_webp": "spot/spot-30-A.webp",
+      "imageB_webp": "spot/spot-30-B.webp",
+      "diffCount": 5,
+      "outsideROIChangedRatio": 9.2e-05,
+      "verification": {
+        "threshold": 26,
+        "changedRatioThreshold26": 0.018044,
+        "outsideROIChangedRatio": 9.2e-05,
+        "semanticClusterCount": 5,
+        "pixelFragmentCount": 5,
+        "strayPixelsOutsideROI": 92,
+        "diffPixelsInBBox": [
+          7532,
+          5685,
+          2977,
+          1122,
+          552
+        ],
+        "method": "PNG 픽셀 차이(임계값 26/255) 분석 + A/B 육안 대조 (P1 색변경 diff를 삭제/교체로 재제작)",
+        "verifiedAt": "2026-12-24",
+        "quality": 84,
+        "changedRatioThreshold26WebP": 0.018218,
+        "outsideROIChangedRatioWebP": 0.000175,
+        "diffPixelsInBBoxWebP": [
+          7617,
+          5696,
+          2973,
+          1128,
+          545
+        ],
+        "sizeKB_A": 210,
+        "sizeKB_B": 216
+      },
+      "diffs": [
+        {
+          "id": 1,
+          "key": "suitcases_color",
+          "label": "여행 가방 색",
+          "description": "벤치 옆 여행 가방들이 갈색에서 청록색으로 바뀌었어요.",
+          "x": 0.37,
+          "y": 0.783,
+          "r": 0.047,
+          "bbox": [
+            0.348,
+            0.698,
+            0.435,
+            0.811
+          ],
+          "hotspots": [
+            {
+              "x": 0.37,
+              "y": 0.783,
+              "r": 0.047
+            },
+            {
+              "x": 0.413,
+              "y": 0.783,
+              "r": 0.047
+            },
+            {
+              "x": 0.37,
+              "y": 0.726,
+              "r": 0.047
+            },
+            {
+              "x": 0.413,
+              "y": 0.726,
+              "r": 0.047
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "key": "bench_cushion_color",
+          "label": "벤치 방석 색",
+          "description": "나무 벤치의 빨간 방석이 초록색으로 바뀌었어요.",
+          "x": 0.24,
+          "y": 0.767,
+          "r": 0.032,
+          "bbox": [
+            0.175,
+            0.748,
+            0.304,
+            0.825
+          ],
+          "hotspots": [
+            {
+              "x": 0.24,
+              "y": 0.767,
+              "r": 0.032
+            },
+            {
+              "x": 0.24,
+              "y": 0.806,
+              "r": 0.032
+            },
+            {
+              "x": 0.282,
+              "y": 0.767,
+              "r": 0.032
+            },
+            {
+              "x": 0.282,
+              "y": 0.806,
+              "r": 0.032
+            },
+            {
+              "x": 0.197,
+              "y": 0.767,
+              "r": 0.032
+            },
+            {
+              "x": 0.197,
+              "y": 0.806,
+              "r": 0.032
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "key": "mail_sacks_gone",
+          "label": "우편 자루 사라짐",
+          "description": "손수레에 실려 있던 우편 자루들이 모두 사라지고 빈 손수레만 남았어요.",
+          "x": 0.606,
+          "y": 0.618,
+          "r": 0.032,
+          "bbox": [
+            0.5608,
+            0.5845,
+            0.6675,
+            0.647
+          ],
+          "hotspots": [
+            {
+              "x": 0.606,
+              "y": 0.618,
+              "r": 0.032
+            },
+            {
+              "x": 0.65,
+              "y": 0.607,
+              "r": 0.032
+            },
+            {
+              "x": 0.561,
+              "y": 0.607,
+              "r": 0.032
+            }
+          ]
+        },
+        {
+          "id": 4,
+          "key": "signal_lamp_color",
+          "label": "신호등 색",
+          "description": "오른쪽 레일 옆 신호등 불빛이 빨간색에서 초록색으로 바뀌었어요.",
+          "x": 0.905,
+          "y": 0.616,
+          "r": 0.032,
+          "bbox": [
+            0.889,
+            0.595,
+            0.922,
+            0.638
+          ],
+          "hotspots": [
+            {
+              "x": 0.905,
+              "y": 0.616,
+              "r": 0.032
+            }
+          ]
+        },
+        {
+          "id": 5,
+          "key": "clock_hands",
+          "label": "시계탑 시계 바늘",
+          "description": "시계탑 시계 바늘이 10시 10분에서 3시를 가리키게 바뀌었어요.",
+          "x": 0.343,
+          "y": 0.15,
+          "r": 0.032,
+          "bbox": [
+            0.323,
+            0.128,
+            0.363,
+            0.172
+          ],
+          "hotspots": [
+            {
+              "x": 0.343,
+              "y": 0.15,
+              "r": 0.032
+            }
+          ]
+        }
+      ],
+      "tier": "batch1",
+      "outsideROIChangedRatioWebP": 0.000175,
+      "cdnImageB": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@e6e4705a1ff63d6613ed6ba04c7954707c790690/assets/playground/img/spot/spot-30-B.webp"
+    },
+    {
+      "id": "spot-84",
+      "title": "숲속 작은 나무 다리와 맑은 계곡물",
+      "scene": "울창한 숲속 맑은 계곡. 아치형 나무다리와 등불 기둥, 이끼 낀 바위와 단풍나무, 나무 양동이와 버섯이 어우러져 있다.",
+      "difficulty": "medium",
+      "width": 1152,
+      "height": 864,
+      "aspect": "4:3",
+      "imageA": "spot/spot-84-A.png",
+      "imageB": "/assets/playground/img/spot/spot-84-B.webp",
+      "imageA_webp": "spot/spot-84-A.webp",
+      "imageB_webp": "spot/spot-84-B.webp",
+      "diffCount": 5,
+      "outsideROIChangedRatio": 7.4e-05,
+      "verification": {
+        "threshold": 26,
+        "changedRatioThreshold26": 0.069499,
+        "outsideROIChangedRatio": 7.4e-05,
+        "semanticClusterCount": 5,
+        "pixelFragmentCount": 9,
+        "strayPixelsOutsideROI": 74,
+        "diffPixelsInBBox": [
+          60758,
+          4531,
+          332,
+          3375,
+          104
+        ],
+        "method": "PNG 픽셀 차이(임계값 26/255) 분석 + A/B 육안 대조 (P1 색변경 diff를 삭제/교체로 재제작)",
+        "verifiedAt": "2026-12-24",
+        "quality": 84,
+        "changedRatioThreshold26WebP": 0.070486,
+        "outsideROIChangedRatioWebP": 0.00019,
+        "diffPixelsInBBoxWebP": [
+          61604,
+          4556,
+          335,
+          3375,
+          98
+        ],
+        "sizeKB_A": 286,
+        "sizeKB_B": 297
+      },
+      "diffs": [
+        {
+          "id": 1,
+          "key": "maple_color",
+          "label": "단풍나무 잎 색",
+          "description": "왼쪽 단풍나무의 빨간 잎이 노란 주황빛으로 바뀌었어요.",
+          "x": 0.215,
+          "y": 0.174,
+          "r": 0.075,
+          "bbox": [
+            0.0,
+            0.0,
+            0.43,
+            0.347
+          ],
+          "hotspots": [
+            {
+              "x": 0.215,
+              "y": 0.174,
+              "r": 0.075
+            },
+            {
+              "x": 0.215,
+              "y": 0.058,
+              "r": 0.075
+            },
+            {
+              "x": 0.129,
+              "y": 0.174,
+              "r": 0.075
+            },
+            {
+              "x": 0.129,
+              "y": 0.058,
+              "r": 0.075
+            },
+            {
+              "x": 0.301,
+              "y": 0.174,
+              "r": 0.075
+            },
+            {
+              "x": 0.301,
+              "y": 0.058,
+              "r": 0.075
+            },
+            {
+              "x": 0.043,
+              "y": 0.174,
+              "r": 0.075
+            },
+            {
+              "x": 0.215,
+              "y": 0.289,
+              "r": 0.075
+            },
+            {
+              "x": 0.043,
+              "y": 0.058,
+              "r": 0.075
+            },
+            {
+              "x": 0.129,
+              "y": 0.289,
+              "r": 0.075
+            },
+            {
+              "x": 0.301,
+              "y": 0.289,
+              "r": 0.075
+            },
+            {
+              "x": 0.387,
+              "y": 0.174,
+              "r": 0.075
+            },
+            {
+              "x": 0.387,
+              "y": 0.058,
+              "r": 0.075
+            },
+            {
+              "x": 0.043,
+              "y": 0.289,
+              "r": 0.075
+            },
+            {
+              "x": 0.387,
+              "y": 0.289,
+              "r": 0.075
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "key": "bucket_color",
+          "label": "나무 양동이 색",
+          "description": "오른쪽 아래 나무 양동이가 하늘색으로 바뀌었어요.",
+          "x": 0.899,
+          "y": 0.714,
+          "r": 0.037,
+          "bbox": [
+            0.882,
+            0.688,
+            0.95,
+            0.792
+          ],
+          "hotspots": [
+            {
+              "x": 0.899,
+              "y": 0.714,
+              "r": 0.037
+            },
+            {
+              "x": 0.933,
+              "y": 0.714,
+              "r": 0.037
+            },
+            {
+              "x": 0.899,
+              "y": 0.766,
+              "r": 0.037
+            },
+            {
+              "x": 0.933,
+              "y": 0.766,
+              "r": 0.037
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "key": "butterfly_color",
+          "label": "나비 색",
+          "description": "단풍나무 곁을 날던 주황 나비가 파란색으로 바뀌었어요.",
+          "x": 0.22,
+          "y": 0.487,
+          "r": 0.032,
+          "bbox": [
+            0.208,
+            0.472,
+            0.232,
+            0.501
+          ],
+          "hotspots": [
+            {
+              "x": 0.22,
+              "y": 0.487,
+              "r": 0.032
+            }
+          ]
+        },
+        {
+          "id": 4,
+          "key": "lantern_gone",
+          "label": "다리 기둥 등불 사라짐",
+          "description": "다리 왼쪽 기둥의 쇠괄호에 매달려 있던 등불이 사라졌어요.",
+          "x": 0.318,
+          "y": 0.461,
+          "r": 0.034,
+          "bbox": [
+            0.2943,
+            0.39,
+            0.3568,
+            0.5035
+          ],
+          "hotspots": [
+            {
+              "x": 0.318,
+              "y": 0.461,
+              "r": 0.034
+            },
+            {
+              "x": 0.342,
+              "y": 0.426,
+              "r": 0.034
+            },
+            {
+              "x": 0.354,
+              "y": 0.473,
+              "r": 0.034
+            }
+          ]
+        },
+        {
+          "id": 5,
+          "key": "mushroom_color",
+          "label": "버섯 갓 색",
+          "description": "이끼 낀 바위 곁 빨간 버섯 갓이 보라색으로 바뀌었어요.",
+          "x": 0.159,
+          "y": 0.633,
+          "r": 0.032,
+          "bbox": [
+            0.153,
+            0.627,
+            0.166,
+            0.639
+          ],
+          "hotspots": [
+            {
+              "x": 0.159,
+              "y": 0.633,
+              "r": 0.032
+            }
+          ]
+        }
+      ],
+      "tier": "batch3",
+      "outsideROIChangedRatioWebP": 0.00019,
+      "cdnImageB": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@e6e4705a1ff63d6613ed6ba04c7954707c790690/assets/playground/img/spot/spot-84-B.webp"
+    },
+    {
+      "id": "spot-95",
+      "title": "가을 단풍 계곡 나무 출렁다리와 바위",
+      "scene": "붉게 물든 가을 단풍 계곡. 나무 출렁다리가 바위 사이로 흐르는 냇물을 가로지르고, 왼쪽에는 돌 등불과 나무 표지판, 앞쪽 잔디에는 나무 벤치가 있다. 건너편 언덕에는 작은 정자가 서 있고 멀리 폭포가 보인다.",
+      "width": 1152,
+      "height": 864,
+      "aspect": "4:3",
+      "imageA": "spot/spot-95-A.png",
+      "imageB": "/assets/playground/img/spot/spot-95-B.webp",
+      "imageA_webp": "spot/spot-95-A.webp",
+      "imageB_webp": "spot/spot-95-B.webp",
+      "diffCount": 5,
+      "diffs": [
+        {
+          "id": 1,
+          "key": "stone_lantern_gone",
+          "label": "돌 등불 사라짐",
+          "description": "왼쪽 풀숲에 서 있던 돌 등불이 사라졌어요.",
+          "x": 0.177,
+          "y": 0.5174,
+          "r": 0.04,
+          "bbox": [
+            0.1207,
+            0.5174,
+            0.1936,
+            0.6667
+          ],
+          "hotspots": [
+            {
+              "x": 0.177,
+              "y": 0.5174,
+              "r": 0.04
+            },
+            {
+              "x": 0.149,
+              "y": 0.573,
+              "r": 0.04
+            },
+            {
+              "x": 0.177,
+              "y": 0.615,
+              "r": 0.04
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "key": "signpost_color",
+          "label": "표지판 색",
+          "description": "왼쪽 아래 나무 표지판 화살판이 노란색으로 바뀌었어요.",
+          "x": 0.05,
+          "y": 0.681,
+          "r": 0.05,
+          "bbox": [
+            0.0278,
+            0.6493,
+            0.1181,
+            0.7766
+          ],
+          "hotspots": [
+            {
+              "x": 0.05,
+              "y": 0.681,
+              "r": 0.05
+            },
+            {
+              "x": 0.05,
+              "y": 0.745,
+              "r": 0.05
+            },
+            {
+              "x": 0.096,
+              "y": 0.681,
+              "r": 0.05
+            },
+            {
+              "x": 0.096,
+              "y": 0.745,
+              "r": 0.05
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "key": "bench_color",
+          "label": "나무 벤치 색",
+          "description": "앞쪽 잔디 위 나무 벤치가 보라색으로 바뀌었어요.",
+          "x": 0.345,
+          "y": 0.809,
+          "r": 0.052,
+          "bbox": [
+            0.2743,
+            0.7778,
+            0.4158,
+            0.9039
+          ],
+          "hotspots": [
+            {
+              "x": 0.345,
+              "y": 0.809,
+              "r": 0.052
+            },
+            {
+              "x": 0.345,
+              "y": 0.872,
+              "r": 0.052
+            },
+            {
+              "x": 0.392,
+              "y": 0.809,
+              "r": 0.052
+            },
+            {
+              "x": 0.298,
+              "y": 0.809,
+              "r": 0.052
+            },
+            {
+              "x": 0.392,
+              "y": 0.872,
+              "r": 0.052
+            },
+            {
+              "x": 0.298,
+              "y": 0.872,
+              "r": 0.052
+            }
+          ]
+        },
+        {
+          "id": 4,
+          "key": "pavilion_roof_color",
+          "label": "정자 지붕 색",
+          "description": "건너편 정자의 지붕이 하늘색으로 바뀌었어요.",
+          "x": 0.718,
+          "y": 0.417,
+          "r": 0.032,
+          "bbox": [
+            0.6641,
+            0.375,
+            0.8082,
+            0.4306
+          ],
+          "hotspots": [
+            {
+              "x": 0.718,
+              "y": 0.417,
+              "r": 0.032
+            },
+            {
+              "x": 0.718,
+              "y": 0.389,
+              "r": 0.032
+            },
+            {
+              "x": 0.754,
+              "y": 0.417,
+              "r": 0.032
+            },
+            {
+              "x": 0.754,
+              "y": 0.389,
+              "r": 0.032
+            },
+            {
+              "x": 0.682,
+              "y": 0.417,
+              "r": 0.032
+            },
+            {
+              "x": 0.682,
+              "y": 0.389,
+              "r": 0.032
+            },
+            {
+              "x": 0.79,
+              "y": 0.417,
+              "r": 0.032
+            },
+            {
+              "x": 0.79,
+              "y": 0.389,
+              "r": 0.032
+            }
+          ]
+        },
+        {
+          "id": 5,
+          "key": "bridge_deck_color",
+          "label": "출렁다리 바닥 색",
+          "description": "출렁다리 나무 바닥이 빨간색으로 바뀌었어요.",
+          "x": 0.565,
+          "y": 0.697,
+          "r": 0.05,
+          "bbox": [
+            0.3194,
+            0.6053,
+            0.8108,
+            0.7269
+          ],
+          "hotspots": [
+            {
+              "x": 0.565,
+              "y": 0.697,
+              "r": 0.05
+            },
+            {
+              "x": 0.565,
+              "y": 0.636,
+              "r": 0.05
+            },
+            {
+              "x": 0.663,
+              "y": 0.697,
+              "r": 0.05
+            },
+            {
+              "x": 0.663,
+              "y": 0.636,
+              "r": 0.05
+            },
+            {
+              "x": 0.467,
+              "y": 0.697,
+              "r": 0.05
+            },
+            {
+              "x": 0.467,
+              "y": 0.636,
+              "r": 0.05
+            },
+            {
+              "x": 0.762,
+              "y": 0.697,
+              "r": 0.05
+            },
+            {
+              "x": 0.762,
+              "y": 0.636,
+              "r": 0.05
+            },
+            {
+              "x": 0.369,
+              "y": 0.697,
+              "r": 0.05
+            },
+            {
+              "x": 0.369,
+              "y": 0.636,
+              "r": 0.05
+            }
+          ]
+        }
+      ],
+      "difficulty": "hard",
+      "outsideROIChangedRatio": 9.1e-05,
+      "verification": {
+        "threshold": 26,
+        "changedRatioThreshold26": 0.039635,
+        "outsideROIChangedRatio": 9.1e-05,
+        "semanticClusterCount": 5,
+        "pixelFragmentCount": 7,
+        "strayPixelsOutsideROI": 91,
+        "diffPixelsInBBox": [
+          5147,
+          5914,
+          7393,
+          4035,
+          16870
+        ],
+        "method": "PNG 픽셀 차이(임계값 26/255) 분석 + A/B 육안 대조 (P1 색변경 diff를 삭제/교체로 재제작)",
+        "verifiedAt": "2026-12-24",
+        "quality": 84,
+        "changedRatioThreshold26WebP": 0.039736,
+        "outsideROIChangedRatioWebP": 0.000206,
+        "diffPixelsInBBoxWebP": [
+          5169,
+          5854,
+          7340,
+          4043,
+          16939
+        ],
+        "sizeKB_A": 297,
+        "sizeKB_B": 306
+      },
+      "tier": "batch3",
+      "outsideROIChangedRatioWebP": 0.000206,
+      "cdnImageB": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@e6e4705a1ff63d6613ed6ba04c7954707c790690/assets/playground/img/spot/spot-95-B.webp"
+    },
+    {
+      "id": "spot-47",
+      "title": "농장 트랙터와 빨간 헛간",
+      "scene": "황금빛 밀밭이 펼쳐진 농장. 빨간 헛간 앞에 초록 트랙터가 서 있고, 밀짚모자를 쓴 허수아비와 흰 닭, 젖소, 해바라기, 풍차, 둥근 건초 더미가 보인다.",
+      "width": 1152,
+      "height": 864,
+      "aspect": "4:3",
+      "imageA": "spot/spot-47-A.png",
+      "imageB": "/assets/playground/img/spot/spot-47-B.webp",
+      "imageA_webp": "spot/spot-47-A.webp",
+      "imageB_webp": "spot/spot-47-B.webp",
+      "diffCount": 5,
+      "diffs": [
+        {
+          "id": 1,
+          "key": "barn_roof",
+          "label": "헛간 지붕 색",
+          "description": "헛간의 회색 지붕이 초록색으로 바뀌었어요.",
+          "x": 0.311,
+          "y": 0.44,
+          "r": 0.075,
+          "bbox": [
+            0.1076,
+            0.2801,
+            0.4332,
+            0.4931
+          ],
+          "hotspots": [
+            {
+              "x": 0.311,
+              "y": 0.44,
+              "r": 0.075
+            },
+            {
+              "x": 0.311,
+              "y": 0.333,
+              "r": 0.075
+            },
+            {
+              "x": 0.23,
+              "y": 0.44,
+              "r": 0.075
+            },
+            {
+              "x": 0.23,
+              "y": 0.333,
+              "r": 0.075
+            },
+            {
+              "x": 0.392,
+              "y": 0.44,
+              "r": 0.075
+            },
+            {
+              "x": 0.392,
+              "y": 0.333,
+              "r": 0.075
+            },
+            {
+              "x": 0.148,
+              "y": 0.44,
+              "r": 0.075
+            },
+            {
+              "x": 0.148,
+              "y": 0.333,
+              "r": 0.075
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "key": "windmill_blades",
+          "label": "풍차 날개 색",
+          "description": "풍차의 흰 날개가 노란색으로 바뀌었어요.",
+          "x": 0.789,
+          "y": 0.28,
+          "r": 0.075,
+          "bbox": [
+            0.7483,
+            0.1296,
+            0.9097,
+            0.3299
+          ],
+          "hotspots": [
+            {
+              "x": 0.789,
+              "y": 0.28,
+              "r": 0.075
+            },
+            {
+              "x": 0.789,
+              "y": 0.18,
+              "r": 0.075
+            },
+            {
+              "x": 0.869,
+              "y": 0.28,
+              "r": 0.075
+            },
+            {
+              "x": 0.869,
+              "y": 0.18,
+              "r": 0.075
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "key": "tractor_color",
+          "label": "트랙터 색",
+          "description": "헛간 앞 초록 트랙터가 파란색으로 바뀌었어요.",
+          "x": 0.362,
+          "y": 0.589,
+          "r": 0.034,
+          "bbox": [
+            0.3134,
+            0.5683,
+            0.4115,
+            0.6516
+          ],
+          "hotspots": [
+            {
+              "x": 0.362,
+              "y": 0.589,
+              "r": 0.034
+            },
+            {
+              "x": 0.362,
+              "y": 0.631,
+              "r": 0.034
+            },
+            {
+              "x": 0.395,
+              "y": 0.589,
+              "r": 0.034
+            },
+            {
+              "x": 0.395,
+              "y": 0.631,
+              "r": 0.034
+            },
+            {
+              "x": 0.33,
+              "y": 0.589,
+              "r": 0.034
+            },
+            {
+              "x": 0.33,
+              "y": 0.631,
+              "r": 0.034
+            }
+          ]
+        },
+        {
+          "id": 4,
+          "key": "chicken_gone",
+          "label": "닭 사라짐",
+          "description": "밭길에 서 있던 흰 닭이 사라졌어요.",
+          "x": 0.533,
+          "y": 0.72,
+          "r": 0.036,
+          "bbox": [
+            0.4957,
+            0.6701,
+            0.5694,
+            0.7569
+          ],
+          "hotspots": [
+            {
+              "x": 0.533,
+              "y": 0.72,
+              "r": 0.036
+            },
+            {
+              "x": 0.496,
+              "y": 0.708,
+              "r": 0.036
+            },
+            {
+              "x": 0.521,
+              "y": 0.6701,
+              "r": 0.036
+            }
+          ]
+        },
+        {
+          "id": 5,
+          "key": "scarecrow_hat_to_bucket",
+          "label": "허수아비 양동이 모자",
+          "description": "허수아비의 밀짚모자가 뒤집어쓴 금속 양동이로 바뀌었어요.",
+          "x": 0.887,
+          "y": 0.619,
+          "r": 0.032,
+          "bbox": [
+            0.8533,
+            0.5856,
+            0.9158,
+            0.6574
+          ],
+          "hotspots": [
+            {
+              "x": 0.887,
+              "y": 0.619,
+              "r": 0.032
+            },
+            {
+              "x": 0.8533,
+              "y": 0.619,
+              "r": 0.032
+            },
+            {
+              "x": 0.909,
+              "y": 0.653,
+              "r": 0.032
+            }
+          ]
+        }
+      ],
+      "difficulty": "medium",
+      "outsideROIChangedRatio": 0.000291,
+      "verification": {
+        "threshold": 26,
+        "changedRatioThreshold26": 0.022818,
+        "outsideROIChangedRatio": 0.000291,
+        "semanticClusterCount": 5,
+        "pixelFragmentCount": 10,
+        "strayPixelsOutsideROI": 290,
+        "diffPixelsInBBox": [
+          9241,
+          3728,
+          4038,
+          3407,
+          2007
+        ],
+        "method": "PNG 픽셀 차이(임계값 26/255) 분석 + A/B 육안 대조 (P1 색변경 diff를 삭제/교체로 재제작)",
+        "verifiedAt": "2026-12-24",
+        "quality": 84,
+        "changedRatioThreshold26WebP": 0.023315,
+        "outsideROIChangedRatioWebP": 0.000417,
+        "diffPixelsInBBoxWebP": [
+          9606,
+          3752,
+          4023,
+          3396,
+          2014
+        ],
+        "sizeKB_A": 226,
+        "sizeKB_B": 227
+      },
+      "tier": "batch1",
+      "outsideROIChangedRatioWebP": 0.000417,
+      "cdnImageB": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@e6e4705a1ff63d6613ed6ba04c7954707c790690/assets/playground/img/spot/spot-47-B.webp"
+    },
+    {
+      "id": "spot-13",
+      "title": "알록달록 문구류 가득한 동네 문방구",
+      "scene": "노트와 필기구, 책가방과 스티커가 빼곡한 동네 문방구. 나무 진열장과 유리 카운터가 있다.",
+      "difficulty": "medium",
+      "difficultyScore": 10,
+      "width": 1152,
+      "height": 864,
+      "aspect": "4:3",
+      "imageA": "spot/spot-13-A.png",
+      "imageB": "/assets/playground/img/spot/spot-13-B.webp",
+      "imageA_webp": "spot/spot-13-A.webp",
+      "imageB_webp": "spot/spot-13-B.webp",
+      "diffCount": 5,
+      "diffs": [
+        {
+          "id": 1,
+          "key": "pinkpack",
+          "label": "책가방 색 (왼쪽)",
+          "description": "빨간 책가방이 분홍색 책가방으로 바뀌었어요.",
+          "x": 0.548,
+          "y": 0.277,
+          "r": 0.032,
+          "bbox": [
+            0.52,
+            0.234,
+            0.577,
+            0.359
+          ],
+          "hotspots": [
+            {
+              "x": 0.548,
+              "y": 0.277,
+              "r": 0.032
+            },
+            {
+              "x": 0.548,
+              "y": 0.316,
+              "r": 0.032
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "key": "purplepack",
+          "label": "책가방 색 (오른쪽)",
+          "description": "초록 책가방이 보라색 책가방으로 바뀌었어요.",
+          "x": 0.737,
+          "y": 0.268,
+          "r": 0.036,
+          "bbox": [
+            0.704,
+            0.22,
+            0.77,
+            0.335
+          ],
+          "hotspots": [
+            {
+              "x": 0.737,
+              "y": 0.268,
+              "r": 0.036
+            },
+            {
+              "x": 0.737,
+              "y": 0.287,
+              "r": 0.036
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "key": "stool_gone",
+          "label": "카운터 옆 의자 사라짐",
+          "description": "카운터 옆에 놓여 있던 나무 의자가 사라졌어요.",
+          "x": 0.453,
+          "y": 0.755,
+          "r": 0.035,
+          "bbox": [
+            0.4167,
+            0.6574,
+            0.4809,
+            0.8646
+          ],
+          "hotspots": [
+            {
+              "x": 0.453,
+              "y": 0.755,
+              "r": 0.035
+            },
+            {
+              "x": 0.453,
+              "y": 0.804,
+              "r": 0.035
+            },
+            {
+              "x": 0.453,
+              "y": 0.706,
+              "r": 0.035
+            },
+            {
+              "x": 0.417,
+              "y": 0.792,
+              "r": 0.035
+            },
+            {
+              "x": 0.453,
+              "y": 0.853,
+              "r": 0.035
+            },
+            {
+              "x": 0.453,
+              "y": 0.6574,
+              "r": 0.035
+            },
+            {
+              "x": 0.417,
+              "y": 0.6574,
+              "r": 0.035
+            }
+          ]
+        },
+        {
+          "id": 4,
+          "key": "lamp",
+          "label": "스탠드 갓 색",
+          "description": "카운터 위 스탠드의 금색 갓이 파란색으로 바뀌었어요.",
+          "x": 0.563,
+          "y": 0.442,
+          "r": 0.038,
+          "bbox": [
+            0.528,
+            0.391,
+            0.598,
+            0.564
+          ],
+          "hotspots": [
+            {
+              "x": 0.563,
+              "y": 0.442,
+              "r": 0.038
+            },
+            {
+              "x": 0.563,
+              "y": 0.477,
+              "r": 0.038
+            },
+            {
+              "x": 0.563,
+              "y": 0.513,
+              "r": 0.038
+            }
+          ]
+        },
+        {
+          "id": 5,
+          "key": "frame",
+          "label": "선반 액자 그림",
+          "description": "위 선반에 놓인 액자 속 그림이 노란 고양이 그림으로 바뀌었어요.",
+          "x": 0.733,
+          "y": 0.115,
+          "r": 0.032,
+          "bbox": [
+            0.717,
+            0.089,
+            0.749,
+            0.142
+          ],
+          "hotspots": [
+            {
+              "x": 0.733,
+              "y": 0.115,
+              "r": 0.032
+            }
+          ]
+        }
+      ],
+      "verification": {
+        "threshold": 26,
+        "changedRatioThreshold26": 0.024465,
+        "outsideROIChangedRatio": 0.001475,
+        "semanticClusterCount": 5,
+        "pixelFragmentCount": 6,
+        "strayPixelsOutsideROI": 1468,
+        "diffPixelsInBBox": [
+          5473,
+          6734,
+          7402,
+          1776,
+          1498
+        ],
+        "method": "PNG 픽셀 차이(임계값 26/255) 분석 + A/B 육안 대조 (P1 색변경 diff를 삭제/교체로 재제작)",
+        "verifiedAt": "2026-12-24",
+        "quality": 84,
+        "changedRatioThreshold26WebP": 0.024423,
+        "outsideROIChangedRatioWebP": 0.001494,
+        "diffPixelsInBBoxWebP": [
+          5451,
+          6764,
+          7397,
+          1715,
+          1495
+        ],
+        "sizeKB_A": 342,
+        "sizeKB_B": 228
+      },
+      "outsideROIChangedRatio": 0.001475,
+      "outsideROIChangedRatioWebP": 0.001494,
+      "cdnImageB": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@e6e4705a1ff63d6613ed6ba04c7954707c790690/assets/playground/img/spot/spot-13-B.webp"
+    },
+    {
+      "id": "spot-64",
+      "title": "햇살 드는 원단 가게와 실타래 선반",
+      "scene": "햇살이 스며드는 아늑한 원단 가게. 실타래가 줄줄이 꽂힌 벽 선반과 알록달록 접힌 원단이 쌓인 선반, 가운데 큰 재단대 위에는 가위와 노란 줄자, 꽃무늬 원단이 놓여 있다. 바닥 바구니에는 체크 원단 두루마리가 꽂혀 있고 창가 탁자 위에는 검은 재봉틀, 창턱에는 빨간 꽃 화분이 있다.",
+      "width": 1152,
+      "height": 864,
+      "aspect": "4:3",
+      "imageA": "spot/spot-64-A.png",
+      "imageB": "/assets/playground/img/spot/spot-64-B.webp",
+      "imageA_webp": "spot/spot-64-A.webp",
+      "imageB_webp": "spot/spot-64-B.webp",
+      "diffCount": 5,
+      "diffs": [
+        {
+          "id": 1,
+          "key": "stool_color",
+          "label": "나무 의자 색",
+          "description": "재단대 앞의 둥근 나무 의자가 갈색에서 초록색으로 바뀌었어요.",
+          "x": 0.632,
+          "y": 0.827,
+          "r": 0.073,
+          "bbox": [
+            0.599,
+            0.7037,
+            0.7318,
+            0.9502
+          ],
+          "hotspots": [
+            {
+              "x": 0.632,
+              "y": 0.827,
+              "r": 0.073
+            },
+            {
+              "x": 0.699,
+              "y": 0.827,
+              "r": 0.073
+            },
+            {
+              "x": 0.632,
+              "y": 0.745,
+              "r": 0.073
+            },
+            {
+              "x": 0.699,
+              "y": 0.745,
+              "r": 0.073
+            },
+            {
+              "x": 0.632,
+              "y": 0.909,
+              "r": 0.073
+            },
+            {
+              "x": 0.699,
+              "y": 0.909,
+              "r": 0.073
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "key": "sewing_machine_color",
+          "label": "재봉틀 색",
+          "description": "창가 작은 탁자 위의 검은 재봉틀이 빨간색으로 바뀌었어요.",
+          "x": 0.861,
+          "y": 0.496,
+          "r": 0.045,
+          "bbox": [
+            0.8003,
+            0.4132,
+            0.9219,
+            0.5231
+          ],
+          "hotspots": [
+            {
+              "x": 0.861,
+              "y": 0.496,
+              "r": 0.045
+            },
+            {
+              "x": 0.861,
+              "y": 0.441,
+              "r": 0.045
+            },
+            {
+              "x": 0.902,
+              "y": 0.496,
+              "r": 0.045
+            },
+            {
+              "x": 0.902,
+              "y": 0.441,
+              "r": 0.045
+            },
+            {
+              "x": 0.821,
+              "y": 0.496,
+              "r": 0.045
+            },
+            {
+              "x": 0.821,
+              "y": 0.441,
+              "r": 0.045
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "key": "measuring_tape_color",
+          "label": "줄자 색",
+          "description": "재단대 위 노란 줄자가 하늘색으로 바뀌었어요.",
+          "x": 0.499,
+          "y": 0.599,
+          "r": 0.047,
+          "bbox": [
+            0.4392,
+            0.5706,
+            0.559,
+            0.6852
+          ],
+          "hotspots": [
+            {
+              "x": 0.499,
+              "y": 0.599,
+              "r": 0.047
+            },
+            {
+              "x": 0.499,
+              "y": 0.657,
+              "r": 0.047
+            },
+            {
+              "x": 0.459,
+              "y": 0.599,
+              "r": 0.047
+            },
+            {
+              "x": 0.539,
+              "y": 0.599,
+              "r": 0.047
+            },
+            {
+              "x": 0.459,
+              "y": 0.657,
+              "r": 0.047
+            },
+            {
+              "x": 0.539,
+              "y": 0.657,
+              "r": 0.047
+            }
+          ]
+        },
+        {
+          "id": 4,
+          "key": "fabric_roll_color",
+          "label": "원단 두루마리 색",
+          "description": "바구니에 꽂힌 빨간 체크 원단이 보라색으로 바뀌었어요.",
+          "x": 0.185,
+          "y": 0.709,
+          "r": 0.04,
+          "bbox": [
+            0.1302,
+            0.6319,
+            0.2031,
+            0.7859
+          ],
+          "hotspots": [
+            {
+              "x": 0.185,
+              "y": 0.709,
+              "r": 0.04
+            },
+            {
+              "x": 0.148,
+              "y": 0.709,
+              "r": 0.04
+            },
+            {
+              "x": 0.185,
+              "y": 0.658,
+              "r": 0.04
+            },
+            {
+              "x": 0.148,
+              "y": 0.658,
+              "r": 0.04
+            },
+            {
+              "x": 0.185,
+              "y": 0.76,
+              "r": 0.04
+            },
+            {
+              "x": 0.148,
+              "y": 0.76,
+              "r": 0.04
+            }
+          ]
+        },
+        {
+          "id": 5,
+          "key": "window_flower_gone",
+          "label": "창가 화분 꽃 사라짐",
+          "description": "창턱 화분에 피어 있던 빨간 꽃송이들이 사라지고 초록 잎만 남았어요.",
+          "x": 0.794,
+          "y": 0.31,
+          "r": 0.032,
+          "bbox": [
+            0.7378,
+            0.2766,
+            0.8316,
+            0.3519
+          ],
+          "hotspots": [
+            {
+              "x": 0.794,
+              "y": 0.31,
+              "r": 0.032
+            },
+            {
+              "x": 0.76,
+              "y": 0.31,
+              "r": 0.032
+            },
+            {
+              "x": 0.827,
+              "y": 0.299,
+              "r": 0.032
+            }
+          ]
+        }
+      ],
+      "difficulty": "medium",
+      "outsideROIChangedRatio": 7.7e-05,
+      "verification": {
+        "threshold": 26,
+        "changedRatioThreshold26": 0.026971,
+        "outsideROIChangedRatio": 7.7e-05,
+        "semanticClusterCount": 5,
+        "pixelFragmentCount": 7,
+        "strayPixelsOutsideROI": 77,
+        "diffPixelsInBBox": [
+          11524,
+          5055,
+          3428,
+          4990,
+          1771
+        ],
+        "method": "PNG 픽셀 차이(임계값 26/255) 분석 + A/B 육안 대조 (P1 색변경 diff를 삭제/교체로 재제작)",
+        "verifiedAt": "2026-12-24",
+        "quality": 84,
+        "changedRatioThreshold26WebP": 0.026977,
+        "outsideROIChangedRatioWebP": 0.00018,
+        "diffPixelsInBBoxWebP": [
+          11312,
+          5104,
+          3495,
+          4968,
+          1793
+        ],
+        "sizeKB_A": 238,
+        "sizeKB_B": 242
+      },
+      "tier": "batch2",
+      "outsideROIChangedRatioWebP": 0.00018,
+      "cdnImageB": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@e6e4705a1ff63d6613ed6ba04c7954707c790690/assets/playground/img/spot/spot-64-B.webp"
+    },
+    {
+      "id": "spot-88",
+      "title": "잔디밭 야외 어쿠스틱 음악회 무대 앞",
+      "scene": "잔디밭 야외 어쿠스틱 음악회. 삼각 깃발과 조명이 걸린 나무 무대에 기타와 바이올린, 마이크, 앰프가 놓이고 앞에는 피크닉 매트가 펼쳐져 있다.",
+      "difficulty": "medium",
+      "width": 1152,
+      "height": 864,
+      "aspect": "4:3",
+      "imageA": "spot/spot-88-A.png",
+      "imageB": "/assets/playground/img/spot/spot-88-B.webp",
+      "imageA_webp": "spot/spot-88-A.webp",
+      "imageB_webp": "spot/spot-88-B.webp",
+      "diffCount": 5,
+      "outsideROIChangedRatio": 0.000103,
+      "verification": {
+        "threshold": 26,
+        "changedRatioThreshold26": 0.018066,
+        "outsideROIChangedRatio": 0.000103,
+        "semanticClusterCount": 5,
+        "pixelFragmentCount": 5,
+        "strayPixelsOutsideROI": 103,
+        "diffPixelsInBBox": [
+          4186,
+          3409,
+          2717,
+          2023,
+          5544
+        ],
+        "method": "PNG 픽셀 차이(임계값 26/255) 분석 + A/B 육안 대조 (P1 색변경 diff를 삭제/교체로 재제작)",
+        "verifiedAt": "2026-12-24",
+        "quality": 84,
+        "changedRatioThreshold26WebP": 0.018272,
+        "outsideROIChangedRatioWebP": 0.000245,
+        "diffPixelsInBBoxWebP": [
+          4211,
+          3437,
+          2707,
+          2042,
+          5546
+        ],
+        "sizeKB_A": 267,
+        "sizeKB_B": 274
+      },
+      "diffs": [
+        {
+          "id": 1,
+          "key": "guitar_color",
+          "label": "기타 색",
+          "description": "무대 가운데 어쿠스틱 기타가 빨간색으로 바뀌었어요.",
+          "x": 0.417,
+          "y": 0.546,
+          "r": 0.035,
+          "bbox": [
+            0.401,
+            0.466,
+            0.465,
+            0.573
+          ],
+          "hotspots": [
+            {
+              "x": 0.417,
+              "y": 0.546,
+              "r": 0.035
+            },
+            {
+              "x": 0.449,
+              "y": 0.546,
+              "r": 0.035
+            },
+            {
+              "x": 0.417,
+              "y": 0.493,
+              "r": 0.035
+            },
+            {
+              "x": 0.449,
+              "y": 0.493,
+              "r": 0.035
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "key": "sign_color",
+          "label": "칠판 색",
+          "description": "무대 앞 입간판의 빈 칠판이 노란색으로 바뀌었어요.",
+          "x": 0.735,
+          "y": 0.69,
+          "r": 0.032,
+          "bbox": [
+            0.697,
+            0.623,
+            0.747,
+            0.712
+          ],
+          "hotspots": [
+            {
+              "x": 0.735,
+              "y": 0.69,
+              "r": 0.032
+            },
+            {
+              "x": 0.735,
+              "y": 0.645,
+              "r": 0.032
+            },
+            {
+              "x": 0.71,
+              "y": 0.69,
+              "r": 0.032
+            },
+            {
+              "x": 0.71,
+              "y": 0.645,
+              "r": 0.032
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "key": "wheelbarrow_color",
+          "label": "손수레 색",
+          "description": "오른쪽 꽃을 실은 손수레가 청록색으로 바뀌었어요.",
+          "x": 0.913,
+          "y": 0.571,
+          "r": 0.032,
+          "bbox": [
+            0.859,
+            0.522,
+            0.967,
+            0.587
+          ],
+          "hotspots": [
+            {
+              "x": 0.913,
+              "y": 0.571,
+              "r": 0.032
+            },
+            {
+              "x": 0.913,
+              "y": 0.538,
+              "r": 0.032
+            },
+            {
+              "x": 0.877,
+              "y": 0.571,
+              "r": 0.032
+            },
+            {
+              "x": 0.877,
+              "y": 0.538,
+              "r": 0.032
+            },
+            {
+              "x": 0.949,
+              "y": 0.571,
+              "r": 0.032
+            },
+            {
+              "x": 0.949,
+              "y": 0.538,
+              "r": 0.032
+            }
+          ]
+        },
+        {
+          "id": 4,
+          "key": "violin_color",
+          "label": "바이올린 색",
+          "description": "의자 위 바이올린이 나무색에서 파란색으로 바뀌었어요.",
+          "x": 0.569,
+          "y": 0.446,
+          "r": 0.032,
+          "bbox": [
+            0.556,
+            0.384,
+            0.609,
+            0.507
+          ],
+          "hotspots": [
+            {
+              "x": 0.569,
+              "y": 0.446,
+              "r": 0.032
+            },
+            {
+              "x": 0.569,
+              "y": 0.486,
+              "r": 0.032
+            },
+            {
+              "x": 0.595,
+              "y": 0.446,
+              "r": 0.032
+            },
+            {
+              "x": 0.595,
+              "y": 0.486,
+              "r": 0.032
+            },
+            {
+              "x": 0.569,
+              "y": 0.405,
+              "r": 0.032
+            },
+            {
+              "x": 0.595,
+              "y": 0.405,
+              "r": 0.032
+            }
+          ]
+        },
+        {
+          "id": 5,
+          "key": "lantern_gone",
+          "label": "피크닉 랜턴 사라짐",
+          "description": "피크닉 매트 위에 놓여 있던 랜턴이 사라졌어요.",
+          "x": 0.446,
+          "y": 0.843,
+          "r": 0.034,
+          "bbox": [
+            0.4106,
+            0.7361,
+            0.4731,
+            0.9028
+          ],
+          "hotspots": [
+            {
+              "x": 0.446,
+              "y": 0.843,
+              "r": 0.034
+            },
+            {
+              "x": 0.446,
+              "y": 0.784,
+              "r": 0.034
+            },
+            {
+              "x": 0.411,
+              "y": 0.784,
+              "r": 0.034
+            },
+            {
+              "x": 0.434,
+              "y": 0.891,
+              "r": 0.034
+            },
+            {
+              "x": 0.423,
+              "y": 0.7361,
+              "r": 0.034
+            }
+          ]
+        }
+      ],
+      "tier": "batch3",
+      "outsideROIChangedRatioWebP": 0.000245,
+      "cdnImageB": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@e6e4705a1ff63d6613ed6ba04c7954707c790690/assets/playground/img/spot/spot-88-B.webp"
+    },
+    {
+      "id": "spot-65",
+      "title": "밤하늘 등불 뜬 고요한 호수 나룻배",
+      "scene": "별이 쏟아지는 깊은 파란 밤하늘 아래 고요한 호수. 큰 보름달이 떠 있고, 물 위에는 따뜻한 불빛의 등불들이 둥둥 떠 있다. 왼쪽 버드나무 아래 나무 벤치와 돌 등불이 있고, 오른쪽 나무 부두 끝 기둥에는 등불이 매달려 있으며, 물가에는 나룻배 한 척이 떠 있다.",
+      "width": 1152,
+      "height": 864,
+      "aspect": "4:3",
+      "imageA": "spot/spot-65-A.png",
+      "imageB": "/assets/playground/img/spot/spot-65-B.webp",
+      "imageA_webp": "spot/spot-65-A.webp",
+      "imageB_webp": "spot/spot-65-B.webp",
+      "diffCount": 5,
+      "diffs": [
+        {
+          "id": 1,
+          "key": "moon_shape",
+          "label": "달 모양",
+          "description": "보름달이 가느다란 초승달로 바뀌었어요.",
+          "x": 0.664,
+          "y": 0.135,
+          "r": 0.075,
+          "bbox": [
+            0.6181,
+            0.081,
+            0.803,
+            0.2951
+          ],
+          "hotspots": [
+            {
+              "x": 0.664,
+              "y": 0.135,
+              "r": 0.075
+            },
+            {
+              "x": 0.664,
+              "y": 0.242,
+              "r": 0.075
+            },
+            {
+              "x": 0.757,
+              "y": 0.135,
+              "r": 0.075
+            },
+            {
+              "x": 0.757,
+              "y": 0.242,
+              "r": 0.075
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "key": "rowboat_color",
+          "label": "나룻배 색",
+          "description": "물가에 떠 있는 나무 나룻배가 빨간색으로 바뀌었어요.",
+          "x": 0.391,
+          "y": 0.833,
+          "r": 0.065,
+          "bbox": [
+            0.224,
+            0.7153,
+            0.4913,
+            0.8727
+          ],
+          "hotspots": [
+            {
+              "x": 0.391,
+              "y": 0.833,
+              "r": 0.065
+            },
+            {
+              "x": 0.391,
+              "y": 0.755,
+              "r": 0.065
+            },
+            {
+              "x": 0.324,
+              "y": 0.833,
+              "r": 0.065
+            },
+            {
+              "x": 0.324,
+              "y": 0.755,
+              "r": 0.065
+            },
+            {
+              "x": 0.458,
+              "y": 0.833,
+              "r": 0.065
+            },
+            {
+              "x": 0.458,
+              "y": 0.755,
+              "r": 0.065
+            },
+            {
+              "x": 0.257,
+              "y": 0.833,
+              "r": 0.065
+            },
+            {
+              "x": 0.257,
+              "y": 0.755,
+              "r": 0.065
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "key": "bench_color",
+          "label": "호숫가 벤치 색",
+          "description": "버드나무 아래 나무 벤치가 하늘색으로 바뀌었어요.",
+          "x": 0.194,
+          "y": 0.53,
+          "r": 0.044,
+          "bbox": [
+            0.1337,
+            0.5035,
+            0.2543,
+            0.61
+          ],
+          "hotspots": [
+            {
+              "x": 0.194,
+              "y": 0.53,
+              "r": 0.044
+            },
+            {
+              "x": 0.194,
+              "y": 0.583,
+              "r": 0.044
+            },
+            {
+              "x": 0.154,
+              "y": 0.53,
+              "r": 0.044
+            },
+            {
+              "x": 0.154,
+              "y": 0.583,
+              "r": 0.044
+            },
+            {
+              "x": 0.234,
+              "y": 0.53,
+              "r": 0.044
+            },
+            {
+              "x": 0.234,
+              "y": 0.583,
+              "r": 0.044
+            }
+          ]
+        },
+        {
+          "id": 4,
+          "key": "stone_lantern_color",
+          "label": "돌 등불 색",
+          "description": "왼쪽 아래 돌 등불이 회색에서 보라색으로 바뀌었어요.",
+          "x": 0.09,
+          "y": 0.805,
+          "r": 0.043,
+          "bbox": [
+            0.0703,
+            0.6296,
+            0.1484,
+            0.9097
+          ],
+          "hotspots": [
+            {
+              "x": 0.09,
+              "y": 0.805,
+              "r": 0.043
+            },
+            {
+              "x": 0.129,
+              "y": 0.805,
+              "r": 0.043
+            },
+            {
+              "x": 0.09,
+              "y": 0.735,
+              "r": 0.043
+            },
+            {
+              "x": 0.129,
+              "y": 0.735,
+              "r": 0.043
+            },
+            {
+              "x": 0.09,
+              "y": 0.875,
+              "r": 0.043
+            },
+            {
+              "x": 0.129,
+              "y": 0.875,
+              "r": 0.043
+            },
+            {
+              "x": 0.09,
+              "y": 0.665,
+              "r": 0.043
+            },
+            {
+              "x": 0.129,
+              "y": 0.665,
+              "r": 0.043
+            }
+          ]
+        },
+        {
+          "id": 5,
+          "key": "pier_lantern_gone",
+          "label": "부두 등불 사라짐",
+          "description": "오른쪽 부두 기둥에 매달려 있던 등불이 불빛과 함께 사라졌어요.",
+          "x": 0.796,
+          "y": 0.462,
+          "r": 0.048,
+          "bbox": [
+            0.7743,
+            0.3588,
+            0.8611,
+            0.4965
+          ],
+          "hotspots": [
+            {
+              "x": 0.796,
+              "y": 0.462,
+              "r": 0.048
+            },
+            {
+              "x": 0.839,
+              "y": 0.462,
+              "r": 0.048
+            },
+            {
+              "x": 0.839,
+              "y": 0.393,
+              "r": 0.048
+            }
+          ]
+        }
+      ],
+      "difficulty": "easy",
+      "outsideROIChangedRatio": 0.000195,
+      "verification": {
+        "threshold": 26,
+        "changedRatioThreshold26": 0.053009,
+        "outsideROIChangedRatio": 0.000195,
+        "outsideROIChangedRatio_liveBaseline": 0.000195,
+        "changedPixelsOutsideROI": 194,
+        "semanticClusterCount": 5,
+        "diffPixelsInBBox": [
+          23315,
+          13104,
+          5383,
+          2745,
+          8020
+        ],
+        "p1DiffId": 5,
+        "p1ChangedPixels": 8020,
+        "p1HotspotCoverage": 0.984,
+        "p1HotspotMethod": "grid",
+        "p1RepCenterClearance": 0.2785,
+        "method": "PNG 픽셀 차이(임계값 26/255) 분석 + A/B 육안 대조 (P1 색변경 1건을 삭제/교체로 재제작)",
+        "verifiedAt": "2026-12-24"
+      },
+      "tier": "batch2",
+      "cdnImageB": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@e6e4705a1ff63d6613ed6ba04c7954707c790690/assets/playground/img/spot/spot-65-B.webp"
+    },
+    {
+      "id": "spot-49",
+      "title": "겨울 스키장 리프트 승강장",
+      "scene": "눈부신 겨울 스키장 리프트 승강장. 빨간 의자가 달린 스키 리프트와 나무 매표 오두막, 스키 거치대, 눈사람, 눈 덮인 소나무와 설산이 펼쳐진다.",
+      "width": 1152,
+      "height": 864,
+      "aspect": "4:3",
+      "imageA": "spot/spot-49-A.png",
+      "imageB": "/assets/playground/img/spot/spot-49-B.webp",
+      "imageA_webp": "spot/spot-49-A.webp",
+      "imageB_webp": "spot/spot-49-B.webp",
+      "diffCount": 5,
+      "diffs": [
+        {
+          "id": 1,
+          "key": "skis_gone",
+          "label": "스키 사라짐",
+          "description": "거치대에 세워져 있던 분홍 스키 한 쌍이 그림자와 함께 사라졌어요.",
+          "x": 0.229,
+          "y": 0.835,
+          "r": 0.075,
+          "bbox": [
+            0.1163,
+            0.684,
+            0.2665,
+            0.985
+          ],
+          "hotspots": [
+            {
+              "x": 0.229,
+              "y": 0.835,
+              "r": 0.075
+            },
+            {
+              "x": 0.229,
+              "y": 0.734,
+              "r": 0.075
+            },
+            {
+              "x": 0.154,
+              "y": 0.835,
+              "r": 0.075
+            },
+            {
+              "x": 0.229,
+              "y": 0.935,
+              "r": 0.075
+            },
+            {
+              "x": 0.154,
+              "y": 0.734,
+              "r": 0.075
+            },
+            {
+              "x": 0.154,
+              "y": 0.935,
+              "r": 0.075
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "key": "chairlift_color",
+          "label": "리프트 의자 색",
+          "description": "가장 가까운 빨간 리프트 의자가 파란색으로 바뀌었어요.",
+          "x": 0.495,
+          "y": 0.628,
+          "r": 0.044,
+          "bbox": [
+            0.4748,
+            0.5035,
+            0.5547,
+            0.6528
+          ],
+          "hotspots": [
+            {
+              "x": 0.495,
+              "y": 0.628,
+              "r": 0.044
+            },
+            {
+              "x": 0.535,
+              "y": 0.628,
+              "r": 0.044
+            },
+            {
+              "x": 0.495,
+              "y": 0.578,
+              "r": 0.044
+            },
+            {
+              "x": 0.535,
+              "y": 0.578,
+              "r": 0.044
+            },
+            {
+              "x": 0.495,
+              "y": 0.528,
+              "r": 0.044
+            },
+            {
+              "x": 0.535,
+              "y": 0.528,
+              "r": 0.044
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "key": "scarf_color",
+          "label": "눈사람 목도리 색",
+          "description": "눈사람의 빨간 목도리가 초록색으로 바뀌었어요.",
+          "x": 0.62,
+          "y": 0.733,
+          "r": 0.026,
+          "bbox": [
+            0.5833,
+            0.7164,
+            0.6319,
+            0.7812
+          ],
+          "hotspots": [
+            {
+              "x": 0.62,
+              "y": 0.733,
+              "r": 0.026
+            },
+            {
+              "x": 0.62,
+              "y": 0.765,
+              "r": 0.026
+            },
+            {
+              "x": 0.595,
+              "y": 0.765,
+              "r": 0.026
+            }
+          ]
+        },
+        {
+          "id": 4,
+          "key": "hat_color",
+          "label": "눈사람 모자 색",
+          "description": "눈사람의 검은 모자가 노란색으로 바뀌었어요.",
+          "x": 0.623,
+          "y": 0.668,
+          "r": 0.026,
+          "bbox": [
+            0.5859,
+            0.6424,
+            0.6354,
+            0.6944
+          ],
+          "hotspots": [
+            {
+              "x": 0.623,
+              "y": 0.668,
+              "r": 0.026
+            },
+            {
+              "x": 0.598,
+              "y": 0.668,
+              "r": 0.026
+            }
+          ]
+        },
+        {
+          "id": 5,
+          "key": "nose_color",
+          "label": "눈사람 당근 코 색",
+          "description": "눈사람의 주황 당근 코가 보라색으로 바뀌었어요.",
+          "x": 0.59,
+          "y": 0.702,
+          "r": 0.022,
+          "bbox": [
+            0.5859,
+            0.6956,
+            0.6042,
+            0.7049
+          ],
+          "hotspots": [
+            {
+              "x": 0.59,
+              "y": 0.702,
+              "r": 0.022
+            }
+          ]
+        }
+      ],
+      "difficulty": "hard",
+      "outsideROIChangedRatio": 6.7e-05,
+      "verification": {
+        "threshold": 26,
+        "changedRatioThreshold26": 0.014752,
+        "outsideROIChangedRatio": 6.7e-05,
+        "outsideROIChangedRatio_liveBaseline": 6.7e-05,
+        "changedPixelsOutsideROI": 67,
+        "semanticClusterCount": 5,
+        "diffPixelsInBBox": [
+          8642,
+          3073,
+          1444,
+          1306,
+          151
+        ],
+        "p1DiffId": 1,
+        "p1ChangedPixels": 8642,
+        "p1HotspotCoverage": 1.0,
+        "p1HotspotMethod": "grid",
+        "p1RepCenterClearance": 0.308,
+        "method": "PNG 픽셀 차이(임계값 26/255) 분석 + A/B 육안 대조 (P1 색변경 1건을 삭제/교체로 재제작)",
+        "verifiedAt": "2026-12-24"
+      },
+      "tier": "batch1",
+      "cdnImageB": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@e6e4705a1ff63d6613ed6ba04c7954707c790690/assets/playground/img/spot/spot-49-B.webp"
+    },
+    {
+      "id": "spot-34",
+      "title": "동네 마트 야채 코너",
+      "scene": "동네 마트 야채 코너. 나무 상자와 바구니에 토마토, 양배추, 가지, 호박, 사과가 가득하고 천막 아래 장바구니와 빈 가격표가 놓여 있다.",
+      "difficulty": "medium",
+      "width": 1152,
+      "height": 864,
+      "aspect": "4:3",
+      "imageA": "spot/spot-34-A.png",
+      "imageB": "/assets/playground/img/spot/spot-34-B.webp",
+      "imageA_webp": "spot/spot-34-A.webp",
+      "imageB_webp": "spot/spot-34-B.webp",
+      "diffCount": 5,
+      "outsideROIChangedRatio": 0.000176,
+      "verification": {
+        "threshold": 26,
+        "changedRatioThreshold26": 0.039047,
+        "outsideROIChangedRatio": 0.000176,
+        "outsideROIChangedRatio_liveBaseline": 0.000176,
+        "changedPixelsOutsideROI": 175,
+        "semanticClusterCount": 5,
+        "diffPixelsInBBox": [
+          14988,
+          9901,
+          7087,
+          4612,
+          2102
+        ],
+        "p1DiffId": 3,
+        "p1ChangedPixels": 7087,
+        "p1HotspotCoverage": 1.0,
+        "p1HotspotMethod": "grid",
+        "p1RepCenterClearance": 0.1448,
+        "method": "PNG 픽셀 차이(임계값 26/255) 분석 + A/B 육안 대조 (P1 색변경 1건을 삭제/교체로 재제작)",
+        "verifiedAt": "2026-12-24"
+      },
+      "diffs": [
+        {
+          "id": 1,
+          "key": "shopping_basket_color",
+          "label": "장바구니 색",
+          "description": "아래쪽 빨간 장바구니가 파란색으로 바뀌었어요.",
+          "x": 0.282,
+          "y": 0.75,
+          "r": 0.053,
+          "bbox": [
+            0.205,
+            0.718,
+            0.359,
+            0.846
+          ],
+          "hotspots": [
+            {
+              "x": 0.282,
+              "y": 0.75,
+              "r": 0.053
+            },
+            {
+              "x": 0.282,
+              "y": 0.814,
+              "r": 0.053
+            },
+            {
+              "x": 0.231,
+              "y": 0.75,
+              "r": 0.053
+            },
+            {
+              "x": 0.334,
+              "y": 0.75,
+              "r": 0.053
+            },
+            {
+              "x": 0.231,
+              "y": 0.814,
+              "r": 0.053
+            },
+            {
+              "x": 0.334,
+              "y": 0.814,
+              "r": 0.053
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "key": "cabbage_color",
+          "label": "양배추 색",
+          "description": "초록 양배추가 자주빛 양배추로 바뀌었어요.",
+          "x": 0.462,
+          "y": 0.51,
+          "r": 0.047,
+          "bbox": [
+            0.365,
+            0.425,
+            0.494,
+            0.538
+          ],
+          "hotspots": [
+            {
+              "x": 0.462,
+              "y": 0.51,
+              "r": 0.047
+            },
+            {
+              "x": 0.462,
+              "y": 0.453,
+              "r": 0.047
+            },
+            {
+              "x": 0.397,
+              "y": 0.51,
+              "r": 0.047
+            },
+            {
+              "x": 0.397,
+              "y": 0.453,
+              "r": 0.047
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "key": "banana_bunch_gone",
+          "label": "바나나 꾸러미 사라짐",
+          "description": "가운데 매달려 있던 바나나 꾸러미가 사라지고 빈 고리만 남았어요.",
+          "x": 0.483,
+          "y": 0.319,
+          "r": 0.054,
+          "bbox": [
+            0.4583,
+            0.2222,
+            0.5573,
+            0.3519
+          ],
+          "hotspots": [
+            {
+              "x": 0.483,
+              "y": 0.319,
+              "r": 0.054
+            },
+            {
+              "x": 0.483,
+              "y": 0.255,
+              "r": 0.054
+            },
+            {
+              "x": 0.533,
+              "y": 0.319,
+              "r": 0.054
+            },
+            {
+              "x": 0.533,
+              "y": 0.255,
+              "r": 0.054
+            }
+          ]
+        },
+        {
+          "id": 4,
+          "key": "apple_color",
+          "label": "사과 색",
+          "description": "오른쪽 아래 바구니의 초록 사과가 빨간 사과로 바뀌었어요.",
+          "x": 0.666,
+          "y": 0.743,
+          "r": 0.032,
+          "bbox": [
+            0.612,
+            0.698,
+            0.72,
+            0.758
+          ],
+          "hotspots": [
+            {
+              "x": 0.666,
+              "y": 0.743,
+              "r": 0.032
+            },
+            {
+              "x": 0.666,
+              "y": 0.713,
+              "r": 0.032
+            },
+            {
+              "x": 0.702,
+              "y": 0.743,
+              "r": 0.032
+            },
+            {
+              "x": 0.702,
+              "y": 0.713,
+              "r": 0.032
+            },
+            {
+              "x": 0.63,
+              "y": 0.743,
+              "r": 0.032
+            },
+            {
+              "x": 0.63,
+              "y": 0.713,
+              "r": 0.032
+            }
+          ]
+        },
+        {
+          "id": 5,
+          "key": "garlic_braid",
+          "label": "마늘 꾸러미",
+          "description": "오른쪽 창가의 흰 마늘 꾸러미가 자주빛 양파 꾸러미로 바뀌었어요.",
+          "x": 0.759,
+          "y": 0.329,
+          "r": 0.032,
+          "bbox": [
+            0.744,
+            0.256,
+            0.774,
+            0.353
+          ],
+          "hotspots": [
+            {
+              "x": 0.759,
+              "y": 0.329,
+              "r": 0.032
+            },
+            {
+              "x": 0.759,
+              "y": 0.28,
+              "r": 0.032
+            }
+          ]
+        }
+      ],
+      "tier": "batch1",
+      "cdnImageB": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@e6e4705a1ff63d6613ed6ba04c7954707c790690/assets/playground/img/spot/spot-34-B.webp"
+    },
+    {
+      "id": "spot-22",
+      "title": "아기자기한 젤라또·아이스크림 트럭",
+      "scene": "햇살 좋은 여름 거리에 선 민트색 젤라또·아이스크림 트럭. 분홍 줄무늬 차양과 지붕 위 소프트아이스크림 간판, 노란 파라솔 아래 작은 테이블과 의자, 바퀴 옆 화분이 아기자기하다.",
+      "difficulty": "easy",
+      "difficultyScore": 5,
+      "width": 1152,
+      "height": 864,
+      "aspect": "4:3",
+      "imageA": "spot/spot-22-A.png",
+      "imageB": "/assets/playground/img/spot/spot-22-B.webp",
+      "imageA_webp": "spot/spot-22-A.webp",
+      "imageB_webp": "spot/spot-22-B.webp",
+      "diffCount": 5,
+      "diffs": [
+        {
+          "id": 1,
+          "key": "swirl",
+          "label": "지붕 간판 아이스크림 색",
+          "description": "지붕 위 소프트아이스크림 간판의 분홍 소용돌이가 초콜릿 갈색으로 바뀌었어요.",
+          "x": 0.564,
+          "y": 0.3,
+          "r": 0.052,
+          "bbox": [
+            0.512,
+            0.238,
+            0.613,
+            0.363
+          ],
+          "hotspots": [
+            {
+              "x": 0.564,
+              "y": 0.3,
+              "r": 0.052
+            },
+            {
+              "x": 0.561,
+              "y": 0.3,
+              "r": 0.052
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "key": "awning_gone",
+          "label": "차양 사라짐",
+          "description": "트럭 창문 위에 드리워져 있던 줄무늬 차양이 사라졌어요.",
+          "x": 0.431,
+          "y": 0.462,
+          "r": 0.032,
+          "bbox": [
+            0.2786,
+            0.419,
+            0.5642,
+            0.5556
+          ],
+          "hotspots": [
+            {
+              "x": 0.431,
+              "y": 0.462,
+              "r": 0.032
+            },
+            {
+              "x": 0.461,
+              "y": 0.466,
+              "r": 0.032
+            },
+            {
+              "x": 0.386,
+              "y": 0.459,
+              "r": 0.032
+            },
+            {
+              "x": 0.494,
+              "y": 0.456,
+              "r": 0.032
+            },
+            {
+              "x": 0.341,
+              "y": 0.506,
+              "r": 0.032
+            },
+            {
+              "x": 0.336,
+              "y": 0.476,
+              "r": 0.032
+            },
+            {
+              "x": 0.324,
+              "y": 0.449,
+              "r": 0.032
+            },
+            {
+              "x": 0.539,
+              "y": 0.462,
+              "r": 0.032
+            },
+            {
+              "x": 0.536,
+              "y": 0.516,
+              "r": 0.032
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "key": "parasol",
+          "label": "파라솔 색",
+          "description": "테이블 위 노란 파라솔이 보라색으로 바뀌었어요.",
+          "x": 0.106,
+          "y": 0.514,
+          "r": 0.045,
+          "bbox": [
+            0.061,
+            0.46,
+            0.309,
+            0.568
+          ],
+          "hotspots": [
+            {
+              "x": 0.106,
+              "y": 0.514,
+              "r": 0.045
+            },
+            {
+              "x": 0.159,
+              "y": 0.514,
+              "r": 0.045
+            },
+            {
+              "x": 0.211,
+              "y": 0.514,
+              "r": 0.045
+            },
+            {
+              "x": 0.264,
+              "y": 0.514,
+              "r": 0.045
+            }
+          ]
+        },
+        {
+          "id": 4,
+          "key": "chair",
+          "label": "왼쪽 의자 색",
+          "description": "테이블 왼쪽 분홍 의자가 하늘색 의자로 바뀌었어요.",
+          "x": 0.111,
+          "y": 0.775,
+          "r": 0.049,
+          "bbox": [
+            0.066,
+            0.71,
+            0.155,
+            0.873
+          ],
+          "hotspots": [
+            {
+              "x": 0.111,
+              "y": 0.775,
+              "r": 0.049
+            },
+            {
+              "x": 0.111,
+              "y": 0.808,
+              "r": 0.049
+            }
+          ]
+        },
+        {
+          "id": 5,
+          "key": "flowers",
+          "label": "바퀴 옆 화분 꽃 색",
+          "description": "트럭 바퀴 옆 화분의 빨간 꽃이 노란 꽃으로 바뀌었어요.",
+          "x": 0.611,
+          "y": 0.781,
+          "r": 0.032,
+          "bbox": [
+            0.579,
+            0.755,
+            0.634,
+            0.807
+          ],
+          "hotspots": [
+            {
+              "x": 0.611,
+              "y": 0.781,
+              "r": 0.032
+            },
+            {
+              "x": 0.602,
+              "y": 0.781,
+              "r": 0.032
+            }
+          ]
+        }
+      ],
+      "verification": {
+        "threshold": 26,
+        "changedRatioThreshold26": 0.04346,
+        "outsideROIChangedRatio": 0.000614,
+        "outsideROIChangedRatio_liveBaseline": 0.000614,
+        "changedPixelsOutsideROI": 611,
+        "semanticClusterCount": 5,
+        "diffPixelsInBBox": [
+          9351,
+          17010,
+          10867,
+          5413,
+          1416
+        ],
+        "p1DiffId": 2,
+        "p1ChangedPixels": 16343,
+        "p1HotspotCoverage": 0.963,
+        "p1HotspotMethod": "greedy",
+        "p1RepCenterClearance": 0.1801,
+        "method": "PNG 픽셀 차이(임계값 26/255) 분석 + A/B 육안 대조 (P1 색변경 1건을 삭제/교체로 재제작)",
+        "verifiedAt": "2026-12-24"
+      },
+      "outsideROIChangedRatio": 0.000614,
+      "cdnImageB": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@e6e4705a1ff63d6613ed6ba04c7954707c790690/assets/playground/img/spot/spot-22-B.webp"
+    },
+    {
+      "id": "spot-10",
+      "title": "단풍 든 가을 공원 산책로와 오리 연못",
+      "scene": "붉고 노란 단풍이 물든 가을 공원 산책로. 나무 벤치와 자전거, 오리 연못, 가로등과 이정표가 있다.",
+      "difficulty": "easy",
+      "difficultyScore": 6,
+      "width": 1152,
+      "height": 864,
+      "aspect": "4:3",
+      "imageA": "spot/spot-10-A.png",
+      "imageB": "/assets/playground/img/spot/spot-10-B.webp",
+      "imageA_webp": "spot/spot-10-A.webp",
+      "imageB_webp": "spot/spot-10-B.webp",
+      "diffCount": 5,
+      "diffs": [
+        {
+          "id": 1,
+          "key": "scarf",
+          "label": "벤치 목도리 색",
+          "description": "벤치에 걸친 빨간 목도리가 하늘색 목도리로 바뀌었어요.",
+          "x": 0.205,
+          "y": 0.713,
+          "r": 0.075,
+          "bbox": [
+            0.135,
+            0.613,
+            0.275,
+            0.852
+          ],
+          "hotspots": [
+            {
+              "x": 0.205,
+              "y": 0.713,
+              "r": 0.075
+            },
+            {
+              "x": 0.205,
+              "y": 0.752,
+              "r": 0.075
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "key": "bag",
+          "label": "벤치 가방 색",
+          "description": "벤치 위 갈색 가방이 초록색 가방으로 바뀌었어요.",
+          "x": 0.283,
+          "y": 0.71,
+          "r": 0.04,
+          "bbox": [
+            0.243,
+            0.661,
+            0.329,
+            0.759
+          ],
+          "hotspots": [
+            {
+              "x": 0.283,
+              "y": 0.71,
+              "r": 0.04
+            },
+            {
+              "x": 0.289,
+              "y": 0.71,
+              "r": 0.04
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "key": "bicycle_gone",
+          "label": "자전거 사라짐",
+          "description": "나무 앞에 세워져 있던 자전거가 사라졌어요.",
+          "x": 0.309,
+          "y": 0.504,
+          "r": 0.06,
+          "bbox": [
+            0.2144,
+            0.3958,
+            0.4028,
+            0.5405
+          ],
+          "hotspots": [
+            {
+              "x": 0.309,
+              "y": 0.504,
+              "r": 0.06
+            },
+            {
+              "x": 0.309,
+              "y": 0.432,
+              "r": 0.06
+            },
+            {
+              "x": 0.371,
+              "y": 0.504,
+              "r": 0.06
+            },
+            {
+              "x": 0.371,
+              "y": 0.432,
+              "r": 0.06
+            },
+            {
+              "x": 0.246,
+              "y": 0.504,
+              "r": 0.06
+            },
+            {
+              "x": 0.246,
+              "y": 0.432,
+              "r": 0.06
+            }
+          ]
+        },
+        {
+          "id": 4,
+          "key": "pond",
+          "label": "연못 물빛",
+          "description": "연못 물빛이 파란색에서 초록빛으로 바뀌었어요.",
+          "x": 0.662,
+          "y": 0.706,
+          "r": 0.06,
+          "bbox": [
+            0.587,
+            0.585,
+            0.999,
+            0.828
+          ],
+          "hotspots": [
+            {
+              "x": 0.662,
+              "y": 0.706,
+              "r": 0.06
+            },
+            {
+              "x": 0.749,
+              "y": 0.706,
+              "r": 0.06
+            },
+            {
+              "x": 0.924,
+              "y": 0.706,
+              "r": 0.06
+            }
+          ]
+        },
+        {
+          "id": 5,
+          "key": "ducks",
+          "label": "오리",
+          "description": "연못의 흰 오리 두 마리가 노란 병아리로 바뀌었어요.",
+          "x": 0.806,
+          "y": 0.693,
+          "r": 0.048,
+          "bbox": [
+            0.749,
+            0.623,
+            0.926,
+            0.762
+          ],
+          "hotspots": [
+            {
+              "x": 0.806,
+              "y": 0.693,
+              "r": 0.048
+            },
+            {
+              "x": 0.838,
+              "y": 0.693,
+              "r": 0.048
+            },
+            {
+              "x": 0.869,
+              "y": 0.693,
+              "r": 0.048
+            }
+          ]
+        }
+      ],
+      "verification": {
+        "threshold": 26,
+        "changedRatioThreshold26": 0.098184,
+        "outsideROIChangedRatio": 0.00269,
+        "outsideROIChangedRatio_liveBaseline": 0.00269,
+        "changedPixelsOutsideROI": 2677,
+        "semanticClusterCount": 5,
+        "diffPixelsInBBox": [
+          14564,
+          4606,
+          10696,
+          66225,
+          22786
+        ],
+        "p1DiffId": 3,
+        "p1ChangedPixels": 10696,
+        "p1HotspotCoverage": 1.0,
+        "p1HotspotMethod": "grid",
+        "p1RepCenterClearance": 0.1567,
+        "method": "PNG 픽셀 차이(임계값 26/255) 분석 + A/B 육안 대조 (P1 색변경 1건을 삭제/교체로 재제작)",
+        "verifiedAt": "2026-12-24"
+      },
+      "outsideROIChangedRatio": 0.00269,
+      "cdnImageB": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@e6e4705a1ff63d6613ed6ba04c7954707c790690/assets/playground/img/spot/spot-10-B.webp"
+    },
+    {
+      "id": "spot-41",
+      "title": "회전목마가 있는 낮 놀이공원",
+      "scene": "구름 한 점 없는 낮의 놀이공원. 회전목마와 관람차, 솜사탕 수레, 팝콘 수레, 풍선 다발, 울긋불긋한 천막과 공원 벤치가 햇살 아래 반짝인다.",
+      "width": 1152,
+      "height": 864,
+      "aspect": "4:3",
+      "imageA": "spot/spot-41-A.png",
+      "imageB": "/assets/playground/img/spot/spot-41-B.webp",
+      "imageA_webp": "spot/spot-41-A.webp",
+      "imageB_webp": "spot/spot-41-B.webp",
+      "diffCount": 5,
+      "diffs": [
+        {
+          "id": 1,
+          "key": "carousel_roof",
+          "label": "회전목마 지붕 줄무늬",
+          "description": "회전목마 지붕의 빨간 줄무늬가 파란 줄무늬로 바뀌었어요.",
+          "x": 0.697,
+          "y": 0.375,
+          "r": 0.063,
+          "bbox": [
+            0.592,
+            0.2616,
+            0.8021,
+            0.4132
+          ],
+          "hotspots": [
+            {
+              "x": 0.697,
+              "y": 0.375,
+              "r": 0.063
+            },
+            {
+              "x": 0.697,
+              "y": 0.299,
+              "r": 0.063
+            },
+            {
+              "x": 0.627,
+              "y": 0.375,
+              "r": 0.063
+            },
+            {
+              "x": 0.767,
+              "y": 0.375,
+              "r": 0.063
+            },
+            {
+              "x": 0.627,
+              "y": 0.299,
+              "r": 0.063
+            },
+            {
+              "x": 0.767,
+              "y": 0.299,
+              "r": 0.063
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "key": "carousel_horse",
+          "label": "회전목마 말 색",
+          "description": "앞줄 한가운데의 흰 말이 분홍 말로 바뀌었어요.",
+          "x": 0.675,
+          "y": 0.657,
+          "r": 0.046,
+          "bbox": [
+            0.6519,
+            0.5729,
+            0.7431,
+            0.6852
+          ],
+          "hotspots": [
+            {
+              "x": 0.675,
+              "y": 0.657,
+              "r": 0.046
+            },
+            {
+              "x": 0.72,
+              "y": 0.657,
+              "r": 0.046
+            },
+            {
+              "x": 0.675,
+              "y": 0.601,
+              "r": 0.046
+            },
+            {
+              "x": 0.72,
+              "y": 0.601,
+              "r": 0.046
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "key": "balloon_color",
+          "label": "큰 풍선 색",
+          "description": "풍선 다발의 큰 빨간 풍선이 초록 풍선으로 바뀌었어요.",
+          "x": 0.923,
+          "y": 0.506,
+          "r": 0.032,
+          "bbox": [
+            0.9097,
+            0.4815,
+            0.9644,
+            0.5787
+          ],
+          "hotspots": [
+            {
+              "x": 0.923,
+              "y": 0.506,
+              "r": 0.032
+            },
+            {
+              "x": 0.951,
+              "y": 0.506,
+              "r": 0.032
+            },
+            {
+              "x": 0.923,
+              "y": 0.554,
+              "r": 0.032
+            },
+            {
+              "x": 0.951,
+              "y": 0.554,
+              "r": 0.032
+            }
+          ]
+        },
+        {
+          "id": 4,
+          "key": "popcorn_awning_gone",
+          "label": "팝콘 수레 차양 사라짐",
+          "description": "팝콘 수레 위에 있던 줄무늬 차양이 기둥과 함께 사라졌어요.",
+          "x": 0.288,
+          "y": 0.617,
+          "r": 0.075,
+          "bbox": [
+            0.1953,
+            0.5694,
+            0.3811,
+            0.7593
+          ],
+          "hotspots": [
+            {
+              "x": 0.288,
+              "y": 0.617,
+              "r": 0.075
+            },
+            {
+              "x": 0.35,
+              "y": 0.617,
+              "r": 0.075
+            },
+            {
+              "x": 0.288,
+              "y": 0.712,
+              "r": 0.075
+            },
+            {
+              "x": 0.35,
+              "y": 0.712,
+              "r": 0.075
+            }
+          ]
+        },
+        {
+          "id": 5,
+          "key": "bench_color",
+          "label": "공원 벤치 색",
+          "description": "왼쪽 공원 벤치가 나무색에서 파란색으로 바뀌었어요.",
+          "x": 0.099,
+          "y": 0.699,
+          "r": 0.036,
+          "bbox": [
+            0.046,
+            0.6771,
+            0.1884,
+            0.765
+          ],
+          "hotspots": [
+            {
+              "x": 0.099,
+              "y": 0.699,
+              "r": 0.036
+            },
+            {
+              "x": 0.099,
+              "y": 0.743,
+              "r": 0.036
+            },
+            {
+              "x": 0.135,
+              "y": 0.699,
+              "r": 0.036
+            },
+            {
+              "x": 0.135,
+              "y": 0.743,
+              "r": 0.036
+            },
+            {
+              "x": 0.064,
+              "y": 0.699,
+              "r": 0.036
+            },
+            {
+              "x": 0.064,
+              "y": 0.743,
+              "r": 0.036
+            },
+            {
+              "x": 0.171,
+              "y": 0.699,
+              "r": 0.036
+            },
+            {
+              "x": 0.171,
+              "y": 0.743,
+              "r": 0.036
+            }
+          ]
+        }
+      ],
+      "difficulty": "medium",
+      "outsideROIChangedRatio": 5.6e-05,
+      "verification": {
+        "threshold": 26,
+        "changedRatioThreshold26": 0.031775,
+        "outsideROIChangedRatio": 5.6e-05,
+        "outsideROIChangedRatio_liveBaseline": 5.6e-05,
+        "changedPixelsOutsideROI": 56,
+        "semanticClusterCount": 5,
+        "diffPixelsInBBox": [
+          6904,
+          1896,
+          3791,
+          11512,
+          7468
+        ],
+        "p1DiffId": 4,
+        "p1ChangedPixels": 11512,
+        "p1HotspotCoverage": 0.966,
+        "p1HotspotMethod": "grid",
+        "p1RepCenterClearance": 0.1988,
+        "method": "PNG 픽셀 차이(임계값 26/255) 분석 + A/B 육안 대조 (P1 색변경 1건을 삭제/교체로 재제작)",
+        "verifiedAt": "2026-12-24"
+      },
+      "tier": "batch1",
+      "cdnImageB": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@e6e4705a1ff63d6613ed6ba04c7954707c790690/assets/playground/img/spot/spot-41-B.webp"
+    },
+    {
+      "id": "spot-69",
+      "title": "어촌 마을 방파제 등대와 깃발",
+      "scene": "노을빛이 감도는 어촌 마을 항구. 방파제 끝에 빨간 줄무늬가 있는 흰 등대가 서 있고, 방파제 위로 알록달록한 삼각 깃발이 줄지어 걸려 있다. 항구에는 알록달록한 어선들이 떠 있고, 왼쪽 부두에는 목조 보트 창고와 나무 벤치, 나무 통, 게잡이 통발이 놓여 있다.",
+      "width": 1152,
+      "height": 864,
+      "aspect": "4:3",
+      "imageA": "spot/spot-69-A.png",
+      "imageB": "/assets/playground/img/spot/spot-69-B.webp",
+      "imageA_webp": "spot/spot-69-A.webp",
+      "imageB_webp": "spot/spot-69-B.webp",
+      "diffCount": 5,
+      "diffs": [
+        {
+          "id": 1,
+          "key": "lighthouse_stripe_color",
+          "label": "등대 줄무늬 색",
+          "description": "등대의 빨간 줄무늬가 파란 줄무늬로 바뀌었어요.",
+          "x": 0.836,
+          "y": 0.39,
+          "r": 0.032,
+          "bbox": [
+            0.8238,
+            0.3206,
+            0.8724,
+            0.5069
+          ],
+          "hotspots": [
+            {
+              "x": 0.836,
+              "y": 0.39,
+              "r": 0.032
+            },
+            {
+              "x": 0.86,
+              "y": 0.39,
+              "r": 0.032
+            },
+            {
+              "x": 0.836,
+              "y": 0.437,
+              "r": 0.032
+            },
+            {
+              "x": 0.86,
+              "y": 0.437,
+              "r": 0.032
+            },
+            {
+              "x": 0.836,
+              "y": 0.344,
+              "r": 0.032
+            },
+            {
+              "x": 0.86,
+              "y": 0.344,
+              "r": 0.032
+            },
+            {
+              "x": 0.836,
+              "y": 0.484,
+              "r": 0.032
+            },
+            {
+              "x": 0.86,
+              "y": 0.484,
+              "r": 0.032
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "key": "rowboat_gone",
+          "label": "나룻배 사라짐",
+          "description": "부두 옆에 매어 둔 나룻배가 사라졌어요.",
+          "x": 0.396,
+          "y": 0.799,
+          "r": 0.052,
+          "bbox": [
+            0.316,
+            0.7049,
+            0.5286,
+            0.8299
+          ],
+          "hotspots": [
+            {
+              "x": 0.396,
+              "y": 0.799,
+              "r": 0.052
+            },
+            {
+              "x": 0.449,
+              "y": 0.799,
+              "r": 0.052
+            },
+            {
+              "x": 0.449,
+              "y": 0.736,
+              "r": 0.052
+            },
+            {
+              "x": 0.396,
+              "y": 0.736,
+              "r": 0.052
+            },
+            {
+              "x": 0.502,
+              "y": 0.736,
+              "r": 0.052
+            },
+            {
+              "x": 0.343,
+              "y": 0.799,
+              "r": 0.052
+            },
+            {
+              "x": 0.343,
+              "y": 0.736,
+              "r": 0.052
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "key": "bench_color",
+          "label": "부두 벤치 색",
+          "description": "왼쪽 부두의 나무 벤치가 초록색으로 바뀌었어요.",
+          "x": 0.092,
+          "y": 0.818,
+          "r": 0.075,
+          "bbox": [
+            0.053,
+            0.772,
+            0.2109,
+            0.9572
+          ],
+          "hotspots": [
+            {
+              "x": 0.092,
+              "y": 0.818,
+              "r": 0.075
+            },
+            {
+              "x": 0.171,
+              "y": 0.818,
+              "r": 0.075
+            },
+            {
+              "x": 0.092,
+              "y": 0.911,
+              "r": 0.075
+            },
+            {
+              "x": 0.171,
+              "y": 0.911,
+              "r": 0.075
+            }
+          ]
+        },
+        {
+          "id": 4,
+          "key": "boathouse_roof_color",
+          "label": "보트 창고 지붕 색",
+          "description": "왼쪽 목조 보트 창고의 갈색 지붕이 빨간색으로 바뀌었어요.",
+          "x": 0.152,
+          "y": 0.521,
+          "r": 0.043,
+          "bbox": [
+            0.0738,
+            0.4954,
+            0.2309,
+            0.5995
+          ],
+          "hotspots": [
+            {
+              "x": 0.152,
+              "y": 0.521,
+              "r": 0.043
+            },
+            {
+              "x": 0.152,
+              "y": 0.573,
+              "r": 0.043
+            },
+            {
+              "x": 0.1,
+              "y": 0.521,
+              "r": 0.043
+            },
+            {
+              "x": 0.1,
+              "y": 0.573,
+              "r": 0.043
+            },
+            {
+              "x": 0.205,
+              "y": 0.521,
+              "r": 0.043
+            },
+            {
+              "x": 0.205,
+              "y": 0.573,
+              "r": 0.043
+            }
+          ]
+        },
+        {
+          "id": 5,
+          "key": "barrel_color",
+          "label": "나무 통 색",
+          "description": "부두에 놓인 나무 통 두 개가 보라색으로 바뀌었어요.",
+          "x": 0.558,
+          "y": 0.852,
+          "r": 0.05,
+          "bbox": [
+            0.5347,
+            0.8218,
+            0.6293,
+            0.9433
+          ],
+          "hotspots": [
+            {
+              "x": 0.558,
+              "y": 0.852,
+              "r": 0.05
+            },
+            {
+              "x": 0.606,
+              "y": 0.852,
+              "r": 0.05
+            },
+            {
+              "x": 0.558,
+              "y": 0.913,
+              "r": 0.05
+            },
+            {
+              "x": 0.606,
+              "y": 0.913,
+              "r": 0.05
+            }
+          ]
+        }
+      ],
+      "difficulty": "medium",
+      "outsideROIChangedRatio": 8.7e-05,
+      "verification": {
+        "threshold": 26,
+        "changedRatioThreshold26": 0.044375,
+        "outsideROIChangedRatio": 8.7e-05,
+        "outsideROIChangedRatio_liveBaseline": 8.7e-05,
+        "changedPixelsOutsideROI": 87,
+        "semanticClusterCount": 5,
+        "diffPixelsInBBox": [
+          3551,
+          13178,
+          10667,
+          10098,
+          6587
+        ],
+        "p1DiffId": 2,
+        "p1ChangedPixels": 13178,
+        "p1HotspotCoverage": 1.0,
+        "p1HotspotMethod": "grid",
+        "p1RepCenterClearance": 0.1668,
+        "method": "PNG 픽셀 차이(임계값 26/255) 분석 + A/B 육안 대조 (P1 색변경 1건을 삭제/교체로 재제작)",
+        "verifiedAt": "2026-12-24"
+      },
+      "tier": "batch2",
+      "cdnImageB": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@e6e4705a1ff63d6613ed6ba04c7954707c790690/assets/playground/img/spot/spot-69-B.webp"
+    },
+    {
+      "id": "spot-97",
+      "title": "봄날 벚꽃 터널 아래 자전거 산책길",
+      "scene": "벚꽃이 활짝 핀 봄날 산책길. 벚꽃 터널 아래로 자전거가 놓여 있고, 왼쪽 잔디에는 피크닉 돗자리와 바구니가 펼쳐져 있다. 오른쪽에는 나무 벤치와 돌 음수대가 있고, 작은 나무다리와 개울이 이어진다.",
+      "width": 1152,
+      "height": 864,
+      "aspect": "4:3",
+      "imageA": "spot/spot-97-A.png",
+      "imageB": "/assets/playground/img/spot/spot-97-B.webp",
+      "imageA_webp": "spot/spot-97-A.webp",
+      "imageB_webp": "spot/spot-97-B.webp",
+      "diffCount": 5,
+      "diffs": [
+        {
+          "id": 1,
+          "key": "bicycle_color",
+          "label": "자전거 색",
+          "description": "울타리 옆 자전거 프레임이 분홍색에서 초록색으로 바뀌었어요.",
+          "x": 0.372,
+          "y": 0.765,
+          "r": 0.044,
+          "bbox": [
+            0.2969,
+            0.7384,
+            0.3976,
+            0.8461
+          ],
+          "hotspots": [
+            {
+              "x": 0.372,
+              "y": 0.765,
+              "r": 0.044
+            },
+            {
+              "x": 0.372,
+              "y": 0.819,
+              "r": 0.044
+            },
+            {
+              "x": 0.322,
+              "y": 0.765,
+              "r": 0.044
+            },
+            {
+              "x": 0.322,
+              "y": 0.819,
+              "r": 0.044
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "key": "mat_to_table",
+          "label": "돗자리가 나무 테이블로",
+          "description": "잔디 위 분홍 돗자리가 낮은 나무 피크닉 테이블로 바뀌었어요.",
+          "x": 0.27,
+          "y": 0.671,
+          "r": 0.032,
+          "bbox": [
+            0.105,
+            0.6181,
+            0.296,
+            0.7338
+          ],
+          "hotspots": [
+            {
+              "x": 0.27,
+              "y": 0.671,
+              "r": 0.032
+            },
+            {
+              "x": 0.223,
+              "y": 0.688,
+              "r": 0.032
+            },
+            {
+              "x": 0.183,
+              "y": 0.721,
+              "r": 0.032
+            },
+            {
+              "x": 0.165,
+              "y": 0.721,
+              "r": 0.032
+            },
+            {
+              "x": 0.233,
+              "y": 0.635,
+              "r": 0.032
+            },
+            {
+              "x": 0.145,
+              "y": 0.721,
+              "r": 0.032
+            },
+            {
+              "x": 0.107,
+              "y": 0.695,
+              "r": 0.032
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "key": "basket_color",
+          "label": "피크닉 바구니 색",
+          "description": "돗자리 위 나무 바구니가 빨간색으로 바뀌었어요.",
+          "x": 0.15,
+          "y": 0.643,
+          "r": 0.026,
+          "bbox": [
+            0.1319,
+            0.5856,
+            0.2031,
+            0.662
+          ],
+          "hotspots": [
+            {
+              "x": 0.15,
+              "y": 0.643,
+              "r": 0.026
+            },
+            {
+              "x": 0.175,
+              "y": 0.643,
+              "r": 0.026
+            },
+            {
+              "x": 0.15,
+              "y": 0.605,
+              "r": 0.026
+            },
+            {
+              "x": 0.175,
+              "y": 0.605,
+              "r": 0.026
+            }
+          ]
+        },
+        {
+          "id": 4,
+          "key": "bench_color",
+          "label": "나무 벤치 색",
+          "description": "오른쪽 나무 벤치가 하늘색으로 바뀌었어요.",
+          "x": 0.781,
+          "y": 0.78,
+          "r": 0.058,
+          "bbox": [
+            0.7014,
+            0.6748,
+            0.8602,
+            0.8148
+          ],
+          "hotspots": [
+            {
+              "x": 0.781,
+              "y": 0.78,
+              "r": 0.058
+            },
+            {
+              "x": 0.781,
+              "y": 0.71,
+              "r": 0.058
+            },
+            {
+              "x": 0.834,
+              "y": 0.78,
+              "r": 0.058
+            },
+            {
+              "x": 0.834,
+              "y": 0.71,
+              "r": 0.058
+            },
+            {
+              "x": 0.728,
+              "y": 0.78,
+              "r": 0.058
+            },
+            {
+              "x": 0.728,
+              "y": 0.71,
+              "r": 0.058
+            }
+          ]
+        },
+        {
+          "id": 5,
+          "key": "fountain_color",
+          "label": "돌 음수대 색",
+          "description": "오른쪽 아래 돌 음수대가 노란색으로 바뀌었어요.",
+          "x": 0.925,
+          "y": 0.86,
+          "r": 0.044,
+          "bbox": [
+            0.8646,
+            0.7176,
+            0.9453,
+            0.9456
+          ],
+          "hotspots": [
+            {
+              "x": 0.925,
+              "y": 0.86,
+              "r": 0.044
+            },
+            {
+              "x": 0.925,
+              "y": 0.803,
+              "r": 0.044
+            },
+            {
+              "x": 0.885,
+              "y": 0.86,
+              "r": 0.044
+            },
+            {
+              "x": 0.885,
+              "y": 0.803,
+              "r": 0.044
+            },
+            {
+              "x": 0.925,
+              "y": 0.917,
+              "r": 0.044
+            },
+            {
+              "x": 0.885,
+              "y": 0.917,
+              "r": 0.044
+            },
+            {
+              "x": 0.925,
+              "y": 0.746,
+              "r": 0.044
+            },
+            {
+              "x": 0.885,
+              "y": 0.746,
+              "r": 0.044
+            }
+          ]
+        }
+      ],
+      "difficulty": "easy",
+      "outsideROIChangedRatio": 0.000258,
+      "verification": {
+        "threshold": 26,
+        "changedRatioThreshold26": 0.037024,
+        "outsideROIChangedRatio": 0.000258,
+        "outsideROIChangedRatio_liveBaseline": 0.000258,
+        "changedPixelsOutsideROI": 257,
+        "semanticClusterCount": 5,
+        "diffPixelsInBBox": [
+          2927,
+          10750,
+          3093,
+          11761,
+          10415
+        ],
+        "p1DiffId": 2,
+        "p1ChangedPixels": 9148,
+        "p1HotspotCoverage": 0.824,
+        "p1HotspotMethod": "greedy",
+        "p1RepCenterClearance": 0.1218,
+        "method": "PNG 픽셀 차이(임계값 26/255) 분석 + A/B 육안 대조 (P1 색변경 1건을 삭제/교체로 재제작)",
+        "verifiedAt": "2026-12-24"
+      },
+      "tier": "batch3",
+      "cdnImageB": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@e6e4705a1ff63d6613ed6ba04c7954707c790690/assets/playground/img/spot/spot-97-B.webp"
+    },
+    {
+      "id": "spot-86",
+      "title": "밤하늘 반딧불이 춤추는 숲속 연못",
+      "scene": "반딧불이가 춤추는 밤 숲속 연못. 보름달과 별이 비치는 물 위에 나룻배와 나무 부두, 등불과 개구리, 수련이 떠 있다.",
+      "difficulty": "medium",
+      "width": 1152,
+      "height": 864,
+      "aspect": "4:3",
+      "imageA": "spot/spot-86-A.png",
+      "imageB": "/assets/playground/img/spot/spot-86-B.webp",
+      "imageA_webp": "spot/spot-86-A.webp",
+      "imageB_webp": "spot/spot-86-B.webp",
+      "diffCount": 5,
+      "outsideROIChangedRatio": 7e-05,
+      "verification": {
+        "threshold": 26,
+        "changedRatioThreshold26": 0.044587,
+        "outsideROIChangedRatio": 7e-05,
+        "outsideROIChangedRatio_liveBaseline": 7e-05,
+        "changedPixelsOutsideROI": 70,
+        "semanticClusterCount": 5,
+        "diffPixelsInBBox": [
+          18078,
+          10600,
+          2632,
+          12420,
+          579
+        ],
+        "p1DiffId": 4,
+        "p1ChangedPixels": 12420,
+        "p1HotspotCoverage": 0.986,
+        "p1HotspotMethod": "grid",
+        "p1RepCenterClearance": 0.2428,
+        "method": "PNG 픽셀 차이(임계값 26/255) 분석 + A/B 육안 대조 (P1 색변경 1건을 삭제/교체로 재제작)",
+        "verifiedAt": "2026-12-24"
+      },
+      "diffs": [
+        {
+          "id": 1,
+          "key": "boat_color",
+          "label": "나룻배 색",
+          "description": "부두에 묶인 나무 나룻배가 빨간색으로 바뀌었어요.",
+          "x": 0.507,
+          "y": 0.703,
+          "r": 0.075,
+          "bbox": [
+            0.455,
+            0.648,
+            0.662,
+            0.866
+          ],
+          "hotspots": [
+            {
+              "x": 0.507,
+              "y": 0.703,
+              "r": 0.075
+            },
+            {
+              "x": 0.61,
+              "y": 0.703,
+              "r": 0.075
+            },
+            {
+              "x": 0.507,
+              "y": 0.811,
+              "r": 0.075
+            },
+            {
+              "x": 0.61,
+              "y": 0.811,
+              "r": 0.075
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "key": "moon_color",
+          "label": "달 색",
+          "description": "하늘의 보름달이 크림색에서 주황빛으로 바뀌었어요.",
+          "x": 0.33,
+          "y": 0.1,
+          "r": 0.056,
+          "bbox": [
+            0.304,
+            0.066,
+            0.41,
+            0.203
+          ],
+          "hotspots": [
+            {
+              "x": 0.33,
+              "y": 0.1,
+              "r": 0.056
+            },
+            {
+              "x": 0.33,
+              "y": 0.168,
+              "r": 0.056
+            },
+            {
+              "x": 0.383,
+              "y": 0.1,
+              "r": 0.056
+            },
+            {
+              "x": 0.383,
+              "y": 0.168,
+              "r": 0.056
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "key": "frog_color",
+          "label": "개구리 색",
+          "description": "수련 위에 앉은 초록 개구리가 보라색으로 바뀌었어요.",
+          "x": 0.286,
+          "y": 0.852,
+          "r": 0.032,
+          "bbox": [
+            0.24,
+            0.795,
+            0.302,
+            0.87
+          ],
+          "hotspots": [
+            {
+              "x": 0.286,
+              "y": 0.852,
+              "r": 0.032
+            },
+            {
+              "x": 0.255,
+              "y": 0.852,
+              "r": 0.032
+            },
+            {
+              "x": 0.286,
+              "y": 0.814,
+              "r": 0.032
+            },
+            {
+              "x": 0.255,
+              "y": 0.814,
+              "r": 0.032
+            }
+          ]
+        },
+        {
+          "id": 4,
+          "key": "dock_lantern_gone",
+          "label": "부두 등불 사라짐",
+          "description": "부두 위에 놓여 있던 랜턴이 불빛과 함께 사라졌어요.",
+          "x": 0.749,
+          "y": 0.677,
+          "r": 0.065,
+          "bbox": [
+            0.6693,
+            0.5509,
+            0.829,
+            0.7188
+          ],
+          "hotspots": [
+            {
+              "x": 0.749,
+              "y": 0.677,
+              "r": 0.065
+            },
+            {
+              "x": 0.749,
+              "y": 0.593,
+              "r": 0.065
+            },
+            {
+              "x": 0.802,
+              "y": 0.677,
+              "r": 0.065
+            },
+            {
+              "x": 0.802,
+              "y": 0.593,
+              "r": 0.065
+            }
+          ]
+        },
+        {
+          "id": 5,
+          "key": "water_lily_color",
+          "label": "왼쪽 수련 색",
+          "description": "연못 왼쪽 바위 곁 흰 수련 꽃이 분홍색으로 바뀌었어요.",
+          "x": 0.137,
+          "y": 0.622,
+          "r": 0.032,
+          "bbox": [
+            0.122,
+            0.609,
+            0.152,
+            0.635
+          ],
+          "hotspots": [
+            {
+              "x": 0.137,
+              "y": 0.622,
+              "r": 0.032
+            }
+          ]
+        }
+      ],
+      "tier": "batch3",
+      "cdnImageB": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@e6e4705a1ff63d6613ed6ba04c7954707c790690/assets/playground/img/spot/spot-86-B.webp"
+    },
+    {
+      "id": "spot-98",
+      "title": "도심 공원 돌 분수대와 잔디 광장",
+      "scene": "도시 빌딩 숲 사이 넓은 공원 잔디 광장. 가운데 큰 돌 분수대에서 물이 쏟아지고, 앞쪽 나무 벤치와 꽃 화단, 오른쪽에는 커다란 돌 화분이 놓여 있다. 왼쪽에는 줄무늬 차양 꽃 수레가 있고, 하늘에는 마름모 연이 떠 있다.",
+      "width": 1152,
+      "height": 864,
+      "aspect": "4:3",
+      "imageA": "spot/spot-98-A.png",
+      "imageB": "/assets/playground/img/spot/spot-98-B.webp",
+      "imageA_webp": "spot/spot-98-A.webp",
+      "imageB_webp": "spot/spot-98-B.webp",
+      "diffCount": 5,
+      "diffs": [
+        {
+          "id": 1,
+          "key": "fountain_water_color",
+          "label": "분수 물 색",
+          "description": "분수대 물이 연한 파란색에서 분홍색으로 바뀌었어요.",
+          "x": 0.501,
+          "y": 0.681,
+          "r": 0.032,
+          "bbox": [
+            0.322,
+            0.6331,
+            0.6797,
+            0.6968
+          ],
+          "hotspots": [
+            {
+              "x": 0.501,
+              "y": 0.681,
+              "r": 0.032
+            },
+            {
+              "x": 0.501,
+              "y": 0.649,
+              "r": 0.032
+            },
+            {
+              "x": 0.572,
+              "y": 0.681,
+              "r": 0.032
+            },
+            {
+              "x": 0.572,
+              "y": 0.649,
+              "r": 0.032
+            },
+            {
+              "x": 0.429,
+              "y": 0.681,
+              "r": 0.032
+            },
+            {
+              "x": 0.429,
+              "y": 0.649,
+              "r": 0.032
+            },
+            {
+              "x": 0.644,
+              "y": 0.681,
+              "r": 0.032
+            },
+            {
+              "x": 0.644,
+              "y": 0.649,
+              "r": 0.032
+            },
+            {
+              "x": 0.358,
+              "y": 0.681,
+              "r": 0.032
+            },
+            {
+              "x": 0.358,
+              "y": 0.649,
+              "r": 0.032
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "key": "kite_gone",
+          "label": "연 사라짐",
+          "description": "하늘에 떠 있던 마름모 연이 사라졌어요.",
+          "x": 0.612,
+          "y": 0.161,
+          "r": 0.075,
+          "bbox": [
+            0.5156,
+            0.1042,
+            0.7075,
+            0.3333
+          ],
+          "hotspots": [
+            {
+              "x": 0.612,
+              "y": 0.161,
+              "r": 0.075
+            },
+            {
+              "x": 0.676,
+              "y": 0.161,
+              "r": 0.075
+            },
+            {
+              "x": 0.548,
+              "y": 0.161,
+              "r": 0.075
+            },
+            {
+              "x": 0.612,
+              "y": 0.276,
+              "r": 0.075
+            },
+            {
+              "x": 0.676,
+              "y": 0.276,
+              "r": 0.075
+            },
+            {
+              "x": 0.548,
+              "y": 0.276,
+              "r": 0.075
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "key": "bench_color",
+          "label": "앞쪽 벤치 색",
+          "description": "왼쪽 앞 나무 벤치가 초록색으로 바뀌었어요.",
+          "x": 0.208,
+          "y": 0.802,
+          "r": 0.057,
+          "bbox": [
+            0.1189,
+            0.7674,
+            0.2969,
+            0.9051
+          ],
+          "hotspots": [
+            {
+              "x": 0.208,
+              "y": 0.802,
+              "r": 0.057
+            },
+            {
+              "x": 0.208,
+              "y": 0.871,
+              "r": 0.057
+            },
+            {
+              "x": 0.149,
+              "y": 0.802,
+              "r": 0.057
+            },
+            {
+              "x": 0.149,
+              "y": 0.871,
+              "r": 0.057
+            },
+            {
+              "x": 0.267,
+              "y": 0.802,
+              "r": 0.057
+            },
+            {
+              "x": 0.267,
+              "y": 0.871,
+              "r": 0.057
+            }
+          ]
+        },
+        {
+          "id": 4,
+          "key": "cart_awning_gone",
+          "label": "꽃 수레 차양 사라짐",
+          "description": "꽃 수레 위에 있던 줄무늬 차양이 사라졌어요.",
+          "x": 0.284,
+          "y": 0.492,
+          "r": 0.032,
+          "bbox": [
+            0.2422,
+            0.4792,
+            0.3542,
+            0.5324
+          ],
+          "hotspots": [
+            {
+              "x": 0.284,
+              "y": 0.492,
+              "r": 0.032
+            },
+            {
+              "x": 0.312,
+              "y": 0.492,
+              "r": 0.032
+            },
+            {
+              "x": 0.284,
+              "y": 0.519,
+              "r": 0.032
+            },
+            {
+              "x": 0.312,
+              "y": 0.519,
+              "r": 0.032
+            },
+            {
+              "x": 0.256,
+              "y": 0.492,
+              "r": 0.032
+            },
+            {
+              "x": 0.256,
+              "y": 0.519,
+              "r": 0.032
+            },
+            {
+              "x": 0.34,
+              "y": 0.492,
+              "r": 0.032
+            },
+            {
+              "x": 0.34,
+              "y": 0.519,
+              "r": 0.032
+            }
+          ]
+        },
+        {
+          "id": 5,
+          "key": "urn_planter_color",
+          "label": "돌 화분 색",
+          "description": "오른쪽 아래 커다란 돌 화분이 보라색으로 바뀌었어요.",
+          "x": 0.847,
+          "y": 0.851,
+          "r": 0.062,
+          "bbox": [
+            0.8099,
+            0.8137,
+            0.9583,
+            0.963
+          ],
+          "hotspots": [
+            {
+              "x": 0.847,
+              "y": 0.851,
+              "r": 0.062
+            },
+            {
+              "x": 0.847,
+              "y": 0.926,
+              "r": 0.062
+            },
+            {
+              "x": 0.921,
+              "y": 0.851,
+              "r": 0.062
+            },
+            {
+              "x": 0.921,
+              "y": 0.926,
+              "r": 0.062
+            }
+          ]
+        }
+      ],
+      "difficulty": "easy",
+      "outsideROIChangedRatio": 0.000492,
+      "verification": {
+        "threshold": 26,
+        "changedRatioThreshold26": 0.04025,
+        "outsideROIChangedRatio": 0.000492,
+        "outsideROIChangedRatio_liveBaseline": 0.000492,
+        "changedPixelsOutsideROI": 490,
+        "semanticClusterCount": 5,
+        "diffPixelsInBBox": [
+          11652,
+          3444,
+          11596,
+          3682,
+          9198
+        ],
+        "p1DiffId": 4,
+        "p1ChangedPixels": 3682,
+        "p1HotspotCoverage": 1.0,
+        "p1HotspotMethod": "grid",
+        "p1RepCenterClearance": 0.2446,
+        "method": "PNG 픽셀 차이(임계값 26/255) 분석 + A/B 육안 대조 (P1 색변경 1건을 삭제/교체로 재제작)",
+        "verifiedAt": "2026-12-24"
+      },
+      "tier": "batch3",
+      "cdnImageB": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@e6e4705a1ff63d6613ed6ba04c7954707c790690/assets/playground/img/spot/spot-98-B.webp"
+    }
+  ]
+}
