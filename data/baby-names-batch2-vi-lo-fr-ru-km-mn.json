@@ -1,0 +1,5140 @@
+{
+  "meta": {
+    "title": "디픽넷 놀이터 우리아이 작명 글로벌 11개국 이름 풀 — 2차 (vi·lo·fr·ru·km·mn)",
+    "schemaVersion": 1,
+    "version": "batch2-20261225",
+    "generatedAt": "2026-12-25",
+    "batch": 2,
+    "batchCountries": [
+      "vi",
+      "lo",
+      "fr",
+      "ru",
+      "km",
+      "mn"
+    ],
+    "batch1Ref": "data/baby-names-batch1-ko-en-th-ja-zh.json",
+    "allCountries": [
+      "ko",
+      "en",
+      "th",
+      "ja",
+      "zh",
+      "vi",
+      "lo",
+      "fr",
+      "ru",
+      "km",
+      "mn"
+    ],
+    "totalNames": 780,
+    "counts": {
+      "vi": {
+        "boy": 45,
+        "girl": 45,
+        "neutral": 40,
+        "total": 130
+      },
+      "lo": {
+        "boy": 45,
+        "girl": 45,
+        "neutral": 40,
+        "total": 130
+      },
+      "fr": {
+        "boy": 45,
+        "girl": 45,
+        "neutral": 40,
+        "total": 130
+      },
+      "ru": {
+        "boy": 45,
+        "girl": 45,
+        "neutral": 40,
+        "total": 130
+      },
+      "km": {
+        "boy": 45,
+        "girl": 45,
+        "neutral": 40,
+        "total": 130
+      },
+      "mn": {
+        "boy": 45,
+        "girl": 45,
+        "neutral": 40,
+        "total": 130
+      }
+    },
+    "nameFields": [
+      "name",
+      "romanized",
+      "meaning",
+      "vibe"
+    ],
+    "optionalFields": {},
+    "vibes": [
+      "클래식",
+      "감성",
+      "세련",
+      "밝은",
+      "전통"
+    ],
+    "vibesNote": "vibe는 1차 및 기존 ko 데이터(banks.js window.PGB.baby)의 mood 5종(클래식·감성·세련·밝은·전통)과 같은 값이라 기존 필터를 모든 국가에 그대로 쓸 수 있습니다.",
+    "meaningFormat": "meaning은 해당 국가 언어 우선, ' · ' 뒤에 한국어 뜻풀이를 병기했습니다.",
+    "notice": "이 파일의 이름과 뜻풀이는 디픽넷이 직접 작성한 참고용 작명 데이터입니다. 아이의 미래를 단정하지 않으며, 부모의 바람을 담은 뜻풀이만 제공합니다. 각 이름은 저작권 문제가 없는 일반적인 인기·전통 이름이며, 출생신고 전에는 해당 국가의 공식 명명 규정을 한 번 더 확인해 주세요.",
+    "usage": "countries[code]에서 국가를 고르고, familyNameLabel·familyNamePlaceholder·nameOrder로 성씨 입력칸과 표시 순서를 정합니다. names.boy/girl/neutral 배열에서 {name, romanized, meaning, vibe}를 무작위로 뽑거나 vibe로 필터링하면 됩니다. surnameExamples + 이름을 붙여 성명을 만들고, poolNotes에 성별 무관 풀에 대한 설명이 있으면 함께 표시하면 됩니다."
+  },
+  "countries": {
+    "vi": {
+      "code": "vi",
+      "nativeName": "Việt Nam",
+      "englishName": "Vietnam",
+      "languageName": "Tiếng Việt",
+      "flag": "🇻🇳",
+      "familyNameLabel": "Họ",
+      "familyNamePlaceholder": "VD: Nguyễn, Trần, Lê",
+      "familyNameLabelKo": "성씨(호)",
+      "familyNamePlaceholderKo": "예: Nguyễn, Trần, Lê",
+      "nameOrder": "family-given",
+      "nameOrderExample": "Nguyễn Văn An",
+      "surnameExamples": [
+        "Nguyễn",
+        "Trần",
+        "Lê",
+        "Phạm",
+        "Hoàng",
+        "Huỳnh",
+        "Phan",
+        "Vũ",
+        "Võ",
+        "Đặng",
+        "Bùi",
+        "Đỗ",
+        "Hồ",
+        "Ngô",
+        "Dương",
+        "Lý",
+        "Đinh",
+        "Trịnh",
+        "Mai",
+        "Tạ"
+      ],
+      "tips": [
+        "베트남 이름은 성(호)을 먼저 쓰고 이름을 뒤에 쓰며, 이름은 보통 두 글자(예: Minh Anh, Quốc Bảo)로 짓습니다. 일상에서는 이름만 부르거나 성을 붙여 부릅니다.",
+        "많은 가정이 이름 가운데에 Văn(남), Thị(여) 같은 중간 이름을 넣거나 Ngọc·Minh·Bảo·Gia 같은 글자를 써서 남녀 모두에게 어울리는 이름을 짓습니다.",
+        "이름은 대개 베트남어·한자어(Hán Việt)의 뜻으로 덕망, 지혜, 평안을 기원하며, 부모가 글자마다 뜻을 따져 짓는 경우가 많습니다."
+      ],
+      "tipsLocal": [
+        "Tên tiếng Việt thường viết họ trước rồi đến tên, tên thường gồm hai tiếng như Minh Anh, Quốc Bảo; hằng ngày người Việt hay gọi bằng tên riêng.",
+        "Nhiều gia đình dùng tên đệm Văn (nam), Thị (nữ) hoặc các chữ Ngọc, Minh, Bảo, Gia cho cả nam và nữ.",
+        "Tên thường gửi gắm ước vọng về đức hạnh, trí tuệ và bình an; cha mẹ hay xem nghĩa Hán Việt của từng chữ khi đặt tên."
+      ],
+      "poolNotes": {
+        "neutral": "성별 구분 없이 쓰기 좋은 두 글자 이름 조합"
+      },
+      "names": {
+        "boy": [
+          {
+            "name": "Anh Tuấn",
+            "romanized": "Anh Tuan",
+            "meaning": "Anh tuấn tú, xuất sắc · 빼어나게 준수한 사람",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Quốc Bảo",
+            "romanized": "Quoc Bao",
+            "meaning": "Bảo vật của đất nước · 나라의 보물",
+            "vibe": "전통"
+          },
+          {
+            "name": "Minh Khang",
+            "romanized": "Minh Khang",
+            "meaning": "Sáng suốt và an khang · 총명하고 건강하며 평안함",
+            "vibe": "밝은"
+          },
+          {
+            "name": "Gia Bảo",
+            "romanized": "Gia Bao",
+            "meaning": "Báu vật của gia đình · 가문의 보물",
+            "vibe": "세련"
+          },
+          {
+            "name": "Đức Thịnh",
+            "romanized": "Duc Thinh",
+            "meaning": "Đức hạnh và thịnh vượng · 덕망과 번영",
+            "vibe": "전통"
+          },
+          {
+            "name": "Tuấn Kiệt",
+            "romanized": "Tuan Kiet",
+            "meaning": "Người tài giỏi xuất chúng · 뛰어난 인재",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Hữu Phúc",
+            "romanized": "Huu Phuc",
+            "meaning": "Có được phúc lành · 복을 지닌 사람",
+            "vibe": "감성"
+          },
+          {
+            "name": "Công Thành",
+            "romanized": "Cong Thanh",
+            "meaning": "Thành công rực rỡ · 눈부신 성공",
+            "vibe": "세련"
+          },
+          {
+            "name": "Văn Hùng",
+            "romanized": "Van Hung",
+            "meaning": "Người mạnh mẽ, anh hùng · 강하고 영웅다운 사람",
+            "vibe": "전통"
+          },
+          {
+            "name": "Quang Huy",
+            "romanized": "Quang Huy",
+            "meaning": "Ánh sáng rực rỡ · 찬란한 빛",
+            "vibe": "밝은"
+          },
+          {
+            "name": "Minh Quân",
+            "romanized": "Minh Quan",
+            "meaning": "Vị vua sáng suốt · 현명한 군주",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Hoàng Long",
+            "romanized": "Hoang Long",
+            "meaning": "Rồng vàng thời thịnh vượng · 황금빛 용",
+            "vibe": "전통"
+          },
+          {
+            "name": "Trung Kiên",
+            "romanized": "Trung Kien",
+            "meaning": "Trung thành và kiên định · 충직하고 굳건함",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Bảo Long",
+            "romanized": "Bao Long",
+            "meaning": "Rồng quý báu · 귀한 용",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Đình Khoa",
+            "romanized": "Dinh Khoa",
+            "meaning": "Người đỗ đạt khoa bảng · 과거에 급제한 학자",
+            "vibe": "전통"
+          },
+          {
+            "name": "Thành Đạt",
+            "romanized": "Thanh Dat",
+            "meaning": "Thành công và đạt được ý nguyện · 성공과 성취",
+            "vibe": "밝은"
+          },
+          {
+            "name": "Xuân Bách",
+            "romanized": "Xuan Bach",
+            "meaning": "Mùa xuân trăm hoa, tươi trẻ · 백화가 피는 봄날처럼 싱그러움",
+            "vibe": "감성"
+          },
+          {
+            "name": "Hải Đăng",
+            "romanized": "Hai Dang",
+            "meaning": "Ngọn hải đăng dẫn đường · 길을 밝히는 등대",
+            "vibe": "세련"
+          },
+          {
+            "name": "Quốc Huy",
+            "romanized": "Quoc Huy",
+            "meaning": "Ánh hào quang của đất nước · 나라의 위엄",
+            "vibe": "세련"
+          },
+          {
+            "name": "Thanh Danh",
+            "romanized": "Thanh Danh",
+            "meaning": "Danh tiếng trong sạch · 맑은 명예",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Ngọc Sơn",
+            "romanized": "Ngoc Son",
+            "meaning": "Núi ngọc quý · 옥처럼 귀한 산",
+            "vibe": "감성"
+          },
+          {
+            "name": "Đức Anh",
+            "romanized": "Duc Anh",
+            "meaning": "Người anh tài đức · 덕과 재능을 갖춘 사람",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Tuấn Anh",
+            "romanized": "Tuan Anh",
+            "meaning": "Người anh tài giỏi · 빼어난 인재",
+            "vibe": "밝은"
+          },
+          {
+            "name": "Minh Đức",
+            "romanized": "Minh Duc",
+            "meaning": "Đức sáng ngời · 빛나는 덕",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Trường Giang",
+            "romanized": "Truong Giang",
+            "meaning": "Dòng sông dài, bền bỉ · 길고 유유한 강",
+            "vibe": "감성"
+          },
+          {
+            "name": "Phúc Lâm",
+            "romanized": "Phuc Lam",
+            "meaning": "Rừng phúc lành · 복이 가득한 숲",
+            "vibe": "감성"
+          },
+          {
+            "name": "Gia Huy",
+            "romanized": "Gia Huy",
+            "meaning": "Hào quang của gia đình · 가문의 빛",
+            "vibe": "세련"
+          },
+          {
+            "name": "Quốc Khánh",
+            "romanized": "Quoc Khanh",
+            "meaning": "Niềm vui mừng của đất nước · 나라의 경사",
+            "vibe": "전통"
+          },
+          {
+            "name": "Đăng Khoa",
+            "romanized": "Dang Khoa",
+            "meaning": "Bước lên khoa bảng · 학문에 올라선 사람",
+            "vibe": "세련"
+          },
+          {
+            "name": "Duy Khang",
+            "romanized": "Duy Khang",
+            "meaning": "Giữ vững sự an khang · 굳건히 지키는 평안",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Nhật Nam",
+            "romanized": "Nhat Nam",
+            "meaning": "Người nam như mặt trời · 태양 같은 남아",
+            "vibe": "밝은"
+          },
+          {
+            "name": "Hữu Nghĩa",
+            "romanized": "Huu Nghia",
+            "meaning": "Giàu tình nghĩa · 의리를 지닌 사람",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Thiên Phú",
+            "romanized": "Thien Phu",
+            "meaning": "Tài năng trời ban · 하늘이 준 재능",
+            "vibe": "감성"
+          },
+          {
+            "name": "Đức Phúc",
+            "romanized": "Duc Phuc",
+            "meaning": "Phúc đức vẹn tròn · 덕과 복",
+            "vibe": "감성"
+          },
+          {
+            "name": "Minh Triết",
+            "romanized": "Minh Triet",
+            "meaning": "Người hiểu biết sáng suốt · 현명하고 지혜로운 사람",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Anh Khoa",
+            "romanized": "Anh Khoa",
+            "meaning": "Người tài hoa xuất chúng · 뛰어난 재능",
+            "vibe": "세련"
+          },
+          {
+            "name": "Công Minh",
+            "romanized": "Cong Minh",
+            "meaning": "Người công minh, sáng suốt · 공정하고 총명한 사람",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Hoàng Nam",
+            "romanized": "Hoang Nam",
+            "meaning": "Chàng trai phương Nam · 남쪽 땅의 사내",
+            "vibe": "전통"
+          },
+          {
+            "name": "Huy Hoàng",
+            "romanized": "Huy Hoang",
+            "meaning": "Rực rỡ, huy hoàng · 찬란하고 웅장함",
+            "vibe": "밝은"
+          },
+          {
+            "name": "Khánh Duy",
+            "romanized": "Khanh Duy",
+            "meaning": "Niềm vui và sự quý giá · 기쁨과 소중함",
+            "vibe": "밝은"
+          },
+          {
+            "name": "Bảo Nam",
+            "romanized": "Bao Nam",
+            "meaning": "Chàng trai quý báu · 귀한 남아",
+            "vibe": "세련"
+          },
+          {
+            "name": "Thế Vinh",
+            "romanized": "The Vinh",
+            "meaning": "Vinh quang muôn đời · 영원한 영광",
+            "vibe": "전통"
+          },
+          {
+            "name": "Trọng Nghĩa",
+            "romanized": "Trong Nghia",
+            "meaning": "Coi trọng tình nghĩa · 의리를 소중히 여김",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Vĩnh Khang",
+            "romanized": "Vinh Khang",
+            "meaning": "An khang lâu bền · 영원한 평안과 건강",
+            "vibe": "전통"
+          },
+          {
+            "name": "Trí Dũng",
+            "romanized": "Tri Dung",
+            "meaning": "Trí tuệ và dũng khí · 지혜와 용기",
+            "vibe": "클래식"
+          }
+        ],
+        "girl": [
+          {
+            "name": "Ngọc Lan",
+            "romanized": "Ngoc Lan",
+            "meaning": "Hoa lan ngọc ngà · 옥처럼 고운 난초",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Minh Thư",
+            "romanized": "Minh Thu",
+            "meaning": "Thư thái và sáng suốt · 맑고 여유로운 사람",
+            "vibe": "세련"
+          },
+          {
+            "name": "Thu Hà",
+            "romanized": "Thu Ha",
+            "meaning": "Dòng sông mùa thu · 가을 강",
+            "vibe": "감성"
+          },
+          {
+            "name": "Thanh Hằng",
+            "romanized": "Thanh Hang",
+            "meaning": "Vẻ đẹp trong sáng, dịu dàng · 맑고 단아한 아름다움",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Khánh Linh",
+            "romanized": "Khanh Linh",
+            "meaning": "Tiếng chim linh thiêng báo điềm lành · 길한 기쁨을 알리는 새소리",
+            "vibe": "밝은"
+          },
+          {
+            "name": "Bảo Ngọc",
+            "romanized": "Bao Ngoc",
+            "meaning": "Viên ngọc quý · 귀한 보석",
+            "vibe": "세련"
+          },
+          {
+            "name": "Phương Anh",
+            "romanized": "Phuong Anh",
+            "meaning": "Người anh tài thơm thảo · 향기롭고 빼어난 사람",
+            "vibe": "세련"
+          },
+          {
+            "name": "Thảo Nguyên",
+            "romanized": "Thao Nguyen",
+            "meaning": "Đồng cỏ xanh mênh mông · 드넓은 풀밭",
+            "vibe": "감성"
+          },
+          {
+            "name": "Ngọc Anh",
+            "romanized": "Ngoc Anh",
+            "meaning": "Ánh sáng ngọc ngà · 옥 같이 빛나는 사람",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Hồng Nhung",
+            "romanized": "Hong Nhung",
+            "meaning": "Hoa nhung đỏ thắm · 붉고 곱게 핀 꽃",
+            "vibe": "감성"
+          },
+          {
+            "name": "Thu Trang",
+            "romanized": "Thu Trang",
+            "meaning": "Trang nghiêm như mùa thu · 가을처럼 단정한 사람",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Mai Anh",
+            "romanized": "Mai Anh",
+            "meaning": "Hoa mai cùng người anh tài · 매화 같은 재능",
+            "vibe": "밝은"
+          },
+          {
+            "name": "Diệu Linh",
+            "romanized": "Dieu Linh",
+            "meaning": "Linh thiêng, kỳ diệu · 신비롭고 영묘함",
+            "vibe": "감성"
+          },
+          {
+            "name": "Quỳnh Anh",
+            "romanized": "Quynh Anh",
+            "meaning": "Hoa quỳnh tinh anh · 밤에 피는 고운 꽃",
+            "vibe": "세련"
+          },
+          {
+            "name": "Thùy Dung",
+            "romanized": "Thuy Dung",
+            "meaning": "Dung nhan dịu dàng · 부드러운 자태",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Ngọc Hân",
+            "romanized": "Ngoc Han",
+            "meaning": "Niềm vui ngọc ngà · 옥 같은 기쁨",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Gia Hân",
+            "romanized": "Gia Han",
+            "meaning": "Niềm vui của gia đình · 가문의 기쁨",
+            "vibe": "밝은"
+          },
+          {
+            "name": "Khả Ái",
+            "romanized": "Kha Ai",
+            "meaning": "Đáng yêu, khả ái · 사랑스러움",
+            "vibe": "밝은"
+          },
+          {
+            "name": "Bích Ngọc",
+            "romanized": "Bich Ngoc",
+            "meaning": "Viên ngọc xanh biếc · 푸른 옥",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Thanh Mai",
+            "romanized": "Thanh Mai",
+            "meaning": "Hoa mai trong xanh, thanh khiết · 맑고 깨끗한 매화",
+            "vibe": "전통"
+          },
+          {
+            "name": "Hải Yến",
+            "romanized": "Hai Yen",
+            "meaning": "Chim yến biển · 바다의 제비",
+            "vibe": "감성"
+          },
+          {
+            "name": "Minh Châu",
+            "romanized": "Minh Chau",
+            "meaning": "Viên ngọc sáng · 빛나는 진주",
+            "vibe": "세련"
+          },
+          {
+            "name": "Thu Phương",
+            "romanized": "Thu Phuong",
+            "meaning": "Hương thơm mùa thu · 가을의 향기",
+            "vibe": "감성"
+          },
+          {
+            "name": "Mỹ Linh",
+            "romanized": "My Linh",
+            "meaning": "Vẻ đẹp linh động, tươi đẹp · 아름답고 생기 넘침",
+            "vibe": "세련"
+          },
+          {
+            "name": "Ngọc Trâm",
+            "romanized": "Ngoc Tram",
+            "meaning": "Trâm ngọc cài tóc · 옥비녀",
+            "vibe": "전통"
+          },
+          {
+            "name": "Kim Ngân",
+            "romanized": "Kim Ngan",
+            "meaning": "Vàng và bạc, giàu sang · 금과 은의 풍요",
+            "vibe": "전통"
+          },
+          {
+            "name": "Phương Thảo",
+            "romanized": "Phuong Thao",
+            "meaning": "Cỏ thơm · 향기로운 풀",
+            "vibe": "감성"
+          },
+          {
+            "name": "Thùy Tiên",
+            "romanized": "Thuy Tien",
+            "meaning": "Hoa thủy tiên dịu dàng · 수선화",
+            "vibe": "감성"
+          },
+          {
+            "name": "Trúc Linh",
+            "romanized": "Truc Linh",
+            "meaning": "Cây trúc thanh cao và linh thiêng · 선비 같은 대나무와 영묘함",
+            "vibe": "세련"
+          },
+          {
+            "name": "Bảo Trâm",
+            "romanized": "Bao Tram",
+            "meaning": "Trâm quý báu · 귀한 비녀",
+            "vibe": "전통"
+          },
+          {
+            "name": "An Nhiên",
+            "romanized": "An Nhien",
+            "meaning": "Bình yên, tự tại · 평안하고 한가로움",
+            "vibe": "감성"
+          },
+          {
+            "name": "Hà My",
+            "romanized": "Ha My",
+            "meaning": "Vẻ đẹp dịu dàng · 부드러운 아름다움",
+            "vibe": "밝은"
+          },
+          {
+            "name": "Khánh Vy",
+            "romanized": "Khanh Vy",
+            "meaning": "Nhỏ nhắn và đáng yêu, vui tươi · 작고 사랑스러우며 기쁨",
+            "vibe": "밝은"
+          },
+          {
+            "name": "Ngọc Diệp",
+            "romanized": "Ngoc Diep",
+            "meaning": "Chiếc lá ngọc · 옥 같은 잎",
+            "vibe": "감성"
+          },
+          {
+            "name": "Tú Anh",
+            "romanized": "Tu Anh",
+            "meaning": "Người tài hoa xuất chúng · 빼어난 재능",
+            "vibe": "세련"
+          },
+          {
+            "name": "Yến Nhi",
+            "romanized": "Yen Nhi",
+            "meaning": "Chú chim yến nhỏ · 작은 제비",
+            "vibe": "밝은"
+          },
+          {
+            "name": "Nhật Hạ",
+            "romanized": "Nhat Ha",
+            "meaning": "Mùa hè rực nắng · 햇살 가득한 여름",
+            "vibe": "감성"
+          },
+          {
+            "name": "Thiên Kim",
+            "romanized": "Thien Kim",
+            "meaning": "Ngàn vàng, quý giá · 천금같이 귀함",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Tường Vy",
+            "romanized": "Tuong Vy",
+            "meaning": "Hoa tường vi nở rộ · 활짝 핀 장미",
+            "vibe": "밝은"
+          },
+          {
+            "name": "Hồng Ngọc",
+            "romanized": "Hong Ngoc",
+            "meaning": "Viên ngọc đỏ · 붉은 보석",
+            "vibe": "전통"
+          },
+          {
+            "name": "Quỳnh Nga",
+            "romanized": "Quynh Nga",
+            "meaning": "Vẻ đẹp kiêu sa như trăng · 달처럼 우아한 아름다움",
+            "vibe": "세련"
+          },
+          {
+            "name": "Thanh Trúc",
+            "romanized": "Thanh Truc",
+            "meaning": "Trúc xanh thanh cao · 푸르고 곧은 대나무",
+            "vibe": "전통"
+          },
+          {
+            "name": "Diệu Huyền",
+            "romanized": "Dieu Huyen",
+            "meaning": "Huyền diệu và kín đáo · 신비롭고 그윽함",
+            "vibe": "감성"
+          },
+          {
+            "name": "Mỹ Duyên",
+            "romanized": "My Duyen",
+            "meaning": "Duyên dáng, xinh đẹp · 우아한 인연과 아름다움",
+            "vibe": "감성"
+          },
+          {
+            "name": "Hồng Anh",
+            "romanized": "Hong Anh",
+            "meaning": "Ánh hồng tươi thắm · 붉고 화사한 빛",
+            "vibe": "밝은"
+          }
+        ],
+        "neutral": [
+          {
+            "name": "Bình An",
+            "romanized": "Binh An",
+            "meaning": "Bình yên, an lành · 평안과 안녕",
+            "vibe": "감성"
+          },
+          {
+            "name": "Gia An",
+            "romanized": "Gia An",
+            "meaning": "Sự an lành của gia đình · 가정의 평안",
+            "vibe": "밝은"
+          },
+          {
+            "name": "Minh An",
+            "romanized": "Minh An",
+            "meaning": "Sáng suốt và an lành · 총명하고 평안함",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Hải An",
+            "romanized": "Hai An",
+            "meaning": "Biển lặng yên · 고요한 바다",
+            "vibe": "감성"
+          },
+          {
+            "name": "Khánh An",
+            "romanized": "Khanh An",
+            "meaning": "Niềm vui và bình an · 기쁨과 평안",
+            "vibe": "밝은"
+          },
+          {
+            "name": "Thanh An",
+            "romanized": "Thanh An",
+            "meaning": "Trong sạch và an yên · 맑고 평온함",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Thiên An",
+            "romanized": "Thien An",
+            "meaning": "Sự an lành trời ban · 하늘이 준 평안",
+            "vibe": "감성"
+          },
+          {
+            "name": "Tâm An",
+            "romanized": "Tam An",
+            "meaning": "Tấm lòng an yên · 평안한 마음",
+            "vibe": "감성"
+          },
+          {
+            "name": "Phúc An",
+            "romanized": "Phuc An",
+            "meaning": "Phúc lành và bình an · 복과 평안",
+            "vibe": "전통"
+          },
+          {
+            "name": "Hà An",
+            "romanized": "Ha An",
+            "meaning": "Dòng sông bình yên · 평안한 강",
+            "vibe": "감성"
+          },
+          {
+            "name": "Bảo An",
+            "romanized": "Bao An",
+            "meaning": "Sự bình an quý giá · 귀한 평안",
+            "vibe": "세련"
+          },
+          {
+            "name": "An Dương",
+            "romanized": "An Duong",
+            "meaning": "Ánh dương bình yên · 평온한 햇살",
+            "vibe": "밝은"
+          },
+          {
+            "name": "Minh Dương",
+            "romanized": "Minh Duong",
+            "meaning": "Mặt trời sáng rực · 밝게 빛나는 태양",
+            "vibe": "밝은"
+          },
+          {
+            "name": "Hải Dương",
+            "romanized": "Hai Duong",
+            "meaning": "Đại dương mênh mông · 넓은 바다",
+            "vibe": "세련"
+          },
+          {
+            "name": "Đông Dương",
+            "romanized": "Dong Duong",
+            "meaning": "Phương Đông rực rỡ · 빛나는 동방",
+            "vibe": "전통"
+          },
+          {
+            "name": "Anh Dương",
+            "romanized": "Anh Duong",
+            "meaning": "Tia nắng tinh anh · 맑은 햇살",
+            "vibe": "밝은"
+          },
+          {
+            "name": "Minh Hà",
+            "romanized": "Minh Ha",
+            "meaning": "Dòng sông sáng trong · 맑게 빛나는 강",
+            "vibe": "감성"
+          },
+          {
+            "name": "Thanh Hà",
+            "romanized": "Thanh Ha",
+            "meaning": "Dòng sông trong xanh · 맑고 푸른 강",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Ngọc Hà",
+            "romanized": "Ngoc Ha",
+            "meaning": "Dòng sông ngọc · 옥 같은 강",
+            "vibe": "감성"
+          },
+          {
+            "name": "Hà Châu",
+            "romanized": "Ha Chau",
+            "meaning": "Viên ngọc của dòng sông · 강의 진주",
+            "vibe": "감성"
+          },
+          {
+            "name": "Bảo Châu",
+            "romanized": "Bao Chau",
+            "meaning": "Viên ngọc quý · 귀한 진주",
+            "vibe": "세련"
+          },
+          {
+            "name": "Ngọc Châu",
+            "romanized": "Ngoc Chau",
+            "meaning": "Viên ngọc sáng ngời · 빛나는 진주",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Hoàng Châu",
+            "romanized": "Hoang Chau",
+            "meaning": "Viên ngọc vàng · 황금빛 진주",
+            "vibe": "전통"
+          },
+          {
+            "name": "Minh Linh",
+            "romanized": "Minh Linh",
+            "meaning": "Trong sáng và linh thiêng · 맑고 영묘함",
+            "vibe": "감성"
+          },
+          {
+            "name": "Thanh Linh",
+            "romanized": "Thanh Linh",
+            "meaning": "Trong trẻo, thanh tao · 맑고 고아함",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Bảo Linh",
+            "romanized": "Bao Linh",
+            "meaning": "Linh hồn quý báu · 귀한 영혼",
+            "vibe": "세련"
+          },
+          {
+            "name": "Hà Linh",
+            "romanized": "Ha Linh",
+            "meaning": "Linh khí của dòng sông · 강의 신비로운 기운",
+            "vibe": "감성"
+          },
+          {
+            "name": "Ngọc Linh",
+            "romanized": "Ngoc Linh",
+            "meaning": "Viên ngọc linh thiêng · 신비로운 옥",
+            "vibe": "세련"
+          },
+          {
+            "name": "Gia Linh",
+            "romanized": "Gia Linh",
+            "meaning": "Linh khí của gia đình · 가문의 기운",
+            "vibe": "밝은"
+          },
+          {
+            "name": "Minh Ngọc",
+            "romanized": "Minh Ngoc",
+            "meaning": "Viên ngọc sáng · 빛나는 옥",
+            "vibe": "클래식"
+          },
+          {
+            "name": "An Ngọc",
+            "romanized": "An Ngoc",
+            "meaning": "Viên ngọc bình yên · 평안한 옥",
+            "vibe": "감성"
+          },
+          {
+            "name": "Gia Ngọc",
+            "romanized": "Gia Ngoc",
+            "meaning": "Viên ngọc của gia đình · 가문의 옥",
+            "vibe": "세련"
+          },
+          {
+            "name": "Minh Tâm",
+            "romanized": "Minh Tam",
+            "meaning": "Tấm lòng sáng suốt · 맑은 마음",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Thanh Tâm",
+            "romanized": "Thanh Tam",
+            "meaning": "Tấm lòng trong sạch · 깨끗한 마음",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Thiện Tâm",
+            "romanized": "Thien Tam",
+            "meaning": "Lòng nhân thiện · 자비로운 마음",
+            "vibe": "전통"
+          },
+          {
+            "name": "An Tâm",
+            "romanized": "An Tam",
+            "meaning": "Tấm lòng an yên · 평안한 마음",
+            "vibe": "감성"
+          },
+          {
+            "name": "An Thư",
+            "romanized": "An Thu",
+            "meaning": "Sự thư thái bình yên · 평안하고 여유로움",
+            "vibe": "감성"
+          },
+          {
+            "name": "Bảo Thư",
+            "romanized": "Bao Thu",
+            "meaning": "Thư từ quý báu · 귀한 책",
+            "vibe": "세련"
+          },
+          {
+            "name": "Thanh Thư",
+            "romanized": "Thanh Thu",
+            "meaning": "Trang sách trong lành · 맑은 글",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Gia Minh",
+            "romanized": "Gia Minh",
+            "meaning": "Ánh sáng của gia đình · 가문의 빛",
+            "vibe": "밝은"
+          }
+        ]
+      },
+      "counts": {
+        "boy": 45,
+        "girl": 45,
+        "neutral": 40,
+        "total": 130
+      }
+    },
+    "lo": {
+      "code": "lo",
+      "nativeName": "ປະເທດລາວ",
+      "englishName": "Laos",
+      "languageName": "ພາສາລາວ",
+      "flag": "🇱🇦",
+      "familyNameLabel": "ນາມສະກຸນ",
+      "familyNamePlaceholder": "ຕົວຢ່າງ: ສີສຸວັນ, ຈັນທະວົງ",
+      "familyNameLabelKo": "성씨(나암사꾼)",
+      "familyNamePlaceholderKo": "예: ສີສຸວັນ, ຈັນທະວົງ",
+      "nameOrder": "given-family",
+      "nameOrderExample": "ສຸພາ ສີສຸວັນ",
+      "surnameExamples": [
+        "ອິນທະວົງ",
+        "ຈັນທະວົງ",
+        "ທັມມະວົງ",
+        "ມະນີວົງ",
+        "ພັນທະວົງ",
+        "ພົມມະຈັນ",
+        "ໄຊຍະວົງ",
+        "ວົງພະຈັນ",
+        "ພົມມະວົງ",
+        "ຈັນທະລັງສີ",
+        "ແກ້ວມະນີ",
+        "ພິມມະສອນ",
+        "ວົງໄຊ",
+        "ສີສຸວັນ",
+        "ສີສະຫວາດ",
+        "ແສງສຸວັນ",
+        "ວົງສະຫວັນ",
+        "ພົມມະສອນ"
+      ],
+      "tips": [
+        "라오스 이름은 이름(given name)을 먼저, 성을 뒤에 쓰며, 일상에서는 거의 항상 별명(ຊື່ຫຼິ້ນ, seu lin)으로 부릅니다.",
+        "성은 1943년 프랑스 식민정부가 도입한 이후 가족 단위로 쓰이며, 대개 한 가문만 쓰기 때문에 이름보다 훨씬 길고 희귀합니다.",
+        "이름은 팔리어·산스크리트어와 라오어의 축복 단어(ບຸນ·ຄຳ·ພອນ·ແກ້ວ 등)를 조합해 짓고, 좋은 뜻과 길한 글자를 골라 부처님의 축복을 빕니다."
+      ],
+      "tipsLocal": [
+        "ຊື່ລາວມັກຂຽນຊື່ເອີ້ນກ່ອນແລ້ວຈຶ່ງຂຽນນາມສະກຸນ ແລະໃນຊີວິດປະຈຳວັນຄົນລາວມັກເອີ້ນກັນດ້ວຍຊື່ຫຼິ້ນ.",
+        "ນາມສະກຸນຖືກນຳໃຊ້ຕັ້ງແຕ່ສະໄໝອານານິຄົມຝຣັ່ງໃນປີ 1943, ສ່ວນຫຼາຍໃຊ້ພຽງແຕ່ຄອບຄົວດຽວ ຈຶ່ງຍາວແລະບໍ່ຊ້ຳກັນ.",
+        "ຊື່ລາວມັກປະກອບຈາກຄຳມົງຄົນ ເຊັ່ນ ບຸນ, ຄຳ, ພອນ, ແກ້ວ, ແສງ ເພື່ອອວຍພອນໃຫ້ລູກມີຄວາມສຸກຄວາມຈະເລີນ."
+      ],
+      "poolNotes": {
+        "neutral": "성별을 가리지 않고 쓰는 라오어 축복 단어와 짧은 이름·애칭"
+      },
+      "names": {
+        "boy": [
+          {
+            "name": "ເວງຄຳ",
+            "romanized": "Viengkham",
+            "meaning": "ເມືອງຄຳ ທີ່ຮຸ່ງເຮືອງ · 황금빛 도시",
+            "vibe": "전통"
+          },
+          {
+            "name": "ວັນນະສອນ",
+            "romanized": "Vannasone",
+            "meaning": "ຄຳສອນທີ່ຮຸ່ງເຮືອງ · 빛나는 문학의 가르침",
+            "vibe": "클래식"
+          },
+          {
+            "name": "ສຸດໄຊ",
+            "romanized": "Soutchai",
+            "meaning": "ໄຊຊະນະສູງສຸດ · 최고의 승리",
+            "vibe": "클래식"
+          },
+          {
+            "name": "ອະນຸສອນ",
+            "romanized": "Anousone",
+            "meaning": "ຄວາມຊົງຈຳອັນອ່ອນໂຍນ · 다정한 기억",
+            "vibe": "감성"
+          },
+          {
+            "name": "ທະວີສຸກ",
+            "romanized": "Thavisouk",
+            "meaning": "ຄວາມສຸກທີ່ເພີ່ມພູນ · 더해 가는 행복",
+            "vibe": "밝은"
+          },
+          {
+            "name": "ຄຳບວນ",
+            "romanized": "Khambouane",
+            "meaning": "ຄຳອັນຊື່ນຊົມ · 기쁨의 황금",
+            "vibe": "밝은"
+          },
+          {
+            "name": "ສົມໄຊ",
+            "romanized": "Somchay",
+            "meaning": "ໄຊຊະນະທີ່ຄູ່ຄວນ · 마땅한 승리",
+            "vibe": "클래식"
+          },
+          {
+            "name": "ພູທອນ",
+            "romanized": "Phouthone",
+            "meaning": "ພູເຂົາທີ່ສະຫງົບ · 평화로운 산",
+            "vibe": "감성"
+          },
+          {
+            "name": "ຄຳແພງ",
+            "romanized": "Khampheng",
+            "meaning": "ກຳແພງຄຳ · 황금 성벽",
+            "vibe": "전통"
+          },
+          {
+            "name": "ສົມບັດ",
+            "romanized": "Sombath",
+            "meaning": "ຄວາມຈະເລີນຮຸ່ງເຮືອງ · 번영과 풍요",
+            "vibe": "클래식"
+          },
+          {
+            "name": "ສຸກສະຫວັນ",
+            "romanized": "Souksavanh",
+            "meaning": "ຄວາມສຸກຢູ່ສະຫວັນ · 천상의 행복",
+            "vibe": "밝은"
+          },
+          {
+            "name": "ໂພນສະຫວັນ",
+            "romanized": "Phonesavanh",
+            "meaning": "ພອນຈາກສະຫວັນ · 하늘의 축복",
+            "vibe": "감성"
+          },
+          {
+            "name": "ທອງດີ",
+            "romanized": "Thongdy",
+            "meaning": "ທອງຄຳອັນດີ · 곱고 착한 황금",
+            "vibe": "클래식"
+          },
+          {
+            "name": "ສິທອງ",
+            "romanized": "Sithong",
+            "meaning": "ສັດທາຄຳ · 황금 같은 믿음",
+            "vibe": "전통"
+          },
+          {
+            "name": "ວິຈິດ",
+            "romanized": "Vichit",
+            "meaning": "ຄວາມສະຫວ່າງອັນວິຈິດ · 눈부신 광채",
+            "vibe": "세련"
+          },
+          {
+            "name": "ພົງສະຫວັນ",
+            "romanized": "Phongsavanh",
+            "meaning": "ເຊື້ອສາຍແຫ່ງສະຫວັນ · 하늘의 혈통",
+            "vibe": "전통"
+          },
+          {
+            "name": "ໄຊຄຳ",
+            "romanized": "Saykham",
+            "meaning": "ໄຊຊະນະຄຳ · 황금빛 승리",
+            "vibe": "클래식"
+          },
+          {
+            "name": "ຄຳໂພນ",
+            "romanized": "Khamphone",
+            "meaning": "ຄຳແຫ່ງພອນ · 축복의 황금",
+            "vibe": "전통"
+          },
+          {
+            "name": "ຈິນດາວົງ",
+            "romanized": "Chindavong",
+            "meaning": "ຕະກຸນອັນລ້ຳຄ່າ · 귀한 가문",
+            "vibe": "전통"
+          },
+          {
+            "name": "ສຸກພອນ",
+            "romanized": "Soukaphone",
+            "meaning": "ຄວາມສຸກແລະພອນ · 행복과 축복",
+            "vibe": "밝은"
+          },
+          {
+            "name": "ພູເວັງ",
+            "romanized": "Phouvieng",
+            "meaning": "ພູຄຳ · 황금 산",
+            "vibe": "전통"
+          },
+          {
+            "name": "ທອງວັນ",
+            "romanized": "Thongvanh",
+            "meaning": "ທອງແຫ່ງວັນ · 하루의 황금",
+            "vibe": "클래식"
+          },
+          {
+            "name": "ພູສະດີ",
+            "romanized": "Phoutsady",
+            "meaning": "ພູອັນສະດີ · 축복받은 산",
+            "vibe": "감성"
+          },
+          {
+            "name": "ອະນຸລັກ",
+            "romanized": "Anoulack",
+            "meaning": "ຜູ້ຮັກສາ · 수호자",
+            "vibe": "전통"
+          },
+          {
+            "name": "ມູນສິນ",
+            "romanized": "Mounesinh",
+            "meaning": "ຮາກແຫ່ງຄວາມດີ · 선한 뿌리",
+            "vibe": "클래식"
+          },
+          {
+            "name": "ສຸນທອນ",
+            "romanized": "Sounthone",
+            "meaning": "ຄວາມອ່ອນໂຍນ · 부드러움",
+            "vibe": "감성"
+          },
+          {
+            "name": "ສິໄຊ",
+            "romanized": "Sisay",
+            "meaning": "ໄຊຊະນະອັນຮຸ່ງເຮືອງ · 빛나는 승리",
+            "vibe": "밝은"
+          },
+          {
+            "name": "ຄັນທິສຸກ",
+            "romanized": "Khantisouk",
+            "meaning": "ຄວາມສຸກທີ່ອົດທົນ · 참고 견딘 행복",
+            "vibe": "전통"
+          },
+          {
+            "name": "ພູເວັງສຸກ",
+            "romanized": "Phouviengsouk",
+            "meaning": "ພູຄຳແຫ່ງຄວາມສຸກ · 행복의 황금 산",
+            "vibe": "밝은"
+          },
+          {
+            "name": "ຄຳພູວັນ",
+            "romanized": "Khamphouvanh",
+            "meaning": "ຄຳຂອງພູແລະວັນ · 산과 날의 황금",
+            "vibe": "전통"
+          },
+          {
+            "name": "ໂພນໄຊ",
+            "romanized": "Phonexay",
+            "meaning": "ໄຊຊະນະທີ່ມີພອນ · 축복받은 승리",
+            "vibe": "클래식"
+          },
+          {
+            "name": "ຄອນສະຫວັນ",
+            "romanized": "Khonesavanh",
+            "meaning": "ນະຄອນສະຫວັນ · 하늘의 도시",
+            "vibe": "전통"
+          },
+          {
+            "name": "ບຸນນະພອນ",
+            "romanized": "Bounnaphone",
+            "meaning": "ບຸນແລະພອນ · 공덕과 축복",
+            "vibe": "전통"
+          },
+          {
+            "name": "ສິສົມພອນ",
+            "romanized": "Sisomphone",
+            "meaning": "ພອນອັນເໝາະສົມ · 어울리는 축복",
+            "vibe": "클래식"
+          },
+          {
+            "name": "ມະນິສອນ",
+            "romanized": "Manisone",
+            "meaning": "ແກ້ວແຫ່ງຄວາມຊົງຈຳ · 기억의 보석",
+            "vibe": "감성"
+          },
+          {
+            "name": "ບຸນເຮືອງ",
+            "romanized": "Bounheuang",
+            "meaning": "ບຸນອັນຮຸ່ງເຮືອງ · 빛나는 공덕",
+            "vibe": "밝은"
+          },
+          {
+            "name": "ທິນນະຄອນ",
+            "romanized": "Thinnakone",
+            "meaning": "ນະຄອນແຫ່ງທຳມະ · 법의 도시",
+            "vibe": "전통"
+          },
+          {
+            "name": "ສຸວັນໄລ",
+            "romanized": "Souvanhlay",
+            "meaning": "ຄຳອັນຮຸ່ງເຮືອງ · 빛나는 황금",
+            "vibe": "밝은"
+          },
+          {
+            "name": "ໄຊລົມ",
+            "romanized": "Saylom",
+            "meaning": "ລົມແຫ່ງໄຊ · 승리의 바람",
+            "vibe": "세련"
+          },
+          {
+            "name": "ມິໄຊ",
+            "romanized": "Mixay",
+            "meaning": "ໄຊຊະນະຍິ່ງໃຫຍ່ · 위대한 승리",
+            "vibe": "클래식"
+          },
+          {
+            "name": "ພູທະວົງ",
+            "romanized": "Phouthavong",
+            "meaning": "ຕະກຸນພູເຂົາ · 산의 가문",
+            "vibe": "전통"
+          },
+          {
+            "name": "ສົມພອນ",
+            "romanized": "Somphone",
+            "meaning": "ພອນອັນເໝາະສົມ · 알맞은 축복",
+            "vibe": "클래식"
+          },
+          {
+            "name": "ສົມຈິດ",
+            "romanized": "Somchit",
+            "meaning": "ຈິດໃຈອັນເໝາະສົມ · 바른 마음",
+            "vibe": "클래식"
+          },
+          {
+            "name": "ຄຳສິງ",
+            "romanized": "Khamsing",
+            "meaning": "ຄຳແລະສິງ · 황금과 사자",
+            "vibe": "전통"
+          },
+          {
+            "name": "ໄຊສົມພອນ",
+            "romanized": "Xaysomphone",
+            "meaning": "ໄຊຊະນະແລະພອນ · 승리와 축복",
+            "vibe": "클래식"
+          }
+        ],
+        "girl": [
+          {
+            "name": "ເສີງເດືອນ",
+            "romanized": "Sengdeuane",
+            "meaning": "ແສງເດືອນອັນສະຫວ່າງ · 밝은 달빛",
+            "vibe": "감성"
+          },
+          {
+            "name": "ດວງຈັນ",
+            "romanized": "Douangchan",
+            "meaning": "ດວງເດືອນອັນໂສດ · 고운 달",
+            "vibe": "감성"
+          },
+          {
+            "name": "ມະນີວັນ",
+            "romanized": "Manivanh",
+            "meaning": "ແກ້ວອັນອ່ອນໂຍນ · 부드러운 보석",
+            "vibe": "클래식"
+          },
+          {
+            "name": "ແກ້ວສຸວັນ",
+            "romanized": "Keosouvanh",
+            "meaning": "ຂຸມຊັບຄຳ · 황금 보물",
+            "vibe": "전통"
+          },
+          {
+            "name": "ຈັນທະວີ",
+            "romanized": "Chanthavy",
+            "meaning": "ຄວາມງາມແຫ່ງພຣະຈັນ · 달의 아름다움",
+            "vibe": "감성"
+          },
+          {
+            "name": "ເກດສະໜາ",
+            "romanized": "Ketsana",
+            "meaning": "ກິ່ນອາຍຸດທຳມະຊາດ · 자연의 향기",
+            "vibe": "감성"
+          },
+          {
+            "name": "ໂພນທິບ",
+            "romanized": "Phonethip",
+            "meaning": "ພອນອັນສັກສິດ · 신성한 축복",
+            "vibe": "전통"
+          },
+          {
+            "name": "ມະລີວັນ",
+            "romanized": "Malivanh",
+            "meaning": "ມະລີອັນອ່ອນໂຍນ · 부드러운 재스민",
+            "vibe": "감성"
+          },
+          {
+            "name": "ຈັນສະໝອນ",
+            "romanized": "Chansamone",
+            "meaning": "ພຣະຈັນອັນສະຫງົບ · 평화로운 달",
+            "vibe": "클래식"
+          },
+          {
+            "name": "ພິມໂພນ",
+            "romanized": "Phimphone",
+            "meaning": "ຄວາມງາມແຫ່ງພອນ · 축복의 아름다움",
+            "vibe": "세련"
+          },
+          {
+            "name": "ວິໄລ",
+            "romanized": "Vilai",
+            "meaning": "ຄວາມສະຫຼາດ · 지혜와 아름다움",
+            "vibe": "세련"
+          },
+          {
+            "name": "ທິບພະໂພນ",
+            "romanized": "Thipphaphone",
+            "meaning": "ພອນຈາກເທວະດາ · 천신의 축복",
+            "vibe": "전통"
+          },
+          {
+            "name": "ນາລີ",
+            "romanized": "Naly",
+            "meaning": "ຍິງງາມ · 고운 여인",
+            "vibe": "감성"
+          },
+          {
+            "name": "ແສງຈັນ",
+            "romanized": "Sengchanh",
+            "meaning": "ແສງແຫ່ງພຣະຈັນ · 달빛",
+            "vibe": "감성"
+          },
+          {
+            "name": "ມະລີ",
+            "romanized": "Maly",
+            "meaning": "ດອກມະລີ · 재스민",
+            "vibe": "감성"
+          },
+          {
+            "name": "ສຸກັນຍາ",
+            "romanized": "Soukanya",
+            "meaning": "ຍິງທີ່ມີໂຊກ · 행운의 여인",
+            "vibe": "밝은"
+          },
+          {
+            "name": "ນິທາ",
+            "romanized": "Nitha",
+            "meaning": "ເລື່ອງເລົ່າ · 이야기",
+            "vibe": "감성"
+          },
+          {
+            "name": "ຈັນທີ",
+            "romanized": "Chanthy",
+            "meaning": "ແສງພຣະຈັນ · 달빛",
+            "vibe": "클래식"
+          },
+          {
+            "name": "ດາລະວັນ",
+            "romanized": "Dalavanh",
+            "meaning": "ດອກໄມ້ແຫ່ງດາວ · 별의 꽃",
+            "vibe": "감성"
+          },
+          {
+            "name": "ພັຍວັນ",
+            "romanized": "Phayvanh",
+            "meaning": "ແສງແຫ່ງວັນ · 낮의 밝음",
+            "vibe": "밝은"
+          },
+          {
+            "name": "ສຸດທິດາ",
+            "romanized": "Soutthida",
+            "meaning": "ລູກສາວທີ່ສົມບູນ · 온전한 딸",
+            "vibe": "클래식"
+          },
+          {
+            "name": "ພະວັນ",
+            "romanized": "Phavanh",
+            "meaning": "ຟ້າອັນສັກສິດ · 신성한 하늘",
+            "vibe": "전통"
+          },
+          {
+            "name": "ສົກດາຣາ",
+            "romanized": "Sokdara",
+            "meaning": "ດາວແຫ່ງຄວາມສຸກ · 행복의 별",
+            "vibe": "밝은"
+          },
+          {
+            "name": "ວິໄລພອນ",
+            "romanized": "Vilayphone",
+            "meaning": "ພອນແຫ່ງປັນຍາ · 지혜의 축복",
+            "vibe": "세련"
+          },
+          {
+            "name": "ຈັນຕະລາ",
+            "romanized": "Chantala",
+            "meaning": "ພຣະຈັນເງິນ · 은빛 달",
+            "vibe": "감성"
+          },
+          {
+            "name": "ເກດສະໄໝ",
+            "romanized": "Ketsamay",
+            "meaning": "ກິ່ນອາຍຸດທັມ · 자연스러운 향기",
+            "vibe": "세련"
+          },
+          {
+            "name": "ລັດດາວັນ",
+            "romanized": "Latdavanh",
+            "meaning": "ດອກໄມ້ແຫ່ງຣາຊາ · 왕실의 꽃",
+            "vibe": "전통"
+          },
+          {
+            "name": "ສຸນິຕາ",
+            "romanized": "Sounita",
+            "meaning": "ສາຍຕາອັນອ່ອນໂຍນ · 부드러운 시선",
+            "vibe": "감성"
+          },
+          {
+            "name": "ທິລະວັນ",
+            "romanized": "Thilavanh",
+            "meaning": "ສະຫງ່າອັນສັກສິດ · 신성한 영광",
+            "vibe": "전통"
+          },
+          {
+            "name": "ສຸກສາລີ",
+            "romanized": "Souksaly",
+            "meaning": "ຄວາມສຸກອັນບໍລິສຸດ · 순수한 행복",
+            "vibe": "밝은"
+          },
+          {
+            "name": "ນາລິນ",
+            "romanized": "Nalin",
+            "meaning": "ດອກບົວອັນອ່ອນໂຍນ · 부드러운 연꽃",
+            "vibe": "감성"
+          },
+          {
+            "name": "ອຳມະລາ",
+            "romanized": "Ammala",
+            "meaning": "ສວນແຫ່ງສະຫວັນ · 천상의 정원",
+            "vibe": "감성"
+          },
+          {
+            "name": "ວັນສີ",
+            "romanized": "Vansy",
+            "meaning": "ເຊື້ອສາຍອັນຮຸ່ງເຮືອງ · 빛나는 혈통",
+            "vibe": "전통"
+          },
+          {
+            "name": "ລັດສະໝີ",
+            "romanized": "Latsamy",
+            "meaning": "ລັດສະໝີອັນງາມ · 아름다운 광채",
+            "vibe": "세련"
+          },
+          {
+            "name": "ນາລິນພອນ",
+            "romanized": "Nalinphone",
+            "meaning": "ບົວທີ່ໄດ້ຮັບພອນ · 축복받은 연꽃",
+            "vibe": "감성"
+          },
+          {
+            "name": "ກຸນລະວັນ",
+            "romanized": "Kounlavanh",
+            "meaning": "ຄຸນນະທຳອັນຟຸ້ງເຟືອງ · 꽃피는 덕성",
+            "vibe": "전통"
+          },
+          {
+            "name": "ເບນຈະມາດ",
+            "romanized": "Benchamat",
+            "meaning": "ດອກເບນຈະມາດ · 국화꽃",
+            "vibe": "감성"
+          },
+          {
+            "name": "ບົວ",
+            "romanized": "Boua",
+            "meaning": "ດອກບົວ · 연꽃",
+            "vibe": "감성"
+          },
+          {
+            "name": "ຈຳປີ",
+            "romanized": "Champy",
+            "meaning": "ດອກຈຳປີ · 백목련",
+            "vibe": "감성"
+          },
+          {
+            "name": "ສຸພາພອນ",
+            "romanized": "Souphaphone",
+            "meaning": "ຄວາມງາມທີ່ມີພອນ · 축복받은 아름다움",
+            "vibe": "세련"
+          },
+          {
+            "name": "ສຸພາວັນ",
+            "romanized": "Souphavanh",
+            "meaning": "ຄວາມງາມແຫ່ງວັນ · 날의 아름다움",
+            "vibe": "클래식"
+          },
+          {
+            "name": "ນິພາພອນ",
+            "romanized": "Niphaphone",
+            "meaning": "ພອນອັນດີເລີດ · 훌륭한 축복",
+            "vibe": "세련"
+          },
+          {
+            "name": "ຈັນມະນີ",
+            "romanized": "Chanmany",
+            "meaning": "ແກ້ວແຫ່ງພຣະຈັນ · 달의 보석",
+            "vibe": "감성"
+          },
+          {
+            "name": "ກັນຍາ",
+            "romanized": "Kanya",
+            "meaning": "ຍິງສາວ · 처녀",
+            "vibe": "클래식"
+          },
+          {
+            "name": "ຈັນກັນຍາ",
+            "romanized": "Chankanya",
+            "meaning": "ຍິງສາວແຫ່ງພຣະຈັນ · 달의 처녀",
+            "vibe": "감성"
+          }
+        ],
+        "neutral": [
+          {
+            "name": "ບຸນ",
+            "romanized": "Boun",
+            "meaning": "ບຸນກຸສົນ · 공덕과 복",
+            "vibe": "전통"
+          },
+          {
+            "name": "ຄຳ",
+            "romanized": "Kham",
+            "meaning": "ຄຳ ຄວາມຮັ່ງມີ · 황금, 풍요",
+            "vibe": "전통"
+          },
+          {
+            "name": "ແກ້ວ",
+            "romanized": "Keo",
+            "meaning": "ແກ້ວປະເສີດ · 보석",
+            "vibe": "세련"
+          },
+          {
+            "name": "ຈັນ",
+            "romanized": "Chan",
+            "meaning": "ພຣະຈັນ · 달",
+            "vibe": "클래식"
+          },
+          {
+            "name": "ດາວ",
+            "romanized": "Dao",
+            "meaning": "ດວງດາວ · 별",
+            "vibe": "밝은"
+          },
+          {
+            "name": "ດາລາ",
+            "romanized": "Dara",
+            "meaning": "ດາວອັນສະຫວ່າງ · 빛나는 별",
+            "vibe": "감성"
+          },
+          {
+            "name": "ທອງ",
+            "romanized": "Thong",
+            "meaning": "ທອງຄຳ · 황금",
+            "vibe": "전통"
+          },
+          {
+            "name": "ແສງ",
+            "romanized": "Seng",
+            "meaning": "ແສງສະຫວ່າງ · 빛",
+            "vibe": "밝은"
+          },
+          {
+            "name": "ສີ",
+            "romanized": "Si",
+            "meaning": "ສີສະຫງ່າ · 영광, 빛깔",
+            "vibe": "클래식"
+          },
+          {
+            "name": "ສຸກ",
+            "romanized": "Souk",
+            "meaning": "ຄວາມສຸກ · 행복",
+            "vibe": "밝은"
+          },
+          {
+            "name": "ນ້ອຍ",
+            "romanized": "Noy",
+            "meaning": "ຄົນນ້ອຍ · 작은 아이",
+            "vibe": "감성"
+          },
+          {
+            "name": "ພອນ",
+            "romanized": "Phon",
+            "meaning": "ພອນ · 축복",
+            "vibe": "감성"
+          },
+          {
+            "name": "ວັນ",
+            "romanized": "Vanh",
+            "meaning": "ວັນ · 날",
+            "vibe": "클래식"
+          },
+          {
+            "name": "ໄຊ",
+            "romanized": "Xai",
+            "meaning": "ໄຊຊະນະ · 승리",
+            "vibe": "클래식"
+          },
+          {
+            "name": "ດວງ",
+            "romanized": "Duang",
+            "meaning": "ດວງ, ດວງໃຈ · 보배, 마음",
+            "vibe": "감성"
+          },
+          {
+            "name": "ຟ້າ",
+            "romanized": "Fah",
+            "meaning": "ທ້ອງຟ້າ · 하늘",
+            "vibe": "감성"
+          },
+          {
+            "name": "ເງິນ",
+            "romanized": "Ngeun",
+            "meaning": "ເງິນ · 은, 돈",
+            "vibe": "전통"
+          },
+          {
+            "name": "ສິງ",
+            "romanized": "Sing",
+            "meaning": "ສິງ · 사자",
+            "vibe": "전통"
+          },
+          {
+            "name": "ວົງ",
+            "romanized": "Vong",
+            "meaning": "ຕະກຸນ, ວົງຕະກຸນ · 가문, 혈통",
+            "vibe": "전통"
+          },
+          {
+            "name": "ພູ",
+            "romanized": "Phou",
+            "meaning": "ພູເຂົາ · 산",
+            "vibe": "감성"
+          },
+          {
+            "name": "ສະຫວັນ",
+            "romanized": "Savanh",
+            "meaning": "ສະຫວັນ · 천국",
+            "vibe": "전통"
+          },
+          {
+            "name": "ລາຊາ",
+            "romanized": "Racha",
+            "meaning": "ພຣະຣາຊາ · 왕",
+            "vibe": "전통"
+          },
+          {
+            "name": "ວໍລະ",
+            "romanized": "Vora",
+            "meaning": "ຄວາມດີເລີດ · 훌륭함",
+            "vibe": "클래식"
+          },
+          {
+            "name": "ບຸນມີ",
+            "romanized": "Bounmy",
+            "meaning": "ມີບຸນ · 공덕이 있는",
+            "vibe": "밝은"
+          },
+          {
+            "name": "ຄຳເພັດ",
+            "romanized": "Khamphet",
+            "meaning": "ຄຳແລະເພັດ · 황금과 다이아몬드",
+            "vibe": "세련"
+          },
+          {
+            "name": "ແສງເພັດ",
+            "romanized": "Sengphet",
+            "meaning": "ແສງແຫ່ງເພັດ · 다이아몬드의 빛",
+            "vibe": "세련"
+          },
+          {
+            "name": "ສຸລິຍາ",
+            "romanized": "Souliya",
+            "meaning": "ພຣະອາທິດ · 태양",
+            "vibe": "밝은"
+          },
+          {
+            "name": "ອາລຸນ",
+            "romanized": "Aloun",
+            "meaning": "ອາລຸນ, ອາລຸນອັດທິດ · 새벽",
+            "vibe": "감성"
+          },
+          {
+            "name": "ອາທິດ",
+            "romanized": "Atith",
+            "meaning": "ອາທິດ · 해, 일요일",
+            "vibe": "밝은"
+          },
+          {
+            "name": "ບັນດິດ",
+            "romanized": "Bandith",
+            "meaning": "ປັນຍາສະຫຼາດ · 총명한",
+            "vibe": "클래식"
+          },
+          {
+            "name": "ບຸນທະວີ",
+            "romanized": "Bounthavy",
+            "meaning": "ບຸນທີ່ເພີ່ມພູນ · 더해 가는 공덕",
+            "vibe": "전통"
+          },
+          {
+            "name": "ບຸນວິໄລ",
+            "romanized": "Bounvilay",
+            "meaning": "ບຸນແລະຄວາມງາມ · 공덕과 아름다움",
+            "vibe": "세련"
+          },
+          {
+            "name": "ບຸບຜາ",
+            "romanized": "Bouppha",
+            "meaning": "ດອກໄມ້ · 꽃",
+            "vibe": "감성"
+          },
+          {
+            "name": "ສຸວັນ",
+            "romanized": "Souvanh",
+            "meaning": "ຄຳບໍລິສຸດ · 순수한 황금",
+            "vibe": "클래식"
+          },
+          {
+            "name": "ເພັດ",
+            "romanized": "Phet",
+            "meaning": "ເພັດປະເສີດ · 다이아몬드",
+            "vibe": "세련"
+          },
+          {
+            "name": "ນົກ",
+            "romanized": "Nok",
+            "meaning": "ນົກ · 새",
+            "vibe": "감성"
+          },
+          {
+            "name": "ຕະເວັນ",
+            "romanized": "Taven",
+            "meaning": "ຕະເວັນ · 해",
+            "vibe": "밝은"
+          },
+          {
+            "name": "ມະນີ",
+            "romanized": "Mani",
+            "meaning": "ແກ້ວມະນີ · 보석",
+            "vibe": "세련"
+          },
+          {
+            "name": "ຄຳຫລາ",
+            "romanized": "Khamla",
+            "meaning": "ຄຳອັນຈະເລີນ · 번영하는 황금",
+            "vibe": "전통"
+          },
+          {
+            "name": "ສົມ",
+            "romanized": "Som",
+            "meaning": "ຄວາມເໝາະສົມ · 어울림",
+            "vibe": "클래식"
+          }
+        ]
+      },
+      "counts": {
+        "boy": 45,
+        "girl": 45,
+        "neutral": 40,
+        "total": 130
+      }
+    },
+    "fr": {
+      "code": "fr",
+      "nativeName": "France",
+      "englishName": "France",
+      "languageName": "Français",
+      "flag": "🇫🇷",
+      "familyNameLabel": "Nom de famille",
+      "familyNamePlaceholder": "ex. Martin, Bernard, Dubois",
+      "familyNameLabelKo": "성(패밀리네임)",
+      "familyNamePlaceholderKo": "예: Martin, Bernard, Dubois",
+      "nameOrder": "given-family",
+      "nameOrderExample": "Louis Martin",
+      "surnameExamples": [
+        "Martin",
+        "Bernard",
+        "Thomas",
+        "Petit",
+        "Robert",
+        "Richard",
+        "Durand",
+        "Dubois",
+        "Moreau",
+        "Laurent",
+        "Simon",
+        "Michel",
+        "Lefebvre",
+        "Leroy",
+        "Roux",
+        "David",
+        "Bertrand",
+        "Morel",
+        "Fournier",
+        "Girard"
+      ],
+      "tips": [
+        "프랑스 이름은 보통 이름(given name)을 먼저, 성을 뒤에 쓰지만, 공식 문서에서는 성을 먼저 적는 경우도 있습니다.",
+        "가톨릭 전통에서 온 이름이 많고, 같은 이름의 애칭(Élisabeth → Élise, Jean → Jeannot)을 다양하게 씁니다.",
+        "남성형·여성형이 짝을 이루는 이름이 많아(Valentin·Valentine, Julien·Julienne) 철자 끝으로 성별을 구분하며, 최근에는 짧고 중성적인 이름(Sacha, Camille, Alix)도 인기가 많습니다."
+      ],
+      "tipsLocal": [
+        "En France, on écrit généralement le prénom avant le nom de famille, mais les formulaires officiels placent parfois le nom en premier.",
+        "Beaucoup de prénoms viennent de la tradition chrétienne et possèdent de nombreux diminutifs (Élisabeth → Élise, Jean → Jeannot).",
+        "Les prénoms ont souvent une forme masculine et une forme féminine (Valentin/Valentine) ; les prénoms courts et mixtes comme Sacha, Camille ou Alix sont très à la mode."
+      ],
+      "poolNotes": {
+        "neutral": "프랑스에서 남녀 모두에게 쓰는 중성적인 이름"
+      },
+      "names": {
+        "boy": [
+          {
+            "name": "Louis",
+            "romanized": "Louis",
+            "meaning": "Renowned warrior · 이름난 전사",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Gabriel",
+            "romanized": "Gabriel",
+            "meaning": "God is my strength · 하느님이 나의 힘",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Adam",
+            "romanized": "Adam",
+            "meaning": "Man, earth · 사람, 흙",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Raphaël",
+            "romanized": "Raphael",
+            "meaning": "God heals · 하느님이 고쳐 주신다",
+            "vibe": "세련"
+          },
+          {
+            "name": "Arthur",
+            "romanized": "Arthur",
+            "meaning": "Noble bear; legendary king · 고귀한 곰, 전설의 왕",
+            "vibe": "전통"
+          },
+          {
+            "name": "Hugo",
+            "romanized": "Hugo",
+            "meaning": "Mind, spirit · 지성, 정신",
+            "vibe": "세련"
+          },
+          {
+            "name": "Lucas",
+            "romanized": "Lucas",
+            "meaning": "Bringer of light · 빛을 가져오는 사람",
+            "vibe": "밝은"
+          },
+          {
+            "name": "Léo",
+            "romanized": "Leo",
+            "meaning": "Lion · 사자",
+            "vibe": "밝은"
+          },
+          {
+            "name": "Jules",
+            "romanized": "Jules",
+            "meaning": "Youthful, downy · 젊음이 넘치는",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Nathan",
+            "romanized": "Nathan",
+            "meaning": "He gave · 주어진 선물",
+            "vibe": "감성"
+          },
+          {
+            "name": "Ethan",
+            "romanized": "Ethan",
+            "meaning": "Strong, firm · 굳건한",
+            "vibe": "세련"
+          },
+          {
+            "name": "Théo",
+            "romanized": "Theo",
+            "meaning": "Gift of God · 하느님의 선물",
+            "vibe": "밝은"
+          },
+          {
+            "name": "Noah",
+            "romanized": "Noah",
+            "meaning": "Rest, comfort · 편안함과 위로",
+            "vibe": "감성"
+          },
+          {
+            "name": "Tom",
+            "romanized": "Tom",
+            "meaning": "Twin · 쌍둥이",
+            "vibe": "밝은"
+          },
+          {
+            "name": "Enzo",
+            "romanized": "Enzo",
+            "meaning": "Home ruler · 집을 다스리는 사람",
+            "vibe": "세련"
+          },
+          {
+            "name": "Mathis",
+            "romanized": "Mathis",
+            "meaning": "Gift of God · 하느님의 선물",
+            "vibe": "밝은"
+          },
+          {
+            "name": "Antoine",
+            "romanized": "Antoine",
+            "meaning": "Priceless, praiseworthy · 값을 매길 수 없이 귀한",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Baptiste",
+            "romanized": "Baptiste",
+            "meaning": "Baptizer · 세례를 베푸는 사람",
+            "vibe": "전통"
+          },
+          {
+            "name": "Clément",
+            "romanized": "Clement",
+            "meaning": "Merciful, gentle · 자비롭고 온화한",
+            "vibe": "감성"
+          },
+          {
+            "name": "Étienne",
+            "romanized": "Etienne",
+            "meaning": "Crown, garland · 왕관, 화관",
+            "vibe": "전통"
+          },
+          {
+            "name": "Pierre",
+            "romanized": "Pierre",
+            "meaning": "Rock · 반석",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Jean",
+            "romanized": "Jean",
+            "meaning": "God is gracious · 하느님은 은혜로우시다",
+            "vibe": "전통"
+          },
+          {
+            "name": "Paul",
+            "romanized": "Paul",
+            "meaning": "Small, humble · 작고 겸손한",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Jacques",
+            "romanized": "Jacques",
+            "meaning": "Supplanter · 뒤를 잇는 사람",
+            "vibe": "전통"
+          },
+          {
+            "name": "Michel",
+            "romanized": "Michel",
+            "meaning": "Who is like God · 하느님과 같은 이는 누구인가",
+            "vibe": "전통"
+          },
+          {
+            "name": "Philippe",
+            "romanized": "Philippe",
+            "meaning": "Lover of horses · 말을 사랑하는 사람",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Olivier",
+            "romanized": "Olivier",
+            "meaning": "Olive tree · 올리브 나무",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Julien",
+            "romanized": "Julien",
+            "meaning": "Youthful, downy · 젊음이 넘치는",
+            "vibe": "세련"
+          },
+          {
+            "name": "Maxime",
+            "romanized": "Maxime",
+            "meaning": "Greatest · 가장 큰",
+            "vibe": "세련"
+          },
+          {
+            "name": "Victor",
+            "romanized": "Victor",
+            "meaning": "Conqueror · 승리자",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Félix",
+            "romanized": "Felix",
+            "meaning": "Happy, fortunate · 행복하고 운 좋은",
+            "vibe": "밝은"
+          },
+          {
+            "name": "Augustin",
+            "romanized": "Augustin",
+            "meaning": "Venerable, majestic · 존경받고 위대한",
+            "vibe": "전통"
+          },
+          {
+            "name": "Célestin",
+            "romanized": "Celestin",
+            "meaning": "Heavenly · 하늘의",
+            "vibe": "감성"
+          },
+          {
+            "name": "Gaspard",
+            "romanized": "Gaspard",
+            "meaning": "Treasurer · 보물지기",
+            "vibe": "세련"
+          },
+          {
+            "name": "Bastien",
+            "romanized": "Bastien",
+            "meaning": "Venerable, revered · 존경받는",
+            "vibe": "밝은"
+          },
+          {
+            "name": "Corentin",
+            "romanized": "Corentin",
+            "meaning": "Hurricane, tempest · 폭풍",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Damien",
+            "romanized": "Damien",
+            "meaning": "To tame, subdue · 길들이는 사람",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Florian",
+            "romanized": "Florian",
+            "meaning": "Flowering, blooming · 꽃피는",
+            "vibe": "밝은"
+          },
+          {
+            "name": "Grégoire",
+            "romanized": "Gregoire",
+            "meaning": "Watchful, vigilant · 깨어 지키는 사람",
+            "vibe": "전통"
+          },
+          {
+            "name": "Hippolyte",
+            "romanized": "Hippolyte",
+            "meaning": "Horse liberator · 말을 풀어주는 사람",
+            "vibe": "전통"
+          },
+          {
+            "name": "Laurent",
+            "romanized": "Laurent",
+            "meaning": "Laurel, victory · 월계수, 승리",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Marcel",
+            "romanized": "Marcel",
+            "meaning": "Young warrior · 젊은 전사",
+            "vibe": "전통"
+          },
+          {
+            "name": "Rémi",
+            "romanized": "Remi",
+            "meaning": "Oarsman, remedy · 노 젓는 사람, 치유",
+            "vibe": "감성"
+          },
+          {
+            "name": "Sébastien",
+            "romanized": "Sebastien",
+            "meaning": "Venerable, revered · 존경받는",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Valentin",
+            "romanized": "Valentin",
+            "meaning": "Strong, healthy · 강하고 건강한",
+            "vibe": "감성"
+          }
+        ],
+        "girl": [
+          {
+            "name": "Emma",
+            "romanized": "Emma",
+            "meaning": "Whole, universal · 온전하고 두루 미치는",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Jade",
+            "romanized": "Jade",
+            "meaning": "Jade stone · 옥",
+            "vibe": "세련"
+          },
+          {
+            "name": "Louise",
+            "romanized": "Louise",
+            "meaning": "Famous warrior · 이름난 전사",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Alice",
+            "romanized": "Alice",
+            "meaning": "Of noble kind · 고귀한 혈통의",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Chloé",
+            "romanized": "Chloe",
+            "meaning": "Young green shoot · 어린 새싹",
+            "vibe": "밝은"
+          },
+          {
+            "name": "Lina",
+            "romanized": "Lina",
+            "meaning": "Soft, tender · 부드럽고 다정한",
+            "vibe": "세련"
+          },
+          {
+            "name": "Rose",
+            "romanized": "Rose",
+            "meaning": "Rose flower · 장미",
+            "vibe": "감성"
+          },
+          {
+            "name": "Léa",
+            "romanized": "Lea",
+            "meaning": "Lioness · 암사자",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Anna",
+            "romanized": "Anna",
+            "meaning": "Grace · 은혜",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Mila",
+            "romanized": "Mila",
+            "meaning": "Dear, gracious · 사랑스럽고 다정한",
+            "vibe": "밝은"
+          },
+          {
+            "name": "Manon",
+            "romanized": "Manon",
+            "meaning": "Bitter drop; beloved · 사랑받는 이",
+            "vibe": "감성"
+          },
+          {
+            "name": "Jeanne",
+            "romanized": "Jeanne",
+            "meaning": "God is gracious · 하느님은 은혜로우시다",
+            "vibe": "전통"
+          },
+          {
+            "name": "Sarah",
+            "romanized": "Sarah",
+            "meaning": "Princess · 공주",
+            "vibe": "전통"
+          },
+          {
+            "name": "Juliette",
+            "romanized": "Juliette",
+            "meaning": "Youthful, downy · 젊음이 넘치는",
+            "vibe": "감성"
+          },
+          {
+            "name": "Zoé",
+            "romanized": "Zoe",
+            "meaning": "Life · 생명",
+            "vibe": "밝은"
+          },
+          {
+            "name": "Clara",
+            "romanized": "Clara",
+            "meaning": "Clear, bright · 맑고 밝은",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Lucie",
+            "romanized": "Lucie",
+            "meaning": "Light · 빛",
+            "vibe": "밝은"
+          },
+          {
+            "name": "Élise",
+            "romanized": "Elise",
+            "meaning": "God is my oath · 하느님이 나의 맹세",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Éléonore",
+            "romanized": "Eleonore",
+            "meaning": "Bright, shining one · 밝게 빛나는 사람",
+            "vibe": "전통"
+          },
+          {
+            "name": "Margot",
+            "romanized": "Margot",
+            "meaning": "Pearl · 진주",
+            "vibe": "세련"
+          },
+          {
+            "name": "Amandine",
+            "romanized": "Amandine",
+            "meaning": "Worthy of love · 사랑받을 만한",
+            "vibe": "감성"
+          },
+          {
+            "name": "Céline",
+            "romanized": "Celine",
+            "meaning": "Heavenly · 하늘의",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Delphine",
+            "romanized": "Delphine",
+            "meaning": "Dolphin · 돌고래",
+            "vibe": "감성"
+          },
+          {
+            "name": "Élodie",
+            "romanized": "Elodie",
+            "meaning": "Foreign wealth · 이국의 풍요",
+            "vibe": "밝은"
+          },
+          {
+            "name": "Fanny",
+            "romanized": "Fanny",
+            "meaning": "Free one · 자유로운 사람",
+            "vibe": "밝은"
+          },
+          {
+            "name": "Hélène",
+            "romanized": "Helene",
+            "meaning": "Torch, shining light · 횃불, 빛나는 빛",
+            "vibe": "전통"
+          },
+          {
+            "name": "Isabelle",
+            "romanized": "Isabelle",
+            "meaning": "God is my oath · 하느님이 나의 맹세",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Joséphine",
+            "romanized": "Josephine",
+            "meaning": "He will add · 그가 더하신다",
+            "vibe": "전통"
+          },
+          {
+            "name": "Mathilde",
+            "romanized": "Mathilde",
+            "meaning": "Mighty in battle · 전투에 강한",
+            "vibe": "전통"
+          },
+          {
+            "name": "Noémie",
+            "romanized": "Noemie",
+            "meaning": "Pleasantness, delight · 기쁨과 상냥함",
+            "vibe": "감성"
+          },
+          {
+            "name": "Océane",
+            "romanized": "Oceane",
+            "meaning": "Ocean · 대양",
+            "vibe": "감성"
+          },
+          {
+            "name": "Pauline",
+            "romanized": "Pauline",
+            "meaning": "Small, humble · 작고 겸손한",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Solène",
+            "romanized": "Solene",
+            "meaning": "Solemn · 장엄한",
+            "vibe": "감성"
+          },
+          {
+            "name": "Sophie",
+            "romanized": "Sophie",
+            "meaning": "Wisdom · 지혜",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Valentine",
+            "romanized": "Valentine",
+            "meaning": "Strong, healthy · 강하고 건강한",
+            "vibe": "감성"
+          },
+          {
+            "name": "Véronique",
+            "romanized": "Veronique",
+            "meaning": "True image · 참된 모상",
+            "vibe": "전통"
+          },
+          {
+            "name": "Adèle",
+            "romanized": "Adele",
+            "meaning": "Noble · 고귀한",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Agathe",
+            "romanized": "Agathe",
+            "meaning": "Good, kind · 착하고 선한",
+            "vibe": "전통"
+          },
+          {
+            "name": "Aurélie",
+            "romanized": "Aurelie",
+            "meaning": "Golden · 황금빛",
+            "vibe": "밝은"
+          },
+          {
+            "name": "Blanche",
+            "romanized": "Blanche",
+            "meaning": "White, pure · 희고 순수한",
+            "vibe": "전통"
+          },
+          {
+            "name": "Charlotte",
+            "romanized": "Charlotte",
+            "meaning": "Free woman · 자유로운 사람",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Colette",
+            "romanized": "Colette",
+            "meaning": "Victory of the people · 백성의 승리",
+            "vibe": "전통"
+          },
+          {
+            "name": "Éliane",
+            "romanized": "Eliane",
+            "meaning": "Sun · 태양",
+            "vibe": "밝은"
+          },
+          {
+            "name": "Geneviève",
+            "romanized": "Genevieve",
+            "meaning": "White wave; tribe woman · 흰 물결",
+            "vibe": "전통"
+          },
+          {
+            "name": "Inès",
+            "romanized": "Ines",
+            "meaning": "Pure, chaste · 순수한",
+            "vibe": "감성"
+          }
+        ],
+        "neutral": [
+          {
+            "name": "Camille",
+            "romanized": "Camille",
+            "meaning": "Young ceremonial attendant · 제단을 섬기는 젊은이",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Claude",
+            "romanized": "Claude",
+            "meaning": "Enclosed, protected · 울타리로 보호받는",
+            "vibe": "전통"
+          },
+          {
+            "name": "Dominique",
+            "romanized": "Dominique",
+            "meaning": "Belonging to the Lord · 주님께 속한",
+            "vibe": "전통"
+          },
+          {
+            "name": "Alix",
+            "romanized": "Alix",
+            "meaning": "Of noble kind · 고귀한 혈통의",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Sacha",
+            "romanized": "Sacha",
+            "meaning": "Defender of men · 사람들을 지키는 수호자",
+            "vibe": "밝은"
+          },
+          {
+            "name": "Charlie",
+            "romanized": "Charlie",
+            "meaning": "Free man · 자유로운 사람",
+            "vibe": "밝은"
+          },
+          {
+            "name": "Andrea",
+            "romanized": "Andrea",
+            "meaning": "Manly, brave · 용감한 사람",
+            "vibe": "세련"
+          },
+          {
+            "name": "Ange",
+            "romanized": "Ange",
+            "meaning": "Angel · 천사",
+            "vibe": "감성"
+          },
+          {
+            "name": "Aube",
+            "romanized": "Aube",
+            "meaning": "Dawn · 새벽",
+            "vibe": "감성"
+          },
+          {
+            "name": "Céleste",
+            "romanized": "Celeste",
+            "meaning": "Heavenly · 하늘의",
+            "vibe": "감성"
+          },
+          {
+            "name": "Eden",
+            "romanized": "Eden",
+            "meaning": "Delight, paradise · 기쁨의 낙원",
+            "vibe": "세련"
+          },
+          {
+            "name": "Élie",
+            "romanized": "Elie",
+            "meaning": "My God is Yahweh · 하느님은 나의 신",
+            "vibe": "전통"
+          },
+          {
+            "name": "Lior",
+            "romanized": "Lior",
+            "meaning": "My light · 나의 빛",
+            "vibe": "밝은"
+          },
+          {
+            "name": "Lou",
+            "romanized": "Lou",
+            "meaning": "Famous warrior · 이름난 전사",
+            "vibe": "밝은"
+          },
+          {
+            "name": "Louison",
+            "romanized": "Louison",
+            "meaning": "Famous warrior · 이름난 전사",
+            "vibe": "감성"
+          },
+          {
+            "name": "Maël",
+            "romanized": "Mael",
+            "meaning": "Prince, chief · 왕자, 우두머리",
+            "vibe": "세련"
+          },
+          {
+            "name": "Morgan",
+            "romanized": "Morgan",
+            "meaning": "Sea circle · 바다의 원",
+            "vibe": "세련"
+          },
+          {
+            "name": "Noa",
+            "romanized": "Noa",
+            "meaning": "Rest, comfort · 편안함과 위로",
+            "vibe": "감성"
+          },
+          {
+            "name": "Océan",
+            "romanized": "Ocean",
+            "meaning": "Ocean · 대양",
+            "vibe": "감성"
+          },
+          {
+            "name": "Olympe",
+            "romanized": "Olympe",
+            "meaning": "Mount Olympus · 올림포스 산",
+            "vibe": "전통"
+          },
+          {
+            "name": "Sam",
+            "romanized": "Sam",
+            "meaning": "God has heard · 하느님이 들으셨다",
+            "vibe": "밝은"
+          },
+          {
+            "name": "Sandy",
+            "romanized": "Sandy",
+            "meaning": "Defender of men · 사람들을 지키는 수호자",
+            "vibe": "밝은"
+          },
+          {
+            "name": "Soan",
+            "romanized": "Soan",
+            "meaning": "Gentle, peaceful · 온화하고 평화로운",
+            "vibe": "세련"
+          },
+          {
+            "name": "Solal",
+            "romanized": "Solal",
+            "meaning": "Consolation · 위로",
+            "vibe": "감성"
+          },
+          {
+            "name": "Swann",
+            "romanized": "Swann",
+            "meaning": "Swan · 백조",
+            "vibe": "세련"
+          },
+          {
+            "name": "Thaïs",
+            "romanized": "Thais",
+            "meaning": "Beloved · 사랑받는",
+            "vibe": "감성"
+          },
+          {
+            "name": "Yaël",
+            "romanized": "Yael",
+            "meaning": "Mountain goat; God is strength · 산양, 하느님은 힘",
+            "vibe": "전통"
+          },
+          {
+            "name": "Noé",
+            "romanized": "Noe",
+            "meaning": "Rest, comfort · 편안함과 위로",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Kim",
+            "romanized": "Kim",
+            "meaning": "Chief, noble · 우두머리, 고귀한",
+            "vibe": "세련"
+          },
+          {
+            "name": "Jo",
+            "romanized": "Jo",
+            "meaning": "God will add · 하느님이 더하신다",
+            "vibe": "밝은"
+          },
+          {
+            "name": "Dany",
+            "romanized": "Dany",
+            "meaning": "God is my judge · 하느님이 나의 심판자",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Loan",
+            "romanized": "Loan",
+            "meaning": "Light; generous · 빛, 너그러운",
+            "vibe": "밝은"
+          },
+          {
+            "name": "Naël",
+            "romanized": "Nael",
+            "meaning": "Generous, Christmas · 성탄, 너그러운",
+            "vibe": "밝은"
+          },
+          {
+            "name": "Émy",
+            "romanized": "Emy",
+            "meaning": "Industrious; rival · 부지런한",
+            "vibe": "밝은"
+          },
+          {
+            "name": "Ambre",
+            "romanized": "Ambre",
+            "meaning": "Amber · 호박",
+            "vibe": "감성"
+          },
+          {
+            "name": "Perle",
+            "romanized": "Perle",
+            "meaning": "Pearl · 진주",
+            "vibe": "세련"
+          },
+          {
+            "name": "Colombe",
+            "romanized": "Colombe",
+            "meaning": "Dove · 비둘기",
+            "vibe": "감성"
+          },
+          {
+            "name": "Mahé",
+            "romanized": "Mahe",
+            "meaning": "Greatest · 가장 큰",
+            "vibe": "세련"
+          },
+          {
+            "name": "Mika",
+            "romanized": "Mika",
+            "meaning": "Who is like God · 하느님과 같은 이는 누구인가",
+            "vibe": "밝은"
+          },
+          {
+            "name": "Aya",
+            "romanized": "Aya",
+            "meaning": "Sign, verse · 표징, 구절",
+            "vibe": "감성"
+          }
+        ]
+      },
+      "counts": {
+        "boy": 45,
+        "girl": 45,
+        "neutral": 40,
+        "total": 130
+      }
+    },
+    "ru": {
+      "code": "ru",
+      "nativeName": "Россия",
+      "englishName": "Russia",
+      "languageName": "Русский",
+      "flag": "🇷🇺",
+      "familyNameLabel": "Фамилия",
+      "familyNamePlaceholder": "напр. Иванов, Смирнова",
+      "familyNameLabelKo": "성(파밀리야)",
+      "familyNamePlaceholderKo": "예: Иванов, Смирнова",
+      "nameOrder": "given-family",
+      "nameOrderExample": "Александр Петров",
+      "surnameExamples": [
+        "Иванов",
+        "Смирнов",
+        "Кузнецов",
+        "Попов",
+        "Васильев",
+        "Петров",
+        "Соколов",
+        "Михайлов",
+        "Новиков",
+        "Фёдоров",
+        "Морозов",
+        "Волков",
+        "Алексеев",
+        "Лебедев",
+        "Семёнов",
+        "Егоров",
+        "Павлов",
+        "Козлов",
+        "Степанов",
+        "Николаев"
+      ],
+      "tips": [
+        "러시아 정식 성명은 이름(имя) + 부칭(отчество, 아버지 이름에서 파생) + 성(фамилия) 순서이고, 일상에서는 이름과 부칭만 부르기도 합니다.",
+        "성은 남성형(Иванов)과 여성형(Иванова)이 나뉘어 결혼한 여성은 보통 남편 성의 여성형을 씁니다.",
+        "정교회 전통에서 온 이름이 많고, 같은 이름의 애칭(Александр → Саша, Евгения → Женя)이 아주 다양하며 남녀가 같은 애칭을 쓰기도 합니다."
+      ],
+      "tipsLocal": [
+        "Полное русское имя состоит из имени, отчества (от имени отца) и фамилии; в быту часто обращаются по имени и отчеству.",
+        "Фамилии имеют мужскую (Иванов) и женскую (Иванова) формы; замужние женщины обычно берут женскую форму фамилии мужа.",
+        "Многие имена пришли из православной традиции, а уменьшительные формы (Александр → Саша, Евгения → Женя) очень разнообразны и бывают общими для обоих полов."
+      ],
+      "poolNotes": {
+        "neutral": "남녀가 함께 쓰는 애칭(Саша·Женя 등)과 중성적인 이름"
+      },
+      "names": {
+        "boy": [
+          {
+            "name": "Александр",
+            "romanized": "Aleksandr",
+            "meaning": "Защитник людей · 사람들을 지키는 수호자",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Алексей",
+            "romanized": "Aleksey",
+            "meaning": "Защитник · 수호자",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Андрей",
+            "romanized": "Andrey",
+            "meaning": "Мужественный, храбрый · 사내답고 용감한",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Антон",
+            "romanized": "Anton",
+            "meaning": "Бесценный, достойный похвалы · 값을 매길 수 없이 귀한",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Артём",
+            "romanized": "Artyom",
+            "meaning": "Здоровый, крепкий · 건강하고 굳센",
+            "vibe": "세련"
+          },
+          {
+            "name": "Борис",
+            "romanized": "Boris",
+            "meaning": "Борющийся за славу · 영광을 위해 싸우는",
+            "vibe": "전통"
+          },
+          {
+            "name": "Вадим",
+            "romanized": "Vadim",
+            "meaning": "Вождь, правитель · 지도자, 통치자",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Валентин",
+            "romanized": "Valentin",
+            "meaning": "Сильный, здоровый · 강하고 건강한",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Валерий",
+            "romanized": "Valeriy",
+            "meaning": "Бодрый, сильный · 활기차고 강한",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Василий",
+            "romanized": "Vasiliy",
+            "meaning": "Царский, благородный · 왕 같은, 고귀한",
+            "vibe": "전통"
+          },
+          {
+            "name": "Виктор",
+            "romanized": "Viktor",
+            "meaning": "Победитель · 승리자",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Виталий",
+            "romanized": "Vitaliy",
+            "meaning": "Жизненный · 생명력 넘치는",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Владимир",
+            "romanized": "Vladimir",
+            "meaning": "Владеющий миром · 세상을 다스리는 사람",
+            "vibe": "전통"
+          },
+          {
+            "name": "Владислав",
+            "romanized": "Vladislav",
+            "meaning": "Владеющий славой · 영광을 지닌 사람",
+            "vibe": "전통"
+          },
+          {
+            "name": "Вячеслав",
+            "romanized": "Vyacheslav",
+            "meaning": "Более славный · 더욱 영광스러운",
+            "vibe": "전통"
+          },
+          {
+            "name": "Геннадий",
+            "romanized": "Gennadiy",
+            "meaning": "Благородный, родовитый · 고귀하고 명문가인",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Георгий",
+            "romanized": "Georgiy",
+            "meaning": "Земледелец · 땅을 일구는 사람",
+            "vibe": "전통"
+          },
+          {
+            "name": "Григорий",
+            "romanized": "Grigoriy",
+            "meaning": "Бодрствующий · 깨어 있는 사람",
+            "vibe": "전통"
+          },
+          {
+            "name": "Даниил",
+            "romanized": "Daniil",
+            "meaning": "Бог — мой судья · 하느님은 나의 심판자",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Денис",
+            "romanized": "Denis",
+            "meaning": "Посвящённый Дионису · 디오니소스에게 바쳐진 사람",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Дмитрий",
+            "romanized": "Dmitriy",
+            "meaning": "Посвящённый Деметре · 데메테르에게 바쳐진 사람",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Евгений",
+            "romanized": "Evgeniy",
+            "meaning": "Благородный · 고귀한",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Егор",
+            "romanized": "Egor",
+            "meaning": "Земледелец · 땅을 일구는 사람",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Иван",
+            "romanized": "Ivan",
+            "meaning": "Бог милостив · 하느님은 은혜로우시다",
+            "vibe": "전통"
+          },
+          {
+            "name": "Игорь",
+            "romanized": "Igor",
+            "meaning": "Хранитель мира, воин · 평화의 수호자, 전사",
+            "vibe": "전통"
+          },
+          {
+            "name": "Илья",
+            "romanized": "Ilya",
+            "meaning": "Господь — мой Бог · 주님은 나의 하느님",
+            "vibe": "전통"
+          },
+          {
+            "name": "Кирилл",
+            "romanized": "Kirill",
+            "meaning": "Господний, владыка · 주님의 사람",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Константин",
+            "romanized": "Konstantin",
+            "meaning": "Постоянный, стойкий · 한결같고 굳건한",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Лев",
+            "romanized": "Lev",
+            "meaning": "Лев · 사자",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Леонид",
+            "romanized": "Leonid",
+            "meaning": "Львиный род · 사자의 자손",
+            "vibe": "전통"
+          },
+          {
+            "name": "Максим",
+            "romanized": "Maksim",
+            "meaning": "Величайший · 가장 위대한",
+            "vibe": "세련"
+          },
+          {
+            "name": "Марк",
+            "romanized": "Mark",
+            "meaning": "Посвящённый Марсу · 마르스에게 바쳐진 사람",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Матвей",
+            "romanized": "Matvey",
+            "meaning": "Дар Божий · 하느님의 선물",
+            "vibe": "세련"
+          },
+          {
+            "name": "Михаил",
+            "romanized": "Mikhail",
+            "meaning": "Кто подобен Богу · 하느님과 같은 이는 누구인가",
+            "vibe": "전통"
+          },
+          {
+            "name": "Никита",
+            "romanized": "Nikita",
+            "meaning": "Победитель · 승리자",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Николай",
+            "romanized": "Nikolay",
+            "meaning": "Победа народа · 백성의 승리",
+            "vibe": "전통"
+          },
+          {
+            "name": "Олег",
+            "romanized": "Oleg",
+            "meaning": "Священный, святой · 신성한",
+            "vibe": "전통"
+          },
+          {
+            "name": "Павел",
+            "romanized": "Pavel",
+            "meaning": "Скромный, малый · 겸손하고 작은",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Пётр",
+            "romanized": "Pyotr",
+            "meaning": "Камень, скала · 반석",
+            "vibe": "전통"
+          },
+          {
+            "name": "Роман",
+            "romanized": "Roman",
+            "meaning": "Римлянин · 로마 사람",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Руслан",
+            "romanized": "Ruslan",
+            "meaning": "Лев · 사자",
+            "vibe": "세련"
+          },
+          {
+            "name": "Сергей",
+            "romanized": "Sergey",
+            "meaning": "Страж, служитель · 수호자, 섬기는 사람",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Станислав",
+            "romanized": "Stanislav",
+            "meaning": "Стань славным · 영광스러워지라",
+            "vibe": "세련"
+          },
+          {
+            "name": "Фёдор",
+            "romanized": "Fyodor",
+            "meaning": "Дар Божий · 하느님의 선물",
+            "vibe": "전통"
+          },
+          {
+            "name": "Ярослав",
+            "romanized": "Yaroslav",
+            "meaning": "Яркая слава · 환한 영광",
+            "vibe": "전통"
+          }
+        ],
+        "girl": [
+          {
+            "name": "Анастасия",
+            "romanized": "Anastasiya",
+            "meaning": "Воскресшая, воскрешение · 부활한 사람",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Анна",
+            "romanized": "Anna",
+            "meaning": "Благодать · 은혜",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Александра",
+            "romanized": "Aleksandra",
+            "meaning": "Защитница людей · 사람들을 지키는 수호자",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Алиса",
+            "romanized": "Alisa",
+            "meaning": "Благородная · 고귀한",
+            "vibe": "세련"
+          },
+          {
+            "name": "Алина",
+            "romanized": "Alina",
+            "meaning": "Благородная, светлая · 고귀하고 밝은",
+            "vibe": "세련"
+          },
+          {
+            "name": "Ангелина",
+            "romanized": "Angelina",
+            "meaning": "Вестница, ангел · 천사의 전령",
+            "vibe": "감성"
+          },
+          {
+            "name": "Валентина",
+            "romanized": "Valentina",
+            "meaning": "Сильная, здоровая · 강하고 건강한",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Валерия",
+            "romanized": "Valeriya",
+            "meaning": "Бодрая, сильная · 활기차고 강한",
+            "vibe": "세련"
+          },
+          {
+            "name": "Варвара",
+            "romanized": "Varvara",
+            "meaning": "Чужестранка · 이방에서 온 사람",
+            "vibe": "전통"
+          },
+          {
+            "name": "Василиса",
+            "romanized": "Vasilisa",
+            "meaning": "Царственная · 왕 같은, 고귀한",
+            "vibe": "전통"
+          },
+          {
+            "name": "Вера",
+            "romanized": "Vera",
+            "meaning": "Вера · 믿음",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Вероника",
+            "romanized": "Veronika",
+            "meaning": "Несущая победу · 승리를 가져오는 사람",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Виктория",
+            "romanized": "Viktoriya",
+            "meaning": "Победа · 승리",
+            "vibe": "세련"
+          },
+          {
+            "name": "Галина",
+            "romanized": "Galina",
+            "meaning": "Спокойная, тихая · 고요하고 평온한",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Дарья",
+            "romanized": "Darya",
+            "meaning": "Сильная, владеющая · 강하고 다스리는 사람",
+            "vibe": "세련"
+          },
+          {
+            "name": "Диана",
+            "romanized": "Diana",
+            "meaning": "Божественная · 신성한",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Ева",
+            "romanized": "Eva",
+            "meaning": "Живая, жизнь · 생명",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Екатерина",
+            "romanized": "Ekaterina",
+            "meaning": "Чистая, непорочная · 순수하고 정결한",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Елена",
+            "romanized": "Elena",
+            "meaning": "Светлая, сияющая · 밝게 빛나는",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Елизавета",
+            "romanized": "Elizaveta",
+            "meaning": "Бог — моя клятва · 하느님은 나의 맹세",
+            "vibe": "전통"
+          },
+          {
+            "name": "Жанна",
+            "romanized": "Zhanna",
+            "meaning": "Бог милостив · 하느님은 은혜로우시다",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Зоя",
+            "romanized": "Zoya",
+            "meaning": "Жизнь · 생명",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Инна",
+            "romanized": "Inna",
+            "meaning": "Сильная вода, поток · 힘찬 물줄기",
+            "vibe": "전통"
+          },
+          {
+            "name": "Ирина",
+            "romanized": "Irina",
+            "meaning": "Мир, покой · 평화",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Карина",
+            "romanized": "Karina",
+            "meaning": "Милый, дорогой · 사랑스럽고 소중한",
+            "vibe": "세련"
+          },
+          {
+            "name": "Кира",
+            "romanized": "Kira",
+            "meaning": "Госпожа, владычица · 귀부인, 주인",
+            "vibe": "세련"
+          },
+          {
+            "name": "Ксения",
+            "romanized": "Kseniya",
+            "meaning": "Гостеприимная · 손님을 맞이하는 사람",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Лариса",
+            "romanized": "Larisa",
+            "meaning": "Чайка · 갈매기",
+            "vibe": "전통"
+          },
+          {
+            "name": "Лидия",
+            "romanized": "Lidiya",
+            "meaning": "Женщина из Лидии · 리디아 지방의 여인",
+            "vibe": "전통"
+          },
+          {
+            "name": "Любовь",
+            "romanized": "Lyubov",
+            "meaning": "Любовь · 사랑",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Людмила",
+            "romanized": "Lyudmila",
+            "meaning": "Мила людям · 사람들에게 사랑받는",
+            "vibe": "전통"
+          },
+          {
+            "name": "Маргарита",
+            "romanized": "Margarita",
+            "meaning": "Жемчужина · 진주",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Марина",
+            "romanized": "Marina",
+            "meaning": "Морская · 바다의",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Мария",
+            "romanized": "Mariya",
+            "meaning": "Возлюбленная, госпожа · 사랑받는 이",
+            "vibe": "전통"
+          },
+          {
+            "name": "Милана",
+            "romanized": "Milana",
+            "meaning": "Милая, ласковая · 사랑스럽고 다정한",
+            "vibe": "세련"
+          },
+          {
+            "name": "Надежда",
+            "romanized": "Nadezhda",
+            "meaning": "Надежда · 희망",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Наталья",
+            "romanized": "Natalya",
+            "meaning": "Рождественская, родная · 성탄의, 태어난",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Нина",
+            "romanized": "Nina",
+            "meaning": "Мечта, огонь · 꿈, 불",
+            "vibe": "전통"
+          },
+          {
+            "name": "Оксана",
+            "romanized": "Oksana",
+            "meaning": "Гостеприимная · 손님을 맞이하는",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Ольга",
+            "romanized": "Olga",
+            "meaning": "Святая, светлая · 신성하고 밝은",
+            "vibe": "전통"
+          },
+          {
+            "name": "Полина",
+            "romanized": "Polina",
+            "meaning": "Скромная, малая · 겸손하고 작은",
+            "vibe": "세련"
+          },
+          {
+            "name": "Светлана",
+            "romanized": "Svetlana",
+            "meaning": "Светлая · 밝은",
+            "vibe": "클래식"
+          },
+          {
+            "name": "София",
+            "romanized": "Sofiya",
+            "meaning": "Мудрость · 지혜",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Татьяна",
+            "romanized": "Tatyana",
+            "meaning": "Учредительница · 세우는 사람",
+            "vibe": "전통"
+          },
+          {
+            "name": "Юлия",
+            "romanized": "Yuliya",
+            "meaning": "Из рода Юлиев · 율리우스 가문의",
+            "vibe": "클래식"
+          }
+        ],
+        "neutral": [
+          {
+            "name": "Саша",
+            "romanized": "Sasha",
+            "meaning": "Защитник людей (сокр. от Александр/Александра) · 사람들을 지키는 수호자(애칭)",
+            "vibe": "밝은"
+          },
+          {
+            "name": "Женя",
+            "romanized": "Zhenya",
+            "meaning": "Благородный (сокр. от Евгений/Евгения) · 고귀한(애칭)",
+            "vibe": "밝은"
+          },
+          {
+            "name": "Валя",
+            "romanized": "Valya",
+            "meaning": "Сильный, здоровый (сокр. от Валентин/Валентина) · 강하고 건강한(애칭)",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Валера",
+            "romanized": "Valera",
+            "meaning": "Бодрый, сильный (сокр.) · 활기차고 강한(애칭)",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Слава",
+            "romanized": "Slava",
+            "meaning": "Слава (сокр.) · 영광(애칭)",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Шура",
+            "romanized": "Shura",
+            "meaning": "Защитник людей (сокр. от Александр/Александра) · 사람들을 지키는 수호자(애칭)",
+            "vibe": "전통"
+          },
+          {
+            "name": "Алекс",
+            "romanized": "Aleks",
+            "meaning": "Защитник людей · 사람들을 지키는 수호자",
+            "vibe": "세련"
+          },
+          {
+            "name": "Али",
+            "romanized": "Ali",
+            "meaning": "Возвышенный · 높은, 숭고한",
+            "vibe": "세련"
+          },
+          {
+            "name": "Ари",
+            "romanized": "Ari",
+            "meaning": "Лев; орёл · 사자, 독수리",
+            "vibe": "밝은"
+          },
+          {
+            "name": "Даниэль",
+            "romanized": "Daniel",
+            "meaning": "Бог — мой судья · 하느님은 나의 심판자",
+            "vibe": "세련"
+          },
+          {
+            "name": "Ким",
+            "romanized": "Kim",
+            "meaning": "Вождь, благородный · 우두머리, 고귀한",
+            "vibe": "세련"
+          },
+          {
+            "name": "Мика",
+            "romanized": "Mika",
+            "meaning": "Кто подобен Богу · 하느님과 같은 이는 누구인가",
+            "vibe": "밝은"
+          },
+          {
+            "name": "Ника",
+            "romanized": "Nika",
+            "meaning": "Победа · 승리",
+            "vibe": "세련"
+          },
+          {
+            "name": "Ноа",
+            "romanized": "Noa",
+            "meaning": "Покой, утешение · 편안함과 위로",
+            "vibe": "감성"
+          },
+          {
+            "name": "Морган",
+            "romanized": "Morgan",
+            "meaning": "Морской круг · 바다의 원",
+            "vibe": "세련"
+          },
+          {
+            "name": "Кэмерон",
+            "romanized": "Kameron",
+            "meaning": "Кривой нос · 굽은 코",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Тейлор",
+            "romanized": "Teylor",
+            "meaning": "Портной · 재봉사",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Робин",
+            "romanized": "Robin",
+            "meaning": "Яркая слава · 환한 영광",
+            "vibe": "밝은"
+          },
+          {
+            "name": "Сэм",
+            "romanized": "Sem",
+            "meaning": "Бог услышал · 하느님이 들으셨다",
+            "vibe": "밝은"
+          },
+          {
+            "name": "Джордан",
+            "romanized": "Dzhordan",
+            "meaning": "Струящийся вниз · 아래로 흐르는",
+            "vibe": "세련"
+          },
+          {
+            "name": "Эшли",
+            "romanized": "Eshli",
+            "meaning": "Ясеневая роща · 물푸레나무 숲",
+            "vibe": "세련"
+          },
+          {
+            "name": "Сами",
+            "romanized": "Sami",
+            "meaning": "Возвышенный · 높은, 숭고한",
+            "vibe": "밝은"
+          },
+          {
+            "name": "Кай",
+            "romanized": "Kay",
+            "meaning": "Радостный, весёлый · 기쁘고 즐거운",
+            "vibe": "밝은"
+          },
+          {
+            "name": "Мишель",
+            "romanized": "Mishel",
+            "meaning": "Кто подобен Богу · 하느님과 같은 이는 누구인가",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Рене",
+            "romanized": "Rene",
+            "meaning": "Возрождённый · 다시 태어난",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Доминик",
+            "romanized": "Dominik",
+            "meaning": "Принадлежащий Господу · 주님께 속한",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Клод",
+            "romanized": "Klod",
+            "meaning": "Ограждённый, защищённый · 울타리로 보호받는",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Джесси",
+            "romanized": "Dzhessi",
+            "meaning": "Божий дар · 하느님의 선물",
+            "vibe": "밝은"
+          },
+          {
+            "name": "Чарли",
+            "romanized": "Charli",
+            "meaning": "Свободный человек · 자유로운 사람",
+            "vibe": "밝은"
+          },
+          {
+            "name": "Энди",
+            "romanized": "Endi",
+            "meaning": "Мужественный, храбрый · 사내답고 용감한",
+            "vibe": "밝은"
+          },
+          {
+            "name": "Тони",
+            "romanized": "Toni",
+            "meaning": "Бесценный, достойный похвалы · 값을 매길 수 없이 귀한",
+            "vibe": "밝은"
+          },
+          {
+            "name": "Джейми",
+            "romanized": "Dzheymi",
+            "meaning": "Следующий по пятам · 뒤를 따르는 사람",
+            "vibe": "밝은"
+          },
+          {
+            "name": "Лесли",
+            "romanized": "Lesli",
+            "meaning": "Сад у пруда · 연못 가의 정원",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Вивьен",
+            "romanized": "Vivyen",
+            "meaning": "Живая, полная жизни · 생기 넘치는",
+            "vibe": "감성"
+          },
+          {
+            "name": "Крис",
+            "romanized": "Kris",
+            "meaning": "Несущий Христа · 그리스도를 품은 사람",
+            "vibe": "밝은"
+          },
+          {
+            "name": "Патрис",
+            "romanized": "Patris",
+            "meaning": "Благородный, знатный · 고귀하고 명문인",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Индра",
+            "romanized": "Indra",
+            "meaning": "Владыка небес · 하늘의 군주",
+            "vibe": "전통"
+          },
+          {
+            "name": "Ники",
+            "romanized": "Niki",
+            "meaning": "Победа · 승리",
+            "vibe": "밝은"
+          },
+          {
+            "name": "Юли",
+            "romanized": "Yuli",
+            "meaning": "Пушистый, мягкий · 보송보송한",
+            "vibe": "밝은"
+          },
+          {
+            "name": "Нур",
+            "romanized": "Nur",
+            "meaning": "Свет · 빛",
+            "vibe": "세련"
+          }
+        ]
+      },
+      "counts": {
+        "boy": 45,
+        "girl": 45,
+        "neutral": 40,
+        "total": 130
+      }
+    },
+    "km": {
+      "code": "km",
+      "nativeName": "កម្ពុជា",
+      "englishName": "Cambodia",
+      "languageName": "ភាសាខ្មែរ",
+      "flag": "🇰🇭",
+      "familyNameLabel": "នាមត្រកូល",
+      "familyNamePlaceholder": "ឧទាហរណ៍: សុខ, ចាន់, គឹម",
+      "familyNameLabelKo": "성씨(나맛뜨라꼴)",
+      "familyNamePlaceholderKo": "예: សុខ, ចាន់, គឹម",
+      "nameOrder": "family-given",
+      "nameOrderExample": "សុខ សុភា",
+      "surnameExamples": [
+        "សុខ",
+        "ចាន់",
+        "គឹម",
+        "លីម",
+        "មាស",
+        "ហេង",
+        "ហ៊ុន",
+        "កែវ",
+        "ម៉ៅ",
+        "ប៉ែន",
+        "ផាន",
+        "សេង",
+        "តូច",
+        "ជា",
+        "សុន",
+        "ទេព",
+        "សាន",
+        "ហុង",
+        "ប្រាក់",
+        "ឈិត"
+      ],
+      "tips": [
+        "캄보디아 이름은 성(នាមត្រកូល)을 먼저, 이름(ឈ្មោះ)을 뒤에 쓰며, 일상에서는 이름만 부르거나 이름 앞에 직함을 붙입니다.",
+        "성은 대개 아버지·할아버지의 이름에서 한 음절을 따와 만들었고, 여성은 결혼해도 성을 바꾸지 않습니다.",
+        "이름은 팔리어·산스크리트어에서 온 경우가 많아 남아는 덕망·지혜·용기, 여아는 아름다움·꽃·보석의 뜻을 담고, 많은 부모가 승려나 점술가에게 이름을 상담합니다."
+      ],
+      "tipsLocal": [
+        "ឈ្មោះខ្មែរមាននាមត្រកូលនៅខាងមុខ និងឈ្មោះនៅខាងក្រោយ; ក្នុងជីវភាពប្រចាំថ្ងៃគេហៅគ្រាន់តែឈ្មោះ ឬហៅដោយបន្ថែមងារ។",
+        "នាមត្រកូលភាគច្រើនកើតចេញពីឈ្មោះឪពុក ឬជីតា ហើយស្ត្រីខ្មែរមិនប្តូរនាមត្រកូលក្រោយអាពាហ៍ពិពាហ៍ទេ។",
+        "ឈ្មោះជាច្រើនមានដើមកំណើតពីភាសាបាលី-សំស្ក្រឹត ដោយបុរសនិយមឈ្មោះគុណធម៌ ស្ត្រីនិយមឈ្មោះសម្រស់ ផ្កា ឬត្បូង ហើយឪពុកម្តាយតែងពិគ្រោះជាមួយព្រះសង្ឃឬគ្រូទាយ។"
+      ],
+      "poolNotes": {
+        "neutral": "캄보디아에서 남녀 모두에게 쓰는 이름"
+      },
+      "names": {
+        "boy": [
+          {
+            "name": "វីរៈ",
+            "romanized": "Virak",
+            "meaning": "ភាពក្លាហាន វីរបុរស · 용기와 영웅",
+            "vibe": "클래식"
+          },
+          {
+            "name": "រតនៈ",
+            "romanized": "Rattanak",
+            "meaning": "កែវមណី របស់ដ៏មានតម្លៃ · 보석, 귀한 것",
+            "vibe": "전통"
+          },
+          {
+            "name": "ពិសិដ្ឋ",
+            "romanized": "Piseth",
+            "meaning": "ឧត្តម ប្រសើរជាងគេ · 지극히 뛰어난",
+            "vibe": "클래식"
+          },
+          {
+            "name": "សម្បត្តិ",
+            "romanized": "Sambath",
+            "meaning": "ទ្រព្យសម្បត្តិ · 재산, 풍요",
+            "vibe": "전통"
+          },
+          {
+            "name": "បញ្ញា",
+            "romanized": "Panha",
+            "meaning": "ប្រាជ្ញា · 지혜",
+            "vibe": "클래식"
+          },
+          {
+            "name": "វិជ្ជា",
+            "romanized": "Vichea",
+            "meaning": "ចំណេះវិជ្ជា · 학식",
+            "vibe": "클래식"
+          },
+          {
+            "name": "វឌ្ឍនៈ",
+            "romanized": "Vattanak",
+            "meaning": "ការរីកចម្រើន · 번영과 성장",
+            "vibe": "세련"
+          },
+          {
+            "name": "សេរី",
+            "romanized": "Serey",
+            "meaning": "សេរីភាព · 자유",
+            "vibe": "세련"
+          },
+          {
+            "name": "កុសល",
+            "romanized": "Kosal",
+            "meaning": "បុណ្យកុសល ភាពប៉ិនប្រសប់ · 공덕과 재주",
+            "vibe": "클래식"
+          },
+          {
+            "name": "មុនី",
+            "romanized": "Muny",
+            "meaning": "អ្នកប្រាជ្ញ · 학자, 현자",
+            "vibe": "클래식"
+          },
+          {
+            "name": "វិសាល",
+            "romanized": "Visal",
+            "meaning": "ធំទូលាយ · 넓고 큰",
+            "vibe": "세련"
+          },
+          {
+            "name": "អរុណ",
+            "romanized": "Arun",
+            "meaning": "ពន្លឺថ្ងៃរះ · 새벽 햇빛",
+            "vibe": "밝은"
+          },
+          {
+            "name": "ឧត្តម",
+            "romanized": "Oudom",
+            "meaning": "ខ្ពង់ខ្ពស់ ប្រសើរបំផុត · 고귀하고 최고인",
+            "vibe": "전통"
+          },
+          {
+            "name": "ប្រសិទ្ធ",
+            "romanized": "Prasith",
+            "meaning": "សម្រេចបានជោគជ័យ · 성공을 이룬",
+            "vibe": "세련"
+          },
+          {
+            "name": "វុឌ្ឍី",
+            "romanized": "Vuthy",
+            "meaning": "ការចម្រើនលូតលាស់ · 성장과 번영",
+            "vibe": "클래식"
+          },
+          {
+            "name": "ជ័យ",
+            "romanized": "Chey",
+            "meaning": "ជ័យជម្នះ · 승리",
+            "vibe": "클래식"
+          },
+          {
+            "name": "វិចិត្រ",
+            "romanized": "Vichet",
+            "meaning": "ល្អវិចិត្រ ប៉ិនប្រសប់ · 아름답고 능숙한",
+            "vibe": "세련"
+          },
+          {
+            "name": "សុវត្ថិ",
+            "romanized": "Sovath",
+            "meaning": "សុវត្ថិភាព សេចក្តីសុខ · 안녕과 행복",
+            "vibe": "클래식"
+          },
+          {
+            "name": "សុគន្ធ",
+            "romanized": "Sokun",
+            "meaning": "ក្លិនក្រអូប · 향기로운",
+            "vibe": "감성"
+          },
+          {
+            "name": "សីហា",
+            "romanized": "Seyha",
+            "meaning": "សត្វតោ · 사자",
+            "vibe": "전통"
+          },
+          {
+            "name": "ទេព",
+            "romanized": "Tep",
+            "meaning": "ទេវតា · 천신",
+            "vibe": "전통"
+          },
+          {
+            "name": "វិសុទ្ធ",
+            "romanized": "Visoth",
+            "meaning": "បរិសុទ្ធ ស្អាតស្អំ · 청정하고 깨끗한",
+            "vibe": "감성"
+          },
+          {
+            "name": "អភិវឌ្ឍ",
+            "romanized": "Aphivath",
+            "meaning": "ការអភិវឌ្ឍរីកចម្រើន · 발전과 성장",
+            "vibe": "세련"
+          },
+          {
+            "name": "នរិន្ទ្រ",
+            "romanized": "Narin",
+            "meaning": "ស្តេចនៃមនុស្ស · 사람들의 왕",
+            "vibe": "전통"
+          },
+          {
+            "name": "ធន",
+            "romanized": "Thon",
+            "meaning": "ទ្រព្យធន · 재산",
+            "vibe": "전통"
+          },
+          {
+            "name": "បូរី",
+            "romanized": "Bory",
+            "meaning": "ទីក្រុង · 도시",
+            "vibe": "클래식"
+          },
+          {
+            "name": "ភិរម្យ",
+            "romanized": "Phirom",
+            "meaning": "គួរជាទីរីករាយ · 기쁨을 주는",
+            "vibe": "밝은"
+          },
+          {
+            "name": "សុជាតិ",
+            "romanized": "Socheat",
+            "meaning": "កំណើតល្អ ត្រកូលល្អ · 좋은 태생",
+            "vibe": "전통"
+          },
+          {
+            "name": "ថាវរៈ",
+            "romanized": "Thavorak",
+            "meaning": "ស្ថិតស្ថេរ មាំមួន · 굳건하고 안정된",
+            "vibe": "클래식"
+          },
+          {
+            "name": "សុភ័គ",
+            "romanized": "Sopheak",
+            "meaning": "មានលាភ មានសំណាង · 복과 행운",
+            "vibe": "밝은"
+          },
+          {
+            "name": "វិមល",
+            "romanized": "Vimol",
+            "meaning": "ស្អាតបរិសុទ្ធ គ្មានមន្ទិល · 티 없이 맑은",
+            "vibe": "감성"
+          },
+          {
+            "name": "ពុទ្ធី",
+            "romanized": "Puthy",
+            "meaning": "ប្រាជ្ញា ការត្រាស់ដឹង · 지혜와 깨달음",
+            "vibe": "클래식"
+          },
+          {
+            "name": "សន្តិ",
+            "romanized": "Santi",
+            "meaning": "សន្តិភាព · 평화",
+            "vibe": "감성"
+          },
+          {
+            "name": "រាជា",
+            "romanized": "Reachea",
+            "meaning": "ស្តេច · 왕",
+            "vibe": "전통"
+          },
+          {
+            "name": "គង់",
+            "romanized": "Kong",
+            "meaning": "គង់វង្ស ស្ថិតស្ថេរ · 굳건하고 오래가는",
+            "vibe": "전통"
+          },
+          {
+            "name": "វិបុល",
+            "romanized": "Vibol",
+            "meaning": "បរិបូរណ៍ ធំទូលាយ · 풍부하고 넓은",
+            "vibe": "세련"
+          },
+          {
+            "name": "រិទ្ធី",
+            "romanized": "Rithy",
+            "meaning": "ឫទ្ធានុភាព អំណាច · 위력과 권능",
+            "vibe": "세련"
+          },
+          {
+            "name": "ប្រាជ្ញ",
+            "romanized": "Prach",
+            "meaning": "អ្នកមានប្រាជ្ញា · 지혜로운 사람",
+            "vibe": "클래식"
+          },
+          {
+            "name": "សុទ្ធ",
+            "romanized": "Soth",
+            "meaning": "បរិសុទ្ធ ស្អាត · 순수하고 깨끗한",
+            "vibe": "감성"
+          },
+          {
+            "name": "ពិរុណ",
+            "romanized": "Phirun",
+            "meaning": "ទេវដែលគ្រប់គ្រងទឹក · 물을 다스리는 신",
+            "vibe": "전통"
+          },
+          {
+            "name": "សារិទ្ធ",
+            "romanized": "Sarith",
+            "meaning": "សម្រេចបានជោគជ័យ · 성취를 이룬",
+            "vibe": "클래식"
+          },
+          {
+            "name": "សុខុម",
+            "romanized": "Sokhom",
+            "meaning": "ល្អិតល្អន់ ទន់ភ្លន់ · 섬세하고 부드러운",
+            "vibe": "감성"
+          },
+          {
+            "name": "ឧទ័យ",
+            "romanized": "Ouday",
+            "meaning": "ថ្ងៃរះ ការកើតឡើង · 해돋이, 시작",
+            "vibe": "밝은"
+          },
+          {
+            "name": "ថារិទ្ធ",
+            "romanized": "Thearith",
+            "meaning": "ឫទ្ធានុភាពដ៏ស្ថិតស្ថេរ · 굳건한 위력",
+            "vibe": "전통"
+          },
+          {
+            "name": "វិវឌ្ឍ",
+            "romanized": "Vivath",
+            "meaning": "ការវិវឌ្ឍរីកចម្រើន · 발전과 성장",
+            "vibe": "세련"
+          }
+        ],
+        "girl": [
+          {
+            "name": "សុភា",
+            "romanized": "Sopha",
+            "meaning": "ភាពស្រស់ស្អាត · 아름다움",
+            "vibe": "감성"
+          },
+          {
+            "name": "បុប្ផា",
+            "romanized": "Bopha",
+            "meaning": "ផ្កា · 꽃",
+            "vibe": "감성"
+          },
+          {
+            "name": "ម្លិះ",
+            "romanized": "Malis",
+            "meaning": "ផ្កាម្លិះ · 재스민 꽃",
+            "vibe": "감성"
+          },
+          {
+            "name": "ចំប៉ា",
+            "romanized": "Champa",
+            "meaning": "ផ្កាចំប៉ា · 프랑지파니 꽃",
+            "vibe": "감성"
+          },
+          {
+            "name": "សុគន្ធា",
+            "romanized": "Sokunthea",
+            "meaning": "ក្លិនក្រអូប · 향기",
+            "vibe": "감성"
+          },
+          {
+            "name": "រតនា",
+            "romanized": "Rattana",
+            "meaning": "កែវមណី · 보석",
+            "vibe": "세련"
+          },
+          {
+            "name": "ធីតា",
+            "romanized": "Thida",
+            "meaning": "កូនស្រី · 딸",
+            "vibe": "클래식"
+          },
+          {
+            "name": "សុវណ្ណា",
+            "romanized": "Sovanna",
+            "meaning": "មាស · 황금",
+            "vibe": "전통"
+          },
+          {
+            "name": "នារី",
+            "romanized": "Neary",
+            "meaning": "នារី ស្ត្រី · 여인, 숙녀",
+            "vibe": "감성"
+          },
+          {
+            "name": "កញ្ញា",
+            "romanized": "Kanha",
+            "meaning": "នារីក្រមុំ · 처녀, 아가씨",
+            "vibe": "클래식"
+          },
+          {
+            "name": "លក្ខិណា",
+            "romanized": "Leakhena",
+            "meaning": "មានលក្ខណៈល្អ · 좋은 자질을 지닌",
+            "vibe": "세련"
+          },
+          {
+            "name": "សុជាតា",
+            "romanized": "Socheata",
+            "meaning": "កំណើតល្អ ត្រកូលល្អ · 좋은 태생",
+            "vibe": "전통"
+          },
+          {
+            "name": "ចន្ទ្រា",
+            "romanized": "Chantrea",
+            "meaning": "ពន្លឺព្រះច័ន្ទ · 달빛",
+            "vibe": "감성"
+          },
+          {
+            "name": "ទេពី",
+            "romanized": "Tepy",
+            "meaning": "ទេពធីតា · 여신",
+            "vibe": "감성"
+          },
+          {
+            "name": "មាលា",
+            "romanized": "Meala",
+            "meaning": "កម្រងផ្កា · 꽃다발, 화환",
+            "vibe": "감성"
+          },
+          {
+            "name": "កុសុមា",
+            "romanized": "Kosoma",
+            "meaning": "ផ្កា · 꽃",
+            "vibe": "감성"
+          },
+          {
+            "name": "សុមាលី",
+            "romanized": "Somaly",
+            "meaning": "កម្រងផ្កាដ៏ល្អ · 고운 꽃다발",
+            "vibe": "감성"
+          },
+          {
+            "name": "ស្រីពៅ",
+            "romanized": "Sreypov",
+            "meaning": "កូនស្រីពៅ · 막내딸",
+            "vibe": "감성"
+          },
+          {
+            "name": "ស្រីមុំ",
+            "romanized": "Sreymom",
+            "meaning": "នារីក្រមុំ · 아가씨",
+            "vibe": "클래식"
+          },
+          {
+            "name": "ស្រីនាង",
+            "romanized": "Sreyneang",
+            "meaning": "នាងស្រី · 아가씨",
+            "vibe": "클래식"
+          },
+          {
+            "name": "ស្រីរ័ត្ន",
+            "romanized": "Sreyrath",
+            "meaning": "នារីដូចកែវរតនៈ · 보석 같은 여인",
+            "vibe": "세련"
+          },
+          {
+            "name": "វិចិត្រា",
+            "romanized": "Vichetra",
+            "meaning": "ល្អវិចិត្រ · 곱게 꾸며진",
+            "vibe": "세련"
+          },
+          {
+            "name": "ទេវី",
+            "romanized": "Tevy",
+            "meaning": "ទេពធីតា · 여신",
+            "vibe": "감성"
+          },
+          {
+            "name": "ចរិយា",
+            "romanized": "Chariya",
+            "meaning": "កិរិយាមារយាទល្អ · 바른 몸가짐",
+            "vibe": "클래식"
+          },
+          {
+            "name": "មេត្តា",
+            "romanized": "Metta",
+            "meaning": "សេចក្តីមេត្តា · 자비",
+            "vibe": "감성"
+          },
+          {
+            "name": "ករុណា",
+            "romanized": "Karuna",
+            "meaning": "សេចក្តីករុណា · 연민",
+            "vibe": "감성"
+          },
+          {
+            "name": "មុទិតា",
+            "romanized": "Mutita",
+            "meaning": "ការរីករាយចំពោះសុខរបស់អ្នកដទៃ · 타인의 기쁨을 함께 기뻐함",
+            "vibe": "감성"
+          },
+          {
+            "name": "វិមលា",
+            "romanized": "Vimola",
+            "meaning": "ស្អាតបរិសុទ្ធ · 티 없이 맑은",
+            "vibe": "감성"
+          },
+          {
+            "name": "នន្ទា",
+            "romanized": "Nanda",
+            "meaning": "សេចក្តីរីករាយ · 기쁨",
+            "vibe": "밝은"
+          },
+          {
+            "name": "យសោធរា",
+            "romanized": "Yasodhara",
+            "meaning": "អ្នកទ្រទ្រង់កិត្តិយស · 명예를 지닌 이",
+            "vibe": "전통"
+          },
+          {
+            "name": "អមរា",
+            "romanized": "Amara",
+            "meaning": "អមតៈ មិនចេះរលាយ · 불멸의",
+            "vibe": "감성"
+          },
+          {
+            "name": "បុស្បា",
+            "romanized": "Bosba",
+            "meaning": "ផ្កា · 꽃",
+            "vibe": "감성"
+          },
+          {
+            "name": "គន្ធា",
+            "romanized": "Kunthea",
+            "meaning": "ក្លិនក្រអូប · 향기",
+            "vibe": "감성"
+          },
+          {
+            "name": "ទិត្យា",
+            "romanized": "Tithya",
+            "meaning": "ទាក់ទងនឹងព្រះអាទិត្យ · 태양의",
+            "vibe": "밝은"
+          },
+          {
+            "name": "ដួងច័ន្ទ",
+            "romanized": "Duongchan",
+            "meaning": "ដួងព្រះច័ន្ទ · 달의 둥근 원반",
+            "vibe": "감성"
+          },
+          {
+            "name": "ពិម្ពា",
+            "romanized": "Pimpa",
+            "meaning": "ព្រះនាងពិម្ពា · 핌파 왕비",
+            "vibe": "전통"
+          },
+          {
+            "name": "វិសាខា",
+            "romanized": "Visakha",
+            "meaning": "ខែវិសាខ · 위사카 월",
+            "vibe": "전통"
+          },
+          {
+            "name": "កល្យាណី",
+            "romanized": "Kalyani",
+            "meaning": "ស្ត្រីដ៏ល្អប្រពៃ · 훌륭하고 고운 여인",
+            "vibe": "전통"
+          },
+          {
+            "name": "ភាវនា",
+            "romanized": "Pheavna",
+            "meaning": "ការចម្រើនចិត្ត · 마음을 닦음",
+            "vibe": "감성"
+          },
+          {
+            "name": "ម៉ាលី",
+            "romanized": "Mali",
+            "meaning": "ផ្កាម្លិះ · 재스민",
+            "vibe": "감성"
+          },
+          {
+            "name": "ពិសី",
+            "romanized": "Pisey",
+            "meaning": "អស្ចារ្យ ពេញនិយម · 놀랍고 사랑스러운",
+            "vibe": "밝은"
+          },
+          {
+            "name": "រចនា",
+            "romanized": "Rachana",
+            "meaning": "ការបង្កើតរចនា · 창작과 디자인",
+            "vibe": "세련"
+          },
+          {
+            "name": "ស្រីលក្ខណ៍",
+            "romanized": "Sreyleak",
+            "meaning": "ស្រីដែលមានលក្ខណៈល្អ · 고운 자질을 지닌 여인",
+            "vibe": "세련"
+          },
+          {
+            "name": "ថាវី",
+            "romanized": "Thavy",
+            "meaning": "មហេសី · 왕비",
+            "vibe": "전통"
+          },
+          {
+            "name": "ពេជ្រភា",
+            "romanized": "Pichphea",
+            "meaning": "រស្មីនៃត្បូងពេជ្រ · 다이아몬드의 빛",
+            "vibe": "세련"
+          }
+        ],
+        "neutral": [
+          {
+            "name": "រស្មី",
+            "romanized": "Reaksmey",
+            "meaning": "ពន្លឺ កាំរស្មី · 빛, 광선",
+            "vibe": "밝은"
+          },
+          {
+            "name": "វាសនា",
+            "romanized": "Veasna",
+            "meaning": "ជោគវាសនា · 운명",
+            "vibe": "클래식"
+          },
+          {
+            "name": "ធារា",
+            "romanized": "Thearea",
+            "meaning": "ខ្សែទឹក · 물줄기",
+            "vibe": "감성"
+          },
+          {
+            "name": "តារា",
+            "romanized": "Tara",
+            "meaning": "ផ្កាយ · 별",
+            "vibe": "밝은"
+          },
+          {
+            "name": "សុរិយា",
+            "romanized": "Soriya",
+            "meaning": "ព្រះអាទិត្យ · 태양",
+            "vibe": "밝은"
+          },
+          {
+            "name": "វណ្ណា",
+            "romanized": "Vanna",
+            "meaning": "ពណ៌ សម្បុរល្អ · 고운 빛깔",
+            "vibe": "세련"
+          },
+          {
+            "name": "ពៅ",
+            "romanized": "Pov",
+            "meaning": "កូនពៅ · 막내",
+            "vibe": "감성"
+          },
+          {
+            "name": "កល្យាណ",
+            "romanized": "Kalyan",
+            "meaning": "ភាពល្អប្រពៃ · 아름답고 훌륭함",
+            "vibe": "전통"
+          },
+          {
+            "name": "បុណ្យ",
+            "romanized": "Bun",
+            "meaning": "បុណ្យកុសល · 공덕",
+            "vibe": "전통"
+          },
+          {
+            "name": "មង្គល",
+            "romanized": "Mongkol",
+            "meaning": "សិរីមង្គល · 길함, 상서로움",
+            "vibe": "전통"
+          },
+          {
+            "name": "ពន្លឺ",
+            "romanized": "Ponlue",
+            "meaning": "ពន្លឺ · 빛",
+            "vibe": "밝은"
+          },
+          {
+            "name": "ផ្កាយ",
+            "romanized": "Phkay",
+            "meaning": "ផ្កាយ · 별",
+            "vibe": "밝은"
+          },
+          {
+            "name": "សុភមង្គល",
+            "romanized": "Sopheakmongkol",
+            "meaning": "សេចក្តីសុខនិងសិរីមង្គល · 행복과 상서로움",
+            "vibe": "전통"
+          },
+          {
+            "name": "សុខា",
+            "romanized": "Sokha",
+            "meaning": "សេចក្តីសុខ សុខភាពល្អ · 행복과 건강",
+            "vibe": "클래식"
+          },
+          {
+            "name": "សុវណ្ណ",
+            "romanized": "Sovann",
+            "meaning": "មាស · 황금",
+            "vibe": "전통"
+          },
+          {
+            "name": "ដារា",
+            "romanized": "Dara",
+            "meaning": "ផ្កាយ · 별",
+            "vibe": "클래식"
+          },
+          {
+            "name": "ច័ន្ទ",
+            "romanized": "Chan",
+            "meaning": "ព្រះច័ន្ទ · 달",
+            "vibe": "클래식"
+          },
+          {
+            "name": "សុផល",
+            "romanized": "Sophal",
+            "meaning": "ផលល្អ · 좋은 결실",
+            "vibe": "감성"
+          },
+          {
+            "name": "សំណាង",
+            "romanized": "Samnang",
+            "meaning": "សំណាងល្អ · 행운",
+            "vibe": "밝은"
+          },
+          {
+            "name": "ពេជ្រ",
+            "romanized": "Pich",
+            "meaning": "ត្បូងពេជ្រ · 다이아몬드",
+            "vibe": "세련"
+          },
+          {
+            "name": "សុខ",
+            "romanized": "Sok",
+            "meaning": "សុខសប្បាយ · 평안하고 행복한",
+            "vibe": "클래식"
+          },
+          {
+            "name": "ជា",
+            "romanized": "Chea",
+            "meaning": "សុខភាពល្អ · 건강한",
+            "vibe": "클래식"
+          },
+          {
+            "name": "ហេង",
+            "romanized": "Heng",
+            "meaning": "សំណាងល្អ ជោគជ័យ · 운이 좋고 성공한",
+            "vibe": "밝은"
+          },
+          {
+            "name": "ចន្ថា",
+            "romanized": "Chantha",
+            "meaning": "ព្រះច័ន្ទ · 달",
+            "vibe": "감성"
+          },
+          {
+            "name": "បទុម",
+            "romanized": "Botum",
+            "meaning": "ផ្កាឈូក · 연꽃",
+            "vibe": "감성"
+          },
+          {
+            "name": "ភួង",
+            "romanized": "Phuong",
+            "meaning": "កម្រងផ្កា · 꽃다발",
+            "vibe": "감성"
+          },
+          {
+            "name": "ផល្លា",
+            "romanized": "Phalla",
+            "meaning": "ផល · 열매",
+            "vibe": "밝은"
+          },
+          {
+            "name": "មករា",
+            "romanized": "Makara",
+            "meaning": "ខែមករា · 1월",
+            "vibe": "전통"
+          },
+          {
+            "name": "តុលា",
+            "romanized": "Tola",
+            "meaning": "ខែតុលា · 10월",
+            "vibe": "클래식"
+          },
+          {
+            "name": "សុធា",
+            "romanized": "Sothea",
+            "meaning": "បរិសុទ្ធ · 순수한",
+            "vibe": "감성"
+          },
+          {
+            "name": "សុផាត",
+            "romanized": "Sophat",
+            "meaning": "ផលល្អ ប្រកបដោយសុភមង្គល · 좋은 결실과 행복",
+            "vibe": "클래식"
+          },
+          {
+            "name": "សម្ផស្ស",
+            "romanized": "Samphors",
+            "meaning": "ការទាក់ទងគ្នា · 인연과 교류",
+            "vibe": "세련"
+          },
+          {
+            "name": "សួន",
+            "romanized": "Suon",
+            "meaning": "សួនច្បារ · 정원",
+            "vibe": "감성"
+          },
+          {
+            "name": "ទី",
+            "romanized": "Ti",
+            "meaning": "ទីតាំង កន្លែង · 자리, 곳",
+            "vibe": "클래식"
+          },
+          {
+            "name": "សុធី",
+            "romanized": "Sothy",
+            "meaning": "ប្រាជ្ញា ចំណេះដឹង · 지혜와 지식",
+            "vibe": "클래식"
+          },
+          {
+            "name": "សោភ័ណ",
+            "romanized": "Sophon",
+            "meaning": "ភាពស្រស់ស្អាត · 아름다움",
+            "vibe": "세련"
+          },
+          {
+            "name": "ចំរើន",
+            "romanized": "Chamroeun",
+            "meaning": "ការរីកចម្រើន · 번영",
+            "vibe": "세련"
+          },
+          {
+            "name": "លាភ",
+            "romanized": "Leap",
+            "meaning": "លាភ សំណាង · 복과 행운",
+            "vibe": "밝은"
+          },
+          {
+            "name": "ខេមរា",
+            "romanized": "Khemara",
+            "meaning": "កម្ពុជា · 캄보디아",
+            "vibe": "전통"
+          },
+          {
+            "name": "និមល",
+            "romanized": "Nimol",
+            "meaning": "បរិសុទ្ធ គ្មានមន្ទិល · 맑고 순수한",
+            "vibe": "감성"
+          }
+        ]
+      },
+      "counts": {
+        "boy": 45,
+        "girl": 45,
+        "neutral": 40,
+        "total": 130
+      }
+    },
+    "mn": {
+      "code": "mn",
+      "nativeName": "Монгол Улс",
+      "englishName": "Mongolia",
+      "languageName": "Монгол хэл",
+      "flag": "🇲🇳",
+      "familyNameLabel": "Овог / эцгийн нэр",
+      "familyNamePlaceholder": "жишээ: Боржигон, Ганболд",
+      "familyNameLabelKo": "성씨(오복·아버지 이름)",
+      "familyNamePlaceholderKo": "예: Боржигон, Ганболд",
+      "nameOrder": "family-given",
+      "nameOrderExample": "Ганболдын Батбаяр",
+      "surnameExamples": [
+        "Боржигон",
+        "Халх",
+        "Хорчин",
+        "Баяд",
+        "Дөрвөд",
+        "Торгууд",
+        "Захчин",
+        "Урианхай",
+        "Дархад",
+        "Хотгойд",
+        "Сартуул",
+        "Мянгад",
+        "Өөлд",
+        "Барга",
+        "Бэсүд",
+        "Горлос",
+        "Ихирэс",
+        "Мэргэд",
+        "Жалайр",
+        "Хонгирад"
+      ],
+      "tips": [
+        "몽골 사람은 보통 이름(нэр)만으로 불리며, 공식 문서에는 씨족명(овог)과 아버지 이름에서 파생한 부칭(эцгийн нэр)이 성 자리에 함께 적힙니다.",
+        "전통적으로 아버지 이름에 속격 어미(-ын/-ийн)를 붙여 이름 앞에 쓰고(예: Ганболдын Батбаяр), 2000년대 이후 씨족명(овог) 등록이 다시 늘었습니다.",
+        "이름은 대개 티베트어·산스크리트어·몽골어의 길한 단어를 두 개 이어 짓고(Батбаяр, Сарангэрэл 등), 태어난 요일의 행성 이름을 넣기도 합니다(Нямдорж, Пүрэвсүрэн)."
+      ],
+      "tipsLocal": [
+        "Монголчууд ихэвчлэн зөвхөн нэрээрээ дуудагдах бөгөөд албан бичигт овог болон эцгийн нэр (эцгийн нэрийн -ын/-ийн гээгдэхүүнтэй хэлбэр) нэрний өмнө бичигддэг.",
+        "Уламжлал ёсоор эцгийн нэрийг -ын/-ийн гээгдэхүүнтэйгээр нэрний өмнө бичдэг (жишээ: Ганболдын Батбаяр), 2000-аад оноос овгоо бүртгүүлэх нь дахин нэмэгдсэн.",
+        "Нэр нь ихэвчлэн төвд, самгарди, монгол хэлний нандин үгсээс бүрдэх бөгөөд төрсөн өдрийн гаригийн нэрийг оруулах нь бий (Нямдорж, Пүрэвсүрэн)."
+      ],
+      "poolNotes": {
+        "neutral": "몽골에서 남녀 모두에게 쓰는 이름"
+      },
+      "names": {
+        "boy": [
+          {
+            "name": "Батбаяр",
+            "romanized": "Batbayar",
+            "meaning": "Хүчтэй, баяр баясгалантай · 강하고 기쁨이 넘치는",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Бат-Эрдэнэ",
+            "romanized": "Bat-Erdene",
+            "meaning": "Хүчтэй эрдэнэ · 강한 보물",
+            "vibe": "전통"
+          },
+          {
+            "name": "Ганбаатар",
+            "romanized": "Ganbaatar",
+            "meaning": "Ган болсон баатар · 강철 같은 영웅",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Ганболд",
+            "romanized": "Ganbold",
+            "meaning": "Ган болсон, хүчтэй · 강철처럼 단단한",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Ганхуяг",
+            "romanized": "Gankhuyag",
+            "meaning": "Ган хуяг · 강철 갑옷",
+            "vibe": "전통"
+          },
+          {
+            "name": "Тэмүүлэн",
+            "romanized": "Temuulen",
+            "meaning": "Тэмүүлж зориглох · 목표를 향해 나아가는",
+            "vibe": "세련"
+          },
+          {
+            "name": "Эрдэнэбат",
+            "romanized": "Erdenebat",
+            "meaning": "Эрдэнэ мэт хүчтэй · 보물처럼 굳센",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Отгонбаяр",
+            "romanized": "Otgonbayar",
+            "meaning": "Хамгийн баяр баясгалан · 가장 큰 기쁨",
+            "vibe": "전통"
+          },
+          {
+            "name": "Мөнх-Оргил",
+            "romanized": "Munkh-Orgil",
+            "meaning": "Мөнхийн оргил · 영원한 정상",
+            "vibe": "세련"
+          },
+          {
+            "name": "Мөнхбат",
+            "romanized": "Munkhbat",
+            "meaning": "Мөнхийн хүчтэй · 영원히 굳센",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Алтанхуяг",
+            "romanized": "Altankhuyag",
+            "meaning": "Алтан хуяг · 황금 갑옷",
+            "vibe": "전통"
+          },
+          {
+            "name": "Алтанбагана",
+            "romanized": "Altanbagana",
+            "meaning": "Алтан багана · 황금 기둥",
+            "vibe": "전통"
+          },
+          {
+            "name": "Сүхбаатар",
+            "romanized": "Sukhbaatar",
+            "meaning": "Сүх болсон баатар · 도끼 같은 영웅",
+            "vibe": "전통"
+          },
+          {
+            "name": "Чинбат",
+            "romanized": "Chinbat",
+            "meaning": "Чин үнэнч, хүчтэй · 참되고 굳센",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Билгүүн",
+            "romanized": "Bilguun",
+            "meaning": "Мэргэн ухаантай · 지혜로운",
+            "vibe": "세련"
+          },
+          {
+            "name": "Билэгт",
+            "romanized": "Bilegt",
+            "meaning": "Мэргэн, ухаантай · 현명하고 슬기로운",
+            "vibe": "세련"
+          },
+          {
+            "name": "Тулга",
+            "romanized": "Tulga",
+            "meaning": "Гал чулуу, гал · 부싯돌, 불꽃",
+            "vibe": "세련"
+          },
+          {
+            "name": "Төгөлдөр",
+            "romanized": "Tuguldur",
+            "meaning": "Төгс, бүрэн · 완전하고 온전한",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Тэмүр",
+            "romanized": "Temur",
+            "meaning": "Төмөр · 철",
+            "vibe": "전통"
+          },
+          {
+            "name": "Тэмүжин",
+            "romanized": "Temujin",
+            "meaning": "Төмрийн дархан · 철의 대장장이",
+            "vibe": "전통"
+          },
+          {
+            "name": "Хасбаатар",
+            "romanized": "Khasbaatar",
+            "meaning": "Хас эрч хүчтэй баатар · 옥처럼 단단한 영웅",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Хүрэлбаатар",
+            "romanized": "Khurelbaatar",
+            "meaning": "Хүрэл зэвсэгт баатар · 청동 무장의 영웅",
+            "vibe": "전통"
+          },
+          {
+            "name": "Лхагвасүрэн",
+            "romanized": "Lkhagvasuren",
+            "meaning": "Лхагва гарагийн сүр хүчтэй · 수요일의 위엄",
+            "vibe": "전통"
+          },
+          {
+            "name": "Нямдорж",
+            "romanized": "Nyamdorj",
+            "meaning": "Ням гаригийн очир · 일요일의 금강",
+            "vibe": "전통"
+          },
+          {
+            "name": "Нямсүрэн",
+            "romanized": "Nyamsuren",
+            "meaning": "Ням гаригийн сүр · 일요일의 위엄",
+            "vibe": "전통"
+          },
+          {
+            "name": "Баасан",
+            "romanized": "Baasan",
+            "meaning": "Баасан гараг · 금요일",
+            "vibe": "전통"
+          },
+          {
+            "name": "Бат-Очир",
+            "romanized": "Bat-Ochir",
+            "meaning": "Хүчтэй очир · 강한 금강",
+            "vibe": "전통"
+          },
+          {
+            "name": "Дорж",
+            "romanized": "Dorj",
+            "meaning": "Очир, алмаз · 금강석",
+            "vibe": "전통"
+          },
+          {
+            "name": "Доржсүрэн",
+            "romanized": "Dorjsuren",
+            "meaning": "Очирын сүр · 금강의 위엄",
+            "vibe": "전통"
+          },
+          {
+            "name": "Жаргал",
+            "romanized": "Jargal",
+            "meaning": "Аз жаргал · 행복",
+            "vibe": "밝은"
+          },
+          {
+            "name": "Жаргалсайхан",
+            "romanized": "Jargalsaykhan",
+            "meaning": "Жаргалтай сайхан · 행복하고 아름다운",
+            "vibe": "밝은"
+          },
+          {
+            "name": "Зориг",
+            "romanized": "Zorig",
+            "meaning": "Зориг, эр зориг · 용기",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Зоригт",
+            "romanized": "Zorigt",
+            "meaning": "Зоригтой · 용감한",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Наранбаатар",
+            "romanized": "Naranbaatar",
+            "meaning": "Наран мэт баатар · 태양 같은 영웅",
+            "vibe": "밝은"
+          },
+          {
+            "name": "Насандэлгэр",
+            "romanized": "Nasanddelger",
+            "meaning": "Насаараа дэлгэрсэн · 오래도록 번영하는",
+            "vibe": "전통"
+          },
+          {
+            "name": "Оюунбат",
+            "romanized": "Oyuunbat",
+            "meaning": "Оюун ухаантай, хүчтэй · 지혜롭고 굳센",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Пүрэвдорж",
+            "romanized": "Purevdorj",
+            "meaning": "Пүрэв гаригийн очир · 목요일의 금강",
+            "vibe": "전통"
+          },
+          {
+            "name": "Пүрэвсүрэн",
+            "romanized": "Purevsuren",
+            "meaning": "Пүрэв гаригийн сүр · 목요일의 위엄",
+            "vibe": "전통"
+          },
+          {
+            "name": "Самдан",
+            "romanized": "Samdan",
+            "meaning": "Самдан, тэвчээр · 인내와 성실",
+            "vibe": "전통"
+          },
+          {
+            "name": "Тамир",
+            "romanized": "Tamir",
+            "meaning": "Бөх, хүчтэй · 힘센, 씩씩한",
+            "vibe": "세련"
+          },
+          {
+            "name": "Ууганбаяр",
+            "romanized": "Uuganbayar",
+            "meaning": "Ууган баяр · 첫 기쁨",
+            "vibe": "밝은"
+          },
+          {
+            "name": "Хонгор",
+            "romanized": "Khongor",
+            "meaning": "Хонгор, сайхан · 사랑스럽고 곱상한",
+            "vibe": "감성"
+          },
+          {
+            "name": "Цогтбаатар",
+            "romanized": "Tsogtbaatar",
+            "meaning": "Цогт баатар · 기개 넘치는 영웅",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Чулуунбат",
+            "romanized": "Chuluunbat",
+            "meaning": "Чулуун мэт хүчтэй · 돌처럼 굳센",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Энхбаяр",
+            "romanized": "Enkhbayar",
+            "meaning": "Энх тайван, баяр · 평화와 기쁨",
+            "vibe": "밝은"
+          }
+        ],
+        "girl": [
+          {
+            "name": "Сарангэрэл",
+            "romanized": "Sarangerel",
+            "meaning": "Саран мэт гэрэлтэй · 달처럼 밝은",
+            "vibe": "감성"
+          },
+          {
+            "name": "Сарантуяа",
+            "romanized": "Sarantuya",
+            "meaning": "Саран мэт туяатай · 달빛처럼 빛나는",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Саран",
+            "romanized": "Saran",
+            "meaning": "Сар, саран · 달",
+            "vibe": "감성"
+          },
+          {
+            "name": "Оюунчимэг",
+            "romanized": "Oyuunchimeg",
+            "meaning": "Оюун ухаантай чимэг · 지혜로운 장식",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Оюунтуяа",
+            "romanized": "Oyuuntuya",
+            "meaning": "Оюун ухааны туяа · 지혜의 빛",
+            "vibe": "세련"
+          },
+          {
+            "name": "Мөнхцэцэг",
+            "romanized": "Munkhtsetseg",
+            "meaning": "Мөнхийн цэцэг · 영원한 꽃",
+            "vibe": "감성"
+          },
+          {
+            "name": "Мөнхтуяа",
+            "romanized": "Munkhtuya",
+            "meaning": "Мөнхийн туяа · 영원한 빛",
+            "vibe": "세련"
+          },
+          {
+            "name": "Болормаа",
+            "romanized": "Bolormaa",
+            "meaning": "Болор мэт · 수정처럼 맑은",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Болортунгалаг",
+            "romanized": "Bolortungalag",
+            "meaning": "Болор мэт тунгалаг · 수정처럼 맑고 투명한",
+            "vibe": "감성"
+          },
+          {
+            "name": "Цэцэгмаа",
+            "romanized": "Tsetsegmaa",
+            "meaning": "Цэцэг мэт · 꽃 같은",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Цэцэг",
+            "romanized": "Tsetseg",
+            "meaning": "Цэцэг · 꽃",
+            "vibe": "밝은"
+          },
+          {
+            "name": "Гэрэлмаа",
+            "romanized": "Gerelmaa",
+            "meaning": "Гэрэлтэй · 빛나는",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Гэрэлтуяа",
+            "romanized": "Gereltuya",
+            "meaning": "Гэрэл туяа · 환한 빛줄기",
+            "vibe": "밝은"
+          },
+          {
+            "name": "Ариунаа",
+            "romanized": "Ariunaa",
+            "meaning": "Ариун цэвэр · 순수하고 청결한",
+            "vibe": "감성"
+          },
+          {
+            "name": "Ариунцэцэг",
+            "romanized": "Ariuntsetseg",
+            "meaning": "Ариун цэцэг · 순수한 꽃",
+            "vibe": "감성"
+          },
+          {
+            "name": "Ануужин",
+            "romanized": "Anuujin",
+            "meaning": "Ануу, хайр · 다정한 사랑",
+            "vibe": "감성"
+          },
+          {
+            "name": "Ундрах",
+            "romanized": "Undrakh",
+            "meaning": "Ундарч ургах · 솟아나 자라는",
+            "vibe": "세련"
+          },
+          {
+            "name": "Ундрал",
+            "romanized": "Undral",
+            "meaning": "Ундарга, ургалт · 샘솟는 생기",
+            "vibe": "세련"
+          },
+          {
+            "name": "Урантуяа",
+            "romanized": "Urantuya",
+            "meaning": "Уран туяа · 고운 빛",
+            "vibe": "세련"
+          },
+          {
+            "name": "Уранчимэг",
+            "romanized": "Uranchimeg",
+            "meaning": "Уран чимэг · 고운 장식",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Нарантуяа",
+            "romanized": "Narantuya",
+            "meaning": "Наран туяа · 햇살",
+            "vibe": "밝은"
+          },
+          {
+            "name": "Нарангэрэл",
+            "romanized": "Narangerel",
+            "meaning": "Наран гэрэл · 햇빛",
+            "vibe": "밝은"
+          },
+          {
+            "name": "Номин",
+            "romanized": "Nomin",
+            "meaning": "Номын, номч · 학문을 닦는",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Номинчимэг",
+            "romanized": "Nominchimeg",
+            "meaning": "Номын чимэг · 학문의 장식",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Тунгалаг",
+            "romanized": "Tungalag",
+            "meaning": "Тунгалаг · 맑고 투명한",
+            "vibe": "감성"
+          },
+          {
+            "name": "Хулан",
+            "romanized": "Khulan",
+            "meaning": "Хулан, зэрлэг илжиг · 야생 당나귀",
+            "vibe": "세련"
+          },
+          {
+            "name": "Цогзолмаа",
+            "romanized": "Tsogzolmaa",
+            "meaning": "Цог жавхлантай · 위엄과 기품",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Цэрэнтуяа",
+            "romanized": "Tserentuya",
+            "meaning": "Урт насны туяа · 장수의 빛",
+            "vibe": "전통"
+          },
+          {
+            "name": "Энхтуяа",
+            "romanized": "Enkhtuya",
+            "meaning": "Энх тайвны туяа · 평화의 빛",
+            "vibe": "세련"
+          },
+          {
+            "name": "Энхцэцэг",
+            "romanized": "Enkhtsetseg",
+            "meaning": "Энх тайвны цэцэг · 평화의 꽃",
+            "vibe": "감성"
+          },
+          {
+            "name": "Баярцэцэг",
+            "romanized": "Bayartsetseg",
+            "meaning": "Баярын цэцэг · 기쁨의 꽃",
+            "vibe": "밝은"
+          },
+          {
+            "name": "Баярмаа",
+            "romanized": "Bayarmaa",
+            "meaning": "Баяртай · 기쁨이 넘치는",
+            "vibe": "밝은"
+          },
+          {
+            "name": "Сарнай",
+            "romanized": "Sarnai",
+            "meaning": "Сарнай цэцэг · 장미",
+            "vibe": "감성"
+          },
+          {
+            "name": "Сэлэнгэ",
+            "romanized": "Selenge",
+            "meaning": "Сэлэнгэ мөрөн · 셀렝게 강",
+            "vibe": "전통"
+          },
+          {
+            "name": "Марал",
+            "romanized": "Maral",
+            "meaning": "Марал, буга · 사슴",
+            "vibe": "감성"
+          },
+          {
+            "name": "Алтанцэцэг",
+            "romanized": "Altantsetseg",
+            "meaning": "Алтан цэцэг · 황금 꽃",
+            "vibe": "전통"
+          },
+          {
+            "name": "Амартуяа",
+            "romanized": "Amartuya",
+            "meaning": "Амар тайвны туяа · 평안의 빛",
+            "vibe": "감성"
+          },
+          {
+            "name": "Шүүдэр",
+            "romanized": "Shuuder",
+            "meaning": "Шүүдэр · 이슬",
+            "vibe": "감성"
+          },
+          {
+            "name": "Ивээл",
+            "romanized": "Iveel",
+            "meaning": "Ивээл, хишиг · 은총, 복",
+            "vibe": "감성"
+          },
+          {
+            "name": "Уугантуяа",
+            "romanized": "Uugantuya",
+            "meaning": "Ууган туяа · 첫 빛",
+            "vibe": "밝은"
+          },
+          {
+            "name": "Чимэгмаа",
+            "romanized": "Chimegmaa",
+            "meaning": "Чимэг мэт · 장식 같은",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Оюун",
+            "romanized": "Oyuun",
+            "meaning": "Оюун ухаан · 지혜",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Сайханцэцэг",
+            "romanized": "Saikhantsetseg",
+            "meaning": "Сайхан цэцэг · 고운 꽃",
+            "vibe": "밝은"
+          },
+          {
+            "name": "Хонгорзул",
+            "romanized": "Khongorzuul",
+            "meaning": "Хонгорзул цэцэг · 복숭아꽃",
+            "vibe": "감성"
+          },
+          {
+            "name": "Өлзиймаа",
+            "romanized": "Ulziimaa",
+            "meaning": "Өлзий мэт · 행운과 복",
+            "vibe": "클래식"
+          }
+        ],
+        "neutral": [
+          {
+            "name": "Амар",
+            "romanized": "Amar",
+            "meaning": "Амар тайван · 평안한",
+            "vibe": "감성"
+          },
+          {
+            "name": "Ариун",
+            "romanized": "Ariun",
+            "meaning": "Ариун · 순수한",
+            "vibe": "감성"
+          },
+          {
+            "name": "Баяр",
+            "romanized": "Bayar",
+            "meaning": "Баяр баясгалан · 기쁨",
+            "vibe": "밝은"
+          },
+          {
+            "name": "Билэг",
+            "romanized": "Bileg",
+            "meaning": "Мэргэн ухаан · 지혜",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Болор",
+            "romanized": "Bolor",
+            "meaning": "Болор · 수정",
+            "vibe": "세련"
+          },
+          {
+            "name": "Гэрэл",
+            "romanized": "Gerel",
+            "meaning": "Гэрэл · 빛",
+            "vibe": "밝은"
+          },
+          {
+            "name": "Дэлгэр",
+            "romanized": "Delger",
+            "meaning": "Дэлгэрэх · 번성하는",
+            "vibe": "밝은"
+          },
+          {
+            "name": "Жавхлан",
+            "romanized": "Javkhlan",
+            "meaning": "Сүр жавхлан · 위엄과 기품",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Наран",
+            "romanized": "Naran",
+            "meaning": "Нар · 태양",
+            "vibe": "밝은"
+          },
+          {
+            "name": "Од",
+            "romanized": "Od",
+            "meaning": "Од · 별",
+            "vibe": "밝은"
+          },
+          {
+            "name": "Сайхан",
+            "romanized": "Saikhan",
+            "meaning": "Сайхан · 아름다운",
+            "vibe": "밝은"
+          },
+          {
+            "name": "Сэтгэл",
+            "romanized": "Setgel",
+            "meaning": "Сэтгэл · 마음",
+            "vibe": "감성"
+          },
+          {
+            "name": "Түвшин",
+            "romanized": "Tuvshin",
+            "meaning": "Түвшин, тайван · 평온한",
+            "vibe": "감성"
+          },
+          {
+            "name": "Үнэн",
+            "romanized": "Unen",
+            "meaning": "Үнэн · 진실",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Хишиг",
+            "romanized": "Khisheg",
+            "meaning": "Хишиг · 은총, 복",
+            "vibe": "전통"
+          },
+          {
+            "name": "Цэцэн",
+            "romanized": "Tsetsen",
+            "meaning": "Цэцэн · 현명한",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Эрдэм",
+            "romanized": "Erdem",
+            "meaning": "Эрдэм ном · 학식",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Эрдэнэ",
+            "romanized": "Erdene",
+            "meaning": "Эрдэнэ · 보물",
+            "vibe": "전통"
+          },
+          {
+            "name": "Эрхэм",
+            "romanized": "Erkhem",
+            "meaning": "Эрхэм · 존귀한",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Энх",
+            "romanized": "Enkh",
+            "meaning": "Энх тайван · 평화",
+            "vibe": "감성"
+          },
+          {
+            "name": "Аз",
+            "romanized": "Az",
+            "meaning": "Аз · 행운",
+            "vibe": "밝은"
+          },
+          {
+            "name": "Шинэ",
+            "romanized": "Shine",
+            "meaning": "Шинэ · 새로운",
+            "vibe": "세련"
+          },
+          {
+            "name": "Баян",
+            "romanized": "Bayan",
+            "meaning": "Баян · 부유한",
+            "vibe": "전통"
+          },
+          {
+            "name": "Ашиг",
+            "romanized": "Ashig",
+            "meaning": "Ашиг · 이로움",
+            "vibe": "밝은"
+          },
+          {
+            "name": "Урам",
+            "romanized": "Uram",
+            "meaning": "Урам · 의욕",
+            "vibe": "밝은"
+          },
+          {
+            "name": "Өлзий",
+            "romanized": "Ulzii",
+            "meaning": "Өлзий · 행복과 복",
+            "vibe": "전통"
+          },
+          {
+            "name": "Мөнх",
+            "romanized": "Munkh",
+            "meaning": "Мөнх · 영원한",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Алтан",
+            "romanized": "Altan",
+            "meaning": "Алтан · 황금",
+            "vibe": "전통"
+          },
+          {
+            "name": "Цог",
+            "romanized": "Tsog",
+            "meaning": "Цог · 기세",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Гал",
+            "romanized": "Gal",
+            "meaning": "Гал · 불",
+            "vibe": "세련"
+          },
+          {
+            "name": "Сүр",
+            "romanized": "Sur",
+            "meaning": "Сүр хүч · 위엄",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Амгалан",
+            "romanized": "Amgalan",
+            "meaning": "Амгалан · 평온한",
+            "vibe": "감성"
+          },
+          {
+            "name": "Тайван",
+            "romanized": "Taivan",
+            "meaning": "Тайван · 평화로운",
+            "vibe": "감성"
+          },
+          {
+            "name": "Сод",
+            "romanized": "Sod",
+            "meaning": "Сод · 뛰어난",
+            "vibe": "세련"
+          },
+          {
+            "name": "Гоо",
+            "romanized": "Goo",
+            "meaning": "Гоо · 아름다움",
+            "vibe": "감성"
+          },
+          {
+            "name": "Минжин",
+            "romanized": "Minjin",
+            "meaning": "Минжин · 무사",
+            "vibe": "전통"
+          },
+          {
+            "name": "Түмэн",
+            "romanized": "Tumen",
+            "meaning": "Түмэн · 만(萬)",
+            "vibe": "전통"
+          },
+          {
+            "name": "Өндөр",
+            "romanized": "Ondor",
+            "meaning": "Өндөр · 높은",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Хүрэл",
+            "romanized": "Khurel",
+            "meaning": "Хүрэл · 청동",
+            "vibe": "전통"
+          },
+          {
+            "name": "Тэгш",
+            "romanized": "Tegsh",
+            "meaning": "Тэгш · 공정하고 평등한",
+            "vibe": "클래식"
+          }
+        ]
+      },
+      "counts": {
+        "boy": 45,
+        "girl": 45,
+        "neutral": 40,
+        "total": 130
+      }
+    }
+  }
+}
