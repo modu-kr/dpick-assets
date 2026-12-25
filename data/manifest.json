@@ -1,20 +1,20 @@
 {
   "schema": "dpick-assets-manifest/v1",
-  "version": "2026-12-27.36",
-  "generatedAtKst": "2026-12-25 12:51 KST",
+  "version": "2026-12-27.37",
+  "generatedAtKst": "2026-12-25 19:56 KST",
   "repository": "modu-kr/dpick-assets",
   "branch": "main",
-  "baseCommitBeforeManifest": "1f5c707718d118d5d52c204622d860a0e44c9725",
+  "baseCommitBeforeManifest": "0a5569ddec7071580e1aac3c55b8fef051bd0b4e",
   "cdnBasePinned": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@{commit_sha}/{path}",
   "cdnBaseMain": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/{path}",
   "rawBaseMain": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/{path}",
   "counts": {
-    "totalRemoteBlobsExcludingManifest": 878,
-    "dataInventoryItems": 108,
-    "dataJsonFiles": 107,
-    "dataOtherFiles": 1,
-    "assetInventoryItems": 769,
-    "assetMediaFiles": 762,
+    "totalRemoteBlobsExcludingManifest": 967,
+    "dataInventoryItems": 173,
+    "dataJsonFiles": 167,
+    "dataOtherFiles": 6,
+    "assetInventoryItems": 793,
+    "assetMediaFiles": 786,
     "assetOtherFiles": 7,
     "note": "dataJsonFiles/assetMediaFiles는 실제 파일 수(JSON/WebP)이고, *InventoryItems는 README.md·.gitkeep을 포함한 인벤토리 항목 수다. dataInventory/assetInventorySummary는 data/manifest.json 자신을 제외한다."
   },
@@ -48,6 +48,18 @@
       "sizeBytes": 37442,
       "gitBlobSha": "08d12be7b831b35cb6a1a5b261a677ef6a3bc1e7",
       "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/articles-travel-subid-patch.json"
+    },
+    {
+      "path": "data/baby-names-batch1-ko-en-th-ja-zh.json",
+      "sizeBytes": 167262,
+      "gitBlobSha": "586c5e759bb383c3d04bb3a12ffdac869f9a0ce5",
+      "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/baby-names-batch1-ko-en-th-ja-zh.json"
+    },
+    {
+      "path": "data/baby-names-batch2-vi-lo-fr-ru-km-mn.json",
+      "sizeBytes": 175127,
+      "gitBlobSha": "767f8fb6d0ac68fadd4417f5c879bcc669df0ba5",
+      "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/baby-names-batch2-vi-lo-fr-ru-km-mn.json"
     },
     {
       "path": "data/calc-foreigner-notes-patch.json",
@@ -452,6 +464,12 @@
       "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/dpick-pickle-invite-pack-20261224.json"
     },
     {
+      "path": "data/dpick-pickle-promo-20261225.json",
+      "sizeBytes": 109428,
+      "gitBlobSha": "9bd268e87369953c0a4df9b61ebd0233a56a7017",
+      "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/dpick-pickle-promo-20261225.json"
+    },
+    {
       "path": "data/dpick-pickle-seo-20261224.json",
       "sizeBytes": 102767,
       "gitBlobSha": "05d2815ee63f730ba0208bdc28017397a3ee4457",
@@ -474,6 +492,12 @@
       "sizeBytes": 92936,
       "gitBlobSha": "4236b05657ee6f5bd7413ba77b387a57112a0cd8",
       "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/dpick-recommend-20261224.json"
+    },
+    {
+      "path": "data/dpick-recommend-20261225.json",
+      "sizeBytes": 89582,
+      "gitBlobSha": "91646ab15ab3e476637640003c3c54b13d755c9f",
+      "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/dpick-recommend-20261225.json"
     },
     {
       "path": "data/dpick-season-guides-2027.json",
@@ -516,6 +540,354 @@
       "sizeBytes": 278088,
       "gitBlobSha": "2263e66811c4736f0708b1e78d43a0ebb64d22c8",
       "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/dpick-una-pack-20261220.json"
+    },
+    {
+      "path": "data/hidden-scene1-12-qc-20261225.json",
+      "sizeBytes": 47769,
+      "gitBlobSha": "aad4d1045cd13a239d241c512bd071fb3fc59f39",
+      "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/hidden-scene1-12-qc-20261225.json"
+    },
+    {
+      "path": "data/hidden-scene2-duck-fix.json",
+      "sizeBytes": 4393,
+      "gitBlobSha": "a85f0f70ae79698864f850a9e65a1e3d860497dc",
+      "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/hidden-scene2-duck-fix.json"
+    },
+    {
+      "path": "data/i18n-pages-20261225/MAPPING_TABLE.json",
+      "sizeBytes": 77394,
+      "gitBlobSha": "8f9cdc938733dd67c46dc70456a834513dce55bd",
+      "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/i18n-pages-20261225/MAPPING_TABLE.json"
+    },
+    {
+      "path": "data/i18n-pages-20261225/MAPPING_TABLE.md",
+      "sizeBytes": 10637,
+      "gitBlobSha": "5b942671cdb077c88ab9e891e41c651367063a8f",
+      "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/i18n-pages-20261225/MAPPING_TABLE.md"
+    },
+    {
+      "path": "data/i18n-pages-20261225/PATCH_POINTS.md",
+      "sizeBytes": 10307,
+      "gitBlobSha": "d6c3f64f1de10808ef3ff256a670f9f575cdd015",
+      "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/i18n-pages-20261225/PATCH_POINTS.md"
+    },
+    {
+      "path": "data/i18n-pages-20261225/README.md",
+      "sizeBytes": 5725,
+      "gitBlobSha": "ea93997830829a4636273ab4144f79dc7591cda2",
+      "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/i18n-pages-20261225/README.md"
+    },
+    {
+      "path": "data/i18n-pages-20261225/SCAN_REPORT.md",
+      "sizeBytes": 3552,
+      "gitBlobSha": "2edecd5647caf776900b8e6b00a3c82247068275",
+      "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/i18n-pages-20261225/SCAN_REPORT.md"
+    },
+    {
+      "path": "data/i18n-pages-20261225/catalog_ui.json",
+      "sizeBytes": 139909,
+      "gitBlobSha": "46022308605c0fb0e567bdd00beab21619db709f",
+      "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/i18n-pages-20261225/catalog_ui.json"
+    },
+    {
+      "path": "data/i18n-pages-20261225/check_report_after.json",
+      "sizeBytes": 96204,
+      "gitBlobSha": "ec9bc30684f7482bed6550326fcc750fb3d5bdf7",
+      "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/i18n-pages-20261225/check_report_after.json"
+    },
+    {
+      "path": "data/i18n-pages-20261225/check_report_before.summary.json",
+      "sizeBytes": 56634,
+      "gitBlobSha": "0813d352c1095543f22d0a853dc3cfcd582dcea7",
+      "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/i18n-pages-20261225/check_report_before.summary.json"
+    },
+    {
+      "path": "data/i18n-pages-20261225/check_untranslated.py",
+      "sizeBytes": 7415,
+      "gitBlobSha": "09730cc7962f4313516f902a7a5954816bcdadfa",
+      "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/i18n-pages-20261225/check_untranslated.py"
+    },
+    {
+      "path": "data/i18n-pages-20261225/patches/by_pack/en.articles-index.patch.json",
+      "sizeBytes": 56306,
+      "gitBlobSha": "0e41e1c4edc86fefb86971f619e1e2efcd02811c",
+      "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/i18n-pages-20261225/patches/by_pack/en.articles-index.patch.json"
+    },
+    {
+      "path": "data/i18n-pages-20261225/patches/by_pack/en.ui.patch.json",
+      "sizeBytes": 35242,
+      "gitBlobSha": "a5c62ec8a333a5f0c5e01d550d8177f3900f2b3f",
+      "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/i18n-pages-20261225/patches/by_pack/en.ui.patch.json"
+    },
+    {
+      "path": "data/i18n-pages-20261225/patches/by_pack/fr.articles-index.patch.json",
+      "sizeBytes": 61749,
+      "gitBlobSha": "89a085ad1c75e7641d0e700024bc6680272cea93",
+      "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/i18n-pages-20261225/patches/by_pack/fr.articles-index.patch.json"
+    },
+    {
+      "path": "data/i18n-pages-20261225/patches/by_pack/fr.articles.patch.json",
+      "sizeBytes": 1826361,
+      "gitBlobSha": "57601a3835480468982d97f3adffba8140b50ea1",
+      "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/i18n-pages-20261225/patches/by_pack/fr.articles.patch.json"
+    },
+    {
+      "path": "data/i18n-pages-20261225/patches/by_pack/fr.home.patch.json",
+      "sizeBytes": 24768,
+      "gitBlobSha": "b0e9e1a3f950fa61a713a06a61c86b9372d16715",
+      "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/i18n-pages-20261225/patches/by_pack/fr.home.patch.json"
+    },
+    {
+      "path": "data/i18n-pages-20261225/patches/by_pack/fr.ui.patch.json",
+      "sizeBytes": 40979,
+      "gitBlobSha": "ba7b2486a012dd0497dc7c6764cd01707e9a4d61",
+      "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/i18n-pages-20261225/patches/by_pack/fr.ui.patch.json"
+    },
+    {
+      "path": "data/i18n-pages-20261225/patches/by_pack/ja.articles-index.patch.json",
+      "sizeBytes": 54035,
+      "gitBlobSha": "edbc42c206d3eb9031bdac280a2c2ef024e55f0a",
+      "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/i18n-pages-20261225/patches/by_pack/ja.articles-index.patch.json"
+    },
+    {
+      "path": "data/i18n-pages-20261225/patches/by_pack/ja.ui.patch.json",
+      "sizeBytes": 36465,
+      "gitBlobSha": "7e1131a28cbd476a6b31efa6ed8d12b7ffff99c8",
+      "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/i18n-pages-20261225/patches/by_pack/ja.ui.patch.json"
+    },
+    {
+      "path": "data/i18n-pages-20261225/patches/by_pack/km.articles-index.patch.json",
+      "sizeBytes": 98757,
+      "gitBlobSha": "da0d726b8a7d6095b14bcf0d88847e7a59a9a05a",
+      "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/i18n-pages-20261225/patches/by_pack/km.articles-index.patch.json"
+    },
+    {
+      "path": "data/i18n-pages-20261225/patches/by_pack/km.articles.patch.json",
+      "sizeBytes": 2828283,
+      "gitBlobSha": "e7a9f2cf18fa9e0c5ee6849350e3e3fe7a6c9741",
+      "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/i18n-pages-20261225/patches/by_pack/km.articles.patch.json"
+    },
+    {
+      "path": "data/i18n-pages-20261225/patches/by_pack/km.home.patch.json",
+      "sizeBytes": 36873,
+      "gitBlobSha": "5742f1bcf942ec7aad4784b10df327fef5e722c4",
+      "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/i18n-pages-20261225/patches/by_pack/km.home.patch.json"
+    },
+    {
+      "path": "data/i18n-pages-20261225/patches/by_pack/km.ui.patch.json",
+      "sizeBytes": 62371,
+      "gitBlobSha": "f80647c1b18572c3f815668122aaacbc121f797a",
+      "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/i18n-pages-20261225/patches/by_pack/km.ui.patch.json"
+    },
+    {
+      "path": "data/i18n-pages-20261225/patches/by_pack/lo.articles-index.patch.json",
+      "sizeBytes": 92006,
+      "gitBlobSha": "2c5e986cf75081e46c709f03a1b37a2ee44a3450",
+      "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/i18n-pages-20261225/patches/by_pack/lo.articles-index.patch.json"
+    },
+    {
+      "path": "data/i18n-pages-20261225/patches/by_pack/lo.ui.patch.json",
+      "sizeBytes": 59086,
+      "gitBlobSha": "c8e074cf7b03ae88331209b446178cad754465b3",
+      "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/i18n-pages-20261225/patches/by_pack/lo.ui.patch.json"
+    },
+    {
+      "path": "data/i18n-pages-20261225/patches/by_pack/ru.articles-index.patch.json",
+      "sizeBytes": 79107,
+      "gitBlobSha": "b266b0b123f22fca9e98aa3a78e84b89f63adf30",
+      "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/i18n-pages-20261225/patches/by_pack/ru.articles-index.patch.json"
+    },
+    {
+      "path": "data/i18n-pages-20261225/patches/by_pack/ru.articles.patch.json",
+      "sizeBytes": 2335268,
+      "gitBlobSha": "6e816fcf4675a79511126a9dceac39e0cb9e6dcf",
+      "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/i18n-pages-20261225/patches/by_pack/ru.articles.patch.json"
+    },
+    {
+      "path": "data/i18n-pages-20261225/patches/by_pack/ru.home.patch.json",
+      "sizeBytes": 30936,
+      "gitBlobSha": "2e63f532ee146d2a08f16fc99444f3e338db6635",
+      "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/i18n-pages-20261225/patches/by_pack/ru.home.patch.json"
+    },
+    {
+      "path": "data/i18n-pages-20261225/patches/by_pack/ru.ui.patch.json",
+      "sizeBytes": 51720,
+      "gitBlobSha": "129bebb5c87d684b670233e40159e2372072bfdd",
+      "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/i18n-pages-20261225/patches/by_pack/ru.ui.patch.json"
+    },
+    {
+      "path": "data/i18n-pages-20261225/patches/by_pack/th.articles-index.patch.json",
+      "sizeBytes": 94265,
+      "gitBlobSha": "6f48d7bdfe464d7d36cf158ecb27e366ae167eaa",
+      "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/i18n-pages-20261225/patches/by_pack/th.articles-index.patch.json"
+    },
+    {
+      "path": "data/i18n-pages-20261225/patches/by_pack/th.ui.patch.json",
+      "sizeBytes": 58892,
+      "gitBlobSha": "47c75a393ee2868af79980c5d4efd025a232629a",
+      "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/i18n-pages-20261225/patches/by_pack/th.ui.patch.json"
+    },
+    {
+      "path": "data/i18n-pages-20261225/patches/by_pack/vi.articles-index.patch.json",
+      "sizeBytes": 63637,
+      "gitBlobSha": "729772711783e5234860065782c64a119d95d73a",
+      "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/i18n-pages-20261225/patches/by_pack/vi.articles-index.patch.json"
+    },
+    {
+      "path": "data/i18n-pages-20261225/patches/by_pack/vi.ui.patch.json",
+      "sizeBytes": 40876,
+      "gitBlobSha": "05865c7ae5d40ce88db4e6a56abfb51b3d0961b7",
+      "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/i18n-pages-20261225/patches/by_pack/vi.ui.patch.json"
+    },
+    {
+      "path": "data/i18n-pages-20261225/patches/by_pack/zh.articles-index.patch.json",
+      "sizeBytes": 49537,
+      "gitBlobSha": "024c86ac56c66d15fd23dbd39eab7fd3c61f812e",
+      "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/i18n-pages-20261225/patches/by_pack/zh.articles-index.patch.json"
+    },
+    {
+      "path": "data/i18n-pages-20261225/patches/by_pack/zh.articles.patch.json",
+      "sizeBytes": 1475773,
+      "gitBlobSha": "fe591bf96f36a303b5ad2fe34d2b1c6b73528be8",
+      "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/i18n-pages-20261225/patches/by_pack/zh.articles.patch.json"
+    },
+    {
+      "path": "data/i18n-pages-20261225/patches/by_pack/zh.home.patch.json",
+      "sizeBytes": 19874,
+      "gitBlobSha": "5a6b5fcfe541a1983773091838afa010fed9b15d",
+      "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/i18n-pages-20261225/patches/by_pack/zh.home.patch.json"
+    },
+    {
+      "path": "data/i18n-pages-20261225/patches/by_pack/zh.ui.patch.json",
+      "sizeBytes": 32558,
+      "gitBlobSha": "fcd1bf2125e7e7147108ad8ad343da88a6992bf2",
+      "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/i18n-pages-20261225/patches/by_pack/zh.ui.patch.json"
+    },
+    {
+      "path": "data/i18n-pages-20261225/patches/en.patch.json",
+      "sizeBytes": 91547,
+      "gitBlobSha": "f9732718bb8ecb18ce6ad9fb9724f1b51d0da923",
+      "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/i18n-pages-20261225/patches/en.patch.json"
+    },
+    {
+      "path": "data/i18n-pages-20261225/patches/fr.patch.json",
+      "sizeBytes": 1929087,
+      "gitBlobSha": "e65d7a59f0c6778731087d5ce170bf3663b37dae",
+      "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/i18n-pages-20261225/patches/fr.patch.json"
+    },
+    {
+      "path": "data/i18n-pages-20261225/patches/ja.patch.json",
+      "sizeBytes": 90499,
+      "gitBlobSha": "e80d61330f2155fb4420e87e40168411482a471e",
+      "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/i18n-pages-20261225/patches/ja.patch.json"
+    },
+    {
+      "path": "data/i18n-pages-20261225/patches/km.patch.json",
+      "sizeBytes": 2989409,
+      "gitBlobSha": "01076cba5bfbc9af70178d10ee79d4fe8c444150",
+      "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/i18n-pages-20261225/patches/km.patch.json"
+    },
+    {
+      "path": "data/i18n-pages-20261225/patches/lo.patch.json",
+      "sizeBytes": 151091,
+      "gitBlobSha": "3a64cd98bd5f07588854d05e2637569b0f9b9ab2",
+      "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/i18n-pages-20261225/patches/lo.patch.json"
+    },
+    {
+      "path": "data/i18n-pages-20261225/patches/ru.patch.json",
+      "sizeBytes": 2466093,
+      "gitBlobSha": "8e04c01190c077e10952c7748e84f415f4fad5c1",
+      "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/i18n-pages-20261225/patches/ru.patch.json"
+    },
+    {
+      "path": "data/i18n-pages-20261225/patches/stats.json",
+      "sizeBytes": 880,
+      "gitBlobSha": "1af69cb7d877ac706da14fb461367fb85747dfee",
+      "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/i18n-pages-20261225/patches/stats.json"
+    },
+    {
+      "path": "data/i18n-pages-20261225/patches/templates/en.rules.json",
+      "sizeBytes": 932,
+      "gitBlobSha": "178ea898b84d73a4bd71c27d53d1ff49f8395df8",
+      "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/i18n-pages-20261225/patches/templates/en.rules.json"
+    },
+    {
+      "path": "data/i18n-pages-20261225/patches/templates/fr.rules.json",
+      "sizeBytes": 973,
+      "gitBlobSha": "fd8194577e38d20737a3bd1378e14b2875c88a24",
+      "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/i18n-pages-20261225/patches/templates/fr.rules.json"
+    },
+    {
+      "path": "data/i18n-pages-20261225/patches/templates/ja.rules.json",
+      "sizeBytes": 1029,
+      "gitBlobSha": "1fd59bfcc9ebbe76f1426f26d6aca93153c309bb",
+      "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/i18n-pages-20261225/patches/templates/ja.rules.json"
+    },
+    {
+      "path": "data/i18n-pages-20261225/patches/templates/km.rules.json",
+      "sizeBytes": 1630,
+      "gitBlobSha": "4e43f3b3c381b1c1e9b59ab1bffc1f75297a8c03",
+      "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/i18n-pages-20261225/patches/templates/km.rules.json"
+    },
+    {
+      "path": "data/i18n-pages-20261225/patches/templates/lo.rules.json",
+      "sizeBytes": 1520,
+      "gitBlobSha": "6136a81afaae3b9ed2f1cb0d11ab75e51d967d2b",
+      "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/i18n-pages-20261225/patches/templates/lo.rules.json"
+    },
+    {
+      "path": "data/i18n-pages-20261225/patches/templates/ru.rules.json",
+      "sizeBytes": 1232,
+      "gitBlobSha": "9005813aa10877b125a013d35880b543cd49ca75",
+      "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/i18n-pages-20261225/patches/templates/ru.rules.json"
+    },
+    {
+      "path": "data/i18n-pages-20261225/patches/templates/rules.json",
+      "sizeBytes": 4108,
+      "gitBlobSha": "2f08e44883fb7bb27cc6044787e3119ab76a6530",
+      "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/i18n-pages-20261225/patches/templates/rules.json"
+    },
+    {
+      "path": "data/i18n-pages-20261225/patches/templates/th.rules.json",
+      "sizeBytes": 1565,
+      "gitBlobSha": "b50b6aa8b5e82ef953e80915c40494e23e6d8d4a",
+      "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/i18n-pages-20261225/patches/templates/th.rules.json"
+    },
+    {
+      "path": "data/i18n-pages-20261225/patches/templates/vi.rules.json",
+      "sizeBytes": 1083,
+      "gitBlobSha": "f8ff049bc52b8ff5fd566fe6f665b64dcd923ebe",
+      "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/i18n-pages-20261225/patches/templates/vi.rules.json"
+    },
+    {
+      "path": "data/i18n-pages-20261225/patches/templates/zh.rules.json",
+      "sizeBytes": 925,
+      "gitBlobSha": "7cc4c60038e2673758f325efc6d838d077df5a5f",
+      "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/i18n-pages-20261225/patches/templates/zh.rules.json"
+    },
+    {
+      "path": "data/i18n-pages-20261225/patches/th.patch.json",
+      "sizeBytes": 153156,
+      "gitBlobSha": "0a1e3e27f6910fc578d75140dd4117f088734c3e",
+      "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/i18n-pages-20261225/patches/th.patch.json"
+    },
+    {
+      "path": "data/i18n-pages-20261225/patches/vi.patch.json",
+      "sizeBytes": 104512,
+      "gitBlobSha": "488628f03eafc5b0cbd68ebd8fc0f4a2a97622e5",
+      "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/i18n-pages-20261225/patches/vi.patch.json"
+    },
+    {
+      "path": "data/i18n-pages-20261225/patches/zh.patch.json",
+      "sizeBytes": 1557866,
+      "gitBlobSha": "870e910891ebba92f1a8f084e946e183aa642c28",
+      "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/i18n-pages-20261225/patches/zh.patch.json"
+    },
+    {
+      "path": "data/i18n-pages-20261225/scan_stats.json",
+      "sizeBytes": 18848,
+      "gitBlobSha": "942034614df2d2405bc4813c7c704c71503f2270",
+      "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/i18n-pages-20261225/scan_stats.json"
     },
     {
       "path": "data/i18n-patch-20261220/README.md",
@@ -666,11 +1038,29 @@
       "sizeBytes": 124475,
       "gitBlobSha": "153dffcb3c2f341d47c991493a4d7d389150a3a7",
       "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/playground-spot-p1-fix-batch3.json"
+    },
+    {
+      "path": "data/timecapsule-12-25.json",
+      "sizeBytes": 17526,
+      "gitBlobSha": "af4d2aee90f37fb4325386ee6f11784036668384",
+      "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/timecapsule-12-25.json"
+    },
+    {
+      "path": "data/timecapsule-newyear-0101-0107.json",
+      "sizeBytes": 113081,
+      "gitBlobSha": "0ba77ce1dc71bec75745f5441ac36da7d904b6d7",
+      "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/timecapsule-newyear-0101-0107.json"
+    },
+    {
+      "path": "data/timecapsule-yearend-1224-1231.json",
+      "sizeBytes": 99991,
+      "gitBlobSha": "e7f3ca22ae6c5975baad6df106eb46c5d953a042",
+      "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/timecapsule-yearend-1224-1231.json"
     }
   ],
   "assetInventorySummary": {
-    "totalCount": 769,
-    "totalBytes": 114629952,
+    "totalCount": 793,
+    "totalBytes": 121531780,
     "paths": [
       "assets/2026-12-21/adpick2-01-1.webp",
       "assets/2026-12-21/adpick2-01-2.webp",
@@ -783,6 +1173,30 @@
       "assets/2026-12-24/lunch-tip-2.webp",
       "assets/2026-12-24/recommend-mat-1.webp",
       "assets/2026-12-24/recommend-mat-2.webp",
+      "assets/2026-12-25/hidden-qc-20261225/scene10_hidden.webp",
+      "assets/2026-12-25/hidden-qc-20261225/scene11_hidden.webp",
+      "assets/2026-12-25/hidden-qc-20261225/scene12_hidden.webp",
+      "assets/2026-12-25/hidden-qc-20261225/scene1_hidden.webp",
+      "assets/2026-12-25/hidden-qc-20261225/scene2_hidden.webp",
+      "assets/2026-12-25/hidden-qc-20261225/scene3_hidden.webp",
+      "assets/2026-12-25/hidden-qc-20261225/scene4_hidden.webp",
+      "assets/2026-12-25/hidden-qc-20261225/scene5_hidden.webp",
+      "assets/2026-12-25/hidden-qc-20261225/scene6_hidden.webp",
+      "assets/2026-12-25/hidden-qc-20261225/scene7_hidden.webp",
+      "assets/2026-12-25/hidden-qc-20261225/scene8_hidden.webp",
+      "assets/2026-12-25/hidden-qc-20261225/scene9_hidden.webp",
+      "assets/2026-12-25/hidden-scene2-duck-fix.webp",
+      "assets/2026-12-25/hidden-scene3-yarn-fix.webp",
+      "assets/2026-12-25/pickle-promo-guide-agent-01.webp",
+      "assets/2026-12-25/pickle-promo-guide-agent-02.webp",
+      "assets/2026-12-25/pickle-promo-guide-usage-01.webp",
+      "assets/2026-12-25/pickle-promo-guide-usage-02.webp",
+      "assets/2026-12-25/pickle-promo-poster-16x9.webp",
+      "assets/2026-12-25/pickle-promo-poster-square.webp",
+      "assets/2026-12-25/pickle-promo-share-banner.webp",
+      "assets/2026-12-25/pickle-promo-share-card-4x5.webp",
+      "assets/2026-12-25/recommend-cafe-1.webp",
+      "assets/2026-12-25/recommend-cafe-2.webp",
       "assets/2026-12-25/winter-car-tip-1.webp",
       "assets/2026-12-25/winter-car-tip-2.webp",
       "assets/2027-01-05/dpick-gov-20270105-12a.webp",
