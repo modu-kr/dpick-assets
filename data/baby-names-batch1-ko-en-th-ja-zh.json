@@ -1,0 +1,4884 @@
+{
+  "meta": {
+    "title": "디픽넷 놀이터 우리아이 작명 글로벌 11개국 이름 풀 — 1차 (ko·en·th·ja·zh)",
+    "schemaVersion": 1,
+    "version": "batch1-20261225",
+    "generatedAt": "2026-12-25",
+    "batch": 1,
+    "batchCountries": [
+      "ko",
+      "en",
+      "th",
+      "ja",
+      "zh"
+    ],
+    "batch2Planned": [
+      "vi",
+      "lo",
+      "fr",
+      "ru",
+      "km",
+      "mn"
+    ],
+    "totalNames": 680,
+    "counts": {
+      "ko": {
+        "boy": 50,
+        "girl": 50,
+        "neutral": 50,
+        "total": 150
+      },
+      "en": {
+        "boy": 50,
+        "girl": 50,
+        "neutral": 40,
+        "total": 140
+      },
+      "th": {
+        "boy": 45,
+        "girl": 45,
+        "neutral": 40,
+        "total": 130
+      },
+      "ja": {
+        "boy": 45,
+        "girl": 45,
+        "neutral": 40,
+        "total": 130
+      },
+      "zh": {
+        "boy": 45,
+        "girl": 45,
+        "neutral": 40,
+        "total": 130
+      }
+    },
+    "nameFields": [
+      "name",
+      "romanized",
+      "meaning",
+      "vibe"
+    ],
+    "optionalFields": {
+      "ko": [
+        "hanja",
+        "id"
+      ],
+      "ja": [
+        "kana"
+      ]
+    },
+    "vibes": [
+      "클래식",
+      "감성",
+      "세련",
+      "밝은",
+      "전통"
+    ],
+    "vibesNote": "vibe는 기존 ko 데이터(banks.js window.PGB.baby)의 mood 5종(클래식·감성·세련·밝은·전통)과 같은 값이라 기존 필터를 모든 국가에 그대로 쓸 수 있습니다.",
+    "meaningFormat": "meaning은 해당 국가 언어 우선, '·' 뒤에 한국어 뜻풀이를 병기했습니다.",
+    "notice": "이 파일의 이름과 뜻풀이는 디픽넷이 직접 작성한 참고용 작명 데이터입니다. 아이의 미래를 단정하지 않으며, 부모의 바람을 담은 뜻풀이만 제공합니다. 각 이름은 저작권 문제가 없는 일반적인 인기·전통 이름이며, 출생신고 전에는 해당 국가의 공식 명명 규정(한국의 대법원 인명용 한자, 일본의 인명용 한자 등)을 한 번 더 확인해 주세요.",
+    "usage": "countries[code]에서 국가를 고르고, familyNameLabel·familyNamePlaceholder·nameOrder로 성씨 입력칸과 표시 순서를 정합니다. names.boy/girl/neutral 배열에서 {name, romanized, meaning, vibe}를 무작위로 뽑거나 vibe로 필터링하면 됩니다. surnameExamples + 이름을 붙여 성명을 만들고, 태국은 poolNotes.neutral에 성별 무관 이름·닉네임이 있음을 표시하면 됩니다."
+  },
+  "countries": {
+    "ko": {
+      "code": "ko",
+      "nativeName": "한국",
+      "englishName": "South Korea",
+      "languageName": "한국어",
+      "flag": "🇰🇷",
+      "familyNameLabel": "성씨",
+      "familyNamePlaceholder": "예: 김, 이, 박",
+      "familyNameLabelKo": "성씨",
+      "familyNamePlaceholderKo": "예: 김, 이, 박",
+      "nameOrder": "family-given",
+      "nameOrderExample": "김서준",
+      "surnameExamples": [
+        "김",
+        "이",
+        "박",
+        "최",
+        "정",
+        "강",
+        "조",
+        "윤",
+        "장",
+        "임",
+        "한",
+        "오",
+        "서",
+        "신",
+        "권",
+        "황",
+        "안",
+        "송",
+        "류",
+        "전"
+      ],
+      "tips": [
+        "한국 이름은 성씨 한 글자 뒤에 이름 두 글자가 오는 경우가 가장 많고, 가문에 따라 항렬자를 이름에 맞춰 짓기도 합니다.",
+        "이름에 쓰는 한자는 출생신고 전에 대법원 인명용 한자 목록에서 사용 가능 여부를 확인해야 하며, 같은 소리라도 한자에 따라 뜻이 달라집니다.",
+        "가족이나 친한 사이에서는 뒤 글자에 '아·야'를 붙이거나 태명·애칭으로 부르는 일이 많습니다."
+      ],
+      "tipsLocal": [
+        "한국 이름은 성씨 한 글자 뒤에 이름 두 글자가 오는 경우가 가장 많고, 가문에 따라 항렬자를 이름에 맞춰 짓기도 합니다.",
+        "이름에 쓰는 한자는 출생신고 전에 대법원 인명용 한자 목록에서 사용 가능 여부를 확인해야 하며, 같은 소리라도 한자에 따라 뜻이 달라집니다.",
+        "가족이나 친한 사이에서는 뒤 글자에 '아·야'를 붙이거나 태명·애칭으로 부르는 일이 많습니다."
+      ],
+      "names": {
+        "boy": [
+          {
+            "name": "서준",
+            "romanized": "Seojun",
+            "meaning": "상서로운 기운을 품은 준수한 사람이라는 뜻이에요.",
+            "vibe": "클래식",
+            "hanja": "瑞俊",
+            "id": "bn-boy-001"
+          },
+          {
+            "name": "준서",
+            "romanized": "Junseo",
+            "meaning": "빼어남과 상서로운 기운을 함께 갖추라는 바람을 담았어요.",
+            "vibe": "클래식",
+            "hanja": "俊瑞",
+            "id": "bn-boy-002"
+          },
+          {
+            "name": "현우",
+            "romanized": "Hyeonwoo",
+            "meaning": "어질고 현명하며 남을 돕는 사람이라는 뜻이에요.",
+            "vibe": "클래식",
+            "hanja": "賢祐",
+            "id": "bn-boy-003"
+          },
+          {
+            "name": "정우",
+            "romanized": "Jeongwoo",
+            "meaning": "바르고 곧은 마음으로 주변을 돕는 사람이라는 뜻이에요.",
+            "vibe": "클래식",
+            "hanja": "正祐",
+            "id": "bn-boy-004"
+          },
+          {
+            "name": "승우",
+            "romanized": "Seungwoo",
+            "meaning": "받은 복과 도움을 잘 이어 가는 사람이라는 뜻이에요.",
+            "vibe": "클래식",
+            "hanja": "承祐",
+            "id": "bn-boy-005"
+          },
+          {
+            "name": "지훈",
+            "romanized": "Jihun",
+            "meaning": "지혜롭고 큰 공을 세우는 사람이라는 뜻이에요.",
+            "vibe": "클래식",
+            "hanja": "智勳",
+            "id": "bn-boy-006"
+          },
+          {
+            "name": "재현",
+            "romanized": "Jaehyeon",
+            "meaning": "재주가 있고 마음이 어진 사람이라는 뜻이에요.",
+            "vibe": "클래식",
+            "hanja": "才賢",
+            "id": "bn-boy-007"
+          },
+          {
+            "name": "태현",
+            "romanized": "Taehyeon",
+            "meaning": "큰 그릇에 어짊을 갖춘 사람이라는 뜻이에요.",
+            "vibe": "클래식",
+            "hanja": "泰賢",
+            "id": "bn-boy-008"
+          },
+          {
+            "name": "영준",
+            "romanized": "Yeongjun",
+            "meaning": "꽃처럼 빼어나고 준수한 사람이라는 뜻이에요.",
+            "vibe": "클래식",
+            "hanja": "英俊",
+            "id": "bn-boy-009"
+          },
+          {
+            "name": "성현",
+            "romanized": "Seonghyeon",
+            "meaning": "어진 사람으로 자신을 이루어 가라는 바람을 담았어요.",
+            "vibe": "클래식",
+            "hanja": "成賢",
+            "id": "bn-boy-010"
+          },
+          {
+            "name": "지후",
+            "romanized": "Jihu",
+            "meaning": "지혜롭고 마음이 두터운 사람이라는 뜻이에요.",
+            "vibe": "감성",
+            "hanja": "智厚",
+            "id": "bn-boy-011"
+          },
+          {
+            "name": "하준",
+            "romanized": "Hajun",
+            "meaning": "여름 햇살처럼 밝고 준수한 사람이라는 뜻이에요.",
+            "vibe": "감성",
+            "hanja": "夏俊",
+            "id": "bn-boy-012"
+          },
+          {
+            "name": "도현",
+            "romanized": "Dohyeon",
+            "meaning": "바른 길을 걸어가는 어진 사람이라는 뜻이에요.",
+            "vibe": "감성",
+            "hanja": "道賢",
+            "id": "bn-boy-013"
+          },
+          {
+            "name": "은우",
+            "romanized": "Eunwoo",
+            "meaning": "은혜를 알고 남에게 도움을 나누는 사람이라는 뜻이에요.",
+            "vibe": "감성",
+            "hanja": "恩祐",
+            "id": "bn-boy-014"
+          },
+          {
+            "name": "선우",
+            "romanized": "Seonwoo",
+            "meaning": "착한 마음씨로 주변을 돕는 사람이라는 뜻이에요.",
+            "vibe": "감성",
+            "hanja": "善祐",
+            "id": "bn-boy-015"
+          },
+          {
+            "name": "유준",
+            "romanized": "Yujun",
+            "meaning": "마음이 넉넉하고 준수한 사람이라는 뜻이에요.",
+            "vibe": "감성",
+            "hanja": "裕俊",
+            "id": "bn-boy-016"
+          },
+          {
+            "name": "윤호",
+            "romanized": "Yunho",
+            "meaning": "세상을 윤택하게 하고 마음이 넓은 사람이라는 뜻이에요.",
+            "vibe": "감성",
+            "hanja": "潤浩",
+            "id": "bn-boy-017"
+          },
+          {
+            "name": "시후",
+            "romanized": "Sihu",
+            "meaning": "때를 잘 헤아리고 정이 두터운 사람이라는 뜻이에요.",
+            "vibe": "감성",
+            "hanja": "時厚",
+            "id": "bn-boy-018"
+          },
+          {
+            "name": "윤성",
+            "romanized": "Yunseong",
+            "meaning": "주변을 윤택하게 하며 자신을 이루는 사람이라는 뜻이에요.",
+            "vibe": "감성",
+            "hanja": "潤成",
+            "id": "bn-boy-019"
+          },
+          {
+            "name": "호준",
+            "romanized": "Hojun",
+            "meaning": "마음이 넓고 준수한 사람이라는 뜻이에요.",
+            "vibe": "감성",
+            "hanja": "浩俊",
+            "id": "bn-boy-020"
+          },
+          {
+            "name": "도윤",
+            "romanized": "Doyun",
+            "meaning": "바른 길을 걸으며 세상을 윤택하게 하는 사람이라는 뜻이에요.",
+            "vibe": "세련",
+            "hanja": "道潤",
+            "id": "bn-boy-021"
+          },
+          {
+            "name": "주원",
+            "romanized": "Juwon",
+            "meaning": "든든한 기둥이 되어 맑은 샘처럼 살라는 바람을 담았어요.",
+            "vibe": "세련",
+            "hanja": "柱源",
+            "id": "bn-boy-022"
+          },
+          {
+            "name": "예준",
+            "romanized": "Yejun",
+            "meaning": "슬기롭고 준수한 사람이라는 뜻이에요.",
+            "vibe": "세련",
+            "hanja": "睿俊",
+            "id": "bn-boy-023"
+          },
+          {
+            "name": "민준",
+            "romanized": "Minjun",
+            "meaning": "행동이 민첩하고 빼어난 사람이라는 뜻이에요.",
+            "vibe": "세련",
+            "hanja": "敏俊",
+            "id": "bn-boy-024"
+          },
+          {
+            "name": "이준",
+            "romanized": "Ijun",
+            "meaning": "주변에 이로움을 주는 준수한 사람이라는 뜻이에요.",
+            "vibe": "세련",
+            "hanja": "利俊",
+            "id": "bn-boy-025"
+          },
+          {
+            "name": "재윤",
+            "romanized": "Jaeyun",
+            "meaning": "재주가 있고 주변을 윤택하게 하는 사람이라는 뜻이에요.",
+            "vibe": "세련",
+            "hanja": "才潤",
+            "id": "bn-boy-026"
+          },
+          {
+            "name": "건우",
+            "romanized": "Geonwoo",
+            "meaning": "힘차게 기틀을 세우고 남을 돕는 사람이라는 뜻이에요.",
+            "vibe": "세련",
+            "hanja": "建祐",
+            "id": "bn-boy-027"
+          },
+          {
+            "name": "준혁",
+            "romanized": "Junhyeok",
+            "meaning": "준수하고 빛이 나는 사람이라는 뜻이에요.",
+            "vibe": "세련",
+            "hanja": "俊赫",
+            "id": "bn-boy-028"
+          },
+          {
+            "name": "재원",
+            "romanized": "Jaewon",
+            "meaning": "재주가 샘처럼 솟아나는 사람이라는 뜻이에요.",
+            "vibe": "세련",
+            "hanja": "才源",
+            "id": "bn-boy-029"
+          },
+          {
+            "name": "태윤",
+            "romanized": "Taeyun",
+            "meaning": "큰 뜻으로 세상을 윤택하게 하는 사람이라는 뜻이에요.",
+            "vibe": "세련",
+            "hanja": "泰潤",
+            "id": "bn-boy-030"
+          },
+          {
+            "name": "지호",
+            "romanized": "Jiho",
+            "meaning": "지혜롭고 마음이 넓은 사람이라는 뜻이에요.",
+            "vibe": "밝은",
+            "hanja": "智浩",
+            "id": "bn-boy-031"
+          },
+          {
+            "name": "준우",
+            "romanized": "Junwoo",
+            "meaning": "준수하고 남을 돕는 사람이라는 뜻이에요.",
+            "vibe": "밝은",
+            "hanja": "俊祐",
+            "id": "bn-boy-032"
+          },
+          {
+            "name": "우진",
+            "romanized": "Ujin",
+            "meaning": "우주처럼 넓고 별처럼 빛나는 사람이라는 뜻이에요.",
+            "vibe": "밝은",
+            "hanja": "宇辰",
+            "id": "bn-boy-033"
+          },
+          {
+            "name": "성우",
+            "romanized": "Seongwoo",
+            "meaning": "정성스러운 마음으로 남을 돕는 사람이라는 뜻이에요.",
+            "vibe": "밝은",
+            "hanja": "誠祐",
+            "id": "bn-boy-034"
+          },
+          {
+            "name": "영우",
+            "romanized": "Yeongwoo",
+            "meaning": "빼어나게 자라 남을 돕는 사람이라는 뜻이에요.",
+            "vibe": "밝은",
+            "hanja": "英祐",
+            "id": "bn-boy-035"
+          },
+          {
+            "name": "찬우",
+            "romanized": "Chanwoo",
+            "meaning": "환하게 빛나며 남에게 도움을 주는 사람이라는 뜻이에요.",
+            "vibe": "밝은",
+            "hanja": "燦祐",
+            "id": "bn-boy-036"
+          },
+          {
+            "name": "동욱",
+            "romanized": "Donguk",
+            "meaning": "아침 해처럼 힘차게 떠오르는 사람이라는 뜻이에요.",
+            "vibe": "밝은",
+            "hanja": "東旭",
+            "id": "bn-boy-037"
+          },
+          {
+            "name": "승욱",
+            "romanized": "Seunguk",
+            "meaning": "아침 해 같은 기운을 이어받은 사람이라는 뜻이에요.",
+            "vibe": "밝은",
+            "hanja": "承旭",
+            "id": "bn-boy-038"
+          },
+          {
+            "name": "태성",
+            "romanized": "Taeseong",
+            "meaning": "큰 뜻을 이루는 사람이라는 뜻이에요.",
+            "vibe": "밝은",
+            "hanja": "泰成",
+            "id": "bn-boy-039"
+          },
+          {
+            "name": "광민",
+            "romanized": "Gwangmin",
+            "meaning": "빛나고 재빠른 사람이라는 뜻이에요.",
+            "vibe": "밝은",
+            "hanja": "光敏",
+            "id": "bn-boy-040"
+          },
+          {
+            "name": "상우",
+            "romanized": "Sangwoo",
+            "meaning": "서로를 돕고 아끼는 사람이라는 뜻이에요.",
+            "vibe": "전통",
+            "hanja": "相祐",
+            "id": "bn-boy-041"
+          },
+          {
+            "name": "동현",
+            "romanized": "Donghyeon",
+            "meaning": "동녘 해처럼 떠오르는 어진 사람이라는 뜻이에요.",
+            "vibe": "전통",
+            "hanja": "東賢",
+            "id": "bn-boy-042"
+          },
+          {
+            "name": "진우",
+            "romanized": "Jinu",
+            "meaning": "참되고 진실하게 남을 돕는 사람이라는 뜻이에요.",
+            "vibe": "전통",
+            "hanja": "眞祐",
+            "id": "bn-boy-043"
+          },
+          {
+            "name": "석현",
+            "romanized": "Seokhyeon",
+            "meaning": "큰 학문을 이루고 어진 사람이라는 뜻이에요.",
+            "vibe": "전통",
+            "hanja": "碩賢",
+            "id": "bn-boy-044"
+          },
+          {
+            "name": "범준",
+            "romanized": "Beomjun",
+            "meaning": "법도가 바르고 준수한 사람이라는 뜻이에요.",
+            "vibe": "전통",
+            "hanja": "範俊",
+            "id": "bn-boy-045"
+          },
+          {
+            "name": "강민",
+            "romanized": "Gangmin",
+            "meaning": "건강하고 행동이 민첩한 사람이라는 뜻이에요.",
+            "vibe": "전통",
+            "hanja": "康敏",
+            "id": "bn-boy-046"
+          },
+          {
+            "name": "병준",
+            "romanized": "Byeongjun",
+            "meaning": "바른 마음을 굳게 잡은 준수한 사람이라는 뜻이에요.",
+            "vibe": "전통",
+            "hanja": "秉俊",
+            "id": "bn-boy-047"
+          },
+          {
+            "name": "명현",
+            "romanized": "Myeonghyeon",
+            "meaning": "세상을 밝히는 어진 사람이라는 뜻이에요.",
+            "vibe": "전통",
+            "hanja": "明賢",
+            "id": "bn-boy-048"
+          },
+          {
+            "name": "승호",
+            "romanized": "Seungho",
+            "meaning": "넓은 마음으로 큰 뜻을 이어 가는 사람이라는 뜻이에요.",
+            "vibe": "전통",
+            "hanja": "承浩",
+            "id": "bn-boy-049"
+          },
+          {
+            "name": "규현",
+            "romanized": "Gyuhyeon",
+            "meaning": "별처럼 빛나는 어진 사람이라는 뜻이에요.",
+            "vibe": "전통",
+            "hanja": "奎賢",
+            "id": "bn-boy-050"
+          }
+        ],
+        "girl": [
+          {
+            "name": "서연",
+            "romanized": "Seoyeon",
+            "meaning": "상서롭고 고운 사람이라는 뜻이에요.",
+            "vibe": "클래식",
+            "hanja": "瑞娟",
+            "id": "bn-girl-001"
+          },
+          {
+            "name": "서현",
+            "romanized": "Seohyeon",
+            "meaning": "상서로운 기운을 지닌 어진 사람이라는 뜻이에요.",
+            "vibe": "클래식",
+            "hanja": "瑞賢",
+            "id": "bn-girl-002"
+          },
+          {
+            "name": "지영",
+            "romanized": "Jiyeong",
+            "meaning": "지혜롭고 빼어난 사람이라는 뜻이에요.",
+            "vibe": "클래식",
+            "hanja": "智英",
+            "id": "bn-girl-003"
+          },
+          {
+            "name": "은지",
+            "romanized": "Eunji",
+            "meaning": "은혜를 알고 지혜로운 사람이라는 뜻이에요.",
+            "vibe": "클래식",
+            "hanja": "恩智",
+            "id": "bn-girl-004"
+          },
+          {
+            "name": "혜진",
+            "romanized": "Hyejin",
+            "meaning": "슬기롭고 보배로운 사람이라는 뜻이에요.",
+            "vibe": "클래식",
+            "hanja": "慧珍",
+            "id": "bn-girl-005"
+          },
+          {
+            "name": "수연",
+            "romanized": "Suyeon",
+            "meaning": "빼어나게 고운 사람이라는 뜻이에요.",
+            "vibe": "클래식",
+            "hanja": "秀娟",
+            "id": "bn-girl-006"
+          },
+          {
+            "name": "미영",
+            "romanized": "Miyeong",
+            "meaning": "아름답고 빼어난 사람이라는 뜻이에요.",
+            "vibe": "클래식",
+            "hanja": "美英",
+            "id": "bn-girl-007"
+          },
+          {
+            "name": "선영",
+            "romanized": "Seonyeong",
+            "meaning": "착하고 빼어난 사람이라는 뜻이에요.",
+            "vibe": "클래식",
+            "hanja": "善英",
+            "id": "bn-girl-008"
+          },
+          {
+            "name": "은주",
+            "romanized": "Eunju",
+            "meaning": "은혜롭고 구슬처럼 빛나는 사람이라는 뜻이에요.",
+            "vibe": "클래식",
+            "hanja": "恩珠",
+            "id": "bn-girl-009"
+          },
+          {
+            "name": "소영",
+            "romanized": "Soyeong",
+            "meaning": "환하게 빛나며 빼어난 사람이라는 뜻이에요.",
+            "vibe": "클래식",
+            "hanja": "昭英",
+            "id": "bn-girl-010"
+          },
+          {
+            "name": "서윤",
+            "romanized": "Seoyun",
+            "meaning": "상서로운 기운이 하루하루 윤택하기를 바라는 이름이에요.",
+            "vibe": "감성",
+            "hanja": "瑞潤",
+            "id": "bn-girl-011"
+          },
+          {
+            "name": "하은",
+            "romanized": "Haeun",
+            "meaning": "여름처럼 밝고 은혜로운 사람이라는 뜻이에요.",
+            "vibe": "감성",
+            "hanja": "夏恩",
+            "id": "bn-girl-012"
+          },
+          {
+            "name": "지윤",
+            "romanized": "Jiyun",
+            "meaning": "지혜롭고 삶이 윤택하기를 바라는 이름이에요.",
+            "vibe": "감성",
+            "hanja": "智潤",
+            "id": "bn-girl-013"
+          },
+          {
+            "name": "시은",
+            "romanized": "Sieun",
+            "meaning": "시처럼 아름답고 은혜로운 사람이라는 뜻이에요.",
+            "vibe": "감성",
+            "hanja": "詩恩",
+            "id": "bn-girl-014"
+          },
+          {
+            "name": "채원",
+            "romanized": "Chaewon",
+            "meaning": "고운 빛을 지닌 아름다운 사람이라는 뜻이에요.",
+            "vibe": "감성",
+            "hanja": "彩媛",
+            "id": "bn-girl-015"
+          },
+          {
+            "name": "소율",
+            "romanized": "Soyul",
+            "meaning": "밝게 빛나며 자기만의 가락을 지닌 사람이라는 뜻이에요.",
+            "vibe": "감성",
+            "hanja": "昭律",
+            "id": "bn-girl-016"
+          },
+          {
+            "name": "예린",
+            "romanized": "Yerin",
+            "meaning": "슬기롭고 옥처럼 빛나는 사람이라는 뜻이에요.",
+            "vibe": "감성",
+            "hanja": "睿璘",
+            "id": "bn-girl-017"
+          },
+          {
+            "name": "하린",
+            "romanized": "Harin",
+            "meaning": "여름처럼 밝고 옥처럼 맑은 사람이라는 뜻이에요.",
+            "vibe": "감성",
+            "hanja": "夏璘",
+            "id": "bn-girl-018"
+          },
+          {
+            "name": "아린",
+            "romanized": "Arin",
+            "meaning": "맑은 마음이 옥처럼 빛나는 사람이라는 뜻이에요.",
+            "vibe": "감성",
+            "hanja": "雅璘",
+            "id": "bn-girl-019"
+          },
+          {
+            "name": "다연",
+            "romanized": "Dayeon",
+            "meaning": "고운 빛이 가득한 사람이라는 뜻이에요.",
+            "vibe": "감성",
+            "hanja": "多娟",
+            "id": "bn-girl-020"
+          },
+          {
+            "name": "지아",
+            "romanized": "Jia",
+            "meaning": "지혜롭고 우아한 사람이라는 뜻이에요.",
+            "vibe": "세련",
+            "hanja": "智雅",
+            "id": "bn-girl-021"
+          },
+          {
+            "name": "서아",
+            "romanized": "Seoa",
+            "meaning": "상서롭고 우아한 사람이라는 뜻이에요.",
+            "vibe": "세련",
+            "hanja": "瑞雅",
+            "id": "bn-girl-022"
+          },
+          {
+            "name": "지안",
+            "romanized": "Jian",
+            "meaning": "지혜롭고 마음이 편안한 사람이라는 뜻이에요.",
+            "vibe": "세련",
+            "hanja": "智安",
+            "id": "bn-girl-023"
+          },
+          {
+            "name": "예은",
+            "romanized": "Yeeun",
+            "meaning": "슬기롭고 은혜로운 사람이라는 뜻이에요.",
+            "vibe": "세련",
+            "hanja": "睿恩",
+            "id": "bn-girl-024"
+          },
+          {
+            "name": "다은",
+            "romanized": "Daeun",
+            "meaning": "은혜가 가득한 사람이라는 뜻이에요.",
+            "vibe": "세련",
+            "hanja": "多恩",
+            "id": "bn-girl-025"
+          },
+          {
+            "name": "나윤",
+            "romanized": "Nayun",
+            "meaning": "아리답고 삶이 윤택한 사람이라는 뜻이에요.",
+            "vibe": "세련",
+            "hanja": "娜潤",
+            "id": "bn-girl-026"
+          },
+          {
+            "name": "가은",
+            "romanized": "Gaeun",
+            "meaning": "아름다운 마음으로 은혜를 나누는 사람이라는 뜻이에요.",
+            "vibe": "세련",
+            "hanja": "嘉恩",
+            "id": "bn-girl-027"
+          },
+          {
+            "name": "세아",
+            "romanized": "Sea",
+            "meaning": "세상에서 맑게 빛나는 사람이라는 뜻이에요.",
+            "vibe": "세련",
+            "hanja": "世雅",
+            "id": "bn-girl-028"
+          },
+          {
+            "name": "예나",
+            "romanized": "Yena",
+            "meaning": "슬기롭고 아리따운 사람이라는 뜻이에요.",
+            "vibe": "세련",
+            "hanja": "睿娜",
+            "id": "bn-girl-029"
+          },
+          {
+            "name": "예서",
+            "romanized": "Yeseo",
+            "meaning": "슬기롭고 상서로운 사람이라는 뜻이에요.",
+            "vibe": "세련",
+            "hanja": "睿瑞",
+            "id": "bn-girl-030"
+          },
+          {
+            "name": "수아",
+            "romanized": "Sua",
+            "meaning": "빼어나게 맑은 사람이라는 뜻이에요.",
+            "vibe": "밝은",
+            "hanja": "秀雅",
+            "id": "bn-girl-031"
+          },
+          {
+            "name": "은서",
+            "romanized": "Eunseo",
+            "meaning": "은혜롭고 상서로운 사람이라는 뜻이에요.",
+            "vibe": "밝은",
+            "hanja": "恩瑞",
+            "id": "bn-girl-032"
+          },
+          {
+            "name": "나은",
+            "romanized": "Naeun",
+            "meaning": "아리답고 은혜로운 사람이라는 뜻이에요.",
+            "vibe": "밝은",
+            "hanja": "娜恩",
+            "id": "bn-girl-033"
+          },
+          {
+            "name": "채은",
+            "romanized": "Chaeun",
+            "meaning": "고운 빛과 은혜를 함께 지닌 사람이라는 뜻이에요.",
+            "vibe": "밝은",
+            "hanja": "彩恩",
+            "id": "bn-girl-034"
+          },
+          {
+            "name": "채아",
+            "romanized": "Chaea",
+            "meaning": "고운 빛처럼 맑은 사람이라는 뜻이에요.",
+            "vibe": "밝은",
+            "hanja": "彩雅",
+            "id": "bn-girl-035"
+          },
+          {
+            "name": "다인",
+            "romanized": "Dain",
+            "meaning": "어진 마음이 가득한 사람이라는 뜻이에요.",
+            "vibe": "밝은",
+            "hanja": "多仁",
+            "id": "bn-girl-036"
+          },
+          {
+            "name": "소희",
+            "romanized": "Sohee",
+            "meaning": "환하게 빛나는 사람이라는 뜻이에요.",
+            "vibe": "밝은",
+            "hanja": "昭熙",
+            "id": "bn-girl-037"
+          },
+          {
+            "name": "예지",
+            "romanized": "Yeji",
+            "meaning": "슬기와 지혜를 함께 갖춘 사람이라는 뜻이에요.",
+            "vibe": "밝은",
+            "hanja": "睿智",
+            "id": "bn-girl-038"
+          },
+          {
+            "name": "은채",
+            "romanized": "Eunchae",
+            "meaning": "은혜롭고 고운 빛을 지닌 사람이라는 뜻이에요.",
+            "vibe": "밝은",
+            "hanja": "恩彩",
+            "id": "bn-girl-039"
+          },
+          {
+            "name": "아영",
+            "romanized": "Ayeong",
+            "meaning": "맑고 빼어난 사람이라는 뜻이에요.",
+            "vibe": "밝은",
+            "hanja": "雅英",
+            "id": "bn-girl-040"
+          },
+          {
+            "name": "미경",
+            "romanized": "Migyeong",
+            "meaning": "아름답고 공경할 줄 아는 사람이라는 뜻이에요.",
+            "vibe": "전통",
+            "hanja": "美敬",
+            "id": "bn-girl-041"
+          },
+          {
+            "name": "정은",
+            "romanized": "Jeongeun",
+            "meaning": "곧고 은혜로운 사람이라는 뜻이에요.",
+            "vibe": "전통",
+            "hanja": "貞恩",
+            "id": "bn-girl-042"
+          },
+          {
+            "name": "은영",
+            "romanized": "Eunyeong",
+            "meaning": "은혜를 베풀며 빼어나게 자라라는 바람을 담았어요.",
+            "vibe": "전통",
+            "hanja": "恩英",
+            "id": "bn-girl-043"
+          },
+          {
+            "name": "혜원",
+            "romanized": "Hyewon",
+            "meaning": "슬기롭고 아름다운 사람이라는 뜻이에요.",
+            "vibe": "전통",
+            "hanja": "慧媛",
+            "id": "bn-girl-044"
+          },
+          {
+            "name": "보영",
+            "romanized": "Boyeong",
+            "meaning": "보배롭고 빼어난 사람이라는 뜻이에요.",
+            "vibe": "전통",
+            "hanja": "寶英",
+            "id": "bn-girl-045"
+          },
+          {
+            "name": "은정",
+            "romanized": "Eunjeong",
+            "meaning": "은혜를 알고 곧은 마음을 지닌 사람이라는 뜻이에요.",
+            "vibe": "전통",
+            "hanja": "恩貞",
+            "id": "bn-girl-046"
+          },
+          {
+            "name": "지숙",
+            "romanized": "Jisuk",
+            "meaning": "지혜와 함께 맑은 마음을 지닌 사람이라는 뜻이에요.",
+            "vibe": "전통",
+            "hanja": "智淑",
+            "id": "bn-girl-047"
+          },
+          {
+            "name": "현주",
+            "romanized": "Hyeonju",
+            "meaning": "어질고 구슬처럼 빛나는 사람이라는 뜻이에요.",
+            "vibe": "전통",
+            "hanja": "賢珠",
+            "id": "bn-girl-048"
+          },
+          {
+            "name": "경희",
+            "romanized": "Gyeonghee",
+            "meaning": "경사스럽게 빛나는 사람이라는 뜻이에요.",
+            "vibe": "전통",
+            "hanja": "慶熙",
+            "id": "bn-girl-049"
+          },
+          {
+            "name": "정희",
+            "romanized": "Jeonghee",
+            "meaning": "곧은 마음으로 빛나는 사람이라는 뜻이에요.",
+            "vibe": "전통",
+            "hanja": "貞熙",
+            "id": "bn-girl-050"
+          }
+        ],
+        "neutral": [
+          {
+            "name": "지우",
+            "romanized": "Jiwoo",
+            "meaning": "지혜롭고 남을 돕는 사람이라는 뜻이에요.",
+            "vibe": "클래식",
+            "hanja": "智祐",
+            "id": "bn-neutral-001"
+          },
+          {
+            "name": "수현",
+            "romanized": "Suhyeon",
+            "meaning": "빼어나게 어진 사람이라는 뜻이에요.",
+            "vibe": "클래식",
+            "hanja": "秀賢",
+            "id": "bn-neutral-002"
+          },
+          {
+            "name": "서진",
+            "romanized": "Seojin",
+            "meaning": "상서로운 기운을 안고 앞으로 나아가는 사람이라는 뜻이에요.",
+            "vibe": "클래식",
+            "hanja": "瑞進",
+            "id": "bn-neutral-003"
+          },
+          {
+            "name": "유진",
+            "romanized": "Yujin",
+            "meaning": "소중한 보배를 지닌 사람이라는 뜻이에요.",
+            "vibe": "클래식",
+            "hanja": "有珍",
+            "id": "bn-neutral-004"
+          },
+          {
+            "name": "지원",
+            "romanized": "Jiwon",
+            "meaning": "뜻이 크고 으뜸이 되라는 바람을 담았어요.",
+            "vibe": "클래식",
+            "hanja": "志元",
+            "id": "bn-neutral-005"
+          },
+          {
+            "name": "인우",
+            "romanized": "Inwoo",
+            "meaning": "어진 마음으로 남을 돕는 사람이라는 뜻이에요.",
+            "vibe": "클래식",
+            "hanja": "仁祐",
+            "id": "bn-neutral-006"
+          },
+          {
+            "name": "수인",
+            "romanized": "Suin",
+            "meaning": "빼어남과 어짊을 함께 갖춘 사람이라는 뜻이에요.",
+            "vibe": "클래식",
+            "hanja": "秀仁",
+            "id": "bn-neutral-007"
+          },
+          {
+            "name": "지현",
+            "romanized": "Jihyeon",
+            "meaning": "뜻이 바르고 어진 사람이라는 뜻이에요.",
+            "vibe": "클래식",
+            "hanja": "志賢",
+            "id": "bn-neutral-008"
+          },
+          {
+            "name": "소현",
+            "romanized": "Sohyeon",
+            "meaning": "밝고 어진 사람이라는 뜻이에요.",
+            "vibe": "클래식",
+            "hanja": "昭賢",
+            "id": "bn-neutral-009"
+          },
+          {
+            "name": "혜민",
+            "romanized": "Hyemin",
+            "meaning": "슬기롭고 재빠른 사람이라는 뜻이에요.",
+            "vibe": "클래식",
+            "hanja": "慧敏",
+            "id": "bn-neutral-010"
+          },
+          {
+            "name": "시안",
+            "romanized": "Sian",
+            "meaning": "시처럼 아름답고 마음이 편안한 사람이라는 뜻이에요.",
+            "vibe": "감성",
+            "hanja": "詩安",
+            "id": "bn-neutral-011"
+          },
+          {
+            "name": "이안",
+            "romanized": "Ian",
+            "meaning": "주변을 이롭게 하고 편안함을 주는 사람이라는 뜻이에요.",
+            "vibe": "감성",
+            "hanja": "利安",
+            "id": "bn-neutral-012"
+          },
+          {
+            "name": "연우",
+            "romanized": "Yeonwoo",
+            "meaning": "도움의 손길을 널리 이어 가는 사람이라는 뜻이에요.",
+            "vibe": "감성",
+            "hanja": "延祐",
+            "id": "bn-neutral-013"
+          },
+          {
+            "name": "온유",
+            "romanized": "Onyu",
+            "meaning": "온화하고 부드러운 사람이라는 뜻이에요.",
+            "vibe": "감성",
+            "hanja": "溫柔",
+            "id": "bn-neutral-014"
+          },
+          {
+            "name": "서하",
+            "romanized": "Seoha",
+            "meaning": "상서롭고 강물처럼 맑은 사람이라는 뜻이에요.",
+            "vibe": "감성",
+            "hanja": "瑞河",
+            "id": "bn-neutral-015"
+          },
+          {
+            "name": "하온",
+            "romanized": "Haon",
+            "meaning": "여름처럼 밝고 따뜻한 사람이라는 뜻이에요.",
+            "vibe": "감성",
+            "hanja": "夏溫",
+            "id": "bn-neutral-016"
+          },
+          {
+            "name": "윤하",
+            "romanized": "Yunha",
+            "meaning": "물처럼 맑고 주변을 윤택하게 하는 사람이라는 뜻이에요.",
+            "vibe": "감성",
+            "hanja": "潤河",
+            "id": "bn-neutral-017"
+          },
+          {
+            "name": "보민",
+            "romanized": "Bomin",
+            "meaning": "보배롭고 민첩한 사람이라는 뜻이에요.",
+            "vibe": "감성",
+            "hanja": "寶敏",
+            "id": "bn-neutral-018"
+          },
+          {
+            "name": "다희",
+            "romanized": "Dahee",
+            "meaning": "기쁨이 가득한 나날을 보내라는 바람을 담았어요.",
+            "vibe": "감성",
+            "hanja": "多喜",
+            "id": "bn-neutral-019"
+          },
+          {
+            "name": "연서",
+            "romanized": "Yeonseo",
+            "meaning": "상서로운 기운을 오래 이어 가라는 이름이에요.",
+            "vibe": "감성",
+            "hanja": "延瑞",
+            "id": "bn-neutral-020"
+          },
+          {
+            "name": "시우",
+            "romanized": "Siwoo",
+            "meaning": "때를 알고 남을 돕는 사람이라는 뜻이에요.",
+            "vibe": "세련",
+            "hanja": "時祐",
+            "id": "bn-neutral-021"
+          },
+          {
+            "name": "서우",
+            "romanized": "Seowoo",
+            "meaning": "상서롭게 남을 돕는 사람이라는 뜻이에요.",
+            "vibe": "세련",
+            "hanja": "瑞祐",
+            "id": "bn-neutral-022"
+          },
+          {
+            "name": "수빈",
+            "romanized": "Subin",
+            "meaning": "빼어나게 빛나는 사람이라는 뜻이에요.",
+            "vibe": "세련",
+            "hanja": "秀彬",
+            "id": "bn-neutral-023"
+          },
+          {
+            "name": "유빈",
+            "romanized": "Yubin",
+            "meaning": "넉넉한 마음으로 빛나는 사람이라는 뜻이에요.",
+            "vibe": "세련",
+            "hanja": "有彬",
+            "id": "bn-neutral-024"
+          },
+          {
+            "name": "아인",
+            "romanized": "Ain",
+            "meaning": "맑고 어진 사람이라는 뜻이에요.",
+            "vibe": "세련",
+            "hanja": "雅仁",
+            "id": "bn-neutral-025"
+          },
+          {
+            "name": "채민",
+            "romanized": "Chaemin",
+            "meaning": "고운 빛처럼 밝고 재빠른 사람이라는 뜻이에요.",
+            "vibe": "세련",
+            "hanja": "彩敏",
+            "id": "bn-neutral-026"
+          },
+          {
+            "name": "채윤",
+            "romanized": "Chaeyun",
+            "meaning": "고운 빛으로 주변을 윤택하게 하는 사람이라는 뜻이에요.",
+            "vibe": "세련",
+            "hanja": "彩潤",
+            "id": "bn-neutral-027"
+          },
+          {
+            "name": "하율",
+            "romanized": "Hayul",
+            "meaning": "여름처럼 밝고 절도 있는 사람이라는 뜻이에요.",
+            "vibe": "세련",
+            "hanja": "夏律",
+            "id": "bn-neutral-028"
+          },
+          {
+            "name": "세진",
+            "romanized": "Sejin",
+            "meaning": "세상의 보배로운 사람이라는 뜻이에요.",
+            "vibe": "세련",
+            "hanja": "世珍",
+            "id": "bn-neutral-029"
+          },
+          {
+            "name": "하원",
+            "romanized": "Hawon",
+            "meaning": "여름 동산처럼 싱그러운 사람이라는 뜻이에요.",
+            "vibe": "세련",
+            "hanja": "夏園",
+            "id": "bn-neutral-030"
+          },
+          {
+            "name": "하진",
+            "romanized": "Hajin",
+            "meaning": "여름 밤 별처럼 빛나는 사람이라는 뜻이에요.",
+            "vibe": "밝은",
+            "hanja": "夏辰",
+            "id": "bn-neutral-031"
+          },
+          {
+            "name": "지민",
+            "romanized": "Jimin",
+            "meaning": "지혜롭고 행동이 민첩한 사람이라는 뜻이에요.",
+            "vibe": "밝은",
+            "hanja": "智敏",
+            "id": "bn-neutral-032"
+          },
+          {
+            "name": "하민",
+            "romanized": "Hamin",
+            "meaning": "여름처럼 밝고 재빠른 사람이라는 뜻이에요.",
+            "vibe": "밝은",
+            "hanja": "夏敏",
+            "id": "bn-neutral-033"
+          },
+          {
+            "name": "태희",
+            "romanized": "Taehee",
+            "meaning": "크게 빛나는 사람이라는 뜻이에요.",
+            "vibe": "밝은",
+            "hanja": "泰熙",
+            "id": "bn-neutral-034"
+          },
+          {
+            "name": "도희",
+            "romanized": "Dohee",
+            "meaning": "법도가 바르고 빛나는 사람이라는 뜻이에요.",
+            "vibe": "밝은",
+            "hanja": "度熙",
+            "id": "bn-neutral-035"
+          },
+          {
+            "name": "재희",
+            "romanized": "Jaehee",
+            "meaning": "재주로 빛나는 사람이라는 뜻이에요.",
+            "vibe": "밝은",
+            "hanja": "才熙",
+            "id": "bn-neutral-036"
+          },
+          {
+            "name": "규민",
+            "romanized": "Gyumin",
+            "meaning": "별처럼 빛나고 민첩한 사람이라는 뜻이에요.",
+            "vibe": "밝은",
+            "hanja": "奎敏",
+            "id": "bn-neutral-037"
+          },
+          {
+            "name": "은성",
+            "romanized": "Eunseong",
+            "meaning": "은혜를 알며 자신의 꿈을 이루는 사람이라는 뜻이에요.",
+            "vibe": "밝은",
+            "hanja": "恩成",
+            "id": "bn-neutral-038"
+          },
+          {
+            "name": "수영",
+            "romanized": "Suyeong",
+            "meaning": "빼어나게 꽃다운 사람이라는 뜻이에요.",
+            "vibe": "밝은",
+            "hanja": "秀英",
+            "id": "bn-neutral-039"
+          },
+          {
+            "name": "소민",
+            "romanized": "Somin",
+            "meaning": "밝고 재빠른 사람이라는 뜻이에요.",
+            "vibe": "밝은",
+            "hanja": "昭敏",
+            "id": "bn-neutral-040"
+          },
+          {
+            "name": "정민",
+            "romanized": "Jeongmin",
+            "meaning": "바르고 행동이 민첩한 사람이라는 뜻이에요.",
+            "vibe": "전통",
+            "hanja": "正敏",
+            "id": "bn-neutral-041"
+          },
+          {
+            "name": "성민",
+            "romanized": "Seongmin",
+            "meaning": "정성스럽고 재빠른 사람이라는 뜻이에요.",
+            "vibe": "전통",
+            "hanja": "誠敏",
+            "id": "bn-neutral-042"
+          },
+          {
+            "name": "민주",
+            "romanized": "Minju",
+            "meaning": "민첩하고 두루 살피는 사람이라는 뜻이에요.",
+            "vibe": "전통",
+            "hanja": "敏周",
+            "id": "bn-neutral-043"
+          },
+          {
+            "name": "상현",
+            "romanized": "Sanghyeon",
+            "meaning": "서로를 아끼는 어진 사람이라는 뜻이에요.",
+            "vibe": "전통",
+            "hanja": "相賢",
+            "id": "bn-neutral-044"
+          },
+          {
+            "name": "승현",
+            "romanized": "Seunghyeon",
+            "meaning": "어진 마음을 이어받은 사람이라는 뜻이에요.",
+            "vibe": "전통",
+            "hanja": "承賢",
+            "id": "bn-neutral-045"
+          },
+          {
+            "name": "영민",
+            "romanized": "Yeongmin",
+            "meaning": "빼어나고 행동이 민첩한 사람이라는 뜻이에요.",
+            "vibe": "전통",
+            "hanja": "英敏",
+            "id": "bn-neutral-046"
+          },
+          {
+            "name": "우빈",
+            "romanized": "Ubin",
+            "meaning": "도움을 주며 빛나는 사람이라는 뜻이에요.",
+            "vibe": "전통",
+            "hanja": "祐彬",
+            "id": "bn-neutral-047"
+          },
+          {
+            "name": "현민",
+            "romanized": "Hyeonmin",
+            "meaning": "어질고 일 처리가 민첩한 사람이라는 뜻이에요.",
+            "vibe": "전통",
+            "hanja": "賢敏",
+            "id": "bn-neutral-048"
+          },
+          {
+            "name": "민현",
+            "romanized": "Minhyeon",
+            "meaning": "민첩하고 마음이 어진 사람이라는 뜻이에요.",
+            "vibe": "전통",
+            "hanja": "敏賢",
+            "id": "bn-neutral-049"
+          },
+          {
+            "name": "다민",
+            "romanized": "Damin",
+            "meaning": "재주가 많고 행동이 빠른 사람이라는 뜻이에요.",
+            "vibe": "전통",
+            "hanja": "多敏",
+            "id": "bn-neutral-050"
+          }
+        ]
+      },
+      "source": "재활용: dpick.net/assets/playground/data/banks.js window.PGB.baby 150개(남아 50·여아 50·중성 50). 기존 필드(id·hanja·meaning·vibe=mood)에 romanized 필드를 추가함.",
+      "counts": {
+        "boy": 50,
+        "girl": 50,
+        "neutral": 50,
+        "total": 150
+      }
+    },
+    "en": {
+      "code": "en",
+      "nativeName": "English-speaking",
+      "englishName": "United States / United Kingdom",
+      "languageName": "English",
+      "flag": "🇺🇸",
+      "familyNameLabel": "Family name (last name)",
+      "familyNamePlaceholder": "e.g. Smith, Johnson, Williams",
+      "familyNameLabelKo": "성(패밀리네임)",
+      "familyNamePlaceholderKo": "예: Smith, Johnson",
+      "nameOrder": "given-family",
+      "nameOrderExample": "Emily Smith",
+      "surnameExamples": [
+        "Smith",
+        "Johnson",
+        "Williams",
+        "Brown",
+        "Jones",
+        "Garcia",
+        "Miller",
+        "Davis",
+        "Wilson",
+        "Anderson",
+        "Taylor",
+        "Thomas",
+        "Moore",
+        "Martin",
+        "Jackson",
+        "Thompson",
+        "White",
+        "Harris",
+        "Clark",
+        "Lewis"
+      ],
+      "tips": [
+        "영어권에서는 일상에서 애칭을 자주 씁니다. 예를 들어 James는 Jamie, Elizabeth는 Liz, William은 Will로 부릅니다.",
+        "보통 이름(given name)을 먼저, 성(family name)을 뒤에 쓰지만 사전·공식 양식에서는 성을 먼저 적기도 합니다.",
+        "아이는 보통 부모 중 한쪽의 성씨를 따르거나, 두 부모의 성씨를 하이픈으로 이어 붙이기도 합니다."
+      ],
+      "tipsLocal": [
+        "Many English speakers use a short nickname every day — James becomes Jamie, Elizabeth becomes Liz, William becomes Will.",
+        "The usual order is given name first and family name last, though dictionaries and official forms often list the family name first.",
+        "A child usually takes one parent's surname, or both parents' surnames joined with a hyphen."
+      ],
+      "names": {
+        "boy": [
+          {
+            "name": "James",
+            "romanized": "James",
+            "meaning": "Supplanter; one who follows · 뒤를 잇는 사람",
+            "vibe": "클래식"
+          },
+          {
+            "name": "William",
+            "romanized": "William",
+            "meaning": "Resolute protector · 굳건한 보호자",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Henry",
+            "romanized": "Henry",
+            "meaning": "Ruler of the home · 집안을 다스리는 사람",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Oliver",
+            "romanized": "Oliver",
+            "meaning": "Olive tree · 올리브 나무",
+            "vibe": "밝은"
+          },
+          {
+            "name": "Noah",
+            "romanized": "Noah",
+            "meaning": "Rest, comfort · 편안함과 위로",
+            "vibe": "감성"
+          },
+          {
+            "name": "Liam",
+            "romanized": "Liam",
+            "meaning": "Strong-willed warrior · 굳센 의지의 전사",
+            "vibe": "세련"
+          },
+          {
+            "name": "Elijah",
+            "romanized": "Elijah",
+            "meaning": "My God is Yahweh · 하느님은 나의 신",
+            "vibe": "감성"
+          },
+          {
+            "name": "Lucas",
+            "romanized": "Lucas",
+            "meaning": "Bringer of light · 빛을 가져오는 사람",
+            "vibe": "밝은"
+          },
+          {
+            "name": "Benjamin",
+            "romanized": "Benjamin",
+            "meaning": "Son of the right hand · 오른손의 아들",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Alexander",
+            "romanized": "Alexander",
+            "meaning": "Defender of the people · 사람들을 지키는 수호자",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Daniel",
+            "romanized": "Daniel",
+            "meaning": "God is my judge · 하느님이 나의 심판자",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Michael",
+            "romanized": "Michael",
+            "meaning": "Who is like God · 하느님과 같은 이는 누구인가",
+            "vibe": "전통"
+          },
+          {
+            "name": "Samuel",
+            "romanized": "Samuel",
+            "meaning": "God has heard · 하느님이 들으셨다",
+            "vibe": "전통"
+          },
+          {
+            "name": "Joseph",
+            "romanized": "Joseph",
+            "meaning": "God will increase · 하느님이 더하신다",
+            "vibe": "전통"
+          },
+          {
+            "name": "Thomas",
+            "romanized": "Thomas",
+            "meaning": "Twin · 쌍둥이",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Edward",
+            "romanized": "Edward",
+            "meaning": "Wealthy guardian · 풍요로운 수호자",
+            "vibe": "전통"
+          },
+          {
+            "name": "Charles",
+            "romanized": "Charles",
+            "meaning": "Free man · 자유로운 사람",
+            "vibe": "클래식"
+          },
+          {
+            "name": "George",
+            "romanized": "George",
+            "meaning": "Earth-worker, farmer · 땅을 일구는 사람",
+            "vibe": "전통"
+          },
+          {
+            "name": "Arthur",
+            "romanized": "Arthur",
+            "meaning": "Noble bear; legendary king · 고귀한 곰, 전설의 왕",
+            "vibe": "전통"
+          },
+          {
+            "name": "Jack",
+            "romanized": "Jack",
+            "meaning": "God is gracious · 하느님은 은혜로우시다",
+            "vibe": "밝은"
+          },
+          {
+            "name": "Theodore",
+            "romanized": "Theodore",
+            "meaning": "Gift of God · 하느님의 선물",
+            "vibe": "세련"
+          },
+          {
+            "name": "Leo",
+            "romanized": "Leo",
+            "meaning": "Lion · 사자",
+            "vibe": "밝은"
+          },
+          {
+            "name": "Matthew",
+            "romanized": "Matthew",
+            "meaning": "Gift of God · 하느님의 선물",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Anthony",
+            "romanized": "Anthony",
+            "meaning": "Priceless, praiseworthy · 값을 매길 수 없이 귀한",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Isaac",
+            "romanized": "Isaac",
+            "meaning": "He will laugh · 웃음",
+            "vibe": "밝은"
+          },
+          {
+            "name": "David",
+            "romanized": "David",
+            "meaning": "Beloved · 사랑받는 사람",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Owen",
+            "romanized": "Owen",
+            "meaning": "Young warrior; well-born · 젊은 전사",
+            "vibe": "세련"
+          },
+          {
+            "name": "Caleb",
+            "romanized": "Caleb",
+            "meaning": "Whole-hearted, devoted · 온 마음으로 충실한",
+            "vibe": "감성"
+          },
+          {
+            "name": "Christopher",
+            "romanized": "Christopher",
+            "meaning": "Bearer of Christ · 그리스도를 품은 사람",
+            "vibe": "전통"
+          },
+          {
+            "name": "Andrew",
+            "romanized": "Andrew",
+            "meaning": "Manly, brave · 용감한 사람",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Nathan",
+            "romanized": "Nathan",
+            "meaning": "He gave · 주어진 선물",
+            "vibe": "감성"
+          },
+          {
+            "name": "Joshua",
+            "romanized": "Joshua",
+            "meaning": "God is salvation · 하느님이 구원이시다",
+            "vibe": "전통"
+          },
+          {
+            "name": "Sebastian",
+            "romanized": "Sebastian",
+            "meaning": "Venerable, revered · 존경받는 사람",
+            "vibe": "세련"
+          },
+          {
+            "name": "Ethan",
+            "romanized": "Ethan",
+            "meaning": "Strong, firm · 굳건한",
+            "vibe": "세련"
+          },
+          {
+            "name": "Jacob",
+            "romanized": "Jacob",
+            "meaning": "Supplanter · 뒤를 잇는 사람",
+            "vibe": "전통"
+          },
+          {
+            "name": "Ezra",
+            "romanized": "Ezra",
+            "meaning": "Help · 도움",
+            "vibe": "감성"
+          },
+          {
+            "name": "Felix",
+            "romanized": "Felix",
+            "meaning": "Happy, fortunate · 행복하고 운 좋은",
+            "vibe": "밝은"
+          },
+          {
+            "name": "Frederick",
+            "romanized": "Frederick",
+            "meaning": "Peaceful ruler · 평화로운 통치자",
+            "vibe": "전통"
+          },
+          {
+            "name": "Louis",
+            "romanized": "Louis",
+            "meaning": "Famous warrior · 이름난 전사",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Peter",
+            "romanized": "Peter",
+            "meaning": "Rock · 반석",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Simon",
+            "romanized": "Simon",
+            "meaning": "He has heard · 들으셨다",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Victor",
+            "romanized": "Victor",
+            "meaning": "Conqueror · 승리자",
+            "vibe": "전통"
+          },
+          {
+            "name": "Vincent",
+            "romanized": "Vincent",
+            "meaning": "Conquering · 정복하는",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Walter",
+            "romanized": "Walter",
+            "meaning": "Ruler of the army · 군대를 이끄는 지휘관",
+            "vibe": "전통"
+          },
+          {
+            "name": "Edmund",
+            "romanized": "Edmund",
+            "meaning": "Rich protector · 풍요로운 수호자",
+            "vibe": "전통"
+          },
+          {
+            "name": "Alfred",
+            "romanized": "Alfred",
+            "meaning": "Wise counselor · 지혜로운 조언자",
+            "vibe": "전통"
+          },
+          {
+            "name": "Jasper",
+            "romanized": "Jasper",
+            "meaning": "Bringer of treasure · 보물을 가져오는 사람",
+            "vibe": "세련"
+          },
+          {
+            "name": "Milo",
+            "romanized": "Milo",
+            "meaning": "Merciful; soldier · 자비로운 전사",
+            "vibe": "밝은"
+          },
+          {
+            "name": "Hugo",
+            "romanized": "Hugo",
+            "meaning": "Mind, intellect · 지성",
+            "vibe": "세련"
+          },
+          {
+            "name": "Julian",
+            "romanized": "Julian",
+            "meaning": "Youthful, downy · 젊음이 넘치는",
+            "vibe": "감성"
+          }
+        ],
+        "girl": [
+          {
+            "name": "Olivia",
+            "romanized": "Olivia",
+            "meaning": "Olive tree · 올리브 나무",
+            "vibe": "세련"
+          },
+          {
+            "name": "Emma",
+            "romanized": "Emma",
+            "meaning": "Whole, universal · 온전하고 두루 미치는",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Charlotte",
+            "romanized": "Charlotte",
+            "meaning": "Free woman · 자유로운 사람",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Amelia",
+            "romanized": "Amelia",
+            "meaning": "Industrious, striving · 부지런히 애쓰는",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Sophia",
+            "romanized": "Sophia",
+            "meaning": "Wisdom · 지혜",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Isabella",
+            "romanized": "Isabella",
+            "meaning": "Pledged to God · 하느님께 맹세한",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Ava",
+            "romanized": "Ava",
+            "meaning": "Life; bird · 생명, 새",
+            "vibe": "세련"
+          },
+          {
+            "name": "Mia",
+            "romanized": "Mia",
+            "meaning": "Mine; beloved · 사랑받는",
+            "vibe": "밝은"
+          },
+          {
+            "name": "Evelyn",
+            "romanized": "Evelyn",
+            "meaning": "Desired; life · 소망, 생명",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Luna",
+            "romanized": "Luna",
+            "meaning": "Moon · 달",
+            "vibe": "감성"
+          },
+          {
+            "name": "Harper",
+            "romanized": "Harper",
+            "meaning": "Harp player · 하프 연주자",
+            "vibe": "세련"
+          },
+          {
+            "name": "Camila",
+            "romanized": "Camila",
+            "meaning": "Free-born; young attendant · 자유롭게 태어난",
+            "vibe": "세련"
+          },
+          {
+            "name": "Gianna",
+            "romanized": "Gianna",
+            "meaning": "God is gracious · 하느님은 은혜로우시다",
+            "vibe": "밝은"
+          },
+          {
+            "name": "Elizabeth",
+            "romanized": "Elizabeth",
+            "meaning": "God is my oath · 하느님은 나의 맹세",
+            "vibe": "전통"
+          },
+          {
+            "name": "Eleanor",
+            "romanized": "Eleanor",
+            "meaning": "Bright, shining one · 빛나는 사람",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Emily",
+            "romanized": "Emily",
+            "meaning": "Industrious, rival · 부지런한",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Grace",
+            "romanized": "Grace",
+            "meaning": "Grace, favor · 은혜",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Hannah",
+            "romanized": "Hannah",
+            "meaning": "Grace, favor · 은혜",
+            "vibe": "전통"
+          },
+          {
+            "name": "Abigail",
+            "romanized": "Abigail",
+            "meaning": "Father's joy · 아버지의 기쁨",
+            "vibe": "전통"
+          },
+          {
+            "name": "Victoria",
+            "romanized": "Victoria",
+            "meaning": "Victory · 승리",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Scarlett",
+            "romanized": "Scarlett",
+            "meaning": "Red · 붉은빛",
+            "vibe": "세련"
+          },
+          {
+            "name": "Layla",
+            "romanized": "Layla",
+            "meaning": "Night · 밤",
+            "vibe": "감성"
+          },
+          {
+            "name": "Chloe",
+            "romanized": "Chloe",
+            "meaning": "Young shoot, blossom · 새싹, 꽃",
+            "vibe": "밝은"
+          },
+          {
+            "name": "Penelope",
+            "romanized": "Penelope",
+            "meaning": "Weaver · 베를 짜는 사람",
+            "vibe": "전통"
+          },
+          {
+            "name": "Lily",
+            "romanized": "Lily",
+            "meaning": "Lily flower · 백합",
+            "vibe": "밝은"
+          },
+          {
+            "name": "Nora",
+            "romanized": "Nora",
+            "meaning": "Honor, light · 명예와 빛",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Hazel",
+            "romanized": "Hazel",
+            "meaning": "Hazel tree · 개암나무",
+            "vibe": "감성"
+          },
+          {
+            "name": "Violet",
+            "romanized": "Violet",
+            "meaning": "Violet flower · 제비꽃",
+            "vibe": "감성"
+          },
+          {
+            "name": "Aurora",
+            "romanized": "Aurora",
+            "meaning": "Dawn · 새벽",
+            "vibe": "감성"
+          },
+          {
+            "name": "Stella",
+            "romanized": "Stella",
+            "meaning": "Star · 별",
+            "vibe": "밝은"
+          },
+          {
+            "name": "Alice",
+            "romanized": "Alice",
+            "meaning": "Noble · 고귀한",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Clara",
+            "romanized": "Clara",
+            "meaning": "Clear, bright · 맑고 밝은",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Audrey",
+            "romanized": "Audrey",
+            "meaning": "Noble strength · 고귀한 힘",
+            "vibe": "전통"
+          },
+          {
+            "name": "Beatrice",
+            "romanized": "Beatrice",
+            "meaning": "She who brings happiness · 행복을 가져오는 사람",
+            "vibe": "전통"
+          },
+          {
+            "name": "Catherine",
+            "romanized": "Catherine",
+            "meaning": "Pure · 순수한",
+            "vibe": "전통"
+          },
+          {
+            "name": "Cecilia",
+            "romanized": "Cecilia",
+            "meaning": "Heavenly · 하늘의",
+            "vibe": "감성"
+          },
+          {
+            "name": "Diana",
+            "romanized": "Diana",
+            "meaning": "Divine; goddess of the hunt · 신성한 사냥의 여신",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Edith",
+            "romanized": "Edith",
+            "meaning": "Prosperous in war · 전쟁에서 번창한",
+            "vibe": "전통"
+          },
+          {
+            "name": "Florence",
+            "romanized": "Florence",
+            "meaning": "Flourishing, prosperous · 번창하는",
+            "vibe": "전통"
+          },
+          {
+            "name": "Genevieve",
+            "romanized": "Genevieve",
+            "meaning": "White wave · 흰 물결",
+            "vibe": "전통"
+          },
+          {
+            "name": "Josephine",
+            "romanized": "Josephine",
+            "meaning": "God will add · 하느님이 더하신다",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Margaret",
+            "romanized": "Margaret",
+            "meaning": "Pearl · 진주",
+            "vibe": "전통"
+          },
+          {
+            "name": "Matilda",
+            "romanized": "Matilda",
+            "meaning": "Mighty in battle · 전투에서 강한",
+            "vibe": "전통"
+          },
+          {
+            "name": "Rose",
+            "romanized": "Rose",
+            "meaning": "Rose flower · 장미",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Rosemary",
+            "romanized": "Rosemary",
+            "meaning": "Dew of the sea · 바다의 이슬",
+            "vibe": "감성"
+          },
+          {
+            "name": "Sophie",
+            "romanized": "Sophie",
+            "meaning": "Wisdom · 지혜",
+            "vibe": "밝은"
+          },
+          {
+            "name": "Sylvia",
+            "romanized": "Sylvia",
+            "meaning": "Forest, woods · 숲",
+            "vibe": "감성"
+          },
+          {
+            "name": "Tessa",
+            "romanized": "Tessa",
+            "meaning": "Harvester; summer · 수확하는 여름",
+            "vibe": "세련"
+          },
+          {
+            "name": "Willa",
+            "romanized": "Willa",
+            "meaning": "Resolute protector · 굳센 보호자",
+            "vibe": "세련"
+          },
+          {
+            "name": "Winnie",
+            "romanized": "Winnie",
+            "meaning": "Fair peace · 아름다운 평화",
+            "vibe": "밝은"
+          }
+        ],
+        "neutral": [
+          {
+            "name": "Alex",
+            "romanized": "Alex",
+            "meaning": "Defender of men · 사람들을 지키는 수호자",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Jordan",
+            "romanized": "Jordan",
+            "meaning": "To flow down · 흘러내리는 강",
+            "vibe": "세련"
+          },
+          {
+            "name": "Taylor",
+            "romanized": "Taylor",
+            "meaning": "Tailor · 재단사",
+            "vibe": "세련"
+          },
+          {
+            "name": "Casey",
+            "romanized": "Casey",
+            "meaning": "Brave in battle · 전투에서 용감한",
+            "vibe": "밝은"
+          },
+          {
+            "name": "Riley",
+            "romanized": "Riley",
+            "meaning": "Valiant; rye clearing · 용감한",
+            "vibe": "밝은"
+          },
+          {
+            "name": "Avery",
+            "romanized": "Avery",
+            "meaning": "Ruler of the elves · 엘프의 통치자",
+            "vibe": "세련"
+          },
+          {
+            "name": "Quinn",
+            "romanized": "Quinn",
+            "meaning": "Wise chief · 지혜로운 우두머리",
+            "vibe": "세련"
+          },
+          {
+            "name": "Morgan",
+            "romanized": "Morgan",
+            "meaning": "Sea-born · 바다에서 태어난",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Jamie",
+            "romanized": "Jamie",
+            "meaning": "Supplanter · 뒤를 잇는 사람",
+            "vibe": "감성"
+          },
+          {
+            "name": "Peyton",
+            "romanized": "Peyton",
+            "meaning": "Warrior's estate · 전사의 저택",
+            "vibe": "세련"
+          },
+          {
+            "name": "Reese",
+            "romanized": "Reese",
+            "meaning": "Enthusiasm, fiery · 열정이 넘치는",
+            "vibe": "밝은"
+          },
+          {
+            "name": "Skyler",
+            "romanized": "Skyler",
+            "meaning": "Scholar, protector · 학자, 보호자",
+            "vibe": "세련"
+          },
+          {
+            "name": "Rowan",
+            "romanized": "Rowan",
+            "meaning": "Rowan tree · 마가목",
+            "vibe": "감성"
+          },
+          {
+            "name": "Sage",
+            "romanized": "Sage",
+            "meaning": "Wise; healing herb · 현명한, 약초",
+            "vibe": "감성"
+          },
+          {
+            "name": "River",
+            "romanized": "River",
+            "meaning": "River · 강",
+            "vibe": "감성"
+          },
+          {
+            "name": "Parker",
+            "romanized": "Parker",
+            "meaning": "Park keeper · 공원지기",
+            "vibe": "세련"
+          },
+          {
+            "name": "Emerson",
+            "romanized": "Emerson",
+            "meaning": "Brave, powerful · 용감하고 힘센",
+            "vibe": "세련"
+          },
+          {
+            "name": "Finley",
+            "romanized": "Finley",
+            "meaning": "Fair warrior · 공정한 전사",
+            "vibe": "밝은"
+          },
+          {
+            "name": "Hayden",
+            "romanized": "Hayden",
+            "meaning": "Hay valley · 건초 골짜기",
+            "vibe": "세련"
+          },
+          {
+            "name": "Kendall",
+            "romanized": "Kendall",
+            "meaning": "Valley of the River Kent · 켄트 강 골짜기",
+            "vibe": "세련"
+          },
+          {
+            "name": "Logan",
+            "romanized": "Logan",
+            "meaning": "Little hollow · 작은 골짜기",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Blake",
+            "romanized": "Blake",
+            "meaning": "Fair hair; dark · 밝은 머리",
+            "vibe": "세련"
+          },
+          {
+            "name": "Charlie",
+            "romanized": "Charlie",
+            "meaning": "Free man · 자유로운 사람",
+            "vibe": "밝은"
+          },
+          {
+            "name": "Dakota",
+            "romanized": "Dakota",
+            "meaning": "Friend, ally · 친구",
+            "vibe": "밝은"
+          },
+          {
+            "name": "Eden",
+            "romanized": "Eden",
+            "meaning": "Delight, paradise · 기쁨, 낙원",
+            "vibe": "감성"
+          },
+          {
+            "name": "Ellis",
+            "romanized": "Ellis",
+            "meaning": "Benevolent, kind · 자비로운",
+            "vibe": "클래식"
+          },
+          {
+            "name": "Harley",
+            "romanized": "Harley",
+            "meaning": "Hare meadow · 토끼 들판",
+            "vibe": "밝은"
+          },
+          {
+            "name": "Jessie",
+            "romanized": "Jessie",
+            "meaning": "God sees · 하느님이 보신다",
+            "vibe": "밝은"
+          },
+          {
+            "name": "Kai",
+            "romanized": "Kai",
+            "meaning": "Sea · 바다",
+            "vibe": "밝은"
+          },
+          {
+            "name": "Lennon",
+            "romanized": "Lennon",
+            "meaning": "Lover; little cloak · 연인, 작은 망토",
+            "vibe": "세련"
+          },
+          {
+            "name": "Marley",
+            "romanized": "Marley",
+            "meaning": "Pleasant wood · 즐거운 숲",
+            "vibe": "밝은"
+          },
+          {
+            "name": "Micah",
+            "romanized": "Micah",
+            "meaning": "Who is like God · 하느님과 같은 이",
+            "vibe": "감성"
+          },
+          {
+            "name": "Paris",
+            "romanized": "Paris",
+            "meaning": "From Paris · 파리에서 온",
+            "vibe": "세련"
+          },
+          {
+            "name": "Robin",
+            "romanized": "Robin",
+            "meaning": "Bright fame · 빛나는 명성",
+            "vibe": "밝은"
+          },
+          {
+            "name": "Rory",
+            "romanized": "Rory",
+            "meaning": "Red king · 붉은 왕",
+            "vibe": "밝은"
+          },
+          {
+            "name": "Sydney",
+            "romanized": "Sydney",
+            "meaning": "Wide island · 넓은 섬",
+            "vibe": "세련"
+          },
+          {
+            "name": "Tatum",
+            "romanized": "Tatum",
+            "meaning": "Tata's homestead · 테이텀의 집터",
+            "vibe": "세련"
+          },
+          {
+            "name": "Toby",
+            "romanized": "Toby",
+            "meaning": "God is good · 하느님은 선하시다",
+            "vibe": "밝은"
+          },
+          {
+            "name": "Wren",
+            "romanized": "Wren",
+            "meaning": "Wren bird · 굴뚝새",
+            "vibe": "감성"
+          },
+          {
+            "name": "Frankie",
+            "romanized": "Frankie",
+            "meaning": "Free; French · 자유로운",
+            "vibe": "클래식"
+          }
+        ]
+      },
+      "counts": {
+        "boy": 50,
+        "girl": 50,
+        "neutral": 40,
+        "total": 140
+      }
+    },
+    "th": {
+      "code": "th",
+      "nativeName": "ประเทศไทย",
+      "englishName": "Thailand",
+      "languageName": "ไทย",
+      "flag": "🇹🇭",
+      "familyNameLabel": "นามสกุล",
+      "familyNamePlaceholder": "เช่น สุขสวัสดิ์, ศรีสุข",
+      "familyNameLabelKo": "성씨(นามสกุล)",
+      "familyNamePlaceholderKo": "예: สุขสวัสดิ์, ศรีสุข",
+      "nameOrder": "given-family",
+      "nameOrderExample": "ณัฐพล สุขสวัสดิ์",
+      "surnameExamples": [
+        "สุขสวัสดิ์",
+        "ศรีสุข",
+        "วงศ์สว่าง",
+        "จันทร์เพ็ญ",
+        "พงษ์พันธ์",
+        "บุญมี",
+        "ทองดี",
+        "รัตนโชติ",
+        "ชัยมงคล",
+        "วัฒนกุล"
+      ],
+      "tips": [
+        "태국 사람은 공식 이름(ชื่อจริง)과 별도로 '이름놀람'(ชื่อเล่น, nickname)을 거의 항상 가지고 일상에서는 닉네임으로 부릅니다.",
+        "태국 성씨는 가족 단위로 고유하게 등록되는 경우가 많아 대개 한 가족만 쓰며, 공식 순서는 이름-성씨입니다.",
+        "좋은 뜻과 길한 글자를 골라 이름을 짓고, 많은 부모가 승려나 점성술사에게 이름을 상담받습니다."
+      ],
+      "tipsLocal": [
+        "คนไทยมักมีชื่อเล่นแยกจากชื่อจริงและใช้เรียกกันในชีวิตประจำวัน ส่วนชื่อจริงมักตั้งจากรากศัพท์บาลี-สันสกฤตที่มีความหมายมงคล",
+        "นามสกุลไทยส่วนใหญ่มักจดทะเบียนเฉพาะครอบครัวเดียว จึงไม่ค่อยซ้ำกัน และเขียนเรียงชื่อจริงก่อนนามสกุล",
+        "พ่อแม่มักเลือกชื่อที่มีความหมายดีและเป็นสิริมงคล โดยบางครอบครัวปรึกษาพระหรือผู้เชี่ยวชาญด้านโหราศาสตร์"
+      ],
+      "poolNotes": {
+        "neutral": "태국에서 성별 구분 없이 쓰는 이름과 이름놀람(ชื่อเล่น, nickname) 모음"
+      },
+      "names": {
+        "boy": [
+          {
+            "name": "ณัฐพล",
+            "romanized": "Natthaphon",
+            "meaning": "ผู้เป็นกำลังและเป็นที่พึ่งของนักปราชญ์ · 학식을 갖추고 남의 의지가 되는 힘센 사람",
+            "vibe": "클래식"
+          },
+          {
+            "name": "ณัฐวุฒิ",
+            "romanized": "Natthawut",
+            "meaning": "ผู้เจริญงอกงามด้วยปัญญา · 지혜로 번창하는 사람",
+            "vibe": "세련"
+          },
+          {
+            "name": "ธีรภัทร์",
+            "romanized": "Thiraphat",
+            "meaning": "ผู้มีปัญญาอันประเสริฐ · 지혜롭고 뛰어난 사람",
+            "vibe": "클래식"
+          },
+          {
+            "name": "ธีรพล",
+            "romanized": "Thiraphon",
+            "meaning": "ผู้มีปัญญาและพลัง · 지혜와 힘을 갖춘 사람",
+            "vibe": "클래식"
+          },
+          {
+            "name": "ธีรเดช",
+            "romanized": "Thiradet",
+            "meaning": "ผู้มีอำนาจด้วยปัญญา · 지혜로 힘을 지닌 사람",
+            "vibe": "세련"
+          },
+          {
+            "name": "พีรพล",
+            "romanized": "Phiraphon",
+            "meaning": "ผู้มีความกล้าหาญและพลัง · 용맹과 힘을 갖춘 사람",
+            "vibe": "클래식"
+          },
+          {
+            "name": "วีรภัทร",
+            "romanized": "Wiraphat",
+            "meaning": "ผู้กล้าหาญและประเสริฐ · 용감하고 뛰어난 사람",
+            "vibe": "클래식"
+          },
+          {
+            "name": "วีระ",
+            "romanized": "Wira",
+            "meaning": "ผู้กล้าหาญ · 용감한 사람",
+            "vibe": "전통"
+          },
+          {
+            "name": "ศุภกิตติ์",
+            "romanized": "Suphakit",
+            "meaning": "ผู้มีความดีและเกียรติยศ · 선하고 명예로운 사람",
+            "vibe": "클래식"
+          },
+          {
+            "name": "กิตติศักดิ์",
+            "romanized": "Kittisak",
+            "meaning": "ผู้มีเกียรติและศักดิ์ศรี · 명예와 품격을 지닌 사람",
+            "vibe": "클래식"
+          },
+          {
+            "name": "กิตติภพ",
+            "romanized": "Kittiphob",
+            "meaning": "ผู้มีเกียรติในภพ · 세상에 명예를 떨치는 사람",
+            "vibe": "세련"
+          },
+          {
+            "name": "อนุชา",
+            "romanized": "Anucha",
+            "meaning": "น้องชายผู้เป็นที่รัก · 사랑받는 동생",
+            "vibe": "전통"
+          },
+          {
+            "name": "อนุวัฒน์",
+            "romanized": "Anuwat",
+            "meaning": "ผู้เจริญรุ่งเรือง · 나날이 번창하는 사람",
+            "vibe": "클래식"
+          },
+          {
+            "name": "ธนกฤต",
+            "romanized": "Thanakrit",
+            "meaning": "ผู้สร้างทรัพย์สมบัติ · 재물과 가치를 일구는 사람",
+            "vibe": "세련"
+          },
+          {
+            "name": "ธนวัฒน์",
+            "romanized": "Thanawat",
+            "meaning": "ผู้มั่งคั่งและเจริญงอกงาม · 부와 번영을 누리는 사람",
+            "vibe": "세련"
+          },
+          {
+            "name": "ภาณุวัฒน์",
+            "romanized": "Phanuwat",
+            "meaning": "ผู้งดงามดั่งแสงตะวันและเจริญรุ่งเรือง · 햇빛처럼 빛나며 번창하는 사람",
+            "vibe": "감성"
+          },
+          {
+            "name": "รัชพล",
+            "romanized": "Ratchaphon",
+            "meaning": "ผู้มีพลังดั่งราชา · 왕처럼 힘센 사람",
+            "vibe": "세련"
+          },
+          {
+            "name": "ภูริช",
+            "romanized": "Phurich",
+            "meaning": "ผู้มีปัญญาและความรู้ · 지혜와 학식을 갖춘 사람",
+            "vibe": "세련"
+          },
+          {
+            "name": "ภูมิพัฒน์",
+            "romanized": "Phumiphat",
+            "meaning": "ผู้พัฒนาผืนแผ่นดินและความภูมิใจ · 세상과 자긍심을 키우는 사람",
+            "vibe": "세련"
+          },
+          {
+            "name": "ชนาธิป",
+            "romanized": "Chanathip",
+            "meaning": "ผู้นำของประชาชน · 사람들을 이끄는 우두머리",
+            "vibe": "클래식"
+          },
+          {
+            "name": "เจษฎา",
+            "romanized": "Chetsada",
+            "meaning": "ผู้ประเสริฐที่สุด · 가장 뛰어난 사람",
+            "vibe": "클래식"
+          },
+          {
+            "name": "ณรงค์",
+            "romanized": "Narong",
+            "meaning": "ผู้กล้าหาญในการสงคราม · 용맹한 사람",
+            "vibe": "전통"
+          },
+          {
+            "name": "สมชาย",
+            "romanized": "Somchai",
+            "meaning": "ชายผู้สมบูรณ์แบบ · 어울리는 참된 남자",
+            "vibe": "전통"
+          },
+          {
+            "name": "สมศักดิ์",
+            "romanized": "Somsak",
+            "meaning": "ผู้สมศักดิ์ศรี · 품격에 걸맞은 사람",
+            "vibe": "전통"
+          },
+          {
+            "name": "ประเสริฐ",
+            "romanized": "Prasoet",
+            "meaning": "ผู้ประเสริฐเลิศล้ำ · 뛰어나고 귀한 사람",
+            "vibe": "전통"
+          },
+          {
+            "name": "สุรชัย",
+            "romanized": "Surachai",
+            "meaning": "ผู้กล้าหาญและมีชัยชนะ · 용맹하게 승리하는 사람",
+            "vibe": "전통"
+          },
+          {
+            "name": "ชัยวัฒน์",
+            "romanized": "Chaiwat",
+            "meaning": "ผู้มีชัยและเจริญงอกงาม · 승리하며 번창하는 사람",
+            "vibe": "클래식"
+          },
+          {
+            "name": "วิชัย",
+            "romanized": "Wichai",
+            "meaning": "ผู้มีชัยชนะอันยิ่งใหญ่ · 크게 승리하는 사람",
+            "vibe": "전통"
+          },
+          {
+            "name": "วิทยา",
+            "romanized": "Witthaya",
+            "meaning": "ผู้มีความรู้ · 학문이 있는 사람",
+            "vibe": "클래식"
+          },
+          {
+            "name": "พงศกร",
+            "romanized": "Phongsakon",
+            "meaning": "ผู้เป็นผู้นำแห่งวงศ์ตระกูล · 가문을 이끄는 사람",
+            "vibe": "클래식"
+          },
+          {
+            "name": "พงศ์ศักดิ์",
+            "romanized": "Phongsak",
+            "meaning": "ผู้มีศักดิ์ศรีแห่งวงศ์ตระกูล · 가문의 품격을 지닌 사람",
+            "vibe": "전통"
+          },
+          {
+            "name": "รัฐพล",
+            "romanized": "Ratthaphon",
+            "meaning": "ผู้มีพลังแห่งรัฐ · 나라를 튼튼히 하는 힘",
+            "vibe": "세련"
+          },
+          {
+            "name": "ศักดิ์สิทธิ์",
+            "romanized": "Saksit",
+            "meaning": "ผู้ศักดิ์สิทธิ์ · 신성하고 귀한 사람",
+            "vibe": "전통"
+          },
+          {
+            "name": "อิทธิพล",
+            "romanized": "Itthiphon",
+            "meaning": "ผู้มีอิทธิพลและพลัง · 영향력과 힘을 지닌 사람",
+            "vibe": "세련"
+          },
+          {
+            "name": "เอกพล",
+            "romanized": "Ekkaphon",
+            "meaning": "ผู้เป็นหนึ่งและมีพลัง · 으뜸가는 힘을 지닌 사람",
+            "vibe": "세련"
+          },
+          {
+            "name": "เอกภพ",
+            "romanized": "Ekkaphop",
+            "meaning": "ผู้เป็นหนึ่งในภพ · 세상에 하나뿐인 존재",
+            "vibe": "감성"
+          },
+          {
+            "name": "กฤษฎา",
+            "romanized": "Kritsada",
+            "meaning": "ผู้กระทำสิ่งประเสริฐ · 훌륭한 일을 이루는 사람",
+            "vibe": "클래식"
+          },
+          {
+            "name": "สุทธิพงษ์",
+            "romanized": "Sutthiphong",
+            "meaning": "ผู้บริสุทธิ์และมีตระกูล · 맑고 바른 가문의 사람",
+            "vibe": "클래식"
+          },
+          {
+            "name": "อาทิตย์",
+            "romanized": "Athit",
+            "meaning": "พระอาทิตย์ · 해",
+            "vibe": "밝은"
+          },
+          {
+            "name": "จิรายุ",
+            "romanized": "Chirayu",
+            "meaning": "ผู้มีอายุยืน · 오래 건강하게 사는 사람",
+            "vibe": "감성"
+          },
+          {
+            "name": "อัครเดช",
+            "romanized": "Akkharadet",
+            "meaning": "ผู้มีอำนาจสูงสุด · 가장 큰 힘을 지닌 사람",
+            "vibe": "세련"
+          },
+          {
+            "name": "ภัทรพล",
+            "romanized": "Phattharaphon",
+            "meaning": "ผู้ประเสริฐและมีพลัง · 훌륭하고 힘찬 사람",
+            "vibe": "클래식"
+          },
+          {
+            "name": "ศราวุธ",
+            "romanized": "Sarawut",
+            "meaning": "ผู้มีศรเป็นอาวุธ · 활시위처럼 날카롭고 강한 사람",
+            "vibe": "전통"
+          },
+          {
+            "name": "ก้องภพ",
+            "romanized": "Kongphop",
+            "meaning": "ผู้กึกก้องในภพ · 세상에 이름을 떨치는 사람",
+            "vibe": "밝은"
+          },
+          {
+            "name": "ไกรสร",
+            "romanized": "Kraisorn",
+            "meaning": "ราชสีห์ · 사자",
+            "vibe": "전통"
+          }
+        ],
+        "girl": [
+          {
+            "name": "ศิริพร",
+            "romanized": "Siriphon",
+            "meaning": "พรอันประเสริฐ · 귀하고 복된 축복",
+            "vibe": "클래식"
+          },
+          {
+            "name": "สุนิสา",
+            "romanized": "Sunisa",
+            "meaning": "ราตรีอันงดงาม · 아름다운 밤",
+            "vibe": "감성"
+          },
+          {
+            "name": "พรทิพย์",
+            "romanized": "Phonthip",
+            "meaning": "พรจากสวรรค์ · 하늘이 준 축복",
+            "vibe": "클래식"
+          },
+          {
+            "name": "กมลวรรณ",
+            "romanized": "Kamonwan",
+            "meaning": "ผู้มีใจงามและผิวพรรณงดงาม · 마음과 모습이 모두 고운 사람",
+            "vibe": "감성"
+          },
+          {
+            "name": "จิราพร",
+            "romanized": "Chiraphon",
+            "meaning": "พรอันยั่งยืน · 오래도록 이어지는 축복",
+            "vibe": "감성"
+          },
+          {
+            "name": "รุ่งทิวา",
+            "romanized": "Rungthiwa",
+            "meaning": "รุ่งอรุณแห่งวัน · 밝아 오는 아침",
+            "vibe": "밝은"
+          },
+          {
+            "name": "อรุณี",
+            "romanized": "Aruni",
+            "meaning": "รุ่งอรุณ · 새벽녘",
+            "vibe": "감성"
+          },
+          {
+            "name": "รัตนา",
+            "romanized": "Rattana",
+            "meaning": "อัญมณีอันล้ำค่า · 귀한 보석",
+            "vibe": "클래식"
+          },
+          {
+            "name": "มาลี",
+            "romanized": "Mali",
+            "meaning": "ดอกไม้ · 꽃",
+            "vibe": "감성"
+          },
+          {
+            "name": "ดวงใจ",
+            "romanized": "Duangchai",
+            "meaning": "แก้วใจ · 마음의 보석",
+            "vibe": "클래식"
+          },
+          {
+            "name": "ดวงพร",
+            "romanized": "Duangphon",
+            "meaning": "พรอันล้ำค่า · 보석 같은 축복",
+            "vibe": "클래식"
+          },
+          {
+            "name": "นภาพร",
+            "romanized": "Naphaphon",
+            "meaning": "พรแห่งท้องฟ้า · 하늘이 내린 축복",
+            "vibe": "감성"
+          },
+          {
+            "name": "นภัสสร",
+            "romanized": "Naphatsorn",
+            "meaning": "แสงแห่งท้องฟ้า · 하늘의 빛",
+            "vibe": "감성"
+          },
+          {
+            "name": "ปรียา",
+            "romanized": "Preeya",
+            "meaning": "ผู้เป็นที่รัก · 사랑받는 사람",
+            "vibe": "클래식"
+          },
+          {
+            "name": "ปาริชาติ",
+            "romanized": "Parichat",
+            "meaning": "ต้นปาริชาติ ต้นไม้แห่งสวรรค์ · 천상의 나무",
+            "vibe": "전통"
+          },
+          {
+            "name": "พัชรา",
+            "romanized": "Phatchara",
+            "meaning": "เพชร · 다이아몬드",
+            "vibe": "세련"
+          },
+          {
+            "name": "ศิริลักษณ์",
+            "romanized": "Sirilak",
+            "meaning": "ผู้มีสิริและลักษณ์งดงาม · 빼어난 품격의 사람",
+            "vibe": "클래식"
+          },
+          {
+            "name": "สุดารัตน์",
+            "romanized": "Sudarat",
+            "meaning": "สตรีผู้ล้ำค่า · 보석 같은 여인",
+            "vibe": "전통"
+          },
+          {
+            "name": "สุภาพร",
+            "romanized": "Suphaphon",
+            "meaning": "พรอันงดงาม · 고운 축복",
+            "vibe": "클래식"
+          },
+          {
+            "name": "สุวรรณา",
+            "romanized": "Suwanna",
+            "meaning": "ทองคำ · 황금",
+            "vibe": "전통"
+          },
+          {
+            "name": "อัมพร",
+            "romanized": "Amphon",
+            "meaning": "ท้องฟ้า · 하늘",
+            "vibe": "감성"
+          },
+          {
+            "name": "อารี",
+            "romanized": "Ari",
+            "meaning": "ผู้เอื้อเฟื้อเผื่อแผ่ · 너그럽고 정다운 사람",
+            "vibe": "밝은"
+          },
+          {
+            "name": "ธัญญา",
+            "romanized": "Thanya",
+            "meaning": "ข้าวและความอุดมสมบูรณ์ · 곡식과 풍요",
+            "vibe": "전통"
+          },
+          {
+            "name": "ธิดา",
+            "romanized": "Thida",
+            "meaning": "ลูกสาว · 딸",
+            "vibe": "전통"
+          },
+          {
+            "name": "นงนุช",
+            "romanized": "Nongnuch",
+            "meaning": "หญิงงาม · 아리따운 여인",
+            "vibe": "클래식"
+          },
+          {
+            "name": "นัยนา",
+            "romanized": "Naiyana",
+            "meaning": "ดวงตา · 눈동자",
+            "vibe": "감성"
+          },
+          {
+            "name": "บุปผา",
+            "romanized": "Buppha",
+            "meaning": "ดอกไม้ · 꽃",
+            "vibe": "감성"
+          },
+          {
+            "name": "พรพิมล",
+            "romanized": "Phonphimon",
+            "meaning": "พรอันบริสุทธิ์ · 맑고 순수한 축복",
+            "vibe": "감성"
+          },
+          {
+            "name": "เพ็ญศรี",
+            "romanized": "Phensi",
+            "meaning": "จันทร์เต็มดวงผู้ประเสริฐ · 보름달처럼 빛나는 존재",
+            "vibe": "전통"
+          },
+          {
+            "name": "มณีรัตน์",
+            "romanized": "Manirat",
+            "meaning": "อัญมณีล้ำค่า · 귀중한 보석",
+            "vibe": "세련"
+          },
+          {
+            "name": "วันดี",
+            "romanized": "Wandee",
+            "meaning": "วันที่ดี · 좋은 날",
+            "vibe": "밝은"
+          },
+          {
+            "name": "วิมล",
+            "romanized": "Wimon",
+            "meaning": "ผู้บริสุทธิ์ผุดผ่อง · 맑고 깨끗한 사람",
+            "vibe": "클래식"
+          },
+          {
+            "name": "สุพรรณี",
+            "romanized": "Suphanni",
+            "meaning": "ผู้มีผิวพรรณงดงามดั่งทอง · 황금빛처럼 고운 사람",
+            "vibe": "전통"
+          },
+          {
+            "name": "สุรีย์",
+            "romanized": "Suree",
+            "meaning": "พระอาทิตย์ · 해",
+            "vibe": "밝은"
+          },
+          {
+            "name": "หทัย",
+            "romanized": "Hathai",
+            "meaning": "หัวใจ · 마음",
+            "vibe": "감성"
+          },
+          {
+            "name": "อรพรรณ",
+            "romanized": "Oraphan",
+            "meaning": "หญิงงดงาม · 아리따운 여인",
+            "vibe": "클래식"
+          },
+          {
+            "name": "อัจฉรา",
+            "romanized": "Achara",
+            "meaning": "ผู้งดงามเลิศ · 빼어나게 고운 사람",
+            "vibe": "세련"
+          },
+          {
+            "name": "อัญชลี",
+            "romanized": "Anchali",
+            "meaning": "การประนมมือไหว้ · 두 손을 모아 경의를 표함",
+            "vibe": "전통"
+          },
+          {
+            "name": "กานดา",
+            "romanized": "Kanda",
+            "meaning": "ผู้เป็นที่รัก · 사랑스러운 사람",
+            "vibe": "클래식"
+          },
+          {
+            "name": "ขนิษฐา",
+            "romanized": "Khanittha",
+            "meaning": "น้องสาว · 여동생",
+            "vibe": "전통"
+          },
+          {
+            "name": "ทิพวรรณ",
+            "romanized": "Thipphawan",
+            "meaning": "ผู้มีผิวพรรณงามดั่งสวรรค์ · 하늘처럼 고운 빛깔",
+            "vibe": "감성"
+          },
+          {
+            "name": "นารี",
+            "romanized": "Nari",
+            "meaning": "สตรี · 여인",
+            "vibe": "전통"
+          },
+          {
+            "name": "มยุรา",
+            "romanized": "Mayura",
+            "meaning": "นกยูง · 공작",
+            "vibe": "세련"
+          },
+          {
+            "name": "รัศมี",
+            "romanized": "Ratsami",
+            "meaning": "แสงสว่าง · 빛줄기",
+            "vibe": "밝은"
+          },
+          {
+            "name": "อินทิรา",
+            "romanized": "Inthira",
+            "meaning": "พระนางอินทรา พระมเหสีของพระอินทร์ · 인드라의 왕비",
+            "vibe": "전통"
+          }
+        ],
+        "neutral": [
+          {
+            "name": "กมล",
+            "romanized": "Kamon",
+            "meaning": "หัวใจ; บัว · 마음, 연꽃",
+            "vibe": "클래식"
+          },
+          {
+            "name": "ปัญญา",
+            "romanized": "Panya",
+            "meaning": "ความรู้ ความเข้าใจ · 지혜",
+            "vibe": "클래식"
+          },
+          {
+            "name": "เมตตา",
+            "romanized": "Metta",
+            "meaning": "ความรักความปรารถนาดี · 자애",
+            "vibe": "감성"
+          },
+          {
+            "name": "กรุณา",
+            "romanized": "Karuna",
+            "meaning": "ความเห็นใจ · 연민",
+            "vibe": "감성"
+          },
+          {
+            "name": "ธารา",
+            "romanized": "Thara",
+            "meaning": "สายน้ำ · 시냇물",
+            "vibe": "감성"
+          },
+          {
+            "name": "นที",
+            "romanized": "Nathi",
+            "meaning": "แม่น้ำ · 강",
+            "vibe": "감성"
+          },
+          {
+            "name": "อนันต์",
+            "romanized": "Anan",
+            "meaning": "ไม่มีที่สิ้นสุด · 무한",
+            "vibe": "클래식"
+          },
+          {
+            "name": "ภัทร",
+            "romanized": "Phat",
+            "meaning": "ดี ประเสริฐ · 훌륭한",
+            "vibe": "클래식"
+          },
+          {
+            "name": "กานต์",
+            "romanized": "Kan",
+            "meaning": "ผู้เป็นที่รัก · 사랑받는",
+            "vibe": "감성"
+          },
+          {
+            "name": "ศิลป์",
+            "romanized": "Sin",
+            "meaning": "ศิลปะ · 예술",
+            "vibe": "세련"
+          },
+          {
+            "name": "ทรัพย์",
+            "romanized": "Sap",
+            "meaning": "ทรัพย์สิน เงินทอง · 재산",
+            "vibe": "세련"
+          },
+          {
+            "name": "สุข",
+            "romanized": "Suk",
+            "meaning": "ความสุข · 행복",
+            "vibe": "밝은"
+          },
+          {
+            "name": "พร",
+            "romanized": "Phon",
+            "meaning": "คำอวยพร · 축복",
+            "vibe": "밝은"
+          },
+          {
+            "name": "ศรี",
+            "romanized": "Si",
+            "meaning": "สิริมงคล · 상서로움",
+            "vibe": "전통"
+          },
+          {
+            "name": "วรรณ",
+            "romanized": "Wan",
+            "meaning": "สี ผิวพรรณ · 빛깔",
+            "vibe": "감성"
+          },
+          {
+            "name": "วัฒน์",
+            "romanized": "Wat",
+            "meaning": "ความเจริญ · 번창",
+            "vibe": "클래식"
+          },
+          {
+            "name": "ญาณ",
+            "romanized": "Yan",
+            "meaning": "ความรู้แจ้ง · 깨달음",
+            "vibe": "세련"
+          },
+          {
+            "name": "ฐิติ",
+            "romanized": "Thiti",
+            "meaning": "ความมั่นคง · 굳건함",
+            "vibe": "세련"
+          },
+          {
+            "name": "เอื้อ",
+            "romanized": "Uea",
+            "meaning": "ความเอื้อเฟื้อ · 베풂",
+            "vibe": "감성"
+          },
+          {
+            "name": "ขวัญ",
+            "romanized": "Khwan",
+            "meaning": "ขวัญกำลังใจ · 넋, 정신",
+            "vibe": "전통"
+          },
+          {
+            "name": "สดใส",
+            "romanized": "Sodsai",
+            "meaning": "แจ่มใส ร่าเริง · 맑고 밝음",
+            "vibe": "밝은"
+          },
+          {
+            "name": "ฟ้า",
+            "romanized": "Fa",
+            "meaning": "ท้องฟ้า · 하늘",
+            "vibe": "밝은"
+          },
+          {
+            "name": "ดาว",
+            "romanized": "Dao",
+            "meaning": "ดวงดาว · 별",
+            "vibe": "감성"
+          },
+          {
+            "name": "จันทร์",
+            "romanized": "Chan",
+            "meaning": "พระจันทร์ · 달",
+            "vibe": "감성"
+          },
+          {
+            "name": "แก้ว",
+            "romanized": "Kaew",
+            "meaning": "แก้ว · 유리, 보석",
+            "vibe": "클래식"
+          },
+          {
+            "name": "ทอง",
+            "romanized": "Thong",
+            "meaning": "ทองคำ · 금",
+            "vibe": "전통"
+          },
+          {
+            "name": "ฝน",
+            "romanized": "Fon",
+            "meaning": "สายฝน · 비",
+            "vibe": "감성"
+          },
+          {
+            "name": "ฟาง",
+            "romanized": "Fang",
+            "meaning": "ฟางข้าว · 짚",
+            "vibe": "감성"
+          },
+          {
+            "name": "ฝ้าย",
+            "romanized": "Fai",
+            "meaning": "ฝ้าย · 목화",
+            "vibe": "밝은"
+          },
+          {
+            "name": "พลอย",
+            "romanized": "Phloi",
+            "meaning": "พลอย · 보석",
+            "vibe": "세련"
+          },
+          {
+            "name": "ปุย",
+            "romanized": "Pui",
+            "meaning": "ปุยนุ่น นุ่มฟู · 솜털처럼 부드러움",
+            "vibe": "밝은"
+          },
+          {
+            "name": "นุ่น",
+            "romanized": "Nun",
+            "meaning": "นุ่น · 솜나무",
+            "vibe": "감성"
+          },
+          {
+            "name": "ปัน",
+            "romanized": "Pan",
+            "meaning": "แบ่งปัน · 나눔",
+            "vibe": "밝은"
+          },
+          {
+            "name": "รัก",
+            "romanized": "Rak",
+            "meaning": "ความรัก · 사랑",
+            "vibe": "감성"
+          },
+          {
+            "name": "ดี",
+            "romanized": "Dee",
+            "meaning": "ความดี · 착함",
+            "vibe": "밝은"
+          },
+          {
+            "name": "ใจ",
+            "romanized": "Jai",
+            "meaning": "หัวใจ · 마음",
+            "vibe": "감성"
+          },
+          {
+            "name": "เนย",
+            "romanized": "Noei",
+            "meaning": "เนย · 버터",
+            "vibe": "밝은"
+          },
+          {
+            "name": "อิง",
+            "romanized": "Ing",
+            "meaning": "พึ่งพิง · 의지하다",
+            "vibe": "감성"
+          },
+          {
+            "name": "มิว",
+            "romanized": "Mew",
+            "meaning": "แมวเหมียว · 고양이",
+            "vibe": "밝은"
+          },
+          {
+            "name": "ใหม่",
+            "romanized": "Mai",
+            "meaning": "ใหม่ สดใหม่ · 새로움",
+            "vibe": "밝은"
+          }
+        ]
+      },
+      "counts": {
+        "boy": 45,
+        "girl": 45,
+        "neutral": 40,
+        "total": 130
+      }
+    },
+    "ja": {
+      "code": "ja",
+      "nativeName": "日本",
+      "englishName": "Japan",
+      "languageName": "日本語",
+      "flag": "🇯🇵",
+      "familyNameLabel": "姓（苗字）",
+      "familyNamePlaceholder": "例：佐藤、鈴木、高橋",
+      "familyNameLabelKo": "성씨(苗字)",
+      "familyNamePlaceholderKo": "예: 佐藤, 鈴木, 高橋",
+      "nameOrder": "family-given",
+      "nameOrderExample": "佐藤 陽翔",
+      "surnameExamples": [
+        "佐藤",
+        "鈴木",
+        "高橋",
+        "田中",
+        "伊藤",
+        "渡辺",
+        "山本",
+        "中村",
+        "小林",
+        "加藤",
+        "吉田",
+        "山田",
+        "佐々木",
+        "山口",
+        "松本",
+        "井上",
+        "木村",
+        "林",
+        "斎藤",
+        "清水"
+      ],
+      "tips": [
+        "일본에서는 한자 한 글자마다 뜻과 획수를 살펴 이름을 짓고, 같은 한자라도 읽는 법은 자유롭게 고를 수 있습니다.",
+        "학교와 직장에서는 성을 먼저 부르고, 친한 사이에서는 이름에 '~ちゃん', '~くん'을 붙여 부릅니다.",
+        "결혼하면 부부 중 한쪽 성을 고르는 경우가 많고, 이름에 '男·子'처럼 성별을 나타내는 글자를 넣는 전통도 남아 있습니다."
+      ],
+      "tipsLocal": [
+        "名付けでは漢字一字一字の意味と画数を大切にし、同じ漢字でも読み方は自由に選べます。",
+        "学校や職場では名字を先に呼び、親しい間柄では名前に「ちゃん」「くん」などを付けて呼びます。",
+        "結婚すると夫婦のどちらかの姓を選ぶのが一般的で、「男」「子」など性別を表す字を入れる伝統もあります。"
+      ],
+      "names": {
+        "boy": [
+          {
+            "name": "陽翔",
+            "kana": "はると",
+            "romanized": "Haruto",
+            "meaning": "陽の光のように明るく、高く翔ぶ子 · 햇살처럼 밝고 높이 날아오르는 아이",
+            "vibe": "세련"
+          },
+          {
+            "name": "蓮",
+            "kana": "れん",
+            "romanized": "Ren",
+            "meaning": "泥の中から清らかに咲く蓮の花 · 진흙 속에서도 맑게 피는 연꽃",
+            "vibe": "세련"
+          },
+          {
+            "name": "湊",
+            "kana": "みなと",
+            "romanized": "Minato",
+            "meaning": "船が集う港のように、人を集める子 · 배가 모이는 항구처럼 사람을 모으는 아이",
+            "vibe": "세련"
+          },
+          {
+            "name": "颯太",
+            "kana": "そうた",
+            "romanized": "Sota",
+            "meaning": "爽やかな風のように力強い子 · 산들바람처럼 시원하고 씩씩한 아이",
+            "vibe": "밝은"
+          },
+          {
+            "name": "大翔",
+            "kana": "ひろと",
+            "romanized": "Hiroto",
+            "meaning": "大きく羽ばたく子 · 크게 날아오르는 아이",
+            "vibe": "세련"
+          },
+          {
+            "name": "悠真",
+            "kana": "ゆうま",
+            "romanized": "Yuma",
+            "meaning": "のびやかで真実の心を持つ子 · 여유롭고 참된 마음을 가진 아이",
+            "vibe": "감성"
+          },
+          {
+            "name": "樹",
+            "kana": "いつき",
+            "romanized": "Itsuki",
+            "meaning": "大樹のようにたくましく育つ子 · 큰 나무처럼 굳세게 자라는 아이",
+            "vibe": "클래식"
+          },
+          {
+            "name": "結翔",
+            "kana": "ゆいと",
+            "romanized": "Yuito",
+            "meaning": "人との縁を結び、羽ばたく子 · 인연을 맺으며 날아오르는 아이",
+            "vibe": "세련"
+          },
+          {
+            "name": "健太",
+            "kana": "けんた",
+            "romanized": "Kenta",
+            "meaning": "健康でたくましい子 · 건강하고 씩씩한 아이",
+            "vibe": "클래식"
+          },
+          {
+            "name": "翔太",
+            "kana": "しょうた",
+            "romanized": "Shota",
+            "meaning": "空へ翔ぶように大きく育つ子 · 하늘로 날아오르듯 크게 자라는 아이",
+            "vibe": "클래식"
+          },
+          {
+            "name": "大和",
+            "kana": "やまと",
+            "romanized": "Yamato",
+            "meaning": "大きな和を重んじる心 · 큰 화합을 중히 여기는 마음",
+            "vibe": "전통"
+          },
+          {
+            "name": "拓海",
+            "kana": "たくみ",
+            "romanized": "Takumi",
+            "meaning": "海のように広い心で道を拓く子 · 바다처럼 넓은 마음으로 길을 여는 아이",
+            "vibe": "세련"
+          },
+          {
+            "name": "一郎",
+            "kana": "いちろう",
+            "romanized": "Ichiro",
+            "meaning": "長男を表す伝統的な名 · 장남을 뜻하는 전통적인 이름",
+            "vibe": "전통"
+          },
+          {
+            "name": "太郎",
+            "kana": "たろう",
+            "romanized": "Taro",
+            "meaning": "たくましく育つ長男の名 · 씩씩하게 자라길 바라는 장남의 이름",
+            "vibe": "전통"
+          },
+          {
+            "name": "次郎",
+            "kana": "じろう",
+            "romanized": "Jiro",
+            "meaning": "次男を表す伝統的な名 · 차남을 뜻하는 전통적인 이름",
+            "vibe": "전통"
+          },
+          {
+            "name": "一輝",
+            "kana": "かずき",
+            "romanized": "Kazuki",
+            "meaning": "輝くような一番星の子 · 빛나는 샛별 같은 아이",
+            "vibe": "세련"
+          },
+          {
+            "name": "誠",
+            "kana": "まこと",
+            "romanized": "Makoto",
+            "meaning": "誠実でまっすぐな心 · 정직하고 곧은 마음",
+            "vibe": "클래식"
+          },
+          {
+            "name": "聡",
+            "kana": "さとし",
+            "romanized": "Satoshi",
+            "meaning": "聡明で先を見通せる子 · 총명하고 앞을 내다보는 아이",
+            "vibe": "클래식"
+          },
+          {
+            "name": "勇太",
+            "kana": "ゆうた",
+            "romanized": "Yuta",
+            "meaning": "勇気を持ちたくましい子 · 용기를 지닌 씩씩한 아이",
+            "vibe": "밝은"
+          },
+          {
+            "name": "隼人",
+            "kana": "はやと",
+            "romanized": "Hayato",
+            "meaning": "隼のように速く勇敢な子 · 매처럼 빠르고 용감한 아이",
+            "vibe": "클래식"
+          },
+          {
+            "name": "颯",
+            "kana": "はやて",
+            "romanized": "Hayate",
+            "meaning": "疾風のように駆け抜ける子 · 돌풍처럼 내달리는 아이",
+            "vibe": "세련"
+          },
+          {
+            "name": "涼介",
+            "kana": "りょうすけ",
+            "romanized": "Ryosuke",
+            "meaning": "涼やかで人を助ける心の持ち主 · 시원하고 남을 돕는 마음의 소유자",
+            "vibe": "클래식"
+          },
+          {
+            "name": "翔",
+            "kana": "しょう",
+            "romanized": "Sho",
+            "meaning": "大空を翔ける子 · 드넓은 하늘을 나는 아이",
+            "vibe": "세련"
+          },
+          {
+            "name": "海斗",
+            "kana": "かいと",
+            "romanized": "Kaito",
+            "meaning": "海のように広く、北斗七星のように輝く子 · 바다처럼 넓고 북두칠성처럼 빛나는 아이",
+            "vibe": "세련"
+          },
+          {
+            "name": "大輝",
+            "kana": "だいき",
+            "romanized": "Daiki",
+            "meaning": "大きく輝く子 · 크게 빛나는 아이",
+            "vibe": "밝은"
+          },
+          {
+            "name": "律",
+            "kana": "りつ",
+            "romanized": "Ritsu",
+            "meaning": "リズムのように調和のとれた子 · 리듬처럼 조화로운 아이",
+            "vibe": "세련"
+          },
+          {
+            "name": "新",
+            "kana": "あらた",
+            "romanized": "Arata",
+            "meaning": "新たな一歩を踏み出す子 · 새로운 한 걸음을 내딛는 아이",
+            "vibe": "세련"
+          },
+          {
+            "name": "修",
+            "kana": "おさむ",
+            "romanized": "Osamu",
+            "meaning": "学びを修め、身を修める子 · 배움과 몸가짐을 닦는 아이",
+            "vibe": "전통"
+          },
+          {
+            "name": "清",
+            "kana": "きよし",
+            "romanized": "Kiyoshi",
+            "meaning": "清らかで濁りのない心 · 맑고 흐림 없는 마음",
+            "vibe": "전통"
+          },
+          {
+            "name": "実",
+            "kana": "みのる",
+            "romanized": "Minoru",
+            "meaning": "実り豊かな人生を歩む子 · 풍성한 열매를 맺는 아이",
+            "vibe": "전통"
+          },
+          {
+            "name": "進",
+            "kana": "すすむ",
+            "romanized": "Susumu",
+            "meaning": "前へ進み続ける子 · 앞으로 계속 나아가는 아이",
+            "vibe": "전통"
+          },
+          {
+            "name": "学",
+            "kana": "まなぶ",
+            "romanized": "Manabu",
+            "meaning": "学びを愛し、知識を広げる子 · 배움을 사랑하고 앎을 넓히는 아이",
+            "vibe": "전통"
+          },
+          {
+            "name": "博",
+            "kana": "ひろし",
+            "romanized": "Hiroshi",
+            "meaning": "博識で心の広い子 · 박식하고 마음이 넓은 아이",
+            "vibe": "전통"
+          },
+          {
+            "name": "武",
+            "kana": "たけし",
+            "romanized": "Takeshi",
+            "meaning": "武のように強くたくましい子 · 무사처럼 강하고 굳센 아이",
+            "vibe": "전통"
+          },
+          {
+            "name": "剛",
+            "kana": "つよし",
+            "romanized": "Tsuyoshi",
+            "meaning": "剛く強い意志を持つ子 · 굳세고 강한 의지를 가진 아이",
+            "vibe": "전통"
+          },
+          {
+            "name": "健",
+            "kana": "けん",
+            "romanized": "Ken",
+            "meaning": "健康で元気いっぱいの子 · 건강하고 기운 넘치는 아이",
+            "vibe": "클래식"
+          },
+          {
+            "name": "岳",
+            "kana": "がく",
+            "romanized": "Gaku",
+            "meaning": "山の頂のように高くそびえる子 · 산봉우리처럼 높이 솟은 아이",
+            "vibe": "클래식"
+          },
+          {
+            "name": "尊",
+            "kana": "たける",
+            "romanized": "Takeru",
+            "meaning": "尊く気高い心の持ち主 · 고귀하고 기품 있는 마음의 소유자",
+            "vibe": "클래식"
+          },
+          {
+            "name": "恭介",
+            "kana": "きょうすけ",
+            "romanized": "Kyosuke",
+            "meaning": "礼儀正しく、人を助ける子 · 예의 바르고 남을 돕는 아이",
+            "vibe": "클래식"
+          },
+          {
+            "name": "健吾",
+            "kana": "けんご",
+            "romanized": "Kengo",
+            "meaning": "健康で自分をしっかり持つ子 · 건강하고 자기 확신이 있는 아이",
+            "vibe": "세련"
+          },
+          {
+            "name": "航平",
+            "kana": "こうへい",
+            "romanized": "Kohei",
+            "meaning": "海を航くように穏やかで公平な子 · 바다를 항해하듯 평온하고 공정한 아이",
+            "vibe": "클래식"
+          },
+          {
+            "name": "陽太",
+            "kana": "ようた",
+            "romanized": "Yota",
+            "meaning": "太陽のように明るく大きな子 · 태양처럼 밝고 큰 아이",
+            "vibe": "밝은"
+          },
+          {
+            "name": "亮",
+            "kana": "りょう",
+            "romanized": "Ryo",
+            "meaning": "明るく誠実な子 · 밝고 성실한 아이",
+            "vibe": "클래식"
+          },
+          {
+            "name": "健斗",
+            "kana": "けんと",
+            "romanized": "Kento",
+            "meaning": "健康で闘志あふれる子 · 건강하고 투지 넘치는 아이",
+            "vibe": "세련"
+          },
+          {
+            "name": "大地",
+            "kana": "だいち",
+            "romanized": "Daichi",
+            "meaning": "大地のように大きな愛と包容力 · 대지처럼 큰 사랑과 포용력",
+            "vibe": "밝은"
+          }
+        ],
+        "girl": [
+          {
+            "name": "陽葵",
+            "kana": "ひまり",
+            "romanized": "Himari",
+            "meaning": "太陽に向かって咲く葵の花 · 해를 향해 피는 해바라기",
+            "vibe": "밝은"
+          },
+          {
+            "name": "結菜",
+            "kana": "ゆいな",
+            "romanized": "Yuina",
+            "meaning": "人との縁を結び、瑞々しく育つ子 · 인연을 맺으며 싱그럽게 자라는 아이",
+            "vibe": "세련"
+          },
+          {
+            "name": "紬",
+            "kana": "つむぎ",
+            "romanized": "Tsumugi",
+            "meaning": "糸を紡ぐように丁寧に日々を重ねる子 · 실을 잣듯 차근차근 날을 쌓는 아이",
+            "vibe": "세련"
+          },
+          {
+            "name": "凛",
+            "kana": "りん",
+            "romanized": "Rin",
+            "meaning": "凛とした気品と強さを持つ子 · 늠름한 기품과 강함을 지닌 아이",
+            "vibe": "세련"
+          },
+          {
+            "name": "芽依",
+            "kana": "めい",
+            "romanized": "Mei",
+            "meaning": "芽が育つように周りに支えられて育つ子 · 새싹이 자라듯 주변의 도움으로 자라는 아이",
+            "vibe": "감성"
+          },
+          {
+            "name": "美咲",
+            "kana": "みさき",
+            "romanized": "Misaki",
+            "meaning": "美しく咲き誇る花のような子 · 곱게 피어나는 꽃 같은 아이",
+            "vibe": "밝은"
+          },
+          {
+            "name": "陽菜",
+            "kana": "ひな",
+            "romanized": "Hina",
+            "meaning": "太陽のように暖かく、菜のように健やかな子 · 햇살처럼 따뜻하고 채소처럼 건강한 아이",
+            "vibe": "밝은"
+          },
+          {
+            "name": "結衣",
+            "kana": "ゆい",
+            "romanized": "Yui",
+            "meaning": "人との縁を結び、やさしさに包まれる子 · 인연을 맺고 다정함에 싸인 아이",
+            "vibe": "감성"
+          },
+          {
+            "name": "愛",
+            "kana": "あい",
+            "romanized": "Ai",
+            "meaning": "愛に満ちた心 · 사랑이 가득한 마음",
+            "vibe": "클래식"
+          },
+          {
+            "name": "花",
+            "kana": "はな",
+            "romanized": "Hana",
+            "meaning": "可憐に咲く花のような子 · 사랑스럽게 피는 꽃 같은 아이",
+            "vibe": "클래식"
+          },
+          {
+            "name": "美月",
+            "kana": "みづき",
+            "romanized": "Mizuki",
+            "meaning": "美しい月のように清らかな子 · 아름다운 달처럼 맑은 아이",
+            "vibe": "감성"
+          },
+          {
+            "name": "美羽",
+            "kana": "みう",
+            "romanized": "Miu",
+            "meaning": "美しい羽のように軽やかな子 · 고운 깃털처럼 가벼운 아이",
+            "vibe": "감성"
+          },
+          {
+            "name": "心春",
+            "kana": "こはる",
+            "romanized": "Koharu",
+            "meaning": "心に春を宿す暖かな子 · 마음에 봄을 품은 따뜻한 아이",
+            "vibe": "감성"
+          },
+          {
+            "name": "桜",
+            "kana": "さくら",
+            "romanized": "Sakura",
+            "meaning": "春を告げる桜の花 · 봄을 알리는 벚꽃",
+            "vibe": "클래식"
+          },
+          {
+            "name": "優花",
+            "kana": "ゆうか",
+            "romanized": "Yuka",
+            "meaning": "優しさと花のような美しさを持つ子 · 다정함과 꽃 같은 아름다움을 지닌 아이",
+            "vibe": "감성"
+          },
+          {
+            "name": "結月",
+            "kana": "ゆづき",
+            "romanized": "Yuzuki",
+            "meaning": "縁を結び、月のように輝く子 · 인연을 맺으며 달처럼 빛나는 아이",
+            "vibe": "세련"
+          },
+          {
+            "name": "琴音",
+            "kana": "ことね",
+            "romanized": "Kotone",
+            "meaning": "琴の音のように心地よい響きを持つ子 · 거문고 소리처럼 듣기 좋은 울림을 지닌 아이",
+            "vibe": "감성"
+          },
+          {
+            "name": "鈴",
+            "kana": "すず",
+            "romanized": "Suzu",
+            "meaning": "清らかな鈴の音のような子 · 맑은 방울 소리 같은 아이",
+            "vibe": "감성"
+          },
+          {
+            "name": "雫",
+            "kana": "しずく",
+            "romanized": "Shizuku",
+            "meaning": "朝露のしずくのように澄んだ子 · 아침 이슬방울처럼 맑은 아이",
+            "vibe": "감성"
+          },
+          {
+            "name": "楓",
+            "kana": "かえで",
+            "romanized": "Kaede",
+            "meaning": "秋を彩る紅葉のように美しい子 · 가을을 물들이는 단풍처럼 고운 아이",
+            "vibe": "감성"
+          },
+          {
+            "name": "遥",
+            "kana": "はるか",
+            "romanized": "Haruka",
+            "meaning": "どこまでも遠く、広い心を持つ子 · 어디까지나 멀고 넓은 마음을 가진 아이",
+            "vibe": "감성"
+          },
+          {
+            "name": "彩花",
+            "kana": "あやか",
+            "romanized": "Ayaka",
+            "meaning": "彩り豊かに咲く花 · 곱게 물들어 피는 꽃",
+            "vibe": "밝은"
+          },
+          {
+            "name": "彩乃",
+            "kana": "あやの",
+            "romanized": "Ayano",
+            "meaning": "人生を彩り豊かにしてくれる子 · 삶을 다채롭게 물들이는 아이",
+            "vibe": "세련"
+          },
+          {
+            "name": "麻衣",
+            "kana": "まい",
+            "romanized": "Mai",
+            "meaning": "清らかな白い衣のような伝統的な美名 · 맑고 흰 옷 같은 전통적인 미명",
+            "vibe": "전통"
+          },
+          {
+            "name": "恵美",
+            "kana": "めぐみ",
+            "romanized": "Megumi",
+            "meaning": "恵みと美しさに満ちた子 · 은혜와 아름다움이 가득한 아이",
+            "vibe": "클래식"
+          },
+          {
+            "name": "由美",
+            "kana": "ゆみ",
+            "romanized": "Yumi",
+            "meaning": "由緒正しく美しい心の子 · 유서 깊고 아름다운 마음의 아이",
+            "vibe": "전통"
+          },
+          {
+            "name": "直美",
+            "kana": "なおみ",
+            "romanized": "Naomi",
+            "meaning": "まっすぐで美しい心の子 · 곧고 아름다운 마음의 아이",
+            "vibe": "클래식"
+          },
+          {
+            "name": "聡美",
+            "kana": "さとみ",
+            "romanized": "Satomi",
+            "meaning": "聡明で美しい心の子 · 총명하고 고운 마음의 아이",
+            "vibe": "클래식"
+          },
+          {
+            "name": "久美子",
+            "kana": "くみこ",
+            "romanized": "Kumiko",
+            "meaning": "末長く美しくあれと願う名 · 오래도록 곱게 살기를 바라는 이름",
+            "vibe": "전통"
+          },
+          {
+            "name": "由紀子",
+            "kana": "ゆきこ",
+            "romanized": "Yukiko",
+            "meaning": "清らかで由緒ある道を歩む子 · 맑고 유서 깊은 길을 걷는 아이",
+            "vibe": "전통"
+          },
+          {
+            "name": "恵子",
+            "kana": "けいこ",
+            "romanized": "Keiko",
+            "meaning": "恵みに満ちた子 · 은혜가 가득한 아이",
+            "vibe": "전통"
+          },
+          {
+            "name": "美穂",
+            "kana": "みほ",
+            "romanized": "Miho",
+            "meaning": "実る稲穂のように美しい子 · 여문 벼이삭처럼 고운 아이",
+            "vibe": "감성"
+          },
+          {
+            "name": "涼子",
+            "kana": "りょうこ",
+            "romanized": "Ryoko",
+            "meaning": "涼やかで清らかな子 · 시원하고 맑은 아이",
+            "vibe": "전통"
+          },
+          {
+            "name": "洋子",
+            "kana": "ようこ",
+            "romanized": "Yoko",
+            "meaning": "大海のように広い心の子 · 대해처럼 넓은 마음의 아이",
+            "vibe": "전통"
+          },
+          {
+            "name": "幸子",
+            "kana": "さちこ",
+            "romanized": "Sachiko",
+            "meaning": "幸せに満ちあふれる子 · 행복이 넘쳐나는 아이",
+            "vibe": "전통"
+          },
+          {
+            "name": "和子",
+            "kana": "かずこ",
+            "romanized": "Kazuko",
+            "meaning": "人と和し、穏やかな心の子 · 사람들과 화합하고 온화한 마음의 아이",
+            "vibe": "전통"
+          },
+          {
+            "name": "真由美",
+            "kana": "まゆみ",
+            "romanized": "Mayumi",
+            "meaning": "真実の道をゆるやかに歩む美しい子 · 진실의 길을 유유히 걷는 고운 아이",
+            "vibe": "전통"
+          },
+          {
+            "name": "七海",
+            "kana": "ななみ",
+            "romanized": "Nanami",
+            "meaning": "七つの海のように広い心 · 일곱 바다처럼 넓은 마음",
+            "vibe": "세련"
+          },
+          {
+            "name": "莉子",
+            "kana": "りこ",
+            "romanized": "Riko",
+            "meaning": "茉莉の花のように愛らしい子 · 말리 꽃처럼 사랑스러운 아이",
+            "vibe": "세련"
+          },
+          {
+            "name": "莉央",
+            "kana": "りお",
+            "romanized": "Rio",
+            "meaning": "茉莉の花のように可憐で中心に輝く子 · 말리 꽃처럼 앙증맞고 중심에 빛나는 아이",
+            "vibe": "세련"
+          },
+          {
+            "name": "沙織",
+            "kana": "さおり",
+            "romanized": "Saori",
+            "meaning": "砂のように細やかで、織物のように美しい子 · 모래처럼 섬세하고 직물처럼 고운 아이",
+            "vibe": "전통"
+          },
+          {
+            "name": "千夏",
+            "kana": "ちなつ",
+            "romanized": "Chinatsu",
+            "meaning": "千年続く夏のように明るい子 · 천 년 이어지는 여름처럼 밝은 아이",
+            "vibe": "밝은"
+          },
+          {
+            "name": "美雪",
+            "kana": "みゆき",
+            "romanized": "Miyuki",
+            "meaning": "美しく清らかな雪のような子 · 곱고 맑은 눈 같은 아이",
+            "vibe": "감성"
+          },
+          {
+            "name": "菜々子",
+            "kana": "ななこ",
+            "romanized": "Nanako",
+            "meaning": "菜の花のように明るく愛らしい子 · 유채꽃처럼 밝고 사랑스러운 아이",
+            "vibe": "밝은"
+          },
+          {
+            "name": "花音",
+            "kana": "かのん",
+            "romanized": "Kanon",
+            "meaning": "花のような優しい音色を持つ子 · 꽃처럼 다정한 음색을 지닌 아이",
+            "vibe": "감성"
+          }
+        ],
+        "neutral": [
+          {
+            "name": "ひなた",
+            "kana": "ひなた",
+            "romanized": "Hinata",
+            "meaning": "ひなたぼっこのような暖かい子 · 양지처럼 따뜻한 아이",
+            "vibe": "밝은"
+          },
+          {
+            "name": "あおい",
+            "kana": "あおい",
+            "romanized": "Aoi",
+            "meaning": "青い空と葵の花 · 푸른 하늘과 접시꽃",
+            "vibe": "밝은"
+          },
+          {
+            "name": "つばさ",
+            "kana": "つばさ",
+            "romanized": "Tsubasa",
+            "meaning": "翼のように大きく羽ばたく子 · 날개처럼 크게 펼쳐 나는 아이",
+            "vibe": "세련"
+          },
+          {
+            "name": "かおる",
+            "kana": "かおる",
+            "romanized": "Kaoru",
+            "meaning": "花の香りのように優しい子 · 꽃향기처럼 다정한 아이",
+            "vibe": "감성"
+          },
+          {
+            "name": "ゆう",
+            "kana": "ゆう",
+            "romanized": "Yu",
+            "meaning": "ゆったりとして優しい心 · 느긋하고 다정한 마음",
+            "vibe": "감성"
+          },
+          {
+            "name": "はる",
+            "kana": "はる",
+            "romanized": "Haru",
+            "meaning": "春の陽気と晴れやかさ · 봄의 따사로움과 맑게 갬",
+            "vibe": "밝은"
+          },
+          {
+            "name": "なぎさ",
+            "kana": "なぎさ",
+            "romanized": "Nagisa",
+            "meaning": "波打ち際のように穏やかな子 · 물가처럼 잔잔한 아이",
+            "vibe": "감성"
+          },
+          {
+            "name": "そら",
+            "kana": "そら",
+            "romanized": "Sora",
+            "meaning": "大空のように広い心 · 드넓은 하늘처럼 넓은 마음",
+            "vibe": "세련"
+          },
+          {
+            "name": "あさひ",
+            "kana": "あさひ",
+            "romanized": "Asahi",
+            "meaning": "朝の太陽のように輝く子 · 아침 해처럼 빛나는 아이",
+            "vibe": "밝은"
+          },
+          {
+            "name": "ひかり",
+            "kana": "ひかり",
+            "romanized": "Hikari",
+            "meaning": "光のように周りを照らす子 · 빛처럼 주위를 비추는 아이",
+            "vibe": "밝은"
+          },
+          {
+            "name": "みらい",
+            "kana": "みらい",
+            "romanized": "Mirai",
+            "meaning": "未来へ向かって歩む子 · 미래를 향해 걷는 아이",
+            "vibe": "세련"
+          },
+          {
+            "name": "ちひろ",
+            "kana": "ちひろ",
+            "romanized": "Chihiro",
+            "meaning": "千尋の海のように深い心 · 천 길 바다처럼 깊은 마음",
+            "vibe": "클래식"
+          },
+          {
+            "name": "のぞみ",
+            "kana": "のぞみ",
+            "romanized": "Nozomi",
+            "meaning": "希望を胸に抱く子 · 희망을 품은 아이",
+            "vibe": "감성"
+          },
+          {
+            "name": "かなで",
+            "kana": "かなで",
+            "romanized": "Kanade",
+            "meaning": "音楽のように心を奏でる子 · 음악처럼 마음을 울리는 아이",
+            "vibe": "세련"
+          },
+          {
+            "name": "かなた",
+            "kana": "かなた",
+            "romanized": "Kanata",
+            "meaning": "彼方まで広がる可能性 · 저 너머까지 뻗은 가능성",
+            "vibe": "세련"
+          },
+          {
+            "name": "みこと",
+            "kana": "みこと",
+            "romanized": "Mikoto",
+            "meaning": "尊く立派な行いの子 · 고귀하고 훌륭한 행실의 아이",
+            "vibe": "클래식"
+          },
+          {
+            "name": "かい",
+            "kana": "かい",
+            "romanized": "Kai",
+            "meaning": "海のように広い心 · 바다처럼 넓은 마음",
+            "vibe": "세련"
+          },
+          {
+            "name": "るい",
+            "kana": "るい",
+            "romanized": "Rui",
+            "meaning": "青金石のように澄んだ心 · 청금석처럼 맑은 마음",
+            "vibe": "세련"
+          },
+          {
+            "name": "みちる",
+            "kana": "みちる",
+            "romanized": "Michiru",
+            "meaning": "満ちるように豊かな人生 · 가득 차듯 풍요로운 삶",
+            "vibe": "감성"
+          },
+          {
+            "name": "かなめ",
+            "kana": "かなめ",
+            "romanized": "Kaname",
+            "meaning": "要のように大切な存在 · 핵심처럼 소중한 존재",
+            "vibe": "클래식"
+          },
+          {
+            "name": "ゆき",
+            "kana": "ゆき",
+            "romanized": "Yuki",
+            "meaning": "雪のように清らかで、幸せに満ちる子 · 눈처럼 맑고 행복이 가득한 아이",
+            "vibe": "감성"
+          },
+          {
+            "name": "あきら",
+            "kana": "あきら",
+            "romanized": "Akira",
+            "meaning": "明るく清らかな心 · 밝고 맑은 마음",
+            "vibe": "클래식"
+          },
+          {
+            "name": "つかさ",
+            "kana": "つかさ",
+            "romanized": "Tsukasa",
+            "meaning": "人の中心となり務めを果たす子 · 사람들의 중심이 되어 소임을 다하는 아이",
+            "vibe": "클래식"
+          },
+          {
+            "name": "みのり",
+            "kana": "みのり",
+            "romanized": "Minori",
+            "meaning": "実り豊かな人生を歩む子 · 알찬 열매를 맺는 아이",
+            "vibe": "감성"
+          },
+          {
+            "name": "ひとみ",
+            "kana": "ひとみ",
+            "romanized": "Hitomi",
+            "meaning": "瞳のように澄んだ心 · 눈동자처럼 맑은 마음",
+            "vibe": "감성"
+          },
+          {
+            "name": "こころ",
+            "kana": "こころ",
+            "romanized": "Kokoro",
+            "meaning": "心のように温かい子 · 마음처럼 따뜻한 아이",
+            "vibe": "감성"
+          },
+          {
+            "name": "とわ",
+            "kana": "とわ",
+            "romanized": "Towa",
+            "meaning": "永遠に続く平和と幸せ · 영원히 이어지는 평화와 행복",
+            "vibe": "감성"
+          },
+          {
+            "name": "なる",
+            "kana": "なる",
+            "romanized": "Naru",
+            "meaning": "音を奏でるように育つ子 · 소리를 내듯 울려 퍼지며 자라는 아이",
+            "vibe": "밝은"
+          },
+          {
+            "name": "うみ",
+            "kana": "うみ",
+            "romanized": "Umi",
+            "meaning": "海のように広く優しい子 · 바다처럼 넓고 다정한 아이",
+            "vibe": "밝은"
+          },
+          {
+            "name": "よつば",
+            "kana": "よつば",
+            "romanized": "Yotsuba",
+            "meaning": "四つ葉のクローバーの幸運 · 네잎클로버의 행운",
+            "vibe": "밝은"
+          },
+          {
+            "name": "けい",
+            "kana": "けい",
+            "romanized": "Kei",
+            "meaning": "宝石のように輝く子 · 보석처럼 빛나는 아이",
+            "vibe": "세련"
+          },
+          {
+            "name": "あお",
+            "kana": "あお",
+            "romanized": "Ao",
+            "meaning": "青空のように澄みわたる子 · 푸른 하늘처럼 맑은 아이",
+            "vibe": "밝은"
+          },
+          {
+            "name": "あさ",
+            "kana": "あさ",
+            "romanized": "Asa",
+            "meaning": "朝のように爽やかな子 · 아침처럼 상쾌한 아이",
+            "vibe": "밝은"
+          },
+          {
+            "name": "まひろ",
+            "kana": "まひろ",
+            "romanized": "Mahiro",
+            "meaning": "真実を広く見つめる子 · 진실을 넓게 바라보는 아이",
+            "vibe": "감성"
+          },
+          {
+            "name": "あすか",
+            "kana": "あすか",
+            "romanized": "Asuka",
+            "meaning": "明日に香るように希望を持つ子 · 내일처럼 향기로운 희망을 가진 아이",
+            "vibe": "클래식"
+          },
+          {
+            "name": "ちあき",
+            "kana": "ちあき",
+            "romanized": "Chiaki",
+            "meaning": "千年続く秋のように実り多い子 · 천 년 가을처럼 결실이 많은 아이",
+            "vibe": "클래식"
+          },
+          {
+            "name": "はるひ",
+            "kana": "はるひ",
+            "romanized": "Haruhi",
+            "meaning": "春の日のよう暖かな子 · 봄날처럼 따뜻한 아이",
+            "vibe": "밝은"
+          },
+          {
+            "name": "つぐみ",
+            "kana": "つぐみ",
+            "romanized": "Tsugumi",
+            "meaning": "つぐみの鳥のように愛らしい子 · 개똥지빠귀처럼 사랑스러운 아이",
+            "vibe": "감성"
+          },
+          {
+            "name": "ひばり",
+            "kana": "ひばり",
+            "romanized": "Hibari",
+            "meaning": "ひばりのように高く歌う子 · 종달새처럼 높이 노래하는 아이",
+            "vibe": "밝은"
+          },
+          {
+            "name": "かなえ",
+            "kana": "かなえ",
+            "romanized": "Kanae",
+            "meaning": "願いを叶える子 · 소원을 이루는 아이",
+            "vibe": "감성"
+          }
+        ]
+      },
+      "counts": {
+        "boy": 45,
+        "girl": 45,
+        "neutral": 40,
+        "total": 130
+      }
+    },
+    "zh": {
+      "code": "zh",
+      "nativeName": "中国",
+      "englishName": "China",
+      "languageName": "中文",
+      "flag": "🇨🇳",
+      "familyNameLabel": "姓氏",
+      "familyNamePlaceholder": "例如：王、李、张",
+      "familyNameLabelKo": "성씨(姓)",
+      "familyNamePlaceholderKo": "예: 王, 李, 张",
+      "nameOrder": "family-given",
+      "nameOrderExample": "王浩然",
+      "surnameExamples": [
+        "王",
+        "李",
+        "张",
+        "刘",
+        "陈",
+        "杨",
+        "黄",
+        "赵",
+        "吴",
+        "周",
+        "徐",
+        "孙",
+        "马",
+        "朱",
+        "胡",
+        "郭",
+        "何",
+        "高",
+        "林",
+        "罗"
+      ],
+      "tips": [
+        "중국 이름은 '성(姓)이 먼저, 이름이 뒤'이며 이름은 보통 한자 1~2글자로, 각 글자에 품격·뜻·소망을 담습니다.",
+        "이름을 지을 때 글자의 뜻과 소리, 획수를 살피고, 가문의 항렬자나 생년·오행을 참고하며 웃어른과 겹치는 글자는 피합니다.",
+        "일상에서는 '小+성'(小张)이나 이름을 그대로 부르고, 가족끼리는 아명(小名)으로 다정하게 부릅니다."
+      ],
+      "tipsLocal": [
+        "中文姓名通常是“姓在前、名在后”，名多为一个或两个字，每个字都寄托着品格、志向或美好祝愿。",
+        "取名字时讲究字义、读音和笔画，有些家庭还会参考生肖、五行或族谱中的字辈，并避免与长辈重名。",
+        "日常常以“小＋姓”或名字相称，家人之间会用小名表达亲昵。"
+      ],
+      "names": {
+        "boy": [
+          {
+            "name": "浩然",
+            "romanized": "Hàorán",
+            "meaning": "心胸宽广、正气充盈 · 마음이 넓고 기품이 바른",
+            "vibe": "클래식"
+          },
+          {
+            "name": "子轩",
+            "romanized": "Zǐxuān",
+            "meaning": "气宇轩昂、风采出众 · 풍채가 빼어나고 당당한",
+            "vibe": "세련"
+          },
+          {
+            "name": "宇航",
+            "romanized": "Yǔháng",
+            "meaning": "遨游宇宙、志在远方 · 우주를 항해하듯 뜻이 원대한",
+            "vibe": "세련"
+          },
+          {
+            "name": "皓轩",
+            "romanized": "Hàoxuān",
+            "meaning": "明亮如皓月、气宇轩昂 · 밝은 달처럼 빛나고 당당한",
+            "vibe": "세련"
+          },
+          {
+            "name": "梓豪",
+            "romanized": "Zǐháo",
+            "meaning": "堪为栋梁的豪杰之才 · 나라의 기둥이 될 호걸",
+            "vibe": "세련"
+          },
+          {
+            "name": "俊熙",
+            "romanized": "Jùnxī",
+            "meaning": "才俊出众、前途光明 · 재주가 빼어나고 앞날이 빛나는",
+            "vibe": "세련"
+          },
+          {
+            "name": "宇轩",
+            "romanized": "Yǔxuān",
+            "meaning": "胸怀宇宙、气度不凡 · 우주를 품은 듯 기상이 큰",
+            "vibe": "세련"
+          },
+          {
+            "name": "浩宇",
+            "romanized": "Hàoyǔ",
+            "meaning": "浩瀚如宇宙 · 드넓은 우주 같은",
+            "vibe": "감성"
+          },
+          {
+            "name": "明轩",
+            "romanized": "Míngxuān",
+            "meaning": "光明磊落、气宇轩昂 · 밝고 떳떳하며 당당한",
+            "vibe": "세련"
+          },
+          {
+            "name": "子墨",
+            "romanized": "Zǐmò",
+            "meaning": "饱读诗书、文采斐然 · 학식이 깊고 글재주가 있는",
+            "vibe": "감성"
+          },
+          {
+            "name": "天佑",
+            "romanized": "Tiānyòu",
+            "meaning": "上天庇佑 · 하늘이 돌보는",
+            "vibe": "클래식"
+          },
+          {
+            "name": "志强",
+            "romanized": "Zhìqiáng",
+            "meaning": "志向坚定、意志坚强 · 뜻이 확고하고 의지가 굳센",
+            "vibe": "전통"
+          },
+          {
+            "name": "文博",
+            "romanized": "Wénbó",
+            "meaning": "学识渊博 · 학식이 넓은",
+            "vibe": "클래식"
+          },
+          {
+            "name": "明辉",
+            "romanized": "Mínghuī",
+            "meaning": "光明显耀 · 밝게 빛나는",
+            "vibe": "밝은"
+          },
+          {
+            "name": "世豪",
+            "romanized": "Shìháo",
+            "meaning": "世间豪杰 · 세상의 호걸",
+            "vibe": "세련"
+          },
+          {
+            "name": "嘉诚",
+            "romanized": "Jiāchéng",
+            "meaning": "美好真诚 · 아름답고 정직한",
+            "vibe": "클래식"
+          },
+          {
+            "name": "思远",
+            "romanized": "Sīyuǎn",
+            "meaning": "思虑深远、志向高远 · 생각이 깊고 뜻이 원대한",
+            "vibe": "감성"
+          },
+          {
+            "name": "志远",
+            "romanized": "Zhìyuǎn",
+            "meaning": "志向高远 · 뜻이 높고 먼",
+            "vibe": "클래식"
+          },
+          {
+            "name": "文轩",
+            "romanized": "Wénxuān",
+            "meaning": "文质彬彬、气度轩昂 · 문채롭고 풍채가 당당한",
+            "vibe": "세련"
+          },
+          {
+            "name": "建国",
+            "romanized": "Jiànguó",
+            "meaning": "建设家国 · 나라를 세우는",
+            "vibe": "전통"
+          },
+          {
+            "name": "志明",
+            "romanized": "Zhìmíng",
+            "meaning": "志向光明 · 뜻이 밝은",
+            "vibe": "클래식"
+          },
+          {
+            "name": "俊杰",
+            "romanized": "Jùnjié",
+            "meaning": "才貌出众的俊杰 · 출중한 인재",
+            "vibe": "클래식"
+          },
+          {
+            "name": "鹏飞",
+            "romanized": "Péngfēi",
+            "meaning": "如大鹏展翅高飞 · 붕새처럼 날아오르는",
+            "vibe": "밝은"
+          },
+          {
+            "name": "国强",
+            "romanized": "Guóqiáng",
+            "meaning": "国家强盛 · 나라가 강한",
+            "vibe": "전통"
+          },
+          {
+            "name": "伟强",
+            "romanized": "Wěiqiáng",
+            "meaning": "伟岸刚强 · 위대하고 굳센",
+            "vibe": "클래식"
+          },
+          {
+            "name": "志伟",
+            "romanized": "Zhìwěi",
+            "meaning": "志向远大 · 뜻이 위대한",
+            "vibe": "클래식"
+          },
+          {
+            "name": "明哲",
+            "romanized": "Míngzhé",
+            "meaning": "明达事理、睿智通达 · 사리에 밝고 지혜로운",
+            "vibe": "클래식"
+          },
+          {
+            "name": "弘毅",
+            "romanized": "Hóngyì",
+            "meaning": "抱负远大、意志坚毅 · 포부가 크고 의지가 굳센",
+            "vibe": "전통"
+          },
+          {
+            "name": "子健",
+            "romanized": "Zǐjiàn",
+            "meaning": "健康强健 · 건강하고 굳센",
+            "vibe": "밝은"
+          },
+          {
+            "name": "嘉豪",
+            "romanized": "Jiāháo",
+            "meaning": "美好豪迈 · 아름답고 호탕한",
+            "vibe": "세련"
+          },
+          {
+            "name": "天宇",
+            "romanized": "Tiānyǔ",
+            "meaning": "天地广阔 · 하늘처럼 넓은",
+            "vibe": "감성"
+          },
+          {
+            "name": "博涛",
+            "romanized": "Bótāo",
+            "meaning": "学识如波涛般壮阔 · 학식과 기상이 큰 물결 같은",
+            "vibe": "세련"
+          },
+          {
+            "name": "文昊",
+            "romanized": "Wénhào",
+            "meaning": "文采如长空明亮 · 하늘처럼 넓고 밝은 문채",
+            "vibe": "감성"
+          },
+          {
+            "name": "泽宇",
+            "romanized": "Zéyǔ",
+            "meaning": "恩泽广布如天地 · 은혜가 하늘처럼 넓은",
+            "vibe": "감성"
+          },
+          {
+            "name": "瑞霖",
+            "romanized": "Ruìlín",
+            "meaning": "吉祥的甘霖 · 상서로운 단비",
+            "vibe": "감성"
+          },
+          {
+            "name": "浩铭",
+            "romanized": "Hàomíng",
+            "meaning": "胸怀广阔、铭志于心 · 뜻을 가슴에 새기는",
+            "vibe": "클래식"
+          },
+          {
+            "name": "承泽",
+            "romanized": "Chéngzé",
+            "meaning": "承接恩泽 · 은혜를 이어받는",
+            "vibe": "클래식"
+          },
+          {
+            "name": "子昂",
+            "romanized": "Zǐ'áng",
+            "meaning": "气宇轩昂 · 기개가 높고 당당한",
+            "vibe": "세련"
+          },
+          {
+            "name": "明远",
+            "romanized": "Míngyuǎn",
+            "meaning": "明达高远 · 밝고 원대한",
+            "vibe": "클래식"
+          },
+          {
+            "name": "俊豪",
+            "romanized": "Jùnháo",
+            "meaning": "俊朗豪迈 · 빼어나고 호탕한",
+            "vibe": "세련"
+          },
+          {
+            "name": "伟杰",
+            "romanized": "Wěijié",
+            "meaning": "伟大杰出 · 위대하고 뛰어난",
+            "vibe": "클래식"
+          },
+          {
+            "name": "启明",
+            "romanized": "Qǐmíng",
+            "meaning": "启明星般照亮前路 · 샛별처럼 길을 밝히는",
+            "vibe": "감성"
+          },
+          {
+            "name": "立诚",
+            "romanized": "Lìchéng",
+            "meaning": "立身诚实 · 정성을 세우는",
+            "vibe": "클래식"
+          },
+          {
+            "name": "修远",
+            "romanized": "Xiūyuǎn",
+            "meaning": "前路修长而高远 · 길고 먼 길을 닦는",
+            "vibe": "감성"
+          },
+          {
+            "name": "锦程",
+            "romanized": "Jǐnchéng",
+            "meaning": "前程似锦 · 비단길 같은 앞날",
+            "vibe": "밝은"
+          }
+        ],
+        "girl": [
+          {
+            "name": "欣怡",
+            "romanized": "Xīnyí",
+            "meaning": "欣喜欢乐、心旷神怡 · 기쁘고 마음이 즐거운",
+            "vibe": "밝은"
+          },
+          {
+            "name": "雨涵",
+            "romanized": "Yǔhán",
+            "meaning": "如春雨般温润包容 · 단비처럼 포용력 있는",
+            "vibe": "감성"
+          },
+          {
+            "name": "思涵",
+            "romanized": "Sīhán",
+            "meaning": "思虑深远、涵养深厚 · 생각이 깊고 포용력 있는",
+            "vibe": "감성"
+          },
+          {
+            "name": "诗涵",
+            "romanized": "Shīhán",
+            "meaning": "诗意文雅、涵养深厚 · 시처럼 우아하고 도량이 넓은",
+            "vibe": "감성"
+          },
+          {
+            "name": "梓涵",
+            "romanized": "Zǐhán",
+            "meaning": "如梓木般茁壮、涵养深厚 · 재목처럼 자라고 포용력 있는",
+            "vibe": "세련"
+          },
+          {
+            "name": "欣妍",
+            "romanized": "Xīnyán",
+            "meaning": "欣喜美丽 · 기쁘고 아리따운",
+            "vibe": "밝은"
+          },
+          {
+            "name": "诗琪",
+            "romanized": "Shīqí",
+            "meaning": "如诗般优美、如美玉珍贵 · 시처럼 아름답고 옥처럼 귀한",
+            "vibe": "감성"
+          },
+          {
+            "name": "可馨",
+            "romanized": "Kěxīn",
+            "meaning": "可爱温馨 · 사랑스럽고 향기로운",
+            "vibe": "밝은"
+          },
+          {
+            "name": "雅琪",
+            "romanized": "Yǎqí",
+            "meaning": "优雅如玉 · 우아하고 옥처럼 고운",
+            "vibe": "세련"
+          },
+          {
+            "name": "若曦",
+            "romanized": "Ruòxī",
+            "meaning": "如晨光般柔和明亮 · 아침 햇살처럼 부드럽고 밝은",
+            "vibe": "감성"
+          },
+          {
+            "name": "语桐",
+            "romanized": "Yǔtóng",
+            "meaning": "言语如桐木般优雅挺秀 · 말씨가 우아하고 오동나무처럼 곧은",
+            "vibe": "세련"
+          },
+          {
+            "name": "佳怡",
+            "romanized": "Jiāyí",
+            "meaning": "美好和悦 · 아름답고 즐거운",
+            "vibe": "클래식"
+          },
+          {
+            "name": "静怡",
+            "romanized": "Jìngyí",
+            "meaning": "娴静和悦 · 고요하고 평온한",
+            "vibe": "클래식"
+          },
+          {
+            "name": "梦琪",
+            "romanized": "Mèngqí",
+            "meaning": "如梦境般美好的美玉 · 꿈처럼 아름다운 옥",
+            "vibe": "감성"
+          },
+          {
+            "name": "芷柔",
+            "romanized": "Zhǐróu",
+            "meaning": "如白芷般芬芳温柔 · 향초처럼 향기롭고 부드러운",
+            "vibe": "감성"
+          },
+          {
+            "name": "雨薇",
+            "romanized": "Yǔwēi",
+            "meaning": "如细雨中的蔷薇 · 가랑비 속 장미처럼 고운",
+            "vibe": "감성"
+          },
+          {
+            "name": "紫妍",
+            "romanized": "Zǐyán",
+            "meaning": "如紫色花般典雅美丽 · 보랏빛 꽃처럼 우아하고 고운",
+            "vibe": "세련"
+          },
+          {
+            "name": "晓彤",
+            "romanized": "Xiǎotóng",
+            "meaning": "拂晓的朝霞 · 새벽의 붉은 노을",
+            "vibe": "밝은"
+          },
+          {
+            "name": "晨曦",
+            "romanized": "Chénxī",
+            "meaning": "清晨的阳光 · 아침 햇살",
+            "vibe": "밝은"
+          },
+          {
+            "name": "诗妍",
+            "romanized": "Shīyán",
+            "meaning": "如诗般美丽 · 시처럼 고운",
+            "vibe": "감성"
+          },
+          {
+            "name": "佳琪",
+            "romanized": "Jiāqí",
+            "meaning": "美好如玉 · 아름답고 옥 같은",
+            "vibe": "클래식"
+          },
+          {
+            "name": "雅静",
+            "romanized": "Yǎjìng",
+            "meaning": "优雅娴静 · 우아하고 고요한",
+            "vibe": "클래식"
+          },
+          {
+            "name": "慧敏",
+            "romanized": "Huìmǐn",
+            "meaning": "聪慧敏捷 · 지혜롭고 영민한",
+            "vibe": "클래식"
+          },
+          {
+            "name": "秀英",
+            "romanized": "Xiùyīng",
+            "meaning": "清秀出众、花朵般美丽 · 빼어나게 곱고 꽃 같은",
+            "vibe": "전통"
+          },
+          {
+            "name": "丽娜",
+            "romanized": "Lìnà",
+            "meaning": "美丽婀娜 · 고운 자태",
+            "vibe": "전통"
+          },
+          {
+            "name": "美玲",
+            "romanized": "Měilíng",
+            "meaning": "美丽玲珑 · 아름답고 영롱한",
+            "vibe": "전통"
+          },
+          {
+            "name": "淑芬",
+            "romanized": "Shūfēn",
+            "meaning": "贤淑芬芳 · 정숙하고 향기로운",
+            "vibe": "전통"
+          },
+          {
+            "name": "玉兰",
+            "romanized": "Yùlán",
+            "meaning": "玉洁之木兰 · 옥 같은 목련",
+            "vibe": "전통"
+          },
+          {
+            "name": "桂英",
+            "romanized": "Guìyīng",
+            "meaning": "如桂花般珍贵的花 · 계수나무 꽃처럼 귀한",
+            "vibe": "전통"
+          },
+          {
+            "name": "秀兰",
+            "romanized": "Xiùlán",
+            "meaning": "清秀的兰花 · 빼어난 난초",
+            "vibe": "전통"
+          },
+          {
+            "name": "婉婷",
+            "romanized": "Wǎntíng",
+            "meaning": "温婉婷婷 · 온순하고 고운 자태",
+            "vibe": "클래식"
+          },
+          {
+            "name": "诗雨",
+            "romanized": "Shīyǔ",
+            "meaning": "如诗般的细雨 · 시 같은 단비",
+            "vibe": "감성"
+          },
+          {
+            "name": "思雨",
+            "romanized": "Sīyǔ",
+            "meaning": "如雨般绵长的思念 · 빗물처럼 그윽한 생각",
+            "vibe": "감성"
+          },
+          {
+            "name": "梦瑶",
+            "romanized": "Mèngyáo",
+            "meaning": "如梦般的美玉 · 꿈같이 아름다운 옥",
+            "vibe": "세련"
+          },
+          {
+            "name": "雨欣",
+            "romanized": "Yǔxīn",
+            "meaning": "如春雨般欢喜 · 단비처럼 기쁜",
+            "vibe": "밝은"
+          },
+          {
+            "name": "书瑶",
+            "romanized": "Shūyáo",
+            "meaning": "书香与美玉般的气质 · 책처럼 지혜롭고 옥처럼 빛나는",
+            "vibe": "세련"
+          },
+          {
+            "name": "佳宁",
+            "romanized": "Jiāníng",
+            "meaning": "美好安宁 · 아름답고 평안한",
+            "vibe": "클래식"
+          },
+          {
+            "name": "思琪",
+            "romanized": "Sīqí",
+            "meaning": "才思如美玉般珍贵 · 생각이 옥처럼 귀한",
+            "vibe": "감성"
+          },
+          {
+            "name": "欣悦",
+            "romanized": "Xīnyuè",
+            "meaning": "欣喜愉悦 · 기쁨이 넘치는",
+            "vibe": "밝은"
+          },
+          {
+            "name": "映雪",
+            "romanized": "Yìngxuě",
+            "meaning": "映雪的清光 · 눈에 비친 달빛처럼 맑은",
+            "vibe": "감성"
+          },
+          {
+            "name": "月华",
+            "romanized": "Yuèhuá",
+            "meaning": "皎洁的月光 · 맑은 달빛",
+            "vibe": "감성"
+          },
+          {
+            "name": "佳颖",
+            "romanized": "Jiāyǐng",
+            "meaning": "美好聪颖 · 아름답고 총명한",
+            "vibe": "세련"
+          },
+          {
+            "name": "春梅",
+            "romanized": "Chūnméi",
+            "meaning": "春天的梅花 · 봄 매화",
+            "vibe": "전통"
+          },
+          {
+            "name": "晓燕",
+            "romanized": "Xiǎoyàn",
+            "meaning": "拂晓的飞燕 · 새벽의 제비",
+            "vibe": "밝은"
+          },
+          {
+            "name": "可妍",
+            "romanized": "Kěyán",
+            "meaning": "可爱美丽 · 사랑스럽고 고운",
+            "vibe": "밝은"
+          }
+        ],
+        "neutral": [
+          {
+            "name": "一诺",
+            "romanized": "Yīnuò",
+            "meaning": "一诺千金 · 한 번의 약속을 천금처럼 지키는",
+            "vibe": "클래식"
+          },
+          {
+            "name": "安然",
+            "romanized": "Ānrán",
+            "meaning": "平安从容 · 평온하고 침착한",
+            "vibe": "감성"
+          },
+          {
+            "name": "知微",
+            "romanized": "Zhīwēi",
+            "meaning": "见微知著 · 작은 것까지 살피는 지혜",
+            "vibe": "세련"
+          },
+          {
+            "name": "星辰",
+            "romanized": "Xīngchén",
+            "meaning": "星辰闪耀 · 별처럼 빛나는",
+            "vibe": "감성"
+          },
+          {
+            "name": "云舒",
+            "romanized": "Yúnshū",
+            "meaning": "云卷云舒般自在 · 구름처럼 여유로운",
+            "vibe": "감성"
+          },
+          {
+            "name": "清扬",
+            "romanized": "Qīngyáng",
+            "meaning": "眉目清秀、神采飞扬 · 맑고 빼어난 기품",
+            "vibe": "클래식"
+          },
+          {
+            "name": "望舒",
+            "romanized": "Wàngshū",
+            "meaning": "月神的御者 · 달의 마부(신화 속 달의 신)",
+            "vibe": "전통"
+          },
+          {
+            "name": "若水",
+            "romanized": "Ruòshuǐ",
+            "meaning": "上善若水 · 물처럼 유연하고 겸손한",
+            "vibe": "클래식"
+          },
+          {
+            "name": "安之",
+            "romanized": "Ānzhī",
+            "meaning": "随遇而安 · 어떤 처지에도 태연한",
+            "vibe": "감성"
+          },
+          {
+            "name": "云溪",
+            "romanized": "Yúnxī",
+            "meaning": "云间溪水 · 구름과 시냇물처럼 맑은",
+            "vibe": "감성"
+          },
+          {
+            "name": "星河",
+            "romanized": "Xīnghé",
+            "meaning": "银河星河 · 은하수처럼 빛나는",
+            "vibe": "세련"
+          },
+          {
+            "name": "明朗",
+            "romanized": "Mínglǎng",
+            "meaning": "明朗豁达 · 밝고 환한",
+            "vibe": "밝은"
+          },
+          {
+            "name": "清和",
+            "romanized": "Qīnghé",
+            "meaning": "清朗平和 · 맑고 온화한",
+            "vibe": "클래식"
+          },
+          {
+            "name": "嘉言",
+            "romanized": "Jiāyán",
+            "meaning": "美好的言语 · 아름다운 말을 하는",
+            "vibe": "클래식"
+          },
+          {
+            "name": "静好",
+            "romanized": "Jìnghǎo",
+            "meaning": "岁月静好 · 고요하고 평화로운",
+            "vibe": "감성"
+          },
+          {
+            "name": "一心",
+            "romanized": "Yīxīn",
+            "meaning": "一心一意 · 한결같은 마음",
+            "vibe": "클래식"
+          },
+          {
+            "name": "一帆",
+            "romanized": "Yīfān",
+            "meaning": "一帆风顺 · 돛을 펴 순항하는",
+            "vibe": "밝은"
+          },
+          {
+            "name": "子安",
+            "romanized": "Zǐ'ān",
+            "meaning": "平安顺遂 · 평안한",
+            "vibe": "감성"
+          },
+          {
+            "name": "念安",
+            "romanized": "Niàn'ān",
+            "meaning": "惦念平安 · 평안을 바라는",
+            "vibe": "감성"
+          },
+          {
+            "name": "嘉禾",
+            "romanized": "Jiāhé",
+            "meaning": "祥瑞的嘉谷 · 상서로운 벼이삭",
+            "vibe": "전통"
+          },
+          {
+            "name": "听澜",
+            "romanized": "Tīnglán",
+            "meaning": "静听波澜 · 물결 소리를 듣는",
+            "vibe": "감성"
+          },
+          {
+            "name": "清越",
+            "romanized": "Qīngyuè",
+            "meaning": "声音清越 · 맑고 빼어난 울림",
+            "vibe": "세련"
+          },
+          {
+            "name": "扶摇",
+            "romanized": "Fúyáo",
+            "meaning": "扶摇直上 · 회오리바람을 타고 오르는",
+            "vibe": "세련"
+          },
+          {
+            "name": "行知",
+            "romanized": "Xíngzhī",
+            "meaning": "知行合一 · 실천하며 깨닫는",
+            "vibe": "클래식"
+          },
+          {
+            "name": "知行",
+            "romanized": "Zhīxíng",
+            "meaning": "知而后行 · 알고 실천하는",
+            "vibe": "클래식"
+          },
+          {
+            "name": "子期",
+            "romanized": "Zǐqī",
+            "meaning": "知音之交 · 마음을 알아주는 벗",
+            "vibe": "전통"
+          },
+          {
+            "name": "希文",
+            "romanized": "Xīwén",
+            "meaning": "仰慕文采 · 학문을 사모하는",
+            "vibe": "클래식"
+          },
+          {
+            "name": "沛然",
+            "romanized": "Pèirán",
+            "meaning": "沛然充盈 · 힘차고 성대한",
+            "vibe": "밝은"
+          },
+          {
+            "name": "予安",
+            "romanized": "Yǔ'ān",
+            "meaning": "予人平安 · 평안을 주는",
+            "vibe": "감성"
+          },
+          {
+            "name": "子瑜",
+            "romanized": "Zǐyú",
+            "meaning": "美玉般的品质 · 옥처럼 맑은",
+            "vibe": "세련"
+          },
+          {
+            "name": "子渊",
+            "romanized": "Zǐyuān",
+            "meaning": "渊博如深潭 · 학식이 깊은",
+            "vibe": "클래식"
+          },
+          {
+            "name": "逸尘",
+            "romanized": "Yìchén",
+            "meaning": "超然脱俗 · 속세를 벗어난 듯 맑은",
+            "vibe": "세련"
+          },
+          {
+            "name": "嘉木",
+            "romanized": "Jiāmù",
+            "meaning": "美好的树木 · 아름다운 나무",
+            "vibe": "감성"
+          },
+          {
+            "name": "清源",
+            "romanized": "Qīngyuán",
+            "meaning": "正本清源、清澈的源头 · 맑은 근원",
+            "vibe": "클래식"
+          },
+          {
+            "name": "静远",
+            "romanized": "Jìngyuǎn",
+            "meaning": "宁静致远 · 고요히 원대한",
+            "vibe": "클래식"
+          },
+          {
+            "name": "明德",
+            "romanized": "Míngdé",
+            "meaning": "光明之德 · 밝은 덕",
+            "vibe": "전통"
+          },
+          {
+            "name": "至诚",
+            "romanized": "Zhìchéng",
+            "meaning": "至诚如神 · 지극한 정성",
+            "vibe": "전통"
+          },
+          {
+            "name": "闻溪",
+            "romanized": "Wénxī",
+            "meaning": "聆听溪声 · 시냇물 소리를 듣는",
+            "vibe": "감성"
+          },
+          {
+            "name": "秋水",
+            "romanized": "Qiūshuǐ",
+            "meaning": "秋水澄澈 · 가을 물처럼 맑은",
+            "vibe": "감성"
+          },
+          {
+            "name": "晴川",
+            "romanized": "Qíngchuān",
+            "meaning": "晴日江河 · 맑게 갠 냇물",
+            "vibe": "밝은"
+          }
+        ]
+      },
+      "counts": {
+        "boy": 45,
+        "girl": 45,
+        "neutral": 40,
+        "total": 130
+      }
+    }
+  }
+}
