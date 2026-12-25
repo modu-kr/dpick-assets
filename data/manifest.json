@@ -1,20 +1,20 @@
 {
   "schema": "dpick-assets-manifest/v1",
-  "version": "2026-12-27.37",
-  "generatedAtKst": "2026-12-25 19:56 KST",
+  "version": "2026-12-27.38",
+  "generatedAtKst": "2026-12-25 21:50 KST",
   "repository": "modu-kr/dpick-assets",
   "branch": "main",
-  "baseCommitBeforeManifest": "0a5569ddec7071580e1aac3c55b8fef051bd0b4e",
+  "baseCommitBeforeManifest": "563c34c5e01eaeae08ff93c31bc7f05c59eaa094",
   "cdnBasePinned": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@{commit_sha}/{path}",
   "cdnBaseMain": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/{path}",
   "rawBaseMain": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/{path}",
   "counts": {
-    "totalRemoteBlobsExcludingManifest": 967,
-    "dataInventoryItems": 173,
-    "dataJsonFiles": 167,
+    "totalRemoteBlobsExcludingManifest": 969,
+    "dataInventoryItems": 174,
+    "dataJsonFiles": 168,
     "dataOtherFiles": 6,
-    "assetInventoryItems": 793,
-    "assetMediaFiles": 786,
+    "assetInventoryItems": 794,
+    "assetMediaFiles": 787,
     "assetOtherFiles": 7,
     "note": "dataJsonFiles/assetMediaFiles는 실제 파일 수(JSON/WebP)이고, *InventoryItems는 README.md·.gitkeep을 포함한 인벤토리 항목 수다. dataInventory/assetInventorySummary는 data/manifest.json 자신을 제외한다."
   },
@@ -333,8 +333,8 @@
     },
     {
       "path": "data/dpick-issues-20261226.json",
-      "sizeBytes": 52636,
-      "gitBlobSha": "ad6ca11dad4b7ea2f4651110dd5f4cd4054f126a",
+      "sizeBytes": 69699,
+      "gitBlobSha": "9879ccf2e7188b101d327c2e6f1d3c1b1346a13a",
       "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/dpick-issues-20261226.json"
     },
     {
@@ -546,6 +546,12 @@
       "sizeBytes": 47769,
       "gitBlobSha": "aad4d1045cd13a239d241c512bd071fb3fc59f39",
       "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/hidden-scene1-12-qc-20261225.json"
+    },
+    {
+      "path": "data/hidden-scene1-merged-fix.json",
+      "sizeBytes": 5746,
+      "gitBlobSha": "8cd1cf1cd62a839d742da0bfae089cb0fe043505",
+      "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/hidden-scene1-merged-fix.json"
     },
     {
       "path": "data/hidden-scene2-duck-fix.json",
@@ -1059,8 +1065,8 @@
     }
   ],
   "assetInventorySummary": {
-    "totalCount": 793,
-    "totalBytes": 121531780,
+    "totalCount": 794,
+    "totalBytes": 123492214,
     "paths": [
       "assets/2026-12-21/adpick2-01-1.webp",
       "assets/2026-12-21/adpick2-01-2.webp",
@@ -1185,6 +1191,7 @@
       "assets/2026-12-25/hidden-qc-20261225/scene7_hidden.webp",
       "assets/2026-12-25/hidden-qc-20261225/scene8_hidden.webp",
       "assets/2026-12-25/hidden-qc-20261225/scene9_hidden.webp",
+      "assets/2026-12-25/hidden-scene1-merged-fix.webp",
       "assets/2026-12-25/hidden-scene2-duck-fix.webp",
       "assets/2026-12-25/hidden-scene3-yarn-fix.webp",
       "assets/2026-12-25/pickle-promo-guide-agent-01.webp",
