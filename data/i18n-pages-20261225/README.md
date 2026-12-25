@@ -60,4 +60,10 @@ python3 check_untranslated.py --packs live/i18n --patches patches/by_pack --cata
 검증 커밋·jsDelivr URL은 이 파일 하단 "게시 검증" 문단 참고.
 
 ## 게시 검증
-(게시 후 갱신)
+- 저장소: `modu-kr/dpick-assets` · 경로 `data/i18n-pages-20261225/` (신규 경로, 기존 파일·`manifest.json` 무변경)
+- 패키지 게시 커밋(검증 기준): `50620943c7683bb9e091bec2f64ab39c08647511` (56개 파일)
+- jsDelivr 커밋 고정 URL HTTP 200 + SHA-256 일치 확인:
+  - `https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@50620943c7683bb9e091bec2f64ab39c08647511/data/i18n-pages-20261225/README.md`
+  - `.../MAPPING_TABLE.md`, `.../check_untranslated.py`, `.../patches/stats.json`, `.../patches/templates/rules.json`,
+    `.../patches/en.patch.json`, `.../patches/zh.patch.json`, `.../patches/by_pack/zh.articles.patch.json`, `.../patches/by_pack/en.ui.patch.json`
+- 이 README 갱신 커밋은 패키지 커밋의 자식이며, 파일 내용은 동일하다(README만 변경).
