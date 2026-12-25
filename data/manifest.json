@@ -1,20 +1,20 @@
 {
   "schema": "dpick-assets-manifest/v1",
-  "version": "2026-12-27.35",
-  "generatedAtKst": "2026-12-25 09:09 KST",
+  "version": "2026-12-27.36",
+  "generatedAtKst": "2026-12-25 12:51 KST",
   "repository": "modu-kr/dpick-assets",
   "branch": "main",
-  "baseCommitBeforeManifest": "0bb6eccf310c2d9a2c4dd8bf65da14695766e68e",
+  "baseCommitBeforeManifest": "1f5c707718d118d5d52c204622d860a0e44c9725",
   "cdnBasePinned": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@{commit_sha}/{path}",
   "cdnBaseMain": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/{path}",
   "rawBaseMain": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/{path}",
   "counts": {
-    "totalRemoteBlobsExcludingManifest": 875,
-    "dataInventoryItems": 107,
-    "dataJsonFiles": 106,
+    "totalRemoteBlobsExcludingManifest": 878,
+    "dataInventoryItems": 108,
+    "dataJsonFiles": 107,
     "dataOtherFiles": 1,
-    "assetInventoryItems": 767,
-    "assetMediaFiles": 760,
+    "assetInventoryItems": 769,
+    "assetMediaFiles": 762,
     "assetOtherFiles": 7,
     "note": "dataJsonFiles/assetMediaFiles는 실제 파일 수(JSON/WebP)이고, *InventoryItems는 README.md·.gitkeep을 포함한 인벤토리 항목 수다. dataInventory/assetInventorySummary는 data/manifest.json 자신을 제외한다."
   },
@@ -350,6 +350,12 @@
       "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/dpick-legal-pages-th-en-20261221.json"
     },
     {
+      "path": "data/dpick-living-tip-20261225.json",
+      "sizeBytes": 58020,
+      "gitBlobSha": "0535bc2cdf96989f651ee7a4638701ebaf5a32de",
+      "rawUrl": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/dpick-living-tip-20261225.json"
+    },
+    {
       "path": "data/dpick-lunch-20261221.json",
       "sizeBytes": 54068,
       "gitBlobSha": "15ca19a8f367bf3ea1badaa7f3d25729f82be869",
@@ -663,8 +669,8 @@
     }
   ],
   "assetInventorySummary": {
-    "totalCount": 767,
-    "totalBytes": 114369026,
+    "totalCount": 769,
+    "totalBytes": 114629952,
     "paths": [
       "assets/2026-12-21/adpick2-01-1.webp",
       "assets/2026-12-21/adpick2-01-2.webp",
@@ -777,6 +783,8 @@
       "assets/2026-12-24/lunch-tip-2.webp",
       "assets/2026-12-24/recommend-mat-1.webp",
       "assets/2026-12-24/recommend-mat-2.webp",
+      "assets/2026-12-25/winter-car-tip-1.webp",
+      "assets/2026-12-25/winter-car-tip-2.webp",
       "assets/2027-01-05/dpick-gov-20270105-12a.webp",
       "assets/2027-01-05/dpick-gov-20270105-12b.webp",
       "assets/2027-01-06/dpick-gov-20270106-13a.webp",
