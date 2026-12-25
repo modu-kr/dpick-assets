@@ -1,0 +1,164 @@
+{
+ "meta": {
+  "title": "숨은그림찾기(nukki) scene1(2탄, 비 오는 날 레코드 숍) 라바램프 + 고무오리 통합본 (2026-12-25)",
+  "version": "2026-12-25.1",
+  "createdAt": "2026-12-25",
+  "reason": "14c48b20 전체 QC 본(scene1_hidden.webp)은 5개 타깃 전부 배경 일체형이지만 scene1-5 노란 고무오리가 창가 화분 옆(0.368, 0.631)에 있고, d2cc650d 긴급 수정본은 고무오리를 왼쪽 아래 마룻바닥(0.2756, 0.8574)으로 옮겼으나 라이브 a57 베이스여서 scene1-1 호박빛 라바램프가 상단 선반(덩굴잎 뒤, 0.838, 0.2093)으로 돌아가 있음. 두 수정본을 통합.",
+  "method": "14c48b20 QC scene1_hidden.webp을 베이스로, (1) 창가 화분 옆 구 고무오리 영역을 클린 scene1_base.webp 패치(페더 마스크)로 제거·복원, (2) d2cc650d의 왼쪽 아래 마룻바닥 노란 고무오리 영역을 페더 마스크로 합성(배경 일체형 AI 편집 원본 그대로). 그 외 영역은 14c48b20과 동일(나머지 4개 타깃 변경 0px).",
+  "coordinateSystem": {
+   "x": "0~1 (image width 1248)",
+   "y": "0~1 (image height 1872)",
+   "r": "ringPx / 1248"
+  },
+  "assetsBase": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/",
+  "baseCommit": "14c48b20668a80d77662352b2104a40c9b3af899",
+  "duckSourceCommit": "d2cc650d37001450cc15e8fe2eaf32c35dd67423",
+  "note": "전용 패치 파일만 푸시(manifest.json 미변경). 적용 시 assets/playground/img/nukki/scene1_hidden.webp 교체 + nukki_manifest.json의 nukki-01 targets 5개 좌표·note를 이 파일의 scene.targets로 교체."
+ },
+ "scene": {
+  "sceneId": "nukki-01",
+  "num": 1,
+  "title": "비 오는 날 레코드 숍",
+  "theme": "rainy evening retro vinyl record shop",
+  "imageFileToReplace": "assets/playground/img/nukki/scene1_hidden.webp",
+  "imageAsset": "assets/2026-12-25/hidden-scene1-merged-fix.webp",
+  "imageAssetJsDelivr": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/2026-12-25/hidden-scene1-merged-fix.webp",
+  "width": 1248,
+  "height": 1872,
+  "difficultyTier": "intro",
+  "tierNote": "1~5탄 입문 — 배경 대비가 적당히 살아 있어 초반 성취감을 주는 구성",
+  "targets": [
+   {
+    "key": "scene1-1",
+    "name": "호박빛 라바램프",
+    "short": "라바램프",
+    "spriteWebp": "nukki/sprites/scene1_t1.webp",
+    "x": 0.924,
+    "y": 0.599,
+    "r": 0.05769,
+    "ringPx": 72,
+    "difficulty": "쉬움",
+    "note": "카운터 오른쪽 끝 머그컵 옆에 선 호박빛 라바램프"
+   },
+   {
+    "key": "scene1-2",
+    "name": "은빛 하모니카",
+    "short": "하모니카",
+    "spriteWebp": "nukki/sprites/scene1_t2.webp",
+    "x": 0.834,
+    "y": 0.644,
+    "r": 0.04487,
+    "ringPx": 56,
+    "difficulty": "쉬움",
+    "note": "카운터 턴테이블 앞 가장자리에 놓인 은빛 하모니카"
+   },
+   {
+    "key": "scene1-3",
+    "name": "민트빛 레트로 헤드폰",
+    "short": "헤드폰",
+    "spriteWebp": "nukki/sprites/scene1_t3.webp",
+    "x": 0.946,
+    "y": 0.791,
+    "r": 0.04487,
+    "ringPx": 56,
+    "difficulty": "쉬움",
+    "note": "오른쪽 아래 스피커 위에 올려둔 민트 헤드폰"
+   },
+   {
+    "key": "scene1-4",
+    "name": "빨간 카세트테이프",
+    "short": "카세트",
+    "spriteWebp": "nukki/sprites/scene1_t4.webp",
+    "x": 0.124,
+    "y": 0.842,
+    "r": 0.04487,
+    "ringPx": 56,
+    "difficulty": "쉬움",
+    "note": "왼쪽 아래 레코드 상자에 꽂혀 있는 빨간 카세트"
+   },
+   {
+    "key": "scene1-5",
+    "name": "노란 고무오리",
+    "short": "고무오리",
+    "spriteWebp": "nukki/sprites/scene1_t5.webp",
+    "x": 0.2756,
+    "y": 0.8574,
+    "r": 0.05609,
+    "ringPx": 70,
+    "difficulty": "쉬움",
+    "note": "자연 안착 — 왼쪽 아래 레코드 상자 바로 오른쪽 마룻바닥(러그 가장자리 옆)에 놓인 노란 고무오리. 잎사귀 등 전경 가림 없이 형태 100% 선명, 100% 불투명, 접촉 그림자 적용.",
+    "prevQc": {
+     "x": 0.368,
+     "y": 0.631,
+     "r": 0.04487,
+     "ringPx": 56,
+     "note": "창가 벤치 고양이 방석 오른쪽의 노란 고무오리",
+     "status": "removed (창가 화분 옆 구 위치 — scene1_base.webp 패치로 복원)"
+    }
+   }
+  ]
+ },
+ "changes": {
+  "removed": {
+   "key": "scene1-5 (구 위치)",
+   "x": 0.368,
+   "y": 0.631,
+   "r": 0.04487,
+   "ringPx": 56,
+   "pixelCenter": {
+    "x": 459,
+    "y": 1181
+   },
+   "note": "창가 벤치 고양이 방석 오른쪽, 화분 옆 고무오리 제거 — 클린 scene1_base.webp 패치(페더 마스크)로 화분 받침·벤치 복원",
+   "changedRegionFull": [
+    407,
+    1127,
+    512,
+    1233
+   ]
+  },
+  "added": {
+   "key": "scene1-5",
+   "x": 0.2756,
+   "y": 0.8574,
+   "r": 0.05609,
+   "ringPx": 70,
+   "pixelCenter": {
+    "x": 344,
+    "y": 1605
+   },
+   "targetBBoxPx": {
+    "x0": 295,
+    "y0": 1553,
+    "x1": 394,
+    "y1": 1657
+   },
+   "note": "d2cc650d 왼쪽 아래 마룻바닥 고무오리 — 100% 불투명, 접지 그림자, 전경 가림 없음",
+   "changedRegionFull": [
+    263,
+    1525,
+    429,
+    1694
+   ]
+  }
+ },
+ "qc": {
+  "base": "14c48b20 assets/2026-12-25/hidden-qc-20261225/scene1_hidden.webp",
+  "oldDuckRemoved": true,
+  "newDuckOpaque": true,
+  "newDuckContactShadow": true,
+  "newDuckOcclusionPct": 0,
+  "otherTargetsPixelIdenticalToQc": true,
+  "otherTargets": [
+   "scene1-1 호박빛 라바램프 0.924,0.599",
+   "scene1-2 은빛 하모니카 0.834,0.644",
+   "scene1-3 민트빛 헤드폰 0.946,0.791",
+   "scene1-4 빨간 카세트 0.124,0.842"
+  ],
+  "beforeAfter": "tmpwork/hidden-scene1-merged/before_after_scene1_merged.jpg",
+  "size": {
+   "width": 1248,
+   "height": 1872
+  }
+ }
+}
