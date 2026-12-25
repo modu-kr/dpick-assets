@@ -1,0 +1,137 @@
+{
+ "meta": {
+  "title": "숨은그림찾기(nukki) 노란 고무오리·분홍 털실 뭉치 긴급 재배치 패치 (2026-12-25)",
+  "version": "2026-12-25.1",
+  "createdAt": "2026-12-25",
+  "reason": "chris 님 지적: 2탄(비 오는 날 레코드 숍) 노란 고무오리가 창가 화분 잎사귀 뒤 반투명·흐릿하게 가려지고, 3탄(고양이 카페) 분홍 털실 뭉치가 주전자 손잡이 뒤 반투명·공중부양(접지 그림자 없음). 배경 일체형(images --edit AI 편집)으로 재제작.",
+  "method": "AI image edit (background-integrated ink line + watercolor), 100% opaque, no foreground occlusion, soft contact shadow, 1:1 zoom QC.",
+  "coordinateSystem": {
+   "x": "0~1 (image width 1248)",
+   "y": "0~1 (image height 1872)",
+   "r": "ringPx / 1248"
+  },
+  "assetsBase": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/",
+  "note": "전용 패치 파일만 푸시(manifest.json 미변경). 적용 시 nukki_manifest.json의 해당 target 좌표·note 교체 + 이미지 파일 교체."
+ },
+ "patches": [
+  {
+   "stage": 2,
+   "sceneId": "nukki-01",
+   "sceneNum": 1,
+   "sceneTitle": "비 오는 날 레코드 숍",
+   "targetKey": "scene1-5",
+   "name": "노란 고무오리",
+   "short": "고무오리",
+   "imageFileToReplace": "assets/playground/img/nukki/scene1_hidden.webp",
+   "patchedImage": "assets/2026-12-25/hidden-scene2-duck-fix.webp",
+   "patchedImageJsDelivr": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/2026-12-25/hidden-scene2-duck-fix.webp",
+   "width": 1248,
+   "height": 1872,
+   "old": {
+    "x": 0.1,
+    "y": 0.66,
+    "r": 0.04968,
+    "ringPx": 62
+   },
+   "new": {
+    "x": 0.2756,
+    "y": 0.8574,
+    "r": 0.05609,
+    "ringPx": 70
+   },
+   "newPixelCenter": {
+    "x": 344,
+    "y": 1605
+   },
+   "targetBBoxPx": {
+    "x0": 295,
+    "y0": 1553,
+    "x1": 394,
+    "y1": 1657
+   },
+   "newNote": "자연 안착 — 왼쪽 아래 레코드 상자 바로 오른쪽 마룻바닥(러그 가장자리 옆)에 놓인 노란 고무오리. 잎사귀 등 전경 가림 없이 형태 100% 선명, 100% 불투명, 접촉 그림자 적용.",
+   "oldSpotCleaned": "창가 화분 담쟁이잎 뒤 반투명 고무오리 제거(배경 복원 완료)",
+   "qc": {
+    "opaque": true,
+    "occlusionPct": 0,
+    "contactShadow": true,
+    "sameArtStyle": true,
+    "changedRegionFull": [
+     [
+      45,
+      1139,
+      235,
+      1350
+     ],
+     [
+      255,
+      1505,
+      445,
+      1705
+     ]
+    ]
+   },
+   "beforeAfter": "tmpwork/hidden-scene2-duck/before_after_scene2_duck.jpg"
+  },
+  {
+   "stage": 3,
+   "sceneId": "nukki-07",
+   "sceneNum": 7,
+   "sceneTitle": "고양이 카페 창가 테이블과 햇살 캣타워",
+   "targetKey": "scene7-1",
+   "name": "분홍 털실 뭉치",
+   "short": "털실뭉치",
+   "imageFileToReplace": "assets/playground/img/nukki/scene7_hidden.webp",
+   "patchedImage": "assets/2026-12-25/hidden-scene3-yarn-fix.webp",
+   "patchedImageJsDelivr": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/2026-12-25/hidden-scene3-yarn-fix.webp",
+   "width": 1248,
+   "height": 1872,
+   "old": {
+    "x": 0.4984,
+    "y": 0.578,
+    "r": 0.05449,
+    "ringPx": 68
+   },
+   "new": {
+    "x": 0.6426,
+    "y": 0.5166,
+    "r": 0.05449,
+    "ringPx": 68
+   },
+   "newPixelCenter": {
+    "x": 802,
+    "y": 967
+   },
+   "targetBBoxPx": {
+    "x0": 762,
+    "y0": 928,
+    "x1": 868,
+    "y1": 1006
+   },
+   "newNote": "자연 안착 — 캣타워 가운데 나무 선반 왼쪽 끝(고양이 집 입구 왼쪽, 매달린 방울 장난감 아래)에 놓인 분홍 털실 뭉치. 실밥 꼬리가 오른쪽으로 살짝 풀려 있고 선반 위 접촉 그림자 적용, 가림 없음.",
+   "oldSpotCleaned": "주전자 손잡이 뒤 반투명·공중부양 털실뭉치 제거(배경 복원 완료)",
+   "confusionCleanup": "바닥 바구니 안 다른 털실 뭉치 7개 → 무늬 없는 접은 니트 담요·목도리 롤로 교체(털실 혼동 요소 제거). 털실 뭉치 정답은 장면에 1개만 존재.",
+   "qc": {
+    "opaque": true,
+    "occlusionPct": 0,
+    "contactShadow": true,
+    "sameArtStyle": true,
+    "changedRegionFull": [
+     [
+      558,
+      880,
+      979,
+      1120
+     ],
+     [
+      560,
+      1380,
+      960,
+      1759
+     ]
+    ]
+   },
+   "beforeAfter": "tmpwork/hidden-scene2-duck/before_after_scene3_yarn.jpg"
+  }
+ ]
+}
