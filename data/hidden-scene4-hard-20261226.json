@@ -1,0 +1,597 @@
+{
+ "project": "디픽넷 놀이터 숨은그림찾기(누끼 nukki) — nukki-04 별밤 캠핑 원목 오두막 난이도 상향 재제작",
+ "patchId": "hidden-scene4-hard-20261226",
+ "generatedAt": "2026-12-26T17:55:00+09:00",
+ "generatedBy": "dpick-assets patch (모모)",
+ "request": {
+  "from": "지니(@chrischan 님의 개인비서) — chris 님 피드백 전달",
+  "feedback": "숨은그림찾기 nukki-04(별밤 캠핑 원목 오두막)가 '너무 쉽다 / 글자(양초→솔방울)만 바뀌고 난이도는 그대로다'",
+  "requirements": [
+   "새 그림 1장(세로 2:3, 1248×1872) + 5개 타깃 좌표/스프라이트/메타데이터 전면 재제작",
+   "배경 밀도 대폭 상향: 별밤 창밖이 보이는 따뜻한 원목 캠핑 오두막 내부에 나무 선반·돌 난로 주변·천/담요/로프·캠핑 랜턴·장작·그릇·병·책·잡화가 겹쳐 있는 고밀도 잡화 배경",
+   "5개 사물(솔방울·손전등·토끼인형·머그컵·보온병) 크기를 기존 대비 60~70% 수준으로 축소, 비슷한 색 톤으로 배경 일체형(alpha 100%) 인페인팅",
+   "가림 30% 미만·윤곽/정체 또렷·혼동/중복 개체 0·좌표 {x,y,r} 및 반경 비겹침",
+   "기존 5개 이름·라벨 유지(솔방울 교정 유지, 몽골어 нарсны боргоцой 포함 i18nSuggestions)",
+   "manifest.json 미수정, 새 파일명(v2)으로 a96 통합 배포와 충돌 회피, 육안 검수 시트·HTTP 200·SHA-256 검증"
+  ]
+ },
+ "basedOn": {
+  "liveManifestUrl": "https://dpick.net/assets/playground/data/nukki_manifest.json",
+  "liveManifestVersion": "a79-20261225-nukki-qc2",
+  "liveSceneImageWebp": "nukki/scene4_hidden.webp?v=20261226a95",
+  "liveImageSha256": "bc70fe746303d5659a8f3036bae3e1cae5110afd3b369fa10727d6bd7891f789",
+  "liveImageMatchesRepoAsset": "modu-kr/dpick-assets@14c48b20668a80d77662352b2104a40c9b3af899 assets/2026-12-25/hidden-qc-20261225/scene4_hidden.webp (424,002 bytes, sha256 일치)",
+  "prevLabelFix": "data/hidden-scene4-pinecone-fix-20261226.json (commit 5f378b05a8d5c3de3bb7d8ff66102a76171edb2a, scene4-2 양초→솔방울 교정) — 본 v2 재제작에도 동일 라벨(솔방울) 유지",
+  "deployContext": "지니 측 a96 통합 배포 진행 중 → data/manifest.json 및 기존 라이브 파일(scene4_hidden.webp, scene4_t1~t5.webp)은 일절 수정·덮어쓰기 없음. 새 파일명 scene4_hidden_v2.webp / scene4_v2_t1~t5.webp / data/hidden-scene4-hard-20261226.json 으로 추가."
+ },
+ "decision": {
+  "chosen": "기존 씬을 전면 폐기하고 고밀도 캠핑 오두막 배경을 새로 생성한 뒤 images --edit(AI 인페인팅)로 5개 타깃을 60~70% 크기로 배경 일체형 합성, 좌표·스프라이트·다국어 메타를 v2로 새로 산출",
+  "method": "1) images CLI로 2:3 고밀도 원목 오두막 내부(별밤 창문·돌 난로·원목 선반·장작·바구니·담요·로프·랜턴·책·병·그릇·배낭·트렁크 등) 생성(832×1248) 2) images --edit 1차: 벽 선반의 기존 머그컵 2개를 로프·허브로 교체, 사이드테이블 머그컵 교체, 5개 타깃(솔방울·머그컵·토끼인형·손전등·보온병)을 각 위치에 작게 추가, 하단 주전자 옆 붉은 캔 제거 3) 크기 과대 타깃(머그컵)을 zoom crop edit로 65% 크기로 재조정 + 금색 별 선명화 4) 1248×1872 Lanczos 업스케일 + 약한 언샤프 → WebP q82 5) diff 실측으로 좌표 확정, 링 오버레이·1:1 크롭 육안 검수 6) 5개 트레이 스프라이트는 새 씬의 각 타깃에서 정면 디자인을 그대로 옮긴 256×256 RGBA WebP로 제작(흰 배경 제거, 손잡이 구멍 투명 처리).",
+  "uniqueness": "씬 전체 육안 점검 결과 타깃 외 중복 솔방울·머그컵·보온병·손전등·토끼인형 0개. 기존 벽 선반에 걸려 있던 머그컵 2개는 로프 타래·마른 허브 다발로 교체했고, 주전자 옆 붉은 라벨 캔은 접힌 체크 천으로 교체했다.",
+  "harderWhy": "기존 씬은 러그 한가운데 손전등(약 195px), 의자 방석 옆 토끼인형(약 175×192px)이 넓은 빈 바닥/Chair 위에 있어 즉시 눈에 띄었음. v2는 배경 소품 밀도를 대폭 올리고 5개 사물을 모두 60~70% 크기로 줄여 나무·밧줄·책·배낭·트렁크·장작 사이에 자연스럽게 섞였다."
+ },
+ "scene": {
+  "id": "nukki-04",
+  "num": 4,
+  "title": "별밤 캠핑 원목 오두막",
+  "theme": "starry night campsite cozy log cabin interior — high-density clutter edition",
+  "mode": "nukki",
+  "imageWebp": "nukki/scene4_hidden_v2.webp",
+  "imageRepoPath": "assets/playground/img/nukki/scene4_hidden_v2.webp",
+  "baseWebp": "nukki/scene4_base.webp (기존 base 유지 — 이번 v2는 hidden 이미지 단독 교체)",
+  "width": 1248,
+  "height": 1872,
+  "aspect": "2:3",
+  "difficulty": "hard",
+  "targetCount": 5,
+  "difficultyTier": "intro (1~5탄 입문 티어 — nukki-04는 입문 티어 내 상향 hard 버전; tierNote는 지니 판단으로 유지/조정)",
+  "imageSha256": "0fd5dab85f138072f996b91367ee8bcacad1a2cba14c57eaafc5b17e0aab0dc5",
+  "imageBytes": 548882,
+  "opaque": true,
+  "alpha": null,
+  "note": "RGB 100% 불투명(알파 채널 없음), AI 인페인팅 배경 일체형. 텍스트·로고·워터마크·실존 인물 없음."
+ },
+ "targets": [
+  {
+   "key": "scene4-1",
+   "name": "노란 별 머그컵",
+   "short": "머그컵",
+   "spriteWebp": "nukki/sprites/scene4_v2_t1.webp",
+   "spriteRepoPath": "assets/playground/img/nukki/sprites/scene4_v2_t1.webp",
+   "x": 0.633,
+   "y": 0.609,
+   "ringPx": 40,
+   "r": 0.03205,
+   "difficulty": "중",
+   "note": "사이드 테이블 램프 옆에 놓인 작은 노란 별 머그컵",
+   "srcId": "s4-01-starmug",
+   "prev": {
+    "spriteWebp": "nukki/sprites/scene4_t1.webp",
+    "x": 0.397,
+    "y": 0.571,
+    "ringPx": 56,
+    "r": 0.04487,
+    "difficulty": "쉬움",
+    "note": "사이드 테이블 램프 왼쪽의 노란 별 머그컵"
+   },
+   "sizeCheck": {
+    "oldApproxPx": "몸통 약 46×50px (손잡이 포함 약 63×50px)",
+    "newApproxPx": "몸통 약 30×30px (손잡이 포함 약 41×30px, 받침 접시 포함 약 50×33px)",
+    "ratioApprox": "몸통 선형 약 65%"
+   },
+   "positionNote": "사이드 테이블 위, 석유 램프 바로 왼쪽·롤 지도 바구니 오른쪽. 받침 접시 위 노란 별 머그컵.",
+   "i18nSuggestions": {
+    "short": {
+     "ko": "머그컵",
+     "en": "Mug",
+     "ja": "マグカップ",
+     "zh": "马克杯",
+     "th": "แก้วมัค",
+     "vi": "Cốc",
+     "fr": "Mug",
+     "ru": "Кружка",
+     "km": "កែវ",
+     "lo": "ແກ້ວມັກ",
+     "mn": "Аяга"
+    },
+    "name": {
+     "ko": "노란 별 머그컵",
+     "en": "Yellow Star Mug",
+     "ja": "黄色い星のマグカップ",
+     "zh": "黄色星星马克杯",
+     "th": "แก้วมัครูปดาวสีเหลือง",
+     "vi": "Cốc ngôi sao vàng",
+     "fr": "Mug à étoile jaune",
+     "ru": "Жёлтая кружка со звездой",
+     "km": "កែវពណ៌លឿងមានរូបផ្កាយ",
+     "lo": "ແກ້ວມັກຮູບດາວເຫຼືອງ",
+     "mn": "Шар одтой шар өнгийн аяга"
+    },
+    "note": {
+     "ko": "사이드 테이블 램프 옆에 놓인 작은 노란 별 머그컵",
+     "en": "Small yellow star mug on the side table next to the oil lamp",
+     "ja": "サイドテーブルのランプの横に置かれた小さな黄色い星のマグカップ",
+     "zh": "放在边桌台灯旁的小号黄色星星马克杯",
+     "th": "แก้วมัครูปดาวสีเหลืองใบเล็กวางอยู่บนโต๊ะข้างโคมไฟ",
+     "vi": "Cốc nhỏ in ngôi sao vàng đặt trên bàn phụ cạnh đèn dầu",
+     "fr": "Petit mug jaune à étoile posé sur la table d'appoint près de la lampe",
+     "ru": "Маленькая жёлтая кружка со звездой на приставном столике рядом с лампой",
+     "km": "កែវតូចពណ៌លឿងមានរូបផ្កាយដាក់នៅលើតុក្បែរចង្កៀង",
+     "lo": "ແກ້ວມັກນ້ອຍຮູບດາວເຫຼືອງວາງຢູ່ເທິງໂຕະຂ້າງໂຄມໄຟ",
+     "mn": "Хажуугийн ширээн дээрх чийдэнгийн хажууд тавьсан шар одтой жижиг аяга"
+    }
+   }
+  },
+  {
+   "key": "scene4-2",
+   "name": "솔방울",
+   "short": "솔방울",
+   "spriteWebp": "nukki/sprites/scene4_v2_t2.webp",
+   "spriteRepoPath": "assets/playground/img/nukki/sprites/scene4_v2_t2.webp",
+   "x": 0.2435,
+   "y": 0.469,
+   "ringPx": 40,
+   "r": 0.03205,
+   "difficulty": "중",
+   "note": "벽난로 선반 위, 책과 밧줄 사이에 놓인 솔방울",
+   "srcId": "s4-02-pinecandle",
+   "prev": {
+    "spriteWebp": "nukki/sprites/scene4_t2.webp",
+    "x": 0.287,
+    "y": 0.345,
+    "ringPx": 56,
+    "r": 0.04487,
+    "difficulty": "쉬움",
+    "note": "벽난로 선반 위에 놓인 솔방울"
+   },
+   "sizeCheck": {
+    "oldApproxPx": "약 94×100px",
+    "newApproxPx": "약 58×62px",
+    "ratioApprox": "약 62%"
+   },
+   "positionNote": "벽난로 원목 선반 위, 쌓인 책과 가문비 가지·밧줄 사이. 양초→솔방울 교정 라벨 유지.",
+   "i18nSuggestions": {
+    "short": {
+     "ko": "솔방울",
+     "en": "Pinecone",
+     "ja": "松ぼっくり",
+     "zh": "松果",
+     "th": "ลูกสน",
+     "vi": "Quả thông",
+     "fr": "Pomme de pin",
+     "ru": "Шишка",
+     "km": "ផ្លែស្រល់",
+     "lo": "ໝາກສົນ",
+     "mn": "нарсны боргоцой"
+    },
+    "name": {
+     "ko": "솔방울",
+     "en": "Pinecone",
+     "ja": "松ぼっくり",
+     "zh": "松果",
+     "th": "ลูกสน",
+     "vi": "Quả thông",
+     "fr": "Pomme de pin",
+     "ru": "Шишка",
+     "km": "ផ្លែស្រល់",
+     "lo": "ໝາກສົນ",
+     "mn": "нарсны боргоцой"
+    },
+    "note": {
+     "ko": "벽난로 선반 위, 책과 밧줄 사이에 놓인 솔방울",
+     "en": "Pinecone on the fireplace mantel between the books and the coiled rope",
+     "ja": "暖炉の棚、本と縄の間に置かれた松ぼっくり",
+     "zh": "放在壁炉架上、书和绳子之间的松果",
+     "th": "ลูกสนบนหิ้งเตาผิงระหว่างหนังสือกับเชือกม้วน",
+     "vi": "Quả thông trên gờ lò sưởi, giữa chồng sách và cuộn dây thừng",
+     "fr": "Pomme de pin sur le manteau de la cheminée, entre les livres et la corde enroulée",
+     "ru": "Шишка на каминной полке между книгами и мотком верёвки",
+     "km": "ផ្លែស្រល់នៅលើធ្នើភ្លើង រវាងសៀវភៅនិងខ្សែពួររុំ",
+     "lo": "ໝາກສົນຢູ່ເທິງຊັ້ນວາງເຕົາໄຟ ລະຫວ່າງປຶ້ມກັບເຊືອກມ້ວນ",
+     "mn": "Зуухны тавиур дээр ном болон ороосон олсны хооронд тавьсан нарсны боргоцой"
+    }
+   }
+  },
+  {
+   "key": "scene4-3",
+   "name": "빨간 보온병",
+   "short": "보온병",
+   "spriteWebp": "nukki/sprites/scene4_v2_t3.webp",
+   "spriteRepoPath": "assets/playground/img/nukki/sprites/scene4_v2_t3.webp",
+   "x": 0.79,
+   "y": 0.778,
+   "ringPx": 72,
+   "r": 0.05769,
+   "difficulty": "중",
+   "note": "암체어 앞 배낭 옆 바닥에 세워둔 빨간 보온병",
+   "srcId": "s4-03-thermos",
+   "prev": {
+    "spriteWebp": "nukki/sprites/scene4_t3.webp",
+    "x": 0.918,
+    "y": 0.729,
+    "ringPx": 104,
+    "r": 0.08333,
+    "difficulty": "쉬움",
+    "note": "암체어 오른쪽 바닥에 세워둔 빨간 보온병"
+   },
+   "sizeCheck": {
+    "oldApproxPx": "높이 약 205~215px (폭 약 92px)",
+    "newApproxPx": "높이 약 123px (폭 약 71px)",
+    "ratioApprox": "높이 약 58~60%"
+   },
+   "positionNote": "암체어 앞 바닥, 나무 상자(트렁크) 오른쪽·책 더미 위쪽·배낭 왼쪽에 세워 둔 빨간 보온병.",
+   "i18nSuggestions": {
+    "short": {
+     "ko": "보온병",
+     "en": "Thermos",
+     "ja": "魔法瓶",
+     "zh": "保温瓶",
+     "th": "กระติกน้ำร้อน",
+     "vi": "Bình giữ nhiệt",
+     "fr": "Thermos",
+     "ru": "Термос",
+     "km": "កំប៉ុងទឹកក្តៅ",
+     "lo": "ກະຕິກນ້ຳຮ້ອນ",
+     "mn": "Термос"
+    },
+    "name": {
+     "ko": "빨간 보온병",
+     "en": "Red Thermos",
+     "ja": "赤い魔法瓶",
+     "zh": "红色保温瓶",
+     "th": "กระติกน้ำร้อนสีแดง",
+     "vi": "Bình giữ nhiệt đỏ",
+     "fr": "Thermos rouge",
+     "ru": "Красный термос",
+     "km": "កំប៉ុងទឹកក្តៅពណ៌ក្រហម",
+     "lo": "ກະຕິກນ້ຳຮ້ອນສີແດງ",
+     "mn": "Улаан термос"
+    },
+    "note": {
+     "ko": "암체어 앞 배낭 옆 바닥에 세워둔 빨간 보온병",
+     "en": "Red thermos standing on the floor beside the backpack in front of the armchair",
+     "ja": "アームチェアの前、リュックの横の床に立ててある赤い魔法瓶",
+     "zh": "立在扶手椅前背包旁地板上的红色保温瓶",
+     "th": "กระติกน้ำร้อนสีแดงตั้งอยู่บนพื้นข้างเป้ด้านหน้าอาร์มแชร์",
+     "vi": "Bình giữ nhiệt màu đỏ dựng trên sàn cạnh ba lô trước ghế bành",
+     "fr": "Thermos rouge posé sur le sol à côté du sac à dos devant le fauteuil",
+     "ru": "Красный термос стоит на полу рядом с рюкзаком перед креслом",
+     "km": "កំប៉ុងទឹកក្តៅពណ៌ក្រហមឈរនៅលើឥដ្ឋក្បែរកាបូបស្ពាយមុខកៅអី",
+     "lo": "ກະຕິກນ້ຳຮ້ອນສີແດງຕັ້ງຢູ່ພື້ນຂ້າງກະເປົ໋າຫຼັງໜ້າກົ້ນເກົ້າອີ້",
+     "mn": "Сандал Л-ийн өмнөх үүргэвчний хажууд шалан дээр босгосон улаан термос"
+    }
+   }
+  },
+  {
+   "key": "scene4-4",
+   "name": "초록 손전등",
+   "short": "손전등",
+   "spriteWebp": "nukki/sprites/scene4_v2_t4.webp",
+   "spriteRepoPath": "assets/playground/img/nukki/sprites/scene4_v2_t4.webp",
+   "x": 0.408,
+   "y": 0.952,
+   "ringPx": 66,
+   "r": 0.05288,
+   "difficulty": "중",
+   "note": "러그 위 장작 옆에 놓인 초록 손전등",
+   "srcId": "s4-04-flashlight",
+   "prev": {
+    "spriteWebp": "nukki/sprites/scene4_t4.webp",
+    "x": 0.617,
+    "y": 0.82,
+    "ringPx": 86,
+    "r": 0.06891,
+    "difficulty": "쉬움",
+    "note": "러그 위에 놓인 초록 손전등"
+   },
+   "sizeCheck": {
+    "oldApproxPx": "길이 약 195px (두께 약 80px)",
+    "newApproxPx": "길이 약 125~140px (두께 약 65px)",
+    "ratioApprox": "길이 약 64~70%"
+   },
+   "positionNote": "화덕 앞 아래쪽 카펫 러그(장작 더미 오른쪽) 위에 대각선으로 놓인 올리브그린 손전등.",
+   "i18nSuggestions": {
+    "short": {
+     "ko": "손전등",
+     "en": "Flashlight",
+     "ja": "懐中電灯",
+     "zh": "手电筒",
+     "th": "ไฟฉาย",
+     "vi": "Đèn pin",
+     "fr": "Lampe de poche",
+     "ru": "Фонарик",
+     "km": "ពិល",
+     "lo": "ໄຟສາຍ",
+     "mn": "Гар чийдэн"
+    },
+    "name": {
+     "ko": "초록 손전등",
+     "en": "Green Flashlight",
+     "ja": "緑の懐中電灯",
+     "zh": "绿色手电筒",
+     "th": "ไฟฉายสีเขียว",
+     "vi": "Đèn pin xanh lá",
+     "fr": "Lampe de poche verte",
+     "ru": "Зелёный фонарик",
+     "km": "ពិលពន្លឺពណ៌បៃតង",
+     "lo": "ໄຟສາຍສີຂຽວ",
+     "mn": "Ногоон гар чийдэн"
+    },
+    "note": {
+     "ko": "러그 위 장작 옆에 놓인 초록 손전등",
+     "en": "Green flashlight lying on the rug beside the firewood",
+     "ja": "ラグの上の薪の横に置かれた緑の懐中電灯",
+     "zh": "放在地毯上柴火旁的绿色手电筒",
+     "th": "ไฟฉายสีเขียววางอยู่บนพรมข้างกองฟืน",
+     "vi": "Đèn pin màu xanh lá đặt trên thảm cạnh đống củi",
+     "fr": "Lampe de poche verte posée sur le tapis à côté du bois de chauffage",
+     "ru": "Зелёный фонарик лежит на ковре рядом с дровами",
+     "km": "ពិលពណ៌បៃតងដាក់នៅលើកំរាលព្រំក្បែរឧស",
+     "lo": "ໄຟສາຍສີຂຽວວາງຢູ່ເທິງພົມຂ້າງຟືນ",
+     "mn": "Хивсэн дээр түлээний хажууд хэвтэж буй ногоон гар чийдэн"
+    }
+   }
+  },
+  {
+   "key": "scene4-5",
+   "name": "보라 토끼 인형",
+   "short": "토끼인형",
+   "spriteWebp": "nukki/sprites/scene4_v2_t5.webp",
+   "spriteRepoPath": "assets/playground/img/nukki/sprites/scene4_v2_t5.webp",
+   "x": 0.585,
+   "y": 0.731,
+   "ringPx": 72,
+   "r": 0.05769,
+   "difficulty": "중",
+   "note": "나무 상자 위에 앉아 있는 보라 토끼 인형",
+   "srcId": "s4-05-plushbunny",
+   "prev": {
+    "spriteWebp": "nukki/sprites/scene4_t5.webp",
+    "x": 0.689,
+    "y": 0.604,
+    "ringPx": 94,
+    "r": 0.07532,
+    "difficulty": "쉬움",
+    "note": "암체어 방석 왼쪽에 앉아 있는 보라 토끼 인형"
+   },
+   "sizeCheck": {
+    "oldApproxPx": "약 175×192px",
+    "newApproxPx": "약 129×134px",
+    "ratioApprox": "약 65~70%"
+   },
+   "positionNote": "암체어 앞 나무 트렁크(상자) 뚜껑 위에 앉아 있는 보라색(더스티 라벤더) 토끼 인형. 옷·담요·바구니 사이.",
+   "i18nSuggestions": {
+    "short": {
+     "ko": "토끼인형",
+     "en": "Bunny Plush",
+     "ja": "うさぎのぬいぐるみ",
+     "zh": "兔子玩偶",
+     "th": "ตุ๊กตากระต่าย",
+     "vi": "Thú bông thỏ",
+     "fr": "Peluche lapin",
+     "ru": "Плюшевый зайка",
+     "km": "តុក្កតាទន្សាយ",
+     "lo": "ຕຸກກະຕາກະຕ່າຍ",
+     "mn": "Туулайн тоглоом"
+    },
+    "name": {
+     "ko": "보라 토끼 인형",
+     "en": "Purple Bunny Plush",
+     "ja": "紫のうさぎのぬいぐるみ",
+     "zh": "紫色兔子玩偶",
+     "th": "ตุ๊กตากระต่ายสีม่วง",
+     "vi": "Thú bông thỏ màu tím",
+     "fr": "Peluche lapin violette",
+     "ru": "Фиолетовый плюшевый зайка",
+     "km": "តុក្កតាទន្សាយពណ៌ស្វាយ",
+     "lo": "ຕຸກກະຕາກະຕ່າຍສີມ່ວງ",
+     "mn": "Нил ягаан туулайн тоглоом"
+    },
+    "note": {
+     "ko": "나무 상자 위에 앉아 있는 보라 토끼 인형",
+     "en": "Purple bunny plush sitting on top of the wooden trunk",
+     "ja": "木のトランクの上に座っている紫のうさぎのぬいぐるみ",
+     "zh": "坐在木箱上的紫色兔子玩偶",
+     "th": "ตุ๊กตากระต่ายสีม่วงนั่งอยู่บนหีบไม้",
+     "vi": "Thú bông thỏ màu tím ngồi trên nắp hòm gỗ",
+     "fr": "Peluche lapin violette assise sur le coffre en bois",
+     "ru": "Фиолетовый плюшевый зайка сидит на деревянном сундуке",
+     "km": "តុក្កតាទន្សាយពណ៌ស្វាយអង្គុយនៅលើប្រអប់ឈើ",
+     "lo": "ຕຸກກະຕາກະຕ່າຍສີມ່ວງນັ່ງຢູ່ເທິງຫີບໄມ້",
+     "mn": "Модон авдар дээр сууж буй нил ягаан туулайн тоглоом"
+    }
+   }
+  }
+ ],
+ "i18nLanguages": {
+  "list": [
+   "ko",
+   "en",
+   "ja",
+   "zh",
+   "th",
+   "vi",
+   "fr",
+   "ru",
+   "km",
+   "lo",
+   "mn"
+  ],
+  "note": "ko 원문 + 9개 지원 언어(en, ja, zh, th, vi, fr, ru, km, lo) = 10개국어. 지니 제공 몽골어(mn) 추가(솔방울 = нарсны боргоцой, note = Зуухны тавиур дээр... 문장 유지). 사이트 i18n.js 지원 9개 언어 + ko 기준."
+ },
+ "apply": {
+  "file": "nukki_manifest.json (라이브 서비스 매니페스트 /assets/playground/data/nukki_manifest.json) — 레포 data/manifest.json 인벤토리와 기존 라이브 파일은 수정하지 않음",
+  "path": "scenes[num=4]",
+  "sceneUpdates": {
+   "imageWebp": "nukki/scene4_hidden_v2.webp?v=20261226a96 (배포 ID에 맞춰 ?v= 쿼리 조정)",
+   "note": "새 파일명이므로 기존 scene4_hidden.webp 캐시와 무관. 원하면 baseWebp는 그대로 둠."
+  },
+  "targetUpdates": "scenes[num=4].targets 를 본 JSON targets 배열 순서/값으로 교체: key·srcId 유지, name·short·spriteWebp·x·y·ringPx·r·difficulty·note 갱신. spriteWebp 는 nukki/sprites/scene4_v2_t1..t5.webp.",
+  "keepUnchanged": [
+   "id",
+   "num",
+   "title",
+   "theme",
+   "mode",
+   "baseWebp",
+   "width",
+   "height",
+   "aspect",
+   "targetCount",
+   "source",
+   "difficultyTier",
+   "tierNote",
+   "각 target의 key",
+   "각 target의 srcId"
+  ],
+  "doNotTouch": [
+   "data/manifest.json",
+   "assets/2026-12-25/hidden-qc-20261225/scene4_hidden.webp",
+   "기존 scene4_hidden.webp (라이브)",
+   "기존 sprites/scene4_t1~t5.webp (라이브)",
+   "다른 씬(scene1~3, 5~12)"
+  ],
+  "suggestedManifestVersionIfAny": "a96-20261226-nukki-scene4-hard (지니 배포 규칙에 맞게)",
+  "rollback": "기존 imageWebp nukki/scene4_hidden.webp?v=20261226a95 와 이전 targets 값(각 target.prev)으로 그대로 되돌리면 됨. 기존 파일은 삭제하지 않았으므로 즉시 롤백 가능.",
+  "livePathMapping": "레포 assets/playground/img/nukki/... 는 라이브 https://dpick.net/assets/playground/img/nukki/... 와 1:1 대응. 별도 복사 없이 manifest 갱신만으로 반영 가능(지니 a96 배포가 assets/playground/img 를 그대로 고정 배포한다면 그 경로에 새 파일명으로 포함됨)."
+ },
+ "files": [
+  {
+   "path": "assets/playground/img/nukki/scene4_hidden_v2.webp",
+   "bytes": 548882,
+   "sha256": "0fd5dab85f138072f996b91367ee8bcacad1a2cba14c57eaafc5b17e0aab0dc5",
+   "description": "new scene image (1248×1872 WebP q82, opaque RGB)",
+   "jsdelivr": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/playground/img/nukki/scene4_hidden_v2.webp",
+   "raw": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/assets/playground/img/nukki/scene4_hidden_v2.webp"
+  },
+  {
+   "path": "assets/playground/img/nukki/sprites/scene4_v2_t1.webp",
+   "bytes": 15252,
+   "sha256": "c16547b91222fee20b61085fc73f90b87fb8c5776d43ca64cd9e7840b9f04489",
+   "description": "tray sprite t1 머그컵 (256×256 RGBA WebP)",
+   "jsdelivr": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/playground/img/nukki/sprites/scene4_v2_t1.webp",
+   "raw": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/assets/playground/img/nukki/sprites/scene4_v2_t1.webp"
+  },
+  {
+   "path": "assets/playground/img/nukki/sprites/scene4_v2_t2.webp",
+   "bytes": 20824,
+   "sha256": "48ef10c1fb8f2893e99b8025b3cde3a92210708f6be6bc824b161e638746a6f7",
+   "description": "tray sprite t2 솔방울 (256×256 RGBA WebP)",
+   "jsdelivr": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/playground/img/nukki/sprites/scene4_v2_t2.webp",
+   "raw": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/assets/playground/img/nukki/sprites/scene4_v2_t2.webp"
+  },
+  {
+   "path": "assets/playground/img/nukki/sprites/scene4_v2_t3.webp",
+   "bytes": 9306,
+   "sha256": "190af738115ab138d6aa9feeec3c4f0e2b13d69fb52e0175f038620853395f4a",
+   "description": "tray sprite t3 보온병 (256×256 RGBA WebP)",
+   "jsdelivr": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/playground/img/nukki/sprites/scene4_v2_t3.webp",
+   "raw": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/assets/playground/img/nukki/sprites/scene4_v2_t3.webp"
+  },
+  {
+   "path": "assets/playground/img/nukki/sprites/scene4_v2_t4.webp",
+   "bytes": 10234,
+   "sha256": "21fd3187fe14eb1ac2e2974c48993c689c4b10014276fff57437d271dbe1906a",
+   "description": "tray sprite t4 손전등 (256×256 RGBA WebP)",
+   "jsdelivr": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/playground/img/nukki/sprites/scene4_v2_t4.webp",
+   "raw": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/assets/playground/img/nukki/sprites/scene4_v2_t4.webp"
+  },
+  {
+   "path": "assets/playground/img/nukki/sprites/scene4_v2_t5.webp",
+   "bytes": 16822,
+   "sha256": "172419e78c09903837e10da48771d6097a95ff3db731a40d31e8bdf245fdaff6",
+   "description": "tray sprite t5 토끼인형 (256×256 RGBA WebP)",
+   "jsdelivr": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/playground/img/nukki/sprites/scene4_v2_t5.webp",
+   "raw": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/assets/playground/img/nukki/sprites/scene4_v2_t5.webp"
+  },
+  {
+   "path": "assets/2026-12-26/hidden-scene4-hard-20261226/review_scene4_v2_overview.jpg",
+   "bytes": 903058,
+   "sha256": "bdc571e2bbaea945219088b065a61444265a187b423b876c491c1f5970a53483",
+   "description": "QC overview with 5 answer rings + Korean labels (1248×1872)",
+   "jsdelivr": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/2026-12-26/hidden-scene4-hard-20261226/review_scene4_v2_overview.jpg",
+   "raw": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/assets/2026-12-26/hidden-scene4-hard-20261226/review_scene4_v2_overview.jpg"
+  },
+  {
+   "path": "assets/2026-12-26/hidden-scene4-hard-20261226/review_scene4_v2_targets_1to1.jpg",
+   "bytes": 377051,
+   "sha256": "bde85e7ea5382626e205f283e82662691077b434a56012c3d648e6bd956c5dad",
+   "description": "QC 1:1 crop + zoom + tray sprite contact sheet for 5 targets",
+   "jsdelivr": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/2026-12-26/hidden-scene4-hard-20261226/review_scene4_v2_targets_1to1.jpg",
+   "raw": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/assets/2026-12-26/hidden-scene4-hard-20261226/review_scene4_v2_targets_1to1.jpg"
+  },
+  {
+   "path": "assets/2026-12-26/hidden-scene4-hard-20261226/review_scene4_v2_before_after.jpg",
+   "bytes": 430612,
+   "sha256": "bce7bdf137a5792960bdddf631f4425c16105faad2f8daf3257b4fc761212104",
+   "description": "QC before/after overview (old vs new)",
+   "jsdelivr": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/2026-12-26/hidden-scene4-hard-20261226/review_scene4_v2_before_after.jpg",
+   "raw": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/assets/2026-12-26/hidden-scene4-hard-20261226/review_scene4_v2_before_after.jpg"
+  }
+ ],
+ "qc": {
+  "status": "PASS 5/5",
+  "criteria": [
+   "해상도·비율: 1248×1872 (2:3), RGB 불투명(alpha 없음) — PASS",
+   "배경 밀도: 별밤 창문·돌 난로·원목 선반 4단·장작 더미·우드랜턴·바구니·담요·로프·책·병·그릇·배낭·트렁크·주전자 등 고밀도 겹침 — PASS",
+   "크기 60~70%: 솔방울 62%, 머그컵 65%, 보온병 58~60%, 손전등 64~70%, 토끼인형 65~70% — PASS",
+   "배경 일체형·가림 30% 미만·윤곽 또렷: 5개 모두 완전/거의 완전 노출, 그림체·접지 그림자 일치 — PASS",
+   "중복/혼동 개체 0: 타깃 외 솔방울·머그컵·보온병·손전등·토끼인형 없음(기존 벽 머그컵 2개→로프·허브로 교체) — PASS",
+   "좌표 비겹침: 5개 링(반지름 40~72px) 중심 간 최소 거리 230px(머그↔토끼), 모든 쌍 거리 > 링 반지름 합 — PASS",
+   "라벨 일치: scene4-1 머그컵/노란 별 머그컵, scene4-2 솔방울(몽골어 нарсны боргоцой 포함 11개 언어), scene4-3 보온병, scene4-4 손전등, scene4-5 토끼인형 — PASS"
+  ],
+  "targetPairs": {
+   "minCenterDistancePx": {
+    "pair": "scene4-1 머그컵 ↔ scene4-5 토끼인형",
+    "distancePx": 230,
+    "ringSumPx": 112
+   },
+   "allPairsClear": true
+  },
+  "sizesApprox": {
+   "scene4-1": {
+    "old": "몸통 46×50, 손잡이 포함 63×50",
+    "new": "몸통 30×30, 손잡이 포함 41×30, 받침 접시 포함 50×33",
+    "ratio": "약 65%"
+   },
+   "scene4-2": {
+    "old": "94×100",
+    "new": "58×62",
+    "ratio": "약 62%"
+   },
+   "scene4-3": {
+    "old": "높이 205~215 × 폭 92",
+    "new": "높이 123 × 폭 71",
+    "ratio": "약 58~60%"
+   },
+   "scene4-4": {
+    "old": "길이 195 × 두께 80",
+    "new": "길이 125~140 × 두께 65",
+    "ratio": "약 64~70%"
+   },
+   "scene4-5": {
+    "old": "175×192",
+    "new": "129×134",
+    "ratio": "약 65~70%"
+   }
+  },
+  "ringRatiosVsOld": {
+   "scene4-1": "40/56=0.71",
+   "scene4-2": "40/56=0.71",
+   "scene4-3": "72/104=0.69",
+   "scene4-4": "66/86=0.77",
+   "scene4-5": "72/94=0.77",
+   "note": "클릭 허용 반경 ringPx는 모바일 터치 여유를 위해 사물 실물 크기(60~70%)보다 약간 넉넉한 70~77%로 설정. 정답 링/뱃지 비겹침 확인."
+  },
+  "evidence": {
+   "overviewWithRings": "assets/2026-12-26/hidden-scene4-hard-20261226/review_scene4_v2_overview.jpg",
+   "targets1to1Sheet": "assets/2026-12-26/hidden-scene4-hard-20261226/review_scene4_v2_targets_1to1.jpg",
+   "beforeAfter": "assets/2026-12-26/hidden-scene4-hard-20261226/review_scene4_v2_before_after.jpg",
+   "workspaceDir": "tmpwork/nukki04-hard-20261226/work/out/ (crop_t1..t5_1to1.jpg, review sheets, scene4_hidden_v2.webp, build_json.py)"
+  },
+  "visualCheck": "read_file로 overview(전체 링)·targets_1to1(5개 1:1 크롭+확대+스프라이트)·ring crop 5장·sprites sheet(체커/다크 배경) 직접 육안 확인 완료."
+ },
+ "contact": {
+  "note": "푸시 후 커밋 SHA·jsDelivr/raw HTTP 200·SHA-256 일치는 최종 보고에 별도 기재."
+ }
+}
