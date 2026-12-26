@@ -1,0 +1,219 @@
+{
+ "project": "디픽넷 놀이터 숨은그림찾기(누끼 nukki) — 라벨-그림 불일치 교정 패치",
+ "patchId": "hidden-scene4-pinecone-fix-20261226",
+ "generatedAt": "2026-12-26T12:35:00+09:00",
+ "generatedBy": "dpick-assets patch (모모)",
+ "reportMapping": {
+  "userReport": "5탄 별밤 캠핑 원목 오두막 — 하단 목록 첫 라벨 '양초' 자리에 실제 그림은 솔방울",
+  "sceneIdentity": "'5탄'은 a73 이후 매 판 무작위 셔플되는 스테이지 번호이고, 타이틀 「별밤 캠핑 원목 오두막」은 매니페스트 nukki-04(num 4, 이미지 nukki/scene4_hidden.webp)다. 씬 인덱스는 4(파일 scene4), nukki-04.",
+  "listIdentity": "하단 목록(트레이 칩)은 매 판 무작위 순서(a73)라 그 판에서 '양초'가 첫 번째로 보였을 뿐이며, 전체 60타깃 중 short '양초'/이름에 '양초'가 들어간 타깃은 scene4-2 하나뿐이다."
+ },
+ "basedOn": {
+  "liveManifestUrl": "https://dpick.net/assets/playground/data/nukki_manifest.json",
+  "liveManifestVersion": "a79-20261225-nukki-qc2",
+  "liveImageUrl": "https://dpick.net/assets/playground/img/nukki/scene4_hidden.webp?v=20261226a93",
+  "liveImageSha256": "bc70fe746303d5659a8f3036bae3e1cae5110afd3b369fa10727d6bd7891f789",
+  "liveImageMatchesRepoAsset": "modu-kr/dpick-assets@14c48b20668a80d77662352b2104a40c9b3af899 assets/2026-12-25/hidden-qc-20261225/scene4_hidden.webp (md5 6370261a908bd54abe87fda4bccd8667)",
+  "note": "쿼리 ?v=20261226a93 없는 URL은 Cloudflare 구버전 캐시(a57 이미지)를 반환하므로 반드시 버전 쿼리 URL로 검증할 것."
+ },
+ "decision": {
+  "chosen": "라벨/메타데이터를 실제 그림(솔방울)에 맞춤 (이미지·스프라이트·좌표 무변경)",
+  "why": "14c48b20 인페인팅 본의 해당 위치(0.287, 0.345) 그림이 솔방울이며(위에 작은 꼬리 같은 선만 있음), 트레이 스프라이트 scene4_t2.webp도 이미 솔방울 누끼다. 이름/짧은이름만 '파인콘 양초'/'양초'로 남아 있던 것이 유일한 불일치다. 그림을 양초로 바꾸면 씬·스프라이트·좌표·타 타깃 4개를 다시 손대야 하고 배경 일체형 QC를 다시 통과해야 하므로, 메타 교정이 가장 자연스럽고 오류가 없다. 캠핑 오두막 벽난로 선반 위 장식 솔방울은 배경 맥락에도 자연스럽다.",
+  "rejected": "이미지에서 솔방울을 양초로 재편집 — 리스크·비용 대비 이득 없음(스프라이트도 이미 솔방울)."
+ },
+ "apply": {
+  "file": "nukki_manifest.json (라이브 서비스 매니페스트)",
+  "path": "scenes[num=4].targets[key='scene4-2']",
+  "replaceOnly": [
+   "name",
+   "short",
+   "note"
+  ],
+  "keepUnchanged": [
+   "spriteWebp",
+   "x",
+   "y",
+   "ringPx",
+   "r",
+   "difficulty",
+   "srcId"
+  ],
+  "doNotTouch": [
+   "meta.version",
+   "이미지 파일",
+   "sprites/scene4_t2.webp",
+   "다른 타깃 4개"
+  ],
+  "optionalCacheBust": "a95 배포 시 scene4 imageWebp 쿼리 버전은 그대로 두어도 이미지 내용 변경이 없으므로 불필요(기존 ?v=20261226a93 유지 가능)."
+ },
+ "scene": {
+  "id": "nukki-04",
+  "num": 4,
+  "title": "별밤 캠핑 원목 오두막",
+  "imageWebp": "nukki/scene4_hidden.webp",
+  "targetKey": "scene4-2"
+ },
+ "before": {
+  "name": "파인콘 양초",
+  "short": "양초",
+  "note": "벽난로 선반 위에 놓인 파인콘 양초"
+ },
+ "after": {
+  "name": "솔방울",
+  "short": "솔방울",
+  "note": "벽난로 선반 위에 놓인 솔방울"
+ },
+ "target": {
+  "key": "scene4-2",
+  "name": "솔방울",
+  "short": "솔방울",
+  "spriteWebp": "nukki/sprites/scene4_t2.webp",
+  "x": 0.287,
+  "y": 0.345,
+  "ringPx": 56,
+  "r": 0.04487,
+  "difficulty": "쉬움",
+  "note": "벽난로 선반 위에 놓인 솔방울",
+  "srcId": "s4-02-pinecandle"
+ },
+ "fullSceneTargetsAfter": [
+  {
+   "key": "scene4-1",
+   "name": "노란 별 머그컵",
+   "short": "머그컵",
+   "spriteWebp": "nukki/sprites/scene4_t1.webp",
+   "x": 0.397,
+   "y": 0.571,
+   "ringPx": 56,
+   "r": 0.04487,
+   "difficulty": "쉬움",
+   "note": "사이드 테이블 램프 왼쪽의 노란 별 머그컵",
+   "srcId": "s4-01-starmug"
+  },
+  {
+   "key": "scene4-2",
+   "name": "솔방울",
+   "short": "솔방울",
+   "spriteWebp": "nukki/sprites/scene4_t2.webp",
+   "x": 0.287,
+   "y": 0.345,
+   "ringPx": 56,
+   "r": 0.04487,
+   "difficulty": "쉬움",
+   "note": "벽난로 선반 위에 놓인 솔방울",
+   "srcId": "s4-02-pinecandle"
+  },
+  {
+   "key": "scene4-3",
+   "name": "빨간 보온병",
+   "short": "보온병",
+   "spriteWebp": "nukki/sprites/scene4_t3.webp",
+   "x": 0.918,
+   "y": 0.729,
+   "ringPx": 104,
+   "r": 0.08333,
+   "difficulty": "쉬움",
+   "note": "암체어 오른쪽 바닥에 세워둔 빨간 보온병",
+   "srcId": "s4-03-thermos"
+  },
+  {
+   "key": "scene4-4",
+   "name": "초록 손전등",
+   "short": "손전등",
+   "spriteWebp": "nukki/sprites/scene4_t4.webp",
+   "x": 0.617,
+   "y": 0.82,
+   "ringPx": 86,
+   "r": 0.06891,
+   "difficulty": "쉬움",
+   "note": "러그 위에 놓인 초록 손전등",
+   "srcId": "s4-04-flashlight"
+  },
+  {
+   "key": "scene4-5",
+   "name": "보라 토끼 인형",
+   "short": "토끼인형",
+   "spriteWebp": "nukki/sprites/scene4_t5.webp",
+   "x": 0.689,
+   "y": 0.604,
+   "ringPx": 94,
+   "r": 0.07532,
+   "difficulty": "쉬움",
+   "note": "암체어 방석 왼쪽에 앉아 있는 보라 토끼 인형",
+   "srcId": "s4-05-plushbunny"
+  }
+ ],
+ "unchangedTargets": [
+  {
+   "key": "scene4-1",
+   "name": "노란 별 머그컵",
+   "short": "머그컵",
+   "x": 0.397,
+   "y": 0.571,
+   "ringPx": 56,
+   "r": 0.04487
+  },
+  {
+   "key": "scene4-3",
+   "name": "빨간 보온병",
+   "short": "보온병",
+   "x": 0.918,
+   "y": 0.729,
+   "ringPx": 104,
+   "r": 0.08333
+  },
+  {
+   "key": "scene4-4",
+   "name": "초록 손전등",
+   "short": "손전등",
+   "x": 0.617,
+   "y": 0.82,
+   "ringPx": 86,
+   "r": 0.06891
+  },
+  {
+   "key": "scene4-5",
+   "name": "보라 토끼 인형",
+   "short": "토끼인형",
+   "x": 0.689,
+   "y": 0.604,
+   "ringPx": 94,
+   "r": 0.07532
+  }
+ ],
+ "spriteCheck": {
+  "scene4_t2.webp": "검수 완료 — 투명 배경 256×256 RGBA, 내용은 솔방울(양초 아님). 교체 불필요.",
+  "url": "https://dpick.net/assets/playground/img/nukki/sprites/scene4_t2.webp"
+ },
+ "i18nSuggestions": {
+  "note": {
+   "ko": "벽난로 선반 위에 놓인 솔방울",
+   "en": "Pinecone on the fireplace mantel",
+   "ja": "暖炉の棚に置かれた松ぼっくり",
+   "zh": "放在壁炉架上的松果",
+   "th": "ลูกสนที่วางอยู่บนหิ้งเตาผิง",
+   "vi": "Quả thông đặt trên gờ lò sưởi",
+   "fr": "Pomme de pin posée sur le manteau de la cheminée",
+   "ru": "Шишка на каминной полке",
+   "km": "ផ្លែស្រល់ដាក់នៅលើធ្នើភ្លើង",
+   "lo": "ໝາກສົນວາງໄວ້ເທິງຊັ້ນວາງເຕົາໄຟ"
+  },
+  "short": {
+   "ko": "솔방울",
+   "en": "Pinecone",
+   "ja": "松ぼっくり",
+   "zh": "松果",
+   "th": "ลูกสน",
+   "vi": "Quả thông",
+   "fr": "Pomme de pin",
+   "ru": "Шишка",
+   "km": "ផ្លែស្រល់",
+   "lo": "ໝາກສົນ"
+  }
+ },
+ "crossCheck": {
+  "scope": "nukki scene1~12, 60 targets — 라이브 버전쿼리 이미지 + 스프라이트 + 라벨 교차 육안 점검",
+  "result": "명확한 불일치 1건(scene4-2, 본 패치로 교정). 경미 관찰 2건(scene3-1 '황동 가위' — 그림은 나무 손잡이+강철 날, scene9-3 '리본 묶인 라벤더 다발' — 그림은 끈 묶음, 핑크 리본 미표현)은 이름 핵심어(가위/라벤더)는 맞아 오답 유발 수준 낮음 → 이번 패치 미포함, 지니 판단 대기.",
+  "evidenceDir": "tmpwork/scene5-fix-20261226/audit_scene1.jpg ~ audit_scene12.jpg (씬별 스프라이트+좌표 링 크롭)"
+ }
+}
