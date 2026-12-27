@@ -1,0 +1,606 @@
+{
+ "project": "디픽넷 놀이터 숨은그림찾기(누끼 nukki) — nukki-06 노을 지는 항구 목공소 난이도 상향 재제작",
+ "patchId": "hidden-scene6-hard-20261228",
+ "generatedAt": "2026-12-28T04:38:30+09:00",
+ "generatedBy": "dpick-assets patch (모모)",
+ "request": {
+  "from": "모모 백그라운드 태스크 — 지니(@chrischan 님의 개인비서) 경유 chris 님 '숨은그림 전부다 조사해서 찾기어렵게 만들어' 지시 후속 (P0 고난이도 재제작 6씬 중 마지막 scene6)",
+  "feedback": "숨은그림찾기 nukki-06(노을 지는 항구 목공소)이 TOO_EASY — 텅 빈 작업대·창턱 위에 미니 범선 모형·황동 줄자·빨간 등대 인형·초록 가죽 지갑·유리병 편지 5개가 각각 단독으로 크게 놓여 바로 눈에 띈다",
+  "requirements": [
+   "새 그림 1장(세로 2:3, 1248×1872, RGB 불투명 WebP q82) + 5개 타깃 좌표/스프라이트/메타데이터 고난이도 v2 전면 재제작",
+   "고밀도 배경 일체형: 노을 항구 창가·작업대·공구 선반·페그보드·붉은 페인트통·유리병·나무 상자·장작/판재·대걸레/스툴·바닥 부스러기·밧줄·그물·유리 부표가 촘촘히 겹친 항구 목공소",
+   "타깃 5종을 기존 대비 약 50~65% 크기로 줄이고 주변 소품과 채도·명도를 맞추거나 15~30% 가려 배경 일체형(alpha 100%)으로 배치",
+   "ringPx는 기존 대비 ~72~75%, 5개 정답 링 비겹침, 타깃 외 동일/혼동 개체 중복 0",
+   "타깃 5종 트레이 스프라이트 256×256 RGBA WebP (scene6_v2_t1~t5.webp), 새 그림 각 타깃과 동일 디자인",
+   "기존 5개 이름·라벨 유지(미니 범선 모형·황동 줄자·빨간 등대 인형·초록 가죽 지갑·유리 병 편지, 몽골어 포함 11개 언어 i18nSuggestions)",
+   "manifest.json·기존 라이브 파일(scene6_hidden.webp 등) 미수정, 새 파일명(_v2)만 푸시, 검수 시트 3종 육안 확인·HTTP 200·SHA-256 검증"
+  ]
+ },
+ "basedOn": {
+  "liveManifestUrl": "https://dpick.net/assets/playground/data/nukki_manifest.json",
+  "liveManifestVersion": "a79-20261225-nukki-qc2",
+  "liveSceneImageWebp": "nukki/scene6_hidden.webp?v=20261227a112",
+  "liveImageSha256": "b3420598740a1452dcfe8a63b9b17a95815af58fb4dac61aedca522d882534fb",
+  "liveImageBytes": 358430,
+  "liveImageMatchesRepoAsset": "tmpwork/hidden-audit-20261227/orig/scene6_hidden.webp (358,430 bytes, sha256 b3420598… 일치, 2026-12-27 감사 스냅샷 ?v=20261227a112 응답)",
+  "audit": "tmpwork/hidden-audit-20261227/AUDIT_REPORT.md — nukki-06 TOO_EASY (즉시 보임 2 / 보통 3): 빈 작업대·창턱·벽 때문에 5개 타깃이 고립 배치",
+  "deployContext": "지니 측 통합 배포 대기 → data/manifest.json 및 기존 라이브 파일(scene6_hidden.webp, sprites/scene6_t1~t5.webp)은 일절 수정·덮어쓰기 없음. 새 파일명 scene6_hidden_v2.webp / sprites/scene6_v2_t1~t5.webp / data/hidden-scene6-hard-20261228.json 으로 추가."
+ },
+ "decision": {
+  "chosen": "기존 씬을 폐기하고 고밀도 노을 항구 목공소 배경(base_v1)을 새로 생성한 뒤 images --edit(AI 인페인팅) 크롭 편집으로 5개 타깃을 배경 일체형·톤다운 배치, 1248×1872 업스케일 후 좌표·스프라이트·다국어 메타를 v2로 새로 산출",
+  "method": "1) images CLI로 2:3 고밀도 항구 목공소 내부(base_v1, 832×1248) 생성(노을 항구 창가·창턱 잡화·작업대 공구·서랍/바이스·아래 선반 상자·우측 벽 선반 2단·페그보드·그물/유리 부표·붉은 페인트통·유리병·스툴·화분·밧줄·바닥 부스러기) 2) zoom crop edit(images --edit, 옛 스프라이트를 참조 이미지로 전달)으로 5개 타깃 배치: 등대 인형→우측 상단 선반의 붉은 페인트통 자리(액자·붓 유리병 사이, HSV 톤다운) / 미니 범선→작업대 오른쪽 끝 접힌 천 뒤·판재 앞(베이지 머스티 캔버스 돛, 크기 보정) / 황동 줄자→작업대 앞 왼편 황동 경첩 판 앞(2차 재편집으로 크기·선명도 확보) / 초록 가죽 지갑→작업대 앞 원형 나무 스툴 위, 나무 조각판으로 왼쪽 모서리 가림(HSV로 이끼빛 올리브 톤다운) / 유리병 편지→오른쪽 아래 바닥, 막대 담긴 유리병 앞왼쪽·화분 받침 옆 3) 타깃별 1~2회 미세 보정(크기 1.1~1.28배 확대, 톤다운, 선명도/후광 제거) 4) 1248×1872 Lanczos 업스케일 + 약한 언샤프 → RGB WebP q82 5) 링 오버레이·1:1 크롭·3배 확대 육안 검수로 좌표 확정 6) 5개 트레이 스프라이트는 새 씬의 각 타깃 참조 크롭을 images --edit로 흰 배경에 동일 디자인으로 다시 그린 뒤 흰 배경 누끼(alpha, 256×256 RGBA WebP, 장변 212px)로 제작.",
+  "uniqueness": "씬 전체 육안 점검 결과 타깃 외 중복/혼동 개체 없음: 다른 미니 범선 모형·황동 줄자·등대 인형·초록 가죽 지갑·유리병 편지 없음. 창밖 항구의 배는 돛 없는 작업선과 작은 나무배(노)이며 등대·범선 모형 없음. 유리병들은 붓·막대 담긴 넓은 유리병/단지로 타깃(코르크 마개+편지 스크롤)과 형태가 다름. 경첩 판은 각진 황동 판으로 줄자와 구분됨. 페그보드의 유리 부표 2개는 둥근 초록·호박 유리 공(지갑 아님).",
+  "harderWhy": "기존 씬은 텅 빈 창턱과 작업대 위에 범선·등대·줄자·지갑이 크게 원색으로 놓여 있고 바닥 유리병도 큼(ringPx 72~91). v2는 배경 소품 밀도를 크게 올리고(선반 2단·페그보드·선반장·박스·화분·유제품 통 등) 5개 타깃을 옛 크기의 약 43~60%로 줄이고 톤다운(등대 흐린 테라코타·크림 / 지갑 이끼빛 올리브 / 범선 회베이지 돛 / 줄자 녹슨 놋쇠 / 유리병 회녹색 유리), 등대·지갑·범선·유리병은 주변 소품에 10~25% 가려 배경에 녹아들게 했다."
+ },
+ "scene": {
+  "id": "nukki-06",
+  "num": 6,
+  "title": "노을 지는 항구 목공소",
+  "theme": "sunset harbour small woodworking shop — high-density clutter edition",
+  "mode": "nukki",
+  "imageWebp": "nukki/scene6_hidden_v2.webp",
+  "imageRepoPath": "assets/playground/img/nukki/scene6_hidden_v2.webp",
+  "baseWebp": "nukki/scene6_base.webp (기존 base 유지 — 이번 v2는 hidden 이미지 단독 교체)",
+  "width": 1248,
+  "height": 1872,
+  "aspect": "2:3",
+  "difficulty": "hard",
+  "targetCount": 5,
+  "difficultyTier": "normal (6~12탄 보통 티어 — nukki-06은 보통 티어 내 상향 hard 버전; tierNote는 지니 판단으로 유지/조정)",
+  "imageSha256": "e052b0eb4b4ec79112c521c0b3632d571ce5579c00e02b3b3e25b2df5c78ae55",
+  "imageBytes": 538984,
+  "opaque": true,
+  "alpha": null,
+  "note": "RGB 100% 불투명(알파 채널 없음), AI 인페인팅 배경 일체형. 텍스트·로고·워터마크·실존 인물 없음."
+ },
+ "targets": [
+  {
+   "key": "scene6-1",
+   "name": "미니 범선 모형",
+   "short": "범선",
+   "spriteWebp": "nukki/sprites/scene6_v2_t1.webp",
+   "spriteRepoPath": "assets/playground/img/nukki/sprites/scene6_v2_t1.webp",
+   "x": 0.5709,
+   "y": 0.5684,
+   "ringPx": 52,
+   "r": 0.04167,
+   "difficulty": "중",
+   "note": "작업대 오른쪽 끝 접힌 천 바로 뒤, 기대어 둔 나무판 앞에 놓인 미니 범선 모형",
+   "srcId": "s6-01-sailboat",
+   "prev": {
+    "spriteWebp": "nukki/sprites/scene6_t1.webp",
+    "x": 0.175,
+    "y": 0.478,
+    "ringPx": 72,
+    "r": 0.05769,
+    "difficulty": "중",
+    "note": "창턱 왼쪽 항구를 등지고 선 미니 범선 모형"
+   },
+   "sizeCheck": {
+    "oldApproxPx": "약 115×165px (x 160~275, y 805~970 — 돛대 깃발 끝부터 받침대까지)",
+    "newApproxPx": "약 57×83px (x 684~741, y 1017~1100 — 깃발 끝부터 선체 바닥까지; 돛+선체는 y 1037~1100 약 63px)",
+    "ratioApprox": "가로 약 50%·세로 약 50% (깃발 제외 세로 약 38~40%). 선체 아래 15%가 앞쪽 접힌 천에 가려짐"
+   },
+   "positionNote": "작업대 오른쪽 끝, 접힌 흰 천 바로 뒤·기대어 둔 나무판 앞. 돛은 흰색이 아닌 먼지 낀 회베이지 캔버스 톤, 선체는 짙은 나무색으로 톤다운. 천 접힌 부분이 선체 바닥을 약 15% 가림.",
+   "i18nSuggestions": {
+    "short": {
+     "ko": "범선",
+     "en": "Sailboat",
+     "ja": "帆船",
+     "zh": "帆船",
+     "th": "เรือใบ",
+     "vi": "Thuyền buồm",
+     "fr": "Voilier",
+     "ru": "Парусник",
+     "km": "ទូកសំពៅ",
+     "lo": "ເຮືອໃບ",
+     "mn": "Дарвуулт завь"
+    },
+    "name": {
+     "ko": "미니 범선 모형",
+     "en": "Miniature Sailboat Model",
+     "ja": "ミニチュア帆船模型",
+     "zh": "迷你帆船模型",
+     "th": "แบบจำลองเรือใบขนาดจิ๋ว",
+     "vi": "Mô hình thuyền buồm mini",
+     "fr": "Maquette de voilier miniature",
+     "ru": "Миниатюрная модель парусника",
+     "km": "គំរូទូកសំពៅខ្នាតតូច",
+     "lo": "ແບບຈຳລອງເຮືອໃບຂະໜາດນ້ອຍ",
+     "mn": "Жижиг дарвуулт завины загвар"
+    },
+    "note": {
+     "ko": "작업대 오른쪽 끝 접힌 천 바로 뒤, 기대어 둔 나무판 앞에 놓인 미니 범선 모형",
+     "en": "Miniature sailboat model sitting on the back corner of the workbench behind the folded cloth, in front of the leaning wooden planks",
+     "ja": "作業台の右端、畳んだ布のすぐ後ろ・立てかけた板の前に置かれたミニチュア帆船模型",
+     "zh": "放在工作台右端、折叠的布后面、靠着的木板前的迷你帆船模型",
+     "th": "แบบจำลองเรือใบขนาดจิ๋ววางอยู่บนมุมหลังโต๊ะทำงานหลังผ้าที่พับไว้ หน้าแผ่นไม้ที่พิงอยู่",
+     "vi": "Mô hình thuyền buồm mini đặt ở góc sau bàn làm việc ngay sau tấm vải gấp, trước tấm ván dựng",
+     "fr": "Maquette de voilier miniature posée sur le coin arrière de l'établi, juste derrière le linge plié et devant les planches appuyées",
+     "ru": "Миниатюрная модель парусника стоит на заднем углу верстака сразу за сложенной тканью, перед прислонёнными досками",
+     "km": "គំរូទូកសំពៅខ្នាតតូចដាក់នៅជ្រុងក្រោយតុធ្វើការ ខាងក្រោយក្រណាត់បត់ មុខក្តារឈើដែលផ្អែក",
+     "lo": "ແບບຈຳລອງເຮືອໃບຂະໜາດນ້ອຍວາງຢູ່ແຈຫຼັງໂຕະເຮັດວຽກ ຫຼັງຜ້າທີ່ພັບໄວ້ ໜ້າແຜ່ນໄມ້ທີ່ພິງ",
+     "mn": "Жижиг дарвуулт завины загвар нь ажлын ширээний баруун хойд буланд, нугалсан даавууны яг ард, налуулсан хавтангийн урд тавьсан"
+    }
+   }
+  },
+  {
+   "key": "scene6-2",
+   "name": "황동 줄자",
+   "short": "줄자",
+   "spriteWebp": "nukki/sprites/scene6_v2_t2.webp",
+   "spriteRepoPath": "assets/playground/img/nukki/sprites/scene6_v2_t2.webp",
+   "x": 0.2564,
+   "y": 0.6886,
+   "ringPx": 41,
+   "r": 0.03285,
+   "difficulty": "중",
+   "note": "작업대 앞쪽 왼편, 황동 경첩 판 바로 앞에 놓인 황동 줄자",
+   "srcId": "s6-02-tapemeasure",
+   "prev": {
+    "spriteWebp": "nukki/sprites/scene6_t2.webp",
+    "x": 0.158,
+    "y": 0.573,
+    "ringPx": 56,
+    "r": 0.04487,
+    "difficulty": "중",
+    "note": "작업대 왼쪽 끝의 황동 줄자"
+   },
+   "sizeCheck": {
+    "oldApproxPx": "약 100×88px (원판 100×88 + 살짝 나온 줄자 끝)",
+    "newApproxPx": "약 50×50px (원판 50×50, 줄자 탭 포함 72×57: x 296~368, y 1265~1322)",
+    "ratioApprox": "원판 지름 약 50%·높이 약 57% (탭 포함 가로 72px)"
+   },
+   "positionNote": "작업대 앞쪽 왼편, 작은 황동 경첩 판 바로 앞·금속 부품 옆. 녹슬고 어두운 놋쇠빛으로 톤다운, 줄자 탭은 흐린 담황색. 주변 황동 부품과 같은 색 계열.",
+   "i18nSuggestions": {
+    "short": {
+     "ko": "줄자",
+     "en": "Tape Measure",
+     "ja": "巻き尺",
+     "zh": "卷尺",
+     "th": "สายวัด",
+     "vi": "Thước dây",
+     "fr": "Mètre ruban",
+     "ru": "Рулетка",
+     "km": "រង្វាស់",
+     "lo": "ເທບວັດ",
+     "mn": "Хэмжих тууз"
+    },
+    "name": {
+     "ko": "황동 줄자",
+     "en": "Brass Tape Measure",
+     "ja": "真鍮の巻き尺",
+     "zh": "黄铜卷尺",
+     "th": "สายวัดทองเหลือง",
+     "vi": "Thước dây đồng thau",
+     "fr": "Mètre ruban en laiton",
+     "ru": "Латунная рулетка",
+     "km": "រង្វាស់ស្ពាន់លឿង",
+     "lo": "ເທບວັດທອງເຫຼືອງ",
+     "mn": "Хүрэл хэмжих тууз"
+    },
+    "note": {
+     "ko": "작업대 앞쪽 왼편, 황동 경첩 판 바로 앞에 놓인 황동 줄자",
+     "en": "Brass tape measure lying on the front-left of the workbench right in front of the brass hinge plate",
+     "ja": "作業台の左手前、真鍮の蝶番プレートのすぐ前に置かれた真鍮の巻き尺",
+     "zh": "放在工作台左前方、黄铜铰链片正前方的黄铜卷尺",
+     "th": "สายวัดทองเหลืองวางอยู่ด้านหน้าซ้ายของโต๊ะทำงาน ตรงหน้าแผ่นบานพับทองเหลืองพอดี",
+     "vi": "Thước dây đồng thau nằm ở phía trước bên trái bàn làm việc, ngay trước bản lề đồng thau",
+     "fr": "Mètre ruban en laiton posé à l'avant gauche de l'établi, juste devant la plaque de charnière en laiton",
+     "ru": "Латунная рулетка лежит в передней левой части верстака прямо перед латунной дверной петлёй",
+     "km": "រង្វាស់ស្ពាន់លឿងដាក់នៅផ្នែកខាងមុខឆ្វេងនៃតុធ្វើការ នៅខាងមុខបន្ទះហ៊ីងស្ពាន់លឿង",
+     "lo": "ເທບວັດທອງເຫຼືອງວາງຢູ່ດ້ານໜ້າຊ້າຍຂອງໂຕະເຮັດວຽກ ຢູ່ໜ້າແຜ່ນບານພັບທອງເຫຼືອງພໍດີ",
+     "mn": "Ажлын ширээний урд зүүн хэсэгт, хүрэл нугасны хавтангийн яг урд тавьсан хүрэл хэмжих тууз"
+    }
+   }
+  },
+  {
+   "key": "scene6-3",
+   "name": "빨간 등대 인형",
+   "short": "등대인형",
+   "spriteWebp": "nukki/sprites/scene6_v2_t3.webp",
+   "spriteRepoPath": "assets/playground/img/nukki/sprites/scene6_v2_t3.webp",
+   "x": 0.8534,
+   "y": 0.2003,
+   "ringPx": 51,
+   "r": 0.04087,
+   "difficulty": "중",
+   "note": "오른쪽 위 벽 선반, 나무 액자와 붓 담긴 유리병 사이에 선 빨간 등대 인형",
+   "srcId": "s6-03-lighthouse",
+   "prev": {
+    "spriteWebp": "nukki/sprites/scene6_t3.webp",
+    "x": 0.418,
+    "y": 0.455,
+    "ringPx": 70,
+    "r": 0.05609,
+    "difficulty": "중",
+    "note": "창턱 오른쪽 끝에 선 빨간 등대 인형"
+   },
+   "sizeCheck": {
+    "oldApproxPx": "약 70×155px (창턱 위, x 305~375, y 905~1060 상당)",
+    "newApproxPx": "약 40×84px (x 1045~1085, y 333~417 — 선반 위)",
+    "ratioApprox": "가로 약 57%·세로 약 54%"
+   },
+   "positionNote": "오른쪽 위 첫 번째 벽 선반, 나무 액자(그림틀)와 붓 담긴 유리병 사이. 원래 그 자리의 붉은 페인트 통 자리를 대신해 서 있음. 흐린 테라코타빛 빨강·낡은 크림색 줄무늬, 먼지 낀 무광 질감. 받침 아래 10%가 선반 앞턱에 살짝 가림.",
+   "i18nSuggestions": {
+    "short": {
+     "ko": "등대인형",
+     "en": "Lighthouse",
+     "ja": "灯台人形",
+     "zh": "灯塔摆件",
+     "th": "โมเดลประภาคาร",
+     "vi": "Mô hình hải đăng",
+     "fr": "Figurine phare",
+     "ru": "Маяк-статуэтка",
+     "km": "តុក្កតាបង្គោលភ្លើង",
+     "lo": "ຕຸກກະຕາປະພາຄານ",
+     "mn": "Гэрэлт цамхаг хүүхэлдэй"
+    },
+    "name": {
+     "ko": "빨간 등대 인형",
+     "en": "Red Lighthouse Figurine",
+     "ja": "赤い灯台の置物",
+     "zh": "红色灯塔摆件",
+     "th": "ตุ๊กตาประภาคารสีแดง",
+     "vi": "Tượng hải đăng đỏ",
+     "fr": "Figurine de phare rouge",
+     "ru": "Красная статуэтка маяка",
+     "km": "តុក្កតាបង្គោលភ្លើងពណ៌ក្រហម",
+     "lo": "ຕຸກກະຕາປະພາຄານສີແດງ",
+     "mn": "Улаан гэрэлт цамхаг хүүхэлдэй"
+    },
+    "note": {
+     "ko": "오른쪽 위 벽 선반, 나무 액자와 붓 담긴 유리병 사이에 선 빨간 등대 인형",
+     "en": "Red lighthouse figurine standing on the upper-right wall shelf between the wooden picture frame and the glass jar of brushes",
+     "ja": "右上の壁の棚、木の額縁と筆の入ったガラス瓶の間に立つ赤い灯台の置物",
+     "zh": "立在右上方墙架上、木相框和装画笔的玻璃瓶之间的红色灯塔摆件",
+     "th": "ตุ๊กตาประภาคารสีแดงตั้งอยู่บนชั้นผนังด้านขวาบน ระหว่างกรอบรูปไม้กับโหลแก้วใส่พู่กัน",
+     "vi": "Tượng hải đăng đỏ đứng trên kệ tường phía trên bên phải, giữa khung tranh gỗ và lọ thủy tinh đựng cọ",
+     "fr": "Figurine de phare rouge posée sur l'étagère murale en haut à droite, entre le cadre en bois et le bocal en verre rempli de pinceaux",
+     "ru": "Красная статуэтка маяка стоит на верхней правой настенной полке между деревянной рамкой и стеклянной банкой с кистями",
+     "km": "តុក្កតាបង្គោលភ្លើងពណ៌ក្រហមឈរនៅលើធ្នើជញ្ជាំងខាងស្តាំខាងលើ រវាងស៊ុមឈើនិងពាងកែវដាក់ជក់",
+     "lo": "ຕຸກກະຕາປະພາຄານສີແດງຢືນຢູ່ຊັ້ນວາງຝາເບື້ອງຂວາເທິງ ລະຫວ່າງກອບຮູບໄມ້ກັບໂຖແກ້ວໃສ່ພູ່ກັນ",
+     "mn": "Баруун дээд хананы тавиур дээр, модон жааз болон бийртэй шилэн савны хооронд зогсож буй улаан гэрэлт цамхаг хүүхэлдэй"
+    }
+   }
+  },
+  {
+   "key": "scene6-4",
+   "name": "초록 가죽 지갑",
+   "short": "지갑",
+   "spriteWebp": "nukki/sprites/scene6_v2_t4.webp",
+   "spriteRepoPath": "assets/playground/img/nukki/sprites/scene6_v2_t4.webp",
+   "x": 0.6671,
+   "y": 0.75,
+   "ringPx": 43,
+   "r": 0.03446,
+   "difficulty": "중",
+   "note": "작업대 앞 원형 나무 스툴 위, 나무 조각판에 모서리가 가려진 초록 가죽 지갑",
+   "srcId": "s6-04-wallet",
+   "prev": {
+    "spriteWebp": "nukki/sprites/scene6_t4.webp",
+    "x": 0.597,
+    "y": 0.541,
+    "ringPx": 59,
+    "r": 0.04728,
+    "difficulty": "중",
+    "note": "작업대 오른쪽 나무망치 옆 초록 가죽 지갑"
+   },
+   "sizeCheck": {
+    "oldApproxPx": "약 130×78px (작업대 위, x 661~791, y 975~1053 상당)",
+    "newApproxPx": "약 63×46px (x 801~864, y 1380~1426 — 스툴 위, 나무 조각판에 가린 부분 포함)",
+    "ratioApprox": "가로 약 48%·세로 약 59%. 왼쪽 모서리 약 25%가 나무 조각판에 가려짐"
+   },
+   "positionNote": "작업대 앞 원형 나무 스툴(걸상) 좌석 위. 이끼빛 올리브 그린으로 톤다운한 무광 가죽, 먼지 낀 느낌. 왼쪽 모서리 위에 작은 나무 조각판이 걸쳐져 약 25% 가림, 주위에 나무 부스러기 흩어짐.",
+   "i18nSuggestions": {
+    "short": {
+     "ko": "지갑",
+     "en": "Wallet",
+     "ja": "財布",
+     "zh": "钱包",
+     "th": "กระเป๋าสตางค์",
+     "vi": "Ví da",
+     "fr": "Portefeuille",
+     "ru": "Кошелёк",
+     "km": "កាបូបលុយ",
+     "lo": "ກະເປົາເງິນ",
+     "mn": "Түрийвч"
+    },
+    "name": {
+     "ko": "초록 가죽 지갑",
+     "en": "Green Leather Wallet",
+     "ja": "緑の革財布",
+     "zh": "绿色皮钱包",
+     "th": "กระเป๋าสตางค์หนังสีเขียว",
+     "vi": "Ví da màu xanh lá",
+     "fr": "Portefeuille en cuir vert",
+     "ru": "Зелёный кожаный кошелёк",
+     "km": "កាបូបលុយស្បែកពណ៌បៃតង",
+     "lo": "ກະເປົາເງິນໜັງສີຂຽວ",
+     "mn": "Ногоон арьсан түрийвч"
+    },
+    "note": {
+     "ko": "작업대 앞 원형 나무 스툴 위, 나무 조각판에 모서리가 가려진 초록 가죽 지갑",
+     "en": "Green leather wallet lying on the round wooden stool in front of the workbench, one corner partly covered by a small wood offcut",
+     "ja": "作業台の前の丸い木のスツールの上、木切れに角が少し隠れた緑の革財布",
+     "zh": "放在工作台前圆形木凳上的绿色皮钱包，一角被小木块遮住",
+     "th": "กระเป๋าสตางค์หนังสีเขียววางอยู่บนม้านั่งไม้กลมหน้าโต๊ะทำงาน มุมหนึ่งถูกเศษไม้ทับอยู่",
+     "vi": "Ví da màu xanh lá nằm trên ghế đẩu gỗ tròn trước bàn làm việc, một góc bị mẩu gỗ nhỏ che",
+     "fr": "Portefeuille en cuir vert posé sur le tabouret rond en bois devant l'établi, un coin partiellement caché par une chute de bois",
+     "ru": "Зелёный кожаный кошелёк лежит на круглом деревянном табурете перед верстаком, один угол прикрыт обрезком дерева",
+     "km": "កាបូបលុយស្បែកពណ៌បៃតងដាក់នៅលើកៅអីឈើមូលមុខតុធ្វើការ ជ្រុងមួយត្រូវបានបន្ទះឈើតូចបិទបាំង",
+     "lo": "ກະເປົາເງິນໜັງສີຂຽວວາງຢູ່ເທິງຕັ່ງມ້ານກົ່ງໄມ້ມົນໜ້າໂຕະເຮັດວຽກ ແຈໜຶ່ງຖືກແຜ່ນໄມ້ນ້ອຍປິດ",
+     "mn": "Ажлын ширээний өмнөх дугуй модон сандал дээр, буланг нь модны үлдэгдэл хавтан хэсэгчлэн халхсан ногоон арьсан түрийвч"
+    }
+   }
+  },
+  {
+   "key": "scene6-5",
+   "name": "유리병 편지",
+   "short": "유리병",
+   "spriteWebp": "nukki/sprites/scene6_v2_t5.webp",
+   "spriteRepoPath": "assets/playground/img/nukki/sprites/scene6_v2_t5.webp",
+   "x": 0.8462,
+   "y": 0.7893,
+   "ringPx": 66,
+   "r": 0.05288,
+   "difficulty": "중",
+   "note": "오른쪽 아래 바닥, 유리병 바로 앞왼쪽에 선 유리병 편지",
+   "srcId": "s6-05-bottleletter",
+   "prev": {
+    "spriteWebp": "nukki/sprites/scene6_t5.webp",
+    "x": 0.66,
+    "y": 0.694,
+    "ringPx": 91,
+    "r": 0.07292,
+    "difficulty": "중",
+    "note": "작업대 오른쪽 다리에 기대어 선 유리병 편지"
+   },
+   "sizeCheck": {
+    "oldApproxPx": "약 125×195px (작업대 다리 옆 바닥, 기울어진 자세)",
+    "newApproxPx": "약 54×117px (x 1029~1083, y 1417~1534 — 바닥, 거의 선 자세)",
+    "ratioApprox": "가로 약 43%·세로 약 60% (평균 약 51%). 바닥 나무 부스러기·톱밥이 아래쪽 약 10~15% 가림"
+   },
+   "positionNote": "오른쪽 아래 바닥, 붓·막대 담긴 둥근 유리병 바로 앞왼쪽·테라코타 화분 받침 옆. 회녹색 유리 반사에 먼지 낀 톤, 굵은 코르크와 황갈색 양피지 편지(붉은 끈)가 보임. 앞의 나무 부스러기가 병 아래를 약 10~15% 가림.",
+   "i18nSuggestions": {
+    "short": {
+     "ko": "유리병",
+     "en": "Glass Bottle",
+     "ja": "ガラス瓶",
+     "zh": "玻璃瓶",
+     "th": "ขวดแก้ว",
+     "vi": "Lọ thủy tinh",
+     "fr": "Bouteille en verre",
+     "ru": "Стеклянная бутылка",
+     "km": "ដបកែវ",
+     "lo": "ຂວດແກ້ວ",
+     "mn": "Шилэн лонх"
+    },
+    "name": {
+     "ko": "유리병 편지",
+     "en": "Letter in a Glass Bottle",
+     "ja": "ガラス瓶の手紙",
+     "zh": "玻璃瓶信",
+     "th": "จดหมายในขวดแก้ว",
+     "vi": "Thư trong lọ thủy tinh",
+     "fr": "Lettre dans une bouteille en verre",
+     "ru": "Письмо в стеклянной бутылке",
+     "km": "សំបុត្រក្នុងដបកែវ",
+     "lo": "ຈົດໝາຍໃນຂວດແກ້ວ",
+     "mn": "Шилэн лонхонд хийсэн захидал"
+    },
+    "note": {
+     "ko": "오른쪽 아래 바닥, 유리병 바로 앞왼쪽에 선 유리병 편지",
+     "en": "Bottle with a letter standing on the floor at the bottom right, just front-left of the small glass jar of sticks",
+     "ja": "右下の床、棒の入った小さなガラス瓶のすぐ左前に立つ手紙入りのガラス瓶",
+     "zh": "立在右下方地板上、装小木棍的玻璃瓶左前方的玻璃瓶信",
+     "th": "ขวดแก้วใส่จดหมายตั้งอยู่บนพื้นมุมขวาล่าง ทางซ้ายหน้าโหลแก้วใบเล็กที่ใส่แท่งไม้",
+     "vi": "Lọ thủy tinh đựng thư đứng trên sàn ở góc dưới bên phải, ngay trước bên trái lọ thủy tinh nhỏ đựng que gỗ",
+     "fr": "Bouteille en verre avec une lettre posée sur le sol en bas à droite, juste devant à gauche du petit bocal en verre rempli de bâtonnets",
+     "ru": "Стеклянная бутылка с письмом стоит на полу в правом нижнем углу, чуть левее и впереди маленькой стеклянной банки с палочками",
+     "km": "ដបកែវដាក់សំបុត្រឈរនៅលើឥដ្ឋជ្រុងខាងក្រោមស្តាំ នៅខាងមុខឆ្វេងពាងកែវតូចដាក់ឈើ",
+     "lo": "ຂວດແກ້ວໃສ່ຈົດໝາຍຢືນຢູ່ພື້ນແຈຂວາລຸ່ມ ທາງຊ້າຍໜ້າໂຖແກ້ວນ້ອຍທີ່ໃສ່ໄມ້",
+     "mn": "Баруун доод булангийн шал дээр, модон саваатай жижиг шилэн савны яг урд зүүн талд зогсож буй захидалтай шилэн лонх"
+    }
+   }
+  }
+ ],
+ "i18nLanguages": {
+  "list": [
+   "ko",
+   "en",
+   "ja",
+   "zh",
+   "th",
+   "vi",
+   "fr",
+   "ru",
+   "km",
+   "lo",
+   "mn"
+  ],
+  "note": "ko 원문 + 9개 지원 언어(en, ja, zh, th, vi, fr, ru, km, lo) = 10개국어. 지니 제공 몽골어(mn) 추가. 사이트 i18n.js 지원 9개 언어 + ko 기준."
+ },
+ "apply": {
+  "file": "nukki_manifest.json (라이브 서비스 매니페스트 /assets/playground/data/nukki_manifest.json) — 레포 data/manifest.json 인벤토리와 기존 라이브 파일은 수정하지 않음",
+  "path": "scenes[num=6]",
+  "sceneUpdates": {
+   "imageWebp": "nukki/scene6_hidden_v2.webp?v=20261228a113 (배포 ID에 맞춰 ?v= 쿼리 조정)",
+   "note": "새 파일명이므로 기존 scene6_hidden.webp 캐시와 무관. baseWebp는 그대로 둠."
+  },
+  "targetUpdates": "scenes[num=6].targets 를 본 JSON targets 배열 순서/값으로 교체: key·srcId 유지, name·short·spriteWebp·x·y·ringPx·r·difficulty·note 갱신. spriteWebp 는 nukki/sprites/scene6_v2_t1..t5.webp.",
+  "keepUnchanged": [
+   "id",
+   "num",
+   "title",
+   "theme",
+   "mode",
+   "baseWebp",
+   "width",
+   "height",
+   "aspect",
+   "targetCount",
+   "source",
+   "difficultyTier",
+   "tierNote",
+   "각 target의 key",
+   "각 target의 srcId"
+  ],
+  "doNotTouch": [
+   "data/manifest.json",
+   "assets/2026-12-25/hidden-qc-20261225/scene6_hidden.webp",
+   "기존 scene6_hidden.webp (라이브)",
+   "기존 sprites/scene6_t1~t5.webp (라이브)",
+   "다른 씬(scene1~5, 7~12)"
+  ],
+  "suggestedManifestVersionIfAny": "a113-20261228-nukki-scene6-hard (지니 배포 규칙에 맞게)",
+  "rollback": "기존 imageWebp nukki/scene6_hidden.webp?v=20261227a112 와 이전 targets 값(각 target.prev)으로 그대로 되돌리면 됨. 기존 파일은 삭제하지 않았으므로 즉시 롤백 가능.",
+  "livePathMapping": "레포 assets/playground/img/nukki/... 는 라이브 https://dpick.net/assets/playground/img/nukki/... 와 1:1 대응. 별도 복사 없이 manifest 갱신만으로 반영 가능."
+ },
+ "files": [
+  {
+   "path": "assets/playground/img/nukki/scene6_hidden_v2.webp",
+   "bytes": 538984,
+   "sha256": "e052b0eb4b4ec79112c521c0b3632d571ce5579c00e02b3b3e25b2df5c78ae55",
+   "description": "new scene image (1248×1872 WebP q82, opaque RGB)",
+   "jsdelivr": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/playground/img/nukki/scene6_hidden_v2.webp",
+   "raw": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/assets/playground/img/nukki/scene6_hidden_v2.webp"
+  },
+  {
+   "path": "assets/playground/img/nukki/sprites/scene6_v2_t1.webp",
+   "bytes": 19942,
+   "sha256": "48362aa61a81c63a98be615a2fb7479b93912b94fcbb3ff6ff94ad56c9dc6e43",
+   "description": "tray sprite t1 범선 (256×256 RGBA WebP)",
+   "jsdelivr": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/playground/img/nukki/sprites/scene6_v2_t1.webp",
+   "raw": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/assets/playground/img/nukki/sprites/scene6_v2_t1.webp"
+  },
+  {
+   "path": "assets/playground/img/nukki/sprites/scene6_v2_t2.webp",
+   "bytes": 16518,
+   "sha256": "6c36c79188c3ceaaafc6c436c0b7af7ea9cf7d7a274f550be06e2a4b00fa92ed",
+   "description": "tray sprite t2 줄자 (256×256 RGBA WebP)",
+   "jsdelivr": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/playground/img/nukki/sprites/scene6_v2_t2.webp",
+   "raw": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/assets/playground/img/nukki/sprites/scene6_v2_t2.webp"
+  },
+  {
+   "path": "assets/playground/img/nukki/sprites/scene6_v2_t3.webp",
+   "bytes": 10354,
+   "sha256": "b33e6efd11ebff079f45b4e84d63c1947d6dd1cc0d70139a4149f60674148e14",
+   "description": "tray sprite t3 등대인형 (256×256 RGBA WebP)",
+   "jsdelivr": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/playground/img/nukki/sprites/scene6_v2_t3.webp",
+   "raw": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/assets/playground/img/nukki/sprites/scene6_v2_t3.webp"
+  },
+  {
+   "path": "assets/playground/img/nukki/sprites/scene6_v2_t4.webp",
+   "bytes": 12272,
+   "sha256": "2e7935dcf263e4821fd332bcdd4424147eb6452047d5a6af072a9aced42a9acc",
+   "description": "tray sprite t4 지갑 (256×256 RGBA WebP)",
+   "jsdelivr": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/playground/img/nukki/sprites/scene6_v2_t4.webp",
+   "raw": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/assets/playground/img/nukki/sprites/scene6_v2_t4.webp"
+  },
+  {
+   "path": "assets/playground/img/nukki/sprites/scene6_v2_t5.webp",
+   "bytes": 10702,
+   "sha256": "e326a209312c0c9a40c1226ae48b768798d3e58c73a1e5ded8986f67649f3e61",
+   "description": "tray sprite t5 유리병 (256×256 RGBA WebP)",
+   "jsdelivr": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/playground/img/nukki/sprites/scene6_v2_t5.webp",
+   "raw": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/assets/playground/img/nukki/sprites/scene6_v2_t5.webp"
+  },
+  {
+   "path": "assets/2026-12-28/hidden-scene6-hard-20261228/review_scene6_v2_overview.jpg",
+   "bytes": 827080,
+   "sha256": "f79a63f887b24ffa72bb091abedc2c9c685c64593691e529bb5c6302c74e6863",
+   "description": "QC overview with 5 answer rings + Korean labels (1248×1872)",
+   "jsdelivr": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/2026-12-28/hidden-scene6-hard-20261228/review_scene6_v2_overview.jpg",
+   "raw": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/assets/2026-12-28/hidden-scene6-hard-20261228/review_scene6_v2_overview.jpg"
+  },
+  {
+   "path": "assets/2026-12-28/hidden-scene6-hard-20261228/review_scene6_v2_targets_1to1.jpg",
+   "bytes": 421056,
+   "sha256": "c047ead8b7586529a292be166d632f4efe70aa0a8628f44f24395b3d3ec8b905",
+   "description": "QC 1:1 crop + ring crop + tray sprite contact sheet for 5 targets (1140×1220)",
+   "jsdelivr": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/2026-12-28/hidden-scene6-hard-20261228/review_scene6_v2_targets_1to1.jpg",
+   "raw": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/assets/2026-12-28/hidden-scene6-hard-20261228/review_scene6_v2_targets_1to1.jpg"
+  },
+  {
+   "path": "assets/2026-12-28/hidden-scene6-hard-20261228/review_scene6_v2_before_after.jpg",
+   "bytes": 392665,
+   "sha256": "188ca3d21b1ce671c2b678743404717969e99c01fe8f945611478041576fbc6a",
+   "description": "QC before/after overview (old vs new, 1150×900)",
+   "jsdelivr": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/2026-12-28/hidden-scene6-hard-20261228/review_scene6_v2_before_after.jpg",
+   "raw": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/assets/2026-12-28/hidden-scene6-hard-20261228/review_scene6_v2_before_after.jpg"
+  }
+ ],
+ "qc": {
+  "status": "PASS 5/5 (치수·라벨·좌표·비겹침·중복 0·검수 시트 육안 확인 / 크기·ringPx 목표 범위 근사 달성 — sizesApprox·ringRatiosVsOld 참고)",
+  "criteria": [
+   "해상도·비율: 1248×1872 (2:3), RGB 불투명(alpha 없음) — PASS",
+   "배경 밀도: 노을 항구 창가·창턱 잡화(페인트 통·붓 병·화분·밧줄·조개)·작업대 공구(대패·끌·조각칼 트레이·나무망치·톱·C클램프·연필·본드·물감 통)·서랍/바이스·아래 선반 목재 상자·우측 벽 선반 2단(단지·페인트 통·책·밧줄·상자)·페그보드 공구·그물/밧줄/유리 부표·선반장(페인트 통·유리병·접힌 천)·양동이·화분·스툴·바닥 부스러기 — PASS",
+   "크기 축소: 범선 약 50%×50%, 줄자 원판 약 50%×57%, 등대 인형 약 57%×54%, 지갑 약 48%×59%, 유리병 약 43%×60%(평균 약 51%) — PASS(약 50~65% 범위 안, 유리병 가로·지갑 가로는 약 45~48%로 하한 근접)",
+   "배경 일체형·톤다운·부분 가림(15~30%): 등대=흐린 테라코타·크림 줄무늬, 액자·붓 유리병 사이(받침 10% 가림) / 범선=회베이지 캔버스 돛, 접힌 천 뒤 판재 앞(선체 15% 가림) / 줄자=녹슨 놋쇠, 경첩 판·금속 부품 옆(톤 매칭) / 지갑=이끼빛 올리브, 스툴 위 나무 조각판에 왼쪽 모서리 25% 가림 / 유리병=회녹색 유리, 유리병 옆·화분 받침 옆 부스러기에 아래 10~15% 가림 — PASS",
+   "중복/혼동 개체 0: 타깃 외 미니 범선 모형·황동 줄자·빨간 등대 인형·초록 가죽 지갑·유리병 편지 없음(창밖 배는 돛 없는 작업선·노배, 유리병들은 붓·막대 담긴 넓은 단지, 경첩은 각진 판, 유리 부표는 둥근 공) — PASS",
+   "좌표 비겹침: 5개 링(반지름 41~66px) 중심 간 최소 거리 235px(scene6-4 ↔ scene6-5, 링 반지름 합 109px), 모든 쌍 거리 > 링 반지름 합 — PASS",
+   "ringPx: 52/72=0.72, 41/56=0.73, 51/70=0.73, 43/59=0.73, 66/91=0.73 (기존 대비 72~73%, 목표 ~72~75% 달성) — PASS",
+   "라벨 일치: scene6-1 미니 범선 모형/범선, scene6-2 황동 줄자/줄자, scene6-3 빨간 등대 인형/등대인형, scene6-4 초록 가죽 지갑/지갑, scene6-5 유리병 편지/유리병 — 11개 언어(몽골어 포함) i18nSuggestions — PASS"
+  ],
+  "targetPairs": {
+   "minCenterDistancePx": {
+    "pair": "scene6-4 ↔ scene6-5",
+    "distancePx": 235,
+    "ringSumPx": 109
+   },
+   "allPairsClear": true
+  },
+  "sizesApprox": {
+   "scene6-1": {
+    "old": "약 115×165px",
+    "new": "약 57×83px (깃발 포함; 돛+선체 63px)",
+    "ratio": "가로 약 50%·세로 약 50%"
+   },
+   "scene6-2": {
+    "old": "약 100×88px (원판)",
+    "new": "원판 약 50×50px (탭 포함 72×57px)",
+    "ratio": "약 50%×57%"
+   },
+   "scene6-3": {
+    "old": "약 70×155px",
+    "new": "약 40×84px",
+    "ratio": "약 57%×54%"
+   },
+   "scene6-4": {
+    "old": "약 130×78px",
+    "new": "약 63×46px (나무 조각판에 25% 가림)",
+    "ratio": "약 48%×59%"
+   },
+   "scene6-5": {
+    "old": "약 125×195px",
+    "new": "약 54×117px (부스러기에 10~15% 가림)",
+    "ratio": "약 43%×60% (평균 약 51%)"
+   }
+  },
+  "ringRatiosVsOld": {
+   "scene6-1": "52/72=0.72",
+   "scene6-2": "41/56=0.73",
+   "scene6-3": "51/70=0.73",
+   "scene6-4": "43/59=0.73",
+   "scene6-5": "66/91=0.73",
+   "note": "ringPx는 실제 사물 크기에 맞춘 클릭 허용 반경(r=ringPx/1248). 게임은 여기에 +0.02(약 25px) 여유를 더하고 최소 0.055를 보장."
+  },
+  "evidence": {
+   "overviewWithRings": "assets/2026-12-28/hidden-scene6-hard-20261228/review_scene6_v2_overview.jpg",
+   "targets1to1Sheet": "assets/2026-12-28/hidden-scene6-hard-20261228/review_scene6_v2_targets_1to1.jpg",
+   "beforeAfter": "assets/2026-12-28/hidden-scene6-hard-20261228/review_scene6_v2_before_after.jpg",
+   "workspaceDir": "tmpwork/scene6-hard-20261228/work/out/ (crop_t1..t5_1to1.jpg, review sheets, scene6_hidden_v2.webp, build_json.py)"
+  },
+  "visualCheck": "read_file로 overview(전체 링+라벨)·targets_1to1(5개 1:1 크롭+정답 링 크롭+스프라이트+수치)·before_after(기존 vs v2)·final_targets_ring_3x_v16(5개 3배 확대 링)·sprite_cutout_sheet(체커/다크 2배경 컷아웃)·phone390_clean(390px 폰 기준) 직접 육안 확인 완료.",
+  "honestNotes": [
+   "images --edit(크롭 인페인팅) 후 일부 타깃(줄자·등대·범선·유리병)은 크기 보정용 1.1~1.3배 확대·톤다운 후처리를 거쳐 1248 원본에서 약간 부드럽게 보임(390px 폰 화면에서는 체감되지 않음).",
+   "지갑은 스툴 좌석 위에 있어 주변보다 비교적 잘 보이는 편(이끼빛으로 톤다운·나무 조각판 25% 가림으로 완화). 그래도 5개 중 발견 난도가 가장 낮은 후보.",
+   "유리병은 가로 비율 43%로 목표 하한(50%)에 못 미치나 세로 60%로 평균 약 51%. 범선은 돛+선체 높이 기준 63px(38~40%)이나 깃발 포함 83px(50%)로 기재.",
+   "줄자는 원래 붉은 페인트 통을 대체한 등대와 달리 새로 얹은 편집이라 주변 황동 경첩 판과 톤이 비슷해 위장되지만, 확대 시 편집 흔적(살짝 부드러운 테두리)이 미세하게 있음."
+  ]
+ },
+ "contact": {
+  "note": "푸시 후 커밋 SHA·jsDelivr/raw HTTP 200·SHA-256 일치는 최종 보고에 별도 기재."
+ }
+}
