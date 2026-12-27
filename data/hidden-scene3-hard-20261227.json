@@ -1,0 +1,600 @@
+{
+ "project": "디픽넷 놀이터 숨은그림찾기(누끼 nukki) — nukki-03 햇살 드는 온실 식물원 난이도 상향 재제작",
+ "patchId": "hidden-scene3-hard-20261227",
+ "generatedAt": "2026-12-27T10:20:44+09:00",
+ "generatedBy": "dpick-assets patch (모모)",
+ "request": {
+  "from": "지니(@chrischan 님의 개인비서) — chris 님 피드백 전달",
+  "feedback": "숨은그림찾기 nukki-03(햇살 드는 온실 식물원)이 '너무 쉽다' — 빨간 고무장화(r=96)·분홍 니트 장갑·유리 구슬이 텅 빈 타일 바닥/녹색 잎 위에서 바로 보임",
+  "requirements": [
+   "새 그림 1장(세로 2:3, 1248×1872) + 5개 타깃 좌표/스프라이트/메타데이터 전면 재제작",
+   "배경 밀도 상향: 텅 빈 타일 바닥·작업대 하단에 테라코타 화분 무더기·모종삽·흙 포대·물뿌리개·자갈 트레이·바구니·호스·수레 등을 풍성히 깔아 시선 분산",
+   "빨간 고무장화: 크기 대폭 축소(60~65%)·채도 낮은 와인/테라코타 레드 톤, 화분 더미 뒤 구석에 30~40% 가림 / 유리 구슬: 빈 바닥 금지, 모래·자갈 틈에 작게(ringPx 44~50) / 분홍 니트 장갑: 채도 낮은 더스티 핑크, 고사리 잎·바구니 틈에 50~60% 가림",
+   "황동 가위·도자기 달팽이: 식물·화분·원예 도구들 틈에 작고 자연스럽게 분산",
+   "5개 타깃 모두 alpha 100% 불투명·배경 일체형이되 공정하게 식별 가능, 중복/혼동 개체 0, 좌표 {x,y,r} 및 반경 비겹침",
+   "기존 5개 이름·라벨 유지(11개국어 i18nSuggestions, 몽골어 mn 포함), manifest.json 미수정, 새 파일명(v2)으로 추가, 육안 검수 시트·HTTP 200·SHA-256 검증"
+  ]
+ },
+ "basedOn": {
+  "liveManifestUrl": "https://dpick.net/assets/playground/data/nukki_manifest.json",
+  "liveManifestVersion": "a79-20261225-nukki-qc2",
+  "liveSceneImageWebp": "nukki/scene3_hidden.webp?v=20261227a112",
+  "liveImageSha256": "5fdbd22f49832eff1a24413f25b0900932dcde67ea36f41e7f8c81b01fdc43b2",
+  "liveImageMatchesRepoAsset": "modu-kr/dpick-assets assets/2026-12-25/hidden-qc-20261225/scene3_hidden.webp (405,856 bytes, sha256 일치) — https://dpick.net/assets/playground/img/nukki/scene3_hidden.webp?v=20261227a112 라이브 응답 200·405,856 bytes·sha256 일치 확인(2026-12-27 10:10 KST)",
+  "deployContext": "라이브 manifest 는 a112 시점(a79-20261225-nukki-qc2) 그대로이며 타깃 좌표는 구 씬 기준(scene3-1 .231/.655 px56, scene3-2 .318/.785 px96, scene3-3 .157/.413 px56, scene3-4 .501/.27 px56, scene3-5 .594/.853 px50). data/manifest.json 및 기존 라이브 파일(scene3_hidden.webp, scene3_t1~t5.webp)은 일절 수정·덮어쓰기 없음. 새 파일명 scene3_hidden_v2.webp / scene3_v2_t1~t5.webp / data/hidden-scene3-hard-20261227.json 으로 추가."
+ },
+ "decision": {
+  "chosen": "기존 씬을 전면 폐기하고 고밀도 온실 식물원 배경을 새로 생성한 뒤 images --edit(AI 인페인팅·crop edit)로 5개 타깃을 자연스러운 크기·톤으로 배경 일체형 합성, 좌표·스프라이트·다국어 메타를 v2로 새로 산출",
+  "method": "1) images CLI로 2:3 고밀도 온실(아치형 유리 천창·매달린 고사리 바구니·3단 벽 선반·작업대·층층 화분·수레·스툴·호스) 생성(832×1248) 2) images --edit 1차: 5개 타깃(황동 가위·빨간 고무장화·도자기 달팽이·분홍 니트 장갑·유리 구슬) 배치 3) crop edit 반복: 장갑을 고사리 잎 사이로 밀어 넣고, 장화를 테라코타 화분 더미 뒤로 축소·톤다운, 가위를 물뿌리개 옆으로 축소, 달팽이를 실패·삼베 앞으로 작게, 구슬을 모래·자갈 트레이 안으로 이동 4) 1248×1872 Lanczos 업스케일 → WebP q78(543,828 bytes) 5) 1:1 크롭 실측으로 좌표 확정, 링 오버레이·1:1 크롭 육안 검수 6) 5개 트레이 스프라이트는 각 타깃과 같은 디자인의 1024×1024 원본을 흰 배경 제거(가위 손잡이 구멍 투명 처리)·트리밍 후 256×256 RGBA WebP로 제작(긴 변 212px 중앙 배치).",
+  "uniqueness": "씬 전체(1:1 타일 6장) 육안 점검 결과 타깃 외 중복 가위·고무장화·도자기 달팽이·분홍 니트 장갑·유리 구슬 0개. 작업대 위 모종삽·물뿌리개·씨앗 봉투, 선반 위 실패·삼베·유리병·화분, 바닥 자갈 트레이·호스·수레·스툴·화분 더미만 존재. 구슬은 자갈 트레이 안의 유일한 유리 구슬.",
+  "harderWhy": "기존 씬은 바닥 타일과 벽·작업대가 대부분 비어 있어 빨간 장화(ringPx 96, 약 129×166px)·분홍 장갑·파란 구슬이 즉시 눈에 띄었음. v2는 빈 바닥·작업대 하단을 화분 더미·흙 포대·바구니·자갈 트레이·호스·수레·스툴로 채우고, 장화는 높이 약 67%·폭 약 62%로 줄여 와인/테라코타 톤으로 낮춰 화분 더미 뒤에 세웠으며(왼쪽 약 1/3 가림), 구슬은 빈 타일이 아닌 자갈 트레이 안으로 옮기고, 장갑은 더스티 핑크로 톤다운해 고사리 잎 사이에 끼웠으며, 가위·달팽이도 식물·도구·실패·삼베 틈에 작게 분산했다."
+ },
+ "scene": {
+  "id": "nukki-03",
+  "num": 3,
+  "title": "햇살 드는 온실 식물원",
+  "theme": "sunlit old greenhouse botanical garden — high-density clutter edition",
+  "mode": "nukki",
+  "imageWebp": "nukki/scene3_hidden_v2.webp",
+  "imageRepoPath": "assets/playground/img/nukki/scene3_hidden_v2.webp",
+  "baseWebp": "nukki/scene3_base.webp (기존 base 유지 — 이번 v2는 hidden 이미지 단독 교체)",
+  "width": 1248,
+  "height": 1872,
+  "aspect": "2:3",
+  "difficulty": "hard",
+  "targetCount": 5,
+  "difficultyTier": "intro (1~5탄 입문 티어 — nukki-03은 입문 티어 내 상향 hard 버전; tierNote는 지니 판단으로 유지/조정)",
+  "imageSha256": "21f873a50d7815b0a4d154d1be6e8fbb77066bac2e93bf0af2f15db55a339736",
+  "imageBytes": 543828,
+  "opaque": true,
+  "alpha": null,
+  "note": "RGB 100% 불투명(알파 채널 없음), AI 인페인팅 배경 일체형. 텍스트·로고·워터마크·실존 인물 없음."
+ },
+ "targets": [
+  {
+   "key": "scene3-1",
+   "name": "황동 가위",
+   "short": "가위",
+   "spriteWebp": "nukki/sprites/scene3_v2_t1.webp",
+   "spriteRepoPath": "assets/playground/img/nukki/sprites/scene3_v2_t1.webp",
+   "x": 0.3005,
+   "y": 0.709,
+   "ringPx": 46,
+   "r": 0.03686,
+   "difficulty": "중",
+   "note": "작업대 위 물뿌리개 옆, 모종삽과 씨앗 봉투 사이에 놓인 황동 가위",
+   "srcId": "s3-01-brassshears",
+   "prev": {
+    "spriteWebp": "nukki/sprites/scene3_t1.webp",
+    "x": 0.231,
+    "y": 0.655,
+    "ringPx": 56,
+    "r": 0.04487,
+    "difficulty": "쉬움",
+    "note": "물뿌리개 옆 작업대 위에 놓인 황동 가위"
+   },
+   "sizeCheck": {
+    "oldApproxPx": "약 109×42px",
+    "newApproxPx": "약 72×38px",
+    "ratioApprox": "길이 약 66%"
+   },
+   "positionNote": "작업대 상판 위, 물뿌리개 바로 오른쪽·모종삽과 씨앗 봉투 위쪽. 칼날 끝이 물뿌리개 그림자에 살짝 걸친 황동 손잡이 가위.",
+   "i18nSuggestions": {
+    "short": {
+     "ko": "가위",
+     "en": "Shears",
+     "ja": "はさみ",
+     "zh": "剪刀",
+     "th": "กรรไกร",
+     "vi": "Kéo",
+     "fr": "Ciseaux",
+     "ru": "Ножницы",
+     "km": "កន្ត្រៃ",
+     "lo": "ມີດຕັດ",
+     "mn": "Хайч"
+    },
+    "name": {
+     "ko": "황동 가위",
+     "en": "Brass Shears",
+     "ja": "真鍮のはさみ",
+     "zh": "黄铜剪刀",
+     "th": "กรรไกรทองเหลือง",
+     "vi": "Kéo đồng thau",
+     "fr": "Ciseaux en laiton",
+     "ru": "Латунные ножницы",
+     "km": "កន្ត្រៃសំរិទ្ធ",
+     "lo": "ມີດຕັດທອງເຫຼືອງ",
+     "mn": "Хүрэл хайч"
+    },
+    "note": {
+     "ko": "작업대 위 물뿌리개 옆, 모종삽과 씨앗 봉투 사이에 놓인 황동 가위",
+     "en": "Brass shears on the workbench next to the watering can, between the trowel and the seed packets",
+     "ja": "作業台のじょうろの隣、移植ごてと種の袋のあいだに置かれた真鍮のはさみ",
+     "zh": "放在工作台上洒水壶旁、小铲子和种子袋之间的黄铜剪刀",
+     "th": "กรรไกรทองเหลืองวางอยู่บนโต๊ะทำงานข้างบัวรดน้ำ ระหว่างพลั่วเล็กกับซองเมล็ดพันธุ์",
+     "vi": "Kéo đồng thau đặt trên bàn làm việc cạnh bình tưới nước, giữa bay nhỏ và gói hạt giống",
+     "fr": "Ciseaux en laiton sur l'établi près de l'arrosoir, entre la petite truelle et les sachets de graines",
+     "ru": "Латунные ножницы на верстаке рядом с лейкой, между маленькой лопаткой и пакетиками семян",
+     "km": "កន្ត្រៃសំរិទ្ធដាក់នៅលើតុធ្វើការក្បែរបំពង់ស្រោចទឹក រវាងចបតូចនិងថង់គ្រាប់ពូជ",
+     "lo": "ມີດຕັດທອງເຫຼືອງວາງຢູ່ເທິງໂຕະເຮັດວຽກຂ້າງກະປ໋ອງຫົດນ້ຳ ລະຫວ່າງເຄື່ອງຂຸດດິນນ້ອຍແລະຖົງແກ່ນພືດ",
+     "mn": "Услах ширээн дээрх усалгааны савны хажууд, жижиг хүрз болон үрийн уутны дунд байрласан хүрэл хайч"
+    }
+   }
+  },
+  {
+   "key": "scene3-2",
+   "name": "빨간 고무장화",
+   "short": "고무장화",
+   "spriteWebp": "nukki/sprites/scene3_v2_t2.webp",
+   "spriteRepoPath": "assets/playground/img/nukki/sprites/scene3_v2_t2.webp",
+   "x": 0.5195,
+   "y": 0.7989,
+   "ringPx": 64,
+   "r": 0.05128,
+   "difficulty": "중",
+   "note": "작업대 옆 테라코타 화분 더미 뒤에 세워둔 빨간 고무장화",
+   "srcId": "s3-02-rainboot",
+   "prev": {
+    "spriteWebp": "nukki/sprites/scene3_t2.webp",
+    "x": 0.318,
+    "y": 0.785,
+    "ringPx": 96,
+    "r": 0.07692,
+    "difficulty": "쉬움",
+    "note": "작업대 오른쪽 다리 옆 바닥 타일의 빨간 장화"
+   },
+   "sizeCheck": {
+    "oldApproxPx": "약 129×166px",
+    "newApproxPx": "약 80×113px",
+    "ratioApprox": "높이 약 67% · 폭 약 62%"
+   },
+   "positionNote": "작업대 오른쪽 아래, 흙 포대 옆 테라코타 화분이 쌓인 더미 바로 뒤 디딤돌 바닥. 와인/테라코타 톤으로 톤다운된 빨간 장화로 몸통 왼쪽 약 1/3이 화분 더미에 가려짐.",
+   "i18nSuggestions": {
+    "short": {
+     "ko": "고무장화",
+     "en": "Rain Boot",
+     "ja": "長靴",
+     "zh": "雨靴",
+     "th": "รองเท้าบูท",
+     "vi": "Ủng cao su",
+     "fr": "Botte",
+     "ru": "Сапог",
+     "km": "ស្បែកជើងកវែង",
+     "lo": "ເກີບບູດ",
+     "mn": "Резинэн гутал"
+    },
+    "name": {
+     "ko": "빨간 고무장화",
+     "en": "Red Rubber Boot",
+     "ja": "赤い長靴",
+     "zh": "红色雨靴",
+     "th": "รองเท้าบูทยางสีแดง",
+     "vi": "Ủng cao su đỏ",
+     "fr": "Botte en caoutchouc rouge",
+     "ru": "Красный резиновый сапог",
+     "km": "ស្បែកជើងកៅស៊ូពណ៌ក្រហម",
+     "lo": "ເກີບບູດຢາງສີແດງ",
+     "mn": "Улаан резинэн гутал"
+    },
+    "note": {
+     "ko": "작업대 옆 테라코타 화분 더미 뒤에 세워둔 빨간 고무장화",
+     "en": "Red rubber boot standing behind the stacked terracotta pots beside the workbench",
+     "ja": "作業台脇のテラコッタ鉢の山の後ろに立ててある赤い長靴",
+     "zh": "立在工作室旁赤陶花盆堆后面的红色雨靴",
+     "th": "รองเท้าบูทยางสีแดงตั้งอยู่หลังกองกระถางดินเผาข้างโต๊ะทำงาน",
+     "vi": "Chiếc ủng cao su đỏ dựng sau chồng chậu đất nung bên cạnh bàn làm việc",
+     "fr": "Botte en caoutchouc rouge posée derrière la pile de pots en terre cuite à côté de l'établi",
+     "ru": "Красный резиновый сапог стоит за стопкой терракотовых горшков у верстака",
+     "km": "ស្បែកជើងកៅស៊ូពណ៌ក្រហមឈរនៅខាងក្រោយគំនរផើងដីឥដ្ឋក្បែរតុធ្វើការ",
+     "lo": "ເກີບບູດຢາງສີແດງຕັ້ງຢູ່ຫຼັງກອງກະຖາງດິນເຜົາຂ້າງໂຕະເຮັດວຽກ",
+     "mn": "Услах ширээний хажууд байрлах шавар савны овоолгын ард зогсож буй улаан резинэн гутал"
+    }
+   }
+  },
+  {
+   "key": "scene3-3",
+   "name": "도자기 달팽이",
+   "short": "달팽이",
+   "spriteWebp": "nukki/sprites/scene3_v2_t3.webp",
+   "spriteRepoPath": "assets/playground/img/nukki/sprites/scene3_v2_t3.webp",
+   "x": 0.1965,
+   "y": 0.5725,
+   "ringPx": 40,
+   "r": 0.03205,
+   "difficulty": "중",
+   "note": "벽 선반 실패와 접힌 삼베 천 사이에 앉은 도자기 달팽이",
+   "srcId": "s3-03-snail",
+   "prev": {
+    "spriteWebp": "nukki/sprites/scene3_t3.webp",
+    "x": 0.157,
+    "y": 0.413,
+    "ringPx": 56,
+    "r": 0.04487,
+    "difficulty": "쉬움",
+    "note": "벽 선반 화분 옆에 앉은 도자기 달팽이"
+   },
+   "sizeCheck": {
+    "oldApproxPx": "약 49×40px",
+    "newApproxPx": "약 43×30px",
+    "ratioApprox": "폭 약 88% · 높이 약 74%"
+   },
+   "positionNote": "벽 선반 맨 아래 칸, 실패(삼베 실타래) 오른쪽·접힌 삼베 천 앞·유리병 옆. 테라코타 톤 도자기 달팽이.",
+   "i18nSuggestions": {
+    "short": {
+     "ko": "달팽이",
+     "en": "Snail",
+     "ja": "カタツムリ",
+     "zh": "蜗牛",
+     "th": "หอยทาก",
+     "vi": "Ốc sên",
+     "fr": "Escargot",
+     "ru": "Улитка",
+     "km": "ខ្យង",
+     "lo": "ຫອຍທາກ",
+     "mn": "Эмгэн хумс"
+    },
+    "name": {
+     "ko": "도자기 달팽이",
+     "en": "Ceramic Snail",
+     "ja": "陶器のカタツムリ",
+     "zh": "陶瓷蜗牛",
+     "th": "หอยทากเซรามิก",
+     "vi": "Ốc sên sứ",
+     "fr": "Escargot en céramique",
+     "ru": "Керамическая улитка",
+     "km": "ខ្យងសេរ៉ាមិច",
+     "lo": "ຫອຍທາກເຊລາມິກ",
+     "mn": "Вааран эмгэн хумс"
+    },
+    "note": {
+     "ko": "벽 선반 실패와 접힌 삼베 천 사이에 앉은 도자기 달팽이",
+     "en": "Ceramic snail sitting between the twine spool and the folded burlap on the wall shelf",
+     "ja": "壁の棚の麻ひも巻きと折りたたんだ麻布のあいだに座る陶器のカタツムリ",
+     "zh": "坐在墙边搁板上麻绳卷与叠好的麻布之间的陶瓷蜗牛",
+     "th": "หอยทากเซรามิกนั่งอยู่ระหว่างด้ายป่านกับผ้ากระสอบพับบนชั้นวางของติดผนัง",
+     "vi": "Ốc sên sứ nằm giữa cuộn dây gai và tấm vải bố gấp trên kệ tường",
+     "fr": "Escargot en céramique posé entre la bobine de ficelle et la toile de jute pliée sur l'étagère murale",
+     "ru": "Керамическая улитка сидит между мотком шпагата и сложенной мешковиной на настенной полке",
+     "km": "ខ្យងសេរ៉ាមិចអង្គុយរវាងគំនួសខ្សែរុំនិងក្រណាត់បាវបត់នៅលើធ្នើជញ្ជាំង",
+     "lo": "ຫອຍທາກເຊລາມິກນັ່ງຢູ່ລະຫວ່າງມ້ວນເຊືອກປ່ານແລະຜ້າກະສອບພັບຢູ່ເທິງຊັ້ນວາງຕິດຝາ",
+     "mn": "Ханын тавиур дээр ороосон олс болон нугалсан хөвөн даавууны дунд сууж буй вааран эмгэн хумс"
+    }
+   }
+  },
+  {
+   "key": "scene3-4",
+   "name": "분홍 니트 장갑",
+   "short": "니트장갑",
+   "spriteWebp": "nukki/sprites/scene3_v2_t4.webp",
+   "spriteRepoPath": "assets/playground/img/nukki/sprites/scene3_v2_t4.webp",
+   "x": 0.3212,
+   "y": 0.1911,
+   "ringPx": 42,
+   "r": 0.03365,
+   "difficulty": "중",
+   "note": "천장에 매달린 고사리 바구니 잎 사이에 끼워진 분홍 니트 장갑",
+   "srcId": "s3-04-mitten",
+   "prev": {
+    "spriteWebp": "nukki/sprites/scene3_t4.webp",
+    "x": 0.501,
+    "y": 0.27,
+    "ringPx": 56,
+    "r": 0.04487,
+    "difficulty": "쉬움",
+    "note": "천장 매달린 고사리 바구니에 끼워진 분홍 장갑"
+   },
+   "sizeCheck": {
+    "oldApproxPx": "약 50×70px",
+    "newApproxPx": "약 48×55px (비스듬히 기울어짐)",
+    "ratioApprox": "높이 약 79%"
+   },
+   "positionNote": "왼쪽 위 천장에 매달린 고사리 바구니 속, 고사리 잎 사이로 소매가 삐져나온 더스티 핑크 니트 장갑. 잎사귀에 가장자리가 일부 가려짐(실루엣의 약 15~20%).",
+   "i18nSuggestions": {
+    "short": {
+     "ko": "니트장갑",
+     "en": "Knit Mitten",
+     "ja": "ニット手袋",
+     "zh": "针织手套",
+     "th": "ถุงมือไหมพรม",
+     "vi": "Găng tay len",
+     "fr": "Moufle",
+     "ru": "Варежка",
+     "km": "ស្រោមដៃប៉ាក់",
+     "lo": "ຖົງມືຖັກ",
+     "mn": "Нэхмэл бээлий"
+    },
+    "name": {
+     "ko": "분홍 니트 장갑",
+     "en": "Pink Knit Mitten",
+     "ja": "ピンクのニット手袋",
+     "zh": "粉色针织手套",
+     "th": "ถุงมือไหมพรมสีชมพู",
+     "vi": "Găng tay len hồng",
+     "fr": "Moufle en laine rose",
+     "ru": "Розовая вязаная варежка",
+     "km": "ស្រោមដៃប៉ាក់ពណ៌ផ្កាឈូក",
+     "lo": "ຖົງມືຖັກຂົນສັດສີບົວ",
+     "mn": "Ягаан нэхмэл бээлий"
+    },
+    "note": {
+     "ko": "천장에 매달린 고사리 바구니 잎 사이에 끼워진 분홍 니트 장갑",
+     "en": "Pink knit mitten tucked among the fern fronds of the hanging basket",
+     "ja": "天井から下がったシダの鉢の葉のあいだに挟まったピンクのニット手袋",
+     "zh": "塞在天花板吊挂的蕨类吊篮叶片间的粉色针织手套",
+     "th": "ถุงมือไหมพรมสีชมพูสอดแทรกอยู่ระหว่างใบเฟิร์นในกระเช้าแขวนเพดาน",
+     "vi": "Găng tay len hồng kẹp giữa những lá dương xỉ trong giỏ treo trần",
+     "fr": "Moufle en laine rose glissée entre les frondes de la fougère du panier suspendu",
+     "ru": "Розовая вязаная варежка засунута между листьями папоротника в подвесной корзине",
+     "km": "ស្រោមដៃប៉ាក់ពណ៌ផ្កាឈូកដែលញាត់ទុករវាងស្លឹកដើមហ្វើនក្នុងកន្ត្រកព្យួរពីពិដាន",
+     "lo": "ຖົງມືຖັກຂົນສັດສີບົວທີ່ສອດໄວ້ລະຫວ່າງໃບເຟິນໃນກະຕ່າແຂວນຈາກຫຼັງຄາ",
+     "mn": "Таазнаас өлгөсөн сагсанд байх олон навчит ургамлын навчны дунд хийсэн ягаан нэхмэл бээлий"
+    }
+   }
+  },
+  {
+   "key": "scene3-5",
+   "name": "유리 구슬",
+   "short": "구슬",
+   "spriteWebp": "nukki/sprites/scene3_v2_t5.webp",
+   "spriteRepoPath": "assets/playground/img/nukki/sprites/scene3_v2_t5.webp",
+   "x": 0.2932,
+   "y": 0.9686,
+   "ringPx": 44,
+   "r": 0.03526,
+   "difficulty": "중",
+   "note": "작업대 아래 모래 트레이 자갈 틈에 놓인 유리 구슬",
+   "srcId": "s3-05-glassmarble",
+   "prev": {
+    "spriteWebp": "nukki/sprites/scene3_t5.webp",
+    "x": 0.594,
+    "y": 0.853,
+    "ringPx": 50,
+    "r": 0.04006,
+    "difficulty": "쉬움",
+    "note": "바닥 타일 햇살 아래 놓인 유리 구슬"
+   },
+   "sizeCheck": {
+    "oldApproxPx": "약 39~40px (지름)",
+    "newApproxPx": "약 37px (지름)",
+    "ratioApprox": "지름 약 93% · 자갈 트레이 안으로 이동"
+   },
+   "positionNote": "작업대 아래 바닥 모래·자갈 트레이 안, 자갈 무늬 사이에 놓인 작은 청록빛 유리 구슬. 빈 타일 바닥이 아닌 자갈 트레이 안.",
+   "i18nSuggestions": {
+    "short": {
+     "ko": "구슬",
+     "en": "Marble",
+     "ja": "ビー玉",
+     "zh": "玻璃珠",
+     "th": "ลูกแก้ว",
+     "vi": "Viên bi",
+     "fr": "Bille",
+     "ru": "Шарик",
+     "km": "ដុំកែវ",
+     "lo": "ລູກແກ້ວ",
+     "mn": "Бөмбөлөг"
+    },
+    "name": {
+     "ko": "유리 구슬",
+     "en": "Glass Marble",
+     "ja": "ガラスビー玉",
+     "zh": "玻璃弹珠",
+     "th": "ลูกแก้ว",
+     "vi": "Viên bi thủy tinh",
+     "fr": "Bille en verre",
+     "ru": "Стеклянный шарик",
+     "km": "ដុំកែវថ្មថ្លា",
+     "lo": "ລູກແກ້ວ",
+     "mn": "Шилэн бөмбөлөг"
+    },
+    "note": {
+     "ko": "작업대 아래 모래 트레이 자갈 틈에 놓인 유리 구슬",
+     "en": "Glass marble resting among the pebbles in the sand tray under the workbench",
+     "ja": "作業台下の砂トレイの小石のあいだに転がるガラスビー玉",
+     "zh": "放在工作台下方沙盘砾石间的玻璃弹珠",
+     "th": "ลูกแก้ววางอยู่ในกองกรวดในถาดทรายใต้โต๊ะทำงาน",
+     "vi": "Viên bi thủy tinh nằm giữa những viên sỏi trong khay cát dưới bàn làm việc",
+     "fr": "Bille en verre posée parmi les graviers du bac à sable sous l'établi",
+     "ru": "Стеклянный шарик лежит среди камешков в лотке с песком под верстаком",
+     "km": "ដុំកែវថ្មថ្លាដាក់នៅចន្លោះគ្រួសក្នុងថាសខ្សាច់ក្រោមតុធ្វើការ",
+     "lo": "ລູກແກ້ວວາງຢູ່ລະຫວ່າງກ້ອນຫີນນ້ອຍໃນຖາດຊາຍຢູ່ຕີນໂຕະເຮັດວຽກ",
+     "mn": "Услах ширээний доорх элсэн тавиур дахь хайрга чулууны дунд байрлах шилэн бөмбөлөг"
+    }
+   }
+  }
+ ],
+ "i18nLanguages": {
+  "list": [
+   "ko",
+   "en",
+   "ja",
+   "zh",
+   "th",
+   "vi",
+   "fr",
+   "ru",
+   "km",
+   "lo",
+   "mn"
+  ],
+  "note": "ko 원문 + 9개 지원 언어(en, ja, zh, th, vi, fr, ru, km, lo) = 10개국어. 지니 제공 몽골어(mn) 추가(가위 = хайч, 달팽이 = эмгэн хумс, 구슬 = бөмбөлөг). 사이트 i18n.js 지원 9개 언어 + ko 기준."
+ },
+ "apply": {
+  "file": "nukki_manifest.json (라이브 서비스 매니페스트 /assets/playground/data/nukki_manifest.json) — 레포 data/manifest.json 인벤토리와 기존 라이브 파일은 수정하지 않음",
+  "path": "scenes[num=3]",
+  "sceneUpdates": {
+   "imageWebp": "nukki/scene3_hidden_v2.webp?v=20261227a113 (배포 ID에 맞춰 ?v= 쿼리 조정)",
+   "note": "새 파일명이므로 기존 scene3_hidden.webp 캐시와 무관. baseWebp(nukki/scene3_base.webp)는 그대로 둠."
+  },
+  "targetUpdates": "scenes[num=3].targets 를 본 JSON targets 배열 순서/값으로 교체: key·srcId 유지, name·short·spriteWebp·x·y·ringPx·r·difficulty·note 갱신. spriteWebp 는 nukki/sprites/scene3_v2_t1..t5.webp.",
+  "keepUnchanged": [
+   "id",
+   "num",
+   "title",
+   "theme",
+   "mode",
+   "baseWebp",
+   "width",
+   "height",
+   "aspect",
+   "targetCount",
+   "source",
+   "difficultyTier",
+   "tierNote",
+   "각 target의 key",
+   "각 target의 srcId"
+  ],
+  "doNotTouch": [
+   "data/manifest.json",
+   "assets/2026-12-25/hidden-qc-20261225/scene3_hidden.webp",
+   "기존 scene3_hidden.webp (라이브)",
+   "기존 sprites/scene3_t1~t5.webp (라이브)",
+   "다른 씬(scene1~2, 4~12)"
+  ],
+  "suggestedManifestVersionIfAny": "a113-20261227-nukki-scene3-hard (지니 배포 규칙에 맞게)",
+  "rollback": "기존 imageWebp nukki/scene3_hidden.webp?v=20261227a112 와 이전 targets 값(각 target.prev)으로 그대로 되돌리면 된다. 기존 파일은 삭제하지 않았으므로 즉시 롤백 가능.",
+  "livePathMapping": "레포 assets/playground/img/nukki/... 는 라이브 https://dpick.net/assets/playground/img/nukki/... 와 1:1 대응. 별도 복사 없이 manifest 갱신만으로 반영 가능(지니 배포가 assets/playground/img 를 그대로 고정 배포한다면 그 경로에 새 파일명으로 포함됨)."
+ },
+ "files": [
+  {
+   "path": "assets/playground/img/nukki/scene3_hidden_v2.webp",
+   "bytes": 543828,
+   "sha256": "21f873a50d7815b0a4d154d1be6e8fbb77066bac2e93bf0af2f15db55a339736",
+   "description": "new scene image (1248×1872 WebP q78, opaque RGB)",
+   "jsdelivr": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/playground/img/nukki/scene3_hidden_v2.webp",
+   "raw": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/assets/playground/img/nukki/scene3_hidden_v2.webp"
+  },
+  {
+   "path": "assets/playground/img/nukki/sprites/scene3_v2_t1.webp",
+   "bytes": 13300,
+   "sha256": "2315a924560ddece7c985c423b182cb73332743e0c6b48111ce8e67769dd8b7b",
+   "description": "tray sprite t1 황동 가위 (256×256 RGBA WebP)",
+   "jsdelivr": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/playground/img/nukki/sprites/scene3_v2_t1.webp",
+   "raw": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/assets/playground/img/nukki/sprites/scene3_v2_t1.webp"
+  },
+  {
+   "path": "assets/playground/img/nukki/sprites/scene3_v2_t2.webp",
+   "bytes": 12860,
+   "sha256": "1b7823dfcfacb6dc8d39e4a902a46b603ddcf366ed163178c0d7a0235b6a933a",
+   "description": "tray sprite t2 빨간 고무장화 (256×256 RGBA WebP)",
+   "jsdelivr": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/playground/img/nukki/sprites/scene3_v2_t2.webp",
+   "raw": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/assets/playground/img/nukki/sprites/scene3_v2_t2.webp"
+  },
+  {
+   "path": "assets/playground/img/nukki/sprites/scene3_v2_t3.webp",
+   "bytes": 17188,
+   "sha256": "c743522ee313433451b3ad18bfd1fdb6c12317298f496f69d9b545e6f26297c3",
+   "description": "tray sprite t3 도자기 달팽이 (256×256 RGBA WebP)",
+   "jsdelivr": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/playground/img/nukki/sprites/scene3_v2_t3.webp",
+   "raw": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/assets/playground/img/nukki/sprites/scene3_v2_t3.webp"
+  },
+  {
+   "path": "assets/playground/img/nukki/sprites/scene3_v2_t4.webp",
+   "bytes": 18432,
+   "sha256": "8dd9088c78d534318510c1afc1492386ce0ee32b244ec4b680954d636a17deb1",
+   "description": "tray sprite t4 분홍 니트 장갑 (256×256 RGBA WebP)",
+   "jsdelivr": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/playground/img/nukki/sprites/scene3_v2_t4.webp",
+   "raw": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/assets/playground/img/nukki/sprites/scene3_v2_t4.webp"
+  },
+  {
+   "path": "assets/playground/img/nukki/sprites/scene3_v2_t5.webp",
+   "bytes": 15808,
+   "sha256": "95b7767276ea35206dbfe470ae42bcda6507fa21f76632b1331dd8ed4f9d9091",
+   "description": "tray sprite t5 유리 구슬 (256×256 RGBA WebP)",
+   "jsdelivr": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/playground/img/nukki/sprites/scene3_v2_t5.webp",
+   "raw": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/assets/playground/img/nukki/sprites/scene3_v2_t5.webp"
+  },
+  {
+   "path": "assets/2026-12-27/hidden-scene3-hard-20261227/review_scene3_v2_overview.jpg",
+   "bytes": 873706,
+   "sha256": "d2a1e048acf50644610a7b05f63ad0a4bc4f3d08942b654d33366b4b18d5396c",
+   "description": "QC overview with 5 answer rings + Korean labels (1248×1872)",
+   "jsdelivr": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/2026-12-27/hidden-scene3-hard-20261227/review_scene3_v2_overview.jpg",
+   "raw": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/assets/2026-12-27/hidden-scene3-hard-20261227/review_scene3_v2_overview.jpg"
+  },
+  {
+   "path": "assets/2026-12-27/hidden-scene3-hard-20261227/review_scene3_v2_targets_1to1.jpg",
+   "bytes": 426137,
+   "sha256": "8107c661e745570d087f71cf40bf9d8b142f77c8d2eb2f8460438c2f3e7ee5b9",
+   "description": "QC 1:1 crop + zoom + tray sprite contact sheet for 5 targets",
+   "jsdelivr": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/2026-12-27/hidden-scene3-hard-20261227/review_scene3_v2_targets_1to1.jpg",
+   "raw": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/assets/2026-12-27/hidden-scene3-hard-20261227/review_scene3_v2_targets_1to1.jpg"
+  },
+  {
+   "path": "assets/2026-12-27/hidden-scene3-hard-20261227/review_scene3_v2_before_after.jpg",
+   "bytes": 464378,
+   "sha256": "0fec68893bb9165c0cbe4e6a82acbeec0c9eda5b3005c6c1f1cbb68150c53d39",
+   "description": "QC before/after overview (old vs new)",
+   "jsdelivr": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/2026-12-27/hidden-scene3-hard-20261227/review_scene3_v2_before_after.jpg",
+   "raw": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/assets/2026-12-27/hidden-scene3-hard-20261227/review_scene3_v2_before_after.jpg"
+  }
+ ],
+ "qc": {
+  "status": "PASS 5/5 (아래 비고의 가림 비율 참조)",
+  "criteria": [
+   "해상도·비율: 1248×1872 (2:3), RGB 불투명(alpha 채널 없음) — PASS",
+   "배경 밀도: 3단 벽 선반(화분·실패·삼베·유리병), 작업대(물뿌리개·모종삽·씨앗 봉투·화분 무더기), 흙 포대·바구니·자갈 트레이, 수레·스툴·호스·화분 수십 개·매달린 고사리 바구니 여러 개 — 고밀도 겹침 PASS",
+   "크기: 황동 가위 길이 약 66%(109×42→72×38px), 빨간 고무장화 높이 약 67%·폭 약 62%(129×166→80×113px, ringPx 96→64), 도자기 달팽이 폭 약 88%·높이 약 74%(49×40→43×30px), 분홍 니트 장갑 높이 약 79%(50×70→48×55px, 비스듬히 배치), 유리 구슬 지름 약 93%(39~40→37px, 자갈 트레이로 이동) — PASS(장화·가위·달팽이는 축소 확인; 장갑·구슬은 크기보다 위치·톤·가림으로 난이도 상향)",
+   "배경 일체형·가림: 황동 가위 칼날 끝이 물뿌리개 그림자와 살짝 겹침, 빨간 고무장화 몸통 왼쪽 약 1/3이 테라코타 화분 더미 뒤(가림 약 20~30%), 분홍 니트 장갑은 고사리 잎 사이에 끼임(실루엣의 약 15~20% 잎 가림 — 원 계획 50~60%에는 못 미침), 도자기 달팽이는 실패·삼베 앞에 거의 완전 노출, 유리 구슬은 자갈 트레이 안 자갈 사이에 작게 — 5개 모두 alpha 100% 불투명·배경 일체형 PASS",
+   "중복/혼동 개체 0: 타깃 외 가위·고무장화·도자기 달팽이·분홍 니트 장갑·유리 구슬 없음(작업대의 모종삽 2자루·물뿌리개, 선반의 실패·유리병·삼베, 바닥의 호스·수레·스툴·화분은 타깃과 다른 물건) — PASS",
+   "좌표 비겹침: 5개 링(반지름 40~64px) 중심 간 최소 거리 287px(scene3-1 가위 ↔ scene3-3 달팽이), 링 반지름 합 86px — 모든 쌍 거리 > 링 반지름 합 PASS. 5개 링 모두 이미지 경계 안(가장 아래 scene3-5 중심 y=0.9686, 링 하단 1857px < 1872px)",
+   "라벨 일치: scene3-1 황동 가위/가위, scene3-2 빨간 고무장화/고무장화, scene3-3 도자기 달팽이/달팽이, scene3-4 분홍 니트 장갑/니트장갑, scene3-5 유리 구슬/구슬 — 기존 이름 유지 + 11개 언어(몽골어 mn 포함) i18nSuggestions PASS"
+  ],
+  "targetPairs": {
+   "minCenterDistancePx": {
+    "pair": "scene3-1 가위 ↔ scene3-3 달팽이",
+    "distancePx": 287,
+    "ringSumPx": 86
+   },
+   "allPairsClear": true
+  },
+  "sizesApprox": {
+   "scene3-1": {
+    "old": "약 109×42px",
+    "new": "약 72×38px",
+    "ratio": "길이 약 66%"
+   },
+   "scene3-2": {
+    "old": "약 129×166px",
+    "new": "약 80×113px",
+    "ratio": "높이 약 67% · 폭 약 62%"
+   },
+   "scene3-3": {
+    "old": "약 49×40px",
+    "new": "약 43×30px",
+    "ratio": "폭 약 88% · 높이 약 74%"
+   },
+   "scene3-4": {
+    "old": "약 50×70px",
+    "new": "약 48×55px (비스듬히 기울어짐)",
+    "ratio": "높이 약 79%"
+   },
+   "scene3-5": {
+    "old": "약 39~40px (지름)",
+    "new": "약 37px (지름)",
+    "ratio": "지름 약 93% · 자갈 트레이 안으로 이동"
+   }
+  },
+  "ringRatiosVsOld": {
+   "scene3-1": "46/56=0.82",
+   "scene3-2": "64/96=0.67",
+   "scene3-3": "40/56=0.71",
+   "scene3-4": "42/56=0.75",
+   "scene3-5": "44/50=0.88",
+   "note": "클릭 허용 반경 ringPx는 모바일 터치 여유를 위해 사물 실물 크기 기준으로 설정(scene4 v2와 동일하게 최소 40px, 반지름≈사물 반지름의 1.1~2.4배). 정답 링/뱃지 비겹침 확인."
+  },
+  "notes": [
+   "원 계획의 가림 목표 대비 실측: 빨간 고무장화 30~40% → 약 20~30%(화분 더미 뒤 왼쪽 1/3), 분홍 니트 장갑 50~60% → 실루엣의 약 15~20%(고사리 잎 사이에 끼워 톤다운으로 보완, 미달), 황동 가위·도자기 달팽이는 거의 노출(작게 분산 배치), 유리 구슬은 자갈 트레이 안에 작게.",
+   "이전 태스크(handoffs/🌿-숨은그림-scene3-온실-식물원-고난이도-재제작)에서 이미지 편집(edit_v6)·WebP(q78) 확정 후 스프라이트 원본 생성 단계에서 중단되어, 본 재개 태스크는 이미지를 재생성하지 않고 남은 단계(누끼 5종·좌표·검수 시트·JSON·푸시)만 수행했다."
+  ],
+  "evidence": {
+   "overviewWithRings": "assets/2026-12-27/hidden-scene3-hard-20261227/review_scene3_v2_overview.jpg",
+   "targets1to1Sheet": "assets/2026-12-27/hidden-scene3-hard-20261227/review_scene3_v2_targets_1to1.jpg",
+   "beforeAfter": "assets/2026-12-27/hidden-scene3-hard-20261227/review_scene3_v2_before_after.jpg",
+   "workspaceDir": "tmpwork/hidden-scene3-hard-20261227/work/out/ (crop_t1..t5_scene3-{1..5}_1to1.jpg, review sheets, scene3_hidden_v2.webp, build_json.py)"
+  },
+  "visualCheck": "read_file로 overview(전체 링+라벨)·targets_1to1(5개 1:1 크롭+확대 링+스프라이트)·before_after·sprites 체커/다크 배경 시트·1:1 타일(q0~q5) 직접 육안 확인 완료."
+ },
+ "contact": {
+  "note": "푸시 후 커밋 SHA·jsDelivr/raw HTTP 200·SHA-256 일치는 최종 보고에 별도 기재."
+ }
+}
