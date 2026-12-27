@@ -1,0 +1,602 @@
+{
+ "project": "디픽넷 놀이터 숨은그림찾기(누끼 nukki) — nukki-08 비 오는 날 기차역 대합실 난이도 상향 재제작",
+ "patchId": "hidden-scene8-hard-20261227",
+ "generatedAt": "2026-12-28T04:15:00+09:00",
+ "generatedBy": "dpick-assets patch (모모)",
+ "request": {
+  "from": "지니(@chrischan 님의 개인비서) — chris 님 피드백 전달",
+  "feedback": "숨은그림찾기 nukki-08(비 오는 날 기차역 대합실)이 '너무 쉽다' — 빈 벤치 중앙의 원색 빨간 가방, 빈 마룻바닥에 단독 고립된 보온병 등 주변 밀도가 낮아 정답이 바로 눈에 띔",
+  "requirements": [
+   "새 그림 1장(세로 2:3, 1248×1872) + 5개 타깃 좌표/스프라이트/메타데이터 전면 재제작",
+   "배경 밀도 대폭 상향: 여행용 가방·신문/잡지 더미·우산꽂이 속 여러 우산·벽면 시간표/포스터·난로 주변 장작/주전자/석탄통·매표소 소품·코트/스카프/모자 등",
+   "빨간 가죽 가방 60~65% 축소 + 채도 낮춘 버건디/브라운-레드, 벤치 끝/의자 밑/짐 더미 뒤 30~40% 가림",
+   "스테인리스 보온병 빈 바닥 금지 — 난로 뒤/짐 상자/우산꽂이 틈에 작게",
+   "노란 접이식 우산 머스타드/황토 톤다운, 우산꽂이/벤치 뒤 짐 틈에 부분 가림",
+   "황동 회중시계·열차표 펀치 ringPx 44~56 축소 후 창턱·선반·벤치 소품 틈 위장",
+   "5개 모두 alpha 100% 불투명·배경 일체형이되 공정하게 식별 가능",
+   "좌표 {x,y,r} 및 반경 비겹침·중복/혼동 개체 0, 몽골어 포함 11개 언어 i18nSuggestions",
+   "manifest.json 미수정, 새 파일명(v2)으로 기존 라이브 파일과 충돌 회피, 육안 검수 시트·HTTP 200·SHA-256 검증"
+  ]
+ },
+ "basedOn": {
+  "liveManifestUrl": "https://dpick.net/assets/playground/data/nukki_manifest.json",
+  "liveManifestVersion": "a79-20261225-nukki-qc2",
+  "liveSceneImageWebp": "nukki/scene8_hidden.webp?v=20261227a112",
+  "liveImageSha256": "596a58ec08680702c1135dc6d0ea2c525bf4e507438dc555d3856105757a0068",
+  "deployContext": "data/manifest.json 및 기존 라이브 파일(scene8_hidden.webp, sprites/scene8_t1~t5.webp)은 일절 수정·덮어쓰기 없음. 새 파일명 scene8_hidden_v2.webp / sprites/scene8_v2_t1~t5.webp / data/hidden-scene8-hard-20261227.json 으로 추가."
+ },
+ "scene": {
+  "id": "nukki-08",
+  "num": 8,
+  "title": "비 오는 날 기차역 대합실 나무 벤치와 우산꽂이",
+  "theme": "rainy day old railway station waiting room — high-density clutter edition",
+  "mode": "nukki",
+  "imageWebp": "nukki/scene8_hidden_v2.webp",
+  "imageRepoPath": "assets/playground/img/nukki/scene8_hidden_v2.webp",
+  "baseWebp": "nukki/scene8_base.webp (기존 base 유지 — 이번 v2는 hidden 이미지 단독 교체)",
+  "width": 1248,
+  "height": 1872,
+  "aspect": "2:3",
+  "difficulty": "hard",
+  "targetCount": 5,
+  "difficultyTier": "normal (6~12탄 보통 티어 — nukki-08은 보통 티어 내 상향 hard 버전)",
+  "imageSha256": "2bc7cfc3f898af21af40b6ddf76871281af9a087a045e42fa4be7ed2a6273323",
+  "imageBytes": 532960,
+  "opaque": true,
+  "alpha": null,
+  "note": "RGB 100% 불투명(알파 채널 없음), AI 인페인팅 배경 일체형. 텍스트·로고·워터마크·실존 인물 없음."
+ },
+ "targets": [
+  {
+   "key": "scene8-1",
+   "name": "노란 접이식 우산",
+   "short": "우산",
+   "spriteWebp": "nukki/sprites/scene8_v2_t1.webp",
+   "spriteRepoPath": "assets/playground/img/nukki/sprites/scene8_v2_t1.webp",
+   "x": 0.6286,
+   "y": 0.51,
+   "ringPx": 54,
+   "r": 0.04327,
+   "difficulty": "중",
+   "note": "우산꽂이의 초록·갈색 우산 사이에 끼워진 머스타드색 접이식 우산",
+   "srcId": "s8-01-umbrella",
+   "prev": {
+    "spriteWebp": "nukki/sprites/scene8_t1.webp",
+    "x": 0.583,
+    "y": 0.584,
+    "ringPx": 82,
+    "r": 0.06571,
+    "difficulty": "중",
+    "note": "문 옆 우산꽂이에 꽂힌 노란 접이식 우산"
+   },
+   "sizeCheck": {
+    "oldApproxPx": "약 45×145px (우산꽂이에 꽂힌 노란 접이식 우산, ringPx 82)",
+    "newApproxPx": "약 27×95px (손잡이 끝 ~ (772,908) → 캔버스 끝 (795,1002))",
+    "ratioApprox": "높이 약 65%·폭 약 60% (ringPx 54/82 = 0.66) — 머스타드/황토 톤다운 + 우산들 사이 30% 가림"
+   },
+   "positionNote": "문 옆 황동 우산꽂이 오른쪽, 초록 우산과 갈색 체크 우산 사이 틈. 접이식 우산의 아래쪽 3분의 1이 앞의 두 우산 뒤로 가려져 있고, 황동색 갈고리 손잡이와 머스타드/황토색 접힌 우산살이 위쪽으로 보임.",
+   "occlusionPct": 30,
+   "i18nSuggestions": {
+    "short": {
+     "ko": "우산",
+     "en": "Umbrella",
+     "ja": "傘",
+     "zh": "雨伞",
+     "th": "ร่ม",
+     "vi": "Ô",
+     "fr": "Parapluie",
+     "ru": "Зонт",
+     "km": "ឆ័ត្រ",
+     "lo": "ຄັນຮົມ",
+     "mn": "Шүхэр"
+    },
+    "name": {
+     "ko": "노란 접이식 우산",
+     "en": "Yellow Folding Umbrella",
+     "ja": "黄色い折りたたみ傘",
+     "zh": "黄色折叠伞",
+     "th": "ร่มพับสีเหลือง",
+     "vi": "Ô gấp màu vàng",
+     "fr": "Parapluie pliable jaune",
+     "ru": "Жёлтый складной зонт",
+     "km": "ឆ័ត្របត់ពណ៌លឿង",
+     "lo": "ຄັນຮົ່ມພັບສີເຫຼືອງ",
+     "mn": "Шар өнгөт эвхдэг шүхэр"
+    },
+    "note": {
+     "ko": "우산꽂이의 초록·갈색 우산 사이에 끼워진 머스타드색 접이식 우산",
+     "en": "Mustard-yellow folding umbrella tucked between the green and brown plaid umbrellas in the umbrella stand",
+     "ja": "傘立ての緑と茶色のチェックの傘の間に挟まれたマスタード色の折りたたみ傘",
+     "zh": "夹在伞架里绿色雨伞和棕色格子雨伞之间的芥末黄折叠伞",
+     "th": "ร่มพับสีมัสตาร์ดเสียบอยู่ระหว่างร่มสีเขียวกับร่มลายตารางในที่วางร่ม",
+     "vi": "Ô gấp màu vàng mù tạt kẹp giữa chiếc ô màu xanh lá và ô kẻ caro màu nâu trong giá để ô",
+     "fr": "Parapluie pliable jaune moutarde glissé entre le parapluie vert et le parapluie à carreaux marron du porte-parapluies",
+     "ru": "Горчично-жёлтый складной зонт, зажатый между зелёным и коричневым клетчатым зонтами в подставке",
+     "km": "ឆ័ត្របត់ពណ៌លឿងស្លាបម្រែងដែលស្កកនៅចន្លោះឆ័ត្រពណ៌បៃតងនិងឆ័ត្រលំនាំសំរិទ្ធពណ៌ត្នោតក្នុងទីតាំងដាក់ឆ័ត្រ",
+     "lo": "ຄັນຮົ່ມພັບສີເຫຼືອງມັສຕາດສຽບຢູ່ລະຫວ່າງຄັນຮົ່ມສີຂຽວແລະຄັນຮົ່ມລາຍຕາຕະລາງສີນ້ຳຕານໃນຑານວາງຮົ່ມ",
+     "mn": "Шүхрийн саванд ногоон болон бор алаг шүхрийн завсарт хавчуулсан гич шаргал өнгийн эвхдэг шүхэр"
+    }
+   }
+  },
+  {
+   "key": "scene8-2",
+   "name": "빨간 가죽 가방",
+   "short": "가방",
+   "spriteWebp": "nukki/sprites/scene8_v2_t2.webp",
+   "spriteRepoPath": "assets/playground/img/nukki/sprites/scene8_v2_t2.webp",
+   "x": 0.6094,
+   "y": 0.6699,
+   "ringPx": 52,
+   "r": 0.04167,
+   "difficulty": "중",
+   "note": "벤치 끝 갈색 가방 뒤에 3분의 1쯤 가려진 작은 버건디 가죽 가방",
+   "srcId": "s8-02-bag",
+   "prev": {
+    "spriteWebp": "nukki/sprites/scene8_t2.webp",
+    "x": 0.468,
+    "y": 0.646,
+    "ringPx": 87,
+    "r": 0.06971,
+    "difficulty": "중",
+    "note": "벤치 오른쪽 좌석에 놓인 빨간 가죽 가방"
+   },
+   "sizeCheck": {
+    "oldApproxPx": "약 165×130px (벤치 좌석 위 원색 빨간 가방, ringPx 87)",
+    "newApproxPx": "약 38×69px 노출(가려진 왼쪽 포함 약 55×72px)",
+    "ratioApprox": "선형 약 45~55%·면적 약 20~25% (ringPx 52/87 = 0.60) — 채도 낮춘 버건디/브라운-레드 + 갈색 가방 뒤 35% 가림"
+   },
+   "positionNote": "나무 벤치 오른쪽 끝, 갈색 가죽 가방 바로 오른쪽 바닥(러그 모서리 앞). 작은 버건디 가방의 왼쪽 약 3분의 1이 앞의 갈색 가방 뒤로 가려져 있고, 덮개·황동 버클·오른쪽 옆면과 위쪽 손잡이 일부가 보임.",
+   "occlusionPct": 35,
+   "i18nSuggestions": {
+    "short": {
+     "ko": "가방",
+     "en": "Leather Bag",
+     "ja": "かばん",
+     "zh": "皮包",
+     "th": "กระเป๋าหนัง",
+     "vi": "Túi da",
+     "fr": "Sac en cuir",
+     "ru": "Кожаная сумка",
+     "km": "កាបូបស្បែក",
+     "lo": "ກະເປົາໜັງ",
+     "mn": "Арьсан цүнх"
+    },
+    "name": {
+     "ko": "빨간 가죽 가방",
+     "en": "Red Leather Bag",
+     "ja": "赤い革のかばん",
+     "zh": "红色皮包",
+     "th": "กระเป๋าหนังสีแดง",
+     "vi": "Túi da màu đỏ",
+     "fr": "Sac en cuir rouge",
+     "ru": "Красная кожаная сумка",
+     "km": "កាបូបស្បែកពណ៌ក្រហម",
+     "lo": "ກະເປົາໜັງສີແດງ",
+     "mn": "Улаан арьсан цүнх"
+    },
+    "note": {
+     "ko": "벤치 끝 갈색 가방 뒤에 3분의 1쯤 가려진 작은 버건디 가죽 가방",
+     "en": "Small burgundy leather satchel tucked about one third behind the brown bag at the end of the bench",
+     "ja": "ベンチ端の茶色いかばんの後ろに約3分の1隠れた小さなバーガンディ色の革のかばん",
+     "zh": "藏在长椅尽头棕色包后面、约三分之一被遮挡的酒红色小皮包",
+     "th": "กระเป๋าหนังสีเบอร์กันดีใบเล็กที่ซ่อนอยู่หลังกระเป๋าสีน้ำตาลปลายม้านั่งประมาณหนึ่งในสาม",
+     "vi": "Túi da nhỏ màu đỏ rượu vang nấp sau túi da màu nâu ở đầu ghế băng, bị che khoảng một phần ba",
+     "fr": "Petit sac en cuir bordeaux glissé derrière le sac marron au bout du banc, caché sur environ un tiers",
+     "ru": "Маленькая бордовая кожаная сумка, спрятанная примерно на треть за коричневой сумкой в конце скамьи",
+     "km": "កាបូបស្បែកពណ៌ក្រហមទុំតូចមួយលាក់នៅខាងក្រោយកាបូបពណ៌ត្នោតចុងកៅអី បាំងប្រហែលមួយភាគបី",
+     "lo": "ກະເປົາໜັງສີແດງເຂັ້ມຂະໜາດນ້ອຍທີ່ລີ້ຢູ່ຫຼັງກະເປົາສີນ້ຳຕານປາຍແທ່ນນັ່ງ ຖືກບັງປະມານໜຶ່ງສ່ວນສາມ",
+     "mn": "Вандангийн захын бор цүнхний ард гуравны нэг орчим нь далдлагдсан жижиг бургунд арьсан цүнх"
+    }
+   }
+  },
+  {
+   "key": "scene8-3",
+   "name": "황동 회중시계",
+   "short": "회중시계",
+   "spriteWebp": "nukki/sprites/scene8_v2_t3.webp",
+   "spriteRepoPath": "assets/playground/img/nukki/sprites/scene8_v2_t3.webp",
+   "x": 0.2686,
+   "y": 0.512,
+   "ringPx": 46,
+   "r": 0.03686,
+   "difficulty": "중",
+   "note": "창턱 황동 상자 앞모서리 밑에 살짝 끼워진 황동 회중시계",
+   "srcId": "s8-03-watch",
+   "prev": {
+    "spriteWebp": "nukki/sprites/scene8_t3.webp",
+    "x": 0.242,
+    "y": 0.737,
+    "ringPx": 56,
+    "r": 0.04487,
+    "difficulty": "중",
+    "note": "벤치 위 접힌 담요에 놓인 황동 회중시계"
+   },
+   "sizeCheck": {
+    "oldApproxPx": "약 45×45px (접힌 담요 위 회중시계, ringPx 56)",
+    "newApproxPx": "약 23×23px 시계 몸통(체인 포함 약 50×40px)",
+    "ratioApprox": "지름 약 50% (ringPx 46/56 = 0.82) — 상자·잉크병·열쇠 소품 틈에 위장, 윗부분 20% 가림"
+   },
+   "positionNote": "왼쪽 아치 창턱, 잉크병과 황동 상자·열쇠 사이. 회중시계 윗부분이 황동 상자 앞모서리 밑에 살짝 끼워져 있고, 가는 황동 체인이 옆의 열쇠 위로 늘어져 있음.",
+   "occlusionPct": 20,
+   "i18nSuggestions": {
+    "short": {
+     "ko": "회중시계",
+     "en": "Pocket Watch",
+     "ja": "懐中時計",
+     "zh": "怀表",
+     "th": "นาฬิกาพก",
+     "vi": "Đồng hồ quả quýt",
+     "fr": "Montre à gousset",
+     "ru": "Карманные часы",
+     "km": "នាឡិកាហោប៉ៅ",
+     "lo": "ໂມງພົກ",
+     "mn": "Халаасны цаг"
+    },
+    "name": {
+     "ko": "황동 회중시계",
+     "en": "Brass Pocket Watch",
+     "ja": "真鍮の懐中時計",
+     "zh": "黄铜怀表",
+     "th": "นาฬิกาพกทองเหลือง",
+     "vi": "Đồng hồ quả quýt đồng thau",
+     "fr": "Montre à gousset en laiton",
+     "ru": "Латунные карманные часы",
+     "km": "នាឡិកាហោប៉ៅសំរិទ្ធ",
+     "lo": "ໂມງພົກທອງເຫຼືອງ",
+     "mn": "Хүрэл халаасны цаг"
+    },
+    "note": {
+     "ko": "창턱 황동 상자 앞모서리 밑에 살짝 끼워진 황동 회중시계",
+     "en": "Brass pocket watch on the windowsill, slightly tucked under the front corner of the brass box",
+     "ja": "窓台の真鍮の箱の手前角の下に少し挟まれた真鍮の懐中時計",
+     "zh": "窗台上略微塞在黄铜盒前角下的黄铜怀表",
+     "th": "นาฬิกาพกทองเหลืองบนขอบหน้าต่าง สอดอยู่ใต้มุมหน้ากล่องทองเหลืองเล็กน้อย",
+     "vi": "Đồng hồ quả quýt đồng thau trên bệ cửa sổ, hơi nhét dưới góc trước của hộp đồng thau",
+     "fr": "Montre à gousset en laiton sur le rebord de la fenêtre, légèrement glissée sous le coin avant de la boîte en laiton",
+     "ru": "Латунные карманные часы на подоконнике, слегка задвинутые под передний угол латунной коробочки",
+     "km": "នាឡិកាហោប៉ៅសំរិទ្ធនៅលើចង្កេះបង្អួច ស្ទះបន្តិចនៅក្រោមជ្រុងមុខប្រអប់សំរិទ្ធ",
+     "lo": "ໂມງພົກທອງເຫຼືອງຢູ່ຂອບປ່ອງຢ້ຽມ ສອດຢູ່ກ້ອງມຸມໜ້າຂອງກ່ອງທອງເຫຼືອງເລັກນ້ອຍ",
+     "mn": "Цонхны тавцан дээрх хүрэл хайрцгийн урд булангийн доор бага зэрэг шургасан хүрэл халаасны цаг"
+    }
+   }
+  },
+  {
+   "key": "scene8-4",
+   "name": "열차표 펀치",
+   "short": "펀치",
+   "spriteWebp": "nukki/sprites/scene8_v2_t4.webp",
+   "spriteRepoPath": "assets/playground/img/nukki/sprites/scene8_v2_t4.webp",
+   "x": 0.4766,
+   "y": 0.4684,
+   "ringPx": 46,
+   "r": 0.03686,
+   "difficulty": "중",
+   "note": "매표 선반의 티켓 더미 앞에 놓인 강철 열차표 펀치",
+   "srcId": "s8-04-punch",
+   "prev": {
+    "spriteWebp": "nukki/sprites/scene8_t4.webp",
+    "x": 0.408,
+    "y": 0.706,
+    "ringPx": 60,
+    "r": 0.04808,
+    "difficulty": "중",
+    "note": "벤치 좌석 담요와 가방 사이의 열차표 펀치"
+   },
+   "sizeCheck": {
+    "oldApproxPx": "약 115×40px (벤치 담요 위 펀치, ringPx 60)",
+    "newApproxPx": "약 50×23px (380→413, 577→592 edit 기준)",
+    "ratioApprox": "약 45~50% (ringPx 46/60 = 0.77) — 잉크 패드·티켓 더미·도장 사이 위장"
+   },
+   "positionNote": "왼쪽 창가 옆 매표 선반 위, 잉크 패드와 흰 종이 티켓 더미 사이. 나무 손잡이 도장 바로 앞, 티켓 더미 앞모서리에 한쪽 끝이 닿아 있으며 회색 강철 펀치가 선반 색과 비슷하게 섞임.",
+   "occlusionPct": 10,
+   "i18nSuggestions": {
+    "short": {
+     "ko": "펀치",
+     "en": "Ticket Punch",
+     "ja": "パンチ",
+     "zh": "打孔器",
+     "th": "ที่เจาะตั๋ว",
+     "vi": "Bấm vé",
+     "fr": "Poinçon",
+     "ru": "Компостер",
+     "km": "ឧបករណ៍បុកសំបុត្រ",
+     "lo": "ເຄື່ອງເຈາະປີ້",
+     "mn": "Тасалбар цоолуур"
+    },
+    "name": {
+     "ko": "열차표 펀치",
+     "en": "Train Ticket Punch",
+     "ja": "切符のパンチ",
+     "zh": "检票打孔器",
+     "th": "ที่เจาะตั๋วรถไฟ",
+     "vi": "Dụng cụ bấm lỗ vé tàu",
+     "fr": "Poinçon à billets de train",
+     "ru": "Компостер для билетов",
+     "km": "ឧបករណ៍បុកសំបុត្ររថភ្លើង",
+     "lo": "ເຄື່ອງເຈາະປີ້ລົດໄຟ",
+     "mn": "Галт тэрэгний тасалбар цоолуур"
+    },
+    "note": {
+     "ko": "매표 선반의 티켓 더미 앞에 놓인 강철 열차표 펀치",
+     "en": "Steel ticket punch lying in front of the ticket stack on the wooden ticket-counter shelf",
+     "ja": "木の切符カウンターの棚で切符の束の前に置かれた鋼鉄の切符パンチ",
+     "zh": "放在木质售票柜台架子上、票堆前面的钢制检票打孔器",
+     "th": "ที่เจาะตั๋วรถไฟเหล็กวางอยู่หน้าปึกตั๋วบนชั้นเคาน์เตอร์ตั๋วไม้",
+     "vi": "Dụng cụ bấm lỗ vé tàu bằng thép đặt trước chồng vé trên kệ quầy bán vé bằng gỗ",
+     "fr": "Poinçon à billets en acier posé devant la pile de billets sur l'étagère du guichet en bois",
+     "ru": "Стальной компостер для билетов лежит перед стопкой билетов на деревянной полке билетной кассы",
+     "km": "ឧបករណ៍បុកសំបុត្ររថភ្លើងដែកដាក់នៅមុខបណ្តុំសំបុត្រលើធ្នើបញ្ជរសំបុត្រឈើ",
+     "lo": "ເຄື່ອງເຈາະປີ້ລົດໄຟເຫຼັກວາງຢູ່ໜ້າກອງປີ້ເທິງຊັ້ນວາງເຄົາເຕີປີ້ໄມ້",
+     "mn": "Модон тасалбарын лангууны тавиур дээр тасалбарын боодлын өмнө байрлах ган тасалбар цоолуур"
+    }
+   }
+  },
+  {
+   "key": "scene8-5",
+   "name": "스테인리스 보온병",
+   "short": "보온병",
+   "spriteWebp": "nukki/sprites/scene8_v2_t5.webp",
+   "spriteRepoPath": "assets/playground/img/nukki/sprites/scene8_v2_t5.webp",
+   "x": 0.7704,
+   "y": 0.5841,
+   "ringPx": 46,
+   "r": 0.03686,
+   "difficulty": "중",
+   "note": "석탄통 뒤·장작 더미 앞 틈에 하반신이 가려진 스테인리스 보온병",
+   "srcId": "s8-05-thermos",
+   "prev": {
+    "spriteWebp": "nukki/sprites/scene8_t5.webp",
+    "x": 0.74,
+    "y": 0.665,
+    "ringPx": 81,
+    "r": 0.0649,
+    "difficulty": "중",
+    "note": "화분 의자와 난로 사이 바닥의 스테인리스 보온병"
+   },
+   "sizeCheck": {
+    "oldApproxPx": "약 60×150px (빈 바닥에 단독으로 서 있던 보온병, ringPx 81)",
+    "newApproxPx": "약 22×57px 노출(가려진 하단 포함 약 22×74px)",
+    "ratioApprox": "높이 약 50%·폭 약 37% (ringPx 46/81 = 0.57) — 장작·석탄통 틈에 30% 가림"
+   },
+   "positionNote": "난로 왼쪽, 검은 석탄통 바로 뒤·장작 더미 앞 틈. 보온병 아랫부분이 석탄통 옆면과 뒤쪽 테두리에 가려지고, 회색 캡과 어깨·몸통 위쪽 절반만 석탄통 위로 보이며 장작 색과 비슷하게 섞임.",
+   "occlusionPct": 30,
+   "i18nSuggestions": {
+    "short": {
+     "ko": "보온병",
+     "en": "Thermos",
+     "ja": "水筒",
+     "zh": "保温瓶",
+     "th": "กระติกน้ำ",
+     "vi": "Bình giữ nhiệt",
+     "fr": "Thermos",
+     "ru": "Термос",
+     "km": "កំប៉ុងទឹកកម្តែង",
+     "lo": "ກະຕິກນ້ຳ",
+     "mn": "Термос"
+    },
+    "name": {
+     "ko": "스테인리스 보온병",
+     "en": "Stainless Steel Thermos",
+     "ja": "ステンレス水筒",
+     "zh": "不锈钢保温瓶",
+     "th": "กระติกน้ำสแตนเลส",
+     "vi": "Bình giữ nhiệt inox",
+     "fr": "Thermos en inox",
+     "ru": "Термос из нержавеющей стали",
+     "km": "កំប៉ុងទឹកកម្តៅដែកអ៊ីណុក",
+     "lo": "ກະຕິກນ້ຳສະແຕນເລສ",
+     "mn": "Зэвэрдэггүй ган дулаан хадгалах сав"
+    },
+    "note": {
+     "ko": "석탄통 뒤·장작 더미 앞 틈에 하반신이 가려진 스테인리스 보온병",
+     "en": "Stainless steel thermos standing behind the coal scuttle in front of the firewood, lower half hidden by the scuttle rim",
+     "ja": "石炭バケツの後ろ・薪の間の隙間に立ち、下半分がバケツに隠れたステンレス水筒",
+     "zh": "立在煤桶后、柴堆前的缝隙里，下半截被煤桶边缘遮住的不锈钢保温瓶",
+     "th": "กระติกน้ำสแตนเลสตั้งอยู่หลังถังถ่านหินหน้ากองฟืน ครึ่งล่างถูกขอบถังบัง",
+     "vi": "Bình giữ nhiệt inox đứng sau xô than chỗ khe trước đống củi, nửa dưới bị miệng xô che",
+     "fr": "Thermos en inox posé dans l'interstice derrière le seau à charbon devant le tas de bois, moitié inférieure cachée par le rebord du seau",
+     "ru": "Термос из нержавеющей стали стоит в щели за угольным ведром перед поленницей, нижняя половина скрыта краем ведра",
+     "km": "កំប៉ុងទឹកកម្តៅដែកអ៊ីណុកឈរនៅខាងក្រោយធុងធ្យូងនៅមុខគំនរអុស កន្លែងពាក់កណ្តាលក្រោមត្រូវបានគែមធុងបាំង",
+     "lo": "ກະຕິກນ້ຳສະແຕນເລສຕັ້ງຢູ່ຫຼັງຖັງຖ່ານຫີນໜ້າກອງຟືນ ຄິ່ງລຸ່ມຖືກຂອບຖັງບັງ",
+     "mn": "Түлээний өмнө, нүүрсний хувингийн ард завсарт зогсож, доод хагас нь хувингийн амсараар далдлагдсан зэвэрдэггүй ган дулаан хадгалах сав"
+    }
+   }
+  }
+ ],
+ "i18nLanguages": {
+  "list": [
+   "ko",
+   "en",
+   "ja",
+   "zh",
+   "th",
+   "vi",
+   "fr",
+   "ru",
+   "km",
+   "lo",
+   "mn"
+  ],
+  "note": "ko 원문 + 9개 지원 언어(en, ja, zh, th, vi, fr, ru, km, lo) = 10개국어 + 지니 제공 몽골어(mn)."
+ },
+ "apply": {
+  "file": "nukki_manifest.json (라이브 서비스 매니페스트) — 레포 data/manifest.json 인벤토리와 기존 라이브 파일은 수정하지 않음",
+  "path": "scenes[num=8]",
+  "sceneUpdates": {
+   "imageWebp": "nukki/scene8_hidden_v2.webp?v=<배포 ID에 맞춰 조정>"
+  },
+  "targetUpdates": "scenes[num=8].targets 를 본 JSON targets 배열 순서/값으로 교체: key·srcId 유지, name·short·spriteWebp·x·y·ringPx·r·difficulty·note 갱신. spriteWebp 는 nukki/sprites/scene8_v2_t1..t5.webp.",
+  "keepUnchanged": [
+   "id",
+   "num",
+   "title",
+   "theme",
+   "mode",
+   "baseWebp",
+   "width",
+   "height",
+   "aspect",
+   "targetCount",
+   "source",
+   "difficultyTier",
+   "tierNote",
+   "각 target의 key",
+   "각 target의 srcId"
+  ],
+  "doNotTouch": [
+   "data/manifest.json",
+   "기존 scene8_hidden.webp (라이브)",
+   "기존 sprites/scene8_t1~t5.webp (라이브)",
+   "다른 씬(scene1~7, 9~12)"
+  ],
+  "rollback": "기존 imageWebp 와 이전 targets 값(각 target.prev)으로 되돌리면 됨. 기존 파일은 삭제하지 않았으므로 즉시 롤백 가능."
+ },
+ "files": [
+  {
+   "path": "assets/playground/img/nukki/scene8_hidden_v2.webp",
+   "bytes": 532960,
+   "sha256": "2bc7cfc3f898af21af40b6ddf76871281af9a087a045e42fa4be7ed2a6273323",
+   "description": "new scene image (1248×1872 WebP q82, opaque RGB)",
+   "jsdelivr": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/playground/img/nukki/scene8_hidden_v2.webp",
+   "raw": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/assets/playground/img/nukki/scene8_hidden_v2.webp"
+  },
+  {
+   "path": "assets/playground/img/nukki/sprites/scene8_v2_t1.webp",
+   "bytes": 5994,
+   "sha256": "29888dd222998ce289ed1e2dea92cc8c3c1d52408c4b300d15baeeb73edb8f11",
+   "description": "tray sprite t1 노란 접이식 우산 (256×256 RGBA WebP)",
+   "jsdelivr": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/playground/img/nukki/sprites/scene8_v2_t1.webp",
+   "raw": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/assets/playground/img/nukki/sprites/scene8_v2_t1.webp"
+  },
+  {
+   "path": "assets/playground/img/nukki/sprites/scene8_v2_t2.webp",
+   "bytes": 19462,
+   "sha256": "7c50f4c775a097ebbea44c37502b0df5a05053a7a2e510ef7fdcdd2f350ebcde",
+   "description": "tray sprite t2 빨간 가죽 가방 (256×256 RGBA WebP)",
+   "jsdelivr": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/playground/img/nukki/sprites/scene8_v2_t2.webp",
+   "raw": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/assets/playground/img/nukki/sprites/scene8_v2_t2.webp"
+  },
+  {
+   "path": "assets/playground/img/nukki/sprites/scene8_v2_t3.webp",
+   "bytes": 21860,
+   "sha256": "abc3c38a0d859a2504568fa92eeb976bba0d2cb25ff183a358dfa02f7e71b2c4",
+   "description": "tray sprite t3 황동 회중시계 (256×256 RGBA WebP)",
+   "jsdelivr": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/playground/img/nukki/sprites/scene8_v2_t3.webp",
+   "raw": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/assets/playground/img/nukki/sprites/scene8_v2_t3.webp"
+  },
+  {
+   "path": "assets/playground/img/nukki/sprites/scene8_v2_t4.webp",
+   "bytes": 8748,
+   "sha256": "33c1cd6171f0b5964d41769448d8aa27f48a67c3135954fff29ba33b0d1c1c69",
+   "description": "tray sprite t4 열차표 펀치 (256×256 RGBA WebP)",
+   "jsdelivr": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/playground/img/nukki/sprites/scene8_v2_t4.webp",
+   "raw": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/assets/playground/img/nukki/sprites/scene8_v2_t4.webp"
+  },
+  {
+   "path": "assets/playground/img/nukki/sprites/scene8_v2_t5.webp",
+   "bytes": 6116,
+   "sha256": "3b005ef3cf09b127785244a902cc3d32833f6dd5c65f781a09e18c74d88fdfae",
+   "description": "tray sprite t5 스테인리스 보온병 (256×256 RGBA WebP)",
+   "jsdelivr": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/playground/img/nukki/sprites/scene8_v2_t5.webp",
+   "raw": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/assets/playground/img/nukki/sprites/scene8_v2_t5.webp"
+  },
+  {
+   "path": "assets/2026-12-27/hidden-scene8-hard-20261227/review_scene8_v2_overview.jpg",
+   "bytes": 827002,
+   "sha256": "aa8657657fa6ecf333daf8f9f6f1f1508ac5e9434c8a3ccd366be5c9fdf3c34d",
+   "description": "QC overview with 5 answer rings + Korean labels (1248×1872)",
+   "jsdelivr": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/2026-12-27/hidden-scene8-hard-20261227/review_scene8_v2_overview.jpg",
+   "raw": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/assets/2026-12-27/hidden-scene8-hard-20261227/review_scene8_v2_overview.jpg"
+  },
+  {
+   "path": "assets/2026-12-27/hidden-scene8-hard-20261227/review_scene8_v2_targets_1to1.jpg",
+   "bytes": 421049,
+   "sha256": "63aa328809df11b7f6dd00da81cc4da6c53d3d5814426202a6f82c80bd5359c0",
+   "description": "QC 1:1 crop + ring crop + tray sprite contact sheet for 5 targets",
+   "jsdelivr": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/2026-12-27/hidden-scene8-hard-20261227/review_scene8_v2_targets_1to1.jpg",
+   "raw": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/assets/2026-12-27/hidden-scene8-hard-20261227/review_scene8_v2_targets_1to1.jpg"
+  },
+  {
+   "path": "assets/2026-12-27/hidden-scene8-hard-20261227/review_scene8_v2_before_after.jpg",
+   "bytes": 403411,
+   "sha256": "51e7aa5adbaa12c7310e9b4fa6df7ba62ce8312ecb0e85e70c76bdba5d6fe5a4",
+   "description": "QC before/after overview (old vs new)",
+   "jsdelivr": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/2026-12-27/hidden-scene8-hard-20261227/review_scene8_v2_before_after.jpg",
+   "raw": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/assets/2026-12-27/hidden-scene8-hard-20261227/review_scene8_v2_before_after.jpg"
+  }
+ ],
+ "qc": {
+  "status": "PASS 5/5",
+  "targetPairs": {
+   "minCenterDistancePx": {
+    "pair": "scene8-1 ↔ scene8-4",
+    "distancePx": 205,
+    "ringSumPx": 100
+   },
+   "allPairsClear": true
+  },
+  "criteria": [
+   "해상도·비율: 1248×1872 (2:3), RGB 불투명(알파 채널 없음) — PASS",
+   "배경 밀도: 여행 가방·트렁크·신문/잡지 더미·우산꽂이의 여러 우산·벽면 시간표/포스터/액자·코트·스카프·모자·난로 주변 장작/주전자/석탄통/양동이·매표 선반의 도장/잉크패드/티켓·창턱 소품 등으로 대합실 전체를 고밀도로 채움 — PASS",
+   "크기 축소: 우산 높이 약 65%, 가방 선형 약 45~55%·면적 약 20~25%, 회중시계 지름 약 50%, 펀치 약 45~50%, 보온병 높이 약 50%·폭 약 37% — PASS",
+   "배경 일체형·부분 가림: 5개 모두 alpha 100% 불투명·AI 인페인팅 배경 일체형. 우산 30%(초록·갈색 우산 뒤), 가방 35%(갈색 가방 뒤), 회중시계 20%(황동 상자 앞모서리 밑), 펀치 10%(티켓 더미·도장 사이 위장), 보온병 30%(석탄통 테두리 뒤) — PASS",
+   "톤다운: 우산 머스타드/황토, 가방 채도 낮춘 버건디/브라운-레드, 회중시계·펀치·보온병은 주변 소품과 동일 계열의 둔탁한 금속/황동 톤 — PASS",
+   "중복/혼동 개체 0: 타깃 외 노란 접이식 우산·빨간/버건디 가죽 가방·황동 회중시계·열차표 펀치·스테인리스 보온병 없음. (벤치 끝 갈색 가죽 가방·바닥 갈색 가방·벽면 둥근 벽시계·우산꽂이의 다른 우산은 다른 종류·색의 주변 소품) — PASS",
+   "좌표 비겹침: 5개 링(반지름 46~54px) 중심 간 최소 거리 205px(scene8-1↔scene8-4), 모든 쌍 거리 > 링 반지름 합(102px) — PASS",
+   "라벨·스키마: key(scene8-1~5)·srcId(s8-01~05) 유지, name·short·spriteWebp·x·y·ringPx·r·difficulty·note·prev·sizeCheck 갱신, 11개 언어(몽골어 포함) i18nSuggestions — PASS",
+   "파일 규격: scene8_hidden_v2.webp 1248×1872 RGB WebP q82 불투명, 스프라이트 scene8_v2_t1~t5.webp 256×256 RGBA WebP(장변 212px 중앙 정렬), 새 파일명(v2)만 사용, data/manifest.json·기존 라이브 파일 미수정 — PASS"
+  ],
+  "sizesApprox": {
+   "scene8-1": {
+    "old": "약 45×145px, ringPx 82",
+    "new": "약 27×95px, ringPx 54",
+    "ratio": "높이 약 65%·폭 약 60% (ring 0.66)"
+   },
+   "scene8-2": {
+    "old": "약 165×130px, ringPx 87",
+    "new": "약 38×69px 노출(가려진 왼쪽 포함 약 55×72px), ringPx 52",
+    "ratio": "선형 약 45~55%·면적 약 20~25% (ring 0.60)"
+   },
+   "scene8-3": {
+    "old": "약 45×45px, ringPx 56",
+    "new": "약 23×23px 몸통(체인 포함 약 50×40px), ringPx 46",
+    "ratio": "지름 약 50% (ring 0.82)"
+   },
+   "scene8-4": {
+    "old": "약 115×40px, ringPx 60",
+    "new": "약 50×23px, ringPx 46",
+    "ratio": "약 45~50% (ring 0.77)"
+   },
+   "scene8-5": {
+    "old": "약 60×150px, ringPx 81",
+    "new": "약 22×57px 노출(하단 포함 약 22×74px), ringPx 46",
+    "ratio": "높이 약 50%·폭 약 37% (ring 0.57)"
+   }
+  },
+  "ringRatiosVsOld": {
+   "scene8-1": "54/82=0.66",
+   "scene8-2": "52/87=0.60",
+   "scene8-3": "46/56=0.82",
+   "scene8-4": "46/60=0.77",
+   "scene8-5": "46/81=0.57",
+   "note": "ringPx는 1248 기준 클릭 반경(px), r=ringPx/1248. 게임은 여기에 +0.02(약 25px) 여유를 더하고 최소 0.055를 보장."
+  },
+  "occlusionPct": {
+   "scene8-1": 30,
+   "scene8-2": 35,
+   "scene8-3": 20,
+   "scene8-4": 10,
+   "scene8-5": 30
+  },
+  "method": "1) images CLI로 2:3 고밀도 기차역 대합실 base_v1(832×1248) 생성 2) crop_edit(영역 크롭·확대 → images --edit → 페더 합성)으로 5개 타깃을 배경 일체형 배치: 머스타드 접이식 우산→우산꽂이 초록·갈색 우산 사이, 버건디 가방→벤치 끝 갈색 가방 뒤 바닥(가림 보강 2차 편집), 황동 회중시계→창턱 황동 상자 앞모서리 밑, 강철 펀치→매표 선반 티켓 더미 앞, 스테인리스 보온병→석탄통 뒤 장작 앞 틈 3) 832×1248 → 1248×1872 Lanczos + 약한 언샤프 → WebP q82 4) 편집 전/후 diff 및 확대 그리드 실측으로 좌표·크기 확정 5) 새 씬의 각 타깃 참조 크롭을 images --edit로 흰 배경 1024 재생성 → 누끼(alpha) 256×256 RGBA WebP 6) 검수 시트 3종 육안 확인 7) 새 파일명(_v2)으로 push → raw/jsDelivr HTTP 200·SHA-256·manifest 불변 검증.",
+  "uniqueness": "씬 전체·4분면 육안 점검 결과 타깃 외 중복/혼동 개체 없음. 벤치 끝 갈색 가죽 가방과 바닥 오른쪽 갈색 가방은 갈색·다른 디자인의 주변 소품(타깃 가방은 그 뒤에 숨은 작은 버건디 가방), 벽면 둥근 시계는 벽시계(타깃은 창턱의 작은 회중시계), 우산꽂이에는 회색·남색·초록·갈색 체크 우산만 있으며 노란 접이식 우산은 1개뿐임.",
+  "harderWhy": "기존 씬은 빈 벤치 중앙의 원색 빨간 가방, 빈 마룻바닥의 단독 보온병, 빈 창턱·담요 위의 회중시계·펀치가 커다랗게 노출되어 즉시 눈에 띄었음. v2는 대합실 전체를 짐·신문·우산·코트·장작·석탄통·선반 소품으로 채워 밀도를 크게 높였고, 5개 타깃 모두 45~65% 축소 + 둔탁한 톤다운 + 10~35% 부분 가림으로 주변 소품과 일체형 배치했다.",
+  "evidence": {
+   "overviewWithRings": "assets/2026-12-27/hidden-scene8-hard-20261227/review_scene8_v2_overview.jpg",
+   "targets1to1Sheet": "assets/2026-12-27/hidden-scene8-hard-20261227/review_scene8_v2_targets_1to1.jpg",
+   "beforeAfter": "assets/2026-12-27/hidden-scene8-hard-20261227/review_scene8_v2_before_after.jpg",
+   "workspaceDir": "tmpwork/scene8-hard-20261227/work/out/ (crop_t1..t5_1to1.jpg, review sheets, scene8_hidden_v2.webp/.png, targets_final.json, qc_extra.json)"
+  },
+  "visualCheck": "read_file로 overview(전체 링+라벨)·targets_1to1(5개 1:1 크롭+정답 링 크롭+스프라이트+수치)·before_after(기존 vs v2)·sprites_final_sheet(크림/다크/체커 3배경 컷아웃) 직접 육안 확인 완료."
+ }
+}
