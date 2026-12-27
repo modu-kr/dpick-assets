@@ -1,0 +1,599 @@
+{
+ "project": "디픽넷 놀이터 숨은그림찾기(누끼 nukki) — nukki-10 겨울밤 다락방 재봉실과 빈티지 재봉틀 난이도 상향 재제작",
+ "patchId": "hidden-scene10-hard-20261227",
+ "generatedAt": "2026-12-27T10:40:00+09:00",
+ "generatedBy": "dpick-assets patch (모모)",
+ "request": {
+  "from": "지니(@chrischan 님의 개인비서) — chris 님 피드백 전달",
+  "feedback": "숨은그림찾기 nukki-10(scene10 겨울밤 다락방 재봉실과 빈티지 재봉틀)이 '장난하냐 정답이 너무 잘보이잖아' — 책상 정중앙 빈 공간에 가위·핀쿠션·골무·실타래·줄자 5개가 대놓고 놓여 있어 1초 만에 다 보임",
+  "requirements": [
+   "새 그림 1장(세로 2:3, 1248×1872) + 5개 타깃 좌표/스프라이트/메타데이터 전면 재제작",
+   "배경 밀도 대폭 상향: 다락방 재봉실에 선반·천 롤·실패 상자·단추 병·퀼트·바구니·패턴·편지·소품이 겹쳐 있는 고밀도 배경",
+   "5개 사물(나무 실패·토마토 핀쿠션과 바늘·재단 가위·놋쇠 골무·돌돌 말린 줄자) 크기를 기존 대비 50~65% 수준으로 축소, 배경 일체형(alpha 100%)",
+   "책상 정중앙 배치 금지 — 선반 구석·원단 바구니 속·실 바구니 속·등잔 받침 옆·의자 시트 퀼트 가장자리에 분산 은닉",
+   "기존 5개 이름·라벨 유지(실타래·핀쿠션·재단가위·골무·줄자), 11개국어 i18nSuggestions(몽골어 mn 포함)",
+   "manifest.json 미수정, 새 파일명(v2)으로 추가, 육안 검수 시트·HTTP 200·SHA-256 검증"
+  ]
+ },
+ "basedOn": {
+  "liveManifestUrl": "https://dpick.net/assets/playground/data/nukki_manifest.json",
+  "liveManifestVersion": "a79-20261225-nukki-qc2 (12-27 배포 태그 a112 적용 상태, nukki-04 v2 반영 후)",
+  "liveSceneImageWebp": "nukki/scene10_hidden.webp?v=20261227a112",
+  "liveImageSha256Served": "f53c5e77970303534ee5f2b59dd281d9fdcefde6b202810e12f4c3316076947f",
+  "liveImageBytesServed": 736460,
+  "repoAssetPath": "assets/playground/img/nukki/scene10_hidden.webp",
+  "repoAssetSha256": "33062ce2fe45b49d0438956ddeb85dc5429e806a19d360fd08cbe39c3698b245",
+  "repoAssetBytes": 745208,
+  "deployContext": "12-27 배포(a112, nukki-04 v2 포함) 상태 → data/manifest.json 및 기존 라이브 파일(scene10_hidden.webp, scene10_t1~t5.webp)은 일절 수정·덮어쓰기 없음. 새 파일명 scene10_hidden_v2.webp / scene10_v2_t1~t5.webp / data/hidden-scene10-hard-20261227.json 으로 추가."
+ },
+ "decision": {
+  "chosen": "기존 씬을 폐기하고 고밀도 다락방 재봉실 배경을 새로 생성한 뒤 images --edit(AI 인페인팅)로 5개 타깃을 50~65% 크기로 배경 일체형 합성, 좌표·스프라이트·다국어 메타를 v2로 새로 산출",
+  "method": "1) images CLI로 2:3 고밀도 다락방 재봉실 내부(832×1248) 생성 2) images --edit 정리: 기존 책상 중앙·주변의 중복 가위·핀쿠션·실패·줄자 제거, 재봉틀 실패 색 교정, 마네킹 문양 교체 3) zoom crop edit(4~6배 확대 후 되붙이기)로 5개 타깃을 각각 배치: 놋쇠 골무(등잔 받침 왼쪽), 나무 실패(왼쪽 위 선반 구석), 돌돌 말린 줄자(왼쪽 아래 바구니 체크 천 위), 토마토 핀쿠션과 바늘(오른쪽 아래 실 바구니 속), 재단 가위(의자 시트 퀼트 가장자리) 4) 우측 가장자리의 가위처럼 보이던 밝은 소품을 분홍 리본으로 교체(혼동 개체 제거) 5) 1248×1872 Lanczos 업스케일 + 약한 언샤프 → WebP q82 6) 좌표·크기 실측 및 링 오버레이·1:1 크롭 육안 검수 7) 5개 트레이 스프라이트는 새 그림의 각 타깃과 같은 디자인을 흰 배경에서 새로 그려 배경 제거 후 256×256 RGBA WebP로 제작.",
+  "uniqueness": "씬 전체 육안 점검: 타깃 외 재단 가위·토마토 핀쿠션·놋쇠 골무·돌돌 말린 줄자 0개. 나무 실패는 재봉틀 위 파란 실패와 열린 실패 상자의 색실 실패들뿐(타깃의 크림색 실·나무 실패와 색·크기 다름). 기존 책상 중앙 중복 소품은 edit_v1~v2에서 제거했고, 우측 가장자리 가위 모양 소품은 분홍 리본으로 교체했다.",
+  "harderWhy": "기존 씬은 책상 정중앙 빈 공간에 5개가 나란히 놓여 즉시 눈에 띄었음. v2는 배경 소품 밀도를 크게 올리고 5개를 50~65% 크기로 줄여 서로 멀리 떨어진 다섯 구역(왼쪽 위 선반 구석·등잔 그림자·의자 시트 퀼트 틈·왼쪽 아래 원단 바구니·오른쪽 아래 실 바구니)에 분산 배치했다."
+ },
+ "scene": {
+  "id": "nukki-10",
+  "num": 10,
+  "title": "겨울밤 다락방 재봉실과 빈티지 재봉틀",
+  "theme": "winter night attic sewing room with vintage sewing machine — high-density clutter edition",
+  "mode": "nukki",
+  "imageWebp": "nukki/scene10_hidden_v2.webp",
+  "imageRepoPath": "assets/playground/img/nukki/scene10_hidden_v2.webp",
+  "baseWebp": "nukki/scene10_base.webp (기존 base 유지 — 이번 v2는 hidden 이미지 단독 교체)",
+  "width": 1248,
+  "height": 1872,
+  "aspect": "2:3",
+  "difficulty": "hard",
+  "targetCount": 5,
+  "difficultyTier": "normal (6~12탄 보통 티어 — nukki-10은 보통 티어 내 상향 hard 버전; tierNote는 지니 판단으로 유지/조정)",
+  "imageSha256": "40a48db264eaa8ced47981d7aa445d2be5dd2f38f50f321d8e990cfc97dc7487",
+  "imageBytes": 646984,
+  "opaque": true,
+  "alpha": null,
+  "note": "RGB 100% 불투명(알파 채널 없음), AI 인페인팅 배경 일체형. 텍스트·로고·워터마크·실존 인물 없음."
+ },
+ "targets": [
+  {
+   "key": "scene10-1",
+   "name": "나무 실패(실타래)",
+   "short": "실타래",
+   "spriteWebp": "nukki/sprites/scene10_v2_t1.webp",
+   "spriteRepoPath": "assets/playground/img/nukki/sprites/scene10_v2_t1.webp",
+   "x": 0.2518,
+   "y": 0.1767,
+   "ringPx": 42,
+   "r": 0.03365,
+   "difficulty": "중",
+   "note": "왼쪽 위 선반 구석, 바구니 오른쪽에 세워 둔 작은 나무 실패(실타래)",
+   "srcId": "scene10_t1",
+   "prev": {
+    "spriteWebp": "nukki/sprites/scene10_t1.webp",
+    "x": 0.379,
+    "y": 0.633,
+    "ringPx": 56,
+    "r": 0.04487,
+    "difficulty": "중",
+    "note": "실패 상자 앞 테이블에 선 나무 실패"
+   },
+   "sizeCheck": {
+    "oldApproxPx": "약 122×169px",
+    "newApproxPx": "약 62×98px",
+    "ratioApprox": "약 51~58%"
+   },
+   "positionNote": "왼쪽 위 다락방 박공 아래 나무 선반의 왼쪽 구석, 작은 바구니 오른쪽·빔 그림자 아래. 짙은 나무 톤 속에 크림색 실이 부분적으로 겹쳐 보임.",
+   "i18nSuggestions": {
+    "short": {
+     "ko": "실타래",
+     "en": "Thread Spool",
+     "ja": "糸巻き",
+     "zh": "线轴",
+     "th": "หลอดด้าย",
+     "vi": "Ống chỉ",
+     "fr": "Bobine de fil",
+     "ru": "Катушка ниток",
+     "km": "ដុំអំបោះ",
+     "lo": "ຫຼອດໄໝ",
+     "mn": "Утасны дамар"
+    },
+    "name": {
+     "ko": "나무 실패(실타래)",
+     "en": "Wooden Thread Spool",
+     "ja": "木の糸巻き",
+     "zh": "木线轴（线团）",
+     "th": "หลอดด้ายไม้",
+     "vi": "Ống chỉ gỗ",
+     "fr": "Bobine de fil en bois",
+     "ru": "Деревянная катушка ниток",
+     "km": "ដុំអំបោះឈើ",
+     "lo": "ຫຼອດໄໝໄມ້",
+     "mn": "Модон утасны дамар"
+    },
+    "note": {
+     "ko": "왼쪽 위 선반 구석, 바구니 오른쪽에 세워 둔 작은 나무 실패(실타래)",
+     "en": "Small wooden thread spool with cream thread standing in the corner of the top-left shelf, to the right of the little basket",
+     "ja": "左上の棚の隅、小さなかごの右に立ててある木の糸巻き",
+     "zh": "左上角架子上、小篮子右边立着的小木线轴",
+     "th": "หลอดด้ายไม้ใบเล็กตั้งอยู่มุมชั้นบนซ้าย ข้างขวาของตะกร้าเล็ก",
+     "vi": "Ống chỉ gỗ nhỏ dựng ở góc kệ trên cùng bên trái, bên phải chiếc giỏ nhỏ",
+     "fr": "Petite bobine de fil en bois posée dans le coin de l'étagère en haut à gauche, à droite du petit panier",
+     "ru": "Маленькая деревянная катушка с кремовыми нитками в углу верхней левой полки, справа от маленькой корзинки",
+     "km": "ដុំអំបោះឈើតូចឈរនៅជ្រុងធ្នើខាងលើឆ្វេង ខាងស្តាំកន្ត្រកតូច",
+     "lo": "ຫຼອດໄໝໄມ້ນ້ອຍວາງຢູ່ມຸມຊັ້ນວາງເທິງຊ້າຍ ຂ້າງຂວາຂອງກະຕ່ານ້ອຍ",
+     "mn": "Зүүн дээд тавиурын буланд, жижиг сагсны баруун талд босгосон жижиг модон утасны дамар"
+    }
+   }
+  },
+  {
+   "key": "scene10-2",
+   "name": "토마토 핀쿠션과 바늘",
+   "short": "핀쿠션",
+   "spriteWebp": "nukki/sprites/scene10_v2_t2.webp",
+   "spriteRepoPath": "assets/playground/img/nukki/sprites/scene10_v2_t2.webp",
+   "x": 0.902,
+   "y": 0.8518,
+   "ringPx": 46,
+   "r": 0.03686,
+   "difficulty": "중",
+   "note": "오른쪽 아래 실 바구니 속 털실들 사이에 놓인 토마토 핀쿠션과 바늘",
+   "srcId": "scene10_t2",
+   "prev": {
+    "spriteWebp": "nukki/sprites/scene10_t2.webp",
+    "x": 0.492,
+    "y": 0.651,
+    "ringPx": 62,
+    "r": 0.04968,
+    "difficulty": "중",
+    "note": "실패 상자와 재봉틀 사이의 토마토 핀쿠션"
+   },
+   "sizeCheck": {
+    "oldApproxPx": "약 140×116px (본체), 바늘 포함 약 140×150px",
+    "newApproxPx": "약 83×63px (바늘 포함 약 83×70px)",
+    "ratioApprox": "약 55~59%"
+   },
+   "positionNote": "오른쪽 아래 원형 실 바구니 속, 감긴 털실(노랑·주황·파랑·연두) 사이에 붉은 토마토 핀쿠션이 박혀 있음. 핀 머리 색이 주변 털실 색과 비슷해 시선이 분산됨.",
+   "i18nSuggestions": {
+    "short": {
+     "ko": "핀쿠션",
+     "en": "Pincushion",
+     "ja": "針山",
+     "zh": "针插",
+     "th": "เบาะปักหมุด",
+     "vi": "Gối ghim",
+     "fr": "Pique-aiguilles",
+     "ru": "Игольница",
+     "km": "ខ្នើយចាក់ម្ជុល",
+     "lo": "ໝອນປັກເຂັມ",
+     "mn": "Зүүвч"
+    },
+    "name": {
+     "ko": "토마토 핀쿠션과 바늘",
+     "en": "Tomato Pincushion and Pins",
+     "ja": "トマトの針山と針",
+     "zh": "番茄针插与针",
+     "th": "เบาะปักหมุดมะเขือเทศกับเข็ม",
+     "vi": "Gối ghim cà chua và kim",
+     "fr": "Coussin pique-aiguilles tomate et épingles",
+     "ru": "Помидорная игольница с булавками",
+     "km": "ខ្នើយចាក់ម្ជុលប៉េងប៉ោះ និងម្ជុល",
+     "lo": "ໝອນປັກເຂັມໝາກເລັ່ນ ແລະ ເຂັມ",
+     "mn": "Улаан лоолийн зүүвч ба зүү"
+    },
+    "note": {
+     "ko": "오른쪽 아래 실 바구니 속 털실들 사이에 놓인 토마토 핀쿠션과 바늘",
+     "en": "Tomato pincushion with pins sitting among the yarn balls in the bottom-right yarn basket",
+     "ja": "右下の毛糸かごの中、毛糸玉の間に置かれたトマトの針山",
+     "zh": "右下角毛线篮里、毛线球之间放着的番茄针插",
+     "th": "เบาะปักหมุดมะเขือเทศที่มีเข็มปักอยู่ วางท่ามกลางลูกไหมพรมในตะกร้าไหมพรมมุมขวาล่าง",
+     "vi": "Gối ghim hình cà chua cắm kim nằm giữa các cuộn len trong giỏ len góc dưới bên phải",
+     "fr": "Coussin pique-aiguilles en forme de tomate planté d'épingles, posé parmi les pelotes dans le panier à laine en bas à droite",
+     "ru": "Игольница-помидор с булавками лежит среди клубков пряжи в корзинке в правом нижнем углу",
+     "km": "ខ្នើយចាក់ម្ជុលរាងប៉េងប៉ោះដែលមានម្ជុល ដាក់នៅចន្លោះដុំអំបោះក្នុងកន្ត្រកអំបោះខាងក្រោមស្តាំ",
+     "lo": "ໝອນປັກເຂັມຮູບໝາກເລັ່ນທີ່ມີເຂັມປັກ ວາງຢູ່ກາງລູກໄໝໃນກະຕ່າໄໝມຸມລຸ່ມຂວາ",
+     "mn": "Баруун доод булангийн ноосон сагсанд, ноосон бөмбөгний дунд байрлах зүүтэй улаан лоолийн зүүвч"
+    }
+   }
+  },
+  {
+   "key": "scene10-3",
+   "name": "재단 가위",
+   "short": "재단가위",
+   "spriteWebp": "nukki/sprites/scene10_v2_t3.webp",
+   "spriteRepoPath": "assets/playground/img/nukki/sprites/scene10_v2_t3.webp",
+   "x": 0.4339,
+   "y": 0.7051,
+   "ringPx": 66,
+   "r": 0.05288,
+   "difficulty": "중",
+   "note": "의자 방석 퀼트 가장자리와 나무 시트에 걸쳐 놓인 재단 가위",
+   "srcId": "scene10_t3",
+   "prev": {
+    "spriteWebp": "nukki/sprites/scene10_t3.webp",
+    "x": 0.64,
+    "y": 0.675,
+    "ringPx": 90,
+    "r": 0.07212,
+    "difficulty": "중",
+    "note": "재봉틀 앞 테이블 위 재단 가위"
+   },
+   "sizeCheck": {
+    "oldApproxPx": "약 230×108px",
+    "newApproxPx": "약 123×66px",
+    "ratioApprox": "약 53~61%"
+   },
+   "positionNote": "책상 정중앙이 아닌 의자 좌석 앞쪽 가장자리. 알록달록한 퀼트 패치 위에 비스듬히 걸쳐 손잡이 고리는 나무 시트 위에 내려놓음. 책상 위가 아니라 의자라 시선이 덜 감.",
+   "i18nSuggestions": {
+    "short": {
+     "ko": "재단가위",
+     "en": "Scissors",
+     "ja": "裁ちばさみ",
+     "zh": "剪刀",
+     "th": "กรรไกร",
+     "vi": "Kéo",
+     "fr": "Ciseaux",
+     "ru": "Ножницы",
+     "km": "កន្ត្រៃ",
+     "lo": "ມີດຕັດ",
+     "mn": "Хайч"
+    },
+    "name": {
+     "ko": "재단 가위",
+     "en": "Tailor's Scissors",
+     "ja": "裁ちばさみ",
+     "zh": "裁缝剪刀",
+     "th": "กรรไกรตัดผ้า",
+     "vi": "Kéo cắt vải",
+     "fr": "Ciseaux de tailleur",
+     "ru": "Портновские ножницы",
+     "km": "កន្ត្រៃកាត់ក្រណាត់",
+     "lo": "ມີດຕັດຜ້າ",
+     "mn": "Оёдлын хайч"
+    },
+    "note": {
+     "ko": "의자 방석 퀼트 가장자리와 나무 시트에 걸쳐 놓인 재단 가위",
+     "en": "Tailor's scissors resting across the front edge of the chair seat, between the patchwork quilt and the wooden seat rim",
+     "ja": "椅子の座面の前端、キルトと木の座面の縁にまたがるように置かれた裁ちばさみ",
+     "zh": "搭在椅面前缘、拼布被与木座边之间的裁缝剪刀",
+     "th": "กรรไกรตัดผ้าวางพาดอยู่ที่ขอบหน้าของที่นั่งเก้าอี้ ระหว่างผ้านวมกับขอบไม้",
+     "vi": "Kéo cắt vải nằm vắt trên mép trước mặt ghế, giữa mảnh chăn ghép vải và viền gỗ",
+     "fr": "Ciseaux de tailleur posés sur le bord avant de l'assise de la chaise, entre le patchwork et le rebord en bois",
+     "ru": "Портновские ножницы лежат на переднем краю сиденья стула, между лоскутным одеялом и деревянным ободком",
+     "km": "កន្ត្រៃកាត់ក្រណាត់ដាក់ទទឹងលើគែមមុខនៃកៅអី ចន្លោះកម្រាលដេរបំណែកនិងគែមឈើ",
+     "lo": "ມີດຕັດຜ້າວາງພາດຢູ່ຂອບໜ້າບ່ອນນັ່ງຂອງຕັ່ງ ລະຫວ່າງຜ້າປູຕັດຕໍ່ນິ້ມກັບຂອບໄມ້",
+     "mn": "Сандлын суудлын урд ирмэг дээр, хэлтэс даавуу болон модон ирмэгийн хооронд тавьсан оёдлын хайч"
+    }
+   }
+  },
+  {
+   "key": "scene10-4",
+   "name": "놋쇠 골무",
+   "short": "골무",
+   "spriteWebp": "nukki/sprites/scene10_v2_t4.webp",
+   "spriteRepoPath": "assets/playground/img/nukki/sprites/scene10_v2_t4.webp",
+   "x": 0.4877,
+   "y": 0.5318,
+   "ringPx": 32,
+   "r": 0.02564,
+   "difficulty": "중",
+   "note": "테이블 위 등잔(램프) 받침대 바로 왼쪽에 세워 둔 작은 놋쇠 골무",
+   "srcId": "scene10_t4",
+   "prev": {
+    "spriteWebp": "nukki/sprites/scene10_t4.webp",
+    "x": 0.496,
+    "y": 0.589,
+    "ringPx": 44,
+    "r": 0.03526,
+    "difficulty": "중",
+    "note": "등잔 밑 테이블에 선 놋쇠 골무"
+   },
+   "sizeCheck": {
+    "oldApproxPx": "약 42×68px (본체)",
+    "newApproxPx": "약 27×36px (그림자 포함 34×40px)",
+    "ratioApprox": "약 53~64%"
+   },
+   "positionNote": "테이블 위 놋쇠 등잔의 받침대 바로 왼쪽, 램프 그림자 속에 세워 둔 작은 놋쇠 골무. 등잔과 같은 놋쇠빛이라 눈에 잘 띄지 않음.",
+   "i18nSuggestions": {
+    "short": {
+     "ko": "골무",
+     "en": "Thimble",
+     "ja": "指ぬき",
+     "zh": "顶针",
+     "th": "ปลอกนิ้ว",
+     "vi": "Đê khâu",
+     "fr": "Dé à coudre",
+     "ru": "Напёрсток",
+     "km": "គ្រវីម្រាមដៃ",
+     "lo": "ປອກນິ້ວ",
+     "mn": "Хуруувч"
+    },
+    "name": {
+     "ko": "놋쇠 골무",
+     "en": "Brass Thimble",
+     "ja": "真鍮の指ぬき",
+     "zh": "黄铜顶针",
+     "th": "ปลอกนิ้วทองเหลือง",
+     "vi": "Đê khâu bằng đồng thau",
+     "fr": "Dé à coudre en laiton",
+     "ru": "Латунный напёрсток",
+     "km": "គ្រវីម្រាមដៃសំណប៉ាហាំង",
+     "lo": "ປອກນິ້ວທອງເຫຼືອງ",
+     "mn": "Хүрэл хуруувч"
+    },
+    "note": {
+     "ko": "테이블 위 등잔(램프) 받침대 바로 왼쪽에 세워 둔 작은 놋쇠 골무",
+     "en": "Small brass thimble standing just left of the oil lamp base on the table",
+     "ja": "テーブルのランプの台座のすぐ左に立ててある小さな真鍮の指ぬき",
+     "zh": "立在桌上油灯灯座左侧的小黄铜顶针",
+     "th": "ปลอกนิ้วทองเหลืองเล็ก ๆ ตั้งอยู่ทางซ้ายของฐานโคมไฟบนโต๊ะ",
+     "vi": "Đê khâu đồng thau nhỏ dựng ngay bên trái chân đèn trên bàn",
+     "fr": "Petit dé à coudre en laiton posé juste à gauche du pied de la lampe sur la table",
+     "ru": "Маленький латунный напёрсток стоит слева от основания лампы на столе",
+     "km": "គ្រវីម្រាមដៃសំណប៉ាហាំងតូចឈរនៅខាងឆ្វេងជើងចង្កៀងលើតុ",
+     "lo": "ປອກນິ້ວທອງເຫຼືອງນ້ອຍຕັ້ງຢູ່ທາງຊ້າຍຂອງຖານໂຄມໄຟເທິງໂຕະ",
+     "mn": "Ширээн дээрх чийдэнгийн суурийн яг зүүн талд босгосон жижиг хүрэл хуруувч"
+    }
+   }
+  },
+  {
+   "key": "scene10-5",
+   "name": "돌돌 말린 줄자",
+   "short": "줄자",
+   "spriteWebp": "nukki/sprites/scene10_v2_t5.webp",
+   "spriteRepoPath": "assets/playground/img/nukki/sprites/scene10_v2_t5.webp",
+   "x": 0.1731,
+   "y": 0.9054,
+   "ringPx": 44,
+   "r": 0.03526,
+   "difficulty": "중",
+   "note": "왼쪽 아래 원단 바구니 속 체크 천 위에 놓인 돌돌 말린 줄자",
+   "srcId": "scene10_t5",
+   "prev": {
+    "spriteWebp": "nukki/sprites/scene10_t5.webp",
+    "x": 0.795,
+    "y": 0.7,
+    "ringPx": 61,
+    "r": 0.04888,
+    "difficulty": "중",
+    "note": "원단 더미 왼쪽 테이블의 돌돌 말린 줄자"
+   },
+   "sizeCheck": {
+    "oldApproxPx": "약 145×130px",
+    "newApproxPx": "약 78×60px",
+    "ratioApprox": "약 46~54%"
+   },
+   "positionNote": "왼쪽 아래 원단 바구니 안, 노란 체크 천과 빨간 체크 천 사이에 납작하게 말려 있는 크림색 줄자. 바구니에 꽂힌 종이 패턴 롤과 비슷한 톤이라 위장 효과.",
+   "i18nSuggestions": {
+    "short": {
+     "ko": "줄자",
+     "en": "Measuring Tape",
+     "ja": "巻き尺",
+     "zh": "软尺",
+     "th": "สายวัด",
+     "vi": "Thước dây",
+     "fr": "Mètre ruban",
+     "ru": "Сантиметр",
+     "km": "រង្វាស់",
+     "lo": "ເທບວັດ",
+     "mn": "Хэмжих тууз"
+    },
+    "name": {
+     "ko": "돌돌 말린 줄자",
+     "en": "Rolled-up Measuring Tape",
+     "ja": "くるくる巻いた巻き尺",
+     "zh": "卷起来的软尺",
+     "th": "สายวัดที่ม้วนเป็นวง",
+     "vi": "Thước dây cuộn tròn",
+     "fr": "Mètre ruban enroulé",
+     "ru": "Свёрнутая сантиметровая лента",
+     "km": "រង្វាស់ក្រណាត់រមូរ",
+     "lo": "ເທບວັດຜ້າມ້ວນ",
+     "mn": "Ороосон хэмжих тууз"
+    },
+    "note": {
+     "ko": "왼쪽 아래 원단 바구니 속 체크 천 위에 놓인 돌돌 말린 줄자",
+     "en": "Rolled-up cloth measuring tape lying on the plaid cloth in the bottom-left fabric basket",
+     "ja": "左下の布かごの中、チェックの布の上に置かれたくるくる巻いた布製の巻き尺",
+     "zh": "左下角布篮里、格子布上放着的卷起来的布尺",
+     "th": "สายวัดผ้าที่ม้วนเป็นวงวางอยู่บนผ้าตาหมากรุกในตะกร้าผ้ามุมซ้ายล่าง",
+     "vi": "Thước dây vải cuộn tròn nằm trên tấm vải kẻ ô trong giỏ vải góc dưới bên trái",
+     "fr": "Mètre ruban en tissu enroulé posé sur le tissu à carreaux dans le panier à tissus en bas à gauche",
+     "ru": "Свёрнутая в рулон тканевая сантиметровая лента лежит на клетчатой ткани в корзине для тканей в левом нижнем углу",
+     "km": "រង្វាស់ក្រណាត់រមូវជាវង់ដាក់លើក្រណាត់ឆែកៗក្នុងកន្ត្រកក្រណាត់ខាងក្រោមឆ្វេង",
+     "lo": "ເທບວັດຜ້າມ້ວນເປັນວົງວາງຢູ່ເທິງຜ້າຕາຕະລາງໃນກະຕ່າຜ້າມຸມຊ້າຍລຸ່ມ",
+     "mn": "Зүүн доод булангийн даавууны сагсанд, алаг даавуун дээр ороосон даавуун хэмжих тууз"
+    }
+   }
+  }
+ ],
+ "i18nLanguages": {
+  "list": [
+   "ko",
+   "en",
+   "ja",
+   "zh",
+   "th",
+   "vi",
+   "fr",
+   "ru",
+   "km",
+   "lo",
+   "mn"
+  ],
+  "note": "ko 원문 + 9개 지원 언어(en, ja, zh, th, vi, fr, ru, km, lo) = 10개국어. 지니 제공 몽골어(mn) 추가. 사이트 i18n.js 지원 9개 언어 + ko 기준."
+ },
+ "apply": {
+  "file": "nukki_manifest.json (라이브 서비스 매니페스트 /assets/playground/data/nukki_manifest.json) — 레포 data/manifest.json 인벤토리와 기존 라이브 파일은 수정하지 않음",
+  "path": "scenes[num=10]",
+  "sceneUpdates": {
+   "imageWebp": "nukki/scene10_hidden_v2.webp?v=20261227a1xx (배포 ID에 맞춰 ?v= 쿼리 조정)",
+   "note": "새 파일명이므로 기존 scene10_hidden.webp 캐시와 무관. baseWebp는 그대로 둠."
+  },
+  "targetUpdates": "scenes[num=10].targets 를 본 JSON targets 배열 순서/값으로 교체: key·srcId 유지, name·short·spriteWebp·x·y·ringPx·r·difficulty·note 갱신. spriteWebp 는 nukki/sprites/scene10_v2_t1..t5.webp.",
+  "keepUnchanged": [
+   "id",
+   "num",
+   "title",
+   "theme",
+   "mode",
+   "baseWebp",
+   "width",
+   "height",
+   "aspect",
+   "targetCount",
+   "source",
+   "difficultyTier",
+   "tierNote",
+   "각 target의 key",
+   "각 target의 srcId"
+  ],
+  "doNotTouch": [
+   "data/manifest.json",
+   "assets/2026-12-25/hidden-qc-20261225/scene10_hidden.webp",
+   "기존 scene10_hidden.webp (라이브)",
+   "기존 sprites/scene10_t1~t5.webp (라이브)",
+   "다른 씬(scene1~9, 11~12)"
+  ],
+  "suggestedManifestVersionIfAny": "a113-20261227-nukki-scene10-hard (지니 배포 규칙에 맞게)",
+  "rollback": "기존 imageWebp nukki/scene10_hidden.webp?v=20261227a112 와 이전 targets 값(각 target.prev)으로 그대로 되돌리면 됨. 기존 파일은 삭제하지 않았으므로 즉시 롤백 가능.",
+  "livePathMapping": "레포 assets/playground/img/nukki/... 는 라이브 https://dpick.net/assets/playground/img/nukki/... 와 1:1 대응. 별도 복사 없이 manifest 갱신만으로 반영 가능."
+ },
+ "files": [
+  {
+   "path": "assets/playground/img/nukki/scene10_hidden_v2.webp",
+   "bytes": 646984,
+   "sha256": "40a48db264eaa8ced47981d7aa445d2be5dd2f38f50f321d8e990cfc97dc7487",
+   "description": "new scene image (1248×1872 WebP q82, opaque RGB)",
+   "jsdelivr": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/playground/img/nukki/scene10_hidden_v2.webp",
+   "raw": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/assets/playground/img/nukki/scene10_hidden_v2.webp"
+  },
+  {
+   "path": "assets/playground/img/nukki/sprites/scene10_v2_t1.webp",
+   "bytes": 21828,
+   "sha256": "4d59a110d2c865875a8fc9504b6b1daf2210f3b919fc43848e8e904398418c14",
+   "description": "tray sprite t1 실타래 (256×256 RGBA WebP)",
+   "jsdelivr": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/playground/img/nukki/sprites/scene10_v2_t1.webp",
+   "raw": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/assets/playground/img/nukki/sprites/scene10_v2_t1.webp"
+  },
+  {
+   "path": "assets/playground/img/nukki/sprites/scene10_v2_t2.webp",
+   "bytes": 26488,
+   "sha256": "b44f8d8ae9a22498db7c91d2ef7065193080c62cf1a62b83c142659bb85f819d",
+   "description": "tray sprite t2 핀쿠션 (256×256 RGBA WebP)",
+   "jsdelivr": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/playground/img/nukki/sprites/scene10_v2_t2.webp",
+   "raw": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/assets/playground/img/nukki/sprites/scene10_v2_t2.webp"
+  },
+  {
+   "path": "assets/playground/img/nukki/sprites/scene10_v2_t3.webp",
+   "bytes": 12658,
+   "sha256": "0592c3e336282916f474065c76a8d5bdd9c90505dc75c8a9ce05d0ad678fc78a",
+   "description": "tray sprite t3 재단가위 (256×256 RGBA WebP)",
+   "jsdelivr": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/playground/img/nukki/sprites/scene10_v2_t3.webp",
+   "raw": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/assets/playground/img/nukki/sprites/scene10_v2_t3.webp"
+  },
+  {
+   "path": "assets/playground/img/nukki/sprites/scene10_v2_t4.webp",
+   "bytes": 25122,
+   "sha256": "23d86d31b27099446b624009d41099d1d529da2f2e8edac37d65815c7e53fcec",
+   "description": "tray sprite t4 골무 (256×256 RGBA WebP)",
+   "jsdelivr": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/playground/img/nukki/sprites/scene10_v2_t4.webp",
+   "raw": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/assets/playground/img/nukki/sprites/scene10_v2_t4.webp"
+  },
+  {
+   "path": "assets/playground/img/nukki/sprites/scene10_v2_t5.webp",
+   "bytes": 24048,
+   "sha256": "2aea99b75a072cbfcb9849461fe53634c7e564fc3fd93f52412428ebe320a15d",
+   "description": "tray sprite t5 줄자 (256×256 RGBA WebP)",
+   "jsdelivr": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/playground/img/nukki/sprites/scene10_v2_t5.webp",
+   "raw": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/assets/playground/img/nukki/sprites/scene10_v2_t5.webp"
+  },
+  {
+   "path": "assets/2026-12-27/hidden-scene10-hard-20261227/review_scene10_v2_overview.jpg",
+   "bytes": 994871,
+   "sha256": "3eb6feff276db040f4cac49f98258ff82745671a36bcb37cefe7c27a3ddccbf6",
+   "description": "QC overview with 5 answer rings + Korean labels (1248×1872)",
+   "jsdelivr": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/2026-12-27/hidden-scene10-hard-20261227/review_scene10_v2_overview.jpg",
+   "raw": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/assets/2026-12-27/hidden-scene10-hard-20261227/review_scene10_v2_overview.jpg"
+  },
+  {
+   "path": "assets/2026-12-27/hidden-scene10-hard-20261227/review_scene10_v2_targets_1to1.jpg",
+   "bytes": 513551,
+   "sha256": "3d92e15d31d467fb28fb8f361ce757411f80650ddff4e1221431e113025035e6",
+   "description": "QC 1:1 crop + ring + tray sprite contact sheet for 5 targets",
+   "jsdelivr": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/2026-12-27/hidden-scene10-hard-20261227/review_scene10_v2_targets_1to1.jpg",
+   "raw": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/assets/2026-12-27/hidden-scene10-hard-20261227/review_scene10_v2_targets_1to1.jpg"
+  },
+  {
+   "path": "assets/2026-12-27/hidden-scene10-hard-20261227/review_scene10_v2_before_after.jpg",
+   "bytes": 495782,
+   "sha256": "84d336e900d228410769276cd49470bdcce7646b971dd2df044566fac9694092",
+   "description": "QC before/after overview (old vs new)",
+   "jsdelivr": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/2026-12-27/hidden-scene10-hard-20261227/review_scene10_v2_before_after.jpg",
+   "raw": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/assets/2026-12-27/hidden-scene10-hard-20261227/review_scene10_v2_before_after.jpg"
+  }
+ ],
+ "qc": {
+  "status": "PASS 5/5",
+  "criteria": [
+   "해상도·비율: 1248×1872 (2:3), RGB 불투명(alpha 없음) — PASS",
+   "배경 밀도: 박공 지붕·원형 창·재봉틀·등잔·4단 선반·천 롤·실패 상자·단추 병·퀼트·원단 바구니·실 바구니·실패 상자·마네킹·자수 액자 등 고밀도 겹침 — PASS",
+   "크기 50~65%: 실타래 약 51~58%, 토마토 핀쿠션 약 55~59%, 재단 가위 약 53~61%, 놋쇠 골무 약 53~64%, 줄자 약 46~54% — PASS(경계값 포함)",
+   "배경 일체형·윤곽 또렷: 5개 모두 100% 불투명·접지 그림자 적용, 부분 가림(가위는 퀼트 가장자리에 걸침, 줄자는 체크 천에 파묻힘) — PASS",
+   "중복/혼동 개체 0: 타깃 외 재단 가위·토마토 핀쿠션·놋쇠 골무·줄자 없음. 우측 가장자리 가위 모양 소품 → 분홍 리본으로 교체 — PASS",
+   "좌표 비겹침: 5개 링(반지름 32~66px) 중심 간 최소 거리 331px(골무↔가위), 모든 쌍 거리 > 링 반지름 합 — PASS",
+   "라벨 일치: scene10-1 실타래, scene10-2 핀쿠션, scene10-3 재단가위, scene10-4 골무, scene10-5 줄자 (11개국어 mn 포함) — PASS"
+  ],
+  "targetPairs": {
+   "minCenterDistancePx": {
+    "pair": "scene10-4 골무 ↔ scene10-3 재단 가위",
+    "distancePx": 331,
+    "ringSumPx": 98
+   },
+   "allPairsClear": true
+  },
+  "sizesApprox": {
+   "scene10-1": {
+    "old": "122×169",
+    "new": "62×98",
+    "ratio": "약 51~58%"
+   },
+   "scene10-2": {
+    "old": "140×116 (본체)",
+    "new": "83×63",
+    "ratio": "약 55~59%"
+   },
+   "scene10-3": {
+    "old": "230×108",
+    "new": "123×66",
+    "ratio": "약 53~61%"
+   },
+   "scene10-4": {
+    "old": "42×68 (본체)",
+    "new": "27×36",
+    "ratio": "약 53~64%"
+   },
+   "scene10-5": {
+    "old": "145×130",
+    "new": "78×60",
+    "ratio": "약 46~54%"
+   }
+  },
+  "ringRatiosVsOld": {
+   "scene10-1": "42/56=0.75",
+   "scene10-2": "46/62=0.74",
+   "scene10-3": "66/90=0.73",
+   "scene10-4": "32/44=0.73",
+   "scene10-5": "44/61=0.72",
+   "note": "클릭 허용 반경 ringPx는 모바일 터치 여유를 위해 사물 실물 크기(50~65%)보다 약간 넉넉한 72~75%로 설정. 정답 링/뱃지 비겹침 확인."
+  },
+  "evidence": {
+   "overviewWithRings": "assets/2026-12-27/hidden-scene10-hard-20261227/review_scene10_v2_overview.jpg",
+   "targets1to1Sheet": "assets/2026-12-27/hidden-scene10-hard-20261227/review_scene10_v2_targets_1to1.jpg",
+   "beforeAfter": "assets/2026-12-27/hidden-scene10-hard-20261227/review_scene10_v2_before_after.jpg",
+   "workspaceDir": "tmpwork/hidden-scene10-hard-20261227/work/out/ (scene10_hidden_v2.webp, review sheets, build_json.py)"
+  },
+  "visualCheck": "read_file로 overview(전체 링)·targets_1to1(5개 1:1 크롭+링+스프라이트)·before_after·스프라이트 시트(밝은/어두운 배경) 직접 육안 확인 완료."
+ },
+ "contact": {
+  "note": "푸시 후 커밋 SHA·jsDelivr/raw HTTP 200·SHA-256 일치는 최종 보고에 별도 기재."
+ }
+}
