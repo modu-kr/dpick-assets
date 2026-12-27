@@ -1,0 +1,601 @@
+{
+ "project": "디픽넷 놀이터 숨은그림찾기(누끼 nukki) — nukki-01 비 오는 날 레코드 숍 난이도 상향 재제작",
+ "patchId": "hidden-scene1-hard-20261227",
+ "generatedAt": "2026-12-27T10:40:00+09:00",
+ "generatedBy": "dpick-assets patch (모모)",
+ "request": {
+  "from": "지니(@chrischan 님의 개인비서) — chris 님 피드백 전달",
+  "feedback": "숨은그림찾기 nukki-01(비 오는 날 레코드 숍)이 '너무 쉽다 — 정답 5개가 빈 마룻바닥·빈 카운터·스피커 위에 크고 원색으로 놓여 바로 눈에 띈다'",
+  "requirements": [
+   "새 그림 1장(세로 2:3, 1248×1872) + 5개 타깃 좌표/스프라이트/메타데이터 전면 재제작",
+   "배경 밀도 상향: 비 오는 저녁 레코드 숍 내부에 LP 선반·포스터·박스·잡지·악기·전축·고양이·조명·러그가 겹쳐 있는 고밀도 배경",
+   "5개 사물(호박빛 라바램프·은빛 하모니카·민트빛 레트로 헤드폰·빨간 카세트테이프·노란 고무오리)을 톤다운·부분 가림(20~40%)으로 배경 일체형(alpha 100%) 배치",
+   "노란 고무오리: 크기 60% 축소·톤다운·상자/벤치 밑 어두운 구석 30% 부분 가림",
+   "빨간 카세트테이프: 채도 낮춘 톤으로 상자 속 LP/카세트 더미 깊숙이 꽂아 넣기",
+   "민트빛 레트로 헤드폰: 차분한 민트/청록 톤으로 줄여 의자 등받이 틈새에 걸어 부분 가림",
+   "호박빛 라바램프: 과하게 발광하지 않는 차분한 호박 유리 톤으로 줄여 선반 안쪽 책·라디오 사이에 숨김",
+   "은빛 하모니카: 창가 선반 잡화 틈에 작게(ringPx 44~54 수준) 배치",
+   "기존 5개 이름·라벨 유지(몽골어 포함 11개 언어 i18nSuggestions), manifest.json 미수정, 새 파일명(v2), 육안 검수 시트·HTTP 200·SHA-256 검증"
+  ]
+ },
+ "basedOn": {
+  "liveManifestUrl": "https://dpick.net/assets/playground/data/nukki_manifest.json",
+  "liveManifestVersion": "a79-20261225-nukki-qc2",
+  "liveSceneImageWebp": "nukki/scene1_hidden.webp?v=20261227a112",
+  "liveImageSha256": "92e08c8d277e790ec99dfd0bf6f758b334bd88648fedc1c7c06fcbbb70a0ee3b",
+  "liveImageMatchesRepoAsset": "dpick.net /assets/playground/img/nukki/scene1_hidden.webp?v=20261227a112 응답(534,828 bytes, sha256 일치) == modu-kr/dpick-assets assets/2026-12-25/hidden-scene1-merged-fix.webp (534,828 bytes, sha256 일치)",
+  "prevWork": "이전 태스크(🎵-숨은그림-scene1-레코드-숍-고난이도-재제작)가 고밀도 레코드 숍 베이스(base_v1, 832×1248) 생성 + 4개 타깃(라바램프·하모니카·헤드폰·카세트) 과 zoom crop edit(e1_lamp_b·e2_harmonica·e3_headphones_c·e4_cassette_b)까지 완료 후 중단 → 본 태스크(마무리 재개)에서 4개 편집 합성 + 5번째 노란 고무오리 배치(e5) + 업스케일·좌표 실측·스프라이트·검수 시트·JSON·푸시 마무리.",
+  "deployContext": "지니 측 통합 배포 진행 중 → data/manifest.json 및 기존 라이브 파일(scene1_hidden.webp, sprites/scene1_t1~t5.webp)은 일절 수정·덮어쓰기 없음. 새 파일명 scene1_hidden_v2.webp / sprites/scene1_v2_t1~t5.webp / data/hidden-scene1-hard-20261227.json 으로 추가."
+ },
+ "decision": {
+  "chosen": "기존 씬을 폐기하고 고밀도 비 오는 날 레코드 숍 배경(base_v1)을 새로 생성한 뒤 images --edit(AI 인페인팅)로 5개 타깃을 배경 일체형으로 배치·톤다운, 1248×1872 업스케일 후 좌표·스프라이트·다국어 메타를 v2로 새로 산출",
+  "method": "1) images CLI로 2:3 고밀도 레코드 숍 내부(base_v1, 832×1248) 생성(창가·고양이·LP 선반 5단·포스터·조명·전축 카운터·스피커·전화기·우드 체어·스툴·벤치·LP 상자·잡지·러그·기타·상자) 2) zoom crop edit(base→832×1248)으로 4개 타깃 배치: 라바램프→상단 선반 책과 라디오 사이(2차 retry e1_lamp_b), 하모니카→창가 창턱 유리병 앞(e2), 헤드폰→우드 체어 등받이 기둥에 걸침(e3_headphones_c), 카세트→바닥 LP 상자 속 LP 사이에 세로로 꽂힘(e4_cassette_b) 3) 합성(base/comp4.png) 후 5번째 노란 고무오리: 벤치 다리 아치 밑 어두운 구석, LP 상자 모서리·잡지 더미 뒤에 약 30% 가림(e5, images --edit), 노란색이 너무 선명해 HSV 채도 ×0.68·명도 ×0.94로 톤다운 4) 1248×1872 Lanczos 업스케일 + 약한 언샤프 → WebP q82 5) diff 실측으로 좌표 확정, 링 오버레이·1:1 크롭 육안 검수 6) 5개 트레이 스프라이트는 새 씬의 각 타깃 참조 크롭(512×512)을 images --edit로 흰 배경에 동일 디자인으로 다시 그린 뒤 흰 배경 누끼(alpha, 256×256 RGBA WebP)로 제작(카세트 릴 창 흰색은 불투명 유지).",
+  "uniqueness": "씬 전체 육안 점검 결과 타깃 외 중복/혼동 개체 없음: 다른 라바램프·하모니카·헤드폰·빨간 카세트·노란 고무오리 없음. 선반의 카세트 데크 2대는 테이프가 아닌 기기이고, 카운터 머그컵은 타깃이 아니다.",
+  "harderWhy": "기존 씬은 고무오리가 빈 마룻바닥 러그 옆, 카세트가 상자 앞턱에 정면 원색 노출, 헤드폰이 스피커 위에 큰 민트 덩어리로, 라바램프가 어두운 선반 위에서 주황빛으로 빛나, 하모니카가 카운터 위 1순위로 눈에 띄었음. v2는 배경 소품 밀도를 크게 올리고 5개 모두 55~65% 수준으로 줄여(카세트는 크기 유지·채도 톤다운·LP 사이 꽂힘) 배경과 비슷한 색 톤·부분 가림으로 자연스럽게 섞였다."
+ },
+ "scene": {
+  "id": "nukki-01",
+  "num": 1,
+  "title": "비 오는 날 레코드 숍",
+  "theme": "rainy evening retro vinyl record shop — high-density clutter edition",
+  "mode": "nukki",
+  "imageWebp": "nukki/scene1_hidden_v2.webp",
+  "imageRepoPath": "assets/playground/img/nukki/scene1_hidden_v2.webp",
+  "baseWebp": "nukki/scene1_base.webp (기존 base 유지 — 이번 v2는 hidden 이미지 단독 교체)",
+  "width": 1248,
+  "height": 1872,
+  "aspect": "2:3",
+  "difficulty": "hard",
+  "targetCount": 5,
+  "difficultyTier": "intro (1~5탄 입문 티어 — nukki-01은 입문 티어 내 상향 hard 버전; tierNote는 지니 판단으로 유지/조정)",
+  "imageSha256": "b38c96d0bdefeedbabb013f9862d096c0a9cf7a602fff0d27123bad329d3bac4",
+  "imageBytes": 583908,
+  "opaque": true,
+  "alpha": null,
+  "note": "RGB 100% 불투명(알파 채널 없음), AI 인페인팅 배경 일체형. 텍스트·로고·워터마크·실존 인물 없음."
+ },
+ "targets": [
+  {
+   "key": "scene1-1",
+   "name": "호박빛 라바램프",
+   "short": "라바램프",
+   "spriteWebp": "nukki/sprites/scene1_v2_t1.webp",
+   "spriteRepoPath": "assets/playground/img/nukki/sprites/scene1_v2_t1.webp",
+   "x": 0.7668,
+   "y": 0.266,
+   "ringPx": 52,
+   "r": 0.04167,
+   "difficulty": "중",
+   "note": "상단 선반 책과 라디오 사이에 놓인 차분한 호박빛 라바램프",
+   "srcId": "s1-03-lavalamp",
+   "prev": {
+    "spriteWebp": "nukki/sprites/scene1_t1.webp",
+    "x": 0.924,
+    "y": 0.599,
+    "ringPx": 72,
+    "r": 0.05769,
+    "difficulty": "쉬움",
+    "note": "카운터 오른쪽 끝 머그컵 옆에 선 호박빛 라바램프"
+   },
+   "sizeCheck": {
+    "oldApproxPx": "약 50×150px (카운터 위, 밝게 빛나는 주황·호박색)",
+    "newApproxPx": "약 37×87px (상단 선반, 둔탁한 호박 유리)",
+    "ratioApprox": "높이 약 58%·폭 약 74% (선형 약 62~65%)"
+   },
+   "positionNote": "상단 오른쪽 선반, 누운 책들과 라디오 사이 좁은 틈. 과하게 빛나지 않는 차분한 호박 유리로 톤다운.",
+   "i18nSuggestions": {
+    "short": {
+     "ko": "라바램프",
+     "en": "lava lamp",
+     "ja": "ラバランプ",
+     "zh": "熔岩灯",
+     "th": "โคมลาวา",
+     "vi": "Đèn lava",
+     "fr": "lampe à lave",
+     "ru": "Лава-лампа",
+     "km": "ភ្លើងឡាវា",
+     "lo": "ໂຄມລາວາ",
+     "mn": "Лава чийдэн"
+    },
+    "name": {
+     "ko": "호박빛 라바램프",
+     "en": "Pumpkin-colored lava lamp",
+     "ja": "かぼちゃ色のラバランプ",
+     "zh": "南瓜色熔岩灯",
+     "th": "โคมลาวาสีฟักทอง",
+     "vi": "Đèn lava màu bí ngô",
+     "fr": "Lampe à lave couleur citrouille",
+     "ru": "Лава-лампа тыквенного цвета",
+     "km": "ភ្លើងឡាវាអំបិល",
+     "lo": "ໂຄມລາວາສີໝາກອຶ",
+     "mn": "Хулуу өнгийн лава чийдэн"
+    },
+    "note": {
+     "ko": "상단 선반 책과 라디오 사이에 놓인 차분한 호박빛 라바램프",
+     "en": "Muted amber lava lamp standing on the upper shelf between the books and the radio",
+     "ja": "上の棚の本とラジオの間に置かれた落ち着いたかぼちゃ色のラバランプ",
+     "zh": "放在上层书架上、书和收音机之间的低调南瓜色熔岩灯",
+     "th": "โคมลาวาสีฟักทองโทนหม่นวางอยู่บนชั้นบนระหว่างหนังสือกับวิทยุ",
+     "vi": "Đèn lava màu bí ngô dịu đặt trên kệ trên, giữa sách và chiếc đài radio",
+     "fr": "Lampe à lave couleur citrouille, discrète, posée sur l'étagère du haut entre les livres et la radio",
+     "ru": "Приглушённая лава-лампа тыквенного цвета стоит на верхней полке между книгами и радиоприёмником",
+     "km": "ភ្លើងឡាវាពណ៌អំបិលស្រទន់ ដាក់នៅលើធ្នើខាងលើរវាងសៀវភៅនិងវិទ្យុ",
+     "lo": "ໂຄມລາວາສີໝາກອຶສີສຸພາບ ວາງຢູ່ເທິງຊັ້ນວາງດ້ານເທິງ ລະຫວ່າງປຶ້ມກັບວິທະຍຸ",
+     "mn": "Дээд тавиур дээр ном болон радиогийн хооронд тавьсан дуу намсгасан хулуу өнгийн лава чийдэн"
+    }
+   }
+  },
+  {
+   "key": "scene1-2",
+   "name": "은빛 하모니카",
+   "short": "하모니카",
+   "spriteWebp": "nukki/sprites/scene1_v2_t2.webp",
+   "spriteRepoPath": "assets/playground/img/nukki/sprites/scene1_v2_t2.webp",
+   "x": 0.1474,
+   "y": 0.5812,
+   "ringPx": 46,
+   "r": 0.03686,
+   "difficulty": "중",
+   "note": "창가 선반 유리병 앞에 작게 놓인 은빛 하모니카",
+   "srcId": "s1-04-harmonica",
+   "prev": {
+    "spriteWebp": "nukki/sprites/scene1_t2.webp",
+    "x": 0.834,
+    "y": 0.644,
+    "ringPx": 56,
+    "r": 0.04487,
+    "difficulty": "쉬움",
+    "note": "카운터 턴테이블 앞 가장자리에 놓인 은빛 하모니카"
+   },
+   "sizeCheck": {
+    "oldApproxPx": "약 90×30px (카운터 위)",
+    "newApproxPx": "약 49×25px (창가 선반 유리병 앞)",
+    "ratioApprox": "길이 약 55%·선형 약 55~60% (ringPx 56→46 = 0.82)"
+   },
+   "positionNote": "창가 창턱, 유리병(조개·소품 담긴 병) 앞·작은 카드 더미 왼쪽. 실버 커버에 나무 콤, 톤다운된 은빛.",
+   "i18nSuggestions": {
+    "short": {
+     "ko": "하모니카",
+     "en": "harmonica",
+     "ja": "ハーモニカ",
+     "zh": "口琴",
+     "th": "ฮาร์โมนิกา",
+     "vi": "Kèn harmonica",
+     "fr": "harmonica",
+     "ru": "Губная гармошка",
+     "km": "ហាមូនីកា",
+     "lo": "ຮາໂມນິກາ",
+     "mn": "Аман хуур"
+    },
+    "name": {
+     "ko": "은빛 하모니카",
+     "en": "silver harmonica",
+     "ja": "銀色のハーモニカ",
+     "zh": "银口琴",
+     "th": "ฮาร์โมนิกาสีเงิน",
+     "vi": "Kèn harmonica bạc",
+     "fr": "harmonica argenté",
+     "ru": "Серебряная губная гармошка",
+     "km": "ហាមូនីកាប្រាក់",
+     "lo": "ຮາໂມນິກາສີເງິນ",
+     "mn": "Мөнгөлөг аман хуур"
+    },
+    "note": {
+     "ko": "창가 선반 유리병 앞에 작게 놓인 은빛 하모니카",
+     "en": "Small silver harmonica lying on the window sill in front of the glass jar",
+     "ja": "窓辺の棚のガラス瓶の前に小さく置かれた銀色のハーモニカ",
+     "zh": "放在窗台玻璃罐前的小银口琴",
+     "th": "ฮาร์โมนิกาสีเงินตัวเล็กวางอยู่บนขอบหน้าต่างหน้าโหลแก้ว",
+     "vi": "Kèn harmonica bạc nhỏ đặt trên bệ cửa sổ trước lọ thủy tinh",
+     "fr": "Petit harmonica argenté posé sur le rebord de la fenêtre devant le bocal en verre",
+     "ru": "Маленькая серебряная губная гармошка лежит на подоконнике перед стеклянной банкой",
+     "km": "ហាមូនីកាប្រាក់តូច ដាក់នៅលើធ្នើរបង្អួចពីមុខពាងកែវ",
+     "lo": "ຮາໂມນິກາສີເງິນດອກນ້ອຍ ວາງຢູ່ເທິງຂອບປ່ອງຢ້ຽມຫນ້າໂຖແກ້ວ",
+     "mn": "Цонхны тавиур дээр шилэн савны өмнө жижигхэн тавьсан мөнгөлөг аман хуур"
+    }
+   }
+  },
+  {
+   "key": "scene1-3",
+   "name": "민트빛 레트로 헤드폰",
+   "short": "헤드폰",
+   "spriteWebp": "nukki/sprites/scene1_v2_t3.webp",
+   "spriteRepoPath": "assets/playground/img/nukki/sprites/scene1_v2_t3.webp",
+   "x": 0.9127,
+   "y": 0.738,
+   "ringPx": 52,
+   "r": 0.04167,
+   "difficulty": "중",
+   "note": "우드 체어 등받이 기둥에 걸쳐 놓인 민트빛 레트로 헤드폰",
+   "srcId": "s1-02-headphones",
+   "prev": {
+    "spriteWebp": "nukki/sprites/scene1_t3.webp",
+    "x": 0.946,
+    "y": 0.791,
+    "ringPx": 56,
+    "r": 0.04487,
+    "difficulty": "쉬움",
+    "note": "오른쪽 아래 스피커 위에 올려둔 민트 헤드폰"
+   },
+   "sizeCheck": {
+    "oldApproxPx": "약 96×72px (스피커 위, 똑바로 누운 자세)",
+    "newApproxPx": "약 57×88px (체어 기둥에 세로로 걸린 자세, 케이블 포함 100px)",
+    "ratioApprox": "본체 선형 약 60~65% (세로로 걸려 높이는 100px)"
+   },
+   "positionNote": "오른쪽 아래 우드 체어 등받이 기둥(포스트)에 머리띠를 걸쳐 이어컵이 매달린 모습. 차분한 민트/청록 톤.",
+   "i18nSuggestions": {
+    "short": {
+     "ko": "헤드폰",
+     "en": "headphones",
+     "ja": "ヘッドホン",
+     "zh": "耳机",
+     "th": "หูฟัง",
+     "vi": "Tai nghe",
+     "fr": "casque",
+     "ru": "Наушники",
+     "km": "កាស",
+     "lo": "ຫູຟັງ",
+     "mn": "Чихэвч"
+    },
+    "name": {
+     "ko": "민트빛 레트로 헤드폰",
+     "en": "mint retro headphones",
+     "ja": "ミント色のレトロヘッドホン",
+     "zh": "薄荷复古耳机",
+     "th": "หูฟังวินเทจสีมิ้นต์",
+     "vi": "Tai nghe retro màu bạc hà",
+     "fr": "casque rétro menthe",
+     "ru": "Мятные ретро-наушники",
+     "km": "កាស Mint Retro",
+     "lo": "ຫູຟັງວິນເທດສີມິນ",
+     "mn": "Гаа өнгийн ретро чихэвч"
+    },
+    "note": {
+     "ko": "우드 체어 등받이 기둥에 걸쳐 놓인 민트빛 레트로 헤드폰",
+     "en": "Mint retro headphones hanging on the wooden chair's backrest post",
+     "ja": "木の椅子の背もたれの柱に掛けられたミント色のレトロヘッドホン",
+     "zh": "挂在木椅靠背立柱上的薄荷色复古耳机",
+     "th": "หูฟังวินเทจสีมิ้นต์คล้องอยู่กับเสาพนักเก้าอี้ไม้",
+     "vi": "Tai nghe retro màu bạc hà móc trên cọc tựa lưng của ghế gỗ",
+     "fr": "Casque rétro menthe accroché au montant du dossier de la chaise en bois",
+     "ru": "Мятные ретро-наушники висят на стойке спинки деревянного стула",
+     "km": "កាស Mint Retro ព្យួរនៅលើបង្គោលខ្នងកៅអីឈើ",
+     "lo": "ຫູຟັງວິນເທດສີມິນ ຫອຍຢູ່ເສົາພະນັກຂອງເກົ້າອີ້ໄມ້",
+     "mn": "Модон сандлын түшлэгийн баганад өлгөсөн гаа өнгийн ретро чихэвч"
+    }
+   }
+  },
+  {
+   "key": "scene1-4",
+   "name": "빨간 카세트테이프",
+   "short": "카세트",
+   "spriteWebp": "nukki/sprites/scene1_v2_t4.webp",
+   "spriteRepoPath": "assets/playground/img/nukki/sprites/scene1_v2_t4.webp",
+   "x": 0.6903,
+   "y": 0.8056,
+   "ringPx": 44,
+   "r": 0.03526,
+   "difficulty": "중",
+   "note": "바닥 레코드 상자 속 LP 사이에 깊숙이 꽂힌 빨간 카세트테이프",
+   "srcId": "s1-01-cassette",
+   "prev": {
+    "spriteWebp": "nukki/sprites/scene1_t4.webp",
+    "x": 0.124,
+    "y": 0.842,
+    "ringPx": 56,
+    "r": 0.04487,
+    "difficulty": "쉬움",
+    "note": "왼쪽 아래 레코드 상자에 꽂혀 있는 빨간 카세트"
+   },
+   "sizeCheck": {
+    "oldApproxPx": "약 58×52px (상자 앞턱에 아래쪽이 가림, 원색 빨강)",
+    "newApproxPx": "약 48×59px (LP 사이에 세로로 꽂힘, 하단 약 25~30%가 LP 슬리브에 가림, 채도 낮춘 벽돌빛)",
+    "ratioApprox": "크기는 비슷(약 83%) — 채도 낮춘 톤 + LP 더미 깊숙이 꽂아 위장·부분 가림"
+   },
+   "positionNote": "바닥 오른쪽-중앙의 레코드 상자(나무 크레이트) 속, LP 슬리브 사이에 세로로 꽂혀 윗부분만 보임. 벽돌빛으로 톤다운.",
+   "i18nSuggestions": {
+    "short": {
+     "ko": "카세트",
+     "en": "cassette",
+     "ja": "カセット",
+     "zh": "盒式磁带",
+     "th": "เทปคาสเซ็ต",
+     "vi": "Băng cassette",
+     "fr": "cassette",
+     "ru": "Кассета",
+     "km": "កាសែត",
+     "lo": "ເທບຄາສເຊັດ",
+     "mn": "Кассет"
+    },
+    "name": {
+     "ko": "빨간 카세트테이프",
+     "en": "red cassette tape",
+     "ja": "赤いカセットテープ",
+     "zh": "红色盒式磁带",
+     "th": "เทปคาสเซ็ตสีแดง",
+     "vi": "Băng cassette đỏ",
+     "fr": "cassette rouge",
+     "ru": "Красная кассета",
+     "km": "កាសែតក្រហម",
+     "lo": "ເທບຄາສເຊັດສີແດງ",
+     "mn": "Улаан кассет"
+    },
+    "note": {
+     "ko": "바닥 레코드 상자 속 LP 사이에 깊숙이 꽂힌 빨간 카세트테이프",
+     "en": "Red cassette tape tucked deep between the LP sleeves in the wooden record crate on the floor",
+     "ja": "床のレコード箱の中でLPの間に深く挟まっている赤いカセットテープ",
+     "zh": "深深夹在地板上唱片箱里黑胶唱片之间的红色盒式磁带",
+     "th": "เทปคาสเซ็ตสีแดงเสียบซ่อนอยู่ลึกระหว่างปกแผ่นเสียงในลังไม้บนพื้น",
+     "vi": "Băng cassette đỏ cắm sâu giữa các bìa đĩa than trong thùng đĩa gỗ trên sàn",
+     "fr": "Cassette rouge glissée profondément entre les pochettes de vinyles dans la caisse en bois au sol",
+     "ru": "Красная кассета глубоко вставлена между конвертами пластинок в деревянном ящике на полу",
+     "km": "កាសែតក្រហមស៊កជ្រៅរវាងស្រោមថាស LP ក្នុងប្រអប់ឈើនៅលើឥដ្ឋ",
+     "lo": "ເທບຄາສເຊັດສີແດງ ສຽບຢູ່ເລິກລະຫວ່າງປົກແຜ່ນສຽງ LP ໃນກັບໄມ້ຢູ່ພື້ນ",
+     "mn": "Шал дээрх модон хайрцагт LP-ийн хавтаснуудын хооронд гүнзгий хавчуулсан улаан кассет"
+    }
+   }
+  },
+  {
+   "key": "scene1-5",
+   "name": "노란 고무오리",
+   "short": "고무오리",
+   "spriteWebp": "nukki/sprites/scene1_v2_t5.webp",
+   "spriteRepoPath": "assets/playground/img/nukki/sprites/scene1_v2_t5.webp",
+   "x": 0.1927,
+   "y": 0.86,
+   "ringPx": 50,
+   "r": 0.04006,
+   "difficulty": "중",
+   "note": "벤치 밑 아치 틈 어두운 구석, 레코드 상자·잡지 더미에 30% 가려져 숨은 노란 고무오리",
+   "srcId": "s1-05-rubberduck",
+   "prev": {
+    "spriteWebp": "nukki/sprites/scene1_t5.webp",
+    "x": 0.2756,
+    "y": 0.8574,
+    "ringPx": 70,
+    "r": 0.05609,
+    "difficulty": "쉬움",
+    "note": "자연 안착 — 왼쪽 아래 레코드 상자 바로 오른쪽 마룻바닥(러그 가장자리 옆)에 놓인 노란 고무오리. 잎사귀 등 전경 가림 없이 형태 100% 선명, 100% 불투명, 접촉 그림자 적용."
+   },
+   "sizeCheck": {
+    "oldApproxPx": "약 85×95px (트인 마룻바닥 위, 선명한 노랑)",
+    "newApproxPx": "약 50×55px (벤치 다리 아치 밑, 하단 약 30%가 LP 상자 모서리·잡지 더미에 가림)",
+    "ratioApprox": "폭 약 59%·높이 약 58% (선형 약 58~60%)"
+   },
+   "positionNote": "왼쪽 아래 원목 벤치 다리(아치형 구멍) 바로 앞·밑 그림자, 왼쪽 LP 상자 모서리와 오른쪽 잡지 더미 사이. 거무튀튀한 겨자빛 노랑으로 톤다운, 가림 약 30%.",
+   "i18nSuggestions": {
+    "short": {
+     "ko": "고무오리",
+     "en": "rubber duck",
+     "ja": "ゴムアヒル",
+     "zh": "橡皮鸭",
+     "th": "เป็ดยาง",
+     "vi": "Vịt cao su",
+     "fr": "canard en caoutchouc",
+     "ru": "Резиновая утка",
+     "km": "ទាកៅស៊ូ",
+     "lo": "ເປັດຢາງ",
+     "mn": "Резинэн нугас"
+    },
+    "name": {
+     "ko": "노란 고무오리",
+     "en": "yellow rubber duck",
+     "ja": "黄色いゴムアヒル",
+     "zh": "黄色橡皮鸭",
+     "th": "เป็ดยางสีเหลือง",
+     "vi": "Vịt cao su vàng",
+     "fr": "canard en caoutchouc jaune",
+     "ru": "Жёлтая резиновая утка",
+     "km": "ទាកៅស៊ូពណ៌លឿង",
+     "lo": "ເປັດຢາງສີເຫຼືອງ",
+     "mn": "Шар резинэн нугас"
+    },
+    "note": {
+     "ko": "벤치 밑 아치 틈 어두운 구석, 레코드 상자·잡지 더미에 30% 가려져 숨은 노란 고무오리",
+     "en": "Yellow rubber duck hiding in the dark corner under the bench's arch opening, about 30% tucked behind the record crate and magazine stack",
+     "ja": "ベンチ下のアーチの隙間の暗い隅、レコード箱と雑誌の山に3割ほど隠れた黄色いゴムアヒル",
+     "zh": "藏在长凳下拱形缺口暗角里的黄色橡皮鸭，约三成被唱片箱和杂志堆挡住",
+     "th": "เป็ดยางสีเหลืองหลบอยู่มุมมืดใต้ช่องอาร์กของม้านั่ง ถูกกล่องแผ่นเสียงกับกองนิตยสารบังราว 30%",
+     "vi": "Vịt cao su vàng nấp ở góc tối dưới vòm chân băng ghế, bị thùng đĩa và chồng tạp chí che khoảng 30%",
+     "fr": "Canard en caoutchouc jaune caché dans le coin sombre sous l'arche du banc, dissimulé à environ 30 % derrière la caisse de vinyles et la pile de magazines",
+     "ru": "Жёлтая резиновая утка прячется в тёмном углу под аркой ножки скамьи; примерно на 30 % скрыта за ящиком с пластинками и стопкой журналов",
+     "km": "ទាកៅស៊ូពណ៌លឿងលាក់ខ្លួននៅជ្រុងងងឹតក្រោមធ្នឹមក្លោងរបស់កៅអីវែង បិទបាំងប្រហែល 30% ដោយប្រអប់ថាសនិងគំនរទស្សនាវដ្តី",
+     "lo": "ເປັດຢາງສີເຫຼືອງລີ້ຢູ່ແຈມືດໃຕ້ຊ່ອງໂຄ້ງຂອງແທ່ນຍາວ ຖືກກັບໄມ້ແຜ່ນສຽງແລະກອງວາລະສານບັງປະມານ 30%",
+     "mn": "Жансагийн хөлийн нуман завсар дахь харанхуй буланд нуугдсан шар резинэн нугас — пянзны хайрцаг, сэтгүүлийн овоонд ойролцоогоор 30% далдлагдсан"
+    }
+   }
+  }
+ ],
+ "i18nLanguages": {
+  "list": [
+   "ko",
+   "en",
+   "ja",
+   "zh",
+   "th",
+   "vi",
+   "fr",
+   "ru",
+   "km",
+   "lo",
+   "mn"
+  ],
+  "note": "ko 원문 + 9개 지원 언어(en, ja, zh, th, vi, fr, ru, km, lo) = 10개국어. 지니 제공 몽골어(mn) 추가. 사이트 i18n.js 지원 9개 언어 + ko 기준. en/zh/fr/ru/km 이름·short는 사이트 기존 번역 팩 값 사용."
+ },
+ "apply": {
+  "file": "nukki_manifest.json (라이브 서비스 매니페스트 /assets/playground/data/nukki_manifest.json) — 레포 data/manifest.json 인벤토리와 기존 라이브 파일은 수정하지 않음",
+  "path": "scenes[num=1]",
+  "sceneUpdates": {
+   "imageWebp": "nukki/scene1_hidden_v2.webp?v=20261227a113 (배포 ID에 맞춰 ?v= 쿼리 조정)",
+   "note": "새 파일명이므로 기존 scene1_hidden.webp 캐시와 무관. baseWebp·mergedFix 는 그대로 둠."
+  },
+  "targetUpdates": "scenes[num=1].targets 를 본 JSON targets 배열 순서/값으로 교체: key·srcId 유지, name·short·spriteWebp·x·y·ringPx·r·difficulty·note 갱신. spriteWebp 는 nukki/sprites/scene1_v2_t1..t5.webp.",
+  "keepUnchanged": [
+   "id",
+   "num",
+   "title",
+   "theme",
+   "mode",
+   "baseWebp",
+   "width",
+   "height",
+   "aspect",
+   "targetCount",
+   "source",
+   "difficultyTier",
+   "tierNote",
+   "각 target의 key",
+   "각 target의 srcId"
+  ],
+  "doNotTouch": [
+   "data/manifest.json",
+   "assets/2026-12-25/hidden-qc-20261225/scene1_hidden.webp",
+   "assets/2026-12-25/hidden-scene1-merged-fix.webp",
+   "기존 scene1_hidden.webp (라이브)",
+   "기존 sprites/scene1_t1~t5.webp (라이브)",
+   "다른 씬(scene2~12)"
+  ],
+  "suggestedManifestVersionIfAny": "a113-20261227-nukki-scene1-hard (지니 배포 규칙에 맞게)",
+  "rollback": "기존 imageWebp nukki/scene1_hidden.webp?v=20261227a112 와 이전 targets 값(각 target.prev)으로 그대로 되돌리면 됨. 기존 파일은 삭제하지 않았으므로 즉시 롤백 가능.",
+  "livePathMapping": "레포 assets/playground/img/nukki/... 는 라이브 https://dpick.net/assets/playground/img/nukki/... 와 1:1 대응. 별도 복사 없이 manifest 갱신만으로 반영 가능."
+ },
+ "files": [
+  {
+   "path": "assets/playground/img/nukki/scene1_hidden_v2.webp",
+   "bytes": 583908,
+   "sha256": "b38c96d0bdefeedbabb013f9862d096c0a9cf7a602fff0d27123bad329d3bac4",
+   "description": "new scene image (1248×1872 WebP q82, opaque RGB)",
+   "jsdelivr": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/playground/img/nukki/scene1_hidden_v2.webp",
+   "raw": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/assets/playground/img/nukki/scene1_hidden_v2.webp"
+  },
+  {
+   "path": "assets/playground/img/nukki/sprites/scene1_v2_t1.webp",
+   "bytes": 8162,
+   "sha256": "9213ecdf3cf07aef9dd3788d61d180e13918980bbf40ccce47d7d3bedc17218d",
+   "description": "tray sprite t1 호박빛 라바램프 (256×256 RGBA WebP)",
+   "jsdelivr": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/playground/img/nukki/sprites/scene1_v2_t1.webp",
+   "raw": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/assets/playground/img/nukki/sprites/scene1_v2_t1.webp"
+  },
+  {
+   "path": "assets/playground/img/nukki/sprites/scene1_v2_t2.webp",
+   "bytes": 11040,
+   "sha256": "6b3132bd70d463a1d64bea04923034051cea59eb337eca985721d722d68a99d0",
+   "description": "tray sprite t2 은빛 하모니카 (256×256 RGBA WebP)",
+   "jsdelivr": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/playground/img/nukki/sprites/scene1_v2_t2.webp",
+   "raw": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/assets/playground/img/nukki/sprites/scene1_v2_t2.webp"
+  },
+  {
+   "path": "assets/playground/img/nukki/sprites/scene1_v2_t3.webp",
+   "bytes": 14266,
+   "sha256": "863b7cd5a8c50f16c8efb12aa2f76cfa5a845c7cc1ebfd4655bed65e354b7a85",
+   "description": "tray sprite t3 민트빛 레트로 헤드폰 (256×256 RGBA WebP)",
+   "jsdelivr": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/playground/img/nukki/sprites/scene1_v2_t3.webp",
+   "raw": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/assets/playground/img/nukki/sprites/scene1_v2_t3.webp"
+  },
+  {
+   "path": "assets/playground/img/nukki/sprites/scene1_v2_t4.webp",
+   "bytes": 9336,
+   "sha256": "8900027a4b661d094b338030283dad620d2a44502d415802b239adf6020ba6ee",
+   "description": "tray sprite t4 빨간 카세트테이프 (256×256 RGBA WebP)",
+   "jsdelivr": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/playground/img/nukki/sprites/scene1_v2_t4.webp",
+   "raw": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/assets/playground/img/nukki/sprites/scene1_v2_t4.webp"
+  },
+  {
+   "path": "assets/playground/img/nukki/sprites/scene1_v2_t5.webp",
+   "bytes": 15878,
+   "sha256": "237da0828f5c349297bbb4e26e4eb07665d85e6bb76e46b90094013cd4a7c946",
+   "description": "tray sprite t5 노란 고무오리 (256×256 RGBA WebP)",
+   "jsdelivr": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/playground/img/nukki/sprites/scene1_v2_t5.webp",
+   "raw": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/assets/playground/img/nukki/sprites/scene1_v2_t5.webp"
+  },
+  {
+   "path": "assets/2026-12-27/hidden-scene1-hard-20261227/review_scene1_v2_overview.jpg",
+   "bytes": 938654,
+   "sha256": "c0ee0024ac411495ce8904b8878144a2a70a9818a6cc63a4b8af7347e4459e3b",
+   "description": "QC overview with 5 answer rings + Korean labels (1248×1872)",
+   "jsdelivr": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/2026-12-27/hidden-scene1-hard-20261227/review_scene1_v2_overview.jpg",
+   "raw": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/assets/2026-12-27/hidden-scene1-hard-20261227/review_scene1_v2_overview.jpg"
+  },
+  {
+   "path": "assets/2026-12-27/hidden-scene1-hard-20261227/review_scene1_v2_targets_1to1.jpg",
+   "bytes": 580800,
+   "sha256": "9939cda38f0db2b2ed58255785ad76b7e488c5ae3d6ce6cb9913d7b7f8ce04d2",
+   "description": "QC 1:1 crop + zoom with ring + tray sprite sheet for 5 targets",
+   "jsdelivr": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/2026-12-27/hidden-scene1-hard-20261227/review_scene1_v2_targets_1to1.jpg",
+   "raw": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/assets/2026-12-27/hidden-scene1-hard-20261227/review_scene1_v2_targets_1to1.jpg"
+  },
+  {
+   "path": "assets/2026-12-27/hidden-scene1-hard-20261227/review_scene1_v2_before_after.jpg",
+   "bytes": 578803,
+   "sha256": "8e3e99ae6782c8cc80bf87775a81a0073998de58bbabaa058e19d4df2cd782f7",
+   "description": "QC before/after overview (old vs new)",
+   "jsdelivr": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/2026-12-27/hidden-scene1-hard-20261227/review_scene1_v2_before_after.jpg",
+   "raw": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/assets/2026-12-27/hidden-scene1-hard-20261227/review_scene1_v2_before_after.jpg"
+  }
+ ],
+ "qc": {
+  "status": "PASS 5/5",
+  "criteria": [
+   "해상도·비율: 1248×1872 (2:3), RGB 불투명(alpha 없음) — PASS",
+   "배경 밀도: 비 오는 창가·고양이·LP 선반 5단·포스터·스트링 조명·전축 카운터·스피커·전화기·우드 체어·스툴·벤치·LP 상자·잡지·러그·기타·상자 등 고밀도 겹침 — PASS",
+   "크기·톤다운: 라바램프 약 62~65%(37×87 vs 50×150, 둔탁한 호박 유리), 하모니카 약 55~60%(49×25 vs 90×30), 헤드폰 본체 약 60~65%(57×88, 세로 걸림 케이블 포함 100 vs 96×72 누운 자세), 고무오리 약 58~60%(50×55 vs 85×95) — PASS / 카세트는 크기 유지(48×59 vs 58×52) 대신 채도 낮춘 벽돌빛 + LP 사이 깊숙이 꽂아 하단 25~30% 가림으로 보완 — 부분 PASS",
+   "배경 일체형·부분 가림(20~40%)·윤곽 또렷: 고무오리 약 30% 가림(LP 상자 모서리·잡지 더미), 카세트 하단 약 25~30% 가림(LP 슬리브), 헤드폰은 체어 기둥 앞에 걸쳐 일부가 기둥에 가림, 라바램프·하모니카는 책·라디오·유리병 틈새에 끼워 위장 — PASS",
+   "중복/혼동 개체 0: 타깃 외 라바램프·하모니카·헤드폰·빨간 카세트·노란 고무오리 없음 — PASS",
+   "좌표 비겹침: 5개 링(반지름 44~52px) 중심 간 최소 거리 305px(scene1-3 ↔ scene1-4), 모든 쌍 거리 > 링 반지름 합(최대 104px) — PASS",
+   "라벨 일치: scene1-1 호박빛 라바램프/라바램프, scene1-2 은빛 하모니카/하모니카, scene1-3 민트빛 레트로 헤드폰/헤드폰, scene1-4 빨간 카세트테이프/카세트, scene1-5 노란 고무오리/고무오리 — 11개 언어(몽골어 포함) i18nSuggestions — PASS"
+  ],
+  "targetPairs": {
+   "minCenterDistancePx": {
+    "pair": "scene1-3 ↔ scene1-4",
+    "distancePx": 305,
+    "ringSumPx": 96
+   },
+   "allPairsClear": true
+  },
+  "sizesApprox": {
+   "scene1-1": {
+    "old": "약 50×150px",
+    "new": "약 37×87px",
+    "ratio": "높이 약 58%·폭 약 74% (선형 약 62~65%)"
+   },
+   "scene1-2": {
+    "old": "약 90×30px",
+    "new": "약 49×25px",
+    "ratio": "길이 약 55% (선형 약 55~60%)"
+   },
+   "scene1-3": {
+    "old": "약 96×72px (누운 자세)",
+    "new": "약 57×88px (세로 걸림, 케이블 포함 100px)",
+    "ratio": "본체 선형 약 60~65%"
+   },
+   "scene1-4": {
+    "old": "약 58×52px",
+    "new": "약 48×59px (하단 25~30% 가림)",
+    "ratio": "약 83% (크기 유지·톤다운·깊숙이 꽂힘)"
+   },
+   "scene1-5": {
+    "old": "약 85×95px",
+    "new": "약 50×55px (하단 약 30% 가림)",
+    "ratio": "폭 약 59%·높이 약 58%"
+   }
+  },
+  "ringRatiosVsOld": {
+   "scene1-1": "52/72=0.72",
+   "scene1-2": "46/56=0.82",
+   "scene1-3": "52/56=0.93",
+   "scene1-4": "44/56=0.79",
+   "scene1-5": "50/70=0.71",
+   "note": "ringPx는 클릭 허용 반경(r=ringPx/1248). 새 사물 실물 크기에 맞춘 값(44~52px). scene1-3은 세로로 걸린 자세(높이 100px)라 기존 링과 비슷한 52px."
+  },
+  "evidence": {
+   "overviewWithRings": "assets/2026-12-27/hidden-scene1-hard-20261227/review_scene1_v2_overview.jpg",
+   "targets1to1Sheet": "assets/2026-12-27/hidden-scene1-hard-20261227/review_scene1_v2_targets_1to1.jpg",
+   "beforeAfter": "assets/2026-12-27/hidden-scene1-hard-20261227/review_scene1_v2_before_after.jpg",
+   "workspaceDir": "tmpwork/hidden-scene1-hard-20261227/work/out/ (crop_t1..t5_scene1-k_3x.jpg, review sheets, scene1_hidden_v2.webp, build_json.py, build_review.py)"
+  },
+  "visualCheck": "read_file로 overview(전체 링+라벨)·targets_1to1(5개 1:1 크롭+확대 링+스프라이트+수치)·before_after(기존 vs v2)·crop_t1~t5_3x(개별 3배 확대)·sprites sheet(체커/다크 배경 컷아웃) 직접 육안 확인 완료."
+ },
+ "contact": {
+  "note": "푸시 후 커밋 SHA·jsDelivr/raw HTTP 200·SHA-256 일치는 최종 보고에 별도 기재."
+ }
+}
