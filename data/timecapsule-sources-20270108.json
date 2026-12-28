@@ -1129,14 +1129,20 @@
       "itemTitle": "Kim Jong-un arrives in Beijing for fourth summit with Xi Jinping",
       "factDate": "2019-01-08",
       "outlets": [
-        "The Japan Times"
+        "BBC News",
+        "DW"
       ],
       "urls": [
-        "https://www.japantimes.co.jp/news/2019/01/08/asia-pacific/politics-diplomacy-asia-pacific/special-north-korean-train-enters-china-raising-speculation-kim-trip-see-xi-yonhap/"
+        "https://www.bbc.com/news/world-asia-46789925",
+        "https://www.dw.com/en/north-koreas-kim-jong-un-arrives-in-china-on-4-day-trip/a-46991110"
       ],
       "urlChecks": [
         {
-          "url": "https://www.japantimes.co.jp/news/2019/01/08/asia-pacific/politics-diplomacy-asia-pacific/special-north-korean-train-enters-china-raising-speculation-kim-trip-see-xi-yonhap/",
+          "url": "https://www.bbc.com/news/world-asia-46789925",
+          "http": "200"
+        },
+        {
+          "url": "https://www.dw.com/en/north-koreas-kim-jong-un-arrives-in-china-on-4-day-trip/a-46991110",
           "http": "200"
         }
       ],
@@ -1558,14 +1564,20 @@
       "itemTitle": "金正恩氏が北京到着 習近平氏との4回目の首脳会談へ",
       "factDate": "2019-01-08",
       "outlets": [
-        "ジャパン・タイムズ"
+        "BBCニュース",
+        "DW"
       ],
       "urls": [
-        "https://www.japantimes.co.jp/news/2019/01/08/asia-pacific/politics-diplomacy-asia-pacific/special-north-korean-train-enters-china-raising-speculation-kim-trip-see-xi-yonhap/"
+        "https://www.bbc.com/news/world-asia-46789925",
+        "https://www.dw.com/en/north-koreas-kim-jong-un-arrives-in-china-on-4-day-trip/a-46991110"
       ],
       "urlChecks": [
         {
-          "url": "https://www.japantimes.co.jp/news/2019/01/08/asia-pacific/politics-diplomacy-asia-pacific/special-north-korean-train-enters-china-raising-speculation-kim-trip-see-xi-yonhap/",
+          "url": "https://www.bbc.com/news/world-asia-46789925",
+          "http": "200"
+        },
+        {
+          "url": "https://www.dw.com/en/north-koreas-kim-jong-un-arrives-in-china-on-4-day-trip/a-46991110",
           "http": "200"
         }
       ],
@@ -2093,7 +2105,7 @@
     }
   ],
   "urlSummary": {
-    "200": 110
+    "200": 112
   },
   "itemsVerifiedOnline": 100
 }
