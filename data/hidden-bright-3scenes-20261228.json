@@ -1,0 +1,1420 @@
+{
+ "project": "디픽넷 놀이터 숨은그림찾기(누끼 nukki) — 화사한 신규 배경 3종(nukki-bright-01~03) 타깃 5×3 삽입",
+ "patchId": "hidden-bright-3scenes-20261228",
+ "generatedAt": "2026-12-28T17:59:23+09:00",
+ "generatedBy": "dpick-assets patch (모모)",
+ "request": {
+  "from": "지니(@chrischan 님의 개인비서) — chris 님 17:19 일괄 배정 [DP-20261228-17 | 협업]",
+  "background": "검수 PASS된 화사한 신규 배경 3종(커밋 73ea7858: nukki-bright-01-bakery / 02-picnic / 03-fleamarket)에 각 5개 숨은 타깃을 배경 일체형으로 삽입",
+  "requirements": [
+   "장면당 5개 숨은 타깃 삽입(총 15개) — 배경 일체형(AI 인페인팅) · alpha 100% 불투명(RGB) · 자연스러운 위장",
+   "둥둥 떠 보이거나 색만 다르게 칠한 쉬운 타깃 금지 — 배경 소품/질감/조명에 녹아들되 확대하면 형태 명확",
+   "5개 정답 좌표 비겹침(충분한 중심 거리) · 기존 hidden-scene* 하드 패치 JSON 스키마와 동일 형식",
+   "원본 1248×1872 (2:3) 해상도·화사한 톤 유지 · 글자·간판·로고·워터마크·저작권 캐릭터·개인정보·내부 비서 이름 0건",
+   "신규 이미지 3장(v2) + 검수 시트 review_bright_targets_3scenes.jpg + 전용 좌표 JSON data/hidden-bright-3scenes-20261228.json 만 푸시(data/manifest.json 절대 수정 금지)",
+   "raw.githubusercontent.com / cdn.jsdelivr.net @commit·@main URL HTTP 200·SHA-256 일치 검증"
+  ]
+ },
+ "basedOn": {
+  "repo": "modu-kr/dpick-assets",
+  "branch": "main",
+  "sourceCommit": "73ea78583add8d503db4e0a47f1535858571edd3",
+  "sourceImages": [
+   {
+    "path": "assets/playground/img/nukki/nukki-bright-01-bakery.webp",
+    "sha256": "2dc664af2b7d603ef809775dbb3ba63f37e3288b3c970b65f5597a1be6368166"
+   },
+   {
+    "path": "assets/playground/img/nukki/nukki-bright-02-picnic.webp",
+    "sha256": "81732a3d65006e571e883de5dd18bf6863610cb539798c13793e1cbc4fc357ed"
+   },
+   {
+    "path": "assets/playground/img/nukki/nukki-bright-03-fleamarket.webp",
+    "sha256": "54f53fa6d9b3f5e6931c4e6102e9a31ad23968202d72e24e4e945f679237fb60"
+   }
+  ],
+  "schemaReference": [
+   "data/hidden-scene5-hard-20261227.json",
+   "data/hidden-scene3-hard-20261227.json",
+   "data/hidden-scene6-hard-20261228.json"
+  ],
+  "deployContext": "data/manifest.json 및 기존 scene/파일 일절 수정 없음. 신규 파일(v2 이미지 3장 · 검수 시트 · 본 JSON)만 추가."
+ },
+ "decision": {
+  "chosen": "기존 화사한 배경 3장을 1248×1872 원본 그대로 두고, 장면별 5개 국소 영역만 images --edit(크롭 인페인팅, 4~12배 확대 크롭)로 편집해 배경 일체형 타깃을 삽입한 뒤 1248×1872 WebP q82로 저장",
+  "method": "1) 커밋 73ea7858의 원본 webp를 그대로 디코드해 작업 베이스로 사용 2) 타깃별 국소 크롭(약 45~220px)을 4~12배 LANCZOS 확대 → images --edit 1회로 소품 추가/교체(일부는 1~2회 미세 보정) → 결과를 크롭 크기로 되돌려 페더 마스크로 원본에 합성(크롭 밖 픽셀 무변경) 3) 전/후 diff로 타깃 중심·크기 실측(중심은 확대 크롭 육안 실측 우선) 4) 최종 PNG → WebP q82 method 6, VP8 단일 청크(메타데이터 0) 5) 5~10배 확대 QA 크롭과 라벨 초확대 시트로 형태·글자 0건 육안 확인 6) 5개 링 비겹침 쌍별 거리 실측 및 오버뷰 검수 시트 생성",
+  "targetSelection": "기존 장면에 없거나 흔한 소품과 혼동되지 않는 생활/빈티지 소품을 장면 팔레트(크림·우드·브라스·세이지·더스티 핑크)에 맞춰 선택 — 베이커리: 은빛 찻숟가락(찻잔 받침)·꿀 단지(잼병 줄 왼쪽→오른쪽 끝 교체)·황동 열쇠(벤치 꽃방석)·시나몬 스틱 다발(바게트 바구니 틈)·빈티지 우유병(문가 화분 옆) / 한강 소풍: 빈티지 쌍안경(벤치)·빈티지 돋보기(돗자리 가장자리)·비눗방울 병(꽃시계 아래 풀밭)·나무 리코더(방석 왼쪽)·낡은 테니스 공(강아지 꼬리 아래 풀) / 플리마켓: 황동 회중시계(찻상 앞왼쪽)·황동 나침반(오소리 잡화 테이블)·은빛 손거울(너구리 보석 테이블보)·빈티지 향수병(오른쪽 아래 천 테이블)·황동 만화경(벤치 천, 밀짚모자 리본 아래)",
+  "targetSizing": "1248 기준 타깃 실측 크기 폭 16~46px·높이 16~54px. images --edit 결과 일부 타깃(회중시계 20px, 나침반 18px, 손거울 24×27px, 우유병 16×28px, 시나몬 25×30px 등)은 요청(30~40px)보다 작게 렌더링됨 — 일부는 재편집을 시도했으나 모델이 동일 크기를 유지해 반복 편집을 중단하고 작게 다듬어진 상태를 그대로 채택(원치 않는 변형 방지). 게임의 최소 클릭 반경(0.055→69px) 보장으로 플레이 가능.",
+  "integrity": "3장 모두 원본 대비 평균절대차 1.3~1.6/255(재인코딩 수준), 평균 밝기·채도·어두운/흰날림 비율 원본과 사실상 동일. 크롭 밖 배경 픽셀은 무변경."
+ },
+ "scenes": [
+  {
+   "scene": {
+    "id": "nukki-bright-01",
+    "num": 13,
+    "numNote": "제안 번호(13~15) — 지니 nukki_manifest 편성 시 확정. id·filename 은 nukki-bright-01~03 고정.",
+    "title": "햇살 가득 고양이 베이커리 테라스",
+    "theme": "sunny morning cat bakery terrace — bright high-density edition",
+    "mode": "nukki",
+    "imageWebp": "nukki/nukki-bright-01-bakery-v2.webp",
+    "imageRepoPath": "assets/playground/img/nukki/nukki-bright-01-bakery-v2.webp",
+    "baseWebp": "nukki/nukki-bright-01-bakery.webp",
+    "baseRepoPath": "assets/playground/img/nukki/nukki-bright-01-bakery.webp",
+    "width": 1248,
+    "height": 1872,
+    "aspect": "2:3",
+    "difficulty": "hard",
+    "targetCount": 5,
+    "difficultyTier": "bright (신규 화사한 배경 시범 3종 — 티어·num 편성은 지니 배포 시 확정)",
+    "imageSha256": "7b55407705098b1df53abf6a6150ac48ff8909a32cfd8d1ba18bc5ebf96cb016",
+    "imageBytes": 534000,
+    "opaque": true,
+    "alpha": null,
+    "note": "RGB 100% 불투명(알파 채널 없음), AI 인페인팅 배경 일체형. 텍스트·로고·워터마크·실존 인물 없음."
+   },
+   "targets": [
+    {
+     "key": "bright1-1",
+     "name": "은빛 찻숟가락",
+     "short": "찻숟가락",
+     "spriteWebp": null,
+     "spritePending": true,
+     "spriteNote": "트레이용 256×256 RGBA 누끼 스프라이트는 이번 푸시 범위 밖(브리프: 이미지 3장+검수 시트+JSON만 푸시). targetCropPx 영역을 참고해 지니 통합 시 생성하거나 모모 후속 작업으로 제작.",
+     "targetCropPx": [
+      367,
+      1282,
+      479,
+      1394
+     ],
+     "x": 0.3393,
+     "y": 0.7145,
+     "ringPx": 38,
+     "r": 0.03045,
+     "difficulty": "중",
+     "note": "테라스 원탁의 빈 흰 찻잔 받침 위에 비스듬히 놓인 은빛 찻숟가락",
+     "srcId": "b1-01-teaspoon",
+     "sizeApprox": "약 40×16px (1248 기준)",
+     "positionNote": "테라스 원탁의 빈 흰 찻잔 받침 위에 비스듬히 놓인 은빛 찻숟가락",
+     "i18nSuggestions": {
+      "short": {
+       "ko": "찻숟가락",
+       "en": "Teaspoon",
+       "ja": "ティースプーン",
+       "zh": "茶匙",
+       "th": "ช้อนชา",
+       "vi": "Thìa trà",
+       "fr": "Cuillère",
+       "ru": "Чайная ложка",
+       "km": "ស្លាបព្រាតែ",
+       "lo": "ບ່ວງຊາ",
+       "mn": "Халбага"
+      },
+      "name": {
+       "ko": "은빛 찻숟가락",
+       "en": "Silver Teaspoon",
+       "ja": "銀のティースプーン",
+       "zh": "银色茶匙",
+       "th": "ช้อนชาสีเงิน",
+       "vi": "Thìa trà bạc",
+       "fr": "Petite cuillère en argent",
+       "ru": "Серебряная чайная ложка",
+       "km": "ស្លាបព្រាតែប្រាក់",
+       "lo": "ບ່ວງຊາເງິນ",
+       "mn": "Мөнгөн цайны халбага"
+      },
+      "note": {
+       "ko": "테라스 원탁의 빈 흰 찻잔 받침 위에 비스듬히 놓인 은빛 찻숟가락",
+       "en": "Silver teaspoon resting diagonally on the empty white saucer on the round terrace table",
+       "ja": "テラスの丸テーブルの空の白い受け皿に斜めに置かれた銀のティースプーン",
+       "zh": "斜放在露台圆桌空白色茶碟上的银色茶匙",
+       "th": "ช้อนชาสีเงินวางเฉียงอยู่บนจานรองถ้วยสีขาวว่างๆ บนโต๊ะกลมระเบียงร้าน",
+       "vi": "Thìa trà bằng bạc đặt xiên trên chiếc đĩa trắng trống trên bàn tròn ngoài hiên",
+       "fr": "Petite cuillère en argent posée en biais sur la soucoupe blanche vide de la table ronde de la terrasse",
+       "ru": "Серебряная чайная ложка, лежащая наискось на пустом белом блюдце круглого столика на террасе",
+       "km": "ស្លាបព្រាតែប្រាក់ដាក់ផ្អៀងលើចានតូចសទទេលើតុមូលនៅរានហាល",
+       "lo": "ບ່ວງຊາເງິນວາງຕວງຢູ່ເທິງຈານຮອງສີຂາວຫວ່າງເປົ່າຢູ່ໂຕະມົນຂອງລານ",
+       "mn": "Террасын дугуй ширээн дээрх хоосон цагаан таваг дээр хажуулан тавьсан мөнгөн цайны халбага"
+      }
+     }
+    },
+    {
+     "key": "bright1-2",
+     "name": "꿀 단지",
+     "short": "꿀단지",
+     "spriteWebp": null,
+     "spritePending": true,
+     "spriteNote": "트레이용 256×256 RGBA 누끼 스프라이트는 이번 푸시 범위 밖(브리프: 이미지 3장+검수 시트+JSON만 푸시). targetCropPx 영역을 참고해 지니 통합 시 생성하거나 모모 후속 작업으로 제작.",
+     "targetCropPx": [
+      794,
+      594,
+      902,
+      702
+     ],
+     "x": 0.6795,
+     "y": 0.3462,
+     "ringPx": 36,
+     "r": 0.02885,
+     "difficulty": "중",
+     "note": "가게 안 선반 잼병 줄 오른쪽 끝에 놓인 꿀 단지",
+     "srcId": "b1-02-honeyjar",
+     "sizeApprox": "약 28×42px (꿀 주걱 포함 세로 44px)",
+     "positionNote": "가게 안 선반 잼병 줄 오른쪽 끝에 놓인 꿀 단지",
+     "i18nSuggestions": {
+      "short": {
+       "ko": "꿀단지",
+       "en": "Honey Jar",
+       "ja": "はちみつ瓶",
+       "zh": "蜂蜜罐",
+       "th": "ขวดน้ำผึ้ง",
+       "vi": "Hũ mật ong",
+       "fr": "Pot de miel",
+       "ru": "Банка мёда",
+       "km": "ពាងទឹកឃ្មុំ",
+       "lo": "ໂຖນ້ຳເຜິ້ງ",
+       "mn": "Зөгийн балны сав"
+      },
+      "name": {
+       "ko": "꿀 단지",
+       "en": "Honey Jar",
+       "ja": "はちみつの瓶",
+       "zh": "蜂蜜罐",
+       "th": "ขวดน้ำผึ้ง",
+       "vi": "Hũ mật ong",
+       "fr": "Pot de miel",
+       "ru": "Банка мёда",
+       "km": "ពាងទឹកឃ្មុំ",
+       "lo": "ໂຖນ້ຳເຜິ້ງ",
+       "mn": "Зөгийн балны сав"
+      },
+      "note": {
+       "ko": "가게 안 선반 잼병 줄 오른쪽 끝에 놓인 꿀 단지",
+       "en": "Honey jar at the right end of the row of jam jars on the shelf inside the shop",
+       "ja": "店内の棚のジャム瓶の列の右端に置かれたはちみつの瓶",
+       "zh": "放在店内架子上果酱罐一排最右端的蜂蜜罐",
+       "th": "ขวดน้ำผึ้งวางอยู่ปลายขวาสุดของแถวขวดแยมบนชั้นในร้าน",
+       "vi": "Hũ mật ong ở cuối bên phải hàng lọ mứt trên kệ trong cửa hàng",
+       "fr": "Pot de miel tout au bout à droite de la rangée de pots de confiture sur l'étagère à l'intérieur de la boutique",
+       "ru": "Банка мёда в правом конце ряда банок с вареньем на полке внутри магазина",
+       "km": "ពាងទឹកឃ្មុំនៅចុងខាងស្តាំនៃជួរពាងយៈផ្លែឈើនៅលើធ្នើក្នុងហាង",
+       "lo": "ໂຖນ້ຳເຜິ້ງຢູ່ປາຍຂວາຂອງແຖວໂຫຼດແຍມເທິງຊັ້ນວາງໃນຮ້ານ",
+       "mn": "Дэлгүүрийн доторх тавиур дээрх чанамалын савны эгнээний баруун үзүүрт байрлах зөгийн балны сав"
+      }
+     }
+    },
+    {
+     "key": "bright1-3",
+     "name": "황동 열쇠",
+     "short": "열쇠",
+     "spriteWebp": null,
+     "spritePending": true,
+     "spriteNote": "트레이용 256×256 RGBA 누끼 스프라이트는 이번 푸시 범위 밖(브리프: 이미지 3장+검수 시트+JSON만 푸시). targetCropPx 영역을 참고해 지니 통합 시 생성하거나 모모 후속 작업으로 제작.",
+     "targetCropPx": [
+      180,
+      1557,
+      288,
+      1665
+     ],
+     "x": 0.1875,
+     "y": 0.8606,
+     "ringPx": 36,
+     "r": 0.02885,
+     "difficulty": "중",
+     "note": "왼쪽 나무 벤치의 꽃무늬 방석 위, 방석 오른쪽 모서리에 놓인 황동 열쇠",
+     "srcId": "b1-03-brasskey",
+     "sizeApprox": "약 37×19px",
+     "positionNote": "왼쪽 나무 벤치의 꽃무늬 방석 위, 방석 오른쪽 모서리에 놓인 황동 열쇠",
+     "i18nSuggestions": {
+      "short": {
+       "ko": "열쇠",
+       "en": "Key",
+       "ja": "鍵",
+       "zh": "钥匙",
+       "th": "กุญแจ",
+       "vi": "Chìa khóa",
+       "fr": "Clé",
+       "ru": "Ключ",
+       "km": "សោ",
+       "lo": "ກະແຈ",
+       "mn": "Түлхүүр"
+      },
+      "name": {
+       "ko": "황동 열쇠",
+       "en": "Brass Key",
+       "ja": "真鍮の鍵",
+       "zh": "黄铜钥匙",
+       "th": "กุญแจทองเหลือง",
+       "vi": "Chìa khóa đồng thau",
+       "fr": "Clé en laiton",
+       "ru": "Латунный ключ",
+       "km": "សោសំណប៉ាហាំង",
+       "lo": "ກະແຈທອງເຫຼືອງ",
+       "mn": "Хүрэл түлхүүр"
+      },
+      "note": {
+       "ko": "왼쪽 나무 벤치의 꽃무늬 방석 위, 방석 오른쪽 모서리에 놓인 황동 열쇠",
+       "en": "Brass key lying on the floral cushion at the right corner of the wooden bench",
+       "ja": "左の木のベンチの花柄クッションの右隅に置かれた真鍮の鍵",
+       "zh": "放在左侧木长椅花布坐垫右角的黄铜钥匙",
+       "th": "กุญแจทองเหลืองวางอยู่มุมขวาของเบาะลายดอกไม้บนม้านั่งไม้ด้านซ้าย",
+       "vi": "Chìa khóa đồng thau nằm ở góc phải của đệm hoa văn trên ghế băng gỗ bên trái",
+       "fr": "Clé en laiton posée au coin droit du coussin fleuri de la banquette en bois, à gauche",
+       "ru": "Латунный ключ на цветочной подушке в правом углу деревянной скамейки слева",
+       "km": "សោសំណប៉ាហាំងនៅជ្រុងខាងស្តាំនៃខ្នើយលំនាំផ្កាលើកៅអីឈើខាងឆ្វេង",
+       "lo": "ກະແຈທອງເຫຼືອງວາງຢູ່ແຈຂວາຂອງໝອນລາຍດອກໄມ້ເທິງແທ່ນຢາງນັ່ງໄມ້ດ້ານຊ້າຍ",
+       "mn": "Зүүн талын модон вандан дээрх цэцэгтэй дэрний баруун буланд байрлах хүрэл түлхүүр"
+      }
+     }
+    },
+    {
+     "key": "bright1-4",
+     "name": "시나몬 스틱 다발",
+     "short": "시나몬",
+     "spriteWebp": null,
+     "spritePending": true,
+     "spriteNote": "트레이용 256×256 RGBA 누끼 스프라이트는 이번 푸시 범위 밖(브리프: 이미지 3장+검수 시트+JSON만 푸시). targetCropPx 영역을 참고해 지니 통합 시 생성하거나 모모 후속 작업으로 제작.",
+     "targetCropPx": [
+      1033,
+      955,
+      1133,
+      1055
+     ],
+     "x": 0.8678,
+     "y": 0.5369,
+     "ringPx": 32,
+     "r": 0.02564,
+     "difficulty": "중",
+     "note": "빵 카트 바게트 바구니 왼쪽 끝, 둥근 빵과 화분 사이에 꽂힌 시나몬 스틱 다발",
+     "srcId": "b1-04-cinnamon",
+     "sizeApprox": "약 25×30px",
+     "positionNote": "빵 카트 바게트 바구니 왼쪽 끝, 둥근 빵과 화분 사이에 꽂힌 시나몬 스틱 다발",
+     "i18nSuggestions": {
+      "short": {
+       "ko": "시나몬",
+       "en": "Cinnamon",
+       "ja": "シナモン",
+       "zh": "肉桂棒",
+       "th": "อบเชย",
+       "vi": "Quế",
+       "fr": "Cannelle",
+       "ru": "Корица",
+       "km": "ឈើគ្រឿង",
+       "lo": "ອົບເຊີຍ",
+       "mn": "Шанцарь"
+      },
+      "name": {
+       "ko": "시나몬 스틱 다발",
+       "en": "Cinnamon Stick Bundle",
+       "ja": "シナモンスティックの束",
+       "zh": "肉桂棒捆",
+       "th": "มัดอบเชยแท่ง",
+       "vi": "Bó thanh quế",
+       "fr": "Botte de bâtons de cannelle",
+       "ru": "Связка палочек корицы",
+       "km": "បាច់ឈើគ្រឿង",
+       "lo": "ຊໍ່ໄມ້ອົບເຊີຍ",
+       "mn": "Шанцрийн ишний багц"
+      },
+      "note": {
+       "ko": "빵 카트 바게트 바구니 왼쪽 끝, 둥근 빵과 화분 사이에 꽂힌 시나몬 스틱 다발",
+       "en": "Bundle of cinnamon sticks tucked into the left end of the baguette basket on the bread cart",
+       "ja": "パンカートのバゲットかごの左端、丸いパンと鉢の間に差し込まれたシナモンスティックの束",
+       "zh": "插在面包推车法棍篮左端、圆面包和花盆之间的肉桂棒捆",
+       "th": "มัดอบเชยแท่งเสียบอยู่ที่ปลายซ้ายของตะกร้าขนมปังบาแก็ตบนรถเข็นขนมปัง",
+       "vi": "Bó thanh quế cắm ở đầu trái giỏ bánh mì que trên xe đẩy bánh",
+       "fr": "Botte de bâtons de cannelle glissée à l'extrémité gauche du panier à baguettes de la charrette à pain",
+       "ru": "Связка палочек корицы в левом конце корзины с багетами на хлебной тележке",
+       "km": "បាច់ឈើគ្រឿងដាក់នៅចុងខាងឆ្វេងនៃកន្ត្រកនំបុ័ងបាហ្គែតលើរទេះនំបុ័ង",
+       "lo": "ຊໍ່ໄມ້ອົບເຊີຍສຽບຢູ່ປາຍຊ້າຍຂອງກະຕ່າບາແກັດເທິງລົດຂົນເຂົ້າຈີ່",
+       "mn": "Талхны тэрэгний багет сагсны зүүн үзүүрт, дугуй талх, цэцгийн савны хооронд хийсэн шанцрийн ишний багц"
+      }
+     }
+    },
+    {
+     "key": "bright1-5",
+     "name": "빈티지 우유병",
+     "short": "우유병",
+     "spriteWebp": null,
+     "spritePending": true,
+     "spriteNote": "트레이용 256×256 RGBA 누끼 스프라이트는 이번 푸시 범위 밖(브리프: 이미지 3장+검수 시트+JSON만 푸시). targetCropPx 영역을 참고해 지니 통합 시 생성하거나 모모 후속 작업으로 제작.",
+     "targetCropPx": [
+      765,
+      931,
+      865,
+      1031
+     ],
+     "x": 0.653,
+     "y": 0.524,
+     "ringPx": 32,
+     "r": 0.02564,
+     "difficulty": "중",
+     "note": "가게 문 앞 계단 타일 위, 라벤더 화분 바로 오른쪽에 선 유리 우유병",
+     "srcId": "b1-05-milkbottle",
+     "sizeApprox": "약 16×28px",
+     "positionNote": "가게 문 앞 계단 타일 위, 라벤더 화분 바로 오른쪽에 선 유리 우유병",
+     "i18nSuggestions": {
+      "short": {
+       "ko": "우유병",
+       "en": "Milk Bottle",
+       "ja": "牛乳瓶",
+       "zh": "牛奶瓶",
+       "th": "ขวดนม",
+       "vi": "Chai sữa",
+       "fr": "Bouteille de lait",
+       "ru": "Бутылка молока",
+       "km": "ដបទឹកដោះគោ",
+       "lo": "ຂວດນົມ",
+       "mn": "Сүүний сав"
+      },
+      "name": {
+       "ko": "빈티지 우유병",
+       "en": "Vintage Milk Bottle",
+       "ja": "ビンテージ牛乳瓶",
+       "zh": "复古牛奶瓶",
+       "th": "ขวดนมวินเทจ",
+       "vi": "Chai sữa cổ điển",
+       "fr": "Bouteille de lait vintage",
+       "ru": "Винтажная бутылка молока",
+       "km": "ដបទឹកដោះគោបុរាណ",
+       "lo": "ຂວດນົມວິນເທດ",
+       "mn": "Хуучны шилэн сүүний сав"
+      },
+      "note": {
+       "ko": "가게 문 앞 계단 타일 위, 라벤더 화분 바로 오른쪽에 선 유리 우유병",
+       "en": "Glass milk bottle standing on the doorstep tiles just right of the lavender pot",
+       "ja": "店の入り口のタイルの上、ラベンダーの鉢のすぐ右に立つガラスの牛乳瓶",
+       "zh": "立在店门口台阶瓷砖上、薰衣草花盆右侧的玻璃牛奶瓶",
+       "th": "ขวดนมแก้วตั้งอยู่บนกระเบื้องหน้าประตูร้าน ข้างขวาของกระถางลาเวนเดอร์",
+       "vi": "Chai sữa thủy tinh đứng trên nền gạch trước cửa hàng, ngay bên phải chậu oải hương",
+       "fr": "Bouteille de lait en verre posée sur le carrelage du seuil, juste à droite du pot de lavande",
+       "ru": "Стеклянная бутылка молока на плитке у входа в магазин, сразу справа от горшка с лавандой",
+       "km": "ដបទឹកដោះគោកញ្ចក់ឈរនៅលើក្បឿងមុខទ្វារហាង ខាងស្តាំនៃផើងឡាវេនដឺ",
+       "lo": "ຂວດນົມແກ້ວຕັ້ງຢູ່ເທິງກະເບື້ອງໜ້າປະຕູຮ້ານ ທາງຂວາຂອງກະຖາງລາເວັນເດີ",
+       "mn": "Дэлгүүрийн үүдний плитагон дээр лавандагийн савны яг баруун талд зогсож буй шилэн сүүний сав"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "scene": {
+    "id": "nukki-bright-02",
+    "num": 14,
+    "numNote": "제안 번호(13~15) — 지니 nukki_manifest 편성 시 확정. id·filename 은 nukki-bright-01~03 고정.",
+    "title": "동물 친구들 한강 소풍 공원",
+    "theme": "animal friends riverside picnic park — bright high-density edition",
+    "mode": "nukki",
+    "imageWebp": "nukki/nukki-bright-02-picnic-v2.webp",
+    "imageRepoPath": "assets/playground/img/nukki/nukki-bright-02-picnic-v2.webp",
+    "baseWebp": "nukki/nukki-bright-02-picnic.webp",
+    "baseRepoPath": "assets/playground/img/nukki/nukki-bright-02-picnic.webp",
+    "width": 1248,
+    "height": 1872,
+    "aspect": "2:3",
+    "difficulty": "hard",
+    "targetCount": 5,
+    "difficultyTier": "bright (신규 화사한 배경 시범 3종 — 티어·num 편성은 지니 배포 시 확정)",
+    "imageSha256": "02ec9ed10a0f1a49b1ed230bb828b1474a48e1e5cfba1684242789ba3ce93aa9",
+    "imageBytes": 447648,
+    "opaque": true,
+    "alpha": null,
+    "note": "RGB 100% 불투명(알파 채널 없음), AI 인페인팅 배경 일체형. 텍스트·로고·워터마크·실존 인물 없음."
+   },
+   "targets": [
+    {
+     "key": "bright2-1",
+     "name": "빈티지 쌍안경",
+     "short": "쌍안경",
+     "spriteWebp": null,
+     "spritePending": true,
+     "spriteNote": "트레이용 256×256 RGBA 누끼 스프라이트는 이번 푸시 범위 밖(브리프: 이미지 3장+검수 시트+JSON만 푸시). targetCropPx 영역을 참고해 지니 통합 시 생성하거나 모모 후속 작업으로 제작.",
+     "targetCropPx": [
+      1104,
+      1140,
+      1224,
+      1260
+     ],
+     "x": 0.9327,
+     "y": 0.641,
+     "ringPx": 42,
+     "r": 0.03365,
+     "difficulty": "중",
+     "note": "공원 벤치 오른쪽 나무 좌판 위에 놓인 빈티지 쌍안경",
+     "srcId": "b2-01-binoculars",
+     "sizeApprox": "약 46×22px",
+     "positionNote": "공원 벤치 오른쪽 나무 좌판 위에 놓인 빈티지 쌍안경",
+     "i18nSuggestions": {
+      "short": {
+       "ko": "쌍안경",
+       "en": "Binoculars",
+       "ja": "双眼鏡",
+       "zh": "望远镜",
+       "th": "กล้องสองตา",
+       "vi": "Ống nhòm",
+       "fr": "Jumelles",
+       "ru": "Бинокль",
+       "km": "កែវយឹត",
+       "lo": "ກ້ອງສອງຕາ",
+       "mn": "Дуран"
+      },
+      "name": {
+       "ko": "빈티지 쌍안경",
+       "en": "Vintage Binoculars",
+       "ja": "ビンテージ双眼鏡",
+       "zh": "复古望远镜",
+       "th": "กล้องสองตาวินเทจ",
+       "vi": "Ống nhòm cổ điển",
+       "fr": "Jumelles vintage",
+       "ru": "Винтажный бинокль",
+       "km": "កែវយឹតបុរាណ",
+       "lo": "ກ້ອງສອງຕາວິນເທດ",
+       "mn": "Хуучны дуран"
+      },
+      "note": {
+       "ko": "공원 벤치 오른쪽 나무 좌판 위에 놓인 빈티지 쌍안경",
+       "en": "Vintage binoculars lying on the right side of the wooden park bench seat",
+       "ja": "公園のベンチの右側の木の座面に置かれたビンテージ双眼鏡",
+       "zh": "放在公园长椅右侧木座面上的复古望远镜",
+       "th": "กล้องสองตาวินเทจวางอยู่บนที่นั่งไม้ด้านขวาของม้านั่งในสวนสาธารณะ",
+       "vi": "Ống nhòm cổ điển đặt trên mặt ghế gỗ bên phải của ghế băng công viên",
+       "fr": "Jumelles vintage posées sur le côté droit de l'assise en bois du banc du parc",
+       "ru": "Винтажный бинокль на правой стороне деревянного сиденья парковой скамейки",
+       "km": "កែវយឹតបុរាណដាក់នៅផ្នែកខាងស្តាំនៃកន្លែងឈើរបស់កៅអីសួន",
+       "lo": "ກ້ອງສອງຕາວິນເທດວາງຢູ່ດ້ານຂວາຂອງບ່ອນນັ່ງໄມ້ເທິງແທ່ນຢາງໃນສວນສາທາລະນະ",
+       "mn": "Цэцэрлэгт хүрээлэнгийн модон вандангийн баруун талын суудал дээр тавьсан хуучны дуран"
+      }
+     }
+    },
+    {
+     "key": "bright2-2",
+     "name": "빈티지 돋보기",
+     "short": "돋보기",
+     "spriteWebp": null,
+     "spritePending": true,
+     "spriteNote": "트레이용 256×256 RGBA 누끼 스프라이트는 이번 푸시 범위 밖(브리프: 이미지 3장+검수 시트+JSON만 푸시). targetCropPx 영역을 참고해 지니 통합 시 생성하거나 모모 후속 작업으로 제작.",
+     "targetCropPx": [
+      611,
+      1614,
+      727,
+      1730
+     ],
+     "x": 0.5357,
+     "y": 0.8932,
+     "ringPx": 40,
+     "r": 0.03205,
+     "difficulty": "중",
+     "note": "피크닉 돗자리 가장자리, 카메라 오른쪽에 놓인 돋보기",
+     "srcId": "b2-02-magnifier",
+     "sizeApprox": "약 42×33px",
+     "positionNote": "피크닉 돗자리 가장자리, 카메라 오른쪽에 놓인 돋보기",
+     "i18nSuggestions": {
+      "short": {
+       "ko": "돋보기",
+       "en": "Magnifying Glass",
+       "ja": "虫眼鏡",
+       "zh": "放大镜",
+       "th": "แว่นขยาย",
+       "vi": "Kính lúp",
+       "fr": "Loupe",
+       "ru": "Лупа",
+       "km": "កែវពង្រីក",
+       "lo": "ແວ່ນຂະຫຍາຍ",
+       "mn": "Томруулдаг шил"
+      },
+      "name": {
+       "ko": "빈티지 돋보기",
+       "en": "Vintage Magnifying Glass",
+       "ja": "ビンテージ虫眼鏡",
+       "zh": "复古放大镜",
+       "th": "แว่นขยายวินเทจ",
+       "vi": "Kính lúp cổ điển",
+       "fr": "Loupe vintage",
+       "ru": "Винтажная лупа",
+       "km": "កែវពង្រីកបុរាណ",
+       "lo": "ແວ່ນຂະຫຍາຍວິນເທດ",
+       "mn": "Хуучны томруулдаг шил"
+      },
+      "note": {
+       "ko": "피크닉 돗자리 가장자리, 카메라 오른쪽에 놓인 돋보기",
+       "en": "Magnifying glass lying on the gingham blanket edge to the right of the small camera",
+       "ja": "ピクニックシートの端、カメラの右に置かれた虫眼鏡",
+       "zh": "放在野餐垫边缘、相机右侧的放大镜",
+       "th": "แว่นขยายวางอยู่ริมผ้าปิกนิกด้านขวาของกล้องตัวเล็ก",
+       "vi": "Kính lúp đặt ở mép tấm thảm dã ngoại bên phải chiếc máy ảnh nhỏ",
+       "fr": "Loupe posée au bord du plaid de pique-nique, à droite du petit appareil photo",
+       "ru": "Лупа на краю клетчатого пледа для пикника справа от маленького фотоаппарата",
+       "km": "កែវពង្រីកដាក់នៅគែមកម្រាលជើងភ្នំ ខាងស្តាំនៃកាមេរ៉ាតូច",
+       "lo": "ແວ່ນຂະຫຍາຍວາງຢູ່ຂອບຜ້າປູປິກນິກ ທາງຂວາຂອງກ້ອງຖ່າຍຮູບນ້ອຍ",
+       "mn": "Зугаа цэнгэлийн дэвсгэрийн захад, жижиг камерын баруун талд байрлах томруулдаг шил"
+      }
+     }
+    },
+    {
+     "key": "bright2-3",
+     "name": "비눗방울 병",
+     "short": "비눗방울",
+     "spriteWebp": null,
+     "spritePending": true,
+     "spriteNote": "트레이용 256×256 RGBA 누끼 스프라이트는 이번 푸시 범위 밖(브리프: 이미지 3장+검수 시트+JSON만 푸시). targetCropPx 영역을 참고해 지니 통합 시 생성하거나 모모 후속 작업으로 제작.",
+     "targetCropPx": [
+      507,
+      1027,
+      619,
+      1139
+     ],
+     "x": 0.4511,
+     "y": 0.5785,
+     "ringPx": 38,
+     "r": 0.03045,
+     "difficulty": "중",
+     "note": "꽃시계 아래 클로버 풀밭에 누워 있는 비눗방울 병과 막대",
+     "srcId": "b2-03-bubblebottle",
+     "sizeApprox": "약 26×18px (막대 포함 50×22px)",
+     "positionNote": "꽃시계 아래 클로버 풀밭에 누워 있는 비눗방울 병과 막대",
+     "i18nSuggestions": {
+      "short": {
+       "ko": "비눗방울",
+       "en": "Bubble Bottle",
+       "ja": "シャボン玉液",
+       "zh": "泡泡水瓶",
+       "th": "ขวดน้ำยาลูกโป่ง",
+       "vi": "Chai nước bong bóng",
+       "fr": "Flacon de bulles",
+       "ru": "Пузырьки",
+       "km": "ដបពងប៉ោងសាប៊ូ",
+       "lo": "ຂວດຟອງສະບູ່",
+       "mn": "Савпар"
+      },
+      "name": {
+       "ko": "비눗방울 병",
+       "en": "Bubble Solution Bottle",
+       "ja": "シャボン玉液のボトル",
+       "zh": "泡泡液瓶",
+       "th": "ขวดน้ำยาลูกโป่งสบู่",
+       "vi": "Chai nước thổi bong bóng",
+       "fr": "Flacon de solution à bulles",
+       "ru": "Флакон для мыльных пузырей",
+       "km": "ដបទឹកពងប៉ោងសាប៊ូ",
+       "lo": "ຂວດນ້ຳຟອງສະບູ່",
+       "mn": "Хөөсний уусмалын сав"
+      },
+      "note": {
+       "ko": "꽃시계 아래 클로버 풀밭에 누워 있는 비눗방울 병과 막대",
+       "en": "Bubble solution bottle and wand lying in the clover grass below the flower clock",
+       "ja": "花時計の下のクローバーの芝生に転がるシャボン玉液のボトルと棒",
+       "zh": "躺在花钟下方三叶草草地上的泡泡液瓶和小棒",
+       "th": "ขวดน้ำยาลูกโป่งสบู่กับไม้เป่าวางอยู่บนหญ้าโคลเวอร์ใต้นาฬิกาดอกไม้",
+       "vi": "Chai nước thổi bong bóng và que thổi nằm trên bãi cỏ ba lá dưới đồng hồ hoa",
+       "fr": "Flacon de solution à bulles et sa tige posés dans l'herbe à trèfles sous l'horloge fleurie",
+       "ru": "Флакон раствора для мыльных пузырей с палочкой, лежащий на клеверной траве под цветочными часами",
+       "km": "ដបទឹកពងប៉ោងសាប៊ូ និងដំបងប៉ុស្តិ៍ដេកលើស្មៅស្លឹកត្របែកក្រោមនាឡិកាផ្កា",
+       "lo": "ຂວດນ້ຳຟອງສະບູ່ ແລະ ໄມ້ເປົ່ານອນຢູ່ເທິງຫຍ້າໂຄບລາ ໃຕ້ໂມງດອກໄມ້",
+       "mn": "Цэцгийн цагийн доорх гэгээ өвсөн дээр хэвтэж буй хөөсний уусмалын сав болон иш"
+      }
+     }
+    },
+    {
+     "key": "bright2-4",
+     "name": "나무 리코더",
+     "short": "리코더",
+     "spriteWebp": null,
+     "spritePending": true,
+     "spriteNote": "트레이용 256×256 RGBA 누끼 스프라이트는 이번 푸시 범위 밖(브리프: 이미지 3장+검수 시트+JSON만 푸시). targetCropPx 영역을 참고해 지니 통합 시 생성하거나 모모 후속 작업으로 제작.",
+     "targetCropPx": [
+      138,
+      1363,
+      262,
+      1487
+     ],
+     "x": 0.1603,
+     "y": 0.761,
+     "ringPx": 44,
+     "r": 0.03526,
+     "difficulty": "중",
+     "note": "스트라이프 방석 왼쪽 면, 기타 옆에 놓인 나무 리코더",
+     "srcId": "b2-04-recorder",
+     "sizeApprox": "약 44×54px",
+     "positionNote": "스트라이프 방석 왼쪽 면, 기타 옆에 놓인 나무 리코더",
+     "i18nSuggestions": {
+      "short": {
+       "ko": "리코더",
+       "en": "Recorder",
+       "ja": "リコーダー",
+       "zh": "竖笛",
+       "th": "ขลุ่ยรีคอร์เดอร์",
+       "vi": "Sáo dọc",
+       "fr": "Flûte à bec",
+       "ru": "Блокфлейта",
+       "km": "ខ្លុយឈើ",
+       "lo": "ຂຸ່ຍໄມ້",
+       "mn": "Блокфлейт"
+      },
+      "name": {
+       "ko": "나무 리코더",
+       "en": "Wooden Recorder",
+       "ja": "木製リコーダー",
+       "zh": "木竖笛",
+       "th": "ขลุ่ยไม้",
+       "vi": "Sáo dọc bằng gỗ",
+       "fr": "Flûte à bec en bois",
+       "ru": "Деревянная блокфлейта",
+       "km": "ខ្លុយឈើ",
+       "lo": "ຂຸ່ຍຣີຄໍເດີໄມ້",
+       "mn": "Модон блокфлейт"
+      },
+      "note": {
+       "ko": "스트라이프 방석 왼쪽 면, 기타 옆에 놓인 나무 리코더",
+       "en": "Wooden recorder lying on the left side of the striped cushion beside the guitar",
+       "ja": "ストライプのクッションの左側、ギターの横に置かれた木製リコーダー",
+       "zh": "放在条纹坐垫左侧、吉他旁的木竖笛",
+       "th": "ขลุ่ยรีคอร์เดอร์ไม้วางอยู่ด้านซ้ายของหมอนลายทางข้างกีตาร์",
+       "vi": "Sáo dọc bằng gỗ đặt ở bên trái gối kẻ sọc cạnh cây đàn guitar",
+       "fr": "Flûte à bec en bois posée sur le côté gauche du coussin rayé, à côté de la guitare",
+       "ru": "Деревянная блокфлейта на левой стороне полосатой подушки рядом с гитарой",
+       "km": "ខ្លុយឈើដាក់នៅផ្នែកខាងឆ្វេងនៃខ្នើយឆ្នូតៗ ក្បែរហ្គីតា",
+       "lo": "ຂຸ່ຍຣີຄໍເດີໄມ້ວາງຢູ່ດ້ານຊ້າຍຂອງໝອນລາຍທາງ ຂ້າງກີຕາ",
+       "mn": "Гитарны хажууд судалтай дэрний зүүн талд байрлах модон блокфлейт"
+      }
+     }
+    },
+    {
+     "key": "bright2-5",
+     "name": "낡은 테니스 공",
+     "short": "테니스공",
+     "spriteWebp": null,
+     "spritePending": true,
+     "spriteNote": "트레이용 256×256 RGBA 누끼 스프라이트는 이번 푸시 범위 밖(브리프: 이미지 3장+검수 시트+JSON만 푸시). targetCropPx 영역을 참고해 지니 통합 시 생성하거나 모모 후속 작업으로 제작.",
+     "targetCropPx": [
+      725,
+      1142,
+      825,
+      1242
+     ],
+     "x": 0.621,
+     "y": 0.637,
+     "ringPx": 32,
+     "r": 0.02564,
+     "difficulty": "중",
+     "note": "간식 카트 옆 풀밭, 달리는 강아지 꼬리 아래 놓인 노란빛 테니스 공",
+     "srcId": "b2-05-tennisball",
+     "sizeApprox": "약 32×26px (지름 약 30px)",
+     "positionNote": "간식 카트 옆 풀밭, 달리는 강아지 꼬리 아래 놓인 노란빛 테니스 공",
+     "i18nSuggestions": {
+      "short": {
+       "ko": "테니스공",
+       "en": "Tennis Ball",
+       "ja": "テニスボール",
+       "zh": "网球",
+       "th": "ลูกเทนนิส",
+       "vi": "Bóng tennis",
+       "fr": "Balle de tennis",
+       "ru": "Теннисный мяч",
+       "km": "បាល់តេនីស",
+       "lo": "ບານເທັນນິສ",
+       "mn": "Теннисний бөмбөг"
+      },
+      "name": {
+       "ko": "낡은 테니스 공",
+       "en": "Worn Tennis Ball",
+       "ja": "使い込まれたテニスボール",
+       "zh": "旧网球",
+       "th": "ลูกเทนนิสเก่า",
+       "vi": "Quả bóng tennis cũ",
+       "fr": "Balle de tennis usée",
+       "ru": "Потёртый теннисный мяч",
+       "km": "បាល់តេនីសចាស់",
+       "lo": "ບານເທັນນິສເກົ່າ",
+       "mn": "Хуучин теннисний бөмбөг"
+      },
+      "note": {
+       "ko": "간식 카트 옆 풀밭, 달리는 강아지 꼬리 아래 놓인 노란빛 테니스 공",
+       "en": "Worn tennis ball lying in the grass below the running dog's tail beside the snack cart",
+       "ja": "スナックカートの横の芝生、走る子犬のしっぽの下にあるテニスボール",
+       "zh": "放在小吃车旁草地、奔跑小狗尾巴下方的旧网球",
+       "th": "ลูกเทนนิสเก่าวางอยู่บนหญ้าข้างรถขนม ใต้หางสุนัขที่กำลังวิ่ง",
+       "vi": "Quả bóng tennis cũ nằm trên cỏ cạnh xe đồ ăn vặt, dưới đuôi chú chó đang chạy",
+       "fr": "Balle de tennis usée dans l'herbe près de la charrette à snacks, sous la queue du chien qui court",
+       "ru": "Потёртый теннисный мяч на траве рядом с тележкой со снеками, под хвостом бегущей собаки",
+       "km": "បាល់តេនីសចាស់ដេកលើស្មៅក្បែររទេះអាហារ ក្រោមកន្ទុយឆ្កែកំពុងរត់",
+       "lo": "ບານເທັນນິສເກົ່າຢູ່ເທິງຫຍ້າຂ້າງລົດອາຫານວ່າງ ໃຕ້ຫາງໝາກຳລັງແລ່ນ",
+       "mn": "Хөнгөн зуушны тэрэгний хажуугийн гэгээ дээр, гүйж буй нохойн сүүлний доор байрлах хуучин теннисний бөмбөг"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "scene": {
+    "id": "nukki-bright-03",
+    "num": 15,
+    "numNote": "제안 번호(13~15) — 지니 nukki_manifest 편성 시 확정. id·filename 은 nukki-bright-01~03 고정.",
+    "title": "반짝이는 주말 골목 플리마켓",
+    "theme": "sparkling weekend alley flea market — bright high-density edition",
+    "mode": "nukki",
+    "imageWebp": "nukki/nukki-bright-03-fleamarket-v2.webp",
+    "imageRepoPath": "assets/playground/img/nukki/nukki-bright-03-fleamarket-v2.webp",
+    "baseWebp": "nukki/nukki-bright-03-fleamarket.webp",
+    "baseRepoPath": "assets/playground/img/nukki/nukki-bright-03-fleamarket.webp",
+    "width": 1248,
+    "height": 1872,
+    "aspect": "2:3",
+    "difficulty": "hard",
+    "targetCount": 5,
+    "difficultyTier": "bright (신규 화사한 배경 시범 3종 — 티어·num 편성은 지니 배포 시 확정)",
+    "imageSha256": "98b7ea5f5a61b60700039f97fb5b74494dfa5f0fc1eeb1295756305266d9b2fa",
+    "imageBytes": 573886,
+    "opaque": true,
+    "alpha": null,
+    "note": "RGB 100% 불투명(알파 채널 없음), AI 인페인팅 배경 일체형. 텍스트·로고·워터마크·실존 인물 없음."
+   },
+   "targets": [
+    {
+     "key": "bright3-1",
+     "name": "황동 회중시계",
+     "short": "회중시계",
+     "spriteWebp": null,
+     "spritePending": true,
+     "spriteNote": "트레이용 256×256 RGBA 누끼 스프라이트는 이번 푸시 범위 밖(브리프: 이미지 3장+검수 시트+JSON만 푸시). targetCropPx 영역을 참고해 지니 통합 시 생성하거나 모모 후속 작업으로 제작.",
+     "targetCropPx": [
+      362,
+      1442,
+      466,
+      1546
+     ],
+     "x": 0.3317,
+     "y": 0.7981,
+     "ringPx": 34,
+     "r": 0.02724,
+     "difficulty": "중",
+     "note": "찻상 앞왼쪽 나무 바닥에 놓인 황동 회중시계와 사슬",
+     "srcId": "b3-01-pocketwatch",
+     "sizeApprox": "약 20×18px (사슬 포함 32×22px)",
+     "positionNote": "찻상 앞왼쪽 나무 바닥에 놓인 황동 회중시계와 사슬",
+     "i18nSuggestions": {
+      "short": {
+       "ko": "회중시계",
+       "en": "Pocket Watch",
+       "ja": "懐中時計",
+       "zh": "怀表",
+       "th": "นาฬิกาพก",
+       "vi": "Đồng hồ quả quýt",
+       "fr": "Montre à gousset",
+       "ru": "Карманные часы",
+       "km": "នាឡិកាហោប៉ៅ",
+       "lo": "ໂມງຖື",
+       "mn": "Халаасны цаг"
+      },
+      "name": {
+       "ko": "황동 회중시계",
+       "en": "Brass Pocket Watch",
+       "ja": "真鍮の懐中時計",
+       "zh": "黄铜怀表",
+       "th": "นาฬิกาพกทองเหลือง",
+       "vi": "Đồng hồ quả quýt đồng thau",
+       "fr": "Montre à gousset en laiton",
+       "ru": "Латунные карманные часы",
+       "km": "នាឡិកាហោប៉ៅសំណប៉ាហាំង",
+       "lo": "ໂມງຖືທອງເຫຼືອງ",
+       "mn": "Хүрэл халаасны цаг"
+      },
+      "note": {
+       "ko": "찻상 앞왼쪽 나무 바닥에 놓인 황동 회중시계와 사슬",
+       "en": "Antique brass pocket watch with chain lying on the front-left of the round wooden tea table",
+       "ja": "丸い木の茶卓の左前方に置かれた鎖付きの真鍮の懐中時計",
+       "zh": "放在圆形木茶桌左前方的带链黄铜怀表",
+       "th": "นาฬิกาพกทองเหลืองพร้อมโซ่วางอยู่ด้านหน้าซ้ายของโต๊ะน้ำชาไม้กลม",
+       "vi": "Đồng hồ quả quýt đồng thau có dây xích đặt ở phía trước bên trái bàn trà gỗ tròn",
+       "fr": "Montre à gousset en laiton avec sa chaîne posée sur le devant gauche de la table à thé ronde en bois",
+       "ru": "Латунные карманные часы с цепочкой на передней левой части круглого деревянного чайного столика",
+       "km": "នាឡិកាហោប៉ៅសំណប៉ាហាំងជាមួយខ្សែដាក់នៅផ្នែកខាងមុខឆ្វេងនៃតុតែឈើមូល",
+       "lo": "ໂມງຖືທອງເຫຼືອງພ້ອມສາຍວາງຢູ່ດ້ານໜ້າຊ້າຍຂອງໂຕະນ້ຳຊາໄມ້ມົນ",
+       "mn": "Дугуй модон цайны ширээний урд зүүн хэсэгт байрлах хүрэл халаасны цаг ба гинж"
+      }
+     }
+    },
+    {
+     "key": "bright3-2",
+     "name": "황동 나침반",
+     "short": "나침반",
+     "spriteWebp": null,
+     "spritePending": true,
+     "spriteNote": "트레이용 256×256 RGBA 누끼 스프라이트는 이번 푸시 범위 밖(브리프: 이미지 3장+검수 시트+JSON만 푸시). targetCropPx 영역을 참고해 지니 통합 시 생성하거나 모모 후속 작업으로 제작.",
+     "targetCropPx": [
+      788,
+      901,
+      884,
+      997
+     ],
+     "x": 0.6699,
+     "y": 0.5067,
+     "ringPx": 30,
+     "r": 0.02404,
+     "difficulty": "중",
+     "note": "오소리 잡화 노점 테이블 앞쪽 천 위, 그릇들 사이의 작은 황동 나침반",
+     "srcId": "b3-02-compass",
+     "sizeApprox": "약 18×20px (지름 약 17px)",
+     "positionNote": "오소리 잡화 노점 테이블 앞쪽 천 위, 그릇들 사이의 작은 황동 나침반",
+     "i18nSuggestions": {
+      "short": {
+       "ko": "나침반",
+       "en": "Compass",
+       "ja": "方位磁針",
+       "zh": "指南针",
+       "th": "เข็มทิศ",
+       "vi": "La bàn",
+       "fr": "Boussole",
+       "ru": "Компас",
+       "km": "ត្រីវិស័យ",
+       "lo": "ເຂັມທິດ",
+       "mn": "Луужин"
+      },
+      "name": {
+       "ko": "황동 나침반",
+       "en": "Brass Compass",
+       "ja": "真鍮の方位磁針",
+       "zh": "黄铜指南针",
+       "th": "เข็มทิศทองเหลือง",
+       "vi": "La bàn đồng thau",
+       "fr": "Boussole en laiton",
+       "ru": "Латунный компас",
+       "km": "ត្រីវិស័យសំណប៉ាហាំង",
+       "lo": "ເຂັມທິດທອງເຫຼືອງ",
+       "mn": "Хүрэл луужин"
+      },
+      "note": {
+       "ko": "오소리 잡화 노점 테이블 앞쪽 천 위, 그릇들 사이의 작은 황동 나침반",
+       "en": "Small antique brass compass on the cloth at the front of the badger's trinket stall table, among the little bowls",
+       "ja": "アナグマの雑貨屋台のテーブル手前の布の上、小皿の間にある小さな真鍮の方位磁針",
+       "zh": "放在獾杂货摊桌子前部布上、小碗之间的黄铜指南针",
+       "th": "เข็มทิศทองเหลืองโบราณขนาดเล็กบนผ้าด้านหน้าตารางร้านของชำของแบดเจอร์ ท่ามกลางชามเล็กๆ",
+       "vi": "La bàn đồng thau cổ nhỏ trên tấm vải phía trước bàn hàng đồ lặt vặt của bác lửng, giữa những chiếc bát nhỏ",
+       "fr": "Petite boussole en laiton ancien sur le tissu au devant de la table du stand de bric-à-brac du blaireau, parmi les petits bols",
+       "ru": "Маленький старинный латунный компас на ткани в передней части стола лавки безделушек барсука, среди мисочек",
+       "km": "ត្រីវិស័យសំណប៉ាហាំងបុរាណតូចនៅលើក្រណាត់ផ្នែកខាងមុខតុលក់របស់របររបស់សត្វបោរមុខ ចន្លោះចានតូចៗ",
+       "lo": "ເຂັມທິດທອງເຫຼືອງບູຮານຂະໜາດນ້ອຍຢູ່ເທິງຜ້າດ້ານໜ້າຂອງໂຕະລ້ານຂາຍເຄື່ອງຈຸກຈິກຂອງໝີມົດ ທ່າມກາງຈານນ້ອຍໆ",
+       "mn": "Доргоны хөнгөн барааны лангууны ширээний урд талын даавуун дээр, жижиг аягануудын дунд байрлах жижиг хүрэл луужин"
+      }
+     }
+    },
+    {
+     "key": "bright3-3",
+     "name": "은빛 손거울",
+     "short": "손거울",
+     "spriteWebp": null,
+     "spritePending": true,
+     "spriteNote": "트레이용 256×256 RGBA 누끼 스프라이트는 이번 푸시 범위 밖(브리프: 이미지 3장+검수 시트+JSON만 푸시). targetCropPx 영역을 참고해 지니 통합 시 생성하거나 모모 후속 작업으로 제작.",
+     "targetCropPx": [
+      860,
+      1168,
+      960,
+      1268
+     ],
+     "x": 0.7292,
+     "y": 0.6506,
+     "ringPx": 32,
+     "r": 0.02564,
+     "difficulty": "중",
+     "note": "너구리 보석 노점 테이블보 왼쪽, 보석함 아래에 놓인 은빛 손거울",
+     "srcId": "b3-03-handmirror",
+     "sizeApprox": "약 24×27px",
+     "positionNote": "너구리 보석 노점 테이블보 왼쪽, 보석함 아래에 놓인 은빛 손거울",
+     "i18nSuggestions": {
+      "short": {
+       "ko": "손거울",
+       "en": "Hand Mirror",
+       "ja": "手鏡",
+       "zh": "手镜",
+       "th": "กระจกถือ",
+       "vi": "Gương cầm tay",
+       "fr": "Miroir à main",
+       "ru": "Ручное зеркальце",
+       "km": "កញ្ចក់ដៃ",
+       "lo": "ແວ່ນຖື",
+       "mn": "Гар толь"
+      },
+      "name": {
+       "ko": "은빛 손거울",
+       "en": "Silver Hand Mirror",
+       "ja": "銀の手鏡",
+       "zh": "银色手镜",
+       "th": "กระจกถือสีเงิน",
+       "vi": "Gương cầm tay bạc",
+       "fr": "Miroir à main en argent",
+       "ru": "Серебряное ручное зеркальце",
+       "km": "កញ្ចក់ដៃប្រាក់",
+       "lo": "ແວ່ນຖືເງິນ",
+       "mn": "Мөнгөн гар толь"
+      },
+      "note": {
+       "ko": "너구리 보석 노점 테이블보 왼쪽, 보석함 아래에 놓인 은빛 손거울",
+       "en": "Silver hand mirror lying on the cream tablecloth below the jewellery box at the raccoon's treasure stall",
+       "ja": "アライグマの宝飾品屋台のテーブルクロス左側、宝石箱の下に置かれた銀の手鏡",
+       "zh": "放在浣熊饰品摊桌布左侧、首饰盒下方的银色手镜",
+       "th": "กระจกถือสีเงินวางอยู่บนผ้าปูโต๊ะสีครีมด้านซ้าย ใต้กล่องอัญมณีของร้านเครื่องประดับของแรคคูน",
+       "vi": "Gương cầm tay màu bạc đặt trên khăn bàn màu kem bên trái, dưới hộp trang sức của quầy đồ trang sức chú gấu mèo",
+       "fr": "Miroir à main en argent posé sur la nappe crème à gauche, sous la boîte à bijoux du stand du raton laveur",
+       "ru": "Серебряное ручное зеркальце на кремовой скатерти слева под шкатулкой с украшениями в лавке енота",
+       "km": "កញ្ចក់ដៃប្រាក់ដាក់នៅលើក្រណាត់តុពណ៌សក្រែមខាងឆ្វេង ក្រោមប្រអប់គ្រឿងអលង្ការរបស់តូបគ្រឿងអលង្ការរបស់សត្វរ៉ាកូន",
+       "lo": "ແວ່ນຖືເງິນວາງຢູ່ເທິງຜ້າປູໂຕະສີຄຣີມທາງຊ້າຍ ໃຕ້ຫີບເຄື່ອງປະດັບຂອງລ້ານຂອງສັດຣາຄູນ",
+       "mn": "Халимны үнэтэй эд зүйлсийн лангууны цөцгий өнгийн ширээний бүтээлэгний зүүн талд, үнэт эдлэлийн хайрцгийн доор байрлах мөнгөн гар толь"
+      }
+     }
+    },
+    {
+     "key": "bright3-4",
+     "name": "빈티지 향수병",
+     "short": "향수병",
+     "spriteWebp": null,
+     "spritePending": true,
+     "spriteNote": "트레이용 256×256 RGBA 누끼 스프라이트는 이번 푸시 범위 밖(브리프: 이미지 3장+검수 시트+JSON만 푸시). targetCropPx 영역을 참고해 지니 통합 시 생성하거나 모모 후속 작업으로 제작.",
+     "targetCropPx": [
+      904,
+      1557,
+      1008,
+      1661
+     ],
+     "x": 0.766,
+     "y": 0.8595,
+     "ringPx": 34,
+     "r": 0.02724,
+     "difficulty": "중",
+     "note": "오른쪽 아래 천 테이블 앞쪽, 책·비누 접시 앞에 선 빈티지 향수병",
+     "srcId": "b3-04-perfumebottle",
+     "sizeApprox": "약 20×40px (마개 포함)",
+     "positionNote": "오른쪽 아래 천 테이블 앞쪽, 책·비누 접시 앞에 선 빈티지 향수병",
+     "i18nSuggestions": {
+      "short": {
+       "ko": "향수병",
+       "en": "Perfume Bottle",
+       "ja": "香水瓶",
+       "zh": "香水瓶",
+       "th": "ขวดน้ำหอม",
+       "vi": "Chai nước hoa",
+       "fr": "Flacon de parfum",
+       "ru": "Флакон духов",
+       "km": "ដបទឹកអប់",
+       "lo": "ຂວດນ້ຳຫອມ",
+       "mn": "Үнэртний усны сав"
+      },
+      "name": {
+       "ko": "빈티지 향수병",
+       "en": "Vintage Perfume Bottle",
+       "ja": "ビンテージ香水瓶",
+       "zh": "复古香水瓶",
+       "th": "ขวดน้ำหอมวินเทจ",
+       "vi": "Chai nước hoa cổ điển",
+       "fr": "Flacon de parfum vintage",
+       "ru": "Винтажный флакон духов",
+       "km": "ដបទឹកអប់បុរាណ",
+       "lo": "ຂວດນ້ຳຫອມວິນເທດ",
+       "mn": "Хуучны үнэртний усны сав"
+      },
+      "note": {
+       "ko": "오른쪽 아래 천 테이블 앞쪽, 책·비누 접시 앞에 선 빈티지 향수병",
+       "en": "Vintage perfume bottle standing on the front-left of the linen table at the bottom right, in front of the stacked books and soap tray",
+       "ja": "右下の布のテーブルの手前、本と石けんの皿の前に立つビンテージ香水瓶",
+       "zh": "立在右下方亚麻桌布前部、书堆和肥皂盘前面的复古香水瓶",
+       "th": "ขวดน้ำหอมวินเทจตั้งอยู่ด้านหน้าซ้ายของโต๊ะผ้าลินินมุมขวาล่าง หน้าหนังสือและถาดสบู่",
+       "vi": "Chai nước hoa cổ điển đứng ở phía trước bên trái bàn vải lanh góc dưới bên phải, trước chồng sách và khay xà phòng",
+       "fr": "Flacon de parfum vintage posé sur le devant gauche de la table en lin en bas à droite, devant les livres et le plateau de savons",
+       "ru": "Винтажный флакон духов на передней левой части льняной скатерти внизу справа, перед стопкой книг и подносом с мылом",
+       "km": "ដបទឹកអប់បុរាណឈរនៅផ្នែកខាងមុខឆ្វេងនៃតុបាំងក្រណាត់ក្រោមស្តាំ ខាងមុខជង់សៀវភៅ និងថាសសាប៊ូ",
+       "lo": "ຂວດນ້ຳຫອມວິນເທດຕັ້ງຢູ່ດ້ານໜ້າຊ້າຍຂອງໂຕະຜ້າລິນິນມຸມລຸ່ມຂວາ ໜ້າປຶ້ມ ແລະ ຖາດສະບູ",
+       "mn": "Баруун доод булангийн маалинган ширээний урд зүүн хэсэгт, ном, савангийн тавагны өмнө зогсож буй хуучны үнэртний усны сав"
+      }
+     }
+    },
+    {
+     "key": "bright3-5",
+     "name": "황동 만화경",
+     "short": "만화경",
+     "spriteWebp": null,
+     "spritePending": true,
+     "spriteNote": "트레이용 256×256 RGBA 누끼 스프라이트는 이번 푸시 범위 밖(브리프: 이미지 3장+검수 시트+JSON만 푸시). targetCropPx 영역을 참고해 지니 통합 시 생성하거나 모모 후속 작업으로 제작.",
+     "targetCropPx": [
+      62,
+      1576,
+      166,
+      1680
+     ],
+     "x": 0.0913,
+     "y": 0.8694,
+     "ringPx": 34,
+     "r": 0.02724,
+     "difficulty": "중",
+     "note": "밀짚모자 리본 아래 벤치 천 위에 놓인 황동 만화경",
+     "srcId": "b3-05-kaleidoscope",
+     "sizeApprox": "약 34×22px",
+     "positionNote": "밀짚모자 리본 아래 벤치 천 위에 놓인 황동 만화경",
+     "i18nSuggestions": {
+      "short": {
+       "ko": "만화경",
+       "en": "Kaleidoscope",
+       "ja": "万華鏡",
+       "zh": "万花筒",
+       "th": "คาไลโดสโคป",
+       "vi": "Kính vạn hoa",
+       "fr": "Kaléidoscope",
+       "ru": "Калейдоскоп",
+       "km": "កែវពិជ័យ",
+       "lo": "ກ້ອງວັນນະຄະດີ",
+       "mn": "Калейдоскоп"
+      },
+      "name": {
+       "ko": "황동 만화경",
+       "en": "Brass Kaleidoscope",
+       "ja": "真鍮の万華鏡",
+       "zh": "黄铜万花筒",
+       "th": "กล้องคาไลโดสโคปทองเหลือง",
+       "vi": "Kính vạn hoa đồng thau",
+       "fr": "Kaléidoscope en laiton",
+       "ru": "Латунный калейдоскоп",
+       "km": "កែវពិជ័យសំណប៉ាហាំង",
+       "lo": "ກ້ອງວັນນະຄະດີທອງເຫຼືອງ",
+       "mn": "Хүрэл калейдоскоп"
+      },
+      "note": {
+       "ko": "밀짚모자 리본 아래 벤치 천 위에 놓인 황동 만화경",
+       "en": "Brass kaleidoscope lying on the pale cloth of the bench below the straw hat's pink ribbon",
+       "ja": "麦わら帽子のリボンの下、ベンチの布の上に置かれた真鍮の万華鏡",
+       "zh": "放在草帽丝带下方长椅布面上的黄铜万花筒",
+       "th": "กล้องคาไลโดสโคปทองเหลืองวางอยู่บนผ้าของม้านั่งใต้ริบบิ้นหมวกฟาง",
+       "vi": "Kính vạn hoa đồng thau đặt trên tấm vải của ghế băng dưới dải ruy băng của mũ rơm",
+       "fr": "Kaléidoscope en laiton posé sur le tissu de la banquette sous le ruban du chapeau de paille",
+       "ru": "Латунный калейдоскоп на светлой ткани скамейки под розовой лентой соломенной шляпы",
+       "km": "កែវពិជ័យសំណប៉ាហាំងដាក់នៅលើក្រណាត់កៅអីក្រោមខ្សែបូមួកចំបើង",
+       "lo": "ກ້ອງວັນນະຄະດີທອງເຫຼືອງວາງຢູ່ເທິງຜ້າຂອງແທ່ນນັ່ງ ໃຕ້ສາຍຮິບຂອງໝວກຟາງ",
+       "mn": "Сүрлэн малгайны ягаан туузны доор вандангийн цайвар даавуун дээр байрлах хүрэл калейдоскоп"
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "i18nLanguages": {
+  "list": [
+   "ko",
+   "en",
+   "ja",
+   "zh",
+   "th",
+   "vi",
+   "fr",
+   "ru",
+   "km",
+   "lo",
+   "mn"
+  ],
+  "note": "ko 원문 + 9개 지원 언어(en, ja, zh, th, vi, fr, ru, km, lo) = 10개국어. 지니 제공 몽골어(mn) 추가. 사이트 i18n.js 지원 9개 언어 + ko 기준.",
+  "keys": [
+   "short",
+   "name",
+   "note"
+  ]
+ },
+ "apply": {
+  "file": "nukki_manifest.json (라이브 서비스 매니페스트 /assets/playground/data/nukki_manifest.json) — 레포 data/manifest.json 인벤토리와 기존 라이브 파일은 수정하지 않음",
+  "structure": "본 JSON 의 scenes[] 각 항목은 {scene:{...}, targets:[...]} — 기존 hidden-scene* 패치의 scene·targets 블록과 동일 필드. 3개 신규 씬을 nukki_manifest.json.scenes 에 추가하거나 교체할 때 그대로 사용.",
+  "sceneUpdates": {
+   "suggestedIds": [
+    "nukki-bright-01",
+    "nukki-bright-02",
+    "nukki-bright-03"
+   ],
+   "suggestedNums": [
+    13,
+    14,
+    15
+   ],
+   "imageWebp": [
+    "nukki/nukki-bright-01-bakery-v2.webp",
+    "nukki/nukki-bright-02-picnic-v2.webp",
+    "nukki/nukki-bright-03-fleamarket-v2.webp"
+   ],
+   "note": "기존 12씬(nukki-01~12, scene1~12)은 무변경. 새 v2 파일명이므로 기존 base webp 캐시와 무관(원하면 ?v= 배포ID 쿼리 부여)."
+  },
+  "targetUpdates": "각 신규 씬의 targets[] 를 본 JSON targets 배열 그대로 사용: key·name·short·x·y·ringPx·r·difficulty·note·srcId·i18nSuggestions. 단 spriteWebp 는 null(스프라이트 미포함, spritePending=true) — 트레이 표시용 256×256 RGBA 누끼 스프라이트가 필요하면 targetCropPx 영역에서 생성 필요(모모 후속 작업 가능).",
+  "keepUnchanged": [
+   "기존 12씬 및 해당 이미지·스프라이트",
+   "data/manifest.json",
+   "nukki-bright-0{1,2,3}-*.webp 원본(픽셀 대부분 동일, base 로 보존)"
+  ],
+  "doNotTouch": [
+   "data/manifest.json",
+   "assets/playground/img/nukki/nukki-bright-01-bakery.webp",
+   "assets/playground/img/nukki/nukki-bright-02-picnic.webp",
+   "assets/playground/img/nukki/nukki-bright-03-fleamarket.webp",
+   "기존 scene1~12 이미지·스프라이트",
+   "data/playground-nukki-scenes-7-12.json"
+  ],
+  "suggestedManifestVersionIfAny": "a136-20261228-nukki-bright-3scenes (지니 배포 규칙에 맞게)",
+  "rollback": "신규 파일 6개(이미지 3·검수 시트 1·본 JSON 1 + 필요 시 배포 커밋 revert)만 제거하면 됨. 기존 라이브 씬·매니페스트 영향 0.",
+  "livePathMapping": "레포 assets/playground/img/nukki/... 는 라이브 https://dpick.net/assets/playground/img/nukki/... 와 1:1 대응. 별도 복사 없이 manifest 갱신만으로 반영 가능."
+ },
+ "files": [
+  {
+   "path": "assets/playground/img/nukki/nukki-bright-01-bakery-v2.webp",
+   "bytes": 534000,
+   "sha256": "7b55407705098b1df53abf6a6150ac48ff8909a32cfd8d1ba18bc5ebf96cb016",
+   "description": "new scene image nukki-bright-01 (1248×1872 WebP q82, opaque RGB)",
+   "jsdelivr": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/playground/img/nukki/nukki-bright-01-bakery-v2.webp",
+   "raw": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/assets/playground/img/nukki/nukki-bright-01-bakery-v2.webp"
+  },
+  {
+   "path": "assets/playground/img/nukki/nukki-bright-02-picnic-v2.webp",
+   "bytes": 447648,
+   "sha256": "02ec9ed10a0f1a49b1ed230bb828b1474a48e1e5cfba1684242789ba3ce93aa9",
+   "description": "new scene image nukki-bright-02 (1248×1872 WebP q82, opaque RGB)",
+   "jsdelivr": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/playground/img/nukki/nukki-bright-02-picnic-v2.webp",
+   "raw": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/assets/playground/img/nukki/nukki-bright-02-picnic-v2.webp"
+  },
+  {
+   "path": "assets/playground/img/nukki/nukki-bright-03-fleamarket-v2.webp",
+   "bytes": 573886,
+   "sha256": "98b7ea5f5a61b60700039f97fb5b74494dfa5f0fc1eeb1295756305266d9b2fa",
+   "description": "new scene image nukki-bright-03 (1248×1872 WebP q82, opaque RGB)",
+   "jsdelivr": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/playground/img/nukki/nukki-bright-03-fleamarket-v2.webp",
+   "raw": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/assets/playground/img/nukki/nukki-bright-03-fleamarket-v2.webp"
+  },
+  {
+   "path": "assets/2026-12-28/nukki-bright-20261228/review_bright_targets_3scenes.jpg",
+   "bytes": 973867,
+   "sha256": "f593ff9dbe9401e751e9cfce84b3dbc7a43e1701faee356fcaace9b8a27cc1b2",
+   "description": "QC overview sheet — 3 scenes with red answer rings 1~5, target list and zoom crops (1868×1280 JPEG)",
+   "jsdelivr": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/2026-12-28/nukki-bright-20261228/review_bright_targets_3scenes.jpg",
+   "raw": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/assets/2026-12-28/nukki-bright-20261228/review_bright_targets_3scenes.jpg"
+  }
+ ],
+ "qc": {
+  "status": "PASS 15/15 (해상도·불투명·배경 일체형·링 비겹침·라벨 11개국어·확대 검수·검수 시트 육안 확인)",
+  "criteria": [
+   "해상도·비율: 3장 모두 1248×1872 (2:3), RGB 불투명(alpha 없음), WebP q82 method 6, VP8 단일 청크(EXIF/XMP/ICC 0) — PASS",
+   "배경 일체형: 15개 전부 images --edit 국소 인페인팅으로 배경에 직접 삽입(투명 스티커 합성 0, alpha 100% 불투명) — PASS",
+   "자연스러운 위장: 15개 모두 장면 소품·색·그림자 톤에 맞춤(찻잔 받침 위 쇠숟가락, 잼병 사이 꿀단지, 꽃방석 위 황동 열쇠, 바게트 사이 시나몬, 문가 화분 옆 우유병, 벤치 위 쌍안경, 돗자리 돋보기, 클로버 밭 비눗방울 병, 방석 위 리코더, 풀밭 테니스 공, 찻상 회중시계, 그릇 사이 나침반, 테이블보 손거울, 천 위 향수병, 벤치 천 만화경) — PASS",
+   "확대 시 형태 명확: 5~10배 확대 QA 크롭 15장 + 라벨 초확대 시트로 확인(찻숟가락·열쇠 이빨·시나몬 말린 끝·리코더 구멍·시계 눈금/바늘·나침반 바늘·향수병 마개·만화경 유리 끝 등 또렷) — PASS",
+   "타깃 크기: 폭 16~46px·높이 16~54px(1248 기준). 일부가 요청보다 작게 렌더링됨(decision.targetSizing 참고) — 조건부 PASS(육안 검수 후 조정 가능)",
+   "중복/혼동 개체 0: 타깃 15종은 모두 장면 내 기존 소품과 다른 종류(꿀단지≠잼병, 시나몬≠바게트, 리코더≠기타, 회중시계≠찻잔, 손거울≠타원 액자·접시, 향수병≠잼병, 만화경≠리본) — PASS",
+   "링 비겹침: 장면별 최소 중심거리 239~279px > 링 반지름 합 62~70px (3.4~4.5배) — PASS",
+   "글자·간판·로고·워터마크·저작권 캐릭터·개인정보·내부 비서 이름 0건: 원본(73ea7858) 검수 PASS 유지 + 신규 삽입 라벨 4곳(꿀단지 벌집 무늬·비눗방울 병 거품 원·회중시계 눈금점·향수병 장미 그림) 초확대 확인, 문자 0 — PASS",
+   "원본 톤·해상도 유지: 원본 대비 평균절대차 1.3~1.6/255, 평균 밝기 166.0/182.4/165.6 → 166.0/182.4/165.6, 채도 23.0/19.5/19.6 → 동일 — PASS"
+  ],
+  "targetPairs": {
+   "nukki-bright-01": {
+    "minCenterDistancePx": {
+     "pair": "bright1-4 ↔ bright1-5",
+     "distancePx": 269.2,
+     "ringSumPx": 64,
+     "ratio": 4.21
+    },
+    "allPairsClear": true,
+    "allPairs": [
+     {
+      "pair": "bright1-4 ↔ bright1-5",
+      "distancePx": 269.2,
+      "ringSumPx": 64
+     },
+     {
+      "pair": "bright1-1 ↔ bright1-3",
+      "distancePx": 332.7,
+      "ringSumPx": 74
+     },
+     {
+      "pair": "bright1-2 ↔ bright1-5",
+      "distancePx": 334.5,
+      "ringSumPx": 68
+     },
+     {
+      "pair": "bright1-2 ↔ bright1-4",
+      "distancePx": 427.4,
+      "ringSumPx": 68
+     },
+     {
+      "pair": "bright1-1 ↔ bright1-5",
+      "distancePx": 529.6,
+      "ringSumPx": 70
+     },
+     {
+      "pair": "bright1-1 ↔ bright1-4",
+      "distancePx": 738.6,
+      "ringSumPx": 70
+     },
+     {
+      "pair": "bright1-1 ↔ bright1-2",
+      "distancePx": 809.7,
+      "ringSumPx": 74
+     },
+     {
+      "pair": "bright1-3 ↔ bright1-5",
+      "distancePx": 857.1,
+      "ringSumPx": 68
+     },
+     {
+      "pair": "bright1-3 ↔ bright1-4",
+      "distancePx": 1043.1,
+      "ringSumPx": 68
+     },
+     {
+      "pair": "bright1-2 ↔ bright1-3",
+      "distancePx": 1142.1,
+      "ringSumPx": 72
+     }
+    ]
+   },
+   "nukki-bright-02": {
+    "minCenterDistancePx": {
+     "pair": "bright2-3 ↔ bright2-5",
+     "distancePx": 238.6,
+     "ringSumPx": 70,
+     "ratio": 3.41
+    },
+    "allPairsClear": true,
+    "allPairs": [
+     {
+      "pair": "bright2-3 ↔ bright2-5",
+      "distancePx": 238.6,
+      "ringSumPx": 70
+     },
+     {
+      "pair": "bright2-1 ↔ bright2-5",
+      "distancePx": 389.1,
+      "ringSumPx": 74
+     },
+     {
+      "pair": "bright2-2 ↔ bright2-5",
+      "distancePx": 491.3,
+      "ringSumPx": 72
+     },
+     {
+      "pair": "bright2-3 ↔ bright2-4",
+      "distancePx": 498.4,
+      "ringSumPx": 82
+     },
+     {
+      "pair": "bright2-2 ↔ bright2-4",
+      "distancePx": 529.8,
+      "ringSumPx": 84
+     },
+     {
+      "pair": "bright2-2 ↔ bright2-3",
+      "distancePx": 598.5,
+      "ringSumPx": 78
+     },
+     {
+      "pair": "bright2-1 ↔ bright2-3",
+      "distancePx": 612.3,
+      "ringSumPx": 80
+     },
+     {
+      "pair": "bright2-4 ↔ bright2-5",
+      "distancePx": 620.0,
+      "ringSumPx": 76
+     },
+     {
+      "pair": "bright2-1 ↔ bright2-2",
+      "distancePx": 684.4,
+      "ringSumPx": 82
+     },
+     {
+      "pair": "bright2-1 ↔ bright2-4",
+      "distancePx": 989.8,
+      "ringSumPx": 86
+     }
+    ]
+   },
+   "nukki-bright-03": {
+    "minCenterDistancePx": {
+     "pair": "bright3-2 ↔ bright3-3",
+     "distancePx": 279.4,
+     "ringSumPx": 62,
+     "ratio": 4.51
+    },
+    "allPairsClear": true,
+    "allPairs": [
+     {
+      "pair": "bright3-2 ↔ bright3-3",
+      "distancePx": 279.4,
+      "ringSumPx": 62
+     },
+     {
+      "pair": "bright3-1 ↔ bright3-5",
+      "distancePx": 328.4,
+      "ringSumPx": 68
+     },
+     {
+      "pair": "bright3-3 ↔ bright3-4",
+      "distancePx": 393.7,
+      "ringSumPx": 66
+     },
+     {
+      "pair": "bright3-1 ↔ bright3-4",
+      "distancePx": 554.1,
+      "ringSumPx": 68
+     },
+     {
+      "pair": "bright3-1 ↔ bright3-3",
+      "distancePx": 567.7,
+      "ringSumPx": 66
+     },
+     {
+      "pair": "bright3-2 ↔ bright3-4",
+      "distancePx": 671.2,
+      "ringSumPx": 64
+     },
+     {
+      "pair": "bright3-1 ↔ bright3-2",
+      "distancePx": 689.7,
+      "ringSumPx": 64
+     },
+     {
+      "pair": "bright3-4 ↔ bright3-5",
+      "distancePx": 842.2,
+      "ringSumPx": 68
+     },
+     {
+      "pair": "bright3-3 ↔ bright3-5",
+      "distancePx": 895.3,
+      "ringSumPx": 66
+     },
+     {
+      "pair": "bright3-2 ↔ bright3-5",
+      "distancePx": 991.2,
+      "ringSumPx": 64
+     }
+    ]
+   }
+  },
+  "sizesApprox": {
+   "bright1-1": "약 40×16px (1248 기준)",
+   "bright1-2": "약 28×42px (꿀 주걱 포함 세로 44px)",
+   "bright1-3": "약 37×19px",
+   "bright1-4": "약 25×30px",
+   "bright1-5": "약 16×28px",
+   "bright2-1": "약 46×22px",
+   "bright2-2": "약 42×33px",
+   "bright2-3": "약 26×18px (막대 포함 50×22px)",
+   "bright2-4": "약 44×54px",
+   "bright2-5": "약 32×26px (지름 약 30px)",
+   "bright3-1": "약 20×18px (사슬 포함 32×22px)",
+   "bright3-2": "약 18×20px (지름 약 17px)",
+   "bright3-3": "약 24×27px",
+   "bright3-4": "약 20×40px (마개 포함)",
+   "bright3-5": "약 34×22px"
+  },
+  "ringPxNote": "ringPx 는 실제 사물 크기에 맞춘 클릭 반경(r=ringPx/1248). 게임은 여기에 +0.02(약 25px) 여유를 더하고 최소 0.055(약 69px)를 보장.",
+  "evidence": {
+   "overviewWithRings": "assets/2026-12-28/nukki-bright-20261228/review_bright_targets_3scenes.jpg",
+   "overviewLocal": "downloads/review_bright_targets_3scenes.jpg · tmpwork/bright-targets-20261228/work/out/review_bright_targets_3scenes.jpg",
+   "qaCropsDir": "tmpwork/bright-targets-20261228/work/qa/ (s*t*_zoom.jpg 15장 + superzoom_labels.jpg)",
+   "workspaceDir": "tmpwork/bright-targets-20261228/work/ (out/nukki-bright-0*-v2.{png,webp}, edit/*_cmp.jpg, targets_data.py, build_json.py, make_review_targets.py)"
+  },
+  "visualCheck": "read_file로 3장 원본·편집 후 크롭(cmp) 15건·확대 QA 15건·라벨 초확대 시트·검수 시트를 직접 육안 확인. 3장 전체/확대에서 편집 부위 외 배경 변형·이음새 없음 확인.",
+  "honestNotes": [
+   "타깃 15개 중 다수가 요청 크기보다 작게 렌더링됨(폭 16~28px: 우유병·나침반·회중시계·손거울·시나몬·비눗방울 병·꿀단지). 확대 시 형태는 명확하고 최소 클릭 반경 보장으로 플레이 가능하나, 사용자 육안 검수에서 \"너무 작다\" 피드백이 오면 해당 타깃만 재편집·확대 여지 있음.",
+   "일부 편집(비눗방울 병 주변 풀밭, 회중시계 주변 나무, 손거울 주변 테이블보, 꿀단지 주변 선반)은 크롭 내부의 배경 질감이 모델에 의해 미세하게 다시 그려짐(changed frac 8~31%). 크롭 밖은 무변경이며, 육안상 이음새·부자연스러움 없음.",
+   "트레이용 누끼 스프라이트(256×256 RGBA)는 브리프의 푸시 범위(이미지 3장+검수 시트+JSON)에 따라 생성·푸시하지 않음. spriteWebp=null, targetCropPx 로 후속 생성 가능.",
+   "검수 시트 하단 크롭에서 시나몬 스틱·황동 열쇠 등 작은 타깃은 112px 썸네일상 작게 보일 수 있으나, 확대 QA 크롭(qa/)에서는 형태가 또렷함."
+  ]
+ },
+ "contact": {
+  "note": "푸시 후 커밋 SHA·jsDelivr/raw HTTP 200·SHA-256 일치는 최종 보고에 별도 기재."
+ }
+}
