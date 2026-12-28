@@ -45,7 +45,8 @@
   "method": "1) 커밋 73ea7858의 원본 webp를 그대로 디코드해 작업 베이스로 사용 2) 타깃별 국소 크롭(약 45~220px)을 4~12배 LANCZOS 확대 → images --edit 1회로 소품 추가/교체(일부는 1~2회 미세 보정) → 결과를 크롭 크기로 되돌려 페더 마스크로 원본에 합성(크롭 밖 픽셀 무변경) 3) 전/후 diff로 타깃 중심·크기 실측(중심은 확대 크롭 육안 실측 우선) 4) 최종 PNG → WebP q82 method 6, VP8 단일 청크(메타데이터 0) 5) 5~10배 확대 QA 크롭과 라벨 초확대 시트로 형태·글자 0건 육안 확인 6) 5개 링 비겹침 쌍별 거리 실측 및 오버뷰 검수 시트 생성",
   "targetSelection": "기존 장면에 없거나 흔한 소품과 혼동되지 않는 생활/빈티지 소품을 장면 팔레트(크림·우드·브라스·세이지·더스티 핑크)에 맞춰 선택 — 베이커리: 은빛 찻숟가락(찻잔 받침)·꿀 단지(잼병 줄 왼쪽→오른쪽 끝 교체)·황동 열쇠(벤치 꽃방석)·시나몬 스틱 다발(바게트 바구니 틈)·빈티지 우유병(문가 화분 옆) / 한강 소풍: 빈티지 쌍안경(벤치)·빈티지 돋보기(돗자리 가장자리)·비눗방울 병(꽃시계 아래 풀밭)·나무 리코더(방석 왼쪽)·낡은 테니스 공(강아지 꼬리 아래 풀) / 플리마켓: 황동 회중시계(찻상 앞왼쪽)·황동 나침반(오소리 잡화 테이블)·은빛 손거울(너구리 보석 테이블보)·빈티지 향수병(오른쪽 아래 천 테이블)·황동 만화경(벤치 천, 밀짚모자 리본 아래)",
   "targetSizing": "1248 기준 타깃 실측 크기 폭 16~46px·높이 16~54px. images --edit 결과 일부 타깃(회중시계 20px, 나침반 18px, 손거울 24×27px, 우유병 16×28px, 시나몬 25×30px 등)은 요청(30~40px)보다 작게 렌더링됨 — 일부는 재편집을 시도했으나 모델이 동일 크기를 유지해 반복 편집을 중단하고 작게 다듬어진 상태를 그대로 채택(원치 않는 변형 방지). 게임의 최소 클릭 반경(0.055→69px) 보장으로 플레이 가능.",
-  "integrity": "3장 모두 원본 대비 평균절대차 1.3~1.6/255(재인코딩 수준), 평균 밝기·채도·어두운/흰날림 비율 원본과 사실상 동일. 크롭 밖 배경 픽셀은 무변경."
+  "integrity": "3장 모두 원본 대비 평균절대차 1.3~1.6/255(재인코딩 수준), 평균 밝기·채도·어두운/흰날림 비율 원본과 사실상 동일. 크롭 밖 배경 픽셀은 무변경.",
+  "v3Note": "2026-12-29 v3: 위 v2 targetSizing 한계(16~28px급 타깃)를 해소하기 위해 14종 확대 + 1종(리코더) 유지. 상세 방법은 본 JSON v3.method, 장면별 변경은 각 target.prevV2·sizePx·v3Edit 참고."
  },
  "scenes": [
   {
@@ -56,8 +57,8 @@
     "title": "햇살 가득 고양이 베이커리 테라스",
     "theme": "sunny morning cat bakery terrace — bright high-density edition",
     "mode": "nukki",
-    "imageWebp": "nukki/nukki-bright-01-bakery-v2.webp",
-    "imageRepoPath": "assets/playground/img/nukki/nukki-bright-01-bakery-v2.webp",
+    "imageWebp": "nukki/nukki-bright-01-bakery-v3.webp",
+    "imageRepoPath": "assets/playground/img/nukki/nukki-bright-01-bakery-v3.webp",
     "baseWebp": "nukki/nukki-bright-01-bakery.webp",
     "baseRepoPath": "assets/playground/img/nukki/nukki-bright-01-bakery.webp",
     "width": 1248,
@@ -66,34 +67,41 @@
     "difficulty": "hard",
     "targetCount": 5,
     "difficultyTier": "bright (신규 화사한 배경 시범 3종 — 티어·num 편성은 지니 배포 시 확정)",
-    "imageSha256": "7b55407705098b1df53abf6a6150ac48ff8909a32cfd8d1ba18bc5ebf96cb016",
-    "imageBytes": 534000,
+    "imageSha256": "b466b7f875a7fbfe1fe69127d12de97ae10af1977b9f6f83232999c243530493",
+    "imageBytes": 534662,
     "opaque": true,
     "alpha": null,
-    "note": "RGB 100% 불투명(알파 채널 없음), AI 인페인팅 배경 일체형. 텍스트·로고·워터마크·실존 인물 없음."
+    "note": "RGB 100% 불투명(알파 채널 없음), AI 인페인팅 배경 일체형. 텍스트·로고·워터마크·실존 인물 없음.",
+    "imagePrevV2": {
+     "imageWebp": "nukki/nukki-bright-01-bakery-v2.webp",
+     "imageRepoPath": "assets/playground/img/nukki/nukki-bright-01-bakery-v2.webp",
+     "imageSha256": "7b55407705098b1df53abf6a6150ac48ff8909a32cfd8d1ba18bc5ebf96cb016",
+     "imageBytes": 534000
+    },
+    "v3Note": "2026-12-29 v3 보정: 5개 타깃 전부 시인성 확대(40~65px급). v2에서 AI 인페인팅으로 배경에 그렸던 작은 타깃을 erase(배경 복원 인페인팅) 후 동일 디자인의 트레이 누끼 스프라이트를 목표 크기로 확대 합성(접지 그림자·미세 블러·톤다운). 배경 픽셀은 크롭 편집 영역 밖 무변경."
    },
    "targets": [
     {
      "key": "bright1-1",
      "name": "은빛 찻숟가락",
      "short": "찻숟가락",
-     "spriteWebp": null,
-     "spritePending": true,
-     "spriteNote": "트레이용 256×256 RGBA 누끼 스프라이트는 이번 푸시 범위 밖(브리프: 이미지 3장+검수 시트+JSON만 푸시). targetCropPx 영역을 참고해 지니 통합 시 생성하거나 모모 후속 작업으로 제작.",
+     "spriteWebp": "nukki/sprites/nukki-bright-01_t1.webp",
+     "spritePending": false,
+     "spriteNote": "트레이용 256×256 RGBA 투명 누끼 스프라이트(v3 신규). 장면 속 타깃과 동일 디자인·동일 색감.",
      "targetCropPx": [
-      367,
-      1282,
-      479,
-      1394
+      362,
+      1288,
+      462,
+      1388
      ],
-     "x": 0.3393,
-     "y": 0.7145,
+     "x": 0.3301,
+     "y": 0.7147,
      "ringPx": 38,
      "r": 0.03045,
      "difficulty": "중",
      "note": "테라스 원탁의 빈 흰 찻잔 받침 위에 비스듬히 놓인 은빛 찻숟가락",
      "srcId": "b1-01-teaspoon",
-     "sizeApprox": "약 40×16px (1248 기준)",
+     "sizeApprox": "약 50×18",
      "positionNote": "테라스 원탁의 빈 흰 찻잔 받침 위에 비스듬히 놓인 은빛 찻숟가락",
      "i18nSuggestions": {
       "short": {
@@ -135,29 +143,60 @@
        "lo": "ບ່ວງຊາເງິນວາງຕວງຢູ່ເທິງຈານຮອງສີຂາວຫວ່າງເປົ່າຢູ່ໂຕະມົນຂອງລານ",
        "mn": "Террасын дугуй ширээн дээрх хоосон цагаан таваг дээр хажуулан тавьсан мөнгөн цайны халбага"
       }
-     }
+     },
+     "prevV2": {
+      "x": 0.3393,
+      "y": 0.7145,
+      "ringPx": 38,
+      "r": 0.03045,
+      "targetCropPx": [
+       367,
+       1282,
+       479,
+       1394
+      ],
+      "sizeApprox": "약 40×16px (1248 기준)",
+      "spriteWebp": null
+     },
+     "spriteRepoPath": "assets/playground/img/nukki/sprites/nukki-bright-01_t1.webp",
+     "sizePx": {
+      "w": 50,
+      "h": 18,
+      "bbox": [
+       387,
+       1329,
+       437,
+       1347
+      ],
+      "centerPx": [
+       412.0,
+       1338.0
+      ],
+      "v2Approx": "약 39×15"
+     },
+     "v3Edit": "확대 보정: erase + 스프라이트 확대 합성"
     },
     {
      "key": "bright1-2",
      "name": "꿀 단지",
      "short": "꿀단지",
-     "spriteWebp": null,
-     "spritePending": true,
-     "spriteNote": "트레이용 256×256 RGBA 누끼 스프라이트는 이번 푸시 범위 밖(브리프: 이미지 3장+검수 시트+JSON만 푸시). targetCropPx 영역을 참고해 지니 통합 시 생성하거나 모모 후속 작업으로 제작.",
+     "spriteWebp": "nukki/sprites/nukki-bright-01_t2.webp",
+     "spritePending": false,
+     "spriteNote": "트레이용 256×256 RGBA 투명 누끼 스프라이트(v3 신규). 장면 속 타깃과 동일 디자인·동일 색감.",
      "targetCropPx": [
-      794,
-      594,
-      902,
-      702
+      796,
+      597,
+      900,
+      701
      ],
-     "x": 0.6795,
-     "y": 0.3462,
-     "ringPx": 36,
-     "r": 0.02885,
+     "x": 0.6799,
+     "y": 0.3467,
+     "ringPx": 40,
+     "r": 0.03205,
      "difficulty": "중",
      "note": "가게 안 선반 잼병 줄 오른쪽 끝에 놓인 꿀 단지",
      "srcId": "b1-02-honeyjar",
-     "sizeApprox": "약 28×42px (꿀 주걱 포함 세로 44px)",
+     "sizeApprox": "약 37×54 (주걱 포함)",
      "positionNote": "가게 안 선반 잼병 줄 오른쪽 끝에 놓인 꿀 단지",
      "i18nSuggestions": {
       "short": {
@@ -199,29 +238,60 @@
        "lo": "ໂຖນ້ຳເຜິ້ງຢູ່ປາຍຂວາຂອງແຖວໂຫຼດແຍມເທິງຊັ້ນວາງໃນຮ້ານ",
        "mn": "Дэлгүүрийн доторх тавиур дээрх чанамалын савны эгнээний баруун үзүүрт байрлах зөгийн балны сав"
       }
-     }
+     },
+     "prevV2": {
+      "x": 0.6795,
+      "y": 0.3462,
+      "ringPx": 36,
+      "r": 0.02885,
+      "targetCropPx": [
+       794,
+       594,
+       902,
+       702
+      ],
+      "sizeApprox": "약 28×42px (꿀 주걱 포함 세로 44px)",
+      "spriteWebp": null
+     },
+     "spriteRepoPath": "assets/playground/img/nukki/sprites/nukki-bright-01_t2.webp",
+     "sizePx": {
+      "w": 37,
+      "h": 54,
+      "bbox": [
+       830,
+       622,
+       867,
+       676
+      ],
+      "centerPx": [
+       848.5,
+       649.0
+      ],
+      "v2Approx": "약 26×46 (주걱 포함)"
+     },
+     "v3Edit": "확대 보정: erase + 스프라이트 확대 합성"
     },
     {
      "key": "bright1-3",
      "name": "황동 열쇠",
      "short": "열쇠",
-     "spriteWebp": null,
-     "spritePending": true,
-     "spriteNote": "트레이용 256×256 RGBA 누끼 스프라이트는 이번 푸시 범위 밖(브리프: 이미지 3장+검수 시트+JSON만 푸시). targetCropPx 영역을 참고해 지니 통합 시 생성하거나 모모 후속 작업으로 제작.",
+     "spriteWebp": "nukki/sprites/nukki-bright-01_t3.webp",
+     "spritePending": false,
+     "spriteNote": "트레이용 256×256 RGBA 투명 누끼 스프라이트(v3 신규). 장면 속 타깃과 동일 디자인·동일 색감.",
      "targetCropPx": [
-      180,
-      1557,
-      288,
-      1665
+      191,
+      1565,
+      287,
+      1661
      ],
-     "x": 0.1875,
-     "y": 0.8606,
+     "x": 0.1915,
+     "y": 0.8616,
      "ringPx": 36,
      "r": 0.02885,
      "difficulty": "중",
      "note": "왼쪽 나무 벤치의 꽃무늬 방석 위, 방석 오른쪽 모서리에 놓인 황동 열쇠",
      "srcId": "b1-03-brasskey",
-     "sizeApprox": "약 37×19px",
+     "sizeApprox": "약 44×30",
      "positionNote": "왼쪽 나무 벤치의 꽃무늬 방석 위, 방석 오른쪽 모서리에 놓인 황동 열쇠",
      "i18nSuggestions": {
       "short": {
@@ -263,29 +333,60 @@
        "lo": "ກະແຈທອງເຫຼືອງວາງຢູ່ແຈຂວາຂອງໝອນລາຍດອກໄມ້ເທິງແທ່ນຢາງນັ່ງໄມ້ດ້ານຊ້າຍ",
        "mn": "Зүүн талын модон вандан дээрх цэцэгтэй дэрний баруун буланд байрлах хүрэл түлхүүр"
       }
-     }
+     },
+     "prevV2": {
+      "x": 0.1875,
+      "y": 0.8606,
+      "ringPx": 36,
+      "r": 0.02885,
+      "targetCropPx": [
+       180,
+       1557,
+       288,
+       1665
+      ],
+      "sizeApprox": "약 37×19px",
+      "spriteWebp": null
+     },
+     "spriteRepoPath": "assets/playground/img/nukki/sprites/nukki-bright-01_t3.webp",
+     "sizePx": {
+      "w": 44,
+      "h": 30,
+      "bbox": [
+       217,
+       1598,
+       261,
+       1628
+      ],
+      "centerPx": [
+       239.0,
+       1613.0
+      ],
+      "v2Approx": "약 24×14"
+     },
+     "v3Edit": "확대 보정: erase + 스프라이트 확대 합성"
     },
     {
      "key": "bright1-4",
      "name": "시나몬 스틱 다발",
      "short": "시나몬",
-     "spriteWebp": null,
-     "spritePending": true,
-     "spriteNote": "트레이용 256×256 RGBA 누끼 스프라이트는 이번 푸시 범위 밖(브리프: 이미지 3장+검수 시트+JSON만 푸시). targetCropPx 영역을 참고해 지니 통합 시 생성하거나 모모 후속 작업으로 제작.",
+     "spriteWebp": "nukki/sprites/nukki-bright-01_t4.webp",
+     "spritePending": false,
+     "spriteNote": "트레이용 256×256 RGBA 투명 누끼 스프라이트(v3 신규). 장면 속 타깃과 동일 디자인·동일 색감.",
      "targetCropPx": [
-      1033,
-      955,
-      1133,
-      1055
+      1029,
+      951,
+      1125,
+      1047
      ],
-     "x": 0.8678,
-     "y": 0.5369,
-     "ringPx": 32,
-     "r": 0.02564,
+     "x": 0.863,
+     "y": 0.5331,
+     "ringPx": 34,
+     "r": 0.02724,
      "difficulty": "중",
      "note": "빵 카트 바게트 바구니 왼쪽 끝, 둥근 빵과 화분 사이에 꽂힌 시나몬 스틱 다발",
      "srcId": "b1-04-cinnamon",
-     "sizeApprox": "약 25×30px",
+     "sizeApprox": "약 25×44 (바구니 림에 아래 약 7px 가림)",
      "positionNote": "빵 카트 바게트 바구니 왼쪽 끝, 둥근 빵과 화분 사이에 꽂힌 시나몬 스틱 다발",
      "i18nSuggestions": {
       "short": {
@@ -327,29 +428,60 @@
        "lo": "ຊໍ່ໄມ້ອົບເຊີຍສຽບຢູ່ປາຍຊ້າຍຂອງກະຕ່າບາແກັດເທິງລົດຂົນເຂົ້າຈີ່",
        "mn": "Талхны тэрэгний багет сагсны зүүн үзүүрт, дугуй талх, цэцгийн савны хооронд хийсэн шанцрийн ишний багц"
       }
-     }
+     },
+     "prevV2": {
+      "x": 0.8678,
+      "y": 0.5369,
+      "ringPx": 32,
+      "r": 0.02564,
+      "targetCropPx": [
+       1033,
+       955,
+       1133,
+       1055
+      ],
+      "sizeApprox": "약 25×30px",
+      "spriteWebp": null
+     },
+     "spriteRepoPath": "assets/playground/img/nukki/sprites/nukki-bright-01_t4.webp",
+     "sizePx": {
+      "w": 25,
+      "h": 44,
+      "bbox": [
+       1064,
+       979,
+       1089,
+       1023
+      ],
+      "centerPx": [
+       1077,
+       998
+      ],
+      "v2Approx": "약 22×22"
+     },
+     "v3Edit": "확대 보정: erase + 스프라이트 확대 합성"
     },
     {
      "key": "bright1-5",
      "name": "빈티지 우유병",
      "short": "우유병",
-     "spriteWebp": null,
-     "spritePending": true,
-     "spriteNote": "트레이용 256×256 RGBA 누끼 스프라이트는 이번 푸시 범위 밖(브리프: 이미지 3장+검수 시트+JSON만 푸시). targetCropPx 영역을 참고해 지니 통합 시 생성하거나 모모 후속 작업으로 제작.",
+     "spriteWebp": "nukki/sprites/nukki-bright-01_t5.webp",
+     "spritePending": false,
+     "spriteNote": "트레이용 256×256 RGBA 투명 누끼 스프라이트(v3 신규). 장면 속 타깃과 동일 디자인·동일 색감.",
      "targetCropPx": [
-      765,
-      931,
-      865,
-      1031
+      759,
+      914,
+      863,
+      1018
      ],
-     "x": 0.653,
-     "y": 0.524,
-     "ringPx": 32,
-     "r": 0.02564,
+     "x": 0.6502,
+     "y": 0.516,
+     "ringPx": 36,
+     "r": 0.02885,
      "difficulty": "중",
      "note": "가게 문 앞 계단 타일 위, 라벤더 화분 바로 오른쪽에 선 유리 우유병",
      "srcId": "b1-05-milkbottle",
-     "sizeApprox": "약 16×28px",
+     "sizeApprox": "약 23×52",
      "positionNote": "가게 문 앞 계단 타일 위, 라벤더 화분 바로 오른쪽에 선 유리 우유병",
      "i18nSuggestions": {
       "short": {
@@ -391,7 +523,38 @@
        "lo": "ຂວດນົມແກ້ວຕັ້ງຢູ່ເທິງກະເບື້ອງໜ້າປະຕູຮ້ານ ທາງຂວາຂອງກະຖາງລາເວັນເດີ",
        "mn": "Дэлгүүрийн үүдний плитагон дээр лавандагийн савны яг баруун талд зогсож буй шилэн сүүний сав"
       }
-     }
+     },
+     "prevV2": {
+      "x": 0.653,
+      "y": 0.524,
+      "ringPx": 32,
+      "r": 0.02564,
+      "targetCropPx": [
+       765,
+       931,
+       865,
+       1031
+      ],
+      "sizeApprox": "약 16×28px",
+      "spriteWebp": null
+     },
+     "spriteRepoPath": "assets/playground/img/nukki/sprites/nukki-bright-01_t5.webp",
+     "sizePx": {
+      "w": 23,
+      "h": 52,
+      "bbox": [
+       800,
+       940,
+       823,
+       992
+      ],
+      "centerPx": [
+       811.5,
+       966.0
+      ],
+      "v2Approx": "약 21×31"
+     },
+     "v3Edit": "확대 보정: erase + 스프라이트 확대 합성"
     }
    ]
   },
@@ -403,8 +566,8 @@
     "title": "동물 친구들 한강 소풍 공원",
     "theme": "animal friends riverside picnic park — bright high-density edition",
     "mode": "nukki",
-    "imageWebp": "nukki/nukki-bright-02-picnic-v2.webp",
-    "imageRepoPath": "assets/playground/img/nukki/nukki-bright-02-picnic-v2.webp",
+    "imageWebp": "nukki/nukki-bright-02-picnic-v3.webp",
+    "imageRepoPath": "assets/playground/img/nukki/nukki-bright-02-picnic-v3.webp",
     "baseWebp": "nukki/nukki-bright-02-picnic.webp",
     "baseRepoPath": "assets/playground/img/nukki/nukki-bright-02-picnic.webp",
     "width": 1248,
@@ -413,34 +576,41 @@
     "difficulty": "hard",
     "targetCount": 5,
     "difficultyTier": "bright (신규 화사한 배경 시범 3종 — 티어·num 편성은 지니 배포 시 확정)",
-    "imageSha256": "02ec9ed10a0f1a49b1ed230bb828b1474a48e1e5cfba1684242789ba3ce93aa9",
-    "imageBytes": 447648,
+    "imageSha256": "5ee297ac58555a20292148f6c81eb352363015e3467fd34adc7a9b382c5bf84c",
+    "imageBytes": 447882,
     "opaque": true,
     "alpha": null,
-    "note": "RGB 100% 불투명(알파 채널 없음), AI 인페인팅 배경 일체형. 텍스트·로고·워터마크·실존 인물 없음."
+    "note": "RGB 100% 불투명(알파 채널 없음), AI 인페인팅 배경 일체형. 텍스트·로고·워터마크·실존 인물 없음.",
+    "imagePrevV2": {
+     "imageWebp": "nukki/nukki-bright-02-picnic-v2.webp",
+     "imageRepoPath": "assets/playground/img/nukki/nukki-bright-02-picnic-v2.webp",
+     "imageSha256": "02ec9ed10a0f1a49b1ed230bb828b1474a48e1e5cfba1684242789ba3ce93aa9",
+     "imageBytes": 447648
+    },
+    "v3Note": "2026-12-29 v3 보정: 5개 타깃 전부 시인성 확대(40~65px급). v2에서 AI 인페인팅으로 배경에 그렸던 작은 타깃을 erase(배경 복원 인페인팅) 후 동일 디자인의 트레이 누끼 스프라이트를 목표 크기로 확대 합성(접지 그림자·미세 블러·톤다운). 배경 픽셀은 크롭 편집 영역 밖 무변경."
    },
    "targets": [
     {
      "key": "bright2-1",
      "name": "빈티지 쌍안경",
      "short": "쌍안경",
-     "spriteWebp": null,
-     "spritePending": true,
-     "spriteNote": "트레이용 256×256 RGBA 누끼 스프라이트는 이번 푸시 범위 밖(브리프: 이미지 3장+검수 시트+JSON만 푸시). targetCropPx 영역을 참고해 지니 통합 시 생성하거나 모모 후속 작업으로 제작.",
+     "spriteWebp": "nukki/sprites/nukki-bright-02_t1.webp",
+     "spritePending": false,
+     "spriteNote": "트레이용 256×256 RGBA 투명 누끼 스프라이트(v3 신규). 장면 속 타깃과 동일 디자인·동일 색감.",
      "targetCropPx": [
-      1104,
-      1140,
-      1224,
-      1260
+      1101,
+      1149,
+      1205,
+      1253
      ],
-     "x": 0.9327,
-     "y": 0.641,
-     "ringPx": 42,
-     "r": 0.03365,
+     "x": 0.9239,
+     "y": 0.6418,
+     "ringPx": 40,
+     "r": 0.03205,
      "difficulty": "중",
      "note": "공원 벤치 오른쪽 나무 좌판 위에 놓인 빈티지 쌍안경",
      "srcId": "b2-01-binoculars",
-     "sizeApprox": "약 46×22px",
+     "sizeApprox": "약 54×23 (스트랩 포함)",
      "positionNote": "공원 벤치 오른쪽 나무 좌판 위에 놓인 빈티지 쌍안경",
      "i18nSuggestions": {
       "short": {
@@ -482,29 +652,60 @@
        "lo": "ກ້ອງສອງຕາວິນເທດວາງຢູ່ດ້ານຂວາຂອງບ່ອນນັ່ງໄມ້ເທິງແທ່ນຢາງໃນສວນສາທາລະນະ",
        "mn": "Цэцэрлэгт хүрээлэнгийн модон вандангийн баруун талын суудал дээр тавьсан хуучны дуран"
       }
-     }
+     },
+     "prevV2": {
+      "x": 0.9327,
+      "y": 0.641,
+      "ringPx": 42,
+      "r": 0.03365,
+      "targetCropPx": [
+       1104,
+       1140,
+       1224,
+       1260
+      ],
+      "sizeApprox": "약 46×22px",
+      "spriteWebp": null
+     },
+     "spriteRepoPath": "assets/playground/img/nukki/sprites/nukki-bright-02_t1.webp",
+     "sizePx": {
+      "w": 54,
+      "h": 23,
+      "bbox": [
+       1126,
+       1190,
+       1180,
+       1213
+      ],
+      "centerPx": [
+       1153.0,
+       1201.5
+      ],
+      "v2Approx": "약 34×18"
+     },
+     "v3Edit": "확대 보정: erase + 스프라이트 확대 합성"
     },
     {
      "key": "bright2-2",
      "name": "빈티지 돋보기",
      "short": "돋보기",
-     "spriteWebp": null,
-     "spritePending": true,
-     "spriteNote": "트레이용 256×256 RGBA 누끼 스프라이트는 이번 푸시 범위 밖(브리프: 이미지 3장+검수 시트+JSON만 푸시). targetCropPx 영역을 참고해 지니 통합 시 생성하거나 모모 후속 작업으로 제작.",
+     "spriteWebp": "nukki/sprites/nukki-bright-02_t2.webp",
+     "spritePending": false,
+     "spriteNote": "트레이용 256×256 RGBA 투명 누끼 스프라이트(v3 신규). 장면 속 타깃과 동일 디자인·동일 색감.",
      "targetCropPx": [
-      611,
-      1614,
-      727,
-      1730
+      614,
+      1619,
+      718,
+      1723
      ],
-     "x": 0.5357,
-     "y": 0.8932,
-     "ringPx": 40,
-     "r": 0.03205,
+     "x": 0.5337,
+     "y": 0.8926,
+     "ringPx": 42,
+     "r": 0.03365,
      "difficulty": "중",
      "note": "피크닉 돗자리 가장자리, 카메라 오른쪽에 놓인 돋보기",
      "srcId": "b2-02-magnifier",
-     "sizeApprox": "약 42×33px",
+     "sizeApprox": "약 50×36",
      "positionNote": "피크닉 돗자리 가장자리, 카메라 오른쪽에 놓인 돋보기",
      "i18nSuggestions": {
       "short": {
@@ -546,29 +747,60 @@
        "lo": "ແວ່ນຂະຫຍາຍວາງຢູ່ຂອບຜ້າປູປິກນິກ ທາງຂວາຂອງກ້ອງຖ່າຍຮູບນ້ອຍ",
        "mn": "Зугаа цэнгэлийн дэвсгэрийн захад, жижиг камерын баруун талд байрлах томруулдаг шил"
       }
-     }
+     },
+     "prevV2": {
+      "x": 0.5357,
+      "y": 0.8932,
+      "ringPx": 40,
+      "r": 0.03205,
+      "targetCropPx": [
+       611,
+       1614,
+       727,
+       1730
+      ],
+      "sizeApprox": "약 42×33px",
+      "spriteWebp": null
+     },
+     "spriteRepoPath": "assets/playground/img/nukki/sprites/nukki-bright-02_t2.webp",
+     "sizePx": {
+      "w": 50,
+      "h": 36,
+      "bbox": [
+       641,
+       1653,
+       691,
+       1689
+      ],
+      "centerPx": [
+       666.0,
+       1671.0
+      ],
+      "v2Approx": "약 36×28"
+     },
+     "v3Edit": "확대 보정: erase + 스프라이트 확대 합성"
     },
     {
      "key": "bright2-3",
      "name": "비눗방울 병",
      "short": "비눗방울",
-     "spriteWebp": null,
-     "spritePending": true,
-     "spriteNote": "트레이용 256×256 RGBA 누끼 스프라이트는 이번 푸시 범위 밖(브리프: 이미지 3장+검수 시트+JSON만 푸시). targetCropPx 영역을 참고해 지니 통합 시 생성하거나 모모 후속 작업으로 제작.",
+     "spriteWebp": "nukki/sprites/nukki-bright-02_t3.webp",
+     "spritePending": false,
+     "spriteNote": "트레이용 256×256 RGBA 투명 누끼 스프라이트(v3 신규). 장면 속 타깃과 동일 디자인·동일 색감.",
      "targetCropPx": [
-      507,
-      1027,
-      619,
-      1139
+      516,
+      1028,
+      624,
+      1136
      ],
-     "x": 0.4511,
-     "y": 0.5785,
-     "ringPx": 38,
-     "r": 0.03045,
+     "x": 0.4567,
+     "y": 0.578,
+     "ringPx": 42,
+     "r": 0.03365,
      "difficulty": "중",
      "note": "꽃시계 아래 클로버 풀밭에 누워 있는 비눗방울 병과 막대",
      "srcId": "b2-03-bubblebottle",
-     "sizeApprox": "약 26×18px (막대 포함 50×22px)",
+     "sizeApprox": "약 56×32 (병+막대)",
      "positionNote": "꽃시계 아래 클로버 풀밭에 누워 있는 비눗방울 병과 막대",
      "i18nSuggestions": {
       "short": {
@@ -610,29 +842,60 @@
        "lo": "ຂວດນ້ຳຟອງສະບູ່ ແລະ ໄມ້ເປົ່ານອນຢູ່ເທິງຫຍ້າໂຄບລາ ໃຕ້ໂມງດອກໄມ້",
        "mn": "Цэцгийн цагийн доорх гэгээ өвсөн дээр хэвтэж буй хөөсний уусмалын сав болон иш"
       }
-     }
+     },
+     "prevV2": {
+      "x": 0.4511,
+      "y": 0.5785,
+      "ringPx": 38,
+      "r": 0.03045,
+      "targetCropPx": [
+       507,
+       1027,
+       619,
+       1139
+      ],
+      "sizeApprox": "약 26×18px (막대 포함 50×22px)",
+      "spriteWebp": null
+     },
+     "spriteRepoPath": "assets/playground/img/nukki/sprites/nukki-bright-02_t3.webp",
+     "sizePx": {
+      "w": 56,
+      "h": 32,
+      "bbox": [
+       542,
+       1066,
+       598,
+       1098
+      ],
+      "centerPx": [
+       570.0,
+       1082.0
+      ],
+      "v2Approx": "약 32×17 (병+막대)"
+     },
+     "v3Edit": "확대 보정: erase + 스프라이트 확대 합성"
     },
     {
      "key": "bright2-4",
      "name": "나무 리코더",
      "short": "리코더",
-     "spriteWebp": null,
-     "spritePending": true,
-     "spriteNote": "트레이용 256×256 RGBA 누끼 스프라이트는 이번 푸시 범위 밖(브리프: 이미지 3장+검수 시트+JSON만 푸시). targetCropPx 영역을 참고해 지니 통합 시 생성하거나 모모 후속 작업으로 제작.",
+     "spriteWebp": "nukki/sprites/nukki-bright-02_t4.webp",
+     "spritePending": false,
+     "spriteNote": "트레이용 256×256 RGBA 투명 누끼 스프라이트(v3 신규). 장면 속 타깃과 동일 디자인·동일 색감.",
      "targetCropPx": [
-      138,
-      1363,
-      262,
-      1487
+      149,
+      1375,
+      249,
+      1475
      ],
-     "x": 0.1603,
-     "y": 0.761,
+     "x": 0.1599,
+     "y": 0.7612,
      "ringPx": 44,
      "r": 0.03526,
      "difficulty": "중",
      "note": "스트라이프 방석 왼쪽 면, 기타 옆에 놓인 나무 리코더",
      "srcId": "b2-04-recorder",
-     "sizeApprox": "약 44×54px",
+     "sizeApprox": "약 39×50 (유지)",
      "positionNote": "스트라이프 방석 왼쪽 면, 기타 옆에 놓인 나무 리코더",
      "i18nSuggestions": {
       "short": {
@@ -674,29 +937,60 @@
        "lo": "ຂຸ່ຍຣີຄໍເດີໄມ້ວາງຢູ່ດ້ານຊ້າຍຂອງໝອນລາຍທາງ ຂ້າງກີຕາ",
        "mn": "Гитарны хажууд судалтай дэрний зүүн талд байрлах модон блокфлейт"
       }
-     }
+     },
+     "prevV2": {
+      "x": 0.1603,
+      "y": 0.761,
+      "ringPx": 44,
+      "r": 0.03526,
+      "targetCropPx": [
+       138,
+       1363,
+       262,
+       1487
+      ],
+      "sizeApprox": "약 44×54px",
+      "spriteWebp": null
+     },
+     "spriteRepoPath": "assets/playground/img/nukki/sprites/nukki-bright-02_t4.webp",
+     "sizePx": {
+      "w": 39,
+      "h": 50,
+      "bbox": [
+       180,
+       1400,
+       219,
+       1450
+      ],
+      "centerPx": [
+       199.5,
+       1425.0
+      ],
+      "v2Approx": "약 39×50"
+     },
+     "v3Edit": "유지(크기 40~65px 범위 충족)"
     },
     {
      "key": "bright2-5",
      "name": "낡은 테니스 공",
      "short": "테니스공",
-     "spriteWebp": null,
-     "spritePending": true,
-     "spriteNote": "트레이용 256×256 RGBA 누끼 스프라이트는 이번 푸시 범위 밖(브리프: 이미지 3장+검수 시트+JSON만 푸시). targetCropPx 영역을 참고해 지니 통합 시 생성하거나 모모 후속 작업으로 제작.",
+     "spriteWebp": "nukki/sprites/nukki-bright-02_t5.webp",
+     "spritePending": false,
+     "spriteNote": "트레이용 256×256 RGBA 투명 누끼 스프라이트(v3 신규). 장면 속 타깃과 동일 디자인·동일 색감.",
      "targetCropPx": [
-      725,
-      1142,
-      825,
-      1242
+      727,
+      1141,
+      823,
+      1237
      ],
      "x": 0.621,
-     "y": 0.637,
-     "ringPx": 32,
-     "r": 0.02564,
+     "y": 0.6351,
+     "ringPx": 40,
+     "r": 0.03205,
      "difficulty": "중",
      "note": "간식 카트 옆 풀밭, 달리는 강아지 꼬리 아래 놓인 노란빛 테니스 공",
      "srcId": "b2-05-tennisball",
-     "sizeApprox": "약 32×26px (지름 약 30px)",
+     "sizeApprox": "약 42×42 (지름 42)",
      "positionNote": "간식 카트 옆 풀밭, 달리는 강아지 꼬리 아래 놓인 노란빛 테니스 공",
      "i18nSuggestions": {
       "short": {
@@ -738,7 +1032,38 @@
        "lo": "ບານເທັນນິສເກົ່າຢູ່ເທິງຫຍ້າຂ້າງລົດອາຫານວ່າງ ໃຕ້ຫາງໝາກຳລັງແລ່ນ",
        "mn": "Хөнгөн зуушны тэрэгний хажуугийн гэгээ дээр, гүйж буй нохойн сүүлний доор байрлах хуучин теннисний бөмбөг"
       }
-     }
+     },
+     "prevV2": {
+      "x": 0.621,
+      "y": 0.637,
+      "ringPx": 32,
+      "r": 0.02564,
+      "targetCropPx": [
+       725,
+       1142,
+       825,
+       1242
+      ],
+      "sizeApprox": "약 32×26px (지름 약 30px)",
+      "spriteWebp": null
+     },
+     "spriteRepoPath": "assets/playground/img/nukki/sprites/nukki-bright-02_t5.webp",
+     "sizePx": {
+      "w": 42,
+      "h": 42,
+      "bbox": [
+       754,
+       1168,
+       796,
+       1210
+      ],
+      "centerPx": [
+       775.0,
+       1189.0
+      ],
+      "v2Approx": "약 22×21 (지름 ~22)"
+     },
+     "v3Edit": "확대 보정: erase + 스프라이트 확대 합성"
     }
    ]
   },
@@ -750,8 +1075,8 @@
     "title": "반짝이는 주말 골목 플리마켓",
     "theme": "sparkling weekend alley flea market — bright high-density edition",
     "mode": "nukki",
-    "imageWebp": "nukki/nukki-bright-03-fleamarket-v2.webp",
-    "imageRepoPath": "assets/playground/img/nukki/nukki-bright-03-fleamarket-v2.webp",
+    "imageWebp": "nukki/nukki-bright-03-fleamarket-v3.webp",
+    "imageRepoPath": "assets/playground/img/nukki/nukki-bright-03-fleamarket-v3.webp",
     "baseWebp": "nukki/nukki-bright-03-fleamarket.webp",
     "baseRepoPath": "assets/playground/img/nukki/nukki-bright-03-fleamarket.webp",
     "width": 1248,
@@ -760,34 +1085,41 @@
     "difficulty": "hard",
     "targetCount": 5,
     "difficultyTier": "bright (신규 화사한 배경 시범 3종 — 티어·num 편성은 지니 배포 시 확정)",
-    "imageSha256": "98b7ea5f5a61b60700039f97fb5b74494dfa5f0fc1eeb1295756305266d9b2fa",
-    "imageBytes": 573886,
+    "imageSha256": "b42fca03ea8e625800a3c038a6082ee0a0a21c332a2e31c99394524f995c0882",
+    "imageBytes": 574240,
     "opaque": true,
     "alpha": null,
-    "note": "RGB 100% 불투명(알파 채널 없음), AI 인페인팅 배경 일체형. 텍스트·로고·워터마크·실존 인물 없음."
+    "note": "RGB 100% 불투명(알파 채널 없음), AI 인페인팅 배경 일체형. 텍스트·로고·워터마크·실존 인물 없음.",
+    "imagePrevV2": {
+     "imageWebp": "nukki/nukki-bright-03-fleamarket-v2.webp",
+     "imageRepoPath": "assets/playground/img/nukki/nukki-bright-03-fleamarket-v2.webp",
+     "imageSha256": "98b7ea5f5a61b60700039f97fb5b74494dfa5f0fc1eeb1295756305266d9b2fa",
+     "imageBytes": 573886
+    },
+    "v3Note": "2026-12-29 v3 보정: 5개 타깃 전부 시인성 확대(40~65px급). v2에서 AI 인페인팅으로 배경에 그렸던 작은 타깃을 erase(배경 복원 인페인팅) 후 동일 디자인의 트레이 누끼 스프라이트를 목표 크기로 확대 합성(접지 그림자·미세 블러·톤다운). 배경 픽셀은 크롭 편집 영역 밖 무변경."
    },
    "targets": [
     {
      "key": "bright3-1",
      "name": "황동 회중시계",
      "short": "회중시계",
-     "spriteWebp": null,
-     "spritePending": true,
-     "spriteNote": "트레이용 256×256 RGBA 누끼 스프라이트는 이번 푸시 범위 밖(브리프: 이미지 3장+검수 시트+JSON만 푸시). targetCropPx 영역을 참고해 지니 통합 시 생성하거나 모모 후속 작업으로 제작.",
+     "spriteWebp": "nukki/sprites/nukki-bright-03_t1.webp",
+     "spritePending": false,
+     "spriteNote": "트레이용 256×256 RGBA 투명 누끼 스프라이트(v3 신규). 장면 속 타깃과 동일 디자인·동일 색감.",
      "targetCropPx": [
       362,
       1442,
-      466,
-      1546
+      462,
+      1542
      ],
-     "x": 0.3317,
-     "y": 0.7981,
-     "ringPx": 34,
-     "r": 0.02724,
+     "x": 0.3301,
+     "y": 0.7973,
+     "ringPx": 40,
+     "r": 0.03205,
      "difficulty": "중",
      "note": "찻상 앞왼쪽 나무 바닥에 놓인 황동 회중시계와 사슬",
      "srcId": "b3-01-pocketwatch",
-     "sizeApprox": "약 20×18px (사슬 포함 32×22px)",
+     "sizeApprox": "약 50×35 (시계+사슬)",
      "positionNote": "찻상 앞왼쪽 나무 바닥에 놓인 황동 회중시계와 사슬",
      "i18nSuggestions": {
       "short": {
@@ -829,29 +1161,60 @@
        "lo": "ໂມງຖືທອງເຫຼືອງພ້ອມສາຍວາງຢູ່ດ້ານໜ້າຊ້າຍຂອງໂຕະນ້ຳຊາໄມ້ມົນ",
        "mn": "Дугуй модон цайны ширээний урд зүүн хэсэгт байрлах хүрэл халаасны цаг ба гинж"
       }
-     }
+     },
+     "prevV2": {
+      "x": 0.3317,
+      "y": 0.7981,
+      "ringPx": 34,
+      "r": 0.02724,
+      "targetCropPx": [
+       362,
+       1442,
+       466,
+       1546
+      ],
+      "sizeApprox": "약 20×18px (사슬 포함 32×22px)",
+      "spriteWebp": null
+     },
+     "spriteRepoPath": "assets/playground/img/nukki/sprites/nukki-bright-03_t1.webp",
+     "sizePx": {
+      "w": 50,
+      "h": 35,
+      "bbox": [
+       387,
+       1475,
+       437,
+       1510
+      ],
+      "centerPx": [
+       412.0,
+       1492.5
+      ],
+      "v2Approx": "약 28×22 (사슬 포함)"
+     },
+     "v3Edit": "확대 보정: erase + 스프라이트 확대 합성"
     },
     {
      "key": "bright3-2",
      "name": "황동 나침반",
      "short": "나침반",
-     "spriteWebp": null,
-     "spritePending": true,
-     "spriteNote": "트레이용 256×256 RGBA 누끼 스프라이트는 이번 푸시 범위 밖(브리프: 이미지 3장+검수 시트+JSON만 푸시). targetCropPx 영역을 참고해 지니 통합 시 생성하거나 모모 후속 작업으로 제작.",
+     "spriteWebp": "nukki/sprites/nukki-bright-03_t2.webp",
+     "spritePending": false,
+     "spriteNote": "트레이용 256×256 RGBA 투명 누끼 스프라이트(v3 신규). 장면 속 타깃과 동일 디자인·동일 색감.",
      "targetCropPx": [
-      788,
-      901,
-      884,
-      997
+      782,
+      898,
+      878,
+      994
      ],
-     "x": 0.6699,
-     "y": 0.5067,
-     "ringPx": 30,
-     "r": 0.02404,
+     "x": 0.6651,
+     "y": 0.5056,
+     "ringPx": 36,
+     "r": 0.02885,
      "difficulty": "중",
      "note": "오소리 잡화 노점 테이블 앞쪽 천 위, 그릇들 사이의 작은 황동 나침반",
      "srcId": "b3-02-compass",
-     "sizeApprox": "약 18×20px (지름 약 17px)",
+     "sizeApprox": "약 34×43 (고리 포함)",
      "positionNote": "오소리 잡화 노점 테이블 앞쪽 천 위, 그릇들 사이의 작은 황동 나침반",
      "i18nSuggestions": {
       "short": {
@@ -893,29 +1256,60 @@
        "lo": "ເຂັມທິດທອງເຫຼືອງບູຮານຂະໜາດນ້ອຍຢູ່ເທິງຜ້າດ້ານໜ້າຂອງໂຕະລ້ານຂາຍເຄື່ອງຈຸກຈິກຂອງໝີມົດ ທ່າມກາງຈານນ້ອຍໆ",
        "mn": "Доргоны хөнгөн барааны лангууны ширээний урд талын даавуун дээр, жижиг аягануудын дунд байрлах жижиг хүрэл луужин"
       }
-     }
+     },
+     "prevV2": {
+      "x": 0.6699,
+      "y": 0.5067,
+      "ringPx": 30,
+      "r": 0.02404,
+      "targetCropPx": [
+       788,
+       901,
+       884,
+       997
+      ],
+      "sizeApprox": "약 18×20px (지름 약 17px)",
+      "spriteWebp": null
+     },
+     "spriteRepoPath": "assets/playground/img/nukki/sprites/nukki-bright-03_t2.webp",
+     "sizePx": {
+      "w": 34,
+      "h": 43,
+      "bbox": [
+       813,
+       925,
+       847,
+       968
+      ],
+      "centerPx": [
+       830.0,
+       946.5
+      ],
+      "v2Approx": "약 12×10"
+     },
+     "v3Edit": "확대 보정: erase + 스프라이트 확대 합성"
     },
     {
      "key": "bright3-3",
      "name": "은빛 손거울",
      "short": "손거울",
-     "spriteWebp": null,
-     "spritePending": true,
-     "spriteNote": "트레이용 256×256 RGBA 누끼 스프라이트는 이번 푸시 범위 밖(브리프: 이미지 3장+검수 시트+JSON만 푸시). targetCropPx 영역을 참고해 지니 통합 시 생성하거나 모모 후속 작업으로 제작.",
+     "spriteWebp": "nukki/sprites/nukki-bright-03_t3.webp",
+     "spritePending": false,
+     "spriteNote": "트레이용 256×256 RGBA 투명 누끼 스프라이트(v3 신규). 장면 속 타깃과 동일 디자인·동일 색감.",
      "targetCropPx": [
-      860,
-      1168,
-      960,
-      1268
+      857,
+      1166,
+      953,
+      1262
      ],
-     "x": 0.7292,
-     "y": 0.6506,
-     "ringPx": 32,
-     "r": 0.02564,
+     "x": 0.7252,
+     "y": 0.6485,
+     "ringPx": 38,
+     "r": 0.03045,
      "difficulty": "중",
      "note": "너구리 보석 노점 테이블보 왼쪽, 보석함 아래에 놓인 은빛 손거울",
      "srcId": "b3-03-handmirror",
-     "sizeApprox": "약 24×27px",
+     "sizeApprox": "약 42×40",
      "positionNote": "너구리 보석 노점 테이블보 왼쪽, 보석함 아래에 놓인 은빛 손거울",
      "i18nSuggestions": {
       "short": {
@@ -957,29 +1351,60 @@
        "lo": "ແວ່ນຖືເງິນວາງຢູ່ເທິງຜ້າປູໂຕະສີຄຣີມທາງຊ້າຍ ໃຕ້ຫີບເຄື່ອງປະດັບຂອງລ້ານຂອງສັດຣາຄູນ",
        "mn": "Халимны үнэтэй эд зүйлсийн лангууны цөцгий өнгийн ширээний бүтээлэгний зүүн талд, үнэт эдлэлийн хайрцгийн доор байрлах мөнгөн гар толь"
       }
-     }
+     },
+     "prevV2": {
+      "x": 0.7292,
+      "y": 0.6506,
+      "ringPx": 32,
+      "r": 0.02564,
+      "targetCropPx": [
+       860,
+       1168,
+       960,
+       1268
+      ],
+      "sizeApprox": "약 24×27px",
+      "spriteWebp": null
+     },
+     "spriteRepoPath": "assets/playground/img/nukki/sprites/nukki-bright-03_t3.webp",
+     "sizePx": {
+      "w": 42,
+      "h": 40,
+      "bbox": [
+       884,
+       1194,
+       926,
+       1234
+      ],
+      "centerPx": [
+       905.0,
+       1214.0
+      ],
+      "v2Approx": "약 21×22"
+     },
+     "v3Edit": "확대 보정: erase + 스프라이트 확대 합성"
     },
     {
      "key": "bright3-4",
      "name": "빈티지 향수병",
      "short": "향수병",
-     "spriteWebp": null,
-     "spritePending": true,
-     "spriteNote": "트레이용 256×256 RGBA 누끼 스프라이트는 이번 푸시 범위 밖(브리프: 이미지 3장+검수 시트+JSON만 푸시). targetCropPx 영역을 참고해 지니 통합 시 생성하거나 모모 후속 작업으로 제작.",
+     "spriteWebp": "nukki/sprites/nukki-bright-03_t4.webp",
+     "spritePending": false,
+     "spriteNote": "트레이용 256×256 RGBA 투명 누끼 스프라이트(v3 신규). 장면 속 타깃과 동일 디자인·동일 색감.",
      "targetCropPx": [
-      904,
-      1557,
-      1008,
-      1661
+      906,
+      1555,
+      1010,
+      1659
      ],
-     "x": 0.766,
-     "y": 0.8595,
-     "ringPx": 34,
-     "r": 0.02724,
+     "x": 0.768,
+     "y": 0.8584,
+     "ringPx": 38,
+     "r": 0.03045,
      "difficulty": "중",
      "note": "오른쪽 아래 천 테이블 앞쪽, 책·비누 접시 앞에 선 빈티지 향수병",
      "srcId": "b3-04-perfumebottle",
-     "sizeApprox": "약 20×40px (마개 포함)",
+     "sizeApprox": "약 21×54",
      "positionNote": "오른쪽 아래 천 테이블 앞쪽, 책·비누 접시 앞에 선 빈티지 향수병",
      "i18nSuggestions": {
       "short": {
@@ -1021,29 +1446,60 @@
        "lo": "ຂວດນ້ຳຫອມວິນເທດຕັ້ງຢູ່ດ້ານໜ້າຊ້າຍຂອງໂຕະຜ້າລິນິນມຸມລຸ່ມຂວາ ໜ້າປຶ້ມ ແລະ ຖາດສະບູ",
        "mn": "Баруун доод булангийн маалинган ширээний урд зүүн хэсэгт, ном, савангийн тавагны өмнө зогсож буй хуучны үнэртний усны сав"
       }
-     }
+     },
+     "prevV2": {
+      "x": 0.766,
+      "y": 0.8595,
+      "ringPx": 34,
+      "r": 0.02724,
+      "targetCropPx": [
+       904,
+       1557,
+       1008,
+       1661
+      ],
+      "sizeApprox": "약 20×40px (마개 포함)",
+      "spriteWebp": null
+     },
+     "spriteRepoPath": "assets/playground/img/nukki/sprites/nukki-bright-03_t4.webp",
+     "sizePx": {
+      "w": 21,
+      "h": 54,
+      "bbox": [
+       948,
+       1580,
+       969,
+       1634
+      ],
+      "centerPx": [
+       958.5,
+       1607.0
+      ],
+      "v2Approx": "약 13×39"
+     },
+     "v3Edit": "확대 보정: erase + 스프라이트 확대 합성"
     },
     {
      "key": "bright3-5",
      "name": "황동 만화경",
      "short": "만화경",
-     "spriteWebp": null,
-     "spritePending": true,
-     "spriteNote": "트레이용 256×256 RGBA 누끼 스프라이트는 이번 푸시 범위 밖(브리프: 이미지 3장+검수 시트+JSON만 푸시). targetCropPx 영역을 참고해 지니 통합 시 생성하거나 모모 후속 작업으로 제작.",
+     "spriteWebp": "nukki/sprites/nukki-bright-03_t5.webp",
+     "spritePending": false,
+     "spriteNote": "트레이용 256×256 RGBA 투명 누끼 스프라이트(v3 신규). 장면 속 타깃과 동일 디자인·동일 색감.",
      "targetCropPx": [
-      62,
-      1576,
-      166,
-      1680
+      58,
+      1571,
+      158,
+      1671
      ],
-     "x": 0.0913,
-     "y": 0.8694,
-     "ringPx": 34,
-     "r": 0.02724,
+     "x": 0.0865,
+     "y": 0.8662,
+     "ringPx": 38,
+     "r": 0.03045,
      "difficulty": "중",
      "note": "밀짚모자 리본 아래 벤치 천 위에 놓인 황동 만화경",
      "srcId": "b3-05-kaleidoscope",
-     "sizeApprox": "약 34×22px",
+     "sizeApprox": "약 46×35",
      "positionNote": "밀짚모자 리본 아래 벤치 천 위에 놓인 황동 만화경",
      "i18nSuggestions": {
       "short": {
@@ -1085,7 +1541,38 @@
        "lo": "ກ້ອງວັນນະຄະດີທອງເຫຼືອງວາງຢູ່ເທິງຜ້າຂອງແທ່ນນັ່ງ ໃຕ້ສາຍຮິບຂອງໝວກຟາງ",
        "mn": "Сүрлэн малгайны ягаан туузны доор вандангийн цайвар даавуун дээр байрлах хүрэл калейдоскоп"
       }
-     }
+     },
+     "prevV2": {
+      "x": 0.0913,
+      "y": 0.8694,
+      "ringPx": 34,
+      "r": 0.02724,
+      "targetCropPx": [
+       62,
+       1576,
+       166,
+       1680
+      ],
+      "sizeApprox": "약 34×22px",
+      "spriteWebp": null
+     },
+     "spriteRepoPath": "assets/playground/img/nukki/sprites/nukki-bright-03_t5.webp",
+     "sizePx": {
+      "w": 46,
+      "h": 35,
+      "bbox": [
+       85,
+       1604,
+       131,
+       1639
+      ],
+      "centerPx": [
+       108.0,
+       1621.5
+      ],
+      "v2Approx": "약 34×21"
+     },
+     "v3Edit": "확대 보정: erase + 스프라이트 확대 합성"
     }
    ]
   }
@@ -1126,13 +1613,13 @@
     15
    ],
    "imageWebp": [
-    "nukki/nukki-bright-01-bakery-v2.webp",
-    "nukki/nukki-bright-02-picnic-v2.webp",
-    "nukki/nukki-bright-03-fleamarket-v2.webp"
+    "nukki/nukki-bright-01-bakery-v3.webp",
+    "nukki/nukki-bright-02-picnic-v3.webp",
+    "nukki/nukki-bright-03-fleamarket-v3.webp"
    ],
-   "note": "기존 12씬(nukki-01~12, scene1~12)은 무변경. 새 v2 파일명이므로 기존 base webp 캐시와 무관(원하면 ?v= 배포ID 쿼리 부여)."
+   "note": "v2(nukki-bright-0X-*-v2.webp)는 보존. v3 파일명으로 교체·추가 배포하면 됨. 새 v3 파일명이므로 캐시 무관(원하면 ?v= 배포ID)."
   },
-  "targetUpdates": "각 신규 씬의 targets[] 를 본 JSON targets 배열 그대로 사용: key·name·short·x·y·ringPx·r·difficulty·note·srcId·i18nSuggestions. 단 spriteWebp 는 null(스프라이트 미포함, spritePending=true) — 트레이 표시용 256×256 RGBA 누끼 스프라이트가 필요하면 targetCropPx 영역에서 생성 필요(모모 후속 작업 가능).",
+  "targetUpdates": "각 신규 씬의 targets[] 를 본 JSON targets 배열 그대로 사용(v3: x·y·ringPx·r·targetCropPx·sizeApprox 갱신, spriteWebp=nukki/sprites/nukki-bright-0{1,2,3}_t{1..5}.webp, spritePending=false). v2 값은 각 target.prevV2 에 보존(롤백용).",
   "keepUnchanged": [
    "기존 12씬 및 해당 이미지·스프라이트",
    "data/manifest.json",
@@ -1140,64 +1627,418 @@
   ],
   "doNotTouch": [
    "data/manifest.json",
-   "assets/playground/img/nukki/nukki-bright-01-bakery.webp",
-   "assets/playground/img/nukki/nukki-bright-02-picnic.webp",
-   "assets/playground/img/nukki/nukki-bright-03-fleamarket.webp",
+   "assets/playground/img/nukki/nukki-bright-0{1,2,3}-*-v2.webp (v2 원본, 보존)",
+   "assets/playground/img/nukki/nukki-bright-0{1,2,3}-*.webp (v1 base, 보존)",
    "기존 scene1~12 이미지·스프라이트",
    "data/playground-nukki-scenes-7-12.json"
   ],
-  "suggestedManifestVersionIfAny": "a136-20261228-nukki-bright-3scenes (지니 배포 규칙에 맞게)",
-  "rollback": "신규 파일 6개(이미지 3·검수 시트 1·본 JSON 1 + 필요 시 배포 커밋 revert)만 제거하면 됨. 기존 라이브 씬·매니페스트 영향 0.",
+  "suggestedManifestVersionIfAny": "a137-20261229-nukki-bright-3scenes-v3 (지니 배포 규칙에 맞게)",
+  "rollback": "각 scene.imagePrevV2 / target.prevV2 값으로 되돌리면 v2 상태. v2 파일은 삭제하지 않았으므로 즉시 롤백 가능.",
   "livePathMapping": "레포 assets/playground/img/nukki/... 는 라이브 https://dpick.net/assets/playground/img/nukki/... 와 1:1 대응. 별도 복사 없이 manifest 갱신만으로 반영 가능."
  },
  "files": [
   {
-   "path": "assets/playground/img/nukki/nukki-bright-01-bakery-v2.webp",
-   "bytes": 534000,
-   "sha256": "7b55407705098b1df53abf6a6150ac48ff8909a32cfd8d1ba18bc5ebf96cb016",
-   "description": "new scene image nukki-bright-01 (1248×1872 WebP q82, opaque RGB)",
-   "jsdelivr": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/playground/img/nukki/nukki-bright-01-bakery-v2.webp",
-   "raw": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/assets/playground/img/nukki/nukki-bright-01-bakery-v2.webp"
+   "path": "assets/playground/img/nukki/nukki-bright-01-bakery-v3.webp",
+   "bytes": 534662,
+   "sha256": "b466b7f875a7fbfe1fe69127d12de97ae10af1977b9f6f83232999c243530493",
+   "description": "v3 corrected scene image nukki-bright-01 (1248×1872 WebP q82, opaque RGB) — targets enlarged",
+   "jsdelivr": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/playground/img/nukki/nukki-bright-01-bakery-v3.webp",
+   "raw": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/assets/playground/img/nukki/nukki-bright-01-bakery-v3.webp"
   },
   {
-   "path": "assets/playground/img/nukki/nukki-bright-02-picnic-v2.webp",
-   "bytes": 447648,
-   "sha256": "02ec9ed10a0f1a49b1ed230bb828b1474a48e1e5cfba1684242789ba3ce93aa9",
-   "description": "new scene image nukki-bright-02 (1248×1872 WebP q82, opaque RGB)",
-   "jsdelivr": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/playground/img/nukki/nukki-bright-02-picnic-v2.webp",
-   "raw": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/assets/playground/img/nukki/nukki-bright-02-picnic-v2.webp"
+   "path": "assets/playground/img/nukki/nukki-bright-02-picnic-v3.webp",
+   "bytes": 447882,
+   "sha256": "5ee297ac58555a20292148f6c81eb352363015e3467fd34adc7a9b382c5bf84c",
+   "description": "v3 corrected scene image nukki-bright-02 (1248×1872 WebP q82, opaque RGB) — targets enlarged",
+   "jsdelivr": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/playground/img/nukki/nukki-bright-02-picnic-v3.webp",
+   "raw": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/assets/playground/img/nukki/nukki-bright-02-picnic-v3.webp"
   },
   {
-   "path": "assets/playground/img/nukki/nukki-bright-03-fleamarket-v2.webp",
-   "bytes": 573886,
-   "sha256": "98b7ea5f5a61b60700039f97fb5b74494dfa5f0fc1eeb1295756305266d9b2fa",
-   "description": "new scene image nukki-bright-03 (1248×1872 WebP q82, opaque RGB)",
-   "jsdelivr": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/playground/img/nukki/nukki-bright-03-fleamarket-v2.webp",
-   "raw": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/assets/playground/img/nukki/nukki-bright-03-fleamarket-v2.webp"
+   "path": "assets/playground/img/nukki/nukki-bright-03-fleamarket-v3.webp",
+   "bytes": 574240,
+   "sha256": "b42fca03ea8e625800a3c038a6082ee0a0a21c332a2e31c99394524f995c0882",
+   "description": "v3 corrected scene image nukki-bright-03 (1248×1872 WebP q82, opaque RGB) — targets enlarged",
+   "jsdelivr": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/playground/img/nukki/nukki-bright-03-fleamarket-v3.webp",
+   "raw": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/assets/playground/img/nukki/nukki-bright-03-fleamarket-v3.webp"
   },
   {
-   "path": "assets/2026-12-28/nukki-bright-20261228/review_bright_targets_3scenes.jpg",
-   "bytes": 973867,
-   "sha256": "f593ff9dbe9401e751e9cfce84b3dbc7a43e1701faee356fcaace9b8a27cc1b2",
-   "description": "QC overview sheet — 3 scenes with red answer rings 1~5, target list and zoom crops (1868×1280 JPEG)",
-   "jsdelivr": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/2026-12-28/nukki-bright-20261228/review_bright_targets_3scenes.jpg",
-   "raw": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/assets/2026-12-28/nukki-bright-20261228/review_bright_targets_3scenes.jpg"
+   "path": "assets/playground/img/nukki/sprites/nukki-bright-01_t1.webp",
+   "bytes": 8858,
+   "sha256": "d73d6cd5aff2505467559972e91b03319a5787d328b9a4861ffeb43565f4ab53",
+   "description": "tray cutout sprite nukki-bright-01 t1 (256×256 RGBA WebP, transparent, long side 212px)",
+   "jsdelivr": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/playground/img/nukki/sprites/nukki-bright-01_t1.webp",
+   "raw": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/assets/playground/img/nukki/sprites/nukki-bright-01_t1.webp"
+  },
+  {
+   "path": "assets/playground/img/nukki/sprites/nukki-bright-01_t2.webp",
+   "bytes": 14900,
+   "sha256": "f4f3432f1ee95551684b72877aebe5cf7e6858d28b504a2c1754200f6f7d5316",
+   "description": "tray cutout sprite nukki-bright-01 t2 (256×256 RGBA WebP, transparent, long side 212px)",
+   "jsdelivr": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/playground/img/nukki/sprites/nukki-bright-01_t2.webp",
+   "raw": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/assets/playground/img/nukki/sprites/nukki-bright-01_t2.webp"
+  },
+  {
+   "path": "assets/playground/img/nukki/sprites/nukki-bright-01_t3.webp",
+   "bytes": 11348,
+   "sha256": "472556c04bcd26abdc25fea8e7c2c9823d4ceaa819c4ef4687a03d4856c2fdaf",
+   "description": "tray cutout sprite nukki-bright-01 t3 (256×256 RGBA WebP, transparent, long side 212px)",
+   "jsdelivr": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/playground/img/nukki/sprites/nukki-bright-01_t3.webp",
+   "raw": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/assets/playground/img/nukki/sprites/nukki-bright-01_t3.webp"
+  },
+  {
+   "path": "assets/playground/img/nukki/sprites/nukki-bright-01_t4.webp",
+   "bytes": 13338,
+   "sha256": "ddd5a18b2037460acd768f55376c7618a7e4ca99466b6d5365829f4ba2bf2b76",
+   "description": "tray cutout sprite nukki-bright-01 t4 (256×256 RGBA WebP, transparent, long side 212px)",
+   "jsdelivr": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/playground/img/nukki/sprites/nukki-bright-01_t4.webp",
+   "raw": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/assets/playground/img/nukki/sprites/nukki-bright-01_t4.webp"
+  },
+  {
+   "path": "assets/playground/img/nukki/sprites/nukki-bright-01_t5.webp",
+   "bytes": 8728,
+   "sha256": "b08aff1e4153507a320f4523c3386d6a99edec5c275fd3595cdd162c0e4f3b38",
+   "description": "tray cutout sprite nukki-bright-01 t5 (256×256 RGBA WebP, transparent, long side 212px)",
+   "jsdelivr": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/playground/img/nukki/sprites/nukki-bright-01_t5.webp",
+   "raw": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/assets/playground/img/nukki/sprites/nukki-bright-01_t5.webp"
+  },
+  {
+   "path": "assets/playground/img/nukki/sprites/nukki-bright-02_t1.webp",
+   "bytes": 12290,
+   "sha256": "6f138d9acfba811ea4b7992f272e2f477a0707d375f52184accf1e7477e90c0f",
+   "description": "tray cutout sprite nukki-bright-02 t1 (256×256 RGBA WebP, transparent, long side 212px)",
+   "jsdelivr": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/playground/img/nukki/sprites/nukki-bright-02_t1.webp",
+   "raw": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/assets/playground/img/nukki/sprites/nukki-bright-02_t1.webp"
+  },
+  {
+   "path": "assets/playground/img/nukki/sprites/nukki-bright-02_t2.webp",
+   "bytes": 11084,
+   "sha256": "27ff464669d93fc23a3983e70b85d72238f515bbb88160fca50895e2fb1f9f37",
+   "description": "tray cutout sprite nukki-bright-02 t2 (256×256 RGBA WebP, transparent, long side 212px)",
+   "jsdelivr": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/playground/img/nukki/sprites/nukki-bright-02_t2.webp",
+   "raw": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/assets/playground/img/nukki/sprites/nukki-bright-02_t2.webp"
+  },
+  {
+   "path": "assets/playground/img/nukki/sprites/nukki-bright-02_t3.webp",
+   "bytes": 12092,
+   "sha256": "0995a3247c485fb4b2ae8724211a68e751241796c9a203367ad8ff702bb0c45a",
+   "description": "tray cutout sprite nukki-bright-02 t3 (256×256 RGBA WebP, transparent, long side 212px)",
+   "jsdelivr": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/playground/img/nukki/sprites/nukki-bright-02_t3.webp",
+   "raw": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/assets/playground/img/nukki/sprites/nukki-bright-02_t3.webp"
+  },
+  {
+   "path": "assets/playground/img/nukki/sprites/nukki-bright-02_t4.webp",
+   "bytes": 9060,
+   "sha256": "b12f8f02a3128888c96ec69c050a66276ca8769c679a4e8594fd1e4dd8f1fe05",
+   "description": "tray cutout sprite nukki-bright-02 t4 (256×256 RGBA WebP, transparent, long side 212px)",
+   "jsdelivr": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/playground/img/nukki/sprites/nukki-bright-02_t4.webp",
+   "raw": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/assets/playground/img/nukki/sprites/nukki-bright-02_t4.webp"
+  },
+  {
+   "path": "assets/playground/img/nukki/sprites/nukki-bright-02_t5.webp",
+   "bytes": 17106,
+   "sha256": "6b1cd268e8ac9379ad83ca34bb9b64490237b976fe67363f3cdd9183ba1ac220",
+   "description": "tray cutout sprite nukki-bright-02 t5 (256×256 RGBA WebP, transparent, long side 212px)",
+   "jsdelivr": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/playground/img/nukki/sprites/nukki-bright-02_t5.webp",
+   "raw": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/assets/playground/img/nukki/sprites/nukki-bright-02_t5.webp"
+  },
+  {
+   "path": "assets/playground/img/nukki/sprites/nukki-bright-03_t1.webp",
+   "bytes": 15046,
+   "sha256": "355845ba368a0f6e9a48ec905814f27c7371afa18b59f6e5e48675ebdddb5c84",
+   "description": "tray cutout sprite nukki-bright-03 t1 (256×256 RGBA WebP, transparent, long side 212px)",
+   "jsdelivr": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/playground/img/nukki/sprites/nukki-bright-03_t1.webp",
+   "raw": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/assets/playground/img/nukki/sprites/nukki-bright-03_t1.webp"
+  },
+  {
+   "path": "assets/playground/img/nukki/sprites/nukki-bright-03_t2.webp",
+   "bytes": 15948,
+   "sha256": "2ff2f25e1ea61742650c8a4849176499cb001c61f63aaf9a5eb81e5828d78580",
+   "description": "tray cutout sprite nukki-bright-03 t2 (256×256 RGBA WebP, transparent, long side 212px)",
+   "jsdelivr": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/playground/img/nukki/sprites/nukki-bright-03_t2.webp",
+   "raw": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/assets/playground/img/nukki/sprites/nukki-bright-03_t2.webp"
+  },
+  {
+   "path": "assets/playground/img/nukki/sprites/nukki-bright-03_t3.webp",
+   "bytes": 11508,
+   "sha256": "39b232d4fee598f4846e05101eda24807f6458e17689a0e76ebb14f79287f034",
+   "description": "tray cutout sprite nukki-bright-03 t3 (256×256 RGBA WebP, transparent, long side 212px)",
+   "jsdelivr": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/playground/img/nukki/sprites/nukki-bright-03_t3.webp",
+   "raw": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/assets/playground/img/nukki/sprites/nukki-bright-03_t3.webp"
+  },
+  {
+   "path": "assets/playground/img/nukki/sprites/nukki-bright-03_t4.webp",
+   "bytes": 10052,
+   "sha256": "bf29c38d95e3db5f90eedf1be39486aa885510f30a1c9077408b8b25448faa7f",
+   "description": "tray cutout sprite nukki-bright-03 t4 (256×256 RGBA WebP, transparent, long side 212px)",
+   "jsdelivr": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/playground/img/nukki/sprites/nukki-bright-03_t4.webp",
+   "raw": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/assets/playground/img/nukki/sprites/nukki-bright-03_t4.webp"
+  },
+  {
+   "path": "assets/playground/img/nukki/sprites/nukki-bright-03_t5.webp",
+   "bytes": 10516,
+   "sha256": "d58eb5094dcd9d5b89fa1f70024285cd5f406d0442a8951f2577715a81e37652",
+   "description": "tray cutout sprite nukki-bright-03 t5 (256×256 RGBA WebP, transparent, long side 212px)",
+   "jsdelivr": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/playground/img/nukki/sprites/nukki-bright-03_t5.webp",
+   "raw": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/assets/playground/img/nukki/sprites/nukki-bright-03_t5.webp"
+  },
+  {
+   "path": "assets/2026-12-29/nukki-bright-20261229/review_nukki_bright_v3_sprites.jpg",
+   "bytes": 1042359,
+   "sha256": "fcadebaa196d9d3544ff8a080190aac4d7fbbee07868bdb49322c29a2df7bdf5",
+   "description": "QC review sheet v3 — 3 scenes with rings + 15 sprites + 15 before/after zooms (1868×2040 JPEG)",
+   "jsdelivr": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/2026-12-29/nukki-bright-20261229/review_nukki_bright_v3_sprites.jpg",
+   "raw": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/assets/2026-12-29/nukki-bright-20261229/review_nukki_bright_v3_sprites.jpg"
   }
  ],
  "qc": {
-  "status": "PASS 15/15 (해상도·불투명·배경 일체형·링 비겹침·라벨 11개국어·확대 검수·검수 시트 육안 확인)",
+  "status": "PASS 15/15 v3 (시인성 확대 14 + 유지 1, 링 비겹침, 누끼 스프라이트 15종 256×256 RGBA, 글자·로고 0건, 확대 검수·검수 시트 육안 확인)",
   "criteria": [
-   "해상도·비율: 3장 모두 1248×1872 (2:3), RGB 불투명(alpha 없음), WebP q82 method 6, VP8 단일 청크(EXIF/XMP/ICC 0) — PASS",
-   "배경 일체형: 15개 전부 images --edit 국소 인페인팅으로 배경에 직접 삽입(투명 스티커 합성 0, alpha 100% 불투명) — PASS",
-   "자연스러운 위장: 15개 모두 장면 소품·색·그림자 톤에 맞춤(찻잔 받침 위 쇠숟가락, 잼병 사이 꿀단지, 꽃방석 위 황동 열쇠, 바게트 사이 시나몬, 문가 화분 옆 우유병, 벤치 위 쌍안경, 돗자리 돋보기, 클로버 밭 비눗방울 병, 방석 위 리코더, 풀밭 테니스 공, 찻상 회중시계, 그릇 사이 나침반, 테이블보 손거울, 천 위 향수병, 벤치 천 만화경) — PASS",
-   "확대 시 형태 명확: 5~10배 확대 QA 크롭 15장 + 라벨 초확대 시트로 확인(찻숟가락·열쇠 이빨·시나몬 말린 끝·리코더 구멍·시계 눈금/바늘·나침반 바늘·향수병 마개·만화경 유리 끝 등 또렷) — PASS",
-   "타깃 크기: 폭 16~46px·높이 16~54px(1248 기준). 일부가 요청보다 작게 렌더링됨(decision.targetSizing 참고) — 조건부 PASS(육안 검수 후 조정 가능)",
-   "중복/혼동 개체 0: 타깃 15종은 모두 장면 내 기존 소품과 다른 종류(꿀단지≠잼병, 시나몬≠바게트, 리코더≠기타, 회중시계≠찻잔, 손거울≠타원 액자·접시, 향수병≠잼병, 만화경≠리본) — PASS",
-   "링 비겹침: 장면별 최소 중심거리 239~279px > 링 반지름 합 62~70px (3.4~4.5배) — PASS",
-   "글자·간판·로고·워터마크·저작권 캐릭터·개인정보·내부 비서 이름 0건: 원본(73ea7858) 검수 PASS 유지 + 신규 삽입 라벨 4곳(꿀단지 벌집 무늬·비눗방울 병 거품 원·회중시계 눈금점·향수병 장미 그림) 초확대 확인, 문자 0 — PASS",
-   "원본 톤·해상도 유지: 원본 대비 평균절대차 1.3~1.6/255, 평균 밝기 166.0/182.4/165.6 → 166.0/182.4/165.6, 채도 23.0/19.5/19.6 → 동일 — PASS"
+   "해상도·규격: 장면 3장 1248×1872 RGB 불투명 WebP q82 method 6, VP8 단일 청크 — PASS",
+   "타깃 크기: 15종 최대변 42~56px (찻숟가락 50×18 / 꿀단지 37×54 / 열쇠 44×30 / 시나몬 25×44 / 우유병 23×52 / 쌍안경 54×23 / 돋보기 50×36 / 비눗방울 56×32 / 리코더 39×50 유지 / 테니스공 42×42 / 회중시계 50×35 / 나침반 34×43 / 손거울 42×40 / 향수병 21×54 / 만화경 46×35) — PASS (v2 12~46px급 → 40~65px 목표 충족)",
+   "링 비겹침: 장면별 최소 중심거리 01 267.4px(링합 70) / 02 231.2px(82) / 03 277.8px(74) — 2.8~3.8배 여유 — PASS",
+   "누끼 스프라이트: 15종 256×256 RGBA WebP, 투명 배경(VP8X+ALPH+VP8), 장변 212px 중앙 배치, 장면 타깃과 동일 디자인·방향·색감 — PASS",
+   "글자·숫자·로고·워터마크 0건: 꿀단지 벌집 엠블럼, 비눗방울 거품 원, 향수병 장미 엠블럼, 회중시계·나침반 눈금 점만(문자 없음) 초확대 확인 — PASS",
+   "배경 잔여물·잘림 0건: erase 영역 배경 복원 상태와 합성 타깃 접지(그림자·가림) 5× 확대 육안 확인 — PASS",
+   "v2→v3 차이: 타깃 주변 크롭 내부만 변경, 그 밖 배경 픽셀 v2와 동일 — PASS"
   ],
   "targetPairs": {
+   "nukki-bright-01": {
+    "minCenterDistancePx": {
+     "pair": "bright1-4 ↔ bright1-5",
+     "distancePx": 267.5,
+     "ringSumPx": 70,
+     "ratio": 3.82
+    },
+    "allPairsClear": true,
+    "allPairs": [
+     {
+      "pair": "bright1-4 ↔ bright1-5",
+      "distancePx": 267.5,
+      "ringSumPx": 70
+     },
+     {
+      "pair": "bright1-2 ↔ bright1-5",
+      "distancePx": 319.1,
+      "ringSumPx": 76
+     },
+     {
+      "pair": "bright1-1 ↔ bright1-3",
+      "distancePx": 324.9,
+      "ringSumPx": 74
+     },
+     {
+      "pair": "bright1-2 ↔ bright1-4",
+      "distancePx": 417.1,
+      "ringSumPx": 74
+     },
+     {
+      "pair": "bright1-1 ↔ bright1-5",
+      "distancePx": 545.8,
+      "ringSumPx": 74
+     },
+     {
+      "pair": "bright1-1 ↔ bright1-4",
+      "distancePx": 746.9,
+      "ringSumPx": 72
+     },
+     {
+      "pair": "bright1-1 ↔ bright1-2",
+      "distancePx": 815.6,
+      "ringSumPx": 78
+     },
+     {
+      "pair": "bright1-3 ↔ bright1-5",
+      "distancePx": 863.9,
+      "ringSumPx": 72
+     },
+     {
+      "pair": "bright1-3 ↔ bright1-4",
+      "distancePx": 1039.5,
+      "ringSumPx": 70
+     },
+     {
+      "pair": "bright1-2 ↔ bright1-3",
+      "distancePx": 1140.4,
+      "ringSumPx": 76
+     }
+    ]
+   },
+   "nukki-bright-02": {
+    "minCenterDistancePx": {
+     "pair": "bright2-3 ↔ bright2-5",
+     "distancePx": 231.2,
+     "ringSumPx": 82,
+     "ratio": 2.82
+    },
+    "allPairsClear": true,
+    "allPairs": [
+     {
+      "pair": "bright2-3 ↔ bright2-5",
+      "distancePx": 231.2,
+      "ringSumPx": 82
+     },
+     {
+      "pair": "bright2-1 ↔ bright2-5",
+      "distancePx": 378.2,
+      "ringSumPx": 80
+     },
+     {
+      "pair": "bright2-2 ↔ bright2-5",
+      "distancePx": 494.2,
+      "ringSumPx": 82
+     },
+     {
+      "pair": "bright2-3 ↔ bright2-4",
+      "distancePx": 504.8,
+      "ringSumPx": 86
+     },
+     {
+      "pair": "bright2-2 ↔ bright2-4",
+      "distancePx": 527.4,
+      "ringSumPx": 86
+     },
+     {
+      "pair": "bright2-1 ↔ bright2-3",
+      "distancePx": 595.2,
+      "ringSumPx": 82
+     },
+     {
+      "pair": "bright2-2 ↔ bright2-3",
+      "distancePx": 596.7,
+      "ringSumPx": 84
+     },
+     {
+      "pair": "bright2-4 ↔ bright2-5",
+      "distancePx": 622.0,
+      "ringSumPx": 84
+     },
+     {
+      "pair": "bright2-1 ↔ bright2-2",
+      "distancePx": 676.4,
+      "ringSumPx": 82
+     },
+     {
+      "pair": "bright2-1 ↔ bright2-4",
+      "distancePx": 979.3,
+      "ringSumPx": 84
+     }
+    ]
+   },
+   "nukki-bright-03": {
+    "minCenterDistancePx": {
+     "pair": "bright3-2 ↔ bright3-3",
+     "distancePx": 277.8,
+     "ringSumPx": 74,
+     "ratio": 3.75
+    },
+    "allPairsClear": true,
+    "allPairs": [
+     {
+      "pair": "bright3-2 ↔ bright3-3",
+      "distancePx": 277.8,
+      "ringSumPx": 74
+     },
+     {
+      "pair": "bright3-1 ↔ bright3-5",
+      "distancePx": 330.2,
+      "ringSumPx": 78
+     },
+     {
+      "pair": "bright3-3 ↔ bright3-4",
+      "distancePx": 396.5,
+      "ringSumPx": 76
+     },
+     {
+      "pair": "bright3-1 ↔ bright3-4",
+      "distancePx": 558.3,
+      "ringSumPx": 78
+     },
+     {
+      "pair": "bright3-1 ↔ bright3-3",
+      "distancePx": 566.3,
+      "ringSumPx": 78
+     },
+     {
+      "pair": "bright3-2 ↔ bright3-4",
+      "distancePx": 672.8,
+      "ringSumPx": 74
+     },
+     {
+      "pair": "bright3-1 ↔ bright3-2",
+      "distancePx": 687.7,
+      "ringSumPx": 76
+     },
+     {
+      "pair": "bright3-4 ↔ bright3-5",
+      "distancePx": 850.6,
+      "ringSumPx": 76
+     },
+     {
+      "pair": "bright3-3 ↔ bright3-5",
+      "distancePx": 895.2,
+      "ringSumPx": 76
+     },
+     {
+      "pair": "bright3-2 ↔ bright3-5",
+      "distancePx": 988.5,
+      "ringSumPx": 74
+     }
+    ]
+   }
+  },
+  "ringPxNote": "ringPx 는 사물 크기에 맞춘 클릭 반경(r=ringPx/1248). 게임은 여기에 +0.02(약 25px) 여유를 더하고 최소 0.055(약 69px)를 보장.",
+  "evidence": {
+   "reviewSheet": "assets/2026-12-29/nukki-bright-20261229/review_nukki_bright_v3_sprites.jpg",
+   "reviewSheetLocal": "downloads/review_nukki_bright_v3_sprites.jpg · tmpwork/nukki-bright-sprites-20261229/work/out/review_nukki_bright_v3_sprites.jpg",
+   "qaDir": "tmpwork/nukki-bright-sprites-20261229/work/qa/ (superzoom_v3_scene1~3.jpg, v3_targets_scene1~3.jpg, sprites_cut_sheet.png, overview_before_after.jpg)",
+   "workDir": "tmpwork/nukki-bright-sprites-20261229/work/ (edit/scene*_v3.png, sprites/raw·cut, out/nukki-bright-*-v3.webp, out/nukki-bright-0*_t*.webp)"
+  },
+  "visualCheck": "read_file로 v3 검수 시트(1868×2040)와 5× 슈퍼줌 3장·타깃 크롭 3장·스프라이트 체커 시트·전후 오버뷰를 직접 육안 확인: 잘림 0, 배경 잔여물 0, 글자/로고 0, 링 겹침 0, 누끼 스프라이트 흰 테두리·구멍 처리 정상.",
+  "v2": {
+   "criteria": [
+    "해상도·비율: 3장 모두 1248×1872 (2:3), RGB 불투명(alpha 없음), WebP q82 method 6, VP8 단일 청크(EXIF/XMP/ICC 0) — PASS",
+    "배경 일체형: 15개 전부 images --edit 국소 인페인팅으로 배경에 직접 삽입(투명 스티커 합성 0, alpha 100% 불투명) — PASS",
+    "자연스러운 위장: 15개 모두 장면 소품·색·그림자 톤에 맞춤(찻잔 받침 위 쇠숟가락, 잼병 사이 꿀단지, 꽃방석 위 황동 열쇠, 바게트 사이 시나몬, 문가 화분 옆 우유병, 벤치 위 쌍안경, 돗자리 돋보기, 클로버 밭 비눗방울 병, 방석 위 리코더, 풀밭 테니스 공, 찻상 회중시계, 그릇 사이 나침반, 테이블보 손거울, 천 위 향수병, 벤치 천 만화경) — PASS",
+    "확대 시 형태 명확: 5~10배 확대 QA 크롭 15장 + 라벨 초확대 시트로 확인(찻숟가락·열쇠 이빨·시나몬 말린 끝·리코더 구멍·시계 눈금/바늘·나침반 바늘·향수병 마개·만화경 유리 끝 등 또렷) — PASS",
+    "타깃 크기: 폭 16~46px·높이 16~54px(1248 기준). 일부가 요청보다 작게 렌더링됨(decision.targetSizing 참고) — 조건부 PASS(육안 검수 후 조정 가능)",
+    "중복/혼동 개체 0: 타깃 15종은 모두 장면 내 기존 소품과 다른 종류(꿀단지≠잼병, 시나몬≠바게트, 리코더≠기타, 회중시계≠찻잔, 손거울≠타원 액자·접시, 향수병≠잼병, 만화경≠리본) — PASS",
+    "링 비겹침: 장면별 최소 중심거리 239~279px > 링 반지름 합 62~70px (3.4~4.5배) — PASS",
+    "글자·간판·로고·워터마크·저작권 캐릭터·개인정보·내부 비서 이름 0건: 원본(73ea7858) 검수 PASS 유지 + 신규 삽입 라벨 4곳(꿀단지 벌집 무늬·비눗방울 병 거품 원·회중시계 눈금점·향수병 장미 그림) 초확대 확인, 문자 0 — PASS",
+    "원본 톤·해상도 유지: 원본 대비 평균절대차 1.3~1.6/255, 평균 밝기 166.0/182.4/165.6 → 166.0/182.4/165.6, 채도 23.0/19.5/19.6 → 동일 — PASS"
+   ],
+   "sizesApprox": {
+    "bright1-1": "약 40×16px (1248 기준)",
+    "bright1-2": "약 28×42px (꿀 주걱 포함 세로 44px)",
+    "bright1-3": "약 37×19px",
+    "bright1-4": "약 25×30px",
+    "bright1-5": "약 16×28px",
+    "bright2-1": "약 46×22px",
+    "bright2-2": "약 42×33px",
+    "bright2-3": "약 26×18px (막대 포함 50×22px)",
+    "bright2-4": "약 44×54px",
+    "bright2-5": "약 32×26px (지름 약 30px)",
+    "bright3-1": "약 20×18px (사슬 포함 32×22px)",
+    "bright3-2": "약 18×20px (지름 약 17px)",
+    "bright3-3": "약 24×27px",
+    "bright3-4": "약 20×40px (마개 포함)",
+    "bright3-5": "약 34×22px"
+   },
+   "evidence": {
+    "overviewWithRings": "assets/2026-12-28/nukki-bright-20261228/review_bright_targets_3scenes.jpg",
+    "overviewLocal": "downloads/review_bright_targets_3scenes.jpg · tmpwork/bright-targets-20261228/work/out/review_bright_targets_3scenes.jpg",
+    "qaCropsDir": "tmpwork/bright-targets-20261228/work/qa/ (s*t*_zoom.jpg 15장 + superzoom_labels.jpg)",
+    "workspaceDir": "tmpwork/bright-targets-20261228/work/ (out/nukki-bright-0*-v2.{png,webp}, edit/*_cmp.jpg, targets_data.py, build_json.py, make_review_targets.py)"
+   },
+   "visualCheck": "read_file로 3장 원본·편집 후 크롭(cmp) 15건·확대 QA 15건·라벨 초확대 시트·검수 시트를 직접 육안 확인. 3장 전체/확대에서 편집 부위 외 배경 변형·이음새 없음 확인.",
+   "honestNotes": [
+    "타깃 15개 중 다수가 요청 크기보다 작게 렌더링됨(폭 16~28px: 우유병·나침반·회중시계·손거울·시나몬·비눗방울 병·꿀단지). 확대 시 형태는 명확하고 최소 클릭 반경 보장으로 플레이 가능하나, 사용자 육안 검수에서 \"너무 작다\" 피드백이 오면 해당 타깃만 재편집·확대 여지 있음.",
+    "일부 편집(비눗방울 병 주변 풀밭, 회중시계 주변 나무, 손거울 주변 테이블보, 꿀단지 주변 선반)은 크롭 내부의 배경 질감이 모델에 의해 미세하게 다시 그려짐(changed frac 8~31%). 크롭 밖은 무변경이며, 육안상 이음새·부자연스러움 없음.",
+    "트레이용 누끼 스프라이트(256×256 RGBA)는 브리프의 푸시 범위(이미지 3장+검수 시트+JSON)에 따라 생성·푸시하지 않음. spriteWebp=null, targetCropPx 로 후속 생성 가능.",
+    "검수 시트 하단 크롭에서 시나몬 스틱·황동 열쇠 등 작은 타깃은 112px 썸네일상 작게 보일 수 있으나, 확대 QA 크롭(qa/)에서는 형태가 또렷함."
+   ],
+   "ringPxNote": "ringPx 는 실제 사물 크기에 맞춘 클릭 반경(r=ringPx/1248). 게임은 여기에 +0.02(약 25px) 여유를 더하고 최소 0.055(약 69px)를 보장."
+  },
+  "targetPairsV2": {
    "nukki-bright-01": {
     "minCenterDistancePx": {
      "pair": "bright1-4 ↔ bright1-5",
@@ -1382,39 +2223,93 @@
     ]
    }
   },
-  "sizesApprox": {
-   "bright1-1": "약 40×16px (1248 기준)",
-   "bright1-2": "약 28×42px (꿀 주걱 포함 세로 44px)",
-   "bright1-3": "약 37×19px",
-   "bright1-4": "약 25×30px",
-   "bright1-5": "약 16×28px",
-   "bright2-1": "약 46×22px",
-   "bright2-2": "약 42×33px",
-   "bright2-3": "약 26×18px (막대 포함 50×22px)",
-   "bright2-4": "약 44×54px",
-   "bright2-5": "약 32×26px (지름 약 30px)",
-   "bright3-1": "약 20×18px (사슬 포함 32×22px)",
-   "bright3-2": "약 18×20px (지름 약 17px)",
-   "bright3-3": "약 24×27px",
-   "bright3-4": "약 20×40px (마개 포함)",
-   "bright3-5": "약 34×22px"
+  "sizesV3": {
+   "bright1-1": "약 50×18",
+   "bright1-2": "약 37×54 (주걱 포함)",
+   "bright1-3": "약 44×30",
+   "bright1-4": "약 25×44 (바구니 림에 아래 약 7px 가림)",
+   "bright1-5": "약 23×52",
+   "bright2-1": "약 54×23 (스트랩 포함)",
+   "bright2-2": "약 50×36",
+   "bright2-3": "약 56×32 (병+막대)",
+   "bright2-4": "약 39×50 (유지)",
+   "bright2-5": "약 42×42 (지름 42)",
+   "bright3-1": "약 50×35 (시계+사슬)",
+   "bright3-2": "약 34×43 (고리 포함)",
+   "bright3-3": "약 42×40",
+   "bright3-4": "약 21×54",
+   "bright3-5": "약 46×35"
   },
-  "ringPxNote": "ringPx 는 실제 사물 크기에 맞춘 클릭 반경(r=ringPx/1248). 게임은 여기에 +0.02(약 25px) 여유를 더하고 최소 0.055(약 69px)를 보장.",
-  "evidence": {
-   "overviewWithRings": "assets/2026-12-28/nukki-bright-20261228/review_bright_targets_3scenes.jpg",
-   "overviewLocal": "downloads/review_bright_targets_3scenes.jpg · tmpwork/bright-targets-20261228/work/out/review_bright_targets_3scenes.jpg",
-   "qaCropsDir": "tmpwork/bright-targets-20261228/work/qa/ (s*t*_zoom.jpg 15장 + superzoom_labels.jpg)",
-   "workspaceDir": "tmpwork/bright-targets-20261228/work/ (out/nukki-bright-0*-v2.{png,webp}, edit/*_cmp.jpg, targets_data.py, build_json.py, make_review_targets.py)"
+  "sprites": {
+   "bright1-1": "nukki/sprites/nukki-bright-01_t1.webp",
+   "bright1-2": "nukki/sprites/nukki-bright-01_t2.webp",
+   "bright1-3": "nukki/sprites/nukki-bright-01_t3.webp",
+   "bright1-4": "nukki/sprites/nukki-bright-01_t4.webp",
+   "bright1-5": "nukki/sprites/nukki-bright-01_t5.webp",
+   "bright2-1": "nukki/sprites/nukki-bright-02_t1.webp",
+   "bright2-2": "nukki/sprites/nukki-bright-02_t2.webp",
+   "bright2-3": "nukki/sprites/nukki-bright-02_t3.webp",
+   "bright2-4": "nukki/sprites/nukki-bright-02_t4.webp",
+   "bright2-5": "nukki/sprites/nukki-bright-02_t5.webp",
+   "bright3-1": "nukki/sprites/nukki-bright-03_t1.webp",
+   "bright3-2": "nukki/sprites/nukki-bright-03_t2.webp",
+   "bright3-3": "nukki/sprites/nukki-bright-03_t3.webp",
+   "bright3-4": "nukki/sprites/nukki-bright-03_t4.webp",
+   "bright3-5": "nukki/sprites/nukki-bright-03_t5.webp"
   },
-  "visualCheck": "read_file로 3장 원본·편집 후 크롭(cmp) 15건·확대 QA 15건·라벨 초확대 시트·검수 시트를 직접 육안 확인. 3장 전체/확대에서 편집 부위 외 배경 변형·이음새 없음 확인.",
   "honestNotes": [
-   "타깃 15개 중 다수가 요청 크기보다 작게 렌더링됨(폭 16~28px: 우유병·나침반·회중시계·손거울·시나몬·비눗방울 병·꿀단지). 확대 시 형태는 명확하고 최소 클릭 반경 보장으로 플레이 가능하나, 사용자 육안 검수에서 \"너무 작다\" 피드백이 오면 해당 타깃만 재편집·확대 여지 있음.",
-   "일부 편집(비눗방울 병 주변 풀밭, 회중시계 주변 나무, 손거울 주변 테이블보, 꿀단지 주변 선반)은 크롭 내부의 배경 질감이 모델에 의해 미세하게 다시 그려짐(changed frac 8~31%). 크롭 밖은 무변경이며, 육안상 이음새·부자연스러움 없음.",
-   "트레이용 누끼 스프라이트(256×256 RGBA)는 브리프의 푸시 범위(이미지 3장+검수 시트+JSON)에 따라 생성·푸시하지 않음. spriteWebp=null, targetCropPx 로 후속 생성 가능.",
-   "검수 시트 하단 크롭에서 시나몬 스틱·황동 열쇠 등 작은 타깃은 112px 썸네일상 작게 보일 수 있으나, 확대 QA 크롭(qa/)에서는 형태가 또렷함."
+   "v3 타깃은 v2의 AI 인페인팅 배경 일체형 대신 [배경 복원 인페인팅(erase) + 동일 디자인 누끼 스프라이트 합성(약한 그림자·미세 블러·톤다운)] 방식이다. 5× 확대에서 가장자리가 v2보다 약간 선명하다(1:1 육안에서는 자연스러움).",
+   "시나몬 스틱(bright1-4)은 항아리와 빵 사이 좁은 틈이라 확대 후 아래 약 7px이 바구니 림에 가려진다(의도된 가림).",
+   "나침반(bright3-2)은 그릇 사이 좁은 자리라 확대 시 위쪽 고리가 탄색 그릇 아랫선·오른쪽이 분홍 그릇 왼선과 살짝 겹쳐 보인다(앞에 놓인 느낌).",
+   "v2 이미지 파일은 삭제하지 않고 보존했다. data/manifest.json 은 무수정."
   ]
  },
  "contact": {
-  "note": "푸시 후 커밋 SHA·jsDelivr/raw HTTP 200·SHA-256 일치는 최종 보고에 별도 기재."
+  "note": "푸시 후 커밋 SHA·jsDelivr/raw HTTP 200·SHA-256 일치는 최종 보고에 별도 기재(JSON 본문에는 자기 해시 미기재)."
+ },
+ "revisedAt": "2026-12-29T04:43:33+09:00",
+ "revision": "v3-20261229 (target visibility enlargement + tray cutout sprites)",
+ "revisionNote": "지니 2026-12-28 검수 후속: ① 아담한 타깃(16~28px급) 시인성 확대 보정 → 15종 전부 최대변 42~56px급으로 확대 (1종 리코더는 기존 39×50 유지), ② 트레이용 256×256 RGBA 누끼 스프라이트 15종 신규 생성·연결(spritePending=false→해제). 기존 v2 이미지 파일은 삭제하지 않고 보존. data/manifest.json 미수정.",
+ "v3": {
+  "method": "1) v2 장면의 각 타깃을 타이트 크롭·확대해 흰 배경 누끼(raw)로 재드로잉 → 흰 배경 제거·트리밍 → 256×256 RGBA WebP(장변 212px, 중앙) 스프라이트 생성 2) images --edit로 장면에서 기존 타깃만 제거(배경 복원 인페인팅) 3) 동일 누끼를 목표 크기(최대변 42~56px)로 LANCZOS 축소·약한 회전(장면 방향 정합)·미세 블러(0.12~0.25px)·톤다운(0.95~0.98)·접지 그림자 합성 4) 일부(시나몬 스틱)는 바구니 림·빵에 아래가 가려지는 가림 마스크로 자연스럽게 끼움 5) 좌표·ringPx 재산출, 링 비겹침·확대 검수",
+  "enlarged": 14,
+  "kept": [
+   "bright2-4 나무 리코더 (39×50 → 유지, 40~65px 범위)"
+  ],
+  "spriteNaming": "기존 scene{num}_v2_t{k}.webp 규칙을 따라 씬 id 기반 sprites/nukki-bright-0{1,2,3}_t{1..5}.webp (v2→v3 1회 보정에 맞춰 접미사 없이 _t{k})",
+  "ringNonOverlap": {
+   "nukki-bright-01": {
+    "minPair": "bright1-4 ↔ bright1-5",
+    "minDistPx": 267.4,
+    "ringSumPx": 70,
+    "ratio": 3.82,
+    "allClear": true
+   },
+   "nukki-bright-02": {
+    "minPair": "bright2-3 ↔ bright2-5",
+    "minDistPx": 231.2,
+    "ringSumPx": 82,
+    "ratio": 2.82,
+    "allClear": true
+   },
+   "nukki-bright-03": {
+    "minPair": "bright3-2 ↔ bright3-3",
+    "minDistPx": 277.8,
+    "ringSumPx": 74,
+    "ratio": 3.75,
+    "allClear": true
+   }
+  },
+  "integrity": "장면 3장 모두 1248×1872 RGB 불투명 WebP q82 method 6, VP8 단일 청크(메타데이터 0). 편집 크롭 밖 픽셀은 v2와 동일(합성은 크롭 내부에서만)."
+ },
+ "v3Request": {
+  "from": "지니 검수 후속 (DP-20261228-17 후속, chris 님 지시)",
+  "background": "전체 톤·글자/로고 0건·링 비겹침 PASS, 단 ① 트레이용 256×256 누끼 스프라이트(spritePending true) 없음 ② 꿀단지·우유병·비눗방울·나침반·손거울 등 16~28px급 타깃이 아담해 시인성 확대 보정 필요",
+  "requirements": [
+   "아담한 타깃을 40~65px급으로 확대 보정(고난도·시인성 균형, 링 비겹침 유지), targetCropPx 등 좌표 JSON 갱신",
+   "3종×5타깃=15개 256×256 투명 누끼 스프라이트(기존 nukki 규격·네이밍 100% 일치)",
+   "보정 장면 3장+스프라이트 15종 1장 검수 시트 육안 검수(잘림·배경 잔여물·글자/로고·링 겹침)",
+   "data/manifest.json 미수정, modu-kr/dpick-assets main 푸시, CDN HTTP 200·SHA-256 검증"
+  ]
  }
 }
