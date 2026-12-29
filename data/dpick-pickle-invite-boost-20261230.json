@@ -1,0 +1,1226 @@
+{
+  "schema": "dpick-pickle-invite-boost/v1",
+  "kind": "pickle-invite-landing-boost",
+  "id": "DP-20261228-19",
+  "date": "2026-12-30",
+  "site": "https://dpick.net",
+  "batch": "pickle-invite-boost-20261230 (wnf8f434xm4n · fztwtr6bv69n landing copy ko·en)",
+  "generatedAtKst": "2026-12-30 04:20 KST",
+  "checkedAt": "2026-12-30",
+  "author": "디픽넷 편집팀",
+  "aiAssisted": true,
+  "status": "draft-for-dev (워커 렌더링 템플릿 반영용)",
+  "purpose": "피클 초대 랜딩 2곳(/pickle/wnf8f434xm4n, /pickle/fztwtr6bv69n)의 검색 노출 집중 보강용 한국어·영어 카피·비교표·FAQ 초안. 두 페이지는 서로 다른 검색 의도(여행·생활 다국어 도우미 vs 아침 브리핑·생활 루틴·일정·메일)로 차별화했고, 본문 카피는 겹치지 않는다.",
+  "codePlacementPolicy": {
+    "rule": "초대 코드 문자열은 버튼 <a href> 의 링크에만 심는다. 제목·메타·본문·FAQ·비교표·체크리스트·대체텍스트·JSON-LD 등 카피 필드에는 코드 문자열을 쓰지 않는다. 형제 페이지 안내는 사이트 경로(/pickle/<슬러그>) 링크로만 표기한다.",
+    "ctaElement": "<a class=\"pi-cta\" href=\"{{PAGE_CTA_HREF}}\" target=\"_blank\" rel=\"sponsored noopener noreferrer\">{{ctaLabel}}</a>",
+    "bodyCodeOccurrencesExpected": 0
+  },
+  "disclosurePolicy": {
+    "referral": "대가성(추천 보상) 안내를 히어로 하단·본문 하단·푸터에 표시한다. 링크로 가입 완료 시 초대한 사람과 가입한 사람 모두 전체 초기화 티켓을 받는다.",
+    "unofficial": "피클 공식 페이지가 아닌 디픽넷의 비공식 안내 페이지임을 밝힌다.",
+    "freeScam": "가입·초대는 무료이고 카드 등록이 필요 없으며, 돈·비밀번호·인증번호를 요구하면 사기라고 안내한다.",
+    "basis": "지원 언어·화면 표시·티켓 수량·요금은 앱 화면이 기준이며 정책에 따라 달라질 수 있음을 표시한다."
+  },
+  "liveBaseline": {
+    "checkedAtKst": "2026-12-30 04:05 KST",
+    "wnf8f434xm4n": {
+      "koTitle": "피클 초대 링크 — 한국 여행·생활 내 언어로 묻는 AI 도우미 피클 무료 시작 | 디픽넷",
+      "enTitle": "Pickle Invite — A Smart AI Helper for Travel and Life in Korea",
+      "liveFaqCount": 5,
+      "gap": "히어로·시작 3단계·FAQ 5문항만 있어 검색 의도별 본문 블록(훅·요약·활용 장면·비교표·체크리스트·FAQ 확장)이 없다."
+    },
+    "fztwtr6bv69n": {
+      "koTitle": "피클 초대 링크 — 매일 아침 브리핑·생활 루틴 AI 파트너 피클 무료 시작 | 디픽넷",
+      "enTitle": "Pickle Invite — AI Partner for Morning Briefings & Daily Routines",
+      "liveFaqCount": 5,
+      "gap": "동일하게 히어로·시작 3단계·FAQ 5문항만 있고, 아침 브리핑·예약 작업·일정·메일 활용 장면과 비교표가 없다."
+    },
+    "note": "두 라이브 페이지의 한국어 FAQ 1·3번, 영어 FAQ 일부가 서로 같은 문장이라 중복 카피가 있었다. 이 초안은 8문항씩 서로 다른 문장으로 다시 썼다."
+  },
+  "templateMapping": {
+    "existingFields": [
+      "meta.title",
+      "meta.description",
+      "meta.keywords",
+      "h1",
+      "hero.lead",
+      "hero.ctaLabel",
+      "howto.steps",
+      "faq[]",
+      "disclosures[]"
+    ],
+    "newBlocks": [
+      "hook (H1 바로 위 또는 히어로 첫 2줄)",
+      "summaryBox (히어로 아래 요약 박스)",
+      "sections[] (본문 블록: 활용 장면·언어/행동·대상·비교표·시작법·초대 팁·체크리스트)",
+      "compareTable (sections 안 id=compare)",
+      "checklist (sections 안 id=checklist)",
+      "finalCta"
+    ],
+    "jsonld": "기존 FAQPage(@graph)의 mainEntity를 각 언어 jsonldFaqPage.mainEntity(8문항)로 교체하고 dateModified를 2026-12-30으로 올린다. HowTo 스텝은 sections[howto].howto.steps와 동일하게 유지한다.",
+    "hreflang": "기존 10개 언어 hreflang·canonical·robots(index, follow, max-image-preview:large)는 그대로 둔다. 이 배치는 ko·en 카피만 제공한다.",
+    "ctaLink": "각 페이지의 기존 초대 링크 URL을 href에 그대로 유지한다. 이 JSON의 cta 필드에 페이지별 링크 URL이 들어 있다.",
+    "toneNotes": "모바일에서 2~3줄 길이의 짧은 문단, 쉬운 말투, 첫 2줄 훅, 비교표+체크리스트 3줄. 과장·단정 표현은 쓰지 않았다."
+  },
+  "pages": [
+    {
+      "slug": "wnf8f434xm4n",
+      "route": "/pickle/wnf8f434xm4n",
+      "enRoute": "/en/pickle/wnf8f434xm4n",
+      "canonicalKo": "https://dpick.net/pickle/wnf8f434xm4n",
+      "canonicalEn": "https://dpick.net/en/pickle/wnf8f434xm4n",
+      "primaryKeywordKo": "피클 초대 링크 · 한국 여행·생활 AI 도우미",
+      "primaryKeywordEn": "Pickle invite link · AI assistant for travel and daily life in Korea",
+      "cta": {
+        "href": "https://pickle.com/i/WNF8F434XM4N",
+        "target": "_blank",
+        "rel": "sponsored noopener noreferrer"
+      },
+      "ko": {
+        "locale": "ko-KR",
+        "theme": "한국 여행·생활 · 내 언어로 묻는 다국어 AI 도우미",
+        "meta": {
+          "title": "피클 초대 링크 — 한국 여행·생활, 내 언어로 부탁하는 AI 도우미 | 디픽넷",
+          "description": "피클(Pickle) 초대 링크로 한국 여행·생활 AI 도우미를 무료로 시작하세요. 내 언어로 묻고 예약 확인·배송 조회·일정 정리·한국어 안내문 확인까지 부탁할 수 있어요. 가입 방법과 FAQ, 2026-12-30 기준. (대가성 안내 포함)",
+          "keywords": "피클 초대 링크, 피클 초대장, 피클 가입 방법, 한국 여행 AI 도우미, 외국인 한국 생활 AI, 다국어 AI 비서, AI 비서 추천, 피클 초대코드, 무료 AI 비서",
+          "ogTitle": "피클 초대 링크 — 한국 여행·생활, 내 언어로 부탁하는 AI 도우미",
+          "ogDescription": "한국에서 말이 막힐 때 내 언어로 묻고 예약 확인·배송 조회·일정 정리까지 부탁하세요. 무료·카드 등록 없음. 2026-12-30 기준. (대가성 안내 포함)"
+        },
+        "h1": "피클 초대 링크 — 한국 여행·생활, 내 언어로 부탁하는 AI 도우미",
+        "hook": [
+          "한국에 와서 말이 막힐 때, 번역문만 보고 끝내지 마세요.",
+          "피클 초대 링크로 내 언어로 부탁하면 예약 확인부터 일정 정리까지 맡길 수 있어요."
+        ],
+        "hero": {
+          "eyebrow": "피클(Pickle) 초대장 · 한국 여행·생활",
+          "lead": "식당 예약이 됐는지, 택배가 어디쯤 왔는지, 안내문이 무슨 말인지 — 내 언어로 물어보세요. 피클이 연결한 서비스에서 확인하고 정리해 줍니다. 가입은 무료, 카드 등록도 필요 없어요.",
+          "ctaLabel": "피클 초대 링크로 무료 시작하기 →",
+          "chips": [
+            "내 언어로 묻기",
+            "예약·배송 확인",
+            "무료 · 카드 등록 없음"
+          ],
+          "disclosureStrip": "대가성 안내: 이 페이지의 피클 초대 링크로 가입을 마치면 초대한 사람과 가입한 사람 모두 전체 초기화 티켓을 받아요. 피클의 공식 페이지가 아닌 비공식 안내 페이지예요."
+        },
+        "summaryBox": {
+          "heading": "피클 초대 링크, 30초 요약",
+          "items": [
+            "무엇: 말로 부탁하면 전화·예약·배송 확인·일정 정리를 대신 챙기는 개인 AI 비서 피클",
+            "누구에게: 한국 여행 중이거나 한국에 막 정착해 한국어가 아직 서툰 분",
+            "어떻게: 앱을 먼저 설치하지 말고 초대 링크 → [시작하기] → 휴대폰 문자 인증",
+            "혜택: 가입을 마치면 가입한 사람과 링크 주인 모두에게 하루 사용량 초기화 티켓 1장(앱 화면 기준)",
+            "비용: 무료, 카드 등록 없음. 하루 사용량은 매일 새벽 4시(한국 시간)에 새로 채워져요",
+            "기준일: 2026-12-30 · 지원 언어·요금·티켓 수량은 앱 화면이 기준"
+          ]
+        },
+        "sections": [
+          {
+            "id": "travel-scenes",
+            "heading": "한국 여행·생활에서 피클에게 맡기는 일",
+            "intro": "아래 장면과 대화는 이해를 돕기 위한 예시예요. 실제 결과는 연결한 서비스와 상황에 따라 달라질 수 있어요.",
+            "paragraphs": [
+              "예약이 진짜 잡혔는지 궁금할 때. 전화로만 받는 식당·미용실·병원 예약을 피클에게 전화로 확인시켜 볼 수 있어요. 통화 내용은 실시간으로 확인할 수 있고, 끝나면 요약해 알려 줘요.",
+              "택배가 어디쯤 왔는지, 항공권 시간이 바뀌었는지. 배송 조회와 일정 확인을 한 번에 맡길 수 있어요. 주문·결제는 내가 확인한 다음에 진행돼요.",
+              "한국어 안내문이 길게 느껴질 때. 내 언어로 물어보면 무슨 내용인지 짚어 주고, 해야 할 일을 정리해 줘요.",
+              "하루 일정이 엉킬 때. 예약 시간과 이동 순서를 정리해서 알려 달라고 부탁해 보세요."
+            ],
+            "askExamples": [
+              "목요일 저녁 7시 2명, 근처 식당 예약되는지 전화해서 확인해 줘.",
+              "택배 어디까지 왔는지 확인해 줘. 이번 여행 항공권도 가격이 내려가면 알려 줘.",
+              "이 안내문 무슨 내용인지 내 언어로 설명해 주고, 뭘 해야 하는지 알려 줘."
+            ]
+          },
+          {
+            "id": "language-and-action",
+            "heading": "내 언어로 묻고, 실제 처리까지 맡기기",
+            "paragraphs": [
+              "피클은 말로 부탁하면 답만 글로 주는 데서 끝나지 않아요. 연결한 서비스에서 조회하고 정리하고, 전화·예약 같은 행동으로 옮겨요.",
+              "앱 언어 설정에서 내가 편한 언어를 고르고 말을 걸면 돼요. 지원하는 언어와 화면 표시는 앱 설정 화면이 기준이에요.",
+              "쓰는 서비스만 골라 연결해요. 네이버·카카오톡·지메일·구글 캘린더·정부24·쿠팡 같은 서비스를 연결할 수 있어요.",
+              "결제·예약처럼 되돌리기 어려운 일은 무엇을 얼마에 할지 먼저 보여 주고, 내가 동의한 범위 안에서만 진행해요."
+            ]
+          },
+          {
+            "id": "who",
+            "heading": "이런 분께 맞아요",
+            "bullets": [
+              "한국 여행을 앞두고 있거나 여행 중인 분",
+              "한국에 막 정착해 한국어가 아직 서툰 분",
+              "예약·배송 확인처럼 전화가 필요한 일을 미뤄 두는 분",
+              "일정과 할 일이 여러 앱에 흩어져 있는 분"
+            ]
+          },
+          {
+            "id": "compare",
+            "compareTable": {
+              "title": "일반 챗봇과 피클 AI 비서, 뭐가 다른가요?",
+              "intro": "같은 AI라도 하는 일이 달라요. 보통 쓰는 챗봇과 피클을 나란히 정리한 표예요.",
+              "columns": [
+                "상황",
+                "일반 챗봇",
+                "피클 AI 비서"
+              ],
+              "rows": [
+                [
+                  "물어보면",
+                  "대화창에 글로 답해 줘요",
+                  "말로 부탁한 일을 연결한 서비스에서 조회·정리까지 시도해요"
+                ],
+                [
+                  "예약·배송 확인",
+                  "방법을 알려 주고, 확인은 내가 직접 해요",
+                  "전화·배송 조회·예약 확인을 부탁할 수 있어요"
+                ],
+                [
+                  "한국어 안내문·메뉴",
+                  "번역문을 보여 줘요",
+                  "내 언어로 묻고, 해야 할 일까지 정리해 달라고 할 수 있어요"
+                ],
+                [
+                  "정해진 시간에 알림",
+                  "대화할 때만 답해요",
+                  "\"매일 아침 7시\"처럼 부탁하면 정해진 시간에 채팅으로 보내 줘요"
+                ],
+                [
+                  "결제·예약 같은 중요 일",
+                  "내가 직접 처리해요",
+                  "무엇을 얼마에 할지 먼저 보여 주고, 내가 동의한 범위에서만 진행해요"
+                ],
+                [
+                  "비용·한도",
+                  "서비스마다 달라요",
+                  "초대 링크로 가입은 무료·카드 등록 없음. 하루 사용량은 매일 새벽 4시(한국 시간)에 새로 채워져요"
+                ]
+              ],
+              "footnote": "피클이 모든 일을 똑같이 잘하는 건 아니에요. 결과는 연결한 앱·서비스 상황에 따라 달라질 수 있고, 중요한 일은 진행 상황을 확인하고 필요하면 직접 챙겨 주세요."
+            }
+          },
+          {
+            "id": "howto",
+            "howto": {
+              "heading": "시작 방법은 3단계",
+              "steps": [
+                "초대 링크를 열고 화면의 [시작하기]를 누릅니다.",
+                "휴대폰 번호를 넣고 같은 번호로 온 문자 인증번호를 입력합니다.",
+                "가입을 마치면 가입한 사람과 링크 주인 모두에게 전체 초기화 티켓이 들어옵니다(수량은 앱 화면 기준)."
+              ]
+            }
+          },
+          {
+            "id": "invite-tips",
+            "heading": "초대 링크, 이렇게 쓰면 돼요",
+            "bullets": [
+              "앱스토어에서 먼저 설치하지 말고 초대 링크부터 여세요.",
+              "초대 코드를 따로 적을 필요 없어요. 링크를 열고 [시작하기]를 누르면 가입이 시작돼요.",
+              "이 링크가 닫혔으면 다른 피클 초대 링크(/pickle/fztwtr6bv69n)를 보세요.",
+              "전체 초대 카드는 /pickle 에서 볼 수 있어요.",
+              "이미 피클을 쓰고 있다면 앱의 초대 화면 안내를 확인해 주세요."
+            ]
+          },
+          {
+            "id": "checklist",
+            "checklist": {
+              "heading": "가입 전 3가지만 확인하세요",
+              "items": [
+                "앱스토어에서 먼저 설치하지 않고, 초대 링크를 먼저 열었나요?",
+                "가입에 쓴 휴대폰 번호와 같은 번호로 문자 인증을 마쳤나요?",
+                "앱 언어 설정에서 내가 편한 언어를 골랐나요?"
+              ]
+            }
+          }
+        ],
+        "faq": [
+          {
+            "q": "피클 초대 링크로 가입하면 무엇을 받나요?",
+            "a": "가입을 마치면 초대한 사람과 가입한 사람 모두 하루 사용량 초기화 티켓을 받아요. 하루 사용량을 다 쓴 날 새벽까지 기다리지 않고 이어서 쓸 수 있는 티켓이에요. 수량과 조건은 앱 화면이 기준이에요."
+          },
+          {
+            "q": "한국어가 서툴러도 피클을 쓸 수 있나요?",
+            "a": "네. 앱 언어 설정에서 내가 편한 언어를 고르고 그 언어로 말을 걸면 돼요. 지원하는 언어와 화면 표시는 앱 설정 화면에서 확인해 주세요."
+          },
+          {
+            "q": "여행 중에는 어떤 부탁을 할 수 있나요?",
+            "a": "예약 확인, 배송 조회, 이동 일정 정리, 한국어 안내문 확인처럼 말로 부탁할 수 있는 일을 맡길 수 있어요. 실제 처리 결과는 연결한 서비스와 상황에 따라 달라질 수 있어요."
+          },
+          {
+            "q": "피클이 예약이나 결제를 마음대로 하나요?",
+            "a": "아니요. 결제·예약처럼 되돌리기 어려운 일은 무엇을 얼마에 할지 먼저 보여 주고, 내가 동의한 범위 안에서만 진행해요. 비밀번호와 카드 번호는 휴대폰에서 암호화해 보관하고 피클(AI)에게 전달하지 않아요."
+          },
+          {
+            "q": "피클은 무료인가요?",
+            "a": "네. 초대 링크로 가입하는 데 비용이나 카드 등록이 필요 없어요. 플랜과 하루 사용량은 앱 화면이 기준이에요."
+          },
+          {
+            "q": "초대 링크가 열리지 않거나 마감됐다고 나오면요?",
+            "a": "링크마다 남은 자리가 정해져 있어, 다 차면 링크가 닫혀요. 초대 코드를 따로 입력하는 칸은 없고, 열린 링크에서 [시작하기]를 누르면 가입이 시작돼요. 다른 피클 초대 링크(/pickle/fztwtr6bv69n)나 전체 초대 카드(/pickle)를 확인해 주세요."
+          },
+          {
+            "q": "이미 피클을 쓰고 있는데, 초대 혜택을 받을 수 있나요?",
+            "a": "초대는 가입 과정에서 연결돼요. 이미 쓰고 있는 계정이라면 앱의 초대 화면 안내를 확인해 주세요."
+          },
+          {
+            "q": "이 페이지는 공식 페이지인가요?",
+            "a": "아니요. 이 페이지는 디픽넷이 피클 초대를 안내하려고 만든 비공식 페이지예요. 이 링크로 가입을 마치면 링크 주인도 초기화 티켓을 받기 때문에 대가성 안내를 표시하고 있어요. 혜택과 조건은 피클 앱 안내가 기준이고 달라질 수 있어요."
+          }
+        ],
+        "finalCta": {
+          "heading": "여행 가방에 피클도 같이 챙기세요",
+          "text": "앱 설치는 그다음이에요. 초대 링크를 열고 [시작하기]만 누르면 준비 끝.",
+          "ctaLabel": "피클 초대 링크로 무료 시작하기 →",
+          "secondaryText": "전체 초대 카드 보기 → /pickle"
+        },
+        "disclosures": [
+          {
+            "label": "대가성 안내",
+            "text": "이 페이지에는 피클 초대 링크가 들어 있어요. 이 링크로 가입을 마치면 가입한 분과 링크 주인 모두 전체 초기화 티켓을 받고, 링크 주인도 같은 혜택을 받기 때문에 대가성 안내를 표시해요."
+          },
+          {
+            "label": "비공식 안내",
+            "text": "피클(Pickle) 공식 페이지가 아닌 디픽넷의 비공식 초대 안내 페이지예요. 지원 언어·혜택·조건은 앱 안내가 기준이에요."
+          },
+          {
+            "label": "무료 안내",
+            "text": "가입과 초대는 무료이며 카드 등록이 필요 없어요. 돈이나 비밀번호, 문자 인증번호를 요구하면 사기예요."
+          },
+          {
+            "label": "기준일",
+            "text": "2026-12-30 기준 · 지원 언어·화면 표시·티켓 수량·요금은 앱 화면이 기준이에요."
+          }
+        ],
+        "jsonldFaqPage": {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "@id": "https://dpick.net/pickle/wnf8f434xm4n#faq",
+          "inLanguage": "ko-KR",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "피클 초대 링크로 가입하면 무엇을 받나요?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "가입을 마치면 초대한 사람과 가입한 사람 모두 하루 사용량 초기화 티켓을 받아요. 하루 사용량을 다 쓴 날 새벽까지 기다리지 않고 이어서 쓸 수 있는 티켓이에요. 수량과 조건은 앱 화면이 기준이에요."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "한국어가 서툴러도 피클을 쓸 수 있나요?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "네. 앱 언어 설정에서 내가 편한 언어를 고르고 그 언어로 말을 걸면 돼요. 지원하는 언어와 화면 표시는 앱 설정 화면에서 확인해 주세요."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "여행 중에는 어떤 부탁을 할 수 있나요?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "예약 확인, 배송 조회, 이동 일정 정리, 한국어 안내문 확인처럼 말로 부탁할 수 있는 일을 맡길 수 있어요. 실제 처리 결과는 연결한 서비스와 상황에 따라 달라질 수 있어요."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "피클이 예약이나 결제를 마음대로 하나요?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "아니요. 결제·예약처럼 되돌리기 어려운 일은 무엇을 얼마에 할지 먼저 보여 주고, 내가 동의한 범위 안에서만 진행해요. 비밀번호와 카드 번호는 휴대폰에서 암호화해 보관하고 피클(AI)에게 전달하지 않아요."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "피클은 무료인가요?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "네. 초대 링크로 가입하는 데 비용이나 카드 등록이 필요 없어요. 플랜과 하루 사용량은 앱 화면이 기준이에요."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "초대 링크가 열리지 않거나 마감됐다고 나오면요?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "링크마다 남은 자리가 정해져 있어, 다 차면 링크가 닫혀요. 초대 코드를 따로 입력하는 칸은 없고, 열린 링크에서 [시작하기]를 누르면 가입이 시작돼요. 다른 피클 초대 링크(/pickle/fztwtr6bv69n)나 전체 초대 카드(/pickle)를 확인해 주세요."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "이미 피클을 쓰고 있는데, 초대 혜택을 받을 수 있나요?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "초대는 가입 과정에서 연결돼요. 이미 쓰고 있는 계정이라면 앱의 초대 화면 안내를 확인해 주세요."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "이 페이지는 공식 페이지인가요?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "아니요. 이 페이지는 디픽넷이 피클 초대를 안내하려고 만든 비공식 페이지예요. 이 링크로 가입을 마치면 링크 주인도 초기화 티켓을 받기 때문에 대가성 안내를 표시하고 있어요. 혜택과 조건은 피클 앱 안내가 기준이고 달라질 수 있어요."
+              }
+            }
+          ]
+        }
+      },
+      "en": {
+        "locale": "en-US",
+        "theme": "Travel & daily life in Korea · Ask in your own language",
+        "meta": {
+          "title": "Pickle Invite Link — An AI Assistant for Travel and Daily Life in Korea, in Your Language | DPick",
+          "description": "Pickle invite link: start a multilingual AI assistant for travel and daily life in Korea. Ask in your own language for booking checks, delivery lookups, itineraries and Korean notices. Free, no card required. (Referral disclosure)",
+          "keywords": "Pickle invite link, Pickle AI invite, Pickle AI personal assistant, Korea travel AI assistant, multilingual AI assistant, foreigner life in Korea AI, AI assistant for travelers",
+          "ogTitle": "Pickle Invite Link — An AI Assistant for Travel and Daily Life in Korea, in Your Language",
+          "ogDescription": "Ask in your own language and hand over booking checks, delivery lookups and trip planning. Free, no card required. Updated 2026-12-30. (Referral disclosure included)"
+        },
+        "h1": "Pickle Invite Link — An AI Assistant for Travel and Daily Life in Korea, in Your Language",
+        "hook": [
+          "Stuck on a Korean menu, a booking that may or may not be confirmed, or a parcel you keep checking?",
+          "Open the Pickle invite link, ask in your own language, and hand the errand over — from booking checks to your day’s plan."
+        ],
+        "hero": {
+          "eyebrow": "Pickle invite · Travel and daily life in Korea",
+          "lead": "Ask in the language you think in. Pickle checks connected services, sorts out what is going on, and tries to carry the errand through. Sign-up is free and no card is needed.",
+          "ctaLabel": "Start Pickle free with the invite link →",
+          "chips": [
+            "Ask in your language",
+            "Booking & delivery checks",
+            "Free · no card required"
+          ],
+          "disclosureStrip": "Referral disclosure: when you finish signing up through the Pickle invite link on this page, both the inviter and the new member receive a full reset ticket. This is an unofficial guide, not Pickle’s official page."
+        },
+        "summaryBox": {
+          "heading": "Pickle invite link at a glance",
+          "items": [
+            "What: Pickle, a personal AI assistant that takes phone calls, bookings, delivery checks and schedule clean-up off your plate",
+            "Who it is for: travelers in Korea and newcomers who are not yet comfortable in Korean",
+            "How: don’t install the app first — open the invite link, tap Start, verify your phone number",
+            "Benefit: both the new member and the link owner get 1 full reset ticket when sign-up is complete (amount shown in the app applies)",
+            "Cost: free, no card required. Daily usage refills every day at 4 a.m. KST",
+            "As of: 2026-12-30 · languages, pricing and ticket counts follow what the app shows"
+          ]
+        },
+        "sections": [
+          {
+            "id": "travel-scenes",
+            "heading": "What you can hand to Pickle while traveling or settling in",
+            "intro": "The scenes below are examples to help explain. Actual results depend on the connected services and situation.",
+            "paragraphs": [
+              "Booking still on for tonight? Pickle can call to confirm a restaurant, salon or clinic booking that only takes phone calls. You can follow the call live, and get a summary when it ends.",
+              "Where is the parcel, and did the flight time change? Hand over delivery lookups and schedule checks in one message. Orders and payments only go ahead after you confirm them.",
+              "Stuck on a long Korean notice? Ask in your own language and Pickle explains what it says and lists what you need to do.",
+              "Day falling apart? Ask Pickle to sort your booking times and travel order into a simple plan."
+            ],
+            "askExamples": [
+              "Call the restaurant and check whether 7 p.m. on Thursday works for two.",
+              "Check where my parcel is, and tell me if the flight price drops.",
+              "Explain this notice in my language and tell me what I need to do."
+            ]
+          },
+          {
+            "id": "language-and-action",
+            "heading": "Ask in your language, then let it act",
+            "paragraphs": [
+              "Pickle does not stop at typing an answer back. It looks things up in the services you connected, tidies them up, and takes action such as making a call or a booking.",
+              "Choose the language that feels easiest in the app’s Language settings, then talk to it in that language. Supported languages and labels are the ones your app shows.",
+              "Connect only the services you use, such as Naver, KakaoTalk, Gmail, Google Calendar, Government24 or Coupang.",
+              "For bookings and payments that are hard to undo, Pickle shows what it will do and how much it costs first, and only acts within what you approved."
+            ]
+          },
+          {
+            "id": "who",
+            "heading": "Who this fits",
+            "bullets": [
+              "You have a trip to Korea coming up or you are traveling right now",
+              "You just moved to Korea and Korean still feels slippery",
+              "You keep postponing calls like booking confirmations and delivery checks",
+              "Your schedule and to-dos are scattered across several apps"
+            ]
+          },
+          {
+            "id": "compare",
+            "compareTable": {
+              "title": "Pickle vs. a general chatbot",
+              "intro": "Both are called AI, but they do different jobs. Here is a side-by-side look.",
+              "columns": [
+                "Situation",
+                "General chatbot",
+                "Pickle AI assistant"
+              ],
+              "rows": [
+                [
+                  "You ask a question",
+                  "It answers in text in the chat window",
+                  "It looks things up in your connected services and tries to carry out the request"
+                ],
+                [
+                  "Booking or delivery check",
+                  "It tells you how, and you check yourself",
+                  "You can ask it to call, check a delivery, or confirm a booking"
+                ],
+                [
+                  "A Korean notice or menu",
+                  "It shows you a translation",
+                  "You ask in your language and can also ask it to list what to do"
+                ],
+                [
+                  "A reminder at a set time",
+                  "It only answers while you chat",
+                  "Ask for \"every morning at 7\" and it shows up in your chat at 7"
+                ],
+                [
+                  "Payments or bookings",
+                  "You handle them yourself",
+                  "It shows what and how much first, and acts only within what you approve"
+                ],
+                [
+                  "Cost and limits",
+                  "Varies by service",
+                  "Free sign-up via the invite link, no card required. Daily usage refills at 4 a.m. KST"
+                ]
+              ],
+              "footnote": "Pickle is not equally good at everything. Results can vary depending on the connected apps and services, so check in on important tasks and step in yourself when needed."
+            }
+          },
+          {
+            "id": "howto",
+            "howto": {
+              "heading": "How to start in 3 steps",
+              "steps": [
+                "Open the invite link and tap Start on the screen.",
+                "Enter your phone number and confirm the verification code sent to the same number.",
+                "When sign-up is complete, both the inviter and the new member receive a full reset ticket (the amount shown in the app applies)."
+              ]
+            }
+          },
+          {
+            "id": "invite-tips",
+            "heading": "Using the invite link",
+            "bullets": [
+              "Don’t install the app first — open the invite link before installing.",
+              "There is no code to type. Open the link and tap Start to begin sign-up.",
+              "If this one has closed, open the other Pickle invite link (/pickle/fztwtr6bv69n) or browse all invite cards (/pickle).",
+              "Already using Pickle? Check the invite screen inside the app for how it applies to existing accounts."
+            ]
+          },
+          {
+            "id": "checklist",
+            "checklist": {
+              "heading": "Three things to check before you sign up",
+              "items": [
+                "Did you open the invite link first, instead of installing from the app store first?",
+                "Did you verify with the same phone number you used to sign up?",
+                "Did you pick the language that feels easiest in the app’s Language settings?"
+              ]
+            }
+          }
+        ],
+        "faq": [
+          {
+            "q": "What do I get when I sign up through a Pickle invite link?",
+            "a": "When sign-up is complete, both the inviter and the new member receive a daily usage reset ticket. It lets you keep going on a day you have used up your limit, without waiting for the next refill. The amount and conditions follow what the app shows."
+          },
+          {
+            "q": "Can I use Pickle if my Korean is not fluent?",
+            "a": "Yes. Choose the language that feels comfortable in the app’s Language settings and talk to it in that language. Supported languages and on-screen labels are listed in the app’s settings."
+          },
+          {
+            "q": "What can I ask it to do while I am traveling?",
+            "a": "Things you can put into words, such as confirming a booking, checking a delivery, tidying your itinerary, or explaining a Korean notice. Actual results can vary depending on the connected service and the situation."
+          },
+          {
+            "q": "Does Pickle make bookings or payments on its own?",
+            "a": "No. For bookings and payments that are hard to undo, Pickle shows what it will do and how much it costs first, and proceeds only within what you approved. Passwords and card numbers are stored encrypted on your phone and are not passed to the Pickle AI."
+          },
+          {
+            "q": "Is Pickle free?",
+            "a": "Yes. Signing up through an invite link costs nothing and no card is required. Plans and daily usage follow what the app shows."
+          },
+          {
+            "q": "What if the invite link will not open or says it has closed?",
+            "a": "Each link has a limited number of seats and closes when they are full. There is no separate code field — open a working link and tap Start to begin sign-up. Try the other Pickle invite link (/pickle/fztwtr6bv69n) or see all invite cards (/pickle)."
+          },
+          {
+            "q": "I already use Pickle. Can I still get the invite benefit?",
+            "a": "Invites are linked during sign-up. If you already have an account, check the invite screen in the app for how it applies."
+          },
+          {
+            "q": "Is this an official page?",
+            "a": "No. This is an unofficial guide run by DPick to share an invite. If you complete sign-up through the link on this page, the link owner receives the same benefit (a reset ticket), so this page carries a referral disclosure. Benefits and conditions follow the app and may change."
+          }
+        ],
+        "finalCta": {
+          "heading": "Pack Pickle with your luggage",
+          "text": "App installation comes next. Open the invite link and tap Start — that is it.",
+          "ctaLabel": "Start Pickle free with the invite link →",
+          "secondaryText": "See all invite cards → /pickle"
+        },
+        "disclosures": [
+          {
+            "label": "Referral disclosure",
+            "text": "This page contains a Pickle invite link. When you complete sign-up through it, both the new member and the link owner receive a full reset ticket, so this page carries a referral disclosure."
+          },
+          {
+            "label": "Unofficial guide",
+            "text": "This is an unofficial invite guide run by DPick, not Pickle’s official page. Supported languages, benefits and conditions follow the app."
+          },
+          {
+            "label": "Free",
+            "text": "Signing up and inviting are free, and no card is required. Anyone asking for money, passwords or SMS codes is a scam."
+          },
+          {
+            "label": "As of",
+            "text": "As of 2026-12-30 (KST) · supported languages, on-screen labels, ticket counts and pricing follow what the app shows."
+          }
+        ],
+        "jsonldFaqPage": {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "@id": "https://dpick.net/en/pickle/wnf8f434xm4n#faq",
+          "inLanguage": "en-US",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "What do I get when I sign up through a Pickle invite link?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "When sign-up is complete, both the inviter and the new member receive a daily usage reset ticket. It lets you keep going on a day you have used up your limit, without waiting for the next refill. The amount and conditions follow what the app shows."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can I use Pickle if my Korean is not fluent?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Choose the language that feels comfortable in the app’s Language settings and talk to it in that language. Supported languages and on-screen labels are listed in the app’s settings."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What can I ask it to do while I am traveling?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Things you can put into words, such as confirming a booking, checking a delivery, tidying your itinerary, or explaining a Korean notice. Actual results can vary depending on the connected service and the situation."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Does Pickle make bookings or payments on its own?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No. For bookings and payments that are hard to undo, Pickle shows what it will do and how much it costs first, and proceeds only within what you approved. Passwords and card numbers are stored encrypted on your phone and are not passed to the Pickle AI."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Is Pickle free?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Signing up through an invite link costs nothing and no card is required. Plans and daily usage follow what the app shows."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What if the invite link will not open or says it has closed?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Each link has a limited number of seats and closes when they are full. There is no separate code field — open a working link and tap Start to begin sign-up. Try the other Pickle invite link (/pickle/fztwtr6bv69n) or see all invite cards (/pickle)."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "I already use Pickle. Can I still get the invite benefit?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Invites are linked during sign-up. If you already have an account, check the invite screen in the app for how it applies."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Is this an official page?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No. This is an unofficial guide run by DPick to share an invite. If you complete sign-up through the link on this page, the link owner receives the same benefit (a reset ticket), so this page carries a referral disclosure. Benefits and conditions follow the app and may change."
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "fztwtr6bv69n",
+      "route": "/pickle/fztwtr6bv69n",
+      "enRoute": "/en/pickle/fztwtr6bv69n",
+      "canonicalKo": "https://dpick.net/pickle/fztwtr6bv69n",
+      "canonicalEn": "https://dpick.net/en/pickle/fztwtr6bv69n",
+      "primaryKeywordKo": "피클 초대 링크 · 아침 브리핑·생활 루틴 AI 개인비서",
+      "primaryKeywordEn": "Pickle invite link · AI personal assistant for morning briefings, schedule and email",
+      "cta": {
+        "href": "https://pickle.com/i/FZTWTR6BV69N",
+        "target": "_blank",
+        "rel": "sponsored noopener noreferrer"
+      },
+      "ko": {
+        "locale": "ko-KR",
+        "theme": "아침 브리핑·생활 루틴 · 일정·메일을 정리하는 AI 개인비서",
+        "meta": {
+          "title": "피클 초대 링크 — 아침 브리핑·일정·메일 정리를 맡기는 AI 개인비서 | 디픽넷",
+          "description": "피클(Pickle) 초대 링크로 아침 브리핑과 생활 루틴을 맡기는 AI 개인비서를 무료로 시작하세요. 정해진 시간에 날씨·일정·환율 세 줄이 도착하고, 일정·메일 정리와 반복되는 잔일을 부탁할 수 있어요. 2026-12-30 기준. (대가성 안내 포함)",
+          "keywords": "피클 초대 링크, 피클 초대장, AI 개인비서 추천, 아침 브리핑 AI, 생활 루틴 AI, 일정 메일 자동화, AI 비서 추천, 피클 가입 방법, 무료 AI 비서",
+          "ogTitle": "피클 초대 링크 — 아침 브리핑·일정·메일 정리를 맡기는 AI 개인비서",
+          "ogDescription": "매일 정해진 시간에 날씨·일정·환율 세 줄이 채팅으로 도착해요. 일정·메일 정리와 반복되는 잔일도 맡기세요. 무료·카드 등록 없음. 2026-12-30 기준. (대가성 안내 포함)"
+        },
+        "h1": "피클 초대 링크 — 아침 브리핑·일정·메일 정리를 맡기는 AI 개인비서",
+        "hook": [
+          "매일 아침 눈을 뜨면, 날씨·일정·환율 세 줄이 먼저 와 있게 해 보세요.",
+          "피클 초대 링크 하나면 정해진 시간에 반복되는 일을 피클에게 맡길 수 있어요."
+        ],
+        "hero": {
+          "eyebrow": "피클(Pickle) 초대장 · 아침 브리핑·생활 루틴",
+          "lead": "채팅으로 \"매일 아침 7시에 오늘 날씨·일정·환율을 세 줄로 정리해 줘\"라고 한 번만 부탁해 보세요. 나머지는 피클이 시간 맞춰 챙깁니다. 무료로 시작하고 카드 등록도 필요 없어요.",
+          "ctaLabel": "피클 초대 링크로 루틴 파트너 시작하기 →",
+          "chips": [
+            "매일 아침 브리핑",
+            "정해진 시간에 알림",
+            "무료 · 카드 등록 없이"
+          ],
+          "disclosureStrip": "대가성 안내: 이 페이지의 초대 링크로 가입이 끝나면 링크 주인도 가입자와 같은 전체 초기화 티켓을 받아요. 디픽넷이 운영하는 비공식 안내 페이지예요."
+        },
+        "summaryBox": {
+          "heading": "피클 초대 링크 한눈에 정리",
+          "items": [
+            "무엇: 정해진 시간에 브리핑·알림을 보내고 일정·메일·잔일을 정리해 주는 AI 개인비서 피클",
+            "누구에게: 아침 루틴을 만들고 싶거나 반복되는 일을 자꾸 미루는 분",
+            "어떻게: 초대 링크 → [시작하기] → 휴대폰 문자 인증 (앱 설치 전에 링크부터)",
+            "혜택: 가입을 마치면 가입자와 링크 주인 모두에게 하루 사용량 초기화 티켓 1장이 들어와요(앱 화면 기준)",
+            "비용: 무료이고 카드 등록은 하지 않아요. 하루 사용량은 매일 새벽 4시(한국 시간)에 리셋돼요",
+            "기준일: 2026-12-30 · 언어 지원과 요금·티켓 수량은 앱 화면 기준"
+          ]
+        },
+        "sections": [
+          {
+            "id": "morning-briefing",
+            "heading": "아침 7시, 눈 뜨자마자 세 줄이 도착해요",
+            "paragraphs": [
+              "날씨와 우산 소식, 오늘 일정, 환율 세 줄. 어제 밤에 부탁해 두면 아침에 채팅으로 먼저 와 있어요.",
+              "문장은 내 생활에 맞게 바꿔도 돼요. \"매일 아침 8시에 오늘 마감인 것만 알려 줘\"처럼 부탁해 보세요.",
+              "예시일 뿐이고, 실제 결과는 연결한 서비스와 상황에 따라 달라질 수 있어요."
+            ],
+            "askExamples": [
+              "매일 아침 7시에 오늘 날씨·일정·환율을 세 줄로 정리해 줘.",
+              "매일 아침 8시에 오늘 마감인 것만 추려서 알려 줘. 우산도 챙길지 알려 줘.",
+              "이번 주에 마감인 것만 알려 줘. 내일 아침 8시에 날씨랑 우산도 챙겨 줘."
+            ]
+          },
+          {
+            "id": "routine-errands",
+            "heading": "반복되는 잔일은 정해진 시간에, 나머지는 피클에게",
+            "paragraphs": [
+              "메일과 일정이 흩어져 있을 때. 지메일·구글 캘린더를 연결하면 메일과 일정을 한곳에 모아 챙길 것만 정리해 주고, 맡길 만한 일을 먼저 제안해요.",
+              "예약·배송 확인 같은 전화가 필요할 때. 고객센터·식당·병원 예약 전화를 대신 걸어요. 통화는 실시간으로 지켜볼 수 있고, 끝나면 내용을 요약해 줘요.",
+              "주간 정리가 밀렸을 때. 사진과 메모를 표로 정리하거나, 영수증 금액 합계를 맞춰 달라고 부탁할 수 있어요.",
+              "예약이나 결제처럼 되돌리기 어려운 일은 할 일과 금액을 먼저 보여 주고, 내가 동의한 범위 안에서만 진행해요."
+            ]
+          },
+          {
+            "id": "who",
+            "heading": "이런 분께 특히 맞아요",
+            "bullets": [
+              "출근 전에 오늘 일정과 날씨를 한 번에 보고 싶은 직장인",
+              "아침 루틴을 만들고 싶은데 매일 흐지부지되는 분",
+              "메일·일정이 여러 앱에 흩어져 있는 분",
+              "전화·예약·정리 같은 잔일을 자꾸 미루는 분"
+            ]
+          },
+          {
+            "id": "compare",
+            "compareTable": {
+              "title": "챗봇과 피클 AI 비서, 맡기는 일이 어떻게 다른가요?",
+              "intro": "루틴과 잔일을 기준으로 보통 쓰는 챗봇과 피클을 비교했어요.",
+              "columns": [
+                "상황",
+                "일반 챗봇",
+                "피클 AI 비서"
+              ],
+              "rows": [
+                [
+                  "아침에 날씨·일정·환율 확인",
+                  "내가 물어볼 때만 답해요",
+                  "\"매일 아침 7시\"라고 부탁하면 그 시간에 채팅으로 와 있어요"
+                ],
+                [
+                  "메일·일정 정리",
+                  "대화창에 내용을 직접 붙여 넣어야 해요",
+                  "지메일·구글 캘린더를 연결하면 한곳에 모아 챙길 것만 정리하고 할 일을 먼저 제안해요"
+                ],
+                [
+                  "반복되는 잔일",
+                  "물어보면 방법을 알려 줘요",
+                  "대신 전화·예약·배송 확인 같은 일을 부탁할 수 있어요"
+                ],
+                [
+                  "정해 둔 시간에 알림",
+                  "대화할 때만 답해요",
+                  "예약 작업으로 정해 둔 시간에 결과가 채팅으로 도착해요"
+                ],
+                [
+                  "요금·한도",
+                  "서비스마다 달라요",
+                  "초대 링크로 시작하면 무료이고 카드 등록이 없어요. 하루 사용량은 매일 새벽 4시(한국 시간)에 채워지고, 초기화 티켓은 아껴 둘 수 있어요"
+                ],
+                [
+                  "연결과 권한",
+                  "보통 내가 직접 처리해요",
+                  "쓰는 서비스만 골라 연결하고 언제든 해제할 수 있어요. 결제·예약은 동의한 범위에서만 진행해요"
+                ]
+              ],
+              "footnote": "위 비교는 보통 쓰는 챗봇과 피클의 역할 차이를 정리한 예시예요. 피클의 결과는 연결한 서비스와 상황에 따라 달라질 수 있으니, 중요한 일은 직접 확인해 주세요."
+            }
+          },
+          {
+            "id": "howto",
+            "howto": {
+              "heading": "피클 시작은 이렇게 3단계",
+              "steps": [
+                "초대 링크를 열고 [시작하기]를 누릅니다.",
+                "가입에 쓸 휴대폰 번호를 넣고 같은 번호로 온 문자 인증번호를 입력합니다.",
+                "가입을 마치면 나와 링크 주인 모두에게 전체 초기화 티켓이 들어옵니다(수량은 앱 화면 기준)."
+              ]
+            }
+          },
+          {
+            "id": "invite-tips",
+            "heading": "초대 링크 사용 안내",
+            "bullets": [
+              "앱을 먼저 설치하지 말고 초대 링크부터 여세요.",
+              "초대 코드 입력 칸은 없어요. 링크를 연 뒤 [시작하기]만 누르면 가입이 시작돼요.",
+              "초대 링크는 남은 자리가 정해져 있을 수 있어요. 닫혔으면 다른 피클 초대 링크(/pickle/wnf8f434xm4n)를 보세요.",
+              "전체 초대 카드는 /pickle 에서 확인할 수 있어요.",
+              "이미 계정이 있다면 앱 안의 초대 화면에서 혜택 적용 방법을 확인해 주세요."
+            ]
+          },
+          {
+            "id": "checklist",
+            "checklist": {
+              "heading": "시작하기 전에 3가지만 확인하세요",
+              "items": [
+                "초대 링크를 열고 [시작하기]를 눌렀나요?",
+                "같은 번호로 문자 인증을 마쳐, 나와 링크 주인 모두에게 초기화 티켓 1장이 들어왔나요?",
+                "채팅으로 \"매일 아침 7시에 날씨·일정·환율 세 줄\"처럼 예약 작업을 하나 부탁해 봤나요?"
+              ]
+            }
+          }
+        ],
+        "faq": [
+          {
+            "q": "예약 작업(아침 브리핑)은 어떻게 쓰나요?",
+            "a": "채팅으로 \"매일 아침 7시에 오늘 날씨·일정·환율을 세 줄로 정리해 줘\"처럼 부탁하면, 정해진 시간에 결과가 채팅으로 도착해요. 사용량 한도는 매일 새벽 4시(한국 시간)에 새로 채워집니다(앱 화면 기준)."
+          },
+          {
+            "q": "일정·메일을 자동으로 정리할 수 있나요?",
+            "a": "지메일·구글 캘린더 같은 서비스를 연결하면 메일과 일정을 한곳에 모아 챙길 것만 정리해 주고, 맡길 만한 일을 먼저 제안해요. 연결한 계정과 서비스 상황에 따라 결과가 달라질 수 있어요."
+          },
+          {
+            "q": "피클에는 어떤 서비스를 연결할 수 있나요?",
+            "a": "네이버·카카오톡·지메일·구글 캘린더·정부24·쿠팡 등 쓰는 서비스만 골라 연결할 수 있어요. 연결한 앱은 언제든 해제할 수 있어요."
+          },
+          {
+            "q": "하루 사용량은 언제 새로 채워지나요? 초기화 티켓은 뭔가요?",
+            "a": "하루 사용량은 매일 새벽 4시(한국 시간)에 새로 채워져요. 전체 초기화 티켓은 한도를 다 쓴 날 새벽까지 기다리지 않고 하루 사용량을 처음 상태로 되돌려 주는 티켓이에요. 유효기간이 없어 급한 날 쓰려고 아껴 둘 수 있어요."
+          },
+          {
+            "q": "초대 링크로 가입하면 어떤 혜택이 있나요?",
+            "a": "가입하고 같은 번호로 문자 인증을 마치면, 가입한 사람과 링크 주인 모두에게 하루 사용량 초기화 티켓 1장이 들어와요. 지급 장수와 조건은 앱 초대 화면 안내가 기준이에요."
+          },
+          {
+            "q": "초대 링크가 안 열리면 어떻게 하나요?",
+            "a": "링크마다 남은 초대 자리가 정해져 있어, 자리가 다 차면 링크가 닫혀요. 초대 코드 입력 칸은 따로 없고, 열린 링크에서 [시작하기]를 누르면 가입이 시작돼요. 다른 피클 초대 링크(/pickle/wnf8f434xm4n)를 보거나 /pickle 에서 전체 초대 카드를 확인해 보세요."
+          },
+          {
+            "q": "피클 가입에 돈이 드나요?",
+            "a": "아니요. 초대 링크로 가입하고 초대하는 데 비용이나 카드 등록이 필요 없어요. 요금제와 사용량은 앱 화면에서 확인해 주세요."
+          },
+          {
+            "q": "이 페이지는 공식 사이트인가요?",
+            "a": "공식 페이지가 아니에요. 디픽넷이 운영하는 비공식 초대 안내 페이지이며, 이 페이지의 링크로 가입이 끝나면 링크 주인에게도 같은 초기화 티켓 혜택이 돌아가요. 그래서 대가성 안내를 붙이고 있고, 세부 조건은 피클 앱 화면 안내가 우선해요."
+          }
+        ],
+        "finalCta": {
+          "heading": "내일 아침, 세 줄짜리 브리핑으로 시작해 보세요",
+          "text": "채팅으로 한 번만 부탁하면 그다음 아침부터 피클이 먼저 인사해요.",
+          "ctaLabel": "피클 초대 링크로 아침 루틴 시작하기 →",
+          "secondaryText": "초대 카드 전체 보기 → /pickle"
+        },
+        "disclosures": [
+          {
+            "label": "대가성 안내",
+            "text": "이 페이지의 피클 초대 링크로 가입이 완료되면 링크 주인도 가입자와 같은 전체 초기화 티켓을 받아요. 이 점을 알리기 위해 대가성 안내를 표시하고 있어요."
+          },
+          {
+            "label": "비공식 안내",
+            "text": "디픽넷이 초대를 안내하기 위해 만든 비공식 페이지예요. 피클의 공식 안내는 앱과 공식 채널을 확인해 주세요."
+          },
+          {
+            "label": "무료 안내",
+            "text": "가입과 초대에 비용은 들지 않고 카드 등록도 하지 않아요. 돈·비밀번호·인증번호를 요구하면 응하지 마세요."
+          },
+          {
+            "label": "기준일",
+            "text": "기준일 2026-12-30 · 언어 지원, 화면 표시, 티켓 수량, 요금은 앱 화면에서 확인해 주세요."
+          }
+        ],
+        "jsonldFaqPage": {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "@id": "https://dpick.net/pickle/fztwtr6bv69n#faq",
+          "inLanguage": "ko-KR",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "예약 작업(아침 브리핑)은 어떻게 쓰나요?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "채팅으로 \"매일 아침 7시에 오늘 날씨·일정·환율을 세 줄로 정리해 줘\"처럼 부탁하면, 정해진 시간에 결과가 채팅으로 도착해요. 사용량 한도는 매일 새벽 4시(한국 시간)에 새로 채워집니다(앱 화면 기준)."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "일정·메일을 자동으로 정리할 수 있나요?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "지메일·구글 캘린더 같은 서비스를 연결하면 메일과 일정을 한곳에 모아 챙길 것만 정리해 주고, 맡길 만한 일을 먼저 제안해요. 연결한 계정과 서비스 상황에 따라 결과가 달라질 수 있어요."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "피클에는 어떤 서비스를 연결할 수 있나요?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "네이버·카카오톡·지메일·구글 캘린더·정부24·쿠팡 등 쓰는 서비스만 골라 연결할 수 있어요. 연결한 앱은 언제든 해제할 수 있어요."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "하루 사용량은 언제 새로 채워지나요? 초기화 티켓은 뭔가요?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "하루 사용량은 매일 새벽 4시(한국 시간)에 새로 채워져요. 전체 초기화 티켓은 한도를 다 쓴 날 새벽까지 기다리지 않고 하루 사용량을 처음 상태로 되돌려 주는 티켓이에요. 유효기간이 없어 급한 날 쓰려고 아껴 둘 수 있어요."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "초대 링크로 가입하면 어떤 혜택이 있나요?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "가입하고 같은 번호로 문자 인증을 마치면, 가입한 사람과 링크 주인 모두에게 하루 사용량 초기화 티켓 1장이 들어와요. 지급 장수와 조건은 앱 초대 화면 안내가 기준이에요."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "초대 링크가 안 열리면 어떻게 하나요?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "링크마다 남은 초대 자리가 정해져 있어, 자리가 다 차면 링크가 닫혀요. 초대 코드 입력 칸은 따로 없고, 열린 링크에서 [시작하기]를 누르면 가입이 시작돼요. 다른 피클 초대 링크(/pickle/wnf8f434xm4n)를 보거나 /pickle 에서 전체 초대 카드를 확인해 보세요."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "피클 가입에 돈이 드나요?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "아니요. 초대 링크로 가입하고 초대하는 데 비용이나 카드 등록이 필요 없어요. 요금제와 사용량은 앱 화면에서 확인해 주세요."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "이 페이지는 공식 사이트인가요?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "공식 페이지가 아니에요. 디픽넷이 운영하는 비공식 초대 안내 페이지이며, 이 페이지의 링크로 가입이 끝나면 링크 주인에게도 같은 초기화 티켓 혜택이 돌아가요. 그래서 대가성 안내를 붙이고 있고, 세부 조건은 피클 앱 화면 안내가 우선해요."
+              }
+            }
+          ]
+        }
+      },
+      "en": {
+        "locale": "en-US",
+        "theme": "Morning briefing & daily routine · AI personal assistant for schedule and email",
+        "meta": {
+          "title": "Pickle Invite Link — An AI Personal Assistant for Morning Briefings, Schedules & Email | DPick",
+          "description": "Pickle invite link: start an AI personal assistant that sends a 3-line morning briefing, tidies schedules and email, and takes repeat errands off your plate. Free, no card required. (Referral disclosure)",
+          "keywords": "Pickle invite link, Pickle AI invite, AI personal assistant invite, AI morning briefing, daily routine AI assistant, schedule and email automation, Pickle AI assistant, free AI assistant",
+          "ogTitle": "Pickle Invite Link — An AI Personal Assistant for Morning Briefings, Schedules and Email",
+          "ogDescription": "Wake up to three lines already waiting: weather, schedule and exchange rate. Free, no card required. Updated 2026-12-30. (Referral disclosure included)"
+        },
+        "h1": "Pickle Invite Link — An AI Personal Assistant for Morning Briefings, Schedules and Email",
+        "hook": [
+          "Imagine waking up to three lines already waiting: weather, your schedule, and today’s exchange rate.",
+          "With one Pickle invite link, the tasks that repeat every day can run on the time you set."
+        ],
+        "hero": {
+          "eyebrow": "Pickle invite · Morning briefing and daily routine",
+          "lead": "Type it once in chat: \"Every morning at 7, give me today’s weather, schedule and exchange rates in three lines.\" After that, Pickle keeps sending it on time. Sign-up is free and no card is required.",
+          "ctaLabel": "Start your routine partner with the invite link →",
+          "chips": [
+            "Daily morning briefing",
+            "Results at the time you set",
+            "Free · no card needed"
+          ],
+          "disclosureStrip": "Referral disclosure: when sign-up is completed through the link here, the link owner gets the same full reset ticket as the new member. DPick runs this unofficial guide; it is not Pickle’s official page."
+        },
+        "summaryBox": {
+          "heading": "Pickle invite link in short",
+          "items": [
+            "What: Pickle, an AI personal assistant that sends briefings and reminders on time and tidies your schedule, email and errands",
+            "Who it is for: people who want a morning routine, or keep putting off repeat errands",
+            "How: open the invite link → tap Start → verify your phone number (open the link before installing the app)",
+            "Benefit: once sign-up is done, you and the link owner each get 1 daily usage reset ticket (as shown in the app)",
+            "Cost: free and no card is needed. Usage resets each day at 4 a.m. KST",
+            "As of: 2026-12-30 · language support, pricing and ticket counts follow the app"
+          ]
+        },
+        "sections": [
+          {
+            "id": "morning-briefing",
+            "heading": "7 a.m. — three lines are already there when you open your eyes",
+            "paragraphs": [
+              "Weather and whether you need an umbrella, today’s schedule, and the exchange rate. Ask the night before, and it is waiting in your chat in the morning.",
+              "Put it in your own words: \"Every morning at 8, tell me only what is due today.\" Make it fit your routine.",
+              "These are examples; actual results depend on the connected services and situation."
+            ],
+            "askExamples": [
+              "Every morning at 7, give me today’s weather, schedule and exchange rates in three lines.",
+              "Every morning at 8, tell me only what is due today, and whether I need an umbrella.",
+              "Show me only what is due this week. Tomorrow at 8, include the weather and umbrella tip."
+            ]
+          },
+          {
+            "id": "routine-errands",
+            "heading": "Repeat errands run on your schedule — the rest goes to Pickle",
+            "paragraphs": [
+              "When email and calendar are scattered. Connect Gmail and Google Calendar and Pickle gathers them in one place, pulls out what needs attention, and suggests what you could hand off.",
+              "When a call is needed. Pickle can call customer service, a restaurant or a clinic for you. Follow the call live and get a summary when it ends.",
+              "When weekly clean-up piles up. Ask Pickle to turn photos and notes into a table, or add up receipt amounts.",
+              "For bookings and payments that are hard to undo, Pickle shows what it will do and how much it costs first, and acts only within what you approved."
+            ]
+          },
+          {
+            "id": "who",
+            "heading": "Who this is for",
+            "bullets": [
+              "Office workers who want today’s schedule and weather in one glance before leaving home",
+              "Anyone who wants a morning routine but keeps letting it slip",
+              "People whose email and calendar live in several apps",
+              "People who keep postponing calls, bookings and clean-up"
+            ]
+          },
+          {
+            "id": "compare",
+            "compareTable": {
+              "title": "How Pickle differs from a general chatbot",
+              "intro": "Comparing a typical chatbot with Pickle on routines and repeat errands.",
+              "columns": [
+                "Situation",
+                "General chatbot",
+                "Pickle AI assistant"
+              ],
+              "rows": [
+                [
+                  "Morning weather, schedule, exchange rate",
+                  "Answers only when you ask",
+                  "Tell it \"every morning at 7\" and the three lines show up in chat"
+                ],
+                [
+                  "Email and calendar clean-up",
+                  "You have to paste the details into the chat",
+                  "Connect Gmail and Google Calendar and it gathers them, lists what matters, and suggests tasks"
+                ],
+                [
+                  "Repeat errands",
+                  "Explains how you could do it",
+                  "You can ask it to call, book, or check a delivery for you"
+                ],
+                [
+                  "Routine reminders",
+                  "It answers only while you are chatting",
+                  "A scheduled action delivers the result to your chat when the time comes"
+                ],
+                [
+                  "Cost and daily limits",
+                  "Depends on the service",
+                  "Free to start through the invite link, and no card is needed. Daily usage resets at 4 a.m. KST, and reset tickets can be saved for a busy day"
+                ],
+                [
+                  "Connections and permissions",
+                  "Usually you handle it yourself",
+                  "Connect only the services you use and disconnect anytime. Bookings and payments stay within what you approved"
+                ]
+              ],
+              "footnote": "This comparison is a simple look at how the roles differ. Pickle’s results can vary depending on the connected services and situation, so double-check anything important yourself."
+            }
+          },
+          {
+            "id": "howto",
+            "howto": {
+              "heading": "Starting Pickle takes 3 steps",
+              "steps": [
+                "Open the invite link and tap Start.",
+                "Enter the phone number you will sign up with and the SMS code sent to that number.",
+                "When sign-up is complete, both you and the link owner receive a full reset ticket (the amount shown in the app applies)."
+              ]
+            }
+          },
+          {
+            "id": "invite-tips",
+            "heading": "How to use the invite link",
+            "bullets": [
+              "Open the invite link before installing the app.",
+              "There is no invite code field — just open the link and tap Start.",
+              "Seats are limited on every link. If this one has closed, open the other Pickle invite link (/pickle/wnf8f434xm4n) or browse all invite cards (/pickle).",
+              "Already have a Pickle account? Check the invite screen in the app to see how it applies."
+            ]
+          },
+          {
+            "id": "checklist",
+            "checklist": {
+              "heading": "Check these three before you start",
+              "items": [
+                "Did you open the invite link and tap Start?",
+                "Did you finish SMS verification with the same number, so both you and the link owner received 1 reset ticket?",
+                "Did you try a scheduled action in chat, like \"every morning at 7: weather, schedule and exchange rate in three lines\"?"
+              ]
+            }
+          }
+        ],
+        "faq": [
+          {
+            "q": "How do scheduled actions like the morning briefing work?",
+            "a": "Ask in chat, for example: \"Every morning at 7, give me today’s weather, schedule and exchange rates in three lines.\" The result arrives in your chat at the time you set. The daily usage limit refills at 4 a.m. Korea time (as shown in the app)."
+          },
+          {
+            "q": "Can Pickle tidy my schedule and email automatically?",
+            "a": "Connect services such as Gmail and Google Calendar and Pickle gathers your email and events in one place, pulls out what needs attention, and suggests what you could hand off. Results can vary depending on the connected account and service."
+          },
+          {
+            "q": "Which services can I connect to Pickle?",
+            "a": "Connect only the ones you use — Naver, KakaoTalk, Gmail, Google Calendar, Government24, Coupang and more. You can disconnect a service at any time."
+          },
+          {
+            "q": "When does daily usage refill, and what is a reset ticket?",
+            "a": "The daily usage limit resets at 4 a.m. Korea time. A full reset ticket restores your daily usage on a day you have already used it up, without waiting for the next reset. It has no expiry date, so you can save it for a busy day."
+          },
+          {
+            "q": "What benefit comes with signing up through an invite link?",
+            "a": "After you sign up and verify with the same phone number, both you and the link owner receive 1 daily usage reset ticket. The amount and conditions follow the invite screen in the app."
+          },
+          {
+            "q": "What if the invite link will not open?",
+            "a": "Every link has a set number of seats and closes once they are full. There is no separate code field — open a link that still works and tap Start. If this one has closed, open the other Pickle invite link (/pickle/wnf8f434xm4n) or browse all invite cards (/pickle)."
+          },
+          {
+            "q": "Does Pickle cost anything to join?",
+            "a": "No. There is no fee or card registration to sign up or to invite. Check the plans and usage in the app."
+          },
+          {
+            "q": "Is this Pickle’s official page?",
+            "a": "It is not an official page. This is an unofficial invite guide run by DPick, and if sign-up is completed through the link here, the link owner also receives the same reset ticket. That is why a referral disclosure is shown. Detailed terms follow what the Pickle app displays."
+          }
+        ],
+        "finalCta": {
+          "heading": "Start tomorrow morning with a three-line briefing",
+          "text": "Ask once in chat, and from the next morning Pickle says hello first.",
+          "ctaLabel": "Start your morning routine with the invite link →",
+          "secondaryText": "Browse all invite cards → /pickle"
+        },
+        "disclosures": [
+          {
+            "label": "Referral disclosure",
+            "text": "When sign-up is completed through the Pickle invite link on this page, the link owner gets the same full reset ticket as the new member. This disclosure is shown for that reason."
+          },
+          {
+            "label": "Unofficial guide",
+            "text": "DPick runs this page to share an invite; it is not an official Pickle page. For official details, check the Pickle app and official channels."
+          },
+          {
+            "label": "Free",
+            "text": "There is no cost to sign up or invite, and no card is entered. If anyone asks for money, a password or a verification code, do not respond."
+          },
+          {
+            "label": "As of",
+            "text": "As of 2026-12-30 (KST) · language support, on-screen labels, ticket counts and pricing are shown in the app."
+          }
+        ],
+        "jsonldFaqPage": {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "@id": "https://dpick.net/en/pickle/fztwtr6bv69n#faq",
+          "inLanguage": "en-US",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "How do scheduled actions like the morning briefing work?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Ask in chat, for example: \"Every morning at 7, give me today’s weather, schedule and exchange rates in three lines.\" The result arrives in your chat at the time you set. The daily usage limit refills at 4 a.m. Korea time (as shown in the app)."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can Pickle tidy my schedule and email automatically?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Connect services such as Gmail and Google Calendar and Pickle gathers your email and events in one place, pulls out what needs attention, and suggests what you could hand off. Results can vary depending on the connected account and service."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Which services can I connect to Pickle?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Connect only the ones you use — Naver, KakaoTalk, Gmail, Google Calendar, Government24, Coupang and more. You can disconnect a service at any time."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "When does daily usage refill, and what is a reset ticket?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "The daily usage limit resets at 4 a.m. Korea time. A full reset ticket restores your daily usage on a day you have already used it up, without waiting for the next reset. It has no expiry date, so you can save it for a busy day."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What benefit comes with signing up through an invite link?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "After you sign up and verify with the same phone number, both you and the link owner receive 1 daily usage reset ticket. The amount and conditions follow the invite screen in the app."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What if the invite link will not open?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Every link has a set number of seats and closes once they are full. There is no separate code field — open a link that still works and tap Start. If this one has closed, open the other Pickle invite link (/pickle/wnf8f434xm4n) or browse all invite cards (/pickle)."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Does Pickle cost anything to join?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No. There is no fee or card registration to sign up or to invite. Check the plans and usage in the app."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Is this Pickle’s official page?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "It is not an official page. This is an unofficial invite guide run by DPick, and if sign-up is completed through the link here, the link owner also receives the same reset ticket. That is why a referral disclosure is shown. Detailed terms follow what the Pickle app displays."
+              }
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
