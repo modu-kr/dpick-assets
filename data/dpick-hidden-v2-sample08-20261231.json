@@ -1,0 +1,446 @@
+{
+  "project": "디픽넷 놀이터 숨은그림찾기 8탄 리뉴얼 — 파스텔 톤 플랫-셀 일체형 샘플 ⑧ (따스한 동네 도예·공방 선반)",
+  "patchId": "dpick-hidden-v2-sample08-20261231",
+  "generatedAt": "2026-12-31T05:18:13+09:00",
+  "generatedBy": "DPick.net Editorial",
+  "staging": true,
+  "request": {
+    "brief": "숨은그림 찾기 8탄 파스텔 일체형 샘플 1장 + 하단 트레이용 1:1 크롭 아이콘 5장 제작·스테이징",
+    "principles": [
+      "화풍: 깔끔하고 눈 편한 파스텔 톤 플랫-셀 현대 일러스트. 미세 소품·파편·그레인 0건, 중간 밀도의 따스한 동네 도예·공방",
+      "구도: 가로 폭 좌우 끝까지 꽉 차게(16:9, 1344×756, 여백/테두리 0)",
+      "타깃 5개 통합: 밝은 누끼 스티커 금지 — 배경과 같은 색감·선 굵기·그림자(보호색·실루엣 동화)로 배경+아이템 일체형",
+      "1탄(한강 소풍)·2탄(북카페 창가)·3탄(동네 베이커리 키친)·4탄(베란다 온실 정원)·5탄(문구점·화방)·6탄(거실·취미방)·7탄(꽃집·플라워 샵)과 다른 완전히 새로운 테마: 따스한 동네 도예·공방 선반",
+      "8탄 필수: 최종 원본에서 5개 숨은 아이템 영역을 정사각형 1:1로 크롭한 256×256 WebP q85 아이콘 5장 분리"
+    ]
+  },
+  "basedOn": {
+    "repo": "modu-kr/dpick-assets",
+    "branch": "main",
+    "baseCommit": "7ed90192ea9577b42005fa1f3cb6747bb4fd8c4a (main head at build time, 2026-12-30T20:14Z)",
+    "reference": "1~7탄(2탄 54fa1fd8·3탄 c10af343·4탄 1025d6f0·5탄·6탄 f37bc3cf·7탄 7ed90192)과 다른 테마. data/manifest.json 과 라이브 게임 파일은 일절 수정하지 않음.",
+    "pipelineRefs": [
+      "assets/images/playground-samples/hidden-v2-sample08.webp",
+      "assets/images/playground-samples/hidden-v2-sample08-solution.webp",
+      "assets/images/playground-samples/hidden-v2-sample08-icon-1.webp",
+      "assets/images/playground-samples/hidden-v2-sample08-icon-2.webp",
+      "assets/images/playground-samples/hidden-v2-sample08-icon-3.webp",
+      "assets/images/playground-samples/hidden-v2-sample08-icon-4.webp",
+      "assets/images/playground-samples/hidden-v2-sample08-icon-5.webp"
+    ]
+  },
+  "scene": {
+    "id": "hidden-v2-sample08",
+    "title": "따스한 동네 도예·공방 선반",
+    "titleEn": "Cozy Neighborhood Pottery Studio Shelf",
+    "theme": "warm cozy neighborhood pottery and ceramics workshop interior — pastel flat-cel integrated edition",
+    "mode": "hidden-v2-sample",
+    "imageWebp": "playground-samples/hidden-v2-sample08.webp",
+    "imageRepoPath": "assets/images/playground-samples/hidden-v2-sample08.webp",
+    "solutionWebp": "playground-samples/hidden-v2-sample08-solution.webp",
+    "solutionRepoPath": "assets/images/playground-samples/hidden-v2-sample08-solution.webp",
+    "width": 1344,
+    "height": 756,
+    "aspect": "16:9",
+    "fullBleed": true,
+    "opaque": true,
+    "alpha": null,
+    "targetCount": 5,
+    "difficulty": "중상 (medium-hard)",
+    "imageSha256": "a9d0b54af542caa21f4f26f1695a140362e8189560ac7034022b2732abba787f",
+    "imageBytes": 86194,
+    "imageQuality": 85,
+    "iconSize": [
+      256,
+      256
+    ],
+    "iconQuality": 85,
+    "note": "RGB 100% 불투명(알파 없음), 파스텔 톤 플랫-셀 AI 일러스트, 16:9 풀블리드(좌우·상하 여백/테두리 0). 텍스트·간판·로고·워터마크·인물 없음. 숨은 아이템 5개는 배경과 같은 팔레트·같은 선 굵기·같은 그림자로 일체형 묘사.",
+    "styleCheck": {
+      "palette": "크림·소프트 버터 옐로·블러시 피치·세이지 그린·더스티 민트·소프트 라벤더·뮤트 테라코타·따뜻한 라이트 오크·허니 스트로 (파스텔)",
+      "line": "일정한 굵기의 따뜻한 브라운 외곽선, 플랫 셀 채색 + 1단계 부드러운 셰이딩",
+      "clutter": "미세 소품·파편·그레인/노이즈 0건. 창가·커튼·화분·스툴, 도예 작업대·물레·물그릇·점토 그릇, 앞치마 걸린 페그 레일·벽 선반, 3단 원목 선반·그릇·접시·유약 단지 중심의 중간 밀도",
+      "text": "글자·숫자·간판·로고·워터마크 0건 (앞치마·그릇·선반 모두 무문자)",
+      "edges": "상하좌우 4변 모두 그림이 끝까지 채움 — 실측 순백(>=248) 테두리 fraction 상/하/좌/우 모두 0.0"
+    }
+  },
+  "targets": [
+    {
+      "key": "sample08-1",
+      "num": 1,
+      "name": "물레 스펀지",
+      "nameEn": "Pottery Sponge",
+      "short": "물레 스펀지",
+      "shortEn": "Sponge",
+      "hint": "작업대 왼쪽 끝, 테라코타 점토 그릇 옆에 놓인 크림-허니빛 물레 스펀지. 라이트 오크 작업대와 비슷한 톤이라 잘 녹아 있어요.",
+      "hintEn": "A soft pale honey-cream pottery sponge with two tiny holes sitting on the left end of the light-oak workbench beside the terracotta clay bowl. Its pale cream-honey tone blends with the oak tabletop.",
+      "iconWebp": "assets/images/playground-samples/hidden-v2-sample08-icon-1.webp",
+      "iconRepoPath": "assets/images/playground-samples/hidden-v2-sample08-icon-1.webp",
+      "iconWidth": 256,
+      "iconHeight": 256,
+      "iconSha256": "239004f96570d0b7063c71facd0444feca76fbff8ec634821793eedfed9b83c5",
+      "iconBytes": 4892,
+      "x": 0.3858,
+      "y": 0.7308,
+      "ringPx": 60,
+      "r": 0.0446,
+      "xPercent": 38.58,
+      "yPercent": 73.08,
+      "rPercent": 4.46,
+      "bboxPx": [
+        475,
+        524,
+        562,
+        581
+      ],
+      "bboxNote": "스펀지 왼쪽 끝~오른쪽 끝, 꼭대기~아래 끝",
+      "sizePx": [
+        87,
+        57
+      ],
+      "sizePercent": {
+        "w": 6.47,
+        "h": 7.54
+      },
+      "cropBox": [
+        458,
+        492,
+        120,
+        120
+      ],
+      "cropBoxNote": "cropBox [x, y, w, h] — 1344x756 원본 픽셀 기준 1:1 정사각형 크롭(아이콘 256x256으로 확대 저장, 내용은 원본과 100% 동일)",
+      "cropCenterPx": [
+        518.5,
+        552.5
+      ],
+      "difficulty": "중상",
+      "note": "작업대 왼쪽 끝 테라코타 점토 그릇 옆에 놓인 크림-허니빛 물레 스펀지",
+      "noteEn": "Pale honey-cream pottery sponge with two tiny holes sitting on the left end of the light-oak workbench beside the terracotta clay bowl"
+    },
+    {
+      "key": "sample08-2",
+      "num": 2,
+      "name": "유약 붓",
+      "nameEn": "Glaze Brush",
+      "short": "유약 붓",
+      "shortEn": "Glaze Brush",
+      "hint": "작업대 가운데 물레과 물그릇 사이에 비스듬히 놓인 허니빛 자루의 유약 붓. 자루 색이 오크 작업대와 비슷해 잘 안 띄어요.",
+      "hintEn": "A flat glaze brush with a honey-wood handle and soft blush bristles lying flat diagonally on the workbench between the pottery wheel and the water basin. Its honey handle matches the oak tabletop.",
+      "iconWebp": "assets/images/playground-samples/hidden-v2-sample08-icon-2.webp",
+      "iconRepoPath": "assets/images/playground-samples/hidden-v2-sample08-icon-2.webp",
+      "iconWidth": 256,
+      "iconHeight": 256,
+      "iconSha256": "2cb46f534c174e15bc3b95d77046e28c7b79b45f4aa55ba0577dbea05c3c47e6",
+      "iconBytes": 7376,
+      "x": 0.5703,
+      "y": 0.7903,
+      "ringPx": 86,
+      "r": 0.064,
+      "xPercent": 57.03,
+      "yPercent": 79.03,
+      "rPercent": 6.4,
+      "bboxPx": [
+        695,
+        570,
+        838,
+        625
+      ],
+      "bboxNote": "자루 왼쪽 끝~빗솔 오른쪽 끝, 빗솔 꼭대기~자루 아래 끝",
+      "sizePx": [
+        143,
+        55
+      ],
+      "sizePercent": {
+        "w": 10.64,
+        "h": 7.28
+      },
+      "cropBox": [
+        682,
+        514,
+        168,
+        168
+      ],
+      "cropBoxNote": "cropBox [x, y, w, h] — 1344x756 원본 픽셀 기준 1:1 정사각형 크롭(아이콘 256x256으로 확대 저장, 내용은 원본과 100% 동일)",
+      "cropCenterPx": [
+        766.5,
+        597.5
+      ],
+      "difficulty": "중상",
+      "note": "작업대 위 물레와 물그릇 사이에 비스듬히 놓인 허니빛 자루의 유약 붓",
+      "noteEn": "Flat glaze brush with a honey-wood handle and soft blush bristles lying flat diagonally on the workbench between the pottery wheel and the water basin"
+    },
+    {
+      "key": "sample08-3",
+      "num": 3,
+      "name": "점토 덩어리",
+      "nameEn": "Clay Lump",
+      "short": "점토 덩어리",
+      "shortEn": "Clay Lump",
+      "hint": "오른쪽 원목 선반 맨 아래 칸, 세이지빛 그릇 옆에 놓인 테라코타빛 점토 덩어리. 창가 화분·바닥과 같은 따뜻한 색이라 동화돼요.",
+      "hintEn": "A muted terracotta round lump of raw clay sitting on the bottom shelf of the light-oak shelf unit next to the sage-green bowls. Its terracotta tone matches the terracotta pot and the warm floor.",
+      "iconWebp": "assets/images/playground-samples/hidden-v2-sample08-icon-3.webp",
+      "iconRepoPath": "assets/images/playground-samples/hidden-v2-sample08-icon-3.webp",
+      "iconWidth": 256,
+      "iconHeight": 256,
+      "iconSha256": "54d2b532080a6ff90a6785421f76e73cad55c6208fbe0ffad4a4a7e01225db9e",
+      "iconBytes": 4980,
+      "x": 0.8382,
+      "y": 0.7249,
+      "ringPx": 53,
+      "r": 0.0394,
+      "xPercent": 83.82,
+      "yPercent": 72.49,
+      "rPercent": 3.94,
+      "bboxPx": [
+        1092,
+        518,
+        1161,
+        578
+      ],
+      "bboxNote": "점토 덩어리 왼쪽 끝~오른쪽 끝, 꼭대기~아래 끝",
+      "sizePx": [
+        69,
+        60
+      ],
+      "sizePercent": {
+        "w": 5.13,
+        "h": 7.94
+      },
+      "cropBox": [
+        1074,
+        496,
+        104,
+        104
+      ],
+      "cropBoxNote": "cropBox [x, y, w, h] — 1344x756 원본 픽셀 기준 1:1 정사각형 크롭(아이콘 256x256으로 확대 저장, 내용은 원본과 100% 동일)",
+      "cropCenterPx": [
+        1126.5,
+        548.0
+      ],
+      "difficulty": "중상",
+      "note": "오른쪽 원목 선반 맨 아래 칸 세이지빛 그릇 옆에 놓인 테라코타빛 점토 덩어리",
+      "noteEn": "Muted terracotta round lump of raw clay sitting on the bottom shelf of the light-oak shelf unit next to the sage-green bowls"
+    },
+    {
+      "key": "sample08-4",
+      "num": 4,
+      "name": "머그컵",
+      "nameEn": "Ceramic Mug",
+      "short": "머그컵",
+      "shortEn": "Mug",
+      "hint": "오른쪽 원목 선반 가운데 칸, 크림색 접시 더미 옆에 놓인 크림색 머그컵. 크림 벽·접시와 같은 색계라 윤곽만으로 찾아야 해요.",
+      "hintEn": "A plain warm-cream ceramic mug with a rounded ear handle sitting front-facing on the middle shelf of the light-oak shelf unit next to the stack of cream plates. Its cream matches the wall and plates.",
+      "iconWebp": "assets/images/playground-samples/hidden-v2-sample08-icon-4.webp",
+      "iconRepoPath": "assets/images/playground-samples/hidden-v2-sample08-icon-4.webp",
+      "iconWidth": 256,
+      "iconHeight": 256,
+      "iconSha256": "60ac587741ceb848d5e83fafebb1557368535106343455a358bbc3a4cca350a7",
+      "iconBytes": 5162,
+      "x": 0.8389,
+      "y": 0.5212,
+      "ringPx": 54,
+      "r": 0.0402,
+      "xPercent": 83.89,
+      "yPercent": 52.12,
+      "rPercent": 4.02,
+      "bboxPx": [
+        1092,
+        364,
+        1163,
+        424
+      ],
+      "bboxNote": "머그컵 왼쪽 끝~손잡이 오른쪽 끝, 컵 입구 꼭대기~바닥까지",
+      "sizePx": [
+        71,
+        60
+      ],
+      "sizePercent": {
+        "w": 5.28,
+        "h": 7.94
+      },
+      "cropBox": [
+        1076,
+        342,
+        104,
+        104
+      ],
+      "cropBoxNote": "cropBox [x, y, w, h] — 1344x756 원본 픽셀 기준 1:1 정사각형 크롭(아이콘 256x256으로 확대 저장, 내용은 원본과 100% 동일)",
+      "cropCenterPx": [
+        1127.5,
+        394.0
+      ],
+      "difficulty": "상",
+      "note": "오른쪽 원목 선반 가운데 칸 크림색 접시 더미 옆에 놓인 크림색 머그컵",
+      "noteEn": "Plain warm-cream ceramic mug with a rounded ear handle sitting front-facing on the middle shelf of the light-oak shelf unit next to the stack of cream plates"
+    },
+    {
+      "key": "sample08-5",
+      "num": 5,
+      "name": "화병",
+      "nameEn": "Bud Vase",
+      "short": "화병",
+      "shortEn": "Bud Vase",
+      "hint": "오른쪽 원목 선반 맨 위 칸, 늘어지는 화분 옆에 놓인 세이지빛 화병. 잎·화분과 같은 초록 계열이라 잘 녹아 있어요. 마른 줄기 한 가닥이 꽂혀 있어요.",
+      "hintEn": "A small sage-green ceramic bud vase with one short dried stem standing on the top shelf of the light-oak shelf unit beside the trailing plant. Its sage green blends with the plant leaves.",
+      "iconWebp": "assets/images/playground-samples/hidden-v2-sample08-icon-5.webp",
+      "iconRepoPath": "assets/images/playground-samples/hidden-v2-sample08-icon-5.webp",
+      "iconWidth": 256,
+      "iconHeight": 256,
+      "iconSha256": "4e85e8ab67cbbe8451f74f3c979929b62620c1d51b7acfbf57896238a8b229f6",
+      "iconBytes": 4558,
+      "x": 0.8222,
+      "y": 0.2989,
+      "ringPx": 64,
+      "r": 0.0476,
+      "xPercent": 82.22,
+      "yPercent": 29.89,
+      "rPercent": 4.76,
+      "bboxPx": [
+        1079,
+        176,
+        1131,
+        276
+      ],
+      "bboxNote": "화병 몸통 왼쪽 끝~오른쪽 끝, 마른 줄기 꼭대기~화병 바닥까지",
+      "sizePx": [
+        52,
+        100
+      ],
+      "sizePercent": {
+        "w": 3.87,
+        "h": 13.23
+      },
+      "cropBox": [
+        1041,
+        162,
+        128,
+        128
+      ],
+      "cropBoxNote": "cropBox [x, y, w, h] — 1344x756 원본 픽셀 기준 1:1 정사각형 크롭(아이콘 256x256으로 확대 저장, 내용은 원본과 100% 동일)",
+      "cropCenterPx": [
+        1105.0,
+        226.0
+      ],
+      "difficulty": "중상",
+      "note": "오른쪽 원목 선반 맨 위 칸 늘어지는 화분 옆에 놓인 세이지빛 화병(마른 줄기 한 가닥)",
+      "noteEn": "Small sage-green ceramic bud vase with one short dried stem standing on the top shelf of the light-oak shelf unit beside the trailing plant"
+    }
+  ],
+  "coordinateConvention": {
+    "x": "x 중심 / 1344 (0~1)",
+    "y": "y 중심 / 756 (0~1)",
+    "r": "ringPx / 1344 (가로 폭 기준, 기존 nukki 패치와 동일 규칙)",
+    "xPercent": "x 중심 % of width",
+    "yPercent": "y 중심 % of height",
+    "rPercent": "r % of width (ringPx/1344×100)",
+    "ringPx": "클릭 판정 반경(px) — 타깃 bounding box 반대각선 절반의 약 1.1~1.2배. 게임 엔진의 +0.02 여유·최소 0.055 보정은 운영 배포 규칙에 따름",
+    "cropBox": "[x, y, w, h] 1344×756 원본 픽셀 기준 1:1 정사각 크롭 (아이콘 256×256)"
+  },
+  "apply": {
+    "level": "staging 샘플 전용 — 라이브 미반영",
+    "doNotTouch": [
+      "data/manifest.json 절대 수정 금지 (애드센스 승인 모드)",
+      "dpick.net 라이브 게임 파일·매니페스트 수정 금지",
+      "기존 hidden/nukki 씬 파일 수정 금지"
+    ],
+    "note": "검수 후 게임 엔진 배치·매니페스트 편성 시 이 JSON의 targets[]·아이콘 경로를 그대로 사용 가능. 아이콘은 원본에서 직접 크롭한 픽셀 동일본."
+  },
+  "files": [
+    {
+      "path": "assets/images/playground-samples/hidden-v2-sample08.webp",
+      "bytes": 86194,
+      "sha256": "a9d0b54af542caa21f4f26f1695a140362e8189560ac7034022b2732abba787f",
+      "width": 1344,
+      "height": 756,
+      "format": "WEBP",
+      "quality": 85,
+      "description": "최종 원본 일러스트 16:9 풀블리드 (1344×756 WebP q85, RGB 불투명, EXIF 0) — 배경 일체형 숨은 아이템 5개 포함"
+    },
+    {
+      "path": "assets/images/playground-samples/hidden-v2-sample08-solution.webp",
+      "bytes": 125396,
+      "sha256": "a1f51de29ba05513209a4f0308be885ecf156b6d1bb3b7542f6b268e370002c5",
+      "width": 1344,
+      "height": 756,
+      "format": "WEBP",
+      "quality": 88,
+      "description": "정답 위치 오버레이 검수용 (1344×756 WebP q88) — 5개 타깃에 ringPx 원 + 번호 배지 + 좌상단 범례"
+    },
+    {
+      "path": "assets/images/playground-samples/hidden-v2-sample08-icon-1.webp",
+      "bytes": 4892,
+      "sha256": "239004f96570d0b7063c71facd0444feca76fbff8ec634821793eedfed9b83c5",
+      "width": 256,
+      "height": 256,
+      "format": "WEBP",
+      "quality": 85,
+      "description": "하단 트레이용 1:1 크롭 아이콘 — 물레 스펀지 (Pottery Sponge); 원본 [458, 492, 120, 120] 크롭을 256×256으로 확대"
+    },
+    {
+      "path": "assets/images/playground-samples/hidden-v2-sample08-icon-2.webp",
+      "bytes": 7376,
+      "sha256": "2cb46f534c174e15bc3b95d77046e28c7b79b45f4aa55ba0577dbea05c3c47e6",
+      "width": 256,
+      "height": 256,
+      "format": "WEBP",
+      "quality": 85,
+      "description": "하단 트레이용 1:1 크롭 아이콘 — 유약 붓 (Glaze Brush); 원본 [682, 514, 168, 168] 크롭을 256×256으로 확대"
+    },
+    {
+      "path": "assets/images/playground-samples/hidden-v2-sample08-icon-3.webp",
+      "bytes": 4980,
+      "sha256": "54d2b532080a6ff90a6785421f76e73cad55c6208fbe0ffad4a4a7e01225db9e",
+      "width": 256,
+      "height": 256,
+      "format": "WEBP",
+      "quality": 85,
+      "description": "하단 트레이용 1:1 크롭 아이콘 — 점토 덩어리 (Clay Lump); 원본 [1074, 496, 104, 104] 크롭을 256×256으로 확대"
+    },
+    {
+      "path": "assets/images/playground-samples/hidden-v2-sample08-icon-4.webp",
+      "bytes": 5162,
+      "sha256": "60ac587741ceb848d5e83fafebb1557368535106343455a358bbc3a4cca350a7",
+      "width": 256,
+      "height": 256,
+      "format": "WEBP",
+      "quality": 85,
+      "description": "하단 트레이용 1:1 크롭 아이콘 — 머그컵 (Ceramic Mug); 원본 [1076, 342, 104, 104] 크롭을 256×256으로 확대"
+    },
+    {
+      "path": "assets/images/playground-samples/hidden-v2-sample08-icon-5.webp",
+      "bytes": 4558,
+      "sha256": "4e85e8ab67cbbe8451f74f3c979929b62620c1d51b7acfbf57896238a8b229f6",
+      "width": 256,
+      "height": 256,
+      "format": "WEBP",
+      "quality": 85,
+      "description": "하단 트레이용 1:1 크롭 아이콘 — 화병 (Bud Vase); 원본 [1041, 162, 128, 128] 크롭을 256×256으로 확대"
+    }
+  ],
+  "qc": {
+    "status": "PASS (자체 육안 검수 완료 — 최종 검수 대기)",
+    "method": "1) images CLI로 파스텔 플랫-셀 도예·공방 선반 16:9 초안(v1) 생성 2) read_file로 육안 확인 후 --edit 1회: 물레 스펀지를 더 부드럽고 채도 낮은 페일 허니-크림 톤으로 톤다운(나머지 구도·소품 완전 동일, diff>25 실측 3,271px 전량 스펀지 영역 477~559×526~577) 3) 확대 크롭·좌표 그리드로 5개 타깃 경계 실측 4) bounding box·ring·cropBox 오버레이로 덮임 검증 5) 원본 WebP q85 · 아이콘 5장 256×256 q85 · 정답 오버레이 WebP q88 저장",
+    "visualCheck": "read_file로 원본·5개 확대 크롭·1:1 아이콘 5장·정답 오버레이를 직접 확인: 5개 모두 실루엣·윤곽 명확, 배경 일체형(누끼 스티커·흰 테두리·드롭섀도 0), 같은 팔레트·선 굵기, 글자/로고/워터마크 0, 4변 풀블리드, 타깃 간 중복/혼동 소품 없음(물레 스펀지·유약 붓·점토 덩어리·머그컵·화병 각 1개).",
+    "difficultyNotes": {
+      "sample08-1": "중상 — 87×57px, 페일 허니-크림 스펀지가 같은 계열의 라이트 오크 작업대 위에 놓여 경계 대비가 낮음",
+      "sample08-2": "중상 — 143×55px, 허니빛 자루·블러시 빗솔이 오크 작업대·물그릇 그림자와 같은 톤으로 동화",
+      "sample08-3": "중상 — 69×60px, 뮤트 테라코타 점토 덩어리가 창가 테라코타 화분·따뜻한 마룻바닥과 같은 색계",
+      "sample08-4": "상 — 71×60px, 웜크림 머그컵이 크림 벽·크림 접시 더미와 같은 색계라 윤곽만으로 찾아야 함",
+      "sample08-5": "중상 — 52×100px(마른 줄기 포함), 세이지빛 화병이 늘어지는 화분의 잎·화분과 같은 초록 계열이라 섞임"
+    },
+    "ringNonOverlap": "5개 원 상호 거리 > 반경 합 — 겹침 0 (최소 여유 47.0px)",
+    "editTrace": {
+      "v1": "초안: 버터 옐로 물레 스펀지(채도 높음), 허니 자루 유약 붓, 테라코타 점토 덩어리, 크림 머그컵, 세이지 화병",
+      "v1_edit1": "물레 스펀지를 더 부드럽고 채도 낮은 페일 허니-크림 톤으로 톤다운 — diff>25 3,271px 전량 스펀지 영역(477~559×526~577)에만 발생, 구도·나머지 소품·색 완전 동일 — 최종본"
+    },
+    "integrity": {
+      "opaque": true,
+      "alpha": "none",
+      "exif": 0,
+      "filesSha256": "files[] 참조"
+    }
+  },
+  "contact": {
+    "note": "푸시 후 커밋 SHA·4경로 CDN HTTP 200·SHA-256 일치는 완료 보고에 별도 기재(JSON 본문에는 자기 해시 미기재)."
+  }
+}
