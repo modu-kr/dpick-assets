@@ -1,0 +1,446 @@
+{
+  "project": "디픽넷 놀이터 숨은그림찾기 7탄 리뉴얼 — 파스텔 톤 플랫-셀 일체형 샘플 ⑦ (햇살 드는 동네 꽃집·플라워 샵)",
+  "patchId": "dpick-hidden-v2-sample07-20261231",
+  "generatedAt": "2026-12-31T05:11:42+09:00",
+  "generatedBy": "DPick.net Editorial",
+  "staging": true,
+  "request": {
+    "brief": "숨은그림 찾기 7탄 파스텔 일체형 샘플 1장 + 하단 트레이용 1:1 크롭 아이콘 5장 제작·스테이징",
+    "principles": [
+      "화풍: 깔끔하고 눈 편한 파스텔 톤 플랫-셀 현대 일러스트. 미세 소품·꽃잎·과도한 텍스처 0건, 중간 밀도의 햇살 드는 동네 꽃집",
+      "구도: 가로 폭 좌우 끝까지 꽉 차게(16:9, 1344×756, 여백/테두리 0)",
+      "타깃 5개 통합: 밝은 누끼 스티커 금지 — 배경과 같은 색감·선 굵기·그림자(보호색·실루엣 동화)로 배경+아이템 일체형",
+      "1탄(한강 소풍)·2탄(북카페 창가)·3탄(동네 베이커리 키친)·4탄(베란다 온실 정원)·5탄(문구점·화방)·6탄(거실·취미방)과 다른 완전히 새로운 테마: 햇살 드는 동네 꽃집·플라워 샵",
+      "7탄 필수: 최종 원본에서 5개 숨은 아이템 영역을 정사각형 1:1로 크롭한 256×256 WebP q85 아이콘 5장 분리"
+    ]
+  },
+  "basedOn": {
+    "repo": "modu-kr/dpick-assets",
+    "branch": "main",
+    "baseCommit": "f6e7e5accd2a483efb727871678b2350ced8290c (main head at build time, 2026-12-30T20:10Z)",
+    "reference": "1~6탄(2탄 54fa1fd8·3탄 c10af343·4탄 1025d6f0·5탄·6탄 f37bc3cf)과 다른 테마. data/manifest.json 과 라이브 게임 파일은 일절 수정하지 않음.",
+    "pipelineRefs": [
+      "assets/images/playground-samples/hidden-v2-sample07.webp",
+      "assets/images/playground-samples/hidden-v2-sample07-solution.webp",
+      "assets/images/playground-samples/hidden-v2-sample07-icon-1.webp",
+      "assets/images/playground-samples/hidden-v2-sample07-icon-2.webp",
+      "assets/images/playground-samples/hidden-v2-sample07-icon-3.webp",
+      "assets/images/playground-samples/hidden-v2-sample07-icon-4.webp",
+      "assets/images/playground-samples/hidden-v2-sample07-icon-5.webp"
+    ]
+  },
+  "scene": {
+    "id": "hidden-v2-sample07",
+    "title": "햇살 드는 동네 꽃집·플라워 샵",
+    "titleEn": "Sunlit Neighborhood Flower Shop",
+    "theme": "bright sunlit neighborhood flower shop / florist studio — pastel flat-cel integrated edition",
+    "mode": "hidden-v2-sample",
+    "imageWebp": "playground-samples/hidden-v2-sample07.webp",
+    "imageRepoPath": "assets/images/playground-samples/hidden-v2-sample07.webp",
+    "solutionWebp": "playground-samples/hidden-v2-sample07-solution.webp",
+    "solutionRepoPath": "assets/images/playground-samples/hidden-v2-sample07-solution.webp",
+    "width": 1344,
+    "height": 756,
+    "aspect": "16:9",
+    "fullBleed": true,
+    "opaque": true,
+    "alpha": null,
+    "targetCount": 5,
+    "difficulty": "중상 (medium-hard)",
+    "imageSha256": "9a993556c080caf7065a7046fbcddb22825f3926affb9502ca14b9a79f7125b7",
+    "imageBytes": 102038,
+    "imageQuality": 85,
+    "iconSize": [
+      256,
+      256
+    ],
+    "iconQuality": 85,
+    "note": "RGB 100% 불투명(알파 없음), 파스텔 톤 플랫-셀 AI 일러스트, 16:9 풀블리드(좌우·상하 여백/테두리 0). 텍스트·간판·로고·워터마크·인물 없음. 숨은 아이템 5개는 배경과 같은 팔레트·같은 선 굵기·같은 그림자로 일체형 묘사.",
+    "styleCheck": {
+      "palette": "크림·소프트 버터 옐로·블러시 피치·세이지 그린·더스티 민트·소프트 라벤더·뮤트 테라코타·따뜻한 라이트 오크·허니 스트로 (파스텔)",
+      "line": "일정한 굵기의 따뜻한 브라운 외곽선, 플랫 셀 채색 + 1단계 부드러운 셰이딩",
+      "clutter": "미세 소품·흩어진 꽃잎·그레인/노이즈 0건. 원목 작업대·유리 화병 2점·파스텔 꽃다발·포장지·화분 선반·양동이·창가 커튼·벽 선반 중심의 중간 밀도",
+      "text": "글자·숫자·간판·로고·워터마크 0건 (꽃 카드·포장지·화분·벽 선반 모두 무문자)",
+      "edges": "상하좌우 4변 모두 그림이 끝까지 채움 — 실측 순백(>=248) 테두리 fraction 상/하/좌/우 모두 0.0"
+    }
+  },
+  "targets": [
+    {
+      "key": "sample07-1",
+      "num": 1,
+      "name": "리본 스풀",
+      "nameEn": "Ribbon Spool",
+      "short": "리본 스풀",
+      "shortEn": "Ribbon Spool",
+      "hint": "작업대 왼쪽 끝, 작은 유리 화병 옆에 누워 있는 버터빛 리본 스풀. 라이트 오크 작업대와 비슷한 허니빛이라 잘 녹아 있어요.",
+      "hintEn": "A butter-yellow ribbon spool lying on its side on the left end of the light-oak workbench beside the small glass vase, with a short loose ribbon end. Its honey-butter tone blends with the oak tabletop.",
+      "iconWebp": "assets/images/playground-samples/hidden-v2-sample07-icon-1.webp",
+      "iconRepoPath": "assets/images/playground-samples/hidden-v2-sample07-icon-1.webp",
+      "iconWidth": 256,
+      "iconHeight": 256,
+      "iconSha256": "73fbf5f43f240eaa0daaa953340dba430e24adb335dc4a6f6c7e55573fd5c369",
+      "iconBytes": 5978,
+      "x": 0.3676,
+      "y": 0.5298,
+      "ringPx": 64,
+      "r": 0.0476,
+      "xPercent": 36.76,
+      "yPercent": 52.98,
+      "rPercent": 4.76,
+      "bboxPx": [
+        444,
+        371,
+        544,
+        430
+      ],
+      "bboxNote": "스풀 왼쪽 끝~느슨한 리본 끝(오른쪽), 스풀 꼭대기~리본 끝 아래까지",
+      "sizePx": [
+        100,
+        59
+      ],
+      "sizePercent": {
+        "w": 7.44,
+        "h": 7.8
+      },
+      "cropBox": [
+        430,
+        336,
+        128,
+        128
+      ],
+      "cropBoxNote": "cropBox [x, y, w, h] — 1344x756 원본 픽셀 기준 1:1 정사각형 크롭(아이콘 256x256으로 확대 저장, 내용은 원본과 100% 동일)",
+      "cropCenterPx": [
+        494.0,
+        400.5
+      ],
+      "difficulty": "중상",
+      "note": "작업대 왼쪽 끝 작은 유리 화병 옆에 누워 있는 버터빛 리본 스풀",
+      "noteEn": "Butter-yellow ribbon spool with a loose ribbon end lying on the left end of the light-oak workbench beside the small glass vase"
+    },
+    {
+      "key": "sample07-2",
+      "num": 2,
+      "name": "포장지 롤",
+      "nameEn": "Wrapping Paper Roll",
+      "short": "포장지 롤",
+      "shortEn": "Paper Roll",
+      "hint": "오른쪽 구석 크림색 양동이에 세워 놓인 블러시빛 포장지 롤. 양동이·크림 벽과 비슷한 톤이라 눈에 잘 안 띄어요.",
+      "hintEn": "The single dusty blush-pink wrapping paper roll standing upright in the round cream bucket on the floor in the right corner, leaning slightly against the wall. Its muted blush blends with the cream bucket and wall.",
+      "iconWebp": "assets/images/playground-samples/hidden-v2-sample07-icon-2.webp",
+      "iconRepoPath": "assets/images/playground-samples/hidden-v2-sample07-icon-2.webp",
+      "iconWidth": 256,
+      "iconHeight": 256,
+      "iconSha256": "b98061dcb3fa36f1446974815d3602857079dc481128a4d538edc2c4b9c3daab",
+      "iconBytes": 6976,
+      "x": 0.8579,
+      "y": 0.6316,
+      "ringPx": 91,
+      "r": 0.0677,
+      "xPercent": 85.79,
+      "yPercent": 63.16,
+      "rPercent": 6.77,
+      "bboxPx": [
+        1117,
+        408,
+        1189,
+        547
+      ],
+      "bboxNote": "롤 왼쪽 아래 끝~롤 오른쪽 위 끝, 롤 꼭대기~양동이 입구에 가려지는 아래 끝까지",
+      "sizePx": [
+        72,
+        139
+      ],
+      "sizePercent": {
+        "w": 5.36,
+        "h": 18.39
+      },
+      "cropBox": [
+        1073,
+        398,
+        160,
+        160
+      ],
+      "cropBoxNote": "cropBox [x, y, w, h] — 1344x756 원본 픽셀 기준 1:1 정사각형 크롭(아이콘 256x256으로 확대 저장, 내용은 원본과 100% 동일)",
+      "cropCenterPx": [
+        1153.0,
+        477.5
+      ],
+      "difficulty": "중상",
+      "note": "오른쪽 구석 크림색 양동이에 세워진 블러시빛 포장지 롤",
+      "noteEn": "Dusty blush-pink wrapping paper roll standing upright in the round cream bucket on the floor in the right corner leaning against the wall"
+    },
+    {
+      "key": "sample07-3",
+      "num": 3,
+      "name": "꽃 카드",
+      "nameEn": "Greeting Card",
+      "short": "꽃 카드",
+      "shortEn": "Card",
+      "hint": "작업대 가운데 큰 유리 화병에 기대어 세워진 크림색 꽃 카드. 크림색 벽·포장지와 같은 색이라 무심코 지나치기 쉬워요. 글자는 없어요.",
+      "hintEn": "A plain warm-cream folded greeting card with a single tiny blush flower sprig, leaning upright against the base of the tall glass vase in the middle of the workbench. Its cream matches the wrapping paper and wall; there is no writing.",
+      "iconWebp": "assets/images/playground-samples/hidden-v2-sample07-icon-3.webp",
+      "iconRepoPath": "assets/images/playground-samples/hidden-v2-sample07-icon-3.webp",
+      "iconWidth": 256,
+      "iconHeight": 256,
+      "iconSha256": "8720290d110c72155ae5a02fe31bcdbe56d35316ce55f950089ff50d3f08b4c2",
+      "iconBytes": 5598,
+      "x": 0.6641,
+      "y": 0.5331,
+      "ringPx": 66,
+      "r": 0.0491,
+      "xPercent": 66.41,
+      "yPercent": 53.31,
+      "rPercent": 4.91,
+      "bboxPx": [
+        859,
+        355,
+        926,
+        451
+      ],
+      "bboxNote": "카드 왼쪽 끝~오른쪽 끝(뒷장 포함), 카드 꼭대기~아래 끝",
+      "sizePx": [
+        67,
+        96
+      ],
+      "sizePercent": {
+        "w": 4.99,
+        "h": 12.7
+      },
+      "cropBox": [
+        836,
+        347,
+        112,
+        112
+      ],
+      "cropBoxNote": "cropBox [x, y, w, h] — 1344x756 원본 픽셀 기준 1:1 정사각형 크롭(아이콘 256x256으로 확대 저장, 내용은 원본과 100% 동일)",
+      "cropCenterPx": [
+        892.5,
+        403.0
+      ],
+      "difficulty": "상",
+      "note": "작업대 가운데 큰 유리 화병에 기대어 세워진 크림색 꽃 카드",
+      "noteEn": "Warm-cream folded greeting card with a tiny blush flower sprig leaning upright against the tall glass vase in the middle of the workbench"
+    },
+    {
+      "key": "sample07-4",
+      "num": 4,
+      "name": "분무기",
+      "nameEn": "Spray Bottle",
+      "short": "분무기",
+      "shortEn": "Spray",
+      "hint": "왼쪽 화분 선반 아래 칸, 작은 화분 옆에 놓인 세이지빛 분무기. 잎·화분과 같은 초록 계열이라 잘 녹아 있어요.",
+      "hintEn": "A small sage-green mist spray bottle standing on the lower shelf of the light-oak plant shelf on the left beside the terracotta pots. Its sage green blends with the leaves and pots.",
+      "iconWebp": "assets/images/playground-samples/hidden-v2-sample07-icon-4.webp",
+      "iconRepoPath": "assets/images/playground-samples/hidden-v2-sample07-icon-4.webp",
+      "iconWidth": 256,
+      "iconHeight": 256,
+      "iconSha256": "e9f8db4d4053c1f440a1ffb342f53d5444ca2511dfdd4b20fdc3c2348a5ed08e",
+      "iconBytes": 6320,
+      "x": 0.1507,
+      "y": 0.75,
+      "ringPx": 58,
+      "r": 0.0432,
+      "xPercent": 15.07,
+      "yPercent": 75.0,
+      "rPercent": 4.32,
+      "bboxPx": [
+        177,
+        522,
+        228,
+        612
+      ],
+      "bboxNote": "분사 노즐 끝(왼쪽)~방아쇠 끝(오른쪽), 노즐 꼭대기~병 바닥까지",
+      "sizePx": [
+        51,
+        90
+      ],
+      "sizePercent": {
+        "w": 3.79,
+        "h": 11.9
+      },
+      "cropBox": [
+        150,
+        515,
+        104,
+        104
+      ],
+      "cropBoxNote": "cropBox [x, y, w, h] — 1344x756 원본 픽셀 기준 1:1 정사각형 크롭(아이콘 256x256으로 확대 저장, 내용은 원본과 100% 동일)",
+      "cropCenterPx": [
+        202.5,
+        567.0
+      ],
+      "difficulty": "중상",
+      "note": "왼쪽 화분 선반 아래 칸 작은 화분 옆에 놓인 세이지빛 분무기",
+      "noteEn": "Sage-green mist spray bottle standing on the lower shelf of the light-oak plant shelf on the left beside the terracotta pots"
+    },
+    {
+      "key": "sample07-5",
+      "num": 5,
+      "name": "손빗자루",
+      "nameEn": "Hand Broom",
+      "short": "빗자루",
+      "shortEn": "Broom",
+      "hint": "작업대 왼쪽 앞다리에 기대어진 허니빛 손빗자루. 라이트 오크 다리·마룻바닥과 같은 톤이라 잘 녹아 있어요.",
+      "hintEn": "A small honey-straw hand broom leaning against the front-left leg of the light-oak workbench on the wooden floor. Its honey straw blends with the oak floor and bench leg.",
+      "iconWebp": "assets/images/playground-samples/hidden-v2-sample07-icon-5.webp",
+      "iconRepoPath": "assets/images/playground-samples/hidden-v2-sample07-icon-5.webp",
+      "iconWidth": 256,
+      "iconHeight": 256,
+      "iconSha256": "b3d10cbfc5a5840f56cb3a67ccb86ca9771ee29240758bd173d5ecbc270d5c90",
+      "iconBytes": 7968,
+      "x": 0.346,
+      "y": 0.7659,
+      "ringPx": 108,
+      "r": 0.0804,
+      "xPercent": 34.6,
+      "yPercent": 76.59,
+      "rPercent": 8.04,
+      "bboxPx": [
+        421,
+        478,
+        509,
+        680
+      ],
+      "bboxNote": "자루 꼭대기(왼쪽 위)~빗솔 오른쪽 끝, 자루 꼭대기~빗솔 아래 끝",
+      "sizePx": [
+        88,
+        202
+      ],
+      "sizePercent": {
+        "w": 6.55,
+        "h": 26.72
+      },
+      "cropBox": [
+        353,
+        467,
+        224,
+        224
+      ],
+      "cropBoxNote": "cropBox [x, y, w, h] — 1344x756 원본 픽셀 기준 1:1 정사각형 크롭(아이콘 256x256으로 확대 저장, 내용은 원본과 100% 동일)",
+      "cropCenterPx": [
+        465.0,
+        579.0
+      ],
+      "difficulty": "중상",
+      "note": "작업대 왼쪽 앞다리에 기대어진 허니빛 손빗자루",
+      "noteEn": "Honey-straw hand broom leaning against the front-left leg of the light-oak workbench on the wooden floor"
+    }
+  ],
+  "coordinateConvention": {
+    "x": "x 중심 / 1344 (0~1)",
+    "y": "y 중심 / 756 (0~1)",
+    "r": "ringPx / 1344 (가로 폭 기준, 기존 nukki 패치와 동일 규칙)",
+    "xPercent": "x 중심 % of width",
+    "yPercent": "y 중심 % of height",
+    "rPercent": "r % of width (ringPx/1344×100)",
+    "ringPx": "클릭 판정 반경(px) — 타깃 bounding box 반대각선 절반의 약 1.1~1.2배. 게임 엔진의 +0.02 여유·최소 0.055 보정은 운영 배포 규칙에 따름",
+    "cropBox": "[x, y, w, h] 1344×756 원본 픽셀 기준 1:1 정사각 크롭 (아이콘 256×256)"
+  },
+  "apply": {
+    "level": "staging 샘플 전용 — 라이브 미반영",
+    "doNotTouch": [
+      "data/manifest.json 절대 수정 금지 (애드센스 승인 모드)",
+      "dpick.net 라이브 게임 파일·매니페스트 수정 금지",
+      "기존 hidden/nukki 씬 파일 수정 금지"
+    ],
+    "note": "검수 후 게임 엔진 배치·매니페스트 편성 시 이 JSON의 targets[]·아이콘 경로를 그대로 사용 가능. 아이콘은 원본에서 직접 크롭한 픽셀 동일본."
+  },
+  "files": [
+    {
+      "path": "assets/images/playground-samples/hidden-v2-sample07.webp",
+      "bytes": 102038,
+      "sha256": "9a993556c080caf7065a7046fbcddb22825f3926affb9502ca14b9a79f7125b7",
+      "width": 1344,
+      "height": 756,
+      "format": "WEBP",
+      "quality": 85,
+      "description": "최종 원본 일러스트 16:9 풀블리드 (1344×756 WebP q85, RGB 불투명, EXIF 0) — 배경 일체형 숨은 아이템 5개 포함"
+    },
+    {
+      "path": "assets/images/playground-samples/hidden-v2-sample07-solution.webp",
+      "bytes": 147700,
+      "sha256": "dc787b6fb8a754996865de45523e80333d92d4f2cc56fa88fde99369e5b81209",
+      "width": 1344,
+      "height": 756,
+      "format": "WEBP",
+      "quality": 88,
+      "description": "정답 위치 오버레이 검수용 (1344×756 WebP q88) — 5개 타깃에 ringPx 원 + 번호 배지 + 좌하단 범례"
+    },
+    {
+      "path": "assets/images/playground-samples/hidden-v2-sample07-icon-1.webp",
+      "bytes": 5978,
+      "sha256": "73fbf5f43f240eaa0daaa953340dba430e24adb335dc4a6f6c7e55573fd5c369",
+      "width": 256,
+      "height": 256,
+      "format": "WEBP",
+      "quality": 85,
+      "description": "하단 트레이용 1:1 크롭 아이콘 — 리본 스풀 (Ribbon Spool); 원본 [430, 336, 128, 128] 크롭을 256×256으로 확대"
+    },
+    {
+      "path": "assets/images/playground-samples/hidden-v2-sample07-icon-2.webp",
+      "bytes": 6976,
+      "sha256": "b98061dcb3fa36f1446974815d3602857079dc481128a4d538edc2c4b9c3daab",
+      "width": 256,
+      "height": 256,
+      "format": "WEBP",
+      "quality": 85,
+      "description": "하단 트레이용 1:1 크롭 아이콘 — 포장지 롤 (Wrapping Paper Roll); 원본 [1073, 398, 160, 160] 크롭을 256×256으로 확대"
+    },
+    {
+      "path": "assets/images/playground-samples/hidden-v2-sample07-icon-3.webp",
+      "bytes": 5598,
+      "sha256": "8720290d110c72155ae5a02fe31bcdbe56d35316ce55f950089ff50d3f08b4c2",
+      "width": 256,
+      "height": 256,
+      "format": "WEBP",
+      "quality": 85,
+      "description": "하단 트레이용 1:1 크롭 아이콘 — 꽃 카드 (Greeting Card); 원본 [836, 347, 112, 112] 크롭을 256×256으로 확대"
+    },
+    {
+      "path": "assets/images/playground-samples/hidden-v2-sample07-icon-4.webp",
+      "bytes": 6320,
+      "sha256": "e9f8db4d4053c1f440a1ffb342f53d5444ca2511dfdd4b20fdc3c2348a5ed08e",
+      "width": 256,
+      "height": 256,
+      "format": "WEBP",
+      "quality": 85,
+      "description": "하단 트레이용 1:1 크롭 아이콘 — 분무기 (Spray Bottle); 원본 [150, 515, 104, 104] 크롭을 256×256으로 확대"
+    },
+    {
+      "path": "assets/images/playground-samples/hidden-v2-sample07-icon-5.webp",
+      "bytes": 7968,
+      "sha256": "b3d10cbfc5a5840f56cb3a67ccb86ca9771ee29240758bd173d5ecbc270d5c90",
+      "width": 256,
+      "height": 256,
+      "format": "WEBP",
+      "quality": 85,
+      "description": "하단 트레이용 1:1 크롭 아이콘 — 손빗자루 (Hand Broom); 원본 [353, 467, 224, 224] 크롭을 256×256으로 확대"
+    }
+  ],
+  "qc": {
+    "status": "PASS (자체 육안 검수 완료 — 최종 검수 대기)",
+    "method": "1) images CLI로 파스텔 플랫-셀 꽃집·플라워 샵 16:9 초안(v1) 생성 2) read_file로 육안 확인 후 --edit 1회: 리본 스풀 허니골드 톤다운·리본 꼬리 축약, 포장지 롤 더스티 블러시로 톤다운, 꽃 카드 웜크림·약간 축소 (미세 변경, diff>25 실측 110px·포장지 롤 영역만 뚜렷) 3) 확대 크롭·좌표 그리드로 5개 타깃 경계 실측 4) bounding box·ring·cropBox 오버레이로 덮임 검증 5) 원본 WebP q85 · 아이콘 5장 256×256 q85 · 정답 오버레이 WebP q88 저장",
+    "visualCheck": "read_file로 원본·5개 확대 크롭·1:1 아이콘 5장·정답 오버레이를 직접 확인: 5개 모두 실루엣·윤곽 명확, 배경 일체형(누끼 스티커·흰 테두리·드롭섀도 0), 같은 팔레트·선 굵기, 글자/로고/워터마크 0, 4변 풀블리드, 타깃 간 중복/혼동 소품 없음(리본 스풀·포장지 롤·꽃 카드·분무기·손빗자루 각 1개).",
+    "difficultyNotes": {
+      "sample07-1": "중상 — 100×59px(느슨한 리본 꼬리 포함), 허니-버터빛 스풀이 같은 계열의 라이트 오크 작업대 위에 놓여 경계 대비가 낮음",
+      "sample07-2": "중상 — 72×139px, 더스티 블러시 롤이 크림 벽·크림 양동이와 인접해 경계가 부드러움",
+      "sample07-3": "상 — 67×96px, 웜크림 카드가 크림 벽·크림 포장지와 같은 색계라 윤곽만으로 찾아야 함",
+      "sample07-4": "중상 — 51×90px, 세이지빛 분무기가 잎·화분의 초록 계열과 섞임",
+      "sample07-5": "중상 — 88×202px, 허니 스트로 빗자루가 라이트 오크 다리·마룻바닥과 같은 톤으로 동화"
+    },
+    "ringNonOverlap": "5개 원 상호 거리 > 반경 합 — 겹침 0 (최소 여유 8.8px)",
+    "editTrace": {
+      "v1": "초안: 버터옐로 리본 스풀, 밝은 핑크 포장지 롤, 밝은 크림 카드, 세이지 분무기, 허니 빗자루",
+      "v1_edit1": "리본 스풀 허니골드 톤다운·리본 꼬리 축약, 포장지 롤 더스티 블러시로 톤다운, 카드 웜크림·약간 축소 시도 — 모델이 보수적으로 반영해 포장지 롤 톤만 뚜렷이 변경(diff>25 110px). 구도·나머지 소품 동일 — 최종본"
+    },
+    "integrity": {
+      "opaque": true,
+      "alpha": "none",
+      "exif": 0,
+      "filesSha256": "files[] 참조"
+    }
+  },
+  "contact": {
+    "note": "푸시 후 커밋 SHA·4경로 CDN HTTP 200·SHA-256 일치는 완료 보고에 별도 기재(JSON 본문에는 자기 해시 미기재)."
+  }
+}
