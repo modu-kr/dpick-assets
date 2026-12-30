@@ -1,0 +1,4262 @@
+{
+ "schema": "dpick-patch/checked-at-kst-normalize-v1",
+ "kind": "checked-at-kst-normalize",
+ "title": "디픽넷 checkedAtKst 누락 148편·범위 서식 56편 표준화 스테이징 패치 (2026-12-31)",
+ "site": "https://dpick.net",
+ "generatedAtKst": "2026-12-31 05:17 KST",
+ "status": "staging-patch-only",
+ "readOnly": true,
+ "note": "라이브 https://dpick.net/data/articles.json 과 data/manifest.json 은 수정하지 않았다. 이 파일은 checkedAtKst 필드 204건만 바꾸는 반영 대기 패치안이다.",
+ "sourceSnapshot": {
+  "articlesUrl": "https://dpick.net/data/articles.json",
+  "fetchedAtKst": "2026-12-31 05:14 KST",
+  "httpStatus": 200,
+  "bytes": 9695258,
+  "sha256": "d96da2589f161f51b6a4768f34328b8880ca9cda152cf0e2826aef64e3f36c36",
+  "articlesCount": 444,
+  "updatedAt": "2026-12-30T06:49:52Z",
+  "generatedAt": "2026-12-21T04:55:00Z",
+  "checkedAtKstState": {
+   "standardMinute": 240,
+   "rangeFormat": 56,
+   "missing": 148
+  },
+  "audit": {
+   "path": "data/dpick-adsense-readiness-audit-20261231.json",
+   "commit": "f6e7e5accd2a483efb727871678b2350ced8290c",
+   "sha256": "c229c69b77597152046edf55cdd1030a63f40d5f807bd4ec5dff3e05a185df04",
+   "missingIds": 148,
+   "rangeFormatIds": 56,
+   "agreesWithLiveSnapshot": true
+  }
+ },
+ "scope": {
+  "auditItem": "P0-3",
+  "targets": 204,
+  "missing": 148,
+  "rangeFormat": 56,
+  "fieldOnly": "checkedAtKst",
+  "manifestJsonTouched": false,
+  "liveArticlesJsonTouched": false
+ },
+ "standards": {
+  "minutePrecision": {
+   "format": "YYYY-MM-DD HH:mm KST",
+   "regex": "^\\d{4}-\\d{2}-\\d{2} \\d{2}:\\d{2} KST$",
+   "usage": "기존 표준 서식 240편과 같은 형식. 범위 서식 56편(종료 시각 채택)과 발행 시각 변환 120편이 이 형식이다."
+  },
+  "dateOnlyPrecision": {
+   "format": "YYYY-MM-DD KST",
+   "regex": "^\\d{4}-\\d{2}-\\d{2} KST$",
+   "usage": "날짜 근거만 있는 28편 전용. 시각 정보가 원문에 없으므로 00:00 같은 임의 시각을 채워 넣지 않고 날짜 정밀도임을 형식으로 드러낸다. 화면 표기는 \"2026-12-20 확인\"처럼 날짜만 보여 주는 것을 권한다."
+  },
+  "forbidden": [
+   "근거 없는 시각 삽입(00:00, 12:00 등 임의값)",
+   "현재 시각으로 일괄 덮어쓰기",
+   "서로 다른 필드의 날짜와 시각을 합쳐 만든 값(예: checkedAt 날짜 + publishedAt 시각)",
+   "기사 id의 날짜에 맞추려고 KST 변환값을 조정하는 것"
+  ]
+ },
+ "rules": [
+  {
+   "code": "R1",
+   "group": "range-format",
+   "count": 56,
+   "basis": "checkedAtKst.rangeEnd",
+   "evidenceGrade": "A",
+   "rule": "기존 checkedAtKst 범위 서식 'YYYY-MM-DD HH:MM~HH:MM KST'(56편)는 확인 작업이 끝난 범위 종료 시각(end)을 단일 확인 시각으로 채택해 'YYYY-MM-DD HH:mm KST'로 정규화한다. 시작 시각은 evidence.originalRange.start에 보존한다. 날짜·시각을 새로 만들지 않는다."
+  },
+  {
+   "code": "M1",
+   "group": "missing",
+   "count": 6,
+   "basis": "checkedAt",
+   "evidenceGrade": "B",
+   "rule": "checkedAt(날짜)이 있으면 그 날짜를 'YYYY-MM-DD KST'로 쓴다. 날짜만 기록돼 있으므로 시각을 만들어 넣지 않는다."
+  },
+  {
+   "code": "M2",
+   "group": "missing",
+   "count": 5,
+   "basis": "sources[].checkedAtKst",
+   "evidenceGrade": "B",
+   "rule": "checkedAt이 없고 sources[].checkedAtKst(날짜)가 있으면 출처 확인일 중 가장 늦은 날짜를 'YYYY-MM-DD KST'로 쓴다."
+  },
+  {
+   "code": "M3",
+   "group": "missing",
+   "count": 17,
+   "basis": "asOfDate",
+   "evidenceGrade": "B",
+   "rule": "checkedAt·sources 확인일이 없고 asOfDate(기준일, 날짜)가 있으면 그 날짜를 'YYYY-MM-DD KST'로 쓴다."
+  },
+  {
+   "code": "M4",
+   "group": "missing",
+   "count": 120,
+   "basis": "publishedAt",
+   "evidenceGrade": "C",
+   "rule": "위 날짜 근거가 모두 없으면 publishedAt(UTC ISO)을 KST(+09:00)로 변환한 정확한 날짜+시각을 'YYYY-MM-DD HH:mm KST'로 쓴다. 확인 전용 기록이 없어 발행 시각을 확인 기준 시각으로 쓴다는 사실을 note에 밝힌다."
+  }
+ ],
+ "evidenceGradeMeaning": {
+  "A": "기존 확인 시각 기록(범위 서식)의 서식 정규화 — 시각 근거 원문 존재",
+  "B": "명시적 날짜 근거(checkedAt·sources 확인일·asOfDate) — 날짜 정밀도, 시각 미기록",
+  "C": "발행 시각(publishedAt) KST 변환 대용 — 확인 전용 기록 없음"
+ },
+ "summary": {
+  "byGroup": [
+   [
+    "missing",
+    148
+   ],
+   [
+    "range-format",
+    56
+   ]
+  ],
+  "byBasis": [
+   [
+    "publishedAt",
+    120
+   ],
+   [
+    "checkedAtKst.rangeEnd",
+    56
+   ],
+   [
+    "asOfDate",
+    17
+   ],
+   [
+    "checkedAt",
+    6
+   ],
+   [
+    "sources[].checkedAtKst",
+    5
+   ]
+  ],
+  "byAfterFormat": [
+   [
+    "minute",
+    176
+   ],
+   [
+    "date",
+    28
+   ]
+  ],
+  "byEvidenceGrade": [
+   [
+    "C",
+    120
+   ],
+   [
+    "A",
+    56
+   ],
+   [
+    "B",
+    28
+   ]
+  ],
+  "byKind": [
+   [
+    "shop",
+    49
+   ],
+   [
+    "issue",
+    35
+   ],
+   [
+    "original",
+    32
+   ],
+   [
+    "travel",
+    29
+   ],
+   [
+    "tip",
+    26
+   ],
+   [
+    "recipe",
+    13
+   ],
+   [
+    "hobby",
+    11
+   ],
+   [
+    "festival",
+    4
+   ],
+   [
+    "briefing",
+    3
+   ],
+   [
+    "gov",
+    1
+   ],
+   [
+    "pick",
+    1
+   ]
+  ],
+  "byKindGroup": [
+   [
+    "shop",
+    "missing",
+    49
+   ],
+   [
+    "issue",
+    "missing",
+    35
+   ],
+   [
+    "travel",
+    "missing",
+    29
+   ],
+   [
+    "original",
+    "range-format",
+    27
+   ],
+   [
+    "tip",
+    "missing",
+    26
+   ],
+   [
+    "recipe",
+    "range-format",
+    13
+   ],
+   [
+    "hobby",
+    "range-format",
+    11
+   ],
+   [
+    "original",
+    "missing",
+    5
+   ],
+   [
+    "festival",
+    "range-format",
+    4
+   ],
+   [
+    "briefing",
+    "missing",
+    3
+   ],
+   [
+    "gov",
+    "range-format",
+    1
+   ],
+   [
+    "pick",
+    "missing",
+    1
+   ]
+  ],
+  "afterDateRange": {
+   "min": "2026-12-20",
+   "max": "2026-12-30"
+  },
+  "expectedAfterApply": {
+   "total": 444,
+   "standardMinute": 416,
+   "dateOnly": 28,
+   "missing": 0
+  },
+  "note": "afterDateRange는 새로 만든 날짜가 아니라 기존 기록에서 나온 날짜의 범위다(2026-12-20 ~ 2026-12-30)."
+ },
+ "applyGuide": {
+  "target": "라이브 articles.json(또는 기사별 JSON)의 articles[]에서 id가 일치하는 항목의 checkedAtKst 필드 하나만",
+  "how": "patches[] 각 항목의 after 문자열을 해당 기사의 checkedAtKst에 그대로 대입한다. 다른 필드는 바꾸지 않는다.",
+  "precondition": "before가 null인 항목은 현재 기사에 checkedAtKst 필드가 없는지, 문자열인 항목은 현재 값이 before와 정확히 같은지 먼저 확인한다.",
+  "onMismatch": "before가 다르거나 이미 값이 있으면 그 항목은 적용하지 말고 건너뛰어 보고한다(덮어쓰기 금지).",
+  "afterFormatHandling": "afterFormat='minute'(176편)은 정규식 ^\\d{4}-\\d{2}-\\d{2} \\d{2}:\\d{2} KST$ 로 검증한다. afterFormat='date'(28편)는 날짜 정밀도 값이며 00:00 같은 시각을 덧붙이지 않는다.",
+  "optionalAlternatives": "afterFormat='date' 28편에는 참고값 altMinuteFromPublishedAt(발행 시각 KST 변환)이 있다. 엄격 정규식 444/444를 반드시 맞춰야 할 때만 선택 적용하되, 이는 확인 시각이 아니라 발행 시각 대용임을 함께 표기해야 한다(권장하지 않음).",
+  "afterApplyExpected": {
+   "total": 444,
+   "standardMinute": 416,
+   "dateOnly": 28,
+   "missing": 0
+  }
+ },
+ "validation": {
+  "targetsFromAudit": {
+   "missing": 148,
+   "rangeFormat": 56
+  },
+  "targetsInLiveSnapshot": 204,
+  "targetsNotFoundInSnapshot": 0,
+  "duplicateIds": 0,
+  "beforeMatchesLive": {
+   "rangeFormatCompared": 56,
+   "rangeFormatEqual": 56,
+   "missingFieldAbsent": 148
+  },
+  "afterFormatCheck": {
+   "minuteTotal": 176,
+   "minuteValid": 176,
+   "dateTotal": 28,
+   "dateValid": 28
+  },
+  "changedFields": [
+   "checkedAtKst"
+  ],
+  "liveSnapshotUntouched": true,
+  "bannedInternalNameScan": {
+   "scope": "패치 JSON·문서의 작성 문구 전체. 공개 기사 id 슬러그(기존 발행분)는 검사 전에 가림.",
+   "koreanInternalNameTokens": {
+    "tokenCount": 7,
+    "hits": 0,
+    "detail": "토큰 문자열 자체는 문서에 남기지 않음"
+   },
+   "englishInternalNameTokens": {
+    "tokenCount": 3,
+    "hitsInAuthoredText": 0,
+    "detail": "토큰 문자열 자체는 문서에 남기지 않음"
+   },
+   "publicArticleIdsWithTokenSubstring": [
+    "dpick-coupang-winter-20261221-08-analog-tv-christmas-ornament-lamp",
+    "dpick-original-20261220-pickle-invite",
+    "dpick-original-20261222-pickle-invite-2",
+    "dpick-original-20261225-pickle-agent-invite-guide",
+    "dpick-original-20261225-pickle-assistant-usage-guide"
+   ],
+   "publicArticleIdsWithTokenSubstringCount": 5,
+   "result": "작성 문구 내 내부 명칭 0건(한글 7종·영문 3종 토큰 모두 0). 다만 기존에 발행된 공개 기사 id 슬러그 5건에 영문 토큰 부분문자열이 들어 있다(공개 기사 식별자라 바꿀 수 없고 새로 쓴 문구가 아님 — 목록은 publicArticleIdsWithTokenSubstring).",
+   "scannedFiles": {
+    "json": "dpick-checked-at-kst-patch-20261231.json",
+    "md": "dpick-checked-at-kst-patch-20261231.md"
+   }
+  }
+ },
+ "patches": [
+  {
+   "id": "dpick-recipe-20261230-14-baechujeon",
+   "kind": "recipe",
+   "group": "range-format",
+   "field": "checkedAtKst",
+   "before": "2026-12-30 13:23~13:28 KST",
+   "after": "2026-12-30 13:28 KST",
+   "afterFormat": "minute",
+   "basis": "checkedAtKst.rangeEnd",
+   "evidenceGrade": "A",
+   "evidence": {
+    "checkedAtKst": "2026-12-30 13:23~13:28 KST",
+    "originalRange": {
+     "date": "2026-12-30",
+     "start": "13:23",
+     "end": "13:28"
+    }
+   },
+   "note": "기존 checkedAtKst 범위 서식 '2026-12-30 13:23~13:28 KST'를 표준 단일 확인 시각으로 정규화했다. 확인 작업이 끝난 범위 종료 시각(13:28)을 채택했고 시작 시각(13:23)은 originalRange.start에 그대로 보존했다. 날짜·시각을 새로 만들거나 조정하지 않았다.",
+   "seq": 1
+  },
+  {
+   "id": "dpick-recipe-20261230-15-dongtaejjigae",
+   "kind": "recipe",
+   "group": "range-format",
+   "field": "checkedAtKst",
+   "before": "2026-12-30 13:10~13:25 KST",
+   "after": "2026-12-30 13:25 KST",
+   "afterFormat": "minute",
+   "basis": "checkedAtKst.rangeEnd",
+   "evidenceGrade": "A",
+   "evidence": {
+    "checkedAtKst": "2026-12-30 13:10~13:25 KST",
+    "originalRange": {
+     "date": "2026-12-30",
+     "start": "13:10",
+     "end": "13:25"
+    }
+   },
+   "note": "기존 checkedAtKst 범위 서식 '2026-12-30 13:10~13:25 KST'를 표준 단일 확인 시각으로 정규화했다. 확인 작업이 끝난 범위 종료 시각(13:25)을 채택했고 시작 시각(13:10)은 originalRange.start에 그대로 보존했다. 날짜·시각을 새로 만들거나 조정하지 않았다.",
+   "seq": 2
+  },
+  {
+   "id": "dpick-recipe-20261230-16-yeongeunjorim",
+   "kind": "recipe",
+   "group": "range-format",
+   "field": "checkedAtKst",
+   "before": "2026-12-30 13:10~13:25 KST",
+   "after": "2026-12-30 13:25 KST",
+   "afterFormat": "minute",
+   "basis": "checkedAtKst.rangeEnd",
+   "evidenceGrade": "A",
+   "evidence": {
+    "checkedAtKst": "2026-12-30 13:10~13:25 KST",
+    "originalRange": {
+     "date": "2026-12-30",
+     "start": "13:10",
+     "end": "13:25"
+    }
+   },
+   "note": "기존 checkedAtKst 범위 서식 '2026-12-30 13:10~13:25 KST'를 표준 단일 확인 시각으로 정규화했다. 확인 작업이 끝난 범위 종료 시각(13:25)을 채택했고 시작 시각(13:10)은 originalRange.start에 그대로 보존했다. 날짜·시각을 새로 만들거나 조정하지 않았다.",
+   "seq": 3
+  },
+  {
+   "id": "dpick-recipe-20261230-13-sogogimuguk",
+   "kind": "recipe",
+   "group": "range-format",
+   "field": "checkedAtKst",
+   "before": "2026-12-30 13:23~13:28 KST",
+   "after": "2026-12-30 13:28 KST",
+   "afterFormat": "minute",
+   "basis": "checkedAtKst.rangeEnd",
+   "evidenceGrade": "A",
+   "evidence": {
+    "checkedAtKst": "2026-12-30 13:23~13:28 KST",
+    "originalRange": {
+     "date": "2026-12-30",
+     "start": "13:23",
+     "end": "13:28"
+    }
+   },
+   "note": "기존 checkedAtKst 범위 서식 '2026-12-30 13:23~13:28 KST'를 표준 단일 확인 시각으로 정규화했다. 확인 작업이 끝난 범위 종료 시각(13:28)을 채택했고 시작 시각(13:23)은 originalRange.start에 그대로 보존했다. 날짜·시각을 새로 만들거나 조정하지 않았다.",
+   "seq": 4
+  },
+  {
+   "id": "dpick-festival-20261230-01-oncheoncheon-light-festival",
+   "kind": "festival",
+   "group": "range-format",
+   "field": "checkedAtKst",
+   "before": "2026-12-30 12:00~12:20 KST",
+   "after": "2026-12-30 12:20 KST",
+   "afterFormat": "minute",
+   "basis": "checkedAtKst.rangeEnd",
+   "evidenceGrade": "A",
+   "evidence": {
+    "checkedAtKst": "2026-12-30 12:00~12:20 KST",
+    "originalRange": {
+     "date": "2026-12-30",
+     "start": "12:00",
+     "end": "12:20"
+    }
+   },
+   "note": "기존 checkedAtKst 범위 서식 '2026-12-30 12:00~12:20 KST'를 표준 단일 확인 시각으로 정규화했다. 확인 작업이 끝난 범위 종료 시각(12:20)을 채택했고 시작 시각(12:00)은 originalRange.start에 그대로 보존했다. 날짜·시각을 새로 만들거나 조정하지 않았다.",
+   "seq": 5
+  },
+  {
+   "id": "dpick-festival-20261230-02-haeundae-polar-bear-festival",
+   "kind": "festival",
+   "group": "range-format",
+   "field": "checkedAtKst",
+   "before": "2026-12-30 12:00~12:20 KST",
+   "after": "2026-12-30 12:20 KST",
+   "afterFormat": "minute",
+   "basis": "checkedAtKst.rangeEnd",
+   "evidenceGrade": "A",
+   "evidence": {
+    "checkedAtKst": "2026-12-30 12:00~12:20 KST",
+    "originalRange": {
+     "date": "2026-12-30",
+     "start": "12:00",
+     "end": "12:20"
+    }
+   },
+   "note": "기존 checkedAtKst 범위 서식 '2026-12-30 12:00~12:20 KST'를 표준 단일 확인 시각으로 정규화했다. 확인 작업이 끝난 범위 종료 시각(12:20)을 채택했고 시작 시각(12:00)은 originalRange.start에 그대로 보존했다. 날짜·시각을 새로 만들거나 조정하지 않았다.",
+   "seq": 6
+  },
+  {
+   "id": "dpick-recipe-20261230-11-tteokguk",
+   "kind": "recipe",
+   "group": "range-format",
+   "field": "checkedAtKst",
+   "before": "2026-12-30 09:15~09:45 KST",
+   "after": "2026-12-30 09:45 KST",
+   "afterFormat": "minute",
+   "basis": "checkedAtKst.rangeEnd",
+   "evidenceGrade": "A",
+   "evidence": {
+    "checkedAtKst": "2026-12-30 09:15~09:45 KST",
+    "originalRange": {
+     "date": "2026-12-30",
+     "start": "09:15",
+     "end": "09:45"
+    }
+   },
+   "note": "기존 checkedAtKst 범위 서식 '2026-12-30 09:15~09:45 KST'를 표준 단일 확인 시각으로 정규화했다. 확인 작업이 끝난 범위 종료 시각(09:45)을 채택했고 시작 시각(09:15)은 originalRange.start에 그대로 보존했다. 날짜·시각을 새로 만들거나 조정하지 않았다.",
+   "seq": 7
+  },
+  {
+   "id": "dpick-recipe-20261230-12-gulgukbap",
+   "kind": "recipe",
+   "group": "range-format",
+   "field": "checkedAtKst",
+   "before": "2026-12-30 09:15~09:45 KST",
+   "after": "2026-12-30 09:45 KST",
+   "afterFormat": "minute",
+   "basis": "checkedAtKst.rangeEnd",
+   "evidenceGrade": "A",
+   "evidence": {
+    "checkedAtKst": "2026-12-30 09:15~09:45 KST",
+    "originalRange": {
+     "date": "2026-12-30",
+     "start": "09:15",
+     "end": "09:45"
+    }
+   },
+   "note": "기존 checkedAtKst 범위 서식 '2026-12-30 09:15~09:45 KST'를 표준 단일 확인 시각으로 정규화했다. 확인 작업이 끝난 범위 종료 시각(09:45)을 채택했고 시작 시각(09:15)은 originalRange.start에 그대로 보존했다. 날짜·시각을 새로 만들거나 조정하지 않았다.",
+   "seq": 8
+  },
+  {
+   "id": "dpick-original-20261229-productive-finance-isa-2027",
+   "kind": "original",
+   "group": "range-format",
+   "field": "checkedAtKst",
+   "before": "2026-12-30 04:05~04:25 KST",
+   "after": "2026-12-30 04:25 KST",
+   "afterFormat": "minute",
+   "basis": "checkedAtKst.rangeEnd",
+   "evidenceGrade": "A",
+   "evidence": {
+    "checkedAtKst": "2026-12-30 04:05~04:25 KST",
+    "originalRange": {
+     "date": "2026-12-30",
+     "start": "04:05",
+     "end": "04:25"
+    }
+   },
+   "note": "기존 checkedAtKst 범위 서식 '2026-12-30 04:05~04:25 KST'를 표준 단일 확인 시각으로 정규화했다. 확인 작업이 끝난 범위 종료 시각(04:25)을 채택했고 시작 시각(04:05)은 originalRange.start에 그대로 보존했다. 날짜·시각을 새로 만들거나 조정하지 않았다.",
+   "seq": 9
+  },
+  {
+   "id": "dpick-original-20261230-regional-love-voucher-2027-discount",
+   "kind": "original",
+   "group": "range-format",
+   "field": "checkedAtKst",
+   "before": "2026-12-30 04:05~04:25 KST",
+   "after": "2026-12-30 04:25 KST",
+   "afterFormat": "minute",
+   "basis": "checkedAtKst.rangeEnd",
+   "evidenceGrade": "A",
+   "evidence": {
+    "checkedAtKst": "2026-12-30 04:05~04:25 KST",
+    "originalRange": {
+     "date": "2026-12-30",
+     "start": "04:05",
+     "end": "04:25"
+    }
+   },
+   "note": "기존 checkedAtKst 범위 서식 '2026-12-30 04:05~04:25 KST'를 표준 단일 확인 시각으로 정규화했다. 확인 작업이 끝난 범위 종료 시각(04:25)을 채택했고 시작 시각(04:05)은 originalRange.start에 그대로 보존했다. 날짜·시각을 새로 만들거나 조정하지 않았다.",
+   "seq": 10
+  },
+  {
+   "id": "dpick-original-20261228-edentulous-implant-insurance",
+   "kind": "original",
+   "group": "range-format",
+   "field": "checkedAtKst",
+   "before": "2026-12-28 17:10~17:50 KST",
+   "after": "2026-12-28 17:50 KST",
+   "afterFormat": "minute",
+   "basis": "checkedAtKst.rangeEnd",
+   "evidenceGrade": "A",
+   "evidence": {
+    "checkedAtKst": "2026-12-28 17:10~17:50 KST",
+    "originalRange": {
+     "date": "2026-12-28",
+     "start": "17:10",
+     "end": "17:50"
+    }
+   },
+   "note": "기존 checkedAtKst 범위 서식 '2026-12-28 17:10~17:50 KST'를 표준 단일 확인 시각으로 정규화했다. 확인 작업이 끝난 범위 종료 시각(17:50)을 채택했고 시작 시각(17:10)은 originalRange.start에 그대로 보존했다. 날짜·시각을 새로 만들거나 조정하지 않았다.",
+   "seq": 11
+  },
+  {
+   "id": "dpick-batch-20261226-08-04-digital-piano-acoustic-guitar-apartment-floor-noise-practice-setup",
+   "kind": "hobby",
+   "group": "range-format",
+   "field": "checkedAtKst",
+   "before": "2026-12-26 05:35~06:40 KST",
+   "after": "2026-12-26 06:40 KST",
+   "afterFormat": "minute",
+   "basis": "checkedAtKst.rangeEnd",
+   "evidenceGrade": "A",
+   "evidence": {
+    "checkedAtKst": "2026-12-26 05:35~06:40 KST",
+    "originalRange": {
+     "date": "2026-12-26",
+     "start": "05:35",
+     "end": "06:40"
+    }
+   },
+   "note": "기존 checkedAtKst 범위 서식 '2026-12-26 05:35~06:40 KST'를 표준 단일 확인 시각으로 정규화했다. 확인 작업이 끝난 범위 종료 시각(06:40)을 채택했고 시작 시각(05:35)은 originalRange.start에 그대로 보존했다. 날짜·시각을 새로 만들거나 조정하지 않았다.",
+   "seq": 12
+  },
+  {
+   "id": "dpick-batch-20261226-08-03-mobile-id-government24-digital-wallet-phone-loss-security",
+   "kind": "original",
+   "group": "range-format",
+   "field": "checkedAtKst",
+   "before": "2026-12-26 05:35~06:40 KST",
+   "after": "2026-12-26 06:40 KST",
+   "afterFormat": "minute",
+   "basis": "checkedAtKst.rangeEnd",
+   "evidenceGrade": "A",
+   "evidence": {
+    "checkedAtKst": "2026-12-26 05:35~06:40 KST",
+    "originalRange": {
+     "date": "2026-12-26",
+     "start": "05:35",
+     "end": "06:40"
+    }
+   },
+   "note": "기존 checkedAtKst 범위 서식 '2026-12-26 05:35~06:40 KST'를 표준 단일 확인 시각으로 정규화했다. 확인 작업이 끝난 범위 종료 시각(06:40)을 채택했고 시작 시각(05:35)은 originalRange.start에 그대로 보존했다. 날짜·시각을 새로 만들거나 조정하지 않았다.",
+   "seq": 13
+  },
+  {
+   "id": "dpick-batch-20261226-08-02-thermos-lunchbox-electric-kettle-stainless-304-316-heatproof-glass",
+   "kind": "original",
+   "group": "range-format",
+   "field": "checkedAtKst",
+   "before": "2026-12-26 05:35~06:40 KST",
+   "after": "2026-12-26 06:40 KST",
+   "afterFormat": "minute",
+   "basis": "checkedAtKst.rangeEnd",
+   "evidenceGrade": "A",
+   "evidence": {
+    "checkedAtKst": "2026-12-26 05:35~06:40 KST",
+    "originalRange": {
+     "date": "2026-12-26",
+     "start": "05:35",
+     "end": "06:40"
+    }
+   },
+   "note": "기존 checkedAtKst 범위 서식 '2026-12-26 05:35~06:40 KST'를 표준 단일 확인 시각으로 정규화했다. 확인 작업이 끝난 범위 종료 시각(06:40)을 채택했고 시작 시각(05:35)은 originalRange.start에 그대로 보존했다. 날짜·시각을 새로 만들거나 조정하지 않았다.",
+   "seq": 14
+  },
+  {
+   "id": "dpick-batch-20261226-08-01-auto-insurance-renewal-special-clauses-driver-insurance",
+   "kind": "original",
+   "group": "range-format",
+   "field": "checkedAtKst",
+   "before": "2026-12-26 05:35~06:40 KST",
+   "after": "2026-12-26 06:40 KST",
+   "afterFormat": "minute",
+   "basis": "checkedAtKst.rangeEnd",
+   "evidenceGrade": "A",
+   "evidence": {
+    "checkedAtKst": "2026-12-26 05:35~06:40 KST",
+    "originalRange": {
+     "date": "2026-12-26",
+     "start": "05:35",
+     "end": "06:40"
+    }
+   },
+   "note": "기존 checkedAtKst 범위 서식 '2026-12-26 05:35~06:40 KST'를 표준 단일 확인 시각으로 정규화했다. 확인 작업이 끝난 범위 종료 시각(06:40)을 채택했고 시작 시각(05:35)은 originalRange.start에 그대로 보존했다. 날짜·시각을 새로 만들거나 조정하지 않았다.",
+   "seq": 15
+  },
+  {
+   "id": "dpick-batch-20261226-06-04-winter-water-propagation-terrarium-aroma-candle-safety",
+   "kind": "hobby",
+   "group": "range-format",
+   "field": "checkedAtKst",
+   "before": "2026-12-26 05:05~05:45 KST",
+   "after": "2026-12-26 05:45 KST",
+   "afterFormat": "minute",
+   "basis": "checkedAtKst.rangeEnd",
+   "evidenceGrade": "A",
+   "evidence": {
+    "checkedAtKst": "2026-12-26 05:05~05:45 KST",
+    "originalRange": {
+     "date": "2026-12-26",
+     "start": "05:05",
+     "end": "05:45"
+    }
+   },
+   "note": "기존 checkedAtKst 범위 서식 '2026-12-26 05:05~05:45 KST'를 표준 단일 확인 시각으로 정규화했다. 확인 작업이 끝난 범위 종료 시각(05:45)을 채택했고 시작 시각(05:05)은 originalRange.start에 그대로 보존했다. 날짜·시각을 새로 만들거나 조정하지 않았다.",
+   "seq": 16
+  },
+  {
+   "id": "dpick-batch-20261226-06-03-led-desk-lamp-monitor-distance-arm-eye-strain",
+   "kind": "original",
+   "group": "range-format",
+   "field": "checkedAtKst",
+   "before": "2026-12-26 05:05~05:45 KST",
+   "after": "2026-12-26 05:45 KST",
+   "afterFormat": "minute",
+   "basis": "checkedAtKst.rangeEnd",
+   "evidenceGrade": "A",
+   "evidence": {
+    "checkedAtKst": "2026-12-26 05:05~05:45 KST",
+    "originalRange": {
+     "date": "2026-12-26",
+     "start": "05:05",
+     "end": "05:45"
+    }
+   },
+   "note": "기존 checkedAtKst 범위 서식 '2026-12-26 05:05~05:45 KST'를 표준 단일 확인 시각으로 정규화했다. 확인 작업이 끝난 범위 종료 시각(05:45)을 채택했고 시작 시각(05:05)은 originalRange.start에 그대로 보존했다. 날짜·시각을 새로 만들거나 조정하지 않았다.",
+   "seq": 17
+  },
+  {
+   "id": "dpick-batch-20261226-06-02-winter-knit-puffer-leather-care-static-lint-dryerballs",
+   "kind": "original",
+   "group": "range-format",
+   "field": "checkedAtKst",
+   "before": "2026-12-26 05:05~05:45 KST",
+   "after": "2026-12-26 05:45 KST",
+   "afterFormat": "minute",
+   "basis": "checkedAtKst.rangeEnd",
+   "evidenceGrade": "A",
+   "evidence": {
+    "checkedAtKst": "2026-12-26 05:05~05:45 KST",
+    "originalRange": {
+     "date": "2026-12-26",
+     "start": "05:05",
+     "end": "05:45"
+    }
+   },
+   "note": "기존 checkedAtKst 범위 서식 '2026-12-26 05:05~05:45 KST'를 표준 단일 확인 시각으로 정규화했다. 확인 작업이 끝난 범위 종료 시각(05:45)을 채택했고 시작 시각(05:05)은 originalRange.start에 그대로 보존했다. 날짜·시각을 새로 만들거나 조정하지 않았다.",
+   "seq": 18
+  },
+  {
+   "id": "dpick-batch-20261226-06-01-child-tax-credit-childcare-allowance-parent-benefit",
+   "kind": "original",
+   "group": "range-format",
+   "field": "checkedAtKst",
+   "before": "2026-12-26 05:05~05:45 KST",
+   "after": "2026-12-26 05:45 KST",
+   "afterFormat": "minute",
+   "basis": "checkedAtKst.rangeEnd",
+   "evidenceGrade": "A",
+   "evidence": {
+    "checkedAtKst": "2026-12-26 05:05~05:45 KST",
+    "originalRange": {
+     "date": "2026-12-26",
+     "start": "05:05",
+     "end": "05:45"
+    }
+   },
+   "note": "기존 checkedAtKst 범위 서식 '2026-12-26 05:05~05:45 KST'를 표준 단일 확인 시각으로 정규화했다. 확인 작업이 끝난 범위 종료 시각(05:45)을 채택했고 시작 시각(05:05)은 originalRange.start에 그대로 보존했다. 날짜·시각을 새로 만들거나 조정하지 않았다.",
+   "seq": 19
+  },
+  {
+   "id": "dpick-batch-20261226-05-01-pension-withdrawal-health-insurance",
+   "kind": "original",
+   "group": "range-format",
+   "field": "checkedAtKst",
+   "before": "2026-12-26 05:00~06:10 KST",
+   "after": "2026-12-26 06:10 KST",
+   "afterFormat": "minute",
+   "basis": "checkedAtKst.rangeEnd",
+   "evidenceGrade": "A",
+   "evidence": {
+    "checkedAtKst": "2026-12-26 05:00~06:10 KST",
+    "originalRange": {
+     "date": "2026-12-26",
+     "start": "05:00",
+     "end": "06:10"
+    }
+   },
+   "note": "기존 checkedAtKst 범위 서식 '2026-12-26 05:00~06:10 KST'를 표준 단일 확인 시각으로 정규화했다. 확인 작업이 끝난 범위 종료 시각(06:10)을 채택했고 시작 시각(05:00)은 originalRange.start에 그대로 보존했다. 날짜·시각을 새로 만들거나 조정하지 않았다.",
+   "seq": 20
+  },
+  {
+   "id": "dpick-batch-20261226-05-02-winter-window-insulation-diy",
+   "kind": "original",
+   "group": "range-format",
+   "field": "checkedAtKst",
+   "before": "2026-12-26 05:00~06:10 KST",
+   "after": "2026-12-26 06:10 KST",
+   "afterFormat": "minute",
+   "basis": "checkedAtKst.rangeEnd",
+   "evidenceGrade": "A",
+   "evidence": {
+    "checkedAtKst": "2026-12-26 05:00~06:10 KST",
+    "originalRange": {
+     "date": "2026-12-26",
+     "start": "05:00",
+     "end": "06:10"
+    }
+   },
+   "note": "기존 checkedAtKst 범위 서식 '2026-12-26 05:00~06:10 KST'를 표준 단일 확인 시각으로 정규화했다. 확인 작업이 끝난 범위 종료 시각(06:10)을 채택했고 시작 시각(05:00)은 originalRange.start에 그대로 보존했다. 날짜·시각을 새로 만들거나 조정하지 않았다.",
+   "seq": 21
+  },
+  {
+   "id": "dpick-batch-20261226-05-03-wifi-6e-mesh-router-security",
+   "kind": "original",
+   "group": "range-format",
+   "field": "checkedAtKst",
+   "before": "2026-12-26 05:00~06:10 KST",
+   "after": "2026-12-26 06:10 KST",
+   "afterFormat": "minute",
+   "basis": "checkedAtKst.rangeEnd",
+   "evidenceGrade": "A",
+   "evidence": {
+    "checkedAtKst": "2026-12-26 05:00~06:10 KST",
+    "originalRange": {
+     "date": "2026-12-26",
+     "start": "05:00",
+     "end": "06:10"
+    }
+   },
+   "note": "기존 checkedAtKst 범위 서식 '2026-12-26 05:00~06:10 KST'를 표준 단일 확인 시각으로 정규화했다. 확인 작업이 끝난 범위 종료 시각(06:10)을 채택했고 시작 시각(05:00)은 originalRange.start에 그대로 보존했다. 날짜·시각을 새로 만들거나 조정하지 않았다.",
+   "seq": 22
+  },
+  {
+   "id": "dpick-batch-20261226-05-04-year-end-recovery-gut-liver-sleep-routine",
+   "kind": "original",
+   "group": "range-format",
+   "field": "checkedAtKst",
+   "before": "2026-12-26 05:00~06:10 KST",
+   "after": "2026-12-26 06:10 KST",
+   "afterFormat": "minute",
+   "basis": "checkedAtKst.rangeEnd",
+   "evidenceGrade": "A",
+   "evidence": {
+    "checkedAtKst": "2026-12-26 05:00~06:10 KST",
+    "originalRange": {
+     "date": "2026-12-26",
+     "start": "05:00",
+     "end": "06:10"
+    }
+   },
+   "note": "기존 checkedAtKst 범위 서식 '2026-12-26 05:00~06:10 KST'를 표준 단일 확인 시각으로 정규화했다. 확인 작업이 끝난 범위 종료 시각(06:10)을 채택했고 시작 시각(05:00)은 originalRange.start에 그대로 보존했다. 날짜·시각을 새로 만들거나 조정하지 않았다.",
+   "seq": 23
+  },
+  {
+   "id": "dpick-batch-20261226-04-04-airfryer-oven-homebaking-safety-cleaning",
+   "kind": "hobby",
+   "group": "range-format",
+   "field": "checkedAtKst",
+   "before": "2026-12-26 04:50~05:10 KST",
+   "after": "2026-12-26 05:10 KST",
+   "afterFormat": "minute",
+   "basis": "checkedAtKst.rangeEnd",
+   "evidenceGrade": "A",
+   "evidence": {
+    "checkedAtKst": "2026-12-26 04:50~05:10 KST",
+    "originalRange": {
+     "date": "2026-12-26",
+     "start": "04:50",
+     "end": "05:10"
+    }
+   },
+   "note": "기존 checkedAtKst 범위 서식 '2026-12-26 04:50~05:10 KST'를 표준 단일 확인 시각으로 정규화했다. 확인 작업이 끝난 범위 종료 시각(05:10)을 채택했고 시작 시각(04:50)은 originalRange.start에 그대로 보존했다. 날짜·시각을 새로 만들거나 조정하지 않았다.",
+   "seq": 24
+  },
+  {
+   "id": "dpick-batch-20261226-04-03-power-strip-smartplug-powerbank-kc-fire-safety",
+   "kind": "original",
+   "group": "range-format",
+   "field": "checkedAtKst",
+   "before": "2026-12-26 04:50~05:10 KST",
+   "after": "2026-12-26 05:10 KST",
+   "afterFormat": "minute",
+   "basis": "checkedAtKst.rangeEnd",
+   "evidenceGrade": "A",
+   "evidence": {
+    "checkedAtKst": "2026-12-26 04:50~05:10 KST",
+    "originalRange": {
+     "date": "2026-12-26",
+     "start": "04:50",
+     "end": "05:10"
+    }
+   },
+   "note": "기존 checkedAtKst 범위 서식 '2026-12-26 04:50~05:10 KST'를 표준 단일 확인 시각으로 정규화했다. 확인 작업이 끝난 범위 종료 시각(05:10)을 채택했고 시작 시각(04:50)은 originalRange.start에 그대로 보존했다. 날짜·시각을 새로 만들거나 조정하지 않았다.",
+   "seq": 25
+  },
+  {
+   "id": "dpick-batch-20261226-04-02-transit-refund-moducard-climatepass-compare",
+   "kind": "original",
+   "group": "range-format",
+   "field": "checkedAtKst",
+   "before": "2026-12-26 04:50~05:10 KST",
+   "after": "2026-12-26 05:10 KST",
+   "afterFormat": "minute",
+   "basis": "checkedAtKst.rangeEnd",
+   "evidenceGrade": "A",
+   "evidence": {
+    "checkedAtKst": "2026-12-26 04:50~05:10 KST",
+    "originalRange": {
+     "date": "2026-12-26",
+     "start": "04:50",
+     "end": "05:10"
+    }
+   },
+   "note": "기존 checkedAtKst 범위 서식 '2026-12-26 04:50~05:10 KST'를 표준 단일 확인 시각으로 정규화했다. 확인 작업이 끝난 범위 종료 시각(05:10)을 채택했고 시작 시각(04:50)은 originalRange.start에 그대로 보존했다. 날짜·시각을 새로 만들거나 조정하지 않았다.",
+   "seq": 26
+  },
+  {
+   "id": "dpick-batch-20261226-04-01-winter-ice-fall-prevention-boots-icers",
+   "kind": "original",
+   "group": "range-format",
+   "field": "checkedAtKst",
+   "before": "2026-12-26 04:50~05:10 KST",
+   "after": "2026-12-26 05:10 KST",
+   "afterFormat": "minute",
+   "basis": "checkedAtKst.rangeEnd",
+   "evidenceGrade": "A",
+   "evidence": {
+    "checkedAtKst": "2026-12-26 04:50~05:10 KST",
+    "originalRange": {
+     "date": "2026-12-26",
+     "start": "04:50",
+     "end": "05:10"
+    }
+   },
+   "note": "기존 checkedAtKst 범위 서식 '2026-12-26 04:50~05:10 KST'를 표준 단일 확인 시각으로 정규화했다. 확인 작업이 끝난 범위 종료 시각(05:10)을 채택했고 시작 시각(04:50)은 originalRange.start에 그대로 보존했다. 날짜·시각을 새로 만들거나 조정하지 않았다.",
+   "seq": 27
+  },
+  {
+   "id": "dpick-batch-20261226-03-04-telecom-ott-subscription-diet",
+   "kind": "original",
+   "group": "range-format",
+   "field": "checkedAtKst",
+   "before": "2026-12-26 04:40~05:20 KST",
+   "after": "2026-12-26 05:20 KST",
+   "afterFormat": "minute",
+   "basis": "checkedAtKst.rangeEnd",
+   "evidenceGrade": "A",
+   "evidence": {
+    "checkedAtKst": "2026-12-26 04:40~05:20 KST",
+    "originalRange": {
+     "date": "2026-12-26",
+     "start": "04:40",
+     "end": "05:20"
+    }
+   },
+   "note": "기존 checkedAtKst 범위 서식 '2026-12-26 04:40~05:20 KST'를 표준 단일 확인 시각으로 정규화했다. 확인 작업이 끝난 범위 종료 시각(05:20)을 채택했고 시작 시각(04:40)은 originalRange.start에 그대로 보존했다. 날짜·시각을 새로 만들거나 조정하지 않았다.",
+   "seq": 28
+  },
+  {
+   "id": "dpick-batch-20261226-03-03-boardgame-jigsaw-puzzle-guide",
+   "kind": "hobby",
+   "group": "range-format",
+   "field": "checkedAtKst",
+   "before": "2026-12-26 04:40~05:20 KST",
+   "after": "2026-12-26 05:20 KST",
+   "afterFormat": "minute",
+   "basis": "checkedAtKst.rangeEnd",
+   "evidenceGrade": "A",
+   "evidence": {
+    "checkedAtKst": "2026-12-26 04:40~05:20 KST",
+    "originalRange": {
+     "date": "2026-12-26",
+     "start": "04:40",
+     "end": "05:20"
+    }
+   },
+   "note": "기존 checkedAtKst 범위 서식 '2026-12-26 04:40~05:20 KST'를 표준 단일 확인 시각으로 정규화했다. 확인 작업이 끝난 범위 종료 시각(05:20)을 채택했고 시작 시각(04:40)은 originalRange.start에 그대로 보존했다. 날짜·시각을 새로 만들거나 조정하지 않았다.",
+   "seq": 29
+  },
+  {
+   "id": "dpick-batch-20261226-03-02-dishwasher-vs-food-waste-processor",
+   "kind": "original",
+   "group": "range-format",
+   "field": "checkedAtKst",
+   "before": "2026-12-26 04:40~05:20 KST",
+   "after": "2026-12-26 05:20 KST",
+   "afterFormat": "minute",
+   "basis": "checkedAtKst.rangeEnd",
+   "evidenceGrade": "A",
+   "evidence": {
+    "checkedAtKst": "2026-12-26 04:40~05:20 KST",
+    "originalRange": {
+     "date": "2026-12-26",
+     "start": "04:40",
+     "end": "05:20"
+    }
+   },
+   "note": "기존 checkedAtKst 범위 서식 '2026-12-26 04:40~05:20 KST'를 표준 단일 확인 시각으로 정규화했다. 확인 작업이 끝난 범위 종료 시각(05:20)을 채택했고 시작 시각(04:40)은 originalRange.start에 그대로 보존했다. 날짜·시각을 새로 만들거나 조정하지 않았다.",
+   "seq": 30
+  },
+  {
+   "id": "dpick-batch-20261226-03-01-winter-onsen-rail-trip",
+   "kind": "original",
+   "group": "range-format",
+   "field": "checkedAtKst",
+   "before": "2026-12-26 04:40~05:20 KST",
+   "after": "2026-12-26 05:20 KST",
+   "afterFormat": "minute",
+   "basis": "checkedAtKst.rangeEnd",
+   "evidenceGrade": "A",
+   "evidence": {
+    "checkedAtKst": "2026-12-26 04:40~05:20 KST",
+    "originalRange": {
+     "date": "2026-12-26",
+     "start": "04:40",
+     "end": "05:20"
+    }
+   },
+   "note": "기존 checkedAtKst 범위 서식 '2026-12-26 04:40~05:20 KST'를 표준 단일 확인 시각으로 정규화했다. 확인 작업이 끝난 범위 종료 시각(05:20)을 채택했고 시작 시각(04:40)은 originalRange.start에 그대로 보존했다. 날짜·시각을 새로 만들거나 조정하지 않았다.",
+   "seq": 31
+  },
+  {
+   "id": "dpick-batch-20261226-02-04-winter-ebook-audiobook-library",
+   "kind": "hobby",
+   "group": "range-format",
+   "field": "checkedAtKst",
+   "before": "2026-12-26 04:00~04:40 KST",
+   "after": "2026-12-26 04:40 KST",
+   "afterFormat": "minute",
+   "basis": "checkedAtKst.rangeEnd",
+   "evidenceGrade": "A",
+   "evidence": {
+    "checkedAtKst": "2026-12-26 04:00~04:40 KST",
+    "originalRange": {
+     "date": "2026-12-26",
+     "start": "04:00",
+     "end": "04:40"
+    }
+   },
+   "note": "기존 checkedAtKst 범위 서식 '2026-12-26 04:00~04:40 KST'를 표준 단일 확인 시각으로 정규화했다. 확인 작업이 끝난 범위 종료 시각(04:40)을 채택했고 시작 시각(04:00)은 originalRange.start에 그대로 보존했다. 날짜·시각을 새로 만들거나 조정하지 않았다.",
+   "seq": 32
+  },
+  {
+   "id": "dpick-batch-20261226-02-03-winter-humidity-skin-respiratory-water",
+   "kind": "original",
+   "group": "range-format",
+   "field": "checkedAtKst",
+   "before": "2026-12-26 04:00~04:40 KST",
+   "after": "2026-12-26 04:40 KST",
+   "afterFormat": "minute",
+   "basis": "checkedAtKst.rangeEnd",
+   "evidenceGrade": "A",
+   "evidence": {
+    "checkedAtKst": "2026-12-26 04:00~04:40 KST",
+    "originalRange": {
+     "date": "2026-12-26",
+     "start": "04:00",
+     "end": "04:40"
+    }
+   },
+   "note": "기존 checkedAtKst 범위 서식 '2026-12-26 04:00~04:40 KST'를 표준 단일 확인 시각으로 정규화했다. 확인 작업이 끝난 범위 종료 시각(04:40)을 채택했고 시작 시각(04:00)은 originalRange.start에 그대로 보존했다. 날짜·시각을 새로 만들거나 조정하지 않았다.",
+   "seq": 33
+  },
+  {
+   "id": "dpick-batch-20261226-02-02-winter-car-deicer-chain-washer",
+   "kind": "original",
+   "group": "range-format",
+   "field": "checkedAtKst",
+   "before": "2026-12-26 04:00~04:40 KST",
+   "after": "2026-12-26 04:40 KST",
+   "afterFormat": "minute",
+   "basis": "checkedAtKst.rangeEnd",
+   "evidenceGrade": "A",
+   "evidence": {
+    "checkedAtKst": "2026-12-26 04:00~04:40 KST",
+    "originalRange": {
+     "date": "2026-12-26",
+     "start": "04:00",
+     "end": "04:40"
+    }
+   },
+   "note": "기존 checkedAtKst 범위 서식 '2026-12-26 04:00~04:40 KST'를 표준 단일 확인 시각으로 정규화했다. 확인 작업이 끝난 범위 종료 시각(04:40)을 채택했고 시작 시각(04:00)은 originalRange.start에 그대로 보존했다. 날짜·시각을 새로 만들거나 조정하지 않았다.",
+   "seq": 34
+  },
+  {
+   "id": "dpick-batch-20261226-02-01-youth-savings-compare",
+   "kind": "original",
+   "group": "range-format",
+   "field": "checkedAtKst",
+   "before": "2026-12-26 04:00~04:40 KST",
+   "after": "2026-12-26 04:40 KST",
+   "afterFormat": "minute",
+   "basis": "checkedAtKst.rangeEnd",
+   "evidenceGrade": "A",
+   "evidence": {
+    "checkedAtKst": "2026-12-26 04:00~04:40 KST",
+    "originalRange": {
+     "date": "2026-12-26",
+     "start": "04:00",
+     "end": "04:40"
+    }
+   },
+   "note": "기존 checkedAtKst 범위 서식 '2026-12-26 04:00~04:40 KST'를 표준 단일 확인 시각으로 정규화했다. 확인 작업이 끝난 범위 종료 시각(04:40)을 채택했고 시작 시각(04:00)은 originalRange.start에 그대로 보존했다. 날짜·시각을 새로 만들거나 조정하지 않았다.",
+   "seq": 35
+  },
+  {
+   "id": "dpick-batch-20261226-01-04-photo-backup-account-security",
+   "kind": "original",
+   "group": "range-format",
+   "field": "checkedAtKst",
+   "before": "2026-12-26 04:00~04:40 KST",
+   "after": "2026-12-26 04:40 KST",
+   "afterFormat": "minute",
+   "basis": "checkedAtKst.rangeEnd",
+   "evidenceGrade": "A",
+   "evidence": {
+    "checkedAtKst": "2026-12-26 04:00~04:40 KST",
+    "originalRange": {
+     "date": "2026-12-26",
+     "start": "04:00",
+     "end": "04:40"
+    }
+   },
+   "note": "기존 checkedAtKst 범위 서식 '2026-12-26 04:00~04:40 KST'를 표준 단일 확인 시각으로 정규화했다. 확인 작업이 끝난 범위 종료 시각(04:40)을 채택했고 시작 시각(04:00)은 originalRange.start에 그대로 보존했다. 날짜·시각을 새로 만들거나 조정하지 않았다.",
+   "seq": 36
+  },
+  {
+   "id": "dpick-batch-20261226-01-03-winter-condensation-boiler",
+   "kind": "original",
+   "group": "range-format",
+   "field": "checkedAtKst",
+   "before": "2026-12-26 04:00~04:40 KST",
+   "after": "2026-12-26 04:40 KST",
+   "afterFormat": "minute",
+   "basis": "checkedAtKst.rangeEnd",
+   "evidenceGrade": "A",
+   "evidence": {
+    "checkedAtKst": "2026-12-26 04:00~04:40 KST",
+    "originalRange": {
+     "date": "2026-12-26",
+     "start": "04:00",
+     "end": "04:40"
+    }
+   },
+   "note": "기존 checkedAtKst 범위 서식 '2026-12-26 04:00~04:40 KST'를 표준 단일 확인 시각으로 정규화했다. 확인 작업이 끝난 범위 종료 시각(04:40)을 채택했고 시작 시각(04:00)은 originalRange.start에 그대로 보존했다. 날짜·시각을 새로 만들거나 조정하지 않았다.",
+   "seq": 37
+  },
+  {
+   "id": "dpick-batch-20261226-01-02-cleaning-dryer-running-cost",
+   "kind": "original",
+   "group": "range-format",
+   "field": "checkedAtKst",
+   "before": "2026-12-26 04:00~04:40 KST",
+   "after": "2026-12-26 04:40 KST",
+   "afterFormat": "minute",
+   "basis": "checkedAtKst.rangeEnd",
+   "evidenceGrade": "A",
+   "evidence": {
+    "checkedAtKst": "2026-12-26 04:00~04:40 KST",
+    "originalRange": {
+     "date": "2026-12-26",
+     "start": "04:00",
+     "end": "04:40"
+    }
+   },
+   "note": "기존 checkedAtKst 범위 서식 '2026-12-26 04:00~04:40 KST'를 표준 단일 확인 시각으로 정규화했다. 확인 작업이 끝난 범위 종료 시각(04:40)을 채택했고 시작 시각(04:00)은 originalRange.start에 그대로 보존했다. 날짜·시각을 새로 만들거나 조정하지 않았다.",
+   "seq": 38
+  },
+  {
+   "id": "dpick-batch-20261226-01-01-silson-yearend-claim",
+   "kind": "original",
+   "group": "range-format",
+   "field": "checkedAtKst",
+   "before": "2026-12-26 04:00~04:40 KST",
+   "after": "2026-12-26 04:40 KST",
+   "afterFormat": "minute",
+   "basis": "checkedAtKst.rangeEnd",
+   "evidenceGrade": "A",
+   "evidence": {
+    "checkedAtKst": "2026-12-26 04:00~04:40 KST",
+    "originalRange": {
+     "date": "2026-12-26",
+     "start": "04:00",
+     "end": "04:40"
+    }
+   },
+   "note": "기존 checkedAtKst 범위 서식 '2026-12-26 04:00~04:40 KST'를 표준 단일 확인 시각으로 정규화했다. 확인 작업이 끝난 범위 종료 시각(04:40)을 채택했고 시작 시각(04:00)은 originalRange.start에 그대로 보존했다. 날짜·시각을 새로 만들거나 조정하지 않았다.",
+   "seq": 39
+  },
+  {
+   "id": "dpick-hobby-20261225-05-winter-home-training-running-gear",
+   "kind": "hobby",
+   "group": "range-format",
+   "field": "checkedAtKst",
+   "before": "2026-12-25 21:00~21:45 KST",
+   "after": "2026-12-25 21:45 KST",
+   "afterFormat": "minute",
+   "basis": "checkedAtKst.rangeEnd",
+   "evidenceGrade": "A",
+   "evidence": {
+    "checkedAtKst": "2026-12-25 21:00~21:45 KST",
+    "originalRange": {
+     "date": "2026-12-25",
+     "start": "21:00",
+     "end": "21:45"
+    }
+   },
+   "note": "기존 checkedAtKst 범위 서식 '2026-12-25 21:00~21:45 KST'를 표준 단일 확인 시각으로 정규화했다. 확인 작업이 끝난 범위 종료 시각(21:45)을 채택했고 시작 시각(21:00)은 originalRange.start에 그대로 보존했다. 날짜·시각을 새로 만들거나 조정하지 않았다.",
+   "seq": 40
+  },
+  {
+   "id": "dpick-hobby-20261225-04-urban-sketching-beginner-kit",
+   "kind": "hobby",
+   "group": "range-format",
+   "field": "checkedAtKst",
+   "before": "2026-12-25 21:00~21:45 KST",
+   "after": "2026-12-25 21:45 KST",
+   "afterFormat": "minute",
+   "basis": "checkedAtKst.rangeEnd",
+   "evidenceGrade": "A",
+   "evidence": {
+    "checkedAtKst": "2026-12-25 21:00~21:45 KST",
+    "originalRange": {
+     "date": "2026-12-25",
+     "start": "21:00",
+     "end": "21:45"
+    }
+   },
+   "note": "기존 checkedAtKst 범위 서식 '2026-12-25 21:00~21:45 KST'를 표준 단일 확인 시각으로 정규화했다. 확인 작업이 끝난 범위 종료 시각(21:45)을 채택했고 시작 시각(21:00)은 originalRange.start에 그대로 보존했다. 날짜·시각을 새로 만들거나 조정하지 않았다.",
+   "seq": 41
+  },
+  {
+   "id": "dpick-hobby-20261225-03-hand-drip-coffee-beginner",
+   "kind": "hobby",
+   "group": "range-format",
+   "field": "checkedAtKst",
+   "before": "2026-12-25 21:00~21:45 KST",
+   "after": "2026-12-25 21:45 KST",
+   "afterFormat": "minute",
+   "basis": "checkedAtKst.rangeEnd",
+   "evidenceGrade": "A",
+   "evidence": {
+    "checkedAtKst": "2026-12-25 21:00~21:45 KST",
+    "originalRange": {
+     "date": "2026-12-25",
+     "start": "21:00",
+     "end": "21:45"
+    }
+   },
+   "note": "기존 checkedAtKst 범위 서식 '2026-12-25 21:00~21:45 KST'를 표준 단일 확인 시각으로 정규화했다. 확인 작업이 끝난 범위 종료 시각(21:45)을 채택했고 시작 시각(21:00)은 originalRange.start에 그대로 보존했다. 날짜·시각을 새로 만들거나 조정하지 않았다.",
+   "seq": 42
+  },
+  {
+   "id": "dpick-hobby-20261225-02-winter-night-phone-photography",
+   "kind": "hobby",
+   "group": "range-format",
+   "field": "checkedAtKst",
+   "before": "2026-12-25 21:00~21:45 KST",
+   "after": "2026-12-25 21:45 KST",
+   "afterFormat": "minute",
+   "basis": "checkedAtKst.rangeEnd",
+   "evidenceGrade": "A",
+   "evidence": {
+    "checkedAtKst": "2026-12-25 21:00~21:45 KST",
+    "originalRange": {
+     "date": "2026-12-25",
+     "start": "21:00",
+     "end": "21:45"
+    }
+   },
+   "note": "기존 checkedAtKst 범위 서식 '2026-12-25 21:00~21:45 KST'를 표준 단일 확인 시각으로 정규화했다. 확인 작업이 끝난 범위 종료 시각(21:45)을 채택했고 시작 시각(21:00)은 originalRange.start에 그대로 보존했다. 날짜·시각을 새로 만들거나 조정하지 않았다.",
+   "seq": 43
+  },
+  {
+   "id": "dpick-hobby-20261225-01-winter-indoor-gardening",
+   "kind": "hobby",
+   "group": "range-format",
+   "field": "checkedAtKst",
+   "before": "2026-12-25 21:00~21:45 KST",
+   "after": "2026-12-25 21:45 KST",
+   "afterFormat": "minute",
+   "basis": "checkedAtKst.rangeEnd",
+   "evidenceGrade": "A",
+   "evidence": {
+    "checkedAtKst": "2026-12-25 21:00~21:45 KST",
+    "originalRange": {
+     "date": "2026-12-25",
+     "start": "21:00",
+     "end": "21:45"
+    }
+   },
+   "note": "기존 checkedAtKst 범위 서식 '2026-12-25 21:00~21:45 KST'를 표준 단일 확인 시각으로 정규화했다. 확인 작업이 끝난 범위 종료 시각(21:45)을 채택했고 시작 시각(21:00)은 originalRange.start에 그대로 보존했다. 날짜·시각을 새로 만들거나 조정하지 않았다.",
+   "seq": 44
+  },
+  {
+   "id": "dpick-festival-20261224-01-winter-open-festivals",
+   "kind": "festival",
+   "group": "range-format",
+   "field": "checkedAtKst",
+   "before": "2026-12-24 14:05~15:05 KST",
+   "after": "2026-12-24 15:05 KST",
+   "afterFormat": "minute",
+   "basis": "checkedAtKst.rangeEnd",
+   "evidenceGrade": "A",
+   "evidence": {
+    "checkedAtKst": "2026-12-24 14:05~15:05 KST",
+    "originalRange": {
+     "date": "2026-12-24",
+     "start": "14:05",
+     "end": "15:05"
+    }
+   },
+   "note": "기존 checkedAtKst 범위 서식 '2026-12-24 14:05~15:05 KST'를 표준 단일 확인 시각으로 정규화했다. 확인 작업이 끝난 범위 종료 시각(15:05)을 채택했고 시작 시각(14:05)은 originalRange.start에 그대로 보존했다. 날짜·시각을 새로 만들거나 조정하지 않았다.",
+   "seq": 45
+  },
+  {
+   "id": "dpick-gov-20261221-03-foodvoucher-2027",
+   "kind": "gov",
+   "group": "range-format",
+   "field": "checkedAtKst",
+   "before": "2026-12-22 19:32~19:40 KST",
+   "after": "2026-12-22 19:40 KST",
+   "afterFormat": "minute",
+   "basis": "checkedAtKst.rangeEnd",
+   "evidenceGrade": "A",
+   "evidence": {
+    "checkedAtKst": "2026-12-22 19:32~19:40 KST",
+    "originalRange": {
+     "date": "2026-12-22",
+     "start": "19:32",
+     "end": "19:40"
+    }
+   },
+   "note": "기존 checkedAtKst 범위 서식 '2026-12-22 19:32~19:40 KST'를 표준 단일 확인 시각으로 정규화했다. 확인 작업이 끝난 범위 종료 시각(19:40)을 채택했고 시작 시각(19:32)은 originalRange.start에 그대로 보존했다. 날짜·시각을 새로 만들거나 조정하지 않았다.",
+   "seq": 46
+  },
+  {
+   "id": "dpick-recipe-20261222-01-dakbokkeumtang",
+   "kind": "recipe",
+   "group": "range-format",
+   "field": "checkedAtKst",
+   "before": "2026-12-22 23:10~23:20 KST",
+   "after": "2026-12-22 23:20 KST",
+   "afterFormat": "minute",
+   "basis": "checkedAtKst.rangeEnd",
+   "evidenceGrade": "A",
+   "evidence": {
+    "checkedAtKst": "2026-12-22 23:10~23:20 KST",
+    "originalRange": {
+     "date": "2026-12-22",
+     "start": "23:10",
+     "end": "23:20"
+    }
+   },
+   "note": "기존 checkedAtKst 범위 서식 '2026-12-22 23:10~23:20 KST'를 표준 단일 확인 시각으로 정규화했다. 확인 작업이 끝난 범위 종료 시각(23:20)을 채택했고 시작 시각(23:10)은 originalRange.start에 그대로 보존했다. 날짜·시각을 새로 만들거나 조정하지 않았다.",
+   "seq": 47
+  },
+  {
+   "id": "dpick-hobby-20261222-01-indoor-plants",
+   "kind": "hobby",
+   "group": "range-format",
+   "field": "checkedAtKst",
+   "before": "2026-12-22 23:10~23:25 KST",
+   "after": "2026-12-22 23:25 KST",
+   "afterFormat": "minute",
+   "basis": "checkedAtKst.rangeEnd",
+   "evidenceGrade": "A",
+   "evidence": {
+    "checkedAtKst": "2026-12-22 23:10~23:25 KST",
+    "originalRange": {
+     "date": "2026-12-22",
+     "start": "23:10",
+     "end": "23:25"
+    }
+   },
+   "note": "기존 checkedAtKst 범위 서식 '2026-12-22 23:10~23:25 KST'를 표준 단일 확인 시각으로 정규화했다. 확인 작업이 끝난 범위 종료 시각(23:25)을 채택했고 시작 시각(23:10)은 originalRange.start에 그대로 보존했다. 날짜·시각을 새로 만들거나 조정하지 않았다.",
+   "seq": 48
+  },
+  {
+   "id": "dpick-festival-20261222-01-hwacheon-sancheoneo",
+   "kind": "festival",
+   "group": "range-format",
+   "field": "checkedAtKst",
+   "before": "2026-12-22 23:23~23:45 KST",
+   "after": "2026-12-22 23:45 KST",
+   "afterFormat": "minute",
+   "basis": "checkedAtKst.rangeEnd",
+   "evidenceGrade": "A",
+   "evidence": {
+    "checkedAtKst": "2026-12-22 23:23~23:45 KST",
+    "originalRange": {
+     "date": "2026-12-22",
+     "start": "23:23",
+     "end": "23:45"
+    }
+   },
+   "note": "기존 checkedAtKst 범위 서식 '2026-12-22 23:23~23:45 KST'를 표준 단일 확인 시각으로 정규화했다. 확인 작업이 끝난 범위 종료 시각(23:45)을 채택했고 시작 시각(23:23)은 originalRange.start에 그대로 보존했다. 날짜·시각을 새로 만들거나 조정하지 않았다.",
+   "seq": 49
+  },
+  {
+   "id": "dpick-recipe-20261222-02-kimchijjigae",
+   "kind": "recipe",
+   "group": "range-format",
+   "field": "checkedAtKst",
+   "before": "2026-12-22 23:32~23:37 KST",
+   "after": "2026-12-22 23:37 KST",
+   "afterFormat": "minute",
+   "basis": "checkedAtKst.rangeEnd",
+   "evidenceGrade": "A",
+   "evidence": {
+    "checkedAtKst": "2026-12-22 23:32~23:37 KST",
+    "originalRange": {
+     "date": "2026-12-22",
+     "start": "23:32",
+     "end": "23:37"
+    }
+   },
+   "note": "기존 checkedAtKst 범위 서식 '2026-12-22 23:32~23:37 KST'를 표준 단일 확인 시각으로 정규화했다. 확인 작업이 끝난 범위 종료 시각(23:37)을 채택했고 시작 시각(23:32)은 originalRange.start에 그대로 보존했다. 날짜·시각을 새로 만들거나 조정하지 않았다.",
+   "seq": 50
+  },
+  {
+   "id": "dpick-recipe-20261222-03-jeyukbokkeum",
+   "kind": "recipe",
+   "group": "range-format",
+   "field": "checkedAtKst",
+   "before": "2026-12-22 23:32~23:37 KST",
+   "after": "2026-12-22 23:37 KST",
+   "afterFormat": "minute",
+   "basis": "checkedAtKst.rangeEnd",
+   "evidenceGrade": "A",
+   "evidence": {
+    "checkedAtKst": "2026-12-22 23:32~23:37 KST",
+    "originalRange": {
+     "date": "2026-12-22",
+     "start": "23:32",
+     "end": "23:37"
+    }
+   },
+   "note": "기존 checkedAtKst 범위 서식 '2026-12-22 23:32~23:37 KST'를 표준 단일 확인 시각으로 정규화했다. 확인 작업이 끝난 범위 종료 시각(23:37)을 채택했고 시작 시각(23:32)은 originalRange.start에 그대로 보존했다. 날짜·시각을 새로 만들거나 조정하지 않았다.",
+   "seq": 51
+  },
+  {
+   "id": "dpick-recipe-20261222-04-doenjangjjigae",
+   "kind": "recipe",
+   "group": "range-format",
+   "field": "checkedAtKst",
+   "before": "2026-12-22 23:32~23:37 KST",
+   "after": "2026-12-22 23:37 KST",
+   "afterFormat": "minute",
+   "basis": "checkedAtKst.rangeEnd",
+   "evidenceGrade": "A",
+   "evidence": {
+    "checkedAtKst": "2026-12-22 23:32~23:37 KST",
+    "originalRange": {
+     "date": "2026-12-22",
+     "start": "23:32",
+     "end": "23:37"
+    }
+   },
+   "note": "기존 checkedAtKst 범위 서식 '2026-12-22 23:32~23:37 KST'를 표준 단일 확인 시각으로 정규화했다. 확인 작업이 끝난 범위 종료 시각(23:37)을 채택했고 시작 시각(23:32)은 originalRange.start에 그대로 보존했다. 날짜·시각을 새로 만들거나 조정하지 않았다.",
+   "seq": 52
+  },
+  {
+   "id": "dpick-recipe-20261222-05-gyeranmari",
+   "kind": "recipe",
+   "group": "range-format",
+   "field": "checkedAtKst",
+   "before": "2026-12-22 23:44~23:53 KST",
+   "after": "2026-12-22 23:53 KST",
+   "afterFormat": "minute",
+   "basis": "checkedAtKst.rangeEnd",
+   "evidenceGrade": "A",
+   "evidence": {
+    "checkedAtKst": "2026-12-22 23:44~23:53 KST",
+    "originalRange": {
+     "date": "2026-12-22",
+     "start": "23:44",
+     "end": "23:53"
+    }
+   },
+   "note": "기존 checkedAtKst 범위 서식 '2026-12-22 23:44~23:53 KST'를 표준 단일 확인 시각으로 정규화했다. 확인 작업이 끝난 범위 종료 시각(23:53)을 채택했고 시작 시각(23:44)은 originalRange.start에 그대로 보존했다. 날짜·시각을 새로 만들거나 조정하지 않았다.",
+   "seq": 53
+  },
+  {
+   "id": "dpick-recipe-20261222-06-kimchibokkeumbap",
+   "kind": "recipe",
+   "group": "range-format",
+   "field": "checkedAtKst",
+   "before": "2026-12-22 23:44~23:53 KST",
+   "after": "2026-12-22 23:53 KST",
+   "afterFormat": "minute",
+   "basis": "checkedAtKst.rangeEnd",
+   "evidenceGrade": "A",
+   "evidence": {
+    "checkedAtKst": "2026-12-22 23:44~23:53 KST",
+    "originalRange": {
+     "date": "2026-12-22",
+     "start": "23:44",
+     "end": "23:53"
+    }
+   },
+   "note": "기존 checkedAtKst 범위 서식 '2026-12-22 23:44~23:53 KST'를 표준 단일 확인 시각으로 정규화했다. 확인 작업이 끝난 범위 종료 시각(23:53)을 채택했고 시작 시각(23:44)은 originalRange.start에 그대로 보존했다. 날짜·시각을 새로 만들거나 조정하지 않았다.",
+   "seq": 54
+  },
+  {
+   "id": "dpick-recipe-20261222-07-miyeokguk",
+   "kind": "recipe",
+   "group": "range-format",
+   "field": "checkedAtKst",
+   "before": "2026-12-22 23:44~23:53 KST",
+   "after": "2026-12-22 23:53 KST",
+   "afterFormat": "minute",
+   "basis": "checkedAtKst.rangeEnd",
+   "evidenceGrade": "A",
+   "evidence": {
+    "checkedAtKst": "2026-12-22 23:44~23:53 KST",
+    "originalRange": {
+     "date": "2026-12-22",
+     "start": "23:44",
+     "end": "23:53"
+    }
+   },
+   "note": "기존 checkedAtKst 범위 서식 '2026-12-22 23:44~23:53 KST'를 표준 단일 확인 시각으로 정규화했다. 확인 작업이 끝난 범위 종료 시각(23:53)을 채택했고 시작 시각(23:44)은 originalRange.start에 그대로 보존했다. 날짜·시각을 새로 만들거나 조정하지 않았다.",
+   "seq": 55
+  },
+  {
+   "id": "dpick-mag-20261230-1230-consumer-dispute-standards-appliance-rail-yoga-pilates",
+   "kind": "original",
+   "group": "range-format",
+   "field": "checkedAtKst",
+   "before": "2026-12-30 00:50~01:20 KST",
+   "after": "2026-12-30 01:20 KST",
+   "afterFormat": "minute",
+   "basis": "checkedAtKst.rangeEnd",
+   "evidenceGrade": "A",
+   "evidence": {
+    "checkedAtKst": "2026-12-30 00:50~01:20 KST",
+    "originalRange": {
+     "date": "2026-12-30",
+     "start": "00:50",
+     "end": "01:20"
+    }
+   },
+   "note": "기존 checkedAtKst 범위 서식 '2026-12-30 00:50~01:20 KST'를 표준 단일 확인 시각으로 정규화했다. 확인 작업이 끝난 범위 종료 시각(01:20)을 채택했고 시작 시각(00:50)은 originalRange.start에 그대로 보존했다. 날짜·시각을 새로 만들거나 조정하지 않았다.",
+   "seq": 56
+  },
+  {
+   "id": "dpick-original-20261220-morning-brief",
+   "kind": "briefing",
+   "group": "missing",
+   "field": "checkedAtKst",
+   "before": null,
+   "after": "2026-12-20 08:30 KST",
+   "afterFormat": "minute",
+   "basis": "publishedAt",
+   "evidenceGrade": "C",
+   "evidence": {
+    "publishedAt": "2026-12-19T23:30:00Z",
+    "publishedAtKst": "2026-12-20 08:30 KST",
+    "idDatePart": "20261220"
+   },
+   "note": "확인 시각·확인일 전용 기록(checkedAtKst·checkedAt·sources 날짜·asOfDate)이 없어, 발행 시각 publishedAt '2026-12-19T23:30:00Z'(UTC)을 KST로 변환한 '2026-12-20 08:30 KST'을 확인 기준 시각으로 쓴다. 임의 시각을 만들지 않았고 원문 발행 시각 그대로의 KST 변환값이다(발행 시각 대용).",
+   "seq": 57
+  },
+  {
+   "id": "dpick-original-20261221-morning-briefing",
+   "kind": "briefing",
+   "group": "missing",
+   "field": "checkedAtKst",
+   "before": null,
+   "after": "2026-12-21 08:30 KST",
+   "afterFormat": "minute",
+   "basis": "publishedAt",
+   "evidenceGrade": "C",
+   "evidence": {
+    "publishedAt": "2026-12-20T23:30:00Z",
+    "publishedAtKst": "2026-12-21 08:30 KST",
+    "idDatePart": "20261221"
+   },
+   "note": "확인 시각·확인일 전용 기록(checkedAtKst·checkedAt·sources 날짜·asOfDate)이 없어, 발행 시각 publishedAt '2026-12-20T23:30:00Z'(UTC)을 KST로 변환한 '2026-12-21 08:30 KST'을 확인 기준 시각으로 쓴다. 임의 시각을 만들지 않았고 원문 발행 시각 그대로의 KST 변환값이다(발행 시각 대용).",
+   "seq": 58
+  },
+  {
+   "id": "dpick-original-20261222-morning-briefing",
+   "kind": "briefing",
+   "group": "missing",
+   "field": "checkedAtKst",
+   "before": null,
+   "after": "2026-12-22 08:30 KST",
+   "afterFormat": "minute",
+   "basis": "publishedAt",
+   "evidenceGrade": "C",
+   "evidence": {
+    "publishedAt": "2026-12-21T23:30:00Z",
+    "publishedAtKst": "2026-12-22 08:30 KST",
+    "idDatePart": "20261222"
+   },
+   "note": "확인 시각·확인일 전용 기록(checkedAtKst·checkedAt·sources 날짜·asOfDate)이 없어, 발행 시각 publishedAt '2026-12-21T23:30:00Z'(UTC)을 KST로 변환한 '2026-12-22 08:30 KST'을 확인 기준 시각으로 쓴다. 임의 시각을 만들지 않았고 원문 발행 시각 그대로의 KST 변환값이다(발행 시각 대용).",
+   "seq": 59
+  },
+  {
+   "id": "dpick-issue-20261220-01",
+   "kind": "issue",
+   "group": "missing",
+   "field": "checkedAtKst",
+   "before": null,
+   "after": "2026-12-20 16:00 KST",
+   "afterFormat": "minute",
+   "basis": "publishedAt",
+   "evidenceGrade": "C",
+   "evidence": {
+    "publishedAt": "2026-12-20T07:00:00Z",
+    "publishedAtKst": "2026-12-20 16:00 KST",
+    "idDatePart": "20261220"
+   },
+   "note": "확인 시각·확인일 전용 기록(checkedAtKst·checkedAt·sources 날짜·asOfDate)이 없어, 발행 시각 publishedAt '2026-12-20T07:00:00Z'(UTC)을 KST로 변환한 '2026-12-20 16:00 KST'을 확인 기준 시각으로 쓴다. 임의 시각을 만들지 않았고 원문 발행 시각 그대로의 KST 변환값이다(발행 시각 대용).",
+   "seq": 60
+  },
+  {
+   "id": "dpick-issue-20261220-02",
+   "kind": "issue",
+   "group": "missing",
+   "field": "checkedAtKst",
+   "before": null,
+   "after": "2026-12-20 17:00 KST",
+   "afterFormat": "minute",
+   "basis": "publishedAt",
+   "evidenceGrade": "C",
+   "evidence": {
+    "publishedAt": "2026-12-20T08:00:00Z",
+    "publishedAtKst": "2026-12-20 17:00 KST",
+    "idDatePart": "20261220"
+   },
+   "note": "확인 시각·확인일 전용 기록(checkedAtKst·checkedAt·sources 날짜·asOfDate)이 없어, 발행 시각 publishedAt '2026-12-20T08:00:00Z'(UTC)을 KST로 변환한 '2026-12-20 17:00 KST'을 확인 기준 시각으로 쓴다. 임의 시각을 만들지 않았고 원문 발행 시각 그대로의 KST 변환값이다(발행 시각 대용).",
+   "seq": 61
+  },
+  {
+   "id": "dpick-issue-20261220-03",
+   "kind": "issue",
+   "group": "missing",
+   "field": "checkedAtKst",
+   "before": null,
+   "after": "2026-12-20 20:00 KST",
+   "afterFormat": "minute",
+   "basis": "publishedAt",
+   "evidenceGrade": "C",
+   "evidence": {
+    "publishedAt": "2026-12-20T11:00:00Z",
+    "publishedAtKst": "2026-12-20 20:00 KST",
+    "idDatePart": "20261220"
+   },
+   "note": "확인 시각·확인일 전용 기록(checkedAtKst·checkedAt·sources 날짜·asOfDate)이 없어, 발행 시각 publishedAt '2026-12-20T11:00:00Z'(UTC)을 KST로 변환한 '2026-12-20 20:00 KST'을 확인 기준 시각으로 쓴다. 임의 시각을 만들지 않았고 원문 발행 시각 그대로의 KST 변환값이다(발행 시각 대용).",
+   "seq": 62
+  },
+  {
+   "id": "dpick-issue-20261220-04",
+   "kind": "issue",
+   "group": "missing",
+   "field": "checkedAtKst",
+   "before": null,
+   "after": "2026-12-20 21:00 KST",
+   "afterFormat": "minute",
+   "basis": "publishedAt",
+   "evidenceGrade": "C",
+   "evidence": {
+    "publishedAt": "2026-12-20T12:00:00Z",
+    "publishedAtKst": "2026-12-20 21:00 KST",
+    "idDatePart": "20261220"
+   },
+   "note": "확인 시각·확인일 전용 기록(checkedAtKst·checkedAt·sources 날짜·asOfDate)이 없어, 발행 시각 publishedAt '2026-12-20T12:00:00Z'(UTC)을 KST로 변환한 '2026-12-20 21:00 KST'을 확인 기준 시각으로 쓴다. 임의 시각을 만들지 않았고 원문 발행 시각 그대로의 KST 변환값이다(발행 시각 대용).",
+   "seq": 63
+  },
+  {
+   "id": "dpick-issue-20261220-05",
+   "kind": "issue",
+   "group": "missing",
+   "field": "checkedAtKst",
+   "before": null,
+   "after": "2026-12-20 22:00 KST",
+   "afterFormat": "minute",
+   "basis": "publishedAt",
+   "evidenceGrade": "C",
+   "evidence": {
+    "publishedAt": "2026-12-20T13:00:00Z",
+    "publishedAtKst": "2026-12-20 22:00 KST",
+    "idDatePart": "20261220"
+   },
+   "note": "확인 시각·확인일 전용 기록(checkedAtKst·checkedAt·sources 날짜·asOfDate)이 없어, 발행 시각 publishedAt '2026-12-20T13:00:00Z'(UTC)을 KST로 변환한 '2026-12-20 22:00 KST'을 확인 기준 시각으로 쓴다. 임의 시각을 만들지 않았고 원문 발행 시각 그대로의 KST 변환값이다(발행 시각 대용).",
+   "seq": 64
+  },
+  {
+   "id": "dpick-issue-20261220-06",
+   "kind": "issue",
+   "group": "missing",
+   "field": "checkedAtKst",
+   "before": null,
+   "after": "2026-12-20 23:00 KST",
+   "afterFormat": "minute",
+   "basis": "publishedAt",
+   "evidenceGrade": "C",
+   "evidence": {
+    "publishedAt": "2026-12-20T14:00:00Z",
+    "publishedAtKst": "2026-12-20 23:00 KST",
+    "idDatePart": "20261220"
+   },
+   "note": "확인 시각·확인일 전용 기록(checkedAtKst·checkedAt·sources 날짜·asOfDate)이 없어, 발행 시각 publishedAt '2026-12-20T14:00:00Z'(UTC)을 KST로 변환한 '2026-12-20 23:00 KST'을 확인 기준 시각으로 쓴다. 임의 시각을 만들지 않았고 원문 발행 시각 그대로의 KST 변환값이다(발행 시각 대용).",
+   "seq": 65
+  },
+  {
+   "id": "dpick-issue-20261220-07",
+   "kind": "issue",
+   "group": "missing",
+   "field": "checkedAtKst",
+   "before": null,
+   "after": "2026-12-21 00:00 KST",
+   "afterFormat": "minute",
+   "basis": "publishedAt",
+   "evidenceGrade": "C",
+   "evidence": {
+    "publishedAt": "2026-12-20T15:00:00Z",
+    "publishedAtKst": "2026-12-21 00:00 KST",
+    "idDatePart": "20261220"
+   },
+   "note": "확인 시각·확인일 전용 기록(checkedAtKst·checkedAt·sources 날짜·asOfDate)이 없어, 발행 시각 publishedAt '2026-12-20T15:00:00Z'(UTC)을 KST로 변환한 '2026-12-21 00:00 KST'을 확인 기준 시각으로 쓴다. 임의 시각을 만들지 않았고 원문 발행 시각 그대로의 KST 변환값이다(발행 시각 대용). 기사 id의 날짜 표기(20261220)와 KST 발행일(2026-12-21)이 하루 다르다 — UTC 2026-12-20T15:00:00Z는 KST로 다음 날 00시대이므로 id에 맞춰 시각을 조정하지 않고 KST 변환값을 그대로 썼다.",
+   "seq": 66
+  },
+  {
+   "id": "dpick-issue-20261220-08",
+   "kind": "issue",
+   "group": "missing",
+   "field": "checkedAtKst",
+   "before": null,
+   "after": "2026-12-21 01:00 KST",
+   "afterFormat": "minute",
+   "basis": "publishedAt",
+   "evidenceGrade": "C",
+   "evidence": {
+    "publishedAt": "2026-12-20T16:00:00Z",
+    "publishedAtKst": "2026-12-21 01:00 KST",
+    "idDatePart": "20261220"
+   },
+   "note": "확인 시각·확인일 전용 기록(checkedAtKst·checkedAt·sources 날짜·asOfDate)이 없어, 발행 시각 publishedAt '2026-12-20T16:00:00Z'(UTC)을 KST로 변환한 '2026-12-21 01:00 KST'을 확인 기준 시각으로 쓴다. 임의 시각을 만들지 않았고 원문 발행 시각 그대로의 KST 변환값이다(발행 시각 대용). 기사 id의 날짜 표기(20261220)와 KST 발행일(2026-12-21)이 하루 다르다 — UTC 2026-12-20T16:00:00Z는 KST로 다음 날 00시대이므로 id에 맞춰 시각을 조정하지 않고 KST 변환값을 그대로 썼다.",
+   "seq": 67
+  },
+  {
+   "id": "dpick-issue-20261220-09",
+   "kind": "issue",
+   "group": "missing",
+   "field": "checkedAtKst",
+   "before": null,
+   "after": "2026-12-21 02:00 KST",
+   "afterFormat": "minute",
+   "basis": "publishedAt",
+   "evidenceGrade": "C",
+   "evidence": {
+    "publishedAt": "2026-12-20T17:00:00Z",
+    "publishedAtKst": "2026-12-21 02:00 KST",
+    "idDatePart": "20261220"
+   },
+   "note": "확인 시각·확인일 전용 기록(checkedAtKst·checkedAt·sources 날짜·asOfDate)이 없어, 발행 시각 publishedAt '2026-12-20T17:00:00Z'(UTC)을 KST로 변환한 '2026-12-21 02:00 KST'을 확인 기준 시각으로 쓴다. 임의 시각을 만들지 않았고 원문 발행 시각 그대로의 KST 변환값이다(발행 시각 대용). 기사 id의 날짜 표기(20261220)와 KST 발행일(2026-12-21)이 하루 다르다 — UTC 2026-12-20T17:00:00Z는 KST로 다음 날 00시대이므로 id에 맞춰 시각을 조정하지 않고 KST 변환값을 그대로 썼다.",
+   "seq": 68
+  },
+  {
+   "id": "dpick-issue-20261220-10",
+   "kind": "issue",
+   "group": "missing",
+   "field": "checkedAtKst",
+   "before": null,
+   "after": "2026-12-21 03:00 KST",
+   "afterFormat": "minute",
+   "basis": "publishedAt",
+   "evidenceGrade": "C",
+   "evidence": {
+    "publishedAt": "2026-12-20T18:00:00Z",
+    "publishedAtKst": "2026-12-21 03:00 KST",
+    "idDatePart": "20261220"
+   },
+   "note": "확인 시각·확인일 전용 기록(checkedAtKst·checkedAt·sources 날짜·asOfDate)이 없어, 발행 시각 publishedAt '2026-12-20T18:00:00Z'(UTC)을 KST로 변환한 '2026-12-21 03:00 KST'을 확인 기준 시각으로 쓴다. 임의 시각을 만들지 않았고 원문 발행 시각 그대로의 KST 변환값이다(발행 시각 대용). 기사 id의 날짜 표기(20261220)와 KST 발행일(2026-12-21)이 하루 다르다 — UTC 2026-12-20T18:00:00Z는 KST로 다음 날 00시대이므로 id에 맞춰 시각을 조정하지 않고 KST 변환값을 그대로 썼다.",
+   "seq": 69
+  },
+  {
+   "id": "dpick-issue-20261221-01",
+   "kind": "issue",
+   "group": "missing",
+   "field": "checkedAtKst",
+   "before": null,
+   "after": "2026-12-21 09:00 KST",
+   "afterFormat": "minute",
+   "basis": "publishedAt",
+   "evidenceGrade": "C",
+   "evidence": {
+    "publishedAt": "2026-12-21T00:00:00Z",
+    "publishedAtKst": "2026-12-21 09:00 KST",
+    "idDatePart": "20261221"
+   },
+   "note": "확인 시각·확인일 전용 기록(checkedAtKst·checkedAt·sources 날짜·asOfDate)이 없어, 발행 시각 publishedAt '2026-12-21T00:00:00Z'(UTC)을 KST로 변환한 '2026-12-21 09:00 KST'을 확인 기준 시각으로 쓴다. 임의 시각을 만들지 않았고 원문 발행 시각 그대로의 KST 변환값이다(발행 시각 대용).",
+   "seq": 70
+  },
+  {
+   "id": "dpick-issue-20261221-02",
+   "kind": "issue",
+   "group": "missing",
+   "field": "checkedAtKst",
+   "before": null,
+   "after": "2026-12-21 10:00 KST",
+   "afterFormat": "minute",
+   "basis": "publishedAt",
+   "evidenceGrade": "C",
+   "evidence": {
+    "publishedAt": "2026-12-21T01:00:00Z",
+    "publishedAtKst": "2026-12-21 10:00 KST",
+    "idDatePart": "20261221"
+   },
+   "note": "확인 시각·확인일 전용 기록(checkedAtKst·checkedAt·sources 날짜·asOfDate)이 없어, 발행 시각 publishedAt '2026-12-21T01:00:00Z'(UTC)을 KST로 변환한 '2026-12-21 10:00 KST'을 확인 기준 시각으로 쓴다. 임의 시각을 만들지 않았고 원문 발행 시각 그대로의 KST 변환값이다(발행 시각 대용).",
+   "seq": 71
+  },
+  {
+   "id": "dpick-issue-20261221-03",
+   "kind": "issue",
+   "group": "missing",
+   "field": "checkedAtKst",
+   "before": null,
+   "after": "2026-12-21 11:00 KST",
+   "afterFormat": "minute",
+   "basis": "publishedAt",
+   "evidenceGrade": "C",
+   "evidence": {
+    "publishedAt": "2026-12-21T02:00:00Z",
+    "publishedAtKst": "2026-12-21 11:00 KST",
+    "idDatePart": "20261221"
+   },
+   "note": "확인 시각·확인일 전용 기록(checkedAtKst·checkedAt·sources 날짜·asOfDate)이 없어, 발행 시각 publishedAt '2026-12-21T02:00:00Z'(UTC)을 KST로 변환한 '2026-12-21 11:00 KST'을 확인 기준 시각으로 쓴다. 임의 시각을 만들지 않았고 원문 발행 시각 그대로의 KST 변환값이다(발행 시각 대용).",
+   "seq": 72
+  },
+  {
+   "id": "dpick-issue-20261221-04",
+   "kind": "issue",
+   "group": "missing",
+   "field": "checkedAtKst",
+   "before": null,
+   "after": "2026-12-21 12:00 KST",
+   "afterFormat": "minute",
+   "basis": "publishedAt",
+   "evidenceGrade": "C",
+   "evidence": {
+    "publishedAt": "2026-12-21T03:00:00Z",
+    "publishedAtKst": "2026-12-21 12:00 KST",
+    "idDatePart": "20261221"
+   },
+   "note": "확인 시각·확인일 전용 기록(checkedAtKst·checkedAt·sources 날짜·asOfDate)이 없어, 발행 시각 publishedAt '2026-12-21T03:00:00Z'(UTC)을 KST로 변환한 '2026-12-21 12:00 KST'을 확인 기준 시각으로 쓴다. 임의 시각을 만들지 않았고 원문 발행 시각 그대로의 KST 변환값이다(발행 시각 대용).",
+   "seq": 73
+  },
+  {
+   "id": "dpick-issue-20261221-05",
+   "kind": "issue",
+   "group": "missing",
+   "field": "checkedAtKst",
+   "before": null,
+   "after": "2026-12-21 13:00 KST",
+   "afterFormat": "minute",
+   "basis": "publishedAt",
+   "evidenceGrade": "C",
+   "evidence": {
+    "publishedAt": "2026-12-21T04:00:00Z",
+    "publishedAtKst": "2026-12-21 13:00 KST",
+    "idDatePart": "20261221"
+   },
+   "note": "확인 시각·확인일 전용 기록(checkedAtKst·checkedAt·sources 날짜·asOfDate)이 없어, 발행 시각 publishedAt '2026-12-21T04:00:00Z'(UTC)을 KST로 변환한 '2026-12-21 13:00 KST'을 확인 기준 시각으로 쓴다. 임의 시각을 만들지 않았고 원문 발행 시각 그대로의 KST 변환값이다(발행 시각 대용).",
+   "seq": 74
+  },
+  {
+   "id": "dpick-issue-20261221-06",
+   "kind": "issue",
+   "group": "missing",
+   "field": "checkedAtKst",
+   "before": null,
+   "after": "2026-12-21 14:00 KST",
+   "afterFormat": "minute",
+   "basis": "publishedAt",
+   "evidenceGrade": "C",
+   "evidence": {
+    "publishedAt": "2026-12-21T05:00:00Z",
+    "publishedAtKst": "2026-12-21 14:00 KST",
+    "idDatePart": "20261221"
+   },
+   "note": "확인 시각·확인일 전용 기록(checkedAtKst·checkedAt·sources 날짜·asOfDate)이 없어, 발행 시각 publishedAt '2026-12-21T05:00:00Z'(UTC)을 KST로 변환한 '2026-12-21 14:00 KST'을 확인 기준 시각으로 쓴다. 임의 시각을 만들지 않았고 원문 발행 시각 그대로의 KST 변환값이다(발행 시각 대용).",
+   "seq": 75
+  },
+  {
+   "id": "dpick-issue-20261221-07",
+   "kind": "issue",
+   "group": "missing",
+   "field": "checkedAtKst",
+   "before": null,
+   "after": "2026-12-21 15:00 KST",
+   "afterFormat": "minute",
+   "basis": "publishedAt",
+   "evidenceGrade": "C",
+   "evidence": {
+    "publishedAt": "2026-12-21T06:00:00Z",
+    "publishedAtKst": "2026-12-21 15:00 KST",
+    "idDatePart": "20261221"
+   },
+   "note": "확인 시각·확인일 전용 기록(checkedAtKst·checkedAt·sources 날짜·asOfDate)이 없어, 발행 시각 publishedAt '2026-12-21T06:00:00Z'(UTC)을 KST로 변환한 '2026-12-21 15:00 KST'을 확인 기준 시각으로 쓴다. 임의 시각을 만들지 않았고 원문 발행 시각 그대로의 KST 변환값이다(발행 시각 대용).",
+   "seq": 76
+  },
+  {
+   "id": "dpick-issue-20261221-08",
+   "kind": "issue",
+   "group": "missing",
+   "field": "checkedAtKst",
+   "before": null,
+   "after": "2026-12-21 16:00 KST",
+   "afterFormat": "minute",
+   "basis": "publishedAt",
+   "evidenceGrade": "C",
+   "evidence": {
+    "publishedAt": "2026-12-21T07:00:00Z",
+    "publishedAtKst": "2026-12-21 16:00 KST",
+    "idDatePart": "20261221"
+   },
+   "note": "확인 시각·확인일 전용 기록(checkedAtKst·checkedAt·sources 날짜·asOfDate)이 없어, 발행 시각 publishedAt '2026-12-21T07:00:00Z'(UTC)을 KST로 변환한 '2026-12-21 16:00 KST'을 확인 기준 시각으로 쓴다. 임의 시각을 만들지 않았고 원문 발행 시각 그대로의 KST 변환값이다(발행 시각 대용).",
+   "seq": 77
+  },
+  {
+   "id": "dpick-issue-20261221-09",
+   "kind": "issue",
+   "group": "missing",
+   "field": "checkedAtKst",
+   "before": null,
+   "after": "2026-12-21 17:00 KST",
+   "afterFormat": "minute",
+   "basis": "publishedAt",
+   "evidenceGrade": "C",
+   "evidence": {
+    "publishedAt": "2026-12-21T08:00:00Z",
+    "publishedAtKst": "2026-12-21 17:00 KST",
+    "idDatePart": "20261221"
+   },
+   "note": "확인 시각·확인일 전용 기록(checkedAtKst·checkedAt·sources 날짜·asOfDate)이 없어, 발행 시각 publishedAt '2026-12-21T08:00:00Z'(UTC)을 KST로 변환한 '2026-12-21 17:00 KST'을 확인 기준 시각으로 쓴다. 임의 시각을 만들지 않았고 원문 발행 시각 그대로의 KST 변환값이다(발행 시각 대용).",
+   "seq": 78
+  },
+  {
+   "id": "dpick-issue-20261222-01",
+   "kind": "issue",
+   "group": "missing",
+   "field": "checkedAtKst",
+   "before": null,
+   "after": "2026-12-22 09:00 KST",
+   "afterFormat": "minute",
+   "basis": "publishedAt",
+   "evidenceGrade": "C",
+   "evidence": {
+    "publishedAt": "2026-12-22T00:00:00Z",
+    "publishedAtKst": "2026-12-22 09:00 KST",
+    "idDatePart": "20261222"
+   },
+   "note": "확인 시각·확인일 전용 기록(checkedAtKst·checkedAt·sources 날짜·asOfDate)이 없어, 발행 시각 publishedAt '2026-12-22T00:00:00Z'(UTC)을 KST로 변환한 '2026-12-22 09:00 KST'을 확인 기준 시각으로 쓴다. 임의 시각을 만들지 않았고 원문 발행 시각 그대로의 KST 변환값이다(발행 시각 대용).",
+   "seq": 79
+  },
+  {
+   "id": "dpick-issue-20261222-02",
+   "kind": "issue",
+   "group": "missing",
+   "field": "checkedAtKst",
+   "before": null,
+   "after": "2026-12-22 10:00 KST",
+   "afterFormat": "minute",
+   "basis": "publishedAt",
+   "evidenceGrade": "C",
+   "evidence": {
+    "publishedAt": "2026-12-22T01:00:00Z",
+    "publishedAtKst": "2026-12-22 10:00 KST",
+    "idDatePart": "20261222"
+   },
+   "note": "확인 시각·확인일 전용 기록(checkedAtKst·checkedAt·sources 날짜·asOfDate)이 없어, 발행 시각 publishedAt '2026-12-22T01:00:00Z'(UTC)을 KST로 변환한 '2026-12-22 10:00 KST'을 확인 기준 시각으로 쓴다. 임의 시각을 만들지 않았고 원문 발행 시각 그대로의 KST 변환값이다(발행 시각 대용).",
+   "seq": 80
+  },
+  {
+   "id": "dpick-issue-20261222-03",
+   "kind": "issue",
+   "group": "missing",
+   "field": "checkedAtKst",
+   "before": null,
+   "after": "2026-12-22 11:00 KST",
+   "afterFormat": "minute",
+   "basis": "publishedAt",
+   "evidenceGrade": "C",
+   "evidence": {
+    "publishedAt": "2026-12-22T02:00:00Z",
+    "publishedAtKst": "2026-12-22 11:00 KST",
+    "idDatePart": "20261222"
+   },
+   "note": "확인 시각·확인일 전용 기록(checkedAtKst·checkedAt·sources 날짜·asOfDate)이 없어, 발행 시각 publishedAt '2026-12-22T02:00:00Z'(UTC)을 KST로 변환한 '2026-12-22 11:00 KST'을 확인 기준 시각으로 쓴다. 임의 시각을 만들지 않았고 원문 발행 시각 그대로의 KST 변환값이다(발행 시각 대용).",
+   "seq": 81
+  },
+  {
+   "id": "dpick-issue-20261222-04",
+   "kind": "issue",
+   "group": "missing",
+   "field": "checkedAtKst",
+   "before": null,
+   "after": "2026-12-22 12:00 KST",
+   "afterFormat": "minute",
+   "basis": "publishedAt",
+   "evidenceGrade": "C",
+   "evidence": {
+    "publishedAt": "2026-12-22T03:00:00Z",
+    "publishedAtKst": "2026-12-22 12:00 KST",
+    "idDatePart": "20261222"
+   },
+   "note": "확인 시각·확인일 전용 기록(checkedAtKst·checkedAt·sources 날짜·asOfDate)이 없어, 발행 시각 publishedAt '2026-12-22T03:00:00Z'(UTC)을 KST로 변환한 '2026-12-22 12:00 KST'을 확인 기준 시각으로 쓴다. 임의 시각을 만들지 않았고 원문 발행 시각 그대로의 KST 변환값이다(발행 시각 대용).",
+   "seq": 82
+  },
+  {
+   "id": "dpick-issue-20261222-05",
+   "kind": "issue",
+   "group": "missing",
+   "field": "checkedAtKst",
+   "before": null,
+   "after": "2026-12-22 13:00 KST",
+   "afterFormat": "minute",
+   "basis": "publishedAt",
+   "evidenceGrade": "C",
+   "evidence": {
+    "publishedAt": "2026-12-22T04:00:00Z",
+    "publishedAtKst": "2026-12-22 13:00 KST",
+    "idDatePart": "20261222"
+   },
+   "note": "확인 시각·확인일 전용 기록(checkedAtKst·checkedAt·sources 날짜·asOfDate)이 없어, 발행 시각 publishedAt '2026-12-22T04:00:00Z'(UTC)을 KST로 변환한 '2026-12-22 13:00 KST'을 확인 기준 시각으로 쓴다. 임의 시각을 만들지 않았고 원문 발행 시각 그대로의 KST 변환값이다(발행 시각 대용).",
+   "seq": 83
+  },
+  {
+   "id": "dpick-issue-20261222-06",
+   "kind": "issue",
+   "group": "missing",
+   "field": "checkedAtKst",
+   "before": null,
+   "after": "2026-12-22 14:00 KST",
+   "afterFormat": "minute",
+   "basis": "publishedAt",
+   "evidenceGrade": "C",
+   "evidence": {
+    "publishedAt": "2026-12-22T05:00:00Z",
+    "publishedAtKst": "2026-12-22 14:00 KST",
+    "idDatePart": "20261222"
+   },
+   "note": "확인 시각·확인일 전용 기록(checkedAtKst·checkedAt·sources 날짜·asOfDate)이 없어, 발행 시각 publishedAt '2026-12-22T05:00:00Z'(UTC)을 KST로 변환한 '2026-12-22 14:00 KST'을 확인 기준 시각으로 쓴다. 임의 시각을 만들지 않았고 원문 발행 시각 그대로의 KST 변환값이다(발행 시각 대용).",
+   "seq": 84
+  },
+  {
+   "id": "dpick-issue-20261222-07",
+   "kind": "issue",
+   "group": "missing",
+   "field": "checkedAtKst",
+   "before": null,
+   "after": "2026-12-22 15:00 KST",
+   "afterFormat": "minute",
+   "basis": "publishedAt",
+   "evidenceGrade": "C",
+   "evidence": {
+    "publishedAt": "2026-12-22T06:00:00Z",
+    "publishedAtKst": "2026-12-22 15:00 KST",
+    "idDatePart": "20261222"
+   },
+   "note": "확인 시각·확인일 전용 기록(checkedAtKst·checkedAt·sources 날짜·asOfDate)이 없어, 발행 시각 publishedAt '2026-12-22T06:00:00Z'(UTC)을 KST로 변환한 '2026-12-22 15:00 KST'을 확인 기준 시각으로 쓴다. 임의 시각을 만들지 않았고 원문 발행 시각 그대로의 KST 변환값이다(발행 시각 대용).",
+   "seq": 85
+  },
+  {
+   "id": "dpick-issue-20261222-08",
+   "kind": "issue",
+   "group": "missing",
+   "field": "checkedAtKst",
+   "before": null,
+   "after": "2026-12-22 16:00 KST",
+   "afterFormat": "minute",
+   "basis": "publishedAt",
+   "evidenceGrade": "C",
+   "evidence": {
+    "publishedAt": "2026-12-22T07:00:00Z",
+    "publishedAtKst": "2026-12-22 16:00 KST",
+    "idDatePart": "20261222"
+   },
+   "note": "확인 시각·확인일 전용 기록(checkedAtKst·checkedAt·sources 날짜·asOfDate)이 없어, 발행 시각 publishedAt '2026-12-22T07:00:00Z'(UTC)을 KST로 변환한 '2026-12-22 16:00 KST'을 확인 기준 시각으로 쓴다. 임의 시각을 만들지 않았고 원문 발행 시각 그대로의 KST 변환값이다(발행 시각 대용).",
+   "seq": 86
+  },
+  {
+   "id": "dpick-issue-20261222-09",
+   "kind": "issue",
+   "group": "missing",
+   "field": "checkedAtKst",
+   "before": null,
+   "after": "2026-12-22 17:00 KST",
+   "afterFormat": "minute",
+   "basis": "publishedAt",
+   "evidenceGrade": "C",
+   "evidence": {
+    "publishedAt": "2026-12-22T08:00:00Z",
+    "publishedAtKst": "2026-12-22 17:00 KST",
+    "idDatePart": "20261222"
+   },
+   "note": "확인 시각·확인일 전용 기록(checkedAtKst·checkedAt·sources 날짜·asOfDate)이 없어, 발행 시각 publishedAt '2026-12-22T08:00:00Z'(UTC)을 KST로 변환한 '2026-12-22 17:00 KST'을 확인 기준 시각으로 쓴다. 임의 시각을 만들지 않았고 원문 발행 시각 그대로의 KST 변환값이다(발행 시각 대용).",
+   "seq": 87
+  },
+  {
+   "id": "dpick-issue-20261222-10",
+   "kind": "issue",
+   "group": "missing",
+   "field": "checkedAtKst",
+   "before": null,
+   "after": "2026-12-22 18:00 KST",
+   "afterFormat": "minute",
+   "basis": "publishedAt",
+   "evidenceGrade": "C",
+   "evidence": {
+    "publishedAt": "2026-12-22T09:00:00Z",
+    "publishedAtKst": "2026-12-22 18:00 KST",
+    "idDatePart": "20261222"
+   },
+   "note": "확인 시각·확인일 전용 기록(checkedAtKst·checkedAt·sources 날짜·asOfDate)이 없어, 발행 시각 publishedAt '2026-12-22T09:00:00Z'(UTC)을 KST로 변환한 '2026-12-22 18:00 KST'을 확인 기준 시각으로 쓴다. 임의 시각을 만들지 않았고 원문 발행 시각 그대로의 KST 변환값이다(발행 시각 대용).",
+   "seq": 88
+  },
+  {
+   "id": "dpick-issue-20261223-01",
+   "kind": "issue",
+   "group": "missing",
+   "field": "checkedAtKst",
+   "before": null,
+   "after": "2026-12-23 09:00 KST",
+   "afterFormat": "minute",
+   "basis": "publishedAt",
+   "evidenceGrade": "C",
+   "evidence": {
+    "publishedAt": "2026-12-23T00:00:00Z",
+    "publishedAtKst": "2026-12-23 09:00 KST",
+    "idDatePart": "20261223"
+   },
+   "note": "확인 시각·확인일 전용 기록(checkedAtKst·checkedAt·sources 날짜·asOfDate)이 없어, 발행 시각 publishedAt '2026-12-23T00:00:00Z'(UTC)을 KST로 변환한 '2026-12-23 09:00 KST'을 확인 기준 시각으로 쓴다. 임의 시각을 만들지 않았고 원문 발행 시각 그대로의 KST 변환값이다(발행 시각 대용).",
+   "seq": 89
+  },
+  {
+   "id": "dpick-issue-20261223-02",
+   "kind": "issue",
+   "group": "missing",
+   "field": "checkedAtKst",
+   "before": null,
+   "after": "2026-12-23 10:00 KST",
+   "afterFormat": "minute",
+   "basis": "publishedAt",
+   "evidenceGrade": "C",
+   "evidence": {
+    "publishedAt": "2026-12-23T01:00:00Z",
+    "publishedAtKst": "2026-12-23 10:00 KST",
+    "idDatePart": "20261223"
+   },
+   "note": "확인 시각·확인일 전용 기록(checkedAtKst·checkedAt·sources 날짜·asOfDate)이 없어, 발행 시각 publishedAt '2026-12-23T01:00:00Z'(UTC)을 KST로 변환한 '2026-12-23 10:00 KST'을 확인 기준 시각으로 쓴다. 임의 시각을 만들지 않았고 원문 발행 시각 그대로의 KST 변환값이다(발행 시각 대용).",
+   "seq": 90
+  },
+  {
+   "id": "dpick-issue-20261223-03",
+   "kind": "issue",
+   "group": "missing",
+   "field": "checkedAtKst",
+   "before": null,
+   "after": "2026-12-23 11:00 KST",
+   "afterFormat": "minute",
+   "basis": "publishedAt",
+   "evidenceGrade": "C",
+   "evidence": {
+    "publishedAt": "2026-12-23T02:00:00Z",
+    "publishedAtKst": "2026-12-23 11:00 KST",
+    "idDatePart": "20261223"
+   },
+   "note": "확인 시각·확인일 전용 기록(checkedAtKst·checkedAt·sources 날짜·asOfDate)이 없어, 발행 시각 publishedAt '2026-12-23T02:00:00Z'(UTC)을 KST로 변환한 '2026-12-23 11:00 KST'을 확인 기준 시각으로 쓴다. 임의 시각을 만들지 않았고 원문 발행 시각 그대로의 KST 변환값이다(발행 시각 대용).",
+   "seq": 91
+  },
+  {
+   "id": "dpick-issue-20261223-04",
+   "kind": "issue",
+   "group": "missing",
+   "field": "checkedAtKst",
+   "before": null,
+   "after": "2026-12-23 12:00 KST",
+   "afterFormat": "minute",
+   "basis": "publishedAt",
+   "evidenceGrade": "C",
+   "evidence": {
+    "publishedAt": "2026-12-23T03:00:00Z",
+    "publishedAtKst": "2026-12-23 12:00 KST",
+    "idDatePart": "20261223"
+   },
+   "note": "확인 시각·확인일 전용 기록(checkedAtKst·checkedAt·sources 날짜·asOfDate)이 없어, 발행 시각 publishedAt '2026-12-23T03:00:00Z'(UTC)을 KST로 변환한 '2026-12-23 12:00 KST'을 확인 기준 시각으로 쓴다. 임의 시각을 만들지 않았고 원문 발행 시각 그대로의 KST 변환값이다(발행 시각 대용).",
+   "seq": 92
+  },
+  {
+   "id": "dpick-issue-20261223-05",
+   "kind": "issue",
+   "group": "missing",
+   "field": "checkedAtKst",
+   "before": null,
+   "after": "2026-12-23 13:00 KST",
+   "afterFormat": "minute",
+   "basis": "publishedAt",
+   "evidenceGrade": "C",
+   "evidence": {
+    "publishedAt": "2026-12-23T04:00:00Z",
+    "publishedAtKst": "2026-12-23 13:00 KST",
+    "idDatePart": "20261223"
+   },
+   "note": "확인 시각·확인일 전용 기록(checkedAtKst·checkedAt·sources 날짜·asOfDate)이 없어, 발행 시각 publishedAt '2026-12-23T04:00:00Z'(UTC)을 KST로 변환한 '2026-12-23 13:00 KST'을 확인 기준 시각으로 쓴다. 임의 시각을 만들지 않았고 원문 발행 시각 그대로의 KST 변환값이다(발행 시각 대용).",
+   "seq": 93
+  },
+  {
+   "id": "dpick-issue-20261223-06",
+   "kind": "issue",
+   "group": "missing",
+   "field": "checkedAtKst",
+   "before": null,
+   "after": "2026-12-23 14:00 KST",
+   "afterFormat": "minute",
+   "basis": "publishedAt",
+   "evidenceGrade": "C",
+   "evidence": {
+    "publishedAt": "2026-12-23T05:00:00Z",
+    "publishedAtKst": "2026-12-23 14:00 KST",
+    "idDatePart": "20261223"
+   },
+   "note": "확인 시각·확인일 전용 기록(checkedAtKst·checkedAt·sources 날짜·asOfDate)이 없어, 발행 시각 publishedAt '2026-12-23T05:00:00Z'(UTC)을 KST로 변환한 '2026-12-23 14:00 KST'을 확인 기준 시각으로 쓴다. 임의 시각을 만들지 않았고 원문 발행 시각 그대로의 KST 변환값이다(발행 시각 대용).",
+   "seq": 94
+  },
+  {
+   "id": "dpick-original-20261221-lunch-tip",
+   "kind": "original",
+   "group": "missing",
+   "field": "checkedAtKst",
+   "before": null,
+   "after": "2026-12-21 12:30 KST",
+   "afterFormat": "minute",
+   "basis": "publishedAt",
+   "evidenceGrade": "C",
+   "evidence": {
+    "publishedAt": "2026-12-21T03:30:00Z",
+    "publishedAtKst": "2026-12-21 12:30 KST",
+    "idDatePart": "20261221"
+   },
+   "note": "확인 시각·확인일 전용 기록(checkedAtKst·checkedAt·sources 날짜·asOfDate)이 없어, 발행 시각 publishedAt '2026-12-21T03:30:00Z'(UTC)을 KST로 변환한 '2026-12-21 12:30 KST'을 확인 기준 시각으로 쓴다. 임의 시각을 만들지 않았고 원문 발행 시각 그대로의 KST 변환값이다(발행 시각 대용).",
+   "seq": 95
+  },
+  {
+   "id": "dpick-original-20261225-pickle-agent-invite-guide",
+   "kind": "original",
+   "group": "missing",
+   "field": "checkedAtKst",
+   "before": null,
+   "after": "2026-12-25 KST",
+   "afterFormat": "date",
+   "basis": "checkedAt",
+   "evidenceGrade": "B",
+   "evidence": {
+    "checkedAt": "2026-12-25",
+    "sourcesCheckedAtKst": [
+     "2026-12-25"
+    ],
+    "revisionDate": "2026-12-25",
+    "publishedAt": "2026-12-25T06:10:00Z",
+    "publishedAtKst": "2026-12-25 15:10 KST"
+   },
+   "note": "기사의 checkedAt(확인일)이 '2026-12-25' 날짜만 기록돼 있어, 시각을 만들어 넣지 않고 날짜 정밀도 '2026-12-25 KST'로 기록한다. sources[].checkedAtKst(2026-12-25)와 같은 날짜로 서로 일치한다.",
+   "altMinuteFromPublishedAt": "2026-12-25 15:10 KST",
+   "seq": 96
+  },
+  {
+   "id": "dpick-original-20261225-pickle-assistant-usage-guide",
+   "kind": "original",
+   "group": "missing",
+   "field": "checkedAtKst",
+   "before": null,
+   "after": "2026-12-25 KST",
+   "afterFormat": "date",
+   "basis": "checkedAt",
+   "evidenceGrade": "B",
+   "evidence": {
+    "checkedAt": "2026-12-25",
+    "sourcesCheckedAtKst": [
+     "2026-12-25"
+    ],
+    "revisionDate": "2026-12-25",
+    "publishedAt": "2026-12-25T05:40:00Z",
+    "publishedAtKst": "2026-12-25 14:40 KST"
+   },
+   "note": "기사의 checkedAt(확인일)이 '2026-12-25' 날짜만 기록돼 있어, 시각을 만들어 넣지 않고 날짜 정밀도 '2026-12-25 KST'로 기록한다. sources[].checkedAtKst(2026-12-25)와 같은 날짜로 서로 일치한다.",
+   "altMinuteFromPublishedAt": "2026-12-25 14:40 KST",
+   "seq": 97
+  },
+  {
+   "id": "dpick-original-20261227-2027-holidays-annual-leave",
+   "kind": "original",
+   "group": "missing",
+   "field": "checkedAtKst",
+   "before": null,
+   "after": "2026-12-27 KST",
+   "afterFormat": "date",
+   "basis": "checkedAt",
+   "evidenceGrade": "B",
+   "evidence": {
+    "checkedAt": "2026-12-27",
+    "sourcesCheckedAtKst": [
+     "2026-12-27"
+    ],
+    "revisionDate": "2026-12-27",
+    "publishedAt": "2026-12-27T00:00:00Z",
+    "publishedAtKst": "2026-12-27 09:00 KST"
+   },
+   "note": "기사의 checkedAt(확인일)이 '2026-12-27' 날짜만 기록돼 있어, 시각을 만들어 넣지 않고 날짜 정밀도 '2026-12-27 KST'로 기록한다. sources[].checkedAtKst(2026-12-27)와 같은 날짜로 서로 일치한다.",
+   "altMinuteFromPublishedAt": "2026-12-27 09:00 KST",
+   "seq": 98
+  },
+  {
+   "id": "dpick-original-20261227-winter-electricity-bill-calculator",
+   "kind": "original",
+   "group": "missing",
+   "field": "checkedAtKst",
+   "before": null,
+   "after": "2026-12-27 KST",
+   "afterFormat": "date",
+   "basis": "checkedAt",
+   "evidenceGrade": "B",
+   "evidence": {
+    "checkedAt": "2026-12-27",
+    "sourcesCheckedAtKst": [
+     "2026-12-27"
+    ],
+    "revisionDate": "2026-12-27",
+    "publishedAt": "2026-12-27T00:30:00Z",
+    "publishedAtKst": "2026-12-27 09:30 KST"
+   },
+   "note": "기사의 checkedAt(확인일)이 '2026-12-27' 날짜만 기록돼 있어, 시각을 만들어 넣지 않고 날짜 정밀도 '2026-12-27 KST'로 기록한다. sources[].checkedAtKst(2026-12-27)와 같은 날짜로 서로 일치한다.",
+   "altMinuteFromPublishedAt": "2026-12-27 09:30 KST",
+   "seq": 99
+  },
+  {
+   "id": "dpick-original-20261226-recommend-rechargeable-sensor-light-compare",
+   "kind": "pick",
+   "group": "missing",
+   "field": "checkedAtKst",
+   "before": null,
+   "after": "2026-12-26 KST",
+   "afterFormat": "date",
+   "basis": "checkedAt",
+   "evidenceGrade": "B",
+   "evidence": {
+    "checkedAt": "2026-12-26",
+    "sourcesCheckedAtKst": [
+     "2026-12-26"
+    ],
+    "revisionDate": "2026-12-26",
+    "publishedAt": "2026-12-26T10:30:00Z",
+    "publishedAtKst": "2026-12-26 19:30 KST"
+   },
+   "note": "기사의 checkedAt(확인일)이 '2026-12-26' 날짜만 기록돼 있어, 시각을 만들어 넣지 않고 날짜 정밀도 '2026-12-26 KST'로 기록한다. sources[].checkedAtKst(2026-12-26)와 같은 날짜로 서로 일치한다.",
+   "altMinuteFromPublishedAt": "2026-12-26 19:30 KST",
+   "seq": 100
+  },
+  {
+   "id": "dpick-adpick-20261220-03-gmarket-bulk-essentials",
+   "kind": "shop",
+   "group": "missing",
+   "field": "checkedAtKst",
+   "before": null,
+   "after": "2026-12-20 22:55 KST",
+   "afterFormat": "minute",
+   "basis": "publishedAt",
+   "evidenceGrade": "C",
+   "evidence": {
+    "publishedAt": "2026-12-20T13:55:00Z",
+    "publishedAtKst": "2026-12-20 22:55 KST",
+    "idDatePart": "20261220"
+   },
+   "note": "확인 시각·확인일 전용 기록(checkedAtKst·checkedAt·sources 날짜·asOfDate)이 없어, 발행 시각 publishedAt '2026-12-20T13:55:00Z'(UTC)을 KST로 변환한 '2026-12-20 22:55 KST'을 확인 기준 시각으로 쓴다. 임의 시각을 만들지 않았고 원문 발행 시각 그대로의 KST 변환값이다(발행 시각 대용).",
+   "seq": 101
+  },
+  {
+   "id": "dpick-adpick-20261220-04-11st-winter-appliances-overseas-shopping",
+   "kind": "shop",
+   "group": "missing",
+   "field": "checkedAtKst",
+   "before": null,
+   "after": "2026-12-20 23:00 KST",
+   "afterFormat": "minute",
+   "basis": "publishedAt",
+   "evidenceGrade": "C",
+   "evidence": {
+    "publishedAt": "2026-12-20T14:00:00Z",
+    "publishedAtKst": "2026-12-20 23:00 KST",
+    "idDatePart": "20261220"
+   },
+   "note": "확인 시각·확인일 전용 기록(checkedAtKst·checkedAt·sources 날짜·asOfDate)이 없어, 발행 시각 publishedAt '2026-12-20T14:00:00Z'(UTC)을 KST로 변환한 '2026-12-20 23:00 KST'을 확인 기준 시각으로 쓴다. 임의 시각을 만들지 않았고 원문 발행 시각 그대로의 KST 변환값이다(발행 시각 대용).",
+   "seq": 102
+  },
+  {
+   "id": "dpick-adpick-20261220-05-ssg-shinsegae-premium-food-gift",
+   "kind": "shop",
+   "group": "missing",
+   "field": "checkedAtKst",
+   "before": null,
+   "after": "2026-12-20 23:05 KST",
+   "afterFormat": "minute",
+   "basis": "publishedAt",
+   "evidenceGrade": "C",
+   "evidence": {
+    "publishedAt": "2026-12-20T14:05:00Z",
+    "publishedAtKst": "2026-12-20 23:05 KST",
+    "idDatePart": "20261220"
+   },
+   "note": "확인 시각·확인일 전용 기록(checkedAtKst·checkedAt·sources 날짜·asOfDate)이 없어, 발행 시각 publishedAt '2026-12-20T14:05:00Z'(UTC)을 KST로 변환한 '2026-12-20 23:05 KST'을 확인 기준 시각으로 쓴다. 임의 시각을 만들지 않았고 원문 발행 시각 그대로의 KST 변환값이다(발행 시각 대용).",
+   "seq": 103
+  },
+  {
+   "id": "dpick-adpick-batch2-20261221-01-himart-winter-heating-appliances",
+   "kind": "shop",
+   "group": "missing",
+   "field": "checkedAtKst",
+   "before": null,
+   "after": "2026-12-21 11:15 KST",
+   "afterFormat": "minute",
+   "basis": "publishedAt",
+   "evidenceGrade": "C",
+   "evidence": {
+    "publishedAt": "2026-12-21T02:15:00Z",
+    "publishedAtKst": "2026-12-21 11:15 KST",
+    "idDatePart": "20261221"
+   },
+   "note": "확인 시각·확인일 전용 기록(checkedAtKst·checkedAt·sources 날짜·asOfDate)이 없어, 발행 시각 publishedAt '2026-12-21T02:15:00Z'(UTC)을 KST로 변환한 '2026-12-21 11:15 KST'을 확인 기준 시각으로 쓴다. 임의 시각을 만들지 않았고 원문 발행 시각 그대로의 KST 변환값이다(발행 시각 대용).",
+   "seq": 104
+  },
+  {
+   "id": "dpick-adpick-batch2-20261221-02-emart-homeparty-mealkit-grocery",
+   "kind": "shop",
+   "group": "missing",
+   "field": "checkedAtKst",
+   "before": null,
+   "after": "2026-12-21 11:20 KST",
+   "afterFormat": "minute",
+   "basis": "publishedAt",
+   "evidenceGrade": "C",
+   "evidence": {
+    "publishedAt": "2026-12-21T02:20:00Z",
+    "publishedAtKst": "2026-12-21 11:20 KST",
+    "idDatePart": "20261221"
+   },
+   "note": "확인 시각·확인일 전용 기록(checkedAtKst·checkedAt·sources 날짜·asOfDate)이 없어, 발행 시각 publishedAt '2026-12-21T02:20:00Z'(UTC)을 KST로 변환한 '2026-12-21 11:20 KST'을 확인 기준 시각으로 쓴다. 임의 시각을 만들지 않았고 원문 발행 시각 그대로의 KST 변환값이다(발행 시각 대용).",
+   "seq": 105
+  },
+  {
+   "id": "dpick-adpick-batch2-20261221-03-gmarket-desk-setup-digital-life-gadgets",
+   "kind": "shop",
+   "group": "missing",
+   "field": "checkedAtKst",
+   "before": null,
+   "after": "2026-12-21 11:25 KST",
+   "afterFormat": "minute",
+   "basis": "publishedAt",
+   "evidenceGrade": "C",
+   "evidence": {
+    "publishedAt": "2026-12-21T02:25:00Z",
+    "publishedAtKst": "2026-12-21 11:25 KST",
+    "idDatePart": "20261221"
+   },
+   "note": "확인 시각·확인일 전용 기록(checkedAtKst·checkedAt·sources 날짜·asOfDate)이 없어, 발행 시각 publishedAt '2026-12-21T02:25:00Z'(UTC)을 KST로 변환한 '2026-12-21 11:25 KST'을 확인 기준 시각으로 쓴다. 임의 시각을 만들지 않았고 원문 발행 시각 그대로의 KST 변환값이다(발행 시각 대용).",
+   "seq": 106
+  },
+  {
+   "id": "dpick-adpick-batch2-20261221-04-lotteon-winter-skincare-gift-sets",
+   "kind": "shop",
+   "group": "missing",
+   "field": "checkedAtKst",
+   "before": null,
+   "after": "2026-12-21 11:30 KST",
+   "afterFormat": "minute",
+   "basis": "publishedAt",
+   "evidenceGrade": "C",
+   "evidence": {
+    "publishedAt": "2026-12-21T02:30:00Z",
+    "publishedAtKst": "2026-12-21 11:30 KST",
+    "idDatePart": "20261221"
+   },
+   "note": "확인 시각·확인일 전용 기록(checkedAtKst·checkedAt·sources 날짜·asOfDate)이 없어, 발행 시각 publishedAt '2026-12-21T02:30:00Z'(UTC)을 KST로 변환한 '2026-12-21 11:30 KST'을 확인 기준 시각으로 쓴다. 임의 시각을 만들지 않았고 원문 발행 시각 그대로의 KST 변환값이다(발행 시각 대용).",
+   "seq": 107
+  },
+  {
+   "id": "dpick-adpick-batch2-20261221-05-yes24-2027-diary-selfhelp-finance-books",
+   "kind": "shop",
+   "group": "missing",
+   "field": "checkedAtKst",
+   "before": null,
+   "after": "2026-12-21 11:35 KST",
+   "afterFormat": "minute",
+   "basis": "publishedAt",
+   "evidenceGrade": "C",
+   "evidence": {
+    "publishedAt": "2026-12-21T02:35:00Z",
+    "publishedAtKst": "2026-12-21 11:35 KST",
+    "idDatePart": "20261221"
+   },
+   "note": "확인 시각·확인일 전용 기록(checkedAtKst·checkedAt·sources 날짜·asOfDate)이 없어, 발행 시각 publishedAt '2026-12-21T02:35:00Z'(UTC)을 KST로 변환한 '2026-12-21 11:35 KST'을 확인 기준 시각으로 쓴다. 임의 시각을 만들지 않았고 원문 발행 시각 그대로의 KST 변환값이다(발행 시각 대용).",
+   "seq": 108
+  },
+  {
+   "id": "dpick-ali-20261220-01-baseus-45w-powerbank",
+   "kind": "shop",
+   "group": "missing",
+   "field": "checkedAtKst",
+   "before": null,
+   "after": "2026-12-20 17:00 KST",
+   "afterFormat": "minute",
+   "basis": "publishedAt",
+   "evidenceGrade": "C",
+   "evidence": {
+    "publishedAt": "2026-12-20T08:00:00Z",
+    "publishedAtKst": "2026-12-20 17:00 KST",
+    "idDatePart": "20261220"
+   },
+   "note": "확인 시각·확인일 전용 기록(checkedAtKst·checkedAt·sources 날짜·asOfDate)이 없어, 발행 시각 publishedAt '2026-12-20T08:00:00Z'(UTC)을 KST로 변환한 '2026-12-20 17:00 KST'을 확인 기준 시각으로 쓴다. 임의 시각을 만들지 않았고 원문 발행 시각 그대로의 KST 변환값이다(발행 시각 대용).",
+   "seq": 109
+  },
+  {
+   "id": "dpick-ali-20261220-02-etenwolf-zephyr-s3-inflator",
+   "kind": "shop",
+   "group": "missing",
+   "field": "checkedAtKst",
+   "before": null,
+   "after": "2026-12-20 17:20 KST",
+   "afterFormat": "minute",
+   "basis": "publishedAt",
+   "evidenceGrade": "C",
+   "evidence": {
+    "publishedAt": "2026-12-20T08:20:00Z",
+    "publishedAtKst": "2026-12-20 17:20 KST",
+    "idDatePart": "20261220"
+   },
+   "note": "확인 시각·확인일 전용 기록(checkedAtKst·checkedAt·sources 날짜·asOfDate)이 없어, 발행 시각 publishedAt '2026-12-20T08:20:00Z'(UTC)을 KST로 변환한 '2026-12-20 17:20 KST'을 확인 기준 시각으로 쓴다. 임의 시각을 만들지 않았고 원문 발행 시각 그대로의 KST 변환값이다(발행 시각 대용).",
+   "seq": 110
+  },
+  {
+   "id": "dpick-ali-20261220-03-baseus-bowie-mc2-air",
+   "kind": "shop",
+   "group": "missing",
+   "field": "checkedAtKst",
+   "before": null,
+   "after": "2026-12-20 17:40 KST",
+   "afterFormat": "minute",
+   "basis": "publishedAt",
+   "evidenceGrade": "C",
+   "evidence": {
+    "publishedAt": "2026-12-20T08:40:00Z",
+    "publishedAtKst": "2026-12-20 17:40 KST",
+    "idDatePart": "20261220"
+   },
+   "note": "확인 시각·확인일 전용 기록(checkedAtKst·checkedAt·sources 날짜·asOfDate)이 없어, 발행 시각 publishedAt '2026-12-20T08:40:00Z'(UTC)을 KST로 변환한 '2026-12-20 17:40 KST'을 확인 기준 시각으로 쓴다. 임의 시각을 만들지 않았고 원문 발행 시각 그대로의 KST 변환값이다(발행 시각 대용).",
+   "seq": 111
+  },
+  {
+   "id": "dpick-ali-20261220-04-doco-high-speed-hairdryer",
+   "kind": "shop",
+   "group": "missing",
+   "field": "checkedAtKst",
+   "before": null,
+   "after": "2026-12-20 18:00 KST",
+   "afterFormat": "minute",
+   "basis": "publishedAt",
+   "evidenceGrade": "C",
+   "evidence": {
+    "publishedAt": "2026-12-20T09:00:00Z",
+    "publishedAtKst": "2026-12-20 18:00 KST",
+    "idDatePart": "20261220"
+   },
+   "note": "확인 시각·확인일 전용 기록(checkedAtKst·checkedAt·sources 날짜·asOfDate)이 없어, 발행 시각 publishedAt '2026-12-20T09:00:00Z'(UTC)을 KST로 변환한 '2026-12-20 18:00 KST'을 확인 기준 시각으로 쓴다. 임의 시각을 만들지 않았고 원문 발행 시각 그대로의 KST 변환값이다(발행 시각 대용).",
+   "seq": 112
+  },
+  {
+   "id": "dpick-ali-20261220-05-timemore-basic3-coffee-scale",
+   "kind": "shop",
+   "group": "missing",
+   "field": "checkedAtKst",
+   "before": null,
+   "after": "2026-12-20 18:20 KST",
+   "afterFormat": "minute",
+   "basis": "publishedAt",
+   "evidenceGrade": "C",
+   "evidence": {
+    "publishedAt": "2026-12-20T09:20:00Z",
+    "publishedAtKst": "2026-12-20 18:20 KST",
+    "idDatePart": "20261220"
+   },
+   "note": "확인 시각·확인일 전용 기록(checkedAtKst·checkedAt·sources 날짜·asOfDate)이 없어, 발행 시각 publishedAt '2026-12-20T09:20:00Z'(UTC)을 KST로 변환한 '2026-12-20 18:20 KST'을 확인 기준 시각으로 쓴다. 임의 시각을 만들지 않았고 원문 발행 시각 그대로의 KST 변환값이다(발행 시각 대용).",
+   "seq": 113
+  },
+  {
+   "id": "dpick-ali-batch2-20261220-01-magcubic-hy300-pro-projector",
+   "kind": "shop",
+   "group": "missing",
+   "field": "checkedAtKst",
+   "before": null,
+   "after": "2026-12-20 22:50 KST",
+   "afterFormat": "minute",
+   "basis": "publishedAt",
+   "evidenceGrade": "C",
+   "evidence": {
+    "publishedAt": "2026-12-20T13:50:00Z",
+    "publishedAtKst": "2026-12-20 22:50 KST",
+    "idDatePart": "20261220"
+   },
+   "note": "확인 시각·확인일 전용 기록(checkedAtKst·checkedAt·sources 날짜·asOfDate)이 없어, 발행 시각 publishedAt '2026-12-20T13:50:00Z'(UTC)을 KST로 변환한 '2026-12-20 22:50 KST'을 확인 기준 시각으로 쓴다. 임의 시각을 만들지 않았고 원문 발행 시각 그대로의 KST 변환값이다(발행 시각 대용).",
+   "seq": 114
+  },
+  {
+   "id": "dpick-ali-batch2-20261220-02-utrai-1500a-jump-starter-air-pump",
+   "kind": "shop",
+   "group": "missing",
+   "field": "checkedAtKst",
+   "before": null,
+   "after": "2026-12-20 22:55 KST",
+   "afterFormat": "minute",
+   "basis": "publishedAt",
+   "evidenceGrade": "C",
+   "evidence": {
+    "publishedAt": "2026-12-20T13:55:00Z",
+    "publishedAtKst": "2026-12-20 22:55 KST",
+    "idDatePart": "20261220"
+   },
+   "note": "확인 시각·확인일 전용 기록(checkedAtKst·checkedAt·sources 날짜·asOfDate)이 없어, 발행 시각 publishedAt '2026-12-20T13:55:00Z'(UTC)을 KST로 변환한 '2026-12-20 22:55 KST'을 확인 기준 시각으로 쓴다. 임의 시각을 만들지 않았고 원문 발행 시각 그대로의 KST 변환값이다(발행 시각 대용).",
+   "seq": 115
+  },
+  {
+   "id": "dpick-ali-batch2-20261220-03-ugreen-100w-gan-6in1-desktop-charger",
+   "kind": "shop",
+   "group": "missing",
+   "field": "checkedAtKst",
+   "before": null,
+   "after": "2026-12-20 23:00 KST",
+   "afterFormat": "minute",
+   "basis": "publishedAt",
+   "evidenceGrade": "C",
+   "evidence": {
+    "publishedAt": "2026-12-20T14:00:00Z",
+    "publishedAtKst": "2026-12-20 23:00 KST",
+    "idDatePart": "20261220"
+   },
+   "note": "확인 시각·확인일 전용 기록(checkedAtKst·checkedAt·sources 날짜·asOfDate)이 없어, 발행 시각 publishedAt '2026-12-20T14:00:00Z'(UTC)을 KST로 변환한 '2026-12-20 23:00 KST'을 확인 기준 시각으로 쓴다. 임의 시각을 만들지 않았고 원문 발행 시각 그대로의 KST 변환값이다(발행 시각 대용).",
+   "seq": 116
+  },
+  {
+   "id": "dpick-ali-batch2-20261220-04-homefish-usb-mug-warmer-coaster",
+   "kind": "shop",
+   "group": "missing",
+   "field": "checkedAtKst",
+   "before": null,
+   "after": "2026-12-20 23:05 KST",
+   "afterFormat": "minute",
+   "basis": "publishedAt",
+   "evidenceGrade": "C",
+   "evidence": {
+    "publishedAt": "2026-12-20T14:05:00Z",
+    "publishedAtKst": "2026-12-20 23:05 KST",
+    "idDatePart": "20261220"
+   },
+   "note": "확인 시각·확인일 전용 기록(checkedAtKst·checkedAt·sources 날짜·asOfDate)이 없어, 발행 시각 publishedAt '2026-12-20T14:05:00Z'(UTC)을 KST로 변환한 '2026-12-20 23:05 KST'을 확인 기준 시각으로 쓴다. 임의 시각을 만들지 않았고 원문 발행 시각 그대로의 KST 변환값이다(발행 시각 대용).",
+   "seq": 117
+  },
+  {
+   "id": "dpick-ali-batch2-20261220-05-moslighting-9900-camping-lantern",
+   "kind": "shop",
+   "group": "missing",
+   "field": "checkedAtKst",
+   "before": null,
+   "after": "2026-12-20 23:10 KST",
+   "afterFormat": "minute",
+   "basis": "publishedAt",
+   "evidenceGrade": "C",
+   "evidence": {
+    "publishedAt": "2026-12-20T14:10:00Z",
+    "publishedAtKst": "2026-12-20 23:10 KST",
+    "idDatePart": "20261220"
+   },
+   "note": "확인 시각·확인일 전용 기록(checkedAtKst·checkedAt·sources 날짜·asOfDate)이 없어, 발행 시각 publishedAt '2026-12-20T14:10:00Z'(UTC)을 KST로 변환한 '2026-12-20 23:10 KST'을 확인 기준 시각으로 쓴다. 임의 시각을 만들지 않았고 원문 발행 시각 그대로의 KST 변환값이다(발행 시각 대용).",
+   "seq": 118
+  },
+  {
+   "id": "dpick-coupang-20261220-01-hanil-hl-d205-electric-blanket",
+   "kind": "shop",
+   "group": "missing",
+   "field": "checkedAtKst",
+   "before": null,
+   "after": "2026-12-20 19:00 KST",
+   "afterFormat": "minute",
+   "basis": "publishedAt",
+   "evidenceGrade": "C",
+   "evidence": {
+    "publishedAt": "2026-12-20T10:00:00Z",
+    "publishedAtKst": "2026-12-20 19:00 KST",
+    "idDatePart": "20261220"
+   },
+   "note": "확인 시각·확인일 전용 기록(checkedAtKst·checkedAt·sources 날짜·asOfDate)이 없어, 발행 시각 publishedAt '2026-12-20T10:00:00Z'(UTC)을 KST로 변환한 '2026-12-20 19:00 KST'을 확인 기준 시각으로 쓴다. 임의 시각을 만들지 않았고 원문 발행 시각 그대로의 KST 변환값이다(발행 시각 대용).",
+   "seq": 119
+  },
+  {
+   "id": "dpick-coupang-20261220-02-homeplanet-humidifier-4l",
+   "kind": "shop",
+   "group": "missing",
+   "field": "checkedAtKst",
+   "before": null,
+   "after": "2026-12-20 19:20 KST",
+   "afterFormat": "minute",
+   "basis": "publishedAt",
+   "evidenceGrade": "C",
+   "evidence": {
+    "publishedAt": "2026-12-20T10:20:00Z",
+    "publishedAtKst": "2026-12-20 19:20 KST",
+    "idDatePart": "20261220"
+   },
+   "note": "확인 시각·확인일 전용 기록(checkedAtKst·checkedAt·sources 날짜·asOfDate)이 없어, 발행 시각 publishedAt '2026-12-20T10:20:00Z'(UTC)을 KST로 변환한 '2026-12-20 19:20 KST'을 확인 기준 시각으로 쓴다. 임의 시각을 만들지 않았고 원문 발행 시각 그대로의 KST 변환값이다(발행 시각 대용).",
+   "seq": 120
+  },
+  {
+   "id": "dpick-coupang-20261220-03-xiaomi-mini-vacuum-ssxcq01xy",
+   "kind": "shop",
+   "group": "missing",
+   "field": "checkedAtKst",
+   "before": null,
+   "after": "2026-12-20 19:40 KST",
+   "afterFormat": "minute",
+   "basis": "publishedAt",
+   "evidenceGrade": "C",
+   "evidence": {
+    "publishedAt": "2026-12-20T10:40:00Z",
+    "publishedAtKst": "2026-12-20 19:40 KST",
+    "idDatePart": "20261220"
+   },
+   "note": "확인 시각·확인일 전용 기록(checkedAtKst·checkedAt·sources 날짜·asOfDate)이 없어, 발행 시각 publishedAt '2026-12-20T10:40:00Z'(UTC)을 KST로 변환한 '2026-12-20 19:40 KST'을 확인 기준 시각으로 쓴다. 임의 시각을 만들지 않았고 원문 발행 시각 그대로의 KST 변환값이다(발행 시각 대용).",
+   "seq": 121
+  },
+  {
+   "id": "dpick-coupang-20261220-04-morui-tl30t-powerbank",
+   "kind": "shop",
+   "group": "missing",
+   "field": "checkedAtKst",
+   "before": null,
+   "after": "2026-12-20 20:00 KST",
+   "afterFormat": "minute",
+   "basis": "publishedAt",
+   "evidenceGrade": "C",
+   "evidence": {
+    "publishedAt": "2026-12-20T11:00:00Z",
+    "publishedAtKst": "2026-12-20 20:00 KST",
+    "idDatePart": "20261220"
+   },
+   "note": "확인 시각·확인일 전용 기록(checkedAtKst·checkedAt·sources 날짜·asOfDate)이 없어, 발행 시각 publishedAt '2026-12-20T11:00:00Z'(UTC)을 KST로 변환한 '2026-12-20 20:00 KST'을 확인 기준 시각으로 쓴다. 임의 시각을 만들지 않았고 원문 발행 시각 그대로의 KST 변환값이다(발행 시각 대용).",
+   "seq": 122
+  },
+  {
+   "id": "dpick-coupang-20261220-05-bullsone-coolant-3l",
+   "kind": "shop",
+   "group": "missing",
+   "field": "checkedAtKst",
+   "before": null,
+   "after": "2026-12-20 20:20 KST",
+   "afterFormat": "minute",
+   "basis": "publishedAt",
+   "evidenceGrade": "C",
+   "evidence": {
+    "publishedAt": "2026-12-20T11:20:00Z",
+    "publishedAtKst": "2026-12-20 20:20 KST",
+    "idDatePart": "20261220"
+   },
+   "note": "확인 시각·확인일 전용 기록(checkedAtKst·checkedAt·sources 날짜·asOfDate)이 없어, 발행 시각 publishedAt '2026-12-20T11:20:00Z'(UTC)을 KST로 변환한 '2026-12-20 20:20 KST'을 확인 기준 시각으로 쓴다. 임의 시각을 만들지 않았고 원문 발행 시각 그대로의 KST 변환값이다(발행 시각 대용).",
+   "seq": 123
+  },
+  {
+   "id": "dpick-coupang-20261220-06-philips-na220-airfryer",
+   "kind": "shop",
+   "group": "missing",
+   "field": "checkedAtKst",
+   "before": null,
+   "after": "2026-12-20 20:40 KST",
+   "afterFormat": "minute",
+   "basis": "publishedAt",
+   "evidenceGrade": "C",
+   "evidence": {
+    "publishedAt": "2026-12-20T11:40:00Z",
+    "publishedAtKst": "2026-12-20 20:40 KST",
+    "idDatePart": "20261220"
+   },
+   "note": "확인 시각·확인일 전용 기록(checkedAtKst·checkedAt·sources 날짜·asOfDate)이 없어, 발행 시각 publishedAt '2026-12-20T11:40:00Z'(UTC)을 KST로 변환한 '2026-12-20 20:40 KST'을 확인 기준 시각으로 쓴다. 임의 시각을 만들지 않았고 원문 발행 시각 그대로의 KST 변환값이다(발행 시각 대용).",
+   "seq": 124
+  },
+  {
+   "id": "dpick-coupang-winter-20261221-01-alorikorea-wm503-handwarmer",
+   "kind": "shop",
+   "group": "missing",
+   "field": "checkedAtKst",
+   "before": null,
+   "after": "2026-12-21 11:00 KST",
+   "afterFormat": "minute",
+   "basis": "publishedAt",
+   "evidenceGrade": "C",
+   "evidence": {
+    "publishedAt": "2026-12-21T02:00:00Z",
+    "publishedAtKst": "2026-12-21 11:00 KST",
+    "idDatePart": "20261221"
+   },
+   "note": "확인 시각·확인일 전용 기록(checkedAtKst·checkedAt·sources 날짜·asOfDate)이 없어, 발행 시각 publishedAt '2026-12-21T02:00:00Z'(UTC)을 KST로 변환한 '2026-12-21 11:00 KST'을 확인 기준 시각으로 쓴다. 임의 시각을 만들지 않았고 원문 발행 시각 그대로의 KST 변환값이다(발행 시각 대용).",
+   "seq": 125
+  },
+  {
+   "id": "dpick-coupang-winter-20261221-02-anotherd-peach-fleece-pajama",
+   "kind": "shop",
+   "group": "missing",
+   "field": "checkedAtKst",
+   "before": null,
+   "after": "2026-12-21 11:20 KST",
+   "afterFormat": "minute",
+   "basis": "publishedAt",
+   "evidenceGrade": "C",
+   "evidence": {
+    "publishedAt": "2026-12-21T02:20:00Z",
+    "publishedAtKst": "2026-12-21 11:20 KST",
+    "idDatePart": "20261221"
+   },
+   "note": "확인 시각·확인일 전용 기록(checkedAtKst·checkedAt·sources 날짜·asOfDate)이 없어, 발행 시각 publishedAt '2026-12-21T02:20:00Z'(UTC)을 KST로 변환한 '2026-12-21 11:20 KST'을 확인 기준 시각으로 쓴다. 임의 시각을 만들지 않았고 원문 발행 시각 그대로의 KST 변환값이다(발행 시각 대용).",
+   "seq": 126
+  },
+  {
+   "id": "dpick-coupang-winter-20261221-03-ufa-ekw915ws-waffle-maker",
+   "kind": "shop",
+   "group": "missing",
+   "field": "checkedAtKst",
+   "before": null,
+   "after": "2026-12-21 11:40 KST",
+   "afterFormat": "minute",
+   "basis": "publishedAt",
+   "evidenceGrade": "C",
+   "evidence": {
+    "publishedAt": "2026-12-21T02:40:00Z",
+    "publishedAtKst": "2026-12-21 11:40 KST",
+    "idDatePart": "20261221"
+   },
+   "note": "확인 시각·확인일 전용 기록(checkedAtKst·checkedAt·sources 날짜·asOfDate)이 없어, 발행 시각 publishedAt '2026-12-21T02:40:00Z'(UTC)을 KST로 변환한 '2026-12-21 11:40 KST'을 확인 기준 시각으로 쓴다. 임의 시각을 만들지 않았고 원문 발행 시각 그대로의 KST 변환값이다(발행 시각 대용).",
+   "seq": 127
+  },
+  {
+   "id": "dpick-coupang-winter-20261221-04-philips-hd9318-cordless-kettle",
+   "kind": "shop",
+   "group": "missing",
+   "field": "checkedAtKst",
+   "before": null,
+   "after": "2026-12-21 12:00 KST",
+   "afterFormat": "minute",
+   "basis": "publishedAt",
+   "evidenceGrade": "C",
+   "evidence": {
+    "publishedAt": "2026-12-21T03:00:00Z",
+    "publishedAtKst": "2026-12-21 12:00 KST",
+    "idDatePart": "20261221"
+   },
+   "note": "확인 시각·확인일 전용 기록(checkedAtKst·checkedAt·sources 날짜·asOfDate)이 없어, 발행 시각 publishedAt '2026-12-21T03:00:00Z'(UTC)을 KST로 변환한 '2026-12-21 12:00 KST'을 확인 기준 시각으로 쓴다. 임의 시각을 만들지 않았고 원문 발행 시각 그대로의 KST 변환값이다(발행 시각 대용).",
+   "seq": 128
+  },
+  {
+   "id": "dpick-coupang-winter-20261221-05-relaxspa-j230-neck-massager",
+   "kind": "shop",
+   "group": "missing",
+   "field": "checkedAtKst",
+   "before": null,
+   "after": "2026-12-21 12:20 KST",
+   "afterFormat": "minute",
+   "basis": "publishedAt",
+   "evidenceGrade": "C",
+   "evidence": {
+    "publishedAt": "2026-12-21T03:20:00Z",
+    "publishedAtKst": "2026-12-21 12:20 KST",
+    "idDatePart": "20261221"
+   },
+   "note": "확인 시각·확인일 전용 기록(checkedAtKst·checkedAt·sources 날짜·asOfDate)이 없어, 발행 시각 publishedAt '2026-12-21T03:20:00Z'(UTC)을 KST로 변환한 '2026-12-21 12:20 KST'을 확인 기준 시각으로 쓴다. 임의 시각을 만들지 않았고 원문 발행 시각 그대로의 KST 변환값이다(발행 시각 대용).",
+   "seq": 129
+  },
+  {
+   "id": "dpick-coupang-winter-20261221-06-hululu-heated-car-seat",
+   "kind": "shop",
+   "group": "missing",
+   "field": "checkedAtKst",
+   "before": null,
+   "after": "2026-12-21 12:40 KST",
+   "afterFormat": "minute",
+   "basis": "publishedAt",
+   "evidenceGrade": "C",
+   "evidence": {
+    "publishedAt": "2026-12-21T03:40:00Z",
+    "publishedAtKst": "2026-12-21 12:40 KST",
+    "idDatePart": "20261221"
+   },
+   "note": "확인 시각·확인일 전용 기록(checkedAtKst·checkedAt·sources 날짜·asOfDate)이 없어, 발행 시각 publishedAt '2026-12-21T03:40:00Z'(UTC)을 KST로 변환한 '2026-12-21 12:40 KST'을 확인 기준 시각으로 쓴다. 임의 시각을 만들지 않았고 원문 발행 시각 그대로의 KST 변환값이다(발행 시각 대용).",
+   "seq": 130
+  },
+  {
+   "id": "dpick-coupang-winter-20261221-07-shinil-sehw800s-quartz-heater",
+   "kind": "shop",
+   "group": "missing",
+   "field": "checkedAtKst",
+   "before": null,
+   "after": "2026-12-21 13:00 KST",
+   "afterFormat": "minute",
+   "basis": "publishedAt",
+   "evidenceGrade": "C",
+   "evidence": {
+    "publishedAt": "2026-12-21T04:00:00Z",
+    "publishedAtKst": "2026-12-21 13:00 KST",
+    "idDatePart": "20261221"
+   },
+   "note": "확인 시각·확인일 전용 기록(checkedAtKst·checkedAt·sources 날짜·asOfDate)이 없어, 발행 시각 publishedAt '2026-12-21T04:00:00Z'(UTC)을 KST로 변환한 '2026-12-21 13:00 KST'을 확인 기준 시각으로 쓴다. 임의 시각을 만들지 않았고 원문 발행 시각 그대로의 KST 변환값이다(발행 시각 대용).",
+   "seq": 131
+  },
+  {
+   "id": "dpick-coupang-winter-20261221-08-analog-tv-christmas-ornament-lamp",
+   "kind": "shop",
+   "group": "missing",
+   "field": "checkedAtKst",
+   "before": null,
+   "after": "2026-12-21 13:20 KST",
+   "afterFormat": "minute",
+   "basis": "publishedAt",
+   "evidenceGrade": "C",
+   "evidence": {
+    "publishedAt": "2026-12-21T04:20:00Z",
+    "publishedAtKst": "2026-12-21 13:20 KST",
+    "idDatePart": "20261221"
+   },
+   "note": "확인 시각·확인일 전용 기록(checkedAtKst·checkedAt·sources 날짜·asOfDate)이 없어, 발행 시각 publishedAt '2026-12-21T04:20:00Z'(UTC)을 KST로 변환한 '2026-12-21 13:20 KST'을 확인 기준 시각으로 쓴다. 임의 시각을 만들지 않았고 원문 발행 시각 그대로의 KST 변환값이다(발행 시각 대용).",
+   "seq": 132
+  },
+  {
+   "id": "dpick-iherb-20261220-01-winter-immunity-vitamin-c-d3",
+   "kind": "shop",
+   "group": "missing",
+   "field": "checkedAtKst",
+   "before": null,
+   "after": "2026-12-20 22:40 KST",
+   "afterFormat": "minute",
+   "basis": "publishedAt",
+   "evidenceGrade": "C",
+   "evidence": {
+    "publishedAt": "2026-12-20T13:40:00Z",
+    "publishedAtKst": "2026-12-20 22:40 KST",
+    "idDatePart": "20261220"
+   },
+   "note": "확인 시각·확인일 전용 기록(checkedAtKst·checkedAt·sources 날짜·asOfDate)이 없어, 발행 시각 publishedAt '2026-12-20T13:40:00Z'(UTC)을 KST로 변환한 '2026-12-20 22:40 KST'을 확인 기준 시각으로 쓴다. 임의 시각을 만들지 않았고 원문 발행 시각 그대로의 KST 변환값이다(발행 시각 대용).",
+   "seq": 133
+  },
+  {
+   "id": "dpick-iherb-20261220-02-omega3-retg-eye-lutein",
+   "kind": "shop",
+   "group": "missing",
+   "field": "checkedAtKst",
+   "before": null,
+   "after": "2026-12-20 22:45 KST",
+   "afterFormat": "minute",
+   "basis": "publishedAt",
+   "evidenceGrade": "C",
+   "evidence": {
+    "publishedAt": "2026-12-20T13:45:00Z",
+    "publishedAtKst": "2026-12-20 22:45 KST",
+    "idDatePart": "20261220"
+   },
+   "note": "확인 시각·확인일 전용 기록(checkedAtKst·checkedAt·sources 날짜·asOfDate)이 없어, 발행 시각 publishedAt '2026-12-20T13:45:00Z'(UTC)을 KST로 변환한 '2026-12-20 22:45 KST'을 확인 기준 시각으로 쓴다. 임의 시각을 만들지 않았고 원문 발행 시각 그대로의 KST 변환값이다(발행 시각 대용).",
+   "seq": 134
+  },
+  {
+   "id": "dpick-iherb-20261220-03-probiotics-gut-immunity",
+   "kind": "shop",
+   "group": "missing",
+   "field": "checkedAtKst",
+   "before": null,
+   "after": "2026-12-20 22:50 KST",
+   "afterFormat": "minute",
+   "basis": "publishedAt",
+   "evidenceGrade": "C",
+   "evidence": {
+    "publishedAt": "2026-12-20T13:50:00Z",
+    "publishedAtKst": "2026-12-20 22:50 KST",
+    "idDatePart": "20261220"
+   },
+   "note": "확인 시각·확인일 전용 기록(checkedAtKst·checkedAt·sources 날짜·asOfDate)이 없어, 발행 시각 publishedAt '2026-12-20T13:50:00Z'(UTC)을 KST로 변환한 '2026-12-20 22:50 KST'을 확인 기준 시각으로 쓴다. 임의 시각을 만들지 않았고 원문 발행 시각 그대로의 KST 변환값이다(발행 시각 대용).",
+   "seq": 135
+  },
+  {
+   "id": "dpick-iherb-20261220-04-collagen-winter-skin",
+   "kind": "shop",
+   "group": "missing",
+   "field": "checkedAtKst",
+   "before": null,
+   "after": "2026-12-20 22:55 KST",
+   "afterFormat": "minute",
+   "basis": "publishedAt",
+   "evidenceGrade": "C",
+   "evidence": {
+    "publishedAt": "2026-12-20T13:55:00Z",
+    "publishedAtKst": "2026-12-20 22:55 KST",
+    "idDatePart": "20261220"
+   },
+   "note": "확인 시각·확인일 전용 기록(checkedAtKst·checkedAt·sources 날짜·asOfDate)이 없어, 발행 시각 publishedAt '2026-12-20T13:55:00Z'(UTC)을 KST로 변환한 '2026-12-20 22:55 KST'을 확인 기준 시각으로 쓴다. 임의 시각을 만들지 않았고 원문 발행 시각 그대로의 KST 변환값이다(발행 시각 대용).",
+   "seq": 136
+  },
+  {
+   "id": "dpick-iherb-20261220-05-office-fatigue-magnesium-b-complex",
+   "kind": "shop",
+   "group": "missing",
+   "field": "checkedAtKst",
+   "before": null,
+   "after": "2026-12-20 23:00 KST",
+   "afterFormat": "minute",
+   "basis": "publishedAt",
+   "evidenceGrade": "C",
+   "evidence": {
+    "publishedAt": "2026-12-20T14:00:00Z",
+    "publishedAtKst": "2026-12-20 23:00 KST",
+    "idDatePart": "20261220"
+   },
+   "note": "확인 시각·확인일 전용 기록(checkedAtKst·checkedAt·sources 날짜·asOfDate)이 없어, 발행 시각 publishedAt '2026-12-20T14:00:00Z'(UTC)을 KST로 변환한 '2026-12-20 23:00 KST'을 확인 기준 시각으로 쓴다. 임의 시각을 만들지 않았고 원문 발행 시각 그대로의 KST 변환값이다(발행 시각 대용).",
+   "seq": 137
+  },
+  {
+   "id": "dpick-shop-20261220-01-happyhwan",
+   "kind": "shop",
+   "group": "missing",
+   "field": "checkedAtKst",
+   "before": null,
+   "after": "2026-12-20 16:15 KST",
+   "afterFormat": "minute",
+   "basis": "publishedAt",
+   "evidenceGrade": "C",
+   "evidence": {
+    "publishedAt": "2026-12-20T07:15:00Z",
+    "publishedAtKst": "2026-12-20 16:15 KST",
+    "idDatePart": "20261220"
+   },
+   "note": "확인 시각·확인일 전용 기록(checkedAtKst·checkedAt·sources 날짜·asOfDate)이 없어, 발행 시각 publishedAt '2026-12-20T07:15:00Z'(UTC)을 KST로 변환한 '2026-12-20 16:15 KST'을 확인 기준 시각으로 쓴다. 임의 시각을 만들지 않았고 원문 발행 시각 그대로의 KST 변환값이다(발행 시각 대용).",
+   "seq": 138
+  },
+  {
+   "id": "dpick-shop-20261220-02-zenu-coffee",
+   "kind": "shop",
+   "group": "missing",
+   "field": "checkedAtKst",
+   "before": null,
+   "after": "2026-12-20 16:15 KST",
+   "afterFormat": "minute",
+   "basis": "publishedAt",
+   "evidenceGrade": "C",
+   "evidence": {
+    "publishedAt": "2026-12-20T07:15:00Z",
+    "publishedAtKst": "2026-12-20 16:15 KST",
+    "idDatePart": "20261220"
+   },
+   "note": "확인 시각·확인일 전용 기록(checkedAtKst·checkedAt·sources 날짜·asOfDate)이 없어, 발행 시각 publishedAt '2026-12-20T07:15:00Z'(UTC)을 KST로 변환한 '2026-12-20 16:15 KST'을 확인 기준 시각으로 쓴다. 임의 시각을 만들지 않았고 원문 발행 시각 그대로의 KST 변환값이다(발행 시각 대용).",
+   "seq": 139
+  },
+  {
+   "id": "dpick-shop-20261220-03-emart-tangerine",
+   "kind": "shop",
+   "group": "missing",
+   "field": "checkedAtKst",
+   "before": null,
+   "after": "2026-12-20 16:15 KST",
+   "afterFormat": "minute",
+   "basis": "publishedAt",
+   "evidenceGrade": "C",
+   "evidence": {
+    "publishedAt": "2026-12-20T07:15:00Z",
+    "publishedAtKst": "2026-12-20 16:15 KST",
+    "idDatePart": "20261220"
+   },
+   "note": "확인 시각·확인일 전용 기록(checkedAtKst·checkedAt·sources 날짜·asOfDate)이 없어, 발행 시각 publishedAt '2026-12-20T07:15:00Z'(UTC)을 KST로 변환한 '2026-12-20 16:15 KST'을 확인 기준 시각으로 쓴다. 임의 시각을 만들지 않았고 원문 발행 시각 그대로의 KST 변환값이다(발행 시각 대용).",
+   "seq": 140
+  },
+  {
+   "id": "dpick-shop-20261220-04-gmarket-spam",
+   "kind": "shop",
+   "group": "missing",
+   "field": "checkedAtKst",
+   "before": null,
+   "after": "2026-12-20 16:15 KST",
+   "afterFormat": "minute",
+   "basis": "publishedAt",
+   "evidenceGrade": "C",
+   "evidence": {
+    "publishedAt": "2026-12-20T07:15:00Z",
+    "publishedAtKst": "2026-12-20 16:15 KST",
+    "idDatePart": "20261220"
+   },
+   "note": "확인 시각·확인일 전용 기록(checkedAtKst·checkedAt·sources 날짜·asOfDate)이 없어, 발행 시각 publishedAt '2026-12-20T07:15:00Z'(UTC)을 KST로 변환한 '2026-12-20 16:15 KST'을 확인 기준 시각으로 쓴다. 임의 시각을 만들지 않았고 원문 발행 시각 그대로의 KST 변환값이다(발행 시각 대용).",
+   "seq": 141
+  },
+  {
+   "id": "dpick-shop-20261220-05-vivre-cleaner",
+   "kind": "shop",
+   "group": "missing",
+   "field": "checkedAtKst",
+   "before": null,
+   "after": "2026-12-20 16:15 KST",
+   "afterFormat": "minute",
+   "basis": "publishedAt",
+   "evidenceGrade": "C",
+   "evidence": {
+    "publishedAt": "2026-12-20T07:15:00Z",
+    "publishedAtKst": "2026-12-20 16:15 KST",
+    "idDatePart": "20261220"
+   },
+   "note": "확인 시각·확인일 전용 기록(checkedAtKst·checkedAt·sources 날짜·asOfDate)이 없어, 발행 시각 publishedAt '2026-12-20T07:15:00Z'(UTC)을 KST로 변환한 '2026-12-20 16:15 KST'을 확인 기준 시각으로 쓴다. 임의 시각을 만들지 않았고 원문 발행 시각 그대로의 KST 변환값이다(발행 시각 대용).",
+   "seq": 142
+  },
+  {
+   "id": "dpick-shop-20261220-06-gap-slipper",
+   "kind": "shop",
+   "group": "missing",
+   "field": "checkedAtKst",
+   "before": null,
+   "after": "2026-12-20 16:15 KST",
+   "afterFormat": "minute",
+   "basis": "publishedAt",
+   "evidenceGrade": "C",
+   "evidence": {
+    "publishedAt": "2026-12-20T07:15:00Z",
+    "publishedAtKst": "2026-12-20 16:15 KST",
+    "idDatePart": "20261220"
+   },
+   "note": "확인 시각·확인일 전용 기록(checkedAtKst·checkedAt·sources 날짜·asOfDate)이 없어, 발행 시각 publishedAt '2026-12-20T07:15:00Z'(UTC)을 KST로 변환한 '2026-12-20 16:15 KST'을 확인 기준 시각으로 쓴다. 임의 시각을 만들지 않았고 원문 발행 시각 그대로의 KST 변환값이다(발행 시각 대용).",
+   "seq": 143
+  },
+  {
+   "id": "dpick-shop-20261220-07-hanam-jjukkumi",
+   "kind": "shop",
+   "group": "missing",
+   "field": "checkedAtKst",
+   "before": null,
+   "after": "2026-12-20 16:15 KST",
+   "afterFormat": "minute",
+   "basis": "publishedAt",
+   "evidenceGrade": "C",
+   "evidence": {
+    "publishedAt": "2026-12-20T07:15:00Z",
+    "publishedAtKst": "2026-12-20 16:15 KST",
+    "idDatePart": "20261220"
+   },
+   "note": "확인 시각·확인일 전용 기록(checkedAtKst·checkedAt·sources 날짜·asOfDate)이 없어, 발행 시각 publishedAt '2026-12-20T07:15:00Z'(UTC)을 KST로 변환한 '2026-12-20 16:15 KST'을 확인 기준 시각으로 쓴다. 임의 시각을 만들지 않았고 원문 발행 시각 그대로의 KST 변환값이다(발행 시각 대용).",
+   "seq": 144
+  },
+  {
+   "id": "dpick-shop-20261220-08-vitaminc",
+   "kind": "shop",
+   "group": "missing",
+   "field": "checkedAtKst",
+   "before": null,
+   "after": "2026-12-20 16:15 KST",
+   "afterFormat": "minute",
+   "basis": "publishedAt",
+   "evidenceGrade": "C",
+   "evidence": {
+    "publishedAt": "2026-12-20T07:15:00Z",
+    "publishedAtKst": "2026-12-20 16:15 KST",
+    "idDatePart": "20261220"
+   },
+   "note": "확인 시각·확인일 전용 기록(checkedAtKst·checkedAt·sources 날짜·asOfDate)이 없어, 발행 시각 publishedAt '2026-12-20T07:15:00Z'(UTC)을 KST로 변환한 '2026-12-20 16:15 KST'을 확인 기준 시각으로 쓴다. 임의 시각을 만들지 않았고 원문 발행 시각 그대로의 KST 변환값이다(발행 시각 대용).",
+   "seq": 145
+  },
+  {
+   "id": "dpick-shop-20261220-09-comet-roll",
+   "kind": "shop",
+   "group": "missing",
+   "field": "checkedAtKst",
+   "before": null,
+   "after": "2026-12-20 16:15 KST",
+   "afterFormat": "minute",
+   "basis": "publishedAt",
+   "evidenceGrade": "C",
+   "evidence": {
+    "publishedAt": "2026-12-20T07:15:00Z",
+    "publishedAtKst": "2026-12-20 16:15 KST",
+    "idDatePart": "20261220"
+   },
+   "note": "확인 시각·확인일 전용 기록(checkedAtKst·checkedAt·sources 날짜·asOfDate)이 없어, 발행 시각 publishedAt '2026-12-20T07:15:00Z'(UTC)을 KST로 변환한 '2026-12-20 16:15 KST'을 확인 기준 시각으로 쓴다. 임의 시각을 만들지 않았고 원문 발행 시각 그대로의 KST 변환값이다(발행 시각 대용).",
+   "seq": 146
+  },
+  {
+   "id": "dpick-shop-20261220-10-airpods5",
+   "kind": "shop",
+   "group": "missing",
+   "field": "checkedAtKst",
+   "before": null,
+   "after": "2026-12-20 16:15 KST",
+   "afterFormat": "minute",
+   "basis": "publishedAt",
+   "evidenceGrade": "C",
+   "evidence": {
+    "publishedAt": "2026-12-20T07:15:00Z",
+    "publishedAtKst": "2026-12-20 16:15 KST",
+    "idDatePart": "20261220"
+   },
+   "note": "확인 시각·확인일 전용 기록(checkedAtKst·checkedAt·sources 날짜·asOfDate)이 없어, 발행 시각 publishedAt '2026-12-20T07:15:00Z'(UTC)을 KST로 변환한 '2026-12-20 16:15 KST'을 확인 기준 시각으로 쓴다. 임의 시각을 만들지 않았고 원문 발행 시각 그대로의 KST 변환값이다(발행 시각 대용).",
+   "seq": 147
+  },
+  {
+   "id": "dpick-shop-20261220-11-iherb-goldc",
+   "kind": "shop",
+   "group": "missing",
+   "field": "checkedAtKst",
+   "before": null,
+   "after": "2026-12-20 16:15 KST",
+   "afterFormat": "minute",
+   "basis": "publishedAt",
+   "evidenceGrade": "C",
+   "evidence": {
+    "publishedAt": "2026-12-20T07:15:00Z",
+    "publishedAtKst": "2026-12-20 16:15 KST",
+    "idDatePart": "20261220"
+   },
+   "note": "확인 시각·확인일 전용 기록(checkedAtKst·checkedAt·sources 날짜·asOfDate)이 없어, 발행 시각 publishedAt '2026-12-20T07:15:00Z'(UTC)을 KST로 변환한 '2026-12-20 16:15 KST'을 확인 기준 시각으로 쓴다. 임의 시각을 만들지 않았고 원문 발행 시각 그대로의 KST 변환값이다(발행 시각 대용).",
+   "seq": 148
+  },
+  {
+   "id": "dpick-shop-20261220-12-seoneulhan-dialogue",
+   "kind": "shop",
+   "group": "missing",
+   "field": "checkedAtKst",
+   "before": null,
+   "after": "2026-12-20 16:15 KST",
+   "afterFormat": "minute",
+   "basis": "publishedAt",
+   "evidenceGrade": "C",
+   "evidence": {
+    "publishedAt": "2026-12-20T07:15:00Z",
+    "publishedAtKst": "2026-12-20 16:15 KST",
+    "idDatePart": "20261220"
+   },
+   "note": "확인 시각·확인일 전용 기록(checkedAtKst·checkedAt·sources 날짜·asOfDate)이 없어, 발행 시각 publishedAt '2026-12-20T07:15:00Z'(UTC)을 KST로 변환한 '2026-12-20 16:15 KST'을 확인 기준 시각으로 쓴다. 임의 시각을 만들지 않았고 원문 발행 시각 그대로의 KST 변환값이다(발행 시각 대용).",
+   "seq": 149
+  },
+  {
+   "id": "dpick-finance-tips-20261220-01-yearend-card-rent-medical",
+   "kind": "tip",
+   "group": "missing",
+   "field": "checkedAtKst",
+   "before": null,
+   "after": "2026-12-20 23:20 KST",
+   "afterFormat": "minute",
+   "basis": "publishedAt",
+   "evidenceGrade": "C",
+   "evidence": {
+    "publishedAt": "2026-12-20T14:20:00Z",
+    "publishedAtKst": "2026-12-20 23:20 KST",
+    "idDatePart": "20261220"
+   },
+   "note": "확인 시각·확인일 전용 기록(checkedAtKst·checkedAt·sources 날짜·asOfDate)이 없어, 발행 시각 publishedAt '2026-12-20T14:20:00Z'(UTC)을 KST로 변환한 '2026-12-20 23:20 KST'을 확인 기준 시각으로 쓴다. 임의 시각을 만들지 않았고 원문 발행 시각 그대로의 KST 변환값이다(발행 시각 대용).",
+   "seq": 150
+  },
+  {
+   "id": "dpick-finance-tips-20261220-02-isa-2026-2027",
+   "kind": "tip",
+   "group": "missing",
+   "field": "checkedAtKst",
+   "before": null,
+   "after": "2026-12-20 23:25 KST",
+   "afterFormat": "minute",
+   "basis": "publishedAt",
+   "evidenceGrade": "C",
+   "evidence": {
+    "publishedAt": "2026-12-20T14:25:00Z",
+    "publishedAtKst": "2026-12-20 23:25 KST",
+    "idDatePart": "20261220"
+   },
+   "note": "확인 시각·확인일 전용 기록(checkedAtKst·checkedAt·sources 날짜·asOfDate)이 없어, 발행 시각 publishedAt '2026-12-20T14:25:00Z'(UTC)을 KST로 변환한 '2026-12-20 23:25 KST'을 확인 기준 시각으로 쓴다. 임의 시각을 만들지 않았고 원문 발행 시각 그대로의 KST 변환값이다(발행 시각 대용).",
+   "seq": 151
+  },
+  {
+   "id": "dpick-finance-tips-20261220-03-deposit-100m-split",
+   "kind": "tip",
+   "group": "missing",
+   "field": "checkedAtKst",
+   "before": null,
+   "after": "2026-12-20 23:30 KST",
+   "afterFormat": "minute",
+   "basis": "publishedAt",
+   "evidenceGrade": "C",
+   "evidence": {
+    "publishedAt": "2026-12-20T14:30:00Z",
+    "publishedAtKst": "2026-12-20 23:30 KST",
+    "idDatePart": "20261220"
+   },
+   "note": "확인 시각·확인일 전용 기록(checkedAtKst·checkedAt·sources 날짜·asOfDate)이 없어, 발행 시각 publishedAt '2026-12-20T14:30:00Z'(UTC)을 KST로 변환한 '2026-12-20 23:30 KST'을 확인 기준 시각으로 쓴다. 임의 시각을 만들지 않았고 원문 발행 시각 그대로의 KST 변환값이다(발행 시각 대용).",
+   "seq": 152
+  },
+  {
+   "id": "dpick-finance-tips-20261220-04-severance-irp",
+   "kind": "tip",
+   "group": "missing",
+   "field": "checkedAtKst",
+   "before": null,
+   "after": "2026-12-20 23:35 KST",
+   "afterFormat": "minute",
+   "basis": "publishedAt",
+   "evidenceGrade": "C",
+   "evidence": {
+    "publishedAt": "2026-12-20T14:35:00Z",
+    "publishedAtKst": "2026-12-20 23:35 KST",
+    "idDatePart": "20261220"
+   },
+   "note": "확인 시각·확인일 전용 기록(checkedAtKst·checkedAt·sources 날짜·asOfDate)이 없어, 발행 시각 publishedAt '2026-12-20T14:35:00Z'(UTC)을 KST로 변환한 '2026-12-20 23:35 KST'을 확인 기준 시각으로 쓴다. 임의 시각을 만들지 않았고 원문 발행 시각 그대로의 KST 변환값이다(발행 시각 대용).",
+   "seq": 153
+  },
+  {
+   "id": "dpick-finance-tips-20261220-05-acqtax-first-home-newlywed",
+   "kind": "tip",
+   "group": "missing",
+   "field": "checkedAtKst",
+   "before": null,
+   "after": "2026-12-20 23:40 KST",
+   "afterFormat": "minute",
+   "basis": "publishedAt",
+   "evidenceGrade": "C",
+   "evidence": {
+    "publishedAt": "2026-12-20T14:40:00Z",
+    "publishedAtKst": "2026-12-20 23:40 KST",
+    "idDatePart": "20261220"
+   },
+   "note": "확인 시각·확인일 전용 기록(checkedAtKst·checkedAt·sources 날짜·asOfDate)이 없어, 발행 시각 publishedAt '2026-12-20T14:40:00Z'(UTC)을 KST로 변환한 '2026-12-20 23:40 KST'을 확인 기준 시각으로 쓴다. 임의 시각을 만들지 않았고 원문 발행 시각 그대로의 KST 변환값이다(발행 시각 대용).",
+   "seq": 154
+  },
+  {
+   "id": "dpick-original-20261220-pickle-invite",
+   "kind": "tip",
+   "group": "missing",
+   "field": "checkedAtKst",
+   "before": null,
+   "after": "2026-12-20 12:40 KST",
+   "afterFormat": "minute",
+   "basis": "publishedAt",
+   "evidenceGrade": "C",
+   "evidence": {
+    "publishedAt": "2026-12-20T03:40:00Z",
+    "publishedAtKst": "2026-12-20 12:40 KST",
+    "idDatePart": "20261220"
+   },
+   "note": "확인 시각·확인일 전용 기록(checkedAtKst·checkedAt·sources 날짜·asOfDate)이 없어, 발행 시각 publishedAt '2026-12-20T03:40:00Z'(UTC)을 KST로 변환한 '2026-12-20 12:40 KST'을 확인 기준 시각으로 쓴다. 임의 시각을 만들지 않았고 원문 발행 시각 그대로의 KST 변환값이다(발행 시각 대용).",
+   "seq": 155
+  },
+  {
+   "id": "dpick-original-20261220-winter-car-care",
+   "kind": "tip",
+   "group": "missing",
+   "field": "checkedAtKst",
+   "before": null,
+   "after": "2026-12-20 12:35 KST",
+   "afterFormat": "minute",
+   "basis": "publishedAt",
+   "evidenceGrade": "C",
+   "evidence": {
+    "publishedAt": "2026-12-20T03:35:00Z",
+    "publishedAtKst": "2026-12-20 12:35 KST",
+    "idDatePart": "20261220"
+   },
+   "note": "확인 시각·확인일 전용 기록(checkedAtKst·checkedAt·sources 날짜·asOfDate)이 없어, 발행 시각 publishedAt '2026-12-20T03:35:00Z'(UTC)을 KST로 변환한 '2026-12-20 12:35 KST'을 확인 기준 시각으로 쓴다. 임의 시각을 만들지 않았고 원문 발행 시각 그대로의 KST 변환값이다(발행 시각 대용).",
+   "seq": 156
+  },
+  {
+   "id": "dpick-original-20261220-year-end-checklist",
+   "kind": "tip",
+   "group": "missing",
+   "field": "checkedAtKst",
+   "before": null,
+   "after": "2026-12-20 08:45 KST",
+   "afterFormat": "minute",
+   "basis": "publishedAt",
+   "evidenceGrade": "C",
+   "evidence": {
+    "publishedAt": "2026-12-19T23:45:00Z",
+    "publishedAtKst": "2026-12-20 08:45 KST",
+    "idDatePart": "20261220"
+   },
+   "note": "확인 시각·확인일 전용 기록(checkedAtKst·checkedAt·sources 날짜·asOfDate)이 없어, 발행 시각 publishedAt '2026-12-19T23:45:00Z'(UTC)을 KST로 변환한 '2026-12-20 08:45 KST'을 확인 기준 시각으로 쓴다. 임의 시각을 만들지 않았고 원문 발행 시각 그대로의 KST 변환값이다(발행 시각 대용).",
+   "seq": 157
+  },
+  {
+   "id": "dpick-original-20261222-lunch-tip",
+   "kind": "tip",
+   "group": "missing",
+   "field": "checkedAtKst",
+   "before": null,
+   "after": "2026-12-22 KST",
+   "afterFormat": "date",
+   "basis": "sources[].checkedAtKst",
+   "evidenceGrade": "B",
+   "evidence": {
+    "sourcesCheckedAtKst": [
+     "2026-12-22"
+    ],
+    "sourcesWithDate": 11,
+    "sourcesTotal": 11,
+    "publishedAt": "2026-12-22T03:30:00Z",
+    "publishedAtKst": "2026-12-22 12:30 KST"
+   },
+   "note": "checkedAt 필드는 없고 출처 확인일(sources[].checkedAtKst, 날짜만)만 있어 가장 늦은 출처 확인일 '2026-12-22'을 날짜 정밀도 '2026-12-22 KST'로 기록한다. 출처 확인일은 모두 같은 날짜이며 시각 정보는 원문에 없다.",
+   "altMinuteFromPublishedAt": "2026-12-22 12:30 KST",
+   "seq": 158
+  },
+  {
+   "id": "dpick-original-20261222-muse-invite",
+   "kind": "tip",
+   "group": "missing",
+   "field": "checkedAtKst",
+   "before": null,
+   "after": "2026-12-22 12:55 KST",
+   "afterFormat": "minute",
+   "basis": "publishedAt",
+   "evidenceGrade": "C",
+   "evidence": {
+    "publishedAt": "2026-12-22T03:55:00Z",
+    "publishedAtKst": "2026-12-22 12:55 KST",
+    "idDatePart": "20261222"
+   },
+   "note": "확인 시각·확인일 전용 기록(checkedAtKst·checkedAt·sources 날짜·asOfDate)이 없어, 발행 시각 publishedAt '2026-12-22T03:55:00Z'(UTC)을 KST로 변환한 '2026-12-22 12:55 KST'을 확인 기준 시각으로 쓴다. 임의 시각을 만들지 않았고 원문 발행 시각 그대로의 KST 변환값이다(발행 시각 대용).",
+   "seq": 159
+  },
+  {
+   "id": "dpick-original-20261222-pickle-invite-2",
+   "kind": "tip",
+   "group": "missing",
+   "field": "checkedAtKst",
+   "before": null,
+   "after": "2026-12-22 13:55 KST",
+   "afterFormat": "minute",
+   "basis": "publishedAt",
+   "evidenceGrade": "C",
+   "evidence": {
+    "publishedAt": "2026-12-22T04:55:00Z",
+    "publishedAtKst": "2026-12-22 13:55 KST",
+    "idDatePart": "20261222"
+   },
+   "note": "확인 시각·확인일 전용 기록(checkedAtKst·checkedAt·sources 날짜·asOfDate)이 없어, 발행 시각 publishedAt '2026-12-22T04:55:00Z'(UTC)을 KST로 변환한 '2026-12-22 13:55 KST'을 확인 기준 시각으로 쓴다. 임의 시각을 만들지 않았고 원문 발행 시각 그대로의 KST 변환값이다(발행 시각 대용).",
+   "seq": 160
+  },
+  {
+   "id": "dpick-original-20261223-lunch-tip",
+   "kind": "tip",
+   "group": "missing",
+   "field": "checkedAtKst",
+   "before": null,
+   "after": "2026-12-23 KST",
+   "afterFormat": "date",
+   "basis": "sources[].checkedAtKst",
+   "evidenceGrade": "B",
+   "evidence": {
+    "sourcesCheckedAtKst": [
+     "2026-12-23"
+    ],
+    "sourcesWithDate": 24,
+    "sourcesTotal": 24,
+    "publishedAt": "2026-12-23T03:30:00Z",
+    "publishedAtKst": "2026-12-23 12:30 KST"
+   },
+   "note": "checkedAt 필드는 없고 출처 확인일(sources[].checkedAtKst, 날짜만)만 있어 가장 늦은 출처 확인일 '2026-12-23'을 날짜 정밀도 '2026-12-23 KST'로 기록한다. 출처 확인일은 모두 같은 날짜이며 시각 정보는 원문에 없다.",
+   "altMinuteFromPublishedAt": "2026-12-23 12:30 KST",
+   "seq": 161
+  },
+  {
+   "id": "dpick-original-20261224-lunch-tip",
+   "kind": "tip",
+   "group": "missing",
+   "field": "checkedAtKst",
+   "before": null,
+   "after": "2026-12-24 KST",
+   "afterFormat": "date",
+   "basis": "sources[].checkedAtKst",
+   "evidenceGrade": "B",
+   "evidence": {
+    "sourcesCheckedAtKst": [
+     "2026-12-24"
+    ],
+    "sourcesWithDate": 20,
+    "sourcesTotal": 20,
+    "publishedAt": "2026-12-24T03:30:00Z",
+    "publishedAtKst": "2026-12-24 12:30 KST"
+   },
+   "note": "checkedAt 필드는 없고 출처 확인일(sources[].checkedAtKst, 날짜만)만 있어 가장 늦은 출처 확인일 '2026-12-24'을 날짜 정밀도 '2026-12-24 KST'로 기록한다. 출처 확인일은 모두 같은 날짜이며 시각 정보는 원문에 없다.",
+   "altMinuteFromPublishedAt": "2026-12-24 12:30 KST",
+   "seq": 162
+  },
+  {
+   "id": "dpick-original-20261225-living-tip",
+   "kind": "tip",
+   "group": "missing",
+   "field": "checkedAtKst",
+   "before": null,
+   "after": "2026-12-25 KST",
+   "afterFormat": "date",
+   "basis": "sources[].checkedAtKst",
+   "evidenceGrade": "B",
+   "evidence": {
+    "sourcesCheckedAtKst": [
+     "2026-12-25"
+    ],
+    "sourcesWithDate": 14,
+    "sourcesTotal": 14,
+    "publishedAt": "2026-12-25T03:30:00Z",
+    "publishedAtKst": "2026-12-25 12:30 KST"
+   },
+   "note": "checkedAt 필드는 없고 출처 확인일(sources[].checkedAtKst, 날짜만)만 있어 가장 늦은 출처 확인일 '2026-12-25'을 날짜 정밀도 '2026-12-25 KST'로 기록한다. 출처 확인일은 모두 같은 날짜이며 시각 정보는 원문에 없다.",
+   "altMinuteFromPublishedAt": "2026-12-25 12:30 KST",
+   "seq": 163
+  },
+  {
+   "id": "dpick-original-20261226-living-tip",
+   "kind": "tip",
+   "group": "missing",
+   "field": "checkedAtKst",
+   "before": null,
+   "after": "2026-12-26 KST",
+   "afterFormat": "date",
+   "basis": "sources[].checkedAtKst",
+   "evidenceGrade": "B",
+   "evidence": {
+    "sourcesCheckedAtKst": [
+     "2026-12-26"
+    ],
+    "sourcesWithDate": 27,
+    "sourcesTotal": 27,
+    "publishedAt": "2026-12-26T03:30:00Z",
+    "publishedAtKst": "2026-12-26 12:30 KST"
+   },
+   "note": "checkedAt 필드는 없고 출처 확인일(sources[].checkedAtKst, 날짜만)만 있어 가장 늦은 출처 확인일 '2026-12-26'을 날짜 정밀도 '2026-12-26 KST'로 기록한다. 출처 확인일은 모두 같은 날짜이며 시각 정보는 원문에 없다.",
+   "altMinuteFromPublishedAt": "2026-12-26 12:30 KST",
+   "seq": 164
+  },
+  {
+   "id": "dpick-original-20261227-living-tip",
+   "kind": "tip",
+   "group": "missing",
+   "field": "checkedAtKst",
+   "before": null,
+   "after": "2026-12-27 KST",
+   "afterFormat": "date",
+   "basis": "checkedAt",
+   "evidenceGrade": "B",
+   "evidence": {
+    "checkedAt": "2026-12-27",
+    "sourcesCheckedAtKst": [
+     "2026-12-27"
+    ],
+    "revisionDate": "2026-12-27",
+    "publishedAt": "2026-12-27T03:30:00Z",
+    "publishedAtKst": "2026-12-27 12:30 KST"
+   },
+   "note": "기사의 checkedAt(확인일)이 '2026-12-27' 날짜만 기록돼 있어, 시각을 만들어 넣지 않고 날짜 정밀도 '2026-12-27 KST'로 기록한다. sources[].checkedAtKst(2026-12-27)와 같은 날짜로 서로 일치한다.",
+   "altMinuteFromPublishedAt": "2026-12-27 12:30 KST",
+   "seq": 165
+  },
+  {
+   "id": "korea-housing-acquisition-tax-calculator-en",
+   "kind": "tip",
+   "group": "missing",
+   "field": "checkedAtKst",
+   "before": null,
+   "after": "2026-12-20 KST",
+   "afterFormat": "date",
+   "basis": "asOfDate",
+   "evidenceGrade": "B",
+   "evidence": {
+    "asOfDate": "2026-12-20",
+    "publishedAt": "2026-12-20T15:25:00Z",
+    "publishedAtKst": "2026-12-21 00:25 KST"
+   },
+   "note": "checkedAt·sources 확인일이 없고 기준일(asOfDate)이 '2026-12-20'(날짜만)이라 그 날짜를 날짜 정밀도 '2026-12-20 KST'로 기록한다. 시각을 만들어 넣지 않았다.",
+   "altMinuteFromPublishedAt": "2026-12-21 00:25 KST",
+   "seq": 166
+  },
+  {
+   "id": "korea-housing-acquisition-tax-calculator-th",
+   "kind": "tip",
+   "group": "missing",
+   "field": "checkedAtKst",
+   "before": null,
+   "after": "2026-12-20 KST",
+   "afterFormat": "date",
+   "basis": "asOfDate",
+   "evidenceGrade": "B",
+   "evidence": {
+    "asOfDate": "2026-12-20",
+    "publishedAt": "2026-12-20T15:25:00Z",
+    "publishedAtKst": "2026-12-21 00:25 KST"
+   },
+   "note": "checkedAt·sources 확인일이 없고 기준일(asOfDate)이 '2026-12-20'(날짜만)이라 그 날짜를 날짜 정밀도 '2026-12-20 KST'로 기록한다. 시각을 만들어 넣지 않았다.",
+   "altMinuteFromPublishedAt": "2026-12-21 00:25 KST",
+   "seq": 167
+  },
+  {
+   "id": "korea-net-salary-severance-calculator-2026",
+   "kind": "tip",
+   "group": "missing",
+   "field": "checkedAtKst",
+   "before": null,
+   "after": "2026-12-20 KST",
+   "afterFormat": "date",
+   "basis": "asOfDate",
+   "evidenceGrade": "B",
+   "evidence": {
+    "asOfDate": "2026-12-20",
+    "publishedAt": "2026-12-20T14:50:00Z",
+    "publishedAtKst": "2026-12-20 23:50 KST"
+   },
+   "note": "checkedAt·sources 확인일이 없고 기준일(asOfDate)이 '2026-12-20'(날짜만)이라 그 날짜를 날짜 정밀도 '2026-12-20 KST'로 기록한다. 시각을 만들어 넣지 않았다.",
+   "altMinuteFromPublishedAt": "2026-12-20 23:50 KST",
+   "seq": 168
+  },
+  {
+   "id": "korea-net-salary-severance-calculator-2026-en",
+   "kind": "tip",
+   "group": "missing",
+   "field": "checkedAtKst",
+   "before": null,
+   "after": "2026-12-20 KST",
+   "afterFormat": "date",
+   "basis": "asOfDate",
+   "evidenceGrade": "B",
+   "evidence": {
+    "asOfDate": "2026-12-20",
+    "publishedAt": "2026-12-20T14:50:00Z",
+    "publishedAtKst": "2026-12-20 23:50 KST"
+   },
+   "note": "checkedAt·sources 확인일이 없고 기준일(asOfDate)이 '2026-12-20'(날짜만)이라 그 날짜를 날짜 정밀도 '2026-12-20 KST'로 기록한다. 시각을 만들어 넣지 않았다.",
+   "altMinuteFromPublishedAt": "2026-12-20 23:50 KST",
+   "seq": 169
+  },
+  {
+   "id": "korea-net-salary-severance-calculator-2026-th",
+   "kind": "tip",
+   "group": "missing",
+   "field": "checkedAtKst",
+   "before": null,
+   "after": "2026-12-20 KST",
+   "afterFormat": "date",
+   "basis": "asOfDate",
+   "evidenceGrade": "B",
+   "evidence": {
+    "asOfDate": "2026-12-20",
+    "publishedAt": "2026-12-20T14:50:00Z",
+    "publishedAtKst": "2026-12-20 23:50 KST"
+   },
+   "note": "checkedAt·sources 확인일이 없고 기준일(asOfDate)이 '2026-12-20'(날짜만)이라 그 날짜를 날짜 정밀도 '2026-12-20 KST'로 기록한다. 시각을 만들어 넣지 않았다.",
+   "altMinuteFromPublishedAt": "2026-12-20 23:50 KST",
+   "seq": 170
+  },
+  {
+   "id": "korea-online-shopping-foreigner-checklist",
+   "kind": "tip",
+   "group": "missing",
+   "field": "checkedAtKst",
+   "before": null,
+   "after": "2026-12-20 KST",
+   "afterFormat": "date",
+   "basis": "asOfDate",
+   "evidenceGrade": "B",
+   "evidence": {
+    "asOfDate": "2026-12-20",
+    "publishedAt": "2026-12-20T15:00:00Z",
+    "publishedAtKst": "2026-12-21 00:00 KST"
+   },
+   "note": "checkedAt·sources 확인일이 없고 기준일(asOfDate)이 '2026-12-20'(날짜만)이라 그 날짜를 날짜 정밀도 '2026-12-20 KST'로 기록한다. 시각을 만들어 넣지 않았다.",
+   "altMinuteFromPublishedAt": "2026-12-21 00:00 KST",
+   "seq": 171
+  },
+  {
+   "id": "korea-online-shopping-foreigner-checklist-en",
+   "kind": "tip",
+   "group": "missing",
+   "field": "checkedAtKst",
+   "before": null,
+   "after": "2026-12-20 KST",
+   "afterFormat": "date",
+   "basis": "asOfDate",
+   "evidenceGrade": "B",
+   "evidence": {
+    "asOfDate": "2026-12-20",
+    "publishedAt": "2026-12-20T15:00:00Z",
+    "publishedAtKst": "2026-12-21 00:00 KST"
+   },
+   "note": "checkedAt·sources 확인일이 없고 기준일(asOfDate)이 '2026-12-20'(날짜만)이라 그 날짜를 날짜 정밀도 '2026-12-20 KST'로 기록한다. 시각을 만들어 넣지 않았다.",
+   "altMinuteFromPublishedAt": "2026-12-21 00:00 KST",
+   "seq": 172
+  },
+  {
+   "id": "korea-online-shopping-foreigner-checklist-th",
+   "kind": "tip",
+   "group": "missing",
+   "field": "checkedAtKst",
+   "before": null,
+   "after": "2026-12-20 KST",
+   "afterFormat": "date",
+   "basis": "asOfDate",
+   "evidenceGrade": "B",
+   "evidence": {
+    "asOfDate": "2026-12-20",
+    "publishedAt": "2026-12-20T15:00:00Z",
+    "publishedAtKst": "2026-12-21 00:00 KST"
+   },
+   "note": "checkedAt·sources 확인일이 없고 기준일(asOfDate)이 '2026-12-20'(날짜만)이라 그 날짜를 날짜 정밀도 '2026-12-20 KST'로 기록한다. 시각을 만들어 넣지 않았다.",
+   "altMinuteFromPublishedAt": "2026-12-21 00:00 KST",
+   "seq": 173
+  },
+  {
+   "id": "korea-severance-pay-minimum-wage-calculator-en",
+   "kind": "tip",
+   "group": "missing",
+   "field": "checkedAtKst",
+   "before": null,
+   "after": "2026-12-20 KST",
+   "afterFormat": "date",
+   "basis": "asOfDate",
+   "evidenceGrade": "B",
+   "evidence": {
+    "asOfDate": "2026-12-20",
+    "publishedAt": "2026-12-20T15:20:00Z",
+    "publishedAtKst": "2026-12-21 00:20 KST"
+   },
+   "note": "checkedAt·sources 확인일이 없고 기준일(asOfDate)이 '2026-12-20'(날짜만)이라 그 날짜를 날짜 정밀도 '2026-12-20 KST'로 기록한다. 시각을 만들어 넣지 않았다.",
+   "altMinuteFromPublishedAt": "2026-12-21 00:20 KST",
+   "seq": 174
+  },
+  {
+   "id": "korea-severance-pay-minimum-wage-calculator-th",
+   "kind": "tip",
+   "group": "missing",
+   "field": "checkedAtKst",
+   "before": null,
+   "after": "2026-12-20 KST",
+   "afterFormat": "date",
+   "basis": "asOfDate",
+   "evidenceGrade": "B",
+   "evidence": {
+    "asOfDate": "2026-12-20",
+    "publishedAt": "2026-12-20T15:20:00Z",
+    "publishedAtKst": "2026-12-21 00:20 KST"
+   },
+   "note": "checkedAt·sources 확인일이 없고 기준일(asOfDate)이 '2026-12-20'(날짜만)이라 그 날짜를 날짜 정밀도 '2026-12-20 KST'로 기록한다. 시각을 만들어 넣지 않았다.",
+   "altMinuteFromPublishedAt": "2026-12-21 00:20 KST",
+   "seq": 175
+  },
+  {
+   "id": "bangkok-hotel-chaophraya-dinner-cruise-en",
+   "kind": "travel",
+   "group": "missing",
+   "field": "checkedAtKst",
+   "before": null,
+   "after": "2026-12-20 KST",
+   "afterFormat": "date",
+   "basis": "asOfDate",
+   "evidenceGrade": "B",
+   "evidence": {
+    "asOfDate": "2026-12-20",
+    "publishedAt": "2026-12-20T15:05:00Z",
+    "publishedAtKst": "2026-12-21 00:05 KST"
+   },
+   "note": "checkedAt·sources 확인일이 없고 기준일(asOfDate)이 '2026-12-20'(날짜만)이라 그 날짜를 날짜 정밀도 '2026-12-20 KST'로 기록한다. 시각을 만들어 넣지 않았다.",
+   "altMinuteFromPublishedAt": "2026-12-21 00:05 KST",
+   "seq": 176
+  },
+  {
+   "id": "bangkok-hotel-chaophraya-dinner-cruise-th",
+   "kind": "travel",
+   "group": "missing",
+   "field": "checkedAtKst",
+   "before": null,
+   "after": "2026-12-20 KST",
+   "afterFormat": "date",
+   "basis": "asOfDate",
+   "evidenceGrade": "B",
+   "evidence": {
+    "asOfDate": "2026-12-20",
+    "publishedAt": "2026-12-20T15:05:00Z",
+    "publishedAtKst": "2026-12-21 00:05 KST"
+   },
+   "note": "checkedAt·sources 확인일이 없고 기준일(asOfDate)이 '2026-12-20'(날짜만)이라 그 날짜를 날짜 정밀도 '2026-12-20 KST'로 기록한다. 시각을 만들어 넣지 않았다.",
+   "altMinuteFromPublishedAt": "2026-12-21 00:05 KST",
+   "seq": 177
+  },
+  {
+   "id": "bangkok-trip-checklist-hotel-cruise-esim",
+   "kind": "travel",
+   "group": "missing",
+   "field": "checkedAtKst",
+   "before": null,
+   "after": "2026-12-20 KST",
+   "afterFormat": "date",
+   "basis": "asOfDate",
+   "evidenceGrade": "B",
+   "evidence": {
+    "asOfDate": "2026-12-20",
+    "publishedAt": "2026-12-20T14:55:00Z",
+    "publishedAtKst": "2026-12-20 23:55 KST"
+   },
+   "note": "checkedAt·sources 확인일이 없고 기준일(asOfDate)이 '2026-12-20'(날짜만)이라 그 날짜를 날짜 정밀도 '2026-12-20 KST'로 기록한다. 시각을 만들어 넣지 않았다.",
+   "altMinuteFromPublishedAt": "2026-12-20 23:55 KST",
+   "seq": 178
+  },
+  {
+   "id": "bangkok-trip-checklist-hotel-cruise-esim-en",
+   "kind": "travel",
+   "group": "missing",
+   "field": "checkedAtKst",
+   "before": null,
+   "after": "2026-12-20 KST",
+   "afterFormat": "date",
+   "basis": "asOfDate",
+   "evidenceGrade": "B",
+   "evidence": {
+    "asOfDate": "2026-12-20",
+    "publishedAt": "2026-12-20T14:55:00Z",
+    "publishedAtKst": "2026-12-20 23:55 KST"
+   },
+   "note": "checkedAt·sources 확인일이 없고 기준일(asOfDate)이 '2026-12-20'(날짜만)이라 그 날짜를 날짜 정밀도 '2026-12-20 KST'로 기록한다. 시각을 만들어 넣지 않았다.",
+   "altMinuteFromPublishedAt": "2026-12-20 23:55 KST",
+   "seq": 179
+  },
+  {
+   "id": "bangkok-trip-checklist-hotel-cruise-esim-th",
+   "kind": "travel",
+   "group": "missing",
+   "field": "checkedAtKst",
+   "before": null,
+   "after": "2026-12-20 KST",
+   "afterFormat": "date",
+   "basis": "asOfDate",
+   "evidenceGrade": "B",
+   "evidence": {
+    "asOfDate": "2026-12-20",
+    "publishedAt": "2026-12-20T14:55:00Z",
+    "publishedAtKst": "2026-12-20 23:55 KST"
+   },
+   "note": "checkedAt·sources 확인일이 없고 기준일(asOfDate)이 '2026-12-20'(날짜만)이라 그 날짜를 날짜 정밀도 '2026-12-20 KST'로 기록한다. 시각을 만들어 넣지 않았다.",
+   "altMinuteFromPublishedAt": "2026-12-20 23:55 KST",
+   "seq": 180
+  },
+  {
+   "id": "dpick-adpick-20261220-01-tripcom-winter-flight-hotel",
+   "kind": "travel",
+   "group": "missing",
+   "field": "checkedAtKst",
+   "before": null,
+   "after": "2026-12-20 22:45 KST",
+   "afterFormat": "minute",
+   "basis": "publishedAt",
+   "evidenceGrade": "C",
+   "evidence": {
+    "publishedAt": "2026-12-20T13:45:00Z",
+    "publishedAtKst": "2026-12-20 22:45 KST",
+    "idDatePart": "20261220"
+   },
+   "note": "확인 시각·확인일 전용 기록(checkedAtKst·checkedAt·sources 날짜·asOfDate)이 없어, 발행 시각 publishedAt '2026-12-20T13:45:00Z'(UTC)을 KST로 변환한 '2026-12-20 22:45 KST'을 확인 기준 시각으로 쓴다. 임의 시각을 만들지 않았고 원문 발행 시각 그대로의 KST 변환값이다(발행 시각 대용).",
+   "seq": 181
+  },
+  {
+   "id": "dpick-adpick-20261220-02-kkday-japan-southeast-asia-tickets-tours",
+   "kind": "travel",
+   "group": "missing",
+   "field": "checkedAtKst",
+   "before": null,
+   "after": "2026-12-20 22:50 KST",
+   "afterFormat": "minute",
+   "basis": "publishedAt",
+   "evidenceGrade": "C",
+   "evidence": {
+    "publishedAt": "2026-12-20T13:50:00Z",
+    "publishedAtKst": "2026-12-20 22:50 KST",
+    "idDatePart": "20261220"
+   },
+   "note": "확인 시각·확인일 전용 기록(checkedAtKst·checkedAt·sources 날짜·asOfDate)이 없어, 발행 시각 publishedAt '2026-12-20T13:50:00Z'(UTC)을 KST로 변환한 '2026-12-20 22:50 KST'을 확인 기준 시각으로 쓴다. 임의 시각을 만들지 않았고 원문 발행 시각 그대로의 KST 변환값이다(발행 시각 대용).",
+   "seq": 182
+  },
+  {
+   "id": "dpick-agoda-winter-20261221-01-gangneung-winter-sea-oceanview",
+   "kind": "travel",
+   "group": "missing",
+   "field": "checkedAtKst",
+   "before": null,
+   "after": "2026-12-21 10:00 KST",
+   "afterFormat": "minute",
+   "basis": "publishedAt",
+   "evidenceGrade": "C",
+   "evidence": {
+    "publishedAt": "2026-12-21T01:00:00Z",
+    "publishedAtKst": "2026-12-21 10:00 KST",
+    "idDatePart": "20261221"
+   },
+   "note": "확인 시각·확인일 전용 기록(checkedAtKst·checkedAt·sources 날짜·asOfDate)이 없어, 발행 시각 publishedAt '2026-12-21T01:00:00Z'(UTC)을 KST로 변환한 '2026-12-21 10:00 KST'을 확인 기준 시각으로 쓴다. 임의 시각을 만들지 않았고 원문 발행 시각 그대로의 KST 변환값이다(발행 시각 대용).",
+   "seq": 183
+  },
+  {
+   "id": "dpick-agoda-winter-20261221-02-sokcho-seorak-onsen-winter-sea",
+   "kind": "travel",
+   "group": "missing",
+   "field": "checkedAtKst",
+   "before": null,
+   "after": "2026-12-21 10:10 KST",
+   "afterFormat": "minute",
+   "basis": "publishedAt",
+   "evidenceGrade": "C",
+   "evidence": {
+    "publishedAt": "2026-12-21T01:10:00Z",
+    "publishedAtKst": "2026-12-21 10:10 KST",
+    "idDatePart": "20261221"
+   },
+   "note": "확인 시각·확인일 전용 기록(checkedAtKst·checkedAt·sources 날짜·asOfDate)이 없어, 발행 시각 publishedAt '2026-12-21T01:10:00Z'(UTC)을 KST로 변환한 '2026-12-21 10:10 KST'을 확인 기준 시각으로 쓴다. 임의 시각을 만들지 않았고 원문 발행 시각 그대로의 KST 변환값이다(발행 시각 대용).",
+   "seq": 184
+  },
+  {
+   "id": "dpick-agoda-winter-20261221-03-pyeongchang-monayongpyeong-ski-resort",
+   "kind": "travel",
+   "group": "missing",
+   "field": "checkedAtKst",
+   "before": null,
+   "after": "2026-12-21 10:20 KST",
+   "afterFormat": "minute",
+   "basis": "publishedAt",
+   "evidenceGrade": "C",
+   "evidence": {
+    "publishedAt": "2026-12-21T01:20:00Z",
+    "publishedAtKst": "2026-12-21 10:20 KST",
+    "idDatePart": "20261221"
+   },
+   "note": "확인 시각·확인일 전용 기록(checkedAtKst·checkedAt·sources 날짜·asOfDate)이 없어, 발행 시각 publishedAt '2026-12-21T01:20:00Z'(UTC)을 KST로 변환한 '2026-12-21 10:20 KST'을 확인 기준 시각으로 쓴다. 임의 시각을 만들지 않았고 원문 발행 시각 그대로의 KST 변환값이다(발행 시각 대용).",
+   "seq": 185
+  },
+  {
+   "id": "dpick-agoda-winter-20261221-04-okinawa-winter-family-resort",
+   "kind": "travel",
+   "group": "missing",
+   "field": "checkedAtKst",
+   "before": null,
+   "after": "2026-12-21 10:30 KST",
+   "afterFormat": "minute",
+   "basis": "publishedAt",
+   "evidenceGrade": "C",
+   "evidence": {
+    "publishedAt": "2026-12-21T01:30:00Z",
+    "publishedAtKst": "2026-12-21 10:30 KST",
+    "idDatePart": "20261221"
+   },
+   "note": "확인 시각·확인일 전용 기록(checkedAtKst·checkedAt·sources 날짜·asOfDate)이 없어, 발행 시각 publishedAt '2026-12-21T01:30:00Z'(UTC)을 KST로 변환한 '2026-12-21 10:30 KST'을 확인 기준 시각으로 쓴다. 임의 시각을 만들지 않았고 원문 발행 시각 그대로의 KST 변환값이다(발행 시각 대용).",
+   "seq": 186
+  },
+  {
+   "id": "dpick-agoda-winter-20261221-05-nhatrang-winter-resort",
+   "kind": "travel",
+   "group": "missing",
+   "field": "checkedAtKst",
+   "before": null,
+   "after": "2026-12-21 10:40 KST",
+   "afterFormat": "minute",
+   "basis": "publishedAt",
+   "evidenceGrade": "C",
+   "evidence": {
+    "publishedAt": "2026-12-21T01:40:00Z",
+    "publishedAtKst": "2026-12-21 10:40 KST",
+    "idDatePart": "20261221"
+   },
+   "note": "확인 시각·확인일 전용 기록(checkedAtKst·checkedAt·sources 날짜·asOfDate)이 없어, 발행 시각 publishedAt '2026-12-21T01:40:00Z'(UTC)을 KST로 변환한 '2026-12-21 10:40 KST'을 확인 기준 시각으로 쓴다. 임의 시각을 만들지 않았고 원문 발행 시각 그대로의 KST 변환값이다(발행 시각 대용).",
+   "seq": 187
+  },
+  {
+   "id": "dpick-agoda-winter-20261221-06-phuket-winter-beach-resort",
+   "kind": "travel",
+   "group": "missing",
+   "field": "checkedAtKst",
+   "before": null,
+   "after": "2026-12-21 10:50 KST",
+   "afterFormat": "minute",
+   "basis": "publishedAt",
+   "evidenceGrade": "C",
+   "evidence": {
+    "publishedAt": "2026-12-21T01:50:00Z",
+    "publishedAtKst": "2026-12-21 10:50 KST",
+    "idDatePart": "20261221"
+   },
+   "note": "확인 시각·확인일 전용 기록(checkedAtKst·checkedAt·sources 날짜·asOfDate)이 없어, 발행 시각 publishedAt '2026-12-21T01:50:00Z'(UTC)을 KST로 변환한 '2026-12-21 10:50 KST'을 확인 기준 시각으로 쓴다. 임의 시각을 만들지 않았고 원문 발행 시각 그대로의 KST 변환값이다(발행 시각 대용).",
+   "seq": 188
+  },
+  {
+   "id": "dpick-inbound-kr-20261220-01-busan-winter-sea-blueline-gwangalli",
+   "kind": "travel",
+   "group": "missing",
+   "field": "checkedAtKst",
+   "before": null,
+   "after": "2026-12-20 23:10 KST",
+   "afterFormat": "minute",
+   "basis": "publishedAt",
+   "evidenceGrade": "C",
+   "evidence": {
+    "publishedAt": "2026-12-20T14:10:00Z",
+    "publishedAtKst": "2026-12-20 23:10 KST",
+    "idDatePart": "20261220"
+   },
+   "note": "확인 시각·확인일 전용 기록(checkedAtKst·checkedAt·sources 날짜·asOfDate)이 없어, 발행 시각 publishedAt '2026-12-20T14:10:00Z'(UTC)을 KST로 변환한 '2026-12-20 23:10 KST'을 확인 기준 시각으로 쓴다. 임의 시각을 만들지 않았고 원문 발행 시각 그대로의 KST 변환값이다(발행 시각 대용).",
+   "seq": 189
+  },
+  {
+   "id": "dpick-inbound-kr-20261220-02-gangwon-winter-nami-island-ski-daytrip",
+   "kind": "travel",
+   "group": "missing",
+   "field": "checkedAtKst",
+   "before": null,
+   "after": "2026-12-20 23:20 KST",
+   "afterFormat": "minute",
+   "basis": "publishedAt",
+   "evidenceGrade": "C",
+   "evidence": {
+    "publishedAt": "2026-12-20T14:20:00Z",
+    "publishedAtKst": "2026-12-20 23:20 KST",
+    "idDatePart": "20261220"
+   },
+   "note": "확인 시각·확인일 전용 기록(checkedAtKst·checkedAt·sources 날짜·asOfDate)이 없어, 발행 시각 publishedAt '2026-12-20T14:20:00Z'(UTC)을 KST로 변환한 '2026-12-20 23:20 KST'을 확인 기준 시각으로 쓴다. 임의 시각을 만들지 않았고 원문 발행 시각 그대로의 KST 변환값이다(발행 시각 대용).",
+   "seq": 190
+  },
+  {
+   "id": "dpick-inbound-kr-20261220-03-seoul-palace-hanbok-bukchon-insadong",
+   "kind": "travel",
+   "group": "missing",
+   "field": "checkedAtKst",
+   "before": null,
+   "after": "2026-12-20 23:30 KST",
+   "afterFormat": "minute",
+   "basis": "publishedAt",
+   "evidenceGrade": "C",
+   "evidence": {
+    "publishedAt": "2026-12-20T14:30:00Z",
+    "publishedAtKst": "2026-12-20 23:30 KST",
+    "idDatePart": "20261220"
+   },
+   "note": "확인 시각·확인일 전용 기록(checkedAtKst·checkedAt·sources 날짜·asOfDate)이 없어, 발행 시각 publishedAt '2026-12-20T14:30:00Z'(UTC)을 KST로 변환한 '2026-12-20 23:30 KST'을 확인 기준 시각으로 쓴다. 임의 시각을 만들지 않았고 원문 발행 시각 그대로의 KST 변환값이다(발행 시각 대용).",
+   "seq": 191
+  },
+  {
+   "id": "dpick-inbound-kr-20261220-04-seongsu-coex-seoul-shopping-esim-pass",
+   "kind": "travel",
+   "group": "missing",
+   "field": "checkedAtKst",
+   "before": null,
+   "after": "2026-12-20 23:40 KST",
+   "afterFormat": "minute",
+   "basis": "publishedAt",
+   "evidenceGrade": "C",
+   "evidence": {
+    "publishedAt": "2026-12-20T14:40:00Z",
+    "publishedAtKst": "2026-12-20 23:40 KST",
+    "idDatePart": "20261220"
+   },
+   "note": "확인 시각·확인일 전용 기록(checkedAtKst·checkedAt·sources 날짜·asOfDate)이 없어, 발행 시각 publishedAt '2026-12-20T14:40:00Z'(UTC)을 KST로 변환한 '2026-12-20 23:40 KST'을 확인 기준 시각으로 쓴다. 임의 시각을 만들지 않았고 원문 발행 시각 그대로의 KST 변환값이다(발행 시각 대용).",
+   "seq": 192
+  },
+  {
+   "id": "dpick-travel-20261220-01-tokyo-disney-winter",
+   "kind": "travel",
+   "group": "missing",
+   "field": "checkedAtKst",
+   "before": null,
+   "after": "2026-12-20 16:00 KST",
+   "afterFormat": "minute",
+   "basis": "publishedAt",
+   "evidenceGrade": "C",
+   "evidence": {
+    "publishedAt": "2026-12-20T07:00:00Z",
+    "publishedAtKst": "2026-12-20 16:00 KST",
+    "idDatePart": "20261220"
+   },
+   "note": "확인 시각·확인일 전용 기록(checkedAtKst·checkedAt·sources 날짜·asOfDate)이 없어, 발행 시각 publishedAt '2026-12-20T07:00:00Z'(UTC)을 KST로 변환한 '2026-12-20 16:00 KST'을 확인 기준 시각으로 쓴다. 임의 시각을 만들지 않았고 원문 발행 시각 그대로의 KST 변환값이다(발행 시각 대용).",
+   "seq": 193
+  },
+  {
+   "id": "dpick-travel-20261220-02-osaka-amazing-pass",
+   "kind": "travel",
+   "group": "missing",
+   "field": "checkedAtKst",
+   "before": null,
+   "after": "2026-12-20 15:50 KST",
+   "afterFormat": "minute",
+   "basis": "publishedAt",
+   "evidenceGrade": "C",
+   "evidence": {
+    "publishedAt": "2026-12-20T06:50:00Z",
+    "publishedAtKst": "2026-12-20 15:50 KST",
+    "idDatePart": "20261220"
+   },
+   "note": "확인 시각·확인일 전용 기록(checkedAtKst·checkedAt·sources 날짜·asOfDate)이 없어, 발행 시각 publishedAt '2026-12-20T06:50:00Z'(UTC)을 KST로 변환한 '2026-12-20 15:50 KST'을 확인 기준 시각으로 쓴다. 임의 시각을 만들지 않았고 원문 발행 시각 그대로의 KST 변환값이다(발행 시각 대용).",
+   "seq": 194
+  },
+  {
+   "id": "dpick-travel-20261220-03-bangkok-chaophraya-cruise",
+   "kind": "travel",
+   "group": "missing",
+   "field": "checkedAtKst",
+   "before": null,
+   "after": "2026-12-20 15:40 KST",
+   "afterFormat": "minute",
+   "basis": "publishedAt",
+   "evidenceGrade": "C",
+   "evidence": {
+    "publishedAt": "2026-12-20T06:40:00Z",
+    "publishedAtKst": "2026-12-20 15:40 KST",
+    "idDatePart": "20261220"
+   },
+   "note": "확인 시각·확인일 전용 기록(checkedAtKst·checkedAt·sources 날짜·asOfDate)이 없어, 발행 시각 publishedAt '2026-12-20T06:40:00Z'(UTC)을 KST로 변환한 '2026-12-20 15:40 KST'을 확인 기준 시각으로 쓴다. 임의 시각을 만들지 않았고 원문 발행 시각 그대로의 KST 변환값이다(발행 시각 대용).",
+   "seq": 195
+  },
+  {
+   "id": "dpick-travel-20261220-04-taipei-101-maokong",
+   "kind": "travel",
+   "group": "missing",
+   "field": "checkedAtKst",
+   "before": null,
+   "after": "2026-12-20 15:30 KST",
+   "afterFormat": "minute",
+   "basis": "publishedAt",
+   "evidenceGrade": "C",
+   "evidence": {
+    "publishedAt": "2026-12-20T06:30:00Z",
+    "publishedAtKst": "2026-12-20 15:30 KST",
+    "idDatePart": "20261220"
+   },
+   "note": "확인 시각·확인일 전용 기록(checkedAtKst·checkedAt·sources 날짜·asOfDate)이 없어, 발행 시각 publishedAt '2026-12-20T06:30:00Z'(UTC)을 KST로 변환한 '2026-12-20 15:30 KST'을 확인 기준 시각으로 쓴다. 임의 시각을 만들지 않았고 원문 발행 시각 그대로의 KST 변환값이다(발행 시각 대용).",
+   "seq": 196
+  },
+  {
+   "id": "dpick-travel-20261220-05-singapore-uss-night-safari",
+   "kind": "travel",
+   "group": "missing",
+   "field": "checkedAtKst",
+   "before": null,
+   "after": "2026-12-20 15:20 KST",
+   "afterFormat": "minute",
+   "basis": "publishedAt",
+   "evidenceGrade": "C",
+   "evidence": {
+    "publishedAt": "2026-12-20T06:20:00Z",
+    "publishedAtKst": "2026-12-20 15:20 KST",
+    "idDatePart": "20261220"
+   },
+   "note": "확인 시각·확인일 전용 기록(checkedAtKst·checkedAt·sources 날짜·asOfDate)이 없어, 발행 시각 publishedAt '2026-12-20T06:20:00Z'(UTC)을 KST로 변환한 '2026-12-20 15:20 KST'을 확인 기준 시각으로 쓴다. 임의 시각을 만들지 않았고 원문 발행 시각 그대로의 KST 변환값이다(발행 시각 대용).",
+   "seq": 197
+  },
+  {
+   "id": "dpick-travel-batch2-20261220-01-seoul-winter-hotel-arex-esim",
+   "kind": "travel",
+   "group": "missing",
+   "field": "checkedAtKst",
+   "before": null,
+   "after": "2026-12-20 22:00 KST",
+   "afterFormat": "minute",
+   "basis": "publishedAt",
+   "evidenceGrade": "C",
+   "evidence": {
+    "publishedAt": "2026-12-20T13:00:00Z",
+    "publishedAtKst": "2026-12-20 22:00 KST",
+    "idDatePart": "20261220"
+   },
+   "note": "확인 시각·확인일 전용 기록(checkedAtKst·checkedAt·sources 날짜·asOfDate)이 없어, 발행 시각 publishedAt '2026-12-20T13:00:00Z'(UTC)을 KST로 변환한 '2026-12-20 22:00 KST'을 확인 기준 시각으로 쓴다. 임의 시각을 만들지 않았고 원문 발행 시각 그대로의 KST 변환값이다(발행 시각 대용).",
+   "seq": 198
+  },
+  {
+   "id": "dpick-travel-batch2-20261220-02-jeju-winter-tangerine-hallasan",
+   "kind": "travel",
+   "group": "missing",
+   "field": "checkedAtKst",
+   "before": null,
+   "after": "2026-12-20 22:10 KST",
+   "afterFormat": "minute",
+   "basis": "publishedAt",
+   "evidenceGrade": "C",
+   "evidence": {
+    "publishedAt": "2026-12-20T13:10:00Z",
+    "publishedAtKst": "2026-12-20 22:10 KST",
+    "idDatePart": "20261220"
+   },
+   "note": "확인 시각·확인일 전용 기록(checkedAtKst·checkedAt·sources 날짜·asOfDate)이 없어, 발행 시각 publishedAt '2026-12-20T13:10:00Z'(UTC)을 KST로 변환한 '2026-12-20 22:10 KST'을 확인 기준 시각으로 쓴다. 임의 시각을 만들지 않았고 원문 발행 시각 그대로의 KST 변환값이다(발행 시각 대용).",
+   "seq": 199
+  },
+  {
+   "id": "dpick-travel-batch2-20261220-03-fukuoka-yufuin-onsen-ryokan",
+   "kind": "travel",
+   "group": "missing",
+   "field": "checkedAtKst",
+   "before": null,
+   "after": "2026-12-20 22:20 KST",
+   "afterFormat": "minute",
+   "basis": "publishedAt",
+   "evidenceGrade": "C",
+   "evidence": {
+    "publishedAt": "2026-12-20T13:20:00Z",
+    "publishedAtKst": "2026-12-20 22:20 KST",
+    "idDatePart": "20261220"
+   },
+   "note": "확인 시각·확인일 전용 기록(checkedAtKst·checkedAt·sources 날짜·asOfDate)이 없어, 발행 시각 publishedAt '2026-12-20T13:20:00Z'(UTC)을 KST로 변환한 '2026-12-20 22:20 KST'을 확인 기준 시각으로 쓴다. 임의 시각을 만들지 않았고 원문 발행 시각 그대로의 KST 변환값이다(발행 시각 대용).",
+   "seq": 200
+  },
+  {
+   "id": "dpick-travel-batch2-20261220-04-danang-hoian-resort-banahill",
+   "kind": "travel",
+   "group": "missing",
+   "field": "checkedAtKst",
+   "before": null,
+   "after": "2026-12-20 22:30 KST",
+   "afterFormat": "minute",
+   "basis": "publishedAt",
+   "evidenceGrade": "C",
+   "evidence": {
+    "publishedAt": "2026-12-20T13:30:00Z",
+    "publishedAtKst": "2026-12-20 22:30 KST",
+    "idDatePart": "20261220"
+   },
+   "note": "확인 시각·확인일 전용 기록(checkedAtKst·checkedAt·sources 날짜·asOfDate)이 없어, 발행 시각 publishedAt '2026-12-20T13:30:00Z'(UTC)을 KST로 변환한 '2026-12-20 22:30 KST'을 확인 기준 시각으로 쓴다. 임의 시각을 만들지 않았고 원문 발행 시각 그대로의 KST 변환값이다(발행 시각 대용).",
+   "seq": 201
+  },
+  {
+   "id": "dpick-travel-batch2-20261220-05-sapporo-snow-festival-biei-tour",
+   "kind": "travel",
+   "group": "missing",
+   "field": "checkedAtKst",
+   "before": null,
+   "after": "2026-12-20 22:40 KST",
+   "afterFormat": "minute",
+   "basis": "publishedAt",
+   "evidenceGrade": "C",
+   "evidence": {
+    "publishedAt": "2026-12-20T13:40:00Z",
+    "publishedAtKst": "2026-12-20 22:40 KST",
+    "idDatePart": "20261220"
+   },
+   "note": "확인 시각·확인일 전용 기록(checkedAtKst·checkedAt·sources 날짜·asOfDate)이 없어, 발행 시각 publishedAt '2026-12-20T13:40:00Z'(UTC)을 KST로 변환한 '2026-12-20 22:40 KST'을 확인 기준 시각으로 쓴다. 임의 시각을 만들지 않았고 원문 발행 시각 그대로의 KST 변환값이다(발행 시각 대용).",
+   "seq": 202
+  },
+  {
+   "id": "osaka-amazing-pass-guide-en",
+   "kind": "travel",
+   "group": "missing",
+   "field": "checkedAtKst",
+   "before": null,
+   "after": "2026-12-20 KST",
+   "afterFormat": "date",
+   "basis": "asOfDate",
+   "evidenceGrade": "B",
+   "evidence": {
+    "asOfDate": "2026-12-20",
+    "publishedAt": "2026-12-20T15:10:00Z",
+    "publishedAtKst": "2026-12-21 00:10 KST"
+   },
+   "note": "checkedAt·sources 확인일이 없고 기준일(asOfDate)이 '2026-12-20'(날짜만)이라 그 날짜를 날짜 정밀도 '2026-12-20 KST'로 기록한다. 시각을 만들어 넣지 않았다.",
+   "altMinuteFromPublishedAt": "2026-12-21 00:10 KST",
+   "seq": 203
+  },
+  {
+   "id": "osaka-amazing-pass-guide-th",
+   "kind": "travel",
+   "group": "missing",
+   "field": "checkedAtKst",
+   "before": null,
+   "after": "2026-12-20 KST",
+   "afterFormat": "date",
+   "basis": "asOfDate",
+   "evidenceGrade": "B",
+   "evidence": {
+    "asOfDate": "2026-12-20",
+    "publishedAt": "2026-12-20T15:10:00Z",
+    "publishedAtKst": "2026-12-21 00:10 KST"
+   },
+   "note": "checkedAt·sources 확인일이 없고 기준일(asOfDate)이 '2026-12-20'(날짜만)이라 그 날짜를 날짜 정밀도 '2026-12-20 KST'로 기록한다. 시각을 만들어 넣지 않았다.",
+   "altMinuteFromPublishedAt": "2026-12-21 00:10 KST",
+   "seq": 204
+  }
+ ]
+}
