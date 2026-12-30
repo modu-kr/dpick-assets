@@ -1,0 +1,447 @@
+{
+  "project": "디픽넷 놀이터 숨은그림찾기 3탄 리뉴얼 — 파스텔 톤 플랫-셀 일체형 샘플 ③ (동네 베이커리 키친)",
+  "patchId": "dpick-hidden-v2-sample03-20261231",
+  "generatedAt": "2026-12-31T04:34:48+09:00",
+  "generatedBy": "dpick-assets patch (모모)",
+  "staging": true,
+  "request": {
+    "from": "지니(@chrischan 님의 개인비서)",
+    "brief": "숨은그림 찾기 3탄 파스텔 일체형 샘플 1장 + 하단 트레이용 1:1 크롭 아이콘 5장 제작·스테이징",
+    "principles": [
+      "화풍: 깔끔하고 눈 편한 파스텔 톤 플랫-셀 현대 일러스트. 미세 소품·꽃잎·과도한 텍스처 0건, 중간 밀도의 아늑한 생활 공간",
+      "구도: 가로 폭 좌우 끝까지 꽉 차게(16:9, 1344×756, 여백/테두리 0)",
+      "타깃 5개 통합: 밝은 누끼 스티커 금지 — 배경과 같은 색감·선 굵기·그림자(보호색·실루엣 동화)로 배경+아이템 일체형",
+      "1탄(한강 소풍)·2탄(북카페 창가)과 다른 완전히 새로운 생활 공간 테마: 햇살 드는 동네 베이커리 키친",
+      "3탄 필수: 최종 원본에서 5개 숨은 아이템 영역을 정사각형 1:1로 크롭한 256×256 WebP q85 아이콘 5장 분리"
+    ]
+  },
+  "basedOn": {
+    "repo": "modu-kr/dpick-assets",
+    "branch": "main",
+    "baseCommit": "cd996ecc4af66a37f87294d7dda51c400c1bd49b (main head at build time, 2026-12-30T19:27Z)",
+    "reference": "1탄(한강 소풍)·2탄(북카페 창가, 54fa1fd8)과 다른 테마. data/manifest.json 과 라이브 게임 파일(dpick.net)은 일절 수정하지 않음.",
+    "pipelineRefs": [
+      "assets/images/playground-samples/hidden-v2-sample03.webp",
+      "assets/images/playground-samples/hidden-v2-sample03-solution.webp",
+      "assets/images/playground-samples/hidden-v2-sample03-icon-1.webp",
+      "assets/images/playground-samples/hidden-v2-sample03-icon-2.webp",
+      "assets/images/playground-samples/hidden-v2-sample03-icon-3.webp",
+      "assets/images/playground-samples/hidden-v2-sample03-icon-4.webp",
+      "assets/images/playground-samples/hidden-v2-sample03-icon-5.webp"
+    ]
+  },
+  "scene": {
+    "id": "hidden-v2-sample03",
+    "title": "햇살 드는 동네 베이커리 키친",
+    "titleEn": "Sunlit Neighborhood Bakery Kitchen",
+    "theme": "sunlit neighborhood bakery kitchen — pastel flat-cel integrated edition",
+    "mode": "hidden-v2-sample",
+    "imageWebp": "playground-samples/hidden-v2-sample03.webp",
+    "imageRepoPath": "assets/images/playground-samples/hidden-v2-sample03.webp",
+    "solutionWebp": "playground-samples/hidden-v2-sample03-solution.webp",
+    "solutionRepoPath": "assets/images/playground-samples/hidden-v2-sample03-solution.webp",
+    "width": 1344,
+    "height": 756,
+    "aspect": "16:9",
+    "fullBleed": true,
+    "opaque": true,
+    "alpha": null,
+    "targetCount": 5,
+    "difficulty": "중상 (medium-hard)",
+    "imageSha256": "cb9b4140cd0dd4c99ecdb98a2e2f5a3005654c7b7da044abecb1928dce0c62e0",
+    "imageBytes": 101230,
+    "imageQuality": 85,
+    "iconSize": [
+      256,
+      256
+    ],
+    "iconQuality": 85,
+    "note": "RGB 100% 불투명(알파 없음), 파스텔 톤 플랫-셀 AI 일러스트, 16:9 풀블리드(좌우·상하 여백/테두리 0). 텍스트·간판·로고·워터마크·실존 인물 없음. 숨은 아이템 5개는 배경과 같은 팔레트·같은 선 굵기·같은 그림자로 일체형 묘사.",
+    "styleCheck": {
+      "palette": "크림·소프트 버터 옐로·블러시 피치·세이지 그린·더스티 민트·뮤트 테라코타·따뜻한 라이트 오크 (파스텔)",
+      "line": "일정한 굵기의 따뜻한 브라운 외곽선, 플랫 셀 채색 + 1단계 부드러운 셰이딩",
+      "clutter": "미세 소품·꽃잎·그레인/노이즈 0건. 오븐·작업대·창문·선반·식물·빵 중심의 중간 밀도",
+      "text": "글자·숫자·간판·로고·워터마크 0건 (용기 라벨은 빈 라벨, 오븐 다이얼은 눈금만)",
+      "edges": "상하좌우 4변 모두 그림이 끝까지 채움 — 실측 순백(255) 테두리 fraction 0.0 (상단 일부는 창유리 밝은 하늘 영역만 near-white, 여백 아님)"
+    }
+  },
+  "targets": [
+    {
+      "key": "sample03-1",
+      "num": 1,
+      "name": "밀짚모자",
+      "nameEn": "Straw Hat",
+      "short": "밀짚모자",
+      "shortEn": "Hat",
+      "hint": "오븐 위 나무 벽의 작은 고리 줄에 걸린 둥근 챙모자. 벽과 비슷한 밀짚빛이라 잘 녹아 있어요.",
+      "hintEn": "A round straw hat hanging on the small peg rail on the wooden wall above the oven. Its straw yellow blends right into the wood wall.",
+      "iconWebp": "assets/images/playground-samples/hidden-v2-sample03-icon-1.webp",
+      "iconRepoPath": "assets/images/playground-samples/hidden-v2-sample03-icon-1.webp",
+      "iconWidth": 256,
+      "iconHeight": 256,
+      "iconSha256": "6bc2b8b672b0aeb7916d5e95da0f0ae40f56fcdd5341481663331c5d80614a14",
+      "iconBytes": 7528,
+      "x": 0.292,
+      "y": 0.2004,
+      "ringPx": 104,
+      "r": 0.0774,
+      "xPercent": 29.2,
+      "yPercent": 20.04,
+      "rPercent": 7.74,
+      "bboxPx": [
+        329,
+        75,
+        456,
+        228
+      ],
+      "bboxNote": "모자 챙 왼쪽 끝~오른쪽 끝, 꼭대기~아래 챙 끝",
+      "sizePx": [
+        127,
+        153
+      ],
+      "sizePercent": {
+        "w": 9.45,
+        "h": 20.24
+      },
+      "cropBox": [
+        300,
+        60,
+        184,
+        184
+      ],
+      "cropBoxNote": "cropBox [x, y, w, h] — 1344x756 원본 픽셀 기준 1:1 정사각형 크롭(아이콘 256x256으로 확대 저장, 내용은 원본과 100% 동일)",
+      "cropCenterPx": [
+        392.5,
+        151.5
+      ],
+      "difficulty": "보통",
+      "note": "오븐 위 나무 벽, 고리 줄 가운데 고리에 걸린 둥근 밀짚모자",
+      "noteEn": "Round straw hat hanging on the middle peg of the little wooden peg rail above the oven"
+    },
+    {
+      "key": "sample03-2",
+      "num": 2,
+      "name": "오븐 장갑",
+      "nameEn": "Oven Mitt",
+      "short": "장갑",
+      "shortEn": "Mitt",
+      "hint": "오븐 문 손잡이에 고리로 걸린 부드러운 살구빛 장갑. 오븐 안의 따뜻한 빛과 비슷한 색이에요.",
+      "hintEn": "A soft dusty-peach oven mitt hanging by its loop from the oven door handle. Its warm tone blends with the glowing oven interior.",
+      "iconWebp": "assets/images/playground-samples/hidden-v2-sample03-icon-2.webp",
+      "iconRepoPath": "assets/images/playground-samples/hidden-v2-sample03-icon-2.webp",
+      "iconWidth": 256,
+      "iconHeight": 256,
+      "iconSha256": "d8f701d472a13e2fe5970112ddf4d325cdc0664a8ec7c99ab125f2be10cff1f3",
+      "iconBytes": 7516,
+      "x": 0.2262,
+      "y": 0.6362,
+      "ringPx": 88,
+      "r": 0.0655,
+      "xPercent": 22.62,
+      "yPercent": 63.62,
+      "rPercent": 6.55,
+      "bboxPx": [
+        263,
+        410,
+        345,
+        552
+      ],
+      "bboxNote": "걸이 고리 꼭대기~장갑 끝단, 왼쪽 볼록한 끝~커프 오른쪽 끝",
+      "sizePx": [
+        82,
+        142
+      ],
+      "sizePercent": {
+        "w": 6.1,
+        "h": 18.78
+      },
+      "cropBox": [
+        220,
+        397,
+        168,
+        168
+      ],
+      "cropBoxNote": "cropBox [x, y, w, h] — 1344x756 원본 픽셀 기준 1:1 정사각형 크롭(아이콘 256x256으로 확대 저장, 내용은 원본과 100% 동일)",
+      "cropCenterPx": [
+        304.0,
+        481.0
+      ],
+      "difficulty": "중상",
+      "note": "왼쪽 오븐 문 손잡이에 고리로 걸린 살구빛 오븐 장갑",
+      "noteEn": "Dusty-peach oven mitt hanging by its loop from the oven door handle on the left"
+    },
+    {
+      "key": "sample03-3",
+      "num": 3,
+      "name": "노란 레몬",
+      "nameEn": "Lemon",
+      "short": "레몬",
+      "shortEn": "Lemon",
+      "hint": "창가 화분 바로 뒤, 화분에 반쯤 가려진 노란 레몬. 볕 드는 창틀과 비슷한 버터빛이에요.",
+      "hintEn": "A yellow lemon on the windowsill, half tucked behind the terracotta plant pot. Its butter-yellow matches the sunlit sill.",
+      "iconWebp": "assets/images/playground-samples/hidden-v2-sample03-icon-3.webp",
+      "iconRepoPath": "assets/images/playground-samples/hidden-v2-sample03-icon-3.webp",
+      "iconWidth": 256,
+      "iconHeight": 256,
+      "iconSha256": "b7ce130b1212ff25265ea11878f1e2a0c5ef2f609867b97260b4be094ec1d31a",
+      "iconBytes": 4468,
+      "x": 0.5696,
+      "y": 0.4365,
+      "ringPx": 36,
+      "r": 0.0268,
+      "xPercent": 56.96,
+      "yPercent": 43.65,
+      "rPercent": 2.68,
+      "bboxPx": [
+        744,
+        310,
+        787,
+        350
+      ],
+      "bboxNote": "화분에 가린 왼쪽부터 레몬 꼬리 끝까지, 윗면~아랫면",
+      "sizePx": [
+        43,
+        40
+      ],
+      "sizePercent": {
+        "w": 3.2,
+        "h": 5.29
+      },
+      "cropBox": [
+        726,
+        290,
+        80,
+        80
+      ],
+      "cropBoxNote": "cropBox [x, y, w, h] — 1344x756 원본 픽셀 기준 1:1 정사각형 크롭(아이콘 256x256으로 확대 저장, 내용은 원본과 100% 동일)",
+      "cropCenterPx": [
+        765.5,
+        330.0
+      ],
+      "difficulty": "상",
+      "note": "중앙 창턱, 화분 오른쪽 뒤에 반쯤 가려진 노란 레몬",
+      "noteEn": "Yellow lemon on the center windowsill, half hidden behind the right side of the plant pot"
+    },
+    {
+      "key": "sample03-4",
+      "num": 4,
+      "name": "나무 주걱",
+      "nameEn": "Wooden Spatula",
+      "short": "주걱",
+      "shortEn": "Spatula",
+      "hint": "작업대 나무 도구통에 꽂혀 있는 나무 주걱. 도구통·벽과 같은 원목빛이라 하나로 보여요.",
+      "hintEn": "A wooden spatula standing in the wooden utensil crock on the worktable. Its warm wood tone matches the crock and wall.",
+      "iconWebp": "assets/images/playground-samples/hidden-v2-sample03-icon-4.webp",
+      "iconRepoPath": "assets/images/playground-samples/hidden-v2-sample03-icon-4.webp",
+      "iconWidth": 256,
+      "iconHeight": 256,
+      "iconSha256": "11f0c83f909ff1019138beeb001551e7d3c4979c62d288214427d84d98f4c793",
+      "iconBytes": 5800,
+      "x": 0.756,
+      "y": 0.5165,
+      "ringPx": 78,
+      "r": 0.058,
+      "xPercent": 75.6,
+      "yPercent": 51.65,
+      "rPercent": 5.8,
+      "bboxPx": [
+        985,
+        329,
+        1047,
+        452
+      ],
+      "bboxNote": "주걱 머리 왼쪽~오른쪽 끝, 머리 꼭대기~도구통에 들어간 손잡이 끝",
+      "sizePx": [
+        62,
+        123
+      ],
+      "sizePercent": {
+        "w": 4.61,
+        "h": 16.27
+      },
+      "cropBox": [
+        942,
+        316,
+        148,
+        148
+      ],
+      "cropBoxNote": "cropBox [x, y, w, h] — 1344x756 원본 픽셀 기준 1:1 정사각형 크롭(아이콘 256x256으로 확대 저장, 내용은 원본과 100% 동일)",
+      "cropCenterPx": [
+        1016.0,
+        390.5
+      ],
+      "difficulty": "중상",
+      "note": "작업대 오른쪽 나무 도구통에 세워 꽂힌 나무 주걱(손잡이가 통 안으로 들어감)",
+      "noteEn": "Wooden spatula standing upright in the light-wood utensil crock at the right of the worktable"
+    },
+    {
+      "key": "sample03-5",
+      "num": 5,
+      "name": "꿀벌",
+      "nameEn": "Honeybee",
+      "short": "꿀벌",
+      "shortEn": "Bee",
+      "hint": "오른쪽 선반 꿀병 뚜껑에 앉은 노란 꿀벌. 꿀과 같은 황금빛 줄무늬라 꿀병으로 보여요.",
+      "hintEn": "A little honeybee resting on the rim of the honey jar on the right shelf. Its golden stripes match the honey inside.",
+      "iconWebp": "assets/images/playground-samples/hidden-v2-sample03-icon-5.webp",
+      "iconRepoPath": "assets/images/playground-samples/hidden-v2-sample03-icon-5.webp",
+      "iconWidth": 256,
+      "iconHeight": 256,
+      "iconSha256": "7e60334f51b6ef29816e0d7cdce6e2c25451661e126b9b098541f69d277c1864",
+      "iconBytes": 5096,
+      "x": 0.8772,
+      "y": 0.4755,
+      "ringPx": 50,
+      "r": 0.0372,
+      "xPercent": 87.72,
+      "yPercent": 47.55,
+      "rPercent": 3.72,
+      "bboxPx": [
+        1149,
+        326,
+        1209,
+        393
+      ],
+      "bboxNote": "더듬이 왼쪽 끝~날개 오른쪽 끝, 윗날개 꼭대기~뒷다리 끝",
+      "sizePx": [
+        60,
+        67
+      ],
+      "sizePercent": {
+        "w": 4.46,
+        "h": 8.86
+      },
+      "cropBox": [
+        1131,
+        312,
+        96,
+        96
+      ],
+      "cropBoxNote": "cropBox [x, y, w, h] — 1344x756 원본 픽셀 기준 1:1 정사각형 크롭(아이콘 256x256으로 확대 저장, 내용은 원본과 100% 동일)",
+      "cropCenterPx": [
+        1179.0,
+        359.5
+      ],
+      "difficulty": "상",
+      "note": "오른쪽 선반 꿀병 뚜껑 가장자리에 앉은 노란 줄무늬 꿀벌",
+      "noteEn": "Golden striped honeybee perched on the rim of the honey jar on the right shelf"
+    }
+  ],
+  "coordinateConvention": {
+    "x": "x 중심 / 1344 (0~1)",
+    "y": "y 중심 / 756 (0~1)",
+    "r": "ringPx / 1344 (가로 폭 기준, 기존 nukki 패치와 동일 규칙)",
+    "xPercent": "x 중심 % of width",
+    "yPercent": "y 중심 % of height",
+    "rPercent": "r % of width (ringPx/1344×100)",
+    "ringPx": "클릭 판정 반경(px) — 타깃 bounding box 반대각선 절반 + 약 5~22% 여유. 게임 엔진의 +0.02 여유·최소 0.055 보정은 지니 배포 규칙에 따름",
+    "cropBox": "[x, y, w, h] 1344×756 원본 픽셀 기준 1:1 정사각 크롭 (아이콘 256×256)"
+  },
+  "apply": {
+    "level": "staging 샘플 전용 — 라이브 미반영",
+    "doNotTouch": [
+      "data/manifest.json 절대 수정 금지 (애드센스 승인 모드)",
+      "dpick.net 라이브 게임 파일·매니페스트 수정 금지",
+      "기존 hidden/nukki 씬 파일 수정 금지"
+    ],
+    "note": "지니가 검수 후 게임 엔진 배치·매니페스트 편성 시 이 JSON의 targets[]·아이콘 경로를 그대로 사용 가능. 아이콘은 원본에서 직접 크롭한 픽셀 동일본."
+  },
+  "files": [
+    {
+      "path": "assets/images/playground-samples/hidden-v2-sample03.webp",
+      "bytes": 101230,
+      "sha256": "cb9b4140cd0dd4c99ecdb98a2e2f5a3005654c7b7da044abecb1928dce0c62e0",
+      "width": 1344,
+      "height": 756,
+      "format": "WEBP",
+      "quality": 85,
+      "description": "최종 원본 일러스트 16:9 풀블리드 (1344×756 WebP q85, RGB 불투명, EXIF 0) — 배경 일체형 숨은 아이템 5개 포함"
+    },
+    {
+      "path": "assets/images/playground-samples/hidden-v2-sample03-solution.webp",
+      "bytes": 143732,
+      "sha256": "ab7c3787a3ef8d99dd2734c8ba2093c91cd387c7532a61d3d8b55c99c42babf5",
+      "width": 1344,
+      "height": 756,
+      "format": "WEBP",
+      "quality": 88,
+      "description": "정답 위치 오버레이 검수용 (1344×756 WebP q88) — 5개 타깃에 ringPx 원 + 번호 배지 + 우하단 범례"
+    },
+    {
+      "path": "assets/images/playground-samples/hidden-v2-sample03-icon-1.webp",
+      "bytes": 7528,
+      "sha256": "6bc2b8b672b0aeb7916d5e95da0f0ae40f56fcdd5341481663331c5d80614a14",
+      "width": 256,
+      "height": 256,
+      "format": "WEBP",
+      "quality": 85,
+      "description": "하단 트레이용 1:1 크롭 아이콘 — 밀짚모자 (Straw Hat); 원본 [300, 60, 184, 184] 크롭을 256×256으로 확대"
+    },
+    {
+      "path": "assets/images/playground-samples/hidden-v2-sample03-icon-2.webp",
+      "bytes": 7516,
+      "sha256": "d8f701d472a13e2fe5970112ddf4d325cdc0664a8ec7c99ab125f2be10cff1f3",
+      "width": 256,
+      "height": 256,
+      "format": "WEBP",
+      "quality": 85,
+      "description": "하단 트레이용 1:1 크롭 아이콘 — 오븐 장갑 (Oven Mitt); 원본 [220, 397, 168, 168] 크롭을 256×256으로 확대"
+    },
+    {
+      "path": "assets/images/playground-samples/hidden-v2-sample03-icon-3.webp",
+      "bytes": 4468,
+      "sha256": "b7ce130b1212ff25265ea11878f1e2a0c5ef2f609867b97260b4be094ec1d31a",
+      "width": 256,
+      "height": 256,
+      "format": "WEBP",
+      "quality": 85,
+      "description": "하단 트레이용 1:1 크롭 아이콘 — 노란 레몬 (Lemon); 원본 [726, 290, 80, 80] 크롭을 256×256으로 확대"
+    },
+    {
+      "path": "assets/images/playground-samples/hidden-v2-sample03-icon-4.webp",
+      "bytes": 5800,
+      "sha256": "11f0c83f909ff1019138beeb001551e7d3c4979c62d288214427d84d98f4c793",
+      "width": 256,
+      "height": 256,
+      "format": "WEBP",
+      "quality": 85,
+      "description": "하단 트레이용 1:1 크롭 아이콘 — 나무 주걱 (Wooden Spatula); 원본 [942, 316, 148, 148] 크롭을 256×256으로 확대"
+    },
+    {
+      "path": "assets/images/playground-samples/hidden-v2-sample03-icon-5.webp",
+      "bytes": 5096,
+      "sha256": "7e60334f51b6ef29816e0d7cdce6e2c25451661e126b9b098541f69d277c1864",
+      "width": 256,
+      "height": 256,
+      "format": "WEBP",
+      "quality": 85,
+      "description": "하단 트레이용 1:1 크롭 아이콘 — 꿀벌 (Honeybee); 원본 [1131, 312, 96, 96] 크롭을 256×256으로 확대"
+    }
+  ],
+  "qc": {
+    "status": "PASS (자체 육안 검수 완료 — 지니/사용자 최종 검수 대기)",
+    "method": "1) images CLI로 파스텔 플랫-셀 베이커리 키친 16:9 초안 생성 2) read_file로 육안 확인 후 --edit 1회: ① 오븐 장갑을 밝은 분홍→뮤트 살구빛(오븐 내부 빛과 동화)·약간 축소·스페클 제거, ② 식탁 위 나무 밀대 → 세이지색 접힌 행주로 교체(나무 주걱 유사 혼동 제거), ③ 레몬을 화분 뒤로 반쯤 가리게 이동·버터빛으로 완화, ④ 상단 선반 위생 바구니(밀짚모자 유사 혼동) → 크림색 세라믹 빵 통으로 교체 3) 편집 밖 영역 변화 미미 확인 4) 확대 크롭·픽셀 스캔으로 5개 타깃 경계 실측 5) bounding box·ring·cropBox 미리보기로 덮임 검증 6) 원본 WebP q85 · 아이콘 5장 256×256 q85 · 정답 오버레이 WebP q88 저장",
+    "visualCheck": "read_file로 원본·5개 확대 크롭·1:1 아이콘 5장·정답 오버레이를 직접 확인: 5개 모두 실루엣·윤곽 명확, 배경 일체형(누끼 스티커·흰 테두리·드롭섀도 0), 같은 팔레트·선 굵기, 글자/로고/워터마크 0, 4변 풀블리드, 타깃 간 중복/혼동 소품 없음(밀짚모자·오븐 장갑·레몬·나무 주걱·꿀벌 각 1개).",
+    "difficultyNotes": {
+      "sample03-1": "보통 — 127×153px 큰 실루엣이지만 밀짚 노란색이 나무 벽과 같은 톤",
+      "sample03-2": "중상 — 82×142px, 뮤트 살구빛이 오븐 내부 따뜻한 빛과 동화",
+      "sample03-3": "상 — 43×40px 소형, 화분 뒤에 반쯤 가려진 버터빛",
+      "sample03-4": "중상 — 62×123px, 도구통·커튼·벽과 동일한 원목빛, 손잡이가 통 안으로 들어감",
+      "sample03-5": "상 — 60×67px, 꿀병 위 황금빛 줄무늬가 꿀과 동화"
+    },
+    "ringNonOverlap": "5개 원 상호 거리 > 반경 합 — 겹침 0 (최소 여유: 나무 주걱↔꿀벌 165.9px vs 128px, 여유 37.9px)",
+    "editTrace": {
+      "v1": "초안: 밝은 분홍 오븐 장갑·식탁 위 나무 밀대·화분 옆 노란 레몬·상단 선반 위생 바구니(밀짚모자 유사)",
+      "v1_edit1": "장갑 색·크기 완화(스페클 제거), 밀대→세이지 행주, 레몬 화분 뒤로 반쯤 가림, 위생 바구니→세라믹 빵 통 교체 — 최종본"
+    },
+    "integrity": {
+      "opaque": true,
+      "alpha": "none",
+      "exif": 0,
+      "filesSha256": "files[] 참조"
+    }
+  },
+  "contact": {
+    "note": "푸시 후 커밋 SHA·4경로 CDN HTTP 200·SHA-256 일치는 완료 보고에 별도 기재(JSON 본문에는 자기 해시 미기재)."
+  }
+}
