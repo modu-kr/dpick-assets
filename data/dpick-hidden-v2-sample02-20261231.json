@@ -1,0 +1,448 @@
+{
+  "project": "디픽넷 놀이터 숨은그림찾기 2탄 리뉴얼 — 파스텔 톤 플랫-셀 일체형 샘플 ② (동네 북카페 창가)",
+  "patchId": "dpick-hidden-v2-sample02-20261231",
+  "generatedAt": "2026-12-31T04:20:46+09:00",
+  "generatedBy": "dpick-assets patch (모모)",
+  "staging": true,
+  "request": {
+    "from": "지니(@chrischan 님의 개인비서)",
+    "brief": "숨은그림 찾기 2탄 파스텔 일체형 샘플 1장 + 하단 트레이용 1:1 크롭 아이콘 5장 제작·스테이징",
+    "principles": [
+      "화풍: 깔끔하고 눈 편한 파스텔 톤 플랫-셀 현대 일러스트. 미세 소품·꽃잎·과도한 텍스처 0건, 중간 밀도의 아늑한 생활 공간",
+      "구도: 가로 폭 좌우 끝까지 꽉 차게(16:9, 1344×756, 여백/테두리 0)",
+      "타깃 5개 통합: 밝은 누끼 스티커 금지 — 배경과 같은 색감·선 굵기·그림자(보호색·실루엣 동화)로 배경+아이템 일체형",
+      "1탄(한강 소풍)과 다른 완전히 새로운 생활 공간 테마: 햇살 드는 동네 북카페/서재 창가",
+      "2탄 필수: 최종 원본에서 5개 숨은 아이템 영역을 정사각형 1:1로 크롭한 256×256 WebP q85 아이콘 5장 분리"
+    ]
+  },
+  "basedOn": {
+    "repo": "modu-kr/dpick-assets",
+    "branch": "main",
+    "baseCommit": "b60c1e6fae6be37cc8383b6e94e79a2fe4c195b0 (main head at build time, 2026-12-30T19:11:45Z)",
+    "reference": "1탄 nukki-bright-02-picnic-v5 (한강 소풍)과 다른 테마. data/manifest.json 과 라이브 게임 파일(dpick.net)은 일절 수정하지 않음.",
+    "pipelineRefs": [
+      "assets/images/playground-samples/hidden-v2-sample02.webp",
+      "assets/images/playground-samples/hidden-v2-sample02-solution.webp",
+      "assets/images/playground-samples/hidden-v2-sample02-icon-1.webp",
+      "assets/images/playground-samples/hidden-v2-sample02-icon-2.webp",
+      "assets/images/playground-samples/hidden-v2-sample02-icon-3.webp",
+      "assets/images/playground-samples/hidden-v2-sample02-icon-4.webp",
+      "assets/images/playground-samples/hidden-v2-sample02-icon-5.webp"
+    ]
+  },
+  "scene": {
+    "id": "hidden-v2-sample02",
+    "title": "햇살 드는 동네 북카페 창가",
+    "titleEn": "Sunlit Neighborhood Book Cafe by the Window",
+    "theme": "sunlit neighborhood book cafe reading nook — pastel flat-cel integrated edition",
+    "mode": "hidden-v2-sample",
+    "imageWebp": "playground-samples/hidden-v2-sample02.webp",
+    "imageRepoPath": "assets/images/playground-samples/hidden-v2-sample02.webp",
+    "solutionWebp": "playground-samples/hidden-v2-sample02-solution.webp",
+    "solutionRepoPath": "assets/images/playground-samples/hidden-v2-sample02-solution.webp",
+    "width": 1344,
+    "height": 756,
+    "aspect": "16:9",
+    "fullBleed": true,
+    "opaque": true,
+    "alpha": null,
+    "targetCount": 5,
+    "difficulty": "중상 (medium-hard)",
+    "imageSha256": "816b02b2c668d3c50f3311425926c3d30514ea9bd730bb49745e1fbf754bdf0e",
+    "imageBytes": 115808,
+    "imageQuality": 85,
+    "iconSize": [
+      256,
+      256
+    ],
+    "iconQuality": 85,
+    "note": "RGB 100% 불투명(알파 없음), 파스텔 톤 플랫-셀 AI 일러스트, 16:9 풀블리드(좌우·상하 여백/테두리 0). 텍스트·간판·로고·워터마크·실존 인물 없음. 숨은 아이템 5개는 배경과 같은 팔레트·같은 선 굵기·같은 그림자로 일체형 묘사.",
+    "styleCheck": {
+      "palette": "크림·소프트 피치·세이지 그린·더스티 티얼·뮤트 테라코타·따뜻한 라이트 우드 (파스텔)",
+      "line": "일정한 굵기의 따뜻한 브라운 외곽선, 플랫 셀 채색 + 1단계 부드러운 셰이딩",
+      "clutter": "미세 소품·꽃잎·그레인/노이즈 0건. 책장 책·화분·쿠션·러그·탁자 중심의 중간 밀도",
+      "text": "글자·숫자·간판·로고·워터마크 0건 (책등은 색 띠만)",
+      "edges": "상하좌우 4변 모두 그림이 끝까지 채움(흰 여백 0%) — 실측 white fraction 0.0"
+    }
+  },
+  "targets": [
+    {
+      "key": "sample02-1",
+      "num": 1,
+      "name": "잠자는 고양이",
+      "nameEn": "Sleeping Cat",
+      "short": "고양이",
+      "shortEn": "Cat",
+      "hint": "창가 좌석 쿠션 위, 창틀 쪽 베개에 기댄 채 몸을 동그랗게 말고 잠든 아기 고양이. 방석과 비슷한 크림빛이라 지나치기 쉬워요.",
+      "hintEn": "A little cat curled up asleep on the window-seat cushion, leaning against the cushion by the window frame. Its cream fur blends with the seat.",
+      "iconWebp": "assets/images/playground-samples/hidden-v2-sample02-icon-1.webp",
+      "iconRepoPath": "assets/images/playground-samples/hidden-v2-sample02-icon-1.webp",
+      "iconWidth": 256,
+      "iconHeight": 256,
+      "iconSha256": "53388f8567075da86f7ba6651d41bc8070f512606e4c9c9a017e9dfaf10c3090",
+      "iconBytes": 7734,
+      "x": 0.4085,
+      "y": 0.6501,
+      "ringPx": 84,
+      "r": 0.0625,
+      "xPercent": 40.85,
+      "yPercent": 65.01,
+      "rPercent": 6.25,
+      "bboxPx": [
+        476,
+        455,
+        622,
+        528
+      ],
+      "bboxNote": "고양이 머리 왼쪽 귀 끝~꼬리/엉덩이 오른 끝, 등 상단~꼬리 하단",
+      "sizePx": [
+        146,
+        73
+      ],
+      "sizePercent": {
+        "w": 10.86,
+        "h": 9.66
+      },
+      "cropBox": [
+        457,
+        400,
+        184,
+        184
+      ],
+      "cropBoxNote": "cropBox [x, y, w, h] — 1344x756 원본 픽셀 기준 1:1 정사각형 크롭(아이콘 256x256으로 확대 저장, 내용은 원본과 100% 동일)",
+      "cropCenterPx": [
+        549.0,
+        491.5
+      ],
+      "difficulty": "보통",
+      "note": "창가 좌석(윈도 시트) 오른쪽, 크림색 베개 앞 방석 위에 몸을 말고 잠든 고양이",
+      "noteEn": "Sleeping cat curled on the window-seat cushion at the right end, in front of the cream pillow"
+    },
+    {
+      "key": "sample02-2",
+      "num": 2,
+      "name": "황동 열쇠",
+      "nameEn": "Brass Key",
+      "short": "열쇠",
+      "shortEn": "Key",
+      "hint": "창문 손잡이 옆 나무 창틀의 작은 고리에 걸린 작은 황동 열쇠. 창틀과 비슷한 황금빛이라 잘 보이지 않아요.",
+      "hintEn": "A small brass key hanging from a little hook on the wooden window frame beside the window latch. Its golden tone matches the wood.",
+      "iconWebp": "assets/images/playground-samples/hidden-v2-sample02-icon-2.webp",
+      "iconRepoPath": "assets/images/playground-samples/hidden-v2-sample02-icon-2.webp",
+      "iconWidth": 256,
+      "iconHeight": 256,
+      "iconSha256": "43a0b0eba88280df7f653be6a03d9e839fab50fc42d1cc92fabf3e5e3d367049",
+      "iconBytes": 2886,
+      "x": 0.4237,
+      "y": 0.4048,
+      "ringPx": 48,
+      "r": 0.0357,
+      "xPercent": 42.37,
+      "yPercent": 40.48,
+      "rPercent": 3.57,
+      "bboxPx": [
+        555,
+        268,
+        584,
+        344
+      ],
+      "bboxNote": "고리 상단~열쇠 끝단, 열쇠 고리 왼쪽~이빨 오른쪽",
+      "sizePx": [
+        29,
+        76
+      ],
+      "sizePercent": {
+        "w": 2.16,
+        "h": 10.05
+      },
+      "cropBox": [
+        518,
+        254,
+        104,
+        104
+      ],
+      "cropBoxNote": "cropBox [x, y, w, h] — 1344x756 원본 픽셀 기준 1:1 정사각형 크롭(아이콘 256x256으로 확대 저장, 내용은 원본과 100% 동일)",
+      "cropCenterPx": [
+        569.5,
+        306.0
+      ],
+      "difficulty": "상",
+      "note": "창문 가운데 손잡이 오른쪽, 나무 창틀의 작은 고리에 걸린 황동 열쇠",
+      "noteEn": "Brass key hanging from a small hook on the wooden window frame, right of the window latch"
+    },
+    {
+      "key": "sample02-3",
+      "num": 3,
+      "name": "둥근 안경",
+      "nameEn": "Round Glasses",
+      "short": "안경",
+      "shortEn": "Glasses",
+      "hint": "펼쳐 둔 책 옆, 나무 탁자 위에 놓인 가느다란 갈색 테의 둥근 안경.",
+      "hintEn": "Thin brown-framed round glasses lying on the wooden table beside the open book.",
+      "iconWebp": "assets/images/playground-samples/hidden-v2-sample02-icon-3.webp",
+      "iconRepoPath": "assets/images/playground-samples/hidden-v2-sample02-icon-3.webp",
+      "iconWidth": 256,
+      "iconHeight": 256,
+      "iconSha256": "90208ee21fb88a8be2c8def8d43b36ab76b3dd7d68c733c9b310c50890df5501",
+      "iconBytes": 7522,
+      "x": 0.6038,
+      "y": 0.709,
+      "ringPx": 54,
+      "r": 0.0402,
+      "xPercent": 60.38,
+      "yPercent": 70.9,
+      "rPercent": 4.02,
+      "bboxPx": [
+        765,
+        516,
+        858,
+        556
+      ],
+      "bboxNote": "왼쪽 알 오른쪽 끝~오른쪽 다리 끝, 다리 상단~오른쪽 알 하단",
+      "sizePx": [
+        93,
+        40
+      ],
+      "sizePercent": {
+        "w": 6.92,
+        "h": 5.29
+      },
+      "cropBox": [
+        746,
+        470,
+        132,
+        132
+      ],
+      "cropBoxNote": "cropBox [x, y, w, h] — 1344x756 원본 픽셀 기준 1:1 정사각형 크롭(아이콘 256x256으로 확대 저장, 내용은 원본과 100% 동일)",
+      "cropCenterPx": [
+        811.5,
+        536.0
+      ],
+      "difficulty": "중상",
+      "note": "둥근 나무 탁자 위, 펼친 책 오른쪽 옆에 놓인 둥근 안경",
+      "noteEn": "Round glasses lying on the round wooden reading table, just right of the open book"
+    },
+    {
+      "key": "sample02-4",
+      "num": 4,
+      "name": "파스텔 찻잔",
+      "nameEn": "Pastel Teacup",
+      "short": "찻잔",
+      "shortEn": "Teacup",
+      "hint": "책장 칸, 책들 사이에 놓인 연한 민트빛 찻잔. 손잡이가 달린 잔은 이곳에 하나뿐이에요.",
+      "hintEn": "A pale mint teacup sitting between books on the bookshelf. It is the only cup with a handle in the scene.",
+      "iconWebp": "assets/images/playground-samples/hidden-v2-sample02-icon-4.webp",
+      "iconRepoPath": "assets/images/playground-samples/hidden-v2-sample02-icon-4.webp",
+      "iconWidth": 256,
+      "iconHeight": 256,
+      "iconSha256": "1005a6e08db2054f6c237b639c51afe47da0500cdc5585093368f0e490c371e2",
+      "iconBytes": 5158,
+      "x": 0.6812,
+      "y": 0.6217,
+      "ringPx": 36,
+      "r": 0.0268,
+      "xPercent": 68.12,
+      "yPercent": 62.17,
+      "rPercent": 2.68,
+      "bboxPx": [
+        890,
+        451,
+        941,
+        489
+      ],
+      "bboxNote": "찻잔 손잡이 오른끝~본체 왼끝, 림 상단~받침 하단",
+      "sizePx": [
+        51,
+        38
+      ],
+      "sizePercent": {
+        "w": 3.79,
+        "h": 5.03
+      },
+      "cropBox": [
+        876,
+        430,
+        80,
+        80
+      ],
+      "cropBoxNote": "cropBox [x, y, w, h] — 1344x756 원본 픽셀 기준 1:1 정사각형 크롭(아이콘 256x256으로 확대 저장, 내용은 원본과 100% 동일)",
+      "cropCenterPx": [
+        915.5,
+        470.0
+      ],
+      "difficulty": "중상",
+      "note": "오른쪽 책장 아래칸, 파스텔 책들 사이에 놓인 연한 민트빛 손잡이 찻잔",
+      "noteEn": "Pale mint teacup with a handle sitting between pastel books on the lower shelf of the right bookshelf"
+    },
+    {
+      "key": "sample02-5",
+      "num": 5,
+      "name": "연두빛 나비",
+      "nameEn": "Sage-Green Butterfly",
+      "short": "나비",
+      "shortEn": "Butterfly",
+      "hint": "책장 위 화분에서 늘어진 잎 사이에 앉은 연두빛 나비. 잎과 비슷한 초록 날개라 잎으로 보여요.",
+      "hintEn": "A sage-green butterfly resting among the trailing leaves of the potted plant on the bookshelf. Its wings match the leaves.",
+      "iconWebp": "assets/images/playground-samples/hidden-v2-sample02-icon-5.webp",
+      "iconRepoPath": "assets/images/playground-samples/hidden-v2-sample02-icon-5.webp",
+      "iconWidth": 256,
+      "iconHeight": 256,
+      "iconSha256": "8f0cb3b076a7f79c5488d3ea9ea54d439c8f4a59730fef8fa911c17d32bee150",
+      "iconBytes": 5524,
+      "x": 0.8817,
+      "y": 0.4153,
+      "ringPx": 40,
+      "r": 0.0298,
+      "xPercent": 88.17,
+      "yPercent": 41.53,
+      "rPercent": 2.98,
+      "bboxPx": [
+        1160,
+        288,
+        1210,
+        340
+      ],
+      "bboxNote": "왼쪽 날개 끝~오른쪽 날개 끝, 위 날개 상단~아래 날개 하단",
+      "sizePx": [
+        50,
+        52
+      ],
+      "sizePercent": {
+        "w": 3.72,
+        "h": 6.88
+      },
+      "cropBox": [
+        1145,
+        274,
+        80,
+        80
+      ],
+      "cropBoxNote": "cropBox [x, y, w, h] — 1344x756 원본 픽셀 기준 1:1 정사각형 크롭(아이콘 256x256으로 확대 저장, 내용은 원본과 100% 동일)",
+      "cropCenterPx": [
+        1185.0,
+        314.0
+      ],
+      "difficulty": "상",
+      "note": "책장 위쪽 화분(오른쪽 화분)에서 흘러내린 잎 사이에 앉은 연두빛 나비",
+      "noteEn": "Sage-green butterfly perched among the trailing leaves of the potted plant on the upper bookshelf"
+    }
+  ],
+  "coordinateConvention": {
+    "x": "x 중심 / 1344 (0~1)",
+    "y": "y 중심 / 756 (0~1)",
+    "r": "ringPx / 1344 (가로 폭 기준, 기존 nukki 패치와 동일 규칙)",
+    "xPercent": "x 중심 % of width",
+    "yPercent": "y 중심 % of height",
+    "rPercent": "r % of width (ringPx/1344×100)",
+    "ringPx": "클릭 판정 반경(px) — 타깃 bounding box 반대각선 절반 + 약 8~12% 여유. 게임 엔진의 +0.02 여유·최소 0.055 보정은 지니 배포 규칙에 따름",
+    "cropBox": "[x, y, w, h] 1344×756 원본 픽셀 기준 1:1 정사각 크롭 (아이콘 256×256)"
+  },
+  "apply": {
+    "level": "staging 샘플 전용 — 라이브 미반영",
+    "doNotTouch": [
+      "data/manifest.json 절대 수정 금지 (애드센스 승인 모드)",
+      "dpick.net 라이브 게임 파일·매니페스트 수정 금지",
+      "기존 hidden/nukki 씬 파일 수정 금지"
+    ],
+    "note": "지니가 검수 후 게임 엔진 배치·매니페스트 편성 시 이 JSON의 targets[]·아이콘 경로를 그대로 사용 가능. 아이콘은 원본에서 직접 크롭한 픽셀 동일본."
+  },
+  "files": [
+    {
+      "path": "assets/images/playground-samples/hidden-v2-sample02.webp",
+      "bytes": 115808,
+      "sha256": "816b02b2c668d3c50f3311425926c3d30514ea9bd730bb49745e1fbf754bdf0e",
+      "width": 1344,
+      "height": 756,
+      "format": "WEBP",
+      "quality": 85,
+      "description": "최종 원본 일러스트 16:9 풀블리드 (1344×756 WebP q85, RGB 불투명, EXIF 0) — 배경 일체형 숨은 아이템 5개 포함"
+    },
+    {
+      "path": "assets/images/playground-samples/hidden-v2-sample02-solution.webp",
+      "bytes": 154926,
+      "sha256": "9da9453acfc62113423b67381d5bf328d1690256fd28009f8637ca91a7f2ff27",
+      "width": 1344,
+      "height": 756,
+      "format": "WEBP",
+      "quality": 88,
+      "description": "정답 위치 오버레이 검수용 (1344×756 WebP q88) — 5개 타깃에 ringPx 원 + 번호 배지 + 좌상단 범례"
+    },
+    {
+      "path": "assets/images/playground-samples/hidden-v2-sample02-icon-1.webp",
+      "bytes": 7734,
+      "sha256": "53388f8567075da86f7ba6651d41bc8070f512606e4c9c9a017e9dfaf10c3090",
+      "width": 256,
+      "height": 256,
+      "format": "WEBP",
+      "quality": 85,
+      "description": "하단 트레이용 1:1 크롭 아이콘 — 잠자는 고양이 (Sleeping Cat); 원본 [457, 400, 184, 184] 크롭을 256×256으로 확대"
+    },
+    {
+      "path": "assets/images/playground-samples/hidden-v2-sample02-icon-2.webp",
+      "bytes": 2886,
+      "sha256": "43a0b0eba88280df7f653be6a03d9e839fab50fc42d1cc92fabf3e5e3d367049",
+      "width": 256,
+      "height": 256,
+      "format": "WEBP",
+      "quality": 85,
+      "description": "하단 트레이용 1:1 크롭 아이콘 — 황동 열쇠 (Brass Key); 원본 [518, 254, 104, 104] 크롭을 256×256으로 확대"
+    },
+    {
+      "path": "assets/images/playground-samples/hidden-v2-sample02-icon-3.webp",
+      "bytes": 7522,
+      "sha256": "90208ee21fb88a8be2c8def8d43b36ab76b3dd7d68c733c9b310c50890df5501",
+      "width": 256,
+      "height": 256,
+      "format": "WEBP",
+      "quality": 85,
+      "description": "하단 트레이용 1:1 크롭 아이콘 — 둥근 안경 (Round Glasses); 원본 [746, 470, 132, 132] 크롭을 256×256으로 확대"
+    },
+    {
+      "path": "assets/images/playground-samples/hidden-v2-sample02-icon-4.webp",
+      "bytes": 5158,
+      "sha256": "1005a6e08db2054f6c237b639c51afe47da0500cdc5585093368f0e490c371e2",
+      "width": 256,
+      "height": 256,
+      "format": "WEBP",
+      "quality": 85,
+      "description": "하단 트레이용 1:1 크롭 아이콘 — 파스텔 찻잔 (Pastel Teacup); 원본 [876, 430, 80, 80] 크롭을 256×256으로 확대"
+    },
+    {
+      "path": "assets/images/playground-samples/hidden-v2-sample02-icon-5.webp",
+      "bytes": 5524,
+      "sha256": "8f0cb3b076a7f79c5488d3ea9ea54d439c8f4a59730fef8fa911c17d32bee150",
+      "width": 256,
+      "height": 256,
+      "format": "WEBP",
+      "quality": 85,
+      "description": "하단 트레이용 1:1 크롭 아이콘 — 연두빛 나비 (Sage-Green Butterfly); 원본 [1145, 274, 80, 80] 크롭을 256×256으로 확대"
+    }
+  ],
+  "qc": {
+    "status": "PASS (자체 육안 검수 완료 — 지니/사용자 최종 검수 대기)",
+    "method": "1) images CLI로 파스텔 플랫-셀 북카페 창가 16:9 초안 생성 2) read_file로 육안 확인 후 --edit 2회: ① 책장 위 머그컵 무리(타깃 찻잔과 혼동) → 책으로 교체, ② 고양이를 더 작고 둥글게 방석 구석으로·안경을 책 옆으로·나비를 잎 사이로 축소·이동해 난이도 상향 3) 편집 밖 픽셀 변화 미미 확인(변경 영역 국소) 4) 확대 크롭·좌표 그리드로 5개 타깃 경계 실측 5) bounding box·ring·cropBox 미리보기로 덮임 검증 6) 원본 WebP q85 · 아이콘 5장 256×256 q85 · 정답 오버레이 WebP q88 저장",
+    "visualCheck": "read_file로 원본·5개 확대 크롭·1:1 아이콘 5장·정답 오버레이를 직접 확인: 5개 모두 실루엣·윤곽 명확, 배경 일체형(누끼 스티커·흰 테두리·드롭섀도 0), 같은 팔레트·선 굵기, 글자/로고/워터마크 0, 4변 풀블리드, 타깃 간 중복/혼동 소품 없음(손잡이 있는 찻잔은 1개).",
+    "difficultyNotes": {
+      "sample02-1": "보통 — 큰 실루엣이지만 방석·베개와 같은 크림빛 패턴으로 녹아 있음",
+      "sample02-2": "상 — 29×76px 소형, 나무 문틀과 동색 황금빛",
+      "sample02-3": "중상 — 93×40px, 밝은 나무 탁자 위 갈색 테",
+      "sample02-4": "중상 — 51×38px, 민트빛이 파스텔 책등 사이에 묻힘",
+      "sample02-5": "상 — 50×52px, 잎과 같은 연두빛, 흘러내린 잎 사이에 겹침"
+    },
+    "ringNonOverlap": "5개 원 상호 거리 > 반경 합 (최소 여유: 안경↔찻잔 123px vs 90px) — 겹침 0",
+    "editTrace": {
+      "v1": "초안: 책장에 머그컵 6개 무리 → 찻잔 타깃 혼동 위험",
+      "v1_edit1": "머그컵 무리 → 책으로 교체, 찻잔 1개만 유지 (책장 영역 외 픽셀 변화 무시 가능 수준)",
+      "v1_edit2": "고양이 축소·방석 구석으로, 안경 위치 미세 이동, 나비 축소·잎 사이로 이동 (해당 3개 영역만 변경) — 최종본"
+    },
+    "integrity": {
+      "opaque": true,
+      "alpha": "none",
+      "exif": 0,
+      "filesSha256": "files[] 참조"
+    }
+  },
+  "contact": {
+    "note": "푸시 후 커밋 SHA·4경로 CDN HTTP 200·SHA-256 일치는 완료 보고에 별도 기재(JSON 본문에는 자기 해시 미기재)."
+  }
+}
