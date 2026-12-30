@@ -5,7 +5,7 @@
 - **축제 허브**: https://dpick.net/festival HTTP 200 · 카드 17장 실측
 - **검증 시각**: 2026-12-30 13:10 KST
 - **참고**: `https://dpick.net/api/articles`는 Cloudflare 챌린지로 curl HTTP 403(차단). 라이브 데이터는 사이트가 실제로 읽는 `/data/articles.json`(HTTP 200)으로 확인했다.
-- **manifest.json 무변경**. 아래 `id`·`path` 기준으로 지니가 반영한다(배열 인덱스는 스냅샷 이후 밀릴 수 있어 id 대조 필수).
+- **manifest.json 무변경**. 아래 `id`·`path` 기준으로 개발 담당이 반영한다(배열 인덱스는 스냅샷 이후 밀릴 수 있어 id 대조 필수).
 
 ## 한눈에 보기
 
@@ -186,7 +186,7 @@
   - `https://www.coupang.com/…` → 403 (bot protection; existing source, unchanged; loads in browser) (사용: `dpick-jan2027-04-seollal-gift-sets-budget`)
 - 전체 URL별 상태·최종 URL·바이트 수는 JSON `urlVerification[]` 참조.
 
-## 7. 지니 반영 순서 제안
+## 7. 개발 반영 순서 제안
 
 1. `pressSourcePatches[]`: 각 id의 `sources`를 `afterSources`로 교체하고, `bodyTextEdits`가 있는 2편은 본문 치환. `optionalOrganizerTextEdits` 2편은 검출기 정책에 따라 적용.
 2. `lowestPricePatches[]`: `points[3]`·`benefitTable.rows[3].label` 치환.

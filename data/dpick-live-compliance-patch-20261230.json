@@ -6,7 +6,7 @@
   "generatedAtKst": "2026-12-30 13:10 KST",
   "verifiedAtKst": "2026-12-30 13:10 KST",
   "author": "디픽넷 편집팀",
-  "status": "draft-for-dev (지니 반영용 패치 데이터 · manifest.json 무변경)",
+  "status": "draft-for-dev (개발 반영용 패치 데이터 · manifest.json 무변경)",
   "source": {
     "liveArticles": "https://dpick.net/data/articles.json",
     "liveFestivalHub": "https://dpick.net/festival",
@@ -68,7 +68,7 @@
       }
     ]
   },
-  "note": "모든 before 값은 2026-12-30 12:57 KST 라이브 /data/articles.json 스냅샷 기준. 지니가 반영 시 배열 인덱스가 아니라 id와 path(예: sources[i], body[j].p)로 대조할 것. 출처 교체 URL은 전부 이 환경에서 curl HTTP 200 확인(개별 상태는 urlVerification).",
+  "note": "모든 before 값은 2026-12-30 12:57 KST 라이브 /data/articles.json 스냅샷 기준. 개발 반영 시 배열 인덱스가 아니라 id와 path(예: sources[i], body[j].p)로 대조할 것. 출처 교체 URL은 전부 이 환경에서 curl HTTP 200 확인(개별 상태는 urlVerification).",
   "pressSourcePatches": [
     {
       "id": "dpick-issue-20261229-10",
