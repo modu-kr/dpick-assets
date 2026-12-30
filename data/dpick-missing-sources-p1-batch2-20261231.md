@@ -25,7 +25,7 @@
 
 - 기준: `data/dpick-missing-sources-triage-20261231.json` P1-즉시 보강 가능 36건(issue 12 · tip 17 · shop 6 · original 1) 중 ① 대표 검증 완료(verifiedRepresentatives) shop 6건 가운데 진행 중 7차 배치가 선점하지 않은 4건, ② P1 금융·세제 tip 가이드 4건. 8건 모두 라이브 `sources[]` 비어 있음 확인.
 - 제외(1차 팩 `8f6310b6` 선점 6건): `dpick-issue-20261223-06`, `dpick-issue-20261223-04`, `dpick-issue-20261222-09`, `dpick-issue-20261222-06`, `dpick-issue-20261220-05`, `dpick-issue-20261221-04`
-- 제외(애드센스 짧은 기사 보강 배치 선점): 1~6차 30편 · 진행 중 7차 5편 — 아래 목록과 대조해 **중복 0건**.
+- 제외(애드센스 짧은 기사 보강 배치 선점): 1~6차 30편 · 진행 중 7차 5편 · 진행 중 8차 5편 — 아래 목록과 대조해 **중복 0건**.
   - batch1: `dpick-issue-20261230-trend-01`, `dpick-issue-20261230-trend-03`, `dpick-issue-20261230-trend-04`, `dpick-issue-20261230-trend-05`, `dpick-issue-20261230-trend-09`
   - batch2: `dpick-mag-20261226-1900-2027-national-scholarship-jan7-5bracket`, `dpick-festival-20261226-batch3-gyeongbuk-buncheon-santa-village`, `dpick-festival-20261226-batch1-gyeonggi-morningcalm-five-color-light-garden`, `dpick-mag-20261226-2100-2027-yearend-academy-fee-night-allowance`, `dpick-mag-20261225-0900-jeonse-loan-guarantee-ratio-2027`
   - batch3: `dpick-issue-20261221-07`, `dpick-issue-20261221-02`, `dpick-issue-20261221-03`, `dpick-issue-20261221-01`, `dpick-ali-20261220-05-timemore-basic3-coffee-scale`
@@ -33,7 +33,8 @@
   - batch5: `dpick-issue-20261223-01`, `dpick-issue-20261226-02`, `dpick-issue-20261229-04`, `dpick-issue-20261222-02`, `dpick-issue-20261220-01`
   - batch6: `dpick-issue-20261222-03`, `dpick-issue-20261222-08`, `dpick-issue-20261222-05`, `dpick-travel-20261220-04-taipei-101-maokong`, `dpick-travel-20261220-05-singapore-uss-night-safari`
   - batch7_in_progress: `dpick-ali-20261220-03-baseus-bowie-mc2-air`, `dpick-ali-20261220-01-baseus-45w-powerbank`, `dpick-coupang-20261220-03-xiaomi-mini-vacuum-ssxcq01xy`, `dpick-coupang-20261220-06-philips-na220-airfryer`, `dpick-ali-20261220-02-etenwolf-zephyr-s3-inflator`
-- 7차가 대표 shop 6건 중 `dpick-coupang-20261220-03-xiaomi-mini-vacuum-ssxcq01xy`·`dpick-coupang-20261220-06-philips-na220-airfryer`를 선점해 이번 팩에서 뺐다. 진행 중 8차는 여행(travel) 기사 대상으로 이번 8건(shop·tip)과 겹치지 않는다.
+  - batch8_in_progress: `dpick-travel-20261220-01-tokyo-disney-winter`, `dpick-travel-20261220-02-osaka-amazing-pass`, `dpick-travel-20261220-03-bangkok-chaophraya-cruise`, `dpick-issue-20261229-02`, `dpick-coupang-20261220-04-morui-tl30t-powerbank`
+- 7차가 대표 shop 6건 중 `dpick-coupang-20261220-03-xiaomi-mini-vacuum-ssxcq01xy`·`dpick-coupang-20261220-06-philips-na220-airfryer`를 선점해 이번 팩에서 뺐다. 8차 선택분(travel 3건·issue 1건·shop 1건)과도 겹치는 기사 id가 없다.
 - shop 4건은 제조사·브랜드 공식몰 또는 공식 제품 문서(제품 페이지·상품정보 고시·공식 사용설명서·공식 카탈로그)를, tip 4건은 국세청·국가법령정보센터·금융위원회·금융감독원·고용노동부의 공식 안내와 법령 조문을 사용했다.
 
 ## 기사별 출처 보강안

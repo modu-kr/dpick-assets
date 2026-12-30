@@ -4,7 +4,7 @@
  "batch": 2,
  "title": "디픽넷 출처(sources) 없는 P1 기사 2차 공식 출처 보강 팩 (2026-12-31)",
  "site": "https://dpick.net",
- "generatedAtKst": "2026-12-31 06:02 KST",
+ "generatedAtKst": "2026-12-31 06:05 KST",
  "verifiedAtKst": "2026-12-31 06:01 KST",
  "author": "디픽넷 편집팀",
  "status": "staged-for-dev (스테이징 보강안 · 라이브 articles.json / manifest.json 무변경)",
@@ -15,7 +15,7 @@
   "updatedAt": "2026-12-30T06:49:52Z",
   "generatedAtKst": "2026-12-21 13:55 KST",
   "articleCount": 444,
-  "fetchedAtKst": "2026-12-31 06:02 KST",
+  "fetchedAtKst": "2026-12-31 06:05 KST",
   "triageFile": "data/dpick-missing-sources-triage-20261231.json",
   "triageCommit": "6ab7c9f3e00cd6df5cc2d28d79fe85967ae61f3a",
   "triageSha256": "3073d1f0a2ddc8bab7244f9da4743456394681b91cf7498fa1b2eaf83a4a4ef4",
@@ -110,11 +110,18 @@
     "dpick-coupang-20261220-03-xiaomi-mini-vacuum-ssxcq01xy",
     "dpick-coupang-20261220-06-philips-na220-airfryer",
     "dpick-ali-20261220-02-etenwolf-zephyr-s3-inflator"
+   ],
+   "batch8_in_progress": [
+    "dpick-travel-20261220-01-tokyo-disney-winter",
+    "dpick-travel-20261220-02-osaka-amazing-pass",
+    "dpick-travel-20261220-03-bangkok-chaophraya-cruise",
+    "dpick-issue-20261229-02",
+    "dpick-coupang-20261220-04-morui-tl30t-powerbank"
    ]
   },
   "overlapWithPreviousPack": 0,
   "overlapWithExpandedBatches": 0,
-  "excludedNote": "애드센스 짧은 기사 보강 1~6차는 GitHub main(data/dpick-adsense-thin-expand-batch*), 진행 중 7차는 해당 작업 폴더가 저장한 selected_before(기사 id 5건)와 대조했다. 7차가 대표 shop 6건 중 xiaomi-mini-vacuum·philips-na220을 선점해 이번 팩에서는 제외했다. 진행 중 8차는 여행(travel) 기사 대상으로 이번 선정 8건(shop·tip)과 겹치지 않는다. \"6건 중 대표 검증된 shop 6건\" 대신 나머지 4건 + tip 4건으로 8건을 채웠다."
+  "excludedNote": "애드센스 짧은 기사 보강 1~6차는 GitHub main(data/dpick-adsense-thin-expand-batch*), 진행 중 7차·8차는 각 작업 폴더가 저장한 selected_before(각 5건)와 대조했다. 7차가 대표 shop 6건 중 xiaomi-mini-vacuum·philips-na220을 선점해 이번 팩에서는 제외했다. 8차 선택분(travel 3건, issue 20261229-02, shop morui-tl30t-powerbank)과도 중복 0건이다. 대표 검증된 shop 6건 중 남은 4건 + tip 4건으로 8건을 채웠다."
  },
  "summary": {
   "selectedCount": 8,
