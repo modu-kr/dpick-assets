@@ -1,0 +1,4964 @@
+{
+ "schema": "dpick-triage/missing-sources-v1",
+ "kind": "dpick-missing-sources-triage",
+ "title": "출처(sources) 없는 레거시 기사 136편 현황 분류·보강 목록 (2026-12-31)",
+ "site": "https://dpick.net",
+ "generatedAtKst": "2026-12-31 05:34 KST",
+ "readOnly": true,
+ "note": "dpick.net 애드센스 라이브 감사(f6e7e5ac) P1-1 후속 — sources[]가 없는 레거시 136편을 유형·공개여부·글자수·1차 출처 보강 가능성으로 3단계 분류한 스테이징 문서. 라이브 articles.json·data/manifest.json 무변경.",
+ "snapshot": {
+  "articlesUrl": "https://dpick.net/data/articles.json",
+  "http": 200,
+  "fetchedAtKst": "2026-12-31 05:28 KST (라이브 재조회 — 스냅샷과 바이트 동일)",
+  "articlesUpdatedAt": "2026-12-30T06:49:52Z",
+  "articlesGeneratedAt": "2026-12-21T04:55:00Z",
+  "totalArticles": 444,
+  "bytes": 9695258,
+  "sha256": "d96da2589f161f51b6a4768f34328b8880ca9cda152cf0e2826aef64e3f36c36",
+  "liveBuildMarker": "v20261230a193",
+  "auditRef": "data/dpick-adsense-readiness-audit-20261231.json",
+  "auditCommit": "f6e7e5accd2a483efb727871678b2350ced8290c",
+  "auditSha256": "c229c69b77597152046edf55cdd1030a63f40d5f807bd4ec5dff3e05a185df04",
+  "missingSourcesInAudit": 136,
+  "missingSourcesByKindInAudit": [
+   [
+    "shop",
+    49
+   ],
+   [
+    "issue",
+    35
+   ],
+   [
+    "travel",
+    29
+   ],
+   [
+    "tip",
+    20
+   ],
+   [
+    "briefing",
+    2
+   ],
+   [
+    "original",
+    1
+   ]
+  ],
+  "note": "라이브 articles.json·data/manifest.json 무변경. 이 문서는 분류·보강 목록 스테이징이며 사이트 데이터를 고치지 않는다."
+ },
+ "summary": {
+  "total": 136,
+  "byKind": {
+   "issue": 35,
+   "shop": 49,
+   "travel": 29,
+   "tip": 20,
+   "briefing": 2,
+   "original": 1
+  },
+  "byPriority": {
+   "P1": 36,
+   "P2": 83,
+   "P3": 17
+  },
+  "byPriorityLabel": {
+   "P1": "P1-즉시 보강 가능",
+   "P2": "P2-공식 판매처·기관 확인 필요",
+   "P3": "P3-비공개·통합·아카이브 후보"
+  },
+  "byKindPriority": {
+   "issue": {
+    "P1": 12,
+    "P2": 23,
+    "P3": 0
+   },
+   "shop": {
+    "P1": 6,
+    "P2": 31,
+    "P3": 12
+   },
+   "travel": {
+    "P1": 0,
+    "P2": 29,
+    "P3": 0
+   },
+   "tip": {
+    "P1": 17,
+    "P2": 0,
+    "P3": 3
+   },
+   "briefing": {
+    "P1": 0,
+    "P2": 0,
+    "P3": 2
+   },
+   "original": {
+    "P1": 1,
+    "P2": 0,
+    "P3": 0
+   }
+  },
+  "byKindIndexStatus": {
+   "issue": {
+    "index": 35,
+    "noindex": 0
+   },
+   "shop": {
+    "index": 37,
+    "noindex": 12
+   },
+   "travel": {
+    "index": 29,
+    "noindex": 0
+   },
+   "tip": {
+    "index": 20,
+    "noindex": 0
+   },
+   "briefing": {
+    "index": 2,
+    "noindex": 0
+   },
+   "original": {
+    "index": 1,
+    "noindex": 0
+   }
+  },
+  "byKindThin": {
+   "issue": {
+    "thin": 21,
+    "full": 14
+   },
+   "shop": {
+    "thin": 23,
+    "full": 26
+   },
+   "travel": {
+    "thin": 5,
+    "full": 24
+   },
+   "tip": {
+    "thin": 1,
+    "full": 19
+   },
+   "briefing": {
+    "thin": 1,
+    "full": 1
+   },
+   "original": {
+    "thin": 0,
+    "full": 1
+   }
+  },
+  "flags": {
+   "noindex": 12,
+   "thinLt1000": 51,
+   "notInKoArticleSitemap": 26,
+   "localizedEnTh": 14
+  },
+  "lengthNoSpace": {
+   "min": 357,
+   "median": 1124,
+   "max": 8508
+  },
+  "verifiedRepresentativeCases": 12,
+  "verifiedRepresentativeUrls": 15,
+  "verifiedRepByKind": {
+   "issue": 6,
+   "shop": 6
+  },
+  "saturation": "136/136편 분류 완료 (감사 P1-1 목록과 100% 일치: shop 49 · issue 35 · travel 29 · tip 20 · briefing 2 · original 1)"
+ },
+ "priorityDefinitions": [
+  {
+   "priority": "P1",
+   "label": "즉시 보강 가능",
+   "count": 36,
+   "criteria": "본문이 공공기관·공식 통계·보도자료·법령을 직접 인용하거나, 제조사 공식 제품 페이지 HTTP 200이 확인돼 sources[]에 바로 부착할 수 있는 글.",
+   "reasonCodes": [
+    "ISSUE_OFFICIAL_CITED",
+    "FINANCE_OFFICIAL",
+    "GUIDE_OFFICIAL",
+    "ORIGINAL_OFFICIAL",
+    "SHOP_MANUFACTURER_VERIFIED"
+   ],
+   "target": "심사 전 1차 배치 — 즉시 sources[] 추가"
+  },
+  {
+   "priority": "P2",
+   "label": "공식 판매처·기관 확인 필요",
+   "count": 83,
+   "criteria": "제휴 상품·여행 상품·해외 보도·기업 발표 인용 등으로, 판매처·브랜드·기관·1차 원문의 공식 페이지를 먼저 확인해야 sources[]를 넣을 수 있는 글.",
+   "reasonCodes": [
+    "ISSUE_PRIMARY_CHECK",
+    "SHOP_SELLER_CHECK",
+    "TRAVEL_OFFICIAL_CHECK",
+    "TRAVEL_MULTILANG_CHECK"
+   ],
+   "target": "심사 전 2차 배치 — 공식 페이지 확인 후 sources[] 추가, 확인 실패 시 서술 완화"
+  },
+  {
+   "priority": "P3",
+   "label": "비공개·통합·아카이브 후보",
+   "count": 17,
+   "criteria": "12-20 특가 12편(noindex), 자체 서비스 초대 가이드 3편, 아침 브리핑 2편 — 외부 1차 출처를 붙이는 것보다 비공개·통합·아카이브 결정이 먼저인 글.",
+   "reasonCodes": [
+    "SHOP_1220_NOINDEX",
+    "SELF_PROMO",
+    "BRIEFING_INTEGRATE"
+   ],
+   "target": "심사 전 정책 결정 — 출처 보강 보류, 상태만 유지"
+  }
+ ],
+ "verifiedRepresentatives": [
+  {
+   "articleId": "dpick-issue-20261223-06",
+   "kind": "issue",
+   "title": "성탄절 체감 -10도 '반짝 한파'…주말 서울 -11도, 한강 눈썰매장은 31일로 연기",
+   "priority": "P1",
+   "verifiedCount": 3,
+   "candidates": [
+    {
+     "organization": "서울시 보도자료",
+     "url": "https://www.seoul.go.kr/news/news_report.do?bbsNo=158&nttNo=472645",
+     "effectiveUrl": "https://www.seoul.go.kr/news/news_report.do?bbsNo=158&nttNo=472645",
+     "http": 200,
+     "bytes": 100586,
+     "sha256": "d0c37d38b0a0c3278c668da62f1e3657ec077dfbd0fceebe9ebfcbe3587dacda",
+     "keywordChecked": "눈썰매장",
+     "keywordFound": true,
+     "pageTitle": "지금 서울 | 서울특별시",
+     "checkedAtKst": "2026-12-31 05:35~05:45 KST",
+     "verified": true
+    },
+    {
+     "organization": "기상청 특보 통보문",
+     "url": "https://www.weather.go.kr/w/special-report/list.do?date=2026-12-22&kind=&prevStn=108&reportId=cmt%3A202612221620%3A108&stnId=108",
+     "effectiveUrl": "https://www.weather.go.kr/w/special-report/list.do?date=2026-12-22&kind=&prevStn=108&reportId=cmt%3A202612221620%3A108&stnId=108",
+     "http": 200,
+     "bytes": 86925,
+     "sha256": "a699974de1f7832b69b7387e1ee930ce131f42e4603db9a6b4c1a421d2a8886d",
+     "keywordChecked": "기상",
+     "keywordFound": true,
+     "pageTitle": "특보 통보문 - 기상청 날씨누리",
+     "checkedAtKst": "2026-12-31 05:35~05:45 KST",
+     "verified": true
+    },
+    {
+     "organization": "한강공원 눈썰매장 개장 안내",
+     "url": "https://hangang.seoul.go.kr/www/eventMng/detail.do?evntSn=501&mid=538",
+     "effectiveUrl": "https://hangang.seoul.go.kr/www/eventMng/detail.do?evntSn=501&mid=538",
+     "http": 200,
+     "bytes": 1893671,
+     "sha256": "e9e90876532c3b62ec0be87ebdc2e7898eabcbd3b473501accd0b6a6756aeae5",
+     "keywordChecked": "눈썰매장",
+     "keywordFound": true,
+     "pageTitle": "2026-2027 뚝섬·여의도 한강공원 눈썰매장 개장 &lt; 행사·공연 정보 &lt; 축제·관광 &lt; 미래한강본부, 한강공원",
+     "checkedAtKst": "2026-12-31 05:35~05:45 KST",
+     "verified": true
+    }
+   ]
+  },
+  {
+   "articleId": "dpick-issue-20261223-04",
+   "kind": "issue",
+   "title": "11월 서울 아파트 거래 26.7% 급감…동북권 1.59% 상승 vs 동남권 0.23%",
+   "priority": "P1",
+   "verifiedCount": 1,
+   "candidates": [
+    {
+     "organization": "서울시 보도자료",
+     "url": "https://www.seoul.go.kr/news/news_report.do?nttNo=472699",
+     "effectiveUrl": "https://www.seoul.go.kr/news/news_report.do?nttNo=472699",
+     "http": 200,
+     "bytes": 100600,
+     "sha256": "9906cda84e8439d21b1f68a48e96018537f68bd5a756c8d4fc27ee88e4c437e3",
+     "keywordChecked": "실거래",
+     "keywordFound": true,
+     "pageTitle": "지금 서울 | 서울특별시",
+     "checkedAtKst": "2026-12-31 05:35~05:45 KST",
+     "verified": true
+    }
+   ]
+  },
+  {
+   "articleId": "dpick-issue-20261222-09",
+   "kind": "issue",
+   "title": "12m 트리에 회전목마까지…모레 개막 '한강 크리스마스 마켓'과 체험형 연말 문화",
+   "priority": "P1",
+   "verifiedCount": 1,
+   "candidates": [
+    {
+     "organization": "서울시 보도자료",
+     "url": "https://www.seoul.go.kr/news/news_report.do?bbsNo=158&nttNo=472610",
+     "effectiveUrl": "https://www.seoul.go.kr/news/news_report.do?bbsNo=158&nttNo=472610",
+     "http": 200,
+     "bytes": 104216,
+     "sha256": "32f4b4b77a4ab284f29ec1a6e0798f47d62529be7bc47056089b6083fb64d8e9",
+     "keywordChecked": "크리스마스",
+     "keywordFound": true,
+     "pageTitle": "지금 서울 | 서울특별시",
+     "checkedAtKst": "2026-12-31 05:35~05:45 KST",
+     "verified": true
+    }
+   ]
+  },
+  {
+   "articleId": "dpick-issue-20261222-06",
+   "kind": "issue",
+   "title": "\"대중교통 40% 공제 올해가 마지막\"…내년 세제개편 전 연내 결제 체크리스트",
+   "priority": "P1",
+   "verifiedCount": 1,
+   "candidates": [
+    {
+     "organization": "대한민국 정책브리핑 보도자료",
+     "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156773219",
+     "effectiveUrl": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156773219",
+     "http": 200,
+     "bytes": 153737,
+     "sha256": "b62b32c03b1f507d4e98b6530e02afa93836edb84274e60a3fcdbab6a9ee1629",
+     "keywordChecked": "세제개편안",
+     "keywordFound": true,
+     "pageTitle": "2026년 세제개편안 발표 - 보도자료 | 브리핑룸 | 대한민국 정책브리핑",
+     "checkedAtKst": "2026-12-31 05:35~05:45 KST",
+     "verified": true
+    }
+   ]
+  },
+  {
+   "articleId": "dpick-issue-20261220-05",
+   "kind": "issue",
+   "title": "챗GPT 구독료·마라탕도 물가지수에…31일 발표 앞둔 '연말 장바구니' 변수",
+   "priority": "P1",
+   "verifiedCount": 1,
+   "candidates": [
+    {
+     "organization": "국가데이터처 소비자물가 공표일정",
+     "url": "https://www.mods.go.kr/cpiOaSchdlView.es?mid=b70203020000",
+     "effectiveUrl": "https://www.mods.go.kr/cpiOaSchdlView.es?mid=b70203020000",
+     "http": 200,
+     "bytes": 35608,
+     "sha256": "ce1214ac67f360204a3747c595cdd2c4094ebc277d16f7d6dedb5c9ede49229b",
+     "keywordChecked": "소비자물가",
+     "keywordFound": true,
+     "pageTitle": "공표일정 | 보도자료 | 동향 : 소비자물가지수",
+     "checkedAtKst": "2026-12-31 05:35~05:45 KST",
+     "verified": true
+    }
+   ]
+  },
+  {
+   "articleId": "dpick-issue-20261221-04",
+   "kind": "issue",
+   "title": "12월 30일 폐장·31일 마감! 연말정산 최대 148만 5,000원 챙기는 ISA·연금 막차 공식",
+   "priority": "P1",
+   "verifiedCount": 2,
+   "candidates": [
+    {
+     "organization": "국세청 2026년 귀속 연말정산 종합 안내",
+     "url": "https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=238938&mi=2304",
+     "effectiveUrl": "https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=238938&mi=2304",
+     "http": 200,
+     "bytes": 200794,
+     "sha256": "c5fafc10cda35f563efb706f227931bbed17c61fd791d5de0069980cce1a5206",
+     "keywordChecked": "연말정산",
+     "keywordFound": true,
+     "pageTitle": "연말정산 종합 안내",
+     "checkedAtKst": "2026-12-31 05:35~05:45 KST",
+     "verified": true
+    },
+    {
+     "organization": "금융감독원 통합연금포털 — 연금저축 세제",
+     "url": "https://www.fss.or.kr/fss/main/contents.do?menuNo=201007",
+     "effectiveUrl": "https://www.fss.or.kr/fss/main/contents.do?menuNo=201007",
+     "http": 200,
+     "bytes": 655383,
+     "sha256": "17fc9496354dd0880bcfc22b857df223998d2d0b9b049127e6999436bfc82bf3",
+     "keywordChecked": "연금저축",
+     "keywordFound": true,
+     "pageTitle": "세액공제 | 연금저축 세제 | 연금세제 안내 | 통합연금포털 | 금융소비자보호 |",
+     "checkedAtKst": "2026-12-31 05:35~05:45 KST",
+     "verified": true
+    }
+   ]
+  },
+  {
+   "articleId": "dpick-coupang-winter-20261221-04-philips-hd9318-cordless-kettle",
+   "kind": "shop",
+   "title": "겨울 녹차·미숫가루엔 1.7L 무선 주전자 — 필립스 HD9318/00, 2만 3천 원대",
+   "priority": "P1",
+   "verifiedCount": 1,
+   "candidates": [
+    {
+     "organization": "필립스 공식 제품 페이지 HD9318/00",
+     "url": "https://www.philips.co.kr/c-p/HD9318_00/series-3000-plastic-kettle",
+     "effectiveUrl": "https://www.philips.co.kr/c-p/HD9318_00/series-3000-plastic-kettle",
+     "http": 200,
+     "bytes": 648739,
+     "sha256": "5ab40db9dc8f569b6f4838f3356faf04e53d027401a94251b744bba7939bcd1b",
+     "keywordChecked": "HD9318",
+     "keywordFound": true,
+     "pageTitle": "시리즈 3000 플라스틱 주전자 HD9318/00 | 필립스",
+     "checkedAtKst": "2026-12-31 05:35~05:45 KST",
+     "verified": true
+    }
+   ]
+  },
+  {
+   "articleId": "dpick-coupang-winter-20261221-07-shinil-sehw800s-quartz-heater",
+   "kind": "shop",
+   "title": "사무실 책상 옆 보조난방, 800W 석영관히터 — 신일 SEH-W800S, 1만 9천 원대",
+   "priority": "P1",
+   "verifiedCount": 1,
+   "candidates": [
+    {
+     "organization": "신일전자 공식 제품 페이지(자매모델 SEH-W800S 표기)",
+     "url": "https://www.shinil.co.kr/product/157",
+     "effectiveUrl": "https://www.shinil.co.kr/product/157",
+     "http": 200,
+     "bytes": 11262,
+     "sha256": "ea1cc34c36c2035cb00b70712ad5152055f7b7260c7f283a5ab1b5adc2162dbc",
+     "keywordChecked": "SEH-W800S",
+     "keywordFound": true,
+     "pageTitle": "석영관 히터 SEH-G800 | 겨울가전 | 신일전자",
+     "checkedAtKst": "2026-12-31 05:35~05:45 KST",
+     "verified": true
+    }
+   ]
+  },
+  {
+   "articleId": "dpick-coupang-20261220-05-bullsone-coolant-3l",
+   "kind": "shop",
+   "title": "영하 출근길 시동 전 10초 — 불스원 사계절 물없이 바로쓰는 부동액 3L, 1만 3천 원대",
+   "priority": "P1",
+   "verifiedCount": 1,
+   "candidates": [
+    {
+     "organization": "불스원몰 공식 제품 페이지",
+     "url": "https://www.bullsonemall.com/store/product.detail.oz?pdtIdx=11052",
+     "effectiveUrl": "https://www.bullsonemall.com/store/product.detail.oz?pdtIdx=11052",
+     "http": 200,
+     "bytes": 507541,
+     "sha256": "1f396c7092009054ed64c55ac8d6db31701120bf9d863136ee853f8190a49eb9",
+     "keywordChecked": "부동액",
+     "keywordFound": true,
+     "pageTitle": "사계절 물없이 바로쓰는 부동액 3L | 불스원몰",
+     "checkedAtKst": "2026-12-31 05:35~05:45 KST",
+     "verified": true
+    }
+   ]
+  },
+  {
+   "articleId": "dpick-coupang-20261220-06-philips-na220-airfryer",
+   "kind": "shop",
+   "title": "안을 들여다보며 굽는다 — 필립스 2000 시리즈 보이는 에어프라이어 4.2L, 8만 4천 원대",
+   "priority": "P1",
+   "verifiedCount": 1,
+   "candidates": [
+    {
+     "organization": "필립스 공식 제품 페이지 NA220/00",
+     "url": "https://www.philips.co.kr/c-p/NA220_00/2000-series-airfryer-2000-series-42l",
+     "effectiveUrl": "https://www.philips.co.kr/c-p/NA220_00/2000-series-airfryer-2000-series-42l",
+     "http": 200,
+     "bytes": 703731,
+     "sha256": "ad067a2557b9c2715f127031bd3238dcf300918ec981523c743a7df02b2d7f76",
+     "keywordChecked": "NA220",
+     "keywordFound": true,
+     "pageTitle": "2000 시리즈 에어프라이어 2000 시리즈 4.2L NA220/00 | 필립스",
+     "checkedAtKst": "2026-12-31 05:35~05:45 KST",
+     "verified": true
+    }
+   ]
+  },
+  {
+   "articleId": "dpick-coupang-20261220-03-xiaomi-mini-vacuum-ssxcq01xy",
+   "kind": "shop",
+   "title": "차 시트 틈새와 책상 먼지까지 — 샤오미 무선 미니 청소기 SSXCQ01XY, 5만 원대",
+   "priority": "P1",
+   "verifiedCount": 1,
+   "candidates": [
+    {
+     "organization": "샤오미 대한민국 공식 제품 페이지",
+     "url": "https://www.mi.com/kr/product/mi-vacuum-cleaner-mini/",
+     "effectiveUrl": "https://www.mi.com/kr/product/mi-vacuum-cleaner-mini/",
+     "http": 200,
+     "bytes": 109421,
+     "sha256": "e4ca4780fa41812b1f36b8db8212d4337b76317a05edc8f2b4debfbebff8058f",
+     "keywordChecked": "청소기",
+     "keywordFound": true,
+     "pageTitle": "Mi 미니 청소기 | Xiaomi 대한민국 | 모든 사양 및 기능",
+     "checkedAtKst": "2026-12-31 05:35~05:45 KST",
+     "verified": true
+    }
+   ]
+  },
+  {
+   "articleId": "dpick-ali-batch2-20261220-03-ugreen-100w-gan-6in1-desktop-charger",
+   "kind": "shop",
+   "title": "책상 위 6구 100W 충전소 — UGREEN GaN 6-in-1 데스크톱 충전기, 6만 원대",
+   "priority": "P1",
+   "verifiedCount": 1,
+   "candidates": [
+    {
+     "organization": "UGREEN 공식 제품 페이지(100W 6-Port)",
+     "url": "https://us.ugreen.com/products/100w-6port-desktop-charger",
+     "effectiveUrl": "https://us.ugreen.com/products/100w-6port-desktop-charger",
+     "http": 200,
+     "bytes": 1316982,
+     "sha256": "70050b9ccc16b2a6c025378bcf4ae64f3ec832a8588fdb7554025d886e18cfd2",
+     "keywordChecked": "100W",
+     "keywordFound": true,
+     "pageTitle": "UGREEN 100W 6-Port Desktop Charger | UGREEN US",
+     "checkedAtKst": "2026-12-31 05:35~05:45 KST",
+     "verified": true
+    }
+   ]
+  }
+ ],
+ "items": [
+  {
+   "ref": 1,
+   "id": "dpick-issue-20261220-01",
+   "kind": "issue",
+   "badge": "이슈",
+   "title": "검색부터 결제까지 AI가 대신한다…내년 55억 원 규모 '에이전틱 커머스' 실증",
+   "publishedAt": "2026-12-20T07:00:00Z",
+   "origCat": "ai",
+   "lengthNoSpace": 864,
+   "thin": true,
+   "thinGroup": "other_1220_legacy",
+   "indexStatus": "index",
+   "inKoArticleSitemap": true,
+   "priority": "P2",
+   "priorityLabel": "공식 판매처·기관 확인 필요",
+   "reasonCode": "ISSUE_PRIMARY_CHECK",
+   "reason": "해외 보도·업계·기업 발표 인용 — 과학기술정보통신부·IITP·업계 보도자료의 1차 원문·공식 페이지 확인 필요",
+   "candidateSources": [
+    {
+     "organization": "과학기술정보통신부·IITP",
+     "sourceType": "정부 사업 공고·보도자료",
+     "titleHint": "에이전틱 커머스 실증 사업(55억 원 규모) 공고",
+     "url": null,
+     "verified": false
+    },
+    {
+     "organization": "업계 보도자료",
+     "sourceType": "기업 공식 발표",
+     "titleHint": "AI 검색·결제 에이전트 서비스 발표",
+     "url": null,
+     "verified": false
+    }
+   ],
+   "nextAction": "해당 기관·기업 공식 발표 또는 1차 원문을 확인해 sources[]에 추가. 확인 실패 시 출처 보강을 보류하고 본문의 \"~에 따르면\" 표현을 공식 확인 가능 문장으로 낮춘다."
+  },
+  {
+   "ref": 2,
+   "id": "dpick-issue-20261220-02",
+   "kind": "issue",
+   "badge": "이슈",
+   "title": "'990g' 노트북부터 옷 케어 가전까지…CES 2027 달군 초경량·온디바이스 경쟁",
+   "publishedAt": "2026-12-20T08:00:00Z",
+   "origCat": "ai",
+   "lengthNoSpace": 1006,
+   "thin": false,
+   "thinGroup": null,
+   "indexStatus": "index",
+   "inKoArticleSitemap": true,
+   "priority": "P2",
+   "priorityLabel": "공식 판매처·기관 확인 필요",
+   "reasonCode": "ISSUE_PRIMARY_CHECK",
+   "reason": "해외 보도·업계·기업 발표 인용 — CES·제조사 뉴스룸의 1차 원문·공식 페이지 확인 필요",
+   "candidateSources": [
+    {
+     "organization": "CES·제조사 뉴스룸",
+     "sourceType": "공식 전시·발표 자료",
+     "titleHint": "CES 2027 초경량 노트북·옷 케어 가전 발표",
+     "url": null,
+     "verified": false
+    }
+   ],
+   "nextAction": "해당 기관·기업 공식 발표 또는 1차 원문을 확인해 sources[]에 추가. 확인 실패 시 출처 보강을 보류하고 본문의 \"~에 따르면\" 표현을 공식 확인 가능 문장으로 낮춘다."
+  },
+  {
+   "ref": 3,
+   "id": "dpick-issue-20261220-03",
+   "kind": "issue",
+   "badge": "이슈",
+   "title": "두꺼운 패딩 대신 경량 외투, 외식 대신 홈파티…포근한 12월·고물가가 바꾼 연말 소비",
+   "publishedAt": "2026-12-20T11:00:00Z",
+   "origCat": "shop",
+   "lengthNoSpace": 1404,
+   "thin": false,
+   "thinGroup": null,
+   "indexStatus": "index",
+   "inKoArticleSitemap": true,
+   "priority": "P1",
+   "priorityLabel": "즉시 보강 가능",
+   "reasonCode": "ISSUE_OFFICIAL_CITED",
+   "reason": "본문이 기상청·식신 등 민간 집계 자료를 직접 인용 — 공식 1차 자료를 바로 부착할 수 있음",
+   "candidateSources": [
+    {
+     "organization": "기상청",
+     "sourceType": "공공 기상 정보",
+     "titleHint": "2026년 12월 기온·기상 전망(기상청 보도자료·기상자료개방포털)",
+     "url": null,
+     "verified": false
+    },
+    {
+     "organization": "식신 등 민간 집계",
+     "sourceType": "업계 공식 자료",
+     "titleHint": "연말 외식·홈파티 소비 집계 원자료 확인",
+     "url": null,
+     "verified": false
+    }
+   ],
+   "nextAction": "공식 1차 자료 URL을 sources[]에 추가(organization·title·url·usedFor에 본문 인용 항목 명시, publishedDate·checkedAtKst 기록). 기사 수정 시 기준일 문구도 함께 맞춘다."
+  },
+  {
+   "ref": 4,
+   "id": "dpick-issue-20261220-04",
+   "kind": "issue",
+   "badge": "이슈",
+   "title": "'코스피' 검색 5배, '나에게 선물' 26.7%↑…네이버·카카오 결산에 담긴 2026",
+   "publishedAt": "2026-12-20T12:00:00Z",
+   "origCat": "issue",
+   "lengthNoSpace": 1148,
+   "thin": false,
+   "thinGroup": null,
+   "indexStatus": "index",
+   "inKoArticleSitemap": true,
+   "priority": "P2",
+   "priorityLabel": "공식 판매처·기관 확인 필요",
+   "reasonCode": "ISSUE_PRIMARY_CHECK",
+   "reason": "해외 보도·업계·기업 발표 인용 — 네이버·카카오의 1차 원문·공식 페이지 확인 필요",
+   "candidateSources": [
+    {
+     "organization": "네이버·카카오",
+     "sourceType": "기업 공식 블로그·결산 공시",
+     "titleHint": "2026 결산 키워드 검색량·커머스 데이터 공시",
+     "url": null,
+     "verified": false
+    }
+   ],
+   "nextAction": "해당 기관·기업 공식 발표 또는 1차 원문을 확인해 sources[]에 추가. 확인 실패 시 출처 보강을 보류하고 본문의 \"~에 따르면\" 표현을 공식 확인 가능 문장으로 낮춘다."
+  },
+  {
+   "ref": 5,
+   "id": "dpick-issue-20261220-05",
+   "kind": "issue",
+   "badge": "이슈",
+   "title": "챗GPT 구독료·마라탕도 물가지수에…31일 발표 앞둔 '연말 장바구니' 변수",
+   "publishedAt": "2026-12-20T13:00:00Z",
+   "origCat": "economy",
+   "lengthNoSpace": 1161,
+   "thin": false,
+   "thinGroup": null,
+   "indexStatus": "index",
+   "inKoArticleSitemap": true,
+   "priority": "P1",
+   "priorityLabel": "즉시 보강 가능",
+   "reasonCode": "ISSUE_OFFICIAL_CITED",
+   "reason": "본문이 국가데이터처 소비자물가 공표일정 자료를 직접 인용 — 공식 1차 자료를 바로 부착할 수 있음",
+   "candidateSources": [
+    {
+     "organization": "국가데이터처 소비자물가 공표일정",
+     "sourceType": "공식 1차 페이지(HTTP 200 확인)",
+     "titleHint": "공표일정 | 보도자료 | 동향 : 소비자물가지수",
+     "url": "https://www.mods.go.kr/cpiOaSchdlView.es?mid=b70203020000",
+     "verified": true,
+     "http": 200,
+     "checkedAtKst": "2026-12-31 05:35~05:45 KST"
+    }
+   ],
+   "nextAction": "공식 1차 자료 URL을 sources[]에 추가(organization·title·url·usedFor에 본문 인용 항목 명시, publishedDate·checkedAtKst 기록). 기사 수정 시 기준일 문구도 함께 맞춘다.",
+   "representativeVerified": true
+  },
+  {
+   "ref": 6,
+   "id": "dpick-issue-20261220-06",
+   "kind": "issue",
+   "badge": "이슈",
+   "title": "안경으로 말 걸고, 화면으로 눈 맞추고…'AI 디바이스' 전쟁이 시작됐다",
+   "publishedAt": "2026-12-20T14:00:00Z",
+   "origCat": "ai",
+   "lengthNoSpace": 1055,
+   "thin": false,
+   "thinGroup": null,
+   "indexStatus": "index",
+   "inKoArticleSitemap": true,
+   "priority": "P2",
+   "priorityLabel": "공식 판매처·기관 확인 필요",
+   "reasonCode": "ISSUE_PRIMARY_CHECK",
+   "reason": "해외 보도·업계·기업 발표 인용 — 삼성전자·메타·구글의 1차 원문·공식 페이지 확인 필요",
+   "candidateSources": [
+    {
+     "organization": "삼성전자·메타·구글",
+     "sourceType": "기업 공식 발표",
+     "titleHint": "AI 글래스·AI 디바이스 신제품 발표 자료",
+     "url": null,
+     "verified": false
+    }
+   ],
+   "nextAction": "해당 기관·기업 공식 발표 또는 1차 원문을 확인해 sources[]에 추가. 확인 실패 시 출처 보강을 보류하고 본문의 \"~에 따르면\" 표현을 공식 확인 가능 문장으로 낮춘다."
+  },
+  {
+   "ref": 7,
+   "id": "dpick-issue-20261220-07",
+   "kind": "issue",
+   "badge": "이슈",
+   "title": "줄 이어폰·DVD·피처폰 다시 뜬다…디지털 피로에 지갑 여는 Z세대",
+   "publishedAt": "2026-12-20T15:00:00Z",
+   "origCat": "issue",
+   "lengthNoSpace": 966,
+   "thin": true,
+   "thinGroup": "other_1220_legacy",
+   "indexStatus": "index",
+   "inKoArticleSitemap": true,
+   "priority": "P2",
+   "priorityLabel": "공식 판매처·기관 확인 필요",
+   "reasonCode": "ISSUE_PRIMARY_CHECK",
+   "reason": "해외 보도·업계·기업 발표 인용 — 마켓리서치퓨처(Market Research Future)의 1차 원문·공식 페이지 확인 필요",
+   "candidateSources": [
+    {
+     "organization": "마켓리서치퓨처(Market Research Future)",
+     "sourceType": "조사 보고서",
+     "titleHint": "Z세대 아날로그·레트로 기기 소비 조사 원문",
+     "url": null,
+     "verified": false
+    }
+   ],
+   "nextAction": "해당 기관·기업 공식 발표 또는 1차 원문을 확인해 sources[]에 추가. 확인 실패 시 출처 보강을 보류하고 본문의 \"~에 따르면\" 표현을 공식 확인 가능 문장으로 낮춘다."
+  },
+  {
+   "ref": 8,
+   "id": "dpick-issue-20261220-08",
+   "kind": "issue",
+   "badge": "이슈",
+   "title": "'금방어' 된 겨울 대방어…1년 새 2배 넘게 뛴 까닭",
+   "publishedAt": "2026-12-20T16:00:00Z",
+   "origCat": "travel",
+   "lengthNoSpace": 1032,
+   "thin": false,
+   "thinGroup": null,
+   "indexStatus": "index",
+   "inKoArticleSitemap": true,
+   "priority": "P2",
+   "priorityLabel": "공식 판매처·기관 확인 필요",
+   "reasonCode": "ISSUE_PRIMARY_CHECK",
+   "reason": "해외 보도·업계·기업 발표 인용 — 수산물안전정보서비스(해양수산부·국립수산물품질관리원)·해양수산부·KAMIS의 1차 원문·공식 페이지 확인 필요",
+   "candidateSources": [
+    {
+     "organization": "수산물안전정보서비스(해양수산부·국립수산물품질관리원)",
+     "sourceType": "공공 수산 정보",
+     "titleHint": "12월 제철수산물 — 대방어(부시리) 정보",
+     "url": null,
+     "verified": false
+    },
+    {
+     "organization": "해양수산부·KAMIS",
+     "sourceType": "공공 가격 동향",
+     "titleHint": "대방어 산지·도매 가격 동향",
+     "url": null,
+     "verified": false
+    }
+   ],
+   "nextAction": "해당 기관·기업 공식 발표 또는 1차 원문을 확인해 sources[]에 추가. 확인 실패 시 출처 보강을 보류하고 본문의 \"~에 따르면\" 표현을 공식 확인 가능 문장으로 낮춘다."
+  },
+  {
+   "ref": 9,
+   "id": "dpick-issue-20261220-09",
+   "kind": "issue",
+   "badge": "이슈",
+   "title": "코스피 5,000선 공방…'산타랠리' 시험대 오른 연말 증시",
+   "publishedAt": "2026-12-20T17:00:00Z",
+   "origCat": "economy",
+   "lengthNoSpace": 1131,
+   "thin": false,
+   "thinGroup": null,
+   "indexStatus": "index",
+   "inKoArticleSitemap": true,
+   "priority": "P1",
+   "priorityLabel": "즉시 보강 가능",
+   "reasonCode": "ISSUE_OFFICIAL_CITED",
+   "reason": "본문이 한국거래소(KRX) 자료를 직접 인용 — 공식 1차 자료를 바로 부착할 수 있음",
+   "candidateSources": [
+    {
+     "organization": "한국거래소(KRX)",
+     "sourceType": "공식 시장 통계",
+     "titleHint": "코스피 지수·거래대금·투자자별 매매동향 통계",
+     "url": null,
+     "verified": false
+    }
+   ],
+   "nextAction": "공식 1차 자료 URL을 sources[]에 추가(organization·title·url·usedFor에 본문 인용 항목 명시, publishedDate·checkedAtKst 기록). 기사 수정 시 기준일 문구도 함께 맞춘다."
+  },
+  {
+   "ref": 10,
+   "id": "dpick-issue-20261220-10",
+   "kind": "issue",
+   "badge": "이슈",
+   "title": "뜨개질에 차 한 잔…집에서 즐기는 '얀바밍'과 '30일 티 챌린지'",
+   "publishedAt": "2026-12-20T18:00:00Z",
+   "origCat": "issue",
+   "lengthNoSpace": 1073,
+   "thin": false,
+   "thinGroup": null,
+   "indexStatus": "index",
+   "inKoArticleSitemap": true,
+   "priority": "P2",
+   "priorityLabel": "공식 판매처·기관 확인 필요",
+   "reasonCode": "ISSUE_PRIMARY_CHECK",
+   "reason": "해외 보도·업계·기업 발표 인용 — 썸트렌드·패션·뷰티 업계의 1차 원문·공식 페이지 확인 필요",
+   "candidateSources": [
+    {
+     "organization": "썸트렌드",
+     "sourceType": "데이터 분석 플랫폼 리포트",
+     "titleHint": "얀바밍·30일 티 챌린지 언급량 데이터",
+     "url": null,
+     "verified": false
+    },
+    {
+     "organization": "패션·뷰티 업계",
+     "sourceType": "업계 공식 자료",
+     "titleHint": "뜨개질·홈카페 취미 소비 동향",
+     "url": null,
+     "verified": false
+    }
+   ],
+   "nextAction": "해당 기관·기업 공식 발표 또는 1차 원문을 확인해 sources[]에 추가. 확인 실패 시 출처 보강을 보류하고 본문의 \"~에 따르면\" 표현을 공식 확인 가능 문장으로 낮춘다."
+  },
+  {
+   "ref": 11,
+   "id": "dpick-issue-20261221-01",
+   "kind": "issue",
+   "badge": "이슈",
+   "title": "대화형 AI 검색·유튜브 바로 결제·개인형 AI 비서 춘추전국…2026 연말 플랫폼 지형도",
+   "publishedAt": "2026-12-21T00:00:00Z",
+   "origCat": "ai",
+   "lengthNoSpace": 679,
+   "thin": true,
+   "thinGroup": "remaining_legacy",
+   "indexStatus": "index",
+   "inKoArticleSitemap": true,
+   "priority": "P2",
+   "priorityLabel": "공식 판매처·기관 확인 필요",
+   "reasonCode": "ISSUE_PRIMARY_CHECK",
+   "reason": "해외 보도·업계·기업 발표 인용 — 네이버·카카오·구글·오픈AI의 1차 원문·공식 페이지 확인 필요",
+   "candidateSources": [
+    {
+     "organization": "네이버·카카오·구글·오픈AI",
+     "sourceType": "기업 공식 발표·뉴스룸",
+     "titleHint": "연말 AI 검색·결제·비서 서비스 발표 자료",
+     "url": null,
+     "verified": false
+    }
+   ],
+   "nextAction": "해당 기관·기업 공식 발표 또는 1차 원문을 확인해 sources[]에 추가. 확인 실패 시 출처 보강을 보류하고 본문의 \"~에 따르면\" 표현을 공식 확인 가능 문장으로 낮춘다."
+  },
+  {
+   "ref": 12,
+   "id": "dpick-issue-20261221-02",
+   "kind": "issue",
+   "badge": "이슈",
+   "title": "\"이 적 어떻게 잡아?\"…게임 화면 보고 공략법 알려주는 AI 모니터·TV의 시대",
+   "publishedAt": "2026-12-21T01:00:00Z",
+   "origCat": "ai",
+   "lengthNoSpace": 664,
+   "thin": true,
+   "thinGroup": "remaining_legacy",
+   "indexStatus": "index",
+   "inKoArticleSitemap": true,
+   "priority": "P2",
+   "priorityLabel": "공식 판매처·기관 확인 필요",
+   "reasonCode": "ISSUE_PRIMARY_CHECK",
+   "reason": "해외 보도·업계·기업 발표 인용 — 삼성전자·LG전자 뉴스룸의 1차 원문·공식 페이지 확인 필요",
+   "candidateSources": [
+    {
+     "organization": "삼성전자·LG전자 뉴스룸",
+     "sourceType": "기업 공식 발표",
+     "titleHint": "게임 화면 인식 AI 모니터·TV 신제품 발표",
+     "url": null,
+     "verified": false
+    }
+   ],
+   "nextAction": "해당 기관·기업 공식 발표 또는 1차 원문을 확인해 sources[]에 추가. 확인 실패 시 출처 보강을 보류하고 본문의 \"~에 따르면\" 표현을 공식 확인 가능 문장으로 낮춘다."
+  },
+  {
+   "ref": 13,
+   "id": "dpick-issue-20261221-03",
+   "kind": "issue",
+   "badge": "이슈",
+   "title": "1,000원대 PB 우유·마감 세일 vs 백화점 2만 원대 디저트…한국 식탁의 'K자형 소비'",
+   "publishedAt": "2026-12-21T02:00:00Z",
+   "origCat": "shop",
+   "lengthNoSpace": 675,
+   "thin": true,
+   "thinGroup": "remaining_legacy",
+   "indexStatus": "index",
+   "inKoArticleSitemap": true,
+   "priority": "P2",
+   "priorityLabel": "공식 판매처·기관 확인 필요",
+   "reasonCode": "ISSUE_PRIMARY_CHECK",
+   "reason": "해외 보도·업계·기업 발표 인용 — 국가데이터처·한국소비자원의 1차 원문·공식 페이지 확인 필요",
+   "candidateSources": [
+    {
+     "organization": "국가데이터처",
+     "sourceType": "공공 통계",
+     "titleHint": "가계동향조사 — 소득·소비 양극화 지표",
+     "url": null,
+     "verified": false
+    },
+    {
+     "organization": "한국소비자원",
+     "sourceType": "공공 조사",
+     "titleHint": "PB 상품·백화점 디저트 가격 비교 조사",
+     "url": null,
+     "verified": false
+    }
+   ],
+   "nextAction": "해당 기관·기업 공식 발표 또는 1차 원문을 확인해 sources[]에 추가. 확인 실패 시 출처 보강을 보류하고 본문의 \"~에 따르면\" 표현을 공식 확인 가능 문장으로 낮춘다."
+  },
+  {
+   "ref": 14,
+   "id": "dpick-issue-20261221-04",
+   "kind": "issue",
+   "badge": "이슈",
+   "title": "12월 30일 폐장·31일 마감! 연말정산 최대 148만 5,000원 챙기는 ISA·연금 막차 공식",
+   "publishedAt": "2026-12-21T03:00:00Z",
+   "origCat": "economy",
+   "lengthNoSpace": 745,
+   "thin": true,
+   "thinGroup": "remaining_legacy",
+   "indexStatus": "index",
+   "inKoArticleSitemap": true,
+   "priority": "P1",
+   "priorityLabel": "즉시 보강 가능",
+   "reasonCode": "ISSUE_OFFICIAL_CITED",
+   "reason": "본문이 국세청 2026년 귀속 연말정산 종합 안내·금융감독원 통합연금포털 — 연금저축 세제 자료를 직접 인용 — 공식 1차 자료를 바로 부착할 수 있음",
+   "candidateSources": [
+    {
+     "organization": "국세청 2026년 귀속 연말정산 종합 안내",
+     "sourceType": "공식 1차 페이지(HTTP 200 확인)",
+     "titleHint": "연말정산 종합 안내",
+     "url": "https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=238938&mi=2304",
+     "verified": true,
+     "http": 200,
+     "checkedAtKst": "2026-12-31 05:35~05:45 KST"
+    },
+    {
+     "organization": "금융감독원 통합연금포털 — 연금저축 세제",
+     "sourceType": "공식 1차 페이지(HTTP 200 확인)",
+     "titleHint": "세액공제 | 연금저축 세제 | 연금세제 안내 | 통합연금포털 | 금융소비자보호 |",
+     "url": "https://www.fss.or.kr/fss/main/contents.do?menuNo=201007",
+     "verified": true,
+     "http": 200,
+     "checkedAtKst": "2026-12-31 05:35~05:45 KST"
+    }
+   ],
+   "nextAction": "공식 1차 자료 URL을 sources[]에 추가(organization·title·url·usedFor에 본문 인용 항목 명시, publishedDate·checkedAtKst 기록). 기사 수정 시 기준일 문구도 함께 맞춘다.",
+   "representativeVerified": true
+  },
+  {
+   "ref": 15,
+   "id": "dpick-issue-20261221-05",
+   "kind": "issue",
+   "badge": "이슈",
+   "title": "\"12월 말 들고 있으면 배당?\"…상장사 68%가 바꾼 배당기준일·분리과세 체크포인트",
+   "publishedAt": "2026-12-21T04:00:00Z",
+   "origCat": "economy",
+   "lengthNoSpace": 689,
+   "thin": true,
+   "thinGroup": "remaining_legacy",
+   "indexStatus": "index",
+   "inKoArticleSitemap": true,
+   "priority": "P2",
+   "priorityLabel": "공식 판매처·기관 확인 필요",
+   "reasonCode": "ISSUE_PRIMARY_CHECK",
+   "reason": "해외 보도·업계·기업 발표 인용 — 한국거래소·예탁결제원·금융위원회·기획재정부의 1차 원문·공식 페이지 확인 필요",
+   "candidateSources": [
+    {
+     "organization": "한국거래소·예탁결제원",
+     "sourceType": "공식 시장 자료",
+     "titleHint": "배당기준일 변경·배당 결산 공시 안내",
+     "url": null,
+     "verified": false
+    },
+    {
+     "organization": "금융위원회·기획재정부",
+     "sourceType": "공공 보도자료",
+     "titleHint": "배당소득 분리과세 개편 보도자료",
+     "url": null,
+     "verified": false
+    }
+   ],
+   "nextAction": "해당 기관·기업 공식 발표 또는 1차 원문을 확인해 sources[]에 추가. 확인 실패 시 출처 보강을 보류하고 본문의 \"~에 따르면\" 표현을 공식 확인 가능 문장으로 낮춘다."
+  },
+  {
+   "ref": 16,
+   "id": "dpick-issue-20261221-06",
+   "kind": "issue",
+   "badge": "이슈",
+   "title": "고물가가 바꾼 장바구니…편의점 마감할인·셰프 간편식·겨울 호떡·붕어빵 특수",
+   "publishedAt": "2026-12-21T05:00:00Z",
+   "origCat": "economy",
+   "lengthNoSpace": 599,
+   "thin": true,
+   "thinGroup": "pending_review_4",
+   "indexStatus": "index",
+   "inKoArticleSitemap": true,
+   "priority": "P2",
+   "priorityLabel": "공식 판매처·기관 확인 필요",
+   "reasonCode": "ISSUE_PRIMARY_CHECK",
+   "reason": "해외 보도·업계·기업 발표 인용 — CU·GS25·세븐일레븐·한국편의점산업협회의 1차 원문·공식 페이지 확인 필요",
+   "candidateSources": [
+    {
+     "organization": "CU·GS25·세븐일레븐",
+     "sourceType": "기업 공식 보도자료",
+     "titleHint": "편의점 마감할인·간편식·겨울 간식 매출 자료",
+     "url": null,
+     "verified": false
+    },
+    {
+     "organization": "한국편의점산업협회",
+     "sourceType": "협회 통계",
+     "titleHint": "편의점 업계 매출·점포 통계",
+     "url": null,
+     "verified": false
+    }
+   ],
+   "nextAction": "해당 기관·기업 공식 발표 또는 1차 원문을 확인해 sources[]에 추가. 확인 실패 시 출처 보강을 보류하고 본문의 \"~에 따르면\" 표현을 공식 확인 가능 문장으로 낮춘다."
+  },
+  {
+   "ref": 17,
+   "id": "dpick-issue-20261221-07",
+   "kind": "issue",
+   "badge": "이슈",
+   "title": "코딩 없이 AI로 내 기기 광고 지우고 개조한다…'AI 역설계(디컴파일링)' 열풍",
+   "publishedAt": "2026-12-21T06:00:00Z",
+   "origCat": "ai",
+   "lengthNoSpace": 624,
+   "thin": true,
+   "thinGroup": "remaining_legacy",
+   "indexStatus": "index",
+   "inKoArticleSitemap": true,
+   "priority": "P2",
+   "priorityLabel": "공식 판매처·기관 확인 필요",
+   "reasonCode": "ISSUE_PRIMARY_CHECK",
+   "reason": "해외 보도·업계·기업 발표 인용 — 해외 IT 매체·업계의 1차 원문·공식 페이지 확인 필요",
+   "candidateSources": [
+    {
+     "organization": "해외 IT 매체·업계",
+     "sourceType": "1차 보도·업계 자료",
+     "titleHint": "AI 역설계(디컴파일링) 관련 보도·정책 안내 원문",
+     "url": null,
+     "verified": false
+    }
+   ],
+   "nextAction": "해당 기관·기업 공식 발표 또는 1차 원문을 확인해 sources[]에 추가. 확인 실패 시 출처 보강을 보류하고 본문의 \"~에 따르면\" 표현을 공식 확인 가능 문장으로 낮춘다."
+  },
+  {
+   "ref": 18,
+   "id": "dpick-issue-20261221-08",
+   "kind": "issue",
+   "badge": "이슈",
+   "title": "2026 올해의 단어 '휴먼(Human)'…AI 콘텐츠 홍수 속 다시 귀해진 '사람의 손길'",
+   "publishedAt": "2026-12-21T07:00:00Z",
+   "origCat": "issue",
+   "lengthNoSpace": 572,
+   "thin": true,
+   "thinGroup": "pending_review_4",
+   "indexStatus": "index",
+   "inKoArticleSitemap": true,
+   "priority": "P2",
+   "priorityLabel": "공식 판매처·기관 확인 필요",
+   "reasonCode": "ISSUE_PRIMARY_CHECK",
+   "reason": "해외 보도·업계·기업 발표 인용 — 옥스퍼드·콜린스 등 사전 출판사의 1차 원문·공식 페이지 확인 필요",
+   "candidateSources": [
+    {
+     "organization": "옥스퍼드·콜린스 등 사전 출판사",
+     "sourceType": "공식 발표",
+     "titleHint": "2026 올해의 단어 '휴먼(Human)' 선정 공식 발표",
+     "url": null,
+     "verified": false
+    }
+   ],
+   "nextAction": "해당 기관·기업 공식 발표 또는 1차 원문을 확인해 sources[]에 추가. 확인 실패 시 출처 보강을 보류하고 본문의 \"~에 따르면\" 표현을 공식 확인 가능 문장으로 낮춘다."
+  },
+  {
+   "ref": 19,
+   "id": "dpick-issue-20261221-09",
+   "kind": "issue",
+   "badge": "이슈",
+   "title": "2010년대 감성 역주행…Z세대·알파 세대가 '아이폰 5c'와 10년 전 패션을 찾는 이유",
+   "publishedAt": "2026-12-21T08:00:00Z",
+   "origCat": "issue",
+   "lengthNoSpace": 544,
+   "thin": true,
+   "thinGroup": "pending_review_4",
+   "indexStatus": "index",
+   "inKoArticleSitemap": true,
+   "priority": "P2",
+   "priorityLabel": "공식 판매처·기관 확인 필요",
+   "reasonCode": "ISSUE_PRIMARY_CHECK",
+   "reason": "해외 보도·업계·기업 발표 인용 — 마켓리서치퓨처 등 시장조사기관·유튜브·틱톡의 1차 원문·공식 페이지 확인 필요",
+   "candidateSources": [
+    {
+     "organization": "마켓리서치퓨처 등 시장조사기관",
+     "sourceType": "조사 보고서",
+     "titleHint": "Z세대·알파 세대 복고 소비(아이폰 5c·10년 전 패션) 조사 원문",
+     "url": null,
+     "verified": false
+    },
+    {
+     "organization": "유튜브·틱톡",
+     "sourceType": "공식 트렌드 리포트",
+     "titleHint": "복고·레트로 콘텐츠 소비 트렌드 공식 자료",
+     "url": null,
+     "verified": false
+    }
+   ],
+   "nextAction": "해당 기관·기업 공식 발표 또는 1차 원문을 확인해 sources[]에 추가. 확인 실패 시 출처 보강을 보류하고 본문의 \"~에 따르면\" 표현을 공식 확인 가능 문장으로 낮춘다."
+  },
+  {
+   "ref": 20,
+   "id": "dpick-issue-20261222-01",
+   "kind": "issue",
+   "badge": "이슈",
+   "title": "갤럭시폰서 \"헤이 챗GPT\" 부른다…삼성 기본 앱 5종 연동으로 넓어지는 모바일 AI 동맹",
+   "publishedAt": "2026-12-22T00:00:00Z",
+   "origCat": "ai",
+   "lengthNoSpace": 823,
+   "thin": true,
+   "thinGroup": "remaining_legacy",
+   "indexStatus": "index",
+   "inKoArticleSitemap": true,
+   "priority": "P2",
+   "priorityLabel": "공식 판매처·기관 확인 필요",
+   "reasonCode": "ISSUE_PRIMARY_CHECK",
+   "reason": "해외 보도·업계·기업 발표 인용 — 삼성전자 뉴스룸의 1차 원문·공식 페이지 확인 필요",
+   "candidateSources": [
+    {
+     "organization": "삼성전자 뉴스룸",
+     "sourceType": "기업 공식 발표",
+     "titleHint": "갤럭시 기본 앱 5종 챗GPT 연동 공식 발표",
+     "url": null,
+     "verified": false
+    }
+   ],
+   "nextAction": "해당 기관·기업 공식 발표 또는 1차 원문을 확인해 sources[]에 추가. 확인 실패 시 출처 보강을 보류하고 본문의 \"~에 따르면\" 표현을 공식 확인 가능 문장으로 낮춘다."
+  },
+  {
+   "ref": 21,
+   "id": "dpick-issue-20261222-02",
+   "kind": "issue",
+   "badge": "이슈",
+   "title": "\"AI 최전선은 주머니 속\"…무료 AI 비서 푼 구글 vs 온디바이스·보안 키우는 애플",
+   "publishedAt": "2026-12-22T01:00:00Z",
+   "origCat": "ai",
+   "lengthNoSpace": 873,
+   "thin": true,
+   "thinGroup": "remaining_legacy",
+   "indexStatus": "index",
+   "inKoArticleSitemap": true,
+   "priority": "P2",
+   "priorityLabel": "공식 판매처·기관 확인 필요",
+   "reasonCode": "ISSUE_PRIMARY_CHECK",
+   "reason": "해외 보도·업계·기업 발표 인용 — 구글(Google)·애플(Apple)의 1차 원문·공식 페이지 확인 필요",
+   "candidateSources": [
+    {
+     "organization": "구글(Google)",
+     "sourceType": "공식 블로그·발표",
+     "titleHint": "무료 AI 비서·검색 관련 공식 발표",
+     "url": null,
+     "verified": false
+    },
+    {
+     "organization": "애플(Apple)",
+     "sourceType": "공식 뉴스룸",
+     "titleHint": "온디바이스 AI·보안 관련 공식 발표",
+     "url": null,
+     "verified": false
+    }
+   ],
+   "nextAction": "해당 기관·기업 공식 발표 또는 1차 원문을 확인해 sources[]에 추가. 확인 실패 시 출처 보강을 보류하고 본문의 \"~에 따르면\" 표현을 공식 확인 가능 문장으로 낮춘다."
+  },
+  {
+   "ref": 22,
+   "id": "dpick-issue-20261222-03",
+   "kind": "issue",
+   "badge": "이슈",
+   "title": "세탁소 갈 일 줄이는 '홈 웨트 클리닝'부터 휴머노이드 '클로이드'까지…CES 2027 앞둔 가전 전쟁",
+   "publishedAt": "2026-12-22T02:00:00Z",
+   "origCat": "ai",
+   "lengthNoSpace": 849,
+   "thin": true,
+   "thinGroup": "remaining_legacy",
+   "indexStatus": "index",
+   "inKoArticleSitemap": true,
+   "priority": "P2",
+   "priorityLabel": "공식 판매처·기관 확인 필요",
+   "reasonCode": "ISSUE_PRIMARY_CHECK",
+   "reason": "해외 보도·업계·기업 발표 인용 — CES(Consumer Technology Association)·삼성전자·LG전자 뉴스룸의 1차 원문·공식 페이지 확인 필요",
+   "candidateSources": [
+    {
+     "organization": "CES(Consumer Technology Association)",
+     "sourceType": "공식 전시 정보",
+     "titleHint": "CES 2027 전시·혁신상 발표 자료",
+     "url": null,
+     "verified": false
+    },
+    {
+     "organization": "삼성전자·LG전자 뉴스룸",
+     "sourceType": "기업 공식 발표",
+     "titleHint": "CES 2027 가전·휴머노이드 신제품 발표",
+     "url": null,
+     "verified": false
+    }
+   ],
+   "nextAction": "해당 기관·기업 공식 발표 또는 1차 원문을 확인해 sources[]에 추가. 확인 실패 시 출처 보강을 보류하고 본문의 \"~에 따르면\" 표현을 공식 확인 가능 문장으로 낮춘다."
+  },
+  {
+   "ref": 23,
+   "id": "dpick-issue-20261222-04",
+   "kind": "issue",
+   "badge": "이슈",
+   "title": "오픈AI·조니 아이브의 첫 AI 기기, 내년으로 연기…중국 공급망 자회사 설립 뒷이야기",
+   "publishedAt": "2026-12-22T03:00:00Z",
+   "origCat": "ai",
+   "lengthNoSpace": 908,
+   "thin": true,
+   "thinGroup": "remaining_legacy",
+   "indexStatus": "index",
+   "inKoArticleSitemap": true,
+   "priority": "P2",
+   "priorityLabel": "공식 판매처·기관 확인 필요",
+   "reasonCode": "ISSUE_PRIMARY_CHECK",
+   "reason": "해외 보도·업계·기업 발표 인용 — 오픈AI(OpenAI)의 1차 원문·공식 페이지 확인 필요",
+   "candidateSources": [
+    {
+     "organization": "오픈AI(OpenAI)",
+     "sourceType": "공식 뉴스룸·발표",
+     "titleHint": "AI 기기 출시 일정 연기·공급망 관련 공식 발표",
+     "url": null,
+     "verified": false
+    }
+   ],
+   "nextAction": "해당 기관·기업 공식 발표 또는 1차 원문을 확인해 sources[]에 추가. 확인 실패 시 출처 보강을 보류하고 본문의 \"~에 따르면\" 표현을 공식 확인 가능 문장으로 낮춘다."
+  },
+  {
+   "ref": 24,
+   "id": "dpick-issue-20261222-05",
+   "kind": "issue",
+   "badge": "이슈",
+   "title": "12월 31일 지나면 놓친다! 초2 예체능 학원비·고향사랑 44%·주말부부 월세까지 2026 연말정산 신설 공제",
+   "publishedAt": "2026-12-22T04:00:00Z",
+   "origCat": "economy",
+   "lengthNoSpace": 862,
+   "thin": true,
+   "thinGroup": "remaining_legacy",
+   "indexStatus": "index",
+   "inKoArticleSitemap": true,
+   "priority": "P1",
+   "priorityLabel": "즉시 보강 가능",
+   "reasonCode": "ISSUE_OFFICIAL_CITED",
+   "reason": "본문이 국세청 자료를 직접 인용 — 공식 1차 자료를 바로 부착할 수 있음",
+   "candidateSources": [
+    {
+     "organization": "국세청",
+     "sourceType": "공공 안내",
+     "titleHint": "2026년 연말정산 신고안내(2026.12.23.) — 신설·확대 공제",
+     "url": "https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=238938&mi=2304",
+     "verified": true,
+     "http": 200,
+     "checkedAtKst": "2026-12-31 05:35~05:45 KST",
+     "note": "같은 URL을 이번 배치에서 HTTP 200·키워드 확인"
+    }
+   ],
+   "nextAction": "공식 1차 자료 URL을 sources[]에 추가(organization·title·url·usedFor에 본문 인용 항목 명시, publishedDate·checkedAtKst 기록). 기사 수정 시 기준일 문구도 함께 맞춘다."
+  },
+  {
+   "ref": 25,
+   "id": "dpick-issue-20261222-06",
+   "kind": "issue",
+   "badge": "이슈",
+   "title": "\"대중교통 40% 공제 올해가 마지막\"…내년 세제개편 전 연내 결제 체크리스트",
+   "publishedAt": "2026-12-22T05:00:00Z",
+   "origCat": "economy",
+   "lengthNoSpace": 951,
+   "thin": true,
+   "thinGroup": "remaining_legacy",
+   "indexStatus": "index",
+   "inKoArticleSitemap": true,
+   "priority": "P1",
+   "priorityLabel": "즉시 보강 가능",
+   "reasonCode": "ISSUE_OFFICIAL_CITED",
+   "reason": "본문이 대한민국 정책브리핑 보도자료·국세청 자료를 직접 인용 — 공식 1차 자료를 바로 부착할 수 있음",
+   "candidateSources": [
+    {
+     "organization": "대한민국 정책브리핑 보도자료",
+     "sourceType": "공식 1차 페이지(HTTP 200 확인)",
+     "titleHint": "2026년 세제개편안 발표 - 보도자료 | 브리핑룸 | 대한민국 정책브리핑",
+     "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156773219",
+     "verified": true,
+     "http": 200,
+     "checkedAtKst": "2026-12-31 05:35~05:45 KST"
+    },
+    {
+     "organization": "국세청",
+     "sourceType": "공공 안내",
+     "titleHint": "신용카드 등 사용액 소득공제 — 대중교통 40% 공제 2026년 사용분 적용",
+     "url": "https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=238938&mi=2304",
+     "verified": true,
+     "http": 200,
+     "checkedAtKst": "2026-12-31 05:35~05:45 KST",
+     "note": "같은 URL을 이번 배치에서 HTTP 200·키워드 확인"
+    }
+   ],
+   "nextAction": "공식 1차 자료 URL을 sources[]에 추가(organization·title·url·usedFor에 본문 인용 항목 명시, publishedDate·checkedAtKst 기록). 기사 수정 시 기준일 문구도 함께 맞춘다.",
+   "representativeVerified": true
+  },
+  {
+   "ref": 26,
+   "id": "dpick-issue-20261222-07",
+   "kind": "issue",
+   "badge": "이슈",
+   "title": "\"외식비 부담에 홈파티가 뜬다\"…편의점 8천 원대 치킨·셰프 밀키트·와인 축제 대전",
+   "publishedAt": "2026-12-22T06:00:00Z",
+   "origCat": "shop",
+   "lengthNoSpace": 1039,
+   "thin": false,
+   "thinGroup": null,
+   "indexStatus": "index",
+   "inKoArticleSitemap": true,
+   "priority": "P2",
+   "priorityLabel": "공식 판매처·기관 확인 필요",
+   "reasonCode": "ISSUE_PRIMARY_CHECK",
+   "reason": "해외 보도·업계·기업 발표 인용 — CU·GS25·세븐일레븐의 1차 원문·공식 페이지 확인 필요",
+   "candidateSources": [
+    {
+     "organization": "CU·GS25·세븐일레븐",
+     "sourceType": "기업 공식 보도자료",
+     "titleHint": "홈파티·치킨·밀키트·와인 축제 프로모션 공식 발표",
+     "url": null,
+     "verified": false
+    }
+   ],
+   "nextAction": "해당 기관·기업 공식 발표 또는 1차 원문을 확인해 sources[]에 추가. 확인 실패 시 출처 보강을 보류하고 본문의 \"~에 따르면\" 표현을 공식 확인 가능 문장으로 낮춘다."
+  },
+  {
+   "ref": 27,
+   "id": "dpick-issue-20261222-08",
+   "kind": "issue",
+   "badge": "이슈",
+   "title": "\"12월인데 아이스 아메리카노·빙수가 불티\"…포근한 겨울 엘니뇨가 바꾼 유통가·장바구니",
+   "publishedAt": "2026-12-22T07:00:00Z",
+   "origCat": "economy",
+   "lengthNoSpace": 939,
+   "thin": true,
+   "thinGroup": "remaining_legacy",
+   "indexStatus": "index",
+   "inKoArticleSitemap": true,
+   "priority": "P1",
+   "priorityLabel": "즉시 보강 가능",
+   "reasonCode": "ISSUE_OFFICIAL_CITED",
+   "reason": "본문이 CU·GS25·세븐일레븐·기상청 자료를 직접 인용 — 공식 1차 자료를 바로 부착할 수 있음",
+   "candidateSources": [
+    {
+     "organization": "CU·GS25·세븐일레븐",
+     "sourceType": "기업 공식 보도자료",
+     "titleHint": "12월 초 아이스 아메리카노·얼음·아이스크림 매출 증감 공식 발표",
+     "url": null,
+     "verified": false
+    },
+    {
+     "organization": "기상청",
+     "sourceType": "공공 기상 정보",
+     "titleHint": "2026년 12월 초 이상 고온·엘니뇨 관련 기상 전망(보도자료·기상자료개방포털)",
+     "url": null,
+     "verified": false
+    }
+   ],
+   "nextAction": "공식 1차 자료 URL을 sources[]에 추가(organization·title·url·usedFor에 본문 인용 항목 명시, publishedDate·checkedAtKst 기록). 기사 수정 시 기준일 문구도 함께 맞춘다."
+  },
+  {
+   "ref": 28,
+   "id": "dpick-issue-20261222-09",
+   "kind": "issue",
+   "badge": "이슈",
+   "title": "12m 트리에 회전목마까지…모레 개막 '한강 크리스마스 마켓'과 체험형 연말 문화",
+   "publishedAt": "2026-12-22T08:00:00Z",
+   "origCat": "issue",
+   "lengthNoSpace": 882,
+   "thin": true,
+   "thinGroup": "remaining_legacy",
+   "indexStatus": "index",
+   "inKoArticleSitemap": true,
+   "priority": "P1",
+   "priorityLabel": "즉시 보강 가능",
+   "reasonCode": "ISSUE_OFFICIAL_CITED",
+   "reason": "본문이 서울시 보도자료·서울시 미래한강본부 한강공원 행사 안내 자료를 직접 인용 — 공식 1차 자료를 바로 부착할 수 있음",
+   "candidateSources": [
+    {
+     "organization": "서울시 보도자료",
+     "sourceType": "공식 1차 페이지(HTTP 200 확인)",
+     "titleHint": "지금 서울 | 서울특별시",
+     "url": "https://www.seoul.go.kr/news/news_report.do?bbsNo=158&nttNo=472610",
+     "verified": true,
+     "http": 200,
+     "checkedAtKst": "2026-12-31 05:35~05:45 KST"
+    },
+    {
+     "organization": "서울시 미래한강본부 한강공원 행사 안내",
+     "sourceType": "공공 행사 안내",
+     "titleHint": "2026 로맨틱 한강 크리스마스 마켓 행사 개요·일정 (한강공원 공식 누리집)",
+     "url": null,
+     "verified": false
+    }
+   ],
+   "nextAction": "공식 1차 자료 URL을 sources[]에 추가(organization·title·url·usedFor에 본문 인용 항목 명시, publishedDate·checkedAtKst 기록). 기사 수정 시 기준일 문구도 함께 맞춘다.",
+   "representativeVerified": true
+  },
+  {
+   "ref": 29,
+   "id": "dpick-issue-20261222-10",
+   "kind": "issue",
+   "badge": "이슈",
+   "title": "'어른용'부터 '40주년'까지 골라 보는 호두까기인형…연말 제야음악회·송년 무대 매진 행렬",
+   "publishedAt": "2026-12-22T09:00:00Z",
+   "origCat": "issue",
+   "lengthNoSpace": 977,
+   "thin": true,
+   "thinGroup": "remaining_legacy",
+   "indexStatus": "index",
+   "inKoArticleSitemap": true,
+   "priority": "P2",
+   "priorityLabel": "공식 판매처·기관 확인 필요",
+   "reasonCode": "ISSUE_PRIMARY_CHECK",
+   "reason": "해외 보도·업계·기업 발표 인용 — 국립발레단·유니버설발레단·서울발레시어터·예술의전당·세종문화회관의 1차 원문·공식 페이지 확인 필요",
+   "candidateSources": [
+    {
+     "organization": "국립발레단·유니버설발레단·서울발레시어터",
+     "sourceType": "공식 공연 페이지",
+     "titleHint": "호두까기인형 2026 시즌 공연 일정·캐스팅",
+     "url": null,
+     "verified": false
+    },
+    {
+     "organization": "예술의전당·세종문화회관",
+     "sourceType": "공식 공연·예매 안내",
+     "titleHint": "제야음악회·송년 무대 일정과 출연진",
+     "url": null,
+     "verified": false
+    }
+   ],
+   "nextAction": "해당 기관·기업 공식 발표 또는 1차 원문을 확인해 sources[]에 추가. 확인 실패 시 출처 보강을 보류하고 본문의 \"~에 따르면\" 표현을 공식 확인 가능 문장으로 낮춘다."
+  },
+  {
+   "ref": 30,
+   "id": "dpick-issue-20261223-01",
+   "kind": "issue",
+   "badge": "이슈",
+   "title": "\"AI 코딩도구 도입했더니 신입 개발자 채용 40% 줄었다\"…MIT·MS 연구가 드러낸 '초급 일자리' 지각변동",
+   "publishedAt": "2026-12-23T00:00:00Z",
+   "origCat": "ai",
+   "lengthNoSpace": 997,
+   "thin": true,
+   "thinGroup": "remaining_legacy",
+   "indexStatus": "index",
+   "inKoArticleSitemap": true,
+   "priority": "P2",
+   "priorityLabel": "공식 판매처·기관 확인 필요",
+   "reasonCode": "ISSUE_PRIMARY_CHECK",
+   "reason": "해외 보도·업계·기업 발표 인용 — MIT·마이크로소프트 연구진·뉴욕타임스의 1차 원문·공식 페이지 확인 필요",
+   "candidateSources": [
+    {
+     "organization": "MIT·마이크로소프트 연구진",
+     "sourceType": "학술 논문 원문",
+     "titleHint": "AI 보조 프로그래밍과 노동 수요(2026.11) — 논문 초록·DOI",
+     "url": null,
+     "verified": false
+    },
+    {
+     "organization": "뉴욕타임스",
+     "sourceType": "해외 1차 보도",
+     "titleHint": "MIT·MS 연구 보도 원문",
+     "url": null,
+     "verified": false
+    }
+   ],
+   "nextAction": "해당 기관·기업 공식 발표 또는 1차 원문을 확인해 sources[]에 추가. 확인 실패 시 출처 보강을 보류하고 본문의 \"~에 따르면\" 표현을 공식 확인 가능 문장으로 낮춘다."
+  },
+  {
+   "ref": 31,
+   "id": "dpick-issue-20261223-02",
+   "kind": "issue",
+   "badge": "이슈",
+   "title": "美 의회 'AI칩 수출통제법' 만장일치 통과…1월 10일 무역휴전 만료 앞두고 中 반발",
+   "publishedAt": "2026-12-23T01:00:00Z",
+   "origCat": "ai",
+   "lengthNoSpace": 1124,
+   "thin": false,
+   "thinGroup": null,
+   "indexStatus": "index",
+   "inKoArticleSitemap": true,
+   "priority": "P1",
+   "priorityLabel": "즉시 보강 가능",
+   "reasonCode": "ISSUE_OFFICIAL_CITED",
+   "reason": "본문이 미국 의회 의안정보(Congress.gov)·AP통신·워싱턴포스트 자료를 직접 인용 — 공식 1차 자료를 바로 부착할 수 있음",
+   "candidateSources": [
+    {
+     "organization": "미국 의회 의안정보(Congress.gov)",
+     "sourceType": "공식 입법 기록",
+     "titleHint": "수출통제 현대화법(AI칩 수출통제) 하원·상원 표결 의안 원문",
+     "url": null,
+     "verified": false
+    },
+    {
+     "organization": "AP통신·워싱턴포스트",
+     "sourceType": "해외 1차 보도",
+     "titleHint": "하원 331-0 가결·상원 만장일치 보도 원문",
+     "url": null,
+     "verified": false
+    }
+   ],
+   "nextAction": "공식 1차 자료 URL을 sources[]에 추가(organization·title·url·usedFor에 본문 인용 항목 명시, publishedDate·checkedAtKst 기록). 기사 수정 시 기준일 문구도 함께 맞춘다."
+  },
+  {
+   "ref": 32,
+   "id": "dpick-issue-20261223-03",
+   "kind": "issue",
+   "badge": "이슈",
+   "title": "'시험 범위 밖 함정 문항' 하나에 120명 걸렸다…고려대 AI 부정행위가 바꾼 기말고사",
+   "publishedAt": "2026-12-23T02:00:00Z",
+   "origCat": "ai",
+   "lengthNoSpace": 1069,
+   "thin": false,
+   "thinGroup": null,
+   "indexStatus": "index",
+   "inKoArticleSitemap": true,
+   "priority": "P2",
+   "priorityLabel": "공식 판매처·기관 확인 필요",
+   "reasonCode": "ISSUE_PRIMARY_CHECK",
+   "reason": "해외 보도·업계·기업 발표 인용 — 고려대학교·경찰청의 1차 원문·공식 페이지 확인 필요",
+   "candidateSources": [
+    {
+     "organization": "고려대학교",
+     "sourceType": "기관 공식 입장·보도자료",
+     "titleHint": "교양 과목 기말고사 AI 활용 의심 관련 학내 입장·안내",
+     "url": null,
+     "verified": false
+    },
+    {
+     "organization": "경찰청",
+     "sourceType": "기관 공식 자료",
+     "titleHint": "시험 부정행위 태스크포스(TF) 수사 현황",
+     "url": null,
+     "verified": false
+    }
+   ],
+   "nextAction": "해당 기관·기업 공식 발표 또는 1차 원문을 확인해 sources[]에 추가. 확인 실패 시 출처 보강을 보류하고 본문의 \"~에 따르면\" 표현을 공식 확인 가능 문장으로 낮춘다."
+  },
+  {
+   "ref": 33,
+   "id": "dpick-issue-20261223-04",
+   "kind": "issue",
+   "badge": "이슈",
+   "title": "11월 서울 아파트 거래 26.7% 급감…동북권 1.59% 상승 vs 동남권 0.23%",
+   "publishedAt": "2026-12-23T03:00:00Z",
+   "origCat": "economy",
+   "lengthNoSpace": 1113,
+   "thin": false,
+   "thinGroup": null,
+   "indexStatus": "index",
+   "inKoArticleSitemap": true,
+   "priority": "P1",
+   "priorityLabel": "즉시 보강 가능",
+   "reasonCode": "ISSUE_OFFICIAL_CITED",
+   "reason": "본문이 서울시 보도자료·한국부동산원 자료를 직접 인용 — 공식 1차 자료를 바로 부착할 수 있음",
+   "candidateSources": [
+    {
+     "organization": "서울시 보도자료",
+     "sourceType": "공식 1차 페이지(HTTP 200 확인)",
+     "titleHint": "지금 서울 | 서울특별시",
+     "url": "https://www.seoul.go.kr/news/news_report.do?nttNo=472699",
+     "verified": true,
+     "http": 200,
+     "checkedAtKst": "2026-12-31 05:35~05:45 KST"
+    },
+    {
+     "organization": "한국부동산원",
+     "sourceType": "공공 통계",
+     "titleHint": "공동주택 실거래가격지수 — 2026년 10월 서울 아파트 매매·전세",
+     "url": null,
+     "verified": false
+    }
+   ],
+   "nextAction": "공식 1차 자료 URL을 sources[]에 추가(organization·title·url·usedFor에 본문 인용 항목 명시, publishedDate·checkedAtKst 기록). 기사 수정 시 기준일 문구도 함께 맞춘다.",
+   "representativeVerified": true
+  },
+  {
+   "ref": 34,
+   "id": "dpick-issue-20261223-05",
+   "kind": "issue",
+   "badge": "이슈",
+   "title": "카드론 금리 13.91%…고신용자·저신용자 올랐는데 중저신용자만 내렸다",
+   "publishedAt": "2026-12-23T04:00:00Z",
+   "origCat": "economy",
+   "lengthNoSpace": 1009,
+   "thin": false,
+   "thinGroup": null,
+   "indexStatus": "index",
+   "inKoArticleSitemap": true,
+   "priority": "P1",
+   "priorityLabel": "즉시 보강 가능",
+   "reasonCode": "ISSUE_OFFICIAL_CITED",
+   "reason": "본문이 여신금융협회 공시정보포털 자료를 직접 인용 — 공식 1차 자료를 바로 부착할 수 있음",
+   "candidateSources": [
+    {
+     "organization": "여신금융협회 공시정보포털",
+     "sourceType": "공식 공시",
+     "titleHint": "카드론(장기카드대출) 신용점수별 금리 공시 — 2026년 11월 취급분",
+     "url": "https://gongsi.crefia.or.kr/portal/interest/interestRateDetail1?rccMode=1",
+     "verified": false,
+     "note": "2026-12-31 05:40 KST 연결 시간 초과 — 재확인 필요"
+    }
+   ],
+   "nextAction": "공식 1차 자료 URL을 sources[]에 추가(organization·title·url·usedFor에 본문 인용 항목 명시, publishedDate·checkedAtKst 기록). 기사 수정 시 기준일 문구도 함께 맞춘다."
+  },
+  {
+   "ref": 35,
+   "id": "dpick-issue-20261223-06",
+   "kind": "issue",
+   "badge": "이슈",
+   "title": "성탄절 체감 -10도 '반짝 한파'…주말 서울 -11도, 한강 눈썰매장은 31일로 연기",
+   "publishedAt": "2026-12-23T05:00:00Z",
+   "origCat": "tip",
+   "lengthNoSpace": 1149,
+   "thin": false,
+   "thinGroup": null,
+   "indexStatus": "index",
+   "inKoArticleSitemap": true,
+   "priority": "P1",
+   "priorityLabel": "즉시 보강 가능",
+   "reasonCode": "ISSUE_OFFICIAL_CITED",
+   "reason": "본문이 서울시 보도자료·기상청 특보 통보문·한강공원 눈썰매장 개장 안내 자료를 직접 인용 — 공식 1차 자료를 바로 부착할 수 있음",
+   "candidateSources": [
+    {
+     "organization": "서울시 보도자료",
+     "sourceType": "공식 1차 페이지(HTTP 200 확인)",
+     "titleHint": "지금 서울 | 서울특별시",
+     "url": "https://www.seoul.go.kr/news/news_report.do?bbsNo=158&nttNo=472645",
+     "verified": true,
+     "http": 200,
+     "checkedAtKst": "2026-12-31 05:35~05:45 KST"
+    },
+    {
+     "organization": "기상청 특보 통보문",
+     "sourceType": "공식 1차 페이지(HTTP 200 확인)",
+     "titleHint": "특보 통보문 - 기상청 날씨누리",
+     "url": "https://www.weather.go.kr/w/special-report/list.do?date=2026-12-22&kind=&prevStn=108&reportId=cmt%3A202612221620%3A108&stnId=108",
+     "verified": true,
+     "http": 200,
+     "checkedAtKst": "2026-12-31 05:35~05:45 KST"
+    },
+    {
+     "organization": "한강공원 눈썰매장 개장 안내",
+     "sourceType": "공식 1차 페이지(HTTP 200 확인)",
+     "titleHint": "2026-2027 뚝섬·여의도 한강공원 눈썰매장 개장 &lt; 행사·공연 정보 &lt; 축제·관광 &lt; 미래한강본부, 한강공원",
+     "url": "https://hangang.seoul.go.kr/www/eventMng/detail.do?evntSn=501&mid=538",
+     "verified": true,
+     "http": 200,
+     "checkedAtKst": "2026-12-31 05:35~05:45 KST"
+    },
+    {
+     "organization": "한국환경공단 에어코리아",
+     "sourceType": "공공 대기질 예보",
+     "titleHint": "에어코리아 대기질(미세먼지) 예보 — 12월 23일 권역별 등급",
+     "url": null,
+     "verified": false
+    }
+   ],
+   "nextAction": "공식 1차 자료 URL을 sources[]에 추가(organization·title·url·usedFor에 본문 인용 항목 명시, publishedDate·checkedAtKst 기록). 기사 수정 시 기준일 문구도 함께 맞춘다.",
+   "representativeVerified": true
+  },
+  {
+   "ref": 36,
+   "id": "dpick-shop-20261220-01-happyhwan",
+   "kind": "shop",
+   "badge": "쇼핑추천",
+   "title": "상쾌환 숙취해소제 30g 52% 할인 (11,900원) — 정가 24,900원·리뷰 18,389개",
+   "publishedAt": "2026-12-20T07:15:00Z",
+   "origCat": "shop",
+   "lengthNoSpace": 419,
+   "thin": true,
+   "thinGroup": "shop_1220_deal_noindex",
+   "indexStatus": "noindex",
+   "inKoArticleSitemap": false,
+   "priority": "P3",
+   "priorityLabel": "비공개·통합·아카이브 후보",
+   "reasonCode": "SHOP_1220_NOINDEX",
+   "reason": "12-20 쇼핑 특가 12편(noindex·사이트맵 제외·본문 357~465자) — 비공개 유지 또는 삭제·갱신 결정 대기",
+   "candidateSources": [],
+   "nextAction": "현재 noindex·사이트맵 제외 상태 유지. 승인 후 삭제·최신 정보 갱신·아카이브 중 정책 결정(P1-6)에 따라 처리하고 출처 보강은 결정 전까지 보류."
+  },
+  {
+   "ref": 37,
+   "id": "dpick-shop-20261220-02-zenu-coffee",
+   "kind": "shop",
+   "badge": "쇼핑추천",
+   "title": "설탕 대신 스테비아·단백질로 채운 커피믹스 100개입, 51% 할인 (33,830원)",
+   "publishedAt": "2026-12-20T07:15:00Z",
+   "origCat": "shop",
+   "lengthNoSpace": 434,
+   "thin": true,
+   "thinGroup": "shop_1220_deal_noindex",
+   "indexStatus": "noindex",
+   "inKoArticleSitemap": false,
+   "priority": "P3",
+   "priorityLabel": "비공개·통합·아카이브 후보",
+   "reasonCode": "SHOP_1220_NOINDEX",
+   "reason": "12-20 쇼핑 특가 12편(noindex·사이트맵 제외·본문 357~465자) — 비공개 유지 또는 삭제·갱신 결정 대기",
+   "candidateSources": [],
+   "nextAction": "현재 noindex·사이트맵 제외 상태 유지. 승인 후 삭제·최신 정보 갱신·아카이브 중 정책 결정(P1-6)에 따라 처리하고 출처 보강은 결정 전까지 보류."
+  },
+  {
+   "ref": 38,
+   "id": "dpick-shop-20261220-03-emart-tangerine",
+   "kind": "shop",
+   "badge": "쇼핑추천",
+   "title": "이마트몰 베스트 1위 감귤 3kg, 43% 할인 8,980원 — 겨울 간식·주스까지 한 박스로",
+   "publishedAt": "2026-12-20T07:15:00Z",
+   "origCat": "shop",
+   "lengthNoSpace": 395,
+   "thin": true,
+   "thinGroup": "shop_1220_deal_noindex",
+   "indexStatus": "noindex",
+   "inKoArticleSitemap": false,
+   "priority": "P3",
+   "priorityLabel": "비공개·통합·아카이브 후보",
+   "reasonCode": "SHOP_1220_NOINDEX",
+   "reason": "12-20 쇼핑 특가 12편(noindex·사이트맵 제외·본문 357~465자) — 비공개 유지 또는 삭제·갱신 결정 대기",
+   "candidateSources": [],
+   "nextAction": "현재 noindex·사이트맵 제외 상태 유지. 승인 후 삭제·최신 정보 갱신·아카이브 중 정책 결정(P1-6)에 따라 처리하고 출처 보강은 결정 전까지 보류."
+  },
+  {
+   "ref": 39,
+   "id": "dpick-shop-20261220-04-gmarket-spam",
+   "kind": "shop",
+   "badge": "쇼핑추천",
+   "title": "G마켓 베스트 1위 스팸 라이트 10개, 50% 할인 14,900원 — 개당 1,490원꼴",
+   "publishedAt": "2026-12-20T07:15:00Z",
+   "origCat": "shop",
+   "lengthNoSpace": 386,
+   "thin": true,
+   "thinGroup": "shop_1220_deal_noindex",
+   "indexStatus": "noindex",
+   "inKoArticleSitemap": false,
+   "priority": "P3",
+   "priorityLabel": "비공개·통합·아카이브 후보",
+   "reasonCode": "SHOP_1220_NOINDEX",
+   "reason": "12-20 쇼핑 특가 12편(noindex·사이트맵 제외·본문 357~465자) — 비공개 유지 또는 삭제·갱신 결정 대기",
+   "candidateSources": [],
+   "nextAction": "현재 noindex·사이트맵 제외 상태 유지. 승인 후 삭제·최신 정보 갱신·아카이브 중 정책 결정(P1-6)에 따라 처리하고 출처 보강은 결정 전까지 보류."
+  },
+  {
+   "ref": 40,
+   "id": "dpick-shop-20261220-05-vivre-cleaner",
+   "kind": "shop",
+   "badge": "쇼핑추천",
+   "title": "49% 할인, 리뷰 3.1만 — BLDC 무선청소기 V25000이 13만 원대로",
+   "publishedAt": "2026-12-20T07:15:00Z",
+   "origCat": "shop",
+   "lengthNoSpace": 380,
+   "thin": true,
+   "thinGroup": "shop_1220_deal_noindex",
+   "indexStatus": "noindex",
+   "inKoArticleSitemap": false,
+   "priority": "P3",
+   "priorityLabel": "비공개·통합·아카이브 후보",
+   "reasonCode": "SHOP_1220_NOINDEX",
+   "reason": "12-20 쇼핑 특가 12편(noindex·사이트맵 제외·본문 357~465자) — 비공개 유지 또는 삭제·갱신 결정 대기",
+   "candidateSources": [],
+   "nextAction": "현재 noindex·사이트맵 제외 상태 유지. 승인 후 삭제·최신 정보 갱신·아카이브 중 정책 결정(P1-6)에 따라 처리하고 출처 보강은 결정 전까지 보류."
+  },
+  {
+   "ref": 41,
+   "id": "dpick-shop-20261220-06-gap-slipper",
+   "kind": "shop",
+   "badge": "쇼핑추천",
+   "title": "롯데온 베스트 1위 GAP 패딩 슬리퍼, 50% 할인 — 최대혜택가 27,540원",
+   "publishedAt": "2026-12-20T07:15:00Z",
+   "origCat": "shop",
+   "lengthNoSpace": 357,
+   "thin": true,
+   "thinGroup": "shop_1220_deal_noindex",
+   "indexStatus": "noindex",
+   "inKoArticleSitemap": false,
+   "priority": "P3",
+   "priorityLabel": "비공개·통합·아카이브 후보",
+   "reasonCode": "SHOP_1220_NOINDEX",
+   "reason": "12-20 쇼핑 특가 12편(noindex·사이트맵 제외·본문 357~465자) — 비공개 유지 또는 삭제·갱신 결정 대기",
+   "candidateSources": [],
+   "nextAction": "현재 noindex·사이트맵 제외 상태 유지. 승인 후 삭제·최신 정보 갱신·아카이브 중 정책 결정(P1-6)에 따라 처리하고 출처 보강은 결정 전까지 보류."
+  },
+  {
+   "ref": 42,
+   "id": "dpick-shop-20261220-07-hanam-jjukkumi",
+   "kind": "shop",
+   "badge": "쇼핑추천",
+   "title": "G마켓 베스트 5위 하남쭈꾸미 5팩, 47,180원 — 퇴근 후 저녁 고민 끝",
+   "publishedAt": "2026-12-20T07:15:00Z",
+   "origCat": "shop",
+   "lengthNoSpace": 359,
+   "thin": true,
+   "thinGroup": "shop_1220_deal_noindex",
+   "indexStatus": "noindex",
+   "inKoArticleSitemap": false,
+   "priority": "P3",
+   "priorityLabel": "비공개·통합·아카이브 후보",
+   "reasonCode": "SHOP_1220_NOINDEX",
+   "reason": "12-20 쇼핑 특가 12편(noindex·사이트맵 제외·본문 357~465자) — 비공개 유지 또는 삭제·갱신 결정 대기",
+   "candidateSources": [],
+   "nextAction": "현재 noindex·사이트맵 제외 상태 유지. 승인 후 삭제·최신 정보 갱신·아카이브 중 정책 결정(P1-6)에 따라 처리하고 출처 보강은 결정 전까지 보류."
+  },
+  {
+   "ref": 43,
+   "id": "dpick-shop-20261220-08-vitaminc",
+   "kind": "shop",
+   "badge": "쇼핑추천",
+   "title": "리뷰 8.7만·40% 할인 — 비타민C 1000mg 600정(20개월분)이 27,000원",
+   "publishedAt": "2026-12-20T07:15:00Z",
+   "origCat": "shop",
+   "lengthNoSpace": 381,
+   "thin": true,
+   "thinGroup": "shop_1220_deal_noindex",
+   "indexStatus": "noindex",
+   "inKoArticleSitemap": false,
+   "priority": "P3",
+   "priorityLabel": "비공개·통합·아카이브 후보",
+   "reasonCode": "SHOP_1220_NOINDEX",
+   "reason": "12-20 쇼핑 특가 12편(noindex·사이트맵 제외·본문 357~465자) — 비공개 유지 또는 삭제·갱신 결정 대기",
+   "candidateSources": [],
+   "nextAction": "현재 noindex·사이트맵 제외 상태 유지. 승인 후 삭제·최신 정보 갱신·아카이브 중 정책 결정(P1-6)에 따라 처리하고 출처 보강은 결정 전까지 보류."
+  },
+  {
+   "ref": 44,
+   "id": "dpick-shop-20261220-09-comet-roll",
+   "kind": "shop",
+   "badge": "쇼핑추천",
+   "title": "42% 할인, 코멧 베이직 점보롤 16롤 63,400원 — 화장지 쟁여둘 날",
+   "publishedAt": "2026-12-20T07:15:00Z",
+   "origCat": "shop",
+   "lengthNoSpace": 375,
+   "thin": true,
+   "thinGroup": "shop_1220_deal_noindex",
+   "indexStatus": "noindex",
+   "inKoArticleSitemap": false,
+   "priority": "P3",
+   "priorityLabel": "비공개·통합·아카이브 후보",
+   "reasonCode": "SHOP_1220_NOINDEX",
+   "reason": "12-20 쇼핑 특가 12편(noindex·사이트맵 제외·본문 357~465자) — 비공개 유지 또는 삭제·갱신 결정 대기",
+   "candidateSources": [],
+   "nextAction": "현재 noindex·사이트맵 제외 상태 유지. 승인 후 삭제·최신 정보 갱신·아카이브 중 정책 결정(P1-6)에 따라 처리하고 출처 보강은 결정 전까지 보류."
+  },
+  {
+   "ref": 45,
+   "id": "dpick-shop-20261220-10-airpods5",
+   "kind": "shop",
+   "badge": "쇼핑추천",
+   "title": "에어팟 5세대 노이즈캔슬링, 하이마트 최대혜택가 217,550원 — 오늘 의외로 괜찮은 가격",
+   "publishedAt": "2026-12-20T07:15:00Z",
+   "origCat": "shop",
+   "lengthNoSpace": 394,
+   "thin": true,
+   "thinGroup": "shop_1220_deal_noindex",
+   "indexStatus": "noindex",
+   "inKoArticleSitemap": false,
+   "priority": "P3",
+   "priorityLabel": "비공개·통합·아카이브 후보",
+   "reasonCode": "SHOP_1220_NOINDEX",
+   "reason": "12-20 쇼핑 특가 12편(noindex·사이트맵 제외·본문 357~465자) — 비공개 유지 또는 삭제·갱신 결정 대기",
+   "candidateSources": [],
+   "nextAction": "현재 noindex·사이트맵 제외 상태 유지. 승인 후 삭제·최신 정보 갱신·아카이브 중 정책 결정(P1-6)에 따라 처리하고 출처 보강은 결정 전까지 보류."
+  },
+  {
+   "ref": 46,
+   "id": "dpick-shop-20261220-11-iherb-goldc",
+   "kind": "shop",
+   "badge": "쇼핑추천",
+   "title": "아이허브 Gold C 비타민C 1,000mg 240정, 17,920원 — 리뷰 39만여 개·1정당 75원꼴",
+   "publishedAt": "2026-12-20T07:15:00Z",
+   "origCat": "shop",
+   "lengthNoSpace": 417,
+   "thin": true,
+   "thinGroup": "shop_1220_deal_noindex",
+   "indexStatus": "noindex",
+   "inKoArticleSitemap": false,
+   "priority": "P3",
+   "priorityLabel": "비공개·통합·아카이브 후보",
+   "reasonCode": "SHOP_1220_NOINDEX",
+   "reason": "12-20 쇼핑 특가 12편(noindex·사이트맵 제외·본문 357~465자) — 비공개 유지 또는 삭제·갱신 결정 대기",
+   "candidateSources": [],
+   "nextAction": "현재 noindex·사이트맵 제외 상태 유지. 승인 후 삭제·최신 정보 갱신·아카이브 중 정책 결정(P1-6)에 따라 처리하고 출처 보강은 결정 전까지 보류."
+  },
+  {
+   "ref": 47,
+   "id": "dpick-shop-20261220-12-seoneulhan-dialogue",
+   "kind": "shop",
+   "badge": "쇼핑추천",
+   "title": "예스24 베스트 1위 『서늘한 대화』 — 정재승의 신간, 19,800원(10% 할인)",
+   "publishedAt": "2026-12-20T07:15:00Z",
+   "origCat": "shop",
+   "lengthNoSpace": 381,
+   "thin": true,
+   "thinGroup": "shop_1220_deal_noindex",
+   "indexStatus": "noindex",
+   "inKoArticleSitemap": false,
+   "priority": "P3",
+   "priorityLabel": "비공개·통합·아카이브 후보",
+   "reasonCode": "SHOP_1220_NOINDEX",
+   "reason": "12-20 쇼핑 특가 12편(noindex·사이트맵 제외·본문 357~465자) — 비공개 유지 또는 삭제·갱신 결정 대기",
+   "candidateSources": [],
+   "nextAction": "현재 noindex·사이트맵 제외 상태 유지. 승인 후 삭제·최신 정보 갱신·아카이브 중 정책 결정(P1-6)에 따라 처리하고 출처 보강은 결정 전까지 보류."
+  },
+  {
+   "ref": 48,
+   "id": "dpick-ali-20261220-01-baseus-45w-powerbank",
+   "kind": "shop",
+   "badge": "쇼핑추천",
+   "title": "주머니 속 45W 급속충전소 — Baseus 45W 미니 보조배터리, 케이블 일체형 10000mAh",
+   "publishedAt": "2026-12-20T08:00:00Z",
+   "origCat": "shop",
+   "lengthNoSpace": 907,
+   "thin": true,
+   "thinGroup": "other_1220_legacy",
+   "indexStatus": "index",
+   "inKoArticleSitemap": true,
+   "priority": "P2",
+   "priorityLabel": "공식 판매처·기관 확인 필요",
+   "reasonCode": "SHOP_SELLER_CHECK",
+   "reason": "제휴 상품 글 — 알리익스프레스 공식 상품 페이지 / 제조사 공식 페이지에서 모델·가격·구성 일치 확인 필요",
+   "candidateSources": [
+    {
+     "organization": "알리익스프레스 공식 상품 페이지 / 제조사 공식 페이지",
+     "sourceType": "공식 판매처·제조사 페이지",
+     "titleHint": "판매 페이지(알리익스프레스에서 Baseus 45W 보조배터리 보기) 또는 브랜드 공식 사양 페이지 — 모델명·인증 일치 확인",
+     "url": null,
+     "verified": false
+    }
+   ],
+   "nextAction": "공식 판매처·제조사 페이지에서 모델명·용량·인증번호·가격 기준일이 일치하는지 확인한 뒤 sources[]에 추가. 공식 페이지를 확보하지 못하면 출처를 넣지 말고 \"판매처 표시 기준\" 문구만 유지."
+  },
+  {
+   "ref": 49,
+   "id": "dpick-ali-20261220-02-etenwolf-zephyr-s3-inflator",
+   "kind": "shop",
+   "badge": "쇼핑추천",
+   "title": "겨울 아침 시동 전 1분 — ETENWOLF ZEPHYR S3 휴대용 타이어 공기압 충전기, 160PSI·7800mAh",
+   "publishedAt": "2026-12-20T08:20:00Z",
+   "origCat": "shop",
+   "lengthNoSpace": 774,
+   "thin": true,
+   "thinGroup": "other_1220_legacy",
+   "indexStatus": "index",
+   "inKoArticleSitemap": true,
+   "priority": "P2",
+   "priorityLabel": "공식 판매처·기관 확인 필요",
+   "reasonCode": "SHOP_SELLER_CHECK",
+   "reason": "제휴 상품 글 — 알리익스프레스 공식 상품 페이지 / 제조사 공식 페이지에서 모델·가격·구성 일치 확인 필요",
+   "candidateSources": [
+    {
+     "organization": "알리익스프레스 공식 상품 페이지 / 제조사 공식 페이지",
+     "sourceType": "공식 판매처·제조사 페이지",
+     "titleHint": "판매 페이지(알리익스프레스에서 ETENWOLF ZEPHYR S3 공기압 충전기 보기) 또는 브랜드 공식 사양 페이지 — 모델명·인증 일치 확인",
+     "url": null,
+     "verified": false
+    }
+   ],
+   "nextAction": "공식 판매처·제조사 페이지에서 모델명·용량·인증번호·가격 기준일이 일치하는지 확인한 뒤 sources[]에 추가. 공식 페이지를 확보하지 못하면 출처를 넣지 말고 \"판매처 표시 기준\" 문구만 유지."
+  },
+  {
+   "ref": 50,
+   "id": "dpick-ali-20261220-03-baseus-bowie-mc2-air",
+   "kind": "shop",
+   "badge": "쇼핑추천",
+   "title": "귀를 막지 않는 오픈형 이어클립 — Baseus Bowie MC2 AIR, 4만 원대 클립 이어폰",
+   "publishedAt": "2026-12-20T08:40:00Z",
+   "origCat": "shop",
+   "lengthNoSpace": 739,
+   "thin": true,
+   "thinGroup": "other_1220_legacy",
+   "indexStatus": "index",
+   "inKoArticleSitemap": true,
+   "priority": "P2",
+   "priorityLabel": "공식 판매처·기관 확인 필요",
+   "reasonCode": "SHOP_SELLER_CHECK",
+   "reason": "제휴 상품 글 — 알리익스프레스 공식 상품 페이지 / 제조사 공식 페이지에서 모델·가격·구성 일치 확인 필요",
+   "candidateSources": [
+    {
+     "organization": "알리익스프레스 공식 상품 페이지 / 제조사 공식 페이지",
+     "sourceType": "공식 판매처·제조사 페이지",
+     "titleHint": "판매 페이지(알리익스프레스에서 Baseus Bowie MC2 AIR 이어클립 보기) 또는 브랜드 공식 사양 페이지 — 모델명·인증 일치 확인",
+     "url": null,
+     "verified": false
+    }
+   ],
+   "nextAction": "공식 판매처·제조사 페이지에서 모델명·용량·인증번호·가격 기준일이 일치하는지 확인한 뒤 sources[]에 추가. 공식 페이지를 확보하지 못하면 출처를 넣지 말고 \"판매처 표시 기준\" 문구만 유지."
+  },
+  {
+   "ref": 51,
+   "id": "dpick-ali-20261220-04-doco-high-speed-hairdryer",
+   "kind": "shop",
+   "badge": "쇼핑추천",
+   "title": "110,000rpm 바람, 핑크빛 드라이룸 — DOCO 고속 헤어드라이어 3만 8천 원대",
+   "publishedAt": "2026-12-20T09:00:00Z",
+   "origCat": "shop",
+   "lengthNoSpace": 696,
+   "thin": true,
+   "thinGroup": "other_1220_legacy",
+   "indexStatus": "index",
+   "inKoArticleSitemap": true,
+   "priority": "P2",
+   "priorityLabel": "공식 판매처·기관 확인 필요",
+   "reasonCode": "SHOP_SELLER_CHECK",
+   "reason": "제휴 상품 글 — 알리익스프레스 공식 상품 페이지 / 제조사 공식 페이지에서 모델·가격·구성 일치 확인 필요",
+   "candidateSources": [
+    {
+     "organization": "알리익스프레스 공식 상품 페이지 / 제조사 공식 페이지",
+     "sourceType": "공식 판매처·제조사 페이지",
+     "titleHint": "판매 페이지(알리익스프레스에서 DOCO 고속 헤어드라이어 보기) 또는 브랜드 공식 사양 페이지 — 모델명·인증 일치 확인",
+     "url": null,
+     "verified": false
+    }
+   ],
+   "nextAction": "공식 판매처·제조사 페이지에서 모델명·용량·인증번호·가격 기준일이 일치하는지 확인한 뒤 sources[]에 추가. 공식 페이지를 확보하지 못하면 출처를 넣지 말고 \"판매처 표시 기준\" 문구만 유지."
+  },
+  {
+   "ref": 52,
+   "id": "dpick-ali-20261220-05-timemore-basic3-coffee-scale",
+   "kind": "shop",
+   "badge": "쇼핑추천",
+   "title": "집에서도 카페 한 잔 — TIMEMORE Basic 3 커피 스케일, 3만 6천 원대 홈카페 입문",
+   "publishedAt": "2026-12-20T09:20:00Z",
+   "origCat": "shop",
+   "lengthNoSpace": 682,
+   "thin": true,
+   "thinGroup": "other_1220_legacy",
+   "indexStatus": "index",
+   "inKoArticleSitemap": true,
+   "priority": "P2",
+   "priorityLabel": "공식 판매처·기관 확인 필요",
+   "reasonCode": "SHOP_SELLER_CHECK",
+   "reason": "제휴 상품 글 — 알리익스프레스 공식 상품 페이지 / 제조사 공식 페이지에서 모델·가격·구성 일치 확인 필요",
+   "candidateSources": [
+    {
+     "organization": "알리익스프레스 공식 상품 페이지 / 제조사 공식 페이지",
+     "sourceType": "공식 판매처·제조사 페이지",
+     "titleHint": "판매 페이지(알리익스프레스에서 TIMEMORE Basic 3 스케일 보기) 또는 브랜드 공식 사양 페이지 — 모델명·인증 일치 확인",
+     "url": null,
+     "verified": false
+    }
+   ],
+   "nextAction": "공식 판매처·제조사 페이지에서 모델명·용량·인증번호·가격 기준일이 일치하는지 확인한 뒤 sources[]에 추가. 공식 페이지를 확보하지 못하면 출처를 넣지 말고 \"판매처 표시 기준\" 문구만 유지."
+  },
+  {
+   "ref": 53,
+   "id": "dpick-coupang-20261220-01-hanil-hl-d205-electric-blanket",
+   "kind": "shop",
+   "badge": "쇼핑추천",
+   "title": "겨울밤 침대를 데우는 2만 원대 — 한일의료기 탄소열선 고급 전기요 HL-D205(25)",
+   "publishedAt": "2026-12-20T10:00:00Z",
+   "origCat": "shop",
+   "lengthNoSpace": 1088,
+   "thin": false,
+   "thinGroup": null,
+   "indexStatus": "index",
+   "inKoArticleSitemap": true,
+   "priority": "P2",
+   "priorityLabel": "공식 판매처·기관 확인 필요",
+   "reasonCode": "SHOP_SELLER_CHECK",
+   "reason": "제휴 상품 글 — 쿠팡 상품 페이지·제조사 공식 제품 페이지에서 모델·가격·구성 일치 확인 필요",
+   "candidateSources": [
+    {
+     "organization": "쿠팡 상품 페이지",
+     "sourceType": "공식 판매처 페이지",
+     "titleHint": "쿠팡 판매 페이지(쿠팡에서 한일의료기 탄소열선 고급 전기요 HL-D205(25) 보기) — 모델·옵션·인증번호·가격 기준 확인",
+     "url": null,
+     "verified": false
+    },
+    {
+     "organization": "제조사 공식 제품 페이지",
+     "sourceType": "제조사 공식 페이지",
+     "titleHint": "해당 상품 모델명의 제조사 공식 사양·인증 페이지 확인",
+     "url": null,
+     "verified": false
+    }
+   ],
+   "nextAction": "공식 판매처·제조사 페이지에서 모델명·용량·인증번호·가격 기준일이 일치하는지 확인한 뒤 sources[]에 추가. 공식 페이지를 확보하지 못하면 출처를 넣지 말고 \"판매처 표시 기준\" 문구만 유지."
+  },
+  {
+   "ref": 54,
+   "id": "dpick-coupang-20261220-02-homeplanet-humidifier-4l",
+   "kind": "shop",
+   "badge": "쇼핑추천",
+   "title": "겨울 건조함엔 4L 대용량 — 홈플래닛 초음파 가습기 RD210, 2만 3천 원대",
+   "publishedAt": "2026-12-20T10:20:00Z",
+   "origCat": "shop",
+   "lengthNoSpace": 936,
+   "thin": true,
+   "thinGroup": "other_1220_legacy",
+   "indexStatus": "index",
+   "inKoArticleSitemap": true,
+   "priority": "P2",
+   "priorityLabel": "공식 판매처·기관 확인 필요",
+   "reasonCode": "SHOP_SELLER_CHECK",
+   "reason": "제휴 상품 글 — 쿠팡 상품 페이지·제조사 공식 제품 페이지에서 모델·가격·구성 일치 확인 필요",
+   "candidateSources": [
+    {
+     "organization": "쿠팡 상품 페이지",
+     "sourceType": "공식 판매처 페이지",
+     "titleHint": "쿠팡 판매 페이지(쿠팡에서 홈플래닛 초음파 가습기 4L 보기) — 모델·옵션·인증번호·가격 기준 확인",
+     "url": null,
+     "verified": false
+    },
+    {
+     "organization": "제조사 공식 제품 페이지",
+     "sourceType": "제조사 공식 페이지",
+     "titleHint": "해당 상품 모델명의 제조사 공식 사양·인증 페이지 확인",
+     "url": null,
+     "verified": false
+    }
+   ],
+   "nextAction": "공식 판매처·제조사 페이지에서 모델명·용량·인증번호·가격 기준일이 일치하는지 확인한 뒤 sources[]에 추가. 공식 페이지를 확보하지 못하면 출처를 넣지 말고 \"판매처 표시 기준\" 문구만 유지."
+  },
+  {
+   "ref": 55,
+   "id": "dpick-coupang-20261220-03-xiaomi-mini-vacuum-ssxcq01xy",
+   "kind": "shop",
+   "badge": "쇼핑추천",
+   "title": "차 시트 틈새와 책상 먼지까지 — 샤오미 무선 미니 청소기 SSXCQ01XY, 5만 원대",
+   "publishedAt": "2026-12-20T10:40:00Z",
+   "origCat": "shop",
+   "lengthNoSpace": 892,
+   "thin": true,
+   "thinGroup": "other_1220_legacy",
+   "indexStatus": "index",
+   "inKoArticleSitemap": true,
+   "priority": "P1",
+   "priorityLabel": "즉시 보강 가능",
+   "reasonCode": "SHOP_MANUFACTURER_VERIFIED",
+   "reason": "제조사 공식 제품 페이지 HTTP 200 확인(샤오미 대한민국 공식 제품 페이지) — 모델명 일치하는 공식 출처를 바로 부착할 수 있음",
+   "candidateSources": [
+    {
+     "organization": "샤오미 대한민국 공식 제품 페이지",
+     "sourceType": "공식 1차 페이지(HTTP 200 확인)",
+     "titleHint": "Mi 미니 청소기 | Xiaomi 대한민국 | 모든 사양 및 기능",
+     "url": "https://www.mi.com/kr/product/mi-vacuum-cleaner-mini/",
+     "verified": true,
+     "http": 200,
+     "checkedAtKst": "2026-12-31 05:35~05:45 KST",
+     "note": "공식 페이지 제목은 “Mi 미니 청소기”이며 HTML에 모델 코드 SSXCQ01XY 미표기 — 모델 코드 일치 추가 확인 필요"
+    }
+   ],
+   "nextAction": "확인된 제조사 공식 제품 페이지를 sources[]에 추가(organization·title·url·usedFor=모델 사양·인증·가격 참고, checkedAtKst 기록). 제휴 고지·쿠팡 파트너스 링크는 그대로 두고 가격은 \"판매처에서 가격 확인\" 표현 유지.",
+   "representativeVerified": true
+  },
+  {
+   "ref": 56,
+   "id": "dpick-coupang-20261220-04-morui-tl30t-powerbank",
+   "kind": "shop",
+   "badge": "쇼핑추천",
+   "title": "노트북도 채우는 65W·30000mAh — 모루이 PD 보조배터리 TL30T, 4만 2천 원대",
+   "publishedAt": "2026-12-20T11:00:00Z",
+   "origCat": "shop",
+   "lengthNoSpace": 930,
+   "thin": true,
+   "thinGroup": "other_1220_legacy",
+   "indexStatus": "index",
+   "inKoArticleSitemap": true,
+   "priority": "P2",
+   "priorityLabel": "공식 판매처·기관 확인 필요",
+   "reasonCode": "SHOP_SELLER_CHECK",
+   "reason": "제휴 상품 글 — 쿠팡 상품 페이지·제조사 공식 제품 페이지에서 모델·가격·구성 일치 확인 필요",
+   "candidateSources": [
+    {
+     "organization": "쿠팡 상품 페이지",
+     "sourceType": "공식 판매처 페이지",
+     "titleHint": "쿠팡 판매 페이지(쿠팡에서 모루이 65W PD 보조배터리 TL30T 보기) — 모델·옵션·인증번호·가격 기준 확인",
+     "url": null,
+     "verified": false
+    },
+    {
+     "organization": "제조사 공식 제품 페이지",
+     "sourceType": "제조사 공식 페이지",
+     "titleHint": "해당 상품 모델명의 제조사 공식 사양·인증 페이지 확인",
+     "url": null,
+     "verified": false
+    }
+   ],
+   "nextAction": "공식 판매처·제조사 페이지에서 모델명·용량·인증번호·가격 기준일이 일치하는지 확인한 뒤 sources[]에 추가. 공식 페이지를 확보하지 못하면 출처를 넣지 말고 \"판매처 표시 기준\" 문구만 유지."
+  },
+  {
+   "ref": 57,
+   "id": "dpick-coupang-20261220-05-bullsone-coolant-3l",
+   "kind": "shop",
+   "badge": "쇼핑추천",
+   "title": "영하 출근길 시동 전 10초 — 불스원 사계절 물없이 바로쓰는 부동액 3L, 1만 3천 원대",
+   "publishedAt": "2026-12-20T11:20:00Z",
+   "origCat": "shop",
+   "lengthNoSpace": 925,
+   "thin": true,
+   "thinGroup": "other_1220_legacy",
+   "indexStatus": "index",
+   "inKoArticleSitemap": true,
+   "priority": "P1",
+   "priorityLabel": "즉시 보강 가능",
+   "reasonCode": "SHOP_MANUFACTURER_VERIFIED",
+   "reason": "제조사 공식 제품 페이지 HTTP 200 확인(불스원몰 공식 제품 페이지) — 모델명 일치하는 공식 출처를 바로 부착할 수 있음",
+   "candidateSources": [
+    {
+     "organization": "불스원몰 공식 제품 페이지",
+     "sourceType": "공식 1차 페이지(HTTP 200 확인)",
+     "titleHint": "사계절 물없이 바로쓰는 부동액 3L | 불스원몰",
+     "url": "https://www.bullsonemall.com/store/product.detail.oz?pdtIdx=11052",
+     "verified": true,
+     "http": 200,
+     "checkedAtKst": "2026-12-31 05:35~05:45 KST"
+    }
+   ],
+   "nextAction": "확인된 제조사 공식 제품 페이지를 sources[]에 추가(organization·title·url·usedFor=모델 사양·인증·가격 참고, checkedAtKst 기록). 제휴 고지·쿠팡 파트너스 링크는 그대로 두고 가격은 \"판매처에서 가격 확인\" 표현 유지.",
+   "representativeVerified": true
+  },
+  {
+   "ref": 58,
+   "id": "dpick-coupang-20261220-06-philips-na220-airfryer",
+   "kind": "shop",
+   "badge": "쇼핑추천",
+   "title": "안을 들여다보며 굽는다 — 필립스 2000 시리즈 보이는 에어프라이어 4.2L, 8만 4천 원대",
+   "publishedAt": "2026-12-20T11:40:00Z",
+   "origCat": "shop",
+   "lengthNoSpace": 943,
+   "thin": true,
+   "thinGroup": "other_1220_legacy",
+   "indexStatus": "index",
+   "inKoArticleSitemap": true,
+   "priority": "P1",
+   "priorityLabel": "즉시 보강 가능",
+   "reasonCode": "SHOP_MANUFACTURER_VERIFIED",
+   "reason": "제조사 공식 제품 페이지 HTTP 200 확인(필립스 공식 제품 페이지 NA220/00) — 모델명 일치하는 공식 출처를 바로 부착할 수 있음",
+   "candidateSources": [
+    {
+     "organization": "필립스 공식 제품 페이지 NA220/00",
+     "sourceType": "공식 1차 페이지(HTTP 200 확인)",
+     "titleHint": "2000 시리즈 에어프라이어 2000 시리즈 4.2L NA220/00 | 필립스",
+     "url": "https://www.philips.co.kr/c-p/NA220_00/2000-series-airfryer-2000-series-42l",
+     "verified": true,
+     "http": 200,
+     "checkedAtKst": "2026-12-31 05:35~05:45 KST"
+    }
+   ],
+   "nextAction": "확인된 제조사 공식 제품 페이지를 sources[]에 추가(organization·title·url·usedFor=모델 사양·인증·가격 참고, checkedAtKst 기록). 제휴 고지·쿠팡 파트너스 링크는 그대로 두고 가격은 \"판매처에서 가격 확인\" 표현 유지.",
+   "representativeVerified": true
+  },
+  {
+   "ref": 59,
+   "id": "dpick-iherb-20261220-01-winter-immunity-vitamin-c-d3",
+   "kind": "shop",
+   "badge": "쇼핑추천",
+   "title": "비타민C 1,000mg·비타민D3 5,000IU — 아이허브 Gold C 240정과 D3 90소프트젤 함량·복용 주의사항",
+   "publishedAt": "2026-12-20T13:40:00Z",
+   "origCat": "shop",
+   "lengthNoSpace": 2068,
+   "thin": false,
+   "thinGroup": null,
+   "indexStatus": "index",
+   "inKoArticleSitemap": true,
+   "priority": "P2",
+   "priorityLabel": "공식 판매처·기관 확인 필요",
+   "reasonCode": "SHOP_SELLER_CHECK",
+   "reason": "제휴 상품 글 — iHerb 공식 상품 페이지·제조사·브랜드 공식 페이지에서 모델·가격·구성 일치 확인 필요",
+   "candidateSources": [
+    {
+     "organization": "iHerb 공식 상품 페이지",
+     "sourceType": "공식 판매처 페이지",
+     "titleHint": "iHerb 제품 페이지(아이허브에서 Gold C 비타민C 1,000mg 240정 보기) — 브랜드·함량·캡슐 수 일치 확인 (2026-12-31 kr.iherb.com 봇 차단 403)",
+     "url": null,
+     "verified": false
+    },
+    {
+     "organization": "제조사·브랜드 공식 페이지",
+     "sourceType": "브랜드 공식 페이지",
+     "titleHint": "제조사(브랜드) 공식 성분·함량 안내 확인",
+     "url": null,
+     "verified": false
+    }
+   ],
+   "nextAction": "공식 판매처·제조사 페이지에서 모델명·용량·인증번호·가격 기준일이 일치하는지 확인한 뒤 sources[]에 추가. 공식 페이지를 확보하지 못하면 출처를 넣지 말고 \"판매처 표시 기준\" 문구만 유지."
+  },
+  {
+   "ref": 60,
+   "id": "dpick-iherb-20261220-02-omega3-retg-eye-lutein",
+   "kind": "shop",
+   "badge": "쇼핑추천",
+   "title": "rTG 오메가3 1,055mg·루테인 20mg·지아잔틴 4mg — Sports Research 오메가3와 Doctor's Best 루테인 함량 비교",
+   "publishedAt": "2026-12-20T13:45:00Z",
+   "origCat": "shop",
+   "lengthNoSpace": 2013,
+   "thin": false,
+   "thinGroup": null,
+   "indexStatus": "index",
+   "inKoArticleSitemap": true,
+   "priority": "P2",
+   "priorityLabel": "공식 판매처·기관 확인 필요",
+   "reasonCode": "SHOP_SELLER_CHECK",
+   "reason": "제휴 상품 글 — iHerb 공식 상품 페이지·제조사·브랜드 공식 페이지에서 모델·가격·구성 일치 확인 필요",
+   "candidateSources": [
+    {
+     "organization": "iHerb 공식 상품 페이지",
+     "sourceType": "공식 판매처 페이지",
+     "titleHint": "iHerb 제품 페이지(🐟 아이허브에서 Sports Research 오메가3 트리플 스트렝스 보기) — 브랜드·함량·캡슐 수 일치 확인 (2026-12-31 kr.iherb.com 봇 차단 403)",
+     "url": null,
+     "verified": false
+    },
+    {
+     "organization": "제조사·브랜드 공식 페이지",
+     "sourceType": "브랜드 공식 페이지",
+     "titleHint": "제조사(브랜드) 공식 성분·함량 안내 확인",
+     "url": null,
+     "verified": false
+    }
+   ],
+   "nextAction": "공식 판매처·제조사 페이지에서 모델명·용량·인증번호·가격 기준일이 일치하는지 확인한 뒤 sources[]에 추가. 공식 페이지를 확보하지 못하면 출처를 넣지 말고 \"판매처 표시 기준\" 문구만 유지."
+  },
+  {
+   "ref": 61,
+   "id": "dpick-ali-batch2-20261220-01-magcubic-hy300-pro-projector",
+   "kind": "shop",
+   "badge": "쇼핑추천",
+   "title": "천장에 겨울 산을 띄우는 작은 영화관 — MAGCUBIC HY300 Pro 미니 빔프로젝터, 5만 원대",
+   "publishedAt": "2026-12-20T13:50:00Z",
+   "origCat": "shop",
+   "lengthNoSpace": 1151,
+   "thin": false,
+   "thinGroup": null,
+   "indexStatus": "index",
+   "inKoArticleSitemap": true,
+   "priority": "P2",
+   "priorityLabel": "공식 판매처·기관 확인 필요",
+   "reasonCode": "SHOP_SELLER_CHECK",
+   "reason": "제휴 상품 글 — 알리익스프레스 공식 상품 페이지 / 제조사 공식 페이지에서 모델·가격·구성 일치 확인 필요",
+   "candidateSources": [
+    {
+     "organization": "알리익스프레스 공식 상품 페이지 / 제조사 공식 페이지",
+     "sourceType": "공식 판매처·제조사 페이지",
+     "titleHint": "판매 페이지(알리익스프레스에서 MAGCUBIC HY300 Pro 빔프로젝터 보기) 또는 브랜드 공식 사양 페이지 — 모델명·인증 일치 확인",
+     "url": null,
+     "verified": false
+    }
+   ],
+   "nextAction": "공식 판매처·제조사 페이지에서 모델명·용량·인증번호·가격 기준일이 일치하는지 확인한 뒤 sources[]에 추가. 공식 페이지를 확보하지 못하면 출처를 넣지 말고 \"판매처 표시 기준\" 문구만 유지."
+  },
+  {
+   "ref": 62,
+   "id": "dpick-iherb-20261220-03-probiotics-gut-immunity",
+   "kind": "shop",
+   "badge": "쇼핑추천",
+   "title": "LactoBif 30(30억 CFU)·LactoBif 5(5억 CFU) — 아이허브 프로바이오틱스 60캡슐 함량·보관·복용 간격",
+   "publishedAt": "2026-12-20T13:50:00Z",
+   "origCat": "shop",
+   "lengthNoSpace": 1931,
+   "thin": false,
+   "thinGroup": null,
+   "indexStatus": "index",
+   "inKoArticleSitemap": true,
+   "priority": "P2",
+   "priorityLabel": "공식 판매처·기관 확인 필요",
+   "reasonCode": "SHOP_SELLER_CHECK",
+   "reason": "제휴 상품 글 — iHerb 공식 상품 페이지·제조사·브랜드 공식 페이지에서 모델·가격·구성 일치 확인 필요",
+   "candidateSources": [
+    {
+     "organization": "iHerb 공식 상품 페이지",
+     "sourceType": "공식 판매처 페이지",
+     "titleHint": "iHerb 제품 페이지(🦠 아이허브에서 LactoBif 30 프로바이오틱스 보기) — 브랜드·함량·캡슐 수 일치 확인 (2026-12-31 kr.iherb.com 봇 차단 403)",
+     "url": null,
+     "verified": false
+    },
+    {
+     "organization": "제조사·브랜드 공식 페이지",
+     "sourceType": "브랜드 공식 페이지",
+     "titleHint": "제조사(브랜드) 공식 성분·함량 안내 확인",
+     "url": null,
+     "verified": false
+    }
+   ],
+   "nextAction": "공식 판매처·제조사 페이지에서 모델명·용량·인증번호·가격 기준일이 일치하는지 확인한 뒤 sources[]에 추가. 공식 페이지를 확보하지 못하면 출처를 넣지 말고 \"판매처 표시 기준\" 문구만 유지."
+  },
+  {
+   "ref": 63,
+   "id": "dpick-adpick-20261220-03-gmarket-bulk-essentials",
+   "kind": "shop",
+   "badge": "쇼핑추천",
+   "title": "화장지·세제·생수 한 번에 — G마켓에서 대용량 생필품 저렴하게 사는 법",
+   "publishedAt": "2026-12-20T13:55:00Z",
+   "origCat": "shop",
+   "lengthNoSpace": 1352,
+   "thin": false,
+   "thinGroup": null,
+   "indexStatus": "index",
+   "inKoArticleSitemap": true,
+   "priority": "P2",
+   "priorityLabel": "공식 판매처·기관 확인 필요",
+   "reasonCode": "SHOP_SELLER_CHECK",
+   "reason": "제휴 상품 글 — G마켓 공식몰·제조사 공식 제품 페이지에서 모델·가격·구성 일치 확인 필요",
+   "candidateSources": [
+    {
+     "organization": "G마켓 공식몰",
+     "sourceType": "공식 판매처 페이지",
+     "titleHint": "G마켓 공식몰의 해당 상품·기획전 페이지 — 모델·가격·구성 확인",
+     "url": null,
+     "verified": false
+    },
+    {
+     "organization": "제조사 공식 제품 페이지",
+     "sourceType": "제조사 공식 페이지",
+     "titleHint": "해당 상품 모델명의 제조사 공식 사양·인증 페이지 확인",
+     "url": null,
+     "verified": false
+    }
+   ],
+   "nextAction": "공식 판매처·제조사 페이지에서 모델명·용량·인증번호·가격 기준일이 일치하는지 확인한 뒤 sources[]에 추가. 공식 페이지를 확보하지 못하면 출처를 넣지 말고 \"판매처 표시 기준\" 문구만 유지."
+  },
+  {
+   "ref": 64,
+   "id": "dpick-ali-batch2-20261220-02-utrai-1500a-jump-starter-air-pump",
+   "kind": "shop",
+   "badge": "쇼핑추천",
+   "title": "영하의 아침, 시동과 공기압을 한 번에 — UTRAI 1500A 점프스타터·150PSI 공기주입기",
+   "publishedAt": "2026-12-20T13:55:00Z",
+   "origCat": "shop",
+   "lengthNoSpace": 1162,
+   "thin": false,
+   "thinGroup": null,
+   "indexStatus": "index",
+   "inKoArticleSitemap": true,
+   "priority": "P2",
+   "priorityLabel": "공식 판매처·기관 확인 필요",
+   "reasonCode": "SHOP_SELLER_CHECK",
+   "reason": "제휴 상품 글 — 알리익스프레스 공식 상품 페이지 / 제조사 공식 페이지에서 모델·가격·구성 일치 확인 필요",
+   "candidateSources": [
+    {
+     "organization": "알리익스프레스 공식 상품 페이지 / 제조사 공식 페이지",
+     "sourceType": "공식 판매처·제조사 페이지",
+     "titleHint": "판매 페이지(알리익스프레스에서 UTRAI 1500A 점프스타터 보기) 또는 브랜드 공식 사양 페이지 — 모델명·인증 일치 확인",
+     "url": null,
+     "verified": false
+    }
+   ],
+   "nextAction": "공식 판매처·제조사 페이지에서 모델명·용량·인증번호·가격 기준일이 일치하는지 확인한 뒤 sources[]에 추가. 공식 페이지를 확보하지 못하면 출처를 넣지 말고 \"판매처 표시 기준\" 문구만 유지."
+  },
+  {
+   "ref": 65,
+   "id": "dpick-iherb-20261220-04-collagen-winter-skin",
+   "kind": "shop",
+   "badge": "쇼핑추천",
+   "title": "CollagenUP 마린 콜라겐 5g·히알루론산 60mg·비타민C 90mg — 206g·464g 용량과 섭취 방법",
+   "publishedAt": "2026-12-20T13:55:00Z",
+   "origCat": "shop",
+   "lengthNoSpace": 1894,
+   "thin": false,
+   "thinGroup": null,
+   "indexStatus": "index",
+   "inKoArticleSitemap": true,
+   "priority": "P2",
+   "priorityLabel": "공식 판매처·기관 확인 필요",
+   "reasonCode": "SHOP_SELLER_CHECK",
+   "reason": "제휴 상품 글 — iHerb 공식 상품 페이지·제조사·브랜드 공식 페이지에서 모델·가격·구성 일치 확인 필요",
+   "candidateSources": [
+    {
+     "organization": "iHerb 공식 상품 페이지",
+     "sourceType": "공식 판매처 페이지",
+     "titleHint": "iHerb 제품 페이지(✨ 아이허브에서 CollagenUP 마린 콜라겐 206g 보기) — 브랜드·함량·캡슐 수 일치 확인 (2026-12-31 kr.iherb.com 봇 차단 403)",
+     "url": null,
+     "verified": false
+    },
+    {
+     "organization": "제조사·브랜드 공식 페이지",
+     "sourceType": "브랜드 공식 페이지",
+     "titleHint": "제조사(브랜드) 공식 성분·함량 안내 확인",
+     "url": null,
+     "verified": false
+    }
+   ],
+   "nextAction": "공식 판매처·제조사 페이지에서 모델명·용량·인증번호·가격 기준일이 일치하는지 확인한 뒤 sources[]에 추가. 공식 페이지를 확보하지 못하면 출처를 넣지 말고 \"판매처 표시 기준\" 문구만 유지."
+  },
+  {
+   "ref": 66,
+   "id": "dpick-adpick-20261220-04-11st-winter-appliances-overseas-shopping",
+   "kind": "shop",
+   "badge": "쇼핑추천",
+   "title": "겨울 가전·디지털, 11번가 슈팅배송과 해외직구로 챙기는 법",
+   "publishedAt": "2026-12-20T14:00:00Z",
+   "origCat": "shop",
+   "lengthNoSpace": 1564,
+   "thin": false,
+   "thinGroup": null,
+   "indexStatus": "index",
+   "inKoArticleSitemap": true,
+   "priority": "P2",
+   "priorityLabel": "공식 판매처·기관 확인 필요",
+   "reasonCode": "SHOP_SELLER_CHECK",
+   "reason": "제휴 상품 글 — 11번가 공식몰·제조사 공식 제품 페이지에서 모델·가격·구성 일치 확인 필요",
+   "candidateSources": [
+    {
+     "organization": "11번가 공식몰",
+     "sourceType": "공식 판매처 페이지",
+     "titleHint": "11번가 공식몰의 해당 상품·기획전 페이지 — 모델·가격·구성 확인",
+     "url": null,
+     "verified": false
+    },
+    {
+     "organization": "제조사 공식 제품 페이지",
+     "sourceType": "제조사 공식 페이지",
+     "titleHint": "해당 상품 모델명의 제조사 공식 사양·인증 페이지 확인",
+     "url": null,
+     "verified": false
+    }
+   ],
+   "nextAction": "공식 판매처·제조사 페이지에서 모델명·용량·인증번호·가격 기준일이 일치하는지 확인한 뒤 sources[]에 추가. 공식 페이지를 확보하지 못하면 출처를 넣지 말고 \"판매처 표시 기준\" 문구만 유지."
+  },
+  {
+   "ref": 67,
+   "id": "dpick-ali-batch2-20261220-03-ugreen-100w-gan-6in1-desktop-charger",
+   "kind": "shop",
+   "badge": "쇼핑추천",
+   "title": "책상 위 6구 100W 충전소 — UGREEN GaN 6-in-1 데스크톱 충전기, 6만 원대",
+   "publishedAt": "2026-12-20T14:00:00Z",
+   "origCat": "shop",
+   "lengthNoSpace": 1093,
+   "thin": false,
+   "thinGroup": null,
+   "indexStatus": "index",
+   "inKoArticleSitemap": true,
+   "priority": "P1",
+   "priorityLabel": "즉시 보강 가능",
+   "reasonCode": "SHOP_MANUFACTURER_VERIFIED",
+   "reason": "제조사 공식 제품 페이지 HTTP 200 확인(UGREEN 공식 제품 페이지(100W 6-Port)) — 모델명 일치하는 공식 출처를 바로 부착할 수 있음",
+   "candidateSources": [
+    {
+     "organization": "UGREEN 공식 제품 페이지(100W 6-Port)",
+     "sourceType": "공식 1차 페이지(HTTP 200 확인)",
+     "titleHint": "UGREEN 100W 6-Port Desktop Charger | UGREEN US",
+     "url": "https://us.ugreen.com/products/100w-6port-desktop-charger",
+     "verified": true,
+     "http": 200,
+     "checkedAtKst": "2026-12-31 05:35~05:45 KST",
+     "note": "UGREEN US 공식몰 100W 6-Port Desktop Charger 페이지 — 국내 판매 모델명과의 일치 여부 확인 권장"
+    }
+   ],
+   "nextAction": "확인된 제조사 공식 제품 페이지를 sources[]에 추가(organization·title·url·usedFor=모델 사양·인증·가격 참고, checkedAtKst 기록). 제휴 고지·쿠팡 파트너스 링크는 그대로 두고 가격은 \"판매처에서 가격 확인\" 표현 유지.",
+   "representativeVerified": true
+  },
+  {
+   "ref": 68,
+   "id": "dpick-iherb-20261220-05-office-fatigue-magnesium-b-complex",
+   "kind": "shop",
+   "badge": "쇼핑추천",
+   "title": "마그네슘 1정 100mg·비타민B군 8종 — Doctor's Best 마그네슘 240정과 Thorne Basic B 60캡슐 복용량·주의사항",
+   "publishedAt": "2026-12-20T14:00:00Z",
+   "origCat": "shop",
+   "lengthNoSpace": 2141,
+   "thin": false,
+   "thinGroup": null,
+   "indexStatus": "index",
+   "inKoArticleSitemap": true,
+   "priority": "P2",
+   "priorityLabel": "공식 판매처·기관 확인 필요",
+   "reasonCode": "SHOP_SELLER_CHECK",
+   "reason": "제휴 상품 글 — iHerb 공식 상품 페이지·제조사·브랜드 공식 페이지에서 모델·가격·구성 일치 확인 필요",
+   "candidateSources": [
+    {
+     "organization": "iHerb 공식 상품 페이지",
+     "sourceType": "공식 판매처 페이지",
+     "titleHint": "iHerb 제품 페이지(🌙 아이허브에서 Doctor's Best 마그네슘 글리시네이트 보기) — 브랜드·함량·캡슐 수 일치 확인 (2026-12-31 kr.iherb.com 봇 차단 403)",
+     "url": null,
+     "verified": false
+    },
+    {
+     "organization": "제조사·브랜드 공식 페이지",
+     "sourceType": "브랜드 공식 페이지",
+     "titleHint": "제조사(브랜드) 공식 성분·함량 안내 확인",
+     "url": null,
+     "verified": false
+    }
+   ],
+   "nextAction": "공식 판매처·제조사 페이지에서 모델명·용량·인증번호·가격 기준일이 일치하는지 확인한 뒤 sources[]에 추가. 공식 페이지를 확보하지 못하면 출처를 넣지 말고 \"판매처 표시 기준\" 문구만 유지."
+  },
+  {
+   "ref": 69,
+   "id": "dpick-adpick-20261220-05-ssg-shinsegae-premium-food-gift",
+   "kind": "shop",
+   "badge": "쇼핑추천",
+   "title": "연말·명절 프리미엄 식품부터 새벽배송까지 — SSG닷컴 신세계 식탁 잘 쓰는 법",
+   "publishedAt": "2026-12-20T14:05:00Z",
+   "origCat": "shop",
+   "lengthNoSpace": 1479,
+   "thin": false,
+   "thinGroup": null,
+   "indexStatus": "index",
+   "inKoArticleSitemap": true,
+   "priority": "P2",
+   "priorityLabel": "공식 판매처·기관 확인 필요",
+   "reasonCode": "SHOP_SELLER_CHECK",
+   "reason": "제휴 상품 글 — SSG 공식몰·제조사 공식 제품 페이지에서 모델·가격·구성 일치 확인 필요",
+   "candidateSources": [
+    {
+     "organization": "SSG 공식몰",
+     "sourceType": "공식 판매처 페이지",
+     "titleHint": "SSG 공식몰의 해당 상품·기획전 페이지 — 모델·가격·구성 확인",
+     "url": null,
+     "verified": false
+    },
+    {
+     "organization": "제조사 공식 제품 페이지",
+     "sourceType": "제조사 공식 페이지",
+     "titleHint": "해당 상품 모델명의 제조사 공식 사양·인증 페이지 확인",
+     "url": null,
+     "verified": false
+    }
+   ],
+   "nextAction": "공식 판매처·제조사 페이지에서 모델명·용량·인증번호·가격 기준일이 일치하는지 확인한 뒤 sources[]에 추가. 공식 페이지를 확보하지 못하면 출처를 넣지 말고 \"판매처 표시 기준\" 문구만 유지."
+  },
+  {
+   "ref": 70,
+   "id": "dpick-ali-batch2-20261220-04-homefish-usb-mug-warmer-coaster",
+   "kind": "shop",
+   "badge": "쇼핑추천",
+   "title": "책상 위 커피가 식지 않게 — HOMEFISH 3단 55℃ USB 온열 코스터, 3천 원대",
+   "publishedAt": "2026-12-20T14:05:00Z",
+   "origCat": "shop",
+   "lengthNoSpace": 1036,
+   "thin": false,
+   "thinGroup": null,
+   "indexStatus": "index",
+   "inKoArticleSitemap": true,
+   "priority": "P2",
+   "priorityLabel": "공식 판매처·기관 확인 필요",
+   "reasonCode": "SHOP_SELLER_CHECK",
+   "reason": "제휴 상품 글 — 알리익스프레스 공식 상품 페이지 / 제조사 공식 페이지에서 모델·가격·구성 일치 확인 필요",
+   "candidateSources": [
+    {
+     "organization": "알리익스프레스 공식 상품 페이지 / 제조사 공식 페이지",
+     "sourceType": "공식 판매처·제조사 페이지",
+     "titleHint": "판매 페이지(알리익스프레스에서 HOMEFISH USB 온열 코스터 보기) 또는 브랜드 공식 사양 페이지 — 모델명·인증 일치 확인",
+     "url": null,
+     "verified": false
+    }
+   ],
+   "nextAction": "공식 판매처·제조사 페이지에서 모델명·용량·인증번호·가격 기준일이 일치하는지 확인한 뒤 sources[]에 추가. 공식 페이지를 확보하지 못하면 출처를 넣지 말고 \"판매처 표시 기준\" 문구만 유지."
+  },
+  {
+   "ref": 71,
+   "id": "dpick-ali-batch2-20261220-05-moslighting-9900-camping-lantern",
+   "kind": "shop",
+   "badge": "쇼핑추천",
+   "title": "캠핑·차박의 작은 해 — MOSLIGHTING 9900mAh 충전식 캠핑 랜턴, 1만 3천 원대",
+   "publishedAt": "2026-12-20T14:10:00Z",
+   "origCat": "shop",
+   "lengthNoSpace": 1025,
+   "thin": false,
+   "thinGroup": null,
+   "indexStatus": "index",
+   "inKoArticleSitemap": true,
+   "priority": "P2",
+   "priorityLabel": "공식 판매처·기관 확인 필요",
+   "reasonCode": "SHOP_SELLER_CHECK",
+   "reason": "제휴 상품 글 — 알리익스프레스 공식 상품 페이지 / 제조사 공식 페이지에서 모델·가격·구성 일치 확인 필요",
+   "candidateSources": [
+    {
+     "organization": "알리익스프레스 공식 상품 페이지 / 제조사 공식 페이지",
+     "sourceType": "공식 판매처·제조사 페이지",
+     "titleHint": "판매 페이지(알리익스프레스에서 MOSLIGHTING 9900mAh 캠핑 랜턴 보기) 또는 브랜드 공식 사양 페이지 — 모델명·인증 일치 확인",
+     "url": null,
+     "verified": false
+    }
+   ],
+   "nextAction": "공식 판매처·제조사 페이지에서 모델명·용량·인증번호·가격 기준일이 일치하는지 확인한 뒤 sources[]에 추가. 공식 페이지를 확보하지 못하면 출처를 넣지 말고 \"판매처 표시 기준\" 문구만 유지."
+  },
+  {
+   "ref": 72,
+   "id": "dpick-coupang-winter-20261221-01-alorikorea-wm503-handwarmer",
+   "kind": "shop",
+   "badge": "쇼핑추천",
+   "title": "한겨울 외출 필수템, 2만 원대 — 알로코리아 알밤 충전식 손난로 보조배터리 WM503",
+   "publishedAt": "2026-12-21T02:00:00Z",
+   "origCat": "shop",
+   "lengthNoSpace": 1093,
+   "thin": false,
+   "thinGroup": null,
+   "indexStatus": "index",
+   "inKoArticleSitemap": true,
+   "priority": "P2",
+   "priorityLabel": "공식 판매처·기관 확인 필요",
+   "reasonCode": "SHOP_SELLER_CHECK",
+   "reason": "제휴 상품 글 — 쿠팡 상품 페이지·제조사 공식 제품 페이지에서 모델·가격·구성 일치 확인 필요",
+   "candidateSources": [
+    {
+     "organization": "쿠팡 상품 페이지",
+     "sourceType": "공식 판매처 페이지",
+     "titleHint": "쿠팡 판매 페이지(쿠팡에서 알로코리아 알밤 손난로 보조배터리 WM503 보기) — 모델·옵션·인증번호·가격 기준 확인",
+     "url": null,
+     "verified": false
+    },
+    {
+     "organization": "제조사 공식 제품 페이지",
+     "sourceType": "제조사 공식 페이지",
+     "titleHint": "해당 상품 모델명의 제조사 공식 사양·인증 페이지 확인",
+     "url": null,
+     "verified": false
+    }
+   ],
+   "nextAction": "공식 판매처·제조사 페이지에서 모델명·용량·인증번호·가격 기준일이 일치하는지 확인한 뒤 sources[]에 추가. 공식 페이지를 확보하지 못하면 출처를 넣지 말고 \"판매처 표시 기준\" 문구만 유지."
+  },
+  {
+   "ref": 73,
+   "id": "dpick-adpick-batch2-20261221-01-himart-winter-heating-appliances",
+   "kind": "shop",
+   "badge": "쇼핑추천",
+   "title": "겨울 난방비 아끼는 가전 3종 — 하이마트에서 난방가전·가습기·건조기 고르는 기준",
+   "publishedAt": "2026-12-21T02:15:00Z",
+   "origCat": "shop",
+   "lengthNoSpace": 1975,
+   "thin": false,
+   "thinGroup": null,
+   "indexStatus": "index",
+   "inKoArticleSitemap": true,
+   "priority": "P2",
+   "priorityLabel": "공식 판매처·기관 확인 필요",
+   "reasonCode": "SHOP_SELLER_CHECK",
+   "reason": "제휴 상품 글 — 하이마트 공식몰·제조사 공식 제품 페이지에서 모델·가격·구성 일치 확인 필요",
+   "candidateSources": [
+    {
+     "organization": "하이마트 공식몰",
+     "sourceType": "공식 판매처 페이지",
+     "titleHint": "하이마트 공식몰의 해당 상품·기획전 페이지 — 모델·가격·구성 확인",
+     "url": null,
+     "verified": false
+    },
+    {
+     "organization": "제조사 공식 제품 페이지",
+     "sourceType": "제조사 공식 페이지",
+     "titleHint": "해당 상품 모델명의 제조사 공식 사양·인증 페이지 확인",
+     "url": null,
+     "verified": false
+    }
+   ],
+   "nextAction": "공식 판매처·제조사 페이지에서 모델명·용량·인증번호·가격 기준일이 일치하는지 확인한 뒤 sources[]에 추가. 공식 페이지를 확보하지 못하면 출처를 넣지 말고 \"판매처 표시 기준\" 문구만 유지."
+  },
+  {
+   "ref": 74,
+   "id": "dpick-adpick-batch2-20261221-02-emart-homeparty-mealkit-grocery",
+   "kind": "shop",
+   "badge": "쇼핑추천",
+   "title": "연말 홈파티 한 상, 이마트몰 밀키트와 장보기로 준비하는 순서",
+   "publishedAt": "2026-12-21T02:20:00Z",
+   "origCat": "shop",
+   "lengthNoSpace": 1683,
+   "thin": false,
+   "thinGroup": null,
+   "indexStatus": "index",
+   "inKoArticleSitemap": true,
+   "priority": "P2",
+   "priorityLabel": "공식 판매처·기관 확인 필요",
+   "reasonCode": "SHOP_SELLER_CHECK",
+   "reason": "제휴 상품 글 — 이마트몰 공식몰·제조사 공식 제품 페이지에서 모델·가격·구성 일치 확인 필요",
+   "candidateSources": [
+    {
+     "organization": "이마트몰 공식몰",
+     "sourceType": "공식 판매처 페이지",
+     "titleHint": "이마트몰 공식몰의 해당 상품·기획전 페이지 — 모델·가격·구성 확인",
+     "url": null,
+     "verified": false
+    },
+    {
+     "organization": "제조사 공식 제품 페이지",
+     "sourceType": "제조사 공식 페이지",
+     "titleHint": "해당 상품 모델명의 제조사 공식 사양·인증 페이지 확인",
+     "url": null,
+     "verified": false
+    }
+   ],
+   "nextAction": "공식 판매처·제조사 페이지에서 모델명·용량·인증번호·가격 기준일이 일치하는지 확인한 뒤 sources[]에 추가. 공식 페이지를 확보하지 못하면 출처를 넣지 말고 \"판매처 표시 기준\" 문구만 유지."
+  },
+  {
+   "ref": 75,
+   "id": "dpick-coupang-winter-20261221-02-anotherd-peach-fleece-pajama",
+   "kind": "shop",
+   "badge": "쇼핑추천",
+   "title": "보일러 켜기 전 몸을 데우는 잠옷 — 어나더디 피치기모 커플 잠옷 세트, 1만 5천 원대",
+   "publishedAt": "2026-12-21T02:20:00Z",
+   "origCat": "shop",
+   "lengthNoSpace": 982,
+   "thin": true,
+   "thinGroup": "remaining_legacy",
+   "indexStatus": "index",
+   "inKoArticleSitemap": true,
+   "priority": "P2",
+   "priorityLabel": "공식 판매처·기관 확인 필요",
+   "reasonCode": "SHOP_SELLER_CHECK",
+   "reason": "제휴 상품 글 — 쿠팡 상품 페이지·제조사 공식 제품 페이지에서 모델·가격·구성 일치 확인 필요",
+   "candidateSources": [
+    {
+     "organization": "쿠팡 상품 페이지",
+     "sourceType": "공식 판매처 페이지",
+     "titleHint": "쿠팡 판매 페이지(쿠팡에서 어나더디 피치기모 커플 잠옷 세트 보기) — 모델·옵션·인증번호·가격 기준 확인",
+     "url": null,
+     "verified": false
+    },
+    {
+     "organization": "제조사 공식 제품 페이지",
+     "sourceType": "제조사 공식 페이지",
+     "titleHint": "해당 상품 모델명의 제조사 공식 사양·인증 페이지 확인",
+     "url": null,
+     "verified": false
+    }
+   ],
+   "nextAction": "공식 판매처·제조사 페이지에서 모델명·용량·인증번호·가격 기준일이 일치하는지 확인한 뒤 sources[]에 추가. 공식 페이지를 확보하지 못하면 출처를 넣지 말고 \"판매처 표시 기준\" 문구만 유지."
+  },
+  {
+   "ref": 76,
+   "id": "dpick-adpick-batch2-20261221-03-gmarket-desk-setup-digital-life-gadgets",
+   "kind": "shop",
+   "badge": "쇼핑추천",
+   "title": "새해 책상부터 바꾼다 — G마켓에서 데스크셋업·디지털·생활꿀템 고르는 법",
+   "publishedAt": "2026-12-21T02:25:00Z",
+   "origCat": "shop",
+   "lengthNoSpace": 1757,
+   "thin": false,
+   "thinGroup": null,
+   "indexStatus": "index",
+   "inKoArticleSitemap": true,
+   "priority": "P2",
+   "priorityLabel": "공식 판매처·기관 확인 필요",
+   "reasonCode": "SHOP_SELLER_CHECK",
+   "reason": "제휴 상품 글 — G마켓 공식몰·제조사 공식 제품 페이지에서 모델·가격·구성 일치 확인 필요",
+   "candidateSources": [
+    {
+     "organization": "G마켓 공식몰",
+     "sourceType": "공식 판매처 페이지",
+     "titleHint": "G마켓 공식몰의 해당 상품·기획전 페이지 — 모델·가격·구성 확인",
+     "url": null,
+     "verified": false
+    },
+    {
+     "organization": "제조사 공식 제품 페이지",
+     "sourceType": "제조사 공식 페이지",
+     "titleHint": "해당 상품 모델명의 제조사 공식 사양·인증 페이지 확인",
+     "url": null,
+     "verified": false
+    }
+   ],
+   "nextAction": "공식 판매처·제조사 페이지에서 모델명·용량·인증번호·가격 기준일이 일치하는지 확인한 뒤 sources[]에 추가. 공식 페이지를 확보하지 못하면 출처를 넣지 말고 \"판매처 표시 기준\" 문구만 유지."
+  },
+  {
+   "ref": 77,
+   "id": "dpick-adpick-batch2-20261221-04-lotteon-winter-skincare-gift-sets",
+   "kind": "shop",
+   "badge": "쇼핑추천",
+   "title": "건조한 겨울 피부, 롯데온 보습·스킨케어와 연말 선물세트로 챙기는 법",
+   "publishedAt": "2026-12-21T02:30:00Z",
+   "origCat": "shop",
+   "lengthNoSpace": 2022,
+   "thin": false,
+   "thinGroup": null,
+   "indexStatus": "index",
+   "inKoArticleSitemap": true,
+   "priority": "P2",
+   "priorityLabel": "공식 판매처·기관 확인 필요",
+   "reasonCode": "SHOP_SELLER_CHECK",
+   "reason": "제휴 상품 글 — 롯데온 공식몰·제조사 공식 제품 페이지에서 모델·가격·구성 일치 확인 필요",
+   "candidateSources": [
+    {
+     "organization": "롯데온 공식몰",
+     "sourceType": "공식 판매처 페이지",
+     "titleHint": "롯데온 공식몰의 해당 상품·기획전 페이지 — 모델·가격·구성 확인",
+     "url": null,
+     "verified": false
+    },
+    {
+     "organization": "제조사 공식 제품 페이지",
+     "sourceType": "제조사 공식 페이지",
+     "titleHint": "해당 상품 모델명의 제조사 공식 사양·인증 페이지 확인",
+     "url": null,
+     "verified": false
+    }
+   ],
+   "nextAction": "공식 판매처·제조사 페이지에서 모델명·용량·인증번호·가격 기준일이 일치하는지 확인한 뒤 sources[]에 추가. 공식 페이지를 확보하지 못하면 출처를 넣지 말고 \"판매처 표시 기준\" 문구만 유지."
+  },
+  {
+   "ref": 78,
+   "id": "dpick-adpick-batch2-20261221-05-yes24-2027-diary-selfhelp-finance-books",
+   "kind": "shop",
+   "badge": "쇼핑추천",
+   "title": "2027년을 설계하는 책 — 예스24에서 새해 다이어리·자기계발·재테크 도서 고르기",
+   "publishedAt": "2026-12-21T02:35:00Z",
+   "origCat": "shop",
+   "lengthNoSpace": 1944,
+   "thin": false,
+   "thinGroup": null,
+   "indexStatus": "index",
+   "inKoArticleSitemap": true,
+   "priority": "P2",
+   "priorityLabel": "공식 판매처·기관 확인 필요",
+   "reasonCode": "SHOP_SELLER_CHECK",
+   "reason": "제휴 상품 글 — 예스24 공식몰·제조사 공식 제품 페이지에서 모델·가격·구성 일치 확인 필요",
+   "candidateSources": [
+    {
+     "organization": "예스24 공식몰",
+     "sourceType": "공식 판매처 페이지",
+     "titleHint": "예스24 공식몰의 해당 상품·기획전 페이지 — 모델·가격·구성 확인",
+     "url": null,
+     "verified": false
+    },
+    {
+     "organization": "제조사 공식 제품 페이지",
+     "sourceType": "제조사 공식 페이지",
+     "titleHint": "해당 상품 모델명의 제조사 공식 사양·인증 페이지 확인",
+     "url": null,
+     "verified": false
+    }
+   ],
+   "nextAction": "공식 판매처·제조사 페이지에서 모델명·용량·인증번호·가격 기준일이 일치하는지 확인한 뒤 sources[]에 추가. 공식 페이지를 확보하지 못하면 출처를 넣지 말고 \"판매처 표시 기준\" 문구만 유지."
+  },
+  {
+   "ref": 79,
+   "id": "dpick-coupang-winter-20261221-03-ufa-ekw915ws-waffle-maker",
+   "kind": "shop",
+   "badge": "쇼핑추천",
+   "title": "크리스마스 홈파티는 2만 원대 와플메이커부터 — 유파 EKW-915WS",
+   "publishedAt": "2026-12-21T02:40:00Z",
+   "origCat": "shop",
+   "lengthNoSpace": 1129,
+   "thin": false,
+   "thinGroup": null,
+   "indexStatus": "index",
+   "inKoArticleSitemap": true,
+   "priority": "P2",
+   "priorityLabel": "공식 판매처·기관 확인 필요",
+   "reasonCode": "SHOP_SELLER_CHECK",
+   "reason": "제휴 상품 글 — 쿠팡 상품 페이지·제조사 공식 제품 페이지에서 모델·가격·구성 일치 확인 필요",
+   "candidateSources": [
+    {
+     "organization": "쿠팡 상품 페이지",
+     "sourceType": "공식 판매처 페이지",
+     "titleHint": "쿠팡 판매 페이지(쿠팡에서 유파 와플메이커 EKW-915WS 보기) — 모델·옵션·인증번호·가격 기준 확인",
+     "url": null,
+     "verified": false
+    },
+    {
+     "organization": "제조사 공식 제품 페이지",
+     "sourceType": "제조사 공식 페이지",
+     "titleHint": "해당 상품 모델명의 제조사 공식 사양·인증 페이지 확인",
+     "url": null,
+     "verified": false
+    }
+   ],
+   "nextAction": "공식 판매처·제조사 페이지에서 모델명·용량·인증번호·가격 기준일이 일치하는지 확인한 뒤 sources[]에 추가. 공식 페이지를 확보하지 못하면 출처를 넣지 말고 \"판매처 표시 기준\" 문구만 유지."
+  },
+  {
+   "ref": 80,
+   "id": "dpick-coupang-winter-20261221-04-philips-hd9318-cordless-kettle",
+   "kind": "shop",
+   "badge": "쇼핑추천",
+   "title": "겨울 녹차·미숫가루엔 1.7L 무선 주전자 — 필립스 HD9318/00, 2만 3천 원대",
+   "publishedAt": "2026-12-21T03:00:00Z",
+   "origCat": "shop",
+   "lengthNoSpace": 1078,
+   "thin": false,
+   "thinGroup": null,
+   "indexStatus": "index",
+   "inKoArticleSitemap": true,
+   "priority": "P1",
+   "priorityLabel": "즉시 보강 가능",
+   "reasonCode": "SHOP_MANUFACTURER_VERIFIED",
+   "reason": "제조사 공식 제품 페이지 HTTP 200 확인(필립스 공식 제품 페이지 HD9318/00) — 모델명 일치하는 공식 출처를 바로 부착할 수 있음",
+   "candidateSources": [
+    {
+     "organization": "필립스 공식 제품 페이지 HD9318/00",
+     "sourceType": "공식 1차 페이지(HTTP 200 확인)",
+     "titleHint": "시리즈 3000 플라스틱 주전자 HD9318/00 | 필립스",
+     "url": "https://www.philips.co.kr/c-p/HD9318_00/series-3000-plastic-kettle",
+     "verified": true,
+     "http": 200,
+     "checkedAtKst": "2026-12-31 05:35~05:45 KST"
+    }
+   ],
+   "nextAction": "확인된 제조사 공식 제품 페이지를 sources[]에 추가(organization·title·url·usedFor=모델 사양·인증·가격 참고, checkedAtKst 기록). 제휴 고지·쿠팡 파트너스 링크는 그대로 두고 가격은 \"판매처에서 가격 확인\" 표현 유지.",
+   "representativeVerified": true
+  },
+  {
+   "ref": 81,
+   "id": "dpick-coupang-winter-20261221-05-relaxspa-j230-neck-massager",
+   "kind": "shop",
+   "badge": "쇼핑추천",
+   "title": "어깨 뭉친 겨울 밤엔 무선 온열 안마 — 릴렉스파 3D텐션 목어깨 마사지기 J230, 3만 8천 원대",
+   "publishedAt": "2026-12-21T03:20:00Z",
+   "origCat": "shop",
+   "lengthNoSpace": 1088,
+   "thin": false,
+   "thinGroup": null,
+   "indexStatus": "index",
+   "inKoArticleSitemap": true,
+   "priority": "P2",
+   "priorityLabel": "공식 판매처·기관 확인 필요",
+   "reasonCode": "SHOP_SELLER_CHECK",
+   "reason": "제휴 상품 글 — 쿠팡 상품 페이지·제조사 공식 제품 페이지에서 모델·가격·구성 일치 확인 필요",
+   "candidateSources": [
+    {
+     "organization": "쿠팡 상품 페이지",
+     "sourceType": "공식 판매처 페이지",
+     "titleHint": "쿠팡 판매 페이지(쿠팡에서 릴렉스파 3D텐션 목어깨 마사지기 J230 보기) — 모델·옵션·인증번호·가격 기준 확인",
+     "url": null,
+     "verified": false
+    },
+    {
+     "organization": "제조사 공식 제품 페이지",
+     "sourceType": "제조사 공식 페이지",
+     "titleHint": "해당 상품 모델명의 제조사 공식 사양·인증 페이지 확인",
+     "url": null,
+     "verified": false
+    }
+   ],
+   "nextAction": "공식 판매처·제조사 페이지에서 모델명·용량·인증번호·가격 기준일이 일치하는지 확인한 뒤 sources[]에 추가. 공식 페이지를 확보하지 못하면 출처를 넣지 말고 \"판매처 표시 기준\" 문구만 유지."
+  },
+  {
+   "ref": 82,
+   "id": "dpick-coupang-winter-20261221-06-hululu-heated-car-seat",
+   "kind": "shop",
+   "badge": "쇼핑추천",
+   "title": "출근길 차가운 시트엔 12V 온열시트 — HULULU 등받이 일체형, 2만 5천 원대",
+   "publishedAt": "2026-12-21T03:40:00Z",
+   "origCat": "shop",
+   "lengthNoSpace": 1012,
+   "thin": false,
+   "thinGroup": null,
+   "indexStatus": "index",
+   "inKoArticleSitemap": true,
+   "priority": "P2",
+   "priorityLabel": "공식 판매처·기관 확인 필요",
+   "reasonCode": "SHOP_SELLER_CHECK",
+   "reason": "제휴 상품 글 — 쿠팡 상품 페이지·제조사 공식 제품 페이지에서 모델·가격·구성 일치 확인 필요",
+   "candidateSources": [
+    {
+     "organization": "쿠팡 상품 페이지",
+     "sourceType": "공식 판매처 페이지",
+     "titleHint": "쿠팡 판매 페이지(쿠팡에서 HULULU 등받이 일체형 차량용 온열시트 보기) — 모델·옵션·인증번호·가격 기준 확인",
+     "url": null,
+     "verified": false
+    },
+    {
+     "organization": "제조사 공식 제품 페이지",
+     "sourceType": "제조사 공식 페이지",
+     "titleHint": "해당 상품 모델명의 제조사 공식 사양·인증 페이지 확인",
+     "url": null,
+     "verified": false
+    }
+   ],
+   "nextAction": "공식 판매처·제조사 페이지에서 모델명·용량·인증번호·가격 기준일이 일치하는지 확인한 뒤 sources[]에 추가. 공식 페이지를 확보하지 못하면 출처를 넣지 말고 \"판매처 표시 기준\" 문구만 유지."
+  },
+  {
+   "ref": 83,
+   "id": "dpick-coupang-winter-20261221-07-shinil-sehw800s-quartz-heater",
+   "kind": "shop",
+   "badge": "쇼핑추천",
+   "title": "사무실 책상 옆 보조난방, 800W 석영관히터 — 신일 SEH-W800S, 1만 9천 원대",
+   "publishedAt": "2026-12-21T04:00:00Z",
+   "origCat": "shop",
+   "lengthNoSpace": 1116,
+   "thin": false,
+   "thinGroup": null,
+   "indexStatus": "index",
+   "inKoArticleSitemap": true,
+   "priority": "P1",
+   "priorityLabel": "즉시 보강 가능",
+   "reasonCode": "SHOP_MANUFACTURER_VERIFIED",
+   "reason": "제조사 공식 제품 페이지 HTTP 200 확인(신일전자 공식 제품 페이지(자매모델 SEH-W800S 표기)) — 모델명 일치하는 공식 출처를 바로 부착할 수 있음",
+   "candidateSources": [
+    {
+     "organization": "신일전자 공식 제품 페이지(자매모델 SEH-W800S 표기)",
+     "sourceType": "공식 1차 페이지(HTTP 200 확인)",
+     "titleHint": "석영관 히터 SEH-G800 | 겨울가전 | 신일전자",
+     "url": "https://www.shinil.co.kr/product/157",
+     "verified": true,
+     "http": 200,
+     "checkedAtKst": "2026-12-31 05:35~05:45 KST",
+     "note": "신일 공식몰 SEH-G800 페이지의 자매모델 목록에 SEH-W800S 표기(단독 모델 페이지 없음) — usedFor에 자매모델 페이지임을 명시"
+    }
+   ],
+   "nextAction": "확인된 제조사 공식 제품 페이지를 sources[]에 추가(organization·title·url·usedFor=모델 사양·인증·가격 참고, checkedAtKst 기록). 제휴 고지·쿠팡 파트너스 링크는 그대로 두고 가격은 \"판매처에서 가격 확인\" 표현 유지.",
+   "representativeVerified": true
+  },
+  {
+   "ref": 84,
+   "id": "dpick-coupang-winter-20261221-08-analog-tv-christmas-ornament-lamp",
+   "kind": "shop",
+   "badge": "쇼핑추천",
+   "title": "크리스마스 분위기 한 번에 — 아날로그 TV 오르골 무드등 1978-2B, 2만 9천 원대",
+   "publishedAt": "2026-12-21T04:20:00Z",
+   "origCat": "shop",
+   "lengthNoSpace": 1126,
+   "thin": false,
+   "thinGroup": null,
+   "indexStatus": "index",
+   "inKoArticleSitemap": true,
+   "priority": "P2",
+   "priorityLabel": "공식 판매처·기관 확인 필요",
+   "reasonCode": "SHOP_SELLER_CHECK",
+   "reason": "제휴 상품 글 — 쿠팡 상품 페이지·제조사 공식 제품 페이지에서 모델·가격·구성 일치 확인 필요",
+   "candidateSources": [
+    {
+     "organization": "쿠팡 상품 페이지",
+     "sourceType": "공식 판매처 페이지",
+     "titleHint": "쿠팡 판매 페이지(쿠팡에서 아날로그 TV 크리스마스 오르골 무드등 보기) — 모델·옵션·인증번호·가격 기준 확인",
+     "url": null,
+     "verified": false
+    },
+    {
+     "organization": "제조사 공식 제품 페이지",
+     "sourceType": "제조사 공식 페이지",
+     "titleHint": "해당 상품 모델명의 제조사 공식 사양·인증 페이지 확인",
+     "url": null,
+     "verified": false
+    }
+   ],
+   "nextAction": "공식 판매처·제조사 페이지에서 모델명·용량·인증번호·가격 기준일이 일치하는지 확인한 뒤 sources[]에 추가. 공식 페이지를 확보하지 못하면 출처를 넣지 말고 \"판매처 표시 기준\" 문구만 유지."
+  },
+  {
+   "ref": 85,
+   "id": "dpick-travel-20261220-05-singapore-uss-night-safari",
+   "kind": "travel",
+   "badge": "여행",
+   "title": "싱가포르 3박 4일, 유니버설 스튜디오의 낮과 야간 사파리의 밤",
+   "publishedAt": "2026-12-20T06:20:00Z",
+   "origCat": "travel",
+   "lengthNoSpace": 903,
+   "thin": true,
+   "thinGroup": "other_1220_legacy",
+   "indexStatus": "index",
+   "inKoArticleSitemap": true,
+   "priority": "P2",
+   "priorityLabel": "공식 판매처·기관 확인 필요",
+   "reasonCode": "TRAVEL_OFFICIAL_CHECK",
+   "reason": "여행·숙소·투어 정보 — 각 명소·시설 공식 페이지·해당 국가·지역 관광청에서 요금·일정·운영 정보 확인 필요",
+   "candidateSources": [
+    {
+     "organization": "각 명소·시설 공식 페이지",
+     "sourceType": "공식 시설·관광 페이지",
+     "titleHint": "도쿄디즈니리조트·오사카주유패스·짜오프라야프린세스·타이베이101·USS·삿포로눈축제 등 공식 페이지",
+     "url": null,
+     "verified": false
+    },
+    {
+     "organization": "해당 국가·지역 관광청",
+     "sourceType": "공공 관광 안내",
+     "titleHint": "환율·운영시간·입장권 공식 안내 확인",
+     "url": null,
+     "verified": false
+    }
+   ],
+   "nextAction": "공식 관광기관·시설·예약 판매처 페이지에서 요금·운영시간·일정을 대조해 sources[]에 추가. 제휴 링크는 출처가 아니므로 별도 공식 URL만 sources[]에 넣는다."
+  },
+  {
+   "ref": 86,
+   "id": "dpick-travel-20261220-04-taipei-101-maokong",
+   "kind": "travel",
+   "badge": "여행",
+   "title": "타이베이 주말, 101 전망대와 마오콩 곤돌라로 도시와 산을 함께",
+   "publishedAt": "2026-12-20T06:30:00Z",
+   "origCat": "travel",
+   "lengthNoSpace": 927,
+   "thin": true,
+   "thinGroup": "other_1220_legacy",
+   "indexStatus": "index",
+   "inKoArticleSitemap": true,
+   "priority": "P2",
+   "priorityLabel": "공식 판매처·기관 확인 필요",
+   "reasonCode": "TRAVEL_OFFICIAL_CHECK",
+   "reason": "여행·숙소·투어 정보 — 각 명소·시설 공식 페이지·해당 국가·지역 관광청에서 요금·일정·운영 정보 확인 필요",
+   "candidateSources": [
+    {
+     "organization": "각 명소·시설 공식 페이지",
+     "sourceType": "공식 시설·관광 페이지",
+     "titleHint": "도쿄디즈니리조트·오사카주유패스·짜오프라야프린세스·타이베이101·USS·삿포로눈축제 등 공식 페이지",
+     "url": null,
+     "verified": false
+    },
+    {
+     "organization": "해당 국가·지역 관광청",
+     "sourceType": "공공 관광 안내",
+     "titleHint": "환율·운영시간·입장권 공식 안내 확인",
+     "url": null,
+     "verified": false
+    }
+   ],
+   "nextAction": "공식 관광기관·시설·예약 판매처 페이지에서 요금·운영시간·일정을 대조해 sources[]에 추가. 제휴 링크는 출처가 아니므로 별도 공식 URL만 sources[]에 넣는다."
+  },
+  {
+   "ref": 87,
+   "id": "dpick-travel-20261220-03-bangkok-chaophraya-cruise",
+   "kind": "travel",
+   "badge": "여행",
+   "title": "방콕 첫 여행, 왕궁의 낮과 짜오프라야 디너 크루즈의 밤",
+   "publishedAt": "2026-12-20T06:40:00Z",
+   "origCat": "travel",
+   "lengthNoSpace": 931,
+   "thin": true,
+   "thinGroup": "other_1220_legacy",
+   "indexStatus": "index",
+   "inKoArticleSitemap": true,
+   "priority": "P2",
+   "priorityLabel": "공식 판매처·기관 확인 필요",
+   "reasonCode": "TRAVEL_OFFICIAL_CHECK",
+   "reason": "여행·숙소·투어 정보 — 각 명소·시설 공식 페이지·해당 국가·지역 관광청에서 요금·일정·운영 정보 확인 필요",
+   "candidateSources": [
+    {
+     "organization": "각 명소·시설 공식 페이지",
+     "sourceType": "공식 시설·관광 페이지",
+     "titleHint": "도쿄디즈니리조트·오사카주유패스·짜오프라야프린세스·타이베이101·USS·삿포로눈축제 등 공식 페이지",
+     "url": null,
+     "verified": false
+    },
+    {
+     "organization": "해당 국가·지역 관광청",
+     "sourceType": "공공 관광 안내",
+     "titleHint": "환율·운영시간·입장권 공식 안내 확인",
+     "url": null,
+     "verified": false
+    }
+   ],
+   "nextAction": "공식 관광기관·시설·예약 판매처 페이지에서 요금·운영시간·일정을 대조해 sources[]에 추가. 제휴 링크는 출처가 아니므로 별도 공식 URL만 sources[]에 넣는다."
+  },
+  {
+   "ref": 88,
+   "id": "dpick-travel-20261220-02-osaka-amazing-pass",
+   "kind": "travel",
+   "badge": "여행",
+   "title": "오사카 주유패스 하나로 성과 전망대까지, 하루 동선 설계",
+   "publishedAt": "2026-12-20T06:50:00Z",
+   "origCat": "travel",
+   "lengthNoSpace": 978,
+   "thin": true,
+   "thinGroup": "other_1220_legacy",
+   "indexStatus": "index",
+   "inKoArticleSitemap": true,
+   "priority": "P2",
+   "priorityLabel": "공식 판매처·기관 확인 필요",
+   "reasonCode": "TRAVEL_OFFICIAL_CHECK",
+   "reason": "여행·숙소·투어 정보 — 각 명소·시설 공식 페이지·해당 국가·지역 관광청에서 요금·일정·운영 정보 확인 필요",
+   "candidateSources": [
+    {
+     "organization": "각 명소·시설 공식 페이지",
+     "sourceType": "공식 시설·관광 페이지",
+     "titleHint": "도쿄디즈니리조트·오사카주유패스·짜오프라야프린세스·타이베이101·USS·삿포로눈축제 등 공식 페이지",
+     "url": null,
+     "verified": false
+    },
+    {
+     "organization": "해당 국가·지역 관광청",
+     "sourceType": "공공 관광 안내",
+     "titleHint": "환율·운영시간·입장권 공식 안내 확인",
+     "url": null,
+     "verified": false
+    }
+   ],
+   "nextAction": "공식 관광기관·시설·예약 판매처 페이지에서 요금·운영시간·일정을 대조해 sources[]에 추가. 제휴 링크는 출처가 아니므로 별도 공식 URL만 sources[]에 넣는다."
+  },
+  {
+   "ref": 89,
+   "id": "dpick-travel-20261220-01-tokyo-disney-winter",
+   "kind": "travel",
+   "badge": "여행",
+   "title": "도쿄 겨울 여행의 하이라이트, 디즈니 리조트 하루를 알차게 쓰는 법",
+   "publishedAt": "2026-12-20T07:00:00Z",
+   "origCat": "travel",
+   "lengthNoSpace": 941,
+   "thin": true,
+   "thinGroup": "other_1220_legacy",
+   "indexStatus": "index",
+   "inKoArticleSitemap": true,
+   "priority": "P2",
+   "priorityLabel": "공식 판매처·기관 확인 필요",
+   "reasonCode": "TRAVEL_OFFICIAL_CHECK",
+   "reason": "여행·숙소·투어 정보 — 각 명소·시설 공식 페이지·해당 국가·지역 관광청에서 요금·일정·운영 정보 확인 필요",
+   "candidateSources": [
+    {
+     "organization": "각 명소·시설 공식 페이지",
+     "sourceType": "공식 시설·관광 페이지",
+     "titleHint": "도쿄디즈니리조트·오사카주유패스·짜오프라야프린세스·타이베이101·USS·삿포로눈축제 등 공식 페이지",
+     "url": null,
+     "verified": false
+    },
+    {
+     "organization": "해당 국가·지역 관광청",
+     "sourceType": "공공 관광 안내",
+     "titleHint": "환율·운영시간·입장권 공식 안내 확인",
+     "url": null,
+     "verified": false
+    }
+   ],
+   "nextAction": "공식 관광기관·시설·예약 판매처 페이지에서 요금·운영시간·일정을 대조해 sources[]에 추가. 제휴 링크는 출처가 아니므로 별도 공식 URL만 sources[]에 넣는다."
+  },
+  {
+   "ref": 90,
+   "id": "dpick-travel-batch2-20261220-01-seoul-winter-hotel-arex-esim",
+   "kind": "travel",
+   "badge": "여행",
+   "title": "서울 겨울 호캉스 1박 2일, 명동·홍대 야경과 공항철도 AREX로 이어지는 코스",
+   "publishedAt": "2026-12-20T13:00:00Z",
+   "origCat": "travel",
+   "lengthNoSpace": 1532,
+   "thin": false,
+   "thinGroup": null,
+   "indexStatus": "index",
+   "inKoArticleSitemap": true,
+   "priority": "P2",
+   "priorityLabel": "공식 판매처·기관 확인 필요",
+   "reasonCode": "TRAVEL_OFFICIAL_CHECK",
+   "reason": "여행·숙소·투어 정보 — 각 명소·시설 공식 페이지·해당 국가·지역 관광청에서 요금·일정·운영 정보 확인 필요",
+   "candidateSources": [
+    {
+     "organization": "각 명소·시설 공식 페이지",
+     "sourceType": "공식 시설·관광 페이지",
+     "titleHint": "도쿄디즈니리조트·오사카주유패스·짜오프라야프린세스·타이베이101·USS·삿포로눈축제 등 공식 페이지",
+     "url": null,
+     "verified": false
+    },
+    {
+     "organization": "해당 국가·지역 관광청",
+     "sourceType": "공공 관광 안내",
+     "titleHint": "환율·운영시간·입장권 공식 안내 확인",
+     "url": null,
+     "verified": false
+    }
+   ],
+   "nextAction": "공식 관광기관·시설·예약 판매처 페이지에서 요금·운영시간·일정을 대조해 sources[]에 추가. 제휴 링크는 출처가 아니므로 별도 공식 URL만 sources[]에 넣는다."
+  },
+  {
+   "ref": 91,
+   "id": "dpick-travel-batch2-20261220-02-jeju-winter-tangerine-hallasan",
+   "kind": "travel",
+   "badge": "여행",
+   "title": "제주 겨울 2박 3일, 감귤밭 햇살과 한라산 설경을 담는 코스",
+   "publishedAt": "2026-12-20T13:10:00Z",
+   "origCat": "travel",
+   "lengthNoSpace": 1496,
+   "thin": false,
+   "thinGroup": null,
+   "indexStatus": "index",
+   "inKoArticleSitemap": true,
+   "priority": "P2",
+   "priorityLabel": "공식 판매처·기관 확인 필요",
+   "reasonCode": "TRAVEL_OFFICIAL_CHECK",
+   "reason": "여행·숙소·투어 정보 — 각 명소·시설 공식 페이지·해당 국가·지역 관광청에서 요금·일정·운영 정보 확인 필요",
+   "candidateSources": [
+    {
+     "organization": "각 명소·시설 공식 페이지",
+     "sourceType": "공식 시설·관광 페이지",
+     "titleHint": "도쿄디즈니리조트·오사카주유패스·짜오프라야프린세스·타이베이101·USS·삿포로눈축제 등 공식 페이지",
+     "url": null,
+     "verified": false
+    },
+    {
+     "organization": "해당 국가·지역 관광청",
+     "sourceType": "공공 관광 안내",
+     "titleHint": "환율·운영시간·입장권 공식 안내 확인",
+     "url": null,
+     "verified": false
+    }
+   ],
+   "nextAction": "공식 관광기관·시설·예약 판매처 페이지에서 요금·운영시간·일정을 대조해 sources[]에 추가. 제휴 링크는 출처가 아니므로 별도 공식 URL만 sources[]에 넣는다."
+  },
+  {
+   "ref": 92,
+   "id": "dpick-travel-batch2-20261220-03-fukuoka-yufuin-onsen-ryokan",
+   "kind": "travel",
+   "badge": "여행",
+   "title": "후쿠오카·유후인 겨울 온천 2박 3일, 료칸의 밤과 유후인노모리 열차",
+   "publishedAt": "2026-12-20T13:20:00Z",
+   "origCat": "travel",
+   "lengthNoSpace": 1349,
+   "thin": false,
+   "thinGroup": null,
+   "indexStatus": "index",
+   "inKoArticleSitemap": true,
+   "priority": "P2",
+   "priorityLabel": "공식 판매처·기관 확인 필요",
+   "reasonCode": "TRAVEL_OFFICIAL_CHECK",
+   "reason": "여행·숙소·투어 정보 — 각 명소·시설 공식 페이지·해당 국가·지역 관광청에서 요금·일정·운영 정보 확인 필요",
+   "candidateSources": [
+    {
+     "organization": "각 명소·시설 공식 페이지",
+     "sourceType": "공식 시설·관광 페이지",
+     "titleHint": "도쿄디즈니리조트·오사카주유패스·짜오프라야프린세스·타이베이101·USS·삿포로눈축제 등 공식 페이지",
+     "url": null,
+     "verified": false
+    },
+    {
+     "organization": "해당 국가·지역 관광청",
+     "sourceType": "공공 관광 안내",
+     "titleHint": "환율·운영시간·입장권 공식 안내 확인",
+     "url": null,
+     "verified": false
+    }
+   ],
+   "nextAction": "공식 관광기관·시설·예약 판매처 페이지에서 요금·운영시간·일정을 대조해 sources[]에 추가. 제휴 링크는 출처가 아니므로 별도 공식 URL만 sources[]에 넣는다."
+  },
+  {
+   "ref": 93,
+   "id": "dpick-travel-batch2-20261220-04-danang-hoian-resort-banahill",
+   "kind": "travel",
+   "badge": "여행",
+   "title": "다낭·호이안 겨울 휴양 3박 4일, 리조트 인피니티 풀과 바나힐 골든브릿지",
+   "publishedAt": "2026-12-20T13:30:00Z",
+   "origCat": "travel",
+   "lengthNoSpace": 1383,
+   "thin": false,
+   "thinGroup": null,
+   "indexStatus": "index",
+   "inKoArticleSitemap": true,
+   "priority": "P2",
+   "priorityLabel": "공식 판매처·기관 확인 필요",
+   "reasonCode": "TRAVEL_OFFICIAL_CHECK",
+   "reason": "여행·숙소·투어 정보 — 각 명소·시설 공식 페이지·해당 국가·지역 관광청에서 요금·일정·운영 정보 확인 필요",
+   "candidateSources": [
+    {
+     "organization": "각 명소·시설 공식 페이지",
+     "sourceType": "공식 시설·관광 페이지",
+     "titleHint": "도쿄디즈니리조트·오사카주유패스·짜오프라야프린세스·타이베이101·USS·삿포로눈축제 등 공식 페이지",
+     "url": null,
+     "verified": false
+    },
+    {
+     "organization": "해당 국가·지역 관광청",
+     "sourceType": "공공 관광 안내",
+     "titleHint": "환율·운영시간·입장권 공식 안내 확인",
+     "url": null,
+     "verified": false
+    }
+   ],
+   "nextAction": "공식 관광기관·시설·예약 판매처 페이지에서 요금·운영시간·일정을 대조해 sources[]에 추가. 제휴 링크는 출처가 아니므로 별도 공식 URL만 sources[]에 넣는다."
+  },
+  {
+   "ref": 94,
+   "id": "dpick-travel-batch2-20261220-05-sapporo-snow-festival-biei-tour",
+   "kind": "travel",
+   "badge": "여행",
+   "title": "삿포로 눈축제 2027과 비에이 일일투어, 홋카이도 겨울 3박 4일",
+   "publishedAt": "2026-12-20T13:40:00Z",
+   "origCat": "travel",
+   "lengthNoSpace": 1531,
+   "thin": false,
+   "thinGroup": null,
+   "indexStatus": "index",
+   "inKoArticleSitemap": true,
+   "priority": "P2",
+   "priorityLabel": "공식 판매처·기관 확인 필요",
+   "reasonCode": "TRAVEL_OFFICIAL_CHECK",
+   "reason": "여행·숙소·투어 정보 — 각 명소·시설 공식 페이지·해당 국가·지역 관광청에서 요금·일정·운영 정보 확인 필요",
+   "candidateSources": [
+    {
+     "organization": "각 명소·시설 공식 페이지",
+     "sourceType": "공식 시설·관광 페이지",
+     "titleHint": "도쿄디즈니리조트·오사카주유패스·짜오프라야프린세스·타이베이101·USS·삿포로눈축제 등 공식 페이지",
+     "url": null,
+     "verified": false
+    },
+    {
+     "organization": "해당 국가·지역 관광청",
+     "sourceType": "공공 관광 안내",
+     "titleHint": "환율·운영시간·입장권 공식 안내 확인",
+     "url": null,
+     "verified": false
+    }
+   ],
+   "nextAction": "공식 관광기관·시설·예약 판매처 페이지에서 요금·운영시간·일정을 대조해 sources[]에 추가. 제휴 링크는 출처가 아니므로 별도 공식 URL만 sources[]에 넣는다."
+  },
+  {
+   "ref": 95,
+   "id": "dpick-adpick-20261220-01-tripcom-winter-flight-hotel",
+   "kind": "travel",
+   "badge": "여행",
+   "title": "겨울 항공권·호텔, 따로 찾다 비싸질까 봐 — 트립닷컴에서 한 번에 비교하는 법",
+   "publishedAt": "2026-12-20T13:45:00Z",
+   "origCat": "travel",
+   "lengthNoSpace": 1373,
+   "thin": false,
+   "thinGroup": null,
+   "indexStatus": "index",
+   "inKoArticleSitemap": true,
+   "priority": "P2",
+   "priorityLabel": "공식 판매처·기관 확인 필요",
+   "reasonCode": "TRAVEL_OFFICIAL_CHECK",
+   "reason": "여행·숙소·투어 정보 — 트립닷컴 공식 항공·호텔 페이지에서 요금·일정·운영 정보 확인 필요",
+   "candidateSources": [
+    {
+     "organization": "트립닷컴 공식 항공·호텔 페이지",
+     "sourceType": "공식 판매처 페이지",
+     "titleHint": "트립닷컴 공식 항공권·호텔 검색·예약 페이지 — 가격·포함 내역 확인",
+     "url": null,
+     "verified": false
+    }
+   ],
+   "nextAction": "공식 관광기관·시설·예약 판매처 페이지에서 요금·운영시간·일정을 대조해 sources[]에 추가. 제휴 링크는 출처가 아니므로 별도 공식 URL만 sources[]에 넣는다."
+  },
+  {
+   "ref": 96,
+   "id": "dpick-adpick-20261220-02-kkday-japan-southeast-asia-tickets-tours",
+   "kind": "travel",
+   "badge": "여행",
+   "title": "일본·동남아 입장권·투어는 도착 전에 미리 — KKday로 줄 서는 시간 줄이는 법",
+   "publishedAt": "2026-12-20T13:50:00Z",
+   "origCat": "travel",
+   "lengthNoSpace": 1336,
+   "thin": false,
+   "thinGroup": null,
+   "indexStatus": "index",
+   "inKoArticleSitemap": true,
+   "priority": "P2",
+   "priorityLabel": "공식 판매처·기관 확인 필요",
+   "reasonCode": "TRAVEL_OFFICIAL_CHECK",
+   "reason": "여행·숙소·투어 정보 — KKday 공식 상품 페이지에서 요금·일정·운영 정보 확인 필요",
+   "candidateSources": [
+    {
+     "organization": "KKday 공식 상품 페이지",
+     "sourceType": "공식 판매처 페이지",
+     "titleHint": "KKday 공식 입장권·투어 상품 페이지 — 가격·포함 내역 확인",
+     "url": null,
+     "verified": false
+    }
+   ],
+   "nextAction": "공식 관광기관·시설·예약 판매처 페이지에서 요금·운영시간·일정을 대조해 sources[]에 추가. 제휴 링크는 출처가 아니므로 별도 공식 URL만 sources[]에 넣는다."
+  },
+  {
+   "ref": 97,
+   "id": "dpick-inbound-kr-20261220-01-busan-winter-sea-blueline-gwangalli",
+   "kind": "travel",
+   "badge": "여행",
+   "title": "부산 겨울 바다 1박 2일, 해운대 블루라인파크 스카이캡슐·광안리 야경과 숙소",
+   "publishedAt": "2026-12-20T14:10:00Z",
+   "origCat": "travel",
+   "lengthNoSpace": 1461,
+   "thin": false,
+   "thinGroup": null,
+   "indexStatus": "index",
+   "inKoArticleSitemap": true,
+   "priority": "P2",
+   "priorityLabel": "공식 판매처·기관 확인 필요",
+   "reasonCode": "TRAVEL_OFFICIAL_CHECK",
+   "reason": "여행·숙소·투어 정보 — 한국관광공사 VisitKorea·문화재청 궁능유적본부·각 시설 공식 페이지에서 요금·일정·운영 정보 확인 필요",
+   "candidateSources": [
+    {
+     "organization": "한국관광공사 VisitKorea",
+     "sourceType": "공공 관광 안내",
+     "titleHint": "서울 고궁·남이섬·부산 블루라인·성수 등 공식 관광 정보",
+     "url": null,
+     "verified": false
+    },
+    {
+     "organization": "문화재청 궁능유적본부·각 시설 공식 페이지",
+     "sourceType": "공식 시설 페이지",
+     "titleHint": "관람 시간·입장료·한복 체험 운영 안내 확인",
+     "url": null,
+     "verified": false
+    }
+   ],
+   "nextAction": "공식 관광기관·시설·예약 판매처 페이지에서 요금·운영시간·일정을 대조해 sources[]에 추가. 제휴 링크는 출처가 아니므로 별도 공식 URL만 sources[]에 넣는다."
+  },
+  {
+   "ref": 98,
+   "id": "dpick-inbound-kr-20261220-02-gangwon-winter-nami-island-ski-daytrip",
+   "kind": "travel",
+   "badge": "여행",
+   "title": "강원도 겨울 당일치기, 남이섬 눈길과 스키·눈썰매 코스",
+   "publishedAt": "2026-12-20T14:20:00Z",
+   "origCat": "travel",
+   "lengthNoSpace": 1433,
+   "thin": false,
+   "thinGroup": null,
+   "indexStatus": "index",
+   "inKoArticleSitemap": true,
+   "priority": "P2",
+   "priorityLabel": "공식 판매처·기관 확인 필요",
+   "reasonCode": "TRAVEL_OFFICIAL_CHECK",
+   "reason": "여행·숙소·투어 정보 — 한국관광공사 VisitKorea·문화재청 궁능유적본부·각 시설 공식 페이지에서 요금·일정·운영 정보 확인 필요",
+   "candidateSources": [
+    {
+     "organization": "한국관광공사 VisitKorea",
+     "sourceType": "공공 관광 안내",
+     "titleHint": "서울 고궁·남이섬·부산 블루라인·성수 등 공식 관광 정보",
+     "url": null,
+     "verified": false
+    },
+    {
+     "organization": "문화재청 궁능유적본부·각 시설 공식 페이지",
+     "sourceType": "공식 시설 페이지",
+     "titleHint": "관람 시간·입장료·한복 체험 운영 안내 확인",
+     "url": null,
+     "verified": false
+    }
+   ],
+   "nextAction": "공식 관광기관·시설·예약 판매처 페이지에서 요금·운영시간·일정을 대조해 sources[]에 추가. 제휴 링크는 출처가 아니므로 별도 공식 URL만 sources[]에 넣는다."
+  },
+  {
+   "ref": 99,
+   "id": "dpick-inbound-kr-20261220-03-seoul-palace-hanbok-bukchon-insadong",
+   "kind": "travel",
+   "badge": "여행",
+   "title": "서울 고궁 겨울 산책, 경복궁 한복 체험·북촌 한옥마을·인사동",
+   "publishedAt": "2026-12-20T14:30:00Z",
+   "origCat": "travel",
+   "lengthNoSpace": 1331,
+   "thin": false,
+   "thinGroup": null,
+   "indexStatus": "index",
+   "inKoArticleSitemap": true,
+   "priority": "P2",
+   "priorityLabel": "공식 판매처·기관 확인 필요",
+   "reasonCode": "TRAVEL_OFFICIAL_CHECK",
+   "reason": "여행·숙소·투어 정보 — 한국관광공사 VisitKorea·문화재청 궁능유적본부·각 시설 공식 페이지에서 요금·일정·운영 정보 확인 필요",
+   "candidateSources": [
+    {
+     "organization": "한국관광공사 VisitKorea",
+     "sourceType": "공공 관광 안내",
+     "titleHint": "서울 고궁·남이섬·부산 블루라인·성수 등 공식 관광 정보",
+     "url": null,
+     "verified": false
+    },
+    {
+     "organization": "문화재청 궁능유적본부·각 시설 공식 페이지",
+     "sourceType": "공식 시설 페이지",
+     "titleHint": "관람 시간·입장료·한복 체험 운영 안내 확인",
+     "url": null,
+     "verified": false
+    }
+   ],
+   "nextAction": "공식 관광기관·시설·예약 판매처 페이지에서 요금·운영시간·일정을 대조해 sources[]에 추가. 제휴 링크는 출처가 아니므로 별도 공식 URL만 sources[]에 넣는다."
+  },
+  {
+   "ref": 100,
+   "id": "dpick-inbound-kr-20261220-04-seongsu-coex-seoul-shopping-esim-pass",
+   "kind": "travel",
+   "badge": "여행",
+   "title": "성수동·코엑스 서울 핫플 쇼핑, 공항 eSIM·교통패스 꿀팁",
+   "publishedAt": "2026-12-20T14:40:00Z",
+   "origCat": "travel",
+   "lengthNoSpace": 1380,
+   "thin": false,
+   "thinGroup": null,
+   "indexStatus": "index",
+   "inKoArticleSitemap": true,
+   "priority": "P2",
+   "priorityLabel": "공식 판매처·기관 확인 필요",
+   "reasonCode": "TRAVEL_OFFICIAL_CHECK",
+   "reason": "여행·숙소·투어 정보 — 한국관광공사 VisitKorea·문화재청 궁능유적본부·각 시설 공식 페이지에서 요금·일정·운영 정보 확인 필요",
+   "candidateSources": [
+    {
+     "organization": "한국관광공사 VisitKorea",
+     "sourceType": "공공 관광 안내",
+     "titleHint": "서울 고궁·남이섬·부산 블루라인·성수 등 공식 관광 정보",
+     "url": null,
+     "verified": false
+    },
+    {
+     "organization": "문화재청 궁능유적본부·각 시설 공식 페이지",
+     "sourceType": "공식 시설 페이지",
+     "titleHint": "관람 시간·입장료·한복 체험 운영 안내 확인",
+     "url": null,
+     "verified": false
+    }
+   ],
+   "nextAction": "공식 관광기관·시설·예약 판매처 페이지에서 요금·운영시간·일정을 대조해 sources[]에 추가. 제휴 링크는 출처가 아니므로 별도 공식 URL만 sources[]에 넣는다."
+  },
+  {
+   "ref": 101,
+   "id": "bangkok-trip-checklist-hotel-cruise-esim",
+   "kind": "travel",
+   "badge": "여행",
+   "title": "방콕 여행 전 호텔·크루즈·eSIM 한 번에 준비하는 체크리스트",
+   "publishedAt": "2026-12-20T14:55:00Z",
+   "origCat": "travel",
+   "lengthNoSpace": 1599,
+   "thin": false,
+   "thinGroup": null,
+   "indexStatus": "index",
+   "inKoArticleSitemap": true,
+   "priority": "P2",
+   "priorityLabel": "공식 판매처·기관 확인 필요",
+   "reasonCode": "TRAVEL_OFFICIAL_CHECK",
+   "reason": "여행·숙소·투어 정보 — 짜오프라야 프린세스 크루즈 공식 페이지·태국 관광청(TAT) 공식 안내에서 요금·일정·운영 정보 확인 필요",
+   "candidateSources": [
+    {
+     "organization": "짜오프라야 프린세스 크루즈 공식 페이지",
+     "sourceType": "공식 시설·예약 페이지",
+     "titleHint": "크루즈 일정·요금·탑승 장소 공식 안내",
+     "url": null,
+     "verified": false
+    },
+    {
+     "organization": "태국 관광청(TAT) 공식 안내",
+     "sourceType": "공공 관광 안내",
+     "titleHint": "방콕 관광·교통 공식 안내",
+     "url": null,
+     "verified": false
+    }
+   ],
+   "nextAction": "공식 관광기관·시설·예약 판매처 페이지에서 요금·운영시간·일정을 대조해 sources[]에 추가. 제휴 링크는 출처가 아니므로 별도 공식 URL만 sources[]에 넣는다."
+  },
+  {
+   "ref": 102,
+   "id": "bangkok-trip-checklist-hotel-cruise-esim-en",
+   "kind": "travel",
+   "badge": "Travel",
+   "title": "Bangkok Pre-Trip Checklist: Hotel, Chao Phraya Dinner Cruise & eSIM in One Place",
+   "publishedAt": "2026-12-20T14:55:00Z",
+   "origCat": null,
+   "lengthNoSpace": 4010,
+   "thin": false,
+   "thinGroup": null,
+   "indexStatus": "index",
+   "inKoArticleSitemap": false,
+   "sitemapNote": "en/th 로컬 경로 별도 등재",
+   "priority": "P2",
+   "priorityLabel": "공식 판매처·기관 확인 필요",
+   "reasonCode": "TRAVEL_MULTILANG_CHECK",
+   "reason": "다국어(en/th) 여행 가이드 — 해당 언어 공식 관광·시설 페이지 확인 필요",
+   "candidateSources": [
+    {
+     "organization": "짜오프라야 프린세스 크루즈 공식 페이지",
+     "sourceType": "공식 시설·예약 페이지",
+     "titleHint": "크루즈 일정·요금·탑승 장소 공식 안내(en/th판 대조)",
+     "url": null,
+     "verified": false
+    },
+    {
+     "organization": "태국 관광청(TAT) 공식 안내",
+     "sourceType": "공공 관광 안내",
+     "titleHint": "방콕 관광·교통 공식 안내",
+     "url": null,
+     "verified": false
+    }
+   ],
+   "nextAction": "공식 관광기관·시설·예약 판매처 페이지에서 요금·운영시간·일정을 대조해 sources[]에 추가. 제휴 링크는 출처가 아니므로 별도 공식 URL만 sources[]에 넣는다."
+  },
+  {
+   "ref": 103,
+   "id": "bangkok-trip-checklist-hotel-cruise-esim-th",
+   "kind": "travel",
+   "badge": "ท่องเที่ยว",
+   "title": "เช็กอีกรอบก่อนไปกรุงเทพฯ: จองโรงแรม ล่องเรือดินเนอร์เจ้าพระยา และ eSIM ให้ครบในที่เดียว",
+   "publishedAt": "2026-12-20T14:55:00Z",
+   "origCat": null,
+   "lengthNoSpace": 4074,
+   "thin": false,
+   "thinGroup": null,
+   "indexStatus": "index",
+   "inKoArticleSitemap": false,
+   "sitemapNote": "en/th 로컬 경로 별도 등재",
+   "priority": "P2",
+   "priorityLabel": "공식 판매처·기관 확인 필요",
+   "reasonCode": "TRAVEL_MULTILANG_CHECK",
+   "reason": "다국어(en/th) 여행 가이드 — 해당 언어 공식 관광·시설 페이지 확인 필요",
+   "candidateSources": [
+    {
+     "organization": "짜오프라야 프린세스 크루즈 공식 페이지",
+     "sourceType": "공식 시설·예약 페이지",
+     "titleHint": "크루즈 일정·요금·탑승 장소 공식 안내(en/th판 대조)",
+     "url": null,
+     "verified": false
+    },
+    {
+     "organization": "태국 관광청(TAT) 공식 안내",
+     "sourceType": "공공 관광 안내",
+     "titleHint": "방콕 관광·교통 공식 안내",
+     "url": null,
+     "verified": false
+    }
+   ],
+   "nextAction": "공식 관광기관·시설·예약 판매처 페이지에서 요금·운영시간·일정을 대조해 sources[]에 추가. 제휴 링크는 출처가 아니므로 별도 공식 URL만 sources[]에 넣는다."
+  },
+  {
+   "ref": 104,
+   "id": "bangkok-hotel-chaophraya-dinner-cruise-en",
+   "kind": "travel",
+   "badge": "Travel",
+   "title": "Bangkok Hotel Deals & Chao Phraya Princess Dinner Cruise: A One-Day Plan",
+   "publishedAt": "2026-12-20T15:05:00Z",
+   "origCat": null,
+   "lengthNoSpace": 3246,
+   "thin": false,
+   "thinGroup": null,
+   "indexStatus": "index",
+   "inKoArticleSitemap": false,
+   "sitemapNote": "en/th 로컬 경로 별도 등재",
+   "priority": "P2",
+   "priorityLabel": "공식 판매처·기관 확인 필요",
+   "reasonCode": "TRAVEL_MULTILANG_CHECK",
+   "reason": "다국어(en/th) 여행 가이드 — 해당 언어 공식 관광·시설 페이지 확인 필요",
+   "candidateSources": [
+    {
+     "organization": "짜오프라야 프린세스 크루즈 공식 페이지",
+     "sourceType": "공식 시설·예약 페이지",
+     "titleHint": "크루즈 일정·요금·탑승 장소 공식 안내(en/th판 대조)",
+     "url": null,
+     "verified": false
+    },
+    {
+     "organization": "태국 관광청(TAT) 공식 안내",
+     "sourceType": "공공 관광 안내",
+     "titleHint": "방콕 관광·교통 공식 안내",
+     "url": null,
+     "verified": false
+    }
+   ],
+   "nextAction": "공식 관광기관·시설·예약 판매처 페이지에서 요금·운영시간·일정을 대조해 sources[]에 추가. 제휴 링크는 출처가 아니므로 별도 공식 URL만 sources[]에 넣는다."
+  },
+  {
+   "ref": 105,
+   "id": "bangkok-hotel-chaophraya-dinner-cruise-th",
+   "kind": "travel",
+   "badge": "ท่องเที่ยว",
+   "title": "โรงแรมกรุงเทพราคาถูก + ล่องเรือดินเนอร์เจ้าพระยา: แพลนเที่ยวกรุงเทพ 1 วัน",
+   "publishedAt": "2026-12-20T15:05:00Z",
+   "origCat": null,
+   "lengthNoSpace": 3332,
+   "thin": false,
+   "thinGroup": null,
+   "indexStatus": "index",
+   "inKoArticleSitemap": false,
+   "sitemapNote": "en/th 로컬 경로 별도 등재",
+   "priority": "P2",
+   "priorityLabel": "공식 판매처·기관 확인 필요",
+   "reasonCode": "TRAVEL_MULTILANG_CHECK",
+   "reason": "다국어(en/th) 여행 가이드 — 해당 언어 공식 관광·시설 페이지 확인 필요",
+   "candidateSources": [
+    {
+     "organization": "짜오프라야 프린세스 크루즈 공식 페이지",
+     "sourceType": "공식 시설·예약 페이지",
+     "titleHint": "크루즈 일정·요금·탑승 장소 공식 안내(en/th판 대조)",
+     "url": null,
+     "verified": false
+    },
+    {
+     "organization": "태국 관광청(TAT) 공식 안내",
+     "sourceType": "공공 관광 안내",
+     "titleHint": "방콕 관광·교통 공식 안내",
+     "url": null,
+     "verified": false
+    }
+   ],
+   "nextAction": "공식 관광기관·시설·예약 판매처 페이지에서 요금·운영시간·일정을 대조해 sources[]에 추가. 제휴 링크는 출처가 아니므로 별도 공식 URL만 sources[]에 넣는다."
+  },
+  {
+   "ref": 106,
+   "id": "osaka-amazing-pass-guide-en",
+   "kind": "travel",
+   "badge": "Travel",
+   "title": "Osaka Amazing Pass: How to Use It + One-Day Itinerary",
+   "publishedAt": "2026-12-20T15:10:00Z",
+   "origCat": null,
+   "lengthNoSpace": 2823,
+   "thin": false,
+   "thinGroup": null,
+   "indexStatus": "index",
+   "inKoArticleSitemap": false,
+   "sitemapNote": "en/th 로컬 경로 별도 등재",
+   "priority": "P2",
+   "priorityLabel": "공식 판매처·기관 확인 필요",
+   "reasonCode": "TRAVEL_MULTILANG_CHECK",
+   "reason": "다국어(en/th) 여행 가이드 — 해당 언어 공식 관광·시설 페이지 확인 필요",
+   "candidateSources": [
+    {
+     "organization": "Osaka Amazing Pass 공식 사이트",
+     "sourceType": "공식 시설 페이지",
+     "titleHint": "오사카 주유패스 가격·시설·이용 시간 공식 안내(en/th판 대조)",
+     "url": null,
+     "verified": false
+    },
+    {
+     "organization": "오사카 관광국 공식 안내",
+     "sourceType": "공공 관광 안내",
+     "titleHint": "오사카 1일 일정·교통 공식 안내",
+     "url": null,
+     "verified": false
+    }
+   ],
+   "nextAction": "공식 관광기관·시설·예약 판매처 페이지에서 요금·운영시간·일정을 대조해 sources[]에 추가. 제휴 링크는 출처가 아니므로 별도 공식 URL만 sources[]에 넣는다."
+  },
+  {
+   "ref": 107,
+   "id": "osaka-amazing-pass-guide-th",
+   "kind": "travel",
+   "badge": "ท่องเที่ยว",
+   "title": "บัตร Osaka Amazing Pass วิธีใช้ + แพลนเที่ยวโอซาก้า 1 วัน",
+   "publishedAt": "2026-12-20T15:10:00Z",
+   "origCat": null,
+   "lengthNoSpace": 2816,
+   "thin": false,
+   "thinGroup": null,
+   "indexStatus": "index",
+   "inKoArticleSitemap": false,
+   "sitemapNote": "en/th 로컬 경로 별도 등재",
+   "priority": "P2",
+   "priorityLabel": "공식 판매처·기관 확인 필요",
+   "reasonCode": "TRAVEL_MULTILANG_CHECK",
+   "reason": "다국어(en/th) 여행 가이드 — 해당 언어 공식 관광·시설 페이지 확인 필요",
+   "candidateSources": [
+    {
+     "organization": "Osaka Amazing Pass 공식 사이트",
+     "sourceType": "공식 시설 페이지",
+     "titleHint": "오사카 주유패스 가격·시설·이용 시간 공식 안내(en/th판 대조)",
+     "url": null,
+     "verified": false
+    },
+    {
+     "organization": "오사카 관광국 공식 안내",
+     "sourceType": "공공 관광 안내",
+     "titleHint": "오사카 1일 일정·교통 공식 안내",
+     "url": null,
+     "verified": false
+    }
+   ],
+   "nextAction": "공식 관광기관·시설·예약 판매처 페이지에서 요금·운영시간·일정을 대조해 sources[]에 추가. 제휴 링크는 출처가 아니므로 별도 공식 URL만 sources[]에 넣는다."
+  },
+  {
+   "ref": 108,
+   "id": "dpick-agoda-winter-20261221-01-gangneung-winter-sea-oceanview",
+   "kind": "travel",
+   "badge": "여행",
+   "title": "강릉 겨울바다 오션뷰 호캉스 1박 2일, 정동진 해돋이와 안목 커피 한 잔",
+   "publishedAt": "2026-12-21T01:00:00Z",
+   "origCat": "travel",
+   "lengthNoSpace": 1332,
+   "thin": false,
+   "thinGroup": null,
+   "indexStatus": "index",
+   "inKoArticleSitemap": true,
+   "priority": "P2",
+   "priorityLabel": "공식 판매처·기관 확인 필요",
+   "reasonCode": "TRAVEL_OFFICIAL_CHECK",
+   "reason": "여행·숙소·투어 정보 — 아고다·호텔·지자체 공식 관광 페이지·한국관광공사 VisitKorea / 해당 국가 관광청에서 요금·일정·운영 정보 확인 필요",
+   "candidateSources": [
+    {
+     "organization": "아고다·호텔·지자체 공식 관광 페이지",
+     "sourceType": "공식 판매처·관광 페이지",
+     "titleHint": "숙소 요금·위치·운영 정보를 공식 판매처·지자체 관광 안내에서 확인",
+     "url": null,
+     "verified": false
+    },
+    {
+     "organization": "한국관광공사 VisitKorea / 해당 국가 관광청",
+     "sourceType": "공공 관광 안내",
+     "titleHint": "지역 관광·교통 정보 공식 안내 확인",
+     "url": null,
+     "verified": false
+    }
+   ],
+   "nextAction": "공식 관광기관·시설·예약 판매처 페이지에서 요금·운영시간·일정을 대조해 sources[]에 추가. 제휴 링크는 출처가 아니므로 별도 공식 URL만 sources[]에 넣는다."
+  },
+  {
+   "ref": 109,
+   "id": "dpick-agoda-winter-20261221-02-sokcho-seorak-onsen-winter-sea",
+   "kind": "travel",
+   "badge": "여행",
+   "title": "속초 겨울 호캉스 1박 2일, 외옹치 바다향기로와 설악 온천의 밤",
+   "publishedAt": "2026-12-21T01:10:00Z",
+   "origCat": "travel",
+   "lengthNoSpace": 1248,
+   "thin": false,
+   "thinGroup": null,
+   "indexStatus": "index",
+   "inKoArticleSitemap": true,
+   "priority": "P2",
+   "priorityLabel": "공식 판매처·기관 확인 필요",
+   "reasonCode": "TRAVEL_OFFICIAL_CHECK",
+   "reason": "여행·숙소·투어 정보 — 아고다·호텔·지자체 공식 관광 페이지·한국관광공사 VisitKorea / 해당 국가 관광청에서 요금·일정·운영 정보 확인 필요",
+   "candidateSources": [
+    {
+     "organization": "아고다·호텔·지자체 공식 관광 페이지",
+     "sourceType": "공식 판매처·관광 페이지",
+     "titleHint": "숙소 요금·위치·운영 정보를 공식 판매처·지자체 관광 안내에서 확인",
+     "url": null,
+     "verified": false
+    },
+    {
+     "organization": "한국관광공사 VisitKorea / 해당 국가 관광청",
+     "sourceType": "공공 관광 안내",
+     "titleHint": "지역 관광·교통 정보 공식 안내 확인",
+     "url": null,
+     "verified": false
+    }
+   ],
+   "nextAction": "공식 관광기관·시설·예약 판매처 페이지에서 요금·운영시간·일정을 대조해 sources[]에 추가. 제휴 링크는 출처가 아니므로 별도 공식 URL만 sources[]에 넣는다."
+  },
+  {
+   "ref": 110,
+   "id": "dpick-agoda-winter-20261221-03-pyeongchang-monayongpyeong-ski-resort",
+   "kind": "travel",
+   "badge": "여행",
+   "title": "평창 겨울방학 스키 리조트 2박 3일, 모나용평 슬로프와 발왕산 케이블카",
+   "publishedAt": "2026-12-21T01:20:00Z",
+   "origCat": "travel",
+   "lengthNoSpace": 1322,
+   "thin": false,
+   "thinGroup": null,
+   "indexStatus": "index",
+   "inKoArticleSitemap": true,
+   "priority": "P2",
+   "priorityLabel": "공식 판매처·기관 확인 필요",
+   "reasonCode": "TRAVEL_OFFICIAL_CHECK",
+   "reason": "여행·숙소·투어 정보 — 아고다·호텔·지자체 공식 관광 페이지·한국관광공사 VisitKorea / 해당 국가 관광청에서 요금·일정·운영 정보 확인 필요",
+   "candidateSources": [
+    {
+     "organization": "아고다·호텔·지자체 공식 관광 페이지",
+     "sourceType": "공식 판매처·관광 페이지",
+     "titleHint": "숙소 요금·위치·운영 정보를 공식 판매처·지자체 관광 안내에서 확인",
+     "url": null,
+     "verified": false
+    },
+    {
+     "organization": "한국관광공사 VisitKorea / 해당 국가 관광청",
+     "sourceType": "공공 관광 안내",
+     "titleHint": "지역 관광·교통 정보 공식 안내 확인",
+     "url": null,
+     "verified": false
+    }
+   ],
+   "nextAction": "공식 관광기관·시설·예약 판매처 페이지에서 요금·운영시간·일정을 대조해 sources[]에 추가. 제휴 링크는 출처가 아니므로 별도 공식 URL만 sources[]에 넣는다."
+  },
+  {
+   "ref": 111,
+   "id": "dpick-agoda-winter-20261221-04-okinawa-winter-family-resort",
+   "kind": "travel",
+   "badge": "여행",
+   "title": "오키나와 겨울방학 가족 리조트 3박 4일, 19도의 겨울과 온나 해변 산책",
+   "publishedAt": "2026-12-21T01:30:00Z",
+   "origCat": "travel",
+   "lengthNoSpace": 1332,
+   "thin": false,
+   "thinGroup": null,
+   "indexStatus": "index",
+   "inKoArticleSitemap": true,
+   "priority": "P2",
+   "priorityLabel": "공식 판매처·기관 확인 필요",
+   "reasonCode": "TRAVEL_OFFICIAL_CHECK",
+   "reason": "여행·숙소·투어 정보 — 아고다·호텔·지자체 공식 관광 페이지·한국관광공사 VisitKorea / 해당 국가 관광청에서 요금·일정·운영 정보 확인 필요",
+   "candidateSources": [
+    {
+     "organization": "아고다·호텔·지자체 공식 관광 페이지",
+     "sourceType": "공식 판매처·관광 페이지",
+     "titleHint": "숙소 요금·위치·운영 정보를 공식 판매처·지자체 관광 안내에서 확인",
+     "url": null,
+     "verified": false
+    },
+    {
+     "organization": "한국관광공사 VisitKorea / 해당 국가 관광청",
+     "sourceType": "공공 관광 안내",
+     "titleHint": "지역 관광·교통 정보 공식 안내 확인",
+     "url": null,
+     "verified": false
+    }
+   ],
+   "nextAction": "공식 관광기관·시설·예약 판매처 페이지에서 요금·운영시간·일정을 대조해 sources[]에 추가. 제휴 링크는 출처가 아니므로 별도 공식 URL만 sources[]에 넣는다."
+  },
+  {
+   "ref": 112,
+   "id": "dpick-agoda-winter-20261221-05-nhatrang-winter-resort",
+   "kind": "travel",
+   "badge": "여행",
+   "title": "나트랑 겨울 휴양 리조트 3박 4일, 1월의 건기와 6km 해변 산책로",
+   "publishedAt": "2026-12-21T01:40:00Z",
+   "origCat": "travel",
+   "lengthNoSpace": 1391,
+   "thin": false,
+   "thinGroup": null,
+   "indexStatus": "index",
+   "inKoArticleSitemap": true,
+   "priority": "P2",
+   "priorityLabel": "공식 판매처·기관 확인 필요",
+   "reasonCode": "TRAVEL_OFFICIAL_CHECK",
+   "reason": "여행·숙소·투어 정보 — 아고다·호텔·지자체 공식 관광 페이지·한국관광공사 VisitKorea / 해당 국가 관광청에서 요금·일정·운영 정보 확인 필요",
+   "candidateSources": [
+    {
+     "organization": "아고다·호텔·지자체 공식 관광 페이지",
+     "sourceType": "공식 판매처·관광 페이지",
+     "titleHint": "숙소 요금·위치·운영 정보를 공식 판매처·지자체 관광 안내에서 확인",
+     "url": null,
+     "verified": false
+    },
+    {
+     "organization": "한국관광공사 VisitKorea / 해당 국가 관광청",
+     "sourceType": "공공 관광 안내",
+     "titleHint": "지역 관광·교통 정보 공식 안내 확인",
+     "url": null,
+     "verified": false
+    }
+   ],
+   "nextAction": "공식 관광기관·시설·예약 판매처 페이지에서 요금·운영시간·일정을 대조해 sources[]에 추가. 제휴 링크는 출처가 아니므로 별도 공식 URL만 sources[]에 넣는다."
+  },
+  {
+   "ref": 113,
+   "id": "dpick-agoda-winter-20261221-06-phuket-winter-beach-resort",
+   "kind": "travel",
+   "badge": "여행",
+   "title": "푸껫 겨울 휴양 리조트 3박 4일, 방타오 6km 해변과 안다만의 햇살",
+   "publishedAt": "2026-12-21T01:50:00Z",
+   "origCat": "travel",
+   "lengthNoSpace": 1379,
+   "thin": false,
+   "thinGroup": null,
+   "indexStatus": "index",
+   "inKoArticleSitemap": true,
+   "priority": "P2",
+   "priorityLabel": "공식 판매처·기관 확인 필요",
+   "reasonCode": "TRAVEL_OFFICIAL_CHECK",
+   "reason": "여행·숙소·투어 정보 — 아고다·호텔·지자체 공식 관광 페이지·한국관광공사 VisitKorea / 해당 국가 관광청에서 요금·일정·운영 정보 확인 필요",
+   "candidateSources": [
+    {
+     "organization": "아고다·호텔·지자체 공식 관광 페이지",
+     "sourceType": "공식 판매처·관광 페이지",
+     "titleHint": "숙소 요금·위치·운영 정보를 공식 판매처·지자체 관광 안내에서 확인",
+     "url": null,
+     "verified": false
+    },
+    {
+     "organization": "한국관광공사 VisitKorea / 해당 국가 관광청",
+     "sourceType": "공공 관광 안내",
+     "titleHint": "지역 관광·교통 정보 공식 안내 확인",
+     "url": null,
+     "verified": false
+    }
+   ],
+   "nextAction": "공식 관광기관·시설·예약 판매처 페이지에서 요금·운영시간·일정을 대조해 sources[]에 추가. 제휴 링크는 출처가 아니므로 별도 공식 URL만 sources[]에 넣는다."
+  },
+  {
+   "ref": 114,
+   "id": "dpick-original-20261220-year-end-checklist",
+   "kind": "tip",
+   "badge": "생활꿀팁",
+   "title": "연말~내년 초 놓치기 쉬운 생활비·세금 체크리스트 4가지",
+   "publishedAt": "2026-12-19T23:45:00Z",
+   "origCat": "economy",
+   "lengthNoSpace": 953,
+   "thin": true,
+   "thinGroup": "other_1220_legacy",
+   "indexStatus": "index",
+   "inKoArticleSitemap": true,
+   "priority": "P1",
+   "priorityLabel": "즉시 보강 가능",
+   "reasonCode": "ORIGINAL_OFFICIAL",
+   "reason": "기관 안내·공식 자료를 근거로 작성한 오리지널 — 국세청·정부24·복지로 공식 자료를 부착할 수 있음",
+   "candidateSources": [
+    {
+     "organization": "국세청",
+     "sourceType": "공공 안내(HTTP 200 확인)",
+     "titleHint": "2026년 귀속 연말정산 종합 안내",
+     "url": "https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=238938&mi=2304",
+     "verified": true,
+     "http": 200,
+     "checkedAtKst": "2026-12-31 05:35~05:45 KST"
+    },
+    {
+     "organization": "정부24·복지로",
+     "sourceType": "공공 안내",
+     "titleHint": "연말·연초 생활비·지원금 신청 안내",
+     "url": null,
+     "verified": false
+    }
+   ],
+   "nextAction": "공식 1차 자료 URL을 sources[]에 추가(organization·title·url·usedFor에 본문 인용 항목 명시, publishedDate·checkedAtKst 기록). 기사 수정 시 기준일 문구도 함께 맞춘다."
+  },
+  {
+   "ref": 115,
+   "id": "dpick-original-20261220-winter-car-care",
+   "kind": "tip",
+   "badge": "생활꿀팁",
+   "title": "겨울철 한파 대비 자동차 배터리·타이어·블랙박스 관리 핵심 4가지",
+   "publishedAt": "2026-12-20T03:35:00Z",
+   "origCat": "tip",
+   "lengthNoSpace": 2206,
+   "thin": false,
+   "thinGroup": null,
+   "indexStatus": "index",
+   "inKoArticleSitemap": true,
+   "priority": "P1",
+   "priorityLabel": "즉시 보강 가능",
+   "reasonCode": "ORIGINAL_OFFICIAL",
+   "reason": "기관 안내·공식 자료를 근거로 작성한 오리지널 — 한국교통안전공단(TS)·기상청 공식 자료를 부착할 수 있음",
+   "candidateSources": [
+    {
+     "organization": "한국교통안전공단(TS)",
+     "sourceType": "공공 안내",
+     "titleHint": "겨울철 자동차 배터리·타이어·블랙박스 관리 안내",
+     "url": null,
+     "verified": false
+    },
+    {
+     "organization": "기상청",
+     "sourceType": "공공 정보",
+     "titleHint": "겨울철 기온·한파 전망",
+     "url": null,
+     "verified": false
+    }
+   ],
+   "nextAction": "공식 1차 자료 URL을 sources[]에 추가(organization·title·url·usedFor에 본문 인용 항목 명시, publishedDate·checkedAtKst 기록). 기사 수정 시 기준일 문구도 함께 맞춘다."
+  },
+  {
+   "ref": 116,
+   "id": "dpick-original-20261220-pickle-invite",
+   "kind": "tip",
+   "badge": "추천가이드",
+   "title": "말 한마디면 예약·전화·일정까지 챙기는 AI 비서 ‘[서비스명]’ 시작하기 (초대장 안내)",
+   "titleRedactedToken": true,
+   "publishedAt": "2026-12-20T03:40:00Z",
+   "origCat": "ai",
+   "lengthNoSpace": 1163,
+   "thin": false,
+   "thinGroup": null,
+   "indexStatus": "index",
+   "inKoArticleSitemap": true,
+   "priority": "P3",
+   "priorityLabel": "비공개·통합·아카이브 후보",
+   "reasonCode": "SELF_PROMO",
+   "reason": "자체 서비스 소개·초대 코드 안내 — 외부 1차 출처 대상이 아님, 아카이브·노출 정책 결정 필요",
+   "candidateSources": [],
+   "nextAction": "외부 1차 출처 대상이 아니므로 출처 항목을 넣지 않고, 아카이브·노출 유지·비공개 중 정책 결정. 유지 시 자체 서비스 안내 문서임을 밝히는 문구만 검토."
+  },
+  {
+   "ref": 117,
+   "id": "dpick-finance-tips-20261220-01-yearend-card-rent-medical",
+   "kind": "tip",
+   "badge": "생활꿀팁",
+   "title": "2026년 귀속 연말정산 카드·월세·의료비 세액공제 놓치기 쉬운 5가지",
+   "publishedAt": "2026-12-20T14:20:00Z",
+   "origCat": "economy",
+   "lengthNoSpace": 2681,
+   "thin": false,
+   "thinGroup": null,
+   "indexStatus": "index",
+   "inKoArticleSitemap": true,
+   "priority": "P1",
+   "priorityLabel": "즉시 보강 가능",
+   "reasonCode": "FINANCE_OFFICIAL",
+   "reason": "법령·국세청·금융당국 공식 안내가 근거 — 국세청 공식 자료를 부착할 수 있음",
+   "candidateSources": [
+    {
+     "organization": "국세청",
+     "sourceType": "공공 안내(HTTP 200 확인)",
+     "titleHint": "2026년 귀속 연말정산 종합 안내",
+     "url": "https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=238938&mi=2304",
+     "verified": true,
+     "http": 200,
+     "checkedAtKst": "2026-12-31 05:35~05:45 KST"
+    }
+   ],
+   "nextAction": "공식 1차 자료 URL을 sources[]에 추가(organization·title·url·usedFor에 본문 인용 항목 명시, publishedDate·checkedAtKst 기록). 기사 수정 시 기준일 문구도 함께 맞춘다."
+  },
+  {
+   "ref": 118,
+   "id": "dpick-finance-tips-20261220-02-isa-2026-2027",
+   "kind": "tip",
+   "badge": "생활꿀팁",
+   "title": "2026~2027 ISA 계좌 비과세·9.9% 분리과세 실전 절세 가이드",
+   "publishedAt": "2026-12-20T14:25:00Z",
+   "origCat": "economy",
+   "lengthNoSpace": 2470,
+   "thin": false,
+   "thinGroup": null,
+   "indexStatus": "index",
+   "inKoArticleSitemap": true,
+   "priority": "P1",
+   "priorityLabel": "즉시 보강 가능",
+   "reasonCode": "FINANCE_OFFICIAL",
+   "reason": "법령·국세청·금융당국 공식 안내가 근거 — 금융위원회·국세청 공식 자료를 부착할 수 있음",
+   "candidateSources": [
+    {
+     "organization": "금융위원회",
+     "sourceType": "공공 안내",
+     "titleHint": "개인종합자산관리계좌(ISA) 제도 안내 — 비과세·분리과세",
+     "url": null,
+     "verified": false
+    },
+    {
+     "organization": "국세청",
+     "sourceType": "공공 안내",
+     "titleHint": "ISA 계좌 세제 혜택 안내",
+     "url": null,
+     "verified": false
+    }
+   ],
+   "nextAction": "공식 1차 자료 URL을 sources[]에 추가(organization·title·url·usedFor에 본문 인용 항목 명시, publishedDate·checkedAtKst 기록). 기사 수정 시 기준일 문구도 함께 맞춘다."
+  },
+  {
+   "ref": 119,
+   "id": "dpick-finance-tips-20261220-03-deposit-100m-split",
+   "kind": "tip",
+   "badge": "생활꿀팁",
+   "title": "1억 모으기 예·적금 금리 비교와 세금우대·비과세 쪼개기",
+   "publishedAt": "2026-12-20T14:30:00Z",
+   "origCat": "economy",
+   "lengthNoSpace": 2335,
+   "thin": false,
+   "thinGroup": null,
+   "indexStatus": "index",
+   "inKoArticleSitemap": true,
+   "priority": "P1",
+   "priorityLabel": "즉시 보강 가능",
+   "reasonCode": "FINANCE_OFFICIAL",
+   "reason": "법령·국세청·금융당국 공식 안내가 근거 — 국세청·금융위원회 공식 자료를 부착할 수 있음",
+   "candidateSources": [
+    {
+     "organization": "국세청",
+     "sourceType": "공공 안내",
+     "titleHint": "이자·배당소득 비과세·세금우대 종합과세 안내",
+     "url": null,
+     "verified": false
+    },
+    {
+     "organization": "금융위원회",
+     "sourceType": "공공 보도자료",
+     "titleHint": "예·적금 금리·비과세 상품 관련 안내",
+     "url": null,
+     "verified": false
+    }
+   ],
+   "nextAction": "공식 1차 자료 URL을 sources[]에 추가(organization·title·url·usedFor에 본문 인용 항목 명시, publishedDate·checkedAtKst 기록). 기사 수정 시 기준일 문구도 함께 맞춘다."
+  },
+  {
+   "ref": 120,
+   "id": "dpick-finance-tips-20261220-04-severance-irp",
+   "kind": "tip",
+   "badge": "생활꿀팁",
+   "title": "퇴직금 수령 전 IRP 계좌 활용으로 퇴직소득세 줄이는 법",
+   "publishedAt": "2026-12-20T14:35:00Z",
+   "origCat": "economy",
+   "lengthNoSpace": 2597,
+   "thin": false,
+   "thinGroup": null,
+   "indexStatus": "index",
+   "inKoArticleSitemap": true,
+   "priority": "P1",
+   "priorityLabel": "즉시 보강 가능",
+   "reasonCode": "FINANCE_OFFICIAL",
+   "reason": "법령·국세청·금융당국 공식 안내가 근거 — 근로복지공단 공식 자료를 부착할 수 있음",
+   "candidateSources": [
+    {
+     "organization": "근로복지공단",
+     "sourceType": "공공 안내",
+     "titleHint": "개인형 퇴직연금(IRP) 가입·세액공제 안내",
+     "url": null,
+     "verified": false
+    }
+   ],
+   "nextAction": "공식 1차 자료 URL을 sources[]에 추가(organization·title·url·usedFor에 본문 인용 항목 명시, publishedDate·checkedAtKst 기록). 기사 수정 시 기준일 문구도 함께 맞춘다."
+  },
+  {
+   "ref": 121,
+   "id": "dpick-finance-tips-20261220-05-acqtax-first-home-newlywed",
+   "kind": "tip",
+   "badge": "생활꿀팁",
+   "title": "2026 생애최초·신혼부부 주택 취득세 감면 요건 및 실수하기 쉬운 함정",
+   "publishedAt": "2026-12-20T14:40:00Z",
+   "origCat": "economy",
+   "lengthNoSpace": 3172,
+   "thin": false,
+   "thinGroup": null,
+   "indexStatus": "index",
+   "inKoArticleSitemap": true,
+   "priority": "P1",
+   "priorityLabel": "즉시 보강 가능",
+   "reasonCode": "FINANCE_OFFICIAL",
+   "reason": "법령·국세청·금융당국 공식 안내가 근거 — 행정안전부·법령정보센터·국토교통부 공식 자료를 부착할 수 있음",
+   "candidateSources": [
+    {
+     "organization": "행정안전부·법령정보센터",
+     "sourceType": "법령·공공 안내",
+     "titleHint": "지방세법 — 취득세 세율·생애최초·신혼부부 감면 요건",
+     "url": null,
+     "verified": false
+    },
+    {
+     "organization": "국토교통부",
+     "sourceType": "공공 안내",
+     "titleHint": "주택 취득 관련 제도 안내",
+     "url": null,
+     "verified": false
+    }
+   ],
+   "nextAction": "공식 1차 자료 URL을 sources[]에 추가(organization·title·url·usedFor에 본문 인용 항목 명시, publishedDate·checkedAtKst 기록). 기사 수정 시 기준일 문구도 함께 맞춘다."
+  },
+  {
+   "ref": 122,
+   "id": "korea-net-salary-severance-calculator-2026",
+   "kind": "tip",
+   "badge": "추천가이드",
+   "title": "2026 한국 실수령액·국민연금·퇴직금 계산 가이드 — 외국인 직장인용",
+   "publishedAt": "2026-12-20T14:50:00Z",
+   "origCat": "economy",
+   "lengthNoSpace": 2852,
+   "thin": false,
+   "thinGroup": null,
+   "indexStatus": "index",
+   "inKoArticleSitemap": true,
+   "priority": "P1",
+   "priorityLabel": "즉시 보강 가능",
+   "reasonCode": "GUIDE_OFFICIAL",
+   "reason": "외국인용 생활 가이드 — 국민연금공단·국세청·고용노동부의 법령·공공 안내가 근거이며 한국어 원문과 같은 1차 출처를 부착할 수 있음",
+   "candidateSources": [
+    {
+     "organization": "국민연금공단",
+     "sourceType": "공공 안내",
+     "titleHint": "국민연금·4대보험료 요율 안내",
+     "url": null,
+     "verified": false
+    },
+    {
+     "organization": "국세청",
+     "sourceType": "공공 안내",
+     "titleHint": "근로소득 간이세액표·소득세 원천징수",
+     "url": null,
+     "verified": false
+    },
+    {
+     "organization": "고용노동부",
+     "sourceType": "공공 안내",
+     "titleHint": "퇴직금·연차수당 계산 안내",
+     "url": null,
+     "verified": false
+    }
+   ],
+   "nextAction": "공식 1차 자료 URL을 sources[]에 추가(organization·title·url·usedFor에 본문 인용 항목 명시, publishedDate·checkedAtKst 기록). 기사 수정 시 기준일 문구도 함께 맞춘다."
+  },
+  {
+   "ref": 123,
+   "id": "korea-net-salary-severance-calculator-2026-en",
+   "kind": "tip",
+   "badge": "Guide",
+   "title": "Korea Net Salary & Severance Pay Guide 2026: NPS, 4 Insurances, and Take-Home Pay",
+   "publishedAt": "2026-12-20T14:50:00Z",
+   "origCat": null,
+   "lengthNoSpace": 7411,
+   "thin": false,
+   "thinGroup": null,
+   "indexStatus": "index",
+   "inKoArticleSitemap": false,
+   "sitemapNote": "en/th 로컬 경로 별도 등재",
+   "priority": "P1",
+   "priorityLabel": "즉시 보강 가능",
+   "reasonCode": "GUIDE_OFFICIAL",
+   "reason": "외국인용 생활 가이드 — 국민연금공단·국세청의 법령·공공 안내가 근거이며 한국어 원문과 같은 1차 출처를 부착할 수 있음",
+   "candidateSources": [
+    {
+     "organization": "국민연금공단",
+     "sourceType": "공공 안내",
+     "titleHint": "국민연금·4대보험료 요율 안내(영문판과 동일 근거)",
+     "url": null,
+     "verified": false
+    },
+    {
+     "organization": "국세청",
+     "sourceType": "공공 안내",
+     "titleHint": "근로소득 간이세액표·소득세 원천징수",
+     "url": null,
+     "verified": false
+    }
+   ],
+   "nextAction": "공식 1차 자료 URL을 sources[]에 추가(organization·title·url·usedFor에 본문 인용 항목 명시, publishedDate·checkedAtKst 기록). 기사 수정 시 기준일 문구도 함께 맞춘다."
+  },
+  {
+   "ref": 124,
+   "id": "korea-net-salary-severance-calculator-2026-th",
+   "kind": "tip",
+   "badge": "คู่มือแนะนำ",
+   "title": "เงินเดือนสุทธิเกาหลี 2569 + เงินชดเชยการออกจากงาน (퇴직금): วิธีคำนวณประกันสังคมและภาษี",
+   "publishedAt": "2026-12-20T14:50:00Z",
+   "origCat": null,
+   "lengthNoSpace": 8508,
+   "thin": false,
+   "thinGroup": null,
+   "indexStatus": "index",
+   "inKoArticleSitemap": false,
+   "sitemapNote": "en/th 로컬 경로 별도 등재",
+   "priority": "P1",
+   "priorityLabel": "즉시 보강 가능",
+   "reasonCode": "GUIDE_OFFICIAL",
+   "reason": "외국인용 생활 가이드 — 국민연금공단·국세청의 법령·공공 안내가 근거이며 한국어 원문과 같은 1차 출처를 부착할 수 있음",
+   "candidateSources": [
+    {
+     "organization": "국민연금공단",
+     "sourceType": "공공 안내",
+     "titleHint": "국민연금·4대보험료 요율 안내(태국어판과 동일 근거)",
+     "url": null,
+     "verified": false
+    },
+    {
+     "organization": "국세청",
+     "sourceType": "공공 안내",
+     "titleHint": "근로소득 간이세액표·소득세 원천징수",
+     "url": null,
+     "verified": false
+    }
+   ],
+   "nextAction": "공식 1차 자료 URL을 sources[]에 추가(organization·title·url·usedFor에 본문 인용 항목 명시, publishedDate·checkedAtKst 기록). 기사 수정 시 기준일 문구도 함께 맞춘다."
+  },
+  {
+   "ref": 125,
+   "id": "korea-online-shopping-foreigner-checklist",
+   "kind": "tip",
+   "badge": "추천가이드",
+   "title": "한국 살면서 쿠팡·롯데온 쇼핑할 때 외국인 체크포인트 (220V·KC·결제·배송)",
+   "publishedAt": "2026-12-20T15:00:00Z",
+   "origCat": "shop",
+   "lengthNoSpace": 2292,
+   "thin": false,
+   "thinGroup": null,
+   "indexStatus": "index",
+   "inKoArticleSitemap": true,
+   "priority": "P1",
+   "priorityLabel": "즉시 보강 가능",
+   "reasonCode": "GUIDE_OFFICIAL",
+   "reason": "외국인용 생활 가이드 — 관세청·국립전파연구원·한국소비자원의 법령·공공 안내가 근거이며 한국어 원문과 같은 1차 출처를 부착할 수 있음",
+   "candidateSources": [
+    {
+     "organization": "관세청",
+     "sourceType": "공공 안내",
+     "titleHint": "해외직구·전자상거래 통관 안내",
+     "url": null,
+     "verified": false
+    },
+    {
+     "organization": "국립전파연구원",
+     "sourceType": "공공 안내",
+     "titleHint": "KC 적합성평가·전파 인증 안내",
+     "url": null,
+     "verified": false
+    },
+    {
+     "organization": "한국소비자원",
+     "sourceType": "공공 안내",
+     "titleHint": "온라인 쇼핑 소비자 피해 예방 안내",
+     "url": null,
+     "verified": false
+    }
+   ],
+   "nextAction": "공식 1차 자료 URL을 sources[]에 추가(organization·title·url·usedFor에 본문 인용 항목 명시, publishedDate·checkedAtKst 기록). 기사 수정 시 기준일 문구도 함께 맞춘다."
+  },
+  {
+   "ref": 126,
+   "id": "korea-online-shopping-foreigner-checklist-en",
+   "kind": "tip",
+   "badge": "Guide",
+   "title": "Shopping on Coupang & Lotte On in Korea: Foreigner Checklist for 220V, KC, Payment, and Delivery",
+   "publishedAt": "2026-12-20T15:00:00Z",
+   "origCat": null,
+   "lengthNoSpace": 7057,
+   "thin": false,
+   "thinGroup": null,
+   "indexStatus": "index",
+   "inKoArticleSitemap": false,
+   "sitemapNote": "en/th 로컬 경로 별도 등재",
+   "priority": "P1",
+   "priorityLabel": "즉시 보강 가능",
+   "reasonCode": "GUIDE_OFFICIAL",
+   "reason": "외국인용 생활 가이드 — 관세청·국립전파연구원의 법령·공공 안내가 근거이며 한국어 원문과 같은 1차 출처를 부착할 수 있음",
+   "candidateSources": [
+    {
+     "organization": "관세청",
+     "sourceType": "공공 안내",
+     "titleHint": "해외직구·전자상거래 통관 안내(영문판과 동일 근거)",
+     "url": null,
+     "verified": false
+    },
+    {
+     "organization": "국립전파연구원",
+     "sourceType": "공공 안내",
+     "titleHint": "KC 적합성평가·전파 인증 안내",
+     "url": null,
+     "verified": false
+    }
+   ],
+   "nextAction": "공식 1차 자료 URL을 sources[]에 추가(organization·title·url·usedFor에 본문 인용 항목 명시, publishedDate·checkedAtKst 기록). 기사 수정 시 기준일 문구도 함께 맞춘다."
+  },
+  {
+   "ref": 127,
+   "id": "korea-online-shopping-foreigner-checklist-th",
+   "kind": "tip",
+   "badge": "คู่มือแนะนำ",
+   "title": "ช้อป Coupang และ Lotte On ในเกาหลีแบบคนต่างชาติ: เช็ก 220V, KC, การชำระเงิน และการจัดส่งก่อนกดสั่ง",
+   "publishedAt": "2026-12-20T15:00:00Z",
+   "origCat": null,
+   "lengthNoSpace": 7284,
+   "thin": false,
+   "thinGroup": null,
+   "indexStatus": "index",
+   "inKoArticleSitemap": false,
+   "sitemapNote": "en/th 로컬 경로 별도 등재",
+   "priority": "P1",
+   "priorityLabel": "즉시 보강 가능",
+   "reasonCode": "GUIDE_OFFICIAL",
+   "reason": "외국인용 생활 가이드 — 관세청·국립전파연구원의 법령·공공 안내가 근거이며 한국어 원문과 같은 1차 출처를 부착할 수 있음",
+   "candidateSources": [
+    {
+     "organization": "관세청",
+     "sourceType": "공공 안내",
+     "titleHint": "해외직구·전자상거래 통관 안내(태국어판과 동일 근거)",
+     "url": null,
+     "verified": false
+    },
+    {
+     "organization": "국립전파연구원",
+     "sourceType": "공공 안내",
+     "titleHint": "KC 적합성평가·전파 인증 안내",
+     "url": null,
+     "verified": false
+    }
+   ],
+   "nextAction": "공식 1차 자료 URL을 sources[]에 추가(organization·title·url·usedFor에 본문 인용 항목 명시, publishedDate·checkedAtKst 기록). 기사 수정 시 기준일 문구도 함께 맞춘다."
+  },
+  {
+   "ref": 128,
+   "id": "korea-severance-pay-minimum-wage-calculator-en",
+   "kind": "tip",
+   "badge": "Guide",
+   "title": "Korea Severance Pay & 2026 Minimum Wage Calculator Guide",
+   "publishedAt": "2026-12-20T15:20:00Z",
+   "origCat": null,
+   "lengthNoSpace": 3754,
+   "thin": false,
+   "thinGroup": null,
+   "indexStatus": "index",
+   "inKoArticleSitemap": false,
+   "sitemapNote": "en/th 로컬 경로 별도 등재",
+   "priority": "P1",
+   "priorityLabel": "즉시 보강 가능",
+   "reasonCode": "GUIDE_OFFICIAL",
+   "reason": "외국인용 생활 가이드 — 고용노동부·법령정보센터(law.go.kr)의 법령·공공 안내가 근거이며 한국어 원문과 같은 1차 출처를 부착할 수 있음",
+   "candidateSources": [
+    {
+     "organization": "고용노동부",
+     "sourceType": "공공 안내",
+     "titleHint": "2026 최저임금·퇴직금(평균임금) 안내",
+     "url": null,
+     "verified": false
+    },
+    {
+     "organization": "법령정보센터(law.go.kr)",
+     "sourceType": "법령",
+     "titleHint": "근로자퇴직급여보장법 · 최저임금법 원문",
+     "url": null,
+     "verified": false
+    }
+   ],
+   "nextAction": "공식 1차 자료 URL을 sources[]에 추가(organization·title·url·usedFor에 본문 인용 항목 명시, publishedDate·checkedAtKst 기록). 기사 수정 시 기준일 문구도 함께 맞춘다."
+  },
+  {
+   "ref": 129,
+   "id": "korea-severance-pay-minimum-wage-calculator-th",
+   "kind": "tip",
+   "badge": "คู่มือแนะนำ",
+   "title": "คำนวณเงินชดเชย เกาหลี (퇴직금) + ค่าจ้างขั้นต่ำ 2569 และค่าจ้างวันหยุดรายสัปดาห์",
+   "publishedAt": "2026-12-20T15:20:00Z",
+   "origCat": null,
+   "lengthNoSpace": 3768,
+   "thin": false,
+   "thinGroup": null,
+   "indexStatus": "index",
+   "inKoArticleSitemap": false,
+   "sitemapNote": "en/th 로컬 경로 별도 등재",
+   "priority": "P1",
+   "priorityLabel": "즉시 보강 가능",
+   "reasonCode": "GUIDE_OFFICIAL",
+   "reason": "외국인용 생활 가이드 — 고용노동부·법령정보센터(law.go.kr)의 법령·공공 안내가 근거이며 한국어 원문과 같은 1차 출처를 부착할 수 있음",
+   "candidateSources": [
+    {
+     "organization": "고용노동부",
+     "sourceType": "공공 안내",
+     "titleHint": "2026 최저임금·퇴직금(평균임금) 안내",
+     "url": null,
+     "verified": false
+    },
+    {
+     "organization": "법령정보센터(law.go.kr)",
+     "sourceType": "법령",
+     "titleHint": "근로자퇴직급여보장법 · 최저임금법 원문",
+     "url": null,
+     "verified": false
+    }
+   ],
+   "nextAction": "공식 1차 자료 URL을 sources[]에 추가(organization·title·url·usedFor에 본문 인용 항목 명시, publishedDate·checkedAtKst 기록). 기사 수정 시 기준일 문구도 함께 맞춘다."
+  },
+  {
+   "ref": 130,
+   "id": "korea-housing-acquisition-tax-calculator-en",
+   "kind": "tip",
+   "badge": "Guide",
+   "title": "Korea Housing Acquisition Tax Calculator: 2026 Rates & First-Time Buyer Relief",
+   "publishedAt": "2026-12-20T15:25:00Z",
+   "origCat": null,
+   "lengthNoSpace": 3140,
+   "thin": false,
+   "thinGroup": null,
+   "indexStatus": "index",
+   "inKoArticleSitemap": false,
+   "sitemapNote": "en/th 로컬 경로 별도 등재",
+   "priority": "P1",
+   "priorityLabel": "즉시 보강 가능",
+   "reasonCode": "GUIDE_OFFICIAL",
+   "reason": "외국인용 생활 가이드 — 행정안전부 지방세·법령정보센터(law.go.kr)의 법령·공공 안내가 근거이며 한국어 원문과 같은 1차 출처를 부착할 수 있음",
+   "candidateSources": [
+    {
+     "organization": "행정안전부 지방세",
+     "sourceType": "법령·공공 안내",
+     "titleHint": "지방세법 취득세 세율·감면 안내(영문판과 동일 근거)",
+     "url": null,
+     "verified": false
+    },
+    {
+     "organization": "법령정보센터(law.go.kr)",
+     "sourceType": "법령",
+     "titleHint": "지방세법 · 지방세특례제한법 원문",
+     "url": null,
+     "verified": false
+    }
+   ],
+   "nextAction": "공식 1차 자료 URL을 sources[]에 추가(organization·title·url·usedFor에 본문 인용 항목 명시, publishedDate·checkedAtKst 기록). 기사 수정 시 기준일 문구도 함께 맞춘다."
+  },
+  {
+   "ref": 131,
+   "id": "korea-housing-acquisition-tax-calculator-th",
+   "kind": "tip",
+   "badge": "คู่มือแนะนำ",
+   "title": "คำนวณภาษีโอนกรรมสิทธิ์บ้านเกาหลี 2569 — อัตรา 1~3% และลดหย่อนบ้านหลังแรก",
+   "publishedAt": "2026-12-20T15:25:00Z",
+   "origCat": null,
+   "lengthNoSpace": 3284,
+   "thin": false,
+   "thinGroup": null,
+   "indexStatus": "index",
+   "inKoArticleSitemap": false,
+   "sitemapNote": "en/th 로컬 경로 별도 등재",
+   "priority": "P1",
+   "priorityLabel": "즉시 보강 가능",
+   "reasonCode": "GUIDE_OFFICIAL",
+   "reason": "외국인용 생활 가이드 — 행정안전부 지방세·법령정보센터(law.go.kr)의 법령·공공 안내가 근거이며 한국어 원문과 같은 1차 출처를 부착할 수 있음",
+   "candidateSources": [
+    {
+     "organization": "행정안전부 지방세",
+     "sourceType": "법령·공공 안내",
+     "titleHint": "지방세법 취득세 세율·감면 안내(태국어판과 동일 근거)",
+     "url": null,
+     "verified": false
+    },
+    {
+     "organization": "법령정보센터(law.go.kr)",
+     "sourceType": "법령",
+     "titleHint": "지방세법 · 지방세특례제한법 원문",
+     "url": null,
+     "verified": false
+    }
+   ],
+   "nextAction": "공식 1차 자료 URL을 sources[]에 추가(organization·title·url·usedFor에 본문 인용 항목 명시, publishedDate·checkedAtKst 기록). 기사 수정 시 기준일 문구도 함께 맞춘다."
+  },
+  {
+   "ref": 132,
+   "id": "dpick-original-20261222-muse-invite",
+   "kind": "tip",
+   "badge": "추천가이드",
+   "title": "메타 뮤즈(Muse) 초대코드 5NINXE — 가입 후 48시간 내 입력 시 10억 토큰 안내",
+   "publishedAt": "2026-12-22T03:55:00Z",
+   "origCat": "ai",
+   "lengthNoSpace": 2120,
+   "thin": false,
+   "thinGroup": null,
+   "indexStatus": "index",
+   "inKoArticleSitemap": true,
+   "priority": "P3",
+   "priorityLabel": "비공개·통합·아카이브 후보",
+   "reasonCode": "SELF_PROMO",
+   "reason": "자체 서비스 소개·초대 코드 안내 — 외부 1차 출처 대상이 아님, 아카이브·노출 정책 결정 필요",
+   "candidateSources": [],
+   "nextAction": "외부 1차 출처 대상이 아니므로 출처 항목을 넣지 않고, 아카이브·노출 유지·비공개 중 정책 결정. 유지 시 자체 서비스 안내 문서임을 밝히는 문구만 검토."
+  },
+  {
+   "ref": 133,
+   "id": "dpick-original-20261222-pickle-invite-2",
+   "kind": "tip",
+   "badge": "추천가이드",
+   "title": "AI 비서 [서비스명] 실사용 입문 가이드 — 처음 설정·활용 팁과 자주 묻는 질문 12 (초대 코드 WNF8F434XM4N)",
+   "titleRedactedToken": true,
+   "publishedAt": "2026-12-22T04:55:00Z",
+   "origCat": "ai",
+   "lengthNoSpace": 1924,
+   "thin": false,
+   "thinGroup": null,
+   "indexStatus": "index",
+   "inKoArticleSitemap": true,
+   "priority": "P3",
+   "priorityLabel": "비공개·통합·아카이브 후보",
+   "reasonCode": "SELF_PROMO",
+   "reason": "자체 서비스 소개·초대 코드 안내 — 외부 1차 출처 대상이 아님, 아카이브·노출 정책 결정 필요",
+   "candidateSources": [],
+   "nextAction": "외부 1차 출처 대상이 아니므로 출처 항목을 넣지 않고, 아카이브·노출 유지·비공개 중 정책 결정. 유지 시 자체 서비스 안내 문서임을 밝히는 문구만 검토."
+  },
+  {
+   "ref": 134,
+   "id": "dpick-original-20261220-morning-brief",
+   "kind": "briefing",
+   "badge": "브리핑",
+   "title": "12월 20일 오늘의 이슈·알뜰 특가 핵심 3줄 요약",
+   "publishedAt": "2026-12-19T23:30:00Z",
+   "origCat": "briefing",
+   "lengthNoSpace": 807,
+   "thin": true,
+   "thinGroup": "other_1220_legacy",
+   "indexStatus": "index",
+   "inKoArticleSitemap": true,
+   "priority": "P3",
+   "priorityLabel": "비공개·통합·아카이브 후보",
+   "reasonCode": "BRIEFING_INTEGRATE",
+   "reason": "자사 기사를 요약한 아침 브리핑 — 외부 출처보다 내부 기사 연결이 맞음, 통합·아카이브 후보",
+   "candidateSources": [],
+   "nextAction": "자사 기사 요약 편집물 — 외부 출처 대신 인용한 자사 기사 내부 링크를 정리하고, 유사 브리핑과 통합하거나 아카이브 처리할지 결정."
+  },
+  {
+   "ref": 135,
+   "id": "dpick-original-20261221-morning-briefing",
+   "kind": "briefing",
+   "badge": "브리핑",
+   "title": "12월 21일 월요일 아침, 제철 감귤 8,980원·기모 내의 79%·에픽 무료 게임…오늘의 이슈·특가 3줄 요약",
+   "publishedAt": "2026-12-20T23:30:00Z",
+   "origCat": "briefing",
+   "lengthNoSpace": 1827,
+   "thin": false,
+   "thinGroup": null,
+   "indexStatus": "index",
+   "inKoArticleSitemap": true,
+   "priority": "P3",
+   "priorityLabel": "비공개·통합·아카이브 후보",
+   "reasonCode": "BRIEFING_INTEGRATE",
+   "reason": "자사 기사를 요약한 아침 브리핑 — 외부 출처보다 내부 기사 연결이 맞음, 통합·아카이브 후보",
+   "candidateSources": [],
+   "nextAction": "자사 기사 요약 편집물 — 외부 출처 대신 인용한 자사 기사 내부 링크를 정리하고, 유사 브리핑과 통합하거나 아카이브 처리할지 결정."
+  },
+  {
+   "ref": 136,
+   "id": "dpick-original-20261221-lunch-tip",
+   "kind": "original",
+   "badge": "생활꿀팁",
+   "title": "연말·새해 대출 이자 줄이는 5가지 — 중도상환수수료·금리인하요구권·대환대출 갈아타기",
+   "publishedAt": "2026-12-21T03:30:00Z",
+   "origCat": "economy",
+   "lengthNoSpace": 4631,
+   "thin": false,
+   "thinGroup": null,
+   "indexStatus": "index",
+   "inKoArticleSitemap": true,
+   "priority": "P1",
+   "priorityLabel": "즉시 보강 가능",
+   "reasonCode": "ORIGINAL_OFFICIAL",
+   "reason": "기관 안내·법령을 근거로 작성한 오리지널 — 법령정보센터(law.go.kr)·금융위원회·한국은행 공식 자료를 부착할 수 있음",
+   "candidateSources": [
+    {
+     "organization": "법령정보센터(law.go.kr)",
+     "sourceType": "법령",
+     "titleHint": "은행법 제30조의2 · 은행법 시행령 제18조의4(금리인하요구권)",
+     "url": null,
+     "verified": false
+    },
+    {
+     "organization": "금융위원회",
+     "sourceType": "공공 보도자료",
+     "titleHint": "금리인하요구권 수용률·제도 안내",
+     "url": null,
+     "verified": false
+    },
+    {
+     "organization": "한국은행",
+     "sourceType": "공공 보도자료",
+     "titleHint": "금융통화위원회 기준금리 결정(2026.11.26)",
+     "url": null,
+     "verified": false
+    },
+    {
+     "organization": "금융감독원",
+     "sourceType": "공공 통계",
+     "titleHint": "금리인하요구권 수용률 통계",
+     "url": null,
+     "verified": false
+    },
+    {
+     "organization": "주택금융공사·금융위원회",
+     "sourceType": "공공 안내",
+     "titleHint": "2027년 전세대출 보증·DSR 제도 변경 안내",
+     "url": null,
+     "verified": false
+    }
+   ],
+   "nextAction": "공식 1차 자료 URL을 sources[]에 추가(organization·title·url·usedFor에 본문 인용 항목 명시, publishedDate·checkedAtKst 기록). 기사 수정 시 기준일 문구도 함께 맞춘다."
+  }
+ ],
+ "validation": {
+  "reconciliation": {
+   "duplicateIds": 0,
+   "kindSumMatches": true,
+   "prioritySumMatches": true,
+   "reasonCodeSum": 136,
+   "auditWithoutSources": 136,
+   "idSetEqualsAuditLive": true
+  },
+  "bannedInternalNameScan": {
+   "scope": "분류 JSON·문서의 작성 문구 전체. 공개 기사 id 슬러그(기존 발행분)는 검사 전에 가림. 토큰 문자열 자체는 문서에 남기지 않음.",
+   "koreanInternalNameTokens": {
+    "tokenCount": 7,
+    "hits": 0,
+    "detail": "토큰 문자열 자체는 문서에 남기지 않음"
+   },
+   "englishInternalNameTokens": {
+    "tokenCount": 3,
+    "hitsInAuthoredText": 0,
+    "detail": "토큰 문자열 자체는 문서에 남기지 않음"
+   },
+   "publicArticleIdsWithTokenSubstring": [
+    "dpick-coupang-winter-20261221-08-analog-tv-christmas-ornament-lamp",
+    "dpick-original-20261220-pickle-invite",
+    "dpick-original-20261222-pickle-invite-2"
+   ],
+   "publicArticleIdsWithTokenSubstringCount": 3,
+   "redactedPublicTitles": 2,
+   "result": "작성 문구 내 내부 명칭 0건(한글 7종·영문 3종 토큰 모두 0). 다만 기존에 발행된 공개 기사 id 슬러그 3건에만 영문 토큰 부분문자열이 들어 있다(공개 기사 식별자라 바꿀 수 없고 새로 쓴 문구가 아님 — 목록은 publicArticleIdsWithTokenSubstring). 공개 기사 제목 중 토큰이 든 2건은 [서비스명]으로 가렸다."
+  },
+  "forbiddenPressScan": {
+   "checkedTokens": 14,
+   "hits": 0,
+   "result": "금지 언론사 0건 — 출처 후보·본문·설명 어디에도 금지 언론사명·도메인이 없다."
+  },
+  "forbiddenKeywordScan": {
+   "checkedTokenCount": 4,
+   "hits": 0,
+   "result": "감사 keywordScan의 금지 키워드 4종 0건."
+  },
+  "liveUntouched": {
+   "articlesUrl": "https://dpick.net/data/articles.json",
+   "liveHttpNow": 200,
+   "bytes": 9695258,
+   "liveSha256Now": "d96da2589f161f51b6a4768f34328b8880ca9cda152cf0e2826aef64e3f36c36",
+   "snapshotSha256": "d96da2589f161f51b6a4768f34328b8880ca9cda152cf0e2826aef64e3f36c36",
+   "sameAsSnapshot": true,
+   "auditWithoutSources": 136,
+   "triageItems": 136,
+   "idSetDiffEmpty": true,
+   "manifestChanged": false
+  },
+  "manifestNote": "data/manifest.json 무변경 — 이 커밋은 data/dpick-missing-sources-triage-20261231.json·.md 두 파일만 추가한다."
+ }
+}
