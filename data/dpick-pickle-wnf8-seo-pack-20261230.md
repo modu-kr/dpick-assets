@@ -1,6 +1,6 @@
 # 피클 초대 SEO 콘텐츠 팩 — 초대장 안내·비교 글 2편 + Q&A 3종 (ko · en)
 
-- 작성: 디픽넷 편집팀 (AI 보조) · 기준일 2026-12-30 · 생성 2026-12-30 08:50 KST
+- 작성: 디픽넷 편집팀 (AI 보조) · 기준일 2026-12-30 · 생성 2026-12-30 12:20 KST
 - 대상: 피클 초대 랜딩의 한국어·영문 페이지 (주소는 JSON 메타데이터 `targetUrl`·`targetUrlEn` 값)
 - 같은 내용의 JSON: `data/dpick-pickle-wnf8-seo-pack-20261230.json` (`dpick-pickle-invite-seo-pack/v1`)
 - 상태: 발행 전 초안. 제목·문구·표는 그대로 쓸 수 있고, 발행 경로만 정해지면 됩니다.
@@ -12,7 +12,7 @@
 - **대가성 안내**: 초대 링크로 가입을 마치면 가입한 분과 링크 주인 모두 전체 초기화 티켓을 받기 때문에, 각 글·Q&A 아래에 대가성 안내와 비공식 안내를 붙였습니다. 발행본에서도 그대로 보여 주세요.
 - **무료·사기 주의**: 가입과 초대는 무료, 카드 등록 없음. 돈·비밀번호·문자 인증번호를 요구하면 사기라는 문구를 유지합니다.
 - **사실 기준**: 지원 언어·화면 표시·티켓 수량·요금은 앱 화면이 기준. 본문의 부탁 예시는 이해를 돕기 위한 예시이고, 결과는 연결한 서비스와 상황에 따라 달라집니다.
-- **내부링크**: 2026-12-30 실측 HTTP 200인 경로만 넣었습니다(`/`, `/en`, `/en/playground`, `/pickle`, `/calc`, `/calc/unit-price`, `/calc/customs-duty`, `/calc/esim-data`). `/en/calc`·`/en/pickle`은 404라 영문 링크에서 뺐습니다.
+- **내부링크**: 2026-12-30 실측 HTTP 200인 경로만 넣었습니다(`/`, `/en`, `/en/playground`, `/pickle`, `/playground`, `/calc`, `/calc/unit-price`, `/calc/customs-duty`, `/calc/esim-data`). `/en/calc`·`/en/pickle`은 404라 영문 링크에서 뺐습니다.
 - **금지 항목**: 개인정보(실명·이메일·전화번호), 거주 지역명, 내부 호칭, 내부 문서번호, 자동 반복·부정 트래픽 유도 문구 0건.
 
 ---
@@ -708,7 +708,7 @@ Complete signup through the invite link and both you and the link owner receive 
 
 **허브 내부링크:** `/pickle`, `/`, `/calc`, `/playground`
 
-**고지:** 본 안내에는 피클 초대 링크가 포함되어 있으며, 가입을 마치면 가입한 분과 링크 주인 모두 전체 초기화 티켓을 받습니다(대가성 안내). 피클 공식 페이지가 아닌 디픽넷의 비공식 안내이며, 혜택·조건·지원 언어는 앱 화면이 기준입니다. 가입과 초대는 무료이고 카드 등록이 필요 없습니다.
+**고지:** 본 안내에는 피클 초대 링크가 포함되어 있으며, 가입을 마치면 가입한 분과 링크 주인 모두 전체 초기화 티켓을 받습니다(대가성 안내). 피클 공식 페이지가 아닌 디픽넷의 비공식 안내이며, 혜택·조건·지원 언어는 앱 화면이 기준입니다. 가입과 초대는 무료이고 카드 등록이 필요 없습니다. 돈이나 비밀번호, 문자 인증번호를 요구하면 사기이니 응하지 마세요.
 
 ### English
 
@@ -765,7 +765,7 @@ The invite attaches during signup. If you already have an account, check the inv
 
 **허브 내부링크:** `/pickle`, `/en`, `/en/playground`, `/`
 
-**고지:** This answer contains a Pickle invite link (referral disclosure): completing signup gives both the new member and the link owner full reset tickets. It is an unofficial DPick.net guide, not an official Pickle page; benefits, terms and languages follow the app. Signups and invites are free, with no card needed.
+**고지:** This answer contains a Pickle invite link (referral disclosure): completing signup gives both the new member and the link owner full reset tickets. It is an unofficial DPick.net guide, not an official Pickle page; benefits, terms and languages follow the app. Signups and invites are free, with no card needed. If anyone asks for money, a password or a text verification code, that is a scam — do not share it.
 
 **영문 SEO 보강안**
 
@@ -838,8 +838,8 @@ The invite attaches during signup. If you already have an account, check the inv
 - 결제·예약처럼 되돌리기 어려운 일은 무엇을 얼마에 할지 먼저 보여 주고, 동의한 범위에서만 진행해요.
 - 대화 내용은 답변을 만들기 위해 AI 처리 제공자에게 전달될 수 있어요. 공개된 개인정보 처리방침은 대화·기억의 판매나 광고 활용을 배제하고 있어요.
 - 운영·문제 해결·안전 대응·법적 의무를 위해 권한 있는 직원이 기록을 열람할 수 있고, 내부 열람은 인증과 감사 기록을 거쳐요.
-- 대화·작업 기록은 앱의 My Pickle 탭 → My account에 있는 개선 참여 설정이 켜져 있을 때만 모델 학습에 쓰여요. 메모리 파일, 카메라 화면, 연결 계정 데이터, 저장한 카드와 로그인 정보는 학습에 쓰지 않아요.
-- 다른 사람과의 공유는 연락처마다 공유 단계로 따로 정하고, My Pickle 탭의 Privacy에서 전체 수준을 조절할 수 있어요.
+- 대화·작업 기록은 앱의 나의 피클 탭 → 내 계정 → 피클 개선에 함께하기 설정이 켜져 있을 때만 모델 학습에 쓰여요. 메모리 파일, 카메라 화면, 연결 계정 데이터, 저장한 카드와 로그인 정보는 학습에 쓰지 않아요.
+- 다른 사람과의 공유는 연락처마다 공유 단계로 따로 정하고, 나의 피클 탭 → 정보 공개 범위 설정에서 전체 수준을 조절할 수 있어요.
 - 연결한 서비스 접근은 정한 기간(1~30일) 동안만 유지되고, 앱을 열면 기간이 다시 시작돼요. 기간이 끝나면 저장된 정보는 남지만 쓸 수 없어요.
 - 앱에서 연결을 끊으면 저장된 연결 정보는 삭제돼요. 다만 대화와 기억에 남은 내용은 그대로 남아요.
 
@@ -880,7 +880,7 @@ The invite attaches during signup. If you already have an account, check the inv
 
 **허브 내부링크:** `/pickle`, `/`, `/calc`, `/playground`
 
-**고지:** 본 안내에는 피클 초대 링크가 포함되어 있으며, 가입을 마치면 가입한 분과 링크 주인 모두 전체 초기화 티켓을 받습니다(대가성 안내). 피클 공식 페이지가 아닌 디픽넷의 비공식 안내이며, 혜택·조건·지원 언어는 앱 화면이 기준입니다. 가입과 초대는 무료이고 카드 등록이 필요 없습니다.
+**고지:** 본 안내에는 피클 초대 링크가 포함되어 있으며, 가입을 마치면 가입한 분과 링크 주인 모두 전체 초기화 티켓을 받습니다(대가성 안내). 피클 공식 페이지가 아닌 디픽넷의 비공식 안내이며, 혜택·조건·지원 언어는 앱 화면이 기준입니다. 가입과 초대는 무료이고 카드 등록이 필요 없습니다. 돈이나 비밀번호, 문자 인증번호를 요구하면 사기이니 응하지 마세요.
 
 ### English
 
@@ -958,7 +958,7 @@ To use saved cards or connections on the computer for the first time, you set up
 
 **허브 내부링크:** `/pickle`, `/en`, `/en/playground`, `/`
 
-**고지:** This answer contains a Pickle invite link (referral disclosure): completing signup gives both the new member and the link owner full reset tickets. It is an unofficial DPick.net guide, not an official Pickle page; benefits, terms and languages follow the app. Signups and invites are free, with no card needed.
+**고지:** This answer contains a Pickle invite link (referral disclosure): completing signup gives both the new member and the link owner full reset tickets. It is an unofficial DPick.net guide, not an official Pickle page; benefits, terms and languages follow the app. Signups and invites are free, with no card needed. If anyone asks for money, a password or a text verification code, that is a scam — do not share it.
 
 **영문 SEO 보강안**
 
@@ -1007,7 +1007,7 @@ To use saved cards or connections on the computer for the first time, you set up
 
 **허브 내부링크:** `/en`, `/pickle`
 
-**고지:** 본 안내에는 피클 초대 링크가 포함되어 있으며, 가입을 마치면 가입한 분과 링크 주인 모두 전체 초기화 티켓을 받습니다(대가성 안내). 피클 공식 페이지가 아닌 디픽넷의 비공식 안내이며, 혜택·조건·지원 언어는 앱 화면이 기준입니다. 가입과 초대는 무료이고 카드 등록이 필요 없습니다.
+**고지:** 본 안내에는 피클 초대 링크가 포함되어 있으며, 가입을 마치면 가입한 분과 링크 주인 모두 전체 초기화 티켓을 받습니다(대가성 안내). 피클 공식 페이지가 아닌 디픽넷의 비공식 안내이며, 혜택·조건·지원 언어는 앱 화면이 기준입니다. 가입과 초대는 무료이고 카드 등록이 필요 없습니다. 돈이나 비밀번호, 문자 인증번호를 요구하면 사기이니 응하지 마세요.
 
 ### English
 
@@ -1083,7 +1083,7 @@ No. DPick.net is an unofficial guide to Pickle and its invite perk. This page in
 
 **허브 내부링크:** `/en`, `/en/playground`, `/pickle`, `/`
 
-**고지:** This answer contains a Pickle invite link (referral disclosure): completing signup gives both the new member and the link owner full reset tickets. It is an unofficial DPick.net guide, not an official Pickle page; benefits, terms and languages follow the app. Signups and invites are free, with no card needed.
+**고지:** This answer contains a Pickle invite link (referral disclosure): completing signup gives both the new member and the link owner full reset tickets. It is an unofficial DPick.net guide, not an official Pickle page; benefits, terms and languages follow the app. Signups and invites are free, with no card needed. If anyone asks for money, a password or a text verification code, that is a scam — do not share it.
 
 **영문 SEO 보강안**
 
