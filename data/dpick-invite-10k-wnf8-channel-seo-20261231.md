@@ -2,7 +2,7 @@
 
 > 초대장 검색노출 10,000명 프로젝트 — WNF8 /invite-code/ 사람 유입 채널 10곳 · 롱테일 키워드·FAQ·JSON-LD 보강안 · 3개 페이지 균형 원고
 >
-- 작성: 디픽넷 편집팀 (AI 보조) · 기준일 2026-12-31 · 생성 2026-12-31 04:26 KST
+- 작성: 디픽넷 편집팀 (AI 보조) · 기준일 2026-12-31 · 생성 2026-12-31 04:34 KST
 - 같은 내용의 JSON: `data/dpick-invite-10k-wnf8-channel-seo-20261231.json` (`dpick-invite-10k-channel-seo/v1`)
 - 상태: 스테이징(검토용) — 외부 게시·라이브 반영은 별도 확인 후
 - 대상 페이지: `https://ai-pickle.github.io/invite-code/` (초대 코드 WNF8F434XM4N 전용)
@@ -194,7 +194,7 @@
 링크: https://pickle.com/i/WNF8F434XM4N
 ```
 
-- 링크 1줄(공식 링크 전용): [가입하기](https://pickle.com/i/WNF8F434XM4N)
+- 링크 1줄(공식 링크 전용): [가입하기](https://pickle.com/i/WNF8F434XM4N) · 즉시 대체 B안(https://dpick.net/pickle/wnf8f434xm4n)과 A안(https://ai-pickle.github.io/invite-code/)은 '외부 모음 페이지 링크 금지' 규정 때문에 이 게시판에서는 사용 금지
 
 ### C6. 드림보트 (Dreamboat)
 
