@@ -21,7 +21,7 @@
  "cdnBaseMain": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main",
  "imagesRepoPath": "assets/images/2026-12-30",
  "imageNotice": "본 이미지는 이해를 돕기 위한 AI 생성 연출 이미지입니다.",
- "revision": "v1 (2026-12-30) — 디픽레시피 15호 동태찌개·16호 연근조림 신규 2편(라이브 1~14호 및 외부 기전달 꼬막 무침과 메뉴·주재료 비중복, 꼬막·시금치·달래 무침 미사용) + 라이브 1~10호 1차 공공 출처 보강 패치(recipes_1_10_source_patch, 30개 URL 전부 HTTP 200). 1차 공공 출처: 농촌진흥청 농사로(동태찌개·연근조림·이달의 수산물·이달의 식재료 등), 수산물안전정보서비스(해양수산부·국립수산물품질관리원), 해양수산부 어식백세 보도자료, 식품안전나라(식품의약품안전처: 나트륨 줄인 조리법·나트륨 정보·식중독 예방). data/manifest.json 무변경.",
+ "revision": "v1 (2026-12-30) — 디픽레시피 15호 동태찌개·16호 연근조림 신규 2편(라이브 1~14호 및 외부 기전달 꼬막 무침과 메뉴·주재료 비중복, 꼬막·시금치·달래 무침 미사용) + 라이브 1~10호 1차 공공 출처 보강 패치(recipes_1_10_source_patch, 10개 항목 33개 출처 엔트리·34개 고유 URL 전부 HTTP 200). 1차 공공 출처: 농촌진흥청 농사로(동태찌개·연근조림·이달의 수산물·이달의 식재료 등), 수산물안전정보서비스(해양수산부·국립수산물품질관리원), 해양수산부 어식백세 보도자료, 식품안전나라(식품의약품안전처: 나트륨 줄인 조리법·나트륨 정보·식중독 예방). data/manifest.json 무변경.",
  "newRecipesNote": "15호 동태찌개(찌개)·16호 연근조림(조림 반찬). 기존 1~14호 메뉴(닭볶음탕·돼지고기 김치찌개·제육볶음·된장찌개·계란말이·참치 김치볶음밥·소고기 미역국·간장 감자조림·간장 어묵볶음·바지락 순두부찌개·소고기 양지 떡국·굴국밥·소고기무국·꼬막무침)와 겹치지 않으며, 꼬막·시금치·달래를 주재료로 하지 않는다. 이미지는 assets/images/2026-12-30/dpick-recipe-15-1~3.webp·dpick-recipe-16-1~3.webp(1344×756 WebP q82, EXIF 0, 6장 고유 해시).",
  "articles": [
   {
@@ -944,7 +944,8 @@
   "applyInstructions": "각 항목의 sources 배열로 라이브 글의 sources 필드를 교체한다. 본문·이미지·수치·checkedAtKst는 변경하지 않는다(원하면 각 항목의 recommendedCheckedAtKst로 갱신 가능).",
   "entryCount": 10,
   "totalSourceEntries": 33,
-  "uniqueSourceUrls": 34,
+  "uniqueSourceUrlsInPatch": 26,
+  "uniqueSourceUrlsInDeliverable": 34,
   "urlCheck": "전 항목 curl HTTP 200 확인(2026-12-30 13:10~13:25 KST)",
   "domainMix": {
    "nongsaro.go.kr": 16,
