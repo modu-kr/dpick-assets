@@ -1,0 +1,445 @@
+{
+  "project": "디픽넷 놀이터 숨은그림찾기 9탄 리뉴얼 — 파스텔 톤 플랫-셀 일체형 샘플 ⑨ (햇살 가득한 동네 빨래방·코인세탁소)",
+  "patchId": "dpick-hidden-v2-sample09-20261231",
+  "generatedAt": "2026-12-31T05:27:30+09:00",
+  "generatedBy": "DPick.net Editorial",
+  "staging": true,
+  "request": {
+    "brief": "숨은그림 찾기 9탄 파스텔 일체형 샘플 1장 + 하단 트레이용 1:1 크롭 아이콘 5장 제작·스테이징",
+    "principles": [
+      "화풍: 깔끔하고 눈 편한 파스텔 톤 플랫-셀 현대 일러스트. 미세 소품·파편·그레인 0건, 중간 밀도의 햇살 가득한 동네 빨래방·코인세탁소",
+      "구도: 가로 폭 좌우 끝까지 꽉 차게(16:9, 1344×756, 여백/테두리 0)",
+      "타깃 5개 통합: 밝은 누끼 스티커 금지 — 배경과 같은 색감·선 굵기·그림자(보호색·실루엣 동화)로 배경+아이템 일체형",
+      "1탄(한강 소풍)·2탄(북카페 창가)·3탄(동네 베이커리 키친)·4탄(베란다 온실 정원)·5탄(문구점·화방)·6탄(거실·취미방)·7탄(꽃집·플라워 샵)·8탄(도예·공방 선반)과 다른 완전히 새로운 테마: 햇살 가득한 동네 빨래방·코인세탁소",
+      "9탄 필수: 최종 원본에서 5개 숨은 아이템 영역을 정사각형 1:1로 크롭한 256×256 WebP q85 아이콘 5장 분리"
+    ]
+  },
+  "basedOn": {
+    "repo": "modu-kr/dpick-assets",
+    "branch": "main",
+    "baseCommit": "f5a0e0e03fa9af88892a75150d7d30012a0da71c (main head at build time, 2026-12-30T20:18:57Z)",
+    "reference": "1~8탄(2탄 54fa1fd8·3탄 c10af343·4탄 1025d6f0·5탄·6탄 f37bc3cf·7탄 7ed90192·8탄 f5a0e0e0)과 다른 테마. data/manifest.json 과 라이브 게임 파일은 일절 수정하지 않음.",
+    "pipelineRefs": [
+      "assets/images/playground-samples/hidden-v2-sample09.webp",
+      "assets/images/playground-samples/hidden-v2-sample09-solution.webp",
+      "assets/images/playground-samples/hidden-v2-sample09-icon-1.webp",
+      "assets/images/playground-samples/hidden-v2-sample09-icon-2.webp",
+      "assets/images/playground-samples/hidden-v2-sample09-icon-3.webp",
+      "assets/images/playground-samples/hidden-v2-sample09-icon-4.webp",
+      "assets/images/playground-samples/hidden-v2-sample09-icon-5.webp"
+    ]
+  },
+  "scene": {
+    "id": "hidden-v2-sample09",
+    "title": "햇살 가득한 동네 빨래방·코인세탁소",
+    "titleEn": "Sunny Neighborhood Laundromat & Coin Laundry",
+    "theme": "bright sunny neighborhood laundromat and coin laundry interior — pastel flat-cel integrated edition",
+    "mode": "hidden-v2-sample",
+    "imageWebp": "playground-samples/hidden-v2-sample09.webp",
+    "imageRepoPath": "assets/images/playground-samples/hidden-v2-sample09.webp",
+    "solutionWebp": "playground-samples/hidden-v2-sample09-solution.webp",
+    "solutionRepoPath": "assets/images/playground-samples/hidden-v2-sample09-solution.webp",
+    "width": 1344,
+    "height": 756,
+    "aspect": "16:9",
+    "fullBleed": true,
+    "opaque": true,
+    "alpha": null,
+    "targetCount": 5,
+    "difficulty": "중상 (medium-hard)",
+    "imageSha256": "9f14d46fc8395088a9860333c207fc64d4f2335f4d5dcc4727b7528a57acc653",
+    "imageBytes": 80000,
+    "imageQuality": 85,
+    "iconSize": [
+      256,
+      256
+    ],
+    "iconQuality": 85,
+    "note": "RGB 100% 불투명(알파 없음), 파스텔 톤 플랫-셀 AI 일러스트, 16:9 풀블리드(좌우·상하 여백/테두리 0). 텍스트·간판·로고·워터마크·인물 없음. 숨은 아이템 5개는 배경과 같은 팔레트·같은 선 굵기·같은 그림자로 일체형 묘사.",
+    "styleCheck": {
+      "palette": "크림·소프트 버터 옐로·블러시 피치·세이지 그린·더스티 민트·소프트 라벤더·파스텔 스카이 블루·따뜻한 라이트 오크·허니 스트로 (파스텔)",
+      "line": "일정한 굵기의 따뜻한 브라운 외곽선, 플랫 셀 채색 + 1단계 부드러운 셰이딩",
+      "clutter": "미세 소품·파편·그레인/노이즈 0건. 창가 커튼·화분·창가 벤치, 파스텔 세탁기 3대·건조기 2대, 원목 빨래 접는 테이블·세제통, 라탄 빨래 바구니 중심의 중간 밀도",
+      "text": "글자·숫자·간판·로고·워터마크 0건 (세탁기·건조기 제어판·세제통 모두 무문자)",
+      "edges": "상하좌우 4변 모두 그림이 끝까지 채움 — 실측 순백(>=248) 테두리 fraction 상/하/좌/우 모두 0.0"
+    }
+  },
+  "targets": [
+    {
+      "key": "sample09-1",
+      "num": 1,
+      "name": "빨래집게",
+      "nameEn": "Wooden Clothespin",
+      "short": "빨래집게",
+      "shortEn": "Clothespin",
+      "hint": "작업대 왼쪽 앞쪽에 비스듬히 놓인 허니빛 원목 빨래집게. 라이트 오크 테이블과 같은 색·결이라 잘 녹아 있어요.",
+      "hintEn": "A honey-wood wooden clothespin with a small spring lying flat near the left front edge of the light-oak folding table; its honey tone matches the tabletop.",
+      "iconWebp": "assets/images/playground-samples/hidden-v2-sample09-icon-1.webp",
+      "iconRepoPath": "assets/images/playground-samples/hidden-v2-sample09-icon-1.webp",
+      "iconWidth": 256,
+      "iconHeight": 256,
+      "iconSha256": "e8a154ece1ba4aa3b911230a9a3a2c46bb2d9629935ded94775bf02aea0fe9a1",
+      "iconBytes": 3970,
+      "x": 0.3776,
+      "y": 0.6343,
+      "ringPx": 48,
+      "r": 0.0357,
+      "xPercent": 37.76,
+      "yPercent": 63.43,
+      "rPercent": 3.57,
+      "bboxPx": [
+        472,
+        461,
+        543,
+        498
+      ],
+      "bboxNote": "집게 왼쪽 끝~오른쪽 끝, 꼭대기~아래 끝",
+      "sizePx": [
+        71,
+        37
+      ],
+      "sizePercent": {
+        "w": 5.28,
+        "h": 4.89
+      },
+      "cropBox": [
+        456,
+        428,
+        104,
+        104
+      ],
+      "cropBoxNote": "cropBox [x, y, w, h] — 1344x756 원본 픽셀 기준 1:1 정사각형 크롭(아이콘 256x256으로 확대 저장, 내용은 원본과 100% 동일)",
+      "cropCenterPx": [
+        507.5,
+        479.5
+      ],
+      "difficulty": "중상",
+      "note": "작업대 왼쪽 앞쪽에 놓인 허니빛 원목 빨래집게(작은 금속 스프링)",
+      "noteEn": "Honey-wood wooden clothespin with a small metal spring lying flat near the left front edge of the light-oak folding table"
+    },
+    {
+      "key": "sample09-2",
+      "num": 2,
+      "name": "세제 스푼",
+      "nameEn": "Detergent Scoop",
+      "short": "세제 스푼",
+      "shortEn": "Scoop",
+      "hint": "작업대 가운데, 파스텔 블루 세제통 바로 옆에 놓인 블러시 피치빛 계량 스푼. 따뜻한 벽 그림자와 비슷한 분홍 계열이라 잘 안 띄어요.",
+      "hintEn": "A small blush-peach plastic measuring scoop with a short handle lying on the folding table right beside the dusty-blue detergent bottle; its peachy blush blends with the warm wall shade.",
+      "iconWebp": "assets/images/playground-samples/hidden-v2-sample09-icon-2.webp",
+      "iconRepoPath": "assets/images/playground-samples/hidden-v2-sample09-icon-2.webp",
+      "iconWidth": 256,
+      "iconHeight": 256,
+      "iconSha256": "f0297fe64bdee9a28b1e386f8dc4b0ffabf5f92a908e858812573e6793303d1b",
+      "iconBytes": 4472,
+      "x": 0.5818,
+      "y": 0.6343,
+      "ringPx": 50,
+      "r": 0.0372,
+      "xPercent": 58.18,
+      "yPercent": 63.43,
+      "rPercent": 3.72,
+      "bboxPx": [
+        743,
+        461,
+        821,
+        498
+      ],
+      "bboxNote": "스푼 통 왼쪽 끝~손잡이 오른쪽 끝, 입구 꼭대기~바닥까지",
+      "sizePx": [
+        78,
+        37
+      ],
+      "sizePercent": {
+        "w": 5.8,
+        "h": 4.89
+      },
+      "cropBox": [
+        726,
+        424,
+        112,
+        112
+      ],
+      "cropBoxNote": "cropBox [x, y, w, h] — 1344x756 원본 픽셀 기준 1:1 정사각형 크롭(아이콘 256x256으로 확대 저장, 내용은 원본과 100% 동일)",
+      "cropCenterPx": [
+        782.0,
+        479.5
+      ],
+      "difficulty": "중",
+      "note": "작업대 가운데 세제통 옆에 놓인 블러시 피치빛 계량 스푼",
+      "noteEn": "Small blush-peach plastic measuring scoop with a short handle lying on the folding table beside the dusty-blue detergent bottle"
+    },
+    {
+      "key": "sample09-3",
+      "num": 3,
+      "name": "접힌 타월",
+      "nameEn": "Folded Towel",
+      "short": "접힌 타월",
+      "shortEn": "Folded Towel",
+      "hint": "창가 벤치 세이지빛 방석 왼쪽 끝에 가지런히 접혀 놓인 더스티 민트 타월. 방석과 비슷한 파스텔 초록 계열이라 한눈에 잘 안 들어와요.",
+      "hintEn": "A neatly folded dusty-mint towel sitting on the left end of the sage-green bench cushion under the window; its mint tone blends with the cushion.",
+      "iconWebp": "assets/images/playground-samples/hidden-v2-sample09-icon-3.webp",
+      "iconRepoPath": "assets/images/playground-samples/hidden-v2-sample09-icon-3.webp",
+      "iconWidth": 256,
+      "iconHeight": 256,
+      "iconSha256": "332fa11a403cfacc9387050ef1ffff19f7cba1993771ed5de081f8a136e17143",
+      "iconBytes": 6582,
+      "x": 0.1399,
+      "y": 0.6574,
+      "ringPx": 88,
+      "r": 0.0655,
+      "xPercent": 13.99,
+      "yPercent": 65.74,
+      "rPercent": 6.55,
+      "bboxPx": [
+        114,
+        466,
+        262,
+        528
+      ],
+      "bboxNote": "타월 왼쪽 끝~오른쪽 끝, 접힌 꼭대기~아래 끝",
+      "sizePx": [
+        148,
+        62
+      ],
+      "sizePercent": {
+        "w": 11.01,
+        "h": 8.2
+      },
+      "cropBox": [
+        94,
+        403,
+        188,
+        188
+      ],
+      "cropBoxNote": "cropBox [x, y, w, h] — 1344x756 원본 픽셀 기준 1:1 정사각형 크롭(아이콘 256x256으로 확대 저장, 내용은 원본과 100% 동일)",
+      "cropCenterPx": [
+        188.0,
+        497.0
+      ],
+      "difficulty": "중상",
+      "note": "창가 벤치 세이지빛 방석 왼쪽 끝에 접혀 놓인 더스티 민트 타월",
+      "noteEn": "Neatly folded dusty-mint towel on the left end of the sage-green bench cushion under the window"
+    },
+    {
+      "key": "sample09-4",
+      "num": 4,
+      "name": "양말",
+      "nameEn": "Single Sock",
+      "short": "양말",
+      "shortEn": "Sock",
+      "hint": "라탄 빨래 바구니 오른쪽 테두리 위에 걸쳐 축 늘어진 소프트 라벤더빛 양말 한 짝. 바구니 속 빨래와 같은 색이라 잘 녹아 있어요.",
+      "hintEn": "A single soft lavender sock draped over the right rim of the woven rattan laundry basket and hanging down the outside; its lavender matches the loose clothes inside the basket.",
+      "iconWebp": "assets/images/playground-samples/hidden-v2-sample09-icon-4.webp",
+      "iconRepoPath": "assets/images/playground-samples/hidden-v2-sample09-icon-4.webp",
+      "iconWidth": 256,
+      "iconHeight": 256,
+      "iconSha256": "6149b2aeaaa16cbac02310bc57aad6e8ded54148144de7a08326e418a97b2ab1",
+      "iconBytes": 8092,
+      "x": 0.7991,
+      "y": 0.8532,
+      "ringPx": 66,
+      "r": 0.0491,
+      "xPercent": 79.91,
+      "yPercent": 85.32,
+      "rPercent": 4.91,
+      "bboxPx": [
+        1046,
+        594,
+        1102,
+        696
+      ],
+      "bboxNote": "양말 커프 왼쪽 끝~뒤꿈치 오른쪽 끝, 커프 꼭대기~발끝 아래까지",
+      "sizePx": [
+        56,
+        102
+      ],
+      "sizePercent": {
+        "w": 4.17,
+        "h": 13.49
+      },
+      "cropBox": [
+        1008,
+        579,
+        132,
+        132
+      ],
+      "cropBoxNote": "cropBox [x, y, w, h] — 1344x756 원본 픽셀 기준 1:1 정사각형 크롭(아이콘 256x256으로 확대 저장, 내용은 원본과 100% 동일)",
+      "cropCenterPx": [
+        1074.0,
+        645.0
+      ],
+      "difficulty": "중",
+      "note": "라탄 빨래 바구니 오른쪽 테두리에 걸쳐 늘어진 소프트 라벤더빛 양말 한 짝",
+      "noteEn": "Single soft lavender sock draped over the right rim of the woven rattan laundry basket and hanging down the outside"
+    },
+    {
+      "key": "sample09-5",
+      "num": 5,
+      "name": "옷걸이",
+      "nameEn": "Clothes Hanger",
+      "short": "옷걸이",
+      "shortEn": "Hanger",
+      "hint": "창문 오른쪽 크림 벽의 원목 고리에 걸린 크림빛 옷걸이. 크림 벽과 같은 색이라 윤곽선만으로 찾아야 해요.",
+      "hintEn": "A pastel cream-plastic clothes hanger hanging from the wooden wall peg on the cream wall right of the window; its cream tone matches the wall.",
+      "iconWebp": "assets/images/playground-samples/hidden-v2-sample09-icon-5.webp",
+      "iconRepoPath": "assets/images/playground-samples/hidden-v2-sample09-icon-5.webp",
+      "iconWidth": 256,
+      "iconHeight": 256,
+      "iconSha256": "4b92e0c1f55dc22fbc1fd1ab79496205d11242b63db979b845008cb464d53104",
+      "iconBytes": 3226,
+      "x": 0.3058,
+      "y": 0.2811,
+      "ringPx": 84,
+      "r": 0.0625,
+      "xPercent": 30.58,
+      "yPercent": 28.11,
+      "rPercent": 6.25,
+      "bboxPx": [
+        346,
+        177,
+        476,
+        248
+      ],
+      "bboxNote": "옷걸이 왼쪽 끝~오른쪽 끝, 고리 꼭대기~아래 봉까지",
+      "sizePx": [
+        130,
+        71
+      ],
+      "sizePercent": {
+        "w": 9.67,
+        "h": 9.39
+      },
+      "cropBox": [
+        327,
+        128,
+        168,
+        168
+      ],
+      "cropBoxNote": "cropBox [x, y, w, h] — 1344x756 원본 픽셀 기준 1:1 정사각형 크롭(아이콘 256x256으로 확대 저장, 내용은 원본과 100% 동일)",
+      "cropCenterPx": [
+        411.0,
+        212.5
+      ],
+      "difficulty": "상",
+      "note": "창문 오른쪽 크림 벽의 원목 고리에 걸린 크림빛 옷걸이",
+      "noteEn": "Pastel cream-plastic clothes hanger hanging from the wooden wall peg on the cream wall right of the window"
+    }
+  ],
+  "coordinateConvention": {
+    "x": "x 중심 / 1344 (0~1)",
+    "y": "y 중심 / 756 (0~1)",
+    "r": "ringPx / 1344 (가로 폭 기준, 기존 nukki 패치와 동일 규칙)",
+    "xPercent": "x 중심 % of width",
+    "yPercent": "y 중심 % of height",
+    "rPercent": "r % of width (ringPx/1344×100)",
+    "ringPx": "클릭 판정 반경(px) — 타깃 bounding box 반대각선 절반의 약 1.1~1.2배. 게임 엔진의 +0.02 여유·최소 0.055 보정은 운영 배포 규칙에 따름",
+    "cropBox": "[x, y, w, h] 1344×756 원본 픽셀 기준 1:1 정사각 크롭 (아이콘 256×256)"
+  },
+  "apply": {
+    "level": "staging 샘플 전용 — 라이브 미반영",
+    "doNotTouch": [
+      "data/manifest.json 절대 수정 금지 (애드센스 승인 모드)",
+      "dpick.net 라이브 게임 파일·매니페스트 수정 금지",
+      "기존 hidden/nukki 씬 파일 수정 금지"
+    ],
+    "note": "검수 후 게임 엔진 배치·매니페스트 편성 시 이 JSON의 targets[]·아이콘 경로를 그대로 사용 가능. 아이콘은 원본에서 직접 크롭한 픽셀 동일본."
+  },
+  "files": [
+    {
+      "path": "assets/images/playground-samples/hidden-v2-sample09.webp",
+      "bytes": 80000,
+      "sha256": "9f14d46fc8395088a9860333c207fc64d4f2335f4d5dcc4727b7528a57acc653",
+      "width": 1344,
+      "height": 756,
+      "format": "WEBP",
+      "quality": 85,
+      "description": "최종 원본 일러스트 16:9 풀블리드 (1344×756 WebP q85, RGB 불투명, EXIF 0) — 배경 일체형 숨은 아이템 5개 포함"
+    },
+    {
+      "path": "assets/images/playground-samples/hidden-v2-sample09-solution.webp",
+      "bytes": 121294,
+      "sha256": "acb7b38ccf4de5be12e71f4f22e7233cf8628ba881ff6a56af2696fa2fe79166",
+      "width": 1344,
+      "height": 756,
+      "format": "WEBP",
+      "quality": 88,
+      "description": "정답 위치 오버레이 검수용 (1344×756 WebP q88) — 5개 타깃에 ringPx 원 + 번호 배지 + 우상단 범례"
+    },
+    {
+      "path": "assets/images/playground-samples/hidden-v2-sample09-icon-1.webp",
+      "bytes": 3970,
+      "sha256": "e8a154ece1ba4aa3b911230a9a3a2c46bb2d9629935ded94775bf02aea0fe9a1",
+      "width": 256,
+      "height": 256,
+      "format": "WEBP",
+      "quality": 85,
+      "description": "하단 트레이용 1:1 크롭 아이콘 — 빨래집게 (Wooden Clothespin); 원본 [456, 428, 104, 104] 크롭을 256×256으로 확대"
+    },
+    {
+      "path": "assets/images/playground-samples/hidden-v2-sample09-icon-2.webp",
+      "bytes": 4472,
+      "sha256": "f0297fe64bdee9a28b1e386f8dc4b0ffabf5f92a908e858812573e6793303d1b",
+      "width": 256,
+      "height": 256,
+      "format": "WEBP",
+      "quality": 85,
+      "description": "하단 트레이용 1:1 크롭 아이콘 — 세제 스푼 (Detergent Scoop); 원본 [726, 424, 112, 112] 크롭을 256×256으로 확대"
+    },
+    {
+      "path": "assets/images/playground-samples/hidden-v2-sample09-icon-3.webp",
+      "bytes": 6582,
+      "sha256": "332fa11a403cfacc9387050ef1ffff19f7cba1993771ed5de081f8a136e17143",
+      "width": 256,
+      "height": 256,
+      "format": "WEBP",
+      "quality": 85,
+      "description": "하단 트레이용 1:1 크롭 아이콘 — 접힌 타월 (Folded Towel); 원본 [94, 403, 188, 188] 크롭을 256×256으로 확대"
+    },
+    {
+      "path": "assets/images/playground-samples/hidden-v2-sample09-icon-4.webp",
+      "bytes": 8092,
+      "sha256": "6149b2aeaaa16cbac02310bc57aad6e8ded54148144de7a08326e418a97b2ab1",
+      "width": 256,
+      "height": 256,
+      "format": "WEBP",
+      "quality": 85,
+      "description": "하단 트레이용 1:1 크롭 아이콘 — 양말 (Single Sock); 원본 [1008, 579, 132, 132] 크롭을 256×256으로 확대"
+    },
+    {
+      "path": "assets/images/playground-samples/hidden-v2-sample09-icon-5.webp",
+      "bytes": 3226,
+      "sha256": "4b92e0c1f55dc22fbc1fd1ab79496205d11242b63db979b845008cb464d53104",
+      "width": 256,
+      "height": 256,
+      "format": "WEBP",
+      "quality": 85,
+      "description": "하단 트레이용 1:1 크롭 아이콘 — 옷걸이 (Clothes Hanger); 원본 [327, 128, 168, 168] 크롭을 256×256으로 확대"
+    }
+  ],
+  "qc": {
+    "status": "PASS (자체 육안 검수 완료 — 최종 검수 대기)",
+    "method": "1) images CLI로 파스텔 플랫-셀 빨래방·코인세탁소 16:9 초안(v1) 생성 2) read_file로 원본·4분면 확대·타깃별 그리드 줌 육안 확인(편집 불필요 판정) 3) 확대 크롭·좌표 그리드로 5개 타깃 경계 실측 4) bounding box·ring·cropBox 오버레이로 덮임 검증 5) 원본 WebP q85 · 아이콘 5장 256×256 q85 · 정답 오버레이 WebP q88 저장",
+    "visualCheck": "read_file로 원본·5개 확대 크롭·1:1 아이콘 5장·정답 오버레이를 직접 확인: 5개 모두 실루엣·윤곽 명확, 배경 일체형(누끼 스티커·흰 테두리·드롭섀도 0), 같은 팔레트·선 굵기, 글자/로고/워터마크 0, 4변 풀블리드, 타깃 간 중복/혼동 소품 없음(빨래집게·세제 스푼·접힌 타월·양말 한 짝·옷걸이 각 1개).",
+    "difficultyNotes": {
+      "sample09-1": "중상 — 71×37px, 허니빛 원목 빨래집게가 같은 계열의 라이트 오크 테이블 위에 놓여 경계 대비가 낮음",
+      "sample09-2": "중 — 78×37px, 블러시 피치 스푼이 따뜻한 오크 테이블·벽 그림자와 비슷한 파스텔 계열로 부드럽게 섞임",
+      "sample09-3": "중상 — 148×62px, 더스티 민트 타월이 세이지 그린 방석과 같은 초록 계열이라 색 대비가 낮음",
+      "sample09-4": "중 — 56×102px, 소프트 라벤더 양말이 바구니 속 빨래와 같은 색계라 실루엣으로 찾아야 함",
+      "sample09-5": "상 — 130×71px, 크림빛 옷걸이가 크림 벽과 같은 색이라 윤곽선만으로 찾아야 함"
+    },
+    "ringNonOverlap": "5개 원 상호 거리 > 반경 합 — 겹침 0 (최소 여유 151.9px)",
+    "editTrace": {
+      "v1": "초안: 허니 원목 빨래집게, 블러시 피치 세제 스푼, 더스티 민트 접힌 타월, 라벤더 양말, 크림 옷걸이 — 5개 모두 배경 일체형·무문자·풀블리드 충족, 추가 편집 없이 v1을 최종본으로 확정"
+    },
+    "integrity": {
+      "opaque": true,
+      "alpha": "none",
+      "exif": 0,
+      "filesSha256": "files[] 참조"
+    }
+  },
+  "contact": {
+    "note": "푸시 후 커밋 SHA·4경로 CDN HTTP 200·SHA-256 일치는 완료 보고에 별도 기재(JSON 본문에는 자기 해시 미기재)."
+  }
+}
