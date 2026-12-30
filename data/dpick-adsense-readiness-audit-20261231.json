@@ -1,0 +1,1995 @@
+{
+ "schema": "dpick-patch/adsense-readiness-audit-v1",
+ "kind": "adsense-readiness-audit",
+ "title": "dpick.net 애드센스 승인 대비 라이브 읽기 전용 QA 감사 (2026-12-31)",
+ "site": "https://dpick.net",
+ "generatedAtKst": "2026-12-31 05:05 KST",
+ "auditType": "read-only",
+ "readOnly": true,
+ "note": "라이브 사이트·data/articles.json·data/manifest.json 을 변경하지 않았다. 이 파일은 스테이징 납품용 감사 보고서다.",
+ "snapshot": {
+  "articlesUrl": "https://dpick.net/data/articles.json",
+  "fetchedAtKst": "2026-12-31 04:38 KST",
+  "articlesUpdatedAt": "2026-12-30T06:49:52Z",
+  "articlesGeneratedAt": "2026-12-21T04:55:00Z",
+  "totalArticles": 444,
+  "liveBuildMarker": "v20261230a193",
+  "repoMainBeforePush": "4880ae381fb9b8de89082df36bf02a8874e07604",
+  "repoMainNote": "푸시 시점에 main head 를 다시 읽어 그 위에 커밋한다."
+ },
+ "summary": {
+  "totalArticles": 444,
+  "byKind": [
+   [
+    "original",
+    245
+   ],
+   [
+    "shop",
+    50
+   ],
+   [
+    "issue",
+    35
+   ],
+   [
+    "travel",
+    29
+   ],
+   [
+    "tip",
+    26
+   ],
+   [
+    "festival",
+    19
+   ],
+   [
+    "recipe",
+    16
+   ],
+   [
+    "hobby",
+    12
+   ],
+   [
+    "gov",
+    6
+   ],
+   [
+    "pick",
+    3
+   ],
+   [
+    "briefing",
+    3
+   ]
+  ],
+  "lengthBucketsNoSpace": {
+   "lt500": 12,
+   "500_999": 56,
+   "1000_1799": 259,
+   "1800_plus": 117
+  },
+  "minLen": 357,
+  "medianLen": 1382,
+  "maxLen": 9874,
+  "thinLt1000": 68,
+  "thinGroups": {
+   "shop_1220_deal_noindex": 12,
+   "pending_yuna_4": 4,
+   "remaining_legacy": 28,
+   "pending_momo_batch1_5": 5,
+   "other_1220_legacy": 19
+  },
+  "thinLegacyHpOnlyLt1000": 162,
+  "duplicateTitles": 0,
+  "duplicateMetaDescriptions": 0,
+  "forbiddenEntertainment": 0,
+  "forbiddenTimeCapsule": 0,
+  "forbiddenLowestPrice": 0,
+  "forbiddenPressRealHits": 0,
+  "piiRealHits": 0,
+  "haeNamHits": 6,
+  "checkedAtKstMissing": 148,
+  "checkedAtKstRangeFormat": 56,
+  "sitemapUrls": 840,
+  "sitemapUrlsOk": 840,
+  "detailSitemapUrls": 223,
+  "detailSitemapUrlsOk": 223,
+  "timecapsuleUrlsInSitemap": 192,
+  "articlePages200": 430,
+  "articlePagesNoindex": 12,
+  "imagePathsOk": "881/881",
+  "sourceUrlsUnique": 2482,
+  "sourceUrlsOk": 2310,
+  "sourceUrlsUnreachable": 151,
+  "sourceUrlsConfirmed404": 0,
+  "policyPagesOk": "7/7 (about·privacy·terms·contact·robots·ads·sitemap)",
+  "personalInfoExposed": 0,
+  "contactCaptcha": "maintained (canvas captcha, email XOR+base64 in config.js, domain dpick.net)"
+ },
+ "articles": {
+  "total": 444,
+  "byKind": [
+   [
+    "original",
+    245
+   ],
+   [
+    "shop",
+    50
+   ],
+   [
+    "issue",
+    35
+   ],
+   [
+    "travel",
+    29
+   ],
+   [
+    "tip",
+    26
+   ],
+   [
+    "festival",
+    19
+   ],
+   [
+    "recipe",
+    16
+   ],
+   [
+    "hobby",
+    12
+   ],
+   [
+    "gov",
+    6
+   ],
+   [
+    "pick",
+    3
+   ],
+   [
+    "briefing",
+    3
+   ]
+  ],
+  "byBadge": [
+   [
+    "디픽매거진",
+    251
+   ],
+   [
+    "쇼핑추천",
+    50
+   ],
+   [
+    "이슈",
+    35
+   ],
+   [
+    "여행",
+    23
+   ],
+   [
+    "축제",
+    19
+   ],
+   [
+    "디픽레시피",
+    16
+   ],
+   [
+    "취미",
+    12
+   ],
+   [
+    "생활꿀팁",
+    10
+   ],
+   [
+    "정부혜택",
+    6
+   ],
+   [
+    "추천가이드",
+    5
+   ],
+   [
+    "คู่มือแนะนำ",
+    4
+   ],
+   [
+    "Guide",
+    4
+   ],
+   [
+    "브리핑",
+    3
+   ],
+   [
+    "ท่องเที่ยว",
+    3
+   ],
+   [
+    "Travel",
+    3
+   ]
+  ],
+  "byOrigCatLabel": [
+   [
+    "경제·재테크",
+    75
+   ],
+   [
+    "쇼핑·추천템",
+    66
+   ],
+   [
+    "IT·AI",
+    57
+   ],
+   [
+    "정부혜택",
+    53
+   ],
+   [
+    "생활꿀팁",
+    50
+   ],
+   [
+    "여행",
+    42
+   ],
+   [
+    "이슈·트렌드",
+    31
+   ],
+   [
+    "브리핑",
+    9
+   ]
+  ],
+  "length": {
+   "method": "본문 가시 텍스트(제목 h/heading 1회 + p/paragraphs + list 항목) 공백 제외 글자 수. heading·paragraphs 는 h·p 와 중복되므로 한 번만 센다.",
+   "buckets": {
+    "lt500": 12,
+    "500_999": 56,
+    "1000_1799": 259,
+    "1800_plus": 117
+   },
+   "min": 357,
+   "median": 1382,
+   "max": 9874,
+   "legacyHpOnlyLt1000": 162,
+   "reconciliation": "이전 1·2차 보강안의 \"<1,000자 162편\"은 h+p 블록만 집계(list 블록 제외)해 나온 수치다. list(체크리스트·항목)를 포함한 실제 읽는 본문 기준으로는 68편이며, 차이 94편은 list 덕에 이미 1,000자 이상이다.",
+   "thinTotal": 68,
+   "thinGroups": {
+    "shop_1220_deal_noindex": 12,
+    "pending_yuna_4": 4,
+    "remaining_legacy": 28,
+    "pending_momo_batch1_5": 5,
+    "other_1220_legacy": 19
+   }
+  },
+  "thinList": [
+   {
+    "rank": 1,
+    "id": "dpick-shop-20261220-06-gap-slipper",
+    "kind": "shop",
+    "lenNoSpace": 357,
+    "lenWithSpace": 465,
+    "publishedAt": "2026-12-20",
+    "title": "롯데온 베스트 1위 GAP 패딩 슬리퍼, 50% 할인 — 최대혜택가 27,540원",
+    "group": "shop_1220_deal_noindex",
+    "noindex": true,
+    "inSitemap": false,
+    "hasSources": false
+   },
+   {
+    "rank": 2,
+    "id": "dpick-shop-20261220-07-hanam-jjukkumi",
+    "kind": "shop",
+    "lenNoSpace": 359,
+    "lenWithSpace": 476,
+    "publishedAt": "2026-12-20",
+    "title": "G마켓 베스트 5위 하남쭈꾸미 5팩, 47,180원 — 퇴근 후 저녁 고민 끝",
+    "group": "shop_1220_deal_noindex",
+    "noindex": true,
+    "inSitemap": false,
+    "hasSources": false
+   },
+   {
+    "rank": 3,
+    "id": "dpick-shop-20261220-09-comet-roll",
+    "kind": "shop",
+    "lenNoSpace": 375,
+    "lenWithSpace": 495,
+    "publishedAt": "2026-12-20",
+    "title": "42% 할인, 코멧 베이직 점보롤 16롤 63,400원 — 화장지 쟁여둘 날",
+    "group": "shop_1220_deal_noindex",
+    "noindex": true,
+    "inSitemap": false,
+    "hasSources": false
+   },
+   {
+    "rank": 4,
+    "id": "dpick-shop-20261220-05-vivre-cleaner",
+    "kind": "shop",
+    "lenNoSpace": 380,
+    "lenWithSpace": 509,
+    "publishedAt": "2026-12-20",
+    "title": "49% 할인, 리뷰 3.1만 — BLDC 무선청소기 V25000이 13만 원대로",
+    "group": "shop_1220_deal_noindex",
+    "noindex": true,
+    "inSitemap": false,
+    "hasSources": false
+   },
+   {
+    "rank": 5,
+    "id": "dpick-shop-20261220-08-vitaminc",
+    "kind": "shop",
+    "lenNoSpace": 381,
+    "lenWithSpace": 511,
+    "publishedAt": "2026-12-20",
+    "title": "리뷰 8.7만·40% 할인 — 비타민C 1000mg 600정(20개월분)이 27,000원",
+    "group": "shop_1220_deal_noindex",
+    "noindex": true,
+    "inSitemap": false,
+    "hasSources": false
+   },
+   {
+    "rank": 6,
+    "id": "dpick-shop-20261220-12-seoneulhan-dialogue",
+    "kind": "shop",
+    "lenNoSpace": 381,
+    "lenWithSpace": 503,
+    "publishedAt": "2026-12-20",
+    "title": "예스24 베스트 1위 『서늘한 대화』 — 정재승의 신간, 19,800원(10% 할인)",
+    "group": "shop_1220_deal_noindex",
+    "noindex": true,
+    "inSitemap": false,
+    "hasSources": false
+   },
+   {
+    "rank": 7,
+    "id": "dpick-shop-20261220-04-gmarket-spam",
+    "kind": "shop",
+    "lenNoSpace": 386,
+    "lenWithSpace": 511,
+    "publishedAt": "2026-12-20",
+    "title": "G마켓 베스트 1위 스팸 라이트 10개, 50% 할인 14,900원 — 개당 1,490원꼴",
+    "group": "shop_1220_deal_noindex",
+    "noindex": true,
+    "inSitemap": false,
+    "hasSources": false
+   },
+   {
+    "rank": 8,
+    "id": "dpick-shop-20261220-10-airpods5",
+    "kind": "shop",
+    "lenNoSpace": 394,
+    "lenWithSpace": 500,
+    "publishedAt": "2026-12-20",
+    "title": "에어팟 5세대 노이즈캔슬링, 하이마트 최대혜택가 217,550원 — 오늘 의외로 괜찮은 가격",
+    "group": "shop_1220_deal_noindex",
+    "noindex": true,
+    "inSitemap": false,
+    "hasSources": false
+   },
+   {
+    "rank": 9,
+    "id": "dpick-shop-20261220-03-emart-tangerine",
+    "kind": "shop",
+    "lenNoSpace": 395,
+    "lenWithSpace": 531,
+    "publishedAt": "2026-12-20",
+    "title": "이마트몰 베스트 1위 감귤 3kg, 43% 할인 8,980원 — 겨울 간식·주스까지 한 박스로",
+    "group": "shop_1220_deal_noindex",
+    "noindex": true,
+    "inSitemap": false,
+    "hasSources": false
+   },
+   {
+    "rank": 10,
+    "id": "dpick-shop-20261220-11-iherb-goldc",
+    "kind": "shop",
+    "lenNoSpace": 417,
+    "lenWithSpace": 553,
+    "publishedAt": "2026-12-20",
+    "title": "아이허브 Gold C 비타민C 1,000mg 240정, 17,920원 — 리뷰 39만여 개·1정당 75원꼴",
+    "group": "shop_1220_deal_noindex",
+    "noindex": true,
+    "inSitemap": false,
+    "hasSources": false
+   },
+   {
+    "rank": 11,
+    "id": "dpick-shop-20261220-01-happyhwan",
+    "kind": "shop",
+    "lenNoSpace": 419,
+    "lenWithSpace": 573,
+    "publishedAt": "2026-12-20",
+    "title": "상쾌환 숙취해소제 30g 52% 할인 (11,900원) — 정가 24,900원·리뷰 18,389개",
+    "group": "shop_1220_deal_noindex",
+    "noindex": true,
+    "inSitemap": false,
+    "hasSources": false
+   },
+   {
+    "rank": 12,
+    "id": "dpick-shop-20261220-02-zenu-coffee",
+    "kind": "shop",
+    "lenNoSpace": 434,
+    "lenWithSpace": 580,
+    "publishedAt": "2026-12-20",
+    "title": "설탕 대신 스테비아·단백질로 채운 커피믹스 100개입, 51% 할인 (33,830원)",
+    "group": "shop_1220_deal_noindex",
+    "noindex": true,
+    "inSitemap": false,
+    "hasSources": false
+   },
+   {
+    "rank": 13,
+    "id": "dpick-issue-20261221-09",
+    "kind": "issue",
+    "lenNoSpace": 544,
+    "lenWithSpace": 712,
+    "publishedAt": "2026-12-21",
+    "title": "2010년대 감성 역주행…Z세대·알파 세대가 '아이폰 5c'와 10년 전 패션을 찾는 이유",
+    "group": "pending_yuna_4",
+    "noindex": false,
+    "inSitemap": true,
+    "hasSources": false
+   },
+   {
+    "rank": 14,
+    "id": "dpick-issue-20261221-08",
+    "kind": "issue",
+    "lenNoSpace": 572,
+    "lenWithSpace": 759,
+    "publishedAt": "2026-12-21",
+    "title": "2026 올해의 단어 '휴먼(Human)'…AI 콘텐츠 홍수 속 다시 귀해진 '사람의 손길'",
+    "group": "pending_yuna_4",
+    "noindex": false,
+    "inSitemap": true,
+    "hasSources": false
+   },
+   {
+    "rank": 15,
+    "id": "dpick-issue-20261230-trend-02",
+    "kind": "original",
+    "lenNoSpace": 589,
+    "lenWithSpace": 750,
+    "publishedAt": "2026-12-29",
+    "title": "\"9급 초임 월 300만 원\"…2027년 공무원 보수 3.9% 인상, 16년 만에 최고",
+    "group": "pending_yuna_4",
+    "noindex": false,
+    "inSitemap": true,
+    "hasSources": true
+   },
+   {
+    "rank": 16,
+    "id": "dpick-issue-20261221-06",
+    "kind": "issue",
+    "lenNoSpace": 599,
+    "lenWithSpace": 793,
+    "publishedAt": "2026-12-21",
+    "title": "고물가가 바꾼 장바구니…편의점 마감할인·셰프 간편식·겨울 호떡·붕어빵 특수",
+    "group": "pending_yuna_4",
+    "noindex": false,
+    "inSitemap": true,
+    "hasSources": false
+   },
+   {
+    "rank": 17,
+    "id": "dpick-issue-20261221-07",
+    "kind": "issue",
+    "lenNoSpace": 624,
+    "lenWithSpace": 824,
+    "publishedAt": "2026-12-21",
+    "title": "코딩 없이 AI로 내 기기 광고 지우고 개조한다…'AI 역설계(디컴파일링)' 열풍",
+    "group": "remaining_legacy",
+    "noindex": false,
+    "inSitemap": true,
+    "hasSources": false
+   },
+   {
+    "rank": 18,
+    "id": "dpick-issue-20261230-trend-05",
+    "kind": "original",
+    "lenNoSpace": 633,
+    "lenWithSpace": 807,
+    "publishedAt": "2026-12-29",
+    "title": "\"소상공인에 16조 6,500억 원 새로 푼다\"…이차보전 2조 신설, 7% 고금리 대출은 4.5%로",
+    "group": "pending_momo_batch1_5",
+    "noindex": false,
+    "inSitemap": true,
+    "hasSources": true
+   },
+   {
+    "rank": 19,
+    "id": "dpick-issue-20261230-trend-03",
+    "kind": "original",
+    "lenNoSpace": 637,
+    "lenWithSpace": 833,
+    "publishedAt": "2026-12-29",
+    "title": "\"AI 배운 청년 뽑으면 월 최대 235만 원\"…고용부, 1월 6일부터 참여기업 모집",
+    "group": "pending_momo_batch1_5",
+    "noindex": false,
+    "inSitemap": true,
+    "hasSources": true
+   },
+   {
+    "rank": 20,
+    "id": "dpick-issue-20261230-trend-04",
+    "kind": "original",
+    "lenNoSpace": 650,
+    "lenWithSpace": 819,
+    "publishedAt": "2026-12-29",
+    "title": "\"기업 체감경기 2년 만에 최대 하락\"…12월 CBSI 100.7, 새해 1월 전망 97.7",
+    "group": "pending_momo_batch1_5",
+    "noindex": false,
+    "inSitemap": true,
+    "hasSources": true
+   },
+   {
+    "rank": 21,
+    "id": "dpick-issue-20261230-trend-01",
+    "kind": "original",
+    "lenNoSpace": 659,
+    "lenWithSpace": 858,
+    "publishedAt": "2026-12-29",
+    "title": "\"월급 그대로인데 세금 19만~55만 원 줄어들 전망\"…소득세 과표구간 1,500만·5,300만 원으로",
+    "group": "pending_momo_batch1_5",
+    "noindex": false,
+    "inSitemap": true,
+    "hasSources": true
+   },
+   {
+    "rank": 22,
+    "id": "dpick-issue-20261230-trend-08",
+    "kind": "original",
+    "lenNoSpace": 663,
+    "lenWithSpace": 851,
+    "publishedAt": "2026-12-29",
+    "title": "\"1.2L 책상 위에서 2,000억 파라미터 AI\"…에이서 베리톤 RA110 국내 출시",
+    "group": "remaining_legacy",
+    "noindex": false,
+    "inSitemap": true,
+    "hasSources": true
+   },
+   {
+    "rank": 23,
+    "id": "dpick-issue-20261221-02",
+    "kind": "issue",
+    "lenNoSpace": 664,
+    "lenWithSpace": 874,
+    "publishedAt": "2026-12-21",
+    "title": "\"이 적 어떻게 잡아?\"…게임 화면 보고 공략법 알려주는 AI 모니터·TV의 시대",
+    "group": "remaining_legacy",
+    "noindex": false,
+    "inSitemap": true,
+    "hasSources": false
+   },
+   {
+    "rank": 24,
+    "id": "dpick-issue-20261221-03",
+    "kind": "issue",
+    "lenNoSpace": 675,
+    "lenWithSpace": 880,
+    "publishedAt": "2026-12-21",
+    "title": "1,000원대 PB 우유·마감 세일 vs 백화점 2만 원대 디저트…한국 식탁의 'K자형 소비'",
+    "group": "remaining_legacy",
+    "noindex": false,
+    "inSitemap": true,
+    "hasSources": false
+   },
+   {
+    "rank": 25,
+    "id": "dpick-issue-20261221-01",
+    "kind": "issue",
+    "lenNoSpace": 679,
+    "lenWithSpace": 901,
+    "publishedAt": "2026-12-21",
+    "title": "대화형 AI 검색·유튜브 바로 결제·개인형 AI 비서 춘추전국…2026 연말 플랫폼 지형도",
+    "group": "remaining_legacy",
+    "noindex": false,
+    "inSitemap": true,
+    "hasSources": false
+   },
+   {
+    "rank": 26,
+    "id": "dpick-ali-20261220-05-timemore-basic3-coffee-scale",
+    "kind": "shop",
+    "lenNoSpace": 682,
+    "lenWithSpace": 892,
+    "publishedAt": "2026-12-20",
+    "title": "집에서도 카페 한 잔 — TIMEMORE Basic 3 커피 스케일, 3만 6천 원대 홈카페 입문",
+    "group": "other_1220_legacy",
+    "noindex": false,
+    "inSitemap": true,
+    "hasSources": false
+   },
+   {
+    "rank": 27,
+    "id": "dpick-issue-20261221-05",
+    "kind": "issue",
+    "lenNoSpace": 689,
+    "lenWithSpace": 905,
+    "publishedAt": "2026-12-21",
+    "title": "\"12월 말 들고 있으면 배당?\"…상장사 68%가 바꾼 배당기준일·분리과세 체크포인트",
+    "group": "remaining_legacy",
+    "noindex": false,
+    "inSitemap": true,
+    "hasSources": false
+   },
+   {
+    "rank": 28,
+    "id": "dpick-issue-20261230-trend-09",
+    "kind": "original",
+    "lenNoSpace": 692,
+    "lenWithSpace": 872,
+    "publishedAt": "2026-12-29",
+    "title": "\"31일 전국 눈비, 새해 첫날 서울 -13도\"…연말연시 한파 예보",
+    "group": "pending_momo_batch1_5",
+    "noindex": false,
+    "inSitemap": true,
+    "hasSources": true
+   },
+   {
+    "rank": 29,
+    "id": "dpick-ali-20261220-04-doco-high-speed-hairdryer",
+    "kind": "shop",
+    "lenNoSpace": 696,
+    "lenWithSpace": 905,
+    "publishedAt": "2026-12-20",
+    "title": "110,000rpm 바람, 핑크빛 드라이룸 — DOCO 고속 헤어드라이어 3만 8천 원대",
+    "group": "other_1220_legacy",
+    "noindex": false,
+    "inSitemap": true,
+    "hasSources": false
+   },
+   {
+    "rank": 30,
+    "id": "dpick-issue-20261230-trend-06",
+    "kind": "original",
+    "lenNoSpace": 727,
+    "lenWithSpace": 906,
+    "publishedAt": "2026-12-29",
+    "title": "\"예금 최고금리 역전\"…SC제일은행 4.25%, 저축은행 최고 4.22% 제쳤다",
+    "group": "remaining_legacy",
+    "noindex": false,
+    "inSitemap": true,
+    "hasSources": true
+   },
+   {
+    "rank": 31,
+    "id": "dpick-ali-20261220-03-baseus-bowie-mc2-air",
+    "kind": "shop",
+    "lenNoSpace": 739,
+    "lenWithSpace": 954,
+    "publishedAt": "2026-12-20",
+    "title": "귀를 막지 않는 오픈형 이어클립 — Baseus Bowie MC2 AIR, 4만 원대 클립 이어폰",
+    "group": "other_1220_legacy",
+    "noindex": false,
+    "inSitemap": true,
+    "hasSources": false
+   },
+   {
+    "rank": 32,
+    "id": "dpick-issue-20261221-04",
+    "kind": "issue",
+    "lenNoSpace": 745,
+    "lenWithSpace": 983,
+    "publishedAt": "2026-12-21",
+    "title": "12월 30일 폐장·31일 마감! 연말정산 최대 148만 5,000원 챙기는 ISA·연금 막차 공식",
+    "group": "remaining_legacy",
+    "noindex": false,
+    "inSitemap": true,
+    "hasSources": false
+   },
+   {
+    "rank": 33,
+    "id": "dpick-issue-20261230-trend-07",
+    "kind": "original",
+    "lenNoSpace": 757,
+    "lenWithSpace": 962,
+    "publishedAt": "2026-12-29",
+    "title": "삼성전기 3분기 영업이익 6,910억 '역대 최대'…엔비디아 루빈 기판·AI MLCC가 끌었다",
+    "group": "remaining_legacy",
+    "noindex": false,
+    "inSitemap": true,
+    "hasSources": true
+   },
+   {
+    "rank": 34,
+    "id": "dpick-ali-20261220-02-etenwolf-zephyr-s3-inflator",
+    "kind": "shop",
+    "lenNoSpace": 774,
+    "lenWithSpace": 1002,
+    "publishedAt": "2026-12-20",
+    "title": "겨울 아침 시동 전 1분 — ETENWOLF ZEPHYR S3 휴대용 타이어 공기압 충전기, 160PSI·7800mAh",
+    "group": "other_1220_legacy",
+    "noindex": false,
+    "inSitemap": true,
+    "hasSources": false
+   },
+   {
+    "rank": 35,
+    "id": "dpick-original-20261220-morning-brief",
+    "kind": "briefing",
+    "lenNoSpace": 807,
+    "lenWithSpace": 1038,
+    "publishedAt": "2026-12-19",
+    "title": "12월 20일 오늘의 이슈·알뜰 특가 핵심 3줄 요약",
+    "group": "other_1220_legacy",
+    "noindex": false,
+    "inSitemap": true,
+    "hasSources": false
+   },
+   {
+    "rank": 36,
+    "id": "dpick-issue-20261222-01",
+    "kind": "issue",
+    "lenNoSpace": 823,
+    "lenWithSpace": 1085,
+    "publishedAt": "2026-12-22",
+    "title": "갤럭시폰서 \"헤이 챗GPT\" 부른다…삼성 기본 앱 5종 연동으로 넓어지는 모바일 AI 동맹",
+    "group": "remaining_legacy",
+    "noindex": false,
+    "inSitemap": true,
+    "hasSources": false
+   },
+   {
+    "rank": 37,
+    "id": "dpick-issue-20261222-03",
+    "kind": "issue",
+    "lenNoSpace": 849,
+    "lenWithSpace": 1114,
+    "publishedAt": "2026-12-22",
+    "title": "세탁소 갈 일 줄이는 '홈 웨트 클리닝'부터 휴머노이드 '클로이드'까지…CES 2027 앞둔 가전 전쟁",
+    "group": "remaining_legacy",
+    "noindex": false,
+    "inSitemap": true,
+    "hasSources": false
+   },
+   {
+    "rank": 38,
+    "id": "dpick-issue-20261222-05",
+    "kind": "issue",
+    "lenNoSpace": 862,
+    "lenWithSpace": 1129,
+    "publishedAt": "2026-12-22",
+    "title": "12월 31일 지나면 놓친다! 초2 예체능 학원비·고향사랑 44%·주말부부 월세까지 2026 연말정산 신설 공제",
+    "group": "remaining_legacy",
+    "noindex": false,
+    "inSitemap": true,
+    "hasSources": false
+   },
+   {
+    "rank": 39,
+    "id": "dpick-issue-20261220-01",
+    "kind": "issue",
+    "lenNoSpace": 864,
+    "lenWithSpace": 1122,
+    "publishedAt": "2026-12-20",
+    "title": "검색부터 결제까지 AI가 대신한다…내년 55억 원 규모 '에이전틱 커머스' 실증",
+    "group": "other_1220_legacy",
+    "noindex": false,
+    "inSitemap": true,
+    "hasSources": false
+   },
+   {
+    "rank": 40,
+    "id": "dpick-issue-20261222-02",
+    "kind": "issue",
+    "lenNoSpace": 873,
+    "lenWithSpace": 1157,
+    "publishedAt": "2026-12-22",
+    "title": "\"AI 최전선은 주머니 속\"…무료 AI 비서 푼 구글 vs 온디바이스·보안 키우는 애플",
+    "group": "remaining_legacy",
+    "noindex": false,
+    "inSitemap": true,
+    "hasSources": false
+   },
+   {
+    "rank": 41,
+    "id": "dpick-issue-20261222-09",
+    "kind": "issue",
+    "lenNoSpace": 882,
+    "lenWithSpace": 1172,
+    "publishedAt": "2026-12-22",
+    "title": "12m 트리에 회전목마까지…모레 개막 '한강 크리스마스 마켓'과 체험형 연말 문화",
+    "group": "remaining_legacy",
+    "noindex": false,
+    "inSitemap": true,
+    "hasSources": false
+   },
+   {
+    "rank": 42,
+    "id": "dpick-coupang-20261220-03-xiaomi-mini-vacuum-ssxcq01xy",
+    "kind": "shop",
+    "lenNoSpace": 892,
+    "lenWithSpace": 1165,
+    "publishedAt": "2026-12-20",
+    "title": "차 시트 틈새와 책상 먼지까지 — 샤오미 무선 미니 청소기 SSXCQ01XY, 5만 원대",
+    "group": "other_1220_legacy",
+    "noindex": false,
+    "inSitemap": true,
+    "hasSources": false
+   },
+   {
+    "rank": 43,
+    "id": "dpick-issue-20261228-fun3-03",
+    "kind": "original",
+    "lenNoSpace": 895,
+    "lenWithSpace": 1126,
+    "publishedAt": "2026-12-28",
+    "title": "'기록의 여왕' 황연주, 31일 수원서 마지막 인사…22시즌 마침표",
+    "group": "remaining_legacy",
+    "noindex": false,
+    "inSitemap": true,
+    "hasSources": true
+   },
+   {
+    "rank": 44,
+    "id": "dpick-travel-20261220-05-singapore-uss-night-safari",
+    "kind": "travel",
+    "lenNoSpace": 903,
+    "lenWithSpace": 1183,
+    "publishedAt": "2026-12-20",
+    "title": "싱가포르 3박 4일, 유니버설 스튜디오의 낮과 야간 사파리의 밤",
+    "group": "other_1220_legacy",
+    "noindex": false,
+    "inSitemap": true,
+    "hasSources": false
+   },
+   {
+    "rank": 45,
+    "id": "dpick-issue-20261226-07",
+    "kind": "original",
+    "lenNoSpace": 906,
+    "lenWithSpace": 1159,
+    "publishedAt": "2026-12-25",
+    "title": "\"내년 대학 등록금 최대 2.84% 인상\"…5년 만에 3% 아래로",
+    "group": "remaining_legacy",
+    "noindex": false,
+    "inSitemap": true,
+    "hasSources": true
+   },
+   {
+    "rank": 46,
+    "id": "dpick-ali-20261220-01-baseus-45w-powerbank",
+    "kind": "shop",
+    "lenNoSpace": 907,
+    "lenWithSpace": 1179,
+    "publishedAt": "2026-12-20",
+    "title": "주머니 속 45W 급속충전소 — Baseus 45W 미니 보조배터리, 케이블 일체형 10000mAh",
+    "group": "other_1220_legacy",
+    "noindex": false,
+    "inSitemap": true,
+    "hasSources": false
+   },
+   {
+    "rank": 47,
+    "id": "dpick-issue-20261222-04",
+    "kind": "issue",
+    "lenNoSpace": 908,
+    "lenWithSpace": 1188,
+    "publishedAt": "2026-12-22",
+    "title": "오픈AI·조니 아이브의 첫 AI 기기, 내년으로 연기…중국 공급망 자회사 설립 뒷이야기",
+    "group": "remaining_legacy",
+    "noindex": false,
+    "inSitemap": true,
+    "hasSources": false
+   },
+   {
+    "rank": 48,
+    "id": "dpick-coupang-20261220-05-bullsone-coolant-3l",
+    "kind": "shop",
+    "lenNoSpace": 925,
+    "lenWithSpace": 1207,
+    "publishedAt": "2026-12-20",
+    "title": "영하 출근길 시동 전 10초 — 불스원 사계절 물없이 바로쓰는 부동액 3L, 1만 3천 원대",
+    "group": "other_1220_legacy",
+    "noindex": false,
+    "inSitemap": true,
+    "hasSources": false
+   },
+   {
+    "rank": 49,
+    "id": "dpick-travel-20261220-04-taipei-101-maokong",
+    "kind": "travel",
+    "lenNoSpace": 927,
+    "lenWithSpace": 1219,
+    "publishedAt": "2026-12-20",
+    "title": "타이베이 주말, 101 전망대와 마오콩 곤돌라로 도시와 산을 함께",
+    "group": "other_1220_legacy",
+    "noindex": false,
+    "inSitemap": true,
+    "hasSources": false
+   },
+   {
+    "rank": 50,
+    "id": "dpick-issue-20261224-10",
+    "kind": "original",
+    "lenNoSpace": 928,
+    "lenWithSpace": 1221,
+    "publishedAt": "2026-12-24",
+    "title": "일본·동남아 근거리 81% 몰렸지만 경비는 상승…연말 연차 여행 지형도",
+    "group": "remaining_legacy",
+    "noindex": false,
+    "inSitemap": true,
+    "hasSources": true
+   },
+   {
+    "rank": 51,
+    "id": "dpick-coupang-20261220-04-morui-tl30t-powerbank",
+    "kind": "shop",
+    "lenNoSpace": 930,
+    "lenWithSpace": 1186,
+    "publishedAt": "2026-12-20",
+    "title": "노트북도 채우는 65W·30000mAh — 모루이 PD 보조배터리 TL30T, 4만 2천 원대",
+    "group": "other_1220_legacy",
+    "noindex": false,
+    "inSitemap": true,
+    "hasSources": false
+   },
+   {
+    "rank": 52,
+    "id": "dpick-travel-20261220-03-bangkok-chaophraya-cruise",
+    "kind": "travel",
+    "lenNoSpace": 931,
+    "lenWithSpace": 1236,
+    "publishedAt": "2026-12-20",
+    "title": "방콕 첫 여행, 왕궁의 낮과 짜오프라야 디너 크루즈의 밤",
+    "group": "other_1220_legacy",
+    "noindex": false,
+    "inSitemap": true,
+    "hasSources": false
+   },
+   {
+    "rank": 53,
+    "id": "dpick-coupang-20261220-02-homeplanet-humidifier-4l",
+    "kind": "shop",
+    "lenNoSpace": 936,
+    "lenWithSpace": 1222,
+    "publishedAt": "2026-12-20",
+    "title": "겨울 건조함엔 4L 대용량 — 홈플래닛 초음파 가습기 RD210, 2만 3천 원대",
+    "group": "other_1220_legacy",
+    "noindex": false,
+    "inSitemap": true,
+    "hasSources": false
+   },
+   {
+    "rank": 54,
+    "id": "dpick-issue-20261226-02",
+    "kind": "original",
+    "lenNoSpace": 939,
+    "lenWithSpace": 1238,
+    "publishedAt": "2026-12-25",
+    "title": "\"세관신고 웹도 AI 해킹 뚫렸다\"…86만 명 성명·생년월일·여권번호 앞 3자리 유출 추정",
+    "group": "remaining_legacy",
+    "noindex": false,
+    "inSitemap": true,
+    "hasSources": true
+   },
+   {
+    "rank": 55,
+    "id": "dpick-issue-20261222-08",
+    "kind": "issue",
+    "lenNoSpace": 939,
+    "lenWithSpace": 1228,
+    "publishedAt": "2026-12-22",
+    "title": "\"12월인데 아이스 아메리카노·빙수가 불티\"…포근한 겨울 엘니뇨가 바꾼 유통가·장바구니",
+    "group": "remaining_legacy",
+    "noindex": false,
+    "inSitemap": true,
+    "hasSources": false
+   },
+   {
+    "rank": 56,
+    "id": "dpick-travel-20261220-01-tokyo-disney-winter",
+    "kind": "travel",
+    "lenNoSpace": 941,
+    "lenWithSpace": 1252,
+    "publishedAt": "2026-12-20",
+    "title": "도쿄 겨울 여행의 하이라이트, 디즈니 리조트 하루를 알차게 쓰는 법",
+    "group": "other_1220_legacy",
+    "noindex": false,
+    "inSitemap": true,
+    "hasSources": false
+   },
+   {
+    "rank": 57,
+    "id": "dpick-issue-20261229-04",
+    "kind": "original",
+    "lenNoSpace": 942,
+    "lenWithSpace": 1225,
+    "publishedAt": "2026-12-28",
+    "title": "\"가전·HVAC·IoT 한 판에서\"…LG전자 '씽큐 프로' 북미 2,500가구 돌파, 내달 국내 출시",
+    "group": "remaining_legacy",
+    "noindex": false,
+    "inSitemap": true,
+    "hasSources": true
+   },
+   {
+    "rank": 58,
+    "id": "dpick-coupang-20261220-06-philips-na220-airfryer",
+    "kind": "shop",
+    "lenNoSpace": 943,
+    "lenWithSpace": 1213,
+    "publishedAt": "2026-12-20",
+    "title": "안을 들여다보며 굽는다 — 필립스 2000 시리즈 보이는 에어프라이어 4.2L, 8만 4천 원대",
+    "group": "other_1220_legacy",
+    "noindex": false,
+    "inSitemap": true,
+    "hasSources": false
+   },
+   {
+    "rank": 59,
+    "id": "dpick-issue-20261222-06",
+    "kind": "issue",
+    "lenNoSpace": 951,
+    "lenWithSpace": 1220,
+    "publishedAt": "2026-12-22",
+    "title": "\"대중교통 40% 공제 올해가 마지막\"…내년 세제개편 전 연내 결제 체크리스트",
+    "group": "remaining_legacy",
+    "noindex": false,
+    "inSitemap": true,
+    "hasSources": false
+   },
+   {
+    "rank": 60,
+    "id": "dpick-original-20261220-year-end-checklist",
+    "kind": "tip",
+    "lenNoSpace": 953,
+    "lenWithSpace": 1251,
+    "publishedAt": "2026-12-19",
+    "title": "연말~내년 초 놓치기 쉬운 생활비·세금 체크리스트 4가지",
+    "group": "other_1220_legacy",
+    "noindex": false,
+    "inSitemap": true,
+    "hasSources": false
+   },
+   {
+    "rank": 61,
+    "id": "dpick-issue-20261220-07",
+    "kind": "issue",
+    "lenNoSpace": 966,
+    "lenWithSpace": 1249,
+    "publishedAt": "2026-12-20",
+    "title": "줄 이어폰·DVD·피처폰 다시 뜬다…디지털 피로에 지갑 여는 Z세대",
+    "group": "other_1220_legacy",
+    "noindex": false,
+    "inSitemap": true,
+    "hasSources": false
+   },
+   {
+    "rank": 62,
+    "id": "dpick-issue-20261229-02",
+    "kind": "original",
+    "lenNoSpace": 977,
+    "lenWithSpace": 1296,
+    "publishedAt": "2026-12-28",
+    "title": "\"동파 위험, 스마트싱스로 먼저 알린다\"…삼성 '비스포크 AI' 의류케어 가전",
+    "group": "remaining_legacy",
+    "noindex": false,
+    "inSitemap": true,
+    "hasSources": true
+   },
+   {
+    "rank": 63,
+    "id": "dpick-issue-20261222-10",
+    "kind": "issue",
+    "lenNoSpace": 977,
+    "lenWithSpace": 1255,
+    "publishedAt": "2026-12-22",
+    "title": "'어른용'부터 '40주년'까지 골라 보는 호두까기인형…연말 제야음악회·송년 무대 매진 행렬",
+    "group": "remaining_legacy",
+    "noindex": false,
+    "inSitemap": true,
+    "hasSources": false
+   },
+   {
+    "rank": 64,
+    "id": "dpick-travel-20261220-02-osaka-amazing-pass",
+    "kind": "travel",
+    "lenNoSpace": 978,
+    "lenWithSpace": 1278,
+    "publishedAt": "2026-12-20",
+    "title": "오사카 주유패스 하나로 성과 전망대까지, 하루 동선 설계",
+    "group": "other_1220_legacy",
+    "noindex": false,
+    "inSitemap": true,
+    "hasSources": false
+   },
+   {
+    "rank": 65,
+    "id": "dpick-issue-20261228-08",
+    "kind": "original",
+    "lenNoSpace": 981,
+    "lenWithSpace": 1222,
+    "publishedAt": "2026-12-27",
+    "title": "이번 주(28~31일) 경제 달력…30일 산업활동동향·31일 연간 물가와 '2027년 달라지는 것'",
+    "group": "remaining_legacy",
+    "noindex": false,
+    "inSitemap": true,
+    "hasSources": true
+   },
+   {
+    "rank": 66,
+    "id": "dpick-coupang-winter-20261221-02-anotherd-peach-fleece-pajama",
+    "kind": "shop",
+    "lenNoSpace": 982,
+    "lenWithSpace": 1284,
+    "publishedAt": "2026-12-21",
+    "title": "보일러 켜기 전 몸을 데우는 잠옷 — 어나더디 피치기모 커플 잠옷 세트, 1만 5천 원대",
+    "group": "remaining_legacy",
+    "noindex": false,
+    "inSitemap": true,
+    "hasSources": false
+   },
+   {
+    "rank": 67,
+    "id": "dpick-recipe-20261230-16-yeongeunjorim",
+    "kind": "recipe",
+    "lenNoSpace": 997,
+    "lenWithSpace": 1308,
+    "publishedAt": "2026-12-30",
+    "title": "연근조림 황금레시피 — 연근 300g·간장 2.5T·물엿 1.5T로 20분, 아삭하고 안 검게 조리는 법",
+    "group": "remaining_legacy",
+    "noindex": false,
+    "inSitemap": true,
+    "hasSources": true
+   },
+   {
+    "rank": 68,
+    "id": "dpick-issue-20261223-01",
+    "kind": "issue",
+    "lenNoSpace": 997,
+    "lenWithSpace": 1313,
+    "publishedAt": "2026-12-23",
+    "title": "\"AI 코딩도구 도입했더니 신입 개발자 채용 40% 줄었다\"…MIT·MS 연구가 드러낸 '초급 일자리' 지각변동",
+    "group": "remaining_legacy",
+    "noindex": false,
+    "inSitemap": true,
+    "hasSources": false
+   }
+  ],
+  "duplicates": {
+   "titles": {
+    "exact": 0,
+    "similarGe080": 0,
+    "maxSimilarity": 0.676,
+    "topPair": [
+     "dpick-mag-20261226-1900-2027-national-scholarship-jan7-5bracket",
+     "dpick-gov-20261221-01-kosaf-2027-1st"
+    ]
+   },
+   "metaDescriptionsEffective": {
+    "exact": 0,
+    "similarGe080": 0,
+    "note": "metaDescription 필드 79편 + 나머지는 summary 사용"
+   },
+   "summaries": {
+    "exact": 0,
+    "similarGe080": 0
+   }
+  },
+  "keywordScan": {
+   "연예": 0,
+   "타임머신": 0,
+   "타임캡슐": 0,
+   "최저가": 0,
+   "역대최저_완판임박": 0,
+   "금지언론사": {
+    "realHits": 0,
+    "note": "기계 매칭 18건은 전부 오탐 — KBS교향악단(공식 오케스트라)·SBS스포츠 해설위원(직함)·인벤트파트너스·SbS 패키징·kbstar URLs. 금지 언론사 출처 도메인 0건, 본문 인용 0건.",
+    "sourceDomainBanned": 0
+   },
+   "거주지역명_해남": {
+    "hits": 6,
+    "note": "전부 공공 정보(식약처 회수 공고 다미식품 해남군 / 일출 명소 해남 땅끝마을) — 개인 거주지 노출 아님."
+   },
+   "PII": {
+    "realHits": 0,
+    "note": "전화번호 정규식 126건은 law.go.kr·kca.go.kr 문서번호, 국세청 무기명 발급 예시 번호(010-000-1234); 이메일 3건은 40lux@0.6m(조도 단위); 주민번호 1건은 easylaw.go.kr 문서번호."
+   },
+   "내부경로잔재": 0
+  },
+  "checkedAtKst": {
+   "present": 296,
+   "standardFormat": 240,
+   "rangeFormat": 56,
+   "missing": 148,
+   "missingByKind": [
+    [
+     "shop",
+     49
+    ],
+    [
+     "issue",
+     35
+    ],
+    [
+     "travel",
+     29
+    ],
+    [
+     "tip",
+     26
+    ],
+    [
+     "original",
+     5
+    ],
+    [
+     "briefing",
+     3
+    ],
+    [
+     "pick",
+     1
+    ]
+   ],
+   "missingIds": [
+    "dpick-original-20261227-living-tip",
+    "dpick-original-20261227-winter-electricity-bill-calculator",
+    "dpick-original-20261227-2027-holidays-annual-leave",
+    "dpick-original-20261226-recommend-rechargeable-sensor-light-compare",
+    "dpick-original-20261226-living-tip",
+    "dpick-original-20261225-pickle-assistant-usage-guide",
+    "dpick-original-20261225-pickle-agent-invite-guide",
+    "dpick-original-20261225-living-tip",
+    "dpick-original-20261224-lunch-tip",
+    "dpick-issue-20261223-06",
+    "dpick-original-20261223-lunch-tip",
+    "dpick-issue-20261223-05",
+    "dpick-issue-20261223-04",
+    "dpick-issue-20261223-03",
+    "dpick-issue-20261223-02",
+    "dpick-issue-20261223-01",
+    "dpick-issue-20261222-10",
+    "dpick-issue-20261222-09",
+    "dpick-issue-20261222-08",
+    "dpick-issue-20261222-07",
+    "dpick-issue-20261222-06",
+    "dpick-original-20261222-pickle-invite-2",
+    "dpick-issue-20261222-05",
+    "dpick-original-20261222-muse-invite",
+    "dpick-original-20261222-lunch-tip",
+    "dpick-issue-20261222-04",
+    "dpick-issue-20261222-03",
+    "dpick-issue-20261222-02",
+    "dpick-issue-20261222-01",
+    "dpick-original-20261222-morning-briefing",
+    "dpick-issue-20261221-09",
+    "dpick-issue-20261221-08",
+    "dpick-issue-20261221-07",
+    "dpick-issue-20261221-06",
+    "dpick-issue-20261221-05",
+    "dpick-original-20261221-lunch-tip",
+    "dpick-issue-20261221-04",
+    "dpick-coupang-winter-20261221-08-analog-tv-christmas-ornament-lamp",
+    "dpick-coupang-winter-20261221-07-shinil-sehw800s-quartz-heater",
+    "dpick-coupang-winter-20261221-06-hululu-heated-car-seat",
+    "dpick-coupang-winter-20261221-05-relaxspa-j230-neck-massager",
+    "dpick-coupang-winter-20261221-04-philips-hd9318-cordless-kettle",
+    "dpick-coupang-winter-20261221-03-ufa-ekw915ws-waffle-maker",
+    "dpick-adpick-batch2-20261221-05-yes24-2027-diary-selfhelp-finance-books",
+    "dpick-adpick-batch2-20261221-04-lotteon-winter-skincare-gift-sets",
+    "dpick-adpick-batch2-20261221-03-gmarket-desk-setup-digital-life-gadgets",
+    "dpick-adpick-batch2-20261221-02-emart-homeparty-mealkit-grocery",
+    "dpick-coupang-winter-20261221-02-anotherd-peach-fleece-pajama",
+    "dpick-adpick-batch2-20261221-01-himart-winter-heating-appliances",
+    "dpick-issue-20261221-03",
+    "dpick-coupang-winter-20261221-01-alorikorea-wm503-handwarmer",
+    "dpick-agoda-winter-20261221-06-phuket-winter-beach-resort",
+    "dpick-agoda-winter-20261221-05-nhatrang-winter-resort",
+    "dpick-agoda-winter-20261221-04-okinawa-winter-family-resort",
+    "dpick-agoda-winter-20261221-03-pyeongchang-monayongpyeong-ski-resort",
+    "dpick-agoda-winter-20261221-02-sokcho-seorak-onsen-winter-sea",
+    "dpick-issue-20261221-02",
+    "dpick-agoda-winter-20261221-01-gangneung-winter-sea-oceanview",
+    "dpick-issue-20261221-01",
+    "dpick-original-20261221-morning-briefing",
+    "dpick-issue-20261220-10",
+    "dpick-issue-20261220-09",
+    "dpick-issue-20261220-08",
+    "korea-housing-acquisition-tax-calculator-th",
+    "korea-housing-acquisition-tax-calculator-en",
+    "korea-severance-pay-minimum-wage-calculator-th",
+    "korea-severance-pay-minimum-wage-calculator-en",
+    "osaka-amazing-pass-guide-th",
+    "osaka-amazing-pass-guide-en",
+    "bangkok-hotel-chaophraya-dinner-cruise-th",
+    "bangkok-hotel-chaophraya-dinner-cruise-en",
+    "dpick-issue-20261220-07",
+    "korea-online-shopping-foreigner-checklist",
+    "korea-online-shopping-foreigner-checklist-th",
+    "korea-online-shopping-foreigner-checklist-en",
+    "bangkok-trip-checklist-hotel-cruise-esim",
+    "bangkok-trip-checklist-hotel-cruise-esim-th",
+    "bangkok-trip-checklist-hotel-cruise-esim-en",
+    "korea-net-salary-severance-calculator-2026",
+    "korea-net-salary-severance-calculator-2026-th",
+    "korea-net-salary-severance-calculator-2026-en",
+    "dpick-finance-tips-20261220-05-acqtax-first-home-newlywed",
+    "dpick-inbound-kr-20261220-04-seongsu-coex-seoul-shopping-esim-pass",
+    "dpick-finance-tips-20261220-04-severance-irp",
+    "dpick-finance-tips-20261220-03-deposit-100m-split",
+    "dpick-inbound-kr-20261220-03-seoul-palace-hanbok-bukchon-insadong",
+    "dpick-finance-tips-20261220-02-isa-2026-2027",
+    "dpick-finance-tips-20261220-01-yearend-card-rent-medical",
+    "dpick-inbound-kr-20261220-02-gangwon-winter-nami-island-ski-daytrip",
+    "dpick-ali-batch2-20261220-05-moslighting-9900-camping-lantern",
+    "dpick-inbound-kr-20261220-01-busan-winter-sea-blueline-gwangalli",
+    "dpick-adpick-20261220-05-ssg-shinsegae-premium-food-gift",
+    "dpick-ali-batch2-20261220-04-homefish-usb-mug-warmer-coaster",
+    "dpick-adpick-20261220-04-11st-winter-appliances-overseas-shopping",
+    "dpick-ali-batch2-20261220-03-ugreen-100w-gan-6in1-desktop-charger",
+    "dpick-iherb-20261220-05-office-fatigue-magnesium-b-complex",
+    "dpick-issue-20261220-06",
+    "dpick-adpick-20261220-03-gmarket-bulk-essentials",
+    "dpick-ali-batch2-20261220-02-utrai-1500a-jump-starter-air-pump",
+    "dpick-iherb-20261220-04-collagen-winter-skin",
+    "dpick-adpick-20261220-02-kkday-japan-southeast-asia-tickets-tours",
+    "dpick-ali-batch2-20261220-01-magcubic-hy300-pro-projector",
+    "dpick-iherb-20261220-03-probiotics-gut-immunity",
+    "dpick-adpick-20261220-01-tripcom-winter-flight-hotel",
+    "dpick-iherb-20261220-02-omega3-retg-eye-lutein",
+    "dpick-travel-batch2-20261220-05-sapporo-snow-festival-biei-tour",
+    "dpick-iherb-20261220-01-winter-immunity-vitamin-c-d3",
+    "dpick-travel-batch2-20261220-04-danang-hoian-resort-banahill",
+    "dpick-travel-batch2-20261220-03-fukuoka-yufuin-onsen-ryokan",
+    "dpick-travel-batch2-20261220-02-jeju-winter-tangerine-hallasan",
+    "dpick-travel-batch2-20261220-01-seoul-winter-hotel-arex-esim",
+    "dpick-issue-20261220-05",
+    "dpick-issue-20261220-04",
+    "dpick-coupang-20261220-06-philips-na220-airfryer",
+    "dpick-coupang-20261220-05-bullsone-coolant-3l",
+    "dpick-coupang-20261220-04-morui-tl30t-powerbank",
+    "dpick-issue-20261220-03",
+    "dpick-coupang-20261220-03-xiaomi-mini-vacuum-ssxcq01xy",
+    "dpick-coupang-20261220-02-homeplanet-humidifier-4l",
+    "dpick-coupang-20261220-01-hanil-hl-d205-electric-blanket",
+    "dpick-ali-20261220-05-timemore-basic3-coffee-scale",
+    "dpick-ali-20261220-04-doco-high-speed-hairdryer",
+    "dpick-ali-20261220-03-baseus-bowie-mc2-air",
+    "dpick-ali-20261220-02-etenwolf-zephyr-s3-inflator",
+    "dpick-issue-20261220-02",
+    "dpick-ali-20261220-01-baseus-45w-powerbank",
+    "dpick-shop-20261220-01-happyhwan",
+    "dpick-shop-20261220-02-zenu-coffee",
+    "dpick-shop-20261220-03-emart-tangerine",
+    "dpick-shop-20261220-04-gmarket-spam",
+    "dpick-shop-20261220-05-vivre-cleaner",
+    "dpick-shop-20261220-06-gap-slipper",
+    "dpick-shop-20261220-07-hanam-jjukkumi",
+    "dpick-shop-20261220-08-vitaminc",
+    "dpick-shop-20261220-09-comet-roll",
+    "dpick-shop-20261220-10-airpods5",
+    "dpick-shop-20261220-11-iherb-goldc",
+    "dpick-shop-20261220-12-seoneulhan-dialogue",
+    "dpick-issue-20261220-01",
+    "dpick-travel-20261220-01-tokyo-disney-winter",
+    "dpick-travel-20261220-02-osaka-amazing-pass",
+    "dpick-travel-20261220-03-bangkok-chaophraya-cruise",
+    "dpick-travel-20261220-04-taipei-101-maokong",
+    "dpick-travel-20261220-05-singapore-uss-night-safari",
+    "dpick-original-20261220-pickle-invite",
+    "dpick-original-20261220-winter-car-care",
+    "dpick-original-20261220-year-end-checklist",
+    "dpick-original-20261220-morning-brief"
+   ],
+   "rangeFormatIds": [
+    "dpick-recipe-20261230-14-baechujeon",
+    "dpick-recipe-20261230-15-dongtaejjigae",
+    "dpick-recipe-20261230-16-yeongeunjorim",
+    "dpick-recipe-20261230-13-sogogimuguk",
+    "dpick-festival-20261230-01-oncheoncheon-light-festival",
+    "dpick-festival-20261230-02-haeundae-polar-bear-festival",
+    "dpick-recipe-20261230-11-tteokguk",
+    "dpick-recipe-20261230-12-gulgukbap",
+    "dpick-original-20261229-productive-finance-isa-2027",
+    "dpick-original-20261230-regional-love-voucher-2027-discount",
+    "dpick-original-20261228-edentulous-implant-insurance",
+    "dpick-batch-20261226-08-04-digital-piano-acoustic-guitar-apartment-floor-noise-practice-setup",
+    "dpick-batch-20261226-08-03-mobile-id-government24-digital-wallet-phone-loss-security",
+    "dpick-batch-20261226-08-02-thermos-lunchbox-electric-kettle-stainless-304-316-heatproof-glass",
+    "dpick-batch-20261226-08-01-auto-insurance-renewal-special-clauses-driver-insurance",
+    "dpick-batch-20261226-06-04-winter-water-propagation-terrarium-aroma-candle-safety",
+    "dpick-batch-20261226-06-03-led-desk-lamp-monitor-distance-arm-eye-strain",
+    "dpick-batch-20261226-06-02-winter-knit-puffer-leather-care-static-lint-dryerballs",
+    "dpick-batch-20261226-06-01-child-tax-credit-childcare-allowance-parent-benefit",
+    "dpick-batch-20261226-05-01-pension-withdrawal-health-insurance",
+    "dpick-batch-20261226-05-02-winter-window-insulation-diy",
+    "dpick-batch-20261226-05-03-wifi-6e-mesh-router-security",
+    "dpick-batch-20261226-05-04-year-end-recovery-gut-liver-sleep-routine",
+    "dpick-batch-20261226-04-04-airfryer-oven-homebaking-safety-cleaning",
+    "dpick-batch-20261226-04-03-power-strip-smartplug-powerbank-kc-fire-safety",
+    "dpick-batch-20261226-04-02-transit-refund-moducard-climatepass-compare",
+    "dpick-batch-20261226-04-01-winter-ice-fall-prevention-boots-icers",
+    "dpick-batch-20261226-03-04-telecom-ott-subscription-diet",
+    "dpick-batch-20261226-03-03-boardgame-jigsaw-puzzle-guide",
+    "dpick-batch-20261226-03-02-dishwasher-vs-food-waste-processor",
+    "dpick-batch-20261226-03-01-winter-onsen-rail-trip",
+    "dpick-batch-20261226-02-04-winter-ebook-audiobook-library",
+    "dpick-batch-20261226-02-03-winter-humidity-skin-respiratory-water",
+    "dpick-batch-20261226-02-02-winter-car-deicer-chain-washer",
+    "dpick-batch-20261226-02-01-youth-savings-compare",
+    "dpick-batch-20261226-01-04-photo-backup-account-security",
+    "dpick-batch-20261226-01-03-winter-condensation-boiler",
+    "dpick-batch-20261226-01-02-cleaning-dryer-running-cost",
+    "dpick-batch-20261226-01-01-silson-yearend-claim",
+    "dpick-hobby-20261225-05-winter-home-training-running-gear",
+    "dpick-hobby-20261225-04-urban-sketching-beginner-kit",
+    "dpick-hobby-20261225-03-hand-drip-coffee-beginner",
+    "dpick-hobby-20261225-02-winter-night-phone-photography",
+    "dpick-hobby-20261225-01-winter-indoor-gardening",
+    "dpick-festival-20261224-01-winter-open-festivals",
+    "dpick-gov-20261221-03-foodvoucher-2027",
+    "dpick-recipe-20261222-01-dakbokkeumtang",
+    "dpick-hobby-20261222-01-indoor-plants",
+    "dpick-festival-20261222-01-hwacheon-sancheoneo",
+    "dpick-recipe-20261222-02-kimchijjigae",
+    "dpick-recipe-20261222-03-jeyukbokkeum",
+    "dpick-recipe-20261222-04-doenjangjjigae",
+    "dpick-recipe-20261222-05-gyeranmari",
+    "dpick-recipe-20261222-06-kimchibokkeumbap",
+    "dpick-recipe-20261222-07-miyeokguk",
+    "dpick-mag-20261230-1230-consumer-dispute-standards-appliance-rail-yoga-pilates"
+   ],
+   "note": "범위 표기(YYYY-MM-DD HH:MM~HH:MM KST) 56건은 오류라기보다 비표준 서식. 누락 148편은 대부분 12-20~12-22 레거시(issue 35·travel 29·shop 49·tip 26·briefing 3) + original 5 + pick 1."
+  },
+  "sources": {
+   "articlesWithSources": 308,
+   "articlesWithoutSources": 136,
+   "withoutSourcesByKind": [
+    [
+     "shop",
+     49
+    ],
+    [
+     "issue",
+     35
+    ],
+    [
+     "travel",
+     29
+    ],
+    [
+     "tip",
+     20
+    ],
+    [
+     "briefing",
+     2
+    ],
+    [
+     "original",
+     1
+    ]
+   ],
+   "totalEntries": 2874,
+   "uniqueUrls": 2482,
+   "linkCheck": {
+    "checkedAtKst": "2026-12-31 04:40~05:00 KST",
+    "http200": 2310,
+    "redirect3xx": 8,
+    "unreachableConnectionRefusedOrTimeout": 151,
+    "flagged404": 4,
+    "flagged404Recheck": "4/4 curl 재검증 HTTP 200 (일시 차단/레이트리밋이었음)",
+    "flagged403": 3,
+    "flagged400": 5,
+    "flagged416": 1,
+    "confirmedBroken": 0,
+    "unreachableTopDomains": [
+     "www.kca.go.kr(48)",
+     "www.narafestival.com(22)",
+     "www.mois.go.kr+mois.go.kr(25)",
+     "www.e-gen.or.kr(7)",
+     "main.kotsa.or.kr(7)",
+     "nip.kdca.go.kr(6)"
+    ],
+    "note": "연결 거부 151건은 정부 사이트 WAF·봇 차단으로 추정(동일 사이트 curl 재시도 시 200 확인 다수). 실제 사망 링크 확인 0건."
+   }
+  },
+  "metadataCoverage": {
+   "author": 313,
+   "imageNotice": 314,
+   "disclosure": 302,
+   "cautions": 160,
+   "faq": 78,
+   "metaDescriptionField": 79,
+   "byKind": {
+    "original": {
+     "n": 245,
+     "sources": 244,
+     "checkedAtKst": 240,
+     "author": 244,
+     "imageNotice": 245
+    },
+    "shop": {
+     "n": 50,
+     "sources": 1,
+     "checkedAtKst": 1,
+     "author": 1,
+     "imageNotice": 1
+    },
+    "issue": {
+     "n": 35,
+     "sources": 0,
+     "checkedAtKst": 0,
+     "author": 0,
+     "imageNotice": 0
+    },
+    "travel": {
+     "n": 29,
+     "sources": 0,
+     "checkedAtKst": 0,
+     "author": 7,
+     "imageNotice": 6
+    },
+    "tip": {
+     "n": 26,
+     "sources": 6,
+     "checkedAtKst": 0,
+     "author": 11,
+     "imageNotice": 6
+    },
+    "festival": {
+     "n": 19,
+     "sources": 19,
+     "checkedAtKst": 19,
+     "author": 19,
+     "imageNotice": 19
+    },
+    "recipe": {
+     "n": 16,
+     "sources": 16,
+     "checkedAtKst": 16,
+     "author": 16,
+     "imageNotice": 16
+    },
+    "hobby": {
+     "n": 12,
+     "sources": 12,
+     "checkedAtKst": 12,
+     "author": 12,
+     "imageNotice": 12
+    },
+    "gov": {
+     "n": 6,
+     "sources": 6,
+     "checkedAtKst": 6,
+     "author": 0,
+     "imageNotice": 6
+    },
+    "briefing": {
+     "n": 3,
+     "sources": 1,
+     "checkedAtKst": 0,
+     "author": 0,
+     "imageNotice": 0
+    },
+    "pick": {
+     "n": 3,
+     "sources": 3,
+     "checkedAtKst": 2,
+     "author": 3,
+     "imageNotice": 3
+    }
+   }
+  }
+ },
+ "policyPages": {
+  "checkedAtKst": "2026-12-31 04:38 KST",
+  "pages": [
+   {
+    "path": "/about",
+    "http": 200,
+    "bytes": 58511,
+    "visibleChars": 7306,
+    "title": "서비스 소개 | 디픽넷",
+    "lastUpdated": "2026-12-27",
+    "anchorsOk": [
+     "#sources",
+     "#copyright"
+    ],
+    "notes": "서비스 소개·수집 출처·저작권·AI 고지·계산기 안내. 개인정보 0."
+   },
+   {
+    "path": "/privacy",
+    "http": 200,
+    "bytes": 45199,
+    "visibleChars": 4619,
+    "title": "개인정보처리방침 | 디픽넷",
+    "effective": "2026-12-22",
+    "lastUpdated": "2026-12-27",
+    "adsenseDisclosure": true,
+    "notes": "Google AdSense 제3자 쿠키·맞춤형 광고·Google 광고 설정 거부·GA4·Cloudflare 안내 포함. 보호책임자: 디픽넷 운영책임자(대표), 이메일 보기(보안문자)."
+   },
+   {
+    "path": "/terms",
+    "http": 200,
+    "bytes": 42134,
+    "visibleChars": 3349,
+    "title": "이용약관 | 디픽넷",
+    "effective": "2026-12-01",
+    "lastUpdated": "2026-12-27"
+   },
+   {
+    "path": "/contact",
+    "http": 200,
+    "bytes": 36485,
+    "visibleChars": 1204,
+    "title": "문의하기 | 디픽넷",
+    "captcha": "kept — \"이메일 보기 (보안문자 확인)\" + canvas captcha (/assets/js/email-guard.js 200, 16,951 bytes); email obfuscated (XOR+base64, contactEmailObf in config.js, domain dpick.net)"
+   },
+   {
+    "path": "/robots.txt",
+    "http": 200,
+    "bytes": 1321,
+    "notes": "Allow /, Disallow /dpickuna; AI 크롤러 허용; Sitemap: sitemap.xml, sitemap-index.xml, sitemap-timecapsule-intl.xml(빈 파일)"
+   },
+   {
+    "path": "/ads.txt",
+    "http": 200,
+    "bytes": 139,
+    "notes": "google.com, pub-5722243248301893, DIRECT, f08c47fec0942fa0 — 페이지 ca-pub-5722243248301893 과 일치"
+   },
+   {
+    "path": "/sitemap.xml",
+    "http": 200,
+    "bytes": 286717,
+    "notes": "840 URL · 0 dupes · 전부 HTTP 200"
+   },
+   {
+    "path": "/copyright",
+    "http": 200,
+    "notes": "푸터 링크 · 저작권·게시 중단 안내(5원칙)"
+   }
+  ],
+  "footer": {
+   "homeFooterLinks": 61,
+   "homeFooterUniqueLinks": 55,
+   "internalLinksChecked": 95,
+   "internalLinksNon200": 0,
+   "externalSocial": {
+    "instagram": 200,
+    "threads": 200,
+    "facebook": 200,
+    "naver_blog": 200
+   },
+   "personalInfoExposed": 0,
+   "realNameExposed": 0,
+   "personalGmailExposed": 0,
+   "footerTextNote": "푸터 문구는 \"공개 피드에서 제목·출처·원문 링크만 표시, 본문·이미지 복제 안 함\"만 적혀 있어 오리지널 디픽매거진·AI 이미지와 표현이 어긋남(약관 제5조에는 오리지널 언급 있음)."
+  }
+ },
+ "technical": {
+  "sitemap": {
+   "indexHttp": 200,
+   "indexChildren": [
+    "sitemap.xml",
+    "sitemap-detail-groceries.xml",
+    "sitemap-detail-scholarship.xml",
+    "sitemap-detail-realestate.xml",
+    "sitemap-detail-culture.xml"
+   ],
+   "timecapsuleIntlInIndex": "commented out (2026-12-30 a175)",
+   "sitemapXmlUrls": 840,
+   "sitemapXmlOk": 840,
+   "dupes": 0,
+   "breakdown": [
+    [
+     "articles(ko)",
+     418
+    ],
+    [
+     "playground/timecapsule",
+     192
+    ],
+    [
+     "en/*",
+     54
+    ],
+    [
+     "playground-other",
+     29
+    ],
+    [
+     "root-page",
+     27
+    ],
+    [
+     "calc",
+     27
+    ],
+    [
+     "flowers",
+     21
+    ],
+    [
+     "th/*",
+     13
+    ],
+    [
+     "arcade",
+     8
+    ],
+    [
+     "articles/th",
+     7
+    ],
+    [
+     "articles/en",
+     7
+    ],
+    [
+     "pickle",
+     4
+    ],
+    [
+     "ja/*",
+     4
+    ],
+    [
+     "zh/*",
+     4
+    ],
+    [
+     "vi/*",
+     4
+    ],
+    [
+     "lo/*",
+     4
+    ],
+    [
+     "fr/*",
+     4
+    ],
+    [
+     "ru/*",
+     4
+    ],
+    [
+     "km/*",
+     4
+    ],
+    [
+     "mn/*",
+     4
+    ],
+    [
+     "(home)",
+     1
+    ]
+   ],
+   "detailSitemapUrls": 223,
+   "detailSitemapOk": 223,
+   "articlesInSitemap": {
+    "ko": 418,
+    "en": 7,
+    "th": 7,
+    "total": 432
+   },
+   "articlesNotInSitemap": {
+    "reason": "12-20 쇼핑 특가 12편(noindex) + 14 en/th 언어판(로컬 경로로 등재)",
+    "count": 26
+   }
+  },
+  "timecapsule": {
+   "koreanInSitemap": 192,
+   "koreanIndexable": 192,
+   "koreanHttp200": 192,
+   "hubStatus": 404,
+   "intlNoindex": "en/th/ja 타임캡슐 페이지 noindex, follow 확인",
+   "intlSitemap": "https://dpick.net/sitemap-timecapsule-intl.xml 200 but empty urlset (0 URL)",
+   "finding": "P0 — 한국어 타임캡슐 192 URL 이 sitemap.xml 에 남아 있고 index,follow 로 200 응답. 허브(/playground/timecapsule)는 404. \"타임캡슐 0% 격리\" 지시와 불일치."
+  },
+  "noindex": {
+   "articlePagesNoindex": 12,
+   "articlePagesNoindexIds": [
+    "dpick-shop-20261220-01-happyhwan",
+    "dpick-shop-20261220-02-zenu-coffee",
+    "dpick-shop-20261220-03-emart-tangerine",
+    "dpick-shop-20261220-04-gmarket-spam",
+    "dpick-shop-20261220-05-vivre-cleaner",
+    "dpick-shop-20261220-06-gap-slipper",
+    "dpick-shop-20261220-07-hanam-jjukkumi",
+    "dpick-shop-20261220-08-vitaminc",
+    "dpick-shop-20261220-09-comet-roll",
+    "dpick-shop-20261220-10-airpods5",
+    "dpick-shop-20261220-11-iherb-goldc",
+    "dpick-shop-20261220-12-seoneulhan-dialogue"
+   ],
+   "articlePagesIndex": 418,
+   "accidentalNoindex": 0,
+   "notFoundPages": "noindex, follow"
+  },
+  "canonical": {
+   "articlePagesChecked": 430,
+   "selfCanonicalOk": 430,
+   "hubsOk": true,
+   "localizedHreflangOk": true
+  },
+  "dpickPagesDev": {
+   "root": "301 -> https://dpick.net/",
+   "pages": "301 -> https://dpick.net/<path>",
+   "sitemapXml": "200 (no redirect)",
+   "robotsTxt": "200 (no redirect)"
+  },
+  "soft404": "none — 존재하지 않는 기사/경로 HTTP 404 + noindex 페이지",
+  "articlePages": {
+   "checked": 444,
+   "served200": 430,
+   "altIds404": 14,
+   "altNote": "/articles/<id-en|th> 14건은 404지만 /en/articles/<slug>·/th/articles/<slug> 로 200 서빙(정상)"
+  },
+  "images": {
+   "uniquePaths": 881,
+   "ok200": 881,
+   "broken": 0
+  },
+  "localeHomeHangulResidue": {
+   "en": 0,
+   "ja": 0,
+   "zh": 0,
+   "th": 0,
+   "vi": 0,
+   "lo": 0,
+   "fr": 0,
+   "ru": 0,
+   "km": 0,
+   "mn": 0
+  },
+  "titleDescLengths": {
+   "titleGt60": 169,
+   "titleGt70": 64,
+   "titleMax": 107,
+   "descGt160": 30,
+   "descLt70": 14,
+   "descMax": 178
+  }
+ },
+ "alreadyDoneOrInProgress": [
+  {
+   "item": "유나 팀 선보강 4편 (#122)",
+   "ids": [
+    "dpick-issue-20261221-06",
+    "dpick-issue-20261221-08",
+    "dpick-issue-20261221-09",
+    "dpick-issue-20261230-trend-02"
+   ],
+   "status": "보강안 완료·스테이징 (라이브 미반영 — 라이브 544~599자)"
+  },
+  {
+   "item": "모팀 thin-expand 1차 5편",
+   "ids": [
+    "dpick-issue-20261230-trend-01",
+    "dpick-issue-20261230-trend-03",
+    "dpick-issue-20261230-trend-04",
+    "dpick-issue-20261230-trend-05",
+    "dpick-issue-20261230-trend-09"
+   ],
+   "file": "data/dpick-adsense-thin-expand-20261231.json",
+   "commit": "63f72b67 / cfc22724",
+   "status": "스테이징 (라이브 미반영 — 라이브 633~692자)"
+  },
+  {
+   "item": "모팀 thin-expand 2차 5편",
+   "ids": [
+    "dpick-festival-20261226-batch1-gyeonggi-morningcalm-five-color-light-garden",
+    "dpick-festival-20261226-batch3-gyeongbuk-buncheon-santa-village",
+    "dpick-mag-20261225-0900-jeonse-loan-guarantee-ratio-2027",
+    "dpick-mag-20261226-1900-2027-national-scholarship-jan7-5bracket",
+    "dpick-mag-20261226-2100-2027-yearend-academy-fee-night-allowance"
+   ],
+   "file": "data/dpick-adsense-thin-expand-batch2-20261231.json",
+   "commit": "4880ae38 / b7709eef",
+   "status": "스테이징. 주의: h+p 기준 424~452자로 선정됐으나 list 포함 실제 본문은 1,077~1,428자 — 68편 얇은 목록에는 해당 없음"
+  },
+  {
+   "item": "8ca26b1e 감사 패치 전달분",
+   "status": "라이브 확인 — 최저가 0건, 금지 언론사 출처 0건"
+  },
+  {
+   "item": "a183·a193 정정",
+   "status": "라이브 확인 — 다국어 홈 10개 언어 한국어 잔존 0, 국제 타임캡슐 noindex, 타임캡슐 허브 404"
+  }
+ ],
+ "actionPlan": {
+  "P0": [
+   {
+    "id": "P0-1",
+    "title": "한국어 타임캡슐 192 URL 완전 격리 (지니 배포 필요)",
+    "detail": "sitemap.xml 에서 /playground/timecapsule/* 192 URL 제거 + 해당 192 페이지에 noindex(또는 410). 현재 192 URL 모두 HTTP 200 · index,follow · canonical self. 허브는 404.",
+    "evidence": "sitemap.xml 840 URL 중 192(22.9%) · lastmod 2026-12-26 · 확인 2026-12-31 04:38 KST",
+    "owner": "지니(배포)"
+   },
+   {
+    "id": "P0-2",
+    "title": "<1,000자 얇은 기사 68편 중 미보강 47편 보강 (12-20 쇼핑 특가 12편은 noindex 로 격리돼 제외)",
+    "detail": "유팀 4편+모모 1차 5편=9편은 스테이징 완료(반영 대기). 남은 47편: issue 18 · shop 11 · original 10 · travel 5 · recipe 1 · tip 1 · briefing 1. 우선순위: issue(전부 sources·author·checkedAtKst 0) > travel 5(출처 0) > shop 11 > original 10.",
+    "evidence": "본문 가시 글자 수(공백 제외) <1,000: 68편. h+p 기준 162편과의 차이는 list 블록 미집계 때문.",
+    "owner": "모팀/유팀 원고 → 지니 배포"
+   },
+   {
+    "id": "P0-3",
+    "title": "checkedAtKst 누락 148편 보정 (범위 서식 56편 포함 서식 통일)",
+    "detail": "누락: shop 49 · issue 35 · travel 29 · tip 26 · original 5 · briefing 3 · pick 1. 범위 서식 \"YYYY-MM-DD HH:MM~HH:MM KST\" 56편. 표준 \"YYYY-MM-DD HH:MM KST\" 240편.",
+    "evidence": "444편 중 296편만 checkedAtKst 보유",
+    "owner": "지니(일괄 보정)"
+   },
+   {
+    "id": "P0-4",
+    "title": "robots.txt 에서 빈 sitemap-timecapsule-intl.xml 참조 제거 (또는 404/410 처리)",
+    "detail": "robots.txt 에 Sitemap 3개가 있고 sitemap-timecapsule-intl.xml 은 200 이지만 URL 0건 — 서치콘솔 경고 소지.",
+    "owner": "지니"
+   }
+  ],
+  "P1": [
+   {
+    "id": "P1-1",
+    "title": "출처·메타 공백 레거시 보강",
+    "detail": "sources 없는 기사 136편(shop 49·issue 35·travel 29·tip 20·briefing 2·original 1: dpick-original-20261221-lunch-tip). author 313/444, imageNotice 314/444."
+   },
+   {
+    "id": "P1-2",
+    "title": "title/description 길이 정리",
+    "detail": "title 60자 초과 169편(70자 초과 64편, 최대 107자) / meta description 160자 초과 30편·70자 미만 14편(최대 178자)."
+   },
+   {
+    "id": "P1-3",
+    "title": "푸터·약관 문구 정합성",
+    "detail": "푸터는 \"공개 피드 제목·링크만 표시, 본문 미복제\"만 기술 — 오리지널 디픽매거진·AI 연출 이미지 고지 문구 보강(약관 제5조에는 있음)."
+   },
+   {
+    "id": "P1-4",
+    "title": "/playground 메타 description·FAQ JSON-LD 의 \"타임캡슐\" 잔존 문구 정리",
+    "detail": "허브 /playground/timecapsule 은 404 인데 메타 설명·FAQ 스키마에 타임캡슐 언급이 남아 있음."
+   },
+   {
+    "id": "P1-5",
+    "title": "dpick.pages.dev 중복 호스트 정리",
+    "detail": "/sitemap.xml·/robots.txt 만 200(나머지 301→dpick.net). 두 파일에도 리다이렉트 또는 X-Robots-Tag: noindex."
+   },
+   {
+    "id": "P1-6",
+    "title": "12-20 쇼핑 특가 12편 정책 확정",
+    "detail": "현재 noindex, follow + 사이트맵 제외. 승인 후에는 삭제 또는 최신 정보로 갱신 결정 필요."
+   }
+  ],
+  "P2": [
+   {
+    "id": "P2-1",
+    "title": "메타데이터 커버리지 확대",
+    "detail": "author 313/444 · imageNotice 314/444 · disclosure 302/444 · cautions 160 · faq 78 — 레거시 기사 보강."
+   },
+   {
+    "id": "P2-2",
+    "title": "쇼핑 50편 제목·본문 가격 표현 점검",
+    "detail": "priceNotice·제휴 고지 50/50 존재, \"최저가\" 0건. 제목의 \"최대혜택가\" 등은 판매처 확인 문구와 함께 유지."
+   },
+   {
+    "id": "P2-3",
+    "title": "레거시 issue(35)·travel(29) 세트 일괄 현행화",
+    "detail": "2026-12-20~22 작성분 중 연도/수치가 낡은 기사 갱신 또는 정리."
+   },
+   {
+    "id": "P2-4",
+    "title": "제휴 링크 도메인 정기 점검",
+    "detail": "link.coupang.com 70 · agoda 47 · tp.media 27 · click.linkprice.com 26 · affiliate.klook.com 15 · s.click.aliexpress.com 10 · bitl.bz 9 (출처 URL 검사 대상은 아님)."
+   }
+  ]
+ },
+ "verification": {}
+}
