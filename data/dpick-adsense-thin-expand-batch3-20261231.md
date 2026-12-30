@@ -1,7 +1,7 @@
 # 디픽넷 애드센스 승인 모드 — 가시 본문 <1,000자 짧은 기사 고독창성 보강안 3차 (2026-12-31)
 
 - **납품 파일**: `data/dpick-adsense-thin-expand-batch3-20261231.json` (schema `dpick-patch/adsense-thin-expand-v1`, kind `adsense-thin-expand-batch3`), 이 문서
-- **기준 스냅샷**: https://dpick.net/data/articles.json HTTP 200 · `updatedAt` `2026-12-30T06:49:52Z` · 기사 **444편** (조회 2026-12-31 05:24 KST)
+- **기준 스냅샷**: https://dpick.net/data/articles.json HTTP 200 · `updatedAt` `2026-12-30T06:49:52Z` · 기사 **444편** (조회 2026-12-31 05:27 KST)
 - **검증 시각**: 2026-12-31 05:23 KST · 출처 URL **32/32 HTTP 200**
 - **상태**: 스테이징/납품 보강안 — **라이브 `articles.json`·`data/manifest.json` 무변경**. 개발 담당이 `id` 대조 후 `afterArticle`로 교체 반영한다.
 - **선정 기준(수정)**: 라이브 QA 감사(`f6e7e5ac`)의 `list` 포함 가시 본문 전체(`h+p+list`) <1,000자 **68편** 중 미보강 레거시 **47편**을 모집단으로 삼아 가장 짧은 순 5편.
@@ -14,7 +14,7 @@
 | 2 | `dpick-issue-20261221-02` | issue·IT/가전·모니터 | 664 | **1885** / 2398 | 2 | 4 | 3 | 7 |
 | 3 | `dpick-issue-20261221-03` | issue·소비·유통 | 675 | **1848** / 2329 | 2 | 4 | 3 | 5 |
 | 4 | `dpick-issue-20261221-01` | issue·IT/AI 플랫폼 | 679 | **1836** / 2378 | 2 | 4 | 3 | 8 |
-| 5 | `dpick-ali-20261220-05-timemore-basic3-coffee-scale` | shop·None | 682 | **1850** / 2370 | 2 | 4 | 3 | 6 |
+| 5 | `dpick-ali-20261220-05-timemore-basic3-coffee-scale` | shop·쇼핑·추천템 | 682 | **1850** / 2370 | 2 | 4 | 3 | 6 |
 
 ## 선정 기준과 제외 목록
 
