@@ -1,0 +1,446 @@
+{
+  "project": "디픽넷 놀이터 숨은그림찾기 6탄 리뉴얼 — 파스텔 톤 플랫-셀 일체형 샘플 ⑥ (포근한 오후의 거실·취미방)",
+  "patchId": "dpick-hidden-v2-sample06-20261231",
+  "generatedAt": "2026-12-31T04:55:34+09:00",
+  "generatedBy": "DPick.net Editorial",
+  "staging": true,
+  "request": {
+    "brief": "숨은그림 찾기 6탄 파스텔 일체형 샘플 1장 + 하단 트레이용 1:1 크롭 아이콘 5장 제작·스테이징",
+    "principles": [
+      "화풍: 깔끔하고 눈 편한 파스텔 톤 플랫-셀 현대 일러스트. 미세 소품·꽃잎·과도한 텍스처 0건, 중간 밀도의 아늑한 생활 공간",
+      "구도: 가로 폭 좌우 끝까지 꽉 차게(16:9, 1344×756, 여백/테두리 0)",
+      "타깃 5개 통합: 밝은 누끼 스티커 금지 — 배경과 같은 색감·선 굵기·그림자(보호색·실루엣 동화)로 배경+아이템 일체형",
+      "1탄(한강 소풍)·2탄(북카페 창가)·3탄(동네 베이커리 키친)·4탄(베란다 온실 정원)·5탄(문구점·화방)과 다른 완전히 새로운 생활 공간 테마: 포근한 오후의 거실·취미방",
+      "6탄 필수: 최종 원본에서 5개 숨은 아이템 영역을 정사각형 1:1로 크롭한 256×256 WebP q85 아이콘 5장 분리"
+    ]
+  },
+  "basedOn": {
+    "repo": "modu-kr/dpick-assets",
+    "branch": "main",
+    "baseCommit": "1025d6f0e5e5c966d5fa3c6743e98595f30f3227 (main head at build time, 2026-12-30T19:50Z)",
+    "reference": "1탄·2탄(54fa1fd8)·3탄(c10af343)·4탄(1025d6f0)과 다른 테마. data/manifest.json 과 라이브 게임 파일은 일절 수정하지 않음.",
+    "pipelineRefs": [
+      "assets/images/playground-samples/hidden-v2-sample06.webp",
+      "assets/images/playground-samples/hidden-v2-sample06-solution.webp",
+      "assets/images/playground-samples/hidden-v2-sample06-icon-1.webp",
+      "assets/images/playground-samples/hidden-v2-sample06-icon-2.webp",
+      "assets/images/playground-samples/hidden-v2-sample06-icon-3.webp",
+      "assets/images/playground-samples/hidden-v2-sample06-icon-4.webp",
+      "assets/images/playground-samples/hidden-v2-sample06-icon-5.webp"
+    ]
+  },
+  "scene": {
+    "id": "hidden-v2-sample06",
+    "title": "포근한 오후의 거실·취미방",
+    "titleEn": "Cozy Afternoon Living Room and Hobby Corner",
+    "theme": "cozy warm afternoon living room and knitting hobby corner — pastel flat-cel integrated edition",
+    "mode": "hidden-v2-sample",
+    "imageWebp": "playground-samples/hidden-v2-sample06.webp",
+    "imageRepoPath": "assets/images/playground-samples/hidden-v2-sample06.webp",
+    "solutionWebp": "playground-samples/hidden-v2-sample06-solution.webp",
+    "solutionRepoPath": "assets/images/playground-samples/hidden-v2-sample06-solution.webp",
+    "width": 1344,
+    "height": 756,
+    "aspect": "16:9",
+    "fullBleed": true,
+    "opaque": true,
+    "alpha": null,
+    "targetCount": 5,
+    "difficulty": "중상 (medium-hard)",
+    "imageSha256": "330ff5c2f4d8f306dcb4ce5ac562899eb8e43fa19563367c358d987d533f58a0",
+    "imageBytes": 87840,
+    "imageQuality": 85,
+    "iconSize": [
+      256,
+      256
+    ],
+    "iconQuality": 85,
+    "note": "RGB 100% 불투명(알파 없음), 파스텔 톤 플랫-셀 AI 일러스트, 16:9 풀블리드(좌우·상하 여백/테두리 0). 텍스트·간판·로고·워터마크·인물 없음. 숨은 아이템 5개는 배경과 같은 팔레트·같은 선 굵기·같은 그림자로 일체형 묘사.",
+    "styleCheck": {
+      "palette": "크림·소프트 버터 옐로·블러시 피치·세이지 그린·더스티 민트·뮤트 테라코타·따뜻한 라이트 오크·허니 라탄 (파스텔)",
+      "line": "일정한 굵기의 따뜻한 브라운 외곽선, 플랫 셀 채색 + 1단계 부드러운 셰이딩",
+      "clutter": "미세 소품·꽃잎·그레인/노이즈 0건. 패브릭 소파·뜨개 담요·낮은 원목 테이블·창가 커튼·빈 액자 2점·러그·라탄 바구니·선반 중심의 중간 밀도",
+      "text": "글자·숫자·간판·로고·워터마크 0건 (액자·책표지·수납함 모두 무문자)",
+      "edges": "상하좌우 4변 모두 그림이 끝까지 채움 — 실측 순백(>=248) 테두리 fraction 상/하/좌/우 모두 0.0"
+    }
+  },
+  "targets": [
+    {
+      "key": "sample06-1",
+      "num": 1,
+      "name": "뜨개실",
+      "nameEn": "Yarn Ball",
+      "short": "뜨개실",
+      "shortEn": "Yarn",
+      "hint": "오른쪽 선반 아래 원형 라탄 바구니 앞 바닥에 기대어 놓인 허니빛 뜨개실. 바구니와 바닥 색과 비슷해 잘 녹아 있어요.",
+      "hintEn": "A honey-gold ball of yarn with a loose strand resting on the floor against the front of the round wicker basket under the right shelf. Its muted tone blends with the wicker and the light oak floor.",
+      "iconWebp": "assets/images/playground-samples/hidden-v2-sample06-icon-1.webp",
+      "iconRepoPath": "assets/images/playground-samples/hidden-v2-sample06-icon-1.webp",
+      "iconWidth": 256,
+      "iconHeight": 256,
+      "iconSha256": "a5c48e53def48069c3043a1a19a1c9e8749a80d1e10a24310add7636213c066d",
+      "iconBytes": 9178,
+      "x": 0.8166,
+      "y": 0.8505,
+      "ringPx": 86,
+      "r": 0.064,
+      "xPercent": 81.66,
+      "yPercent": 85.05,
+      "rPercent": 6.4,
+      "bboxPx": [
+        1037,
+        600,
+        1158,
+        686
+      ],
+      "bboxNote": "느슨한 실 끝(왼쪽)~실뭉치 오른쪽 끝, 실뭉치 꼭대기~실 끝 아래까지",
+      "sizePx": [
+        121,
+        86
+      ],
+      "sizePercent": {
+        "w": 9.0,
+        "h": 11.38
+      },
+      "cropBox": [
+        1002,
+        547,
+        192,
+        192
+      ],
+      "cropBoxNote": "cropBox [x, y, w, h] — 1344x756 원본 픽셀 기준 1:1 정사각형 크롭(아이콘 256x256으로 확대 저장, 내용은 원본과 100% 동일)",
+      "cropCenterPx": [
+        1097.5,
+        643.0
+      ],
+      "difficulty": "중상",
+      "note": "오른쪽 선반 아래 원형 라탄 바구니 앞 바닥에 기대어 놓인 허니빛 뜨개실",
+      "noteEn": "Honey-gold ball of yarn with a loose strand on the floor leaning against the round wicker basket under the right shelf"
+    },
+    {
+      "key": "sample06-2",
+      "num": 2,
+      "name": "털양말",
+      "nameEn": "Knitted Sock",
+      "short": "양말",
+      "shortEn": "Sock",
+      "hint": "소파 왼쪽 좌석, 크림색 니트 담요 위에 놓인 크림빛 털양말. 담요와 같은 색이라 무늬처럼 보여요.",
+      "hintEn": "A cream knitted sock lying loosely on the cream knitted throw on the left end of the sage sofa. It is the same cream as the throw, so it reads like part of the knit pattern.",
+      "iconWebp": "assets/images/playground-samples/hidden-v2-sample06-icon-2.webp",
+      "iconRepoPath": "assets/images/playground-samples/hidden-v2-sample06-icon-2.webp",
+      "iconWidth": 256,
+      "iconHeight": 256,
+      "iconSha256": "33a92037efc72218ee8740158a2fc1c2f31801b92116bdd3f6a7016563ca15aa",
+      "iconBytes": 6696,
+      "x": 0.4483,
+      "y": 0.5655,
+      "ringPx": 60,
+      "r": 0.0446,
+      "xPercent": 44.83,
+      "yPercent": 56.55,
+      "rPercent": 4.46,
+      "bboxPx": [
+        562,
+        394,
+        643,
+        461
+      ],
+      "bboxNote": "발끝(왼쪽)~커프 오른쪽 끝, 커프 윗선~발끝 아래까지",
+      "sizePx": [
+        81,
+        67
+      ],
+      "sizePercent": {
+        "w": 6.03,
+        "h": 8.86
+      },
+      "cropBox": [
+        546,
+        372,
+        112,
+        112
+      ],
+      "cropBoxNote": "cropBox [x, y, w, h] — 1344x756 원본 픽셀 기준 1:1 정사각형 크롭(아이콘 256x256으로 확대 저장, 내용은 원본과 100% 동일)",
+      "cropCenterPx": [
+        602.5,
+        427.5
+      ],
+      "difficulty": "상",
+      "note": "소파 왼쪽 좌석의 크림색 니트 담요 위에 놓인 크림빛 털양말",
+      "noteEn": "Cream knitted sock lying on the cream knitted throw on the left end of the sage sofa"
+    },
+    {
+      "key": "sample06-3",
+      "num": 3,
+      "name": "곰인형",
+      "nameEn": "Teddy Bear",
+      "short": "곰인형",
+      "shortEn": "Bear",
+      "hint": "소파 오른쪽 끝, 블러시 쿠션과 팔걸이 사이에 파묻혀 앉은 크림빛 곰인형. 쿠션·라탄 바구니와 비슷한 톤이에요.",
+      "hintEn": "A pale cream-honey teddy bear sitting upright in the right corner of the sofa, tucked between the blush cushion and the right armrest. Its soft tone blends with the cushion and wicker.",
+      "iconWebp": "assets/images/playground-samples/hidden-v2-sample06-icon-3.webp",
+      "iconRepoPath": "assets/images/playground-samples/hidden-v2-sample06-icon-3.webp",
+      "iconWidth": 256,
+      "iconHeight": 256,
+      "iconSha256": "68b024cefd9aaf5773cdca86bfc47df927469a3411fc81c7ec934049f909bafd",
+      "iconBytes": 5800,
+      "x": 0.6291,
+      "y": 0.5668,
+      "ringPx": 86,
+      "r": 0.064,
+      "xPercent": 62.91,
+      "yPercent": 56.68,
+      "rPercent": 6.4,
+      "bboxPx": [
+        798,
+        372,
+        893,
+        485
+      ],
+      "bboxNote": "왼발 왼쪽 끝~오른팔 오른쪽 끝, 왼쪽 귀 꼭대기~오른발 아래 끝",
+      "sizePx": [
+        95,
+        113
+      ],
+      "sizePercent": {
+        "w": 7.07,
+        "h": 14.95
+      },
+      "cropBox": [
+        776,
+        358,
+        140,
+        140
+      ],
+      "cropBoxNote": "cropBox [x, y, w, h] — 1344x756 원본 픽셀 기준 1:1 정사각형 크롭(아이콘 256x256으로 확대 저장, 내용은 원본과 100% 동일)",
+      "cropCenterPx": [
+        845.5,
+        428.5
+      ],
+      "difficulty": "중상",
+      "note": "소파 오른쪽 끝 블러시 쿠션과 팔걸이 사이에 파묻혀 앉은 크림빛 곰인형",
+      "noteEn": "Pale cream-honey teddy bear sitting in the right corner of the sofa between the blush cushion and the right armrest"
+    },
+    {
+      "key": "sample06-4",
+      "num": 4,
+      "name": "양초",
+      "nameEn": "Pillar Candle",
+      "short": "양초",
+      "shortEn": "Candle",
+      "hint": "낮은 원목 테이블 가운데 크림색 러너 위, 크림빛 접시에 세워진 양초. 러너·접시와 같은 색이라 눈에 잘 안 띄어요.",
+      "hintEn": "A small cream pillar candle standing in a plain cream dish on the cream linen runner in the middle of the low oak coffee table. Its cream matches the runner and dish.",
+      "iconWebp": "assets/images/playground-samples/hidden-v2-sample06-icon-4.webp",
+      "iconRepoPath": "assets/images/playground-samples/hidden-v2-sample06-icon-4.webp",
+      "iconWidth": 256,
+      "iconHeight": 256,
+      "iconSha256": "592e1413d72b32079b3d95a4d2b63066645630a7e56c3643d364f2faed780db3",
+      "iconBytes": 4496,
+      "x": 0.5193,
+      "y": 0.6978,
+      "ringPx": 48,
+      "r": 0.0357,
+      "xPercent": 51.93,
+      "yPercent": 69.78,
+      "rPercent": 3.57,
+      "bboxPx": [
+        668,
+        499,
+        728,
+        556
+      ],
+      "bboxNote": "접시 왼쪽 끝~접시 오른쪽 끝, 심지 꼭대기~접시 아래 끝",
+      "sizePx": [
+        60,
+        57
+      ],
+      "sizePercent": {
+        "w": 4.46,
+        "h": 7.54
+      },
+      "cropBox": [
+        650,
+        480,
+        96,
+        96
+      ],
+      "cropBoxNote": "cropBox [x, y, w, h] — 1344x756 원본 픽셀 기준 1:1 정사각형 크롭(아이콘 256x256으로 확대 저장, 내용은 원본과 100% 동일)",
+      "cropCenterPx": [
+        698.0,
+        527.5
+      ],
+      "difficulty": "중상",
+      "note": "낮은 원목 테이블 가운데 크림색 러너 위, 크림빛 접시에 세워진 양초",
+      "noteEn": "Cream pillar candle in a cream dish on the cream linen runner in the middle of the low oak coffee table"
+    },
+    {
+      "key": "sample06-5",
+      "num": 5,
+      "name": "실내화",
+      "nameEn": "House Slipper",
+      "short": "슬리퍼",
+      "shortEn": "Slipper",
+      "hint": "러그 오른쪽 앞 가장자리와 마룻바닥에 걸쳐 놓인 블러시빛 실내화 한 짝. 러그와 같은 색이라 잘 녹아 있어요.",
+      "hintEn": "A single blush-pink house slipper lying on the wooden floor half overlapping the front-right edge of the round blush rug near the coffee table leg. Its pink matches the rug.",
+      "iconWebp": "assets/images/playground-samples/hidden-v2-sample06-icon-5.webp",
+      "iconRepoPath": "assets/images/playground-samples/hidden-v2-sample06-icon-5.webp",
+      "iconWidth": 256,
+      "iconHeight": 256,
+      "iconSha256": "a15cc8d9f662a37511f7d5ef416552193a959707e36025c43e5a5ba65ae661a5",
+      "iconBytes": 6032,
+      "x": 0.6737,
+      "y": 0.8968,
+      "ringPx": 73,
+      "r": 0.0543,
+      "xPercent": 67.37,
+      "yPercent": 89.68,
+      "rPercent": 5.43,
+      "bboxPx": [
+        847,
+        654,
+        964,
+        702
+      ],
+      "bboxNote": "발끝(왼쪽) 끝~히르(오른쪽) 끝, 어퍼 꼭대기~밑창 아래 끝",
+      "sizePx": [
+        117,
+        48
+      ],
+      "sizePercent": {
+        "w": 8.71,
+        "h": 6.35
+      },
+      "cropBox": [
+        836,
+        608,
+        140,
+        140
+      ],
+      "cropBoxNote": "cropBox [x, y, w, h] — 1344x756 원본 픽셀 기준 1:1 정사각형 크롭(아이콘 256x256으로 확대 저장, 내용은 원본과 100% 동일)",
+      "cropCenterPx": [
+        905.5,
+        678.0
+      ],
+      "difficulty": "중상",
+      "note": "러그 오른쪽 앞 가장자리와 마룻바닥에 걸쳐 놓인 블러시빛 실내화 한 짝",
+      "noteEn": "Single blush-pink house slipper half overlapping the front-right edge of the round blush rug near the coffee table leg"
+    }
+  ],
+  "coordinateConvention": {
+    "x": "x 중심 / 1344 (0~1)",
+    "y": "y 중심 / 756 (0~1)",
+    "r": "ringPx / 1344 (가로 폭 기준, 기존 nukki 패치와 동일 규칙)",
+    "xPercent": "x 중심 % of width",
+    "yPercent": "y 중심 % of height",
+    "rPercent": "r % of width (ringPx/1344×100)",
+    "ringPx": "클릭 판정 반경(px) — 타깃 bounding box 반대각선 절반의 약 1.1~1.2배. 게임 엔진의 +0.02 여유·최소 0.055 보정은 운영 배포 규칙에 따름",
+    "cropBox": "[x, y, w, h] 1344×756 원본 픽셀 기준 1:1 정사각 크롭 (아이콘 256×256)"
+  },
+  "apply": {
+    "level": "staging 샘플 전용 — 라이브 미반영",
+    "doNotTouch": [
+      "data/manifest.json 절대 수정 금지 (애드센스 승인 모드)",
+      "dpick.net 라이브 게임 파일·매니페스트 수정 금지",
+      "기존 hidden/nukki 씬 파일 수정 금지"
+    ],
+    "note": "검수 후 게임 엔진 배치·매니페스트 편성 시 이 JSON의 targets[]·아이콘 경로를 그대로 사용 가능. 아이콘은 원본에서 직접 크롭한 픽셀 동일본."
+  },
+  "files": [
+    {
+      "path": "assets/images/playground-samples/hidden-v2-sample06.webp",
+      "bytes": 87840,
+      "sha256": "330ff5c2f4d8f306dcb4ce5ac562899eb8e43fa19563367c358d987d533f58a0",
+      "width": 1344,
+      "height": 756,
+      "format": "WEBP",
+      "quality": 85,
+      "description": "최종 원본 일러스트 16:9 풀블리드 (1344×756 WebP q85, RGB 불투명, EXIF 0) — 배경 일체형 숨은 아이템 5개 포함"
+    },
+    {
+      "path": "assets/images/playground-samples/hidden-v2-sample06-solution.webp",
+      "bytes": 125760,
+      "sha256": "3079592915feb5bfa2c045bc8710c780649607d06940c71154e33933df529710",
+      "width": 1344,
+      "height": 756,
+      "format": "WEBP",
+      "quality": 88,
+      "description": "정답 위치 오버레이 검수용 (1344×756 WebP q88) — 5개 타깃에 ringPx 원 + 번호 배지 + 좌하단 범례"
+    },
+    {
+      "path": "assets/images/playground-samples/hidden-v2-sample06-icon-1.webp",
+      "bytes": 9178,
+      "sha256": "a5c48e53def48069c3043a1a19a1c9e8749a80d1e10a24310add7636213c066d",
+      "width": 256,
+      "height": 256,
+      "format": "WEBP",
+      "quality": 85,
+      "description": "하단 트레이용 1:1 크롭 아이콘 — 뜨개실 (Yarn Ball); 원본 [1002, 547, 192, 192] 크롭을 256×256으로 확대"
+    },
+    {
+      "path": "assets/images/playground-samples/hidden-v2-sample06-icon-2.webp",
+      "bytes": 6696,
+      "sha256": "33a92037efc72218ee8740158a2fc1c2f31801b92116bdd3f6a7016563ca15aa",
+      "width": 256,
+      "height": 256,
+      "format": "WEBP",
+      "quality": 85,
+      "description": "하단 트레이용 1:1 크롭 아이콘 — 털양말 (Knitted Sock); 원본 [546, 372, 112, 112] 크롭을 256×256으로 확대"
+    },
+    {
+      "path": "assets/images/playground-samples/hidden-v2-sample06-icon-3.webp",
+      "bytes": 5800,
+      "sha256": "68b024cefd9aaf5773cdca86bfc47df927469a3411fc81c7ec934049f909bafd",
+      "width": 256,
+      "height": 256,
+      "format": "WEBP",
+      "quality": 85,
+      "description": "하단 트레이용 1:1 크롭 아이콘 — 곰인형 (Teddy Bear); 원본 [776, 358, 140, 140] 크롭을 256×256으로 확대"
+    },
+    {
+      "path": "assets/images/playground-samples/hidden-v2-sample06-icon-4.webp",
+      "bytes": 4496,
+      "sha256": "592e1413d72b32079b3d95a4d2b63066645630a7e56c3643d364f2faed780db3",
+      "width": 256,
+      "height": 256,
+      "format": "WEBP",
+      "quality": 85,
+      "description": "하단 트레이용 1:1 크롭 아이콘 — 양초 (Pillar Candle); 원본 [650, 480, 96, 96] 크롭을 256×256으로 확대"
+    },
+    {
+      "path": "assets/images/playground-samples/hidden-v2-sample06-icon-5.webp",
+      "bytes": 6032,
+      "sha256": "a15cc8d9f662a37511f7d5ef416552193a959707e36025c43e5a5ba65ae661a5",
+      "width": 256,
+      "height": 256,
+      "format": "WEBP",
+      "quality": 85,
+      "description": "하단 트레이용 1:1 크롭 아이콘 — 실내화 (House Slipper); 원본 [836, 608, 140, 140] 크롭을 256×256으로 확대"
+    }
+  ],
+  "qc": {
+    "status": "PASS (자체 육안 검수 완료 — 최종 검수 대기)",
+    "method": "1) images CLI로 파스텔 플랫-셀 거실·취미방 16:9 초안(v1) 생성 2) read_file로 육안 확인 후 --edit 1회: 곰인형 크림-허니 톤다운·약간 축소·쿠션 사이로 더 파묻기, 뜨개실 허니골드로 톤다운 (diff>25 실측 5,059px, 곰인형·뜨개실 두 영역만 변경) 3) 확대 크롭·좌표 그리드로 5개 타깃 경계 실측 4) bounding box·ring·cropBox 오버레이로 덮임 검증 5) 원본 WebP q85 · 아이콘 5장 256×256 q85 · 정답 오버레이 WebP q88 저장",
+    "visualCheck": "read_file로 원본·5개 확대 크롭·1:1 아이콘 5장·정답 오버레이를 직접 확인: 5개 모두 실루엣·윤곽 명확, 배경 일체형(누끼 스티커·흰 테두리·드롭섀도 0), 같은 팔레트·선 굵기, 글자/로고/워터마크 0, 4변 풀블리드, 타깃 간 중복/혼동 소품 없음(뜨개실·털양말·곰인형·양초·실내화 각 1개).",
+    "difficultyNotes": {
+      "sample06-1": "중상 — 121×86px(느슨한 실 끝 포함), 허니골드 실뭉치가 라탄 바구니·라이트 오크 바닥과 같은 톤으로 동화",
+      "sample06-2": "상 — 81×67px, 크림빛 양말이 같은 크림색 니트 담요 위에 놓여 담요 무늬처럼 보임",
+      "sample06-3": "중상 — 95×113px, 크림-허니 곰인형이 블러시 쿠션과 팔걸이 사이에 파묻혀 쿠션·바구니 톤과 동화",
+      "sample06-4": "중상 — 60×57px, 크림빛 양초·접시가 같은 크림색 러너 위에 놓여 경계 대비가 낮음",
+      "sample06-5": "중상 — 117×48px, 블러시빛 실내화가 같은 블러시빛 러그 가장자리와 겹쳐 색이 이어짐"
+    },
+    "ringNonOverlap": "5개 원 상호 거리 > 반경 합 — 겹침 0 (최소 여유 30.3px)",
+    "editTrace": {
+      "v1": "초안: 곰인형 진한 허니-탄·쿠션 앞에 크게 앉음, 뜨개실 밝은 버터옐로, 나머지 3개는 최종과 동일",
+      "v1_edit1": "곰인형 크림-허니 톤다운·약간 축소·쿠션 사이로 파묻기, 뜨개실 허니골드로 톤다운(diff>25 5,059px, 두 영역만 변경) — 최종본"
+    },
+    "integrity": {
+      "opaque": true,
+      "alpha": "none",
+      "exif": 0,
+      "filesSha256": "files[] 참조"
+    }
+  },
+  "contact": {
+    "note": "푸시 후 커밋 SHA·4경로 CDN HTTP 200·SHA-256 일치는 완료 보고에 별도 기재(JSON 본문에는 자기 해시 미기재)."
+  }
+}
