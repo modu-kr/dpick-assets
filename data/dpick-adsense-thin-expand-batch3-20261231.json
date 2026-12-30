@@ -1,0 +1,1973 @@
+{
+ "schema": "dpick-patch/adsense-thin-expand-v1",
+ "kind": "adsense-thin-expand-batch3",
+ "batch": 3,
+ "title": "디픽넷 애드센스 승인 모드 — 가시 본문 <1,000자 짧은 기사 고독창성 보강안 3차 (2026-12-31)",
+ "site": "https://dpick.net",
+ "generatedAtKst": "2026-12-31 05:24 KST",
+ "verifiedAtKst": "2026-12-31 05:23 KST",
+ "author": "디픽넷 편집팀",
+ "status": "staged-for-dev (스테이징 보강안 · 라이브 articles.json / manifest.json 무변경)",
+ "source": {
+  "liveArticlesUrl": "https://dpick.net/data/articles.json",
+  "liveArticlesHttp": 200,
+  "updatedAt": "2026-12-30T06:49:52Z",
+  "generatedAtKst": "2026-12-21 13:55 KST",
+  "articleCount": 444,
+  "fetchedAtKst": "2026-12-31 05:24 KST",
+  "bodyLengthMetric": "가시 본문 전체 = body의 h/heading + p + list 텍스트를 합친 길이(공백 제외 / 공백 포함 별도 표기). 68편 얇은 목록 기준과 동일 지표.",
+  "auditReference": {
+   "file": "data/dpick-adsense-readiness-audit-20261231.json",
+   "commit": "f6e7e5accd2a483efb727871678b2350ced8290c",
+   "thinLt1000Visible": 68,
+   "legacyPool": 47,
+   "legacyByKind": {
+    "issue": 18,
+    "original": 10,
+    "shop": 11,
+    "briefing": 1,
+    "travel": 5,
+    "tip": 1,
+    "recipe": 1
+   }
+  }
+ },
+ "policy": {
+  "scope": "라이브 기사는 수정하지 않고, 같은 id·URL로 교체 적용할 수 있는 보강안(afterArticle)만 납품한다.",
+  "bodyLength": "가시 본문 공백 제외 1,800~2,100자, 공백 포함 2,300~2,550자",
+  "structure": "첫 2줄 훅 · 모바일 2~3줄 짧은 문단(한 줄 82자 이하) · 비교표 2개 · 체크리스트(cautions) 3줄 · FAQ 4문항",
+  "sources": "1차 공공/공식 출처만 사용, 전 URL curl HTTP 200 검증, checkedAtKst 및 기준일 명시",
+  "compliance": "금지 언론사·매체명 0건 · 거주지역명 0건 · 가격 과장 표현 0건 · PII 0건 · 내부 명칭 0건",
+  "images": "기존 이미지 경로(image·images·imageAlt·imageCaption)와 id·제목·발행시각, 공개 링크(actionLink) 그대로 유지"
+ },
+ "selection": {
+  "criteria": "라이브 QA 감사(f6e7e5ac)의 가시 본문 전체(h+p+list) <1,000자 68편 중 미보강 레거시 47편을 모집단으로 삼아, 기존 제외 대상(trend-08 등)을 빼고 글자 수가 짧은 순 5편을 선정",
+  "thinUnder1000VisibleTotal": 68,
+  "legacyPool": 47,
+  "legacyByKind": {
+   "issue": 18,
+   "original": 10,
+   "shop": 11,
+   "briefing": 1,
+   "travel": 5,
+   "tip": 1,
+   "recipe": 1
+  },
+  "excludedFromLegacy": {
+   "trend08Deferred": [
+    "dpick-issue-20261230-trend-08"
+   ]
+  },
+  "excludedGroupsNotInLegacy": {
+   "shop1220DealNoindex12": "noindex 12편(12-20 특가)",
+   "priorExpanded4": [
+    "dpick-issue-20261221-06",
+    "dpick-issue-20261221-08",
+    "dpick-issue-20261221-09",
+    "dpick-issue-20261230-trend-02"
+   ],
+   "batch1AlreadyExpanded5": [
+    "dpick-issue-20261230-trend-01",
+    "dpick-issue-20261230-trend-03",
+    "dpick-issue-20261230-trend-04",
+    "dpick-issue-20261230-trend-05",
+    "dpick-issue-20261230-trend-09"
+   ],
+   "batch2AlreadyExpanded5": [
+    "dpick-mag-20261226-1900-2027-national-scholarship-jan7-5bracket",
+    "dpick-festival-20261226-batch3-gyeongbuk-buncheon-santa-village",
+    "dpick-festival-20261226-batch1-gyeonggi-morningcalm-five-color-light-garden",
+    "dpick-mag-20261226-2100-2027-yearend-academy-fee-night-allowance",
+    "dpick-mag-20261225-0900-jeonse-loan-guarantee-ratio-2027"
+   ]
+  },
+  "selected": [
+   "dpick-issue-20261221-07",
+   "dpick-issue-20261221-02",
+   "dpick-issue-20261221-03",
+   "dpick-issue-20261221-01",
+   "dpick-ali-20261220-05-timemore-basic3-coffee-scale"
+  ],
+  "deferredThinNext": [
+   {
+    "id": "dpick-issue-20261221-05",
+    "lenNoSpace": 689,
+    "kind": "issue",
+    "title": "\"12월 말 들고 있으면 배당?\"…상장사 68%가 바꾼 배당기준일·분리과세 체크포인트"
+   },
+   {
+    "id": "dpick-ali-20261220-04-doco-high-speed-hairdryer",
+    "lenNoSpace": 696,
+    "kind": "shop",
+    "title": "110,000rpm 바람, 핑크빛 드라이룸 — DOCO 고속 헤어드라이어 3만 8천 원대"
+   },
+   {
+    "id": "dpick-issue-20261230-trend-06",
+    "lenNoSpace": 727,
+    "kind": "original",
+    "title": "\"예금 최고금리 역전\"…SC제일은행 4.25%, 저축은행 최고 4.22% 제쳤다"
+   },
+   {
+    "id": "dpick-ali-20261220-03-baseus-bowie-mc2-air",
+    "lenNoSpace": 739,
+    "kind": "shop",
+    "title": "귀를 막지 않는 오픈형 이어클립 — Baseus Bowie MC2 AIR, 4만 원대 클립 이어폰"
+   },
+   {
+    "id": "dpick-issue-20261221-04",
+    "lenNoSpace": 745,
+    "kind": "issue",
+    "title": "12월 30일 폐장·31일 마감! 연말정산 최대 148만 5,000원 챙기는 ISA·연금 막차 공식"
+   },
+   {
+    "id": "dpick-issue-20261230-trend-07",
+    "lenNoSpace": 757,
+    "kind": "original",
+    "title": "삼성전기 3분기 영업이익 6,910억 '역대 최대'…엔비디아 루빈 기판·AI MLCC가 끌었다"
+   },
+   {
+    "id": "dpick-ali-20261220-02-etenwolf-zephyr-s3-inflator",
+    "lenNoSpace": 774,
+    "kind": "shop",
+    "title": "겨울 아침 시동 전 1분 — ETENWOLF ZEPHYR S3 휴대용 타이어 공기압 충전기, 160PSI·7800mAh"
+   },
+   {
+    "id": "dpick-original-20261220-morning-brief",
+    "lenNoSpace": 807,
+    "kind": "briefing",
+    "title": "12월 20일 오늘의 이슈·알뜰 특가 핵심 3줄 요약"
+   },
+   {
+    "id": "dpick-issue-20261222-01",
+    "lenNoSpace": 823,
+    "kind": "issue",
+    "title": "갤럭시폰서 \"헤이 챗GPT\" 부른다…삼성 기본 앱 5종 연동으로 넓어지는 모바일 AI 동맹"
+   },
+   {
+    "id": "dpick-issue-20261222-03",
+    "lenNoSpace": 849,
+    "kind": "issue",
+    "title": "세탁소 갈 일 줄이는 '홈 웨트 클리닝'부터 휴머노이드 '클로이드'까지…CES 2027 앞둔 가전 전쟁"
+   },
+   {
+    "id": "dpick-issue-20261222-05",
+    "lenNoSpace": 862,
+    "kind": "issue",
+    "title": "12월 31일 지나면 놓친다! 초2 예체능 학원비·고향사랑 44%·주말부부 월세까지 2026 연말정산 신설 공제"
+   },
+   {
+    "id": "dpick-issue-20261220-01",
+    "lenNoSpace": 864,
+    "kind": "issue",
+    "title": "검색부터 결제까지 AI가 대신한다…내년 55억 원 규모 '에이전틱 커머스' 실증"
+   }
+  ],
+  "deferredNote": "차순위는 배당기준일·분리과세(689자), DOCO 헤어드라이어(696자), 예금 금리 역전(727자), Baseus 클립 이어폰(739자), ISA·연금 연말 막차(745자) 순이다. 5편 모두 1차 공공/공식 출처 URL이 curl HTTP 200으로 확인됐다."
+ },
+ "summary": {
+  "selectedCount": 5,
+  "articles": [
+   {
+    "id": "dpick-issue-20261221-07",
+    "beforeChars": 624,
+    "afterChars": 1968,
+    "afterCharsWithSpace": 2526,
+    "faq": 4,
+    "tables": 2,
+    "sources": 6
+   },
+   {
+    "id": "dpick-issue-20261221-02",
+    "beforeChars": 664,
+    "afterChars": 1885,
+    "afterCharsWithSpace": 2398,
+    "faq": 4,
+    "tables": 2,
+    "sources": 7
+   },
+   {
+    "id": "dpick-issue-20261221-03",
+    "beforeChars": 675,
+    "afterChars": 1848,
+    "afterCharsWithSpace": 2329,
+    "faq": 4,
+    "tables": 2,
+    "sources": 5
+   },
+   {
+    "id": "dpick-issue-20261221-01",
+    "beforeChars": 679,
+    "afterChars": 1836,
+    "afterCharsWithSpace": 2378,
+    "faq": 4,
+    "tables": 2,
+    "sources": 8
+   },
+   {
+    "id": "dpick-ali-20261220-05-timemore-basic3-coffee-scale",
+    "beforeChars": 682,
+    "afterChars": 1850,
+    "afterCharsWithSpace": 2370,
+    "faq": 4,
+    "tables": 2,
+    "sources": 6
+   }
+  ],
+  "sourceUrlsVerified200": "32/32",
+  "complianceErrors": 0,
+  "manifestTouched": false
+ },
+ "articles": [
+  {
+   "id": "dpick-issue-20261221-07",
+   "url": "https://dpick.net/articles/dpick-issue-20261221-07",
+   "kind": "issue",
+   "category": "글로벌 테크",
+   "title": "코딩 없이 AI로 내 기기 광고 지우고 개조한다…'AI 역설계(디컴파일링)' 열풍",
+   "apply": "replace article object by id (afterArticle)",
+   "changedFields": [
+    "author",
+    "body",
+    "cautions",
+    "checkedAtKst",
+    "compareTable",
+    "compareTables",
+    "disclosure",
+    "faq",
+    "imageNotice",
+    "points",
+    "readMinutes",
+    "sources",
+    "summary"
+   ],
+   "before": {
+    "visibleCharsNoSpace": 624,
+    "visibleCharsWithSpace": 824,
+    "hpOnlyCharsNoSpace": 624,
+    "paragraphBlocks": 3,
+    "headings": 3,
+    "faq": 0,
+    "compareTables": 0,
+    "checklistCautions": 0,
+    "sources": 0,
+    "readMinutes": 3,
+    "checkedAtKst": null
+   },
+   "after": {
+    "visibleCharsNoSpace": 1968,
+    "visibleCharsWithSpace": 2526,
+    "hpOnlyCharsNoSpace": 1968,
+    "paragraphBlocks": 9,
+    "headings": 8,
+    "faq": 4,
+    "compareTables": 2,
+    "checklistCautions": 3,
+    "sources": 6,
+    "readMinutes": 6,
+    "checkedAtKst": "2026-12-31 05:23 KST"
+   },
+   "charDeltaNoSpace": 1344,
+   "afterArticle": {
+    "id": "dpick-issue-20261221-07",
+    "kind": "issue",
+    "badge": "이슈",
+    "category": "글로벌 테크",
+    "origCat": "ai",
+    "origCatLabel": "IT·AI",
+    "title": "코딩 없이 AI로 내 기기 광고 지우고 개조한다…'AI 역설계(디컴파일링)' 열풍",
+    "summary": "프로그래밍을 몰라도 AI 코딩 도구에게 말로 시키면 안드로이드 TV의 광고·추적 앱을 끄고 홈 화면을 바꿀 수 있다. 2026년 10월 공개된 오픈소스 '클린유어TV'는 10주 만에 기여자 440명 이상, 156개 브랜드 568개 TV 모델의 시험 기록을 남겼다. 다만 보증·이용약관·보안·저작권 경계는 그대로 남아 있다.",
+    "points": [
+     "클린유어TV: 안드로이드 TV·구글 TV에서 ADB로 광고·추적 앱을 삭제 없이 끄고(pm disable-user) 작은 런처로 홈 화면 교체",
+     "루트·분해 없이 약 15분…2026년 10월 공개 후 10주 만에 기여자 440명 이상, TV 모델 568개(156개 브랜드)",
+     "삼성 타이젠·LG webOS·로쿠 등은 불가, 파이어TV는 앱 끄기까지만(구형 파이어TV 박스는 명령 거부)",
+     "한국 저작권법은 '호환 목적'의 프로그램코드 역분석만 허용…미국은 2024년 스마트TV 개조(탈옥) 예외를 3년 연장",
+     "네트워크 ADB(5555)는 암호화되지 않아 작업 후 디버깅을 꺼야 하고, 유튜브 광고는 DNS 차단으로도 지워지지 않는다"
+    ],
+    "relatedCalculator": null,
+    "readMinutes": 6,
+    "publishedAt": "2026-12-21T06:00:00Z",
+    "body": [
+     {
+      "p": "스마트TV 첫 화면에 뜨는 광고와 추천 줄이 싫어 AI에게 '치워 달라'고 했더니, 코드를 몰라도 15분 만에 홈 화면이 바뀌었습니다.\n다만 그 편의 뒤에는 보증·이용약관·보안이라는 계산서가 따라붙습니다."
+     },
+     {
+      "h": "AI에게 말로 시키는 TV 개조…'클린유어TV'가 뭐길래",
+      "p": "2026년 10월 공개된 오픈소스 프로젝트 '클린유어TV(CleanYourTV)'는 안드로이드 TV와 구글 TV의 광고·추적 앱을 끄고, 작고\n깔끔한 런처로 첫 화면을 바꿔 줍니다.\n개발자가 부모님 댁 TV를 손보려고 만든 안내문에서 시작해, AI 코딩 도구(클로드 코드·코덱스·제미나이 CLI 등)에 붙여 넣는 방식으로\n퍼졌습니다.\n공식 사이트 집계로 공개 10주 만에 기여자 440명 이상, 156개 브랜드의 TV 모델 568개가 시험됐고 깃허브 별점은 6만 7,600개를\n넘었습니다."
+     },
+     {
+      "h": "방법은 3단계…루트도 개봉도 없다",
+      "p": "TV 설정의 '정보'에서 빌드 번호를 7번 눌러 개발자 옵션을 열고, USB 디버깅(또는 네트워크·ADB 디버깅)을 켭니다.\n같은 와이파이에 연결된 컴퓨터에서 AI 도구에 프로젝트의 안내문을 붙여 넣고 TV 모델명을 적으면, AI가 ADB(안드로이드 디버그 브리지)로\nTV를 찾아 작업합니다.\n순서는 세 가지입니다. 먼저 설치된 앱 목록과 설정을 백업하고, 다음으로 제조사 추적·광고·추천 콘텐츠 앱을 'pm disable-user'로\n끄고(삭제는 하지 않음), 마지막으로 작은 런처를 기본 홈 화면으로 설치합니다.\n루트 권한도, 기기 분해도 필요 없고, 마음이 바뀌면 복원 스크립트 한 줄로 되돌립니다."
+     },
+     {
+      "h": "되는 TV, 안 되는 TV…타이젠·webOS·로쿠는 예외",
+      "p": "대상은 안드로이드 TV와 구글 TV입니다. 샤오미·TCL·하이센스·소니·원플러스·리얼미·엔비디아 쉴드 등이 시험 목록에 올랐습니다.\n삼성 타이젠, LG webOS, 로쿠 OS, 비지오 스마트캐스트, 하이센스 VIDAA는 이 방법이 통하지 않습니다. 이들 기기는 프로젝트가 따로\n안내하는 '논안드로이드' 절차로 리모컨에서 추적 설정만 끄게 되어 있습니다.\n아마존 파이어TV는 앱 비활성화까지만 됩니다. 파이어 OS가 외부 런처에 홈 화면을 넘겨주지 않기 때문이고, 2015년형 파이어TV 박스(Fire\nOS 5)는 명령 자체가 거부됩니다."
+     },
+     {
+      "h": "법은 어디까지 허용하나…한국은 '호환 목적'만",
+      "p": "한국 저작권법 제101조의4는 정당한 권한으로 프로그램을 이용하는 사람이 호환에 필요한 정보를 쉽게 얻을 수 없을 때, 호환에 필요한 부분에 한정해\n프로그램코드 역분석을 허락합니다.\n다만 그 과정에서 얻은 정보를 호환 외 목적으로 쓰거나 제3자에게 넘길 수 없고, 제104조의2는 기술적 보호조치 무력화를 금지하면서 호환 목적\n역분석을 예외로 둡니다.\n미국은 다릅니다. 저작권청이 2024년 10월 28일 시행한 예외 규정(37 CFR 201.40(b)(10))으로 스마트TV가 합법적으로 취득한\n앱을 실행하게 하는 개조(탈옥)가 3년간 허용됩니다.\n국내에서 TV 기본 앱을 끄는 작업은 '수리·상호운용'과 '약관 위반' 사이의 회색지대로 남아 있습니다."
+     },
+     {
+      "h": "AI가 못 막아주는 위험…보증·계정·네트워크",
+      "p": "기기 소프트웨어를 임의로 바꾸면 제조사 보증이 사라질 수 있고, 서비스 이용약관 위반으로 계정이 제한될 수도 있습니다.\n프로젝트도 작업 전 백업, 삭제가 아닌 비활성화, 작은 묶음으로 하나씩 끄고 화면을 캡처해 확인하기를 요구합니다.\n프로젝트 안내에 따르면 네트워크 ADB는 5555번 포트에서 암호화되지 않은 채 열립니다. 작업이 끝나면 USB·무선 디버깅을 끄고 허용한 컴퓨터\n목록을 지워야 합니다.\n핵심 패키지를 잘못 끄면 TV가 부팅하지 못한 사례가 보고됐으니, 구동에 필요한 패키지는 목록에서 빼야 합니다."
+     },
+     {
+      "h": "광고 차단은 반쪽…유튜브 광고는 그대로",
+      "p": "남는 광고가 있습니다. 프로젝트는 안드로이드 9 이상의 '프라이빗 DNS'를 광고 차단 DNS로 지정하면 앱의 광고·추적 도메인을 막을 수 있다고\n안내합니다.\n하지만 유튜브 광고는 영상과 같은 서버에서 오기 때문에 이 방법으로 지워지지 않습니다. 차단 DNS가 TV의 모든 DNS 조회를 보게 되는 점도\n감수해야 합니다.\n결국 얻는 것은 '광고 없는 TV'가 아니라 '덜 시끄러운 TV'에 가깝습니다."
+     },
+     {
+      "h": "따라 하기 전 체크리스트",
+      "p": "첫째, 부트로더나 시스템 파티션을 건드리는 방법이 아니라 패키지 비활성화와 런처 교체인지 확인합니다. 둘째, 작업 전 패키지 목록과 설정을 백업하고\n복원 방법을 먼저 확인합니다.\n셋째, 구글 플레이 서비스·설정·시스템 UI·키보드·HDMI 입력처럼 TV 구동에 필요한 패키지는 끄지 않습니다. 넷째, 끝나면 디버깅을 끕니다.\n펌웨어 업데이트 뒤 꺼 둔 앱이 되살아날 수 있으니 업데이트 때마다 같은 목록으로 다시 확인하는 편이 안전합니다."
+     },
+     {
+      "h": "AI가 낮춘 문턱, 남는 질문",
+      "p": "AI는 명령어를 몰라도 기기를 뜯어볼 수 있게 해 줬습니다. 오래된 기기를 고쳐 쓰거나 불필요한 추적을 줄이는 순기능도 있지만, 그 선은 결국\n이용자가 판단해야 합니다.\n'내가 산 기기를 어디까지 내 마음대로 할 수 있나'라는 질문에 정답은 아직 없습니다. 전문가들은 백업과 되돌리기, 보안 설정 정리를 먼저 익히라고\n권합니다."
+     }
+    ],
+    "image": "/assets/img/articles/dpick-issue-20261221-07-1.webp",
+    "images": [
+     "/assets/img/articles/dpick-issue-20261221-07-2.webp"
+    ],
+    "imageAlt": [
+     "작업대에서 정밀 드라이버로 구형 전자기기를 분해하는 손과 부품",
+     "어두운 방 책상 램프 아래 노트북으로 코드를 들여다보는 사람"
+    ],
+    "imageCaption": "본 이미지는 이해를 돕기 위한 참고용 연출 이미지입니다.",
+    "compareTables": [
+     {
+      "title": "TV 운영체제별 적용 범위",
+      "columns": [
+       "운영체제·기기",
+       "광고·추적 앱 끄기",
+       "홈 화면 교체",
+       "비고"
+      ],
+      "rows": [
+       [
+        "안드로이드 TV·구글 TV",
+        "가능",
+        "가능",
+        "샤오미·TCL·소니·엔비디아 쉴드 등"
+       ],
+       [
+        "아마존 파이어TV",
+        "부분 가능",
+        "불가(예외 있음)",
+        "파이어 OS 5 구형 박스는 명령 거부"
+       ],
+       [
+        "삼성 타이젠",
+        "불가",
+        "불가",
+        "리모컨 설정에서 추적 끄기 별도 안내"
+       ],
+       [
+        "LG webOS",
+        "불가",
+        "불가",
+        "리모컨 설정에서 추적 끄기 별도 안내"
+       ],
+       [
+        "로쿠·비지오·VIDAA",
+        "불가",
+        "불가",
+        "리모컨 설정에서 추적 끄기 별도 안내"
+       ]
+      ],
+      "note": "클린유어TV 공식 저장소(PROMPT.md·README)와 공식 사이트 기준"
+     },
+     {
+      "title": "한국·미국 제도 비교",
+      "columns": [
+       "구분",
+       "한국",
+       "미국"
+      ],
+      "rows": [
+       [
+        "근거 법령",
+        "저작권법 제101조의4·제104조의2",
+        "DMCA 1201조 예외(37 CFR 201.40)"
+       ],
+       [
+        "허용 범위",
+        "호환에 필요한 부분의 프로그램코드 역분석",
+        "스마트TV에 합법 취득 앱을 실행하기 위한 개조(탈옥)"
+       ],
+       [
+        "기간",
+        "상시 조항",
+        "2024년 10월 28일 시행, 3년"
+       ],
+       [
+        "주의",
+        "얻은 정보의 호환 외 사용·제3자 제공 금지",
+        "저작물 무단 접근 목적은 제외"
+       ]
+      ],
+      "note": "국가법령정보센터 저작권법, 미국 연방관보 2024-24563·저작권청 기준"
+     }
+    ],
+    "faq": [
+     {
+      "q": "삼성·LG TV도 AI로 광고를 지울 수 있나요?",
+      "a": "안 됩니다. 클린유어TV가 지원하는 건 안드로이드 TV와 구글 TV뿐입니다. 삼성 타이젠·LG webOS·로쿠·비지오·하이센스 VIDAA는 프로젝트가 안내하는 별도 절차로 리모컨에서 추적 설정만 끌 수 있습니다."
+     },
+     {
+      "q": "TV가 망가질 위험은 없나요?",
+      "a": "프로젝트는 삭제 대신 비활성화(pm disable-user)와 백업·복원 스크립트를 쓰고, 구동에 필요한 패키지는 끄지 않습니다. 다만 잘못 끄면 부팅하지 못한 사례가 보고됐으니 작업 전 백업과 복원 방법을 꼭 확인하세요."
+     },
+     {
+      "q": "유튜브 광고도 없어지나요?",
+      "a": "아니요. 프라이빗 DNS로 광고·추적 도메인을 막아도 유튜브 광고는 영상과 같은 서버로 와서 차단되지 않습니다. DNS 차단은 TV의 모든 조회 기록이 해당 DNS로 전달되는 점도 알아야 합니다."
+     },
+     {
+      "q": "이 작업이 불법인가요?",
+      "a": "한국 저작권법 제101조의4는 호환 목적의 프로그램코드 역분석만 허용하고, 미국은 2024년 스마트TV 개조에 한시적 예외를 뒀습니다. 국내에서 기본 앱을 끄는 작업은 약관·보증 문제와 함께 이용자가 판단해야 합니다."
+     }
+    ],
+    "cautions": [
+     "지원 대상은 안드로이드 TV·구글 TV뿐…삼성 타이젠·LG webOS·로쿠·파이어TV 홈 교체는 불가",
+     "삭제가 아닌 비활성화·백업 우선·구동 필수 패키지 보존, 작업 후 USB·네트워크 디버깅 끄기",
+     "보증·약관·저작권(제101조의4) 문제는 이용자 몫…유튜브 광고는 차단되지 않음"
+    ],
+    "disclosure": "이 글은 2026-12-31 05:23 KST 기준으로 클린유어TV 공식 저장소·공식 사이트, 안드로이드 개발자 문서, 국가법령정보센터 저작권법, 미국 연방관보·저작권청 자료를 확인해 디픽넷 편집팀이 새로 정리한 참고용 정보입니다. 기기·펌웨어·약관은 제조사 안내에 따라 달라질 수 있습니다. 본문 이미지는 이해를 돕기 위한 AI 생성 연출 이미지입니다.",
+    "imageNotice": "본 이미지는 이해를 돕기 위한 참고용 AI 생성 연출 이미지입니다.",
+    "compareTable": {
+     "title": "TV 운영체제별 적용 범위",
+     "columns": [
+      "운영체제·기기",
+      "광고·추적 앱 끄기",
+      "홈 화면 교체",
+      "비고"
+     ],
+     "rows": [
+      [
+       "안드로이드 TV·구글 TV",
+       "가능",
+       "가능",
+       "샤오미·TCL·소니·엔비디아 쉴드 등"
+      ],
+      [
+       "아마존 파이어TV",
+       "부분 가능",
+       "불가(예외 있음)",
+       "파이어 OS 5 구형 박스는 명령 거부"
+      ],
+      [
+       "삼성 타이젠",
+       "불가",
+       "불가",
+       "리모컨 설정에서 추적 끄기 별도 안내"
+      ],
+      [
+       "LG webOS",
+       "불가",
+       "불가",
+       "리모컨 설정에서 추적 끄기 별도 안내"
+      ],
+      [
+       "로쿠·비지오·VIDAA",
+       "불가",
+       "불가",
+       "리모컨 설정에서 추적 끄기 별도 안내"
+      ]
+     ],
+     "note": "클린유어TV 공식 저장소(PROMPT.md·README)와 공식 사이트 기준"
+    },
+    "checkedAtKst": "2026-12-31 05:23 KST",
+    "author": "디픽넷 (DPick) 에디터",
+    "sources": [
+     {
+      "organization": "클린유어TV(GitHub)",
+      "title": "CleanYourTV 공식 저장소 — README·PROMPT.md(지원 기기·백업·복원·비활성화 절차)",
+      "url": "https://github.com/Gathin23/cleanyourtv",
+      "publishedDate": "2026-10-19",
+      "checkedAtKst": "2026-12-31 05:23 KST",
+      "usedFor": "지원 OS·ADB 3단계 절차·pm disable-user·5555 평문 경고·프라이빗 DNS 안내"
+     },
+     {
+      "organization": "클린유어TV",
+      "title": "CleanYourTV 공식 사이트 — 10주 집계(기여자 440+, 156개 브랜드 568개 TV 모델, 별점 67,600+)",
+      "url": "https://cleanyour.tv/",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 05:23 KST",
+      "usedFor": "공개 10주 통계·3단계 사용법"
+     },
+     {
+      "organization": "Android Developers",
+      "title": "Android Debug Bridge(ADB) 공식 문서",
+      "url": "https://developer.android.com/tools/adb",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 05:23 KST",
+      "usedFor": "ADB 동작·무선 디버깅 연결"
+     },
+     {
+      "organization": "국가법령정보센터",
+      "title": "저작권법 [시행 2026.10.29.] 제101조의4(프로그램코드역분석)·제104조의2",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?ancYnChk=0&chrClsCd=010202&efYd=20261029&lsiSeq=285693",
+      "publishedDate": "2026-04-28",
+      "checkedAtKst": "2026-12-31 05:23 KST",
+      "usedFor": "프로그램코드 역분석 허용 범위·기술적 보호조치 예외"
+     },
+     {
+      "organization": "U.S. Federal Register",
+      "title": "Exemption to Prohibition on Circumvention… (89 FR 85437, 2024-24563)",
+      "url": "https://www.federalregister.gov/documents/2024/10/28/2024-24563/exemption-to-prohibition-on-circumvention-of-copyright-protection-systems-for-access-control",
+      "publishedDate": "2024-10-28",
+      "checkedAtKst": "2026-12-31 05:23 KST",
+      "usedFor": "스마트TV 탈옥 예외(37 CFR 201.40(b)(10)) 시행"
+     },
+     {
+      "organization": "U.S. Copyright Office",
+      "title": "Ninth Triennial Section 1201 Proceeding, 2024 Cycle",
+      "url": "https://www.copyright.gov/1201/2024/index.html",
+      "publishedDate": "2024-10-25",
+      "checkedAtKst": "2026-12-31 05:23 KST",
+      "usedFor": "1201조 예외 절차·스마트TV 항목 확인"
+     }
+    ]
+   },
+   "auditRankInThinList": 17,
+   "auditLenBefore": 624
+  },
+  {
+   "id": "dpick-issue-20261221-02",
+   "url": "https://dpick.net/articles/dpick-issue-20261221-02",
+   "kind": "issue",
+   "category": "IT/가전·모니터",
+   "title": "\"이 적 어떻게 잡아?\"…게임 화면 보고 공략법 알려주는 AI 모니터·TV의 시대",
+   "apply": "replace article object by id (afterArticle)",
+   "changedFields": [
+    "author",
+    "body",
+    "cautions",
+    "checkedAtKst",
+    "compareTable",
+    "compareTables",
+    "disclosure",
+    "faq",
+    "imageNotice",
+    "points",
+    "readMinutes",
+    "sources",
+    "summary"
+   ],
+   "before": {
+    "visibleCharsNoSpace": 664,
+    "visibleCharsWithSpace": 874,
+    "hpOnlyCharsNoSpace": 664,
+    "paragraphBlocks": 3,
+    "headings": 3,
+    "faq": 0,
+    "compareTables": 0,
+    "checklistCautions": 0,
+    "sources": 0,
+    "readMinutes": 3,
+    "checkedAtKst": null
+   },
+   "after": {
+    "visibleCharsNoSpace": 1885,
+    "visibleCharsWithSpace": 2398,
+    "hpOnlyCharsNoSpace": 1885,
+    "paragraphBlocks": 9,
+    "headings": 8,
+    "faq": 4,
+    "compareTables": 2,
+    "checklistCautions": 3,
+    "sources": 7,
+    "readMinutes": 6,
+    "checkedAtKst": "2026-12-31 05:23 KST"
+   },
+   "charDeltaNoSpace": 1221,
+   "afterArticle": {
+    "id": "dpick-issue-20261221-02",
+    "kind": "issue",
+    "badge": "이슈",
+    "category": "IT/가전·모니터",
+    "origCat": "ai",
+    "origCatLabel": "IT·AI",
+    "title": "\"이 적 어떻게 잡아?\"…게임 화면 보고 공략법 알려주는 AI 모니터·TV의 시대",
+    "summary": "LG전자가 CES 2027에서 45형 5K2K OLED 게이밍 모니터 'LG 울트라기어 에보(45GX950C)'를 공개한다. 화면을 나눠 옆 칸의 AI 'LG AI바이미'에 '이 적 어떻게 공략해?'라고 물으면 화면을 읽고 답한다. 요청할 때만 화면을 읽고, 외부 AI 서비스 연결에는 API 키가 필요하다.",
+    "points": [
+     "45형 5K2K(5,120×2,160) 탠덤 WOLED, 최대 1,700니트, 0.03ms, 5K2K 165Hz↔WFHD 330Hz 듀얼 모드",
+     "사이드스테이지: MST로 한 화면을 16:9 게임(4K)+5:9 보조 화면으로 분할…DP·USB-C·썬더볼트, HDMI 미지원",
+     "LG AI바이미: 요청 시 메인 화면 맥락을 읽어 공략·요약·번역·텍스트 추출…별도 PC 소프트웨어+오픈AI·제미나이 API 키",
+     "화면 내용은 선택한 외부 AI에 전송될 수 있고, 안티치트·DRM·화면 캡처 차단 환경에선 기능 제한",
+     "2027년형 LG TV에는 '에이전틱 AI'와 'LG 쉴드' 적용…화면 이해 AI가 거실 TV로 확장"
+    ],
+    "relatedCalculator": null,
+    "readMinutes": 6,
+    "publishedAt": "2026-12-21T01:00:00Z",
+    "body": [
+     {
+      "p": "게임 중 막힌 적 앞에서 창을 닫고 공략을 검색하던 시대가 끝날까요.\n모니터 옆 칸 AI에게 '이 적 어떻게 잡아?'라고 물으면 화면을 읽고 답합니다. 편의만큼 전송도 따져야 합니다."
+     },
+     {
+      "h": "한 모니터가 두 화면으로…'사이드스테이지'",
+      "p": "LG전자는 CES 2027에서 45형 5K2K(5,120×2,160) OLED 게이밍 모니터 'LG 울트라기어 에보(45GX950C)'를\n공개합니다.\n핵심은 화면 분할 기능 '사이드스테이지'와 AI 조력자 앱 'LG AI바이미(AIbyME)'의 결합입니다.\n사이드스테이지는 MST 기술로 PC가 모니터 한 대를 두 개의 독립 화면으로 인식하게 합니다. 45형 21:9 화면을 16:9 게임\n화면(3,840×2,160)과 5:9 보조 화면으로 나눠, 게임은 전체 화면으로 두고 옆 칸에서 AI나 웹브라우저를 씁니다.\n배치도 3가지(16:9+5:9 좌우, 10.5:9 두 칸)이며, 디스플레이포트·USB-C·썬더볼트로 연결한 윈도우 11 이상 PC에서만 동작하고\nHDMI로는 지원되지 않습니다."
+     },
+     {
+      "h": "'이 적 어떻게 공략해?'…화면을 읽는 AI",
+      "p": "LG AI바이미는 고객이 요청할 때만 메인 화면의 맥락을 읽고 답하는 온디맨드 방식입니다.\n게임 중 \"이 적은 어떻게 공략해?\"라고 물으면 게임 이름이나 적의 특징을 따로 설명하지 않아도 화면에 표시된 상황을 파악해 공략에 참고할 정보를\n줍니다.\n게임 외에도 화면 속 콘텐츠의 설명·요약·번역·텍스트 추출에 쓰이고, 화면 내용에 맞춰 6가지 모드로 바뀝니다."
+     },
+     {
+      "h": "화질·속도…시리즈 중 가장 밝은 탠덤 WOLED",
+      "p": "패널은 발광층을 여러 겹 쌓은 탠덤 WOLED로, 최대 밝기 1,700니트와 VESA 디스플레이HDR 트루 블랙 600 인증을 받았습니다.\n45형 800R 곡률에 21:9 비율, 125 PPI(인치당 픽셀)입니다. 초저반사(SAR) 기술로 반사를 줄였습니다.\n버튼 하나로 5K2K·165Hz(고해상도)와 WFHD·330Hz(고주사율)를 오가는 듀얼 모드, 0.03ms 응답속도를 지원합니다.\nKVM 스위치를 내장해 같은 키보드·마우스로 업무용 노트북과 게임용 PC를 오갈 수 있습니다."
+     },
+     {
+      "h": "밝은 화면의 값…외부 AI·API 키·개인정보",
+      "p": "LG AI바이미는 모니터에 내장된 완제품이 아닙니다. PC에 소프트웨어를 따로 설치하고, 오픈AI나 구글 제미나이처럼 호환되는 제3자 AI 서비스의\nAPI 키를 연결해야 하며, 사용량에 따라 추가 요금이 붙을 수 있습니다.\n화면 기반 기능을 쓰면 화면 일부 또는 전체 내용이 선택한 외부 AI 사업자에게 전달될 수 있고, 그 내용은 해당 사업자의 약관과 개인정보\n처리방침에 따라 처리됩니다.\n마이크로소프트의 PC 화면 기록 기능 '리콜'은 이용자가 동의해야 켜지고 스냅샷을 기기 안에서만 처리하지만, 이 모니터의 AI는 화면이 외부\n서비스로 나갈 수 있다는 점이 다릅니다."
+     },
+     {
+      "h": "안티치트·DRM에선 제한…게임 공정성은 숙제",
+      "p": "LG는 기능이 제한되는 환경도 밝혔습니다. DRM 보호 콘텐츠, 화면 캡처 차단 소프트웨어, 안티치트로 보호되는 게임, 일부 보안 환경에서는 일부\n기능이 제한될 수 있습니다.\n경쟁형 온라인 게임에서 화면을 읽는 AI가 치팅 도구로 비칠 수 있다는 논란은 여전히 남습니다. 게임사 약관과의 충돌 여부는 게임과 제품의 실제\n동작을 확인해야 합니다.\n제조사가 게임사와 어디까지 협의해 구현하느냐가 상용화의 관건입니다."
+     },
+     {
+      "h": "TV도 '에이전틱 AI'로…거실 화면의 변화",
+      "p": "같은 흐름은 TV에도 번집니다. LG전자는 2027년형 LG TV 라인업에 고객의 의도와 맥락을 이해하고 필요한 기능을 먼저 제안하는 '에이전틱\nAI'를 적용한다고 밝혔습니다.\n자체 보안 시스템 'LG 쉴드(LG Shield)'를 탑재해 정보를 활용하는 과정에서 고객 데이터를 보호한다고 설명했습니다.\n화면이 콘텐츠를 보여주는 장치에서 대화 상대로 범위를 넓히는 셈입니다.\nLG전자는 2027년 1월 4일 미국 라스베이거스에서 '더 프리뷰' 행사를 열고 8일까지 전시합니다."
+     },
+     {
+      "h": "구매 전 확인할 것…사양·제약",
+      "p": "LG AI바이미는 45GX950C와 40U990C, 44G900C(2H) 모델에서 지원되며, 윈도우 11 이상에서만 소프트웨어를 설치할 수\n있습니다(맥 미지원).\n고사양 게임·영상 편집·3D 작업에는 권장 사양을 갖춘 PC가 필요하고, 인터넷 연결도 있어야 합니다.\n사이드스테이지를 켜면 환경에 따라 주사율이 일부 제한될 수 있습니다. 가격과 출시일은 CES 2027 발표에서 확인해야 합니다."
+     },
+     {
+      "h": "정리…'옆에 AI가 있는 모니터'를 어떻게 볼까",
+      "p": "화면을 읽혀 공략을 묻는 기능은 게임을 끊고 검색하는 번거로움을 줄여 줍니다. 다만 화면에는 비밀번호나 메시지, 업무 문서가 함께 뜰 수 있습니다.\nAI를 쓸 때는 요청할 때만 화면을 읽는지, 어디로 전송되는지, 끄는 방법이 있는지부터 확인하는 것이 순서입니다.\nCES 2027은 현지시간으로 2027년 1월 6일부터 9일까지 미국 라스베이거스에서 열립니다."
+     }
+    ],
+    "image": "/assets/img/articles/dpick-issue-20261221-02-1.webp",
+    "images": [
+     "/assets/img/articles/dpick-issue-20261221-02-2.webp"
+    ],
+    "imageAlt": [
+     "커브드 게이밍 모니터 앞에서 컨트롤러를 든 채 게임에 몰입한 사람",
+     "햇살 드는 거실 우드 TV장 위 대형 TV와 게임기, 컨트롤러"
+    ],
+    "imageCaption": "본 이미지는 이해를 돕기 위한 참고용 연출 이미지입니다.",
+    "compareTables": [
+     {
+      "title": "LG 울트라기어 에보(45GX950C) 주요 사양",
+      "columns": [
+       "항목",
+       "내용"
+      ],
+      "rows": [
+       [
+        "화면",
+        "45형 5K2K(5,120×2,160) OLED, 21:9, 800R 곡률, 125 PPI"
+       ],
+       [
+        "밝기·인증",
+        "최대 1,700니트, VESA 디스플레이HDR 트루 블랙 600, 초저반사(SAR)"
+       ],
+       [
+        "주사율·응답",
+        "5K2K 165Hz ↔ WFHD 330Hz 듀얼 모드, 0.03ms"
+       ],
+       [
+        "화면 분할",
+        "사이드스테이지(MST), 16:9+5:9 또는 10.5:9 두 칸"
+       ],
+       [
+        "연결·기능",
+        "디스플레이포트·USB-C·썬더볼트(HDMI 미지원), KVM 스위치"
+       ]
+      ],
+      "note": "LG전자 2026년 12월 17일 보도자료 기준. 가격·출시일은 미정"
+     },
+     {
+      "title": "AI 화면 기능, 무엇이 어디로 가나",
+      "columns": [
+       "구분",
+       "LG AI바이미",
+       "MS 리콜(참고)"
+      ],
+      "rows": [
+       [
+        "작동",
+        "요청할 때만 메인 화면 분석",
+        "이용자가 동의 후 일정 간격 스냅샷 저장"
+       ],
+       [
+        "처리 위치",
+        "선택한 외부 AI 서비스(오픈AI·구글 등)로 전송 가능",
+        "Copilot+ PC 안에서 처리·저장"
+       ],
+       [
+        "비용",
+        "별도 PC 소프트웨어+외부 AI API 키, 요금 발생 가능",
+        "윈도우 11 기능"
+       ],
+       [
+        "제한",
+        "안티치트·DRM·화면 캡처 차단 환경 등에서 제한",
+        "민감정보 필터 기본 켜짐, 앱·사이트 제외 가능"
+       ]
+      ],
+      "note": "LG전자 보도자료, 마이크로소프트 런 문서(2026년 12월 31일 확인). 리콜은 비교용 참고"
+     }
+    ],
+    "faq": [
+     {
+      "q": "LG AI바이미는 별도 구독료를 내야 하나요?",
+      "a": "LG는 이 기능이 AI 에이전트 구독과 별개이며, 오픈AI나 구글 제미나이에서 발급받은 API 키를 연결해 쓴다고 밝혔습니다. 사용 환경과 사용량에 따라 추가 요금이 붙을 수 있습니다."
+     },
+     {
+      "q": "다른 모니터나 TV에서도 쓸 수 있나요?",
+      "a": "LG AI바이미는 40U990C, 45GX950C, 44G900C(2H) 모델에서 지원되며, 윈도우 11 이상 PC에 소프트웨어를 설치해야 합니다. 맥과 HDMI 연결은 지원하지 않습니다."
+     },
+     {
+      "q": "게임사가 불공정하다고 제재하나요?",
+      "a": "LG는 안티치트로 보호되는 게임 등에서는 일부 기능이 제한될 수 있다고 안내했습니다. 경쟁형 게임에서 화면을 읽는 AI의 허용 여부는 게임사 약관과 제품의 실제 동작에 따라 달라 확인이 필요합니다."
+     },
+     {
+      "q": "화면에 뜬 내용이 외부로 나가나요?",
+      "a": "네, 화면 기반 기능을 쓰면 화면 일부 또는 전체가 이용자가 선택한 외부 AI 서비스로 전송될 수 있고, 해당 사업자의 약관·개인정보 처리방침에 따라 처리됩니다. 비밀번호·업무 문서가 뜬 화면에서는 주의하세요."
+     }
+    ],
+    "cautions": [
+     "LG AI바이미는 별도 PC 소프트웨어와 외부 AI API 키가 필요하고 사용량에 따라 추가 요금이 붙을 수 있음",
+     "화면 내용이 선택한 외부 AI로 전송될 수 있으니 비밀번호·업무 문서가 뜬 화면에서는 주의",
+     "사이드스테이지는 윈도우 11 이상, DP·USB-C·썬더볼트에서만 동작(HDMI 미지원), 안티치트·DRM 환경은 제한"
+    ],
+    "disclosure": "이 글은 2026-12-31 05:23 KST 기준으로 LG전자 보도자료·LG 뉴스룸, 마이크로소프트 런 문서를 확인해 디픽넷 편집팀이 새로 정리한 참고용 정보입니다. 제품 사양·출시 일정·요금은 발표 시점에 달라질 수 있습니다. 본문 이미지는 이해를 돕기 위한 AI 생성 연출 이미지입니다.",
+    "imageNotice": "본 이미지는 이해를 돕기 위한 참고용 AI 생성 연출 이미지입니다.",
+    "compareTable": {
+     "title": "LG 울트라기어 에보(45GX950C) 주요 사양",
+     "columns": [
+      "항목",
+      "내용"
+     ],
+     "rows": [
+      [
+       "화면",
+       "45형 5K2K(5,120×2,160) OLED, 21:9, 800R 곡률, 125 PPI"
+      ],
+      [
+       "밝기·인증",
+       "최대 1,700니트, VESA 디스플레이HDR 트루 블랙 600, 초저반사(SAR)"
+      ],
+      [
+       "주사율·응답",
+       "5K2K 165Hz ↔ WFHD 330Hz 듀얼 모드, 0.03ms"
+      ],
+      [
+       "화면 분할",
+       "사이드스테이지(MST), 16:9+5:9 또는 10.5:9 두 칸"
+      ],
+      [
+       "연결·기능",
+       "디스플레이포트·USB-C·썬더볼트(HDMI 미지원), KVM 스위치"
+      ]
+     ],
+     "note": "LG전자 2026년 12월 17일 보도자료 기준. 가격·출시일은 미정"
+    },
+    "checkedAtKst": "2026-12-31 05:23 KST",
+    "author": "디픽넷 (DPick) 에디터",
+    "sources": [
+     {
+      "organization": "LG전자",
+      "title": "AI가 게임 공략법 알려주는 프리미엄 게이밍 모니터 공개 (2026-12-17 보도자료)",
+      "url": "https://www.lg.co.kr/media/release/30904",
+      "publishedDate": "2026-12-17",
+      "checkedAtKst": "2026-12-31 05:23 KST",
+      "usedFor": "45GX950C·사이드스테이지·LG AI바이미·1,700니트·듀얼 모드·KVM"
+     },
+     {
+      "organization": "LG전자 뉴스룸",
+      "title": "LG전자, AI가 게임 공략법 알려주는 프리미엄 게이밍 모니터 공개 (2026.12.17)",
+      "url": "https://www.lge.co.kr/story/newsroom/236266",
+      "publishedDate": "2026-12-17",
+      "checkedAtKst": "2026-12-31 05:23 KST",
+      "usedFor": "제품 사진 설명·탠덤 WOLED·초저반사·125 PPI"
+     },
+     {
+      "organization": "LG전자 뉴스룸",
+      "title": "LG전자, CES 2027서 AI로 진화한 '더 프리뷰' 미디어 엔터테인먼트 경험 선보인다 (2026.12.07)",
+      "url": "https://www.lge.co.kr/story/newsroom/236258",
+      "publishedDate": "2026-12-07",
+      "checkedAtKst": "2026-12-31 05:23 KST",
+      "usedFor": "2027년형 LG TV 에이전틱 AI·LG 쉴드"
+     },
+     {
+      "organization": "LG전자",
+      "title": "세계 최초 4色 광원…LG 쿼드 컬러 마이크로 RGB AI (2026-12-16 보도자료)",
+      "url": "https://www.lg.co.kr/media/release/30898",
+      "publishedDate": "2026-12-16",
+      "checkedAtKst": "2026-12-31 05:23 KST",
+      "usedFor": "에이전틱 AI·LG 쉴드 적용 설명"
+     },
+     {
+      "organization": "LG Global Newsroom",
+      "title": "LG Electronics to Unveil Brightest UltraGear 5K2K OLED Gaming Monitor Yet, With AI Sidekick, at CES 2027 (2026-12-17)",
+      "url": "https://www.lg.com/global/newsroom/news/media-entertainment-solution/lg-electronics-to-unveil-brightest-ultragear-5k2k-oled-gaming-monitor-yet-with-an-ai-sidekick-at-ces-2027/",
+      "publishedDate": "2026-12-17",
+      "checkedAtKst": "2026-12-31 05:23 KST",
+      "usedFor": "MST·3가지 배치·HDMI 미지원·윈도우 11·API 키·외부 전송·안티치트/DRM 제한·6가지 모드"
+     },
+     {
+      "organization": "Microsoft Learn",
+      "title": "Manage Recall for Windows clients",
+      "url": "https://learn.microsoft.com/en-us/windows/client-management/Manage-Recall",
+      "publishedDate": "2025-12-10",
+      "checkedAtKst": "2026-12-31 05:23 KST",
+      "usedFor": "리콜 옵트인·로컬 처리·민감정보 필터 비교"
+     },
+     {
+      "organization": "Microsoft Support",
+      "title": "Privacy and control over your Recall experience",
+      "url": "https://support.microsoft.com/en-us/windows/privacy/privacy-and-control-over-your-recall-experience",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 05:23 KST",
+      "usedFor": "리콜 스냅샷 저장·필터·동의 절차"
+     }
+    ]
+   },
+   "auditRankInThinList": 23,
+   "auditLenBefore": 664
+  },
+  {
+   "id": "dpick-issue-20261221-03",
+   "url": "https://dpick.net/articles/dpick-issue-20261221-03",
+   "kind": "issue",
+   "category": "소비·유통",
+   "title": "1,000원대 PB 우유·마감 세일 vs 백화점 2만 원대 디저트…한국 식탁의 'K자형 소비'",
+   "apply": "replace article object by id (afterArticle)",
+   "changedFields": [
+    "author",
+    "body",
+    "cautions",
+    "checkedAtKst",
+    "compareTable",
+    "compareTables",
+    "disclosure",
+    "faq",
+    "imageNotice",
+    "points",
+    "readMinutes",
+    "sources",
+    "summary"
+   ],
+   "before": {
+    "visibleCharsNoSpace": 675,
+    "visibleCharsWithSpace": 880,
+    "hpOnlyCharsNoSpace": 675,
+    "paragraphBlocks": 3,
+    "headings": 3,
+    "faq": 0,
+    "compareTables": 0,
+    "checklistCautions": 0,
+    "sources": 0,
+    "readMinutes": 3,
+    "checkedAtKst": null
+   },
+   "after": {
+    "visibleCharsNoSpace": 1848,
+    "visibleCharsWithSpace": 2329,
+    "hpOnlyCharsNoSpace": 1848,
+    "paragraphBlocks": 9,
+    "headings": 8,
+    "faq": 4,
+    "compareTables": 2,
+    "checklistCautions": 3,
+    "sources": 5,
+    "readMinutes": 6,
+    "checkedAtKst": "2026-12-31 05:23 KST"
+   },
+   "charDeltaNoSpace": 1173,
+   "afterArticle": {
+    "id": "dpick-issue-20261221-03",
+    "kind": "issue",
+    "badge": "이슈",
+    "category": "소비·유통",
+    "origCat": "shop",
+    "origCatLabel": "쇼핑·추천템",
+    "title": "1,000원대 PB 우유·마감 세일 vs 백화점 2만 원대 디저트…한국 식탁의 'K자형 소비'",
+    "summary": "장바구니에는 1,000원대 PB 우유와 마감 할인 도시락이, 주말에는 2만 원대 디저트가 함께 담긴다. 국가데이터처 통계에서 2026년 1분기 소득 1분위와 5분위의 월평균 소득은 117만 원과 1,237만 8,000원, 5분위 배율은 6.59배로 벌어졌다. 같은 기간 백화점 매출은 20.1% 늘고 대형마트는 7.3% 줄었다.",
+    "points": [
+     "2026년 1분기 소득 1분위 월평균 117만 원·5분위 1,237만 8,000원, 5분위 배율 6.59배(전년비 +0.27배p)",
+     "1분위 평균소비성향 155.3%(+7.7%p)·5분위 57.7%(+1.0%p)…1분위는 처분가능소득보다 지출이 많은 적자 가계",
+     "2026년 상반기 유통 매출: 백화점 +20.1%, 편의점 +3.7%, 온라인 +8.1%, 대형마트 -7.3%, SSM -6.6%",
+     "2026년 11월 소비자물가 +2.7%…가공식품 +3.2%, 외식 +3.0%, 개인서비스 +3.5%로 체감 물가가 더 높다",
+     "해외유명브랜드 매출 +30.8%…대형마트는 2024년 2분기부터 9분기 연속 마이너스"
+    ],
+    "relatedCalculator": null,
+    "readMinutes": 6,
+    "publishedAt": "2026-12-21T02:00:00Z",
+    "body": [
+     {
+      "p": "장바구니에는 1,000원대 PB 우유와 마감 할인 도시락, 주말에는 2만 원짜리 딸기 케이크가 함께 들어갑니다.\n같은 사람의 지갑 안에서 가격 곡선이 위아래로 갈라지는 'K자형 소비'입니다."
+     },
+     {
+      "h": "월 소득 117만 원과 1,237만 원…갈라진 두 가계",
+      "p": "국가데이터처의 2026년 1분기 가계동향조사에 따르면 소득 1분위 가구는 월평균 117만 원, 5분위 가구는 1,237만 8,000원을 벌었습니다.\n5분위 소득은 1년 전보다 4.2% 늘었지만 1분위는 2.7% 늘어나는 데 그쳤고, 균등화 처분가능소득 5분위 배율은 6.59배로 1년 전보다\n0.27배포인트 커졌습니다.\n전체 가구의 월평균 소득은 548만 1,000원(2.4% 증가), 처분가능소득은 434만 4,000원(2.7% 증가)이었습니다.\n가계동향조사는 1인 가구와 농림어가를 포함한 전체 가구의 월평균 금액 기준입니다."
+     },
+     {
+      "h": "1분위는 소득보다 더 썼다…평균소비성향 155%",
+      "p": "1분위 가구의 평균소비성향은 155.3%로 1년 전보다 7.7%포인트 올랐고, 5분위는 57.7%로 1.0%포인트 올랐습니다.\n1분위는 처분가능소득 93만 8,000원보다 많은 145만 7,000원을 소비해 적자 가계가 됐고, 5분위는 964만 5,000원 중 556만\n6,000원을 썼습니다.\n1분위 소비지출은 7.3%, 5분위는 6.9% 늘어 전체 소비지출 증가율(5.3%)을 웃돌았습니다.\n1분위 흑자액은 -51만 9,000원(흑자율 -55.3%)으로 적자였습니다."
+     },
+     {
+      "h": "물가는 2.7%…가공식품·외식이 더 올랐다",
+      "p": "2026년 11월 소비자물가는 1년 전보다 2.7% 올라 3개월 연속 상승폭이 둔화했습니다. 다만 가공식품은 3.2%, 외식은 3.0%,\n개인서비스는 3.5% 올라 체감 물가 부담은 컸습니다.\n신선식품은 7.4%, 농축수산물은 2.4% 내려 채소(-13.4%)와 과일(-9.1%) 값이 떨어진 게 위로 작용했습니다.\n석유류는 11.1% 올라 물가를 0.44%포인트 끌어올렸고, 농산물은 8.3% 내렸으며 채소류는 13.4% 떨어졌습니다."
+     },
+     {
+      "h": "백화점 20% 질주, 대형마트 -7.3%…유통 실적의 명암",
+      "p": "산업통상부의 '2026년 상반기 주요 유통업체 매출 동향'을 보면 백화점 매출은 1년 전보다 20.1% 늘어난 반면 대형마트는 7.3%, SSM은\n6.6% 줄었습니다.\n편의점은 3.7%, 온라인은 8.1% 늘었고 전체 매출은 7.3% 증가했습니다.\n해외유명브랜드 매출은 30.8% 증가했고, 대형마트는 2024년 2분기부터 9분기 연속, SSM은 2025년 3분기부터 4분기 연속 감소했습니다.\n대형마트 매출의 식품 비중은 6월 기준 69.7%로, 주력인 식품 부진이 실적에 직접 영향을 줬습니다. 소비자심리지수는 2025년 상반기 97에서\n2026년 상반기 107로 올랐습니다."
+     },
+     {
+      "h": "왜 위아래로만 갈라지나…선택적 소비의 구조",
+      "p": "물가가 오르면 모든 지출을 같은 비율로 줄이지 않습니다. 매일 사는 우유·계란·채소에서는 단위 가격을 따지고, 기분 전환이나 선물처럼 만족도가 큰\n지출에는 예산을 남겨 둡니다.\n1분위와 5분위의 소비지출이 모두 늘어난 것은 단순한 소비 위축만으로 설명되지 않습니다. '아끼는 곳'과 '쓰는 곳'을 나누는 선택적 소비로 보는\n해석이 나옵니다.\n백화점은 체류형 공간과 외국인 관광객 매출로, 대형마트는 가격으로 각각 다른 손님을 불러들이고 있습니다.\n5분위 배율은 균등화 처분가능소득 기준으로 상·하위 20%의 소득 격차를 보여주는 지표입니다."
+     },
+     {
+      "h": "K자형 소비가 유통·가계에 남기는 것",
+      "p": "유통사에는 초저가로 손님을 모으고 프리미엄으로 수익을 내는 이중 전략이 필요해졌습니다. 반대로 중간 가격대 상품은 매대에서 설 자리가 좁아집니다.\n가계에는 같은 돈이라도 쓰임새별 예산을 나누는 살림법이 중요해집니다. 소득이 적을수록 평균소비성향이 높아(1분위 155.3%) 저축 여력이 빠르게\n줄어드는 구조도 함께 봐야 합니다."
+     },
+     {
+      "h": "내 지갑에 적용하는 4단계",
+      "p": "첫째, 지난달 카드·간편결제 내역에서 '매일 쓰는 품목'과 '가끔 사는 품목'을 나눕니다. 둘째, 매일 품목은 용량당 가격을 비교해 PB·대용량으로\n바꿉니다.\n셋째, 외식·배달·간식처럼 가격이 오른 품목은 횟수를 정하고 예산을 먼저 잡습니다. 넷째, 아낀 차액은 따로 모아 기분 전환 같은 만족 지출에\n씁니다.\n지출을 일률적으로 줄이기보다 '줄일 곳'과 '지킬 곳'을 정하는 것이 핵심입니다."
+     },
+     {
+      "h": "K자형 소비, 나쁜 것만은 아니다",
+      "p": "양극화는 소득 격차가 커졌다는 신호이기도 하지만, 소비자가 가격과 만족을 함께 따져 고른다는 뜻이기도 합니다. 브랜드보다 품질·가격을 보는 눈이\n생긴 셈입니다.\n다만 저소득 가구의 적자 소비(1분위 평균소비성향 155.3%)가 오래 이어지면 가계가 먼저 지칩니다. 다음 통계에서는 배율과 함께 1분위의 흑자액\n추이를 지켜볼 필요가 있습니다."
+     }
+    ],
+    "image": "/assets/img/articles/dpick-issue-20261221-03-1.webp",
+    "images": [
+     "/assets/img/articles/dpick-issue-20261221-03-2.webp"
+    ],
+    "imageAlt": [
+     "마트 유제품 코너에서 무지 흰색 우유팩을 집어 드는 손",
+     "햇살 드는 백화점 디저트 카페 창가 테이블의 딸기 케이크와 커피"
+    ],
+    "imageCaption": "본 이미지는 이해를 돕기 위한 참고용 연출 이미지입니다.",
+    "compareTables": [
+     {
+      "title": "2026년 1분기 소득 5분위별 가계수지",
+      "columns": [
+       "구분",
+       "1분위",
+       "5분위",
+       "전체"
+      ],
+      "rows": [
+       [
+        "월평균 소득",
+        "117만 원",
+        "1,237만 8,000원",
+        "548만 1,000원"
+       ],
+       [
+        "처분가능소득",
+        "93만 8,000원",
+        "964만 5,000원",
+        "434만 4,000원"
+       ],
+       [
+        "월평균 소비지출",
+        "145만 7,000원",
+        "556만 6,000원",
+        "-"
+       ],
+       [
+        "평균소비성향",
+        "155.3%",
+        "57.7%",
+        "71.5%"
+       ],
+       [
+        "소득 증감률(전년동기비)",
+        "2.7%",
+        "4.2%",
+        "2.4%"
+       ],
+       [
+        "균등화 처분가능소득 5분위 배율",
+        "-",
+        "-",
+        "6.59배(전년비 +0.27)"
+       ]
+      ],
+      "note": "국가데이터처 2026년 1분기 가계동향조사. 평균소비성향은 처분가능소득 대비 소비지출 비율"
+     },
+     {
+      "title": "2026년 상반기 유통업태별 매출 증감률",
+      "columns": [
+       "업태",
+       "2026년 상반기",
+       "2025년 상반기"
+      ],
+      "rows": [
+       [
+        "백화점",
+        "+20.1%",
+        "+0.5%"
+       ],
+       [
+        "편의점",
+        "+3.7%",
+        "-1.0%"
+       ],
+       [
+        "온라인",
+        "+8.1%",
+        "+14.4%"
+       ],
+       [
+        "대형마트",
+        "-7.3%",
+        "-1.7%"
+       ],
+       [
+        "SSM",
+        "-6.6%",
+        "+1.8%"
+       ],
+       [
+        "전체",
+        "+7.3%",
+        "+7.8%"
+       ]
+      ],
+      "note": "산업통상부 2026년 7월 29일 발표, 주요 유통업체(오프라인 15개·온라인 11개) 기준"
+     }
+    ],
+    "faq": [
+     {
+      "q": "K자형 소비는 무슨 뜻인가요?",
+      "a": "필수품은 초저가 PB·마감 할인으로 아끼고, 기분 전환이나 선물은 프리미엄으로 쓰는 양극화된 소비를 말합니다. 소비 지출 곡선이 K자처럼 위아래로 갈라진 데서 붙은 이름입니다."
+     },
+     {
+      "q": "2026년 1분기 소득 격차는 얼마나 벌어졌나요?",
+      "a": "국가데이터처 가계동향조사에서 1분위 월평균 소득은 117만 원, 5분위는 1,237만 8,000원이었고, 균등화 처분가능소득 5분위 배율은 6.59배로 1년 전보다 0.27배포인트 상승했습니다."
+     },
+     {
+      "q": "물가 상승률은 2.7%인데 왜 체감이 더 큰가요?",
+      "a": "2026년 11월 소비자물가는 2.7% 올랐지만 자주 사는 가공식품 3.2%, 외식 3.0%, 개인서비스 3.5%가 전체보다 더 올랐습니다. 신선식품(-7.4%) 하락은 체감 부담을 덜어 줬습니다."
+     },
+     {
+      "q": "대형마트가 줄고 백화점이 느는 이유는?",
+      "a": "산업통상부 통계에서 2026년 상반기 백화점은 20.1% 늘고 대형마트는 7.3% 줄었습니다. 백화점은 체류형 공간·외국인 매출·해외유명브랜드(30.8%↑)가, 대형마트는 식품 부진이 원인으로 꼽힙니다."
+     }
+    ],
+    "cautions": [
+     "가계동향조사는 분기 지표라 연간 소득·분배는 가계금융복지조사로 확인하기",
+     "평균소비성향이 100%를 넘는 1분위는 적자 소비…고정비부터 점검하기",
+     "품목별 물가(가공식품 3.2%·외식 3.0%)는 전체 물가와 달라 장바구니 기준으로 따지기"
+    ],
+    "disclosure": "이 글은 2026-12-31 05:23 KST 기준으로 국가데이터처 가계동향조사·소비자물가동향, 산업통상부 유통업체 매출 동향, 대한민국 정책브리핑 자료를 확인해 디픽넷 편집팀이 새로 정리한 참고용 정보입니다. 통계는 발표 기관의 수정·잠정치에 따라 달라질 수 있습니다. 본문 이미지는 이해를 돕기 위한 AI 생성 연출 이미지입니다.",
+    "imageNotice": "본 이미지는 이해를 돕기 위한 참고용 AI 생성 연출 이미지입니다.",
+    "compareTable": {
+     "title": "2026년 1분기 소득 5분위별 가계수지",
+     "columns": [
+      "구분",
+      "1분위",
+      "5분위",
+      "전체"
+     ],
+     "rows": [
+      [
+       "월평균 소득",
+       "117만 원",
+       "1,237만 8,000원",
+       "548만 1,000원"
+      ],
+      [
+       "처분가능소득",
+       "93만 8,000원",
+       "964만 5,000원",
+       "434만 4,000원"
+      ],
+      [
+       "월평균 소비지출",
+       "145만 7,000원",
+       "556만 6,000원",
+       "-"
+      ],
+      [
+       "평균소비성향",
+       "155.3%",
+       "57.7%",
+       "71.5%"
+      ],
+      [
+       "소득 증감률(전년동기비)",
+       "2.7%",
+       "4.2%",
+       "2.4%"
+      ],
+      [
+       "균등화 처분가능소득 5분위 배율",
+       "-",
+       "-",
+       "6.59배(전년비 +0.27)"
+      ]
+     ],
+     "note": "국가데이터처 2026년 1분기 가계동향조사. 평균소비성향은 처분가능소득 대비 소비지출 비율"
+    },
+    "checkedAtKst": "2026-12-31 05:23 KST",
+    "author": "디픽넷 (DPick) 에디터",
+    "sources": [
+     {
+      "organization": "국가데이터처",
+      "title": "2026년 1/4분기 가계동향조사 결과 보도자료 (2026-05-28)",
+      "url": "https://mods.go.kr/board.es?act=view&bid=214&list_no=445277&mid=a10301010000",
+      "publishedDate": "2026-05-28",
+      "checkedAtKst": "2026-12-31 05:23 KST",
+      "usedFor": "5분위별 소득·소비지출·평균소비성향·5분위 배율 6.59배"
+     },
+     {
+      "organization": "대한민국 정책브리핑",
+      "title": "2026년 1/4분기 가계동향조사 결과 — 부처 브리핑(2026-05-28)",
+      "url": "https://www.korea.kr/briefing/policyBriefingView.do?newsId=156764007",
+      "publishedDate": "2026-05-28",
+      "checkedAtKst": "2026-12-31 05:23 KST",
+      "usedFor": "1분위 117만 원·5분위 1,237만 8,000원·평균소비성향·5분위 배율"
+     },
+     {
+      "organization": "산업통상부",
+      "title": "'26년 상반기 및 6월 주요 유통업체 매출 동향 (2026-07-29)",
+      "url": "https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172066/view",
+      "publishedDate": "2026-07-29",
+      "checkedAtKst": "2026-12-31 05:23 KST",
+      "usedFor": "백화점 20.1%·대형마트 -7.3%·SSM -6.6%·해외유명브랜드 30.8%"
+     },
+     {
+      "organization": "국가데이터처",
+      "title": "2026년 11월 소비자물가동향 (2026-12-02)",
+      "url": "https://www.mods.go.kr/board.es?act=view&bid=213&list_no=448189&mid=a10301040100",
+      "publishedDate": "2026-12-02",
+      "checkedAtKst": "2026-12-31 05:23 KST",
+      "usedFor": "소비자물가 2.7%·가공식품 3.2%·외식 3.0%·신선식품 -7.4%"
+     },
+     {
+      "organization": "대한민국 정책브리핑",
+      "title": "11월 소비자물가 2.7%↑…3개월 연속 둔화 (2026-12-02)",
+      "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148977009",
+      "publishedDate": "2026-12-02",
+      "checkedAtKst": "2026-12-31 05:23 KST",
+      "usedFor": "가공식품·외식·개인서비스 물가 상승률 확인"
+     }
+    ]
+   },
+   "auditRankInThinList": 24,
+   "auditLenBefore": 675
+  },
+  {
+   "id": "dpick-issue-20261221-01",
+   "url": "https://dpick.net/articles/dpick-issue-20261221-01",
+   "kind": "issue",
+   "category": "IT/AI 플랫폼",
+   "title": "대화형 AI 검색·유튜브 바로 결제·개인형 AI 비서 춘추전국…2026 연말 플랫폼 지형도",
+   "apply": "replace article object by id (afterArticle)",
+   "changedFields": [
+    "author",
+    "body",
+    "cautions",
+    "checkedAtKst",
+    "compareTable",
+    "compareTables",
+    "disclosure",
+    "faq",
+    "imageNotice",
+    "points",
+    "readMinutes",
+    "sources",
+    "summary"
+   ],
+   "before": {
+    "visibleCharsNoSpace": 679,
+    "visibleCharsWithSpace": 901,
+    "hpOnlyCharsNoSpace": 679,
+    "paragraphBlocks": 3,
+    "headings": 3,
+    "faq": 0,
+    "compareTables": 0,
+    "checklistCautions": 0,
+    "sources": 0,
+    "readMinutes": 3,
+    "checkedAtKst": null
+   },
+   "after": {
+    "visibleCharsNoSpace": 1836,
+    "visibleCharsWithSpace": 2378,
+    "hpOnlyCharsNoSpace": 1836,
+    "paragraphBlocks": 9,
+    "headings": 8,
+    "faq": 4,
+    "compareTables": 2,
+    "checklistCautions": 3,
+    "sources": 8,
+    "readMinutes": 6,
+    "checkedAtKst": "2026-12-31 05:23 KST"
+   },
+   "charDeltaNoSpace": 1157,
+   "afterArticle": {
+    "id": "dpick-issue-20261221-01",
+    "kind": "issue",
+    "badge": "이슈",
+    "category": "IT/AI 플랫폼",
+    "origCat": "ai",
+    "origCatLabel": "IT·AI",
+    "title": "대화형 AI 검색·유튜브 바로 결제·개인형 AI 비서 춘추전국…2026 연말 플랫폼 지형도",
+    "summary": "연말 IT 플랫폼 경쟁이 대화형 AI 검색, 영상 속 결제, 개인형 AI 비서 세 갈래로 재편됐다. 구글 AI 모드는 출시 1년 만에 월간 이용자 10억 명을 넘었고, 유튜브 광고에서는 미국에서 구글페이 바로 결제(UCP)가 시작됐다. 한국은 유튜브 쇼핑 제휴 태그로 판매자 사이트에서 결제하는 방식이다.",
+    "points": [
+     "구글 AI 모드, 출시 1년 만에 월간 이용자 10억 명…2026년 5월 기본 모델 제미나이 3.5 플래시로 교체",
+     "미국은 2026년 12월 10일부터 유튜브 광고에서 UCP·구글페이 바로 결제…한국은 미포함",
+     "한국은 유튜브 쇼핑 제휴 태그(누적 400만 영상), G마켓 2026년 12월 1일 합류…크리에이터 최대 45%(실수령)",
+     "개인 인텔리전스: 지메일·구글 포토 연결을 이용자가 선택, 구독 없이 98개 언어·약 200개 국가",
+     "정보 에이전트는 2026년 여름 구글 AI 프로·울트라 구독자부터…개인 비서가 운영체제·검색 안으로"
+    ],
+    "relatedCalculator": null,
+    "readMinutes": 6,
+    "publishedAt": "2026-12-21T00:00:00Z",
+    "body": [
+     {
+      "p": "검색창은 질문에 요약으로 답하고, 영상 광고는 보던 자리에서 결제 버튼을 띄웁니다.\n메일과 일정을 읽고 할 일을 정리하는 AI 비서도 화면 안으로 들어왔습니다."
+     },
+     {
+      "h": "검색은 링크 목록에서 대화로…AI 모드 10억 명",
+      "p": "구글은 2025년 9월 8일 한국어를 포함한 5개 언어로 검색 'AI 모드'를 확대했습니다. 2026년 5월 I/O에서는 AI 모드가 출시 1년\n만에 월간 이용자 10억 명을 넘었고 검색량은 분기마다 두 배 이상 늘었다고 밝혔습니다.\n같은 달 AI 모드의 기본 모델은 제미나이 3.5 플래시로 올라갔고, 검색창은 이미지·파일·영상까지 넣어 묻는 '인텔리전트 검색창'으로\n개편됐습니다.\nAI 개요에서 후속 질문을 이어가 AI 모드와 대화하는 기능도 전 세계 데스크톱·모바일에 순차 적용됩니다.\n구글에 따르면 AI 개요의 월간 활성 이용자 수는 25억 명을 넘었습니다."
+     },
+     {
+      "h": "미국은 영상 보다 바로 결제…UCP 유튜브 광고",
+      "p": "구글은 2026년 12월 10일 범용 커머스 프로토콜(UCP) 결제를 유튜브 광고로 넓혀 미국의 모바일·TV에서 정식 출시했다고 밝혔습니다.\n시청자는 새 탭을 열거나 카드 정보를 다시 넣지 않고 구글페이로 영상 속 상품을 살 수 있습니다. 상품은 구글 머천트 센터 피드에서 오고, 판매\n주체(merchant of record)는 기존 판매자로 남습니다.\n적용 범위는 구글 애즈·디스플레이앤비디오360의 디맨드젠과 실적 최대화 캠페인입니다. 구글은 이미 제미나이 앱, AI 모드, 검색의 일반 상품\n목록에서 UCP 결제를 쓰고 있고 수십만 개 브랜드가 참여한다고 밝혔습니다.\n한국 출시 일정은 이 발표에 없습니다."
+     },
+     {
+      "h": "한국은 쇼핑 태그…유튜브 쇼핑 제휴 400만 영상",
+      "p": "한국의 경로는 다릅니다. 유튜브는 2024년 6월 국내에 쇼핑 제휴 프로그램을 도입한 뒤 누적 400만 개 이상의 동영상에 제품 태그가 붙었다고\n밝혔습니다.\n2026년 12월 1일부터는 G마켓이 첫 오픈마켓 파트너로 합류해, 자격을 갖춘 크리에이터가 유튜브 스튜디오에서 G마켓 상품을 태그할 수 있습니다.\n기존 파트너는 쿠팡, 올리브영, 에이블리, CJ온스타일, 롯데홈쇼핑·GS샵·현대홈쇼핑 등입니다. 시청자는 제품 정보를 본 뒤 판매자 사이트에서\n결제합니다."
+     },
+     {
+      "h": "개인 비서는 화면 안으로…권한은 이용자가",
+      "p": "구글은 I/O 2026에서 지메일·구글 포토 등 앱을 연결해 맥락을 반영하는 '개인 인텔리전스'를 구독 없이 98개 언어, 약 200개\n국가·지역으로 넓혔습니다. 연결 여부와 시점은 이용자가 고르고, 향후 캘린더 연동도 예정됐습니다.\n백그라운드에서 24시간 정보를 찾는 '정보 에이전트'는 2026년 여름 구글 AI 프로·울트라 구독자부터 제공됩니다. 생성형 UI와 맞춤형\n대시보드도 검색 안으로 들어옵니다.\n오픈AI도 2025년 7월 챗GPT 에이전트를 내놓으며 웹 브라우징과 작업 대행을 선보였습니다."
+     },
+     {
+      "h": "수익 구조는 어떻게 바뀌나",
+      "p": "크리에이터에게는 영상 속 태그가 광고 수익보다 직접적인 통로가 됩니다. G마켓은 입점 브랜드·셀러가 크리에이터 지급 수수료율을 자율 설정하고,\n실수령 기준 최대 45%까지 받을 수 있다고 밝혔습니다.\n출시 프로모션으로 디지털·가전을 뺀 전 상품에 최소 9%가 기본 적용됩니다.\n판매자에게는 구글 애즈·디스플레이앤비디오360 캠페인 안에서 결제까지 이어지는 흐름이 생기지만, 머천트 센터 피드의 가격·재고가 실제와 어긋나면\n결제 오류가 날 수 있습니다. 구글은 판매 주체가 기존 판매자로 남아 고객과의 직접 관계를 지킨다고 밝혔습니다."
+     },
+     {
+      "h": "신뢰 설계…환각·전송·책임은 누구 몫",
+      "p": "AI 검색은 답을 못 믿겠으면 링크를 다시 띄우고, 이용자에게 'AI 답변은 틀릴 수 있으니 중요한 정보는 두 곳 이상에서 확인하라'고 안내합니다.\n화면 기반 AI나 개인 비서는 이용자가 입력하지 않은 정보까지 읽을 수 있어, 어떤 앱·데이터를 연결할지 권한 설정이 관건입니다.\n결제가 화면 안에서 끝나도 환불·책임은 판매자와 플랫폼 약관에 따라 다르므로, 결제 전 판매 주체와 반품 조건을 확인해야 합니다."
+     },
+     {
+      "h": "국내 이용자·판매자가 확인할 것",
+      "p": "국내에서는 미국의 유튜브 광고 UCP 결제와 유튜브 쇼핑 제휴를 같은 기능으로 오해하지 말아야 합니다. 제휴 상품은 판매자 사이트에서 결제되고,\n크리에이터는 적격 거래에 한해 수수료를 받습니다.\n미국 시장을 겨냥한 판매자라면 머천트 센터 피드와 캠페인 유형(디맨드젠·실적 최대화)을, 크리에이터라면 채널 자격과 상품 태그 가능 여부를 먼저\n확인하는 것이 순서입니다.\n두 제도는 운영 방식이 다르므로 각각의 공식 안내에서 자격 요건을 따로 확인해야 합니다."
+     },
+     {
+      "h": "결국 승부는 '얼마나 안심하고 맡기나'",
+      "p": "검색·결제·일정을 한 화면 안에서 처리하는 흐름은 편의를 높이지만, 이용자가 무엇을 얼마나 맡길지 스스로 정할 수 있어야 오래 갑니다.\n2026년 연말의 경쟁은 모델 성능보다 연결 권한과 책임 설계에서 갈릴 전망입니다."
+     }
+    ],
+    "image": "/assets/img/articles/dpick-issue-20261221-01-1.webp",
+    "images": [
+     "/assets/img/articles/dpick-issue-20261221-01-2.webp"
+    ],
+    "imageAlt": [
+     "햇살 드는 카페 창가에서 스마트폰의 대화형 화면을 들여다보는 사람",
+     "거실 소파에서 TV를 보며 스마트폰으로 주문하고 택배 상자를 받아 둔 모습"
+    ],
+    "imageCaption": "본 이미지는 이해를 돕기 위한 참고용 연출 이미지입니다.",
+    "compareTables": [
+     {
+      "title": "2026 연말 플랫폼 3대 축",
+      "columns": [
+       "축",
+       "대표 발표(공식)",
+       "이용자 변화",
+       "국내 적용"
+      ],
+      "rows": [
+       [
+        "대화형 AI 검색",
+        "구글 AI 모드, 출시 1년 만에 월간 10억 명",
+        "질문 한 번에 요약·링크, 후속 질문",
+        "한국어 지원(2025.9~)"
+       ],
+       [
+        "영상 속 결제",
+        "유튜브 광고 UCP 결제(2026.12.10)",
+        "새 탭 없이 구글페이로 결제",
+        "미국만…한국은 쇼핑 제휴 태그"
+       ],
+       [
+        "개인형 AI 비서",
+        "개인 인텔리전스(지메일·포토 연결), 정보 에이전트",
+        "맥락을 읽고 할 일을 미리 정리",
+        "개인 인텔리전스 98개 언어·약 200개국"
+       ]
+      ],
+      "note": "구글·유튜브 공식 발표 기준(2026년 12월 31일 확인)"
+     },
+     {
+      "title": "한국 vs 미국: 영상 결제는 지금 어디까지",
+      "columns": [
+       "구분",
+       "한국",
+       "미국"
+      ],
+      "rows": [
+       [
+        "결제 방식",
+        "영상에 상품 태그→판매자 사이트에서 결제",
+        "유튜브 광고에서 구글페이 바로 결제(UCP)"
+       ],
+       [
+        "파트너",
+        "쿠팡·올리브영·에이블리·CJ온스타일·홈쇼핑3사·G마켓",
+        "수십만 개 UCP 참여 브랜드"
+       ],
+       [
+        "수익",
+        "제휴 수수료…G마켓 최대 45%(실수령), 기본 최소 9%",
+        "결제는 되지만 판매 주체는 기존 판매자"
+       ],
+       [
+        "시작",
+        "쇼핑 제휴 2024.6, G마켓 2026.12.1",
+        "유튜브 광고 UCP 2026.12.10 정식 출시"
+       ]
+      ],
+      "note": "유튜브 쇼핑 제휴 프로그램(G마켓) 공지·구글 UCP 발표 기준"
+     }
+    ],
+    "faq": [
+     {
+      "q": "한국에서도 유튜브 보다 바로 결제되나요?",
+      "a": "아니요. UCP 기반 유튜브 광고 바로 결제는 2026년 12월 10일부터 미국의 모바일·TV에서만 정식 출시됐습니다. 한국은 유튜브 쇼핑 제휴 프로그램으로 상품에 태그를 달고 판매자 사이트에서 결제하는 방식입니다."
+     },
+     {
+      "q": "AI 모드는 언제부터 한국어로 쓸 수 있나요?",
+      "a": "구글은 2025년 9월 8일 AI 모드를 한국어를 포함한 5개 언어로 확대했습니다. 2026년 5월에는 기본 모델이 제미나이 3.5 플래시로 올라가고 AI 개요에서 후속 질문을 이어가는 기능이 적용됐습니다."
+     },
+     {
+      "q": "개인 인텔리전스는 내 메일을 다 읽나요?",
+      "a": "구글은 지메일·구글 포토 등 연결 여부와 시점을 이용자가 직접 고르고 모든 연결 권한을 이용자가 관리한다고 밝혔습니다. 98개 언어, 약 200개 국가·지역에서 구독 없이 쓸 수 있고 캘린더 연동은 이후 추가됩니다."
+     },
+     {
+      "q": "유튜브 쇼핑 제휴 수수료는 얼마인가요?",
+      "a": "G마켓은 입점 브랜드·셀러가 수수료율을 자율 설정하며 크리에이터는 실수령 기준 최대 45%를 받을 수 있다고 밝혔습니다. 출시 프로모션으로 디지털·가전을 뺀 전 상품에 최소 9%가 기본 적용됩니다."
+     }
+    ],
+    "cautions": [
+     "미국 유튜브 광고 UCP 결제와 한국 유튜브 쇼핑 제휴는 다른 기능…국가·자격 요건 확인",
+     "개인형 AI의 메일·사진 연결은 선택…연결 권한은 이용자가 직접 관리",
+     "결제가 화면에서 끝나도 환불·책임은 판매자·약관 확인, 머천트 피드 최신성 점검"
+    ],
+    "disclosure": "이 글은 2026-12-31 05:23 KST 기준으로 구글 공식 블로그·유튜브 블로그·구글 검색 고객센터, 오픈AI 공식 발표를 확인해 디픽넷 편집팀이 새로 정리한 참고용 정보입니다. 서비스 출시 국가·기능은 발표 기관의 안내에 따라 달라질 수 있습니다. 본문 이미지는 이해를 돕기 위한 AI 생성 연출 이미지입니다.",
+    "imageNotice": "본 이미지는 이해를 돕기 위한 참고용 AI 생성 연출 이미지입니다.",
+    "compareTable": {
+     "title": "2026 연말 플랫폼 3대 축",
+     "columns": [
+      "축",
+      "대표 발표(공식)",
+      "이용자 변화",
+      "국내 적용"
+     ],
+     "rows": [
+      [
+       "대화형 AI 검색",
+       "구글 AI 모드, 출시 1년 만에 월간 10억 명",
+       "질문 한 번에 요약·링크, 후속 질문",
+       "한국어 지원(2025.9~)"
+      ],
+      [
+       "영상 속 결제",
+       "유튜브 광고 UCP 결제(2026.12.10)",
+       "새 탭 없이 구글페이로 결제",
+       "미국만…한국은 쇼핑 제휴 태그"
+      ],
+      [
+       "개인형 AI 비서",
+       "개인 인텔리전스(지메일·포토 연결), 정보 에이전트",
+       "맥락을 읽고 할 일을 미리 정리",
+       "개인 인텔리전스 98개 언어·약 200개국"
+      ]
+     ],
+     "note": "구글·유튜브 공식 발표 기준(2026년 12월 31일 확인)"
+    },
+    "checkedAtKst": "2026-12-31 05:23 KST",
+    "author": "디픽넷 (DPick) 에디터",
+    "sources": [
+     {
+      "organization": "Google Blog",
+      "title": "UCP checkout expands across Google and more platforms (2026-12-10)",
+      "url": "https://blog.google/products-and-platforms/products/shopping/ucp-checkout-expansion/",
+      "publishedDate": "2026-12-10",
+      "checkedAtKst": "2026-12-31 05:23 KST",
+      "usedFor": "유튜브 광고 UCP 결제 미국 GA·디맨드젠/실적 최대화·판매 주체·수십만 브랜드"
+     },
+     {
+      "organization": "YouTube Blog",
+      "title": "G마켓이 유튜브 쇼핑 제휴 프로그램의 첫 '오픈마켓' 파트너로 합류합니다! (2026-11-30)",
+      "url": "https://blog.youtube/intl/ko-kr/news-and-events/youtube-shopping-gmarket/",
+      "publishedDate": "2026-11-30",
+      "checkedAtKst": "2026-12-31 05:23 KST",
+      "usedFor": "2024.6 도입·누적 400만 영상·G마켓 12.1·최대 45%·최소 9%·기존 파트너"
+     },
+     {
+      "organization": "Google Blog",
+      "title": "2026년 디지털 광고 및 커머스 전망 (2026-02-12)",
+      "url": "https://blog.google/intl/ko-kr/company-news/technology/2026-digital-ads-commerce-outlook-kr/",
+      "publishedDate": "2026-02-12",
+      "checkedAtKst": "2026-12-31 05:23 KST",
+      "usedFor": "UCP 도입·AI 모드 내 구매(미국)·에이전트 커머스"
+     },
+     {
+      "organization": "Google Blog",
+      "title": "AI 검색의 새로운 시대 — I/O 2026 (2026-05-19)",
+      "url": "https://blog.google/intl/ko-kr/company-news/technology/search-io-2026/",
+      "publishedDate": "2026-05-19",
+      "checkedAtKst": "2026-12-31 05:23 KST",
+      "usedFor": "AI 모드 10억 명·제미나이 3.5 플래시·정보 에이전트·개인 인텔리전스 98개 언어"
+     },
+     {
+      "organization": "Google Blog",
+      "title": "구글 I/O 2026: 에이전틱 제미나이 시대의 시작 (2026-05-19)",
+      "url": "https://blog.google/intl/ko-kr/company-news/technology/sundar-pichai-io-2026-kr/",
+      "publishedDate": "2026-05-19",
+      "checkedAtKst": "2026-12-31 05:23 KST",
+      "usedFor": "AI 개요 25억 명·AI 모드 10억 명·정보 에이전트 제공 시점"
+     },
+     {
+      "organization": "Google Korea Blog",
+      "title": "구글 검색: AI 모드를 이제 한국에서도 만나볼 수 있습니다 (2025-09-08)",
+      "url": "https://blog.google/intl/ko-kr/products/explore-get-answers/ai-mode-in-korean/",
+      "publishedDate": "2025-09-08",
+      "checkedAtKst": "2026-12-31 05:23 KST",
+      "usedFor": "한국어 포함 5개 언어 AI 모드 확대"
+     },
+     {
+      "organization": "Google 검색 고객센터",
+      "title": "Google 검색의 AI 모드로 AI 기반 대답 받기",
+      "url": "https://support.google.com/websearch/answer/16011537?hl=ko-KR",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 05:23 KST",
+      "usedFor": "AI 모드 사용법·정확성 안내·중요 정보 재확인 권고"
+     },
+     {
+      "organization": "OpenAI",
+      "title": "Introducing ChatGPT agent (2025-07-17)",
+      "url": "https://openai.com/index/introducing-chatgpt-agent/",
+      "publishedDate": "2025-07-17",
+      "checkedAtKst": "2026-12-31 05:23 KST",
+      "usedFor": "챗GPT 에이전트 출시"
+     }
+    ]
+   },
+   "auditRankInThinList": 25,
+   "auditLenBefore": 679
+  },
+  {
+   "id": "dpick-ali-20261220-05-timemore-basic3-coffee-scale",
+   "url": "https://dpick.net/articles/dpick-ali-20261220-05-timemore-basic3-coffee-scale",
+   "kind": "shop",
+   "category": null,
+   "title": "집에서도 카페 한 잔 — TIMEMORE Basic 3 커피 스케일, 3만 6천 원대 홈카페 입문",
+   "apply": "replace article object by id (afterArticle)",
+   "changedFields": [
+    "author",
+    "body",
+    "cautions",
+    "checkedAtKst",
+    "compareTable",
+    "compareTables",
+    "disclosure",
+    "faq",
+    "imageNotice",
+    "points",
+    "readMinutes",
+    "sources",
+    "summary"
+   ],
+   "before": {
+    "visibleCharsNoSpace": 682,
+    "visibleCharsWithSpace": 892,
+    "hpOnlyCharsNoSpace": 510,
+    "paragraphBlocks": 5,
+    "headings": 5,
+    "faq": 0,
+    "compareTables": 0,
+    "checklistCautions": 0,
+    "sources": 0,
+    "readMinutes": 4,
+    "checkedAtKst": null
+   },
+   "after": {
+    "visibleCharsNoSpace": 1850,
+    "visibleCharsWithSpace": 2370,
+    "hpOnlyCharsNoSpace": 1850,
+    "paragraphBlocks": 9,
+    "headings": 8,
+    "faq": 4,
+    "compareTables": 2,
+    "checklistCautions": 3,
+    "sources": 6,
+    "readMinutes": 6,
+    "checkedAtKst": "2026-12-31 05:23 KST"
+   },
+   "charDeltaNoSpace": 1168,
+   "afterArticle": {
+    "id": "dpick-ali-20261220-05-timemore-basic3-coffee-scale",
+    "kind": "shop",
+    "badge": "쇼핑추천",
+    "title": "집에서도 카페 한 잔 — TIMEMORE Basic 3 커피 스케일, 3만 6천 원대 홈카페 입문",
+    "summary": "같은 원두인데 카페에서 마신 맛이 안 난다면 물의 양과 시간을 재지 않았기 때문이다. TIMEMORE Basic 3는 0.1g 정밀도와 3가지 브루잉 모드, 실시간 유속·비율 표시를 갖춘 커피 스케일이다. 알리익스프레스 판매처 가격과 공식 홈페이지 사양을 나란히 정리했다.",
+    "points": [
+     "0.2g~2,000g 측정, 0.1g 정밀도…500g 이하 0.1g, 500~1,000g 1g, 1,000~2,000g 3g 오차",
+     "레귤러·푸어오버·에스프레소 3가지 모드, 실시간 유속(g/s)·원두 대비 물 비율·타이머",
+     "2cm 두께 300g, 1,600mAh·USB-C·최대 24시간 사용(약 280잔), IPX3 방수(충전 포트 제외)",
+     "2026년 12월 20일 알리익스프레스 36,268원(정가 표시 41,852원)…일반 판매처(Trader) 상품",
+     "TIMEMORE 공식 제품 페이지 기준 59달러·블랙·화이트…공식 문서로 사양 확인"
+    ],
+    "image": "/assets/img/articles/dpick-ali-20261220-05.webp",
+    "images": [
+     "/assets/img/articles/dpick-ali-20261220-05.webp"
+    ],
+    "actionLink": {
+     "label": "🛒 알리익스프레스에서 TIMEMORE Basic 3 스케일 보기",
+     "url": "https://s.click.aliexpress.com/e/_c4cW2bV7",
+     "note": "알리익스프레스 판매처 기준, 2026년 12월 20일 ₩36,268(정가 표시 ₩41,852) · 4.9점(리뷰 1,385개) · 누적 1만 개 이상 판매 · 2kg 용량 / 3가지 브루잉 모드 · 블랙·화이트. 가격·배송 조건은 결제 시점에 달라질 수 있습니다."
+    },
+    "disclosure": "이 포스팅은 쿠팡 파트너스·알리익스프레스(AliExpress) 제휴마케팅 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. 2026-12-31 05:23 KST 기준 TIMEMORE 공식 제품 페이지와 관세청·소비자24 공개 자료를 확인해 정리했으며, 가격·구성은 결제 시점에 달라질 수 있습니다. 본문 이미지는 이해를 돕기 위한 AI 연출 이미지이며 실제 상품의 색상·구성과 다를 수 있습니다.",
+    "readMinutes": 6,
+    "publishedAt": "2026-12-20T09:20:00Z",
+    "body": [
+     {
+      "p": "같은 원두인데 카페에서 마신 맛이 안 난다면, 문제는 저울로 재지 않은 물의 양과 시간일 수 있습니다.\n3만 6천 원대 알리익스프레스 가격과 공식 59달러를 나란히 놓고, TIMEMORE Basic 3 스케일의 사양과 구매 포인트를 정리했습니다."
+     },
+     {
+      "h": "왜 커피 저울이 필요할까",
+      "p": "핸드드립은 원두 20g에 물 300g처럼 비율을 정해 두고 붓습니다. 그런데 손으로 붓는 물의 양은 일정하지 않아, 같은 원두라도 추출량과 시간이\n매번 달라집니다.\n저울은 이 두 숫자를 눈앞에 보여 줍니다. 물을 얼마나 부었는지, 얼마나 빨리 내려갔는지를 보면 다음 잔에서 무엇을 바꿀지 정할 수 있습니다.\n원두와 물의 비율은 취향에 따라 1:15~1:17 등을 씁니다. 원두 20g에 물 300g이면 1:15입니다."
+     },
+     {
+      "h": "Basic 3, 무엇이 바뀌었나",
+      "p": "TIMEMORE 공식 제품 페이지에 따르면 Basic 3는 앞 세대보다 약 25% 가볍고 35% 작아졌습니다. 무게는 300g, 크기는\n140×120×20mm로 2cm 두께입니다.\n표면적은 168㎠이고 검은색과 흰색 두 가지 색상이 있습니다. 공식 홈페이지 가격은 59달러입니다.\n공식 페이지는 주요 특징으로 전자기 차폐, 비율 계산, 멀티펑션 슬라이더, IPX3 방수, 최대 24시간 사용을 꼽았습니다.\n공식 페이지는 커스텀 로드셀과 전자기 차폐로 0.1g 정확도를 유지한다고 설명합니다."
+     },
+     {
+      "h": "3가지 모드와 비율·유속 표시",
+      "p": "기본 모드는 레귤러(일반 계량), 푸어오버(핸드드립), 에스프레소 세 가지이며, 옆면 멀티펑션 슬라이더로 전원과 모드를 바꿉니다.\n푸어오버·에스프레소 모드에서는 실시간 유속(g/s)과 원두 대비 물 비율을 보여 줍니다. 원두를 넣고 비율 버튼을 누르면 내리는 동안 비율이 바뀌는\n것을 볼 수 있습니다.\n타이머는 3초 예열 뒤 첫 물이 닿을 때부터 시작되고, 추출이 끝나면 시간과 무게가 화면에 남습니다.\n공식 설명에 따르면 전자기 차폐는 전동 그라인더나 머신 주변의 자성 도구 간섭을 줄여 줍니다."
+     },
+     {
+      "h": "정확도와 사용 시간",
+      "p": "공식 스펙은 측정 범위 0.2g~2,000g, 정확도 0.1g입니다. 다만 구간별 오차는 0.2~500g에서 0.1g, 500~1,000g에서\n1g, 1,000~2,000g에서 3g입니다.\n배터리는 1,600mAh로 최대 24시간 연속 사용이 가능하고, 완충까지 약 3.5시간이 걸립니다. USB-C로 충전합니다.\n5분짜리 푸어오버 기준 한 번 충전으로 약 280잔을 내릴 수 있다고 공식 페이지는 안내합니다. IPX3 방수는 물튀김 수준이며, 충전 포트는\n방수되지 않습니다.\n공식 컬렉션 페이지도 3가지 모드와 실시간 유속, IPX3 방수, 최대 24시간 사용을 함께 안내합니다."
+     },
+     {
+      "h": "가격·판매처…공식가와 알리 가격 비교",
+      "p": "2026년 12월 20일 알리익스프레스(한국·원화 기준)에서 이 상품은 36,268원에 판매 중이었습니다. 정가 표시는 41,852원이었습니다.\n평점은 4.9점(리뷰 1,385개), 누적 1만 개 이상 판매된 상품이며, 색상은 블랙과 화이트 두 가지입니다.\n다만 브랜드 공식 스토어가 아닌 일반 판매처(Trader) 상품이므로 결제 전 판매처와 배송 조건을 한 번 더 확인해야 합니다. 공식 홈페이지 기준\n가격은 59달러입니다."
+     },
+     {
+      "h": "해외직구로 살 때 챙길 것",
+      "p": "관세청은 물품 가격이 미화 150달러(미국 발송은 200달러) 이하인 자가사용 물품이면 목록통관으로 통관한다고 안내합니다. 이 상품 가격은 그 기준\n아래에 있습니다.\n목록통관은 특송업체가 통관목록을 세관에 제출하면 수입신고를 생략하는 제도입니다.\n물품 가격에는 발송국 안에서 생긴 세금·내륙운임·보험료가 포함됩니다. 목록통관 배제 품목이거나 자가사용 인정 기준을 넘으면 수입신고와 세금이\n붙습니다.\n배송 지연·불량·환불 문제는 판매처와 해외 쇼핑몰에 따라 다르므로, 결제 전 반품·환불 조건과 판매자 정보를 확인하세요."
+     },
+     {
+      "h": "이런 경우엔 다른 제품이 낫다",
+      "p": "에스프레소 머신 트레이에 올릴 생각이라면 높이 2cm와 300g 무게가 도움이 됩니다. 다만 1kg 이상을 자주 재는 대용량 작업은 정확도\n오차(1,000~2,000g에서 3g)가 커집니다.\n물에 자주 잠기는 환경이나 충전 중 사용은 피해야 합니다. 충전 중에는 정확도가 달라질 수 있습니다.\n원두를 0.1g 단위로 정밀 계량하는 용도에는 충분한 성능입니다. 에스프레소 머신이 있다면 트레이에 들어가는 높이 2cm를 먼저 재보세요."
+     },
+     {
+      "h": "구매 전 체크리스트",
+      "p": "가격은 결제 시점과 환율에 따라 달라집니다. 이 글이 정리한 36,268원은 2026년 12월 20일 알리익스프레스 기준입니다.\n판매처가 공식 스토어인지, 교환·환불 창구가 있는지 확인하고, 배송 중 관세·부가세가 추가로 붙는지는 통관 단계에서 확인하세요. 정가·할인율·재고는\n판매처마다 다릅니다.\n본문 이미지는 이해를 돕기 위한 AI 연출 이미지이며 실제 상품의 색상·구성과 다를 수 있습니다."
+     }
+    ],
+    "imageAlt": [
+     "원목 주방 조리대에서 검은 디지털 커피 스케일 위 드리퍼에 물을 붓는 모습"
+    ],
+    "origCat": "shop",
+    "origCatLabel": "쇼핑·추천템",
+    "compareTables": [
+     {
+      "title": "TIMEMORE Basic 3 공식 사양",
+      "columns": [
+       "항목",
+       "내용"
+      ],
+      "rows": [
+       [
+        "측정 범위·오차",
+        "0.2g~2,000g, 0.1g(500g 이하)/1g(500~1,000g)/3g(1,000~2,000g)"
+       ],
+       [
+        "모드",
+        "레귤러·푸어오버·에스프레소(멀티펑션 슬라이더)"
+       ],
+       [
+        "표시 기능",
+        "실시간 유속(g/s), 원두 대비 물 비율, 타이머"
+       ],
+       [
+        "크기·무게",
+        "140×120×20mm, 300g, 표면적 168㎠"
+       ],
+       [
+        "배터리",
+        "1,600mAh, USB-C, 최대 24시간, 완충 약 3.5시간"
+       ],
+       [
+        "방수·차폐",
+        "IPX3(충전 포트 제외), 전자기 차폐"
+       ],
+       [
+        "색상·공식가",
+        "블랙·화이트, 59달러"
+       ]
+      ],
+      "note": "TIMEMORE 공식 제품 페이지·공식 컬렉션 페이지 기준(2026년 12월 31일 확인)"
+     },
+     {
+      "title": "구매처별 비교(2026년 12월 확인)",
+      "columns": [
+       "구분",
+       "알리익스프레스 판매처",
+       "TIMEMORE 공식"
+      ],
+      "rows": [
+       [
+        "가격",
+        "36,268원(정가 표시 41,852원)",
+        "59달러"
+       ],
+       [
+        "판매처",
+        "일반 판매처(Trader)",
+        "브랜드 공식 스토어"
+       ],
+       [
+        "평점·판매",
+        "4.9점(리뷰 1,385개), 누적 1만 개 이상",
+        "공식 페이지 별도 표기 없음"
+       ],
+       [
+        "색상",
+        "블랙·화이트",
+        "블랙·화이트"
+       ]
+      ],
+      "note": "알리익스프레스 가격·평점은 2026년 12월 20일 기준이며 결제 시점에 달라질 수 있습니다"
+     }
+    ],
+    "faq": [
+     {
+      "q": "Basic 3는 어떤 커피에 맞나요?",
+      "a": "핸드드립과 에스프레소를 모두 재는 0.1g 정밀도 저울입니다. 측정 범위는 0.2g~2,000g이고, 500g 이하에서 0.1g, 500~1,000g에서 1g, 1,000~2,000g에서 3g 오차를 보입니다."
+     },
+     {
+      "q": "한 번 충전으로 얼마나 오래 쓰나요?",
+      "a": "1,600mAh 배터리로 최대 24시간 연속 사용이 가능하고 완충까지 약 3.5시간이 걸립니다. 5분짜리 푸어오버 기준 약 280잔을 내릴 수 있습니다. 충전 단자는 USB-C이며 방수되지 않습니다."
+     },
+     {
+      "q": "알리 가격이 공식가보다 싼데 정품인가요?",
+      "a": "가격만으로 정품 여부를 단정할 수 없습니다. 이 상품은 브랜드 공식 스토어가 아닌 일반 판매처(Trader) 상품이므로 판매처 정보와 반품·환불 조건을 확인하고, 공식 홈페이지 기준 가격이 59달러라는 점과 비교해 판단하세요."
+     },
+     {
+      "q": "해외직구 관세는 얼마인가요?",
+      "a": "관세청 기준 물품 가격이 미화 150달러(미국 발송은 200달러) 이하인 자가사용 물품은 목록통관 대상이며 관세·부가세를 매기지 않습니다. 이를 넘거나 목록통관 배제 품목이면 수입신고와 세금이 붙습니다."
+     }
+    ],
+    "cautions": [
+     "가격·평점은 2026년 12월 20일 알리익스프레스 기준…결제 시점에 달라질 수 있음",
+     "일반 판매처(Trader) 상품이라 판매처·배송·반품 조건 확인 필요",
+     "IPX3(충전 포트 제외), 500~2,000g 구간 오차 1~3g 확인"
+    ],
+    "imageNotice": "본 이미지는 이해를 돕기 위한 참고용 AI 생성 연출 이미지입니다.",
+    "compareTable": {
+     "title": "TIMEMORE Basic 3 공식 사양",
+     "columns": [
+      "항목",
+      "내용"
+     ],
+     "rows": [
+      [
+       "측정 범위·오차",
+       "0.2g~2,000g, 0.1g(500g 이하)/1g(500~1,000g)/3g(1,000~2,000g)"
+      ],
+      [
+       "모드",
+       "레귤러·푸어오버·에스프레소(멀티펑션 슬라이더)"
+      ],
+      [
+       "표시 기능",
+       "실시간 유속(g/s), 원두 대비 물 비율, 타이머"
+      ],
+      [
+       "크기·무게",
+       "140×120×20mm, 300g, 표면적 168㎠"
+      ],
+      [
+       "배터리",
+       "1,600mAh, USB-C, 최대 24시간, 완충 약 3.5시간"
+      ],
+      [
+       "방수·차폐",
+       "IPX3(충전 포트 제외), 전자기 차폐"
+      ],
+      [
+       "색상·공식가",
+       "블랙·화이트, 59달러"
+      ]
+     ],
+     "note": "TIMEMORE 공식 제품 페이지·공식 컬렉션 페이지 기준(2026년 12월 31일 확인)"
+    },
+    "checkedAtKst": "2026-12-31 05:23 KST",
+    "author": "디픽넷 (DPick) 에디터",
+    "sources": [
+     {
+      "organization": "TIMEMORE",
+      "title": "Basic 3.0 Electronic Espresso Scale with Timer — 공식 제품 페이지",
+      "url": "https://www.timemore.com/products/timemore-basic-3-0-electronic-espresso-scale-with-timer",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 05:23 KST",
+      "usedFor": "0.1g 정확도·구간별 오차·0.2~2,000g·300g·140×120×20mm·1,600mAh·USB-C·3.5시간·24시간·IPX3·59달러"
+     },
+     {
+      "organization": "TIMEMORE",
+      "title": "Coffee Scales — 공식 컬렉션 페이지",
+      "url": "https://www.timemore.com/collections/coffee-scale",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 05:23 KST",
+      "usedFor": "3가지 모드·실시간 유속·IPX3·최대 24시간 사용"
+     },
+     {
+      "organization": "TIMEMORE UK",
+      "title": "TIMEMORE Basic 3.0 — 공식 제품 안내",
+      "url": "https://timemore.uk/coffee-scales/basic-3/",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 05:23 KST",
+      "usedFor": "0.2g 시작 무게·전자기 차폐·약 280잔"
+     },
+     {
+      "organization": "관세청",
+      "title": "특송물품 통관 — 목록통관·간이수입신고·면세제도",
+      "url": "https://www.customs.go.kr/kcs/cm/cntnts/cntntsView.do?cntntsId=819&mi=2821",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 05:23 KST",
+      "usedFor": "150달러(미국 200달러) 이하 목록통관·물품 가격 산정"
+     },
+     {
+      "organization": "관세청",
+      "title": "해외직구물품 예상세액 조회",
+      "url": "https://www.customs.go.kr/kcs/ad/tax/BuyTaxCalculation.do?mi=808",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 05:23 KST",
+      "usedFor": "자가사용물품 면세기준·과세 기준"
+     },
+     {
+      "organization": "소비자24",
+      "title": "통관절차 개관 — 해외직구 전 점검 사항",
+      "url": "https://www.consumer.go.kr/consumer/subIndex/1254.do",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 05:23 KST",
+      "usedFor": "목록통관·간이수입신고·일반통관 절차"
+     }
+    ]
+   },
+   "auditRankInThinList": 26,
+   "auditLenBefore": 682
+  }
+ ],
+ "urlVerification": [
+  {
+   "article": "dpick-issue-20261221-07",
+   "organization": "클린유어TV(GitHub)",
+   "url": "https://github.com/Gathin23/cleanyourtv",
+   "http": "200"
+  },
+  {
+   "article": "dpick-issue-20261221-07",
+   "organization": "클린유어TV",
+   "url": "https://cleanyour.tv/",
+   "http": "200"
+  },
+  {
+   "article": "dpick-issue-20261221-07",
+   "organization": "Android Developers",
+   "url": "https://developer.android.com/tools/adb",
+   "http": "200"
+  },
+  {
+   "article": "dpick-issue-20261221-07",
+   "organization": "국가법령정보센터",
+   "url": "https://www.law.go.kr/LSW/lsInfoR.do?ancYnChk=0&chrClsCd=010202&efYd=20261029&lsiSeq=285693",
+   "http": "200"
+  },
+  {
+   "article": "dpick-issue-20261221-07",
+   "organization": "U.S. Federal Register",
+   "url": "https://www.federalregister.gov/documents/2024/10/28/2024-24563/exemption-to-prohibition-on-circumvention-of-copyright-protection-systems-for-access-control",
+   "http": "200"
+  },
+  {
+   "article": "dpick-issue-20261221-07",
+   "organization": "U.S. Copyright Office",
+   "url": "https://www.copyright.gov/1201/2024/index.html",
+   "http": "200"
+  },
+  {
+   "article": "dpick-issue-20261221-02",
+   "organization": "LG전자",
+   "url": "https://www.lg.co.kr/media/release/30904",
+   "http": "200"
+  },
+  {
+   "article": "dpick-issue-20261221-02",
+   "organization": "LG전자 뉴스룸",
+   "url": "https://www.lge.co.kr/story/newsroom/236266",
+   "http": "200"
+  },
+  {
+   "article": "dpick-issue-20261221-02",
+   "organization": "LG전자 뉴스룸",
+   "url": "https://www.lge.co.kr/story/newsroom/236258",
+   "http": "200"
+  },
+  {
+   "article": "dpick-issue-20261221-02",
+   "organization": "LG전자",
+   "url": "https://www.lg.co.kr/media/release/30898",
+   "http": "200"
+  },
+  {
+   "article": "dpick-issue-20261221-02",
+   "organization": "LG Global Newsroom",
+   "url": "https://www.lg.com/global/newsroom/news/media-entertainment-solution/lg-electronics-to-unveil-brightest-ultragear-5k2k-oled-gaming-monitor-yet-with-an-ai-sidekick-at-ces-2027/",
+   "http": "200"
+  },
+  {
+   "article": "dpick-issue-20261221-02",
+   "organization": "Microsoft Learn",
+   "url": "https://learn.microsoft.com/en-us/windows/client-management/Manage-Recall",
+   "http": "200"
+  },
+  {
+   "article": "dpick-issue-20261221-02",
+   "organization": "Microsoft Support",
+   "url": "https://support.microsoft.com/en-us/windows/privacy/privacy-and-control-over-your-recall-experience",
+   "http": "200"
+  },
+  {
+   "article": "dpick-issue-20261221-03",
+   "organization": "국가데이터처",
+   "url": "https://mods.go.kr/board.es?act=view&bid=214&list_no=445277&mid=a10301010000",
+   "http": "200"
+  },
+  {
+   "article": "dpick-issue-20261221-03",
+   "organization": "대한민국 정책브리핑",
+   "url": "https://www.korea.kr/briefing/policyBriefingView.do?newsId=156764007",
+   "http": "200"
+  },
+  {
+   "article": "dpick-issue-20261221-03",
+   "organization": "산업통상부",
+   "url": "https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172066/view",
+   "http": "200"
+  },
+  {
+   "article": "dpick-issue-20261221-03",
+   "organization": "국가데이터처",
+   "url": "https://www.mods.go.kr/board.es?act=view&bid=213&list_no=448189&mid=a10301040100",
+   "http": "200"
+  },
+  {
+   "article": "dpick-issue-20261221-03",
+   "organization": "대한민국 정책브리핑",
+   "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148977009",
+   "http": "200"
+  },
+  {
+   "article": "dpick-issue-20261221-01",
+   "organization": "Google Blog",
+   "url": "https://blog.google/products-and-platforms/products/shopping/ucp-checkout-expansion/",
+   "http": "200"
+  },
+  {
+   "article": "dpick-issue-20261221-01",
+   "organization": "YouTube Blog",
+   "url": "https://blog.youtube/intl/ko-kr/news-and-events/youtube-shopping-gmarket/",
+   "http": "200"
+  },
+  {
+   "article": "dpick-issue-20261221-01",
+   "organization": "Google Blog",
+   "url": "https://blog.google/intl/ko-kr/company-news/technology/2026-digital-ads-commerce-outlook-kr/",
+   "http": "200"
+  },
+  {
+   "article": "dpick-issue-20261221-01",
+   "organization": "Google Blog",
+   "url": "https://blog.google/intl/ko-kr/company-news/technology/search-io-2026/",
+   "http": "200"
+  },
+  {
+   "article": "dpick-issue-20261221-01",
+   "organization": "Google Blog",
+   "url": "https://blog.google/intl/ko-kr/company-news/technology/sundar-pichai-io-2026-kr/",
+   "http": "200"
+  },
+  {
+   "article": "dpick-issue-20261221-01",
+   "organization": "Google Korea Blog",
+   "url": "https://blog.google/intl/ko-kr/products/explore-get-answers/ai-mode-in-korean/",
+   "http": "200"
+  },
+  {
+   "article": "dpick-issue-20261221-01",
+   "organization": "Google 검색 고객센터",
+   "url": "https://support.google.com/websearch/answer/16011537?hl=ko-KR",
+   "http": "200"
+  },
+  {
+   "article": "dpick-issue-20261221-01",
+   "organization": "OpenAI",
+   "url": "https://openai.com/index/introducing-chatgpt-agent/",
+   "http": "200"
+  },
+  {
+   "article": "dpick-ali-20261220-05-timemore-basic3-coffee-scale",
+   "organization": "TIMEMORE",
+   "url": "https://www.timemore.com/products/timemore-basic-3-0-electronic-espresso-scale-with-timer",
+   "http": "200"
+  },
+  {
+   "article": "dpick-ali-20261220-05-timemore-basic3-coffee-scale",
+   "organization": "TIMEMORE",
+   "url": "https://www.timemore.com/collections/coffee-scale",
+   "http": "200"
+  },
+  {
+   "article": "dpick-ali-20261220-05-timemore-basic3-coffee-scale",
+   "organization": "TIMEMORE UK",
+   "url": "https://timemore.uk/coffee-scales/basic-3/",
+   "http": "200"
+  },
+  {
+   "article": "dpick-ali-20261220-05-timemore-basic3-coffee-scale",
+   "organization": "관세청",
+   "url": "https://www.customs.go.kr/kcs/cm/cntnts/cntntsView.do?cntntsId=819&mi=2821",
+   "http": "200"
+  },
+  {
+   "article": "dpick-ali-20261220-05-timemore-basic3-coffee-scale",
+   "organization": "관세청",
+   "url": "https://www.customs.go.kr/kcs/ad/tax/BuyTaxCalculation.do?mi=808",
+   "http": "200"
+  },
+  {
+   "article": "dpick-ali-20261220-05-timemore-basic3-coffee-scale",
+   "organization": "소비자24",
+   "url": "https://www.consumer.go.kr/consumer/subIndex/1254.do",
+   "http": "200"
+  }
+ ],
+ "compliance": {
+  "errors": 0,
+  "checks": {
+   "forbiddenPressNames": 0,
+   "bannedWords": 0,
+   "pii": 0,
+   "internalNames": 0
+  },
+  "scannedFiles": [
+   "data/dpick-adsense-thin-expand-batch3-20261231.json",
+   "data/dpick-adsense-thin-expand-batch3-20261231.md"
+  ],
+  "note": "금지 언론사/매체명, 거주지역명, 가격 과장 표현, PII, 내부 명칭·경로를 전수 스캔한 결과 0건."
+ }
+}
