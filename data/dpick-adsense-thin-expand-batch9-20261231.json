@@ -1,0 +1,2165 @@
+{
+ "schema": "dpick-patch/adsense-thin-expand-v1",
+ "kind": "adsense-thin-expand-batch9",
+ "batch": 9,
+ "title": "디픽넷 애드센스 승인 모드 — <1,000자 짧은 기사 고독창성 보강안 9차 (2026-12-31)",
+ "site": "https://dpick.net",
+ "generatedAtKst": "2026-12-31 06:15 KST",
+ "verifiedAtKst": "2026-12-31 06:15 KST",
+ "author": "디픽넷 편집팀",
+ "status": "staged-for-dev (스테이징 보강안 · 라이브 articles.json / manifest.json 무변경)",
+ "source": {
+  "liveArticlesUrl": "https://dpick.net/data/articles.json",
+  "liveArticlesHttp": 200,
+  "updatedAt": "2026-12-30T06:49:52Z",
+  "generatedAtKst": "2026-12-21 13:55 KST",
+  "articleCount": 444,
+  "fetchedAtKst": "2026-12-31 06:15 KST",
+  "auditFile": "data/dpick-adsense-readiness-audit-20261231.json (articles.thinList)",
+  "bodyLengthMetric": "body 블록의 h/p/list 텍스트를 합친 길이(공백 제외 / 공백 포함 별도 표기)"
+ },
+ "policy": {
+  "scope": "라이브 기사는 수정하지 않고, 같은 id·URL로 교체 적용할 수 있는 보강안(afterArticle)만 납품한다.",
+  "bodyLength": "본문 공백 제외 1,800~2,100자, 공백 포함 2,300~2,550자",
+  "structure": "첫 2줄 훅 · 짧은 문단(한 줄 82자 이하) · 소제목 7~8개 · 비교표 2개 · 체크리스트(cautions) 3줄 · FAQ 4문항",
+  "sources": "1차 공공/공식 출처만 사용, 전 URL curl HTTP 200 검증, checkedAtKst 및 기준일 명시",
+  "compliance": "엔터테인먼트 0건 · 타임 계열 0건 · 금지 언론사/매체명 0건 · 거주지역명 0건 · 가격 과장 표현 0건 · PII 0건 · 내부 명칭 0건",
+  "images": "기존 이미지 경로(image·images·imageAlt·imageCaption)와 쇼핑 기사의 제휴 링크(actionLink·disclosure) 그대로 유지, imageNotice 보강"
+ },
+ "selection": {
+  "criteria": "라이브 QA 감사(f6e7e5ac)의 articles.thinList(가시 본문 전체 h+p+list 기준 <1,000자) 중 미보강 레거시 47편에서 선행 4편·1~8차 보강분(40편)·12-20 쇼핑 특가 12편·trend-08·진행 중 10차 선정 5편을 제외하고, 종료된 행사(호두까기인형 3개 무대·한강 크리스마스 마켓)와 시의성 지난 브리핑·경제 달력을 뺀 뒤 1차 공공/공식 출처 HTTP 200 검증이 가능한 issue 2편(대중교통 40% 공제 폐지·ISA·연금 막차), recipe 1편(연근조림), tip 1편(연말 체크리스트), shop 1편(불스원 부동액)을 선정했다.",
+  "thinUnder1000Total": 68,
+  "legacyThinTotal": 47,
+  "excluded": {
+   "unaAlreadyExpanded": [
+    "dpick-issue-20261230-trend-02",
+    "dpick-issue-20261221-06",
+    "dpick-issue-20261221-08",
+    "dpick-issue-20261221-09"
+   ],
+   "batch1AlreadyExpanded": [
+    "dpick-issue-20261230-trend-01",
+    "dpick-issue-20261230-trend-03",
+    "dpick-issue-20261230-trend-04",
+    "dpick-issue-20261230-trend-05",
+    "dpick-issue-20261230-trend-09"
+   ],
+   "batch2AlreadyExpanded": [
+    "dpick-mag-20261226-1900-2027-national-scholarship-jan7-5bracket",
+    "dpick-festival-20261226-batch3-gyeongbuk-buncheon-santa-village",
+    "dpick-festival-20261226-batch1-gyeonggi-morningcalm-five-color-light-garden",
+    "dpick-mag-20261226-2100-2027-yearend-academy-fee-night-allowance",
+    "dpick-mag-20261225-0900-jeonse-loan-guarantee-ratio-2027"
+   ],
+   "batch3AlreadyExpanded": [
+    "dpick-issue-20261221-07",
+    "dpick-issue-20261221-02",
+    "dpick-issue-20261221-03",
+    "dpick-issue-20261221-01",
+    "dpick-ali-20261220-05-timemore-basic3-coffee-scale"
+   ],
+   "batch4AlreadyExpanded": [
+    "dpick-issue-20261221-05",
+    "dpick-issue-20261230-trend-06",
+    "dpick-issue-20261230-trend-07",
+    "dpick-issue-20261222-01",
+    "dpick-issue-20261226-07"
+   ],
+   "batch5AlreadyExpanded": [
+    "dpick-issue-20261223-01",
+    "dpick-issue-20261226-02",
+    "dpick-issue-20261229-04",
+    "dpick-issue-20261222-02",
+    "dpick-issue-20261220-01"
+   ],
+   "batch6AlreadyExpanded": [
+    "dpick-issue-20261222-03",
+    "dpick-issue-20261222-08",
+    "dpick-issue-20261222-05",
+    "dpick-travel-20261220-04-taipei-101-maokong",
+    "dpick-travel-20261220-05-singapore-uss-night-safari"
+   ],
+   "batch7AlreadyExpanded": [
+    "dpick-ali-20261220-03-baseus-bowie-mc2-air",
+    "dpick-ali-20261220-01-baseus-45w-powerbank",
+    "dpick-coupang-20261220-03-xiaomi-mini-vacuum-ssxcq01xy",
+    "dpick-coupang-20261220-06-philips-na220-airfryer",
+    "dpick-ali-20261220-02-etenwolf-zephyr-s3-inflator"
+   ],
+   "batch8InProgressSelected": [
+    "dpick-travel-20261220-01-tokyo-disney-winter",
+    "dpick-travel-20261220-02-osaka-amazing-pass",
+    "dpick-travel-20261220-03-bangkok-chaophraya-cruise",
+    "dpick-issue-20261229-02",
+    "dpick-coupang-20261220-04-morui-tl30t-powerbank"
+   ],
+   "batch10InProgressSelected": [
+    "dpick-ali-20261220-04-doco-high-speed-hairdryer",
+    "dpick-coupang-20261220-02-homeplanet-humidifier-4l",
+    "dpick-coupang-winter-20261221-02-anotherd-peach-fleece-pajama",
+    "dpick-issue-20261222-04",
+    "dpick-issue-20261224-10"
+   ],
+   "shopDeals20261220": [
+    "dpick-shop-20261220-01-happyhwan",
+    "dpick-shop-20261220-02-zenu-coffee",
+    "dpick-shop-20261220-03-emart-tangerine",
+    "dpick-shop-20261220-04-gmarket-spam",
+    "dpick-shop-20261220-05-vivre-cleaner",
+    "dpick-shop-20261220-06-gap-slipper",
+    "dpick-shop-20261220-07-hanam-jjukkumi",
+    "dpick-shop-20261220-08-vitaminc",
+    "dpick-shop-20261220-09-comet-roll",
+    "dpick-shop-20261220-10-airpods5",
+    "dpick-shop-20261220-11-iherb-goldc",
+    "dpick-shop-20261220-12-seoneulhan-dialogue"
+   ],
+   "trend08Deferred": [
+    "dpick-issue-20261230-trend-08"
+   ],
+   "endedOrStale": [
+    "dpick-issue-20261222-10",
+    "dpick-issue-20261222-09",
+    "dpick-issue-20261228-fun3-03",
+    "dpick-original-20261220-morning-brief"
+   ]
+  },
+  "deferredThinNext": [
+   {
+    "id": "dpick-issue-20261220-07",
+    "lenNoSpace": 966,
+    "kind": "issue",
+    "title": "줄 이어폰·DVD·피처폰 다시 뜬다…디지털 피로에 지갑 여는 Z세대"
+   },
+   {
+    "id": "dpick-issue-20261228-08",
+    "lenNoSpace": 981,
+    "kind": "original",
+    "title": "이번 주(28~31일) 경제 달력…30일 산업활동동향·31일 연간 물가와 '2027년 달라지는 것'"
+   }
+  ],
+  "selected": [
+   "dpick-issue-20261222-06",
+   "dpick-issue-20261221-04",
+   "dpick-recipe-20261230-16-yeongeunjorim",
+   "dpick-original-20261220-year-end-checklist",
+   "dpick-coupang-20261220-05-bullsone-coolant-3l"
+  ],
+  "deferredNote": "차순위는 위 deferredThinNext다. 호두까기인형 3개 무대(국립발레단 27일·유니버설발레단 30일·서울발레시어터 20일)와 한강 크리스마스 마켓은 행사가 끝나 제외했고, 경제 달력·12-20 아침 브리핑·황연주 은퇴 기사는 시의성·성격상 보류했다. 8차(travel 3·삼성 의류케어·모루이 보조배터리)와 10차(doco·홈플래닛·어나더디·오픈AI 기기·연차 여행) 선정분도 겹치지 않게 제외했다."
+ },
+ "summary": {
+  "selectedCount": 5,
+  "articles": [
+   {
+    "id": "dpick-issue-20261222-06",
+    "beforeChars": 951,
+    "afterChars": 1869,
+    "afterCharsWithSpace": 2406,
+    "faq": 4,
+    "tables": 2,
+    "sources": 4
+   },
+   {
+    "id": "dpick-issue-20261221-04",
+    "beforeChars": 745,
+    "afterChars": 1827,
+    "afterCharsWithSpace": 2383,
+    "faq": 4,
+    "tables": 2,
+    "sources": 6
+   },
+   {
+    "id": "dpick-recipe-20261230-16-yeongeunjorim",
+    "beforeChars": 997,
+    "afterChars": 1832,
+    "afterCharsWithSpace": 2444,
+    "faq": 4,
+    "tables": 2,
+    "sources": 4
+   },
+   {
+    "id": "dpick-original-20261220-year-end-checklist",
+    "beforeChars": 953,
+    "afterChars": 1820,
+    "afterCharsWithSpace": 2358,
+    "faq": 4,
+    "tables": 2,
+    "sources": 6
+   },
+   {
+    "id": "dpick-coupang-20261220-05-bullsone-coolant-3l",
+    "beforeChars": 925,
+    "afterChars": 1823,
+    "afterCharsWithSpace": 2396,
+    "faq": 4,
+    "tables": 2,
+    "sources": 2
+   }
+  ],
+  "sourceUrlsVerified200": "17/17",
+  "complianceErrors": 0,
+  "manifestTouched": false
+ },
+ "articles": [
+  {
+   "id": "dpick-issue-20261222-06",
+   "url": "https://dpick.net/articles/dpick-issue-20261222-06",
+   "kind": "issue",
+   "category": "생활경제·세테크",
+   "title": "\"대중교통 40% 공제 올해가 마지막\"…내년 세제개편 전 연내 결제 체크리스트",
+   "apply": "replace article object by id (afterArticle)",
+   "changedFields": [
+    "author",
+    "body",
+    "byline",
+    "categoryLabel",
+    "cautions",
+    "checkedAt",
+    "checkedAtKst",
+    "compareTable",
+    "compareTables",
+    "disclosure",
+    "faq",
+    "imageNotice",
+    "points",
+    "readMinutes",
+    "sources",
+    "subtitle",
+    "summary"
+   ],
+   "before": {
+    "bodyCharsNoSpace": 951,
+    "bodyCharsWithSpace": 1220,
+    "paragraphBlocks": 3,
+    "headings": 3,
+    "faq": 0,
+    "compareTables": 0,
+    "checklistCautions": 0,
+    "sources": 0,
+    "readMinutes": 3,
+    "checkedAtKst": null
+   },
+   "after": {
+    "bodyCharsNoSpace": 1869,
+    "bodyCharsWithSpace": 2406,
+    "paragraphBlocks": 9,
+    "headings": 8,
+    "faq": 4,
+    "compareTables": 2,
+    "checklistCautions": 3,
+    "sources": 4,
+    "readMinutes": 6,
+    "checkedAtKst": "2026-12-31 06:15 KST"
+   },
+   "charDeltaNoSpace": 918,
+   "afterArticle": {
+    "id": "dpick-issue-20261222-06",
+    "kind": "issue",
+    "badge": "이슈",
+    "category": "생활경제·세테크",
+    "origCat": "economy",
+    "origCatLabel": "경제·재테크",
+    "title": "\"대중교통 40% 공제 올해가 마지막\"…내년 세제개편 전 연내 결제 체크리스트",
+    "summary": "버스와 지하철을 어떤 카드로 타도 40%를 공제해 주던 대중교통 우대공제가 2026년 12월 31일 사용분까지다. 2027년 사용분부터는 신용카드 15%, 체크카드·현금영수증 30%의 기본공제만 적용되고 추가공제 한도도 100만 원 줄어든다. 반대로 도서·공연·체육시설 30% 문화비 공제는 총급여 요건이 사라진다.",
+    "points": [
+     "대중교통 40% 추가공제는 2026년 12월 31일까지 탄 교통비에만 적용, 2027년 사용분부터는 신용 15%·체크 30%",
+     "추가공제 한도는 총급여 7,000만 원 이하 300만→200만 원, 초과 200만→100만 원으로 줄고 대상에서 교통이 빠진다",
+     "도서·공연·박물관·체육시설 30% 추가공제는 총급여 7,000만 원 요건이 폐지돼 고소득자도 받는다",
+     "기본공제 한도(300만·250만 원, 자녀 가산)와 총급여 25% 문턱, 2028년 12월 31일 적용기한은 그대로다"
+    ],
+    "relatedCalculator": null,
+    "readMinutes": 6,
+    "publishedAt": "2026-12-22T05:00:00Z",
+    "body": [
+     {
+      "p": "버스와 지하철을 어떤 카드로 타도 40%를 돌려주던 공제가 오늘 밤 12시로 끝난다.\n2027년 사용분부터 대중교통도 신용카드 15%, 체크카드·현금영수증 30%로 계산된다."
+     },
+     {
+      "h": "12월 31일까지 탄 교통비는 40% 그대로",
+      "p": "정부가 2026년 8월 내놓은 세제개편안대로 조세특례제한법 제126조의2가 개정돼 대중교통이용분 40% 조항이 삭제됐다.\n시행일은 2027년 1월 1일이고, 개정 규정은 2027년 1월 1일 이후 개시하는 과세기간 사용분부터 적용된다.\n그래서 2026년 12월 31일까지 버스·지하철을 탄 요금은 2027년 초 연말정산에서 지금처럼 40%로 계산된다.\n기준은 정산하는 날이 아니라 돈을 쓴 날짜다.\n올해 사용분의 추가공제 한도도 종전대로 총급여 7,000만 원 이하 300만 원, 7,000만 원 초과 200만 원이다."
+     },
+     {
+      "h": "2027년부터는 신용 15%·체크 30%",
+      "p": "2027년 1월 1일 이후 탄 교통비는 별도 40% 우대 없이 기본공제로 합쳐진다.\n신용카드는 15%, 체크카드·선불카드·현금영수증은 30%다. 교통비가 공제 대상에서 아예 빠지는 것은 아니다.\n다만 총급여의 25%를 넘는 사용분부터, 기본공제 한도(총급여 7,000만 원 이하 300만 원·초과 250만 원) 안에서 계산된다.\n총급여 5,000만 원인 근로자가 연간 교통비 100만 원을 신용카드로 냈다면, 이 지출에서 나오는 공제액은 40만 원에서 15만 원으로 줄어든다.\n같은 조건에서 체크카드로 냈다면 40만 원이 30만 원이 된다.\n최저사용금액을 어느 항목에서 먼저 빼는지도 법에 정해져 있어, 같은 교통비라도 줄어드는 공제액은 사람마다 다를 수 있다."
+     },
+     {
+      "h": "추가공제 한도 100만 원↓, 대상서 교통 빠져",
+      "p": "대중교통이 추가공제 대상에서 빠지면서 한도도 100만 원씩 낮아진다.\n2027년 사용분부터 총급여 7,000만 원 이하는 300만 원에서 200만 원, 초과는 200만 원에서 100만 원으로 줄어든다.\n남는 대상은 전통시장(40%)과 도서·공연·박물관 등 문화체육(30%)이다.\n추가공제는 기본공제 한도를 다 채운 사람이 더 받는 몫이라, 한도가 이미 찼다면 전통시장·문화비 지출이 늘어도 돌아오는 금액은 제한된다.\n기본공제 한도와 자녀 가산(자녀 1명 350만 원·2명 이상 400만 원)은 그대로다.\n카드 소득공제 제도의 적용기한도 2028년 12월 31일까지 유지된다."
+     },
+     {
+      "h": "세제 대신 환급 예산으로…교통비 환급 확대",
+      "p": "정부는 대중교통 지원을 세금 공제에서 재정지원으로 옮긴다.\n대중교통 추가공제가 근로소득자에게만 주어지는 데다 대중교통 관련 재정지원이 커진 점을 고려했다.\n정부는 대중교통비 환급 사업을 확대해 모든 국민의 교통비 부담을 완화하겠다고 설명했다.\n대신 공제율이 높은 40% 우대가 사라지므로, 환급 사업 대상이 아닌 사람은 세제 축소분을 그대로 떠안게 된다."
+     },
+     {
+      "h": "문화비 30%, 고소득자까지 확대",
+      "p": "반대로 2027년 사용분부터 도서·공연·영화·박물관·체육시설 이용료의 30% 추가공제에서 총급여 7,000만 원 이하 요건이 사라진다.\n소득과 관계없이 30%가 붙고, 전통시장과 합쳐 추가공제 한도(7,000만 원 이하 200만 원, 초과 100만 원) 안에서 받는다.\n다만 문화체육관광부가 지정한 체육시설만 해당하고 개인 강습비 등은 빠지는 등 세부 기준은 시행령과 국세청 안내에서 확인해야 한다."
+     },
+     {
+      "h": "오늘 결제해 둘 것, 내년으로 미룰 것",
+      "p": "해가 바뀌기 전에 결제할수록 유리한 지출이 있다.\n헬스장·수영장·도서·공연처럼 올해는 총급여 7,000만 원 이하에게 30% 추가공제가 붙는 항목은 오늘 안에 결제하는 편이 낫다.\n반대로 큰 지출은 2027년 개편 뒤 공제 구조를 따져 결제 시점을 정하는 게 좋다.\n다만 교통비는 결제일이 아니라 이용일이 기준이고, 카드 할부나 매출 취소는 사용일 처리가 달라질 수 있어 카드사에 확인해야 한다."
+     },
+     {
+      "h": "연말정산 전에 확인할 세 줄",
+      "p": "첫째, 올해 카드·체크카드·현금영수증 사용액이 총급여의 25%를 넘었는지 본다.\n둘째, 국세청 연말정산 간소화 자료에서 대중교통 사용액이 40%로 잡혔는지 확인한다.\n셋째, 내년에 받을 수 있는 추가공제 한도를 미리 계산해 둔다.\n카드 사용액은 카드사가 제출한 자료로 계산되므로, 누락된 결제나 취소된 승인이 없는지 한 번은 대조해 보는 게 안전하다.\n국세청 연말정산 미리보기에서 예상 공제액을 먼저 확인하고, 회사에 낼 서류는 간소화 자료에서 내려받아 두면 편하다."
+     },
+     {
+      "h": "헷갈리기 쉬운 세 가지",
+      "p": "'2027년부터 교통비 공제가 사라진다'는 말은 틀렸다. 40% 우대만 없어지고 기본공제는 남는다.\n'체크카드로 바꾸면 절세된다'도 조건부다. 기본공제 한도를 이미 채웠다면 공제율을 올려도 더 받을 몫이 없다.\n'12월 31일에 몰아쓰면 된다'는 말도 주의해야 한다. 승인 취소나 매출전표 지연으로 사용일이 1월로 넘어가면 내년 사용분이 된다.\n교통비는 카드 종류를 바꾸는 것보다, 내년에는 환급 카드와 함께 비교해 쓰는 쪽이 유리할 수 있다."
+     }
+    ],
+    "image": "/assets/img/articles/dpick-issue-20261222-06-1.webp",
+    "images": [
+     "/assets/img/articles/dpick-issue-20261222-06-2.webp"
+    ],
+    "imageAlt": [
+     "겨울 아침 햇살 드는 버스 정류장에서 버스 단말기에 카드를 대는 손",
+     "아침 햇살이 창문으로 들어오는 실내 수영장의 푸른 물길과 레인"
+    ],
+    "imageCaption": "본 이미지는 이해를 돕기 위한 참고용 연출 이미지입니다.",
+    "compareTables": [
+     {
+      "title": "2026년 사용분과 2027년 사용분, 카드 소득공제 비교",
+      "columns": [
+       "구분",
+       "2026년 사용분(2027년 초 연말정산)",
+       "2027년 사용분(2028년 초 연말정산)"
+      ],
+      "rows": [
+       [
+        "신용카드",
+        "15%",
+        "15%"
+       ],
+       [
+        "체크카드·현금영수증",
+        "30%",
+        "30%"
+       ],
+       [
+        "전통시장",
+        "40%",
+        "40%"
+       ],
+       [
+        "대중교통",
+        "결제 수단과 무관하게 40%",
+        "40% 폐지 → 신용 15%·체크 30%"
+       ],
+       [
+        "도서·공연·체육시설",
+        "30%(총급여 7,000만 원 이하만)",
+        "30%(총급여 요건 폐지)"
+       ],
+       [
+        "추가공제 한도",
+        "7,000만 원 이하 300만 원·초과 200만 원",
+        "7,000만 원 이하 200만 원·초과 100만 원"
+       ],
+       [
+        "공제 문턱",
+        "총급여의 25% 초과분",
+        "같음"
+       ]
+      ],
+      "note": "조세특례제한법 제126조의2(2027년 1월 1일 시행본)·재정경제부 2026년 세제개편안 기준"
+     },
+     {
+      "title": "결제 수단별 공제액 예시(총급여 5,000만 원, 교통비 연 100만 원)",
+      "columns": [
+       "결제 수단",
+       "2026년 사용분",
+       "2027년 사용분",
+       "차이"
+      ],
+      "rows": [
+       [
+        "신용카드",
+        "100만 원 × 40% = 40만 원",
+        "100만 원 × 15% = 15만 원",
+        "-25만 원"
+       ],
+       [
+        "체크카드·현금영수증",
+        "100만 원 × 40% = 40만 원",
+        "100만 원 × 30% = 30만 원",
+        "-10만 원"
+       ]
+      ],
+      "note": "다른 소비로 총급여의 25% 문턱과 기본공제 한도를 이미 채웠다고 가정한 단순 예시"
+     }
+    ],
+    "compareTable": {
+     "title": "2026년 사용분과 2027년 사용분, 카드 소득공제 비교",
+     "columns": [
+      "구분",
+      "2026년 사용분(2027년 초 연말정산)",
+      "2027년 사용분(2028년 초 연말정산)"
+     ],
+     "rows": [
+      [
+       "신용카드",
+       "15%",
+       "15%"
+      ],
+      [
+       "체크카드·현금영수증",
+       "30%",
+       "30%"
+      ],
+      [
+       "전통시장",
+       "40%",
+       "40%"
+      ],
+      [
+       "대중교통",
+       "결제 수단과 무관하게 40%",
+       "40% 폐지 → 신용 15%·체크 30%"
+      ],
+      [
+       "도서·공연·체육시설",
+       "30%(총급여 7,000만 원 이하만)",
+       "30%(총급여 요건 폐지)"
+      ],
+      [
+       "추가공제 한도",
+       "7,000만 원 이하 300만 원·초과 200만 원",
+       "7,000만 원 이하 200만 원·초과 100만 원"
+      ],
+      [
+       "공제 문턱",
+       "총급여의 25% 초과분",
+       "같음"
+      ]
+     ],
+     "note": "조세특례제한법 제126조의2(2027년 1월 1일 시행본)·재정경제부 2026년 세제개편안 기준"
+    },
+    "cautions": [
+     "2026년 12월 31일까지 탄 교통비는 40% 유지…기준은 정산일이 아닌 사용일",
+     "2027년 사용분부터 신용 15%·체크 30%, 추가공제 한도는 7,000만 원 이하 200만 원",
+     "문화비 30%의 체육시설 범위·시행령 기준은 국세청 안내로 최종 확인"
+    ],
+    "faq": [
+     {
+      "q": "2027년부터 버스·지하철 요금은 공제를 못 받나요?",
+      "a": "아닙니다. 40% 우대공제만 사라지고 신용카드 15%, 체크카드·현금영수증 30%의 기본공제는 그대로 적용됩니다."
+     },
+     {
+      "q": "12월 31일에 탄 교통비는 어느 쪽인가요?",
+      "a": "2026년 사용분으로 40%가 적용됩니다. 기준은 연말정산 시점이 아니라 교통비를 결제한 날짜입니다."
+     },
+     {
+      "q": "추가공제 한도는 얼마나 줄어드나요?",
+      "a": "2027년 사용분부터 총급여 7,000만 원 이하는 300만 원에서 200만 원, 초과는 200만 원에서 100만 원으로 100만 원씩 줄어듭니다."
+     },
+     {
+      "q": "문화비 공제는 어떻게 달라지나요?",
+      "a": "도서·공연·박물관·체육시설의 30% 추가공제에서 총급여 7,000만 원 이하 요건이 사라져 고소득자도 받을 수 있습니다."
+     }
+    ],
+    "sources": [
+     {
+      "organization": "재정경제부(대한민국 정책브리핑)",
+      "title": "「2026년 세제개편안 발표」 보도자료",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156773219",
+      "publishedDate": "2026-08-03",
+      "checkedAtKst": "2026-12-31 06:15 KST",
+      "usedFor": "대중교통 추가공제 폐지·기본공제 일원화, 문화비 30% 총급여 요건 폐지, 추가공제 한도 조정"
+     },
+     {
+      "organization": "대한민국 정책브리핑",
+      "title": "「청년·서민 세 부담 낮추고 지방 지원 늘린다…세제개편안 살펴보니」",
+      "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148969870",
+      "publishedDate": "2026-08-13",
+      "checkedAtKst": "2026-12-31 06:15 KST",
+      "usedFor": "대중교통 40% 추가공제 폐지·재정지원 전환, 대중교통비 환급 사업 확대, 문화비 30% 대상 확대·한도"
+     },
+     {
+      "organization": "국가법령정보센터",
+      "title": "조세특례제한법 제126조의2(신용카드 등 사용금액에 대한 소득공제) — 2027년 1월 1일 시행본",
+      "url": "https://www.law.go.kr/lsLinkProc.do?efYd=20270101&joNo=012602&lsClsCd=L&lsNm=%EC%A1%B0%EC%84%B8%ED%8A%B9%EB%A1%80%EC%A0%9C%ED%95%9C%EB%B2%95&mode=11",
+      "publishedDate": "2026-12-22",
+      "checkedAtKst": "2026-12-31 06:15 KST",
+      "usedFor": "대중교통이용분(제2호) 삭제, 기본공제율 15%·30%, 문화체육 30%, 추가공제 한도 200만·100만 원, 기본공제 한도·자녀 가산, 적용기한 2028년 12월 31일"
+     },
+     {
+      "organization": "국세청",
+      "title": "「연말정산 종합 안내」",
+      "url": "https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=7875&mi=2304",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 06:15 KST",
+      "usedFor": "연말정산 공제 항목 확인 창구, 연금계좌 세액공제 안내"
+     }
+    ],
+    "subtitle": "2027년 사용분부터 대중교통 40% 추가공제 폐지…신용 15%·체크 30%, 추가공제 한도 100만 원↓",
+    "categoryLabel": "경제·재테크",
+    "checkedAt": "2026-12-31",
+    "checkedAtKst": "2026-12-31 06:15 KST",
+    "author": "디픽넷 편집팀",
+    "byline": "디픽넷 (DPick) 에디터",
+    "imageNotice": "본 이미지는 이해를 돕기 위한 참고용 AI 생성 연출 이미지입니다.",
+    "disclosure": "이 글은 2026-12-31 기준으로 재정경제부·대한민국 정책브리핑, 국가법령정보센터의 조세특례제한법(2027년 시행본), 국세청 연말정산 종합 안내를 확인해 정리한 참고용 정보입니다. 공제 한도와 시행 기준은 최종 시행령·국세청 안내에 따라 달라질 수 있습니다. 본문 이미지는 이해를 돕기 위한 AI 생성 연출 이미지입니다. 이 글에는 쿠팡 파트너스 관련 상품 링크가 포함되어 있으며, 링크를 통한 구매 시 일정액의 수수료를 제공받습니다."
+   }
+  },
+  {
+   "id": "dpick-issue-20261221-04",
+   "url": "https://dpick.net/articles/dpick-issue-20261221-04",
+   "kind": "issue",
+   "category": "경제·재테크",
+   "title": "12월 30일 폐장·31일 마감! 연말정산 최대 148만 5,000원 챙기는 ISA·연금 막차 공식",
+   "apply": "replace article object by id (afterArticle)",
+   "changedFields": [
+    "author",
+    "body",
+    "byline",
+    "categoryLabel",
+    "cautions",
+    "checkedAt",
+    "checkedAtKst",
+    "compareTable",
+    "compareTables",
+    "disclosure",
+    "faq",
+    "imageNotice",
+    "points",
+    "readMinutes",
+    "sources",
+    "subtitle",
+    "summary"
+   ],
+   "before": {
+    "bodyCharsNoSpace": 745,
+    "bodyCharsWithSpace": 983,
+    "paragraphBlocks": 3,
+    "headings": 3,
+    "faq": 0,
+    "compareTables": 0,
+    "checklistCautions": 0,
+    "sources": 0,
+    "readMinutes": 3,
+    "checkedAtKst": null
+   },
+   "after": {
+    "bodyCharsNoSpace": 1827,
+    "bodyCharsWithSpace": 2383,
+    "paragraphBlocks": 9,
+    "headings": 8,
+    "faq": 4,
+    "compareTables": 2,
+    "checklistCautions": 3,
+    "sources": 6,
+    "readMinutes": 6,
+    "checkedAtKst": "2026-12-31 06:15 KST"
+   },
+   "charDeltaNoSpace": 1082,
+   "afterArticle": {
+    "id": "dpick-issue-20261221-04",
+    "kind": "issue",
+    "badge": "이슈",
+    "category": "경제·재테크",
+    "origCat": "economy",
+    "origCatLabel": "경제·재테크",
+    "title": "12월 30일 폐장·31일 마감! 연말정산 최대 148만 5,000원 챙기는 ISA·연금 막차 공식",
+    "summary": "12월 31일 계좌에 들어온 금액까지 2026년 귀속 연금계좌 세액공제 대상이다. 연금저축 600만 원과 IRP 300만 원을 합쳐 900만 원을 채우면 총급여에 따라 최대 148만 5,000원을 돌려받는다. ISA 만기 자금을 60일 안에 연금계좌로 옮기면 옮긴 금액의 10%, 최대 300만 원을 공제 한도에 더해 준다.",
+    "points": [
+     "연금저축 600만 원·IRP 합산 900만 원, 12월 31일 입금분까지 2026년 귀속 세액공제",
+     "총급여 5,500만 원 이하 15%(지방세 포함 16.5%) 최대 148만 5,000원, 초과 12%(13.2%) 118만 8,000원",
+     "ISA 만기 후 60일 이내 연금계좌로 옮기면 전환금액 10%·최대 300만 원 추가, 옮긴 해에만 적용",
+     "중도 해지 시 공제받은 금액과 운용수익에 기타소득세 16.5%, 금융사별 입금 마감 시각 확인"
+    ],
+    "relatedCalculator": null,
+    "readMinutes": 6,
+    "publishedAt": "2026-12-21T03:00:00Z",
+    "body": [
+     {
+      "p": "오늘이 올해 연금저축·IRP 납입으로 세액공제를 받을 수 있는 마지막 날이다.\n증권사·은행마다 입금 마감 시각이 다르니, 남은 한도부터 확인하고 움직이자."
+     },
+     {
+      "h": "12월 31일 입금분까지 올해 공제",
+      "p": "연금계좌 세액공제는 해당 과세기간에 연금계좌로 들어온 돈을 기준으로 한다.\n12월 31일 계좌에 입금된 금액까지 2026년 귀속으로 잡히고, 1월에 넣은 돈은 2027년 한도가 된다.\n연금저축계좌는 연 600만 원, 연금저축과 IRP(개인형 퇴직연금)를 합치면 연 900만 원까지 공제 대상이다.\n여러 금융회사에 계좌를 나눠 두어도 한도는 합산해 계산한다.\n연금계좌는 연금저축펀드·연금저축보험 같은 연금저축계좌와 DC형·IRP 같은 퇴직연금계좌로 나뉜다."
+     },
+     {
+      "h": "900만 원 채우면 최대 148만 5,000원",
+      "p": "공제율은 총급여 5,500만 원(종합소득금액 4,500만 원) 이하면 15%, 넘으면 12%다.\n지방소득세까지 더하면 16.5%와 13.2%가 된다.\n900만 원을 다 채우면 총급여 5,500만 원 이하 근로자는 최대 148만 5,000원, 초과자는 118만 8,000원을 세금에서 덜 낸다.\n다만 세액공제는 낼 세금이 있어야 효과가 나므로, 결정세액이 적으면 한도를 다 채워도 돌아오는 금액이 늘지 않을 수 있다.\n공제 대상은 실제로 연금계좌에 납입한 금액이다. 펀드 매수 여부와 상관없이 입금만 확인해도 된다."
+     },
+     {
+      "h": "연금저축 900만 원은 600만 원만 인정",
+      "p": "가장 흔한 실수는 연금저축 한 계좌에 900만 원을 넣는 것이다.\n연금저축은 600만 원까지만 인정되고, 남은 300만 원은 IRP에 넣어야 900만 원 한도가 찬다.\n반대로 IRP에만 900만 원을 넣어도 전액 인정된다.\nDC형 퇴직연금의 회사 부담금은 공제 대상이 아니고, 본인이 추가 납입한 금액만 계산한다.\nIRP는 소득이 있는 근로자라면 누구나 은행·증권사 앱에서 비대면으로 만들 수 있다."
+     },
+     {
+      "h": "ISA 만기 자금, 60일 안에 옮기면 10% 추가",
+      "p": "ISA는 의무가입기간 3년을 채워 만기가 되면 계좌 안의 이익과 손실을 통산해 순이익 200만 원까지 비과세된다.\n서민형·농어민형은 400만 원까지 비과세되고, 넘는 수익은 9.9%로 분리과세된다.\n납입 한도는 연 2,000만 원, 총 1억 원이고 1인 1계좌다.\nISA는 예금·펀드·주식 등을 한 계좌에 담아 운용하는 절세 계좌다.\n만기일부터 60일 이내에 잔액 전부 또는 일부를 연금계좌로 옮기면 옮긴 금액의 10%, 최대 300만 원을 세액공제 한도에 더해 준다.\n적용은 옮긴 해 한 번뿐이고, 금융사에 연금전환 신청을 따로 넣어야 한다."
+     },
+     {
+      "h": "증시는 어제 마감…입금은 기관마다 시각이 달라",
+      "p": "12월 31일은 증시 휴장일이라 오늘 주식을 팔아도 대금은 내년에 들어온다.\nISA 만기 자금을 국내 주식에서 만들어 연금계좌로 옮기려면 결제에 2영업일이 걸리는 점을 감안해야 한다.\n연금저축·IRP도 금융회사와 상품별로 입금 마감 시각이 달라, 늦은 오후에 이체하면 내년 납입으로 넘어갈 수 있다.\n증시가 휴장이어도 은행·증권사 앱에서 연금계좌 입금은 되지만, 마감 시각을 넘기면 다음 영업일 처리로 넘어갈 수 있다.\n지금 가입한 금융사의 연말 공지부터 확인하자."
+     },
+     {
+      "h": "중도 해지하면 그동안의 혜택이 돌아간다",
+      "p": "연금계좌에서 중도에 돈을 빼면 공제받은 납입액과 운용수익에 기타소득세 16.5%가 붙는다.\nIRP는 법이 정한 사유가 아니면 중도 인출도 제한된다.\n공제율 13.2% 구간에서 중도 해지하면 13.2%를 돌려받고 16.5%를 물게 돼 오히려 손해가 될 수 있다.\n연금저축을 중도 해지하면 해지한 해의 납입액은 세액공제 대상에서도 빠진다.\n'올해 환급이 크니 무조건 채운다'는 판단보다, 당장 쓰지 않을 여유 자금인지 먼저 따져야 한다."
+     },
+     {
+      "h": "5분 만에 끝내는 마지막 점검 순서",
+      "p": "첫째, 금융사 앱에서 연금저축과 IRP의 올해 개인 납입액을 합쳐 확인한다.\n연금저축과 IRP를 합쳐 900만 원이 한도이므로, 이미 채운 금액부터 본다.\n둘째, 900만 원에서 남은 한도를 계산해 연금저축 600만 원을 넘지 않게 나눠 넣는다.\n셋째, 입금 뒤 개인부담금 누계와 세액공제 대상 금액이 늘었는지 본다.\n넷째, ISA 만기 예정일과 연금전환 신청 여부를 확인한다.\n마지막으로 내년 1월 홈택스 연말정산 자료에서 납입 사실이 잡히는지 점검한다.\n납입증명서나 거래 내역을 캡처해 두면 회사 제출 서류와 대조하기 쉽다."
+     },
+     {
+      "h": "헷갈리기 쉬운 세 가지",
+      "p": "'연금저축을 두 개 만들면 한도가 두 배'는 아니다. 합쳐서 600만 원까지만 인정된다.\n'ISA를 해지하면 무조건 세액공제'도 아니다. 3년을 채운 만기 계좌에서 60일 안에 연금계좌로 옮겨야 한다.\n'올해 못 넣은 한도는 나중에 채울 수 있다'는 생각도 버려야 한다. 공제 한도는 해마다 새로 생기고 지난해 몫은 넘겨받을 수 없다.\n헷갈릴 때는 세율과 한도가 적힌 국세청 안내와 금융사 앱의 올해 납입 내역을 나란히 놓고 보면 된다."
+     }
+    ],
+    "image": "/assets/img/articles/dpick-issue-20261221-04-1.webp",
+    "images": [
+     "/assets/img/articles/dpick-issue-20261221-04-2.webp"
+    ],
+    "imageAlt": [
+     "햇살 드는 책상 위 계산기와 가계부, 달력, 안경과 차 한 잔",
+     "해 질 녘 창가 책상에서 노트북과 스마트폰으로 자산을 확인하는 사람"
+    ],
+    "imageCaption": "본 이미지는 이해를 돕기 위한 참고용 연출 이미지입니다.",
+    "compareTables": [
+     {
+      "title": "연금계좌 세액공제 한도와 공제율",
+      "columns": [
+       "구분",
+       "공제 대상 한도",
+       "총급여 5,500만 원 이하",
+       "총급여 5,500만 원 초과"
+      ],
+      "rows": [
+       [
+        "연금저축 단독",
+        "연 600만 원",
+        "15%(지방세 포함 16.5%)",
+        "12%(13.2%)"
+       ],
+       [
+        "연금저축 + IRP",
+        "합산 연 900만 원",
+        "최대 148만 5,000원",
+        "최대 118만 8,000원"
+       ],
+       [
+        "IRP 단독",
+        "연 900만 원",
+        "최대 148만 5,000원",
+        "최대 118만 8,000원"
+       ],
+       [
+        "ISA 만기 전환 추가분",
+        "전환금액의 10%, 최대 300만 원",
+        "옮긴 해에만 한도 가산",
+        "옮긴 해에만 한도 가산"
+       ]
+      ],
+      "note": "국세청 연말정산 종합 안내·소득세법 제59조의3·금융감독원 통합연금포털 기준(종합소득금액은 4,500만 원 기준)"
+     },
+     {
+      "title": "12월 31일 전에 챙길 것과 주의할 것",
+      "columns": [
+       "항목",
+       "내용",
+       "확인할 점"
+      ],
+      "rows": [
+       [
+        "연금저축·IRP 납입",
+        "12월 31일 입금분까지 2026년 귀속",
+        "금융사·상품별 입금 마감 시각"
+       ],
+       [
+        "연금저축 배분",
+        "연 600만 원까지만 인정",
+        "초과분은 IRP로 나눠 납입"
+       ],
+       [
+        "ISA 만기 전환",
+        "만기일부터 60일 내 연금계좌로 이전",
+        "금융사에 연금전환 신청 별도"
+       ],
+       [
+        "ISA 주식 결제",
+        "국내 주식은 결제에 2영업일 소요",
+        "12월 31일은 증시 휴장"
+       ],
+       [
+        "중도 해지",
+        "공제받은 금액·운용수익에 기타소득세 16.5%",
+        "여유 자금인지 먼저 확인"
+       ]
+      ],
+      "note": "국세청·금융감독원·금융위원회·우리은행 ISA 연금전환 안내 기준"
+     }
+    ],
+    "compareTable": {
+     "title": "연금계좌 세액공제 한도와 공제율",
+     "columns": [
+      "구분",
+      "공제 대상 한도",
+      "총급여 5,500만 원 이하",
+      "총급여 5,500만 원 초과"
+     ],
+     "rows": [
+      [
+       "연금저축 단독",
+       "연 600만 원",
+       "15%(지방세 포함 16.5%)",
+       "12%(13.2%)"
+      ],
+      [
+       "연금저축 + IRP",
+       "합산 연 900만 원",
+       "최대 148만 5,000원",
+       "최대 118만 8,000원"
+      ],
+      [
+       "IRP 단독",
+       "연 900만 원",
+       "최대 148만 5,000원",
+       "최대 118만 8,000원"
+      ],
+      [
+       "ISA 만기 전환 추가분",
+       "전환금액의 10%, 최대 300만 원",
+       "옮긴 해에만 한도 가산",
+       "옮긴 해에만 한도 가산"
+      ]
+     ],
+     "note": "국세청 연말정산 종합 안내·소득세법 제59조의3·금융감독원 통합연금포털 기준(종합소득금액은 4,500만 원 기준)"
+    },
+    "cautions": [
+     "연금저축 600만 원·IRP 합산 900만 원…금융사별 입금 마감 시각이 달라 31일 이른 확인 필요",
+     "ISA 만기 전환은 60일 이내·옮긴 해에만 10%(최대 300만 원) 추가, 금융사에 별도 신청",
+     "중도 해지 시 공제받은 금액과 운용수익에 기타소득세 16.5%"
+    ],
+    "faq": [
+     {
+      "q": "12월 31일에 넣어도 세액공제를 받나요?",
+      "a": "제도상 12월 31일 계좌에 입금된 금액까지 인정됩니다. 다만 금융사·상품별 입금 마감 시각이 달라 미리 확인해야 합니다."
+     },
+     {
+      "q": "900만 원을 연금저축에 다 넣으면 어떻게 되나요?",
+      "a": "연금저축은 600만 원까지만 공제 대상입니다. 나머지 300만 원은 IRP에 넣어야 900만 원 한도가 찹니다."
+     },
+     {
+      "q": "ISA 만기 자금은 어떻게 옮기나요?",
+      "a": "만기일부터 60일 이내에 잔액을 연금저축·IRP로 옮기고 금융사에 연금전환 신청을 따로 하면 전환금액의 10%, 최대 300만 원을 추가 공제받습니다."
+     },
+     {
+      "q": "중도에 해지하면 불이익이 있나요?",
+      "a": "공제받은 납입액과 운용수익에 기타소득세 16.5%가 붙고 IRP는 인출도 제한됩니다. 당장 쓰지 않을 여유 자금으로 넣어야 합니다."
+     }
+    ],
+    "sources": [
+     {
+      "organization": "국세청",
+      "title": "「연말정산 종합 안내 — 연금계좌 세액공제」",
+      "url": "https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=7875&mi=2304",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 06:15 KST",
+      "usedFor": "연금저축 600만 원·퇴직연금 포함 900만 원, 15%·12% 공제율, ISA 전환금액의 10%·300만 원 한도, 전환한 해만 적용"
+     },
+     {
+      "organization": "국세청 세법상담센터",
+      "title": "「자주묻는 Q&A 34. 연금계좌세액공제」",
+      "url": "https://call.nts.go.kr/call/qna/selectQnaInfo.do?ctgId=CTG11905&mi=1318",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 06:15 KST",
+      "usedFor": "연금저축 600만 원·합산 900만 원 한도, 공제율 15%·12%, DC형 회사부담금 제외, ISA 전환 10%·300만 원, 중도해지 기타소득세 16.5%"
+     },
+     {
+      "organization": "국가법령정보센터",
+      "title": "소득세법 제59조의3(연금계좌세액공제)",
+      "url": "https://law.go.kr/LSW/lsLinkProc.do?efYd=20260101&joNo=005903&lsNm=%EC%86%8C%EB%93%9D%EC%84%B8%EB%B2%95&mode=11",
+      "publishedDate": "2025-12-23",
+      "checkedAtKst": "2026-12-31 06:15 KST",
+      "usedFor": "연금저축 600만 원·합산 900만 원 한도, 12%·15% 공제율, ISA 전환금액 10%·300만 원 추가 한도"
+     },
+     {
+      "organization": "금융감독원 통합연금포털",
+      "title": "「퇴직연금 세제 — 세액공제」",
+      "url": "https://fss.or.kr/fss/main/contents.do?menuNo=201011",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 06:15 KST",
+      "usedFor": "IRP 세액공제 한도 900만 원, 지방소득세 포함 16.5%·13.2%"
+     },
+     {
+      "organization": "금융위원회",
+      "title": "「개인종합자산관리계좌(ISA) 세제개편 및 기대효과」",
+      "url": "https://www.fsc.go.kr/comm/getFile?fileNo=2&fileTy=ATTACH&srvcId=BBSTY1&upperNo=76304",
+      "publishedDate": "2021-07-26",
+      "checkedAtKst": "2026-12-31 06:15 KST",
+      "usedFor": "ISA 의무가입기간 3년, 비과세 200만 원(서민형·농어민형 400만 원), 초과분 9.9% 분리과세"
+     },
+     {
+      "organization": "우리은행",
+      "title": "「ISA 만기자금을 개인형IRP로 연금전환 신청하고자 합니다」 자주하는 질문",
+      "url": "https://spot.wooribank.com/pot/Dream?DetailCategoryid=NODE0000000703&cc=c006332%3Ac009215&questionid=KNOW0000001543&withyou=CQCCS0002",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 06:15 KST",
+      "usedFor": "ISA 만기자금 연금전환 신청기간 60일, 전환금액 10%·최대 300만 원 추가 세액공제"
+     }
+    ],
+    "subtitle": "연금저축 600만·IRP 300만 합쳐 900만 원, 31일 입금분까지 세액공제…ISA 만기 60일 내 연금 전환은 10% 추가",
+    "categoryLabel": "경제·재테크",
+    "checkedAt": "2026-12-31",
+    "checkedAtKst": "2026-12-31 06:15 KST",
+    "author": "디픽넷 편집팀",
+    "byline": "디픽넷 (DPick) 에디터",
+    "imageNotice": "본 이미지는 이해를 돕기 위한 참고용 AI 생성 연출 이미지입니다.",
+    "disclosure": "이 글은 2026-12-31 기준으로 국세청 연말정산 종합 안내·세법상담 Q&A, 국가법령정보센터 소득세법, 금융감독원 통합연금포털, 금융위원회 ISA 자료를 확인해 정리한 참고용 정보입니다. 세액공제는 개인의 소득·결정세액·가입 상품에 따라 달라질 수 있습니다. 본문 이미지는 이해를 돕기 위한 AI 생성 연출 이미지입니다. 이 글에는 쿠팡 파트너스 관련 상품 링크가 포함되어 있으며, 링크를 통한 구매 시 일정액의 수수료를 제공받습니다."
+   }
+  },
+  {
+   "id": "dpick-recipe-20261230-16-yeongeunjorim",
+   "url": "https://dpick.net/articles/dpick-recipe-20261230-16-yeongeunjorim",
+   "kind": "recipe",
+   "category": "레시피",
+   "title": "연근조림 황금레시피 — 연근 300g·간장 2.5T·물엿 1.5T로 20분, 아삭하고 안 검게 조리는 법",
+   "apply": "replace article object by id (afterArticle)",
+   "changedFields": [
+    "body",
+    "cautions",
+    "checkedAtKst",
+    "compareTable",
+    "compareTables",
+    "disclosure",
+    "points",
+    "readMinutes",
+    "sources",
+    "summary"
+   ],
+   "before": {
+    "bodyCharsNoSpace": 997,
+    "bodyCharsWithSpace": 1308,
+    "paragraphBlocks": 6,
+    "headings": 6,
+    "faq": 4,
+    "compareTables": 0,
+    "checklistCautions": 7,
+    "sources": 4,
+    "readMinutes": 3,
+    "checkedAtKst": "2026-12-30 13:10~13:25 KST"
+   },
+   "after": {
+    "bodyCharsNoSpace": 1832,
+    "bodyCharsWithSpace": 2444,
+    "paragraphBlocks": 8,
+    "headings": 8,
+    "faq": 4,
+    "compareTables": 2,
+    "checklistCautions": 3,
+    "sources": 4,
+    "readMinutes": 6,
+    "checkedAtKst": "2026-12-31 06:15 KST"
+   },
+   "charDeltaNoSpace": 835,
+   "afterArticle": {
+    "id": "dpick-recipe-20261230-16-yeongeunjorim",
+    "series": "디픽넷 레시피",
+    "recipeNumber": 16,
+    "kind": "recipe",
+    "badge": "디픽레시피",
+    "author": "디픽넷 (DPick) 에디터",
+    "title": "연근조림 황금레시피 — 연근 300g·간장 2.5T·물엿 1.5T로 20분, 아삭하고 안 검게 조리는 법",
+    "summary": "연근 300g을 식초물에 데쳐 아린맛을 빼고, 간장 2.5큰술·물엿 1.5큰술·설탕 1큰술·청주 1큰술·식용유 1큰술·물 200ml로 조리는 밑반찬 연근조림. 연근 고르기와 보관, 3분 데치기, 뚜껑을 열고 국물을 끼얹어 8~9분 졸이기, 남은 연근조림의 활용까지 한 번에 정리했다.",
+    "points": [
+     "2~3인분 반찬 · 준비 5분 + 조리 15분(총 20분) · 난이도 쉬움",
+     "주재료: 연근 300g(1~1.5개), 물 200ml, 식초 1T(데침용), 통깨 1t",
+     "조림장 비율: 간장 2.5T : 물엿 1.5T : 설탕 1T : 청주 1T : 식용유 1T + 물 200ml",
+     "조리 흐름: 연근 껍질 벗겨 0.5cm 썰기 → 식초물에 담그기 → 끓는 식초물에 3분 데치기 → 조림장에 넣고 뚜껑 열고 8~9분 졸이기 → 참기름·통깨",
+     "실패 방지 3줄: ① 스테인리스 칼·코팅 팬 ② 식초물에 데쳐 아린맛 제거 ③ 뚜껑 열고 국물 끼얹어가며 졸이기",
+     "겨울 제철 연근 — 농사로 「이달의 식재료」에서 식초물 보관·삶을 때 식초로 빛깔 유지 안내",
+     "남은 연근조림: 밀폐해 냉장 3~4일, 전자레인지 30초~1분 또는 팬에 물 2큰술로 데우기",
+     "나트륨 관리: 간장은 80%만 먼저 넣고 보정, 조림장 국물은 적게 곁들이기"
+    ],
+    "recipeMeta": {
+     "servings": "2~3인분 (연근 300g 기준 반찬)",
+     "prepTimeMinutes": 5,
+     "cookTimeMinutes": 15,
+     "totalTimeMinutes": 20,
+     "totalTimeText": "약 20분 (연근 손질·데침 포함)",
+     "difficulty": "쉬움",
+     "spiciness": "없음",
+     "mainIngredient": "연근 300g",
+     "cookingTool": "냄비 또는 프라이팬(20~24cm), 가스레인지·인덕션",
+     "estimatedKcalPerServing": "약 100~150 kcal (1회 제공 약 80g 기준, 연근과 조림장 배합을 가정용 기준으로 환산한 참고 추정치)",
+     "measureNote": "1T = 밥숟가락 가득 1스푼(약 15ml), 1t = 작은술(약 5ml). g·ml 환산은 가정용 기준의 참고값입니다."
+    },
+    "ingredients": {
+     "main": [
+      {
+       "name": "연근",
+       "amount": "300g",
+       "metric": "1~1.5개, 0.5cm 두께 둥글썰기",
+       "note": "겨울 제철 연근. 껍질 벗긴 뒤 식초물에 담그기"
+      },
+      {
+       "name": "물",
+       "amount": "200ml",
+       "metric": "종이컵 1컵",
+       "note": "조림장에 넣어 자작하게 조리기"
+      },
+      {
+       "name": "식초",
+       "amount": "1T",
+       "metric": "약 15ml",
+       "note": "끓는 물 데침용(색·아린맛)"
+      },
+      {
+       "name": "통깨",
+       "amount": "1t",
+       "metric": "약 4g",
+       "note": "마무리 고명"
+      }
+     ],
+     "sub": [
+      {
+       "name": "간장",
+       "amount": "2.5T",
+       "metric": "약 38g",
+       "note": "조림 간·색"
+      },
+      {
+       "name": "물엿",
+       "amount": "1.5T",
+       "metric": "약 21g",
+       "note": "윤기·농도"
+      },
+      {
+       "name": "설탕",
+       "amount": "1T",
+       "metric": "약 12g",
+       "note": "단맛"
+      },
+      {
+       "name": "청주 또는 맛술",
+       "amount": "1T",
+       "metric": "약 15ml",
+       "note": "잡내 제거·감칠맛"
+      },
+      {
+       "name": "식용유",
+       "amount": "1T",
+       "metric": "약 14g",
+       "note": "윤기·타지 않게"
+      },
+      {
+       "name": "참기름",
+       "amount": "1t",
+       "metric": "약 5g",
+       "note": "마무리 향"
+      }
+     ],
+     "substitutions": [
+      {
+       "from": "청주 1T",
+       "to": "맛술 1T 또는 물 1T",
+       "note": "청주가 없으면 맛술로 대체, 향은 조금 약해짐"
+      },
+      {
+       "from": "물엿 1.5T",
+       "to": "올리고당 1.5T 또는 조청 1T",
+       "note": "올리고당은 광택이 약간 덜하고 조청은 단맛이 진함"
+      },
+      {
+       "from": "연근 300g",
+       "to": "연근 250g + 우엉 50g",
+       "note": "우엉은 껍질을 벗겨 함께 데친 뒤 같이 조림"
+      },
+      {
+       "from": "설탕 1T",
+       "to": "꿀 0.7T",
+       "note": "단맛은 비슷하지만 응고되는 성질이 달라 물을 조금 줄임"
+      }
+     ]
+    },
+    "sauceTable": {
+     "title": "조림장 비율 (연근 300g·2~3인분 기준)",
+     "ratio": "간장 2.5 : 물엿 1.5 : 설탕 1 : 청주 1 : 식용유 1 (T 기준) + 물 200ml",
+     "measureNote": "1T = 밥숟가락 가득 1스푼(약 15ml), 1t = 작은술(약 5ml). g·ml 환산은 가정용 기준의 참고값입니다.",
+     "columns": [
+      "재료",
+      "밥숟가락 기준",
+      "g·ml 참고",
+      "역할"
+     ],
+     "rows": [
+      {
+       "ingredient": "간장",
+       "tbsp": "2.5T",
+       "metric": "약 38g",
+       "role": "조림 간·색"
+      },
+      {
+       "ingredient": "물엿",
+       "tbsp": "1.5T",
+       "metric": "약 21g",
+       "role": "윤기·농도"
+      },
+      {
+       "ingredient": "설탕",
+       "tbsp": "1T",
+       "metric": "약 12g",
+       "role": "단맛"
+      },
+      {
+       "ingredient": "청주",
+       "tbsp": "1T",
+       "metric": "약 15ml",
+       "role": "잡내·감칠맛"
+      },
+      {
+       "ingredient": "식용유",
+       "tbsp": "1T",
+       "metric": "약 14g",
+       "role": "코팅·윤기"
+      },
+      {
+       "ingredient": "물",
+       "tbsp": "200ml",
+       "metric": "종이컵 1컵",
+       "role": "자작하게 조릴 국물"
+      },
+      {
+       "ingredient": "참기름",
+       "tbsp": "1t",
+       "metric": "약 5g",
+       "role": "마무리 향"
+      },
+      {
+       "ingredient": "통깨",
+       "tbsp": "1t",
+       "metric": "약 4g",
+       "role": "고명"
+      }
+     ],
+     "scalingNote": "4인분(연근 600g)이면 간장 5T·물엿 3T·설탕 2T·청주 2T·식용유 2T·물 400ml로 늘립니다. 간장은 80%만 먼저 넣고 마지막에 보정해도 좋습니다.",
+     "finishNote": "참기름과 통깨는 불을 끈 뒤 넣어야 향이 날아가지 않습니다."
+    },
+    "steps": [
+     {
+      "step": 1,
+      "title": "연근 썰기",
+      "time": "5분",
+      "heat": "-",
+      "water": "-",
+      "text": "연근 300g은 껍질을 벗겨 0.5cm 두께로 둥글게 썬다. 식초를 조금 푼 볼에 담가 갈변을 막는다.",
+      "tip": "쇠칼로 자르면 갈변이 잘 일어나므로 스테인리스 칼이나 플라스틱 도마를 쓰면 좋습니다."
+     },
+     {
+      "step": 2,
+      "title": "식초물에 데치기",
+      "time": "3분",
+      "heat": "강불",
+      "water": "-",
+      "text": "냄비에 물을 넉넉히 붓고 식초 1큰술을 넣어 끓으면 연근을 넣어 3분 데친 뒤 체에 받쳐 물기를 뺀다.",
+      "tip": "데치면 아린맛과 전분이 빠지고 조림장이 잘 배어듭니다. 너무 오래 삶으면 식감이 뭉개집니다."
+     },
+     {
+      "step": 3,
+      "title": "조림장 만들기",
+      "time": "2분",
+      "heat": "중불",
+      "water": "200ml",
+      "text": "냄비에 간장 2.5큰술, 물엿 1.5큰술, 설탕 1큰술, 청주 1큰술, 식용유 1큰술, 물 200ml를 넣고 끓어오르게 한다.",
+      "tip": "조림장이 끓어오른 뒤 연근을 넣어야 간이 고르게 배고, 찬 조림장에 오래 두면 연근이 검게 변할 수 있습니다."
+     },
+     {
+      "step": 4,
+      "title": "뚜껑 열고 조리기",
+      "time": "9분",
+      "heat": "중불",
+      "water": "-",
+      "text": "데친 연근을 넣고 뚜껑을 덮지 않은 채 국물을 숟가락으로 끼얹어가며 8~9분, 자작하게 졸인다.",
+      "tip": "마지막 1분은 약불로 줄여 국물이 연근에 고루 배도록 합니다. 국물이 거의 없을 때 불을 끕니다."
+     },
+     {
+      "step": 5,
+      "title": "참기름·통깨 마무리",
+      "time": "1분",
+      "heat": "불 끄기",
+      "water": "-",
+      "text": "불을 끄고 참기름 1작은술, 통깨 1작은술을 넣어 고루 버무린 뒤 그릇에 담는다.",
+      "tip": "식으면서 국물이 연근에 배어 윤기가 돌고 쫄깃해집니다. 뜨거울 때도 식혀서도 맛있습니다."
+     }
+    ],
+    "tips": [
+     {
+      "title": "연근은 0.5cm 두께로 고르게",
+      "text": "너무 얇으면 조리다 부서지고 너무 두꺼우면 속까지 간이 배지 않습니다. 0.5cm 두께로 고르게 썰면 아삭한 식감과 간이 함께 잡힙니다."
+     },
+     {
+      "title": "식초물 데치기 — 아린맛 제거와 하얀 빛깔",
+      "text": "끓는 물에 식초 1큰술을 넣고 연근을 3분 데치면 아린맛과 전분이 빠지고 빛깔이 희게 유지됩니다. 데친 뒤 물기를 빼야 조림장이 흥건해지지 않습니다."
+     },
+     {
+      "title": "쇠칼·쇠냄비는 피한다",
+      "text": "연근은 철분을 만나면 갈색으로 변하기 쉽습니다. 썰 때는 스테인리스 칼을 쓰고, 껍질을 벗긴 연근은 바로 식초물에 담가 두세요."
+     },
+     {
+      "title": "뚜껑을 열고 국물을 끼얹어가며 조린다",
+      "text": "뚜껑을 닫으면 물기가 많아져 윤기가 덜합니다. 뚜껑을 열고 중불에서 국물을 숟가락으로 끼얹어가며 자작하게 졸여야 반짝이는 연근조림이 됩니다."
+     },
+     {
+      "title": "마무리 참기름·통깨는 불을 끈 뒤",
+      "text": "참기름 1작은술과 통깨 1작은술은 불을 끈 뒤 넣어야 향이 날아가지 않고 윤기가 고루 돕니다."
+     },
+     {
+      "title": "간장은 80% 먼저, 마지막에 보정",
+      "text": "간장 브랜드마다 짜기가 달라 2T를 먼저 넣고 졸이다가 맛을 본 뒤 0.5T를 더하는 방식이 안전합니다."
+     }
+    ],
+    "faq": [
+     {
+      "q": "연근이 검게 변하는데 어떻게 막나요?",
+      "a": "껍질을 벗긴 연근은 바로 식초물에 담가 두고, 쇠칼·쇠냄비 대신 스테인리스 칼과 코팅 팬을 쓰세요. 데칠 때도 식초를 넣고, 조림장이 끓어오른 뒤 연근을 넣으면 빛깔이 희고 윤기 있게 유지됩니다."
+     },
+     {
+      "q": "연근을 미리 삶아 두면 안 되나요?",
+      "a": "데침은 3분 정도만 하세요. 조림장에서 8~9분 더 졸이기 때문에 미리 오래 삶으면 식감이 뭉개집니다. 데친 연근은 물기를 빼고 바로 조리하는 것이 좋습니다."
+     },
+     {
+      "q": "물엿 대신 설탕만 넣어도 되나요?",
+      "a": "가능하지만 광택과 점도가 약해집니다. 물엿 1.5큰술 대신 올리고당 1.5큰술이나 조청 1큰술로 대체하면 비슷한 윤기를 낼 수 있습니다. 설탕만 쓸 때는 물을 20ml 줄여 보세요."
+     },
+     {
+      "q": "남은 연근조림은 어떻게 보관하나요?",
+      "a": "식혀 밀폐 용기에 담아 냉장 보관하면 3~4일 안에 드실 수 있습니다. 식으면 국물이 굳어 윤기가 더해지고, 데울 때는 전자레인지 30초~1분 또는 팬에 물 2큰술을 넣어 살짝 데우면 부드러워집니다."
+     }
+    ],
+    "image": "/assets/img/articles/dpick-recipe-16-1.webp",
+    "images": [
+     {
+      "slot": 1,
+      "role": "hero",
+      "stage": "완성 컷 (Hero)",
+      "file": "dpick-recipe-16-1.webp",
+      "suggestedCdnFile": "dpick-recipe-16-1.webp",
+      "prompt": "Photorealistic Korean home-cooking food photography, soft natural window daylight, DSLR 50mm, shallow depth of field, 16:9 framing: a white ceramic bowl filled with glossy Korean braised lotus root slices (yeongeun-jorim) — round thin lotus root slices with characteristic holes glazed in sweet soy sauce, shiny and lightly caramelized, sprinkled with toasted sesame seeds, a small dish of steamed rice and chopsticks resting beside, set on a warm wooden dining table with soft blurred background, homely realistic texture, no text, no letters, no numbers, no watermark, no logo, no brand mark, no people, no hands, no fingers",
+      "negativePrompt": "text, letters, numbers, watermark, logo, brand mark, barcode, people, hands, fingers, cartoon, illustration, plastic looking food",
+      "alt": "흰 사기 그릇에 담긴 윤기 나는 연근조림 — 간장 조림장이 배어 반짝이는 연근 썰기와 통깨, 밥그릇과 젓가락 (AI 연출 이미지)",
+      "caption": "간장 조림장으로 윤기 나게 조린 연근조림과 통깨를 담은 완성 그릇 (AI 생성 연출 이미지)",
+      "format": "webp",
+      "aspectRatio": "16:9",
+      "width": 1344,
+      "height": 756,
+      "bytes": 121246,
+      "sha256": "c35e1784c188bab1f4073be46b315316d04b33cd68018bd784689ba534bb9a64",
+      "src": "/assets/img/articles/dpick-recipe-16-1.webp"
+     },
+     {
+      "slot": 2,
+      "role": "body",
+      "stage": "재료·손질 컷",
+      "file": "dpick-recipe-16-2.webp",
+      "suggestedCdnFile": "dpick-recipe-16-2.webp",
+      "prompt": "Photorealistic Korean home-cooking food photography, soft natural window daylight, DSLR 50mm, shallow depth of field, 16:9 framing: raw ingredients for Korean braised lotus root on a warm wooden kitchen counter — whole fresh lotus root roots with pale tan skin, a bowl of water with thin round sliced lotus root soaking (with a few drops of vinegar), small glass bowls of soy sauce, syrup, sugar, sesame oil, a small dish of toasted sesame seeds, a kitchen knife on a wooden cutting board, clean home kitchen background, realistic texture, no text, no letters, no numbers, no watermark, no logo, no brand mark, no people, no hands, no fingers",
+      "negativePrompt": "text, letters, numbers, watermark, logo, brand mark, barcode, people, hands, fingers, cartoon, illustration, plastic looking food",
+      "alt": "나무 조리대에 차린 연근조림 재료 — 연근 원물, 물에 담근 연근 썰기, 간장·물엿·설탕·참기름·통깨 (AI 연출 이미지)",
+      "caption": "연근 원물과 물에 담근 썰기, 간장·물엿·설탕·참기름·통깨를 차린 연근조림 재료 손질 컷 (AI 생성 연출 이미지)",
+      "format": "webp",
+      "aspectRatio": "16:9",
+      "width": 1344,
+      "height": 756,
+      "bytes": 114860,
+      "sha256": "14981753f8684c36757a845e74ea750936a16f9e40e46a257658ab409fa05781",
+      "src": "/assets/img/articles/dpick-recipe-16-2.webp"
+     },
+     {
+      "slot": 3,
+      "role": "body",
+      "stage": "조리 중 컷",
+      "file": "dpick-recipe-16-3.webp",
+      "suggestedCdnFile": "dpick-recipe-16-3.webp",
+      "prompt": "Photorealistic Korean home-cooking food photography, soft natural window daylight, DSLR 50mm, shallow depth of field, 16:9 framing: a non-stick pan on a gas stove with thin round lotus root slices simmering in a glossy dark soy glaze — bubbling caramel-brown sauce coating the slices, sesame seeds sprinkled, wooden chopsticks beside, warm home kitchen, realistic cooking motion, steam gently rising, no text, no letters, no numbers, no watermark, no logo, no brand mark, no people, no hands, no fingers",
+      "negativePrompt": "text, letters, numbers, watermark, logo, brand mark, barcode, people, hands, fingers, cartoon, illustration, plastic looking food",
+      "alt": "가스레인지 위 팬에 연근 썰기를 간장 조림장에 졸이는 연근조림 조리 장면 (AI 연출 이미지)",
+      "caption": "간장 조림장이 자작하게 졸아드는 팬에 연근 썰기를 끼얹어가며 조리는 연근조림 조리 중 컷 (AI 생성 연출 이미지)",
+      "format": "webp",
+      "aspectRatio": "16:9",
+      "width": 1344,
+      "height": 756,
+      "bytes": 113524,
+      "sha256": "0b0488685a853996f0958451a03def1430a38b596e663ff170bc37a42aacff47",
+      "src": "/assets/img/articles/dpick-recipe-16-3.webp"
+     }
+    ],
+    "imageNotice": "본 이미지는 이해를 돕기 위한 AI 생성 연출 이미지입니다.",
+    "cautions": [
+     "계량 기준: 밥숟가락 1T = 약 15ml, 1t = 약 5ml…g·ml 환산과 열량은 참고값",
+     "연근 300g·물 200ml·2~3인분 기준…굵기와 불 세기에 따라 물 양과 시간 조절",
+     "연근은 껍질과 마디 사이 흙을 씻어 충분히 익혀 먹고, 알레르기(대두·밀·참깨) 표시 확인"
+    ],
+    "checkedAtKst": "2026-12-31 06:15 KST",
+    "sources": [
+     {
+      "organization": "농촌진흥청 농사로",
+      "title": "연근조림 — 전통 음식 정보(재료·조리법)",
+      "url": "https://www.nongsaro.go.kr/portal/ps/psr/psrc/fdNmDtl.ps?cntntsNo=92366&menuId=PS03933",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 06:15 KST",
+      "usedFor": "연근 120g·식초 1작은술·참기름·통깨·조림장(간장 1큰술·물엿 3/4큰술·설탕 1작은술·식용유 2/3큰술·물 약간) 비율과 0.5cm 썰어 식초물 데치기→조리기→참기름·통깨 순서"
+     },
+     {
+      "organization": "농촌진흥청 농사로",
+      "title": "연근조림 — 지역별 조리법(전남)",
+      "url": "https://www.nongsaro.go.kr/portal/ps/psr/psrc/areaCkRyDtl.ps?cntntsNo=90851&menuId=PS03934",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 06:15 KST",
+      "usedFor": "연근 200g·간장 2큰술·설탕 1큰술·청주 1큰술·통깨 배합과 뚜껑을 닫지 않고 물기 있게 조리는 방법"
+     },
+     {
+      "organization": "농촌진흥청 농사로",
+      "title": "이달의 식재료 — 연근(영양·구입·보관·손질)",
+      "url": "https://www.nongsaro.go.kr/portal/ps/psr/psrb/monthFdmtDtl.ps?cntntsNo=207254",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 06:15 KST",
+      "usedFor": "겨울이 제철인 연근, 껍질 벗긴 뒤 식초물 보관·삶을 때 식초로 빛깔을 희게 유지, 쇠칼·쇠냄비 갈변 주의, 조림류 이용 안내"
+     },
+     {
+      "organization": "식품안전나라(식품의약품안전처)",
+      "title": "나트륨 정보",
+      "url": "https://www.foodsafetykorea.go.kr/portal/board/boardDetail.do?bbs_no=NAINFO&menu_grp=MENU_NEW03&menu_no=2912",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 06:15 KST",
+      "usedFor": "간장 조림 등 국물 양념의 나트륨을 조절하는 안내"
+     }
+    ],
+    "body": [
+     {
+      "h": "연근조림, 데치고 열어서 조리면 아삭하고 반짝인다",
+      "p": "연근조림은 연근을 간장·물엿 조림장에 자작하게 졸이는 겨울 밑반찬이다.\n맛과 빛깔은 식초물에 데쳐 아린맛을 빼는 것, 뚜껑을 열고 국물을 끼얹어가며 졸이는 것에서 갈린다."
+     },
+     {
+      "h": "재료와 계량 — 2~3인분(연근 300g) 기준",
+      "p": "주재료는 연근 300g(1~1.5개), 물 200ml, 식초 1큰술, 통깨 1작은술이다.\n연근은 껍질을 벗겨 0.5cm 두께로 둥글게 썰고, 식초를 조금 푼 볼에 담가 갈변을 막는다.\n조림장은 간장 2.5큰술, 물엿 1.5큰술, 설탕 1큰술, 청주 1큰술, 식용유 1큰술에 물 200ml를 섞어 만든다.\n참기름 1작은술은 불을 끈 뒤 마무리용으로 남겨 둔다.\n계량은 밥숟가락 가득 1스푼을 1큰술(약 15ml), 1작은술(약 5ml)로 잡았다.\n연근 1~1.5개가 대략 300g이므로 크기가 작으면 2개를 써도 된다.\n청주가 없으면 맛술이나 물을 같은 양 넣어도 된다."
+     },
+     {
+      "h": "조림장 비율 — 간장 2.5 : 물엿 1.5 : 설탕 1",
+      "p": "간장 2.5큰술로 간과 색을 잡고, 물엿 1.5큰술과 설탕 1큰술로 단맛과 윤기를 더한다.\n청주 1큰술은 잡내를 잡고, 식용유 1큰술은 연근 표면을 코팅해 타지 않게 한다.\n간장은 브랜드마다 짜기가 달라 80%만 먼저 넣고 졸이다가 마지막에 보정해도 좋다.\n4인분(연근 600g)이면 간장 5큰술·물엿 3큰술·설탕 2큰술·청주 2큰술·식용유 2큰술·물 400ml로 늘린다.\n4인분으로 늘릴 때는 간장·물엿보다 물 비율을 먼저 확인해 냄비가 타지 않게 해야 한다.\n설탕은 졸일수록 진해지므로 마지막 2~3분에 간을 보고 줄여도 된다.\n간장을 넣고 졸이면 짠맛이 진해지므로, 간 보정은 불을 끄기 직전에 한 번만 한다."
+     },
+     {
+      "h": "단계별 만드는 법 — 20분",
+      "p": "① 연근 300g은 껍질을 벗겨 0.5cm 두께로 썰어 식초물에 담근다.\n② 끓는 식초물(식초 1큰술)에 3분 데쳐 체에 받쳐 물기를 뺀다.\n③ 간장·물엿·설탕·청주·식용유 1큰술과 물 200ml를 넣어 조림장을 끓인다.\n④ 데친 연근을 넣고 뚜껑을 열어 국물을 끼얹어가며 8~9분 자작하게 졸인다.\n⑤ 불을 끄고 참기름 1작은술, 통깨 1작은술을 넣어 버무려 그릇에 담는다.\n조림장은 연근을 넣기 전에 한 번 끓여 거품을 걷어 주면 맛이 깔끔해진다.\n국물이 절반 아래로 줄면 불을 꺼야 타지 않고 윤기 있게 마무리된다."
+     },
+     {
+      "h": "연근 고르기와 보관 — 흙 묻은 통연근이 좋다",
+      "p": "연근은 겨울이 제철이다. 살 때는 껍질에 흙이 남아 있고 단단하며, 잘랐을 때 속이 깨끗하고 구멍이 또렷한 것을 고른다.\n이미 잘린 연근은 단면이 검게 변하지 않았는지 본다.\n통연근은 신문지나 키친타월로 감싸 냉장 보관하고, 껍질을 벗긴 뒤에는 바로 식초물에 담가 두면 갈변이 덜하다.\n삶을 때도 식초를 조금 넣으면 빛깔이 희게 유지된다.\n썰 때 두께가 들쭉날쭉하면 얇은 부분이 먼저 익어 물러지므로 0.5cm로 맞춰 썬다.\n자른 면이 공기에 오래 닿으면 갈변하므로 담글 물을 바로 준비해 둔다.\n굵은 연근은 반으로 잘라 조리하면 속까지 간이 빨리 든다.\n껍질을 벗긴 연근은 스테인리스 칼로 썰고, 썬 뒤에는 바로 식초물에 넣는다.\n연근 구멍 사이 흙은 썬 뒤 흐르는 물에 한 번 더 헹궈 낸다."
+     },
+     {
+      "h": "실패 방지 체크리스트 3줄",
+      "p": "연근이 검게 변하거나 물러지거나 밍밍해지는 이유는 대부분 이 세 가지다.\n첫째, 쇠칼·쇠냄비 대신 스테인리스 칼과 코팅 팬을 쓰고 껍질 벗긴 연근은 식초물에 담근다.\n둘째, 끓는 식초물에 3분 데쳐 아린맛을 뺀다.\n셋째, 뚜껑을 열고 국물을 끼얹어가며 윤기 나게 졸인다.\n젓는 도구는 나무나 실리콘 주걱을 쓰면 코팅 팬이 덜 긁힌다.\n불을 끈 뒤 참기름을 넣으면 향이 날아가지 않는다."
+     },
+     {
+      "h": "남은 연근조림 활용 — 도시락·비빔밥·덮밥",
+      "p": "연근조림은 식으면 조림장이 배어 윤기가 더해지므로 다음 날 도시락 반찬으로도 좋다.\n잘게 썬 연근조림을 밥에 올리고 참기름·통깨를 조금 더하면 비빔밥 재료로, 조림장과 함께 밥에 얹으면 덮밥 토핑으로 쓸 수 있다.\n도시락에 담을 때는 국물을 너무 많이 넣지 말고, 밥과 따로 칸을 나눠 담아야 밥이 질어지지 않는다.\n냉장 보관한 연근조림은 먹기 직전에 필요한 만큼만 꺼내고, 데운 것을 다시 냉장하지 않는 게 좋다.\n남은 조림장 국물은 밥에 비비거나, 졸여 다른 나물에 넣어도 좋다.\n도시락 반찬으로 쓸 때는 통깨를 먹기 직전에 한 번 더 뿌리면 향이 살아난다."
+     },
+     {
+      "h": "자주 묻는 질문 4가지 — 갈변·데침·물엿 대체·보관",
+      "p": "연근이 검게 변할 때의 해결법, 미리 삶아 두어도 되는지, 물엿 대신 설탕만 넣어도 되는지,\n남은 연근조림의 보관과 데우기는 아래 FAQ에 정리했다.\n같은 조림장이라도 냄비 크기와 불 세기에 따라 수분이 날아가는 속도가 달라, 물 양을 조금씩 조절한다.\n핵심만 말하면 연근은 식초물에 담그고 3분만 데치며, 뚜껑을 열고 국물을 끼얹어 졸이고, 남은 것은 냉장 3~4일 안에 먹는다.\n물엿을 올리고당이나 조청으로 바꿔도 되고, 간장이 짜면 간장을 조금 줄이고 물을 한두 숟가락 늘려 맞춘다."
+     }
+    ],
+    "disclosure": "이 레시피는 디픽넷이 농촌진흥청 농사로 등 1차 공식 자료를 참고해 자체 조리 기준으로 정리한 요리 안내이며, 연근의 굵기·두께·불 세기에 따라 결과가 달라질 수 있습니다. 남은 음식은 보관 기간과 가열 기준을 지켜 주세요. 본문 이미지는 이해를 돕기 위한 AI 생성 연출 이미지입니다. 이 글에는 제휴 링크가 포함되지 않습니다.",
+    "readMinutes": 6,
+    "publishedAt": "2026-12-30T04:05:00Z",
+    "keywords": [
+     "연근조림 황금레시피",
+     "연근조림 만드는 법",
+     "연근조림 레시피",
+     "연근조림 간장 비율",
+     "연근 데치는 법",
+     "겨울 제철 연근",
+     "연근조림 갈변 방지",
+     "연근조림 칼로리",
+     "연근조림 남은 것 보관",
+     "반찬 레시피"
+    ],
+    "compareTables": [
+     {
+      "title": "연근조림 조림장 비율 한눈에 보기(2~3인분·연근 300g 기준)",
+      "columns": [
+       "재료",
+       "밥숟가락 기준",
+       "하는 일",
+       "4인분(연근 600g) 기준"
+      ],
+      "rows": [
+       [
+        "간장",
+        "2.5T",
+        "간·색",
+        "5T"
+       ],
+       [
+        "물엿",
+        "1.5T",
+        "윤기·농도",
+        "3T"
+       ],
+       [
+        "설탕",
+        "1T",
+        "단맛",
+        "2T"
+       ],
+       [
+        "청주",
+        "1T",
+        "잡내 제거",
+        "2T"
+       ],
+       [
+        "식용유",
+        "1T",
+        "코팅·윤기",
+        "2T"
+       ],
+       [
+        "물",
+        "200ml",
+        "자작하게 조릴 국물",
+        "400ml"
+       ],
+       [
+        "참기름·통깨",
+        "각 1t",
+        "마무리 향·고명",
+        "각 2t"
+       ]
+      ],
+      "note": "농촌진흥청 농사로 연근조림 조리법(연근 120g·200g 기준)을 300g 기준으로 환산한 자체 배합"
+     },
+     {
+      "title": "연근조림 실패 원인과 해결법",
+      "columns": [
+       "증상",
+       "원인",
+       "해결법"
+      ],
+      "rows": [
+       [
+        "연근이 검게 변함",
+        "쇠칼·쇠냄비와의 반응, 공기 노출",
+        "스테인리스 칼·코팅 팬 사용, 껍질 벗긴 뒤 바로 식초물에 담그기"
+       ],
+       [
+        "식감이 물러짐",
+        "데침이 길거나 미리 오래 삶음",
+        "끓는 식초물에 3분만 데치고 바로 조림"
+       ],
+       [
+        "간이 밍밍함",
+        "간장 짜기 차이, 물 양 과다",
+        "간장 80%만 먼저 넣고 마지막에 보정"
+       ],
+       [
+        "빛깔이 탁하고 윤기 없음",
+        "뚜껑을 닫고 졸임",
+        "뚜껑을 열고 국물을 끼얹어가며 8~9분 졸이기"
+       ],
+       [
+        "남은 반찬이 쉬어감",
+        "국물이 많거나 상온 보관",
+        "밀폐해 냉장 보관, 3~4일 안에 섭취"
+       ]
+      ],
+      "note": "농촌진흥청 농사로 「연근조림」·「이달의 식재료 연근」 안내 기준"
+     }
+    ],
+    "compareTable": {
+     "title": "연근조림 조림장 비율 한눈에 보기(2~3인분·연근 300g 기준)",
+     "columns": [
+      "재료",
+      "밥숟가락 기준",
+      "하는 일",
+      "4인분(연근 600g) 기준"
+     ],
+     "rows": [
+      [
+       "간장",
+       "2.5T",
+       "간·색",
+       "5T"
+      ],
+      [
+       "물엿",
+       "1.5T",
+       "윤기·농도",
+       "3T"
+      ],
+      [
+       "설탕",
+       "1T",
+       "단맛",
+       "2T"
+      ],
+      [
+       "청주",
+       "1T",
+       "잡내 제거",
+       "2T"
+      ],
+      [
+       "식용유",
+       "1T",
+       "코팅·윤기",
+       "2T"
+      ],
+      [
+       "물",
+       "200ml",
+       "자작하게 조릴 국물",
+       "400ml"
+      ],
+      [
+       "참기름·통깨",
+       "각 1t",
+       "마무리 향·고명",
+       "각 2t"
+      ]
+     ],
+     "note": "농촌진흥청 농사로 연근조림 조리법(연근 120g·200g 기준)을 300g 기준으로 환산한 자체 배합"
+    }
+   }
+  },
+  {
+   "id": "dpick-original-20261220-year-end-checklist",
+   "url": "https://dpick.net/articles/dpick-original-20261220-year-end-checklist",
+   "kind": "tip",
+   "category": "경제·재테크",
+   "title": "연말~내년 초 놓치기 쉬운 생활비·세금 체크리스트 4가지",
+   "apply": "replace article object by id (afterArticle)",
+   "changedFields": [
+    "author",
+    "body",
+    "byline",
+    "categoryLabel",
+    "cautions",
+    "checkedAt",
+    "checkedAtKst",
+    "compareTable",
+    "compareTables",
+    "disclosure",
+    "faq",
+    "imageNotice",
+    "points",
+    "readMinutes",
+    "sources",
+    "subtitle",
+    "summary"
+   ],
+   "before": {
+    "bodyCharsNoSpace": 953,
+    "bodyCharsWithSpace": 1252,
+    "paragraphBlocks": 6,
+    "headings": 6,
+    "faq": 0,
+    "compareTables": 0,
+    "checklistCautions": 0,
+    "sources": 0,
+    "readMinutes": 4,
+    "checkedAtKst": null
+   },
+   "after": {
+    "bodyCharsNoSpace": 1820,
+    "bodyCharsWithSpace": 2358,
+    "paragraphBlocks": 9,
+    "headings": 8,
+    "faq": 4,
+    "compareTables": 2,
+    "checklistCautions": 3,
+    "sources": 6,
+    "readMinutes": 6,
+    "checkedAtKst": "2026-12-31 06:15 KST"
+   },
+   "charDeltaNoSpace": 867,
+   "afterArticle": {
+    "id": "dpick-original-20261220-year-end-checklist",
+    "kind": "tip",
+    "badge": "생활꿀팁",
+    "image": "/assets/img/articles/dpick-original-20261220-year-end-checklist.webp",
+    "title": "연말~내년 초 놓치기 쉬운 생활비·세금 체크리스트 4가지",
+    "summary": "12월 31일은 연금저축·IRP 납입과 카드 사용분이 올해 연말정산으로 묶이는 마지막 날이다. 연금계좌 세액공제, 카드 사용분, ISA 만기 연금전환, 내년 1월 자동차세 연납과 연말정산 간소화 자료까지 순서대로 정리했다.",
+    "points": [
+     "연금저축 600만 원·IRP 합산 900만 원, 12월 31일 입금분까지 2026년 귀속 세액공제",
+     "카드 소득공제는 총급여 25% 문턱…올해 사용분까지 대중교통 40% 우대 유지",
+     "ISA 만기 후 60일 안에 연금계좌로 옮기면 전환금액 10%·최대 300만 원 추가 공제",
+     "2027년 1월 자동차세 연납은 1월 16일 시작, 연말정산 간소화 자료는 1월 중순 개통"
+    ],
+    "relatedCalculator": [
+     "card",
+     "isa",
+     "salary",
+     "loan"
+    ],
+    "readMinutes": 6,
+    "publishedAt": "2026-12-19T23:45:00Z",
+    "body": [
+     {
+      "p": "오늘 31일은 연금저축·IRP 납입과 카드 사용분이 올해 연말정산으로 묶이는 마지막 날이다.\n해가 바뀌면 되돌릴 수 없는 네 가지를 순서대로 정리했다."
+     },
+     {
+      "h": "1. 오늘 안에 끝내는 연금저축·IRP",
+      "p": "연금저축계좌에 넣은 돈은 연 600만 원, IRP(개인형 퇴직연금)를 합치면 연 900만 원까지 세액공제 대상이다.\n12월 31일 계좌에 입금된 금액까지 2026년 귀속으로 인정되고, 1월 입금분은 2027년 한도가 된다.\n공제율은 총급여 5,500만 원 이하면 15%, 넘으면 12%이고 지방소득세를 더하면 16.5%와 13.2%다.\n900만 원을 채우면 최대 148만 5,000원을 돌려받는다. 금융사마다 입금 마감 시각이 다르니 지금 확인해야 한다.\n연금저축 600만 원을 넘는 금액은 IRP에 넣어야 한도가 찬다. 공제 대상은 실제로 연금계좌에 들어온 납입액이다."
+     },
+     {
+      "h": "2. 카드 사용분은 오늘 결제까지",
+      "p": "카드 소득공제는 1월 1일부터 12월 31일까지 쓴 금액을 기준으로 한다.\n신용카드 15%, 체크카드·현금영수증 30%가 기본공제율이고,\n전통시장·대중교통은 40%, 도서·공연 등은 30%의 추가공제가 붙는다.\n다만 총급여의 25%를 넘는 사용분부터 공제가 시작된다.\n올해 사용분까지는 대중교통 40% 우대가 유지되고, 2027년 사용분부터는 교통비도 결제 수단별 기본공제율만 받는다.\n기본공제 한도는 300만 원(총급여 7,000만 원 초과 250만 원)이고 자녀가 있으면 1명 350만 원, 2명 이상 400만 원까지 늘어난다.\n카드 소득공제의 적용기한은 2028년 12월 31일 사용분까지다."
+     },
+     {
+      "h": "3. ISA 만기 자금은 60일 안에 연금계좌로",
+      "p": "ISA는 의무가입기간 3년을 채운 만기 계좌에서 순이익 200만 원(서민형·농어민형 400만 원)까지 비과세, 초과분은 9.9% 분리과세된다.\n만기일부터 60일 안에 잔액을 연금저축·IRP로 옮기면 옮긴 금액의 10%, 최대 300만 원을 세액공제 한도에 추가로 받는다.\n옮긴 해에만 적용되고 금융사에 연금전환 신청을 따로 해야 하므로, 만기 예정일이 가까우면 미리 앱에서 확인해 두자.\nISA 납입 한도는 연 2,000만 원, 총 1억 원이고 1인 1계좌다."
+     },
+     {
+      "h": "4. 내년 1월, 자동차세 연납과 연말정산",
+      "p": "2027년 자동차세 연납은 1월 16일부터 시작한다. 1월 31일이 일요일이라 다음 영업일인 2월 1일까지 납부할 수 있다.\n1월에 내면 2월부터 12월까지 334일분에 공제율 5%가 적용돼 연세액의 약 4.58%가 줄고, 지방교육세도 함께 깎인다.\n서울 외 지역은 위택스, 서울 등록 차량은 서울시 이택스나 STAX에서 신청한다.\n연납분은 정기분 자동이체로 빠지지 않으니 직접 결제까지 마쳐야 한다.\n연납 후 차를 팔거나 말소하면 소유 기간만큼 일할 계산해 환급받을 수 있다.\n연세액이 10만 원이 안 되는 경차 등은 1월과 3월에만 연납할 수 있다."
+     },
+     {
+      "h": "1월 중순부터는 연말정산 간소화 자료",
+      "p": "국세청은 1월 중순 연말정산 간소화 서비스를 열어 병원·학교·카드사·금융회사가 제출한 공제 자료를 한 번에 보여 준다.\n회사가 일괄제공 서비스를 쓰면 근로자는 홈택스에서 자료 제공에 동의해야 간소화 자료가 회사로 넘어간다.\n월세 이체 내역, 초등 저학년 예체능 학원비, 안경 구입비처럼 자동으로 잡히지 않는 영수증은 따로 챙겨야 한다.\n부양가족 소득 기준을 넘겼는지도 함께 확인해야 가산세를 피할 수 있다.\n간소화 자료에는 카드·의료비·보험료·연금납입내역처럼 회사에 낼 공제 증빙이 모여 있다.\n간소화 자료는 개통 뒤 홈택스에서 한 번에 조회할 수 있으니 빠진 항목이 없는지 확인하자."
+     },
+     {
+      "h": "오늘 5분 체크리스트",
+      "p": "첫째, 연금저축·IRP에 올해 들어간 금액을 합쳐 남은 한도를 계산하고 오늘 입금을 마친다.\n둘째, 카드 사용액이 총급여의 25%를 넘었는지, 대중교통·전통시장 지출이 빠짐없이 잡혔는지 본다.\n셋째, ISA 만기일이 60일 안에 있는지 확인한다.\n넷째, 1월 16일 자동차세 연납 신청일과 연말정산 일괄제공 동의 일정을 휴대폰 달력에 표시해 둔다."
+     },
+     {
+      "h": "헷갈리기 쉬운 세 가지",
+      "p": "'연금저축만 900만 원 넣으면 다 공제된다'는 틀렸다. 연금저축은 600만 원까지만 인정되고 나머지는 IRP에 넣어야 한다.\n'카드값은 내년에 내면 내년 사용분'도 아니다. 기준은 결제한 날짜여서 12월에 쓴 카드값을 1월에 내도 올해 사용분이다.\n'자동차세 연납은 자동이체로 알아서 나간다'도 아니다. 연납 신청 후에는 직접 결제해야 공제가 적용된다."
+     },
+     {
+      "h": "마지막으로 확인할 것",
+      "p": "세율과 한도는 개인의 소득과 가입 상품, 연도별 법령에 따라 달라질 수 있다.\n실제 신고·납부 전에는 국세청 홈택스, 가입 금융기관, 관할 지자체 안내를 한 번 더 확인하는 게 안전하다.\n급하게 결정할 필요는 없다. 오늘은 마감이 있는 연금계좌와 카드 사용분만 챙기고, 나머지는 1월 일정에 맞춰 움직여도 늦지 않는다."
+     }
+    ],
+    "imageAlt": [
+     "원목 책상 위의 빈 탁상달력과 남색 다이어리, 만년필, 카드 두 장"
+    ],
+    "disclosure": "이 글은 2026-12-31 기준으로 국세청 연말정산 종합 안내·세법상담 Q&A, 국가법령정보센터 소득세법·조세특례제한법, 금융위원회 ISA 자료, 영동군 2027년 자동차세 연납 안내를 확인해 정리한 생활 안내입니다. 세율·한도·일정은 개인 소득과 연도별 법령, 지자체 안내에 따라 달라질 수 있습니다. 본문 이미지는 이해를 돕기 위한 AI 생성 연출 이미지입니다. 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+    "origCat": "economy",
+    "origCatLabel": "경제·재테크",
+    "compareTables": [
+     {
+      "title": "오늘 12월 31일 마감 항목 정리",
+      "columns": [
+       "항목",
+       "올해 인정 조건",
+       "혜택",
+       "확인할 점"
+      ],
+      "rows": [
+       [
+        "연금저축·IRP",
+        "12월 31일 계좌 입금분",
+        "납입액의 15%·12%(지방세 포함 16.5%·13.2%)",
+        "연금저축 600만·합산 900만 원 한도"
+       ],
+       [
+        "카드 사용분",
+        "12월 31일 결제·사용분",
+        "신용 15%·체크 30%·전통시장·대중교통 40%",
+        "총급여 25% 문턱, 기본한도 300만·250만 원"
+       ],
+       [
+        "도서·공연·체육시설",
+        "12월 31일 결제분",
+        "추가공제 30%",
+        "총급여 7,000만 원 이하, 지정 사업자"
+       ],
+       [
+        "ISA 만기 전환",
+        "만기일부터 60일 이내",
+        "전환금액 10%·최대 300만 원 추가 공제",
+        "옮긴 해에만 적용, 금융사 별도 신청"
+       ]
+      ],
+      "note": "국세청 연말정산 종합 안내·조세특례제한법 제126조의2·소득세법 제59조의3 기준"
+     },
+     {
+      "title": "2027년 1월에 이어서 챙길 일정",
+      "columns": [
+       "일정",
+       "날짜",
+       "내용",
+       "신청처"
+      ],
+      "rows": [
+       [
+        "자동차세 연납",
+        "1월 16일~2월 1일",
+        "1월 납부 시 연세액의 약 4.58% 공제",
+        "위택스(서울은 이택스·STAX)"
+       ],
+       [
+        "연말정산 일괄제공 동의",
+        "회사 안내 기간",
+        "회사에 간소화 자료를 넘기는 데 필요",
+        "홈택스·모바일 홈택스"
+       ],
+       [
+        "연말정산 간소화 자료",
+        "1월 중순 개통",
+        "병원·학교·카드·금융 공제 자료 조회",
+        "홈택스"
+       ],
+       [
+        "자동차세 연납 납부",
+        "기한 내 직접 결제",
+        "정기분 자동이체로는 빠지지 않음",
+        "위택스·이택스·은행"
+       ]
+      ],
+      "note": "국세청 연말정산 안내, 영동군 2027년 자동차세 연납 안내 기준(2026년 12월 31일 확인)"
+     }
+    ],
+    "compareTable": {
+     "title": "오늘 12월 31일 마감 항목 정리",
+     "columns": [
+      "항목",
+      "올해 인정 조건",
+      "혜택",
+      "확인할 점"
+     ],
+     "rows": [
+      [
+       "연금저축·IRP",
+       "12월 31일 계좌 입금분",
+       "납입액의 15%·12%(지방세 포함 16.5%·13.2%)",
+       "연금저축 600만·합산 900만 원 한도"
+      ],
+      [
+       "카드 사용분",
+       "12월 31일 결제·사용분",
+       "신용 15%·체크 30%·전통시장·대중교통 40%",
+       "총급여 25% 문턱, 기본한도 300만·250만 원"
+      ],
+      [
+       "도서·공연·체육시설",
+       "12월 31일 결제분",
+       "추가공제 30%",
+       "총급여 7,000만 원 이하, 지정 사업자"
+      ],
+      [
+       "ISA 만기 전환",
+       "만기일부터 60일 이내",
+       "전환금액 10%·최대 300만 원 추가 공제",
+       "옮긴 해에만 적용, 금융사 별도 신청"
+      ]
+     ],
+     "note": "국세청 연말정산 종합 안내·조세특례제한법 제126조의2·소득세법 제59조의3 기준"
+    },
+    "cautions": [
+     "연금저축 600만·IRP 합산 900만 원, 12월 31일 입금분까지…금융사별 마감 시각 확인",
+     "내년 1월 자동차세 연납은 1월 16일~2월 1일, 정기분 자동이체로는 빠지지 않음",
+     "ISA 만기 전환은 60일 이내·옮긴 해에만…금융사에 연금전환 신청 별도"
+    ],
+    "faq": [
+     {
+      "q": "오늘 꼭 해야 하는 것은 무엇인가요?",
+      "a": "연금저축·IRP 남은 한도 입금과 카드 사용분 확인입니다. 둘 다 12월 31일까지의 납입·사용분이 올해 연말정산에 반영됩니다."
+     },
+     {
+      "q": "연금저축과 IRP 한도는 각각인가요?",
+      "a": "아닙니다. 연금저축은 연 600만 원, IRP를 합쳐 연 900만 원이 한도입니다. 연금저축 600만 원을 넘는 금액은 IRP에 넣어야 인정됩니다."
+     },
+     {
+      "q": "ISA 만기 자금은 언제까지 옮겨야 하나요?",
+      "a": "만기일부터 60일 이내에 연금저축·IRP로 옮기고 금융사에 연금전환 신청을 따로 해야 전환금액의 10%, 최대 300만 원을 추가 공제받습니다."
+     },
+     {
+      "q": "자동차세 연납은 자동이체되나요?",
+      "a": "아니요. 정기분 자동이체와 상관없이 연납분은 직접 결제해야 공제가 적용되며, 2027년 1월 연납은 1월 16일부터 2월 1일까지입니다."
+     }
+    ],
+    "sources": [
+     {
+      "organization": "국세청",
+      "title": "「연말정산 종합 안내 — 연금계좌 세액공제」",
+      "url": "https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=7875&mi=2304",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 06:15 KST",
+      "usedFor": "연금저축 600만·합산 900만 원, 15%·12% 공제율, ISA 전환 10%·300만 원 한도"
+     },
+     {
+      "organization": "국세청 세법상담센터",
+      "title": "「자주묻는 Q&A 34. 연금계좌세액공제」",
+      "url": "https://call.nts.go.kr/call/qna/selectQnaInfo.do?ctgId=CTG11905&mi=1318",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 06:15 KST",
+      "usedFor": "연금저축·IRP 한도, 공제율, 중도해지 기타소득세 16.5%"
+     },
+     {
+      "organization": "국가법령정보센터",
+      "title": "소득세법 제59조의3(연금계좌세액공제)",
+      "url": "https://law.go.kr/LSW/lsLinkProc.do?efYd=20260101&joNo=005903&lsNm=%EC%86%8C%EB%93%9D%EC%84%B8%EB%B2%95&mode=11",
+      "publishedDate": "2025-12-23",
+      "checkedAtKst": "2026-12-31 06:15 KST",
+      "usedFor": "연금계좌 세액공제 한도·공제율·ISA 전환 추가 한도"
+     },
+     {
+      "organization": "국가법령정보센터",
+      "title": "조세특례제한법 제126조의2(신용카드 등 사용금액에 대한 소득공제)",
+      "url": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1032251107",
+      "publishedDate": "2026-09-18",
+      "checkedAtKst": "2026-12-31 06:15 KST",
+      "usedFor": "최저사용금액 총급여 25%, 공제율 15%·30%·40%, 기본한도 300만·250만 원·자녀 가산"
+     },
+     {
+      "organization": "금융위원회",
+      "title": "「개인종합자산관리계좌(ISA) 세제개편 및 기대효과」",
+      "url": "https://www.fsc.go.kr/comm/getFile?fileNo=2&fileTy=ATTACH&srvcId=BBSTY1&upperNo=76304",
+      "publishedDate": "2021-07-26",
+      "checkedAtKst": "2026-12-31 06:15 KST",
+      "usedFor": "ISA 의무가입기간 3년, 비과세 200만·서민형 400만 원, 초과분 9.9% 분리과세"
+     },
+     {
+      "organization": "영동군",
+      "title": "「2027년 자동차세 연납 신청·납부 안내」",
+      "url": "https://www.yd21.go.kr/kr/html/sub02/020101.html?mode=V&no=9b1e2ba795bb18ac18e60db36e647e9e",
+      "publishedDate": "2026-12-21",
+      "checkedAtKst": "2026-12-31 06:15 KST",
+      "usedFor": "2027년 자동차세 연납 1월 16일~2월 1일(위택스), 연세액 공제 약 4.57~4.58%, 자동이체 불가"
+     }
+    ],
+    "subtitle": "오늘 31일은 연금저축·IRP 납입과 카드 사용분 마감…1월 16일 자동차세 연납, 1월 중순 연말정산 간소화 자료",
+    "categoryLabel": "경제·재테크",
+    "checkedAt": "2026-12-31",
+    "checkedAtKst": "2026-12-31 06:15 KST",
+    "author": "디픽넷 편집팀",
+    "byline": "디픽넷 (DPick) 에디터",
+    "imageNotice": "본 이미지는 이해를 돕기 위한 참고용 AI 생성 연출 이미지입니다."
+   }
+  },
+  {
+   "id": "dpick-coupang-20261220-05-bullsone-coolant-3l",
+   "url": "https://dpick.net/articles/dpick-coupang-20261220-05-bullsone-coolant-3l",
+   "kind": "shop",
+   "category": "쇼핑·추천템",
+   "title": "영하 출근길 시동 전 10초 — 불스원 사계절 물없이 바로쓰는 부동액 3L, 1만 3천 원대",
+   "apply": "replace article object by id (afterArticle)",
+   "changedFields": [
+    "author",
+    "body",
+    "categoryLabel",
+    "cautions",
+    "checkedAt",
+    "checkedAtKst",
+    "compareTable",
+    "compareTables",
+    "disclosure",
+    "faq",
+    "imageNotice",
+    "points",
+    "readMinutes",
+    "sources",
+    "subtitle",
+    "summary"
+   ],
+   "before": {
+    "bodyCharsNoSpace": 925,
+    "bodyCharsWithSpace": 1208,
+    "paragraphBlocks": 6,
+    "headings": 6,
+    "faq": 0,
+    "compareTables": 0,
+    "checklistCautions": 0,
+    "sources": 0,
+    "readMinutes": 4,
+    "checkedAtKst": null
+   },
+   "after": {
+    "bodyCharsNoSpace": 1823,
+    "bodyCharsWithSpace": 2396,
+    "paragraphBlocks": 9,
+    "headings": 8,
+    "faq": 4,
+    "compareTables": 2,
+    "checklistCautions": 3,
+    "sources": 2,
+    "readMinutes": 5,
+    "checkedAtKst": "2026-12-31 06:15 KST"
+   },
+   "charDeltaNoSpace": 898,
+   "afterArticle": {
+    "id": "dpick-coupang-20261220-05-bullsone-coolant-3l",
+    "kind": "shop",
+    "badge": "쇼핑추천",
+    "title": "영하 출근길 시동 전 10초 — 불스원 사계절 물없이 바로쓰는 부동액 3L, 1만 3천 원대",
+    "summary": "아침 기온이 영하로 떨어질 때 냉각수 보충용으로 들여 두는 사계절 부동액. 물을 섞지 않고 바로 넣는 에틸렌글리콜형 50부피% 희석형 3L 제품이다. 2026년 12월 20일 쿠팡 판매가는 13,610원, 불스원 공식몰에서는 12월 31일 15,120원에 판매 중이다.",
+    "points": [
+     "물 없이 바로 투입하는 에틸렌글리콜형 50부피% 희석형 · 3L",
+     "쿠팡 2026년 12월 20일 13,610원(정가 18,900원 대비 27% 할인)·상품평 14,425개",
+     "불스원몰 2026년 12월 31일 15,120원(정상가 18,900원)·후기 96개·평점 4.9",
+     "안전확인대상 생활화학제품 신고번호 DA25-17-0010 · 어린이 보호포장"
+    ],
+    "image": "/assets/img/articles/dpick-coupang-20261220-05a.webp",
+    "images": [
+     "/assets/img/articles/dpick-coupang-20261220-05a.webp",
+     "/assets/img/articles/dpick-coupang-20261220-05b.webp"
+    ],
+    "actionLink": {
+     "label": "🛒 쿠팡에서 불스원 사계절 부동액 3L 보기",
+     "url": "https://link.coupang.com/re/AFFSDP?lptag=AF0827620&pageKey=7276600397&subId=dpick-shop-bullsone-coolant",
+     "subLabel": "오늘의 쇼핑랭킹100 전체 보기",
+     "subUrl": "https://dpick.net/ranking",
+     "note": "쿠팡 '불스원 사계절 물없이 바로쓰는 부동액, 3L, 1개' 판매 페이지 기준, 2026년 12월 20일 13,610원(정가 18,900원, 27% 할인, 100ml당 454원) · 상품평 14,425개 · 로켓배송 내일 도착·무료배송. 에틸렌글리콜형 희석형 / 즉시 사용 가능. 쿠폰·옵션·재고에 따라 결제 금액이 달라질 수 있습니다.",
+     "partnerId": "AF0827620",
+     "subId": "dpick-shop-bullsone-coolant",
+     "productId": "7276600397",
+     "itemId": "18569414728",
+     "productUrl": "https://www.coupang.com/vp/products/7276600397?itemId=18569414728",
+     "searchUrl": "https://www.coupang.com/np/search?q=%EB%B6%88%EC%8A%A4%EC%9B%90%20%EC%82%AC%EA%B3%84%EC%A0%88%20%EB%AC%BC%EC%97%86%EC%9D%B4%20%EB%B0%94%EB%A1%9C%EC%93%B0%EB%8A%94%20%EB%B6%80%EB%8F%99%EC%95%A1",
+     "verifiedAt": "2026-12-20"
+    },
+    "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. 2026-12-31 기준 불스원몰 제품 페이지(제품 고시·판매가)와 2026-12-20 쿠팡 상품 정보를 확인해 정리했으며, 가격·구성·재고는 결제 시점에 달라질 수 있습니다. 본문 이미지는 이해를 돕기 위한 AI 생성 연출 이미지이며 실제 상품의 색상·구성과 다를 수 있습니다.",
+    "readMinutes": 5,
+    "publishedAt": "2026-12-20T11:20:00Z",
+    "body": [
+     {
+      "p": "아침 기온이 영하로 떨어지면 계기판에 냉각수 경고등이 떠오를 때가 있다.\n정비소에 맡기지 않고 보충만 하려면, 물을 섞지 않고 바로 넣는 3L 부동액 한 통이면 충분하다."
+     },
+     {
+      "h": "물을 섞지 않고 그대로 넣는 50% 희석형",
+      "p": "불스원 '사계절 물없이 바로쓰는 부동액 3L'은 에틸렌글리콜형 50부피% 희석형으로 나와 물을 섞지 않고 바로 주입할 수 있다.\n제품 표기상 용도는 자동차용 부동액, 제형은 액체형이며 용량은 3L다.\n주요 물질은 정제수와 에틸렌글리콜이고 어린이 보호포장 대상 제품이다.\n안전기준 적합확인 신고번호는 DA25-17-0010이다."
+     },
+     {
+      "h": "여름엔 과열 방지, 겨울엔 결빙 방지",
+      "p": "부동액은 엔진의 열을 식히는 냉각수에 겨울철 결빙을 막는 성분을 더한 액체다.\n사계절용이라 여름철 엔진 과열 방지와 겨울철 결빙 방지에 모두 쓰인다.\n냉각수 보조 탱크의 양이 줄었을 때 보충용으로 한 통 들여 두면 영하 출근길에도 정비소를 찾을 일이 줄어든다.\n냉각수는 부동액 성분이 일정 비율로 섞여야 어는점이 내려간다. 부족할 때 물만 넣으면 농도가 묽어져 결빙 위험이 커진다.\n3L면 보충용으로 몇 번 나눠 쓰기에 넉넉한 용량이다.\n냉각수가 줄어드는 데는 보충만으로 끝나지 않는 이유가 있을 수 있어, 수위를 자주 확인하는 게 좋다."
+     },
+     {
+      "h": "불스원몰 15,120원, 쿠팡 13,610원(12월 20일 기준)",
+      "p": "2026년 12월 20일 기준 쿠팡에서는 13,610원에 판매됐다. 정가 18,900원에서 27% 할인된 가격으로 100ml당 454원꼴이다.\n쿠팡 상품평은 14,425개, 긍정 평가 비율은 84%였고 페이지에는 한 달간 6,000명 이상 구매로 표시돼 있었다.\n배송은 로켓배송 내일 도착·무료배송이었다.\n불스원 공식몰인 불스원몰에서는 12월 31일 확인 기준 15,120원(정상가 18,900원)에 평점 4.9, 후기 96개가 붙어 있다.\n가격과 재고는 수시로 달라지므로 결제 전 금액을 비교해 보는 게 좋다.\n불스원몰은 오후 3시까지 결제하면 오늘 출발로 안내하므로 주말 전에 필요하면 배송 안내를 확인한다."
+     },
+     {
+      "h": "핑크는 같은 색 부동액 차량 전용",
+      "p": "불스원몰에는 같은 이름의 '핑크 3L'도 있다. 가격은 17,800원(정상가 20,900원)이다.\n핑크 제품은 적색(핑크) 계열 부동액을 쓰는 차량 전용이어서, 보닛을 열어 기존 냉각수 색이 핑크 계열인 차에만 써야 한다.\n초록색 등 다른 색 부동액을 쓴 차라면 일반 제품을 고르고, 색을 모르겠다면 정비소에서 확인한 뒤 보충하는 편이 안전하다.\n예전에 다른 부동액을 넣었는지 기억이 나지 않는다면 정비소에서 냉각수 상태부터 점검받는 게 낫다."
+     },
+     {
+      "h": "보충 전에 꼭 확인할 세 가지",
+      "p": "첫째, 엔진이 충분히 식었을 때 작업한다. 뜨거운 상태에서 보조 탱크 뚜껑을 열면 증기가 뿜어져 나와 화상을 입을 수 있다.\n보충 뒤에는 탱크 눈금이 MIN과 MAX 사이에 오는지 보고 뚜껑을 끝까지 닫는다.\n둘째, 차량 설명서의 냉각수 규격과 기존 냉각수 색을 확인한다.\n셋째, 누수가 반복된다면 단순 보충으로 끝내지 말고 정비소에서 원인을 점검받는다. 보충만 하면 냉각수 부족의 근본 원인이 남는다."
+     },
+     {
+      "h": "섞으면 안 되는 것들",
+      "p": "부동액은 종류를 섞으면 어는점과 품질이 떨어질 수 있다.\n제품 표기에는 에틸렌글리콜형과 프로필렌글리콜형 부동액을 섞지 말고, 타사 제품과 혼합하지 말라고 적혀 있다.\n용도 외에는 쓰지 말고, 어린이 손이 닿지 않는 곳에 밀봉해 보관해야 한다.\n넘어진 채로 두면 액이 흘러나올 수 있고, 뚜껑을 억지로 벗기지 말라는 안내도 제품 표기에 적혀 있다.\n마셨거나 눈·피부에 닿았다면 곧바로 응급 처치를 하고 의사에게 상의한다.\n남은 부동액은 원래 용기에 밀봉해 서늘한 곳에 둔다.\n주입구에 끼우는 깔때기를 쓰면 탱크 밖으로 흘리지 않는다."
+     },
+     {
+      "h": "가격 비교와 구매 전 체크",
+      "p": "12월 20일 기준 쿠팡 판매가는 13,610원으로 로켓배송 무료배송이었고, 상품번호는 7276600397-18569414728이다.\n공식몰 가격 15,120원과 1,500원가량 차이가 나므로 배송 기간과 쿠폰 적용 금액을 함께 따져보는 게 낫다.\n폐액은 하수구에 버리지 말고 지정된 방법으로 처리해야 한다.\n결제 전에 판매 상품 이름에 '3L'와 '1개'가 적혀 있는지 한 번 더 본다.\n쿠팡 상품번호는 판매자·옵션에 따라 달라질 수 있으니 결제 화면의 상품명을 기준으로 확인하자."
+     },
+     {
+      "h": "이런 운전자에게 맞다",
+      "p": "주말 장거리보다 짧은 출퇴근과 냉각수 보충이 잦은 차라면 트렁크에 한 통 두는 편이 편하다.\n반대로 냉각수 색이 애매하거나 누수가 반복된다면 제품보다 점검 순서가 먼저다.\n추운 날에도 계기판 온도계와 냉각수 보조 탱크의 수위를 1주일에 한 번만 봐도 갑작스러운 경고등을 줄일 수 있다.\n부동액은 냉각수 전체를 교체할 때도 필요하지만, 이 제품은 보충용으로 하나 챙겨 두는 데 맞다.\n보충용 3L는 차량 한 대에 두고 여러 겨울을 나기보다, 수위가 줄 때마다 조금씩 쓰는 방식이 알맞다."
+     }
+    ],
+    "origCat": "shop",
+    "origCatLabel": "쇼핑·추천템",
+    "compareTables": [
+     {
+      "title": "불스원 사계절 물없이 바로쓰는 부동액 3L 제품 정보",
+      "columns": [
+       "항목",
+       "내용"
+      ],
+      "rows": [
+       [
+        "품목·제품명",
+        "자동차용 부동액 · 불스원 사계절 물없이 바로쓰는 부동액 3L"
+       ],
+       [
+        "용도·제형",
+        "차량용(에틸렌글리콜형, 50부피% 희석형) · 액체형"
+       ],
+       [
+        "용량",
+        "3L"
+       ],
+       [
+        "주요 물질",
+        "정제수, 에틸렌글리콜"
+       ],
+       [
+        "안전확인 신고번호",
+        "DA25-17-0010 · 어린이 보호포장"
+       ],
+       [
+        "가격(2026-12-20 쿠팡)",
+        "13,610원(정가 18,900원, 27% 할인, 100ml당 454원)"
+       ],
+       [
+        "가격(2026-12-31 불스원몰)",
+        "15,120원(정상가 18,900원), 평점 4.9·후기 96개"
+       ]
+      ],
+      "note": "불스원몰 제품 고시·판매 페이지와 쿠팡 상품 정보(2026년 12월 20일) 기준"
+     },
+     {
+      "title": "일반 3L와 핑크 3L 비교",
+      "columns": [
+       "구분",
+       "사계절 물없이 바로쓰는 부동액 3L",
+       "사계절 물없이 바로쓰는 부동액 핑크 3L"
+      ],
+      "rows": [
+       [
+        "가격(불스원몰)",
+        "15,120원(정상가 18,900원)",
+        "17,800원(정상가 20,900원)"
+       ],
+       [
+        "색상",
+        "녹색 계열",
+        "적색(핑크) 계열"
+       ],
+       [
+        "사용 대상",
+        "색에 구애 없이 보충용으로 사용",
+        "적색(핑크) 계열 부동액을 쓰는 차량 전용"
+       ],
+       [
+        "용도·제형",
+        "차량용(에틸렌글리콜형 50부피% 희석형)",
+        "차량용(에틸렌글리콜형 50부피% 희석형)"
+       ],
+       [
+        "용량",
+        "3L",
+        "3L"
+       ]
+      ],
+      "note": "불스원몰 제품 페이지·판매자 답변 기준(2026년 12월 31일 확인)"
+     }
+    ],
+    "compareTable": {
+     "title": "불스원 사계절 물없이 바로쓰는 부동액 3L 제품 정보",
+     "columns": [
+      "항목",
+      "내용"
+     ],
+     "rows": [
+      [
+       "품목·제품명",
+       "자동차용 부동액 · 불스원 사계절 물없이 바로쓰는 부동액 3L"
+      ],
+      [
+       "용도·제형",
+       "차량용(에틸렌글리콜형, 50부피% 희석형) · 액체형"
+      ],
+      [
+       "용량",
+       "3L"
+      ],
+      [
+       "주요 물질",
+       "정제수, 에틸렌글리콜"
+      ],
+      [
+       "안전확인 신고번호",
+       "DA25-17-0010 · 어린이 보호포장"
+      ],
+      [
+       "가격(2026-12-20 쿠팡)",
+       "13,610원(정가 18,900원, 27% 할인, 100ml당 454원)"
+      ],
+      [
+       "가격(2026-12-31 불스원몰)",
+       "15,120원(정상가 18,900원), 평점 4.9·후기 96개"
+      ]
+     ],
+     "note": "불스원몰 제품 고시·판매 페이지와 쿠팡 상품 정보(2026년 12월 20일) 기준"
+    },
+    "cautions": [
+     "가격은 2026-12-20 쿠팡·12-31 불스원몰 기준…결제 시점에 달라질 수 있음",
+     "반드시 엔진이 식은 상태에서 보조 탱크를 열고, 기존 냉각수 색·차량 설명서 규격 확인",
+     "타사 제품·프로필렌글리콜형과 혼용 금지, 어린이 손 닿지 않게 보관"
+    ],
+    "faq": [
+     {
+      "q": "물을 따로 섞어야 하나요?",
+      "a": "아니요. 에틸렌글리콜형 50부피% 희석형으로 이미 농도가 맞춰져 있어 그대로 넣으면 됩니다."
+     },
+     {
+      "q": "핑크 3L를 사도 되나요?",
+      "a": "기존 냉각수가 적색(핑크) 계열인 차량에만 쓰세요. 제품 안내상 핑크 제품은 같은 색 부동액 차량 전용입니다."
+     },
+     {
+      "q": "쿠팡과 불스원몰 가격이 왜 다른가요?",
+      "a": "쿠팡은 2026년 12월 20일 기준 13,610원, 불스원몰은 12월 31일 기준 15,120원으로 판매처와 시점에 따라 다릅니다. 결제 전 최종 금액을 확인하세요."
+     },
+     {
+      "q": "뜨거울 때 보충해도 되나요?",
+      "a": "안 됩니다. 엔진이 충분히 식었을 때 보조 탱크를 여세요. 뜨거운 상태에서는 증기로 화상을 입을 수 있습니다."
+     }
+    ],
+    "sources": [
+     {
+      "organization": "불스원몰",
+      "title": "「사계절 물없이 바로쓰는 부동액 3L」",
+      "url": "https://www.bullsonemall.com/store/product.detail.oz?pdtIdx=11052",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 06:15 KST",
+      "usedFor": "가격 15,120원(정상가 18,900원)·평점 4.9·후기 96개, 용도 차량용(에틸렌글리콜형 50부피% 희석형)·3L, 주요 물질 정제수·에틸렌글리콜, 신고번호 DA25-17-0010, 어린이 보호포장, 사용상 주의사항"
+     },
+     {
+      "organization": "불스원몰",
+      "title": "「사계절 물 없이 바로쓰는 부동액 핑크 3L」",
+      "url": "https://www.bullsonemall.com/store/product.detail.oz?pdtIdx=13134",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 06:15 KST",
+      "usedFor": "가격 17,800원(정상가 20,900원), 적색(핑크) 계열 부동액 차량 전용 안내"
+     }
+    ],
+    "subtitle": "에틸렌글리콜형 50부피% 희석형 3L…2026년 12월 20일 쿠팡 13,610원, 불스원몰 15,120원",
+    "categoryLabel": "쇼핑·추천템",
+    "checkedAt": "2026-12-31",
+    "checkedAtKst": "2026-12-31 06:15 KST",
+    "author": "디픽넷 (DPick) 에디터",
+    "imageNotice": "본 이미지는 이해를 돕기 위한 참고용 AI 생성 연출 이미지입니다."
+   }
+  }
+ ],
+ "urlVerification": [
+  {
+   "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156773219",
+   "http": "200",
+   "articleIds": [
+    "dpick-issue-20261222-06"
+   ]
+  },
+  {
+   "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148969870",
+   "http": "200",
+   "articleIds": [
+    "dpick-issue-20261222-06"
+   ]
+  },
+  {
+   "url": "https://www.law.go.kr/lsLinkProc.do?efYd=20270101&joNo=012602&lsClsCd=L&lsNm=%EC%A1%B0%EC%84%B8%ED%8A%B9%EB%A1%80%EC%A0%9C%ED%95%9C%EB%B2%95&mode=11",
+   "http": "200",
+   "articleIds": [
+    "dpick-issue-20261222-06"
+   ]
+  },
+  {
+   "url": "https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=7875&mi=2304",
+   "http": "200",
+   "articleIds": [
+    "dpick-issue-20261221-04",
+    "dpick-issue-20261222-06",
+    "dpick-original-20261220-year-end-checklist"
+   ]
+  },
+  {
+   "url": "https://call.nts.go.kr/call/qna/selectQnaInfo.do?ctgId=CTG11905&mi=1318",
+   "http": "200",
+   "articleIds": [
+    "dpick-issue-20261221-04",
+    "dpick-original-20261220-year-end-checklist"
+   ]
+  },
+  {
+   "url": "https://law.go.kr/LSW/lsLinkProc.do?efYd=20260101&joNo=005903&lsNm=%EC%86%8C%EB%93%9D%EC%84%B8%EB%B2%95&mode=11",
+   "http": "200",
+   "articleIds": [
+    "dpick-issue-20261221-04",
+    "dpick-original-20261220-year-end-checklist"
+   ]
+  },
+  {
+   "url": "https://fss.or.kr/fss/main/contents.do?menuNo=201011",
+   "http": "200",
+   "articleIds": [
+    "dpick-issue-20261221-04"
+   ]
+  },
+  {
+   "url": "https://www.fsc.go.kr/comm/getFile?fileNo=2&fileTy=ATTACH&srvcId=BBSTY1&upperNo=76304",
+   "http": "200",
+   "articleIds": [
+    "dpick-issue-20261221-04",
+    "dpick-original-20261220-year-end-checklist"
+   ]
+  },
+  {
+   "url": "https://spot.wooribank.com/pot/Dream?DetailCategoryid=NODE0000000703&cc=c006332%3Ac009215&questionid=KNOW0000001543&withyou=CQCCS0002",
+   "http": "200",
+   "articleIds": [
+    "dpick-issue-20261221-04"
+   ]
+  },
+  {
+   "url": "https://www.nongsaro.go.kr/portal/ps/psr/psrc/fdNmDtl.ps?cntntsNo=92366&menuId=PS03933",
+   "http": "200",
+   "articleIds": [
+    "dpick-recipe-20261230-16-yeongeunjorim"
+   ]
+  },
+  {
+   "url": "https://www.nongsaro.go.kr/portal/ps/psr/psrc/areaCkRyDtl.ps?cntntsNo=90851&menuId=PS03934",
+   "http": "200",
+   "articleIds": [
+    "dpick-recipe-20261230-16-yeongeunjorim"
+   ]
+  },
+  {
+   "url": "https://www.nongsaro.go.kr/portal/ps/psr/psrb/monthFdmtDtl.ps?cntntsNo=207254",
+   "http": "200",
+   "articleIds": [
+    "dpick-recipe-20261230-16-yeongeunjorim"
+   ]
+  },
+  {
+   "url": "https://www.foodsafetykorea.go.kr/portal/board/boardDetail.do?bbs_no=NAINFO&menu_grp=MENU_NEW03&menu_no=2912",
+   "http": "200",
+   "articleIds": [
+    "dpick-recipe-20261230-16-yeongeunjorim"
+   ]
+  },
+  {
+   "url": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1032251107",
+   "http": "200",
+   "articleIds": [
+    "dpick-original-20261220-year-end-checklist"
+   ]
+  },
+  {
+   "url": "https://www.yd21.go.kr/kr/html/sub02/020101.html?mode=V&no=9b1e2ba795bb18ac18e60db36e647e9e",
+   "http": "200",
+   "articleIds": [
+    "dpick-original-20261220-year-end-checklist"
+   ]
+  },
+  {
+   "url": "https://www.bullsonemall.com/store/product.detail.oz?pdtIdx=11052",
+   "http": "200",
+   "articleIds": [
+    "dpick-coupang-20261220-05-bullsone-coolant-3l"
+   ]
+  },
+  {
+   "url": "https://www.bullsonemall.com/store/product.detail.oz?pdtIdx=13134",
+   "http": "200",
+   "articleIds": [
+    "dpick-coupang-20261220-05-bullsone-coolant-3l"
+   ]
+  }
+ ],
+ "compliance": {
+  "errors": 0,
+  "checks": {
+   "forbiddenPressNames": 0,
+   "bannedWords": 0,
+   "pii": 0,
+   "internalNotes": 0,
+   "internalNames": 0
+  },
+  "officialGlobalDomains": [
+   "korean.visitseoul.net",
+   "www.bullsonemall.com",
+   "spot.wooribank.com"
+  ],
+  "scannedFiles": [
+   "data/dpick-adsense-thin-expand-batch9-20261231.json",
+   "data/dpick-adsense-thin-expand-batch9-20261231.md"
+  ],
+  "note": "금지 언론사 44곳, 거주지역명, 가격 과장 표현, 엔터테인먼트·타임 계열, 내부 경로, 내부 명칭, 휴대전화·주민번호·개인 이메일 스캔 결과 0건. 출처 도메인은 정부·공공기관(.go.kr/.or.kr/.kr: 재정경제부·대한민국 정책브리핑, 국가법령정보센터, 국세청, 금융위원회, 금융감독원, 예술의전당, 국립발레단, 문화체육관광부, 문화포털, 농촌진흥청 농사로, 식품안전나라, 영동군)과 공식 기관·기업 채널(서울관광재단 Visit Seoul, 불스원몰, 우리은행)만 사용했다."
+ }
+}
