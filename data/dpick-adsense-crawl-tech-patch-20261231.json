@@ -1,0 +1,1464 @@
+{
+ "schema": "dpick-patch/adsense-crawl-tech-pack-v1",
+ "kind": "adsense-crawl-tech-pack",
+ "title": "디픽넷 애드센스 승인 대비 기술·크롤링 패치 스테이징 — robots.txt · sitemap.xml · ads.txt · llms.txt · 정책 페이지 (2026-12-31)",
+ "site": "https://dpick.net",
+ "generatedAtKst": "2026-12-31 06:32 KST",
+ "measuredAtKst": "2026-12-31 06:23~06:31 KST",
+ "status": "staged_patch_proposal",
+ "readOnly": true,
+ "liveModified": false,
+ "manifestModified": false,
+ "note": "라이브 사이트·data/articles.json·data/manifest.json 을 변경하지 않았다. 이 JSON/MD 는 운영 배포 권한자가 즉시 적용할 수 있도록 정리한 스테이징 패치안이며, robots.txt 수정안 외에는 코드 반영이 필요하다. 정책·기술 파일의 실측 시각은 measuredAtKst 이다.",
+ "sourceAudit": {
+  "commit": "f6e7e5accd2a483efb727871678b2350ced8290c",
+  "file": "data/dpick-adsense-readiness-audit-20261231.json",
+  "schema": "dpick-patch/adsense-readiness-audit-v1",
+  "sha256": "c229c69b77597152046edf55cdd1030a63f40d5f807bd4ec5dff3e05a185df04"
+ },
+ "snapshot": {
+  "measuredAtKst": "2026-12-31 06:23~06:31 KST",
+  "liveBuildMarker": "v20261230a193",
+  "articlesUrl": "https://dpick.net/data/articles.json",
+  "articlesUpdatedAt": "2026-12-30T06:49:52Z",
+  "articlesCount": 444,
+  "articlesSha256": "d96da2589f161f51b6a4768f34328b8880ca9cda152cf0e2826aef64e3f36c36",
+  "homeSha256": "167b3458ed5d75577a37c6452ee3a5c0653bb8997cf186cb2526ac1de7e6da31",
+  "note": "articles.json 444편·updatedAt 2026-12-30T06:49:52Z 그대로(감사 f6e7e5ac 스냅샷과 동일) — 라이브 무변경 확인용"
+ },
+ "summary": {
+  "robotsTxt": {
+   "http": 200,
+   "bytes": 1321,
+   "issue": "빈 국제 타임캡슐 사이트맵(0 URL) 참조 1줄",
+   "patch": "Sitemap 줄 1개 삭제",
+   "bytesAfter": 1265
+  },
+  "sitemap": {
+   "http": 200,
+   "totalUrls": 840,
+   "timecapsuleUrls": 192,
+   "timecapsuleSharePct": 22.9,
+   "remainingUrlsAfterRemoval": 648,
+   "all192Http200": true,
+   "all192Indexable": true,
+   "all192SelfCanonical": true,
+   "timecapsuleHubHttp": 404,
+   "detailSitemaps": 4,
+   "detailSitemapUrls": 223
+  },
+  "adsTxt": {
+   "http": 200,
+   "bytes": 139,
+   "publisherId": "pub-5722243248301893",
+   "matchesPageCaPub": true,
+   "change": "없음(현행 유지)"
+  },
+  "llmsTxt": {
+   "http": 200,
+   "bytes": 194198,
+   "timecapsuleMentions": 5,
+   "timecapsuleDistinctUrls": 1,
+   "llmsFullBytes": 69058,
+   "llmsFullTimecapsuleMentions": 22,
+   "llmsFullTimecapsuleDistinctUrls": 17
+  },
+  "policyPages": {
+   "auditSevenHttp200": "7/7",
+   "copyrightHttp": 200,
+   "piiHits": 0,
+   "realNameHits": 0,
+   "personalEmailHits": 0,
+   "captchaMaintained": true,
+   "standaloneDisclosureOrEditorialPages": 0
+  },
+  "absoluteStandards": {
+   "manifestUnchanged": true,
+   "liveUnchanged": true,
+   "internalNameHits": 0,
+   "piiHits": 0,
+   "schema": "dpick-patch/adsense-crawl-tech-pack-v1"
+  }
+ },
+ "robotsTxt": {
+  "url": "https://dpick.net/robots.txt",
+  "live": {
+   "http": 200,
+   "bytes": 1321,
+   "sha256": "4141b0ff15d7a183c7c41b5bf1f190c15b101469b25c17e92b663fc779c797f0",
+   "contentType": "text/plain; charset=utf-8",
+   "etag": "c070284b0aca265521f7c4a6eb72b05c",
+   "cacheControl": "public, max-age=14400",
+   "cfCacheStatusAtMeasure": "HIT",
+   "lines": 56,
+   "userAgentGroups": 10,
+   "allow": "/",
+   "disallowRuleCount": 1,
+   "disallowProbeHttp": 403,
+   "disallowNote": "운영자 전용 경로 1곳에 대한 Disallow 1줄(10개 User-agent 그룹 동일, 실측 HTTP 403). 경로 문자열은 산출물 내부 명칭 스캔을 위해 적지 않으며 변경 대상도 아니다.",
+   "sitemapDirectives": [
+    "https://dpick.net/sitemap.xml",
+    "https://dpick.net/sitemap-index.xml",
+    "https://dpick.net/sitemap-timecapsule-intl.xml"
+   ],
+   "sitemapDirectiveCount": 3,
+   "contentOmitted": "라이브 원문 1,321 B 는 마지막 56번째 줄 1개를 빼면 그대로 유지한다. 변경 부분은 patch.tailBefore → patch.tailAfter 및 patch.unifiedDiff 참조."
+  },
+  "findings": [
+   {
+    "id": "ROB-1",
+    "priority": "P0",
+    "summary": "빈 국제 타임캡슐 사이트맵(0 URL) 참조",
+    "evidence": "robots.txt 56번째 줄 `Sitemap: https://dpick.net/sitemap-timecapsule-intl.xml` — 해당 파일 HTTP 200·223 B·`<url>` 0개(빈 urlset). sitemap-index.xml 에서는 2026-12-30 주석 처리돼 있고, robots.txt 참조만 남아 있음.",
+    "recommendation": "56번째 줄 삭제. `sitemap.xml`·`sitemap-index.xml` 두 줄은 유지."
+   },
+   {
+    "id": "ROB-2",
+    "priority": "P2",
+    "summary": "운영자 전용 경로 차단은 정상(Disallow 1줄, 실측 403, 10개 User-agent 그룹 모두 Allow / + Disallow 1줄). 변경 없음.",
+    "recommendation": "유지"
+   },
+   {
+    "id": "ROB-3",
+    "priority": "P1",
+    "summary": "타임캡슐 192 URL 격리 시 robots.txt Disallow 추가 금지",
+    "evidence": "Google 은 robots.txt 로 차단된 URL 의 noindex·410 신호를 읽지 못한다.",
+    "recommendation": "robots.txt 에 `/playground/timecapsule/` Disallow 를 넣지 말고, 410 Gone 또는 noindex 메타로 처리한다."
+   }
+  ],
+  "patch": {
+   "targetPath": "/robots.txt",
+   "changeType": "replace_file",
+   "operations": [
+    {
+     "op": "remove_line",
+     "lineNumber": 56,
+     "old": "Sitemap: https://dpick.net/sitemap-timecapsule-intl.xml",
+     "reason": "0 URL 빈 사이트맵 참조 제거"
+    }
+   ],
+   "bytesBefore": 1321,
+   "bytesAfter": 1265,
+   "linesBefore": 56,
+   "linesAfter": 55,
+   "sha256Before": "4141b0ff15d7a183c7c41b5bf1f190c15b101469b25c17e92b663fc779c797f0",
+   "sha256After": "195cd0bad0e0cc02d7400a42cfad9aa3fdafa5b5342afda3204a25a7ec2d15d3",
+   "tailBefore": "Sitemap: https://dpick.net/sitemap.xml\nSitemap: https://dpick.net/sitemap-index.xml\nSitemap: https://dpick.net/sitemap-timecapsule-intl.xml\n",
+   "tailAfter": "Sitemap: https://dpick.net/sitemap.xml\nSitemap: https://dpick.net/sitemap-index.xml\n",
+   "applyInstruction": "라이브 https://dpick.net/robots.txt (1,321 B·56줄)에서 마지막 56번째 줄 `Sitemap: https://dpick.net/sitemap-timecapsule-intl.xml` 1줄만 삭제한다. 나머지 55줄은 그대로 둔다. 결과: 1,265 B·55줄·SHA-256 195cd0bad0e0cc02d7400a42cfad9aa3fdafa5b5342afda3204a25a7ec2d15d3.",
+   "unifiedDiff": "--- robots.txt (live)\n+++ robots.txt (patch)\n@@ -56 +55,0 @@\n-Sitemap: https://dpick.net/sitemap-timecapsule-intl.xml\n",
+   "applyNote": "robots.txt 는 Cloudflare 캐시 `public, max-age=14400`(측정 시 cf-cache-status HIT)이므로 배포 직후 캐시 purge 또는 최대 4시간 대기 후 실측 확인. 배포 후 `Sitemap:` 줄이 2개(sitemap.xml, sitemap-index.xml)인지 확인."
+  }
+ },
+ "sitemap": {
+  "index": {
+   "url": "https://dpick.net/sitemap-index.xml",
+   "http": 200,
+   "bytes": 840,
+   "sha256": "47e323268f7fa38f11d1407e48679973f582d0cf781ffaf527a0c78dcedd395c",
+   "children": [
+    "https://dpick.net/sitemap.xml",
+    "https://dpick.net/sitemap-detail-groceries.xml",
+    "https://dpick.net/sitemap-detail-scholarship.xml",
+    "https://dpick.net/sitemap-detail-realestate.xml",
+    "https://dpick.net/sitemap-detail-culture.xml"
+   ],
+   "comment": "2026-12-30 a175 국제 타임캡슐 사이트맵(sitemap-timecapsule-intl.xml) 제출 제외 주석 존재 → 변경 없음"
+  },
+  "main": {
+   "url": "https://dpick.net/sitemap.xml",
+   "http": 200,
+   "bytes": 286717,
+   "sha256": "7cb6c3fcb3ee3f8cfb0ff9fbdfe2aaa7bebad7e97ee8adf3ca29cd40d5663c57",
+   "contentType": "application/xml; charset=utf-8",
+   "cacheControl": "public, max-age=0, must-revalidate",
+   "lastmodMax": "2026-12-30",
+   "totalUrls": 840,
+   "duplicateUrls": 0,
+   "timecapsuleUrls": 192,
+   "timecapsuleSharePct": 22.9,
+   "nonTimecapsuleUrls": 648,
+   "timecapsuleBlockBytes": 77505
+  },
+  "detailSitemaps": [
+   {
+    "file": "sitemap-detail-groceries.xml",
+    "url": "https://dpick.net/sitemap-detail-groceries.xml",
+    "http": 200,
+    "bytes": 11936,
+    "urls": 73,
+    "duplicateUrls": 0,
+    "lastmodMax": "2026-12-24",
+    "sha256": "6f3e8f0c3c94ec2d13a3a6c95bd4e8496864d683c2df5fc22f1fb81b11b56d2d"
+   },
+   {
+    "file": "sitemap-detail-scholarship.xml",
+    "url": "https://dpick.net/sitemap-detail-scholarship.xml",
+    "http": 200,
+    "bytes": 4062,
+    "urls": 22,
+    "duplicateUrls": 0,
+    "lastmodMax": "2026-12-26",
+    "sha256": "60f4725f73f0730b66c5a08e9f2dc54de614f0c50cabf659abef297b260bc136"
+   },
+   {
+    "file": "sitemap-detail-realestate.xml",
+    "url": "https://dpick.net/sitemap-detail-realestate.xml",
+    "http": 200,
+    "bytes": 10327,
+    "urls": 57,
+    "duplicateUrls": 0,
+    "lastmodMax": "2026-12-29",
+    "sha256": "392a7c56460a71cc6afee6e7554468bccc457f20946072127caf6dc013fadb7e"
+   },
+   {
+    "file": "sitemap-detail-culture.xml",
+    "url": "https://dpick.net/sitemap-detail-culture.xml",
+    "http": 200,
+    "bytes": 11873,
+    "urls": 71,
+    "duplicateUrls": 0,
+    "lastmodMax": "2026-12-29",
+    "sha256": "8220a25a2d1ab762ab5f83497029771d7379b121cbf32460dbbf98076ca9fc14"
+   }
+  ],
+  "intlTimecapsuleSitemap": {
+   "url": "https://dpick.net/sitemap-timecapsule-intl.xml",
+   "http": 200,
+   "bytes": 223,
+   "sha256": "83059a9b388fc618f8de86790a1a0950b1ecd3e057677cdc288db59f6401eaea",
+   "urls": 0,
+   "inSitemapIndex": false,
+   "note": "빈 urlset(주석 1줄). robots.txt 참조만 제거하면 됨. 파일 자체는 200 유지(차단 아님)."
+  },
+  "timecapsuleRemoval": {
+   "targetPattern": "https://dpick.net/playground/timecapsule/*",
+   "count": 192,
+   "sharePct": 22.9,
+   "recentDatePageCount": 17,
+   "historicalYearPageCount": 175,
+   "byDate": [
+    {
+     "date": "12-22",
+     "recentPage": true,
+     "historicalCount": 8,
+     "years": [
+      "2017",
+      "2018",
+      "2019",
+      "2020",
+      "2021",
+      "2022",
+      "2023",
+      "2024"
+     ],
+     "total": 9
+    },
+    {
+     "date": "12-23",
+     "recentPage": true,
+     "historicalCount": 10,
+     "years": [
+      "2016",
+      "2017",
+      "2018",
+      "2019",
+      "2020",
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025"
+     ],
+     "total": 11
+    },
+    {
+     "date": "12-24",
+     "recentPage": true,
+     "historicalCount": 10,
+     "years": [
+      "2016",
+      "2017",
+      "2018",
+      "2019",
+      "2020",
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025"
+     ],
+     "total": 11
+    },
+    {
+     "date": "12-25",
+     "recentPage": true,
+     "historicalCount": 10,
+     "years": [
+      "2016",
+      "2017",
+      "2018",
+      "2019",
+      "2020",
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025"
+     ],
+     "total": 11
+    },
+    {
+     "date": "12-26",
+     "recentPage": true,
+     "historicalCount": 10,
+     "years": [
+      "2016",
+      "2017",
+      "2018",
+      "2019",
+      "2020",
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025"
+     ],
+     "total": 11
+    },
+    {
+     "date": "12-27",
+     "recentPage": true,
+     "historicalCount": 10,
+     "years": [
+      "2016",
+      "2017",
+      "2018",
+      "2019",
+      "2020",
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025"
+     ],
+     "total": 11
+    },
+    {
+     "date": "12-28",
+     "recentPage": true,
+     "historicalCount": 10,
+     "years": [
+      "2016",
+      "2017",
+      "2018",
+      "2019",
+      "2020",
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025"
+     ],
+     "total": 11
+    },
+    {
+     "date": "12-29",
+     "recentPage": true,
+     "historicalCount": 10,
+     "years": [
+      "2016",
+      "2017",
+      "2018",
+      "2019",
+      "2020",
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025"
+     ],
+     "total": 11
+    },
+    {
+     "date": "12-30",
+     "recentPage": true,
+     "historicalCount": 10,
+     "years": [
+      "2016",
+      "2017",
+      "2018",
+      "2019",
+      "2020",
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025"
+     ],
+     "total": 11
+    },
+    {
+     "date": "12-31",
+     "recentPage": true,
+     "historicalCount": 10,
+     "years": [
+      "2016",
+      "2017",
+      "2018",
+      "2019",
+      "2020",
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025"
+     ],
+     "total": 11
+    },
+    {
+     "date": "01-01",
+     "recentPage": true,
+     "historicalCount": 11,
+     "years": [
+      "2016",
+      "2017",
+      "2018",
+      "2019",
+      "2020",
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025",
+      "2026"
+     ],
+     "total": 12
+    },
+    {
+     "date": "01-02",
+     "recentPage": true,
+     "historicalCount": 11,
+     "years": [
+      "2016",
+      "2017",
+      "2018",
+      "2019",
+      "2020",
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025",
+      "2026"
+     ],
+     "total": 12
+    },
+    {
+     "date": "01-03",
+     "recentPage": true,
+     "historicalCount": 11,
+     "years": [
+      "2016",
+      "2017",
+      "2018",
+      "2019",
+      "2020",
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025",
+      "2026"
+     ],
+     "total": 12
+    },
+    {
+     "date": "01-04",
+     "recentPage": true,
+     "historicalCount": 11,
+     "years": [
+      "2016",
+      "2017",
+      "2018",
+      "2019",
+      "2020",
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025",
+      "2026"
+     ],
+     "total": 12
+    },
+    {
+     "date": "01-05",
+     "recentPage": true,
+     "historicalCount": 11,
+     "years": [
+      "2016",
+      "2017",
+      "2018",
+      "2019",
+      "2020",
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025",
+      "2026"
+     ],
+     "total": 12
+    },
+    {
+     "date": "01-06",
+     "recentPage": true,
+     "historicalCount": 11,
+     "years": [
+      "2016",
+      "2017",
+      "2018",
+      "2019",
+      "2020",
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025",
+      "2026"
+     ],
+     "total": 12
+    },
+    {
+     "date": "01-07",
+     "recentPage": true,
+     "historicalCount": 11,
+     "years": [
+      "2016",
+      "2017",
+      "2018",
+      "2019",
+      "2020",
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025",
+      "2026"
+     ],
+     "total": 12
+    }
+   ],
+   "liveChecks": {
+    "checked": 192,
+    "http200": 192,
+    "indexableMeta": 192,
+    "robotsMetaValues": [
+     "index, follow, max-image-preview:large"
+    ],
+    "selfCanonical": 192,
+    "xRobotsHeaderPresent": 0,
+    "hubUrl": "https://dpick.net/playground/timecapsule",
+    "hubHttp": 404,
+    "sitemapEntryLastmods": {
+     "2026-12-26": 17,
+     "2026-12-27": 175
+    },
+    "sitemapEntryChangefreq": "monthly",
+    "sitemapEntryPriority": {
+     "recent": "0.8",
+     "historical": "0.7"
+    },
+    "sitemapHreflangAlternatesPerBlock": 2
+   },
+   "urls": [
+    "https://dpick.net/playground/timecapsule/12-22",
+    "https://dpick.net/playground/timecapsule/12-23",
+    "https://dpick.net/playground/timecapsule/12-24",
+    "https://dpick.net/playground/timecapsule/12-25",
+    "https://dpick.net/playground/timecapsule/12-26",
+    "https://dpick.net/playground/timecapsule/12-27",
+    "https://dpick.net/playground/timecapsule/12-28",
+    "https://dpick.net/playground/timecapsule/12-29",
+    "https://dpick.net/playground/timecapsule/12-30",
+    "https://dpick.net/playground/timecapsule/12-31",
+    "https://dpick.net/playground/timecapsule/01-01",
+    "https://dpick.net/playground/timecapsule/01-02",
+    "https://dpick.net/playground/timecapsule/01-03",
+    "https://dpick.net/playground/timecapsule/01-04",
+    "https://dpick.net/playground/timecapsule/01-05",
+    "https://dpick.net/playground/timecapsule/01-06",
+    "https://dpick.net/playground/timecapsule/01-07",
+    "https://dpick.net/playground/timecapsule/2024-12-22",
+    "https://dpick.net/playground/timecapsule/2023-12-22",
+    "https://dpick.net/playground/timecapsule/2022-12-22",
+    "https://dpick.net/playground/timecapsule/2021-12-22",
+    "https://dpick.net/playground/timecapsule/2020-12-22",
+    "https://dpick.net/playground/timecapsule/2019-12-22",
+    "https://dpick.net/playground/timecapsule/2018-12-22",
+    "https://dpick.net/playground/timecapsule/2017-12-22",
+    "https://dpick.net/playground/timecapsule/2025-12-23",
+    "https://dpick.net/playground/timecapsule/2024-12-23",
+    "https://dpick.net/playground/timecapsule/2023-12-23",
+    "https://dpick.net/playground/timecapsule/2022-12-23",
+    "https://dpick.net/playground/timecapsule/2021-12-23",
+    "https://dpick.net/playground/timecapsule/2020-12-23",
+    "https://dpick.net/playground/timecapsule/2019-12-23",
+    "https://dpick.net/playground/timecapsule/2018-12-23",
+    "https://dpick.net/playground/timecapsule/2017-12-23",
+    "https://dpick.net/playground/timecapsule/2016-12-23",
+    "https://dpick.net/playground/timecapsule/2025-12-24",
+    "https://dpick.net/playground/timecapsule/2024-12-24",
+    "https://dpick.net/playground/timecapsule/2023-12-24",
+    "https://dpick.net/playground/timecapsule/2022-12-24",
+    "https://dpick.net/playground/timecapsule/2021-12-24",
+    "https://dpick.net/playground/timecapsule/2020-12-24",
+    "https://dpick.net/playground/timecapsule/2019-12-24",
+    "https://dpick.net/playground/timecapsule/2018-12-24",
+    "https://dpick.net/playground/timecapsule/2017-12-24",
+    "https://dpick.net/playground/timecapsule/2016-12-24",
+    "https://dpick.net/playground/timecapsule/2025-12-25",
+    "https://dpick.net/playground/timecapsule/2024-12-25",
+    "https://dpick.net/playground/timecapsule/2023-12-25",
+    "https://dpick.net/playground/timecapsule/2022-12-25",
+    "https://dpick.net/playground/timecapsule/2021-12-25",
+    "https://dpick.net/playground/timecapsule/2020-12-25",
+    "https://dpick.net/playground/timecapsule/2019-12-25",
+    "https://dpick.net/playground/timecapsule/2018-12-25",
+    "https://dpick.net/playground/timecapsule/2017-12-25",
+    "https://dpick.net/playground/timecapsule/2016-12-25",
+    "https://dpick.net/playground/timecapsule/2025-12-26",
+    "https://dpick.net/playground/timecapsule/2024-12-26",
+    "https://dpick.net/playground/timecapsule/2023-12-26",
+    "https://dpick.net/playground/timecapsule/2022-12-26",
+    "https://dpick.net/playground/timecapsule/2021-12-26",
+    "https://dpick.net/playground/timecapsule/2020-12-26",
+    "https://dpick.net/playground/timecapsule/2019-12-26",
+    "https://dpick.net/playground/timecapsule/2018-12-26",
+    "https://dpick.net/playground/timecapsule/2017-12-26",
+    "https://dpick.net/playground/timecapsule/2016-12-26",
+    "https://dpick.net/playground/timecapsule/2025-12-27",
+    "https://dpick.net/playground/timecapsule/2024-12-27",
+    "https://dpick.net/playground/timecapsule/2023-12-27",
+    "https://dpick.net/playground/timecapsule/2022-12-27",
+    "https://dpick.net/playground/timecapsule/2021-12-27",
+    "https://dpick.net/playground/timecapsule/2020-12-27",
+    "https://dpick.net/playground/timecapsule/2019-12-27",
+    "https://dpick.net/playground/timecapsule/2018-12-27",
+    "https://dpick.net/playground/timecapsule/2017-12-27",
+    "https://dpick.net/playground/timecapsule/2016-12-27",
+    "https://dpick.net/playground/timecapsule/2025-12-28",
+    "https://dpick.net/playground/timecapsule/2024-12-28",
+    "https://dpick.net/playground/timecapsule/2023-12-28",
+    "https://dpick.net/playground/timecapsule/2022-12-28",
+    "https://dpick.net/playground/timecapsule/2021-12-28",
+    "https://dpick.net/playground/timecapsule/2020-12-28",
+    "https://dpick.net/playground/timecapsule/2019-12-28",
+    "https://dpick.net/playground/timecapsule/2018-12-28",
+    "https://dpick.net/playground/timecapsule/2017-12-28",
+    "https://dpick.net/playground/timecapsule/2016-12-28",
+    "https://dpick.net/playground/timecapsule/2025-12-29",
+    "https://dpick.net/playground/timecapsule/2024-12-29",
+    "https://dpick.net/playground/timecapsule/2023-12-29",
+    "https://dpick.net/playground/timecapsule/2022-12-29",
+    "https://dpick.net/playground/timecapsule/2021-12-29",
+    "https://dpick.net/playground/timecapsule/2020-12-29",
+    "https://dpick.net/playground/timecapsule/2019-12-29",
+    "https://dpick.net/playground/timecapsule/2018-12-29",
+    "https://dpick.net/playground/timecapsule/2017-12-29",
+    "https://dpick.net/playground/timecapsule/2016-12-29",
+    "https://dpick.net/playground/timecapsule/2025-12-30",
+    "https://dpick.net/playground/timecapsule/2024-12-30",
+    "https://dpick.net/playground/timecapsule/2023-12-30",
+    "https://dpick.net/playground/timecapsule/2022-12-30",
+    "https://dpick.net/playground/timecapsule/2021-12-30",
+    "https://dpick.net/playground/timecapsule/2020-12-30",
+    "https://dpick.net/playground/timecapsule/2019-12-30",
+    "https://dpick.net/playground/timecapsule/2018-12-30",
+    "https://dpick.net/playground/timecapsule/2017-12-30",
+    "https://dpick.net/playground/timecapsule/2016-12-30",
+    "https://dpick.net/playground/timecapsule/2025-12-31",
+    "https://dpick.net/playground/timecapsule/2024-12-31",
+    "https://dpick.net/playground/timecapsule/2023-12-31",
+    "https://dpick.net/playground/timecapsule/2022-12-31",
+    "https://dpick.net/playground/timecapsule/2021-12-31",
+    "https://dpick.net/playground/timecapsule/2020-12-31",
+    "https://dpick.net/playground/timecapsule/2019-12-31",
+    "https://dpick.net/playground/timecapsule/2018-12-31",
+    "https://dpick.net/playground/timecapsule/2017-12-31",
+    "https://dpick.net/playground/timecapsule/2016-12-31",
+    "https://dpick.net/playground/timecapsule/2026-01-01",
+    "https://dpick.net/playground/timecapsule/2025-01-01",
+    "https://dpick.net/playground/timecapsule/2024-01-01",
+    "https://dpick.net/playground/timecapsule/2023-01-01",
+    "https://dpick.net/playground/timecapsule/2022-01-01",
+    "https://dpick.net/playground/timecapsule/2021-01-01",
+    "https://dpick.net/playground/timecapsule/2020-01-01",
+    "https://dpick.net/playground/timecapsule/2019-01-01",
+    "https://dpick.net/playground/timecapsule/2018-01-01",
+    "https://dpick.net/playground/timecapsule/2017-01-01",
+    "https://dpick.net/playground/timecapsule/2016-01-01",
+    "https://dpick.net/playground/timecapsule/2026-01-02",
+    "https://dpick.net/playground/timecapsule/2025-01-02",
+    "https://dpick.net/playground/timecapsule/2024-01-02",
+    "https://dpick.net/playground/timecapsule/2023-01-02",
+    "https://dpick.net/playground/timecapsule/2022-01-02",
+    "https://dpick.net/playground/timecapsule/2021-01-02",
+    "https://dpick.net/playground/timecapsule/2020-01-02",
+    "https://dpick.net/playground/timecapsule/2019-01-02",
+    "https://dpick.net/playground/timecapsule/2018-01-02",
+    "https://dpick.net/playground/timecapsule/2017-01-02",
+    "https://dpick.net/playground/timecapsule/2016-01-02",
+    "https://dpick.net/playground/timecapsule/2026-01-03",
+    "https://dpick.net/playground/timecapsule/2025-01-03",
+    "https://dpick.net/playground/timecapsule/2024-01-03",
+    "https://dpick.net/playground/timecapsule/2023-01-03",
+    "https://dpick.net/playground/timecapsule/2022-01-03",
+    "https://dpick.net/playground/timecapsule/2021-01-03",
+    "https://dpick.net/playground/timecapsule/2020-01-03",
+    "https://dpick.net/playground/timecapsule/2019-01-03",
+    "https://dpick.net/playground/timecapsule/2018-01-03",
+    "https://dpick.net/playground/timecapsule/2017-01-03",
+    "https://dpick.net/playground/timecapsule/2016-01-03",
+    "https://dpick.net/playground/timecapsule/2026-01-04",
+    "https://dpick.net/playground/timecapsule/2025-01-04",
+    "https://dpick.net/playground/timecapsule/2024-01-04",
+    "https://dpick.net/playground/timecapsule/2023-01-04",
+    "https://dpick.net/playground/timecapsule/2022-01-04",
+    "https://dpick.net/playground/timecapsule/2021-01-04",
+    "https://dpick.net/playground/timecapsule/2020-01-04",
+    "https://dpick.net/playground/timecapsule/2019-01-04",
+    "https://dpick.net/playground/timecapsule/2018-01-04",
+    "https://dpick.net/playground/timecapsule/2017-01-04",
+    "https://dpick.net/playground/timecapsule/2016-01-04",
+    "https://dpick.net/playground/timecapsule/2026-01-05",
+    "https://dpick.net/playground/timecapsule/2025-01-05",
+    "https://dpick.net/playground/timecapsule/2024-01-05",
+    "https://dpick.net/playground/timecapsule/2023-01-05",
+    "https://dpick.net/playground/timecapsule/2022-01-05",
+    "https://dpick.net/playground/timecapsule/2021-01-05",
+    "https://dpick.net/playground/timecapsule/2020-01-05",
+    "https://dpick.net/playground/timecapsule/2019-01-05",
+    "https://dpick.net/playground/timecapsule/2018-01-05",
+    "https://dpick.net/playground/timecapsule/2017-01-05",
+    "https://dpick.net/playground/timecapsule/2016-01-05",
+    "https://dpick.net/playground/timecapsule/2026-01-06",
+    "https://dpick.net/playground/timecapsule/2025-01-06",
+    "https://dpick.net/playground/timecapsule/2024-01-06",
+    "https://dpick.net/playground/timecapsule/2023-01-06",
+    "https://dpick.net/playground/timecapsule/2022-01-06",
+    "https://dpick.net/playground/timecapsule/2021-01-06",
+    "https://dpick.net/playground/timecapsule/2020-01-06",
+    "https://dpick.net/playground/timecapsule/2019-01-06",
+    "https://dpick.net/playground/timecapsule/2018-01-06",
+    "https://dpick.net/playground/timecapsule/2017-01-06",
+    "https://dpick.net/playground/timecapsule/2016-01-06",
+    "https://dpick.net/playground/timecapsule/2026-01-07",
+    "https://dpick.net/playground/timecapsule/2025-01-07",
+    "https://dpick.net/playground/timecapsule/2024-01-07",
+    "https://dpick.net/playground/timecapsule/2023-01-07",
+    "https://dpick.net/playground/timecapsule/2022-01-07",
+    "https://dpick.net/playground/timecapsule/2021-01-07",
+    "https://dpick.net/playground/timecapsule/2020-01-07",
+    "https://dpick.net/playground/timecapsule/2019-01-07",
+    "https://dpick.net/playground/timecapsule/2018-01-07",
+    "https://dpick.net/playground/timecapsule/2017-01-07",
+    "https://dpick.net/playground/timecapsule/2016-01-07"
+   ]
+  },
+  "recommendedHandling": {
+   "priority": "P0",
+   "recommendedOption": "sitemap 192개 제거 + 192개 URL HTTP 410 Gone(+noindex 메타)",
+   "options": [
+    {
+     "option": "410 Gone + noindex 메타",
+     "status": "권장(기본)",
+     "indexRemovalSpeed": "빠름",
+     "note": "영구 비노출이 확정된 상태에 맞는 가장 명확한 신호. 200 응답을 410으로 전환하고 HTML 에 `<meta name=\"robots\" content=\"noindex\">` 를 넣어도 무해. 허브는 404 유지."
+    },
+    {
+     "option": "200 + noindex, follow",
+     "status": "대안(페이지를 계속 보여줘야 할 때만)",
+     "indexRemovalSpeed": "중간",
+     "note": "sitemap 에서는 반드시 제거. canonical 은 self 유지. GSC 색인 제거는 410 보다 느림."
+    },
+    {
+     "option": "301 리다이렉트",
+     "status": "현재 불가(대체 허브 없음)",
+     "indexRemovalSpeed": "빠름",
+     "note": "같은 주제의 대체 페이지가 200 으로 존재할 때만 사용. 현재 `/playground/timecapsule` 허브는 404 이므로 301 대상으로 사용 금지. 전용 허브가 복구되면 192개 → 허브 301 가능."
+    },
+    {
+     "option": "404",
+     "status": "비권장",
+     "indexRemovalSpeed": "중간",
+     "note": "410 보다 약한 신호."
+    },
+    {
+     "option": "robots.txt Disallow",
+     "status": "금지",
+     "indexRemovalSpeed": "불가",
+     "note": "크롤러가 noindex·410 을 읽지 못해 색인에서 제거되지 않음."
+    }
+   ],
+   "steps": [
+    "sitemap.xml 생성 로직에서 `/playground/timecapsule/` 192개 `<url>` 블록을 통째로 제거한다(각 블록의 ko·x-default `xhtml:link` 2줄 포함). 나머지 648개 URL 은 그대로 둔다.",
+    "192개 URL 응답을 HTTP 410 Gone 으로 전환하고 응답 HTML 에 `<meta name=\"robots\" content=\"noindex\">` 를 넣는다. 페이지 유지가 필요하면 410 대신 200 + `noindex, follow` 를 쓰고 sitemap 에서는 제거한다.",
+    "robots.txt 에 `/playground/timecapsule/` Disallow 를 추가하지 않는다(noindex·410 신호 전달을 위해 크롤 허용 유지).",
+    "llms.txt·llms-full.txt 의 타임캡슐 문구·링크도 함께 정리한다(아래 llmsTxt 섹션).",
+    "배포 후 robots.txt·sitemap.xml 캐시를 purge 하고, Search Console 에서 sitemap-index.xml·sitemap.xml 을 재제출한다. 색인 급제거가 필요하면 URL 삭제 도구는 보조로만 사용한다.",
+    "검증: sitemap.xml `<loc>` 648개·`timecapsule` 0건·중복 0, 192개 URL 전부 410 또는 noindex, 허브 404 유지."
+   ],
+   "verificationCommands": [
+    "curl -s https://dpick.net/sitemap.xml | grep -c '<loc>'   # 기대: 648",
+    "curl -s https://dpick.net/sitemap.xml | grep -c 'playground/timecapsule'   # 기대: 0",
+    "curl -s https://dpick.net/robots.txt   # 기대: Sitemap 줄 2개, sitemap-timecapsule-intl 없음",
+    "curl -s -o /dev/null -w '%{http_code}\\n' https://dpick.net/playground/timecapsule/12-22   # 기대: 410(또는 200이면 noindex 메타)"
+   ]
+  }
+ },
+ "adsTxt": {
+  "url": "https://dpick.net/ads.txt",
+  "live": {
+   "http": 200,
+   "bytes": 139,
+   "sha256": "72c7020bc82a1d033603f9437fdc611cbdecda4abb49f1f81bf68245f4fd8abd",
+   "contentType": "text/plain; charset=utf-8",
+   "cacheControl": "public, max-age=0, must-revalidate",
+   "etag": "e1cf0bcb7608f75a46f7f4cf623d126f",
+   "content": "# 디픽넷 (DPick) ads.txt\n# Google AdSense 게시자 ID: pub-5722243248301893\ngoogle.com, pub-5722243248301893, DIRECT, f08c47fec0942fa0\n",
+   "commentLines": [
+    "# 디픽넷 (DPick) ads.txt",
+    "# Google AdSense 게시자 ID: pub-5722243248301893"
+   ],
+   "entryLines": [
+    "google.com, pub-5722243248301893, DIRECT, f08c47fec0942fa0"
+   ],
+   "entryCount": 1,
+   "parsedEntry": {
+    "domain": "google.com",
+    "publisherId": "pub-5722243248301893",
+    "relationship": "DIRECT",
+    "certificationAuthorityId": "f08c47fec0942fa0"
+   },
+   "status": "유효 — 변경 불필요(현행 유지)"
+  },
+  "checks": {
+   "singleRecord": true,
+   "singlePublisherId": false,
+   "publisherIdMatchesPage": true,
+   "pageCaPubIds": [
+    "ca-pub-5722243248301893"
+   ],
+   "adsenseScriptTagPresentOnHome": true,
+   "adsenseScriptTagCount": 1,
+   "adsenseScriptUrl": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5722243248301893",
+   "httpsNoRedirect": true,
+   "piiOrPersonalInfoHits": 0,
+   "pagesDevSamePathHttp": 200,
+   "note": "AdSense 게시자 ID·계정 측 승인 상태는 공개 HTML 로 확인 불가 — AdSense 대시보드에서 게시자 ID 일치와 ads.txt 상태를 최종 확인해야 한다."
+  },
+  "preApprovalChecklist": [
+   {
+    "id": "ADS-PRE-1",
+    "priority": "P1",
+    "item": "ads.txt 는 현행 그대로 유지(변경 0). 배포 시 예전 파일로 덮어쓰지 말 것.",
+    "acceptance": "sha256 72c7020b… (139 B) 유지"
+   },
+   {
+    "id": "ADS-PRE-2",
+    "priority": "P1",
+    "item": "`https://dpick.net/ads.txt` HTTP 200·`text/plain`·리다이렉트 없음 재확인.",
+    "acceptance": "curl -I 200, location 없음"
+   },
+   {
+    "id": "ADS-PRE-3",
+    "priority": "P1",
+    "item": "게시자 ID `pub-5722243248301893` 가 AdSense 대시보드의 게시자 ID·페이지 `ca-pub-5722243248301893`·홈 AdSense 스크립트와 모두 일치하는지 확인.",
+    "acceptance": "3자 일치"
+   },
+   {
+    "id": "ADS-PRE-4",
+    "priority": "P1",
+    "item": "AdSense 사이트 목록에 `dpick.net` 이 등록·소유권 확인됐는지 확인.",
+    "acceptance": "대시보드 사이트 상태 확인"
+   },
+   {
+    "id": "ADS-PRE-5",
+    "priority": "P1",
+    "item": "`dpick.pages.dev/ads.txt` 가 200(리다이렉트 없음)으로 중복 응답 → 301 → dpick.net 으로 정리 권장(robots·sitemap·llms 동일).",
+    "acceptance": "pages.dev 기술 파일 301"
+   },
+   {
+    "id": "ADS-PRE-6",
+    "priority": "P1",
+    "item": "ads.txt 에 실명·개인 이메일·전화·기타 개인정보 0건인지 재확인(현재 주석 2줄 + google.com 레코드 1줄뿐).",
+    "acceptance": "PII 0"
+   }
+  ],
+  "postApprovalChecklist": [
+   {
+    "id": "ADS-POST-1",
+    "priority": "P1",
+    "item": "AdSense > 사이트 > ads.txt 상태가 '승인됨(Authorized)' 로 바뀌는지 확인(보통 24~48시간).",
+    "acceptance": "Authorized"
+   },
+   {
+    "id": "ADS-POST-2",
+    "priority": "P1",
+    "item": "ads.txt 내용·단일 google.com DIRECT 레코드 유지. 타사 판매자 줄·자동 생성 줄이 끼어들지 않게 고정.",
+    "acceptance": "파일 불변"
+   },
+   {
+    "id": "ADS-POST-3",
+    "priority": "P1",
+    "item": "모든 페이지에 `ca-pub-5722243248301893` 스크립트 1회 로드·광고 슬롯 정상·Policy Center 위반 0 확인.",
+    "acceptance": "정책 센터 0"
+   },
+   {
+    "id": "ADS-POST-4",
+    "priority": "P2",
+    "item": "월 1회 `/ads.txt`·`/robots.txt`·`/sitemap.xml`·`/llms.txt` HTTP 200·MIME·내용 재점검.",
+    "acceptance": "월간 점검 기록"
+   }
+  ]
+ },
+ "llmsTxt": {
+  "urls": [
+   "https://dpick.net/llms.txt",
+   "https://dpick.net/llms-full.txt"
+  ],
+  "live": {
+   "llms.txt": {
+    "bytes": 194198,
+    "lines": 816,
+    "sha256": "79a8ac97778ddbdaed5795c1d9d6343ea496ff1e51b0e7b7efd10583bf896995",
+    "dpickUrls": 624,
+    "dpickUniqueUrls": 590,
+    "timecapsuleMentions": 5,
+    "timecapsuleDistinctUrls": 1,
+    "timecapsuleUrls": [
+     "https://dpick.net/playground/timecapsule/12-26"
+    ],
+    "http": 200,
+    "contentType": "text/plain; charset=utf-8",
+    "cacheControl": "public, max-age=0, must-revalidate",
+    "etag": "dcf68904355f14470c88d2c4ecc7edc4",
+    "baseDate": "2026-12-30 (KST)",
+    "internalNameOrPiiHits": 0
+   },
+   "llms-full.txt": {
+    "bytes": 69058,
+    "lines": 545,
+    "sha256": "3ef77c0931e332204a1016f87a88c80a91394fa10eeb1e63578b7f486e9a7412",
+    "dpickUrls": 338,
+    "dpickUniqueUrls": 286,
+    "timecapsuleMentions": 22,
+    "timecapsuleDistinctUrls": 17,
+    "timecapsuleUrls": [
+     "https://dpick.net/playground/timecapsule/01-01",
+     "https://dpick.net/playground/timecapsule/01-02",
+     "https://dpick.net/playground/timecapsule/01-03",
+     "https://dpick.net/playground/timecapsule/01-04",
+     "https://dpick.net/playground/timecapsule/01-05",
+     "https://dpick.net/playground/timecapsule/01-06",
+     "https://dpick.net/playground/timecapsule/01-07",
+     "https://dpick.net/playground/timecapsule/12-22",
+     "https://dpick.net/playground/timecapsule/12-23",
+     "https://dpick.net/playground/timecapsule/12-24",
+     "https://dpick.net/playground/timecapsule/12-25",
+     "https://dpick.net/playground/timecapsule/12-26",
+     "https://dpick.net/playground/timecapsule/12-27",
+     "https://dpick.net/playground/timecapsule/12-28",
+     "https://dpick.net/playground/timecapsule/12-29",
+     "https://dpick.net/playground/timecapsule/12-30",
+     "https://dpick.net/playground/timecapsule/12-31"
+    ],
+    "http": 200,
+    "contentType": "text/plain; charset=utf-8",
+    "baseDate": "2026-12-30 (KST)",
+    "internalNameOrPiiHits": 0,
+    "personNameHandleHits": 0,
+    "personalMailOrPhoneHits": 0
+   },
+   "note": "llms.txt 는 AdSense 승인 필수 파일은 아니지만 AI 검색·인용 유입용 공개 안내 문서다. 내부 인명·팀명·개인정보 0건(단어 경계 기준), 평문 이메일·전화 0건."
+  },
+  "findings": [
+   {
+    "id": "LLMS-1",
+    "priority": "P1",
+    "summary": "llms.txt 에 타임캡슐 문구 5곳·타임캡슐 날짜 URL 1개(12-26 예시) 참조 잔존",
+    "evidence": "151번째 줄 섹션 제목, 154번째 줄 '찾는 질문' 문구, 155번째 줄 대표 URL 설명, 165~168번째 줄 '타임캡슐 — 1년 전·10년 전 오늘의 기록' 항목 전체, 167번째 줄 예시 URL https://dpick.net/playground/timecapsule/12-26",
+    "recommendation": "타임캡슐 관련 문구·날짜 URL 참조를 제거하거나 '운영 종료' 로 중립화. 나머지 놀이터 도구 목록은 유지. 기준일도 빌드 기준일로 갱신."
+   },
+   {
+    "id": "LLMS-2",
+    "priority": "P2",
+    "summary": "llms-full.txt 에 타임캡슐 참조 22곳·날짜 URL 17개 잔존 + 사이트맵 URL 수 표기 불일치(1,030 URL)",
+    "evidence": "타임캡슐 표 행 1개, 도구 번호 목록 4번 항목, '타임캡슐 17개 날짜별 페이지' 섹션과 17개 URL 목록, FAQ 10번 항목. 머리말 '사이트맵: https://dpick.net/sitemap.xml (1030 URL, 2026-12-30 기준)' 은 실측(메인 840 + 상세 223 = 1,063 URL)과 불일치.",
+    "recommendation": "타임캡슐 항목·17개 URL·FAQ 10번을 제거하고 번호를 다시 매긴다. 사이트맵 URL 수는 192개 제거 후 메인 648 + 상세 223 = 871 로 갱신하거나 숫자 표기를 뺀다. 기준일 갱신."
+   },
+   {
+    "id": "LLMS-3",
+    "priority": "P2",
+    "summary": "기준일 2026-12-30 고정",
+    "evidence": "두 파일 모두 '기준일: 2026-12-30 (KST)'",
+    "recommendation": "빌드마다 자동 갱신되는 기준일로 교체."
+   }
+  ],
+  "recommendedEdits": [
+   {
+    "target": "llms.txt",
+    "action": "타임캡슐 문구·섹션 제거",
+    "detail": "151·154·155번째 줄의 '타임캡슐' 표현을 빼고, 165~168번째 줄 타임캡슐 항목 블록(날짜 URL 예시 포함)을 삭제. '17개 날짜 페이지' 언급 삭제."
+   },
+   {
+    "target": "llms-full.txt",
+    "action": "타임캡슐 표·목록·섹션·FAQ 제거",
+    "detail": "표의 타임캡슐 행 삭제, 도구 번호 목록 4번 항목 삭제 후 4~15번 재번호, '타임캡슐 17개 날짜별 페이지' 섹션(17개 URL) 삭제, FAQ 10번 삭제 후 재번호."
+   },
+   {
+    "target": "llms.txt · llms-full.txt",
+    "action": "머리말 갱신",
+    "detail": "기준일을 빌드 기준일로 갱신. llms-full 머리말 사이트맵 URL 수(1030 URL)를 871 URL(메인 648 + 상세 223)로 고치거나 숫자를 뺀다."
+   },
+   {
+    "target": "llms.txt · llms-full.txt",
+    "action": "PII·내부 명칭 재확인",
+    "detail": "수정 후 실명·전화·개인 이메일·거주지·내부 인명·팀명 0건인지 스캔."
+   }
+  ],
+  "preApprovalChecklist": [
+   {
+    "id": "LLMS-PRE-1",
+    "priority": "P1",
+    "item": "타임캡슐 문구·URL 참조 제거(5곳/1개 → 0, 22곳/17개 → 0).",
+    "acceptance": "grep -ciE '타임캡슐|timecapsule' llms.txt llms-full.txt = 0"
+   },
+   {
+    "id": "LLMS-PRE-2",
+    "priority": "P2",
+    "item": "기준일·사이트맵 URL 수 표기를 실측과 일치시킨다.",
+    "acceptance": "871 URL 또는 숫자 생략, 기준일=빌드일"
+   },
+   {
+    "id": "LLMS-PRE-3",
+    "priority": "P2",
+    "item": "llms.txt·llms-full.txt HTTP 200·text/plain·리다이렉트 없음 유지.",
+    "acceptance": "200"
+   },
+   {
+    "id": "LLMS-PRE-4",
+    "priority": "P1",
+    "item": "공개 문서에 실명·개인 이메일·전화·거주지·내부 인명 0건 재확인.",
+    "acceptance": "스캔 0"
+   },
+   {
+    "id": "LLMS-PRE-5",
+    "priority": "P2",
+    "item": "초대 랜딩 Q&A 등 공개 안내 문구는 유지하되 대가성 고지·공식 페이지 아님 표시가 있는지 확인.",
+    "acceptance": "고지 유지"
+   }
+  ],
+  "postApprovalChecklist": [
+   {
+    "id": "LLMS-POST-1",
+    "priority": "P2",
+    "item": "빌드마다 llms.txt·llms-full.txt 가 자동 갱신되는지 확인하고, 타임캡슐 격리 상태가 유지되는지 월 1회 점검.",
+    "acceptance": "타임캡슐 참조 0"
+   },
+   {
+    "id": "LLMS-POST-2",
+    "priority": "P2",
+    "item": "llms 문서 링크 중 404·리다이렉트 대상이 없는지 분기별 점검.",
+    "acceptance": "깨진 링크 0"
+   }
+  ]
+ },
+ "policyPages": {
+  "checkedAtKst": "2026-12-31 06:24~06:30 KST",
+  "auditBasis": "f6e7e5ac 감사 기준 7종(/about · /privacy · /terms · /contact · /robots.txt · /ads.txt · /sitemap.xml) + 보조 /copyright",
+  "pages": [
+   {
+    "order": 1,
+    "path": "/about",
+    "label": "서비스 소개(소개·수집 출처·저작권 및 운영 원칙·광고 및 제휴 안내·면책)",
+    "http": 200,
+    "bytes": 58511,
+    "contentType": "text/html; charset=utf-8",
+    "title": "서비스 소개 | 디픽넷",
+    "robotsMeta": "index, follow, max-image-preview:large",
+    "canonical": "https://dpick.net/about",
+    "lastUpdated": "2026-12-27",
+    "effective": null,
+    "captcha": "해당 없음(페이지에 이메일 버튼 없음)",
+    "piiHits": 0,
+    "realNameHits": 0,
+    "personalEmailHits": 0,
+    "notes": "최종 업데이트 2026년 12월 27일. '광고 및 제휴 안내' 섹션에 Google AdSense·쿠팡 파트너스·링크프라이스·클룩·티켓츠·아이랄로·트립닷컴·알리익스프레스 제휴 수수료 고지, '광고주가 콘텐츠를 결정하지 않음' 명시."
+   },
+   {
+    "order": 2,
+    "path": "/privacy",
+    "label": "개인정보처리방침(제3자 쿠키·맞춤형 광고 안내)",
+    "http": 200,
+    "bytes": 45199,
+    "contentType": "text/html; charset=utf-8",
+    "title": "개인정보처리방침 | 디픽넷",
+    "robotsMeta": "index, follow, max-image-preview:large",
+    "canonical": "https://dpick.net/privacy",
+    "lastUpdated": "2026-12-27",
+    "effective": "2026-12-22",
+    "captcha": "유지 — '이메일 보기 (보안문자 확인)' + email-guard.js",
+    "piiHits": 0,
+    "realNameHits": 0,
+    "personalEmailHits": 0,
+    "notes": "§3 쿠키 및 유사 기술, §4 제3자 서비스 및 광고에 Google AdSense 제3자 쿠키·맞춤형 광고·Google 광고 설정 거부 안내 포함. §8 보호책임자 '디픽넷 운영책임자(대표)'·운영팀·보안문자 이메일만 기재."
+   },
+   {
+    "order": 3,
+    "path": "/terms",
+    "label": "이용약관(제7조 광고 및 제휴 포함)",
+    "http": 200,
+    "bytes": 42134,
+    "contentType": "text/html; charset=utf-8",
+    "title": "이용약관 | 디픽넷",
+    "robotsMeta": "index, follow, max-image-preview:large",
+    "canonical": "https://dpick.net/terms",
+    "lastUpdated": "2026-12-27",
+    "effective": "2026-12-01",
+    "captcha": "유지 — '이메일 보기(보안문자 확인)' + email-guard.js",
+    "piiHits": 0,
+    "realNameHits": 0,
+    "personalEmailHits": 0,
+    "notes": "제7조(광고 및 제휴)에 Google AdSense 등 제3자 광고·제휴마케팅 수수료 고지, 거래 당사자 아님 명시. 제10조 문의처는 보안문자 이메일·/contact 안내."
+   },
+   {
+    "order": 4,
+    "path": "/contact",
+    "label": "문의하기(이메일 문의·문의 유형별 안내·운영 정보)",
+    "http": 200,
+    "bytes": 36485,
+    "contentType": "text/html; charset=utf-8",
+    "title": "문의하기 | 디픽넷",
+    "robotsMeta": "index, follow, max-image-preview:large",
+    "canonical": "https://dpick.net/contact",
+    "lastUpdated": null,
+    "effective": null,
+    "captcha": "유지 — canvas 보안문자(email-guard.js 200·16,951 B), 평문 이메일 0",
+    "piiHits": 0,
+    "realNameHits": 0,
+    "personalEmailHits": 0,
+    "notes": "페이지 내 갱신일 표기 없음. '운영팀 · 평일 기준 1~2일 이내 답변', '이메일 보기 (보안문자 확인)' 버튼, 문의 유형별 안내(수집 제외·저작권·계산기 오류·광고·제휴)."
+   },
+   {
+    "order": 5,
+    "path": "/robots.txt",
+    "label": "크롤링 정책(robots.txt)",
+    "http": 200,
+    "bytes": 1321,
+    "contentType": "text/plain; charset=utf-8",
+    "title": null,
+    "robotsMeta": null,
+    "canonical": null,
+    "lastUpdated": null,
+    "effective": null,
+    "captcha": "해당 없음",
+    "piiHits": 0,
+    "realNameHits": 0,
+    "personalEmailHits": 0,
+    "notes": "10개 User-agent 그룹, Allow /, 운영자 전용 경로 Disallow 1줄. 위 robotsTxt.patch 로 빈 사이트맵 참조 1줄 제거."
+   },
+   {
+    "order": 6,
+    "path": "/ads.txt",
+    "label": "AdSense 게시자 승인(ads.txt)",
+    "http": 200,
+    "bytes": 139,
+    "contentType": "text/plain; charset=utf-8",
+    "title": null,
+    "robotsMeta": null,
+    "canonical": null,
+    "lastUpdated": null,
+    "effective": null,
+    "captcha": "해당 없음",
+    "piiHits": 0,
+    "realNameHits": 0,
+    "personalEmailHits": 0,
+    "notes": "google.com, pub-5722243248301893, DIRECT, f08c47fec0942fa0 — 페이지 ca-pub-5722243248301893 일치. 변경 불필요."
+   },
+   {
+    "order": 7,
+    "path": "/sitemap.xml",
+    "label": "사이트맵(sitemap.xml)",
+    "http": 200,
+    "bytes": 286717,
+    "contentType": "application/xml; charset=utf-8",
+    "title": null,
+    "robotsMeta": null,
+    "canonical": null,
+    "lastUpdated": "2026-12-30",
+    "effective": null,
+    "captcha": "해당 없음",
+    "piiHits": 0,
+    "realNameHits": 0,
+    "personalEmailHits": 0,
+    "notes": "max <lastmod> 2026-12-30. 840 URL·중복 0·192개 타임캡슐 URL 포함 → 위 sitemap.timecapsuleRemoval 대로 제거."
+   }
+  ],
+  "addenda": {
+   "copyright": {
+    "path": "/copyright",
+    "label": "저작권·게시 중단 안내(보조)",
+    "http": 200,
+    "bytes": 70263,
+    "contentType": "text/html; charset=utf-8",
+    "title": "저작권·게시 중단 안내 | 디픽넷 (DPick)",
+    "robotsMeta": "index, follow, max-image-preview:large",
+    "canonical": "https://dpick.net/copyright",
+    "lastUpdated": "2026-12-27",
+    "captcha": "해당 없음(평문 이메일 0 · '문의하기 페이지의 이메일 보기 버튼' 안내)",
+    "piiHits": 0,
+    "realNameHits": 0,
+    "personalEmailHits": 0,
+    "notes": "최종 업데이트 2026년 12월 27일. 단독 HTML·외부 스크립트 없음. HTML 소스에 `{{CONTACT_EMAIL}}`·`{{TAKEDOWN_FORM_URL}}` 템플릿 플레이스홀더가 남아 있고 JS로 숨김 처리되지만, 비JS 크롤러/스니펫에는 `{{CONTACT_EMAIL}}` 문자열이 보일 수 있어 서버 치환 또는 fallback 기본 표시 권장(P2)."
+   },
+   "disclosureAndEditorial": {
+    "note": "'제휴/광고 고지'와 '편집 원칙'은 독립 URL 페이지가 아니라 기존 정책 페이지 안의 섹션으로 제공된다. 별도 경로(/disclosure, /editorial, /ethics, /advertising, /ad-policy, /editorial-policy)는 HTTP 404 로 확인됐다. AdSense 필수 페이지 충족에는 문제 없음.",
+    "standaloneProbe404": [
+     "/disclosure",
+     "/editorial",
+     "/ethics",
+     "/advertising",
+     "/ad-policy",
+     "/editorial-policy"
+    ],
+    "disclosureLocations": [
+     {
+      "path": "/about",
+      "section": "광고 및 제휴 안내",
+      "content": "Google AdSense 광고·쿠팡 파트너스·링크프라이스·클룩·티켓츠·아이랄로·트립닷컴·알리익스프레스 제휴마케팅 수수료 고지, 광고·제휴 영역 표시, 광고주가 콘텐츠를 결정하지 않음."
+     },
+     {
+      "path": "/privacy",
+      "section": "§3 쿠키 및 유사 기술 · §4 제3자 서비스 및 광고",
+      "content": "Google AdSense 제3자 쿠키·이전 방문 기록 기반 맞춤형 광고·Google 광고 설정에서 거부 안내, 쿠팡 파트너스·Cloudflare 고지."
+     },
+     {
+      "path": "/terms",
+      "section": "제7조 (광고 및 제휴)",
+      "content": "제3자 광고·제휴마케팅 수수료 고지, 거래 당사자 아님 명시."
+     },
+     {
+      "path": "/contact",
+      "section": "문의 유형별 안내 — 광고·제휴",
+      "content": "광고·제휴 문의 안내."
+     }
+    ],
+    "editorialLocations": [
+     {
+      "path": "/about",
+      "section": "저작권 및 운영 원칙",
+      "content": "자체 콘텐츠와 외부 커뮤니티 링크 피드 구분, 제목·출처·원문 링크만 표시, 본문·댓글·AI 요약 저장·재게시 금지, 이미지 미리보기 원칙, 성인·혐오·불법·개인정보 노출 자동 필터."
+     },
+     {
+      "path": "/copyright",
+      "section": "1~6장",
+      "content": "디픽넷이 보여 주는 것·화제 이슈 묶음·외부 이미지 미리보기 5원칙·저작권과 책임·게시 중단/썸네일 숨김 요청·사이트 수집 제외 요청·온라인 문의 접수."
+     },
+     {
+      "path": "/terms",
+      "section": "제5조 (저작권 및 원문 권리)",
+      "content": "원문 권리 존중·게시 중단 절차."
+     }
+    ]
+   },
+   "captcha": {
+    "maintained": true,
+    "contactEmailGuardScript": "/assets/js/email-guard.js",
+    "contactEmailGuardHttp": 200,
+    "contactEmailGuardBytes": 16951,
+    "configJsHttp": 200,
+    "configJsBytes": 31170,
+    "contactEmailObfPresent": true,
+    "plainEmailInPolicyPages": 0,
+    "note": "문의 이메일은 config.js 의 contactEmailObf(XOR+base64) 값만 있고 HTML·평문 소스에 없음. /contact·/privacy·/terms 는 email-guard.js 로드, /copyright 는 평문 없이 /contact 안내."
+   },
+   "knownResidualsFromAudit": [
+    "f6e7e5ac P1: 홈 푸터 문구가 오리지널 디픽매거진·AI 이미지 고지와 표현이 어긋남(약관 제5조에는 오리지널 언급 있음) — 이 패치 범위 밖, 별도 카피 수정 권장.",
+    "f6e7e5ac P1: /copyright 템플릿 플레이스홀더 `{{CONTACT_EMAIL}}` 비JS 노출 가능(P2)."
+   ]
+  },
+  "piiRecheck": {
+   "checkedAtKst": "2026-12-31 06:24~06:30 KST",
+   "scope": [
+    "/about",
+    "/privacy",
+    "/terms",
+    "/contact",
+    "/copyright",
+    "/robots.txt",
+    "/ads.txt",
+    "/llms.txt",
+    "/llms-full.txt",
+    "/sitemap.xml",
+    "/sitemap-index.xml",
+    "/assets/js/config.js"
+   ],
+   "method": "응답 본문·HTML·스크립트 대상: 전화번호 패턴, 개인 메일 도메인 패턴, 일반 이메일 패턴, 실명·핸들·거주지명 키워드, 내부 인명·팀명 키워드 검사. (검사 키워드 목록은 산출물에 적지 않는다.)",
+   "realNameHits": 0,
+   "phoneHits": 0,
+   "personalEmailHits": 0,
+   "residenceHits": 0,
+   "internalNameHits": 0,
+   "plainContactEmailHits": 0,
+   "captchaMaintained": true,
+   "evidenceNote": "정책 페이지 5종·기술 파일 4종·config.js 모두 0건. 문의 이메일은 contactEmailObf(XOR+base64)로만 존재하고 보안문자 통과 후 표시."
+  }
+ },
+ "adsenseChecklist": {
+  "beforeApproval": [
+   {
+    "id": "PRE-01",
+    "priority": "P0",
+    "area": "robots.txt",
+    "item": "빈 `sitemap-timecapsule-intl.xml` 참조 1줄 제거(robotsTxt.patch), `sitemap.xml`·`sitemap-index.xml` 2줄 유지.",
+    "acceptance": "실서비스 200, Sitemap 줄 2개, sitemap-timecapsule-intl 0회, CF 캐시 purge 후 확인"
+   },
+   {
+    "id": "PRE-02",
+    "priority": "P0",
+    "area": "sitemap.xml",
+    "item": "한국어 타임캡슐 192개 `<url>` 블록 제거(ko·x-default xhtml:link 포함), 나머지 648개 유지.",
+    "acceptance": "`<loc>` 648개, `playground/timecapsule` 0회, 중복 0, XML 유효, HTTP 200"
+   },
+   {
+    "id": "PRE-03",
+    "priority": "P0",
+    "area": "타임캡슐 192 URL",
+    "item": "192개 URL 을 HTTP 410 Gone(+noindex 메타)으로 전환(페이지 유지 필요 시 200+noindex, follow). robots.txt Disallow 추가 금지.",
+    "acceptance": "192/192 410 또는 noindex, 허브 /playground/timecapsule 404 유지, GSC sitemap 재제출"
+   },
+   {
+    "id": "PRE-04",
+    "priority": "P0",
+    "area": "llms.txt",
+    "item": "llms.txt·llms-full.txt 의 타임캡슐 문구·날짜 URL 참조 제거(5/1 → 0, 22/17 → 0), 기준일·사이트맵 URL 수 갱신.",
+    "acceptance": "grep 0/0, HTTP 200"
+   },
+   {
+    "id": "PRE-05",
+    "priority": "P1",
+    "area": "ads.txt",
+    "item": "현행 유지(변경 0). `pub-5722243248301893` = 페이지 `ca-pub-5722243248301893`, 200·no redirect·text/plain, AdSense 대시보드 게시자 ID 일치 확인.",
+    "acceptance": "3자 일치·파일 불변"
+   },
+   {
+    "id": "PRE-06",
+    "priority": "P1",
+    "area": "정책 페이지 7종",
+    "item": "7/7 HTTP 200 · PII 0 · 보안문자 유지 · privacy 의 AdSense 제3자 쿠키·맞춤형 광고·거부 안내 유지 재확인.",
+    "acceptance": "확인표 7/7 200"
+   },
+   {
+    "id": "PRE-07",
+    "priority": "P1",
+    "area": "중복 호스트",
+    "item": "dpick.pages.dev 의 /ads.txt·/robots.txt·/sitemap.xml·/llms.txt 가 200 으로 응답 → 301 → dpick.net 규칙 추가.",
+    "acceptance": "4경로 301"
+   },
+   {
+    "id": "PRE-08",
+    "priority": "P1",
+    "area": "PII 재확인",
+    "item": "정책·기술 파일·llms 에 실명·전화·개인 이메일·거주지·내부 인명 0건 재확인.",
+    "acceptance": "스캔 0건"
+   },
+   {
+    "id": "PRE-09",
+    "priority": "P2",
+    "area": "/copyright",
+    "item": "`{{CONTACT_EMAIL}}` 플레이스홀더 비JS 노출 제거(서버 치환 또는 fallback 기본 표시).",
+    "acceptance": "라이브 HTML 평문 플레이스홀더 0"
+   },
+   {
+    "id": "PRE-10",
+    "priority": "P2",
+    "area": "Search Console",
+    "item": "도메인 속성 확인·sitemap-index.xml 제출·192개 URL 색인 제거 모니터링.",
+    "acceptance": "제출 완료·색인 감소 확인"
+   }
+  ],
+  "afterApproval": [
+   {
+    "id": "POST-01",
+    "priority": "P1",
+    "area": "ads.txt",
+    "item": "AdSense > 사이트 > ads.txt 상태 '승인됨(Authorized)' 확인(최대 24~48시간).",
+    "acceptance": "Authorized"
+   },
+   {
+    "id": "POST-02",
+    "priority": "P1",
+    "area": "ads.txt",
+    "item": "ads.txt 내용·단일 google.com DIRECT 레코드 불변 유지, 타 줄 추가 금지.",
+    "acceptance": "파일 불변"
+   },
+   {
+    "id": "POST-03",
+    "priority": "P1",
+    "area": "AdSense",
+    "item": "`ca-pub-5722243248301893` 스크립트 1회 로드·광고 슬롯 정상·Policy Center 위반 0.",
+    "acceptance": "정책 센터 0"
+   },
+   {
+    "id": "POST-04",
+    "priority": "P1",
+    "area": "sitemap·색인",
+    "item": "sitemap 648 유지, 타임캡슐 192 색인 잔존 0 확인(4~6주), lastmod·llms 기준일 빌드마다 갱신.",
+    "acceptance": "색인 0"
+   },
+   {
+    "id": "POST-05",
+    "priority": "P1",
+    "area": "정책 페이지",
+    "item": "광고·제휴 파트너 변경 시 개인정보처리방침 최종 업데이트 갱신, 제휴 고지 배너·링크 앞 유지.",
+    "acceptance": "고지 유지"
+   },
+   {
+    "id": "POST-06",
+    "priority": "P2",
+    "area": "정기 점검",
+    "item": "월 1회 robots.txt·ads.txt·sitemap.xml·llms.txt·정책 페이지 200·MIME·PII 0·플레이스홀더 0 점검.",
+    "acceptance": "월간 기록"
+   }
+  ]
+ },
+ "absoluteStandards": {
+  "manifestUnchanged": true,
+  "manifestNote": "data/manifest.json 은 이 패치에서 수정하지 않는다(푸시 시 blob SHA 동일 확인).",
+  "liveUnchanged": true,
+  "liveNote": "https://dpick.net 및 data/articles.json 무변경(444편·updatedAt 2026-12-30T06:49:52Z 유지).",
+  "internalNameHits": 0,
+  "piiHits": 0,
+  "schema": "dpick-patch/adsense-crawl-tech-pack-v1",
+  "schemaOk": true,
+  "note": "이 산출물(JSON/MD)과 실측 대상 기술·정책 파일 모두 내부 인명·팀명·브랜드 별칭 0건, PII 0건."
+ },
+ "applyOrder": [
+  "1) robots.txt: 56번째 줄(Sitemap: https://dpick.net/sitemap-timecapsule-intl.xml) 1줄만 삭제. 나머지 55줄 유지.",
+  "2) sitemap.xml 생성 로직에서 타임캡슐 192 URL 블록 제거 → 648 URL.",
+  "3) 192 URL 을 410 Gone(+noindex) 또는 200+noindex 로 전환. robots.txt Disallow 추가 금지. 허브 404 유지.",
+  "4) llms.txt·llms-full.txt 타임캡슐 참조·기준일·사이트맵 URL 수 정리.",
+  "5) robots.txt·sitemap.xml Cloudflare 캐시 purge, Search Console sitemap 재제출.",
+  "6) ads.txt 는 건드리지 않는다. 정책 페이지 7종+PII·보안문자 최종 재확인."
+ ],
+ "limitations": [
+  "192 URL 목록은 2026-12-31 06:23~06:31 KST 라이브 sitemap.xml 기준 전수다. 배포 전 sitemap 이 재생성됐다면 `/playground/timecapsule/` 패턴으로 다시 추출해 건수를 맞춰야 한다.",
+  "sitemap.xml 생성·페이지 응답 전환은 비공개 소스(_worker.js/빌드)의 코드 변경이 필요하다. 이 패치는 데이터 레벨 명세와 robots.txt 1줄 삭제 지침(tailBefore/tailAfter·unifiedDiff·적용 후 SHA-256)을 제공한다.",
+  "AdSense 계정 측 게시자 ID·ads.txt 승인 상태는 공개 엔드포인트로 확인할 수 없어 대시보드 확인 항목으로 분리했다.",
+  "상세 사이트맵 4종의 개별 URL 200 은 f6e7e5ac 감사에서 223/223 확인됐고, 이번 실측은 4개 파일 HTTP 200·URL 수·중복 0·lastmod 를 재확인했다.",
+  "법적 판단·AdSense 정책 최종 판정은 운영자·AdSense 심사 결과에 따른다."
+ ]
+}
