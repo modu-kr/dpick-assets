@@ -1,0 +1,2383 @@
+{
+  "schema": "dpick-calc-spec/v1",
+  "kind": "new-calculator-spec-package",
+  "version": "2026-12-30.1",
+  "generatedAt": "2026-12-30T13:49:02+09:00",
+  "generatedAtKst": "2026-12-30 13:49 KST",
+  "asOfDate": "2026-12-30",
+  "site": "https://dpick.net",
+  "locale": "ko-KR",
+  "visibility": "public — pushed to modu-kr/dpick-assets main (data/)",
+  "fileNameNote": "brief가 지정한 파일명(dpick-calc-spec-2027-salary-net-20261230.json/.md)을 그대로 사용했다. 2026-12-30 라이브 점검에서 2027 연봉 실수령액(/calc/salary), 2027 실업급여(/calc/unemployment), 퇴직금(/calc/severance) 계산기가 이미 라이브라 brief 2단계에 따라 \"라이브에 없는\" 후보(중도해지 적금 세후이자 비교 계산기)를 채택했다. 이 문서의 계산기 id는 savings-early-withdrawal이다.",
+  "brief": "handoffs/🧮-검색유입형-신규-계산기-스펙-공식요율-seo-팩-제작/plan.md",
+  "liveAudit": {
+    "checkedAtKst": "2026-12-30 13:31~13:40 KST",
+    "endpoints": [
+      {
+        "url": "https://dpick.net/calc",
+        "httpStatus": 200,
+        "bytes": 90739,
+        "title": "금융·생활 계산기 26종 — 연봉 실수령액·최저임금·퇴직금·전기요금·증여세·청약가점 | 디픽넷"
+      },
+      {
+        "url": "https://dpick.net/en/calc",
+        "httpStatus": 301,
+        "redirect": "https://dpick.net/calc?lang=en",
+        "note": "영문 계산기 경로는 /en/calc/<slug> (33개, sitemap 기준)"
+      },
+      {
+        "url": "https://dpick.net/sitemap.xml",
+        "httpStatus": 200,
+        "bytes": 505441,
+        "calcLoc": {
+          "kr": 27,
+          "krUnique": 26,
+          "en": 33
+        }
+      }
+    ],
+    "liveKrCalcIds": [
+      "deposit",
+      "minwage",
+      "salary",
+      "averaging",
+      "compound",
+      "loan",
+      "acqtax",
+      "isa",
+      "card",
+      "severance",
+      "pension-credit",
+      "unemployment",
+      "cartax",
+      "esim-data",
+      "parental-leave",
+      "electricity",
+      "year-end-refund",
+      "gift-tax",
+      "housing-score",
+      "annual-leave",
+      "dday",
+      "customs-duty",
+      "rent-conversion",
+      "medical-bill",
+      "living-cost",
+      "unit-price"
+    ],
+    "liveEnCalcCount": 33
+  },
+  "selection": {
+    "candidatePool": [
+      {
+        "name": "2027년 연봉 실수령액 계산기",
+        "live": true,
+        "livePath": "/calc/salary",
+        "evidence": "HTTP 200 (76,059 bytes) · title \"연봉 실수령액 계산기 — 2027년 4대보험 요율 기준 월 실수령액·공제액\" · 요약 \"2027년 4대보험 요율(국민연금 5.0%, 건강보험 3.595%…)과 근로소득세를 반영\" — 2027년 요율 반영 상태로 라이브"
+      },
+      {
+        "name": "2027 실업급여(구직급여) 모의계산기",
+        "live": true,
+        "livePath": "/calc/unemployment",
+        "evidence": "HTTP 200 (74,669 bytes) · title \"2027 실업급여 모의계산기 — 하한 68,480원·상한 68,100원·소정급여일수\""
+      },
+      {
+        "name": "퇴직금(퇴직소득세 후 실수령액) 계산기",
+        "live": true,
+        "livePath": "/calc/severance",
+        "evidence": "HTTP 200 (75,349 bytes) · title \"퇴직금 계산기 2026 — 평균임금·퇴직소득세·세후 실수령액\""
+      },
+      {
+        "name": "중도해지 적금 세후이자 비교 계산기",
+        "live": false,
+        "livePath": null,
+        "evidence": "/calc/deposit(HTTP 200, 70,755 bytes)은 만기 기준 예금·적금 이자(단리·복리, 일반 15.4%·세금우대 9.5%·비과세 0%)만 계산하며, 페이지 안에 \"만기 전 해지하면 약정 이자율보다 낮은 중도해지 이율이 적용됩니다\"라는 안내 문구만 있고 중도해지 이율 비교·재예치 손익분기 기능은 없다. /calc 26종·sitemap calc 60개 URL에 중도해지 계산기 없음."
+      }
+    ],
+    "decision": "savings-early-withdrawal (적금 중도해지 이자 계산기 — 중도해지 vs 만기 세후이자 비교)",
+    "rationale": "brief 2단계: 라이브에 이미 있는 2027 연봉 실수령액·2027 실업급여·퇴직금은 후보에서 제외되고, 남은 도구 중 라이브에 없는 것은 중도해지 적금 세후이자 비교 1종. /calc/deposit과 인접하지만 중도해지이율 구간·손실액·재예치 손익분기라는 다른 검색 의도를 가진 별도 페이지로 검색 유입을 가져온다. 2027-01-01 상호금융 조합등예탁금 세율 인상(5%→9%)이라는 시의성 있는 제도 변경도 함께 담는다.",
+    "searchDemandEvidence": {
+      "capturedAtKst": "2026-12-30 13:34 KST",
+      "source": "Google Suggest (suggestqueries.google.com, hl=ko)",
+      "suggestions": {
+        "적금 중도해지": [
+          "적금 중도해지 불이익",
+          "적금 중도해지",
+          "적금 중도해지 이자",
+          "적금 중도해지 디시",
+          "적금 중도해지 방법",
+          "적금 중도해지 신용등급",
+          "적금 중도해지 불가",
+          "적금 중도해지 불이익 디시",
+          "적금 중도해지 이율",
+          "적금 중도해지 입금"
+        ],
+        "적금 중도해지 이자": [
+          "적금 중도해지 이자",
+          "군인공제회 적금 중도해지 이자"
+        ],
+        "중도해지 이율": [
+          "중도해지 이율",
+          "중도해지 이율 뜻",
+          "중도해지 이율 계산",
+          "정기예금 중도해지 이율",
+          "청년도약계좌 중도해지 이율",
+          "예금 중도해지 이율",
+          "적금 중도해지 이율",
+          "우리은행 중도해지 이율",
+          "새마을금고 예금 중도해지 이율",
+          "농협 예금 중도해지 이율"
+        ],
+        "적금 만기 이자": [
+          "적금 만기 이자",
+          "적금 만기 이자 계산",
+          "적금 만기 이자 계산기",
+          "군 적금 만기 이자",
+          "굴비 적금 만기 이자",
+          "청년 미래 적금 만기 이자",
+          "청년 적금 만기 이자",
+          "토스 굴비 적금 만기 이자",
+          "26 주 적금 만기 이자",
+          "카카오뱅크 26주 적금 만기 이자"
+        ],
+        "적금 이자 계산기": [
+          "적금 이자 계산기",
+          "적금 이자 계산기 네이버",
+          "적금 이자 계산기 엑셀",
+          "예금 적금 이자 계산기",
+          "청년 미래 적금 이자 계산기",
+          "자유 적금 이자 계산기",
+          "농협 적금 이자 계산기",
+          "군 적금 이자 계산기",
+          "은행 적금 이자 계산기",
+          "일 적금 이자 계산기"
+        ]
+      },
+      "enSuggestions": {
+        "korea savings interest": [
+          "korea saving interest rate",
+          "korea savings account interest rate",
+          "south korea savings interest rate",
+          "korean bank savings interest rate",
+          "korea bank interest rate",
+          "korea interest rate",
+          "south korea interest rate"
+        ]
+      }
+    }
+  },
+  "targetIntegration": {
+    "file": "assets/js/calculators.js (window.DPickCalculators.list)",
+    "registryFields": [
+      "id",
+      "icon",
+      "title",
+      "desc",
+      "tags",
+      "render"
+    ],
+    "seoFile": "data/dpick-calc-seo-YYYYMMDD.json 형식으로 seo.ko / seo.en의 seoTitle·metaDescription·h1·lead·whoNeeds·sections·cautions·tips·faq·jsonLd·cta를 그대로 옮긴다.",
+    "seoRoute": "/calc/savings-early-withdrawal (정적 라우트 + sitemap 추가), 영문 /en/calc/savings-early-withdrawal",
+    "hashRoute": "/#calc-savings-early-withdrawal",
+    "notes": [
+      "logicJs의 SAVINGS_EARLY.compute(inp)를 calculators.js에 그대로 넣고 render()에서 입력값을 넘겨 결과를 그린다. inp: {monthly, rate, term, elapsed, earlyMode:\"bank\"|\"manual\", earlyManualRate, taxType, reinvestRate}.",
+      "통화 표기는 원(₩) 정수 + 천 단위 쉼표. 결과 상단 hero는 \"만기 유지 세후이자 vs 중도해지 세후이자 + 손실률\", 아래 타일에 세금 내역·적용 중도해지이율·손익분기 재예치 금리.",
+      "elapsed는 1 이상 term−1 이하로 제한(term과 같으면 중도해지가 아님). term이 6이면 elapsed 최대 5.",
+      "단위·기준일·출처 링크(법제처 조문·우리은행 상품설명서·예금보험공사)·참고용 문구·FAQ를 기존 계산기 템플릿처럼 하단에 노출.",
+      "JSON-LD는 계산기 정적 HTML <head>에 jsonLd.ko(한국어 페이지), jsonLd.en(영문 페이지)을 그대로 삽입.",
+      "CTA는 결과 카드 아래와 본문 말미 2곳에 배치. CTA href에는 초대 코드가 들어가지만 앵커 텍스트·본문·alt에는 코드를 노출하지 않는다. rel=\"noopener\" target=\"_blank\"."
+    ]
+  },
+  "common": {
+    "asOfDate": "2026-12-30",
+    "disclaimer": "※ 입력값 기준 참고용 추정치이며 실제 세액·이자는 거래 은행 고지, 국세청·금융감독원 공식 안내로 최종 확인하세요. 투자·세무 자문이 아닙니다.",
+    "legalBasisNote": "모든 요율·한도는 2026-12-30 기준 국가법령정보센터 조문(소득세법 시행 2027-01-01, 지방세법, 조세특례제한법 시행 2027-01-01, 농어촌특별세법 시행 2027-01-01, 예금자보호법)과 우리은행 「정기적금」 상품설명서(2026-12-01 기준, 심의필 2026-11618), 예금보험공사, 국세청 자료를 curl HTTP 200으로 직접 대조했다. 15개 출처 전부 200 확인(verification.sources).",
+    "roundingPolicy": "금액은 원 미만 절사(floor). 세금은 소득세 → 지방소득세/농특세 순으로 각 단계 원 미만 절사. 중도해지이율은 소수 셋째 자리에서 절사(넷째 자리 버림). % 표시는 소수 둘째 자리 반올림.",
+    "privacy": "입력값은 서버로 전송하지 않고 브라우저(localStorage)에만 저장한다. GA4 이벤트는 calc_use(id)·calc_share(id)·outbound_click만 보내고 금액·금리·나이 등 입력값은 보내지 않는다.",
+    "seoPageRequirements": [
+      "정적 /calc/savings-early-withdrawal HTML에 고유 title·meta description·H1·본문 1,200자 이상(고유)·FAQ JSON-LD·BreadcrumbList·WebApplication JSON-LD.",
+      "sitemap.xml에 /calc/savings-early-withdrawal, /en/calc/savings-early-withdrawal 2개 URL 추가.",
+      "계산기 화면 하단: 기준일 2026-12-30·근거 조문·공식 출처 링크·참고용 문구·FAQ·관련 계산기 6개·관련 글 2개.",
+      "제휴 링크 없음. 광고는 상단 1 + 결과 하단 1(최대 2), 첫 화면을 광고로 가리지 않는다.",
+      "금지 표현(가격 최상급·역대급 최저·절대 단정·100% 단정 등) 0건 — 가격 표현은 \"판매처에서 가격 확인\"만 쓴다.",
+      "초대 CTA는 코드를 본문에 노출하지 않고 href에만 심는다."
+    ]
+  },
+  "calculator": {
+    "id": "savings-early-withdrawal",
+    "order": 1,
+    "selectionRank": 1,
+    "title": "적금 중도해지 이자 계산기 — 중도해지 vs 만기 세후이자 비교",
+    "shortTitle": "적금 중도해지 이자 계산기",
+    "slug": "/calc/savings-early-withdrawal",
+    "path": "/calc/savings-early-withdrawal",
+    "canonicalUrl": "https://dpick.net/calc/savings-early-withdrawal",
+    "enPath": "/en/calc/savings-early-withdrawal",
+    "enCanonicalUrl": "https://dpick.net/en/calc/savings-early-withdrawal",
+    "appHash": "#calc-savings-early-withdrawal",
+    "legacyHashUrl": "https://dpick.net/#calc-savings-early-withdrawal",
+    "priority": "검색 유입형 신규 계산기 1순위 (2026-12-30) · 라이브 미보유 · 2027-01-01 제도 변경(상호금융 예탁금 5%→9%) 선점",
+    "liveTarget": "가급적 2026-12-31 이전(2027년 세율 변경 검색이 몰리는 1월 첫째 주 전)",
+    "season": "연말·연초 목돈·비상금 정리(12~1월), 금리 변동기, 2027-01-01 상호금융 조합등예탁금 세율 인상 시점, 매년 연말정산·금융소득 정산 시즌",
+    "oneLiner": "월 납입액·약정이율·약정기간·중도해지 시점을 넣으면 2027년 세율(일반과세 15.4%, 비과세 0%, 상호금융 9.5%·1.4%)로 중도해지 세후이자와 만기 유지 세후이자를 나란히 계산하고, 손실액과 손익분기 재예치 금리까지 보여줍니다.",
+    "description": "적금을 만기 전에 해지하면 약정이율 대신 은행이 공시한 중도해지이율(우리은행 정기적금 기준 3개월 미만 연 0.1%, 3~6개월 50%×경과율, 6~9개월 70%, 9~11개월 80%, 11개월 이상 90%, 최저 0.15%)이 적용됩니다. 이 계산기는 납입액과 경과 개월로 중도해지 세전·세후이자, 만기 유지 세후이자, 손실액(원·%), 중도해지 후 재예치 시 손익분기 금리를 계산합니다.",
+    "h1": "적금 중도해지 이자 계산기 — 중도해지 vs 만기 세후이자 비교 (2027)",
+    "seoTitle": "적금 중도해지 이자 계산기 2027 — 중도해지 vs 만기 세후이자 비교 | 디픽넷",
+    "seoDescription": "2027년 이자소득세 15.4%(소득세 14%+지방소득세 1.4%)와 은행 중도해지이율 산식으로 적금 중도해지 세후이자와 만기 유지 세후이자를 비교합니다. 손실액·손익분기 재예치 금리까지 10초에 계산.",
+    "targetKeywords": [
+      {
+        "keyword": "적금 중도해지 이자",
+        "intent": "계산기 직접 유입",
+        "evidence": "Google Suggest 2026-12-30 실측 (\"적금 중도해지\" 자동완성 1~10) "
+      },
+      {
+        "keyword": "적금 중도해지 이율",
+        "intent": "이율 확인",
+        "evidence": "Google Suggest 2026-12-30 실측"
+      },
+      {
+        "keyword": "적금 중도해지 불이익",
+        "intent": "불이익·손해 확인",
+        "evidence": "Google Suggest 2026-12-30 실측 (자동완성 1위)"
+      },
+      {
+        "keyword": "중도해지 이율 계산",
+        "intent": "계산기 직접 유입",
+        "evidence": "Google Suggest 2026-12-30 실측 (\"중도해지 이율\" 자동완성)"
+      },
+      {
+        "keyword": "적금 중도해지 이율 계산",
+        "intent": "계산기 직접 유입",
+        "evidence": "키워드 조합 (자동완성 변형)"
+      },
+      {
+        "keyword": "적금 중도해지 방법",
+        "intent": "절차·정보",
+        "evidence": "Google Suggest 2026-12-30 실측"
+      },
+      {
+        "keyword": "적금 중도해지 신용등급",
+        "intent": "오해 해소(FAQ)",
+        "evidence": "Google Suggest 2026-12-30 실측"
+      },
+      {
+        "keyword": "정기적금 중도해지 이자",
+        "intent": "계산기 직접 유입",
+        "evidence": "어간 일치 (\"중도해지 이율 계산\")"
+      },
+      {
+        "keyword": "적금 만기 이자 계산기",
+        "intent": "계산기 직접 유입",
+        "evidence": "Google Suggest 2026-12-30 실측"
+      },
+      {
+        "keyword": "적금 이자 계산기",
+        "intent": "계산기 직접 유입",
+        "evidence": "Google Suggest 2026-12-30 실측"
+      },
+      {
+        "keyword": "우리은행 중도해지 이율",
+        "intent": "은행별 이율 확인",
+        "evidence": "Google Suggest 2026-12-30 실측"
+      },
+      {
+        "keyword": "새마을금고 예금 중도해지 이율",
+        "intent": "은행별 이율 확인",
+        "evidence": "Google Suggest 2026-12-30 실측"
+      },
+      {
+        "keyword": "2027 상호금융 예탁금 세율 9%",
+        "intent": "2027 제도 변경",
+        "evidence": "조특법 제89조의3 2027-01-01 시행 (1차 법령 대조)"
+      },
+      {
+        "keyword": "Korea savings account early withdrawal interest",
+        "intent": "영문 유입",
+        "evidence": "영문 타깃 (Google Suggest 2026-12-30 \"korea savings interest\" 계열)"
+      },
+      {
+        "keyword": "Korea savings interest rate after tax",
+        "intent": "영문 유입",
+        "evidence": "영문 타깃"
+      }
+    ],
+    "tags": [
+      "적금",
+      "중도해지",
+      "세후이자",
+      "이자소득세",
+      "예금자보호"
+    ],
+    "icon": "i-piggy",
+    "legalBasis": [
+      {
+        "key": "income_tax_129",
+        "use": "이자소득 원천징수세율 14% (2027-01-01 시행)"
+      },
+      {
+        "key": "local_tax_103_13",
+        "use": "개인지방소득세 = 소득세의 10% (1.4%)"
+      },
+      {
+        "key": "income_tax_14",
+        "use": "금융소득종합과세 기준 연 2,000만원"
+      },
+      {
+        "key": "rst_88_2",
+        "use": "비과세종합저축 0%, 원금 5,000만원, 2028-12-31까지 가입"
+      },
+      {
+        "key": "rst_decree_82_2",
+        "use": "비과세종합저축 전 금융기관 합산 한도, 만기 후 이자 과세"
+      },
+      {
+        "key": "rst_89_3",
+        "use": "상호금융 조합등예탁금 2027-01-01 이후 가입분 소득세 9%, 지방소득세 없음"
+      },
+      {
+        "key": "rst_88_5",
+        "use": "조합등예탁금 1.4% 우대: 총급여 7,000만원·종합소득금액 6,000만원 이하"
+      },
+      {
+        "key": "rst_129_2",
+        "use": "직전 3개 과세기간 금융소득종합과세 대상자는 저축 과세특례 제외"
+      },
+      {
+        "key": "rst_91_29",
+        "use": "2027년 신설 생산적금융 ISA — 3년 전 중도해지 시 추징"
+      },
+      {
+        "key": "rural_tax_4",
+        "use": "비과세종합저축은 농어촌특별세도 비과세"
+      },
+      {
+        "key": "rural_tax_5",
+        "use": "조합등예탁금 농특세 = 감면세액의 10% (0.5% / 1.4%)"
+      },
+      {
+        "key": "deposit_ins_32",
+        "use": "예금자보호 한도 1억원 이상 (대통령령: 2025-09-01부터 1억원)"
+      },
+      {
+        "key": "woori_saving_pdf",
+        "use": "중도해지이율 구간·산식, 15.4% 표기, 6개월~5년 계약기간, 기본 약정이율"
+      }
+    ],
+    "inputs": [
+      {
+        "name": "monthly",
+        "label": "월 납입액",
+        "type": "text",
+        "inputmode": "numeric",
+        "unit": "원",
+        "defaultValue": 500000,
+        "min": 10000,
+        "max": 10000000,
+        "step": 10000,
+        "help": "매월 초에 납입하는 금액(천 단위 쉼표 허용)."
+      },
+      {
+        "name": "rate",
+        "label": "약정 연이자율 (세전)",
+        "type": "number",
+        "unit": "%",
+        "defaultValue": 2.95,
+        "min": 0.1,
+        "max": 15,
+        "step": 0.01,
+        "help": "우대금리 제외 기본금리. 2026-12-01 우리은행 정기적금 1년 약정이율 2.95% (6개월~1년 미만 2.75%, 2년 이상 2.85%)."
+      },
+      {
+        "name": "term",
+        "label": "약정 기간",
+        "type": "select",
+        "unit": "개월",
+        "defaultValue": 12,
+        "options": [
+          6,
+          12,
+          18,
+          24,
+          36,
+          48,
+          60
+        ],
+        "help": "6개월~5년(월 단위) — 우리은행 정기적금 계약기간 범위."
+      },
+      {
+        "name": "elapsed",
+        "label": "중도해지 시점 (경과 개월)",
+        "type": "number",
+        "unit": "개월",
+        "defaultValue": 6,
+        "min": 1,
+        "maxExpr": "term - 1",
+        "step": 1,
+        "help": "가입 후 몇 개월째 해지하는지. 1 이상 약정 기간 미만만 입력."
+      },
+      {
+        "name": "earlyMode",
+        "label": "중도해지 이율 적용 방식",
+        "type": "segmented",
+        "defaultValue": "bank",
+        "options": [
+          {
+            "value": "bank",
+            "label": "은행 공시 산식 (우리은행 정기적금)"
+          },
+          {
+            "value": "manual",
+            "label": "직접 입력"
+          }
+        ],
+        "help": "은행 공시 산식은 2026-12-01 우리은행 정기적금 상품설명서 기준. 다른 은행·상품은 직접 입력."
+      },
+      {
+        "name": "earlyManualRate",
+        "label": "중도해지 연이율 (직접 입력)",
+        "type": "number",
+        "unit": "%",
+        "defaultValue": 0.1,
+        "min": 0,
+        "max": 10,
+        "step": 0.01,
+        "showIf": "earlyMode === 'manual'",
+        "help": "거래 은행 앱·상품설명서의 중도해지이율을 그대로 입력."
+      },
+      {
+        "name": "taxType",
+        "label": "이자 과세 유형",
+        "type": "select",
+        "defaultValue": "general",
+        "options": [
+          {
+            "value": "general",
+            "label": "일반과세 15.4% (소득세 14% + 지방소득세 1.4%)"
+          },
+          {
+            "value": "taxfree",
+            "label": "비과세종합저축 0% (요건 충족·원금 5,000만원 한도)"
+          },
+          {
+            "value": "coop_general",
+            "label": "상호금융 조합등예탁금 9.5% (2027-01-01 이후 가입·소득기준 초과)"
+          },
+          {
+            "value": "coop_member",
+            "label": "상호금융 조합등예탁금 1.4% (조합원·소득기준 충족, 2026~2028년 가입)"
+          }
+        ],
+        "help": "상호금융 조합등예탁금 세율(5% vs 9% 등)은 이자를 받는 해가 아니라 가입 시점 기준입니다."
+      },
+      {
+        "name": "reinvestRate",
+        "label": "중도해지 후 재예치 연이자율",
+        "type": "number",
+        "unit": "%",
+        "defaultValue": 2.95,
+        "min": 0,
+        "max": 15,
+        "step": 0.01,
+        "help": "중도해지 수령액은 남은 기간 목돈 정기예금에, 남은 기간 월 납입액은 같은 금리의 새 적금에 넣는다고 가정. 0이면 재예치 계산 생략."
+      }
+    ],
+    "constants": {
+      "taxRates": {
+        "incomeTaxGeneral": 0.14,
+        "localIncomeTaxOnIncomeTax": 0.1,
+        "generalEffective": 0.154,
+        "coopGeneralIncomeTax": 0.09,
+        "coopGeneralRuralTax": 0.005,
+        "coopGeneralEffective": 0.095,
+        "coopMemberIncomeTax": 0,
+        "coopMemberRuralTax": 0.014,
+        "coopMemberEffective": 0.014,
+        "taxfreeEffective": 0,
+        "ruralTaxRateOnReducedTax": 0.1,
+        "tEffForBreakEven": {
+          "general": 0.154,
+          "taxfree": 0,
+          "coop_general": 0.095,
+          "coop_member": 0.014
+        }
+      },
+      "limits": {
+        "financialIncomeAggregateThreshold": 20000000,
+        "taxfreeSavingsPrincipalLimit": 50000000,
+        "taxfreeSavingsJoinDeadline": "2028-12-31",
+        "coopDepositLimitPerPerson": 30000000,
+        "coopMemberWageThreshold": 70000000,
+        "coopMemberIncomeThreshold": 60000000,
+        "depositInsuranceLimit": 100000000,
+        "depositInsuranceEffectiveFrom": "2025-09-01"
+      },
+      "earlyRateTableWooriSaving20261201": [
+        {
+          "elapsedMonths": "0 < k < 3",
+          "rate": "연 0.1% (고정)"
+        },
+        {
+          "elapsedMonths": "3 <= k < 6",
+          "rate": "max(0.15%, 기본이율 × 50% × 경과율)"
+        },
+        {
+          "elapsedMonths": "6 <= k < 9",
+          "rate": "max(0.15%, 기본이율 × 70% × 경과율)"
+        },
+        {
+          "elapsedMonths": "9 <= k < 11",
+          "rate": "max(0.15%, 기본이율 × 80% × 경과율)"
+        },
+        {
+          "elapsedMonths": "11 <= k",
+          "rate": "max(0.15%, 기본이율 × 90% × 경과율)"
+        }
+      ],
+      "wooriReferenceRates": {
+        "6mToUnder1y": 2.75,
+        "1yToUnder2y": 2.95,
+        "2yToUnder3y": 2.85,
+        "3y": 2.85,
+        "over3yTo5y": 2.85
+      }
+    },
+    "formulas": [
+      {
+        "id": "F1_maturity_pretax",
+        "expr": "matPre = floor( M × (r/100) × N × (N+1) ÷ 24 )",
+        "note": "월 단위 단리·매월 초 납입. Σ_{d=1..N} M×(r/100)×d/12 와 같음(기존 /calc/deposit 계산기와 동일한 단리 공식)."
+      },
+      {
+        "id": "F2_early_rate_bank",
+        "expr": "k<3 → 0.1% ; k>=3 → r_e = max(0.15, trunc3( r × D(k) × k ÷ N )) , D = 50/70/80/90% (3/6/9/11개월 경계)",
+        "note": "우리은행 정기적금 2026-12-01 공시 구조. 경과율 = 보유일수÷계약일수를 개월 비율 k÷N으로 근사, 소수 셋째 자리 절사."
+      },
+      {
+        "id": "F2b_early_rate_manual",
+        "expr": "r_e = 입력값(중도해지 연이율 %)",
+        "note": "다른 은행·상품용."
+      },
+      {
+        "id": "F3_early_pretax",
+        "expr": "earlyPre = floor( M × (r_e/100) × k × (k+1) ÷ 24 )",
+        "note": "입금 회차별 입금일~해지일 전일 기간을 개월 수로 근사한 합(Σ_{d=1..k} d/12)."
+      },
+      {
+        "id": "F4_tax_general",
+        "expr": "income = floor(P×14/100) ; local = floor(income×10/100) ; total = income + local",
+        "note": "원 미만 절사, 각 단계별 절사. 기존 /calc/deposit 계산기 예시(세전 513,015 → 79,004)와 일치."
+      },
+      {
+        "id": "F5_tax_coop_general",
+        "expr": "income = floor(P×9/100) ; rural = floor((floor(P×14/100) − income)×10/100) ; local = 0",
+        "note": "농특세 = 감면세액(14%−9%)의 10% = 실효 0.5%."
+      },
+      {
+        "id": "F6_tax_coop_member",
+        "expr": "income = 0 ; rural = floor(floor(P×14/100)×10/100) ; local = 0",
+        "note": "소득세 0%, 농특세 14%×10% = 실효 1.4% (조특법 §89조의3②, 농특세법 §5④)."
+      },
+      {
+        "id": "F7_tax_taxfree",
+        "expr": "income = local = rural = 0",
+        "note": "조특법 §88조의2 + 농특세법 §4 4호."
+      },
+      {
+        "id": "F8_after_tax",
+        "expr": "afterTax = P − totalTax ; totalReceived = 원금 + afterTax ; loss = matAfter − earlyAfter ; lossPct = loss ÷ matAfter × 100",
+        "note": "원금 = M×N(만기) 또는 M×k(중도해지)."
+      },
+      {
+        "id": "F9_reinvest",
+        "expr": "D0 = M×k + earlyAfter ; R = N−k ; preL = floor(D0×r2/100×R/12) ; preS = floor(M×r2/100×R(R+1)/24) ; optionB = earlyAfter + afterTax(preL) + afterTax(preS) ; diff = optionB − matAfter",
+        "note": "중도해지 수령액을 남은 기간 목돈 정기예금에, 남은 기간 매월 M을 새 적금에 같은 r2로 넣는다고 가정. 세금은 같은 과세 유형 적용."
+      },
+      {
+        "id": "F10_break_even",
+        "expr": "r2* (%) = (matAfter − earlyAfter) ÷ [ (1 − t_eff) × ( D0×R/12 + M×R(R+1)/24 ) ] × 100",
+        "note": "t_eff: general 0.154, taxfree 0, coop_general 0.095, coop_member 0.014. 소수 둘째 자리 반올림."
+      }
+    ],
+    "assumptions": [
+      "월 단위·매월 초 납입·단리 가정(기존 /calc/deposit 계산기와 동일). 은행은 일(日) 단위로 계산하므로 실제 금액과 수백~수천 원 차이가 날 수 있다.",
+      "중도해지이율은 가입일~해지일 경과 기간(개월)으로 한 번 정해 그 이율을 회차별 예치 개월수에 적용한다고 본다(은행 공시의 \"입금금액마다 입금일부터 중도해지일 전일까지의 기간에 대하여 예치기간별 중도해지이율로 계산한 이자를 합계\"를 개월 단위로 단순화).",
+      "보유일수÷계약일수는 경과 개월÷약정 개월로 근사하고, 중도해지이율은 소수 셋째 자리에서 절사(넷째 자리 버림)한다.",
+      "우대금리는 입력하지 않는다(중도해지 시 우대이율을 적용하지 않는 상품이 대부분).",
+      "재예치 비교는 중도해지 수령액을 남은 기간 목돈 정기예금에, 남은 기간 매월 납입액을 같은 금리 r2의 새 적금에 넣는다고 가정하고, 세금은 같은 과세 유형을 적용한다.",
+      "손익분기 재예치 금리는 실효세율 t_eff로 단순화한 해석용 수치다(실제 세금은 원 단위 절사로 소액 차이).",
+      "금융소득종합과세(연 2,000만원 초과)·비과세종합저축 요건·조합등예탁금 한도(3,000만원)는 계산에 자동 반영하지 않고 주의 문구로 안내한다."
+    ],
+    "logicJs": "var SAVINGS_EARLY = (function () {\n  var T_EFF = { general: 0.154, taxfree: 0, coop_general: 0.095, coop_member: 0.014 };\n  function f0(x) { return Math.floor(x + 1e-9); }\n  function round2(x) { return Math.round(x * 100 + 1e-9) / 100; }\n\n  // preTax: integer won. Returns won-rounded tax components (원 미만 절사).\n  function tax(preTax, taxType) {\n    var P = Math.max(0, Math.floor(preTax + 1e-9));\n    var inc = 0, loc = 0, rur = 0;\n    if (taxType === 'general') {\n      inc = f0(P * 14 / 100);\n      loc = f0(inc / 10);\n    } else if (taxType === 'coop_general') {\n      inc = f0(P * 9 / 100);\n      rur = f0((f0(P * 14 / 100) - inc) / 10);\n    } else if (taxType === 'coop_member') {\n      rur = f0(f0(P * 14 / 100) / 10);\n    } // 'taxfree' -> all 0 (조특법 88의2 + 농특세법 4조 4호)\n    return { incomeTax: inc, localIncomeTax: loc, ruralSpecialTax: rur, totalTax: inc + loc + rur };\n  }\n\n  // 우리은행 정기적금 공시 구조(2026.12.01): account elapsed k decides ONE early rate.\n  // rCent = 약정이율 × 100 (예: 2.95 -> 295). Returns rate in 0.001%-units (예: 1.032% -> 1032).\n  function earlyRateMilliBank(rCent, N, k) {\n    if (k < 3) return 100;                    // 연 0.1%\n    var dnum = k < 6 ? 50 : k < 9 ? 70 : k < 11 ? 80 : 90;  // 차등률 50/70/80/90%\n    var raw = f0(rCent * dnum * k / (10 * N)); // trunc3(r × D × k/N) in milli-percent\n    return Math.max(150, raw);                 // 최저이율 연 0.15%\n  }\n\n  function compute(inp) {\n    var M = Math.floor(Number(inp.monthly));\n    var rCent = Math.round(Number(inp.rate) * 100);\n    var N = Math.floor(Number(inp.term));\n    var k = Math.floor(Number(inp.elapsed));\n    var taxType = inp.taxType || 'general';\n    var reinvestCent = Math.round(Number(inp.reinvestRate || 0) * 100);\n    if (!(M > 0 && rCent > 0 && N >= 6 && k >= 1 && k < N)) return { error: 'invalid_input' };\n\n    // 1) 만기까지 유지\n    var matPre = f0(M * rCent * N * (N + 1) / 240000);\n    var matTax = tax(matPre, taxType);\n    var matAfter = matPre - matTax.totalTax;\n    var matPrincipal = M * N;\n\n    // 2) 중도해지 (경과 k개월)\n    var rEMilli = (inp.earlyMode === 'manual')\n      ? Math.round(Number(inp.earlyManualRate || 0) * 1000)\n      : earlyRateMilliBank(rCent, N, k);\n    var earlyPre = f0(M * rEMilli * k * (k + 1) / 2400000);\n    var earlyTax = tax(earlyPre, taxType);\n    var earlyAfter = earlyPre - earlyTax.totalTax;\n    var earlyPrincipal = M * k;\n    var earlyReceived = earlyPrincipal + earlyAfter;\n\n    // 3) 비교\n    var loss = matAfter - earlyAfter;\n    var res = {\n      maturity: {\n        principal: matPrincipal, preTaxInterest: matPre,\n        incomeTax: matTax.incomeTax, localIncomeTax: matTax.localIncomeTax,\n        ruralSpecialTax: matTax.ruralSpecialTax, totalTax: matTax.totalTax,\n        afterTaxInterest: matAfter, totalReceived: matPrincipal + matAfter,\n        afterTaxYieldPct: round2(matAfter / matPrincipal * 12 / N * 100)\n      },\n      early: {\n        principalPaid: earlyPrincipal, appliedEarlyRatePct: rEMilli / 1000,\n        preTaxInterest: earlyPre,\n        incomeTax: earlyTax.incomeTax, localIncomeTax: earlyTax.localIncomeTax,\n        ruralSpecialTax: earlyTax.ruralSpecialTax, totalTax: earlyTax.totalTax,\n        afterTaxInterest: earlyAfter, totalReceived: earlyReceived\n      },\n      comparison: {\n        afterTaxInterestLoss: loss,\n        afterTaxInterestLossPct: matAfter > 0 ? round2(loss / matAfter * 100) : 0\n      },\n      reinvest: null\n    };\n\n    // 4) 중도해지 후 재예치(목돈 정기예금 + 남은 기간 새 적금, 같은 금리 r2)\n    if (reinvestCent > 0) {\n      var R = N - k;\n      var D0 = earlyReceived;\n      var preL = f0(D0 * reinvestCent * R / 120000);\n      var taxL = tax(preL, taxType);\n      var afterL = preL - taxL.totalTax;\n      var preS = f0(M * reinvestCent * R * (R + 1) / 240000);\n      var taxS = tax(preS, taxType);\n      var afterS = preS - taxS.totalTax;\n      var optB = earlyAfter + afterL + afterS;\n      var diff = optB - matAfter;\n      var denom = (1 - T_EFF[taxType]) * (D0 * R / 12 + M * R * (R + 1) / 24);\n      var be = denom > 0 ? (matAfter - earlyAfter) / denom * 100 : 0;\n      res.reinvest = {\n        remainingMonths: R, lumpSumPrincipal: D0,\n        lumpSumPreTaxInterest: preL, lumpSumTax: taxL.totalTax, lumpSumAfterTaxInterest: afterL,\n        newSavingsPreTaxInterest: preS, newSavingsTax: taxS.totalTax, newSavingsAfterTaxInterest: afterS,\n        optionBAfterTaxInterest: optB, diffVsHold: diff,\n        verdict: diff > 0 ? 'reinvest_better' : (diff < 0 ? 'hold_better' : 'equal'),\n        breakEvenReinvestRatePct: round2(be)\n      };\n    }\n    return res;\n  }\n\n  return { compute: compute, tax: tax, earlyRateMilliBank: earlyRateMilliBank, T_EFF: T_EFF };\n})();",
+    "outputs": [
+      {
+        "group": "만기 유지",
+        "items": [
+          {
+            "key": "maturity.principal",
+            "label": "납입 원금",
+            "unit": "원"
+          },
+          {
+            "key": "maturity.preTaxInterest",
+            "label": "세전 이자",
+            "unit": "원"
+          },
+          {
+            "key": "maturity.totalTax",
+            "label": "이자 과세 (소득세·지방소득세·농특세)",
+            "unit": "원",
+            "breakdown": [
+              "incomeTax",
+              "localIncomeTax",
+              "ruralSpecialTax"
+            ]
+          },
+          {
+            "key": "maturity.afterTaxInterest",
+            "label": "세후 이자",
+            "unit": "원"
+          },
+          {
+            "key": "maturity.totalReceived",
+            "label": "만기 세후 수령액",
+            "unit": "원"
+          },
+          {
+            "key": "maturity.afterTaxYieldPct",
+            "label": "연 환산 세후 수익률",
+            "unit": "%"
+          }
+        ]
+      },
+      {
+        "group": "중도해지 (경과 k개월)",
+        "items": [
+          {
+            "key": "early.appliedEarlyRatePct",
+            "label": "적용 중도해지이율 (연)",
+            "unit": "%"
+          },
+          {
+            "key": "early.principalPaid",
+            "label": "그때까지 낸 원금",
+            "unit": "원"
+          },
+          {
+            "key": "early.preTaxInterest",
+            "label": "세전 이자",
+            "unit": "원"
+          },
+          {
+            "key": "early.totalTax",
+            "label": "이자 과세",
+            "unit": "원",
+            "breakdown": [
+              "incomeTax",
+              "localIncomeTax",
+              "ruralSpecialTax"
+            ]
+          },
+          {
+            "key": "early.afterTaxInterest",
+            "label": "세후 이자",
+            "unit": "원"
+          },
+          {
+            "key": "early.totalReceived",
+            "label": "중도해지 세후 수령액",
+            "unit": "원"
+          }
+        ]
+      },
+      {
+        "group": "비교·재예치",
+        "items": [
+          {
+            "key": "comparison.afterTaxInterestLoss",
+            "label": "중도해지 세후이자 손실",
+            "unit": "원"
+          },
+          {
+            "key": "comparison.afterTaxInterestLossPct",
+            "label": "만기 유지 대비 손실률",
+            "unit": "%"
+          },
+          {
+            "key": "reinvest.remainingMonths",
+            "label": "남은 기간",
+            "unit": "개월"
+          },
+          {
+            "key": "reinvest.lumpSumPreTaxInterest",
+            "label": "목돈 예치 세전이자",
+            "unit": "원"
+          },
+          {
+            "key": "reinvest.newSavingsPreTaxInterest",
+            "label": "새 적금 세전이자",
+            "unit": "원"
+          },
+          {
+            "key": "reinvest.optionBAfterTaxInterest",
+            "label": "중도해지+재예치 세후이자 합계",
+            "unit": "원"
+          },
+          {
+            "key": "reinvest.diffVsHold",
+            "label": "만기 유지 대비 차이",
+            "unit": "원"
+          },
+          {
+            "key": "reinvest.verdict",
+            "label": "판정",
+            "unit": "",
+            "values": {
+              "hold_better": "만기 유지가 유리",
+              "reinvest_better": "재예치가 유리",
+              "equal": "동일"
+            }
+          },
+          {
+            "key": "reinvest.breakEvenReinvestRatePct",
+            "label": "손익분기 재예치 금리 (연)",
+            "unit": "%"
+          }
+        ]
+      }
+    ],
+    "cautions": [
+      "실제 중도해지이자는 거래 은행이 일(日) 단위로 계산하며, 회차별 적용 방식·최저이율이 상품마다 다릅니다. 이 계산기는 개월 단위 단순화 추정치이므로 실제 금액은 은행 앱·고지로 확인하세요.",
+      "우대금리는 중도해지 시 대부분 적용되지 않습니다. 약정이율에는 기본금리만 입력하세요.",
+      "세율은 이자를 받는 해가 아니라 상품 가입 시점 기준입니다(2027-01-01 이후 가입 상호금융 조합등예탁금 9%+농특세 0.5%).",
+      "이자·배당소득 합계가 연 2,000만원을 넘으면 금융소득종합과세로 정산되며, 직전 3개 과세기간 중 1회 이상 종합과세 대상자는 비과세종합저축·조합등예탁금 우대 가입이 제한됩니다.",
+      "비과세종합저축은 65세 이상 기초연금 수급자·장애인 등 요건과 전 금융기관 합산 원금 5,000만원 한도가 있고, 2028-12-31까지 가입분에 적용됩니다.",
+      "예금자보호는 금융회사별 1인당 원금+소정 이자 합계 1억원까지입니다(2025-09-01부터).",
+      "만기 전 해지한 적금은 원금 손실은 없지만 이자 대부분을 잃습니다. 급한 돈은 중도해지 대신 약관의 일부인출·만기앞당김·담보대출 가능 여부를 먼저 확인하세요.",
+      "계산 결과는 참고용 추정치이며 투자·세무 자문이 아닙니다."
+    ],
+    "faq": [
+      {
+        "q": "적금을 6개월 만에 중도해지하면 이자가 얼마인가요?",
+        "a": "월 50만원·약정 연 2.95%·12개월 적금을 6개월째 해지하면 경과 6개월에 차등률 70%·경과율 6/12가 적용돼 중도해지이율이 연 1.032%가 됩니다. 세전이자 9,030원에서 이자소득세 1,264원과 지방소득세 126원(합 1,390원)을 뺀 세후이자 7,640원, 원금 300만원과 합쳐 3,007,640원을 받습니다. 같은 적금을 만기까지 두면 세후이자 81,111원(수령 6,081,111원)이므로 차이는 73,471원(90.58%)입니다."
+      },
+      {
+        "q": "중도해지이율은 어떻게 정해지나요?",
+        "a": "가입일부터 해지일까지의 경과 기간으로 정합니다. 2026년 12월 1일 기준 우리은행 정기적금 상품설명서의 구조는 3개월 미만 연 0.1%, 3~6개월 미만 기본이율×50%×보유일수/계약일수, 6~9개월 미만 70%, 9~11개월 미만 80%, 11개월 이상 90%이고, 3개월 이상 구간에는 최저 연 0.15%를 적용합니다. 이 계산기는 보유일수/계약일수를 경과 개월/약정 개월로 근사하고, 중도해지이율은 소수 셋째 자리에서 절사합니다. 은행·상품별 산식이 다를 수 있어 직접 입력 모드도 제공합니다."
+      },
+      {
+        "q": "중도해지해도 이자소득세 15.4%를 떼나요?",
+        "a": "네. 이자가 붙으면 만기든 중도해지든 이자소득세 14%(소득세법 제129조 제1항 제1호 라목)와 그 10%인 개인지방소득세 1.4%(지방세법 제103조의13 제1항)를 합쳐 15.4%가 원천징수됩니다. 비과세종합저축(조세특례제한법 제88조의2, 원금 5,000만원·2028년 12월 31일까지 가입)은 0%이고 농어촌특별세도 비과세입니다. 상호금융 조합등예탁금은 2027년 1월 1일 이후 가입분부터 소득세 9%+농특세 0.5%(실효 9.5%)이며, 조합원·소득기준 충족자는 2026~2028년 가입분 소득세 0%+농특세 1.4%(실효 1.4%)입니다."
+      },
+      {
+        "q": "비과세종합저축은 중도해지해도 비과세가 유지되나요?",
+        "a": "조세특례제한법 제88조의2와 같은 법 시행령 제82조의2에는 만기 전 해지 시 비과세를 추징하는 규정이 없고, 계약기간 만료일 이후 발생하는 이자소득에만 비과세를 적용하지 않는다고 정하고 있습니다. 다만 가입 요건(65세 이상 기초연금 수급자, 장애인 등)과 전 금융기관 합산 원금 5,000만원 한도, 직전 3개 과세기간 금융소득종합과세 대상자 제한(제129조의2)은 그대로 적용되므로 해지 전에 가입 은행과 요건을 확인하세요."
+      },
+      {
+        "q": "중도해지 후 다른 상품에 다시 넣는 게 유리한가요?",
+        "a": "계산기의 \"중도해지 후 재예치\" 결과로 따져볼 수 있습니다. 중도해지 수령액을 남은 기간 목돈 정기예금에 넣고, 남은 기간 매월 납입액을 같은 금리의 새 적금에 넣는다고 가정했을 때 만기 유지와 세후이자가 같아지는 손익분기 금리를 보여줍니다. 월 50만원·2.95%·12개월을 6개월째 해지한 경우 손익분기 재예치 금리는 연 3.65%로, 남은 6개월을 연 3.65% 넘게 굴려야 만기 유지와 같아집니다."
+      },
+      {
+        "q": "2027년부터 상호금융 예탁금 세금이 오르나요?",
+        "a": "네. 조세특례제한법 제89조의3에 따라 상호금융 조합등예탁금(1인당 3,000만원, 조합·금고 합산)은 2026년 가입분 소득세 5%에서 2027년 1월 1일 이후 가입분은 소득세 9%로 오르고, 여기에 농어촌특별세 0.5%(감면세액 (14%−9%)의 10%)가 붙어 실효 세율은 9.5%입니다. 지방소득세는 부과되지 않습니다. 다만 조합원이거나 직전 과세기간 총급여 7,000만원(종합소득금액 6,000만원) 이하인 거주자는 2026~2028년 가입분에 소득세 0%+농특세 1.4%가 적용됩니다."
+      },
+      {
+        "q": "예금자보호 한도는 얼마인가요?",
+        "a": "2025년 9월 1일부터 예금자보호 한도가 1인당 1억원(금융회사별, 원금과 소정 이자 합산)으로 상향됐습니다(예금보험공사·예금자보호법 제32조). 가입 시점과 관계없이 1억원까지 보호되며, 상호금융(신협·농협·수협·새마을금고 등)도 각 법령에 따라 같은 1억원 한도가 적용됩니다."
+      }
+    ],
+    "examples": [
+      {
+        "id": "example-1",
+        "title": "월 50만원·연 2.95% 12개월 적금을 6개월째 해지하면",
+        "inputs": {
+          "monthly": 500000,
+          "ratePct": 2.95,
+          "term": 12,
+          "elapsed": 6,
+          "earlyMode": "bank",
+          "taxType": "general",
+          "reinvestRatePct": 2.95
+        },
+        "steps": [
+          "경과 6개월 → 차등률 70% × 경과율 6/12 = 35% → 중도해지이율 2.95% × 35% = 1.0325% → 소수 셋째 자리 절사 1.032%",
+          "중도해지 세전이자 = 500,000원 × 1.032% × (6×7÷24) = 9,030원",
+          "이자소득세 = floor(9,030 × 14%) = 1,264원, 지방소득세 = floor(1,264 × 10%) = 126원 → 세금 1,390원, 세후이자 7,640원",
+          "만기 유지 세전이자 = 500,000원 × 2.95% × (12×13÷24) = 95,875원 → 세금 14,764원 → 세후이자 81,111원",
+          "차이 73,471원(90.58%) vs 만기 유지. 중도해지 후 같은 2.95%로 재예치하면 세후이자 67,009원(−14,102원), 손익분기 재예치 금리 3.65%"
+        ],
+        "result": {
+          "preTaxInterest": 95875,
+          "totalTax": 14764,
+          "afterTaxInterest": 81111,
+          "totalReceived": 6081111
+        },
+        "early": {
+          "appliedEarlyRatePct": 1.032,
+          "preTaxInterest": 9030,
+          "totalTax": 1390,
+          "afterTaxInterest": 7640,
+          "totalReceived": 3007640
+        },
+        "loss": 73471,
+        "lossPct": 90.58,
+        "breakEven": 3.65
+      },
+      {
+        "id": "example-2",
+        "title": "월 100만원·연 3.50% 12개월 적금을 11개월째 해지하면",
+        "inputs": {
+          "monthly": 1000000,
+          "ratePct": 3.5,
+          "term": 12,
+          "elapsed": 11,
+          "earlyMode": "bank",
+          "taxType": "general",
+          "reinvestRatePct": 3.5
+        },
+        "steps": [
+          "경과 11개월 → 차등률 90% × 경과율 11/12 → 중도해지이율 3.50% × 90% × 11/12 = 2.8875% → 2.887%",
+          "중도해지 세전이자 = 1,000,000원 × 2.887% × (11×12÷24) = 158,785원 → 세금 24,451원 → 세후이자 134,334원",
+          "만기 유지 세전이자 = 1,000,000원 × 3.50% × (12×13÷24) = 227,500원 → 세금 35,035원 → 세후이자 192,465원",
+          "11개월을 채웠어도 30.20%(58,131원)를 잃습니다. 남은 1개월 재예치로는 만기 유지를 따라잡기 어렵습니다(손익분기 금리 6.80%)."
+        ],
+        "result": {
+          "preTaxInterest": 227500,
+          "totalTax": 35035,
+          "afterTaxInterest": 192465,
+          "totalReceived": 12192465
+        },
+        "early": {
+          "appliedEarlyRatePct": 2.887,
+          "preTaxInterest": 158785,
+          "totalTax": 24451,
+          "afterTaxInterest": 134334,
+          "totalReceived": 11134334
+        },
+        "loss": 58131,
+        "lossPct": 30.2,
+        "breakEven": 6.8
+      }
+    ],
+    "testCases": [
+      {
+        "id": "TC1",
+        "title": "기본 시나리오 — 12개월 적금 6개월째 중도해지(일반과세)",
+        "description": "월 50만원·약정 2.95%(우리은행 정기적금 1년 공시)·12개월·6개월째 해지·은행 산식·일반과세·재예치 2.95%.",
+        "inputs": {
+          "monthly": 500000,
+          "ratePct": "2.95",
+          "term": 12,
+          "elapsed": 6,
+          "earlyMode": "bank",
+          "earlyManualRatePct": null,
+          "taxType": "general",
+          "reinvestRatePct": "2.95"
+        },
+        "expected": {
+          "maturity": {
+            "principal": 6000000,
+            "preTaxInterest": 95875,
+            "incomeTax": 13422,
+            "localIncomeTax": 1342,
+            "ruralSpecialTax": 0,
+            "totalTax": 14764,
+            "afterTaxInterest": 81111,
+            "totalReceived": 6081111,
+            "afterTaxYieldPct": 1.35
+          },
+          "early": {
+            "principalPaid": 3000000,
+            "appliedEarlyRatePct": 1.032,
+            "preTaxInterest": 9030,
+            "incomeTax": 1264,
+            "localIncomeTax": 126,
+            "ruralSpecialTax": 0,
+            "totalTax": 1390,
+            "afterTaxInterest": 7640,
+            "totalReceived": 3007640
+          },
+          "comparison": {
+            "afterTaxInterestLoss": 73471,
+            "afterTaxInterestLossPct": 90.58
+          },
+          "reinvest": {
+            "remainingMonths": 6,
+            "lumpSumPrincipal": 3007640,
+            "lumpSumPreTaxInterest": 44362,
+            "lumpSumTax": 6831,
+            "lumpSumAfterTaxInterest": 37531,
+            "newSavingsPreTaxInterest": 25812,
+            "newSavingsTax": 3974,
+            "newSavingsAfterTaxInterest": 21838,
+            "optionBAfterTaxInterest": 67009,
+            "diffVsHold": -14102,
+            "verdict": "hold_better",
+            "breakEvenReinvestRatePct": 3.65
+          }
+        },
+        "verified": "python(calc_engine)과 JS(SAVINGS_EARLY) 동일 결과 · 1원 단위 일치"
+      },
+      {
+        "id": "TC2",
+        "title": "3개월 미만 구간 경계 — 24개월 적금 2개월째 중도해지",
+        "description": "경과 2개월(<3개월)은 약정이율과 무관하게 연 0.1% 고정 구간. 월 50만원·3.50%·24개월·2개월째·일반과세·재예치 3.50%.",
+        "inputs": {
+          "monthly": 500000,
+          "ratePct": "3.50",
+          "term": 24,
+          "elapsed": 2,
+          "earlyMode": "bank",
+          "earlyManualRatePct": null,
+          "taxType": "general",
+          "reinvestRatePct": "3.50"
+        },
+        "expected": {
+          "maturity": {
+            "principal": 12000000,
+            "preTaxInterest": 437500,
+            "incomeTax": 61250,
+            "localIncomeTax": 6125,
+            "ruralSpecialTax": 0,
+            "totalTax": 67375,
+            "afterTaxInterest": 370125,
+            "totalReceived": 12370125,
+            "afterTaxYieldPct": 1.54
+          },
+          "early": {
+            "principalPaid": 1000000,
+            "appliedEarlyRatePct": 0.1,
+            "preTaxInterest": 125,
+            "incomeTax": 17,
+            "localIncomeTax": 1,
+            "ruralSpecialTax": 0,
+            "totalTax": 18,
+            "afterTaxInterest": 107,
+            "totalReceived": 1000107
+          },
+          "comparison": {
+            "afterTaxInterestLoss": 370018,
+            "afterTaxInterestLossPct": 99.97
+          },
+          "reinvest": {
+            "remainingMonths": 22,
+            "lumpSumPrincipal": 1000107,
+            "lumpSumPreTaxInterest": 64173,
+            "lumpSumTax": 9882,
+            "lumpSumAfterTaxInterest": 54291,
+            "newSavingsPreTaxInterest": 368958,
+            "newSavingsTax": 56819,
+            "newSavingsAfterTaxInterest": 312139,
+            "optionBAfterTaxInterest": 366537,
+            "diffVsHold": -3588,
+            "verdict": "hold_better",
+            "breakEvenReinvestRatePct": 3.53
+          }
+        },
+        "verified": "python(calc_engine)과 JS(SAVINGS_EARLY) 동일 결과 · 1원 단위 일치"
+      },
+      {
+        "id": "TC3",
+        "title": "11개월 이상 구간 경계 — 12개월 적금 11개월째 중도해지",
+        "description": "경과 11개월(>=11)은 차등률 90%·경과율 11/12. 월 100만원·3.50%·12개월·11개월째·일반과세·재예치 3.50%.",
+        "inputs": {
+          "monthly": 1000000,
+          "ratePct": "3.50",
+          "term": 12,
+          "elapsed": 11,
+          "earlyMode": "bank",
+          "earlyManualRatePct": null,
+          "taxType": "general",
+          "reinvestRatePct": "3.50"
+        },
+        "expected": {
+          "maturity": {
+            "principal": 12000000,
+            "preTaxInterest": 227500,
+            "incomeTax": 31850,
+            "localIncomeTax": 3185,
+            "ruralSpecialTax": 0,
+            "totalTax": 35035,
+            "afterTaxInterest": 192465,
+            "totalReceived": 12192465,
+            "afterTaxYieldPct": 1.6
+          },
+          "early": {
+            "principalPaid": 11000000,
+            "appliedEarlyRatePct": 2.887,
+            "preTaxInterest": 158785,
+            "incomeTax": 22229,
+            "localIncomeTax": 2222,
+            "ruralSpecialTax": 0,
+            "totalTax": 24451,
+            "afterTaxInterest": 134334,
+            "totalReceived": 11134334
+          },
+          "comparison": {
+            "afterTaxInterestLoss": 58131,
+            "afterTaxInterestLossPct": 30.2
+          },
+          "reinvest": {
+            "remainingMonths": 1,
+            "lumpSumPrincipal": 11134334,
+            "lumpSumPreTaxInterest": 32475,
+            "lumpSumTax": 5000,
+            "lumpSumAfterTaxInterest": 27475,
+            "newSavingsPreTaxInterest": 2916,
+            "newSavingsTax": 448,
+            "newSavingsAfterTaxInterest": 2468,
+            "optionBAfterTaxInterest": 164277,
+            "diffVsHold": -28188,
+            "verdict": "hold_better",
+            "breakEvenReinvestRatePct": 6.8
+          }
+        },
+        "verified": "python(calc_engine)과 JS(SAVINGS_EARLY) 동일 결과 · 1원 단위 일치"
+      },
+      {
+        "id": "TC4",
+        "title": "직접 입력 중도해지이율(0.5%) + 비과세종합저축(0%)",
+        "description": "월 30만원·4.00%·24개월·12개월째·중도해지이율 직접 0.5%·비과세종합저축(세금 0)·재예치 4.00%.",
+        "inputs": {
+          "monthly": 300000,
+          "ratePct": "4.00",
+          "term": 24,
+          "elapsed": 12,
+          "earlyMode": "manual",
+          "earlyManualRatePct": "0.5",
+          "taxType": "taxfree",
+          "reinvestRatePct": "4.00"
+        },
+        "expected": {
+          "maturity": {
+            "principal": 7200000,
+            "preTaxInterest": 300000,
+            "incomeTax": 0,
+            "localIncomeTax": 0,
+            "ruralSpecialTax": 0,
+            "totalTax": 0,
+            "afterTaxInterest": 300000,
+            "totalReceived": 7500000,
+            "afterTaxYieldPct": 2.08
+          },
+          "early": {
+            "principalPaid": 3600000,
+            "appliedEarlyRatePct": 0.5,
+            "preTaxInterest": 9750,
+            "incomeTax": 0,
+            "localIncomeTax": 0,
+            "ruralSpecialTax": 0,
+            "totalTax": 0,
+            "afterTaxInterest": 9750,
+            "totalReceived": 3609750
+          },
+          "comparison": {
+            "afterTaxInterestLoss": 290250,
+            "afterTaxInterestLossPct": 96.75
+          },
+          "reinvest": {
+            "remainingMonths": 12,
+            "lumpSumPrincipal": 3609750,
+            "lumpSumPreTaxInterest": 144390,
+            "lumpSumTax": 0,
+            "lumpSumAfterTaxInterest": 144390,
+            "newSavingsPreTaxInterest": 78000,
+            "newSavingsTax": 0,
+            "newSavingsAfterTaxInterest": 78000,
+            "optionBAfterTaxInterest": 232140,
+            "diffVsHold": -67860,
+            "verdict": "hold_better",
+            "breakEvenReinvestRatePct": 5.22
+          }
+        },
+        "verified": "python(calc_engine)과 JS(SAVINGS_EARLY) 동일 결과 · 1원 단위 일치"
+      },
+      {
+        "id": "TC5",
+        "title": "상호금융 조합등예탁금 2027년 신규 가입(실효 9.5%)",
+        "description": "월 50만원·3.75%·12개월·6개월째·일반 거주자 2027-01-01 이후 가입분(소득세 9%+농특세 0.5%)·재예치 4.00%.",
+        "inputs": {
+          "monthly": 500000,
+          "ratePct": "3.75",
+          "term": 12,
+          "elapsed": 6,
+          "earlyMode": "bank",
+          "earlyManualRatePct": null,
+          "taxType": "coop_general",
+          "reinvestRatePct": "4.00"
+        },
+        "expected": {
+          "maturity": {
+            "principal": 6000000,
+            "preTaxInterest": 121875,
+            "incomeTax": 10968,
+            "localIncomeTax": 0,
+            "ruralSpecialTax": 609,
+            "totalTax": 11577,
+            "afterTaxInterest": 110298,
+            "totalReceived": 6110298,
+            "afterTaxYieldPct": 1.84
+          },
+          "early": {
+            "principalPaid": 3000000,
+            "appliedEarlyRatePct": 1.312,
+            "preTaxInterest": 11480,
+            "incomeTax": 1033,
+            "localIncomeTax": 0,
+            "ruralSpecialTax": 57,
+            "totalTax": 1090,
+            "afterTaxInterest": 10390,
+            "totalReceived": 3010390
+          },
+          "comparison": {
+            "afterTaxInterestLoss": 99908,
+            "afterTaxInterestLossPct": 90.58
+          },
+          "reinvest": {
+            "remainingMonths": 6,
+            "lumpSumPrincipal": 3010390,
+            "lumpSumPreTaxInterest": 60207,
+            "lumpSumTax": 5719,
+            "lumpSumAfterTaxInterest": 54488,
+            "newSavingsPreTaxInterest": 35000,
+            "newSavingsTax": 3325,
+            "newSavingsAfterTaxInterest": 31675,
+            "optionBAfterTaxInterest": 96553,
+            "diffVsHold": -13745,
+            "verdict": "hold_better",
+            "breakEvenReinvestRatePct": 4.64
+          }
+        },
+        "verified": "python(calc_engine)과 JS(SAVINGS_EARLY) 동일 결과 · 1원 단위 일치"
+      }
+    ],
+    "supplementaryCases": [
+      {
+        "id": "SC1",
+        "title": "상호금융 조합등예탁금 조합원·소득기준 충족(실효 1.4%)",
+        "description": "TC5와 같은 입력에서 과세 유형만 coop_member(소득세 0% + 농특세 1.4%)로 바꾼 경우.",
+        "inputs": {
+          "monthly": 500000,
+          "ratePct": "3.75",
+          "term": 12,
+          "elapsed": 6,
+          "earlyMode": "bank",
+          "earlyManualRatePct": null,
+          "taxType": "coop_member",
+          "reinvestRatePct": "4.00"
+        },
+        "expected": {
+          "maturity": {
+            "principal": 6000000,
+            "preTaxInterest": 121875,
+            "incomeTax": 0,
+            "localIncomeTax": 0,
+            "ruralSpecialTax": 1706,
+            "totalTax": 1706,
+            "afterTaxInterest": 120169,
+            "totalReceived": 6120169,
+            "afterTaxYieldPct": 2.0
+          },
+          "early": {
+            "principalPaid": 3000000,
+            "appliedEarlyRatePct": 1.312,
+            "preTaxInterest": 11480,
+            "incomeTax": 0,
+            "localIncomeTax": 0,
+            "ruralSpecialTax": 160,
+            "totalTax": 160,
+            "afterTaxInterest": 11320,
+            "totalReceived": 3011320
+          },
+          "comparison": {
+            "afterTaxInterestLoss": 108849,
+            "afterTaxInterestLossPct": 90.58
+          },
+          "reinvest": {
+            "remainingMonths": 6,
+            "lumpSumPrincipal": 3011320,
+            "lumpSumPreTaxInterest": 60226,
+            "lumpSumTax": 843,
+            "lumpSumAfterTaxInterest": 59383,
+            "newSavingsPreTaxInterest": 35000,
+            "newSavingsTax": 490,
+            "newSavingsAfterTaxInterest": 34510,
+            "optionBAfterTaxInterest": 105213,
+            "diffVsHold": -14956,
+            "verdict": "hold_better",
+            "breakEvenReinvestRatePct": 4.64
+          }
+        },
+        "verified": "python(calc_engine)과 JS(SAVINGS_EARLY) 동일 결과 · 1원 단위 일치"
+      },
+      {
+        "id": "SC2",
+        "title": "36개월 적금 18개월째 중도해지(일반과세)",
+        "description": "장기 적금 중간 해지: 월 70만원·2.85%·36개월·18개월째 — 경과율 18/36=1/2, 차등률 90% → 연 1.282%.",
+        "inputs": {
+          "monthly": 700000,
+          "ratePct": "2.85",
+          "term": 36,
+          "elapsed": 18,
+          "earlyMode": "bank",
+          "earlyManualRatePct": null,
+          "taxType": "general",
+          "reinvestRatePct": "2.85"
+        },
+        "expected": {
+          "maturity": {
+            "principal": 25200000,
+            "preTaxInterest": 1107225,
+            "incomeTax": 155011,
+            "localIncomeTax": 15501,
+            "ruralSpecialTax": 0,
+            "totalTax": 170512,
+            "afterTaxInterest": 936713,
+            "totalReceived": 26136713,
+            "afterTaxYieldPct": 1.24
+          },
+          "early": {
+            "principalPaid": 12600000,
+            "appliedEarlyRatePct": 1.282,
+            "preTaxInterest": 127879,
+            "incomeTax": 17903,
+            "localIncomeTax": 1790,
+            "ruralSpecialTax": 0,
+            "totalTax": 19693,
+            "afterTaxInterest": 108186,
+            "totalReceived": 12708186
+          },
+          "comparison": {
+            "afterTaxInterestLoss": 828527,
+            "afterTaxInterestLossPct": 88.45
+          },
+          "reinvest": {
+            "remainingMonths": 18,
+            "lumpSumPrincipal": 12708186,
+            "lumpSumPreTaxInterest": 543274,
+            "lumpSumTax": 83663,
+            "lumpSumAfterTaxInterest": 459611,
+            "newSavingsPreTaxInterest": 284287,
+            "newSavingsTax": 43780,
+            "newSavingsAfterTaxInterest": 240507,
+            "optionBAfterTaxInterest": 808304,
+            "diffVsHold": -128409,
+            "verdict": "hold_better",
+            "breakEvenReinvestRatePct": 3.37
+          }
+        },
+        "verified": "python(calc_engine)과 JS(SAVINGS_EARLY) 동일 결과 · 1원 단위 일치"
+      }
+    ],
+    "testHarness": {
+      "description": "testCases의 inputs를 SAVINGS_EARLY.compute(inp)에 넣고 expected와 1원 단위로 비교한다. 인라인 실행 예: SAVINGS_EARLY.compute({monthly:500000, rate:2.95, term:12, elapsed:6, earlyMode:\"bank\", taxType:\"general\", reinvestRate:2.95}).maturity.afterTaxInterest === 81111",
+      "tolerance": 0,
+      "jsRuntimeUsedForCrossCheck": "dukpy (Duktape) — Python 기준 구현(calc_engine.py)과 전 필드 일치"
+    },
+    "pendingOfficialConfirmations": [
+      {
+        "topic": "타행 중도해지이율 산식",
+        "status": "은행·상품별 상이",
+        "affects": "earlyMode=manual로 보완",
+        "action": "화면 주의 문구에 거래 은행 상품설명서 확인 안내 유지"
+      },
+      {
+        "topic": "일(日) 단위 계산 vs 개월 단위 근사",
+        "status": "계산기 단순화 가정",
+        "affects": "중도해지 세전이자 ±수백~수천 원",
+        "action": "FAQ·주의 문구에 명시(완료)"
+      },
+      {
+        "topic": "2027년 이후 추가 세법 개정",
+        "status": "2026-12-30 기준 시행법 확인(소득세법 법률 제22151호·조특법 제22159호)",
+        "affects": "이자소득 14%·조합등예탁금 9% 등 요율",
+        "action": "법령 개정 시 asOfDate·상수 갱신"
+      }
+    ],
+    "relatedCalculators": [
+      "deposit",
+      "isa",
+      "compound",
+      "salary",
+      "pension-credit",
+      "living-cost"
+    ],
+    "relatedArticles": [
+      "https://dpick.net/articles/dpick-mag-20261224-1100-youth-future-savings-25-percent",
+      "https://dpick.net/articles/dpick-batch-20261226-02-01-youth-savings-compare"
+    ],
+    "monetization": {
+      "ads": "상단 1 + 결과 하단 1 (최대 2), 첫 화면을 광고로 가리지 않음",
+      "affiliate": "없음 — 금융상품 비교·제휴 링크 미배치(광고 외 제휴 수익 없음). 향후 제휴 배치 시 링크 위 공정위 고지·rel=\"sponsored noopener noreferrer\" 필수.",
+      "cta": "결과 카드 하단 1곳 + 본문 말미 1곳 (피클 초대장, 코드는 href에만)"
+    },
+    "seo": {
+      "ko": {
+        "lang": "ko",
+        "seoTitle": "적금 중도해지 이자 계산기 2027 — 중도해지 vs 만기 세후이자 비교 | 디픽넷",
+        "metaDescription": "2027년 이자소득세 15.4%(소득세 14%+지방소득세 1.4%)와 은행 중도해지이율 산식으로 적금 중도해지 세후이자와 만기 유지 세후이자를 비교합니다. 손실액·손익분기 재예치 금리까지 10초에 계산.",
+        "h1": "적금 중도해지 이자 계산기 — 중도해지 vs 만기 세후이자 비교 (2027)",
+        "lead": "적금을 6개월 만에 깨면 이자가 거의 없다는 말, 맞습니다. 은행은 만기 전 해지에 약정이율 대신 훨씬 낮은 중도해지이율을 적용합니다. 이 계산기는 월 납입액·약정이율·약정기간·해지 시점을 넣어 중도해지 세후이자와 만기까지 유지했을 때의 세후이자를 나란히 보여주고, 손실액과 \"얼마 이상 금리로 다시 굴려야 본전인지\"(손익분기 재예치 금리)까지 계산합니다.",
+        "whoNeeds": [
+          "급한 지출 때문에 적금을 깰지 고민하는 분",
+          "중도해지하면 이자를 얼마나·세금을 얼마나 떼는지 확인하려는 분",
+          "중도해지 후 다른 예금·적금에 다시 넣는 게 나은지 비교하려는 분",
+          "2027년 상호금융 예탁금 세율 인상(5%→9%)이 내 적금에 해당되는지 궁금한 분"
+        ],
+        "sections": [
+          {
+            "heading": "적금 중도해지이자, 왜 이렇게 적을까",
+            "body": "은행은 적금을 만기 전에 해지하면 약정이율 대신 상품설명서에 적어 둔 중도해지이율을 적용합니다. 2026년 12월 1일 기준 우리은행 정기적금의 구조는 경과 기간 3개월 미만 연 0.1%, 3~6개월 미만 기본이율×50%×보유일수/계약일수, 6~9개월 미만 70%, 9~11개월 미만 80%, 11개월 이상 90%이고 3개월 이상 구간에는 최저 연 0.15%를 적용합니다. 게다가 경과율(보유일수÷계약일수)이 한 번 더 곱해지기 때문에 12개월 적금을 6개월째 해지하면 약정이율의 35% 수준, 11개월까지 채워도 약정이율의 82.5% 수준밖에 받지 못합니다. 이 계산기는 입금 회차마다 남은 예치 기간에 이 이율을 적용해 합산하는 방식(월 단위 근사)으로 중도해지 세전이자를 구합니다."
+          },
+          {
+            "heading": "세금은 중도해지해도 그대로 — 일반과세 15.4%",
+            "body": "이자가 붙으면 만기든 중도해지든 이자소득세 14%(소득세법 제129조 제1항 제1호 라목)와 그 10%인 개인지방소득세 1.4%(지방세법 제103조의13 제1항)를 합친 15.4%가 원천징수됩니다. 2027년 1월 1일 시행 소득세법(법률 제22151호)에서도 이자소득 원천징수세율은 14% 그대로입니다. 차이는 세율이 아니라 세전 이자 크기에서 나옵니다. 비과세종합저축(조세특례제한법 제88조의2)은 원금 5,000만원까지 0%이고 농어촌특별세도 비과세이며, 65세 이상 기초연금 수급자·장애인·독립유공자 등 7가지 요건이 있는 거주자가 2028년 12월 31일까지 가입할 수 있습니다. 이자·배당소득 합계가 연 2,000만원을 넘으면 금융소득종합과세로 정산합니다(소득세법 제14조 제3항 제6호)."
+          },
+          {
+            "heading": "2027년부터 상호금융 예탁금 세율이 오릅니다 — 5% → 9%",
+            "body": "신협·새마을금고·농협·수협 등 상호금융 조합등예탁금(1인당 3,000만원, 조합·금고 합산)은 조세특례제한법 제89조의3에 따라 2026년 가입분 소득세 5%에서 2027년 1월 1일 이후 가입분은 소득세 9%로 오릅니다. 여기에 농어촌특별세 0.5%(감면세액 (14%−9%)의 10%, 농어촌특별세법 제5조)가 붙어 실효 세율은 9.5%이고 지방소득세는 없습니다. 다만 조합원이거나 직전 과세기간 총급여 7,000만원(종합소득금액 6,000만원) 이하인 거주자는 2026~2028년 가입분에 소득세 0%+농특세 1.4%가 적용됩니다. 세율은 이자를 받는 해가 아니라 가입 시점이 기준이므로, 2026년 12월 31일과 2027년 1월 1일의 세율 차이가 큽니다."
+          },
+          {
+            "heading": "중도해지 후 재예치, 손익분기 금리로 따져보기",
+            "body": "중도해지가 항상 손해는 아닐 수 있습니다. 계산기에 \"중도해지 후 재예치 연이자율\"을 넣으면 중도해지 수령액을 남은 기간 목돈 정기예금에, 남은 기간 매월 납입액을 같은 금리의 새 적금에 넣는다고 가정하고, 만기 유지와 세후이자가 같아지는 손익분기 재예치 금리를 보여줍니다. 예를 들어 월 50만원·연 2.95%·12개월 적금을 6개월째 해지하면 손익분기 금리는 연 3.65%로, 남은 6개월을 그보다 높은 금리로 굴려야 만기 유지와 같아집니다."
+          },
+          {
+            "heading": "2027년 신설 생산적금융 ISA — 3년 전 중도해지하면 추징",
+            "body": "2027년 1월 1일부터 생산적금융 개인종합자산관리계좌(생산적금융 ISA)가 신설됩니다(조세특례제한법 제91조의29, 2026년 12월 22일 신설). 국내주식 등에 투자하는 3년 이상 계좌로 이자·배당소득이 비과세되고, 청년 가입자는 납입금의 10%(연 200만원 한도)를 추가 소득공제 받습니다. 다만 최초 계약일부터 3년이 되기 전에 해지하면 그동안 받은 과세특례 소득세 상당액을 추징합니다. 적금처럼 \"중도해지\"를 하기 전에 꼭 확인해야 할 조건이 하나 더 생긴 셈입니다."
+          },
+          {
+            "heading": "계산 전 꼭 확인하세요",
+            "body": "이 계산기는 월 단위·매월 초 납입·단리로 단순화한 참고용 추정치입니다. 은행은 일(日) 단위로 계산하고 회차별 적용 방식·최저이율이 상품마다 다르므로 실제 해지 이자는 수백~수천 원 차이가 날 수 있습니다. 우대금리는 중도해지 시 대부분 적용되지 않으니 기본금리로 입력하세요. 예금자보호는 2025년 9월 1일부터 금융회사별 1인당 원금과 소정 이자를 합쳐 1억원까지입니다(예금자보호법 제32조·예금보험공사). 실제 금액은 거래 은행 고지와 국세청 안내로 최종 확인하세요."
+          }
+        ],
+        "tips": [
+          "만기까지 1~2개월 남았다면 11개월 이상 구간(약정이율의 90%×경과율)이라도 손실이 크니, 급한 돈은 일부인출·만기앞당김·예금담보대출 가능 여부를 먼저 확인하세요.",
+          "2027년 1월 1일 이후 상호금융 적금을 새로 들 계획이라면 2026년 12월 31일 이전 가입(소득세 5%)과의 세율 차이를 비교해 보세요.",
+          "비과세종합저축 요건에 해당하면 같은 금리라도 세후이자가 15.4% 차이 납니다. 계산기의 과세 유형을 \"비과세종합저축 0%\"로 바꿔 비교해 보세요."
+        ],
+        "cta": {
+          "placement": "결과 카드 아래 + 본문 말미",
+          "contextLine": "계산 결과를 남겨 두고 다시 꺼내 보거나, 환불·예약·택배 조회처럼 손이 가는 잔일을 말 한마디로 맡기고 싶다면 피클 초대장으로 시작해 보세요.",
+          "label": "피클 초대장 보기",
+          "href": "https://pickle.com/i/FCN9P2HT3QDN",
+          "rel": "noopener",
+          "target": "_blank",
+          "codeVisible": false,
+          "note": "초대 코드는 CTA href에만 두고 본문·앵커 텍스트·alt·aria-label에 노출하지 않는다."
+        },
+        "faq": [
+          {
+            "q": "적금을 6개월 만에 중도해지하면 이자가 얼마인가요?",
+            "a": "월 50만원·약정 연 2.95%·12개월 적금을 6개월째 해지하면 경과 6개월에 차등률 70%·경과율 6/12가 적용돼 중도해지이율이 연 1.032%가 됩니다. 세전이자 9,030원에서 이자소득세 1,264원과 지방소득세 126원(합 1,390원)을 뺀 세후이자 7,640원, 원금 300만원과 합쳐 3,007,640원을 받습니다. 같은 적금을 만기까지 두면 세후이자 81,111원(수령 6,081,111원)이므로 차이는 73,471원(90.58%)입니다."
+          },
+          {
+            "q": "중도해지이율은 어떻게 정해지나요?",
+            "a": "가입일부터 해지일까지의 경과 기간으로 정합니다. 2026년 12월 1일 기준 우리은행 정기적금 상품설명서의 구조는 3개월 미만 연 0.1%, 3~6개월 미만 기본이율×50%×보유일수/계약일수, 6~9개월 미만 70%, 9~11개월 미만 80%, 11개월 이상 90%이고, 3개월 이상 구간에는 최저 연 0.15%를 적용합니다. 이 계산기는 보유일수/계약일수를 경과 개월/약정 개월로 근사하고, 중도해지이율은 소수 셋째 자리에서 절사합니다. 은행·상품별 산식이 다를 수 있어 직접 입력 모드도 제공합니다."
+          },
+          {
+            "q": "중도해지해도 이자소득세 15.4%를 떼나요?",
+            "a": "네. 이자가 붙으면 만기든 중도해지든 이자소득세 14%(소득세법 제129조 제1항 제1호 라목)와 그 10%인 개인지방소득세 1.4%(지방세법 제103조의13 제1항)를 합쳐 15.4%가 원천징수됩니다. 비과세종합저축(조세특례제한법 제88조의2, 원금 5,000만원·2028년 12월 31일까지 가입)은 0%이고 농어촌특별세도 비과세입니다. 상호금융 조합등예탁금은 2027년 1월 1일 이후 가입분부터 소득세 9%+농특세 0.5%(실효 9.5%)이며, 조합원·소득기준 충족자는 2026~2028년 가입분 소득세 0%+농특세 1.4%(실효 1.4%)입니다."
+          },
+          {
+            "q": "비과세종합저축은 중도해지해도 비과세가 유지되나요?",
+            "a": "조세특례제한법 제88조의2와 같은 법 시행령 제82조의2에는 만기 전 해지 시 비과세를 추징하는 규정이 없고, 계약기간 만료일 이후 발생하는 이자소득에만 비과세를 적용하지 않는다고 정하고 있습니다. 다만 가입 요건(65세 이상 기초연금 수급자, 장애인 등)과 전 금융기관 합산 원금 5,000만원 한도, 직전 3개 과세기간 금융소득종합과세 대상자 제한(제129조의2)은 그대로 적용되므로 해지 전에 가입 은행과 요건을 확인하세요."
+          },
+          {
+            "q": "중도해지 후 다른 상품에 다시 넣는 게 유리한가요?",
+            "a": "계산기의 \"중도해지 후 재예치\" 결과로 따져볼 수 있습니다. 중도해지 수령액을 남은 기간 목돈 정기예금에 넣고, 남은 기간 매월 납입액을 같은 금리의 새 적금에 넣는다고 가정했을 때 만기 유지와 세후이자가 같아지는 손익분기 금리를 보여줍니다. 월 50만원·2.95%·12개월을 6개월째 해지한 경우 손익분기 재예치 금리는 연 3.65%로, 남은 6개월을 연 3.65% 넘게 굴려야 만기 유지와 같아집니다."
+          },
+          {
+            "q": "2027년부터 상호금융 예탁금 세금이 오르나요?",
+            "a": "네. 조세특례제한법 제89조의3에 따라 상호금융 조합등예탁금(1인당 3,000만원, 조합·금고 합산)은 2026년 가입분 소득세 5%에서 2027년 1월 1일 이후 가입분은 소득세 9%로 오르고, 여기에 농어촌특별세 0.5%(감면세액 (14%−9%)의 10%)가 붙어 실효 세율은 9.5%입니다. 지방소득세는 부과되지 않습니다. 다만 조합원이거나 직전 과세기간 총급여 7,000만원(종합소득금액 6,000만원) 이하인 거주자는 2026~2028년 가입분에 소득세 0%+농특세 1.4%가 적용됩니다."
+          },
+          {
+            "q": "예금자보호 한도는 얼마인가요?",
+            "a": "2025년 9월 1일부터 예금자보호 한도가 1인당 1억원(금융회사별, 원금과 소정 이자 합산)으로 상향됐습니다(예금보험공사·예금자보호법 제32조). 가입 시점과 관계없이 1억원까지 보호되며, 상호금융(신협·농협·수협·새마을금고 등)도 각 법령에 따라 같은 1억원 한도가 적용됩니다."
+          }
+        ]
+      },
+      "en": {
+        "lang": "en",
+        "seoTitle": "Korea Savings Early Withdrawal Interest Calculator (2027) — After-Tax Comparison | DPick",
+        "metaDescription": "Closing a Korean savings plan (jeokgeum) early? Compare after-tax interest at early withdrawal vs. holding to maturity, with 2027 rates: 15.4% withholding, 0% tax-free savings, 9.5%/1.4% cooperative deposits.",
+        "h1": "Korea Savings Early Withdrawal Interest Calculator — Early vs. Maturity After-Tax Interest (2027)",
+        "lead": "Closing a Korean savings plan (jeokgeum) before maturity means the bank applies its published early-withdrawal rate instead of your contracted rate — often a fraction of it. Enter your monthly deposit, contracted rate, term and the month you close, and this calculator shows the after-tax interest you keep now versus holding to maturity, the amount you give up, and the reinvestment rate you would need to break even.",
+        "whoNeeds": [
+          "Expats and foreign residents in Korea deciding whether to close a savings plan early",
+          "Anyone checking how much interest and tax they actually receive on early closure",
+          "Savers comparing early closure plus reinvestment with holding to maturity",
+          "Foreign residents wondering whether the 2027 cooperative deposit tax change (5% → 9%) applies to them"
+        ],
+        "sections": [
+          {
+            "heading": "Why early-withdrawal interest is so small",
+            "body": "Korean banks apply a published early-withdrawal rate (중도해지이율) when you close a savings plan before maturity. Under Woori Bank's standard savings product disclosure dated 1 December 2026: under 3 months 0.1% a year; 3–6 months 50% of the base rate × days held / contract days; 6–9 months 70%; 9–11 months 80%; 11 months or more 90%, with a floor of 0.15% a year for 3 months or more. Because the elapsed ratio (days held ÷ contract days) is multiplied in again, closing a 12-month plan at month 6 pays about 35% of the contracted rate, and even at month 11 you receive about 82.5%. The calculator sums this rate over each monthly instalment's remaining months (a month-based approximation)."
+          },
+          {
+            "heading": "Tax is the same 15.4% whether you close early or wait",
+            "body": "Interest is withheld at 14% income tax (Income Tax Act article 129(1)1(라)) plus a local income tax equal to 10% of that (Local Tax Act article 103-13(1)) — 15.4% in total — and the 2027 Income Tax Act (Act No. 22151, in force 1 January 2027) keeps the 14% withholding rate. The difference comes from the pre-tax interest, not the rate. Tax-free savings accounts (Restriction of Special Taxation Act article 88-2) pay 0% up to KRW 50 million principal and are also exempt from the rural special tax, for seven eligible groups (e.g. residents aged 65+ receiving the basic pension) who join by 31 December 2028. If combined interest and dividends exceed KRW 20 million a year, comprehensive financial income taxation applies (Income Tax Act article 14(3)6)."
+          },
+          {
+            "heading": "From 2027 the tax on cooperative deposits rises — 5% → 9%",
+            "body": "For cooperative deposits (credit unions, Saemaul Geumgo, NongHyup, Suhyup; up to KRW 30 million per person across cooperatives), article 89-3 of the Restriction of Special Taxation Act raises income tax from 5% (accounts joined in 2026) to 9% for accounts joined on or after 1 January 2027. A rural special tax of 0.5% (10% of the reduced tax, 14% − 9%; Rural Special Tax Act article 5) brings the effective rate to 9.5%, with no local income tax. Cooperative members and residents with prior-year salary of KRW 70 million or less (or other comprehensive income of KRW 60 million or less) pay 0% income tax plus 1.4% rural special tax (1.4% effective) on accounts joined in 2026–2028. The rate depends on when you joined, not when interest is paid."
+          },
+          {
+            "heading": "Early closure plus reinvestment: the break-even rate",
+            "body": "Enter a reinvestment rate and the calculator assumes the early-closure proceeds go into a lump-sum deposit for the remaining months while you keep paying the same monthly amount into a new savings plan at the same rate. It then shows the break-even reinvestment rate at which after-tax interest equals holding to maturity. For KRW 500,000 a month at 2.95% over 12 months closed at month 6, the break-even rate is 3.65% a year for the remaining 6 months."
+          },
+          {
+            "heading": "2027 production-finance ISA — closing before 3 years triggers a clawback",
+            "body": "From 1 January 2027 Korea introduces the production-finance Individual Savings Account (생산적금융 ISA, Restriction of Special Taxation Act article 91-29, newly added on 22 December 2026): a 3-year-plus account invested in domestic assets where interest and dividends are tax-free, with an extra 10% income deduction (up to KRW 2 million a year) for eligible young savers. Closing the account before 3 years triggers clawback of the income tax benefits already granted. It is one more early-termination condition to check before closing."
+          },
+          {
+            "heading": "Before you rely on the result",
+            "body": "This is a month-based, beginning-of-month, simple-interest estimate. Korean banks calculate by actual days and may apply different tiers, so real amounts can differ by a few hundred to a few thousand won. Most bonus rates do not apply after early closure, so enter the base rate. Deposit insurance covers principal plus stated interest up to KRW 100 million per person per financial institution since 1 September 2025 (Deposit Insurance Act article 32; KDIC). Confirm the final figure with your bank and the National Tax Service."
+          }
+        ],
+        "tips": [
+          "If only 1–2 months remain, remember the 11-month-plus tier still pays only 90% × elapsed ratio of the contracted rate — check partial withdrawal, early maturity or a deposit-secured loan first.",
+          "If you plan to open a cooperative savings plan, compare joining before 31 December 2026 (5% income tax) with joining on or after 1 January 2027 (9% + 0.5% rural special tax).",
+          "If you qualify for a tax-free savings account, the same rate pays 15.4% more after tax — switch the tax type to \"tax-free 0%\" to compare."
+        ],
+        "cta": {
+          "placement": "below result card + end of article",
+          "contextLine": "Want to keep these results handy — or hand daily chores like refunds, bookings and parcel tracking to a personal AI assistant you can talk to? Start with a Pickle invite.",
+          "label": "Open Pickle invite",
+          "href": "https://pickle.com/i/FCN9P2HT3QDN",
+          "rel": "noopener",
+          "target": "_blank",
+          "codeVisible": false,
+          "note": "Invite code stays in the href only; never in visible text, alt or aria-label."
+        },
+        "faq": [
+          {
+            "q": "How much interest do I get if I close a Korean savings plan (jeokgeum) after 6 months?",
+            "a": "Take KRW 500,000 a month at a 2.95% contracted rate for 12 months, closed at month 6. With 6 months elapsed, the early-withdrawal rate is 70% × 6/12 = 35% of the contracted rate, i.e. 1.032% a year. Pre-tax interest is KRW 9,030; after 14% income tax (KRW 1,264) and 1.4% local income tax (KRW 126) you keep KRW 7,640 in interest and receive KRW 3,007,640 in total. Holding to maturity would pay KRW 81,111 in after-tax interest, so early closure costs KRW 73,471 (90.58%)."
+          },
+          {
+            "q": "How is the early-withdrawal rate decided?",
+            "a": "By the time elapsed since you opened the plan. Under Woori Bank's standard savings product disclosure dated 1 December 2026: under 3 months 0.1% a year; 3–6 months 50% of the base rate × days held / contract days; 6–9 months 70%; 9–11 months 80%; 11 months or more 90%, with a floor of 0.15% a year for periods of 3 months or more. This calculator approximates days held / contract days with elapsed months / contract months and truncates the rate to three decimal places. Bank and product rules differ, so a manual rate mode is included."
+          },
+          {
+            "q": "Is interest tax still withheld after an early withdrawal?",
+            "a": "Yes. Interest is subject to 14% income tax (Income Tax Act article 129(1)1(라)) plus a local income tax of 10% of that (Local Tax Act article 103-13(1)), 15.4% in total. Tax-free savings accounts (Restriction of Special Taxation Act article 88-2, up to KRW 50 million principal, joined by 31 December 2028) pay 0% and are also exempt from the rural special tax. Cooperative deposits pay 9% income tax plus 0.5% rural special tax (9.5% effective) for accounts joined on or after 1 January 2027; qualifying members and lower-income residents pay 0% income tax plus 1.4% rural special tax (1.4% effective) for accounts joined in 2026–2028."
+          },
+          {
+            "q": "Is early withdrawal and reinvestment ever better?",
+            "a": "The calculator compares the after-tax interest you keep at maturity with closing early, putting the proceeds in a lump-sum deposit for the remaining months and paying the same monthly amount into a new savings plan at the same rate. It then shows the break-even reinvestment rate. For KRW 500,000 a month at 2.95% over 12 months closed at month 6, the break-even rate is 3.65% a year for the remaining 6 months."
+          },
+          {
+            "q": "Did the tax on Korean cooperative deposits change in 2027?",
+            "a": "Yes. Under article 89-3 of the Restriction of Special Taxation Act, interest on cooperative deposits (up to KRW 30 million per person across cooperatives and mutual credit unions) is taxed at 9% for accounts joined on or after 1 January 2027 (5% for 2026), plus 0.5% rural special tax, for an effective 9.5%; no local income tax applies. Members and residents with prior-year salary of KRW 70 million or less (or other comprehensive income of KRW 60 million or less) get 0% income tax plus 1.4% rural special tax (1.4% effective) on accounts joined in 2026–2028."
+          },
+          {
+            "q": "What is the deposit insurance limit?",
+            "a": "Since 1 September 2025, deposits at each insured financial institution are protected up to KRW 100 million per person, including principal and stated interest (Korea Deposit Insurance Corporation; Deposit Insurance Act article 32). Cooperative financial institutions (credit unions, NongHyup, Suhyup, Saemaul Geumgo) apply the same KRW 100 million limit under their own laws."
+          }
+        ]
+      }
+    },
+    "jsonLd": {
+      "ko": {
+        "webApplication": {
+          "@context": "https://schema.org",
+          "@type": "WebApplication",
+          "name": "적금 중도해지 이자 계산기 2027 — 중도해지 vs 만기 세후이자 비교 | 디픽넷",
+          "url": "https://dpick.net/calc/savings-early-withdrawal",
+          "applicationCategory": "FinanceApplication",
+          "operatingSystem": "Web",
+          "inLanguage": "ko-KR",
+          "isAccessibleForFree": true,
+          "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "KRW"
+          },
+          "description": "2027년 이자소득세 15.4%(소득세 14%+지방소득세 1.4%)와 은행 중도해지이율 산식으로 적금 중도해지 세후이자와 만기 유지 세후이자를 비교합니다. 손실액·손익분기 재예치 금리까지 10초에 계산.",
+          "featureList": [
+            "적금 중도해지 세전·세후이자 계산",
+            "만기 유지 vs 중도해지 세후이자 비교",
+            "중도해지 후 재예치 손익분기 금리"
+          ],
+          "publisher": {
+            "@type": "Organization",
+            "name": "디픽넷 (DPick)",
+            "url": "https://dpick.net"
+          },
+          "dateModified": "2026-12-30"
+        },
+        "faqPage": {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "inLanguage": "ko-KR",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "적금을 6개월 만에 중도해지하면 이자가 얼마인가요?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "월 50만원·약정 연 2.95%·12개월 적금을 6개월째 해지하면 경과 6개월에 차등률 70%·경과율 6/12가 적용돼 중도해지이율이 연 1.032%가 됩니다. 세전이자 9,030원에서 이자소득세 1,264원과 지방소득세 126원(합 1,390원)을 뺀 세후이자 7,640원, 원금 300만원과 합쳐 3,007,640원을 받습니다. 같은 적금을 만기까지 두면 세후이자 81,111원(수령 6,081,111원)이므로 차이는 73,471원(90.58%)입니다."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "중도해지이율은 어떻게 정해지나요?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "가입일부터 해지일까지의 경과 기간으로 정합니다. 2026년 12월 1일 기준 우리은행 정기적금 상품설명서의 구조는 3개월 미만 연 0.1%, 3~6개월 미만 기본이율×50%×보유일수/계약일수, 6~9개월 미만 70%, 9~11개월 미만 80%, 11개월 이상 90%이고, 3개월 이상 구간에는 최저 연 0.15%를 적용합니다. 이 계산기는 보유일수/계약일수를 경과 개월/약정 개월로 근사하고, 중도해지이율은 소수 셋째 자리에서 절사합니다. 은행·상품별 산식이 다를 수 있어 직접 입력 모드도 제공합니다."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "중도해지해도 이자소득세 15.4%를 떼나요?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "네. 이자가 붙으면 만기든 중도해지든 이자소득세 14%(소득세법 제129조 제1항 제1호 라목)와 그 10%인 개인지방소득세 1.4%(지방세법 제103조의13 제1항)를 합쳐 15.4%가 원천징수됩니다. 비과세종합저축(조세특례제한법 제88조의2, 원금 5,000만원·2028년 12월 31일까지 가입)은 0%이고 농어촌특별세도 비과세입니다. 상호금융 조합등예탁금은 2027년 1월 1일 이후 가입분부터 소득세 9%+농특세 0.5%(실효 9.5%)이며, 조합원·소득기준 충족자는 2026~2028년 가입분 소득세 0%+농특세 1.4%(실효 1.4%)입니다."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "비과세종합저축은 중도해지해도 비과세가 유지되나요?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "조세특례제한법 제88조의2와 같은 법 시행령 제82조의2에는 만기 전 해지 시 비과세를 추징하는 규정이 없고, 계약기간 만료일 이후 발생하는 이자소득에만 비과세를 적용하지 않는다고 정하고 있습니다. 다만 가입 요건(65세 이상 기초연금 수급자, 장애인 등)과 전 금융기관 합산 원금 5,000만원 한도, 직전 3개 과세기간 금융소득종합과세 대상자 제한(제129조의2)은 그대로 적용되므로 해지 전에 가입 은행과 요건을 확인하세요."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "중도해지 후 다른 상품에 다시 넣는 게 유리한가요?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "계산기의 \"중도해지 후 재예치\" 결과로 따져볼 수 있습니다. 중도해지 수령액을 남은 기간 목돈 정기예금에 넣고, 남은 기간 매월 납입액을 같은 금리의 새 적금에 넣는다고 가정했을 때 만기 유지와 세후이자가 같아지는 손익분기 금리를 보여줍니다. 월 50만원·2.95%·12개월을 6개월째 해지한 경우 손익분기 재예치 금리는 연 3.65%로, 남은 6개월을 연 3.65% 넘게 굴려야 만기 유지와 같아집니다."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "2027년부터 상호금융 예탁금 세금이 오르나요?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "네. 조세특례제한법 제89조의3에 따라 상호금융 조합등예탁금(1인당 3,000만원, 조합·금고 합산)은 2026년 가입분 소득세 5%에서 2027년 1월 1일 이후 가입분은 소득세 9%로 오르고, 여기에 농어촌특별세 0.5%(감면세액 (14%−9%)의 10%)가 붙어 실효 세율은 9.5%입니다. 지방소득세는 부과되지 않습니다. 다만 조합원이거나 직전 과세기간 총급여 7,000만원(종합소득금액 6,000만원) 이하인 거주자는 2026~2028년 가입분에 소득세 0%+농특세 1.4%가 적용됩니다."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "예금자보호 한도는 얼마인가요?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "2025년 9월 1일부터 예금자보호 한도가 1인당 1억원(금융회사별, 원금과 소정 이자 합산)으로 상향됐습니다(예금보험공사·예금자보호법 제32조). 가입 시점과 관계없이 1억원까지 보호되며, 상호금융(신협·농협·수협·새마을금고 등)도 각 법령에 따라 같은 1억원 한도가 적용됩니다."
+              }
+            }
+          ]
+        },
+        "breadcrumbList": {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "디픽넷 홈",
+              "item": "https://dpick.net/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "금융·생활 계산기",
+              "item": "https://dpick.net/calc"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "적금 중도해지 이자 계산기",
+              "item": "https://dpick.net/calc/savings-early-withdrawal"
+            }
+          ]
+        }
+      },
+      "en": {
+        "webApplication": {
+          "@context": "https://schema.org",
+          "@type": "WebApplication",
+          "name": "Korea Savings Early Withdrawal Interest Calculator (2027) — After-Tax Comparison | DPick",
+          "url": "https://dpick.net/en/calc/savings-early-withdrawal",
+          "applicationCategory": "FinanceApplication",
+          "operatingSystem": "Web",
+          "inLanguage": "en",
+          "isAccessibleForFree": true,
+          "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "KRW"
+          },
+          "description": "Closing a Korean savings plan (jeokgeum) early? Compare after-tax interest at early withdrawal vs. holding to maturity, with 2027 rates: 15.4% withholding, 0% tax-free savings, 9.5%/1.4% cooperative deposits.",
+          "featureList": [
+            "Korean savings early-withdrawal pre-tax and after-tax interest",
+            "Early withdrawal vs maturity after-tax comparison",
+            "Break-even reinvestment rate"
+          ],
+          "publisher": {
+            "@type": "Organization",
+            "name": "디픽넷 (DPick)",
+            "url": "https://dpick.net"
+          },
+          "dateModified": "2026-12-30"
+        },
+        "faqPage": {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "inLanguage": "en",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "How much interest do I get if I close a Korean savings plan (jeokgeum) after 6 months?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Take KRW 500,000 a month at a 2.95% contracted rate for 12 months, closed at month 6. With 6 months elapsed, the early-withdrawal rate is 70% × 6/12 = 35% of the contracted rate, i.e. 1.032% a year. Pre-tax interest is KRW 9,030; after 14% income tax (KRW 1,264) and 1.4% local income tax (KRW 126) you keep KRW 7,640 in interest and receive KRW 3,007,640 in total. Holding to maturity would pay KRW 81,111 in after-tax interest, so early closure costs KRW 73,471 (90.58%)."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How is the early-withdrawal rate decided?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "By the time elapsed since you opened the plan. Under Woori Bank's standard savings product disclosure dated 1 December 2026: under 3 months 0.1% a year; 3–6 months 50% of the base rate × days held / contract days; 6–9 months 70%; 9–11 months 80%; 11 months or more 90%, with a floor of 0.15% a year for periods of 3 months or more. This calculator approximates days held / contract days with elapsed months / contract months and truncates the rate to three decimal places. Bank and product rules differ, so a manual rate mode is included."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Is interest tax still withheld after an early withdrawal?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Interest is subject to 14% income tax (Income Tax Act article 129(1)1(라)) plus a local income tax of 10% of that (Local Tax Act article 103-13(1)), 15.4% in total. Tax-free savings accounts (Restriction of Special Taxation Act article 88-2, up to KRW 50 million principal, joined by 31 December 2028) pay 0% and are also exempt from the rural special tax. Cooperative deposits pay 9% income tax plus 0.5% rural special tax (9.5% effective) for accounts joined on or after 1 January 2027; qualifying members and lower-income residents pay 0% income tax plus 1.4% rural special tax (1.4% effective) for accounts joined in 2026–2028."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Is early withdrawal and reinvestment ever better?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "The calculator compares the after-tax interest you keep at maturity with closing early, putting the proceeds in a lump-sum deposit for the remaining months and paying the same monthly amount into a new savings plan at the same rate. It then shows the break-even reinvestment rate. For KRW 500,000 a month at 2.95% over 12 months closed at month 6, the break-even rate is 3.65% a year for the remaining 6 months."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Did the tax on Korean cooperative deposits change in 2027?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Under article 89-3 of the Restriction of Special Taxation Act, interest on cooperative deposits (up to KRW 30 million per person across cooperatives and mutual credit unions) is taxed at 9% for accounts joined on or after 1 January 2027 (5% for 2026), plus 0.5% rural special tax, for an effective 9.5%; no local income tax applies. Members and residents with prior-year salary of KRW 70 million or less (or other comprehensive income of KRW 60 million or less) get 0% income tax plus 1.4% rural special tax (1.4% effective) on accounts joined in 2026–2028."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What is the deposit insurance limit?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Since 1 September 2025, deposits at each insured financial institution are protected up to KRW 100 million per person, including principal and stated interest (Korea Deposit Insurance Corporation; Deposit Insurance Act article 32). Cooperative financial institutions (credit unions, NongHyup, Suhyup, Saemaul Geumgo) apply the same KRW 100 million limit under their own laws."
+              }
+            }
+          ]
+        },
+        "breadcrumbList": {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "DPick Home",
+              "item": "https://dpick.net/?lang=en"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Calculators",
+              "item": "https://dpick.net/calc?lang=en"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Savings Early Withdrawal Calculator",
+              "item": "https://dpick.net/en/calc/savings-early-withdrawal"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "verification": {
+    "method": "curl/python urllib GET, User-Agent Chrome 120, 2026-12-30 KST. HTTP 200과 본문 인용 문구를 직접 대조.",
+    "allOk": true,
+    "sources": [
+      {
+        "key": "income_tax_129",
+        "org": "법제처 국가법령정보센터",
+        "law": "소득세법",
+        "provision": "제129조(원천징수세율) 제1항 제1호 라목",
+        "effective": "시행 2027-01-01 · 법률 제22151호(2026-12-22 일부개정)",
+        "url": "https://www.law.go.kr/lsLinkProc.do?efYd=20270101&joNo=012900&lsClsCd=L&lsNm=%EC%86%8C%EB%93%9D%EC%84%B8%EB%B2%95&mode=11",
+        "quote": "그 밖의 이자소득에 대해서는 100분의 14",
+        "usedFor": "일반 이자소득 원천징수세율 14% (2027년 시행법에서도 유지)",
+        "httpStatus": 200,
+        "bytes": 16810,
+        "sha256": "199d99e785c8433746f5ee280e8c8f8427a2648b5a0177f81868d1a898acfd38",
+        "verifiedAtKst": "2026-12-30 13:49 KST",
+        "verifiedOk": true
+      },
+      {
+        "key": "local_tax_103_13",
+        "org": "법제처 국가법령정보센터",
+        "law": "지방세법",
+        "provision": "제103조의13(특별징수의무) 제1항",
+        "effective": "지방세법 [시행 2026-01-01] · 제103조의13 [시행일 2027-01-01] · 법률 제21308호(2025-12-31 일부개정)",
+        "url": "https://law.go.kr/LSW/lsLinkProc.do?efYd=20270101&joNo=010313&lsNm=%EC%A7%80%EB%B0%A9%EC%84%B8%EB%B2%95&mode=11",
+        "quote": "원천징수하는 소득세(…특례 적용 후)의 100분의 10에 해당하는 금액을 … 개인지방소득세로 특별징수",
+        "usedFor": "개인지방소득세 = 소득세의 10% → 14% × 10% = 1.4%, 합계 15.4%",
+        "httpStatus": 200,
+        "bytes": 7049,
+        "sha256": "0583e78eb497ac7b744e5c44734cedb43266acb807f3a6e1675079cd29b42563",
+        "verifiedAtKst": "2026-12-30 13:49 KST",
+        "verifiedOk": true
+      },
+      {
+        "key": "income_tax_14",
+        "org": "법제처 국가법령정보센터",
+        "law": "소득세법",
+        "provision": "제14조(과세표준의 계산) 제3항 제6호",
+        "effective": "시행 2027-01-01 · 법률 제22151호",
+        "url": "https://law.go.kr/LSW/lsLinkProc.do?efYd=20270101&joNo=001400&lsNm=%EC%86%8C%EB%93%9D%EC%84%B8%EB%B2%95&mode=11",
+        "quote": "그 소득의 합계액이 2천만원(이하 \"이자소득등의 종합과세기준금액\"이라 한다) 이하이면서 제127조에 따라 원천징수된 소득",
+        "usedFor": "금융소득종합과세 기준 연 2,000만원(이하 원천징수로 종결)",
+        "httpStatus": 200,
+        "bytes": 10330,
+        "sha256": "9b089b82a312a0b1dd62a6433138564aed3d3101db11cbbe970c7d6f95cd2297",
+        "verifiedAtKst": "2026-12-30 13:49 KST",
+        "verifiedOk": true
+      },
+      {
+        "key": "rst_88_2",
+        "org": "법제처 국가법령정보센터",
+        "law": "조세특례제한법",
+        "provision": "제88조의2(비과세종합저축에 대한 과세특례) 제1항",
+        "effective": "시행 2027-01-01 · 법률 제22159호(2026-12-22 타법개정)",
+        "url": "https://law.go.kr/LSW/lsLinkProc.do?efYd=20270101&joNo=008802&lsNm=%EC%A1%B0%EC%84%B8%ED%8A%B9%EB%A1%80%EC%A0%9C%ED%95%9C%EB%B2%95&mode=11",
+        "quote": "1명당 저축원금이 5천만원 … 2028년 12월 31일까지 가입하는 경우 해당 저축에서 발생하는 이자소득 및 배당소득에 대해서는 소득세를 부과하지 아니한다",
+        "usedFor": "비과세종합저축 0% · 원금 5,000만원 · 2028-12-31까지 가입 · 대상 7호(65세 이상 기초연금 수급자 등)",
+        "httpStatus": 200,
+        "bytes": 6789,
+        "sha256": "9ba050c81d6d5db63a248e7c8fbb291b5bfc18d5d5e2b84b6c8df9984cfc299c",
+        "verifiedAtKst": "2026-12-30 13:49 KST",
+        "verifiedOk": true
+      },
+      {
+        "key": "rst_decree_82_2",
+        "org": "법제처 국가법령정보센터",
+        "law": "조세특례제한법 시행령",
+        "provision": "제82조의2(비과세종합저축의 요건 등) 제2항·제5항",
+        "effective": "시행 2026-12-03 · 대통령령 제36902호",
+        "url": "https://law.go.kr/LSW/lsLinkProc.do?efYd=20270101&joNo=008202&lsNm=%EC%A1%B0%EC%84%B8%ED%8A%B9%EB%A1%80%EC%A0%9C%ED%95%9C%EB%B2%95%20%EC%8B%9C%ED%96%89%EB%A0%B9&mode=11",
+        "quote": "저축원금은 모든 금융회사등 및 공제회에 가입한 비과세종합저축의 계약금액의 총액으로 한다 … 계약기간의 만료일 이후 발생하는 이자소득 및 배당소득에 대해서는 법 제88조의2제1항을 적용하지 아니한다",
+        "usedFor": "비과세종합저축 한도는 전 금융기관 합산, 만기 후 이자는 과세",
+        "httpStatus": 200,
+        "bytes": 7503,
+        "sha256": "0bf556f9b5883095e484d136ae39a2e8fc54fbe8100793c1da39b7bf8ae595e5",
+        "verifiedAtKst": "2026-12-30 13:49 KST",
+        "verifiedOk": true
+      },
+      {
+        "key": "rst_89_3",
+        "org": "법제처 국가법령정보센터",
+        "law": "조세특례제한법",
+        "provision": "제89조의3(조합등예탁금에 대한 저율과세 등) 제1항·제2항",
+        "effective": "시행 2027-01-01 · 법률 제22159호",
+        "url": "https://law.go.kr/LSW/lsLinkProc.do?efYd=20270101&joNo=008903&lsNm=%EC%A1%B0%EC%84%B8%ED%8A%B9%EB%A1%80%EC%A0%9C%ED%95%9C%EB%B2%95&mode=11",
+        "quote": "2. 2027년 1월 1일 이후 가입하여 발생하는 이자소득: 100분의 9 … 지방세법에 따른 개인지방소득세를 부과하지 아니한다",
+        "usedFor": "상호금융 조합등예탁금: 2027-01-01 이후 가입분 소득세 9%(지방소득세 0), 조합원·소득기준 충족자는 2026~2028년 가입분 소득세 0%",
+        "httpStatus": 200,
+        "bytes": 6730,
+        "sha256": "cd0aecc2e0202b39b149bff7747363d98fbf504a754cf24516991b929e928079",
+        "verifiedAtKst": "2026-12-30 13:49 KST",
+        "verifiedOk": true
+      },
+      {
+        "key": "rst_88_5",
+        "org": "법제처 국가법령정보센터",
+        "law": "조세특례제한법",
+        "provision": "제88조의5 제2항 제1호",
+        "effective": "시행 2027-01-01 · 법률 제22159호",
+        "url": "https://law.go.kr/LSW/lsLinkProc.do?efYd=20270101&joNo=008805&lsNm=%EC%A1%B0%EC%84%B8%ED%8A%B9%EB%A1%80%EC%A0%9C%ED%95%9C%EB%B2%95&mode=11",
+        "quote": "직전 과세기간의 총급여액이 7천만원 이하 … 종합소득과세표준에 합산되는 종합소득금액이 6천만원 이하",
+        "usedFor": "조합등예탁금 1.4% 우대(소득기준 충족자)의 소득 기준: 총급여 7,000만원 이하 또는 종합소득금액 6,000만원 이하",
+        "httpStatus": 200,
+        "bytes": 7874,
+        "sha256": "e2bc38f04aac994841c5c4878b98908ef035cb19e0aca738aef5b96ba27ef13f",
+        "verifiedAtKst": "2026-12-30 13:49 KST",
+        "verifiedOk": true
+      },
+      {
+        "key": "rst_129_2",
+        "org": "법제처 국가법령정보센터",
+        "law": "조세특례제한법",
+        "provision": "제129조의2(저축지원을 위한 조세특례의 제한) 제1항",
+        "effective": "시행 2027-01-01 · 법률 제22159호",
+        "url": "https://law.go.kr/LSW/lsLinkProc.do?efYd=20270101&joNo=012902&lsNm=%EC%A1%B0%EC%84%B8%ED%8A%B9%EB%A1%80%EC%A0%9C%ED%95%9C%EB%B2%95&mode=11",
+        "quote": "직전 3개 과세기간 중 1회 이상 … 종합과세기준금액을 초과한 자 … 해당 과세특례를 적용하지 아니한다",
+        "usedFor": "비과세종합저축·조합등예탁금 우대 모두 직전 3개 과세기간 금융소득종합과세 대상자 제외",
+        "httpStatus": 200,
+        "bytes": 5474,
+        "sha256": "abfe875b4727a85fc4e245868a6e04557fb6494ea5a2ee586f3c3f76a2899eed",
+        "verifiedAtKst": "2026-12-30 13:49 KST",
+        "verifiedOk": true
+      },
+      {
+        "key": "rst_91_29",
+        "org": "법제처 국가법령정보센터",
+        "law": "조세특례제한법",
+        "provision": "제91조의29(생산적금융 개인종합자산관리계좌에 대한 과세특례) 제1항·제7항",
+        "effective": "시행 2027-01-01 · 법률 제22159호(본조신설 2026-12-22)",
+        "url": "https://law.go.kr/LSW/lsLinkProc.do?efYd=20270101&joNo=009129&lsNm=%EC%A1%B0%EC%84%B8%ED%8A%B9%EB%A1%80%EC%A0%9C%ED%95%9C%EB%B2%95&mode=11",
+        "quote": "최초로 계약을 체결한 날부터 3년이 되는 날 전에 계약을 해지(이하 이 조에서 \"중도해지\"라 한다)하는 경우 … 소득세에 상당하는 세액을 … 추징하여야 한다",
+        "usedFor": "2027년 신설 생산적금융 ISA(3년 이상, 이자·배당 비과세) — 3년 전 중도해지 시 추징 안내",
+        "httpStatus": 200,
+        "bytes": 15334,
+        "sha256": "d4762fa665b9a79bc8f016c20f61524417ec10a6f9e2a2eb5dbdffc7dcf0675f",
+        "verifiedAtKst": "2026-12-30 13:49 KST",
+        "verifiedOk": true
+      },
+      {
+        "key": "rural_tax_4",
+        "org": "법제처 국가법령정보센터",
+        "law": "농어촌특별세법",
+        "provision": "제4조(비과세) 제4호",
+        "effective": "시행 2027-01-01 · 법률 제22147호",
+        "url": "https://law.go.kr/LSW/lsLinkProc.do?efYd=20270101&joNo=000400&lsNm=%EB%86%8D%EC%96%B4%EC%B4%8C%ED%8A%B9%EB%B3%84%EC%84%B8%EB%B2%95&mode=11",
+        "quote": "조세특례제한법 제86조의3·…·제88조의2·…에 따른 저축 지원에 대한 감면 (농어촌특별세를 부과하지 아니한다)",
+        "usedFor": "비과세종합저축(제88조의2)은 농어촌특별세도 비과세(실효 0%). 제89조의3은 이 목록에 없어 농특세 부과",
+        "httpStatus": 200,
+        "bytes": 9620,
+        "sha256": "7061f970c1d8a3131a9334888c33318bcd44385ad7fda965c5640e39fe2be961",
+        "verifiedAtKst": "2026-12-30 13:49 KST",
+        "verifiedOk": true
+      },
+      {
+        "key": "rural_tax_5",
+        "org": "법제처 국가법령정보센터",
+        "law": "농어촌특별세법",
+        "provision": "제5조(과세표준과 세율) 제1항 제2호·제4항",
+        "effective": "시행 2027-01-01 · 법률 제22147호",
+        "url": "https://law.go.kr/LSW/lsLinkProc.do?efYd=20270101&joNo=000500&lsNm=%EB%86%8D%EC%96%B4%EC%B4%8C%ED%8A%B9%EB%B3%84%EC%84%B8%EB%B2%95&mode=11",
+        "quote": "이자소득의 경우에는 100분의 14 … 납부하는 소득세액을 빼고 남은 감면세액에 100분의 10의 세율",
+        "usedFor": "조합등예탁금 농특세 = (14% − 9%) × 10% = 0.5%(실효 9.5%) / 소득세 0% 우대 시 14% × 10% = 1.4%(실효 1.4%)",
+        "httpStatus": 200,
+        "bytes": 7145,
+        "sha256": "c6ead900a280eb21e3882099dfbfd9dd8bc629a4c82f783bca5584250d4bf41d",
+        "verifiedAtKst": "2026-12-30 13:49 KST",
+        "verifiedOk": true
+      },
+      {
+        "key": "deposit_ins_32",
+        "org": "법제처 국가법령정보센터",
+        "law": "예금자보호법",
+        "provision": "제32조(보험금의 계산 등) 제2항",
+        "effective": "시행 2026-01-02 · 법률 제21065호",
+        "url": "https://law.go.kr/LSW/lsLinkProc.do?efYd=20270101&joNo=003200&lsNm=%EC%98%88%EA%B8%88%EC%9E%90%EB%B3%B4%ED%98%B8%EB%B2%95&mode=11",
+        "quote": "보험금은 … 1억원 이상의 범위에서 대통령령으로 정하는 금액을 한도로 한다",
+        "usedFor": "예금자보호 한도(예금보험공사 시행령 개정: 2025-09-01부터 1억원)",
+        "httpStatus": 200,
+        "bytes": 5634,
+        "sha256": "3a18293aadf110e69dd61642793fb3af8c77a8240038d3b275645add79055ba4",
+        "verifiedAtKst": "2026-12-30 13:49 KST",
+        "verifiedOk": true
+      },
+      {
+        "key": "kdic_faq",
+        "org": "예금보험공사",
+        "law": "예금자보호제도 FAQ",
+        "provision": "예금보호한도 1억원",
+        "effective": "2025-09-01부터 적용",
+        "url": "https://www.kdic.or.kr/sp/dpstrprot/ProtSystFaq/selectScrn.do",
+        "quote": "2025년 9월 1일부터 예금보호한도 1억원이 적용되고 있습니다. 예금 가입시점에 상관없이, ’25.9.1. 이전에 가입한 예금도 1억원까지 보호됩니다.",
+        "usedFor": "원금+소정 이자 합산, 금융회사별 1인당 1억원 보호",
+        "httpStatus": 200,
+        "bytes": 500082,
+        "sha256": "4dcfe10bbc1499eb53066c2da43513fa37ea69b354b6009a7d4fcf5a0c87e80e",
+        "verifiedAtKst": "2026-12-30 13:49 KST",
+        "verifiedOk": true
+      },
+      {
+        "key": "woori_saving_pdf",
+        "org": "우리은행",
+        "law": "「정기적금」 상품설명서",
+        "provision": "준법감시인 심의필 2026-11618 (2026.11.30~2028.06.30) · 기준 2026.12.01",
+        "effective": "2026-12-01 기준",
+        "url": "https://spot.wooribank.com/pot/pib/dream/termsGuide/download.jsp?PLM_ANX_SAVE_FILE_NM=PLM_P010000305_DA001_20261201080824000625.pdf&PLM_ATFL_NM=%EC%83%81%ED%92%88%EC%84%A4%EB%AA%85%EC%84%9C_%EC%A0%95%EA%B8%B0%EC%A0%81%EA%B8%88&PLM_BIZ_DSCD=01&PLM_PAPS_CD=DA001&PLM_PDCD=P010000305&VIEW_SUM=72",
+        "quote": "중도해지이율: 3개월미만 연 0.1% / 3개월이상~6개월미만 기본이율×50%×보유일수/계약일수 / 6개월이상~9개월미만 …×70% / 9개월이상~11개월미만 …×80% / 11개월이상 …×90% · 최저이율 연 0.15% · 정상일반세율 이자소득의 15.4%(이자소득세 14.0% + 지방소득세 1.4%) · 예금자보호 1인당 1억원",
+        "usedFor": "중도해지이율 구간·산식, 15.4% 세율 표기, 6개월~5년 계약기간, 기본 약정이율(1년 2.95% 등)",
+        "httpStatus": 200,
+        "bytes": 372432,
+        "sha256": "7cdaebb56afa371a2f65503fc3f6e0564586f6d05c9ab7c5b4fd3484063f4c3b",
+        "verifiedAtKst": "2026-12-30 13:49 KST",
+        "verifiedOk": true
+      },
+      {
+        "key": "nts_financial_income",
+        "org": "국세청",
+        "law": "2025년 귀속 금융소득 종합과세 해설 (2026.4)",
+        "provision": "제2절 비과세 또는 분리과세되는 이자소득 — 비과세종합저축",
+        "effective": "2026-04 발간",
+        "url": "https://b.nts.go.kr/comm/nttFileDownload.do?fileKey=fed0e2cb2e3dd00d89f0733a2a7f9d43",
+        "quote": "금융소득종합과세: 연간 금융소득이 2천만 원을 초과하는 경우 … 비과세종합저축(조특법 §88의2): 1인당 저축원금 5천만원 이하, 2028-12-31까지 가입",
+        "usedFor": "비과세종합저축 가입대상·한도, 금융소득종합과세 기준 교차 확인",
+        "httpStatus": 200,
+        "bytes": 4179193,
+        "sha256": "2266f7b6ef276c0d982d01a8bda0881ee62d459ffebdf465d1af386c6d4820e9",
+        "verifiedAtKst": "2026-12-30 13:49 KST",
+        "verifiedOk": true
+      }
+    ]
+  },
+  "testResults": {
+    "executedAtKst": "2026-12-30 13:49 KST",
+    "engine": "python3 calc_engine.py (Decimal) ↔ JS SAVINGS_EARLY.compute (dukpy/Duktape) 교차 검산",
+    "summary": {
+      "cases": 5,
+      "supplementary": 2,
+      "passed": 7,
+      "total": 7,
+      "toleranceWon": 0
+    },
+    "results": [
+      {
+        "id": "TC1",
+        "title": "기본 시나리오 — 12개월 적금 6개월째 중도해지(일반과세)",
+        "inputs": {
+          "monthly": 500000,
+          "ratePct": "2.95",
+          "term": 12,
+          "elapsed": 6,
+          "earlyMode": "bank",
+          "earlyManualRatePct": null,
+          "taxType": "general",
+          "reinvestRatePct": "2.95"
+        },
+        "expected": {
+          "maturity": {
+            "principal": 6000000,
+            "preTaxInterest": 95875,
+            "incomeTax": 13422,
+            "localIncomeTax": 1342,
+            "ruralSpecialTax": 0,
+            "totalTax": 14764,
+            "afterTaxInterest": 81111,
+            "totalReceived": 6081111,
+            "afterTaxYieldPct": 1.35
+          },
+          "early": {
+            "principalPaid": 3000000,
+            "appliedEarlyRatePct": 1.032,
+            "preTaxInterest": 9030,
+            "incomeTax": 1264,
+            "localIncomeTax": 126,
+            "ruralSpecialTax": 0,
+            "totalTax": 1390,
+            "afterTaxInterest": 7640,
+            "totalReceived": 3007640
+          },
+          "comparison": {
+            "afterTaxInterestLoss": 73471,
+            "afterTaxInterestLossPct": 90.58
+          },
+          "reinvest": {
+            "remainingMonths": 6,
+            "lumpSumPrincipal": 3007640,
+            "lumpSumPreTaxInterest": 44362,
+            "lumpSumTax": 6831,
+            "lumpSumAfterTaxInterest": 37531,
+            "newSavingsPreTaxInterest": 25812,
+            "newSavingsTax": 3974,
+            "newSavingsAfterTaxInterest": 21838,
+            "optionBAfterTaxInterest": 67009,
+            "diffVsHold": -14102,
+            "verdict": "hold_better",
+            "breakEvenReinvestRatePct": 3.65
+          }
+        },
+        "worksheet": "",
+        "engineCheck": "pass",
+        "diffs": []
+      },
+      {
+        "id": "TC2",
+        "title": "3개월 미만 구간 경계 — 24개월 적금 2개월째 중도해지",
+        "inputs": {
+          "monthly": 500000,
+          "ratePct": "3.50",
+          "term": 24,
+          "elapsed": 2,
+          "earlyMode": "bank",
+          "earlyManualRatePct": null,
+          "taxType": "general",
+          "reinvestRatePct": "3.50"
+        },
+        "expected": {
+          "maturity": {
+            "principal": 12000000,
+            "preTaxInterest": 437500,
+            "incomeTax": 61250,
+            "localIncomeTax": 6125,
+            "ruralSpecialTax": 0,
+            "totalTax": 67375,
+            "afterTaxInterest": 370125,
+            "totalReceived": 12370125,
+            "afterTaxYieldPct": 1.54
+          },
+          "early": {
+            "principalPaid": 1000000,
+            "appliedEarlyRatePct": 0.1,
+            "preTaxInterest": 125,
+            "incomeTax": 17,
+            "localIncomeTax": 1,
+            "ruralSpecialTax": 0,
+            "totalTax": 18,
+            "afterTaxInterest": 107,
+            "totalReceived": 1000107
+          },
+          "comparison": {
+            "afterTaxInterestLoss": 370018,
+            "afterTaxInterestLossPct": 99.97
+          },
+          "reinvest": {
+            "remainingMonths": 22,
+            "lumpSumPrincipal": 1000107,
+            "lumpSumPreTaxInterest": 64173,
+            "lumpSumTax": 9882,
+            "lumpSumAfterTaxInterest": 54291,
+            "newSavingsPreTaxInterest": 368958,
+            "newSavingsTax": 56819,
+            "newSavingsAfterTaxInterest": 312139,
+            "optionBAfterTaxInterest": 366537,
+            "diffVsHold": -3588,
+            "verdict": "hold_better",
+            "breakEvenReinvestRatePct": 3.53
+          }
+        },
+        "worksheet": "",
+        "engineCheck": "pass",
+        "diffs": []
+      },
+      {
+        "id": "TC3",
+        "title": "11개월 이상 구간 경계 — 12개월 적금 11개월째 중도해지",
+        "inputs": {
+          "monthly": 1000000,
+          "ratePct": "3.50",
+          "term": 12,
+          "elapsed": 11,
+          "earlyMode": "bank",
+          "earlyManualRatePct": null,
+          "taxType": "general",
+          "reinvestRatePct": "3.50"
+        },
+        "expected": {
+          "maturity": {
+            "principal": 12000000,
+            "preTaxInterest": 227500,
+            "incomeTax": 31850,
+            "localIncomeTax": 3185,
+            "ruralSpecialTax": 0,
+            "totalTax": 35035,
+            "afterTaxInterest": 192465,
+            "totalReceived": 12192465,
+            "afterTaxYieldPct": 1.6
+          },
+          "early": {
+            "principalPaid": 11000000,
+            "appliedEarlyRatePct": 2.887,
+            "preTaxInterest": 158785,
+            "incomeTax": 22229,
+            "localIncomeTax": 2222,
+            "ruralSpecialTax": 0,
+            "totalTax": 24451,
+            "afterTaxInterest": 134334,
+            "totalReceived": 11134334
+          },
+          "comparison": {
+            "afterTaxInterestLoss": 58131,
+            "afterTaxInterestLossPct": 30.2
+          },
+          "reinvest": {
+            "remainingMonths": 1,
+            "lumpSumPrincipal": 11134334,
+            "lumpSumPreTaxInterest": 32475,
+            "lumpSumTax": 5000,
+            "lumpSumAfterTaxInterest": 27475,
+            "newSavingsPreTaxInterest": 2916,
+            "newSavingsTax": 448,
+            "newSavingsAfterTaxInterest": 2468,
+            "optionBAfterTaxInterest": 164277,
+            "diffVsHold": -28188,
+            "verdict": "hold_better",
+            "breakEvenReinvestRatePct": 6.8
+          }
+        },
+        "worksheet": "",
+        "engineCheck": "pass",
+        "diffs": []
+      },
+      {
+        "id": "TC4",
+        "title": "직접 입력 중도해지이율(0.5%) + 비과세종합저축(0%)",
+        "inputs": {
+          "monthly": 300000,
+          "ratePct": "4.00",
+          "term": 24,
+          "elapsed": 12,
+          "earlyMode": "manual",
+          "earlyManualRatePct": "0.5",
+          "taxType": "taxfree",
+          "reinvestRatePct": "4.00"
+        },
+        "expected": {
+          "maturity": {
+            "principal": 7200000,
+            "preTaxInterest": 300000,
+            "incomeTax": 0,
+            "localIncomeTax": 0,
+            "ruralSpecialTax": 0,
+            "totalTax": 0,
+            "afterTaxInterest": 300000,
+            "totalReceived": 7500000,
+            "afterTaxYieldPct": 2.08
+          },
+          "early": {
+            "principalPaid": 3600000,
+            "appliedEarlyRatePct": 0.5,
+            "preTaxInterest": 9750,
+            "incomeTax": 0,
+            "localIncomeTax": 0,
+            "ruralSpecialTax": 0,
+            "totalTax": 0,
+            "afterTaxInterest": 9750,
+            "totalReceived": 3609750
+          },
+          "comparison": {
+            "afterTaxInterestLoss": 290250,
+            "afterTaxInterestLossPct": 96.75
+          },
+          "reinvest": {
+            "remainingMonths": 12,
+            "lumpSumPrincipal": 3609750,
+            "lumpSumPreTaxInterest": 144390,
+            "lumpSumTax": 0,
+            "lumpSumAfterTaxInterest": 144390,
+            "newSavingsPreTaxInterest": 78000,
+            "newSavingsTax": 0,
+            "newSavingsAfterTaxInterest": 78000,
+            "optionBAfterTaxInterest": 232140,
+            "diffVsHold": -67860,
+            "verdict": "hold_better",
+            "breakEvenReinvestRatePct": 5.22
+          }
+        },
+        "worksheet": "",
+        "engineCheck": "pass",
+        "diffs": []
+      },
+      {
+        "id": "TC5",
+        "title": "상호금융 조합등예탁금 2027년 신규 가입(실효 9.5%)",
+        "inputs": {
+          "monthly": 500000,
+          "ratePct": "3.75",
+          "term": 12,
+          "elapsed": 6,
+          "earlyMode": "bank",
+          "earlyManualRatePct": null,
+          "taxType": "coop_general",
+          "reinvestRatePct": "4.00"
+        },
+        "expected": {
+          "maturity": {
+            "principal": 6000000,
+            "preTaxInterest": 121875,
+            "incomeTax": 10968,
+            "localIncomeTax": 0,
+            "ruralSpecialTax": 609,
+            "totalTax": 11577,
+            "afterTaxInterest": 110298,
+            "totalReceived": 6110298,
+            "afterTaxYieldPct": 1.84
+          },
+          "early": {
+            "principalPaid": 3000000,
+            "appliedEarlyRatePct": 1.312,
+            "preTaxInterest": 11480,
+            "incomeTax": 1033,
+            "localIncomeTax": 0,
+            "ruralSpecialTax": 57,
+            "totalTax": 1090,
+            "afterTaxInterest": 10390,
+            "totalReceived": 3010390
+          },
+          "comparison": {
+            "afterTaxInterestLoss": 99908,
+            "afterTaxInterestLossPct": 90.58
+          },
+          "reinvest": {
+            "remainingMonths": 6,
+            "lumpSumPrincipal": 3010390,
+            "lumpSumPreTaxInterest": 60207,
+            "lumpSumTax": 5719,
+            "lumpSumAfterTaxInterest": 54488,
+            "newSavingsPreTaxInterest": 35000,
+            "newSavingsTax": 3325,
+            "newSavingsAfterTaxInterest": 31675,
+            "optionBAfterTaxInterest": 96553,
+            "diffVsHold": -13745,
+            "verdict": "hold_better",
+            "breakEvenReinvestRatePct": 4.64
+          }
+        },
+        "worksheet": "",
+        "engineCheck": "pass",
+        "diffs": []
+      },
+      {
+        "id": "SC1",
+        "title": "상호금융 조합등예탁금 조합원·소득기준 충족(실효 1.4%)",
+        "inputs": {
+          "monthly": 500000,
+          "ratePct": "3.75",
+          "term": 12,
+          "elapsed": 6,
+          "earlyMode": "bank",
+          "earlyManualRatePct": null,
+          "taxType": "coop_member",
+          "reinvestRatePct": "4.00"
+        },
+        "expected": {
+          "maturity": {
+            "principal": 6000000,
+            "preTaxInterest": 121875,
+            "incomeTax": 0,
+            "localIncomeTax": 0,
+            "ruralSpecialTax": 1706,
+            "totalTax": 1706,
+            "afterTaxInterest": 120169,
+            "totalReceived": 6120169,
+            "afterTaxYieldPct": 2.0
+          },
+          "early": {
+            "principalPaid": 3000000,
+            "appliedEarlyRatePct": 1.312,
+            "preTaxInterest": 11480,
+            "incomeTax": 0,
+            "localIncomeTax": 0,
+            "ruralSpecialTax": 160,
+            "totalTax": 160,
+            "afterTaxInterest": 11320,
+            "totalReceived": 3011320
+          },
+          "comparison": {
+            "afterTaxInterestLoss": 108849,
+            "afterTaxInterestLossPct": 90.58
+          },
+          "reinvest": {
+            "remainingMonths": 6,
+            "lumpSumPrincipal": 3011320,
+            "lumpSumPreTaxInterest": 60226,
+            "lumpSumTax": 843,
+            "lumpSumAfterTaxInterest": 59383,
+            "newSavingsPreTaxInterest": 35000,
+            "newSavingsTax": 490,
+            "newSavingsAfterTaxInterest": 34510,
+            "optionBAfterTaxInterest": 105213,
+            "diffVsHold": -14956,
+            "verdict": "hold_better",
+            "breakEvenReinvestRatePct": 4.64
+          }
+        },
+        "worksheet": "",
+        "engineCheck": "pass",
+        "diffs": []
+      },
+      {
+        "id": "SC2",
+        "title": "36개월 적금 18개월째 중도해지(일반과세)",
+        "inputs": {
+          "monthly": 700000,
+          "ratePct": "2.85",
+          "term": 36,
+          "elapsed": 18,
+          "earlyMode": "bank",
+          "earlyManualRatePct": null,
+          "taxType": "general",
+          "reinvestRatePct": "2.85"
+        },
+        "expected": {
+          "maturity": {
+            "principal": 25200000,
+            "preTaxInterest": 1107225,
+            "incomeTax": 155011,
+            "localIncomeTax": 15501,
+            "ruralSpecialTax": 0,
+            "totalTax": 170512,
+            "afterTaxInterest": 936713,
+            "totalReceived": 26136713,
+            "afterTaxYieldPct": 1.24
+          },
+          "early": {
+            "principalPaid": 12600000,
+            "appliedEarlyRatePct": 1.282,
+            "preTaxInterest": 127879,
+            "incomeTax": 17903,
+            "localIncomeTax": 1790,
+            "ruralSpecialTax": 0,
+            "totalTax": 19693,
+            "afterTaxInterest": 108186,
+            "totalReceived": 12708186
+          },
+          "comparison": {
+            "afterTaxInterestLoss": 828527,
+            "afterTaxInterestLossPct": 88.45
+          },
+          "reinvest": {
+            "remainingMonths": 18,
+            "lumpSumPrincipal": 12708186,
+            "lumpSumPreTaxInterest": 543274,
+            "lumpSumTax": 83663,
+            "lumpSumAfterTaxInterest": 459611,
+            "newSavingsPreTaxInterest": 284287,
+            "newSavingsTax": 43780,
+            "newSavingsAfterTaxInterest": 240507,
+            "optionBAfterTaxInterest": 808304,
+            "diffVsHold": -128409,
+            "verdict": "hold_better",
+            "breakEvenReinvestRatePct": 3.37
+          }
+        },
+        "worksheet": "",
+        "engineCheck": "pass",
+        "diffs": []
+      }
+    ]
+  },
+  "pushedFiles": [
+    "data/dpick-calc-spec-2027-salary-net-20261230.json",
+    "data/dpick-calc-spec-2027-salary-net-20261230.md"
+  ],
+  "compliance": {
+    "checkedAtKst": "2026-12-30 13:49 KST",
+    "forbiddenWordsChecked": 4,
+    "forbiddenWordHitsTotal": 0,
+    "forbiddenWordHitsById": {
+      "F1_region_name": 0,
+      "F2_superlative_price": 0,
+      "F3_app_id": 0,
+      "F4_app_id_variant": 0
+    },
+    "mediaOutletsChecked": 18,
+    "mediaOutletHitsTotal": 0,
+    "piiPatternHits": 0,
+    "inviteCodeOccurrencesBeforeReport": 2,
+    "inviteCodeHrefOnly": true,
+    "note": "금지어 4종·일반 언론사명·PII(이메일·전화번호) 각 0건. 초대 코드는 CTA href 링크 안에만 등장하고 본문·앵커 텍스트에는 노출하지 않는다."
+  }
+}
