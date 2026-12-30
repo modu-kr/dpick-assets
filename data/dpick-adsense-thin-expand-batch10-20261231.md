@@ -1,7 +1,7 @@
 # 디픽넷 애드센스 승인 모드 — <1,000자 짧은 기사 고독창성 보강안 10차 (2026-12-31)
 
 - **납품 파일**: `data/dpick-adsense-thin-expand-batch10-20261231.json` (schema `dpick-patch/adsense-thin-expand-v1`, kind `adsense-thin-expand-batch10`), 이 문서
-- **기준 스냅샷**: https://dpick.net/data/articles.json HTTP 200 · `updatedAt` `2026-12-30T06:49:52Z` · 기사 **444편** (조회 2026-12-31 06:36 KST)
+- **기준 스냅샷**: https://dpick.net/data/articles.json HTTP 200 · `updatedAt` `2026-12-30T06:49:52Z` · 기사 **444편** (조회 2026-12-31 06:40 KST)
 - **검증 시각**: 2026-12-31 06:35 KST · 출처 URL **29/29 HTTP 200**
 - **상태**: 스테이징/납품 보강안 — **라이브 `articles.json`·`data/manifest.json` 무변경**. 개발 담당이 `id` 대조 후 `afterArticle`로 교체 반영한다.
 - **앞선 배치와의 관계**: GitHub `main`의 1차~9차 JSON(`dpick-adsense-thin-expand-20261231`, `batch2`~`batch9`)에서 45편 id를 모두 읽어 제외했고, 10차 선정 5편과 교집합 **0건**이다.
@@ -14,7 +14,7 @@
 | 2 | `dpick-coupang-20261220-02-homeplanet-humidifier-4l` | shop | 쇼핑·추천템 | 936 | **1848** / 2372 | 2 | 4 | 3 | 6 |
 | 3 | `dpick-coupang-winter-20261221-02-anotherd-peach-fleece-pajama` | shop | 쇼핑·추천템 | 982 | **1825** / 2347 | 2 | 4 | 3 | 6 |
 | 4 | `dpick-issue-20261222-04` | issue | 글로벌 테크·하드웨어 | 908 | **1834** / 2400 | 2 | 4 | 3 | 5 |
-| 5 | `dpick-issue-20261224-10` | original | 여행·글로벌 | 928 | **1855** / 2407 | 2 | 4 | 3 | 6 |
+| 5 | `dpick-issue-20261224-10` | original | 여행·글로벌 | 928 | **1853** / 2402 | 2 | 4 | 3 | 6 |
 
 ## 선정 기준과 제외 목록
 
@@ -105,7 +105,7 @@
 ### 5. `dpick-issue-20261224-10` — 일본·동남아 근거리 81% 몰렸지만 경비는 상승…연말 연차 여행 지형도
 
 - URL: https://dpick.net/articles/dpick-issue-20261224-10 · kind `original` · 분야 **여행·글로벌**
-- 본문: **928자 → 1855자**(공백 제외), 2407자(공백 포함) · 문단 블록 9개(소제목 8) · readMinutes 6
+- 본문: **928자 → 1853자**(공백 제외), 2402자(공백 포함) · 문단 블록 9개(소제목 8) · readMinutes 6
 - 구성: 첫 2줄 훅 → 소제목 8개 → 비교표 2개 → 체크리스트(cautions) 3줄 → FAQ 4문항
 - 비교표: 「연말 해외여행 검색 데이터(호텔스컴바인·카약, 2026-11-25)」 8행×3열 / 「일본 숙박세 비교(2026년 12월 현재)」 3행×3열
 - 기준일: `2026-12-31 06:25 KST` · 기존 이미지 경로 유지 (`/assets/img/articles/dpick-issue-20261224-10-1.webp` 외 0장)
