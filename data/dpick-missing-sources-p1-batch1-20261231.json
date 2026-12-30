@@ -1,0 +1,1137 @@
+{
+ "schema": "dpick-patch/missing-sources-p1-pack-v1",
+ "kind": "missing-sources-p1-batch1",
+ "batch": 1,
+ "title": "디픽넷 출처(sources) 없는 P1 기사 1차 공식 출처 보강 팩 (2026-12-31)",
+ "site": "https://dpick.net",
+ "generatedAtKst": "2026-12-31 05:50 KST",
+ "verifiedAtKst": "2026-12-31 05:49 KST",
+ "author": "디픽넷 편집팀",
+ "status": "staged-for-dev (스테이징 보강안 · 라이브 articles.json / manifest.json 무변경)",
+ "source": {
+  "liveArticlesUrl": "https://dpick.net/data/articles.json",
+  "liveArticlesHttp": 200,
+  "liveArticlesSha256": "d96da2589f161f51b6a4768f34328b8880ca9cda152cf0e2826aef64e3f36c36",
+  "updatedAt": "2026-12-30T06:49:52Z",
+  "generatedAtKst": "2026-12-21 13:55 KST",
+  "articleCount": 444,
+  "fetchedAtKst": "2026-12-31 05:50 KST",
+  "triageFile": "data/dpick-missing-sources-triage-20261231.json",
+  "triageCommit": "6ab7c9f3e00cd6df5cc2d28d79fe85967ae61f3a",
+  "triageSha256": "3073d1f0a2ddc8bab7244f9da4743456394681b91cf7498fa1b2eaf83a4a4ef4",
+  "auditRef": "data/dpick-adsense-readiness-audit-20261231.json (articles.sources.articlesWithoutSources = 136)"
+ },
+ "policy": {
+  "scope": "라이브 기사·manifest 는 수정하지 않는다. 기사 id 별로 sources 바닥 패치(sourcesPatch)만 납품한다.",
+  "sources": "본문 수치·사실에 대응하는 1차 공공·공식 출처만 사용. 전 URL curl HTTP 200·페이지 키워드 실측 확인, checkedAtKst 및 기준일 명시.",
+  "perArticle": "기사당 최소 2~4건 (이번 배치는 3~4건).",
+  "noOverlap": "이미 애드센스 짧은 기사 보강 1~6차 배치에 들어간 기사 id 와 중복 0건.",
+  "compliance": "금지 언론사 0건 · 내부 명칭 0건 · 엔터테인먼트/타임 계열 0건 · 가격 과장 표현 0건 · PII 0건."
+ },
+ "selection": {
+  "criteria": "data/dpick-missing-sources-triage-20261231.json 의 P1(즉시 보강 가능) 36건 중 대표 검증 완료 사례(verifiedRepresentatives)로 표시된 issue 6건을 선정. 6건 모두 sources[]가 비어 있고(라이브 스냅샷 기준), 짧은 기사 보강 1~6차 배치와 중복이 없다.",
+  "poolP1": 36,
+  "poolP1Issue": 12,
+  "selected": [
+   "dpick-issue-20261223-06",
+   "dpick-issue-20261223-04",
+   "dpick-issue-20261222-09",
+   "dpick-issue-20261222-06",
+   "dpick-issue-20261220-05",
+   "dpick-issue-20261221-04"
+  ],
+  "selectedCount": 6,
+  "excludedExpandedBatches": {
+   "batch1": [
+    "dpick-issue-20261230-trend-01",
+    "dpick-issue-20261230-trend-03",
+    "dpick-issue-20261230-trend-04",
+    "dpick-issue-20261230-trend-05",
+    "dpick-issue-20261230-trend-09"
+   ],
+   "batch2": [
+    "dpick-mag-20261226-1900-2027-national-scholarship-jan7-5bracket",
+    "dpick-festival-20261226-batch3-gyeongbuk-buncheon-santa-village",
+    "dpick-festival-20261226-batch1-gyeonggi-morningcalm-five-color-light-garden",
+    "dpick-mag-20261226-2100-2027-yearend-academy-fee-night-allowance",
+    "dpick-mag-20261225-0900-jeonse-loan-guarantee-ratio-2027"
+   ],
+   "batch3": [
+    "dpick-issue-20261221-07",
+    "dpick-issue-20261221-02",
+    "dpick-issue-20261221-03",
+    "dpick-issue-20261221-01",
+    "dpick-ali-20261220-05-timemore-basic3-coffee-scale"
+   ],
+   "batch4": [
+    "dpick-issue-20261221-05",
+    "dpick-issue-20261230-trend-06",
+    "dpick-issue-20261230-trend-07",
+    "dpick-issue-20261222-01",
+    "dpick-issue-20261226-07"
+   ],
+   "batch5": [
+    "dpick-issue-20261223-01",
+    "dpick-issue-20261226-02",
+    "dpick-issue-20261229-04",
+    "dpick-issue-20261222-02",
+    "dpick-issue-20261220-01"
+   ],
+   "batch6": [
+    "dpick-issue-20261222-03",
+    "dpick-issue-20261222-08",
+    "dpick-issue-20261222-05",
+    "dpick-travel-20261220-04-taipei-101-maokong",
+    "dpick-travel-20261220-05-singapore-uss-night-safari"
+   ]
+  },
+  "overlapWithExpandedBatches": 0,
+  "excludedNote": "1~4차는 GitHub main(data/dpick-adsense-thin-expand-batch*), 5차·6차는 진행 중 배치가 고른 기사 id(selected_before)와 대조해 중복 0건을 확인했다."
+ },
+ "summary": {
+  "selectedCount": 6,
+  "totalSources": 23,
+  "perArticleSources": {
+   "dpick-issue-20261223-06": 4,
+   "dpick-issue-20261223-04": 4,
+   "dpick-issue-20261222-09": 3,
+   "dpick-issue-20261222-06": 4,
+   "dpick-issue-20261220-05": 4,
+   "dpick-issue-20261221-04": 4
+  },
+  "uniqueSourceUrls": 23,
+  "sourceUrlsHttp200": "23/23",
+  "sourceKeywordsFound": "23/23",
+  "complianceErrors": 0,
+  "manifestTouched": false
+ },
+ "articles": [
+  {
+   "id": "dpick-issue-20261223-06",
+   "url": "https://dpick.net/articles/dpick-issue-20261223-06",
+   "kind": "issue",
+   "category": "생활·날씨",
+   "title": "성탄절 체감 -10도 '반짝 한파'…주말 서울 -11도, 한강 눈썰매장은 31일로 연기",
+   "publishedAt": "2026-12-23T05:00:00Z",
+   "triagePriority": "P1",
+   "triageReasonCode": "ISSUE_OFFICIAL_CITED",
+   "apply": "id로 라이브 기사를 찾아 sourcesPatch.sources[] 를 sources 필드에 병합하고 checkedAtKst 를 sourcesPatch.checkedAtKst 로 설정(본문·이미지·제목 등 다른 필드는 변경하지 않는다)",
+   "changedFields": [
+    "sources",
+    "checkedAtKst"
+   ],
+   "before": {
+    "sources": 0,
+    "checkedAtKst": null,
+    "bodyCharsNoSpace": 1149,
+    "bodyCharsWithSpace": 1485,
+    "triageLengthNoSpace": 1149,
+    "thin": false
+   },
+   "after": {
+    "sources": 4,
+    "checkedAtKst": "2026-12-31 05:49 KST",
+    "bodyCharsNoSpace": 1149,
+    "bodyCharsWithSpace": 1485
+   },
+   "sourcesPatch": {
+    "id": "dpick-issue-20261223-06",
+    "sources": [
+     {
+      "organization": "서울특별시",
+      "title": "(자료제공) 예년보다 포근한 겨울…서울시, 한강 눈썰매장 개장 12월 31일로 연기",
+      "url": "https://www.seoul.go.kr/news/news_report.do?bbsNo=158&nttNo=472645",
+      "publishedDate": "2026-12-21",
+      "checkedAtKst": "2026-12-31 05:49 KST",
+      "usedFor": "한강공원 눈썰매장 개장일을 12월 24일에서 31일로 연기한 서울시 발표, 30일까지 인공눈 제작·슬로프 정리·안전점검 후 31일 개장 계획 확인"
+     },
+     {
+      "organization": "기상청 날씨누리",
+      "title": "날씨해설 제12-108호(2026.12.22. 16:20 단기 전망 — 12.22~12.26)",
+      "url": "https://www.weather.go.kr/w/special-report/list.do?date=2026-12-22&kind=&prevStn=108&reportId=cmt%3A202612221620%3A108&stnId=108",
+      "publishedDate": "2026-12-22",
+      "checkedAtKst": "2026-12-31 05:49 KST",
+      "usedFor": "23일 아침 최저 -4~3도·낮 최고 6~10도, 25일 오후부터 찬 공기 남하로 26일 아침 중부 -10도 안팎(강원 산지·내륙 -15도 안팎), 23일 밤~24일 새벽 강원영동 순간풍속 15m/s 강풍 전망 확인"
+     },
+     {
+      "organization": "서울시 미래한강본부 한강공원",
+      "title": "2026-2027 뚝섬·여의도 한강공원 눈썰매장 개장",
+      "url": "https://hangang.seoul.go.kr/www/eventMng/detail.do?evntSn=501&mid=538",
+      "publishedDate": "2026-12-30",
+      "checkedAtKst": "2026-12-31 05:49 KST",
+      "usedFor": "운영 기간 2026-12-31~2027-02-14, 운영 시간 09:00~17:00(뚝섬 1월 1~3일 20시까지 야간 개장), 뚝섬 대형 80m·소형 30m·여의도 대형 90m 슬로프 확인"
+     },
+     {
+      "organization": "한국환경공단 에어코리아",
+      "title": "오늘/내일/모레 대기정보 — 대기질(미세먼지) 예보",
+      "url": "https://www.airkorea.or.kr/web/dustForecast?pMENU_NO=113",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 05:49 KST",
+      "usedFor": "권역별 미세먼지 농도 예보 등급 확인(기사 인용 12월 23일 서울·경기·세종·충북·대구 나쁨, 그 밖의 권역 좋음~보통 예보의 공식 발표 창구)"
+     }
+    ],
+    "checkedAtKst": "2026-12-31 05:49 KST"
+   }
+  },
+  {
+   "id": "dpick-issue-20261223-04",
+   "url": "https://dpick.net/articles/dpick-issue-20261223-04",
+   "kind": "issue",
+   "category": "부동산·경제",
+   "title": "11월 서울 아파트 거래 26.7% 급감…동북권 1.59% 상승 vs 동남권 0.23%",
+   "publishedAt": "2026-12-23T03:00:00Z",
+   "triagePriority": "P1",
+   "triageReasonCode": "ISSUE_OFFICIAL_CITED",
+   "apply": "id로 라이브 기사를 찾아 sourcesPatch.sources[] 를 sources 필드에 병합하고 checkedAtKst 를 sourcesPatch.checkedAtKst 로 설정(본문·이미지·제목 등 다른 필드는 변경하지 않는다)",
+   "changedFields": [
+    "sources",
+    "checkedAtKst"
+   ],
+   "before": {
+    "sources": 0,
+    "checkedAtKst": null,
+    "bodyCharsNoSpace": 1113,
+    "bodyCharsWithSpace": 1403,
+    "triageLengthNoSpace": 1113,
+    "thin": false
+   },
+   "after": {
+    "sources": 4,
+    "checkedAtKst": "2026-12-31 05:49 KST",
+    "bodyCharsNoSpace": 1113,
+    "bodyCharsWithSpace": 1403
+   },
+   "sourcesPatch": {
+    "id": "dpick-issue-20261223-04",
+    "sources": [
+     {
+      "organization": "서울특별시",
+      "title": "(석간) 11월 서울 아파트 매매 및 전·월세 실거래 동반 감소...주거이동 위축 우려",
+      "url": "https://www.seoul.go.kr/news/news_report.do?nttNo=472699",
+      "publishedDate": "2026-12-22",
+      "checkedAtKst": "2026-12-31 05:49 KST",
+      "usedFor": "11월 서울 아파트 매매 3,287건(-26.7%), 전세 7,516건(-16.2%)·월세 7,948건(-14.7%), 전세 거래 비중 48.6%, 10월 매매 실거래가격지수 전월 1.09%·전년동월 13.31%, 권역별(동북 1.59%~동남 0.23%)·규모별 등락, 갱신계약 비중 50.7% 확인"
+     },
+     {
+      "organization": "서울특별시",
+      "title": "서울시 부동산 정보광장",
+      "url": "https://land.seoul.go.kr/",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 05:49 KST",
+      "usedFor": "서울 아파트 매매·전월세 실거래 신고 자료 열람 창구(기사 인용 실거래 거래량·가격 통계의 기초 자료)"
+     },
+     {
+      "organization": "한국부동산원·KOSIS 국가통계포털",
+      "title": "아파트 매매 실거래가격지수 (2026.06=100, 월간)",
+      "url": "https://kosis.kr/statHtml/statHtml.do?orgId=408&tblId=DT_KAB_11672_S1",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 05:49 KST",
+      "usedFor": "한국부동산원 아파트 매매 실거래가격지수 통계표 — 10월 서울 및 5개 생활권역 지수·변동률 확인"
+     },
+     {
+      "organization": "KOSIS 국가통계포털",
+      "title": "최근수록자료 — 한국부동산원 공동주택 실거래가격지수(2026.11 수록, 2026-12-24 갱신)",
+      "url": "https://kosis.kr/serviceInfo/newContrainDataDetail.do?boardIdx=2009045&boardOrgId=408",
+      "publishedDate": "2026-12-24",
+      "checkedAtKst": "2026-12-31 05:49 KST",
+      "usedFor": "한국부동산원 아파트·공동주택 매매 실거래가격지수 최신 수록 시점(2026.11, 2026-12-24 자료 갱신) 확인"
+     }
+    ],
+    "checkedAtKst": "2026-12-31 05:49 KST"
+   }
+  },
+  {
+   "id": "dpick-issue-20261222-09",
+   "url": "https://dpick.net/articles/dpick-issue-20261222-09",
+   "kind": "issue",
+   "category": "문화·트렌드",
+   "title": "12m 트리에 회전목마까지…모레 개막 '한강 크리스마스 마켓'과 체험형 연말 문화",
+   "publishedAt": "2026-12-22T08:00:00Z",
+   "triagePriority": "P1",
+   "triageReasonCode": "ISSUE_OFFICIAL_CITED",
+   "apply": "id로 라이브 기사를 찾아 sourcesPatch.sources[] 를 sources 필드에 병합하고 checkedAtKst 를 sourcesPatch.checkedAtKst 로 설정(본문·이미지·제목 등 다른 필드는 변경하지 않는다)",
+   "changedFields": [
+    "sources",
+    "checkedAtKst"
+   ],
+   "before": {
+    "sources": 0,
+    "checkedAtKst": null,
+    "bodyCharsNoSpace": 882,
+    "bodyCharsWithSpace": 1172,
+    "triageLengthNoSpace": 882,
+    "thin": true
+   },
+   "after": {
+    "sources": 3,
+    "checkedAtKst": "2026-12-31 05:49 KST",
+    "bodyCharsNoSpace": 882,
+    "bodyCharsWithSpace": 1172
+   },
+   "sourcesPatch": {
+    "id": "dpick-issue-20261222-09",
+    "sources": [
+     {
+      "organization": "서울특별시",
+      "title": "더 풍성해진 '한강 크리스마스 마켓' 이브날 개막… 12m 대형 트리·회전목마 선보여",
+      "url": "https://www.seoul.go.kr/news/news_report.do?bbsNo=158&nttNo=472610",
+      "publishedDate": "2026-12-21",
+      "checkedAtKst": "2026-12-31 05:49 KST",
+      "usedFor": "12월 24~27일 뚝섬한강공원 일대 '2026 로맨틱 한강 크리스마스 마켓' 개최, 오두막 8동·12m 대형 트리·회전목마, 마켓 부스 50개·푸드트럭 20대 운영 확인"
+     },
+     {
+      "organization": "서울시 미래한강본부 한강공원",
+      "title": "2026 로맨틱한강 크리스마스 마켓 - 2026 겨울 한강페스티벌",
+      "url": "https://hangang.seoul.go.kr/www/eventMng/detail.do?evntSn=495&mid=538",
+      "publishedDate": "2026-11-30",
+      "checkedAtKst": "2026-12-31 05:49 KST",
+      "usedFor": "행사 기간 2026-12-24~27, 운영 시간 13:00~21:00, 장소 한강플플(자벌레)·청담대교 하부, 7호선 자양역 연결 확인"
+     },
+     {
+      "organization": "서울시 미래한강본부 한강공원",
+      "title": "한강플플 크리스마스 캔디케인 - 2026 겨울 한강페스티벌",
+      "url": "https://hangang.seoul.go.kr/www/eventMng/detail.do?evntSn=494&mid=538",
+      "publishedDate": "2026-11-27",
+      "checkedAtKst": "2026-12-31 05:49 KST",
+      "usedFor": "같은 기간 한강플플에서 함께 열리는 '한강플플 크리스마스 캔디케인'(2026-12-18~27) 행사 확인"
+     }
+    ],
+    "checkedAtKst": "2026-12-31 05:49 KST"
+   }
+  },
+  {
+   "id": "dpick-issue-20261222-06",
+   "url": "https://dpick.net/articles/dpick-issue-20261222-06",
+   "kind": "issue",
+   "category": "생활경제·세테크",
+   "title": "\"대중교통 40% 공제 올해가 마지막\"…내년 세제개편 전 연내 결제 체크리스트",
+   "publishedAt": "2026-12-22T05:00:00Z",
+   "triagePriority": "P1",
+   "triageReasonCode": "ISSUE_OFFICIAL_CITED",
+   "apply": "id로 라이브 기사를 찾아 sourcesPatch.sources[] 를 sources 필드에 병합하고 checkedAtKst 를 sourcesPatch.checkedAtKst 로 설정(본문·이미지·제목 등 다른 필드는 변경하지 않는다)",
+   "changedFields": [
+    "sources",
+    "checkedAtKst"
+   ],
+   "before": {
+    "sources": 0,
+    "checkedAtKst": null,
+    "bodyCharsNoSpace": 951,
+    "bodyCharsWithSpace": 1220,
+    "triageLengthNoSpace": 951,
+    "thin": true
+   },
+   "after": {
+    "sources": 4,
+    "checkedAtKst": "2026-12-31 05:49 KST",
+    "bodyCharsNoSpace": 951,
+    "bodyCharsWithSpace": 1220
+   },
+   "sourcesPatch": {
+    "id": "dpick-issue-20261222-06",
+    "sources": [
+     {
+      "organization": "대한민국 정책브리핑(재정경제부)",
+      "title": "2026년 세제개편안 발표",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156773219",
+      "publishedDate": "2026-08-03",
+      "checkedAtKst": "2026-12-31 05:49 KST",
+      "usedFor": "2026년 세제개편안 보도자료 — 첨부 상세본에 2027년 사용분부터 대중교통 40% 우대공제 폐지·추가공제 한도 축소·문화체육 공제 총급여 요건 폐지 내용 수록"
+     },
+     {
+      "organization": "국세청",
+      "title": "연말정산 종합 안내 — 신용카드 등 사용금액 소득공제",
+      "url": "https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=7794&mi=2304",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 05:49 KST",
+      "usedFor": "현행 대중교통이용분 40% 공제율, 신용카드 15%·현금영수증·체크카드 30%, 추가공제 연 300만 원(총급여 7천만 원 초과 200만 원) 한도, 수영장·체력단련장 시설이용료 30%(2025.7.1. 이후)·PT 등 구분 불가 시 50% 인정 확인"
+     },
+     {
+      "organization": "국세청",
+      "title": "연말정산 종합 안내(2026년 귀속)",
+      "url": "https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=238938&mi=2304",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 05:49 KST",
+      "usedFor": "2026년 귀속 연말정산 개정세법 요약·신고안내(2026년 연말정산 신고안내 2026.12.23. 게시) 확인"
+     },
+     {
+      "organization": "국가법령정보센터",
+      "title": "조세특례제한법 제126조의2(신용카드 등 사용금액에 대한 소득공제)",
+      "url": "https://www.law.go.kr/lsLinkCommonInfo.do?lsJoLnkSeq=1030490025",
+      "publishedDate": "2026-09-18",
+      "checkedAtKst": "2026-12-31 05:49 KST",
+      "usedFor": "현행 조문의 대중교통이용분 40%(제2항제2호)와 추가공제 한도(제11항) 확인 — 기사 인용 2026년 사용분 기준"
+     }
+    ],
+    "checkedAtKst": "2026-12-31 05:49 KST"
+   }
+  },
+  {
+   "id": "dpick-issue-20261220-05",
+   "url": "https://dpick.net/articles/dpick-issue-20261220-05",
+   "kind": "issue",
+   "category": "경제·생활물가",
+   "title": "챗GPT 구독료·마라탕도 물가지수에…31일 발표 앞둔 '연말 장바구니' 변수",
+   "publishedAt": "2026-12-20T13:00:00Z",
+   "triagePriority": "P1",
+   "triageReasonCode": "ISSUE_OFFICIAL_CITED",
+   "apply": "id로 라이브 기사를 찾아 sourcesPatch.sources[] 를 sources 필드에 병합하고 checkedAtKst 를 sourcesPatch.checkedAtKst 로 설정(본문·이미지·제목 등 다른 필드는 변경하지 않는다)",
+   "changedFields": [
+    "sources",
+    "checkedAtKst"
+   ],
+   "before": {
+    "sources": 0,
+    "checkedAtKst": null,
+    "bodyCharsNoSpace": 1161,
+    "bodyCharsWithSpace": 1475,
+    "triageLengthNoSpace": 1161,
+    "thin": false
+   },
+   "after": {
+    "sources": 4,
+    "checkedAtKst": "2026-12-31 05:49 KST",
+    "bodyCharsNoSpace": 1161,
+    "bodyCharsWithSpace": 1475
+   },
+   "sourcesPatch": {
+    "id": "dpick-issue-20261220-05",
+    "sources": [
+     {
+      "organization": "국가데이터처",
+      "title": "2025년 기준 소비자물가지수 개편결과",
+      "url": "https://mods.go.kr/board.es?act=view&bid=213&list_no=448388&mid=a10301040200",
+      "publishedDate": "2026-12-18",
+      "checkedAtKst": "2026-12-31 05:49 KST",
+      "usedFor": "기준연도 2020년→2025년 개편, 대표품목 458개→455개·조사규격 1,049개→1,072개, 소프트웨어 구독료·클라우드 저장공간·마라탕·밀키트 등 10개 추가·13개 제외, 전월세 가중치 확대(월세 44.9→49.3, 전세 54.2→55.9), 12월 31일 공표 예정 확인(첨부 보도자료)"
+     },
+     {
+      "organization": "대한민국 정책브리핑(국가데이터처)",
+      "title": "2025년 기준 소비자물가지수 개편결과",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794439",
+      "publishedDate": "2026-12-18",
+      "checkedAtKst": "2026-12-31 05:49 KST",
+      "usedFor": "2025년 기준 개편 신지수 2026년 1~11월 누계 2.7% 상승, 「2026년 12월 및 연간 소비자물가동향」 12월 31일 공표 예정 확인"
+     },
+     {
+      "organization": "국가데이터처",
+      "title": "2026년 11월 소비자물가동향",
+      "url": "https://mods.go.kr/board.es?act=view&bid=213&list_no=448189&mid=a10301040200",
+      "publishedDate": "2026-12-02",
+      "checkedAtKst": "2026-12-31 05:49 KST",
+      "usedFor": "11월 소비자물가 전년동월비 2.7% 상승, 신선채소 13.5% 하락 등 11월 물가 지표 확인"
+     },
+     {
+      "organization": "국가데이터처",
+      "title": "공표일정 | 보도자료 | 동향 : 소비자물가지수",
+      "url": "https://www.mods.go.kr/cpiOaSchdlView.es?mid=b70203020000",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 05:49 KST",
+      "usedFor": "소비자물가지수 월간 공표일정(12월 및 연간 소비자물가 동향 12월 31일 공표) 확인"
+     }
+    ],
+    "checkedAtKst": "2026-12-31 05:49 KST"
+   }
+  },
+  {
+   "id": "dpick-issue-20261221-04",
+   "url": "https://dpick.net/articles/dpick-issue-20261221-04",
+   "kind": "issue",
+   "category": "경제·재테크",
+   "title": "12월 30일 폐장·31일 마감! 연말정산 최대 148만 5,000원 챙기는 ISA·연금 막차 공식",
+   "publishedAt": "2026-12-21T03:00:00Z",
+   "triagePriority": "P1",
+   "triageReasonCode": "ISSUE_OFFICIAL_CITED",
+   "apply": "id로 라이브 기사를 찾아 sourcesPatch.sources[] 를 sources 필드에 병합하고 checkedAtKst 를 sourcesPatch.checkedAtKst 로 설정(본문·이미지·제목 등 다른 필드는 변경하지 않는다)",
+   "changedFields": [
+    "sources",
+    "checkedAtKst"
+   ],
+   "before": {
+    "sources": 0,
+    "checkedAtKst": null,
+    "bodyCharsNoSpace": 745,
+    "bodyCharsWithSpace": 983,
+    "triageLengthNoSpace": 745,
+    "thin": true
+   },
+   "after": {
+    "sources": 4,
+    "checkedAtKst": "2026-12-31 05:49 KST",
+    "bodyCharsNoSpace": 745,
+    "bodyCharsWithSpace": 983
+   },
+   "sourcesPatch": {
+    "id": "dpick-issue-20261221-04",
+    "sources": [
+     {
+      "organization": "국세청",
+      "title": "연말정산 종합 안내 — 연금계좌 세액공제",
+      "url": "https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=7875&mi=2304",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 05:49 KST",
+      "usedFor": "연금저축·퇴직연금(IRP) 합산 연 900만 원 세액공제 대상 납입한도, 공제율 15%(총급여 5,500만 원 이하)·12%, ISA 만기 잔액 연금계좌 전환 시 10%·300만 원 한도 추가 공제 확인"
+     },
+     {
+      "organization": "금융감독원 통합연금포털",
+      "title": "세액공제 | 연금저축 세제 | 연금세제 안내",
+      "url": "https://www.fss.or.kr/fss/main/contents.do?menuNo=201007",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 05:49 KST",
+      "usedFor": "연금저축 세액공제 제도 안내 — 지방소득세 포함 16.5%·13.2% 공제율 및 납입한도 확인"
+     },
+     {
+      "organization": "국가법령정보센터",
+      "title": "소득세법 제59조의3(연금계좌세액공제)",
+      "url": "https://www.law.go.kr/LSW/lsLinkProc.do?joNo=005903&lsNm=%EC%86%8C%EB%93%9D%EC%84%B8%EB%B2%95&mode=11",
+      "publishedDate": "2026-01-01",
+      "checkedAtKst": "2026-12-31 05:49 KST",
+      "usedFor": "연금저축계좌 연 600만 원·연금저축과 퇴직연금계좌 합산 연 900만 원 한도 및 12%·15% 세액공제율 조문 확인"
+     },
+     {
+      "organization": "국가법령정보센터",
+      "title": "조세특례제한법 제91조의18(개인종합자산관리계좌에 대한 과세특례)",
+      "url": "https://www.law.go.kr/LSW/lsLinkProc.do?joNo=009118&lsNm=%EC%A1%B0%EC%84%B8%ED%8A%B9%EB%A1%80%EC%A0%9C%ED%95%9C%EB%B2%95&mode=11",
+      "publishedDate": "2026-09-18",
+      "checkedAtKst": "2026-12-31 05:49 KST",
+      "usedFor": "ISA 계약기간 3년 이상·총납입한도 1억 원·비과세 한도 200만 원(서민형 400만 원)·3년 전 중도해지 추징 등 ISA 제도 요건 확인"
+     }
+    ],
+    "checkedAtKst": "2026-12-31 05:49 KST"
+   }
+  }
+ ],
+ "urlVerification": [
+  {
+   "url": "https://www.seoul.go.kr/news/news_report.do?bbsNo=158&nttNo=472645",
+   "http": "200",
+   "effectiveUrl": "https://www.seoul.go.kr/news/news_report.do?bbsNo=158&nttNo=472645",
+   "bytes": 100586,
+   "sha256": "159a8a3a0492438ab192ca9ed9633f01c4e5987d1c29b6a8d7daf6f07f309736",
+   "htmlTitle": "지금 서울 | 서울특별시",
+   "jsTitle": "(자료제공) 예년보다 포근한 겨울…서울시, 한강 눈썰매장 개장 12월 31일로 연기",
+   "keywordChecked": [
+    "한강 눈썰매장",
+    "12월 31일",
+    "연기"
+   ],
+   "keywordFound": {
+    "한강 눈썰매장": true,
+    "12월 31일": true,
+    "연기": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-issue-20261223-06"
+   ],
+   "checkedAtKst": "2026-12-31 05:49 KST",
+   "error": ""
+  },
+  {
+   "url": "https://www.weather.go.kr/w/special-report/list.do?date=2026-12-22&kind=&prevStn=108&reportId=cmt%3A202612221620%3A108&stnId=108",
+   "http": "200",
+   "effectiveUrl": "https://www.weather.go.kr/w/special-report/list.do?date=2026-12-22&kind=&prevStn=108&reportId=cmt%3A202612221620%3A108&stnId=108",
+   "bytes": 86925,
+   "sha256": "a699974de1f7832b69b7387e1ee930ce131f42e4603db9a6b4c1a421d2a8886d",
+   "htmlTitle": "특보 통보문 - 기상청 날씨누리",
+   "jsTitle": "",
+   "keywordChecked": [
+    "제12-108호",
+    "단기 전망",
+    "찬 공기"
+   ],
+   "keywordFound": {
+    "제12-108호": true,
+    "단기 전망": true,
+    "찬 공기": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-issue-20261223-06"
+   ],
+   "checkedAtKst": "2026-12-31 05:49 KST",
+   "error": ""
+  },
+  {
+   "url": "https://hangang.seoul.go.kr/www/eventMng/detail.do?evntSn=501&mid=538",
+   "http": "200",
+   "effectiveUrl": "https://hangang.seoul.go.kr/www/eventMng/detail.do?evntSn=501&mid=538",
+   "bytes": 1893671,
+   "sha256": "d26887d62ad96fc4b79a1967af7082015b4f4f7b7713993f907b33b55cfe5d60",
+   "htmlTitle": "2026-2027 뚝섬·여의도 한강공원 눈썰매장 개장 < 행사·공연 정보 < 축제·관광 < 미래한강본부, 한강공원",
+   "jsTitle": "",
+   "keywordChecked": [
+    "눈썰매장",
+    "80m",
+    "2027-02-14"
+   ],
+   "keywordFound": {
+    "눈썰매장": true,
+    "80m": true,
+    "2027-02-14": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-issue-20261223-06"
+   ],
+   "checkedAtKst": "2026-12-31 05:49 KST",
+   "error": ""
+  },
+  {
+   "url": "https://www.airkorea.or.kr/web/dustForecast?pMENU_NO=113",
+   "http": "200",
+   "effectiveUrl": "https://www.airkorea.or.kr/web/dustForecast?pMENU_NO=113",
+   "bytes": 130814,
+   "sha256": "a963a18f3d37c4ae62c8e4dbfd769aed514ab2e7aafcd1baf7eb2d9fcf9d36de",
+   "htmlTitle": "에어코리아 : 오늘/내일/모레 대기정보",
+   "jsTitle": "",
+   "keywordChecked": [
+    "미세먼지",
+    "대기질",
+    "예보"
+   ],
+   "keywordFound": {
+    "미세먼지": true,
+    "대기질": true,
+    "예보": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-issue-20261223-06"
+   ],
+   "checkedAtKst": "2026-12-31 05:49 KST",
+   "error": ""
+  },
+  {
+   "url": "https://www.seoul.go.kr/news/news_report.do?nttNo=472699",
+   "http": "200",
+   "effectiveUrl": "https://www.seoul.go.kr/news/news_report.do?nttNo=472699",
+   "bytes": 100600,
+   "sha256": "9906cda84e8439d21b1f68a48e96018537f68bd5a756c8d4fc27ee88e4c437e3",
+   "htmlTitle": "지금 서울 | 서울특별시",
+   "jsTitle": "(석간) 11월 서울 아파트 매매 및 전·월세 실거래 동반 감소...주거이동 위축 우려",
+   "keywordChecked": [
+    "11월 서울 아파트",
+    "실거래"
+   ],
+   "keywordFound": {
+    "11월 서울 아파트": true,
+    "실거래": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-issue-20261223-04"
+   ],
+   "checkedAtKst": "2026-12-31 05:49 KST",
+   "error": ""
+  },
+  {
+   "url": "https://land.seoul.go.kr/",
+   "http": "200",
+   "effectiveUrl": "https://land.seoul.go.kr:443/land/",
+   "bytes": 113508,
+   "sha256": "ca286aed2aff06479680b324fc44da822e9741f2d3fad5521103aa810b04e4cd",
+   "htmlTitle": "서울시 부동산 정보광장 메인",
+   "jsTitle": "",
+   "keywordChecked": [
+    "부동산",
+    "실거래",
+    "아파트"
+   ],
+   "keywordFound": {
+    "부동산": true,
+    "실거래": true,
+    "아파트": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-issue-20261223-04"
+   ],
+   "checkedAtKst": "2026-12-31 05:49 KST",
+   "error": ""
+  },
+  {
+   "url": "https://kosis.kr/statHtml/statHtml.do?orgId=408&tblId=DT_KAB_11672_S1",
+   "http": "200",
+   "effectiveUrl": "https://kosis.kr/statHtml/statHtml.do?sso=ok&returnurl=https%3A%2F%2Fkosis.kr%3A443%2FstatHtml%2FstatHtml.do%3FtblId%3DDT_KAB_11672_S1%26orgId%3D408%26",
+   "bytes": 21773,
+   "sha256": "81b359d51b403594101f8e4a03880fc320554d6727b3ec5495661bc3f3ef9ecb",
+   "htmlTitle": "KOSIS",
+   "jsTitle": "",
+   "keywordChecked": [
+    "아파트",
+    "실거래가격지수"
+   ],
+   "keywordFound": {
+    "아파트": true,
+    "실거래가격지수": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-issue-20261223-04"
+   ],
+   "checkedAtKst": "2026-12-31 05:49 KST",
+   "error": ""
+  },
+  {
+   "url": "https://kosis.kr/serviceInfo/newContrainDataDetail.do?boardIdx=2009045&boardOrgId=408",
+   "http": "200",
+   "effectiveUrl": "https://kosis.kr/serviceInfo/newContrainDataDetail.do?boardIdx=2009045&boardOrgId=408",
+   "bytes": 93978,
+   "sha256": "fa2fdddbe8836c06bff6b0dd6c0122a4a052facf3cc65aefc7519f88a6235603",
+   "htmlTitle": "KOSIS 국가통계포털",
+   "jsTitle": "",
+   "keywordChecked": [
+    "아파트 매매 실거래가격지수",
+    "한국부동산원",
+    "2026.11"
+   ],
+   "keywordFound": {
+    "아파트 매매 실거래가격지수": true,
+    "한국부동산원": true,
+    "2026.11": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-issue-20261223-04"
+   ],
+   "checkedAtKst": "2026-12-31 05:49 KST",
+   "error": ""
+  },
+  {
+   "url": "https://www.seoul.go.kr/news/news_report.do?bbsNo=158&nttNo=472610",
+   "http": "200",
+   "effectiveUrl": "https://www.seoul.go.kr/news/news_report.do?bbsNo=158&nttNo=472610",
+   "bytes": 104216,
+   "sha256": "32f4b4b77a4ab284f29ec1a6e0798f47d62529be7bc47056089b6083fb64d8e9",
+   "htmlTitle": "지금 서울 | 서울특별시",
+   "jsTitle": "더 풍성해진 '한강 크리스마스 마켓' 이브날 개막… 12m 대형 트리·회전목마 선보여",
+   "keywordChecked": [
+    "크리스마스",
+    "한강",
+    "마켓"
+   ],
+   "keywordFound": {
+    "크리스마스": true,
+    "한강": true,
+    "마켓": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-issue-20261222-09"
+   ],
+   "checkedAtKst": "2026-12-31 05:49 KST",
+   "error": ""
+  },
+  {
+   "url": "https://hangang.seoul.go.kr/www/eventMng/detail.do?evntSn=495&mid=538",
+   "http": "200",
+   "effectiveUrl": "https://hangang.seoul.go.kr/www/eventMng/detail.do?evntSn=495&mid=538",
+   "bytes": 1888404,
+   "sha256": "e9e716c73017998ed35b510c1d3495a007f381d799164e58fbf66b9654338028",
+   "htmlTitle": "2026 로맨틱한강 크리스마스 마켓 - 2026 겨울 한강페스티벌 < 행사·공연 정보 < 축제·관광 < 미래한강본부, 한강공원",
+   "jsTitle": "",
+   "keywordChecked": [
+    "크리스마스",
+    "뚝섬",
+    "12. 24"
+   ],
+   "keywordFound": {
+    "크리스마스": true,
+    "뚝섬": true,
+    "12. 24": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-issue-20261222-09"
+   ],
+   "checkedAtKst": "2026-12-31 05:49 KST",
+   "error": ""
+  },
+  {
+   "url": "https://hangang.seoul.go.kr/www/eventMng/detail.do?evntSn=494&mid=538",
+   "http": "200",
+   "effectiveUrl": "https://hangang.seoul.go.kr/www/eventMng/detail.do?evntSn=494&mid=538",
+   "bytes": 1897323,
+   "sha256": "2fe1bde2a3295a7166b7def920bc9f85483909f5c1b8843ebcbd473e2fb007af",
+   "htmlTitle": "한강플플 크리스마스 캔디케인 - 2026 겨울 한강페스티벌 < 행사·공연 정보 < 축제·관광 < 미래한강본부, 한강공원",
+   "jsTitle": "",
+   "keywordChecked": [
+    "캔디케인",
+    "한강플플",
+    "크리스마스"
+   ],
+   "keywordFound": {
+    "캔디케인": true,
+    "한강플플": true,
+    "크리스마스": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-issue-20261222-09"
+   ],
+   "checkedAtKst": "2026-12-31 05:49 KST",
+   "error": ""
+  },
+  {
+   "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156773219",
+   "http": "200",
+   "effectiveUrl": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156773219",
+   "bytes": 153646,
+   "sha256": "817b1fb86496f95b99a7c1f822c0a4496532a15cbb6a3c2ecbed1a5be158139b",
+   "htmlTitle": "2026년 세제개편안 발표 - 보도자료 | 브리핑룸 | 대한민국 정책브리핑",
+   "jsTitle": "",
+   "keywordChecked": [
+    "2026년 세제개편안",
+    "재정경제부",
+    "세제"
+   ],
+   "keywordFound": {
+    "2026년 세제개편안": true,
+    "재정경제부": true,
+    "세제": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-issue-20261222-06"
+   ],
+   "checkedAtKst": "2026-12-31 05:49 KST",
+   "error": ""
+  },
+  {
+   "url": "https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=7794&mi=2304",
+   "http": "200",
+   "effectiveUrl": "https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=7794&mi=2304",
+   "bytes": 200305,
+   "sha256": "cb7e56b1188120b8bd30075b20638c01e2df3eb06760710e14cd4b9f9a5914e3",
+   "htmlTitle": "연말정산 종합 안내",
+   "jsTitle": "",
+   "keywordChecked": [
+    "신용카드",
+    "대중교통",
+    "소득공제"
+   ],
+   "keywordFound": {
+    "신용카드": true,
+    "대중교통": true,
+    "소득공제": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-issue-20261222-06"
+   ],
+   "checkedAtKst": "2026-12-31 05:49 KST",
+   "error": ""
+  },
+  {
+   "url": "https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=238938&mi=2304",
+   "http": "200",
+   "effectiveUrl": "https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=238938&mi=2304",
+   "bytes": 200794,
+   "sha256": "c5fafc10cda35f563efb706f227931bbed17c61fd791d5de0069980cce1a5206",
+   "htmlTitle": "연말정산 종합 안내",
+   "jsTitle": "",
+   "keywordChecked": [
+    "2026년 귀속",
+    "개정세법",
+    "신고안내"
+   ],
+   "keywordFound": {
+    "2026년 귀속": true,
+    "개정세법": true,
+    "신고안내": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-issue-20261222-06"
+   ],
+   "checkedAtKst": "2026-12-31 05:49 KST",
+   "error": ""
+  },
+  {
+   "url": "https://www.law.go.kr/lsLinkCommonInfo.do?lsJoLnkSeq=1030490025",
+   "http": "200",
+   "effectiveUrl": "https://www.law.go.kr/lsLinkCommonInfo.do?lsJoLnkSeq=1030490025",
+   "bytes": 25622,
+   "sha256": "59357306edc69f9bc0779caefcb96110970e22021f37ac1b0418849c49cf68d2",
+   "htmlTitle": "국가법령정보센터 | 조문정보",
+   "jsTitle": "",
+   "keywordChecked": [
+    "제126조의2",
+    "신용카드",
+    "대중교통"
+   ],
+   "keywordFound": {
+    "제126조의2": true,
+    "신용카드": true,
+    "대중교통": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-issue-20261222-06"
+   ],
+   "checkedAtKst": "2026-12-31 05:49 KST",
+   "error": ""
+  },
+  {
+   "url": "https://mods.go.kr/board.es?act=view&bid=213&list_no=448388&mid=a10301040200",
+   "http": "200",
+   "effectiveUrl": "https://mods.go.kr/board.es?act=view&bid=213&list_no=448388&mid=a10301040200",
+   "bytes": 104791,
+   "sha256": "ce5b8fb4b2343d4e988222c47af0b011c569b3f904fa0fc495dbd2309b982d02",
+   "htmlTitle": "2025년 기준 소비자물가지수 개편결과 | 소비자물가조사 | 물가 · 가계 | 보도자료 | 새소식 : 국가데이터처",
+   "jsTitle": "",
+   "keywordChecked": [
+    "2025년 기준 소비자물가지수 개편결과",
+    "소비자물가",
+    "개편"
+   ],
+   "keywordFound": {
+    "2025년 기준 소비자물가지수 개편결과": true,
+    "소비자물가": true,
+    "개편": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-issue-20261220-05"
+   ],
+   "checkedAtKst": "2026-12-31 05:49 KST",
+   "error": ""
+  },
+  {
+   "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794439",
+   "http": "200",
+   "effectiveUrl": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794439",
+   "bytes": 154237,
+   "sha256": "fd4a9f22f978f31784da942faa91feb55d8bb687fcedb69d576c9732010c0daa",
+   "htmlTitle": "2025년 기준 소비자물가지수 개편결과 - 보도자료 | 브리핑룸 | 대한민국 정책브리핑",
+   "jsTitle": "",
+   "keywordChecked": [
+    "소비자물가",
+    "개편",
+    "2025년 기준"
+   ],
+   "keywordFound": {
+    "소비자물가": true,
+    "개편": true,
+    "2025년 기준": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-issue-20261220-05"
+   ],
+   "checkedAtKst": "2026-12-31 05:49 KST",
+   "error": ""
+  },
+  {
+   "url": "https://mods.go.kr/board.es?act=view&bid=213&list_no=448189&mid=a10301040200",
+   "http": "200",
+   "effectiveUrl": "https://mods.go.kr/board.es?act=view&bid=213&list_no=448189&mid=a10301040200",
+   "bytes": 104193,
+   "sha256": "a1acbc6ad3d1180c6863e04b74a21a2f9d27a8422f7a2cd6f6684e8cead1f107",
+   "htmlTitle": "2026년 11월 소비자물가동향 | 소비자물가조사 | 물가 · 가계 | 보도자료 | 새소식 : 국가데이터처",
+   "jsTitle": "",
+   "keywordChecked": [
+    "2026년 11월 소비자물가동향",
+    "소비자물가",
+    "11월"
+   ],
+   "keywordFound": {
+    "2026년 11월 소비자물가동향": true,
+    "소비자물가": true,
+    "11월": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-issue-20261220-05"
+   ],
+   "checkedAtKst": "2026-12-31 05:49 KST",
+   "error": ""
+  },
+  {
+   "url": "https://www.mods.go.kr/cpiOaSchdlView.es?mid=b70203020000",
+   "http": "200",
+   "effectiveUrl": "https://www.mods.go.kr/cpiOaSchdlView.es?mid=b70203020000",
+   "bytes": 35608,
+   "sha256": "e5c4fa2c1471fa795527fab0df821c6b289f91ee956064ab11d0208a6a54931f",
+   "htmlTitle": "공표일정 | 보도자료 | 동향 : 소비자물가지수",
+   "jsTitle": "",
+   "keywordChecked": [
+    "소비자물가",
+    "공표",
+    "일정"
+   ],
+   "keywordFound": {
+    "소비자물가": true,
+    "공표": true,
+    "일정": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-issue-20261220-05"
+   ],
+   "checkedAtKst": "2026-12-31 05:49 KST",
+   "error": ""
+  },
+  {
+   "url": "https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=7875&mi=2304",
+   "http": "200",
+   "effectiveUrl": "https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=7875&mi=2304",
+   "bytes": 202109,
+   "sha256": "971d4539801cefc03c3ad4081da3f1e690a8e3db8c3ce7e5cbb743986c6add69",
+   "htmlTitle": "연말정산 종합 안내",
+   "jsTitle": "",
+   "keywordChecked": [
+    "연금계좌",
+    "세액공제",
+    "900만"
+   ],
+   "keywordFound": {
+    "연금계좌": true,
+    "세액공제": true,
+    "900만": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-issue-20261221-04"
+   ],
+   "checkedAtKst": "2026-12-31 05:49 KST",
+   "error": ""
+  },
+  {
+   "url": "https://www.fss.or.kr/fss/main/contents.do?menuNo=201007",
+   "http": "200",
+   "effectiveUrl": "https://www.fss.or.kr/fss/main/contents.do?menuNo=201007",
+   "bytes": 655383,
+   "sha256": "17fc9496354dd0880bcfc22b857df223998d2d0b9b049127e6999436bfc82bf3",
+   "htmlTitle": "세액공제 | 연금저축 세제 | 연금세제 안내 | 통합연금포털 | 금융소비자보호 |",
+   "jsTitle": "",
+   "keywordChecked": [
+    "연금저축",
+    "세액공제",
+    "16.5"
+   ],
+   "keywordFound": {
+    "연금저축": true,
+    "세액공제": true,
+    "16.5": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-issue-20261221-04"
+   ],
+   "checkedAtKst": "2026-12-31 05:49 KST",
+   "error": ""
+  },
+  {
+   "url": "https://www.law.go.kr/LSW/lsLinkProc.do?joNo=005903&lsNm=%EC%86%8C%EB%93%9D%EC%84%B8%EB%B2%95&mode=11",
+   "http": "200",
+   "effectiveUrl": "https://www.law.go.kr/LSW/lsLinkProc.do?joNo=005903&lsNm=%EC%86%8C%EB%93%9D%EC%84%B8%EB%B2%95&mode=11",
+   "bytes": 7169,
+   "sha256": "9e96a75d27b40be896df20d9bc08fcead82412c2528cf4c6193c1f2047391c53",
+   "htmlTitle": "조문정보 | 국가법령정보센터",
+   "jsTitle": "",
+   "keywordChecked": [
+    "제59조의3",
+    "연금계좌세액공제",
+    "900만"
+   ],
+   "keywordFound": {
+    "제59조의3": true,
+    "연금계좌세액공제": true,
+    "900만": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-issue-20261221-04"
+   ],
+   "checkedAtKst": "2026-12-31 05:49 KST",
+   "error": ""
+  },
+  {
+   "url": "https://www.law.go.kr/LSW/lsLinkProc.do?joNo=009118&lsNm=%EC%A1%B0%EC%84%B8%ED%8A%B9%EB%A1%80%EC%A0%9C%ED%95%9C%EB%B2%95&mode=11",
+   "http": "200",
+   "effectiveUrl": "https://www.law.go.kr/LSW/lsLinkProc.do?joNo=009118&lsNm=%EC%A1%B0%EC%84%B8%ED%8A%B9%EB%A1%80%EC%A0%9C%ED%95%9C%EB%B2%95&mode=11",
+   "bytes": 13761,
+   "sha256": "7103bcaff16fbbcd9fbeffcbbcc3f82c555747e3c089c67efb0ccc9378b54c0d",
+   "htmlTitle": "조문정보 | 국가법령정보센터",
+   "jsTitle": "",
+   "keywordChecked": [
+    "제91조의18",
+    "개인종합자산관리계좌",
+    "3년"
+   ],
+   "keywordFound": {
+    "제91조의18": true,
+    "개인종합자산관리계좌": true,
+    "3년": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-issue-20261221-04"
+   ],
+   "checkedAtKst": "2026-12-31 05:49 KST",
+   "error": ""
+  }
+ ],
+ "compliance": {
+  "checkedTokens": {
+   "koreanInternalNames": 7,
+   "englishInternalNames": 3,
+   "bannedPress": 38,
+   "bannedKeywords": 10
+  },
+  "results": {
+   "koreanInternalNameHits": 0,
+   "englishInternalNameHits": 0,
+   "forbiddenPressHits": 0,
+   "bannedKeywordHits": 0,
+   "piiHits": 0
+  },
+  "sourceHosts": [
+   "hangang.seoul.go.kr",
+   "kosis.kr",
+   "land.seoul.go.kr",
+   "mods.go.kr",
+   "www.airkorea.or.kr",
+   "www.fss.or.kr",
+   "www.korea.kr",
+   "www.law.go.kr",
+   "www.mods.go.kr",
+   "www.nts.go.kr",
+   "www.seoul.go.kr",
+   "www.weather.go.kr"
+  ],
+  "note": "출처 도메인은 전부 정부·공공기관 도메인(.go.kr/.or.kr/.kr)만 사용했다(언론사·커뮤니티·상업 도메인 0건)."
+ },
+ "validation": {
+  "liveArticlesSha256": "d96da2589f161f51b6a4768f34328b8880ca9cda152cf0e2826aef64e3f36c36",
+  "sameAsTriageSnapshot": true,
+  "selectedWithoutSourcesInLive": true,
+  "manifestNote": "data/manifest.json 무변경 — 이 납품은 data/dpick-missing-sources-p1-batch1-20261231.json·.md 두 파일만 추가한다.",
+  "scanPending": false,
+  "scan": {
+   "scope": "작성 JSON·MD 전체(공개 기사 id 슬러그는 검사 전에 <ARTICLE_ID>로 가림)",
+   "koreanInternalNames": {
+    "tokens": 7,
+    "hits": 0
+   },
+   "englishInternalNames": {
+    "tokens": 3,
+    "hits": 0
+   },
+   "forbiddenPress": {
+    "tokens": 38,
+    "hits": 0
+   },
+   "bannedKeywords": {
+    "tokens": 10,
+    "hits": 0
+   },
+   "pii": {
+    "hits": 0
+   },
+   "errors": 0
+  }
+ }
+}
