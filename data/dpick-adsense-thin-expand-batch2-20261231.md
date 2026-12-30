@@ -1,7 +1,7 @@
 # 디픽넷 애드센스 승인 모드 — <1,000자 짧은 기사 고독창성 보강안 2차 (2026-12-31)
 
 - **납품 파일**: `data/dpick-adsense-thin-expand-batch2-20261231.json` (schema `dpick-patch/adsense-thin-expand-v1`, kind `adsense-thin-expand-batch2`), 이 문서
-- **기준 스냅샷**: https://dpick.net/data/articles.json HTTP 200 · `updatedAt` `2026-12-30T06:49:52Z` · 기사 **444편** (조회 2026-12-31 04:58 KST)
+- **기준 스냅샷**: https://dpick.net/data/articles.json HTTP 200 · `updatedAt` `2026-12-30T06:49:52Z` · 기사 **444편** (조회 2026-12-31 05:01 KST)
 - **검증 시각**: 2026-12-31 04:57 KST · 출처 URL **35/35 HTTP 200**
 - **상태**: 스테이징/납품 보강안 — **라이브 `articles.json`·`data/manifest.json` 무변경**. 개발 담당이 `id` 대조 후 `afterArticle`로 교체 반영한다.
 - **1차와의 관계**: 1차(`cfc22724`, `trend-01·03·04·05·09`)와 유나 팀 선보강 4편(`#122`)을 제외한 중복 0건의 다음 5편.
@@ -23,7 +23,7 @@
 - **제외(모팀 1차 `cfc22724` 5편)**: `dpick-issue-20261230-trend-01`, `dpick-issue-20261230-trend-03`, `dpick-issue-20261230-trend-04`, `dpick-issue-20261230-trend-05`, `dpick-issue-20261230-trend-09`
 - **제외(12-20 쇼핑 특가 12편)**: `dpick-shop-20261220-01-happyhwan`, `dpick-shop-20261220-02-zenu-coffee`, `dpick-shop-20261220-03-emart-tangerine`, `dpick-shop-20261220-04-gmarket-spam`, `dpick-shop-20261220-05-vivre-cleaner`, `dpick-shop-20261220-06-gap-slipper`, `dpick-shop-20261220-07-hanam-jjukkumi`, `dpick-shop-20261220-08-vitaminc`, `dpick-shop-20261220-09-comet-roll`, `dpick-shop-20261220-10-airpods5`, `dpick-shop-20261220-11-iherb-goldc`, `dpick-shop-20261220-12-seoneulhan-dialogue`
 - **제외(`trend-08` 해외 기업 출처뿐)**: `dpick-issue-20261230-trend-08`
-- **제외(연예·타임 계열)**: <1,000자 목록에 해당 기사 0건
+- **제외(엔터테인먼트·타임 계열)**: <1,000자 목록에 해당 기사 0건
 - **제외(행사 종료·종료 당일)**: `dpick-festival-20261226-batch2-jeonbuk-imsil-santa-festival`, `dpick-festival-20261226-batch3-jeju-vicheollin-winter-flower-festival`, `dpick-festival-20261226-batch2-gyeongnam-geoje-salmgyeoproad`, `dpick-festival-20261226-batch1-seoul-gangnam-eyes-media-winter-festa`, `dpick-festival-20261226-batch1-gangwon-gangneung-christmas-winter-festival`, `dpick-festival-20261226-batch2-daejeon-totojeul-food-festa` — 12/26~12/31 사이에 끝나 보강해도 검색 유입이 남지 않는 축제 기사
 - **선정 기준**: 18:47 지시의 "디픽매거진 글 적은 순" 우선순위에 따라, 위 제외 대상을 뺀 공백 제외 <1,000자 기사 중 **글자 수가 짧은 순 5편**을 골랐다. 5편 모두 1차 공공/공식 출처(`.go.kr`/`.or.kr` 중심, 아침고요수목원은 운영 주체 공식 홈페이지)의 URL이 전부 curl HTTP 200으로 확인됐다.
 - **차순위 보류**: `dpick-festival-20261226-batch3-busan-haeundae-light-festival`(451자), `dpick-mag-20261226-1500-thailand-entry-tdac-fee-2027`(473자), `dpick-mag-20261225-1100-homigot-new-year-sunrise-festival-2027`(474자), `dpick-mag-20261226-1700-new-year-2027-open-hospital-pharmacy-egen`(477자), `dpick-mag-20261224-1500-winter-cold-illness-guide`(483자), `dpick-mag-20261226-2300-2027-january-winter-festivals-4`(490자), `dpick-mag-20261226-1300-japan-tax-refund-2026`(491자), `dpick-mag-20261226-0900-2027-tax-reform-yearend`(492자), `dpick-mag-20261226-1100-2027-employment-insurance-income-basis`(499자), `dpick-mag-20261224-1400-christmas-highway-traffic-forecast`(499자), `dpick-festival-20261226-batch2-jeonnam-hampyeong-winter-light-festival`(500자), `dpick-mag-20261224-1800-chilgapsan-ice-fountain-festival-2027`(501자)
