@@ -1,0 +1,1889 @@
+{
+ "schema": "dpick-patch/missing-sources-p1-pack-v1",
+ "kind": "missing-sources-p1-batch3",
+ "batch": 3,
+ "title": "디픽넷 출처(sources) 없는 P1 기사 3차 공식 출처 보강 팩 (2026-12-31)",
+ "site": "https://dpick.net",
+ "generatedAtKst": "2026-12-31 06:29 KST",
+ "verifiedAtKst": "2026-12-31 06:27 KST",
+ "author": "디픽넷 편집팀",
+ "status": "staged-for-dev (스테이징 보강안 · 라이브 articles.json / manifest.json 무변경)",
+ "source": {
+  "liveArticlesUrl": "https://dpick.net/data/articles.json",
+  "liveArticlesHttp": 200,
+  "liveArticlesSha256": "d96da2589f161f51b6a4768f34328b8880ca9cda152cf0e2826aef64e3f36c36",
+  "updatedAt": "2026-12-30T06:49:52Z",
+  "generatedAtKst": "2026-12-21 13:55 KST",
+  "articleCount": 444,
+  "fetchedAtKst": "2026-12-31 06:29 KST",
+  "triageFile": "data/dpick-missing-sources-triage-20261231.json",
+  "triageCommit": "6ab7c9f3e00cd6df5cc2d28d79fe85967ae61f3a",
+  "triageSha256": "3073d1f0a2ddc8bab7244f9da4743456394681b91cf7498fa1b2eaf83a4a4ef4",
+  "previousPacks": [
+   "data/dpick-missing-sources-p1-batch1-20261231.json (commit 8f6310b6)",
+   "data/dpick-missing-sources-p1-batch2-20261231.json (commit 43ee0a1f)"
+  ],
+  "auditRef": "data/dpick-adsense-readiness-audit-20261231.json (articles.sources.articlesWithoutSources = 136)"
+ },
+ "policy": {
+  "scope": "라이브 기사·manifest 는 수정하지 않는다. 기사 id 별로 sources 바닥 패치(sourcesPatch)만 납품한다.",
+  "sources": "본문 수치·사실에 대응하는 1차 공공·공식 출처만 사용. 전 URL curl HTTP 200·페이지 키워드 실측 확인, checkedAtKst 및 기준일 명시. 모든 출처는 공공기관(.go.kr/.or.kr) 공식 페이지·법령 조문만 사용(언론사·커뮤니티·제휴 링크 0건).",
+  "perArticle": "기사당 최소 2건 이상 (이번 배치는 5~8건, 합계 67건).",
+  "noOverlap": "1차 팩(6건) · 2차 팩(8건) 및 애드센스 짧은 기사 보강 1~9차 · 진행 중 8·9·10차 배치 기사 id 와 중복 0건.",
+  "compliance": "금지 언론사 0건 · 내부 명칭 0건 · 엔터테인먼트/타임 계열 0건 · 가격 과장 표현 0건 · PII 0건."
+ },
+ "selection": {
+  "criteria": "data/dpick-missing-sources-triage-20261231.json 의 P1(즉시 보강 가능) 36건 중 아직 어떤 배치도 다루지 않은 「외국인 생활 가이드」 tip 10편(ko/en/th 4개 주제 — ① 2026 실수령액·4대보험·퇴직금 가이드 ko/en/th, ② 외국인 온라인 쇼핑 체크리스트 ko/en/th, ③ 퇴직금·2026 최저임금 가이드 en/th, ④ 주택 취득세 가이드 en/th)을 전부 선정. 10편 모두 라이브 sources[] 비어 있음 확인.",
+  "poolP1": 36,
+  "poolP1ByKind": {
+   "issue": 12,
+   "shop": 6,
+   "tip": 17,
+   "original": 1
+  },
+  "selected": [
+   "korea-net-salary-severance-calculator-2026",
+   "korea-net-salary-severance-calculator-2026-en",
+   "korea-net-salary-severance-calculator-2026-th",
+   "korea-online-shopping-foreigner-checklist",
+   "korea-online-shopping-foreigner-checklist-en",
+   "korea-online-shopping-foreigner-checklist-th",
+   "korea-severance-pay-minimum-wage-calculator-en",
+   "korea-severance-pay-minimum-wage-calculator-th",
+   "korea-housing-acquisition-tax-calculator-en",
+   "korea-housing-acquisition-tax-calculator-th"
+  ],
+  "selectedCount": 10,
+  "selectedByKind": {
+   "tip": 10
+  },
+  "selectedByLang": {
+   "ko": 2,
+   "en": 4,
+   "th": 4
+  },
+  "excludedPreviousPacks": {
+   "batch1": [
+    "dpick-issue-20261223-06",
+    "dpick-issue-20261223-04",
+    "dpick-issue-20261222-09",
+    "dpick-issue-20261222-06",
+    "dpick-issue-20261220-05",
+    "dpick-issue-20261221-04"
+   ],
+   "batch2": [
+    "dpick-coupang-20261220-05-bullsone-coolant-3l",
+    "dpick-ali-batch2-20261220-03-ugreen-100w-gan-6in1-desktop-charger",
+    "dpick-coupang-winter-20261221-04-philips-hd9318-cordless-kettle",
+    "dpick-coupang-winter-20261221-07-shinil-sehw800s-quartz-heater",
+    "dpick-finance-tips-20261220-01-yearend-card-rent-medical",
+    "dpick-finance-tips-20261220-02-isa-2026-2027",
+    "dpick-finance-tips-20261220-04-severance-irp",
+    "dpick-finance-tips-20261220-05-acqtax-first-home-newlywed"
+   ]
+  },
+  "excludedExpandedBatches": {
+   "1차": [
+    "dpick-issue-20261230-trend-01",
+    "dpick-issue-20261230-trend-03",
+    "dpick-issue-20261230-trend-04",
+    "dpick-issue-20261230-trend-05",
+    "dpick-issue-20261230-trend-09"
+   ],
+   "2차": [
+    "dpick-mag-20261226-1900-2027-national-scholarship-jan7-5bracket",
+    "dpick-festival-20261226-batch3-gyeongbuk-buncheon-santa-village",
+    "dpick-festival-20261226-batch1-gyeonggi-morningcalm-five-color-light-garden",
+    "dpick-mag-20261226-2100-2027-yearend-academy-fee-night-allowance",
+    "dpick-mag-20261225-0900-jeonse-loan-guarantee-ratio-2027"
+   ],
+   "3차": [
+    "dpick-issue-20261221-07",
+    "dpick-issue-20261221-02",
+    "dpick-issue-20261221-03",
+    "dpick-issue-20261221-01",
+    "dpick-ali-20261220-05-timemore-basic3-coffee-scale"
+   ],
+   "4차": [
+    "dpick-issue-20261221-05",
+    "dpick-issue-20261230-trend-06",
+    "dpick-issue-20261230-trend-07",
+    "dpick-issue-20261222-01",
+    "dpick-issue-20261226-07"
+   ],
+   "5차": [
+    "dpick-issue-20261223-01",
+    "dpick-issue-20261226-02",
+    "dpick-issue-20261229-04",
+    "dpick-issue-20261222-02",
+    "dpick-issue-20261220-01"
+   ],
+   "6차": [
+    "dpick-issue-20261222-03",
+    "dpick-issue-20261222-08",
+    "dpick-issue-20261222-05",
+    "dpick-travel-20261220-04-taipei-101-maokong",
+    "dpick-travel-20261220-05-singapore-uss-night-safari"
+   ],
+   "7차": [
+    "dpick-ali-20261220-03-baseus-bowie-mc2-air",
+    "dpick-ali-20261220-01-baseus-45w-powerbank",
+    "dpick-coupang-20261220-03-xiaomi-mini-vacuum-ssxcq01xy",
+    "dpick-coupang-20261220-06-philips-na220-airfryer",
+    "dpick-ali-20261220-02-etenwolf-zephyr-s3-inflator"
+   ],
+   "8차(진행 중)": [
+    "dpick-travel-20261220-01-tokyo-disney-winter",
+    "dpick-travel-20261220-02-osaka-amazing-pass",
+    "dpick-travel-20261220-03-bangkok-chaophraya-cruise",
+    "dpick-issue-20261229-02",
+    "dpick-coupang-20261220-04-morui-tl30t-powerbank"
+   ],
+   "9차(진행 중)": [
+    "dpick-issue-20261222-06",
+    "dpick-issue-20261221-04",
+    "dpick-recipe-20261230-16-yeongeunjorim",
+    "dpick-original-20261220-year-end-checklist",
+    "dpick-coupang-20261220-05-bullsone-coolant-3l",
+    "dpick-issue-20261222-10"
+   ]
+  },
+  "batch10InProgressCandidates": [
+   "dpick-ali-20261220-04-doco-high-speed-hairdryer",
+   "dpick-coupang-20261220-02-homeplanet-humidifier-4l",
+   "dpick-coupang-winter-20261221-02-anotherd-peach-fleece-pajama",
+   "dpick-issue-20261222-04",
+   "dpick-issue-20261224-10"
+  ],
+  "overlapWithPreviousPacks": 0,
+  "overlapWithExpandedBatches": 0,
+  "excludedNote": "애드센스 짧은 기사 보강 1~7차는 GitHub main(data/dpick-adsense-thin-expand-*.json), 진행 중 8·9차는 각 작업 폴더의 selected_before, 진행 중 10차는 작업 로그의 후보 목록과 대조했다. 1·2차 팩과 짧은 기사 보강 1~9차·10차 후보 어디에도 이번 10편(korea-*)은 포함돼 있지 않다."
+ },
+ "summary": {
+  "selectedCount": 10,
+  "totalSources": 67,
+  "perArticleSources": {
+   "korea-net-salary-severance-calculator-2026": 8,
+   "korea-net-salary-severance-calculator-2026-en": 8,
+   "korea-net-salary-severance-calculator-2026-th": 8,
+   "korea-online-shopping-foreigner-checklist": 5,
+   "korea-online-shopping-foreigner-checklist-en": 5,
+   "korea-online-shopping-foreigner-checklist-th": 5,
+   "korea-severance-pay-minimum-wage-calculator-en": 7,
+   "korea-severance-pay-minimum-wage-calculator-th": 7,
+   "korea-housing-acquisition-tax-calculator-en": 7,
+   "korea-housing-acquisition-tax-calculator-th": 7
+  },
+  "uniqueSourceUrls": 25,
+  "sourceUrlsHttp200": "25/25",
+  "sourceKeywordsFound": "25/25",
+  "complianceErrors": 0,
+  "manifestTouched": false
+ },
+ "articles": [
+  {
+   "id": "korea-net-salary-severance-calculator-2026",
+   "url": "https://dpick.net/articles/korea-net-salary-severance-calculator-2026",
+   "lang": "ko",
+   "kind": "tip",
+   "category": "경제·재테크",
+   "title": "2026 한국 실수령액·국민연금·퇴직금 계산 가이드 — 외국인 직장인용",
+   "publishedAt": "2026-12-20T14:50:00Z",
+   "triagePriority": "P1",
+   "triageReasonCode": "GUIDE_OFFICIAL",
+   "apply": "id로 라이브 기사를 찾아 sourcesPatch.sources[] 를 sources 필드에 병합하고 checkedAtKst 를 sourcesPatch.checkedAtKst 로 설정(본문·이미지·제목 등 다른 필드는 변경하지 않는다)",
+   "changedFields": [
+    "sources",
+    "checkedAtKst"
+   ],
+   "before": {
+    "sources": 0,
+    "checkedAtKst": null,
+    "bodyCharsNoSpace": 2852,
+    "bodyCharsWithSpace": 3521,
+    "triageLengthNoSpace": 2852,
+    "thin": false
+   },
+   "after": {
+    "sources": 8,
+    "checkedAtKst": "2026-12-31 06:27 KST",
+    "bodyCharsNoSpace": 2852,
+    "bodyCharsWithSpace": 3521
+   },
+   "sourcesPatch": {
+    "id": "korea-net-salary-severance-calculator-2026",
+    "sources": [
+     {
+      "organization": "국민연금공단",
+      "title": "보험료 금액 및 보험료율 — 기준소득월액 상한액·하한액",
+      "url": "https://nps.or.kr/pnsinfo/ntpsklg/getOHAF0038M0.do",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 06:27 KST",
+      "usedFor": "2026년 연금보험료율 9.5%(사업장가입자는 본인과 사용자가 각각 절반씩 부담), 기준소득월액 2026.7.1.~2027.6.30. 최저 41만원·최고 659만원, 2026년부터 매년 0.5%p 인상되어 2033년 13% 적용, 기준소득월액은 매년 7월 정기결정 확인"
+     },
+     {
+      "organization": "국민연금공단",
+      "title": "자주 묻는 질문 — 4대 보험료율('26.1월 기준)",
+      "url": "https://www.nps.or.kr/pnsinfo/ntpsklg/getOHAF0097M0.do?menuId=MN24001131",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 06:27 KST",
+      "usedFor": "2026년 1월 기준 4대 보험료율 — 국민연금 9.5%(근로자 4.75%), 건강보험(노인장기요양보험 포함) 8.1348%(근로자 4.0674%), 고용보험 1.8%(근로자 0.9%), 산재보험 사용자 전액 부담 확인"
+     },
+     {
+      "organization": "국민건강보험공단",
+      "title": "2026년도 보험료율 인상 안내",
+      "url": "https://www.nhis.or.kr/nhis/etc/20251204_banner_pop01.do",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 06:27 KST",
+      "usedFor": "2026년 직장가입자 건강보험료율 7.19%(가입자·사용자 각 50% 부담), 장기요양보험료율 0.9448%, 외국인 지역가입자 평균보험료 158,630원(건강보험료 140,210원+장기요양보험료 18,420원) 확인"
+     },
+     {
+      "organization": "보건복지부",
+      "title": "2026년도 장기요양보험료율 0.9448%(보도자료)",
+      "url": "https://www.mohw.go.kr/board.es?act=view&bid=0027&list_no=1487817&mid=a10503010100",
+      "publishedDate": "2025-11-04",
+      "checkedAtKst": "2026-12-31 06:27 KST",
+      "usedFor": "2026년도 장기요양보험료율 0.9448%(2025년 0.9182%), 건강보험료 대비 장기요양보험료율 13.14% 확인"
+     },
+     {
+      "organization": "국세청",
+      "title": "세율 — 종합소득 과세표준과 기본세율",
+      "url": "https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=7873&mi=2227",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 06:27 KST",
+      "usedFor": "소득세 기본세율 8단계 — 1,400만원 이하 6%, 5,000만원 이하 15%, 8,800만원 이하 24%, 1억5천만원 이하 35%, 3억원 이하 38%, 5억원 이하 40%, 10억원 이하 42%, 10억원 초과 45% 확인"
+     },
+     {
+      "organization": "국가법령정보센터",
+      "title": "소득세법 제50조(기본공제)",
+      "url": "https://www.law.go.kr/LSW/lsLinkProc.do?joLnkStr=%EC%A0%9C50%EC%A1%B0&lsNm=%EC%86%8C%EB%93%9D%EC%84%B8%EB%B2%95&mode=11",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 06:27 KST",
+      "usedFor": "제50조 제1항 — 종합소득이 있는 거주자에 대해 해당하는 사람 1명당 연 150만원을 곱한 금액을 기본공제(본인·배우자·부양가족)로 공제 확인"
+     },
+     {
+      "organization": "고용노동부",
+      "title": "퇴직금 계산",
+      "url": "https://www.moel.go.kr/retirementpayCal.do",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 06:27 KST",
+      "usedFor": "퇴직금 = 1일 평균임금 × 30일분 × 재직일수 ÷ 365, 평균임금은 퇴직 전 3개월 임금총액 ÷ 총일수, 연간 상여금·연차수당 3/12 가산, 평균임금이 통상임금보다 적으면 통상임금 기준 등 공식 계산 안내 확인"
+     },
+     {
+      "organization": "고용노동부",
+      "title": "2026년 적용 최저임금 시간급 10,320원(보도자료)",
+      "url": "https://moel.go.kr/news/enews/report/enewsView.do?news_seq=18144",
+      "publishedDate": "2025-08-05",
+      "checkedAtKst": "2026-12-31 06:27 KST",
+      "usedFor": "2026년 적용 최저임금 시간급 10,320원(2025년 대비 290원·2.9% 인상), 월 환산액 2,156,880원(주 40시간·월 209시간 기준), 업종 구분 없이 모든 사업장에 동일 적용 확인"
+     }
+    ],
+    "checkedAtKst": "2026-12-31 06:27 KST"
+   }
+  },
+  {
+   "id": "korea-net-salary-severance-calculator-2026-en",
+   "url": "https://dpick.net/en/articles/korea-net-salary-severance-calculator-2026",
+   "lang": "en",
+   "kind": "tip",
+   "category": "Guide",
+   "title": "Korea Net Salary & Severance Pay Guide 2026: NPS, 4 Insurances, and Take-Home Pay",
+   "publishedAt": "2026-12-20T14:50:00Z",
+   "triagePriority": "P1",
+   "triageReasonCode": "GUIDE_OFFICIAL",
+   "apply": "id로 라이브 기사를 찾아 sourcesPatch.sources[] 를 sources 필드에 병합하고 checkedAtKst 를 sourcesPatch.checkedAtKst 로 설정(본문·이미지·제목 등 다른 필드는 변경하지 않는다)",
+   "changedFields": [
+    "sources",
+    "checkedAtKst"
+   ],
+   "before": {
+    "sources": 0,
+    "checkedAtKst": null,
+    "bodyCharsNoSpace": 7411,
+    "bodyCharsWithSpace": 8932,
+    "triageLengthNoSpace": 7411,
+    "thin": false
+   },
+   "after": {
+    "sources": 8,
+    "checkedAtKst": "2026-12-31 06:27 KST",
+    "bodyCharsNoSpace": 7411,
+    "bodyCharsWithSpace": 8932
+   },
+   "sourcesPatch": {
+    "id": "korea-net-salary-severance-calculator-2026-en",
+    "sources": [
+     {
+      "organization": "국민연금공단",
+      "title": "보험료 금액 및 보험료율 — 기준소득월액 상한액·하한액",
+      "url": "https://nps.or.kr/pnsinfo/ntpsklg/getOHAF0038M0.do",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 06:27 KST",
+      "usedFor": "2026년 연금보험료율 9.5%(사업장가입자는 본인과 사용자가 각각 절반씩 부담), 기준소득월액 2026.7.1.~2027.6.30. 최저 41만원·최고 659만원, 2026년부터 매년 0.5%p 인상되어 2033년 13% 적용, 기준소득월액은 매년 7월 정기결정 확인"
+     },
+     {
+      "organization": "국민연금공단",
+      "title": "자주 묻는 질문 — 4대 보험료율('26.1월 기준)",
+      "url": "https://www.nps.or.kr/pnsinfo/ntpsklg/getOHAF0097M0.do?menuId=MN24001131",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 06:27 KST",
+      "usedFor": "2026년 1월 기준 4대 보험료율 — 국민연금 9.5%(근로자 4.75%), 건강보험(노인장기요양보험 포함) 8.1348%(근로자 4.0674%), 고용보험 1.8%(근로자 0.9%), 산재보험 사용자 전액 부담 확인"
+     },
+     {
+      "organization": "국민건강보험공단",
+      "title": "2026년도 보험료율 인상 안내",
+      "url": "https://www.nhis.or.kr/nhis/etc/20251204_banner_pop01.do",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 06:27 KST",
+      "usedFor": "2026년 직장가입자 건강보험료율 7.19%(가입자·사용자 각 50% 부담), 장기요양보험료율 0.9448%, 외국인 지역가입자 평균보험료 158,630원(건강보험료 140,210원+장기요양보험료 18,420원) 확인"
+     },
+     {
+      "organization": "보건복지부",
+      "title": "2026년도 장기요양보험료율 0.9448%(보도자료)",
+      "url": "https://www.mohw.go.kr/board.es?act=view&bid=0027&list_no=1487817&mid=a10503010100",
+      "publishedDate": "2025-11-04",
+      "checkedAtKst": "2026-12-31 06:27 KST",
+      "usedFor": "2026년도 장기요양보험료율 0.9448%(2025년 0.9182%), 건강보험료 대비 장기요양보험료율 13.14% 확인"
+     },
+     {
+      "organization": "국세청",
+      "title": "세율 — 종합소득 과세표준과 기본세율",
+      "url": "https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=7873&mi=2227",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 06:27 KST",
+      "usedFor": "소득세 기본세율 8단계 — 1,400만원 이하 6%, 5,000만원 이하 15%, 8,800만원 이하 24%, 1억5천만원 이하 35%, 3억원 이하 38%, 5억원 이하 40%, 10억원 이하 42%, 10억원 초과 45% 확인"
+     },
+     {
+      "organization": "국가법령정보센터",
+      "title": "소득세법 제50조(기본공제)",
+      "url": "https://www.law.go.kr/LSW/lsLinkProc.do?joLnkStr=%EC%A0%9C50%EC%A1%B0&lsNm=%EC%86%8C%EB%93%9D%EC%84%B8%EB%B2%95&mode=11",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 06:27 KST",
+      "usedFor": "제50조 제1항 — 종합소득이 있는 거주자에 대해 해당하는 사람 1명당 연 150만원을 곱한 금액을 기본공제(본인·배우자·부양가족)로 공제 확인"
+     },
+     {
+      "organization": "고용노동부",
+      "title": "퇴직금 계산",
+      "url": "https://www.moel.go.kr/retirementpayCal.do",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 06:27 KST",
+      "usedFor": "퇴직금 = 1일 평균임금 × 30일분 × 재직일수 ÷ 365, 평균임금은 퇴직 전 3개월 임금총액 ÷ 총일수, 연간 상여금·연차수당 3/12 가산, 평균임금이 통상임금보다 적으면 통상임금 기준 등 공식 계산 안내 확인"
+     },
+     {
+      "organization": "고용노동부",
+      "title": "2026년 적용 최저임금 시간급 10,320원(보도자료)",
+      "url": "https://moel.go.kr/news/enews/report/enewsView.do?news_seq=18144",
+      "publishedDate": "2025-08-05",
+      "checkedAtKst": "2026-12-31 06:27 KST",
+      "usedFor": "2026년 적용 최저임금 시간급 10,320원(2025년 대비 290원·2.9% 인상), 월 환산액 2,156,880원(주 40시간·월 209시간 기준), 업종 구분 없이 모든 사업장에 동일 적용 확인"
+     }
+    ],
+    "checkedAtKst": "2026-12-31 06:27 KST"
+   }
+  },
+  {
+   "id": "korea-net-salary-severance-calculator-2026-th",
+   "url": "https://dpick.net/th/articles/korea-net-salary-severance-calculator-2026",
+   "lang": "th",
+   "kind": "tip",
+   "category": "คู่มือแนะนำ",
+   "title": "เงินเดือนสุทธิเกาหลี 2569 + เงินชดเชยการออกจากงาน (퇴직금): วิธีคำนวณประกันสังคมและภาษี",
+   "publishedAt": "2026-12-20T14:50:00Z",
+   "triagePriority": "P1",
+   "triageReasonCode": "GUIDE_OFFICIAL",
+   "apply": "id로 라이브 기사를 찾아 sourcesPatch.sources[] 를 sources 필드에 병합하고 checkedAtKst 를 sourcesPatch.checkedAtKst 로 설정(본문·이미지·제목 등 다른 필드는 변경하지 않는다)",
+   "changedFields": [
+    "sources",
+    "checkedAtKst"
+   ],
+   "before": {
+    "sources": 0,
+    "checkedAtKst": null,
+    "bodyCharsNoSpace": 8508,
+    "bodyCharsWithSpace": 9399,
+    "triageLengthNoSpace": 8508,
+    "thin": false
+   },
+   "after": {
+    "sources": 8,
+    "checkedAtKst": "2026-12-31 06:27 KST",
+    "bodyCharsNoSpace": 8508,
+    "bodyCharsWithSpace": 9399
+   },
+   "sourcesPatch": {
+    "id": "korea-net-salary-severance-calculator-2026-th",
+    "sources": [
+     {
+      "organization": "국민연금공단",
+      "title": "보험료 금액 및 보험료율 — 기준소득월액 상한액·하한액",
+      "url": "https://nps.or.kr/pnsinfo/ntpsklg/getOHAF0038M0.do",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 06:27 KST",
+      "usedFor": "2026년 연금보험료율 9.5%(사업장가입자는 본인과 사용자가 각각 절반씩 부담), 기준소득월액 2026.7.1.~2027.6.30. 최저 41만원·최고 659만원, 2026년부터 매년 0.5%p 인상되어 2033년 13% 적용, 기준소득월액은 매년 7월 정기결정 확인"
+     },
+     {
+      "organization": "국민연금공단",
+      "title": "자주 묻는 질문 — 4대 보험료율('26.1월 기준)",
+      "url": "https://www.nps.or.kr/pnsinfo/ntpsklg/getOHAF0097M0.do?menuId=MN24001131",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 06:27 KST",
+      "usedFor": "2026년 1월 기준 4대 보험료율 — 국민연금 9.5%(근로자 4.75%), 건강보험(노인장기요양보험 포함) 8.1348%(근로자 4.0674%), 고용보험 1.8%(근로자 0.9%), 산재보험 사용자 전액 부담 확인"
+     },
+     {
+      "organization": "국민건강보험공단",
+      "title": "2026년도 보험료율 인상 안내",
+      "url": "https://www.nhis.or.kr/nhis/etc/20251204_banner_pop01.do",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 06:27 KST",
+      "usedFor": "2026년 직장가입자 건강보험료율 7.19%(가입자·사용자 각 50% 부담), 장기요양보험료율 0.9448%, 외국인 지역가입자 평균보험료 158,630원(건강보험료 140,210원+장기요양보험료 18,420원) 확인"
+     },
+     {
+      "organization": "보건복지부",
+      "title": "2026년도 장기요양보험료율 0.9448%(보도자료)",
+      "url": "https://www.mohw.go.kr/board.es?act=view&bid=0027&list_no=1487817&mid=a10503010100",
+      "publishedDate": "2025-11-04",
+      "checkedAtKst": "2026-12-31 06:27 KST",
+      "usedFor": "2026년도 장기요양보험료율 0.9448%(2025년 0.9182%), 건강보험료 대비 장기요양보험료율 13.14% 확인"
+     },
+     {
+      "organization": "국세청",
+      "title": "세율 — 종합소득 과세표준과 기본세율",
+      "url": "https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=7873&mi=2227",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 06:27 KST",
+      "usedFor": "소득세 기본세율 8단계 — 1,400만원 이하 6%, 5,000만원 이하 15%, 8,800만원 이하 24%, 1억5천만원 이하 35%, 3억원 이하 38%, 5억원 이하 40%, 10억원 이하 42%, 10억원 초과 45% 확인"
+     },
+     {
+      "organization": "국가법령정보센터",
+      "title": "소득세법 제50조(기본공제)",
+      "url": "https://www.law.go.kr/LSW/lsLinkProc.do?joLnkStr=%EC%A0%9C50%EC%A1%B0&lsNm=%EC%86%8C%EB%93%9D%EC%84%B8%EB%B2%95&mode=11",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 06:27 KST",
+      "usedFor": "제50조 제1항 — 종합소득이 있는 거주자에 대해 해당하는 사람 1명당 연 150만원을 곱한 금액을 기본공제(본인·배우자·부양가족)로 공제 확인"
+     },
+     {
+      "organization": "고용노동부",
+      "title": "퇴직금 계산",
+      "url": "https://www.moel.go.kr/retirementpayCal.do",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 06:27 KST",
+      "usedFor": "퇴직금 = 1일 평균임금 × 30일분 × 재직일수 ÷ 365, 평균임금은 퇴직 전 3개월 임금총액 ÷ 총일수, 연간 상여금·연차수당 3/12 가산, 평균임금이 통상임금보다 적으면 통상임금 기준 등 공식 계산 안내 확인"
+     },
+     {
+      "organization": "고용노동부",
+      "title": "2026년 적용 최저임금 시간급 10,320원(보도자료)",
+      "url": "https://moel.go.kr/news/enews/report/enewsView.do?news_seq=18144",
+      "publishedDate": "2025-08-05",
+      "checkedAtKst": "2026-12-31 06:27 KST",
+      "usedFor": "2026년 적용 최저임금 시간급 10,320원(2025년 대비 290원·2.9% 인상), 월 환산액 2,156,880원(주 40시간·월 209시간 기준), 업종 구분 없이 모든 사업장에 동일 적용 확인"
+     }
+    ],
+    "checkedAtKst": "2026-12-31 06:27 KST"
+   }
+  },
+  {
+   "id": "korea-online-shopping-foreigner-checklist",
+   "url": "https://dpick.net/articles/korea-online-shopping-foreigner-checklist",
+   "lang": "ko",
+   "kind": "tip",
+   "category": "쇼핑·추천템",
+   "title": "한국 살면서 쿠팡·롯데온 쇼핑할 때 외국인 체크포인트 (220V·KC·결제·배송)",
+   "publishedAt": "2026-12-20T15:00:00Z",
+   "triagePriority": "P1",
+   "triageReasonCode": "GUIDE_OFFICIAL",
+   "apply": "id로 라이브 기사를 찾아 sourcesPatch.sources[] 를 sources 필드에 병합하고 checkedAtKst 를 sourcesPatch.checkedAtKst 로 설정(본문·이미지·제목 등 다른 필드는 변경하지 않는다)",
+   "changedFields": [
+    "sources",
+    "checkedAtKst"
+   ],
+   "before": {
+    "sources": 0,
+    "checkedAtKst": null,
+    "bodyCharsNoSpace": 2292,
+    "bodyCharsWithSpace": 2864,
+    "triageLengthNoSpace": 2292,
+    "thin": false
+   },
+   "after": {
+    "sources": 5,
+    "checkedAtKst": "2026-12-31 06:27 KST",
+    "bodyCharsNoSpace": 2292,
+    "bodyCharsWithSpace": 2864
+   },
+   "sourcesPatch": {
+    "id": "korea-online-shopping-foreigner-checklist",
+    "sources": [
+     {
+      "organization": "한국전력공사",
+      "title": "(한국전력공사) 기본공급약관 제23조(전기공급방식, 공급전압 및 주파수)",
+      "url": "https://www.law.go.kr/LSW/schlPubRulInfoR.do?schlPubRulSeq=2200000094103",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 06:27 KST",
+      "usedFor": "한국전력공사 기본공급약관(시행 2021.6.25.) 제23조 — 주파수는 60헤르츠(Hz)를 표준주파수로 하고, 제56조 주택용 저압전력의 표준전압을 110V·220V·380V로 규정 확인"
+     },
+     {
+      "organization": "국가기술표준원",
+      "title": "전기용품안전관리제도 및 대상품목",
+      "url": "https://www.kats.go.kr/content.do?cmsid=44",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 06:27 KST",
+      "usedFor": "전기용품 및 생활용품 안전관리법에 따른 안전인증(출고 전·통관 전 모델별), 안전확인(2009.1.1 시행), 공급자적합성확인 제도와 KC마크, 구매대행 제품의 KC마크 표시 확인"
+     },
+     {
+      "organization": "국가기술표준원",
+      "title": "안전관리대상 전기용품의 표시",
+      "url": "https://www.kats.go.kr/content.do?cmsid=227",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 06:27 KST",
+      "usedFor": "안전인증·안전확인신고·공급자적합성확인 표시사항 — KC마크, 안전인증·안전확인신고 번호, 모델명, 제조업체명·수입업체명, A/S 연락처, 구매대행·병행수입 제품 표시 의무 확인"
+     },
+     {
+      "organization": "국가법령정보센터",
+      "title": "전기용품 및 생활용품 안전관리법 제5조(안전인증)",
+      "url": "https://www.law.go.kr/LSW/lsLinkProc.do?joLnkStr=%EC%A0%9C5%EC%A1%B0&lsNm=%EC%A0%84%EA%B8%B0%EC%9A%A9%ED%92%88+%EB%B0%8F+%EC%83%9D%ED%99%9C%EC%9A%A9%ED%92%88+%EC%95%88%EC%A0%84%EA%B4%80%EB%A6%AC%EB%B2%95&mode=11",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 06:27 KST",
+      "usedFor": "제5조 — 안전인증대상제품의 제조업자·수입업자는 출고 전 또는 통관 전에 모델별로 안전인증기관의 안전인증을 받아야 하고, 안전인증·안전확인·공급자적합성확인 대상 구분 확인"
+     },
+     {
+      "organization": "국가법령정보센터",
+      "title": "출입국관리법 제31조(외국인등록)",
+      "url": "https://www.law.go.kr/LSW/lsLinkProc.do?joLnkStr=%EC%A0%9C31%EC%A1%B0&lsNm=%EC%B6%9C%EC%9E%85%EA%B5%AD%EA%B4%80%EB%A6%AC%EB%B2%95&mode=11",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 06:27 KST",
+      "usedFor": "제31조 — 입국한 날부터 90일을 초과하여 체류하려는 외국인은 입국일부터 90일 이내에 체류지 관할 지방출입국·외국인관서의 장에게 외국인등록을 하여야 함을 확인"
+     }
+    ],
+    "checkedAtKst": "2026-12-31 06:27 KST"
+   }
+  },
+  {
+   "id": "korea-online-shopping-foreigner-checklist-en",
+   "url": "https://dpick.net/en/articles/korea-online-shopping-foreigner-checklist",
+   "lang": "en",
+   "kind": "tip",
+   "category": "Guide",
+   "title": "Shopping on Coupang & Lotte On in Korea: Foreigner Checklist for 220V, KC, Payment, and Delivery",
+   "publishedAt": "2026-12-20T15:00:00Z",
+   "triagePriority": "P1",
+   "triageReasonCode": "GUIDE_OFFICIAL",
+   "apply": "id로 라이브 기사를 찾아 sourcesPatch.sources[] 를 sources 필드에 병합하고 checkedAtKst 를 sourcesPatch.checkedAtKst 로 설정(본문·이미지·제목 등 다른 필드는 변경하지 않는다)",
+   "changedFields": [
+    "sources",
+    "checkedAtKst"
+   ],
+   "before": {
+    "sources": 0,
+    "checkedAtKst": null,
+    "bodyCharsNoSpace": 7057,
+    "bodyCharsWithSpace": 8529,
+    "triageLengthNoSpace": 7057,
+    "thin": false
+   },
+   "after": {
+    "sources": 5,
+    "checkedAtKst": "2026-12-31 06:27 KST",
+    "bodyCharsNoSpace": 7057,
+    "bodyCharsWithSpace": 8529
+   },
+   "sourcesPatch": {
+    "id": "korea-online-shopping-foreigner-checklist-en",
+    "sources": [
+     {
+      "organization": "한국전력공사",
+      "title": "(한국전력공사) 기본공급약관 제23조(전기공급방식, 공급전압 및 주파수)",
+      "url": "https://www.law.go.kr/LSW/schlPubRulInfoR.do?schlPubRulSeq=2200000094103",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 06:27 KST",
+      "usedFor": "한국전력공사 기본공급약관(시행 2021.6.25.) 제23조 — 주파수는 60헤르츠(Hz)를 표준주파수로 하고, 제56조 주택용 저압전력의 표준전압을 110V·220V·380V로 규정 확인"
+     },
+     {
+      "organization": "국가기술표준원",
+      "title": "전기용품안전관리제도 및 대상품목",
+      "url": "https://www.kats.go.kr/content.do?cmsid=44",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 06:27 KST",
+      "usedFor": "전기용품 및 생활용품 안전관리법에 따른 안전인증(출고 전·통관 전 모델별), 안전확인(2009.1.1 시행), 공급자적합성확인 제도와 KC마크, 구매대행 제품의 KC마크 표시 확인"
+     },
+     {
+      "organization": "국가기술표준원",
+      "title": "안전관리대상 전기용품의 표시",
+      "url": "https://www.kats.go.kr/content.do?cmsid=227",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 06:27 KST",
+      "usedFor": "안전인증·안전확인신고·공급자적합성확인 표시사항 — KC마크, 안전인증·안전확인신고 번호, 모델명, 제조업체명·수입업체명, A/S 연락처, 구매대행·병행수입 제품 표시 의무 확인"
+     },
+     {
+      "organization": "국가법령정보센터",
+      "title": "전기용품 및 생활용품 안전관리법 제5조(안전인증)",
+      "url": "https://www.law.go.kr/LSW/lsLinkProc.do?joLnkStr=%EC%A0%9C5%EC%A1%B0&lsNm=%EC%A0%84%EA%B8%B0%EC%9A%A9%ED%92%88+%EB%B0%8F+%EC%83%9D%ED%99%9C%EC%9A%A9%ED%92%88+%EC%95%88%EC%A0%84%EA%B4%80%EB%A6%AC%EB%B2%95&mode=11",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 06:27 KST",
+      "usedFor": "제5조 — 안전인증대상제품의 제조업자·수입업자는 출고 전 또는 통관 전에 모델별로 안전인증기관의 안전인증을 받아야 하고, 안전인증·안전확인·공급자적합성확인 대상 구분 확인"
+     },
+     {
+      "organization": "국가법령정보센터",
+      "title": "출입국관리법 제31조(외국인등록)",
+      "url": "https://www.law.go.kr/LSW/lsLinkProc.do?joLnkStr=%EC%A0%9C31%EC%A1%B0&lsNm=%EC%B6%9C%EC%9E%85%EA%B5%AD%EA%B4%80%EB%A6%AC%EB%B2%95&mode=11",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 06:27 KST",
+      "usedFor": "제31조 — 입국한 날부터 90일을 초과하여 체류하려는 외국인은 입국일부터 90일 이내에 체류지 관할 지방출입국·외국인관서의 장에게 외국인등록을 하여야 함을 확인"
+     }
+    ],
+    "checkedAtKst": "2026-12-31 06:27 KST"
+   }
+  },
+  {
+   "id": "korea-online-shopping-foreigner-checklist-th",
+   "url": "https://dpick.net/th/articles/korea-online-shopping-foreigner-checklist",
+   "lang": "th",
+   "kind": "tip",
+   "category": "คู่มือแนะนำ",
+   "title": "ช้อป Coupang และ Lotte On ในเกาหลีแบบคนต่างชาติ: เช็ก 220V, KC, การชำระเงิน และการจัดส่งก่อนกดสั่ง",
+   "publishedAt": "2026-12-20T15:00:00Z",
+   "triagePriority": "P1",
+   "triageReasonCode": "GUIDE_OFFICIAL",
+   "apply": "id로 라이브 기사를 찾아 sourcesPatch.sources[] 를 sources 필드에 병합하고 checkedAtKst 를 sourcesPatch.checkedAtKst 로 설정(본문·이미지·제목 등 다른 필드는 변경하지 않는다)",
+   "changedFields": [
+    "sources",
+    "checkedAtKst"
+   ],
+   "before": {
+    "sources": 0,
+    "checkedAtKst": null,
+    "bodyCharsNoSpace": 7284,
+    "bodyCharsWithSpace": 8120,
+    "triageLengthNoSpace": 7284,
+    "thin": false
+   },
+   "after": {
+    "sources": 5,
+    "checkedAtKst": "2026-12-31 06:27 KST",
+    "bodyCharsNoSpace": 7284,
+    "bodyCharsWithSpace": 8120
+   },
+   "sourcesPatch": {
+    "id": "korea-online-shopping-foreigner-checklist-th",
+    "sources": [
+     {
+      "organization": "한국전력공사",
+      "title": "(한국전력공사) 기본공급약관 제23조(전기공급방식, 공급전압 및 주파수)",
+      "url": "https://www.law.go.kr/LSW/schlPubRulInfoR.do?schlPubRulSeq=2200000094103",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 06:27 KST",
+      "usedFor": "한국전력공사 기본공급약관(시행 2021.6.25.) 제23조 — 주파수는 60헤르츠(Hz)를 표준주파수로 하고, 제56조 주택용 저압전력의 표준전압을 110V·220V·380V로 규정 확인"
+     },
+     {
+      "organization": "국가기술표준원",
+      "title": "전기용품안전관리제도 및 대상품목",
+      "url": "https://www.kats.go.kr/content.do?cmsid=44",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 06:27 KST",
+      "usedFor": "전기용품 및 생활용품 안전관리법에 따른 안전인증(출고 전·통관 전 모델별), 안전확인(2009.1.1 시행), 공급자적합성확인 제도와 KC마크, 구매대행 제품의 KC마크 표시 확인"
+     },
+     {
+      "organization": "국가기술표준원",
+      "title": "안전관리대상 전기용품의 표시",
+      "url": "https://www.kats.go.kr/content.do?cmsid=227",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 06:27 KST",
+      "usedFor": "안전인증·안전확인신고·공급자적합성확인 표시사항 — KC마크, 안전인증·안전확인신고 번호, 모델명, 제조업체명·수입업체명, A/S 연락처, 구매대행·병행수입 제품 표시 의무 확인"
+     },
+     {
+      "organization": "국가법령정보센터",
+      "title": "전기용품 및 생활용품 안전관리법 제5조(안전인증)",
+      "url": "https://www.law.go.kr/LSW/lsLinkProc.do?joLnkStr=%EC%A0%9C5%EC%A1%B0&lsNm=%EC%A0%84%EA%B8%B0%EC%9A%A9%ED%92%88+%EB%B0%8F+%EC%83%9D%ED%99%9C%EC%9A%A9%ED%92%88+%EC%95%88%EC%A0%84%EA%B4%80%EB%A6%AC%EB%B2%95&mode=11",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 06:27 KST",
+      "usedFor": "제5조 — 안전인증대상제품의 제조업자·수입업자는 출고 전 또는 통관 전에 모델별로 안전인증기관의 안전인증을 받아야 하고, 안전인증·안전확인·공급자적합성확인 대상 구분 확인"
+     },
+     {
+      "organization": "국가법령정보센터",
+      "title": "출입국관리법 제31조(외국인등록)",
+      "url": "https://www.law.go.kr/LSW/lsLinkProc.do?joLnkStr=%EC%A0%9C31%EC%A1%B0&lsNm=%EC%B6%9C%EC%9E%85%EA%B5%AD%EA%B4%80%EB%A6%AC%EB%B2%95&mode=11",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 06:27 KST",
+      "usedFor": "제31조 — 입국한 날부터 90일을 초과하여 체류하려는 외국인은 입국일부터 90일 이내에 체류지 관할 지방출입국·외국인관서의 장에게 외국인등록을 하여야 함을 확인"
+     }
+    ],
+    "checkedAtKst": "2026-12-31 06:27 KST"
+   }
+  },
+  {
+   "id": "korea-severance-pay-minimum-wage-calculator-en",
+   "url": "https://dpick.net/en/articles/korea-severance-pay-minimum-wage-calculator",
+   "lang": "en",
+   "kind": "tip",
+   "category": "Guide",
+   "title": "Korea Severance Pay & 2026 Minimum Wage Calculator Guide",
+   "publishedAt": "2026-12-20T15:20:00Z",
+   "triagePriority": "P1",
+   "triageReasonCode": "GUIDE_OFFICIAL",
+   "apply": "id로 라이브 기사를 찾아 sourcesPatch.sources[] 를 sources 필드에 병합하고 checkedAtKst 를 sourcesPatch.checkedAtKst 로 설정(본문·이미지·제목 등 다른 필드는 변경하지 않는다)",
+   "changedFields": [
+    "sources",
+    "checkedAtKst"
+   ],
+   "before": {
+    "sources": 0,
+    "checkedAtKst": null,
+    "bodyCharsNoSpace": 3754,
+    "bodyCharsWithSpace": 4545,
+    "triageLengthNoSpace": 3754,
+    "thin": false
+   },
+   "after": {
+    "sources": 7,
+    "checkedAtKst": "2026-12-31 06:27 KST",
+    "bodyCharsNoSpace": 3754,
+    "bodyCharsWithSpace": 4545
+   },
+   "sourcesPatch": {
+    "id": "korea-severance-pay-minimum-wage-calculator-en",
+    "sources": [
+     {
+      "organization": "고용노동부",
+      "title": "퇴직금 계산",
+      "url": "https://www.moel.go.kr/retirementpayCal.do",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 06:27 KST",
+      "usedFor": "퇴직금 = 1일 평균임금 × 30일분 × 재직일수 ÷ 365, 평균임금은 퇴직 전 3개월 임금총액 ÷ 총일수, 연간 상여금·연차수당 3/12 가산, 평균임금이 통상임금보다 적으면 통상임금 기준 등 공식 계산 안내 확인"
+     },
+     {
+      "organization": "고용노동부",
+      "title": "자주 하는 질문 — 퇴직금 및 평균임금 산정공식",
+      "url": "https://moel.go.kr/faq/faqView.do?seqRepeat=89",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 06:27 KST",
+      "usedFor": "근로자퇴직급여보장법 제8조에 따라 계속근로기간 1년에 30일분 이상의 평균임금을 퇴직금으로 지급, 평균임금은 산정사유 발생일 이전 3개월 임금총액 ÷ 총일수, 퇴직금 = 평균임금 × 30일분 × 계속근로일수 ÷ 365 공식 확인"
+     },
+     {
+      "organization": "국가법령정보센터",
+      "title": "근로자퇴직급여 보장법 제8조(퇴직금제도의 설정 등)",
+      "url": "https://www.law.go.kr/LSW/lsLinkProc.do?joLnkStr=%EC%A0%9C8%EC%A1%B0&lsNm=%EA%B7%BC%EB%A1%9C%EC%9E%90%ED%87%B4%EC%A7%81%EA%B8%89%EC%97%AC+%EB%B3%B4%EC%9E%A5%EB%B2%95&mode=11",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 06:27 KST",
+      "usedFor": "제8조 제1항 — 퇴직금제도를 설정하려는 사용자는 계속근로기간 1년에 대하여 30일분 이상의 평균임금을 퇴직금으로 지급할 수 있는 제도를 설정하여야 함을 확인"
+     },
+     {
+      "organization": "고용노동부",
+      "title": "2026년 적용 최저임금 시간급 10,320원(보도자료)",
+      "url": "https://moel.go.kr/news/enews/report/enewsView.do?news_seq=18144",
+      "publishedDate": "2025-08-05",
+      "checkedAtKst": "2026-12-31 06:27 KST",
+      "usedFor": "2026년 적용 최저임금 시간급 10,320원(2025년 대비 290원·2.9% 인상), 월 환산액 2,156,880원(주 40시간·월 209시간 기준), 업종 구분 없이 모든 사업장에 동일 적용 확인"
+     },
+     {
+      "organization": "최저임금위원회",
+      "title": "2026년 적용 최저임금 고시(고용노동부 고시 제2025-47호)",
+      "url": "https://www.minimumwage.go.kr/customer/notice/view.do?bultnId=4657",
+      "publishedDate": "2025-11-07",
+      "checkedAtKst": "2026-12-31 06:27 KST",
+      "usedFor": "2025년 8월 5일 고용노동부 장관이 2026년 적용 최저임금을 시간급 10,320원으로 고시(제2025-47호)한 내용과 첨부 고시 확인"
+     },
+     {
+      "organization": "국세청",
+      "title": "연말정산 종합 안내 — 퇴직소득의 이연",
+      "url": "https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=7882&mi=2304",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 06:27 KST",
+      "usedFor": "퇴직일 현재 연금계좌에 있거나 연금계좌로 지급되는 경우, 퇴직하여 지급받은 날부터 60일 이내에 연금계좌에 입금되는 경우 퇴직소득세를 연금외수령 전까지 원천징수하지 않으며 과세이연계좌신고서 절차를 제출하는 내용 확인"
+     },
+     {
+      "organization": "국가법령정보센터",
+      "title": "소득세법 제48조(퇴직소득공제)",
+      "url": "https://www.law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1026637437",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 06:27 KST",
+      "usedFor": "퇴직소득공제 — 근속연수(1년 미만의 기간이 있는 경우 1년으로 봄)로 나누고 12를 곱한 환산급여에서 공제하는 방식 확인"
+     }
+    ],
+    "checkedAtKst": "2026-12-31 06:27 KST"
+   }
+  },
+  {
+   "id": "korea-severance-pay-minimum-wage-calculator-th",
+   "url": "https://dpick.net/th/articles/korea-severance-pay-minimum-wage-calculator",
+   "lang": "th",
+   "kind": "tip",
+   "category": "คู่มือแนะนำ",
+   "title": "คำนวณเงินชดเชย เกาหลี (퇴직금) + ค่าจ้างขั้นต่ำ 2569 และค่าจ้างวันหยุดรายสัปดาห์",
+   "publishedAt": "2026-12-20T15:20:00Z",
+   "triagePriority": "P1",
+   "triageReasonCode": "GUIDE_OFFICIAL",
+   "apply": "id로 라이브 기사를 찾아 sourcesPatch.sources[] 를 sources 필드에 병합하고 checkedAtKst 를 sourcesPatch.checkedAtKst 로 설정(본문·이미지·제목 등 다른 필드는 변경하지 않는다)",
+   "changedFields": [
+    "sources",
+    "checkedAtKst"
+   ],
+   "before": {
+    "sources": 0,
+    "checkedAtKst": null,
+    "bodyCharsNoSpace": 3768,
+    "bodyCharsWithSpace": 4192,
+    "triageLengthNoSpace": 3768,
+    "thin": false
+   },
+   "after": {
+    "sources": 7,
+    "checkedAtKst": "2026-12-31 06:27 KST",
+    "bodyCharsNoSpace": 3768,
+    "bodyCharsWithSpace": 4192
+   },
+   "sourcesPatch": {
+    "id": "korea-severance-pay-minimum-wage-calculator-th",
+    "sources": [
+     {
+      "organization": "고용노동부",
+      "title": "퇴직금 계산",
+      "url": "https://www.moel.go.kr/retirementpayCal.do",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 06:27 KST",
+      "usedFor": "퇴직금 = 1일 평균임금 × 30일분 × 재직일수 ÷ 365, 평균임금은 퇴직 전 3개월 임금총액 ÷ 총일수, 연간 상여금·연차수당 3/12 가산, 평균임금이 통상임금보다 적으면 통상임금 기준 등 공식 계산 안내 확인"
+     },
+     {
+      "organization": "고용노동부",
+      "title": "자주 하는 질문 — 퇴직금 및 평균임금 산정공식",
+      "url": "https://moel.go.kr/faq/faqView.do?seqRepeat=89",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 06:27 KST",
+      "usedFor": "근로자퇴직급여보장법 제8조에 따라 계속근로기간 1년에 30일분 이상의 평균임금을 퇴직금으로 지급, 평균임금은 산정사유 발생일 이전 3개월 임금총액 ÷ 총일수, 퇴직금 = 평균임금 × 30일분 × 계속근로일수 ÷ 365 공식 확인"
+     },
+     {
+      "organization": "국가법령정보센터",
+      "title": "근로자퇴직급여 보장법 제8조(퇴직금제도의 설정 등)",
+      "url": "https://www.law.go.kr/LSW/lsLinkProc.do?joLnkStr=%EC%A0%9C8%EC%A1%B0&lsNm=%EA%B7%BC%EB%A1%9C%EC%9E%90%ED%87%B4%EC%A7%81%EA%B8%89%EC%97%AC+%EB%B3%B4%EC%9E%A5%EB%B2%95&mode=11",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 06:27 KST",
+      "usedFor": "제8조 제1항 — 퇴직금제도를 설정하려는 사용자는 계속근로기간 1년에 대하여 30일분 이상의 평균임금을 퇴직금으로 지급할 수 있는 제도를 설정하여야 함을 확인"
+     },
+     {
+      "organization": "고용노동부",
+      "title": "2026년 적용 최저임금 시간급 10,320원(보도자료)",
+      "url": "https://moel.go.kr/news/enews/report/enewsView.do?news_seq=18144",
+      "publishedDate": "2025-08-05",
+      "checkedAtKst": "2026-12-31 06:27 KST",
+      "usedFor": "2026년 적용 최저임금 시간급 10,320원(2025년 대비 290원·2.9% 인상), 월 환산액 2,156,880원(주 40시간·월 209시간 기준), 업종 구분 없이 모든 사업장에 동일 적용 확인"
+     },
+     {
+      "organization": "최저임금위원회",
+      "title": "2026년 적용 최저임금 고시(고용노동부 고시 제2025-47호)",
+      "url": "https://www.minimumwage.go.kr/customer/notice/view.do?bultnId=4657",
+      "publishedDate": "2025-11-07",
+      "checkedAtKst": "2026-12-31 06:27 KST",
+      "usedFor": "2025년 8월 5일 고용노동부 장관이 2026년 적용 최저임금을 시간급 10,320원으로 고시(제2025-47호)한 내용과 첨부 고시 확인"
+     },
+     {
+      "organization": "국세청",
+      "title": "연말정산 종합 안내 — 퇴직소득의 이연",
+      "url": "https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=7882&mi=2304",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 06:27 KST",
+      "usedFor": "퇴직일 현재 연금계좌에 있거나 연금계좌로 지급되는 경우, 퇴직하여 지급받은 날부터 60일 이내에 연금계좌에 입금되는 경우 퇴직소득세를 연금외수령 전까지 원천징수하지 않으며 과세이연계좌신고서 절차를 제출하는 내용 확인"
+     },
+     {
+      "organization": "국가법령정보센터",
+      "title": "소득세법 제48조(퇴직소득공제)",
+      "url": "https://www.law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1026637437",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 06:27 KST",
+      "usedFor": "퇴직소득공제 — 근속연수(1년 미만의 기간이 있는 경우 1년으로 봄)로 나누고 12를 곱한 환산급여에서 공제하는 방식 확인"
+     }
+    ],
+    "checkedAtKst": "2026-12-31 06:27 KST"
+   }
+  },
+  {
+   "id": "korea-housing-acquisition-tax-calculator-en",
+   "url": "https://dpick.net/en/articles/korea-housing-acquisition-tax-calculator",
+   "lang": "en",
+   "kind": "tip",
+   "category": "Guide",
+   "title": "Korea Housing Acquisition Tax Calculator: 2026 Rates & First-Time Buyer Relief",
+   "publishedAt": "2026-12-20T15:25:00Z",
+   "triagePriority": "P1",
+   "triageReasonCode": "GUIDE_OFFICIAL",
+   "apply": "id로 라이브 기사를 찾아 sourcesPatch.sources[] 를 sources 필드에 병합하고 checkedAtKst 를 sourcesPatch.checkedAtKst 로 설정(본문·이미지·제목 등 다른 필드는 변경하지 않는다)",
+   "changedFields": [
+    "sources",
+    "checkedAtKst"
+   ],
+   "before": {
+    "sources": 0,
+    "checkedAtKst": null,
+    "bodyCharsNoSpace": 3140,
+    "bodyCharsWithSpace": 3841,
+    "triageLengthNoSpace": 3140,
+    "thin": false
+   },
+   "after": {
+    "sources": 7,
+    "checkedAtKst": "2026-12-31 06:27 KST",
+    "bodyCharsNoSpace": 3140,
+    "bodyCharsWithSpace": 3841
+   },
+   "sourcesPatch": {
+    "id": "korea-housing-acquisition-tax-calculator-en",
+    "sources": [
+     {
+      "organization": "국가법령정보센터",
+      "title": "지방세법 제11조(부동산 취득의 세율)",
+      "url": "https://www.law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1031539161",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 06:27 KST",
+      "usedFor": "주택 유상거래 취득세 표준세율 — 6억원 이하 1천분의 10, 6억원 초과 9억원 이하 (취득가액 × 2 ÷ 3억원 − 3)%, 9억원 초과 1천분의 30 확인"
+     },
+     {
+      "organization": "국가법령정보센터",
+      "title": "지방세법 제13조의2(법인의 주택 취득 등 중과)",
+      "url": "https://www.law.go.kr/LSW/lsLinkProc.do?joLnkStr=%EC%A0%9C13%EC%A1%B0%EC%9D%982&lsNm=%EC%A7%80%EB%B0%A9%EC%84%B8%EB%B2%95&mode=11",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 06:27 KST",
+      "usedFor": "제13조의2 제1항 — 법인 주택 취득에 중과기준세율의 100분의 400을 합한 세율, 1세대 2주택(조정대상지역)·3주택(조정대상지역 외)에 중과기준세율의 100분의 200을 합한 세율, 1세대 3주택 이상(조정대상지역)·4주택 이상(조정대상지역 외)에 100분의 400을 합한 세율 확인"
+     },
+     {
+      "organization": "국가법령정보센터",
+      "title": "지방세법 제151조(지방교육세의 과세표준과 세율)",
+      "url": "https://www.law.go.kr/LSW/lsLinkProc.do?joLnkStr=%EC%A0%9C151%EC%A1%B0&lsNm=%EC%A7%80%EB%B0%A9%EC%84%B8%EB%B2%95&mode=11",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 06:27 KST",
+      "usedFor": "지방교육세 — 제11조제1항제8호 주택 유상거래는 해당 세율에 100분의 50을 곱한 세율을 적용해 산출한 금액의 100분의 20, 제13조의2 중과는 중과기준세율을 뺀 세율을 적용해 산출한 금액의 100분의 20 확인"
+     },
+     {
+      "organization": "국가법령정보센터",
+      "title": "지방세특례제한법 제36조의3(생애최초 주택 구입에 대한 취득세 감면)",
+      "url": "https://law.go.kr/LSW/lsLinkProc.do?joNo=003603&lsNm=%EC%A7%80%EB%B0%A9%EC%84%B8%ED%8A%B9%EB%A1%80%EC%A0%9C%ED%95%9C%EB%B2%95&mode=11",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 06:27 KST",
+      "usedFor": "본인·배우자 주택 소유 사실이 없고 거주 목적·취득당시가액 12억원 이하 주택 유상거래, 2028년 12월 31일까지, 300만원 한도(전용 60㎡ 이하 공동주택·도시형생활주택·다가구·인구감소지역 주택)와 200만원 한도, 공동취득 합산 한도, 취득일부터 3년 이내 매각·증여·임대 시 추징 확인"
+     },
+     {
+      "organization": "국가법령정보센터",
+      "title": "농어촌특별세법 제4조(비과세)",
+      "url": "https://law.go.kr/LSW/lsLinkProc.do?joNo=000400&lsNm=%EB%86%8D%EC%96%B4%EC%B4%8C%ED%8A%B9%EB%B3%84%EC%84%B8%EB%B2%95&mode=11",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 06:27 KST",
+      "usedFor": "제4조 제9호 — 대통령령으로 정하는 서민주택(농어촌특별세법 시행령 제4조에서 「주택법」 제2조제6호의 국민주택규모 이하로 정함)에 대한 취득세는 농어촌특별세를 부과하지 아니함 확인"
+     },
+     {
+      "organization": "국가법령정보센터",
+      "title": "농어촌특별세법 제5조(과세표준과 세율)",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?efYd=20260512&lsiSeq=285905",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 06:27 KST",
+      "usedFor": "제5조 제1항 제6호 — 「지방세법」 제11조 및 제12조의 표준세율을 100분의 2로 적용하여 산출한 취득세액에 100분의 10을 곱해 농어촌특별세를 계산(표준세율 기준 0.2%)함을 확인"
+     },
+     {
+      "organization": "국가법령정보센터",
+      "title": "주택법 제2조(정의) — 국민주택규모",
+      "url": "https://www.law.go.kr/LSW/lsLinkProc.do?joLnkStr=%EC%A0%9C2%EC%A1%B0&lsNm=%EC%A3%BC%ED%83%9D%EB%B2%95&mode=11",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 06:27 KST",
+      "usedFor": "제2조 제6호 — 국민주택규모는 주거전용면적이 1호 또는 1세대당 85제곱미터 이하인 주택(수도권을 제외한 도시지역이 아닌 읍·면 지역은 100제곱미터 이하) 확인"
+     }
+    ],
+    "checkedAtKst": "2026-12-31 06:27 KST"
+   }
+  },
+  {
+   "id": "korea-housing-acquisition-tax-calculator-th",
+   "url": "https://dpick.net/th/articles/korea-housing-acquisition-tax-calculator",
+   "lang": "th",
+   "kind": "tip",
+   "category": "คู่มือแนะนำ",
+   "title": "คำนวณภาษีโอนกรรมสิทธิ์บ้านเกาหลี 2569 — อัตรา 1~3% และลดหย่อนบ้านหลังแรก",
+   "publishedAt": "2026-12-20T15:25:00Z",
+   "triagePriority": "P1",
+   "triageReasonCode": "GUIDE_OFFICIAL",
+   "apply": "id로 라이브 기사를 찾아 sourcesPatch.sources[] 를 sources 필드에 병합하고 checkedAtKst 를 sourcesPatch.checkedAtKst 로 설정(본문·이미지·제목 등 다른 필드는 변경하지 않는다)",
+   "changedFields": [
+    "sources",
+    "checkedAtKst"
+   ],
+   "before": {
+    "sources": 0,
+    "checkedAtKst": null,
+    "bodyCharsNoSpace": 3284,
+    "bodyCharsWithSpace": 3730,
+    "triageLengthNoSpace": 3284,
+    "thin": false
+   },
+   "after": {
+    "sources": 7,
+    "checkedAtKst": "2026-12-31 06:27 KST",
+    "bodyCharsNoSpace": 3284,
+    "bodyCharsWithSpace": 3730
+   },
+   "sourcesPatch": {
+    "id": "korea-housing-acquisition-tax-calculator-th",
+    "sources": [
+     {
+      "organization": "국가법령정보센터",
+      "title": "지방세법 제11조(부동산 취득의 세율)",
+      "url": "https://www.law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1031539161",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 06:27 KST",
+      "usedFor": "주택 유상거래 취득세 표준세율 — 6억원 이하 1천분의 10, 6억원 초과 9억원 이하 (취득가액 × 2 ÷ 3억원 − 3)%, 9억원 초과 1천분의 30 확인"
+     },
+     {
+      "organization": "국가법령정보센터",
+      "title": "지방세법 제13조의2(법인의 주택 취득 등 중과)",
+      "url": "https://www.law.go.kr/LSW/lsLinkProc.do?joLnkStr=%EC%A0%9C13%EC%A1%B0%EC%9D%982&lsNm=%EC%A7%80%EB%B0%A9%EC%84%B8%EB%B2%95&mode=11",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 06:27 KST",
+      "usedFor": "제13조의2 제1항 — 법인 주택 취득에 중과기준세율의 100분의 400을 합한 세율, 1세대 2주택(조정대상지역)·3주택(조정대상지역 외)에 중과기준세율의 100분의 200을 합한 세율, 1세대 3주택 이상(조정대상지역)·4주택 이상(조정대상지역 외)에 100분의 400을 합한 세율 확인"
+     },
+     {
+      "organization": "국가법령정보센터",
+      "title": "지방세법 제151조(지방교육세의 과세표준과 세율)",
+      "url": "https://www.law.go.kr/LSW/lsLinkProc.do?joLnkStr=%EC%A0%9C151%EC%A1%B0&lsNm=%EC%A7%80%EB%B0%A9%EC%84%B8%EB%B2%95&mode=11",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 06:27 KST",
+      "usedFor": "지방교육세 — 제11조제1항제8호 주택 유상거래는 해당 세율에 100분의 50을 곱한 세율을 적용해 산출한 금액의 100분의 20, 제13조의2 중과는 중과기준세율을 뺀 세율을 적용해 산출한 금액의 100분의 20 확인"
+     },
+     {
+      "organization": "국가법령정보센터",
+      "title": "지방세특례제한법 제36조의3(생애최초 주택 구입에 대한 취득세 감면)",
+      "url": "https://law.go.kr/LSW/lsLinkProc.do?joNo=003603&lsNm=%EC%A7%80%EB%B0%A9%EC%84%B8%ED%8A%B9%EB%A1%80%EC%A0%9C%ED%95%9C%EB%B2%95&mode=11",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 06:27 KST",
+      "usedFor": "본인·배우자 주택 소유 사실이 없고 거주 목적·취득당시가액 12억원 이하 주택 유상거래, 2028년 12월 31일까지, 300만원 한도(전용 60㎡ 이하 공동주택·도시형생활주택·다가구·인구감소지역 주택)와 200만원 한도, 공동취득 합산 한도, 취득일부터 3년 이내 매각·증여·임대 시 추징 확인"
+     },
+     {
+      "organization": "국가법령정보센터",
+      "title": "농어촌특별세법 제4조(비과세)",
+      "url": "https://law.go.kr/LSW/lsLinkProc.do?joNo=000400&lsNm=%EB%86%8D%EC%96%B4%EC%B4%8C%ED%8A%B9%EB%B3%84%EC%84%B8%EB%B2%95&mode=11",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 06:27 KST",
+      "usedFor": "제4조 제9호 — 대통령령으로 정하는 서민주택(농어촌특별세법 시행령 제4조에서 「주택법」 제2조제6호의 국민주택규모 이하로 정함)에 대한 취득세는 농어촌특별세를 부과하지 아니함 확인"
+     },
+     {
+      "organization": "국가법령정보센터",
+      "title": "농어촌특별세법 제5조(과세표준과 세율)",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?efYd=20260512&lsiSeq=285905",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 06:27 KST",
+      "usedFor": "제5조 제1항 제6호 — 「지방세법」 제11조 및 제12조의 표준세율을 100분의 2로 적용하여 산출한 취득세액에 100분의 10을 곱해 농어촌특별세를 계산(표준세율 기준 0.2%)함을 확인"
+     },
+     {
+      "organization": "국가법령정보센터",
+      "title": "주택법 제2조(정의) — 국민주택규모",
+      "url": "https://www.law.go.kr/LSW/lsLinkProc.do?joLnkStr=%EC%A0%9C2%EC%A1%B0&lsNm=%EC%A3%BC%ED%83%9D%EB%B2%95&mode=11",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 06:27 KST",
+      "usedFor": "제2조 제6호 — 국민주택규모는 주거전용면적이 1호 또는 1세대당 85제곱미터 이하인 주택(수도권을 제외한 도시지역이 아닌 읍·면 지역은 100제곱미터 이하) 확인"
+     }
+    ],
+    "checkedAtKst": "2026-12-31 06:27 KST"
+   }
+  }
+ ],
+ "urlVerification": [
+  {
+   "url": "https://nps.or.kr/pnsinfo/ntpsklg/getOHAF0038M0.do",
+   "http": "200",
+   "effectiveUrl": "https://nps.or.kr/pnsinfo/ntpsklg/getOHAF0038M0.do",
+   "bytes": 711868,
+   "sha256": "eaf3552c340d0662b96d9e2a8aed8c12b0edccbd11631b570b9cace680ce9b2c",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "NPS 국민연금공단 - 국민을 든든하게 연금을 튼튼하게",
+   "jsTitle": "",
+   "keywordChecked": [
+    "기준소득월액",
+    "9.5%",
+    "659만원",
+    "절반씩"
+   ],
+   "keywordFound": {
+    "기준소득월액": true,
+    "9.5%": true,
+    "659만원": true,
+    "절반씩": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "korea-net-salary-severance-calculator-2026",
+    "korea-net-salary-severance-calculator-2026-en",
+    "korea-net-salary-severance-calculator-2026-th"
+   ],
+   "checkedAtKst": "2026-12-31 06:27 KST",
+   "error": ""
+  },
+  {
+   "url": "https://www.nps.or.kr/pnsinfo/ntpsklg/getOHAF0097M0.do?menuId=MN24001131",
+   "http": "200",
+   "effectiveUrl": "https://www.nps.or.kr/pnsinfo/ntpsklg/getOHAF0097M0.do?menuId=MN24001131",
+   "bytes": 795379,
+   "sha256": "ba606f1f7b13c84dae223908f80d0f362ba4e7fc7c545fb8aceaa05bc8d9700e",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "NPS 국민연금공단 - 국민을 든든하게 연금을 튼튼하게",
+   "jsTitle": "",
+   "keywordChecked": [
+    "4대 보험",
+    "9.5%",
+    "4.75%",
+    "8.1348%",
+    "0.9%"
+   ],
+   "keywordFound": {
+    "4대 보험": true,
+    "9.5%": true,
+    "4.75%": true,
+    "8.1348%": true,
+    "0.9%": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "korea-net-salary-severance-calculator-2026",
+    "korea-net-salary-severance-calculator-2026-en",
+    "korea-net-salary-severance-calculator-2026-th"
+   ],
+   "checkedAtKst": "2026-12-31 06:27 KST",
+   "error": ""
+  },
+  {
+   "url": "https://www.nhis.or.kr/nhis/etc/20251204_banner_pop01.do",
+   "http": "200",
+   "effectiveUrl": "https://www.nhis.or.kr/nhis/etc/20251204_banner_pop01.do",
+   "bytes": 6783,
+   "sha256": "29d7547b7a393cef3ead26e928332bf027c63d2cff84083a885302bf6b47bf67",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "2026년도 보험료율 인상 안내",
+   "jsTitle": "",
+   "keywordChecked": [
+    "7.19%",
+    "0.9448%",
+    "장기요양보험료율",
+    "158,630원"
+   ],
+   "keywordFound": {
+    "7.19%": true,
+    "0.9448%": true,
+    "장기요양보험료율": true,
+    "158,630원": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "korea-net-salary-severance-calculator-2026",
+    "korea-net-salary-severance-calculator-2026-en",
+    "korea-net-salary-severance-calculator-2026-th"
+   ],
+   "checkedAtKst": "2026-12-31 06:27 KST",
+   "error": ""
+  },
+  {
+   "url": "https://www.mohw.go.kr/board.es?act=view&bid=0027&list_no=1487817&mid=a10503010100",
+   "http": "200",
+   "effectiveUrl": "https://www.mohw.go.kr/board.es?act=view&bid=0027&list_no=1487817&mid=a10503010100",
+   "bytes": 121587,
+   "sha256": "eb56e3021e98c1b3aad71332e66426584bc57e8b626d94fb4174c91f95c7d3dd",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "2026년도 장기요양보험료율 0.9448% < 전체 < 보도자료 < 알림 : 힘이 되는 평생 친구, 보건복지부",
+   "jsTitle": "",
+   "keywordChecked": [
+    "0.9448%",
+    "13.14%",
+    "장기요양보험료율"
+   ],
+   "keywordFound": {
+    "0.9448%": true,
+    "13.14%": true,
+    "장기요양보험료율": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "korea-net-salary-severance-calculator-2026",
+    "korea-net-salary-severance-calculator-2026-en",
+    "korea-net-salary-severance-calculator-2026-th"
+   ],
+   "checkedAtKst": "2026-12-31 06:27 KST",
+   "error": ""
+  },
+  {
+   "url": "https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=7873&mi=2227",
+   "http": "200",
+   "effectiveUrl": "https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=7873&mi=2227",
+   "bytes": 197381,
+   "sha256": "0592eceb19be75b6f6202acd6c3c2abbc3d1aed878becd5c2f7a5c9185c8f2c9",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "세율",
+   "jsTitle": "",
+   "keywordChecked": [
+    "1,400만원 이하",
+    "6%",
+    "45%",
+    "기본세율"
+   ],
+   "keywordFound": {
+    "1,400만원 이하": true,
+    "6%": true,
+    "45%": true,
+    "기본세율": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "korea-net-salary-severance-calculator-2026",
+    "korea-net-salary-severance-calculator-2026-en",
+    "korea-net-salary-severance-calculator-2026-th"
+   ],
+   "checkedAtKst": "2026-12-31 06:27 KST",
+   "error": ""
+  },
+  {
+   "url": "https://www.law.go.kr/LSW/lsLinkProc.do?joLnkStr=%EC%A0%9C50%EC%A1%B0&lsNm=%EC%86%8C%EB%93%9D%EC%84%B8%EB%B2%95&mode=11",
+   "http": "200",
+   "effectiveUrl": "https://www.law.go.kr/LSW/lsLinkProc.do?joLnkStr=%EC%A0%9C50%EC%A1%B0&lsNm=%EC%86%8C%EB%93%9D%EC%84%B8%EB%B2%95&mode=11",
+   "bytes": 669686,
+   "sha256": "b380d11e7359e7b7eef2bdae2fd9e7db0a5efce53760e2d03b1fc1987dd15d17",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "조문정보 | 국가법령정보센터",
+   "jsTitle": "",
+   "keywordChecked": [
+    "제50조",
+    "150만원",
+    "기본공제"
+   ],
+   "keywordFound": {
+    "제50조": true,
+    "150만원": true,
+    "기본공제": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "korea-net-salary-severance-calculator-2026",
+    "korea-net-salary-severance-calculator-2026-en",
+    "korea-net-salary-severance-calculator-2026-th"
+   ],
+   "checkedAtKst": "2026-12-31 06:27 KST",
+   "error": ""
+  },
+  {
+   "url": "https://www.moel.go.kr/retirementpayCal.do",
+   "http": "200",
+   "effectiveUrl": "https://www.moel.go.kr/retirementpayCal.do",
+   "bytes": 58521,
+   "sha256": "aea4990861fde077005650dbcf21c79ab7c57cdef113753fbc2ac69cf2317693",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "퇴직금 계산 < 고용노동부",
+   "jsTitle": "",
+   "keywordChecked": [
+    "퇴직금",
+    "평균임금",
+    "재직일수"
+   ],
+   "keywordFound": {
+    "퇴직금": true,
+    "평균임금": true,
+    "재직일수": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "korea-net-salary-severance-calculator-2026",
+    "korea-net-salary-severance-calculator-2026-en",
+    "korea-net-salary-severance-calculator-2026-th",
+    "korea-severance-pay-minimum-wage-calculator-en",
+    "korea-severance-pay-minimum-wage-calculator-th"
+   ],
+   "checkedAtKst": "2026-12-31 06:27 KST",
+   "error": ""
+  },
+  {
+   "url": "https://moel.go.kr/news/enews/report/enewsView.do?news_seq=18144",
+   "http": "200",
+   "effectiveUrl": "https://moel.go.kr/news/enews/report/enewsView.do?news_seq=18144",
+   "bytes": 247568,
+   "sha256": "1e8ae417fc1d853500e02e35e820f4048d0613e8ab8a15541b57cef47e9992f4",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "고용노동부",
+   "jsTitle": "",
+   "keywordChecked": [
+    "10,320",
+    "2,156,880"
+   ],
+   "keywordFound": {
+    "10,320": true,
+    "2,156,880": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "korea-net-salary-severance-calculator-2026",
+    "korea-net-salary-severance-calculator-2026-en",
+    "korea-net-salary-severance-calculator-2026-th",
+    "korea-severance-pay-minimum-wage-calculator-en",
+    "korea-severance-pay-minimum-wage-calculator-th"
+   ],
+   "checkedAtKst": "2026-12-31 06:27 KST",
+   "error": ""
+  },
+  {
+   "url": "https://www.law.go.kr/LSW/schlPubRulInfoR.do?schlPubRulSeq=2200000094103",
+   "http": "200",
+   "effectiveUrl": "https://www.law.go.kr/LSW/schlPubRulInfoR.do?schlPubRulSeq=2200000094103",
+   "bytes": 306003,
+   "sha256": "dde381b86c9a5108cfa829e9386e70144ec2e80efacb74bc415a8a51a8ed37cf",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "",
+   "jsTitle": "",
+   "keywordChecked": [
+    "60헤르츠",
+    "220V",
+    "표준전압"
+   ],
+   "keywordFound": {
+    "60헤르츠": true,
+    "220V": true,
+    "표준전압": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "korea-online-shopping-foreigner-checklist",
+    "korea-online-shopping-foreigner-checklist-en",
+    "korea-online-shopping-foreigner-checklist-th"
+   ],
+   "checkedAtKst": "2026-12-31 06:27 KST",
+   "error": ""
+  },
+  {
+   "url": "https://www.kats.go.kr/content.do?cmsid=44",
+   "http": "200",
+   "effectiveUrl": "https://www.kats.go.kr/content.do?cmsid=44",
+   "bytes": 26934,
+   "sha256": "524ed16695852cb6dbdd2e04d29c26857b4bca5ee45a06fbef4a887d3c544bdf",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "국가기술표준원 > 정책 > 제품안전 > 전기용품 > 전기용품안전관리제도 및 대상품목",
+   "jsTitle": "",
+   "keywordChecked": [
+    "안전인증",
+    "공급자적합성확인",
+    "전기용품",
+    "KC마크"
+   ],
+   "keywordFound": {
+    "안전인증": true,
+    "공급자적합성확인": true,
+    "전기용품": true,
+    "KC마크": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "korea-online-shopping-foreigner-checklist",
+    "korea-online-shopping-foreigner-checklist-en",
+    "korea-online-shopping-foreigner-checklist-th"
+   ],
+   "checkedAtKst": "2026-12-31 06:27 KST",
+   "error": ""
+  },
+  {
+   "url": "https://www.kats.go.kr/content.do?cmsid=227",
+   "http": "200",
+   "effectiveUrl": "https://www.kats.go.kr/content.do?cmsid=227",
+   "bytes": 26103,
+   "sha256": "b336c0dec8810d047b7539cb1748129ad9a161b5bd089b37240f27856099d7fc",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "국가기술표준원 > 정책 > 제품안전 > 전기용품 > 안전관리대상 전기용품의 표시",
+   "jsTitle": "",
+   "keywordChecked": [
+    "KC마크",
+    "인증번호",
+    "안전관리대상 전기용품의 표시"
+   ],
+   "keywordFound": {
+    "KC마크": true,
+    "인증번호": true,
+    "안전관리대상 전기용품의 표시": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "korea-online-shopping-foreigner-checklist",
+    "korea-online-shopping-foreigner-checklist-en",
+    "korea-online-shopping-foreigner-checklist-th"
+   ],
+   "checkedAtKst": "2026-12-31 06:27 KST",
+   "error": ""
+  },
+  {
+   "url": "https://www.law.go.kr/LSW/lsLinkProc.do?joLnkStr=%EC%A0%9C5%EC%A1%B0&lsNm=%EC%A0%84%EA%B8%B0%EC%9A%A9%ED%92%88+%EB%B0%8F+%EC%83%9D%ED%99%9C%EC%9A%A9%ED%92%88+%EC%95%88%EC%A0%84%EA%B4%80%EB%A6%AC%EB%B2%95&mode=11",
+   "http": "200",
+   "effectiveUrl": "https://www.law.go.kr/LSW/lsLinkProc.do?joLnkStr=%EC%A0%9C5%EC%A1%B0&lsNm=%EC%A0%84%EA%B8%B0%EC%9A%A9%ED%92%88+%EB%B0%8F+%EC%83%9D%ED%99%9C%EC%9A%A9%ED%92%88+%EC%95%88%EC%A0%84%EA%B4%80%EB%A6%AC%EB%B2%95&mode=11",
+   "bytes": 137962,
+   "sha256": "4322d61361c1a1028e00ec8e35afd9f002c8a2a23aa3ed31983570f120aa7b57",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "조문정보 | 국가법령정보센터",
+   "jsTitle": "",
+   "keywordChecked": [
+    "제5조",
+    "안전인증",
+    "안전확인"
+   ],
+   "keywordFound": {
+    "제5조": true,
+    "안전인증": true,
+    "안전확인": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "korea-online-shopping-foreigner-checklist",
+    "korea-online-shopping-foreigner-checklist-en",
+    "korea-online-shopping-foreigner-checklist-th"
+   ],
+   "checkedAtKst": "2026-12-31 06:27 KST",
+   "error": ""
+  },
+  {
+   "url": "https://www.law.go.kr/LSW/lsLinkProc.do?joLnkStr=%EC%A0%9C31%EC%A1%B0&lsNm=%EC%B6%9C%EC%9E%85%EA%B5%AD%EA%B4%80%EB%A6%AC%EB%B2%95&mode=11",
+   "http": "200",
+   "effectiveUrl": "https://www.law.go.kr/LSW/lsLinkProc.do?joLnkStr=%EC%A0%9C31%EC%A1%B0&lsNm=%EC%B6%9C%EC%9E%85%EA%B5%AD%EA%B4%80%EB%A6%AC%EB%B2%95&mode=11",
+   "bytes": 291831,
+   "sha256": "eefa0fc5c83375bd7a2ee8595bb3b7cd14323333bafefbfc661a948db3112fe9",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "조문정보 | 국가법령정보센터",
+   "jsTitle": "",
+   "keywordChecked": [
+    "제31조",
+    "90일",
+    "외국인등록"
+   ],
+   "keywordFound": {
+    "제31조": true,
+    "90일": true,
+    "외국인등록": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "korea-online-shopping-foreigner-checklist",
+    "korea-online-shopping-foreigner-checklist-en",
+    "korea-online-shopping-foreigner-checklist-th"
+   ],
+   "checkedAtKst": "2026-12-31 06:27 KST",
+   "error": ""
+  },
+  {
+   "url": "https://moel.go.kr/faq/faqView.do?seqRepeat=89",
+   "http": "200",
+   "effectiveUrl": "https://moel.go.kr/faq/faqView.do?seqRepeat=89",
+   "bytes": 250095,
+   "sha256": "10a497880861995fea06b48267394a9a5a376e5b28c52d84d69d0ef358d6b338",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "고용노동부",
+   "jsTitle": "",
+   "keywordChecked": [
+    "퇴직금",
+    "평균임금",
+    "365"
+   ],
+   "keywordFound": {
+    "퇴직금": true,
+    "평균임금": true,
+    "365": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "korea-severance-pay-minimum-wage-calculator-en",
+    "korea-severance-pay-minimum-wage-calculator-th"
+   ],
+   "checkedAtKst": "2026-12-31 06:27 KST",
+   "error": ""
+  },
+  {
+   "url": "https://www.law.go.kr/LSW/lsLinkProc.do?joLnkStr=%EC%A0%9C8%EC%A1%B0&lsNm=%EA%B7%BC%EB%A1%9C%EC%9E%90%ED%87%B4%EC%A7%81%EA%B8%89%EC%97%AC+%EB%B3%B4%EC%9E%A5%EB%B2%95&mode=11",
+   "http": "200",
+   "effectiveUrl": "https://www.law.go.kr/LSW/lsLinkProc.do?joLnkStr=%EC%A0%9C8%EC%A1%B0&lsNm=%EA%B7%BC%EB%A1%9C%EC%9E%90%ED%87%B4%EC%A7%81%EA%B8%89%EC%97%AC+%EB%B3%B4%EC%9E%A5%EB%B2%95&mode=11",
+   "bytes": 112032,
+   "sha256": "5654aa04a08f0e16a98905bf5cbf677bbc3e49e31a60bc6fea45d4e89a765e91",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "조문정보 | 국가법령정보센터",
+   "jsTitle": "",
+   "keywordChecked": [
+    "제8조",
+    "30일분",
+    "평균임금"
+   ],
+   "keywordFound": {
+    "제8조": true,
+    "30일분": true,
+    "평균임금": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "korea-severance-pay-minimum-wage-calculator-en",
+    "korea-severance-pay-minimum-wage-calculator-th"
+   ],
+   "checkedAtKst": "2026-12-31 06:27 KST",
+   "error": ""
+  },
+  {
+   "url": "https://www.minimumwage.go.kr/customer/notice/view.do?bultnId=4657",
+   "http": "200",
+   "effectiveUrl": "https://www.minimumwage.go.kr/customer/notice/view.do?bultnId=4657",
+   "bytes": 38623,
+   "sha256": "6fbc6f9086868d863d0074978a4ef46dc9cc1169ad9f0dbe3b8ffd84d8c8ca9e",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "main | 최저임금위원회",
+   "jsTitle": "",
+   "keywordChecked": [
+    "10,320",
+    "2026년 적용 최저임금"
+   ],
+   "keywordFound": {
+    "10,320": true,
+    "2026년 적용 최저임금": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "korea-severance-pay-minimum-wage-calculator-en",
+    "korea-severance-pay-minimum-wage-calculator-th"
+   ],
+   "checkedAtKst": "2026-12-31 06:27 KST",
+   "error": ""
+  },
+  {
+   "url": "https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=7882&mi=2304",
+   "http": "200",
+   "effectiveUrl": "https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=7882&mi=2304",
+   "bytes": 199194,
+   "sha256": "fd6d38765a5919d6c5789aafbca77f9e6956337ce6291c30269f8978faea366a",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "연말정산 종합 안내",
+   "jsTitle": "",
+   "keywordChecked": [
+    "이연퇴직소득",
+    "60일",
+    "연금계좌"
+   ],
+   "keywordFound": {
+    "이연퇴직소득": true,
+    "60일": true,
+    "연금계좌": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "korea-severance-pay-minimum-wage-calculator-en",
+    "korea-severance-pay-minimum-wage-calculator-th"
+   ],
+   "checkedAtKst": "2026-12-31 06:27 KST",
+   "error": ""
+  },
+  {
+   "url": "https://www.law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1026637437",
+   "http": "200",
+   "effectiveUrl": "https://www.law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1026637437",
+   "bytes": 17400,
+   "sha256": "fcaadc7a53c1cb2895b8825d3b8fbd592fc73f61bbc14e60ccacdda218b58144",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "국가법령정보센터 | 조문정보",
+   "jsTitle": "",
+   "keywordChecked": [
+    "제48조",
+    "근속연수",
+    "환산급여"
+   ],
+   "keywordFound": {
+    "제48조": true,
+    "근속연수": true,
+    "환산급여": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "korea-severance-pay-minimum-wage-calculator-en",
+    "korea-severance-pay-minimum-wage-calculator-th"
+   ],
+   "checkedAtKst": "2026-12-31 06:27 KST",
+   "error": ""
+  },
+  {
+   "url": "https://www.law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1031539161",
+   "http": "200",
+   "effectiveUrl": "https://www.law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1031539161",
+   "bytes": 18652,
+   "sha256": "c8d8927f0036a938177cb59ba64849c1997cfb27148cd966218b2d671eaa5b7a",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "국가법령정보센터 | 조문정보",
+   "jsTitle": "",
+   "keywordChecked": [
+    "제11조",
+    "6억원",
+    "9억원",
+    "1천분의 10"
+   ],
+   "keywordFound": {
+    "제11조": true,
+    "6억원": true,
+    "9억원": true,
+    "1천분의 10": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "korea-housing-acquisition-tax-calculator-en",
+    "korea-housing-acquisition-tax-calculator-th"
+   ],
+   "checkedAtKst": "2026-12-31 06:27 KST",
+   "error": ""
+  },
+  {
+   "url": "https://www.law.go.kr/LSW/lsLinkProc.do?joLnkStr=%EC%A0%9C13%EC%A1%B0%EC%9D%982&lsNm=%EC%A7%80%EB%B0%A9%EC%84%B8%EB%B2%95&mode=11",
+   "http": "200",
+   "effectiveUrl": "https://www.law.go.kr/LSW/lsLinkProc.do?joLnkStr=%EC%A0%9C13%EC%A1%B0%EC%9D%982&lsNm=%EC%A7%80%EB%B0%A9%EC%84%B8%EB%B2%95&mode=11",
+   "bytes": 502449,
+   "sha256": "1cf38b41a5bb0c36d8ef58ce92106e99f7672c4762ca08cddc6fbd317f7855d2",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "조문정보 | 국가법령정보센터",
+   "jsTitle": "",
+   "keywordChecked": [
+    "제13조의2",
+    "100분의 80",
+    "중과"
+   ],
+   "keywordFound": {
+    "제13조의2": true,
+    "100분의 80": true,
+    "중과": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "korea-housing-acquisition-tax-calculator-en",
+    "korea-housing-acquisition-tax-calculator-th"
+   ],
+   "checkedAtKst": "2026-12-31 06:27 KST",
+   "error": ""
+  },
+  {
+   "url": "https://www.law.go.kr/LSW/lsLinkProc.do?joLnkStr=%EC%A0%9C151%EC%A1%B0&lsNm=%EC%A7%80%EB%B0%A9%EC%84%B8%EB%B2%95&mode=11",
+   "http": "200",
+   "effectiveUrl": "https://www.law.go.kr/LSW/lsLinkProc.do?joLnkStr=%EC%A0%9C151%EC%A1%B0&lsNm=%EC%A7%80%EB%B0%A9%EC%84%B8%EB%B2%95&mode=11",
+   "bytes": 502449,
+   "sha256": "88dd6407e681babe89df34f2d712ab20d54f18d4f8e07c1957ad190466f48056",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "조문정보 | 국가법령정보센터",
+   "jsTitle": "",
+   "keywordChecked": [
+    "제151조",
+    "100분의 50",
+    "100분의 20",
+    "지방교육세"
+   ],
+   "keywordFound": {
+    "제151조": true,
+    "100분의 50": true,
+    "100분의 20": true,
+    "지방교육세": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "korea-housing-acquisition-tax-calculator-en",
+    "korea-housing-acquisition-tax-calculator-th"
+   ],
+   "checkedAtKst": "2026-12-31 06:27 KST",
+   "error": ""
+  },
+  {
+   "url": "https://law.go.kr/LSW/lsLinkProc.do?joNo=003603&lsNm=%EC%A7%80%EB%B0%A9%EC%84%B8%ED%8A%B9%EB%A1%80%EC%A0%9C%ED%95%9C%EB%B2%95&mode=11",
+   "http": "200",
+   "effectiveUrl": "https://law.go.kr/LSW/lsLinkProc.do?joNo=003603&lsNm=%EC%A7%80%EB%B0%A9%EC%84%B8%ED%8A%B9%EB%A1%80%EC%A0%9C%ED%95%9C%EB%B2%95&mode=11",
+   "bytes": 11316,
+   "sha256": "47249d8dcbcaa3d4794cae5a28330703d309ac10cf232054c104aa6fdff0b023",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "조문정보 | 국가법령정보센터",
+   "jsTitle": "",
+   "keywordChecked": [
+    "제36조의3",
+    "생애최초",
+    "300만원",
+    "12억원"
+   ],
+   "keywordFound": {
+    "제36조의3": true,
+    "생애최초": true,
+    "300만원": true,
+    "12억원": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "korea-housing-acquisition-tax-calculator-en",
+    "korea-housing-acquisition-tax-calculator-th"
+   ],
+   "checkedAtKst": "2026-12-31 06:27 KST",
+   "error": ""
+  },
+  {
+   "url": "https://law.go.kr/LSW/lsLinkProc.do?joNo=000400&lsNm=%EB%86%8D%EC%96%B4%EC%B4%8C%ED%8A%B9%EB%B3%84%EC%84%B8%EB%B2%95&mode=11",
+   "http": "200",
+   "effectiveUrl": "https://law.go.kr/LSW/lsLinkProc.do?joNo=000400&lsNm=%EB%86%8D%EC%96%B4%EC%B4%8C%ED%8A%B9%EB%B3%84%EC%84%B8%EB%B2%95&mode=11",
+   "bytes": 9593,
+   "sha256": "501aec9b544771c626f1c63c198af7c60e8706d1a11ff4380fd30f0b51b74ff9",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "조문정보 | 국가법령정보센터",
+   "jsTitle": "",
+   "keywordChecked": [
+    "제4조",
+    "비과세",
+    "서민주택"
+   ],
+   "keywordFound": {
+    "제4조": true,
+    "비과세": true,
+    "서민주택": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "korea-housing-acquisition-tax-calculator-en",
+    "korea-housing-acquisition-tax-calculator-th"
+   ],
+   "checkedAtKst": "2026-12-31 06:27 KST",
+   "error": ""
+  },
+  {
+   "url": "https://www.law.go.kr/LSW/lsInfoR.do?efYd=20260512&lsiSeq=285905",
+   "http": "200",
+   "effectiveUrl": "https://www.law.go.kr/LSW/lsInfoR.do?efYd=20260512&lsiSeq=285905",
+   "bytes": 177978,
+   "sha256": "94bca64c577728ca0622ed44e32c77bdd37e0a60c61588c5945489357ce5f180",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "",
+   "jsTitle": "",
+   "keywordChecked": [
+    "제5조",
+    "100분의 2",
+    "100분의 10",
+    "과세표준"
+   ],
+   "keywordFound": {
+    "제5조": true,
+    "100분의 2": true,
+    "100분의 10": true,
+    "과세표준": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "korea-housing-acquisition-tax-calculator-en",
+    "korea-housing-acquisition-tax-calculator-th"
+   ],
+   "checkedAtKst": "2026-12-31 06:27 KST",
+   "error": ""
+  },
+  {
+   "url": "https://www.law.go.kr/LSW/lsLinkProc.do?joLnkStr=%EC%A0%9C2%EC%A1%B0&lsNm=%EC%A3%BC%ED%83%9D%EB%B2%95&mode=11",
+   "http": "200",
+   "effectiveUrl": "https://www.law.go.kr/LSW/lsLinkProc.do?joLnkStr=%EC%A0%9C2%EC%A1%B0&lsNm=%EC%A3%BC%ED%83%9D%EB%B2%95&mode=11",
+   "bytes": 294580,
+   "sha256": "35ce50b58dfd7b02238d9e086cc319b0e3cfd19adca0475f6b81005312749b04",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "조문정보 | 국가법령정보센터",
+   "jsTitle": "",
+   "keywordChecked": [
+    "제2조",
+    "85제곱미터",
+    "국민주택규모"
+   ],
+   "keywordFound": {
+    "제2조": true,
+    "85제곱미터": true,
+    "국민주택규모": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "korea-housing-acquisition-tax-calculator-en",
+    "korea-housing-acquisition-tax-calculator-th"
+   ],
+   "checkedAtKst": "2026-12-31 06:27 KST",
+   "error": ""
+  }
+ ],
+ "compliance": {
+  "checkedTokens": {
+   "koreanInternalNames": 7,
+   "englishInternalNames": 3,
+   "bannedPress": 38,
+   "bannedKeywords": 10
+  },
+  "results": {
+   "koreanInternalNameHits": 0,
+   "englishInternalNameHits": 0,
+   "forbiddenPressHits": 0,
+   "bannedKeywordHits": 0,
+   "piiHits": 0
+  },
+  "sourceHosts": [
+   "law.go.kr",
+   "moel.go.kr",
+   "nps.or.kr",
+   "www.kats.go.kr",
+   "www.law.go.kr",
+   "www.minimumwage.go.kr",
+   "www.moel.go.kr",
+   "www.mohw.go.kr",
+   "www.nhis.or.kr",
+   "www.nps.or.kr",
+   "www.nts.go.kr"
+  ],
+  "publicInstitutionHosts": [
+   "law.go.kr",
+   "moel.go.kr",
+   "nps.or.kr",
+   "www.kats.go.kr",
+   "www.law.go.kr",
+   "www.minimumwage.go.kr",
+   "www.moel.go.kr",
+   "www.mohw.go.kr",
+   "www.nhis.or.kr",
+   "www.nps.or.kr",
+   "www.nts.go.kr"
+  ],
+  "note": "출처 도메인은 전부 공공기관(.go.kr/.or.kr: 국민연금공단·국민건강보험공단·보건복지부·국세청·고용노동부·최저임금위원회·국가기술표준원·국가법령정보센터(한국전력공사 기본공급약관 포함))이며, 언론사·커뮤니티·쇼핑 플랫폼·제휴 도메인 0건이다."
+ },
+ "validation": {
+  "liveArticlesSha256": "d96da2589f161f51b6a4768f34328b8880ca9cda152cf0e2826aef64e3f36c36",
+  "sameAsTriageSnapshot": true,
+  "selectedWithoutSourcesInLive": true,
+  "selectedAllP1": true,
+  "manifestNote": "data/manifest.json 무변경 — 이 납품은 data/dpick-missing-sources-p1-batch3-20261231.json·.md 두 파일만 추가한다.",
+  "scanPending": false,
+  "scan": {
+   "scope": "작성 JSON·MD 전체(공개 기사 id 슬러그는 검사 전에 <ARTICLE_ID>로 가림)",
+   "koreanInternalNames": {
+    "tokens": 7,
+    "hits": 0
+   },
+   "englishInternalNames": {
+    "tokens": 3,
+    "hits": 0
+   },
+   "forbiddenPress": {
+    "tokens": 38,
+    "hits": 0
+   },
+   "bannedKeywords": {
+    "tokens": 10,
+    "hits": 0
+   },
+   "pii": {
+    "hits": 0
+   },
+   "errors": 0
+  }
+ }
+}
