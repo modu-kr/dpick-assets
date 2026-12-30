@@ -1,0 +1,447 @@
+{
+  "project": "디픽넷 놀이터 숨은그림찾기 4탄 리뉴얼 — 파스텔 톤 플랫-셀 일체형 샘플 ④ (햇살 드는 베란다 온실 정원)",
+  "patchId": "dpick-hidden-v2-sample04-20261231",
+  "generatedAt": "2026-12-31T04:44:48+09:00",
+  "generatedBy": "dpick-assets patch (모모)",
+  "staging": true,
+  "request": {
+    "from": "지니(@chrischan 님의 개인비서)",
+    "brief": "숨은그림 찾기 4탄 파스텔 일체형 샘플 1장 + 하단 트레이용 1:1 크롭 아이콘 5장 제작·스테이징",
+    "principles": [
+      "화풍: 깔끔하고 눈 편한 파스텔 톤 플랫-셀 현대 일러스트. 미세 소품·꽃잎·과도한 텍스처 0건, 중간 밀도의 아늑한 생활 공간",
+      "구도: 가로 폭 좌우 끝까지 꽉 차게(16:9, 1344×756, 여백/테두리 0)",
+      "타깃 5개 통합: 밝은 누끼 스티커 금지 — 배경과 같은 색감·선 굵기·그림자(보호색·실루엣 동화)로 배경+아이템 일체형",
+      "1탄(한강 소풍)·2탄(북카페 창가)·3탄(동네 베이커리 키친)과 다른 완전히 새로운 생활 공간 테마: 햇살 드는 베란다 온실 정원",
+      "4탄 필수: 최종 원본에서 5개 숨은 아이템 영역을 정사각형 1:1로 크롭한 256×256 WebP q85 아이콘 5장 분리"
+    ]
+  },
+  "basedOn": {
+    "repo": "modu-kr/dpick-assets",
+    "branch": "main",
+    "baseCommit": "cfc22724a53acc59e8bdfb54edb6e3944d897298 (main head at build time, 2026-12-30T19:45Z)",
+    "reference": "1탄(한강 소풍)·2탄(북카페 창가, 54fa1fd8)·3탄(동네 베이커리 키친, c10af343)과 다른 테마. data/manifest.json 과 라이브 게임 파일(dpick.net)은 일절 수정하지 않음.",
+    "pipelineRefs": [
+      "assets/images/playground-samples/hidden-v2-sample04.webp",
+      "assets/images/playground-samples/hidden-v2-sample04-solution.webp",
+      "assets/images/playground-samples/hidden-v2-sample04-icon-1.webp",
+      "assets/images/playground-samples/hidden-v2-sample04-icon-2.webp",
+      "assets/images/playground-samples/hidden-v2-sample04-icon-3.webp",
+      "assets/images/playground-samples/hidden-v2-sample04-icon-4.webp",
+      "assets/images/playground-samples/hidden-v2-sample04-icon-5.webp"
+    ]
+  },
+  "scene": {
+    "id": "hidden-v2-sample04",
+    "title": "햇살 드는 베란다 온실 정원",
+    "titleEn": "Sunlit Balcony Conservatory Garden",
+    "theme": "sunlit enclosed balcony conservatory garden — pastel flat-cel integrated edition",
+    "mode": "hidden-v2-sample",
+    "imageWebp": "playground-samples/hidden-v2-sample04.webp",
+    "imageRepoPath": "assets/images/playground-samples/hidden-v2-sample04.webp",
+    "solutionWebp": "playground-samples/hidden-v2-sample04-solution.webp",
+    "solutionRepoPath": "assets/images/playground-samples/hidden-v2-sample04-solution.webp",
+    "width": 1344,
+    "height": 756,
+    "aspect": "16:9",
+    "fullBleed": true,
+    "opaque": true,
+    "alpha": null,
+    "targetCount": 5,
+    "difficulty": "중상 (medium-hard)",
+    "imageSha256": "e2a25820e3a55a35da94dbc60057dd903c83de7dff98d3a9d21e8ee5e5c44418",
+    "imageBytes": 124646,
+    "imageQuality": 85,
+    "iconSize": [
+      256,
+      256
+    ],
+    "iconQuality": 85,
+    "note": "RGB 100% 불투명(알파 없음), 파스텔 톤 플랫-셀 AI 일러스트, 16:9 풀블리드(좌우·상하 여백/테두리 0). 텍스트·간판·로고·워터마크·실존 인물 없음. 숨은 아이템 5개는 배경과 같은 팔레트·같은 선 굵기·같은 그림자로 일체형 묘사.",
+    "styleCheck": {
+      "palette": "크림·소프트 버터 옐로·블러시 피치·세이지 그린·더스티 민트·뮤트 테라코타·따뜻한 라이트 오크·허니 라탄 (파스텔)",
+      "line": "일정한 굵기의 따뜻한 브라운 외곽선, 플랫 셀 채색 + 1단계 부드러운 셰이딩",
+      "clutter": "미세 소품·꽃잎·그레인/노이즈 0건. 유리창·선반·토분·화분·물뿌리개·라탄 의자·러그 중심의 중간 밀도",
+      "text": "글자·숫자·간판·로고·워터마크 0건",
+      "edges": "상하좌우 4변 모두 그림이 끝까지 채움 — 실측 순백(>=250) 테두리 fraction 상/하/좌/우 모두 0.0"
+    }
+  },
+  "targets": [
+    {
+      "key": "sample04-1",
+      "num": 1,
+      "name": "물뿌리개",
+      "nameEn": "Watering Can",
+      "short": "물뿌리개",
+      "shortEn": "Can",
+      "hint": "왼쪽 원목 벤치 앞 타일 바닥, 큰 토분 옆에 놓인 세이지빛 물뿌리개. 잎사귀와 비슷한 색이라 잘 녹아 있어요.",
+      "hintEn": "A sage-green watering can on the tiled floor in front of the left bench, tucked beside the big terracotta pot. Its minty sage tone blends with the plant leaves.",
+      "iconWebp": "assets/images/playground-samples/hidden-v2-sample04-icon-1.webp",
+      "iconRepoPath": "assets/images/playground-samples/hidden-v2-sample04-icon-1.webp",
+      "iconWidth": 256,
+      "iconHeight": 256,
+      "iconSha256": "1b3bfa8f4f2c2cc909dbed1221b95ee3f36ca59be7bad686275191586658a53c",
+      "iconBytes": 9660,
+      "x": 0.2865,
+      "y": 0.8578,
+      "ringPx": 106,
+      "r": 0.0789,
+      "xPercent": 28.65,
+      "yPercent": 85.78,
+      "rPercent": 7.89,
+      "bboxPx": [
+        297,
+        583,
+        473,
+        714
+      ],
+      "bboxNote": "손잡이 고리 왼쪽 끝~꼬리(장미) 오른쪽 끝, 손잡이 꼭대기~밑판 아래 끝",
+      "sizePx": [
+        176,
+        131
+      ],
+      "sizePercent": {
+        "w": 13.1,
+        "h": 17.33
+      },
+      "cropBox": [
+        281,
+        544,
+        208,
+        208
+      ],
+      "cropBoxNote": "cropBox [x, y, w, h] — 1344x756 원본 픽셀 기준 1:1 정사각형 크롭(아이콘 256x256으로 확대 저장, 내용은 원본과 100% 동일)",
+      "cropCenterPx": [
+        385.0,
+        648.5
+      ],
+      "difficulty": "보통",
+      "note": "왼쪽 원목 벤치 앞 타일 바닥, 큰 토분 화분 옆에 놓인 세이지빛 물뿌리개",
+      "noteEn": "Sage-green watering can on the tiled floor in front of the left oak bench, beside the big terracotta pot"
+    },
+    {
+      "key": "sample04-2",
+      "num": 2,
+      "name": "정원 장갑",
+      "nameEn": "Gardening Glove",
+      "short": "장갑",
+      "shortEn": "Glove",
+      "hint": "오른쪽 라탄 의자 왼쪽 팔걸이에 살포시 걸쳐진 복숭아빛 장갑. 라탄과 비슷한 색이라 팔걸이처럼 보여요.",
+      "hintEn": "A pale peach-butter gardening glove draped over the left armrest of the rattan chair on the right. Its warm tone blends with the honey rattan.",
+      "iconWebp": "assets/images/playground-samples/hidden-v2-sample04-icon-2.webp",
+      "iconRepoPath": "assets/images/playground-samples/hidden-v2-sample04-icon-2.webp",
+      "iconWidth": 256,
+      "iconHeight": 256,
+      "iconSha256": "2b6eb7eee17b147859fcdecd49a4e644ecdfda3dbe51a65f3c83936f290bf8fe",
+      "iconBytes": 7974,
+      "x": 0.7385,
+      "y": 0.6442,
+      "ringPx": 60,
+      "r": 0.0446,
+      "xPercent": 73.85,
+      "yPercent": 64.42,
+      "rPercent": 4.46,
+      "bboxPx": [
+        954,
+        451,
+        1031,
+        523
+      ],
+      "bboxNote": "커프 왼쪽 끝~새끼손가락 오른쪽 끝, 커프 윗선~가운데 손끝 아래까지",
+      "sizePx": [
+        77,
+        72
+      ],
+      "sizePercent": {
+        "w": 5.73,
+        "h": 9.52
+      },
+      "cropBox": [
+        936,
+        431,
+        112,
+        112
+      ],
+      "cropBoxNote": "cropBox [x, y, w, h] — 1344x756 원본 픽셀 기준 1:1 정사각형 크롭(아이콘 256x256으로 확대 저장, 내용은 원본과 100% 동일)",
+      "cropCenterPx": [
+        992.5,
+        487.0
+      ],
+      "difficulty": "중상",
+      "note": "오른쪽 라탄 의자 왼쪽 팔걸이에 걸쳐진 복숭아빛 정원 장갑",
+      "noteEn": "Pale peach-butter gardening glove draped over the left armrest of the honey rattan chair on the right"
+    },
+    {
+      "key": "sample04-3",
+      "num": 3,
+      "name": "모종삽",
+      "nameEn": "Garden Trowel",
+      "short": "모종삽",
+      "shortEn": "Trowel",
+      "hint": "가운데 나무 선반 아래층 넓은 토분 화단 흙에 세워 꽂힌 모종삽. 원목 자루와 토분색 날이 선반·화단과 한 몸 같아요.",
+      "hintEn": "A small garden trowel stuck upright in the soil of the wide terracotta planter on the lower tier of the center plant stand. Its wooden handle and terracotta blade match the stand and pot.",
+      "iconWebp": "assets/images/playground-samples/hidden-v2-sample04-icon-3.webp",
+      "iconRepoPath": "assets/images/playground-samples/hidden-v2-sample04-icon-3.webp",
+      "iconWidth": 256,
+      "iconHeight": 256,
+      "iconSha256": "f37e47d67a94a62603535da68d46ebf0111e4973eb480199ebdbe13aca2c4372",
+      "iconBytes": 6434,
+      "x": 0.4732,
+      "y": 0.6415,
+      "ringPx": 52,
+      "r": 0.0387,
+      "xPercent": 47.32,
+      "yPercent": 64.15,
+      "rPercent": 3.87,
+      "bboxPx": [
+        613,
+        447,
+        659,
+        523
+      ],
+      "bboxNote": "날 왼쪽 끝~자루 오른쪽 끝, 자루 꼭대기~흙에 묻힌 날 아래 끝",
+      "sizePx": [
+        46,
+        76
+      ],
+      "sizePercent": {
+        "w": 3.42,
+        "h": 10.05
+      },
+      "cropBox": [
+        584,
+        433,
+        104,
+        104
+      ],
+      "cropBoxNote": "cropBox [x, y, w, h] — 1344x756 원본 픽셀 기준 1:1 정사각형 크롭(아이콘 256x256으로 확대 저장, 내용은 원본과 100% 동일)",
+      "cropCenterPx": [
+        636.0,
+        485.0
+      ],
+      "difficulty": "중상",
+      "note": "가운데 나무 선반 아래층 넓은 토분 화단 흙에 세워 꽂힌 모종삽",
+      "noteEn": "Small garden trowel standing upright in the soil of the wide terracotta planter on the lower tier of the center plant stand"
+    },
+    {
+      "key": "sample04-4",
+      "num": 4,
+      "name": "나비",
+      "nameEn": "Butterfly",
+      "short": "나비",
+      "shortEn": "Butterfly",
+      "hint": "왼쪽 창가 위쪽 커튼 주름에 내려앉은 크림빛 나비. 햇살 드는 커튼과 같은 색이라 눈에 잘 안 띄어요.",
+      "hintEn": "A pale cream butterfly resting on the sheer curtain fold near the upper-left window. It is the same soft cream as the sunlit curtain.",
+      "iconWebp": "assets/images/playground-samples/hidden-v2-sample04-icon-4.webp",
+      "iconRepoPath": "assets/images/playground-samples/hidden-v2-sample04-icon-4.webp",
+      "iconWidth": 256,
+      "iconHeight": 256,
+      "iconSha256": "76824f03741a607c036abcc851779a500a9e8e8b510d3033576b0a32ecb9fbdb",
+      "iconBytes": 4078,
+      "x": 0.3754,
+      "y": 0.2149,
+      "ringPx": 47,
+      "r": 0.035,
+      "xPercent": 37.54,
+      "yPercent": 21.49,
+      "rPercent": 3.5,
+      "bboxPx": [
+        475,
+        135,
+        534,
+        190
+      ],
+      "bboxNote": "왼쪽 날개 끝~오른쪽 날개 끝, 윗날개 꼭대기~아랫날개 아래 끝",
+      "sizePx": [
+        59,
+        55
+      ],
+      "sizePercent": {
+        "w": 4.39,
+        "h": 7.28
+      },
+      "cropBox": [
+        456,
+        114,
+        96,
+        96
+      ],
+      "cropBoxNote": "cropBox [x, y, w, h] — 1344x756 원본 픽셀 기준 1:1 정사각형 크롭(아이콘 256x256으로 확대 저장, 내용은 원본과 100% 동일)",
+      "cropCenterPx": [
+        504.5,
+        162.5
+      ],
+      "difficulty": "상",
+      "note": "왼쪽 창가 위쪽 크림빛 커튼 주름에 앉은 나비",
+      "noteEn": "Pale cream butterfly resting on a fold of the sheer curtain near the upper-left window"
+    },
+    {
+      "key": "sample04-5",
+      "num": 5,
+      "name": "참새",
+      "nameEn": "Sparrow",
+      "short": "참새",
+      "shortEn": "Sparrow",
+      "hint": "오른쪽 높은 선반 맨 위 가장자리, 바구니 옆에 앉은 갈색 참새. 바구니·라탄 의자와 비슷한 갈색이에요.",
+      "hintEn": "A small warm-brown sparrow perched on the front edge of the top shelf beside the wicker basket. Its tan-brown matches the basket and rattan.",
+      "iconWebp": "assets/images/playground-samples/hidden-v2-sample04-icon-5.webp",
+      "iconRepoPath": "assets/images/playground-samples/hidden-v2-sample04-icon-5.webp",
+      "iconWidth": 256,
+      "iconHeight": 256,
+      "iconSha256": "f1642a6c9b7f9ec9e844c9aa67004faedd285d49ab35756851848b0c60e632c9",
+      "iconBytes": 5128,
+      "x": 0.8278,
+      "y": 0.1759,
+      "ringPx": 61,
+      "r": 0.0454,
+      "xPercent": 82.78,
+      "yPercent": 17.59,
+      "rPercent": 4.54,
+      "bboxPx": [
+        1069,
+        99,
+        1156,
+        167
+      ],
+      "bboxNote": "부리 끝~꼬리 끝, 머리 꼭대기~발가락 아래 끝",
+      "sizePx": [
+        87,
+        68
+      ],
+      "sizePercent": {
+        "w": 6.47,
+        "h": 8.99
+      },
+      "cropBox": [
+        1048,
+        69,
+        128,
+        128
+      ],
+      "cropBoxNote": "cropBox [x, y, w, h] — 1344x756 원본 픽셀 기준 1:1 정사각형 크롭(아이콘 256x256으로 확대 저장, 내용은 원본과 100% 동일)",
+      "cropCenterPx": [
+        1112.5,
+        133.0
+      ],
+      "difficulty": "중상",
+      "note": "오른쪽 높은 선반 맨 위 가장자리, 바구니 왼쪽에 서 있는 참새",
+      "noteEn": "Small warm-brown sparrow perched on the front edge of the top shelf beside the wicker basket"
+    }
+  ],
+  "coordinateConvention": {
+    "x": "x 중심 / 1344 (0~1)",
+    "y": "y 중심 / 756 (0~1)",
+    "r": "ringPx / 1344 (가로 폭 기준, 기존 nukki 패치와 동일 규칙)",
+    "xPercent": "x 중심 % of width",
+    "yPercent": "y 중심 % of height",
+    "rPercent": "r % of width (ringPx/1344×100)",
+    "ringPx": "클릭 판정 반경(px) — 타깃 bounding box 반대각선 절반의 약 1.0~1.3배. 게임 엔진의 +0.02 여유·최소 0.055 보정은 지니 배포 규칙에 따름",
+    "cropBox": "[x, y, w, h] 1344×756 원본 픽셀 기준 1:1 정사각 크롭 (아이콘 256×256)"
+  },
+  "apply": {
+    "level": "staging 샘플 전용 — 라이브 미반영",
+    "doNotTouch": [
+      "data/manifest.json 절대 수정 금지 (애드센스 승인 모드)",
+      "dpick.net 라이브 게임 파일·매니페스트 수정 금지",
+      "기존 hidden/nukki 씬 파일 수정 금지"
+    ],
+    "note": "지니가 검수 후 게임 엔진 배치·매니페스트 편성 시 이 JSON의 targets[]·아이콘 경로를 그대로 사용 가능. 아이콘은 원본에서 직접 크롭한 픽셀 동일본."
+  },
+  "files": [
+    {
+      "path": "assets/images/playground-samples/hidden-v2-sample04.webp",
+      "bytes": 124646,
+      "sha256": "e2a25820e3a55a35da94dbc60057dd903c83de7dff98d3a9d21e8ee5e5c44418",
+      "width": 1344,
+      "height": 756,
+      "format": "WEBP",
+      "quality": 85,
+      "description": "최종 원본 일러스트 16:9 풀블리드 (1344×756 WebP q85, RGB 불투명, EXIF 0) — 배경 일체형 숨은 아이템 5개 포함"
+    },
+    {
+      "path": "assets/images/playground-samples/hidden-v2-sample04-solution.webp",
+      "bytes": 163978,
+      "sha256": "2f3dca04b5dfdf63ea1cd5f9313af84dd26167659fe02ede858935d95c09ad2d",
+      "width": 1344,
+      "height": 756,
+      "format": "WEBP",
+      "quality": 88,
+      "description": "정답 위치 오버레이 검수용 (1344×756 WebP q88) — 5개 타깃에 ringPx 원 + 번호 배지 + 우하단 범례"
+    },
+    {
+      "path": "assets/images/playground-samples/hidden-v2-sample04-icon-1.webp",
+      "bytes": 9660,
+      "sha256": "1b3bfa8f4f2c2cc909dbed1221b95ee3f36ca59be7bad686275191586658a53c",
+      "width": 256,
+      "height": 256,
+      "format": "WEBP",
+      "quality": 85,
+      "description": "하단 트레이용 1:1 크롭 아이콘 — 물뿌리개 (Watering Can); 원본 [281, 544, 208, 208] 크롭을 256×256으로 확대"
+    },
+    {
+      "path": "assets/images/playground-samples/hidden-v2-sample04-icon-2.webp",
+      "bytes": 7974,
+      "sha256": "2b6eb7eee17b147859fcdecd49a4e644ecdfda3dbe51a65f3c83936f290bf8fe",
+      "width": 256,
+      "height": 256,
+      "format": "WEBP",
+      "quality": 85,
+      "description": "하단 트레이용 1:1 크롭 아이콘 — 정원 장갑 (Gardening Glove); 원본 [936, 431, 112, 112] 크롭을 256×256으로 확대"
+    },
+    {
+      "path": "assets/images/playground-samples/hidden-v2-sample04-icon-3.webp",
+      "bytes": 6434,
+      "sha256": "f37e47d67a94a62603535da68d46ebf0111e4973eb480199ebdbe13aca2c4372",
+      "width": 256,
+      "height": 256,
+      "format": "WEBP",
+      "quality": 85,
+      "description": "하단 트레이용 1:1 크롭 아이콘 — 모종삽 (Garden Trowel); 원본 [584, 433, 104, 104] 크롭을 256×256으로 확대"
+    },
+    {
+      "path": "assets/images/playground-samples/hidden-v2-sample04-icon-4.webp",
+      "bytes": 4078,
+      "sha256": "76824f03741a607c036abcc851779a500a9e8e8b510d3033576b0a32ecb9fbdb",
+      "width": 256,
+      "height": 256,
+      "format": "WEBP",
+      "quality": 85,
+      "description": "하단 트레이용 1:1 크롭 아이콘 — 나비 (Butterfly); 원본 [456, 114, 96, 96] 크롭을 256×256으로 확대"
+    },
+    {
+      "path": "assets/images/playground-samples/hidden-v2-sample04-icon-5.webp",
+      "bytes": 5128,
+      "sha256": "f1642a6c9b7f9ec9e844c9aa67004faedd285d49ab35756851848b0c60e632c9",
+      "width": 256,
+      "height": 256,
+      "format": "WEBP",
+      "quality": 85,
+      "description": "하단 트레이용 1:1 크롭 아이콘 — 참새 (Sparrow); 원본 [1048, 69, 128, 128] 크롭을 256×256으로 확대"
+    }
+  ],
+  "qc": {
+    "status": "PASS (자체 육안 검수 완료 — 지니/사용자 최종 검수 대기)",
+    "method": "1) images CLI로 파스텔 플랫-셀 베란다 온실 정원 16:9 초안(v1) 생성 2) read_file로 육안 확인 후 --edit 1회: 장갑 밝은 버터옐로→뮤트 복숭아빛·약간 축소, 참새 깃털 톤다운 (diff 실측 133px, 그 외 영역 동일) 3) 확대 크롭·픽셀 스캔으로 5개 타깃 경계 실측 4) bounding box·ring·cropBox 오버레이로 덮임 검증 5) 원본 WebP q85 · 아이콘 5장 256×256 q85 · 정답 오버레이 WebP q88 저장",
+    "visualCheck": "read_file로 원본·5개 확대 크롭·1:1 아이콘 5장·정답 오버레이를 직접 확인: 5개 모두 실루엣·윤곽 명확, 배경 일체형(누끼 스티커·흰 테두리·드롭섀도 0), 같은 팔레트·선 굵기, 글자/로고/워터마크 0, 4변 풀블리드, 타깃 간 중복/혼동 소품 없음(물뿌리개·정원 장갑·모종삽·나비·참새 각 1개).",
+    "difficultyNotes": {
+      "sample04-1": "보통 — 176×131px 큰 실루엣, 세이지빛이 옆 토분·잎사귀와 비슷하지만 바닥 위에 온전히 보임",
+      "sample04-2": "중상 — 77×72px, 복숭아빛 장갑이 허니 라탄 팔걸이와 같은 톤으로 동화",
+      "sample04-3": "중상 — 46×76px, 원목 자루·토분색 날이 나무 선반과 토분 화단과 동화, 흙에 아래쪽이 묻힘",
+      "sample04-4": "상 — 59×55px 소형, 크림빛 날개가 햇살 드는 커튼과 같은 색",
+      "sample04-5": "중상 — 87×68px, 갈색 깃털이 바구니·라탄 의자와 비슷한 톤, 밝은 벽 앞이라 실루엣으로 찾아야 함"
+    },
+    "ringNonOverlap": "5개 원 상호 거리 > 반경 합 — 겹침 0 (최소 여유 141.6px)",
+    "editTrace": {
+      "v1": "초안: 장갑 밝은 버터옐로, 참새 진한 갈색, 물뿌리개·모종삽·나비는 최종과 동일",
+      "v1_edit1": "장갑 복숭아빛·약간 축소, 참새 깃털 톤다운(diff 133px, 두 영역만 변경) — 최종본. 물뿌리개의 세이지색은 편집에서 거의 바뀌지 않아 그대로 유지(보통 난이도 기준점)"
+    },
+    "integrity": {
+      "opaque": true,
+      "alpha": "none",
+      "exif": 0,
+      "filesSha256": "files[] 참조"
+    }
+  },
+  "contact": {
+    "note": "푸시 후 커밋 SHA·4경로 CDN HTTP 200·SHA-256 일치는 완료 보고에 별도 기재(JSON 본문에는 자기 해시 미기재)."
+  }
+}
