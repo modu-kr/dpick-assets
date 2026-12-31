@@ -1,11 +1,11 @@
 # 🇨🇳 dpick.net 中文（简体）/zh/ 检索扩充 第一批 落地页数据包 — 스테이징
 
-- **packId**: `dpick-zh-expansion-pack1-20270101` · **schema**: `dpick-pack/zh-expansion-pack1-v1` · **version** 1.0.0
-- **생성**: 2027-01-01 04:40 KST · **기준일**: 2027-01-01 · **상태**: staging-only
-- **근거**: 다국어 SEO 실측 감사(tmpwork/dpick-i18n-seo-audit-20261231.md) P0-1(다국어 검색 확장) — 일본어(/ja/) 다음 우선순위인 중국어 간체(/zh/) 확장 1차 팩 스테이징
+- **packId**: `dpick-zh-expansion-pack1-20270101` · **schema**: `dpick-pack/zh-expansion-pack1-v1` · **version** 1.1.0
+- **생성**: 2027-01-01 04:47 KST · **기준일**: 2027-01-01 · **상태**: staging-only
+- **근거**: 다국어 SEO 감사(tmpwork/dpick-i18n-seo-audit-20261231.md) P0-1(다국어 검색 확장) — 일본어(/ja/) 다음 우선순위인 중국어 간체(/zh/) 확장 1차 팩 스테이징
 - **라이브**: 무변경. `dpick.net`·`data/manifest.json` 무변경, `modu-kr/dpick-assets` main에 두 파일만 추가하는 스테이징 커밋.
 - **짝 파일**: `data/dpick-zh-expansion-pack1-20270101.json` (schema `dpick-pack/zh-expansion-pack1-v1`)
-- **스냅샷**: 라이브 빌드 마커 `v20261230a193`, 2027-01-01 04:08~04:35 KST GET 확인
+- **스냅샷**: 라이브 빌드 마커 `v20261230a193`, 2027-01-01 04:44~04:46 KST GET 확인
 
 ## 1. 한눈에
 
@@ -23,12 +23,12 @@
 
 | 신규 zh URL | title(자) | ≤60 | description(자) | ≤155 | 본문 글자 | 표 | FAQ | 출처 |
 |---|---:|---|---:|---|---:|---:|---:|---:|
-| `/zh/esim-korea` | 49 | OK | 115 | OK | 5727 | 2 | 7 | 28 |
+| `/zh/esim-korea` | 49 | OK | 115 | OK | 5730 | 2 | 7 | 28 |
 | `/zh/incheon-airport-to-seoul` | 33 | OK | 152 | OK | 6832 | 3 | 7 | 13 |
 | `/zh/korea-convenience-store-guide` | 44 | OK | 110 | OK | 4273 | 3 | 7 | 12 |
-| `/zh/korea-shopping-tax-refund` | 42 | OK | 128 | OK | 5048 | 4 | 7 | 12 |
-| `/zh/korea-grand-sale-2027` | 33 | OK | 118 | OK | 2783 | 3 | 8 | 7 |
-| `/zh/calc/living-cost` (스펙) | 33 | OK | 105 | OK | — | — | 8 | 49 |
+| `/zh/korea-shopping-tax-refund` | 42 | OK | 128 | OK | 5074 | 4 | 7 | 12 |
+| `/zh/korea-grand-sale-2027` | 33 | OK | 118 | OK | 2906 | 3 | 8 | 7 |
+| `/zh/calc/living-cost` (스펙) | 33 | OK | 105 | OK | — | — | 8 | 45 |
 
 ## 2. 규격과 주의
 
@@ -39,7 +39,7 @@
 - **날짜**: 신규 zh 페이지 `datePublished`·`dateModified` = `2027-01-01T00:00:00+09:00`, `isBasedOn`에 ko 원본 URL.
 - **이미지**: 기존 실사 WebP 재사용(신규 이미지 0). 단, Article JSON-LD 이미지는 200이 확인된 단일 경로로 넣었다(아래 6장 참고).
 - **내부링크**: 이 팩에서 zh 페이지가 생기는 6개 URL과 `/zh/`만 연결한다. zh가 없는 `korea-transport`·`korea-travel-insurance`·`start-korea`는 404를 막기 위해 한국어 URL 유지.
-- **컴플라이언스**: 가격 단정 표현·금지 주제 계열·거주지명·PII·내부 명칭 0건(검사어 목록은 JSON `verification.compliance`). 제휴 고지(eSIM·생활비 페이지만 제휴 링크) 문구 유지, 그랜드세일·공항·편의점·세금환급은 "제휴 링크 없음" 명시.
+- **컴플라이언스**: 가격 단정 표현·금지 주제 계열·거주지명(ko·zh)·PII·내부 명칭 0건(검사어 목록은 JSON `verification.compliance`). 영문 검사어 Gwangju·gjcity는 원문 상속 공공기관 출처 1건만 예외로 명시. 제휴 고지(eSIM·생활비 페이지만 제휴 링크) 문구 유지, 그랜드세일·공항·편의점·세금환급은 "제휴 링크 없음" 명시.
 
 ## 3. 가이드 5종 초안 (zh)
 
@@ -163,12 +163,14 @@
   - 원문 키 목록: `tmpwork/i18n-zh-20261224/calculators.json + ui.json (ko key → zh value)`
   - 커버리지: ko living-cost 177개 라인 중 99개 라인(제목·설명·FAQ·표 셀·본문) 키 일치 확인 (2027-01-01)
   - 섹션 제목(ko→zh, 12개): 한 달 생활비 계산 순서→月生活费计算顺序 / 2026년 최저임금과 급여 공제→2026年最低工资与工资扣除 / 주거비 — 월세·관리비·보증금→居住费 — 月租·管理费·保证金 / 전기·가스·수도·휴대폰·교통→电·燃气·自来水·手机·交通 / 해외송금 — 수수료보다 최종 수취액→海外汇款 — 比手续费更看最终到账额 / 월급 250만원·서울 원룸 가정 예시→月薪250万韩元·首尔单间假定示例 / 공식 확인처→官方确认处 / 꼭 확인하세요→请务必确认 / 자주 묻는 질문→常见问题 / 공식 출처→官方来源 / 관련 계산기→相关计算器 / 함께 보면 좋은 가이드→推荐一起查看的指南
-- **FAQPage JSON-LD 8문항**: Q1~Q5, Q7, Q8은 기존 zh 사전 값과 동일. Q6은 태국 노선 전용 문구를 중국 노선 질문으로 교체(아래 주의).
+- **FAQPage JSON-LD 8문항**: Q1~Q5·Q8은 기존 zh 사전 값과 동일. Q6은 중국 노선 질문으로 교체, Q7은 태국 국적 기준 문장을 제거해 국적 특정 없는 일반 안내로 수정(아래 주의).
 - **⚠ 중국 노선 주의**: ko·en·th 3개 언어 본문의 해외송금 섹션은 '한국→태국' 노선 전용 수치(E9pay 태국 계좌송금 건당 5,000원, 신한은행 100바트 송금, KB 764회차 태국 바트 환율 등)를 담고 있다. 중국어 독자에게는 '한국→중국' 노선이 필요하다.
   - 재사용 가능한 확인 사실: Hanpass: 수수료 무료~건당 최대 5,000원(국가·수취 방법에 따라 다름, 앱에서 확인), 평균 약 3분, 중개·수취 수수료 없음 / WireBarley: 2026-09-08 보도 기준 한국발 50만원 이상 수수료 면제·50만원 미만 최대 5,000원, 한국에서 중국·태국·인도 송금 실시간 처리(보도) / SentBe: 외국인·한국 국적 비거주자 건당 US$5,000·연 US$50,000 한도 / Wise: 한국 원화 계좌에서 외화로 직접 송금 불가 / 송금 비용은 수수료+환율 스프레드+수취 수수료 3부분 → 최종 수취액·실효 환율 비교
-  - 발행 전 재확인: 한국→중국 노선 각 서비스(한패스·WireBarley·E9pay·SentBe·은행)의 공식 수수료·한도·환율 페이지를 발행 전에 다시 확인해 zh 본문 표를 중국 노선 수치로 교체 / E9pay 중국 노선 수수료/한도 수치 미확보 / 은행별 중국 노선 수수료·환율 수치 미확보(KB 764회차는 태국 바트 기준이므로 삭제)
+  - 발행 전 재확인: 한국→중국 노선 각 서비스(한패스·WireBarley·E9pay·SentBe·은행)의 공식 수수료·한도·환율 페이지를 발행 전에 다시 확인해 zh 본문 표를 중국 노선 수치로 교체 / E9pay 중국 노선 수수료/한도 수치 미확보 / 은행별 중국 노선 수수료·환율 수치 미확보(KB 764회차는 태국 바트 기준이므로 삭제) / 제외한 태국 노선 전용 출처 4건(WireBarley Thailand·Hanpass Thailand·KB 태국 바트 환율·신한 100바트) 대신 중국 노선 공식 페이지로 sources·표를 함께 교체 확인
   - 상태: zh FAQ Q6·메타 설명은 확인된 일반 사실만으로 작성했다. 해외송금 섹션의 중국 노선 수치를 채우기 전에는 zh 페이지의 해외송금 표를 발행하지 말고, ko/en/th 요금표를 그대로 번역해 쓰지 않는다.
-- **주의 문구 5개**·**공식 출처 49개**(원문 그대로, 중국 노선 아님)
+- **관련 zh 가이드 5개**: [韩国 eSIM 对比 — 价格与开通方法](/zh/esim-korea) / [仁川机场到首尔 — 按到达时间选交通方式](/zh/incheon-airport-to-seoul) / [韩国便利店指南 — T-money 购买充值与即时退税](/zh/korea-convenience-store-guide) / [韩国购物退税指南 — Olive Young、免税店与退税额度](/zh/korea-shopping-tax-refund) / [2027 韩国购物季 — 53 天优惠指南](/zh/korea-grand-sale-2027)
+- **관련 zh 계산기 0개**: 없음(zh 계산기 페이지 신설 전까지 비움)
+- **주의 문구 5개**·**공식 출처 45개**(원문 상속, 중국 노선 수치 아님). 태국 노선 전용 출처 4건은 `excludedThailandSources`로 분리(중국 노선 발행 전 ZH-1 재확인 필요).
 
 ## 5. 반영 스니펫
 
@@ -260,12 +262,13 @@
 ```
 
 - 기존 페이지에는 `</nav>` 앞에 `<a href="/zh/<slug>" hreflang="zh" lang="zh-CN">简体中文</a>` 1줄 추가. ja 팩이 함께 들어오면 ja 링크를 zh 앞에 둔다.
-- ⚠ 그랜드세일 페이지는 전용 템플릿이라 `mp-langbar`가 없다(실측). zh 그랜드세일 페이지에 신설하고 기존 3개 언어 페이지에도 함께 넣어야 한다.
+- ⚠ 그랜드세일 페이지는 전용 템플릿이라 `mp-langbar`가 없다(2027-01-01 확인). zh 그랜드세일 페이지에 신설하고 기존 3개 언어 페이지에도 함께 넣어야 한다.
 
 ### 5-5. `/zh/` footer-guides (로컬라이즈 href)
 
 ```html
 <nav class="footer-guides" aria-label="DPick.net 内容·指南">
+        <span class="fg-title">DPick.net 内容</span>
         <a href="/playground">游乐园</a>
         <a href="/recipe">食谱</a>
         <a href="/hobby">爱好</a>
@@ -274,6 +277,7 @@
         <a href="/pickle">Pickle·Muse 邀请函</a>
       </nav>
       <nav class="footer-guides" aria-label="海外·韩国生活指南">
+        <span class="fg-title">海外·韩国生活指南</span>
         <a href="/zh/calc/living-cost">韩国月生活费计算</a>
         <a href="/zh/esim-korea">韩国eSIM比较</a>
         <a href="/korea-transport">仁川机场→首尔 交通·交通卡</a>
@@ -285,6 +289,7 @@
       </nav>
 ```
 
+- `fg-title` 섹션 제목 2줄(`DPick.net 内容`·`海外·韩国生活指南`)을 포함해 라이브 `/zh/` footer와 같은 구조다(2027-01-01 확인). 통째 교체용으로 써도 제목이 사라지지 않는다.
 - 치환 6건: `/calc/living-cost`→`/zh/calc/living-cost` / `/esim-korea`→`/zh/esim-korea` / `/incheon-airport-to-seoul`→`/zh/incheon-airport-to-seoul` / `/korea-shopping-tax-refund`→`/zh/korea-shopping-tax-refund` / `/korea-convenience-store-guide`→`/zh/korea-convenience-store-guide` / `/korea-grand-sale-2027`→`/zh/korea-grand-sale-2027`
 - 유지(2차 팩 대기) 3건: `/korea-transport`(仁川机场→首尔 交通·交通卡) / `/korea-travel-insurance`(韩国旅行者保险) / `/start-korea`(韩国首个90天清单)
 
@@ -316,8 +321,9 @@
 - **JSON-LD**: Article·BreadcrumbList·FAQPage 6개 페이지 모두 생성, FAQ 문항 수 /zh/esim-korea:7, /zh/incheon-airport-to-seoul:7, /zh/korea-convenience-store-guide:7, /zh/korea-shopping-tax-refund:7, /zh/korea-grand-sale-2027:8, /zh/calc/living-cost:8
 - **hreflang**: 신규 6개 + 기존 패치 18개, 코드 순서 `ko·th·en·zh·x-default` (ja 팩 반영 시 ja를 zh 앞에) — 역방향 누락 0 구조.
 - **금지어**: 0건 0 (가격 단정·내부 명칭 19개, 금지 주제 계열 8개, 거주지명 5개 검사)
+- **거주지명(영문)**: Gwangju·gjcity 검사 1건 — `livingCost.sources[8]` Gwangju City(공공기관 출처, 라이브 `/en/calc/living-cost` 상속) 1건만 예외로 명시. 거주지 노출 아님.
 - **PII**: 이메일 0·휴대전화 0·주민번호 0
-- **검사 범위**: 발행될 zh 문안 전체(가이드 5종 메타·본문·표·FAQ·출처 이름 + living-cost 스펙 + zh 스니펫 라벨) (34384자)
+- **검사 범위**: 발행될 zh 문안 전체(가이드 5종 메타·본문·표·FAQ·출처 이름 + living-cost 스펙 + zh 스니펫 라벨) (34370자)
 - **CDN 일치**: 푸시 후 raw@commit·jsDelivr@commit·jsDelivr@main·GitHub Pages 4경로 sha256 일치, `manifest.json` sha256 불변 확인 → `push_result.json`·`cdn_verification.json`
 
 ### 발견·수정 권장 (이 팩 범위 밖)
@@ -328,10 +334,10 @@
 
 ## 7. 열린 것
 
-- **ZH-1** living-cost 해외송금 섹션 중국 노선 수치 재확인(공식 페이지) — ['한국→중국 노선 각 서비스(한패스·WireBarley·E9pay·SentBe·은행)의 공식 수수료·한도·환율 페이지를 발행 전에 다시 확인해 zh 본문 표를 중국 노선 수치로 교체', 'E9pay 중국 노선 수수료/한도 수치 미확보', '은행별 중국 노선 수수료·환율 수치 미확보(KB 764회차는 태국 바트 기준이므로 삭제)']
+- **ZH-1** living-cost 해외송금 섹션 중국 노선 수치 재확인(공식 페이지) — ['한국→중국 노선 각 서비스(한패스·WireBarley·E9pay·SentBe·은행)의 공식 수수료·한도·환율 페이지를 발행 전에 다시 확인해 zh 본문 표를 중국 노선 수치로 교체', 'E9pay 중국 노선 수수료/한도 수치 미확보', '은행별 중국 노선 수수료·환율 수치 미확보(KB 764회차는 태국 바트 기준이므로 삭제)', '제외한 태국 노선 전용 출처 4건(WireBarley Thailand·Hanpass Thailand·KB 태국 바트 환율·신한 100바트) 대신 중국 노선 공식 페이지로 sources·표를 함께 교체 확인']
 - **ZH-2** korea-transport · korea-travel-insurance · start-korea 3종 zh 확장은 2차 팩 — 이번 footer·허브는 404 방지를 위해 이 3개 링크를 한국어 URL로 유지한다.
 - **ZH-3** ja 확장 팩과 hreflang 교차 — ja 팩의 /ja/<slug>가 같은 사이트맵에 들어오면 zh·ko·en·th 각 페이지 hreflang과 사이트맵에 ja 줄을 함께 추가한다.
 - **ZH-4** 그랜드세일 전용 템플릿에 mp-langbar 없음 — zh 그랜드세일 페이지에 언어 전환 컴포넌트를 신설하고 기존 ko/en/th 그랜드세일 페이지에도 추가.
-- **ZH-5** 기존 3개 가이드 + living-cost Article image URL 중복 경로 404 — 이 팩의 zh 이미지 URL은 200 확인. 기존 페이지는 별도 패치 필요.
+- **ZH-5** 기존 3개 가이드 + living-cost Article image URL 중복 경로 404 — 이 팩의 zh 이미지 URL은 200 확인. 기존 페이지는 별도 수정 필요.
 - **ZH-6** sitemap.xml lastmod·sitemap-index 갱신 — 신규 6개 + 수정 18개 블록 lastmod 2027-01-01, sitemap-index의 sitemap.xml lastmod 2027-01-01.
 
