@@ -1,8 +1,9 @@
 # 🇷🇺 dpick.net 러시아어 /ru/ 검색 확장 1차 팩 — 스테이징
 
-- **packId**: `dpick-ru-expansion-pack1-20270101` · **schema**: `dpick-pack/ru-expansion-pack1-v1` · **version** 1.0.0
-- **생성**: 2027-01-01 04:55 KST · **기준일**: 2027-01-01 · **상태**: staging-only
+- **packId**: `dpick-ru-expansion-pack1-20270101` · **schema**: `dpick-pack/ru-expansion-pack1-v1` · **version** 1.1.0
+- **생성**: 2027-01-01 08:52 KST · **기준일**: 2027-01-01 · **상태**: staging-only
 - **근거**: 다국어 SEO 실측 감사(tmpwork/dpick-i18n-seo-audit-20261231.md) P0-1(다국어 검색 확장) — 러시아어(/ru/) 검색 확장 1차 팩 스테이징(한국 여행·생활 고의도 검색 유입)
+- **개정**: 교차 검수 수정요청 반영 개정 v1.1.0 (2027-01-01) — P2-1 livingCost.relatedCalcs의 그랜드세일 가이드를 relatedGuides(5)로 이동·relatedCalcs 비움 · P2-2 /ru/esim-korea SKT Royal Palace Pass의 이미 지난 만료일 문구를 공식 페이지 확인 안내로 중립화 · P2-3 livingCost.cautions[5] 편집용 게이트 문구 삭제(cautions 6→5, corridorNote에만 유지) · P3-1 그랜드세일 1330 응대 안내를 러시아어 독자 기준(KTO 고객서비스 이행표준: 24시간·전화 8개 언어·채팅 4개 언어, 러시아어 등은 전화 08:00–19:00)으로 교체 · P3-2 그랜드세일 출처 7건 checkedAtKst를 “YYYY-MM-DD HH:MM KST” 형식으로 통일(7건 URL 2027-01-01 08:50 KST 재확인 HTTP 200) · P3-3 livingCost Article JSON-LD description = meta description 통일 · P3-4 livingCost.sources[8] 공개 항목의 한국어 메모·중립화 표시 필드 제거, compliance.residenceException에 gjcity URL 예외 명시 · P3-5 Olive Young ‘950 пхёнов’ → ‘около 3 141 м² (около 950 пхёнов)’ 병기(본문·표 2곳) · P3-6 택시 구역 D 성동 로마자 표기(Сондон)·설날 명칭(Соллаль) 표기 통일(그랜드세일 5곳) · P3-7 livingCost FAQ Q6의 WireBarley 목적지 나열(Китай, Таиланд, Индия) 삭제(노선 재확인 RU-1에서 함께 정리)
 - **라이브**: 무변경. `dpick.net`·`data/manifest.json` 무변경, `modu-kr/dpick-assets` main에 두 파일만 추가하는 스테이징 커밋.
 - **짝 파일**: `data/dpick-ru-expansion-pack1-20270101.json` (schema `dpick-pack/ru-expansion-pack1-v1`)
 - **스냅샷**: 라이브 빌드 마커 `v20261230a193`, 2027-01-01 04:49~04:53 KST GET 확인
@@ -23,11 +24,11 @@
 
 | 신규 ru URL | title(자) | ≤60 | description(자) | ≤155 | 본문 글자 | 표 | FAQ | 출처 |
 |---|---:|---|---:|---|---:|---:|---:|---:|
-| `/ru/esim-korea` | 47 | OK | 152 | OK | 12844 | 2 | 7 | 28 |
+| `/ru/esim-korea` | 47 | OK | 152 | OK | 12870 | 2 | 7 | 28 |
 | `/ru/incheon-airport-to-seoul` | 51 | OK | 145 | OK | 16602 | 3 | 7 | 13 |
 | `/ru/korea-convenience-store-guide` | 58 | OK | 139 | OK | 13021 | 3 | 7 | 12 |
-| `/ru/korea-shopping-tax-refund` | 56 | OK | 147 | OK | 14729 | 4 | 7 | 12 |
-| `/ru/korea-grand-sale-2027` | 48 | OK | 141 | OK | 7854 | 3 | 8 | 7 |
+| `/ru/korea-shopping-tax-refund` | 56 | OK | 147 | OK | 14762 | 4 | 7 | 12 |
+| `/ru/korea-grand-sale-2027` | 48 | OK | 141 | OK | 8402 | 3 | 8 | 7 |
 | `/ru/calc/living-cost` (스펙) | 52 | OK | 143 | OK | — | — | 8 | 45 |
 
 ## 2. 규격과 주의
@@ -38,7 +39,7 @@
 - **날짜**: 신규 ru 페이지 `datePublished`·`dateModified` = `2027-01-01T00:00:00+09:00`, `isBasedOn`에 ko 원본 URL.
 - **이미지**: 기존 실사 WebP 재사용(신규 이미지 0), 12개 URL 전수 HEAD 200 확인(2027-01-01). Article JSON-LD 이미지는 200이 확인된 단일 경로로 넣었다.
 - **내부링크**: 이 팩에서 ru 페이지가 생기는 6개 URL과 `/ru/`만 연결한다. ru가 없는 `korea-transport`·`korea-travel-insurance`·`start-korea`는 404를 막기 위해 한국어 URL 유지.
-- **컴플라이언스**: 가격 단정 표현(최상급)·금지 주제 계열·거주지명(ko·ru·en)·PII·내부 명칭 0건(검사어 목록은 JSON `verification.compliance`). 지자체 출처 1건은 이름을 중립 러시아어 표기로 바꿔 거주지명 검사어 0건으로 처리(URL은 유지, `nameNeutralized=true`). 제휴 고지(eSIM·생활비 페이지만 제휴 링크) 문구 유지, 그랜드세일·공항·편의점·세금환급은 "제휴 링크 없음" 명시.
+- **컴플라이언스**: 가격 단정 표현(최상급)·금지 주제 계열·거주지명(ko·ru·en)·PII·내부 명칭 0건(검사어 목록은 JSON `verification.compliance`). 지자체 출처 1건은 이름을 중립 러시아어 표기로 바꿔 공개 문안 거주지명 0건(URL은 유지, `verification.compliance.residenceException`에 gjcity URL 예외 명시). 제휴 고지(eSIM·생활비 페이지만 제휴 링크) 문구 유지, 그랜드세일·공항·편의점·세금환급은 "제휴 링크 없음" 명시.
 - **언어 품질**: 러시아어 문안은 en·ko 원문 사실을 그대로 옮겼고 금액은 러시아식 표기(공백 천 단위 `35 000 вон`, 소수 쉼표 `1,5 ГБ`, `Мбит/с`, `кВт·ч` 유지)를 썼다. 인칭은 독자에게 말을 거는 `вы`로 통일했다.
 
 ## 3. 가이드 5종 초안 (ru)
@@ -135,7 +136,7 @@
 - **원본**: `https://dpick.net/korea-grand-sale-2027` · `https://dpick.net/en/korea-grand-sale-2027` · `https://dpick.net/th/korea-grand-sale-2027` (ko·en·th)
 - **meta title** (48자): Korea Grand Sale 2027: 53 дня скидок | DPick.net
 - **meta description** (141자): Korea Grand Sale 2027 с 23.12.2026 по 13.02.2027 — 53 дня для иностранных туристов. Авиабилеты, отели, шопинг, гастрономия и центр в Мёндоне.
-- **keywords**: Korea Grand Sale 2027, Korea Grand Sale, скидки на поездку в Корею, центр в Мёндоне, шопинг Корея 2027, Сеоллаль Корея, туристическое событие Корея, скидки иностранным туристам Корея
+- **keywords**: Korea Grand Sale 2027, Korea Grand Sale, скидки на поездку в Корею, центр в Мёндоне, шопинг Корея 2027, Соллаль Корея, туристическое событие Корея, скидки иностранным туристам Корея
 - **H1**: Korea Grand Sale 2027 — гид по 53 дням скидок для иностранных туристов (23.12.2026 – 13.02.2027)
 - **요약(art-summary)**: Korea Grand Sale 2027 проходит со среды 23 декабря 2026 года по субботу 13 февраля 2027 года — 53 дня. Это фестиваль шопинга, культуры и туризма для иностранных туристов со скидками на авиабилеты и транспорт, проживание, шопинг, рестораны, красоту и здоровье, впечатления и практические услуги. Особенная тема 2027 года — гастрономия.
 - **핵심 포인트 6개** / **섹션 3개** / **표 3개** / **체크리스트 0묶음(0항목)** / **FAQ 8개** / **주의 8개** / **공식 출처 7개**
@@ -163,14 +164,14 @@
   - 원문 키 목록: `tmpwork/pages-i18n-20261225/live/i18n/ru.calculators.json + ru.ui.json (ko key → ru value)`
   - 커버리지: Из 514 видимых текстовых узлов страницы ko living-cost 461 (89,7 %) совпадает с ключом ru-словаря (проверено 2027-01-01). Расхождения: названия языков (ไทย/English), процентные числа, имена сервисов (WireBarley·Hanpass·E9pay·SentBe), элементы оформления (오락실, Sponsored, © 2026…, ссылки футера) и непереведённые заголовки ссылок.
   - 섹션 제목(ko→ru, 12개): 한 달 생활비 계산 순서→Порядок расчёта месячных расходов / 2026년 최저임금과 급여 공제→Минимальная зарплата 2026 и вычеты из зарплаты / 주거비 — 월세·관리비·보증금→Жильё — аренда, содержание, залог / 전기·가스·수도·휴대폰·교통→Электричество · газ · вода · телефон · транспорт / 해외송금 — 수수료보다 최종 수취액→Переводы за рубеж — важнее итоговая сумма, а не комиссия / 월급 250만원·서울 원룸 가정 예시→Пример: зарплата 2,5 млн вон, студия в Сеуле / 공식 확인처→Официальный источник проверки / 꼭 확인하세요→Обязательно проверьте / 자주 묻는 질문→Частые вопросы / 공식 출처→Официальные источники / 관련 계산기→Связанные калькуляторы / 함께 보면 좋은 가이드→Полезные гиды
-- **FAQPage JSON-LD 8문항**: Q1~Q5·Q8은 기존 ru 사전 값(맞춤법 정리). Q6은 러시아/CIS 노선 질문으로 교체, Q7은 태국 국적 기준 문장을 제거해 국적 특정 없는 일반 안내로 수정(아래 주의).
+- **FAQPage JSON-LD 8문항**: Q1~Q5·Q8은 기존 ru 사전 값(맞춤법 정리). Q6은 러시아/CIS 노선 질문으로 교체하고 WireBarley 목적지 나열(Китай, Таиланд, Индия)을 덜어 냈다(노선 재확인 RU-1에서 함께 정리). Q7은 태국 국적 기준 문장을 제거해 국적 특정 없는 일반 안내로 수정(아래 주의).
 - **⚠ 러시아/CIS 노선 주의**: Раздел о международных переводах в теле статей ko·en·th построен на цифрах только для маршрута Корея→Таиланд (E9pay — 5 000 вон за перевод на тайский счёт, перевод 100 батов Shinhan Bank, курс тайского бата KB 764-й сессии…). Русскоязычному читателю нужен маршрут Корея→Россия/СНГ. В ru-словаре (ru.calculators.json) эти тайские абзацы уже переведены дословно (с батом и THB) — публиковать их для /ru/ нельзя.
   - 재사용 가능한 확인 사실: Hanpass: комиссия от 0 до максимум 5 000 вон за операцию (зависит от страны и способа получения, смотрите в приложении), в среднем около 3 минут, без посреднической комиссии и комиссии за получение / WireBarley: по публикации от 08.09.2026 перевод из Кореи без комиссии от 500 000 вон, до 5 000 вон ниже этой суммы; переводы из Кореи в Китай, Таиланд и Индию обрабатываются в реальном времени (сообщение) / SentBe: лимит для иностранцев и нерезидентов — 5 000 USD за операцию · 50 000 USD в год / Wise: нельзя напрямую перевести с корейского счёта в вонах в иностранную валюту / Стоимость перевода состоит из трёх частей: комиссия + курсовая разница (спред) + комиссия за получение → сравнивайте итоговую сумму к получению и эффективный курс
   - 발행 전 재확인: Перед публикацией заново проверить официальные страницы комиссий·лимитов·курсов каждого сервиса (Hanpass·WireBarley·E9pay·SentBe·банки) для маршрута Корея→Россия/СНГ и заменить таблицу тайского маршрута в теле ru цифрами маршрута Россия/СНГ / Данные комиссий/лимитов E9pay по маршруту Россия/СНГ не получены / Данные комиссий/курсов банков по маршруту Россия/СНГ не получены (764-я сессия KB относится к тайскому бату и должна быть удалена) / Исключённые источники только для тайского маршрута (WireBarley Thailand·Hanpass Thailand·курс тайского бата KB·Shinhan 100 батов) заменить официальными страницами маршрута Россия/СНГ вместе с таблицей и разделом sources
   - 상태: FAQ Q6 и meta description ru составлены только из проверенных общих фактов. Пока нет цифр маршрута Россия/СНГ, не публикуйте таблицу международных переводов в теле ru и не переводите дословно тарифные таблицы ko/en/th.
-- **관련 ru 가이드 4개**: [Сравнение eSIM для Кореи — цены и подключение](/ru/esim-korea) / [Аэропорт Инчхон → Сеул — как выбрать транспорт по времени прибытия](/ru/incheon-airport-to-seoul) / [Круглосуточные магазины Кореи — покупка и пополнение T-money, возврат налога на кассе](/ru/korea-convenience-store-guide) / [Гид по возврату НДС в Корее — Olive Young и duty-free](/ru/korea-shopping-tax-refund)
-- **관련 ru 계산기 1개**: [Korea Grand Sale 2027 — 53 дня скидок для иностранных туристов](/ru/korea-grand-sale-2027)
-- **주의 문구 6개**·**공식 출처 45개**(원문 상속, 러시아/CIS 노선 수치 아님). 태국 노선 전용 출처 4건은 `excludedThailandSources`로 분리(러시아/CIS 노선 발행 전 RU-1 재확인 필요).
+- **관련 ru 가이드 5개**: [Сравнение eSIM для Кореи — цены и подключение](/ru/esim-korea) / [Аэропорт Инчхон → Сеул — как выбрать транспорт по времени прибытия](/ru/incheon-airport-to-seoul) / [Круглосуточные магазины Кореи — покупка и пополнение T-money, возврат налога на кассе](/ru/korea-convenience-store-guide) / [Гид по возврату НДС в Корее — Olive Young и duty-free](/ru/korea-shopping-tax-refund) / [Korea Grand Sale 2027 — 53 дня скидок для иностранных туристов](/ru/korea-grand-sale-2027)
+- **관련 ru 계산기 0개**: 없음(ru 계산기 페이지 신설 전까지 비움 — 그랜드세일 가이드는 relatedGuides 5번째로 이동)
+- **주의 문구 5개**·**공식 출처 45개**(원문 상속, 러시아/CIS 노선 수치 아님). 태국 노선 전용 출처 4건은 `excludedThailandSources`로 분리(러시아/CIS 노선 발행 전 RU-1 재확인 필요).
 
 ## 5. 반영 스니펫
 
@@ -322,9 +323,9 @@
 - **JSON-LD**: Article·BreadcrumbList·FAQPage 6개 페이지 모두 생성, FAQ 문항 수 /ru/esim-korea:7, /ru/incheon-airport-to-seoul:7, /ru/korea-convenience-store-guide:7, /ru/korea-shopping-tax-refund:7, /ru/korea-grand-sale-2027:8, /ru/calc/living-cost:8
 - **hreflang**: 신규 6개 + 기존 패치 18개, 코드 순서 `ko·th·en·ru·x-default` (ja·zh·vi·fr 팩 반영 시 그 줄을 ru 앞에) — 역방향 누락 0 구조.
 - **금지어**: 0건 0 (가격 단정·내부 명칭 37개, 금지 주제 계열 10개, 거주지명 7개 검사)
-- **거주지명(영문)**: Gwangju·gjcity 검사 0건 — 지자체 출처 1건은 이름을 중립 러시아어 표기로 바꿈(URL 유지, `nameNeutralized=true`).
+- **거주지명(영문)**: Gwangju·gjcity 검사 0건 — 지자체 출처 1건은 이름을 중립 러시아어 표기로 바꿨고(URL 유지), URL의 gjcity는 공개 문안 검사 밖이라 예외로 명시(`verification.compliance.residenceException`).
 - **PII**: 이메일 0·휴대전화 0·주민번호 0
-- **검사 범위**: 발행될 ru 문안 전체(가이드 5종 메타·본문·표·FAQ·출처 이름 + living-cost 스펙 + ru 스니펫 라벨 + excludedThailandSources 이름) (80103자)
+- **검사 범위**: 발행될 ru 문안 전체(가이드 5종 메타·본문·표·FAQ·출처 이름 + living-cost 스펙 + ru 스니펫 라벨 + excludedThailandSources 이름) (80451자)
 - **CDN 일치**: 푸시 후 raw@commit·jsDelivr@commit·jsDelivr@main·GitHub Pages 4경로 sha256 일치, `manifest.json` sha256 불변 확인 → `push_result.json`·`cdn_verification.json`
 
 ### 발견·수정 권장 (이 팩 범위 밖)
@@ -345,4 +346,17 @@
 - **RU-6** sitemap.xml lastmod·sitemap-index 갱신 — 신규 6개 + 수정 18개 블록 lastmod 2027-01-01, sitemap-index의 sitemap.xml lastmod 2027-01-01.
 - **RU-7** ru 사전 커버리지 89.7 % — 미일치 크롬 문자열 — ko living-cost 가시 텍스트 노드 514개 중 461개만 ru 사전 키와 일치. 나머지(языки ไทย/English, процентные числа, WireBarley·Hanpass·E9pay·SentBe, 오락실, Sponsored, © 2026…, 일부 링크 제목)는 발행 시 ru로 새로 번역하거나 공통 파셜 번역을 추가해야 한다.
 - **RU-8** ru 사전의 태국 노선 송금 문장 교체 — ru.calculators.json의 한국→태국 송금 문장(бат·E9pay тайский счёт·Shinhan 100 батов·KB 764-я сессия THB)은 ru 페이지에 그대로 쓰지 말고 러시아/CIS 노선으로 교체.
+
+## 8. v1.1.0 개정 내역 (교차 검수 수정요청 P2 3 · P3 7 전량 반영)
+
+- P2-1 · livingCost.relatedCalcs[0]의 그랜드세일 가이드(/ru/korea-grand-sale-2027)를 relatedGuides 5번째로 이동, relatedCalcs=[](metrics relatedGuides 5 · relatedCalcs 0). 가이드 5종의 relatedCalcs(/ru/calc/living-cost)는 그대로.
+- P2-2 · guides[0] /ru/esim-korea sec-choose 안내에서 발행일(2027-01-01) 기준 이미 지난 SKT Royal Palace Pass 만료일 문구 삭제 → “требует регистрации; состав и срок действия уточняйте на официальной странице SKT.”(SKT 공식 페이지에서 확인하도록 중립화).
+- P2-3 · livingCost.cautions[5] 편집용 게이트 문구 삭제(cautions 6→5). 같은 문구는 비공개 corridorNote(issue·mustRecheckBeforePublish·status)에만 유지.
+- P3-1 · guides[4] /ru/korea-grand-sale-2027 cautions[4]·faq[7].a·FAQPage JSON-LD 2곳을 KTO 고객서비스 이행표준 기준 러시아어 독자 안내로 교체(24시간 · 전화 통역 8개 언어 · 채팅 4개 언어 · 러시아어는 전화 08:00–19:00).
+- P3-2 · guides[4].sources 7건 checkedAtKst를 “2027-01-01 08:50 KST”로 통일(종전에는 페이지 하단 날짜만 표기 — 당일 7건 URL 재확인 HTTP 200, 1건은 로컬 CA 체인 문제로 -k 확인).
+- P3-3 · livingCost.articleJsonLd.description을 meta.description과 동일하게 통일(JSON-LD graph Article 포함).
+- P3-4 · livingCost.sources[8] 공개 항목에서 한국어 메모와 중립화 표시 필드를 제거(중립 러시아어 이름·URL 유지). compliance의 옛 출처 중립화 메모 키를 residenceException으로 바꿔 gjcity URL 1건을 예외로 명시.
+- P3-5 · guides[3] /ru/korea-shopping-tax-refund Olive Young “около 950 пхёнов” → “около 3 141 м² (около 950 пхёнов)”(본문 1곳·표 1곳).
+- P3-6 · guides[1] 택시 구역 D 성동(Seongdong) 로마자 표기를 Сондон으로 정정, guides[4] 설날 명칭을 통용 표기 Соллаль로 통일(keywords·keyPoints·표·FAQ 2곳 — 5곳).
+- P3-7 · livingCost FAQ Q6 답변에서 WireBarley 목적지 나열(Китай, Таиланд, Индия) 삭제. corridorNote·excludedThailandSources의 한국어 편집 메모는 비공개 메타라 유지.
 
