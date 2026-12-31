@@ -1,0 +1,859 @@
+{
+ "schema": "dpick-patch/adsense-final-polish-v1",
+ "kind": "adsense-final-polish",
+ "title": "디픽넷 애드센스 마무리 미니 패치 — 19:00 재감사 잔여 결함 5건 라이브 재실측·패치 명세 (2026-12-31)",
+ "site": "https://dpick.net",
+ "generatedAtKst": "2026-12-31 19:43 KST",
+ "status": "staging-patch-only",
+ "readOnly": true,
+ "note": "라이브 사이트·data/articles.json·data/manifest.json은 수정하지 않았다. 이 문서는 2026-12-31 19:37 KST 라이브 스냅샷 기준 재실측과 적용안만 담은 스테이징 명세다. 19:00 재감사 5건 중 19:15~19:33 라이브 재배포(a194)로 3건의 일부/전부가 이미 해소되어 해소분은 검증 기록으로, 아직 열려 있는 4개 하위 항목(FP-1·FP-2·FP-4b·FP-5b)만 패치로 담았다.",
+ "sourceSnapshot": {
+  "observedAtKst": "2026-12-31 19:37 KST",
+  "buildHint": "a194 (copyright.html 주석의 'a194 P0-3' 표기 · /playground/onthisday 410)",
+  "articlesJson": {
+   "url": "https://dpick.net/data/articles.json",
+   "http": 200,
+   "bytes": 10285343,
+   "sha256": "e46b4677485d1a041bfc2ebcdbc88979d30496da0a68d7255748325051b63649",
+   "updatedAt": "2026-12-31T10:33:40Z",
+   "articlesCount": 447
+  },
+  "llmsTxt": {
+   "url": "https://dpick.net/llms.txt",
+   "http": 200,
+   "bytes": 194720,
+   "lines": 812,
+   "sha256": "30ef6d6688739368aae194465f7cdf14a31139bb68c4c24a9f90b2af2a930844"
+  },
+  "sitemapXml": {
+   "url": "https://dpick.net/sitemap.xml",
+   "http": 200,
+   "bytes": 207017,
+   "sha256": "6ad926d672bd69500a3558e0ce67bb0bab3e2839673ab25c5b9057b8b51ab021",
+   "locs": 641,
+   "articleUrls": 411
+  },
+  "copyrightHtml": {
+   "url": "https://dpick.net/copyright",
+   "http": 200,
+   "bytes": 70058,
+   "sha256": "b39f8bcdd3ddf4d30389b1cce63c54f2259a52b2185081e6562cf88236ef6aa2",
+   "placeholders": 0
+  },
+  "robotsTxt": {
+   "url": "https://dpick.net/robots.txt",
+   "http": 200,
+   "bytes": 1265,
+   "sha256": "195cd0bad0e0cc02d7400a42cfad9aa3fdafa5b5342afda3204a25a7ec2d15d3"
+  },
+  "pagesDev": {
+   "sitemapXml": 200,
+   "robotsTxt": 200,
+   "pageRoutes": 301
+  },
+  "timecapsule": {
+   "hubHttp": 410,
+   "leavesChecked": 192,
+   "leaves410": 192
+  }
+ },
+ "recheckSummary": {
+  "auditBaseline": "2026-12-31 19:00 KST 라이브 재감사(447편·651 URL) + E-E-A-T 전수 크롤 7e6a2283",
+  "stateChange": "19:15~19:33 KST 라이브 재배포(a194)로 19:00 감사 5건 중 FP-3·FP-4a·FP-5a 해소, FP-4의 잔여(12편)는 신규 noindex 10편이 더해져 22편으로 확대.",
+  "counts": {
+   "auditItems": 5,
+   "openSubItems": 4,
+   "resolvedLiveSubItems": 3
+  },
+  "items": [
+   {
+    "auditNo": 1,
+    "subId": "FP-1",
+    "topic": "dpick-issue-20261225-09 제휴 고지(disclosure) 누락",
+    "state": "open",
+    "patchRef": "FP-1"
+   },
+   {
+    "auditNo": 2,
+    "subId": "FP-2",
+    "topic": "구 제목 3건(4차 #1·10차 #1·10차 #4)",
+    "state": "open",
+    "patchRef": "FP-2"
+   },
+   {
+    "auditNo": 3,
+    "subId": "FP-3",
+    "topic": "/playground/onthisday 허브↔noindex 잎 정합성",
+    "state": "resolved-live",
+    "patchRef": "FP-3(검증만)"
+   },
+   {
+    "auditNo": 4,
+    "subId": "FP-4a",
+    "topic": "llms.txt 옛 타임캡슐 URL(구 167행) 정리",
+    "state": "resolved-live",
+    "patchRef": "FP-4a(검증만)"
+   },
+   {
+    "auditNo": 4,
+    "subId": "FP-4b",
+    "topic": "llms.txt noindex 기사 링크 정리(12→22편)",
+    "state": "open",
+    "patchRef": "FP-4b"
+   },
+   {
+    "auditNo": 5,
+    "subId": "FP-5a",
+    "topic": "/copyright 숨김 {{TAKEDOWN_FORM_URL}} 2회",
+    "state": "resolved-live",
+    "patchRef": "FP-5a(검증만)"
+   },
+   {
+    "auditNo": 5,
+    "subId": "FP-5b",
+    "topic": "dpick.pages.dev /sitemap.xml·/robots.txt 301",
+    "state": "open",
+    "patchRef": "FP-5b"
+   }
+  ]
+ },
+ "items": [
+  {
+   "id": "FP-1",
+   "auditNo": 1,
+   "priority": "P1",
+   "state": "open",
+   "title": "dpick-issue-20261225-09 제휴 고지(disclosure) 필드 추가",
+   "target": {
+    "id": "dpick-issue-20261225-09",
+    "url": "https://dpick.net/articles/dpick-issue-20261225-09",
+    "kind": "original",
+    "category": "여행·문화",
+    "badge": "디픽매거진",
+    "publishedAt": "2026-12-25T08:00:00Z",
+    "checkedAtKst": "2026-12-25 08:30 KST",
+    "title": "\"방한 외국인 2,000만 첫 돌파\"…중국 무비자 2028년 연장·엔저 방일 1,000만, 요동치는 동북아 여행 지도",
+    "titleLen": 65,
+    "titleSha1_12": "cf5e8eba562c",
+    "author": "디픽넷 편집팀",
+    "imageNotice": "본 이미지는 이해를 돕기 위한 참고용 AI 생성 연출 이미지입니다.",
+    "hasDisclosure": false,
+    "hasSources": 4
+   },
+   "liveRecheck": {
+    "checkedAtKst": "2026-12-31 19:31~19:37 KST",
+    "articlesJsonDisclosure": null,
+    "articlePage": {
+     "http": 200,
+     "hasArtDisclosureElement": false,
+     "hasArtRelshopModule": false,
+     "bodyUrls": 0,
+     "bodyAnchors": 0,
+     "actionLink": null,
+     "mentionsAgodaAsSourceOnly": true,
+     "pageWideCoupangPartnersWidget": true,
+     "pageWideCoupangWidgetNote": "쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+     "pageWideCoupangWidgetSrc": "https://ads-partners.coupang.com/widgets.html?id=1069301&template=carousel&trackingCode=AF0827620&subId=dpick-art-living-8552e52e",
+     "pageWidePickleInviteLinks": 2
+    },
+    "finding": "기사 데이터(body·points·summary·sources)에는 제휴 URL·actionLink·제휴 앵커가 0건이고, 아고다(Agoda)는 기사 출처로 이름만 인용된다. 다만 기사 페이지 템플릿은 본문·출처 아래에 공통 쿠팡 파트너스 캐러셀 위젯(자체 고지 문구 cp-dyn-note 포함)을 모든 기사에 노출하며, 이 기사만 기사 단위 disclosure 필드와 상단 #artDisclosure 고지가 없다(라이브 disclosure 필드 306/447, 나머지 1건 잔여). → 데이터에 제휴 링크가 없더라도 페이지에 노출되는 쿠팡 파트너스 위젯의 대가성을 기사 상단에 명확히 밝히는 disclosure 문구로 정합성을 맞춘다."
+   },
+   "before": {
+    "disclosure": null
+   },
+   "after": {
+    "disclosure": "이 글은 2026-12-25 기준으로 문화체육관광부·외교부, 중국 외교부, 일본정부관광국(JNTO), 국토교통부 항공정보포털, 아고다(Agoda)의 공개 자료를 확인해 정리한 참고용 정보이며, 특정 상품이나 예약처를 권유하는 광고가 아닙니다. 본문에는 제휴 링크가 포함되어 있지 않습니다. 기사 아래에 표시되는 쿠팡 파트너스 배너는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. 본문 이미지는 이해를 돕기 위한 AI 생성 연출 이미지입니다.",
+    "disclosureLen": 262
+   },
+   "alternatives": [
+    {
+     "id": "A(권장)",
+     "disclosure": "이 글은 2026-12-25 기준으로 문화체육관광부·외교부, 중국 외교부, 일본정부관광국(JNTO), 국토교통부 항공정보포털, 아고다(Agoda)의 공개 자료를 확인해 정리한 참고용 정보이며, 특정 상품이나 예약처를 권유하는 광고가 아닙니다. 본문에는 제휴 링크가 포함되어 있지 않습니다. 기사 아래에 표시되는 쿠팡 파트너스 배너는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. 본문 이미지는 이해를 돕기 위한 AI 생성 연출 이미지입니다.",
+     "why": "기사 데이터에 제휴 링크가 없다는 사실과, 페이지 아래 노출되는 쿠팡 파트너스 위젯의 수수료 고지를 모두 정확히 기재. 표시광고법상 경제적 이해관계 표시를 빠뜨리지 않음."
+    },
+    {
+     "id": "B(축약)",
+     "disclosure": "이 글은 공개 자료를 정리한 참고용 정보이며 특정 상품·예약처를 권유하는 광고가 아닙니다. 기사 아래 쿠팡 파트너스 배너는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. 본문 이미지는 이해를 돕기 위한 AI 생성 연출 이미지입니다.",
+     "why": "문장을 줄인 대안. 수수료 고지 문구(쿠팡 파트너스 표준 문장)는 그대로 유지."
+    }
+   ],
+   "textBasis": "표시광고법 제3조·시행령상 경제적 이해관계를 표시·광고 내용에 명확히 표시해야 한다. 쿠팡 파트너스 표준 고지 문장 '쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.'를 그대로 사용하고, 기사 성격(공개 통계 정리, 특정 상품·예약처 권유 아님)과 AI 연출 이미지 고지를 함께 적는다.",
+   "apply": "articles.json(또는 기사별 JSON)의 id 일치 항목에 disclosure 필드만 추가한다. 기존 title·body·summary·sources 등은 수정하지 않는다. 기사 템플릿은 disclosure가 있으면 본문 위에 <p class=\"deal-modal-disclosure art-disclosure art-disclosure-top\" id=\"artDisclosure\">를 렌더한다.",
+   "acceptance": [
+    "라이브 articles.json의 dpick-issue-20261225-09에 disclosure 필드가 있고 값이 after.disclosure와 같다",
+    "https://dpick.net/articles/dpick-issue-20261225-09 HTML에 id=\"artDisclosure\" 문단이 보이고 고지 문구가 보인다",
+    "제휴 고지 보유 비율: disclosure 있는 기사 수 306 → 307 (기사 단위 고지 잔여 0)",
+    "기존 필드(title·body·sources 등) 변경 0"
+   ]
+  },
+  {
+   "id": "FP-2",
+   "auditNo": 2,
+   "priority": "P1",
+   "state": "open",
+   "title": "구 제목 3건 → 스테이징 신 제목 1:1 매핑 반영 (4차 #1·10차 #1·10차 #4)",
+   "liveRecheck": {
+    "checkedAtKst": "2026-12-31 19:37 KST",
+    "result": "3편 모두 라이브 articles.json·기사 페이지 <h1>·<title>이 구 제목 그대로(미반영). 스테이징 신 제목은 dpick-assets main의 배치 파일 afterArticle.title과 일치.",
+    "conflictCheck": "dpick-seo-meta-length-patch-20261231.json은 seoTitle·seoDescription 필드만 추가하고 title 필드는 건드리지 않음 → 충돌 없음."
+   },
+   "patches": [
+    {
+     "batchLabel": "4차 #1",
+     "id": "dpick-issue-20261221-05",
+     "url": "https://dpick.net/articles/dpick-issue-20261221-05",
+     "liveTitle": "\"12월 말 들고 있으면 배당?\"…상장사 68%가 바꾼 배당기준일·분리과세 체크포인트",
+     "liveTitleLen": 47,
+     "liveTitleSha1_12": "81dad273551d",
+     "stagedTitle": "\"12월 말 들고 있으면 배당?\"…코스피 결산배당 68%는 기준일이 내년이다",
+     "stagedTitleLen": 42,
+     "stagedTitleSha1_12": "db6189089079",
+     "stagedFile": "data/dpick-adsense-thin-expand-batch4-20261231.json",
+     "stagedFileSha256": "b0ed6d74be0fe2c2d5982db6cd4bfee2f8c3416c159744fa878d85481d1d87ec",
+     "stagedFileLastCommit": "50103ba5f77d0326989e0cb930210ec76b4f8c2f",
+     "stagedJsonPath": "articles[id=dpick-issue-20261221-05].afterArticle.title",
+     "stagedChangedFields": [
+      "author",
+      "body",
+      "byline",
+      "categoryLabel",
+      "cautions",
+      "checkedAt",
+      "checkedAtKst",
+      "compareTable",
+      "compareTables",
+      "disclosure",
+      "faq",
+      "imageNotice",
+      "points",
+      "readMinutes",
+      "sources",
+      "subtitle",
+      "summary",
+      "title"
+     ],
+     "liveHtmlH1MatchesLiveTitle": true,
+     "liveCheckedAtKst": "2026-12-31 05:31 KST"
+    },
+    {
+     "batchLabel": "10차 #1",
+     "id": "dpick-ali-20261220-04-doco-high-speed-hairdryer",
+     "url": "https://dpick.net/articles/dpick-ali-20261220-04-doco-high-speed-hairdryer",
+     "liveTitle": "110,000rpm 바람, 핑크빛 드라이룸 — DOCO 고속 헤어드라이어 3만 8천 원대",
+     "liveTitleLen": 49,
+     "liveTitleSha1_12": "4feceeaddf0b",
+     "stagedTitle": "110,000rpm·최대 75m/s는 판매처 표기 — DOCO 고속 헤어드라이어 3만 8천 원대",
+     "stagedTitleLen": 53,
+     "stagedTitleSha1_12": "4e1f85df29bb",
+     "stagedFile": "data/dpick-adsense-thin-expand-batch10-20261231.json",
+     "stagedFileSha256": "8a4a60e8be4ac62dec5c4a0ead830a0485929eed34d3d766f477430e61bca69c",
+     "stagedFileLastCommit": "50103ba5f77d0326989e0cb930210ec76b4f8c2f",
+     "stagedJsonPath": "articles[id=dpick-ali-20261220-04-doco-high-speed-hairdryer].afterArticle.title",
+     "stagedChangedFields": [
+      "author",
+      "body",
+      "byline",
+      "category",
+      "categoryLabel",
+      "cautions",
+      "checkedAt",
+      "checkedAtKst",
+      "compareTable",
+      "compareTables",
+      "disclosure",
+      "faq",
+      "imageAlt",
+      "imageCaption",
+      "imageNotice",
+      "points",
+      "readMinutes",
+      "sources",
+      "subtitle",
+      "summary",
+      "title"
+     ],
+     "liveHtmlH1MatchesLiveTitle": true,
+     "liveCheckedAtKst": "2026-12-31 06:25 KST"
+    },
+    {
+     "batchLabel": "10차 #4",
+     "id": "dpick-issue-20261222-04",
+     "url": "https://dpick.net/articles/dpick-issue-20261222-04",
+     "liveTitle": "오픈AI·조니 아이브의 첫 AI 기기, 내년으로 연기…중국 공급망 자회사 설립 뒷이야기",
+     "liveTitleLen": 48,
+     "liveTitleSha1_12": "4a2be4ce0fc1",
+     "stagedTitle": "오픈AI·조니 아이브의 첫 AI 기기, 내년으로 연기…애플 소송이 흔든 공급망",
+     "stagedTitleLen": 43,
+     "stagedTitleSha1_12": "7d1bf33c2b64",
+     "stagedFile": "data/dpick-adsense-thin-expand-batch10-20261231.json",
+     "stagedFileSha256": "8a4a60e8be4ac62dec5c4a0ead830a0485929eed34d3d766f477430e61bca69c",
+     "stagedFileLastCommit": "50103ba5f77d0326989e0cb930210ec76b4f8c2f",
+     "stagedJsonPath": "articles[id=dpick-issue-20261222-04].afterArticle.title",
+     "stagedChangedFields": [
+      "author",
+      "body",
+      "byline",
+      "categoryLabel",
+      "cautions",
+      "checkedAt",
+      "checkedAtKst",
+      "compareTable",
+      "compareTables",
+      "disclosure",
+      "faq",
+      "imageCaption",
+      "imageNotice",
+      "points",
+      "readMinutes",
+      "sources",
+      "subtitle",
+      "summary",
+      "title"
+     ],
+     "liveHtmlH1MatchesLiveTitle": true,
+     "liveCheckedAtKst": "2026-12-31 06:25 KST"
+    }
+   ],
+   "apply": "각 항목의 라이브 title 해시(titleSha1_12)가 before와 같을 때만 title을 stagedTitle로 교체한다. 다르면 건너뛰고 보고. 본문·요약 등 나머지 필드는 이 패치에서 건드리지 않는다(배치 파일의 afterArticle에 이미 다른 필드 변경분이 함께 있음).",
+   "acceptance": [
+    "라이브 articles.json 3편의 title == stagedTitle (3/3)",
+    "기사 페이지 <h1>·<title> 신 제목 반영, 중복 title 0 유지",
+    "라이브 title 3건의 sha1_12가 stagedTitleSha1_12와 일치"
+   ]
+  },
+  {
+   "id": "FP-3",
+   "auditNo": 3,
+   "priority": "P2",
+   "state": "resolved-live",
+   "title": "/playground/onthisday 허브↔noindex 잎 정합성 — 라이브 410 격리로 해소(추가 패치 없음)",
+   "auditFinding": "19:00 감사: 허브 /playground/onthisday 200·index,follow가 noindex된 타임캡슐 잎 192개로 링크.",
+   "liveRecheck": {
+    "checkedAtKst": "2026-12-31 19:31~19:35 KST",
+    "hub": {
+     "url": "https://dpick.net/playground/onthisday",
+     "http": 410,
+     "xRobotsTag": "noindex, nofollow",
+     "bodyMetaRobots": "noindex, nofollow"
+    },
+    "hubTrailingSlash": {
+     "url": "https://dpick.net/playground/timecapsule",
+     "http": 410,
+     "xRobotsTag": "noindex, nofollow"
+    },
+    "leaves": {
+     "urlsChecked": 192,
+     "http410": 192,
+     "xRobotsNoindexNofollow": 192
+    },
+    "links": {
+     "playgroundHub": {
+      "http": 200,
+      "toolsListed": 14,
+      "onthisdayLinks": 0,
+      "timecapsuleLinks": 0
+     },
+     "sitemapXml": {
+      "onthisday": 0,
+      "timecapsule": 0,
+      "locs": 641
+     },
+     "llmsTxt": {
+      "onthisday": 0,
+      "timecapsule": 0
+     },
+     "llmsFullTxt": {
+      "onthisday": 0,
+      "timecapsule": 0
+     },
+     "rssXml": {
+      "onthisday": 0,
+      "timecapsule": 0
+     },
+     "home": {
+      "onthisday": 0,
+      "timecapsule": 0
+     }
+    },
+    "note": "라이브 재배포(a194)에서 허브·잎 모두 410 Gone + x-robots-tag noindex, nofollow로 격리되고 sitemap·llms.txt·허브 타일 링크가 제거됐다. 19:00 감사 finding은 이 배포로 해소됨."
+   },
+   "action": "none",
+   "optionalNotes": [
+    "410 응답 cache-control: public, max-age=3600 — 삭제 통지로 문제 없음.",
+    "이미 색인된 URL은 410으로 자연 소멸 — GSC 삭제 요청 불요."
+   ]
+  },
+  {
+   "id": "FP-4a",
+   "auditNo": 4,
+   "priority": "P2",
+   "state": "resolved-live",
+   "title": "llms.txt 옛 타임캡슐 URL(구 167행)·타임캡슐 섹션 — a194에서 제거 완료",
+   "before19_00": {
+    "bytes": 195638,
+    "lines": 818,
+    "timecapsuleRefs": 3,
+    "oldLine151": "### 5. 놀이터 · 오락실 · 꽃말 · 타임캡슐 · 작명",
+    "oldLine153": "- **[디픽넷 놀이터 — 무료 재미 도구 15종](https://dpick.net/playground)**",
+    "oldLine154": "  - 찾는 질문: \"오늘의 운세\", \"사주팔자\", \"성격 테스트\", \"10초 심리 테스트\", \"로또 번호 뽑기\", \"초성 퀴즈\", \"한 줄 명언\", \"꽃말 찾기\", \"아기 이름\", \"닉네임 추천\", \"반려동물 나이\", \"반려동물 이름\", \"점심 룰렛\", \"밸런스 게임\", \"타임캡슐\"",
+    "oldLine155": "  - 대표 URL: https://dpick.net/playground (15종: 오늘의 운세 /playground/fortune · 성격 테스트 /playground/personality · 심리 테스트 /playground/psych · 타임캡슐 /playground/onthisday · 로또 번호 /playground/lotto · 오늘의 유튜브 /playground/youtube · 초성 퀴즈 /playground/quiz · 한 줄 명언 /playground/quote · 우리아이 작명 /playground/babyname · 닉네임 /playground/nickname · 반려동물 나이 /playground/petage · 반려동물 이름 /playground/petname · 꽃말 찾기 /playground/flowerlang · 점심 룰렛 /playground/roulette · 밸런스 게임 /playground/balance)",
+    "oldLine165": "- **[타임캡슐 — 1년 전·10년 전 오늘의 기록 (17개 날짜별 페이지)](https://dpick.net/playground/onthisday)**",
+    "oldLine166": "  - 찾는 질문: \"1년 전 오늘 무슨 일\", \"10년 전 오늘\", \"12월 26일 무슨 날\", \"1월 1일 역사\", \"오늘의 역사\"",
+    "oldLine167": "  - 대표 URL: https://dpick.net/playground/onthisday · 날짜별: https://dpick.net/playground/timecapsule/12-26 (17개 페이지: 12-22 · 12-23 · 12-24 · 12-25 · 12-26 · 12-27 · 12-28 · 12-29 · 12-30 · 12-31 · 01-01 · 01-02 · 01-03 · 01-04 · 01-05 · 01-06 · 01-07)",
+    "oldLine168": "  - 강점: 무료·비회원 · 공개 보도로 확인된 사실만 한국어로 새로 요약(기사 원문·제목 그대로 옮기지 않음 · 출처 표기) · 확인된 기록이 없는 날짜는 준비 중 안내",
+    "oldLine169": "  - 갱신: 날짜별 정적 페이지(연 1회 갱신 · 2026-12-30 기준 17개 날짜)"
+   },
+   "after19_37": {
+    "bytes": 194720,
+    "lines": 812,
+    "sha256": "30ef6d6688739368aae194465f7cdf14a31139bb68c4c24a9f90b2af2a930844",
+    "timecapsuleRefs": 0,
+    "section5Title": "### 5. 놀이터 · 오락실 · 꽃말 · 작명",
+    "playgroundTools": "15종 → 14종"
+   },
+   "diffSummary": [
+    "151행: '### 5. 놀이터 · 오락실 · 꽃말 · 타임캡슐 · 작명' → '### 5. 놀이터 · 오락실 · 꽃말 · 작명'",
+    "153~155행: 놀이터 15종 → 14종, '타임캡슐 /playground/onthisday' 항목 제거",
+    "구 164~169행: 타임캡슐 블록 6줄 삭제(구 167행의 '/playground/timecapsule/12-26 (17개 페이지: …)' URL 포함)"
+   ],
+   "action": "none"
+  },
+  {
+   "id": "FP-4b",
+   "auditNo": 4,
+   "priority": "P2",
+   "state": "open",
+   "title": "llms.txt에서 noindex 기사 22편 링크 제거 (12-20 쇼핑 특가 12 + 신규 noindex 10)",
+   "liveRecheck": {
+    "checkedAtKst": "2026-12-31 19:37 KST",
+    "note": "19:00 감사에서는 noindex 쇼핑 특가 12편만 llms.txt에 남아 있었으나, 19:33 라이브 배포에서 얇은 글 10편이 추가로 noindex되면서 llms.txt에 남은 noindex 기사 링크가 22편이 됐다(라이브 sitemap 기사 URL 411 vs llms.txt 기사 링크 433).",
+    "noindexArticleLinksInLlms": 22,
+    "sitemapArticleUrls": 411,
+    "llmsArticleLinks": 433,
+    "sampleRobotsChecked": [
+     "dpick-issue-20261230-trend-08",
+     "dpick-issue-20261222-10",
+     "dpick-original-20261220-morning-brief",
+     "dpick-issue-20261230-trend-02",
+     "dpick-issue-20261228-fun3-03",
+     "dpick-issue-20261228-08",
+     "dpick-issue-20261221-09",
+     "dpick-shop-20261220-01-happyhwan",
+     "dpick-shop-20261220-12-seoneulhan-dialogue"
+    ],
+    "sampleRobotsValue": "noindex, follow (HTTP 200)"
+   },
+   "before": {
+    "file": "llms.txt",
+    "bytes": 194720,
+    "lines": 812,
+    "sha256": "30ef6d6688739368aae194465f7cdf14a31139bb68c4c24a9f90b2af2a930844",
+    "articleLinks": 433,
+    "noindexArticleLinks": 22
+   },
+   "after": {
+    "file": "llms.txt (현 스냅샷에서 아래 22줄만 삭제했을 때)",
+    "bytes": 186916,
+    "lines": 790,
+    "sha256": "6fae39958a5ae2cb3dfe8fa052a59944af500ebebe44322bf80833eab76906bf",
+    "articleLinks": 411,
+    "noindexArticleLinks": 0
+   },
+   "groups": {
+    "shop20261220": 12,
+    "newlyNoindex": 10,
+    "newlyNoindexIds": [
+     "dpick-issue-20261222-10",
+     "dpick-issue-20261222-09",
+     "dpick-issue-20261221-09",
+     "dpick-issue-20261221-08",
+     "dpick-issue-20261221-06",
+     "dpick-original-20261220-morning-brief",
+     "dpick-issue-20261230-trend-08",
+     "dpick-issue-20261230-trend-02",
+     "dpick-issue-20261228-fun3-03",
+     "dpick-issue-20261228-08"
+    ]
+   },
+   "patchMode": "llms.txt은 빌드 산출 정적 파일(dpick.pages.dev/llms.txt도 동일 194,720 B로 200). 생성기에서 noindex 기사(meta robots noindex 또는 sitemap 제외 목록)를 빼고 재생성하거나, 현 스냅샷 기준 아래 removals 22줄을 그대로 삭제한다. 라이브 파일 직접 수정 금지 — 다음 빌드에서 반영.",
+   "removals": [
+    {
+     "line": 400,
+     "id": "dpick-issue-20261222-10",
+     "url": "https://dpick.net/articles/dpick-issue-20261222-10",
+     "text": "- ['어른용'부터 '40주년'까지 골라 보는 호두까기인형…연말 제야음악회·송년 무대 매진 행렬](https://dpick.net/articles/dpick-issue-20261222-10): 올해 12월 공연가는 세 가지 호두까기인형과 제야음악회, 송년 무대로 가득하다. 국립발레단의 화려한 기교, 유니버설발레단의 40주년 무대, 서울발레시어터의 한국적 변주까지—취향과 예산에 맞춰 고르는 재미가 있다."
+    },
+    {
+     "line": 401,
+     "id": "dpick-issue-20261222-09",
+     "url": "https://dpick.net/articles/dpick-issue-20261222-09",
+     "text": "- [12m 트리에 회전목마까지…모레 개막 '한강 크리스마스 마켓'과 체험형 연말 문화](https://dpick.net/articles/dpick-issue-20261222-09): 오는 24일부터 27일까지 뚝섬한강공원이 크리스마스 마을로 변한다. 12m 대형 트리와 회전목마, 오두막 8동과 50개 마켓 부스, 버스킹과 재즈 공연까지—사고 모으는 대신 직접 가서 즐기는 '체험형 연말'이 올해 트렌드로 굳어지고 있다."
+    },
+    {
+     "line": 410,
+     "id": "dpick-issue-20261221-09",
+     "url": "https://dpick.net/articles/dpick-issue-20261221-09",
+     "text": "- [2010년대 감성 역주행…Z세대·알파 세대가 '아이폰 5c'와 10년 전 패션을 찾는 이유](https://dpick.net/articles/dpick-issue-20261221-09): 알록달록한 '아이폰 5c'와 10년 전 스타일의 패션, 소품이 Z세대와 알파 세대 사이에서 다시 인기를 끈다. 스마트폰이 너무 비슷해진 시대에, 개성과 아날로그 감성을 찾아 오래된 것을 골라 드는 역주행이 이어지고 있다."
+    },
+    {
+     "line": 411,
+     "id": "dpick-issue-20261221-08",
+     "url": "https://dpick.net/articles/dpick-issue-20261221-08",
+     "text": "- [2026 올해의 단어 '휴먼(Human)'…AI 콘텐츠 홍수 속 다시 귀해진 '사람의 손길'](https://dpick.net/articles/dpick-issue-20261221-08): AI가 만든 글과 그림, 영상이 넘쳐나는 한 해, 올해의 단어로 '휴먼(Human)'이 꼽혔다. 기계가 대신할 수 없는 사람의 손길과 취향, 그리고 실수까지도 진정성으로 다시 소비되고 있다."
+    },
+    {
+     "line": 413,
+     "id": "dpick-issue-20261221-06",
+     "url": "https://dpick.net/articles/dpick-issue-20261221-06",
+     "text": "- [고물가가 바꾼 장바구니…편의점 마감할인·셰프 간편식·겨울 호떡·붕어빵 특수](https://dpick.net/articles/dpick-issue-20261221-06): 고물가가 길어지면서 소비자들은 외식 대신 편의점 마감할인과 셰프가 만든 간편식을 찾고, 길거리에서는 겨울 간식 호떡·붕어빵이 특수를 누리고 있다. '비싸게 한 끼'보다 '알뜰하게 제대로'를 고르는 장바구니 변화가 뚜렷하다."
+    },
+    {
+     "line": 502,
+     "id": "dpick-shop-20261220-01-happyhwan",
+     "url": "https://dpick.net/articles/dpick-shop-20261220-01-happyhwan",
+     "text": "- [상쾌환 숙취해소제 30g 52% 할인 (11,900원) — 정가 24,900원·리뷰 18,389개](https://dpick.net/articles/dpick-shop-20261220-01-happyhwan): 송년회와 연말 모임이 몰리는 12월, 다음 날 아침이 걱정된다면 지금 쟁여둘 타이밍입니다. 상쾌환 숙취해소제 30g이 정가 24,900원에서 52% 내려 11,900원에 올라왔습니다."
+    },
+    {
+     "line": 503,
+     "id": "dpick-shop-20261220-02-zenu-coffee",
+     "url": "https://dpick.net/articles/dpick-shop-20261220-02-zenu-coffee",
+     "text": "- [설탕 대신 스테비아·단백질로 채운 커피믹스 100개입, 51% 할인 (33,830원)](https://dpick.net/articles/dpick-shop-20261220-02-zenu-coffee): 매일 아침·식후에 커피 한 잔씩 마시는 집이라면 커피믹스 100개입 한 통이면 넉넉합니다. 제누 스테비아 단백질 커피믹스 오리지널이 69,900원에서 51% 내려 33,830원입니다."
+    },
+    {
+     "line": 504,
+     "id": "dpick-shop-20261220-03-emart-tangerine",
+     "url": "https://dpick.net/articles/dpick-shop-20261220-03-emart-tangerine",
+     "text": "- [이마트몰 베스트 1위 감귤 3kg, 43% 할인 8,980원 — 겨울 간식·주스까지 한 박스로](https://dpick.net/articles/dpick-shop-20261220-03-emart-tangerine): 이마트몰 전체 베스트 1위에 오른 파머스픽 당도선별 감귤 3kg이 정가 15,980원에서 43% 내려 8,980원입니다. 겨울철 온 가족 간식으로, 주스 재료로 부담 없이 사기 좋은 가격입니다."
+    },
+    {
+     "line": 505,
+     "id": "dpick-shop-20261220-04-gmarket-spam",
+     "url": "https://dpick.net/articles/dpick-shop-20261220-04-gmarket-spam",
+     "text": "- [G마켓 베스트 1위 스팸 라이트 10개, 50% 할인 14,900원 — 개당 1,490원꼴](https://dpick.net/articles/dpick-shop-20261220-04-gmarket-spam): G마켓 전체 베스트 1위에 오른 스팸 라이트 120g 10개가 30,000원에서 50% 내려 14,900원입니다. 캔 하나당 1,490원꼴이라, 식탁 반찬부터 캠핑까지 쟁여두기 좋은 가격입니다."
+    },
+    {
+     "line": 506,
+     "id": "dpick-shop-20261220-05-vivre-cleaner",
+     "url": "https://dpick.net/articles/dpick-shop-20261220-05-vivre-cleaner",
+     "text": "- [49% 할인, 리뷰 3.1만 — BLDC 무선청소기 V25000이 13만 원대로](https://dpick.net/articles/dpick-shop-20261220-05-vivre-cleaner): 무선청소기를 하나 장만할 때가 됐다고 느꼈다면, 오늘 가격을 눈여겨볼 만합니다. 비브르 무선 스틱 청소기 V25000이 260,000원에서 49% 내려 131,100원입니다."
+    },
+    {
+     "line": 507,
+     "id": "dpick-shop-20261220-06-gap-slipper",
+     "url": "https://dpick.net/articles/dpick-shop-20261220-06-gap-slipper",
+     "text": "- [롯데온 베스트 1위 GAP 패딩 슬리퍼, 50% 할인 — 최대혜택가 27,540원](https://dpick.net/articles/dpick-shop-20261220-06-gap-slipper): 롯데온 실시간 베스트 1위(남성패션 1위)에 오른 GAP 엘리오 패딩 슬리퍼가 50% 할인된 39,900원입니다. 카드·쿠폰 혜택을 더한 최대혜택가는 27,540원까지 내려갑니다."
+    },
+    {
+     "line": 508,
+     "id": "dpick-shop-20261220-07-hanam-jjukkumi",
+     "url": "https://dpick.net/articles/dpick-shop-20261220-07-hanam-jjukkumi",
+     "text": "- [G마켓 베스트 5위 하남쭈꾸미 5팩, 47,180원 — 퇴근 후 저녁 고민 끝](https://dpick.net/articles/dpick-shop-20261220-07-hanam-jjukkumi): G마켓 전체 베스트 5위에 오른 하남쭈꾸미 보통매운맛 500g×5팩이 62,900원에서 24% 내려 47,180원입니다. 한 팩만 꺼내면 퇴근 후 10분이면 저녁 한 상이 차려집니다."
+    },
+    {
+     "line": 509,
+     "id": "dpick-shop-20261220-08-vitaminc",
+     "url": "https://dpick.net/articles/dpick-shop-20261220-08-vitaminc",
+     "text": "- [리뷰 8.7만·40% 할인 — 비타민C 1000mg 600정(20개월분)이 27,000원](https://dpick.net/articles/dpick-shop-20261220-08-vitaminc): 매일 챙기는 영양제 중 가장 가성비가 중요한 비타민C. 바이탈프로그램 비타민C 1000mg 600정이 45,000원에서 40% 내려 27,000원입니다. 한 정당 45원꼴로 20개월분입니다."
+    },
+    {
+     "line": 510,
+     "id": "dpick-shop-20261220-09-comet-roll",
+     "url": "https://dpick.net/articles/dpick-shop-20261220-09-comet-roll",
+     "text": "- [42% 할인, 코멧 베이직 점보롤 16롤 63,400원 — 화장지 쟁여둘 날](https://dpick.net/articles/dpick-shop-20261220-09-comet-roll): 사고 싶을 때마다 가격이 오르내리는 화장지, 오늘은 쟁여두기 좋은 날입니다. 코멧 베이직 2겹 점보롤(300m×16롤)이 110,000원에서 42% 내려 63,400원입니다."
+    },
+    {
+     "line": 511,
+     "id": "dpick-shop-20261220-10-airpods5",
+     "url": "https://dpick.net/articles/dpick-shop-20261220-10-airpods5",
+     "text": "- [에어팟 5세대 노이즈캔슬링, 하이마트 최대혜택가 217,550원 — 오늘 의외로 괜찮은 가격](https://dpick.net/articles/dpick-shop-20261220-10-airpods5): 출퇴근길·운동할 때 귀에 꽂을 무선이어폰을 찾고 있었다면, Apple 에어팟 5세대 노이즈캔슬링이 하이마트에서 229,000원, 최대혜택가 217,550원에 올라왔습니다."
+    },
+    {
+     "line": 512,
+     "id": "dpick-shop-20261220-11-iherb-goldc",
+     "url": "https://dpick.net/articles/dpick-shop-20261220-11-iherb-goldc",
+     "text": "- [아이허브 Gold C 비타민C 1,000mg 240정, 17,920원 — 리뷰 39만여 개·1정당 75원꼴](https://dpick.net/articles/dpick-shop-20261220-11-iherb-goldc): 아이허브 베스트셀러 1위 캘리포니아골드뉴트리션 Gold C 비타민C 1,000mg 240정이 21,082원에서 15% 내려 17,920원입니다. 한 정당 75원꼴로, 가족이 함께 먹기 좋은 대용량입니다."
+    },
+    {
+     "line": 513,
+     "id": "dpick-shop-20261220-12-seoneulhan-dialogue",
+     "url": "https://dpick.net/articles/dpick-shop-20261220-12-seoneulhan-dialogue",
+     "text": "- [예스24 베스트 1위 『서늘한 대화』 — 정재승의 신간, 19,800원(10% 할인)](https://dpick.net/articles/dpick-shop-20261220-12-seoneulhan-dialogue): 예스24 전체 베스트셀러 1위에 오른 정재승 저 『서늘한 대화』가 정가 22,000원에서 10% 내려 19,800원입니다. 인공지능이 인간의 자리에 들어온 뒤 우리에게 남겨진 질문들을 다룬 책입니다."
+    },
+    {
+     "line": 554,
+     "id": "dpick-original-20261220-morning-brief",
+     "url": "https://dpick.net/articles/dpick-original-20261220-morning-brief",
+     "text": "- [12월 20일 오늘의 이슈·알뜰 특가 핵심 3줄 요약](https://dpick.net/articles/dpick-original-20261220-morning-brief): 디픽넷이 12월 20일 오전 8시 40분 기준 전국 커뮤니티·뉴스 31곳에서 모은 548건(핫딜 84건)을 직접 훑고, 오늘 꼭 알아둘 이슈와 알뜰 정보만 세 갈래로 추렸습니다."
+    },
+    {
+     "line": 562,
+     "id": "dpick-issue-20261230-trend-08",
+     "url": "https://dpick.net/articles/dpick-issue-20261230-trend-08",
+     "text": "- [\"1.2L 책상 위에서 2,000억 파라미터 AI\"…에이서 베리톤 RA110 국내 출시](https://dpick.net/articles/dpick-issue-20261230-trend-08)"
+    },
+    {
+     "line": 568,
+     "id": "dpick-issue-20261230-trend-02",
+     "url": "https://dpick.net/articles/dpick-issue-20261230-trend-02",
+     "text": "- [\"9급 초임 월 300만 원\"…2027년 공무원 보수 3.9% 인상, 16년 만에 최고](https://dpick.net/articles/dpick-issue-20261230-trend-02)"
+    },
+    {
+     "line": 644,
+     "id": "dpick-issue-20261228-fun3-03",
+     "url": "https://dpick.net/articles/dpick-issue-20261228-fun3-03",
+     "text": "- ['기록의 여왕' 황연주, 31일 수원서 마지막 인사…22시즌 마침표](https://dpick.net/articles/dpick-issue-20261228-fun3-03)"
+    },
+    {
+     "line": 648,
+     "id": "dpick-issue-20261228-08",
+     "url": "https://dpick.net/articles/dpick-issue-20261228-08",
+     "text": "- [이번 주(28~31일) 경제 달력…30일 산업활동동향·31일 연간 물가와 '2027년 달라지는 것'](https://dpick.net/articles/dpick-issue-20261228-08)"
+    }
+   ],
+   "acceptance": [
+    "llms.txt 기사 링크 411 == sitemap 기사 URL 411",
+    "llms.txt에 noindex 기사(12-20 쇼핑 특가 12 + 신규 noindex 10) URL 0",
+    "llms.txt에 timecapsule·onthisday 0 유지",
+    "줄 수 812 → 790 (현 스냅샷 기준), 바이트 194,720 → 186,916"
+   ]
+  },
+  {
+   "id": "FP-5a",
+   "auditNo": 5,
+   "priority": "P3",
+   "state": "resolved-live",
+   "title": "/copyright 숨김 {{TAKEDOWN_FORM_URL}} 2회 — a194에서 0건으로 정리 완료",
+   "before19_31": {
+    "placeholderCount": 2,
+    "occurrences": [
+     {
+      "where": "HTML 주석 12~13행",
+      "text": "      {{TAKEDOWN_FORM_URL}}  전용 게시중단 접수 폼 URL(운영 중인 폼이 있을 때만).\n                             치환하지 않으면 \"전용 접수 폼 열기\" 버튼이 자동으로 숨겨집니다."
+     },
+     {
+      "where": "숨김 앵커 688행",
+      "text": "      <a class=\"btn btn-ghost\" id=\"takedownFormLink\" hidden data-form-url=\"{{TAKEDOWN_FORM_URL}}\">전용 접수 폼 열기</a>"
+     }
+    ],
+    "comment23": "  · 문의·게시중단 창구: /contact (라이브 확인) + 위 플레이스홀더.",
+    "visibleTextPlaceholder": 0
+   },
+   "after19_37": {
+    "bytes": 70058,
+    "sha256": "b39f8bcdd3ddf4d30389b1cce63c54f2259a52b2185081e6562cf88236ef6aa2",
+    "placeholderCount": 0,
+    "comment12_13": "  · 전용 게시중단 접수 폼은 운영 중인 폼이 있을 때만 연결합니다. 연결하기 전에는\n    \"전용 접수 폼 열기\" 버튼이 자동으로 숨겨집니다.",
+    "comment23": "  · 문의·게시중단 창구: /contact (라이브 확인) + 위 게시중단 접수 폼(연결 시).",
+    "anchorRemoved": true,
+    "policyPagesPlaceholders": {
+     "about": 0,
+     "privacy": 0,
+     "terms": 0,
+     "contact": 0,
+     "copyright": 0
+    }
+   },
+   "residual": {
+    "deadJsHandler": {
+     "lines": "773~782행 (스냅샷 기준)",
+     "state": "no-op",
+     "text": "  var formLink = document.getElementById('takedownFormLink');\n  if (formLink) { … }",
+     "why": "앵커가 제거돼 getElementById 결과가 null → if (formLink) 미실행. 화면·동작 영향 0."
+    },
+    "optionalCleanup": "다음 빌드에서 위 773~782행 블록을 지우면 잔여 참조 0(PLACEHOLDER 정규식은 이메일 검사에 계속 사용하므로 유지)."
+   },
+   "action": "none (필수 조치 없음)"
+  },
+  {
+   "id": "FP-5b",
+   "auditNo": 5,
+   "priority": "P1",
+   "state": "open",
+   "title": "dpick.pages.dev /sitemap.xml·/robots.txt 301 처리 — _worker.js 최상단 host 301 규칙",
+   "liveRecheck": {
+    "checkedAtKst": "2026-12-31 19:31~19:38 KST",
+    "pageRoutes301": [
+     {
+      "path": "/",
+      "http": 301,
+      "location": "https://dpick.net/"
+     },
+     {
+      "path": "/about",
+      "http": 301,
+      "location": "https://dpick.net/about"
+     },
+     {
+      "path": "/privacy",
+      "http": 301,
+      "location": "https://dpick.net/privacy"
+     },
+     {
+      "path": "/playground",
+      "http": 301,
+      "location": "https://dpick.net/playground"
+     },
+     {
+      "path": "/manifest.webmanifest",
+      "http": 301,
+      "location": "https://dpick.net/manifest.webmanifest"
+     },
+     {
+      "path": "/articles/dpick-issue-20261221-07",
+      "http": 301,
+      "location": "https://dpick.net/articles/dpick-issue-20261221-07"
+     }
+    ],
+    "staticPathsStill200": [
+     {
+      "path": "/sitemap.xml",
+      "http": 200,
+      "bytes": 207017
+     },
+     {
+      "path": "/robots.txt",
+      "http": 200,
+      "bytes": 1265
+     },
+     {
+      "path": "/sitemap-index.xml",
+      "http": 200
+     },
+     {
+      "path": "/llms.txt",
+      "http": 200,
+      "bytes": 194720
+     },
+     {
+      "path": "/llms-full.txt",
+      "http": 200
+     },
+     {
+      "path": "/ads.txt",
+      "http": 200
+     },
+     {
+      "path": "/rss.xml",
+      "http": 200
+     },
+     {
+      "path": "/data/articles.json",
+      "http": 200
+     },
+     {
+      "path": "/assets/js/app.js",
+      "http": 200
+     },
+     {
+      "path": "/sw.js",
+      "http": 200
+     }
+    ],
+    "workerHandled410": {
+     "path": "/sitemap-timecapsule-intl.xml",
+     "http": 410
+    },
+    "redirectConfigFiles": {
+     "_redirects": 404,
+     "_headers": 404,
+     "_routes.json": 404
+    },
+    "referenceWwwHost": {
+     "url": "https://www.dpick.net/sitemap.xml",
+     "http": 301,
+     "location": "https://dpick.net/sitemap.xml"
+    },
+    "rootCause": "사이트는 Cloudflare Pages 고급 모드(_worker.js)로 서빙된다. 현재 워커(또는 Pages 라우팅)는 HTML 페이지 라우트만 dpick.net으로 301하고, 정적 파일(sitemap·robots·sitemap-index·llms·ads·rss·data/articles.json·assets·sw.js)은 호스트 체크 없이 200으로 그대로 서빙한다. _redirects 파일은 배포본에 없고(404), 고급 모드(_worker.js)에서는 _redirects가 적용되지 않는다."
+   },
+   "rule": {
+    "where": "_worker.js의 fetch 핸들러 최상단 (env.ASSETS.fetch·라우팅보다 앞)",
+    "code": "export default {\n  async fetch(request, env, ctx) {\n    const url = new URL(request.url);\n    if ((url.hostname === 'dpick.pages.dev' || url.hostname.endsWith('.dpick.pages.dev'))\n        && !url.pathname.startsWith('/cdn-cgi/')) {\n      return Response.redirect('https://dpick.net' + url.pathname + url.search, 301);\n    }\n    // … 기존 로직 그대로\n  }\n};",
+    "whyNot_redirects": "배포본에 /_redirects가 없고(404), Cloudflare Pages 고급 모드(_worker.js)에서는 _redirects 규칙이 무시된다. 같은 이유로 _headers도 적용되지 않는다.",
+    "whyNot_zoneRules": "Cloudflare Redirect Rules·Bulk Redirects는 dpick.net 존 범위라 pages.dev 호스트를 대상으로 잡을 수 없다. 같은 Pages 프로젝트의 _worker.js host 체크가 무료이자 유일한 지점이다.",
+    "notes": [
+     "쿼리스트링 유지(url.search), 경로 그대로(url.pathname).",
+     "/cdn-cgi/* 는 Cloudflare 내부 경로라 제외.",
+     "리다이렉트 대신 410/404를 택할 이유 없음 — www.dpick.net/sitemap.xml이 이미 같은 방식(301→dpick.net)으로 동작."
+    ]
+   },
+   "before": [
+    "GET https://dpick.pages.dev/sitemap.xml → 200 (207,017 B, application/xml; dpick.net/sitemap.xml과 바이트·etag 동일)",
+    "GET https://dpick.pages.dev/robots.txt → 200 (1,265 B, text/plain; dpick.net/robots.txt와 etag 동일)",
+    "GET https://dpick.pages.dev/sitemap-index.xml → 200 / /llms.txt → 200 / /llms-full.txt → 200 / /ads.txt → 200 / /rss.xml → 200 / /data/articles.json → 200"
+   ],
+   "after": [
+    "GET https://dpick.pages.dev/sitemap.xml → 301 Location: https://dpick.net/sitemap.xml",
+    "GET https://dpick.pages.dev/robots.txt → 301 Location: https://dpick.net/robots.txt",
+    "GET https://dpick.pages.dev/sitemap-index.xml → 301 Location: https://dpick.net/sitemap-index.xml",
+    "GET https://dpick.pages.dev/llms.txt → 301 Location: https://dpick.net/llms.txt",
+    "GET https://dpick.pages.dev/llms-full.txt → 301 Location: https://dpick.net/llms-full.txt",
+    "GET https://dpick.pages.dev/ads.txt → 301 Location: https://dpick.net/ads.txt",
+    "GET https://dpick.pages.dev/rss.xml → 301 Location: https://dpick.net/rss.xml",
+    "GET https://dpick.pages.dev/data/articles.json → 301 Location: https://dpick.net/data/articles.json",
+    "GET https://dpick.pages.dev/assets/js/app.js → 301 Location: https://dpick.net/assets/js/app.js",
+    "GET https://dpick.pages.dev/sw.js → 301 Location: https://dpick.net/sw.js",
+    "기존 페이지 라우트(/, /about, /privacy, /playground, /articles/… ) 301 유지 · dpick.net 쪽 200 유지(리다이렉트 루프 없음)"
+   ],
+   "acceptance": [
+    "curl -sI https://dpick.pages.dev/sitemap.xml → HTTP 301, location: https://dpick.net/sitemap.xml",
+    "curl -sI https://dpick.pages.dev/robots.txt → HTTP 301, location: https://dpick.net/robots.txt",
+    "pages.dev 정적 자산 전부 301(LLM·RSS·데이터·에셋 포함), dpick.net 원본 전부 200 유지",
+    "pages.dev 페이지 라우트 301 유지 · /cdn-cgi/* 무한 리다이렉트 없음",
+    "재배포 후 https://dpick.net/sitemap.xml 200·641 URL·robots.txt 200 유지"
+   ]
+  }
+ ],
+ "applyGuide": {
+  "target": "라이브 articles.json(또는 기사별 JSON)·정적 llms.txt 생성기·_worker.js",
+  "order": [
+   "1) FP-1: dpick-issue-20261225-09에 disclosure 필드 추가",
+   "2) FP-2: 라이브 구 제목 3건을 스테이징 신 제목으로 교체(title 해시 일치 시에만)",
+   "3) FP-4b: llms.txt 생성 시 noindex 기사 제외(또는 현 스냅샷 기준 removals 22줄 삭제)",
+   "4) FP-5b: _worker.js fetch 핸들러 최상단에 dpick.pages.dev → dpick.net 301 host 체크 추가 후 재배포",
+   "5) FP-3·FP-4a·FP-5a: 라이브에서 이미 해소 — 조치 없음(검증 기록만)"
+  ],
+  "precondition": "각 항목 before 값·해시(titleSha1_12, llms sha256, copyright placeholderCount, pages.dev 응답)가 현재 라이브와 같은지 먼저 확인. 다르면 그 항목은 건너뛰고 보고한다.",
+  "manifestJsonTouched": false,
+  "liveArticlesJsonTouchedByThisPatch": false,
+  "conflictNotes": [
+   "dpick-seo-meta-length-patch-20261231.json(seoTitle·seoDescription 필드 전용)과 필드가 겹치지 않음 — 충돌 없음.",
+   "dpick-adsense-thin-expand-batch4/batch10 스테이징 파일의 afterArticle에는 title 외 다른 필드 변경분도 함께 있다. 이 패치는 title만 반영하고 나머지는 그 배치 파일 안내를 따른다."
+  ]
+ },
+ "validation": {
+  "checks": [
+   "items[FP-1].after.disclosure 문자열 길이 262자, 금지 가격 표현 0",
+   "items[FP-2].patches 3건 모두 liveTitleSha1_12 != stagedTitleSha1_12, stagedTitle == 배치 파일 afterArticle.title",
+   "items[FP-4b].removals 22건 모두 라이브 llms.txt의 실제 줄 번호·URL과 일치, 그 줄에 금지 가격 표현 0",
+   "items[FP-4b].after.sha256 == 현 스냅샷 llms.txt에서 removals 22줄 삭제 후 실제 해시",
+   "items[FP-5b].rule.code에 응답 301·경로·쿼리 보존·/cdn-cgi 제외 포함"
+  ],
+  "liveVerifyAfterApply": [
+   "curl -s https://dpick.net/data/articles.json → dpick-issue-20261225-09.disclosure 존재, 3편 title == stagedTitle",
+   "curl -s https://dpick.net/articles/dpick-issue-20261225-09 | grep artDisclosure → 1건",
+   "curl -s https://dpick.net/llms.txt → 기사 링크 411, noindex 기사 22편 URL 0, timecapsule 0",
+   "curl -sI https://dpick.pages.dev/sitemap.xml / robots.txt → 301 Location https://dpick.net/…",
+   "curl -sI https://dpick.net/sitemap.xml → 200 · https://dpick.net/playground/onthisday → 410 유지"
+  ]
+ },
+ "guardrails": {
+  "pii": "없음(개인 연락처·실명·생년월일·개인 메일 0)",
+  "internalNames": "없음(내부 호칭·도구명·작업 경로 0)",
+  "bannedPriceTerms": "없음",
+  "publicText": "새로 쓰는 공개 문구는 표시광고법 기준의 제휴(대가성) 고지와 AI 연출 이미지 고지뿐"
+ },
+ "sources": [
+  "https://dpick.net/data/articles.json",
+  "https://dpick.net/articles/dpick-issue-20261225-09",
+  "https://dpick.net/llms.txt",
+  "https://dpick.net/copyright",
+  "https://dpick.net/sitemap.xml",
+  "https://dpick.net/robots.txt",
+  "https://dpick.net/playground/onthisday",
+  "https://dpick.net/playground",
+  "https://dpick.pages.dev/sitemap.xml",
+  "https://dpick.pages.dev/robots.txt",
+  "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/dpick-adsense-thin-expand-batch4-20261231.json",
+  "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/data/dpick-adsense-thin-expand-batch10-20261231.json"
+ ]
+}
