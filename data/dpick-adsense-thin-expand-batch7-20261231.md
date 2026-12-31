@@ -1,9 +1,9 @@
 # 디픽넷 애드센스 승인 모드 — <1,000자 짧은 기사 고독창성 보강안 7차 (2026-12-31)
 
-- **납품 파일**: `data/dpick-adsense-thin-expand-batch7-20261231.json` (schema `dpick-patch/adsense-thin-expand-v1`, kind `adsense-thin-expand-batch7`), 이 문서
+- **보강안 파일**: `data/dpick-adsense-thin-expand-batch7-20261231.json` (schema `dpick-patch/adsense-thin-expand-v1`, kind `adsense-thin-expand-batch7`), 이 문서
 - **기준 스냅샷**: https://dpick.net/data/articles.json HTTP 200 · `updatedAt` `2026-12-30T06:49:52Z` · 기사 **444편** (조회 2026-12-31 06:00 KST)
 - **검증 시각**: 2026-12-31 06:00 KST · 출처 URL **16/16 HTTP 200**
-- **상태**: 스테이징/납품 보강안 — **라이브 `articles.json`·`data/manifest.json` 무변경**. 개발 담당이 `id` 대조 후 `afterArticle`로 교체 반영한다.
+- **상태**: 스테이징 보강안 — **라이브 `articles.json`·`data/manifest.json` 무변경**. 개발 담당이 `id` 대조 후 `afterArticle`로 교체 반영한다.
 - **앞선 배치와의 관계**: GitHub `main`의 1차~5차 JSON(`dpick-adsense-thin-expand-20261231`, `batch2`~`batch5`)에서 25편 id를 모두 읽어 제외했고, 6차 선행 선택 5편과도 겹치지 않는 **중복 0건** 5편이다.
 
 ## 한눈에 보기
@@ -106,6 +106,10 @@
   - 관세청 — 해외직구물품 예상세액 조회 · https://www.customs.go.kr/kcs/ad/tax/BuyTaxCalculation.do?mi=808
   - 소비자24 — 통관절차 개관 — 해외직구 전 점검 사항 · https://www.consumer.go.kr/consumer/subIndex/1254.do
 
+## 참고 메모
+
+- **시의성 제외 후보 재평가**: `timelyOrEntertainmentSkipped` 중 `dpick-issue-20261221-04`·`dpick-issue-20261222-06`·`dpick-original-20261220-year-end-checklist` 3편은 7차 선정 시점(06:00 KST)에 기한이 임박·종료된 기사로 보고 제외했으나, 같은 날 9차에서 당일 마감 기사로 재평가해 선정했다(차수 간 판단 차이 기록).
+
 ## 검증
 
 - **1차 출처 URL**: 16개 고유 URL 전부 **HTTP 200** (2026-12-31 06:00 KST)
@@ -120,5 +124,5 @@
 1. `articles[]`에서 `id`로 라이브 기사를 찾는다(배열 인덱스 아님).
 2. `afterArticle` 객체로 해당 기사를 통째로 교체한다(필드 단위 패치가 아니라 전체 교체).
 3. `cautions` 3줄이 체크리스트이고, `compareTable`은 `compareTables[0]`과 같은 값이다. `actionLink`·`image`·`images`는 라이브 값 그대로 유지했다.
-4. 라이브 반영 후 `manifest.json`은 개발 담당이 갱신한다(이 납품에서는 건드리지 않음).
+4. 라이브 반영 후 `manifest.json`은 개발 담당이 갱신한다(이 보강안에서는 건드리지 않음).
 

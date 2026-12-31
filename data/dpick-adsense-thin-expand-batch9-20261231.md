@@ -1,9 +1,9 @@
 # 디픽넷 애드센스 승인 모드 — <1,000자 짧은 기사 고독창성 보강안 9차 (2026-12-31)
 
-- **납품 파일**: `data/dpick-adsense-thin-expand-batch9-20261231.json` (schema `dpick-patch/adsense-thin-expand-v1`, kind `adsense-thin-expand-batch9`), 이 문서
+- **보강안 파일**: `data/dpick-adsense-thin-expand-batch9-20261231.json` (schema `dpick-patch/adsense-thin-expand-v1`, kind `adsense-thin-expand-batch9`), 이 문서
 - **기준 스냅샷**: https://dpick.net/data/articles.json HTTP 200 · `updatedAt` `2026-12-30T06:49:52Z` · 기사 **444편** (조회 2026-12-31 06:15 KST)
 - **검증 시각**: 2026-12-31 06:15 KST · 출처 URL **17/17 HTTP 200**
-- **상태**: 스테이징/납품 보강안 — **라이브 `articles.json`·`data/manifest.json` 무변경**. 개발 담당이 `id` 대조 후 `afterArticle`로 교체 반영한다.
+- **상태**: 스테이징 보강안 — **라이브 `articles.json`·`data/manifest.json` 무변경**. 개발 담당이 `id` 대조 후 `afterArticle`로 교체 반영한다.
 - **앞선 배치와의 관계**: 선행 4편·1~8차·진행 중 10차와 겹치지 않는 5편(중복 0건).
 
 ## 한눈에 보기
@@ -19,7 +19,7 @@
 ## 선정 기준과 제외 목록
 
 - 기준 목록: `data/dpick-adsense-readiness-audit-20261231.json`의 `articles.thinList` **68편** 중 미보강 레거시 **47편**(remaining_legacy 28 + other_1220_legacy 19).
-- **제외(선행 선보강 4편)**: `dpick-issue-20261230-trend-02`, `dpick-issue-20261221-06`, `dpick-issue-20261221-08`, `dpick-issue-20261221-09`
+- **제외(선행 보강 4편)**: `dpick-issue-20261230-trend-02`, `dpick-issue-20261221-06`, `dpick-issue-20261221-08`, `dpick-issue-20261221-09`
 - **제외(1차)**: `dpick-issue-20261230-trend-01`, `dpick-issue-20261230-trend-03`, `dpick-issue-20261230-trend-04`, `dpick-issue-20261230-trend-05`, `dpick-issue-20261230-trend-09`
 - **제외(2차)**: `dpick-mag-20261226-1900-2027-national-scholarship-jan7-5bracket`, `dpick-festival-20261226-batch3-gyeongbuk-buncheon-santa-village`, `dpick-festival-20261226-batch1-gyeonggi-morningcalm-five-color-light-garden`, `dpick-mag-20261226-2100-2027-yearend-academy-fee-night-allowance`, `dpick-mag-20261225-0900-jeonse-loan-guarantee-ratio-2027`
 - **제외(3차)**: `dpick-issue-20261221-07`, `dpick-issue-20261221-02`, `dpick-issue-20261221-03`, `dpick-issue-20261221-01`, `dpick-ali-20261220-05-timemore-basic3-coffee-scale`
@@ -109,6 +109,10 @@
   - 불스원몰 — 「사계절 물없이 바로쓰는 부동액 3L」 · https://www.bullsonemall.com/store/product.detail.oz?pdtIdx=11052
   - 불스원몰 — 「사계절 물 없이 바로쓰는 부동액 핑크 3L」 · https://www.bullsonemall.com/store/product.detail.oz?pdtIdx=13134
 
+## 참고 메모
+
+- **라이브 기사와의 중복 인상 정리**: `#1 dpick-issue-20261222-06`(「"대중교통 40% 공제 올해가 마지막"…내년 세제개편 전 연내 결제 체크리스트」)은 라이브 `dpick-issue-20261229-05`(「"버스·지하철 40% 공제, 올해가 마지막"…2027년 1월 1일 사용분부터 15%·30%로」)와 같은 소재다. 라이브 12-29 기사가 법률 공포(12-22) 보도 중심인 것과 달리, 이 보강안 #1은 "연내 결제 체크리스트" 각도로 카드별 공제율 변화·추가공제 한도 100만 원 축소·문화비 요건 폐지·연말정산 전 확인 3줄을 정리해 차별화했다.
+
 ## 검증
 
 - **1차 출처 URL**: 17개 고유 URL 전부 **HTTP 200** (2026-12-31 06:15 KST)
@@ -123,5 +127,5 @@
 1. `articles[]`에서 `id`로 라이브 기사를 찾는다(배열 인덱스 아님).
 2. `afterArticle` 객체로 해당 기사를 통째로 교체한다(필드 단위 패치가 아니라 전체 교체).
 3. `checkedAtKst`·`faq`·`cautions`·`compareTables`는 기존 스키마 필드 그대로다. `cautions`가 체크리스트다.
-4. 라이브 반영 후 `manifest.json`은 개발 담당이 갱신한다(이 납품에서는 건드리지 않음).
+4. 라이브 반영 후 `manifest.json`은 개발 담당이 갱신한다(이 보강안에서는 건드리지 않음).
 

@@ -33,7 +33,7 @@
   }
  },
  "policy": {
-  "scope": "라이브 기사는 수정하지 않고, 같은 id·URL로 교체 적용할 수 있는 보강안(afterArticle)만 납품한다.",
+  "scope": "라이브 기사는 수정하지 않고, 같은 id·URL로 교체 적용할 수 있는 보강안(afterArticle)만 제공한다.",
   "bodyLength": "가시 본문 공백 제외 1,800~2,100자, 공백 포함 2,300~2,550자",
   "structure": "첫 2줄 훅 · 모바일 2~3줄 짧은 문단(한 줄 82자 이하) · 비교표 2개 · 체크리스트(cautions) 3줄 · FAQ 4문항",
   "sources": "1차 공공/공식 출처만 사용, 전 URL curl HTTP 200 검증, checkedAtKst 및 기준일 명시",
@@ -183,7 +183,7 @@
     "afterCharsWithSpace": 2398,
     "faq": 4,
     "tables": 2,
-    "sources": 7
+    "sources": 6
    },
    {
     "id": "dpick-issue-20261221-03",
@@ -213,7 +213,7 @@
     "sources": 6
    }
   ],
-  "sourceUrlsVerified200": "32/32",
+  "sourceUrlsVerified200": "31/31",
   "complianceErrors": 0,
   "manifestTouched": false
  },
@@ -574,7 +574,7 @@
     "faq": 4,
     "compareTables": 2,
     "checklistCautions": 3,
-    "sources": 7,
+    "sources": 6,
     "readMinutes": 6,
     "checkedAtKst": "2026-12-31 05:23 KST"
    },
@@ -779,7 +779,7 @@
       "url": "https://www.lge.co.kr/story/newsroom/236266",
       "publishedDate": "2026-12-17",
       "checkedAtKst": "2026-12-31 05:23 KST",
-      "usedFor": "제품 사진 설명·탠덤 WOLED·초저반사·125 PPI"
+      "usedFor": "제품 사진 설명·탠덤 WOLED·초저반사·125 PPI·사이드스테이지·LG AI바이미·MST·3가지 배치·HDMI 미지원·윈도우 11·API 키·외부 전송·안티치트/DRM 제한·6가지 모드"
      },
      {
       "organization": "LG전자 뉴스룸",
@@ -796,14 +796,6 @@
       "publishedDate": "2026-12-16",
       "checkedAtKst": "2026-12-31 05:23 KST",
       "usedFor": "에이전틱 AI·LG 쉴드 적용 설명"
-     },
-     {
-      "organization": "LG Global Newsroom",
-      "title": "LG Electronics to Unveil Brightest UltraGear 5K2K OLED Gaming Monitor Yet, With AI Sidekick, at CES 2027 (2026-12-17)",
-      "url": "https://www.lg.com/global/newsroom/news/media-entertainment-solution/lg-electronics-to-unveil-brightest-ultragear-5k2k-oled-gaming-monitor-yet-with-an-ai-sidekick-at-ces-2027/",
-      "publishedDate": "2026-12-17",
-      "checkedAtKst": "2026-12-31 05:23 KST",
-      "usedFor": "MST·3가지 배치·HDMI 미지원·윈도우 11·API 키·외부 전송·안티치트/DRM 제한·6가지 모드"
      },
      {
       "organization": "Microsoft Learn",
@@ -1821,12 +1813,6 @@
    "article": "dpick-issue-20261221-02",
    "organization": "LG전자",
    "url": "https://www.lg.co.kr/media/release/30898",
-   "http": "200"
-  },
-  {
-   "article": "dpick-issue-20261221-02",
-   "organization": "LG Global Newsroom",
-   "url": "https://www.lg.com/global/newsroom/news/media-entertainment-solution/lg-electronics-to-unveil-brightest-ultragear-5k2k-oled-gaming-monitor-yet-with-an-ai-sidekick-at-ces-2027/",
    "http": "200"
   },
   {

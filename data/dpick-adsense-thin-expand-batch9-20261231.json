@@ -19,7 +19,7 @@
   "bodyLengthMetric": "body 블록의 h/p/list 텍스트를 합친 길이(공백 제외 / 공백 포함 별도 표기)"
  },
  "policy": {
-  "scope": "라이브 기사는 수정하지 않고, 같은 id·URL로 교체 적용할 수 있는 보강안(afterArticle)만 납품한다.",
+  "scope": "라이브 기사는 수정하지 않고, 같은 id·URL로 교체 적용할 수 있는 보강안(afterArticle)만 제공한다.",
   "bodyLength": "본문 공백 제외 1,800~2,100자, 공백 포함 2,300~2,550자",
   "structure": "첫 2줄 훅 · 짧은 문단(한 줄 82자 이하) · 소제목 7~8개 · 비교표 2개 · 체크리스트(cautions) 3줄 · FAQ 4문항",
   "sources": "1차 공공/공식 출처만 사용, 전 URL curl HTTP 200 검증, checkedAtKst 및 기준일 명시",
@@ -31,7 +31,7 @@
   "thinUnder1000Total": 68,
   "legacyThinTotal": 47,
   "excluded": {
-   "unaAlreadyExpanded": [
+   "previouslyExpanded": [
     "dpick-issue-20261230-trend-02",
     "dpick-issue-20261221-06",
     "dpick-issue-20261221-08",
@@ -145,7 +145,8 @@
    "dpick-original-20261220-year-end-checklist",
    "dpick-coupang-20261220-05-bullsone-coolant-3l"
   ],
-  "deferredNote": "차순위는 위 deferredThinNext다. 호두까기인형 3개 무대(국립발레단 27일·유니버설발레단 30일·서울발레시어터 20일)와 한강 크리스마스 마켓은 행사가 끝나 제외했고, 경제 달력·12-20 아침 브리핑·황연주 은퇴 기사는 시의성·성격상 보류했다. 8차(travel 3·삼성 의류케어·모루이 보조배터리)와 10차(doco·홈플래닛·어나더디·오픈AI 기기·연차 여행) 선정분도 겹치지 않게 제외했다."
+  "deferredNote": "차순위는 위 deferredThinNext다. 호두까기인형 3개 무대(국립발레단 27일·유니버설발레단 30일·서울발레시어터 20일)와 한강 크리스마스 마켓은 행사가 끝나 제외했고, 경제 달력·12-20 아침 브리핑·황연주 은퇴 기사는 시의성·성격상 보류했다. 8차(travel 3·삼성 의류케어·모루이 보조배터리)와 10차(doco·홈플래닛·어나더디·오픈AI 기기·연차 여행) 선정분도 겹치지 않게 제외했다.",
+  "referenceNote": "#1 dpick-issue-20261222-06(\"대중교통 40% 공제 올해가 마지막\"…내년 세제개편 전 연내 결제 체크리스트)은 라이브 dpick-issue-20261229-05(\"버스·지하철 40% 공제, 올해가 마지막\"…2027년 1월 1일 사용분부터 15%·30%로)와 같은 소재다. 라이브 12-29 기사가 법률 공포(12-22) 보도 중심인 것과 달리, 이 보강안 #1은 \"연내 결제 체크리스트\" 각도로 카드별 공제율 변화·추가공제 한도 100만 원 축소·문화비 요건 폐지·연말정산 전 확인 3줄을 정리해 차별화했다."
  },
  "summary": {
   "selectedCount": 5,
@@ -1450,7 +1451,7 @@
    ],
    "before": {
     "bodyCharsNoSpace": 953,
-    "bodyCharsWithSpace": 1252,
+    "bodyCharsWithSpace": 1251,
     "paragraphBlocks": 6,
     "headings": 6,
     "faq": 0,
@@ -1756,7 +1757,7 @@
    ],
    "before": {
     "bodyCharsNoSpace": 925,
-    "bodyCharsWithSpace": 1208,
+    "bodyCharsWithSpace": 1207,
     "paragraphBlocks": 6,
     "headings": 6,
     "faq": 0,

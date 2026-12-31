@@ -19,12 +19,12 @@
   "bodyLengthMetric": "body 블록의 h/p/list 텍스트를 합친 길이(공백 제외 / 공백 포함 별도 표기)"
  },
  "policy": {
-  "scope": "라이브 기사는 수정하지 않고, 같은 id·URL로 교체 적용할 수 있는 보강안(afterArticle)만 납품한다.",
+  "scope": "라이브 기사는 수정하지 않고, 같은 id·URL로 교체 적용할 수 있는 보강안(afterArticle)만 제공한다.",
   "bodyLength": "본문 공백 제외 1,800~2,100자, 공백 포함 2,300~2,550자",
   "structure": "첫 2줄 훅 · 짧은 문단(한 줄 82자 이하) · 소제목 7~8개 · 비교표 2개 · 체크리스트(cautions) 3줄 · FAQ 4문항",
   "sources": "1차 공공/공식 출처만 사용, 전 URL curl HTTP 200 검증, checkedAtKst 및 기준일 명시",
   "compliance": "엔터테인먼트 0건 · 타임 계열 0건 · 금지 언론사/매체명 0건 · 거주지역명 0건 · 가격 과장 표현 0건 · PII 0건 · 내부 명칭 0건",
-  "images": "기존 이미지 경로(image·images·imageAlt·imageCaption·imageNotice) 그대로 유지, 쿠팡 2편은 누락된 imageAlt만 실제 이미지 확인 후 추가"
+  "images": "기존 이미지 경로(image·images)는 그대로 유지하고, 비어 있던 imageCaption 5편·imageNotice 5편·이미지 alt(쿠팡 2편: #3·#4)를 실제 이미지 확인 후 보완"
  },
  "selection": {
   "criteria": "라이브 QA 감사(`f6e7e5ac`)의 articles.thinList(가시 본문 전체 h+p+list 기준 <1,000자) 중 미보강 레거시 47편에서 선행 보강 4편·1차~5차 각 5편·6차 선행 선택 5편·12-20 쇼핑 특가 12편(noindex)·trend-08·시의성/엔터테인먼트 후보를 제외하고, 1차(제조사·브랜드 공식) 페이지 HTTP 200 검증이 가능한 shop 5편을 선정(별도 공식 페이지가 확인되는 Baseus·샤오미·필립스·ETENWOLF 제품)",
@@ -218,7 +218,8 @@
    "dpick-coupang-20261220-06-philips-na220-airfryer",
    "dpick-ali-20261220-02-etenwolf-zephyr-s3-inflator"
   ],
-  "deferredNote": "남은 레거시 중 1차 공식 출처 확인이 되는 travel(방콕·도쿄디즈니·오사카 주유패스), recipe(연근조림), tip(연말 체크리스트), issue(오픈AI·아이브 기기) 등은 다음 차수 후보다. 제조사 공식 페이지가 확인되지 않는 쇼핑 특가(doco·모루이·홈플래닛·어나더디)와 시의성 기사는 보류했다."
+  "deferredNote": "남은 레거시 중 1차 공식 출처 확인이 되는 travel(방콕·도쿄디즈니·오사카 주유패스), recipe(연근조림), tip(연말 체크리스트), issue(오픈AI·아이브 기기) 등은 다음 차수 후보다. 제조사 공식 페이지가 확인되지 않는 쇼핑 특가(doco·모루이·홈플래닛·어나더디)와 시의성 기사는 보류했다.",
+  "referenceNote": "timelyOrEntertainmentSkipped 중 dpick-issue-20261221-04·dpick-issue-20261222-06·dpick-original-20261220-year-end-checklist 3편은 7차 선정 시점(06:00 KST)에 기한이 임박·종료된 기사로 보고 제외했으나, 같은 날 9차에서 당일 마감 기사로 재평가해 선정했다(차수 간 판단 차이 기록)."
  },
  "summary": {
   "selectedCount": 5,
@@ -304,7 +305,7 @@
    ],
    "before": {
     "bodyCharsNoSpace": 739,
-    "bodyCharsWithSpace": 955,
+    "bodyCharsWithSpace": 954,
     "paragraphBlocks": 5,
     "headings": 5,
     "faq": 0,
@@ -614,7 +615,7 @@
    ],
    "before": {
     "bodyCharsNoSpace": 907,
-    "bodyCharsWithSpace": 1180,
+    "bodyCharsWithSpace": 1179,
     "paragraphBlocks": 6,
     "headings": 6,
     "faq": 0,
@@ -917,7 +918,7 @@
    ],
    "before": {
     "bodyCharsNoSpace": 892,
-    "bodyCharsWithSpace": 1166,
+    "bodyCharsWithSpace": 1165,
     "paragraphBlocks": 6,
     "headings": 6,
     "faq": 0,
@@ -1223,7 +1224,7 @@
    ],
    "before": {
     "bodyCharsNoSpace": 943,
-    "bodyCharsWithSpace": 1214,
+    "bodyCharsWithSpace": 1213,
     "paragraphBlocks": 6,
     "headings": 6,
     "faq": 0,
@@ -1528,7 +1529,7 @@
    ],
    "before": {
     "bodyCharsNoSpace": 774,
-    "bodyCharsWithSpace": 1003,
+    "bodyCharsWithSpace": 1002,
     "paragraphBlocks": 5,
     "headings": 5,
     "faq": 0,

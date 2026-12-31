@@ -1,10 +1,10 @@
 # 디픽넷 애드센스 승인 모드 — <1,000자 짧은 기사 고독창성 보강안 4차 (2026-12-31)
 
-- **납품 파일**: `data/dpick-adsense-thin-expand-batch4-20261231.json` (schema `dpick-patch/adsense-thin-expand-v1`, kind `adsense-thin-expand-batch4`), 이 문서
+- **보강안 파일**: `data/dpick-adsense-thin-expand-batch4-20261231.json` (schema `dpick-patch/adsense-thin-expand-v1`, kind `adsense-thin-expand-batch4`), 이 문서
 - **기준 스냅샷**: https://dpick.net/data/articles.json HTTP 200 · `updatedAt` `2026-12-30T06:49:52Z` · 기사 **444편** (조회 2026-12-31 05:31 KST)
 - **검증 시각**: 2026-12-31 05:31 KST · 출처 URL **32/32 HTTP 200**
-- **상태**: 스테이징/납품 보강안 — **라이브 `articles.json`·`data/manifest.json` 무변경**. 개발 담당이 `id` 대조 후 `afterArticle`로 교체 반영한다.
-- **앞선 배치와의 관계**: 유나 팀 4편·1차(`trend-01·03·04·05·09`)·2차 5편·진행 중 3차(가장 짧은 순 상위 5편: `issue-20261221-07/02/03/01`, `ali-timemore`)와 겹치지 않는 차순위 5편(중복 0건).
+- **상태**: 스테이징 보강안 — **라이브 `articles.json`·`data/manifest.json` 무변경**. 개발 담당이 `id` 대조 후 `afterArticle`로 교체 반영한다.
+- **앞선 배치와의 관계**: 선행 보강 4편·1차(`trend-01·03·04·05·09`)·2차 5편·진행 중 3차(가장 짧은 순 상위 5편: `issue-20261221-07/02/03/01`, `ali-timemore`)와 겹치지 않는 차순위 5편(중복 0건).
 
 ## 한눈에 보기
 
@@ -13,13 +13,13 @@
 | 1 | `dpick-issue-20261221-05` | issue | 경제·증시 | 689 | **1948** / 2478 | 2 | 4 | 3 | 8 |
 | 2 | `dpick-issue-20261230-trend-06` | original | 금융·재테크 | 727 | **1873** / 2348 | 2 | 4 | 3 | 5 |
 | 3 | `dpick-issue-20261230-trend-07` | original | IT·반도체 | 757 | **1940** / 2475 | 2 | 4 | 3 | 7 |
-| 4 | `dpick-issue-20261222-01` | issue | IT/모바일·AI | 823 | **1886** / 2395 | 2 | 4 | 3 | 6 |
+| 4 | `dpick-issue-20261222-01` | issue | IT/모바일·AI | 823 | **1895** / 2407 | 2 | 4 | 3 | 6 |
 | 5 | `dpick-issue-20261226-07` | original | 교육·소비 | 906 | **1951** / 2433 | 2 | 4 | 3 | 6 |
 
 ## 선정 기준과 제외 목록
 
 - 기준 목록: `data/dpick-adsense-readiness-audit-20261231.json`의 `articles.thinList` **68편** 중 미보강 레거시 **47편**(remaining_legacy 28 + other_1220_legacy 19).
-- **제외(유나 팀 선보강 4편)**: `dpick-issue-20261230-trend-02`, `dpick-issue-20261221-06`, `dpick-issue-20261221-08`, `dpick-issue-20261221-09`
+- **제외(선행 보강 4편)**: `dpick-issue-20261230-trend-02`, `dpick-issue-20261221-06`, `dpick-issue-20261221-08`, `dpick-issue-20261221-09`
 - **제외(1차 5편)**: `dpick-issue-20261230-trend-01`, `dpick-issue-20261230-trend-03`, `dpick-issue-20261230-trend-04`, `dpick-issue-20261230-trend-05`, `dpick-issue-20261230-trend-09`
 - **제외(2차 5편)**: `dpick-mag-20261226-1900-2027-national-scholarship-jan7-5bracket`, `dpick-festival-20261226-batch3-gyeongbuk-buncheon-santa-village`, `dpick-festival-20261226-batch1-gyeonggi-morningcalm-five-color-light-garden`, `dpick-mag-20261226-2100-2027-yearend-academy-fee-night-allowance`, `dpick-mag-20261225-0900-jeonse-loan-guarantee-ratio-2027`
 - **제외(진행 중 3차 5편, 레거시 47편 최단 5편)**: `dpick-issue-20261221-07`, `dpick-issue-20261221-02`, `dpick-issue-20261221-03`, `dpick-issue-20261221-01`, `dpick-ali-20261220-05-timemore-basic3-coffee-scale`
@@ -82,18 +82,18 @@
 ### 4. `dpick-issue-20261222-01` — 갤럭시폰서 "헤이 챗GPT" 부른다…삼성 기본 앱 5종 연동으로 넓어지는 모바일 AI 동맹
 
 - URL: https://dpick.net/articles/dpick-issue-20261222-01 · kind `issue` · 분야 **IT/모바일·AI**
-- 본문: **823자 → 1886자**(공백 제외), 2395자(공백 포함) · 문단 블록 8개(소제목 7) · readMinutes 6
+- 본문: **823자 → 1895자**(공백 제외), 2407자(공백 포함) · 문단 블록 8개(소제목 7) · readMinutes 6
 - 구성: 첫 2줄 훅 → 소제목 7개 → 비교표 2개 → 체크리스트(cautions) 3줄 → FAQ 4문항
 - 비교표: 「갤럭시 AI 에이전트별 호출 방식과 연동 범위」 4행×3열 / 「안드로이드 앱펑션(AppFunctions) 핵심」 5행×2열
 - 기준일: `2026-12-31 05:31 KST` · 기존 이미지 경로 유지 (`/assets/img/articles/dpick-issue-20261222-01-1.webp` 외 1장)
 - 참고: 기존 라이브 `issue` 기사에는 `faq`·`cautions`·`compareTables`·`sources`·`checkedAtKst` 필드가 없어 이번 보강안에서 새로 추가했다(개발 반영 시 `kind`와 무관하게 해당 필드를 렌더링하는지 확인 필요).
 - 출처(전부 curl HTTP 200):
-  - 뉴스와이어(삼성전자 보도자료) — 삼성전자, AI 에이전트 추가 옵션 제공을 통해 한층 더 고도화된 갤럭시 AI 경험 지원(2026-02-22) · https://www.newswire.co.kr/newsRead.php?no=1029003
+  - 삼성전자(공식 뉴스룸) — Galaxy AI Expands Multi-Agent Ecosystem To Give Users More Choice and Flexibility(2026-02-22) · https://www.samsung.com/ae/news/local/galaxy-ai-expands-multi-agent-ecosystem-to-give-users-more-choice-and-flexibility/
   - Android Developers — Overview of AppFunctions(AI | Android Developers) · https://developer.android.com/ai/appfunctions
   - Android Developers Blog — Build intelligent Android apps: Integrate into Android's intelligence system using AppFunctions(2026-07-21) · https://android-developers.googleblog.com/2026/07/build-intelligent-android-apps-appfunctions.html
   - Android Developers Blog — The Intelligent OS: Making AI agents more helpful for Android apps(2026-02-25) · https://android-developers.googleblog.com/2026/02/the-intelligent-os-making-ai-agents.html
-  - 얼리어답터뉴스 — 갤럭시 '헤이 챗GPT' 호출어, 비서 판을 흔든다(2026-12-23) · https://www.eanews.kr/news/1091586
-  - AIBIZ뉴스 — 갤럭시 '헤이 챗GPT' 개발 정황, 검색 앱과 나란히 놓을 수 있나(2026-12-21) · https://abiz.kiam.kr/article/%EA%B0%A4%EB%9F%AD%EC%8B%9C-%ED%97%A4%EC%9D%B4-%EC%B1%97gpt-%EA%B0%9C%EB%B0%9C-%EC%A0%95%ED%99%A9-%EA%B2%80%EC%83%89-%EC%95%B1%EA%B3%BC-%EB%82%98%EB%9E%80%ED%9E%88-%EB%86%93%EC%9D%84-%EC%88%98-%EC%9E%88%EB%82%98
+  - 얼리어답터뉴스(언론 보도 인용) — 갤럭시 '헤이 챗GPT' 호출어, 비서 판을 흔든다(2026-12-23) · https://www.eanews.kr/news/1091586
+  - AIBIZ뉴스(언론 보도 인용) — 갤럭시 '헤이 챗GPT' 개발 정황, 검색 앱과 나란히 놓을 수 있나(2026-12-21) · https://abiz.kiam.kr/article/%EA%B0%A4%EB%9F%AD%EC%8B%9C-%ED%97%A4%EC%9D%B4-%EC%B1%97gpt-%EA%B0%9C%EB%B0%9C-%EC%A0%95%ED%99%A9-%EA%B2%80%EC%83%89-%EC%95%B1%EA%B3%BC-%EB%82%98%EB%9E%80%ED%9E%88-%EB%86%93%EC%9D%84-%EC%88%98-%EC%9E%88%EB%82%98
 
 ### 5. `dpick-issue-20261226-07` — "내년 대학 등록금 최대 2.84% 인상"…5년 만에 3% 아래로
 
@@ -110,13 +110,18 @@
   - 교육부(대한민국 정책브리핑 설명자료) — 교육부는 등록금 동결과 연계한 국가장학금 Ⅱ유형을 전면 재검토할 예정입니다(2025-12-16) · https://www.korea.kr/briefing/actuallyView.do?newsId=148956605
   - 한국장학재단 — 2027년 1학기 국가장학금 1차 신청 개시(보도자료, 2026-12-02) · https://www.kosaf.go.kr/ko/info.do?mode=view&pg=press01_02&seqNo=21553
 
+## 참고 메모
+
+- **제목 정정(편집 승인)**: `#1 dpick-issue-20261221-05`는 구 제목 「"12월 말 들고 있으면 배당?"…상장사 68%가 바꾼 배당기준일·분리과세 체크포인트」를 「"12월 말 들고 있으면 배당?"…코스피 결산배당 68%는 기준일이 내년이다」로 바꿨다. 구 제목의 "상장사 68%"가 본문 수치(금액 기준 68%, 기업 수 기준 51%)와 어긋나 정정하며, 편집 승인 사항으로 기록한다. 라이브 반영 시 제목 교체가 필요하다(라이브는 구 제목 유지).
+- **출처 표기**: `#4 dpick-issue-20261222-01`의 출처 #1은 삼성전자 공식 뉴스룸 페이지로 교체했고, 앱 코드 분석을 보도한 언론 기사 2건(얼리어답터뉴스·AIBIZ뉴스)은 `organization`에 "언론 보도 인용"으로 표기했다. 앱 코드 분석 원문(안드로이드 어소리티)은 봇 차단(HTTP 403)으로 직접 검증하지 못했다.
+
 ## 검증
 
-- **1차 출처 URL**: 32개 고유 URL 전부 **HTTP 200** (2026-12-31 05:31 KST)
+- **출처 URL**: 32개 고유 URL 전부 **HTTP 200** (2026-12-31 05:31 KST) — 1차 공공·공식 채널 30건 + 앱 코드 분석을 보도한 언론 기사 인용 2건(organization에 '언론 보도 인용' 표기)
 - **컴플라이언스 스캔(ERRORS 0)**: 금지 언론사/매체명 0 · 엔터테인먼트·타임 계열 0 · 거주지역명 0 · 가격 과장 표현 0 · PII 0 · 내부 경로 0 · 내부 명칭 0
 - **본문 길이 조건**: 5편 모두 공백 제외 1,873~1,951자, 공백 포함 2,348~2,478자 (목표 1,800~2,100 / 2,300~2,550)
 - **구조 조건**: 5편 모두 비교표 2개 · 체크리스트 3줄 · FAQ 4문항 · 소제목 7~8개 · 한 줄 최대 82자 · 첫 블록 2줄 훅
-- **출처 도메인**: `.go.kr`/`.or.kr`/`.kr` 공공기관과 공식 기업·개발자 채널(삼성전기 뉴스룸, Android Developers). 앱 코드 분석 원문(안드로이드 어소리티)은 봇 차단(HTTP 403)으로 curl 검증이 안 돼, 이를 인용한 국내 보도와 삼성전자·구글 공식 자료로 대체했다.
+- **출처 구성**: `.go.kr`/`.or.kr`/`.kr` 공공기관과 공식 기업·개발자 채널(삼성전자 공식 뉴스룸, 삼성전기 뉴스룸, Android Developers) 30건 + 앱 코드 분석을 보도한 언론 기사 인용 2건(얼리어답터뉴스·AIBIZ뉴스, `organization`에 '언론 보도 인용' 표기). 앱 코드 분석 원문(안드로이드 어소리티)은 봇 차단(HTTP 403)으로 직접 검증하지 못해, 이를 인용한 국내 보도와 삼성전자·구글 공식 자료로 대체했다.
 - **`data/manifest.json` 무변경** (별도 검증 기록 참조)
 
 ## 개발 반영 방법
@@ -124,5 +129,5 @@
 1. `articles[]`에서 `id`로 라이브 기사를 찾는다(배열 인덱스 아님).
 2. `afterArticle` 객체로 해당 기사를 통째로 교체한다(필드 단위 패치가 아니라 전체 교체).
 3. `checkedAtKst`·`faq`·`cautions`·`compareTables`는 기존 스키마 필드 그대로다. `cautions` 3줄이 체크리스트다.
-4. 라이브 반영 후 `manifest.json`은 개발 담당이 갱신한다(이 납품에서는 건드리지 않음).
+4. 라이브 반영 후 `manifest.json`은 개발 담당이 갱신한다(이 보강안에서는 건드리지 않음).
 

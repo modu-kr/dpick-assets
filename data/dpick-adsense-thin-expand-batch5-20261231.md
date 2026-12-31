@@ -1,10 +1,10 @@
 # 디픽넷 애드센스 승인 모드 — <1,000자 짧은 기사 고독창성 보강안 5차 (2026-12-31)
 
-- **납품 파일**: `data/dpick-adsense-thin-expand-batch5-20261231.json` (schema `dpick-patch/adsense-thin-expand-v1`, kind `adsense-thin-expand-batch5`), 이 문서
+- **보강안 파일**: `data/dpick-adsense-thin-expand-batch5-20261231.json` (schema `dpick-patch/adsense-thin-expand-v1`, kind `adsense-thin-expand-batch5`), 이 문서
 - **기준 스냅샷**: https://dpick.net/data/articles.json HTTP 200 · `updatedAt` `2026-12-30T06:49:52Z` · 기사 **444편** (조회 2026-12-31 05:45 KST)
 - **검증 시각**: 2026-12-31 05:44 KST · 출처 URL **28/28 HTTP 200**
-- **상태**: 스테이징/납품 보강안 — **라이브 `articles.json`·`data/manifest.json` 무변경**. 개발 담당이 `id` 대조 후 `afterArticle`로 교체 반영한다.
-- **앞선 배치와의 관계**: 선행 보강 4편과 1차·2차·3차·4차 각 5편에 겹치지 않는 겹치지 않는 5편(중복 0건). 4차는 GitHub `data/dpick-adsense-thin-expand-batch4-20261231.json`의 `articles[].id` 5개(`20261221-05`, `trend-06`, `trend-07`, `20261222-01`, `20261226-07`)를 먼저 확인해 제외했다.
+- **상태**: 스테이징 보강안 — **라이브 `articles.json`·`data/manifest.json` 무변경**. 개발 담당이 `id` 대조 후 `afterArticle`로 교체 반영한다.
+- **앞선 배치와의 관계**: 선행 보강 4편과 1차·2차·3차·4차 각 5편에 겹치지 않는 5편(중복 0건). 4차는 GitHub `data/dpick-adsense-thin-expand-batch4-20261231.json`의 `articles[].id` 5개(`20261221-05`, `trend-06`, `trend-07`, `20261222-01`, `20261226-07`)를 먼저 확인해 제외했다.
 
 ## 한눈에 보기
 
@@ -122,5 +122,5 @@
 1. `articles[]`에서 `id`로 라이브 기사를 찾는다(배열 인덱스 아님).
 2. `afterArticle` 객체로 해당 기사를 통째로 교체한다(필드 단위 패치가 아니라 전체 교체).
 3. `checkedAtKst`·`faq`·`cautions`·`compareTables`는 기존 스키마 필드 그대로다. `cautions` 3줄이 체크리스트다.
-4. 라이브 반영 후 `manifest.json`은 개발 담당이 갱신한다(이 납품에서는 건드리지 않음).
+4. 라이브 반영 후 `manifest.json`은 개발 담당이 갱신한다(이 보강안에서는 건드리지 않음).
 

@@ -1,9 +1,9 @@
 # 디픽넷 애드센스 승인 모드 — <1,000자 짧은 기사 고독창성 보강안 8차 (2026-12-31)
 
-- **납품 파일**: `data/dpick-adsense-thin-expand-batch8-20261231.json` (schema `dpick-patch/adsense-thin-expand-v1`, kind `adsense-thin-expand-batch8`), 이 문서
+- **보강안 파일**: `data/dpick-adsense-thin-expand-batch8-20261231.json` (schema `dpick-patch/adsense-thin-expand-v1`, kind `adsense-thin-expand-batch8`), 이 문서
 - **기준 스냅샷**: https://dpick.net/data/articles.json HTTP 200 · `updatedAt` `2026-12-30T06:49:52Z` · 기사 **444편** (조회 2026-12-31 06:18 KST)
 - **검증 시각**: 2026-12-31 06:15 KST · 출처 URL **42/42 HTTP 200**
-- **상태**: 스테이징/납품 보강안 — **라이브 `articles.json`·`data/manifest.json` 무변경**. 개발 담당이 `id` 대조 후 `afterArticle`로 교체 반영한다.
+- **상태**: 스테이징 보강안 — **라이브 `articles.json`·`data/manifest.json` 무변경**. 개발 담당이 `id` 대조 후 `afterArticle`로 교체 반영한다.
 - **앞선 배치와의 관계**: 선행 보강 4편·1차~7차·9차 보강분과 겹치지 않는 5편(중복 0건). 푸시 전 GitHub `main`의 `data/dpick-adsense-thin-expand*-20261231.json` 8개(batch1~7·9)의 `articles[].id`와 교집합 0건을 확인했다.
 
 ## 한눈에 보기
@@ -130,6 +130,10 @@
   - 인천국제공항 — 제한물품 FAQ — 배터리를 기내 반입할 수 있나요? · https://www.airport.kr/ap_ko/907/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGYXBfa28lMkY5NDYlMkYxMzg0MjclMkZhcnRjbFZpZXcuZG8lM0Y%3D
   - USB-IF — USB Charger (USB Power Delivery) · https://www.usb.org/usb-charger-pd
 
+## 참고 메모
+
+- **`sourceNotVerifiableSkipped`는 시점 기준 보류**: 8차 선정 시점(06:15 KST)에 1차 출처를 확인하지 못해 제외한 후보이며, 이후 1차 출처가 확인되면 다음 차수에서 재검토한다(10차에서 이 중 일부가 선정됨).
+
 ## 검증
 
 - **1차 출처 URL**: 42개 고유 URL 전부 **HTTP 200** (2026-12-31 06:15 KST)
@@ -144,5 +148,5 @@
 1. `articles[]`에서 `id`로 라이브 기사를 찾는다(배열 인덱스 아님).
 2. `afterArticle` 객체로 해당 기사를 통째로 교체한다(필드 단위 패치가 아니라 전체 교체).
 3. `checkedAtKst`·`faq`·`cautions`·`compareTables`는 기존 스키마 필드 그대로다. `cautions` 3줄이 체크리스트다.
-4. 라이브 반영 후 `manifest.json`은 개발 담당이 갱신한다(이 납품에서는 건드리지 않음).
+4. 라이브 반영 후 `manifest.json`은 개발 담당이 갱신한다(이 보강안에서는 건드리지 않음).
 

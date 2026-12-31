@@ -1,9 +1,9 @@
 # 디픽넷 애드센스 승인 모드 — 가시 본문 <1,000자 짧은 기사 고독창성 보강안 3차 (2026-12-31)
 
-- **납품 파일**: `data/dpick-adsense-thin-expand-batch3-20261231.json` (schema `dpick-patch/adsense-thin-expand-v1`, kind `adsense-thin-expand-batch3`), 이 문서
+- **보강안 파일**: `data/dpick-adsense-thin-expand-batch3-20261231.json` (schema `dpick-patch/adsense-thin-expand-v1`, kind `adsense-thin-expand-batch3`), 이 문서
 - **기준 스냅샷**: https://dpick.net/data/articles.json HTTP 200 · `updatedAt` `2026-12-30T06:49:52Z` · 기사 **444편** (조회 2026-12-31 05:27 KST)
-- **검증 시각**: 2026-12-31 05:23 KST · 출처 URL **32/32 HTTP 200**
-- **상태**: 스테이징/납품 보강안 — **라이브 `articles.json`·`data/manifest.json` 무변경**. 개발 담당이 `id` 대조 후 `afterArticle`로 교체 반영한다.
+- **검증 시각**: 2026-12-31 05:23 KST · 출처 URL **31/31 HTTP 200**
+- **상태**: 스테이징 보강안 — **라이브 `articles.json`·`data/manifest.json` 무변경**. 개발 담당이 `id` 대조 후 `afterArticle`로 교체 반영한다.
 - **선정 기준(수정)**: 라이브 QA 감사(`f6e7e5ac`)의 `list` 포함 가시 본문 전체(`h+p+list`) <1,000자 **68편** 중 미보강 레거시 **47편**을 모집단으로 삼아 가장 짧은 순 5편.
 
 ## 한눈에 보기
@@ -11,7 +11,7 @@
 | # | 기사 id | 종류·분야 | 전(공백 제외) | 후(공백 제외 / 포함) | 비교표 | FAQ | 체크리스트 | 출처(200) |
 |---|---|---|---|---|---|---|---|---|
 | 1 | `dpick-issue-20261221-07` | issue·글로벌 테크 | 624 | **1968** / 2526 | 2 | 4 | 3 | 6 |
-| 2 | `dpick-issue-20261221-02` | issue·IT/가전·모니터 | 664 | **1885** / 2398 | 2 | 4 | 3 | 7 |
+| 2 | `dpick-issue-20261221-02` | issue·IT/가전·모니터 | 664 | **1885** / 2398 | 2 | 4 | 3 | 6 |
 | 3 | `dpick-issue-20261221-03` | issue·소비·유통 | 675 | **1848** / 2329 | 2 | 4 | 3 | 5 |
 | 4 | `dpick-issue-20261221-01` | issue·IT/AI 플랫폼 | 679 | **1836** / 2378 | 2 | 4 | 3 | 8 |
 | 5 | `dpick-ali-20261220-05-timemore-basic3-coffee-scale` | shop·쇼핑·추천템 | 682 | **1850** / 2370 | 2 | 4 | 3 | 6 |
@@ -19,7 +19,7 @@
 ## 선정 기준과 제외 목록
 
 - **모집단**: 라이브 QA 감사(`data/dpick-adsense-readiness-audit-20261231.json`, 커밋 `f6e7e5ac`)의 `thinList` 68편 중 미보강 레거시 47편(issue 18 · shop 11 · original 10 · travel 5 · recipe 1 · tip 1 · briefing 1).
-- **제외 유지(68편 중 레거시 아님)**: 12-20 쇼핑 특가 noindex 12편 · 기존 선보강 4편(`trend-02`, `20261221-06/08/09`) · 1차 보강 5편(`trend-01/03/04/05/09`) · 2차 보강 5편(`b7709eef`).
+- **제외 유지(68편 중 레거시 아님)**: 12-20 쇼핑 특가 noindex 12편 · 기존 선행 보강 4편(`trend-02`, `20261221-06/08/09`) · 1차 보강 5편(`trend-01/03/04/05/09`) · 2차 보강 5편(`b7709eef`).
 - **제외(레거시 47편 중)**: `dpick-issue-20261230-trend-08`(663자, 기존 지침대로 제외).
 - **선정**: 레거시 47편을 글자 수 짧은 순으로 정렬해 상위 5편 — `20261221-07`(624) · `20261221-02`(664) · `20261221-03`(675) · `20261221-01`(679) · `ali-20261220-05`(682).
 - **차순위 보류**: `dpick-issue-20261221-05`(689자), `dpick-ali-20261220-04-doco-high-speed-hairdryer`(696자), `dpick-issue-20261230-trend-06`(727자), `dpick-ali-20261220-03-baseus-bowie-mc2-air`(739자), `dpick-issue-20261221-04`(745자), `dpick-issue-20261230-trend-07`(757자), `dpick-ali-20261220-02-etenwolf-zephyr-s3-inflator`(774자), `dpick-original-20261220-morning-brief`(807자), `dpick-issue-20261222-01`(823자), `dpick-issue-20261222-03`(849자), `dpick-issue-20261222-05`(862자), `dpick-issue-20261220-01`(864자)
@@ -53,7 +53,6 @@
   - LG전자 뉴스룸 — LG전자, AI가 게임 공략법 알려주는 프리미엄 게이밍 모니터 공개 (2026.12.17) · https://www.lge.co.kr/story/newsroom/236266
   - LG전자 뉴스룸 — LG전자, CES 2027서 AI로 진화한 '더 프리뷰' 미디어 엔터테인먼트 경험 선보인다 (2026.12.07) · https://www.lge.co.kr/story/newsroom/236258
   - LG전자 — 세계 최초 4色 광원…LG 쿼드 컬러 마이크로 RGB AI (2026-12-16 보도자료) · https://www.lg.co.kr/media/release/30898
-  - LG Global Newsroom — LG Electronics to Unveil Brightest UltraGear 5K2K OLED Gaming Monitor Yet, With AI Sidekick, at CES 2027 (2026-12-17) · https://www.lg.com/global/newsroom/news/media-entertainment-solution/lg-electronics-to-unveil-brightest-ultragear-5k2k-oled-gaming-monitor-yet-with-an-ai-sidekick-at-ces-2027/
   - Microsoft Learn — Manage Recall for Windows clients · https://learn.microsoft.com/en-us/windows/client-management/Manage-Recall
   - Microsoft Support — Privacy and control over your Recall experience · https://support.microsoft.com/en-us/windows/privacy/privacy-and-control-over-your-recall-experience
 
@@ -105,7 +104,8 @@
 
 ## 검증
 
-- **1차 출처 URL**: 32개 고유 URL 전부 **HTTP 200** (2026-12-31 05:23 KST)
+- **출처 URL**: 31개 고유 URL 전부 **HTTP 200** (2026-12-31 05:23 KST)
+- **출처 URL 교체**: `#2 dpick-issue-20261221-02`의 LG Global Newsroom 영문 보도자료 URL은 검수 시 403이 확인돼 같은 보도자료를 다루는 LG전자 뉴스룸(`https://www.lge.co.kr/story/newsroom/236266`, HTTP 200)으로 통합했다. 중복 URL을 정리해 고유 URL은 31개다.
 - **컴플라이언스 스캔(ERRORS 0)**: 금지 언론사/매체명 0 · 거주지역명 0 · 가격 과장 표현 0 · PII 0 · 내부 명칭·경로 0
 - **본문 길이 조건**: 5편 모두 공백 제외 1,836~1,968자, 공백 포함 2,329~2,526자 (기준 1,800~2,100 / 2,300~2,550)
 - **구조 조건**: 5편 모두 비교표 2개 · 체크리스트 3줄 · FAQ 4문항 · 한 줄 최대 82자 · 첫 블록 2줄 훅
@@ -116,5 +116,5 @@
 1. `articles[]`에서 `id`로 라이브 기사를 찾는다(배열 인덱스 아님).
 2. `afterArticle` 객체로 해당 기사를 통째로 교체한다(필드 단위 패치가 아니라 전체 교체).
 3. `checkedAtKst`·`faq`·`cautions`·`compareTables`·`sources`는 기존 스키마 필드 그대로다. `cautions` 3줄이 체크리스트다.
-4. 라이브 반영 후 `manifest.json`은 개발 담당이 갱신한다(이 납품에서는 건드리지 않음).
+4. 라이브 반영 후 `manifest.json`은 개발 담당이 갱신한다(이 보강안에서는 건드리지 않음).
 

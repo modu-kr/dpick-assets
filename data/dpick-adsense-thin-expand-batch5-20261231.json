@@ -19,12 +19,12 @@
   "bodyLengthMetric": "body 블록의 h/p/list 텍스트를 합친 길이(공백 제외 / 공백 포함 별도 표기)"
  },
  "policy": {
-  "scope": "라이브 기사는 수정하지 않고, 같은 id·URL로 교체 적용할 수 있는 보강안(afterArticle)만 납품한다.",
+  "scope": "라이브 기사는 수정하지 않고, 같은 id·URL로 교체 적용할 수 있는 보강안(afterArticle)만 제공한다.",
   "bodyLength": "본문 공백 제외 1,800~2,100자, 공백 포함 2,300~2,550자",
   "structure": "첫 2줄 훅 · 짧은 문단(한 줄 82자 이하) · 소제목 7~8개 · 비교표 2개 · 체크리스트(cautions) 3줄 · FAQ 4문항",
   "sources": "1차 공공/공식 출처만 사용, 전 URL curl HTTP 200 검증, checkedAtKst 및 기준일 명시",
   "compliance": "엔터테인먼트 0건 · 타임 계열 0건 · 금지 언론사/매체명 0건 · 거주지역명 0건 · 가격 과장 표현 0건 · PII 0건 · 내부 명칭 0건",
-  "images": "기존 이미지 경로(image·images·imageAlt·imageCaption) 그대로 유지, imageNotice 보강"
+  "images": "기존 이미지 경로(image·images·imageAlt)는 그대로 유지하고, imageCaption 2편(#4 문구를 AI 생성 연출로 정리·#5 신설)과 imageNotice 3편(#1·#4·#5)을 보완"
  },
  "selection": {
   "criteria": "라이브 QA 감사(`f6e7e5ac`)의 articles.thinList(가시 본문 전체 h+p+list 기준 <1,000자) 중 미보강 레거시 47편(remaining_legacy 28 + other_1220_legacy 19)에서 선행 보강 4편·1차 5편·2차 5편·3차 5편·4차 5편·12-20 쇼핑 특가 12편(noindex)·trend-08을 제외하고, 기한이 끝났거나 공연·스포츠 계열인 후보를 뺀 뒤 1차 공공/공식 출처 검증(28개 URL HTTP 200)이 가능한 original·issue 5편을 선정",
