@@ -1,0 +1,458 @@
+{
+  "project": "디픽넷 놀이터 숨은그림찾기 전면 개편 — 한국 관광지 1탄 경복궁 근정전 샘플 ①",
+  "patchId": "dpick-hidden-v2-kr-tour-01-geunjeongjeon-20261231",
+  "generatedAt": "2026-12-31T19:57:07+09:00",
+  "generatedBy": "DPick.net Editorial",
+  "staging": true,
+  "request": {
+    "brief": "숨은그림찾기 전면 개편(한국 관광지 시리즈) 1탄 경복궁 근정전 샘플 1장 + 메타 JSON + 확대 검수 크롭 5장 + 가이드 MD 스테이징",
+    "principles": [
+      "단일 원화 일체형: 별도 스티커·스프라이트 합성 금지, 한 번의 고해상도 일러스트 생성으로 배경과 정답 5종이 같은 그림 안에 자연스럽게 그려진 단일 원화",
+      "배경 대비 명확한 독립 사물: 배경과 비슷한 색·비슷한 물건을 정답으로 쓰지 않고 윤곽·색 대비가 분명한 독립 사물 5종",
+      "정확한 형태·원근·그림자·빛: 화풍에 맞는 외곽선·채색·접지 그림자·광원 방향",
+      "텍스트·워터마크·로고 0건 (제목 배지 없음)",
+      "정답 5종 확대 육안 좌표 검수: bbox·ring 실측 후 확대 크롭 5장과 번호·원 오버레이 1장으로 확인"
+    ]
+  },
+  "basedOn": {
+    "repo": "modu-kr/dpick-assets",
+    "branch": "main",
+    "reference": "기존 hidden(3:4 세로형)·hidden-v2-sample(파스텔 실내)과 다른 신규 시리즈. 새 전용 경로 assets/playground/hidden-v2/kr-tour-01-geunjeongjeon/ 사용. data/manifest.json 과 라이브 게임 파일은 수정하지 않음."
+  },
+  "scene": {
+    "id": "hidden-v2-kr-tour-01-geunjeongjeon",
+    "series": "kr-tour",
+    "seriesOrder": 1,
+    "title": "경복궁 근정전",
+    "titleEn": "Geunjeongjeon Hall, Gyeongbokgung Palace",
+    "landmark": "대한민국 서울특별시 종로구 사직로 161 경복궁 근정전 (국보)",
+    "theme": "Gyeongbokgung Geunjeongjeon throne hall and granite courtyard in warm afternoon light — single-painting hidden-object edition",
+    "mode": "hidden-v2-kr-tour",
+    "imageWebp": "assets/playground/hidden-v2/kr-tour-01-geunjeongjeon/kr-tour-01-geunjeongjeon.webp",
+    "imageRepoPath": "assets/playground/hidden-v2/kr-tour-01-geunjeongjeon/kr-tour-01-geunjeongjeon.webp",
+    "solutionWebp": "assets/playground/hidden-v2/kr-tour-01-geunjeongjeon/kr-tour-01-geunjeongjeon-solution.webp",
+    "solutionRepoPath": "assets/playground/hidden-v2/kr-tour-01-geunjeongjeon/kr-tour-01-geunjeongjeon-solution.webp",
+    "reviewOverlayRepoPath": "assets/playground/hidden-v2/kr-tour-01-geunjeongjeon/review/kr-tour-01-geunjeongjeon-review-overlay.png",
+    "width": 1344,
+    "height": 756,
+    "aspect": "16:9",
+    "fullBleed": true,
+    "opaque": true,
+    "alpha": null,
+    "targetCount": 5,
+    "difficulty": "보통 (medium)",
+    "imageSha256": "686bdcea24f1c0a6fa9a059e64d1f5e2e1344c7c7a8461f68812d3860d35010b",
+    "imageBytes": 160490,
+    "imageQuality": 85,
+    "note": "RGB 100% 불투명(알파 없음), 단일 생성 원화(합성 0), 16:9 풀블리드. 텍스트·한글 간판·로고·워터마크·인물 0건. 정답 5종은 배경과 다른 고채도 색·명확한 윤곽으로 그려 넣되 같은 외곽선·채색·광원·접지 그림자로 일체형 묘사.",
+    "styleCheck": {
+      "palette": "따뜻한 회갈색 화강암·먹회색 기와·단청(청록·주홍·쪽빛)·붉은 갈색 기둥·연한 하늘색, 정답 5종은 코발트블루·황금옐로·보라·민트·빨강·흰색의 고채도 색",
+      "line": "일정한 굵기의 짙은 갈색 외곽선, 플랫 채색 + 1단계 부드러운 명암",
+      "light": "왼쪽 위 오후 햇살 — 그림자와 하이라이트 방향 일치",
+      "text": "글자·숫자·한글·현판 글씨·간판·로고·워터마크 0건 (현판·월대 표지석·문 패널 모두 무문자)",
+      "people": "인물·동물·새 0건",
+      "edges": "상하좌우 4변 풀블리드 — 테두리·여백 0"
+    }
+  },
+  "targets": [
+    {
+      "key": "kr-tour-01-1",
+      "num": 1,
+      "name": "파란 종이접기 배",
+      "nameEn": "Blue Origami Paper Boat",
+      "short": "종이접기 배",
+      "shortEn": "Paper Boat",
+      "hint": "앞마당 왼편 화강암 바닥, 작은 물웅덩이 바로 옆에 놓인 파란 종이접기 배. 파란 빛깔이 맑은 물웅덩이와 비슷해 금방 지나치기 쉬워요.",
+      "hintEn": "A bright cobalt-blue origami paper boat with crisp fold lines resting on the granite courtyard paving in the lower-left foreground, right beside a small shallow puddle.",
+      "note": "왼쪽 아래 화강암 마당 바닥, 작은 물웅덩이 오른쪽에 놓인 파란 종이접기 배(접힌 삼각 돛과 접힘선)",
+      "noteEn": "Cobalt-blue origami paper boat sitting on the granite courtyard paving just right of a small shallow puddle in the lower-left foreground",
+      "contrast": "채도 높은 코발트 블루 — 따뜻한 회갈색 화강암 바닥과 보색 대비가 크고, 물웅덩이(연한 하늘색)보다 진한 파랑이라 구분됨",
+      "contrastEn": "Saturated cobalt blue against warm gray-beige granite — complementary contrast, deeper blue than the pale sky-blue puddle",
+      "x": 0.3147,
+      "y": 0.8743,
+      "ringPx": 62,
+      "r": 0.0461,
+      "xPercent": 31.47,
+      "yPercent": 87.43,
+      "rPercent": 4.61,
+      "xPct": 31.47,
+      "yPct": 87.43,
+      "rPct": 4.61,
+      "bboxPx": [
+        369,
+        635,
+        477,
+        687
+      ],
+      "bboxNote": "배 왼쪽 끝~오른쪽 끝, 삼각 돛 꼭대기~배 밑면 끝까지(바닥 그림자 제외)",
+      "bboxNorm": [
+        0.2746,
+        0.8399,
+        0.0811,
+        0.0701
+      ],
+      "sizePx": [
+        109,
+        53
+      ],
+      "sizePercent": {
+        "w": 8.11,
+        "h": 7.01
+      },
+      "ringCenterPx": [
+        423.0,
+        661.0
+      ],
+      "badgeCenterPx": [
+        374.6,
+        612.6
+      ],
+      "difficulty": "보통",
+      "reviewCropRepoPath": "assets/playground/hidden-v2/kr-tour-01-geunjeongjeon/review/kr-tour-01-geunjeongjeon-review-crop-1.png"
+    },
+    {
+      "key": "kr-tour-01-2",
+      "num": 2,
+      "name": "노란 병아리 피규어",
+      "nameEn": "Yellow Chick Figurine",
+      "short": "병아리",
+      "shortEn": "Chick",
+      "hint": "왼쪽 돌난간 위, 마디 중간에 놓인 노란 병아리 피규어. 궁 담장 너머 초록 산과 하늘을 등지고 서 있어요.",
+      "hintEn": "A small bright golden-yellow toy chick figurine with a tiny orange beak and feet standing on the left stone terrace balustrade.",
+      "note": "왼쪽 1층 월대 돌난간 위에 서 있는 노란 병아리 피규어(동그란 몸통·주황 부리와 발)",
+      "noteEn": "Small golden-yellow toy chick figurine standing on the left stone terrace balustrade",
+      "contrast": "선명한 노랑·주황 — 차가운 하늘색·청록 산·회색 난간 어디에도 없는 따뜻한 고채도 색이라 즉시 도드라짐",
+      "contrastEn": "Vivid golden yellow and orange — the only warm saturated hue against cool sky, teal-green mountain and gray stone",
+      "x": 0.2489,
+      "y": 0.5437,
+      "ringPx": 43,
+      "r": 0.032,
+      "xPercent": 24.89,
+      "yPercent": 54.37,
+      "rPercent": 3.2,
+      "xPct": 24.89,
+      "yPct": 54.37,
+      "rPct": 3.2,
+      "bboxPx": [
+        311,
+        377,
+        358,
+        445
+      ],
+      "bboxNote": "왼쪽 날개 끝~오른쪽 몸통 끝, 머리 꼭지~발끝까지",
+      "bboxNorm": [
+        0.2314,
+        0.4987,
+        0.0357,
+        0.0913
+      ],
+      "sizePx": [
+        48,
+        69
+      ],
+      "sizePercent": {
+        "w": 3.57,
+        "h": 9.13
+      },
+      "ringCenterPx": [
+        334.5,
+        411.0
+      ],
+      "badgeCenterPx": [
+        368.9,
+        376.6
+      ],
+      "difficulty": "보통",
+      "reviewCropRepoPath": "assets/playground/hidden-v2/kr-tour-01-geunjeongjeon/review/kr-tour-01-geunjeongjeon-review-crop-2.png"
+    },
+    {
+      "key": "kr-tour-01-3",
+      "num": 3,
+      "name": "보라색 접이식 우산",
+      "nameEn": "Purple Folding Umbrella",
+      "short": "접이식 우산",
+      "shortEn": "Umbrella",
+      "hint": "오른쪽 2층 돌난간에 기대어 세워 둔 보라색 접이식 우산. 자주색 단청 처마와 색이 비슷해 잘 안 띄어요.",
+      "hintEn": "A vivid purple folded compact umbrella leaning upright against the right stone balustrade of the terrace, its handle hooked over the top rail.",
+      "note": "오른쪽 돌난간에 기울여 세워 둔 보라색 접이식 우산(갈고리 손잡이·접힌 주름)",
+      "noteEn": "Vivid purple folded compact umbrella with a curved handle leaning upright against the right stone terrace balustrade",
+      "contrast": "진한 보라·자주 — 회색 돌난간·하늘을 배경으로 강하게 분리되며, 붉은 기둥·초록 단청과도 색상이 다름",
+      "contrastEn": "Deep purple against the light gray balustrade and pale sky — distinct from red pillars and green dancheong",
+      "x": 0.7455,
+      "y": 0.5959,
+      "ringPx": 59,
+      "r": 0.0439,
+      "xPercent": 74.55,
+      "yPercent": 59.59,
+      "rPercent": 4.39,
+      "xPct": 74.55,
+      "yPct": 59.59,
+      "rPct": 4.39,
+      "bboxPx": [
+        980,
+        398,
+        1024,
+        503
+      ],
+      "bboxNote": "손잡이 왼쪽 끝~몸통 오른쪽 끝, 갈고리 손잡이 꼭대기~우산 끝까지",
+      "bboxNorm": [
+        0.7292,
+        0.5265,
+        0.0335,
+        0.1402
+      ],
+      "sizePx": [
+        45,
+        106
+      ],
+      "sizePercent": {
+        "w": 3.35,
+        "h": 14.02
+      },
+      "ringCenterPx": [
+        1002.0,
+        450.5
+      ],
+      "badgeCenterPx": [
+        954.8,
+        403.3
+      ],
+      "difficulty": "보통",
+      "reviewCropRepoPath": "assets/playground/hidden-v2/kr-tour-01-geunjeongjeon/review/kr-tour-01-geunjeongjeon-review-crop-3.png"
+    },
+    {
+      "key": "kr-tour-01-4",
+      "num": 4,
+      "name": "민트색 카메라",
+      "nameEn": "Mint Compact Camera",
+      "short": "카메라",
+      "shortEn": "Camera",
+      "hint": "중앙 계단 아래쪽 돌계단 위에 놓인 민트색 카메라. 파란 기와 지붕·회색 계단 사이에서 산뜻한 민트색을 찾아보세요.",
+      "hintEn": "A mint-green vintage compact camera with a round black lens resting on a broad lower stone step of the central staircase.",
+      "note": "중앙 돌계단 아래쪽 계단 위에 놓인 민트색 컴팩트 카메라(검은 원형 렌즈·은색 윗면)",
+      "noteEn": "Mint-green vintage compact camera with a round black lens resting on a lower stone step of the central staircase",
+      "contrast": "맑은 민트 그린 + 검은 원형 렌즈 — 따뜻한 회색 계단과 명도 대비가 크고, 렌즈의 검정이 시선을 잡음",
+      "contrastEn": "Fresh mint green with a round black lens — sharp against the warm gray steps, the black lens core draws the eye",
+      "x": 0.5644,
+      "y": 0.7116,
+      "ringPx": 34,
+      "r": 0.0253,
+      "xPercent": 56.44,
+      "yPercent": 71.16,
+      "rPercent": 2.53,
+      "xPct": 56.44,
+      "yPct": 71.16,
+      "rPct": 2.53,
+      "bboxPx": [
+        731,
+        521,
+        786,
+        555
+      ],
+      "bboxNote": "카메라 왼쪽 끝~오른쪽 끝, 윗면 다이얼 꼭대기~아랫면까지",
+      "bboxNorm": [
+        0.5439,
+        0.6892,
+        0.0417,
+        0.0463
+      ],
+      "sizePx": [
+        56,
+        35
+      ],
+      "sizePercent": {
+        "w": 4.17,
+        "h": 4.63
+      },
+      "ringCenterPx": [
+        758.5,
+        538.0
+      ],
+      "badgeCenterPx": [
+        787.4,
+        509.1
+      ],
+      "difficulty": "보통",
+      "reviewCropRepoPath": "assets/playground/hidden-v2/kr-tour-01-geunjeongjeon/review/kr-tour-01-geunjeongjeon-review-crop-4.png"
+    },
+    {
+      "key": "kr-tour-01-5",
+      "num": 5,
+      "name": "등대 미니어처",
+      "nameEn": "Lighthouse Miniature",
+      "short": "등대",
+      "shortEn": "Lighthouse",
+      "hint": "오른쪽 아래 마당의 낮은 돌 받침 위에 세워 둔 흰색·빨강 줄무늬 등대 미니어처. 하얀 몸통이 화강암 바닥과 비슷해요.",
+      "hintEn": "A miniature lighthouse model with white and red horizontal stripes and a tiny lantern room, standing on a low granite block in the lower-right courtyard.",
+      "note": "오른쪽 아래 화강암 마당의 낮은 돌 받침 위에 선 흰색·빨강 줄무늬 등대 미니어처(꼭대기 등불방)",
+      "noteEn": "White and red striped miniature lighthouse with a tiny lantern room standing on a low granite block in the lower-right courtyard",
+      "contrast": "빨강·흰색 굵은 가로줄 — 회색 바닥 위에서 빨강 띠가 강한 보색 대비를 이루고 수직 실루엣이 뚜렷함",
+      "contrastEn": "Bold red-and-white horizontal bands — strong red contrast on gray stone with a clear vertical silhouette",
+      "x": 0.8445,
+      "y": 0.7771,
+      "ringPx": 55,
+      "r": 0.0409,
+      "xPercent": 84.45,
+      "yPercent": 77.71,
+      "rPercent": 4.09,
+      "xPct": 84.45,
+      "yPct": 77.71,
+      "rPct": 4.09,
+      "bboxPx": [
+        1118,
+        537,
+        1152,
+        638
+      ],
+      "bboxNote": "등대 왼쪽 끝~오른쪽 끝, 꼭대기 장식~빨간 밑단까지(돌 받침 제외)",
+      "bboxNorm": [
+        0.8318,
+        0.7103,
+        0.026,
+        0.1349
+      ],
+      "sizePx": [
+        35,
+        102
+      ],
+      "sizePercent": {
+        "w": 2.6,
+        "h": 13.49
+      },
+      "ringCenterPx": [
+        1135.0,
+        587.5
+      ],
+      "badgeCenterPx": [
+        1180.1,
+        542.4
+      ],
+      "difficulty": "보통",
+      "reviewCropRepoPath": "assets/playground/hidden-v2/kr-tour-01-geunjeongjeon/review/kr-tour-01-geunjeongjeon-review-crop-5.png"
+    }
+  ],
+  "coordinateConvention": {
+    "x": "x 중심 / 1344 (0~1)",
+    "y": "y 중심 / 756 (0~1)",
+    "r": "ringPx / 1344 (가로 폭 기준)",
+    "xPercent": "x 중심 % of width (xPct 동일)",
+    "yPercent": "y 중심 % of height (yPct 동일)",
+    "rPercent": "r % of width (ringPx/1344×100, rPct 동일)",
+    "ringPx": "클릭 판정 반경(px) — 타깃 bounding box 반대각선 절반 이상을 덮도록 설정",
+    "bboxPx": "[x0, y0, x1, y1] 1344×756 원본 픽셀 기준 정답 사물의 타이트 바운딩 박스(외곽선 포함)",
+    "bboxNorm": "[x, y, w, h] 정규화(0~1, 각각 /1344 또는 /756)"
+  },
+  "apply": {
+    "level": "staging 샘플 전용 — 라이브 미반영",
+    "doNotTouch": [
+      "data/manifest.json 절대 수정 금지",
+      "dpick.net 라이브 게임 파일·매니페스트 수정 금지",
+      "기존 hidden/nukki/hidden-v2-sample 파일 수정 금지"
+    ],
+    "note": "합격 후 한국 관광지 2~10탄 양산 및 게임 엔진 편성 시 이 JSON의 targets[]·경로를 그대로 사용 가능."
+  },
+  "files": [
+    {
+      "path": "assets/playground/hidden-v2/kr-tour-01-geunjeongjeon/kr-tour-01-geunjeongjeon.webp",
+      "bytes": 160490,
+      "sha256": "686bdcea24f1c0a6fa9a059e64d1f5e2e1344c7c7a8461f68812d3860d35010b",
+      "width": 1344,
+      "height": 756,
+      "format": "WEBP",
+      "quality": 85,
+      "description": "최종 원본 일러스트 16:9 풀블리드 (1344×756 WebP q85, RGB 불투명, EXIF 0) — 배경 일체형 숨은 사물 5종 포함"
+    },
+    {
+      "path": "assets/playground/hidden-v2/kr-tour-01-geunjeongjeon/kr-tour-01-geunjeongjeon-solution.webp",
+      "bytes": 237220,
+      "sha256": "cedf5e05409907bef017febc3a728c7b8fd6cd8c43ff251c225181c8955836c0",
+      "width": 1344,
+      "height": 756,
+      "format": "WEBP",
+      "quality": 90,
+      "description": "정답 위치 오버레이 검수용 (1344×756 WebP q90) — 5개 타깃에 ringPx 원 + 번호 배지 + 좌상단 범례"
+    },
+    {
+      "path": "assets/playground/hidden-v2/kr-tour-01-geunjeongjeon/review/kr-tour-01-geunjeongjeon-review-overlay.png",
+      "bytes": 1507984,
+      "sha256": "f3cb5888bf08359f4ff3caa271cd8dc058e3f9786f4c0a8f9e87cd736d61ed46",
+      "width": 1344,
+      "height": 756,
+      "format": "PNG",
+      "quality": null,
+      "description": "정답 위치 오버레이 검수 원본 (1344×756 PNG 무손실) — 원·번호·범례"
+    },
+    {
+      "path": "assets/playground/hidden-v2/kr-tour-01-geunjeongjeon/review/kr-tour-01-geunjeongjeon-review-crop-1.png",
+      "bytes": 240067,
+      "sha256": "5b776507d34fad84a3dcb07c19fe2fc5768dd4acf409fc62ed0db96137bf53d9",
+      "width": 460,
+      "height": 512,
+      "format": "PNG",
+      "quality": null,
+      "description": "확대 검수 크롭 — 파란 종이접기 배 (Blue Origami Paper Boat); bbox [369, 635, 477, 687], ring 62px"
+    },
+    {
+      "path": "assets/playground/hidden-v2/kr-tour-01-geunjeongjeon/review/kr-tour-01-geunjeongjeon-review-crop-2.png",
+      "bytes": 207362,
+      "sha256": "5cf4a153b644c13930adb0691f34afc71ea6dcbf7bd30887a6e609aafd2860f9",
+      "width": 460,
+      "height": 512,
+      "format": "PNG",
+      "quality": null,
+      "description": "확대 검수 크롭 — 노란 병아리 피규어 (Yellow Chick Figurine); bbox [311, 377, 358, 445], ring 43px"
+    },
+    {
+      "path": "assets/playground/hidden-v2/kr-tour-01-geunjeongjeon/review/kr-tour-01-geunjeongjeon-review-crop-3.png",
+      "bytes": 243113,
+      "sha256": "011de0d4e750d92f5df224d58d903a9866e1a4511bc0af1c5fe1e32675376502",
+      "width": 460,
+      "height": 512,
+      "format": "PNG",
+      "quality": null,
+      "description": "확대 검수 크롭 — 보라색 접이식 우산 (Purple Folding Umbrella); bbox [980, 398, 1024, 503], ring 59px"
+    },
+    {
+      "path": "assets/playground/hidden-v2/kr-tour-01-geunjeongjeon/review/kr-tour-01-geunjeongjeon-review-crop-4.png",
+      "bytes": 194686,
+      "sha256": "ffab0b78c6fc183684ae9f4a19fb9bfb1f8ffa1599c79c6a83afb4471a9a5b5c",
+      "width": 460,
+      "height": 512,
+      "format": "PNG",
+      "quality": null,
+      "description": "확대 검수 크롭 — 민트색 카메라 (Mint Compact Camera); bbox [731, 521, 786, 555], ring 34px"
+    },
+    {
+      "path": "assets/playground/hidden-v2/kr-tour-01-geunjeongjeon/review/kr-tour-01-geunjeongjeon-review-crop-5.png",
+      "bytes": 195532,
+      "sha256": "3242c10d34e52561b0e1ecebb8b6685ff22c31c306309cb2b97027bdf0c2fc90",
+      "width": 460,
+      "height": 512,
+      "format": "PNG",
+      "quality": null,
+      "description": "확대 검수 크롭 — 등대 미니어처 (Lighthouse Miniature); bbox [1118, 537, 1152, 638], ring 55px"
+    }
+  ],
+  "qc": {
+    "status": "PASS (자체 육안 검수 완료 — 최종 합격 대기)",
+    "method": "1) images CLI로 경복궁 근정전 16:9 단일 원화 1회 생성(v1, 1344×756) 2) read_file로 원본·모서리·건물·정답 5종 8배 확대 육안 확인 3) 색 마스크로 정답 5종 픽셀 범위 실측 후 bbox 확정 4) bbox·ring·번호 배지 오버레이와 4배 확대 크롭 5장으로 좌표 검수 5) 원·바운딩박스 비겹침 assert 6) WebP·PNG·JSON 저장",
+    "visualCheck": "read_file로 원본·8배 확대(5종·현판·모서리)·확대 크롭 5장·오버레이를 직접 확인: 5종 모두 형태 정확·윤곽 명확, 배경과 색 대비 분명, 같은 화풍·광원·접지 그림자, 글자·숫자·로고·워터마크·인물 0건, 4변 풀블리드, 같은 사물 중복 없음(각 1개).",
+    "ringNonOverlap": "5개 원 상호 거리 > 반경 합 — 겹침 0 (최소 여유 76.9px)",
+    "difficultyNotes": {
+      "kr-tour-01-1": "보통 — 109×53px, 채도 높은 코발트 블루 — 따뜻한 회갈색 화강암 바닥과 보색 대비가 크고, 물웅덩이(연한 하늘색)보다 진한 파랑이라 구분됨",
+      "kr-tour-01-2": "보통 — 48×69px, 선명한 노랑·주황 — 차가운 하늘색·청록 산·회색 난간 어디에도 없는 따뜻한 고채도 색이라 즉시 도드라짐",
+      "kr-tour-01-3": "보통 — 45×106px, 진한 보라·자주 — 회색 돌난간·하늘을 배경으로 강하게 분리되며, 붉은 기둥·초록 단청과도 색상이 다름",
+      "kr-tour-01-4": "보통 — 56×35px, 맑은 민트 그린 + 검은 원형 렌즈 — 따뜻한 회색 계단과 명도 대비가 크고, 렌즈의 검정이 시선을 잡음",
+      "kr-tour-01-5": "보통 — 35×102px, 빨강·흰색 굵은 가로줄 — 회색 바닥 위에서 빨강 띠가 강한 보색 대비를 이루고 수직 실루엣이 뚜렷함"
+    },
+    "integrity": {
+      "opaque": true,
+      "alpha": "none",
+      "exif": 0,
+      "filesSha256": "files[] 참조"
+    }
+  },
+  "contact": {
+    "note": "푸시 후 커밋 SHA·CDN 4경로 HTTP 200·SHA-256 일치는 완료 보고에 별도 기재(JSON 본문에는 자기 해시 미기재)."
+  }
+}
