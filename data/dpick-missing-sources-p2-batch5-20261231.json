@@ -1,0 +1,2368 @@
+{
+ "schema": "dpick-patch/missing-sources-p2-pack-v1",
+ "kind": "missing-sources-p2-batch5",
+ "batch": 5,
+ "title": "디픽넷 출처(sources) 없는 P2 기사 5차 완결편(잔여 shop 18건) 공식 출처 보강 팩 (2026-12-31)",
+ "site": "https://dpick.net",
+ "generatedAtKst": "2026-12-31 19:50 KST",
+ "verifiedAtKst": "2026-12-31 19:48 KST",
+ "author": "디픽넷 편집팀",
+ "status": "staged-for-dev (스테이징 보강안 · 라이브 articles.json / manifest.json 무변경)",
+ "source": {
+  "liveArticlesUrl": "https://dpick.net/data/articles.json",
+  "liveArticlesHttp": 200,
+  "liveArticlesSha256": "e46b4677485d1a041bfc2ebcdbc88979d30496da0a68d7255748325051b63649",
+  "updatedAt": "2026-12-31T10:33:40Z",
+  "generatedAtKst": "2026-12-21 13:55 KST",
+  "articleCount": 447,
+  "fetchedAtKst": "2026-12-31 19:50 KST",
+  "triageFile": "data/dpick-missing-sources-triage-20261231.json",
+  "triageCommit": "6ab7c9f3e00cd6df5cc2d28d79fe85967ae61f3a",
+  "triageSha256": "3073d1f0a2ddc8bab7244f9da4743456394681b91cf7498fa1b2eaf83a4a4ef4",
+  "triageBuildSnapshotSha256": "d96da2589f161f51b6a4768f34328b8880ca9cda152cf0e2826aef64e3f36c36",
+  "triageBuildSnapshotNote": "분류 문서(6ab7c9f3)는 444편 스냅샷(d96da258…) 기준으로 작성됐고, 이 팩은 2026-12-31 19:33 KST 갱신된 라이브 447편(e46b4677…)의 현재 상태를 기준으로 한다. 선정 18편은 두 스냅샷 모두에서 sources 0건·P2로 동일하다.",
+  "previousPacks": [
+   "data/dpick-missing-sources-p1-batch1-20261231.json (commit 8f6310b670)",
+   "data/dpick-missing-sources-p1-batch2-20261231.json (commit 43ee0a1f55)",
+   "data/dpick-missing-sources-p1-batch3-20261231.json (commit 7cd2d560a4)",
+   "data/dpick-missing-sources-p1-batch4-20261231.json (commit bc232c906c)",
+   "data/dpick-missing-sources-p2-batch1-20261231.json (commit e6a2374069)",
+   "data/dpick-missing-sources-p2-batch2-20261231.json (commit c1c651bbc0)",
+   "data/dpick-missing-sources-p2-batch3-20261231.json (commit f158d750a2)",
+   "data/dpick-missing-sources-p2-batch4-20261231.json (commit c22d89ca08)"
+  ],
+  "thinExpandBatches": [
+   "1차: commit 63f72b6737, 5편",
+   "2차: commit b7709eef94, 5편",
+   "3차: commit 96992a0efc, 5편",
+   "4차: commit 4696435e4d, 5편",
+   "5차: commit 4277900dc3, 5편",
+   "6차: commit 0ec3897249, 5편",
+   "7차: commit 27ba5dcb44, 5편",
+   "8차: commit ee3979c35c, 5편",
+   "9차: commit b19e1e8227, 5편",
+   "10차: commit 72f9d7ef9b, 5편",
+   "11차: commit bbe0d336b7, 1편"
+  ],
+  "auditRef": "data/dpick-adsense-readiness-audit-20261231.json (articles.sources.articlesWithoutSources = 136)"
+ },
+ "policy": {
+  "scope": "라이브 기사·manifest 는 수정하지 않는다. 기사 id 별로 sources 바닥 패치(sourcesPatch)만 제출하고, 1차 출처를 끝내 확보하지 못한 3편은 excludedUnverifiable 로 분리해 sources 를 넣지 않는다.",
+  "sources": "본문 수치·규격·제도·안전 기준에 대응하는 1차 공공·공식 출처만 사용. 전 URL curl HTTP 200·페이지 키워드 실측 확인, checkedAtKst 및 기준일 명시. 한국 공공·공공기관(국립전파연구원 RRA 적합성평가 인증현황, 한국소비자원, 공정거래위원회, 관세청, 법제처 찾기 쉬운 생활법령, 대한민국 정책브리핑), 해외 공공 기관(영국 NHS), 기업·제조사·공식몰·공식 판매처 페이지(한일의료기·Magcubic·G마켓 스타배송·UTRAI·11번가·SSG닷컴·알로코리아·하이워런티·롯데e커머스 공식 블로그·예스24·유파코리아 RRA·릴렉스파 공식 판매자)만 사용(언론사·커뮤니티·가격비교·제휴 링크 0건).",
+  "perArticle": "부착 15편: 기사당 1~5건(합계 41건, 고유 URL 33개). 공식 1차 출처가 인증현황 1건뿐인 2편(유파 와플메이커, 아날로그 TV 오르골 무드등)은 1건만 부착하고 그 사실을 sourceNote 에 적었다. 검증 불가 제외 3편.",
+  "noOverlap": "P1 출처 보강 팩 1~4차(31편), P2 1차 팩(e6a23740, 10편), P2 2차 팩(c1c651bb, 10편), P2 3차 팩(f158d750, 10편), P2 4차 팩(c22d89ca, 10편), 애드센스 짧은 기사 보강 thin-expand 1~11차 기사 id 와 중복 0건. P2 4차 이후 남은 18건(shop 18) 전수를 이번 완결편에서 처리했다(부착 15 · 검증 불가 3).",
+  "compliance": "금지 언론사 0건 · 내부 명칭 0건 · 엔터테인먼트/타임 계열 0건 · 가격 과장 표현 0건 · PII 0건."
+ },
+ "selection": {
+  "criteria": "data/dpick-missing-sources-triage-20261231.json 의 P2(공식 판매처·기관 확인 필요) 83건이 모집단이다. 이 중 라이브에 sources 가 이미 채워진 25건(thin-expand 11차가 다룬 dpick-issue-20261220-07 포함)과 P2 1차 팩 10건(e6a23740)·2차 10건(c1c651bb)·3차 10건(f158d750)·4차 10건(c22d89ca)을 제외하면 남은 P2 후보는 18건뿐이며 전부 shop 이다. 이번 5차(완결편)는 이 18건 전수를 대상으로 (1) 라이브 sources 0건·P2·index 확인, (2) 제조사 공식 페이지·공식 인증현황(RRA)·공공기관 안전·제도 자료로 curl HTTP 200·키워드 검증이 가능한 기사 15편에 1차 출처를 부착하고, (3) 공식 페이지가 없거나 403/자바스크립트 차단으로 대조가 불가능한 3편(홈피시 USB 온열 코스터, 모스라이팅 캠핑 랜턴, 훌루루 차량용 온열시트)은 허위 URL 없이 excludedUnverifiable 로 분리했다.",
+  "poolP2": 83,
+  "poolP2ByKind": {
+   "issue": 23,
+   "shop": 31,
+   "travel": 29
+  },
+  "p2AlreadyWithLiveSources": 25,
+  "p2RemainingWithoutSources": 58,
+  "p2RemainingByKind": {
+   "issue": 11,
+   "shop": 23,
+   "travel": 24
+  },
+  "excludedOverlapWithThinExpand": [],
+  "excludedPreviousPacks": {
+   "batch1": [
+    "dpick-issue-20261223-06",
+    "dpick-issue-20261223-04",
+    "dpick-issue-20261222-09",
+    "dpick-issue-20261222-06",
+    "dpick-issue-20261220-05",
+    "dpick-issue-20261221-04"
+   ],
+   "batch2": [
+    "dpick-coupang-20261220-05-bullsone-coolant-3l",
+    "dpick-ali-batch2-20261220-03-ugreen-100w-gan-6in1-desktop-charger",
+    "dpick-coupang-winter-20261221-04-philips-hd9318-cordless-kettle",
+    "dpick-coupang-winter-20261221-07-shinil-sehw800s-quartz-heater",
+    "dpick-finance-tips-20261220-01-yearend-card-rent-medical",
+    "dpick-finance-tips-20261220-02-isa-2026-2027",
+    "dpick-finance-tips-20261220-04-severance-irp",
+    "dpick-finance-tips-20261220-05-acqtax-first-home-newlywed"
+   ],
+   "batch3": [
+    "korea-net-salary-severance-calculator-2026",
+    "korea-net-salary-severance-calculator-2026-en",
+    "korea-net-salary-severance-calculator-2026-th",
+    "korea-online-shopping-foreigner-checklist",
+    "korea-online-shopping-foreigner-checklist-en",
+    "korea-online-shopping-foreigner-checklist-th",
+    "korea-severance-pay-minimum-wage-calculator-en",
+    "korea-severance-pay-minimum-wage-calculator-th",
+    "korea-housing-acquisition-tax-calculator-en",
+    "korea-housing-acquisition-tax-calculator-th"
+   ],
+   "batch4": [
+    "dpick-issue-20261220-03",
+    "dpick-issue-20261220-09",
+    "dpick-issue-20261223-02",
+    "dpick-issue-20261223-05",
+    "dpick-original-20261220-winter-car-care",
+    "dpick-finance-tips-20261220-03-deposit-100m-split",
+    "dpick-original-20261221-lunch-tip"
+   ]
+  },
+  "excludedPreviousP2Batch1": [
+   "dpick-issue-20261220-02",
+   "dpick-issue-20261220-04",
+   "dpick-issue-20261220-06",
+   "dpick-issue-20261220-08",
+   "dpick-issue-20261222-10",
+   "dpick-travel-batch2-20261220-01-seoul-winter-hotel-arex-esim",
+   "dpick-travel-batch2-20261220-02-jeju-winter-tangerine-hallasan",
+   "dpick-travel-batch2-20261220-05-sapporo-snow-festival-biei-tour",
+   "dpick-inbound-kr-20261220-01-busan-winter-sea-blueline-gwangalli",
+   "dpick-inbound-kr-20261220-03-seoul-palace-hanbok-bukchon-insadong"
+  ],
+  "excludedPreviousP2Batch2": [
+   "dpick-issue-20261222-07",
+   "dpick-issue-20261223-03",
+   "dpick-issue-20261221-06",
+   "dpick-issue-20261221-09",
+   "dpick-agoda-winter-20261221-03-pyeongchang-monayongpyeong-ski-resort",
+   "dpick-inbound-kr-20261220-02-gangwon-winter-nami-island-ski-daytrip",
+   "dpick-inbound-kr-20261220-04-seongsu-coex-seoul-shopping-esim-pass",
+   "dpick-agoda-winter-20261221-02-sokcho-seorak-onsen-winter-sea",
+   "dpick-agoda-winter-20261221-04-okinawa-winter-family-resort",
+   "dpick-travel-batch2-20261220-04-danang-hoian-resort-banahill"
+  ],
+  "excludedPreviousP2Batch3": [
+   "dpick-agoda-winter-20261221-01-gangneung-winter-sea-oceanview",
+   "dpick-agoda-winter-20261221-05-nhatrang-winter-resort",
+   "dpick-agoda-winter-20261221-06-phuket-winter-beach-resort",
+   "dpick-travel-batch2-20261220-03-fukuoka-yufuin-onsen-ryokan",
+   "osaka-amazing-pass-guide-en",
+   "bangkok-trip-checklist-hotel-cruise-esim",
+   "bangkok-hotel-chaophraya-dinner-cruise-en",
+   "dpick-iherb-20261220-01-winter-immunity-vitamin-c-d3",
+   "dpick-iherb-20261220-02-omega3-retg-eye-lutein",
+   "dpick-iherb-20261220-05-office-fatigue-magnesium-b-complex"
+  ],
+  "excludedPreviousP2Batch4": [
+   "dpick-issue-20261220-10",
+   "dpick-issue-20261221-08",
+   "dpick-iherb-20261220-03-probiotics-gut-immunity",
+   "dpick-iherb-20261220-04-collagen-winter-skin",
+   "dpick-adpick-20261220-01-tripcom-winter-flight-hotel",
+   "dpick-adpick-20261220-02-kkday-japan-southeast-asia-tickets-tours",
+   "bangkok-trip-checklist-hotel-cruise-esim-en",
+   "bangkok-trip-checklist-hotel-cruise-esim-th",
+   "bangkok-hotel-chaophraya-dinner-cruise-th",
+   "osaka-amazing-pass-guide-th"
+  ],
+  "excludedExpandedBatches": {
+   "1차": {
+    "commit": "63f72b6737",
+    "count": 5,
+    "ids": [
+     "dpick-issue-20261230-trend-01",
+     "dpick-issue-20261230-trend-03",
+     "dpick-issue-20261230-trend-04",
+     "dpick-issue-20261230-trend-05",
+     "dpick-issue-20261230-trend-09"
+    ]
+   },
+   "2차": {
+    "commit": "b7709eef94",
+    "count": 5,
+    "ids": [
+     "dpick-mag-20261226-1900-2027-national-scholarship-jan7-5bracket",
+     "dpick-festival-20261226-batch3-gyeongbuk-buncheon-santa-village",
+     "dpick-festival-20261226-batch1-gyeonggi-morningcalm-five-color-light-garden",
+     "dpick-mag-20261226-2100-2027-yearend-academy-fee-night-allowance",
+     "dpick-mag-20261225-0900-jeonse-loan-guarantee-ratio-2027"
+    ]
+   },
+   "3차": {
+    "commit": "96992a0efc",
+    "count": 5,
+    "ids": [
+     "dpick-issue-20261221-07",
+     "dpick-issue-20261221-02",
+     "dpick-issue-20261221-03",
+     "dpick-issue-20261221-01",
+     "dpick-ali-20261220-05-timemore-basic3-coffee-scale"
+    ]
+   },
+   "4차": {
+    "commit": "4696435e4d",
+    "count": 5,
+    "ids": [
+     "dpick-issue-20261221-05",
+     "dpick-issue-20261230-trend-06",
+     "dpick-issue-20261230-trend-07",
+     "dpick-issue-20261222-01",
+     "dpick-issue-20261226-07"
+    ]
+   },
+   "5차": {
+    "commit": "4277900dc3",
+    "count": 5,
+    "ids": [
+     "dpick-issue-20261223-01",
+     "dpick-issue-20261226-02",
+     "dpick-issue-20261229-04",
+     "dpick-issue-20261222-02",
+     "dpick-issue-20261220-01"
+    ]
+   },
+   "6차": {
+    "commit": "0ec3897249",
+    "count": 5,
+    "ids": [
+     "dpick-issue-20261222-03",
+     "dpick-issue-20261222-08",
+     "dpick-issue-20261222-05",
+     "dpick-travel-20261220-04-taipei-101-maokong",
+     "dpick-travel-20261220-05-singapore-uss-night-safari"
+    ]
+   },
+   "7차": {
+    "commit": "27ba5dcb44",
+    "count": 5,
+    "ids": [
+     "dpick-ali-20261220-03-baseus-bowie-mc2-air",
+     "dpick-ali-20261220-01-baseus-45w-powerbank",
+     "dpick-coupang-20261220-03-xiaomi-mini-vacuum-ssxcq01xy",
+     "dpick-coupang-20261220-06-philips-na220-airfryer",
+     "dpick-ali-20261220-02-etenwolf-zephyr-s3-inflator"
+    ]
+   },
+   "8차": {
+    "commit": "ee3979c35c",
+    "count": 5,
+    "ids": [
+     "dpick-travel-20261220-01-tokyo-disney-winter",
+     "dpick-travel-20261220-02-osaka-amazing-pass",
+     "dpick-travel-20261220-03-bangkok-chaophraya-cruise",
+     "dpick-issue-20261229-02",
+     "dpick-coupang-20261220-04-morui-tl30t-powerbank"
+    ]
+   },
+   "9차": {
+    "commit": "b19e1e8227",
+    "count": 5,
+    "ids": [
+     "dpick-issue-20261222-06",
+     "dpick-issue-20261221-04",
+     "dpick-recipe-20261230-16-yeongeunjorim",
+     "dpick-original-20261220-year-end-checklist",
+     "dpick-coupang-20261220-05-bullsone-coolant-3l"
+    ]
+   },
+   "10차": {
+    "commit": "72f9d7ef9b",
+    "count": 5,
+    "ids": [
+     "dpick-ali-20261220-04-doco-high-speed-hairdryer",
+     "dpick-coupang-20261220-02-homeplanet-humidifier-4l",
+     "dpick-coupang-winter-20261221-02-anotherd-peach-fleece-pajama",
+     "dpick-issue-20261222-04",
+     "dpick-issue-20261224-10"
+    ]
+   },
+   "11차": {
+    "commit": "bbe0d336b7",
+    "count": 1,
+    "ids": [
+     "dpick-issue-20261220-07"
+    ]
+   }
+  },
+  "overlapWithPreviousPacks": 0,
+  "overlapWithPreviousP2Batch1": 0,
+  "overlapWithPreviousP2Batch2": 0,
+  "overlapWithPreviousP2Batch3": 0,
+  "overlapWithPreviousP2Batch4": 0,
+  "overlapWithExpandedBatches": 0,
+  "selectablePoolAfterExclusion": 58,
+  "remainingAfterPreviousP2Batch4": 18,
+  "remainingAfterPreviousP2Batch4ByKind": {
+   "shop": 18
+  },
+  "selected": [
+   "dpick-coupang-20261220-01-hanil-hl-d205-electric-blanket",
+   "dpick-ali-batch2-20261220-01-magcubic-hy300-pro-projector",
+   "dpick-adpick-20261220-03-gmarket-bulk-essentials",
+   "dpick-ali-batch2-20261220-02-utrai-1500a-jump-starter-air-pump",
+   "dpick-adpick-20261220-04-11st-winter-appliances-overseas-shopping",
+   "dpick-adpick-20261220-05-ssg-shinsegae-premium-food-gift",
+   "dpick-ali-batch2-20261220-04-homefish-usb-mug-warmer-coaster",
+   "dpick-ali-batch2-20261220-05-moslighting-9900-camping-lantern",
+   "dpick-coupang-winter-20261221-01-alorikorea-wm503-handwarmer",
+   "dpick-adpick-batch2-20261221-01-himart-winter-heating-appliances",
+   "dpick-adpick-batch2-20261221-02-emart-homeparty-mealkit-grocery",
+   "dpick-adpick-batch2-20261221-03-gmarket-desk-setup-digital-life-gadgets",
+   "dpick-adpick-batch2-20261221-04-lotteon-winter-skincare-gift-sets",
+   "dpick-adpick-batch2-20261221-05-yes24-2027-diary-selfhelp-finance-books",
+   "dpick-coupang-winter-20261221-03-ufa-ekw915ws-waffle-maker",
+   "dpick-coupang-winter-20261221-05-relaxspa-j230-neck-massager",
+   "dpick-coupang-winter-20261221-06-hululu-heated-car-seat",
+   "dpick-coupang-winter-20261221-08-analog-tv-christmas-ornament-lamp"
+  ],
+  "selectedCount": 18,
+  "selectedByKind": {
+   "shop": 18
+  },
+  "selectedByLang": {
+   "ko": 18
+  },
+  "attachedCount": 15,
+  "attachedIds": [
+   "dpick-coupang-20261220-01-hanil-hl-d205-electric-blanket",
+   "dpick-ali-batch2-20261220-01-magcubic-hy300-pro-projector",
+   "dpick-adpick-20261220-03-gmarket-bulk-essentials",
+   "dpick-ali-batch2-20261220-02-utrai-1500a-jump-starter-air-pump",
+   "dpick-adpick-20261220-04-11st-winter-appliances-overseas-shopping",
+   "dpick-adpick-20261220-05-ssg-shinsegae-premium-food-gift",
+   "dpick-coupang-winter-20261221-01-alorikorea-wm503-handwarmer",
+   "dpick-adpick-batch2-20261221-01-himart-winter-heating-appliances",
+   "dpick-adpick-batch2-20261221-02-emart-homeparty-mealkit-grocery",
+   "dpick-adpick-batch2-20261221-03-gmarket-desk-setup-digital-life-gadgets",
+   "dpick-adpick-batch2-20261221-04-lotteon-winter-skincare-gift-sets",
+   "dpick-adpick-batch2-20261221-05-yes24-2027-diary-selfhelp-finance-books",
+   "dpick-coupang-winter-20261221-03-ufa-ekw915ws-waffle-maker",
+   "dpick-coupang-winter-20261221-05-relaxspa-j230-neck-massager",
+   "dpick-coupang-winter-20261221-08-analog-tv-christmas-ornament-lamp"
+  ],
+  "excludedUnverifiableCount": 3,
+  "excludedUnverifiableIds": [
+   "dpick-ali-batch2-20261220-04-homefish-usb-mug-warmer-coaster",
+   "dpick-ali-batch2-20261220-05-moslighting-9900-camping-lantern",
+   "dpick-coupang-winter-20261221-06-hululu-heated-car-seat"
+  ],
+  "deferredToNextBatchCount": 0,
+  "deferredToNextBatchIds": [],
+  "excludedNote": "P1 팩 1~4차(31편), P2 1~4차 팩(40편), thin-expand 1~11차 기사 id 전부와 기계적으로 대조해 선정 18건은 겹침 0건이다. 이번 완결편으로 P2 83건 중 라이브 기채움 25건(thin-expand 적용분 포함)·P2 1~4차 40건·5차 부착 15건·5차 검증 불가 3건 = 83건 전량이 분류 처리되어 P2 모집단이 마감된다."
+ },
+ "summary": {
+  "selectedCount": 18,
+  "attachedCount": 15,
+  "excludedUnverifiableCount": 3,
+  "totalSources": 41,
+  "perArticleSources": {
+   "dpick-coupang-20261220-01-hanil-hl-d205-electric-blanket": 5,
+   "dpick-ali-batch2-20261220-01-magcubic-hy300-pro-projector": 2,
+   "dpick-adpick-20261220-03-gmarket-bulk-essentials": 3,
+   "dpick-ali-batch2-20261220-02-utrai-1500a-jump-starter-air-pump": 2,
+   "dpick-adpick-20261220-04-11st-winter-appliances-overseas-shopping": 3,
+   "dpick-adpick-20261220-05-ssg-shinsegae-premium-food-gift": 3,
+   "dpick-coupang-winter-20261221-01-alorikorea-wm503-handwarmer": 4,
+   "dpick-adpick-batch2-20261221-01-himart-winter-heating-appliances": 3,
+   "dpick-adpick-batch2-20261221-02-emart-homeparty-mealkit-grocery": 3,
+   "dpick-adpick-batch2-20261221-03-gmarket-desk-setup-digital-life-gadgets": 4,
+   "dpick-adpick-batch2-20261221-04-lotteon-winter-skincare-gift-sets": 2,
+   "dpick-adpick-batch2-20261221-05-yes24-2027-diary-selfhelp-finance-books": 3,
+   "dpick-coupang-winter-20261221-03-ufa-ekw915ws-waffle-maker": 1,
+   "dpick-coupang-winter-20261221-05-relaxspa-j230-neck-massager": 2,
+   "dpick-coupang-winter-20261221-08-analog-tv-christmas-ornament-lamp": 1
+  },
+  "uniqueSourceUrls": 33,
+  "sourceUrlsHttp200": "33/33",
+  "sourceKeywordsFound": "33/33",
+  "complianceErrors": 0,
+  "manifestTouched": false
+ },
+ "excludedUnverifiable": [
+  {
+   "id": "dpick-ali-batch2-20261220-04-homefish-usb-mug-warmer-coaster",
+   "url": "https://dpick.net/articles/dpick-ali-batch2-20261220-04-homefish-usb-mug-warmer-coaster",
+   "lang": "ko",
+   "kind": "shop",
+   "category": "쇼핑·추천템",
+   "title": "책상 위 커피가 식지 않게 — HOMEFISH 3단 55℃ USB 온열 코스터, 3천 원대",
+   "publishedAt": "2026-12-20T14:05:00Z",
+   "triagePriority": "P2",
+   "triageReasonCode": "SHOP_SELLER_CHECK",
+   "bodyCharsNoSpace": 1036,
+   "bodyCharsWithSpace": 1353,
+   "status": "excludedUnverifiable",
+   "candidateOrganization": "HOMEFISH 제조사·브랜드 공식 페이지 / 알리익스프레스 상품 페이지",
+   "reason": "알리익스프레스 상품 페이지(s.click.aliexpress.com 제휴 링크 및 판매 페이지)는 봇 차단·리다이렉트로 본문 확인이 불가능했고(HTTP 403/비정상), HOMEFISH 브랜드의 제조사 공식 사이트·공식 규격서도 확인되지 않았다. 기사 수치(55℃·3단·리뷰 539개·₩3,560 등)는 판매처 표시 기준이며 공식 1차 출처로 대조할 수 없어 출처를 넣지 않고 검증 불가로 분리한다.",
+   "sources": 0,
+   "action": "출처를 넣지 않는다(라이브 sources 변경 없음). 판매처 표시 기준 문구만 유지한다."
+  },
+  {
+   "id": "dpick-ali-batch2-20261220-05-moslighting-9900-camping-lantern",
+   "url": "https://dpick.net/articles/dpick-ali-batch2-20261220-05-moslighting-9900-camping-lantern",
+   "lang": "ko",
+   "kind": "shop",
+   "category": "쇼핑·추천템",
+   "title": "캠핑·차박의 작은 해 — MOSLIGHTING 9900mAh 충전식 캠핑 랜턴, 1만 3천 원대",
+   "publishedAt": "2026-12-20T14:10:00Z",
+   "triagePriority": "P2",
+   "triageReasonCode": "SHOP_SELLER_CHECK",
+   "bodyCharsNoSpace": 1025,
+   "bodyCharsWithSpace": 1334,
+   "status": "excludedUnverifiable",
+   "candidateOrganization": "MOSLIGHTING 제조사 공식 페이지 / KC 전기용품안전 확인등록(YU101310-20001A) 조회",
+   "reason": "MOSLIGHTING은 제조사 공식 사이트·공식 규격서가 확인되지 않았고 알리익스프레스 판매 페이지도 본문 확인이 불가능했다. KC 전기용품안전 확인등록 번호(YU101310-20001A)는 제품안전정보센터(safetykorea.kr) 검색이 자바스크립트 기반으로만 동작해 서버 응답 본문에서 인증 상세를 검증하지 못했다. 기사 수치(9900mAh·12시간·리뷰 4,176개 등)는 판매처 표시 기준이므로 검증 불가로 분리한다.",
+   "sources": 0,
+   "action": "출처를 넣지 않는다(라이브 sources 변경 없음). 판매처 표시 기준 문구만 유지한다."
+  },
+  {
+   "id": "dpick-coupang-winter-20261221-06-hululu-heated-car-seat",
+   "url": "https://dpick.net/articles/dpick-coupang-winter-20261221-06-hululu-heated-car-seat",
+   "lang": "ko",
+   "kind": "shop",
+   "category": "쇼핑·추천템",
+   "title": "출근길 차가운 시트엔 12V 온열시트 — HULULU 등받이 일체형, 2만 5천 원대",
+   "publishedAt": "2026-12-21T03:40:00Z",
+   "triagePriority": "P2",
+   "triageReasonCode": "SHOP_SELLER_CHECK",
+   "bodyCharsNoSpace": 1012,
+   "bodyCharsWithSpace": 1314,
+   "status": "excludedUnverifiable",
+   "candidateOrganization": "HULULU 제조사 공식 페이지 / 쿠팡 상품 페이지",
+   "reason": "HULULU는 제조사 공식 사이트·공식 규격서가 없고 쿠팡 상품 페이지(제3자 판매자)도 봇 차단으로 본문 확인이 불가능했다. 기사의 12V 시거잭·등받이 일체형·후기 188개·평점 5.0·25,800원은 모두 쿠팡 판매 페이지 표시 값이며 이를 대조할 1차 공공·공식 출처가 없다. 억지로 일반 안전 자료를 끼워 넣지 않고 검증 불가로 분리한다.",
+   "sources": 0,
+   "action": "출처를 넣지 않는다(라이브 sources 변경 없음). 판매처 표시 기준 문구만 유지한다."
+  }
+ ],
+ "unverifiedSourceCandidates": [
+  {
+   "articleId": "dpick-ali-batch2-20261220-01-magcubic-hy300-pro-projector",
+   "organization": "알리익스프레스 판매 페이지 / Magcubic 제조사 PDF",
+   "reason": "알리익스프레스 판매 페이지는 봇 차단으로 본문 확인이 불가능했고, 제조사 공식 페이지(Magcubic)의 밝기 표기는 150 ANSI(제품 페이지)·170 ANSI(제조사 PDF)로 기사 판매처 표기 290 ANSI와 차이가 있다. 제조사 공식 페이지·공식 블로그로 720P 네이티브·Android 14·180° 회전·WiFi 6·BT 5.4·5W 스피커를 검증했다."
+  },
+  {
+   "articleId": "dpick-adpick-20261220-04-11st-winter-appliances-overseas-shopping",
+   "organization": "11번가 슈팅배송 안내 / 아마존 글로벌 스토어 종료 공지",
+   "reason": "11번가 슈팅배송 안내·아마존 글로벌 스토어 종료 공지는 11번가 공식 페이지가 HTTP 403/520으로 열리지 않아 직접 검증하지 못했다. 관세·목록통관·개인통관고유부호는 관세청·찾기 쉬운 생활법령으로, 11번가 해외직구 배송 안내는 11번가 TIP 페이지로 검증했다."
+  },
+  {
+   "articleId": "dpick-adpick-batch2-20261221-01-himart-winter-heating-appliances",
+   "organization": "하이마트 12월 행사 페이지(연말 총결산 세일)·e하이마트 배송 안내",
+   "reason": "하이마트 공식 행사 페이지·e하이마트 배송 안내는 HTTP 403 또는 동적 렌더링으로 본문 확인이 불가능해 개별 행사가·배송 시간표를 대조하지 못했다. 하이워런티(보증기간 연장) 공식 안내와 공정거래위원회·한국소비자원 난방용품 안전 주의보로 제도·안전 기준을 검증했다."
+  },
+  {
+   "articleId": "dpick-adpick-batch2-20261221-04-lotteon-winter-skincare-gift-sets",
+   "organization": "롯데온 2026 뷰티어워즈·브랜드데이·내일ON다 배송 안내 페이지",
+   "reason": "롯데온 공개 공지 페이지가 HTTP 403/미확인으로 뷰티어워즈 수상 목록·L.POINT 브랜드데이 조건·내일ON다 3만 원 무료배송 기준을 공식 출처로 대조하지 못했다. 내일ON다 서비스는 롯데e커머스 공식 블로그로, 건조한 피부 보습 원리는 영국 NHS 보습제 안내로 검증했다."
+  },
+  {
+   "articleId": "dpick-coupang-winter-20261221-03-ufa-ekw915ws-waffle-maker",
+   "organization": "유파코리아 제조사 공식 페이지 / KC 전기용품 안전인증 HU07425-9029G 상세",
+   "reason": "유파코리아 제조사 공식 페이지가 확인되지 않았고, KC 전기용품 안전인증(HU07425-9029G)은 제품안전정보센터 검색이 자바스크립트 기반으로만 동작해 서버 응답에서 상세를 검증하지 못했다. 국립전파연구원 RRA 인증현황으로 EKW-915WS가 TSK-2126BW의 파생모델임을 검증해 1건만 부착했다."
+  },
+  {
+   "articleId": "dpick-coupang-winter-20261221-08-analog-tv-christmas-ornament-lamp",
+   "organization": "제조사 공식 페이지 / 쿠팡 상품 페이지",
+   "reason": "쿠팡 상품 페이지는 봇 차단으로, 제조사 공식 페이지는 확인되지 않아 8곡 오르골·AA 건전지 3개·가격·후기 수를 대조하지 못했다. 국립전파연구원 RRA 인증현황(모델 1978-2B, 상호 크로바, 기기명칭 스노우 글로브)으로 인증 사실만 검증해 1건만 부착했다."
+  },
+  {
+   "articleId": "dpick-coupang-winter-20261221-05-relaxspa-j230-neck-massager",
+   "organization": "KC 전기용품 안전확인 YU101769-23001 상세 / 쿠팡 상품 페이지",
+   "reason": "KC 전기용품 안전확인(YU101769-23001)은 제품안전정보센터 자바스크립트 검색으로만 조회돼 서버 응답 검증이 불가능했고, 쿠팡 상품 페이지도 봇 차단이었다. 국립전파연구원 RRA 인증현황(R-R-YSk-KR-AM-J230)과 G마켓 공식 판매자 스토어로 모델·브랜드를 검증했다."
+  },
+  {
+   "articleId": "dpick-ali-batch2-20261220-01-magcubic-hy300-pro-projector",
+   "organization": "Magcubic 제조사 PDF 사양서 (magcubicbiz.com)",
+   "reason": "제조사 PDF는 HTTP 200으로 내려왔으나 텍스트 추출 키워드가 일치하지 않아(이미지·압축 구조) 출처로 쓰지 않고 제조사 제품 페이지·공식 블로그를 사용했다."
+  }
+ ],
+ "articles": [
+  {
+   "id": "dpick-coupang-20261220-01-hanil-hl-d205-electric-blanket",
+   "url": "https://dpick.net/articles/dpick-coupang-20261220-01-hanil-hl-d205-electric-blanket",
+   "lang": "ko",
+   "kind": "shop",
+   "category": "쇼핑·추천템",
+   "title": "겨울밤 침대를 데우는 2만 원대 — 한일의료기 탄소열선 고급 전기요 HL-D205(25)",
+   "publishedAt": "2026-12-20T10:00:00Z",
+   "triagePriority": "P2",
+   "triageReasonCode": "SHOP_SELLER_CHECK",
+   "apply": "id로 라이브 기사를 찾아 sourcesPatch.sources[] 를 sources 필드에 병합하고 checkedAtKst 를 sourcesPatch.checkedAtKst 로 설정(본문·이미지·제목 등 다른 필드는 변경하지 않는다)",
+   "changedFields": [
+    "sources",
+    "checkedAtKst"
+   ],
+   "before": {
+    "sources": 0,
+    "checkedAtKst": null,
+    "bodyCharsNoSpace": 1088,
+    "bodyCharsWithSpace": 1393,
+    "triageLengthNoSpace": 1088,
+    "thin": false
+   },
+   "after": {
+    "sources": 5,
+    "checkedAtKst": "2026-12-31 19:48 KST",
+    "bodyCharsNoSpace": 1088,
+    "bodyCharsWithSpace": 1393
+   },
+   "sourcesPatch": {
+    "id": "dpick-coupang-20261220-01-hanil-hl-d205-electric-blanket",
+    "sources": [
+     {
+      "organization": "한일의료기(주)",
+      "title": "한일의료기(주) — 의료기·전기온열매트 전문기업 공식 홈페이지",
+      "url": "http://hanilmedical.co.kr/",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 19:48 KST",
+      "usedFor": "제조사 한일의료기(주) 공식 확인 — 국내용 전기온열매트·온열매트·마사지기 제조·판매 기업"
+     },
+     {
+      "organization": "한일의료기(주) 공식몰",
+      "title": "한일의료기(주) 공식몰 — 카본매트·탄소매트·전기요 전문",
+      "url": "http://www.hanilmall.net/",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 19:48 KST",
+      "usedFor": "본사 직영 공식몰에서 온열전기요·카본매트·탄소매트 취급 확인"
+     },
+     {
+      "organization": "국립전파연구원(RRA) 적합성평가 인증현황",
+      "title": "(주) 한일의료기 — 전기요 HL-D205(25) 인증현황 (R-R-46A-HL-D205_25)",
+      "url": "https://www.rra.go.kr/ko/license/A_b_popup_keyno.do?key_no=R-R-46A-HL-D205_25",
+      "publishedDate": "2024-10-31",
+      "checkedAtKst": "2026-12-31 19:48 KST",
+      "usedFor": "제조자 (주)한일의료기, 기기명칭 전기요, 모델명 HL-D205(25), 인증번호 R-R-46A-HL-D205_25, 인증연월일 2024-10-31 확인"
+     },
+     {
+      "organization": "한국소비자원",
+      "title": "[소비자안전주의보] 겨울철 전기장판 사용 시 저온화상 주의",
+      "url": "https://www.kca.go.kr/home/sub.do?menukey=4006&mode=view&no=1003052349",
+      "publishedDate": "2020-12-14",
+      "checkedAtKst": "2026-12-31 19:48 KST",
+      "usedFor": "전기장판(전기요) 장시간 피부 접촉 시 저온화상 위험, 수면 중 시간 예약 기능 사용·얇은 이불 덧깔기 등 안전 사용 권고"
+     },
+     {
+      "organization": "공정거래위원회·한국소비자원",
+      "title": "겨울철 난방용품 화재 안전사고 주의보 발령",
+      "url": "https://www.ftc.go.kr/www/selectBbsNttView.do?bordCd=3&key=12&nttSn=46724",
+      "publishedDate": "2025-12-04",
+      "checkedAtKst": "2026-12-31 19:48 KST",
+      "usedFor": "전기장판·전기요·전기히터·충전식 손난로 등 겨울철 난방용품 화재·과열 주의보, KC 인증제품 구입 및 장시간 고온 노출 주의 권고"
+     }
+    ],
+    "checkedAtKst": "2026-12-31 19:48 KST"
+   },
+   "sourceNote": "가격·상품평 수·할인율은 쿠팡 판매 페이지 표시 값(2026-12-20 기준)이며, 제조사·인증·안전 기준만 공식·공공 출처로 확인했다."
+  },
+  {
+   "id": "dpick-ali-batch2-20261220-01-magcubic-hy300-pro-projector",
+   "url": "https://dpick.net/articles/dpick-ali-batch2-20261220-01-magcubic-hy300-pro-projector",
+   "lang": "ko",
+   "kind": "shop",
+   "category": "쇼핑·추천템",
+   "title": "천장에 겨울 산을 띄우는 작은 영화관 — MAGCUBIC HY300 Pro 미니 빔프로젝터, 5만 원대",
+   "publishedAt": "2026-12-20T13:50:00Z",
+   "triagePriority": "P2",
+   "triageReasonCode": "SHOP_SELLER_CHECK",
+   "apply": "id로 라이브 기사를 찾아 sourcesPatch.sources[] 를 sources 필드에 병합하고 checkedAtKst 를 sourcesPatch.checkedAtKst 로 설정(본문·이미지·제목 등 다른 필드는 변경하지 않는다)",
+   "changedFields": [
+    "sources",
+    "checkedAtKst"
+   ],
+   "before": {
+    "sources": 0,
+    "checkedAtKst": null,
+    "bodyCharsNoSpace": 1151,
+    "bodyCharsWithSpace": 1488,
+    "triageLengthNoSpace": 1151,
+    "thin": false
+   },
+   "after": {
+    "sources": 2,
+    "checkedAtKst": "2026-12-31 19:48 KST",
+    "bodyCharsNoSpace": 1151,
+    "bodyCharsWithSpace": 1488
+   },
+   "sourcesPatch": {
+    "id": "dpick-ali-batch2-20261220-01-magcubic-hy300-pro-projector",
+    "sources": [
+     {
+      "organization": "Magcubic 공식",
+      "title": "Magcubic HY300Pro Smart Portable Projector — Native 720P HD, 150 ANSI",
+      "url": "https://www.magcubic.com/products/miniprojector-hy300pro",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 19:48 KST",
+      "usedFor": "제조사 공식 제품 페이지 — 네이티브 1280×720(720P), Android 14, 180° 회전 설계, 5W 스피커, 리모컨·어댑터 포함 확인(제조사 표기 밝기 150 ANSI)"
+     },
+     {
+      "organization": "Magcubic 공식 블로그",
+      "title": "Magcubic HY300 Pro Projector: Everything You Need to Know",
+      "url": "https://www.magcubic.com/blogs/about-projector/magcubic-hy300-pro-projector-comprehensive-guide",
+      "publishedDate": "2025-09-17",
+      "checkedAtKst": "2026-12-31 19:48 KST",
+      "usedFor": "제조사 공식 가이드 — 네이티브 720P, Android 14, WiFi 6, Bluetooth 5.4, 180° 회전, 자동 키스톤 보정 확인"
+     }
+    ],
+    "checkedAtKst": "2026-12-31 19:48 KST"
+   },
+   "sourceNote": "제조사 공식 페이지(Magcubic)의 표기 밝기는 150 ANSI(제품 페이지)·170 ANSI(제조사 PDF)로, 기사에 적힌 판매처 표기 290 ANSI와 차이가 있다. 알리익스프레스 판매 페이지는 봇 차단으로 대조하지 못했다."
+  },
+  {
+   "id": "dpick-adpick-20261220-03-gmarket-bulk-essentials",
+   "url": "https://dpick.net/articles/dpick-adpick-20261220-03-gmarket-bulk-essentials",
+   "lang": "ko",
+   "kind": "shop",
+   "category": "쇼핑·추천템",
+   "title": "화장지·세제·생수 한 번에 — G마켓에서 대용량 생필품 저렴하게 사는 법",
+   "publishedAt": "2026-12-20T13:55:00Z",
+   "triagePriority": "P2",
+   "triageReasonCode": "SHOP_SELLER_CHECK",
+   "apply": "id로 라이브 기사를 찾아 sourcesPatch.sources[] 를 sources 필드에 병합하고 checkedAtKst 를 sourcesPatch.checkedAtKst 로 설정(본문·이미지·제목 등 다른 필드는 변경하지 않는다)",
+   "changedFields": [
+    "sources",
+    "checkedAtKst"
+   ],
+   "before": {
+    "sources": 0,
+    "checkedAtKst": null,
+    "bodyCharsNoSpace": 1352,
+    "bodyCharsWithSpace": 1769,
+    "triageLengthNoSpace": 1352,
+    "thin": false
+   },
+   "after": {
+    "sources": 3,
+    "checkedAtKst": "2026-12-31 19:48 KST",
+    "bodyCharsNoSpace": 1352,
+    "bodyCharsWithSpace": 1769
+   },
+   "sourcesPatch": {
+    "id": "dpick-adpick-20261220-03-gmarket-bulk-essentials",
+    "sources": [
+     {
+      "organization": "G마켓·옥션 스타배송",
+      "title": "[활용tip] 15,000원 이상 무료배송 혜택, 내 상품으로 매출 기회 만들기",
+      "url": "https://stardelivery.gmarket.com/newsupdate/?bmode=view&idx=169664313",
+      "publishedDate": "2026-01-26",
+      "checkedAtKst": "2026-12-31 19:48 KST",
+      "usedFor": "스타배송 15,000원 이상 구매 시 무료배송 기준 확인"
+     },
+     {
+      "organization": "G마켓·옥션 스타배송",
+      "title": "G마켓·옥션 스타배송 — 오늘 주문, 내일 도착보장",
+      "url": "https://stardelivery.gmarket.com/home",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 19:48 KST",
+      "usedFor": "스타배송 오늘 주문·내일 도착보장 서비스 안내 확인"
+     },
+     {
+      "organization": "G마켓 모바일 고객센터",
+      "title": "자주묻는질문 — 스마일배송 상품을 구매하고 싶어요",
+      "url": "https://mobile.gmarket.co.kr/customercenter/FaqDetail?seq=11479",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 19:48 KST",
+      "usedFor": "스마일배송 평일 오후 8시 전 결제 완료 시 당일 발송, 스마일배송 장바구니 합배송 안내 확인"
+     }
+    ],
+    "checkedAtKst": "2026-12-31 19:48 KST"
+   },
+   "sourceNote": "실시간 BEST 상품 가격 예시와 쿠폰 조건은 2026-12-20 판매 페이지 표시 값이며, 스타배송·스마일배송 제도는 G마켓 공식 페이지로 확인했다."
+  },
+  {
+   "id": "dpick-ali-batch2-20261220-02-utrai-1500a-jump-starter-air-pump",
+   "url": "https://dpick.net/articles/dpick-ali-batch2-20261220-02-utrai-1500a-jump-starter-air-pump",
+   "lang": "ko",
+   "kind": "shop",
+   "category": "쇼핑·추천템",
+   "title": "영하의 아침, 시동과 공기압을 한 번에 — UTRAI 1500A 점프스타터·150PSI 공기주입기",
+   "publishedAt": "2026-12-20T13:55:00Z",
+   "triagePriority": "P2",
+   "triageReasonCode": "SHOP_SELLER_CHECK",
+   "apply": "id로 라이브 기사를 찾아 sourcesPatch.sources[] 를 sources 필드에 병합하고 checkedAtKst 를 sourcesPatch.checkedAtKst 로 설정(본문·이미지·제목 등 다른 필드는 변경하지 않는다)",
+   "changedFields": [
+    "sources",
+    "checkedAtKst"
+   ],
+   "before": {
+    "sources": 0,
+    "checkedAtKst": null,
+    "bodyCharsNoSpace": 1162,
+    "bodyCharsWithSpace": 1523,
+    "triageLengthNoSpace": 1162,
+    "thin": false
+   },
+   "after": {
+    "sources": 2,
+    "checkedAtKst": "2026-12-31 19:48 KST",
+    "bodyCharsNoSpace": 1162,
+    "bodyCharsWithSpace": 1523
+   },
+   "sourcesPatch": {
+    "id": "dpick-ali-batch2-20261220-02-utrai-1500a-jump-starter-air-pump",
+    "sources": [
+     {
+      "organization": "UTRAI 공식 스토어 (utrai.nl)",
+      "title": "UTRAI JS-9 starthulp met bandenpomp 150 PSI, 1500A",
+      "url": "https://www.utrai.nl/product/utrai-js-9-jumpstarter/",
+      "publishedDate": "2026-03-19",
+      "checkedAtKst": "2026-12-31 19:48 KST",
+      "usedFor": "UTRAI JS-9 — 피크전류 1500A, 컴프레서 150 PSI(10.3 bar), 12V, 크기 105×48×202mm, 배터리 15,000mAh 확인"
+     },
+     {
+      "organization": "UTRAI Türkiye (utrai.com.tr)",
+      "title": "Jstar9 – UTRAI",
+      "url": "https://www.utrai.com.tr/jstar9/",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 19:48 KST",
+      "usedFor": "UTRAI JS-9(Jstar9) — 1500A 피크 전류, 150 PSI 컴프레서, 12V 차량용, 15,000mAh 확인"
+     }
+    ],
+    "checkedAtKst": "2026-12-31 19:48 KST"
+   },
+   "sourceNote": "가격·리뷰 수·판매량은 알리익스프레스 판매 페이지 표시 값이며, 제품 사양(1500A·150PSI·12V·크기)은 UTRAI 공식 스토어 페이지로 확인했다."
+  },
+  {
+   "id": "dpick-adpick-20261220-04-11st-winter-appliances-overseas-shopping",
+   "url": "https://dpick.net/articles/dpick-adpick-20261220-04-11st-winter-appliances-overseas-shopping",
+   "lang": "ko",
+   "kind": "shop",
+   "category": "쇼핑·추천템",
+   "title": "겨울 가전·디지털, 11번가 슈팅배송과 해외직구로 챙기는 법",
+   "publishedAt": "2026-12-20T14:00:00Z",
+   "triagePriority": "P2",
+   "triageReasonCode": "SHOP_SELLER_CHECK",
+   "apply": "id로 라이브 기사를 찾아 sourcesPatch.sources[] 를 sources 필드에 병합하고 checkedAtKst 를 sourcesPatch.checkedAtKst 로 설정(본문·이미지·제목 등 다른 필드는 변경하지 않는다)",
+   "changedFields": [
+    "sources",
+    "checkedAtKst"
+   ],
+   "before": {
+    "sources": 0,
+    "checkedAtKst": null,
+    "bodyCharsNoSpace": 1564,
+    "bodyCharsWithSpace": 2006,
+    "triageLengthNoSpace": 1564,
+    "thin": false
+   },
+   "after": {
+    "sources": 3,
+    "checkedAtKst": "2026-12-31 19:48 KST",
+    "bodyCharsNoSpace": 1564,
+    "bodyCharsWithSpace": 2006
+   },
+   "sourcesPatch": {
+    "id": "dpick-adpick-20261220-04-11st-winter-appliances-overseas-shopping",
+    "sources": [
+     {
+      "organization": "관세청",
+      "title": "특송물품 통관 — 목록통관·간이수입신고·면세제도",
+      "url": "https://www.customs.go.kr/kcs/cm/cntnts/cntntsView.do?cntntsId=819&mi=2821",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 19:48 KST",
+      "usedFor": "목록통관 미화 150달러(미국 200달러) 이하, 수하인 개인통관고유부호 제출, 기준 초과 시 총과세가격 전체 과세 확인"
+     },
+     {
+      "organization": "찾기 쉬운 생활법령 정보(법제처)",
+      "title": "해외직구 — 통관절차 개관·개인통관고유부호",
+      "url": "https://www.easylaw.go.kr/CSP/csp1/lifeLawDetail/getLifeLawDetail.do?csmfldClsfSeq=8&csmfldSeq=1504&itrfldNo=2&itritmNo=4&itrrlNo=1",
+      "publishedDate": "2026-12-15",
+      "checkedAtKst": "2026-12-31 19:48 KST",
+      "usedFor": "목록통관 150달러(미국 200달러) 기준과 목록통관 시 개인통관고유부호 제출 의무 확인"
+     },
+     {
+      "organization": "11번가",
+      "title": "해외직구 TIP",
+      "url": "http://www.11st.co.kr/html/abrddlv/popAbrdDlvTip.html",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 19:48 KST",
+      "usedFor": "11번가 해외직구 상품의 배송비·배송기간(배송보장일) 안내 확인"
+     }
+    ],
+    "checkedAtKst": "2026-12-31 19:48 KST"
+   },
+   "sourceNote": "11번가 슈팅배송 마감시간·아마존 글로벌 스토어 종료 공지는 11번가 공식 페이지가 HTTP 403/520으로 열리지 않아 직접 검증하지 못했고, 관세·개인통관고유부호는 관세청·생활법령, 11번가 해외직구 배송 안내는 11번가 TIP 페이지로 검증했다."
+  },
+  {
+   "id": "dpick-adpick-20261220-05-ssg-shinsegae-premium-food-gift",
+   "url": "https://dpick.net/articles/dpick-adpick-20261220-05-ssg-shinsegae-premium-food-gift",
+   "lang": "ko",
+   "kind": "shop",
+   "category": "쇼핑·추천템",
+   "title": "연말·명절 프리미엄 식품부터 새벽배송까지 — SSG닷컴 신세계 식탁 잘 쓰는 법",
+   "publishedAt": "2026-12-20T14:05:00Z",
+   "triagePriority": "P2",
+   "triageReasonCode": "SHOP_SELLER_CHECK",
+   "apply": "id로 라이브 기사를 찾아 sourcesPatch.sources[] 를 sources 필드에 병합하고 checkedAtKst 를 sourcesPatch.checkedAtKst 로 설정(본문·이미지·제목 등 다른 필드는 변경하지 않는다)",
+   "changedFields": [
+    "sources",
+    "checkedAtKst"
+   ],
+   "before": {
+    "sources": 0,
+    "checkedAtKst": null,
+    "bodyCharsNoSpace": 1479,
+    "bodyCharsWithSpace": 1884,
+    "triageLengthNoSpace": 1479,
+    "thin": false
+   },
+   "after": {
+    "sources": 3,
+    "checkedAtKst": "2026-12-31 19:48 KST",
+    "bodyCharsNoSpace": 1479,
+    "bodyCharsWithSpace": 1884
+   },
+   "sourcesPatch": {
+    "id": "dpick-adpick-20261220-05-ssg-shinsegae-premium-food-gift",
+    "sources": [
+     {
+      "organization": "SSG닷컴",
+      "title": "쓱배송 안내서 (쓱 주간·쓱 새벽·쓱 트레이더스배송)",
+      "url": "https://event.ssg.com/eventDetail.ssg?domainSiteNo=6005&nevntId=1000000018895",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 19:48 KST",
+      "usedFor": "쓱 새벽배송 당일 23시까지 주문 시 다음 날 아침 7시 전 도착, 쓱 주간/새벽배송 3,000원·4만 원 이상 무료, 트레이더스배송 4,000원·9만 원 이상 무료, 신선보장제도 안내 확인"
+     },
+     {
+      "organization": "SSG닷컴 고객센터",
+      "title": "고객센터 FAQ — 쓱 새벽배송·배송비 안내",
+      "url": "https://www.ssg.com/customer/main.ssg",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 19:48 KST",
+      "usedFor": "배송비 표 — 이마트 쓱 주간/새벽 4만 원 이상 무료, 이마트 택배배송 3만 원 이상 무료, 트레이더스배송 9만 원 이상 무료 확인"
+     },
+     {
+      "organization": "SSG닷컴 고객센터",
+      "title": "FAQ — 신선보장제도는 무엇인가요?",
+      "url": "https://www.ssg.com/customer/faqKeywordList.ssg?keyword=%EC%8B%A0%EC%84%A0%EB%B3%B4%EC%9E%A5",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 19:48 KST",
+      "usedFor": "신선보장제도 — 쓱 주간·새벽배송으로 받은 신선식품(과일·채소·정육·수산 등) 품질 불만족 시 교환·환불 안내 확인"
+     }
+    ],
+    "checkedAtKst": "2026-12-31 19:48 KST"
+   },
+   "sourceNote": "선물세트 구성·가격과 신세계상품권 사용처는 판매 시점에 따라 달라지며, 배송·신선보장 제도는 SSG닷컴 공식 안내서·FAQ로 확인했다."
+  },
+  {
+   "id": "dpick-coupang-winter-20261221-01-alorikorea-wm503-handwarmer",
+   "url": "https://dpick.net/articles/dpick-coupang-winter-20261221-01-alorikorea-wm503-handwarmer",
+   "lang": "ko",
+   "kind": "shop",
+   "category": "쇼핑·추천템",
+   "title": "한겨울 외출 필수템, 2만 원대 — 알로코리아 알밤 충전식 손난로 보조배터리 WM503",
+   "publishedAt": "2026-12-21T02:00:00Z",
+   "triagePriority": "P2",
+   "triageReasonCode": "SHOP_SELLER_CHECK",
+   "apply": "id로 라이브 기사를 찾아 sourcesPatch.sources[] 를 sources 필드에 병합하고 checkedAtKst 를 sourcesPatch.checkedAtKst 로 설정(본문·이미지·제목 등 다른 필드는 변경하지 않는다)",
+   "changedFields": [
+    "sources",
+    "checkedAtKst"
+   ],
+   "before": {
+    "sources": 0,
+    "checkedAtKst": null,
+    "bodyCharsNoSpace": 1093,
+    "bodyCharsWithSpace": 1422,
+    "triageLengthNoSpace": 1093,
+    "thin": false
+   },
+   "after": {
+    "sources": 4,
+    "checkedAtKst": "2026-12-31 19:48 KST",
+    "bodyCharsNoSpace": 1093,
+    "bodyCharsWithSpace": 1422
+   },
+   "sourcesPatch": {
+    "id": "dpick-coupang-winter-20261221-01-alorikorea-wm503-handwarmer",
+    "sources": [
+     {
+      "organization": "알로코리아 공식몰",
+      "title": "알로코리아 알밤 손난로 보조배터리 5000mAh WM503",
+      "url": "https://www.allokorea.com/119/?idx=562",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 19:48 KST",
+      "usedFor": "제조사 공식몰의 WM503 알밤 손난로 보조배터리 5,000mAh 판매 페이지 확인"
+     },
+     {
+      "organization": "국립전파연구원(RRA) 적합성평가 인증현황",
+      "title": "알로코리아 주식회사 — 손난로 보조배터리 WM503 인증현황 (R-R-OLA-WM503)",
+      "url": "https://www.rra.go.kr/ko/license/A_b_popup_keyno.do?key_no=R-R-OLA-WM503",
+      "publishedDate": "2024-09-25",
+      "checkedAtKst": "2026-12-31 19:48 KST",
+      "usedFor": "상호 알로코리아 주식회사, 기기명칭 손난로 보조배터리, 모델명 WM503, 인증번호 R-R-OLA-WM503, 인증연월일 2024-09-25 확인"
+     },
+     {
+      "organization": "공정거래위원회·한국소비자원",
+      "title": "겨울철 난방용품 화재 안전사고 주의보 발령",
+      "url": "https://www.ftc.go.kr/www/selectBbsNttView.do?bordCd=3&key=12&nttSn=46724",
+      "publishedDate": "2025-12-04",
+      "checkedAtKst": "2026-12-31 19:48 KST",
+      "usedFor": "전기장판·전기요·전기히터·충전식 손난로 등 겨울철 난방용품 화재·과열 주의보, KC 인증제품 구입 및 장시간 고온 노출 주의 권고"
+     },
+     {
+      "organization": "대한민국 정책브리핑(질병관리청 자료)",
+      "title": "핫팩 붙였는데 화상?… ‘저온화상’ 예방법",
+      "url": "https://www.korea.kr/news/healthView.do?newsId=148881289",
+      "publishedDate": "2020-12-17",
+      "checkedAtKst": "2026-12-31 19:48 KST",
+      "usedFor": "손난로·핫팩 장시간 피부 접촉 시 저온화상 위험, 피부에 바로 닿지 않도록 옷 위에 사용 권고 확인"
+     }
+    ],
+    "checkedAtKst": "2026-12-31 19:48 KST"
+   },
+   "sourceNote": ""
+  },
+  {
+   "id": "dpick-adpick-batch2-20261221-01-himart-winter-heating-appliances",
+   "url": "https://dpick.net/articles/dpick-adpick-batch2-20261221-01-himart-winter-heating-appliances",
+   "lang": "ko",
+   "kind": "shop",
+   "category": "쇼핑·추천템",
+   "title": "겨울 난방비 아끼는 가전 3종 — 하이마트에서 난방가전·가습기·건조기 고르는 기준",
+   "publishedAt": "2026-12-21T02:15:00Z",
+   "triagePriority": "P2",
+   "triageReasonCode": "SHOP_SELLER_CHECK",
+   "apply": "id로 라이브 기사를 찾아 sourcesPatch.sources[] 를 sources 필드에 병합하고 checkedAtKst 를 sourcesPatch.checkedAtKst 로 설정(본문·이미지·제목 등 다른 필드는 변경하지 않는다)",
+   "changedFields": [
+    "sources",
+    "checkedAtKst"
+   ],
+   "before": {
+    "sources": 0,
+    "checkedAtKst": null,
+    "bodyCharsNoSpace": 1975,
+    "bodyCharsWithSpace": 2510,
+    "triageLengthNoSpace": 1975,
+    "thin": false
+   },
+   "after": {
+    "sources": 3,
+    "checkedAtKst": "2026-12-31 19:48 KST",
+    "bodyCharsNoSpace": 1975,
+    "bodyCharsWithSpace": 2510
+   },
+   "sourcesPatch": {
+    "id": "dpick-adpick-batch2-20261221-01-himart-winter-heating-appliances",
+    "sources": [
+     {
+      "organization": "하이워런티(롯데하이마트)",
+      "title": "하이워런티 — 상품 및 절차 안내",
+      "url": "https://www.hiwarranty.co.kr/product",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 19:48 KST",
+      "usedFor": "롯데하이마트 하이워런티(보증기간 연장형) 안내 — 보증 대상 품목에 가습기·건조기·전기레인지·에어프라이어 등 포함, 제조사 무상보증 유형 고장 대상 확인"
+     },
+     {
+      "organization": "하이워런티(롯데하이마트)",
+      "title": "하이워런티 자주 묻는 질문",
+      "url": "https://hiwarranty.co.kr/help/faq",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 19:48 KST",
+      "usedFor": "하이마트 하이워런티 가입·서비스 기간·수리비 지원 절차 FAQ 확인"
+     },
+     {
+      "organization": "공정거래위원회·한국소비자원",
+      "title": "겨울철 난방용품 화재 안전사고 주의보 발령",
+      "url": "https://www.ftc.go.kr/www/selectBbsNttView.do?bordCd=3&key=12&nttSn=46724",
+      "publishedDate": "2025-12-04",
+      "checkedAtKst": "2026-12-31 19:48 KST",
+      "usedFor": "전기장판·전기요·전기히터·충전식 손난로 등 겨울철 난방용품 화재·과열 주의보, KC 인증제품 구입 및 장시간 고온 노출 주의 권고"
+     }
+    ],
+    "checkedAtKst": "2026-12-31 19:48 KST"
+   },
+   "sourceNote": "하이마트 12월 '연말 총결산 세일'의 개별 행사가(신일 전기난로 92,900원 등)는 하이마트 공식 행사 페이지가 동적으로 열려 대조하지 못했다. 하이워런티(보증기간 연장)와 난방용품 안전 기준만 공식·공공 출처로 확인했다."
+  },
+  {
+   "id": "dpick-adpick-batch2-20261221-02-emart-homeparty-mealkit-grocery",
+   "url": "https://dpick.net/articles/dpick-adpick-batch2-20261221-02-emart-homeparty-mealkit-grocery",
+   "lang": "ko",
+   "kind": "shop",
+   "category": "쇼핑·추천템",
+   "title": "연말 홈파티 한 상, 이마트몰 밀키트와 장보기로 준비하는 순서",
+   "publishedAt": "2026-12-21T02:20:00Z",
+   "triagePriority": "P2",
+   "triageReasonCode": "SHOP_SELLER_CHECK",
+   "apply": "id로 라이브 기사를 찾아 sourcesPatch.sources[] 를 sources 필드에 병합하고 checkedAtKst 를 sourcesPatch.checkedAtKst 로 설정(본문·이미지·제목 등 다른 필드는 변경하지 않는다)",
+   "changedFields": [
+    "sources",
+    "checkedAtKst"
+   ],
+   "before": {
+    "sources": 0,
+    "checkedAtKst": null,
+    "bodyCharsNoSpace": 1683,
+    "bodyCharsWithSpace": 2175,
+    "triageLengthNoSpace": 1683,
+    "thin": false
+   },
+   "after": {
+    "sources": 3,
+    "checkedAtKst": "2026-12-31 19:48 KST",
+    "bodyCharsNoSpace": 1683,
+    "bodyCharsWithSpace": 2175
+   },
+   "sourcesPatch": {
+    "id": "dpick-adpick-batch2-20261221-02-emart-homeparty-mealkit-grocery",
+    "sources": [
+     {
+      "organization": "SSG닷컴",
+      "title": "쓱배송 안내서 (쓱 주간·쓱 새벽·쓱 트레이더스배송)",
+      "url": "https://event.ssg.com/eventDetail.ssg?domainSiteNo=6005&nevntId=1000000018895",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 19:48 KST",
+      "usedFor": "쓱 새벽배송 당일 23시까지 주문 시 다음 날 아침 7시 전 도착, 쓱 주간/새벽배송 3,000원·4만 원 이상 무료, 트레이더스배송 4,000원·9만 원 이상 무료, 신선보장제도 안내 확인"
+     },
+     {
+      "organization": "SSG닷컴 고객센터",
+      "title": "고객센터 FAQ — 쓱 새벽배송·배송비 안내",
+      "url": "https://www.ssg.com/customer/main.ssg",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 19:48 KST",
+      "usedFor": "배송비 표 — 이마트 쓱 주간/새벽 4만 원 이상 무료, 이마트 택배배송 3만 원 이상 무료, 트레이더스배송 9만 원 이상 무료 확인"
+     },
+     {
+      "organization": "SSG닷컴 고객센터",
+      "title": "FAQ — 신선보장제도는 무엇인가요?",
+      "url": "https://www.ssg.com/customer/faqKeywordList.ssg?keyword=%EC%8B%A0%EC%84%A0%EB%B3%B4%EC%9E%A5",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 19:48 KST",
+      "usedFor": "신선보장제도 — 쓱 주간·새벽배송으로 받은 신선식품(과일·채소·정육·수산 등) 품질 불만족 시 교환·환불 안내 확인"
+     }
+    ],
+    "checkedAtKst": "2026-12-31 19:48 KST"
+   },
+   "sourceNote": "밀키트 가격·구성과 신세계포인트 적립률은 판매 페이지 표시 값이며, 쓱배송·택배배송·신선보장 제도는 SSG닷컴 공식 안내서·FAQ로 확인했다."
+  },
+  {
+   "id": "dpick-adpick-batch2-20261221-03-gmarket-desk-setup-digital-life-gadgets",
+   "url": "https://dpick.net/articles/dpick-adpick-batch2-20261221-03-gmarket-desk-setup-digital-life-gadgets",
+   "lang": "ko",
+   "kind": "shop",
+   "category": "쇼핑·추천템",
+   "title": "새해 책상부터 바꾼다 — G마켓에서 데스크셋업·디지털·생활꿀템 고르는 법",
+   "publishedAt": "2026-12-21T02:25:00Z",
+   "triagePriority": "P2",
+   "triageReasonCode": "SHOP_SELLER_CHECK",
+   "apply": "id로 라이브 기사를 찾아 sourcesPatch.sources[] 를 sources 필드에 병합하고 checkedAtKst 를 sourcesPatch.checkedAtKst 로 설정(본문·이미지·제목 등 다른 필드는 변경하지 않는다)",
+   "changedFields": [
+    "sources",
+    "checkedAtKst"
+   ],
+   "before": {
+    "sources": 0,
+    "checkedAtKst": null,
+    "bodyCharsNoSpace": 1757,
+    "bodyCharsWithSpace": 2254,
+    "triageLengthNoSpace": 1757,
+    "thin": false
+   },
+   "after": {
+    "sources": 4,
+    "checkedAtKst": "2026-12-31 19:48 KST",
+    "bodyCharsNoSpace": 1757,
+    "bodyCharsWithSpace": 2254
+   },
+   "sourcesPatch": {
+    "id": "dpick-adpick-batch2-20261221-03-gmarket-desk-setup-digital-life-gadgets",
+    "sources": [
+     {
+      "organization": "G마켓·옥션 스타배송",
+      "title": "G마켓·옥션 스타배송 — 오늘 주문, 내일 도착보장",
+      "url": "https://stardelivery.gmarket.com/home",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 19:48 KST",
+      "usedFor": "스타배송 오늘 주문·내일 도착보장 서비스 안내 확인"
+     },
+     {
+      "organization": "G마켓·옥션 스타배송",
+      "title": "[활용tip] 15,000원 이상 무료배송 혜택, 내 상품으로 매출 기회 만들기",
+      "url": "https://stardelivery.gmarket.com/newsupdate/?bmode=view&idx=169664313",
+      "publishedDate": "2026-01-26",
+      "checkedAtKst": "2026-12-31 19:48 KST",
+      "usedFor": "스타배송 15,000원 이상 구매 시 무료배송 기준 확인"
+     },
+     {
+      "organization": "G마켓·옥션 스타배송",
+      "title": "[꼭 멤버십 회원 대상] 스타배송 상품 무료반품 혜택 시행 안내 (8/3부터 적용)",
+      "url": "https://stardelivery.gmarket.com/newsupdate/?bmode=view&idx=172152779",
+      "publishedDate": "2026-07-02",
+      "checkedAtKst": "2026-12-31 19:48 KST",
+      "usedFor": "꼭 멤버십 회원 스타배송 상품 무료반품 — 구매자 ID당 월 3회(반품 신청 건, 교환 제외), 가구/DIY·신선식품 카테고리 제외, 2026년 8월 3일 시행"
+     },
+     {
+      "organization": "G마켓 모바일 고객센터",
+      "title": "자주묻는질문 — 스마일배송 상품을 구매하고 싶어요",
+      "url": "https://mobile.gmarket.co.kr/customercenter/FaqDetail?seq=11479",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 19:48 KST",
+      "usedFor": "스마일배송 평일 오후 8시 전 결제 완료 시 당일 발송, 스마일배송 장바구니 합배송 안내 확인"
+     }
+    ],
+    "checkedAtKst": "2026-12-31 19:48 KST"
+   },
+   "sourceNote": "모니터암·허브 규격 등 상품별 사양은 판매 페이지 표시 값이며, 스타배송·스마일배송·꼭 멤버십 무료반품 제도는 G마켓 공식 페이지로 확인했다."
+  },
+  {
+   "id": "dpick-adpick-batch2-20261221-04-lotteon-winter-skincare-gift-sets",
+   "url": "https://dpick.net/articles/dpick-adpick-batch2-20261221-04-lotteon-winter-skincare-gift-sets",
+   "lang": "ko",
+   "kind": "shop",
+   "category": "쇼핑·추천템",
+   "title": "건조한 겨울 피부, 롯데온 보습·스킨케어와 연말 선물세트로 챙기는 법",
+   "publishedAt": "2026-12-21T02:30:00Z",
+   "triagePriority": "P2",
+   "triageReasonCode": "SHOP_SELLER_CHECK",
+   "apply": "id로 라이브 기사를 찾아 sourcesPatch.sources[] 를 sources 필드에 병합하고 checkedAtKst 를 sourcesPatch.checkedAtKst 로 설정(본문·이미지·제목 등 다른 필드는 변경하지 않는다)",
+   "changedFields": [
+    "sources",
+    "checkedAtKst"
+   ],
+   "before": {
+    "sources": 0,
+    "checkedAtKst": null,
+    "bodyCharsNoSpace": 2022,
+    "bodyCharsWithSpace": 2596,
+    "triageLengthNoSpace": 2022,
+    "thin": false
+   },
+   "after": {
+    "sources": 2,
+    "checkedAtKst": "2026-12-31 19:48 KST",
+    "bodyCharsNoSpace": 2022,
+    "bodyCharsWithSpace": 2596
+   },
+   "sourcesPatch": {
+    "id": "dpick-adpick-batch2-20261221-04-lotteon-winter-skincare-gift-sets",
+    "sources": [
+     {
+      "organization": "롯데e커머스 공식 블로그",
+      "title": "오늘 주문하면, 내일 도착!! ‘내일온(ON)다’ 론칭!",
+      "url": "https://story.lotteon.com/%EC%98%A4%EB%8A%98-%EC%A3%BC%EB%AC%B8%ED%95%98%EB%A9%B4-%EB%82%B4%EC%9D%BC-%EB%8F%84%EC%B0%A9-%EB%82%B4%EC%9D%BC%EC%98%A8on%EB%8B%A4-%EB%A1%A0%EC%B9%AD/",
+      "publishedDate": "2024-04-25",
+      "checkedAtKst": "2026-12-31 19:48 KST",
+      "usedFor": "롯데온 익일배송 '내일온(ON)다' 전용관 운영 — 상온 상품을 주문 마감 내 결제하면 다음 날 배송 안내 확인"
+     },
+     {
+      "organization": "영국 국민보건서비스(NHS)",
+      "title": "Emollients — NHS",
+      "url": "https://www.nhs.uk/tests-and-treatments/emollients/",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 19:48 KST",
+      "usedFor": "보습제(emollient)가 피부 표면에 보호막을 만들어 수분을 붙잡아 건조한 피부를 완화하며, 씻은 직후 발라주도록 권고 확인"
+     }
+    ],
+    "checkedAtKst": "2026-12-31 19:48 KST"
+   },
+   "sourceNote": "롯데온 2026 뷰티어워즈 수상 목록·브랜드데이(L.POINT 15,000P 등)·내일ON다 3만 원 무료배송 조건은 롯데온 공개 공지가 403/미확인이라 공식 출처로 대조하지 못했다. 내일ON다 서비스 존재는 롯데e커머스 공식 블로그, 건조한 피부 보습 원리는 NHS로 확인했다."
+  },
+  {
+   "id": "dpick-adpick-batch2-20261221-05-yes24-2027-diary-selfhelp-finance-books",
+   "url": "https://dpick.net/articles/dpick-adpick-batch2-20261221-05-yes24-2027-diary-selfhelp-finance-books",
+   "lang": "ko",
+   "kind": "shop",
+   "category": "쇼핑·추천템",
+   "title": "2027년을 설계하는 책 — 예스24에서 새해 다이어리·자기계발·재테크 도서 고르기",
+   "publishedAt": "2026-12-21T02:35:00Z",
+   "triagePriority": "P2",
+   "triageReasonCode": "SHOP_SELLER_CHECK",
+   "apply": "id로 라이브 기사를 찾아 sourcesPatch.sources[] 를 sources 필드에 병합하고 checkedAtKst 를 sourcesPatch.checkedAtKst 로 설정(본문·이미지·제목 등 다른 필드는 변경하지 않는다)",
+   "changedFields": [
+    "sources",
+    "checkedAtKst"
+   ],
+   "before": {
+    "sources": 0,
+    "checkedAtKst": null,
+    "bodyCharsNoSpace": 1944,
+    "bodyCharsWithSpace": 2452,
+    "triageLengthNoSpace": 1944,
+    "thin": false
+   },
+   "after": {
+    "sources": 3,
+    "checkedAtKst": "2026-12-31 19:48 KST",
+    "bodyCharsNoSpace": 1944,
+    "bodyCharsWithSpace": 2452
+   },
+   "sourcesPatch": {
+    "id": "dpick-adpick-batch2-20261221-05-yes24-2027-diary-selfhelp-finance-books",
+    "sources": [
+     {
+      "organization": "예스24",
+      "title": "YES마니아 — 서비스/혜택 (등급 기준·혜택)",
+      "url": "https://www.yes24.com/notice/firstclass/infoyesmania.aspx",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 19:48 KST",
+      "usedFor": "YES마니아 최근 3개월 순수 주문금액 기준(로얄 10만 원·골드 20만 원·플래티넘 30만 원 이상), 등급별 추가 적립·무료배송쿠폰·크레마클럽 무료 이용권 혜택 확인"
+     },
+     {
+      "organization": "예스24",
+      "title": "영원한 YES포인트 — 서비스/혜택",
+      "url": "https://www.yes24.com/notice/FirstClass/infoYESPoint.aspx",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 19:48 KST",
+      "usedFor": "YES포인트 유효기간 없음, 5천 원 이상 모이면 YES머니로 전환, 도서·음반·문구 5만 원 이상 주문 시 추가 적립(국내도서·eBook 제외) 확인"
+     },
+     {
+      "organization": "예스24",
+      "title": "예스24 배송비 안내 (팝업)",
+      "url": "https://m.yes24.com/Goods/Popup?viewName=DeliveryFee_Popup",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 19:48 KST",
+      "usedFor": "도서·외서·직배송 중고 15,000원 이상 무료(미만 2,500원), CD/LP·DVD·문구/GIFT 20,000원 이상 무료(도서와 함께 15,000원 이상 무료) 확인"
+     }
+    ],
+    "checkedAtKst": "2026-12-31 19:48 KST"
+   },
+   "sourceNote": "도서 가격·순위·다이어리 품절 상태는 2026-12-21 예스24 화면 표시 값이며, 배송비·YES포인트·YES마니아·크레마클럽 제도는 예스24 공식 안내 페이지로 확인했다."
+  },
+  {
+   "id": "dpick-coupang-winter-20261221-03-ufa-ekw915ws-waffle-maker",
+   "url": "https://dpick.net/articles/dpick-coupang-winter-20261221-03-ufa-ekw915ws-waffle-maker",
+   "lang": "ko",
+   "kind": "shop",
+   "category": "쇼핑·추천템",
+   "title": "크리스마스 홈파티는 2만 원대 와플메이커부터 — 유파 EKW-915WS",
+   "publishedAt": "2026-12-21T02:40:00Z",
+   "triagePriority": "P2",
+   "triageReasonCode": "SHOP_SELLER_CHECK",
+   "apply": "id로 라이브 기사를 찾아 sourcesPatch.sources[] 를 sources 필드에 병합하고 checkedAtKst 를 sourcesPatch.checkedAtKst 로 설정(본문·이미지·제목 등 다른 필드는 변경하지 않는다)",
+   "changedFields": [
+    "sources",
+    "checkedAtKst"
+   ],
+   "before": {
+    "sources": 0,
+    "checkedAtKst": null,
+    "bodyCharsNoSpace": 1129,
+    "bodyCharsWithSpace": 1460,
+    "triageLengthNoSpace": 1129,
+    "thin": false
+   },
+   "after": {
+    "sources": 1,
+    "checkedAtKst": "2026-12-31 19:48 KST",
+    "bodyCharsNoSpace": 1129,
+    "bodyCharsWithSpace": 1460
+   },
+   "sourcesPatch": {
+    "id": "dpick-coupang-winter-20261221-03-ufa-ekw915ws-waffle-maker",
+    "sources": [
+     {
+      "organization": "국립전파연구원(RRA) 적합성평가 인증현황",
+      "title": "유파코리아(주) — 와플기기 TSK-2126BW 인증현황 (파생모델 EKW-915WS)",
+      "url": "https://www.rra.go.kr/ko/license/A_b_popup_keyno.do?key_no=R-R-AKE-TSK-2126BW",
+      "publishedDate": "2020-06-12",
+      "checkedAtKst": "2026-12-31 19:48 KST",
+      "usedFor": "상호 유파코리아(주), 기기명칭 와플기기, 모델명 TSK-2126BW, 파생모델 EKW-518NK·EKW-915WS·ENW-A900, 인증번호 R-R-AKE-TSK-2126BW, 인증연월일 2020-06-12 확인"
+     }
+    ],
+    "checkedAtKst": "2026-12-31 19:48 KST"
+   },
+   "sourceNote": "유파코리아 와플기기 인증현황(RRA)으로 모델 EKW-915WS가 TSK-2126BW의 파생모델임을 확인했다. 소비전력 900W·가격·상품평 수는 판매처 표시 값이며 제조사·공공 1차 출처로는 대조하지 못했다."
+  },
+  {
+   "id": "dpick-coupang-winter-20261221-05-relaxspa-j230-neck-massager",
+   "url": "https://dpick.net/articles/dpick-coupang-winter-20261221-05-relaxspa-j230-neck-massager",
+   "lang": "ko",
+   "kind": "shop",
+   "category": "쇼핑·추천템",
+   "title": "어깨 뭉친 겨울 밤엔 무선 온열 안마 — 릴렉스파 3D텐션 목어깨 마사지기 J230, 3만 8천 원대",
+   "publishedAt": "2026-12-21T03:20:00Z",
+   "triagePriority": "P2",
+   "triageReasonCode": "SHOP_SELLER_CHECK",
+   "apply": "id로 라이브 기사를 찾아 sourcesPatch.sources[] 를 sources 필드에 병합하고 checkedAtKst 를 sourcesPatch.checkedAtKst 로 설정(본문·이미지·제목 등 다른 필드는 변경하지 않는다)",
+   "changedFields": [
+    "sources",
+    "checkedAtKst"
+   ],
+   "before": {
+    "sources": 0,
+    "checkedAtKst": null,
+    "bodyCharsNoSpace": 1088,
+    "bodyCharsWithSpace": 1412,
+    "triageLengthNoSpace": 1088,
+    "thin": false
+   },
+   "after": {
+    "sources": 2,
+    "checkedAtKst": "2026-12-31 19:48 KST",
+    "bodyCharsNoSpace": 1088,
+    "bodyCharsWithSpace": 1412
+   },
+   "sourcesPatch": {
+    "id": "dpick-coupang-winter-20261221-05-relaxspa-j230-neck-massager",
+    "sources": [
+     {
+      "organization": "국립전파연구원(RRA) 적합성평가 인증현황",
+      "title": "예스카모 주식회사(YESKAMO) — 릴렉스파 마사지 기기 KR-AM-J230 인증현황",
+      "url": "https://www.rra.go.kr/ko/license/A_b_popup_keyno.do?key_no=R-R-YSk-KR-AM-J230",
+      "publishedDate": "2023-11-14",
+      "checkedAtKst": "2026-12-31 19:48 KST",
+      "usedFor": "상호 예스카모 주식회사(YESKAMO), 기기명칭 릴렉스파 마사지 기기, 모델명 KR-AM-J230, 인증번호 R-R-YSk-KR-AM-J230, 인증연월일 2023-11-14 확인"
+     },
+     {
+      "organization": "G마켓 공식 판매자 애스파주식회사",
+      "title": "애스파주식회사 — 릴렉스파 브랜드 공식 판매자",
+      "url": "https://minishop.gmarket.co.kr/aispaofficial",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 19:48 KST",
+      "usedFor": "릴렉스파 브랜드 공식 판매자 스토어에서 목어깨 마사지기 3D텐션 목어깨 안마기 판매 확인"
+     }
+    ],
+    "checkedAtKst": "2026-12-31 19:48 KST"
+   },
+   "sourceNote": "KC 적합성평가(R-R-YSk-KR-AM-J230)와 브랜드 공식 판매자 스토어로 모델·브랜드를 확인했고, 충전 규격·사용 후기·가격은 판매처 표시 값이다."
+  },
+  {
+   "id": "dpick-coupang-winter-20261221-08-analog-tv-christmas-ornament-lamp",
+   "url": "https://dpick.net/articles/dpick-coupang-winter-20261221-08-analog-tv-christmas-ornament-lamp",
+   "lang": "ko",
+   "kind": "shop",
+   "category": "쇼핑·추천템",
+   "title": "크리스마스 분위기 한 번에 — 아날로그 TV 오르골 무드등 1978-2B, 2만 9천 원대",
+   "publishedAt": "2026-12-21T04:20:00Z",
+   "triagePriority": "P2",
+   "triageReasonCode": "SHOP_SELLER_CHECK",
+   "apply": "id로 라이브 기사를 찾아 sourcesPatch.sources[] 를 sources 필드에 병합하고 checkedAtKst 를 sourcesPatch.checkedAtKst 로 설정(본문·이미지·제목 등 다른 필드는 변경하지 않는다)",
+   "changedFields": [
+    "sources",
+    "checkedAtKst"
+   ],
+   "before": {
+    "sources": 0,
+    "checkedAtKst": null,
+    "bodyCharsNoSpace": 1126,
+    "bodyCharsWithSpace": 1468,
+    "triageLengthNoSpace": 1126,
+    "thin": false
+   },
+   "after": {
+    "sources": 1,
+    "checkedAtKst": "2026-12-31 19:48 KST",
+    "bodyCharsNoSpace": 1126,
+    "bodyCharsWithSpace": 1468
+   },
+   "sourcesPatch": {
+    "id": "dpick-coupang-winter-20261221-08-analog-tv-christmas-ornament-lamp",
+    "sources": [
+     {
+      "organization": "국립전파연구원(RRA) 적합성평가 인증현황",
+      "title": "크로바 — 스노우 글로브 1978-2B 인증현황 (R-R-QKV-1978-2B)",
+      "url": "https://www.rra.go.kr/ko/license/A_b_popup_keyno.do?key_no=R-R-QKV-1978-2B",
+      "publishedDate": "2021-05-13",
+      "checkedAtKst": "2026-12-31 19:48 KST",
+      "usedFor": "상호 크로바, 기기명칭 스노우 글로브, 모델명 1978-2B, 인증번호 R-R-QKV-1978-2B, 제조자 Yiwu Weijiule Crafts Co.,Ltd, 인증연월일 2021-05-13 확인"
+     }
+    ],
+    "checkedAtKst": "2026-12-31 19:48 KST"
+   },
+   "sourceNote": "국립전파연구원 인증현황으로 모델 1978-2B(상호 크로바, 기기명칭 스노우 글로브)의 적합성평가 등록을 확인했다. 8곡·AA 건전지 3개·가격·후기 수는 판매처 표시 값이며, 이를 대조할 제조사 공식 페이지는 확인되지 않았다."
+  }
+ ],
+ "urlVerification": [
+  {
+   "url": "http://hanilmedical.co.kr/",
+   "http": "200",
+   "effectiveUrl": "http://hanilmedical.co.kr/",
+   "bytes": 485527,
+   "sha256": "47175679a168fad8558e892fe0b90173209100008d18f6568cf549a73848a209",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "한일의료기(주)",
+   "jsTitle": "",
+   "keywordChecked": [
+    "한일의료기",
+    "의료기"
+   ],
+   "keywordFound": {
+    "한일의료기": true,
+    "의료기": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-coupang-20261220-01-hanil-hl-d205-electric-blanket"
+   ],
+   "checkedAtKst": "2026-12-31 19:48 KST",
+   "error": ""
+  },
+  {
+   "url": "http://www.hanilmall.net/",
+   "http": "200",
+   "effectiveUrl": "http://www.hanilmall.net/",
+   "bytes": 94592,
+   "sha256": "88152466c74c287cc08f215f389294398f4e5abee01236695a2e226abafd1cbe",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "한일의료기(주) 공식몰 | 카본매트·탄소매트·전기요 전문 제조기업",
+   "jsTitle": "",
+   "keywordChecked": [
+    "한일의료기",
+    "전기요"
+   ],
+   "keywordFound": {
+    "한일의료기": true,
+    "전기요": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-coupang-20261220-01-hanil-hl-d205-electric-blanket"
+   ],
+   "checkedAtKst": "2026-12-31 19:48 KST",
+   "error": ""
+  },
+  {
+   "url": "https://www.rra.go.kr/ko/license/A_b_popup_keyno.do?key_no=R-R-46A-HL-D205_25",
+   "http": "200",
+   "effectiveUrl": "https://www.rra.go.kr/ko/license/A_b_popup_keyno.do?key_no=R-R-46A-HL-D205_25",
+   "bytes": 6373,
+   "sha256": "d5e66c61dca5b24a699da0c9b66de549389d40bef3752dd6c8b2b593a70908ec",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "(주) 한일의료기 | 전기요 인증현황",
+   "jsTitle": "",
+   "keywordChecked": [
+    "한일의료기",
+    "HL-D205(25)",
+    "전기요",
+    "2024-10-31"
+   ],
+   "keywordFound": {
+    "한일의료기": true,
+    "HL-D205(25)": true,
+    "전기요": true,
+    "2024-10-31": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-coupang-20261220-01-hanil-hl-d205-electric-blanket"
+   ],
+   "checkedAtKst": "2026-12-31 19:48 KST",
+   "error": ""
+  },
+  {
+   "url": "https://www.kca.go.kr/home/sub.do?menukey=4006&mode=view&no=1003052349",
+   "http": "200",
+   "effectiveUrl": "https://www.kca.go.kr/home/sub.do?menukey=4006&mode=view&no=1003052349",
+   "bytes": 97465,
+   "sha256": "0faf92c06b069e31986e705d3f7b2fab5515978e2a433fa483320e54017424ac",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "한국소비자원 > 소비자뉴스 > 소비자안전주의보 > 상세보기",
+   "jsTitle": "",
+   "keywordChecked": [
+    "저온화상",
+    "전기장판",
+    "화상"
+   ],
+   "keywordFound": {
+    "저온화상": true,
+    "전기장판": true,
+    "화상": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-coupang-20261220-01-hanil-hl-d205-electric-blanket"
+   ],
+   "checkedAtKst": "2026-12-31 19:48 KST",
+   "error": ""
+  },
+  {
+   "url": "https://www.ftc.go.kr/www/selectBbsNttView.do?bordCd=3&key=12&nttSn=46724",
+   "http": "200",
+   "effectiveUrl": "https://www.ftc.go.kr/www/selectBbsNttView.do?bordCd=3&key=12&nttSn=46724",
+   "bytes": 308398,
+   "sha256": "28ad1690ada95bae56f4d51053cbce895ed8197c7c7eb1f6e1c49cfce6e8d156",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "보도자료 - 공정거래위원회",
+   "jsTitle": "",
+   "keywordChecked": [
+    "난방용품",
+    "충전식 손난로",
+    "전기장판",
+    "kc 인증"
+   ],
+   "keywordFound": {
+    "난방용품": true,
+    "충전식 손난로": true,
+    "전기장판": true,
+    "kc 인증": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-coupang-20261220-01-hanil-hl-d205-electric-blanket",
+    "dpick-coupang-winter-20261221-01-alorikorea-wm503-handwarmer",
+    "dpick-adpick-batch2-20261221-01-himart-winter-heating-appliances"
+   ],
+   "checkedAtKst": "2026-12-31 19:48 KST",
+   "error": ""
+  },
+  {
+   "url": "https://www.magcubic.com/products/miniprojector-hy300pro",
+   "http": "200",
+   "effectiveUrl": "https://www.magcubic.com/products/miniprojector-hy300pro",
+   "bytes": 1289675,
+   "sha256": "7681358b40fde6a8c1823800b26c00b2a05ea3e6948db37375ad4f39e834d923",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "Magcubic HY300Pro Smart Portable Projector — Native 720P HD, 150 ANSI",
+   "jsTitle": "",
+   "keywordChecked": [
+    "HY300Pro",
+    "720P",
+    "Android 14",
+    "180"
+   ],
+   "keywordFound": {
+    "HY300Pro": true,
+    "720P": true,
+    "Android 14": true,
+    "180": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-ali-batch2-20261220-01-magcubic-hy300-pro-projector"
+   ],
+   "checkedAtKst": "2026-12-31 19:48 KST",
+   "error": ""
+  },
+  {
+   "url": "https://www.magcubic.com/blogs/about-projector/magcubic-hy300-pro-projector-comprehensive-guide",
+   "http": "200",
+   "effectiveUrl": "https://www.magcubic.com/blogs/about-projector/magcubic-hy300-pro-projector-comprehensive-guide",
+   "bytes": 1105373,
+   "sha256": "56850b2e3498e3091ec27fdf796fb5da5e78a43addb487957ff6823ba7b51c9e",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "Magcubic HY300 Pro Projector: Everything You Need to Know",
+   "jsTitle": "",
+   "keywordChecked": [
+    "HY300 Pro",
+    "WiFi 6",
+    "Bluetooth 5.4",
+    "Android 14",
+    "720P"
+   ],
+   "keywordFound": {
+    "HY300 Pro": true,
+    "WiFi 6": true,
+    "Bluetooth 5.4": true,
+    "Android 14": true,
+    "720P": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-ali-batch2-20261220-01-magcubic-hy300-pro-projector"
+   ],
+   "checkedAtKst": "2026-12-31 19:48 KST",
+   "error": ""
+  },
+  {
+   "url": "https://stardelivery.gmarket.com/newsupdate/?bmode=view&idx=169664313",
+   "http": "200",
+   "effectiveUrl": "https://stardelivery.gmarket.com/newsupdate/?bmode=view&idx=169664313",
+   "bytes": 438211,
+   "sha256": "6460c7cd5da80287a2d47d22d52ffc16d50cf1085a0ecc9e781a7431a1ee66e8",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "[활용tip] 15,000원 이상 무료배송 혜택, 내 상품으로 매출 기회 만들기 : G마켓.옥션 스타배송 - 서비스 소식",
+   "jsTitle": "",
+   "keywordChecked": [
+    "스타배송",
+    "15,000원 이상",
+    "무료배송"
+   ],
+   "keywordFound": {
+    "스타배송": true,
+    "15,000원 이상": true,
+    "무료배송": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-adpick-20261220-03-gmarket-bulk-essentials",
+    "dpick-adpick-batch2-20261221-03-gmarket-desk-setup-digital-life-gadgets"
+   ],
+   "checkedAtKst": "2026-12-31 19:48 KST",
+   "error": ""
+  },
+  {
+   "url": "https://stardelivery.gmarket.com/home",
+   "http": "200",
+   "effectiveUrl": "https://stardelivery.gmarket.com/home",
+   "bytes": 1436822,
+   "sha256": "93510c52ad137e59cb807cfa521fb869253ea3e1319123ebf287aee4e9fbfc04",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "G마켓·옥션 스타배송",
+   "jsTitle": "",
+   "keywordChecked": [
+    "스타배송",
+    "내일"
+   ],
+   "keywordFound": {
+    "스타배송": true,
+    "내일": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-adpick-20261220-03-gmarket-bulk-essentials",
+    "dpick-adpick-batch2-20261221-03-gmarket-desk-setup-digital-life-gadgets"
+   ],
+   "checkedAtKst": "2026-12-31 19:48 KST",
+   "error": ""
+  },
+  {
+   "url": "https://mobile.gmarket.co.kr/customercenter/FaqDetail?seq=11479",
+   "http": "200",
+   "effectiveUrl": "https://mobile.gmarket.co.kr/customercenter/FaqDetail?seq=11479",
+   "bytes": 11132,
+   "sha256": "4897b8772eac14286f09aa5d3b95917395ba109e0cf463236248294001b11ab4",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "자주묻는질문 BEST",
+   "jsTitle": "",
+   "keywordChecked": [
+    "스마일배송",
+    "오후 8시",
+    "합배송"
+   ],
+   "keywordFound": {
+    "스마일배송": true,
+    "오후 8시": true,
+    "합배송": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-adpick-20261220-03-gmarket-bulk-essentials",
+    "dpick-adpick-batch2-20261221-03-gmarket-desk-setup-digital-life-gadgets"
+   ],
+   "checkedAtKst": "2026-12-31 19:48 KST",
+   "error": ""
+  },
+  {
+   "url": "https://www.utrai.nl/product/utrai-js-9-jumpstarter/",
+   "http": "200",
+   "effectiveUrl": "https://www.utrai.nl/product/utrai-js-9-jumpstarter/",
+   "bytes": 322767,
+   "sha256": "477e4db0909bc730ac25e6503a001a12464029c38befd63e7c1ee73aec660d3c",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "UTRAI JS-9 starthulp met bandenpomp 150 PSI, 1500A",
+   "jsTitle": "",
+   "keywordChecked": [
+    "1500 A",
+    "150 PSI",
+    "12V",
+    "105 x 48 x 202 mm"
+   ],
+   "keywordFound": {
+    "1500 A": true,
+    "150 PSI": true,
+    "12V": true,
+    "105 x 48 x 202 mm": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-ali-batch2-20261220-02-utrai-1500a-jump-starter-air-pump"
+   ],
+   "checkedAtKst": "2026-12-31 19:48 KST",
+   "error": ""
+  },
+  {
+   "url": "https://www.utrai.com.tr/jstar9/",
+   "http": "200",
+   "effectiveUrl": "https://www.utrai.com.tr/jstar9/",
+   "bytes": 106716,
+   "sha256": "c1804d50c9863d96760e44d524561dac8363d8117cbf496e4b94093435fd0a3d",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "Jstar9 – UTRAI",
+   "jsTitle": "",
+   "keywordChecked": [
+    "1500A",
+    "150 PSI",
+    "UTRAI"
+   ],
+   "keywordFound": {
+    "1500A": true,
+    "150 PSI": true,
+    "UTRAI": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-ali-batch2-20261220-02-utrai-1500a-jump-starter-air-pump"
+   ],
+   "checkedAtKst": "2026-12-31 19:48 KST",
+   "error": ""
+  },
+  {
+   "url": "https://www.customs.go.kr/kcs/cm/cntnts/cntntsView.do?cntntsId=819&mi=2821",
+   "http": "200",
+   "effectiveUrl": "https://www.customs.go.kr/kcs/cm/cntnts/cntntsView.do?cntntsId=819&mi=2821",
+   "bytes": 78916,
+   "sha256": "51736bdfd172d63fd8244d664bf471f6db58eafeae6d40cb60512c207c28b62a",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "관세청-특송물품 통관",
+   "jsTitle": "",
+   "keywordChecked": [
+    "목록통관",
+    "150",
+    "200",
+    "개인통관고유부호"
+   ],
+   "keywordFound": {
+    "목록통관": true,
+    "150": true,
+    "200": true,
+    "개인통관고유부호": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-adpick-20261220-04-11st-winter-appliances-overseas-shopping"
+   ],
+   "checkedAtKst": "2026-12-31 19:48 KST",
+   "error": ""
+  },
+  {
+   "url": "https://www.easylaw.go.kr/CSP/csp1/lifeLawDetail/getLifeLawDetail.do?csmfldClsfSeq=8&csmfldSeq=1504&itrfldNo=2&itritmNo=4&itrrlNo=1",
+   "http": "200",
+   "effectiveUrl": "https://www.easylaw.go.kr/CSP/csp1/lifeLawDetail/getLifeLawDetail.do?csmfldClsfSeq=8&csmfldSeq=1504&itrfldNo=2&itritmNo=4&itrrlNo=1",
+   "bytes": 908219,
+   "sha256": "ada8077a6674b19af427f337e345e9a06c0669348bf01b5e1166290f5ca7160f",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "해외직구 | 찾기 쉬운 생활법령",
+   "jsTitle": "",
+   "keywordChecked": [
+    "목록통관",
+    "150",
+    "200",
+    "개인통관고유부호"
+   ],
+   "keywordFound": {
+    "목록통관": true,
+    "150": true,
+    "200": true,
+    "개인통관고유부호": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-adpick-20261220-04-11st-winter-appliances-overseas-shopping"
+   ],
+   "checkedAtKst": "2026-12-31 19:48 KST",
+   "error": ""
+  },
+  {
+   "url": "http://www.11st.co.kr/html/abrddlv/popAbrdDlvTip.html",
+   "http": "200",
+   "effectiveUrl": "http://www.11st.co.kr/html/abrddlv/popAbrdDlvTip.html",
+   "bytes": 4666,
+   "sha256": "bffb18de65affac8712108ee17311314378a99aac01554576c3c5a6898823a36",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "해외직구 TIP",
+   "jsTitle": "",
+   "keywordChecked": [
+    "해외직구",
+    "배송기간",
+    "배송비"
+   ],
+   "keywordFound": {
+    "해외직구": true,
+    "배송기간": true,
+    "배송비": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-adpick-20261220-04-11st-winter-appliances-overseas-shopping"
+   ],
+   "checkedAtKst": "2026-12-31 19:48 KST",
+   "error": ""
+  },
+  {
+   "url": "https://event.ssg.com/eventDetail.ssg?domainSiteNo=6005&nevntId=1000000018895",
+   "http": "200",
+   "effectiveUrl": "https://event.ssg.com/eventDetail.ssg?domainSiteNo=6005&nevntId=1000000018895",
+   "bytes": 103267,
+   "sha256": "0ab4f37dfb73ce3dc33717d47427836eb4395d279523b221d2d6dabef85daebf",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "이벤트/쿠폰 > 쓱배송 안내서",
+   "jsTitle": "",
+   "keywordChecked": [
+    "쓱 새벽배송",
+    "23시",
+    "4만원",
+    "트레이더스"
+   ],
+   "keywordFound": {
+    "쓱 새벽배송": true,
+    "23시": true,
+    "4만원": true,
+    "트레이더스": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-adpick-20261220-05-ssg-shinsegae-premium-food-gift",
+    "dpick-adpick-batch2-20261221-02-emart-homeparty-mealkit-grocery"
+   ],
+   "checkedAtKst": "2026-12-31 19:48 KST",
+   "error": ""
+  },
+  {
+   "url": "https://www.ssg.com/customer/main.ssg",
+   "http": "200",
+   "effectiveUrl": "https://www.ssg.com/customer/main.ssg",
+   "bytes": 208256,
+   "sha256": "b97c7d497f5a3781da86b651d03225c58cb1f216c9b457e135de269edd0f072b",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "고객센터, 믿고 사는 즐거움 SSG.COM",
+   "jsTitle": "",
+   "keywordChecked": [
+    "쓱 새벽배송",
+    "4만원",
+    "트레이더스"
+   ],
+   "keywordFound": {
+    "쓱 새벽배송": true,
+    "4만원": true,
+    "트레이더스": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-adpick-20261220-05-ssg-shinsegae-premium-food-gift",
+    "dpick-adpick-batch2-20261221-02-emart-homeparty-mealkit-grocery"
+   ],
+   "checkedAtKst": "2026-12-31 19:48 KST",
+   "error": ""
+  },
+  {
+   "url": "https://www.ssg.com/customer/faqKeywordList.ssg?keyword=%EC%8B%A0%EC%84%A0%EB%B3%B4%EC%9E%A5",
+   "http": "200",
+   "effectiveUrl": "https://www.ssg.com/customer/faqKeywordList.ssg?keyword=%EC%8B%A0%EC%84%A0%EB%B3%B4%EC%9E%A5",
+   "bytes": 131286,
+   "sha256": "711905e5aa7422df55d119b2ef88fd350c1c7e145d08066ed219c1b385a8f97d",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "고객센터 > FAQ, 믿고 사는 즐거움 SSG.COM",
+   "jsTitle": "",
+   "keywordChecked": [
+    "신선보장제도",
+    "신선식품"
+   ],
+   "keywordFound": {
+    "신선보장제도": true,
+    "신선식품": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-adpick-20261220-05-ssg-shinsegae-premium-food-gift",
+    "dpick-adpick-batch2-20261221-02-emart-homeparty-mealkit-grocery"
+   ],
+   "checkedAtKst": "2026-12-31 19:48 KST",
+   "error": ""
+  },
+  {
+   "url": "https://www.allokorea.com/119/?idx=562",
+   "http": "200",
+   "effectiveUrl": "https://www.allokorea.com/119/?idx=562",
+   "bytes": 462224,
+   "sha256": "8584b0d613701a1cca492d864c8f862f4ae6f6cb51dadd0dc5ffe29272bcfcf2",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "알로코리아 알밤 손난로 보조배터리 5000mAh WM503 : 알로코리아",
+   "jsTitle": "",
+   "keywordChecked": [
+    "WM503",
+    "5000mAh",
+    "손난로"
+   ],
+   "keywordFound": {
+    "WM503": true,
+    "5000mAh": true,
+    "손난로": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-coupang-winter-20261221-01-alorikorea-wm503-handwarmer"
+   ],
+   "checkedAtKst": "2026-12-31 19:48 KST",
+   "error": ""
+  },
+  {
+   "url": "https://www.rra.go.kr/ko/license/A_b_popup_keyno.do?key_no=R-R-OLA-WM503",
+   "http": "200",
+   "effectiveUrl": "https://www.rra.go.kr/ko/license/A_b_popup_keyno.do?key_no=R-R-OLA-WM503",
+   "bytes": 4380,
+   "sha256": "421cdd8a3903723b3e83c3d558ab0f33a5c7f893cf9c34d747348b9d25a9ad14",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "알로코리아 주식회사 | 손난로 보조배터리 인증현황",
+   "jsTitle": "",
+   "keywordChecked": [
+    "알로코리아",
+    "WM503"
+   ],
+   "keywordFound": {
+    "알로코리아": true,
+    "WM503": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-coupang-winter-20261221-01-alorikorea-wm503-handwarmer"
+   ],
+   "checkedAtKst": "2026-12-31 19:48 KST",
+   "error": ""
+  },
+  {
+   "url": "https://www.korea.kr/news/healthView.do?newsId=148881289",
+   "http": "200",
+   "effectiveUrl": "https://www.korea.kr/news/healthView.do?newsId=148881289",
+   "bytes": 163264,
+   "sha256": "cadd67a866fdb37788870ccfd8a4095bf45f73fe3de2277b9aa602a4559b1ad3",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "핫팩 붙였는데 화상?… ‘저온화상’ 예방법 - 정책뉴스 | 뉴스 | 대한민국 정책브리핑",
+   "jsTitle": "",
+   "keywordChecked": [
+    "저온화상",
+    "전기장판",
+    "손난로"
+   ],
+   "keywordFound": {
+    "저온화상": true,
+    "전기장판": true,
+    "손난로": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-coupang-winter-20261221-01-alorikorea-wm503-handwarmer"
+   ],
+   "checkedAtKst": "2026-12-31 19:48 KST",
+   "error": ""
+  },
+  {
+   "url": "https://www.hiwarranty.co.kr/product",
+   "http": "200",
+   "effectiveUrl": "https://www.hiwarranty.co.kr/product",
+   "bytes": 31218,
+   "sha256": "982f495612a99dda6e6d03496e54cc4f4f0742799a8719566fd0db6018197af6",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "하이워런티",
+   "jsTitle": "",
+   "keywordChecked": [
+    "하이마트",
+    "가습기",
+    "건조기"
+   ],
+   "keywordFound": {
+    "하이마트": true,
+    "가습기": true,
+    "건조기": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-adpick-batch2-20261221-01-himart-winter-heating-appliances"
+   ],
+   "checkedAtKst": "2026-12-31 19:48 KST",
+   "error": ""
+  },
+  {
+   "url": "https://hiwarranty.co.kr/help/faq",
+   "http": "200",
+   "effectiveUrl": "https://hiwarranty.co.kr/help/faq",
+   "bytes": 21692,
+   "sha256": "51a29655670fe5b099eca5bc8787112cf8b709ef96b0f95ae52db1ca3888bb0f",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "하이워런티",
+   "jsTitle": "",
+   "keywordChecked": [
+    "하이마트",
+    "가입"
+   ],
+   "keywordFound": {
+    "하이마트": true,
+    "가입": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-adpick-batch2-20261221-01-himart-winter-heating-appliances"
+   ],
+   "checkedAtKst": "2026-12-31 19:48 KST",
+   "error": ""
+  },
+  {
+   "url": "https://stardelivery.gmarket.com/newsupdate/?bmode=view&idx=172152779",
+   "http": "200",
+   "effectiveUrl": "https://stardelivery.gmarket.com/newsupdate/?bmode=view&idx=172152779",
+   "bytes": 441930,
+   "sha256": "12fa1693d5f5e15a6c1f14e40977b9dbe67f3f3b34bcdf92e002dcd0183e545c",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "[꼭 멤버십 회원 대상] 스타배송 상품 무료반품 혜택 시행 안내 (8/3 부터 적용) : G마켓.옥션 스타배송 - 서비스 소식",
+   "jsTitle": "",
+   "keywordChecked": [
+    "꼭 멤버십",
+    "무료반품",
+    "월 3회"
+   ],
+   "keywordFound": {
+    "꼭 멤버십": true,
+    "무료반품": true,
+    "월 3회": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-adpick-batch2-20261221-03-gmarket-desk-setup-digital-life-gadgets"
+   ],
+   "checkedAtKst": "2026-12-31 19:48 KST",
+   "error": ""
+  },
+  {
+   "url": "https://story.lotteon.com/%EC%98%A4%EB%8A%98-%EC%A3%BC%EB%AC%B8%ED%95%98%EB%A9%B4-%EB%82%B4%EC%9D%BC-%EB%8F%84%EC%B0%A9-%EB%82%B4%EC%9D%BC%EC%98%A8on%EB%8B%A4-%EB%A1%A0%EC%B9%AD/",
+   "http": "200",
+   "effectiveUrl": "https://story.lotteon.com/%EC%98%A4%EB%8A%98-%EC%A3%BC%EB%AC%B8%ED%95%98%EB%A9%B4-%EB%82%B4%EC%9D%BC-%EB%8F%84%EC%B0%A9-%EB%82%B4%EC%9D%BC%EC%98%A8on%EB%8B%A4-%EB%A1%A0%EC%B9%AD/",
+   "bytes": 69177,
+   "sha256": "e9f22dadbfda0e72c101c343d3ab6edda906513414a4e93fc844e37023bdb17a",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "오늘 주문하면, 내일 도착!! ‘내일온(ON)다’ 론칭! - 롯데e커머스 블로그",
+   "jsTitle": "",
+   "keywordChecked": [
+    "내일온",
+    "롯데온",
+    "익일배송"
+   ],
+   "keywordFound": {
+    "내일온": true,
+    "롯데온": true,
+    "익일배송": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-adpick-batch2-20261221-04-lotteon-winter-skincare-gift-sets"
+   ],
+   "checkedAtKst": "2026-12-31 19:48 KST",
+   "error": ""
+  },
+  {
+   "url": "https://www.nhs.uk/tests-and-treatments/emollients/",
+   "http": "200",
+   "effectiveUrl": "https://www.nhs.uk/tests-and-treatments/emollients/",
+   "bytes": 27365,
+   "sha256": "06f143c61277edbe04c8848856230ce2c23ec0856d9a4d331e46f251c3675574",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "Emollients - NHS",
+   "jsTitle": "",
+   "keywordChecked": [
+    "emollients",
+    "dry",
+    "moisture",
+    "skin"
+   ],
+   "keywordFound": {
+    "emollients": true,
+    "dry": true,
+    "moisture": true,
+    "skin": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-adpick-batch2-20261221-04-lotteon-winter-skincare-gift-sets"
+   ],
+   "checkedAtKst": "2026-12-31 19:48 KST",
+   "error": ""
+  },
+  {
+   "url": "https://www.yes24.com/notice/firstclass/infoyesmania.aspx",
+   "http": "200",
+   "effectiveUrl": "https://www.yes24.com/notice/firstclass/infoyesmania.aspx",
+   "bytes": 121044,
+   "sha256": "2a8b145bf2d149db10b0e0aab919e4058cab9c323fcf52dbd92293956a0edd87",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "YES마니아 | 서비스/혜택 - 예스24",
+   "jsTitle": "",
+   "keywordChecked": [
+    "YES마니아",
+    "플래티넘",
+    "30만원",
+    "크레마클럽"
+   ],
+   "keywordFound": {
+    "YES마니아": true,
+    "플래티넘": true,
+    "30만원": true,
+    "크레마클럽": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-adpick-batch2-20261221-05-yes24-2027-diary-selfhelp-finance-books"
+   ],
+   "checkedAtKst": "2026-12-31 19:48 KST",
+   "error": ""
+  },
+  {
+   "url": "https://www.yes24.com/notice/FirstClass/infoYESPoint.aspx",
+   "http": "200",
+   "effectiveUrl": "https://www.yes24.com/notice/FirstClass/infoYESPoint.aspx",
+   "bytes": 115676,
+   "sha256": "251696f34f63e70cd75591b35e60afdc2309036ad24b021a9df4e22ef88885f3",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "영원한 YES포인트 | 서비스/혜택 - 예스24",
+   "jsTitle": "",
+   "keywordChecked": [
+    "YES포인트",
+    "5천원",
+    "유효기간이 없습니다",
+    "5만원"
+   ],
+   "keywordFound": {
+    "YES포인트": true,
+    "5천원": true,
+    "유효기간이 없습니다": true,
+    "5만원": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-adpick-batch2-20261221-05-yes24-2027-diary-selfhelp-finance-books"
+   ],
+   "checkedAtKst": "2026-12-31 19:48 KST",
+   "error": ""
+  },
+  {
+   "url": "https://m.yes24.com/Goods/Popup?viewName=DeliveryFee_Popup",
+   "http": "200",
+   "effectiveUrl": "https://m.yes24.com/Goods/Popup?viewName=DeliveryFee_Popup",
+   "bytes": 2934,
+   "sha256": "ef3ee85815f004d58f23836dd688063462d41600911acb3e58854b5e155abc07",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "",
+   "jsTitle": "",
+   "keywordChecked": [
+    "15,000원 이상",
+    "20,000원 이상",
+    "2,500원"
+   ],
+   "keywordFound": {
+    "15,000원 이상": true,
+    "20,000원 이상": true,
+    "2,500원": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-adpick-batch2-20261221-05-yes24-2027-diary-selfhelp-finance-books"
+   ],
+   "checkedAtKst": "2026-12-31 19:48 KST",
+   "error": ""
+  },
+  {
+   "url": "https://www.rra.go.kr/ko/license/A_b_popup_keyno.do?key_no=R-R-AKE-TSK-2126BW",
+   "http": "200",
+   "effectiveUrl": "https://www.rra.go.kr/ko/license/A_b_popup_keyno.do?key_no=R-R-AKE-TSK-2126BW",
+   "bytes": 4390,
+   "sha256": "91dc0ce0e3407108194a4d257a40c4023255e622e9e96737127f0409af267c5b",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "유파코리아(주) | 와플기기 인증현황",
+   "jsTitle": "",
+   "keywordChecked": [
+    "유파",
+    "TSK-2126BW",
+    "EKW-915WS"
+   ],
+   "keywordFound": {
+    "유파": true,
+    "TSK-2126BW": true,
+    "EKW-915WS": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-coupang-winter-20261221-03-ufa-ekw915ws-waffle-maker"
+   ],
+   "checkedAtKst": "2026-12-31 19:48 KST",
+   "error": ""
+  },
+  {
+   "url": "https://www.rra.go.kr/ko/license/A_b_popup_keyno.do?key_no=R-R-YSk-KR-AM-J230",
+   "http": "200",
+   "effectiveUrl": "https://www.rra.go.kr/ko/license/A_b_popup_keyno.do?key_no=R-R-YSk-KR-AM-J230",
+   "bytes": 4473,
+   "sha256": "b4f0d3f6ace9db780ff21cb3b100272c2234b14891da018e270a703daf505480",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "예스카모 주식회사(YESKAMO) | 릴렉스파 마사지 기기 인증현황",
+   "jsTitle": "",
+   "keywordChecked": [
+    "릴렉스파",
+    "J230"
+   ],
+   "keywordFound": {
+    "릴렉스파": true,
+    "J230": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-coupang-winter-20261221-05-relaxspa-j230-neck-massager"
+   ],
+   "checkedAtKst": "2026-12-31 19:48 KST",
+   "error": ""
+  },
+  {
+   "url": "https://minishop.gmarket.co.kr/aispaofficial",
+   "http": "200",
+   "effectiveUrl": "https://minishop.gmarket.co.kr/aispaofficial",
+   "bytes": 30402,
+   "sha256": "5517495c0fc542935bbea75827ede0e42d897a87de81566bb337ab6a663ba25e",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "G마켓 - 애스파주식회사",
+   "jsTitle": "",
+   "keywordChecked": [
+    "릴렉스파",
+    "목어깨"
+   ],
+   "keywordFound": {
+    "릴렉스파": true,
+    "목어깨": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-coupang-winter-20261221-05-relaxspa-j230-neck-massager"
+   ],
+   "checkedAtKst": "2026-12-31 19:48 KST",
+   "error": ""
+  },
+  {
+   "url": "https://www.rra.go.kr/ko/license/A_b_popup_keyno.do?key_no=R-R-QKV-1978-2B",
+   "http": "200",
+   "effectiveUrl": "https://www.rra.go.kr/ko/license/A_b_popup_keyno.do?key_no=R-R-QKV-1978-2B",
+   "bytes": 4462,
+   "sha256": "c0307294ffcfb51a11ca799289a888d97ea7edd5b6e493a96f6f883cba54f996",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "크로바 | 스노우 글로브 인증현황",
+   "jsTitle": "",
+   "keywordChecked": [
+    "1978-2B",
+    "스노우 글로브"
+   ],
+   "keywordFound": {
+    "1978-2B": true,
+    "스노우 글로브": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-coupang-winter-20261221-08-analog-tv-christmas-ornament-lamp"
+   ],
+   "checkedAtKst": "2026-12-31 19:48 KST",
+   "error": ""
+  }
+ ],
+ "compliance": {
+  "checkedTokens": {
+   "koreanInternalNames": 12,
+   "englishInternalNames": 4,
+   "bannedPress": 41,
+   "bannedKeywords": 10
+  },
+  "results": {
+   "koreanInternalNameHits": 0,
+   "englishInternalNameHits": 0,
+   "forbiddenPressHits": 0,
+   "bannedKeywordHits": 0,
+   "piiHits": 0
+  },
+  "sourceHosts": [
+   "event.ssg.com",
+   "hanilmedical.co.kr",
+   "hiwarranty.co.kr",
+   "m.yes24.com",
+   "minishop.gmarket.co.kr",
+   "mobile.gmarket.co.kr",
+   "stardelivery.gmarket.com",
+   "story.lotteon.com",
+   "www.11st.co.kr",
+   "www.allokorea.com",
+   "www.customs.go.kr",
+   "www.easylaw.go.kr",
+   "www.ftc.go.kr",
+   "www.hanilmall.net",
+   "www.hiwarranty.co.kr",
+   "www.kca.go.kr",
+   "www.korea.kr",
+   "www.magcubic.com",
+   "www.nhs.uk",
+   "www.rra.go.kr",
+   "www.ssg.com",
+   "www.utrai.com.tr",
+   "www.utrai.nl",
+   "www.yes24.com"
+  ],
+  "publicInstitutionHosts": [
+   "www.rra.go.kr",
+   "www.kca.go.kr",
+   "www.ftc.go.kr",
+   "www.customs.go.kr",
+   "www.easylaw.go.kr",
+   "www.korea.kr",
+   "www.nhs.uk"
+  ],
+  "publicOfficialOrgHosts": [],
+  "corporateOfficialHosts": [
+   "hanilmedical.co.kr",
+   "www.hanilmall.net",
+   "www.magcubic.com",
+   "stardelivery.gmarket.com",
+   "mobile.gmarket.co.kr",
+   "minishop.gmarket.co.kr",
+   "www.utrai.nl",
+   "www.utrai.com.tr",
+   "www.11st.co.kr",
+   "event.ssg.com",
+   "www.ssg.com",
+   "www.allokorea.com",
+   "www.hiwarranty.co.kr",
+   "hiwarranty.co.kr",
+   "story.lotteon.com",
+   "www.yes24.com",
+   "m.yes24.com"
+  ],
+  "note": "출처 호스트는 한국 공공기관(RRA 적합성평가 인증현황·한국소비자원·공정거래위원회·관세청·법제처 생활법령·대한민국 정책브리핑), 해외 공공기관(영국 NHS), 기업·제조사·공식몰·공식 판매처 페이지(한일의료기·Magcubic·G마켓 스타배송·UTRAI·11번가·SSG닷컴·알로코리아·하이워런티·롯데e커머스 공식 블로그·예스24·릴렉스파 공식 판매자)만 사용했다. 언론사·커뮤니티·가격비교 도메인 0건이다."
+ },
+ "validation": {
+  "liveArticlesSha256": "e46b4677485d1a041bfc2ebcdbc88979d30496da0a68d7255748325051b63649",
+  "triageBuildSnapshotSha256": "d96da2589f161f51b6a4768f34328b8880ca9cda152cf0e2826aef64e3f36c36",
+  "sameAsTriageSnapshot": false,
+  "selectedWithoutSourcesInLive": true,
+  "selectedAllP2": true,
+  "selectedAllIndex": true,
+  "manifestNote": "data/manifest.json 무변경 — 이 패치는 data/dpick-missing-sources-p2-batch5-20261231.json·.md 두 파일만 추가한다.",
+  "scanPending": false,
+  "scan": {
+   "scope": "작성 JSON·MD 전체(공개 기사 id 슬러그는 검사 전에 <ARTICLE_ID>로 가림)",
+   "koreanInternalNames": {
+    "tokens": 12,
+    "hits": 0
+   },
+   "englishInternalNames": {
+    "tokens": 4,
+    "hits": 0
+   },
+   "forbiddenPress": {
+    "tokens": 41,
+    "hits": 0
+   },
+   "bannedKeywords": {
+    "tokens": 10,
+    "hits": 0
+   },
+   "pii": {
+    "hits": 0
+   },
+   "errors": 0
+  }
+ }
+}
