@@ -4,8 +4,8 @@
  "batch": 2,
  "title": "디픽넷 애드센스 승인 모드 — <1,000자 짧은 기사 고독창성 보강안 2차 (2026-12-31)",
  "site": "https://dpick.net",
- "generatedAtKst": "2026-12-31 05:01 KST",
- "verifiedAtKst": "2026-12-31 04:57 KST",
+ "generatedAtKst": "2026-12-31 08:59 KST",
+ "verifiedAtKst": "2026-12-31 08:59 KST",
  "author": "디픽넷 편집팀",
  "status": "staged-for-dev (스테이징 보강안 · 라이브 articles.json / manifest.json 무변경)",
  "source": {
@@ -18,7 +18,7 @@
   "bodyLengthMetric": "body 블록의 h/p 텍스트를 합친 길이(공백 제외 / 공백 포함 별도 표기)"
  },
  "policy": {
-  "scope": "라이브 기사는 수정하지 않고, 같은 id·URL로 교체 적용할 수 있는 보강안(afterArticle)만 납품한다.",
+  "scope": "라이브 기사는 수정하지 않고, 같은 id·URL로 교체 적용할 수 있는 보강안(afterArticle)만 제공한다.",
   "bodyLength": "본문 공백 제외 1,800~2,500자(공백 포함도 1,800~2,500자 범위)",
   "structure": "첫 2줄 훅 · 모바일 2~3줄 짧은 문단(한 줄 82자 이하) · 비교표 2개 · 체크리스트(cautions) 3줄 · FAQ 4문항",
   "sources": "1차 공공/공식 출처만 사용, 전 URL curl HTTP 200 검증, checkedAtKst 및 기준일 명시",
@@ -26,10 +26,10 @@
   "images": "기존 이미지 경로(image·images·imagesMain·imageAlt·imageCaption·imageNotice·imageMeta) 그대로 유지"
  },
  "selection": {
-  "criteria": "라이브 articles.json(2026-12-31 04:47 KST 조회, 444편)에서 본문 공백 제외 <1,000자 기사 162편을 전수 식별 → 유나 팀 선보강 4편·모팀 1차 5편·12-20 쇼핑 특가 12편·trend-08·엔터테인먼트·타임 계열 제외 → 18:47 지시의 \"글 적은 순\" 기준으로 12/26~12/31 사이에 이미 끝난 축제 6편을 빼고 글자 수가 짧은 상위 5편 선정",
+  "criteria": "라이브 articles.json(2026-12-31 04:47 KST 조회, 444편)에서 본문 공백 제외 <1,000자 기사 162편을 전수 식별 → 기보강 4편·1차 보강 5편·12-20 쇼핑 특가 12편·trend-08·엔터테인먼트·타임 계열 제외 → \"글 적은 순\" 기준으로 12/26~12/31 사이에 이미 끝난 축제 6편을 빼고 글자 수가 짧은 상위 5편 선정 5순위 해운대 빛축제(451자·1월 10일까지 진행)를 두고 6순위 전세대출(452자)을 선정한 이유는 겨울·빛 축제 분야가 이미 2편 포함된 반면, 전세대출은 2027년 1월 1일 시행을 앞둔 금융 정책으로 연중 검색 수요가 꾸준해 분야 균형과 검색 지속성을 우선했기 때문이다.",
   "thinUnder1000Total": 162,
   "excluded": {
-   "unaAlreadyExpanded": [
+   "previouslyExpanded": [
     "dpick-issue-20261230-trend-02",
     "dpick-issue-20261221-06",
     "dpick-issue-20261221-08",
@@ -138,7 +138,8 @@
    "dpick-mag-20261226-2100-2027-yearend-academy-fee-night-allowance",
    "dpick-mag-20261225-0900-jeonse-loan-guarantee-ratio-2027"
   ],
-  "deferredNote": "차순위는 해운대 빛축제(1/10까지)·태국 입국세·호미곶 해맞이축전(1/1)·신정 연휴 문 여는 병원(E-Gen)·한랭질환·청년미래적금·최저임금 순이다. E-Gen 원고는 공식 사이트 e-gen.or.kr이 이 작업 환경에서 응답하지 않아(curl 000) 출처 200 검증이 불가해 이번 5편에서 제외했다. trend-06·trend-07은 차순위."
+  "deferredNote": "차순위는 해운대 빛축제(1/10까지)·태국 입국세·호미곶 해맞이축전(1/1)·신정 연휴 문 여는 병원(E-Gen)·한랭질환·청년미래적금·최저임금 순이다. E-Gen 원고는 공식 사이트 e-gen.or.kr이 이 작업 환경에서 응답하지 않아(curl 000) 출처 200 검증이 불가해 이번 5편에서 제외했다. trend-06·trend-07은 차순위.",
+  "referenceNote": "#1·#4는 기존 라이브 기사와 소재가 일부 가까울 수 있으나, 이번 보강은 기존 id·URL·이미지를 유지한 본문 확장안이며 라이브 기존 기사는 변경하지 않는다. 유사 기사 각도 정리는 라이브 반영 단계에서 별도로 검토한다."
  },
  "summary": {
   "selectedCount": 5,
@@ -186,10 +187,10 @@
     "afterCharsWithSpace": 2427,
     "faq": 4,
     "tables": 2,
-    "sources": 7
+    "sources": 10
    }
   ],
-  "sourceUrlsVerified200": "35/35",
+  "sourceUrlsVerified200": "38/38",
   "complianceErrors": 0,
   "manifestTouched": false
  },
@@ -1094,7 +1095,7 @@
      },
      {
       "h": "하경정원·달빛정원·분재정원…낮과 밤을 함께 보는 코스",
-      "p": "수목원 중심의 하경정원은 한반도 지형을 본뜬 대표 정원이고, 정원 전체를 내려다보는 하경전망대가 주요 관람 지점이다.\n달빛정원의 작은 예배당과 분재정원, 하늘길도 조명과 함께 둘러볼 수 있다.\n하경정원의 계단식 정원과 하늘길은 조명이 켜지면 겨울밤 풍경이 크게 바뀌어 사진 찍기 좋은 지점으로 꼽힌다.\n다만 드론은 정원 안에서 띄울 수 없고, 사람이 많은 시간대에는 산책로가 좁아 천천히 걸어야 한다.\n해가 지기 전에 도착하면 설경과 점등을 모두 볼 수 있고, 정원 안 카페와 식당도 늦게까지 문을 연다.\n밤에는 기온이 크게 떨어지니 장갑·핫팩·미끄럼 덜 나는 신발을 챙기는 편이 좋다."
+      "p": "수목원 중심의 하경정원은 한반도 지형을 본뜬 대표 정원이고, 정원 전체를 내려다보는 하경전망대가 주요 관람 지점이다.\n달빛정원의 작은 예배당과 분재정원, 하늘길도 조명과 함께 둘러볼 수 있다.\n하경정원의 계단식 정원과 하늘길은 조명이 켜지면 겨울밤 풍경이 크게 바뀌어 사진 찍기 좋은 지점으로 꼽힌다.\n다만 드론은 정원 안에서 띄울 수 없고, 사람이 많은 시간대에는 산책로가 좁아 천천히 걸어야 한다.\n해가 지기 전에 도착하면 설경과 점등을 모두 볼 수 있고, 정원 안 카페와 식당도 늦게까지 문을 연다.\n밤에는 기온이 크게 내려가니 장갑·핫팩·미끄럼 덜 나는 신발을 챙기는 편이 좋다."
      },
      {
       "h": "재입장 불가·우천 환불 불가…꼭 알아둘 관람 규정",
@@ -1870,9 +1871,9 @@
     "faq": 4,
     "compareTables": 2,
     "checklistCautions": 3,
-    "sources": 7,
+    "sources": 10,
     "readMinutes": 6,
-    "checkedAtKst": "2026-12-31 04:57 KST"
+    "checkedAtKst": "2026-12-31 08:59 KST"
    },
    "charDeltaNoSpace": 1427,
    "afterArticle": {
@@ -1892,7 +1893,7 @@
     "relatedCalculator": null,
     "readMinutes": 6,
     "publishedAt": "2026-12-25T00:00:00Z",
-    "checkedAtKst": "2026-12-31 04:57 KST",
+    "checkedAtKst": "2026-12-31 08:59 KST",
     "author": "디픽넷 (DPick) 에디터",
     "body": [
      {
@@ -2057,6 +2058,30 @@
       "publishedDate": "2026-12-11",
       "checkedAtKst": "2026-12-31 04:57 KST",
       "usedFor": "금감원 사전예고(12.11.) · DSR 소득산정 합리화, 의견제출 12.31."
+     },
+     {
+      "organization": "금융위원회",
+      "title": "금융위원회 첨부 PDF — 부동산 시장 안정을 위한 금융 종합대책(금융위원회) (2026-08-13)",
+      "url": "https://www.fsc.go.kr/comm/getFile?srvcId=BBSTY1&upperNo=87517&fileTy=ATTACH&fileNo=3",
+      "publishedDate": "2026-08-13",
+      "checkedAtKst": "2026-12-31 08:59 KST",
+      "usedFor": "8·13 대책 원문 PDF · 1주택자 보증비율 80%→70%·90%→80%, 약 9조 3,000억 원(6.0만 건), DSR 20%·30% 기준"
+     },
+     {
+      "organization": "금융위원회",
+      "title": "금융위원회 행정지도 PDF — 주택담보대출에 대한 리스크 관리 기준 (2026-08-28 게시)",
+      "url": "https://better.fsc.go.kr/fsc_new/file/displayFile.do?filePath=%2F2026%2F08%2F28&orgFileName=260813_%EC%A3%BC%ED%83%9D%EB%8B%B4%EB%B3%B4%EB%8C%80%EC%B6%9C%EC%97%90+%EB%8C%80%ED%95%9C+%EB%A6%AC%EC%8A%A4%ED%81%AC+%EA%B4%80%EB%A6%AC+%EA%B8%B0%EC%A4%80+%ED%96%89%EC%A0%95%EC%A7%80%EB%8F%84.pdf&sysFileName=9150b4d6f5564462ab5cf218254697e9.pdf",
+      "publishedDate": "2026-08-13",
+      "checkedAtKst": "2026-12-31 08:59 KST",
+      "usedFor": "8·13 대책 관련 행정지도 원문 · 전세대출보증 경과조치(만기연장·신규대출 2026-12-31 기준)"
+     },
+     {
+      "organization": "금융감독원",
+      "title": "금융감독원 세칙 제·개정 예고 — 상호금융업감독업무시행세칙 개정 사전예고(안) (2026-12-11, 의견제출 2026-12-31)",
+      "url": "https://www.fss.or.kr/fss/job/lrgRegItnPrvntc/view.do?lrgSlno=4587&menuNo=200489&pageIndex=2",
+      "publishedDate": "2026-12-11",
+      "checkedAtKst": "2026-12-31 08:59 KST",
+      "usedFor": "상호금융업권 DSR 소득산정 합리화 사전예고 · 의견제출 2026-12-31"
      }
     ],
     "categoryLabel": "정부혜택·제도",
@@ -2439,6 +2464,27 @@
   },
   {
    "url": "https://www.fss.or.kr/fss/job/lrgRegItnPrvntc/view.do?lrgSlno=4585&menuNo=200489&pageIndex=2",
+   "http": "200",
+   "articleIds": [
+    "dpick-mag-20261225-0900-jeonse-loan-guarantee-ratio-2027"
+   ]
+  },
+  {
+   "url": "https://www.fsc.go.kr/comm/getFile?srvcId=BBSTY1&upperNo=87517&fileTy=ATTACH&fileNo=3",
+   "http": "200",
+   "articleIds": [
+    "dpick-mag-20261225-0900-jeonse-loan-guarantee-ratio-2027"
+   ]
+  },
+  {
+   "url": "https://better.fsc.go.kr/fsc_new/file/displayFile.do?filePath=%2F2026%2F08%2F28&orgFileName=260813_%EC%A3%BC%ED%83%9D%EB%8B%B4%EB%B3%B4%EB%8C%80%EC%B6%9C%EC%97%90+%EB%8C%80%ED%95%9C+%EB%A6%AC%EC%8A%A4%ED%81%AC+%EA%B4%80%EB%A6%AC+%EA%B8%B0%EC%A4%80+%ED%96%89%EC%A0%95%EC%A7%80%EB%8F%84.pdf&sysFileName=9150b4d6f5564462ab5cf218254697e9.pdf",
+   "http": "200",
+   "articleIds": [
+    "dpick-mag-20261225-0900-jeonse-loan-guarantee-ratio-2027"
+   ]
+  },
+  {
+   "url": "https://www.fss.or.kr/fss/job/lrgRegItnPrvntc/view.do?lrgSlno=4587&menuNo=200489&pageIndex=2",
    "http": "200",
    "articleIds": [
     "dpick-mag-20261225-0900-jeonse-loan-guarantee-ratio-2027"
