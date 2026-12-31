@@ -2,9 +2,9 @@
  "schema": "dpick-pack/fr-expansion-pack1-v1",
  "packId": "dpick-fr-expansion-pack1-20270101",
  "version": "1.1.0",
- "revision": "공통 지적 선제 반영 개정 v1.1.0 — openItems.owner는 전부 발행 담당(내부 명칭 0) · P2-1 relatedCalcs의 그랜드세일 가이드를 relatedGuides(5)로 이동 · P2-2 Q7 4대보험 태국 국적 문장 삭제·일반 안내로 중립화 · P2-3 태국 노선 전용 출처 4건을 excludedThailandSources로 분리(sources 49→45) · P2-4 SKT Royal Palace Pass 만료 문구 중립화 · P2-5 cautions의 편집 게이트 문구 제거 · P3 1330 프랑스어 안내(KTO 기준 확인)·그랜드세일 출처 checkedAtKst 통일·메타 시각 정합·footer fg-title 2줄 포함·거주지명 예외 명시 (2027-01-01)",
+ "revision": "공통 지적 선제 반영 개정 v1.1.0 — openItems.owner는 전부 발행 담당(내부 명칭 0) · P2-1 relatedCalcs의 그랜드세일 가이드를 relatedGuides(5)로 이동 · P2-2 Q7 4대보험 태국 국적 문장 삭제·일반 안내로 중립화 · P2-3 태국 노선 전용 출처 4건을 excludedThailandSources로 분리(sources 49→45) · P2-4 SKT Royal Palace Pass 만료 문구 중립화 · P2-5 cautions의 편집 게이트 문구 제거 · P3 1330 프랑스어 안내(KTO 기준 확인)·그랜드세일 출처 checkedAtKst 통일·메타 시각 정합·footer fg-title 2줄 포함·거주지명 예외 명시 · 추가: 유나 fr 검수 P3-6 Grand Sale Q5 문장 복원(détail des avantages)·P3-8 950 pyeong→3 141 m² 병기 (2027-01-01)",
  "kind": "staging-i18n-expansion-pack",
- "generatedAtKst": "2027-01-01 04:57 KST",
+ "generatedAtKst": "2027-01-01 04:59 KST",
  "asOfDate": "2027-01-01",
  "visibility": "staging-only",
  "liveUntouchedNote": "라이브 사이트(dpick.net)와 data/manifest.json은 무변경. 이 팩은 modu-kr/dpick-assets main에 추가 전용 커밋으로만 올라간다.",
@@ -2782,7 +2782,7 @@
      "blocks": [
       {
        "type": "p",
-       "text": "Olive Young comptait 1 369 magasins dans tout le pays à la fin du 1er trimestre 2026, et en août 2026 les touristes représentaient 33 % des ventes au détail en magasin. 151 magasins dans les zones touristiques mondiales disposent de davantage d'employés parlant des langues étrangères et de signalétiques multilingues. Le Central Myeongdong Town de Myeongdong s'étend sur environ 950 pyeong, avec plus de 1 000 marques, environ 15 000 produits et 22 comptoirs avec personnel."
+       "text": "Olive Young comptait 1 369 magasins dans tout le pays à la fin du 1er trimestre 2026, et en août 2026 les touristes représentaient 33 % des ventes au détail en magasin. 151 magasins dans les zones touristiques mondiales disposent de davantage d'employés parlant des langues étrangères et de signalétiques multilingues. Le Central Myeongdong Town de Myeongdong s'étend sur environ 3 141 m² (environ 950 pyeong), avec plus de 1 000 marques, environ 15 000 produits et 22 comptoirs avec personnel."
       },
       {
        "type": "p",
@@ -2823,7 +2823,7 @@
         ],
         [
          "Myeongdong",
-         "Central Myeongdong Town (environ 950 pyeong, plus de 1 000 marques, environ 15 000 produits, 22 comptoirs avec personnel)",
+         "Central Myeongdong Town (environ 3 141 m², environ 950 pyeong, plus de 1 000 marques, environ 15 000 produits, 22 comptoirs avec personnel)",
          "CJ Olive Young (26-3-2026)"
         ],
         [
@@ -3314,7 +3314,7 @@
     "cautions": 7,
     "officialSources": 12,
     "relatedGuides": 4,
-    "frCharCount": 16582
+    "frCharCount": 16619
    }
   },
   {
@@ -3583,7 +3583,7 @@
     },
     {
      "q": "Comment obtenir le carnet de coupons ?",
-     "a": "Rendez-vous au centre d'accueil de Myeongdong pour recevoir les informations sur l'événement, le shopping et le voyage, et les offres dont le carnet de coupons du Korea Grand Sale. Vérifiez le lieu et la durée de validité des coupons sur place et sur le site officiel."
+     "a": "Rendez-vous au centre d'accueil de Myeongdong pour recevoir les informations sur l'événement, le shopping et le voyage, et le détail des avantages, dont le carnet de coupons du Korea Grand Sale. Vérifiez le lieu et la durée de validité des coupons sur place et sur le site officiel."
     },
     {
      "q": "Où réserver les offres de vols et d'hôtels ?",
@@ -3779,7 +3779,7 @@
       "name": "Comment obtenir le carnet de coupons ?",
       "acceptedAnswer": {
        "@type": "Answer",
-       "text": "Rendez-vous au centre d'accueil de Myeongdong pour recevoir les informations sur l'événement, le shopping et le voyage, et les offres dont le carnet de coupons du Korea Grand Sale. Vérifiez le lieu et la durée de validité des coupons sur place et sur le site officiel."
+       "text": "Rendez-vous au centre d'accueil de Myeongdong pour recevoir les informations sur l'événement, le shopping et le voyage, et le détail des avantages, dont le carnet de coupons du Korea Grand Sale. Vérifiez le lieu et la durée de validité des coupons sur place et sur le site officiel."
       }
      },
      {
@@ -3908,7 +3908,7 @@
          "name": "Comment obtenir le carnet de coupons ?",
          "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Rendez-vous au centre d'accueil de Myeongdong pour recevoir les informations sur l'événement, le shopping et le voyage, et les offres dont le carnet de coupons du Korea Grand Sale. Vérifiez le lieu et la durée de validité des coupons sur place et sur le site officiel."
+          "text": "Rendez-vous au centre d'accueil de Myeongdong pour recevoir les informations sur l'événement, le shopping et le voyage, et le détail des avantages, dont le carnet de coupons du Korea Grand Sale. Vérifiez le lieu et la durée de validité des coupons sur place et sur le site officiel."
          }
         },
         {
@@ -4007,7 +4007,7 @@
     "cautions": 8,
     "officialSources": 7,
     "relatedGuides": 4,
-    "frCharCount": 9443
+    "frCharCount": 9457
    }
   }
  ],
@@ -5550,9 +5550,9 @@
    },
    "piiTotal": 0,
    "scannedScope": "발행될 fr 문안 전체(가이드 5종 메타·본문·표·FAQ·출처 이름 + living-cost 스펙 + fr 스니펫 라벨)",
-   "scannedChars": 87397,
+   "scannedChars": 87448,
    "scannedPieces": 931,
-   "checkedAtKst": "2027-01-01 04:57 KST"
+   "checkedAtKst": "2027-01-01 04:59 KST"
   },
   "knownIssuesFoundDuringCheck": [
    "기존 en/ko 가이드 3종(incheon-airport-to-seoul, korea-convenience-store-guide, korea-shopping-tax-refund)과 /en/calc/living-cost의 Article JSON-LD image URL이 중복 경로(/assets/img/articles/assets/img/…)로 404다. 이 팩의 fr JSON-LD는 200인 단일 경로로 넣었다. 기존 페이지 수정은 이 팩 범위 밖(발행 시 함께 고칠 것을 권장).",

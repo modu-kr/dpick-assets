@@ -1,7 +1,7 @@
 # 🇫🇷 dpick.net 프랑스어 /fr/ 검색 확장 1차 팩 — 스테이징
 
 - **packId**: `dpick-fr-expansion-pack1-20270101` · **schema**: `dpick-pack/fr-expansion-pack1-v1` · **version** 1.1.0
-- **생성**: 2027-01-01 04:57 KST · **기준일**: 2027-01-01 · **상태**: staging-only
+- **생성**: 2027-01-01 04:59 KST · **기준일**: 2027-01-01 · **상태**: staging-only
 - **근거**: 다국어 SEO 감사(tmpwork/dpick-i18n-seo-audit-20261231.md) P0-1(다국어 검색 확장) — 고단가 유럽권 유입을 노린 프랑스어(/fr/) 검색 확장 1차 팩 스테이징
 - **라이브**: 무변경. `dpick.net`·`data/manifest.json` 무변경, `modu-kr/dpick-assets` main에 두 파일만 추가하는 스테이징 커밋.
 - **짝 파일**: `data/dpick-fr-expansion-pack1-20270101.json` (schema `dpick-pack/fr-expansion-pack1-v1`)
@@ -26,8 +26,8 @@
 | `/fr/esim-korea` | 48 | OK | 143 | OK | 13933 | 2 | 7 | 28 |
 | `/fr/incheon-airport-to-seoul` | 55 | OK | 148 | OK | 17994 | 3 | 7 | 13 |
 | `/fr/korea-convenience-store-guide` | 51 | OK | 144 | OK | 14095 | 3 | 7 | 12 |
-| `/fr/korea-shopping-tax-refund` | 55 | OK | 148 | OK | 16582 | 4 | 7 | 12 |
-| `/fr/korea-grand-sale-2027` | 53 | OK | 149 | OK | 9443 | 3 | 8 | 7 |
+| `/fr/korea-shopping-tax-refund` | 55 | OK | 148 | OK | 16619 | 4 | 7 | 12 |
+| `/fr/korea-grand-sale-2027` | 53 | OK | 149 | OK | 9457 | 3 | 8 | 7 |
 | `/fr/calc/living-cost` (스펙) | 53 | OK | 138 | OK | — | — | 8 | 45 |
 
 ## 2. 규격과 주의
@@ -323,7 +323,7 @@
 - **금지어**: 0건 0 (가격 단정 최상급·내부 명칭 25개, 금지 주제 계열 12개, 거주지명 6개 검사)
 - **거주지명 예외**: `livingCost.sources[8]`(gjcity.go.kr, 라이브 `/en/calc/living-cost` 상속 공공기관 출처) 1건 — 원문 도시명이 검사어라 프랑스어 중립 표기로 바꾸고 URL만 유지. 공개 fr 문안 내 거주지명 노출 0건(`verification.compliance.residenceException`).
 - **PII**: 이메일 0·휴대전화 0·주민번호 0
-- **검사 범위**: 발행될 fr 문안 전체(가이드 5종 메타·본문·표·FAQ·출처 이름 + living-cost 스펙 + fr 스니펫 라벨) (87397자)
+- **검사 범위**: 발행될 fr 문안 전체(가이드 5종 메타·본문·표·FAQ·출처 이름 + living-cost 스펙 + fr 스니펫 라벨) (87448자)
 - **CDN 일치**: 푸시 후 raw@commit·jsDelivr@commit·jsDelivr@main·GitHub Pages 4경로 sha256 일치, `manifest.json` sha256 불변 확인 → `push_result.json`·`cdn_verification.json`
 
 ### 발견·수정 권장 (이 팩 범위 밖)
