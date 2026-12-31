@@ -1,0 +1,701 @@
+{
+ "schema": "dpick-patch/adsense-thin-expand-v1",
+ "kind": "adsense-thin-expand-batch11",
+ "batch": 11,
+ "title": "디픽넷 애드센스 승인 모드 — <1,000자 짧은 기사 고독창성 보강안 11차 (잔여 레거시 1편, 2026-12-31)",
+ "site": "https://dpick.net",
+ "generatedAtKst": "2026-12-31 09:01 KST",
+ "verifiedAtKst": "2026-12-31 09:01 KST",
+ "author": "디픽넷 편집팀",
+ "status": "staged-for-dev (스테이징 보강안 · 라이브 articles.json / manifest.json 무변경)",
+ "source": {
+  "liveArticlesUrl": "https://dpick.net/data/articles.json",
+  "liveArticlesHttp": 200,
+  "updatedAt": "2026-12-30T06:49:52Z",
+  "generatedAtKst": "2026-12-21 13:55 KST",
+  "articleCount": 444,
+  "fetchedAtKst": "2026-12-31 09:01 KST",
+  "auditFile": "data/dpick-adsense-readiness-audit-20261231.json (articles.thinList)",
+  "bodyLengthMetric": "body 블록의 h/p/list 텍스트를 합친 길이(공백 제외 / 공백 포함 별도 표기)"
+ },
+ "policy": {
+  "scope": "라이브 기사는 수정하지 않고, 같은 id·URL로 교체 적용할 수 있는 보강안(afterArticle)만 납품한다.",
+  "bodyLength": "본문 공백 제외 1,800~2,100자, 공백 포함 2,300~2,550자",
+  "structure": "첫 2줄 훅 · 짧은 문단(한 줄 82자 이하) · 소제목 7~8개 · 비교표 2개 · 체크리스트(cautions) 3줄 · FAQ 4문항",
+  "sources": "1차 공공·공식 출처와 원 보도만 사용, 전 URL curl HTTP 200 검증, checkedAtKst 및 기준일 명시",
+  "compliance": "엔터테인먼트 0건 · 타임 계열 0건 · 금지 언론사/매체명 0건 · 거주지역명 0건 · 가격 과장 표현 0건 · PII 0건 · 내부 명칭 0건",
+  "images": "기존 이미지 경로(image) 유지, 실제 이미지 확인 후 imageAlt·imageCaption·imageNotice 추가"
+ },
+ "selection": {
+  "criteria": "라이브 QA 감사(f6e7e5ac)의 articles.thinList(가시 본문 전체 h+p+list 기준 <1,000자) 중 미보강 레거시 47편에서 선행 보강 4편·1~10차 50편·12-20 쇼핑 특가 12편(noindex)·trend-08·시의성/엔터테인먼트 후보 5편을 제외하고 남은 마지막 정상 레거시 후보 1편(966자)을 보강(중복 0건)",
+  "thinUnder1000Total": 68,
+  "legacyThinTotal": 47,
+  "excluded": {
+   "priorExpanded4": [
+    "dpick-issue-20261230-trend-02",
+    "dpick-issue-20261221-06",
+    "dpick-issue-20261221-08",
+    "dpick-issue-20261221-09"
+   ],
+   "batch120261231AlreadyExpanded": [
+    "dpick-issue-20261230-trend-01",
+    "dpick-issue-20261230-trend-03",
+    "dpick-issue-20261230-trend-04",
+    "dpick-issue-20261230-trend-05",
+    "dpick-issue-20261230-trend-09"
+   ],
+   "batch220261231AlreadyExpanded": [
+    "dpick-mag-20261226-1900-2027-national-scholarship-jan7-5bracket",
+    "dpick-festival-20261226-batch3-gyeongbuk-buncheon-santa-village",
+    "dpick-festival-20261226-batch1-gyeonggi-morningcalm-five-color-light-garden",
+    "dpick-mag-20261226-2100-2027-yearend-academy-fee-night-allowance",
+    "dpick-mag-20261225-0900-jeonse-loan-guarantee-ratio-2027"
+   ],
+   "batch320261231AlreadyExpanded": [
+    "dpick-issue-20261221-07",
+    "dpick-issue-20261221-02",
+    "dpick-issue-20261221-03",
+    "dpick-issue-20261221-01",
+    "dpick-ali-20261220-05-timemore-basic3-coffee-scale"
+   ],
+   "batch420261231AlreadyExpanded": [
+    "dpick-issue-20261221-05",
+    "dpick-issue-20261230-trend-06",
+    "dpick-issue-20261230-trend-07",
+    "dpick-issue-20261222-01",
+    "dpick-issue-20261226-07"
+   ],
+   "batch520261231AlreadyExpanded": [
+    "dpick-issue-20261223-01",
+    "dpick-issue-20261226-02",
+    "dpick-issue-20261229-04",
+    "dpick-issue-20261222-02",
+    "dpick-issue-20261220-01"
+   ],
+   "batch620261231AlreadyExpanded": [
+    "dpick-issue-20261222-03",
+    "dpick-issue-20261222-08",
+    "dpick-issue-20261222-05",
+    "dpick-travel-20261220-04-taipei-101-maokong",
+    "dpick-travel-20261220-05-singapore-uss-night-safari"
+   ],
+   "batch720261231AlreadyExpanded": [
+    "dpick-ali-20261220-03-baseus-bowie-mc2-air",
+    "dpick-ali-20261220-01-baseus-45w-powerbank",
+    "dpick-coupang-20261220-03-xiaomi-mini-vacuum-ssxcq01xy",
+    "dpick-coupang-20261220-06-philips-na220-airfryer",
+    "dpick-ali-20261220-02-etenwolf-zephyr-s3-inflator"
+   ],
+   "batch820261231AlreadyExpanded": [
+    "dpick-travel-20261220-01-tokyo-disney-winter",
+    "dpick-travel-20261220-02-osaka-amazing-pass",
+    "dpick-travel-20261220-03-bangkok-chaophraya-cruise",
+    "dpick-issue-20261229-02",
+    "dpick-coupang-20261220-04-morui-tl30t-powerbank"
+   ],
+   "batch920261231AlreadyExpanded": [
+    "dpick-issue-20261222-06",
+    "dpick-issue-20261221-04",
+    "dpick-recipe-20261230-16-yeongeunjorim",
+    "dpick-original-20261220-year-end-checklist",
+    "dpick-coupang-20261220-05-bullsone-coolant-3l"
+   ],
+   "batch1020261231AlreadyExpanded": [
+    "dpick-ali-20261220-04-doco-high-speed-hairdryer",
+    "dpick-coupang-20261220-02-homeplanet-humidifier-4l",
+    "dpick-coupang-winter-20261221-02-anotherd-peach-fleece-pajama",
+    "dpick-issue-20261222-04",
+    "dpick-issue-20261224-10"
+   ],
+   "shopDeals20261220Noindex": [
+    "dpick-shop-20261220-01-happyhwan",
+    "dpick-shop-20261220-02-zenu-coffee",
+    "dpick-shop-20261220-03-emart-tangerine",
+    "dpick-shop-20261220-04-gmarket-spam",
+    "dpick-shop-20261220-05-vivre-cleaner",
+    "dpick-shop-20261220-06-gap-slipper",
+    "dpick-shop-20261220-07-hanam-jjukkumi",
+    "dpick-shop-20261220-08-vitaminc",
+    "dpick-shop-20261220-09-comet-roll",
+    "dpick-shop-20261220-10-airpods5",
+    "dpick-shop-20261220-11-iherb-goldc",
+    "dpick-shop-20261220-12-seoneulhan-dialogue"
+   ],
+   "trend08Deferred": [
+    "dpick-issue-20261230-trend-08"
+   ],
+   "timelyOrEntertainmentSkipped": [
+    {
+     "id": "dpick-issue-20261222-09",
+     "reason": "한강 크리스마스 마켓 기사로 행사 종료"
+    },
+    {
+     "id": "dpick-issue-20261228-fun3-03",
+     "reason": "황연주 은퇴 경기 기사로 엔터테인먼트 계열"
+    },
+    {
+     "id": "dpick-issue-20261228-08",
+     "reason": "12월 28~31일 경제 달력 기사로 주간 기한 경과"
+    },
+    {
+     "id": "dpick-original-20261220-morning-brief",
+     "reason": "12월 20일 모닝 브리핑으로 시의성 경과"
+    },
+    {
+     "id": "dpick-issue-20261222-10",
+     "reason": "호두까기인형·송년 공연 기사로 행사 종료"
+    }
+   ]
+  },
+  "deferredThinNext": [],
+  "selected": [
+   "dpick-issue-20261220-07"
+  ],
+  "deferredNote": "조건에 맞는 정상 레거시 후보는 이번 11차로 전원 처리됐다. 남은 thin 항목은 trend-08(절대 제외), 시의성·엔터테인먼트 5편, 12-20 쇼핑 특가 12편(noindex)뿐이다."
+ },
+ "summary": {
+  "selectedCount": 1,
+  "articles": [
+   {
+    "id": "dpick-issue-20261220-07",
+    "beforeChars": 966,
+    "afterChars": 1989,
+    "afterCharsWithSpace": 2536,
+    "faq": 4,
+    "tables": 2,
+    "sources": 14
+   }
+  ],
+  "sourceUrlsVerified200": "14/14",
+  "complianceErrors": 0,
+  "manifestTouched": false,
+  "priorBatchOverlap": 0
+ },
+ "articles": [
+  {
+   "id": "dpick-issue-20261220-07",
+   "url": "https://dpick.net/articles/dpick-issue-20261220-07",
+   "kind": "issue",
+   "category": "글로벌 문화·트렌드",
+   "title": "줄 이어폰·DVD·피처폰 다시 뜬다…디지털 피로에 지갑 여는 Z세대",
+   "apply": "replace article object by id (afterArticle)",
+   "changedFields": [
+    "author",
+    "body",
+    "byline",
+    "categoryLabel",
+    "cautions",
+    "checkedAt",
+    "checkedAtKst",
+    "compareTable",
+    "compareTables",
+    "disclosure",
+    "faq",
+    "imageAlt",
+    "imageCaption",
+    "imageNotice",
+    "points",
+    "readMinutes",
+    "sources",
+    "subtitle",
+    "summary"
+   ],
+   "before": {
+    "bodyCharsNoSpace": 966,
+    "bodyCharsWithSpace": 1249,
+    "paragraphBlocks": 3,
+    "headings": 3,
+    "faq": 0,
+    "compareTables": 0,
+    "checklistCautions": 0,
+    "sources": 0,
+    "readMinutes": 3,
+    "checkedAtKst": null
+   },
+   "after": {
+    "bodyCharsNoSpace": 1989,
+    "bodyCharsWithSpace": 2536,
+    "paragraphBlocks": 9,
+    "headings": 8,
+    "faq": 4,
+    "compareTables": 2,
+    "checklistCautions": 3,
+    "sources": 14,
+    "readMinutes": 6,
+    "checkedAtKst": "2026-12-31 09:01 KST"
+   },
+   "charDeltaNoSpace": 1023,
+   "afterArticle": {
+    "id": "dpick-issue-20261220-07",
+    "kind": "issue",
+    "badge": "이슈",
+    "category": "글로벌 문화·트렌드",
+    "categoryLabel": "이슈·트렌드",
+    "origCat": "issue",
+    "origCatLabel": "이슈·트렌드",
+    "title": "줄 이어폰·DVD·피처폰 다시 뜬다…디지털 피로에 지갑 여는 Z세대",
+    "subtitle": "유선 헤드폰 매출 6주 새 20%↑, 소니 MDR-3R 8만9,000원…DVD·LP는 절반만 맞다",
+    "summary": "유선 헤드폰 매출이 2026년 첫 6주 동안 전년보다 20% 늘었다. 소니코리아는 1979년 워크맨 헤드폰을 계승한 USB-C 유선 헤드폰 MDR-3R을 8만9,000원에 출시했다. 다만 전체 DVD·블루레이 매출은 아직 줄고 있고, 블루레이와 LP가 성장을 이끌었다.",
+    "points": [
+     "서카나(Circana) 집계: 유선 헤드폰 매출은 2026년 첫 6주 동안 전년 대비 20% 증가…2025년 평균가 13달러로 블루투스(99달러)보다 저렴",
+     "소니코리아는 2026-11-06 1979년 워크맨 헤드폰 MDR-3를 계승한 USB-C 유선 헤드폰 MDR-3R을 8만9,000원에 출시",
+     "해리스 폴·4As·인필리온 글로벌 설문에서 54%가 'AI 이야기를 너무 많이 들어 짜증난다'고 답해",
+     "퓨리서치센터: 미국 성인 53%가 스마트폰에 너무 많은 시간을 쓴다고 답했고 18~29세는 70%",
+     "영국 ERA: 2025년 DVD·블루레이 매출 4.7% 감소…미국 RIAA: LP 매출은 9.3% 늘어 19년 연속 성장"
+    ],
+    "relatedCalculator": null,
+    "readMinutes": 6,
+    "publishedAt": "2026-12-20T15:00:00Z",
+    "checkedAt": "2026-12-31",
+    "checkedAtKst": "2026-12-31 09:01 KST",
+    "author": "디픽넷 편집팀",
+    "byline": "디픽넷 (DPick) 에디터",
+    "image": "/assets/img/articles/dpick-issue-20261220-07.webp",
+    "imageAlt": [
+     "나무 책상 위 흰색 유선 이어폰을 쥔 손과 은색 콤팩트 디지털카메라, 휴대용 CD 플레이어, 즉석사진 세 장"
+    ],
+    "imageCaption": "본 이미지는 이해를 돕기 위한 AI 생성 연출 이미지입니다.",
+    "imageNotice": "본 이미지는 이해를 돕기 위한 참고용 AI 생성 연출 이미지입니다.",
+    "body": [
+     {
+      "p": "유선 이어폰과 DVD, 피처폰이 2026년 다시 주목받는다.\nAI와 알림에 지친 Z세대가 '한 번에 한 가지' 기기를 찾는다."
+     },
+     {
+      "h": "MIT 테크놀로지 리뷰가 본 2026년 레트로 열풍",
+      "p": "MIT 테크놀로지 리뷰는 12월 8일 올해 향수와 레트로 기술이 대중화됐다고 보도했다.\n유선 헤드폰과 즉석카메라, 피처폰(통화·문자 중심 휴대폰)이 다시 '상징'이 됐고\n1990년대 인기 장난감 다마고치는 출시 이후 세계에서 누적 1억 대가 팔렸다.\n소니는 11월 유선 헤드폰 MDR-3R을 다시 내놨는데, 출시 후 여러 차례 품절됐다.\n시장조사업체 마켓 리서치 퓨처에 따르면 기계식 키보드 시장은\n2017년 7억 500만 달러에서 2025년 27억 달러로 커졌다.\n전문가들은 기술을 거부하는 게 아니라\n시간을 스스로 고르려는 움직임으로 본다."
+     },
+     {
+      "h": "유선 헤드폰, 2026년 첫 6주 매출 20% 늘었다",
+      "p": "가장 뚜렷한 숫자는 미국 서카나(Circana) 집계다.\n유선 헤드폰 매출은 5년 연속 줄다가 2025년 3%(약 1,500만 달러) 늘었고,\n그해 7~12월에는 10%, 2026년 첫 6주에는 20% 증가했다.\n2025년 평균 판매가는 유선 13달러, 블루투스 99달러였다.\n충전·페어링 없이 꽂으면 바로 연결되는 점이 장점이다.\n같은 조사에서 디지털 콤팩트카메라 판매량은 2025년 93% 늘었다.\n200달러 미만 저가 모델이 이끌었고, 값싼 구형 카메라가 팔린 셈이다."
+     },
+     {
+      "h": "소니 MDR-3R…국내 8만9,000원, 38g",
+      "p": "소니코리아는 11월 6일 1979년 워크맨과 함께 나온 MDR-3를 현대적으로 다시 만든\n유선 헤드폰 MDR-3R을 출시했다. 소니스토어 판매가는 8만9,000원이다.\n케이블을 뺀 무게는 약 38g(포함 51g), 23mm 드라이버를 쓴 오픈형 온이어 모델이다.\n아날로그 단자 대신 USB-C를 쓰고, 통화용 내장 마이크와 인라인 리모컨이 있다.\n파랑·주황 이어패드 2종이 함께 오고, 플라스틱의 약 25%는 재활용 재질이다.\n소니는 2026년 11월 기준 자사 오버헤드 제품 중 가장 가볍다고 밝혔다.\n충전이나 블루투스 페어링 없이 USB-C 오디오 출력을 지원하는 기기에 꽂아 쓴다."
+     },
+     {
+      "h": "AI·스마트폰 피로, 숫자로 확인된다",
+      "p": "해리스 폴과 4As, 인필리온의 글로벌 설문(6개국 응답자 6,172명)에서\n54%가 'AI 이야기를 너무 많이 들어 짜증이 나기 시작했다'고 답했다.\n퓨리서치센터가 2026년 5월 26일~6월 1일 미국 성인 9,750명을 조사한 결과,\n53%가 '스마트폰에 너무 많은 시간을 쓴다'고 답했고 18~29세에서는 70%였다.\n지난 1년간 스마트폰 사용을 줄이려 해봤다는 답은 45%였다.\n국내도 비슷하다. 과기정통부 스마트폰 과의존 실태조사에서\n2025년 위험군 비율은 22.7%로, 2024년 22.9%보다 0.2%포인트 낮아졌다."
+     },
+     {
+      "h": "피처폰·즉석카메라, '한 번에 한 가지'의 귀환",
+      "p": "NBC 뉴스 의사결정데스크 설문(SurveyMonkey, 3월 30일~4월 13일)은\n성인 32,433명을 조사했고, 그중 18~29세는 3,009명이었다.\n18~29세의 47%가 과거에 살 수 있다면 살겠다고 답했다.\n50년 전보다 가까운 과거를 고른 비율은 33%, 더 먼 과거는 14%였다.\nMIT 테크놀로지 리뷰가 인용한 논문(PUIRP, 2024년)은 18~24세 비스마트폰 판매가\n2021~2024년 사이 148% 늘었다고 적었다. 다만 원 판매 자료는 밝히지 않았다.\n즉석카메라와 콤팩트카메라는 2000년대 감성 사진을 남기는 도구로 팔린다."
+     },
+     {
+      "h": "DVD·블루레이 '급증'은 절반만 맞다",
+      "p": "MIT 테크놀로지 리뷰는 DVD와 블루레이 판매가 급증한다고 썼지만 공식 통계는 다르다.\n영국 ERA 집계에서 2025년 DVD·블루레이 매출은 4.7% 줄어 1억 4,890만 파운드였다.\n2024년 8% 감소보다 낙폭이 작아 2010년 이후 가장 완만한 감소다.\n블루레이(4K UHD 포함) 매출은 8,420만 파운드로 DVD(6,470만 파운드)보다 컸다.\n미국 RIAA 집계에서도 2025년 CD 매출은 7.8% 줄어 3억 1,240만 달러였다.\n반대로 LP 매출은 9.3% 늘어 10억 4,290만 달러로 19년 연속 성장했다.\n디스크가 다시 붐이라기보다 수집가가 블루레이와 LP로 옮겨가는 흐름에 가깝다."
+     },
+     {
+      "h": "레트로 기기, 사기 전에 확인할 것",
+      "p": "첫째, 유선 헤드폰은 연결할 휴대폰이 USB-C 오디오 출력을 지원하는지 본다.\n소니도 기기별 동작 차이를 안내하니 호환 여부를 확인한다.\n둘째, 피처폰은 국내 통신망과 요금제에서 쓸 수 있는 모델인지 확인한다.\n셋째, 즉석카메라는 필름을, 디지털카메라는 배터리 같은 소모품을 구할 수 있는지 본다.\n중고는 배터리 상태와 부속품을 따지고, 가격은 판매처에서 가격을 확인한다.\n유행보다 하루 한 시간 스마트폰을 내려놓는 용도로 쓰는 게 낫다."
+     },
+     {
+      "h": "정리: 유행보다 내 생활에 맞는가",
+      "p": "레트로 기기의 장점은 기능이 적고 충전과 업데이트에서 자유롭다는 데 있다.\n스마트폰을 모두 버리라는 뜻은 아니다. 알림을 끄고 한 가지에 집중하면 충분하다.\n힘들면 한국지능정보사회진흥원 스마트쉼센터에서 상담을 신청할 수 있다.\n이 글은 2026년 12월 31일 공식 자료와 조사 결과를 확인해 정리했다."
+     }
+    ],
+    "compareTable": {
+     "title": "레트로 테크 4종 한눈 비교",
+     "columns": [
+      "기기",
+      "다시 뜨는 이유",
+      "확인할 점",
+      "근거"
+     ],
+     "rows": [
+      [
+       "유선 헤드폰(소니 MDR-3R)",
+       "충전·페어링 없이 꽂으면 연결, 8만9,000원·38g",
+       "USB-C 오디오 출력 지원 기기인지 확인",
+       "소니코리아·서카나"
+      ],
+      [
+       "즉석·콤팩트 디지털카메라",
+       "2000년대 감성 사진, 2025년 판매량 93% 증가",
+       "필름·배터리 등 소모품을 구할 수 있는지",
+       "서카나"
+      ],
+      [
+       "피처폰(비스마트폰)",
+       "통화·문자만 하는 단순함, 18~24세 판매 148% 증가",
+       "국내 통신망·요금제 호환(원 판매 자료 미공개)",
+       "PUIRP 논문"
+      ],
+      [
+       "LP·CD·블루레이",
+       "LP 매출 19년 연속 성장, 블루레이가 DVD 추월",
+       "전체 디스크 시장은 감소, 플레이어 보유 여부",
+       "RIAA·ERA"
+      ]
+     ],
+     "note": "수치는 미국·영국 공식 집계와 설문·논문 기준(2026-12-31 확인)"
+    },
+    "compareTables": [
+     {
+      "title": "레트로 테크 4종 한눈 비교",
+      "columns": [
+       "기기",
+       "다시 뜨는 이유",
+       "확인할 점",
+       "근거"
+      ],
+      "rows": [
+       [
+        "유선 헤드폰(소니 MDR-3R)",
+        "충전·페어링 없이 꽂으면 연결, 8만9,000원·38g",
+        "USB-C 오디오 출력 지원 기기인지 확인",
+        "소니코리아·서카나"
+       ],
+       [
+        "즉석·콤팩트 디지털카메라",
+        "2000년대 감성 사진, 2025년 판매량 93% 증가",
+        "필름·배터리 등 소모품을 구할 수 있는지",
+        "서카나"
+       ],
+       [
+        "피처폰(비스마트폰)",
+        "통화·문자만 하는 단순함, 18~24세 판매 148% 증가",
+        "국내 통신망·요금제 호환(원 판매 자료 미공개)",
+        "PUIRP 논문"
+       ],
+       [
+        "LP·CD·블루레이",
+        "LP 매출 19년 연속 성장, 블루레이가 DVD 추월",
+        "전체 디스크 시장은 감소, 플레이어 보유 여부",
+        "RIAA·ERA"
+       ]
+      ],
+      "note": "수치는 미국·영국 공식 집계와 설문·논문 기준(2026-12-31 확인)"
+     },
+     {
+      "title": "숫자로 보는 2026 레트로 테크",
+      "columns": [
+       "항목",
+       "수치",
+       "기준",
+       "출처"
+      ],
+      "rows": [
+       [
+        "유선 헤드폰 매출",
+        "+20%",
+        "2026년 첫 6주, 미국",
+        "Circana"
+       ],
+       [
+        "유선 vs 블루투스 평균가",
+        "13달러 vs 99달러",
+        "2025년, 미국",
+        "Circana"
+       ],
+       [
+        "디지털 콤팩트카메라 판매량",
+        "+93%",
+        "2025년, 미국",
+        "Circana"
+       ],
+       [
+        "'AI 이야기 짜증' 응답",
+        "54%",
+        "2026년, 6개국 6,172명",
+        "Harris Poll"
+       ],
+       [
+        "스마트폰 '너무 많은 시간'",
+        "53%(18~29세 70%)",
+        "2026년 5~6월, 미국 9,750명",
+        "Pew"
+       ],
+       [
+        "'과거에 살고 싶다'(18~29세)",
+        "47%",
+        "2026년 3~4월, 3,009명",
+        "NBC News"
+       ],
+       [
+        "LP 매출",
+        "10억 4,290만 달러(+9.3%)",
+        "2025년, 미국",
+        "RIAA"
+       ],
+       [
+        "DVD·블루레이 매출",
+        "1억 4,890만 파운드(-4.7%)",
+        "2025년, 영국",
+        "ERA"
+       ]
+      ],
+      "note": "공개된 설문·집계 기준이며 국내 소비와 다를 수 있음"
+     }
+    ],
+    "cautions": [
+     "DVD·블루레이 '급증'은 전체가 아니라 블루레이·LP 중심…CD·DVD 매출은 감소",
+     "148%·54% 등 설문·논문 수치는 미국·영국·글로벌 조사 기준…국내와 다를 수 있음",
+     "가격·재고·구성은 판매처마다 달라 결제 전 판매처에서 가격을 확인"
+    ],
+    "faq": [
+     {
+      "q": "유선 이어폰이 다시 인기인 이유는?",
+      "a": "서카나 집계에서 유선 헤드폰 매출은 2026년 첫 6주 동안 20% 늘었습니다. 충전과 블루투스 페어링 없이 꽂으면 바로 연결되고, 2025년 평균 판매가도 13달러로 블루투스 제품(99달러)보다 쌉니다."
+     },
+     {
+      "q": "소니 MDR-3R은 어떤 제품인가요?",
+      "a": "1979년 워크맨과 함께 나온 MDR-3 디자인을 계승한 USB-C 유선 헤드폰입니다. 국내 판매가는 8만9,000원이고, 약 38g(케이블 제외), 23mm 드라이버, 내장 마이크와 인라인 리모컨, 파랑·주황 이어패드 2종이 포함됩니다."
+     },
+     {
+      "q": "DVD와 블루레이 판매가 정말 늘었나요?",
+      "a": "전체 디스크 시장은 아직 줄고 있습니다. 영국 ERA 집계에서 2025년 DVD·블루레이 매출은 4.7% 감소했지만 낙폭은 줄었고, 블루레이(4K UHD 포함) 매출이 DVD를 넘어섰습니다. 미국에서는 LP 매출이 19년 연속 늘었습니다."
+     },
+     {
+      "q": "레트로 기기를 살 때 무엇을 확인해야 하나요?",
+      "a": "유선 헤드폰은 연결할 기기가 USB-C 오디오 출력을 지원하는지, 피처폰은 국내 통신망과 요금제에서 쓸 수 있는지, 카메라는 필름·배터리 같은 소모품을 구할 수 있는지 확인하세요. 가격은 판매처에서 확인하는 게 좋습니다."
+     }
+    ],
+    "sources": [
+     {
+      "organization": "MIT Technology Review",
+      "title": "Why nostalgia and retro tech went mainstream this year",
+      "url": "https://www.technologyreview.com/2026/12/08/1150606/nostalgia-retro-tech-mainstream/",
+      "publishedDate": "2026-12-08",
+      "checkedAtKst": "2026-12-31 09:01 KST",
+      "usedFor": "2026년 레트로 기술 흐름, 다마고치 누적 1억 대, 소니 MDR-3R 품절, 기계식 키보드 시장 7억 500만→27억 달러, NBC 설문·PUIRP 인용"
+     },
+     {
+      "organization": "Circana",
+      "title": "Wired Headphones Growth Is a Throwback to 2016",
+      "url": "https://www.circana.com/post/wired-headphones-growth-is-a-throwback-to-2016",
+      "publishedDate": "2026-02-25",
+      "checkedAtKst": "2026-12-31 09:01 KST",
+      "usedFor": "유선 헤드폰 2025년 +3%(약 1,500만 달러), 7~12월 +10%, 2026년 첫 6주 +20%, 평균가 13달러 vs 99달러, 디지털 콤팩트카메라 2025년 판매량 +93%"
+     },
+     {
+      "organization": "소니코리아 (뉴스와이어 보도자료)",
+      "title": "소니코리아, 1979년 오리지널 워크맨 헤드폰 계승한 'MDR-3R' 출시",
+      "url": "https://www.newswire.co.kr/newsRead.php?no=1046508",
+      "publishedDate": "2026-11-06",
+      "checkedAtKst": "2026-12-31 09:01 KST",
+      "usedFor": "2026-11-06 국내 출시, 소니스토어 판매가 8만9,000원, 약 38g(케이블 포함 51g), 23mm 드라이버, USB-C, 내장 마이크·인라인 리모컨, 파랑·주황 이어패드, 재활용 플라스틱 25%"
+     },
+     {
+      "organization": "Sony (일본 공식 제품 페이지)",
+      "title": "MDR-3R | ヘッドホン | ソニー",
+      "url": "https://www.sony.jp/headphone/products/MDR-3R/",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 09:01 KST",
+      "usedFor": "1979년 MDR-3 계승, USB Type-C, 파랑·오렌지 이어패드, 2026년 11월 기준 자사 오버헤드 제품 중 가장 가벼운 설계, 스마트폰 기종별 동작 차이 안내"
+     },
+     {
+      "organization": "Pew Research Center",
+      "title": "About half of Americans say they spend too much time on their smartphone",
+      "url": "https://www.pewresearch.org/short-reads/2026/09/01/about-half-of-americans-say-they-spend-too-much-time-on-their-smartphone/",
+      "publishedDate": "2026-09-01",
+      "checkedAtKst": "2026-12-31 09:01 KST",
+      "usedFor": "2026-05-26~06-01 미국 성인 9,750명 조사, '너무 많은 시간' 53%, 18~29세 70%, 지난 1년 감량 시도 45%"
+     },
+     {
+      "organization": "The Harris Poll",
+      "title": "I Never Asked For This — AI fatigue deck (Q6: 54% hear so much about AI it's starting to annoy me)",
+      "url": "https://theharrispoll.com/wp-content/uploads/2026/07/The-Harris-Poll-I-Never-Asked-for-This-Panel-KO-Deck-061726.pdf-1.pdf",
+      "publishedDate": "2026-07",
+      "checkedAtKst": "2026-12-31 09:01 KST",
+      "usedFor": "해리스 폴·4As·인필리온 관련 글로벌 소비자 조사(n=6,172), 54% 'AI 이야기를 너무 많이 들어 짜증', 78% 'AI를 과하게 쓰는 브랜드는 촌스럽다'"
+     },
+     {
+      "organization": "The Harris Poll",
+      "title": "I Never Asked For This — report page",
+      "url": "https://theharrispoll.com/reports/i-never-asked-for-this/",
+      "publishedDate": "2026-08-25",
+      "checkedAtKst": "2026-12-31 09:01 KST",
+      "usedFor": "AI 피로 조사 개요·발표 시점 확인"
+     },
+     {
+      "organization": "NBC News",
+      "title": "Discomfort with modern technology shapes Gen Z's desire to live in the past",
+      "url": "https://www.nbcnews.com/politics/politics-news/discomfort-modern-technology-gen-z-desire-live-past-poll-rcna340897",
+      "publishedDate": "2026-04-24",
+      "checkedAtKst": "2026-12-31 09:01 KST",
+      "usedFor": "NBC News Decision Desk 설문(SurveyMonkey, 2026-03-30~04-13, 성인 32,433명·18~29세 3,009명), 18~29세 47% '과거에 살고 싶다', 33%·14% 세부 비율"
+     },
+     {
+      "organization": "Partners Universal Innovative Research Publication (PUIRP)",
+      "title": "Trendsetters: How Gen Z Defined 2024",
+      "url": "http://puirp.com/index.php/research/article/view/58",
+      "publishedDate": "2024-06-25",
+      "checkedAtKst": "2026-12-31 09:01 KST",
+      "usedFor": "18~24세 비스마트폰 판매 2021~2024년 148% 증가(논문 기술, 원 판매 자료 미공개)"
+     },
+     {
+      "organization": "Market Research Future",
+      "title": "Mechanical Keyboard Market (2026–2035)",
+      "url": "https://www.marketresearchfuture.com/reports/mechanical-keyboard-market-1215",
+      "publishedDate": "2026-12-21",
+      "checkedAtKst": "2026-12-31 09:01 KST",
+      "usedFor": "기계식 키보드 시장 2025년 27억 1,000만 달러, 2026~2035년 연평균 5.65% 성장 전망"
+     },
+     {
+      "organization": "ERA (영국 디지털엔터테인먼트·소매협회)",
+      "title": "Streamed and retail entertainment sales grew four times faster than UK economy in 2025",
+      "url": "https://www.eraltd.org/streamed-and-retail-entertainment-sales-grew-four-times-faster-than-uk-economy-in-2025",
+      "publishedDate": "2026-01-07",
+      "checkedAtKst": "2026-12-31 09:01 KST",
+      "usedFor": "영국 2025년 DVD·블루레이 매출 4.7% 감소한 1억 4,890만 파운드(2010년 이후 최소 낙폭), 블루레이 8,420만 파운드 vs DVD 6,470만 파운드"
+     },
+     {
+      "organization": "RIAA (미국음반산업협회)",
+      "title": "RIAA Year-End Recorded Revenue Report 2025 (PDF)",
+      "url": "https://www.riaa.com/wp-content/uploads/2026/03/RIAA-Year-End-Revenue-2025.pdf",
+      "publishedDate": "2026-03",
+      "checkedAtKst": "2026-12-31 09:01 KST",
+      "usedFor": "미국 2025년 LP 매출 10억 4,290만 달러(+9.3%, 19년 연속 성장), CD 매출 3억 1,240만 달러(-7.8%)"
+     },
+     {
+      "organization": "e-나라지표 (과학기술정보통신부 국가승인통계)",
+      "title": "스마트폰 과의존 현황",
+      "url": "https://www.index.go.kr/unity/potal/main/EachDtlPageDetail.do?idx_cd=3061",
+      "publishedDate": "2026-04-01",
+      "checkedAtKst": "2026-12-31 09:01 KST",
+      "usedFor": "2025년 스마트폰 과의존 위험군 22.7%(2024년 22.9% 대비 0.2%p 감소)"
+     },
+     {
+      "organization": "한국지능정보사회진흥원 스마트쉼센터",
+      "title": "스마트쉼센터 — 과의존 상담·예방교육 신청 안내",
+      "url": "https://www.iapc.or.kr/",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 09:01 KST",
+      "usedFor": "스마트폰 과의존 온라인·센터 내방·가정방문 상담 및 예방교육 신청 메뉴 확인"
+     }
+    ],
+    "disclosure": "이 글은 2026-12-31 기준으로 MIT 테크놀로지 리뷰 보도와 소니코리아·소니 공식 자료, 서카나·ERA·RIAA·퓨리서치센터·해리스 폴·NBC 뉴스·PUIRP·마켓 리서치 퓨처 조사, e-나라지표 국가승인통계를 확인해 정리한 참고용 정보입니다. 설문·시장 수치는 미국·영국·글로벌 기준이라 국내와 다를 수 있고, 가격·재고·구성은 시점과 판매처에 따라 달라질 수 있습니다. 본문 이미지는 이해를 돕기 위한 AI 생성 연출 이미지입니다."
+   }
+  }
+ ],
+ "urlVerification": [
+  {
+   "url": "https://www.technologyreview.com/2026/12/08/1150606/nostalgia-retro-tech-mainstream/",
+   "http": "200",
+   "articleIds": [
+    "dpick-issue-20261220-07"
+   ]
+  },
+  {
+   "url": "https://www.circana.com/post/wired-headphones-growth-is-a-throwback-to-2016",
+   "http": "200",
+   "articleIds": [
+    "dpick-issue-20261220-07"
+   ]
+  },
+  {
+   "url": "https://www.newswire.co.kr/newsRead.php?no=1046508",
+   "http": "200",
+   "articleIds": [
+    "dpick-issue-20261220-07"
+   ]
+  },
+  {
+   "url": "https://www.sony.jp/headphone/products/MDR-3R/",
+   "http": "200",
+   "articleIds": [
+    "dpick-issue-20261220-07"
+   ]
+  },
+  {
+   "url": "https://www.pewresearch.org/short-reads/2026/09/01/about-half-of-americans-say-they-spend-too-much-time-on-their-smartphone/",
+   "http": "200",
+   "articleIds": [
+    "dpick-issue-20261220-07"
+   ]
+  },
+  {
+   "url": "https://theharrispoll.com/wp-content/uploads/2026/07/The-Harris-Poll-I-Never-Asked-for-This-Panel-KO-Deck-061726.pdf-1.pdf",
+   "http": "200",
+   "articleIds": [
+    "dpick-issue-20261220-07"
+   ]
+  },
+  {
+   "url": "https://theharrispoll.com/reports/i-never-asked-for-this/",
+   "http": "200",
+   "articleIds": [
+    "dpick-issue-20261220-07"
+   ]
+  },
+  {
+   "url": "https://www.nbcnews.com/politics/politics-news/discomfort-modern-technology-gen-z-desire-live-past-poll-rcna340897",
+   "http": "200",
+   "articleIds": [
+    "dpick-issue-20261220-07"
+   ]
+  },
+  {
+   "url": "http://puirp.com/index.php/research/article/view/58",
+   "http": "200",
+   "articleIds": [
+    "dpick-issue-20261220-07"
+   ]
+  },
+  {
+   "url": "https://www.marketresearchfuture.com/reports/mechanical-keyboard-market-1215",
+   "http": "200",
+   "articleIds": [
+    "dpick-issue-20261220-07"
+   ]
+  },
+  {
+   "url": "https://www.eraltd.org/streamed-and-retail-entertainment-sales-grew-four-times-faster-than-uk-economy-in-2025",
+   "http": "200",
+   "articleIds": [
+    "dpick-issue-20261220-07"
+   ]
+  },
+  {
+   "url": "https://www.riaa.com/wp-content/uploads/2026/03/RIAA-Year-End-Revenue-2025.pdf",
+   "http": "200",
+   "articleIds": [
+    "dpick-issue-20261220-07"
+   ]
+  },
+  {
+   "url": "https://www.index.go.kr/unity/potal/main/EachDtlPageDetail.do?idx_cd=3061",
+   "http": "200",
+   "articleIds": [
+    "dpick-issue-20261220-07"
+   ]
+  },
+  {
+   "url": "https://www.iapc.or.kr/",
+   "http": "200",
+   "articleIds": [
+    "dpick-issue-20261220-07"
+   ]
+  }
+ ],
+ "compliance": {
+  "errors": 0,
+  "checks": {
+   "forbiddenPressNames": 0,
+   "bannedWords": 0,
+   "pii": 0,
+   "internalNotes": 0,
+   "internalNames": 0
+  },
+  "officialDomains": [
+   "technologyreview.com",
+   "circana.com",
+   "newswire.co.kr",
+   "sony.jp",
+   "pewresearch.org",
+   "theharrispoll.com",
+   "nbcnews.com",
+   "puirp.com",
+   "marketresearchfuture.com",
+   "eraltd.org",
+   "riaa.com",
+   "index.go.kr",
+   "iapc.or.kr"
+  ],
+  "scannedFiles": [
+   "data/dpick-adsense-thin-expand-batch11-20261231.json",
+   "data/dpick-adsense-thin-expand-batch11-20261231.md"
+  ],
+  "note": "금지 언론사 44곳, 거주지역명, 가격 과장 표현, 엔터테인먼트·타임 계열, 내부 경로, 내부 명칭·팀 내 호칭, 휴대전화·주민번호·개인 이메일 스캔 결과 0건. 출처는 원 보도(MIT Technology Review, NBC News 자체 설문), 소니코리아 보도자료(뉴스와이어 배포)·소니 일본 공식 제품 페이지, 시장조사(Circana, The Harris Poll, Market Research Future, PUIRP), 영국·미국 업계 공식 집계(ERA, RIAA), 미국 퓨리서치센터, 국내 국가승인통계(e-나라지표)와 한국지능정보사회진흥원 스마트쉼센터다. 미국 디지털엔터테인먼트그룹(DEG) 자료는 degonline.org가 이 환경에서 curl 000으로 열리지 않아 출처 배열과 본문 수치에서 제외했다."
+ }
+}
