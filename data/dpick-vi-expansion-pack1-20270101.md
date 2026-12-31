@@ -1,11 +1,12 @@
 # 🇻🇳 dpick.net 越南语 /vi/ 检索扩充 第一批 落地页数据包 — 스테이징
 
-- **packId**: `dpick-vi-expansion-pack1-20270101` · **schema**: `dpick-pack/vi-expansion-pack1-v1` · **version** 1.0.0
-- **생성**: 2027-01-01 04:45 KST · **기준일**: 2027-01-01 · **상태**: staging-only
+- **packId**: `dpick-vi-expansion-pack1-20270101` · **schema**: `dpick-pack/vi-expansion-pack1-v1` · **version** 1.1.0
+- **개정**: 교차검수 지적 P1-1·P2-1~5·P3-1~7 반영 개정 (2027-01-01)
+- **생성**: 2027-01-01 04:55 KST · **기준일**: 2027-01-01 · **상태**: staging-only
 - **근거**: 다국어 SEO 실측 감사(tmpwork/dpick-i18n-seo-audit-20261231.md) P0-1(다국어 검색 확장) — ja·zh 다음 우선순위인 베트남어(/vi/) 확장 1차 팩 스테이징
 - **라이브**: 무변경. `dpick.net`·`data/manifest.json` 무변경, `modu-kr/dpick-assets` main에 두 파일만 추가하는 스테이징 커밋.
 - **짝 파일**: `data/dpick-vi-expansion-pack1-20270101.json` (schema `dpick-pack/vi-expansion-pack1-v1`)
-- **스냅샷**: 라이브 빌드 마커 `v20261230a193`, 2027-01-01 04:21~04:40 KST GET 확인
+- **스냅샷**: 라이브 빌드 마커 `v20261230a193`, 2027-01-01 04:21~04:25 KST GET 확인
 
 ## 1. 한눈에
 
@@ -23,12 +24,12 @@
 
 | 신규 vi URL | title(자) | ≤60 | description(자) | ≤155 | 본문 글자 | 표 | FAQ | 출처 |
 |---|---:|---|---:|---|---:|---:|---:|---:|
-| `/vi/esim-korea` | 53 | OK | 141 | OK | 11937 | 2 | 7 | 28 |
+| `/vi/esim-korea` | 53 | OK | 141 | OK | 11983 | 2 | 7 | 28 |
 | `/vi/incheon-airport-to-seoul` | 59 | OK | 140 | OK | 15403 | 3 | 7 | 13 |
 | `/vi/korea-convenience-store-guide` | 60 | OK | 134 | OK | 11810 | 3 | 7 | 12 |
 | `/vi/korea-shopping-tax-refund` | 56 | OK | 147 | OK | 14085 | 4 | 7 | 12 |
-| `/vi/korea-grand-sale-2027` | 59 | OK | 154 | OK | 7835 | 3 | 8 | 7 |
-| `/vi/calc/living-cost` (스펙) | 58 | OK | 154 | OK | — | — | 8 | 49 |
+| `/vi/korea-grand-sale-2027` | 59 | OK | 154 | OK | 8133 | 3 | 8 | 7 |
+| `/vi/calc/living-cost` (스펙) | 58 | OK | 154 | OK | — | — | 8 | 45 |
 
 ## 2. 규격과 주의
 
@@ -38,7 +39,7 @@
 - **날짜**: 신규 vi 페이지 `datePublished`·`dateModified` = `2027-01-01T00:00:00+09:00`, `isBasedOn`에 ko 원본 URL.
 - **이미지**: 기존 실사 WebP 재사용(신규 이미지 0), 12개 URL 전수 200 확인. Article JSON-LD 이미지는 200이 확인된 단일 경로로 넣었다.
 - **내부링크**: 이 팩에서 vi 페이지가 생기는 6개 URL과 `/vi/`만 연결한다. vi가 없는 `korea-transport`·`korea-travel-insurance`·`start-korea`는 404를 막기 위해 한국어 URL 유지.
-- **컴플라이언스**: 가격 단정 표현·금지 주제 계열·거주지명·PII·내부 명칭 0건(검사어 목록은 JSON `verification.compliance`). 제휴 고지(eSIM·생활비 페이지만 제휴 링크) 문구 유지, 그랜드세일·공항·편의점·세금환급은 "제휴 링크 없음" 명시.
+- **컴플라이언스**: 가격 단정 표현·금지 주제 계열·거주지명·PII·내부 명칭 0건(검사어 목록은 JSON `verification.compliance`). 영문 검사어 Gwangju·gjcity는 원문 상속 공공기관 출처 1건만 예외로 명시. 제휴 고지(eSIM·생활비 페이지만 제휴 링크) 문구 유지, 그랜드세일·공항·편의점·세금환급은 "제휴 링크 없음" 명시.
 - **언어 품질**: 베트남어 문안은 en·ko 원문 사실을 그대로 옮겼고 금액은 베트남식 표기(`35.000 won`, `1.000.000 won`, 소수 `1,5GB`)를 썼다.
 
 ## 3. 가이드 5종 초안 (vi)
@@ -163,12 +164,14 @@
   - 원문 키 목록: `tmpwork/pages-i18n-20261225/live/i18n/vi.calculators.json + vi.ui.json (ko key → vi value)`
   - 커버리지: Ko living-cost 414 text node 가시 텍스트 중 397개(95.9%) 키 일치 확인 (2027-01-01). 미일치는 언어 라벨(ไทย/English), 퍼센트 숫자, 서비스 고유명사(WireBarley·Hanpass·E9pay·SentBe), 링크 제목 2건뿐.
   - 섹션 제목(ko→vi, 12개): 한 달 생활비 계산 순서→Thứ tự tính chi phí sinh hoạt tháng / 2026년 최저임금과 급여 공제→Lương tối thiểu 2026 và khấu trừ lương / 주거비 — 월세·관리비·보증금→Chi phí nhà ở — tiền thuê·phí quản lý·tiền đặt cọc / 전기·가스·수도·휴대폰·교통→Điện·gas·nước·điện thoại·giao thông / 해외송금 — 수수료보다 최종 수취액→Chuyển tiền nước ngoài — số tiền nhận cuối cùng quan trọng hơn phí / 월급 250만원·서울 원룸 가정 예시→Ví dụ giả định lương tháng 2.5 triệu won·phòng trọ Seoul / 공식 확인처→Nơi xác nhận chính thức / 꼭 확인하세요→Vui lòng kiểm tra / 자주 묻는 질문→Câu hỏi thường gặp / 공식 출처→Nguồn chính thức / 관련 계산기→Máy tính liên quan / 함께 보면 좋은 가이드→Hướng dẫn hay đi kèm
-- **FAQPage JSON-LD 8문항**: Q1~Q5, Q7, Q8은 원문 사실 그대로. Q6은 태국 노선 전용 문구를 베트남 독자용 일반 사실로 교체(아래 주의).
+- **FAQPage JSON-LD 8문항**: Q1~Q5·Q8은 원문 사실 그대로. Q6은 태국 노선 전용 문구를 베트남 독자용 일반 사실로 교체, Q7은 태국 국적 기준 문장을 제거해 국적 특정 없는 일반 안내로 수정(아래 주의).
 - **⚠ 베트남 노선 주의**: Phần chuyển tiền nước ngoài trong thân bài ko·en·th là số liệu dành riêng cho tuyến Hàn Quốc→Thái Lan (E9pay chuyển vào tài khoản Thái Lan 5.000 won/lần, Shinhan Bank chuyển tiền 100 baht, tỷ giá baht Thái phiên thứ 764 của KB…). Độc giả tiếng Việt cần tuyến Hàn Quốc→Việt Nam. Từ điển vi (vi.calculators.json) hiện đã dịch nguyên phần tuyến Thái Lan sang tiếng Việt (có chữ baht và số liệu Thái Lan) — tuyệt đối không phát hành nguyên các mục đó cho /vi/.
   - 재사용 가능한 확인 사실: Hanpass: phí từ miễn phí đến tối đa 5.000 won/lần (khác theo quốc gia và phương thức nhận, xem trong ứng dụng), trung bình khoảng 3 phút, không phí trung gian·nhận tiền / WireBarley: theo báo cáo 08-09-2026, chuyển từ Hàn Quốc từ 500.000 won được miễn phí, dưới 500.000 won tối đa 5.000 won; từ Hàn Quốc chuyển đến Trung Quốc·Thái Lan·Ấn Độ xử lý thời gian thực (báo cáo) / SentBe: người nước ngoài và người quốc tịch Hàn Quốc không cư trú hạn mức 5.000 USD/lần · 50.000 USD/năm / Wise: không thể chuyển trực tiếp từ tài khoản ngân hàng won Hàn Quốc ra ngoại tệ / Chi phí chuyển tiền gồm 3 phần: phí + chênh lệch tỷ giá (spread) + phí nhận tiền → so sánh số tiền nhận cuối cùng·tỷ giá hiệu quả
-  - 발행 전 재확인: Xác nhận lại trang phí·hạn mức·tỷ giá chính thức của từng dịch vụ (Hanpass·WireBarley·E9pay·SentBe·ngân hàng) cho tuyến Hàn Quốc→Việt Nam trước khi phát hành, và thay bảng tuyến Thái Lan trong thân bài vi bằng số liệu tuyến Việt Nam / Chưa có số liệu phí/hạn mức tuyến Việt Nam của E9pay / Chưa có số liệu phí/tỷ giá tuyến Việt Nam của từng ngân hàng (Kỳ 764 của KB là theo baht Thái nên phải xóa)
+  - 발행 전 재확인: Xác nhận lại trang phí·hạn mức·tỷ giá chính thức của từng dịch vụ (Hanpass·WireBarley·E9pay·SentBe·ngân hàng) cho tuyến Hàn Quốc→Việt Nam trước khi phát hành, và thay bảng tuyến Thái Lan trong thân bài vi bằng số liệu tuyến Việt Nam / Chưa có số liệu phí/hạn mức tuyến Việt Nam của E9pay / Chưa có số liệu phí/tỷ giá tuyến Việt Nam của từng ngân hàng (Kỳ 764 của KB là theo baht Thái nên phải xóa) / Thay 4 nguồn chỉ dùng cho tuyến Hàn Quốc→Thái Lan đã tách sang excludedThailandSources (WireBarley Thailand·Hanpass Thailand·tỷ giá baht Thái của KB·Shinhan 100 baht) bằng trang chính thức tuyến Việt Nam, và thay cả bảng chuyển tiền trong thân bài
   - 상태: FAQ Q6 và meta description của vi chỉ viết bằng các sự thật chung đã xác nhận. Chưa điền số liệu tuyến Việt Nam thì không phát hành bảng chuyển tiền trong thân bài vi, và không dịch nguyên bảng giá ko/en/th để dùng.
-- **주의 문구 6개**·**공식 출처 49개**(원문 그대로, 베트남 노선 아님)
+- **관련 vi 가이드 5개**: [So sánh eSIM Hàn Quốc — giá và cách kích hoạt](/vi/esim-korea) / [Sân bay Incheon đến Seoul — chọn phương tiện theo giờ hạ cánh](/vi/incheon-airport-to-seoul) / [Cửa hàng tiện lợi Hàn Quốc — mua và nạp T-money, hoàn thuế ngay](/vi/korea-convenience-store-guide) / [Hướng dẫn hoàn thuế mua sắm Hàn Quốc — Olive Young, miễn thuế](/vi/korea-shopping-tax-refund) / [Korea Grand Sale 2027 — 53 ngày ưu đãi cho khách quốc tế](/vi/korea-grand-sale-2027)
+- **관련 vi 계산기 0개**: 없음(vi 계산기 페이지 신설 전까지 비움)
+- **주의 문구 5개**·**공식 출처 45개**(원문 상속, 베트남 노선 수치 아님). 태국 노선 전용 출처 4건은 `excludedThailandSources`로 분리(베트남 노선 발행 전 VI-1 재확인 필요).
 
 ## 5. 반영 스니펫
 
@@ -266,6 +269,7 @@
 
 ```html
 <nav class="footer-guides" aria-label="Nội dung·hướng dẫn DPick.net">
+        <span class="fg-title">Nội dung DPick.net</span>
         <a href="/playground">Sân chơi</a>
         <a href="/recipe">Công thức</a>
         <a href="/hobby">Sở thích</a>
@@ -274,6 +278,7 @@
         <a href="/pickle">Lời mời Pickle · Muse</a>
       </nav>
       <nav class="footer-guides" aria-label="Hướng dẫn nước ngoài·đời sống Hàn Quốc">
+        <span class="fg-title">Hướng dẫn nước ngoài·đời sống Hàn Quốc</span>
         <a href="/vi/calc/living-cost">Tính chi phí sinh hoạt một tháng ở Hàn Quốc</a>
         <a href="/vi/esim-korea">So sánh eSIM Hàn Quốc</a>
         <a href="/korea-transport">Sân bay Incheon → Seoul: giao thông·thẻ giao thông</a>
@@ -285,9 +290,10 @@
       </nav>
 ```
 
+- `fg-title` 섹션 제목 2줄(`Nội dung DPick.net`·`Hướng dẫn nước ngoài·đời sống Hàn Quốc`)을 포함해 라이브 `/vi/` footer와 같은 구조다(2027-01-01 확인). 통째 교체용으로 써도 제목이 사라지지 않는다.
 - 치환 6건: `/calc/living-cost`→`/vi/calc/living-cost` / `/esim-korea`→`/vi/esim-korea` / `/incheon-airport-to-seoul`→`/vi/incheon-airport-to-seoul` / `/korea-shopping-tax-refund`→`/vi/korea-shopping-tax-refund` / `/korea-convenience-store-guide`→`/vi/korea-convenience-store-guide` / `/korea-grand-sale-2027`→`/vi/korea-grand-sale-2027`
 - 유지(2차 팩 대기) 3건: `/korea-transport`(Sân bay Incheon → Seoul: giao thông·thẻ giao thông) / `/korea-travel-insurance`(Bảo hiểm du lịch Hàn Quốc) / `/start-korea`(Danh sách kiểm tra 90 ngày đầu tại Hàn Quốc)
-- 라벨 수정: `/incheon-airport-to-seoul` "Sân bay Seoul → Seoul hướng dẫn du lịch"→"Hướng dẫn đi từ sân bay Incheon đến Seoul" / `/korea-shopping-tax-refund` "Hàn Quốc Mua sắm/Hoàn thuế"→"Mua sắm·hoàn thuế Hàn Quốc"
+- 라벨 수정: `/incheon-airport-to-seoul` "Sân bay Seoul → Seoul hướng dẫn du lịch"→"Hướng dẫn đi từ sân bay Incheon đến Seoul" / `/korea-shopping-tax-refund` "Hàn Quốc Mua sắm/Hoàn thuế"→"Mua sắm·hoàn thuế Hàn Quốc" / `/korea-transport` "Giao thông·thẻ giao thông sân bay Incheon→Seoul"→"Sân bay Incheon → Seoul: giao thông·thẻ giao thông"
 
 ### 5-6. `/vi/` 홈 "Hướng dẫn du lịch·đời sống Hàn Quốc" 허브 섹션
 
@@ -310,16 +316,17 @@
 
 - 위치: `/vi/ home — inside <main>, after the feed and before <footer class="site-footer">`
 - CSS: `.vi-guide-hub .vi-guide-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px} .vi-guide-card{display:flex;flex-direction:column;gap:4px;padding:16px;border-radius:16px;background:var(--card,#fff);border:1px solid var(--line,#e5e7eb);text-decoration:none} .vi-guide-card strong{font-size:16px} .vi-guide-card span{font-size:13px;color:var(--muted,#6b7280)} (기존 홈 카드 토큰에 맞춰 조정)`
-- 홈 언어 전환 바(감사 P2-3): `<nav class="mp-langbar" aria-label="Ngôn ngữ"><a href="/" hreflang="ko" lang="ko">한국어</a><a href="/en/" hreflang="en" lang="en">English</a><a href="/th/" hreflang="th" lang="th">ไทย</a><a href="/vi/" hreflang="vi" lang="vi" aria-current="page">Tiếng Việt</a></nav>`
+- 홈 언어 전환 바(감사 P2-3): `<nav class="mp-langbar" aria-label="Ngôn ngữ"><a href="/" hreflang="ko" lang="ko">한국어</a><a href="/th/" hreflang="th" lang="th">ไทย</a><a href="/en/" hreflang="en" lang="en">English</a><a href="/vi/" hreflang="vi" lang="vi" aria-current="page">Tiếng Việt</a></nav>`
 
 ## 6. 검증
 
 - **title ≤60·description ≤155**: /vi/esim-korea 53/141, /vi/incheon-airport-to-seoul 59/140, /vi/korea-convenience-store-guide 60/134, /vi/korea-shopping-tax-refund 56/147, /vi/korea-grand-sale-2027 59/154, /vi/calc/living-cost 58/154
 - **JSON-LD**: Article·BreadcrumbList·FAQPage 6개 페이지 모두 생성, FAQ 문항 수 /vi/esim-korea:7, /vi/incheon-airport-to-seoul:7, /vi/korea-convenience-store-guide:7, /vi/korea-shopping-tax-refund:7, /vi/korea-grand-sale-2027:8, /vi/calc/living-cost:8
 - **hreflang**: 신규 6개 + 기존 패치 18개, 코드 순서 `ko·th·en·vi·x-default` (ja·zh 팩 반영 시 ja·zh를 vi 앞에) — 역방향 누락 0 구조.
-- **금지어**: 0건 0 (가격 단정·내부 명칭 19개, 금지 주제 계열 9개, 거주지명 6개 검사)
+- **금지어**: 0건 0 (가격 단정·내부 명칭 19개, 금지 주제 계열 9개, 거주지명 5개 검사)
+- **거주지명(영문)**: Gwangju·gjcity 검사 1건 — `livingCost.sources[8]` Gwangju City(공공기관 출처, 라이브 `/en/calc/living-cost` 상속) 1건만 예외로 명시. 거주지 노출 아님.
 - **PII**: 이메일 0·휴대전화 0·주민번호 0
-- **검사 범위**: 발행될 vi 문안 전체(가이드 5종 메타·본문·표·FAQ·출처 이름 + living-cost 스펙 + vi 스니펫 라벨) (75830자)
+- **검사 범위**: 발행될 vi 문안 전체(가이드 5종 메타·본문·표·FAQ·출처 이름 + living-cost 스펙 + vi 스니펫 라벨) (75968자)
 - **CDN 일치**: 푸시 후 raw@commit·jsDelivr@commit·jsDelivr@main·GitHub Pages 4경로 sha256 일치, `manifest.json` sha256 불변 확인 → `push_result.json`·`cdn_verification.json`
 
 ### 발견·수정 권장 (이 팩 범위 밖)
@@ -331,7 +338,7 @@
 
 ## 7. 열린 것
 
-- **VI-1** living-cost 해외송금 섹션 베트남 노선 수치 재확인(공식 페이지) — ['Xác nhận lại trang phí·hạn mức·tỷ giá chính thức của từng dịch vụ (Hanpass·WireBarley·E9pay·SentBe·ngân hàng) cho tuyến Hàn Quốc→Việt Nam trước khi phát hành, và thay bảng tuyến Thái Lan trong thân bài vi bằng số liệu tuyến Việt Nam', 'Chưa có số liệu phí/hạn mức tuyến Việt Nam của E9pay', 'Chưa có số liệu phí/tỷ giá tuyến Việt Nam của từng ngân hàng (Kỳ 764 của KB là theo baht Thái nên phải xóa)']
+- **VI-1** living-cost 해외송금 섹션 베트남 노선 수치 재확인(공식 페이지) — ['Xác nhận lại trang phí·hạn mức·tỷ giá chính thức của từng dịch vụ (Hanpass·WireBarley·E9pay·SentBe·ngân hàng) cho tuyến Hàn Quốc→Việt Nam trước khi phát hành, và thay bảng tuyến Thái Lan trong thân bài vi bằng số liệu tuyến Việt Nam', 'Chưa có số liệu phí/hạn mức tuyến Việt Nam của E9pay', 'Chưa có số liệu phí/tỷ giá tuyến Việt Nam của từng ngân hàng (Kỳ 764 của KB là theo baht Thái nên phải xóa)', 'Thay 4 nguồn chỉ dùng cho tuyến Hàn Quốc→Thái Lan đã tách sang excludedThailandSources (WireBarley Thailand·Hanpass Thailand·tỷ giá baht Thái của KB·Shinhan 100 baht) bằng trang chính thức tuyến Việt Nam, và thay cả bảng chuyển tiền trong thân bài']
 - **VI-2** korea-transport · korea-travel-insurance · start-korea 3종 vi 확장은 2차 팩 — 이번 footer·허브는 404 방지를 위해 이 3개 링크를 한국어 URL로 유지한다.
 - **VI-3** ja·zh·vi 확장 팩 hreflang 교차 — ja·zh·vi 세 팩이 같은 사이트맵에 함께 들어오면 각 페이지 hreflang·사이트맵 순서를 ko·th·en·ja·zh·vi·x-default로 맞춘다. 단독 반영 시에는 각 팩의 vi(또는 ja·zh) 줄만 추가.
 - **VI-4** 그랜드세일 전용 템플릿에 mp-langbar 없음 — vi 그랜드세일 페이지에 언어 전환 컴포넌트를 신설하고 기존 ko/en/th 그랜드세일 페이지에도 추가.
