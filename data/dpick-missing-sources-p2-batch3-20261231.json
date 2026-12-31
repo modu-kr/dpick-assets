@@ -1,0 +1,2082 @@
+{
+ "schema": "dpick-patch/missing-sources-p2-pack-v1",
+ "kind": "missing-sources-p2-batch3",
+ "batch": 3,
+ "title": "디픽넷 출처(sources) 없는 P2 기사 3차 공식 출처 보강 팩 (2026-12-31)",
+ "site": "https://dpick.net",
+ "generatedAtKst": "2026-12-31 19:23 KST",
+ "verifiedAtKst": "2026-12-31 19:22 KST",
+ "author": "디픽넷 편집팀",
+ "status": "staged-for-dev (스테이징 보강안 · 라이브 articles.json / manifest.json 무변경)",
+ "source": {
+  "liveArticlesUrl": "https://dpick.net/data/articles.json",
+  "liveArticlesHttp": 200,
+  "liveArticlesSha256": "a98571689d5c1bb42d70f54cb9b410e2b307a0deca15a6b39b0c42828adfb1ba",
+  "updatedAt": "2026-12-31T08:31:39Z",
+  "generatedAtKst": "2026-12-21 13:55 KST",
+  "articleCount": 447,
+  "fetchedAtKst": "2026-12-31 19:23 KST",
+  "triageFile": "data/dpick-missing-sources-triage-20261231.json",
+  "triageCommit": "6ab7c9f3e00cd6df5cc2d28d79fe85967ae61f3a",
+  "triageSha256": "3073d1f0a2ddc8bab7244f9da4743456394681b91cf7498fa1b2eaf83a4a4ef4",
+  "triageBuildSnapshotSha256": "d96da2589f161f51b6a4768f34328b8880ca9cda152cf0e2826aef64e3f36c36",
+  "triageBuildSnapshotNote": "분류 문서(6ab7c9f3)는 444편 스냅샷(d96da258…) 기준으로 작성됐고, 이 팩은 2026-12-31 17:31 KST 갱신된 라이브 447편(a9857168…)의 현재 상태를 기준으로 한다. 선정 10편은 두 스냅샷 모두에서 sources 0건·P2로 동일하다.",
+  "previousPacks": [
+   "data/dpick-missing-sources-p1-batch1-20261231.json (commit 8f6310b670)",
+   "data/dpick-missing-sources-p1-batch2-20261231.json (commit 43ee0a1f55)",
+   "data/dpick-missing-sources-p1-batch3-20261231.json (commit 7cd2d560a4)",
+   "data/dpick-missing-sources-p1-batch4-20261231.json (commit bc232c906c)",
+   "data/dpick-missing-sources-p2-batch1-20261231.json (commit e6a2374069)",
+   "data/dpick-missing-sources-p2-batch2-20261231.json (commit c1c651bbc0)"
+  ],
+  "thinExpandBatches": [
+   "1차: commit 63f72b6737, 5편",
+   "2차: commit b7709eef94, 5편",
+   "3차: commit 96992a0efc, 5편",
+   "4차: commit 4696435e4d, 5편",
+   "5차: commit 4277900dc3, 5편",
+   "6차: commit 0ec3897249, 5편",
+   "7차: commit 27ba5dcb44, 5편",
+   "8차: commit ee3979c35c, 5편",
+   "9차: commit b19e1e8227, 5편",
+   "10차: commit 72f9d7ef9b, 5편",
+   "11차: commit bbe0d336b7, 1편"
+  ],
+  "auditRef": "data/dpick-adsense-readiness-audit-20261231.json (articles.sources.articlesWithoutSources = 136)"
+ },
+ "policy": {
+  "scope": "라이브 기사·manifest 는 수정하지 않는다. 기사 id 별로 sources 바닥 패치(sourcesPatch)만 제출한다.",
+  "sources": "본문 수치·일정·요금·제도에 대응하는 1차 공공·공식 출처만 사용. 전 URL curl HTTP 200·페이지 키워드 실측 확인, checkedAtKst 및 기준일 명시. 한국 공공기관·지자체(.go.kr, 한국관광공사·코레일·강릉시 버스정보시스템), 해외 공공·공식 기관(베트남 국가관광청·카인호아성·베트남항공·태국 기상청·AOT 푸껫공항·태국 관광청 뉴스룸·오이타현·유후시·다자이후텐만구·일본 디지털청·오사카 주유패스·오사카성 천수각·아베노 하루카스·태국 왕실재산국 The Grand Palace·미국 NIH ODS), 기업·시설 공식 페이지(Phuket Smart Bus·벳부지옥조합·Chao Phraya Princess·Airalo·Doctor’s Best·Lutemax·Thorne)만 사용(언론사·커뮤니티·제휴 링크 0건).",
+  "perArticle": "기사당 최소 2건 이상 (이번 배치는 3~4건, 합계 38건, 고유 URL 34개).",
+  "noOverlap": "P1 출처 보강 팩 1~4차(31편), P2 1차 팩(e6a23740, 10편), P2 2차 팩(c1c651bb, 10편), 애드센스 짧은 기사 보강 thin-expand 1~11차 기사 id 와 중복 0건. P2 잔여 38건(shop 23·travel 13·issue 2) 중 travel 7건·shop 3건을 선정하고, 나머지 28건(shop 20·travel 6·issue 2)은 다음 배치로 남겼다.",
+  "compliance": "금지 언론사 0건 · 내부 명칭 0건 · 엔터테인먼트/타임 계열 0건 · 가격 과장 표현 0건 · PII 0건."
+ },
+ "selection": {
+  "criteria": "data/dpick-missing-sources-triage-20261231.json 의 P2(공식 판매처·기관 확인 필요) 83건이 모집단이다. 이 중 라이브에 sources 가 이미 채워진 24건과, P2 잔여 59건 중 thin-expand 11차가 다룬 1건(dpick-issue-20261220-07)을 제외한 58건에서, P2 1차 팩(e6a23740) 10건과 P2 2차 팩(c1c651bb) 10건을 뺀 38건(shop 23·travel 13·issue 2)이 이번 배치 후보다. 이 가운데 (1) 한국어 색인(index) 기사, (2) 본문의 수치·일정·요금·규정이 1차 공공·공식 출처로 실측 검증 가능한 기사, (3) travel 우선 + 검증 가능한 shop 이라는 배치 주제에 따라 travel 7건(강릉·나트랑·푸껫·후쿠오카/유후인·오사카 주유패스 EN·방콕 체크리스트 KO·방콕 호텔·크루즈 EN)과 shop 3건(아이허브 비타민C·D3, 오메가3·루테인, 마그네슘·비타민B군)을 선정했다.",
+  "poolP2": 83,
+  "poolP2ByKind": {
+   "issue": 23,
+   "shop": 31,
+   "travel": 29
+  },
+  "p2AlreadyWithLiveSources": 24,
+  "p2RemainingWithoutSources": 59,
+  "p2RemainingByKind": {
+   "issue": 12,
+   "shop": 23,
+   "travel": 24
+  },
+  "excludedOverlapWithThinExpand": [
+   "dpick-issue-20261220-07"
+  ],
+  "excludedPreviousPacks": {
+   "batch1": [
+    "dpick-issue-20261223-06",
+    "dpick-issue-20261223-04",
+    "dpick-issue-20261222-09",
+    "dpick-issue-20261222-06",
+    "dpick-issue-20261220-05",
+    "dpick-issue-20261221-04"
+   ],
+   "batch2": [
+    "dpick-coupang-20261220-05-bullsone-coolant-3l",
+    "dpick-ali-batch2-20261220-03-ugreen-100w-gan-6in1-desktop-charger",
+    "dpick-coupang-winter-20261221-04-philips-hd9318-cordless-kettle",
+    "dpick-coupang-winter-20261221-07-shinil-sehw800s-quartz-heater",
+    "dpick-finance-tips-20261220-01-yearend-card-rent-medical",
+    "dpick-finance-tips-20261220-02-isa-2026-2027",
+    "dpick-finance-tips-20261220-04-severance-irp",
+    "dpick-finance-tips-20261220-05-acqtax-first-home-newlywed"
+   ],
+   "batch3": [
+    "korea-net-salary-severance-calculator-2026",
+    "korea-net-salary-severance-calculator-2026-en",
+    "korea-net-salary-severance-calculator-2026-th",
+    "korea-online-shopping-foreigner-checklist",
+    "korea-online-shopping-foreigner-checklist-en",
+    "korea-online-shopping-foreigner-checklist-th",
+    "korea-severance-pay-minimum-wage-calculator-en",
+    "korea-severance-pay-minimum-wage-calculator-th",
+    "korea-housing-acquisition-tax-calculator-en",
+    "korea-housing-acquisition-tax-calculator-th"
+   ],
+   "batch4": [
+    "dpick-issue-20261220-03",
+    "dpick-issue-20261220-09",
+    "dpick-issue-20261223-02",
+    "dpick-issue-20261223-05",
+    "dpick-original-20261220-winter-car-care",
+    "dpick-finance-tips-20261220-03-deposit-100m-split",
+    "dpick-original-20261221-lunch-tip"
+   ]
+  },
+  "excludedPreviousP2Batch1": [
+   "dpick-issue-20261220-02",
+   "dpick-issue-20261220-04",
+   "dpick-issue-20261220-06",
+   "dpick-issue-20261220-08",
+   "dpick-issue-20261222-10",
+   "dpick-travel-batch2-20261220-01-seoul-winter-hotel-arex-esim",
+   "dpick-travel-batch2-20261220-02-jeju-winter-tangerine-hallasan",
+   "dpick-travel-batch2-20261220-05-sapporo-snow-festival-biei-tour",
+   "dpick-inbound-kr-20261220-01-busan-winter-sea-blueline-gwangalli",
+   "dpick-inbound-kr-20261220-03-seoul-palace-hanbok-bukchon-insadong"
+  ],
+  "excludedPreviousP2Batch2": [
+   "dpick-issue-20261222-07",
+   "dpick-issue-20261223-03",
+   "dpick-issue-20261221-06",
+   "dpick-issue-20261221-09",
+   "dpick-agoda-winter-20261221-03-pyeongchang-monayongpyeong-ski-resort",
+   "dpick-inbound-kr-20261220-02-gangwon-winter-nami-island-ski-daytrip",
+   "dpick-inbound-kr-20261220-04-seongsu-coex-seoul-shopping-esim-pass",
+   "dpick-agoda-winter-20261221-02-sokcho-seorak-onsen-winter-sea",
+   "dpick-agoda-winter-20261221-04-okinawa-winter-family-resort",
+   "dpick-travel-batch2-20261220-04-danang-hoian-resort-banahill"
+  ],
+  "excludedExpandedBatches": {
+   "1차": {
+    "commit": "63f72b6737",
+    "count": 5,
+    "ids": [
+     "dpick-issue-20261230-trend-01",
+     "dpick-issue-20261230-trend-03",
+     "dpick-issue-20261230-trend-04",
+     "dpick-issue-20261230-trend-05",
+     "dpick-issue-20261230-trend-09"
+    ]
+   },
+   "2차": {
+    "commit": "b7709eef94",
+    "count": 5,
+    "ids": [
+     "dpick-mag-20261226-1900-2027-national-scholarship-jan7-5bracket",
+     "dpick-festival-20261226-batch3-gyeongbuk-buncheon-santa-village",
+     "dpick-festival-20261226-batch1-gyeonggi-morningcalm-five-color-light-garden",
+     "dpick-mag-20261226-2100-2027-yearend-academy-fee-night-allowance",
+     "dpick-mag-20261225-0900-jeonse-loan-guarantee-ratio-2027"
+    ]
+   },
+   "3차": {
+    "commit": "96992a0efc",
+    "count": 5,
+    "ids": [
+     "dpick-issue-20261221-07",
+     "dpick-issue-20261221-02",
+     "dpick-issue-20261221-03",
+     "dpick-issue-20261221-01",
+     "dpick-ali-20261220-05-timemore-basic3-coffee-scale"
+    ]
+   },
+   "4차": {
+    "commit": "4696435e4d",
+    "count": 5,
+    "ids": [
+     "dpick-issue-20261221-05",
+     "dpick-issue-20261230-trend-06",
+     "dpick-issue-20261230-trend-07",
+     "dpick-issue-20261222-01",
+     "dpick-issue-20261226-07"
+    ]
+   },
+   "5차": {
+    "commit": "4277900dc3",
+    "count": 5,
+    "ids": [
+     "dpick-issue-20261223-01",
+     "dpick-issue-20261226-02",
+     "dpick-issue-20261229-04",
+     "dpick-issue-20261222-02",
+     "dpick-issue-20261220-01"
+    ]
+   },
+   "6차": {
+    "commit": "0ec3897249",
+    "count": 5,
+    "ids": [
+     "dpick-issue-20261222-03",
+     "dpick-issue-20261222-08",
+     "dpick-issue-20261222-05",
+     "dpick-travel-20261220-04-taipei-101-maokong",
+     "dpick-travel-20261220-05-singapore-uss-night-safari"
+    ]
+   },
+   "7차": {
+    "commit": "27ba5dcb44",
+    "count": 5,
+    "ids": [
+     "dpick-ali-20261220-03-baseus-bowie-mc2-air",
+     "dpick-ali-20261220-01-baseus-45w-powerbank",
+     "dpick-coupang-20261220-03-xiaomi-mini-vacuum-ssxcq01xy",
+     "dpick-coupang-20261220-06-philips-na220-airfryer",
+     "dpick-ali-20261220-02-etenwolf-zephyr-s3-inflator"
+    ]
+   },
+   "8차": {
+    "commit": "ee3979c35c",
+    "count": 5,
+    "ids": [
+     "dpick-travel-20261220-01-tokyo-disney-winter",
+     "dpick-travel-20261220-02-osaka-amazing-pass",
+     "dpick-travel-20261220-03-bangkok-chaophraya-cruise",
+     "dpick-issue-20261229-02",
+     "dpick-coupang-20261220-04-morui-tl30t-powerbank"
+    ]
+   },
+   "9차": {
+    "commit": "b19e1e8227",
+    "count": 5,
+    "ids": [
+     "dpick-issue-20261222-06",
+     "dpick-issue-20261221-04",
+     "dpick-recipe-20261230-16-yeongeunjorim",
+     "dpick-original-20261220-year-end-checklist",
+     "dpick-coupang-20261220-05-bullsone-coolant-3l"
+    ]
+   },
+   "10차": {
+    "commit": "72f9d7ef9b",
+    "count": 5,
+    "ids": [
+     "dpick-ali-20261220-04-doco-high-speed-hairdryer",
+     "dpick-coupang-20261220-02-homeplanet-humidifier-4l",
+     "dpick-coupang-winter-20261221-02-anotherd-peach-fleece-pajama",
+     "dpick-issue-20261222-04",
+     "dpick-issue-20261224-10"
+    ]
+   },
+   "11차": {
+    "commit": "bbe0d336b7",
+    "count": 1,
+    "ids": [
+     "dpick-issue-20261220-07"
+    ]
+   }
+  },
+  "overlapWithPreviousPacks": 0,
+  "overlapWithPreviousP2Batch1": 0,
+  "overlapWithPreviousP2Batch2": 0,
+  "overlapWithExpandedBatches": 0,
+  "selectablePoolAfterExclusion": 58,
+  "remainingAfterPreviousP2Batch2": 38,
+  "remainingAfterPreviousP2Batch2ByKind": {
+   "issue": 2,
+   "shop": 23,
+   "travel": 13
+  },
+  "selected": [
+   "dpick-agoda-winter-20261221-01-gangneung-winter-sea-oceanview",
+   "dpick-agoda-winter-20261221-05-nhatrang-winter-resort",
+   "dpick-agoda-winter-20261221-06-phuket-winter-beach-resort",
+   "dpick-travel-batch2-20261220-03-fukuoka-yufuin-onsen-ryokan",
+   "osaka-amazing-pass-guide-en",
+   "bangkok-trip-checklist-hotel-cruise-esim",
+   "bangkok-hotel-chaophraya-dinner-cruise-en",
+   "dpick-iherb-20261220-01-winter-immunity-vitamin-c-d3",
+   "dpick-iherb-20261220-02-omega3-retg-eye-lutein",
+   "dpick-iherb-20261220-05-office-fatigue-magnesium-b-complex"
+  ],
+  "selectedCount": 10,
+  "selectedByKind": {
+   "travel": 7,
+   "shop": 3
+  },
+  "selectedByLang": {
+   "ko": 8,
+   "en": 2
+  },
+  "deferredToNextBatchCount": 28,
+  "deferredToNextBatchByKind": {
+   "issue": 2,
+   "shop": 20,
+   "travel": 6
+  },
+  "deferredToNextBatchIds": [
+   "dpick-issue-20261220-10",
+   "dpick-issue-20261221-08",
+   "dpick-coupang-20261220-01-hanil-hl-d205-electric-blanket",
+   "dpick-ali-batch2-20261220-01-magcubic-hy300-pro-projector",
+   "dpick-iherb-20261220-03-probiotics-gut-immunity",
+   "dpick-adpick-20261220-03-gmarket-bulk-essentials",
+   "dpick-ali-batch2-20261220-02-utrai-1500a-jump-starter-air-pump",
+   "dpick-iherb-20261220-04-collagen-winter-skin",
+   "dpick-adpick-20261220-04-11st-winter-appliances-overseas-shopping",
+   "dpick-adpick-20261220-05-ssg-shinsegae-premium-food-gift",
+   "dpick-ali-batch2-20261220-04-homefish-usb-mug-warmer-coaster",
+   "dpick-ali-batch2-20261220-05-moslighting-9900-camping-lantern",
+   "dpick-coupang-winter-20261221-01-alorikorea-wm503-handwarmer",
+   "dpick-adpick-batch2-20261221-01-himart-winter-heating-appliances",
+   "dpick-adpick-batch2-20261221-02-emart-homeparty-mealkit-grocery",
+   "dpick-adpick-batch2-20261221-03-gmarket-desk-setup-digital-life-gadgets",
+   "dpick-adpick-batch2-20261221-04-lotteon-winter-skincare-gift-sets",
+   "dpick-adpick-batch2-20261221-05-yes24-2027-diary-selfhelp-finance-books",
+   "dpick-coupang-winter-20261221-03-ufa-ekw915ws-waffle-maker",
+   "dpick-coupang-winter-20261221-05-relaxspa-j230-neck-massager",
+   "dpick-coupang-winter-20261221-06-hululu-heated-car-seat",
+   "dpick-coupang-winter-20261221-08-analog-tv-christmas-ornament-lamp",
+   "dpick-adpick-20261220-01-tripcom-winter-flight-hotel",
+   "dpick-adpick-20261220-02-kkday-japan-southeast-asia-tickets-tours",
+   "bangkok-trip-checklist-hotel-cruise-esim-en",
+   "bangkok-trip-checklist-hotel-cruise-esim-th",
+   "bangkok-hotel-chaophraya-dinner-cruise-th",
+   "osaka-amazing-pass-guide-th"
+  ],
+  "excludedNote": "P1 팩 1~4차(31편), P2 1차 팩(e6a23740, 10편), P2 2차 팩(c1c651bb, 10편), thin-expand 1~11차 기사 id 전부와 기계적으로 대조해 선정 10건은 겹침 0건이다. P2 83건 중 24건은 라이브에 sources 가 이미 채워져 있고, 59건 중 thin-expand 11차가 다룬 1건을 제외한 58건에서 P2 1·2차 팩이 20건을 가져간 뒤 남은 38건에서 이번 배치 10건을 골랐다. 나머지 28건(shop 20·travel 6·issue 2)은 다음 P2 배치 후보로 남긴다."
+ },
+ "summary": {
+  "selectedCount": 10,
+  "totalSources": 38,
+  "perArticleSources": {
+   "dpick-agoda-winter-20261221-01-gangneung-winter-sea-oceanview": 4,
+   "dpick-agoda-winter-20261221-05-nhatrang-winter-resort": 4,
+   "dpick-agoda-winter-20261221-06-phuket-winter-beach-resort": 4,
+   "dpick-travel-batch2-20261220-03-fukuoka-yufuin-onsen-ryokan": 4,
+   "osaka-amazing-pass-guide-en": 4,
+   "bangkok-trip-checklist-hotel-cruise-esim": 4,
+   "bangkok-hotel-chaophraya-dinner-cruise-en": 4,
+   "dpick-iherb-20261220-01-winter-immunity-vitamin-c-d3": 3,
+   "dpick-iherb-20261220-02-omega3-retg-eye-lutein": 4,
+   "dpick-iherb-20261220-05-office-fatigue-magnesium-b-complex": 3
+  },
+  "uniqueSourceUrls": 34,
+  "sourceUrlsHttp200": "34/34",
+  "sourceKeywordsFound": "34/34",
+  "complianceErrors": 0,
+  "manifestTouched": false
+ },
+ "unverifiedSourceCandidates": [
+  {
+   "articleId": "dpick-travel-batch2-20261220-03-fukuoka-yufuin-onsen-ryokan",
+   "organization": "JR Kyushu (jrkyushu.co.jp)",
+   "reason": "유후인노모리 공식 페이지가 HTTP 403(Access Denied)으로 차단되어 사용하지 못했고, 대신 오이타현 관광 공식 사이트의 유후인노모리·유후인 코스 기사로 검증했다."
+  },
+  {
+   "articleId": "dpick-agoda-winter-20261221-05-nhatrang-winter-resort",
+   "organization": "ACV 베트남공항공사(acv.vn)",
+   "reason": "깜란공항 소개 페이지 접속 응답 없음(000) — 베트남항공 공식 여행 가이드로 같은 35km·18번 버스 정보를 확인했다."
+  },
+  {
+   "articleId": "dpick-agoda-winter-20261221-06-phuket-winter-beach-resort",
+   "organization": "태국 관광청(tourismthailand.org)",
+   "reason": "지역·명소 페이지가 HTTP 403(Cloudflare) — TAT 뉴스룸(2025-07-11)과 AOT 푸껫공항 공식 페이지로 대체했다."
+  },
+  {
+   "articleId": "dpick-iherb-20261220-01-winter-immunity-vitamin-c-d3",
+   "organization": "iHerb 제품 페이지(61865·70316)",
+   "reason": "HTTP 403(Cloudflare 봇 차단)으로 제품 페이지 원문을 검증하지 못해, USP·함량 기준은 NIH ODS 공식 팩트시트 3건으로 대체했다."
+  },
+  {
+   "articleId": "dpick-iherb-20261220-02-omega3-retg-eye-lutein",
+   "organization": "Sports Research 공식 페이지(sportsresearch.com)",
+   "reason": "HTTP 429(Vercel 보안 검사)으로 차단되어 사용하지 못했고, 대신 Doctor’s Best 공식 제품 페이지와 Lutemax 공식 페이지, NIH ODS 오메가3 팩트시트로 검증했다."
+  },
+  {
+   "articleId": "dpick-travel-batch2-20261220-03-fukuoka-yufuin-onsen-ryokan",
+   "organization": "Visit Japan Web (vjw-lp.digital.go.jp)",
+   "reason": "기존 안내 도메인 접속 실패(000) — 디지털청 공식 서비스 페이지(services.digital.go.jp)로 대체했다."
+  }
+ ],
+ "articles": [
+  {
+   "id": "dpick-agoda-winter-20261221-01-gangneung-winter-sea-oceanview",
+   "url": "https://dpick.net/articles/dpick-agoda-winter-20261221-01-gangneung-winter-sea-oceanview",
+   "lang": "ko",
+   "kind": "travel",
+   "category": "여행",
+   "title": "강릉 겨울바다 오션뷰 호캉스 1박 2일, 정동진 해돋이와 안목 커피 한 잔",
+   "publishedAt": "2026-12-21T01:00:00Z",
+   "triagePriority": "P2",
+   "triageReasonCode": "TRAVEL_OFFICIAL_CHECK",
+   "apply": "id로 라이브 기사를 찾아 sourcesPatch.sources[] 를 sources 필드에 병합하고 checkedAtKst 를 sourcesPatch.checkedAtKst 로 설정(본문·이미지·제목 등 다른 필드는 변경하지 않는다)",
+   "changedFields": [
+    "sources",
+    "checkedAtKst"
+   ],
+   "before": {
+    "sources": 0,
+    "checkedAtKst": null,
+    "bodyCharsNoSpace": 1332,
+    "bodyCharsWithSpace": 1741,
+    "triageLengthNoSpace": 1332,
+    "thin": false
+   },
+   "after": {
+    "sources": 4,
+    "checkedAtKst": "2026-12-31 19:22 KST",
+    "bodyCharsNoSpace": 1332,
+    "bodyCharsWithSpace": 1741
+   },
+   "sourcesPatch": {
+    "id": "dpick-agoda-winter-20261221-01-gangneung-winter-sea-oceanview",
+    "sources": [
+     {
+      "organization": "한국관광공사 대한민국 구석구석",
+      "title": "정동진 (여행지) — 강원도 강릉시 강동면 정동진리 해돋이 명소",
+      "url": "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=68d7389a-8893-413d-97ce-c0862b0ff673",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 19:22 KST",
+      "usedFor": "정동진이 강원도 강릉시 강동면 정동진리에 위치한 '전국 제일 해돋이 명소'로, 새해 일출을 보러 오는 관광객이 많은 곳임을 확인"
+     },
+     {
+      "organization": "한국관광공사 대한민국 구석구석",
+      "title": "2027 정동진 해돋이 명소 총정리 — 일출시간, 해맞이 행사, 주요 프로그램, 주차장",
+      "url": "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=30cfc5ef-2ce4-40f7-8d17-b5ea3e690225",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 19:22 KST",
+      "usedFor": "정동진 모래시계공원 일대 해맞이 행사(2026-12-31~2027-01-01), 1월 1일 일출 예상 시각 오전 7시 39분경, 새해 첫날 해변 주변 도로 혼잡·주차 안내"
+     },
+     {
+      "organization": "강릉시 버스정보시스템",
+      "title": "강릉 버스정보시스템 — 배차시간표 (112번 모래시계공원행·113번)",
+      "url": "https://bis.gn.go.kr/schedule",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 19:22 KST",
+      "usedFor": "강릉역 건너편에서 정동진 방면으로 운행하는 112번(모래시계공원 방면)·113번 노선과 배차시간표 확인"
+     },
+     {
+      "organization": "한국철도공사(코레일) 보도자료",
+      "title": "한국철도, 8월 1일부터 열차운행체계 일부 개편 — KTX-이음 강릉선(서울~강릉) 운행",
+      "url": "https://info.korail.com/info/selectBbsNttView.do?bbsNo=199&integrDeptCode=&key=911&nttNo=7755&pageIndex=6&searchCnd=CN&searchCtgry=&searchKrwd=%EC%82%B0%EC%B2%9C",
+      "publishedDate": "2021-07-19",
+      "checkedAtKst": "2026-12-31 19:22 KST",
+      "usedFor": "차세대 고속열차 KTX-이음이 강릉선(서울~강릉)에 투입되며 기존 고속열차와 운행횟수·정차역·소요시간·운임이 동일하다는 안내"
+     }
+    ],
+    "checkedAtKst": "2026-12-31 19:22 KST"
+   }
+  },
+  {
+   "id": "dpick-agoda-winter-20261221-05-nhatrang-winter-resort",
+   "url": "https://dpick.net/articles/dpick-agoda-winter-20261221-05-nhatrang-winter-resort",
+   "lang": "ko",
+   "kind": "travel",
+   "category": "여행",
+   "title": "나트랑 겨울 휴양 리조트 3박 4일, 1월의 건기와 6km 해변 산책로",
+   "publishedAt": "2026-12-21T01:40:00Z",
+   "triagePriority": "P2",
+   "triageReasonCode": "TRAVEL_OFFICIAL_CHECK",
+   "apply": "id로 라이브 기사를 찾아 sourcesPatch.sources[] 를 sources 필드에 병합하고 checkedAtKst 를 sourcesPatch.checkedAtKst 로 설정(본문·이미지·제목 등 다른 필드는 변경하지 않는다)",
+   "changedFields": [
+    "sources",
+    "checkedAtKst"
+   ],
+   "before": {
+    "sources": 0,
+    "checkedAtKst": null,
+    "bodyCharsNoSpace": 1391,
+    "bodyCharsWithSpace": 1810,
+    "triageLengthNoSpace": 1391,
+    "thin": false
+   },
+   "after": {
+    "sources": 4,
+    "checkedAtKst": "2026-12-31 19:22 KST",
+    "bodyCharsNoSpace": 1391,
+    "bodyCharsWithSpace": 1810
+   },
+   "sourcesPatch": {
+    "id": "dpick-agoda-winter-20261221-05-nhatrang-winter-resort",
+    "sources": [
+     {
+      "organization": "베트남 국가관광청(Vietnam Tourism)",
+      "title": "Nha Trang — Vietnam Tourism (공식 관광 안내)",
+      "url": "https://vietnam.travel/place-to-go/south-central-coast-central-highlands/nha-trang/",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 19:22 KST",
+      "usedFor": "나트랑 우기가 9~12월, 베스트 시즌이 1~8월(건기)이며 깜란국제공항이 시내 남쪽 약 30km에 있다는 안내"
+     },
+     {
+      "organization": "베트남 국가관광청(Vietnam Tourism)",
+      "title": "7 reasons to visit Nha Trang — Vietnam Tourism",
+      "url": "https://vietnam.travel/node/563",
+      "publishedDate": "2018-01-29",
+      "checkedAtKst": "2026-12-31 19:22 KST",
+      "usedFor": "쩐푸 해변 약 7km 해변 산책로, 포나가르 참 탑(8세기 참족 유적), 머드 배스·온천, 나트랑만 섬 투어 등 주요 명소 소개"
+     },
+     {
+      "organization": "카인호아성 디지털 관광 플랫폼(Du lịch số Khánh Hòa)",
+      "title": "Route 18 Cam Ranh Airport – Nha Trang City Center — Dat Moi Bus",
+      "url": "https://dulichso.khanhhoa.gov.vn/en/article/route-18-cam-ranh-airport-nha-trang-city-center-dat-moi-bus-b9c",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 19:22 KST",
+      "usedFor": "18번 공항버스 깜란공항~나트랑 시내 구간 요금 50,000동/인, 소요 50~60분, 운행 노선 안내"
+     },
+     {
+      "organization": "베트남항공(Vietnam Airlines)",
+      "title": "Cam Ranh Airport — Vietnam Airlines travel guide",
+      "url": "https://www.vietnamairlines.com/vn/en/plan-book/travel/travel-guide/san-bay-cam-ranh",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 19:22 KST",
+      "usedFor": "깜란국제공항이 나트랑 시내에서 약 35km(차로 45~60분) 거리이며, 택시 250,000~350,000동·18번 버스 50,000동/인·50~60분 소요 안내"
+     }
+    ],
+    "checkedAtKst": "2026-12-31 19:22 KST"
+   }
+  },
+  {
+   "id": "dpick-agoda-winter-20261221-06-phuket-winter-beach-resort",
+   "url": "https://dpick.net/articles/dpick-agoda-winter-20261221-06-phuket-winter-beach-resort",
+   "lang": "ko",
+   "kind": "travel",
+   "category": "여행",
+   "title": "푸껫 겨울 휴양 리조트 3박 4일, 방타오 6km 해변과 안다만의 햇살",
+   "publishedAt": "2026-12-21T01:50:00Z",
+   "triagePriority": "P2",
+   "triageReasonCode": "TRAVEL_OFFICIAL_CHECK",
+   "apply": "id로 라이브 기사를 찾아 sourcesPatch.sources[] 를 sources 필드에 병합하고 checkedAtKst 를 sourcesPatch.checkedAtKst 로 설정(본문·이미지·제목 등 다른 필드는 변경하지 않는다)",
+   "changedFields": [
+    "sources",
+    "checkedAtKst"
+   ],
+   "before": {
+    "sources": 0,
+    "checkedAtKst": null,
+    "bodyCharsNoSpace": 1379,
+    "bodyCharsWithSpace": 1791,
+    "triageLengthNoSpace": 1379,
+    "thin": false
+   },
+   "after": {
+    "sources": 4,
+    "checkedAtKst": "2026-12-31 19:22 KST",
+    "bodyCharsNoSpace": 1379,
+    "bodyCharsWithSpace": 1791
+   },
+   "sourcesPatch": {
+    "id": "dpick-agoda-winter-20261221-06-phuket-winter-beach-resort",
+    "sources": [
+     {
+      "organization": "태국 기상청(Meteorological Department)",
+      "title": "Climatological Data of Thailand for 30 Year Period (1991-2020) — Station PHUKET (48564)",
+      "url": "https://ubonmet.tmd.go.th/files/MetInfo/climate_normal.pdf",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 19:22 KST",
+      "usedFor": "푸껫 관측소(48564) 1991~2020 평년값: 1월 평균 최고기온 33.0℃·평균 강수량 49.9mm·비 오는 날 5.6일, 2월 강수량 24.0mm·3.4일"
+     },
+     {
+      "organization": "태국 공항공사(AOT) 푸껫국제공항",
+      "title": "Smart Bus — Phuket International Airport (Public Bus Transportation)",
+      "url": "https://phuket.airportthai.co.th/service/transportation/detail/1175",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 19:22 KST",
+      "usedFor": "푸껫공항 스마트버스 100바트, 공항–방키안–수린–카말라–빠통–카론–카타–라와이 노선 안내"
+     },
+     {
+      "organization": "Phuket Smart Bus (Phuket City Development) 공식",
+      "title": "Phuket Smart Bus Timetable — Airport ⇄ Patong ⇄ Rawai",
+      "url": "https://www.phuketsmartbus.com/timetable",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 19:22 KST",
+      "usedFor": "스마트버스 공항~빠통·카론·카타·라와이 노선 정류장·시간표와 공항 방면 운행 안내"
+     },
+     {
+      "organization": "태국 관광청(TAT) 뉴스룸",
+      "title": "Phuket OneMap – A Convenient Guide to Getting Around by Public Bus",
+      "url": "https://www.tatnews.org/2025/07/phuket-onemap-a-convenient-guide-to-getting-around-by-public-bus/",
+      "publishedDate": "2025-07-11",
+      "checkedAtKst": "2026-12-31 19:22 KST",
+      "usedFor": "푸껫 스마트버스 공항↔라와이 운행 시간(08:15~23:30 / 06:45~19:30), 주요 정류장(수린·카말라·빠통·카론·카타·라와이), 편도 요금 50~170바트 안내"
+     }
+    ],
+    "checkedAtKst": "2026-12-31 19:22 KST"
+   }
+  },
+  {
+   "id": "dpick-travel-batch2-20261220-03-fukuoka-yufuin-onsen-ryokan",
+   "url": "https://dpick.net/articles/dpick-travel-batch2-20261220-03-fukuoka-yufuin-onsen-ryokan",
+   "lang": "ko",
+   "kind": "travel",
+   "category": "여행",
+   "title": "후쿠오카·유후인 겨울 온천 2박 3일, 료칸의 밤과 유후인노모리 열차",
+   "publishedAt": "2026-12-20T13:20:00Z",
+   "triagePriority": "P2",
+   "triageReasonCode": "TRAVEL_OFFICIAL_CHECK",
+   "apply": "id로 라이브 기사를 찾아 sourcesPatch.sources[] 를 sources 필드에 병합하고 checkedAtKst 를 sourcesPatch.checkedAtKst 로 설정(본문·이미지·제목 등 다른 필드는 변경하지 않는다)",
+   "changedFields": [
+    "sources",
+    "checkedAtKst"
+   ],
+   "before": {
+    "sources": 0,
+    "checkedAtKst": null,
+    "bodyCharsNoSpace": 1349,
+    "bodyCharsWithSpace": 1734,
+    "triageLengthNoSpace": 1349,
+    "thin": false
+   },
+   "after": {
+    "sources": 4,
+    "checkedAtKst": "2026-12-31 19:22 KST",
+    "bodyCharsNoSpace": 1349,
+    "bodyCharsWithSpace": 1734
+   },
+   "sourcesPatch": {
+    "id": "dpick-travel-batch2-20261220-03-fukuoka-yufuin-onsen-ryokan",
+    "sources": [
+     {
+      "organization": "오이타현 관광정보 공식 사이트(おんせん県おおいた)",
+      "title": "由布院をアクティブに巡るおすすめ女子旅コース — 博多駅からD&S列車「ゆふいんの森」で由布院へ",
+      "url": "https://www.visit-oita.jp/magazines/detail/591",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 19:22 KST",
+      "usedFor": "하카타역에서 D&S 열차 '유후인노모리'를 타고 유후인역까지 약 2시간 10분, 유후인 대표 명소 긴린코 호수·유후시 관광안내소 안내"
+     },
+     {
+      "organization": "벳부지옥조합(別府地獄組合) 공식",
+      "title": "別府地獄めぐり公式サイト — 7つの地獄(海地獄·血の池地獄·龍巻地獄·白池地獄·鬼石坊主地獄·鬼山地獄·かまど地獄)",
+      "url": "http://www.beppu-jigoku.com/",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 19:22 KST",
+      "usedFor": "벳부 지옥순회(地獄めぐり)가 7개 지옥을 도는 관광 코스이며 해지옥(98도)·피의 못 지옥·용권지옥 등으로 구성된다는 공식 안내"
+     },
+     {
+      "organization": "다자이후텐만구(太宰府天満宮) 공식",
+      "title": "太宰府天満宮｜全国天満宮総本宮",
+      "url": "https://www.dazaifutenmangu.or.jp/",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 19:22 KST",
+      "usedFor": "다자이후텐만구 공식 안내(전국 덴만구 총본궁, 참배·경내 정보)"
+     },
+     {
+      "organization": "일본 디지털청(Digital Agency) Visit Japan Web 공식",
+      "title": "Visit Japan Web | Digital Agency Services",
+      "url": "https://services.digital.go.jp/en/visit-japan-web",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 19:22 KST",
+      "usedFor": "입국심사·세관신고 정보를 미리 등록하고 2차원 코드로 제시하는 Visit Japan Web 공식 서비스 안내"
+     }
+    ],
+    "checkedAtKst": "2026-12-31 19:22 KST"
+   }
+  },
+  {
+   "id": "osaka-amazing-pass-guide-en",
+   "url": "https://dpick.net/en/articles/osaka-amazing-pass-guide",
+   "lang": "en",
+   "kind": "travel",
+   "category": "Travel",
+   "title": "Osaka Amazing Pass: How to Use It + One-Day Itinerary",
+   "publishedAt": "2026-12-20T15:10:00Z",
+   "triagePriority": "P2",
+   "triageReasonCode": "TRAVEL_MULTILANG_CHECK",
+   "apply": "id로 라이브 기사를 찾아 sourcesPatch.sources[] 를 sources 필드에 병합하고 checkedAtKst 를 sourcesPatch.checkedAtKst 로 설정(본문·이미지·제목 등 다른 필드는 변경하지 않는다)",
+   "changedFields": [
+    "sources",
+    "checkedAtKst"
+   ],
+   "before": {
+    "sources": 0,
+    "checkedAtKst": null,
+    "bodyCharsNoSpace": 2823,
+    "bodyCharsWithSpace": 3452,
+    "triageLengthNoSpace": 2823,
+    "thin": false
+   },
+   "after": {
+    "sources": 4,
+    "checkedAtKst": "2026-12-31 19:22 KST",
+    "bodyCharsNoSpace": 2823,
+    "bodyCharsWithSpace": 3452
+   },
+   "sourcesPatch": {
+    "id": "osaka-amazing-pass-guide-en",
+    "sources": [
+     {
+      "organization": "스루토 간사이(SURUTTO KANSAI) 오사카 주유패스 공식",
+      "title": "1day/2day | OSAKA AMAZING PASS",
+      "url": "https://osaka-amazing-pass.com/en/howto_about_1day.html",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 19:22 KST",
+      "usedFor": "1day ¥3,500·2day ¥5,000, 오사카 메트로·오사카 시영버스 등 무제한 승차와 약 40곳 관광시설 입장, 이용일 3:00~다음 날 2:59 유효"
+     },
+     {
+      "organization": "스루토 간사이(SURUTTO KANSAI) 오사카 주유패스 공식",
+      "title": "SURUTTO KANSAI【OSAKA AMAZING PASS】 — 공식 사이트",
+      "url": "https://osaka-amazing-pass.com/en/",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 19:22 KST",
+      "usedFor": "오사카 주유패스 공식 안내(약 40개 관광지 입장, 전철·버스 승차 포함, 스마트폰 QR 방식)"
+     },
+     {
+      "organization": "오사카성 천수각(大阪城天守閣) 공식",
+      "title": "大阪城天守閣 — 오사카성 천수각 공식 안내",
+      "url": "https://www.osakacastle.net/?lang=en",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 19:22 KST",
+      "usedFor": "오사카성 천수각 공식 운영 안내(오전 9시~오후 6시, 마지막 입장 17:30, 12/28~1/1 휴관)"
+     },
+     {
+      "organization": "아베노 하루카스(긴테쓰부동산) 공식",
+      "title": "Facility information | ABENO HARUKAS OBSERVATORY (Harukas 300)",
+      "url": "https://www.abenoharukas-300.jp/en/observatory/guide.html",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 19:22 KST",
+      "usedFor": "하루카스 300 전망대가 지상 약 300m 아베노 하루카스 58~60층에 있으며 60층에서 오사카 전경을 360도로 볼 수 있다는 공식 안내"
+     }
+    ],
+    "checkedAtKst": "2026-12-31 19:22 KST"
+   }
+  },
+  {
+   "id": "bangkok-trip-checklist-hotel-cruise-esim",
+   "url": "https://dpick.net/articles/bangkok-trip-checklist-hotel-cruise-esim",
+   "lang": "ko",
+   "kind": "travel",
+   "category": "여행",
+   "title": "방콕 여행 전 호텔·크루즈·eSIM 한 번에 준비하는 체크리스트",
+   "publishedAt": "2026-12-20T14:55:00Z",
+   "triagePriority": "P2",
+   "triageReasonCode": "TRAVEL_OFFICIAL_CHECK",
+   "apply": "id로 라이브 기사를 찾아 sourcesPatch.sources[] 를 sources 필드에 병합하고 checkedAtKst 를 sourcesPatch.checkedAtKst 로 설정(본문·이미지·제목 등 다른 필드는 변경하지 않는다)",
+   "changedFields": [
+    "sources",
+    "checkedAtKst"
+   ],
+   "before": {
+    "sources": 0,
+    "checkedAtKst": null,
+    "bodyCharsNoSpace": 1599,
+    "bodyCharsWithSpace": 2034,
+    "triageLengthNoSpace": 1599,
+    "thin": false
+   },
+   "after": {
+    "sources": 4,
+    "checkedAtKst": "2026-12-31 19:22 KST",
+    "bodyCharsNoSpace": 1599,
+    "bodyCharsWithSpace": 2034
+   },
+   "sourcesPatch": {
+    "id": "bangkok-trip-checklist-hotel-cruise-esim",
+    "sources": [
+     {
+      "organization": "태국 왕실재산국 The Grand Palace 공식",
+      "title": "Practical Information | The Grand Palace — Dress Code·Opening Hours",
+      "url": "https://www.royalgrandpalace.th/en/visit/practical-information",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 19:22 KST",
+      "usedFor": "그랜드 팰리스 복장 규정(민소매·반바지·찢어진 바지 등 불가)과 개방시간(매일 8:30~15:30) 공식 안내"
+     },
+     {
+      "organization": "태국 왕실재산국 The Grand Palace 공식",
+      "title": "4 Ways to sell tickets | The Grand Palace — 500 Baht for Foreigners",
+      "url": "https://www.royalgrandpalace.th/en/buy-ticket",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 19:22 KST",
+      "usedFor": "외국인 입장권 500바트에 그랜드 팰리스·왓 프라깨우(에메랄드 사원)·퀸 시리킷 직물박물관 관람이 포함된다는 공식 안내"
+     },
+     {
+      "organization": "Chao Phraya Princess(Tristar Floating Restaurant) 공식",
+      "title": "Chao Phraya Princess Dinner Cruise Thailand — Bangkok Cruise",
+      "url": "https://www.chaophrayaprincess.com/",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 19:22 KST",
+      "usedFor": "짜오프라야 프린세스 디너 크루즈 공식 안내(짜오프라야강 야경 크루즈, 라이브 음악·국제 뷔페·커피·차·생수 포함)"
+     },
+     {
+      "organization": "Airalo 공식",
+      "title": "Thailand eSIM — Airalo 공식 상품 페이지",
+      "url": "https://www.airalo.com/thailand-esim",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 19:22 KST",
+      "usedFor": "태국 eSIM 공식 상품 페이지(7일 등 기간별 요금제 판매 확인 — 기사 참고가는 2026-12-20 기준으로 결제 시점에 달라질 수 있음)"
+     }
+    ],
+    "checkedAtKst": "2026-12-31 19:22 KST"
+   }
+  },
+  {
+   "id": "bangkok-hotel-chaophraya-dinner-cruise-en",
+   "url": "https://dpick.net/en/articles/bangkok-hotel-chaophraya-dinner-cruise",
+   "lang": "en",
+   "kind": "travel",
+   "category": "Travel",
+   "title": "Bangkok Hotel Deals & Chao Phraya Princess Dinner Cruise: A One-Day Plan",
+   "publishedAt": "2026-12-20T15:05:00Z",
+   "triagePriority": "P2",
+   "triageReasonCode": "TRAVEL_MULTILANG_CHECK",
+   "apply": "id로 라이브 기사를 찾아 sourcesPatch.sources[] 를 sources 필드에 병합하고 checkedAtKst 를 sourcesPatch.checkedAtKst 로 설정(본문·이미지·제목 등 다른 필드는 변경하지 않는다)",
+   "changedFields": [
+    "sources",
+    "checkedAtKst"
+   ],
+   "before": {
+    "sources": 0,
+    "checkedAtKst": null,
+    "bodyCharsNoSpace": 3246,
+    "bodyCharsWithSpace": 3984,
+    "triageLengthNoSpace": 3246,
+    "thin": false
+   },
+   "after": {
+    "sources": 4,
+    "checkedAtKst": "2026-12-31 19:22 KST",
+    "bodyCharsNoSpace": 3246,
+    "bodyCharsWithSpace": 3984
+   },
+   "sourcesPatch": {
+    "id": "bangkok-hotel-chaophraya-dinner-cruise-en",
+    "sources": [
+     {
+      "organization": "태국 왕실재산국 The Grand Palace 공식",
+      "title": "Practical Information | The Grand Palace — Dress Code·Opening Hours",
+      "url": "https://www.royalgrandpalace.th/en/visit/practical-information",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 19:22 KST",
+      "usedFor": "그랜드 팰리스 복장 규정(민소매·반바지·찢어진 바지 등 불가)과 개방시간(매일 8:30~15:30) 공식 안내"
+     },
+     {
+      "organization": "태국 왕실재산국 The Grand Palace 공식",
+      "title": "4 Ways to sell tickets | The Grand Palace — 500 Baht for Foreigners",
+      "url": "https://www.royalgrandpalace.th/en/buy-ticket",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 19:22 KST",
+      "usedFor": "외국인 입장권 500바트에 그랜드 팰리스·왓 프라깨우(에메랄드 사원)·퀸 시리킷 직물박물관 관람이 포함된다는 공식 안내"
+     },
+     {
+      "organization": "Chao Phraya Princess(Tristar Floating Restaurant) 공식",
+      "title": "Chao Phraya Princess Dinner Cruise Thailand — Bangkok Cruise",
+      "url": "https://www.chaophrayaprincess.com/",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 19:22 KST",
+      "usedFor": "짜오프라야 프린세스 디너 크루즈 공식 안내(짜오프라야강 야경 크루즈, 라이브 음악·국제 뷔페·커피·차·생수 포함)"
+     },
+     {
+      "organization": "Airalo 공식",
+      "title": "Thailand eSIM — Airalo 공식 상품 페이지",
+      "url": "https://www.airalo.com/thailand-esim",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 19:22 KST",
+      "usedFor": "태국 eSIM 공식 상품 페이지(7일 등 기간별 요금제 판매 확인 — 기사 참고가는 2026-12-20 기준으로 결제 시점에 달라질 수 있음)"
+     }
+    ],
+    "checkedAtKst": "2026-12-31 19:22 KST"
+   }
+  },
+  {
+   "id": "dpick-iherb-20261220-01-winter-immunity-vitamin-c-d3",
+   "url": "https://dpick.net/articles/dpick-iherb-20261220-01-winter-immunity-vitamin-c-d3",
+   "lang": "ko",
+   "kind": "shop",
+   "category": "쇼핑·추천템",
+   "title": "비타민C 1,000mg·비타민D3 5,000IU — 아이허브 Gold C 240정과 D3 90소프트젤 함량·복용 주의사항",
+   "publishedAt": "2026-12-20T13:40:00Z",
+   "triagePriority": "P2",
+   "triageReasonCode": "SHOP_SELLER_CHECK",
+   "apply": "id로 라이브 기사를 찾아 sourcesPatch.sources[] 를 sources 필드에 병합하고 checkedAtKst 를 sourcesPatch.checkedAtKst 로 설정(본문·이미지·제목 등 다른 필드는 변경하지 않는다)",
+   "changedFields": [
+    "sources",
+    "checkedAtKst"
+   ],
+   "before": {
+    "sources": 0,
+    "checkedAtKst": null,
+    "bodyCharsNoSpace": 2068,
+    "bodyCharsWithSpace": 2606,
+    "triageLengthNoSpace": 2068,
+    "thin": false
+   },
+   "after": {
+    "sources": 3,
+    "checkedAtKst": "2026-12-31 19:22 KST",
+    "bodyCharsNoSpace": 2068,
+    "bodyCharsWithSpace": 2606
+   },
+   "sourcesPatch": {
+    "id": "dpick-iherb-20261220-01-winter-immunity-vitamin-c-d3",
+    "sources": [
+     {
+      "organization": "미국 국립보건원 식이보충제 사무국(NIH ODS)",
+      "title": "Vitamin C — Health Professional Fact Sheet",
+      "url": "https://ods.od.nih.gov/factsheets/VitaminC-HealthProfessional/",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 19:22 KST",
+      "usedFor": "비타민C 성인 상한섭취량(Tolerable Upper Intake) 2,000mg/일 및 고함량 섭취 시 위장장애·설사 등 주의 안내"
+     },
+     {
+      "organization": "미국 국립보건원 식이보충제 사무국(NIH ODS)",
+      "title": "Vitamin D — Health Professional Fact Sheet",
+      "url": "https://ods.od.nih.gov/factsheets/VitaminD-HealthProfessional/",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 19:22 KST",
+      "usedFor": "비타민D 성인 권장섭취량 600IU(19~70세)·800IU(71세 이상), 9세 이상 상한섭취량 4,000IU/일 기준"
+     },
+     {
+      "organization": "미국 국립보건원 식이보충제 사무국(NIH ODS)",
+      "title": "Vitamin D — Consumer (일반인용 안내)",
+      "url": "https://ods.od.nih.gov/factsheets/VitaminD-Consumer/",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 19:22 KST",
+      "usedFor": "비타민D 권장량(600~800IU)·상한(4,000IU)과 지용성으로 음식과 함께 복용한다는 일반인용 안내"
+     }
+    ],
+    "checkedAtKst": "2026-12-31 19:22 KST"
+   }
+  },
+  {
+   "id": "dpick-iherb-20261220-02-omega3-retg-eye-lutein",
+   "url": "https://dpick.net/articles/dpick-iherb-20261220-02-omega3-retg-eye-lutein",
+   "lang": "ko",
+   "kind": "shop",
+   "category": "쇼핑·추천템",
+   "title": "rTG 오메가3 1,055mg·루테인 20mg·지아잔틴 4mg — Sports Research 오메가3와 Doctor's Best 루테인 함량 비교",
+   "publishedAt": "2026-12-20T13:45:00Z",
+   "triagePriority": "P2",
+   "triageReasonCode": "SHOP_SELLER_CHECK",
+   "apply": "id로 라이브 기사를 찾아 sourcesPatch.sources[] 를 sources 필드에 병합하고 checkedAtKst 를 sourcesPatch.checkedAtKst 로 설정(본문·이미지·제목 등 다른 필드는 변경하지 않는다)",
+   "changedFields": [
+    "sources",
+    "checkedAtKst"
+   ],
+   "before": {
+    "sources": 0,
+    "checkedAtKst": null,
+    "bodyCharsNoSpace": 2013,
+    "bodyCharsWithSpace": 2560,
+    "triageLengthNoSpace": 2013,
+    "thin": false
+   },
+   "after": {
+    "sources": 4,
+    "checkedAtKst": "2026-12-31 19:22 KST",
+    "bodyCharsNoSpace": 2013,
+    "bodyCharsWithSpace": 2560
+   },
+   "sourcesPatch": {
+    "id": "dpick-iherb-20261220-02-omega3-retg-eye-lutein",
+    "sources": [
+     {
+      "organization": "Doctor's Best 공식",
+      "title": "Doctor's Best Lutein with Lutemax 2020, 20 mg, 60 Softgels",
+      "url": "https://doctorsbest.com/products/doctor-s-best-lutein-lutemax-2020-60-softgels-63505",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 19:22 KST",
+      "usedFor": "루테인 20mg·지아잔틴 4mg(금잔화꽃 추출물 Lutemax 2020), 1일 1소프트젤 식사 유무 관계없이 복용이라는 제품 라벨 정보"
+     },
+     {
+      "organization": "Lutemax(OmniActive) 공식",
+      "title": "Lutein and Zeaxanthin for Healthy Eyes and Brain | Lutemax",
+      "url": "https://www.lutemax.com/",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 19:22 KST",
+      "usedFor": "Lutemax 2020 원료(금잔화꽃 유래 루테인·지아잔틴) 공식 소개"
+     },
+     {
+      "organization": "미국 국립보건원 식이보충제 사무국(NIH ODS)",
+      "title": "Omega-3 Fatty Acids — Health Professional Fact Sheet",
+      "url": "https://ods.od.nih.gov/factsheets/Omega3FattyAcids-HealthProfessional/",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 19:22 KST",
+      "usedFor": "오메가3(EPA·DHA) 정의·급원 및 항응고제·항혈소판제 복용 시 주의 등 전문가용 팩트시트"
+     },
+     {
+      "organization": "미국 국립보건원 식이보충제 사무국(NIH ODS)",
+      "title": "Omega-3 Fatty Acids — Consumer (일반인용 안내)",
+      "url": "https://ods.od.nih.gov/factsheets/Omega3FattyAcids-Consumer/",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 19:22 KST",
+      "usedFor": "오메가3(EPA·DHA) 일반인용 안내 — 생선 알레르기, 항응고제·수술 전 전문가 상담 권고"
+     }
+    ],
+    "checkedAtKst": "2026-12-31 19:22 KST"
+   }
+  },
+  {
+   "id": "dpick-iherb-20261220-05-office-fatigue-magnesium-b-complex",
+   "url": "https://dpick.net/articles/dpick-iherb-20261220-05-office-fatigue-magnesium-b-complex",
+   "lang": "ko",
+   "kind": "shop",
+   "category": "쇼핑·추천템",
+   "title": "마그네슘 1정 100mg·비타민B군 8종 — Doctor's Best 마그네슘 240정과 Thorne Basic B 60캡슐 복용량·주의사항",
+   "publishedAt": "2026-12-20T14:00:00Z",
+   "triagePriority": "P2",
+   "triageReasonCode": "SHOP_SELLER_CHECK",
+   "apply": "id로 라이브 기사를 찾아 sourcesPatch.sources[] 를 sources 필드에 병합하고 checkedAtKst 를 sourcesPatch.checkedAtKst 로 설정(본문·이미지·제목 등 다른 필드는 변경하지 않는다)",
+   "changedFields": [
+    "sources",
+    "checkedAtKst"
+   ],
+   "before": {
+    "sources": 0,
+    "checkedAtKst": null,
+    "bodyCharsNoSpace": 2141,
+    "bodyCharsWithSpace": 2705,
+    "triageLengthNoSpace": 2141,
+    "thin": false
+   },
+   "after": {
+    "sources": 3,
+    "checkedAtKst": "2026-12-31 19:22 KST",
+    "bodyCharsNoSpace": 2141,
+    "bodyCharsWithSpace": 2705
+   },
+   "sourcesPatch": {
+    "id": "dpick-iherb-20261220-05-office-fatigue-magnesium-b-complex",
+    "sources": [
+     {
+      "organization": "Doctor's Best 공식",
+      "title": "Doctor's Best High Absorption Magnesium (Lysinate Glycinate, Albion TRAACS), 100 mg",
+      "url": "https://doctorsbest.com/products/doctor-s-best-high-absorption-magnesium-lysinate-glycinate-chelated-albion-traacs-120-tablets-100-mg-per-tablet-15",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 19:22 KST",
+      "usedFor": "마그네슘 리시네이트 글리시네이트(Albion TRAACS 킬레이트), 1회 2정 마그네슘 200mg, 2정을 1일 2회 복용 안내, 다른 형태보다 최대 6배 흡수 문구"
+     },
+     {
+      "organization": "Thorne 공식",
+      "title": "Basic B Complex — Thorne 공식 제품 페이지",
+      "url": "https://www.thorne.com/products/basic-b-complex",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 19:22 KST",
+      "usedFor": "활성형 비타민B군 8종과 콜린을 1캡슐에 담은 Basic B Complex 공식 제품 안내"
+     },
+     {
+      "organization": "미국 국립보건원 식이보충제 사무국(NIH ODS)",
+      "title": "Magnesium — Health Professional Fact Sheet",
+      "url": "https://ods.od.nih.gov/factsheets/Magnesium-HealthProfessional/",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 19:22 KST",
+      "usedFor": "성인 보충제 마그네슘 상한섭취량(Tolerable Upper Intake) 350mg/일 및 과량 섭취 시 설사·복부 불편감 안내"
+     }
+    ],
+    "checkedAtKst": "2026-12-31 19:22 KST"
+   }
+  }
+ ],
+ "urlVerification": [
+  {
+   "url": "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=68d7389a-8893-413d-97ce-c0862b0ff673",
+   "http": "200",
+   "effectiveUrl": "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=68d7389a-8893-413d-97ce-c0862b0ff673",
+   "bytes": 115683,
+   "sha256": "31a627ab5c2ccf892d15c6719e475252b9d88fa60e1f7d829a50b8635fd4a547",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "정동진> 여행지 :대한민국 구석구석",
+   "jsTitle": "",
+   "keywordChecked": [
+    "정동진",
+    "해돋이"
+   ],
+   "keywordFound": {
+    "정동진": true,
+    "해돋이": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-agoda-winter-20261221-01-gangneung-winter-sea-oceanview"
+   ],
+   "checkedAtKst": "2026-12-31 19:22 KST",
+   "error": ""
+  },
+  {
+   "url": "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=30cfc5ef-2ce4-40f7-8d17-b5ea3e690225",
+   "http": "200",
+   "effectiveUrl": "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=30cfc5ef-2ce4-40f7-8d17-b5ea3e690225",
+   "bytes": 140323,
+   "sha256": "1776676a5caabe0ac3a75e59e775274052228a723ec9f6d9627411d5df1af501",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "2027 정동진 해돋이 명소 총정리 :: 일출시간, 해맞이 행사, 주요 프로그램, 주차장 꿀팁까지> 여행기사 :대한민국 구석구석",
+   "jsTitle": "",
+   "keywordChecked": [
+    "정동진",
+    "해맞이",
+    "모래시계공원"
+   ],
+   "keywordFound": {
+    "정동진": true,
+    "해맞이": true,
+    "모래시계공원": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-agoda-winter-20261221-01-gangneung-winter-sea-oceanview"
+   ],
+   "checkedAtKst": "2026-12-31 19:22 KST",
+   "error": ""
+  },
+  {
+   "url": "https://bis.gn.go.kr/schedule",
+   "http": "200",
+   "effectiveUrl": "https://bis.gn.go.kr/schedule",
+   "bytes": 147734,
+   "sha256": "a157966fe1d95f4a5153cf994306aac8b8925a1b403d454623d42daa2a05a3e7",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "강릉 버스정보시스템",
+   "jsTitle": "",
+   "keywordChecked": [
+    "112",
+    "113",
+    "모래시계공원"
+   ],
+   "keywordFound": {
+    "112": true,
+    "113": true,
+    "모래시계공원": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-agoda-winter-20261221-01-gangneung-winter-sea-oceanview"
+   ],
+   "checkedAtKst": "2026-12-31 19:22 KST",
+   "error": ""
+  },
+  {
+   "url": "https://info.korail.com/info/selectBbsNttView.do?bbsNo=199&integrDeptCode=&key=911&nttNo=7755&pageIndex=6&searchCnd=CN&searchCtgry=&searchKrwd=%EC%82%B0%EC%B2%9C",
+   "http": "200",
+   "effectiveUrl": "https://info.korail.com/info/selectBbsNttView.do?bbsNo=199&integrDeptCode=&key=911&nttNo=7755&pageIndex=6&searchCnd=CN&searchCtgry=&searchKrwd=%EC%82%B0%EC%B2%9C",
+   "bytes": 106573,
+   "sha256": "adedbcb98c7874b2b15da3eb47aa49ee8aaf998f4739a33e039320190245035a",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "홍보센터>홍보>보도자료 - 한국철도공사",
+   "jsTitle": "",
+   "keywordChecked": [
+    "KTX-이음",
+    "강릉선"
+   ],
+   "keywordFound": {
+    "KTX-이음": true,
+    "강릉선": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-agoda-winter-20261221-01-gangneung-winter-sea-oceanview"
+   ],
+   "checkedAtKst": "2026-12-31 19:22 KST",
+   "error": ""
+  },
+  {
+   "url": "https://vietnam.travel/place-to-go/south-central-coast-central-highlands/nha-trang/",
+   "http": "200",
+   "effectiveUrl": "https://vietnam.travel/place-to-go/south-central-coast-central-highlands/nha-trang/",
+   "bytes": 71125,
+   "sha256": "d8de5c7f20c1dad80f66231aeaf9cee978625ef7764e80453b6a51e6ff3eadc9",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "Nha Trang | Vietnam Tourism",
+   "jsTitle": "",
+   "keywordChecked": [
+    "Nha Trang",
+    "Cam Ranh",
+    "rainy season",
+    "September to December"
+   ],
+   "keywordFound": {
+    "Nha Trang": true,
+    "Cam Ranh": true,
+    "rainy season": true,
+    "September to December": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-agoda-winter-20261221-05-nhatrang-winter-resort"
+   ],
+   "checkedAtKst": "2026-12-31 19:22 KST",
+   "error": ""
+  },
+  {
+   "url": "https://vietnam.travel/node/563",
+   "http": "200",
+   "effectiveUrl": "https://vietnam.travel/things-to-do/7-reasons-visit-nha-trang/",
+   "bytes": 77819,
+   "sha256": "85c3abfe1cd8302335684698bb948f719a262b7de3462fe70064f0060282152e",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "7 reasons to visit Nha Trang | Vietnam Tourism",
+   "jsTitle": "",
+   "keywordChecked": [
+    "Po Nagar",
+    "Tran Phu",
+    "mud bath",
+    "seven-kilometre"
+   ],
+   "keywordFound": {
+    "Po Nagar": true,
+    "Tran Phu": true,
+    "mud bath": true,
+    "seven-kilometre": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-agoda-winter-20261221-05-nhatrang-winter-resort"
+   ],
+   "checkedAtKst": "2026-12-31 19:22 KST",
+   "error": ""
+  },
+  {
+   "url": "https://dulichso.khanhhoa.gov.vn/en/article/route-18-cam-ranh-airport-nha-trang-city-center-dat-moi-bus-b9c",
+   "http": "200",
+   "effectiveUrl": "https://dulichso.khanhhoa.gov.vn/en/article/route-18-cam-ranh-airport-nha-trang-city-center-dat-moi-bus-b9c",
+   "bytes": 586805,
+   "sha256": "3dab819e46f7f044aeaa4441a0723d9999c6e6b5d813f30347b8df8808694341",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "Route 18 Cam Ranh Airport – Nha Trang City Center - Dat Moi Bus | Du lịch số Khánh Hoà",
+   "jsTitle": "",
+   "keywordChecked": [
+    "50,000 VND",
+    "50–60 minutes",
+    "Cam Ranh Airport"
+   ],
+   "keywordFound": {
+    "50,000 VND": true,
+    "50–60 minutes": true,
+    "Cam Ranh Airport": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-agoda-winter-20261221-05-nhatrang-winter-resort"
+   ],
+   "checkedAtKst": "2026-12-31 19:22 KST",
+   "error": ""
+  },
+  {
+   "url": "https://www.vietnamairlines.com/vn/en/plan-book/travel/travel-guide/san-bay-cam-ranh",
+   "http": "200",
+   "effectiveUrl": "https://www.vietnamairlines.com/vn/en/plan-book/travel/travel-guide/san-bay-cam-ranh",
+   "bytes": 720408,
+   "sha256": "fb2b64760d9e77f8138b7a71806f1a397374d53031701c259c04a3eb11d12897",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "Vietnam Airlines | Cam Ranh Airport - Latest information and flight schedule update 2025",
+   "jsTitle": "",
+   "keywordChecked": [
+    "35km",
+    "50,000 VND",
+    "250,000",
+    "bus number 18"
+   ],
+   "keywordFound": {
+    "35km": true,
+    "50,000 VND": true,
+    "250,000": true,
+    "bus number 18": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-agoda-winter-20261221-05-nhatrang-winter-resort"
+   ],
+   "checkedAtKst": "2026-12-31 19:22 KST",
+   "error": ""
+  },
+  {
+   "url": "https://ubonmet.tmd.go.th/files/MetInfo/climate_normal.pdf",
+   "http": "200",
+   "effectiveUrl": "https://ubonmet.tmd.go.th/files/MetInfo/climate_normal.pdf",
+   "bytes": 2891555,
+   "sha256": "1cb929e31dab30b4836d84855fea0b40374d76e9b0a02dcf80d34dc12491e3a0",
+   "contentType": "pdf",
+   "pdfPages": 96,
+   "htmlTitle": "",
+   "jsTitle": "",
+   "keywordChecked": [
+    "Station PHUKET",
+    "Index station 48564",
+    "49.9",
+    "33.0"
+   ],
+   "keywordFound": {
+    "Station PHUKET": true,
+    "Index station 48564": true,
+    "49.9": true,
+    "33.0": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-agoda-winter-20261221-06-phuket-winter-beach-resort"
+   ],
+   "checkedAtKst": "2026-12-31 19:22 KST",
+   "error": ""
+  },
+  {
+   "url": "https://phuket.airportthai.co.th/service/transportation/detail/1175",
+   "http": "200",
+   "effectiveUrl": "https://phuket.airportthai.co.th/service/transportation/detail/1175",
+   "bytes": 38257,
+   "sha256": "8ea3476626905636cd451f2083ecb60f8dff466e246418e18d7cced6aeeb5350",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "Smart Bus",
+   "jsTitle": "",
+   "keywordChecked": [
+    "Smart Bus",
+    "100",
+    "Patong",
+    "Rawai"
+   ],
+   "keywordFound": {
+    "Smart Bus": true,
+    "100": true,
+    "Patong": true,
+    "Rawai": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-agoda-winter-20261221-06-phuket-winter-beach-resort"
+   ],
+   "checkedAtKst": "2026-12-31 19:22 KST",
+   "error": ""
+  },
+  {
+   "url": "https://www.phuketsmartbus.com/timetable",
+   "http": "200",
+   "effectiveUrl": "https://www.phuketsmartbus.com/timetable",
+   "bytes": 59433,
+   "sha256": "429e1e3c86fcfbf0fe4b821f332adfb37db52d4f473873c8c73e39fbffdf280b",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "Phuket Smart Bus Timetable — Airport ⇄ Patong ⇄ Rawai | PKSB",
+   "jsTitle": "",
+   "keywordChecked": [
+    "Airport",
+    "Patong",
+    "Rawai"
+   ],
+   "keywordFound": {
+    "Airport": true,
+    "Patong": true,
+    "Rawai": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-agoda-winter-20261221-06-phuket-winter-beach-resort"
+   ],
+   "checkedAtKst": "2026-12-31 19:22 KST",
+   "error": ""
+  },
+  {
+   "url": "https://www.tatnews.org/2025/07/phuket-onemap-a-convenient-guide-to-getting-around-by-public-bus/",
+   "http": "200",
+   "effectiveUrl": "https://www.tatnews.org/2025/07/phuket-onemap-a-convenient-guide-to-getting-around-by-public-bus/",
+   "bytes": 212641,
+   "sha256": "543eb8fa8afbc0a0f4198d484525e8c0785705d3549003003b8b1da593857e2f",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "Phuket OneMap – A Convenient Guide to Getting Around by Public Bus - TAT Newsroom",
+   "jsTitle": "",
+   "keywordChecked": [
+    "Phuket",
+    "Smart Bus",
+    "Airport"
+   ],
+   "keywordFound": {
+    "Phuket": true,
+    "Smart Bus": true,
+    "Airport": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-agoda-winter-20261221-06-phuket-winter-beach-resort"
+   ],
+   "checkedAtKst": "2026-12-31 19:22 KST",
+   "error": ""
+  },
+  {
+   "url": "https://www.visit-oita.jp/magazines/detail/591",
+   "http": "200",
+   "effectiveUrl": "https://www.visit-oita.jp/magazines/detail/591",
+   "bytes": 24623,
+   "sha256": "e7d3d4fa1ff917d2d9d2d3171876e76075c4160c025408575fe770dcf4b7b8a8",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "由布院をアクティブに巡るおすすめ女子旅コース｜旅ライターが行く！ 『五感温泉で楽しむ大分の温泉〜視覚編〜』 | 日本一の「おんせん県」大分県の観光情報公式サイト",
+   "jsTitle": "",
+   "keywordChecked": [
+    "ゆふいんの森",
+    "博多駅",
+    "由布院",
+    "金鱗湖"
+   ],
+   "keywordFound": {
+    "ゆふいんの森": true,
+    "博多駅": true,
+    "由布院": true,
+    "金鱗湖": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-travel-batch2-20261220-03-fukuoka-yufuin-onsen-ryokan"
+   ],
+   "checkedAtKst": "2026-12-31 19:22 KST",
+   "error": ""
+  },
+  {
+   "url": "http://www.beppu-jigoku.com/",
+   "http": "200",
+   "effectiveUrl": "http://www.beppu-jigoku.com/",
+   "bytes": 34995,
+   "sha256": "a26be8606a1c6e09b917eb4fb02024cd56b33bb752e7c82eedafcf6142d3b0e8",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "別府地獄めぐり公式サイト(別府地獄組合)",
+   "jsTitle": "",
+   "keywordChecked": [
+    "地獄めぐり",
+    "海地獄",
+    "血の池地獄"
+   ],
+   "keywordFound": {
+    "地獄めぐり": true,
+    "海地獄": true,
+    "血の池地獄": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-travel-batch2-20261220-03-fukuoka-yufuin-onsen-ryokan"
+   ],
+   "checkedAtKst": "2026-12-31 19:22 KST",
+   "error": ""
+  },
+  {
+   "url": "https://www.dazaifutenmangu.or.jp/",
+   "http": "200",
+   "effectiveUrl": "https://www.dazaifutenmangu.or.jp/",
+   "bytes": 64172,
+   "sha256": "639e303a9958c3eb97e6d25da49c91277e6defff1516e10e969a9bd585345775",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "太宰府天満宮｜全国天満宮総本宮",
+   "jsTitle": "",
+   "keywordChecked": [
+    "太宰府天満宮"
+   ],
+   "keywordFound": {
+    "太宰府天満宮": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-travel-batch2-20261220-03-fukuoka-yufuin-onsen-ryokan"
+   ],
+   "checkedAtKst": "2026-12-31 19:22 KST",
+   "error": ""
+  },
+  {
+   "url": "https://services.digital.go.jp/en/visit-japan-web",
+   "http": "200",
+   "effectiveUrl": "https://services.digital.go.jp/en/visit-japan-web",
+   "bytes": 24491,
+   "sha256": "ee458c82e1e811c79c285694e74f177c3a3a7abc9f27275eb5c7507721e620a3",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "Visit Japan Web | Digital Agency Services",
+   "jsTitle": "",
+   "keywordChecked": [
+    "Visit Japan Web",
+    "immigration",
+    "customs"
+   ],
+   "keywordFound": {
+    "Visit Japan Web": true,
+    "immigration": true,
+    "customs": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-travel-batch2-20261220-03-fukuoka-yufuin-onsen-ryokan"
+   ],
+   "checkedAtKst": "2026-12-31 19:22 KST",
+   "error": ""
+  },
+  {
+   "url": "https://osaka-amazing-pass.com/en/howto_about_1day.html",
+   "http": "200",
+   "effectiveUrl": "https://osaka-amazing-pass.com/en/howto_about_1day.html",
+   "bytes": 18671,
+   "sha256": "56c9a401dbe3592cc3995cd35814cad6e7c76bf70043330d999277a7d1e472d1",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "1day/2day | 【OSAKA AMAZING PASS】",
+   "jsTitle": "",
+   "keywordChecked": [
+    "Osaka Metro",
+    "1day",
+    "Unlimited",
+    "3,500"
+   ],
+   "keywordFound": {
+    "Osaka Metro": true,
+    "1day": true,
+    "Unlimited": true,
+    "3,500": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "osaka-amazing-pass-guide-en"
+   ],
+   "checkedAtKst": "2026-12-31 19:22 KST",
+   "error": ""
+  },
+  {
+   "url": "https://osaka-amazing-pass.com/en/",
+   "http": "200",
+   "effectiveUrl": "https://osaka-amazing-pass.com/en/",
+   "bytes": 17222,
+   "sha256": "3a68641db0d4223623af8764874f765c672b90aab8333cb9216a3aca39e1c9e0",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "Allows you entry into approximately 40 sightseeing spots! Allows you one-day free ride on buses and trains! | SURUTTO KANSAI【OSAKA AMAZING PASS】",
+   "jsTitle": "",
+   "keywordChecked": [
+    "OSAKA AMAZING PASS",
+    "sightseeing"
+   ],
+   "keywordFound": {
+    "OSAKA AMAZING PASS": true,
+    "sightseeing": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "osaka-amazing-pass-guide-en"
+   ],
+   "checkedAtKst": "2026-12-31 19:22 KST",
+   "error": ""
+  },
+  {
+   "url": "https://www.osakacastle.net/?lang=en",
+   "http": "200",
+   "effectiveUrl": "https://www.osakacastle.net/?lang=en",
+   "bytes": 14139,
+   "sha256": "109405778d0daae7713207ea6aa4c6fe5bc53f40376a8cf3e6d01bb21a4f49a1",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "大阪城天守閣",
+   "jsTitle": "",
+   "keywordChecked": [
+    "大阪城",
+    "天守閣"
+   ],
+   "keywordFound": {
+    "大阪城": true,
+    "天守閣": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "osaka-amazing-pass-guide-en"
+   ],
+   "checkedAtKst": "2026-12-31 19:22 KST",
+   "error": ""
+  },
+  {
+   "url": "https://www.abenoharukas-300.jp/en/observatory/guide.html",
+   "http": "200",
+   "effectiveUrl": "https://www.abenoharukas-300.jp/en/observatory/guide.html",
+   "bytes": 41725,
+   "sha256": "1221664dac5787db53ba95335a24c64f165788fe6a6638e79775306f46aca0ff",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "Facility information | ABENO HARUKAS OBSERVATORY | ABENO HARUKAS",
+   "jsTitle": "",
+   "keywordChecked": [
+    "HARUKAS",
+    "300",
+    "58th",
+    "60th"
+   ],
+   "keywordFound": {
+    "HARUKAS": true,
+    "300": true,
+    "58th": true,
+    "60th": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "osaka-amazing-pass-guide-en"
+   ],
+   "checkedAtKst": "2026-12-31 19:22 KST",
+   "error": ""
+  },
+  {
+   "url": "https://www.royalgrandpalace.th/en/visit/practical-information",
+   "http": "200",
+   "effectiveUrl": "https://www.royalgrandpalace.th/en/visit/practical-information",
+   "bytes": 84750,
+   "sha256": "67e0facf6fb52ebd47cf01e45a9eca8da24cf7851be0238d8980ff68ddd7447f",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "Practical Information | The Grand Palace",
+   "jsTitle": "",
+   "keywordChecked": [
+    "Dress Code",
+    "sleeveless",
+    "8:30 AM",
+    "Grand Palace"
+   ],
+   "keywordFound": {
+    "Dress Code": true,
+    "sleeveless": true,
+    "8:30 AM": true,
+    "Grand Palace": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "bangkok-hotel-chaophraya-dinner-cruise-en",
+    "bangkok-trip-checklist-hotel-cruise-esim"
+   ],
+   "checkedAtKst": "2026-12-31 19:22 KST",
+   "error": ""
+  },
+  {
+   "url": "https://www.royalgrandpalace.th/en/buy-ticket",
+   "http": "200",
+   "effectiveUrl": "https://www.royalgrandpalace.th/en/buy-ticket",
+   "bytes": 77636,
+   "sha256": "e38e01bb78934432daefd8f4485ea4362daf1269404cd9f2bd35737306370aa2",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "4 Ways to sell tickets | The Grand Palace",
+   "jsTitle": "",
+   "keywordChecked": [
+    "500 Baht",
+    "Wat Phra Kaew",
+    "Grand Palace"
+   ],
+   "keywordFound": {
+    "500 Baht": true,
+    "Wat Phra Kaew": true,
+    "Grand Palace": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "bangkok-hotel-chaophraya-dinner-cruise-en",
+    "bangkok-trip-checklist-hotel-cruise-esim"
+   ],
+   "checkedAtKst": "2026-12-31 19:22 KST",
+   "error": ""
+  },
+  {
+   "url": "https://www.chaophrayaprincess.com/",
+   "http": "200",
+   "effectiveUrl": "https://www.chaophrayaprincess.com/",
+   "bytes": 39443,
+   "sha256": "03151c465938edf2633a9518b958e231c5f73432d054b91e4f3796b0fa5c2c46",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "Chao Phraya Princess Dinner Cruise Thailand - Bangkok Cruise,Thailand",
+   "jsTitle": "",
+   "keywordChecked": [
+    "Chao Phraya Princess",
+    "Dinner Cruise",
+    "Chao Phraya"
+   ],
+   "keywordFound": {
+    "Chao Phraya Princess": true,
+    "Dinner Cruise": true,
+    "Chao Phraya": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "bangkok-hotel-chaophraya-dinner-cruise-en",
+    "bangkok-trip-checklist-hotel-cruise-esim"
+   ],
+   "checkedAtKst": "2026-12-31 19:22 KST",
+   "error": ""
+  },
+  {
+   "url": "https://www.airalo.com/thailand-esim",
+   "http": "200",
+   "effectiveUrl": "https://www.airalo.com/thailand-esim",
+   "bytes": 663654,
+   "sha256": "18a77c918763f1a7f29eb62ceaf7ca35a63e0a779fab7c25e2fba00a91a1ac3c",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "Thailand eSIM, from $4.00 USD | World’s first eSIM store · Airalo",
+   "jsTitle": "",
+   "keywordChecked": [
+    "Thailand eSIM",
+    "7 days",
+    "eSIM"
+   ],
+   "keywordFound": {
+    "Thailand eSIM": true,
+    "7 days": true,
+    "eSIM": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "bangkok-hotel-chaophraya-dinner-cruise-en",
+    "bangkok-trip-checklist-hotel-cruise-esim"
+   ],
+   "checkedAtKst": "2026-12-31 19:22 KST",
+   "error": ""
+  },
+  {
+   "url": "https://ods.od.nih.gov/factsheets/VitaminC-HealthProfessional/",
+   "http": "200",
+   "effectiveUrl": "https://ods.od.nih.gov/factsheets/VitaminC-HealthProfessional/",
+   "bytes": 314736,
+   "sha256": "6c00428a0a9edd0c15ea116786abb71afc821fa837aaf70d776f65c6dd787407",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "Vitamin C - Health Professional Fact Sheet",
+   "jsTitle": "",
+   "keywordChecked": [
+    "2,000 mg",
+    "Tolerable Upper Intake",
+    "vitamin C"
+   ],
+   "keywordFound": {
+    "2,000 mg": true,
+    "Tolerable Upper Intake": true,
+    "vitamin C": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-iherb-20261220-01-winter-immunity-vitamin-c-d3"
+   ],
+   "checkedAtKst": "2026-12-31 19:22 KST",
+   "error": ""
+  },
+  {
+   "url": "https://ods.od.nih.gov/factsheets/VitaminD-HealthProfessional/",
+   "http": "200",
+   "effectiveUrl": "https://ods.od.nih.gov/factsheets/VitaminD-HealthProfessional/",
+   "bytes": 470461,
+   "sha256": "f37f77e46a8c55a3d9ee0047e18d5417844ab59eb9c11af255a73083fdbdcb67",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "Vitamin D - Health Professional Fact Sheet",
+   "jsTitle": "",
+   "keywordChecked": [
+    "4,000 IU",
+    "600 IU",
+    "vitamin D"
+   ],
+   "keywordFound": {
+    "4,000 IU": true,
+    "600 IU": true,
+    "vitamin D": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-iherb-20261220-01-winter-immunity-vitamin-c-d3"
+   ],
+   "checkedAtKst": "2026-12-31 19:22 KST",
+   "error": ""
+  },
+  {
+   "url": "https://ods.od.nih.gov/factsheets/VitaminD-Consumer/",
+   "http": "200",
+   "effectiveUrl": "https://ods.od.nih.gov/factsheets/VitaminD-Consumer/",
+   "bytes": 155896,
+   "sha256": "f38ffc809698c473818390ad0f195318a69b45043eef3605a06ecd374374dbc3",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "Vitamin D - Consumer",
+   "jsTitle": "",
+   "keywordChecked": [
+    "4,000 IU",
+    "600 IU",
+    "vitamin D"
+   ],
+   "keywordFound": {
+    "4,000 IU": true,
+    "600 IU": true,
+    "vitamin D": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-iherb-20261220-01-winter-immunity-vitamin-c-d3"
+   ],
+   "checkedAtKst": "2026-12-31 19:22 KST",
+   "error": ""
+  },
+  {
+   "url": "https://doctorsbest.com/products/doctor-s-best-lutein-lutemax-2020-60-softgels-63505",
+   "http": "200",
+   "effectiveUrl": "https://doctorsbest.com/products/doctor-s-best-lutein-lutemax-2020-60-softgels-63505",
+   "bytes": 325025,
+   "sha256": "350376d09537052cd1805395e3429c03399251e29d5aca5620829f6df6e1d6a6",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "Doctor's Best Lutein with Lutemax 2020, 20 mg, 60 Softgels",
+   "jsTitle": "",
+   "keywordChecked": [
+    "Lutein",
+    "20 mg",
+    "Zeaxanthin",
+    "4 mg"
+   ],
+   "keywordFound": {
+    "Lutein": true,
+    "20 mg": true,
+    "Zeaxanthin": true,
+    "4 mg": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-iherb-20261220-02-omega3-retg-eye-lutein"
+   ],
+   "checkedAtKst": "2026-12-31 19:22 KST",
+   "error": ""
+  },
+  {
+   "url": "https://www.lutemax.com/",
+   "http": "200",
+   "effectiveUrl": "https://lutemax.com/",
+   "bytes": 58346,
+   "sha256": "4cafc5025cdff9c596de7d38bec5f6bfb3a991e279562aa0c8feb780b85bf00b",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "Lutein and Zeaxanthin for Healthy Eyes and Brain | Lutemax",
+   "jsTitle": "",
+   "keywordChecked": [
+    "Lutemax",
+    "lutein",
+    "zeaxanthin"
+   ],
+   "keywordFound": {
+    "Lutemax": true,
+    "lutein": true,
+    "zeaxanthin": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-iherb-20261220-02-omega3-retg-eye-lutein"
+   ],
+   "checkedAtKst": "2026-12-31 19:22 KST",
+   "error": ""
+  },
+  {
+   "url": "https://ods.od.nih.gov/factsheets/Omega3FattyAcids-HealthProfessional/",
+   "http": "200",
+   "effectiveUrl": "https://ods.od.nih.gov/factsheets/Omega3FattyAcids-HealthProfessional/",
+   "bytes": 481694,
+   "sha256": "690c437309accbfa01fb4677bf348f63dfd3685a6957f761fe0916a8a916b855",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "Omega-3 Fatty Acids - Health Professional Fact Sheet",
+   "jsTitle": "",
+   "keywordChecked": [
+    "EPA",
+    "DHA",
+    "omega-3"
+   ],
+   "keywordFound": {
+    "EPA": true,
+    "DHA": true,
+    "omega-3": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-iherb-20261220-02-omega3-retg-eye-lutein"
+   ],
+   "checkedAtKst": "2026-12-31 19:22 KST",
+   "error": ""
+  },
+  {
+   "url": "https://ods.od.nih.gov/factsheets/Omega3FattyAcids-Consumer/",
+   "http": "200",
+   "effectiveUrl": "https://ods.od.nih.gov/factsheets/Omega3FattyAcids-Consumer/",
+   "bytes": 143204,
+   "sha256": "27e4e6e6f18c5e195f54e773ae05285a79e02abbcfe4e8f00014ceed4f41b58d",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "Omega-3 Fatty Acids - Consumer",
+   "jsTitle": "",
+   "keywordChecked": [
+    "EPA",
+    "DHA",
+    "omega-3"
+   ],
+   "keywordFound": {
+    "EPA": true,
+    "DHA": true,
+    "omega-3": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-iherb-20261220-02-omega3-retg-eye-lutein"
+   ],
+   "checkedAtKst": "2026-12-31 19:22 KST",
+   "error": ""
+  },
+  {
+   "url": "https://doctorsbest.com/products/doctor-s-best-high-absorption-magnesium-lysinate-glycinate-chelated-albion-traacs-120-tablets-100-mg-per-tablet-15",
+   "http": "200",
+   "effectiveUrl": "https://doctorsbest.com/products/doctor-s-best-high-absorption-magnesium-lysinate-glycinate-chelated-albion-traacs-120-tablets-100-mg-per-tablet-15",
+   "bytes": 327814,
+   "sha256": "895379cbb2b2ecdc839318c95ef365f4719d15f19128f4ef78c075870933cd05",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "Doctor's Best High Absorption Magnesium, 100 mg, 120 Tablets",
+   "jsTitle": "",
+   "keywordChecked": [
+    "Magnesium",
+    "200 mg",
+    "lysinate glycinate"
+   ],
+   "keywordFound": {
+    "Magnesium": true,
+    "200 mg": true,
+    "lysinate glycinate": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-iherb-20261220-05-office-fatigue-magnesium-b-complex"
+   ],
+   "checkedAtKst": "2026-12-31 19:22 KST",
+   "error": ""
+  },
+  {
+   "url": "https://www.thorne.com/products/basic-b-complex",
+   "http": "200",
+   "effectiveUrl": "https://www.thorne.com/products/basic-b-complex",
+   "bytes": 449077,
+   "sha256": "f0deeeb8e4ada226a808512727e18d2cdf56766b5fb95fc028b12e34877b37af",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "Supplements | Thorne",
+   "jsTitle": "",
+   "keywordChecked": [
+    "Basic B Complex",
+    "B vitamins",
+    "Choline"
+   ],
+   "keywordFound": {
+    "Basic B Complex": true,
+    "B vitamins": true,
+    "Choline": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-iherb-20261220-05-office-fatigue-magnesium-b-complex"
+   ],
+   "checkedAtKst": "2026-12-31 19:22 KST",
+   "error": ""
+  },
+  {
+   "url": "https://ods.od.nih.gov/factsheets/Magnesium-HealthProfessional/",
+   "http": "200",
+   "effectiveUrl": "https://ods.od.nih.gov/factsheets/Magnesium-HealthProfessional/",
+   "bytes": 258470,
+   "sha256": "63cd44ed4fd65987c9462f5b0de988d6e9762a701cb1259ad8561b4fe4e4729c",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "Magnesium - Health Professional Fact Sheet",
+   "jsTitle": "",
+   "keywordChecked": [
+    "350 mg",
+    "Tolerable Upper Intake",
+    "magnesium"
+   ],
+   "keywordFound": {
+    "350 mg": true,
+    "Tolerable Upper Intake": true,
+    "magnesium": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-iherb-20261220-05-office-fatigue-magnesium-b-complex"
+   ],
+   "checkedAtKst": "2026-12-31 19:22 KST",
+   "error": ""
+  }
+ ],
+ "compliance": {
+  "checkedTokens": {
+   "koreanInternalNames": 12,
+   "englishInternalNames": 4,
+   "bannedPress": 41,
+   "bannedKeywords": 10
+  },
+  "results": {
+   "koreanInternalNameHits": 0,
+   "englishInternalNameHits": 0,
+   "forbiddenPressHits": 0,
+   "bannedKeywordHits": 0,
+   "piiHits": 0
+  },
+  "sourceHosts": [
+   "bis.gn.go.kr",
+   "doctorsbest.com",
+   "dulichso.khanhhoa.gov.vn",
+   "info.korail.com",
+   "korean.visitkorea.or.kr",
+   "ods.od.nih.gov",
+   "osaka-amazing-pass.com",
+   "phuket.airportthai.co.th",
+   "services.digital.go.jp",
+   "ubonmet.tmd.go.th",
+   "vietnam.travel",
+   "www.abenoharukas-300.jp",
+   "www.airalo.com",
+   "www.beppu-jigoku.com",
+   "www.chaophrayaprincess.com",
+   "www.dazaifutenmangu.or.jp",
+   "www.lutemax.com",
+   "www.osakacastle.net",
+   "www.phuketsmartbus.com",
+   "www.royalgrandpalace.th",
+   "www.tatnews.org",
+   "www.thorne.com",
+   "www.vietnamairlines.com",
+   "www.visit-oita.jp"
+  ],
+  "publicInstitutionHosts": [
+   "bis.gn.go.kr",
+   "dulichso.khanhhoa.gov.vn",
+   "ubonmet.tmd.go.th",
+   "services.digital.go.jp",
+   "www.royalgrandpalace.th",
+   "ods.od.nih.gov"
+  ],
+  "publicOfficialOrgHosts": [
+   "korean.visitkorea.or.kr",
+   "info.korail.com",
+   "vietnam.travel",
+   "www.tatnews.org",
+   "www.visit-oita.jp",
+   "phuket.airportthai.co.th",
+   "www.osakacastle.net"
+  ],
+  "corporateOfficialHosts": [
+   "www.vietnamairlines.com",
+   "www.phuketsmartbus.com",
+   "www.beppu-jigoku.com",
+   "www.dazaifutenmangu.or.jp",
+   "osaka-amazing-pass.com",
+   "www.abenoharukas-300.jp",
+   "www.chaophrayaprincess.com",
+   "www.airalo.com",
+   "doctorsbest.com",
+   "www.lutemax.com",
+   "www.thorne.com"
+  ],
+  "note": "출처 호스트는 한국 공공기관·지자체(강릉시 버스정보시스템), 공공 관광·철도·기관(한국관광공사·코레일·베트남 국가관광청·카인호아성 디지털 관광 플랫폼·태국 기상청·AOT 푸껫공항·태국 관광청 뉴스룸·오이타현 관광·유후시·다자이후텐만구·일본 디지털청·오사카 주유패스·오사카성 천수각·아베노 하루카스·태국 왕실재산국 The Grand Palace·미국 NIH ODS), 기업·시설 공식 페이지(베트남항공·Phuket Smart Bus·벳부지옥조합·Chao Phraya Princess·Airalo·Doctor’s Best·Lutemax·Thorne)만 사용했다. 언론사·커뮤니티·가격비교 도메인 0건이다."
+ },
+ "validation": {
+  "liveArticlesSha256": "a98571689d5c1bb42d70f54cb9b410e2b307a0deca15a6b39b0c42828adfb1ba",
+  "triageBuildSnapshotSha256": "d96da2589f161f51b6a4768f34328b8880ca9cda152cf0e2826aef64e3f36c36",
+  "sameAsTriageSnapshot": false,
+  "selectedWithoutSourcesInLive": true,
+  "selectedAllP2": true,
+  "selectedAllIndex": true,
+  "manifestNote": "data/manifest.json 무변경 — 이 패치는 data/dpick-missing-sources-p2-batch3-20261231.json·.md 두 파일만 추가한다.",
+  "scanPending": false,
+  "scan": {
+   "scope": "작성 JSON·MD 전체(공개 기사 id 슬러그는 검사 전에 <ARTICLE_ID>로 가림)",
+   "koreanInternalNames": {
+    "tokens": 12,
+    "hits": 0
+   },
+   "englishInternalNames": {
+    "tokens": 4,
+    "hits": 0
+   },
+   "forbiddenPress": {
+    "tokens": 41,
+    "hits": 0
+   },
+   "bannedKeywords": {
+    "tokens": 10,
+    "hits": 0
+   },
+   "pii": {
+    "hits": 0
+   },
+   "errors": 0
+  }
+ }
+}
