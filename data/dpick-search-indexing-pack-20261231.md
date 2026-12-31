@@ -61,7 +61,7 @@
 | **합계** | **542** | **542** | **0** | **0** |
 
 - 사이트맵에 있는데 404·noindex·canonical 불일치인 URL: **0건**.
-- 사이트맵에 없는데 라이브에서 index인 페이지: **0건**. 라이브 noindex 42개(꽃말 37·오락실 4·`/playground/memory-match` 1)는 전부 `noindex`라 사이트맵 미등재가 맞다.
+- 사이트맵에 없는데 라이브에서 index인 페이지: **0건**. 라이브 noindex 41개(꽃말 36·오락실 4·`/playground/memory-match` 1)는 전부 `noindex`라 사이트맵 미등재가 맞다.
 - `/community`는 200이지만 canonical이 `https://dpick.net/`(홈 통합)이라 사이트맵에 없는 게 맞다.
 - `/en/calc`는 301 → `/calc?lang=en`. 사이트맵에 없는 게 맞다.
 
