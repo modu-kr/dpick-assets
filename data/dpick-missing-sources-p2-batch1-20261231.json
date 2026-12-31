@@ -1,0 +1,2254 @@
+{
+ "schema": "dpick-patch/missing-sources-p2-pack-v1",
+ "kind": "missing-sources-p2-batch1",
+ "batch": 1,
+ "title": "디픽넷 출처(sources) 없는 P2 기사 1차 공식 출처 보강 팩 (2026-12-31)",
+ "site": "https://dpick.net",
+ "generatedAtKst": "2026-12-31 19:01 KST",
+ "verifiedAtKst": "2026-12-31 19:00 KST",
+ "author": "디픽넷 편집팀",
+ "status": "staged-for-dev (스테이징 보강안 · 라이브 articles.json / manifest.json 무변경)",
+ "source": {
+  "liveArticlesUrl": "https://dpick.net/data/articles.json",
+  "liveArticlesHttp": 200,
+  "liveArticlesSha256": "a98571689d5c1bb42d70f54cb9b410e2b307a0deca15a6b39b0c42828adfb1ba",
+  "updatedAt": "2026-12-31T08:31:39Z",
+  "generatedAtKst": "2026-12-21 13:55 KST",
+  "articleCount": 447,
+  "fetchedAtKst": "2026-12-31 19:01 KST",
+  "triageFile": "data/dpick-missing-sources-triage-20261231.json",
+  "triageCommit": "6ab7c9f3e00cd6df5cc2d28d79fe85967ae61f3a",
+  "triageSha256": "3073d1f0a2ddc8bab7244f9da4743456394681b91cf7498fa1b2eaf83a4a4ef4",
+  "triageBuildSnapshotSha256": "d96da2589f161f51b6a4768f34328b8880ca9cda152cf0e2826aef64e3f36c36",
+  "triageBuildSnapshotNote": "분류 문서(6ab7c9f3)는 444편 스냅샷(d96da258…) 기준으로 작성됐고, 이 팩은 2026-12-31 17:31 KST 갱신된 라이브 447편(a9857168…)의 현재 상태를 기준으로 한다. 선정 10편은 두 스냅샷 모두에서 sources 0건·P2로 동일하다.",
+  "previousPacks": [
+   "data/dpick-missing-sources-p1-batch1-20261231.json (commit 8f6310b670)",
+   "data/dpick-missing-sources-p1-batch2-20261231.json (commit 43ee0a1f55)",
+   "data/dpick-missing-sources-p1-batch3-20261231.json (commit 7cd2d560a4)",
+   "data/dpick-missing-sources-p1-batch4-20261231.json (commit bc232c906c)"
+  ],
+  "thinExpandBatches": [
+   "1차: commit 63f72b6737, 5편",
+   "2차: commit b7709eef94, 5편",
+   "3차: commit 96992a0efc, 5편",
+   "4차: commit 4696435e4d, 5편",
+   "5차: commit 4277900dc3, 5편",
+   "6차: commit 0ec3897249, 5편",
+   "7차: commit 27ba5dcb44, 5편",
+   "8차: commit ee3979c35c, 5편",
+   "9차: commit b19e1e8227, 5편",
+   "10차: commit 72f9d7ef9b, 5편",
+   "11차: commit bbe0d336b7, 1편"
+  ],
+  "auditRef": "data/dpick-adsense-readiness-audit-20261231.json (articles.sources.articlesWithoutSources = 136)"
+ },
+ "policy": {
+  "scope": "라이브 기사·manifest 는 수정하지 않는다. 기사 id 별로 sources 바닥 패치(sourcesPatch)만 제출한다.",
+  "sources": "본문 수치·일정·요금·제도에 대응하는 1차 공공·공식 출처만 사용. 전 URL curl HTTP 200·페이지 키워드 실측 확인, checkedAtKst 및 기준일 명시. 한국 공공기관(.go.kr/.or.kr)·지자체, 한국관광공사·서울관광재단·제주관광공사·부산관광공사·홋카이도 관광기구, 제조사·기업 공식 뉴스룸(LG전자·삼성전자·카카오·네이버·구글·Meta·Amazon), 해외 관광 공식 사이트(삿포로 눈축제·삿포로 관광협회)만 사용(언론사·커뮤니티·제휴 링크 0건).",
+  "perArticle": "기사당 최소 2건 이상 (이번 배치는 3~4건, 합계 39건, 고유 URL 39개).",
+  "noOverlap": "P1 출처 보강 팩 1~4차(31편) 및 애드센스 짧은 기사 보강 thin-expand 1~11차 기사 id 와 중복 0건. P2 잔여 중 thin-expand 11차가 이미 다룬 1편(dpick-issue-20261220-07)은 제외했다.",
+  "compliance": "금지 언론사 0건 · 내부 명칭 0건 · 엔터테인먼트/타임 계열 0건 · 가격 과장 표현 0건 · PII 0건."
+ },
+ "selection": {
+  "criteria": "data/dpick-missing-sources-triage-20261231.json 의 P2(공식 판매처·기관 확인 필요) 83건이 모집단이다. 이 중 라이브에 sources 가 이미 채워진 24건(thin-expand 배치 적용분)과, P2 잔여 59건 중 thin-expand 11차가 다룬 1건(dpick-issue-20261220-07)을 제외한 58건에서, (1) 한국어 색인·사이트맵 포함(index) 기사, (2) 사실 수치·일정·요금이 구체적이어서 1차 공공·공식 출처로 실측 검증 가능한 기사, (3) 기사 유형 균형(issue 5·travel 5)을 기준으로 상위 10건을 선정했다.",
+  "poolP2": 83,
+  "poolP2ByKind": {
+   "issue": 23,
+   "shop": 31,
+   "travel": 29
+  },
+  "p2AlreadyWithLiveSources": 24,
+  "p2RemainingWithoutSources": 59,
+  "p2RemainingByKind": {
+   "issue": 12,
+   "shop": 23,
+   "travel": 24
+  },
+  "excludedOverlapWithThinExpand": [
+   "dpick-issue-20261220-07"
+  ],
+  "excludedPreviousPacks": {
+   "batch1": [
+    "dpick-issue-20261223-06",
+    "dpick-issue-20261223-04",
+    "dpick-issue-20261222-09",
+    "dpick-issue-20261222-06",
+    "dpick-issue-20261220-05",
+    "dpick-issue-20261221-04"
+   ],
+   "batch2": [
+    "dpick-coupang-20261220-05-bullsone-coolant-3l",
+    "dpick-ali-batch2-20261220-03-ugreen-100w-gan-6in1-desktop-charger",
+    "dpick-coupang-winter-20261221-04-philips-hd9318-cordless-kettle",
+    "dpick-coupang-winter-20261221-07-shinil-sehw800s-quartz-heater",
+    "dpick-finance-tips-20261220-01-yearend-card-rent-medical",
+    "dpick-finance-tips-20261220-02-isa-2026-2027",
+    "dpick-finance-tips-20261220-04-severance-irp",
+    "dpick-finance-tips-20261220-05-acqtax-first-home-newlywed"
+   ],
+   "batch3": [
+    "korea-net-salary-severance-calculator-2026",
+    "korea-net-salary-severance-calculator-2026-en",
+    "korea-net-salary-severance-calculator-2026-th",
+    "korea-online-shopping-foreigner-checklist",
+    "korea-online-shopping-foreigner-checklist-en",
+    "korea-online-shopping-foreigner-checklist-th",
+    "korea-severance-pay-minimum-wage-calculator-en",
+    "korea-severance-pay-minimum-wage-calculator-th",
+    "korea-housing-acquisition-tax-calculator-en",
+    "korea-housing-acquisition-tax-calculator-th"
+   ],
+   "batch4": [
+    "dpick-issue-20261220-03",
+    "dpick-issue-20261220-09",
+    "dpick-issue-20261223-02",
+    "dpick-issue-20261223-05",
+    "dpick-original-20261220-winter-car-care",
+    "dpick-finance-tips-20261220-03-deposit-100m-split",
+    "dpick-original-20261221-lunch-tip"
+   ]
+  },
+  "excludedExpandedBatches": {
+   "1차": {
+    "commit": "63f72b6737",
+    "count": 5,
+    "ids": [
+     "dpick-issue-20261230-trend-01",
+     "dpick-issue-20261230-trend-03",
+     "dpick-issue-20261230-trend-04",
+     "dpick-issue-20261230-trend-05",
+     "dpick-issue-20261230-trend-09"
+    ]
+   },
+   "2차": {
+    "commit": "b7709eef94",
+    "count": 5,
+    "ids": [
+     "dpick-mag-20261226-1900-2027-national-scholarship-jan7-5bracket",
+     "dpick-festival-20261226-batch3-gyeongbuk-buncheon-santa-village",
+     "dpick-festival-20261226-batch1-gyeonggi-morningcalm-five-color-light-garden",
+     "dpick-mag-20261226-2100-2027-yearend-academy-fee-night-allowance",
+     "dpick-mag-20261225-0900-jeonse-loan-guarantee-ratio-2027"
+    ]
+   },
+   "3차": {
+    "commit": "96992a0efc",
+    "count": 5,
+    "ids": [
+     "dpick-issue-20261221-07",
+     "dpick-issue-20261221-02",
+     "dpick-issue-20261221-03",
+     "dpick-issue-20261221-01",
+     "dpick-ali-20261220-05-timemore-basic3-coffee-scale"
+    ]
+   },
+   "4차": {
+    "commit": "4696435e4d",
+    "count": 5,
+    "ids": [
+     "dpick-issue-20261221-05",
+     "dpick-issue-20261230-trend-06",
+     "dpick-issue-20261230-trend-07",
+     "dpick-issue-20261222-01",
+     "dpick-issue-20261226-07"
+    ]
+   },
+   "5차": {
+    "commit": "4277900dc3",
+    "count": 5,
+    "ids": [
+     "dpick-issue-20261223-01",
+     "dpick-issue-20261226-02",
+     "dpick-issue-20261229-04",
+     "dpick-issue-20261222-02",
+     "dpick-issue-20261220-01"
+    ]
+   },
+   "6차": {
+    "commit": "0ec3897249",
+    "count": 5,
+    "ids": [
+     "dpick-issue-20261222-03",
+     "dpick-issue-20261222-08",
+     "dpick-issue-20261222-05",
+     "dpick-travel-20261220-04-taipei-101-maokong",
+     "dpick-travel-20261220-05-singapore-uss-night-safari"
+    ]
+   },
+   "7차": {
+    "commit": "27ba5dcb44",
+    "count": 5,
+    "ids": [
+     "dpick-ali-20261220-03-baseus-bowie-mc2-air",
+     "dpick-ali-20261220-01-baseus-45w-powerbank",
+     "dpick-coupang-20261220-03-xiaomi-mini-vacuum-ssxcq01xy",
+     "dpick-coupang-20261220-06-philips-na220-airfryer",
+     "dpick-ali-20261220-02-etenwolf-zephyr-s3-inflator"
+    ]
+   },
+   "8차": {
+    "commit": "ee3979c35c",
+    "count": 5,
+    "ids": [
+     "dpick-travel-20261220-01-tokyo-disney-winter",
+     "dpick-travel-20261220-02-osaka-amazing-pass",
+     "dpick-travel-20261220-03-bangkok-chaophraya-cruise",
+     "dpick-issue-20261229-02",
+     "dpick-coupang-20261220-04-morui-tl30t-powerbank"
+    ]
+   },
+   "9차": {
+    "commit": "b19e1e8227",
+    "count": 5,
+    "ids": [
+     "dpick-issue-20261222-06",
+     "dpick-issue-20261221-04",
+     "dpick-recipe-20261230-16-yeongeunjorim",
+     "dpick-original-20261220-year-end-checklist",
+     "dpick-coupang-20261220-05-bullsone-coolant-3l"
+    ]
+   },
+   "10차": {
+    "commit": "72f9d7ef9b",
+    "count": 5,
+    "ids": [
+     "dpick-ali-20261220-04-doco-high-speed-hairdryer",
+     "dpick-coupang-20261220-02-homeplanet-humidifier-4l",
+     "dpick-coupang-winter-20261221-02-anotherd-peach-fleece-pajama",
+     "dpick-issue-20261222-04",
+     "dpick-issue-20261224-10"
+    ]
+   },
+   "11차": {
+    "commit": "bbe0d336b7",
+    "count": 1,
+    "ids": [
+     "dpick-issue-20261220-07"
+    ]
+   }
+  },
+  "overlapWithPreviousPacks": 0,
+  "overlapWithExpandedBatches": 0,
+  "selectablePoolAfterExclusion": 58,
+  "selected": [
+   "dpick-issue-20261220-02",
+   "dpick-issue-20261220-04",
+   "dpick-issue-20261220-06",
+   "dpick-issue-20261220-08",
+   "dpick-issue-20261222-10",
+   "dpick-travel-batch2-20261220-01-seoul-winter-hotel-arex-esim",
+   "dpick-travel-batch2-20261220-02-jeju-winter-tangerine-hallasan",
+   "dpick-travel-batch2-20261220-05-sapporo-snow-festival-biei-tour",
+   "dpick-inbound-kr-20261220-01-busan-winter-sea-blueline-gwangalli",
+   "dpick-inbound-kr-20261220-03-seoul-palace-hanbok-bukchon-insadong"
+  ],
+  "selectedCount": 10,
+  "selectedByKind": {
+   "issue": 5,
+   "travel": 5
+  },
+  "selectedByLang": {
+   "ko": 10
+  },
+  "deferredToNextBatchCount": 48,
+  "excludedNote": "P1 팩 1~4차(31편)와 thin-expand 1~11차 기사 id 전부와 기계적으로 대조해 선정 10건은 겹침 0건이다. P2 83건 중 24건은 이미 thin-expand 배치로 라이브에 sources 가 채워져 있어 제외했고, 잔여 59건 중 thin-expand 11차가 다룬 1건을 제외한 58건에서 10건을 골랐다. 나머지 48건은 다음 P2 배치 후보로 남긴다."
+ },
+ "summary": {
+  "selectedCount": 10,
+  "totalSources": 39,
+  "perArticleSources": {
+   "dpick-issue-20261220-02": 4,
+   "dpick-issue-20261220-04": 3,
+   "dpick-issue-20261220-06": 4,
+   "dpick-issue-20261220-08": 4,
+   "dpick-issue-20261222-10": 4,
+   "dpick-travel-batch2-20261220-01-seoul-winter-hotel-arex-esim": 4,
+   "dpick-travel-batch2-20261220-02-jeju-winter-tangerine-hallasan": 4,
+   "dpick-travel-batch2-20261220-05-sapporo-snow-festival-biei-tour": 4,
+   "dpick-inbound-kr-20261220-01-busan-winter-sea-blueline-gwangalli": 4,
+   "dpick-inbound-kr-20261220-03-seoul-palace-hanbok-bukchon-insadong": 4
+  },
+  "uniqueSourceUrls": 39,
+  "sourceUrlsHttp200": "39/39",
+  "sourceKeywordsFound": "39/39",
+  "complianceErrors": 0,
+  "manifestTouched": false
+ },
+ "unverifiedSourceCandidates": [
+  {
+   "articleId": "dpick-travel-batch2-20261220-01-seoul-winter-hotel-arex-esim",
+   "organization": "K-ETA (법무부)",
+   "reason": "K-ETA 공식 누리집(www.k-eta.go.kr)은 자바스크립트 셸(약 354바이트)만 반환해 curl 본문 키워드 검증이 불가능했다. 본문의 K-ETA 안내는 일반 안내문이라 출처에서 제외했다."
+  },
+  {
+   "articleId": "dpick-issue-20261220-04",
+   "organization": "네이버 블로그 PC 주소(blog.naver.com/naver_search/224520164666)",
+   "reason": "PC 블로그 URL은 본문이 프레임으로 로드되어 curl 본문에 키워드가 없었다. 같은 글의 본문이 그대로 내려오는 PostView.naver 주소로 검증해 사용했다."
+  },
+  {
+   "articleId": "dpick-issue-20261220-08",
+   "organization": "노량진수산시장 경락시세(수협노량진수산)",
+   "reason": "경락시세는 시장 공시 화면의 실시간 조회값이라 고정 URL·키워드로 재현 검증되지 않아 출처에 넣지 않았다. 기사 수치는 수산물안전정보서비스·해양수산부 보도자료 등 공공 1차 출처로 대응할 수 있는 부분만 부착했다."
+  },
+  {
+   "articleId": "dpick-issue-20261220-08",
+   "organization": "네이버 데이터랩·썸트렌드",
+   "reason": "민간 플랫폼의 동적 조회값(검색량 추이·언급량)이라 정적 URL 키워드 검증이 되지 않아 출처로 넣지 않았다."
+  }
+ ],
+ "articles": [
+  {
+   "id": "dpick-issue-20261220-02",
+   "url": "https://dpick.net/articles/dpick-issue-20261220-02",
+   "lang": "ko",
+   "kind": "issue",
+   "category": "IT·AI",
+   "title": "'990g' 노트북부터 옷 케어 가전까지…CES 2027 달군 초경량·온디바이스 경쟁",
+   "publishedAt": "2026-12-20T08:00:00Z",
+   "triagePriority": "P2",
+   "triageReasonCode": "ISSUE_PRIMARY_CHECK",
+   "apply": "id로 라이브 기사를 찾아 sourcesPatch.sources[] 를 sources 필드에 병합하고 checkedAtKst 를 sourcesPatch.checkedAtKst 로 설정(본문·이미지·제목 등 다른 필드는 변경하지 않는다)",
+   "changedFields": [
+    "sources",
+    "checkedAtKst"
+   ],
+   "before": {
+    "sources": 0,
+    "checkedAtKst": null,
+    "bodyCharsNoSpace": 1006,
+    "bodyCharsWithSpace": 1278,
+    "triageLengthNoSpace": 1006,
+    "thin": false
+   },
+   "after": {
+    "sources": 4,
+    "checkedAtKst": "2026-12-31 19:00 KST",
+    "bodyCharsNoSpace": 1006,
+    "bodyCharsWithSpace": 1278
+   },
+   "sourcesPatch": {
+    "id": "dpick-issue-20261220-02",
+    "sources": [
+     {
+      "organization": "LG전자",
+      "title": "보도자료 — 2027년형 ‘LG 그램 프로’ 공개 (무게 990g·엑사원 3.5 온디바이스 AI)",
+      "url": "https://www.lg.co.kr/media/release/30910",
+      "publishedDate": "2026-12-20",
+      "checkedAtKst": "2026-12-31 19:00 KST",
+      "usedFor": "2027년형 LG 그램 프로(16Z99V) 16형 40.6cm·990g, 전작(16Z90U·1,199g) 대비 200g 넘게 경량화, 에어로카본 비강성 4배 이상, 71.34Wh·최대 26시간, 엑사원 3.5 기반 AI 그램 챗·AI 그램 노트, WQXGA+(2880x1800) OLED, 내년 1월 5일부터 국내 순차 출시"
+     },
+     {
+      "organization": "LG전자 뉴스룸",
+      "title": "“대화면 16형 노트북 무게 1kg 미만으로 더 가벼워져” LG전자, 2027년형 ‘LG 그램 프로’ 공개",
+      "url": "https://www.lge.co.kr/story/newsroom/236268",
+      "publishedDate": "2026-12-20",
+      "checkedAtKst": "2026-12-31 19:00 KST",
+      "usedFor": "CES 2027 공개, 16형 990g·에어로카본·71.34Wh 배터리, 엑사원 3.5 기반 온디바이스 AI(음성 인식·회의 요약), 코어 Ultra 시리즈3, 안티글레어 OLED"
+     },
+     {
+      "organization": "Samsung Newsroom (U.K.)",
+      "title": "Samsung To Unveil New Bespoke AI Appliances Designed To Make Better Use of Space and Time at CES 2027",
+      "url": "https://news.samsung.com/uk/samsung-to-unveil-new-bespoke-ai-appliances-designed-to-make-better-use-of-space-and-time-at-ces-2027",
+      "publishedDate": "2026-12-23",
+      "checkedAtKst": "2026-12-31 19:00 KST",
+      "usedFor": "2027년형 Bespoke AI Laundry Combo — 전용 세제를 쓰는 Home Wet Cleaning(울 니트·리넨 손상 최소화)과 Outdoor Water-Repellent Care(아웃도어 의류 발수 성능 복원) 특화 코스, CES 2027(1월 5~7일) 전시"
+     },
+     {
+      "organization": "CES (Consumer Technology Association)",
+      "title": "Dates and Hours — CES 2027 (January 6-9, Las Vegas)",
+      "url": "https://www.ces.tech/plan-your-visit/dates-and-hours/",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 19:00 KST",
+      "usedFor": "CES 2027 본 행사 1월 6~9일(라스베이거스), 미디어데이 1월 4~5일 — 본문 “내년 1월 6~9일 미국 라스베이거스 CES 2027” 일정 확인"
+     }
+    ],
+    "checkedAtKst": "2026-12-31 19:00 KST"
+   }
+  },
+  {
+   "id": "dpick-issue-20261220-04",
+   "url": "https://dpick.net/articles/dpick-issue-20261220-04",
+   "lang": "ko",
+   "kind": "issue",
+   "category": "트렌드·연말결산",
+   "title": "'코스피' 검색 5배, '나에게 선물' 26.7%↑…네이버·카카오 결산에 담긴 2026",
+   "publishedAt": "2026-12-20T12:00:00Z",
+   "triagePriority": "P2",
+   "triageReasonCode": "ISSUE_PRIMARY_CHECK",
+   "apply": "id로 라이브 기사를 찾아 sourcesPatch.sources[] 를 sources 필드에 병합하고 checkedAtKst 를 sourcesPatch.checkedAtKst 로 설정(본문·이미지·제목 등 다른 필드는 변경하지 않는다)",
+   "changedFields": [
+    "sources",
+    "checkedAtKst"
+   ],
+   "before": {
+    "sources": 0,
+    "checkedAtKst": null,
+    "bodyCharsNoSpace": 1148,
+    "bodyCharsWithSpace": 1482,
+    "triageLengthNoSpace": 1148,
+    "thin": false
+   },
+   "after": {
+    "sources": 3,
+    "checkedAtKst": "2026-12-31 19:00 KST",
+    "bodyCharsNoSpace": 1148,
+    "bodyCharsWithSpace": 1482
+   },
+   "sourcesPatch": {
+    "id": "dpick-issue-20261220-04",
+    "sources": [
+     {
+      "organization": "네이버 검색 공식 블로그",
+      "title": "2026년 네이버 검색어 연말 결산을 공개합니다",
+      "url": "https://blog.naver.com/PostView.naver?blogId=naver_search&logNo=224520164666",
+      "publishedDate": "2026-12-18",
+      "checkedAtKst": "2026-12-31 19:00 KST",
+      "usedFor": "2026년 1월 1일~11월 30일 모바일·PC 통합 검색 데이터 — 경제·사회·생활 급증 검색어 1위 ‘코스피 지수’(5배 이상), 월별 최다 검색어 11개 중 영화·드라마 7개(63.6%), 식품 ‘두쫀쿠’ 최다·급증 검색어 1위"
+     },
+     {
+      "organization": "카카오",
+      "title": "“선물은 넓어지고, 취향은 깊어지다” 카카오톡 선물하기, 2026년 선물 트렌드 공개 (보도자료)",
+      "url": "https://www.kakaocorp.com/page/detail/12233",
+      "publishedDate": "2026-12-18",
+      "checkedAtKst": "2026-12-31 19:00 KST",
+      "usedFor": "2026년 1월 1일~12월 15일 선물하기 데이터 — 하루 평균 약 53만 건, 9,080여 개 브랜드·약 65만 종 상품, ‘나에게 선물’ 결제 약 2,850만 건(26.7% 증가)·상품 약 4,100만 개(27.7% 증가), 배송상품 브랜드 거래액 1위 입생로랑 뷰티"
+     },
+     {
+      "organization": "구글코리아 블로그",
+      "title": "검색어로 돌아본 2026년: 더 나은 내일을 고민하고, 오늘의 즐거움을 발견하며 채워간 일상 (2026 올해의 검색어)",
+      "url": "https://blog.google/intl/ko-kr/products/explore-get-answers/year-in-search-2026-kr/",
+      "publishedDate": "2026-12-09",
+      "checkedAtKst": "2026-12-31 19:00 KST",
+      "usedFor": "구글 ‘2026 올해의 검색어’ — 전체 1위 ‘제미나이’, ‘2026 FIFA 월드컵’ 2위, ‘민생 지원금’ 상위 — 본문 “구글코리아 올해의 검색어 종합 1위 제미나이·2위 월드컵·3위 민생지원금” 확인"
+     }
+    ],
+    "checkedAtKst": "2026-12-31 19:00 KST"
+   }
+  },
+  {
+   "id": "dpick-issue-20261220-06",
+   "url": "https://dpick.net/articles/dpick-issue-20261220-06",
+   "lang": "ko",
+   "kind": "issue",
+   "category": "글로벌 테크",
+   "title": "안경으로 말 걸고, 화면으로 눈 맞추고…'AI 디바이스' 전쟁이 시작됐다",
+   "publishedAt": "2026-12-20T14:00:00Z",
+   "triagePriority": "P2",
+   "triageReasonCode": "ISSUE_PRIMARY_CHECK",
+   "apply": "id로 라이브 기사를 찾아 sourcesPatch.sources[] 를 sources 필드에 병합하고 checkedAtKst 를 sourcesPatch.checkedAtKst 로 설정(본문·이미지·제목 등 다른 필드는 변경하지 않는다)",
+   "changedFields": [
+    "sources",
+    "checkedAtKst"
+   ],
+   "before": {
+    "sources": 0,
+    "checkedAtKst": null,
+    "bodyCharsNoSpace": 1055,
+    "bodyCharsWithSpace": 1384,
+    "triageLengthNoSpace": 1055,
+    "thin": false
+   },
+   "after": {
+    "sources": 4,
+    "checkedAtKst": "2026-12-31 19:00 KST",
+    "bodyCharsNoSpace": 1055,
+    "bodyCharsWithSpace": 1384
+   },
+   "sourcesPatch": {
+    "id": "dpick-issue-20261220-06",
+    "sources": [
+     {
+      "organization": "Meta AI Glasses Help Center",
+      "title": "How to use Muse on your AI glasses (Beta)",
+      "url": "https://www.meta.com/help/ai-glasses/1391796469223757/",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 19:00 KST",
+      "usedFor": "미국(일리노이·텍사스 제외) 18세 이상 영어 사용자 대상 베타, 안경에서 부르는 이름(custom name) 지정, Meta AI 앱·Muse 앱 필요, 일부 기능(라이브 AI 등) 미지원 — 본문 “미국서 뮤즈 베타, 직접 정한 이름으로 호출” 확인"
+     },
+     {
+      "organization": "구글코리아 블로그",
+      "title": "늘 한발 앞서 움직이는 새로운 ‘제미나이 에이전트’를 만나보세요",
+      "url": "https://blog.google/intl/ko-kr/company-news/technology/new-gemini-agent-kr/",
+      "publishedDate": "2026-12-14",
+      "checkedAtKst": "2026-12-31 19:00 KST",
+      "usedFor": "미국·한국·캐나다·호주에서 무료 출시, ‘에이전트’ 탭 하나에서 질문·계획·백그라운드 작업을 이어가는 방식, 아침 요약·미납 청구서·임박한 메일 알림, 승인 후 결제·메시지 전송, 클라우드 격리 가상머신 실행, 내년 초 확대 — 본문 확인"
+     },
+     {
+      "organization": "Amazon",
+      "title": "Echo Show 16 is now shipping: How to set up and use it",
+      "url": "https://www.aboutamazon.com/news/devices/echo-show-16-setup-features",
+      "publishedDate": "2026-12-16",
+      "checkedAtKst": "2026-12-31 19:00 KST",
+      "usedFor": "2026년 12월 16일 출하 시작, 가격 499.99달러(나노매트 569.99달러), 에코 쇼 15보다 약 40% 얇은 알루미늄 프레임, 가족 일정 관리·스마트홈 대시보드·포토프레임, Alexa+ 복합 요청 처리"
+     },
+     {
+      "organization": "Amazon",
+      "title": "Amazon introduces the all-new Echo Show 16—our most advanced, versatile smart display yet",
+      "url": "https://www.aboutamazon.com/news/devices/echo-show-16-smart-display",
+      "publishedDate": "2026-10-28",
+      "checkedAtKst": "2026-12-31 19:00 KST",
+      "usedFor": "16인치 화면·Screen Styles(가족 정리함·스마트홈 대시보드·디지털 포토프레임)·표준 499.99달러·나노매트 569.99달러 (2026-12-16 출하 업데이트)"
+     }
+    ],
+    "checkedAtKst": "2026-12-31 19:00 KST"
+   }
+  },
+  {
+   "id": "dpick-issue-20261220-08",
+   "url": "https://dpick.net/articles/dpick-issue-20261220-08",
+   "lang": "ko",
+   "kind": "issue",
+   "category": "미식·겨울 제철",
+   "title": "'금방어' 된 겨울 대방어…1년 새 2배 넘게 뛴 까닭",
+   "publishedAt": "2026-12-20T16:00:00Z",
+   "triagePriority": "P2",
+   "triageReasonCode": "ISSUE_PRIMARY_CHECK",
+   "apply": "id로 라이브 기사를 찾아 sourcesPatch.sources[] 를 sources 필드에 병합하고 checkedAtKst 를 sourcesPatch.checkedAtKst 로 설정(본문·이미지·제목 등 다른 필드는 변경하지 않는다)",
+   "changedFields": [
+    "sources",
+    "checkedAtKst"
+   ],
+   "before": {
+    "sources": 0,
+    "checkedAtKst": null,
+    "bodyCharsNoSpace": 1032,
+    "bodyCharsWithSpace": 1343,
+    "triageLengthNoSpace": 1032,
+    "thin": false
+   },
+   "after": {
+    "sources": 4,
+    "checkedAtKst": "2026-12-31 19:00 KST",
+    "bodyCharsNoSpace": 1032,
+    "bodyCharsWithSpace": 1343
+   },
+   "sourcesPatch": {
+    "id": "dpick-issue-20261220-08",
+    "sources": [
+     {
+      "organization": "수산물안전정보서비스(국립수산물품질관리원)",
+      "title": "12월 수산물소개 — 방어",
+      "url": "https://www.fsis.go.kr/front/contents/cmsView.do?cate_id=0301&cnts_id=34360",
+      "publishedDate": "2023-12-01",
+      "checkedAtKst": "2026-12-31 19:00 KST",
+      "usedFor": "12월 제철 수산물 ‘방어’ — 12월부터 1월까지 가장 맛이 좋고, 크기가 큰 대방어는 부위별 맛이 달라 비교하며 먹는 겨울 대표 횟감"
+     },
+     {
+      "organization": "수산물안전정보서비스(국립수산물품질관리원)",
+      "title": "01월 수산물소개 — 클수록 맛있는 생선 ‘방어’",
+      "url": "https://www.fsis.go.kr/front/contents/cmsView.do?cate_id=0301&cnts_id=32241",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 19:00 KST",
+      "usedFor": "방어 제철 11월~2월(산란기 2~6월), 10kg에 가까운 큰 방어를 ‘대방어’로 부르고 부위별 맛 차이가 큰 어종이라는 설명"
+     },
+     {
+      "organization": "해양수산부",
+      "title": "평년보다 1℃ 높은 올여름 바다, 역대 최대 장비 보급으로 어가 피해 막는다 — 2026년 고수온·적조 종합대책 (보도자료)",
+      "url": "https://www.mof.go.kr/doc/ko/selectDoc.do?bbsSeq=10&docSeq=66838&menuSeq=971",
+      "publishedDate": "2026-06-02",
+      "checkedAtKst": "2026-12-31 19:00 KST",
+      "usedFor": "고수온(수온 28℃ 이상)·적조 정의, 작년 역대 최장기간(85일) 고수온, 고수온 특보·양식장 폐사 대응 — 본문 “고수온 특보 기간 2025년 85일” 확인"
+     },
+     {
+      "organization": "해양수산부",
+      "title": "해수부 기후 위기를 넘어 해양수산의 새로운 성장 기회를 연다 — 제5차 해양수산 부문 기후변화대응 종합계획(2027~2030) (보도자료)",
+      "url": "https://www.mof.go.kr/doc/ko/selectDoc.do?bbsSeq=10&docSeq=70093&menuSeq=971",
+      "publishedDate": "2026-12-28",
+      "checkedAtKst": "2026-12-31 19:00 KST",
+      "usedFor": "최근 58년(1968~2025년) 우리나라 연근해 표층 수온 상승 폭이 전 지구 평균의 두 배를 넘어섬 — 본문 “1968~2025년 한반도 주변 바다 수온 1.6도 상승, 세계 평균의 두 배” 배경"
+     }
+    ],
+    "checkedAtKst": "2026-12-31 19:00 KST"
+   }
+  },
+  {
+   "id": "dpick-issue-20261222-10",
+   "url": "https://dpick.net/articles/dpick-issue-20261222-10",
+   "lang": "ko",
+   "kind": "issue",
+   "category": "공연·라이프스타일",
+   "title": "'어른용'부터 '40주년'까지 골라 보는 호두까기인형…연말 제야음악회·송년 무대 매진 행렬",
+   "publishedAt": "2026-12-22T09:00:00Z",
+   "triagePriority": "P2",
+   "triageReasonCode": "ISSUE_PRIMARY_CHECK",
+   "apply": "id로 라이브 기사를 찾아 sourcesPatch.sources[] 를 sources 필드에 병합하고 checkedAtKst 를 sourcesPatch.checkedAtKst 로 설정(본문·이미지·제목 등 다른 필드는 변경하지 않는다)",
+   "changedFields": [
+    "sources",
+    "checkedAtKst"
+   ],
+   "before": {
+    "sources": 0,
+    "checkedAtKst": null,
+    "bodyCharsNoSpace": 977,
+    "bodyCharsWithSpace": 1255,
+    "triageLengthNoSpace": 977,
+    "thin": true
+   },
+   "after": {
+    "sources": 4,
+    "checkedAtKst": "2026-12-31 19:00 KST",
+    "bodyCharsNoSpace": 977,
+    "bodyCharsWithSpace": 1255
+   },
+   "sourcesPatch": {
+    "id": "dpick-issue-20261222-10",
+    "sources": [
+     {
+      "organization": "국립발레단",
+      "title": "공연 — 호두까기인형 The Nutcracker (2026.12.11~12.27 예술의전당 오페라극장)",
+      "url": "http://www.korean-national-ballet.kr/ko/performance/view?id=1476",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 19:00 KST",
+      "usedFor": "국립발레단 호두까기인형 12월 11~27일 예술의전당 오페라극장, 안무 유리 그리고로비치, 국립심포니오케스트라 연주, R석 120,000원·S석 100,000원 — 본문 “국립발레단 그리고로비치 판본·27일까지·R석 12만 원” 확인"
+     },
+     {
+      "organization": "예술의전당",
+      "title": "2026 예술의전당 & 국립발레단 〈호두까기인형〉 상세 정보",
+      "url": "https://www.sac.or.kr/site/main/show/show_view?SN=86292",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 19:00 KST",
+      "usedFor": "2000년부터 매년 겨울 공연한 스테디셀러, 볼쇼이발레단을 33년 이끈 유리 그리고로비치 버전, 120분(1막 50분·휴식 20분·2막 50분), 48개월 이상 관람"
+     },
+     {
+      "organization": "서울관광재단 VisitSeoul",
+      "title": "2026 유니버설발레단 〈호두까기인형〉 (서울 공식 관광정보)",
+      "url": "https://korean.visitseoul.net/exhibition/2026UniversalBallet/KOPmmmuu3",
+      "publishedDate": "2026-11-30",
+      "checkedAtKst": "2026-12-31 19:00 KST",
+      "usedFor": "유니버설발레단 호두까기인형 2026년 12월 17~30일 세종문화회관 대극장 — 본문 “유니버설발레단 17~30일 세종문화회관” 확인"
+     },
+     {
+      "organization": "문화포털(문화체육관광부)",
+      "title": "한눈에 보는 문화정보 — 2026 유니버설발레단 〈호두까기인형〉",
+      "url": "https://culture.go.kr/portal/cltInfo/oneCltInfo/oneCltInfoView.do?menuNo=200010&pblprfrSn=411761",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 19:00 KST",
+      "usedFor": "공연 기간 2026-12-17~12-30, 세종대극장, VIP석 140,000원·R석 120,000원·S석 90,000원·A석 60,000원·B석 30,000원, 소요시간 2시간"
+     }
+    ],
+    "checkedAtKst": "2026-12-31 19:00 KST"
+   }
+  },
+  {
+   "id": "dpick-travel-batch2-20261220-01-seoul-winter-hotel-arex-esim",
+   "url": "https://dpick.net/articles/dpick-travel-batch2-20261220-01-seoul-winter-hotel-arex-esim",
+   "lang": "ko",
+   "kind": "travel",
+   "category": "여행",
+   "title": "서울 겨울 호캉스 1박 2일, 명동·홍대 야경과 공항철도 AREX로 이어지는 코스",
+   "publishedAt": "2026-12-20T13:00:00Z",
+   "triagePriority": "P2",
+   "triageReasonCode": "TRAVEL_OFFICIAL_CHECK",
+   "apply": "id로 라이브 기사를 찾아 sourcesPatch.sources[] 를 sources 필드에 병합하고 checkedAtKst 를 sourcesPatch.checkedAtKst 로 설정(본문·이미지·제목 등 다른 필드는 변경하지 않는다)",
+   "changedFields": [
+    "sources",
+    "checkedAtKst"
+   ],
+   "before": {
+    "sources": 0,
+    "checkedAtKst": null,
+    "bodyCharsNoSpace": 1532,
+    "bodyCharsWithSpace": 1944,
+    "triageLengthNoSpace": 1532,
+    "thin": false
+   },
+   "after": {
+    "sources": 4,
+    "checkedAtKst": "2026-12-31 19:00 KST",
+    "bodyCharsNoSpace": 1532,
+    "bodyCharsWithSpace": 1944
+   },
+   "sourcesPatch": {
+    "id": "dpick-travel-batch2-20261220-01-seoul-winter-hotel-arex-esim",
+    "sources": [
+     {
+      "organization": "공항철도(AREX)",
+      "title": "직통열차 소개 — 노선·소요시간·운임",
+      "url": "https://www.airportrailroad.com/train/express/introduce",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 19:00 KST",
+      "usedFor": "서울역~인천공항1터미널 43분·2터미널 51분, 어른 13,000원(정상운임 18,500원·19,100원), 일반열차 홍대입구 정차 — 본문 AREX 직통 43분·51분·13,000원·18,500원·홍대입구 확인"
+     },
+     {
+      "organization": "서울관광재단 VisitSeoul",
+      "title": "공항에서 시내로 — 공항철도(AREX)",
+      "url": "https://korean.visitseoul.net/airport-to-seoul/643",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 19:00 KST",
+      "usedFor": "직통열차 43분·성인 13,000원, 일반열차 59분·교통카드 4,750원, 홍대 등 환승 정차 — 본문 “일반열차 59분·4,750원·홍대입구” 확인"
+     },
+     {
+      "organization": "서울관광재단 VisitSeoul",
+      "title": "서울스카이 (서울 공식 관광정보)",
+      "url": "https://korean.visitseoul.net/attractions/SeoulSky/KOPowtoyc",
+      "publishedDate": "2023-07-11",
+      "checkedAtKst": "2026-12-31 19:00 KST",
+      "usedFor": "서울스카이 운영시간 일~목 10:30~22:00·금~토 10:30~23:00, 어른 33,000원, 잠실 롯데월드타워 117~123층 — 본문 “서울스카이 전망대” 확인"
+     },
+     {
+      "organization": "한국관광공사 대한민국 구석구석",
+      "title": "서울여행, 반짝이는 겨울 야경 명소 4 (야간관광 밤밤곡곡)",
+      "url": "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=7e1a9ea2-4016-417c-a1cf-191eca279a39",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 19:00 KST",
+      "usedFor": "남산 서울타워·서울로 7017 등 서울 도심 겨울 야경 명소 — 본문 “남산 N서울타워·서울 야경” 동선 근거"
+     }
+    ],
+    "checkedAtKst": "2026-12-31 19:00 KST"
+   }
+  },
+  {
+   "id": "dpick-travel-batch2-20261220-02-jeju-winter-tangerine-hallasan",
+   "url": "https://dpick.net/articles/dpick-travel-batch2-20261220-02-jeju-winter-tangerine-hallasan",
+   "lang": "ko",
+   "kind": "travel",
+   "category": "여행",
+   "title": "제주 겨울 2박 3일, 감귤밭 햇살과 한라산 설경을 담는 코스",
+   "publishedAt": "2026-12-20T13:10:00Z",
+   "triagePriority": "P2",
+   "triageReasonCode": "TRAVEL_OFFICIAL_CHECK",
+   "apply": "id로 라이브 기사를 찾아 sourcesPatch.sources[] 를 sources 필드에 병합하고 checkedAtKst 를 sourcesPatch.checkedAtKst 로 설정(본문·이미지·제목 등 다른 필드는 변경하지 않는다)",
+   "changedFields": [
+    "sources",
+    "checkedAtKst"
+   ],
+   "before": {
+    "sources": 0,
+    "checkedAtKst": null,
+    "bodyCharsNoSpace": 1496,
+    "bodyCharsWithSpace": 1942,
+    "triageLengthNoSpace": 1496,
+    "thin": false
+   },
+   "after": {
+    "sources": 4,
+    "checkedAtKst": "2026-12-31 19:00 KST",
+    "bodyCharsNoSpace": 1496,
+    "bodyCharsWithSpace": 1942
+   },
+   "sourcesPatch": {
+    "id": "dpick-travel-batch2-20261220-02-jeju-winter-tangerine-hallasan",
+    "sources": [
+     {
+      "organization": "한라산탐방예약시스템(제주특별자치도)",
+      "title": "한라산국립공원 등산허용 안내 — 입산·하산 제한시간",
+      "url": "https://visithalla.jeju.go.kr/contents/contents.do?id=49&language=koKR",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 19:00 KST",
+      "usedFor": "동절기 입산 마감 어리목·영실 12:00, 성판악·관음사 11:30, 돈내코 10:00, 하산 마감 윗세오름 15:00·남벽분기점 14:00 — 본문 “동절기 한라산 입산·하산 마감” 확인"
+     },
+     {
+      "organization": "제주관광공사 VisitJeju",
+      "title": "찬 바람이 부는 계절, 마을이 품은 따스함 — 제주 겨울 마을 (감귤·동백)",
+      "url": "https://www.visitjeju.net/kr/themtour/view?contentsid=CNTS_300000000015296",
+      "publishedDate": "2026-11-20",
+      "checkedAtKst": "2026-12-31 19:00 KST",
+      "usedFor": "12월 남원·효돈·월평 일대가 감귤이 자라는 대표 지역, 감귤 체험 농장·12월부터 피는 애기동백 — 본문 “서귀포 감귤밭·동백” 확인"
+     },
+     {
+      "organization": "제주관광공사 VisitJeju",
+      "title": "제주 나우다 [감귤]을 만나 — 겨울 감귤 여행",
+      "url": "https://www.visitjeju.net/kr/themtour/view?contentsid=CNTS_300000000015309",
+      "publishedDate": "2026-11-25",
+      "checkedAtKst": "2026-12-31 19:00 KST",
+      "usedFor": "서귀포감귤박물관, 겨울 감귤 체험 농장(제주옥림·쇠소깍산물관광농원 등) 운영 정보 — 본문 “서귀포 감귤 체험 농장” 확인"
+     },
+     {
+      "organization": "제주관광공사 VisitJeju",
+      "title": "성산일출봉 — 유네스코 세계자연유산·천연기념물 제420호",
+      "url": "https://www.visitjeju.net/kr/detail/view?contentsid=CONT_000000000500349",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 19:00 KST",
+      "usedFor": "성산일출봉이 유네스코 세계자연유산·천연기념물 제420호이며 한라산·거문오름 용암동굴계와 함께 등재, 동절기 06:00~18:00(매표 17:00까지), 첫째 주 월요일 휴무 — 본문 “동쪽 유네스코 유적지(성산일출봉·만장굴)” 확인"
+     }
+    ],
+    "checkedAtKst": "2026-12-31 19:00 KST"
+   }
+  },
+  {
+   "id": "dpick-travel-batch2-20261220-05-sapporo-snow-festival-biei-tour",
+   "url": "https://dpick.net/articles/dpick-travel-batch2-20261220-05-sapporo-snow-festival-biei-tour",
+   "lang": "ko",
+   "kind": "travel",
+   "category": "여행",
+   "title": "삿포로 눈축제 2027과 비에이 일일투어, 홋카이도 겨울 3박 4일",
+   "publishedAt": "2026-12-20T13:40:00Z",
+   "triagePriority": "P2",
+   "triageReasonCode": "TRAVEL_OFFICIAL_CHECK",
+   "apply": "id로 라이브 기사를 찾아 sourcesPatch.sources[] 를 sources 필드에 병합하고 checkedAtKst 를 sourcesPatch.checkedAtKst 로 설정(본문·이미지·제목 등 다른 필드는 변경하지 않는다)",
+   "changedFields": [
+    "sources",
+    "checkedAtKst"
+   ],
+   "before": {
+    "sources": 0,
+    "checkedAtKst": null,
+    "bodyCharsNoSpace": 1531,
+    "bodyCharsWithSpace": 1947,
+    "triageLengthNoSpace": 1531,
+    "thin": false
+   },
+   "after": {
+    "sources": 4,
+    "checkedAtKst": "2026-12-31 19:00 KST",
+    "bodyCharsNoSpace": 1531,
+    "bodyCharsWithSpace": 1947
+   },
+   "sourcesPatch": {
+    "id": "dpick-travel-batch2-20261220-05-sapporo-snow-festival-biei-tour",
+    "sources": [
+     {
+      "organization": "삿포로 눈축제 실행위원회 (さっぽろ雪まつり公式)",
+      "title": "2027さっぽろ雪まつり（第77回）の開催概要について",
+      "url": "https://www.snowfes.com/news/948.html",
+      "publishedDate": "2026-07-13",
+      "checkedAtKst": "2026-12-31 19:00 KST",
+      "usedFor": "2027년 제77회 삿포로 눈축제 2월 4일~11일 8일간, 대도회장 서1정목~서11정목, 쓰도무·스스키노 회장, 대설상 5기 중심 구성 — 본문 “2027년 제77회·2월 4~11일·3개 회장·대설상 5개” 확인"
+     },
+     {
+      "organization": "삿포로 눈축제 실행위원회 (さっぽろ雪まつり公式)",
+      "title": "大通会場 — 2027年2月4日~2月11日",
+      "url": "https://www.snowfes.com/sites/odori/",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 19:00 KST",
+      "usedFor": "오도리 회장 대설상·프로젝션 매핑·라이팅업 22:00까지 — 본문 “오도리 회장 서1~서11초·밤 조명과 프로젝션 매핑” 확인"
+     },
+     {
+      "organization": "삿포로 관광협회 웰컴 투 삿포로",
+      "title": "삿포로 눈축제 (이벤트 일람)",
+      "url": "https://www.sapporo.travel/ko/event/event-list/sapporo_snow_festival/",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 19:00 KST",
+      "usedFor": "2027년 2월 4~11일, 국내외 약 200만 명 이상 방문, 오도리 공원 1~12초메 약 1.5km, 일몰~22시 조명, 쓰도무·스스키노 회장 — 본문 확인"
+     },
+     {
+      "organization": "홋카이도 관광기구 HOKKAIDO LOVE!",
+      "title": "삿포로 눈축제 (홋카이도 공식 관광 사이트)",
+      "url": "https://www.visit-hokkaido.jp/kr/event/detail_11001.html",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 19:00 KST",
+      "usedFor": "오도리·스스키노·쓰도무 회장별 볼거리(대형 눈조각·조명·프로젝션 매핑·얼음조각·튜브 슬라이더·스노 래프팅) — 본문 “쓰도무 튜브 슬라이더·스노 래프팅, 스스키노 얼음조각” 확인"
+     }
+    ],
+    "checkedAtKst": "2026-12-31 19:00 KST"
+   }
+  },
+  {
+   "id": "dpick-inbound-kr-20261220-01-busan-winter-sea-blueline-gwangalli",
+   "url": "https://dpick.net/articles/dpick-inbound-kr-20261220-01-busan-winter-sea-blueline-gwangalli",
+   "lang": "ko",
+   "kind": "travel",
+   "category": "여행",
+   "title": "부산 겨울 바다 1박 2일, 해운대 블루라인파크 스카이캡슐·광안리 야경과 숙소",
+   "publishedAt": "2026-12-20T14:10:00Z",
+   "triagePriority": "P2",
+   "triageReasonCode": "TRAVEL_OFFICIAL_CHECK",
+   "apply": "id로 라이브 기사를 찾아 sourcesPatch.sources[] 를 sources 필드에 병합하고 checkedAtKst 를 sourcesPatch.checkedAtKst 로 설정(본문·이미지·제목 등 다른 필드는 변경하지 않는다)",
+   "changedFields": [
+    "sources",
+    "checkedAtKst"
+   ],
+   "before": {
+    "sources": 0,
+    "checkedAtKst": null,
+    "bodyCharsNoSpace": 1461,
+    "bodyCharsWithSpace": 1874,
+    "triageLengthNoSpace": 1461,
+    "thin": false
+   },
+   "after": {
+    "sources": 4,
+    "checkedAtKst": "2026-12-31 19:00 KST",
+    "bodyCharsNoSpace": 1461,
+    "bodyCharsWithSpace": 1874
+   },
+   "sourcesPatch": {
+    "id": "dpick-inbound-kr-20261220-01-busan-winter-sea-blueline-gwangalli",
+    "sources": [
+     {
+      "organization": "해운대블루라인파크",
+      "title": "이용안내 — 요금안내 (해변열차·스카이캡슐)",
+      "url": "https://www.bluelinepark.com/fare.do",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 19:00 KST",
+      "usedFor": "해변열차 1회권 10,000원·모든역권 16,000원, 스카이캡슐 1대 2인승 50,000원 — 본문 요금 확인"
+     },
+     {
+      "organization": "해운대블루라인파크",
+      "title": "해운대 해변열차 — 운행시간",
+      "url": "https://www.bluelinepark.com/beachTramTime.do",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 19:00 KST",
+      "usedFor": "동절기(11~2월) 해변열차 09:00~19:00 — 본문 “동절기 해변열차 09:00~19:00” 확인"
+     },
+     {
+      "organization": "해운대블루라인파크",
+      "title": "스카이캡슐 — 운행시간",
+      "url": "https://www.bluelinepark.com/skyCapsuleTime.do",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 19:00 KST",
+      "usedFor": "동절기 스카이캡슐 08:30~18:00 — 본문 “동절기 스카이캡슐 08:30~18:00” 확인"
+     },
+     {
+      "organization": "부산관광공사 Visit Busan",
+      "title": "부산 야경 투어 (테마여행)",
+      "url": "https://www.visitbusan.net/index.do?lang_cd=ko&menuCd=DOM_000000202002001000&uc_seq=489",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 19:00 KST",
+      "usedFor": "광안리 해변에서 바라보는 광안대교 야경과 해운대 야경 — 본문 “광안리 해변·광안대교 야경” 확인"
+     }
+    ],
+    "checkedAtKst": "2026-12-31 19:00 KST"
+   }
+  },
+  {
+   "id": "dpick-inbound-kr-20261220-03-seoul-palace-hanbok-bukchon-insadong",
+   "url": "https://dpick.net/articles/dpick-inbound-kr-20261220-03-seoul-palace-hanbok-bukchon-insadong",
+   "lang": "ko",
+   "kind": "travel",
+   "category": "여행",
+   "title": "서울 고궁 겨울 산책, 경복궁 한복 체험·북촌 한옥마을·인사동",
+   "publishedAt": "2026-12-20T14:30:00Z",
+   "triagePriority": "P2",
+   "triageReasonCode": "TRAVEL_OFFICIAL_CHECK",
+   "apply": "id로 라이브 기사를 찾아 sourcesPatch.sources[] 를 sources 필드에 병합하고 checkedAtKst 를 sourcesPatch.checkedAtKst 로 설정(본문·이미지·제목 등 다른 필드는 변경하지 않는다)",
+   "changedFields": [
+    "sources",
+    "checkedAtKst"
+   ],
+   "before": {
+    "sources": 0,
+    "checkedAtKst": null,
+    "bodyCharsNoSpace": 1331,
+    "bodyCharsWithSpace": 1743,
+    "triageLengthNoSpace": 1331,
+    "thin": false
+   },
+   "after": {
+    "sources": 4,
+    "checkedAtKst": "2026-12-31 19:00 KST",
+    "bodyCharsNoSpace": 1331,
+    "bodyCharsWithSpace": 1743
+   },
+   "sourcesPatch": {
+    "id": "dpick-inbound-kr-20261220-03-seoul-palace-hanbok-bukchon-insadong",
+    "sources": [
+     {
+      "organization": "궁능유적본부(국가유산청)",
+      "title": "관람안내 > 관람시간 > 경복궁",
+      "url": "https://royal.khs.go.kr/ROYAL/contents/R702000000.do?schGroupCode=gbg",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 19:00 KST",
+      "usedFor": "경복궁 1~2월·11~12월 09:00~17:00(입장마감 16:00), 정기휴일 화요일 — 본문 “동절기 09:00~17:00·입장 마감 16:00·화요일 휴궁” 확인"
+     },
+     {
+      "organization": "국가유산청",
+      "title": "국가유산 관람정보 — 경복궁 관람요금·휴관일",
+      "url": "https://khs.go.kr/html/HtmlPage.do?mn=NS_01_25&pg=%2Fwatch_info%2FpalacesRoyalGuide.jsp",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 19:00 KST",
+      "usedFor": "성인 관람요금 3,000원, 한복착용자 무료입장, 매주 화요일 휴관(공휴일 겹침 시 개방) — 본문 “성인 3,000원·한복 무료입장” 확인"
+     },
+     {
+      "organization": "서울관광재단 VisitSeoul",
+      "title": "경복궁 (서울 공식 관광정보)",
+      "url": "https://korean.visitseoul.net/area/%EA%B2%BD%EB%B3%B5%EA%B6%81/KOP000072",
+      "publishedDate": "2015-12-02",
+      "checkedAtKst": "2026-12-31 19:00 KST",
+      "usedFor": "상하의를 갖춘 한복 착용 시 경복궁 무료입장, 동절기 관람시간·화요일 휴궁, 대인 3,000원 — 본문 확인"
+     },
+     {
+      "organization": "서울관광재단 VisitSeoul",
+      "title": "북촌한옥마을 (서울 공식 관광정보)",
+      "url": "https://korean.visitseoul.net/area/%EB%B6%81%EC%B4%8C%ED%95%9C%EC%98%A5%EB%A7%88%EC%9D%84/KOP000261",
+      "publishedDate": "2015-12-02",
+      "checkedAtKst": "2026-12-31 19:00 KST",
+      "usedFor": "북촌한옥마을은 주민이 실제 거주하는 생활 한옥촌으로 관광객 방문시간 제한(10:00~17:00)·정숙 관광 예절 안내 — 본문 “주민 거주지, 조용히 걸으며 사진” 확인"
+     }
+    ],
+    "checkedAtKst": "2026-12-31 19:00 KST"
+   }
+  }
+ ],
+ "urlVerification": [
+  {
+   "url": "https://www.lg.co.kr/media/release/30910",
+   "http": "200",
+   "effectiveUrl": "https://www.lg.co.kr/media/release/30910",
+   "bytes": 38485,
+   "sha256": "7d65fbade349724c9bae82f72c81c5c59cf78fa8ea31635bf28adc99d64b017e",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "보도자료 | 미디어 | LG",
+   "jsTitle": "",
+   "keywordChecked": [
+    "990g",
+    "에어로카본",
+    "16Z99V",
+    "엑사원 3.5",
+    "71.34Wh"
+   ],
+   "keywordFound": {
+    "990g": true,
+    "에어로카본": true,
+    "16Z99V": true,
+    "엑사원 3.5": true,
+    "71.34Wh": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-issue-20261220-02"
+   ],
+   "checkedAtKst": "2026-12-31 19:00 KST",
+   "error": ""
+  },
+  {
+   "url": "https://www.lge.co.kr/story/newsroom/236268",
+   "http": "200",
+   "effectiveUrl": "https://www.lge.co.kr/story/newsroom/236268",
+   "bytes": 218265,
+   "sha256": "6cceed4c29ced2e173233c5fa3dcd86d1b7cef2771a52b486165b70349cee239",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "“대화면 16형 노트북 무게 1kg 미만으로 더 가벼워져” LG전자, 2027년형 ‘LG 그램 프로’ 공개 | LG전자 뉴스룸 | LG전자",
+   "jsTitle": "",
+   "keywordChecked": [
+    "990g",
+    "에어로카본",
+    "16Z99V",
+    "엑사원 3.5",
+    "71.34Wh"
+   ],
+   "keywordFound": {
+    "990g": true,
+    "에어로카본": true,
+    "16Z99V": true,
+    "엑사원 3.5": true,
+    "71.34Wh": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-issue-20261220-02"
+   ],
+   "checkedAtKst": "2026-12-31 19:00 KST",
+   "error": ""
+  },
+  {
+   "url": "https://news.samsung.com/uk/samsung-to-unveil-new-bespoke-ai-appliances-designed-to-make-better-use-of-space-and-time-at-ces-2027",
+   "http": "200",
+   "effectiveUrl": "https://news.samsung.com/uk/samsung-to-unveil-new-bespoke-ai-appliances-designed-to-make-better-use-of-space-and-time-at-ces-2027",
+   "bytes": 123131,
+   "sha256": "e149bf9aa894efbb643189acee019708bfbf5a222bcc86cd955dd3e2d555e0b0",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "Samsung To Unveil New Bespoke AI Appliances Designed To Make Better Use of Space and Time at CES 2027 – Samsung Newsroom U.K.",
+   "jsTitle": "",
+   "keywordChecked": [
+    "Home Wet Cleaning",
+    "Outdoor Water-Repellent Care",
+    "Bespoke AI Laundry Combo",
+    "CES 2027"
+   ],
+   "keywordFound": {
+    "Home Wet Cleaning": true,
+    "Outdoor Water-Repellent Care": true,
+    "Bespoke AI Laundry Combo": true,
+    "CES 2027": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-issue-20261220-02"
+   ],
+   "checkedAtKst": "2026-12-31 19:00 KST",
+   "error": ""
+  },
+  {
+   "url": "https://www.ces.tech/plan-your-visit/dates-and-hours/",
+   "http": "200",
+   "effectiveUrl": "https://www.ces.tech/plan-your-visit/dates-and-hours/",
+   "bytes": 283188,
+   "sha256": "cd79573cf53effab755e52a96e1094e7f2b8b9396829935ceeccba328c599523",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "Dates and Hours",
+   "jsTitle": "",
+   "keywordChecked": [
+    "JAN 6",
+    "JAN 9",
+    "CES 2027"
+   ],
+   "keywordFound": {
+    "JAN 6": true,
+    "JAN 9": true,
+    "CES 2027": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-issue-20261220-02"
+   ],
+   "checkedAtKst": "2026-12-31 19:00 KST",
+   "error": ""
+  },
+  {
+   "url": "https://blog.naver.com/PostView.naver?blogId=naver_search&logNo=224520164666",
+   "http": "200",
+   "effectiveUrl": "https://blog.naver.com/PostView.naver?blogId=naver_search&logNo=224520164666",
+   "bytes": 385480,
+   "sha256": "d1619e708e7015ecf3e88da636fa341801350558435e0ffa5f66f7ecb0da56f9",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "2026년 네이버 검색어 연말 결산을 공개합니다. : 네이버 블로그",
+   "jsTitle": "",
+   "keywordChecked": [
+    "코스피 지수",
+    "두쫀쿠",
+    "월별 최다 검색어",
+    "5배"
+   ],
+   "keywordFound": {
+    "코스피 지수": true,
+    "두쫀쿠": true,
+    "월별 최다 검색어": true,
+    "5배": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-issue-20261220-04"
+   ],
+   "checkedAtKst": "2026-12-31 19:00 KST",
+   "error": ""
+  },
+  {
+   "url": "https://www.kakaocorp.com/page/detail/12233",
+   "http": "200",
+   "effectiveUrl": "https://www.kakaocorp.com/page/detail/12233",
+   "bytes": 73335,
+   "sha256": "161a663fae537b1cdf9c85640ee7098fc8bbdd36c48036c1517262d557fbe60a",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "“선물은 넓어지고, 취향은 깊어지다” 카카오톡 선물하기, 2026년 선물 트렌드 공개 | 카카오",
+   "jsTitle": "",
+   "keywordChecked": [
+    "2,850만 건",
+    "26.7%",
+    "9,080",
+    "나에게 선물",
+    "53만 건"
+   ],
+   "keywordFound": {
+    "2,850만 건": true,
+    "26.7%": true,
+    "9,080": true,
+    "나에게 선물": true,
+    "53만 건": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-issue-20261220-04"
+   ],
+   "checkedAtKst": "2026-12-31 19:00 KST",
+   "error": ""
+  },
+  {
+   "url": "https://blog.google/intl/ko-kr/products/explore-get-answers/year-in-search-2026-kr/",
+   "http": "200",
+   "effectiveUrl": "https://blog.google/intl/ko-kr/products/explore-get-answers/year-in-search-2026-kr/",
+   "bytes": 450393,
+   "sha256": "25933153752b03bee83126f24227b5964ba1b9b7637730c9c90927f4b822cd06",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "검색어로 돌아본 2026년: 더 나은 내일을 고민하고, 오늘의 즐거움을 발견하며 채워간 일상",
+   "jsTitle": "",
+   "keywordChecked": [
+    "제미나이",
+    "월드컵",
+    "민생"
+   ],
+   "keywordFound": {
+    "제미나이": true,
+    "월드컵": true,
+    "민생": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-issue-20261220-04"
+   ],
+   "checkedAtKst": "2026-12-31 19:00 KST",
+   "error": ""
+  },
+  {
+   "url": "https://www.meta.com/help/ai-glasses/1391796469223757/",
+   "http": "200",
+   "effectiveUrl": "https://www.meta.com/help/ai-glasses/1391796469223757/",
+   "bytes": 1513842,
+   "sha256": "9267594821972a84e62564044f83721dfe19638b0b88bce589b20732e93d608e",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "How to use Muse on your AI glasses (Beta) | AI Glasses Help | Meta",
+   "jsTitle": "",
+   "keywordChecked": [
+    "Muse",
+    "beta",
+    "Meta AI",
+    "custom name",
+    "18"
+   ],
+   "keywordFound": {
+    "Muse": true,
+    "beta": true,
+    "Meta AI": true,
+    "custom name": true,
+    "18": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-issue-20261220-06"
+   ],
+   "checkedAtKst": "2026-12-31 19:00 KST",
+   "error": ""
+  },
+  {
+   "url": "https://blog.google/intl/ko-kr/company-news/technology/new-gemini-agent-kr/",
+   "http": "200",
+   "effectiveUrl": "https://blog.google/intl/ko-kr/company-news/technology/new-gemini-agent-kr/",
+   "bytes": 386499,
+   "sha256": "6f9542650da18f9611472abc1d1a98f2b876bfac8d9720268a6b92f9d26d6501",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "늘 한발 앞서 움직이는 새로운 ‘제미나이 에이전트’를 만나보세요",
+   "jsTitle": "",
+   "keywordChecked": [
+    "제미나이 에이전트",
+    "한국",
+    "무료",
+    "에이전트",
+    "백그라운드"
+   ],
+   "keywordFound": {
+    "제미나이 에이전트": true,
+    "한국": true,
+    "무료": true,
+    "에이전트": true,
+    "백그라운드": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-issue-20261220-06"
+   ],
+   "checkedAtKst": "2026-12-31 19:00 KST",
+   "error": ""
+  },
+  {
+   "url": "https://www.aboutamazon.com/news/devices/echo-show-16-setup-features",
+   "http": "200",
+   "effectiveUrl": "https://www.aboutamazon.com/news/devices/echo-show-16-setup-features",
+   "bytes": 213068,
+   "sha256": "ad5d76ef432c8d3b14e8f88521b290b7764a081c797aca308c8b84ca190c8141",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "Echo Show 16 is now shipping: How to set up and use it",
+   "jsTitle": "",
+   "keywordChecked": [
+    "Echo Show 16",
+    "499.99",
+    "569.99",
+    "40%",
+    "Alexa+"
+   ],
+   "keywordFound": {
+    "Echo Show 16": true,
+    "499.99": true,
+    "569.99": true,
+    "40%": true,
+    "Alexa+": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-issue-20261220-06"
+   ],
+   "checkedAtKst": "2026-12-31 19:00 KST",
+   "error": ""
+  },
+  {
+   "url": "https://www.aboutamazon.com/news/devices/echo-show-16-smart-display",
+   "http": "200",
+   "effectiveUrl": "https://www.aboutamazon.com/news/devices/echo-show-16-smart-display",
+   "bytes": 248649,
+   "sha256": "a325239132a7f0020259636d57962ef8983daee1c872618505ef45a9fc5c4a58",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "Echo Show 16: smart display with Fire TV, night vision camera",
+   "jsTitle": "",
+   "keywordChecked": [
+    "Echo Show 16",
+    "16-inch",
+    "Screen Styles",
+    "499.99",
+    "family organizer"
+   ],
+   "keywordFound": {
+    "Echo Show 16": true,
+    "16-inch": true,
+    "Screen Styles": true,
+    "499.99": true,
+    "family organizer": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-issue-20261220-06"
+   ],
+   "checkedAtKst": "2026-12-31 19:00 KST",
+   "error": ""
+  },
+  {
+   "url": "https://www.fsis.go.kr/front/contents/cmsView.do?cate_id=0301&cnts_id=34360",
+   "http": "200",
+   "effectiveUrl": "https://www.fsis.go.kr/front/contents/cmsView.do?cate_id=0301&cnts_id=34360",
+   "bytes": 1004026,
+   "sha256": "6e1c836f9533c7b83dbf00242f7eb1064f63e56098cbe9f0424ebef1c283c836",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "",
+   "jsTitle": "",
+   "keywordChecked": [
+    "방어",
+    "12월",
+    "제철",
+    "대방어"
+   ],
+   "keywordFound": {
+    "방어": true,
+    "12월": true,
+    "제철": true,
+    "대방어": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-issue-20261220-08"
+   ],
+   "checkedAtKst": "2026-12-31 19:00 KST",
+   "error": ""
+  },
+  {
+   "url": "https://www.fsis.go.kr/front/contents/cmsView.do?cate_id=0301&cnts_id=32241",
+   "http": "200",
+   "effectiveUrl": "https://www.fsis.go.kr/front/contents/cmsView.do?cate_id=0301&cnts_id=32241",
+   "bytes": 116873,
+   "sha256": "cd4b6cb8bab9b82fdbd5b89b9c03a7f00424ec99b4f4bc140ce634bed7373830",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "",
+   "jsTitle": "",
+   "keywordChecked": [
+    "방어",
+    "대방어",
+    "11 월",
+    "2 월",
+    "산란기"
+   ],
+   "keywordFound": {
+    "방어": true,
+    "대방어": true,
+    "11 월": true,
+    "2 월": true,
+    "산란기": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-issue-20261220-08"
+   ],
+   "checkedAtKst": "2026-12-31 19:00 KST",
+   "error": ""
+  },
+  {
+   "url": "https://www.mof.go.kr/doc/ko/selectDoc.do?bbsSeq=10&docSeq=66838&menuSeq=971",
+   "http": "200",
+   "effectiveUrl": "https://www.mof.go.kr/doc/ko/selectDoc.do?bbsSeq=10&docSeq=66838&menuSeq=971",
+   "bytes": 138074,
+   "sha256": "b7c093e6557345ee35673eaf68c22e79348db7086597bc842fe33a0e5b08b43e",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "보도자료 평년보다 1℃ 높은 올여름 바다, 역대 최대 장비 보급으로 어가 피해 막는다 해양수산부",
+   "jsTitle": "",
+   "keywordChecked": [
+    "고수온",
+    "85일",
+    "적조",
+    "평년보다"
+   ],
+   "keywordFound": {
+    "고수온": true,
+    "85일": true,
+    "적조": true,
+    "평년보다": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-issue-20261220-08"
+   ],
+   "checkedAtKst": "2026-12-31 19:00 KST",
+   "error": ""
+  },
+  {
+   "url": "https://www.mof.go.kr/doc/ko/selectDoc.do?bbsSeq=10&docSeq=70093&menuSeq=971",
+   "http": "200",
+   "effectiveUrl": "https://www.mof.go.kr/doc/ko/selectDoc.do?bbsSeq=10&docSeq=70093&menuSeq=971",
+   "bytes": 143031,
+   "sha256": "232ae8963bd16ccb8fed479120fc4fbc30de0752f7250c51d5f82cc1fb66b456",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "보도자료 해수부 기후 위기를 넘어 해양수산의 새로운 성장 기회를 연다 해양수산부",
+   "jsTitle": "",
+   "keywordChecked": [
+    "1968",
+    "두 배",
+    "수온",
+    "고수온"
+   ],
+   "keywordFound": {
+    "1968": true,
+    "두 배": true,
+    "수온": true,
+    "고수온": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-issue-20261220-08"
+   ],
+   "checkedAtKst": "2026-12-31 19:00 KST",
+   "error": ""
+  },
+  {
+   "url": "http://www.korean-national-ballet.kr/ko/performance/view?id=1476",
+   "http": "200",
+   "effectiveUrl": "http://www.korean-national-ballet.kr/ko/performance/view?id=1476",
+   "bytes": 44033,
+   "sha256": "857b143acf84476b24ed4ed263e51dcb2603d4b67ea31f5b1d4b2b7227761ffe",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "공연 | (재)국립발레단",
+   "jsTitle": "",
+   "keywordChecked": [
+    "호두까기인형",
+    "그리고로비치",
+    "예술의전당",
+    "12.27",
+    "120,000"
+   ],
+   "keywordFound": {
+    "호두까기인형": true,
+    "그리고로비치": true,
+    "예술의전당": true,
+    "12.27": true,
+    "120,000": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-issue-20261222-10"
+   ],
+   "checkedAtKst": "2026-12-31 19:00 KST",
+   "error": ""
+  },
+  {
+   "url": "https://www.sac.or.kr/site/main/show/show_view?SN=86292",
+   "http": "200",
+   "effectiveUrl": "https://www.sac.or.kr/site/main/show/show_view?SN=86292",
+   "bytes": 452084,
+   "sha256": "7129d550b6bc0a4d9b0c98670306625a9ba340d8539ab02f649ab41543d80737",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "상세 정보 | 공연·전시 | 예술의전당",
+   "jsTitle": "",
+   "keywordChecked": [
+    "호두까기인형",
+    "그리고로비치",
+    "국립발레단",
+    "12월 27일",
+    "120,000"
+   ],
+   "keywordFound": {
+    "호두까기인형": true,
+    "그리고로비치": true,
+    "국립발레단": true,
+    "12월 27일": true,
+    "120,000": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-issue-20261222-10"
+   ],
+   "checkedAtKst": "2026-12-31 19:00 KST",
+   "error": ""
+  },
+  {
+   "url": "https://korean.visitseoul.net/exhibition/2026UniversalBallet/KOPmmmuu3",
+   "http": "200",
+   "effectiveUrl": "https://korean.visitseoul.net/exhibition/2026UniversalBallet/KOPmmmuu3",
+   "bytes": 230986,
+   "sha256": "f9b2fb09af25f706402ad1f6f01d2e163e676072242f06222519c743fe68e4cc",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "2026 유니버설발레단 〈호두까기인형〉 | 크리스마스 발레 공연 | 서울 공식 관광정보 웹사이트",
+   "jsTitle": "",
+   "keywordChecked": [
+    "호두까기인형",
+    "유니버설발레단",
+    "세종문화회관"
+   ],
+   "keywordFound": {
+    "호두까기인형": true,
+    "유니버설발레단": true,
+    "세종문화회관": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-issue-20261222-10"
+   ],
+   "checkedAtKst": "2026-12-31 19:00 KST",
+   "error": ""
+  },
+  {
+   "url": "https://culture.go.kr/portal/cltInfo/oneCltInfo/oneCltInfoView.do?menuNo=200010&pblprfrSn=411761",
+   "http": "200",
+   "effectiveUrl": "https://culture.go.kr/portal/cltInfo/oneCltInfo/oneCltInfoView.do?menuNo=200010&pblprfrSn=411761",
+   "bytes": 88285,
+   "sha256": "0cfec42d5373dc65cce9cbb7fd6c7bd94f8ec83c3473e4664be33bd20e3bcac5",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "한눈에 보는 문화정보 | 즐겨요 문화정보 | 문화포털",
+   "jsTitle": "",
+   "keywordChecked": [
+    "호두까기인형",
+    "유니버설발레단",
+    "2026-12-17",
+    "세종대극장",
+    "120,000"
+   ],
+   "keywordFound": {
+    "호두까기인형": true,
+    "유니버설발레단": true,
+    "2026-12-17": true,
+    "세종대극장": true,
+    "120,000": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-issue-20261222-10"
+   ],
+   "checkedAtKst": "2026-12-31 19:00 KST",
+   "error": ""
+  },
+  {
+   "url": "https://www.airportrailroad.com/train/express/introduce",
+   "http": "200",
+   "effectiveUrl": "https://www.airportrailroad.com/train/express/introduce",
+   "bytes": 99877,
+   "sha256": "1f1b6224933eb1a916cc54f487bdb7e495c80b2b97fb273f2f863602058244f9",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "AREX 직통열차 서비스 개요를 확인하세요 | AREX",
+   "jsTitle": "",
+   "keywordChecked": [
+    "43분",
+    "51분",
+    "13,000원",
+    "18,500원",
+    "홍대입구"
+   ],
+   "keywordFound": {
+    "43분": true,
+    "51분": true,
+    "13,000원": true,
+    "18,500원": true,
+    "홍대입구": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-travel-batch2-20261220-01-seoul-winter-hotel-arex-esim"
+   ],
+   "checkedAtKst": "2026-12-31 19:00 KST",
+   "error": ""
+  },
+  {
+   "url": "https://korean.visitseoul.net/airport-to-seoul/643",
+   "http": "200",
+   "effectiveUrl": "https://korean.visitseoul.net/airport-to-seoul/643",
+   "bytes": 257950,
+   "sha256": "294dd4f2be7f47e9ff40553b96e9a6b0de2e82ab20da3770bc454290d7389d14",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "공항에서 시내로 | 서울 공식 관광정보 웹사이트",
+   "jsTitle": "",
+   "keywordChecked": [
+    "43분",
+    "59분",
+    "13,000원",
+    "4,750원",
+    "홍대"
+   ],
+   "keywordFound": {
+    "43분": true,
+    "59분": true,
+    "13,000원": true,
+    "4,750원": true,
+    "홍대": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-travel-batch2-20261220-01-seoul-winter-hotel-arex-esim"
+   ],
+   "checkedAtKst": "2026-12-31 19:00 KST",
+   "error": ""
+  },
+  {
+   "url": "https://korean.visitseoul.net/attractions/SeoulSky/KOPowtoyc",
+   "http": "200",
+   "effectiveUrl": "https://korean.visitseoul.net/attractions/SeoulSky/KOPowtoyc",
+   "bytes": 226793,
+   "sha256": "47661ac32b28c91b3464a987f1a2b2ee8573a14fbaf02b313a7a84451e57d91e",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "서울스카이 | 서울 공식 관광정보 웹사이트",
+   "jsTitle": "",
+   "keywordChecked": [
+    "서울스카이",
+    "10:30",
+    "22:00",
+    "33,000원"
+   ],
+   "keywordFound": {
+    "서울스카이": true,
+    "10:30": true,
+    "22:00": true,
+    "33,000원": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-travel-batch2-20261220-01-seoul-winter-hotel-arex-esim"
+   ],
+   "checkedAtKst": "2026-12-31 19:00 KST",
+   "error": ""
+  },
+  {
+   "url": "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=7e1a9ea2-4016-417c-a1cf-191eca279a39",
+   "http": "200",
+   "effectiveUrl": "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=7e1a9ea2-4016-417c-a1cf-191eca279a39",
+   "bytes": 137434,
+   "sha256": "281b2715524855f0783b39209ab0a8e276b9899a522a1158c5458537beedb3cf",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "서울여행, 반짝이는 겨울 야경 명소 4> 여행기사 | |야간관광 밤밤곡곡:대한민국 구석구석",
+   "jsTitle": "",
+   "keywordChecked": [
+    "남산 서울타워",
+    "서울로 7017",
+    "야경",
+    "21,000원"
+   ],
+   "keywordFound": {
+    "남산 서울타워": true,
+    "서울로 7017": true,
+    "야경": true,
+    "21,000원": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-travel-batch2-20261220-01-seoul-winter-hotel-arex-esim"
+   ],
+   "checkedAtKst": "2026-12-31 19:00 KST",
+   "error": ""
+  },
+  {
+   "url": "https://visithalla.jeju.go.kr/contents/contents.do?id=49&language=koKR",
+   "http": "200",
+   "effectiveUrl": "https://visithalla.jeju.go.kr/contents/contents.do?id=49&language=koKR",
+   "bytes": 29536,
+   "sha256": "72685b670feea6edd6ea1a80a7b398da1ab59832bd83cbebcdf89b18f49ddc55",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "한라산탐방 예약시스템",
+   "jsTitle": "",
+   "keywordChecked": [
+    "동절기",
+    "어리목",
+    "영실",
+    "11:30",
+    "15:00",
+    "돈내코"
+   ],
+   "keywordFound": {
+    "동절기": true,
+    "어리목": true,
+    "영실": true,
+    "11:30": true,
+    "15:00": true,
+    "돈내코": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-travel-batch2-20261220-02-jeju-winter-tangerine-hallasan"
+   ],
+   "checkedAtKst": "2026-12-31 19:00 KST",
+   "error": ""
+  },
+  {
+   "url": "https://www.visitjeju.net/kr/themtour/view?contentsid=CNTS_300000000015296",
+   "http": "200",
+   "effectiveUrl": "https://www.visitjeju.net/kr/themtour/view?contentsid=CNTS_300000000015296",
+   "bytes": 995776,
+   "sha256": "4ecb18075c7ada19bfbee790fb493fb194a39c1d599bee628b0c4fa401c99daf",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "Visit Jeju",
+   "jsTitle": "",
+   "keywordChecked": [
+    "감귤",
+    "겨울",
+    "동백",
+    "12월"
+   ],
+   "keywordFound": {
+    "감귤": true,
+    "겨울": true,
+    "동백": true,
+    "12월": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-travel-batch2-20261220-02-jeju-winter-tangerine-hallasan"
+   ],
+   "checkedAtKst": "2026-12-31 19:00 KST",
+   "error": ""
+  },
+  {
+   "url": "https://www.visitjeju.net/kr/themtour/view?contentsid=CNTS_300000000015309",
+   "http": "200",
+   "effectiveUrl": "https://www.visitjeju.net/kr/themtour/view?contentsid=CNTS_300000000015309",
+   "bytes": 830997,
+   "sha256": "f212dc1968f35baa908b2c7ebc25b0415750b308dc478beef5907e9100fa3a9a",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "Visit Jeju",
+   "jsTitle": "",
+   "keywordChecked": [
+    "감귤",
+    "서귀포감귤박물관",
+    "체험",
+    "겨울"
+   ],
+   "keywordFound": {
+    "감귤": true,
+    "서귀포감귤박물관": true,
+    "체험": true,
+    "겨울": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-travel-batch2-20261220-02-jeju-winter-tangerine-hallasan"
+   ],
+   "checkedAtKst": "2026-12-31 19:00 KST",
+   "error": ""
+  },
+  {
+   "url": "https://www.visitjeju.net/kr/detail/view?contentsid=CONT_000000000500349",
+   "http": "200",
+   "effectiveUrl": "https://www.visitjeju.net/kr/detail/view?contentsid=CONT_000000000500349",
+   "bytes": 1085054,
+   "sha256": "9ebc65fd6da7dcdfae4d7e800dc646516dfc60d4e24fbde01b9081c75f535601",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "Visit Jeju",
+   "jsTitle": "",
+   "keywordChecked": [
+    "성산일출봉",
+    "유네스코",
+    "세계자연유산",
+    "동절기"
+   ],
+   "keywordFound": {
+    "성산일출봉": true,
+    "유네스코": true,
+    "세계자연유산": true,
+    "동절기": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-travel-batch2-20261220-02-jeju-winter-tangerine-hallasan"
+   ],
+   "checkedAtKst": "2026-12-31 19:00 KST",
+   "error": ""
+  },
+  {
+   "url": "https://www.snowfes.com/news/948.html",
+   "http": "200",
+   "effectiveUrl": "https://www.snowfes.com/news/948.html",
+   "bytes": 27111,
+   "sha256": "7e2513cbc2b6615f277e9a9bd07d773266ecfa3cdf11f0865bcbb4cfb569fb9d",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "2027さっぽろ雪まつり（第77回）の開催概要について - News - さっぽろ雪まつり",
+   "jsTitle": "",
+   "keywordChecked": [
+    "第77回",
+    "2月4日",
+    "11日",
+    "西1丁目",
+    "大雪像5基"
+   ],
+   "keywordFound": {
+    "第77回": true,
+    "2月4日": true,
+    "11日": true,
+    "西1丁目": true,
+    "大雪像5基": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-travel-batch2-20261220-05-sapporo-snow-festival-biei-tour"
+   ],
+   "checkedAtKst": "2026-12-31 19:00 KST",
+   "error": ""
+  },
+  {
+   "url": "https://www.snowfes.com/sites/odori/",
+   "http": "200",
+   "effectiveUrl": "https://www.snowfes.com/sites/odori/",
+   "bytes": 140094,
+   "sha256": "616b8127e6f584e5eae326275d0c5828cf44ea82d3537d3698a8ea828a5ed060",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "大通会場 - さっぽろ雪まつり",
+   "jsTitle": "",
+   "keywordChecked": [
+    "大通会場",
+    "大雪像",
+    "ライトアップ",
+    "22:00"
+   ],
+   "keywordFound": {
+    "大通会場": true,
+    "大雪像": true,
+    "ライトアップ": true,
+    "22:00": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-travel-batch2-20261220-05-sapporo-snow-festival-biei-tour"
+   ],
+   "checkedAtKst": "2026-12-31 19:00 KST",
+   "error": ""
+  },
+  {
+   "url": "https://www.sapporo.travel/ko/event/event-list/sapporo_snow_festival/",
+   "http": "200",
+   "effectiveUrl": "https://www.sapporo.travel/ko/event/event-list/sapporo_snow_festival/",
+   "bytes": 72609,
+   "sha256": "8c9b213a62cfdc7ee1e7bd35b6b934c2a898d177103a32302d46cf41b91c2596",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "삿포로 눈축제 | 이벤트 일람 | 이벤트 | 웰컴 투 삿포로",
+   "jsTitle": "",
+   "keywordChecked": [
+    "2027년 2월 4일",
+    "오도리",
+    "1.5km",
+    "200만",
+    "22시"
+   ],
+   "keywordFound": {
+    "2027년 2월 4일": true,
+    "오도리": true,
+    "1.5km": true,
+    "200만": true,
+    "22시": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-travel-batch2-20261220-05-sapporo-snow-festival-biei-tour"
+   ],
+   "checkedAtKst": "2026-12-31 19:00 KST",
+   "error": ""
+  },
+  {
+   "url": "https://www.visit-hokkaido.jp/kr/event/detail_11001.html",
+   "http": "200",
+   "effectiveUrl": "https://www.visit-hokkaido.jp/kr/event/detail_11001.html",
+   "bytes": 26265,
+   "sha256": "c6597ebbc6342d276a1b84ace72731cf6a86f06ee82c4257692014a0a11a07d6",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "삿포로 눈축제｜이벤트｜HOKKAIDO LOVE! -홋카이도 공식 관광 사이트",
+   "jsTitle": "",
+   "keywordChecked": [
+    "삿포로 눈축제",
+    "2027/2/4",
+    "오도리",
+    "스스키노",
+    "Tsudome"
+   ],
+   "keywordFound": {
+    "삿포로 눈축제": true,
+    "2027/2/4": true,
+    "오도리": true,
+    "스스키노": true,
+    "Tsudome": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-travel-batch2-20261220-05-sapporo-snow-festival-biei-tour"
+   ],
+   "checkedAtKst": "2026-12-31 19:00 KST",
+   "error": ""
+  },
+  {
+   "url": "https://www.bluelinepark.com/fare.do",
+   "http": "200",
+   "effectiveUrl": "https://www.bluelinepark.com/fare.do",
+   "bytes": 35680,
+   "sha256": "22e4231d3a74cf35f0b38248dc597f3fa0dd49abb5cdb394192df6e013fd12af",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "해운대블루라인파크",
+   "jsTitle": "",
+   "keywordChecked": [
+    "해변열차",
+    "10,000원",
+    "16,000원",
+    "50,000원",
+    "스카이캡슐"
+   ],
+   "keywordFound": {
+    "해변열차": true,
+    "10,000원": true,
+    "16,000원": true,
+    "50,000원": true,
+    "스카이캡슐": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-inbound-kr-20261220-01-busan-winter-sea-blueline-gwangalli"
+   ],
+   "checkedAtKst": "2026-12-31 19:00 KST",
+   "error": ""
+  },
+  {
+   "url": "https://www.bluelinepark.com/beachTramTime.do",
+   "http": "200",
+   "effectiveUrl": "https://www.bluelinepark.com/beachTramTime.do",
+   "bytes": 30624,
+   "sha256": "4c8d9922211c3767701fa4b76adcc54bfdf1108f717650c84bad58f37d28b1b8",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "해운대블루라인파크",
+   "jsTitle": "",
+   "keywordChecked": [
+    "09:00",
+    "19:00",
+    "동절기"
+   ],
+   "keywordFound": {
+    "09:00": true,
+    "19:00": true,
+    "동절기": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-inbound-kr-20261220-01-busan-winter-sea-blueline-gwangalli"
+   ],
+   "checkedAtKst": "2026-12-31 19:00 KST",
+   "error": ""
+  },
+  {
+   "url": "https://www.bluelinepark.com/skyCapsuleTime.do",
+   "http": "200",
+   "effectiveUrl": "https://www.bluelinepark.com/skyCapsuleTime.do",
+   "bytes": 28402,
+   "sha256": "87849ff2e516771be87bbfc645e4f01885123d67f0176958285c0dfb28a3b4c5",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "해운대블루라인파크",
+   "jsTitle": "",
+   "keywordChecked": [
+    "08:30",
+    "18:00",
+    "동절기"
+   ],
+   "keywordFound": {
+    "08:30": true,
+    "18:00": true,
+    "동절기": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-inbound-kr-20261220-01-busan-winter-sea-blueline-gwangalli"
+   ],
+   "checkedAtKst": "2026-12-31 19:00 KST",
+   "error": ""
+  },
+  {
+   "url": "https://www.visitbusan.net/index.do?lang_cd=ko&menuCd=DOM_000000202002001000&uc_seq=489",
+   "http": "200",
+   "effectiveUrl": "https://www.visitbusan.net/index.do?lang_cd=ko&menuCd=DOM_000000202002001000&uc_seq=489",
+   "bytes": 169042,
+   "sha256": "47495cbba4373b6c0e0f06e2e7d5320d93f5934c8d2f3d3e5450ab081c9fabca",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "테마여행 | 추천여행 | Visit Busan 釜山広域市",
+   "jsTitle": "",
+   "keywordChecked": [
+    "광안리",
+    "광안대교",
+    "야경",
+    "해운대"
+   ],
+   "keywordFound": {
+    "광안리": true,
+    "광안대교": true,
+    "야경": true,
+    "해운대": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-inbound-kr-20261220-01-busan-winter-sea-blueline-gwangalli"
+   ],
+   "checkedAtKst": "2026-12-31 19:00 KST",
+   "error": ""
+  },
+  {
+   "url": "https://royal.khs.go.kr/ROYAL/contents/R702000000.do?schGroupCode=gbg",
+   "http": "200",
+   "effectiveUrl": "https://royal.khs.go.kr/ROYAL/contents/R702000000.do?schGroupCode=gbg",
+   "bytes": 80579,
+   "sha256": "ef5763b018cf3cf9d6e96589ce32182cadfdca4147f3269772d29d5df53d3caf",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "궁능유적본부 - 관람안내>관람시간>경복궁",
+   "jsTitle": "",
+   "keywordChecked": [
+    "경복궁",
+    "09:00~17:00",
+    "입장마감 16:00",
+    "화요일"
+   ],
+   "keywordFound": {
+    "경복궁": true,
+    "09:00~17:00": true,
+    "입장마감 16:00": true,
+    "화요일": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-inbound-kr-20261220-03-seoul-palace-hanbok-bukchon-insadong"
+   ],
+   "checkedAtKst": "2026-12-31 19:00 KST",
+   "error": ""
+  },
+  {
+   "url": "https://khs.go.kr/html/HtmlPage.do?mn=NS_01_25&pg=%2Fwatch_info%2FpalacesRoyalGuide.jsp",
+   "http": "200",
+   "effectiveUrl": "https://khs.go.kr/html/HtmlPage.do?mn=NS_01_25&pg=%2Fwatch_info%2FpalacesRoyalGuide.jsp",
+   "bytes": 224805,
+   "sha256": "a29028ed390e925c5ea03d91f3b90cd7f126116507061640b6f5147158e7a1e2",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "국가유산 관람정보 | 알림·소식 | 국가유산청",
+   "jsTitle": "",
+   "keywordChecked": [
+    "한복착용자",
+    "3,000원",
+    "화요일",
+    "입장마감은 16:00"
+   ],
+   "keywordFound": {
+    "한복착용자": true,
+    "3,000원": true,
+    "화요일": true,
+    "입장마감은 16:00": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-inbound-kr-20261220-03-seoul-palace-hanbok-bukchon-insadong"
+   ],
+   "checkedAtKst": "2026-12-31 19:00 KST",
+   "error": ""
+  },
+  {
+   "url": "https://korean.visitseoul.net/area/%EA%B2%BD%EB%B3%B5%EA%B6%81/KOP000072",
+   "http": "200",
+   "effectiveUrl": "https://korean.visitseoul.net/area/%EA%B2%BD%EB%B3%B5%EA%B6%81/KOP000072",
+   "bytes": 249350,
+   "sha256": "009ef3693f54162c783b23aa5d937b023e738e4aad05f2a046ea44d2c9d8ddc6",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "경복궁 | 서울 공식 관광정보 웹사이트",
+   "jsTitle": "",
+   "keywordChecked": [
+    "경복궁",
+    "한복",
+    "무료입장",
+    "화요일",
+    "3,000원"
+   ],
+   "keywordFound": {
+    "경복궁": true,
+    "한복": true,
+    "무료입장": true,
+    "화요일": true,
+    "3,000원": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-inbound-kr-20261220-03-seoul-palace-hanbok-bukchon-insadong"
+   ],
+   "checkedAtKst": "2026-12-31 19:00 KST",
+   "error": ""
+  },
+  {
+   "url": "https://korean.visitseoul.net/area/%EB%B6%81%EC%B4%8C%ED%95%9C%EC%98%A5%EB%A7%88%EC%9D%84/KOP000261",
+   "http": "200",
+   "effectiveUrl": "https://korean.visitseoul.net/area/%EB%B6%81%EC%B4%8C%ED%95%9C%EC%98%A5%EB%A7%88%EC%9D%84/KOP000261",
+   "bytes": 246666,
+   "sha256": "f08a9cb735608c0b73348af85ceba69845d20dab8963474b8ea7b0a5553a2f16",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "북촌한옥마을 | 서울 공식 관광정보 웹사이트",
+   "jsTitle": "",
+   "keywordChecked": [
+    "북촌한옥마을",
+    "주민",
+    "거주",
+    "10:00 ~ 17:00",
+    "한옥"
+   ],
+   "keywordFound": {
+    "북촌한옥마을": true,
+    "주민": true,
+    "거주": true,
+    "10:00 ~ 17:00": true,
+    "한옥": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-inbound-kr-20261220-03-seoul-palace-hanbok-bukchon-insadong"
+   ],
+   "checkedAtKst": "2026-12-31 19:00 KST",
+   "error": ""
+  }
+ ],
+ "compliance": {
+  "checkedTokens": {
+   "koreanInternalNames": 12,
+   "englishInternalNames": 4,
+   "bannedPress": 41,
+   "bannedKeywords": 10
+  },
+  "results": {
+   "koreanInternalNameHits": 0,
+   "englishInternalNameHits": 0,
+   "forbiddenPressHits": 0,
+   "bannedKeywordHits": 0,
+   "piiHits": 0
+  },
+  "sourceHosts": [
+   "blog.google",
+   "blog.naver.com",
+   "culture.go.kr",
+   "khs.go.kr",
+   "korean.visitkorea.or.kr",
+   "korean.visitseoul.net",
+   "news.samsung.com",
+   "royal.khs.go.kr",
+   "visithalla.jeju.go.kr",
+   "www.aboutamazon.com",
+   "www.airportrailroad.com",
+   "www.bluelinepark.com",
+   "www.ces.tech",
+   "www.fsis.go.kr",
+   "www.kakaocorp.com",
+   "www.korean-national-ballet.kr",
+   "www.lg.co.kr",
+   "www.lge.co.kr",
+   "www.meta.com",
+   "www.mof.go.kr",
+   "www.sac.or.kr",
+   "www.sapporo.travel",
+   "www.snowfes.com",
+   "www.visit-hokkaido.jp",
+   "www.visitbusan.net",
+   "www.visitjeju.net"
+  ],
+  "publicInstitutionHosts": [
+   "culture.go.kr",
+   "khs.go.kr",
+   "korean.visitkorea.or.kr",
+   "royal.khs.go.kr",
+   "visithalla.jeju.go.kr",
+   "www.fsis.go.kr",
+   "www.mof.go.kr",
+   "www.sac.or.kr"
+  ],
+  "publicOfficialOrgHosts": [
+   "www.fsis.go.kr",
+   "www.mof.go.kr",
+   "www.korean-national-ballet.kr",
+   "www.sac.or.kr",
+   "www.airportrailroad.com",
+   "www.bluelinepark.com",
+   "www.visitbusan.net",
+   "korean.visitseoul.net",
+   "korean.visitkorea.or.kr",
+   "www.visitjeju.net",
+   "visithalla.jeju.go.kr"
+  ],
+  "corporateOfficialHosts": [
+   "www.lg.co.kr",
+   "www.lge.co.kr",
+   "news.samsung.com",
+   "www.kakaocorp.com",
+   "blog.naver.com",
+   "blog.google",
+   "www.meta.com",
+   "www.aboutamazon.com",
+   "www.ces.tech"
+  ],
+  "foreignOfficialHosts": [
+   "www.snowfes.com",
+   "www.sapporo.travel",
+   "www.visit-hokkaido.jp"
+  ],
+  "note": "출처 호스트는 한국 공공기관·지자체(.go.kr/.or.kr: 해양수산부·수산물안전정보서비스·궁능유적본부·국가유산청·제주 한라산탐방예약시스템·문화포털), 공공 관광기관(한국관광공사·서울관광재단·제주관광공사·부산관광공사·홋카이도 관광기구·삿포로 관광협회·삿포로 눈축제 실행위원회), 기업·제조사 공식 뉴스룸/도움말(LG전자·삼성전자·카카오·네이버 검색 블로그·구글코리아 블로그·Meta·Amazon·CES)만 사용했다. 언론사·커뮤니티·가격비교 도메인 0건이다."
+ },
+ "validation": {
+  "liveArticlesSha256": "a98571689d5c1bb42d70f54cb9b410e2b307a0deca15a6b39b0c42828adfb1ba",
+  "triageBuildSnapshotSha256": "d96da2589f161f51b6a4768f34328b8880ca9cda152cf0e2826aef64e3f36c36",
+  "sameAsTriageSnapshot": false,
+  "selectedWithoutSourcesInLive": true,
+  "selectedAllP2": true,
+  "selectedAllIndex": true,
+  "manifestNote": "data/manifest.json 무변경 — 이 패치는 data/dpick-missing-sources-p2-batch1-20261231.json·.md 두 파일만 추가한다.",
+  "scanPending": false,
+  "scan": {
+   "scope": "작성 JSON·MD 전체(공개 기사 id 슬러그는 검사 전에 <ARTICLE_ID>로 가림)",
+   "koreanInternalNames": {
+    "tokens": 12,
+    "hits": 0
+   },
+   "englishInternalNames": {
+    "tokens": 4,
+    "hits": 0
+   },
+   "forbiddenPress": {
+    "tokens": 41,
+    "hits": 0
+   },
+   "bannedKeywords": {
+    "tokens": 10,
+    "hits": 0
+   },
+   "pii": {
+    "hits": 0
+   },
+   "errors": 0
+  }
+ }
+}
