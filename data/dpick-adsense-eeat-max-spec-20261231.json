@@ -159,7 +159,8 @@
     "lt500": 12,
     "500to999": 26,
     "lt1000": 38,
-    "median": 1371
+    "median": 1371,
+    "basis": "body의 paragraphs·p·list 항목 텍스트, 공백 제외(앞선 04:38 감사와 같은 기준). 조리 단계(steps)·재료(ingredients)·FAQ 답변·팁·주의는 별도 블록이라 미포함 — 레시피 2편(dpick-recipe-20261230-14·15)은 steps 523·633자·재료 82·90자가 별도로 있어 실질 1,500자 이상(제외하면 indexable 얇은 글 24편)."
    },
    "thinIndexable": [
     {
@@ -707,7 +708,7 @@
     "P1-5"
    ],
    "immediateChecklist": [
-    "indexable 얇은 글 26편 보강(아래 목록) — 이미 보강 배치가 진행 중인 편은 반영 확인만",
+    "indexable 얇은 글 26편 보강 — 이미 보강 배치가 진행 중인 편은 반영 확인만(레시피 14·15호는 조리 단계 포함 시 1,500자 이상이라 실질 24편)",
     "작성 주체(디픽넷 편집팀)와 확인일을 모든 기사 바이라인에 표시",
     "/editorial 편집 원칙 페이지로 '누가 어떤 기준으로 어떻게 검수하는지' 공개",
     "출처 없는 indexable 기사 92편(shop 26·travel 24·issue 20·tip 19·briefing 2·original 1)에 공식 출처 또는 '참고용·출처 없음' 표시 정리"
@@ -2164,7 +2165,7 @@
     "why": "1,000자 미만 indexable 26편(noindex 12편 별도). 진행 중인 보강 배치 반영분 확인 후 남은 것 마감.",
     "how": "thinIndexable 목록(본 명세) 순서대로 보강. 보강 시 출처·작성자·checkedAtKst 함께 채움.",
     "acceptance": [
-     "indexable 기사 중 1,000자 미만 0편",
+     "indexable 기사 중 1,000자 미만 0편(레시피는 조리 단계 포함 기준) — 실질 24편",
      "noindex 12편은 그대로 noindex 유지"
     ]
    }

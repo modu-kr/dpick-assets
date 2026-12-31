@@ -18,10 +18,12 @@
 | 정책 페이지 | about·privacy·terms·contact·copyright **5/5 200**, **/editorial 404** |
 | JSON-LD | Article 421/421 · BreadcrumbList 421/421(정상 73) · FAQPage 129 · HowTo 2 · **Recipe 0/16 · Event 0/19** · Organization/WebSite 기사 0/421 |
 | 내부링크 | 허브에서 닿는 글 **109/421** · 허브 미연결 **312편** · 고립 **2건** · 카테고리 허브 **0개** |
-| 얇은 기사(<1,000자) | 38편 = noindex 12 + **indexable 26** |
+| 얇은 기사(<1,000자) | 38편 = noindex 12 + **indexable 26**(레시피 2편은 조리 단계 별도 블록 → 실질 24편) |
 | 작성 주체 | author 누락 131편(indexable 119) · author 값 3종 · author URL 사이트 루트 · dateModified=datePublished 421/421 |
 | 출처 | 공식 출처 상자 343/421 · sources 없음 indexable 92편 · citation 0/421 |
 | 계산기 | 26종 기준일 26/26 · FAQ 26/26 · 계산 방식 25/26 · 참고 자료 22/26 |
+
+> 글자 수 기준: `body`의 paragraphs·p·list 항목 텍스트(공백 제외) — 04:38 감사와 같은 기준입니다. 조리 단계(steps)·재료(ingredients)·FAQ 답변·팁·주의는 별도 블록이라 이 수치에 포함되지 않으며, 레시피 2편은 steps·재료를 더하면 1,500자 이상입니다.
 
 ## 1. 라이브 E-E-A-T 실측 결과
 
@@ -80,7 +82,7 @@
 - **판정**: **보완 필요**
 - **실측**: `articlesTotal`=447 · `thinUnder1000Chars`=38 · `thinNoindex`=12 · `thinIndexable`=26 · `indexableTotal`=435 · `sourceBoxPresent`=343 · `sourceBoxMissing`=78 · `aiNoticeOnAllArticles`=True · `medianBodyChars`=1371
 - **지금 할 일**:
-  - [ ] indexable 얇은 글 26편 보강(아래 목록) — 이미 보강 배치가 진행 중인 편은 반영 확인만
+  - [ ] indexable 얇은 글 26편 보강 — 이미 보강 배치가 진행 중인 편은 반영 확인만(레시피 14·15호는 조리 단계 포함 시 1,500자 이상이라 실질 24편)
   - [ ] 작성 주체(디픽넷 편집팀)와 확인일을 모든 기사 바이라인에 표시
   - [ ] /editorial 편집 원칙 페이지로 '누가 어떤 기준으로 어떻게 검수하는지' 공개
   - [ ] 출처 없는 indexable 기사 92편(shop 26·travel 24·issue 20·tip 19·briefing 2·original 1)에 공식 출처 또는 '참고용·출처 없음' 표시 정리
@@ -921,7 +923,7 @@
 | P0-4 | 카테고리 허브 8개 신설(/magazine/{key}) + sitemap 등재 | 421편 중 312편이 어떤 허브 페이지에서도 링크되지 않음. 디픽매거진 분류 8개는 JS 필터(/original?cat=)뿐이며 8개 URL 모두 같은 HTML·canonical /original. | hubs 8개 카피·템플릿대로 SSR 목록 + 페이지네이션 + ItemList + Breadcrumb + 다른 허브 링크. 라우팅이 어려우면 /original?cat={key} SSR 필터 + self-canonical 대체안. | 8개 URL HTTP 200·index·self-canonical / 각 허브 HTML에 해당 카테고리 전체 글 링크(페이지 합계 = 카테고리 편수) / sitemap에 8 URL / 기사 421편 중 허브 도달 불가 0편 |
 | P0-5 | 고립 페이지 2건 해소 | 들어오는 내부 링크 0개. /articles/dpick-jan2027-04-seollal-gift-sets-budget, /playground/levelup-2048. | 설 선물세트 기사 → /magazine/shop 허브 + 같은 주제(설·명절) 기사 '관련 글'에 링크. levelup-2048 → /playground 게임 목록에 카드 추가. | 두 URL 모두 내부 링크 1개 이상 / 재크롤 시 in-degree ≥ 1 |
 | P0-6 | Article JSON-LD에 citation·isBasedOn 추가 + dateModified 규칙 | 공식 출처 상자가 있는 기사 343편인데 citation 0/421. dateModified = datePublished 421/421(100%)라 수정 이력 신호가 없음. | articles.json sources[] → citation(CreativeWork)·isBasedOn(URL). dateModified: 내용을 고치면 그 시각, 아니면 datePublished. 수정 시 checkedAtKst와 함께 갱신. | sources 보유 기사 citation 개수 = sources 개수(최대 6) / 수정 기사 dateModified > datePublished / 보정 계획: data/dpick-checked-at-kst-patch-20261231.json 반영 |
-| P0-7 | indexable 얇은 기사 26편 보강 | 1,000자 미만 indexable 26편(noindex 12편 별도). 진행 중인 보강 배치 반영분 확인 후 남은 것 마감. | thinIndexable 목록(본 명세) 순서대로 보강. 보강 시 출처·작성자·checkedAtKst 함께 채움. | indexable 기사 중 1,000자 미만 0편 / noindex 12편은 그대로 noindex 유지 |
+| P0-7 | indexable 얇은 기사 26편 보강 | 1,000자 미만 indexable 26편(noindex 12편 별도). 진행 중인 보강 배치 반영분 확인 후 남은 것 마감. | thinIndexable 목록(본 명세) 순서대로 보강. 보강 시 출처·작성자·checkedAtKst 함께 채움. | indexable 기사 중 1,000자 미만 0편(레시피는 조리 단계 포함 기준) — 실질 24편 / noindex 12편은 그대로 noindex 유지 |
 
 ### P1 — 이어서 반영
 
