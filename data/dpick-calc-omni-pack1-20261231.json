@@ -1,0 +1,5089 @@
+{
+ "schema": "dpick-calc-spec-pack/v1",
+ "kind": "new-calculator-spec-pack",
+ "packId": "dpick-calc-omni-pack1-20261231",
+ "version": "2026-12-31.1",
+ "generatedAt": "2026-12-31T18:53:39+09:00",
+ "generatedAtKst": "2026-12-31 18:53 KST",
+ "asOfDate": "2026-12-31",
+ "site": "https://dpick.net",
+ "locale": "ko-KR",
+ "visibility": "public — modu-kr/dpick-assets main data/ 에 추가 전용 스테이징(라이브·manifest.json 무변경)",
+ "brief": "handoffs/🧮-omni형-신규-고의도-계산기-1차-3종-스테이징/plan.md",
+ "standards": {
+  "model": "DP-20261231-72 — Omni Calculator 모델(계산기+다국어+광고, 고의도 금융·생활·세무·건강 계산기 확장)",
+  "contentQuality": "DP-20261231-69 — 1,200~1,800자 이상(공백 제외), 짧은 호흡(1~2줄 문단), 핵심 요약 표, 체크리스트 3줄, FAQ 4~5개, 1차 공식 출처, 금지어 0건",
+  "packScope": "1차 팩 3종(근로장려금·자녀장려금 / 상속세 / 부동산 중개보수) — 라이브 무변경, 애드센스 승인 후 즉시 투입 가능한 고정 수식 명세+해설+FAQ+i18n+JSON-LD"
+ },
+ "liveAudit": {
+  "checkedAtKst": "2026-12-31 18:41~18:46 KST",
+  "endpoints": [
+   {
+    "url": "https://dpick.net/calc",
+    "httpStatus": 200,
+    "bytes": 95163,
+    "title": "금융·생활 계산기 26종 — 연봉 실수령액·최저임금·퇴직금·전기요금·증여세·청약가점 | 디픽넷",
+    "note": "한국어 계산기 허브. calc-card 링크 26개. (지역 헤더에 따라 ?lang=en 으로 넘어가면 영문 허브 카피 \"40 financial & life calculators\" 노출)"
+   },
+   {
+    "url": "https://dpick.net/en/calc",
+    "httpStatus": 200,
+    "bytes": 95140,
+    "note": "영문 계산기 허브(?lang=en 뷰) — 미국 세금·은퇴 계산기 41종 목록"
+   },
+   {
+    "url": "https://dpick.net/sitemap.xml",
+    "httpStatus": 200,
+    "bytes": 209831,
+    "calcLoc": {
+     "ko": 26,
+     "en": 41,
+     "otherLang": 1,
+     "total": 68
+    }
+   }
+  ],
+  "liveKrCalcIds": [
+   "deposit",
+   "minwage",
+   "salary",
+   "averaging",
+   "compound",
+   "loan",
+   "acqtax",
+   "isa",
+   "card",
+   "severance",
+   "pension-credit",
+   "unemployment",
+   "cartax",
+   "esim-data",
+   "parental-leave",
+   "electricity",
+   "year-end-refund",
+   "gift-tax",
+   "housing-score",
+   "annual-leave",
+   "dday",
+   "customs-duty",
+   "rent-conversion",
+   "medical-bill",
+   "living-cost",
+   "unit-price"
+  ],
+  "liveKrCalcCount": 26,
+  "liveEnCalcSlugs": [
+   "1099-self-employment-tax",
+   "401k-employer-match",
+   "aca-health-insurance-subsidy-cliff",
+   "auto-loan",
+   "biweekly-mortgage-payoff",
+   "brrrr-real-estate-roi",
+   "capital-gains-tax",
+   "capital-gains-vs-tax-loss-harvesting",
+   "cd-ladder-tbill",
+   "college-529-savings",
+   "compound-interest-drip",
+   "credit-card-payoff",
+   "crypto-capital-gains-tax",
+   "debt-snowball-vs-avalanche",
+   "emergency-fund",
+   "freelance-hourly-rate",
+   "heloc-payment",
+   "high-yield-savings-apy",
+   "home-equity-loan-vs-heloc",
+   "hsa-vs-fsa-tax-savings",
+   "i-bond-vs-tips-vs-cd",
+   "life-insurance-needs",
+   "living-cost",
+   "long-term-care-insurance-cost",
+   "mortgage-affordability",
+   "mortgage-refinance-breakeven",
+   "paycheck-take-home",
+   "personal-loan-vs-balance-transfer",
+   "qbi-deduction-section-199a",
+   "quarterly-estimated-tax",
+   "rent-vs-buy",
+   "retirement-4percent-rule",
+   "roth-conversion-ladder",
+   "roth-ira-vs-401k",
+   "sba-7a-loan-payment-dscr",
+   "self-employed-solo-401k-vs-sep-ira",
+   "social-security-breakeven",
+   "social-security-taxation",
+   "student-loan-pslf-vs-standard",
+   "student-loan-repayment",
+   "umbrella-insurance-coverage"
+  ],
+  "liveEnCalcCount": 41,
+  "liveOtherLangPaths": [
+   "/th/calc/living-cost"
+  ],
+  "liveCalculatorsJsIds": [
+   "acqtax",
+   "annual-leave",
+   "averaging",
+   "card",
+   "cartax",
+   "compound",
+   "dday",
+   "deposit",
+   "electricity",
+   "esim-data",
+   "gift-tax",
+   "housing-score",
+   "isa",
+   "loan",
+   "minwage",
+   "parental-leave",
+   "pension-credit",
+   "salary",
+   "severance",
+   "unemployment",
+   "year-end-refund"
+  ],
+  "note": "라이브에 없는 한국어 세무·부동산 계산기 수요를 대상으로 함. 라이브·manifest.json 무변경."
+ },
+ "existingSpecAudit": {
+  "checkedAtKst": "2026-12-31 18:41~18:50 KST",
+  "repoHeadAtAudit": "bbe0d336b72b71d6d5d861485ae1ddca6e85ba8c",
+  "dpickAssetsDataFiles": [
+   {
+    "path": "data/dpick-calc-seo-20261220.json",
+    "kind": "calc SEO 팩 v4",
+    "calculatorIds": [
+     "deposit",
+     "minwage",
+     "salary",
+     "averaging",
+     "compound",
+     "loan",
+     "acqtax",
+     "isa",
+     "card",
+     "severance"
+    ],
+    "note": "라이브 1차 10종의 SEO 메타·주의문구 팩 (신규 계산기 아님)"
+   },
+   {
+    "path": "data/dpick-calc-spec-2027-salary-net-20261230.json",
+    "kind": "신규 계산기 스펙 팩(1종)",
+    "calculatorIds": [
+     "savings-early-withdrawal"
+    ],
+    "commit": "a277ee3301542aa078787161a22fddf16f5aeb68",
+    "note": "적금 중도해지 이자 계산기 — 라이브 미반영 스테이징 상태"
+   },
+   {
+    "path": "data/dpick-calc-spec-2027-salary-net-20261230.md",
+    "kind": "위 스펙 팩 요약 MD",
+    "calculatorIds": [
+     "savings-early-withdrawal"
+    ],
+    "commit": "a277ee3301542aa078787161a22fddf16f5aeb68"
+   },
+   {
+    "path": "data/calc-foreigner-notes-patch.json",
+    "kind": "라이브 계산기 외국인 항목 패치",
+    "calculatorIds": [
+     "salary",
+     "unemployment",
+     "severance"
+    ],
+    "note": "신규 계산기 아님"
+   }
+  ],
+  "priorLocalSpecBatches": [
+   {
+    "file": "tmpwork/dpick-new-calcs-spec-20261222.json",
+    "calculatorIds": [
+     "pension-credit",
+     "unemployment",
+     "cartax",
+     "esim-data",
+     "parental-leave"
+    ],
+    "status": "5종 모두 라이브 반영 완료(/calc/*)"
+   },
+   {
+    "file": "tmpwork/dpick-new-calcs-batch2-spec-20261223.json",
+    "calculatorIds": [
+     "rent-convert",
+     "prepayment-fee",
+     "customs-duty",
+     "freelance-tax",
+     "social-insurance"
+    ],
+    "status": "rent-convert→/calc/rent-conversion 라이브, customs-duty→/calc/customs-duty 라이브, prepayment-fee·freelance-tax·social-insurance 3종은 스펙만 있고 라이브 미반영 → 중복 방지를 위해 이번 팩 후보에서 제외"
+   }
+  ],
+  "existingNewCalcIdsAll": [
+   "savings-early-withdrawal",
+   "prepayment-fee",
+   "freelance-tax",
+   "social-insurance"
+  ],
+  "conclusion": "기존 라이브 26종(한국어)·41종(영문) + 기존 신규 스펙 4종(savings-early-withdrawal·prepayment-fee·freelance-tax·social-insurance)과 겹치지 않는 3종을 선정 → 중복 0건."
+ },
+ "dedup": {
+  "criteria": [
+   "라이브 26종(한국어)에 같은 의도·같은 산식의 계산기가 없을 것",
+   "기존 dpick-assets 스펙 파일·이전 배치 스펙 4종(savings-early-withdrawal·prepayment-fee·freelance-tax·social-insurance)에 없을 것",
+   "1차 공공·공식 출처(.go.kr/.or.kr)로 고정 수식이 문서화되어 있을 것(국세청·법제처·서울시)",
+   "Google Suggest 자동완성으로 검색 수요가 확인될 것",
+   "연중 또는 1월 시즌에 검색 의도가 살아 있고, 다국어 확장(영·일·태 등)이 가능할 것"
+  ],
+  "candidatePool": [
+   {
+    "name": "주택청약 가점 계산기",
+    "decision": "제외",
+    "reason": "라이브 /calc/housing-score(HTTP 200) 이미 보유 — 중복"
+   },
+   {
+    "name": "전월세 전환율·월세 환산 계산기",
+    "decision": "제외",
+    "reason": "라이브 /calc/rent-conversion 이미 보유 — 중복"
+   },
+   {
+    "name": "연말정산 카드 소득공제 계산기",
+    "decision": "제외",
+    "reason": "라이브 /calc/card 이미 보유 — 중복"
+   },
+   {
+    "name": "연금저축·IRP 세액공제 계산기",
+    "decision": "제외",
+    "reason": "라이브 /calc/pension-credit 이미 보유 — 중복"
+   },
+   {
+    "name": "증여세 계산기",
+    "decision": "제외",
+    "reason": "라이브 /calc/gift-tax 이미 보유 — 중복(상속세는 별도 사건·별도 공제·별도 과세표준으로 중복 아님)"
+   },
+   {
+    "name": "퇴직금·퇴직소득세 계산기",
+    "decision": "제외",
+    "reason": "라이브 /calc/severance 이미 보유 — 중복"
+   },
+   {
+    "name": "월세 세액공제 단독 계산기",
+    "decision": "제외",
+    "reason": "라이브 /calc/year-end-refund가 월세·연금저축·기부금·자녀·출산·혼인 세액공제를 이미 계산(페이지 설명 \"월세·연금저축 세액공제\") — 의도 중복으로 제외"
+   },
+   {
+    "name": "연말정산 환급액 계산기",
+    "decision": "제외",
+    "reason": "라이브 /calc/year-end-refund 이미 보유 — 중복"
+   },
+   {
+    "name": "양도소득세(주택) 계산기",
+    "decision": "보류",
+    "reason": "검색 수요는 크지만 2026.12.2. 소득세법 개정(장기보유특별공제→장기거주 소득공제 전환, 2027 시행)으로 산식이 바뀌는 중 — 1차 팩(안정 고정 수식)에서 제외, 2027 시행령 확정 후 2차 팩 후보"
+   },
+   {
+    "name": "대출 중도상환수수료 계산기",
+    "decision": "제외",
+    "reason": "batch2 스펙(prepayment-fee)으로 이미 작성됨 — 중복"
+   },
+   {
+    "name": "프리랜서 3.3% 종합소득세 환급 계산기",
+    "decision": "제외",
+    "reason": "batch2 스펙(freelance-tax)으로 이미 작성됨 — 중복"
+   },
+   {
+    "name": "4대보험 사업주·근로자 부담금 계산기",
+    "decision": "제외",
+    "reason": "batch2 스펙(social-insurance)으로 이미 작성됨 — 중복"
+   },
+   {
+    "name": "적금 중도해지 이자 계산기",
+    "decision": "제외",
+    "reason": "2026-12-30 스펙(savings-early-withdrawal, a277ee33)으로 이미 스테이징 — 중복"
+   },
+   {
+    "name": "재산세 계산기",
+    "decision": "보류",
+    "reason": "공정시장가액비율·특례세율이 연도별로 바뀌어 연 1회 갱신 부담 — 2차 팩 후보"
+   },
+   {
+    "name": "DSR 계산기",
+    "decision": "보류",
+    "reason": "스트레스 DSR 가산금리·지역별 적용이 금융위 정책으로 수시 변경 — 고정 수식 안정성 낮음"
+   },
+   {
+    "name": "근로장려금·자녀장려금 계산기",
+    "decision": "선정 (1순위)",
+    "reason": "라이브·기존 스펙 0건. 산정표(별표 11·11의2 547행)가 법령 PDF로 고정되어 있어 오차 0 재현 가능. Suggest 자동완성 4종. 3월 반기·5~6월 정기·9월 반기 시즌 반복."
+   },
+   {
+    "name": "상속세 계산기",
+    "decision": "선정 (2순위)",
+    "reason": "라이브·기존 스펙 0건(증여세만 있음). 상증세법 §18~§26·§69와 국세청 계산 흐름으로 고정 수식. Suggest \"상속세 계산기 국세청·엑셀·부동산 상속세 계산기\". 고단가·연중 검색."
+   },
+   {
+    "name": "부동산 중개보수 계산기",
+    "decision": "선정 (3순위)",
+    "reason": "라이브·기존 스펙 0건. 공인중개사법 시행규칙 별표 1·서울시 조례 별표 1로 요율 고정(2021.10.19. 신설 이후 동일). Suggest \"부동산 중개보수 계산기·중개수수료 계산기·월세 중개보수 계산기\". 부동산 카테고리 보강."
+   }
+  ],
+  "selected": [
+   "eitc",
+   "inheritance-tax",
+   "brokerage-fee"
+  ],
+  "zeroOverlapStatement": "선정 3종의 id(eitc·inheritance-tax·brokerage-fee)와 slug(/calc/eitc·/calc/inheritance-tax·/calc/brokerage-fee)가 라이브 26종 한국어 목록·41종 영문 목록·기존 스펙 4종 어디에도 없음(대소문자 무시 완전 일치 0건).",
+  "searchDemandEvidence": {
+   "capturedAtKst": "2026-12-31 18:40 KST",
+   "source": "Google Suggest (suggestqueries.google.com, hl=ko, client=firefox)",
+   "suggestions": {
+    "월세 세액공제 계산기": [
+     "월세 세액공제 계산기"
+    ],
+    "월세 세액공제": [
+     "월세 세액공제",
+     "월세 세액공제 방법",
+     "월세 세액공제 조건",
+     "월세 세액공제 신청",
+     "월세 세액공제 집주인 불이익",
+     "월세 세액공제 신청 기간",
+     "월세 세액공제 신청 홈택스",
+     "월세 세액공제 경정청구",
+     "월세 세액공제 신청 방법",
+     "월세 세액공제 서류"
+    ],
+    "근로장려금 계산기": [
+     "근로장려금 계산기",
+     "근로장려금 지급액 계산기",
+     "근로장려금 반기 계산기",
+     "2026 근로장려금 계산기"
+    ],
+    "근로장려금": [
+     "근로장려금",
+     "근로장려금 신청",
+     "근로장려금 조건",
+     "근로장려금 조건 확인",
+     "근로장려금 얼마",
+     "근로장려금 신청 조건",
+     "근로장려금 지급일",
+     "근로장려금 신청 기간",
+     "근로장려금 기준",
+     "근로장려금이란"
+    ],
+    "상속세 계산기": [
+     "상속세 계산기",
+     "상속세 계산기 엑셀",
+     "상속세 계산기 국세청",
+     "상속세 계산기 2025",
+     "상속세 연부 연납 계산기",
+     "부동산 상속세 계산기",
+     "네이버 상속세 계산기",
+     "홈택스 상속세 계산기",
+     "현금 상속세 계산기",
+     "아파트 상속세 계산기"
+    ],
+    "양도소득세 계산기": [
+     "양도소득세 계산기",
+     "양도소득세 계산기 국세청",
+     "양도소득세 계산기 엑셀",
+     "양도소득세 계산기 홈택스",
+     "양도소득세 계산기 주식",
+     "양도소득세 계산기 해외주식",
+     "양도소득세 계산기 미국주식",
+     "부동산 양도소득세 계산기",
+     "해외 거주자 양도소득세 계산기",
+     "토지 양도소득세 계산기"
+    ],
+    "재산세 계산기": [],
+    "부동산 중개수수료 계산기": [
+     "부동산 중개수수료 계산기",
+     "부동산 매매 중개수수료 계산기",
+     "네이버 부동산 중개수수료 계산기",
+     "월세 부동산 중개수수료 계산기",
+     "2025 부동산 중개수수료 계산기"
+    ],
+    "중개보수 계산기": [
+     "중개보수 계산기",
+     "부동산 중개보수 계산기",
+     "네이버 중개보수 계산기",
+     "네이버 부동산 중개보수 계산기",
+     "상가 중개보수 계산기",
+     "월세 중개보수 계산기"
+    ],
+    "연말정산 의료비 세액공제": [
+     "연말정산 의료비 세액공제",
+     "연말정산 의료비 세액공제 오류 수정신고",
+     "연말정산 의료비 세액공제 계산",
+     "연말정산 의료비 세액공제 한도",
+     "연말정산 의료비 세액공제 오류"
+    ],
+    "부가가치세 간이과세 계산기": [],
+    "주택 양도세 계산기": [],
+    "DSR 계산기": [
+     "dsr 계산기",
+     "dsr 계산기 부부합산",
+     "dsr 계산기 토스",
+     "dsr 계산기 엑셀",
+     "dsr 계산기준",
+     "dsr 계산기 신용대출",
+     "dsr 계산기 사용법",
+     "dsr 계산기 마이너스 통장",
+     "dsr 계산기 스트레스 금리",
+     "dsr 계산기 스트레스"
+    ]
+   }
+  }
+ },
+ "targetIntegration": {
+  "stagingFiles": [
+   "data/dpick-calc-omni-pack1-20261231.json",
+   "data/dpick-calc-omni-pack1-20261231.md"
+  ],
+  "manifestNote": "data/manifest.json 무변경(추가 전용). 편집자가 등록할 때 manifest 갱신.",
+  "registryFields": [
+   "id",
+   "order",
+   "title",
+   "shortTitle",
+   "slug",
+   "path",
+   "canonicalUrl",
+   "enPath",
+   "h1",
+   "seoTitle",
+   "seoDescription",
+   "oneLiner",
+   "description",
+   "targetKeywords",
+   "tags",
+   "icon",
+   "inputs",
+   "constants",
+   "formulas",
+   "logicJs",
+   "outputs",
+   "content",
+   "faq",
+   "cautions",
+   "testCases",
+   "relatedCalculators",
+   "i18nKeys",
+   "jsonLd"
+  ],
+  "seoRoutes": [
+   "/calc/eitc",
+   "/calc/inheritance-tax",
+   "/calc/brokerage-fee"
+  ],
+  "hashRoutes": [
+   "#calc-eitc",
+   "#calc-inheritance-tax",
+   "#calc-brokerage-fee"
+  ],
+  "enRoutes": [
+   "/en/calc/eitc",
+   "/en/calc/inheritance-tax",
+   "/en/calc/brokerage-fee"
+  ],
+  "i18n": "i18nKeys.keyList(87·85·78키)와 sampleEn을 기존 10개 언어 정적 번역 팩 파이프라인에 그대로 투입 가능",
+  "workflowForEditor": [
+   "1. 계산기 registry(calculators.js)에 calculator.id·logicJs·inputs·outputs 매핑 추가",
+   "2. /calc/<slug> 정적 페이지 생성 + WebApplication·FAQPage JSON-LD 삽입(jsonLd.ko)",
+   "3. 관련 계산기 링크(relatedCalculators) 반영, /calc 허브 카드 추가(26→29종)",
+   "4. sitemap 갱신 + manifest.json 갱신(담당 편집자)",
+   "5. 애드센스 승인 전에는 광고 코드 미삽입(본 팩은 배치 제안만)"
+  ]
+ },
+ "common": {
+  "asOfDate": "2026-12-31",
+  "disclaimer": "모든 계산 결과는 입력값과 공개된 법령·요율을 기준으로 한 참고용 추정치입니다. 실제 세액·지급액·중개보수는 기관·행정청·세무 전문가 확인을 우선하세요.",
+  "legalBasisNote": "각 계산기의 legalBasis·formulas·constants는 2026-12-31 현행 법령(법제처 국가법령정보센터)과 국세청·서울특별시 공식 안내로 대조했습니다. 출처 목록은 verification.sources 참조.",
+  "roundingPolicy": "모든 금액은 원 단위 정수로 버림(floor) 계산하며, 반올림은 표시용 비율에만 사용합니다. 각 계산기의 roundingRules 참조.",
+  "privacy": "계산은 이용자 브라우저에서만 수행하며 입력값을 서버로 보내지 않습니다. PII·연락처·계좌번호·이메일을 수집하지 않습니다.",
+  "contentQuality": {
+   "standard": "DP-20261231-69",
+   "charCountNoSpacesRule": "1,200~1,800자 이상(공백 제외) — contentMetrics.charCountNoSpaces (intro+섹션+표+체크리스트+FAQ 합계)",
+   "shortParagraphs": "모든 문단 1~2문장(2줄 호흡)",
+   "summaryTable": "comparisonTable 1개 필수(중개보수는 rateTables 2개 추가)",
+   "checklist": "3줄",
+   "faqCount": "4~5개",
+   "sources": "1차 공공·공식 출처(.go.kr/.or.kr) HTTP 200 직접 검증",
+   "forbidden": [
+    "최상급 가격 단정 표현(대신 \"판매처에서 가격 확인\")",
+    "작성 도구 언급 문장",
+    "내부 명칭·팀 호칭",
+    "PII(개인 이메일·전화번호·주민번호)"
+   ]
+  },
+  "i18nPolicy": "i18nKeys.keyList 평면 키 + sampleEn. 번역 JSON은 기존 10개 언어(ko·en·ja·th·vi·lo·zh·id·es·fr) 파이프라인에서 생성.",
+  "seoPageRequirements": [
+   "title ≤ 70자",
+   "meta description 80~160자",
+   "H1 1개",
+   "WebApplication+FAQPage JSON-LD",
+   "canonical + hreflang(ko-KR, en)",
+   "내부 링크: relatedCalculators 전부",
+   "dateModified 2026-12-31"
+  ]
+ },
+ "calculators": [
+  {
+   "id": "eitc",
+   "order": 1,
+   "selectionRank": 1,
+   "title": "근로장려금·자녀장려금 계산기 — 단독·홑벌이·맞벌이 지급액 계산",
+   "shortTitle": "근로장려금·자녀장려금 계산기",
+   "slug": "/calc/eitc",
+   "path": "/calc/eitc",
+   "canonicalUrl": "https://dpick.net/calc/eitc",
+   "enPath": "/en/calc/eitc",
+   "enCanonicalUrl": "https://dpick.net/en/calc/eitc",
+   "appHash": "#calc-eitc",
+   "legacyHashUrl": "https://dpick.net/#calc-eitc",
+   "priority": "고의도·시즌형 신규 계산기 1순위 (2026-12-31) · 라이브 미보유 · 정기신청(5~6월)·기한 후 신청(6~12월)·반기 신청(3월·9월)마다 검색 급증",
+   "liveTarget": "애드센스 승인 직후 — 2027년 1~3월 반기 신청 안내(3/1~3/16) 전 준비 권장",
+   "season": "1월(연말정산·소득 정리), 3월(상반기분 반기 신청), 5~6월(정기 신청), 9월(하반기분 반기 신청), 6~12월(기한 후 신청)",
+   "oneLiner": "가구 유형과 연간 총급여액·재산·부양자녀 수를 넣으면 조세특례제한법 시행령 별표 11·별표 11의2 산정표로 근로장려금과 자녀장려금 예상 지급액, 재산 감액(50%), 기한 후 감액(95%), 최소 지급 보정을 계산합니다.",
+   "description": "근로장려금은 총급여액 등이 늘수록 커지다 최대액에서 머물고 다시 줄어드는 구조이고, 실제 금액은 조특법 시행령 별표 11 근로장려금 산정표로 정해집니다. 이 계산기는 산정표 447구간을 그대로 적용해 단독(최대 165만 원)·홑벌이(285만 원)·맞벌이(330만 원) 지급액을 찾고, 재산 1억 7천만~2억 4천만 원 감액, 기한 후 신청 95%, 1만 5천 원 미만 미지급·점증 10만 원·점감 3만 원 최소지급 규정을 반영합니다. 자녀장려금(자녀 1명당 최대 100만 원)과 자녀세액공제 차감도 함께 계산합니다.",
+   "h1": "근로장려금·자녀장려금 계산기 — 2026년 신청 기준 예상 지급액",
+   "seoTitle": "근로장려금 계산기 2026 — 단독 165만·홑벌이 285만·맞벌이 330만 지급액·감액 판정 | 디픽넷",
+   "seoDescription": "2025년 귀속(2026년 신청) 근로장려금·자녀장려금 산정표(조특법 시행령 별표 11·11의2)로 예상 지급액을 계산합니다. 재산 1.7억~2.4억 50% 감액, 기한 후 신청 95%, 최소 3만 원 규정까지 반영.",
+   "targetKeywords": [
+    {
+     "keyword": "근로장려금 계산기",
+     "intent": "내 가구 예상 지급액 계산",
+     "evidence": "Google Suggest '근로장려금 계산기' – '근로장려금 지급액 계산기', '근로장려금 반기 계산기', '2026 근로장려금 계산기' 자동완성"
+    },
+    {
+     "keyword": "근로장려금 지급액",
+     "intent": "가구 유형별 최대금액·구간 확인",
+     "evidence": "Suggest '근로장려금 얼마', '근로장려금 조건' 자동완성"
+    },
+    {
+     "keyword": "근로장려금 조건",
+     "intent": "소득·재산 요건 판정",
+     "evidence": "Suggest '근로장려금 조건 확인', '근로장려금 신청 조건'"
+    },
+    {
+     "keyword": "근로장려금 반기 계산기",
+     "intent": "반기 신청(3월·9월) 상반기분 계산",
+     "evidence": "Suggest '근로장려금 반기 계산기'"
+    },
+    {
+     "keyword": "자녀장려금 계산",
+     "intent": "자녀 수별 자녀장려금 확인",
+     "evidence": "국세청 보도참고자료(2026.4.30) 자녀 1명당 최소 50만~최대 100만 원 안내"
+    },
+    {
+     "keyword": "근로장려금 최소 지급",
+     "intent": "3만 원·10만 원 최소지급 규정 확인",
+     "evidence": "조특법 §100의7③ 최소 지급 보정 구조"
+    },
+    {
+     "keyword": "근로장려금 재산 기준",
+     "intent": "재산 2.4억·1.7억 감액 판정",
+     "evidence": "국세청 신청자격 안내(2.4억 원 미만, 1.7억 원 이상 50% 지급)"
+    },
+    {
+     "keyword": "근로장려금 기한 후 신청",
+     "intent": "95% 감액 여부 확인",
+     "evidence": "국세청 보도참고자료 '기한 후 신청 95%만 지급'"
+    },
+    {
+     "keyword": "2026 근로장려금",
+     "intent": "2025년 귀속 2026년 신청분 확인",
+     "evidence": "Suggest '2026 근로장려금 계산기'"
+    },
+    {
+     "keyword": "eitc calculator korea",
+     "intent": "영문권 거주자·해외 독자",
+     "evidence": "영문 확장 키워드(영문 메타 제공)"
+    }
+   ],
+   "tags": [
+    "근로장려금",
+    "자녀장려금",
+    "국세청",
+    "조세특례제한법",
+    "반기신청"
+   ],
+   "icon": "i-receipt",
+   "legalBasis": [
+    {
+     "key": "조세특례제한법 §100의3 (근로장려금의 신청자격)",
+     "use": "가구 유형 정의, 총소득기준금액, 재산 2.4억 원 미만 요건"
+    },
+    {
+     "key": "조세특례제한법 §100의5 (근로장려금의 산정)",
+     "use": "점증·평탄·점감 구간, 재산 1.7억 원 이상 50% 감액, 산정표 우선 적용"
+    },
+    {
+     "key": "조세특례제한법 §100의7 (근로장려금의 결정)",
+     "use": "기한 후 95% 감액, 1만 5천 원 미만 미지급, 10만 원·3만 원 최소지급 보정"
+    },
+    {
+     "key": "조세특례제한법 §100의29 (자녀장려금의 산정)",
+     "use": "자녀장려금 산정표 적용, 홑벌이·맞벌이 구분"
+    },
+    {
+     "key": "조세특례제한법 §100의31 (자녀장려금 준용)",
+     "use": "자녀장려금 3만 원 최소지급 보정"
+    },
+    {
+     "key": "조세특례제한법 시행령 §100조의6·§100조의29 / 별표 11·별표 11의2",
+     "use": "지급액 산정표(구간별 금액) — 계산기 상수로 그대로 적재"
+    },
+    {
+     "key": "국세청 근로·자녀장려금 안내·보도참고자료(2026.4.30)·2026 리플릿",
+     "use": "신청기간·지급일정·재산 평가(간주전세금 55%)·최소 3만 원 안내 대조"
+    }
+   ],
+   "inputs": [
+    {
+     "name": "household",
+     "label": "가구 유형",
+     "type": "segment",
+     "inputmode": null,
+     "unit": null,
+     "defaultValue": "single",
+     "min": null,
+     "max": null,
+     "step": null,
+     "options": [
+      {
+       "value": "single",
+       "label": "단독"
+      },
+      {
+       "value": "singleEarner",
+       "label": "홑벌이"
+      },
+      {
+       "value": "dual",
+       "label": "맞벌이"
+      }
+     ],
+     "help": "단독=배우자·18세 미만 부양자녀·70세 이상 직계존속 모두 없음. 홑벌이=배우자 총급여 300만 원 미만이거나 배우자 없이 부양자녀·직계존속 있음. 맞벌이=부부 각각 총급여액 등 300만 원 이상."
+    },
+    {
+     "name": "income",
+     "label": "연간 총급여액 등 (부부 합산)",
+     "type": "text",
+     "inputmode": "numeric",
+     "unit": "원",
+     "defaultValue": 15000000,
+     "min": 0,
+     "max": 100000000,
+     "step": 100000,
+     "help": "근로소득(총급여) + 사업소득(총수입금액×업종별 조정률) + 종교인소득. 산정표에 들어가는 금액입니다."
+    },
+    {
+     "name": "otherIncome",
+     "label": "이자·배당·연금·기타소득 (연간 합계)",
+     "type": "text",
+     "inputmode": "numeric",
+     "unit": "원",
+     "defaultValue": 0,
+     "min": 0,
+     "max": 100000000,
+     "step": 100000,
+     "help": "소득요건(총소득) 판정에만 더해집니다. 지급액 산정표에는 들어가지 않습니다."
+    },
+    {
+     "name": "propertyValue",
+     "label": "가구원 재산 합계액 (6월 1일 기준)",
+     "type": "text",
+     "inputmode": "numeric",
+     "unit": "원",
+     "defaultValue": 50000000,
+     "min": 0,
+     "max": 5000000000,
+     "step": 1000000,
+     "help": "주택·토지·건물 시가표준액, 자동차, 전세금(실제 전세금과 간주전세금 55% 중 작은 금액), 예금·주식·회원권 합계. 부채는 차감하지 않습니다."
+    },
+    {
+     "name": "children",
+     "label": "부양자녀 수 (18세 미만)",
+     "type": "text",
+     "inputmode": "numeric",
+     "unit": "명",
+     "defaultValue": 0,
+     "min": 0,
+     "max": 5,
+     "step": 1,
+     "help": "자녀장려금은 자녀 1명당 금액이므로 자녀 수를 곱합니다. 연간 소득금액 100만 원 이하인 부양자녀만 셉니다."
+    },
+    {
+     "name": "childTaxCredit",
+     "label": "연말정산 자녀세액공제 받은 금액",
+     "type": "text",
+     "inputmode": "numeric",
+     "unit": "원",
+     "defaultValue": 0,
+     "min": 0,
+     "max": 5000000,
+     "step": 10000,
+     "help": "자녀세액공제와 자녀장려금은 중복 적용할 수 없어, 받은 공제액을 자녀장려금에서 뺍니다. 받지 않았으면 0."
+    },
+    {
+     "name": "late",
+     "label": "신청 시기",
+     "type": "toggle",
+     "inputmode": null,
+     "unit": null,
+     "defaultValue": false,
+     "min": null,
+     "max": null,
+     "step": null,
+     "options": [
+      {
+       "value": false,
+       "label": "정기 신청 기한 내"
+      },
+      {
+       "value": true,
+       "label": "기한 후 신청 (95%)"
+      }
+     ],
+     "help": "정기 신청(5월 1일~6월 1일)을 놓치고 6월 2일~12월 1일에 신청하면 산정액의 95%만 지급합니다."
+    }
+   ],
+   "validationRules": [
+    {
+     "field": "household",
+     "rule": "single | singleEarner | dual 중 하나. 기본 single",
+     "message": "가구 유형을 선택하세요."
+    },
+    {
+     "field": "income",
+     "rule": "0 ≤ 정수 ≤ 100,000,000. 쉼표·공백 제거 후 Number 변환, NaN→0, 음수→0, 최대값에서 clamp",
+     "message": "총급여액 등은 0~1억 원 범위의 숫자로 입력하세요."
+    },
+    {
+     "field": "otherIncome",
+     "rule": "0 ≤ 정수 ≤ 100,000,000, NaN→0",
+     "message": "기타소득은 0 이상의 숫자로 입력하세요."
+    },
+    {
+     "field": "propertyValue",
+     "rule": "0 ≤ 정수 ≤ 5,000,000,000, NaN→0",
+     "message": "재산 합계액을 숫자로 입력하세요."
+    },
+    {
+     "field": "children",
+     "rule": "0 ≤ 정수 ≤ 5, 정수로 반올림",
+     "message": "부양자녀 수는 0~5 사이로 입력하세요."
+    },
+    {
+     "field": "childTaxCredit",
+     "rule": "0 ≤ 정수 ≤ 5,000,000, NaN→0",
+     "message": "자녀세액공제 금액은 0 이상이어야 합니다."
+    },
+    {
+     "field": "late",
+     "rule": "boolean",
+     "message": "신청 시기를 선택하세요."
+    },
+    {
+     "field": "household×children",
+     "rule": "(경고, 계산 계속) 단독인데 부양자녀가 1명 이상이면 실제로는 홑벌이·맞벌이 가구에 해당할 수 있음",
+     "message": "부양자녀가 있으면 단독가구가 아닙니다. 홑벌이 또는 맞벌이를 선택하세요."
+    },
+    {
+     "field": "household×income",
+     "rule": "(경고, 계산 계속) 맞벌이인데 income < 6,000,000이면 부부 각 300만 원 요건 미충족 → 산정표 '해당없음'으로 지급액 0",
+     "message": "맞벌이가구는 부부 각각 총급여액 등이 300만 원 이상이어야 합니다."
+    }
+   ],
+   "constants": {
+    "asOf": "2025년 귀속(2026년 신청) 기준 — 2026년 귀속(2027년 신청)에도 같은 산정표 적용",
+    "incomeLimit": {
+     "single": 22000000,
+     "singleEarner": 32000000,
+     "dual": 44000000
+    },
+    "maxEitc": {
+     "single": 1650000,
+     "singleEarner": 2850000,
+     "dual": 3300000
+    },
+    "bandBoundaries": {
+     "single": {
+      "increaseEnd": 4000000,
+      "flatEnd": 9000000
+     },
+     "singleEarner": {
+      "increaseEnd": 7000000,
+      "flatEnd": 14000000
+     },
+     "dual": {
+      "increaseEnd": 8000000,
+      "flatEnd": 17000000
+     }
+    },
+    "property": {
+     "limit": 240000000,
+     "reduceThreshold": 170000000,
+     "reduceRate": 0.5
+    },
+    "lateRate": 0.95,
+    "ceilings": {
+     "noneBelow": 15000,
+     "increaseMin": 100000,
+     "decreaseMin": 30000,
+     "ctcMin": 30000
+    },
+    "ctc": {
+     "incomeLimit": 70000000,
+     "perChildMax": 1000000,
+     "perChildMin": 500000,
+     "tableRowCount": 100
+    },
+    "eitcTableRowCount": 447,
+    "eitcTableSource": "조세특례제한법 시행령 별표 11(개정 2025.2.28) — 447행 전량 내장",
+    "ctcTableSource": "조세특례제한법 시행령 별표 11의2(개정 2024.2.29) — 100행 전량 내장",
+    "planned2027Change": {
+     "status": "2026.12.2. 국회 본회의 의결(조특법 개정) — 2027.1.1. 이후 개시 과세기간(2027년 귀속)부터 적용 예정, 시행령 산정표 개정 미공표",
+     "incomeLimit": {
+      "single": 26000000,
+      "singleEarner": 37000000,
+      "dual": 52000000
+     },
+     "maxEitc": {
+      "single": 1800000,
+      "singleEarner": 3100000,
+      "dual": 3600000
+     },
+     "dualFlatEnd": 18000000,
+     "source": "EITC-NABO-2026-187",
+     "action": "시행령 별표 11·11의2 개정 공표 시 tables 교체 + incomeLimit·maxEitc·dualFlatEnd 상수 갱신(엔진 변경 없음)"
+    },
+    "calendar": {
+     "정기신청": "2026-05-01~2026-06-01",
+     "기한후신청": "2026-06-02~2026-12-01 (95%)",
+     "반기신청_상반기분": "2026-09-01~2026-09-15",
+     "반기신청_하반기분": "2027-03-01~2027-03-15",
+     "지급": "정기 신청분 2026-08-27 예정(국세청 보도참고자료)"
+    }
+   },
+   "formulas": [
+    {
+     "id": "F1_total_income",
+     "expr": "totalIncome = income + otherIncome",
+     "note": "소득요건(총소득) 판정 전용. 산정표는 income(총급여액 등)만 사용(조특법 §100의3①2호·§100의5)."
+    },
+    {
+     "id": "F2_income_gate",
+     "expr": "incomeOk = (totalIncome < LIMIT[household])  — 단독 22,000,000 / 홑벌이 32,000,000 / 맞벌이 44,000,000",
+     "note": "미충족이면 근로장려금 0."
+    },
+    {
+     "id": "F3_property_gate",
+     "expr": "propertyStatus = 'ineligible' if propertyValue ≥ 240,000,000 else ('reduced50' if propertyValue ≥ 170,000,000 else 'ok')",
+     "note": "ineligible이면 근로·자녀장려금 모두 0(§100의3①4호)."
+    },
+    {
+     "id": "F4_table_lookup",
+     "expr": "eitcRaw = row(별표 11, lo ≤ income < hi)[household]  (없으면 0)",
+     "note": "447구간 표를 그대로 적재. 표 구간은 '이상 ~ 미만'."
+    },
+    {
+     "id": "F5_property_reduce",
+     "expr": "eitc1 = floor(eitcRaw / 2) if propertyStatus='reduced50' else eitcRaw",
+     "note": "§100의5④ 100분의 50."
+    },
+    {
+     "id": "F6_late_reduce",
+     "expr": "eitc2 = floor(eitc1 × 95 / 100) if late else eitc1",
+     "note": "§100의7② 기한 후 신청 100분의 95."
+    },
+    {
+     "id": "F7_band",
+     "expr": "band = 'increase' if income < increaseEnd else ('flat' if income < flatEnd else 'decrease')  — increaseEnd/flatEnd: 단독 4,000,000/9,000,000 · 홑벌이 7,000,000/14,000,000 · 맞벌이 8,000,000/17,000,000",
+     "note": "최소지급 보정(§100의7③)의 가목·다목 판정에 사용."
+    },
+    {
+     "id": "F8_eitc_floor",
+     "expr": "eitc = 0 if eitc2 < 15,000; = 100,000 if band='increase' and eitc2 < 100,000; = 30,000 if band='decrease' and eitc2 < 30,000; else eitc2",
+     "note": "§100의7③ — 감액분(§100의5④·§100의7②)을 포함한 금액 기준."
+    },
+    {
+     "id": "F9_ctc_lookup",
+     "expr": "ctcPerChild = row(별표 11의2, lo ≤ income < hi)[household]  (단독은 해당 없음 → 0); ctcGross = ctcPerChild × children",
+     "note": "§100의29②·시행령 별표 11의2. 자녀 1명당 금액이므로 자녀 수를 곱함."
+    },
+    {
+     "id": "F10_ctc_reduce",
+     "expr": "ctc1 = floor(ctcGross × 50 / 100) if reduced50 else ctcGross; ctc2 = floor(ctc1 × 95 / 100) if late else ctc1",
+     "note": "§100의31①이 §100의5④·§100의7②를 준용."
+    },
+    {
+     "id": "F11_ctc_credit_floor",
+     "expr": "a = ctc2 − childTaxCredit; ctc = 0 if a ≤ 0; = 30,000 if a < 30,000; else a",
+     "note": "§100의30②(자녀세액공제 중복 불가) + §100의31②(3만 원 최소지급, 0·음수 제외)."
+    },
+    {
+     "id": "F12_total",
+     "expr": "total = eitc + ctc",
+     "note": "최종 예상 지급액."
+    }
+   ],
+   "roundingRules": [
+    "모든 금액은 원 단위 정수. 재산 50%·기한 후 95%·자녀세액공제 차감 뒤 소수점은 모두 버림(floor)한다. (산정표 금액 자체는 1,000원 단위라 50%에서도 정수가 나옴: 예 29,000→14,500)",
+    "산정표 구간은 lo ≤ income < hi 로 판정하고, 경계값(예: 4,000,000)은 위쪽 구간에 속한다.",
+    "세액·지급액 반올림 없음. 비율 표시(최대 대비 %)만 소수 첫째 자리에서 반올림."
+   ],
+   "exceptions": [
+    {
+     "case": "income < 40,000 (산정표 시작 전)",
+     "handling": "표 조회 결과 0 → 지급액 0. 단독 40,000~100,000은 표 금액(29,000·42,000·83,000)이 점증구간 10만 원 보정을 받아 100,000원이 된다."
+    },
+    {
+     "case": "맞벌이인데 income < 6,000,000",
+     "handling": "별표 11 맞벌이 열은 6,000,000부터 시작하므로 '해당없음' → 근로장려금 0. 경고 문구 표시."
+    },
+    {
+     "case": "단독인데 children ≥ 1",
+     "handling": "계산은 그대로 하되 '홑벌이·맞벌이 선택' 경고를 함께 반환. 자녀장려금은 단독에서 0."
+    },
+    {
+     "case": "재산 ≥ 240,000,000",
+     "handling": "근로·자녀장려금 모두 0, propertyStatus='ineligible'."
+    },
+    {
+     "case": "감액 후 금액이 15,000 미만",
+     "handling": "0원(§100의7③). 단 자녀장려금은 0보다 크고 30,000 미만이면 30,000으로 결정(§100의31②)."
+    },
+    {
+     "case": "총소득 ≥ 기준금액(2,200·3,200·4,400만 원)",
+     "handling": "근로장려금 0. 자녀장려금은 별도 기준(7,000만 원)으로 판정."
+    },
+    {
+     "case": "자녀세액공제 > 자녀장려금 산정액",
+     "handling": "자녀장려금 0(음수 불가)."
+    },
+    {
+     "case": "기한 후 신청 후 최소지급",
+     "handling": "§100의7③은 '감액되는 경우를 포함'하므로 95% 감액 뒤 금액에 최소지급 보정을 적용한다."
+    },
+    {
+     "case": "부부 중 한 명만 신청",
+     "handling": "가구 내 2인 이상 신청 시 1인에게만 지급(§100의6④). 이 계산기는 가구 단위 1회 지급액을 보여준다."
+    }
+   ],
+   "assumptions": [
+    "2025년 귀속(2026년 신청) 기준 별표 11·별표 11의2(현행)를 적용한다. 2026년 귀속(2027년 신청)도 현행 산정표를 그대로 쓴다(개정은 2027년 귀속부터).",
+    "income은 이미 '총급여액 등'(근로+사업조정+종교)으로 환산된 금액으로 본다. 사업소득의 업종별 조정률(20~90%) 계산은 입력 도우미로만 안내한다.",
+    "재산 합계액은 6월 1일 기준 가구원 전체 재산(부채 미차감)으로 본다. 주택 전세금은 실제 전세금과 간주전세금(기준시가 55%) 중 작은 금액.",
+    "가구 유형(단독·홑벌이·맞벌이)은 이용자가 선택한다. 배우자 총급여 300만 원 경계는 자동 판정하지 않는다.",
+    "반기 신청(상반기분 35%)의 분할 지급·정산은 다루지 않는다. 연간 금액 기준이다.",
+    "자녀장려금 차감에 쓰는 '자녀세액공제 받은 금액'은 이용자 입력값이며, 근로소득 세액공제·표준세액공제 등 다른 세액공제는 반영하지 않는다.",
+    "국외 소득·국적·전문직·상용근로자 월평균 500만 원 이상 등 그 밖의 신청 제외 사유는 계산에 넣지 않고 안내 문구만 둔다."
+   ],
+   "outputs": [
+    {
+     "group": "예상 지급액",
+     "items": [
+      {
+       "key": "total",
+       "label": "총 예상 지급액 (근로장려금+자녀장려금)",
+       "unit": "원",
+       "format": "won"
+      },
+      {
+       "key": "eitc",
+       "label": "근로장려금",
+       "unit": "원",
+       "format": "won"
+      },
+      {
+       "key": "ctc",
+       "label": "자녀장려금",
+       "unit": "원",
+       "format": "won"
+      },
+      {
+       "key": "maxEitc",
+       "label": "가구 유형 최대 지급액",
+       "unit": "원",
+       "format": "won"
+      }
+     ]
+    },
+    {
+     "group": "요건 판정",
+     "items": [
+      {
+       "key": "incomeOk",
+       "label": "소득요건 (총소득 < 기준금액)",
+       "format": "bool"
+      },
+      {
+       "key": "incomeLimit",
+       "label": "총소득 기준금액",
+       "unit": "원",
+       "format": "won"
+      },
+      {
+       "key": "totalIncome",
+       "label": "판정에 쓴 총소득",
+       "unit": "원",
+       "format": "won"
+      },
+      {
+       "key": "propertyStatus",
+       "label": "재산요건",
+       "format": "enum(ok|reduced50|ineligible)"
+      },
+      {
+       "key": "band",
+       "label": "소득 구간",
+       "format": "enum(increase|flat|decrease)"
+      }
+     ]
+    },
+    {
+     "group": "근로장려금 산정 내역",
+     "items": [
+      {
+       "key": "eitcRaw",
+       "label": "별표 11 산정표 금액",
+       "unit": "원",
+       "format": "won"
+      },
+      {
+       "key": "eitcAfterProperty",
+       "label": "재산 50% 감액 후",
+       "unit": "원",
+       "format": "won"
+      },
+      {
+       "key": "eitcAfterLate",
+       "label": "기한 후 95% 감액 후",
+       "unit": "원",
+       "format": "won"
+      },
+      {
+       "key": "eitc",
+       "label": "최소지급 보정 후 근로장려금",
+       "unit": "원",
+       "format": "won"
+      }
+     ]
+    },
+    {
+     "group": "자녀장려금 산정 내역",
+     "items": [
+      {
+       "key": "ctcPerChild",
+       "label": "자녀 1명당 산정표 금액",
+       "unit": "원",
+       "format": "won"
+      },
+      {
+       "key": "ctcGross",
+       "label": "자녀 수 곱한 금액",
+       "unit": "원",
+       "format": "won"
+      },
+      {
+       "key": "ctcAfterProperty",
+       "label": "재산 50% 감액 후",
+       "unit": "원",
+       "format": "won"
+      },
+      {
+       "key": "ctcAfterLate",
+       "label": "기한 후 95% 감액 후",
+       "unit": "원",
+       "format": "won"
+      },
+      {
+       "key": "ctc",
+       "label": "자녀세액공제 차감·최소지급 보정 후",
+       "unit": "원",
+       "format": "won"
+      }
+     ]
+    }
+   ],
+   "content": {
+    "intro": [
+     "일은 하지만 소득이 적은 가구에 국세청이 지급하는 근로장려금과 자녀장려금은, 가구 유형과 연간 총급여액만 알면 예상액을 가늠할 수 있습니다.",
+     "이 계산기는 조세특례제한법 시행령 별표 11·별표 11의2의 산정표를 그대로 적용해 지급액 구간을 찾고, 재산 감액과 기한 후 신청 감액, 최소 지급 규정까지 반영합니다."
+    ],
+    "sections": [
+     {
+      "heading": "지급액은 세 구간으로 정해집니다",
+      "paragraphs": [
+       "근로장려금은 총급여액 등이 늘수록 금액이 커지는 점증구간, 최대액을 유지하는 평탄구간, 다시 줄어드는 점감구간으로 나뉩니다.",
+       "금액은 조특법 제100조의5의 산식이 아니라 같은 조 제5항에 따라 대통령령 별표 11 산정표로 확정합니다.",
+       "2026년 신청분(2025년 귀속) 최대 지급액은 단독 165만 원, 홑벌이 285만 원, 맞벌이 330만 원입니다."
+      ]
+     },
+     {
+      "heading": "소득요건과 재산요건을 먼저 봅니다",
+      "paragraphs": [
+       "총소득이 단독 2,200만 원, 홑벌이 3,200만 원, 맞벌이 4,400만 원 미만이어야 합니다.",
+       "가구원 재산 합계액이 2억 4천만 원 이상이면 대상에서 빠지고, 1억 7천만 원 이상이면 산정액의 절반만 받습니다.",
+       "재산은 6월 1일 기준이고 대출 같은 부채는 차감하지 않습니다."
+      ]
+     },
+     {
+      "heading": "자녀장려금은 자녀 1명당 금액입니다",
+      "paragraphs": [
+       "자녀장려금은 18세 미만 부양자녀가 있는 홑벌이·맞벌이 가구에 지급하며, 산정표 금액을 자녀 수만큼 곱합니다.",
+       "소득 7,000만 원 미만이면 받을 수 있고, 자녀 1명당 50만 원에서 100만 원 사이입니다.",
+       "연말정산에서 자녀세액공제를 받았다면 그 금액을 자녀장려금에서 뺀 뒤 지급합니다."
+      ]
+     },
+     {
+      "heading": "감액과 최소 지급 규정",
+      "paragraphs": [
+       "재산 1억 7천만 원 이상은 50%, 기한 후 신청은 95%로 두 번 깎일 수 있습니다.",
+       "감액한 뒤 금액이 1만 5천 원 미만이면 지급하지 않습니다.",
+       "점증구간에서 1만 5천 원 이상 10만 원 미만이면 10만 원으로, 점감구간에서 1만 5천 원 이상 3만 원 미만이면 3만 원으로 올려 결정합니다."
+      ]
+     },
+     {
+      "heading": "2027년 귀속 개정은 아직 산정표가 없습니다",
+      "paragraphs": [
+       "2026년 12월 2일 국회는 2027년 귀속부터 총소득기준금액과 최대 지급액을 올리는 개정을 의결했습니다.",
+       "단독 180만 원, 홑벌이 310만 원, 맞벌이 360만 원이 새 최대액이지만, 시행령 산정표 개정이 아직 공표되지 않았습니다.",
+       "이 계산기는 현행 산정표를 기준으로 하며, 개정 산정표가 나오면 상수만 교체해 갱신합니다."
+      ]
+     }
+    ],
+    "comparisonTable": {
+     "caption": "가구 유형별 근로장려금 요약 (2025년 귀속·2026년 신청 기준)",
+     "columns": [
+      "구분",
+      "단독",
+      "홑벌이",
+      "맞벌이"
+     ],
+     "rows": [
+      [
+       "총소득 기준",
+       "2,200만 원 미만",
+       "3,200만 원 미만",
+       "4,400만 원 미만"
+      ],
+      [
+       "최대 지급액",
+       "165만 원",
+       "285만 원",
+       "330만 원"
+      ],
+      [
+       "점증 구간",
+       "400만 원 미만",
+       "700만 원 미만",
+       "800만 원 미만"
+      ],
+      [
+       "평탄 구간",
+       "400만~900만 원",
+       "700만~1,400만 원",
+       "800만~1,700만 원"
+      ],
+      [
+       "자녀장려금",
+       "해당 없음",
+       "자녀 1명당 최대 100만 원",
+       "자녀 1명당 최대 100만 원"
+      ]
+     ]
+    },
+    "checklist": [
+     "총소득이 가구 유형별 기준금액(2,200·3,200·4,400만 원) 아래인지 확인했습니다.",
+     "6월 1일 기준 가구원 재산이 1억 7천만 원을 넘거나 2억 4천만 원에 가까운지 따져봤습니다.",
+     "정기 신청 기간을 놓쳤다면 기한 후 신청은 5% 감액된다는 점을 계산에 넣었습니다."
+    ],
+    "faq": [
+     {
+      "q": "근로장려금은 얼마까지 받을 수 있나요?",
+      "a": "2025년 귀속 기준으로 단독 165만 원, 홑벌이 285만 원, 맞벌이 330만 원이 최대입니다. 자녀가 있으면 자녀장려금으로 자녀 1명당 최대 100만 원이 더해집니다."
+     },
+     {
+      "q": "재산이 조금 많으면 아예 못 받나요?",
+      "a": "2억 4천만 원 미만이면 대상입니다. 다만 1억 7천만 원 이상이면 산정액의 50%만 지급합니다. 부채는 빼지 않고 부동산·자동차·전세금·예금·주식을 모두 더합니다."
+     },
+     {
+      "q": "기한 후 신청하면 얼마나 줄어드나요?",
+      "a": "산정액의 95%만 지급합니다. 재산 감액까지 끝난 금액에서 5%가 빠진다고 보면 되고, 그 뒤에도 최소 지급 보정은 그대로 적용됩니다."
+     },
+     {
+      "q": "자녀가 여러 명이면 자녀장려금도 곱해지나요?",
+      "a": "네. 산정표 금액은 자녀 1명당 금액이므로 부양자녀 수를 곱합니다. 연말정산에서 자녀세액공제를 받으면 그 금액만큼 차감합니다."
+     },
+     {
+      "q": "산정표 금액과 산식으로 계산한 금액이 다른데 어느 쪽이 맞나요?",
+      "a": "조특법 제100조의5 제5항에 따라 실제 지급액은 시행령 별표 11 산정표로 정합니다. 이 계산기도 산정표를 그대로 옮겨 계산합니다."
+     }
+    ],
+    "cautions": [
+     "이 결과는 2025년 귀속(2026년 신청) 기준 산정표로 계산한 참고용 추정치입니다. 실제 지급액은 국세청 심사(금융재산·소득 확인) 결과에 따라 달라지거나 지급 제외될 수 있습니다.",
+     "2027년 귀속부터는 총소득기준금액(단독 2,600만·홑벌이 3,700만·맞벌이 5,200만 원)과 최대 지급액(180만·310만·360만 원)이 오르는 개정이 의결됐지만, 시행령 산정표는 아직 공표되지 않았습니다.",
+     "재산은 6월 1일 기준 가구원 전체 합계이며 부채를 차감하지 않습니다. 주택은 시가표준액, 전세금은 실제 전세금과 간주전세금(기준시가 55%) 중 작은 금액으로 평가합니다.",
+     "전문직 사업자, 다른 거주자의 부양자녀, 국적 요건, 상용근로자 월평균 근로소득 500만 원 이상 등은 신청할 수 없습니다.",
+     "반기 신청(상반기분 35%)의 분할 지급·정산, 지급일, 환수 규정은 이 계산기가 다루지 않습니다."
+    ]
+   },
+   "examples": [
+    {
+     "id": "EX1",
+     "title": "단독가구, 총급여 1,000만 원",
+     "inputs": {
+      "household": "single",
+      "income": 10000000,
+      "otherIncome": 0,
+      "propertyValue": 50000000,
+      "children": 0,
+      "childTaxCredit": 0
+     },
+     "steps": [
+      "별표 11 단독 1,000만~1,010만 원 구간 = 1,524,000원",
+      "재산 5천만 원 → 감액 없음",
+      "최소지급 보정 없음"
+     ],
+     "result": {
+      "eitc": 1524000,
+      "ctc": 0,
+      "total": 1524000
+     }
+    },
+    {
+     "id": "EX2",
+     "title": "홑벌이·자녀 1명, 총급여 1,500만 원·재산 2억 원",
+     "inputs": {
+      "household": "singleEarner",
+      "income": 15000000,
+      "otherIncome": 0,
+      "propertyValue": 200000000,
+      "children": 1,
+      "childTaxCredit": 0
+     },
+     "steps": [
+      "별표 11 홑벌이 1,500만~1,510만 원 = 2,692,000원 → 재산 50% 감액 1,346,000원",
+      "자녀장려금 1,000,000원 → 재산 50% 감액 500,000원",
+      "합계 1,846,000원"
+     ],
+     "result": {
+      "eitc": 1346000,
+      "ctc": 500000,
+      "total": 1846000
+     }
+    }
+   ],
+   "pendingOfficialConfirmations": [
+    {
+     "topic": "2027년 귀속 근로장려금 개정 산정표(시행령 별표 11·11의2 개정)",
+     "status": "미공표 (2026.12.2. 조특법 개정 의결, 후속 시행령 개정 예고)",
+     "affects": "incomeLimit·maxEitc·dualFlatEnd·표 전체",
+     "action": "시행령 공표 시 tables 교체 + 상수 갱신(엔진 변경 없음)"
+    },
+    {
+     "topic": "자녀장려금 감액 순서(재산 50%·기한 후 95%와 자녀세액공제 차감의 선후)",
+     "status": "법문에 순서 명시 없음 — 감액 뒤 차감으로 가정",
+     "affects": "F11",
+     "action": "국세청 예규·상담 사례 확인 시 assumptions 갱신"
+    }
+   ],
+   "relatedCalculators": [
+    {
+     "slug": "salary",
+     "path": "/calc/salary",
+     "title": "연봉 실수령액 계산기",
+     "reason": "총급여(비과세 제외)를 입력값으로 옮겨 오는 출발점"
+    },
+    {
+     "slug": "year-end-refund",
+     "path": "/calc/year-end-refund",
+     "title": "연말정산 환급액 계산기",
+     "reason": "자녀세액공제를 받았는지·얼마인지 확인해 childTaxCredit에 반영"
+    },
+    {
+     "slug": "unemployment",
+     "path": "/calc/unemployment",
+     "title": "2027 실업급여 모의계산기",
+     "reason": "실직·소득 감소 상황에서의 현금흐름 비교"
+    },
+    {
+     "slug": "minwage",
+     "path": "/calc/minwage",
+     "title": "최저시급·주휴수당 계산기",
+     "reason": "2027년 최저임금 10,700원 기준 총급여 가늠"
+    },
+    {
+     "slug": "parental-leave",
+     "path": "/calc/parental-leave",
+     "title": "육아휴직 급여·6+6 계산기",
+     "reason": "휴직 중 급여와 함께 저소득 구간 판단"
+    },
+    {
+     "slug": "living-cost",
+     "path": "/calc/living-cost",
+     "title": "한 달 생활비 계산기",
+     "reason": "지급액을 월 생활비에 어떻게 배분할지"
+    },
+    {
+     "slug": "card",
+     "path": "/calc/card",
+     "title": "연말정산 카드 공제 계산기",
+     "reason": "연말정산 시즌 같은 방문 세션 내부 연결"
+    }
+   ],
+   "relatedContent": {
+    "hub": "/calc",
+    "note": "편집팀이 articles.json 태그('근로장려금','연말정산','저소득')를 대조해 관련 글 2~3편 연결"
+   },
+   "monetization": {
+    "ads": "본문 계산 결과 아래 1개, FAQ 뒤 1개(기존 계산기와 동일 배치). 애드센스 승인 전에는 광고 코드 미삽입.",
+    "affiliate": "없음 — 정부 지급금 계산기 특성상 제휴 배너 비노출(품격·오해 방지).",
+    "cta": "결과 하단에 '정식 신청은 국세청 홈택스·손택스' 안내(외부 링크 아닌 텍스트 안내)."
+   },
+   "seo": {
+    "ko": {
+     "title": "근로장려금 계산기 2026 — 단독 165만·홑벌이 285만·맞벌이 330만 지급액·감액 판정 | 디픽넷",
+     "description": "2025년 귀속(2026년 신청) 근로장려금·자녀장려금 산정표(조특법 시행령 별표 11·11의2)로 예상 지급액을 계산합니다. 재산 1.7억~2.4억 50% 감액, 기한 후 신청 95%, 최소 3만 원 규정까지 반영.",
+     "keywords": [
+      "근로장려금 계산기",
+      "자녀장려금 계산기",
+      "근로장려금 지급액",
+      "근로장려금 조건",
+      "근로장려금 반기 계산기",
+      "근로장려금 기한 후 신청"
+     ]
+    },
+    "en": {
+     "title": "Korea Earned Income Tax Credit (EITC) Calculator 2026 — 근로장려금 estimates | DPick",
+     "description": "Estimate Korea's Earned Income Tax Credit and Child Tax Credit from the official payment tables (Enforcement Decree Annex 11·11-2): household type, annual salary, property reduction, late-filing 95%.",
+     "keywords": [
+      "korea eitc calculator",
+      "korea earned income tax credit",
+      "근로장려금 계산기 english",
+      "korea child tax credit"
+     ]
+    }
+   },
+   "jsonLd": {
+    "ko": {
+     "@context": "https://schema.org",
+     "@type": [
+      "WebApplication",
+      "FAQPage"
+     ],
+     "name": "근로장려금·자녀장려금 계산기",
+     "url": "https://dpick.net/calc/eitc",
+     "applicationCategory": "FinanceApplication",
+     "operatingSystem": "Web",
+     "inLanguage": "ko-KR",
+     "isAccessibleForFree": true,
+     "publisher": {
+      "@type": "Organization",
+      "name": "디픽넷 (DPick)",
+      "url": "https://dpick.net/"
+     },
+     "dateModified": "2026-12-31"
+    },
+    "en": {
+     "@context": "https://schema.org",
+     "@type": [
+      "WebApplication",
+      "FAQPage"
+     ],
+     "name": "Korea EITC Calculator",
+     "url": "https://dpick.net/en/calc/eitc",
+     "inLanguage": "en"
+    }
+   },
+   "i18nSampleEn": {
+    "title": "Korea EITC & Child Tax Credit Calculator",
+    "h1": "Korea EITC Calculator — 2026 estimate",
+    "oneLiner": "Enter household type, annual gross income, property and children to estimate Korea's Earned Income Tax Credit and Child Tax Credit from the official payment tables.",
+    "inputs": {
+     "household": "Household type",
+     "income": "Annual gross income (couple combined)",
+     "otherIncome": "Interest·dividend·pension·other income",
+     "propertyValue": "Household property (as of June 1)",
+     "children": "Dependent children under 18",
+     "childTaxCredit": "Child tax credit already claimed",
+     "late": "Filed after the deadline (95%)"
+    },
+    "outputs": {
+     "total": "Total estimated payment",
+     "eitc": "Earned Income Tax Credit",
+     "ctc": "Child Tax Credit"
+    }
+   },
+   "logicJs": "var DPickCalcEitc = (function () {\n  // 근로장려금·자녀장려금 — 조세특례제한법 §100의5·§100의7·§100의29·§100의31,\n  // 시행령 별표 11(개정 2025.2.28)·별표 11의2(개정 2024.2.29) 산정표 그대로 적재.\n  var EITC_ROWS = [[40000,70000,29000,29000,0],[70000,100000,42000,42000,0],[100000,200000,83000,83000,0],[200000,300000,124000,124000,0],[300000,400000,165000,165000,0],[400000,500000,207000,207000,0],[500000,600000,248000,248000,0],[600000,700000,289000,289000,0],[700000,800000,330000,330000,0],[800000,900000,372000,372000,0],[900000,1000000,413000,413000,0],[1000000,1100000,454000,454000,0],[1100000,1200000,495000,495000,0],[1200000,1300000,537000,537000,0],[1300000,1400000,578000,578000,0],[1400000,1500000,619000,619000,0],[1500000,1600000,660000,660000,0],[1600000,1700000,702000,702000,0],[1700000,1800000,743000,743000,0],[1800000,1900000,784000,784000,0],[1900000,2000000,825000,825000,0],[2000000,2100000,867000,867000,0],[2100000,2200000,908000,908000,0],[2200000,2300000,949000,949000,0],[2300000,2400000,990000,990000,0],[2400000,2500000,1032000,1032000,0],[2500000,2600000,1073000,1073000,0],[2600000,2700000,1114000,1114000,0],[2700000,2800000,1155000,1155000,0],[2800000,2900000,1197000,1197000,0],[2900000,3000000,1238000,1238000,0],[3000000,3100000,1279000,1279000,0],[3100000,3200000,1320000,1320000,0],[3200000,3300000,1362000,1362000,0],[3300000,3400000,1403000,1403000,0],[3400000,3500000,1444000,1444000,0],[3500000,3600000,1485000,1485000,0],[3600000,3700000,1527000,1527000,0],[3700000,3800000,1568000,1568000,0],[3800000,3900000,1609000,1609000,0],[3900000,4000000,1650000,1650000,0],[4000000,4100000,1650000,1670000,0],[4100000,4200000,1650000,1710000,0],[4200000,4300000,1650000,1751000,0],[4300000,4400000,1650000,1792000,0],[4400000,4500000,1650000,1833000,0],[4500000,4600000,1650000,1873000,0],[4600000,4700000,1650000,1914000,0],[4700000,4800000,1650000,1955000,0],[4800000,4900000,1650000,1995000,0],[4900000,5000000,1650000,2036000,0],[5000000,5100000,1650000,2077000,0],[5100000,5200000,1650000,2118000,0],[5200000,5300000,1650000,2158000,0],[5300000,5400000,1650000,2199000,0],[5400000,5500000,1650000,2240000,0],[5500000,5600000,1650000,2280000,0],[5600000,5700000,1650000,2321000,0],[5700000,5800000,1650000,2362000,0],[5800000,5900000,1650000,2403000,0],[5900000,6000000,1650000,2443000,0],[6000000,6100000,1650000,2484000,2517000],[6100000,6200000,1650000,2525000,2558000],[6200000,6300000,1650000,2565000,2599000],[6300000,6400000,1650000,2606000,2640000],[6400000,6500000,1650000,2647000,2682000],[6500000,6600000,1650000,2688000,2723000],[6600000,6700000,1650000,2728000,2764000],[6700000,6800000,1650000,2769000,2805000],[6800000,6900000,1650000,2810000,2847000],[6900000,7000000,1650000,2850000,2888000],[7000000,7100000,1650000,2850000,2929000],[7100000,7200000,1650000,2850000,2970000],[7200000,7300000,1650000,2850000,3012000],[7300000,7400000,1650000,2850000,3053000],[7400000,7500000,1650000,2850000,3094000],[7500000,7600000,1650000,2850000,3135000],[7600000,7700000,1650000,2850000,3177000],[7700000,7800000,1650000,2850000,3218000],[7800000,7900000,1650000,2850000,3259000],[7900000,8000000,1650000,2850000,3300000],[8000000,8100000,1650000,2850000,3300000],[8100000,8200000,1650000,2850000,3300000],[8200000,8300000,1650000,2850000,3300000],[8300000,8400000,1650000,2850000,3300000],[8400000,8500000,1650000,2850000,3300000],[8500000,8600000,1650000,2850000,3300000],[8600000,8700000,1650000,2850000,3300000],[8700000,8800000,1650000,2850000,3300000],[8800000,8900000,1650000,2850000,3300000],[8900000,9000000,1650000,2850000,3300000],[9000000,9100000,1650000,2850000,3300000],[9100000,9200000,1638000,2850000,3300000],[9200000,9300000,1625000,2850000,3300000],[9300000,9400000,1612000,2850000,3300000],[9400000,9500000,1600000,2850000,3300000],[9500000,9600000,1587000,2850000,3300000],[9600000,9700000,1574000,2850000,3300000],[9700000,9800000,1562000,2850000,3300000],[9800000,9900000,1549000,2850000,3300000],[9900000,10000000,1536000,2850000,3300000],[10000000,10100000,1524000,2850000,3300000],[10100000,10200000,1511000,2850000,3300000],[10200000,10300000,1498000,2850000,3300000],[10300000,10400000,1485000,2850000,3300000],[10400000,10500000,1473000,2850000,3300000],[10500000,10600000,1460000,2850000,3300000],[10600000,10700000,1447000,2850000,3300000],[10700000,10800000,1435000,2850000,3300000],[10800000,10900000,1422000,2850000,3300000],[10900000,11000000,1409000,2850000,3300000],[11000000,11100000,1397000,2850000,3300000],[11100000,11200000,1384000,2850000,3300000],[11200000,11300000,1371000,2850000,3300000],[11300000,11400000,1359000,2850000,3300000],[11400000,11500000,1346000,2850000,3300000],[11500000,11600000,1333000,2850000,3300000],[11600000,11700000,1320000,2850000,3300000],[11700000,11800000,1308000,2850000,3300000],[11800000,11900000,1295000,2850000,3300000],[11900000,12000000,1282000,2850000,3300000],[12000000,12100000,1270000,2850000,3300000],[12100000,12200000,1257000,2850000,3300000],[12200000,12300000,1244000,2850000,3300000],[12300000,12400000,1232000,2850000,3300000],[12400000,12500000,1219000,2850000,3300000],[12500000,12600000,1206000,2850000,3300000],[12600000,12700000,1194000,2850000,3300000],[12700000,12800000,1181000,2850000,3300000],[12800000,12900000,1168000,2850000,3300000],[12900000,13000000,1155000,2850000,3300000],[13000000,13100000,1143000,2850000,3300000],[13100000,13200000,1130000,2850000,3300000],[13200000,13300000,1117000,2850000,3300000],[13300000,13400000,1105000,2850000,3300000],[13400000,13500000,1092000,2850000,3300000],[13500000,13600000,1079000,2850000,3300000],[13600000,13700000,1067000,2850000,3300000],[13700000,13800000,1054000,2850000,3300000],[13800000,13900000,1041000,2850000,3300000],[13900000,14000000,1029000,2850000,3300000],[14000000,14100000,1016000,2850000,3300000],[14100000,14200000,1003000,2835000,3300000],[14200000,14300000,990000,2819000,3300000],[14300000,14400000,978000,2803000,3300000],[14400000,14500000,965000,2787000,3300000],[14500000,14600000,952000,2771000,3300000],[14600000,14700000,940000,2755000,3300000],[14700000,14800000,927000,2740000,3300000],[14800000,14900000,914000,2724000,3300000],[14900000,15000000,902000,2708000,3300000],[15000000,15100000,889000,2692000,3300000],[15100000,15200000,876000,2676000,3300000],[15200000,15300000,864000,2660000,3300000],[15300000,15400000,851000,2645000,3300000],[15400000,15500000,838000,2629000,3300000],[15500000,15600000,825000,2613000,3300000],[15600000,15700000,813000,2597000,3300000],[15700000,15800000,800000,2581000,3300000],[15800000,15900000,787000,2565000,3300000],[15900000,16000000,775000,2550000,3300000],[16000000,16100000,762000,2534000,3300000],[16100000,16200000,749000,2518000,3300000],[16200000,16300000,737000,2502000,3300000],[16300000,16400000,724000,2486000,3300000],[16400000,16500000,711000,2470000,3300000],[16500000,16600000,699000,2455000,3300000],[16600000,16700000,686000,2439000,3300000],[16700000,16800000,673000,2423000,3300000],[16800000,16900000,660000,2407000,3300000],[16900000,17000000,648000,2391000,3300000],[17000000,17100000,635000,2375000,3300000],[17100000,17200000,622000,2360000,3288000],[17200000,17300000,610000,2344000,3276000],[17300000,17400000,597000,2328000,3264000],[17400000,17500000,584000,2312000,3252000],[17500000,17600000,572000,2296000,3239000],[17600000,17700000,559000,2280000,3227000],[17700000,17800000,546000,2265000,3215000],[17800000,17900000,534000,2249000,3203000],[17900000,18000000,521000,2233000,3190000],[18000000,18100000,508000,2217000,3178000],[18100000,18200000,495000,2201000,3166000],[18200000,18300000,483000,2185000,3154000],[18300000,18400000,470000,2170000,3142000],[18400000,18500000,457000,2154000,3129000],[18500000,18600000,445000,2138000,3117000],[18600000,18700000,432000,2122000,3105000],[18700000,18800000,419000,2106000,3093000],[18800000,18900000,407000,2090000,3080000],[18900000,19000000,394000,2075000,3068000],[19000000,19100000,381000,2059000,3056000],[19100000,19200000,369000,2043000,3044000],[19200000,19300000,356000,2027000,3032000],[19300000,19400000,343000,2011000,3019000],[19400000,19500000,330000,1995000,3007000],[19500000,19600000,318000,1980000,2995000],[19600000,19700000,305000,1964000,2983000],[19700000,19800000,292000,1948000,2970000],[19800000,19900000,280000,1932000,2958000],[19900000,20000000,267000,1916000,2946000],[20000000,20100000,254000,1900000,2934000],[20100000,20200000,242000,1885000,2922000],[20200000,20300000,229000,1869000,2909000],[20300000,20400000,216000,1853000,2897000],[20400000,20500000,204000,1837000,2885000],[20500000,20600000,191000,1821000,2873000],[20600000,20700000,178000,1805000,2860000],[20700000,20800000,165000,1790000,2848000],[20800000,20900000,153000,1774000,2836000],[20900000,21000000,140000,1758000,2824000],[21000000,21100000,127000,1742000,2812000],[21100000,21200000,115000,1726000,2799000],[21200000,21300000,102000,1710000,2787000],[21300000,21400000,89000,1695000,2775000],[21400000,21500000,77000,1679000,2763000],[21500000,21600000,64000,1663000,2750000],[21600000,21700000,51000,1647000,2738000],[21700000,21770000,39000,1631000,2726000],[21770000,21800000,30000,1631000,2717000],[21800000,21881900,26000,1615000,2714000],[21881900,21900000,0,1615000,2704000],[21900000,22000000,0,1600000,2702000],[22000000,22100000,0,1584000,2689000],[22100000,22200000,0,1568000,2677000],[22200000,22300000,0,1552000,2665000],[22300000,22400000,0,1536000,2653000],[22400000,22500000,0,1520000,2640000],[22500000,22600000,0,1505000,2628000],[22600000,22700000,0,1489000,2616000],[22700000,22800000,0,1473000,2604000],[22800000,22900000,0,1457000,2592000],[22900000,23000000,0,1441000,2579000],[23000000,23100000,0,1425000,2567000],[23100000,23200000,0,1410000,2555000],[23200000,23300000,0,1394000,2543000],[23300000,23400000,0,1378000,2530000],[23400000,23500000,0,1362000,2518000],[23500000,23600000,0,1346000,2506000],[23600000,23700000,0,1330000,2494000],[23700000,23800000,0,1315000,2482000],[23800000,23900000,0,1299000,2469000],[23900000,24000000,0,1283000,2457000],[24000000,24100000,0,1267000,2445000],[24100000,24200000,0,1251000,2433000],[24200000,24300000,0,1235000,2420000],[24300000,24400000,0,1220000,2408000],[24400000,24500000,0,1204000,2396000],[24500000,24600000,0,1188000,2384000],[24600000,24700000,0,1172000,2372000],[24700000,24800000,0,1156000,2359000],[24800000,24900000,0,1140000,2347000],[24900000,25000000,0,1125000,2335000],[25000000,25100000,0,1109000,2323000],[25100000,25200000,0,1093000,2310000],[25200000,25300000,0,1077000,2298000],[25300000,25400000,0,1061000,2286000],[25400000,25500000,0,1045000,2274000],[25500000,25600000,0,1030000,2262000],[25600000,25700000,0,1014000,2249000],[25700000,25800000,0,998000,2237000],[25800000,25900000,0,982000,2225000],[25900000,26000000,0,966000,2213000],[26000000,26100000,0,950000,2200000],[26100000,26200000,0,935000,2188000],[26200000,26300000,0,919000,2176000],[26300000,26400000,0,903000,2164000],[26400000,26500000,0,887000,2152000],[26500000,26600000,0,871000,2139000],[26600000,26700000,0,855000,2127000],[26700000,26800000,0,840000,2115000],[26800000,26900000,0,824000,2103000],[26900000,27000000,0,808000,2090000],[27000000,27100000,0,792000,2078000],[27100000,27200000,0,776000,2066000],[27200000,27300000,0,760000,2054000],[27300000,27400000,0,745000,2042000],[27400000,27500000,0,729000,2029000],[27500000,27600000,0,713000,2017000],[27600000,27700000,0,697000,2005000],[27700000,27800000,0,681000,1993000],[27800000,27900000,0,665000,1980000],[27900000,28000000,0,650000,1968000],[28000000,28100000,0,634000,1956000],[28100000,28200000,0,618000,1944000],[28200000,28300000,0,602000,1932000],[28300000,28400000,0,586000,1919000],[28400000,28500000,0,570000,1907000],[28500000,28600000,0,555000,1895000],[28600000,28700000,0,539000,1883000],[28700000,28800000,0,523000,1870000],[28800000,28900000,0,507000,1858000],[28900000,29000000,0,491000,1846000],[29000000,29100000,0,475000,1834000],[29100000,29200000,0,460000,1822000],[29200000,29300000,0,444000,1809000],[29300000,29400000,0,428000,1797000],[29400000,29500000,0,412000,1785000],[29500000,29600000,0,396000,1773000],[29600000,29700000,0,380000,1760000],[29700000,29800000,0,365000,1748000],[29800000,29900000,0,349000,1736000],[29900000,30000000,0,333000,1724000],[30000000,30100000,0,317000,1712000],[30100000,30200000,0,301000,1699000],[30200000,30300000,0,285000,1687000],[30300000,30400000,0,270000,1675000],[30400000,30500000,0,254000,1663000],[30500000,30600000,0,238000,1650000],[30600000,30700000,0,222000,1638000],[30700000,30800000,0,206000,1626000],[30800000,30900000,0,190000,1614000],[30900000,31000000,0,175000,1602000],[31000000,31100000,0,159000,1589000],[31100000,31200000,0,143000,1577000],[31200000,31300000,0,127000,1565000],[31300000,31400000,0,111000,1553000],[31400000,31500000,0,95000,1540000],[31500000,31600000,0,80000,1528000],[31600000,31700000,0,64000,1516000],[31700000,31800000,0,48000,1504000],[31800000,31810600,0,32000,1492000],[31810600,31900000,0,30000,1490000],[31900000,31905300,0,16000,1479000],[31905300,32000000,0,0,1479000],[32000000,32100000,0,0,1467000],[32100000,32200000,0,0,1455000],[32200000,32300000,0,0,1443000],[32300000,32400000,0,0,1430000],[32400000,32500000,0,0,1418000],[32500000,32600000,0,0,1406000],[32600000,32700000,0,0,1394000],[32700000,32800000,0,0,1382000],[32800000,32900000,0,0,1369000],[32900000,33000000,0,0,1357000],[33000000,33100000,0,0,1345000],[33100000,33200000,0,0,1333000],[33200000,33300000,0,0,1320000],[33300000,33400000,0,0,1308000],[33400000,33500000,0,0,1296000],[33500000,33600000,0,0,1284000],[33600000,33700000,0,0,1272000],[33700000,33800000,0,0,1259000],[33800000,33900000,0,0,1247000],[33900000,34000000,0,0,1235000],[34000000,34100000,0,0,1223000],[34100000,34200000,0,0,1210000],[34200000,34300000,0,0,1198000],[34300000,34400000,0,0,1186000],[34400000,34500000,0,0,1174000],[34500000,34600000,0,0,1162000],[34600000,34700000,0,0,1149000],[34700000,34800000,0,0,1137000],[34800000,34900000,0,0,1125000],[34900000,35000000,0,0,1113000],[35000000,35100000,0,0,1100000],[35100000,35200000,0,0,1088000],[35200000,35300000,0,0,1076000],[35300000,35400000,0,0,1064000],[35400000,35500000,0,0,1052000],[35500000,35600000,0,0,1039000],[35600000,35700000,0,0,1027000],[35700000,35800000,0,0,1015000],[35800000,35900000,0,0,1003000],[35900000,36000000,0,0,990000],[36000000,36100000,0,0,978000],[36100000,36200000,0,0,966000],[36200000,36300000,0,0,954000],[36300000,36400000,0,0,942000],[36400000,36500000,0,0,929000],[36500000,36600000,0,0,917000],[36600000,36700000,0,0,905000],[36700000,36800000,0,0,893000],[36800000,36900000,0,0,880000],[36900000,37000000,0,0,868000],[37000000,37100000,0,0,856000],[37100000,37200000,0,0,844000],[37200000,37300000,0,0,832000],[37300000,37400000,0,0,819000],[37400000,37500000,0,0,807000],[37500000,37600000,0,0,795000],[37600000,37700000,0,0,783000],[37700000,37800000,0,0,770000],[37800000,37900000,0,0,758000],[37900000,38000000,0,0,746000],[38000000,38100000,0,0,734000],[38100000,38200000,0,0,722000],[38200000,38300000,0,0,709000],[38300000,38400000,0,0,697000],[38400000,38500000,0,0,685000],[38500000,38600000,0,0,673000],[38600000,38700000,0,0,660000],[38700000,38800000,0,0,648000],[38800000,38900000,0,0,636000],[38900000,39000000,0,0,624000],[39000000,39100000,0,0,612000],[39100000,39200000,0,0,599000],[39200000,39300000,0,0,587000],[39300000,39400000,0,0,575000],[39400000,39500000,0,0,563000],[39500000,39600000,0,0,550000],[39600000,39700000,0,0,538000],[39700000,39800000,0,0,526000],[39800000,39900000,0,0,514000],[39900000,40000000,0,0,502000],[40000000,40100000,0,0,489000],[40100000,40200000,0,0,477000],[40200000,40300000,0,0,465000],[40300000,40400000,0,0,453000],[40400000,40500000,0,0,440000],[40500000,40600000,0,0,428000],[40600000,40700000,0,0,416000],[40700000,40800000,0,0,404000],[40800000,40900000,0,0,392000],[40900000,41000000,0,0,379000],[41000000,41100000,0,0,367000],[41100000,41200000,0,0,355000],[41200000,41300000,0,0,343000],[41300000,41400000,0,0,330000],[41400000,41500000,0,0,318000],[41500000,41600000,0,0,306000],[41600000,41700000,0,0,294000],[41700000,41800000,0,0,282000],[41800000,41900000,0,0,269000],[41900000,42000000,0,0,257000],[42000000,42100000,0,0,245000],[42100000,42200000,0,0,233000],[42200000,42300000,0,0,220000],[42300000,42400000,0,0,208000],[42400000,42500000,0,0,196000],[42500000,42600000,0,0,184000],[42600000,42700000,0,0,172000],[42700000,42800000,0,0,159000],[42800000,42900000,0,0,147000],[42900000,43000000,0,0,135000],[43000000,43100000,0,0,123000],[43100000,43200000,0,0,110000],[43200000,43300000,0,0,98000],[43300000,43400000,0,0,86000],[43400000,43500000,0,0,74000],[43500000,43600000,0,0,62000],[43600000,43700000,0,0,49000],[43700000,43754600,0,0,37000],[43754600,43800000,0,0,30000],[43800000,43877300,0,0,25000],[43877300,43900000,0,0,0],[43900000,44000000,0,0,0]];\n  var CTC_ROWS = [[40000,6000000,1000000,0],[6000000,21000000,1000000,1000000],[21000000,21500000,1000000,1000000],[21500000,22000000,995000,1000000],[22000000,22500000,990000,1000000],[22500000,23000000,985000,1000000],[23000000,23500000,980000,1000000],[23500000,24000000,975000,1000000],[24000000,24500000,970000,1000000],[24500000,25000000,965000,1000000],[25000000,25500000,960000,1000000],[25500000,26000000,955000,995000],[26000000,26500000,949000,989000],[26500000,27000000,944000,984000],[27000000,27500000,939000,978000],[27500000,28000000,934000,973000],[28000000,28500000,929000,967000],[28500000,29000000,924000,962000],[29000000,29500000,919000,956000],[29500000,30000000,914000,950000],[30000000,30500000,909000,945000],[30500000,31000000,904000,939000],[31000000,31500000,898000,934000],[31500000,32000000,893000,928000],[32000000,32500000,888000,923000],[32500000,33000000,883000,917000],[33000000,33500000,878000,912000],[33500000,34000000,873000,906000],[34000000,34500000,868000,900000],[34500000,35000000,863000,895000],[35000000,35500000,858000,889000],[35500000,36000000,853000,884000],[36000000,36500000,847000,878000],[36500000,37000000,842000,873000],[37000000,37500000,837000,867000],[37500000,38000000,832000,862000],[38000000,38500000,827000,856000],[38500000,39000000,822000,850000],[39000000,39500000,817000,845000],[39500000,40000000,812000,839000],[40000000,40500000,807000,834000],[40500000,41000000,802000,828000],[41000000,41500000,796000,823000],[41500000,42000000,791000,817000],[42000000,42500000,786000,812000],[42500000,43000000,781000,806000],[43000000,43500000,776000,800000],[43500000,44000000,771000,795000],[44000000,44500000,766000,789000],[44500000,45000000,761000,784000],[45000000,45500000,756000,778000],[45500000,46000000,750000,773000],[46000000,46500000,745000,767000],[46500000,47000000,740000,762000],[47000000,47500000,735000,756000],[47500000,48000000,730000,750000],[48000000,48500000,725000,745000],[48500000,49000000,720000,739000],[49000000,49500000,715000,734000],[49500000,50000000,710000,728000],[50000000,50500000,705000,723000],[50500000,51000000,699000,717000],[51000000,51500000,694000,712000],[51500000,52000000,689000,706000],[52000000,52500000,684000,700000],[52500000,53000000,679000,695000],[53000000,53500000,674000,689000],[53500000,54000000,669000,684000],[54000000,54500000,664000,678000],[54500000,55000000,659000,673000],[55000000,55500000,654000,667000],[55500000,56000000,648000,662000],[56000000,56500000,643000,656000],[56500000,57000000,638000,650000],[57000000,57500000,633000,645000],[57500000,58000000,628000,639000],[58000000,58500000,623000,634000],[58500000,59000000,618000,628000],[59000000,59500000,613000,623000],[59500000,60000000,608000,617000],[60000000,60500000,603000,612000],[60500000,61000000,597000,606000],[61000000,61500000,592000,600000],[61500000,62000000,587000,595000],[62000000,62500000,582000,589000],[62500000,63000000,577000,584000],[63000000,63500000,572000,578000],[63500000,64000000,567000,573000],[64000000,64500000,562000,567000],[64500000,65000000,557000,562000],[65000000,65500000,552000,556000],[65500000,66000000,546000,550000],[66000000,66500000,541000,545000],[66500000,67000000,536000,539000],[67000000,67500000,531000,534000],[67500000,68000000,526000,528000],[68000000,68500000,521000,523000],[68500000,69000000,516000,517000],[69000000,69500000,511000,512000],[69500000,69999990,506000,506000]];\n  var LIM = {\n    single: { incomeLimit: 22000000, incEnd: 4000000, flatEnd: 9000000, max: 1650000, col: 2 },\n    singleEarner: { incomeLimit: 32000000, incEnd: 7000000, flatEnd: 14000000, max: 2850000, col: 3 },\n    dual: { incomeLimit: 44000000, incEnd: 8000000, flatEnd: 17000000, max: 3300000, col: 4 }\n  };\n  var CTC_COL = { singleEarner: 2, dual: 3 };\n  var PROP_LIMIT = 240000000, PROP_REDUCE = 170000000, CTC_INCOME_LIMIT = 70000000;\n  var MIN_NONE = 15000, MIN_INC = 100000, MIN_DEC = 30000, CTC_MIN = 30000;\n\n  function lookupEitc(income, col) {\n    for (var i = 0; i < EITC_ROWS.length; i++) {\n      var r = EITC_ROWS[i];\n      if (r[0] <= income && income < r[1]) return r[col] || 0;\n    }\n    return 0;\n  }\n  function lookupCtc(income, col) {\n    for (var i = 0; i < CTC_ROWS.length; i++) {\n      var r = CTC_ROWS[i];\n      if (r[0] <= income && income < r[1]) return r[col] || 0;\n    }\n    return 0;\n  }\n  function bandOf(h, income) {\n    var l = LIM[h];\n    if (income < l.incEnd) return 'increase';\n    if (income < l.flatEnd) return 'flat';\n    return 'decrease';\n  }\n  function calc(inp) {\n    inp = inp || {};\n    var h = inp.household || 'single';\n    var L = LIM[h];\n    var income = Math.max(0, Math.floor(Number(inp.income) || 0));\n    var otherIncome = Math.max(0, Math.floor(Number(inp.otherIncome) || 0));\n    var propertyValue = Math.max(0, Math.floor(Number(inp.propertyValue) || 0));\n    var children = Math.max(0, Math.floor(Number(inp.children) || 0));\n    var childTaxCredit = Math.max(0, Math.floor(Number(inp.childTaxCredit) || 0));\n    var late = !!inp.late;\n    var totalIncome = income + otherIncome;\n\n    var propertyStatus = 'ok';\n    if (propertyValue >= PROP_LIMIT) propertyStatus = 'ineligible';\n    else if (propertyValue >= PROP_REDUCE) propertyStatus = 'reduced50';\n\n    var band = bandOf(h, income);\n    var incomeOk = totalIncome < L.incomeLimit;\n    var eitcRaw = 0, eitcAfterProperty = 0, eitcAfterLate = 0, eitc = 0;\n    if (propertyStatus !== 'ineligible' && incomeOk) {\n      eitcRaw = lookupEitc(income, L.col);\n      eitcAfterProperty = propertyStatus === 'reduced50' ? Math.floor(eitcRaw / 2) : eitcRaw;\n      eitcAfterLate = late ? Math.floor(eitcAfterProperty * 95 / 100) : eitcAfterProperty;\n      if (eitcAfterLate <= 0 || eitcAfterLate < MIN_NONE) eitc = 0;\n      else if (band === 'increase' && eitcAfterLate < MIN_INC) eitc = MIN_INC;\n      else if (band === 'decrease' && eitcAfterLate < MIN_DEC) eitc = MIN_DEC;\n      else eitc = eitcAfterLate;\n    }\n\n    var ctcPerChild = 0, ctcGross = 0, ctcAfterProperty = 0, ctcAfterLate = 0, ctc = 0;\n    var ctcEligible = (h !== 'single') && children >= 1 && propertyStatus !== 'ineligible' && totalIncome < CTC_INCOME_LIMIT;\n    if (ctcEligible) {\n      var col = h === 'dual' ? CTC_COL.dual : CTC_COL.singleEarner;\n      ctcPerChild = lookupCtc(income, col);\n      ctcGross = ctcPerChild * children;\n      ctcAfterProperty = propertyStatus === 'reduced50' ? Math.floor(ctcGross * 5 / 10) : ctcGross;\n      ctcAfterLate = late ? Math.floor(ctcAfterProperty * 95 / 100) : ctcAfterProperty;\n      var afterCredit = ctcAfterLate - childTaxCredit;\n      if (afterCredit <= 0) ctc = 0;\n      else if (afterCredit < CTC_MIN) ctc = CTC_MIN;\n      else ctc = afterCredit;\n    }\n\n    return {\n      household: h, income: income, otherIncome: otherIncome, totalIncome: totalIncome,\n      incomeLimit: L.incomeLimit, incomeOk: incomeOk, band: band, propertyStatus: propertyStatus,\n      eitcRaw: eitcRaw, eitcAfterProperty: eitcAfterProperty, eitcAfterLate: eitcAfterLate, eitc: eitc,\n      ctcPerChild: ctcPerChild, ctcGross: ctcGross, ctcAfterProperty: ctcAfterProperty,\n      ctcAfterLate: ctcAfterLate, ctc: ctc, total: eitc + ctc, maxEitc: L.max\n    };\n  }\n  return { calc: calc, EITC_ROWS: EITC_ROWS, CTC_ROWS: CTC_ROWS };\n})();\n",
+   "sources": [
+    "EITC-LAW-100-3",
+    "EITC-LAW-100-5",
+    "EITC-LAW-100-7",
+    "EITC-LAW-100-29",
+    "EITC-LAW-100-31",
+    "EITC-DECREE-100-6",
+    "EITC-DECREE-100-29",
+    "EITC-BYL-11",
+    "EITC-BYL-11-2",
+    "EITC-NTS-GUIDE",
+    "EITC-NTS-PR-20260430",
+    "EITC-NTS-LEAFLET-2026",
+    "EITC-NABO-2026-187"
+   ],
+   "i18nKeys": {
+    "namespace": "calc.eitc",
+    "prefix": "calc.eitc",
+    "keyCount": 87,
+    "keyList": [
+     "calc.eitc.title",
+     "calc.eitc.shortTitle",
+     "calc.eitc.seoTitle",
+     "calc.eitc.seoDescription",
+     "calc.eitc.h1",
+     "calc.eitc.oneLiner",
+     "calc.eitc.description",
+     "calc.eitc.input.household.label",
+     "calc.eitc.input.household.help",
+     "calc.eitc.input.household.option.single",
+     "calc.eitc.input.household.option.singleEarner",
+     "calc.eitc.input.household.option.dual",
+     "calc.eitc.input.income.label",
+     "calc.eitc.input.income.help",
+     "calc.eitc.input.otherIncome.label",
+     "calc.eitc.input.otherIncome.help",
+     "calc.eitc.input.propertyValue.label",
+     "calc.eitc.input.propertyValue.help",
+     "calc.eitc.input.children.label",
+     "calc.eitc.input.children.help",
+     "calc.eitc.input.childTaxCredit.label",
+     "calc.eitc.input.childTaxCredit.help",
+     "calc.eitc.input.late.label",
+     "calc.eitc.input.late.help",
+     "calc.eitc.input.late.option.false",
+     "calc.eitc.input.late.option.true",
+     "calc.eitc.output.group.예상 지급액",
+     "calc.eitc.output.total",
+     "calc.eitc.output.eitc",
+     "calc.eitc.output.ctc",
+     "calc.eitc.output.maxEitc",
+     "calc.eitc.output.group.요건 판정",
+     "calc.eitc.output.incomeOk",
+     "calc.eitc.output.incomeLimit",
+     "calc.eitc.output.totalIncome",
+     "calc.eitc.output.propertyStatus",
+     "calc.eitc.output.band",
+     "calc.eitc.output.group.근로장려금 산정 내역",
+     "calc.eitc.output.eitcRaw",
+     "calc.eitc.output.eitcAfterProperty",
+     "calc.eitc.output.eitcAfterLate",
+     "calc.eitc.output.eitc",
+     "calc.eitc.output.group.자녀장려금 산정 내역",
+     "calc.eitc.output.ctcPerChild",
+     "calc.eitc.output.ctcGross",
+     "calc.eitc.output.ctcAfterProperty",
+     "calc.eitc.output.ctcAfterLate",
+     "calc.eitc.output.ctc",
+     "calc.eitc.table.caption",
+     "calc.eitc.table.head.0",
+     "calc.eitc.table.head.1",
+     "calc.eitc.table.head.2",
+     "calc.eitc.table.head.3",
+     "calc.eitc.table.row.0",
+     "calc.eitc.table.row.1",
+     "calc.eitc.table.row.2",
+     "calc.eitc.table.row.3",
+     "calc.eitc.table.row.4",
+     "calc.eitc.checklist.0",
+     "calc.eitc.checklist.1",
+     "calc.eitc.checklist.2",
+     "calc.eitc.faq.0.q",
+     "calc.eitc.faq.0.a",
+     "calc.eitc.faq.1.q",
+     "calc.eitc.faq.1.a",
+     "calc.eitc.faq.2.q",
+     "calc.eitc.faq.2.a",
+     "calc.eitc.faq.3.q",
+     "calc.eitc.faq.3.a",
+     "calc.eitc.faq.4.q",
+     "calc.eitc.faq.4.a",
+     "calc.eitc.intro",
+     "calc.eitc.section.0.heading",
+     "calc.eitc.section.0.body",
+     "calc.eitc.section.1.heading",
+     "calc.eitc.section.1.body",
+     "calc.eitc.section.2.heading",
+     "calc.eitc.section.2.body",
+     "calc.eitc.section.3.heading",
+     "calc.eitc.section.3.body",
+     "calc.eitc.section.4.heading",
+     "calc.eitc.section.4.body",
+     "calc.eitc.caution.0",
+     "calc.eitc.caution.1",
+     "calc.eitc.caution.2",
+     "calc.eitc.caution.3",
+     "calc.eitc.caution.4"
+    ],
+    "structure": {
+     "meta": [
+      "title",
+      "shortTitle",
+      "seoTitle",
+      "seoDescription",
+      "h1",
+      "oneLiner",
+      "description"
+     ],
+     "input": "<prefix>.input.<name>.label|help|option.<value>",
+     "output": "<prefix>.output.<key> + <prefix>.output.group.<groupName>",
+     "content": "<prefix>.intro | .section.<i>.heading | .section.<i>.body | .table.* | .checklist.<i> | .faq.<i>.q|a | .caution.<i>"
+    },
+    "languages": {
+     "ko": "complete (원본)",
+     "en": "meta + inputs + outputs sample (i18nSampleEn) — 본문 번역은 기존 i18n 팩 파이프라인 등록 시",
+     "ja": "planned",
+     "th": "planned",
+     "vi": "planned",
+     "lo": "planned",
+     "zh": "planned",
+     "id": "planned",
+     "es": "planned",
+     "fr": "planned"
+    },
+    "note": "dpick.net 10개 언어 정적 번역 팩(ko·en·ja·th·vi·lo·zh·id·es·fr) 구조와 같은 평면 키. 값은 ko 원문, en 샘플 제공. 번역 JSON은 기존 i18n 파이프라인에서 생성.",
+    "sampleEn": {
+     "title": "Korea EITC & Child Tax Credit Calculator",
+     "h1": "Korea EITC Calculator — 2026 estimate",
+     "oneLiner": "Enter household type, annual gross income, property and children to estimate Korea's Earned Income Tax Credit and Child Tax Credit from the official payment tables.",
+     "inputs": {
+      "household": "Household type",
+      "income": "Annual gross income (couple combined)",
+      "otherIncome": "Interest·dividend·pension·other income",
+      "propertyValue": "Household property (as of June 1)",
+      "children": "Dependent children under 18",
+      "childTaxCredit": "Child tax credit already claimed",
+      "late": "Filed after the deadline (95%)"
+     },
+     "outputs": {
+      "total": "Total estimated payment",
+      "eitc": "Earned Income Tax Credit",
+      "ctc": "Child Tax Credit"
+     }
+    }
+   },
+   "contentMetrics": {
+    "charCountNoSpaces": 1598,
+    "charCountWithSpaces": 2020,
+    "sentenceCount": 0,
+    "paragraphCount": 17,
+    "faqCount": 5,
+    "checklistCount": 3,
+    "tableCount": 1,
+    "maxParagraphSentences": 2,
+    "criteria": "DP-20261231-69: 1,200~1,800자(공백 제외) 이상, 짧은 호흡(1~2줄 문단), 핵심 요약 비교표 1개, 체크리스트 3줄, FAQ 4~5개"
+   }
+  },
+  {
+   "id": "inheritance-tax",
+   "order": 2,
+   "selectionRank": 2,
+   "title": "상속세 계산기 — 배우자·자녀 공제와 세율로 예상 납부세액 계산",
+   "shortTitle": "상속세 계산기",
+   "slug": "/calc/inheritance-tax",
+   "path": "/calc/inheritance-tax",
+   "canonicalUrl": "https://dpick.net/calc/inheritance-tax",
+   "enPath": "/en/calc/inheritance-tax",
+   "enCanonicalUrl": "https://dpick.net/en/calc/inheritance-tax",
+   "appHash": "#calc-inheritance-tax",
+   "legacyHashUrl": "https://dpick.net/#calc-inheritance-tax",
+   "priority": "고의도·고단가 신규 계산기 (2026-12-31) · 라이브 미보유(증여세만 있음) · '상속세 계산기' 검색 수요 뚜렷",
+   "liveTarget": "애드센스 승인 직후",
+   "season": "연중(상속은 계절 없음). 연말·연초 재산 정리·상속계획 상담 시즌과 겹침",
+   "oneLiner": "상속재산 시가·채무·배우자와 자녀 구성을 넣으면 기초·인적·일괄·배우자·금융재산 공제를 차례로 적용해 과세표준과 10~50% 누진세율의 상속세, 신고세액공제 3%까지 계산합니다.",
+   "description": "상속세는 상속재산에서 채무를 빼고 인적공제·배우자 공제를 뺀 과세표준에 10%에서 50%까지의 누진세율을 적용합니다. 이 계산기는 기초공제 2억 원과 일괄공제 5억 원 중 큰 금액을 고르는 단계부터, 자녀 1명당 5,000만 원·미성년자 연수×1,000만 원·65세 이상 5,000만 원, 배우자 공제(법정상속분×과세가액, 최소 5억~최대 30억), 금융재산 공제(20%, 최대 2억), 신고세액공제 3%까지 국세청 계산 흐름대로 계산합니다.",
+   "h1": "상속세 계산기 — 공제와 세율로 예상 납부세액 계산 (2026)",
+   "seoTitle": "상속세 계산기 2026 — 배우자 공제 5~30억·일괄공제 5억·세율 10~50% | 디픽넷",
+   "seoDescription": "상속재산·채무·배우자·자녀 수로 상속세를 계산합니다. 기초공제 2억·일괄공제 5억·배우자 공제 5~30억·금융재산 공제·세율 10~50%·신고세액공제 3%까지 상증세법 그대로.",
+   "targetKeywords": [
+    {
+     "keyword": "상속세 계산기",
+     "intent": "예상 상속세 계산",
+     "evidence": "Google Suggest '상속세 계산기', '상속세 계산기 엑셀', '상속세 계산기 국세청', '상속세 계산기 2025', '부동산 상속세 계산기'"
+    },
+    {
+     "keyword": "상속세 공제",
+     "intent": "배우자·자녀·일괄공제 확인",
+     "evidence": "국세청 상속·증여 세금상식: 배우자+자녀 최소 10억 원 공제"
+    },
+    {
+     "keyword": "배우자 상속공제",
+     "intent": "5억~30억 한도 계산",
+     "evidence": "국세청 상담 Q&A '배우자 상속공제'"
+    },
+    {
+     "keyword": "일괄공제 5억",
+     "intent": "기초공제 2억과 비교",
+     "evidence": "상증세법 §21"
+    },
+    {
+     "keyword": "상속세 세율",
+     "intent": "과세표준별 세율·누진공제",
+     "evidence": "국세청 세율표 10~50%"
+    },
+    {
+     "keyword": "금융재산 상속공제",
+     "intent": "금융재산 20%·2억 한도",
+     "evidence": "상증세법 §22"
+    },
+    {
+     "keyword": "상속세 신고세액공제",
+     "intent": "3% 공제 확인",
+     "evidence": "상증세법 §69"
+    },
+    {
+     "keyword": "상속세 면제 한도",
+     "intent": "세금 안 나오는 재산 규모",
+     "evidence": "국세청 세금상식 Q3"
+    },
+    {
+     "keyword": "korea inheritance tax calculator",
+     "intent": "영문권 독자",
+     "evidence": "영문 확장 키워드"
+    }
+   ],
+   "tags": [
+    "상속세",
+    "배우자공제",
+    "일괄공제",
+    "금융재산공제",
+    "국세청"
+   ],
+   "icon": "i-coins",
+   "legalBasis": [
+    {
+     "key": "상속세 및 증여세법 §18 (기초공제 2억)",
+     "use": "기본공제 상수"
+    },
+    {
+     "key": "상증세법 §19 (배우자 상속공제)",
+     "use": "한도 계산식 (A−B+C)×D−E, 30억 한도, 5억 최소 공제"
+    },
+    {
+     "key": "상증세법 §20 (그 밖의 인적공제)",
+     "use": "자녀 5,000만 원, 미성년 1,000만 원×19세까지 연수, 65세 이상 5,000만 원"
+    },
+    {
+     "key": "상증세법 §21 (일괄공제 5억)",
+     "use": "기초+인적 합계와 5억 원 중 큰 금액, 배우자 단독 상속 시 배제"
+    },
+    {
+     "key": "상증세법 §22 (금융재산 상속공제)",
+     "use": "순금융재산 2천만 원 초과 시 20%(최소 2천만)·2억 한도"
+    },
+    {
+     "key": "상증세법 §24·§25 (공제 한도·과세표준·과세최저한)",
+     "use": "공제 합계는 과세가액 한도, 과세표준 50만 원 미만 비과세"
+    },
+    {
+     "key": "상증세법 §26 (세율) / 국세청 세율표",
+     "use": "10/20/30/40/50%와 누진공제"
+    },
+    {
+     "key": "상증세법 §69 (신고세액공제 3%)",
+     "use": "기한 내 신고 시 산출세액의 3% 공제"
+    },
+    {
+     "key": "국세청 상속세 계산 흐름·상속·증여 세금상식·상담 Q&A",
+     "use": "계산 순서와 배우자 공제 사례(15억 원 주택, 배우자 상속 시 14억 원 공제) 대조"
+    }
+   ],
+   "inputs": [
+    {
+     "name": "estate",
+     "label": "총 상속재산가액 (시가)",
+     "type": "text",
+     "inputmode": "numeric",
+     "unit": "원",
+     "defaultValue": 1000000000,
+     "min": 0,
+     "max": 10000000000,
+     "step": 10000000,
+     "help": "부동산·예금·주식 등 상속재산을 상속개시일 시가로 합친 금액."
+    },
+    {
+     "name": "debt",
+     "label": "채무·공과금·장례비용 합계",
+     "type": "text",
+     "inputmode": "numeric",
+     "unit": "원",
+     "defaultValue": 0,
+     "min": 0,
+     "max": 10000000000,
+     "step": 1000000,
+     "help": "상속재산에서 차감합니다(과세가액 = 재산 − 채무 등, 음수는 0)."
+    },
+    {
+     "name": "spouse",
+     "label": "배우자 생존",
+     "type": "toggle",
+     "inputmode": null,
+     "unit": null,
+     "defaultValue": true,
+     "min": null,
+     "max": null,
+     "step": null,
+     "options": [
+      {
+       "value": true,
+       "label": "있음"
+      },
+      {
+       "value": false,
+       "label": "없음"
+      }
+     ],
+     "help": "배우자가 있으면 최소 5억 원, 최대 30억 원의 배우자 상속공제가 적용됩니다."
+    },
+    {
+     "name": "spouseReceived",
+     "label": "배우자가 실제 상속받은 재산가액",
+     "type": "text",
+     "inputmode": "numeric",
+     "unit": "원",
+     "defaultValue": 0,
+     "min": 0,
+     "max": 10000000000,
+     "step": 10000000,
+     "help": "상속재산 분할 결과 배우자 몫. 0이거나 5억 원 미만이어도 5억 원은 공제됩니다."
+    },
+    {
+     "name": "children",
+     "label": "자녀 수 (직계비속)",
+     "type": "text",
+     "inputmode": "numeric",
+     "unit": "명",
+     "defaultValue": 1,
+     "min": 0,
+     "max": 10,
+     "step": 1,
+     "help": "자녀 1명당 5,000만 원 공제 + 배우자 법정상속분 계산에 쓰입니다."
+    },
+    {
+     "name": "minorYearsSum",
+     "label": "미성년 자녀 19세까지 남은 연수 합계",
+     "type": "text",
+     "inputmode": "numeric",
+     "unit": "년",
+     "defaultValue": 0,
+     "min": 0,
+     "max": 50,
+     "step": 1,
+     "help": "미성년 자녀마다 19세까지 남은 연수(1년 미만은 1년)를 더한 값. 1년마다 1,000만 원 공제."
+    },
+    {
+     "name": "elderly",
+     "label": "65세 이상 상속인·동거가족 수",
+     "type": "text",
+     "inputmode": "numeric",
+     "unit": "명",
+     "defaultValue": 0,
+     "min": 0,
+     "max": 6,
+     "step": 1,
+     "help": "1명당 5,000만 원 공제(배우자 제외)."
+    },
+    {
+     "name": "financialAssets",
+     "label": "금융재산 가액",
+     "type": "text",
+     "inputmode": "numeric",
+     "unit": "원",
+     "defaultValue": 0,
+     "min": 0,
+     "max": 10000000000,
+     "step": 1000000,
+     "help": "예금·주식·보험금 등. 순금융재산 기준으로 20%(최대 2억 원) 공제."
+    },
+    {
+     "name": "financialDebt",
+     "label": "금융채무",
+     "type": "text",
+     "inputmode": "numeric",
+     "unit": "원",
+     "defaultValue": 0,
+     "min": 0,
+     "max": 10000000000,
+     "step": 1000000,
+     "help": "금융재산에서 차감해 순금융재산을 구합니다."
+    },
+    {
+     "name": "appraisalFee",
+     "label": "감정평가수수료",
+     "type": "text",
+     "inputmode": "numeric",
+     "unit": "원",
+     "defaultValue": 0,
+     "min": 0,
+     "max": 1000000000,
+     "step": 100000,
+     "help": "상속재산 평가에 실제로 든 감정평가수수료(과세표준에서 별도 차감)."
+    },
+    {
+     "name": "filed",
+     "label": "기한 내 신고",
+     "type": "toggle",
+     "inputmode": null,
+     "unit": null,
+     "defaultValue": true,
+     "min": null,
+     "max": null,
+     "step": null,
+     "options": [
+      {
+       "value": true,
+       "label": "신고함 (3% 공제)"
+      },
+      {
+       "value": false,
+       "label": "신고 안 함"
+      }
+     ],
+     "help": "상속개시일이 속한 달의 말일부터 6개월 안에 신고하면 산출세액의 3%를 공제합니다."
+    }
+   ],
+   "validationRules": [
+    {
+     "field": "estate",
+     "rule": "0 ≤ 정수 ≤ 10,000,000,000. NaN→0, 음수→0",
+     "message": "상속재산가액을 숫자로 입력하세요."
+    },
+    {
+     "field": "debt",
+     "rule": "0 ≤ 정수 ≤ estate (초과 시 과세가액 0으로 처리)",
+     "message": "채무가 재산보다 크면 과세가액은 0입니다."
+    },
+    {
+     "field": "spouseReceived",
+     "rule": "0 ≤ 정수 ≤ estate, spouse=false이면 강제 0",
+     "message": "배우자가 없으면 실제 상속액은 0으로 처리합니다."
+    },
+    {
+     "field": "children",
+     "rule": "0 ≤ 정수 ≤ 10",
+     "message": "자녀 수는 0~10 사이로 입력하세요."
+    },
+    {
+     "field": "minorYearsSum",
+     "rule": "0 ≤ 정수 ≤ 50, children=0이면 경고 후 그대로 계산",
+     "message": "미성년 자녀가 없으면 0으로 두세요."
+    },
+    {
+     "field": "elderly",
+     "rule": "0 ≤ 정수 ≤ 6",
+     "message": "65세 이상 인원은 0~6 사이로 입력하세요."
+    },
+    {
+     "field": "financialAssets·financialDebt",
+     "rule": "0 ≤ 정수, 순금융재산 = max(0, 금융재산−금융채무)",
+     "message": "금융재산과 금융채무를 숫자로 입력하세요."
+    },
+    {
+     "field": "appraisalFee",
+     "rule": "0 ≤ 정수",
+     "message": "감정평가수수료를 숫자로 입력하세요."
+    },
+    {
+     "field": "spouse×children×elderly",
+     "rule": "(자동 판정) 배우자 있고 자녀=0·65세 이상=0이면 '배우자 단독 상속'으로 보고 일괄공제 5억 배제",
+     "message": "배우자 단독 상속은 일괄공제를 고를 수 없습니다."
+    },
+    {
+     "field": "spouseReceived > estate",
+     "rule": "(경고) 실제 상속액이 재산을 넘으면 한도 계산만 수행",
+     "message": "배우자 상속액이 상속재산가액보다 큽니다."
+    }
+   ],
+   "constants": {
+    "asOf": "상속세 및 증여세법 시행 2026. 1. 2. [법률 제21065호] 기준",
+    "baseDeduction": 200000000,
+    "lumpSumDeduction": 500000000,
+    "childDeduction": 50000000,
+    "minorPerYear": 10000000,
+    "elderlyDeduction": 50000000,
+    "spouseMin": 500000000,
+    "spouseMax": 3000000000,
+    "financialDeduction": {
+     "threshold": 20000000,
+     "rate": 0.2,
+     "cap": 200000000
+    },
+    "assessmentMinimum": 500000,
+    "rateTable": [
+     {
+      "upper": 100000000,
+      "rate": 0.1,
+      "progressive": 0
+     },
+     {
+      "upper": 500000000,
+      "rate": 0.2,
+      "progressive": 10000000
+     },
+     {
+      "upper": 1000000000,
+      "rate": 0.3,
+      "progressive": 60000000
+     },
+     {
+      "upper": 3000000000,
+      "rate": 0.4,
+      "progressive": 160000000
+     },
+     {
+      "upper": null,
+      "rate": 0.5,
+      "progressive": 460000000
+     }
+    ],
+    "filingCreditRate": 0.03,
+    "statutoryShareNote": "민법 §1009: 배우자 1.5 : 자녀 1명당 1 → 법정상속분 = 3/(3+2n). 자녀 0명이면 배우자 100%로 단순화.",
+    "notModeled": [
+     "사전증여 합산(§13)과 증여세액공제(§28)",
+     "가업상속공제(§18의2)·영농상속공제(§18의3)",
+     "동거주택 상속공제(§23의2)",
+     "재해손실공제(§23)",
+     "장애인 공제(§20①4)",
+     "세대생략 할증(§27)",
+     "연부연납·물납·납부유예"
+    ]
+   },
+   "formulas": [
+    {
+     "id": "F1_taxable_estate",
+     "expr": "taxableEstate = max(0, estate − debt)",
+     "note": "상속세 과세가액(§13·§14) 단순 모델. 사전증여 합산은 제외."
+    },
+    {
+     "id": "F2_personal",
+     "expr": "personal = children×50,000,000 + minorYearsSum×10,000,000 + elderly×50,000,000; basePlusPersonal = 200,000,000 + personal",
+     "note": "§20①: 자녀 5,000만 원, 미성년 1,000만 원×19세까지 연수, 65세 이상 5,000만 원."
+    },
+    {
+     "id": "F3_basic",
+     "expr": "spouseSole = spouse and children=0 and elderly=0; basic = basePlusPersonal if spouseSole else max(basePlusPersonal, 500,000,000)",
+     "note": "§21①: 기초+인적 합계와 5억 원 중 큰 금액. §21②: 배우자 단독 상속은 합계만."
+    },
+    {
+     "id": "F4_legal_share",
+     "expr": "legalShare = 3 / (3 + 2×children) if children>0 else 1",
+     "note": "민법 §1009 (배우자 1.5 : 자녀 1) → 자녀 1명 0.6, 2명 3/7, 3명 1/3."
+    },
+    {
+     "id": "F5_spouse_cap",
+     "expr": "cap = clamp(floor(legalShare × taxableEstate), 500,000,000, 3,000,000,000)",
+     "note": "§19①1호 한도금액 (A−B+C)×D−E 에서 사전증여 항목 E=0, B=0 단순화."
+    },
+    {
+     "id": "F6_spouse_ded",
+     "expr": "spouseDed = 500,000,000 if spouseReceived < 500,000,000 else min(spouseReceived, cap)",
+     "note": "§19①·§19④: 실제 상속액 5억 미만·0이면 5억 원."
+    },
+    {
+     "id": "F7_financial",
+     "expr": "netFin = max(0, financialAssets − financialDebt); finDed = 0 if netFin=0; = netFin if netFin ≤ 20,000,000; else min(200,000,000, max(20,000,000, floor(netFin×0.2)))",
+     "note": "§22: 2천만 원 초과 시 20%(최소 2천만)·2억 원 한도."
+    },
+    {
+     "id": "F8_deductions",
+     "expr": "deductionsTotal = min(basic + spouseDed + finDed + appraisalFee, taxableEstate)",
+     "note": "§24 공제 한도(과세가액) + §25①2호 감정평가수수료."
+    },
+    {
+     "id": "F9_tax_base",
+     "expr": "taxBase = max(0, taxableEstate − deductionsTotal); if taxBase < 500,000 → 세액 0",
+     "note": "§25①·§25② 과세최저한 50만 원."
+    },
+    {
+     "id": "F10_tax",
+     "expr": "tax = floor(taxBase × rate) − progressive, 구간: ≤1억 10%/0 · ≤5억 20%/1,000만 · ≤10억 30%/6,000만 · ≤30억 40%/1억6,000만 · >30억 50%/4억6,000만",
+     "note": "§26·국세청 세율표."
+    },
+    {
+     "id": "F11_filing_credit",
+     "expr": "filingCredit = floor(tax × 3 / 100) if filed else 0",
+     "note": "§69① 신고세액공제 3%."
+    },
+    {
+     "id": "F12_payable",
+     "expr": "payable = max(0, tax − filingCredit); effectiveRatePct = round(payable / estate × 100, 3)",
+     "note": "납부할 세액(자진납부 전 참고값)."
+    }
+   ],
+   "roundingRules": [
+    "모든 금액은 원 단위 정수이고, 곱셈 결과의 소수점은 버림(floor)한다: 법정상속분×과세가액, 세율 적용, 금융재산 20%, 신고세액공제 3%.",
+    "세율 구간은 '이하' 기준(과세표준 1억 원은 10% 구간, 1억 원 초과 5억 원 이하 20% 구간).",
+    "실효세율만 소수 셋째 자리에서 반올림해 표시한다."
+   ],
+   "exceptions": [
+    {
+     "case": "debt > estate",
+     "handling": "과세가액 0 → 세액 0."
+    },
+    {
+     "case": "공제 합계 > 과세가액",
+     "handling": "공제 합계를 과세가액으로 제한(§24) → 과세표준 0."
+    },
+    {
+     "case": "과세표준 50만 원 미만",
+     "handling": "§25② 과세최저한 — 상속세 0."
+    },
+    {
+     "case": "배우자 단독 상속 (자녀 0·65세 이상 0)",
+     "handling": "§21② — 일괄공제 5억 원 배제, 기초공제 2억 원만; 배우자 공제 법정상속분 100%."
+    },
+    {
+     "case": "spouse=false",
+     "handling": "배우자 공제 0, spouseReceived 무시."
+    },
+    {
+     "case": "spouseReceived < 5억 (0 포함)",
+     "handling": "§19④ — 5억 원 공제."
+    },
+    {
+     "case": "자녀 0명인데 65세 이상 직계존속이 있는 경우",
+     "handling": "계산 엔진은 배우자 법정상속분을 100%로 단순화 — 실제로는 직계존속과 공동상속(배우자 60%)이므로 안내 문구 표시."
+    },
+    {
+     "case": "미성년 자녀 연수 합계(1년 미만은 1년)",
+     "handling": "입력값을 그대로 사용 — 1년 미만 반올림은 입력 도우미 안내."
+    }
+   ],
+   "assumptions": [
+    "상증세법 시행 2026. 1. 2. 현행 조문(법률 제21065호)을 적용한다. 2027. 7. 1. 시행 가업상속공제 개편은 이 계산기 범위 밖이다.",
+    "사전증여 합산, 증여세액공제, 가업·영농·동거주택·재해손실 공제, 장애인 공제, 세대생략 할증은 반영하지 않는다.",
+    "자녀 0명이면 배우자가 100% 상속받는다고 본다(직계존속 공동상속은 단순화).",
+    "배우자 법정상속분은 상속포기자가 없는 상태의 민법 §1009 지분으로 계산한다.",
+    "감정평가수수료는 입력값을 그대로 과세표준에서 차감한다.",
+    "신고세액공제 3%는 기한 내 신고한 경우에만 적용한다(징수유예·감면액 차감 전 산출세액 기준 단순화).",
+    "세액은 자진납부할 세액(연부연납·물납·납부유예 전) 기준이다."
+   ],
+   "outputs": [
+    {
+     "group": "과세가액·공제",
+     "items": [
+      {
+       "key": "taxableEstate",
+       "label": "상속세 과세가액",
+       "unit": "원",
+       "format": "won"
+      },
+      {
+       "key": "basicDeduction",
+       "label": "기본공제 (기초+인적 또는 일괄 5억)",
+       "unit": "원",
+       "format": "won"
+      },
+      {
+       "key": "basicChoice",
+       "label": "기본공제 선택",
+       "format": "text"
+      },
+      {
+       "key": "personalDeduction",
+       "label": "인적공제 합계 (자녀·미성년·65세 이상)",
+       "unit": "원",
+       "format": "won"
+      },
+      {
+       "key": "spouseDeduction",
+       "label": "배우자 상속공제",
+       "unit": "원",
+       "format": "won"
+      },
+      {
+       "key": "spouseCap",
+       "label": "배우자 공제 한도",
+       "unit": "원",
+       "format": "won"
+      },
+      {
+       "key": "legalShare",
+       "label": "배우자 법정상속분",
+       "format": "ratio"
+      },
+      {
+       "key": "financialDeduction",
+       "label": "금융재산 상속공제",
+       "unit": "원",
+       "format": "won"
+      },
+      {
+       "key": "deductionsTotal",
+       "label": "공제 합계 (감정평가수수료 포함)",
+       "unit": "원",
+       "format": "won"
+      }
+     ]
+    },
+    {
+     "group": "세액",
+     "items": [
+      {
+       "key": "taxBase",
+       "label": "과세표준",
+       "unit": "원",
+       "format": "won"
+      },
+      {
+       "key": "computedTax",
+       "label": "산출세액",
+       "unit": "원",
+       "format": "won"
+      },
+      {
+       "key": "filingCredit",
+       "label": "신고세액공제 (3%)",
+       "unit": "원",
+       "format": "won"
+      },
+      {
+       "key": "payable",
+       "label": "납부할 세액",
+       "unit": "원",
+       "format": "won"
+      },
+      {
+       "key": "effectiveRatePct",
+       "label": "실효세율 (재산 대비)",
+       "unit": "%",
+       "format": "pct"
+      }
+     ]
+    }
+   ],
+   "content": {
+    "intro": [
+     "상속세는 상속재산에서 채무를 빼고, 인적공제와 배우자 공제를 뺀 과세표준에 10%에서 50%까지의 누진세율을 적용해 계산합니다.",
+     "이 계산기는 기초공제 2억 원과 일괄공제 5억 원 중 큰 금액을 고르는 단계부터 배우자 공제 한도, 금융재산 공제, 신고세액공제 3%까지 국세청 계산 흐름대로 계산합니다.",
+     "배우자와 자녀 구성, 미성년 자녀 수, 금융재산을 넣으면 어떤 공제가 세액을 얼마나 줄이는지 바로 비교할 수 있습니다."
+    ],
+    "sections": [
+     {
+      "heading": "공제는 세 덩어리로 봅니다",
+      "paragraphs": [
+       "기초공제 2억 원에 자녀 1명당 5,000만 원, 미성년자는 19세까지 남은 연수 1년마다 1,000만 원, 65세 이상은 1명당 5,000만 원을 더합니다.",
+       "이 합계와 일괄공제 5억 원 가운데 큰 금액을 고르는데, 배우자가 단독으로 상속받으면 일괄공제를 고를 수 없습니다.",
+       "배우자 공제는 최소 5억 원에서 최대 30억 원으로, 법정상속분과 실제 상속받은 재산 중 작은 금액이 한도입니다."
+      ]
+     },
+     {
+      "heading": "배우자 공제 한도는 이렇게 구합니다",
+      "paragraphs": [
+       "배우자 법정상속분은 자녀가 1명이면 60%, 2명이면 3/7, 3명이면 1/3입니다.",
+       "한도는 법정상속분에 상속세 과세가액을 곱한 금액에서 계산하되 최소 5억 원, 최대 30억 원입니다.",
+       "배우자가 실제로 받은 돈이 5억 원보다 적거나 없어도 5억 원은 공제됩니다."
+      ]
+     },
+     {
+      "heading": "금융재산 공제와 과세표준",
+      "paragraphs": [
+       "순금융재산이 2,000만 원을 넘으면 20%를 공제하고, 2억 원을 한도로 합니다.",
+       "모든 공제를 더한 금액은 상속세 과세가액을 넘을 수 없고, 남는 과세표준이 50만 원 미만이면 세금을 매기지 않습니다.",
+       "어떤 공제를 고르느냐에 따라 과세표준이 달라지므로, 일괄공제와 기초·인적공제를 나란히 계산해 큰 쪽을 택하는 것이 먼저입니다."
+      ]
+     },
+     {
+      "heading": "세율과 신고세액공제",
+      "paragraphs": [
+       "과세표준 1억 원 이하 10%를 시작으로 5억, 10억, 30억 원 구간마다 세율이 오르고 30억 원을 넘으면 50%입니다.",
+       "기한 안에 신고하면 산출세액의 3%를 신고세액공제로 뺍니다.",
+       "상속세는 상속개시일이 속한 달의 말일부터 6개월 안에 신고해야 합니다.",
+       "납부할 세액이 1천만 원을 넘으면 납부기한이 지난 뒤 2개월 안에 일부를 나눠 낼 수 있습니다."
+      ]
+     }
+    ],
+    "comparisonTable": {
+     "caption": "상속세 과세표준 구간별 세율과 누진공제",
+     "columns": [
+      "과세표준",
+      "세율",
+      "누진공제"
+     ],
+     "rows": [
+      [
+       "1억 원 이하",
+       "10%",
+       "없음"
+      ],
+      [
+       "1억 초과 5억 원 이하",
+       "20%",
+       "1,000만 원"
+      ],
+      [
+       "5억 초과 10억 원 이하",
+       "30%",
+       "6,000만 원"
+      ],
+      [
+       "10억 초과 30억 원 이하",
+       "40%",
+       "1억 6,000만 원"
+      ],
+      [
+       "30억 원 초과",
+       "50%",
+       "4억 6,000만 원"
+      ]
+     ]
+    },
+    "checklist": [
+     "상속재산 시가에서 채무·공과금·장례비를 뺀 과세가액을 먼저 적었습니다.",
+     "배우자와 자녀 수, 미성년 자녀의 남은 연수를 넣어 일괄공제 5억 원과 배우자 공제 한도를 확인했습니다.",
+     "기한 내 신고 여부에 따라 신고세액공제 3%가 붙는지 구분했습니다."
+    ],
+    "faq": [
+     {
+      "q": "상속세가 나오지 않는 재산은 얼마인가요?",
+      "a": "배우자와 자녀가 있으면 최소 10억 원(일괄공제 5억 원+배우자 공제 5억 원), 배우자만 있으면 7억 원, 자녀만 있으면 5억 원까지는 세금이 나오지 않습니다. 다만 배우자 단독 상속은 일괄공제를 고를 수 없습니다."
+     },
+     {
+      "q": "배우자에게 재산을 많이 주면 세금이 줄어드나요?",
+      "a": "배우자 공제는 법정상속분을 한도로 최대 30억 원까지 늘어납니다. 다만 배우자 단독 상속이면 일괄공제 5억 원을 고를 수 없어 기본공제가 2억 원으로 줄어듭니다."
+     },
+     {
+      "q": "금융재산 공제는 얼마인가요?",
+      "a": "순금융재산이 2,000만 원 이하이면 전액, 2,000만 원을 넘으면 20%를 공제하고 최대 2억 원입니다."
+     },
+     {
+      "q": "기한 내에 신고하면 세액이 얼마나 줄어드나요?",
+      "a": "산출세액의 3%를 신고세액공제로 뺍니다. 상속세는 상속개시일이 속한 달의 말일부터 6개월 안에 신고해야 합니다."
+     },
+     {
+      "q": "사전 증여나 가업상속 공제도 계산되나요?",
+      "a": "이 계산기는 사전증여 합산, 증여세액공제, 가업·영농·동거주택 상속공제, 세대생략 할증은 다루지 않습니다. 해당되면 세무 전문가나 국세청 상담이 필요합니다."
+     }
+    ],
+    "cautions": [
+     "이 결과는 2026년 기준 상속세 및 증여세법(시행 2026. 1. 2.)으로 계산한 참고용 추정치입니다. 실제 세액은 세무서 결정·재산 평가 결과에 따라 달라집니다.",
+     "사전증여 합산과 증여세액공제, 가업·영농·동거주택·재해손실 공제, 장애인 공제, 세대생략 할증, 연부연납·물납은 반영하지 않습니다.",
+     "자녀가 없고 65세 이상 직계존속이 있는 경우 배우자 법정상속분은 실제로 60%가 되므로 결과가 달라질 수 있습니다.",
+     "2027년 7월 1일 이후 상속개시분부터 가업상속공제 제도가 개편(경영기간 20년·공제한도 경영연수×20억 원)됩니다. 이 계산기는 가업상속공제를 다루지 않습니다.",
+     "과세표준 50만 원 미만이면 세금을 매기지 않습니다(과세최저한)."
+    ]
+   },
+   "examples": [
+    {
+     "id": "EX1",
+     "title": "배우자+자녀 1명, 상속재산 15억 원(배우자 실제 상속 9억 원)",
+     "inputs": {
+      "estate": 1500000000,
+      "debt": 0,
+      "spouse": true,
+      "spouseReceived": 900000000,
+      "children": 1,
+      "minorYearsSum": 0,
+      "elderly": 0,
+      "financialAssets": 0,
+      "financialDebt": 0,
+      "appraisalFee": 0,
+      "filed": true
+     },
+     "steps": [
+      "기초 2억+자녀 5,000만 원=2.5억 < 일괄 5억 → 5억 원",
+      "배우자 한도 = 15억×60% = 9억 원 → 9억 원 공제",
+      "공제 14억 원 → 과세표준 1억 원 → 산출 1,000만 원 → 신고세액공제 30만 원 → 납부 970만 원"
+     ],
+     "result": {
+      "deductionsTotal": 1400000000,
+      "taxBase": 100000000,
+      "computedTax": 10000000,
+      "filingCredit": 300000,
+      "payable": 9700000
+     }
+    },
+    {
+     "id": "EX2",
+     "title": "자녀 3명(미성년 연수 합 17년), 상속재산 12억 원",
+     "inputs": {
+      "estate": 1200000000,
+      "debt": 0,
+      "spouse": false,
+      "spouseReceived": 0,
+      "children": 3,
+      "minorYearsSum": 17,
+      "elderly": 0,
+      "financialAssets": 0,
+      "financialDebt": 0,
+      "appraisalFee": 0,
+      "filed": true
+     },
+     "steps": [
+      "기초 2억+자녀 1.5억+미성년 1.7억 = 5.2억 원 > 일괄 5억 → 5.2억 원",
+      "과세표준 6.8억 원 → 6.8억×30%−6,000만 = 1.44억 원",
+      "신고세액공제 432만 원 → 납부 1억 3,968만 원"
+     ],
+     "result": {
+      "deductionsTotal": 520000000,
+      "taxBase": 680000000,
+      "computedTax": 144000000,
+      "filingCredit": 4320000,
+      "payable": 139680000
+     }
+    }
+   ],
+   "pendingOfficialConfirmations": [
+    {
+     "topic": "2027.7.1. 시행 가업상속공제 개편(법률 제22150호)",
+     "status": "공포 완료 — 이 계산기 범위 밖",
+     "affects": "없음(가업상속 미모델)",
+     "action": "가업상속공제 별도 계산기 제작 시 반영"
+    }
+   ],
+   "relatedCalculators": [
+    {
+     "slug": "gift-tax",
+     "path": "/calc/gift-tax",
+     "title": "증여세 계산기",
+     "reason": "사전증여 단계의 세금 — 같은 상증세법 세율표"
+    },
+    {
+     "slug": "acqtax",
+     "path": "/calc/acqtax",
+     "title": "주택 취득세 계산기",
+     "reason": "상속주택 취득 단계 세금"
+    },
+    {
+     "slug": "cartax",
+     "path": "/calc/cartax",
+     "title": "자동차세 계산기",
+     "reason": "상속 자동차의 세금"
+    },
+    {
+     "slug": "housing-score",
+     "path": "/calc/housing-score",
+     "title": "주택청약 가점 계산기",
+     "reason": "무주택·세대 요건과 연계"
+    },
+    {
+     "slug": "loan",
+     "path": "/calc/loan",
+     "title": "대출 월 상환액 계산기",
+     "reason": "상속세 납부자금 대출 검토"
+    },
+    {
+     "slug": "deposit",
+     "path": "/calc/deposit",
+     "title": "예·적금 이자 계산기",
+     "reason": "상속재산 중 금융재산 이자 정리"
+    }
+   ],
+   "relatedContent": {
+    "hub": "/calc",
+    "note": "편집팀이 articles.json 태그('상속세','증여세','가업상속')를 대조해 관련 글 연결"
+   },
+   "monetization": {
+    "ads": "본문 결과 아래 1개, FAQ 뒤 1개(기존 계산기와 동일 배치).",
+    "affiliate": "없음 — 세무 계산기에 제휴 배너 비노출(오해 방지).",
+    "cta": "결과 하단에 '국세청 홈택스 상속세 신고 안내' 텍스트 안내."
+   },
+   "seo": {
+    "ko": {
+     "title": "상속세 계산기 2026 — 배우자 공제 5~30억·일괄공제 5억·세율 10~50% | 디픽넷",
+     "description": "상속재산·채무·배우자·자녀 수로 상속세를 계산합니다. 기초공제 2억·일괄공제 5억·배우자 공제 5~30억·금융재산 공제·세율 10~50%·신고세액공제 3%까지 상증세법 그대로.",
+     "keywords": [
+      "상속세 계산기",
+      "상속세 공제",
+      "배우자 상속공제",
+      "일괄공제 5억",
+      "상속세 세율",
+      "금융재산 상속공제"
+     ]
+    },
+    "en": {
+     "title": "Korea Inheritance Tax Calculator 2026 — spouse deduction 0.5–3B KRW, 10–50% rates | DPick",
+     "description": "Estimate Korea's inheritance tax with the statutory deductions: basic 200M KRW, lump-sum 500M, spouse 500M–3B, financial assets 20% (max 200M), 10–50% progressive rates and 3% filing credit.",
+     "keywords": [
+      "korea inheritance tax calculator",
+      "korea inheritance tax spouse deduction",
+      "korea estate tax"
+     ]
+    }
+   },
+   "jsonLd": {
+    "ko": {
+     "@context": "https://schema.org",
+     "@type": [
+      "WebApplication",
+      "FAQPage"
+     ],
+     "name": "상속세 계산기",
+     "url": "https://dpick.net/calc/inheritance-tax",
+     "applicationCategory": "FinanceApplication",
+     "operatingSystem": "Web",
+     "inLanguage": "ko-KR",
+     "isAccessibleForFree": true,
+     "publisher": {
+      "@type": "Organization",
+      "name": "디픽넷 (DPick)",
+      "url": "https://dpick.net/"
+     },
+     "dateModified": "2026-12-31"
+    },
+    "en": {
+     "@context": "https://schema.org",
+     "@type": [
+      "WebApplication",
+      "FAQPage"
+     ],
+     "name": "Korea Inheritance Tax Calculator",
+     "url": "https://dpick.net/en/calc/inheritance-tax",
+     "inLanguage": "en"
+    }
+   },
+   "i18nSampleEn": {
+    "title": "Korea Inheritance Tax Calculator",
+    "h1": "Korea Inheritance Tax Calculator — 2026",
+    "oneLiner": "Enter estate value, debts, spouse and children to estimate Korea's inheritance tax with the statutory deductions and 10–50% progressive rates.",
+    "inputs": {
+     "estate": "Total estate (market value)",
+     "debt": "Debts, public charges, funeral costs",
+     "spouse": "Spouse alive",
+     "spouseReceived": "Property actually inherited by spouse",
+     "children": "Children",
+     "minorYearsSum": "Sum of years until minor children turn 19",
+     "elderly": "Heirs/co-residents aged 65+",
+     "financialAssets": "Financial assets",
+     "financialDebt": "Financial debt",
+     "appraisalFee": "Appraisal fee",
+     "filed": "Filed within the deadline (3% credit)"
+    },
+    "outputs": {
+     "taxableEstate": "Taxable estate",
+     "spouseDeduction": "Spouse deduction",
+     "taxBase": "Tax base",
+     "computedTax": "Computed tax",
+     "payable": "Tax payable"
+    }
+   },
+   "logicJs": "var DPickCalcInheritance = (function () {\n  // 상속세 — 상속세 및 증여세법 §18·§19·§20·§21·§22·§24·§25·§26·§69 (시행 2026.1.2. 법률 제21065호)\n  var BASE = 200000000, LUMP = 500000000, CHILD = 50000000, MINOR_Y = 10000000, ELDERLY = 50000000;\n  var SP_MIN = 500000000, SP_MAX = 3000000000, ASSESS_MIN = 500000;\n  var RATES = [[100000000, 10, 0], [500000000, 20, 10000000], [1000000000, 30, 60000000], [3000000000, 40, 160000000], [Infinity, 50, 460000000]];\n\n  function calc(inp) {\n    inp = inp || {};\n    var estate = Math.max(0, Math.floor(Number(inp.estate) || 0));\n    var debt = Math.max(0, Math.floor(Number(inp.debt) || 0));\n    var spouse = !!inp.spouse;\n    var spouseReceived = spouse ? Math.max(0, Math.floor(Number(inp.spouseReceived) || 0)) : 0;\n    var children = Math.max(0, Math.floor(Number(inp.children) || 0));\n    var minorYearsSum = Math.max(0, Math.floor(Number(inp.minorYearsSum) || 0));\n    var elderly = Math.max(0, Math.floor(Number(inp.elderly) || 0));\n    var financialAssets = Math.max(0, Math.floor(Number(inp.financialAssets) || 0));\n    var financialDebt = Math.max(0, Math.floor(Number(inp.financialDebt) || 0));\n    var appraisalFee = Math.max(0, Math.floor(Number(inp.appraisalFee) || 0));\n    var filed = inp.filed !== false;\n\n    var taxableEstate = Math.max(0, estate - debt);\n\n    var childDed = children * CHILD;\n    var minorDed = minorYearsSum * MINOR_Y;\n    var elderlyDed = elderly * ELDERLY;\n    var personalDed = childDed + minorDed + elderlyDed;\n    var basePlusPersonal = BASE + personalDed;\n\n    var spouseSole = spouse && children === 0 && elderly === 0;\n    var chosenBasic, basicChoice;\n    if (spouseSole) { chosenBasic = basePlusPersonal; basicChoice = 'base+personal (배우자 단독 상속: 일괄공제 불가)'; }\n    else if (LUMP > basePlusPersonal) { chosenBasic = LUMP; basicChoice = '일괄공제 5억'; }\n    else { chosenBasic = basePlusPersonal; basicChoice = '기초+인적공제'; }\n\n    var spouseDed = 0, spouseCap = 0, legalShare = 0;\n    if (spouse) {\n      // 민법 §1009: 배우자 1.5 : 자녀 1명당 1  → 3 / (3 + 2n)\n      legalShare = children > 0 ? 3 / (3 + 2 * children) : 1;\n      var rawCap = children > 0 ? Math.floor(taxableEstate * 3 / (3 + 2 * children)) : taxableEstate;\n      spouseCap = Math.max(SP_MIN, Math.min(rawCap, SP_MAX));\n      spouseDed = spouseReceived < SP_MIN ? SP_MIN : Math.min(spouseReceived, spouseCap);\n    }\n\n    var netFinancial = Math.max(0, financialAssets - financialDebt);\n    var finDed = 0;\n    if (netFinancial > 0) {\n      if (netFinancial <= 20000000) finDed = netFinancial;\n      else finDed = Math.min(200000000, Math.max(20000000, Math.floor(netFinancial * 2 / 10)));\n    }\n\n    var deductionsUncapped = chosenBasic + spouseDed + finDed + appraisalFee;\n    var deductionsTotal = Math.min(deductionsUncapped, taxableEstate);\n\n    var taxBaseRaw = Math.max(0, taxableEstate - deductionsTotal);\n    var taxBase = taxBaseRaw, computedTax = 0;\n    if (taxBaseRaw < ASSESS_MIN) { taxBase = 0; computedTax = 0; }\n    else {\n      for (var i = 0; i < RATES.length; i++) {\n        var R = RATES[i];\n        if (R[0] === Infinity || taxBaseRaw <= R[0]) { computedTax = Math.floor(taxBaseRaw * R[1] / 100) - R[2]; break; }\n      }\n    }\n    var filingCredit = (filed && computedTax > 0) ? Math.floor(computedTax * 3 / 100) : 0;\n    var payable = Math.max(0, computedTax - filingCredit);\n\n    return {\n      taxableEstate: taxableEstate, baseDeduction: BASE, childDeduction: childDed,\n      minorDeduction: minorDed, elderlyDeduction: elderlyDed, personalDeduction: personalDed,\n      spouseSole: spouseSole, basicChoice: basicChoice, basicDeduction: chosenBasic,\n      legalShare: legalShare.toFixed(4), spouseCap: spouseCap, spouseDeduction: spouseDed,\n      netFinancial: netFinancial, financialDeduction: finDed, appraisalFee: appraisalFee,\n      deductionsTotal: deductionsTotal, taxBase: taxBase, computedTax: computedTax,\n      filingCredit: filingCredit, payable: payable,\n      effectiveRatePct: estate > 0 ? Math.round(payable / estate * 100000) / 1000 : 0\n    };\n  }\n  return { calc: calc };\n})();\n",
+   "sources": [
+    "INH-LAW-18-21",
+    "INH-LAW-19-22",
+    "INH-LAW-25",
+    "INH-LAW-26",
+    "INH-LAW-69",
+    "INH-NTS-FLOW",
+    "INH-NTS-RATE",
+    "INH-NTS-BOOK",
+    "INH-NTS-QNA-SPOUSE"
+   ],
+   "i18nKeys": {
+    "namespace": "calc.inheritance-tax",
+    "prefix": "calc.inheritance-tax",
+    "keyCount": 85,
+    "keyList": [
+     "calc.inheritance-tax.title",
+     "calc.inheritance-tax.shortTitle",
+     "calc.inheritance-tax.seoTitle",
+     "calc.inheritance-tax.seoDescription",
+     "calc.inheritance-tax.h1",
+     "calc.inheritance-tax.oneLiner",
+     "calc.inheritance-tax.description",
+     "calc.inheritance-tax.input.estate.label",
+     "calc.inheritance-tax.input.estate.help",
+     "calc.inheritance-tax.input.debt.label",
+     "calc.inheritance-tax.input.debt.help",
+     "calc.inheritance-tax.input.spouse.label",
+     "calc.inheritance-tax.input.spouse.help",
+     "calc.inheritance-tax.input.spouse.option.true",
+     "calc.inheritance-tax.input.spouse.option.false",
+     "calc.inheritance-tax.input.spouseReceived.label",
+     "calc.inheritance-tax.input.spouseReceived.help",
+     "calc.inheritance-tax.input.children.label",
+     "calc.inheritance-tax.input.children.help",
+     "calc.inheritance-tax.input.minorYearsSum.label",
+     "calc.inheritance-tax.input.minorYearsSum.help",
+     "calc.inheritance-tax.input.elderly.label",
+     "calc.inheritance-tax.input.elderly.help",
+     "calc.inheritance-tax.input.financialAssets.label",
+     "calc.inheritance-tax.input.financialAssets.help",
+     "calc.inheritance-tax.input.financialDebt.label",
+     "calc.inheritance-tax.input.financialDebt.help",
+     "calc.inheritance-tax.input.appraisalFee.label",
+     "calc.inheritance-tax.input.appraisalFee.help",
+     "calc.inheritance-tax.input.filed.label",
+     "calc.inheritance-tax.input.filed.help",
+     "calc.inheritance-tax.input.filed.option.true",
+     "calc.inheritance-tax.input.filed.option.false",
+     "calc.inheritance-tax.output.group.과세가액·공제",
+     "calc.inheritance-tax.output.taxableEstate",
+     "calc.inheritance-tax.output.basicDeduction",
+     "calc.inheritance-tax.output.basicChoice",
+     "calc.inheritance-tax.output.personalDeduction",
+     "calc.inheritance-tax.output.spouseDeduction",
+     "calc.inheritance-tax.output.spouseCap",
+     "calc.inheritance-tax.output.legalShare",
+     "calc.inheritance-tax.output.financialDeduction",
+     "calc.inheritance-tax.output.deductionsTotal",
+     "calc.inheritance-tax.output.group.세액",
+     "calc.inheritance-tax.output.taxBase",
+     "calc.inheritance-tax.output.computedTax",
+     "calc.inheritance-tax.output.filingCredit",
+     "calc.inheritance-tax.output.payable",
+     "calc.inheritance-tax.output.effectiveRatePct",
+     "calc.inheritance-tax.table.caption",
+     "calc.inheritance-tax.table.head.0",
+     "calc.inheritance-tax.table.head.1",
+     "calc.inheritance-tax.table.head.2",
+     "calc.inheritance-tax.table.row.0",
+     "calc.inheritance-tax.table.row.1",
+     "calc.inheritance-tax.table.row.2",
+     "calc.inheritance-tax.table.row.3",
+     "calc.inheritance-tax.table.row.4",
+     "calc.inheritance-tax.checklist.0",
+     "calc.inheritance-tax.checklist.1",
+     "calc.inheritance-tax.checklist.2",
+     "calc.inheritance-tax.faq.0.q",
+     "calc.inheritance-tax.faq.0.a",
+     "calc.inheritance-tax.faq.1.q",
+     "calc.inheritance-tax.faq.1.a",
+     "calc.inheritance-tax.faq.2.q",
+     "calc.inheritance-tax.faq.2.a",
+     "calc.inheritance-tax.faq.3.q",
+     "calc.inheritance-tax.faq.3.a",
+     "calc.inheritance-tax.faq.4.q",
+     "calc.inheritance-tax.faq.4.a",
+     "calc.inheritance-tax.intro",
+     "calc.inheritance-tax.section.0.heading",
+     "calc.inheritance-tax.section.0.body",
+     "calc.inheritance-tax.section.1.heading",
+     "calc.inheritance-tax.section.1.body",
+     "calc.inheritance-tax.section.2.heading",
+     "calc.inheritance-tax.section.2.body",
+     "calc.inheritance-tax.section.3.heading",
+     "calc.inheritance-tax.section.3.body",
+     "calc.inheritance-tax.caution.0",
+     "calc.inheritance-tax.caution.1",
+     "calc.inheritance-tax.caution.2",
+     "calc.inheritance-tax.caution.3",
+     "calc.inheritance-tax.caution.4"
+    ],
+    "structure": {
+     "meta": [
+      "title",
+      "shortTitle",
+      "seoTitle",
+      "seoDescription",
+      "h1",
+      "oneLiner",
+      "description"
+     ],
+     "input": "<prefix>.input.<name>.label|help|option.<value>",
+     "output": "<prefix>.output.<key> + <prefix>.output.group.<groupName>",
+     "content": "<prefix>.intro | .section.<i>.heading | .section.<i>.body | .table.* | .checklist.<i> | .faq.<i>.q|a | .caution.<i>"
+    },
+    "languages": {
+     "ko": "complete (원본)",
+     "en": "meta + inputs + outputs sample (i18nSampleEn) — 본문 번역은 기존 i18n 팩 파이프라인 등록 시",
+     "ja": "planned",
+     "th": "planned",
+     "vi": "planned",
+     "lo": "planned",
+     "zh": "planned",
+     "id": "planned",
+     "es": "planned",
+     "fr": "planned"
+    },
+    "note": "dpick.net 10개 언어 정적 번역 팩(ko·en·ja·th·vi·lo·zh·id·es·fr) 구조와 같은 평면 키. 값은 ko 원문, en 샘플 제공. 번역 JSON은 기존 i18n 파이프라인에서 생성.",
+    "sampleEn": {
+     "title": "Korea Inheritance Tax Calculator",
+     "h1": "Korea Inheritance Tax Calculator — 2026",
+     "oneLiner": "Enter estate value, debts, spouse and children to estimate Korea's inheritance tax with the statutory deductions and 10–50% progressive rates.",
+     "inputs": {
+      "estate": "Total estate (market value)",
+      "debt": "Debts, public charges, funeral costs",
+      "spouse": "Spouse alive",
+      "spouseReceived": "Property actually inherited by spouse",
+      "children": "Children",
+      "minorYearsSum": "Sum of years until minor children turn 19",
+      "elderly": "Heirs/co-residents aged 65+",
+      "financialAssets": "Financial assets",
+      "financialDebt": "Financial debt",
+      "appraisalFee": "Appraisal fee",
+      "filed": "Filed within the deadline (3% credit)"
+     },
+     "outputs": {
+      "taxableEstate": "Taxable estate",
+      "spouseDeduction": "Spouse deduction",
+      "taxBase": "Tax base",
+      "computedTax": "Computed tax",
+      "payable": "Tax payable"
+     }
+    }
+   },
+   "contentMetrics": {
+    "charCountNoSpaces": 1442,
+    "charCountWithSpaces": 1830,
+    "sentenceCount": 0,
+    "paragraphCount": 16,
+    "faqCount": 5,
+    "checklistCount": 3,
+    "tableCount": 1,
+    "maxParagraphSentences": 2,
+    "criteria": "DP-20261231-69: 1,200~1,800자(공백 제외) 이상, 짧은 호흡(1~2줄 문단), 핵심 요약 비교표 1개, 체크리스트 3줄, FAQ 4~5개"
+   }
+  },
+  {
+   "id": "brokerage-fee",
+   "order": 3,
+   "selectionRank": 3,
+   "title": "부동산 중개보수 계산기 — 매매·전세·월세 상한요율(복비) 계산",
+   "shortTitle": "부동산 중개보수 계산기",
+   "slug": "/calc/brokerage-fee",
+   "path": "/calc/brokerage-fee",
+   "canonicalUrl": "https://dpick.net/calc/brokerage-fee",
+   "enPath": "/en/calc/brokerage-fee",
+   "enCanonicalUrl": "https://dpick.net/en/calc/brokerage-fee",
+   "appHash": "#calc-brokerage-fee",
+   "legacyHashUrl": "https://dpick.net/#calc-brokerage-fee",
+   "priority": "고의도·부동산 신규 계산기 (2026-12-31) · 라이브 미보유 · '부동산 중개보수 계산기·복비 계산기' 검색 수요 뚜렷",
+   "liveTarget": "애드센스 승인 직후 — 이사 성수기(2~3월·8~9월) 전",
+   "season": "연중. 이사·전세 계약 성수기(2~3월, 8~9월)와 5월 말 월세 전환 시즌에 검색 증가",
+   "oneLiner": "거래 유형(매매·전세·월세)과 거래금액을 넣으면 공인중개사법 시행규칙 별표 1·서울시 조례 상한요율표로 상한 중개보수, 한도액 적용, 부가가치세 포함 금액, 협의 요율 금액을 계산합니다.",
+   "description": "주택 중개보수(복비)는 거래금액에 상한요율을 곱한 금액이 한도이고, 실제 금액은 그 안에서 중개의뢰인과 개업공인중개사가 협의해 정합니다. 이 계산기는 매매·교환과 임대차의 6구간 상한요율표(0.3%~0.7%)와 한도액(25만·80만·20만·30만 원)을 적용하고, 월세는 보증금+월차임×100(5천만 원 미만은 ×70)으로 거래금액을 환산해 상한 중개보수와 부가가치세 포함 금액을 보여줍니다.",
+   "h1": "부동산 중개보수 계산기 — 매매·전세·월세 상한 중개보수 계산 (2026)",
+   "seoTitle": "부동산 중개보수 계산기 2026 — 매매·전세·월세 상한요율·한도액·부가세 | 디픽넷",
+   "seoDescription": "공인중개사법 시행규칙 별표 1·서울시 조례 상한요율로 주택 매매·전세·월세 중개보수 상한을 계산합니다. 월세 거래금액 환산(×100·×70), 한도액, 부가가치세 포함 금액까지.",
+   "targetKeywords": [
+    {
+     "keyword": "부동산 중개보수 계산기",
+     "intent": "복비 상한 계산",
+     "evidence": "Google Suggest '부동산 중개보수 계산기', '부동산 중개수수료 계산기', '2025 부동산 중개수수료 계산기'"
+    },
+    {
+     "keyword": "부동산 중개수수료 계산기",
+     "intent": "매매·전세 복비 계산",
+     "evidence": "Suggest '부동산 매매 중개수수료 계산기', '월세 부동산 중개수수료 계산기'"
+    },
+    {
+     "keyword": "중개보수 계산기",
+     "intent": "거래금액별 상한 확인",
+     "evidence": "Suggest '중개보수 계산기', '월세 중개보수 계산기'"
+    },
+    {
+     "keyword": "월세 중개보수",
+     "intent": "월세 거래금액 환산(×100·×70)",
+     "evidence": "Suggest '월세 중개보수 계산기'"
+    },
+    {
+     "keyword": "전세 복비",
+     "intent": "전세 보증금별 상한",
+     "evidence": "서울시 부동산정보광장 요율표 임대차 구간"
+    },
+    {
+     "keyword": "중개보수 상한요율",
+     "intent": "9억·12억·15억 구간 요율 확인",
+     "evidence": "별표 1 매매 6구간"
+    },
+    {
+     "keyword": "brokerage fee korea",
+     "intent": "영문권 독자(외국인·재외국민)",
+     "evidence": "영문 확장 키워드"
+    }
+   ],
+   "tags": [
+    "중개보수",
+    "복비",
+    "부동산",
+    "전세",
+    "월세",
+    "상한요율"
+   ],
+   "icon": "i-home",
+   "legalBasis": [
+    {
+     "key": "공인중개사법 §32 (중개보수 등)",
+     "use": "주택 중개보수 한도는 시·도 조례로 위임(④)"
+    },
+    {
+     "key": "공인중개사법 시행규칙 §20 (중개보수 및 실비의 한도 등)",
+     "use": "쌍방 각각 한도(①), 중개사무소 소재지 조례(③), 월세 거래금액 환산(⑤)"
+    },
+    {
+     "key": "공인중개사법 시행규칙 별표 1 (주택 중개보수 상한요율)",
+     "use": "매매·교환 6구간, 임대차 6구간 요율·한도액"
+    },
+    {
+     "key": "서울특별시 주택 중개보수 등에 관한 조례 별표 1",
+     "use": "서울시 상한요율·한도액(시행규칙 별표 1과 동일) 확인"
+    },
+    {
+     "key": "서울특별시 부동산정보광장 부동산 중개보수 안내",
+     "use": "요율표·적용기준(부가가치세 별도, 쌍방 각각 부담) 대조"
+    }
+   ],
+   "inputs": [
+    {
+     "name": "dealType",
+     "label": "거래 유형",
+     "type": "segment",
+     "inputmode": null,
+     "unit": null,
+     "defaultValue": "sale",
+     "min": null,
+     "max": null,
+     "step": null,
+     "options": [
+      {
+       "value": "sale",
+       "label": "매매·교환"
+      },
+      {
+       "value": "jeonse",
+       "label": "전세"
+      },
+      {
+       "value": "monthly",
+       "label": "월세"
+      }
+     ],
+     "help": "매매·교환은 매매가, 전세는 보증금, 월세는 보증금과 월차임을 입력합니다."
+    },
+    {
+     "name": "price",
+     "label": "매매가 또는 전세 보증금",
+     "type": "text",
+     "inputmode": "numeric",
+     "unit": "원",
+     "defaultValue": 500000000,
+     "min": 0,
+     "max": 10000000000,
+     "step": 1000000,
+     "help": "매매·전세일 때 쓰는 거래금액. 월세일 때는 아래 보증금·월차임을 입력합니다."
+    },
+    {
+     "name": "deposit",
+     "label": "월세 보증금",
+     "type": "text",
+     "inputmode": "numeric",
+     "unit": "원",
+     "defaultValue": 10000000,
+     "min": 0,
+     "max": 5000000000,
+     "step": 1000000,
+     "help": "월세 계약의 보증금."
+    },
+    {
+     "name": "monthlyRent",
+     "label": "월차임 (월세)",
+     "type": "text",
+     "inputmode": "numeric",
+     "unit": "원",
+     "defaultValue": 500000,
+     "min": 0,
+     "max": 100000000,
+     "step": 10000,
+     "help": "월 단위 차임. 거래금액 = 보증금+월차임×100, 합계 5,000만 원 미만이면 ×70."
+    },
+    {
+     "name": "agreedRatePct",
+     "label": "협의 요율 (선택)",
+     "type": "text",
+     "inputmode": "decimal",
+     "unit": "%",
+     "defaultValue": null,
+     "min": 0,
+     "max": 1.0,
+     "step": 0.05,
+     "help": "비워두면 상한요율로 계산합니다. 상한요율보다 크게 넣으면 상한요율로 깎여 계산됩니다."
+    },
+    {
+     "name": "includeVat",
+     "label": "부가가치세 포함 금액 표시",
+     "type": "toggle",
+     "inputmode": null,
+     "unit": null,
+     "defaultValue": false,
+     "min": null,
+     "max": null,
+     "step": null,
+     "options": [
+      {
+       "value": false,
+       "label": "별도"
+      },
+      {
+       "value": true,
+       "label": "포함"
+      }
+     ],
+     "help": "법정 상한에는 부가가치세가 포함되지 않습니다(간이과세자 등은 다를 수 있음)."
+    }
+   ],
+   "validationRules": [
+    {
+     "field": "dealType",
+     "rule": "sale | jeonse | monthly",
+     "message": "거래 유형을 선택하세요."
+    },
+    {
+     "field": "price",
+     "rule": "0 ≤ 정수 ≤ 10,000,000,000; sale·jeonse에서 0이면 경고",
+     "message": "매매가 또는 전세 보증금을 숫자로 입력하세요."
+    },
+    {
+     "field": "deposit",
+     "rule": "0 ≤ 정수 ≤ 5,000,000,000",
+     "message": "보증금을 숫자로 입력하세요."
+    },
+    {
+     "field": "monthlyRent",
+     "rule": "0 ≤ 정수 ≤ 100,000,000; 월세인데 0이면 전세와 동일 계산",
+     "message": "월차임을 숫자로 입력하세요."
+    },
+    {
+     "field": "agreedRatePct",
+     "rule": "0 < 실수 ≤ 상한요율%. 상한 초과 시 상한으로 절단(agreedRateCapped=true). 빈 값은 상한 적용",
+     "message": "협의 요율은 상한요율 이내여야 합니다."
+    },
+    {
+     "field": "includeVat",
+     "rule": "boolean",
+     "message": "부가가치세 표시 여부를 선택하세요."
+    }
+   ],
+   "constants": {
+    "asOf": "공인중개사법 시행규칙 시행 2026. 8. 28. [국토교통부령 제1611호] / 서울특별시 조례 시행 2022. 12. 30.",
+    "trade": [
+     {
+      "min": 0,
+      "max": 50000000,
+      "ratePer1000": 6,
+      "cap": 250000
+     },
+     {
+      "min": 50000000,
+      "max": 200000000,
+      "ratePer1000": 5,
+      "cap": 800000
+     },
+     {
+      "min": 200000000,
+      "max": 900000000,
+      "ratePer1000": 4,
+      "cap": null
+     },
+     {
+      "min": 900000000,
+      "max": 1200000000,
+      "ratePer1000": 5,
+      "cap": null
+     },
+     {
+      "min": 1200000000,
+      "max": 1500000000,
+      "ratePer1000": 6,
+      "cap": null
+     },
+     {
+      "min": 1500000000,
+      "max": null,
+      "ratePer1000": 7,
+      "cap": null
+     }
+    ],
+    "lease": [
+     {
+      "min": 0,
+      "max": 50000000,
+      "ratePer1000": 5,
+      "cap": 200000
+     },
+     {
+      "min": 50000000,
+      "max": 100000000,
+      "ratePer1000": 4,
+      "cap": 300000
+     },
+     {
+      "min": 100000000,
+      "max": 600000000,
+      "ratePer1000": 3,
+      "cap": null
+     },
+     {
+      "min": 600000000,
+      "max": 1200000000,
+      "ratePer1000": 4,
+      "cap": null
+     },
+     {
+      "min": 1200000000,
+      "max": 1500000000,
+      "ratePer1000": 5,
+      "cap": null
+     },
+     {
+      "min": 1500000000,
+      "max": null,
+      "ratePer1000": 6,
+      "cap": null
+     }
+    ],
+    "monthlyConversion": {
+     "multiplier": 100,
+     "threshold": 50000000,
+     "lowMultiplier": 70
+    },
+    "vatIncludedFormula": "floor((상한 × 11 + 5) / 10)  == floor(상한 × 1.1 + 0.5)",
+    "sidesCount": 2,
+    "scope": "주택(주택 부속토지·주택분양권 포함)만. 오피스텔·상가 등 주택 외 중개대상물은 별표 2·시행규칙 §20④(1천분의 9)로 따로 계산."
+   },
+   "formulas": [
+    {
+     "id": "F1_base_amount",
+     "expr": "sale → base = price; jeonse → base = price; monthly → x = deposit + monthlyRent×100; base = (x < 50,000,000 ? deposit + monthlyRent×70 : x)",
+     "note": "시행규칙 §20⑤1호. 구간은 '이상 ~ 미만'."
+    },
+    {
+     "id": "F2_bracket",
+     "expr": "표(매매 TRADE / 임대차 LEASE)에서 min ≤ base < max 인 행의 (ratePer1000, cap) 선택",
+     "note": "별표 1 요율(1천분율)."
+    },
+    {
+     "id": "F3_upper",
+     "expr": "raw = floor(base × ratePer1000 / 1000); upperFee = cap != null and raw > cap ? cap : raw",
+     "note": "한도액(25만·80만·20만·30만 원) 비교."
+    },
+    {
+     "id": "F4_vat",
+     "expr": "upperFeeWithVat = floor((upperFee × 11 + 5) / 10)",
+     "note": "부가가치세 10% 포함, 원 미만 반올림(0.5원 올림)."
+    },
+    {
+     "id": "F5_both_sides",
+     "expr": "upperFeeBothSides = upperFee × 2",
+     "note": "중개의뢰인 쌍방 각각 부담(시행규칙 §20①)."
+    },
+    {
+     "id": "F6_agreed",
+     "expr": "r = min(agreedRatePct, ratePer1000/10); agreedFee = min(floor(base × r / 100), cap ?? ∞, upperFee)",
+     "note": "협의 요율은 상한요율 이내. 상한 초과 입력은 상한으로 절단."
+    }
+   ],
+   "roundingRules": [
+    "상한 중개보수 = floor(base × 요율) — 원 미만은 버려 상한을 넘지 않게 한다(법령에 끝수 규정 없음).",
+    "부가가치세 포함 금액 = floor((상한×11+5)/10) — 원 단위 0.5원은 올림.",
+    "협의 요율 금액도 floor(base × 요율), 한도액·상한 중 가장 작은 값으로 제한.",
+    "요율은 1천분율 정수(4 = 0.4%)로 계산해 부동소수 오차를 피한다."
+   ],
+   "exceptions": [
+    {
+     "case": "거래금액 5천만 원 미만(매매·임대차 모두)",
+     "handling": "요율 적용 금액과 한도액(매매 25만 원·임대차 20만 원) 중 작은 값."
+    },
+    {
+     "case": "월세 환산 합계(x100)가 5천만 원 미만",
+     "handling": "×70으로 다시 환산(예: 보증금 500만·월 30만 → 2,600만 원)."
+    },
+    {
+     "case": "월세인데 monthlyRent=0",
+     "handling": "전세와 동일하게 보증금만으로 계산."
+    },
+    {
+     "case": "경계 금액(5천만·2억·9억·12억·15억, 임대차 1억·6억)",
+     "handling": "경계값은 위쪽 구간에 속한다(이상~미만)."
+    },
+    {
+     "case": "agreedRatePct > 상한요율%",
+     "handling": "상한요율로 절단하고 agreedRateCapped=true 반환."
+    },
+    {
+     "case": "agreedRatePct 공백",
+     "handling": "agreedFee=null, 상한만 표시."
+    },
+    {
+     "case": "오피스텔·상가·토지 등 주택 외",
+     "handling": "이 계산기 범위 밖 — 시행규칙 §20④(오피스텔 별표 2, 그 외 1천분의 9) 안내 문구 표시."
+    }
+   ],
+   "assumptions": [
+    "서울특별시 주택 중개보수 등에 관한 조례 별표 1(시행 2022. 12. 30.) = 공인중개사법 시행규칙 별표 1(신설 2021. 10. 19.)과 동일한 요율표를 적용한다.",
+    "주택(부속토지·주택분양권 포함) 거래만 계산한다. 건축물 중 주택 면적이 1/2 이상이면 주택 요율(시행규칙 §20⑥).",
+    "법정 상한은 한쪽(매도인 또는 매수인)이 낼 수 있는 한도이며, 부가가치세는 별도다.",
+    "중개보수는 상한 이내에서 협의해 정하므로 결과는 '최대 한도'다.",
+    "시·도 조례가 다를 수 있지만 2021년 개정 이후 상한요율표는 시행규칙 별표 1 범위에서 같은 값을 쓴다(서울시 확인)."
+   ],
+   "outputs": [
+    {
+     "group": "거래금액 환산",
+     "items": [
+      {
+       "key": "baseAmount",
+       "label": "거래금액 (월세는 환산)",
+       "unit": "원",
+       "format": "won"
+      },
+      {
+       "key": "conversion",
+       "label": "월세 환산 방식",
+       "format": "enum(none|x100|x70)"
+      }
+     ]
+    },
+    {
+     "group": "상한 중개보수",
+     "items": [
+      {
+       "key": "ratePct",
+       "label": "적용 상한요율",
+       "unit": "%",
+       "format": "pct"
+      },
+      {
+       "key": "bracketMin",
+       "label": "구간 하한",
+       "unit": "원",
+       "format": "won"
+      },
+      {
+       "key": "bracketMax",
+       "label": "구간 상한",
+       "unit": "원",
+       "format": "won"
+      },
+      {
+       "key": "capAmount",
+       "label": "한도액",
+       "unit": "원",
+       "format": "won"
+      },
+      {
+       "key": "capApplied",
+       "label": "한도액 적용",
+       "format": "bool"
+      },
+      {
+       "key": "upperFee",
+       "label": "상한 중개보수 (한쪽·부가세 별도)",
+       "unit": "원",
+       "format": "won"
+      },
+      {
+       "key": "upperFeeWithVat",
+       "label": "상한 중개보수 (부가세 포함)",
+       "unit": "원",
+       "format": "won"
+      },
+      {
+       "key": "upperFeeBothSides",
+       "label": "양측 합계 최대 (부가세 별도)",
+       "unit": "원",
+       "format": "won"
+      }
+     ]
+    },
+    {
+     "group": "협의 요율",
+     "items": [
+      {
+       "key": "agreedFee",
+       "label": "협의 요율 중개보수 (한쪽·부가세 별도)",
+       "unit": "원",
+       "format": "won"
+      },
+      {
+       "key": "agreedRateCapped",
+       "label": "협의 요율 상한 절단 여부",
+       "format": "bool"
+      },
+      {
+       "key": "agreedFeeWithVat",
+       "label": "협의 요율 (부가세 포함)",
+       "unit": "원",
+       "format": "won"
+      }
+     ]
+    }
+   ],
+   "content": {
+    "intro": [
+     "부동산 중개보수(복비)는 거래금액에 상한요율을 곱한 금액이 한도이고, 실제 금액은 그 안에서 중개의뢰인과 개업공인중개사가 협의해 정합니다.",
+     "이 계산기는 공인중개사법 시행규칙 별표 1과 서울특별시 조례 별표 1의 상한요율표로 매매·전세·월세의 상한 중개보수를 계산합니다."
+    ],
+    "sections": [
+     {
+      "heading": "상한요율은 구간을 먼저 찾습니다",
+      "paragraphs": [
+       "매매·교환은 2억 원 이상 9억 원 미만이 0.4%, 9억 원 이상 12억 원 미만이 0.5%입니다.",
+       "임대차는 1억 원 이상 6억 원 미만이 0.3%, 6억 원 이상 12억 원 미만이 0.4%입니다.",
+       "5천만 원 미만과 5천만~2억 원 구간은 요율과 함께 한도액(25만·80만·20만·30만 원)이 먼저 걸립니다."
+      ]
+     },
+     {
+      "heading": "월세는 거래금액으로 환산합니다",
+      "paragraphs": [
+       "월세는 보증금에 월차임의 100배를 더한 금액이 거래금액입니다.",
+       "그 합계가 5천만 원 미만이면 100배 대신 70배를 더합니다.",
+       "환산금액이 5천만 원을 넘느냐에 따라 구간이 바뀌어, 월세 1만 원 차이로 중개보수가 달라지기도 합니다."
+      ]
+     },
+     {
+      "heading": "부가가치세와 양측 합계",
+      "paragraphs": [
+       "법정 상한 중개보수는 한쪽(매도인 또는 매수인)이 낼 수 있는 한도이고, 중개보수에는 부가가치세가 별도로 붙습니다.",
+       "한 중개사무소가 양쪽을 중개하면 양측에서 각각 받으므로 합계는 최대 2배가 됩니다.",
+       "중개보수는 중개사무소가 있는 시·도의 조례를 따르며, 이 계산기는 서울특별시 조례 별표 1 기준입니다."
+      ]
+     },
+     {
+      "heading": "요율표 두 장을 나눠 봅니다",
+      "paragraphs": [
+       "매매·교환은 6억 원을 넘어서면 9억·12억·15억 경계마다 요율이 0.5%, 0.6%, 0.7%로 다시 오릅니다.",
+       "임대차는 6억 원부터 0.4%로 올라 12억 원 0.5%, 15억 원 0.6%가 됩니다.",
+       "같은 금액이라도 매매와 임대차 중 어느 표를 보느냐에 따라 중개보수가 달라집니다."
+      ]
+     }
+    ],
+    "comparisonTable": {
+     "caption": "자주 찾는 거래금액별 상한 중개보수 (한쪽, 부가가치세 별도)",
+     "columns": [
+      "거래 유형",
+      "거래금액",
+      "상한 중개보수"
+     ],
+     "rows": [
+      [
+       "매매",
+       "3억 원",
+       "120만 원"
+      ],
+      [
+       "매매",
+       "5억 원",
+       "200만 원"
+      ],
+      [
+       "매매",
+       "9억 원",
+       "450만 원"
+      ],
+      [
+       "전세",
+       "3억 원",
+       "90만 원"
+      ],
+      [
+       "전세",
+       "8억 원",
+       "320만 원"
+      ],
+      [
+       "월세",
+       "보증금 1,000만 원·월 50만 원(환산 6,000만 원)",
+       "24만 원"
+      ],
+      [
+       "월세",
+       "보증금 500만 원·월 30만 원(환산 2,600만 원)",
+       "13만 원"
+      ]
+     ]
+    },
+    "rateTables": {
+     "sale": {
+      "caption": "매매·교환 상한요율 (공인중개사법 시행규칙 별표 1)",
+      "columns": [
+       "거래금액",
+       "상한요율",
+       "한도액"
+      ],
+      "rows": [
+       [
+        "5천만 원 미만",
+        "0.6%",
+        "25만 원"
+       ],
+       [
+        "5천만~2억 원",
+        "0.5%",
+        "80만 원"
+       ],
+       [
+        "2억~9억 원",
+        "0.4%",
+        "없음"
+       ],
+       [
+        "9억~12억 원",
+        "0.5%",
+        "없음"
+       ],
+       [
+        "12억~15억 원",
+        "0.6%",
+        "없음"
+       ],
+       [
+        "15억 원 이상",
+        "0.7%",
+        "없음"
+       ]
+      ]
+     },
+     "lease": {
+      "caption": "임대차(전세·월세) 상한요율 (공인중개사법 시행규칙 별표 1)",
+      "columns": [
+       "거래금액",
+       "상한요율",
+       "한도액"
+      ],
+      "rows": [
+       [
+        "5천만 원 미만",
+        "0.5%",
+        "20만 원"
+       ],
+       [
+        "5천만~1억 원",
+        "0.4%",
+        "30만 원"
+       ],
+       [
+        "1억~6억 원",
+        "0.3%",
+        "없음"
+       ],
+       [
+        "6억~12억 원",
+        "0.4%",
+        "없음"
+       ],
+       [
+        "12억~15억 원",
+        "0.5%",
+        "없음"
+       ],
+       [
+        "15억 원 이상",
+        "0.6%",
+        "없음"
+       ]
+      ]
+     }
+    },
+    "checklist": [
+     "거래 유형(매매·전세·월세)에 맞는 요율표를 골랐습니다.",
+     "월세라면 보증금과 월차임을 100배(5천만 원 미만은 70배)로 환산한 거래금액을 확인했습니다.",
+     "한도액이 걸리는 구간인지, 부가가치세가 별도인지 확인했습니다."
+    ],
+    "faq": [
+     {
+      "q": "복비 상한은 누가 정하나요?",
+      "a": "주택 중개보수는 공인중개사법 제32조와 시행규칙 별표 1의 범위 안에서 서울특별시 조례로 정합니다. 별표 1의 상한요율과 서울시 조례 별표 1의 요율은 같습니다."
+     },
+     {
+      "q": "상한대로 내야 하나요?",
+      "a": "아닙니다. 상한 이내에서 중개의뢰인과 개업공인중개사가 협의해 정합니다. 상한을 넘겨 받으면 법 위반입니다."
+     },
+     {
+      "q": "월세 중개보수는 어떻게 계산하나요?",
+      "a": "보증금에 월차임의 100배를 더한 금액을 거래금액으로 보고, 그 합계가 5천만 원 미만이면 70배를 더합니다. 예를 들어 보증금 500만 원·월 30만 원이면 거래금액은 2,600만 원입니다."
+     },
+     {
+      "q": "중개보수에 부가가치세가 붙나요?",
+      "a": "법정 상한에는 부가가치세가 포함되지 않아 별도로 붙습니다. 이 계산기는 상한과 부가세 포함 금액을 함께 보여줍니다."
+     },
+     {
+      "q": "다른 지역도 같은 요율인가요?",
+      "a": "시·도 조례마다 다를 수 있고, 중개사무소 소재지의 조례를 따릅니다. 이 계산기는 서울특별시 조례 별표 1 기준입니다."
+     }
+    ],
+    "cautions": [
+     "이 결과는 법정 상한이고, 실제 중개보수는 상한 이내에서 협의해 정합니다. 강제로 받을 수 있는 금액이 아닙니다.",
+     "부가가치세는 별도이며 간이과세 사업자 등에 따라 달라질 수 있습니다.",
+     "주택(부속토지·분양권 포함) 거래 기준입니다. 오피스텔(85㎡ 이하 등)·상가·토지는 시행규칙 별표 2·제20조 제4항의 다른 요율이 적용됩니다.",
+     "시·도 조례가 다르면 요율이 달라질 수 있고, 중개사무소 소재지의 조례를 따릅니다.",
+     "매매 당사자와 중개사가 약정한 지급시기, 실비(권리관계 확인 등)는 이 계산기 범위가 아닙니다."
+    ]
+   },
+   "examples": [
+    {
+     "id": "EX1",
+     "title": "매매 5억 원",
+     "inputs": {
+      "dealType": "sale",
+      "price": 500000000,
+      "deposit": 0,
+      "monthlyRent": 0,
+      "agreedRatePct": null
+     },
+     "steps": [
+      "2억~9억 원 구간 → 0.4%",
+      "5억×0.4% = 200만 원",
+      "부가세 포함 220만 원"
+     ],
+     "result": {
+      "baseAmount": 500000000,
+      "upperFee": 2000000,
+      "upperFeeWithVat": 2200000
+     }
+    },
+    {
+     "id": "EX2",
+     "title": "월세 보증금 500만 원·월 30만 원",
+     "inputs": {
+      "dealType": "monthly",
+      "price": 0,
+      "deposit": 5000000,
+      "monthlyRent": 300000,
+      "agreedRatePct": null
+     },
+     "steps": [
+      "보증금+월차임×100 = 3,500만 원 < 5천만 원 → ×70으로 2,600만 원",
+      "5천만 원 미만 구간 → 0.5%, 한도 20만 원",
+      "2,600만×0.5% = 13만 원"
+     ],
+     "result": {
+      "baseAmount": 26000000,
+      "upperFee": 130000,
+      "upperFeeWithVat": 143000
+     }
+    }
+   ],
+   "pendingOfficialConfirmations": [],
+   "relatedCalculators": [
+    {
+     "slug": "rent-conversion",
+     "path": "/calc/rent-conversion",
+     "title": "전월세 전환율 계산기",
+     "reason": "전세↔월세 전환 시 같은 거래금액으로 이어 보기"
+    },
+    {
+     "slug": "acqtax",
+     "path": "/calc/acqtax",
+     "title": "주택 취득세 계산기",
+     "reason": "매매 계약 후 취득 단계 세금"
+    },
+    {
+     "slug": "loan",
+     "path": "/calc/loan",
+     "title": "대출 월 상환액 계산기",
+     "reason": "전세대출·주담대와 함께 자금 계획"
+    },
+    {
+     "slug": "deposit",
+     "path": "/calc/deposit",
+     "title": "예·적금 이자 계산기",
+     "reason": "보증금·잔금 운용"
+    },
+    {
+     "slug": "housing-score",
+     "path": "/calc/housing-score",
+     "title": "주택청약 가점 계산기",
+     "reason": "내 집 마련 계획 연결"
+    }
+   ],
+   "relatedContent": {
+    "hub": "/calc",
+    "note": "편집팀이 articles.json 태그('중개보수','전세','월세')를 대조해 관련 글 연결"
+   },
+   "monetization": {
+    "ads": "본문 결과 아래 1개, FAQ 뒤 1개(기존 계산기와 동일 배치).",
+    "affiliate": "없음 — 부동산 제휴(분양·대출) 배너는 품격 기준상 비노출. 관련 계산기 내부 링크만.",
+    "cta": "결과 하단에 '계약 전 중개보수·부가세 별도 여부를 서면으로 확인' 안내 문구."
+   },
+   "seo": {
+    "ko": {
+     "title": "부동산 중개보수 계산기 2026 — 매매·전세·월세 상한요율·한도액·부가세 | 디픽넷",
+     "description": "공인중개사법 시행규칙 별표 1·서울시 조례 상한요율로 주택 매매·전세·월세 중개보수 상한을 계산합니다. 월세 거래금액 환산(×100·×70), 한도액, 부가가치세 포함 금액까지.",
+     "keywords": [
+      "부동산 중개보수 계산기",
+      "부동산 중개수수료 계산기",
+      "중개보수 계산기",
+      "월세 중개보수",
+      "전세 복비",
+      "중개보수 상한요율"
+     ]
+    },
+    "en": {
+     "title": "Korea Real Estate Brokerage Fee Calculator 2026 — sale·jeonse·monthly rent | DPick",
+     "description": "Calculate the legal maximum brokerage fee for Korean housing transactions (sale, jeonse, monthly rent) with the official cap-rate table: 0.3–0.7% caps, monetary limits, monthly-rent conversion ×100/×70, VAT.",
+     "keywords": [
+      "korea brokerage fee calculator",
+      "korea real estate commission",
+      "jeonse broker fee"
+     ]
+    }
+   },
+   "jsonLd": {
+    "ko": {
+     "@context": "https://schema.org",
+     "@type": [
+      "WebApplication",
+      "FAQPage"
+     ],
+     "name": "부동산 중개보수 계산기",
+     "url": "https://dpick.net/calc/brokerage-fee",
+     "applicationCategory": "FinanceApplication",
+     "operatingSystem": "Web",
+     "inLanguage": "ko-KR",
+     "isAccessibleForFree": true,
+     "publisher": {
+      "@type": "Organization",
+      "name": "디픽넷 (DPick)",
+      "url": "https://dpick.net/"
+     },
+     "dateModified": "2026-12-31"
+    },
+    "en": {
+     "@context": "https://schema.org",
+     "@type": [
+      "WebApplication",
+      "FAQPage"
+     ],
+     "name": "Korea Brokerage Fee Calculator",
+     "url": "https://dpick.net/en/calc/brokerage-fee",
+     "inLanguage": "en"
+    }
+   },
+   "i18nSampleEn": {
+    "title": "Korea Real Estate Brokerage Fee Calculator",
+    "h1": "Korea Brokerage Fee Calculator — sale · jeonse · monthly rent",
+    "oneLiner": "Enter the deal type and price to see the legal maximum brokerage fee for Korean housing, including monthly-rent conversion and VAT.",
+    "inputs": {
+     "dealType": "Deal type",
+     "price": "Sale price or jeonse deposit",
+     "deposit": "Monthly-rent deposit",
+     "monthlyRent": "Monthly rent",
+     "agreedRatePct": "Agreed rate (%)",
+     "includeVat": "Show VAT-included amount"
+    },
+    "outputs": {
+     "baseAmount": "Converted transaction amount",
+     "upperFee": "Maximum fee (one side, VAT excl.)",
+     "upperFeeWithVat": "Maximum fee (VAT incl.)"
+    }
+   },
+   "logicJs": "var DPickCalcBrokerage = (function () {\n  // 부동산 중개보수(주택) — 공인중개사법 §32, 시행규칙 §20·별표 1(신설 2021.10.19),\n  // 서울특별시 주택 중개보수 등에 관한 조례 별표 1(시행 2022.12.30). 요율 단위 = 1천분율.\n  var TRADE = [[50000000, 6, 250000], [200000000, 5, 800000], [900000000, 4, null], [1200000000, 5, null], [1500000000, 6, null], [Infinity, 7, null]];\n  var LEASE = [[50000000, 5, 200000], [100000000, 4, 300000], [600000000, 3, null], [1200000000, 4, null], [1500000000, 5, null], [Infinity, 6, null]];\n  var MONTHLY_THRESHOLD = 50000000;\n\n  function bracket(table, base) {\n    var lo = 0;\n    for (var i = 0; i < table.length; i++) {\n      var hi = table[i][0];\n      if (hi === Infinity || base < hi) return [lo, hi, table[i][1], table[i][2]];\n      lo = hi;\n    }\n  }\n  function vatOf(x) { return Math.floor((x * 11 + 5) / 10); }\n\n  function calc(inp) {\n    inp = inp || {};\n    var dealType = inp.dealType || 'sale';\n    var price = Math.max(0, Math.floor(Number(inp.price) || 0));\n    var deposit = Math.max(0, Math.floor(Number(inp.deposit) || 0));\n    var monthlyRent = Math.max(0, Math.floor(Number(inp.monthlyRent) || 0));\n    var includeVat = !!inp.includeVat;\n    var table, base, conversion = 'none';\n    if (dealType === 'sale') { table = TRADE; base = price; }\n    else if (dealType === 'jeonse') { table = LEASE; base = price > 0 ? price : deposit; }\n    else if (dealType === 'monthly') {\n      table = LEASE;\n      var x100 = deposit + monthlyRent * 100;\n      if (x100 < MONTHLY_THRESHOLD) { base = deposit + monthlyRent * 70; conversion = 'x70'; }\n      else { base = x100; conversion = 'x100'; }\n    } else throw new Error('dealType');\n\n    var b = bracket(table, base);\n    var lo = b[0], hi = b[1], rate = b[2], cap = b[3];\n    var upperRaw = Math.floor(base * rate / 1000);\n    var capped = cap !== null && upperRaw > cap;\n    var upper = capped ? cap : upperRaw;\n\n    var agreed = null, agreedCapped = false;\n    if (inp.agreedRatePct !== undefined && inp.agreedRatePct !== null && String(inp.agreedRatePct) !== '') {\n      var ar = Number(inp.agreedRatePct);\n      if (!isNaN(ar) && ar > 0) {\n        var upperRatePct = rate / 10;\n        agreedCapped = ar > upperRatePct;\n        var used = Math.min(ar, upperRatePct);\n        agreed = Math.floor(base * used / 100);\n        if (cap !== null && agreed > cap) agreed = cap;\n        if (agreed > upper) agreed = upper;\n      }\n    }\n    var out = {\n      dealType: dealType, conversion: conversion, baseAmount: base,\n      bracketMin: lo, bracketMax: hi, ratePerThousand: rate, ratePct: rate / 10,\n      capAmount: cap, capApplied: capped, upperFee: upper,\n      upperFeeBothSides: upper * 2, upperFeeWithVat: vatOf(upper),\n      agreedFee: agreed, agreedRateCapped: agreedCapped\n    };\n    if (includeVat) out.agreedFeeWithVat = (agreed !== null) ? vatOf(agreed) : null;\n    return out;\n  }\n  return { calc: calc };\n})();\n",
+   "sources": [
+    "BRK-LAW-32",
+    "BRK-RULE-20",
+    "BRK-RULE-BYL-1",
+    "BRK-SEOUL-ORD",
+    "BRK-SEOUL-LAND"
+   ],
+   "i18nKeys": {
+    "namespace": "calc.brokerage-fee",
+    "prefix": "calc.brokerage-fee",
+    "keyCount": 78,
+    "keyList": [
+     "calc.brokerage-fee.title",
+     "calc.brokerage-fee.shortTitle",
+     "calc.brokerage-fee.seoTitle",
+     "calc.brokerage-fee.seoDescription",
+     "calc.brokerage-fee.h1",
+     "calc.brokerage-fee.oneLiner",
+     "calc.brokerage-fee.description",
+     "calc.brokerage-fee.input.dealType.label",
+     "calc.brokerage-fee.input.dealType.help",
+     "calc.brokerage-fee.input.dealType.option.sale",
+     "calc.brokerage-fee.input.dealType.option.jeonse",
+     "calc.brokerage-fee.input.dealType.option.monthly",
+     "calc.brokerage-fee.input.price.label",
+     "calc.brokerage-fee.input.price.help",
+     "calc.brokerage-fee.input.deposit.label",
+     "calc.brokerage-fee.input.deposit.help",
+     "calc.brokerage-fee.input.monthlyRent.label",
+     "calc.brokerage-fee.input.monthlyRent.help",
+     "calc.brokerage-fee.input.agreedRatePct.label",
+     "calc.brokerage-fee.input.agreedRatePct.help",
+     "calc.brokerage-fee.input.includeVat.label",
+     "calc.brokerage-fee.input.includeVat.help",
+     "calc.brokerage-fee.input.includeVat.option.false",
+     "calc.brokerage-fee.input.includeVat.option.true",
+     "calc.brokerage-fee.output.group.거래금액 환산",
+     "calc.brokerage-fee.output.baseAmount",
+     "calc.brokerage-fee.output.conversion",
+     "calc.brokerage-fee.output.group.상한 중개보수",
+     "calc.brokerage-fee.output.ratePct",
+     "calc.brokerage-fee.output.bracketMin",
+     "calc.brokerage-fee.output.bracketMax",
+     "calc.brokerage-fee.output.capAmount",
+     "calc.brokerage-fee.output.capApplied",
+     "calc.brokerage-fee.output.upperFee",
+     "calc.brokerage-fee.output.upperFeeWithVat",
+     "calc.brokerage-fee.output.upperFeeBothSides",
+     "calc.brokerage-fee.output.group.협의 요율",
+     "calc.brokerage-fee.output.agreedFee",
+     "calc.brokerage-fee.output.agreedRateCapped",
+     "calc.brokerage-fee.output.agreedFeeWithVat",
+     "calc.brokerage-fee.table.caption",
+     "calc.brokerage-fee.table.head.0",
+     "calc.brokerage-fee.table.head.1",
+     "calc.brokerage-fee.table.head.2",
+     "calc.brokerage-fee.table.row.0",
+     "calc.brokerage-fee.table.row.1",
+     "calc.brokerage-fee.table.row.2",
+     "calc.brokerage-fee.table.row.3",
+     "calc.brokerage-fee.table.row.4",
+     "calc.brokerage-fee.table.row.5",
+     "calc.brokerage-fee.table.row.6",
+     "calc.brokerage-fee.checklist.0",
+     "calc.brokerage-fee.checklist.1",
+     "calc.brokerage-fee.checklist.2",
+     "calc.brokerage-fee.faq.0.q",
+     "calc.brokerage-fee.faq.0.a",
+     "calc.brokerage-fee.faq.1.q",
+     "calc.brokerage-fee.faq.1.a",
+     "calc.brokerage-fee.faq.2.q",
+     "calc.brokerage-fee.faq.2.a",
+     "calc.brokerage-fee.faq.3.q",
+     "calc.brokerage-fee.faq.3.a",
+     "calc.brokerage-fee.faq.4.q",
+     "calc.brokerage-fee.faq.4.a",
+     "calc.brokerage-fee.intro",
+     "calc.brokerage-fee.section.0.heading",
+     "calc.brokerage-fee.section.0.body",
+     "calc.brokerage-fee.section.1.heading",
+     "calc.brokerage-fee.section.1.body",
+     "calc.brokerage-fee.section.2.heading",
+     "calc.brokerage-fee.section.2.body",
+     "calc.brokerage-fee.section.3.heading",
+     "calc.brokerage-fee.section.3.body",
+     "calc.brokerage-fee.caution.0",
+     "calc.brokerage-fee.caution.1",
+     "calc.brokerage-fee.caution.2",
+     "calc.brokerage-fee.caution.3",
+     "calc.brokerage-fee.caution.4"
+    ],
+    "structure": {
+     "meta": [
+      "title",
+      "shortTitle",
+      "seoTitle",
+      "seoDescription",
+      "h1",
+      "oneLiner",
+      "description"
+     ],
+     "input": "<prefix>.input.<name>.label|help|option.<value>",
+     "output": "<prefix>.output.<key> + <prefix>.output.group.<groupName>",
+     "content": "<prefix>.intro | .section.<i>.heading | .section.<i>.body | .table.* | .checklist.<i> | .faq.<i>.q|a | .caution.<i>"
+    },
+    "languages": {
+     "ko": "complete (원본)",
+     "en": "meta + inputs + outputs sample (i18nSampleEn) — 본문 번역은 기존 i18n 팩 파이프라인 등록 시",
+     "ja": "planned",
+     "th": "planned",
+     "vi": "planned",
+     "lo": "planned",
+     "zh": "planned",
+     "id": "planned",
+     "es": "planned",
+     "fr": "planned"
+    },
+    "note": "dpick.net 10개 언어 정적 번역 팩(ko·en·ja·th·vi·lo·zh·id·es·fr) 구조와 같은 평면 키. 값은 ko 원문, en 샘플 제공. 번역 JSON은 기존 i18n 파이프라인에서 생성.",
+    "sampleEn": {
+     "title": "Korea Real Estate Brokerage Fee Calculator",
+     "h1": "Korea Brokerage Fee Calculator — sale · jeonse · monthly rent",
+     "oneLiner": "Enter the deal type and price to see the legal maximum brokerage fee for Korean housing, including monthly-rent conversion and VAT.",
+     "inputs": {
+      "dealType": "Deal type",
+      "price": "Sale price or jeonse deposit",
+      "deposit": "Monthly-rent deposit",
+      "monthlyRent": "Monthly rent",
+      "agreedRatePct": "Agreed rate (%)",
+      "includeVat": "Show VAT-included amount"
+     },
+     "outputs": {
+      "baseAmount": "Converted transaction amount",
+      "upperFee": "Maximum fee (one side, VAT excl.)",
+      "upperFeeWithVat": "Maximum fee (VAT incl.)"
+     }
+    }
+   },
+   "contentMetrics": {
+    "charCountNoSpaces": 1520,
+    "charCountWithSpaces": 1869,
+    "sentenceCount": 0,
+    "paragraphCount": 14,
+    "faqCount": 5,
+    "checklistCount": 3,
+    "tableCount": 3,
+    "maxParagraphSentences": 2,
+    "criteria": "DP-20261231-69: 1,200~1,800자(공백 제외) 이상, 짧은 호흡(1~2줄 문단), 핵심 요약 비교표 1개, 체크리스트 3줄, FAQ 4~5개"
+   }
+  }
+ ],
+ "verification": {
+  "method": "urllib.request GET (User-Agent: Mozilla/5.0 (dpick-calc-source-check)), follow redirects, HTTP status recorded",
+  "checkedAtKst": "2026-12-31 18:52 KST",
+  "total": 27,
+  "ok": 27,
+  "allOk": true,
+  "summary": {
+   "eitc": {
+    "total": 13,
+    "ok": 13
+   },
+   "inheritance-tax": {
+    "total": 9,
+    "ok": 9
+   },
+   "brokerage-fee": {
+    "total": 5,
+    "ok": 5
+   }
+  },
+  "sources": [
+   {
+    "key": "EITC-LAW-100-3",
+    "calc": "eitc",
+    "title": "조세특례제한법 제100조의3(근로장려금의 신청자격)",
+    "publisher": "법제처 국가법령정보센터",
+    "asOf": "시행 2026. 9. 18. [법률 제21467호]",
+    "url": "https://law.go.kr/LSW/lsLinkProc.do?joNo=010003&lsNm=%EC%A1%B0%EC%84%B8%ED%8A%B9%EB%A1%80%EC%A0%9C%ED%95%9C%EB%B2%95&mode=11",
+    "httpStatus": 200,
+    "bytes": 11228,
+    "sha256_16": "d4cc45c1ac6f6f01",
+    "contentType": "text/html;charset=UTF-8",
+    "ok": true,
+    "use": "가구 유형(단독·홑벌이·맞벌이) 정의, 총소득기준금액(2,200·3,200·4,400만 원), 재산 2.4억 원 미만 요건, 부양자녀 요건"
+   },
+   {
+    "key": "EITC-LAW-100-5",
+    "calc": "eitc",
+    "title": "조세특례제한법 제100조의5(근로장려금의 산정)",
+    "publisher": "법제처 국가법령정보센터",
+    "asOf": "시행 2026. 9. 18. [법률 제21467호]",
+    "url": "https://law.go.kr/LSW/lsLinkProc.do?joNo=010005&lsNm=%EC%A1%B0%EC%84%B8%ED%8A%B9%EB%A1%80%EC%A0%9C%ED%95%9C%EB%B2%95&mode=11",
+    "httpStatus": 200,
+    "bytes": 7594,
+    "sha256_16": "3ea8fbdaa965fbc4",
+    "contentType": "text/html;charset=UTF-8",
+    "ok": true,
+    "use": "점증·평탄·점감 구간 구조, 재산 1.7억 원 이상 50% 감액(④), 산정표 우선 적용(⑤)"
+   },
+   {
+    "key": "EITC-LAW-100-7",
+    "calc": "eitc",
+    "title": "조세특례제한법 제100조의7(근로장려금의 결정)",
+    "publisher": "법제처 국가법령정보센터",
+    "asOf": "시행 2026. 9. 18. [법률 제21467호]",
+    "url": "https://law.go.kr/LSW/lsLinkProc.do?joNo=010007&lsNm=%EC%A1%B0%EC%84%B8%ED%8A%B9%EB%A1%80%EC%A0%9C%ED%95%9C%EB%B2%95&mode=11",
+    "httpStatus": 200,
+    "bytes": 7022,
+    "sha256_16": "946a918d840a0a5a",
+    "contentType": "text/html;charset=UTF-8",
+    "ok": true,
+    "use": "기한 후 신청 95% 감액(②), 1만 5천 원 미만 미지급·점증 10만 원·점감 3만 원 최소지급 보정(③)"
+   },
+   {
+    "key": "EITC-LAW-100-29",
+    "calc": "eitc",
+    "title": "조세특례제한법 제100조의29(자녀장려금의 산정)",
+    "publisher": "법제처 국가법령정보센터",
+    "asOf": "시행 2026. 9. 18. [법률 제21467호]",
+    "url": "https://www.law.go.kr/LSW/lsLinkProc.do?joNo=010029&lsNm=%EC%A1%B0%EC%84%B8%ED%8A%B9%EB%A1%80%EC%A0%9C%ED%95%9C%EB%B2%95&mode=11",
+    "httpStatus": 200,
+    "bytes": 5444,
+    "sha256_16": "4a5db51730c0cbab",
+    "contentType": "text/html;charset=UTF-8",
+    "ok": true,
+    "use": "자녀장려금 산정표 우선 적용(②), 홑벌이·맞벌이 구분"
+   },
+   {
+    "key": "EITC-LAW-100-31",
+    "calc": "eitc",
+    "title": "조세특례제한법 제100조의31(자녀장려금 관련 사항의 준용 등)",
+    "publisher": "법제처 국가법령정보센터",
+    "asOf": "시행 2026. 9. 18. [법률 제21467호]",
+    "url": "https://www.law.go.kr/LSW/lsLinkProc.do?joNo=010031&lsNm=%EC%A1%B0%EC%84%B8%ED%8A%B9%EB%A1%80%EC%A0%9C%ED%95%9C%EB%B2%95&mode=11",
+    "httpStatus": 200,
+    "bytes": 5848,
+    "sha256_16": "1afe792473cb4574",
+    "contentType": "text/html;charset=UTF-8",
+    "ok": true,
+    "use": "자녀장려금 3만 원 최소지급 보정(②), 근로장려금 규정 준용"
+   },
+   {
+    "key": "EITC-DECREE-100-6",
+    "calc": "eitc",
+    "title": "조세특례제한법 시행령 제100조의6(근로장려금 산정 등)",
+    "publisher": "법제처 국가법령정보센터",
+    "asOf": "시행 2026. 12. 3. [대통령령 제36902호]",
+    "url": "https://www.law.go.kr/lsLinkProc.do?joNo=010006&lsClsCd=L&lsNm=%EC%A1%B0%EC%84%B8%ED%8A%B9%EB%A1%80%EC%A0%9C%ED%95%9C%EB%B2%95+%EC%8B%9C%ED%96%89%EB%A0%B9&mode=11",
+    "httpStatus": 200,
+    "bytes": 7187,
+    "sha256_16": "492f010b7bfc810b",
+    "contentType": "text/html;charset=UTF-8",
+    "ok": true,
+    "use": "근로장려금산정표 = 별표 11 위임(⑤)"
+   },
+   {
+    "key": "EITC-DECREE-100-29",
+    "calc": "eitc",
+    "title": "조세특례제한법 시행령 제100조의29(자녀장려금의 산정 등)",
+    "publisher": "법제처 국가법령정보센터",
+    "asOf": "시행 2026. 12. 3. [대통령령 제36902호]",
+    "url": "https://www.law.go.kr/LSW/lsLinkProc.do?joNo=010029&lsNm=%EC%A1%B0%EC%84%B8%ED%8A%B9%EB%A1%80%EC%A0%9C%ED%95%9C%EB%B2%95+%EC%8B%9C%ED%96%89%EB%A0%B9&mode=11",
+    "httpStatus": 200,
+    "bytes": 4620,
+    "sha256_16": "9d4635b1c281d224",
+    "contentType": "text/html;charset=UTF-8",
+    "ok": true,
+    "use": "자녀장려금산정표 = 별표 11의2 위임"
+   },
+   {
+    "key": "EITC-BYL-11",
+    "calc": "eitc",
+    "title": "조세특례제한법 시행령 [별표 11] 근로장려금 산정표(제100조의6제5항 관련)",
+    "publisher": "법제처 국가법령정보센터",
+    "asOf": "개정 2025. 2. 28.",
+    "url": "https://www.law.go.kr/LSW/flDownload.do?bylClsCd=110201&flSeq=170016365",
+    "httpStatus": 200,
+    "bytes": 118428,
+    "sha256_16": "7f3089c1cd1490c0",
+    "contentType": "application/pdf;;charset=UTF-8",
+    "ok": true,
+    "use": "지급액 447구간 표 전체를 그대로 적재(단독 221행·홑벌이 324행·맞벌이 384행), 반기 35%·재산 50% 비고 확인"
+   },
+   {
+    "key": "EITC-BYL-11-2",
+    "calc": "eitc",
+    "title": "조세특례제한법 시행령 [별표 11의2] 자녀장려금 산정표(제100조의29제1항 관련)",
+    "publisher": "법제처 국가법령정보센터",
+    "asOf": "개정 2024. 2. 29.",
+    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170016391",
+    "httpStatus": 200,
+    "bytes": 65766,
+    "sha256_16": "f24083fdbcd41a0c",
+    "contentType": "application/pdf;;charset=UTF-8",
+    "ok": true,
+    "use": "자녀 1명당 금액 100구간 표 전체를 적재(홑벌이·맞벌이), 재산 50% 비고 확인"
+   },
+   {
+    "key": "EITC-NTS-GUIDE",
+    "calc": "eitc",
+    "title": "국세청 — 근로·자녀장려금 (신청자격·재산요건·업종별 조정률)",
+    "publisher": "국세청",
+    "asOf": "2026년 신청분 안내",
+    "url": "https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=7783&mi=2449",
+    "httpStatus": 200,
+    "bytes": 194629,
+    "sha256_16": "35941597b4c01379",
+    "contentType": "text/html;charset=UTF-8",
+    "ok": true,
+    "use": "가구원 구성 정의, 총소득·총급여액 등 구분, 재산 평가(간주전세금 55%), 지급 제외 유형"
+   },
+   {
+    "key": "EITC-NTS-PR-20260430",
+    "calc": "eitc",
+    "title": "일하는 가구에 최대 330만 원 지원 … 정기분 근로·자녀장려금 6월 1일까지 신청하세요 (보도참고자료)",
+    "publisher": "국세청",
+    "asOf": "2026. 4. 30.",
+    "url": "https://www.nts.go.kr/nts/na/ntt/selectNttInfo.do?nttSn=1350768",
+    "httpStatus": 200,
+    "bytes": 179701,
+    "sha256_16": "abc00f5618cff459",
+    "contentType": "text/html;charset=UTF-8",
+    "ok": true,
+    "use": "2025년 귀속 최대 지급액(165·285·330만 원), 최소 3만 원·자녀 1명당 50~100만 원, 신청·지급 일정"
+   },
+   {
+    "key": "EITC-NTS-LEAFLET-2026",
+    "calc": "eitc",
+    "title": "2026년 근로·자녀장려금 제도안내 리플릿",
+    "publisher": "국세청",
+    "asOf": "2026. 4. 28.",
+    "url": "https://www.nts.go.kr/nts/na/ntt/selectNttInfo.do?mi=2456&nttSn=1350718",
+    "httpStatus": 200,
+    "bytes": 190147,
+    "sha256_16": "66ce9421a127ea62",
+    "contentType": "text/html;charset=UTF-8",
+    "ok": true,
+    "use": "2026년 신청기간(정기 5/1~6/1, 기한 후 6/2~12/1, 반기 3/1~3/16·9/1~9/15), 소득·재산 기준 확인"
+   },
+   {
+    "key": "EITC-NABO-2026-187",
+    "calc": "eitc",
+    "title": "국회예산정책처 나보포커스 제187호 — 2026년 개정세법 심의 결과 및 주요 내용",
+    "publisher": "국회예산정책처",
+    "asOf": "2026. 12. 8.",
+    "url": "https://nabo.go.kr/board/file/down.do?fid=33319791",
+    "httpStatus": 200,
+    "bytes": 206841,
+    "sha256_16": "8f125fd17f8f111c",
+    "contentType": "application/pdf;charset=utf-8",
+    "ok": true,
+    "use": "2026. 12. 2. 국회 의결 근로장려금 확대(2027년 귀속: 소득기준 2,600·3,700·5,200만 원, 최대 180·310·360만 원) — 갱신 예고용"
+   },
+   {
+    "key": "INH-LAW-18-21",
+    "calc": "inheritance-tax",
+    "title": "상속세 및 증여세법 제18조(기초공제)·제21조(일괄공제)",
+    "publisher": "법제처 국가법령정보센터",
+    "asOf": "시행 2026. 1. 2. [법률 제21065호]",
+    "url": "https://www.law.go.kr/LSW/lsLinkProc.do?chrClsCd=010202&datClsCd=010102&gubun=admRul&joNo=001800000%5E002100000&lsNm=%EC%83%81%EC%86%8D%EC%84%B8+%EB%B0%8F+%EC%A6%9D%EC%97%AC%EC%84%B8%EB%B2%95&mode=10",
+    "httpStatus": 200,
+    "bytes": 5525,
+    "sha256_16": "24ec24729ab94892",
+    "contentType": "text/html;charset=UTF-8",
+    "ok": true,
+    "use": "기초공제 2억 원, 기초+인적 합계와 일괄공제 5억 원 중 큰 금액, 배우자 단독 상속 시 일괄공제 배제"
+   },
+   {
+    "key": "INH-LAW-19-22",
+    "calc": "inheritance-tax",
+    "title": "상속세 및 증여세법 제19조(배우자 상속공제)·제20조(그 밖의 인적공제)·제21조·제22조(금융재산 상속공제)",
+    "publisher": "법제처 국가법령정보센터",
+    "asOf": "시행 2026. 1. 2. [법률 제21065호]",
+    "url": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1027435327",
+    "httpStatus": 200,
+    "bytes": 27354,
+    "sha256_16": "2a775956a4f2a456",
+    "contentType": "text/html;charset=UTF-8",
+    "ok": true,
+    "use": "배우자 공제 한도 계산식(법정상속분×과세가액, 5억~30억)·5억 원 최소 공제(④), 자녀 5,000만 원·미성년 1,000만 원×19세까지 연수·65세 이상 5,000만 원, 금융재산 공제"
+   },
+   {
+    "key": "INH-LAW-25",
+    "calc": "inheritance-tax",
+    "title": "상속세 및 증여세법 제25조(상속세의 과세표준 및 과세최저한)",
+    "publisher": "법제처 국가법령정보센터",
+    "asOf": "시행 2026. 1. 2. [법률 제21065호]",
+    "url": "https://www.law.go.kr/LSW/lsLinkProc.do?joNo=002500&lsNm=%EC%83%81%EC%86%8D%EC%84%B8%EB%B0%8F%EC%A6%9D%EC%97%AC%EC%84%B8%EB%B2%95&mode=11",
+    "httpStatus": 200,
+    "bytes": 5016,
+    "sha256_16": "002a977bffea612c",
+    "contentType": "text/html;charset=UTF-8",
+    "ok": true,
+    "use": "과세표준 = 과세가액 − 상속공제 − 감정평가수수료, 과세표준 50만 원 미만 과세최저한(②)"
+   },
+   {
+    "key": "INH-LAW-26",
+    "calc": "inheritance-tax",
+    "title": "상속세 및 증여세법 제26조(상속세 세율)",
+    "publisher": "법제처 국가법령정보센터",
+    "asOf": "시행 2026. 1. 2. [법률 제21065호]",
+    "url": "https://www.law.go.kr/LSW/lsLinkProc.do?joNo=002600&lsClsCd=L&lsNm=%EC%83%81%EC%86%8D%EC%84%B8%EB%B0%8F%EC%A6%9D%EC%97%AC%EC%84%B8%EB%B2%95&mode=11",
+    "httpStatus": 200,
+    "bytes": 4663,
+    "sha256_16": "12f33487553e19c1",
+    "contentType": "text/html;charset=UTF-8",
+    "ok": true,
+    "use": "10~50% 5단계 초과누진세율 위임 조항"
+   },
+   {
+    "key": "INH-LAW-69",
+    "calc": "inheritance-tax",
+    "title": "상속세 및 증여세법 제69조(신고세액 공제)",
+    "publisher": "법제처 국가법령정보센터",
+    "asOf": "시행 2026. 1. 2. [법률 제21065호]",
+    "url": "https://www.law.go.kr/LSW/lsLinkProc.do?joNo=006900&lsNm=%EC%83%81%EC%86%8D%EC%84%B8%EB%B0%8F%EC%A6%9D%EC%97%AC%EC%84%B8%EB%B2%95&mode=11",
+    "httpStatus": 200,
+    "bytes": 5579,
+    "sha256_16": "0c151578dfac8745",
+    "contentType": "text/html;charset=UTF-8",
+    "ok": true,
+    "use": "기한 내 신고 시 산출세액의 3% 신고세액공제"
+   },
+   {
+    "key": "INH-NTS-FLOW",
+    "calc": "inheritance-tax",
+    "title": "국세청 — 상속세 계산 흐름(과세가액·상속공제·세율·세대생략 할증·세액공제)",
+    "publisher": "국세청",
+    "asOf": "2026년 확인",
+    "url": "https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=7720",
+    "httpStatus": 200,
+    "bytes": 163590,
+    "sha256_16": "f99247f0c24d2891",
+    "contentType": "text/html;charset=UTF-8",
+    "ok": true,
+    "use": "과세가액→상속공제→과세표준→세율→산출세액→세액공제 계산 순서"
+   },
+   {
+    "key": "INH-NTS-RATE",
+    "calc": "inheritance-tax",
+    "title": "국세청 — 상속세 세율표(과세표준·세율·누진공제)",
+    "publisher": "국세청",
+    "asOf": "2026년 확인",
+    "url": "https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=7957",
+    "httpStatus": 200,
+    "bytes": 154938,
+    "sha256_16": "21198c934637ff76",
+    "contentType": "text/html;charset=UTF-8",
+    "ok": true,
+    "use": "세율 10/20/30/40/50%와 누진공제 0·1,000만·6,000만·1억 6,000만·4억 6,000만 원"
+   },
+   {
+    "key": "INH-NTS-BOOK",
+    "calc": "inheritance-tax",
+    "title": "국세청 — 상속·증여 세금상식",
+    "publisher": "국세청",
+    "asOf": "2026년 확인",
+    "url": "https://www.nts.go.kr/comm/nttFileDownload.do?fileKey=4f287b9089ed975b51b1445287e90ab1",
+    "httpStatus": 200,
+    "bytes": 1828463,
+    "sha256_16": "c6248f4e1dd20974",
+    "contentType": "application-download",
+    "ok": true,
+    "use": "배우자+자녀 최소 10억 원 공제 예시(15억 원 주택·배우자 상속 시 14억 원 공제), 배우자 법정상속지분(자녀 1명 60%·2명 43%·3명 33%)"
+   },
+   {
+    "key": "INH-NTS-QNA-SPOUSE",
+    "calc": "inheritance-tax",
+    "title": "국세청 상담 Q&A — 배우자 상속공제",
+    "publisher": "국세청 (call.nts.go.kr)",
+    "asOf": "2026년 확인",
+    "url": "https://call.nts.go.kr/call/qna/selectQnaInfo.do?ctgId=CTG11673&mi=2060",
+    "httpStatus": 200,
+    "bytes": 60195,
+    "sha256_16": "21daa39b61ea7e37",
+    "contentType": "text/html;charset=UTF-8",
+    "ok": true,
+    "use": "배우자 공제액 = min(실제 상속액, (상속재산가액×법정상속분)−사전증여 과세표준, 30억 원), 한도 5억 미만이어도 5억 공제"
+   },
+   {
+    "key": "BRK-LAW-32",
+    "calc": "brokerage-fee",
+    "title": "공인중개사법 제32조(중개보수 등)",
+    "publisher": "법제처 국가법령정보센터",
+    "asOf": "시행 2026. 8. 28. [법률 제21409호]",
+    "url": "https://www.law.go.kr/LSW/lsLinkProc.do?joNo=003200&lsNm=%EA%B3%B5%EC%9D%B8%EC%A4%91%EA%B0%9C%EC%82%AC%EB%B2%95&mode=11",
+    "httpStatus": 200,
+    "bytes": 5802,
+    "sha256_16": "3b77590cca7b1ac1",
+    "contentType": "text/html;charset=UTF-8",
+    "ok": true,
+    "use": "주택 중개보수 한도는 국토교통부령 범위 안에서 시·도 조례로 정한다는 위임 근거(④)"
+   },
+   {
+    "key": "BRK-RULE-20",
+    "calc": "brokerage-fee",
+    "title": "공인중개사법 시행규칙 제20조(중개보수 및 실비의 한도 등)",
+    "publisher": "법제처 국가법령정보센터",
+    "asOf": "시행 2026. 8. 28. [국토교통부령 제1611호]",
+    "url": "https://www.law.go.kr/LSW/lsLinkProc.do?joNo=002000&lsNm=%EA%B3%B5%EC%9D%B8%EC%A4%91%EA%B0%9C%EC%82%AC%EB%B2%95+%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99&mode=11",
+    "httpStatus": 200,
+    "bytes": 8813,
+    "sha256_16": "ce188ff1aaa90a2c",
+    "contentType": "text/html;charset=UTF-8",
+    "ok": true,
+    "use": "중개의뢰인 쌍방 각각 한도(①), 중개사무소 소재지 시·도 조례 적용(③), 월세 거래금액 = 보증금+월차임×100, 5천만 원 미만이면 ×70(⑤)"
+   },
+   {
+    "key": "BRK-RULE-BYL-1",
+    "calc": "brokerage-fee",
+    "title": "공인중개사법 시행규칙 [별표 1] 주택 중개보수 상한요율(제20조제1항 관련)",
+    "publisher": "법제처 국가법령정보센터",
+    "asOf": "신설 2021. 10. 19.",
+    "url": "https://www.law.go.kr/LSW/flDownload.do?bylClsCd=110201&flSeq=141860807",
+    "httpStatus": 200,
+    "bytes": 48455,
+    "sha256_16": "33d7fa40bf978ddf",
+    "contentType": "application/pdf;;charset=UTF-8",
+    "ok": true,
+    "use": "매매·교환 6구간·임대차 6구간 상한요율(1천분율)과 한도액(25만·80만·20만·30만 원)"
+   },
+   {
+    "key": "BRK-SEOUL-ORD",
+    "calc": "brokerage-fee",
+    "title": "서울특별시 주택 중개보수 등에 관한 조례 [별표 1] 중개보수의 한도",
+    "publisher": "법제처 국가법령정보센터 (자치법규)",
+    "asOf": "시행 2022. 12. 30. [조례 제8585호]",
+    "url": "https://www.law.go.kr/LSW/ordinInfoR.do?ordinSeq=1773273",
+    "httpStatus": 200,
+    "bytes": 18968,
+    "sha256_16": "3097eb11dfc6f15d",
+    "contentType": "text/html;charset=UTF-8",
+    "ok": true,
+    "use": "서울시 조례 별표 1 = 시행규칙 별표 1과 동일한 요율·한도 확인"
+   },
+   {
+    "key": "BRK-SEOUL-LAND",
+    "calc": "brokerage-fee",
+    "title": "서울특별시 부동산정보광장 — 부동산 중개보수 요율표와 적용기준",
+    "publisher": "서울특별시",
+    "asOf": "2026년 확인",
+    "url": "https://land.seoul.go.kr/land/broker/brokerageCommission.do",
+    "httpStatus": 200,
+    "bytes": 97491,
+    "sha256_16": "cb38b6b7816c7149",
+    "contentType": "text/html; charset=utf-8",
+    "ok": true,
+    "use": "요율표 원문 대조, 부가가치세 별도, 중개보수는 쌍방 각각 부담, 적용기준 7항"
+   }
+  ],
+  "anchorChecks": [
+   {
+    "calc": "eitc",
+    "anchor": "국세청 보도참고자료(2026.4.30): 2025년 귀속 최대 단독 165만·홑벌이 285만·맞벌이 330만 / 자녀 1명당 50~100만 원",
+    "matches": true
+   },
+   {
+    "calc": "eitc",
+    "anchor": "조특법 시행령 별표 11 PDF 표 447행·별표 11의2 100행을 그대로 파싱해 적재(전 구간 연속·누락 0 확인)",
+    "matches": true
+   },
+   {
+    "calc": "inheritance-tax",
+    "anchor": "국세청 상속·증여 세금상식: 15억 원 주택·배우자+자녀1·배우자 상속 시 공제 14억 원 (TC1과 일치)",
+    "matches": true
+   },
+   {
+    "calc": "inheritance-tax",
+    "anchor": "국세청 세율표: 10/20/30/40/50%, 누진공제 0/1,000만/6,000만/1억6,000만/4억6,000만",
+    "matches": true
+   },
+   {
+    "calc": "brokerage-fee",
+    "anchor": "공인중개사법 시행규칙 별표 1·서울시 조례 별표 1: 매매 5억 200만 원, 매매 1억8천 80만 원(한도), 전세 3억 90만 원, 월세 500만/30만 → 2,600만 원 → 13만 원",
+    "matches": true
+   }
+  ]
+ },
+ "testResults": {
+  "executedAtKst": "2026-12-31 18:51 KST",
+  "engine": "Python 3.12 기준 엔진(engine.py) + dukpy(Duktape) JS logicJs 교차검산",
+  "jsRuntime": "dukpy 0.6.0",
+  "summary": {
+   "cases": 22,
+   "supplementary": 15,
+   "passed": 37,
+   "total": 37,
+   "toleranceWon": 0,
+   "jsCrossCheckMismatches": 0,
+   "pyExpectedMismatches": 0,
+   "mismatchDetails": []
+  },
+  "byCalculator": {
+   "eitc": {
+    "cases": 7,
+    "supplementary": 5,
+    "passed": 12
+   },
+   "inheritance-tax": {
+    "cases": 5,
+    "supplementary": 6,
+    "passed": 11
+   },
+   "brokerage-fee": {
+    "cases": 10,
+    "supplementary": 4,
+    "passed": 14
+   }
+  },
+  "results": [
+   {
+    "calculator": "eitc",
+    "kind": "case",
+    "id": "TC1",
+    "title": "단독가구, 총급여 1,000만 원",
+    "inputs": {
+     "household": "single",
+     "income": 10000000,
+     "otherIncome": 0,
+     "propertyValue": 50000000,
+     "children": 0,
+     "childTaxCredit": 0,
+     "late": false
+    },
+    "expected": {
+     "eitcRaw": 1524000,
+     "eitcAfterProperty": 1524000,
+     "eitcAfterLate": 1524000,
+     "eitc": 1524000,
+     "ctc": 0,
+     "total": 1524000,
+     "band": "decrease",
+     "propertyStatus": "ok"
+    },
+    "anchor": "별표 11 단독 1,000만~1,010만 원 = 1,524,000원",
+    "passed": true,
+    "toleranceWon": 0,
+    "jsMatched": true
+   },
+   {
+    "calculator": "eitc",
+    "kind": "case",
+    "id": "TC2",
+    "title": "홑벌이·자녀 1명, 총급여 1,500만 원·재산 2억 원(50% 감액)",
+    "inputs": {
+     "household": "singleEarner",
+     "income": 15000000,
+     "otherIncome": 0,
+     "propertyValue": 200000000,
+     "children": 1,
+     "childTaxCredit": 0,
+     "late": false
+    },
+    "expected": {
+     "eitcRaw": 2692000,
+     "eitcAfterProperty": 1346000,
+     "eitc": 1346000,
+     "ctcPerChild": 1000000,
+     "ctcGross": 1000000,
+     "ctcAfterProperty": 500000,
+     "ctc": 500000,
+     "total": 1846000,
+     "propertyStatus": "reduced50"
+    },
+    "anchor": "별표 11 홑벌이 1,500만~1,510만 원 2,692,000 → 50% 1,346,000 / 별표 11의2 1,000,000 → 50% 500,000",
+    "passed": true,
+    "toleranceWon": 0,
+    "jsMatched": true
+   },
+   {
+    "calculator": "eitc",
+    "kind": "case",
+    "id": "TC3",
+    "title": "맞벌이·자녀 2명, 총급여 3,000만 원",
+    "inputs": {
+     "household": "dual",
+     "income": 30000000,
+     "otherIncome": 0,
+     "propertyValue": 50000000,
+     "children": 2,
+     "childTaxCredit": 0,
+     "late": false
+    },
+    "expected": {
+     "eitcRaw": 1712000,
+     "eitc": 1712000,
+     "ctcPerChild": 945000,
+     "ctcGross": 1890000,
+     "ctc": 1890000,
+     "total": 3602000,
+     "band": "decrease"
+    },
+    "anchor": "별표 11 맞벌이 3,000만~3,010만 원 1,712,000 / 별표 11의2 맞벌이 945,000×2",
+    "passed": true,
+    "toleranceWon": 0,
+    "jsMatched": true
+   },
+   {
+    "calculator": "eitc",
+    "kind": "case",
+    "id": "TC4",
+    "title": "맞벌이·자녀 2명, 총급여 3,000만 원·기한 후 신청(95%)",
+    "inputs": {
+     "household": "dual",
+     "income": 30000000,
+     "otherIncome": 0,
+     "propertyValue": 50000000,
+     "children": 2,
+     "childTaxCredit": 0,
+     "late": true
+    },
+    "expected": {
+     "eitcAfterLate": 1626400,
+     "eitc": 1626400,
+     "ctcAfterLate": 1795500,
+     "ctc": 1795500,
+     "total": 3421900
+    },
+    "anchor": "§100의7②·§100의31① 95% 감액: 1,712,000×95%=1,626,400 / 1,890,000×95%=1,795,500",
+    "passed": true,
+    "toleranceWon": 0,
+    "jsMatched": true
+   },
+   {
+    "calculator": "eitc",
+    "kind": "case",
+    "id": "TC5",
+    "title": "단독가구, 총급여 2,185만 원 — 점감구간 최소지급 3만 원 보정",
+    "inputs": {
+     "household": "single",
+     "income": 21850000,
+     "otherIncome": 0,
+     "propertyValue": 50000000,
+     "children": 0,
+     "childTaxCredit": 0,
+     "late": false
+    },
+    "expected": {
+     "eitcRaw": 26000,
+     "eitc": 30000,
+     "ctc": 0,
+     "total": 30000,
+     "band": "decrease"
+    },
+    "anchor": "별표 11 단독 2,185만~2,188.19만 원 26,000 → §100의7③ 3만 원으로 결정",
+    "passed": true,
+    "toleranceWon": 0,
+    "jsMatched": true
+   },
+   {
+    "calculator": "eitc",
+    "kind": "case",
+    "id": "TC6",
+    "title": "홑벌이·자녀 1명·재산 2억 원 + 자녀세액공제 20만 원 차감",
+    "inputs": {
+     "household": "singleEarner",
+     "income": 15000000,
+     "otherIncome": 0,
+     "propertyValue": 200000000,
+     "children": 1,
+     "childTaxCredit": 200000,
+     "late": false
+    },
+    "expected": {
+     "ctcAfterProperty": 500000,
+     "ctcAfterLate": 500000,
+     "ctc": 300000,
+     "eitc": 1346000,
+     "total": 1646000
+    },
+    "anchor": "§100의30② 자녀세액공제 차감: 500,000−200,000=300,000",
+    "passed": true,
+    "toleranceWon": 0,
+    "jsMatched": true
+   },
+   {
+    "calculator": "eitc",
+    "kind": "case",
+    "id": "TC7",
+    "title": "홑벌이·자녀 1명, 총급여 1,500만 원·재산 1억 원(감액 없음)",
+    "inputs": {
+     "household": "singleEarner",
+     "income": 15000000,
+     "otherIncome": 0,
+     "propertyValue": 100000000,
+     "children": 1,
+     "childTaxCredit": 0,
+     "late": false
+    },
+    "expected": {
+     "eitcRaw": 2692000,
+     "eitc": 2692000,
+     "ctcPerChild": 1000000,
+     "ctc": 1000000,
+     "total": 3692000
+    },
+    "anchor": "감액 없음: 2,692,000 + 1,000,000",
+    "passed": true,
+    "toleranceWon": 0,
+    "jsMatched": true
+   },
+   {
+    "calculator": "eitc",
+    "kind": "supp",
+    "id": "SC1",
+    "title": "단독 총급여 5만 원 — 점증구간 최소지급 10만 원 보정",
+    "inputs": {
+     "household": "single",
+     "income": 50000,
+     "otherIncome": 0,
+     "propertyValue": 50000000,
+     "children": 0,
+     "childTaxCredit": 0,
+     "late": false
+    },
+    "expected": {
+     "eitcRaw": 29000,
+     "eitc": 100000,
+     "band": "increase"
+    },
+    "anchor": "별표 11 40,000~70,000 구간 29,000 → §100의7③ 점증구간 10만 원",
+    "passed": true,
+    "toleranceWon": 0,
+    "jsMatched": true
+   },
+   {
+    "calculator": "eitc",
+    "kind": "supp",
+    "id": "SC2",
+    "title": "단독 총급여 2,189만 원 — 산정표 끝(2,188.19만 원) 초과",
+    "inputs": {
+     "household": "single",
+     "income": 21890000,
+     "otherIncome": 0,
+     "propertyValue": 50000000,
+     "children": 0,
+     "childTaxCredit": 0,
+     "late": false
+    },
+    "expected": {
+     "eitcRaw": 0,
+     "eitc": 0,
+     "total": 0
+    },
+    "anchor": "별표 11 단독 표 끝 21,881,900 → 0",
+    "passed": true,
+    "toleranceWon": 0,
+    "jsMatched": true
+   },
+   {
+    "calculator": "eitc",
+    "kind": "supp",
+    "id": "SC3",
+    "title": "맞벌이 총급여 500만 원 — 맞벌이 표 시작(600만 원) 미만",
+    "inputs": {
+     "household": "dual",
+     "income": 5000000,
+     "otherIncome": 0,
+     "propertyValue": 50000000,
+     "children": 0,
+     "childTaxCredit": 0,
+     "late": false
+    },
+    "expected": {
+     "eitcRaw": 0,
+     "eitc": 0,
+     "total": 0,
+     "incomeOk": true
+    },
+    "anchor": "별표 11 맞벌이 6,000,000부터 시작 → 해당없음",
+    "passed": true,
+    "toleranceWon": 0,
+    "jsMatched": true
+   },
+   {
+    "calculator": "eitc",
+    "kind": "supp",
+    "id": "SC4",
+    "title": "단독 총급여 1,000만 원·재산 2억 4,000만 원 — 재산요건 초과",
+    "inputs": {
+     "household": "single",
+     "income": 10000000,
+     "otherIncome": 0,
+     "propertyValue": 240000000,
+     "children": 0,
+     "childTaxCredit": 0,
+     "late": false
+    },
+    "expected": {
+     "eitc": 0,
+     "ctc": 0,
+     "total": 0,
+     "propertyStatus": "ineligible"
+    },
+    "anchor": "§100의3①4호 2.4억 원 미만 → ineligible",
+    "passed": true,
+    "toleranceWon": 0,
+    "jsMatched": true
+   },
+   {
+    "calculator": "eitc",
+    "kind": "supp",
+    "id": "SC5",
+    "title": "단독 총급여 3,000만 원 — 소득요건 초과",
+    "inputs": {
+     "household": "single",
+     "income": 30000000,
+     "otherIncome": 0,
+     "propertyValue": 50000000,
+     "children": 0,
+     "childTaxCredit": 0,
+     "late": false
+    },
+    "expected": {
+     "eitc": 0,
+     "total": 0,
+     "incomeOk": false
+    },
+    "anchor": "2,200만 원 미만 요건 미충족 → 0",
+    "passed": true,
+    "toleranceWon": 0,
+    "jsMatched": true
+   },
+   {
+    "calculator": "inheritance-tax",
+    "kind": "case",
+    "id": "TC1",
+    "title": "배우자+자녀 1명, 상속재산 15억 원(배우자 9억 원 상속)",
+    "inputs": {
+     "estate": 1500000000,
+     "debt": 0,
+     "spouse": true,
+     "spouseReceived": 900000000,
+     "children": 1,
+     "minorYearsSum": 0,
+     "elderly": 0,
+     "financialAssets": 0,
+     "financialDebt": 0,
+     "appraisalFee": 0,
+     "filed": true
+    },
+    "expected": {
+     "taxableEstate": 1500000000,
+     "basicDeduction": 500000000,
+     "personalDeduction": 50000000,
+     "spouseCap": 900000000,
+     "spouseDeduction": 900000000,
+     "deductionsTotal": 1400000000,
+     "taxBase": 100000000,
+     "computedTax": 10000000,
+     "filingCredit": 300000,
+     "payable": 9700000,
+     "legalShare": "0.6000"
+    },
+    "anchor": "국세청 상속·증여 세금상식 예시(15억 원 주택, 배우자+자녀1, 배우자 상속 시 공제 14억 원)와 일치",
+    "passed": true,
+    "toleranceWon": 0,
+    "jsMatched": true
+   },
+   {
+    "calculator": "inheritance-tax",
+    "kind": "case",
+    "id": "TC2",
+    "title": "자녀 2명(성년), 상속재산 10억 원 — 일괄공제 5억",
+    "inputs": {
+     "estate": 1000000000,
+     "debt": 0,
+     "spouse": false,
+     "spouseReceived": 0,
+     "children": 2,
+     "minorYearsSum": 0,
+     "elderly": 0,
+     "financialAssets": 0,
+     "financialDebt": 0,
+     "appraisalFee": 0,
+     "filed": true
+    },
+    "expected": {
+     "deductionsTotal": 500000000,
+     "taxBase": 500000000,
+     "computedTax": 90000000,
+     "filingCredit": 2700000,
+     "payable": 87300000
+    },
+    "anchor": "일괄공제 5억 → 과표 5억 → 5억×20%−1,000만=9,000만 → 신고세액공제 3% 270만",
+    "passed": true,
+    "toleranceWon": 0,
+    "jsMatched": true
+   },
+   {
+    "calculator": "inheritance-tax",
+    "kind": "case",
+    "id": "TC3",
+    "title": "자녀 3명(성년1, 미성년 연수 합 17년), 상속재산 12억 원 — 기초+인적 5.2억",
+    "inputs": {
+     "estate": 1200000000,
+     "debt": 0,
+     "spouse": false,
+     "spouseReceived": 0,
+     "children": 3,
+     "minorYearsSum": 17,
+     "elderly": 0,
+     "financialAssets": 0,
+     "financialDebt": 0,
+     "appraisalFee": 0,
+     "filed": true
+    },
+    "expected": {
+     "personalDeduction": 320000000,
+     "basicDeduction": 520000000,
+     "deductionsTotal": 520000000,
+     "taxBase": 680000000,
+     "computedTax": 144000000,
+     "filingCredit": 4320000,
+     "payable": 139680000
+    },
+    "anchor": "2억+1.5억+1.7억=5.2억 > 5억 → 과표 6.8억 → 6.8억×30%−6,000만=1.44억",
+    "passed": true,
+    "toleranceWon": 0,
+    "jsMatched": true
+   },
+   {
+    "calculator": "inheritance-tax",
+    "kind": "case",
+    "id": "TC4",
+    "title": "배우자+자녀 2명, 30억 원·배우자 10억 원·금융재산 6억 원",
+    "inputs": {
+     "estate": 3000000000,
+     "debt": 0,
+     "spouse": true,
+     "spouseReceived": 1000000000,
+     "children": 2,
+     "minorYearsSum": 0,
+     "elderly": 0,
+     "financialAssets": 600000000,
+     "financialDebt": 0,
+     "appraisalFee": 0,
+     "filed": true
+    },
+    "expected": {
+     "spouseCap": 1285714285,
+     "spouseDeduction": 1000000000,
+     "financialDeduction": 120000000,
+     "deductionsTotal": 1620000000,
+     "taxBase": 1380000000,
+     "computedTax": 392000000,
+     "filingCredit": 11760000,
+     "payable": 380240000
+    },
+    "anchor": "법정상속분 3/7=0.4286 → 한도 12.857억, 실제 10억 / 금융재산 6억×20%=1.2억",
+    "passed": true,
+    "toleranceWon": 0,
+    "jsMatched": true
+   },
+   {
+    "calculator": "inheritance-tax",
+    "kind": "case",
+    "id": "TC5",
+    "title": "배우자 단독 상속, 상속재산 10억 원",
+    "inputs": {
+     "estate": 1000000000,
+     "debt": 0,
+     "spouse": true,
+     "spouseReceived": 1000000000,
+     "children": 0,
+     "minorYearsSum": 0,
+     "elderly": 0,
+     "financialAssets": 0,
+     "financialDebt": 0,
+     "appraisalFee": 0,
+     "filed": true
+    },
+    "expected": {
+     "spouseSole": true,
+     "basicDeduction": 200000000,
+     "spouseCap": 1000000000,
+     "spouseDeduction": 1000000000,
+     "deductionsTotal": 1000000000,
+     "taxBase": 0,
+     "payable": 0
+    },
+    "anchor": "§21② 일괄공제 배제 → 기본 2억 + 배우자 한도 10억 = 12억 → §24 한도 10억 → 과표 0",
+    "passed": true,
+    "toleranceWon": 0,
+    "jsMatched": true
+   },
+   {
+    "calculator": "inheritance-tax",
+    "kind": "supp",
+    "id": "SC1",
+    "title": "자녀 2명·10억 원, 기한 내 신고 안 함",
+    "inputs": {
+     "estate": 1000000000,
+     "debt": 0,
+     "spouse": false,
+     "spouseReceived": 0,
+     "children": 2,
+     "minorYearsSum": 0,
+     "elderly": 0,
+     "financialAssets": 0,
+     "financialDebt": 0,
+     "appraisalFee": 0,
+     "filed": false
+    },
+    "expected": {
+     "computedTax": 90000000,
+     "filingCredit": 0,
+     "payable": 90000000
+    },
+    "anchor": "§69① 신고세액공제 미적용",
+    "passed": true,
+    "toleranceWon": 0,
+    "jsMatched": true
+   },
+   {
+    "calculator": "inheritance-tax",
+    "kind": "supp",
+    "id": "SC2",
+    "title": "자녀 없음, 상속재산 5억 40만 원 — 과세표준 40만 원 < 50만 원",
+    "inputs": {
+     "estate": 500400000,
+     "debt": 0,
+     "spouse": false,
+     "spouseReceived": 0,
+     "children": 0,
+     "minorYearsSum": 0,
+     "elderly": 0,
+     "financialAssets": 0,
+     "financialDebt": 0,
+     "appraisalFee": 0,
+     "filed": true
+    },
+    "expected": {
+     "deductionsTotal": 500000000,
+     "taxBase": 0,
+     "computedTax": 0,
+     "payable": 0
+    },
+    "anchor": "§25② 과세최저한 50만 원",
+    "passed": true,
+    "toleranceWon": 0,
+    "jsMatched": true
+   },
+   {
+    "calculator": "inheritance-tax",
+    "kind": "supp",
+    "id": "SC3",
+    "title": "배우자+자녀 1명, 15억 원·채무 5억 원·배우자 4억 원 상속",
+    "inputs": {
+     "estate": 1500000000,
+     "debt": 500000000,
+     "spouse": true,
+     "spouseReceived": 400000000,
+     "children": 1,
+     "minorYearsSum": 0,
+     "elderly": 0,
+     "financialAssets": 0,
+     "financialDebt": 0,
+     "appraisalFee": 0,
+     "filed": true
+    },
+    "expected": {
+     "taxableEstate": 1000000000,
+     "spouseCap": 600000000,
+     "spouseDeduction": 500000000,
+     "deductionsTotal": 1000000000,
+     "taxBase": 0,
+     "payable": 0
+    },
+    "anchor": "과세가액 10억, §19④ 5억 최소 공제",
+    "passed": true,
+    "toleranceWon": 0,
+    "jsMatched": true
+   },
+   {
+    "calculator": "inheritance-tax",
+    "kind": "supp",
+    "id": "SC4",
+    "title": "금융재산 1억 5,000만 원(20%=3,000만 원)",
+    "inputs": {
+     "estate": 2000000000,
+     "debt": 0,
+     "spouse": false,
+     "spouseReceived": 0,
+     "children": 1,
+     "minorYearsSum": 0,
+     "elderly": 0,
+     "financialAssets": 150000000,
+     "financialDebt": 0,
+     "appraisalFee": 0,
+     "filed": true
+    },
+    "expected": {
+     "netFinancial": 150000000,
+     "financialDeduction": 30000000
+    },
+    "anchor": "§22 순금융재산 2천만 원 초과 → 20%",
+    "passed": true,
+    "toleranceWon": 0,
+    "jsMatched": true
+   },
+   {
+    "calculator": "inheritance-tax",
+    "kind": "supp",
+    "id": "SC5",
+    "title": "금융재산 15억 원(20%=3억 → 한도 2억 원)",
+    "inputs": {
+     "estate": 2000000000,
+     "debt": 0,
+     "spouse": false,
+     "spouseReceived": 0,
+     "children": 1,
+     "minorYearsSum": 0,
+     "elderly": 0,
+     "financialAssets": 1500000000,
+     "financialDebt": 0,
+     "appraisalFee": 0,
+     "filed": true
+    },
+    "expected": {
+     "netFinancial": 1500000000,
+     "financialDeduction": 200000000
+    },
+    "anchor": "§22 2억 원 한도",
+    "passed": true,
+    "toleranceWon": 0,
+    "jsMatched": true
+   },
+   {
+    "calculator": "inheritance-tax",
+    "kind": "supp",
+    "id": "SC6",
+    "title": "배우자+자녀 1명+65세 이상 1명, 16억 원·배우자 6억 원",
+    "inputs": {
+     "estate": 1600000000,
+     "debt": 0,
+     "spouse": true,
+     "spouseReceived": 600000000,
+     "children": 1,
+     "minorYearsSum": 0,
+     "elderly": 1,
+     "financialAssets": 0,
+     "financialDebt": 0,
+     "appraisalFee": 0,
+     "filed": true
+    },
+    "expected": {
+     "personalDeduction": 100000000,
+     "basicDeduction": 500000000,
+     "spouseCap": 960000000,
+     "spouseDeduction": 600000000,
+     "deductionsTotal": 1100000000,
+     "taxBase": 500000000,
+     "computedTax": 90000000,
+     "payable": 87300000
+    },
+    "anchor": "65세 이상 5,000만 원 공제 + 배우자 6억",
+    "passed": true,
+    "toleranceWon": 0,
+    "jsMatched": true
+   },
+   {
+    "calculator": "brokerage-fee",
+    "kind": "case",
+    "id": "TC1",
+    "title": "매매 5억 원",
+    "inputs": {
+     "dealType": "sale",
+     "price": 500000000,
+     "deposit": 0,
+     "monthlyRent": 0,
+     "agreedRatePct": null
+    },
+    "expected": {
+     "baseAmount": 500000000,
+     "ratePerThousand": 4,
+     "upperFee": 2000000,
+     "upperFeeWithVat": 2200000,
+     "upperFeeBothSides": 4000000,
+     "capApplied": false
+    },
+    "anchor": "서울시 요율표: 2억~9억 0.4% → 200만 원, 부가세 220만 원",
+    "passed": true,
+    "toleranceWon": 0,
+    "jsMatched": true
+   },
+   {
+    "calculator": "brokerage-fee",
+    "kind": "case",
+    "id": "TC2",
+    "title": "매매 1억 8,000만 원 — 한도액 80만 원 적용",
+    "inputs": {
+     "dealType": "sale",
+     "price": 180000000,
+     "deposit": 0,
+     "monthlyRent": 0,
+     "agreedRatePct": null
+    },
+    "expected": {
+     "baseAmount": 180000000,
+     "ratePerThousand": 5,
+     "capAmount": 800000,
+     "capApplied": true,
+     "upperFee": 800000,
+     "upperFeeWithVat": 880000
+    },
+    "anchor": "0.5% = 900,000 > 한도 80만 원 → 800,000",
+    "passed": true,
+    "toleranceWon": 0,
+    "jsMatched": true
+   },
+   {
+    "calculator": "brokerage-fee",
+    "kind": "case",
+    "id": "TC3",
+    "title": "매매 9억 원 — 9억 원 경계(위쪽 구간 0.5%)",
+    "inputs": {
+     "dealType": "sale",
+     "price": 900000000,
+     "deposit": 0,
+     "monthlyRent": 0,
+     "agreedRatePct": null
+    },
+    "expected": {
+     "ratePerThousand": 5,
+     "upperFee": 4500000,
+     "upperFeeWithVat": 4950000
+    },
+    "anchor": "별표 1: 9억 원 이상 12억 원 미만 1천분의 5 → 4,500,000",
+    "passed": true,
+    "toleranceWon": 0,
+    "jsMatched": true
+   },
+   {
+    "calculator": "brokerage-fee",
+    "kind": "case",
+    "id": "TC4",
+    "title": "전세 3억 원",
+    "inputs": {
+     "dealType": "jeonse",
+     "price": 300000000,
+     "deposit": 0,
+     "monthlyRent": 0,
+     "agreedRatePct": null
+    },
+    "expected": {
+     "baseAmount": 300000000,
+     "ratePerThousand": 3,
+     "upperFee": 900000,
+     "upperFeeWithVat": 990000
+    },
+    "anchor": "임대차 1억~6억 0.3% → 900,000, 부가세 990,000",
+    "passed": true,
+    "toleranceWon": 0,
+    "jsMatched": true
+   },
+   {
+    "calculator": "brokerage-fee",
+    "kind": "case",
+    "id": "TC5",
+    "title": "월세 보증금 1,000만 원·월 50만 원 — ×100 환산",
+    "inputs": {
+     "dealType": "monthly",
+     "price": 0,
+     "deposit": 10000000,
+     "monthlyRent": 500000,
+     "agreedRatePct": null
+    },
+    "expected": {
+     "baseAmount": 60000000,
+     "conversion": "x100",
+     "ratePerThousand": 4,
+     "upperFee": 240000,
+     "upperFeeWithVat": 264000
+    },
+    "anchor": "보증금+월세×100 = 6,000만 원 → 0.4% → 240,000",
+    "passed": true,
+    "toleranceWon": 0,
+    "jsMatched": true
+   },
+   {
+    "calculator": "brokerage-fee",
+    "kind": "case",
+    "id": "TC6",
+    "title": "월세 보증금 500만 원·월 30만 원 — ×70 환산",
+    "inputs": {
+     "dealType": "monthly",
+     "price": 0,
+     "deposit": 5000000,
+     "monthlyRent": 300000,
+     "agreedRatePct": null
+    },
+    "expected": {
+     "baseAmount": 26000000,
+     "conversion": "x70",
+     "ratePerThousand": 5,
+     "upperFee": 130000,
+     "upperFeeWithVat": 143000
+    },
+    "anchor": "×100 = 3,500만 원 < 5천만 원 → ×70 = 2,600만 원 → 0.5% → 130,000",
+    "passed": true,
+    "toleranceWon": 0,
+    "jsMatched": true
+   },
+   {
+    "calculator": "brokerage-fee",
+    "kind": "case",
+    "id": "TC7",
+    "title": "전세 9,000만 원 — 한도액 30만 원 적용",
+    "inputs": {
+     "dealType": "jeonse",
+     "price": 90000000,
+     "deposit": 0,
+     "monthlyRent": 0,
+     "agreedRatePct": null
+    },
+    "expected": {
+     "ratePerThousand": 4,
+     "capAmount": 300000,
+     "capApplied": true,
+     "upperFee": 300000
+    },
+    "anchor": "0.4% = 360,000 > 한도 300,000 → 300,000",
+    "passed": true,
+    "toleranceWon": 0,
+    "jsMatched": true
+   },
+   {
+    "calculator": "brokerage-fee",
+    "kind": "case",
+    "id": "TC8",
+    "title": "매매 8억 9,999만 9,999원 vs 9억 원 — 경계 요율 점프",
+    "inputs": {
+     "dealType": "sale",
+     "price": 899999999,
+     "deposit": 0,
+     "monthlyRent": 0,
+     "agreedRatePct": null
+    },
+    "expected": {
+     "baseAmount": 899999999,
+     "ratePerThousand": 4,
+     "upperFee": 3599999
+    },
+    "anchor": "8.9999억은 0.4% → floor(899,999,999×4/1000)=3,599,999 (9억 원이면 4,500,000)",
+    "passed": true,
+    "toleranceWon": 0,
+    "jsMatched": true
+   },
+   {
+    "calculator": "brokerage-fee",
+    "kind": "case",
+    "id": "TC9",
+    "title": "매매 5억 원·협의 요율 0.3%",
+    "inputs": {
+     "dealType": "sale",
+     "price": 500000000,
+     "deposit": 0,
+     "monthlyRent": 0,
+     "agreedRatePct": 0.3
+    },
+    "expected": {
+     "upperFee": 2000000,
+     "agreedFee": 1500000,
+     "agreedRateCapped": false
+    },
+    "anchor": "상한 0.4% 이내 협의 0.3% → 1,500,000",
+    "passed": true,
+    "toleranceWon": 0,
+    "jsMatched": true
+   },
+   {
+    "calculator": "brokerage-fee",
+    "kind": "case",
+    "id": "TC10",
+    "title": "매매 4,999만 9,999원 — 5천만 원 경계(한도 25만 원)",
+    "inputs": {
+     "dealType": "sale",
+     "price": 49999999,
+     "deposit": 0,
+     "monthlyRent": 0,
+     "agreedRatePct": null
+    },
+    "expected": {
+     "ratePerThousand": 6,
+     "capAmount": 250000,
+     "capApplied": true,
+     "upperFee": 250000
+    },
+    "anchor": "0.6% = 299,999 > 한도 250,000 → 250,000",
+    "passed": true,
+    "toleranceWon": 0,
+    "jsMatched": true
+   },
+   {
+    "calculator": "brokerage-fee",
+    "kind": "supp",
+    "id": "SC1",
+    "title": "전세 12억 원 — 12억 원 경계 0.5%",
+    "inputs": {
+     "dealType": "jeonse",
+     "price": 1200000000,
+     "deposit": 0,
+     "monthlyRent": 0,
+     "agreedRatePct": null
+    },
+    "expected": {
+     "ratePerThousand": 5,
+     "upperFee": 6000000
+    },
+    "anchor": "12억 원은 위쪽 구간 1천분의 5 → 6,000,000",
+    "passed": true,
+    "toleranceWon": 0,
+    "jsMatched": true
+   },
+   {
+    "calculator": "brokerage-fee",
+    "kind": "supp",
+    "id": "SC2",
+    "title": "매매 15억 원 — 15억 원 경계 0.7%",
+    "inputs": {
+     "dealType": "sale",
+     "price": 1500000000,
+     "deposit": 0,
+     "monthlyRent": 0,
+     "agreedRatePct": null
+    },
+    "expected": {
+     "ratePerThousand": 7,
+     "upperFee": 10500000
+    },
+    "anchor": "15억 원 이상 1천분의 7 → 10,500,000",
+    "passed": true,
+    "toleranceWon": 0,
+    "jsMatched": true
+   },
+   {
+    "calculator": "brokerage-fee",
+    "kind": "supp",
+    "id": "SC3",
+    "title": "월세 보증금 1,000만 원·월 40만 원 — ×100 합계 정확히 5,000만 원",
+    "inputs": {
+     "dealType": "monthly",
+     "price": 0,
+     "deposit": 10000000,
+     "monthlyRent": 400000,
+     "agreedRatePct": null
+    },
+    "expected": {
+     "baseAmount": 50000000,
+     "conversion": "x100",
+     "ratePerThousand": 4,
+     "upperFee": 200000
+    },
+    "anchor": "5,000만 원 미만이 아니므로 ×100 → 0.4% → 200,000",
+    "passed": true,
+    "toleranceWon": 0,
+    "jsMatched": true
+   },
+   {
+    "calculator": "brokerage-fee",
+    "kind": "supp",
+    "id": "SC4",
+    "title": "매매 5억 원·협의 요율 0.6%(상한 초과 입력)",
+    "inputs": {
+     "dealType": "sale",
+     "price": 500000000,
+     "deposit": 0,
+     "monthlyRent": 0,
+     "agreedRatePct": 0.6
+    },
+    "expected": {
+     "upperFee": 2000000,
+     "agreedFee": 2000000,
+     "agreedRateCapped": true
+    },
+    "anchor": "상한 0.4%로 절단 → 2,000,000, agreedRateCapped=true",
+    "passed": true,
+    "toleranceWon": 0,
+    "jsMatched": true
+   }
+  ]
+ },
+ "pushedFiles": [
+  "data/dpick-calc-omni-pack1-20261231.json",
+  "data/dpick-calc-omni-pack1-20261231.md"
+ ],
+ "compliance": {
+  "checkedAtKst": "2026-12-31 18:53 KST",
+  "forbiddenWordsChecked": [
+   "최저가",
+   "모모",
+   "지니",
+   "유나",
+   "강비서",
+   "김비서",
+   "챗지피티",
+   "제미나이",
+   "클로드",
+   "AI 도움",
+   "AI가 ",
+   "AI를",
+   "AI로"
+  ],
+  "forbiddenHitsByWord": {},
+  "forbiddenWordHitsTotal": 0,
+  "piiPatternHits": {
+   "email": 0,
+   "phone_kr": 0,
+   "rrc": 0
+  },
+  "piiTotal": 0,
+  "piiPatternsChecked": [
+   "email",
+   "phone_kr",
+   "rrc"
+  ],
+  "note": "최종 JSON(logicJs·compliance 블록 제외 텍스트) + MD 본문 전체 스캔. logicJs는 산정표 숫자 배열만 포함."
+ }
+}
