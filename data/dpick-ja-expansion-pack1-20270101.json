@@ -1,0 +1,4563 @@
+{
+  "schema": "dpick-i18n-expansion-pack/v1",
+  "kind": "ja-search-expansion-pack-1",
+  "packId": "dpick-ja-expansion-pack1-20270101",
+  "version": "2027-01-01.1",
+  "generatedAt": "2027-01-01T04:20:07+09:00",
+  "generatedAtKst": "2027-01-01 04:20 KST",
+  "asOfDate": "2027-01-01",
+  "site": "https://dpick.net",
+  "locale": "ja",
+  "visibility": "public staging — modu-kr/dpick-assets main data/ 추가 전용 (라이브·data/manifest.json 무변경)",
+  "brief": "handoffs/🇯🇵-다국어-1순위-일본어-ja-검색-확장-1차-팩-스테이징/plan.md",
+  "sourceAudit": {
+    "path": "tmpwork/dpick-i18n-seo-audit-20261231.md",
+    "items": [
+      "P0-1",
+      "P0-2",
+      "P1-1",
+      "P1-2",
+      "P2-1",
+      "P2-3"
+    ],
+    "summary": "8개 로케일(ja·zh·lo·km·fr·ru·vi·mn)이 홈1+피클3=4 URL뿐인 P0-1을 ja 1순위로 확장. ja 페이지를 넣을 때 같은 커밋에서 바꿔야 하는 hreflang·sitemap xhtml:link·mp-langbar·/ja/ 홈 링크 4종을 스니펫으로 포함."
+  },
+  "liveBaseline": {
+    "checkedAtKst": "2027-01-01 04:20 KST",
+    "method": "GET/HEAD, User-Agent: Mozilla/5.0 (dpick-ja-pack-research) — read-only",
+    "liveBuildMarker": "v20261230a193",
+    "jaHome": {
+      "url": "https://dpick.net/ja/",
+      "httpStatus": 200,
+      "bytes": 94626,
+      "htmlLang": "ja",
+      "canonical": "https://dpick.net/ja/",
+      "hreflangLines": 12,
+      "title": "DPick（ディピック）— 今日の話題・ホットディール・今日のショッピングランキング100・DPickマガジン・金融計算機",
+      "mainGuideLinks": 0,
+      "footerGuidesKoreanHrefs": 8,
+      "footerGuideLabels": [
+        "韓国 1か月生活費計算",
+        "韓国eSIM比較",
+        "仁川空港→ソウル 交通・交通カード",
+        "韓国 旅行者保険",
+        "韓国 最初の90日チェックリスト",
+        "仁川空港→ソウル移動ガイド",
+        "韓国ショッピング・タックスリファンド",
+        "韓国コンビニガイド"
+      ]
+    },
+    "sitemapXml": {
+      "url": "https://dpick.net/sitemap.xml",
+      "urlBlocks": 640,
+      "guideBlocksPlanned": 27,
+      "guideBlocksHreflang": [
+        "ko",
+        "th",
+        "en",
+        "x-default"
+      ],
+      "guideBlocksWithJa": 0
+    },
+    "sitemapIndex": {
+      "url": "https://dpick.net/sitemap-index.xml",
+      "sitemaps": [
+        "sitemap.xml",
+        "sitemap-detail-groceries.xml",
+        "sitemap-detail-scholarship.xml",
+        "sitemap-detail-realestate.xml",
+        "sitemap-detail-culture.xml"
+      ]
+    },
+    "existingGuideUrls": {
+      "total": 27,
+      "http200": 27,
+      "allOk": true
+    },
+    "targetJaUrls": {
+      "total": 9,
+      "http404": 9,
+      "all404": true
+    },
+    "liveDefectsObserved": {
+      "jsonLdImageDoubledPath": {
+        "pages": [
+          "live/en_calc_living-cost.html",
+          "live/en_incheon-airport-to-seoul.html",
+          "live/en_korea-convenience-store-guide.html",
+          "live/en_korea-shopping-tax-refund.html",
+          "live/en_start-korea.html",
+          "live/ko_calc_living-cost.html",
+          "live/th_calc_living-cost.html"
+        ],
+        "uniqueUrls": 10,
+        "http404": 10,
+        "fixedPathHttp200": 10,
+        "note": "Article JSON-LD image가 /assets/img/articles/assets/img/... 이중 경로. 단일 경로로 고치면 10/10 200."
+      }
+    }
+  },
+  "targets": [
+    {
+      "order": 1,
+      "slug": "esim-korea",
+      "jaPath": "/ja/esim-korea",
+      "jaUrl": "https://dpick.net/ja/esim-korea",
+      "koUrl": "https://dpick.net/esim-korea",
+      "enUrl": "https://dpick.net/en/esim-korea",
+      "thUrl": "https://dpick.net/th/esim-korea",
+      "sourcePaths": {
+        "ko": "/esim-korea",
+        "en": "/en/esim-korea",
+        "th": "/th/esim-korea"
+      },
+      "priority": 0.9,
+      "changefreq": "monthly",
+      "phase": "phase1",
+      "footerLabel": "韓国eSIM比較"
+    },
+    {
+      "order": 2,
+      "slug": "incheon-airport-to-seoul",
+      "jaPath": "/ja/incheon-airport-to-seoul",
+      "jaUrl": "https://dpick.net/ja/incheon-airport-to-seoul",
+      "koUrl": "https://dpick.net/incheon-airport-to-seoul",
+      "enUrl": "https://dpick.net/en/incheon-airport-to-seoul",
+      "thUrl": "https://dpick.net/th/incheon-airport-to-seoul",
+      "sourcePaths": {
+        "ko": "/incheon-airport-to-seoul",
+        "en": "/en/incheon-airport-to-seoul",
+        "th": "/th/incheon-airport-to-seoul"
+      },
+      "priority": 0.8,
+      "changefreq": "monthly",
+      "phase": "phase1",
+      "footerLabel": "仁川空港→ソウル移動ガイド"
+    },
+    {
+      "order": 3,
+      "slug": "korea-convenience-store-guide",
+      "jaPath": "/ja/korea-convenience-store-guide",
+      "jaUrl": "https://dpick.net/ja/korea-convenience-store-guide",
+      "koUrl": "https://dpick.net/korea-convenience-store-guide",
+      "enUrl": "https://dpick.net/en/korea-convenience-store-guide",
+      "thUrl": "https://dpick.net/th/korea-convenience-store-guide",
+      "sourcePaths": {
+        "ko": "/korea-convenience-store-guide",
+        "en": "/en/korea-convenience-store-guide",
+        "th": "/th/korea-convenience-store-guide"
+      },
+      "priority": 0.8,
+      "changefreq": "monthly",
+      "phase": "phase1",
+      "footerLabel": "韓国コンビニガイド"
+    },
+    {
+      "order": 4,
+      "slug": "korea-shopping-tax-refund",
+      "jaPath": "/ja/korea-shopping-tax-refund",
+      "jaUrl": "https://dpick.net/ja/korea-shopping-tax-refund",
+      "koUrl": "https://dpick.net/korea-shopping-tax-refund",
+      "enUrl": "https://dpick.net/en/korea-shopping-tax-refund",
+      "thUrl": "https://dpick.net/th/korea-shopping-tax-refund",
+      "sourcePaths": {
+        "ko": "/korea-shopping-tax-refund",
+        "en": "/en/korea-shopping-tax-refund",
+        "th": "/th/korea-shopping-tax-refund"
+      },
+      "priority": 0.8,
+      "changefreq": "monthly",
+      "phase": "phase1",
+      "footerLabel": "韓国ショッピング・タックスリファンド"
+    },
+    {
+      "order": 5,
+      "slug": "korea-grand-sale-2027",
+      "jaPath": "/ja/korea-grand-sale-2027",
+      "jaUrl": "https://dpick.net/ja/korea-grand-sale-2027",
+      "koUrl": "https://dpick.net/korea-grand-sale-2027",
+      "enUrl": "https://dpick.net/en/korea-grand-sale-2027",
+      "thUrl": "https://dpick.net/th/korea-grand-sale-2027",
+      "sourcePaths": {
+        "ko": "/korea-grand-sale-2027",
+        "en": "/en/korea-grand-sale-2027",
+        "th": "/th/korea-grand-sale-2027"
+      },
+      "priority": 0.9,
+      "changefreq": "monthly",
+      "phase": "phase1",
+      "footerLabel": "2027 コリアグランドセール"
+    },
+    {
+      "order": 6,
+      "slug": "calc/living-cost",
+      "jaPath": "/ja/calc/living-cost",
+      "jaUrl": "https://dpick.net/ja/calc/living-cost",
+      "koUrl": "https://dpick.net/calc/living-cost",
+      "enUrl": "https://dpick.net/en/calc/living-cost",
+      "thUrl": "https://dpick.net/th/calc/living-cost",
+      "sourcePaths": {
+        "ko": "/calc/living-cost",
+        "en": "/en/calc/living-cost",
+        "th": "/th/calc/living-cost"
+      },
+      "priority": 0.9,
+      "changefreq": "monthly",
+      "phase": "phase1",
+      "footerLabel": "韓国 1か月生活費計算"
+    },
+    {
+      "order": 7,
+      "slug": "korea-transport",
+      "jaPath": "/ja/korea-transport",
+      "jaUrl": "https://dpick.net/ja/korea-transport",
+      "koUrl": "https://dpick.net/korea-transport",
+      "enUrl": "https://dpick.net/en/korea-transport",
+      "thUrl": "https://dpick.net/th/korea-transport",
+      "sourcePaths": {
+        "ko": "/korea-transport",
+        "en": "/en/korea-transport",
+        "th": "/th/korea-transport"
+      },
+      "priority": 0.9,
+      "changefreq": "monthly",
+      "phase": "phase1b",
+      "footerLabel": "仁川空港→ソウル 交通・交通カード"
+    },
+    {
+      "order": 8,
+      "slug": "start-korea",
+      "jaPath": "/ja/start-korea",
+      "jaUrl": "https://dpick.net/ja/start-korea",
+      "koUrl": "https://dpick.net/start-korea",
+      "enUrl": "https://dpick.net/en/start-korea",
+      "thUrl": "https://dpick.net/th/start-korea",
+      "sourcePaths": {
+        "ko": "/start-korea",
+        "en": "/en/start-korea",
+        "th": "/th/start-korea"
+      },
+      "priority": 0.8,
+      "changefreq": "monthly",
+      "phase": "phase1b",
+      "footerLabel": "韓国 最初の90日チェックリスト"
+    },
+    {
+      "order": 9,
+      "slug": "korea-travel-insurance",
+      "jaPath": "/ja/korea-travel-insurance",
+      "jaUrl": "https://dpick.net/ja/korea-travel-insurance",
+      "koUrl": "https://dpick.net/korea-travel-insurance",
+      "enUrl": "https://dpick.net/en/korea-travel-insurance",
+      "thUrl": "https://dpick.net/th/korea-travel-insurance",
+      "sourcePaths": {
+        "ko": "/korea-travel-insurance",
+        "en": "/en/korea-travel-insurance",
+        "th": "/th/korea-travel-insurance"
+      },
+      "priority": 0.8,
+      "changefreq": "monthly",
+      "phase": "phase1b",
+      "footerLabel": "韓国 旅行者保険"
+    }
+  ],
+  "guides": [
+    {
+      "order": 1,
+      "slug": "esim-korea",
+      "jaPath": "/ja/esim-korea",
+      "canonicalUrl": "https://dpick.net/ja/esim-korea",
+      "sourcePaths": {
+        "ko": "/esim-korea",
+        "en": "/en/esim-korea",
+        "th": "/th/esim-korea"
+      },
+      "priority": 0.9,
+      "footerLabel": "韓国eSIM比較",
+      "phase": "phase1",
+      "searchIntent": "韓国旅行のデータ通信（eSIM・空港SIM・010番号・長期滞在MVNO）の料金比較と設定",
+      "targetKeywords": [
+        "韓国 eSIM",
+        "韓国 eSIM 比較",
+        "Airalo 韓国",
+        "Ubigi 韓国",
+        "仁川空港 SIM",
+        "韓国 SIM 料金",
+        "韓国 MVNO 外国人"
+      ],
+      "sourceCheckedAt": "2026-12-21",
+      "images": [
+        "https://dpick.net/assets/img/articles/dpick-money-20261221-esim-01a.webp",
+        "https://dpick.net/assets/img/articles/dpick-money-20261221-esim-01b.webp"
+      ],
+      "seo": {
+        "title": "韓国eSIM比較2026 — Airalo・Ubigi・空港SIMの料金と設定 | DPick",
+        "description": "韓国向けeSIMの料金を2026年12月21日時点の公式ページで比較。Airalo 5GB/7日10ドル、Ubigi 10GB/7日12ドル、通信3社の空港SIMは7日35,000ウォン。速度制限（FUP）の違い、010番号の可否、設定と開通の手順までまとめました。",
+        "keywords": [
+          "韓国 eSIM",
+          "韓国 eSIM 比較",
+          "Airalo 韓国",
+          "Ubigi 韓国",
+          "仁川空港 SIM",
+          "韓国 SIM 料金",
+          "韓国 MVNO 外国人"
+        ],
+        "robots": "index, follow, max-image-preview:large",
+        "htmlLang": "ja",
+        "ogLocale": "ja_JP",
+        "ogLocaleAlternates": [
+          "ko_KR",
+          "th_TH",
+          "en_US"
+        ],
+        "ogType": "article",
+        "ogImage": "https://dpick.net/assets/img/articles/dpick-money-20261221-esim-01a.webp",
+        "ogImageAlt": "仁川空港でスマートフォンの通信を確認する旅行者のイメージ（演出用の画像）",
+        "articleSection": "旅行",
+        "inLanguage": "ja-JP",
+        "datePublished": "2027-01-01T09:00:00+09:00",
+        "dateModified": "2027-01-01T09:00:00+09:00"
+      },
+      "h1": "韓国eSIM比較2026：Airalo・Ubigi・空港SIMの料金と設定",
+      "breadcrumb": {
+        "home": "DPick ホーム",
+        "current": "韓国eSIM比較"
+      },
+      "lead": [
+        "韓国旅行のデータ通信は、空港カウンターに寄らずに使えるeSIMが便利です。2026年12月21日時点の公式ページで、Airalo・UbigiのeSIM、SKT・KT・LG U+の空港プリペイドSIM、外国人も申し込めるMVNOの月額プランを比べました。",
+        "地図・メッセージ・ビデオ通話だけならeSIM、韓国の010番号（電話番号）が必要なら通信3社の空港商品、というのが基本の選び方です。"
+      ],
+      "keyPoints": [
+        "7日間のデータ専用：Airalo 5GBが10ドル（約13,500ウォン）、Ubigi 10GBが12ドル（約16,200ウォン）。通信3社の空港SIMは7日間のLTEデータで35,000ウォン（参考レート1ドル＝1,350ウォン）。",
+        "010番号（通話・SMS）が必要なら、SKT（2日12,000ウォン〜、ロイヤルパレスパスは3日18,000ウォン・7日35,000ウォン）、KT Data & Voice（3日23,500ウォン・通話約60分付き）、LG U+ Data + Voice（7日35,000ウォン・通話は別途チャージ）を比較。",
+        "無制限プランの速度制限（FUP）は各社で違います。Airaloは1日3GB超過後1Mbps（24時間ごとにリセット）、Ubigiは7日25GB・30日60GB超過後2Mbps、KTは1日11GB超過後5Mbps。",
+        "AiraloとUbigiはQRコード/eSIMのみで、空港カウンターはなく、パスポートや外国人登録証（ARC）も不要。通信3社は仁川空港第1・第2ターミナルに24時間のカウンターがあります。",
+        "外国人登録証（ARC）を受け取ったあとはMVNOの月額プランが安くなります。U+ U Mobile 4GBが7,500ウォン、kt M Mobile 10GBが10,400ウォン、外国人専用のTplus 7GB+3Mbpsが13,900ウォン。",
+        "eSIMでは、韓国の銀行や行政の本人確認に使うSMSを受け取れません（通信3社の旅行者向け商品も同じ）。購入前に端末のeSIM（EID）対応とSIMロックの有無を確認してください。"
+      ],
+      "atAGlance": {
+        "caption": "ひと目でわかるポイント",
+        "rows": [
+          [
+            "このページでわかること",
+            "eSIMと空港SIM、MVNO月額プランの料金・速度制限・010番号の可否・設定手順"
+          ],
+          [
+            "確認日",
+            "2026年12月21日（Airalo・Ubigi・SKT・KT・LG U+の公式ページ）"
+          ],
+          [
+            "7日間のデータ専用プラン",
+            "Airalo 5GB 10ドル（約13,500ウォン）／Ubigi 10GB 12ドル（約16,200ウォン）"
+          ],
+          [
+            "010番号が必要なとき",
+            "通信3社の空港プリペイドSIM（7日35,000ウォン前後）"
+          ],
+          [
+            "長期滞在",
+            "ARC取得後にMVNO月額プラン（7,500ウォンから）"
+          ]
+        ]
+      },
+      "body": [
+        {
+          "type": "h2",
+          "text": "どれを選ぶ？3つの場面で判断"
+        },
+        {
+          "type": "p",
+          "text": "1〜10日の旅行で地図・メッセージ・ビデオ通話だけなら、AiraloとUbigiのeSIMが通信3社の空港プランより安く済みます。7日間でAiralo 5GBは10ドル（約13,500ウォン）、Ubigi 10GBは12ドル（約16,200ウォン）、通信3社の7日間LTEデータは35,000ウォンです。eSIMは空港カウンターに寄る必要も、ARCも要りません。"
+        },
+        {
+          "type": "p",
+          "text": "韓国の010番号で電話や予約のSMSを受けたいなら通信3社の商品を選びます。SKTは2日プラン（12,000ウォン）から通話とSMSが付き、3日からロイヤルパレスパスが加わります。KT Data & Voiceは通話約60分込みですが、空港のローミングセンターで購入します。LG U+ Data + VoiceはデータeSIMと同じ料金で、通話は別途チャージします。"
+        },
+        {
+          "type": "p",
+          "text": "90日を超えて滞在し、外国人登録証（ARC）を受け取ったら、MVNOの月額プランがぐっと安くなります。U+ U Mobile 4GB 7,500ウォン、kt M Mobile 10GB 10,400ウォン、外国人専用のTplus 7GB+3Mbps 13,900ウォン。ARCが届く前は、パスポートだけで申し込めるKT LTE Welcome Prepaid（30日35,000ウォン〜）が使えます。"
+        },
+        {
+          "type": "table",
+          "header": [
+            "プラン",
+            "データ・速度制限",
+            "期間",
+            "公式料金",
+            "ウォン目安",
+            "010番号",
+            "受け取り",
+            "ARC"
+          ],
+          "rows": [
+            [
+              "Airalo 5GB",
+              "5GB",
+              "7日",
+              "10.00ドル",
+              "約13,500",
+              "なし（データ専用）",
+              "QR/eSIM",
+              "不要"
+            ],
+            [
+              "Airalo 10GB",
+              "10GB",
+              "7日",
+              "15.00ドル",
+              "約20,250",
+              "なし",
+              "QR/eSIM",
+              "不要"
+            ],
+            [
+              "Airalo 10GB",
+              "10GB",
+              "30日",
+              "19.00ドル",
+              "約25,650",
+              "なし",
+              "QR/eSIM",
+              "不要"
+            ],
+            [
+              "Airalo 無制限",
+              "無制限・1日3GB超で1Mbps",
+              "7日",
+              "22.00ドル",
+              "約29,700",
+              "なし",
+              "QR/eSIM",
+              "不要"
+            ],
+            [
+              "Airalo 無制限",
+              "無制限・1日3GB超で1Mbps",
+              "30日",
+              "59.00ドル",
+              "約79,650",
+              "なし",
+              "QR/eSIM",
+              "不要"
+            ],
+            [
+              "Ubigi 10GB",
+              "10GB",
+              "7日",
+              "12.00ドル",
+              "約16,200",
+              "なし",
+              "QR/eSIM",
+              "不要"
+            ],
+            [
+              "Ubigi 10GB",
+              "10GB",
+              "30日",
+              "14.00ドル",
+              "約18,900",
+              "なし",
+              "QR/eSIM",
+              "不要"
+            ],
+            [
+              "Ubigi 25GB",
+              "25GB",
+              "30日",
+              "25.00ドル",
+              "約33,750",
+              "なし",
+              "QR/eSIM",
+              "不要"
+            ],
+            [
+              "Ubigi 無制限",
+              "無制限・25GB超で2Mbps",
+              "7日",
+              "25.00ドル",
+              "約33,750",
+              "なし",
+              "QR/eSIM",
+              "不要"
+            ],
+            [
+              "Ubigi 無制限",
+              "無制限・60GB超で2Mbps",
+              "30日",
+              "49.00ドル",
+              "約66,150",
+              "なし",
+              "QR/eSIM",
+              "不要"
+            ],
+            [
+              "SKT LTE ロイヤルパレスパス",
+              "無制限LTE（最大100Mbps）",
+              "7日",
+              "35,000ウォン",
+              "—",
+              "あり（着信無料・通話はチャージ）",
+              "eSIMまたは空港カウンター",
+              "不要"
+            ],
+            [
+              "KT Data eSIM",
+              "無制限（1日11GB超で5Mbps）",
+              "7日",
+              "35,000ウォン",
+              "—",
+              "なし（データ専用）",
+              "QR/eSIMまたは空港ローミングセンター",
+              "不要"
+            ],
+            [
+              "KT Data & Voice eSIM",
+              "無制限（1日11GB超で5Mbps）",
+              "7日",
+              "40,500ウォン",
+              "—",
+              "あり（通話約60分込み）",
+              "空港ローミングセンターで購入",
+              "不要"
+            ],
+            [
+              "LG U+ LTE Data eSIM",
+              "無制限LTE",
+              "7日",
+              "35,000ウォン",
+              "—",
+              "なし",
+              "QR/eSIM",
+              "不要"
+            ]
+          ]
+        },
+        {
+          "type": "note",
+          "text": "参考レートは1ドル＝1,350ウォン（DPick独自の目安で、カード会社の請求レートとは異なります）。通信3社のLTE料金はほぼ同じで、1日6,500・2日12,000・3日18,000・5日27,500・7日35,000・10日38,500・15日55,000・30日71,500ウォン。LG U+ eSIMには1日プランがありません。"
+        },
+        {
+          "type": "h2",
+          "text": "AiraloとUbigi — 料金と無制限プランの速度制限"
+        },
+        {
+          "type": "p",
+          "text": "Airaloの韓国プランはSK回線で、無制限プランは3・5・7・10・15・30日、容量固定プランは1GB〜50GB。無制限は1日3GBを超えると1Mbpsに落ち、24時間ごとにリセットされます。テザリングの台数制限はありません。容量固定は1GB/3日4ドル〜50GB/30日45ドルです。"
+        },
+        {
+          "type": "p",
+          "text": "Ubigiの韓国プランはLG U+とSKテレコム回線で、1GB/7日3ドル〜25GB/30日25ドル。無制限は7日25GBまたは30日60GBを超えると2Mbpsに落ちます。現地で端末がネットワークにつながると自動で有効になる「Smart Start」方式で、テザリングも全プランに含まれます。"
+        },
+        {
+          "type": "p",
+          "text": "両社ともデータ専用で、韓国の電話番号は発行されません。購入前に、端末がeSIM（EID）に対応しているか、SIMロックがかかっていないかを確認してください。"
+        },
+        {
+          "type": "h2",
+          "text": "通信3社の空港SIM — 010番号が必要なとき"
+        },
+        {
+          "type": "p",
+          "text": "SKT・KT・LG U+は外国人旅行者向けのプリペイドeSIMとUSIMを販売しています。3社ともパスポートだけで買え、ARCは不要です。仁川空港は第1・第2ターミナルに24時間のローミングセンターがあり、金浦空港と金海空港にもカウンターがあります（金海のKT・LG U+の詳細は未確認）。"
+        },
+        {
+          "type": "p",
+          "text": "SKTはパスポート確認後に着信が無料になり、通話はチャージ後に使えます。購入から180日以内にQRコードを読み取る必要があり、韓国発行のクレジット・デビットカードは使えません。KTは1日11GBの高速データのあと5Mbpsで無制限、購入から90日以内のインストールが必要で、eSIMの返金はできません。LG U+はパスポート1冊につき3回まで購入でき、支払いから60日以内に使う必要があり、返金・再発行はありません。返金規定は各社で異なります（SKTは当日未使用の場合のみ返金、KT・LG U+のeSIMは返金不可。物理SIMの一部商品は別条件）。"
+        },
+        {
+          "type": "p",
+          "text": "3社とも、旅行者向け商品では銀行や行政の本人確認に使うSMSを受け取れないと案内しています。長期滞在なら、ARC取得後にMVNOへ切り替えましょう。ロイヤルパレスパスの特典（12施設＋Tマネー）は登録と2026年12月31日までの利用が条件でした。"
+        },
+        {
+          "type": "h2",
+          "text": "設定と開通のチェックリスト"
+        },
+        {
+          "type": "ol",
+          "items": [
+            "出発前：端末のeSIM（EID）対応を確認 → SIMロックを解除 → AiraloかUbigiのQRコードを事前にインストール → 通信3社のQRコード有効期限を確認（SKT 180日・KT 90日・LG U+ 支払い後60日）。",
+            "到着後：データローミングをON → 韓国eSIMの回線を選択 → APNが自動で設定されたか確認 → つながらないときは提供元アプリか空港カウンターへ。",
+            "物理SIMは仁川空港第1・第2ターミナルで24時間購入できます。"
+          ]
+        },
+        {
+          "type": "h2",
+          "text": "ARC取得後のMVNO月額プラン"
+        },
+        {
+          "type": "table",
+          "header": [
+            "プラン",
+            "回線",
+            "月額",
+            "データ",
+            "通話/SMS",
+            "外国人申し込み"
+          ],
+          "rows": [
+            [
+              "U+ U Mobile LTE 4GB",
+              "LG U+ LTE",
+              "7,500ウォン",
+              "4GB（超過は従量）",
+              "通話込み（追加50分）",
+              "セルフ開通不可・オンライン/電話"
+            ],
+            [
+              "kt M Mobile 10GB",
+              "KT LTE",
+              "10,400ウォン",
+              "10GB（超過は従量）",
+              "通話・SMS無制限",
+              "セルフ開通不可・代理店開通"
+            ],
+            [
+              "Tplus 外国人向け 7GB+3Mbps",
+              "LG U+ LTE",
+              "13,900ウォン",
+              "7GB＋最大3Mbps",
+              "500分/500通",
+              "外国人専用・セルフ開通可"
+            ],
+            [
+              "Siwol Mobile Global 500分 7GB+",
+              "LG U+ LTE",
+              "16,500ウォン",
+              "7GB+3Mbps",
+              "500分/500通",
+              "外国人専用・セルフ開通は未確認"
+            ],
+            [
+              "LG HelloMobile USIM 7GB",
+              "LG U+ LTE",
+              "22,900ウォン",
+              "7GB+3Mbps",
+              "500分/500通",
+              "外国人専用・条件付きセルフ開通"
+            ],
+            [
+              "Chingu Mobile M Budget 1.5GB",
+              "KT LTE",
+              "5,500ウォン",
+              "1.5GB（超過は従量）",
+              "100分/100通",
+              "外国人専用・滞在183日以上"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "必要書類はARC、本人名義の韓国発行クレジット・デビットカードまたは銀行口座、本人確認手段です。SIMカード代は別途（Tplus 5,500ウォン・kt M Mobile 6,600ウォン・LG HelloMobile 8,800ウォン）。"
+        },
+        {
+          "type": "h2",
+          "text": "確認しておきたいこと"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "料金は2026年12月21日に公式ページで確認したもので、為替やキャンペーンで変わることがあります。",
+            "通信3社の空港商品は短期滞在（90日以内）向けです。91日以上の滞在は制限される場合があります。",
+            "無制限プランにも一定量を超えたあとの速度制限があります。無制限は高速通信が無制限という意味ではありません。",
+            "AiraloとUbigiの返金規定は公式ページで確認できませんでした。購入前に提供元アプリで確認してください。",
+            "MVNOの後払い月額プランは、ARC・本人名義の韓国カードか銀行口座・本人確認が必要です。",
+            "参考レート1ドル＝1,350ウォンは目安で、カードの実際の請求額とは異なります。"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "韓国の電話番号（010）をeSIMで持てますか？",
+          "a": "AiraloとUbigiのeSIMはデータ専用で、韓国の電話番号はありません。010番号が必要なら、パスポート確認のうえ空港でSKT・KT・LG U+の旅行者向け商品を購入してください。3社とも、旅行者向け商品では銀行・行政の本人確認用SMSを受け取れないと案内しています。"
+        },
+        {
+          "q": "eSIMは空港SIMより安いですか？",
+          "a": "データ専用なら安くなります。7日間でAiralo 5GBは10ドル（約13,500ウォン）、Ubigi 10GBは12ドル（約16,200ウォン）、通信3社の7日間LTEデータは35,000ウォンです。通話やSMSが必要なら通信3社の商品が向いています。"
+        },
+        {
+          "q": "外国人登録証（ARC）がなくても使えますか？",
+          "a": "Airalo・UbigiのeSIMと通信3社の空港商品は、パスポートだけで使えARCは不要です。MVNOの後払い月額プランは、ARC・本人名義の韓国カードか銀行口座・本人確認が必要です。"
+        },
+        {
+          "q": "無制限eSIMはずっと速いままですか？",
+          "a": "いいえ。Airaloの無制限は1日3GBを超えると1Mbpsになり、24時間ごとにリセットされます。Ubigiの無制限は7日25GBまたは30日60GBを超えると2Mbps、KTは1日11GBの高速データのあと5Mbpsが続きます。"
+        },
+        {
+          "q": "いつインストールして開通しますか？",
+          "a": "Airaloは安定した通信で事前にインストールでき、現地に着いてつながります。Ubigiは現地の対応ネットワークにつながると自動で有効になります。通信3社のQRコードには期限があります（SKTは購入から180日以内、KTは90日以内のインストール、LG U+は支払いから60日以内の利用開始）。"
+        },
+        {
+          "q": "eSIMは返金できますか？",
+          "a": "Airalo・Ubigiの返金規定は今回確認できませんでした。SKTは当日未使用など限られた条件でのみ返金、KTとLG U+はeSIMの返金・再発行はできないとしています。"
+        },
+        {
+          "q": "30日を超えて滞在する場合、どのプランがいいですか？",
+          "a": "ARCが届いたらMVNOの月額プランを選びます。U+ U Mobile 4GB 7,500ウォン、kt M Mobile 10GB 10,400ウォン、Tplus 7GB+3Mbps 13,900ウォン。ARCが届く前は、KT LTE Welcome Prepaid（30日35,000ウォン〜・最長90日）やUbigi 25GB/30日25ドルのような30日eSIMを使います。"
+        }
+      ],
+      "disclosure": {
+        "hasAffiliate": true,
+        "label": "アフィリエイト開示（紹介報酬）",
+        "affiliateText": "このページにはアフィリエイトリンクが含まれています。読者がリンク経由で購入を完了すると、DPick.netは紹介報酬を受け取ります。価格と条件は2026年12月21日に公式ページで確認したもので、為替やキャンペーンにより変わることがあります。",
+        "priceNote": "価格・在庫は変わることがあります。お支払いの前に公式ページで最終価格をご確認ください。",
+        "note": "원문(en/ko/th)과 동일하게 Airalo 제휴 링크 대상이며, 고지 문구를 링크보다 앞에 배치한다. 제휴 링크가 아닌 서비스(WireBarley·Saily 등)는 링크하지 않는다."
+      },
+      "checkedNote": "2026年12月21日時点。料金と条件は確認時の公式ページにもとづくもので、変わることがあります。",
+      "sourcesNote": "Airalo 韓国eSIM・容量固定プラン・Fair Use Policy／Ubigi 韓国eSIM・無制限7日・30日／SKT・KT・LG U+ の旅行者向けeSIM案内（skroaming.com・roaming.kt.com・lguplus.com）／Tplus・kt M Mobile・U+ Umobile・LG HelloMobile・Siwol Mobile・Chingu Mobile の公式ページ。確認日 2026-12-21。",
+      "relatedLinks": [
+        {
+          "label": "韓国 1か月生活費・送金ガイド",
+          "href": "/ja/calc/living-cost"
+        },
+        {
+          "label": "仁川空港からソウルへの移動ガイド",
+          "href": "/ja/incheon-airport-to-seoul"
+        },
+        {
+          "label": "韓国コンビニガイド（Tマネー・免税還付）",
+          "href": "/ja/korea-convenience-store-guide"
+        },
+        {
+          "label": "韓国 最初の90日チェックリスト",
+          "href": "/ja/start-korea"
+        }
+      ],
+      "jsonLd": {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Article",
+            "@id": "https://dpick.net/ja/esim-korea#article",
+            "headline": "韓国eSIM比較2026：Airalo・Ubigi・空港SIMの料金と設定",
+            "description": "韓国向けeSIMの料金を2026年12月21日時点の公式ページで比較。Airalo 5GB/7日10ドル、Ubigi 10GB/7日12ドル、通信3社の空港SIMは7日35,000ウォン。速度制限（FUP）の違い、010番号の可否、設定と開通の手順までまとめました。",
+            "datePublished": "2027-01-01T09:00:00+09:00",
+            "dateModified": "2027-01-01T09:00:00+09:00",
+            "inLanguage": "ja-JP",
+            "articleSection": "旅行",
+            "keywords": "韓国 eSIM, 韓国 eSIM 比較, Airalo 韓国, Ubigi 韓国, 仁川空港 SIM, 韓国 SIM 料金, 韓国 MVNO 外国人",
+            "author": {
+              "@type": "Organization",
+              "name": "DPick 編集部",
+              "url": "https://dpick.net/"
+            },
+            "publisher": {
+              "@type": "Organization",
+              "name": "디픽넷 (DPick)",
+              "url": "https://dpick.net/",
+              "logo": {
+                "@type": "ImageObject",
+                "url": "https://dpick.net/assets/icon-512.png"
+              },
+              "alternateName": [
+                "디픽",
+                "디픽넷",
+                "DPick",
+                "DPick.net"
+              ],
+              "@id": "https://dpick.net/#organization"
+            },
+            "mainEntityOfPage": {
+              "@type": "WebPage",
+              "@id": "https://dpick.net/ja/esim-korea"
+            },
+            "image": [
+              "https://dpick.net/assets/img/articles/dpick-money-20261221-esim-01a.webp",
+              "https://dpick.net/assets/img/articles/dpick-money-20261221-esim-01b.webp"
+            ],
+            "isPartOf": {
+              "@type": "WebSite",
+              "name": "디픽넷 (DPick)",
+              "url": "https://dpick.net/",
+              "alternateName": [
+                "디픽",
+                "디픽넷",
+                "DPick",
+                "DPick.net"
+              ],
+              "@id": "https://dpick.net/#website"
+            }
+          },
+          {
+            "@type": "FAQPage",
+            "@id": "https://dpick.net/ja/esim-korea#faq",
+            "inLanguage": "ja-JP",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "韓国の電話番号（010）をeSIMで持てますか？",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "AiraloとUbigiのeSIMはデータ専用で、韓国の電話番号はありません。010番号が必要なら、パスポート確認のうえ空港でSKT・KT・LG U+の旅行者向け商品を購入してください。3社とも、旅行者向け商品では銀行・行政の本人確認用SMSを受け取れないと案内しています。"
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "eSIMは空港SIMより安いですか？",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "データ専用なら安くなります。7日間でAiralo 5GBは10ドル（約13,500ウォン）、Ubigi 10GBは12ドル（約16,200ウォン）、通信3社の7日間LTEデータは35,000ウォンです。通話やSMSが必要なら通信3社の商品が向いています。"
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "外国人登録証（ARC）がなくても使えますか？",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Airalo・UbigiのeSIMと通信3社の空港商品は、パスポートだけで使えARCは不要です。MVNOの後払い月額プランは、ARC・本人名義の韓国カードか銀行口座・本人確認が必要です。"
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "無制限eSIMはずっと速いままですか？",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "いいえ。Airaloの無制限は1日3GBを超えると1Mbpsになり、24時間ごとにリセットされます。Ubigiの無制限は7日25GBまたは30日60GBを超えると2Mbps、KTは1日11GBの高速データのあと5Mbpsが続きます。"
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "いつインストールして開通しますか？",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Airaloは安定した通信で事前にインストールでき、現地に着いてつながります。Ubigiは現地の対応ネットワークにつながると自動で有効になります。通信3社のQRコードには期限があります（SKTは購入から180日以内、KTは90日以内のインストール、LG U+は支払いから60日以内の利用開始）。"
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "eSIMは返金できますか？",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Airalo・Ubigiの返金規定は今回確認できませんでした。SKTは当日未使用など限られた条件でのみ返金、KTとLG U+はeSIMの返金・再発行はできないとしています。"
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "30日を超えて滞在する場合、どのプランがいいですか？",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "ARCが届いたらMVNOの月額プランを選びます。U+ U Mobile 4GB 7,500ウォン、kt M Mobile 10GB 10,400ウォン、Tplus 7GB+3Mbps 13,900ウォン。ARCが届く前は、KT LTE Welcome Prepaid（30日35,000ウォン〜・最長90日）やUbigi 25GB/30日25ドルのような30日eSIMを使います。"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "breadcrumbLd": {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "@id": "https://dpick.net/ja/esim-korea#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "DPick ホーム",
+            "item": "https://dpick.net/ja/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "韓国eSIM比較",
+            "item": "https://dpick.net/ja/esim-korea"
+          }
+        ]
+      },
+      "bodyCharCount": 5539
+    },
+    {
+      "order": 2,
+      "slug": "incheon-airport-to-seoul",
+      "jaPath": "/ja/incheon-airport-to-seoul",
+      "canonicalUrl": "https://dpick.net/ja/incheon-airport-to-seoul",
+      "sourcePaths": {
+        "ko": "/incheon-airport-to-seoul",
+        "en": "/en/incheon-airport-to-seoul",
+        "th": "/th/incheon-airport-to-seoul"
+      },
+      "priority": 0.8,
+      "footerLabel": "仁川空港→ソウル移動ガイド",
+      "phase": "phase1",
+      "searchIntent": "仁川空港からソウル市内への移動手段（空港鉄道・リムジンバス・タクシー・深夜バス）を到着時間別に選ぶ",
+      "targetKeywords": [
+        "仁川空港 ソウル 行き方",
+        "仁川空港 空港鉄道 料金",
+        "AREX 直通 各駅停車",
+        "仁川空港 リムジンバス",
+        "仁川空港 タクシー 定額",
+        "仁川空港 深夜バス"
+      ],
+      "sourceCheckedAt": "2026-12-22",
+      "images": [
+        "https://dpick.net/assets/img/articles/dpick-inbound-20261223-airportseoul-01a.webp",
+        "https://dpick.net/assets/img/articles/dpick-inbound-20261223-airportseoul-01b.webp"
+      ],
+      "seo": {
+        "title": "仁川空港からソウルへ — 到着時間別の移動手段と料金 | DPick",
+        "description": "仁川空港からソウルへの行き方を到着時間別に整理。空港鉄道（AREX）直通13,000ウォン・43分、各駅停車4,750ウォン、リムジンバス17,000ウォン、深夜バスN6000・N6002・N6701・N6703、タクシー定額70,000〜95,000ウォン。2026年12月22日時点の公式情報。",
+        "keywords": [
+          "仁川空港 ソウル 行き方",
+          "仁川空港 空港鉄道 料金",
+          "AREX 直通 各駅停車",
+          "仁川空港 リムジンバス",
+          "仁川空港 タクシー 定額",
+          "仁川空港 深夜バス"
+        ],
+        "robots": "index, follow, max-image-preview:large",
+        "htmlLang": "ja",
+        "ogLocale": "ja_JP",
+        "ogLocaleAlternates": [
+          "ko_KR",
+          "th_TH",
+          "en_US"
+        ],
+        "ogType": "article",
+        "ogImage": "https://dpick.net/assets/img/articles/dpick-inbound-20261223-airportseoul-01a.webp",
+        "ogImageAlt": "仁川空港の到着ロビーで移動手段を選ぶ旅行者のイメージ（演出用の画像）",
+        "articleSection": "旅行",
+        "inLanguage": "ja-JP",
+        "datePublished": "2027-01-01T09:00:00+09:00",
+        "dateModified": "2027-01-01T09:00:00+09:00"
+      },
+      "h1": "仁川空港からソウルへ：到着時間別の移動ガイド（AREX・リムジンバス・タクシー・深夜バス）",
+      "breadcrumb": {
+        "home": "DPick ホーム",
+        "current": "仁川空港からソウルへの移動ガイド"
+      },
+      "lead": [
+        "ソウルへの入り方は、飛行機が着く時間・荷物の量・宿の場所で変わります。空港鉄道（AREX）の直通は大人13,000ウォンで第1ターミナルまで43分・第2ターミナルまで51分、各駅停車は交通カードで4,750ウォン。空港リムジンバスはソウル中心部まで17,000ウォン、深夜バスN6000・N6002・N6701・N6703は23:40〜04:50に運行しています。",
+        "タクシーは基本料金4,800ウォンで、22:00〜04:00は20〜40%の深夜割増。ソウル市内への定額タクシーは70,000〜95,000ウォンです。2026年12月22日に確認したAREXと仁川空港の公式情報にもとづいています。"
+      ],
+      "keyPoints": [
+        "AREX直通：大人13,000ウォン（子ども9,500ウォン）・ソウル駅から第1ターミナル43分、第2ターミナル51分・途中無停車の座席指定・別途チケットが必要",
+        "AREX各駅停車：ソウル駅から第1ターミナル4,750ウォン、第2ターミナル5,350ウォン（交通カード）・59分/66分・1回券は100ウォン追加と500ウォンの保証金",
+        "始発・終電：空港→ソウル駅の直通は第2ターミナル05:16〜22:40、第1ターミナル05:24〜22:48。各駅停車は第1ターミナル05:14〜23:38、第2ターミナル05:08〜23:32",
+        "空港リムジンバス：ソウル中心部まで大人17,000ウォン／子ども12,000ウォン・第1ターミナルは1階の車道側、第2ターミナルは地下1階の交通センター・車内で海外発行カードは使えない",
+        "タクシー：基本料金4,800ウォン・23:00〜02:00は40%の深夜割増・国際タクシーの定額はソウル市内で70,000ウォン（Aゾーン）〜95,000ウォン（Eゾーン）、通行料込み",
+        "深夜バス：N6000・N6002が17,000ウォン、N6701・N6703が大人18,000ウォン・第1ターミナル発23:40〜04:50"
+      ],
+      "atAGlance": {
+        "caption": "ひと目でわかるポイント",
+        "rows": [
+          [
+            "このページでわかること",
+            "到着時間・荷物・目的地別に、AREX・空港リムジンバス・タクシー・深夜バスを比較"
+          ],
+          [
+            "確認日",
+            "2026年12月22日（AREX・仁川空港・空港リムジン・ソウル市の公式情報）"
+          ],
+          [
+            "第1ターミナルと第2ターミナル",
+            "AREX直通の料金は同じだが第2ターミナルは8分長い。バスの乗り場も階が違う（第1は1階、第2は地下1階）"
+          ],
+          [
+            "運行時間",
+            "直通05:24〜22:48（第1）・各駅停車（ソウル駅方面）05:14〜23:38（第1）・深夜バス23:40〜04:50（第1）"
+          ]
+        ]
+      },
+      "body": [
+        {
+          "type": "h2",
+          "text": "到着時間で選ぶ — 早見表"
+        },
+        {
+          "type": "p",
+          "text": "仁川空港からソウルへの主な手段は4つ。空港鉄道（AREX）、空港リムジンバス、タクシー、日付をまたぐ深夜バスです。着く時間、荷物、宿の場所で選びます。"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "05:00〜22:30着でソウル駅・明洞・孔徳・龍山へ：AREX直通（速くて座席指定）か各駅停車（安い）。弘大・金浦空港・デジタルメディアシティへは各駅停車が直行します。",
+            "宿のドアまで一度で行きたい、3〜4人、荷物が多い：空港リムジンバスか国際タクシーの定額（ソウル市内の区で70,000〜95,000ウォン）。",
+            "22:30〜24:00着：直通の終電（第1 22:48）に間に合わなければ、各駅停車でソウル駅へ（第1 23:38・第2 23:32）。そのあとは深夜バスかタクシー。",
+            "00:00〜05:00着：深夜バスN6000・N6002・N6701・N6703かタクシー。仁川空港は、入国審査に着陸後1〜2時間を見込んで移動を計画するよう案内しています。"
+          ]
+        },
+        {
+          "type": "h2",
+          "text": "AREX直通と各駅停車 — 違いと切符"
+        },
+        {
+          "type": "p",
+          "text": "直通はソウル駅と仁川空港第1・第2ターミナルにだけ止まります。大人13,000ウォン（子ども9,500ウォン）、第1ターミナルまで43分・第2ターミナルまで51分。座席指定で車内スタッフが乗務し、無料Wi-Fiとソウル駅の都心空港ターミナルが無料で使えます。切符はソウル駅地下2階のAREX窓口か各ターミナル地下1階の交通センター、券売機で購入でき、交通カードのタッチはできません。AREXが定める通常運賃は第1 18,500ウォン・第2 19,100ウォンですが、現在は割引運賃13,000ウォンが適用されています。"
+        },
+        {
+          "type": "p",
+          "text": "各駅停車は途中駅にも止まる広域電鉄です。ソウル駅から第1ターミナル4,750ウォン、第2ターミナル5,350ウォン（交通カード）で59分・66分、列車によって2〜6分長くなります。ソウル市内で降りるなら、弘益大学1,550ウォン、孔徳1,550ウォン、金浦空港1,750ウォンと断然安くなります。1回券は100ウォンに加えて500ウォンの保証金が必要で、降りた駅で返金されます。"
+        },
+        {
+          "type": "p",
+          "text": "時刻表は、直通がソウル駅06:00〜23:00、空港発が第2 05:16〜22:40・第1 05:24〜22:48。各駅停車はソウル駅05:20〜23:40、空港発が第1 05:14〜23:38・第2 05:08〜23:32です。23:56（第1）・23:50（第2）の各駅停車はデジタルメディアシティまでしか行かないため、ソウル駅・孔徳・弘大へ行くには23:38までに改札を抜ける必要があります。"
+        },
+        {
+          "type": "table",
+          "header": [
+            "手段",
+            "料金",
+            "所要時間",
+            "乗り場・支払い",
+            "メモ"
+          ],
+          "rows": [
+            [
+              "AREX直通",
+              "13,000ウォン（子ども9,500ウォン）",
+              "第1 43分・第2 51分",
+              "ソウル駅地下2階か各ターミナル地下1階のAREX窓口・別途チケット",
+              "無停車・座席指定・無料Wi-Fi・通常18,500/19,100ウォンのところ割引13,000ウォン"
+            ],
+            [
+              "AREX各駅停車",
+              "4,750ウォン（第1）・5,350ウォン（第2）",
+              "第1 59分・第2 66分",
+              "交通カードをタッチ・1回券は100ウォン＋500ウォン保証金",
+              "弘大・孔徳・金浦空港などに停車・ソウル駅〜弘大1,550ウォン・金浦空港1,750ウォン"
+            ],
+            [
+              "空港リムジンバス",
+              "17,000ウォン（子ども12,000ウォン）",
+              "路線と道路状況による",
+              "第1ターミナル1階出口の外・第2ターミナル地下1階バスターミナル・現金か韓国の交通カード",
+              "金浦空港経由は16,000ウォン・予約不可の先着順・気候同行カードと海外カードは車内で使えない"
+            ],
+            [
+              "一般タクシー（メーター）",
+              "基本4,800ウォン（1.6km）＋131mごとに100ウォン",
+              "行き先と渋滞による",
+              "第1ターミナル 5C・6C・6D、第2 7C",
+              "22:00〜23:00と02:00〜04:00は＋20%、23:00〜02:00は＋40%・通行料は別"
+            ],
+            [
+              "模範・大型タクシー（メーター）",
+              "基本7,000ウォン（3km）＋151mごとに200ウォン",
+              "行き先と渋滞による",
+              "第1 7C・8C、第2 7D",
+              "22:00〜04:00は＋20%・9人乗りを含む"
+            ],
+            [
+              "国際タクシー（ゾーン定額）",
+              "一般70,000〜95,000ウォン・大型/模範100,000〜140,000ウォン",
+              "定額（渋滞に関係なし）",
+              "第1 4C・第2 3C・外国語対応",
+              "通行料込み・ソウルA〜Eゾーン・問い合わせ1644-2255"
+            ]
+          ]
+        },
+        {
+          "type": "note",
+          "text": "運賃と所要時間は2026年12月22日に確認した公式情報にもとづくもので、新しい案内や交通状況で変わることがあります。国際タクシーとスマートタクシーの乗り場（第1ターミナル4C、第2ターミナル3C）では、外国語対応の公式ゾーン定額が使えます。"
+        },
+        {
+          "type": "h2",
+          "text": "空港リムジンバス — 路線・料金・支払い"
+        },
+        {
+          "type": "p",
+          "text": "ソウル中心部へのプレミアムリムジンは大人17,000ウォン・子ども12,000ウォン、金浦空港経由は16,000ウォン（子ども12,000ウォン）です。代表的な路線は6001（ソウル駅・明洞・東大門）、6002（清凉里・鍾路・新村・合井）、6015（明洞・忠正路・孔徳・麻浦）、6005（光化門・市庁・弘済・デジタルメディアシティ）、6007（汝矣島）など。"
+        },
+        {
+          "type": "p",
+          "text": "乗り場はターミナルで異なります。第1ターミナルは1階の出口の外、第2ターミナルは交通センター地下1階のバスターミナルです。第1ターミナルの有人窓口は1階の4・6・9・11番ゲート付近（05:40〜22:20、4番ゲートのみ01:30〜03:30休み）、自動券売機は24時間。第2ターミナルの窓口は地下1階で04:00〜24:00です。"
+        },
+        {
+          "type": "p",
+          "text": "空港から市内へはチケットを持っている人が先に乗ります。例外として、第1ターミナルの6001・6002・6015番は現金・交通カード・チケットの先着順です。第2ターミナルは全路線でチケットの購入が必要です。予約はできません。車内で使えるのは現金か韓国の交通カード（Tマネーなど）だけで、気候同行カードと海外発行のクレジット・デビットカードは使えません。荷物は1人2個まで無料（1個28インチ未満・20kg未満・3辺の合計158cm未満）、追加は1個8,000ウォン（金浦空港は4,000ウォン）です。"
+        },
+        {
+          "type": "h2",
+          "text": "タクシー — メーター、深夜割増、ゾーン定額"
+        },
+        {
+          "type": "p",
+          "text": "一般（中型）タクシーは1.6kmまで基本4,800ウォン、その後は131mごとに100ウォン（渋滞時は30秒ごとに100ウォン）。模範・大型（9人乗り）は3kmまで7,000ウォン、その後151mごとに200ウォンです。仁川空港の案内では、一般タクシーの深夜割増は22:00〜23:00と02:00〜04:00が20%、23:00〜02:00が40%。模範・大型は22:00〜04:00が20%です。仁川空港からソウル・仁川・京畿6市（富川・光明・金浦・高陽など）へは市外割増はかかりません。"
+        },
+        {
+          "type": "p",
+          "text": "料金を先に決めたいなら、国際タクシーかスマートタクシーのソウルゾーン定額を使います。ソウル市の公式料金表では、一般タクシーが江西区（A）70,000ウォン、麻浦・弘大（B）75,000ウォン、中区・鍾路区（明洞・ソウル駅）（C）85,000ウォン、江南区（D）90,000ウォン、蚕室（E）95,000ウォン。模範・大型は100,000〜140,000ウォンで通行料込みです。外国語対応の指定タクシーで、第1ターミナル4C・第2ターミナル3Cから乗ります。予約・問い合わせは1644-2255。"
+        },
+        {
+          "type": "p",
+          "text": "一般・模範タクシーの乗り場は、第1ターミナルが一般5C・6C・6D（ソウル）、6D（京畿）、5D（仁川）、模範・大型7C・8C。第2ターミナルは一般ソウル7C、京畿6D、仁川5D、模範・大型7Dです。予約タクシーは第1 1C・14C、第2 1C・10C。指定乗り場以外で「タクシーのふりをした貸切車」を避けるよう、空港も注意を呼びかけています。"
+        },
+        {
+          "type": "table",
+          "header": [
+            "ゾーン",
+            "ソウルの主な地区",
+            "一般タクシー",
+            "模範・大型タクシー"
+          ],
+          "rows": [
+            [
+              "A",
+              "江西区（麻谷、金浦空港の近く）",
+              "70,000ウォン",
+              "100,000ウォン"
+            ],
+            [
+              "B",
+              "陽川・九老・永登浦・麻浦・恩平・西大門（弘大・汝矣島・新村）",
+              "75,000ウォン",
+              "110,000ウォン"
+            ],
+            [
+              "C",
+              "衿川・冠岳・銅雀・龍山・中区・鍾路区（明洞・ソウル駅・梨泰院・仁寺洞）",
+              "85,000ウォン",
+              "120,000ウォン"
+            ],
+            [
+              "D",
+              "瑞草・江南・城東・東大門・城北・江北（江南・聖水）",
+              "90,000ウォン",
+              "130,000ウォン"
+            ],
+            [
+              "E",
+              "松坡・江東・広津・中浪・蘆原・道峰（蚕室）",
+              "95,000ウォン",
+              "140,000ウォン"
+            ]
+          ]
+        },
+        {
+          "type": "note",
+          "text": "ソウル市の公式タクシー料金ページ（2026年10月14日更新）の国際タクシーゾーン定額にもとづく。料金は1台・片道・通行料込み。事前予約（48時間前までを推奨）か、当日は空港の乗り場を利用します。"
+        },
+        {
+          "type": "h2",
+          "text": "深夜着 — 深夜バスと終電の計算"
+        },
+        {
+          "type": "p",
+          "text": "日付をまたぐ時間帯は、深夜バスのほうがタクシーより安く済むことが多いです。第1ターミナルから、N6000（江南高速バスターミナル）とN6002（清凉里）が大人17,000ウォン・子ども10,000ウォン、N6701（東大門デザインプラザ）とN6703（クァンナル駅）が大人18,000ウォン・子ども12,000ウォン。23:40〜04:50の運行で、切符は窓口か自動券売機で買えます。松亭駅までは10,000ウォンです。"
+        },
+        {
+          "type": "p",
+          "text": "終電は着陸時刻ではなく、ターミナルを出る時刻から計算します。直通の最終は第1 22:48、ソウル駅行き各駅停車の最終は第1 23:38。そのあとの23:56はデジタルメディアシティまでなので、ソウル駅・孔徳・弘大へは23:38までに改札を抜けましょう。第2ターミナルは22:40（直通）・23:32（各駅停車）です。"
+        },
+        {
+          "type": "table",
+          "header": [
+            "路線",
+            "行き先（主な停車地・所要時間）",
+            "大人/子ども",
+            "第1ターミナル発",
+            "終点までの時間"
+          ],
+          "rows": [
+            [
+              "N6000",
+              "江南高速バスターミナル（松亭40分・塩倉50分）",
+              "17,000・10,000",
+              "00:10, 00:50, 01:30, 02:10, 03:40, 04:20",
+              "70分"
+            ],
+            [
+              "N6002",
+              "清凉里（弘大45分・興仁之門75分）",
+              "17,000・10,000",
+              "00:00, 00:30, 01:00, 01:40, 04:00, 04:40",
+              "90分"
+            ],
+            [
+              "N6701",
+              "東大門デザインプラザ（麻浦50分・ソウル駅60分）",
+              "18,000・12,000",
+              "23:50, 00:40, 01:40, 03:45, 04:40",
+              "70分"
+            ],
+            [
+              "N6703",
+              "クァンナル駅（瑞草50分・COEX 65分・蚕室ロッテワールド70分）",
+              "18,000・12,000",
+              "23:40, 00:20, 01:05, 01:45, 03:50, 04:50",
+              "85分"
+            ]
+          ]
+        },
+        {
+          "type": "note",
+          "text": "仁川空港の深夜バスページにもとづく。切符は窓口か自動券売機で購入（一部路線はTマネーGOアプリ）。松亭駅までは大人10,000ウォン・子ども6,000ウォン。第2ターミナルの出発時刻は公式案内で確認してください。"
+        },
+        {
+          "type": "h2",
+          "text": "着いたらすぐにやる3つ"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "交通カードを用意：空港のコンビニでTマネー（約3,000ウォン）かTマネー Travel Card（4,000ウォン）を買い、韓国ウォンの現金でチャージすれば、地下鉄・バス・一部のタクシーですぐ使えます。",
+            "荷物が多いときや宿のドアまで行きたいときは、国際タクシーの定額かリムジンバスを比較。ソウル駅・明洞・弘大へはまずAREXを検討。",
+            "モバイル通信（eSIM/SIM）・旅行保険・生活費・送金は、下の関連ガイドで。"
+          ]
+        },
+        {
+          "type": "h2",
+          "text": "確認しておきたいこと"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "運賃・時刻表・割増は2026年12月22日に確認した公式情報にもとづくもので、新しい案内や交通状況で変わることがあります。旅行前にAREX・仁川空港・空港リムジンの案内をもう一度確認してください。",
+            "AREX直通の13,000ウォンは現在の割引運賃で、通常運賃（第1 18,500ウォン／第2 19,100ウォン）ではありません。変更がないか公式案内を確認してください。",
+            "各駅停車の最終列車（第1 23:56・第2 23:50）はデジタルメディアシティまでしか行きません。",
+            "空港リムジンバスは予約不可（先着順）で、気候同行カードと海外発行のクレジット・デビットカードは車内で使えません。",
+            "タクシー料金はメーター・通行料・深夜割増で変わります。定額は国際タクシーなどソウル市が認めたゾーン定額タクシーに限ります。",
+            "指定乗り場以外でタクシーのふりをした貸切車を避け、指定のタクシー乗り場から乗ってください。",
+            "このページにはアフィリエイトリンクが含まれていません。DPick.netは代理で予約を行いません。"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "仁川空港からソウル駅まで一番速い方法は？",
+          "a": "AREX直通が第1ターミナルまで43分・第2ターミナルまで51分、大人13,000ウォンです。途中無停車で座席指定。各駅停車は交通カードで4,750ウォン（第1）・5,350ウォン（第2）で59〜66分かかります。"
+        },
+        {
+          "q": "夜遅く着いてもソウル市内へ行く電車はありますか？",
+          "a": "直通の最終は第1ターミナル22:48・第2ターミナル22:40。ソウル駅行き各駅停車の最終は第1 23:38・第2 23:32です。そのあとの23:56（第1）・23:50（第2）はデジタルメディアシティまでしか行きません。その後は深夜バスN6000・N6002・N6701・N6703かタクシーを使います。"
+        },
+        {
+          "q": "空港バスと空港鉄道、どちらがいいですか？",
+          "a": "ソウル駅・明洞・孔徳・弘大へはAREXが速く、所要時間も読みやすいです。宿のドアまで一度で行きたい、3〜4人、荷物が多いときは、空港リムジン（17,000ウォン）か国際タクシーの定額が楽です。"
+        },
+        {
+          "q": "タクシーはいくらですか？",
+          "a": "一般タクシーは1.6kmまで基本4,800ウォン、その後は131mごとに100ウォンで、23:00〜02:00は40%の深夜割増。国際タクシーのソウル市内定額は一般車で70,000〜95,000ウォン、模範・大型で100,000〜140,000ウォン（通行料込み）です。実際のメーター料金は行き先・渋滞・通行料で変わります。"
+        },
+        {
+          "q": "国際タクシーの定額はいつ使うべきですか？",
+          "a": "メーターが渋滞で変わるのを避けて料金を先に決めたいときや、3〜4人で一緒に移動するときです。料金はソウルのA〜Eゾーンで決まり通行料込み。第1ターミナル4C・第2ターミナル3Cから乗ります（予約：1644-2255）。"
+        },
+        {
+          "q": "交通カードがないときはどう乗りますか？",
+          "a": "AREXの駅の券売機で1回券を買います（交通カード運賃＋100ウォン、500ウォンの保証金は降りた駅で返金）。空港リムジンバスは窓口か券売機でチケットを買い、第1ターミナルの一部路線は現金も使えます。空港のコンビニでTマネーを買ってチャージするのが一番簡単です。"
+        },
+        {
+          "q": "深夜バスの乗り場と料金は？",
+          "a": "深夜バスは第1ターミナルを23:40〜04:50に出ます。N6000（江南高速バスターミナル）とN6002（清凉里）が大人17,000ウォン、N6701（東大門デザインプラザ）とN6703（クァンナル駅）が大人18,000ウォン。切符は窓口か券売機で買います。第2ターミナルの出発時刻は公式案内で確認してください。"
+        }
+      ],
+      "disclosure": {
+        "hasAffiliate": false,
+        "label": "開示",
+        "affiliateText": "このページにはアフィリエイトリンクが含まれていません。DPick.netは交通・宿泊の予約を行いません。運賃・時刻は公式の案内で確認してください。",
+        "priceNote": "運賃・時刻・割増は変わることがあります。お支払いの前に公式案内で最終料金をご確認ください。",
+        "note": "원문(en/ko/th)과 동일하게 제휴 링크 없음."
+      },
+      "checkedNote": "2026年12月22日時点。運賃・時刻表・乗り場は確認時のAREX・仁川空港・空港リムジン・ソウル市の公式情報にもとづくもので、変わることがあります。",
+      "sourcesNote": "AREX「直通列車の概要」「各駅停車の運賃」「直通時刻表」／仁川空港「タクシー案内」「ソウル方面の深夜バス」「第1ターミナル案内」／空港リムジン「標準運賃」「乗り場と窓口」「ご利用案内」／ソウル特別市「ソウルタクシー運賃」（2026-10-14更新）／ソウル市価格情報「タクシー」／ICN Info「仁川空港鉄道ガイド」。確認日 2026-12-22。",
+      "relatedLinks": [
+        {
+          "label": "仁川空港→ソウル 交通・交通カード（Tマネー・WOWPASS）",
+          "href": "/ja/korea-transport"
+        },
+        {
+          "label": "韓国eSIM比較（Airalo・Ubigi・空港SIM）",
+          "href": "/ja/esim-korea"
+        },
+        {
+          "label": "韓国コンビニガイド（Tマネー・免税還付）",
+          "href": "/ja/korea-convenience-store-guide"
+        },
+        {
+          "label": "韓国 1か月生活費・送金ガイド",
+          "href": "/ja/calc/living-cost"
+        }
+      ],
+      "jsonLd": {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Article",
+            "@id": "https://dpick.net/ja/incheon-airport-to-seoul#article",
+            "headline": "仁川空港からソウルへ：到着時間別の移動ガイド（AREX・リムジンバス・タクシー・深夜バス）",
+            "description": "仁川空港からソウルへの行き方を到着時間別に整理。空港鉄道（AREX）直通13,000ウォン・43分、各駅停車4,750ウォン、リムジンバス17,000ウォン、深夜バスN6000・N6002・N6701・N6703、タクシー定額70,000〜95,000ウォン。2026年12月22日時点の公式情報。",
+            "datePublished": "2027-01-01T09:00:00+09:00",
+            "dateModified": "2027-01-01T09:00:00+09:00",
+            "inLanguage": "ja-JP",
+            "articleSection": "旅行",
+            "keywords": "仁川空港 ソウル 行き方, 仁川空港 空港鉄道 料金, AREX 直通 各駅停車, 仁川空港 リムジンバス, 仁川空港 タクシー 定額, 仁川空港 深夜バス",
+            "author": {
+              "@type": "Organization",
+              "name": "DPick 編集部",
+              "url": "https://dpick.net/"
+            },
+            "publisher": {
+              "@type": "Organization",
+              "name": "디픽넷 (DPick)",
+              "url": "https://dpick.net/",
+              "logo": {
+                "@type": "ImageObject",
+                "url": "https://dpick.net/assets/icon-512.png"
+              },
+              "alternateName": [
+                "디픽",
+                "디픽넷",
+                "DPick",
+                "DPick.net"
+              ],
+              "@id": "https://dpick.net/#organization"
+            },
+            "mainEntityOfPage": {
+              "@type": "WebPage",
+              "@id": "https://dpick.net/ja/incheon-airport-to-seoul"
+            },
+            "image": [
+              "https://dpick.net/assets/img/articles/dpick-inbound-20261223-airportseoul-01a.webp",
+              "https://dpick.net/assets/img/articles/dpick-inbound-20261223-airportseoul-01b.webp"
+            ],
+            "isPartOf": {
+              "@type": "WebSite",
+              "name": "디픽넷 (DPick)",
+              "url": "https://dpick.net/",
+              "alternateName": [
+                "디픽",
+                "디픽넷",
+                "DPick",
+                "DPick.net"
+              ],
+              "@id": "https://dpick.net/#website"
+            }
+          },
+          {
+            "@type": "FAQPage",
+            "@id": "https://dpick.net/ja/incheon-airport-to-seoul#faq",
+            "inLanguage": "ja-JP",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "仁川空港からソウル駅まで一番速い方法は？",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "AREX直通が第1ターミナルまで43分・第2ターミナルまで51分、大人13,000ウォンです。途中無停車で座席指定。各駅停車は交通カードで4,750ウォン（第1）・5,350ウォン（第2）で59〜66分かかります。"
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "夜遅く着いてもソウル市内へ行く電車はありますか？",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "直通の最終は第1ターミナル22:48・第2ターミナル22:40。ソウル駅行き各駅停車の最終は第1 23:38・第2 23:32です。そのあとの23:56（第1）・23:50（第2）はデジタルメディアシティまでしか行きません。その後は深夜バスN6000・N6002・N6701・N6703かタクシーを使います。"
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "空港バスと空港鉄道、どちらがいいですか？",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "ソウル駅・明洞・孔徳・弘大へはAREXが速く、所要時間も読みやすいです。宿のドアまで一度で行きたい、3〜4人、荷物が多いときは、空港リムジン（17,000ウォン）か国際タクシーの定額が楽です。"
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "タクシーはいくらですか？",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "一般タクシーは1.6kmまで基本4,800ウォン、その後は131mごとに100ウォンで、23:00〜02:00は40%の深夜割増。国際タクシーのソウル市内定額は一般車で70,000〜95,000ウォン、模範・大型で100,000〜140,000ウォン（通行料込み）です。実際のメーター料金は行き先・渋滞・通行料で変わります。"
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "国際タクシーの定額はいつ使うべきですか？",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "メーターが渋滞で変わるのを避けて料金を先に決めたいときや、3〜4人で一緒に移動するときです。料金はソウルのA〜Eゾーンで決まり通行料込み。第1ターミナル4C・第2ターミナル3Cから乗ります（予約：1644-2255）。"
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "交通カードがないときはどう乗りますか？",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "AREXの駅の券売機で1回券を買います（交通カード運賃＋100ウォン、500ウォンの保証金は降りた駅で返金）。空港リムジンバスは窓口か券売機でチケットを買い、第1ターミナルの一部路線は現金も使えます。空港のコンビニでTマネーを買ってチャージするのが一番簡単です。"
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "深夜バスの乗り場と料金は？",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "深夜バスは第1ターミナルを23:40〜04:50に出ます。N6000（江南高速バスターミナル）とN6002（清凉里）が大人17,000ウォン、N6701（東大門デザインプラザ）とN6703（クァンナル駅）が大人18,000ウォン。切符は窓口か券売機で買います。第2ターミナルの出発時刻は公式案内で確認してください。"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "breadcrumbLd": {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "@id": "https://dpick.net/ja/incheon-airport-to-seoul#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "DPick ホーム",
+            "item": "https://dpick.net/ja/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "仁川空港からソウルへの移動ガイド",
+            "item": "https://dpick.net/ja/incheon-airport-to-seoul"
+          }
+        ]
+      },
+      "bodyCharCount": 6969
+    },
+    {
+      "order": 3,
+      "slug": "korea-convenience-store-guide",
+      "jaPath": "/ja/korea-convenience-store-guide",
+      "canonicalUrl": "https://dpick.net/ja/korea-convenience-store-guide",
+      "sourcePaths": {
+        "ko": "/korea-convenience-store-guide",
+        "en": "/en/korea-convenience-store-guide",
+        "th": "/th/korea-convenience-store-guide"
+      },
+      "priority": 0.8,
+      "footerLabel": "韓国コンビニガイド",
+      "phase": "phase1",
+      "searchIntent": "韓国コンビニ（CU・GS25・7-Eleven）で買うもの、Tマネーの買い方・チャージ、即時免税還付のルール",
+      "targetKeywords": [
+        "韓国 コンビニ",
+        "韓国 コンビニ おすすめ",
+        "CU GS25 7-Eleven",
+        "Tマネー 買い方",
+        "韓国 コンビニ 免税還付",
+        "バナナミルク"
+      ],
+      "sourceCheckedAt": "2026-12-22",
+      "images": [
+        "https://dpick.net/assets/img/articles/dpick-inbound-20261223-convenience-01a.webp",
+        "https://dpick.net/assets/img/articles/dpick-inbound-20261223-convenience-01b.webp"
+      ],
+      "seo": {
+        "title": "韓国コンビニガイド2026 — CU・GS25・7-Eleven・Tマネー・免税還付 | DPick",
+        "description": "韓国のコンビニ（CU・GS25・7-Eleven）で買えるもの、Tマネー（交通カード）の買い方とチャージ、15,000ウォンからの即時免税還付のルールをまとめました。2026年12月22日時点の公式・業界資料にもとづく解説です。",
+        "keywords": [
+          "韓国 コンビニ",
+          "韓国 コンビニ おすすめ",
+          "CU GS25 7-Eleven",
+          "Tマネー 買い方",
+          "韓国 コンビニ 免税還付",
+          "バナナミルク"
+        ],
+        "robots": "index, follow, max-image-preview:large",
+        "htmlLang": "ja",
+        "ogLocale": "ja_JP",
+        "ogLocaleAlternates": [
+          "ko_KR",
+          "th_TH",
+          "en_US"
+        ],
+        "ogType": "article",
+        "ogImage": "https://dpick.net/assets/img/articles/dpick-inbound-20261223-convenience-01a.webp",
+        "ogImageAlt": "韓国のコンビニでTマネーカードとおやつを手に取る旅行者のイメージ（演出用の画像）",
+        "articleSection": "旅行",
+        "inLanguage": "ja-JP",
+        "datePublished": "2027-01-01T09:00:00+09:00",
+        "dateModified": "2027-01-01T09:00:00+09:00"
+      },
+      "h1": "韓国コンビニガイド：CU・GS25・7-Elevenで買うもの、Tマネー、即時免税還付",
+      "breadcrumb": {
+        "home": "DPick ホーム",
+        "current": "韓国コンビニガイド"
+      },
+      "lead": [
+        "韓国のコンビニはほとんどが24時間営業なので、遅い時間に着いても水・おやつ・日用品・交通カードまで一度で揃います。全国に5万店以上あり、CU・GS25・7-Elevenの3チェーンだけで約2,000店が即時免税還付（Tax Refund）に対応し、ソウル・済州・釜山などの観光地に集中しています。",
+        "このガイドはブランドのスポンサーやアフィリエイトリンクを含まず、2026年12月22日までに確認した公式・業界資料にもとづいています。"
+      ],
+      "keyPoints": [
+        "全国で24時間営業：2026年7月時点で大手4チェーン合わせて53,458店（産業通商資源部・業界集計の報道）",
+        "旅行の必需品：すぐ食べられる食品（三角キンパプ・お弁当・カップラーメン）、おやつ、バナナミルクやコーヒーなどの飲み物、Kビューティー（シートマスク・リップバーム）、充電器・モバイルバッテリー・傘",
+        "Tマネー：一般カードは約3,000ウォン（デザインによる）、Tマネー Travel Cardは4,000ウォン、Travel Card+は6,000ウォンでコンビニで買えます。チャージは韓国ウォンの現金で1,000〜90,000ウォン単位",
+        "即時免税還付：Tax Refundのステッカーがある店で、1回15,000ウォン以上〜100万ウォン未満、滞在中の合計500万ウォンまで。パスポートの実物かTrip.PASSのモバイルパスポートを提示",
+        "対象外：たばこ・酒・免税品（無調整牛乳・果物・野菜・生理用ナプキンなど）・店内で調理した食品・交通カードのチャージ",
+        "ブランド名（CU・GS25・7-Elevenなど）は各社の商標で、情報として記載しています。この記事にアフィリエイトリンクはありません"
+      ],
+      "atAGlance": {
+        "caption": "ひと目でわかるポイント",
+        "rows": [
+          [
+            "このページでわかること",
+            "韓国のコンビニでの買い物・交通カード・即時免税還付のやり方"
+          ],
+          [
+            "確認日",
+            "2026年12月22日（韓国観光公社・Tマネー・法令・業界報道）"
+          ],
+          [
+            "営業時間",
+            "ほとんどが24時間（店舗による）"
+          ],
+          [
+            "即時還付の最低金額",
+            "1回15,000ウォン（税込み100万ウォン未満）"
+          ],
+          [
+            "買える交通カード",
+            "Tマネー約3,000ウォン・Travel Card 4,000ウォン・Travel Card+ 6,000ウォン"
+          ]
+        ]
+      },
+      "body": [
+        {
+          "type": "h2",
+          "text": "初日にコンビニで済ませたい5つのこと"
+        },
+        {
+          "type": "p",
+          "text": "仁川空港に着いてもソウルの市街地に着いても、宿の近くのコンビニが韓国での最初の立ち寄り先になることが多いです。下の5つは、たいてい1回の買い物で済みます。"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "交通カード：Tマネー（約3,000ウォン）かTマネー Travel Card（4,000ウォン）を買い、韓国ウォンの現金でチャージ。",
+            "水・おやつ・翌朝のぶん：ペットボトルの水、バナナミルク、三角キンパプ、カップラーメン、コーヒー。",
+            "電化製品：220Vのプラグ、充電ケーブル、モバイルバッテリー、変換プラグを確認。",
+            "小さなKビューティー：シートマスク、リップバーム、ハンドクリーム。即時免税還付のある店なら、15,000ウォン以上にまとめて一度に払う。",
+            "日用品：傘、ウェットティッシュ、旅行用の洗面道具、簡単な常備薬。"
+          ]
+        },
+        {
+          "type": "h2",
+          "text": "Tマネーの買い方とチャージ"
+        },
+        {
+          "type": "p",
+          "text": "レジで「Tマネー カード」「Tマネー Travel Card」と伝え、カード代とチャージ額を韓国ウォンの現金で一緒に払います。新しいカードには残高がないので、チャージは別です。Tマネーのマークがあるコンビニか地下鉄駅の券売機で、1,000ウォン単位・1,000〜90,000ウォンの範囲でチャージでき、1枚あたりの上限残高は50万ウォンです。"
+        },
+        {
+          "type": "p",
+          "text": "残高はコンビニや地下鉄駅のサービスセンターで払い戻せます。手数料500ウォンがかかり、カード代は戻りません。Tマネーの案内（2026年8月21日）は、3泊4日の旅行なら30,000〜40,000ウォンのチャージをすすめています。ソウルに滞在し、1日に地下鉄かバスに4回以上乗るなら、気候同行カードの短期券（1日5,000ウォン〜7日20,000ウォン、カード代3,000ウォン別）と比べてみましょう。気候同行カードの短期券は仁川空港からは乗れない点に注意してください。"
+        },
+        {
+          "type": "table",
+          "header": [
+            "チェーン",
+            "店舗数（2025年末）",
+            "免税還付対応店（2026年11月報道）",
+            "旅行者メモ"
+          ],
+          "rows": [
+            [
+              "CU",
+              "18,711",
+              "約800",
+              "韓国観光公社・Trip.PASSとの即時免税還付キャッシュバックイベントを実施。明洞・弘大など観光地に多い"
+            ],
+            [
+              "GS25",
+              "18,005",
+              "690（2026年10月末）",
+              "ギリシャヨーグルト、バナナミルク、ドバイチョコレートが旅行者の即時還付購入の上位に"
+            ],
+            [
+              "7-Eleven",
+              "11,040",
+              "約500",
+              "キャラクター商品・限定品が多い。即時還付対応店を1,000店に拡大予定"
+            ]
+          ]
+        },
+        {
+          "type": "note",
+          "text": "店舗数は2026年12月7日の報道（公正取引委員会のフランチャイズ情報公開・2025年末）に出た数字、免税還付対応店は2026年11月の報道による数字です。数字はよく変わるので、支払い前に店の「Tax Refund」ステッカーを確認してください。"
+        },
+        {
+          "type": "table",
+          "header": [
+            "カテゴリ",
+            "例",
+            "買うときのコツ"
+          ],
+          "rows": [
+            [
+              "すぐ食べる",
+              "三角キンパプ、お弁当、カップラーメン、練り物",
+              "電子レンジとお湯は無料。熱い食品に注意し、お弁当には箸が付いているか確認"
+            ],
+            [
+              "おやつ・飲み物",
+              "バナナミルク、コーヒーキャンディ、ギリシャヨーグルト、チョコレート、アイス",
+              "2026年1〜10月、旅行者の即時還付購入の上位はコーヒーキャンディ・ギリシャヨーグルト・バナナミルク・ドバイチョコレートだった（業界報道）"
+            ],
+            [
+              "Kビューティー・健康",
+              "シートマスク、リップバーム、ハンドクリーム、市販薬",
+              "小さなパックでも即時還付の対象になることが多い。在庫は店舗による"
+            ],
+            [
+              "旅の必需品",
+              "モバイルバッテリー、充電ケーブル、傘、ウェットティッシュ、トラベルポーチ",
+              "価格・ブランドは店舗による。韓国は220Vなのでプラグアダプターが必要な場合あり"
+            ],
+            [
+              "交通カード",
+              "Tマネー、TマネーTravel Card",
+              "レジでカード代とチャージを一緒に。チャージは韓国ウォンの現金が確実"
+            ]
+          ]
+        },
+        {
+          "type": "note",
+          "text": "商品と価格は店舗・地域・季節によって変わります。棚の表示とレジの金額を確認してください。商品名の一部は各社の商標で、この記事は購入の推奨でもアフィリエイトリンクでもありません。"
+        },
+        {
+          "type": "table",
+          "header": [
+            "カード",
+            "価格",
+            "買える場所・チャージ",
+            "特徴"
+          ],
+          "rows": [
+            [
+              "Tマネー（一般）",
+              "約3,000ウォン（デザインによる）",
+              "GS25・CU・7-Eleven・Emart24などのコンビニ、地下鉄駅",
+              "全国の地下鉄・バス、一部タクシー、コンビニ決済。払い戻し手数料500ウォン（カード代は戻らない）"
+            ],
+            [
+              "Tマネー Travel Card",
+              "4,000ウォン",
+              "コンビニ、仁川空港のバス切符窓口",
+              "外国人の旅行者向け。ソウル・京畿・釜山の交通＋提携特典"
+            ],
+            [
+              "Tマネー Travel Card+",
+              "6,000ウォン",
+              "コンビニ",
+              "交通残高とWOWPASSのIC決済残高を分けて管理。WOWPASSアプリと連携"
+            ],
+            [
+              "Korea Tour Card",
+              "販売終了",
+              "—",
+              "新規販売は終了。既存カードは引き続き使え、Travel Cardと同じ提携特典"
+            ]
+          ]
+        },
+        {
+          "type": "note",
+          "text": "Tマネーの公式案内にもとづく。チャージは1,000〜90,000ウォン単位、1枚あたりの上限残高は50万ウォン。コンビニでのチャージは韓国ウォンの現金がもっとも確実で、海外発行のクレジットカードは使えません。"
+        },
+        {
+          "type": "h2",
+          "text": "即時免税還付 — コンビニなら15,000ウォンから"
+        },
+        {
+          "type": "p",
+          "text": "「Tax Refund」のステッカーがある店で、支払いの前にパスポートの実物（またはTrip.PASSのモバイルパスポート）を見せ、対象商品を合計15,000ウォン以上買います。すると、VATを差し引いた金額で支払えます。上限は1回の取引で税込み100万ウォン未満、滞在中の合計で500万ウォンまで。還付額は購入額と還付代行業者によって変わり、公表されている表では50,000ウォンの購入で約3,000ウォン、100,000ウォンで約7,000ウォンです。"
+        },
+        {
+          "type": "p",
+          "text": "たばこ、酒、免税品（無調整牛乳・果物・野菜・生理用ナプキンなど）、店内で調理した食品、交通カードのチャージは即時還付の対象外になることがあります。6か月以上滞在する人、韓国で働く人、外交官、米軍関係者は対象外です。"
+        },
+        {
+          "type": "p",
+          "text": "即時還付を受けずに全額を支払った場合は、レシートとパスポートを持って、出国前に空港か市内の還付窓口で一般還付を申請します。店と金額の条件を満たすなら、レジで引いてもらうほうが空港での列に並ぶより簡単です。"
+        },
+        {
+          "type": "h2",
+          "text": "支払い・実用のコツ・無人店舗"
+        },
+        {
+          "type": "p",
+          "text": "Visa・Mastercard・JCB・Amex・UnionPayなどのクレジットカードはほとんどのコンビニで使えますが、対応はチェーンや店舗で違うので、レジの表示を確認しましょう。Tマネーのチャージは韓国ウォンの現金がもっとも確実で、地下鉄駅の券売機は現金のみのものもあります。現金は10,000〜30,000ウォンを持っておくと便利です。"
+        },
+        {
+          "type": "p",
+          "text": "即時免税還付は、ふつう有人レジでのみ扱います。無人店舗やセルフレジにはパスポート読み取り機がない場合があるので、還付を受けたいときは有人カウンターへ。店内での飲食や電子レンジの使い方は店の案内に従い、袋代がかかるかどうかも確認しましょう。ほとんどの店は24時間営業ですが、場所によって営業時間は変わります。"
+        },
+        {
+          "type": "h2",
+          "text": "ブランドと商標について"
+        },
+        {
+          "type": "p",
+          "text": "CU・GS25・7-Elevenは、それぞれ別の会社が運営するコンビニブランドです。この記事は特定のブランドをすすめるものではなく、提携やスポンサー関係もありません。ブランド名は情報として記載しています。店舗数・免税還付対応店・商品の品揃えは、各社の方針と時期によって変わります。"
+        },
+        {
+          "type": "h2",
+          "text": "確認しておきたいこと"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "店舗数と即時免税還付の対応店数は、2026年12月22日までに確認した公開資料と報道にもとづくもので、変わることがあります。",
+            "Tマネーのカード代・払い戻し手数料・チャージ上限は、カードの種類と販売店によって異なります。",
+            "即時免税還付の対象商品と還付率は、店舗・還付代行業者・金額帯によって異なります。支払い前にレジで確認してください。",
+            "ブランド名（CU・GS25・7-Elevenなど）は各社の商標で、情報として記載しています。提携やスポンサー関係はありません。",
+            "商品の価格と在庫は店舗によって異なります。この記事にはアフィリエイトリンクが含まれていません。",
+            "この記事は一般的な情報で、法律・税務の助言ではありません。免税還付のルールは韓国関税庁・国税庁・韓国観光公社の公式案内で確認してください。"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "韓国のコンビニは24時間営業ですか？",
+          "a": "ほとんどが24時間営業ですが、店舗によって営業時間は変わります。韓国観光公社も、韓国のコンビニは24時間営業だと案内しています。深夜は無人で営業している店もあるので、店頭の案内を確認してください。"
+        },
+        {
+          "q": "コンビニでTマネーカードはどう買いますか？",
+          "a": "レジで「Tマネー カード」（または「Tマネー Travel Card」）と伝え、カード代とチャージ額を韓国ウォンの現金で払います。Tマネーは約3,000ウォン、Travel Cardは4,000ウォン、Travel Card+は6,000ウォン。チャージは1,000〜90,000ウォンの1,000ウォン単位で、1枚あたりの上限残高は50万ウォンです。"
+        },
+        {
+          "q": "コンビニで免税還付は受けられますか？",
+          "a": "はい。Tax Refundのステッカーがある店で、パスポートの実物（またはTrip.PASSのモバイルパスポート）を提示して支払います。3チェーン合わせて約2,000店が対応し、ソウル・済州・釜山などの観光地に集中しています。"
+        },
+        {
+          "q": "即時免税還付の最低購入金額はいくらですか？",
+          "a": "1回の取引で対象商品を税込み15,000ウォン以上・100万ウォン未満買う必要があります。滞在中の即時還付の購入合計は500万ウォンまでです。たばこ・酒・免税品・店内で調理した食品は対象外です。"
+        },
+        {
+          "q": "どのおやつを買うといいですか？",
+          "a": "2026年1〜10月は、コーヒーキャンディ、ギリシャヨーグルト、バナナミルク、ドバイチョコレート、キャラクター商品が旅行者の即時還付購入の上位でした。三角キンパプ、カップラーメン、お弁当は、店の電子レンジとお湯ですぐ食べられます。"
+        },
+        {
+          "q": "コンビニで海外のクレジットカードでTマネーをチャージできますか？",
+          "a": "韓国ウォンの現金がもっとも確実で、コンビニでは海外発行のクレジットカードでチャージできません。ソウルの新しい地下鉄券売機の一部が、気候同行カードの短期券で海外カードに対応しているのとは異なります。"
+        },
+        {
+          "q": "たばこや酒は免税還付の対象ですか？",
+          "a": "たばこと一部の酒は即時免税還付の対象外です。無調整牛乳・果物・野菜・生理用ナプキンなどの免税品や、店内で調理した食品も対象外になることがあります。支払い前にレジで確認してください。"
+        }
+      ],
+      "disclosure": {
+        "hasAffiliate": false,
+        "label": "開示",
+        "affiliateText": "このページにはアフィリエイトリンクが含まれていません。ブランド名・商品名は情報としての記載で、どのブランドとも提携・スポンサー関係はありません。",
+        "priceNote": "商品の価格と在庫は変わることがあります。お支払いの前に店頭でご確認ください。",
+        "note": "원문(en/ko/th)과 동일하게 제휴 링크 없음·브랜드 비제휴 고지."
+      },
+      "checkedNote": "2026年12月22日時点。店舗数・免税還付対応店・価格は確認時の公式・業界資料にもとづくもので、変わることがあります。",
+      "sourcesNote": "韓国観光公社 VisitKorea「韓国のコンビニ」（2026-12-04）／韓国観光公社「タックスリファンド総合案内」（2025-10-20）／国家法令情報センター 外国人観光客に対する付加価値税等の特例規定（2026-01-02施行）／Tマネー「外国人旅行者向けカード」／韓国関税庁 仁川空港 TAX-REFUND／ソウル市「気候同行カード短期券」／ソウル経済新聞（2026-11-17・2026-09-01）／公正取引委員会フランチャイズ情報公開（2025年末）。確認日 2026-12-22。",
+      "relatedLinks": [
+        {
+          "label": "韓国ショッピング免税還付ガイド（オリーブヤング・免税店）",
+          "href": "/ja/korea-shopping-tax-refund"
+        },
+        {
+          "label": "仁川空港からソウルへの移動ガイド",
+          "href": "/ja/incheon-airport-to-seoul"
+        },
+        {
+          "label": "韓国eSIM比較（Airalo・Ubigi・空港SIM）",
+          "href": "/ja/esim-korea"
+        },
+        {
+          "label": "韓国 1か月生活費・送金ガイド",
+          "href": "/ja/calc/living-cost"
+        }
+      ],
+      "jsonLd": {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Article",
+            "@id": "https://dpick.net/ja/korea-convenience-store-guide#article",
+            "headline": "韓国コンビニガイド：CU・GS25・7-Elevenで買うもの、Tマネー、即時免税還付",
+            "description": "韓国のコンビニ（CU・GS25・7-Eleven）で買えるもの、Tマネー（交通カード）の買い方とチャージ、15,000ウォンからの即時免税還付のルールをまとめました。2026年12月22日時点の公式・業界資料にもとづく解説です。",
+            "datePublished": "2027-01-01T09:00:00+09:00",
+            "dateModified": "2027-01-01T09:00:00+09:00",
+            "inLanguage": "ja-JP",
+            "articleSection": "旅行",
+            "keywords": "韓国 コンビニ, 韓国 コンビニ おすすめ, CU GS25 7-Eleven, Tマネー 買い方, 韓国 コンビニ 免税還付, バナナミルク",
+            "author": {
+              "@type": "Organization",
+              "name": "DPick 編集部",
+              "url": "https://dpick.net/"
+            },
+            "publisher": {
+              "@type": "Organization",
+              "name": "디픽넷 (DPick)",
+              "url": "https://dpick.net/",
+              "logo": {
+                "@type": "ImageObject",
+                "url": "https://dpick.net/assets/icon-512.png"
+              },
+              "alternateName": [
+                "디픽",
+                "디픽넷",
+                "DPick",
+                "DPick.net"
+              ],
+              "@id": "https://dpick.net/#organization"
+            },
+            "mainEntityOfPage": {
+              "@type": "WebPage",
+              "@id": "https://dpick.net/ja/korea-convenience-store-guide"
+            },
+            "image": [
+              "https://dpick.net/assets/img/articles/dpick-inbound-20261223-convenience-01a.webp",
+              "https://dpick.net/assets/img/articles/dpick-inbound-20261223-convenience-01b.webp"
+            ],
+            "isPartOf": {
+              "@type": "WebSite",
+              "name": "디픽넷 (DPick)",
+              "url": "https://dpick.net/",
+              "alternateName": [
+                "디픽",
+                "디픽넷",
+                "DPick",
+                "DPick.net"
+              ],
+              "@id": "https://dpick.net/#website"
+            }
+          },
+          {
+            "@type": "FAQPage",
+            "@id": "https://dpick.net/ja/korea-convenience-store-guide#faq",
+            "inLanguage": "ja-JP",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "韓国のコンビニは24時間営業ですか？",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "ほとんどが24時間営業ですが、店舗によって営業時間は変わります。韓国観光公社も、韓国のコンビニは24時間営業だと案内しています。深夜は無人で営業している店もあるので、店頭の案内を確認してください。"
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "コンビニでTマネーカードはどう買いますか？",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "レジで「Tマネー カード」（または「Tマネー Travel Card」）と伝え、カード代とチャージ額を韓国ウォンの現金で払います。Tマネーは約3,000ウォン、Travel Cardは4,000ウォン、Travel Card+は6,000ウォン。チャージは1,000〜90,000ウォンの1,000ウォン単位で、1枚あたりの上限残高は50万ウォンです。"
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "コンビニで免税還付は受けられますか？",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "はい。Tax Refundのステッカーがある店で、パスポートの実物（またはTrip.PASSのモバイルパスポート）を提示して支払います。3チェーン合わせて約2,000店が対応し、ソウル・済州・釜山などの観光地に集中しています。"
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "即時免税還付の最低購入金額はいくらですか？",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "1回の取引で対象商品を税込み15,000ウォン以上・100万ウォン未満買う必要があります。滞在中の即時還付の購入合計は500万ウォンまでです。たばこ・酒・免税品・店内で調理した食品は対象外です。"
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "どのおやつを買うといいですか？",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "2026年1〜10月は、コーヒーキャンディ、ギリシャヨーグルト、バナナミルク、ドバイチョコレート、キャラクター商品が旅行者の即時還付購入の上位でした。三角キンパプ、カップラーメン、お弁当は、店の電子レンジとお湯ですぐ食べられます。"
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "コンビニで海外のクレジットカードでTマネーをチャージできますか？",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "韓国ウォンの現金がもっとも確実で、コンビニでは海外発行のクレジットカードでチャージできません。ソウルの新しい地下鉄券売機の一部が、気候同行カードの短期券で海外カードに対応しているのとは異なります。"
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "たばこや酒は免税還付の対象ですか？",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "たばこと一部の酒は即時免税還付の対象外です。無調整牛乳・果物・野菜・生理用ナプキンなどの免税品や、店内で調理した食品も対象外になることがあります。支払い前にレジで確認してください。"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "breadcrumbLd": {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "@id": "https://dpick.net/ja/korea-convenience-store-guide#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "DPick ホーム",
+            "item": "https://dpick.net/ja/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "韓国コンビニガイド",
+            "item": "https://dpick.net/ja/korea-convenience-store-guide"
+          }
+        ]
+      },
+      "bodyCharCount": 4965
+    },
+    {
+      "order": 4,
+      "slug": "korea-shopping-tax-refund",
+      "jaPath": "/ja/korea-shopping-tax-refund",
+      "canonicalUrl": "https://dpick.net/ja/korea-shopping-tax-refund",
+      "sourcePaths": {
+        "ko": "/korea-shopping-tax-refund",
+        "en": "/en/korea-shopping-tax-refund",
+        "th": "/th/korea-shopping-tax-refund"
+      },
+      "priority": 0.8,
+      "footerLabel": "韓国ショッピング・タックスリファンド",
+      "phase": "phase1",
+      "searchIntent": "韓国の買い物の免税還付（即時・一般）と免税店の違い、上限、オリーブヤング・空港での手続き",
+      "targetKeywords": [
+        "韓国 免税還付",
+        "韓国 タックスリファンド",
+        "オリーブヤング 免税",
+        "韓国 免税店 違い",
+        "仁川空港 免税還付",
+        "韓国 買い物 上限"
+      ],
+      "sourceCheckedAt": "2026-12-22",
+      "images": [
+        "https://dpick.net/assets/img/articles/dpick-inbound-20261223-taxrefund-01a.webp",
+        "https://dpick.net/assets/img/articles/dpick-inbound-20261223-taxrefund-01b.webp"
+      ],
+      "seo": {
+        "title": "韓国ショッピング免税還付ガイド — オリーブヤング・免税店・上限 | DPick",
+        "description": "韓国の買い物の免税還付を整理。店頭の即時還付は1回15,000ウォン以上・100万ウォン未満、滞在中の合計500万ウォンまで。市内の一般還付は600万ウォンまで。免税店との違い、オリーブヤングのコツ、空港での手続きを2026年12月22日時点の公式資料で解説します。",
+        "keywords": [
+          "韓国 免税還付",
+          "韓国 タックスリファンド",
+          "オリーブヤング 免税",
+          "韓国 免税店 違い",
+          "仁川空港 免税還付",
+          "韓国 買い物 上限"
+        ],
+        "robots": "index, follow, max-image-preview:large",
+        "htmlLang": "ja",
+        "ogLocale": "ja_JP",
+        "ogLocaleAlternates": [
+          "ko_KR",
+          "th_TH",
+          "en_US"
+        ],
+        "ogType": "article",
+        "ogImage": "https://dpick.net/assets/img/articles/dpick-inbound-20261223-taxrefund-01a.webp",
+        "ogImageAlt": "ソウルの化粧品店で免税還付の手続きをする旅行者のイメージ（演出用の画像）",
+        "articleSection": "旅行",
+        "inLanguage": "ja-JP",
+        "datePublished": "2027-01-01T09:00:00+09:00",
+        "dateModified": "2027-01-01T09:00:00+09:00"
+      },
+      "h1": "韓国ショッピング免税還付ガイド：オリーブヤング、免税店、即時還付の上限",
+      "breadcrumb": {
+        "home": "DPick ホーム",
+        "current": "韓国ショッピング免税還付ガイド"
+      },
+      "lead": [
+        "韓国での買い物でVATを取り戻す方法は主に3つ。レジでその場で引かれる即時還付、市内か空港で申請する一般還付、最初から税金がかからない免税店です。即時還付は1回15,000ウォン以上・100万ウォン未満、滞在中の合計500万ウォンまで。免税店で買った品物はタックスリファンドの対象になりません。",
+        "韓国観光公社・韓国関税庁・法令情報・CJオリーブヤングの発表を2026年12月22日までに確認してまとめました。"
+      ],
+      "keyPoints": [
+        "対象：6か月未満の滞在で韓国での所得がない外国人旅行者、2年以上海外に住み3か月未満の滞在の在外韓国人。品物は購入から3か月以内に韓国国外へ持ち出すこと",
+        "最低購入金額：1レシート15,000ウォン以上",
+        "即時還付：1回100万ウォン未満、入国後の合計500万ウォンまで",
+        "一般還付：市内は1レシート600万ウォンまで、空港・港の窓口は購入上限なし。出国時に税関の輸出確認が必要",
+        "実際の還付額：VAT 10%そのままではなく、代行業者の手数料を引いた金額（公表表の例：50,000→3,000、100,000→7,000、1,000,000→75,000）",
+        "免税店：空港・市内・入国時の免税店。入国時の免税範囲は800ドル＋酒2L・400ドルまで＋たばこ200本＋香水100ml"
+      ],
+      "atAGlance": {
+        "caption": "ひと目でわかるポイント",
+        "rows": [
+          [
+            "このページでわかること",
+            "即時還付・一般還付・免税店の違いと上限"
+          ],
+          [
+            "確認日",
+            "2026年12月22日（韓国観光公社・韓国関税庁・法令情報・CJオリーブヤング）"
+          ],
+          [
+            "最低購入金額",
+            "1レシート15,000ウォン以上"
+          ],
+          [
+            "即時還付の上限",
+            "1回100万ウォン未満・入国後の合計500万ウォンまで"
+          ],
+          [
+            "入国時の免税範囲",
+            "基本800ドル＋酒2L／400ドルまで＋たばこ200本＋香水100ml"
+          ]
+        ]
+      },
+      "body": [
+        {
+          "type": "h2",
+          "text": "免税還付を受けられる人と期間"
+        },
+        {
+          "type": "p",
+          "text": "韓国に6か月未満滞在する外国人旅行者（韓国での所得がない非居住者）、および2年以上海外に住み3か月未満滞在する在外韓国人が対象です。6か月以上滞在する人、韓国で働く人、外交官、米軍関係者、会社名義・代理購入は対象外です。"
+        },
+        {
+          "type": "p",
+          "text": "品物は購入から3か月以内に韓国国外へ持ち出し、開封・使用しないでください。調理した食品、マッサージなど税関が確認できないサービス、免税品、法令で禁止された品物は対象になりません。"
+        },
+        {
+          "type": "h2",
+          "text": "即時還付 — レジでその場で引かれる"
+        },
+        {
+          "type": "p",
+          "text": "「Tax Free・Tax Refund」の表示がある店（オリーブヤング、ダイソー、百貨店、化粧品店など）で、支払い前にパスポートを見せて還付を申し込みます。スタッフがパスポートを確認し、VATを差し引いた金額で会計します。最低金額は15,000ウォン、1回の取引の上限は税込み100万ウォン未満、入国後の即時還付の購入合計は500万ウォンまでです。"
+        },
+        {
+          "type": "p",
+          "text": "還付額は一律の率ではなく金額帯で決まり、代行業者（Global Tax Free、Global Blue、Easy Tax Refundなど）によっても異なります。公表表では15,000ウォンで1,000ウォン、50,000ウォンで3,000ウォン、100,000ウォンで7,000ウォン、1,000,000ウォンで75,000ウォンです。"
+        },
+        {
+          "type": "p",
+          "text": "即時還付を受けたあとも、出国時に品物と購入記録を税関に提示して輸出確認を受けます。税関が販売記録と品物を照合することがあるため、開封・使用せず、レシートを保管してください。"
+        },
+        {
+          "type": "table",
+          "header": [
+            "購入額（税込み）",
+            "還付例",
+            "実効率",
+            "メモ"
+          ],
+          "rows": [
+            [
+              "15,000ウォン",
+              "1,000ウォン",
+              "6.7%",
+              "最低購入金額"
+            ],
+            [
+              "50,000ウォン",
+              "3,000ウォン",
+              "6.0%",
+              "金額帯表"
+            ],
+            [
+              "100,000ウォン",
+              "7,000ウォン",
+              "7.0%",
+              "金額帯表"
+            ],
+            [
+              "500,000ウォン",
+              "35,000ウォン",
+              "7.0%",
+              "金額帯表"
+            ],
+            [
+              "1,000,000ウォン",
+              "75,000ウォン",
+              "7.5%",
+              "即時還付の対象外（1回の上限）。空港・一般還付のみ"
+            ]
+          ]
+        },
+        {
+          "type": "note",
+          "text": "還付額は一律の%ではなく金額帯で決まり、代行業者（Global Tax Free、Global Blueなど）によって異なります。この表は公表されている還付表の参考例で、実際の金額はレシートと還付窓口の案内に従います。"
+        },
+        {
+          "type": "h2",
+          "text": "一般還付 — 市内・空港・ポスト・モバイル"
+        },
+        {
+          "type": "p",
+          "text": "市内還付はクレジットカードを担保にし、市内の還付窓口か自動キオスクで受け取り、出国時に税関の輸出確認を受けます。上限は1レシート600万ウォンまで。空港・港の還付は購入上限がなく、出国前に税関の確認を受けてから、保安検査後に窓口かキオスクで受け取ります。ポスト還付とモバイル還付は、税関の確認印をもらった書類を出国用ポストに投函するか、アプリで提出します。"
+        },
+        {
+          "type": "p",
+          "text": "仁川第1ターミナルは税関が3階のE・Jカウンター付近、還付窓口は3階28番ゲート付近（有人07:00〜22:00、無人24時間）。第2ターミナルは税関が3階F・Gカウンター付近、還付は225・249・274番ゲート付近（有人07:30〜21:30、無人24時間）。金浦は06:30〜20:00、金海は06:30〜21:00、済州は06:00〜22:00です。"
+        },
+        {
+          "type": "table",
+          "header": [
+            "項目",
+            "免税店",
+            "タックスリファンド"
+          ],
+          "rows": [
+            [
+              "買う場所",
+              "空港出国・市内・入国時の免税店",
+              "「Tax Free・Tax Refund」の表示がある市内の店（オリーブヤング、ダイソー、百貨店、化粧品店など）"
+            ],
+            [
+              "税金",
+              "最初から関税とVATがかからない",
+              "税込み価格で買って、VATと個別消費税の還付を受ける"
+            ],
+            [
+              "条件",
+              "パスポートと航空便の情報を提示。市内免税品は出国日に空港の引き渡しカウンターで受け取り",
+              "1回15,000ウォン以上、6か月未満の滞在、購入から3か月以内に国外へ持ち出すこと"
+            ],
+            [
+              "上限",
+              "入国時は基本800ドル（酒・たばこ・香水は別枠）",
+              "即時は1回100万ウォン未満・合計500万ウォンまで／市内の一般還付は600万ウォンまで／空港・港の窓口は購入上限なし"
+            ],
+            [
+              "対象範囲",
+              "免税品はタックスリファンドの対象外",
+              "免税品、開封・使用した品物、調理した食品、サービスは対象外"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "header": [
+            "方法",
+            "上限",
+            "場所・時期",
+            "持ち物"
+          ],
+          "rows": [
+            [
+              "即時還付",
+              "1回100万ウォン未満・合計500万ウォンまで",
+              "店のレジでその場で差し引き",
+              "パスポートの実物（またはTrip.PASSのモバイルパスポート）。出国時に税関の確認がある場合あり"
+            ],
+            [
+              "一般還付（市内）",
+              "1レシート600万ウォンまで",
+              "市内の還付窓口か自動キオスク",
+              "パスポート、還付書類、担保のクレジットカード。出国時に税関の輸出確認"
+            ],
+            [
+              "一般還付（空港・港）",
+              "購入上限なし",
+              "出国前に税関の確認 → 保安検査後に還付窓口かキオスク",
+              "パスポート、還付書類、品物"
+            ],
+            [
+              "ポスト・モバイル還付",
+              "最低購入15,000ウォン",
+              "税関の確認後に出国用ポストかアプリで提出",
+              "書類に記入した購入者情報と還付方法"
+            ]
+          ]
+        },
+        {
+          "type": "note",
+          "text": "外国人観光客特例規定（第6条・第10条の4）と韓国観光公社の案内にもとづく。即時還付を受けたあとも税関の輸出確認は必要で、税関が記録と品物を照合することがあります。"
+        },
+        {
+          "type": "h2",
+          "text": "免税店 — 空港・市内・入国時"
+        },
+        {
+          "type": "p",
+          "text": "免税店は最初から関税とVATがかからない商品を売っています。購入時にパスポートと航空便の情報を提示し、市内・オンラインの免税品は出国日に空港の引き渡しカウンターで受け取ります。免税品はタックスリファンドの対象にならないので、免税店で買った化粧品でもう一度還付を申請することはできません。"
+        },
+        {
+          "type": "p",
+          "text": "入国時の免税範囲は1人800ドル（国内免税店で買った品物を含む）。これに加えて酒は合計2Lかつ400ドルまで、たばこ200本、香水100mlまでが免税です。19歳未満には酒・たばこの免税枠がありません。範囲を超えた分は課税されます。"
+        },
+        {
+          "type": "p",
+          "text": "仁川空港には入国時の免税店があります（第1ターミナル2店、第2ターミナル1店、2019年5月31日から営業）。ここでの購入も800ドルの枠に含まれ、入国時免税店で買った韓国製の品物が先に枠から差し引かれます。"
+        },
+        {
+          "type": "h2",
+          "text": "オリーブヤングで買うときのポイント"
+        },
+        {
+          "type": "p",
+          "text": "オリーブヤングは2026年第1四半期末で全国1,369店。2026年8月には、オフライン売上の33%を訪韓客が占めました。151のグローバル観光地店舗では、外国語対応のスタッフと多言語の案内を増やしています。明洞の「Central Myeongdong Town」は約950坪、1,000以上のブランド、約15,000点、有人レジ22台です。"
+        },
+        {
+          "type": "p",
+          "text": "訪韓客に人気のカテゴリはスキンケア、カラーコスメ、ヘアケア。ダーマスキンケア（+78%）とインナービューティー（+64%）が伸び、ハンドケア売上の40%を訪韓客が占めました。1人あたり平均6点を買い、3人に1人（35%）が1回の購入で100,000ウォン以上を使っています。"
+        },
+        {
+          "type": "p",
+          "text": "即時免税還付は「主要店舗」でのみ対応しているので、支払い前に店頭の表示とレジで確認し、パスポートの実物を持っていきましょう。還付は店のクーポンや割引を引いた実際の支払額を基準に計算されます。購入を分けると1レシートが15,000ウォンを下回って還付を受けられなくなることがあるので、まとめて1回で払いましょう。"
+        },
+        {
+          "type": "table",
+          "header": [
+            "項目",
+            "内容",
+            "発表時点"
+          ],
+          "rows": [
+            [
+              "店舗数",
+              "全国1,369店",
+              "2026年第1四半期末・公開報道（2026-05-31）"
+            ],
+            [
+              "グローバル観光地店舗",
+              "151店 — 外国語対応スタッフと多言語案内を拡充",
+              "2026年8月・CJオリーブヤング（2026-08-31）"
+            ],
+            [
+              "訪韓客の売上",
+              "2026年1〜8月で1兆ウォン超。オフライン売上の33%（2026年8月）",
+              "CJオリーブヤング（2026-08-31）"
+            ],
+            [
+              "人気カテゴリ",
+              "スキンケア、カラーコスメ、ヘアケア。1人平均6点、35%が1回100,000ウォン以上",
+              "CJオリーブヤング（2026-08-31）"
+            ],
+            [
+              "明洞",
+              "Central Myeongdong Town（約950坪、1,000以上のブランド、約15,000点、有人レジ22台）",
+              "CJオリーブヤング（2026-03-26）"
+            ],
+            [
+              "免税還付",
+              "主要店舗で即時還付と還付デスクを運営（店舗による）",
+              "CJオリーブヤング案内・店頭表示で確認"
+            ]
+          ]
+        },
+        {
+          "type": "note",
+          "text": "店舗数・訪韓客の売上・対象店舗は発表時点の数字です。即時還付の可否は店頭の表示と公式サイトで確認してから訪れてください。"
+        },
+        {
+          "type": "h2",
+          "text": "買い物前のチェックリスト"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "パスポートの実物を持っていく（Trip.PASSのモバイルパスポートを受け付ける店は別に表示がある）",
+            "1レシート15,000ウォン以上になるよう、複数の店に分けずにまとめて買う",
+            "免税店での購入とタックスリファンドの購入を分けて考える",
+            "品物は開封・使用せず、出国まで（購入から3か月以内）保管する",
+            "1回100万ウォン・滞在中の合計500万ウォンの上限を把握しておく",
+            "空港の税関と還付窓口の時間をスケジュールに組み込む"
+          ]
+        },
+        {
+          "type": "h2",
+          "text": "確認しておきたいこと"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "還付のルールと上限は、国税庁・韓国関税庁・企画財政部の案内や関連法令で変わる場合があります。確認日は2026年12月22日で、支払い前に店頭と公式案内で再確認してください。",
+            "還付はVAT 10%そのままではなく、代行業者の手数料が引かれます。表の金額は例で、実際の還付はレシートと還付表に従います。",
+            "入国時の800ドルの免税範囲は、海外で買った品物と国内免税店で買った品物の合計です。範囲を超えると税関で課税されます。",
+            "免税品、開封・使用した品物、調理した食品、サービス、会社名義・代理購入はタックスリファンドの対象外です。",
+            "オリーブヤングの店舗数・即時還付対応店・売上は発表時点の数字です。訪れる前に店頭の案内を確認してください。",
+            "ブランド名と商標は情報としての記載で、この記事にはアフィリエイトリンクが含まれていません。",
+            "この記事は一般的な情報で、法律・税務の助言ではありません。"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "外国人の旅行者は韓国で免税還付を受けられますか？",
+          "a": "はい。6か月未満滞在する外国人の旅行者（韓国での所得なし）と、2年以上海外に住み3か月未満滞在する在外韓国人が対象です。1回15,000ウォン以上買い、購入から3か月以内に品物を国外へ持ち出します。"
+        },
+        {
+          "q": "即時免税還付の最低購入金額はいくらですか？",
+          "a": "1回の取引で対象商品を税込み15,000ウォン以上・100万ウォン未満。滞在中の即時還付の購入合計は500万ウォンまでです。"
+        },
+        {
+          "q": "100,000ウォンの買い物でどのくらい戻りますか？",
+          "a": "公表されている還付表では、100,000ウォンの購入で約7,000ウォン。15,000ウォンで1,000ウォン、50,000ウォンで3,000ウォン、1,000,000ウォンで75,000ウォンで、金額は代行業者と金額帯によって変わります。"
+        },
+        {
+          "q": "免税店での購入もタックスリファンドの対象ですか？",
+          "a": "いいえ。免税品はタックスリファンドの対象になりません。免税店とタックスリファンドは別の制度で、同じ品物に二重に適用されることはありません。"
+        },
+        {
+          "q": "空港での還付の手続きは？",
+          "a": "還付書類・品物・パスポートを持って、出国前に税関で輸出確認を受け、保安検査後に還付窓口か自動キオスクで受け取ります。仁川第1ターミナルは還付窓口が3階28番ゲート付近（有人07:00〜22:00、キオスク24時間）です。"
+        },
+        {
+          "q": "オリーブヤングで即時還付は受けられますか？",
+          "a": "主要店舗が即時免税還付に対応しており、すべての店舗ではありません。店頭の表示とレジで支払い前に確認し、パスポートの実物を提示してください。店のクーポンや割引を引いた実際の支払額が15,000ウォン以上必要です。"
+        },
+        {
+          "q": "6か月以上韓国に住む外国人は還付を受けられますか？",
+          "a": "いいえ。6か月以上滞在する人、韓国で働く人、外交官、米軍関係者、会社名義・代理購入は対象外です。"
+        }
+      ],
+      "disclosure": {
+        "hasAffiliate": false,
+        "label": "開示",
+        "affiliateText": "このページにはアフィリエイトリンクが含まれていません。ブランド名・商標は情報としての記載で、どのブランドとも提携・スポンサー関係はありません。",
+        "priceNote": "還付の上限・免税範囲は変わることがあります。お支払いの前に店頭と公式案内でご確認ください。",
+        "note": "원문(en/ko/th)과 동일하게 제휴 링크 없음·브랜드 비제휴 고지."
+      },
+      "checkedNote": "2026年12月22日時点。還付の上限・免税範囲・店舗数・還付窓口の時間は確認時の公式資料にもとづくもので、変わることがあります。",
+      "sourcesNote": "韓国観光公社「タックスリファンド総合案内」（2025-10-20）／国家法令情報センター 外国人観光客特例規定・施行規則（2026-01-02施行）／韓国関税庁「入国時免税店」・「入国時免税のポイント」／CJオリーブヤング（2026-08-31・2026-11-04・2026-03-26）／韓国免税店協会「免税案内」／LACHA オリーブヤング案内（2026-10-01）／ソウルスタート タックスリファンド計算機（2026-12-01確認）。確認日 2026-12-22。",
+      "relatedLinks": [
+        {
+          "label": "韓国コンビニガイド（Tマネー・即時免税還付）",
+          "href": "/ja/korea-convenience-store-guide"
+        },
+        {
+          "label": "コリアグランドセール2027（期間・特典）",
+          "href": "/ja/korea-grand-sale-2027"
+        },
+        {
+          "label": "韓国eSIM比較（Airalo・Ubigi・空港SIM）",
+          "href": "/ja/esim-korea"
+        },
+        {
+          "label": "韓国 1か月生活費・送金ガイド",
+          "href": "/ja/calc/living-cost"
+        }
+      ],
+      "jsonLd": {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Article",
+            "@id": "https://dpick.net/ja/korea-shopping-tax-refund#article",
+            "headline": "韓国ショッピング免税還付ガイド：オリーブヤング、免税店、即時還付の上限",
+            "description": "韓国の買い物の免税還付を整理。店頭の即時還付は1回15,000ウォン以上・100万ウォン未満、滞在中の合計500万ウォンまで。市内の一般還付は600万ウォンまで。免税店との違い、オリーブヤングのコツ、空港での手続きを2026年12月22日時点の公式資料で解説します。",
+            "datePublished": "2027-01-01T09:00:00+09:00",
+            "dateModified": "2027-01-01T09:00:00+09:00",
+            "inLanguage": "ja-JP",
+            "articleSection": "旅行",
+            "keywords": "韓国 免税還付, 韓国 タックスリファンド, オリーブヤング 免税, 韓国 免税店 違い, 仁川空港 免税還付, 韓国 買い物 上限",
+            "author": {
+              "@type": "Organization",
+              "name": "DPick 編集部",
+              "url": "https://dpick.net/"
+            },
+            "publisher": {
+              "@type": "Organization",
+              "name": "디픽넷 (DPick)",
+              "url": "https://dpick.net/",
+              "logo": {
+                "@type": "ImageObject",
+                "url": "https://dpick.net/assets/icon-512.png"
+              },
+              "alternateName": [
+                "디픽",
+                "디픽넷",
+                "DPick",
+                "DPick.net"
+              ],
+              "@id": "https://dpick.net/#organization"
+            },
+            "mainEntityOfPage": {
+              "@type": "WebPage",
+              "@id": "https://dpick.net/ja/korea-shopping-tax-refund"
+            },
+            "image": [
+              "https://dpick.net/assets/img/articles/dpick-inbound-20261223-taxrefund-01a.webp",
+              "https://dpick.net/assets/img/articles/dpick-inbound-20261223-taxrefund-01b.webp"
+            ],
+            "isPartOf": {
+              "@type": "WebSite",
+              "name": "디픽넷 (DPick)",
+              "url": "https://dpick.net/",
+              "alternateName": [
+                "디픽",
+                "디픽넷",
+                "DPick",
+                "DPick.net"
+              ],
+              "@id": "https://dpick.net/#website"
+            }
+          },
+          {
+            "@type": "FAQPage",
+            "@id": "https://dpick.net/ja/korea-shopping-tax-refund#faq",
+            "inLanguage": "ja-JP",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "外国人の旅行者は韓国で免税還付を受けられますか？",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "はい。6か月未満滞在する外国人の旅行者（韓国での所得なし）と、2年以上海外に住み3か月未満滞在する在外韓国人が対象です。1回15,000ウォン以上買い、購入から3か月以内に品物を国外へ持ち出します。"
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "即時免税還付の最低購入金額はいくらですか？",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "1回の取引で対象商品を税込み15,000ウォン以上・100万ウォン未満。滞在中の即時還付の購入合計は500万ウォンまでです。"
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "100,000ウォンの買い物でどのくらい戻りますか？",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "公表されている還付表では、100,000ウォンの購入で約7,000ウォン。15,000ウォンで1,000ウォン、50,000ウォンで3,000ウォン、1,000,000ウォンで75,000ウォンで、金額は代行業者と金額帯によって変わります。"
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "免税店での購入もタックスリファンドの対象ですか？",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "いいえ。免税品はタックスリファンドの対象になりません。免税店とタックスリファンドは別の制度で、同じ品物に二重に適用されることはありません。"
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "空港での還付の手続きは？",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "還付書類・品物・パスポートを持って、出国前に税関で輸出確認を受け、保安検査後に還付窓口か自動キオスクで受け取ります。仁川第1ターミナルは還付窓口が3階28番ゲート付近（有人07:00〜22:00、キオスク24時間）です。"
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "オリーブヤングで即時還付は受けられますか？",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "主要店舗が即時免税還付に対応しており、すべての店舗ではありません。店頭の表示とレジで支払い前に確認し、パスポートの実物を提示してください。店のクーポンや割引を引いた実際の支払額が15,000ウォン以上必要です。"
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "6か月以上韓国に住む外国人は還付を受けられますか？",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "いいえ。6か月以上滞在する人、韓国で働く人、外交官、米軍関係者、会社名義・代理購入は対象外です。"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "breadcrumbLd": {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "@id": "https://dpick.net/ja/korea-shopping-tax-refund#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "DPick ホーム",
+            "item": "https://dpick.net/ja/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "韓国ショッピング免税還付ガイド",
+            "item": "https://dpick.net/ja/korea-shopping-tax-refund"
+          }
+        ]
+      },
+      "bodyCharCount": 5248
+    },
+    {
+      "order": 5,
+      "slug": "korea-grand-sale-2027",
+      "jaPath": "/ja/korea-grand-sale-2027",
+      "canonicalUrl": "https://dpick.net/ja/korea-grand-sale-2027",
+      "sourcePaths": {
+        "ko": "/korea-grand-sale-2027",
+        "en": "/en/korea-grand-sale-2027",
+        "th": "/th/korea-grand-sale-2027"
+      },
+      "priority": 0.9,
+      "footerLabel": "2027 コリアグランドセール",
+      "phase": "phase1",
+      "searchIntent": "コリアグランドセール2027の期間・特典分野・明洞ウェルカムセンターの場所と時間・クーポンブック・問い合わせ先",
+      "targetKeywords": [
+        "コリアグランドセール 2027",
+        "コリアグランドセール 期間",
+        "明洞 ウェルカムセンター",
+        "韓国 冬 セール",
+        "韓国 旅行 特典 2027",
+        "ソルラル セール"
+      ],
+      "sourceCheckedAt": "2026-12-22",
+      "images": [
+        "https://dpick.net/assets/img/dpick-kgs27-01a.webp",
+        "https://dpick.net/assets/img/dpick-kgs27-01b.webp"
+      ],
+      "seo": {
+        "title": "コリアグランドセール2027 — 期間・特典・明洞ウェルカムセンター | DPick",
+        "description": "コリアグランドセール2027は2026年12月23日から2027年2月13日までの53日間。航空・交通、宿泊、ショッピング、グルメ、ビューティーなどの特典と、明洞ウェルカムセンターの場所・営業時間（毎日11:00〜20:00・無料）をまとめました。2026年12月22日時点の公式資料。",
+        "keywords": [
+          "コリアグランドセール 2027",
+          "コリアグランドセール 期間",
+          "明洞 ウェルカムセンター",
+          "韓国 冬 セール",
+          "韓国 旅行 特典 2027",
+          "ソルラル セール"
+        ],
+        "robots": "index, follow, max-image-preview:large",
+        "htmlLang": "ja",
+        "ogLocale": "ja_JP",
+        "ogLocaleAlternates": [
+          "ko_KR",
+          "th_TH",
+          "en_US"
+        ],
+        "ogType": "article",
+        "ogImage": "https://dpick.net/assets/img/dpick-kgs27-01a.webp",
+        "ogImageAlt": "冬のソウルのショッピングストリートを歩く旅行者のイメージ（演出用の画像）",
+        "articleSection": "旅行",
+        "inLanguage": "ja-JP",
+        "datePublished": "2027-01-01T09:00:00+09:00",
+        "dateModified": "2027-01-01T09:00:00+09:00"
+      },
+      "h1": "コリアグランドセール2027：53日間の外国人旅行者向け特典ガイド（2026年12月23日〜2027年2月13日）",
+      "breadcrumb": {
+        "home": "DPick ホーム",
+        "current": "コリアグランドセール2027"
+      },
+      "lead": [
+        "コリアグランドセール2027は、2026年12月23日（水）から2027年2月13日（土）までの53日間。外国人旅行者向けのショッピング・文化・観光フェスティバルで、航空・交通、宿泊、ショッピング、グルメ、ビューティー＆ヘルス、体験、便利サービスにわたる特典があります。2027年の特別テーマは「グルメ」です。",
+        "このページは、2026年12月22日に確認した韓国観光公社・訪韓コリア委員会・公式サイトの資料にもとづく情報です。"
+      ],
+      "keyPoints": [
+        "開催期間：2026年12月23日（水）〜2027年2月13日（土）の53日間（旧正月の連休2027年2月6〜9日を含む）",
+        "対象：外国人旅行者。文化体育観光部主催・訪韓コリア委員会主管",
+        "メインウェルカムセンター：明洞Nスクエア1階ロビー（ソウル市中区明洞キル14）。期間中は毎日11:00〜20:00、入場無料",
+        "特典分野：航空・交通、ショッピング、宿泊、グルメ、ビューティー＆ヘルス、体験、便利サービス。2027年の特別テーマはグルメ",
+        "移動ウェルカムセンター：江原・慶南など全国を巡回。日程は地域により異なる",
+        "問い合わせ：1644-7855・公式サイト en.koreagrandsale.co.kr（英語・日本語・簡体字/繁体字中国語・韓国語）"
+      ],
+      "atAGlance": {
+        "caption": "ひと目でわかるポイント",
+        "rows": [
+          [
+            "開催期間",
+            "2026年12月23日（水）〜2027年2月13日（土）・53日間"
+          ],
+          [
+            "対象",
+            "外国人旅行者"
+          ],
+          [
+            "明洞ウェルカムセンター",
+            "毎日11:00〜20:00・無料"
+          ],
+          [
+            "問い合わせ",
+            "1644-7855／1330"
+          ],
+          [
+            "確認日",
+            "2026年12月22日（韓国観光公社・訪韓コリア委員会・公式サイト）"
+          ]
+        ]
+      },
+      "body": [
+        {
+          "type": "h2",
+          "text": "イベント概要（2026年12月22日確認）"
+        },
+        {
+          "type": "table",
+          "header": [
+            "項目",
+            "内容"
+          ],
+          "rows": [
+            [
+              "イベント",
+              "Korea Grand Sale 2027（コリアグランドセール2027）"
+            ],
+            [
+              "期間",
+              "2026年12月23日（水）〜2027年2月13日（土）・53日間（旧正月の連休2027年2月6〜9日を含む）"
+            ],
+            [
+              "主催・主管",
+              "文化体育観光部主催・訪韓コリア委員会主管"
+            ],
+            [
+              "会場",
+              "明洞Nスクエア1階（明洞ウェルカムセンター）／全国・オンライン・現地"
+            ],
+            [
+              "明洞ウェルカムセンター",
+              "ソウル市中区明洞キル14（明洞2街）・2026年12月23日〜2027年2月13日、毎日11:00〜20:00・無料"
+            ],
+            [
+              "移動ウェルカムセンター",
+              "江原・慶南など全国を巡回・日程は地域による"
+            ],
+            [
+              "問い合わせ・費用",
+              "1644-7855・無料"
+            ],
+            [
+              "公式サイト",
+              "en.koreagrandsale.co.kr（英語・日本語・簡体字/繁体字中国語・韓国語）"
+            ]
+          ]
+        },
+        {
+          "type": "h2",
+          "text": "特典の分野別一覧"
+        },
+        {
+          "type": "table",
+          "header": [
+            "分野",
+            "イベント概要に載っている内容",
+            "確認・利用場所"
+          ],
+          "rows": [
+            [
+              "航空・交通",
+              "訪韓航空券の割引や特典、交通関連の特典",
+              "公式サイト（参加企業）"
+            ],
+            [
+              "宿泊",
+              "国内ホテルチェーン・OTAによる客室割引と特典",
+              "公式サイト・OTA"
+            ],
+            [
+              "ショッピング",
+              "百貨店・免税店・ブランド、イベントのショッピングクーポン",
+              "公式サイト・明洞ウェルカムセンター"
+            ],
+            [
+              "グルメ",
+              "飲食店・カフェの割引、決済特典、Kフード体験（2027年の特別テーマ）",
+              "公式サイト・ウェルカムセンター"
+            ],
+            [
+              "ビューティー＆ヘルス",
+              "参加する美容・健康事業者の特典",
+              "公式サイト"
+            ],
+            [
+              "体験・ツアー",
+              "グローバルOTAを通じた韓国観光商品・体験の割引",
+              "公式サイト・OTA"
+            ],
+            [
+              "賞品・イベント",
+              "即時還付、レシートイベント、抽選、体験プログラム",
+              "明洞・移動ウェルカムセンター"
+            ],
+            [
+              "便利サービス",
+              "イベント情報、ショッピング・観光案内、通訳、無料インターネット/Wi-Fi",
+              "ウェルカムセンター"
+            ]
+          ]
+        },
+        {
+          "type": "note",
+          "text": "参加企業・日程・金額は特典ごとに異なります。公式サイトと現地の案内を確認してください。この表は2026年12月22日に確認したイベント概要と韓国観光公社の情報をまとめたものです。"
+        },
+        {
+          "type": "h2",
+          "text": "明洞ウェルカムセンターと移動ウェルカムセンター"
+        },
+        {
+          "type": "table",
+          "header": [
+            "項目",
+            "メインウェルカムセンター",
+            "移動ウェルカムセンター"
+          ],
+          "rows": [
+            [
+              "場所",
+              "ソウル市中区明洞キル14（明洞2街）、明洞Nスクエア1階ロビー",
+              "江原・慶南など全国を巡回"
+            ],
+            [
+              "日程・時間",
+              "2026年12月23日〜2027年2月13日、毎日11:00〜20:00（53日間）",
+              "日程は地域による"
+            ],
+            [
+              "内容",
+              "イベント・ショッピング・観光案内、体験プログラム、地域ショッピングの特典（レシート特典など）、抽選、参加企業の特典情報、イベントのクーポンブック",
+              "体験プログラム、地域ショッピングの特典（レシート特典など）、抽選"
+            ],
+            [
+              "費用",
+              "無料",
+              "無料"
+            ],
+            [
+              "問い合わせ",
+              "1644-7855",
+              "1644-7855"
+            ]
+          ]
+        },
+        {
+          "type": "h2",
+          "text": "よくある質問"
+        },
+        {
+          "type": "faq_list",
+          "items_from": "faq"
+        },
+        {
+          "type": "h2",
+          "text": "関連ガイド"
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "仁川空港からソウルへの移動ガイド",
+              "href": "/ja/incheon-airport-to-seoul"
+            },
+            {
+              "label": "韓国eSIM比較（Airalo・Ubigi・空港SIM）",
+              "href": "/ja/esim-korea"
+            },
+            {
+              "label": "韓国 旅行保険ガイド",
+              "href": "/ja/korea-travel-insurance"
+            },
+            {
+              "label": "韓国 最初の90日チェックリスト",
+              "href": "/ja/start-korea"
+            },
+            {
+              "label": "韓国 1か月生活費・送金ガイド",
+              "href": "/ja/calc/living-cost"
+            },
+            {
+              "label": "韓国コンビニガイド（Tマネー・免税還付）",
+              "href": "/ja/korea-convenience-store-guide"
+            },
+            {
+              "label": "韓国ショッピング免税還付ガイド",
+              "href": "/ja/korea-shopping-tax-refund"
+            }
+          ]
+        },
+        {
+          "type": "h2",
+          "text": "知っておきたいこと"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "イベントの日程・会場・時間・特典は、2026年12月22日に確認した公式資料（韓国観光公社・訪韓コリア委員会・公式サイト）にもとづくもので、変わることがあります。行く前・予約前に公式サイトを確認してください。",
+            "参加企業・日程・割引・対象条件はプロモーションごとに異なります。このページはイベント概要に載っている分野をまとめたもので、特定の事業者の割引を約束するものではありません。",
+            "価格・為替・決済手数料は確認した時点とカードや決済方法によって異なります。価格は販売元で確認してください。",
+            "このページの画像はAIで生成した演出用のイメージで、公式ポスター・ロゴ・参加企業のロゴではありません。",
+            "1330ヘルプラインはタイ語など一部の言語が08:00〜19:00の対応です。公式サイトは5言語（英語・日本語・簡体字/繁体字中国語・韓国語）で提供されています。",
+            "予約やクーポン登録で入力した個人情報は、その提供元の個人情報方針に従います。DPick.netは代理で予約を行いません。",
+            "イベントは外国人旅行者向けです。対象条件は現地と公式サイトの案内に従います。",
+            "このページにはアフィリエイトリンクが含まれていません。"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "コリアグランドセール2027はいつですか？",
+          "a": "2026年12月23日（水）から2027年2月13日（土）までの53日間で、旧正月の連休（2027年2月6〜9日）を含みます。"
+        },
+        {
+          "q": "誰が参加できますか？",
+          "a": "外国人旅行者が対象です。参加企業や特典によって対象条件が異なる場合があるので、利用前に公式サイトで確認してください。"
+        },
+        {
+          "q": "特典はどこで見られますか？",
+          "a": "公式サイト（en.koreagrandsale.co.kr）、明洞ウェルカムセンター、訪韓コリア委員会の公式SNSで確認できます。ウェルカムセンターではイベントのクーポンブックと特典情報を受け取れます。"
+        },
+        {
+          "q": "明洞ウェルカムセンターはどこにあり、何時に開いていますか？",
+          "a": "ソウル市中区明洞キル14（明洞2街）、明洞Nスクエア1階ロビーにあります。2026年12月23日から2027年2月13日まで毎日11:00〜20:00で、入場は無料です。"
+        },
+        {
+          "q": "クーポンブックはどうやって受け取りますか？",
+          "a": "明洞ウェルカムセンターを訪ねてください。イベント情報、ショッピング・観光案内、コリアグランドセールのクーポンブックなどの特典詳細を受け取れます。クーポンを使える場所と期限は、会場と公式サイトで確認してください。"
+        },
+        {
+          "q": "航空券やホテルの割引はどこで予約できますか？",
+          "a": "公式サイトに掲載されている参加企業とOTAを確認してください。このページは予約を行いません。価格と予約条件は、確認した時点と販売元によって異なります。"
+        },
+        {
+          "q": "旧正月の連休中も特典を使えますか？",
+          "a": "イベントは2027年2月13日まで続くので、旧正月の連休を含みます。個々のプロモーションは期間が違うことがあるため、旅行前に各特典の日程を公式サイトで確認してください。"
+        },
+        {
+          "q": "問い合わせはどこにすればいいですか？",
+          "a": "イベントの質問は1644-7855へ。旅行情報と通訳は1330（韓国内は1330、海外からは+82-2-1330）へ。タイ語など一部の言語は08:00〜19:00に対応しています。"
+        }
+      ],
+      "disclosure": {
+        "hasAffiliate": false,
+        "label": "開示",
+        "affiliateText": "このページにはアフィリエイトリンクが含まれていません。DPick.netはホテル・航空券・ツアーの予約を行いません。予約と支払いは、公式サイトに掲載された参加企業かOTAを通じて行ってください。商品の価格・特典・為替は変わることがあります。",
+        "priceNote": "価格・特典・為替は変わることがあります。予約・購入の前に販売元でご確認ください。",
+        "note": "원문(en/ko/th)과 동일하게 제휴 링크 없음·예약 대행 없음 고지."
+      },
+      "checkedNote": "2026年12月22日時点。イベントの日程・時間・特典は確認時の公式資料にもとづくもので、変わることがあります。",
+      "sourcesNote": "韓国観光公社 VisitKorea「Korea Grand Sale 2027」／訪韓コリア委員会 Korea Grand Sale 概要／Korea Grand Sale 公式サイト／韓国観光公社 1330 旅行ヘルプライン／韓国政策ブリーフィング 2027年カレンダー発表（2026-06-29）／韓国観光公社 お客様サービス基準（1330の言語と時間）／2027 Korea Grand Sale イベント概要（訪韓コリア委員会、2026年9月）。確認日 2026-12-22。",
+      "relatedLinks": [
+        {
+          "label": "韓国ショッピング免税還付ガイド",
+          "href": "/ja/korea-shopping-tax-refund"
+        },
+        {
+          "label": "韓国コンビニガイド（Tマネー・免税還付）",
+          "href": "/ja/korea-convenience-store-guide"
+        },
+        {
+          "label": "仁川空港からソウルへの移動ガイド",
+          "href": "/ja/incheon-airport-to-seoul"
+        },
+        {
+          "label": "韓国eSIM比較（Airalo・Ubigi・空港SIM）",
+          "href": "/ja/esim-korea"
+        }
+      ],
+      "jsonLd": {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Article",
+            "@id": "https://dpick.net/ja/korea-grand-sale-2027#article",
+            "headline": "コリアグランドセール2027：53日間の外国人旅行者向け特典ガイド（2026年12月23日〜2027年2月13日）",
+            "description": "コリアグランドセール2027は2026年12月23日から2027年2月13日までの53日間。航空・交通、宿泊、ショッピング、グルメ、ビューティーなどの特典と、明洞ウェルカムセンターの場所・営業時間（毎日11:00〜20:00・無料）をまとめました。2026年12月22日時点の公式資料。",
+            "datePublished": "2027-01-01T09:00:00+09:00",
+            "dateModified": "2027-01-01T09:00:00+09:00",
+            "inLanguage": "ja-JP",
+            "articleSection": "旅行",
+            "keywords": "コリアグランドセール 2027, コリアグランドセール 期間, 明洞 ウェルカムセンター, 韓国 冬 セール, 韓国 旅行 特典 2027, ソルラル セール",
+            "author": {
+              "@type": "Organization",
+              "name": "DPick 編集部",
+              "url": "https://dpick.net/"
+            },
+            "publisher": {
+              "@type": "Organization",
+              "name": "디픽넷 (DPick)",
+              "url": "https://dpick.net/",
+              "logo": {
+                "@type": "ImageObject",
+                "url": "https://dpick.net/assets/icon-512.png"
+              },
+              "alternateName": [
+                "디픽",
+                "디픽넷",
+                "DPick",
+                "DPick.net"
+              ],
+              "@id": "https://dpick.net/#organization"
+            },
+            "mainEntityOfPage": {
+              "@type": "WebPage",
+              "@id": "https://dpick.net/ja/korea-grand-sale-2027"
+            },
+            "image": [
+              "https://dpick.net/assets/img/dpick-kgs27-01a.webp",
+              "https://dpick.net/assets/img/dpick-kgs27-01b.webp"
+            ],
+            "isPartOf": {
+              "@type": "WebSite",
+              "name": "디픽넷 (DPick)",
+              "url": "https://dpick.net/",
+              "alternateName": [
+                "디픽",
+                "디픽넷",
+                "DPick",
+                "DPick.net"
+              ],
+              "@id": "https://dpick.net/#website"
+            }
+          },
+          {
+            "@type": "FAQPage",
+            "@id": "https://dpick.net/ja/korea-grand-sale-2027#faq",
+            "inLanguage": "ja-JP",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "コリアグランドセール2027はいつですか？",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "2026年12月23日（水）から2027年2月13日（土）までの53日間で、旧正月の連休（2027年2月6〜9日）を含みます。"
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "誰が参加できますか？",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "外国人旅行者が対象です。参加企業や特典によって対象条件が異なる場合があるので、利用前に公式サイトで確認してください。"
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "特典はどこで見られますか？",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "公式サイト（en.koreagrandsale.co.kr）、明洞ウェルカムセンター、訪韓コリア委員会の公式SNSで確認できます。ウェルカムセンターではイベントのクーポンブックと特典情報を受け取れます。"
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "明洞ウェルカムセンターはどこにあり、何時に開いていますか？",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "ソウル市中区明洞キル14（明洞2街）、明洞Nスクエア1階ロビーにあります。2026年12月23日から2027年2月13日まで毎日11:00〜20:00で、入場は無料です。"
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "クーポンブックはどうやって受け取りますか？",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "明洞ウェルカムセンターを訪ねてください。イベント情報、ショッピング・観光案内、コリアグランドセールのクーポンブックなどの特典詳細を受け取れます。クーポンを使える場所と期限は、会場と公式サイトで確認してください。"
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "航空券やホテルの割引はどこで予約できますか？",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "公式サイトに掲載されている参加企業とOTAを確認してください。このページは予約を行いません。価格と予約条件は、確認した時点と販売元によって異なります。"
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "旧正月の連休中も特典を使えますか？",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "イベントは2027年2月13日まで続くので、旧正月の連休を含みます。個々のプロモーションは期間が違うことがあるため、旅行前に各特典の日程を公式サイトで確認してください。"
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "問い合わせはどこにすればいいですか？",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "イベントの質問は1644-7855へ。旅行情報と通訳は1330（韓国内は1330、海外からは+82-2-1330）へ。タイ語など一部の言語は08:00〜19:00に対応しています。"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "breadcrumbLd": {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "@id": "https://dpick.net/ja/korea-grand-sale-2027#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "DPick ホーム",
+            "item": "https://dpick.net/ja/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "コリアグランドセール2027",
+            "item": "https://dpick.net/ja/korea-grand-sale-2027"
+          }
+        ]
+      },
+      "bodyCharCount": 3078
+    }
+  ],
+  "phase1b": [
+    {
+      "order": 7,
+      "slug": "korea-transport",
+      "jaPath": "/ja/korea-transport",
+      "canonicalUrl": "https://dpick.net/ja/korea-transport",
+      "sourcePaths": {
+        "ko": "/korea-transport",
+        "en": "/en/korea-transport",
+        "th": "/th/korea-transport"
+      },
+      "priority": 0.9,
+      "footerLabel": "仁川空港→ソウル 交通・交通カード",
+      "phase": "phase1b",
+      "sourceCheckedAt": "2026-12-21",
+      "images": [
+        "https://dpick.net/assets/img/articles/dpick-money-20261221-transport-01a.webp",
+        "https://dpick.net/assets/img/articles/dpick-money-20261221-transport-01b.webp"
+      ],
+      "seo": {
+        "title": "仁川空港→ソウル交通・Tマネー・WOWPASS・気候同行カード・レンタカー | DPick",
+        "description": "仁川空港からソウルへの移動と、Tマネー・WOWPASS・気候同行カードの選び方、外国人がレンタカーを借りる国際運転免許証（IDP）のルールを2026年12月21日時点の公式情報でまとめます。",
+        "keywords": [
+          "仁川空港 ソウル 交通",
+          "Tマネー 買い方",
+          "WOWPASS 使い方",
+          "気候同行カード 短期券",
+          "韓国 レンタカー 国際運転免許証"
+        ]
+      },
+      "h1": "仁川空港からソウル＆韓国レンタカーガイド2026",
+      "outlineH2": [
+        "空港からソウルへ — 状況別に選ぶ",
+        "交通カード — Tマネー・WOWPASS・気候同行カード",
+        "レンタカー — 外国人は国際運転免許証（IDP）が必要",
+        "予約前のチェックリスト",
+        "確認しておきたいこと",
+        "よくある質問",
+        "公式の出典"
+      ],
+      "note": "1b — 本文翻訳は次パック。メタと見出し構成のみ先行確定。"
+    },
+    {
+      "order": 8,
+      "slug": "start-korea",
+      "jaPath": "/ja/start-korea",
+      "canonicalUrl": "https://dpick.net/ja/start-korea",
+      "sourcePaths": {
+        "ko": "/start-korea",
+        "en": "/en/start-korea",
+        "th": "/th/start-korea"
+      },
+      "priority": 0.8,
+      "footerLabel": "韓国 最初の90日チェックリスト",
+      "phase": "phase1b",
+      "sourceCheckedAt": "2026-12-21",
+      "images": [
+        "https://dpick.net/assets/img/articles/dpick-money-20261221-startkorea-01a.webp",
+        "https://dpick.net/assets/img/articles/dpick-money-20261221-startkorea-01b.webp"
+      ],
+      "seo": {
+        "title": "韓国 最初の90日チェックリスト — 外国人登録・銀行・携帯・保険 | DPick",
+        "description": "韓国に着いてからの最初の90日を公式資料で整理。外国人登録は90日以内（35,000ウォン）、住所変更は15日以内、銀行口座・携帯・国民健康保険・国民年金・税金の手続きを2026年12月21日時点の情報でまとめます。",
+        "keywords": [
+          "韓国 外国人登録証",
+          "韓国 最初の90日",
+          "外国人登録 90日",
+          "韓国 銀行口座 外国人",
+          "韓国 国民健康保険 外国人"
+        ]
+      },
+      "h1": "韓国 最初の90日：外国人登録証（ARC）・銀行口座・携帯・保険チェックリスト2026",
+      "outlineH2": [
+        "到着前",
+        "1〜14日目：外国人登録（ARC）",
+        "1〜14日目：携帯と銀行口座",
+        "15〜30日目：住まい・健康保険・国民年金・交通",
+        "31〜90日目：給与・税金・送金",
+        "90日目以降と在留管理",
+        "公式の相談窓口",
+        "確認しておきたいこと",
+        "よくある質問",
+        "公式の出典"
+      ],
+      "note": "1b — 本文翻訳は次パック。メタと見出し構成のみ先行確定。"
+    },
+    {
+      "order": 9,
+      "slug": "korea-travel-insurance",
+      "jaPath": "/ja/korea-travel-insurance",
+      "canonicalUrl": "https://dpick.net/ja/korea-travel-insurance",
+      "sourcePaths": {
+        "ko": "/korea-travel-insurance",
+        "en": "/en/korea-travel-insurance",
+        "th": "/th/korea-travel-insurance"
+      },
+      "priority": 0.8,
+      "footerLabel": "韓国 旅行者保険",
+      "phase": "phase1b",
+      "sourceCheckedAt": "2026-12-21",
+      "images": [
+        "https://dpick.net/assets/img/articles/dpick-money-20261221-insurance-01a.webp",
+        "https://dpick.net/assets/img/articles/dpick-money-20261221-insurance-01b.webp"
+      ],
+      "seo": {
+        "title": "韓国 旅行保険ガイド — SafetyWing・EKTA・国民健康保険(NHIS) | DPick",
+        "description": "韓国に住む外国人と韓国を訪れる人のための保険ガイド。SafetyWing Nomad InsuranceとEKTAの料金・補償、国民健康保険（NHIS）の適用ルールを2026年12月21日時点の公式情報で比較します。",
+        "keywords": [
+          "韓国 旅行保険",
+          "SafetyWing 韓国",
+          "EKTA 旅行保険",
+          "韓国 国民健康保険 外国人",
+          "NHIS 外国人"
+        ]
+      },
+      "h1": "韓国発の旅行保険2026：外国人居住者と旅行者のためのプラン",
+      "outlineH2": [
+        "この保険が必要な人",
+        "SafetyWing — 4週ごとの更新か12か月の継続か",
+        "EKTA — 短期旅行に向く低い日額",
+        "国民健康保険（NHIS）は旅行保険ではない",
+        "韓国を訪れる人向けの国内保険",
+        "確認しておきたいこと",
+        "よくある質問",
+        "公式の出典"
+      ],
+      "note": "1b — 本文翻訳は次パック。メタと見出し構成のみ先行確定。"
+    }
+  ],
+  "livingCostJa": {
+    "order": 6,
+    "slug": "calc/living-cost",
+    "jaPath": "/ja/calc/living-cost",
+    "canonicalUrl": "https://dpick.net/ja/calc/living-cost",
+    "sourcePaths": {
+      "ko": "/calc/living-cost",
+      "en": "/en/calc/living-cost",
+      "th": "/th/calc/living-cost"
+    },
+    "priority": 0.9,
+    "footerLabel": "韓国 1か月生活費計算",
+    "phase": "phase1",
+    "template": "guide/calc article (Article + FAQPage + BreadcrumbList JSON-LD)",
+    "searchIntent": "韓国（ソウル）の1か月生活費・最低賃金・社会保険料・電気代・家賃・韓国→タイ送金の手数料と上限",
+    "targetKeywords": [
+      "韓国 生活費",
+      "韓国 最低賃金 2026",
+      "韓国 社会保険 料率",
+      "ソウル ワンルーム 家賃",
+      "韓国 電気代",
+      "韓国 都市ガス 料金",
+      "韓国 送金 タイ"
+    ],
+    "sourceCheckedAt": "2026-12-21",
+    "images": [
+      "https://dpick.net/assets/img/articles/dpick-money-20261221-livingcost-01a.webp",
+      "https://dpick.net/assets/img/articles/dpick-money-20261221-livingcost-01b.webp"
+    ],
+    "seo": {
+      "title": "韓国 1か月生活費・送金ガイド2026 — 最低賃金・社会保険・電気代 | DPick",
+      "description": "2026年12月21日時点の公式資料でつくる韓国の生活費ガイド。2026年の最低賃金は月2,156,880ウォン、社会保険の労働者負担は約9.7%。家賃・電気・ガス・水道・携帯・交通の料金と、韓国からタイへの送金手数料・上限をまとめました。",
+      "keywords": [
+        "韓国 生活費",
+        "韓国 最低賃金 2026",
+        "韓国 社会保険 料率",
+        "ソウル ワンルーム 家賃",
+        "韓国 電気代",
+        "韓国 都市ガス 料金",
+        "韓国 送金 タイ"
+      ],
+      "robots": "index, follow, max-image-preview:large",
+      "htmlLang": "ja",
+      "ogLocale": "ja_JP",
+      "ogLocaleAlternates": [
+        "ko_KR",
+        "th_TH",
+        "en_US"
+      ],
+      "ogType": "article",
+      "ogImage": "https://dpick.net/assets/img/articles/dpick-money-20261221-livingcost-01a.webp",
+      "ogImageAlt": "ソウルのワンルームで家計の計算をする様子のイメージ（演出用の画像）",
+      "articleSection": "生活・マネー",
+      "inLanguage": "ja-JP",
+      "datePublished": "2027-01-01T09:00:00+09:00",
+      "dateModified": "2027-01-01T09:00:00+09:00"
+    },
+    "h1": "韓国 1か月生活費・送金ガイド2026：手取りからいくら残るか",
+    "breadcrumb": {
+      "home": "DPick ホーム",
+      "current": "韓国 1か月生活費・送金ガイド"
+    },
+    "lead": [
+      "韓国に住む外国人のための2026年版・生活費ガイドです。2026年の月額最低賃金2,156,880ウォン、労働者の社会保険料率、電気・都市ガス・水道・交通の料金、ソウルのワンルームの家賃データ、韓国からタイへの送金手数料と上限を、2026年12月21日に確認した公式資料で比較します。",
+      "給与から社会保険と税金を引いた手取り、住まい・光熱費・食費を引いて残る金額を、自分の条件で確かめられます。"
+    ],
+    "keyPoints": [
+      "2026年の最低賃金は時給10,320ウォン、週40時間（月209時間基準）で月額2,156,880ウォン。試用期間の最初の3か月は、単純労働を除き最大10%の減額が認められています。",
+      "2026年の労働者負担は、国民年金4.75%、健康保険3.595%、介護保険は健康保険料の13.14%、雇用保険0.9%で、合計は約9.7%。所得税・地方所得税は給与と扶養家族によって変わります。",
+      "2026年第3四半期の1世帯あたり平均消費支出は月303万ウォン（食料・ノンアルコール飲料472,000、住居・水道・エネルギー351,000、交通357,000、情報通信181,000、外食・宿泊490,000）。これは全世帯の平均で、単身世帯の数字ではありません。",
+      "2025年住居実態調査の家賃負担率（RIR）は全国17.0%、首都圏19.7%、ソウル21.5%。2026年10月の民間分析では、2026年9月のソウルのワンルーム（33㎡以下・保証金1,000万ウォン）の平均月額家賃は71万ウォンでした。",
+      "住宅用（低圧）の電気料金は非夏季で、200kWhまで基本910ウォン＋120.0ウォン/kWh、201〜400kWhは1,600ウォン＋214.6ウォン/kWh、400kWh超は7,300ウォン＋307.3ウォン/kWh。これに気候環境料金9.0ウォン/kWhと2026年第4四半期の燃料費調整＋5.0ウォン/kWhが加わり、350kWhなら付加価値税・基金込みで約70,640ウォンです。",
+      "韓国からタイへ送金するときは、手数料ではなく最終的に受け取る金額で比べます。Hanpassは1回無料〜5,000ウォンで平均約3分、E9payはタイ口座への送金が5,000ウォン、SentBeは外国籍者で1回5,000ドル・年間5万ドルまでです。"
+    ],
+    "summaryTable": {
+      "caption": "おもな公式の参考値",
+      "header": [
+        "項目",
+        "公式の参考値",
+        "範囲・基準",
+        "出典"
+      ],
+      "rows": [
+        [
+          "食料・ノンアルコール飲料",
+          "月472,000ウォン",
+          "全国の1世帯以上あたり平均、2026年第3四半期",
+          "統計庁"
+        ],
+        [
+          "外食・宿泊",
+          "月490,000ウォン",
+          "全国の1世帯あたり平均、2026年第3四半期",
+          "統計庁"
+        ],
+        [
+          "住居・水道・エネルギー",
+          "月351,000ウォン（実際の住居費は132,000ウォン）",
+          "全国の1世帯あたり平均、2026年第3四半期",
+          "統計庁"
+        ],
+        [
+          "交通",
+          "月357,000ウォン",
+          "全国の1世帯あたり平均、2026年第3四半期",
+          "統計庁"
+        ],
+        [
+          "情報通信",
+          "月181,000ウォン",
+          "全国の1世帯あたり平均、2026年第3四半期",
+          "統計庁"
+        ],
+        [
+          "保険・医療",
+          "月238,000ウォン",
+          "全国の1世帯あたり平均、2026年第3四半期",
+          "統計庁"
+        ],
+        [
+          "消費支出の合計",
+          "月3,030,000ウォン",
+          "全国の1世帯あたり平均、2026年第3四半期",
+          "統計庁"
+        ],
+        [
+          "賃借世帯の家賃負担率（RIR）",
+          "全国17.0%・首都圏19.7%・ソウル21.5%",
+          "賃借世帯の中央値、2025年",
+          "国土交通部 2025年住居実態調査"
+        ],
+        [
+          "ソウルのワンルーム平均月額家賃",
+          "月710,000ウォン（保証金1,000万ウォン・33㎡以下）",
+          "2026年9月のソウル実取引の分析報道",
+          "ソウル経済新聞・ダバン（国土交通部実取引データ）"
+        ]
+      ],
+      "note": "家計調査の金額は全国の1世帯以上あたりの平均で、単身世帯の数字ではありません。世帯人数・地域・所得によって変わります。ソウルのワンルーム家賃は、ダバンが国土交通部の実取引データを分析した2026年10月22日の報道による数字です。"
+    },
+    "sectionHeadings": [
+      {
+        "en": "How to calculate your monthly living cost",
+        "ko": "한 달 생활비 계산 순서",
+        "ja": "一か月の生活費を計算する手順"
+      },
+      {
+        "en": "2026 minimum wage and payroll deductions",
+        "ko": "2026년 최저임금과 급여 공제",
+        "ja": "2026年の最低賃金と給与からの控除"
+      },
+      {
+        "en": "Housing — rent, maintenance and deposit",
+        "ko": "주거비 — 월세·관리비·보증금",
+        "ja": "住まい — 家賃・管理費・保証金"
+      },
+      {
+        "en": "Electricity, gas, water, phone and transit",
+        "ko": "전기·가스·수도·휴대폰·교통",
+        "ja": "電気・都市ガス・水道・携帯・交通"
+      },
+      {
+        "en": "Remittances — compare the final amount received",
+        "ko": "해외송금 — 수수료보다 최종 수취액",
+        "ja": "海外送金 — 手数料より最終受取額で比べる"
+      },
+      {
+        "en": "Example: KRW 2.5 million salary and a Seoul studio",
+        "ko": "월급 250만원·서울 원룸 가정 예시",
+        "ja": "例：月給250万ウォン・ソウルのワンルーム"
+      },
+      {
+        "en": "Where to confirm officially",
+        "ko": "공식 확인처",
+        "ja": "公式の確認窓口"
+      },
+      {
+        "en": "Please check",
+        "ko": "꼭 확인하세요",
+        "ja": "確認しておきたいこと"
+      },
+      {
+        "en": "Frequently Asked Questions",
+        "ko": "자주 묻는 질문",
+        "ja": "よくある質問（FAQ）"
+      },
+      {
+        "en": "Official sources",
+        "ko": "공식 출처",
+        "ja": "公式の出典"
+      },
+      {
+        "en": "Related guides",
+        "ko": "함께 보면 좋은 가이드",
+        "ja": "関連ガイド"
+      },
+      {
+        "en": "Related calculators",
+        "ko": "관련 계산기",
+        "ja": "関連計算機"
+      }
+    ],
+    "uiStrings": [
+      {
+        "key": "htmlLang",
+        "en": "en",
+        "ja": "ja"
+      },
+      {
+        "key": "langbarAria",
+        "en": "Language",
+        "ja": "言語"
+      },
+      {
+        "key": "breadcrumbHome",
+        "en": "DPick home",
+        "ja": "DPick ホーム"
+      },
+      {
+        "key": "breadcrumbCurrent",
+        "en": "Korea Living Cost & Remittance Guide",
+        "ja": "韓国 1か月生活費・送金ガイド"
+      },
+      {
+        "key": "kicker",
+        "en": "DPick Guide · Based on official sources",
+        "ja": "DPick ガイド・公式資料にもとづく解説"
+      },
+      {
+        "key": "updatedLabel",
+        "en": "Updated 2026-12-21",
+        "ja": "2026-12-21 更新"
+      },
+      {
+        "key": "byline",
+        "en": "DPick Editors",
+        "ja": "DPick 編集部"
+      },
+      {
+        "key": "readTime",
+        "en": "8 min read",
+        "ja": "約8分"
+      },
+      {
+        "key": "share",
+        "en": "Share",
+        "ja": "シェア"
+      },
+      {
+        "key": "keyPointsHeading",
+        "en": "Key points",
+        "ja": "ポイント"
+      },
+      {
+        "key": "summaryTableHeading",
+        "en": "Official reference figures",
+        "ja": "おもな公式の参考値"
+      },
+      {
+        "key": "thItem",
+        "en": "Item",
+        "ja": "項目"
+      },
+      {
+        "key": "thDetail",
+        "en": "Detail",
+        "ja": "内容"
+      },
+      {
+        "key": "thOfficialReference",
+        "en": "Official reference",
+        "ja": "公式の参考値"
+      },
+      {
+        "key": "thScopeBasis",
+        "en": "Scope · basis",
+        "ja": "範囲・基準"
+      },
+      {
+        "key": "thSource",
+        "en": "Source",
+        "ja": "出典"
+      },
+      {
+        "key": "thDeduction",
+        "en": "Deduction",
+        "ja": "控除"
+      },
+      {
+        "key": "thTotalRate",
+        "en": "Total rate",
+        "ja": "料率（合計）"
+      },
+      {
+        "key": "thEmployeeShare",
+        "en": "Employee share",
+        "ja": "労働者負担"
+      },
+      {
+        "key": "thBasisNote",
+        "en": "Basis · note",
+        "ja": "基準・メモ"
+      },
+      {
+        "key": "thRateCharge",
+        "en": "Rate · charge",
+        "ja": "料率・料金"
+      },
+      {
+        "key": "thApplication",
+        "en": "Application",
+        "ja": "適用"
+      },
+      {
+        "key": "thService",
+        "en": "Service",
+        "ja": "サービス"
+      },
+      {
+        "key": "thFee",
+        "en": "Fee",
+        "ja": "手数料"
+      },
+      {
+        "key": "thLimitFeature",
+        "en": "Limit · feature",
+        "ja": "上限・特徴"
+      },
+      {
+        "key": "thOfficialGuidance",
+        "en": "Official guidance",
+        "ja": "公式案内"
+      },
+      {
+        "key": "thPurchase",
+        "en": "Purchase (tax included)",
+        "ja": "購入額（税込み）"
+      },
+      {
+        "key": "thRefundExample",
+        "en": "Refund example",
+        "ja": "還付例"
+      },
+      {
+        "key": "thEffectiveRate",
+        "en": "Effective rate",
+        "ja": "実効率"
+      },
+      {
+        "key": "thMethod",
+        "en": "Method",
+        "ja": "方法"
+      },
+      {
+        "key": "thLimit",
+        "en": "Limit",
+        "ja": "上限"
+      },
+      {
+        "key": "thWhereWhen",
+        "en": "Where / when",
+        "ja": "場所・時期"
+      },
+      {
+        "key": "thWhatToBring",
+        "en": "What to bring",
+        "ja": "持ち物"
+      },
+      {
+        "key": "thNote",
+        "en": "Note",
+        "ja": "メモ"
+      },
+      {
+        "key": "pleaseCheckHeading",
+        "en": "Please check",
+        "ja": "確認しておきたいこと"
+      },
+      {
+        "key": "faqHeading",
+        "en": "Frequently Asked Questions",
+        "ja": "よくある質問（FAQ）"
+      },
+      {
+        "key": "sourcesHeading",
+        "en": "Official sources",
+        "ja": "公式の出典"
+      },
+      {
+        "key": "sourcesCheckedPrefix",
+        "en": "Checked",
+        "ja": "確認"
+      },
+      {
+        "key": "checkedLabel",
+        "en": "Checked",
+        "ja": "確認日"
+      },
+      {
+        "key": "relatedGuidesHeading",
+        "en": "Related guides",
+        "ja": "関連ガイド"
+      },
+      {
+        "key": "relatedCalculatorsHeading",
+        "en": "Related calculators",
+        "ja": "関連計算機"
+      },
+      {
+        "key": "tocHeading",
+        "en": "On this page",
+        "ja": "目次"
+      },
+      {
+        "key": "backToTop",
+        "en": "Back to top",
+        "ja": "ページの先頭へ"
+      },
+      {
+        "key": "copyLink",
+        "en": "Copy link",
+        "ja": "リンクをコピー"
+      },
+      {
+        "key": "copied",
+        "en": "Copied",
+        "ja": "コピーしました"
+      },
+      {
+        "key": "currencyUnit",
+        "en": "KRW",
+        "ja": "ウォン"
+      },
+      {
+        "key": "checkedNote",
+        "en": "As of December 21, 2026.",
+        "ja": "2026年12月21日時点。"
+      },
+      {
+        "key": "aiImageNotice",
+        "en": "Illustrative AI-generated image.",
+        "ja": "AIで生成した演出用のイメージです。"
+      },
+      {
+        "key": "disclaimer",
+        "en": "This article is an information summary by DPick from public official sources, not investment, tax or legal advice.",
+        "ja": "この記事は公開された公式資料をもとにDPickがまとめた情報であり、投資・税務・法律の助言ではありません。"
+      },
+      {
+        "key": "affiliateDisclosureLabel",
+        "en": "Affiliate disclosure",
+        "ja": "アフィリエイト開示（紹介報酬）"
+      },
+      {
+        "key": "affiliateDisclosureText",
+        "en": "This page contains affiliate links. DPick receives a commission when a reader completes a purchase through these links.",
+        "ja": "このページにはアフィリエイトリンクが含まれています。読者がリンク経由で購入を完了すると、DPick.netは紹介報酬を受け取ります。"
+      },
+      {
+        "key": "noAffiliateText",
+        "en": "This page includes no affiliate marketing links.",
+        "ja": "このページにはアフィリエイトリンクが含まれていません。"
+      },
+      {
+        "key": "priceNote",
+        "en": "Prices and availability may change. Check the final price on the official page before paying.",
+        "ja": "価格・在庫は変わることがあります。お支払いの前に公式ページで最終価格をご確認ください。"
+      },
+      {
+        "key": "footerContentTitle",
+        "en": "DPick.net content",
+        "ja": "DPick.net コンテンツ"
+      },
+      {
+        "key": "footerGuidesTitle",
+        "en": "Overseas · Korean Life Guide",
+        "ja": "海外・韓国生活ガイド"
+      },
+      {
+        "key": "footerContentAria",
+        "en": "DPick.net content and guide",
+        "ja": "DPick.net コンテンツ・ガイド"
+      },
+      {
+        "key": "footerGuidesAria",
+        "en": "Overseas · Korean Life Guide",
+        "ja": "海外・韓国生活ガイド"
+      },
+      {
+        "key": "footerServiceHeading",
+        "en": "Service",
+        "ja": "サービス"
+      },
+      {
+        "key": "footerGuideHeading",
+        "en": "Guide",
+        "ja": "案内"
+      },
+      {
+        "key": "footerCollectionHeading",
+        "en": "Collection Guide",
+        "ja": "収集案内"
+      },
+      {
+        "key": "footerCalcsHeading",
+        "en": "Financial & Life Calculator",
+        "ja": "金融・生活計算機"
+      },
+      {
+        "key": "footerSocialHeading",
+        "en": "Official Channels",
+        "ja": "公式チャンネル"
+      }
+    ],
+    "faq": [
+      {
+        "q": "韓国の2026年の最低賃金はいくらですか？",
+        "a": "2026年1月1日から12月31日までは時給10,320ウォン、8時間勤務で日額82,560ウォン、週40時間（月209時間基準）で月額2,156,880ウォンです。"
+      },
+      {
+        "q": "最低賃金から社会保険料はいくら引かれますか？",
+        "a": "労働者負担は国民年金4.75%、健康保険3.595%、介護保険は健康保険料の13.14%、雇用保険0.9%で、合計は約9.7%です。月額2,156,880ウォンなら約209,500ウォンで、所得税・地方所得税は扶養家族や非課税手当によって変わります。"
+      },
+      {
+        "q": "韓国で一人暮らしをすると生活費はいくらかかりますか？",
+        "a": "2026年第3四半期の家計調査では、1世帯あたりの平均消費支出は月303万ウォンでした（1人あたりではありません）。民間の分析では、2026年9月のソウルのワンルーム（33㎡以下）の平均家賃は保証金1,000万ウォン・月71万ウォンでした。家賃・管理費・食費・交通費・通信費・保険料はご自身の条件で合計してください。"
+      },
+      {
+        "q": "ソウルのワンルームの家賃はいくらですか？",
+        "a": "2026年10月の報道によると、2026年9月時点でソウルの連棟・多世帯住宅の33㎡以下のワンルームは平均で保証金1,000万ウォン・月71万ウォンでした。江南区は月97万ウォン、道峰区は月48万ウォンです。"
+      },
+      {
+        "q": "韓国の電気代はいくらですか？",
+        "a": "住宅用（低圧）の非夏季は、200kWhまで基本料910ウォン＋1kWh当たり120.0ウォン、201〜400kWhは1,600ウォン＋214.6ウォン、400kWh超は7,300ウォン＋307.3ウォンです。これに気候環境料金9.0ウォン/kWh、2026年第4四半期の燃料費調整＋5.0ウォン/kWh、付加価値税10%、電力産業基金2.7%が加わり、350kWhなら約70,640ウォンです。"
+      },
+      {
+        "q": "韓国からタイへ送金するとき、どのサービスがいいですか？",
+        "a": "手数料だけでなく最終的に受け取る金額で比べてください。Hanpassは送金1回あたり無料〜5,000ウォンで平均約3分、E9payはタイ口座への送金が5,000ウォン、WireBarleyは50万ウォン以上で手数料無料（報道による）です。SentBeは外国籍者・非居住者について1回5,000ドル・年間5万ドルまでです。銀行では、外国人居住者向けの新韓銀行「100バーツ送金」が1回100バーツ、Wiseは韓国ウォン口座からの直接送金に対応していません。"
+      },
+      {
+        "q": "外国人も韓国の社会保険に入りますか？",
+        "a": "就労していれば、国民年金・健康保険・雇用保険が原則として適用されます。国民年金はD-2留学など一部の在留資格と相互主義による20か国が対象外で、タイは職場加入のみで地域加入は対象外の国です。健康保険は6か月以上滞在する外国人が地域加入者として対象になります。"
+      },
+      {
+        "q": "賃貸契約を結んだあとに必要な手続きは？",
+        "a": "引っ越しから15日以内に住所変更の届け出をします（手数料無料）。賃貸契約書には確定日付を取得し、保証金が6,000万ウォンを超えるか月家賃が30万ウォンを超える場合は、契約から30日以内に賃貸借契約の申告をします。"
+      }
+    ],
+    "relatedGuides": [
+      {
+        "label": "韓国 最初の90日チェックリスト",
+        "href": "/ja/start-korea"
+      },
+      {
+        "label": "韓国eSIM比較（Airalo・Ubigi・空港SIM）",
+        "href": "/ja/esim-korea"
+      },
+      {
+        "label": "韓国 旅行保険ガイド",
+        "href": "/ja/korea-travel-insurance"
+      },
+      {
+        "label": "仁川空港→ソウル 交通・交通カード",
+        "href": "/ja/korea-transport"
+      }
+    ],
+    "relatedCalculators": [],
+    "relatedCalculatorsNote": "JAのローカライズ済み計算機は /ja/calc/living-cost の1本だけなので、関連計算機セクションは省略するか、JA計算機が増えるまで ko 計算機への ?lang=ja リンク（対応確認後）にする。",
+    "disclosure": {
+      "hasAffiliate": true,
+      "label": "アフィリエイト開示（紹介報酬）",
+      "affiliateText": "このページにはアフィリエイトリンク（Airalo）が含まれています。読者がリンク経由で購入を完了すると、DPick.netは紹介報酬を受け取ります。",
+      "priceNote": "価格・在庫は変わることがあります。お支払いの前に公式ページで最終価格をご確認ください。",
+      "note": "원문(en/ko/th)과 동일하게 Airalo 제휴 링크 대상. WireBarley·Saily 등 아직 제휴 승인되지 않은 서비스는 링크하지 않는다."
+    },
+    "checkedNote": "2026年12月21日時点。料金・保険料率・家賃・為替は確認時の資料にもとづくもので、変わることがあります。",
+    "sourcesNote": "原文の公式出典リストをそのまま使用：最低賃金委員会・雇用労働部（2026年最低賃金 告示 第2025-47号）／国民健康保険サービス（2026年保険料率 告示）／社会保険情報センター／国民年金サービス／統計庁 家計動向調査 2026年第3四半期／国土交通部 2025年住居実態調査／ソウル経済新聞 ソウルワンルーム家賃報道（2026-10-22）／ソウル市 都市ガス・水道（アリス）料金表／法制処 電気料金／韓国電力公社 2026年第4四半期 燃料費調整単価／ソウル市 気候同行カード／Tマネー／WOWPASS／WireBarley・Hanpass・E9pay・SentBe 公式案内／KB国民銀行・新韓銀行・カカオバンク・Wise 案内／韓国銀行 基準金利／住宅賃貸借保護法 第7条の2／出入国管理法 第36条／Gov24／国税庁 年末精算案内。確認日 2026-12-21。",
+    "notes": [
+      "原文(en/ko/th)と同じ Article + FAQPage + BreadcrumbList JSON-LD 구조를 쓴다. inLanguage는 ja-JP(사이트 /ja/ 홈 JSON-LD와 동일).",
+      "JSON-LD Article의 image 배열은 반드시 한 번만 'assets/img/articles/...' 경로를 쓴다 — 현재 ko/en/th living-cost 페이지는 'assets/img/articles/assets/img/...'로 이중 경로가 들어가 404가 난다(6개 이미지 URL). JA 신설 시에는 아래 jsonLd.article.image의 올바른 URL을 사용한다.",
+      "표시 날짜 문구('2026-12-21 更新')는 원문 확인일과 같게 두고, JSON-LD datePublished/dateModified는 실제 배포 시각(팩 기준 2027-01-01T09:00:00+09:00)으로 치환한다.",
+      "페이지 본문(h2 12개)은 원문 EN 섹션 구조를 그대로 번역한 12개 제목을 사용한다. 본문 단락·표는 원문을 번역하되 수치는 이 스펙의 FAQ·keyPoints·summaryTable에 적힌 것과 같게 유지한다.",
+      "관련 가이드 4줄은 /ja/ 정식 URL로 연결하고, 관련 계산기 목록은 JA 계산기가 늘 때까지 비워 둔다."
+    ],
+    "jsonLd": {
+      "articleGraph": [
+        {
+          "@type": "Article",
+          "@id": "https://dpick.net/ja/calc/living-cost#article",
+          "headline": "韓国 1か月生活費・送金ガイド2026：手取りからいくら残るか",
+          "description": "2026年12月21日時点の公式資料でつくる韓国の生活費ガイド。2026年の最低賃金は月2,156,880ウォン、社会保険の労働者負担は約9.7%。家賃・電気・ガス・水道・携帯・交通の料金と、韓国からタイへの送金手数料・上限をまとめました。",
+          "datePublished": "2027-01-01T09:00:00+09:00",
+          "dateModified": "2027-01-01T09:00:00+09:00",
+          "inLanguage": "ja-JP",
+          "articleSection": "生活・マネー",
+          "keywords": "韓国 生活費, 韓国 最低賃金 2026, 韓国 社会保険 料率, ソウル ワンルーム 家賃, 韓国 電気代, 韓国 都市ガス 料金, 韓国 送金 タイ",
+          "author": {
+            "@type": "Organization",
+            "name": "DPick 編集部",
+            "url": "https://dpick.net/"
+          },
+          "publisher": {
+            "@type": "Organization",
+            "name": "디픽넷 (DPick)",
+            "url": "https://dpick.net/",
+            "logo": {
+              "@type": "ImageObject",
+              "url": "https://dpick.net/assets/icon-512.png"
+            },
+            "alternateName": [
+              "디픽",
+              "디픽넷",
+              "DPick",
+              "DPick.net"
+            ],
+            "@id": "https://dpick.net/#organization"
+          },
+          "mainEntityOfPage": {
+            "@type": "WebPage",
+            "@id": "https://dpick.net/ja/calc/living-cost"
+          },
+          "image": [
+            "https://dpick.net/assets/img/articles/dpick-money-20261221-livingcost-01a.webp",
+            "https://dpick.net/assets/img/articles/dpick-money-20261221-livingcost-01b.webp"
+          ],
+          "isPartOf": {
+            "@type": "WebSite",
+            "name": "디픽넷 (DPick)",
+            "url": "https://dpick.net/",
+            "alternateName": [
+              "디픽",
+              "디픽넷",
+              "DPick",
+              "DPick.net"
+            ],
+            "@id": "https://dpick.net/#website"
+          }
+        }
+      ],
+      "faqPage": {
+        "@type": "FAQPage",
+        "@id": "https://dpick.net/ja/calc/living-cost#faq",
+        "inLanguage": "ja-JP",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "韓国の2026年の最低賃金はいくらですか？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "2026年1月1日から12月31日までは時給10,320ウォン、8時間勤務で日額82,560ウォン、週40時間（月209時間基準）で月額2,156,880ウォンです。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "最低賃金から社会保険料はいくら引かれますか？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "労働者負担は国民年金4.75%、健康保険3.595%、介護保険は健康保険料の13.14%、雇用保険0.9%で、合計は約9.7%です。月額2,156,880ウォンなら約209,500ウォンで、所得税・地方所得税は扶養家族や非課税手当によって変わります。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "韓国で一人暮らしをすると生活費はいくらかかりますか？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "2026年第3四半期の家計調査では、1世帯あたりの平均消費支出は月303万ウォンでした（1人あたりではありません）。民間の分析では、2026年9月のソウルのワンルーム（33㎡以下）の平均家賃は保証金1,000万ウォン・月71万ウォンでした。家賃・管理費・食費・交通費・通信費・保険料はご自身の条件で合計してください。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "ソウルのワンルームの家賃はいくらですか？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "2026年10月の報道によると、2026年9月時点でソウルの連棟・多世帯住宅の33㎡以下のワンルームは平均で保証金1,000万ウォン・月71万ウォンでした。江南区は月97万ウォン、道峰区は月48万ウォンです。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "韓国の電気代はいくらですか？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "住宅用（低圧）の非夏季は、200kWhまで基本料910ウォン＋1kWh当たり120.0ウォン、201〜400kWhは1,600ウォン＋214.6ウォン、400kWh超は7,300ウォン＋307.3ウォンです。これに気候環境料金9.0ウォン/kWh、2026年第4四半期の燃料費調整＋5.0ウォン/kWh、付加価値税10%、電力産業基金2.7%が加わり、350kWhなら約70,640ウォンです。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "韓国からタイへ送金するとき、どのサービスがいいですか？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "手数料だけでなく最終的に受け取る金額で比べてください。Hanpassは送金1回あたり無料〜5,000ウォンで平均約3分、E9payはタイ口座への送金が5,000ウォン、WireBarleyは50万ウォン以上で手数料無料（報道による）です。SentBeは外国籍者・非居住者について1回5,000ドル・年間5万ドルまでです。銀行では、外国人居住者向けの新韓銀行「100バーツ送金」が1回100バーツ、Wiseは韓国ウォン口座からの直接送金に対応していません。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "外国人も韓国の社会保険に入りますか？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "就労していれば、国民年金・健康保険・雇用保険が原則として適用されます。国民年金はD-2留学など一部の在留資格と相互主義による20か国が対象外で、タイは職場加入のみで地域加入は対象外の国です。健康保険は6か月以上滞在する外国人が地域加入者として対象になります。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "賃貸契約を結んだあとに必要な手続きは？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "引っ越しから15日以内に住所変更の届け出をします（手数料無料）。賃貸契約書には確定日付を取得し、保証金が6,000万ウォンを超えるか月家賃が30万ウォンを超える場合は、契約から30日以内に賃貸借契約の申告をします。"
+            }
+          }
+        ]
+      },
+      "breadcrumbList": {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "@id": "https://dpick.net/ja/calc/living-cost#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "DPick ホーム",
+            "item": "https://dpick.net/ja/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "韓国 1か月生活費・送金ガイド",
+            "item": "https://dpick.net/ja/calc/living-cost"
+          }
+        ]
+      }
+    }
+  },
+  "snippets": {
+    "appliesTo": "일본어(/ja/) 정식 구현 시 — 신규 /ja/ URL 9개 + 기존 ko·th·en 페이지 27개. 라이브 반영은 별도 승인 후.",
+    "launchDatePlaceholder": "2027-01-01",
+    "sitemap": {
+      "file": "https://dpick.net/sitemap.xml",
+      "sitemapIndexNote": "sitemap-index.xml의 sitemap.xml lastmod는 기존 갱신 루틴에 맡긴다. 별도 사이트맵 파일은 필요 없음(신규 9개 URL 모두 sitemap.xml 안에 들어간다).",
+      "newJaUrlBlocks": [
+        {
+          "slug": "esim-korea",
+          "loc": "https://dpick.net/ja/esim-korea",
+          "xml": "  <url>\n    <loc>https://dpick.net/ja/esim-korea</loc>\n    <lastmod>2027-01-01</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>0.9</priority>\n    <xhtml:link rel=\"alternate\" hreflang=\"ko\" href=\"https://dpick.net/esim-korea\"/>\n    <xhtml:link rel=\"alternate\" hreflang=\"th\" href=\"https://dpick.net/th/esim-korea\"/>\n    <xhtml:link rel=\"alternate\" hreflang=\"en\" href=\"https://dpick.net/en/esim-korea\"/>\n    <xhtml:link rel=\"alternate\" hreflang=\"ja\" href=\"https://dpick.net/ja/esim-korea\"/>\n    <xhtml:link rel=\"alternate\" hreflang=\"x-default\" href=\"https://dpick.net/esim-korea\"/>\n  </url>"
+        },
+        {
+          "slug": "incheon-airport-to-seoul",
+          "loc": "https://dpick.net/ja/incheon-airport-to-seoul",
+          "xml": "  <url>\n    <loc>https://dpick.net/ja/incheon-airport-to-seoul</loc>\n    <lastmod>2027-01-01</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n    <xhtml:link rel=\"alternate\" hreflang=\"ko\" href=\"https://dpick.net/incheon-airport-to-seoul\"/>\n    <xhtml:link rel=\"alternate\" hreflang=\"th\" href=\"https://dpick.net/th/incheon-airport-to-seoul\"/>\n    <xhtml:link rel=\"alternate\" hreflang=\"en\" href=\"https://dpick.net/en/incheon-airport-to-seoul\"/>\n    <xhtml:link rel=\"alternate\" hreflang=\"ja\" href=\"https://dpick.net/ja/incheon-airport-to-seoul\"/>\n    <xhtml:link rel=\"alternate\" hreflang=\"x-default\" href=\"https://dpick.net/incheon-airport-to-seoul\"/>\n  </url>"
+        },
+        {
+          "slug": "korea-convenience-store-guide",
+          "loc": "https://dpick.net/ja/korea-convenience-store-guide",
+          "xml": "  <url>\n    <loc>https://dpick.net/ja/korea-convenience-store-guide</loc>\n    <lastmod>2027-01-01</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n    <xhtml:link rel=\"alternate\" hreflang=\"ko\" href=\"https://dpick.net/korea-convenience-store-guide\"/>\n    <xhtml:link rel=\"alternate\" hreflang=\"th\" href=\"https://dpick.net/th/korea-convenience-store-guide\"/>\n    <xhtml:link rel=\"alternate\" hreflang=\"en\" href=\"https://dpick.net/en/korea-convenience-store-guide\"/>\n    <xhtml:link rel=\"alternate\" hreflang=\"ja\" href=\"https://dpick.net/ja/korea-convenience-store-guide\"/>\n    <xhtml:link rel=\"alternate\" hreflang=\"x-default\" href=\"https://dpick.net/korea-convenience-store-guide\"/>\n  </url>"
+        },
+        {
+          "slug": "korea-shopping-tax-refund",
+          "loc": "https://dpick.net/ja/korea-shopping-tax-refund",
+          "xml": "  <url>\n    <loc>https://dpick.net/ja/korea-shopping-tax-refund</loc>\n    <lastmod>2027-01-01</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n    <xhtml:link rel=\"alternate\" hreflang=\"ko\" href=\"https://dpick.net/korea-shopping-tax-refund\"/>\n    <xhtml:link rel=\"alternate\" hreflang=\"th\" href=\"https://dpick.net/th/korea-shopping-tax-refund\"/>\n    <xhtml:link rel=\"alternate\" hreflang=\"en\" href=\"https://dpick.net/en/korea-shopping-tax-refund\"/>\n    <xhtml:link rel=\"alternate\" hreflang=\"ja\" href=\"https://dpick.net/ja/korea-shopping-tax-refund\"/>\n    <xhtml:link rel=\"alternate\" hreflang=\"x-default\" href=\"https://dpick.net/korea-shopping-tax-refund\"/>\n  </url>"
+        },
+        {
+          "slug": "korea-grand-sale-2027",
+          "loc": "https://dpick.net/ja/korea-grand-sale-2027",
+          "xml": "  <url>\n    <loc>https://dpick.net/ja/korea-grand-sale-2027</loc>\n    <lastmod>2027-01-01</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>0.9</priority>\n    <xhtml:link rel=\"alternate\" hreflang=\"ko\" href=\"https://dpick.net/korea-grand-sale-2027\"/>\n    <xhtml:link rel=\"alternate\" hreflang=\"th\" href=\"https://dpick.net/th/korea-grand-sale-2027\"/>\n    <xhtml:link rel=\"alternate\" hreflang=\"en\" href=\"https://dpick.net/en/korea-grand-sale-2027\"/>\n    <xhtml:link rel=\"alternate\" hreflang=\"ja\" href=\"https://dpick.net/ja/korea-grand-sale-2027\"/>\n    <xhtml:link rel=\"alternate\" hreflang=\"x-default\" href=\"https://dpick.net/korea-grand-sale-2027\"/>\n  </url>"
+        },
+        {
+          "slug": "calc/living-cost",
+          "loc": "https://dpick.net/ja/calc/living-cost",
+          "xml": "  <url>\n    <loc>https://dpick.net/ja/calc/living-cost</loc>\n    <lastmod>2027-01-01</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>0.9</priority>\n    <xhtml:link rel=\"alternate\" hreflang=\"ko\" href=\"https://dpick.net/calc/living-cost\"/>\n    <xhtml:link rel=\"alternate\" hreflang=\"th\" href=\"https://dpick.net/th/calc/living-cost\"/>\n    <xhtml:link rel=\"alternate\" hreflang=\"en\" href=\"https://dpick.net/en/calc/living-cost\"/>\n    <xhtml:link rel=\"alternate\" hreflang=\"ja\" href=\"https://dpick.net/ja/calc/living-cost\"/>\n    <xhtml:link rel=\"alternate\" hreflang=\"x-default\" href=\"https://dpick.net/calc/living-cost\"/>\n  </url>"
+        },
+        {
+          "slug": "korea-transport",
+          "loc": "https://dpick.net/ja/korea-transport",
+          "xml": "  <url>\n    <loc>https://dpick.net/ja/korea-transport</loc>\n    <lastmod>2027-01-01</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>0.9</priority>\n    <xhtml:link rel=\"alternate\" hreflang=\"ko\" href=\"https://dpick.net/korea-transport\"/>\n    <xhtml:link rel=\"alternate\" hreflang=\"th\" href=\"https://dpick.net/th/korea-transport\"/>\n    <xhtml:link rel=\"alternate\" hreflang=\"en\" href=\"https://dpick.net/en/korea-transport\"/>\n    <xhtml:link rel=\"alternate\" hreflang=\"ja\" href=\"https://dpick.net/ja/korea-transport\"/>\n    <xhtml:link rel=\"alternate\" hreflang=\"x-default\" href=\"https://dpick.net/korea-transport\"/>\n  </url>"
+        },
+        {
+          "slug": "start-korea",
+          "loc": "https://dpick.net/ja/start-korea",
+          "xml": "  <url>\n    <loc>https://dpick.net/ja/start-korea</loc>\n    <lastmod>2027-01-01</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n    <xhtml:link rel=\"alternate\" hreflang=\"ko\" href=\"https://dpick.net/start-korea\"/>\n    <xhtml:link rel=\"alternate\" hreflang=\"th\" href=\"https://dpick.net/th/start-korea\"/>\n    <xhtml:link rel=\"alternate\" hreflang=\"en\" href=\"https://dpick.net/en/start-korea\"/>\n    <xhtml:link rel=\"alternate\" hreflang=\"ja\" href=\"https://dpick.net/ja/start-korea\"/>\n    <xhtml:link rel=\"alternate\" hreflang=\"x-default\" href=\"https://dpick.net/start-korea\"/>\n  </url>"
+        },
+        {
+          "slug": "korea-travel-insurance",
+          "loc": "https://dpick.net/ja/korea-travel-insurance",
+          "xml": "  <url>\n    <loc>https://dpick.net/ja/korea-travel-insurance</loc>\n    <lastmod>2027-01-01</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n    <xhtml:link rel=\"alternate\" hreflang=\"ko\" href=\"https://dpick.net/korea-travel-insurance\"/>\n    <xhtml:link rel=\"alternate\" hreflang=\"th\" href=\"https://dpick.net/th/korea-travel-insurance\"/>\n    <xhtml:link rel=\"alternate\" hreflang=\"en\" href=\"https://dpick.net/en/korea-travel-insurance\"/>\n    <xhtml:link rel=\"alternate\" hreflang=\"ja\" href=\"https://dpick.net/ja/korea-travel-insurance\"/>\n    <xhtml:link rel=\"alternate\" hreflang=\"x-default\" href=\"https://dpick.net/korea-travel-insurance\"/>\n  </url>"
+        }
+      ],
+      "existingUrlBlockInsertions": [
+        {
+          "slug": "esim-korea",
+          "lang": "ko",
+          "loc": "https://dpick.net/esim-korea",
+          "insertLine": "    <xhtml:link rel=\"alternate\" hreflang=\"ja\" href=\"https://dpick.net/ja/esim-korea\"/>",
+          "insertBefore": "    <xhtml:link rel=\"alternate\" hreflang=\"x-default\" href=\"https://dpick.net/esim-korea\"/>"
+        },
+        {
+          "slug": "esim-korea",
+          "lang": "th",
+          "loc": "https://dpick.net/th/esim-korea",
+          "insertLine": "    <xhtml:link rel=\"alternate\" hreflang=\"ja\" href=\"https://dpick.net/ja/esim-korea\"/>",
+          "insertBefore": "    <xhtml:link rel=\"alternate\" hreflang=\"x-default\" href=\"https://dpick.net/esim-korea\"/>"
+        },
+        {
+          "slug": "esim-korea",
+          "lang": "en",
+          "loc": "https://dpick.net/en/esim-korea",
+          "insertLine": "    <xhtml:link rel=\"alternate\" hreflang=\"ja\" href=\"https://dpick.net/ja/esim-korea\"/>",
+          "insertBefore": "    <xhtml:link rel=\"alternate\" hreflang=\"x-default\" href=\"https://dpick.net/esim-korea\"/>"
+        },
+        {
+          "slug": "incheon-airport-to-seoul",
+          "lang": "ko",
+          "loc": "https://dpick.net/incheon-airport-to-seoul",
+          "insertLine": "    <xhtml:link rel=\"alternate\" hreflang=\"ja\" href=\"https://dpick.net/ja/incheon-airport-to-seoul\"/>",
+          "insertBefore": "    <xhtml:link rel=\"alternate\" hreflang=\"x-default\" href=\"https://dpick.net/incheon-airport-to-seoul\"/>"
+        },
+        {
+          "slug": "incheon-airport-to-seoul",
+          "lang": "th",
+          "loc": "https://dpick.net/th/incheon-airport-to-seoul",
+          "insertLine": "    <xhtml:link rel=\"alternate\" hreflang=\"ja\" href=\"https://dpick.net/ja/incheon-airport-to-seoul\"/>",
+          "insertBefore": "    <xhtml:link rel=\"alternate\" hreflang=\"x-default\" href=\"https://dpick.net/incheon-airport-to-seoul\"/>"
+        },
+        {
+          "slug": "incheon-airport-to-seoul",
+          "lang": "en",
+          "loc": "https://dpick.net/en/incheon-airport-to-seoul",
+          "insertLine": "    <xhtml:link rel=\"alternate\" hreflang=\"ja\" href=\"https://dpick.net/ja/incheon-airport-to-seoul\"/>",
+          "insertBefore": "    <xhtml:link rel=\"alternate\" hreflang=\"x-default\" href=\"https://dpick.net/incheon-airport-to-seoul\"/>"
+        },
+        {
+          "slug": "korea-convenience-store-guide",
+          "lang": "ko",
+          "loc": "https://dpick.net/korea-convenience-store-guide",
+          "insertLine": "    <xhtml:link rel=\"alternate\" hreflang=\"ja\" href=\"https://dpick.net/ja/korea-convenience-store-guide\"/>",
+          "insertBefore": "    <xhtml:link rel=\"alternate\" hreflang=\"x-default\" href=\"https://dpick.net/korea-convenience-store-guide\"/>"
+        },
+        {
+          "slug": "korea-convenience-store-guide",
+          "lang": "th",
+          "loc": "https://dpick.net/th/korea-convenience-store-guide",
+          "insertLine": "    <xhtml:link rel=\"alternate\" hreflang=\"ja\" href=\"https://dpick.net/ja/korea-convenience-store-guide\"/>",
+          "insertBefore": "    <xhtml:link rel=\"alternate\" hreflang=\"x-default\" href=\"https://dpick.net/korea-convenience-store-guide\"/>"
+        },
+        {
+          "slug": "korea-convenience-store-guide",
+          "lang": "en",
+          "loc": "https://dpick.net/en/korea-convenience-store-guide",
+          "insertLine": "    <xhtml:link rel=\"alternate\" hreflang=\"ja\" href=\"https://dpick.net/ja/korea-convenience-store-guide\"/>",
+          "insertBefore": "    <xhtml:link rel=\"alternate\" hreflang=\"x-default\" href=\"https://dpick.net/korea-convenience-store-guide\"/>"
+        },
+        {
+          "slug": "korea-shopping-tax-refund",
+          "lang": "ko",
+          "loc": "https://dpick.net/korea-shopping-tax-refund",
+          "insertLine": "    <xhtml:link rel=\"alternate\" hreflang=\"ja\" href=\"https://dpick.net/ja/korea-shopping-tax-refund\"/>",
+          "insertBefore": "    <xhtml:link rel=\"alternate\" hreflang=\"x-default\" href=\"https://dpick.net/korea-shopping-tax-refund\"/>"
+        },
+        {
+          "slug": "korea-shopping-tax-refund",
+          "lang": "th",
+          "loc": "https://dpick.net/th/korea-shopping-tax-refund",
+          "insertLine": "    <xhtml:link rel=\"alternate\" hreflang=\"ja\" href=\"https://dpick.net/ja/korea-shopping-tax-refund\"/>",
+          "insertBefore": "    <xhtml:link rel=\"alternate\" hreflang=\"x-default\" href=\"https://dpick.net/korea-shopping-tax-refund\"/>"
+        },
+        {
+          "slug": "korea-shopping-tax-refund",
+          "lang": "en",
+          "loc": "https://dpick.net/en/korea-shopping-tax-refund",
+          "insertLine": "    <xhtml:link rel=\"alternate\" hreflang=\"ja\" href=\"https://dpick.net/ja/korea-shopping-tax-refund\"/>",
+          "insertBefore": "    <xhtml:link rel=\"alternate\" hreflang=\"x-default\" href=\"https://dpick.net/korea-shopping-tax-refund\"/>"
+        },
+        {
+          "slug": "korea-grand-sale-2027",
+          "lang": "ko",
+          "loc": "https://dpick.net/korea-grand-sale-2027",
+          "insertLine": "    <xhtml:link rel=\"alternate\" hreflang=\"ja\" href=\"https://dpick.net/ja/korea-grand-sale-2027\"/>",
+          "insertBefore": "    <xhtml:link rel=\"alternate\" hreflang=\"x-default\" href=\"https://dpick.net/korea-grand-sale-2027\"/>"
+        },
+        {
+          "slug": "korea-grand-sale-2027",
+          "lang": "th",
+          "loc": "https://dpick.net/th/korea-grand-sale-2027",
+          "insertLine": "    <xhtml:link rel=\"alternate\" hreflang=\"ja\" href=\"https://dpick.net/ja/korea-grand-sale-2027\"/>",
+          "insertBefore": "    <xhtml:link rel=\"alternate\" hreflang=\"x-default\" href=\"https://dpick.net/korea-grand-sale-2027\"/>"
+        },
+        {
+          "slug": "korea-grand-sale-2027",
+          "lang": "en",
+          "loc": "https://dpick.net/en/korea-grand-sale-2027",
+          "insertLine": "    <xhtml:link rel=\"alternate\" hreflang=\"ja\" href=\"https://dpick.net/ja/korea-grand-sale-2027\"/>",
+          "insertBefore": "    <xhtml:link rel=\"alternate\" hreflang=\"x-default\" href=\"https://dpick.net/korea-grand-sale-2027\"/>"
+        },
+        {
+          "slug": "calc/living-cost",
+          "lang": "ko",
+          "loc": "https://dpick.net/calc/living-cost",
+          "insertLine": "    <xhtml:link rel=\"alternate\" hreflang=\"ja\" href=\"https://dpick.net/ja/calc/living-cost\"/>",
+          "insertBefore": "    <xhtml:link rel=\"alternate\" hreflang=\"x-default\" href=\"https://dpick.net/calc/living-cost\"/>"
+        },
+        {
+          "slug": "calc/living-cost",
+          "lang": "th",
+          "loc": "https://dpick.net/th/calc/living-cost",
+          "insertLine": "    <xhtml:link rel=\"alternate\" hreflang=\"ja\" href=\"https://dpick.net/ja/calc/living-cost\"/>",
+          "insertBefore": "    <xhtml:link rel=\"alternate\" hreflang=\"x-default\" href=\"https://dpick.net/calc/living-cost\"/>"
+        },
+        {
+          "slug": "calc/living-cost",
+          "lang": "en",
+          "loc": "https://dpick.net/en/calc/living-cost",
+          "insertLine": "    <xhtml:link rel=\"alternate\" hreflang=\"ja\" href=\"https://dpick.net/ja/calc/living-cost\"/>",
+          "insertBefore": "    <xhtml:link rel=\"alternate\" hreflang=\"x-default\" href=\"https://dpick.net/calc/living-cost\"/>"
+        },
+        {
+          "slug": "korea-transport",
+          "lang": "ko",
+          "loc": "https://dpick.net/korea-transport",
+          "insertLine": "    <xhtml:link rel=\"alternate\" hreflang=\"ja\" href=\"https://dpick.net/ja/korea-transport\"/>",
+          "insertBefore": "    <xhtml:link rel=\"alternate\" hreflang=\"x-default\" href=\"https://dpick.net/korea-transport\"/>"
+        },
+        {
+          "slug": "korea-transport",
+          "lang": "th",
+          "loc": "https://dpick.net/th/korea-transport",
+          "insertLine": "    <xhtml:link rel=\"alternate\" hreflang=\"ja\" href=\"https://dpick.net/ja/korea-transport\"/>",
+          "insertBefore": "    <xhtml:link rel=\"alternate\" hreflang=\"x-default\" href=\"https://dpick.net/korea-transport\"/>"
+        },
+        {
+          "slug": "korea-transport",
+          "lang": "en",
+          "loc": "https://dpick.net/en/korea-transport",
+          "insertLine": "    <xhtml:link rel=\"alternate\" hreflang=\"ja\" href=\"https://dpick.net/ja/korea-transport\"/>",
+          "insertBefore": "    <xhtml:link rel=\"alternate\" hreflang=\"x-default\" href=\"https://dpick.net/korea-transport\"/>"
+        },
+        {
+          "slug": "start-korea",
+          "lang": "ko",
+          "loc": "https://dpick.net/start-korea",
+          "insertLine": "    <xhtml:link rel=\"alternate\" hreflang=\"ja\" href=\"https://dpick.net/ja/start-korea\"/>",
+          "insertBefore": "    <xhtml:link rel=\"alternate\" hreflang=\"x-default\" href=\"https://dpick.net/start-korea\"/>"
+        },
+        {
+          "slug": "start-korea",
+          "lang": "th",
+          "loc": "https://dpick.net/th/start-korea",
+          "insertLine": "    <xhtml:link rel=\"alternate\" hreflang=\"ja\" href=\"https://dpick.net/ja/start-korea\"/>",
+          "insertBefore": "    <xhtml:link rel=\"alternate\" hreflang=\"x-default\" href=\"https://dpick.net/start-korea\"/>"
+        },
+        {
+          "slug": "start-korea",
+          "lang": "en",
+          "loc": "https://dpick.net/en/start-korea",
+          "insertLine": "    <xhtml:link rel=\"alternate\" hreflang=\"ja\" href=\"https://dpick.net/ja/start-korea\"/>",
+          "insertBefore": "    <xhtml:link rel=\"alternate\" hreflang=\"x-default\" href=\"https://dpick.net/start-korea\"/>"
+        },
+        {
+          "slug": "korea-travel-insurance",
+          "lang": "ko",
+          "loc": "https://dpick.net/korea-travel-insurance",
+          "insertLine": "    <xhtml:link rel=\"alternate\" hreflang=\"ja\" href=\"https://dpick.net/ja/korea-travel-insurance\"/>",
+          "insertBefore": "    <xhtml:link rel=\"alternate\" hreflang=\"x-default\" href=\"https://dpick.net/korea-travel-insurance\"/>"
+        },
+        {
+          "slug": "korea-travel-insurance",
+          "lang": "th",
+          "loc": "https://dpick.net/th/korea-travel-insurance",
+          "insertLine": "    <xhtml:link rel=\"alternate\" hreflang=\"ja\" href=\"https://dpick.net/ja/korea-travel-insurance\"/>",
+          "insertBefore": "    <xhtml:link rel=\"alternate\" hreflang=\"x-default\" href=\"https://dpick.net/korea-travel-insurance\"/>"
+        },
+        {
+          "slug": "korea-travel-insurance",
+          "lang": "en",
+          "loc": "https://dpick.net/en/korea-travel-insurance",
+          "insertLine": "    <xhtml:link rel=\"alternate\" hreflang=\"ja\" href=\"https://dpick.net/ja/korea-travel-insurance\"/>",
+          "insertBefore": "    <xhtml:link rel=\"alternate\" hreflang=\"x-default\" href=\"https://dpick.net/korea-travel-insurance\"/>"
+        }
+      ]
+    },
+    "htmlHead": {
+      "note": "기존 ko/th/en 페이지의 <link rel=\"alternate\" hreflang=\"x-default\" … /> 바로 위에 ja 한 줄을 넣는다. x-default는 지금처럼 ko URL 유지.",
+      "perSlug": [
+        {
+          "slug": "esim-korea",
+          "jaPageHeadLines": [
+            "<link rel=\"canonical\" href=\"https://dpick.net/ja/esim-korea\" />",
+            "<link rel=\"alternate\" hreflang=\"ko\" href=\"https://dpick.net/esim-korea\" />",
+            "<link rel=\"alternate\" hreflang=\"th\" href=\"https://dpick.net/th/esim-korea\" />",
+            "<link rel=\"alternate\" hreflang=\"en\" href=\"https://dpick.net/en/esim-korea\" />",
+            "<link rel=\"alternate\" hreflang=\"ja\" href=\"https://dpick.net/ja/esim-korea\" />",
+            "<link rel=\"alternate\" hreflang=\"x-default\" href=\"https://dpick.net/esim-korea\" />"
+          ],
+          "existingPageInsertLine": "<link rel=\"alternate\" hreflang=\"ja\" href=\"https://dpick.net/ja/esim-korea\" />",
+          "existingPageInsertBefore": "<link rel=\"alternate\" hreflang=\"x-default\" href=\"https://dpick.net/esim-korea\" />",
+          "existingPageTargets": [
+            "https://dpick.net/esim-korea",
+            "https://dpick.net/th/esim-korea",
+            "https://dpick.net/en/esim-korea"
+          ]
+        },
+        {
+          "slug": "incheon-airport-to-seoul",
+          "jaPageHeadLines": [
+            "<link rel=\"canonical\" href=\"https://dpick.net/ja/incheon-airport-to-seoul\" />",
+            "<link rel=\"alternate\" hreflang=\"ko\" href=\"https://dpick.net/incheon-airport-to-seoul\" />",
+            "<link rel=\"alternate\" hreflang=\"th\" href=\"https://dpick.net/th/incheon-airport-to-seoul\" />",
+            "<link rel=\"alternate\" hreflang=\"en\" href=\"https://dpick.net/en/incheon-airport-to-seoul\" />",
+            "<link rel=\"alternate\" hreflang=\"ja\" href=\"https://dpick.net/ja/incheon-airport-to-seoul\" />",
+            "<link rel=\"alternate\" hreflang=\"x-default\" href=\"https://dpick.net/incheon-airport-to-seoul\" />"
+          ],
+          "existingPageInsertLine": "<link rel=\"alternate\" hreflang=\"ja\" href=\"https://dpick.net/ja/incheon-airport-to-seoul\" />",
+          "existingPageInsertBefore": "<link rel=\"alternate\" hreflang=\"x-default\" href=\"https://dpick.net/incheon-airport-to-seoul\" />",
+          "existingPageTargets": [
+            "https://dpick.net/incheon-airport-to-seoul",
+            "https://dpick.net/th/incheon-airport-to-seoul",
+            "https://dpick.net/en/incheon-airport-to-seoul"
+          ]
+        },
+        {
+          "slug": "korea-convenience-store-guide",
+          "jaPageHeadLines": [
+            "<link rel=\"canonical\" href=\"https://dpick.net/ja/korea-convenience-store-guide\" />",
+            "<link rel=\"alternate\" hreflang=\"ko\" href=\"https://dpick.net/korea-convenience-store-guide\" />",
+            "<link rel=\"alternate\" hreflang=\"th\" href=\"https://dpick.net/th/korea-convenience-store-guide\" />",
+            "<link rel=\"alternate\" hreflang=\"en\" href=\"https://dpick.net/en/korea-convenience-store-guide\" />",
+            "<link rel=\"alternate\" hreflang=\"ja\" href=\"https://dpick.net/ja/korea-convenience-store-guide\" />",
+            "<link rel=\"alternate\" hreflang=\"x-default\" href=\"https://dpick.net/korea-convenience-store-guide\" />"
+          ],
+          "existingPageInsertLine": "<link rel=\"alternate\" hreflang=\"ja\" href=\"https://dpick.net/ja/korea-convenience-store-guide\" />",
+          "existingPageInsertBefore": "<link rel=\"alternate\" hreflang=\"x-default\" href=\"https://dpick.net/korea-convenience-store-guide\" />",
+          "existingPageTargets": [
+            "https://dpick.net/korea-convenience-store-guide",
+            "https://dpick.net/th/korea-convenience-store-guide",
+            "https://dpick.net/en/korea-convenience-store-guide"
+          ]
+        },
+        {
+          "slug": "korea-shopping-tax-refund",
+          "jaPageHeadLines": [
+            "<link rel=\"canonical\" href=\"https://dpick.net/ja/korea-shopping-tax-refund\" />",
+            "<link rel=\"alternate\" hreflang=\"ko\" href=\"https://dpick.net/korea-shopping-tax-refund\" />",
+            "<link rel=\"alternate\" hreflang=\"th\" href=\"https://dpick.net/th/korea-shopping-tax-refund\" />",
+            "<link rel=\"alternate\" hreflang=\"en\" href=\"https://dpick.net/en/korea-shopping-tax-refund\" />",
+            "<link rel=\"alternate\" hreflang=\"ja\" href=\"https://dpick.net/ja/korea-shopping-tax-refund\" />",
+            "<link rel=\"alternate\" hreflang=\"x-default\" href=\"https://dpick.net/korea-shopping-tax-refund\" />"
+          ],
+          "existingPageInsertLine": "<link rel=\"alternate\" hreflang=\"ja\" href=\"https://dpick.net/ja/korea-shopping-tax-refund\" />",
+          "existingPageInsertBefore": "<link rel=\"alternate\" hreflang=\"x-default\" href=\"https://dpick.net/korea-shopping-tax-refund\" />",
+          "existingPageTargets": [
+            "https://dpick.net/korea-shopping-tax-refund",
+            "https://dpick.net/th/korea-shopping-tax-refund",
+            "https://dpick.net/en/korea-shopping-tax-refund"
+          ]
+        },
+        {
+          "slug": "korea-grand-sale-2027",
+          "jaPageHeadLines": [
+            "<link rel=\"canonical\" href=\"https://dpick.net/ja/korea-grand-sale-2027\" />",
+            "<link rel=\"alternate\" hreflang=\"ko\" href=\"https://dpick.net/korea-grand-sale-2027\" />",
+            "<link rel=\"alternate\" hreflang=\"th\" href=\"https://dpick.net/th/korea-grand-sale-2027\" />",
+            "<link rel=\"alternate\" hreflang=\"en\" href=\"https://dpick.net/en/korea-grand-sale-2027\" />",
+            "<link rel=\"alternate\" hreflang=\"ja\" href=\"https://dpick.net/ja/korea-grand-sale-2027\" />",
+            "<link rel=\"alternate\" hreflang=\"x-default\" href=\"https://dpick.net/korea-grand-sale-2027\" />"
+          ],
+          "existingPageInsertLine": "<link rel=\"alternate\" hreflang=\"ja\" href=\"https://dpick.net/ja/korea-grand-sale-2027\" />",
+          "existingPageInsertBefore": "<link rel=\"alternate\" hreflang=\"x-default\" href=\"https://dpick.net/korea-grand-sale-2027\" />",
+          "existingPageTargets": [
+            "https://dpick.net/korea-grand-sale-2027",
+            "https://dpick.net/th/korea-grand-sale-2027",
+            "https://dpick.net/en/korea-grand-sale-2027"
+          ]
+        },
+        {
+          "slug": "calc/living-cost",
+          "jaPageHeadLines": [
+            "<link rel=\"canonical\" href=\"https://dpick.net/ja/calc/living-cost\" />",
+            "<link rel=\"alternate\" hreflang=\"ko\" href=\"https://dpick.net/calc/living-cost\" />",
+            "<link rel=\"alternate\" hreflang=\"th\" href=\"https://dpick.net/th/calc/living-cost\" />",
+            "<link rel=\"alternate\" hreflang=\"en\" href=\"https://dpick.net/en/calc/living-cost\" />",
+            "<link rel=\"alternate\" hreflang=\"ja\" href=\"https://dpick.net/ja/calc/living-cost\" />",
+            "<link rel=\"alternate\" hreflang=\"x-default\" href=\"https://dpick.net/calc/living-cost\" />"
+          ],
+          "existingPageInsertLine": "<link rel=\"alternate\" hreflang=\"ja\" href=\"https://dpick.net/ja/calc/living-cost\" />",
+          "existingPageInsertBefore": "<link rel=\"alternate\" hreflang=\"x-default\" href=\"https://dpick.net/calc/living-cost\" />",
+          "existingPageTargets": [
+            "https://dpick.net/calc/living-cost",
+            "https://dpick.net/th/calc/living-cost",
+            "https://dpick.net/en/calc/living-cost"
+          ]
+        },
+        {
+          "slug": "korea-transport",
+          "jaPageHeadLines": [
+            "<link rel=\"canonical\" href=\"https://dpick.net/ja/korea-transport\" />",
+            "<link rel=\"alternate\" hreflang=\"ko\" href=\"https://dpick.net/korea-transport\" />",
+            "<link rel=\"alternate\" hreflang=\"th\" href=\"https://dpick.net/th/korea-transport\" />",
+            "<link rel=\"alternate\" hreflang=\"en\" href=\"https://dpick.net/en/korea-transport\" />",
+            "<link rel=\"alternate\" hreflang=\"ja\" href=\"https://dpick.net/ja/korea-transport\" />",
+            "<link rel=\"alternate\" hreflang=\"x-default\" href=\"https://dpick.net/korea-transport\" />"
+          ],
+          "existingPageInsertLine": "<link rel=\"alternate\" hreflang=\"ja\" href=\"https://dpick.net/ja/korea-transport\" />",
+          "existingPageInsertBefore": "<link rel=\"alternate\" hreflang=\"x-default\" href=\"https://dpick.net/korea-transport\" />",
+          "existingPageTargets": [
+            "https://dpick.net/korea-transport",
+            "https://dpick.net/th/korea-transport",
+            "https://dpick.net/en/korea-transport"
+          ]
+        },
+        {
+          "slug": "start-korea",
+          "jaPageHeadLines": [
+            "<link rel=\"canonical\" href=\"https://dpick.net/ja/start-korea\" />",
+            "<link rel=\"alternate\" hreflang=\"ko\" href=\"https://dpick.net/start-korea\" />",
+            "<link rel=\"alternate\" hreflang=\"th\" href=\"https://dpick.net/th/start-korea\" />",
+            "<link rel=\"alternate\" hreflang=\"en\" href=\"https://dpick.net/en/start-korea\" />",
+            "<link rel=\"alternate\" hreflang=\"ja\" href=\"https://dpick.net/ja/start-korea\" />",
+            "<link rel=\"alternate\" hreflang=\"x-default\" href=\"https://dpick.net/start-korea\" />"
+          ],
+          "existingPageInsertLine": "<link rel=\"alternate\" hreflang=\"ja\" href=\"https://dpick.net/ja/start-korea\" />",
+          "existingPageInsertBefore": "<link rel=\"alternate\" hreflang=\"x-default\" href=\"https://dpick.net/start-korea\" />",
+          "existingPageTargets": [
+            "https://dpick.net/start-korea",
+            "https://dpick.net/th/start-korea",
+            "https://dpick.net/en/start-korea"
+          ]
+        },
+        {
+          "slug": "korea-travel-insurance",
+          "jaPageHeadLines": [
+            "<link rel=\"canonical\" href=\"https://dpick.net/ja/korea-travel-insurance\" />",
+            "<link rel=\"alternate\" hreflang=\"ko\" href=\"https://dpick.net/korea-travel-insurance\" />",
+            "<link rel=\"alternate\" hreflang=\"th\" href=\"https://dpick.net/th/korea-travel-insurance\" />",
+            "<link rel=\"alternate\" hreflang=\"en\" href=\"https://dpick.net/en/korea-travel-insurance\" />",
+            "<link rel=\"alternate\" hreflang=\"ja\" href=\"https://dpick.net/ja/korea-travel-insurance\" />",
+            "<link rel=\"alternate\" hreflang=\"x-default\" href=\"https://dpick.net/korea-travel-insurance\" />"
+          ],
+          "existingPageInsertLine": "<link rel=\"alternate\" hreflang=\"ja\" href=\"https://dpick.net/ja/korea-travel-insurance\" />",
+          "existingPageInsertBefore": "<link rel=\"alternate\" hreflang=\"x-default\" href=\"https://dpick.net/korea-travel-insurance\" />",
+          "existingPageTargets": [
+            "https://dpick.net/korea-travel-insurance",
+            "https://dpick.net/th/korea-travel-insurance",
+            "https://dpick.net/en/korea-travel-insurance"
+          ]
+        }
+      ]
+    },
+    "mpLangbar": {
+      "note": "기존 ko/th/en 페이지의 <nav class=\"mp-langbar\" …>…</nav> 전체를 아래 문자열로 교체(또는 </nav> 앞에 ja <a>만 추가). JA 페이지는 새 nav를 쓴다.",
+      "perSlug": [
+        {
+          "slug": "esim-korea",
+          "jaPage": "<nav class=\"mp-langbar\" aria-label=\"言語\"><a href=\"/esim-korea\" hreflang=\"ko\" lang=\"ko\">한국어</a><a href=\"/th/esim-korea\" hreflang=\"th\" lang=\"th\">ไทย</a><a href=\"/en/esim-korea\" hreflang=\"en\" lang=\"en\">English</a><a href=\"/ja/esim-korea\" hreflang=\"ja\" lang=\"ja\" aria-current=\"page\">日本語</a></nav>",
+          "existing": {
+            "ko_page": "<nav class=\"mp-langbar\" aria-label=\"언어 선택\"><a href=\"/esim-korea\" hreflang=\"ko\" lang=\"ko\" aria-current=\"page\">한국어</a><a href=\"/th/esim-korea\" hreflang=\"th\" lang=\"th\">ไทย</a><a href=\"/en/esim-korea\" hreflang=\"en\" lang=\"en\">English</a><a href=\"/ja/esim-korea\" hreflang=\"ja\" lang=\"ja\">日本語</a></nav>",
+            "en_page": "<nav class=\"mp-langbar\" aria-label=\"Language\"><a href=\"/esim-korea\" hreflang=\"ko\" lang=\"ko\">한국어</a><a href=\"/th/esim-korea\" hreflang=\"th\" lang=\"th\">ไทย</a><a href=\"/en/esim-korea\" hreflang=\"en\" lang=\"en\" aria-current=\"page\">English</a><a href=\"/ja/esim-korea\" hreflang=\"ja\" lang=\"ja\">日本語</a></nav>",
+            "th_page": "<nav class=\"mp-langbar\" aria-label=\"เลือกภาษา\"><a href=\"/esim-korea\" hreflang=\"ko\" lang=\"ko\">한국어</a><a href=\"/th/esim-korea\" hreflang=\"th\" lang=\"th\" aria-current=\"page\">ไทย</a><a href=\"/en/esim-korea\" hreflang=\"en\" lang=\"en\">English</a><a href=\"/ja/esim-korea\" hreflang=\"ja\" lang=\"ja\">日本語</a></nav>"
+          }
+        },
+        {
+          "slug": "incheon-airport-to-seoul",
+          "jaPage": "<nav class=\"mp-langbar\" aria-label=\"言語\"><a href=\"/incheon-airport-to-seoul\" hreflang=\"ko\" lang=\"ko\">한국어</a><a href=\"/th/incheon-airport-to-seoul\" hreflang=\"th\" lang=\"th\">ไทย</a><a href=\"/en/incheon-airport-to-seoul\" hreflang=\"en\" lang=\"en\">English</a><a href=\"/ja/incheon-airport-to-seoul\" hreflang=\"ja\" lang=\"ja\" aria-current=\"page\">日本語</a></nav>",
+          "existing": {
+            "ko_page": "<nav class=\"mp-langbar\" aria-label=\"언어 선택\"><a href=\"/incheon-airport-to-seoul\" hreflang=\"ko\" lang=\"ko\" aria-current=\"page\">한국어</a><a href=\"/th/incheon-airport-to-seoul\" hreflang=\"th\" lang=\"th\">ไทย</a><a href=\"/en/incheon-airport-to-seoul\" hreflang=\"en\" lang=\"en\">English</a><a href=\"/ja/incheon-airport-to-seoul\" hreflang=\"ja\" lang=\"ja\">日本語</a></nav>",
+            "en_page": "<nav class=\"mp-langbar\" aria-label=\"Language\"><a href=\"/incheon-airport-to-seoul\" hreflang=\"ko\" lang=\"ko\">한국어</a><a href=\"/th/incheon-airport-to-seoul\" hreflang=\"th\" lang=\"th\">ไทย</a><a href=\"/en/incheon-airport-to-seoul\" hreflang=\"en\" lang=\"en\" aria-current=\"page\">English</a><a href=\"/ja/incheon-airport-to-seoul\" hreflang=\"ja\" lang=\"ja\">日本語</a></nav>",
+            "th_page": "<nav class=\"mp-langbar\" aria-label=\"เลือกภาษา\"><a href=\"/incheon-airport-to-seoul\" hreflang=\"ko\" lang=\"ko\">한국어</a><a href=\"/th/incheon-airport-to-seoul\" hreflang=\"th\" lang=\"th\" aria-current=\"page\">ไทย</a><a href=\"/en/incheon-airport-to-seoul\" hreflang=\"en\" lang=\"en\">English</a><a href=\"/ja/incheon-airport-to-seoul\" hreflang=\"ja\" lang=\"ja\">日本語</a></nav>"
+          }
+        },
+        {
+          "slug": "korea-convenience-store-guide",
+          "jaPage": "<nav class=\"mp-langbar\" aria-label=\"言語\"><a href=\"/korea-convenience-store-guide\" hreflang=\"ko\" lang=\"ko\">한국어</a><a href=\"/th/korea-convenience-store-guide\" hreflang=\"th\" lang=\"th\">ไทย</a><a href=\"/en/korea-convenience-store-guide\" hreflang=\"en\" lang=\"en\">English</a><a href=\"/ja/korea-convenience-store-guide\" hreflang=\"ja\" lang=\"ja\" aria-current=\"page\">日本語</a></nav>",
+          "existing": {
+            "ko_page": "<nav class=\"mp-langbar\" aria-label=\"언어 선택\"><a href=\"/korea-convenience-store-guide\" hreflang=\"ko\" lang=\"ko\" aria-current=\"page\">한국어</a><a href=\"/th/korea-convenience-store-guide\" hreflang=\"th\" lang=\"th\">ไทย</a><a href=\"/en/korea-convenience-store-guide\" hreflang=\"en\" lang=\"en\">English</a><a href=\"/ja/korea-convenience-store-guide\" hreflang=\"ja\" lang=\"ja\">日本語</a></nav>",
+            "en_page": "<nav class=\"mp-langbar\" aria-label=\"Language\"><a href=\"/korea-convenience-store-guide\" hreflang=\"ko\" lang=\"ko\">한국어</a><a href=\"/th/korea-convenience-store-guide\" hreflang=\"th\" lang=\"th\">ไทย</a><a href=\"/en/korea-convenience-store-guide\" hreflang=\"en\" lang=\"en\" aria-current=\"page\">English</a><a href=\"/ja/korea-convenience-store-guide\" hreflang=\"ja\" lang=\"ja\">日本語</a></nav>",
+            "th_page": "<nav class=\"mp-langbar\" aria-label=\"เลือกภาษา\"><a href=\"/korea-convenience-store-guide\" hreflang=\"ko\" lang=\"ko\">한국어</a><a href=\"/th/korea-convenience-store-guide\" hreflang=\"th\" lang=\"th\" aria-current=\"page\">ไทย</a><a href=\"/en/korea-convenience-store-guide\" hreflang=\"en\" lang=\"en\">English</a><a href=\"/ja/korea-convenience-store-guide\" hreflang=\"ja\" lang=\"ja\">日本語</a></nav>"
+          }
+        },
+        {
+          "slug": "korea-shopping-tax-refund",
+          "jaPage": "<nav class=\"mp-langbar\" aria-label=\"言語\"><a href=\"/korea-shopping-tax-refund\" hreflang=\"ko\" lang=\"ko\">한국어</a><a href=\"/th/korea-shopping-tax-refund\" hreflang=\"th\" lang=\"th\">ไทย</a><a href=\"/en/korea-shopping-tax-refund\" hreflang=\"en\" lang=\"en\">English</a><a href=\"/ja/korea-shopping-tax-refund\" hreflang=\"ja\" lang=\"ja\" aria-current=\"page\">日本語</a></nav>",
+          "existing": {
+            "ko_page": "<nav class=\"mp-langbar\" aria-label=\"언어 선택\"><a href=\"/korea-shopping-tax-refund\" hreflang=\"ko\" lang=\"ko\" aria-current=\"page\">한국어</a><a href=\"/th/korea-shopping-tax-refund\" hreflang=\"th\" lang=\"th\">ไทย</a><a href=\"/en/korea-shopping-tax-refund\" hreflang=\"en\" lang=\"en\">English</a><a href=\"/ja/korea-shopping-tax-refund\" hreflang=\"ja\" lang=\"ja\">日本語</a></nav>",
+            "en_page": "<nav class=\"mp-langbar\" aria-label=\"Language\"><a href=\"/korea-shopping-tax-refund\" hreflang=\"ko\" lang=\"ko\">한국어</a><a href=\"/th/korea-shopping-tax-refund\" hreflang=\"th\" lang=\"th\">ไทย</a><a href=\"/en/korea-shopping-tax-refund\" hreflang=\"en\" lang=\"en\" aria-current=\"page\">English</a><a href=\"/ja/korea-shopping-tax-refund\" hreflang=\"ja\" lang=\"ja\">日本語</a></nav>",
+            "th_page": "<nav class=\"mp-langbar\" aria-label=\"เลือกภาษา\"><a href=\"/korea-shopping-tax-refund\" hreflang=\"ko\" lang=\"ko\">한국어</a><a href=\"/th/korea-shopping-tax-refund\" hreflang=\"th\" lang=\"th\" aria-current=\"page\">ไทย</a><a href=\"/en/korea-shopping-tax-refund\" hreflang=\"en\" lang=\"en\">English</a><a href=\"/ja/korea-shopping-tax-refund\" hreflang=\"ja\" lang=\"ja\">日本語</a></nav>"
+          }
+        },
+        {
+          "slug": "korea-grand-sale-2027",
+          "jaPage": "<nav class=\"mp-langbar\" aria-label=\"言語\"><a href=\"/korea-grand-sale-2027\" hreflang=\"ko\" lang=\"ko\">한국어</a><a href=\"/th/korea-grand-sale-2027\" hreflang=\"th\" lang=\"th\">ไทย</a><a href=\"/en/korea-grand-sale-2027\" hreflang=\"en\" lang=\"en\">English</a><a href=\"/ja/korea-grand-sale-2027\" hreflang=\"ja\" lang=\"ja\" aria-current=\"page\">日本語</a></nav>",
+          "existing": {
+            "ko_page": "<nav class=\"mp-langbar\" aria-label=\"언어 선택\"><a href=\"/korea-grand-sale-2027\" hreflang=\"ko\" lang=\"ko\" aria-current=\"page\">한국어</a><a href=\"/th/korea-grand-sale-2027\" hreflang=\"th\" lang=\"th\">ไทย</a><a href=\"/en/korea-grand-sale-2027\" hreflang=\"en\" lang=\"en\">English</a><a href=\"/ja/korea-grand-sale-2027\" hreflang=\"ja\" lang=\"ja\">日本語</a></nav>",
+            "en_page": "<nav class=\"mp-langbar\" aria-label=\"Language\"><a href=\"/korea-grand-sale-2027\" hreflang=\"ko\" lang=\"ko\">한국어</a><a href=\"/th/korea-grand-sale-2027\" hreflang=\"th\" lang=\"th\">ไทย</a><a href=\"/en/korea-grand-sale-2027\" hreflang=\"en\" lang=\"en\" aria-current=\"page\">English</a><a href=\"/ja/korea-grand-sale-2027\" hreflang=\"ja\" lang=\"ja\">日本語</a></nav>",
+            "th_page": "<nav class=\"mp-langbar\" aria-label=\"เลือกภาษา\"><a href=\"/korea-grand-sale-2027\" hreflang=\"ko\" lang=\"ko\">한국어</a><a href=\"/th/korea-grand-sale-2027\" hreflang=\"th\" lang=\"th\" aria-current=\"page\">ไทย</a><a href=\"/en/korea-grand-sale-2027\" hreflang=\"en\" lang=\"en\">English</a><a href=\"/ja/korea-grand-sale-2027\" hreflang=\"ja\" lang=\"ja\">日本語</a></nav>"
+          }
+        },
+        {
+          "slug": "calc/living-cost",
+          "jaPage": "<nav class=\"mp-langbar\" aria-label=\"言語\"><a href=\"/calc/living-cost\" hreflang=\"ko\" lang=\"ko\">한국어</a><a href=\"/th/calc/living-cost\" hreflang=\"th\" lang=\"th\">ไทย</a><a href=\"/en/calc/living-cost\" hreflang=\"en\" lang=\"en\">English</a><a href=\"/ja/calc/living-cost\" hreflang=\"ja\" lang=\"ja\" aria-current=\"page\">日本語</a></nav>",
+          "existing": {
+            "ko_page": "<nav class=\"mp-langbar\" aria-label=\"언어 선택\"><a href=\"/calc/living-cost\" hreflang=\"ko\" lang=\"ko\" aria-current=\"page\">한국어</a><a href=\"/th/calc/living-cost\" hreflang=\"th\" lang=\"th\">ไทย</a><a href=\"/en/calc/living-cost\" hreflang=\"en\" lang=\"en\">English</a><a href=\"/ja/calc/living-cost\" hreflang=\"ja\" lang=\"ja\">日本語</a></nav>",
+            "en_page": "<nav class=\"mp-langbar\" aria-label=\"Language\"><a href=\"/calc/living-cost\" hreflang=\"ko\" lang=\"ko\">한국어</a><a href=\"/th/calc/living-cost\" hreflang=\"th\" lang=\"th\">ไทย</a><a href=\"/en/calc/living-cost\" hreflang=\"en\" lang=\"en\" aria-current=\"page\">English</a><a href=\"/ja/calc/living-cost\" hreflang=\"ja\" lang=\"ja\">日本語</a></nav>",
+            "th_page": "<nav class=\"mp-langbar\" aria-label=\"เลือกภาษา\"><a href=\"/calc/living-cost\" hreflang=\"ko\" lang=\"ko\">한국어</a><a href=\"/th/calc/living-cost\" hreflang=\"th\" lang=\"th\" aria-current=\"page\">ไทย</a><a href=\"/en/calc/living-cost\" hreflang=\"en\" lang=\"en\">English</a><a href=\"/ja/calc/living-cost\" hreflang=\"ja\" lang=\"ja\">日本語</a></nav>"
+          }
+        },
+        {
+          "slug": "korea-transport",
+          "jaPage": "<nav class=\"mp-langbar\" aria-label=\"言語\"><a href=\"/korea-transport\" hreflang=\"ko\" lang=\"ko\">한국어</a><a href=\"/th/korea-transport\" hreflang=\"th\" lang=\"th\">ไทย</a><a href=\"/en/korea-transport\" hreflang=\"en\" lang=\"en\">English</a><a href=\"/ja/korea-transport\" hreflang=\"ja\" lang=\"ja\" aria-current=\"page\">日本語</a></nav>",
+          "existing": {
+            "ko_page": "<nav class=\"mp-langbar\" aria-label=\"언어 선택\"><a href=\"/korea-transport\" hreflang=\"ko\" lang=\"ko\" aria-current=\"page\">한국어</a><a href=\"/th/korea-transport\" hreflang=\"th\" lang=\"th\">ไทย</a><a href=\"/en/korea-transport\" hreflang=\"en\" lang=\"en\">English</a><a href=\"/ja/korea-transport\" hreflang=\"ja\" lang=\"ja\">日本語</a></nav>",
+            "en_page": "<nav class=\"mp-langbar\" aria-label=\"Language\"><a href=\"/korea-transport\" hreflang=\"ko\" lang=\"ko\">한국어</a><a href=\"/th/korea-transport\" hreflang=\"th\" lang=\"th\">ไทย</a><a href=\"/en/korea-transport\" hreflang=\"en\" lang=\"en\" aria-current=\"page\">English</a><a href=\"/ja/korea-transport\" hreflang=\"ja\" lang=\"ja\">日本語</a></nav>",
+            "th_page": "<nav class=\"mp-langbar\" aria-label=\"เลือกภาษา\"><a href=\"/korea-transport\" hreflang=\"ko\" lang=\"ko\">한국어</a><a href=\"/th/korea-transport\" hreflang=\"th\" lang=\"th\" aria-current=\"page\">ไทย</a><a href=\"/en/korea-transport\" hreflang=\"en\" lang=\"en\">English</a><a href=\"/ja/korea-transport\" hreflang=\"ja\" lang=\"ja\">日本語</a></nav>"
+          }
+        },
+        {
+          "slug": "start-korea",
+          "jaPage": "<nav class=\"mp-langbar\" aria-label=\"言語\"><a href=\"/start-korea\" hreflang=\"ko\" lang=\"ko\">한국어</a><a href=\"/th/start-korea\" hreflang=\"th\" lang=\"th\">ไทย</a><a href=\"/en/start-korea\" hreflang=\"en\" lang=\"en\">English</a><a href=\"/ja/start-korea\" hreflang=\"ja\" lang=\"ja\" aria-current=\"page\">日本語</a></nav>",
+          "existing": {
+            "ko_page": "<nav class=\"mp-langbar\" aria-label=\"언어 선택\"><a href=\"/start-korea\" hreflang=\"ko\" lang=\"ko\" aria-current=\"page\">한국어</a><a href=\"/th/start-korea\" hreflang=\"th\" lang=\"th\">ไทย</a><a href=\"/en/start-korea\" hreflang=\"en\" lang=\"en\">English</a><a href=\"/ja/start-korea\" hreflang=\"ja\" lang=\"ja\">日本語</a></nav>",
+            "en_page": "<nav class=\"mp-langbar\" aria-label=\"Language\"><a href=\"/start-korea\" hreflang=\"ko\" lang=\"ko\">한국어</a><a href=\"/th/start-korea\" hreflang=\"th\" lang=\"th\">ไทย</a><a href=\"/en/start-korea\" hreflang=\"en\" lang=\"en\" aria-current=\"page\">English</a><a href=\"/ja/start-korea\" hreflang=\"ja\" lang=\"ja\">日本語</a></nav>",
+            "th_page": "<nav class=\"mp-langbar\" aria-label=\"เลือกภาษา\"><a href=\"/start-korea\" hreflang=\"ko\" lang=\"ko\">한국어</a><a href=\"/th/start-korea\" hreflang=\"th\" lang=\"th\" aria-current=\"page\">ไทย</a><a href=\"/en/start-korea\" hreflang=\"en\" lang=\"en\">English</a><a href=\"/ja/start-korea\" hreflang=\"ja\" lang=\"ja\">日本語</a></nav>"
+          }
+        },
+        {
+          "slug": "korea-travel-insurance",
+          "jaPage": "<nav class=\"mp-langbar\" aria-label=\"言語\"><a href=\"/korea-travel-insurance\" hreflang=\"ko\" lang=\"ko\">한국어</a><a href=\"/th/korea-travel-insurance\" hreflang=\"th\" lang=\"th\">ไทย</a><a href=\"/en/korea-travel-insurance\" hreflang=\"en\" lang=\"en\">English</a><a href=\"/ja/korea-travel-insurance\" hreflang=\"ja\" lang=\"ja\" aria-current=\"page\">日本語</a></nav>",
+          "existing": {
+            "ko_page": "<nav class=\"mp-langbar\" aria-label=\"언어 선택\"><a href=\"/korea-travel-insurance\" hreflang=\"ko\" lang=\"ko\" aria-current=\"page\">한국어</a><a href=\"/th/korea-travel-insurance\" hreflang=\"th\" lang=\"th\">ไทย</a><a href=\"/en/korea-travel-insurance\" hreflang=\"en\" lang=\"en\">English</a><a href=\"/ja/korea-travel-insurance\" hreflang=\"ja\" lang=\"ja\">日本語</a></nav>",
+            "en_page": "<nav class=\"mp-langbar\" aria-label=\"Language\"><a href=\"/korea-travel-insurance\" hreflang=\"ko\" lang=\"ko\">한국어</a><a href=\"/th/korea-travel-insurance\" hreflang=\"th\" lang=\"th\">ไทย</a><a href=\"/en/korea-travel-insurance\" hreflang=\"en\" lang=\"en\" aria-current=\"page\">English</a><a href=\"/ja/korea-travel-insurance\" hreflang=\"ja\" lang=\"ja\">日本語</a></nav>",
+            "th_page": "<nav class=\"mp-langbar\" aria-label=\"เลือกภาษา\"><a href=\"/korea-travel-insurance\" hreflang=\"ko\" lang=\"ko\">한국어</a><a href=\"/th/korea-travel-insurance\" hreflang=\"th\" lang=\"th\" aria-current=\"page\">ไทย</a><a href=\"/en/korea-travel-insurance\" hreflang=\"en\" lang=\"en\">English</a><a href=\"/ja/korea-travel-insurance\" hreflang=\"ja\" lang=\"ja\">日本語</a></nav>"
+          }
+        }
+      ]
+    },
+    "jaHomeFooter": {
+      "note": "현재 라이브 /ja/ 홈 footer의 footer-guides 두 번째 블록은 일본어 라벨 그대로 href만 한국어 URL이다(P0-2). href만 /ja/ URL로 치환하고, 첫 번째 콘텐츠 블록의 2027 コリアグランドセール도 /ja/korea-grand-sale-2027로 바꾼다.",
+      "guideLinkReplacements": [
+        {
+          "href_from": "/calc/living-cost",
+          "href_to": "/ja/calc/living-cost",
+          "label": "韓国 1か月生活費計算"
+        },
+        {
+          "href_from": "/esim-korea",
+          "href_to": "/ja/esim-korea",
+          "label": "韓国eSIM比較"
+        },
+        {
+          "href_from": "/korea-transport",
+          "href_to": "/ja/korea-transport",
+          "label": "仁川空港→ソウル 交通・交通カード"
+        },
+        {
+          "href_from": "/korea-travel-insurance",
+          "href_to": "/ja/korea-travel-insurance",
+          "label": "韓国 旅行者保険"
+        },
+        {
+          "href_from": "/start-korea",
+          "href_to": "/ja/start-korea",
+          "label": "韓国 最初の90日チェックリスト"
+        },
+        {
+          "href_from": "/incheon-airport-to-seoul",
+          "href_to": "/ja/incheon-airport-to-seoul",
+          "label": "仁川空港→ソウル移動ガイド"
+        },
+        {
+          "href_from": "/korea-shopping-tax-refund",
+          "href_to": "/ja/korea-shopping-tax-refund",
+          "label": "韓国ショッピング・タックスリファンド"
+        },
+        {
+          "href_from": "/korea-convenience-store-guide",
+          "href_to": "/ja/korea-convenience-store-guide",
+          "label": "韓国コンビニガイド"
+        }
+      ],
+      "contentLinkReplacements": [
+        {
+          "href_from": "/playground",
+          "href_to": "/playground",
+          "label": "遊び場"
+        },
+        {
+          "href_from": "/recipe",
+          "href_to": "/recipe",
+          "label": "レシピ"
+        },
+        {
+          "href_from": "/hobby",
+          "href_to": "/hobby",
+          "label": "趣味"
+        },
+        {
+          "href_from": "/festival",
+          "href_to": "/festival",
+          "label": "祭り"
+        },
+        {
+          "href_from": "/korea-grand-sale-2027",
+          "href_to": "/ja/korea-grand-sale-2027",
+          "label": "2027 コリアグランドセール"
+        },
+        {
+          "href_from": "/pickle",
+          "href_to": "/pickle",
+          "label": "Pickle · Muse 招待"
+        }
+      ],
+      "footerGuidesNavHtml": "<nav class=\"footer-guides\" aria-label=\"海外・韓国生活ガイド\">\n  <span class=\"fg-title\">海外・韓国生活ガイド</span>\n  <a href=\"/ja/calc/living-cost\">韓国 1か月生活費計算</a>\n  <a href=\"/ja/esim-korea\">韓国eSIM比較</a>\n  <a href=\"/ja/korea-transport\">仁川空港→ソウル 交通・交通カード</a>\n  <a href=\"/ja/korea-travel-insurance\">韓国 旅行者保険</a>\n  <a href=\"/ja/start-korea\">韓国 最初の90日チェックリスト</a>\n  <a href=\"/ja/incheon-airport-to-seoul\">仁川空港→ソウル移動ガイド</a>\n  <a href=\"/ja/korea-shopping-tax-refund\">韓国ショッピング・タックスリファンド</a>\n  <a href=\"/ja/korea-convenience-store-guide\">韓国コンビニガイド</a>\n</nav>",
+      "footerContentNavHtml": "<nav class=\"footer-guides\" aria-label=\"DPick.net コンテンツ・ガイド\">\n  <span class=\"fg-title\">DPick.net コンテンツ</span>\n  <a href=\"/playground\">遊び場</a>\n  <a href=\"/recipe\">レシピ</a>\n  <a href=\"/hobby\">趣味</a>\n  <a href=\"/festival\">祭り</a>\n  <a href=\"/ja/korea-grand-sale-2027\">2027 コリアグランドセール</a>\n  <a href=\"/pickle\">Pickle · Muse 招待</a>\n</nav>"
+    },
+    "jaSubpageFooter": {
+      "note": "로컬라이즈 가이드·계산기 템플릿이 한국어 공통 footer를 쓰고 있다(P1-1). /ja/ 가이드·계산기 페이지에서는 /ja/ 홈과 같은 일본어 footer 파셜(footerContentNavHtml + footerGuidesNavHtml)을 쓴다.",
+      "footerContentNavHtml": "<nav class=\"footer-guides\" aria-label=\"DPick.net コンテンツ・ガイド\">\n  <span class=\"fg-title\">DPick.net コンテンツ</span>\n  <a href=\"/playground\">遊び場</a>\n  <a href=\"/recipe\">レシピ</a>\n  <a href=\"/hobby\">趣味</a>\n  <a href=\"/festival\">祭り</a>\n  <a href=\"/ja/korea-grand-sale-2027\">2027 コリアグランドセール</a>\n  <a href=\"/pickle\">Pickle · Muse 招待</a>\n</nav>",
+      "footerGuidesNavHtml": "<nav class=\"footer-guides\" aria-label=\"海外・韓国生活ガイド\">\n  <span class=\"fg-title\">海外・韓国生活ガイド</span>\n  <a href=\"/ja/calc/living-cost\">韓国 1か月生活費計算</a>\n  <a href=\"/ja/esim-korea\">韓国eSIM比較</a>\n  <a href=\"/ja/korea-transport\">仁川空港→ソウル 交通・交通カード</a>\n  <a href=\"/ja/korea-travel-insurance\">韓国 旅行者保険</a>\n  <a href=\"/ja/start-korea\">韓国 最初の90日チェックリスト</a>\n  <a href=\"/ja/incheon-airport-to-seoul\">仁川空港→ソウル移動ガイド</a>\n  <a href=\"/ja/korea-shopping-tax-refund\">韓国ショッピング・タックスリファンド</a>\n  <a href=\"/ja/korea-convenience-store-guide\">韓国コンビニガイド</a>\n</nav>"
+    },
+    "jaHomeMainGuideSection": {
+      "note": "P0-2 — /ja/ 홈 <main> 안에 로컬라이즈 링크가 0개다. 아래 가이드 카드 섹션(9개 링크)을 추가한다. 클래스명은 예시이며 기존 홈 섹션·카드 마크업/스타일을 재사용한다.",
+      "html": "<section class=\"section-block home-guides\" aria-labelledby=\"jaGuidesTitle\">\n  <h2 id=\"jaGuidesTitle\" class=\"section-heading\">海外・韓国生活ガイド</h2>\n  <ul class=\"home-guide-cards\">\n    <li><a href=\"/ja/esim-korea\"><strong>韓国eSIM比較</strong><span>Airalo・Ubigi・空港SIMの料金と設定</span></a></li>\n    <li><a href=\"/ja/incheon-airport-to-seoul\"><strong>仁川空港→ソウル移動ガイド</strong><span>到着時間別の移動手段と料金</span></a></li>\n    <li><a href=\"/ja/korea-convenience-store-guide\"><strong>韓国コンビニガイド</strong><span>CU・GS25・7-Eleven、Tマネー、即時免税還付</span></a></li>\n    <li><a href=\"/ja/korea-shopping-tax-refund\"><strong>韓国ショッピング・タックスリファンド</strong><span>オリーブヤング・免税店・還付の上限</span></a></li>\n    <li><a href=\"/ja/korea-grand-sale-2027\"><strong>2027 コリアグランドセール</strong><span>期間・特典・明洞ウェルカムセンター</span></a></li>\n    <li><a href=\"/ja/calc/living-cost\"><strong>韓国 1か月生活費計算</strong><span>最低賃金・社会保険・家賃・電気代・送金</span></a></li>\n    <li><a href=\"/ja/korea-transport\"><strong>仁川空港→ソウル 交通・交通カード</strong><span>Tマネー・WOWPASS・気候同行カード・レンタカー</span></a></li>\n    <li><a href=\"/ja/start-korea\"><strong>韓国 最初の90日チェックリスト</strong><span>外国人登録・銀行・携帯・保険</span></a></li>\n    <li><a href=\"/ja/korea-travel-insurance\"><strong>韓国 旅行者保険</strong><span>SafetyWing・EKTA・NHIS</span></a></li>\n  </ul>\n</section>"
+    },
+    "jaHomeLangbar": {
+      "note": "P2-3 — /ja/ 홈에는 언어 전환 UI가 없다. 홈에도 mp-langbar(11개 언어)를 넣는다. 아래는 같은 11개 언어 링크(현재 /ja/ 홈 hreflang 12줄과 같은 순서).",
+      "html": "<nav class=\"mp-langbar\" aria-label=\"言語\"><a href=\"/\" hreflang=\"ko\" lang=\"ko\">한국어</a><a href=\"/en/\" hreflang=\"en\" lang=\"en\">English</a><a href=\"/ja/\" hreflang=\"ja\" lang=\"ja\" aria-current=\"page\">日本語</a><a href=\"/zh/\" hreflang=\"zh\" lang=\"zh-CN\">中文</a><a href=\"/th/\" hreflang=\"th\" lang=\"th\">ไทย</a><a href=\"/lo/\" hreflang=\"lo\" lang=\"lo\">ລາວ</a><a href=\"/km/\" hreflang=\"km\" lang=\"km\">ខ្មែរ</a><a href=\"/fr/\" hreflang=\"fr\" lang=\"fr\">Français</a><a href=\"/ru/\" hreflang=\"ru\" lang=\"ru\">Русский</a><a href=\"/vi/\" hreflang=\"vi\" lang=\"vi\">Tiếng Việt</a><a href=\"/mn/\" hreflang=\"mn\" lang=\"mn\">Монгол</a></nav>"
+    }
+  },
+  "implementationChecklist": [
+    "/ja/<slug> 9개 라우트를 만든다: 가이드 5종은 §3 초안, /ja/calc/living-cost는 §4 스펙. HTML lang=ja, canonical=https://dpick.net/ja/<slug>, robots index,follow.",
+    "각 /ja/<slug> head에 hreflang 5줄(ko·th·en·ja·x-default) + canonical을 넣는다(§5.3). og:locale=ja_JP, og:locale:alternate=ko_KR·th_TH·en_US.",
+    "기존 ko/th/en 27개 페이지 head에 hreflang=ja 한 줄(x-default 바로 위)과 mp-langbar 日本語 링크를 넣는다(§5.3·§5.4).",
+    "/ja/ 홈 footer footer-guides href 8곳과 콘텐츠 블록의 2027 コリアグランドセール href를 /ja/ URL로 치환한다(§5.5).",
+    "/ja/ 홈 <main>에 가이드 카드 섹션 9링크를 추가하고(§5.6), 홈에도 mp-langbar를 넣는다(§5.7, P2-3).",
+    "/ja/ 가이드·계산기 템플릿의 footer를 한국어 공통 파셜 대신 일본어 footer 파셜로 바꾼다(P1-1, §5.5 jaSubpageFooter).",
+    "sitemap.xml에 신규 /ja/ <url> 9블록을 넣고(§5.1), 기존 27블록의 x-default 위에 ja xhtml:link를 한 줄씩 넣는다(§5.2). lastmod는 실제 배포일로 치환.",
+    "JSON-LD: Article(ja-JP) + FAQPage + BreadcrumbList — 각 초안의 jsonLd를 그대로 쓰고, image는 단일 경로 URL(/assets/img/articles/...)만 쓴다.",
+    "배포 후 검증: /ja/<slug> 9개 200·index, hreflang 4자 상호참조, sitemap↔HTML hreflang 일치, <html lang=\"ja\">, /ja/ 페이지 <main>·<footer> 한국어 토큰 0~1.",
+    "1b로 남긴 korea-transport·start-korea·korea-travel-insurance 본문 번역을 다음 팩에서 채운다(메타·h2 개요는 §phase1b에 고정).",
+    "부수 결함 수정 권장: ko/en/th 7개 페이지 Article JSON-LD image 이중 경로 404(§8)."
+  ],
+  "verification": {
+    "checkedAtKst": "2027-01-01 04:20 KST",
+    "draftChecks": {
+      "guideCount": 5,
+      "phase1bCount": 3,
+      "titleMax": 50,
+      "descMax": 149,
+      "ellipsisInDesc": 0,
+      "articleLdCount": 6,
+      "faqPageLdCount": 6,
+      "faqTotalQuestions": 44,
+      "bodyCharCounts": {
+        "esim-korea": 5539,
+        "incheon-airport-to-seoul": 6969,
+        "korea-convenience-store-guide": 4965,
+        "korea-shopping-tax-refund": 5248,
+        "korea-grand-sale-2027": 3078
+      },
+      "livingCostFaqCount": 8,
+      "uiStringCount": 62,
+      "sectionHeadingCount": 12
+    },
+    "snippetChecks": {
+      "sitemapXmlBlocksParsed": 9,
+      "existingXhtmlInsertions": 27,
+      "headSnippetsParsed": 9,
+      "langbarSnippetsParsed": 9,
+      "hreflangConsistentSlugs": 9,
+      "footerAndMainHtmlParsed": true,
+      "footerCoversAll9JaUrls": true,
+      "mainSectionCoversAll9JaUrls": true
+    },
+    "images": {
+      "total": 18,
+      "http200": 18,
+      "allOk": true,
+      "results": {
+        "https://dpick.net/assets/img/articles/dpick-inbound-20261223-airportseoul-01a.webp": 200,
+        "https://dpick.net/assets/img/articles/dpick-inbound-20261223-airportseoul-01b.webp": 200,
+        "https://dpick.net/assets/img/articles/dpick-inbound-20261223-convenience-01a.webp": 200,
+        "https://dpick.net/assets/img/articles/dpick-inbound-20261223-convenience-01b.webp": 200,
+        "https://dpick.net/assets/img/articles/dpick-inbound-20261223-taxrefund-01a.webp": 200,
+        "https://dpick.net/assets/img/articles/dpick-inbound-20261223-taxrefund-01b.webp": 200,
+        "https://dpick.net/assets/img/articles/dpick-money-20261221-esim-01a.webp": 200,
+        "https://dpick.net/assets/img/articles/dpick-money-20261221-esim-01b.webp": 200,
+        "https://dpick.net/assets/img/articles/dpick-money-20261221-insurance-01a.webp": 200,
+        "https://dpick.net/assets/img/articles/dpick-money-20261221-insurance-01b.webp": 200,
+        "https://dpick.net/assets/img/articles/dpick-money-20261221-livingcost-01a.webp": 200,
+        "https://dpick.net/assets/img/articles/dpick-money-20261221-livingcost-01b.webp": 200,
+        "https://dpick.net/assets/img/articles/dpick-money-20261221-startkorea-01a.webp": 200,
+        "https://dpick.net/assets/img/articles/dpick-money-20261221-startkorea-01b.webp": 200,
+        "https://dpick.net/assets/img/articles/dpick-money-20261221-transport-01a.webp": 200,
+        "https://dpick.net/assets/img/articles/dpick-money-20261221-transport-01b.webp": 200,
+        "https://dpick.net/assets/img/dpick-kgs27-01a.webp": 200,
+        "https://dpick.net/assets/img/dpick-kgs27-01b.webp": 200
+      }
+    },
+    "liveStatus": {
+      "existingGuideUrls": {
+        "total": 27,
+        "http200": 27
+      },
+      "targetJaUrls": {
+        "total": 9,
+        "http404": 9
+      }
+    },
+    "complianceScanSummary": {
+      "internalNames": 0,
+      "residencePlaceNames": 0,
+      "bannedContentWords": 0,
+      "bannedMedia": 0,
+      "aiToolMentions": 0,
+      "pii": 0
+    }
+  },
+  "compliance": {
+    "checkedAtKst": "2027-01-01 04:20 KST",
+    "scope": "JSON 전체(compliance 블록 제외) + MD 본문 전체 스캔",
+    "rules": [
+      {
+        "id": "internalNames",
+        "desc": "내부 인명·팀 호칭·내부 업무번호",
+        "hits": 0
+      },
+      {
+        "id": "residencePlaceNames",
+        "desc": "사용자 거주 지역명",
+        "hits": 0
+      },
+      {
+        "id": "bannedContentWords",
+        "desc": "가격 단정 표현·엔터테인먼트·특정 콘텐츠 브랜드(한국어/일본어)",
+        "hits": 0
+      },
+      {
+        "id": "bannedMedia",
+        "desc": "금지 언론사·제3자 블로그 출처",
+        "hits": 0
+      },
+      {
+        "id": "aiToolMentions",
+        "desc": "작성 도구 언급(AI 연출 이미지 고지 문구는 별도 허용)",
+        "hits": 0
+      },
+      {
+        "id": "pii",
+        "desc": "이메일·전화번호·주민번호 패턴",
+        "hits": 0
+      }
+    ],
+    "hitsByRule": {
+      "internal": {},
+      "residence": {},
+      "bannedContent": {},
+      "bannedMedia": {},
+      "aiToolMentions": {},
+      "pii": {
+        "email": 0,
+        "phone_kr": 0,
+        "rrn": 0
+      }
+    },
+    "totalHits": 0,
+    "allowedAiNotice": "「AIで生成した演出用のイメージです。」 — 이미지 연출 고지(허용)"
+  }
+}
