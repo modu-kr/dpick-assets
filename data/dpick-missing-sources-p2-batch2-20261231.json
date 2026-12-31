@@ -1,0 +1,2086 @@
+{
+ "schema": "dpick-patch/missing-sources-p2-pack-v1",
+ "kind": "missing-sources-p2-batch2",
+ "batch": 2,
+ "title": "디픽넷 출처(sources) 없는 P2 기사 2차 공식 출처 보강 팩 (2026-12-31)",
+ "site": "https://dpick.net",
+ "generatedAtKst": "2026-12-31 19:14 KST",
+ "verifiedAtKst": "2026-12-31 19:13 KST",
+ "author": "디픽넷 편집팀",
+ "status": "staged-for-dev (스테이징 보강안 · 라이브 articles.json / manifest.json 무변경)",
+ "source": {
+  "liveArticlesUrl": "https://dpick.net/data/articles.json",
+  "liveArticlesHttp": 200,
+  "liveArticlesSha256": "a98571689d5c1bb42d70f54cb9b410e2b307a0deca15a6b39b0c42828adfb1ba",
+  "updatedAt": "2026-12-31T08:31:39Z",
+  "generatedAtKst": "2026-12-21 13:55 KST",
+  "articleCount": 447,
+  "fetchedAtKst": "2026-12-31 19:14 KST",
+  "triageFile": "data/dpick-missing-sources-triage-20261231.json",
+  "triageCommit": "6ab7c9f3e00cd6df5cc2d28d79fe85967ae61f3a",
+  "triageSha256": "3073d1f0a2ddc8bab7244f9da4743456394681b91cf7498fa1b2eaf83a4a4ef4",
+  "triageBuildSnapshotSha256": "d96da2589f161f51b6a4768f34328b8880ca9cda152cf0e2826aef64e3f36c36",
+  "triageBuildSnapshotNote": "분류 문서(6ab7c9f3)는 444편 스냅샷(d96da258…) 기준으로 작성됐고, 이 팩은 2026-12-31 17:31 KST 갱신된 라이브 447편(a9857168…)의 현재 상태를 기준으로 한다. 선정 10편은 두 스냅샷 모두에서 sources 0건·P2로 동일하다.",
+  "previousPacks": [
+   "data/dpick-missing-sources-p1-batch1-20261231.json (commit 8f6310b670)",
+   "data/dpick-missing-sources-p1-batch2-20261231.json (commit 43ee0a1f55)",
+   "data/dpick-missing-sources-p1-batch3-20261231.json (commit 7cd2d560a4)",
+   "data/dpick-missing-sources-p1-batch4-20261231.json (commit bc232c906c)",
+   "data/dpick-missing-sources-p2-batch1-20261231.json (commit e6a2374069)"
+  ],
+  "thinExpandBatches": [
+   "1차: commit 63f72b6737, 5편",
+   "2차: commit b7709eef94, 5편",
+   "3차: commit 96992a0efc, 5편",
+   "4차: commit 4696435e4d, 5편",
+   "5차: commit 4277900dc3, 5편",
+   "6차: commit 0ec3897249, 5편",
+   "7차: commit 27ba5dcb44, 5편",
+   "8차: commit ee3979c35c, 5편",
+   "9차: commit b19e1e8227, 5편",
+   "10차: commit 72f9d7ef9b, 5편",
+   "11차: commit bbe0d336b7, 1편"
+  ],
+  "auditRef": "data/dpick-adsense-readiness-audit-20261231.json (articles.sources.articlesWithoutSources = 136)"
+ },
+ "policy": {
+  "scope": "라이브 기사·manifest 는 수정하지 않는다. 기사 id 별로 sources 바닥 패치(sourcesPatch)만 제출한다.",
+  "sources": "본문 수치·일정·요금·제도에 대응하는 1차 공공·공식 출처만 사용. 전 URL curl HTTP 200·페이지 키워드 실측 확인, checkedAtKst 및 기준일 명시. 한국 정부·공공기관·지자체(.go.kr, korea.kr, 한국관광공사·서울관광재단·공항철도·설악케이블카·고려대학교), 기업·시설 공식 페이지(신세계그룹 뉴스룸·이마트24·Apple Newsroom·모나용평·남이섬·스타필드 코엑스몰), 해외 공공·공식 기관(일본 기상청·오키나와 관광회의국·ゆいレール·沖縄美ら海水族館·Sun World·다낭시·베트남 국가관광청)만 사용(언론사·커뮤니티·제휴 링크 0건).",
+  "perArticle": "기사당 최소 2건 이상 (이번 배치는 3~4건, 합계 36건, 고유 URL 35개).",
+  "noOverlap": "P1 출처 보강 팩 1~4차(31편), P2 1차 팩(e6a23740, 10편), 애드센스 짧은 기사 보강 thin-expand 1~11차 기사 id 와 중복 0건. P2 잔여 중 thin-expand 11차가 이미 다룬 1편(dpick-issue-20261220-07)은 제외했다.",
+  "compliance": "금지 언론사 0건 · 내부 명칭 0건 · 엔터테인먼트/타임 계열 0건 · 가격 과장 표현 0건 · PII 0건."
+ },
+ "selection": {
+  "criteria": "data/dpick-missing-sources-triage-20261231.json 의 P2(공식 판매처·기관 확인 필요) 83건이 모집단이다. 이 중 라이브에 sources 가 이미 채워진 24건과, P2 잔여 59건 중 thin-expand 11차가 다룬 1건(dpick-issue-20261220-07)을 제외한 58건에서, P2 1차 팩(e6a23740)이 선점한 10건을 뺀 48건이 이번 배치 후보다. 이 가운데 (1) 한국어 색인·사이트맵 포함(index) 기사, (2) 본문의 수치·일정·요금·제도가 1차 공공·공식 출처로 실측 검증 가능한 기사, (3) 기사 유형 균형(issue 4·travel 6)을 기준으로 상위 10건을 선정했다.",
+  "poolP2": 83,
+  "poolP2ByKind": {
+   "issue": 23,
+   "shop": 31,
+   "travel": 29
+  },
+  "p2AlreadyWithLiveSources": 24,
+  "p2RemainingWithoutSources": 59,
+  "p2RemainingByKind": {
+   "issue": 12,
+   "shop": 23,
+   "travel": 24
+  },
+  "excludedOverlapWithThinExpand": [
+   "dpick-issue-20261220-07"
+  ],
+  "excludedPreviousPacks": {
+   "batch1": [
+    "dpick-issue-20261223-06",
+    "dpick-issue-20261223-04",
+    "dpick-issue-20261222-09",
+    "dpick-issue-20261222-06",
+    "dpick-issue-20261220-05",
+    "dpick-issue-20261221-04"
+   ],
+   "batch2": [
+    "dpick-coupang-20261220-05-bullsone-coolant-3l",
+    "dpick-ali-batch2-20261220-03-ugreen-100w-gan-6in1-desktop-charger",
+    "dpick-coupang-winter-20261221-04-philips-hd9318-cordless-kettle",
+    "dpick-coupang-winter-20261221-07-shinil-sehw800s-quartz-heater",
+    "dpick-finance-tips-20261220-01-yearend-card-rent-medical",
+    "dpick-finance-tips-20261220-02-isa-2026-2027",
+    "dpick-finance-tips-20261220-04-severance-irp",
+    "dpick-finance-tips-20261220-05-acqtax-first-home-newlywed"
+   ],
+   "batch3": [
+    "korea-net-salary-severance-calculator-2026",
+    "korea-net-salary-severance-calculator-2026-en",
+    "korea-net-salary-severance-calculator-2026-th",
+    "korea-online-shopping-foreigner-checklist",
+    "korea-online-shopping-foreigner-checklist-en",
+    "korea-online-shopping-foreigner-checklist-th",
+    "korea-severance-pay-minimum-wage-calculator-en",
+    "korea-severance-pay-minimum-wage-calculator-th",
+    "korea-housing-acquisition-tax-calculator-en",
+    "korea-housing-acquisition-tax-calculator-th"
+   ],
+   "batch4": [
+    "dpick-issue-20261220-03",
+    "dpick-issue-20261220-09",
+    "dpick-issue-20261223-02",
+    "dpick-issue-20261223-05",
+    "dpick-original-20261220-winter-car-care",
+    "dpick-finance-tips-20261220-03-deposit-100m-split",
+    "dpick-original-20261221-lunch-tip"
+   ]
+  },
+  "excludedPreviousP2Batch1": [
+   "dpick-issue-20261220-02",
+   "dpick-issue-20261220-04",
+   "dpick-issue-20261220-06",
+   "dpick-issue-20261220-08",
+   "dpick-issue-20261222-10",
+   "dpick-travel-batch2-20261220-01-seoul-winter-hotel-arex-esim",
+   "dpick-travel-batch2-20261220-02-jeju-winter-tangerine-hallasan",
+   "dpick-travel-batch2-20261220-05-sapporo-snow-festival-biei-tour",
+   "dpick-inbound-kr-20261220-01-busan-winter-sea-blueline-gwangalli",
+   "dpick-inbound-kr-20261220-03-seoul-palace-hanbok-bukchon-insadong"
+  ],
+  "excludedExpandedBatches": {
+   "1차": {
+    "commit": "63f72b6737",
+    "count": 5,
+    "ids": [
+     "dpick-issue-20261230-trend-01",
+     "dpick-issue-20261230-trend-03",
+     "dpick-issue-20261230-trend-04",
+     "dpick-issue-20261230-trend-05",
+     "dpick-issue-20261230-trend-09"
+    ]
+   },
+   "2차": {
+    "commit": "b7709eef94",
+    "count": 5,
+    "ids": [
+     "dpick-mag-20261226-1900-2027-national-scholarship-jan7-5bracket",
+     "dpick-festival-20261226-batch3-gyeongbuk-buncheon-santa-village",
+     "dpick-festival-20261226-batch1-gyeonggi-morningcalm-five-color-light-garden",
+     "dpick-mag-20261226-2100-2027-yearend-academy-fee-night-allowance",
+     "dpick-mag-20261225-0900-jeonse-loan-guarantee-ratio-2027"
+    ]
+   },
+   "3차": {
+    "commit": "96992a0efc",
+    "count": 5,
+    "ids": [
+     "dpick-issue-20261221-07",
+     "dpick-issue-20261221-02",
+     "dpick-issue-20261221-03",
+     "dpick-issue-20261221-01",
+     "dpick-ali-20261220-05-timemore-basic3-coffee-scale"
+    ]
+   },
+   "4차": {
+    "commit": "4696435e4d",
+    "count": 5,
+    "ids": [
+     "dpick-issue-20261221-05",
+     "dpick-issue-20261230-trend-06",
+     "dpick-issue-20261230-trend-07",
+     "dpick-issue-20261222-01",
+     "dpick-issue-20261226-07"
+    ]
+   },
+   "5차": {
+    "commit": "4277900dc3",
+    "count": 5,
+    "ids": [
+     "dpick-issue-20261223-01",
+     "dpick-issue-20261226-02",
+     "dpick-issue-20261229-04",
+     "dpick-issue-20261222-02",
+     "dpick-issue-20261220-01"
+    ]
+   },
+   "6차": {
+    "commit": "0ec3897249",
+    "count": 5,
+    "ids": [
+     "dpick-issue-20261222-03",
+     "dpick-issue-20261222-08",
+     "dpick-issue-20261222-05",
+     "dpick-travel-20261220-04-taipei-101-maokong",
+     "dpick-travel-20261220-05-singapore-uss-night-safari"
+    ]
+   },
+   "7차": {
+    "commit": "27ba5dcb44",
+    "count": 5,
+    "ids": [
+     "dpick-ali-20261220-03-baseus-bowie-mc2-air",
+     "dpick-ali-20261220-01-baseus-45w-powerbank",
+     "dpick-coupang-20261220-03-xiaomi-mini-vacuum-ssxcq01xy",
+     "dpick-coupang-20261220-06-philips-na220-airfryer",
+     "dpick-ali-20261220-02-etenwolf-zephyr-s3-inflator"
+    ]
+   },
+   "8차": {
+    "commit": "ee3979c35c",
+    "count": 5,
+    "ids": [
+     "dpick-travel-20261220-01-tokyo-disney-winter",
+     "dpick-travel-20261220-02-osaka-amazing-pass",
+     "dpick-travel-20261220-03-bangkok-chaophraya-cruise",
+     "dpick-issue-20261229-02",
+     "dpick-coupang-20261220-04-morui-tl30t-powerbank"
+    ]
+   },
+   "9차": {
+    "commit": "b19e1e8227",
+    "count": 5,
+    "ids": [
+     "dpick-issue-20261222-06",
+     "dpick-issue-20261221-04",
+     "dpick-recipe-20261230-16-yeongeunjorim",
+     "dpick-original-20261220-year-end-checklist",
+     "dpick-coupang-20261220-05-bullsone-coolant-3l"
+    ]
+   },
+   "10차": {
+    "commit": "72f9d7ef9b",
+    "count": 5,
+    "ids": [
+     "dpick-ali-20261220-04-doco-high-speed-hairdryer",
+     "dpick-coupang-20261220-02-homeplanet-humidifier-4l",
+     "dpick-coupang-winter-20261221-02-anotherd-peach-fleece-pajama",
+     "dpick-issue-20261222-04",
+     "dpick-issue-20261224-10"
+    ]
+   },
+   "11차": {
+    "commit": "bbe0d336b7",
+    "count": 1,
+    "ids": [
+     "dpick-issue-20261220-07"
+    ]
+   }
+  },
+  "overlapWithPreviousPacks": 0,
+  "overlapWithPreviousP2Batch1": 0,
+  "overlapWithExpandedBatches": 0,
+  "selectablePoolAfterExclusion": 58,
+  "remainingAfterPreviousP2Batch1": 48,
+  "remainingAfterPreviousP2Batch1ByKind": {
+   "issue": 6,
+   "shop": 23,
+   "travel": 19
+  },
+  "selected": [
+   "dpick-issue-20261222-07",
+   "dpick-issue-20261223-03",
+   "dpick-issue-20261221-06",
+   "dpick-issue-20261221-09",
+   "dpick-agoda-winter-20261221-03-pyeongchang-monayongpyeong-ski-resort",
+   "dpick-inbound-kr-20261220-02-gangwon-winter-nami-island-ski-daytrip",
+   "dpick-inbound-kr-20261220-04-seongsu-coex-seoul-shopping-esim-pass",
+   "dpick-agoda-winter-20261221-02-sokcho-seorak-onsen-winter-sea",
+   "dpick-agoda-winter-20261221-04-okinawa-winter-family-resort",
+   "dpick-travel-batch2-20261220-04-danang-hoian-resort-banahill"
+  ],
+  "selectedCount": 10,
+  "selectedByKind": {
+   "issue": 4,
+   "travel": 6
+  },
+  "selectedByLang": {
+   "ko": 10
+  },
+  "deferredToNextBatchCount": 38,
+  "deferredToNextBatchByKind": {
+   "issue": 2,
+   "shop": 23,
+   "travel": 13
+  },
+  "excludedNote": "P1 팩 1~4차(31편), P2 1차 팩(10편), thin-expand 1~11차 기사 id 전부와 기계적으로 대조해 선정 10건은 겹침 0건이다. P2 83건 중 24건은 이미 thin-expand 배치로 라이브에 sources 가 채워져 있어 제외했고, 잔여 59건 중 thin-expand 11차가 다룬 1건을 제외한 58건에서 P2 1차 팩이 10건을 가져간 뒤 남은 48건에서 10건을 골랐다. 나머지 38건은 다음 P2 배치 후보로 남긴다."
+ },
+ "summary": {
+  "selectedCount": 10,
+  "totalSources": 36,
+  "perArticleSources": {
+   "dpick-issue-20261222-07": 3,
+   "dpick-issue-20261223-03": 3,
+   "dpick-issue-20261221-06": 3,
+   "dpick-issue-20261221-09": 3,
+   "dpick-agoda-winter-20261221-03-pyeongchang-monayongpyeong-ski-resort": 4,
+   "dpick-inbound-kr-20261220-02-gangwon-winter-nami-island-ski-daytrip": 4,
+   "dpick-inbound-kr-20261220-04-seongsu-coex-seoul-shopping-esim-pass": 4,
+   "dpick-agoda-winter-20261221-02-sokcho-seorak-onsen-winter-sea": 4,
+   "dpick-agoda-winter-20261221-04-okinawa-winter-family-resort": 4,
+   "dpick-travel-batch2-20261220-04-danang-hoian-resort-banahill": 4
+  },
+  "uniqueSourceUrls": 35,
+  "sourceUrlsHttp200": "35/35",
+  "sourceKeywordsFound": "35/35",
+  "complianceErrors": 0,
+  "manifestTouched": false
+ },
+ "unverifiedSourceCandidates": [
+  {
+   "articleId": "dpick-issue-20261221-08",
+   "organization": "Cambridge University Press & Assessment / Cambridge Dictionary",
+   "reason": "2026 올해의 단어 'human' 공식 발표 페이지(cambridge.org/news-and-insights/...)와 ELT 블로그가 curl 요청에 Cloudflare 403('Just a moment...')만 반환했고, Cambridge Dictionary WOTY 페이지(/editorial/word-of-the-year)는 2025년 내용으로 남아 있어 키워드 검증이 불가능했다. 따라서 이 기사는 이번 배치에서 보류하고 다음 배치 후보로 남긴다."
+  },
+  {
+   "articleId": "dpick-issue-20261220-10",
+   "organization": "종로구청·서울특별시 등 공공기관",
+   "reason": "서촌 얀바밍 프로젝트(효자로 가로수 55그루·2027년 1월 30일까지)를 뒷받침할 종로구청 보도자료·서울시 자료를 검색과 게시판 조회로 찾지 못했고, 썸트렌드 언급량 2,710%·긍정 비율 76%는 민간 플랫폼의 동적 조회값이라 정적 URL 검증이 불가능했다. 종로구립 복지관의 얀바밍 활동 글 1건만으로는 기사 핵심을 뒷받침하기에 부족해 보류했다."
+  },
+  {
+   "articleId": "dpick-issue-20261222-07",
+   "organization": "세븐일레븐(코리아세븐)·CU(BGF리테일)·롯데마트 공식 누리집",
+   "reason": "7-eleven.co.kr은 Incapsula 차단 페이지로, bgfretail.com·company.lottemart.com은 응답 시간 초과로 curl HTTP 200 검증이 불가능했다. 이 기사는 대신 신세계그룹 뉴스룸의 이마트24 보도자료와 이마트24 공식 상품 페이지를 부착했다."
+  },
+  {
+   "articleId": "dpick-issue-20261223-03",
+   "organization": "경찰청 보도자료(시험 부정행위 TF 47건)",
+   "reason": "경찰청 시험 부정행위 TF 수사 현황은 정례 기자간담회 구두 설명으로 보도됐고 경찰청 보도자료 게시판에서 해당 제목의 보도자료를 확인하지 못해 부착하지 않았다. 고려대학교 공식 공지 2건과 AI 활용 가이드라인 PDF만 부착했다."
+  },
+  {
+   "articleId": "dpick-agoda-winter-20261221-03-pyeongchang-monayongpyeong-ski-resort",
+   "organization": "모나용평 공지사항 26/27 시즌 OPEN(1701)·달라지는 점 3가지(1700)",
+   "reason": "공지 본문이 이미지 위주로 렌더링되어 curl 본문에 '11월 22일'·'4시간' 등 텍스트가 없어 키워드 검증을 통과하지 못했다. 리프트 요금·케이블카·스키장 제원·한국관광공사 소개 페이지로 같은 사실을 대신 확인했다."
+  },
+  {
+   "articleId": "dpick-agoda-winter-20261221-01-gangneung-winter-sea-oceanview",
+   "organization": "강릉시 버스정보시스템·한국철도공사 KTX 운임표",
+   "reason": "강릉 112·113번 버스 운행 횟수와 KTX-이음 운임은 동적 조회 화면·엑셀 배포 파일 위주여서 정적 URL 키워드 검증을 통과하지 못했다. 이 기사는 다음 배치 후보로 남긴다."
+  },
+  {
+   "articleId": "dpick-inbound-kr-20261220-02-gangwon-winter-nami-island-ski-daytrip",
+   "organization": "엘리시안강촌 공식 누리집",
+   "reason": "www.elysian.co.kr은 자바스크립트 셸(약 1.9KB)만 반환해 2026~2027 시즌 개장 정보를 curl로 검증할 수 없었다. 남이섬 공식 요금·운항시간, 한국관광공사, 공항철도 페이지를 부착했다."
+  },
+  {
+   "articleId": "dpick-travel-batch2-20261220-04-danang-hoian-resort-banahill",
+   "organization": "베트남 전자비자 공식 누리집(evisa.gov.vn)",
+   "reason": "evisa.gov.vn은 자바스크립트 셸(약 5.8KB)만 반환해 본문 키워드 검증이 불가능했다. 바나힐 공식·다낭시 공식 포털·베트남 관광청 페이지를 부착했다."
+  },
+  {
+   "articleId": "dpick-agoda-winter-20261221-06-phuket-winter-beach-resort",
+   "organization": "태국 관광청(TAT) Phuket 페이지·태국 기상청(TMD) 평년값",
+   "reason": "tourismthailand.org는 curl 요청에 Cloudflare 403을 반환했고, TMD 평년값은 별도 배포 문서 형태여서 정적 페이지 키워드 검증이 어려웠다. 이 기사는 다음 배치 후보로 남긴다."
+  }
+ ],
+ "articles": [
+  {
+   "id": "dpick-issue-20261222-07",
+   "url": "https://dpick.net/articles/dpick-issue-20261222-07",
+   "lang": "ko",
+   "kind": "issue",
+   "category": "소비·유통",
+   "title": "\"외식비 부담에 홈파티가 뜬다\"…편의점 8천 원대 치킨·셰프 밀키트·와인 축제 대전",
+   "publishedAt": "2026-12-22T06:00:00Z",
+   "triagePriority": "P2",
+   "triageReasonCode": "ISSUE_PRIMARY_CHECK",
+   "apply": "id로 라이브 기사를 찾아 sourcesPatch.sources[] 를 sources 필드에 병합하고 checkedAtKst 를 sourcesPatch.checkedAtKst 로 설정(본문·이미지·제목 등 다른 필드는 변경하지 않는다)",
+   "changedFields": [
+    "sources",
+    "checkedAtKst"
+   ],
+   "before": {
+    "sources": 0,
+    "checkedAtKst": null,
+    "bodyCharsNoSpace": 1039,
+    "bodyCharsWithSpace": 1335,
+    "triageLengthNoSpace": 1039,
+    "thin": false
+   },
+   "after": {
+    "sources": 3,
+    "checkedAtKst": "2026-12-31 19:13 KST",
+    "bodyCharsNoSpace": 1039,
+    "bodyCharsWithSpace": 1335
+   },
+   "sourcesPatch": {
+    "id": "dpick-issue-20261222-07",
+    "sources": [
+     {
+      "organization": "신세계그룹 뉴스룸(이마트24)",
+      "title": "이마트24, 연말 먹거리·주류 상품 강화 — 박은영 셰프 협업 3종·정육·파스타 밀키트·와인 할인",
+      "url": "https://www.shinsegaegroupnewsroom.com/emart24-bolsters-year-end-food-and-alcohol-offerings/",
+      "publishedDate": "2026-12-21",
+      "checkedAtKst": "2026-12-31 19:13 KST",
+      "usedFor": "이마트24 박은영 셰프 협업 '여신로제마라샹궈'(6,900원)·'여신고추잡채김밥'(3,700원)·'칠리새우 에그샌드위치'(4,200원), 12월 행사카드 결제 30% 할인, 정육·파스타 밀키트·'꼬모' 와인 할인 행사"
+     },
+     {
+      "organization": "이마트24",
+      "title": "Fresh Food — 이마트24 공식 상품 목록(박은영 셰프 협업 3종 가격)",
+      "url": "https://emart24.co.kr/goods/ff",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 19:13 KST",
+      "usedFor": "이마트24 공식 상품 페이지의 '박은영_여신로제마라샹궈' 6,900원·'박은영_여신고추잡채김밥' 3,700원·'박은영_칠리새우에그샌드위치' 4,200원 판매 가격 확인"
+     },
+     {
+      "organization": "이마트24",
+      "title": "차별화 상품 — 이마트24 공식 상품 목록",
+      "url": "https://emart24.co.kr/goods/pl",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 19:13 KST",
+      "usedFor": "이마트24 차별화 상품 목록에서 같은 셰프 협업 3종(6,900원·3,700원·4,200원)의 판매 가격 교차 확인"
+     }
+    ],
+    "checkedAtKst": "2026-12-31 19:13 KST"
+   }
+  },
+  {
+   "id": "dpick-issue-20261223-03",
+   "url": "https://dpick.net/articles/dpick-issue-20261223-03",
+   "lang": "ko",
+   "kind": "issue",
+   "category": "IT·교육",
+   "title": "'시험 범위 밖 함정 문항' 하나에 120명 걸렸다…고려대 AI 부정행위가 바꾼 기말고사",
+   "publishedAt": "2026-12-23T02:00:00Z",
+   "triagePriority": "P2",
+   "triageReasonCode": "ISSUE_PRIMARY_CHECK",
+   "apply": "id로 라이브 기사를 찾아 sourcesPatch.sources[] 를 sources 필드에 병합하고 checkedAtKst 를 sourcesPatch.checkedAtKst 로 설정(본문·이미지·제목 등 다른 필드는 변경하지 않는다)",
+   "changedFields": [
+    "sources",
+    "checkedAtKst"
+   ],
+   "before": {
+    "sources": 0,
+    "checkedAtKst": null,
+    "bodyCharsNoSpace": 1069,
+    "bodyCharsWithSpace": 1391,
+    "triageLengthNoSpace": 1069,
+    "thin": false
+   },
+   "after": {
+    "sources": 3,
+    "checkedAtKst": "2026-12-31 19:13 KST",
+    "bodyCharsNoSpace": 1069,
+    "bodyCharsWithSpace": 1391
+   },
+   "sourcesPatch": {
+    "id": "dpick-issue-20261223-03",
+    "sources": [
+     {
+      "organization": "고려대학교 심리학부",
+      "title": "교내시험 부정행위 관련 유의사항 안내 (2026.12.09)",
+      "url": "https://psy.korea.ac.kr/NewsNEvent/NoticeView/3448",
+      "publishedDate": "2026-12-09",
+      "checkedAtKst": "2026-12-31 19:13 KST",
+      "usedFor": "고려대 시험 응시 유의사항 — 휴대전화·스마트워치·AI 안경 등 전자기기 제한, 생성형 AI는 시험별 사전 허용 범위 내에서만 사용, '생성형 AI 및 외부 도움의 무단 이용'을 부정행위 유형으로 규정"
+     },
+     {
+      "organization": "고려대학교 글로벌경영전공",
+      "title": "교내 시험 응시 유의사항 안내 (2026.12.11)",
+      "url": "https://counseling.korea.ac.kr/bbs/ba/140/275301/artclView.do",
+      "publishedDate": "2026-12-11",
+      "checkedAtKst": "2026-12-31 19:13 KST",
+      "usedFor": "같은 유의사항을 학과 게시판에 공지 — 생성형 AI·전자기기 무단 사용을 부정행위 유형으로 안내하고 학사운영 규정 처리·학생상벌위원회 징계 심의 기준 명시"
+     },
+     {
+      "organization": "고려대학교",
+      "title": "고려대학교 AI 활용 가이드라인 (2026-2학기)",
+      "url": "https://library.korea.ac.kr/wp-content/uploads/2026/09/KU_2026-2%20AI%20guideline(ko).pdf",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 19:13 KST",
+      "usedFor": "고려대 AI 활용 가이드라인 — AI 생성물을 자신의 것으로 제출·무단 사용하는 행위를 학문적 부정행위로 규정, 탐지 도구는 참고자료로만 활용하고 의심 사례에는 충분한 소명 기회 보장"
+     }
+    ],
+    "checkedAtKst": "2026-12-31 19:13 KST"
+   }
+  },
+  {
+   "id": "dpick-issue-20261221-06",
+   "url": "https://dpick.net/articles/dpick-issue-20261221-06",
+   "lang": "ko",
+   "kind": "issue",
+   "category": "생활물가·푸드",
+   "title": "고물가가 바꾼 장바구니…편의점 마감할인·셰프 간편식·겨울 호떡·붕어빵 특수",
+   "publishedAt": "2026-12-21T05:00:00Z",
+   "triagePriority": "P2",
+   "triageReasonCode": "ISSUE_PRIMARY_CHECK",
+   "apply": "id로 라이브 기사를 찾아 sourcesPatch.sources[] 를 sources 필드에 병합하고 checkedAtKst 를 sourcesPatch.checkedAtKst 로 설정(본문·이미지·제목 등 다른 필드는 변경하지 않는다)",
+   "changedFields": [
+    "sources",
+    "checkedAtKst"
+   ],
+   "before": {
+    "sources": 0,
+    "checkedAtKst": null,
+    "bodyCharsNoSpace": 599,
+    "bodyCharsWithSpace": 793,
+    "triageLengthNoSpace": 599,
+    "thin": true
+   },
+   "after": {
+    "sources": 3,
+    "checkedAtKst": "2026-12-31 19:13 KST",
+    "bodyCharsNoSpace": 599,
+    "bodyCharsWithSpace": 793
+   },
+   "sourcesPatch": {
+    "id": "dpick-issue-20261221-06",
+    "sources": [
+     {
+      "organization": "국가데이터처",
+      "title": "2026년 11월 소비자물가동향 (보도자료, 2026-12-02)",
+      "url": "https://www.mods.go.kr/board.es?act=view&bid=213&list_no=448189&mainXml=Y&mid=b70203010000",
+      "publishedDate": "2026-12-02",
+      "checkedAtKst": "2026-12-31 19:13 KST",
+      "usedFor": "2026년 11월 소비자물가지수 전년동월비 2.7% 상승, 전월비 0.3% 하락, 생활물가지수 전년동월비 2.3% 상승, 신선식품지수 7.4% 하락 등 장바구니 물가 배경 수치"
+     },
+     {
+      "organization": "대한민국 정책브리핑",
+      "title": "'26.11월 소비자물가 동향 (보도자료)",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791898",
+      "publishedDate": "2026-12-02",
+      "checkedAtKst": "2026-12-31 19:13 KST",
+      "usedFor": "국가데이터처 2026년 11월 소비자물가 동향 보도자료 원문 게시(전년동월비 2.7% 상승)"
+     },
+     {
+      "organization": "국가데이터처 (Statistics Korea)",
+      "title": "Consumer Price Index in November 2026 (Press Release, English)",
+      "url": "https://www.mods.go.kr/boardDownload.es?bid=11751&list_no=448190&seq=1",
+      "publishedDate": "2026-12-02",
+      "checkedAtKst": "2026-12-31 19:13 KST",
+      "usedFor": "영문 보도자료 — Consumer Price Index 120.40(2020=100), 전년동월비 2.7% 상승, Restaurants and hotels(외식·숙박) 3.0% 상승"
+     }
+    ],
+    "checkedAtKst": "2026-12-31 19:13 KST"
+   }
+  },
+  {
+   "id": "dpick-issue-20261221-09",
+   "url": "https://dpick.net/articles/dpick-issue-20261221-09",
+   "lang": "ko",
+   "kind": "issue",
+   "category": "글로벌 트렌드",
+   "title": "2010년대 감성 역주행…Z세대·알파 세대가 '아이폰 5c'와 10년 전 패션을 찾는 이유",
+   "publishedAt": "2026-12-21T08:00:00Z",
+   "triagePriority": "P2",
+   "triageReasonCode": "ISSUE_PRIMARY_CHECK",
+   "apply": "id로 라이브 기사를 찾아 sourcesPatch.sources[] 를 sources 필드에 병합하고 checkedAtKst 를 sourcesPatch.checkedAtKst 로 설정(본문·이미지·제목 등 다른 필드는 변경하지 않는다)",
+   "changedFields": [
+    "sources",
+    "checkedAtKst"
+   ],
+   "before": {
+    "sources": 0,
+    "checkedAtKst": null,
+    "bodyCharsNoSpace": 544,
+    "bodyCharsWithSpace": 712,
+    "triageLengthNoSpace": 544,
+    "thin": true
+   },
+   "after": {
+    "sources": 3,
+    "checkedAtKst": "2026-12-31 19:13 KST",
+    "bodyCharsNoSpace": 544,
+    "bodyCharsWithSpace": 712
+   },
+   "sourcesPatch": {
+    "id": "dpick-issue-20261221-09",
+    "sources": [
+     {
+      "organization": "Apple Newsroom",
+      "title": "Apple Introduces iPhone 5c — The Most Colorful iPhone Yet (2013-09-10)",
+      "url": "https://www.apple.com/newsroom/2013/09/10Apple-Introduces-iPhone-5c-The-Most-Colorful-iPhone-Yet/",
+      "publishedDate": "2013-09-10",
+      "checkedAtKst": "2026-12-31 19:13 KST",
+      "usedFor": "아이폰 5c 공식 발표 — 블루·그린·핑크·옐로우·화이트 5가지 색상, 하드코트 폴리카보네이트 일체형 바디, 4인치 레티나 디스플레이·A6 칩·800만 화소 카메라"
+     },
+     {
+      "organization": "Apple Newsroom (대한민국)",
+      "title": "Apple, 가장 컬러풀한 iPhone 5c 공개 (2013-09-10)",
+      "url": "https://www.apple.com/kr/newsroom/2013/09/10Apple-Introduces-iPhone-5c-The-Most-Colorful-iPhone-Yet/",
+      "publishedDate": "2013-09-10",
+      "checkedAtKst": "2026-12-31 19:13 KST",
+      "usedFor": "국문 공식 발표 — 블루·그린·핑크·옐로우·화이트 다섯 가지 컬러, 4인치 레티나 디스플레이, 폴리카보네이트 바디"
+     },
+     {
+      "organization": "Apple Newsroom (日本)",
+      "title": "Apple、iPhone 5cを発表―これまでで最もカラフルなiPhone (2013-09-11)",
+      "url": "https://www.apple.com/jp/newsroom/2013/09/10Apple-Introduces-iPhone-5c-The-Most-Colorful-iPhone-Yet/",
+      "publishedDate": "2013-09-11",
+      "checkedAtKst": "2026-12-31 19:13 KST",
+      "usedFor": "일본어 공식 발표 — 5가지 색상(ブルー、グリーン、ピンク、イエロー、ホワイト)과 폴리카보네이트 바디 사양 교차 확인"
+     }
+    ],
+    "checkedAtKst": "2026-12-31 19:13 KST"
+   }
+  },
+  {
+   "id": "dpick-agoda-winter-20261221-03-pyeongchang-monayongpyeong-ski-resort",
+   "url": "https://dpick.net/articles/dpick-agoda-winter-20261221-03-pyeongchang-monayongpyeong-ski-resort",
+   "lang": "ko",
+   "kind": "travel",
+   "category": "여행",
+   "title": "평창 겨울방학 스키 리조트 2박 3일, 모나용평 슬로프와 발왕산 케이블카",
+   "publishedAt": "2026-12-21T01:20:00Z",
+   "triagePriority": "P2",
+   "triageReasonCode": "TRAVEL_OFFICIAL_CHECK",
+   "apply": "id로 라이브 기사를 찾아 sourcesPatch.sources[] 를 sources 필드에 병합하고 checkedAtKst 를 sourcesPatch.checkedAtKst 로 설정(본문·이미지·제목 등 다른 필드는 변경하지 않는다)",
+   "changedFields": [
+    "sources",
+    "checkedAtKst"
+   ],
+   "before": {
+    "sources": 0,
+    "checkedAtKst": null,
+    "bodyCharsNoSpace": 1322,
+    "bodyCharsWithSpace": 1704,
+    "triageLengthNoSpace": 1322,
+    "thin": false
+   },
+   "after": {
+    "sources": 4,
+    "checkedAtKst": "2026-12-31 19:13 KST",
+    "bodyCharsNoSpace": 1322,
+    "bodyCharsWithSpace": 1704
+   },
+   "sourcesPatch": {
+    "id": "dpick-agoda-winter-20261221-03-pyeongchang-monayongpyeong-ski-resort",
+    "sources": [
+     {
+      "organization": "모나용평",
+      "title": "리프트&렌탈요금 (26/27 시즌)",
+      "url": "https://www.yongpyong.co.kr/kor/skiNboard/utilizationFee/rentCharge.do",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 19:13 KST",
+      "usedFor": "26/27 시즌 리프트 요금 — 대인 4시간 79,000원·6시간 89,000원·8시간 99,000원, 리프트권 이용 시간은 게이트 최초 통과 시점부터 계산, 정설 시간 안내"
+     },
+     {
+      "organization": "모나용평",
+      "title": "발왕산 관광케이블카",
+      "url": "https://www.yongpyong.co.kr/kor/convenience/leports/gondola.do",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 19:13 KST",
+      "usedFor": "발왕산 관광케이블카 — 드래곤프라자에서 해발 1,458m 정상까지 편도 3.7km, 약 18분, 대인 왕복 27,000원, 강풍·낙뢰 시 운행 중단 안내"
+     },
+     {
+      "organization": "모나용평",
+      "title": "모나용평 스키장 제원",
+      "url": "https://yongpyong.co.kr/kor/skiNboard/introduce.do",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 19:13 KST",
+      "usedFor": "모나용평 스키장 제원 — 슬로프 28면·리프트 14기, 레인보우파라다이스 코스 5,600m 등 슬로프 제원"
+     },
+     {
+      "organization": "한국관광공사 대한민국 구석구석",
+      "title": "모나용평 스키장",
+      "url": "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=8f33ac94-4c12-40e4-acc8-707fd5f2b9c0",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 19:13 KST",
+      "usedFor": "한국관광공사 소개 — 해발 1,458m 발왕산 기슭, 1975년 개장, 2018 평창동계올림픽 알파인스키가 열린 레인보우 슬로프 보유"
+     }
+    ],
+    "checkedAtKst": "2026-12-31 19:13 KST"
+   }
+  },
+  {
+   "id": "dpick-inbound-kr-20261220-02-gangwon-winter-nami-island-ski-daytrip",
+   "url": "https://dpick.net/articles/dpick-inbound-kr-20261220-02-gangwon-winter-nami-island-ski-daytrip",
+   "lang": "ko",
+   "kind": "travel",
+   "category": "여행",
+   "title": "강원도 겨울 당일치기, 남이섬 눈길과 스키·눈썰매 코스",
+   "publishedAt": "2026-12-20T14:20:00Z",
+   "triagePriority": "P2",
+   "triageReasonCode": "TRAVEL_OFFICIAL_CHECK",
+   "apply": "id로 라이브 기사를 찾아 sourcesPatch.sources[] 를 sources 필드에 병합하고 checkedAtKst 를 sourcesPatch.checkedAtKst 로 설정(본문·이미지·제목 등 다른 필드는 변경하지 않는다)",
+   "changedFields": [
+    "sources",
+    "checkedAtKst"
+   ],
+   "before": {
+    "sources": 0,
+    "checkedAtKst": null,
+    "bodyCharsNoSpace": 1433,
+    "bodyCharsWithSpace": 1834,
+    "triageLengthNoSpace": 1433,
+    "thin": false
+   },
+   "after": {
+    "sources": 4,
+    "checkedAtKst": "2026-12-31 19:13 KST",
+    "bodyCharsNoSpace": 1433,
+    "bodyCharsWithSpace": 1834
+   },
+   "sourcesPatch": {
+    "id": "dpick-inbound-kr-20261220-02-gangwon-winter-nami-island-ski-daytrip",
+    "sources": [
+     {
+      "organization": "남이섬",
+      "title": "남이섬 입장요금",
+      "url": "https://www.namisum.com/276",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 19:13 KST",
+      "usedFor": "입장요금(왕복 선박 포함) — 성인 일반 19,000원·우대 16,000원·특별우대 13,000원, 12~3월 18:01 이후 매표 시 13,000원, 오전 8시 이전 얼리버드 13,000원, 20인 이상 단체 10% 할인"
+     },
+     {
+      "organization": "남이섬",
+      "title": "남이섬 운항시간",
+      "url": "https://www.namisum.com/275",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 19:13 KST",
+      "usedFor": "선박 운항시간 — 08:00~21:00 운항, 09:00~18:00 10~20분 간격, 이른 아침·저녁 30분 간격, 섬까지 약 5분"
+     },
+     {
+      "organization": "한국관광공사 VisitKorea (영문)",
+      "title": "Nami Island — VISITKOREA",
+      "url": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=108551",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 19:13 KST",
+      "usedFor": "운영시간 08:00~21:00, 성인 19,000원·중·고등학생 16,000원·36개월~초등학생 13,000원(선박 탑승료 포함), 연중무휴"
+     },
+     {
+      "organization": "공항철도(AREX)",
+      "title": "AREX 직통열차 서비스 개요",
+      "url": "https://www.airportrailroad.com/train/express/introduce",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 19:13 KST",
+      "usedFor": "서울역~인천공항1터미널 직통열차 43분·2터미널 51분, 어른 직통열차 운임 13,000원(정상운임 18,500원), 일반열차 59분 운행 안내"
+     }
+    ],
+    "checkedAtKst": "2026-12-31 19:13 KST"
+   }
+  },
+  {
+   "id": "dpick-inbound-kr-20261220-04-seongsu-coex-seoul-shopping-esim-pass",
+   "url": "https://dpick.net/articles/dpick-inbound-kr-20261220-04-seongsu-coex-seoul-shopping-esim-pass",
+   "lang": "ko",
+   "kind": "travel",
+   "category": "여행",
+   "title": "성수동·코엑스 서울 핫플 쇼핑, 공항 eSIM·교통패스 꿀팁",
+   "publishedAt": "2026-12-20T14:40:00Z",
+   "triagePriority": "P2",
+   "triageReasonCode": "TRAVEL_OFFICIAL_CHECK",
+   "apply": "id로 라이브 기사를 찾아 sourcesPatch.sources[] 를 sources 필드에 병합하고 checkedAtKst 를 sourcesPatch.checkedAtKst 로 설정(본문·이미지·제목 등 다른 필드는 변경하지 않는다)",
+   "changedFields": [
+    "sources",
+    "checkedAtKst"
+   ],
+   "before": {
+    "sources": 0,
+    "checkedAtKst": null,
+    "bodyCharsNoSpace": 1380,
+    "bodyCharsWithSpace": 1749,
+    "triageLengthNoSpace": 1380,
+    "thin": false
+   },
+   "after": {
+    "sources": 4,
+    "checkedAtKst": "2026-12-31 19:13 KST",
+    "bodyCharsNoSpace": 1380,
+    "bodyCharsWithSpace": 1749
+   },
+   "sourcesPatch": {
+    "id": "dpick-inbound-kr-20261220-04-seongsu-coex-seoul-shopping-esim-pass",
+    "sources": [
+     {
+      "organization": "스타필드 코엑스몰",
+      "title": "별마당도서관 소개",
+      "url": "https://www.starfield.co.kr/coexmall/starfieldLibrary/library.do",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 19:13 KST",
+      "usedFor": "별마당도서관 — 운영시간 10:30~22:00, 총 2,800㎡(약 850평) 복층, 13m 높이 서가, 누구나 무료 이용"
+     },
+     {
+      "organization": "서울관광재단 VisitSeoul",
+      "title": "성수동 연무장길 — MZ세대 감성 복합문화거리",
+      "url": "https://korean.visitseoul.net/area/Yeonmujang-gil/KOP7u7jrk",
+      "publishedDate": "2025-04-24",
+      "checkedAtKst": "2026-12-31 19:13 KST",
+      "usedFor": "성수동 연무장길 — 제화 공장 밀집 산업의 흔적과 현대 감성이 어우러진 복합문화 거리, 카페·갤러리·편집숍·팝업스토어 밀집, 지하철 2호선 성수역 3번 출구 인근"
+     },
+     {
+      "organization": "서울관광재단 VisitSeoul",
+      "title": "서울스카이 — 서울 공식 관광정보",
+      "url": "https://korean.visitseoul.net/attractions/SeoulSky/KOPowtoyc",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 19:13 KST",
+      "usedFor": "서울스카이 전망대 — 운영시간(일~목 10:30~22:00, 금~토 23:00까지), 정상 요금 어른 33,000원"
+     },
+     {
+      "organization": "공항철도(AREX)",
+      "title": "AREX 직통열차 서비스 개요",
+      "url": "https://www.airportrailroad.com/train/express/introduce",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 19:13 KST",
+      "usedFor": "서울역~인천공항1터미널 직통열차 43분·2터미널 51분, 어른 직통열차 운임 13,000원(정상운임 18,500원), 일반열차 59분 운행 안내"
+     }
+    ],
+    "checkedAtKst": "2026-12-31 19:13 KST"
+   }
+  },
+  {
+   "id": "dpick-agoda-winter-20261221-02-sokcho-seorak-onsen-winter-sea",
+   "url": "https://dpick.net/articles/dpick-agoda-winter-20261221-02-sokcho-seorak-onsen-winter-sea",
+   "lang": "ko",
+   "kind": "travel",
+   "category": "여행",
+   "title": "속초 겨울 호캉스 1박 2일, 외옹치 바다향기로와 설악 온천의 밤",
+   "publishedAt": "2026-12-21T01:10:00Z",
+   "triagePriority": "P2",
+   "triageReasonCode": "TRAVEL_OFFICIAL_CHECK",
+   "apply": "id로 라이브 기사를 찾아 sourcesPatch.sources[] 를 sources 필드에 병합하고 checkedAtKst 를 sourcesPatch.checkedAtKst 로 설정(본문·이미지·제목 등 다른 필드는 변경하지 않는다)",
+   "changedFields": [
+    "sources",
+    "checkedAtKst"
+   ],
+   "before": {
+    "sources": 0,
+    "checkedAtKst": null,
+    "bodyCharsNoSpace": 1248,
+    "bodyCharsWithSpace": 1636,
+    "triageLengthNoSpace": 1248,
+    "thin": false
+   },
+   "after": {
+    "sources": 4,
+    "checkedAtKst": "2026-12-31 19:13 KST",
+    "bodyCharsNoSpace": 1248,
+    "bodyCharsWithSpace": 1636
+   },
+   "sourcesPatch": {
+    "id": "dpick-agoda-winter-20261221-02-sokcho-seorak-onsen-winter-sea",
+    "sources": [
+     {
+      "organization": "한국관광공사 대한민국 구석구석",
+      "title": "외옹치바다향기로",
+      "url": "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=034ff037-924e-4e15-8ad9-d0c0de59c2b8",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 19:13 KST",
+      "usedFor": "외옹치바다향기로 — 속초해수욕장에서 외옹치항까지 1.74㎞, 속초해수욕장 구간 850m·외옹치 구간 890m, 외옹치 구간 대나무 명상길·하늘 데크길·안보 체험길·암석 관찰길 4개 테마 코스"
+     },
+     {
+      "organization": "한국관광공사 대한민국 구석구석",
+      "title": "65년 만에 열린 비경 속초, 외옹치 바다향기로 (여행기사)",
+      "url": "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=9988451b-a9b7-410b-9511-945dc8f5a3eb",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 19:13 KST",
+      "usedFor": "외옹치 바다향기로 1.74km·속초해수욕장 구간 850m·외옹치 구간 890m, 입장료 무료, 동절기 개방시간 안내"
+     },
+     {
+      "organization": "설악케이블카",
+      "title": "관광 안내 — 설악케이블카",
+      "url": "https://www.sorakcablecar.co.kr/tour",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 19:13 KST",
+      "usedFor": "설악케이블카 권금성 관람 포인트, 속초관광수산시장·속초해수욕장·아바이마을 등 속초 관광 동선 안내"
+     },
+     {
+      "organization": "한국관광공사 대한민국 구석구석",
+      "title": "척산온천지구",
+      "url": "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=c2cd3fc8-60f9-4781-ad10-4d4a4f0f6854",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 19:13 KST",
+      "usedFor": "척산온천지구 — 지하 4,000m에서 용출되는 53℃ 천연 알칼리성 온천수, 설악동에서 학사평·미시령으로 가는 길목"
+     }
+    ],
+    "checkedAtKst": "2026-12-31 19:13 KST"
+   }
+  },
+  {
+   "id": "dpick-agoda-winter-20261221-04-okinawa-winter-family-resort",
+   "url": "https://dpick.net/articles/dpick-agoda-winter-20261221-04-okinawa-winter-family-resort",
+   "lang": "ko",
+   "kind": "travel",
+   "category": "여행",
+   "title": "오키나와 겨울방학 가족 리조트 3박 4일, 19도의 겨울과 온나 해변 산책",
+   "publishedAt": "2026-12-21T01:30:00Z",
+   "triagePriority": "P2",
+   "triageReasonCode": "TRAVEL_OFFICIAL_CHECK",
+   "apply": "id로 라이브 기사를 찾아 sourcesPatch.sources[] 를 sources 필드에 병합하고 checkedAtKst 를 sourcesPatch.checkedAtKst 로 설정(본문·이미지·제목 등 다른 필드는 변경하지 않는다)",
+   "changedFields": [
+    "sources",
+    "checkedAtKst"
+   ],
+   "before": {
+    "sources": 0,
+    "checkedAtKst": null,
+    "bodyCharsNoSpace": 1332,
+    "bodyCharsWithSpace": 1722,
+    "triageLengthNoSpace": 1332,
+    "thin": false
+   },
+   "after": {
+    "sources": 4,
+    "checkedAtKst": "2026-12-31 19:13 KST",
+    "bodyCharsNoSpace": 1332,
+    "bodyCharsWithSpace": 1722
+   },
+   "sourcesPatch": {
+    "id": "dpick-agoda-winter-20261221-04-okinawa-winter-family-resort",
+    "sources": [
+     {
+      "organization": "일본 기상청(JMA)",
+      "title": "平年値（年・月ごとの値）那覇（沖縄県）",
+      "url": "https://www.data.jma.go.jp/stats/etrn/view/nml_sfc_ym.php?prec_no=91&block_no=47936&year=&month=&day=&view=",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 19:13 KST",
+      "usedFor": "나하 1991~2020년 평년값 — 12월 평균기온 19.0℃(최고 21.5·최저 16.8), 1월 17.3℃(최고 19.8·최저 14.9), 2월 17.5℃"
+     },
+     {
+      "organization": "沖縄都市モノレール(ゆいレール)",
+      "title": "那覇空港駅 運賃表",
+      "url": "https://www.yui-rail.co.jp/routemap/nahakuko/?t=fare",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 19:13 KST",
+      "usedFor": "ゆいレール 那覇空港駅 운임표 — 공항에서 국제거리(県庁前) 등 구간 290엔"
+     },
+     {
+      "organization": "沖縄美ら海水族館",
+      "title": "沖縄美ら海水族館 公式サイト",
+      "url": "https://churaumi.okinawa/",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 19:13 KST",
+      "usedFor": "추라우미 수족관 공식 — 오키나와 본섬 북부 모토부 반도 오션엑스포 파크 내 수족관 소개"
+     },
+     {
+      "organization": "VISIT OKINAWA JAPAN (오키나와 관광회의국)",
+      "title": "Onna Coast — Official Okinawa Travel Guide",
+      "url": "https://visitokinawajapan.com/destinations/okinawa-main-island/northern-okinawa-main-island/onna-coast/",
+      "publishedDate": "2021-10-26",
+      "checkedAtKst": "2026-12-31 19:13 KST",
+      "usedFor": "온나 해안 — 오키나와 대표 리조트 지역, 만좌모 절벽 전망, 나하공항에서 차로 약 1시간"
+     }
+    ],
+    "checkedAtKst": "2026-12-31 19:13 KST"
+   }
+  },
+  {
+   "id": "dpick-travel-batch2-20261220-04-danang-hoian-resort-banahill",
+   "url": "https://dpick.net/articles/dpick-travel-batch2-20261220-04-danang-hoian-resort-banahill",
+   "lang": "ko",
+   "kind": "travel",
+   "category": "여행",
+   "title": "다낭·호이안 겨울 휴양 3박 4일, 리조트 인피니티 풀과 바나힐 골든브릿지",
+   "publishedAt": "2026-12-20T13:30:00Z",
+   "triagePriority": "P2",
+   "triageReasonCode": "TRAVEL_OFFICIAL_CHECK",
+   "apply": "id로 라이브 기사를 찾아 sourcesPatch.sources[] 를 sources 필드에 병합하고 checkedAtKst 를 sourcesPatch.checkedAtKst 로 설정(본문·이미지·제목 등 다른 필드는 변경하지 않는다)",
+   "changedFields": [
+    "sources",
+    "checkedAtKst"
+   ],
+   "before": {
+    "sources": 0,
+    "checkedAtKst": null,
+    "bodyCharsNoSpace": 1383,
+    "bodyCharsWithSpace": 1796,
+    "triageLengthNoSpace": 1383,
+    "thin": false
+   },
+   "after": {
+    "sources": 4,
+    "checkedAtKst": "2026-12-31 19:13 KST",
+    "bodyCharsNoSpace": 1383,
+    "bodyCharsWithSpace": 1796
+   },
+   "sourcesPatch": {
+    "id": "dpick-travel-batch2-20261220-04-danang-hoian-resort-banahill",
+    "sources": [
+     {
+      "organization": "Sun World Ba Na Hills",
+      "title": "Sun World Ba Na Hill — Official",
+      "url": "https://sunworld.vn/en/banahills",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 19:13 KST",
+      "usedFor": "바나힐 공식 — 골든브리지·프렌치 빌리지·판타지 파크, 운영시간 08:00~22:00, 'One ticket, three days of unlimited experiences'"
+     },
+     {
+      "organization": "다낭시(Đà Nẵng) 공식 포털",
+      "title": "Sun World Ba Na Hills: Bảng giá năm 2026",
+      "url": "https://danang.gov.vn/web/dng/-/sun-world-ba-na-hills-bang-gia-nam-2026",
+      "publishedDate": "2026-12-17",
+      "checkedAtKst": "2026-12-31 19:13 KST",
+      "usedFor": "2026년 바나힐 요금표 — 성인 왕복 케이블카 1,000,000동(비거주자), 2026년 1월 1일부터 케이블카 티켓은 3일 연속 유효·무제한 탑승"
+     },
+     {
+      "organization": "Vietnam Tourism (베트남 국가관광청)",
+      "title": "Da Nang City Travel Guide — Vietnam Tourism",
+      "url": "https://vietnam.travel/place-to-go/south-central-coast-central-highlands/da-nang/",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 19:13 KST",
+      "usedFor": "다낭시 공식 관광 안내 — 미케비치, Sun World Ba Na Hills(골든브리지·프렌치 빌리지), 호이안(유네스코 세계유산)"
+     },
+     {
+      "organization": "Vietnam Tourism (베트남 국가관광청)",
+      "title": "Hoi An — Vietnam Tourism",
+      "url": "https://vietnam.travel/place-to-go/central-vietnam/hoi-an/",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 19:13 KST",
+      "usedFor": "호이안 구시가·등불 야경, 다낭 국제공항에서 차로 약 50분"
+     }
+    ],
+    "checkedAtKst": "2026-12-31 19:13 KST"
+   }
+  }
+ ],
+ "urlVerification": [
+  {
+   "url": "https://www.shinsegaegroupnewsroom.com/emart24-bolsters-year-end-food-and-alcohol-offerings/",
+   "http": "200",
+   "effectiveUrl": "https://www.shinsegaegroupnewsroom.com/emart24-bolsters-year-end-food-and-alcohol-offerings/",
+   "bytes": 74853,
+   "sha256": "63d3ab8e5f6b4a858132b7ccd98aecabca0864fbbcd6789d9bfc35a0d9537498",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "“연말 모임 준비, 이마트24에서 간편하게!” 이마트24, 연말 먹거리·주류 상품 강화 – 신세계그룹 뉴스룸",
+   "jsTitle": "",
+   "keywordChecked": [
+    "여신로제마라샹궈",
+    "6,900",
+    "3,700",
+    "4,200",
+    "30%",
+    "꼬모"
+   ],
+   "keywordFound": {
+    "여신로제마라샹궈": true,
+    "6,900": true,
+    "3,700": true,
+    "4,200": true,
+    "30%": true,
+    "꼬모": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-issue-20261222-07"
+   ],
+   "checkedAtKst": "2026-12-31 19:13 KST",
+   "error": ""
+  },
+  {
+   "url": "https://emart24.co.kr/goods/ff",
+   "http": "200",
+   "effectiveUrl": "https://emart24.co.kr/goods/ff",
+   "bytes": 72637,
+   "sha256": "13e6e6b968315e37b5292ea6478c1c48b1f053e9e82ea6447e6b215070282e66",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "Fresh Food - 이마트24",
+   "jsTitle": "",
+   "keywordChecked": [
+    "여신로제마라샹궈",
+    "6,900",
+    "여신고추잡채김밥",
+    "3,700",
+    "칠리새우에그샌드위치",
+    "4,200"
+   ],
+   "keywordFound": {
+    "여신로제마라샹궈": true,
+    "6,900": true,
+    "여신고추잡채김밥": true,
+    "3,700": true,
+    "칠리새우에그샌드위치": true,
+    "4,200": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-issue-20261222-07"
+   ],
+   "checkedAtKst": "2026-12-31 19:13 KST",
+   "error": ""
+  },
+  {
+   "url": "https://emart24.co.kr/goods/pl",
+   "http": "200",
+   "effectiveUrl": "https://emart24.co.kr/goods/pl",
+   "bytes": 77425,
+   "sha256": "e41960cd4eafb92d6e6d349b2ca54d5270b4e4ad87892242769692f193445b26",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "차별화 상품 - 이마트24",
+   "jsTitle": "",
+   "keywordChecked": [
+    "여신로제마라샹궈",
+    "6,900",
+    "여신고추잡채김밥",
+    "3,700"
+   ],
+   "keywordFound": {
+    "여신로제마라샹궈": true,
+    "6,900": true,
+    "여신고추잡채김밥": true,
+    "3,700": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-issue-20261222-07"
+   ],
+   "checkedAtKst": "2026-12-31 19:13 KST",
+   "error": ""
+  },
+  {
+   "url": "https://psy.korea.ac.kr/NewsNEvent/NoticeView/3448",
+   "http": "200",
+   "effectiveUrl": "https://psy.korea.ac.kr/news/notice.html?md=view&sno=3448",
+   "bytes": 34049,
+   "sha256": "53c930fe8e7828a8001878fe6697eaf7d7d45912b6530fa7f4a2aa739f86cff9",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "공지사항(글보기) | 심리광장 | 고려대학교 심리학부",
+   "jsTitle": "",
+   "keywordChecked": [
+    "교내시험 부정행위",
+    "AI 안경",
+    "생성형 AI"
+   ],
+   "keywordFound": {
+    "교내시험 부정행위": true,
+    "AI 안경": true,
+    "생성형 AI": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-issue-20261223-03"
+   ],
+   "checkedAtKst": "2026-12-31 19:13 KST",
+   "error": ""
+  },
+  {
+   "url": "https://counseling.korea.ac.kr/bbs/ba/140/275301/artclView.do",
+   "http": "200",
+   "effectiveUrl": "https://counseling.korea.ac.kr/bbs/ba/140/275301/artclView.do",
+   "bytes": 26848,
+   "sha256": "d71127d940e2f15fe5ecc5ba9907d81b9f6f5d1e33278c03e5e0e9cd4d522585",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "K2Web Wizard",
+   "jsTitle": "",
+   "keywordChecked": [
+    "교내 시험 응시 유의사항",
+    "생성형 AI",
+    "부정행위"
+   ],
+   "keywordFound": {
+    "교내 시험 응시 유의사항": true,
+    "생성형 AI": true,
+    "부정행위": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-issue-20261223-03"
+   ],
+   "checkedAtKst": "2026-12-31 19:13 KST",
+   "error": ""
+  },
+  {
+   "url": "https://library.korea.ac.kr/wp-content/uploads/2026/09/KU_2026-2%20AI%20guideline(ko).pdf",
+   "http": "200",
+   "effectiveUrl": "https://library.korea.ac.kr/wp-content/uploads/2026/09/KU_2026-2%20AI%20guideline(ko).pdf",
+   "bytes": 164587,
+   "sha256": "ace8e7eb6655e74e063379e4dc733bacc29ae062adb53b48665d455623e470bc",
+   "contentType": "pdf",
+   "pdfPages": 6,
+   "htmlTitle": "",
+   "jsTitle": "",
+   "keywordChecked": [
+    "AI 활용 가이드라인",
+    "학문적 진실성",
+    "소명 기회"
+   ],
+   "keywordFound": {
+    "AI 활용 가이드라인": true,
+    "학문적 진실성": true,
+    "소명 기회": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-issue-20261223-03"
+   ],
+   "checkedAtKst": "2026-12-31 19:13 KST",
+   "error": ""
+  },
+  {
+   "url": "https://www.mods.go.kr/board.es?act=view&bid=213&list_no=448189&mainXml=Y&mid=b70203010000",
+   "http": "200",
+   "effectiveUrl": "https://www.mods.go.kr/board.es?act=view&bid=213&list_no=448189&mainXml=Y&mid=b70203010000",
+   "bytes": 44030,
+   "sha256": "93d4ac8cbc52b04e91b271b6c6d46d7483e230e0dbd0d46a4c0847ed746fad2f",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "2026년 11월 소비자물가동향 | 보도자료 목록 | 보도자료 | 동향 : 소비자물가지수",
+   "jsTitle": "",
+   "keywordChecked": [
+    "2026년 11월 소비자물가동향",
+    "2.7",
+    "생활물가지수"
+   ],
+   "keywordFound": {
+    "2026년 11월 소비자물가동향": true,
+    "2.7": true,
+    "생활물가지수": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-issue-20261221-06"
+   ],
+   "checkedAtKst": "2026-12-31 19:13 KST",
+   "error": ""
+  },
+  {
+   "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791898",
+   "http": "200",
+   "effectiveUrl": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791898",
+   "bytes": 150000,
+   "sha256": "61c18f45b0fc737deee96c2ce828c6a26668806fcfb358f6e92948fcc5e2805e",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "'26.11월 소비자물가 동향 - 보도자료 | 브리핑룸 | 대한민국 정책브리핑",
+   "jsTitle": "",
+   "keywordChecked": [
+    "소비자물가",
+    "11월"
+   ],
+   "keywordFound": {
+    "소비자물가": true,
+    "11월": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-issue-20261221-06"
+   ],
+   "checkedAtKst": "2026-12-31 19:13 KST",
+   "error": ""
+  },
+  {
+   "url": "https://www.mods.go.kr/boardDownload.es?bid=11751&list_no=448190&seq=1",
+   "http": "200",
+   "effectiveUrl": "https://www.mods.go.kr/boardDownload.es?bid=11751&list_no=448190&seq=1",
+   "bytes": 364661,
+   "sha256": "2e392f2761cee9e4dd255aac4cac48347eeab5f32794303595243cd94606a2a7",
+   "contentType": "pdf",
+   "pdfPages": 4,
+   "htmlTitle": "",
+   "jsTitle": "",
+   "keywordChecked": [
+    "Consumer Price Index",
+    "120.40",
+    "Restaurants and hotels",
+    "2.7"
+   ],
+   "keywordFound": {
+    "Consumer Price Index": true,
+    "120.40": true,
+    "Restaurants and hotels": true,
+    "2.7": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-issue-20261221-06"
+   ],
+   "checkedAtKst": "2026-12-31 19:13 KST",
+   "error": ""
+  },
+  {
+   "url": "https://www.apple.com/newsroom/2013/09/10Apple-Introduces-iPhone-5c-The-Most-Colorful-iPhone-Yet/",
+   "http": "200",
+   "effectiveUrl": "https://www.apple.com/newsroom/2013/09/10Apple-Introduces-iPhone-5c-The-Most-Colorful-iPhone-Yet/",
+   "bytes": 135970,
+   "sha256": "52368ea6ce538a7e5eb99e44672a42298f0b1e56107e3f63a4e76d5106e6a8fc",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "Apple Introduces iPhone 5c—The Most Colorful iPhone Yet - Apple",
+   "jsTitle": "",
+   "keywordChecked": [
+    "iPhone 5c",
+    "five gorgeous colors",
+    "polycarbonate",
+    "4-inch Retina"
+   ],
+   "keywordFound": {
+    "iPhone 5c": true,
+    "five gorgeous colors": true,
+    "polycarbonate": true,
+    "4-inch Retina": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-issue-20261221-09"
+   ],
+   "checkedAtKst": "2026-12-31 19:13 KST",
+   "error": ""
+  },
+  {
+   "url": "https://www.apple.com/kr/newsroom/2013/09/10Apple-Introduces-iPhone-5c-The-Most-Colorful-iPhone-Yet/",
+   "http": "200",
+   "effectiveUrl": "https://www.apple.com/kr/newsroom/2013/09/10Apple-Introduces-iPhone-5c-The-Most-Colorful-iPhone-Yet/",
+   "bytes": 121657,
+   "sha256": "706082551f65625624f5c496466f8807406a11ebd505b62bad10f2aadbda4a54",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "Apple, 가장 컬러풀한 iPhone 5c 공개 - Apple (KR)",
+   "jsTitle": "",
+   "keywordChecked": [
+    "iPhone 5c",
+    "다섯 가지",
+    "폴리카보네이트"
+   ],
+   "keywordFound": {
+    "iPhone 5c": true,
+    "다섯 가지": true,
+    "폴리카보네이트": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-issue-20261221-09"
+   ],
+   "checkedAtKst": "2026-12-31 19:13 KST",
+   "error": ""
+  },
+  {
+   "url": "https://www.apple.com/jp/newsroom/2013/09/10Apple-Introduces-iPhone-5c-The-Most-Colorful-iPhone-Yet/",
+   "http": "200",
+   "effectiveUrl": "https://www.apple.com/jp/newsroom/2013/09/10Apple-Introduces-iPhone-5c-The-Most-Colorful-iPhone-Yet/",
+   "bytes": 127148,
+   "sha256": "51890e19105cc0a82382b79eba1b5b73c39f959a38af8cb48a8ac6aa9a907af8",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "Apple、iPhone 5cを発表―これまでで最もカラフルなiPhone - Apple (日本)",
+   "jsTitle": "",
+   "keywordChecked": [
+    "iPhone 5c",
+    "カラフル",
+    "5つのカラー"
+   ],
+   "keywordFound": {
+    "iPhone 5c": true,
+    "カラフル": true,
+    "5つのカラー": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-issue-20261221-09"
+   ],
+   "checkedAtKst": "2026-12-31 19:13 KST",
+   "error": ""
+  },
+  {
+   "url": "https://www.yongpyong.co.kr/kor/skiNboard/utilizationFee/rentCharge.do",
+   "http": "200",
+   "effectiveUrl": "https://www.yongpyong.co.kr/kor/skiNboard/utilizationFee/rentCharge.do",
+   "bytes": 81949,
+   "sha256": "391dc1ffacef1f7be6f5b43616e84f70d66cee4bf142c6515da0746be64c6f6a",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "모나용평:리프트&렌탈요금",
+   "jsTitle": "",
+   "keywordChecked": [
+    "4시간",
+    "6시간",
+    "8시간",
+    "79,000",
+    "89,000",
+    "99,000"
+   ],
+   "keywordFound": {
+    "4시간": true,
+    "6시간": true,
+    "8시간": true,
+    "79,000": true,
+    "89,000": true,
+    "99,000": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-agoda-winter-20261221-03-pyeongchang-monayongpyeong-ski-resort"
+   ],
+   "checkedAtKst": "2026-12-31 19:13 KST",
+   "error": ""
+  },
+  {
+   "url": "https://www.yongpyong.co.kr/kor/convenience/leports/gondola.do",
+   "http": "200",
+   "effectiveUrl": "https://www.yongpyong.co.kr/kor/convenience/leports/gondola.do",
+   "bytes": 57357,
+   "sha256": "5786352666c73c5de06a0d68b8ae2d5e6bcdf02e297ac89ad76fd438fb758193",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "모나용평:발왕산 관광케이블카",
+   "jsTitle": "",
+   "keywordChecked": [
+    "27,000",
+    "1,458",
+    "3.7",
+    "18분"
+   ],
+   "keywordFound": {
+    "27,000": true,
+    "1,458": true,
+    "3.7": true,
+    "18분": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-agoda-winter-20261221-03-pyeongchang-monayongpyeong-ski-resort"
+   ],
+   "checkedAtKst": "2026-12-31 19:13 KST",
+   "error": ""
+  },
+  {
+   "url": "https://yongpyong.co.kr/kor/skiNboard/introduce.do",
+   "http": "200",
+   "effectiveUrl": "https://yongpyong.co.kr/kor/skiNboard/introduce.do",
+   "bytes": 62053,
+   "sha256": "308dc5268b5db3da89ea20755a57fdef21d2f60eb066e9809829cb6ce58b877e",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "모나용평:모나용평 스키장",
+   "jsTitle": "",
+   "keywordChecked": [
+    "28 면",
+    "14 기",
+    "레인보우파라다이스",
+    "5,600"
+   ],
+   "keywordFound": {
+    "28 면": true,
+    "14 기": true,
+    "레인보우파라다이스": true,
+    "5,600": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-agoda-winter-20261221-03-pyeongchang-monayongpyeong-ski-resort"
+   ],
+   "checkedAtKst": "2026-12-31 19:13 KST",
+   "error": ""
+  },
+  {
+   "url": "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=8f33ac94-4c12-40e4-acc8-707fd5f2b9c0",
+   "http": "200",
+   "effectiveUrl": "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=8f33ac94-4c12-40e4-acc8-707fd5f2b9c0",
+   "bytes": 116488,
+   "sha256": "5691bf1ef093b2a02c4411460feb36adf8fda09d44ed0ff91b96c6fd73dce40e",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "모나용평 스키장> 여행지 | '열린 관광' 모두의 여행:대한민국 구석구석",
+   "jsTitle": "",
+   "keywordChecked": [
+    "1,458",
+    "1975",
+    "레인보우"
+   ],
+   "keywordFound": {
+    "1,458": true,
+    "1975": true,
+    "레인보우": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-agoda-winter-20261221-03-pyeongchang-monayongpyeong-ski-resort"
+   ],
+   "checkedAtKst": "2026-12-31 19:13 KST",
+   "error": ""
+  },
+  {
+   "url": "https://www.namisum.com/276",
+   "http": "200",
+   "effectiveUrl": "https://www.namisum.com/276",
+   "bytes": 609498,
+   "sha256": "c6ac67fab30d274151b3992aef377911ba48f571ed87e7d55cd247fd0c0d8f28",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "남이섬 입장요금",
+   "jsTitle": "",
+   "keywordChecked": [
+    "19,000",
+    "16,000",
+    "13,000",
+    "18:01",
+    "얼리버드"
+   ],
+   "keywordFound": {
+    "19,000": true,
+    "16,000": true,
+    "13,000": true,
+    "18:01": true,
+    "얼리버드": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-inbound-kr-20261220-02-gangwon-winter-nami-island-ski-daytrip"
+   ],
+   "checkedAtKst": "2026-12-31 19:13 KST",
+   "error": ""
+  },
+  {
+   "url": "https://www.namisum.com/275",
+   "http": "200",
+   "effectiveUrl": "https://www.namisum.com/275",
+   "bytes": 587325,
+   "sha256": "f2f0edff54bb9eafdec050443f0a6672e2a3c3a599eca7fc2ea377ce7f4c9d39",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "남이섬 운항시간",
+   "jsTitle": "",
+   "keywordChecked": [
+    "08:00",
+    "21:00",
+    "10~20분",
+    "5분"
+   ],
+   "keywordFound": {
+    "08:00": true,
+    "21:00": true,
+    "10~20분": true,
+    "5분": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-inbound-kr-20261220-02-gangwon-winter-nami-island-ski-daytrip"
+   ],
+   "checkedAtKst": "2026-12-31 19:13 KST",
+   "error": ""
+  },
+  {
+   "url": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=108551",
+   "http": "200",
+   "effectiveUrl": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=108551",
+   "bytes": 590197,
+   "sha256": "2c74859660c80521d8c07ea1050d72a09c2d687ae8729b183541977e48852a33",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "남이섬- VISITKOREA",
+   "jsTitle": "",
+   "keywordChecked": [
+    "19,000",
+    "08:00-21:00",
+    "13,000"
+   ],
+   "keywordFound": {
+    "19,000": true,
+    "08:00-21:00": true,
+    "13,000": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-inbound-kr-20261220-02-gangwon-winter-nami-island-ski-daytrip"
+   ],
+   "checkedAtKst": "2026-12-31 19:13 KST",
+   "error": ""
+  },
+  {
+   "url": "https://www.airportrailroad.com/train/express/introduce",
+   "http": "200",
+   "effectiveUrl": "https://www.airportrailroad.com/train/express/introduce",
+   "bytes": 99877,
+   "sha256": "1f1b6224933eb1a916cc54f487bdb7e495c80b2b97fb273f2f863602058244f9",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "AREX 직통열차 서비스 개요를 확인하세요 | AREX",
+   "jsTitle": "",
+   "keywordChecked": [
+    "43",
+    "51",
+    "59",
+    "13,000"
+   ],
+   "keywordFound": {
+    "43": true,
+    "51": true,
+    "59": true,
+    "13,000": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-inbound-kr-20261220-02-gangwon-winter-nami-island-ski-daytrip",
+    "dpick-inbound-kr-20261220-04-seongsu-coex-seoul-shopping-esim-pass"
+   ],
+   "checkedAtKst": "2026-12-31 19:13 KST",
+   "error": ""
+  },
+  {
+   "url": "https://www.starfield.co.kr/coexmall/starfieldLibrary/library.do",
+   "http": "200",
+   "effectiveUrl": "https://www.starfield.co.kr/coexmall/starfieldLibrary/library.do",
+   "bytes": 186897,
+   "sha256": "2fc3d9f2226b1eb236198583d9a00fb883482291cf8bfc34eff006e80c2ac298",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "별마당도서관 소개 | 스타필드 코엑스몰",
+   "jsTitle": "",
+   "keywordChecked": [
+    "10:30",
+    "22:00",
+    "2,800",
+    "13m"
+   ],
+   "keywordFound": {
+    "10:30": true,
+    "22:00": true,
+    "2,800": true,
+    "13m": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-inbound-kr-20261220-04-seongsu-coex-seoul-shopping-esim-pass"
+   ],
+   "checkedAtKst": "2026-12-31 19:13 KST",
+   "error": ""
+  },
+  {
+   "url": "https://korean.visitseoul.net/area/Yeonmujang-gil/KOP7u7jrk",
+   "http": "200",
+   "effectiveUrl": "https://korean.visitseoul.net/area/Yeonmujang-gil/KOP7u7jrk",
+   "bytes": 237194,
+   "sha256": "a792083cbf08576390119edc458badb6a45606b8366a93c3cf806ce59d4db215",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "성수동 연무장길 | MZ세대 감성 복합문화거리 | 서울 공식 관광정보 웹사이트",
+   "jsTitle": "",
+   "keywordChecked": [
+    "연무장길",
+    "성수역",
+    "팝업스토어"
+   ],
+   "keywordFound": {
+    "연무장길": true,
+    "성수역": true,
+    "팝업스토어": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-inbound-kr-20261220-04-seongsu-coex-seoul-shopping-esim-pass"
+   ],
+   "checkedAtKst": "2026-12-31 19:13 KST",
+   "error": ""
+  },
+  {
+   "url": "https://korean.visitseoul.net/attractions/SeoulSky/KOPowtoyc",
+   "http": "200",
+   "effectiveUrl": "https://korean.visitseoul.net/attractions/SeoulSky/KOPowtoyc",
+   "bytes": 226783,
+   "sha256": "39e7b6889f60d2ab67bf7c5321bbe96b2a56d81b65e9b23cbe3a71e7c585aee2",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "서울스카이 | 서울 공식 관광정보 웹사이트",
+   "jsTitle": "",
+   "keywordChecked": [
+    "33,000",
+    "10:30",
+    "22:00"
+   ],
+   "keywordFound": {
+    "33,000": true,
+    "10:30": true,
+    "22:00": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-inbound-kr-20261220-04-seongsu-coex-seoul-shopping-esim-pass"
+   ],
+   "checkedAtKst": "2026-12-31 19:13 KST",
+   "error": ""
+  },
+  {
+   "url": "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=034ff037-924e-4e15-8ad9-d0c0de59c2b8",
+   "http": "200",
+   "effectiveUrl": "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=034ff037-924e-4e15-8ad9-d0c0de59c2b8",
+   "bytes": 116951,
+   "sha256": "f2b61695011a523597c4227764dd88f568b1562e8be3a6fbca8860ea6c18d167",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "외옹치바다향기로> 여행지 | '열린 관광' 모두의 여행:대한민국 구석구석",
+   "jsTitle": "",
+   "keywordChecked": [
+    "1.74",
+    "890",
+    "대나무",
+    "하늘 데크"
+   ],
+   "keywordFound": {
+    "1.74": true,
+    "890": true,
+    "대나무": true,
+    "하늘 데크": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-agoda-winter-20261221-02-sokcho-seorak-onsen-winter-sea"
+   ],
+   "checkedAtKst": "2026-12-31 19:13 KST",
+   "error": ""
+  },
+  {
+   "url": "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=9988451b-a9b7-410b-9511-945dc8f5a3eb",
+   "http": "200",
+   "effectiveUrl": "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=9988451b-a9b7-410b-9511-945dc8f5a3eb",
+   "bytes": 134241,
+   "sha256": "af51fcacda8c0690df7a28e770770db2819f5ca74c93c049f7a3f417b37face7",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "65년 만에 열린 비경 속초, 외옹치 바다향기로> 여행기사 | 한국관광100선:대한민국 구석구석",
+   "jsTitle": "",
+   "keywordChecked": [
+    "1.74",
+    "890",
+    "무료"
+   ],
+   "keywordFound": {
+    "1.74": true,
+    "890": true,
+    "무료": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-agoda-winter-20261221-02-sokcho-seorak-onsen-winter-sea"
+   ],
+   "checkedAtKst": "2026-12-31 19:13 KST",
+   "error": ""
+  },
+  {
+   "url": "https://www.sorakcablecar.co.kr/tour",
+   "http": "200",
+   "effectiveUrl": "https://www.sorakcablecar.co.kr/tour",
+   "bytes": 93456,
+   "sha256": "0480c64adbe2d0031f1db8347d4b6f92130d904f9920e851222f9d273714771d",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "관광 안내 | 설악케이블카",
+   "jsTitle": "",
+   "keywordChecked": [
+    "권금성",
+    "속초관광수산시장",
+    "아바이마을"
+   ],
+   "keywordFound": {
+    "권금성": true,
+    "속초관광수산시장": true,
+    "아바이마을": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-agoda-winter-20261221-02-sokcho-seorak-onsen-winter-sea"
+   ],
+   "checkedAtKst": "2026-12-31 19:13 KST",
+   "error": ""
+  },
+  {
+   "url": "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=c2cd3fc8-60f9-4781-ad10-4d4a4f0f6854",
+   "http": "200",
+   "effectiveUrl": "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=c2cd3fc8-60f9-4781-ad10-4d4a4f0f6854",
+   "bytes": 116381,
+   "sha256": "85577ac886b027fe23abff2d3c5e292607086e25953b1ffdd64fa0bddd113c44",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "척산온천지구> 여행지 :대한민국 구석구석",
+   "jsTitle": "",
+   "keywordChecked": [
+    "척산온천",
+    "53"
+   ],
+   "keywordFound": {
+    "척산온천": true,
+    "53": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-agoda-winter-20261221-02-sokcho-seorak-onsen-winter-sea"
+   ],
+   "checkedAtKst": "2026-12-31 19:13 KST",
+   "error": ""
+  },
+  {
+   "url": "https://www.data.jma.go.jp/stats/etrn/view/nml_sfc_ym.php?prec_no=91&block_no=47936&year=&month=&day=&view=",
+   "http": "200",
+   "effectiveUrl": "https://www.data.jma.go.jp/stats/etrn/view/nml_sfc_ym.php?prec_no=91&block_no=47936&year=&month=&day=&view=",
+   "bytes": 21940,
+   "sha256": "3e3d91be33339d388470282b308b1abadba7c6e8e426edbfae647f78d6281922",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "気象庁｜過去の気象データ検索",
+   "jsTitle": "",
+   "keywordChecked": [
+    "19.0",
+    "17.3",
+    "17.5",
+    "1991"
+   ],
+   "keywordFound": {
+    "19.0": true,
+    "17.3": true,
+    "17.5": true,
+    "1991": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-agoda-winter-20261221-04-okinawa-winter-family-resort"
+   ],
+   "checkedAtKst": "2026-12-31 19:13 KST",
+   "error": ""
+  },
+  {
+   "url": "https://www.yui-rail.co.jp/routemap/nahakuko/?t=fare",
+   "http": "200",
+   "effectiveUrl": "https://www.yui-rail.co.jp/routemap/nahakuko/?t=fare",
+   "bytes": 214666,
+   "sha256": "36ca8ce7507d26de7c7a98e60a489273d13f651774e81ce5af4f44cde1dd5fba",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "01 那覇空港駅｜ゆいレール",
+   "jsTitle": "",
+   "keywordChecked": [
+    "290"
+   ],
+   "keywordFound": {
+    "290": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-agoda-winter-20261221-04-okinawa-winter-family-resort"
+   ],
+   "checkedAtKst": "2026-12-31 19:13 KST",
+   "error": ""
+  },
+  {
+   "url": "https://churaumi.okinawa/",
+   "http": "200",
+   "effectiveUrl": "https://churaumi.okinawa/",
+   "bytes": 84578,
+   "sha256": "b4af23767db7442896140cb525fe46c0dd2107bcfeb1c0c5cadad0062f19621d",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "沖縄美ら海水族館 - 沖縄の美ら海を、次の世代へ。-",
+   "jsTitle": "",
+   "keywordChecked": [
+    "美ら海水族館",
+    "沖縄"
+   ],
+   "keywordFound": {
+    "美ら海水族館": true,
+    "沖縄": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-agoda-winter-20261221-04-okinawa-winter-family-resort"
+   ],
+   "checkedAtKst": "2026-12-31 19:13 KST",
+   "error": ""
+  },
+  {
+   "url": "https://visitokinawajapan.com/destinations/okinawa-main-island/northern-okinawa-main-island/onna-coast/",
+   "http": "200",
+   "effectiveUrl": "https://visitokinawajapan.com/destinations/okinawa-main-island/northern-okinawa-main-island/onna-coast/",
+   "bytes": 380340,
+   "sha256": "bc5cf4e478ad075e8c32b4e9392003e13e1f8c31bb2eb67bd9cd23b8e9450b2e",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "Onna Coast | VISIT OKINAWA JAPAN | Official Okinawa Travel Guide",
+   "jsTitle": "",
+   "keywordChecked": [
+    "Onna Coast",
+    "Cape Manzamo",
+    "one hour"
+   ],
+   "keywordFound": {
+    "Onna Coast": true,
+    "Cape Manzamo": true,
+    "one hour": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-agoda-winter-20261221-04-okinawa-winter-family-resort"
+   ],
+   "checkedAtKst": "2026-12-31 19:13 KST",
+   "error": ""
+  },
+  {
+   "url": "https://sunworld.vn/en/banahills",
+   "http": "200",
+   "effectiveUrl": "https://sunworld.vn/en/banahills",
+   "bytes": 673349,
+   "sha256": "fe2f388e6b955ca42b8f477895ae3fa4d6820880b44038b04b88cc453382ceef",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "Sun World Ba Na Hill",
+   "jsTitle": "",
+   "keywordChecked": [
+    "Ba Na",
+    "22:00",
+    "Golden",
+    "three days"
+   ],
+   "keywordFound": {
+    "Ba Na": true,
+    "22:00": true,
+    "Golden": true,
+    "three days": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-travel-batch2-20261220-04-danang-hoian-resort-banahill"
+   ],
+   "checkedAtKst": "2026-12-31 19:13 KST",
+   "error": ""
+  },
+  {
+   "url": "https://danang.gov.vn/web/dng/-/sun-world-ba-na-hills-bang-gia-nam-2026",
+   "http": "200",
+   "effectiveUrl": "https://danang.gov.vn/web/dng/-/sun-world-ba-na-hills-bang-gia-nam-2026",
+   "bytes": 238545,
+   "sha256": "e1f2a150206ff1506d3933742abdd0b7f34ff2a8e53e1c8becd8fe6e25ad53c3",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "Sun World Ba Na Hills: Bảng giá năm 2026 | Cổng TTĐT thành phố Đà Nẵng",
+   "jsTitle": "",
+   "keywordChecked": [
+    "1.000.000",
+    "3 ngày",
+    "2026"
+   ],
+   "keywordFound": {
+    "1.000.000": true,
+    "3 ngày": true,
+    "2026": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-travel-batch2-20261220-04-danang-hoian-resort-banahill"
+   ],
+   "checkedAtKst": "2026-12-31 19:13 KST",
+   "error": ""
+  },
+  {
+   "url": "https://vietnam.travel/place-to-go/south-central-coast-central-highlands/da-nang/",
+   "http": "200",
+   "effectiveUrl": "https://vietnam.travel/place-to-go/south-central-coast-central-highlands/da-nang/",
+   "bytes": 74621,
+   "sha256": "ec43bfdd0e92d0079d36444ae8f35fd87dd25526d5303ef38fc270d42506b305",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "Da Nang City Travel Guide",
+   "jsTitle": "",
+   "keywordChecked": [
+    "My Khe",
+    "Ba Na Hills",
+    "Hoi An"
+   ],
+   "keywordFound": {
+    "My Khe": true,
+    "Ba Na Hills": true,
+    "Hoi An": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-travel-batch2-20261220-04-danang-hoian-resort-banahill"
+   ],
+   "checkedAtKst": "2026-12-31 19:13 KST",
+   "error": ""
+  },
+  {
+   "url": "https://vietnam.travel/place-to-go/central-vietnam/hoi-an/",
+   "http": "200",
+   "effectiveUrl": "https://vietnam.travel/place-to-go/central-vietnam/hoi-an/",
+   "bytes": 67190,
+   "sha256": "8d68293a2f6650158bd63a6d82eb64d58d72a0f1778818188437218b88089092",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "Hoi An | Vietnam Tourism",
+   "jsTitle": "",
+   "keywordChecked": [
+    "Hoi An",
+    "lantern",
+    "50-minute"
+   ],
+   "keywordFound": {
+    "Hoi An": true,
+    "lantern": true,
+    "50-minute": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-travel-batch2-20261220-04-danang-hoian-resort-banahill"
+   ],
+   "checkedAtKst": "2026-12-31 19:13 KST",
+   "error": ""
+  }
+ ],
+ "compliance": {
+  "checkedTokens": {
+   "koreanInternalNames": 12,
+   "englishInternalNames": 4,
+   "bannedPress": 41,
+   "bannedKeywords": 10
+  },
+  "results": {
+   "koreanInternalNameHits": 0,
+   "englishInternalNameHits": 0,
+   "forbiddenPressHits": 0,
+   "bannedKeywordHits": 0,
+   "piiHits": 0
+  },
+  "sourceHosts": [
+   "churaumi.okinawa",
+   "counseling.korea.ac.kr",
+   "danang.gov.vn",
+   "emart24.co.kr",
+   "english.visitkorea.or.kr",
+   "korean.visitkorea.or.kr",
+   "korean.visitseoul.net",
+   "library.korea.ac.kr",
+   "psy.korea.ac.kr",
+   "sunworld.vn",
+   "vietnam.travel",
+   "visitokinawajapan.com",
+   "www.airportrailroad.com",
+   "www.apple.com",
+   "www.data.jma.go.jp",
+   "www.korea.kr",
+   "www.mods.go.kr",
+   "www.namisum.com",
+   "www.shinsegaegroupnewsroom.com",
+   "www.sorakcablecar.co.kr",
+   "www.starfield.co.kr",
+   "www.yongpyong.co.kr",
+   "www.yui-rail.co.jp",
+   "yongpyong.co.kr"
+  ],
+  "publicInstitutionHosts": [
+   "www.mods.go.kr",
+   "www.korea.kr",
+   "www.data.jma.go.jp",
+   "danang.gov.vn"
+  ],
+  "publicOfficialOrgHosts": [
+   "korean.visitkorea.or.kr",
+   "english.visitkorea.or.kr",
+   "korean.visitseoul.net",
+   "www.airportrailroad.com",
+   "www.sorakcablecar.co.kr",
+   "psy.korea.ac.kr",
+   "counseling.korea.ac.kr",
+   "library.korea.ac.kr",
+   "visitokinawajapan.com",
+   "vietnam.travel"
+  ],
+  "corporateOfficialHosts": [
+   "www.shinsegaegroupnewsroom.com",
+   "emart24.co.kr",
+   "www.apple.com",
+   "www.yongpyong.co.kr",
+   "yongpyong.co.kr",
+   "www.namisum.com",
+   "www.starfield.co.kr",
+   "www.yui-rail.co.jp",
+   "churaumi.okinawa",
+   "sunworld.vn"
+  ],
+  "note": "출처 호스트는 한국 정부·공공기관·지자체(국가데이터처·정책브리핑·한국관광공사·서울관광재단·공항철도·설악케이블카·고려대학교), 기업·시설 공식 페이지(신세계그룹 뉴스룸·이마트24·Apple Newsroom·모나용평·남이섬·스타필드 코엑스몰), 해외 공공·공식 기관(일본 기상청·오키나와 관광회의국·ゆいレール·沖縄美ら海水族館·Sun World·다낭시·베트남 국가관광청)만 사용했다. 언론사·커뮤니티·가격비교 도메인 0건이다."
+ },
+ "validation": {
+  "liveArticlesSha256": "a98571689d5c1bb42d70f54cb9b410e2b307a0deca15a6b39b0c42828adfb1ba",
+  "triageBuildSnapshotSha256": "d96da2589f161f51b6a4768f34328b8880ca9cda152cf0e2826aef64e3f36c36",
+  "sameAsTriageSnapshot": false,
+  "selectedWithoutSourcesInLive": true,
+  "selectedAllP2": true,
+  "selectedAllIndex": true,
+  "manifestNote": "data/manifest.json 무변경 — 이 패치는 data/dpick-missing-sources-p2-batch2-20261231.json·.md 두 파일만 추가한다.",
+  "scanPending": false,
+  "scan": {
+   "scope": "작성 JSON·MD 전체(공개 기사 id 슬러그는 검사 전에 <ARTICLE_ID>로 가림)",
+   "koreanInternalNames": {
+    "tokens": 12,
+    "hits": 0
+   },
+   "englishInternalNames": {
+    "tokens": 4,
+    "hits": 0
+   },
+   "forbiddenPress": {
+    "tokens": 41,
+    "hits": 0
+   },
+   "bannedKeywords": {
+    "tokens": 10,
+    "hits": 0
+   },
+   "pii": {
+    "hits": 0
+   },
+   "errors": 0
+  }
+ }
+}
