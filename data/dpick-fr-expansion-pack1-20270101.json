@@ -1,13 +1,14 @@
 {
  "schema": "dpick-pack/fr-expansion-pack1-v1",
  "packId": "dpick-fr-expansion-pack1-20270101",
- "version": "1.0.0",
+ "version": "1.1.0",
+ "revision": "공통 지적 선제 반영 개정 v1.1.0 — openItems.owner는 전부 발행 담당(내부 명칭 0) · P2-1 relatedCalcs의 그랜드세일 가이드를 relatedGuides(5)로 이동 · P2-2 Q7 4대보험 태국 국적 문장 삭제·일반 안내로 중립화 · P2-3 태국 노선 전용 출처 4건을 excludedThailandSources로 분리(sources 49→45) · P2-4 SKT Royal Palace Pass 만료 문구 중립화 · P2-5 cautions의 편집 게이트 문구 제거 · P3 1330 프랑스어 안내(KTO 기준 확인)·그랜드세일 출처 checkedAtKst 통일·메타 시각 정합·footer fg-title 2줄 포함·거주지명 예외 명시 (2027-01-01)",
  "kind": "staging-i18n-expansion-pack",
- "generatedAtKst": "2027-01-01 04:55 KST",
+ "generatedAtKst": "2027-01-01 04:57 KST",
  "asOfDate": "2027-01-01",
  "visibility": "staging-only",
  "liveUntouchedNote": "라이브 사이트(dpick.net)와 data/manifest.json은 무변경. 이 팩은 modu-kr/dpick-assets main에 추가 전용 커밋으로만 올라간다.",
- "brief": "다국어 SEO 실측 감사(tmpwork/dpick-i18n-seo-audit-20261231.md) P0-1(다국어 검색 확장) — 고단가 유럽권 유입을 노린 프랑스어(/fr/) 검색 확장 1차 팩 스테이징",
+ "brief": "다국어 SEO 감사(tmpwork/dpick-i18n-seo-audit-20261231.md) P0-1(다국어 검색 확장) — 고단가 유럽권 유입을 노린 프랑스어(/fr/) 검색 확장 1차 팩 스테이징",
  "locale": {
   "code": "fr",
   "name": "Français (French)",
@@ -31,7 +32,7 @@
  "basis": {
   "audit": "tmpwork/dpick-i18n-seo-audit-20261231.md (P0-1, P0-2, P1-1, P2-1)",
   "liveBuildMarker": "v20261230a193",
-  "snapshotCheckedAtKst": "2027-01-01 04:38~04:42 KST",
+  "snapshotCheckedAtKst": "2027-01-01 04:54~04:55 KST",
   "sourcePages": [
    {
     "url": "https://dpick.net/fr/",
@@ -334,7 +335,7 @@
       },
       {
        "type": "note",
-       "text": "Les trois opérateurs affichent des tarifs LTE presque identiques : 1 jour 6 500 · 2 jours 12 000 · 3 jours 18 000 · 5 jours 27 500 · 7 jours 35 000 · 10 jours 38 500 · 15 jours 55 000 · 30 jours 71 500 wons. L'eSIM LG U+ n'a pas de forfait 1 jour. L'avantage Royal Palace Pass de SKT (12 sites touristiques et T-money) exige une inscription et s'utilise avant le 31 décembre 2026."
+       "text": "Les trois opérateurs affichent des tarifs LTE presque identiques : 1 jour 6 500 · 2 jours 12 000 · 3 jours 18 000 · 5 jours 27 500 · 7 jours 35 000 · 10 jours 38 500 · 15 jours 55 000 · 30 jours 71 500 wons. L'eSIM LG U+ n'a pas de forfait 1 jour. Les avantages du Royal Palace Pass de SKT (12 sites touristiques et T-money) nécessitent une inscription ; leur contenu et leur durée de validité sont à vérifier sur la page officielle de SKT."
       }
      ]
     },
@@ -1000,7 +1001,7 @@
     "cautions": 6,
     "officialSources": 28,
     "relatedGuides": 4,
-    "frCharCount": 13873
+    "frCharCount": 13933
    }
   },
   {
@@ -3558,7 +3559,7 @@
     "Les entreprises participantes, les dates, les remises et les conditions varient selon chaque programme. Cette page résume seulement les catégories du dossier de l'événement et ne garantit aucune réduction d'une entreprise en particulier.",
     "Prix, taux de change et frais de paiement dépendent du moment de la vérification et de votre carte ou moyen de paiement. Vérifiez le prix chez le vendeur.",
     "Les images de cette page sont des illustrations générées par IA, pas des affiches, logos officiels ni logos d'entreprises participantes.",
-    "Certaines langues du 1330 (dont le thaï) sont disponibles de 8 h à 19 h. Le site officiel propose cinq langues (anglais, japonais, chinois simplifié/traditionnel, coréen).",
+    "Le 1330 (ligne d'information touristique) fonctionne 24h/24 et 7j/7 : l'interprétation par téléphone est disponible en 8 langues (coréen, japonais, anglais, chinois, russe, vietnamien, thaï, malais/indonésien — le français n'en fait pas partie) et le chat écrit en 4 langues (coréen, anglais, japonais, chinois) ; le russe, le vietnamien, le thaï et le malais/indonésien ne sont proposés que par téléphone (08 h–19 h). Le site officiel de l'événement propose cinq langues (anglais, japonais, chinois simplifié/traditionnel, coréen).",
     "Les données personnelles saisies lors d'une réservation ou d'une inscription à un coupon relèvent de la politique de confidentialité de ce prestataire. DPick ne réserve pas à votre place.",
     "L'événement s'adresse aux visiteurs étrangers. Les conditions s'appliquent selon les annonces sur place et sur le site officiel.",
     "Cette page ne contient aucun lien d'affiliation."
@@ -3594,7 +3595,7 @@
     },
     {
      "q": "Où trouver des renseignements ?",
-     "a": "Pour l'événement, appelez le 1644-7855. Pour les informations touristiques et l'interprétation, appelez le 1330 (en Corée : 1330 ; depuis l'étranger : +82-2-1330). Certaines langues, dont le thaï, sont disponibles de 8 h à 19 h."
+     "a": "Pour l'événement, appelez le 1644-7855. Pour les informations touristiques et l'interprétation, appelez le 1330 (en Corée : 1330 ; depuis l'étranger : +82-2-1330) : service 24h/24 7j/7, interprétation téléphonique en 8 langues (coréen, japonais, anglais, chinois, russe, vietnamien, thaï, malais/indonésien — le français n'est pas proposé) et chat écrit en 4 langues (coréen, anglais, japonais, chinois)."
     }
    ],
    "related": [
@@ -3802,7 +3803,7 @@
       "name": "Où trouver des renseignements ?",
       "acceptedAnswer": {
        "@type": "Answer",
-       "text": "Pour l'événement, appelez le 1644-7855. Pour les informations touristiques et l'interprétation, appelez le 1330 (en Corée : 1330 ; depuis l'étranger : +82-2-1330). Certaines langues, dont le thaï, sont disponibles de 8 h à 19 h."
+       "text": "Pour l'événement, appelez le 1644-7855. Pour les informations touristiques et l'interprétation, appelez le 1330 (en Corée : 1330 ; depuis l'étranger : +82-2-1330) : service 24h/24 7j/7, interprétation téléphonique en 8 langues (coréen, japonais, anglais, chinois, russe, vietnamien, thaï, malais/indonésien — le français n'est pas proposé) et chat écrit en 4 langues (coréen, anglais, japonais, chinois)."
       }
      }
     ]
@@ -3931,7 +3932,7 @@
          "name": "Où trouver des renseignements ?",
          "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Pour l'événement, appelez le 1644-7855. Pour les informations touristiques et l'interprétation, appelez le 1330 (en Corée : 1330 ; depuis l'étranger : +82-2-1330). Certaines langues, dont le thaï, sont disponibles de 8 h à 19 h."
+          "text": "Pour l'événement, appelez le 1644-7855. Pour les informations touristiques et l'interprétation, appelez le 1330 (en Corée : 1330 ; depuis l'étranger : +82-2-1330) : service 24h/24 7j/7, interprétation téléphonique en 8 langues (coréen, japonais, anglais, chinois, russe, vietnamien, thaï, malais/indonésien — le français n'est pas proposé) et chat écrit en 4 langues (coréen, anglais, japonais, chinois)."
          }
         }
        ]
@@ -3962,37 +3963,37 @@
     {
      "name": "Korea Tourism Organization VisitKorea — Korea Grand Sale 2027",
      "url": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=61248",
-     "checkedAtKst": "2026-12-22 (page footer)"
+     "checkedAtKst": "2027-01-01 04:55 KST"
     },
     {
      "name": "Visit Korea Committee — Korea Grand Sale overview",
      "url": "https://vkc.or.kr/content/shopping_grandsale/",
-     "checkedAtKst": "2026-12-22 (page footer)"
+     "checkedAtKst": "2027-01-01 04:55 KST"
     },
     {
      "name": "Korea Grand Sale official website",
      "url": "https://en.koreagrandsale.co.kr/",
-     "checkedAtKst": "2026-12-22 (page footer)"
+     "checkedAtKst": "2027-01-01 04:55 KST"
     },
     {
      "name": "Korea Tourism Organization — 1330 Travel Helpline",
      "url": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=140632",
-     "checkedAtKst": "2026-12-22 (page footer)"
+     "checkedAtKst": "2027-01-01 04:55 KST"
     },
     {
      "name": "Korea Policy Briefing — 2027 calendar announcement (2026-06-29)",
      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156768474",
-     "checkedAtKst": "2026-12-22 (page footer)"
+     "checkedAtKst": "2027-01-01 04:55 KST"
     },
     {
      "name": "Korea Tourism Organization customer service standards (1330 languages and hours)",
      "url": "https://kto.visitkorea.or.kr/coding/popup/popCustomerStandard.jsp",
-     "checkedAtKst": "2026-12-22 (page footer)"
+     "checkedAtKst": "2027-01-01 04:55 KST"
     },
     {
      "name": "2027 Korea Grand Sale event outline (Visit Korea Committee, Sep 2026)",
      "url": "https://kcia.or.kr/inc/down.php?dir=BOARD&file_name=202609_179066335378346_1.pdf",
-     "checkedAtKst": "2026-12-22 (page footer)"
+     "checkedAtKst": "2027-01-01 04:55 KST"
     }
    ],
    "metrics": {
@@ -4006,7 +4007,7 @@
     "cautions": 8,
     "officialSources": 7,
     "relatedGuides": 4,
-    "frCharCount": 8906
+    "frCharCount": 9443
    }
   }
  ],
@@ -4055,7 +4056,8 @@
    "twitterTitle": "Coût de la vie en Corée 2026 et virements | DPick.net",
    "twitterDescription": "Coût de la vie en Corée au 21-12-2026 : salaire minimum 2 156 880 wons/mois, 4 assurances, électricité·gaz·eau, loyer d'un studio à Séoul.",
    "titleLength": 53,
-   "descriptionLength": 138
+   "descriptionLength": 138,
+   "keywordCount": 7
   },
   "h1": "Guide du coût de la vie et des virements en Corée 2026 — combien reste-t-il du salaire",
   "kicker": "Guide DPick · D'après les sources officielles",
@@ -4175,7 +4177,8 @@
    "mustRecheckBeforePublish": [
     "Reconfirmer avant publication les pages officielles de frais·plafonds·taux de chaque service (Hanpass·WireBarley·E9pay·SentBe·banques) pour la route Corée→France/UE, et remplacer le tableau de la route Thaïlande dans le corps fr par les chiffres de la route France/UE",
     "Aucune donnée de frais/plafond de la route France/UE chez E9pay n'est vérifiée",
-    "Aucune donnée de frais/taux de la route France/UE par banque n'est vérifiée (la 764e séance de KB concerne le baht thaïlandais et doit être supprimée)"
+    "Aucune donnée de frais/taux de la route France/UE par banque n'est vérifiée (la 764e séance de KB concerne le baht thaïlandais et doit être supprimée)",
+    "Remplacer dans livingCost.sources les 4 sources propres à la route Corée→Thaïlande (WireBarley Thaïlande, guide Hanpass Thaïlande, avis de change du baht thaïlandais de KB, virement de 100 bahts de Shinhan) par les pages officielles de la route Corée→France/UE — elles sont déplacées dans livingCost.excludedThailandSources"
    ],
    "status": "La FAQ Q6 et la meta description fr n'utilisent que des faits généraux vérifiés. Tant que les chiffres de la route France/UE ne sont pas renseignés, ne pas publier le tableau des virements du corps fr et ne pas traduire tels quels les tableaux de prix ko/en/th."
   },
@@ -4183,7 +4186,7 @@
    "@type": "Article",
    "@id": "https://dpick.net/fr/calc/living-cost#article",
    "headline": "Guide du coût de la vie et des virements en Corée 2026 — combien reste-t-il du salaire",
-   "description": "Coût de la vie en Corée selon les sources officielles du 21-12-2026 : salaire minimum mensuel de 2 156 880 wons, 4 assurances, électricité·gaz·eau, loyer d'un studio à Séoul et virements.",
+   "description": "Coût de la vie en Corée au 21-12-2026 : salaire minimum 2 156 880 wons/mois, 4 assurances, électricité·gaz·eau, loyer d'un studio à Séoul.",
    "datePublished": "2027-01-01T00:00:00+09:00",
    "dateModified": "2027-01-01T00:00:00+09:00",
    "inLanguage": "fr-FR",
@@ -4279,7 +4282,7 @@
    },
    {
     "q": "Les étrangers sont-ils affiliés aux 4 assurances ?",
-    "a": "En emploi salarié dans un établissement, la pension nationale, l'assurance maladie et l'assurance chômage s'appliquent en principe. La pension nationale exclut certains statuts de séjour comme les études (D-2) et 20 pays selon le principe de réciprocité ; la Thaïlande figure dans la liste de l'application obligatoire à l'établissement, avec exclusion par région. L'assurance maladie s'applique aux étrangers résidant six mois ou plus comme aux personnes affiliées par région."
+    "a": "En emploi salarié dans une entreprise en Corée, la pension nationale, l'assurance maladie et l'assurance chômage s'appliquent en principe. La pension nationale prévoit des exceptions pour certains statuts de séjour, comme les études (D-2), et pour les pays soumis au principe de réciprocité ; l'affiliation au régime de l'établissement ou au régime régional dépend du statut de séjour et de la nationalité — à confirmer auprès du Service national de la pension (1355). L'assurance maladie s'applique aux étrangers résidant six mois ou plus comme aux personnes affiliées par région."
    },
    {
     "q": "Y a-t-il des démarches obligatoires après un bail de location mensuelle ?",
@@ -4302,21 +4305,19 @@
    {
     "href": "/fr/korea-shopping-tax-refund",
     "label": "Guide du remboursement de TVA en Corée — Olive Young, duty-free"
-   }
-  ],
-  "relatedCalcs": [
+   },
    {
     "href": "/fr/korea-grand-sale-2027",
     "label": "Korea Grand Sale 2027 — 53 jours d'offres pour les visiteurs étrangers"
    }
   ],
+  "relatedCalcs": [],
   "cautions": [
    "Cet article est une synthèse d'information rédigée par DPick à partir de sources officielles publiques ; ce n'est pas un conseil en investissement, fiscal ou juridique.",
    "Salaire minimum, taux des assurances, tarifs publics, taux de change et loyers correspondent au 21-12-2026 et peuvent changer.",
    "Les chiffres de l'enquête sur les ménages sont des moyennes mensuelles de ménages d'une personne ou plus au niveau national, pas une référence pour un ménage d'une personne, et varient selon la région, le revenu et la composition du ménage.",
    "Frais de virement, taux de change et plafonds correspondent à la valeur finale affichée dans l'application ; les plafonds pour étrangers varient selon la nationalité, le statut de séjour et la banque.",
-   "Le lien d'affiliation (Airalo) de cette page indique clairement la commission. Les services qui ne sont pas encore partenaires de DPick (dont WireBarley…) ne sont pas proposés sous forme de liens d'affiliation.",
-   "La partie virements internationaux du corps ko·en·th correspond à la route Corée→Thaïlande ; avant de publier la version fr, elle doit être remplacée par des chiffres vérifiés de la route Corée→France/UE."
+   "Le lien d'affiliation (Airalo) de cette page indique clairement la commission. Les services qui ne sont pas encore partenaires de DPick (dont WireBarley…) ne sont pas proposés sous forme de liens d'affiliation."
   ],
   "canonical": "https://dpick.net/fr/calc/living-cost",
   "sourceUrls": {
@@ -4419,7 +4420,7 @@
      "name": "Les étrangers sont-ils affiliés aux 4 assurances ?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "En emploi salarié dans un établissement, la pension nationale, l'assurance maladie et l'assurance chômage s'appliquent en principe. La pension nationale exclut certains statuts de séjour comme les études (D-2) et 20 pays selon le principe de réciprocité ; la Thaïlande figure dans la liste de l'application obligatoire à l'établissement, avec exclusion par région. L'assurance maladie s'applique aux étrangers résidant six mois ou plus comme aux personnes affiliées par région."
+      "text": "En emploi salarié dans une entreprise en Corée, la pension nationale, l'assurance maladie et l'assurance chômage s'appliquent en principe. La pension nationale prévoit des exceptions pour certains statuts de séjour, comme les études (D-2), et pour les pays soumis au principe de réciprocité ; l'affiliation au régime de l'établissement ou au régime régional dépend du statut de séjour et de la nationalité — à confirmer auprès du Service national de la pension (1355). L'assurance maladie s'applique aux étrangers résidant six mois ou plus comme aux personnes affiliées par région."
      }
     },
     {
@@ -4477,8 +4478,7 @@
     "name": "Ville (site officiel) — liste de contrôle pour un déménagement (déclaration d'adresse, date certaine, déclaration du bail, changement d'adresse des étrangers)",
     "url": "https://www.gjcity.go.kr/portal/contents.do?mId=0410110200",
     "checkedAtKst": "2026-12-21 18:38 KST",
-    "nameNeutralized": true,
-    "note": "원문 출처 이름에 거주지명 검사어가 있어 이름만 중립 표기(프랑스어)로 바꾸고 URL은 그대로 두었다."
+    "nameNeutralized": true
    },
    {
     "name": "Seoul Price Information — city gas consumer rates by use",
@@ -4531,18 +4531,8 @@
     "checkedAtKst": "2026-12-21 13:48 KST"
    },
    {
-    "name": "WireBarley — send money from Korea to Thailand",
-    "url": "https://www.wirebarley.com/ko/kr/send-money/thailand",
-    "checkedAtKst": "2026-12-21 18:35 KST"
-   },
-   {
     "name": "Fintech Times — WireBarley fee report (September 8, 2026)",
     "url": "https://www.fintechtimes.co.kr/news/article.html?no=58443",
-    "checkedAtKst": "2026-12-21 18:35 KST"
-   },
-   {
-    "name": "Hanpass — Korea to Thailand remittance guide",
-    "url": "https://www.hanpass.com/kr/business/remittance/guide/thailand",
     "checkedAtKst": "2026-12-21 18:35 KST"
    },
    {
@@ -4571,18 +4561,8 @@
     "checkedAtKst": "2026-12-21 01:04 KST"
    },
    {
-    "name": "KB Kookmin Bank — exchange rate notice (Thai baht)",
-    "url": "https://obank.kbstar.com/quics?page=C023485",
-    "checkedAtKst": "2026-12-21 01:04 KST"
-   },
-   {
     "name": "Shinhan Bank — remittance fees (as of November 19, 2026)",
     "url": "https://solgit.shinhan.com/sc26110230.html",
-    "checkedAtKst": "2026-12-21 01:04 KST"
-   },
-   {
-    "name": "Shinhan Bank — 100 baht remittance (foreign residents)",
-    "url": "https://solgit.shinhan.com/sc26080132.html",
     "checkedAtKst": "2026-12-21 01:04 KST"
    },
    {
@@ -4681,6 +4661,36 @@
     "checkedAtKst": "2026-12-21 13:50 KST"
    }
   ],
+  "excludedThailandSources": {
+   "note": "한국→태국 노선 전용 출처 4건은 fr(프랑스/EU 노선) sources에서 제외해 여기로 분리했다. 프랑스/EU 노선으로 발행하기 전에 프랑스/EU 노선 공식 페이지로 재확인·교체해야 한다(FR-1).",
+   "count": 4,
+   "items": [
+    {
+     "name": "WireBarley — send money from Korea to Thailand",
+     "url": "https://www.wirebarley.com/ko/kr/send-money/thailand",
+     "checkedAtKst": "2026-12-21 18:35 KST",
+     "excludeReason": "한국→태국 노선 전용 출처 — 프랑스/EU 노선 발행 전 제외, 프랑스/EU 노선 공식 페이지 재확인 필요(FR-1)"
+    },
+    {
+     "name": "Hanpass — Korea to Thailand remittance guide",
+     "url": "https://www.hanpass.com/kr/business/remittance/guide/thailand",
+     "checkedAtKst": "2026-12-21 18:35 KST",
+     "excludeReason": "한국→태국 노선 전용 출처 — 프랑스/EU 노선 발행 전 제외, 프랑스/EU 노선 공식 페이지 재확인 필요(FR-1)"
+    },
+    {
+     "name": "KB Kookmin Bank — exchange rate notice (Thai baht)",
+     "url": "https://obank.kbstar.com/quics?page=C023485",
+     "checkedAtKst": "2026-12-21 01:04 KST",
+     "excludeReason": "한국→태국 노선 전용 출처 — 프랑스/EU 노선 발행 전 제외, 프랑스/EU 노선 공식 페이지 재확인 필요(FR-1)"
+    },
+    {
+     "name": "Shinhan Bank — 100 baht remittance (foreign residents)",
+     "url": "https://solgit.shinhan.com/sc26080132.html",
+     "checkedAtKst": "2026-12-21 01:04 KST",
+     "excludeReason": "한국→태국 노선 전용 출처 — 프랑스/EU 노선 발행 전 제외, 프랑스/EU 노선 공식 페이지 재확인 필요(FR-1)"
+    }
+   ]
+  },
   "jsonLd": {
    "articleFaqGraph": {
     "@context": "https://schema.org",
@@ -4689,7 +4699,7 @@
       "@type": "Article",
       "@id": "https://dpick.net/fr/calc/living-cost#article",
       "headline": "Guide du coût de la vie et des virements en Corée 2026 — combien reste-t-il du salaire",
-      "description": "Coût de la vie en Corée selon les sources officielles du 21-12-2026 : salaire minimum mensuel de 2 156 880 wons, 4 assurances, électricité·gaz·eau, loyer d'un studio à Séoul et virements.",
+      "description": "Coût de la vie en Corée au 21-12-2026 : salaire minimum 2 156 880 wons/mois, 4 assurances, électricité·gaz·eau, loyer d'un studio à Séoul.",
       "datePublished": "2027-01-01T00:00:00+09:00",
       "dateModified": "2027-01-01T00:00:00+09:00",
       "inLanguage": "fr-FR",
@@ -4797,7 +4807,7 @@
         "name": "Les étrangers sont-ils affiliés aux 4 assurances ?",
         "acceptedAnswer": {
          "@type": "Answer",
-         "text": "En emploi salarié dans un établissement, la pension nationale, l'assurance maladie et l'assurance chômage s'appliquent en principe. La pension nationale exclut certains statuts de séjour comme les études (D-2) et 20 pays selon le principe de réciprocité ; la Thaïlande figure dans la liste de l'application obligatoire à l'établissement, avec exclusion par région. L'assurance maladie s'applique aux étrangers résidant six mois ou plus comme aux personnes affiliées par région."
+         "text": "En emploi salarié dans une entreprise en Corée, la pension nationale, l'assurance maladie et l'assurance chômage s'appliquent en principe. La pension nationale prévoit des exceptions pour certains statuts de séjour, comme les études (D-2), et pour les pays soumis au principe de réciprocité ; l'affiliation au régime de l'établissement ou au régime régional dépend du statut de séjour et de la nationalité — à confirmer auprès du Service national de la pension (1355). L'assurance maladie s'applique aux étrangers résidant six mois ou plus comme aux personnes affiliées par région."
         }
        },
        {
@@ -4836,8 +4846,10 @@
    "faq": 8,
    "uiStringKeys": 34,
    "bodySectionKeys": 12,
-   "officialSources": 49,
-   "frCharCount": 5775
+   "officialSources": 45,
+   "relatedGuides": 5,
+   "relatedCalcs": 0,
+   "frCharCount": 5675
   }
  },
  "snippets": {
@@ -4961,7 +4973,7 @@
    ]
   },
   "headExistingPagesAddFrLine": {
-   "note": "기존 ko·en·th 18개 페이지 <head>의 x-default 줄 바로 앞에 hreflang=\"fr\" 1줄을 추가(상호참조 유지). 추가를 빠뜨리면 fr 쪽 역방향 참조가 끊긴다. 실측 2027-01-01: 6개 페이지 모두 hreflang 4줄(ko·th·en·x-default) 확인.",
+   "note": "기존 ko·en·th 18개 페이지 <head>의 x-default 줄 바로 앞에 hreflang=\"fr\" 1줄을 추가(상호참조 유지). 추가를 빠뜨리면 fr 쪽 역방향 참조가 끊긴다. 확인 2027-01-01: 6개 페이지 모두 hreflang 4줄(ko·th·en·x-default) 확인.",
    "count": 18,
    "items": [
     {
@@ -5201,7 +5213,7 @@
    "sitemapIndexNote": "sitemap.xml 및 sitemap-index.xml의 sitemap.xml lastmod를 2027-01-01로 갱신."
   },
   "langbar": {
-   "note": "가이드 템플릿은 <main> 첫 nav.mp-langbar. 기존 페이지에는 </nav> 앞에 링크 1줄 추가(ja·zh·vi 팩이 함께 들어오면 그 링크를 fr 앞에). 라벨은 /fr/pickle 페이지의 \"Français\"·aria \"Langue\"를 그대로 쓴다. 실측 2027-01-01: /en/ 5개 페이지 mp-langbar는 ko·th·en 3개 링크.",
+   "note": "가이드 템플릿은 <main> 첫 nav.mp-langbar. 기존 페이지에는 </nav> 앞에 링크 1줄 추가(ja·zh·vi 팩이 함께 들어오면 그 링크를 fr 앞에). 라벨은 /fr/pickle 페이지의 \"Français\"·aria \"Langue\"를 그대로 쓴다. 확인 2027-01-01: /en/ 5개 페이지 mp-langbar는 ko·th·en 3개 링크.",
    "pages": [
     {
      "slug": "esim-korea",
@@ -5231,7 +5243,7 @@
      "slug": "korea-grand-sale-2027",
      "frPageLangbarHtml": "<nav class=\"mp-langbar\" aria-label=\"Langue\"><a href=\"/korea-grand-sale-2027\" hreflang=\"ko\" lang=\"ko\">한국어</a><a href=\"/th/korea-grand-sale-2027\" hreflang=\"th\" lang=\"th\">ไทย</a><a href=\"/en/korea-grand-sale-2027\" hreflang=\"en\" lang=\"en\">English</a><a href=\"/fr/korea-grand-sale-2027\" hreflang=\"fr\" lang=\"fr\" aria-current=\"page\">Français</a></nav>",
      "existingPagesAddLink": "<a href=\"/fr/korea-grand-sale-2027\" hreflang=\"fr\" lang=\"fr\">Français</a>",
-     "grandSaleTemplateNote": "이 슬러그는 전용 템플릿(실측 2027-01-01: mp-langbar 없음)이라 fr 페이지에 mp-langbar를 신설하고 기존 3개 언어 페이지에도 같이 넣어야 한다."
+     "grandSaleTemplateNote": "이 슬러그는 전용 템플릿(확인 2027-01-01: mp-langbar 없음)이라 fr 페이지에 mp-langbar를 신설하고 기존 3개 언어 페이지에도 같이 넣어야 한다."
     },
     {
      "slug": "calc/living-cost",
@@ -5242,8 +5254,8 @@
    ]
   },
   "footer": {
-   "note": "/fr/ 홈·가이드·계산기 페이지 공통 footer-guides. 실측 2027-01-01 /fr/ 홈 footer는 이미 프랑스어로 번역돼 있으나 href 9개가 전부 한국어 URL(P0-2). 이 팩에서 fr 페이지가 생기는 6개 링크만 /fr/로 치환하고, 나머지 3개(korea-transport·korea-travel-insurance·start-korea)는 404를 만들지 않도록 한국어 URL을 유지한다. 라벨은 /fr/ 홈의 기존 번역을 그대로 쓰고, /korea-shopping-tax-refund 라벨만 표기를 정리한다.",
-   "frHomeFooterHtml": "<nav class=\"footer-guides\" aria-label=\"Contenus et guides DPick.net\">\n        <a href=\"/playground\">Aire de jeux</a>\n        <a href=\"/recipe\">Recette</a>\n        <a href=\"/hobby\">Loisirs</a>\n        <a href=\"/festival\">Festivals</a>\n        <a href=\"/fr/korea-grand-sale-2027\">Grande vente de Corée 2027</a>\n        <a href=\"/pickle\">Invitation Pickle · Muse</a>\n      </nav>\n      <nav class=\"footer-guides\" aria-label=\"Guide vie à l'étranger · en Corée\">\n        <a href=\"/fr/calc/living-cost\">Calcul des dépenses mensuelles en Corée</a>\n        <a href=\"/fr/esim-korea\">Comparaison eSIM Corée</a>\n        <a href=\"/korea-transport\">Aéroport d'Incheon → Séoul : transports et cartes</a>\n        <a href=\"/korea-travel-insurance\">Assurance voyage Corée</a>\n        <a href=\"/start-korea\">Liste des 90 premiers jours en Corée</a>\n        <a href=\"/fr/incheon-airport-to-seoul\">Guide de déplacement de l'aéroport d'Incheon à Séoul</a>\n        <a href=\"/fr/korea-shopping-tax-refund\">Shopping et remboursement de TVA en Corée</a>\n        <a href=\"/fr/korea-convenience-store-guide\">Guide des supérettes en Corée</a>\n      </nav>",
+   "note": "/fr/ 홈·가이드·계산기 페이지 공통 footer-guides. 확인 2027-01-01 /fr/ 홈 footer는 이미 프랑스어로 번역돼 있으나 href 9개가 전부 한국어 URL(P0-2). 이 팩에서 fr 페이지가 생기는 6개 링크만 /fr/로 치환하고, 나머지 3개(korea-transport·korea-travel-insurance·start-korea)는 404를 만들지 않도록 한국어 URL을 유지한다. 라벨은 /fr/ 홈의 기존 번역을 그대로 쓰고, /korea-shopping-tax-refund 라벨만 표기를 정리한다. 라이브 /fr/ footer와 같은 <span class=\"fg-title\"> 섹션 제목 2줄(Contenus DPick.net·Guide vie à l'étranger · en Corée)을 포함했으므로 통째 교체용으로도 쓸 수 있다(2027-01-01 확인).",
+   "frHomeFooterHtml": "<nav class=\"footer-guides\" aria-label=\"Contenus et guides DPick.net\">\n        <span class=\"fg-title\">Contenus DPick.net</span>\n        <a href=\"/playground\">Aire de jeux</a>\n        <a href=\"/recipe\">Recette</a>\n        <a href=\"/hobby\">Loisirs</a>\n        <a href=\"/festival\">Festivals</a>\n        <a href=\"/fr/korea-grand-sale-2027\">Grande vente de Corée 2027</a>\n        <a href=\"/pickle\">Invitation Pickle · Muse</a>\n      </nav>\n      <nav class=\"footer-guides\" aria-label=\"Guide vie à l'étranger · en Corée\">\n        <span class=\"fg-title\">Guide vie à l'étranger · en Corée</span>\n        <a href=\"/fr/calc/living-cost\">Calcul des dépenses mensuelles en Corée</a>\n        <a href=\"/fr/esim-korea\">Comparaison eSIM Corée</a>\n        <a href=\"/korea-transport\">Aéroport d'Incheon → Séoul : transports et cartes</a>\n        <a href=\"/korea-travel-insurance\">Assurance voyage Corée</a>\n        <a href=\"/start-korea\">Liste des 90 premiers jours en Corée</a>\n        <a href=\"/fr/incheon-airport-to-seoul\">Guide de déplacement de l'aéroport d'Incheon à Séoul</a>\n        <a href=\"/fr/korea-shopping-tax-refund\">Shopping et remboursement de TVA en Corée</a>\n        <a href=\"/fr/korea-convenience-store-guide\">Guide des supérettes en Corée</a>\n      </nav>",
    "hrefReplacements": [
     {
      "from": "/calc/living-cost",
@@ -5301,10 +5313,10 @@
      "reason": "가운뎃점·대소문자 표기 정리(의미 변화 없음)."
     }
    ],
-   "templateNote": "로컬라이즈 가이드·계산기 템플릿이 한국어 footer 파셜을 쓰는 문제(감사 P1-1)와 같은 수정이다. fr 페이지에도 같은 fr footer를 넣는다. 실측 2027-01-01: /en/ 가이드·계산기 5개 페이지 footer-guides 2묶음이 한국어."
+   "templateNote": "로컬라이즈 가이드·계산기 템플릿이 한국어 footer 파셜을 쓰는 문제(감사 P1-1)와 같은 수정이다. fr 페이지에도 같은 fr footer를 넣는다. 확인 2027-01-01: /en/ 가이드·계산기 5개 페이지 footer-guides 2묶음이 한국어."
   },
   "homeHubSection": {
-   "note": "/fr/ 홈 <main> 안(피드 아래, footer 앞)에 넣는 \"Guides voyage · vie quotidienne en Corée\" 허브 섹션. fr 페이지가 있는 6개만 카드로 연결(404 방지). 실측 2027-01-01: /fr/ 홈 내부링크 중 /fr/ 로컬라이즈 링크 0개, mp-langbar 없음 → 감사 P0-2 이행분.",
+   "note": "/fr/ 홈 <main> 안(피드 아래, footer 앞)에 넣는 \"Guides voyage · vie quotidienne en Corée\" 허브 섹션. fr 페이지가 있는 6개만 카드로 연결(404 방지). 확인 2027-01-01: /fr/ 홈 내부링크 중 /fr/ 로컬라이즈 링크 0개, mp-langbar 없음 → 감사 P0-2 이행분.",
    "placement": "/fr/ home — inside <main>, after the feed and before <footer class=\"site-footer\">",
    "html": "<section class=\"container section-block fr-guide-hub\" id=\"frGuideHub\" aria-labelledby=\"frGuideHubTitle\">\n      <div class=\"section-head\">\n        <h2 class=\"section-title\" id=\"frGuideHubTitle\">Guides voyage · vie quotidienne en Corée</h2>\n        <p class=\"section-desc\">Guides en français sur l'arrivée, les transports, internet, le shopping, la détaxe et le coût de la vie en Corée.</p>\n      </div>\n      <div class=\"fr-guide-grid\">\n        <a class=\"fr-guide-card\" href=\"/fr/incheon-airport-to-seoul\"><strong>Aéroport d'Incheon → Séoul</strong><span>Choisir AREX, bus aéroport, taxi et bus de nuit selon l'heure d'atterrissage</span></a>\n        <a class=\"fr-guide-card\" href=\"/fr/esim-korea\"><strong>Comparatif eSIM Corée</strong><span>Prix, bridage et activation d'Airalo, Ubigi et de la SIM aéroport</span></a>\n        <a class=\"fr-guide-card\" href=\"/fr/korea-convenience-store-guide\"><strong>Supérettes en Corée</strong><span>Quoi acheter chez CU·GS25·7-Eleven, acheter et recharger la T-money, détaxe immédiate</span></a>\n        <a class=\"fr-guide-card\" href=\"/fr/korea-shopping-tax-refund\"><strong>Shopping et détaxe en Corée</strong><span>Olive Young, boutiques duty-free, détaxe immédiate et plafonds</span></a>\n        <a class=\"fr-guide-card\" href=\"/fr/korea-grand-sale-2027\"><strong>Korea Grand Sale 2027</strong><span>53 jours d'offres (jusqu'au 13-02-2027) et centre d'accueil de Myeongdong</span></a>\n        <a class=\"fr-guide-card\" href=\"/fr/calc/living-cost\"><strong>Calculer son coût de la vie en Corée</strong><span>Salaire minimum, 4 assurances, loyer, électricité et eau, virements</span></a>\n      </div>\n    </section>",
    "cards": [
@@ -5509,6 +5521,13 @@
     "Gwangju",
     "Jeonnam"
    ],
+   "residenceException": {
+    "path": "livingCost.sources[8]",
+    "originalNameOmitted": true,
+    "name": "Ville (site officiel) — liste de contrôle pour un déménagement (déclaration d'adresse, date certaine, déclaration du bail, changement d'adresse des étrangers)",
+    "url": "https://www.gjcity.go.kr/portal/contents.do?mId=0410110200",
+    "reason": "라이브 /en/calc/living-cost에서 그대로 상속한 공공기관(광주시) 출처. 사용자 거주지역명 노출 아님 — 원문 출처 이름의 도시명이 거주지명 검사어라 프랑스어 중립 표기로 바꾸고 URL만 유지(공개 fr 문안 내 거주지명 0건)."
+   },
    "internalNameWordsChecked": [
     "모모",
     "지니",
@@ -5531,15 +5550,15 @@
    },
    "piiTotal": 0,
    "scannedScope": "발행될 fr 문안 전체(가이드 5종 메타·본문·표·FAQ·출처 이름 + living-cost 스펙 + fr 스니펫 라벨)",
-   "scannedChars": 87099,
-   "scannedPieces": 936,
-   "checkedAtKst": "2027-01-01 04:55 KST"
+   "scannedChars": 87397,
+   "scannedPieces": 931,
+   "checkedAtKst": "2027-01-01 04:57 KST"
   },
   "knownIssuesFoundDuringCheck": [
    "기존 en/ko 가이드 3종(incheon-airport-to-seoul, korea-convenience-store-guide, korea-shopping-tax-refund)과 /en/calc/living-cost의 Article JSON-LD image URL이 중복 경로(/assets/img/articles/assets/img/…)로 404다. 이 팩의 fr JSON-LD는 200인 단일 경로로 넣었다. 기존 페이지 수정은 이 팩 범위 밖(발행 시 함께 고칠 것을 권장).",
-   "그랜드세일 페이지는 mp-langbar 컴포넌트가 없다(전용 템플릿, 실측 2027-01-01).",
+   "그랜드세일 페이지는 mp-langbar 컴포넌트가 없다(전용 템플릿, 확인 2027-01-01).",
    "ko/en/th living-cost 본문의 해외송금 수치는 한국→태국 노선 전용이다 — fr 사전(fr.calculators.json)도 이 태국 노선 문장을 그대로 프랑스어로 번역해 두었다(baht·THB·E9pay 태국 계좌 등). fr로 발행하기 전에 프랑스/유럽 노선 공식 수치로 교체해야 한다(livingCost.corridorNote).",
-   "실측 2027-01-01: /fr/ 홈 footer는 이미 프랑스어 번역이 있으나 href 9개가 한국어 URL이고, 라벨 \"Shopping en Corée·Remboursement de TVA\"는 가운뎃점 표기가 어색해 snippets.footer.labelFixes에 정리 라벨을 넣었다(의미 오류는 없음)."
+   "확인 2027-01-01: /fr/ 홈 footer는 이미 프랑스어 번역이 있으나 href 9개가 한국어 URL이고, 라벨 \"Shopping en Corée·Remboursement de TVA\"는 가운뎃점 표기가 어색해 snippets.footer.labelFixes에 정리 라벨을 넣었다(의미 오류는 없음)."
   ]
  },
  "openItems": [
@@ -5550,7 +5569,8 @@
    "detail": [
     "Reconfirmer avant publication les pages officielles de frais·plafonds·taux de chaque service (Hanpass·WireBarley·E9pay·SentBe·banques) pour la route Corée→France/UE, et remplacer le tableau de la route Thaïlande dans le corps fr par les chiffres de la route France/UE",
     "Aucune donnée de frais/plafond de la route France/UE chez E9pay n'est vérifiée",
-    "Aucune donnée de frais/taux de la route France/UE par banque n'est vérifiée (la 764e séance de KB concerne le baht thaïlandais et doit être supprimée)"
+    "Aucune donnée de frais/taux de la route France/UE par banque n'est vérifiée (la 764e séance de KB concerne le baht thaïlandais et doit être supprimée)",
+    "Remplacer dans livingCost.sources les 4 sources propres à la route Corée→Thaïlande (WireBarley Thaïlande, guide Hanpass Thaïlande, avis de change du baht thaïlandais de KB, virement de 100 bahts de Shinhan) par les pages officielles de la route Corée→France/UE — elles sont déplacées dans livingCost.excludedThailandSources"
    ]
   },
   {
@@ -5575,7 +5595,7 @@
    "id": "FR-5",
    "item": "기존 3개 가이드 + living-cost Article image URL 중복 경로 404",
    "owner": "발행 담당",
-   "detail": "이 팩의 fr 이미지 URL은 200 확인. 기존 페이지는 별도 패치 필요."
+   "detail": "이 팩의 fr 이미지 URL은 200 확인. 기존 페이지는 별도 수정 필요."
   },
   {
    "id": "FR-6",

@@ -1,11 +1,11 @@
 # 🇫🇷 dpick.net 프랑스어 /fr/ 검색 확장 1차 팩 — 스테이징
 
-- **packId**: `dpick-fr-expansion-pack1-20270101` · **schema**: `dpick-pack/fr-expansion-pack1-v1` · **version** 1.0.0
-- **생성**: 2027-01-01 04:55 KST · **기준일**: 2027-01-01 · **상태**: staging-only
-- **근거**: 다국어 SEO 실측 감사(tmpwork/dpick-i18n-seo-audit-20261231.md) P0-1(다국어 검색 확장) — 고단가 유럽권 유입을 노린 프랑스어(/fr/) 검색 확장 1차 팩 스테이징
+- **packId**: `dpick-fr-expansion-pack1-20270101` · **schema**: `dpick-pack/fr-expansion-pack1-v1` · **version** 1.1.0
+- **생성**: 2027-01-01 04:57 KST · **기준일**: 2027-01-01 · **상태**: staging-only
+- **근거**: 다국어 SEO 감사(tmpwork/dpick-i18n-seo-audit-20261231.md) P0-1(다국어 검색 확장) — 고단가 유럽권 유입을 노린 프랑스어(/fr/) 검색 확장 1차 팩 스테이징
 - **라이브**: 무변경. `dpick.net`·`data/manifest.json` 무변경, `modu-kr/dpick-assets` main에 두 파일만 추가하는 스테이징 커밋.
 - **짝 파일**: `data/dpick-fr-expansion-pack1-20270101.json` (schema `dpick-pack/fr-expansion-pack1-v1`)
-- **스냅샷**: 라이브 빌드 마커 `v20261230a193`, 2027-01-01 04:38~04:42 KST GET 확인
+- **스냅샷**: 라이브 빌드 마커 `v20261230a193`, 2027-01-01 04:54~04:55 KST GET 확인
 
 ## 1. 한눈에
 
@@ -23,12 +23,12 @@
 
 | 신규 fr URL | title(자) | ≤60 | description(자) | ≤155 | 본문 글자 | 표 | FAQ | 출처 |
 |---|---:|---|---:|---|---:|---:|---:|---:|
-| `/fr/esim-korea` | 48 | OK | 143 | OK | 13873 | 2 | 7 | 28 |
+| `/fr/esim-korea` | 48 | OK | 143 | OK | 13933 | 2 | 7 | 28 |
 | `/fr/incheon-airport-to-seoul` | 55 | OK | 148 | OK | 17994 | 3 | 7 | 13 |
 | `/fr/korea-convenience-store-guide` | 51 | OK | 144 | OK | 14095 | 3 | 7 | 12 |
 | `/fr/korea-shopping-tax-refund` | 55 | OK | 148 | OK | 16582 | 4 | 7 | 12 |
-| `/fr/korea-grand-sale-2027` | 53 | OK | 149 | OK | 8906 | 3 | 8 | 7 |
-| `/fr/calc/living-cost` (스펙) | 53 | OK | 138 | OK | — | — | 8 | 49 |
+| `/fr/korea-grand-sale-2027` | 53 | OK | 149 | OK | 9443 | 3 | 8 | 7 |
+| `/fr/calc/living-cost` (스펙) | 53 | OK | 138 | OK | — | — | 8 | 45 |
 
 ## 2. 규격과 주의
 
@@ -163,12 +163,12 @@
   - 원문 키 목록: `tmpwork/pages-i18n-20261225/live/i18n/fr.calculators.json + fr.ui.json (ko key → fr value)`
   - 커버리지: Sur 529 nœuds de texte visibles de la page ko living-cost, 463 (87,5 %) correspondent à une clé du dictionnaire fr (vérifié le 2027-01-01). Les écarts sont : libellés de langues (ไทย/English), nombres en pourcentage, noms propres de services (WireBarley·Hanpass·E9pay·SentBe), éléments de chrome (오락실, Sponsored, © 2026…, liens de pied de page) et titres de liens non traduits.
   - 섹션 제목(ko→fr, 12개): 한 달 생활비 계산 순서→Ordre de calcul des dépenses mensuelles / 2026년 최저임금과 급여 공제→Salaire minimum 2026 et cotisations salariales / 주거비 — 월세·관리비·보증금→Frais de logement — loyer, charges, dépôt / 전기·가스·수도·휴대폰·교통→Électricité · gaz · eau · téléphonie mobile · transport / 해외송금 — 수수료보다 최종 수취액→Virement international — le montant reçu avant les frais / 월급 250만원·서울 원룸 가정 예시→Exemple avec un salaire mensuel de 2,5 M won et un studio à Séoul / 공식 확인처→Vérification officielle / 꼭 확인하세요→À vérifier / 자주 묻는 질문→Questions fréquentes / 공식 출처→Sources officielles / 관련 계산기→Calculateur associé / 함께 보면 좋은 가이드→Guides utiles
-- **FAQPage JSON-LD 8문항**: Q1~Q5, Q7, Q8은 원문 사실 그대로. Q6은 태국 노선 전용 문구를 프랑스/EU 독자용 일반 사실로 교체(아래 주의).
+- **FAQPage JSON-LD 8문항**: Q1~Q5·Q8은 원문 사실 그대로. Q6은 프랑스/EU 독자용 일반 사실로, Q7(4대보험)은 태국 국적 기준 문장을 삭제한 국적 중립 안내로 교체(아래 주의).
 - **⚠ 프랑스/EU 노선 주의**: La partie virements internationaux du corps ko·en·th repose sur des chiffres propres à la route Corée→Thaïlande (E9pay 5 000 wons par virement vers un compte thaïlandais, virement 100 bahts de Shinhan Bank, cours du baht thaïlandais de la 764e séance de KB…). Le lecteur francophone a besoin de la route Corée→France/UE. Le dictionnaire fr (fr.calculators.json) a déjà traduit tels quels ces passages thaïlandais en français (avec baht et THB) — il ne faut absolument pas publier ces passages tels quels pour /fr/.
   - 재사용 가능한 확인 사실: Hanpass : frais de 0 à 5 000 wons maximum par opération (variable selon le pays et le mode de réception, à voir dans l'application), environ 3 minutes en moyenne, sans frais d'intermédiaire ni de réception / WireBarley : selon l'article du 08-09-2026, envoi depuis la Corée sans frais à partir de 500 000 wons, jusqu'à 5 000 wons en dessous de 500 000 wons ; envoi de Corée vers la Chine, la Thaïlande et l'Inde traité en temps réel (rapport) / SentBe : plafond pour les étrangers et les ressortissants coréens non-résidents de 5 000 USD par opération · 50 000 USD par an / Wise : impossible d'envoyer directement depuis un compte bancaire en wons coréens vers une devise étrangère / Les frais de virement comprennent 3 éléments : frais + écart de change (spread) + frais de réception → comparer le montant final reçu · le taux effectif
-  - 발행 전 재확인: Reconfirmer avant publication les pages officielles de frais·plafonds·taux de chaque service (Hanpass·WireBarley·E9pay·SentBe·banques) pour la route Corée→France/UE, et remplacer le tableau de la route Thaïlande dans le corps fr par les chiffres de la route France/UE / Aucune donnée de frais/plafond de la route France/UE chez E9pay n'est vérifiée / Aucune donnée de frais/taux de la route France/UE par banque n'est vérifiée (la 764e séance de KB concerne le baht thaïlandais et doit être supprimée)
+  - 발행 전 재확인: Reconfirmer avant publication les pages officielles de frais·plafonds·taux de chaque service (Hanpass·WireBarley·E9pay·SentBe·banques) pour la route Corée→France/UE, et remplacer le tableau de la route Thaïlande dans le corps fr par les chiffres de la route France/UE / Aucune donnée de frais/plafond de la route France/UE chez E9pay n'est vérifiée / Aucune donnée de frais/taux de la route France/UE par banque n'est vérifiée (la 764e séance de KB concerne le baht thaïlandais et doit être supprimée) / Remplacer dans livingCost.sources les 4 sources propres à la route Corée→Thaïlande (WireBarley Thaïlande, guide Hanpass Thaïlande, avis de change du baht thaïlandais de KB, virement de 100 bahts de Shinhan) par les pages officielles de la route Corée→France/UE — elles sont déplacées dans livingCost.excludedThailandSources
   - 상태: La FAQ Q6 et la meta description fr n'utilisent que des faits généraux vérifiés. Tant que les chiffres de la route France/UE ne sont pas renseignés, ne pas publier le tableau des virements du corps fr et ne pas traduire tels quels les tableaux de prix ko/en/th.
-- **주의 문구 6개**·**공식 출처 49개**(원문 그대로, 프랑스 노선 아님)
+- **주의 문구 5개**·**공식 출처 45개**(원문 상속, 프랑스/EU 노선 수치 아님). 태국 노선 전용 출처 4건은 `excludedThailandSources`로 분리(프랑스/EU 노선 발행 전 FR-1 재확인 필요).
 
 ## 5. 반영 스니펫
 
@@ -260,12 +260,13 @@
 ```
 
 - 기존 페이지에는 `</nav>` 앞에 `<a href="/fr/<slug>" hreflang="fr" lang="fr">Français</a>` 1줄 추가. ja·zh·vi 팩이 함께 들어오면 그 링크를 fr 앞에 둔다.
-- ⚠ 그랜드세일 페이지는 전용 템플릿이라 `mp-langbar`가 없다(실측). fr 그랜드세일 페이지에 신설하고 기존 3개 언어 페이지에도 함께 넣어야 한다.
+- ⚠ 그랜드세일 페이지는 전용 템플릿이라 `mp-langbar`가 없다(확인). fr 그랜드세일 페이지에 신설하고 기존 3개 언어 페이지에도 함께 넣어야 한다.
 
 ### 5-5. `/fr/` footer-guides (로컬라이즈 href)
 
 ```html
 <nav class="footer-guides" aria-label="Contenus et guides DPick.net">
+        <span class="fg-title">Contenus DPick.net</span>
         <a href="/playground">Aire de jeux</a>
         <a href="/recipe">Recette</a>
         <a href="/hobby">Loisirs</a>
@@ -274,6 +275,7 @@
         <a href="/pickle">Invitation Pickle · Muse</a>
       </nav>
       <nav class="footer-guides" aria-label="Guide vie à l'étranger · en Corée">
+        <span class="fg-title">Guide vie à l'étranger · en Corée</span>
         <a href="/fr/calc/living-cost">Calcul des dépenses mensuelles en Corée</a>
         <a href="/fr/esim-korea">Comparaison eSIM Corée</a>
         <a href="/korea-transport">Aéroport d'Incheon → Séoul : transports et cartes</a>
@@ -288,6 +290,7 @@
 - 치환 6건: `/calc/living-cost`→`/fr/calc/living-cost` / `/esim-korea`→`/fr/esim-korea` / `/incheon-airport-to-seoul`→`/fr/incheon-airport-to-seoul` / `/korea-shopping-tax-refund`→`/fr/korea-shopping-tax-refund` / `/korea-convenience-store-guide`→`/fr/korea-convenience-store-guide` / `/korea-grand-sale-2027`→`/fr/korea-grand-sale-2027`
 - 유지(2차 팩 대기) 3건: `/korea-transport`(Aéroport d'Incheon → Séoul : transports et cartes) / `/korea-travel-insurance`(Assurance voyage Corée) / `/start-korea`(Liste des 90 premiers jours en Corée)
 - 라벨 수정: `/korea-shopping-tax-refund` "Shopping en Corée·Remboursement de TVA"→"Shopping et remboursement de TVA en Corée"
+- `fg-title` 섹션 제목 2줄(`Contenus DPick.net`·`Guide vie à l'étranger · en Corée`)을 포함해 라이브 `/fr/` footer와 같은 구조다(2027-01-01 확인). 통째 교체용으로 써도 제목이 사라지지 않는다.
 
 ### 5-6. `/fr/` 홈 "Guides voyage · vie quotidienne en Corée" 허브 섹션
 
@@ -318,24 +321,25 @@
 - **JSON-LD**: Article·BreadcrumbList·FAQPage 6개 페이지 모두 생성, FAQ 문항 수 /fr/esim-korea:7, /fr/incheon-airport-to-seoul:7, /fr/korea-convenience-store-guide:7, /fr/korea-shopping-tax-refund:7, /fr/korea-grand-sale-2027:8, /fr/calc/living-cost:8
 - **hreflang**: 신규 6개 + 기존 패치 18개, 코드 순서 `ko·th·en·fr·x-default` (ja·zh·vi 팩 반영 시 ja·zh·vi를 fr 앞에) — 역방향 누락 0 구조.
 - **금지어**: 0건 0 (가격 단정 최상급·내부 명칭 25개, 금지 주제 계열 12개, 거주지명 6개 검사)
+- **거주지명 예외**: `livingCost.sources[8]`(gjcity.go.kr, 라이브 `/en/calc/living-cost` 상속 공공기관 출처) 1건 — 원문 도시명이 검사어라 프랑스어 중립 표기로 바꾸고 URL만 유지. 공개 fr 문안 내 거주지명 노출 0건(`verification.compliance.residenceException`).
 - **PII**: 이메일 0·휴대전화 0·주민번호 0
-- **검사 범위**: 발행될 fr 문안 전체(가이드 5종 메타·본문·표·FAQ·출처 이름 + living-cost 스펙 + fr 스니펫 라벨) (87099자)
+- **검사 범위**: 발행될 fr 문안 전체(가이드 5종 메타·본문·표·FAQ·출처 이름 + living-cost 스펙 + fr 스니펫 라벨) (87397자)
 - **CDN 일치**: 푸시 후 raw@commit·jsDelivr@commit·jsDelivr@main·GitHub Pages 4경로 sha256 일치, `manifest.json` sha256 불변 확인 → `push_result.json`·`cdn_verification.json`
 
 ### 발견·수정 권장 (이 팩 범위 밖)
 
 - 기존 en/ko 가이드 3종(incheon-airport-to-seoul, korea-convenience-store-guide, korea-shopping-tax-refund)과 /en/calc/living-cost의 Article JSON-LD image URL이 중복 경로(/assets/img/articles/assets/img/…)로 404다. 이 팩의 fr JSON-LD는 200인 단일 경로로 넣었다. 기존 페이지 수정은 이 팩 범위 밖(발행 시 함께 고칠 것을 권장).
-- 그랜드세일 페이지는 mp-langbar 컴포넌트가 없다(전용 템플릿, 실측 2027-01-01).
+- 그랜드세일 페이지는 mp-langbar 컴포넌트가 없다(전용 템플릿, 확인 2027-01-01).
 - ko/en/th living-cost 본문의 해외송금 수치는 한국→태국 노선 전용이다 — fr 사전(fr.calculators.json)도 이 태국 노선 문장을 그대로 프랑스어로 번역해 두었다(baht·THB·E9pay 태국 계좌 등). fr로 발행하기 전에 프랑스/유럽 노선 공식 수치로 교체해야 한다(livingCost.corridorNote).
-- 실측 2027-01-01: /fr/ 홈 footer는 이미 프랑스어 번역이 있으나 href 9개가 한국어 URL이고, 라벨 "Shopping en Corée·Remboursement de TVA"는 가운뎃점 표기가 어색해 snippets.footer.labelFixes에 정리 라벨을 넣었다(의미 오류는 없음).
+- 확인 2027-01-01: /fr/ 홈 footer는 이미 프랑스어 번역이 있으나 href 9개가 한국어 URL이고, 라벨 "Shopping en Corée·Remboursement de TVA"는 가운뎃점 표기가 어색해 snippets.footer.labelFixes에 정리 라벨을 넣었다(의미 오류는 없음).
 
 ## 7. 열린 것
 
-- **FR-1** living-cost 해외송금 섹션 프랑스/EU 노선 수치 재확인(공식 페이지) — ['Reconfirmer avant publication les pages officielles de frais·plafonds·taux de chaque service (Hanpass·WireBarley·E9pay·SentBe·banques) pour la route Corée→France/UE, et remplacer le tableau de la route Thaïlande dans le corps fr par les chiffres de la route France/UE', "Aucune donnée de frais/plafond de la route France/UE chez E9pay n'est vérifiée", "Aucune donnée de frais/taux de la route France/UE par banque n'est vérifiée (la 764e séance de KB concerne le baht thaïlandais et doit être supprimée)"]
+- **FR-1** living-cost 해외송금 섹션 프랑스/EU 노선 수치 재확인(공식 페이지) — ['Reconfirmer avant publication les pages officielles de frais·plafonds·taux de chaque service (Hanpass·WireBarley·E9pay·SentBe·banques) pour la route Corée→France/UE, et remplacer le tableau de la route Thaïlande dans le corps fr par les chiffres de la route France/UE', "Aucune donnée de frais/plafond de la route France/UE chez E9pay n'est vérifiée", "Aucune donnée de frais/taux de la route France/UE par banque n'est vérifiée (la 764e séance de KB concerne le baht thaïlandais et doit être supprimée)", 'Remplacer dans livingCost.sources les 4 sources propres à la route Corée→Thaïlande (WireBarley Thaïlande, guide Hanpass Thaïlande, avis de change du baht thaïlandais de KB, virement de 100 bahts de Shinhan) par les pages officielles de la route Corée→France/UE — elles sont déplacées dans livingCost.excludedThailandSources']
 - **FR-2** korea-transport · korea-travel-insurance · start-korea 3종 fr 확장은 2차 팩 — 이번 footer·허브는 404 방지를 위해 이 3개 링크를 한국어 URL로 유지한다.
 - **FR-3** ja·zh·vi·fr 확장 팩 hreflang 교차 — 여러 팩이 같은 사이트맵에 함께 들어오면 각 페이지 hreflang·사이트맵 순서를 ko·th·en·ja·zh·vi·fr·x-default로 맞춘다. 단독 반영 시에는 각 팩의 fr(또는 ja·zh·vi) 줄만 추가.
 - **FR-4** 그랜드세일 전용 템플릿에 mp-langbar 없음 — fr 그랜드세일 페이지에 언어 전환 컴포넌트를 신설하고 기존 ko/en/th 그랜드세일 페이지에도 추가.
-- **FR-5** 기존 3개 가이드 + living-cost Article image URL 중복 경로 404 — 이 팩의 fr 이미지 URL은 200 확인. 기존 페이지는 별도 패치 필요.
+- **FR-5** 기존 3개 가이드 + living-cost Article image URL 중복 경로 404 — 이 팩의 fr 이미지 URL은 200 확인. 기존 페이지는 별도 수정 필요.
 - **FR-6** sitemap.xml lastmod·sitemap-index 갱신 — 신규 6개 + 수정 18개 블록 lastmod 2027-01-01, sitemap-index의 sitemap.xml lastmod 2027-01-01.
 - **FR-7** /fr/ 홈 footer 라벨 표기 정리 — snippets.footer.labelFixes 참조 — /korea-shopping-tax-refund 라벨을 "Shopping et remboursement de TVA en Corée"로.
 - **FR-8** fr body 사전의 태국 노선 송금 문장 교체 — fr.calculators.json의 한국→태국 송금 문장(바트·E9pay 태국·신한 100바트·KB 764회차 THB)은 fr 페이지에 그대로 쓰지 말고 프랑스/유럽 노선으로 교체.
