@@ -1,0 +1,3208 @@
+{
+ "schema": "dpick-pack/th-seo-pack1-v1",
+ "packId": "dpick-th-seo-pack1-20270101",
+ "version": "1.0.0",
+ "kind": "staging-i18n-seo-maintenance-pack",
+ "title": "🇹🇭 태국어(/th/) SEO 정비·확장 1차 팩 — 라이브 20 URL 실측 + 복붙 최적화 패치 (2027-01-01)",
+ "generatedAtKst": "2027-01-01 05:05 KST",
+ "asOfDate": "2027-01-01",
+ "site": "https://dpick.net",
+ "locale": {
+  "code": "th",
+  "name": "ไทย (Thai)",
+  "htmlLang": "th",
+  "hreflang": "th",
+  "urlPrefix": "/th",
+  "ogLocale": "th_TH",
+  "brandSuffix": " | DPick.net",
+  "measuredPages": 20
+ },
+ "visibility": "staging-only",
+ "liveUntouchedNote": "라이브 사이트(dpick.net)와 data/manifest.json은 무변경. 이 팩은 modu-kr/dpick-assets main에 data/ 두 파일만 추가하는 커밋으로 올라간다. 읽기 전용 GET과 스테이징 편집만 했다.",
+ "brief": "다국어 SEO 실측 감사(tmpwork/dpick-i18n-seo-audit-20261231.md)의 P0-2·P1-1·P1-4에 맞춰 태국어(/th/) 검색 정비·확장 1차 팩을 스테이징. 기존 라이브 /th/ 페이지(th 홈·가이드 8종·/th/calc/living-cost·아티클 7편·피클 초대 3편 = 20 URL) 실측 후 바로 복붙 가능한 패치 스니펫을 정리했다.",
+ "auditRefs": [
+  "P0-2 (로컬라이즈 홈 내부링크 0 + footer 한국어 URL)",
+  "P1-1 (가이드·계산기·아티클 footer·breadcrumb 한국어 잔존)",
+  "P1-4 (비한국어 title>60·desc>160·… 말줄임)",
+  "P2-1 (브랜드 접미 혼재)",
+  "P2-3 (홈 언어 전환 UI 없음)",
+  "P2-9 (inLanguage 혼재)"
+ ],
+ "snapshot": {
+  "observedAtKst": "2027-01-01 04:34~04:44 KST",
+  "liveBuildMarker": "a193 (/th/ HTML 내 12회 확인)",
+  "pagesFetched": 20,
+  "http200": 20,
+  "method": "GET only, curl -A Mozilla/5.0, HTML 원문 캐시 → tmpwork/th-seo-pack1-20270101/pages/ (20 파일) · 파싱 결과 parsed.json",
+  "evidenceDir": "tmpwork/th-seo-pack1-20270101/",
+  "sitemapSnapshot": "감사(12-31) sitemap_urls.json: /th/ URL 20개 — 모두 이번에 GET 200 재확인"
+ },
+ "summary": {
+  "pagesAudited": 20,
+  "http200": 20,
+  "indexablePages": 17,
+  "picklePagesNoChange": 3,
+  "titleOver60Before": 17,
+  "descOver160Before": 9,
+  "descEllipsisBefore": 5,
+  "koreanBrandSuffixBefore": 16,
+  "metaPatched": 17,
+  "titleOver60After": 0,
+  "descOver160After": 0,
+  "footerKoreanPagesBefore": 16,
+  "footerKoreanPagesAfter": 0,
+  "jsonLdImageBrokenUrlsBefore": 10,
+  "homeThLinksBefore": 0,
+  "homeThLinksAfter": 19,
+  "langbarMissingBefore": 8,
+  "simulationAllGreen": true
+ },
+ "findings": [
+  {
+   "id": "TH-F01",
+   "priority": "P0",
+   "audit": "P0-2",
+   "title": "/th/ 홈 /th/ 로컬라이즈 내부링크 0개 + footer-guides href 9개가 한국어 URL",
+   "evidence": "GET /th/ 2027-01-01: 전체 href 294개 중 /th/ 링크 0개(감사와 동일). footer-guides 2묶음(내용 6 + 가이드 8) 링크 중 9개가 /calc/living-cost, /esim-korea, /korea-transport, /korea-travel-insurance, /start-korea, /incheon-airport-to-seoul, /korea-shopping-tax-refund, /korea-convenience-store-guide, /korea-grand-sale-2027 — 대응 /th/ 페이지 9개 모두 200. 나머지 5개(/playground /recipe /hobby /festival /pickle)는 /th/ 페이지 없음(/th/recipe 404 등). <main> 안에 가이드 섹션 없음. mp-langbar 없음.",
+   "fix": "patches.footerGuides.homeFooterGuides (9 href 치환표) + patches.homeHubSection (카드 9) + patches.mpLangbar.home"
+  },
+  {
+   "id": "TH-F02",
+   "priority": "P1",
+   "audit": "P1-1",
+   "title": "가이드 9개 footer-guides 한국어 파셜 + 아티클 7편 footer·breadcrumb 한국어",
+   "evidence": "가이드 8 + /th/calc/living-cost 9개: footer가 동일 1,461 B 파셜, footer-guides 2묶음이 한국어(디픽넷 콘텐츠/해외·한국생활 가이드)로 페이지당 한국어 토큰 40개. 아티클 7편: footer 1,367 B(한국어 67토큰) + main 한국어 82~258토큰(브레드크럼·kicker·byline·날짜 \"2026년 12월 21일\"·\"6분 읽기\"·공유 라벨·AI 캡션·핵심 요약 + articles.json ko 데이터 필드). 가이드·living-cost의 main 한국어는 langbar \"한국어\" 1개뿐(PASS).",
+   "fix": "patches.footerGuides.guideCalcFooterGuides · articleFooter + patches.articleTemplateLocalization"
+  },
+  {
+   "id": "TH-F03",
+   "priority": "P1",
+   "audit": "P1-4·P2-1",
+   "title": "th 색인 17 URL 전부 title>60자(62~107), 9개 desc>160자(최대 373), 말줄임(…) desc 5건, 브랜드 접미 \"| 디픽넷\" 16건(홈 제외)",
+   "evidence": "실측: title>60 17/17(최소 62 /esim-korea·korea-transport, 최대 107 korea-grand-sale-2027, 홈 106). desc>160 9/17(홈 373, tax-refund 341, convenience 277, incheon 267, grandsale 237, transport 199, start-korea 197, living-cost 185, esim 173). …로 끝나는 desc 5건(bangkok-trip-checklist 155, korea-housing-acquisition-tax 155, korea-net-salary-severance 155, korea-online-shopping-foreigner 155, korea-severance-pay-minimum-wage 155 — 모두 155자에서 잘려 있음). 피클 초대 3편은 51~59자·142~150자로 PASS(접미 없음).",
+   "fix": "patches.metaPatches — 17개 전부 title≤60(접미 \" | DPick.net\" 포함)·desc≤155 완결 문장으로 재작성, … 제거"
+  },
+  {
+   "id": "TH-F04",
+   "priority": "P1",
+   "audit": "신규(브리프 1)",
+   "title": "Article JSON-LD image 이중 경로 404 — /th/ 5개 페이지 × 2 = 10 URL",
+   "evidence": "GET 2027-01-01: /th/calc/living-cost, /th/incheon-airport-to-seoul, /th/korea-convenience-store-guide, /th/korea-shopping-tax-refund, /th/start-korea의 Article.image가 https://dpick.net/assets/img/articles/assets/img/… 로 404(10/10). 같은 파일명의 단일 경로 /assets/img/articles/… 는 10/10 200, og:image도 이미 단일 경로. 같은 슬러그 ko·en 10개 페이지에도 같은 이중 경로(각 2개) 확인.",
+   "fix": "patches.jsonLdImageFix — find→replace 1회로 2 URL 동시 수정"
+  },
+  {
+   "id": "TH-F05",
+   "priority": "P2",
+   "audit": "P2-3",
+   "title": "홈·아티클 7편에 mp-langbar 없음 (가이드 9개·피클 3개에는 있음, 그랜드세일은 header.lang-tabs)",
+   "evidence": "실측: mp-langbar 있음 = 가이드 8 + living-cost 9(+피클 별도 pi-langs), 없음 = /th/ 홈, 아티클 7편. /th/korea-grand-sale-2027은 전용 header.lang-tabs(ko/th/en, hreflang 없음).",
+   "fix": "patches.mpLangbar — 홈 11개 언어 langbar, 아티클별 hreflang과 같은 순서의 langbar, 그랜드세일은 lang-tabs에 hreflang·lang 보완"
+  },
+  {
+   "id": "TH-F06",
+   "priority": "INFO",
+   "audit": "PASS 확인",
+   "title": "hreflang=\"th\" 자기참조·x-default·canonical·robots 정상",
+   "evidence": "20/20 URL: hreflang=\"th\" 자기참조 있음, x-default 있음, canonical self, robots index,follow, <html lang=\"th\">. 홈은 12줄(ko~mn + x-default). 아티클 2편(korea-housing-acquisition-tax-calculator, korea-severance-pay-minimum-wage-calculator)은 ko 번역판이 없어 en·th·x-default(en URL) 3줄.",
+   "fix": "추가 편집 없음 — 회귀 감시만. patches.hreflangTh에 페이지별 현재 블록과 신규 페이지용 템플릿 기록."
+  },
+  {
+   "id": "TH-F07",
+   "priority": "P2",
+   "audit": "신규",
+   "title": "아티클 ko hreflang 대상이 슬러그형/원본 slug형 혼재",
+   "evidence": "예: /th/articles/bangkok-hotel-chaophraya-dinner-cruise 의 ko → /articles/dpick-travel-20261220-03-bangkok-chaophraya-cruise(200), /th/articles/bangkok-trip-checklist-hotel-cruise-esim 의 ko → /articles/bangkok-trip-checklist-hotel-cruise-esim(200). 둘 다 200이라 규격 위반은 아니나 표기 혼재.",
+   "fix": "openItems TH-6 — 정책 정리(강제 아님)"
+  },
+  {
+   "id": "TH-F08",
+   "priority": "P1",
+   "audit": "P1-1",
+   "title": "그랜드세일 전용 템플릿: panel-footer 한국어 라벨 + 절대 URL, header 한국어 aria-label",
+   "evidence": "/th/korea-grand-sale-2027 <footer class=\"panel-footer\">에 디픽넷 홈·놀이터·레시피·취미·축제·금융 계산기 라벨과 https://dpick.net/... 절대 URL. header topbar aria-label=\"디픽넷 홈\", 메뉴 열기 등 한국어 토큰 8개.",
+   "fix": "patches.footerGuides.grandSaleFooter + openItems TH-5(header·aria-label)"
+  },
+  {
+   "id": "TH-F09",
+   "priority": "INFO",
+   "audit": "범위 기록",
+   "title": "홈 footer 다른 컬럼 링크는 /th/ 페이지가 없어 유지",
+   "evidence": "/th/community /th/ranking /th/deals /th/original /th/gov /th/calc /th/about /th/privacy /th/terms /th/contact /th/copyright 전부 404. /th/playground는 200이지만 html lang=th·noindex·본문 한국어(감사 P2-6). footer-calcs 22개 계산기 링크도 한국어 /calc/*.",
+   "fix": "유지(404 방지). patches.footerGuides.homeFooterGuides.pendingKoreanUrls에 목록 기록."
+  },
+  {
+   "id": "TH-F10",
+   "priority": "P2",
+   "audit": "P2-9",
+   "title": "inLanguage 혼재: 홈 th-TH, 가이드·living-cost th, 아티클 th-TH",
+   "evidence": "GET한 JSON-LD: /th/ 홈@graph WebSite inLanguage th-TH, /th/esim-korea Article inLanguage th, /th/articles/* Article inLanguage th-TH.",
+   "fix": "openItems TH-7 — th-TH로 통일 권장(x-default와 함께 결정 사항)."
+  }
+ ],
+ "patches": {
+  "applyOrder": [
+   "footerGuides",
+   "metaPatches",
+   "jsonLdImageFix",
+   "mpLangbar",
+   "homeHubSection",
+   "articleTemplateLocalization",
+   "hreflangTh(검증만)"
+  ],
+  "precondition": "각 before 스니펫이 현재 라이브 HTML과 정확히 일치하는지 먼저 확인한다. 다르면 그 페이지만 건너뛰고 재측정한다. 모든 치환은 스니펫 단위 1회 치환이며 전역 replace가 아니다.",
+  "footerGuides": {
+   "homeFooterGuides": {
+    "note": "실측 2027-01-01: /th/ 홈 footer는 이미 태국어로 번역돼 있으나 footer-guides 2묶음 href 9개가 전부 한국어 URL(감사 P0-2). 대응 /th/ 페이지 9개는 모두 HTTP 200. 아래 before→after 블록을 그대로 치환한다(전역 replace 아님, footer-guides 블록 한정).",
+    "targetUrl": "https://dpick.net/th/",
+    "pages": [
+     "/th/"
+    ],
+    "hrefReplacements": [
+     {
+      "from": "/calc/living-cost",
+      "to": "/th/calc/living-cost",
+      "label": "คำนวณค่าครองชีพหนึ่งเดือนในเกาหลี",
+      "kind": "가이드",
+      "targetStatus": 200
+     },
+     {
+      "from": "/esim-korea",
+      "to": "/th/esim-korea",
+      "label": "เปรียบเทียบ eSIM เกาหลี",
+      "kind": "가이드",
+      "targetStatus": 200
+     },
+     {
+      "from": "/korea-transport",
+      "to": "/th/korea-transport",
+      "label": "สนามบินอินชอน→โซล การเดินทาง·บัตรโดยสาร",
+      "kind": "가이드",
+      "targetStatus": 200
+     },
+     {
+      "from": "/korea-travel-insurance",
+      "to": "/th/korea-travel-insurance",
+      "label": "ประกันการเดินทางเกาหลี",
+      "kind": "가이드",
+      "targetStatus": 200
+     },
+     {
+      "from": "/start-korea",
+      "to": "/th/start-korea",
+      "label": "รายการตรวจสอบ 90 วันแรกในเกาหลี",
+      "kind": "가이드",
+      "targetStatus": 200
+     },
+     {
+      "from": "/incheon-airport-to-seoul",
+      "to": "/th/incheon-airport-to-seoul",
+      "label": "สนามบินอินชอน → คู่มือการเดินทางโซล",
+      "kind": "가이드",
+      "targetStatus": 200
+     },
+     {
+      "from": "/korea-shopping-tax-refund",
+      "to": "/th/korea-shopping-tax-refund",
+      "label": "ช้อปปิ้งที่เกาหลี/ขอคืนภาษี",
+      "kind": "가이드",
+      "targetStatus": 200
+     },
+     {
+      "from": "/korea-convenience-store-guide",
+      "to": "/th/korea-convenience-store-guide",
+      "label": "คู่มือร้านสะดวกซื้อเกาหลี",
+      "kind": "가이드",
+      "targetStatus": 200
+     },
+     {
+      "from": "/korea-grand-sale-2027",
+      "to": "/th/korea-grand-sale-2027",
+      "label": "Korea Grand Sale 2027",
+      "kind": "가이드(그랜드세일)",
+      "targetStatus": 200
+     }
+    ],
+    "pendingKoreanUrls": [
+     {
+      "from": "/playground",
+      "label": "สวนสนุก",
+      "status": "200 (html lang=th, noindex, 본문 한국어 — 감사 P2-6)"
+     },
+     {
+      "from": "/recipe",
+      "label": "สูตร",
+      "status": "/th/recipe 404"
+     },
+     {
+      "from": "/hobby",
+      "label": "งานอดิเรก",
+      "status": "/th/hobby 404"
+     },
+     {
+      "from": "/festival",
+      "label": "เทศกาล",
+      "status": "/th/festival 404"
+     },
+     {
+      "from": "/pickle",
+      "label": "คำเชิญ Pickle · Muse",
+      "status": "/th/pickle 404 (개별 초대장 /th/pickle/<code> 3개는 200)"
+     }
+    ],
+    "beforeHtml": "<nav class=\"footer-guides\" aria-label=\"เนื้อหา·คู่มือ DPick.net\">\n        <span class=\"fg-title\">เนื้อหา DPick.net</span>\n        <a href=\"/playground\">สวนสนุก</a>\n        <a href=\"/recipe\">สูตร</a>\n        <a href=\"/hobby\">งานอดิเรก</a>\n        <a href=\"/festival\">เทศกาล</a>\n        <a href=\"/korea-grand-sale-2027\">Korea Grand Sale 2027</a>\n        <a href=\"/pickle\">คำเชิญ Pickle · Muse</a>\n      </nav>\n      <nav class=\"footer-guides\" aria-label=\"คู่มือต่างประเทศ·การใช้ชีวิตในเกาหลี\">\n        <span class=\"fg-title\">คู่มือต่างประเทศ·การใช้ชีวิตในเกาหลี</span>\n        <a href=\"/calc/living-cost\">คำนวณค่าครองชีพหนึ่งเดือนในเกาหลี</a>\n        <a href=\"/esim-korea\">เปรียบเทียบ eSIM เกาหลี</a>\n        <a href=\"/korea-transport\">สนามบินอินชอน→โซล การเดินทาง·บัตรโดยสาร</a>\n        <a href=\"/korea-travel-insurance\">ประกันการเดินทางเกาหลี</a>\n        <a href=\"/start-korea\">รายการตรวจสอบ 90 วันแรกในเกาหลี</a>\n        <a href=\"/incheon-airport-to-seoul\">สนามบินอินชอน → คู่มือการเดินทางโซล</a>\n        <a href=\"/korea-shopping-tax-refund\">ช้อปปิ้งที่เกาหลี/ขอคืนภาษี</a>\n        <a href=\"/korea-convenience-store-guide\">คู่มือร้านสะดวกซื้อเกาหลี</a>\n      </nav>",
+    "afterHtml": "<nav class=\"footer-guides\" aria-label=\"เนื้อหา·คู่มือ DPick.net\">\n        <span class=\"fg-title\">เนื้อหา DPick.net</span>\n        <a href=\"/playground\">สวนสนุก</a>\n        <a href=\"/recipe\">สูตร</a>\n        <a href=\"/hobby\">งานอดิเรก</a>\n        <a href=\"/festival\">เทศกาล</a>\n        <a href=\"/th/korea-grand-sale-2027\">Korea Grand Sale 2027</a>\n        <a href=\"/pickle\">คำเชิญ Pickle · Muse</a>\n      </nav>\n      <nav class=\"footer-guides\" aria-label=\"คู่มือต่างประเทศ·การใช้ชีวิตในเกาหลี\">\n        <span class=\"fg-title\">คู่มือต่างประเทศ·การใช้ชีวิตในเกาหลี</span>\n        <a href=\"/th/calc/living-cost\">คำนวณค่าครองชีพหนึ่งเดือนในเกาหลี</a>\n        <a href=\"/th/esim-korea\">เปรียบเทียบ eSIM เกาหลี</a>\n        <a href=\"/th/korea-transport\">สนามบินอินชอน→โซล การเดินทาง·บัตรโดยสาร</a>\n        <a href=\"/th/korea-travel-insurance\">ประกันการเดินทางเกาหลี</a>\n        <a href=\"/th/start-korea\">รายการตรวจสอบ 90 วันแรกในเกาหลี</a>\n        <a href=\"/th/incheon-airport-to-seoul\">สนามบินอินชอน → คู่มือการเดินทางโซล</a>\n        <a href=\"/th/korea-shopping-tax-refund\">ช้อปปิ้งที่เกาหลี/ขอคืนภาษี</a>\n        <a href=\"/th/korea-convenience-store-guide\">คู่มือร้านสะดวกซื้อเกาหลี</a>\n      </nav>",
+    "expectedLocalizedLinksAfter": {
+     "before": 0,
+     "afterFromFooter": 9
+    }
+   },
+   "guideCalcFooterGuides": {
+    "note": "실측 2027-01-01: /th/ 가이드 8종 + /th/calc/living-cost의 footer-guides 2묶음이 한국어 파셜(페이지당 한국어 토큰 40개)이다(감사 P1-1). 로컬라이즈 홈과 같은 태국어 블록으로 교체하고 href는 /th/ URL로 바꾼다. footer-bottom은 이미 태국어(© 2026 DPick คู่มือนี้เรียบเรียงโดยบรรณาธิการ DPick…)라 유지한다.",
+    "pages": [
+     "th__esim-korea.html",
+     "th__korea-transport.html",
+     "th__korea-travel-insurance.html",
+     "th__start-korea.html",
+     "th__incheon-airport-to-seoul.html",
+     "th__korea-convenience-store-guide.html",
+     "th__korea-shopping-tax-refund.html",
+     "th__calc__living-cost.html"
+    ],
+    "footerIdenticalAcrossPages": true,
+    "beforeHtml": "<nav class=\"footer-guides\" aria-label=\"디픽넷 콘텐츠\">\n        <span class=\"fg-title\">디픽넷 콘텐츠</span>\n        <a href=\"/playground\">놀이터</a>\n        <a href=\"/recipe\">레시피</a>\n        <a href=\"/hobby\">취미</a>\n        <a href=\"/festival\">축제</a>\n        <a href=\"/korea-grand-sale-2027\">2027 코리아그랜드세일</a>\n        <a href=\"/pickle\">피클·뮤즈 초대장</a>\n      </nav>\n      <nav class=\"footer-guides\" aria-label=\"해외·한국생활 가이드\">\n        <span class=\"fg-title\">해외·한국생활 가이드</span>\n        <a href=\"/calc/living-cost\">한국 한 달 생활비 계산</a>\n        <a href=\"/esim-korea\">한국 eSIM 비교</a>\n        <a href=\"/korea-transport\">인천공항→서울 교통·교통카드</a>\n        <a href=\"/korea-travel-insurance\">한국 여행자보험</a>\n        <a href=\"/start-korea\">한국 첫 90일 체크리스트</a>\n        <a href=\"/incheon-airport-to-seoul\">인천공항→서울 이동 가이드</a>\n        <a href=\"/korea-shopping-tax-refund\">한국 쇼핑·택스리펀드</a>\n        <a href=\"/korea-convenience-store-guide\">한국 편의점 가이드</a>\n      </nav>",
+    "afterHtml": "<nav class=\"footer-guides\" aria-label=\"เนื้อหา·คู่มือ DPick.net\">\n        <span class=\"fg-title\">เนื้อหา DPick.net</span>\n        <a href=\"/playground\">สวนสนุก</a>\n        <a href=\"/recipe\">สูตร</a>\n        <a href=\"/hobby\">งานอดิเรก</a>\n        <a href=\"/festival\">เทศกาล</a>\n        <a href=\"/th/korea-grand-sale-2027\">Korea Grand Sale 2027</a>\n        <a href=\"/pickle\">คำเชิญ Pickle · Muse</a>\n      </nav>\n      <nav class=\"footer-guides\" aria-label=\"คู่มือต่างประเทศ·การใช้ชีวิตในเกาหลี\">\n        <span class=\"fg-title\">คู่มือต่างประเทศ·การใช้ชีวิตในเกาหลี</span>\n        <a href=\"/th/calc/living-cost\">คำนวณค่าครองชีพหนึ่งเดือนในเกาหลี</a>\n        <a href=\"/th/esim-korea\">เปรียบเทียบ eSIM เกาหลี</a>\n        <a href=\"/th/korea-transport\">สนามบินอินชอน→โซล การเดินทาง·บัตรโดยสาร</a>\n        <a href=\"/th/korea-travel-insurance\">ประกันการเดินทางเกาหลี</a>\n        <a href=\"/th/start-korea\">รายการตรวจสอบ 90 วันแรกในเกาหลี</a>\n        <a href=\"/th/incheon-airport-to-seoul\">สนามบินอินชอน → คู่มือการเดินทางโซล</a>\n        <a href=\"/th/korea-shopping-tax-refund\">ช้อปปิ้งที่เกาหลี/ขอคืนภาษี</a>\n        <a href=\"/th/korea-convenience-store-guide\">คู่มือร้านสะดวกซื้อเกาหลี</a>\n      </nav>",
+    "footerBottomNote": "가이드 footer-bottom의 /about · /privacy · /terms · /contact 링크는 /th/ 페이지가 없어(404) 한국어 URL 유지."
+   },
+   "articleFooter": {
+    "note": "실측 2027-01-01: /th/articles/* 7편의 <footer class=\"site-footer art-footer\">가 한국어 파셜(footer-guides 2묶음 + footer-bottom 한국어 = 67토큰)이다. 아래 afterHtml로 <footer>…</footer> 전체를 교체한다.",
+    "pages": [
+     "articles/korea-housing-acquisition-tax-calculator",
+     "articles/korea-severance-pay-minimum-wage-calculator",
+     "articles/osaka-amazing-pass-guide",
+     "articles/bangkok-hotel-chaophraya-dinner-cruise",
+     "articles/korea-online-shopping-foreigner-checklist",
+     "articles/bangkok-trip-checklist-hotel-cruise-esim",
+     "articles/korea-net-salary-severance-calculator-2026"
+    ],
+    "footerIdenticalAcrossPages": true,
+    "beforeHtml": "<footer class=\"site-footer art-footer\">\n    <div class=\"container footer-inner\">\n      <nav class=\"footer-guides\" aria-label=\"디픽넷 콘텐츠·가이드\">\n        <span class=\"fg-title\">디픽넷 콘텐츠</span>\n        <a href=\"/playground\">놀이터</a>\n        <a href=\"/recipe\">레시피</a>\n        <a href=\"/hobby\">취미</a>\n        <a href=\"/festival\">축제</a>\n        <a href=\"/korea-grand-sale-2027\">2027 코리아그랜드세일</a>\n        <a href=\"/pickle\">피클·뮤즈 초대장</a>\n      </nav>\n      <nav class=\"footer-guides\" aria-label=\"해외·한국생활 가이드\">\n        <span class=\"fg-title\">해외·한국생활 가이드</span>\n        <a href=\"/calc/living-cost\">한국 한 달 생활비 계산</a>\n        <a href=\"/esim-korea\">한국 eSIM 비교</a>\n        <a href=\"/korea-transport\">인천공항→서울 교통·교통카드</a>\n        <a href=\"/korea-travel-insurance\">한국 여행자보험</a>\n        <a href=\"/start-korea\">한국 첫 90일 체크리스트</a>\n        <a href=\"/incheon-airport-to-seoul\">인천공항→서울 이동 가이드</a>\n        <a href=\"/korea-shopping-tax-refund\">한국 쇼핑·택스리펀드</a>\n        <a href=\"/korea-convenience-store-guide\">한국 편의점 가이드</a>\n      </nav>\n      <div class=\"footer-bottom\">\n        <div class=\"legal\">© 2026 디픽넷 (DPick). 디픽매거진은 공개된 정보를 바탕으로 디픽넷 에디터가 직접 작성한 안내 글이며, 실제 조건·금액·제도는 공식 기관 안내를 확인해 주세요.</div>\n        <div><a href=\"/\">디픽넷 홈</a> · <a href=\"/about\">서비스 소개</a> · <a href=\"/privacy\">개인정보처리방침</a> · <a href=\"/terms\">이용약관</a> · <a href=\"/contact\">문의하기</a></div>\n      </div>\n    </div>\n  </footer>",
+    "afterHtml": "<footer class=\"site-footer art-footer\">\n    <div class=\"container footer-inner\">\n      <nav class=\"footer-guides\" aria-label=\"เนื้อหา·คู่มือ DPick.net\">\n        <span class=\"fg-title\">เนื้อหา DPick.net</span>\n        <a href=\"/playground\">สวนสนุก</a>\n        <a href=\"/recipe\">สูตร</a>\n        <a href=\"/hobby\">งานอดิเรก</a>\n        <a href=\"/festival\">เทศกาล</a>\n        <a href=\"/th/korea-grand-sale-2027\">Korea Grand Sale 2027</a>\n        <a href=\"/pickle\">คำเชิญ Pickle · Muse</a>\n      </nav>\n      <nav class=\"footer-guides\" aria-label=\"คู่มือต่างประเทศ·การใช้ชีวิตในเกาหลี\">\n        <span class=\"fg-title\">คู่มือต่างประเทศ·การใช้ชีวิตในเกาหลี</span>\n        <a href=\"/th/calc/living-cost\">คำนวณค่าครองชีพหนึ่งเดือนในเกาหลี</a>\n        <a href=\"/th/esim-korea\">เปรียบเทียบ eSIM เกาหลี</a>\n        <a href=\"/th/korea-transport\">สนามบินอินชอน→โซล การเดินทาง·บัตรโดยสาร</a>\n        <a href=\"/th/korea-travel-insurance\">ประกันการเดินทางเกาหลี</a>\n        <a href=\"/th/start-korea\">รายการตรวจสอบ 90 วันแรกในเกาหลี</a>\n        <a href=\"/th/incheon-airport-to-seoul\">สนามบินอินชอน → คู่มือการเดินทางโซล</a>\n        <a href=\"/th/korea-shopping-tax-refund\">ช้อปปิ้งที่เกาหลี/ขอคืนภาษี</a>\n        <a href=\"/th/korea-convenience-store-guide\">คู่มือร้านสะดวกซื้อเกาหลี</a>\n      </nav>\n      <div class=\"footer-bottom\">\n        <div class=\"legal\">© 2026 DPick บทความ DPick Magazine เรียบเรียงโดยบรรณาธิการ DPick จากข้อมูลที่เปิดเผยต่อสาธารณะ เงื่อนไข ราคา และมาตรการจริงโปรดตรวจสอบประกาศของหน่วยงานทางการ</div>\n        <div><a href=\"/th/\">หน้าแรก DPick</a> · <a href=\"/about\">เกี่ยวกับเรา</a> · <a href=\"/privacy\">นโยบายความเป็นส่วนตัว</a> · <a href=\"/terms\">ข้อกำหนดการใช้งาน</a> · <a href=\"/contact\">ติดต่อเรา</a></div>\n      </div>\n    </div>\n  </footer>"
+   },
+   "grandSaleFooter": {
+    "note": "실측 2027-01-01: /th/korea-grand-sale-2027은 전용 템플릿으로 <footer class=\"panel-footer\">에 한국어 라벨(디픽넷 홈·놀이터·레시피·취미·축제·금융 계산기)과 절대 URL이 있다(footer 한국어 토큰 8). 태국어 라벨로 바꾸고 절대 URL을 경로 URL로 정리한다.",
+    "pages": [
+     "korea-grand-sale-2027"
+    ],
+    "beforeHtml": "<footer class=\"panel-footer\"><p>DPick · พอร์ทัลนักท่องเที่ยวต่างชาติเกาหลี · หน้านี้ให้ข้อมูลเท่านั้นและไม่ได้จองแทน</p> <p class=\"site-links\" style=\"margin-top:8px;font-size:.82rem\"><a href=\"https://dpick.net/th/\">디픽넷 홈</a> · <a href=\"https://dpick.net/playground\">놀이터</a> · <a href=\"https://dpick.net/recipe\">레시피</a> · <a href=\"https://dpick.net/hobby\">취미</a> · <a href=\"https://dpick.net/festival\">축제</a> · <a href=\"https://dpick.net/calc\">금융 계산기</a></p></footer>",
+    "afterHtml": "<footer class=\"panel-footer\"><p>DPick · พอร์ทัลนักท่องเที่ยวต่างชาติเกาหลี · หน้านี้ให้ข้อมูลเท่านั้นและไม่ได้จองแทน</p> <p class=\"site-links\" style=\"margin-top:8px;font-size:.82rem\"><a href=\"https://dpick.net/th/\">หน้าแรก DPick</a> · <a href=\"https://dpick.net/th/korea-grand-sale-2027\">Korea Grand Sale 2027</a> · <a href=\"https://dpick.net/playground\">สวนสนุก</a> · <a href=\"https://dpick.net/recipe\">สูตร</a> · <a href=\"https://dpick.net/hobby\">งานอดิเรก</a> · <a href=\"https://dpick.net/festival\">เทศกาล</a> · <a href=\"https://dpick.net/calc\">เครื่องคิดเลขการเงิน</a></p></footer>"
+   }
+  },
+  "metaPatches": [
+   {
+    "slug": "home",
+    "url": "https://dpick.net/th/",
+    "role": "home",
+    "before": {
+     "title": "DPick.net — ประเด็นวันนี้ · ดีลเด็ด · อันดับช้อปปิ้ง 100 วันนี้ · DPick Magazine · เครื่องคิดเลขทางการเงิน",
+     "titleLen": 106,
+     "titleGraphemes": 88,
+     "description": "DPick.net คือแพลตฟอร์มคัดสรรเนื้อหาชุมชนที่รวบรวมโพสต์ยอดนิยมในคอมมูนิตี้ เคล็ดลับ · ประสบการณ์ชีวิต ท่องเที่ยว · อาหาร ข่าวเศรษฐกิจ · IT ดีลฮอตเรียลไทม์ และอันดับช้อปปิ้ง 100 วันนี้ (สินค้ายอดนิยม 100 อันดับจาก Coupang, Gmarket, E-Mart Mall, Lotte On, Himart, YES24 และ iHerb) ไว้ในที่เดียว พร้อม DPick Magazine และเครื่องมือคำนวณทางการเงินและชีวิต 26 รายการที่ใช้ได้ทันที",
+     "descLen": 373,
+     "descGraphemes": 316,
+     "ogTitle": "DPick.net — ประเด็นวันนี้ · ดีลเด็ด · DPick Magazine · เครื่องคิดเลขทางการเงิน",
+     "ogTitleLen": 78,
+     "ogDescLen": 145,
+     "brandSuffix": null,
+     "descEndsWithEllipsis": false
+    },
+    "after": {
+     "title": "DPick.net — ประเด็นวันนี้ ดีลเด็ด อันดับช้อปปิ้ง 100",
+     "titleLen": 52,
+     "titleGraphemes": 41,
+     "description": "DPick.net รวมโพสต์ยอดนิยม ดีลเด็ด อันดับช้อปปิ้ง 100 วันนี้ DPick Magazine และเครื่องคิดเลขการเงินและชีวิต 26 รายการฟรี",
+     "descLen": 119,
+     "descGraphemes": 100,
+     "ogTitle": "DPick.net — ประเด็นวันนี้ ดีลเด็ด อันดับช้อปปิ้ง 100",
+     "ogTitleLen": 52,
+     "titleDelta": 54,
+     "descDelta": 254,
+     "brandSuffix": null,
+     "descEndsWithEllipsis": false
+    },
+    "changed": true,
+    "changedFields": [
+     "title",
+     "description",
+     "og:title",
+     "og:description",
+     "twitter:title",
+     "twitter:description"
+    ],
+    "htmlReplacements": [
+     {
+      "field": "title",
+      "find": "<title>DPick.net — ประเด็นวันนี้ · ดีลเด็ด · อันดับช้อปปิ้ง 100 วันนี้ · DPick Magazine · เครื่องคิดเลขทางการเงิน</title>",
+      "replace": "<title>DPick.net — ประเด็นวันนี้ ดีลเด็ด อันดับช้อปปิ้ง 100</title>"
+     },
+     {
+      "field": "description",
+      "find": "<meta name=\"description\" content=\"DPick.net คือแพลตฟอร์มคัดสรรเนื้อหาชุมชนที่รวบรวมโพสต์ยอดนิยมในคอมมูนิตี้ เคล็ดลับ · ประสบการณ์ชีวิต ท่องเที่ยว · อาหาร ข่าวเศรษฐกิจ · IT ดีลฮอตเรียลไทม์ และอันดับช้อปปิ้ง 100 วันนี้ (สินค้ายอดนิยม 100 อันดับจาก Coupang, Gmarket, E-Mart Mall, Lotte On, Himart, YES24 และ iHerb) ไว้ในที่เดียว พร้อม DPick Magazine และเครื่องมือคำนวณทางการเงินและชีวิต 26 รายการที่ใช้ได้ทันที\" />",
+      "replace": "<meta name=\"description\" content=\"DPick.net รวมโพสต์ยอดนิยม ดีลเด็ด อันดับช้อปปิ้ง 100 วันนี้ DPick Magazine และเครื่องคิดเลขการเงินและชีวิต 26 รายการฟรี\" />"
+     },
+     {
+      "field": "og:title",
+      "find": "<meta property=\"og:title\" content=\"DPick.net — ประเด็นวันนี้ · ดีลเด็ด · DPick Magazine · เครื่องคิดเลขทางการเงิน\" />",
+      "replace": "<meta property=\"og:title\" content=\"DPick.net — ประเด็นวันนี้ ดีลเด็ด อันดับช้อปปิ้ง 100\" />"
+     },
+     {
+      "field": "og:description",
+      "find": "<meta property=\"og:description\" content=\"รวมโพสต์ยอดนิยม เคล็ดลับ · ท่องเที่ยว ดีลเด็ด ข่าวเศรษฐกิจ · IT ไว้ในที่เดียว พร้อม DPick Magazine และเครื่องมือคำนวณทางการเงินและชีวิต 26 รายการ\" />",
+      "replace": "<meta property=\"og:description\" content=\"DPick.net รวมโพสต์ยอดนิยม ดีลเด็ด อันดับช้อปปิ้ง 100 วันนี้ DPick Magazine และเครื่องคิดเลขการเงินและชีวิต 26 รายการฟรี\" />"
+     },
+     {
+      "field": "twitter:title",
+      "find": "<meta name=\"twitter:title\" content=\"DPick.net — ประเด็นวันนี้ · ดีลเด็ด · DPick Magazine · เครื่องคิดเลขทางการเงิน\" />",
+      "replace": "<meta name=\"twitter:title\" content=\"DPick.net — ประเด็นวันนี้ ดีลเด็ด อันดับช้อปปิ้ง 100\" />"
+     },
+     {
+      "field": "twitter:description",
+      "find": "<meta name=\"twitter:description\" content=\"รวมโพสต์ยอดนิยม เคล็ดลับ · ท่องเที่ยว ดีลเด็ด ข่าวเศรษฐกิจ · IT ไว้ในที่เดียว พร้อม DPick Magazine และเครื่องมือคำนวณทางการเงินและชีวิต 26 รายการ\" />",
+      "replace": "<meta name=\"twitter:description\" content=\"DPick.net รวมโพสต์ยอดนิยม ดีลเด็ด อันดับช้อปปิ้ง 100 วันนี้ DPick Magazine และเครื่องคิดเลขการเงินและชีวิต 26 รายการฟรี\" />"
+     }
+    ],
+    "note": "제목·설명 모두 재작성 / og·twitter 메타도 같은 값으로 동기화"
+   },
+   {
+    "slug": "esim-korea",
+    "url": "https://dpick.net/th/esim-korea",
+    "role": "guide",
+    "before": {
+     "title": "eSIM เกาหลี 2026 — เทียบราคา Airalo, Ubigi และซิมสนามบิน | 디픽넷",
+     "titleLen": 62,
+     "titleGraphemes": 58,
+     "description": "เทียบราคา eSIM เกาหลี ณ 21 ธ.ค. 2026: Airalo 5GB/7 วัน 10 ดอลลาร์สหรัฐ, Ubigi 10GB 12 ดอลลาร์สหรัฐ, ซิมค่ายเกาหลี 7 วัน 35,000 วอน พร้อมเงื่อนไข FUP เบอร์ 010 และวิธีติดตั้ง",
+     "descLen": 173,
+     "descGraphemes": 153,
+     "ogTitle": "eSIM เกาหลี 2026 — เทียบราคา Airalo, Ubigi และซิมสนามบิน | 디픽넷",
+     "ogTitleLen": 62,
+     "ogDescLen": 173,
+     "brandSuffix": "| 디픽넷",
+     "descEndsWithEllipsis": false
+    },
+    "after": {
+     "title": "eSIM เกาหลี 2026 — เทียบราคา Airalo·Ubigi | DPick.net",
+     "titleLen": 53,
+     "titleGraphemes": 51,
+     "description": "เทียบราคา eSIM เกาหลี ณ 21 ธ.ค. 2026: Airalo 5GB/7 วัน 10 ดอลลาร์ Ubigi 10GB 12 ดอลลาร์ ซิมค่ายเกาหลี 7 วัน 35,000 วอน FUP เบอร์ 010 และวิธีติดตั้ง",
+     "descLen": 147,
+     "descGraphemes": 132,
+     "ogTitle": "eSIM เกาหลี 2026 — เทียบราคา Airalo·Ubigi | DPick.net",
+     "ogTitleLen": 53,
+     "titleDelta": 9,
+     "descDelta": 26,
+     "brandSuffix": "| DPick.net",
+     "descEndsWithEllipsis": false
+    },
+    "changed": true,
+    "changedFields": [
+     "title",
+     "description",
+     "og:title",
+     "og:description",
+     "twitter:title",
+     "twitter:description"
+    ],
+    "htmlReplacements": [
+     {
+      "field": "title",
+      "find": "<title>eSIM เกาหลี 2026 — เทียบราคา Airalo, Ubigi และซิมสนามบิน | 디픽넷</title>",
+      "replace": "<title>eSIM เกาหลี 2026 — เทียบราคา Airalo·Ubigi | DPick.net</title>"
+     },
+     {
+      "field": "description",
+      "find": "<meta name=\"description\" content=\"เทียบราคา eSIM เกาหลี ณ 21 ธ.ค. 2026: Airalo 5GB/7 วัน 10 ดอลลาร์สหรัฐ, Ubigi 10GB 12 ดอลลาร์สหรัฐ, ซิมค่ายเกาหลี 7 วัน 35,000 วอน พร้อมเงื่อนไข FUP เบอร์ 010 และวิธีติดตั้ง\" />",
+      "replace": "<meta name=\"description\" content=\"เทียบราคา eSIM เกาหลี ณ 21 ธ.ค. 2026: Airalo 5GB/7 วัน 10 ดอลลาร์ Ubigi 10GB 12 ดอลลาร์ ซิมค่ายเกาหลี 7 วัน 35,000 วอน FUP เบอร์ 010 และวิธีติดตั้ง\" />"
+     },
+     {
+      "field": "og:title",
+      "find": "<meta property=\"og:title\" content=\"eSIM เกาหลี 2026 — เทียบราคา Airalo, Ubigi และซิมสนามบิน | 디픽넷\" />",
+      "replace": "<meta property=\"og:title\" content=\"eSIM เกาหลี 2026 — เทียบราคา Airalo·Ubigi | DPick.net\" />"
+     },
+     {
+      "field": "og:description",
+      "find": "<meta property=\"og:description\" content=\"เทียบราคา eSIM เกาหลี ณ 21 ธ.ค. 2026: Airalo 5GB/7 วัน 10 ดอลลาร์สหรัฐ, Ubigi 10GB 12 ดอลลาร์สหรัฐ, ซิมค่ายเกาหลี 7 วัน 35,000 วอน พร้อมเงื่อนไข FUP เบอร์ 010 และวิธีติดตั้ง\" />",
+      "replace": "<meta property=\"og:description\" content=\"เทียบราคา eSIM เกาหลี ณ 21 ธ.ค. 2026: Airalo 5GB/7 วัน 10 ดอลลาร์ Ubigi 10GB 12 ดอลลาร์ ซิมค่ายเกาหลี 7 วัน 35,000 วอน FUP เบอร์ 010 และวิธีติดตั้ง\" />"
+     },
+     {
+      "field": "twitter:title",
+      "find": "<meta name=\"twitter:title\" content=\"eSIM เกาหลี 2026 — เทียบราคา Airalo, Ubigi และซิมสนามบิน | 디픽넷\" />",
+      "replace": "<meta name=\"twitter:title\" content=\"eSIM เกาหลี 2026 — เทียบราคา Airalo·Ubigi | DPick.net\" />"
+     },
+     {
+      "field": "twitter:description",
+      "find": "<meta name=\"twitter:description\" content=\"เทียบราคา eSIM เกาหลี ณ 21 ธ.ค. 2026: Airalo 5GB/7 วัน 10 ดอลลาร์สหรัฐ, Ubigi 10GB 12 ดอลลาร์สหรัฐ, ซิมค่ายเกาหลี 7 วัน 35,000 วอน พร้อมเงื่อนไข FUP เบอร์ 010 และวิธีติดตั้ง\" />",
+      "replace": "<meta name=\"twitter:description\" content=\"เทียบราคา eSIM เกาหลี ณ 21 ธ.ค. 2026: Airalo 5GB/7 วัน 10 ดอลลาร์ Ubigi 10GB 12 ดอลลาร์ ซิมค่ายเกาหลี 7 วัน 35,000 วอน FUP เบอร์ 010 และวิธีติดตั้ง\" />"
+     }
+    ],
+    "note": "제목·설명 모두 재작성 / og·twitter 메타도 같은 값으로 동기화"
+   },
+   {
+    "slug": "korea-transport",
+    "url": "https://dpick.net/th/korea-transport",
+    "role": "guide",
+    "before": {
+     "title": "จากสนามบินอินชอนเข้าโซล + บัตรโดยสาร + เช่ารถเกาหลี 2026 | 디픽넷",
+     "titleLen": 62,
+     "titleGraphemes": 56,
+     "description": "จากสนามบินอินชอนเข้าโซล: รถไฟ AREX ด่วน 13,000 วอน 43 นาที ขบวนธรรมดา 4,750 วอน พร้อมค่า T-money, WOWPASS, บัตร Climate Card แบบรายวัน และเงื่อนไขใบขับขี่นานาชาติสำหรับเช่ารถ ณ วันที่ 21 ธันวาคม 2026",
+     "descLen": 199,
+     "descGraphemes": 178,
+     "ogTitle": "จากสนามบินอินชอนเข้าโซล + บัตรโดยสาร + เช่ารถเกาหลี 2026 | 디픽넷",
+     "ogTitleLen": 62,
+     "ogDescLen": 199,
+     "brandSuffix": "| 디픽넷",
+     "descEndsWithEllipsis": false
+    },
+    "after": {
+     "title": "สนามบินอินชอน→โซล การเดินทาง·บัตรโดยสาร 2026 | DPick.net",
+     "titleLen": 56,
+     "titleGraphemes": 52,
+     "description": "จากสนามบินอินชอนเข้าโซล: AREX ด่วน 13,000 วอน 43 นาที ขบวนธรรมดา 4,750 วอน T-money WOWPASS Climate Card รายวัน และใบขับขี่นานาชาติเช่ารถ (ณ 21 ธ.ค. 2026)",
+     "descLen": 153,
+     "descGraphemes": 142,
+     "ogTitle": "สนามบินอินชอน→โซล การเดินทาง·บัตรโดยสาร 2026 | DPick.net",
+     "ogTitleLen": 56,
+     "titleDelta": 6,
+     "descDelta": 46,
+     "brandSuffix": "| DPick.net",
+     "descEndsWithEllipsis": false
+    },
+    "changed": true,
+    "changedFields": [
+     "title",
+     "description",
+     "og:title",
+     "og:description",
+     "twitter:title",
+     "twitter:description"
+    ],
+    "htmlReplacements": [
+     {
+      "field": "title",
+      "find": "<title>จากสนามบินอินชอนเข้าโซล + บัตรโดยสาร + เช่ารถเกาหลี 2026 | 디픽넷</title>",
+      "replace": "<title>สนามบินอินชอน→โซล การเดินทาง·บัตรโดยสาร 2026 | DPick.net</title>"
+     },
+     {
+      "field": "description",
+      "find": "<meta name=\"description\" content=\"จากสนามบินอินชอนเข้าโซล: รถไฟ AREX ด่วน 13,000 วอน 43 นาที ขบวนธรรมดา 4,750 วอน พร้อมค่า T-money, WOWPASS, บัตร Climate Card แบบรายวัน และเงื่อนไขใบขับขี่นานาชาติสำหรับเช่ารถ ณ วันที่ 21 ธันวาคม 2026\" />",
+      "replace": "<meta name=\"description\" content=\"จากสนามบินอินชอนเข้าโซล: AREX ด่วน 13,000 วอน 43 นาที ขบวนธรรมดา 4,750 วอน T-money WOWPASS Climate Card รายวัน และใบขับขี่นานาชาติเช่ารถ (ณ 21 ธ.ค. 2026)\" />"
+     },
+     {
+      "field": "og:title",
+      "find": "<meta property=\"og:title\" content=\"จากสนามบินอินชอนเข้าโซล + บัตรโดยสาร + เช่ารถเกาหลี 2026 | 디픽넷\" />",
+      "replace": "<meta property=\"og:title\" content=\"สนามบินอินชอน→โซล การเดินทาง·บัตรโดยสาร 2026 | DPick.net\" />"
+     },
+     {
+      "field": "og:description",
+      "find": "<meta property=\"og:description\" content=\"จากสนามบินอินชอนเข้าโซล: รถไฟ AREX ด่วน 13,000 วอน 43 นาที ขบวนธรรมดา 4,750 วอน พร้อมค่า T-money, WOWPASS, บัตร Climate Card แบบรายวัน และเงื่อนไขใบขับขี่นานาชาติสำหรับเช่ารถ ณ วันที่ 21 ธันวาคม 2026\" />",
+      "replace": "<meta property=\"og:description\" content=\"จากสนามบินอินชอนเข้าโซล: AREX ด่วน 13,000 วอน 43 นาที ขบวนธรรมดา 4,750 วอน T-money WOWPASS Climate Card รายวัน และใบขับขี่นานาชาติเช่ารถ (ณ 21 ธ.ค. 2026)\" />"
+     },
+     {
+      "field": "twitter:title",
+      "find": "<meta name=\"twitter:title\" content=\"จากสนามบินอินชอนเข้าโซล + บัตรโดยสาร + เช่ารถเกาหลี 2026 | 디픽넷\" />",
+      "replace": "<meta name=\"twitter:title\" content=\"สนามบินอินชอน→โซล การเดินทาง·บัตรโดยสาร 2026 | DPick.net\" />"
+     },
+     {
+      "field": "twitter:description",
+      "find": "<meta name=\"twitter:description\" content=\"จากสนามบินอินชอนเข้าโซล: รถไฟ AREX ด่วน 13,000 วอน 43 นาที ขบวนธรรมดา 4,750 วอน พร้อมค่า T-money, WOWPASS, บัตร Climate Card แบบรายวัน และเงื่อนไขใบขับขี่นานาชาติสำหรับเช่ารถ ณ วันที่ 21 ธันวาคม 2026\" />",
+      "replace": "<meta name=\"twitter:description\" content=\"จากสนามบินอินชอนเข้าโซล: AREX ด่วน 13,000 วอน 43 นาที ขบวนธรรมดา 4,750 วอน T-money WOWPASS Climate Card รายวัน และใบขับขี่นานาชาติเช่ารถ (ณ 21 ธ.ค. 2026)\" />"
+     }
+    ],
+    "note": "제목·설명 모두 재작성 / og·twitter 메타도 같은 값으로 동기화"
+   },
+   {
+    "slug": "korea-travel-insurance",
+    "url": "https://dpick.net/th/korea-travel-insurance",
+    "role": "guide",
+    "before": {
+     "title": "ประกันเดินทางสำหรับคนต่างชาติในเกาหลี 2026 — เทียบแผนและเงื่อนไข | 디픽넷",
+     "titleLen": 70,
+     "titleGraphemes": 61,
+     "description": "สรุปค่าเบี้ย SafetyWing Nomad Insurance และ EKTA พร้อมเงื่อนไข NHIS สำหรับชาวต่างชาติ ณ 21 ธันวาคม 2026 ทั้งคนต่างชาติที่พักในเกาหลีและผู้มาเยือนระยะสั้น",
+     "descLen": 153,
+     "descGraphemes": 129,
+     "ogTitle": "ประกันเดินทางสำหรับคนต่างชาติในเกาหลี 2026 — เทียบแผนและเงื่อนไข | 디픽넷",
+     "ogTitleLen": 70,
+     "ogDescLen": 153,
+     "brandSuffix": "| 디픽넷",
+     "descEndsWithEllipsis": false
+    },
+    "after": {
+     "title": "ประกันเดินทางเกาหลี 2026 — เทียบ SafetyWing·EKTA | DPick.net",
+     "titleLen": 60,
+     "titleGraphemes": 56,
+     "description": "สรุปค่าเบี้ย SafetyWing Nomad Insurance และ EKTA พร้อมเงื่อนไข NHIS สำหรับชาวต่างชาติ ณ 21 ธันวาคม 2026 ทั้งคนต่างชาติที่พักในเกาหลีและผู้มาเยือนระยะสั้น",
+     "descLen": 153,
+     "descGraphemes": 129,
+     "ogTitle": "ประกันเดินทางเกาหลี 2026 — เทียบ SafetyWing·EKTA | DPick.net",
+     "ogTitleLen": 60,
+     "titleDelta": 10,
+     "descDelta": 0,
+     "brandSuffix": "| DPick.net",
+     "descEndsWithEllipsis": false
+    },
+    "changed": true,
+    "changedFields": [
+     "title",
+     "og:title",
+     "twitter:title"
+    ],
+    "htmlReplacements": [
+     {
+      "field": "title",
+      "find": "<title>ประกันเดินทางสำหรับคนต่างชาติในเกาหลี 2026 — เทียบแผนและเงื่อนไข | 디픽넷</title>",
+      "replace": "<title>ประกันเดินทางเกาหลี 2026 — เทียบ SafetyWing·EKTA | DPick.net</title>"
+     },
+     {
+      "field": "og:title",
+      "find": "<meta property=\"og:title\" content=\"ประกันเดินทางสำหรับคนต่างชาติในเกาหลี 2026 — เทียบแผนและเงื่อนไข | 디픽넷\" />",
+      "replace": "<meta property=\"og:title\" content=\"ประกันเดินทางเกาหลี 2026 — เทียบ SafetyWing·EKTA | DPick.net\" />"
+     },
+     {
+      "field": "twitter:title",
+      "find": "<meta name=\"twitter:title\" content=\"ประกันเดินทางสำหรับคนต่างชาติในเกาหลี 2026 — เทียบแผนและเงื่อนไข | 디픽넷\" />",
+      "replace": "<meta name=\"twitter:title\" content=\"ประกันเดินทางเกาหลี 2026 — เทียบ SafetyWing·EKTA | DPick.net\" />"
+     }
+    ],
+    "note": "제목만 재작성(설명은 153자 완결 문장으로 기준 이내 — 유지) / og·twitter 메타도 같은 값으로 동기화"
+   },
+   {
+    "slug": "start-korea",
+    "url": "https://dpick.net/th/start-korea",
+    "role": "guide",
+    "before": {
+     "title": "90 วันแรกในเกาหลี 2026 — ขึ้นทะเบียน เปิดบัญชี มือถือ ประกัน | 디픽넷",
+     "titleLen": 66,
+     "titleGraphemes": 55,
+     "description": "รายการที่ต้องทำภายใน 90 วันหลังเข้าเกาหลีจากแหล่งทางการ ณ วันที่ 21 ธันวาคม 2026: ขึ้นทะเบียนคนต่างด้าว 90 วัน (35,000 วอน) แจ้งย้ายที่พัก 15 วัน เปิดบัญชี มือถือ ประกันสุขภาพ (NHIS) และประกันบำนาญ",
+     "descLen": 197,
+     "descGraphemes": 165,
+     "ogTitle": "90 วันแรกในเกาหลี 2026 — ขึ้นทะเบียน เปิดบัญชี มือถือ ประกัน | 디픽넷",
+     "ogTitleLen": 66,
+     "ogDescLen": 197,
+     "brandSuffix": "| 디픽넷",
+     "descEndsWithEllipsis": false
+    },
+    "after": {
+     "title": "90 วันแรกในเกาหลี — ขึ้นทะเบียน เปิดบัญชี มือถือ | DPick.net",
+     "titleLen": 60,
+     "titleGraphemes": 50,
+     "description": "รายการใน 90 วันแรกหลังเข้าเกาหลี (ณ 21 ธ.ค. 2026): ขึ้นทะเบียนคนต่างด้าว (35,000 วอน) แจ้งย้ายที่พัก 15 วัน เปิดบัญชี มือถือ NHIS และบำนาญ",
+     "descLen": 138,
+     "descGraphemes": 118,
+     "ogTitle": "90 วันแรกในเกาหลี — ขึ้นทะเบียน เปิดบัญชี มือถือ | DPick.net",
+     "ogTitleLen": 60,
+     "titleDelta": 6,
+     "descDelta": 59,
+     "brandSuffix": "| DPick.net",
+     "descEndsWithEllipsis": false
+    },
+    "changed": true,
+    "changedFields": [
+     "title",
+     "description",
+     "og:title",
+     "og:description",
+     "twitter:title",
+     "twitter:description"
+    ],
+    "htmlReplacements": [
+     {
+      "field": "title",
+      "find": "<title>90 วันแรกในเกาหลี 2026 — ขึ้นทะเบียน เปิดบัญชี มือถือ ประกัน | 디픽넷</title>",
+      "replace": "<title>90 วันแรกในเกาหลี — ขึ้นทะเบียน เปิดบัญชี มือถือ | DPick.net</title>"
+     },
+     {
+      "field": "description",
+      "find": "<meta name=\"description\" content=\"รายการที่ต้องทำภายใน 90 วันหลังเข้าเกาหลีจากแหล่งทางการ ณ วันที่ 21 ธันวาคม 2026: ขึ้นทะเบียนคนต่างด้าว 90 วัน (35,000 วอน) แจ้งย้ายที่พัก 15 วัน เปิดบัญชี มือถือ ประกันสุขภาพ (NHIS) และประกันบำนาญ\" />",
+      "replace": "<meta name=\"description\" content=\"รายการใน 90 วันแรกหลังเข้าเกาหลี (ณ 21 ธ.ค. 2026): ขึ้นทะเบียนคนต่างด้าว (35,000 วอน) แจ้งย้ายที่พัก 15 วัน เปิดบัญชี มือถือ NHIS และบำนาญ\" />"
+     },
+     {
+      "field": "og:title",
+      "find": "<meta property=\"og:title\" content=\"90 วันแรกในเกาหลี 2026 — ขึ้นทะเบียน เปิดบัญชี มือถือ ประกัน | 디픽넷\" />",
+      "replace": "<meta property=\"og:title\" content=\"90 วันแรกในเกาหลี — ขึ้นทะเบียน เปิดบัญชี มือถือ | DPick.net\" />"
+     },
+     {
+      "field": "og:description",
+      "find": "<meta property=\"og:description\" content=\"รายการที่ต้องทำภายใน 90 วันหลังเข้าเกาหลีจากแหล่งทางการ ณ วันที่ 21 ธันวาคม 2026: ขึ้นทะเบียนคนต่างด้าว 90 วัน (35,000 วอน) แจ้งย้ายที่พัก 15 วัน เปิดบัญชี มือถือ ประกันสุขภาพ (NHIS) และประกันบำนาญ\" />",
+      "replace": "<meta property=\"og:description\" content=\"รายการใน 90 วันแรกหลังเข้าเกาหลี (ณ 21 ธ.ค. 2026): ขึ้นทะเบียนคนต่างด้าว (35,000 วอน) แจ้งย้ายที่พัก 15 วัน เปิดบัญชี มือถือ NHIS และบำนาญ\" />"
+     },
+     {
+      "field": "twitter:title",
+      "find": "<meta name=\"twitter:title\" content=\"90 วันแรกในเกาหลี 2026 — ขึ้นทะเบียน เปิดบัญชี มือถือ ประกัน | 디픽넷\" />",
+      "replace": "<meta name=\"twitter:title\" content=\"90 วันแรกในเกาหลี — ขึ้นทะเบียน เปิดบัญชี มือถือ | DPick.net\" />"
+     },
+     {
+      "field": "twitter:description",
+      "find": "<meta name=\"twitter:description\" content=\"รายการที่ต้องทำภายใน 90 วันหลังเข้าเกาหลีจากแหล่งทางการ ณ วันที่ 21 ธันวาคม 2026: ขึ้นทะเบียนคนต่างด้าว 90 วัน (35,000 วอน) แจ้งย้ายที่พัก 15 วัน เปิดบัญชี มือถือ ประกันสุขภาพ (NHIS) และประกันบำนาญ\" />",
+      "replace": "<meta name=\"twitter:description\" content=\"รายการใน 90 วันแรกหลังเข้าเกาหลี (ณ 21 ธ.ค. 2026): ขึ้นทะเบียนคนต่างด้าว (35,000 วอน) แจ้งย้ายที่พัก 15 วัน เปิดบัญชี มือถือ NHIS และบำนาญ\" />"
+     }
+    ],
+    "note": "제목·설명 모두 재작성 / og·twitter 메타도 같은 값으로 동기화"
+   },
+   {
+    "slug": "incheon-airport-to-seoul",
+    "url": "https://dpick.net/th/incheon-airport-to-seoul",
+    "role": "guide",
+    "before": {
+     "title": "สนามบินอินชอน → โซล ตามช่วงเวลาที่ถึง — AREX รถบัสสนามบิน แท็กซี่ รถเมล์กลางคืน 2026 | 디픽넷",
+     "titleLen": 90,
+     "titleGraphemes": 77,
+     "description": "วิธีเดินทางจากสนามบินอินชอนเข้าโซลตามช่วงเวลาที่ถึง: รถไฟ AREX ด่วน 13,000 วอน 43 นาที ขบวนธรรมดา 4,750 วอน รถบัสสนามบิน 17,000 วอน รถเมล์กลางคืน N6000·N6002·N6701·N6703 ค่าแท็กซี่เริ่ม 4,800 วอนและเหมาจ่าย 70,000–95,000 วอน ตรวจสอบจากแหล่งทางการเมื่อ 22 ธันวาคม 2026",
+     "descLen": 267,
+     "descGraphemes": 240,
+     "ogTitle": "สนามบินอินชอน → โซล ตามช่วงเวลาที่ถึง — AREX รถบัสสนามบิน แท็กซี่ รถเมล์กลางคืน 2026 | 디픽넷",
+     "ogTitleLen": 90,
+     "ogDescLen": 267,
+     "brandSuffix": "| 디픽넷",
+     "descEndsWithEllipsis": false
+    },
+    "after": {
+     "title": "สนามบินอินชอน→โซล AREX รถบัส แท็กซี่ 2026 | DPick.net",
+     "titleLen": 53,
+     "titleGraphemes": 47,
+     "description": "สนามบินอินชอนเข้าโซลตามเวลาที่ถึง: AREX ด่วน 13,000 วอน 43 นาที ขบวนธรรมดา 4,750 วอน รถบัส 17,000 วอน รถเมล์กลางคืน แท็กซี่เริ่ม 4,800 วอน (22 ธ.ค. 2026)",
+     "descLen": 153,
+     "descGraphemes": 137,
+     "ogTitle": "สนามบินอินชอน→โซล AREX รถบัส แท็กซี่ 2026 | DPick.net",
+     "ogTitleLen": 53,
+     "titleDelta": 37,
+     "descDelta": 114,
+     "brandSuffix": "| DPick.net",
+     "descEndsWithEllipsis": false
+    },
+    "changed": true,
+    "changedFields": [
+     "title",
+     "description",
+     "og:title",
+     "og:description",
+     "twitter:title",
+     "twitter:description"
+    ],
+    "htmlReplacements": [
+     {
+      "field": "title",
+      "find": "<title>สนามบินอินชอน → โซล ตามช่วงเวลาที่ถึง — AREX รถบัสสนามบิน แท็กซี่ รถเมล์กลางคืน 2026 | 디픽넷</title>",
+      "replace": "<title>สนามบินอินชอน→โซล AREX รถบัส แท็กซี่ 2026 | DPick.net</title>"
+     },
+     {
+      "field": "description",
+      "find": "<meta name=\"description\" content=\"วิธีเดินทางจากสนามบินอินชอนเข้าโซลตามช่วงเวลาที่ถึง: รถไฟ AREX ด่วน 13,000 วอน 43 นาที ขบวนธรรมดา 4,750 วอน รถบัสสนามบิน 17,000 วอน รถเมล์กลางคืน N6000·N6002·N6701·N6703 ค่าแท็กซี่เริ่ม 4,800 วอนและเหมาจ่าย 70,000–95,000 วอน ตรวจสอบจากแหล่งทางการเมื่อ 22 ธันวาคม 2026\" />",
+      "replace": "<meta name=\"description\" content=\"สนามบินอินชอนเข้าโซลตามเวลาที่ถึง: AREX ด่วน 13,000 วอน 43 นาที ขบวนธรรมดา 4,750 วอน รถบัส 17,000 วอน รถเมล์กลางคืน แท็กซี่เริ่ม 4,800 วอน (22 ธ.ค. 2026)\" />"
+     },
+     {
+      "field": "og:title",
+      "find": "<meta property=\"og:title\" content=\"สนามบินอินชอน → โซล ตามช่วงเวลาที่ถึง — AREX รถบัสสนามบิน แท็กซี่ รถเมล์กลางคืน 2026 | 디픽넷\" />",
+      "replace": "<meta property=\"og:title\" content=\"สนามบินอินชอน→โซล AREX รถบัส แท็กซี่ 2026 | DPick.net\" />"
+     },
+     {
+      "field": "og:description",
+      "find": "<meta property=\"og:description\" content=\"วิธีเดินทางจากสนามบินอินชอนเข้าโซลตามช่วงเวลาที่ถึง: รถไฟ AREX ด่วน 13,000 วอน 43 นาที ขบวนธรรมดา 4,750 วอน รถบัสสนามบิน 17,000 วอน รถเมล์กลางคืน N6000·N6002·N6701·N6703 ค่าแท็กซี่เริ่ม 4,800 วอนและเหมาจ่าย 70,000–95,000 วอน ตรวจสอบจากแหล่งทางการเมื่อ 22 ธันวาคม 2026\" />",
+      "replace": "<meta property=\"og:description\" content=\"สนามบินอินชอนเข้าโซลตามเวลาที่ถึง: AREX ด่วน 13,000 วอน 43 นาที ขบวนธรรมดา 4,750 วอน รถบัส 17,000 วอน รถเมล์กลางคืน แท็กซี่เริ่ม 4,800 วอน (22 ธ.ค. 2026)\" />"
+     },
+     {
+      "field": "twitter:title",
+      "find": "<meta name=\"twitter:title\" content=\"สนามบินอินชอน → โซล ตามช่วงเวลาที่ถึง — AREX รถบัสสนามบิน แท็กซี่ รถเมล์กลางคืน 2026 | 디픽넷\" />",
+      "replace": "<meta name=\"twitter:title\" content=\"สนามบินอินชอน→โซล AREX รถบัส แท็กซี่ 2026 | DPick.net\" />"
+     },
+     {
+      "field": "twitter:description",
+      "find": "<meta name=\"twitter:description\" content=\"วิธีเดินทางจากสนามบินอินชอนเข้าโซลตามช่วงเวลาที่ถึง: รถไฟ AREX ด่วน 13,000 วอน 43 นาที ขบวนธรรมดา 4,750 วอน รถบัสสนามบิน 17,000 วอน รถเมล์กลางคืน N6000·N6002·N6701·N6703 ค่าแท็กซี่เริ่ม 4,800 วอนและเหมาจ่าย 70,000–95,000 วอน ตรวจสอบจากแหล่งทางการเมื่อ 22 ธันวาคม 2026\" />",
+      "replace": "<meta name=\"twitter:description\" content=\"สนามบินอินชอนเข้าโซลตามเวลาที่ถึง: AREX ด่วน 13,000 วอน 43 นาที ขบวนธรรมดา 4,750 วอน รถบัส 17,000 วอน รถเมล์กลางคืน แท็กซี่เริ่ม 4,800 วอน (22 ธ.ค. 2026)\" />"
+     }
+    ],
+    "note": "제목·설명 모두 재작성 / og·twitter 메타도 같은 값으로 동기화"
+   },
+   {
+    "slug": "korea-convenience-store-guide",
+    "url": "https://dpick.net/th/korea-convenience-store-guide",
+    "role": "guide",
+    "before": {
+     "title": "คู่มือร้านสะดวกซื้อเกาหลี 2026 — CU·GS25·7-Eleven ขนม T-money คืนภาษีทันที | 디픽넷",
+     "titleLen": 80,
+     "titleGraphemes": 69,
+     "description": "รวมสิ่งที่นักท่องเที่ยวต่างชาติมักซื้อในร้านสะดวกซื้อเกาหลี (CU·GS25·7-Eleven): ขนมและอาหารพร้อมทาน K-beauty ของใช้เดินทาง วิธีซื้อและเติม T-money/T-money Travel Card เงื่อนไขและวงเงินคืนภาษีทันทีที่เริ่ม 15,000 วอน ตรวจสอบจากแหล่งทางการและรายงานอุตสาหกรรมเมื่อ 22 ธันวาคม 2026",
+     "descLen": 277,
+     "descGraphemes": 236,
+     "ogTitle": "คู่มือร้านสะดวกซื้อเกาหลี 2026 — CU·GS25·7-Eleven ขนม T-money คืนภาษีทันที | 디픽넷",
+     "ogTitleLen": 80,
+     "ogDescLen": 277,
+     "brandSuffix": "| 디픽넷",
+     "descEndsWithEllipsis": false
+    },
+    "after": {
+     "title": "ร้านสะดวกซื้อเกาหลี CU·GS25·7-Eleven 2026 | DPick.net",
+     "titleLen": 53,
+     "titleGraphemes": 49,
+     "description": "ของที่นักท่องเที่ยวซื้อบ่อยในร้านสะดวกซื้อเกาหลี CU·GS25·7-Eleven: ขนม อาหารพร้อมทาน K-beauty เติม T-money และคืนภาษีทันทีตั้งแต่ 15,000 วอน (22 ธ.ค. 2026)",
+     "descLen": 155,
+     "descGraphemes": 133,
+     "ogTitle": "ร้านสะดวกซื้อเกาหลี CU·GS25·7-Eleven 2026 | DPick.net",
+     "ogTitleLen": 53,
+     "titleDelta": 27,
+     "descDelta": 122,
+     "brandSuffix": "| DPick.net",
+     "descEndsWithEllipsis": false
+    },
+    "changed": true,
+    "changedFields": [
+     "title",
+     "description",
+     "og:title",
+     "og:description",
+     "twitter:title",
+     "twitter:description"
+    ],
+    "htmlReplacements": [
+     {
+      "field": "title",
+      "find": "<title>คู่มือร้านสะดวกซื้อเกาหลี 2026 — CU·GS25·7-Eleven ขนม T-money คืนภาษีทันที | 디픽넷</title>",
+      "replace": "<title>ร้านสะดวกซื้อเกาหลี CU·GS25·7-Eleven 2026 | DPick.net</title>"
+     },
+     {
+      "field": "description",
+      "find": "<meta name=\"description\" content=\"รวมสิ่งที่นักท่องเที่ยวต่างชาติมักซื้อในร้านสะดวกซื้อเกาหลี (CU·GS25·7-Eleven): ขนมและอาหารพร้อมทาน K-beauty ของใช้เดินทาง วิธีซื้อและเติม T-money/T-money Travel Card เงื่อนไขและวงเงินคืนภาษีทันทีที่เริ่ม 15,000 วอน ตรวจสอบจากแหล่งทางการและรายงานอุตสาหกรรมเมื่อ 22 ธันวาคม 2026\" />",
+      "replace": "<meta name=\"description\" content=\"ของที่นักท่องเที่ยวซื้อบ่อยในร้านสะดวกซื้อเกาหลี CU·GS25·7-Eleven: ขนม อาหารพร้อมทาน K-beauty เติม T-money และคืนภาษีทันทีตั้งแต่ 15,000 วอน (22 ธ.ค. 2026)\" />"
+     },
+     {
+      "field": "og:title",
+      "find": "<meta property=\"og:title\" content=\"คู่มือร้านสะดวกซื้อเกาหลี 2026 — CU·GS25·7-Eleven ขนม T-money คืนภาษีทันที | 디픽넷\" />",
+      "replace": "<meta property=\"og:title\" content=\"ร้านสะดวกซื้อเกาหลี CU·GS25·7-Eleven 2026 | DPick.net\" />"
+     },
+     {
+      "field": "og:description",
+      "find": "<meta property=\"og:description\" content=\"รวมสิ่งที่นักท่องเที่ยวต่างชาติมักซื้อในร้านสะดวกซื้อเกาหลี (CU·GS25·7-Eleven): ขนมและอาหารพร้อมทาน K-beauty ของใช้เดินทาง วิธีซื้อและเติม T-money/T-money Travel Card เงื่อนไขและวงเงินคืนภาษีทันทีที่เริ่ม 15,000 วอน ตรวจสอบจากแหล่งทางการและรายงานอุตสาหกรรมเมื่อ 22 ธันวาคม 2026\" />",
+      "replace": "<meta property=\"og:description\" content=\"ของที่นักท่องเที่ยวซื้อบ่อยในร้านสะดวกซื้อเกาหลี CU·GS25·7-Eleven: ขนม อาหารพร้อมทาน K-beauty เติม T-money และคืนภาษีทันทีตั้งแต่ 15,000 วอน (22 ธ.ค. 2026)\" />"
+     },
+     {
+      "field": "twitter:title",
+      "find": "<meta name=\"twitter:title\" content=\"คู่มือร้านสะดวกซื้อเกาหลี 2026 — CU·GS25·7-Eleven ขนม T-money คืนภาษีทันที | 디픽넷\" />",
+      "replace": "<meta name=\"twitter:title\" content=\"ร้านสะดวกซื้อเกาหลี CU·GS25·7-Eleven 2026 | DPick.net\" />"
+     },
+     {
+      "field": "twitter:description",
+      "find": "<meta name=\"twitter:description\" content=\"รวมสิ่งที่นักท่องเที่ยวต่างชาติมักซื้อในร้านสะดวกซื้อเกาหลี (CU·GS25·7-Eleven): ขนมและอาหารพร้อมทาน K-beauty ของใช้เดินทาง วิธีซื้อและเติม T-money/T-money Travel Card เงื่อนไขและวงเงินคืนภาษีทันทีที่เริ่ม 15,000 วอน ตรวจสอบจากแหล่งทางการและรายงานอุตสาหกรรมเมื่อ 22 ธันวาคม 2026\" />",
+      "replace": "<meta name=\"twitter:description\" content=\"ของที่นักท่องเที่ยวซื้อบ่อยในร้านสะดวกซื้อเกาหลี CU·GS25·7-Eleven: ขนม อาหารพร้อมทาน K-beauty เติม T-money และคืนภาษีทันทีตั้งแต่ 15,000 วอน (22 ธ.ค. 2026)\" />"
+     }
+    ],
+    "note": "제목·설명 모두 재작성 / og·twitter 메타도 같은 값으로 동기화"
+   },
+   {
+    "slug": "korea-shopping-tax-refund",
+    "url": "https://dpick.net/th/korea-shopping-tax-refund",
+    "role": "guide",
+    "before": {
+     "title": "คู่มือช้อปปิ้งเกาหลี 2026 — Olive Young ร้านปลอดภาษี เงื่อนไขและวงเงินคืนภาษีทันที | 디픽넷",
+     "titleLen": 88,
+     "titleGraphemes": 72,
+     "description": "เปรียบเทียบการคืนภาษี (Tax Refund) กับร้านปลอดภาษีในเกาหลี: คืนทันทีซื้อครั้งละ 15,000 วอนขึ้นไปแต่ต่ำกว่า 1,000,000 วอน รวมทั้งทริปไม่เกิน 5,000,000 วอน คืนภายหลังในเมืองไม่เกิน 6,000,000 วอน สิทธิปลอดภาษีขาเข้า 800 ดอลลาร์สหรัฐ (แอลกอฮอล์ บุหรี่ น้ำหอมแยก) พร้อมเคล็ดลับ Olive Young และขั้นตอนคืนภาษีที่สนามบิน ตรวจสอบเมื่อ 22 ธันวาคม 2026",
+     "descLen": 341,
+     "descGraphemes": 287,
+     "ogTitle": "คู่มือช้อปปิ้งเกาหลี 2026 — Olive Young ร้านปลอดภาษี เงื่อนไขและวงเงินคืนภาษีทันที | 디픽넷",
+     "ogTitleLen": 88,
+     "ogDescLen": 341,
+     "brandSuffix": "| 디픽넷",
+     "descEndsWithEllipsis": false
+    },
+    "after": {
+     "title": "ช้อปปิ้งเกาหลี 2026 — Olive Young·คืนภาษีทันที | DPick.net",
+     "titleLen": 58,
+     "titleGraphemes": 50,
+     "description": "คืนภาษีทันที (15,000–1,000,000 วอน รวมทริป 5,000,000 วอน) หรือคืนภายหลังในเมือง (6,000,000 วอน) สิทธิปลอดภาษี 800 ดอลลาร์ ขั้นตอนที่สนามบิน (22 ธ.ค. 2026)",
+     "descLen": 154,
+     "descGraphemes": 136,
+     "ogTitle": "ช้อปปิ้งเกาหลี 2026 — Olive Young·คืนภาษีทันที | DPick.net",
+     "ogTitleLen": 58,
+     "titleDelta": 30,
+     "descDelta": 187,
+     "brandSuffix": "| DPick.net",
+     "descEndsWithEllipsis": false
+    },
+    "changed": true,
+    "changedFields": [
+     "title",
+     "description",
+     "og:title",
+     "og:description",
+     "twitter:title",
+     "twitter:description"
+    ],
+    "htmlReplacements": [
+     {
+      "field": "title",
+      "find": "<title>คู่มือช้อปปิ้งเกาหลี 2026 — Olive Young ร้านปลอดภาษี เงื่อนไขและวงเงินคืนภาษีทันที | 디픽넷</title>",
+      "replace": "<title>ช้อปปิ้งเกาหลี 2026 — Olive Young·คืนภาษีทันที | DPick.net</title>"
+     },
+     {
+      "field": "description",
+      "find": "<meta name=\"description\" content=\"เปรียบเทียบการคืนภาษี (Tax Refund) กับร้านปลอดภาษีในเกาหลี: คืนทันทีซื้อครั้งละ 15,000 วอนขึ้นไปแต่ต่ำกว่า 1,000,000 วอน รวมทั้งทริปไม่เกิน 5,000,000 วอน คืนภายหลังในเมืองไม่เกิน 6,000,000 วอน สิทธิปลอดภาษีขาเข้า 800 ดอลลาร์สหรัฐ (แอลกอฮอล์ บุหรี่ น้ำหอมแยก) พร้อมเคล็ดลับ Olive Young และขั้นตอนคืนภาษีที่สนามบิน ตรวจสอบเมื่อ 22 ธันวาคม 2026\" />",
+      "replace": "<meta name=\"description\" content=\"คืนภาษีทันที (15,000–1,000,000 วอน รวมทริป 5,000,000 วอน) หรือคืนภายหลังในเมือง (6,000,000 วอน) สิทธิปลอดภาษี 800 ดอลลาร์ ขั้นตอนที่สนามบิน (22 ธ.ค. 2026)\" />"
+     },
+     {
+      "field": "og:title",
+      "find": "<meta property=\"og:title\" content=\"คู่มือช้อปปิ้งเกาหลี 2026 — Olive Young ร้านปลอดภาษี เงื่อนไขและวงเงินคืนภาษีทันที | 디픽넷\" />",
+      "replace": "<meta property=\"og:title\" content=\"ช้อปปิ้งเกาหลี 2026 — Olive Young·คืนภาษีทันที | DPick.net\" />"
+     },
+     {
+      "field": "og:description",
+      "find": "<meta property=\"og:description\" content=\"เปรียบเทียบการคืนภาษี (Tax Refund) กับร้านปลอดภาษีในเกาหลี: คืนทันทีซื้อครั้งละ 15,000 วอนขึ้นไปแต่ต่ำกว่า 1,000,000 วอน รวมทั้งทริปไม่เกิน 5,000,000 วอน คืนภายหลังในเมืองไม่เกิน 6,000,000 วอน สิทธิปลอดภาษีขาเข้า 800 ดอลลาร์สหรัฐ (แอลกอฮอล์ บุหรี่ น้ำหอมแยก) พร้อมเคล็ดลับ Olive Young และขั้นตอนคืนภาษีที่สนามบิน ตรวจสอบเมื่อ 22 ธันวาคม 2026\" />",
+      "replace": "<meta property=\"og:description\" content=\"คืนภาษีทันที (15,000–1,000,000 วอน รวมทริป 5,000,000 วอน) หรือคืนภายหลังในเมือง (6,000,000 วอน) สิทธิปลอดภาษี 800 ดอลลาร์ ขั้นตอนที่สนามบิน (22 ธ.ค. 2026)\" />"
+     },
+     {
+      "field": "twitter:title",
+      "find": "<meta name=\"twitter:title\" content=\"คู่มือช้อปปิ้งเกาหลี 2026 — Olive Young ร้านปลอดภาษี เงื่อนไขและวงเงินคืนภาษีทันที | 디픽넷\" />",
+      "replace": "<meta name=\"twitter:title\" content=\"ช้อปปิ้งเกาหลี 2026 — Olive Young·คืนภาษีทันที | DPick.net\" />"
+     },
+     {
+      "field": "twitter:description",
+      "find": "<meta name=\"twitter:description\" content=\"เปรียบเทียบการคืนภาษี (Tax Refund) กับร้านปลอดภาษีในเกาหลี: คืนทันทีซื้อครั้งละ 15,000 วอนขึ้นไปแต่ต่ำกว่า 1,000,000 วอน รวมทั้งทริปไม่เกิน 5,000,000 วอน คืนภายหลังในเมืองไม่เกิน 6,000,000 วอน สิทธิปลอดภาษีขาเข้า 800 ดอลลาร์สหรัฐ (แอลกอฮอล์ บุหรี่ น้ำหอมแยก) พร้อมเคล็ดลับ Olive Young และขั้นตอนคืนภาษีที่สนามบิน ตรวจสอบเมื่อ 22 ธันวาคม 2026\" />",
+      "replace": "<meta name=\"twitter:description\" content=\"คืนภาษีทันที (15,000–1,000,000 วอน รวมทริป 5,000,000 วอน) หรือคืนภายหลังในเมือง (6,000,000 วอน) สิทธิปลอดภาษี 800 ดอลลาร์ ขั้นตอนที่สนามบิน (22 ธ.ค. 2026)\" />"
+     }
+    ],
+    "note": "제목·설명 모두 재작성 / og·twitter 메타도 같은 값으로 동기화"
+   },
+   {
+    "slug": "korea-grand-sale-2027",
+    "url": "https://dpick.net/th/korea-grand-sale-2027",
+    "role": "guide-standalone",
+    "before": {
+     "title": "Korea Grand Sale 2027 — ช่วงเวลา สิทธิประโยชน์ และ Welcome Center เมียงดง สำหรับนักท่องเที่ยวต่างชาติ | 디픽넷",
+     "titleLen": 107,
+     "titleGraphemes": 95,
+     "description": "Korea Grand Sale 2027 จัดขึ้นตั้งแต่วันที่ 23 ธันวาคม 2026 ถึง 13 กุมภาพันธ์ 2027 รวม 53 วัน สำหรับนักท่องเที่ยวชาวต่างชาติ ดูสิทธิประโยชน์ด้านเที่ยวบิน ที่พัก ช้อปปิ้ง อาหาร ความงาม และกิจกรรม รวมถึงเวลาเปิดของ Welcome Center ที่เมียงดง",
+     "descLen": 237,
+     "descGraphemes": 195,
+     "ogTitle": "Korea Grand Sale 2027 — ช่วงเวลา สิทธิประโยชน์ และ Welcome Center เมียงดง สำหรับนักท่องเที่ยวต่างชาติ | 디픽넷",
+     "ogTitleLen": 107,
+     "ogDescLen": 237,
+     "brandSuffix": "| 디픽넷",
+     "descEndsWithEllipsis": false
+    },
+    "after": {
+     "title": "Korea Grand Sale 2027 — 53 วัน สิทธิประโยชน์ | DPick.net",
+     "titleLen": 56,
+     "titleGraphemes": 52,
+     "description": "Korea Grand Sale 2027 จัด 23 ธ.ค. 2026–13 ก.พ. 2027 รวม 53 วัน: สิทธิประโยชน์เที่ยวบิน ที่พัก ช้อปปิ้ง อาหาร ความงาม และ Welcome Center เมียงดง",
+     "descLen": 143,
+     "descGraphemes": 128,
+     "ogTitle": "Korea Grand Sale 2027 — 53 วัน สิทธิประโยชน์ | DPick.net",
+     "ogTitleLen": 56,
+     "titleDelta": 51,
+     "descDelta": 94,
+     "brandSuffix": "| DPick.net",
+     "descEndsWithEllipsis": false
+    },
+    "changed": true,
+    "changedFields": [
+     "title",
+     "description",
+     "og:title",
+     "og:description",
+     "twitter:title",
+     "twitter:description"
+    ],
+    "htmlReplacements": [
+     {
+      "field": "title",
+      "find": "<title>Korea Grand Sale 2027 — ช่วงเวลา สิทธิประโยชน์ และ Welcome Center เมียงดง สำหรับนักท่องเที่ยวต่างชาติ | 디픽넷</title>",
+      "replace": "<title>Korea Grand Sale 2027 — 53 วัน สิทธิประโยชน์ | DPick.net</title>"
+     },
+     {
+      "field": "description",
+      "find": "<meta name=\"description\" content=\"Korea Grand Sale 2027 จัดขึ้นตั้งแต่วันที่ 23 ธันวาคม 2026 ถึง 13 กุมภาพันธ์ 2027 รวม 53 วัน สำหรับนักท่องเที่ยวชาวต่างชาติ ดูสิทธิประโยชน์ด้านเที่ยวบิน ที่พัก ช้อปปิ้ง อาหาร ความงาม และกิจกรรม รวมถึงเวลาเปิดของ Welcome Center ที่เมียงดง\" />",
+      "replace": "<meta name=\"description\" content=\"Korea Grand Sale 2027 จัด 23 ธ.ค. 2026–13 ก.พ. 2027 รวม 53 วัน: สิทธิประโยชน์เที่ยวบิน ที่พัก ช้อปปิ้ง อาหาร ความงาม และ Welcome Center เมียงดง\" />"
+     },
+     {
+      "field": "og:title",
+      "find": "<meta property=\"og:title\" content=\"Korea Grand Sale 2027 — ช่วงเวลา สิทธิประโยชน์ และ Welcome Center เมียงดง สำหรับนักท่องเที่ยวต่างชาติ | 디픽넷\" />",
+      "replace": "<meta property=\"og:title\" content=\"Korea Grand Sale 2027 — 53 วัน สิทธิประโยชน์ | DPick.net\" />"
+     },
+     {
+      "field": "og:description",
+      "find": "<meta property=\"og:description\" content=\"Korea Grand Sale 2027 จัดขึ้นตั้งแต่วันที่ 23 ธันวาคม 2026 ถึง 13 กุมภาพันธ์ 2027 รวม 53 วัน สำหรับนักท่องเที่ยวชาวต่างชาติ ดูสิทธิประโยชน์ด้านเที่ยวบิน ที่พัก ช้อปปิ้ง อาหาร ความงาม และกิจกรรม รวมถึงเวลาเปิดของ Welcome Center ที่เมียงดง\" />",
+      "replace": "<meta property=\"og:description\" content=\"Korea Grand Sale 2027 จัด 23 ธ.ค. 2026–13 ก.พ. 2027 รวม 53 วัน: สิทธิประโยชน์เที่ยวบิน ที่พัก ช้อปปิ้ง อาหาร ความงาม และ Welcome Center เมียงดง\" />"
+     },
+     {
+      "field": "twitter:title",
+      "find": "<meta name=\"twitter:title\" content=\"Korea Grand Sale 2027 — ช่วงเวลา สิทธิประโยชน์ และ Welcome Center เมียงดง สำหรับนักท่องเที่ยวต่างชาติ | 디픽넷\" />",
+      "replace": "<meta name=\"twitter:title\" content=\"Korea Grand Sale 2027 — 53 วัน สิทธิประโยชน์ | DPick.net\" />"
+     },
+     {
+      "field": "twitter:description",
+      "find": "<meta name=\"twitter:description\" content=\"Korea Grand Sale 2027 จัดขึ้นตั้งแต่วันที่ 23 ธันวาคม 2026 ถึง 13 กุมภาพันธ์ 2027 รวม 53 วัน สำหรับนักท่องเที่ยวชาวต่างชาติ ดูสิทธิประโยชน์ด้านเที่ยวบิน ที่พัก ช้อปปิ้ง อาหาร ความงาม และกิจกรรม รวมถึงเวลาเปิดของ Welcome Center ที่เมียงดง\" />",
+      "replace": "<meta name=\"twitter:description\" content=\"Korea Grand Sale 2027 จัด 23 ธ.ค. 2026–13 ก.พ. 2027 รวม 53 วัน: สิทธิประโยชน์เที่ยวบิน ที่พัก ช้อปปิ้ง อาหาร ความงาม และ Welcome Center เมียงดง\" />"
+     }
+    ],
+    "note": "제목·설명 모두 재작성 / og·twitter 메타도 같은 값으로 동기화"
+   },
+   {
+    "slug": "calc/living-cost",
+    "url": "https://dpick.net/th/calc/living-cost",
+    "role": "calculator-guide",
+    "before": {
+     "title": "ค่าครองชีพเกาหลี 2026 — เงินเดือน ประกันสังคม ค่าเช่า ค่าส่งเงิน | 디픽넷",
+     "titleLen": 70,
+     "titleGraphemes": 58,
+     "description": "คำนวณค่าครองชีพต่อเดือนในเกาหลีจากแหล่งทางการ ณ วันที่ 21 ธันวาคม 2026: ค่าแรงขั้นต่ำ 2,156,880 วอน ประกันสังคม 4 ประเภท ค่าไฟ แก๊ส ค่าน้ำ ค่าเช่าห้องในโซล และค่าธรรมเนียมโอนเงินกลับไทย",
+     "descLen": 185,
+     "descGraphemes": 158,
+     "ogTitle": "ค่าครองชีพเกาหลี 2026 — เงินเดือน ประกันสังคม ค่าเช่า ค่าส่งเงิน | 디픽넷",
+     "ogTitleLen": 70,
+     "ogDescLen": 185,
+     "brandSuffix": "| 디픽넷",
+     "descEndsWithEllipsis": false
+    },
+    "after": {
+     "title": "ค่าครองชีพเกาหลี 2026 — เงินเดือน ค่าเช่า โอน | DPick.net",
+     "titleLen": 57,
+     "titleGraphemes": 50,
+     "description": "คำนวณค่าครองชีพต่อเดือนในเกาหลี (ณ 21 ธ.ค. 2026): ค่าแรงขั้นต่ำ 2,156,880 วอน ประกันสังคม 4 ประเภท ค่าไฟ แก๊ส น้ำ ค่าเช่าโซล และค่าธรรมเนียมโอนเงินกลับไทย",
+     "descLen": 154,
+     "descGraphemes": 134,
+     "ogTitle": "ค่าครองชีพเกาหลี 2026 — เงินเดือน ค่าเช่า โอน | DPick.net",
+     "ogTitleLen": 57,
+     "titleDelta": 13,
+     "descDelta": 31,
+     "brandSuffix": "| DPick.net",
+     "descEndsWithEllipsis": false
+    },
+    "changed": true,
+    "changedFields": [
+     "title",
+     "description",
+     "og:title",
+     "og:description",
+     "twitter:title",
+     "twitter:description"
+    ],
+    "htmlReplacements": [
+     {
+      "field": "title",
+      "find": "<title>ค่าครองชีพเกาหลี 2026 — เงินเดือน ประกันสังคม ค่าเช่า ค่าส่งเงิน | 디픽넷</title>",
+      "replace": "<title>ค่าครองชีพเกาหลี 2026 — เงินเดือน ค่าเช่า โอน | DPick.net</title>"
+     },
+     {
+      "field": "description",
+      "find": "<meta name=\"description\" content=\"คำนวณค่าครองชีพต่อเดือนในเกาหลีจากแหล่งทางการ ณ วันที่ 21 ธันวาคม 2026: ค่าแรงขั้นต่ำ 2,156,880 วอน ประกันสังคม 4 ประเภท ค่าไฟ แก๊ส ค่าน้ำ ค่าเช่าห้องในโซล และค่าธรรมเนียมโอนเงินกลับไทย\" />",
+      "replace": "<meta name=\"description\" content=\"คำนวณค่าครองชีพต่อเดือนในเกาหลี (ณ 21 ธ.ค. 2026): ค่าแรงขั้นต่ำ 2,156,880 วอน ประกันสังคม 4 ประเภท ค่าไฟ แก๊ส น้ำ ค่าเช่าโซล และค่าธรรมเนียมโอนเงินกลับไทย\" />"
+     },
+     {
+      "field": "og:title",
+      "find": "<meta property=\"og:title\" content=\"ค่าครองชีพเกาหลี 2026 — เงินเดือน ประกันสังคม ค่าเช่า ค่าส่งเงิน | 디픽넷\" />",
+      "replace": "<meta property=\"og:title\" content=\"ค่าครองชีพเกาหลี 2026 — เงินเดือน ค่าเช่า โอน | DPick.net\" />"
+     },
+     {
+      "field": "og:description",
+      "find": "<meta property=\"og:description\" content=\"คำนวณค่าครองชีพต่อเดือนในเกาหลีจากแหล่งทางการ ณ วันที่ 21 ธันวาคม 2026: ค่าแรงขั้นต่ำ 2,156,880 วอน ประกันสังคม 4 ประเภท ค่าไฟ แก๊ส ค่าน้ำ ค่าเช่าห้องในโซล และค่าธรรมเนียมโอนเงินกลับไทย\" />",
+      "replace": "<meta property=\"og:description\" content=\"คำนวณค่าครองชีพต่อเดือนในเกาหลี (ณ 21 ธ.ค. 2026): ค่าแรงขั้นต่ำ 2,156,880 วอน ประกันสังคม 4 ประเภท ค่าไฟ แก๊ส น้ำ ค่าเช่าโซล และค่าธรรมเนียมโอนเงินกลับไทย\" />"
+     },
+     {
+      "field": "twitter:title",
+      "find": "<meta name=\"twitter:title\" content=\"ค่าครองชีพเกาหลี 2026 — เงินเดือน ประกันสังคม ค่าเช่า ค่าส่งเงิน | 디픽넷\" />",
+      "replace": "<meta name=\"twitter:title\" content=\"ค่าครองชีพเกาหลี 2026 — เงินเดือน ค่าเช่า โอน | DPick.net\" />"
+     },
+     {
+      "field": "twitter:description",
+      "find": "<meta name=\"twitter:description\" content=\"คำนวณค่าครองชีพต่อเดือนในเกาหลีจากแหล่งทางการ ณ วันที่ 21 ธันวาคม 2026: ค่าแรงขั้นต่ำ 2,156,880 วอน ประกันสังคม 4 ประเภท ค่าไฟ แก๊ส ค่าน้ำ ค่าเช่าห้องในโซล และค่าธรรมเนียมโอนเงินกลับไทย\" />",
+      "replace": "<meta name=\"twitter:description\" content=\"คำนวณค่าครองชีพต่อเดือนในเกาหลี (ณ 21 ธ.ค. 2026): ค่าแรงขั้นต่ำ 2,156,880 วอน ประกันสังคม 4 ประเภท ค่าไฟ แก๊ส น้ำ ค่าเช่าโซล และค่าธรรมเนียมโอนเงินกลับไทย\" />"
+     }
+    ],
+    "note": "제목·설명 모두 재작성 / og·twitter 메타도 같은 값으로 동기화"
+   },
+   {
+    "slug": "articles/korea-housing-acquisition-tax-calculator",
+    "url": "https://dpick.net/th/articles/korea-housing-acquisition-tax-calculator",
+    "role": "article",
+    "before": {
+     "title": "คำนวณภาษีโอนกรรมสิทธิ์บ้านเกาหลี 2569 — อัตรา 1~3% และลดหย่อนบ้านหลังแรก | 디픽넷",
+     "titleLen": 78,
+     "titleGraphemes": 68,
+     "description": "อัตราภาษีโอนกรรมสิทธิ์ที่อยู่อาศัยเกาหลีปี 2569: ไม่เกิน 600 ล้านวอน 1% / 600–900 ล้านวอน (ราคาซื้อ×2 ÷ 300 ล้านวอน − 3)% / เกิน 900 ล้านวอน 3% + ภาษีการศ…",
+     "descLen": 155,
+     "descGraphemes": 133,
+     "ogTitle": "คำนวณภาษีโอนกรรมสิทธิ์บ้านเกาหลี 2569 — อัตรา 1~3% และลดหย่อนบ้านหลังแรก",
+     "ogTitleLen": 72,
+     "ogDescLen": 155,
+     "brandSuffix": "| 디픽넷",
+     "descEndsWithEllipsis": true
+    },
+    "after": {
+     "title": "คำนวณภาษีโอนกรรมสิทธิ์บ้านเกาหลี 2569 | DPick.net",
+     "titleLen": 49,
+     "titleGraphemes": 43,
+     "description": "ภาษีโอนกรรมสิทธิ์ที่อยู่อาศัยเกาหลี 2569: ไม่เกิน 600 ล้านวอน 1%, 600–900 ล้านวอน ขั้นบันได, เกิน 900 ล้านวอน 3%+ภาษีการศึกษาท้องถิ่นและลดหย่อนบ้านหลังแรก",
+     "descLen": 154,
+     "descGraphemes": 127,
+     "ogTitle": "คำนวณภาษีโอนกรรมสิทธิ์บ้านเกาหลี 2569",
+     "ogTitleLen": 37,
+     "titleDelta": 29,
+     "descDelta": 1,
+     "brandSuffix": "| DPick.net",
+     "descEndsWithEllipsis": false
+    },
+    "changed": true,
+    "changedFields": [
+     "title",
+     "description",
+     "og:title",
+     "og:description",
+     "twitter:title",
+     "twitter:description"
+    ],
+    "htmlReplacements": [
+     {
+      "field": "title",
+      "find": "<title>คำนวณภาษีโอนกรรมสิทธิ์บ้านเกาหลี 2569 — อัตรา 1~3% และลดหย่อนบ้านหลังแรก | 디픽넷</title>",
+      "replace": "<title>คำนวณภาษีโอนกรรมสิทธิ์บ้านเกาหลี 2569 | DPick.net</title>"
+     },
+     {
+      "field": "description",
+      "find": "<meta name=\"description\" content=\"อัตราภาษีโอนกรรมสิทธิ์ที่อยู่อาศัยเกาหลีปี 2569: ไม่เกิน 600 ล้านวอน 1% / 600–900 ล้านวอน (ราคาซื้อ×2 ÷ 300 ล้านวอน − 3)% / เกิน 900 ล้านวอน 3% + ภาษีการศ…\" />",
+      "replace": "<meta name=\"description\" content=\"ภาษีโอนกรรมสิทธิ์ที่อยู่อาศัยเกาหลี 2569: ไม่เกิน 600 ล้านวอน 1%, 600–900 ล้านวอน ขั้นบันได, เกิน 900 ล้านวอน 3%+ภาษีการศึกษาท้องถิ่นและลดหย่อนบ้านหลังแรก\" />"
+     },
+     {
+      "field": "og:title",
+      "find": "<meta property=\"og:title\" content=\"คำนวณภาษีโอนกรรมสิทธิ์บ้านเกาหลี 2569 — อัตรา 1~3% และลดหย่อนบ้านหลังแรก\" />",
+      "replace": "<meta property=\"og:title\" content=\"คำนวณภาษีโอนกรรมสิทธิ์บ้านเกาหลี 2569\" />"
+     },
+     {
+      "field": "og:description",
+      "find": "<meta property=\"og:description\" content=\"อัตราภาษีโอนกรรมสิทธิ์ที่อยู่อาศัยเกาหลีปี 2569: ไม่เกิน 600 ล้านวอน 1% / 600–900 ล้านวอน (ราคาซื้อ×2 ÷ 300 ล้านวอน − 3)% / เกิน 900 ล้านวอน 3% + ภาษีการศ…\" />",
+      "replace": "<meta property=\"og:description\" content=\"ภาษีโอนกรรมสิทธิ์ที่อยู่อาศัยเกาหลี 2569: ไม่เกิน 600 ล้านวอน 1%, 600–900 ล้านวอน ขั้นบันได, เกิน 900 ล้านวอน 3%+ภาษีการศึกษาท้องถิ่นและลดหย่อนบ้านหลังแรก\" />"
+     },
+     {
+      "field": "twitter:title",
+      "find": "<meta name=\"twitter:title\" content=\"คำนวณภาษีโอนกรรมสิทธิ์บ้านเกาหลี 2569 — อัตรา 1~3% และลดหย่อนบ้านหลังแรก\" />",
+      "replace": "<meta name=\"twitter:title\" content=\"คำนวณภาษีโอนกรรมสิทธิ์บ้านเกาหลี 2569\" />"
+     },
+     {
+      "field": "twitter:description",
+      "find": "<meta name=\"twitter:description\" content=\"อัตราภาษีโอนกรรมสิทธิ์ที่อยู่อาศัยเกาหลีปี 2569: ไม่เกิน 600 ล้านวอน 1% / 600–900 ล้านวอน (ราคาซื้อ×2 ÷ 300 ล้านวอน − 3)% / เกิน 900 ล้านวอน 3% + ภาษีการศ…\" />",
+      "replace": "<meta name=\"twitter:description\" content=\"ภาษีโอนกรรมสิทธิ์ที่อยู่อาศัยเกาหลี 2569: ไม่เกิน 600 ล้านวอน 1%, 600–900 ล้านวอน ขั้นบันได, เกิน 900 ล้านวอน 3%+ภาษีการศึกษาท้องถิ่นและลดหย่อนบ้านหลังแรก\" />"
+     }
+    ],
+    "note": "제목·설명 모두 재작성 / og:title·twitter:title은 기존 패턴대로 브랜드 접미를 뺀 제목(아티클 규칙)"
+   },
+   {
+    "slug": "articles/korea-severance-pay-minimum-wage-calculator",
+    "url": "https://dpick.net/th/articles/korea-severance-pay-minimum-wage-calculator",
+    "role": "article",
+    "before": {
+     "title": "คำนวณเงินชดเชย เกาหลี (퇴직금) + ค่าจ้างขั้นต่ำ 2569 และค่าจ้างวันหยุดรายสัปดาห์ | 디픽넷",
+     "titleLen": 83,
+     "titleGraphemes": 70,
+     "description": "ค่าจ้างขั้นต่ำเกาหลีปี 2569 = 10,320 วอน/ชั่วโมง (คำนวณเดือน 209 ชั่วโมง) ค่าจ้างวันหยุดรายสัปดาห์ และสูตรเงินชดเชย (퇴직금): ค่าจ้างเฉลี่ย × 30 วัน × (จำนวน…",
+     "descLen": 155,
+     "descGraphemes": 130,
+     "ogTitle": "คำนวณเงินชดเชย เกาหลี (퇴직금) + ค่าจ้างขั้นต่ำ 2569 และค่าจ้างวันหยุดรายสัปดาห์",
+     "ogTitleLen": 77,
+     "ogDescLen": 155,
+     "brandSuffix": "| 디픽넷",
+     "descEndsWithEllipsis": true
+    },
+    "after": {
+     "title": "เงินชดเชย + ค่าจ้างขั้นต่ำเกาหลี 2569 | DPick.net",
+     "titleLen": 49,
+     "titleGraphemes": 42,
+     "description": "ค่าจ้างขั้นต่ำเกาหลี 2569 = 10,320 วอน/ชั่วโมง (209 ชั่วโมง = 2,156,880 วอน) ค่าจ้างวันหยุดรายสัปดาห์ เงินชดเชย = ค่าจ้างเฉลี่ย × 30 วัน × (วันทำงาน ÷ 365)",
+     "descLen": 155,
+     "descGraphemes": 132,
+     "ogTitle": "เงินชดเชย + ค่าจ้างขั้นต่ำเกาหลี 2569",
+     "ogTitleLen": 37,
+     "titleDelta": 34,
+     "descDelta": 0,
+     "brandSuffix": "| DPick.net",
+     "descEndsWithEllipsis": false
+    },
+    "changed": true,
+    "changedFields": [
+     "title",
+     "description",
+     "og:title",
+     "og:description",
+     "twitter:title",
+     "twitter:description"
+    ],
+    "htmlReplacements": [
+     {
+      "field": "title",
+      "find": "<title>คำนวณเงินชดเชย เกาหลี (퇴직금) + ค่าจ้างขั้นต่ำ 2569 และค่าจ้างวันหยุดรายสัปดาห์ | 디픽넷</title>",
+      "replace": "<title>เงินชดเชย + ค่าจ้างขั้นต่ำเกาหลี 2569 | DPick.net</title>"
+     },
+     {
+      "field": "description",
+      "find": "<meta name=\"description\" content=\"ค่าจ้างขั้นต่ำเกาหลีปี 2569 = 10,320 วอน/ชั่วโมง (คำนวณเดือน 209 ชั่วโมง) ค่าจ้างวันหยุดรายสัปดาห์ และสูตรเงินชดเชย (퇴직금): ค่าจ้างเฉลี่ย × 30 วัน × (จำนวน…\" />",
+      "replace": "<meta name=\"description\" content=\"ค่าจ้างขั้นต่ำเกาหลี 2569 = 10,320 วอน/ชั่วโมง (209 ชั่วโมง = 2,156,880 วอน) ค่าจ้างวันหยุดรายสัปดาห์ เงินชดเชย = ค่าจ้างเฉลี่ย × 30 วัน × (วันทำงาน ÷ 365)\" />"
+     },
+     {
+      "field": "og:title",
+      "find": "<meta property=\"og:title\" content=\"คำนวณเงินชดเชย เกาหลี (퇴직금) + ค่าจ้างขั้นต่ำ 2569 และค่าจ้างวันหยุดรายสัปดาห์\" />",
+      "replace": "<meta property=\"og:title\" content=\"เงินชดเชย + ค่าจ้างขั้นต่ำเกาหลี 2569\" />"
+     },
+     {
+      "field": "og:description",
+      "find": "<meta property=\"og:description\" content=\"ค่าจ้างขั้นต่ำเกาหลีปี 2569 = 10,320 วอน/ชั่วโมง (คำนวณเดือน 209 ชั่วโมง) ค่าจ้างวันหยุดรายสัปดาห์ และสูตรเงินชดเชย (퇴직금): ค่าจ้างเฉลี่ย × 30 วัน × (จำนวน…\" />",
+      "replace": "<meta property=\"og:description\" content=\"ค่าจ้างขั้นต่ำเกาหลี 2569 = 10,320 วอน/ชั่วโมง (209 ชั่วโมง = 2,156,880 วอน) ค่าจ้างวันหยุดรายสัปดาห์ เงินชดเชย = ค่าจ้างเฉลี่ย × 30 วัน × (วันทำงาน ÷ 365)\" />"
+     },
+     {
+      "field": "twitter:title",
+      "find": "<meta name=\"twitter:title\" content=\"คำนวณเงินชดเชย เกาหลี (퇴직금) + ค่าจ้างขั้นต่ำ 2569 และค่าจ้างวันหยุดรายสัปดาห์\" />",
+      "replace": "<meta name=\"twitter:title\" content=\"เงินชดเชย + ค่าจ้างขั้นต่ำเกาหลี 2569\" />"
+     },
+     {
+      "field": "twitter:description",
+      "find": "<meta name=\"twitter:description\" content=\"ค่าจ้างขั้นต่ำเกาหลีปี 2569 = 10,320 วอน/ชั่วโมง (คำนวณเดือน 209 ชั่วโมง) ค่าจ้างวันหยุดรายสัปดาห์ และสูตรเงินชดเชย (퇴직금): ค่าจ้างเฉลี่ย × 30 วัน × (จำนวน…\" />",
+      "replace": "<meta name=\"twitter:description\" content=\"ค่าจ้างขั้นต่ำเกาหลี 2569 = 10,320 วอน/ชั่วโมง (209 ชั่วโมง = 2,156,880 วอน) ค่าจ้างวันหยุดรายสัปดาห์ เงินชดเชย = ค่าจ้างเฉลี่ย × 30 วัน × (วันทำงาน ÷ 365)\" />"
+     }
+    ],
+    "note": "제목·설명 모두 재작성 / og:title·twitter:title은 기존 패턴대로 브랜드 접미를 뺀 제목(아티클 규칙)"
+   },
+   {
+    "slug": "articles/osaka-amazing-pass-guide",
+    "url": "https://dpick.net/th/articles/osaka-amazing-pass-guide",
+    "role": "article",
+    "before": {
+     "title": "บัตร Osaka Amazing Pass วิธีใช้ + แพลนเที่ยวโอซาก้า 1 วัน | 디픽넷",
+     "titleLen": 63,
+     "titleGraphemes": 55,
+     "description": "บัตร Osaka Amazing Pass คืออะไร ใช้ยังไง ราคาอ้างอิง USD 20.30 และแพลน 1 วัน: ปราสาทโอซาก้า → โดทงโบริ → Harukas 300 (ราคาอ้างอิง ณ 20 ธ.ค. 2569)",
+     "descLen": 145,
+     "descGraphemes": 134,
+     "ogTitle": "บัตร Osaka Amazing Pass วิธีใช้ + แพลนเที่ยวโอซาก้า 1 วัน",
+     "ogTitleLen": 57,
+     "ogDescLen": 145,
+     "brandSuffix": "| 디픽넷",
+     "descEndsWithEllipsis": false
+    },
+    "after": {
+     "title": "บัตร Osaka Amazing Pass วิธีใช้ + แผน 1 วัน | DPick.net",
+     "titleLen": 55,
+     "titleGraphemes": 50,
+     "description": "บัตร Osaka Amazing Pass คืออะไร ใช้ยังไง ราคาอ้างอิง USD 20.30 และแพลน 1 วัน: ปราสาทโอซาก้า → โดทงโบริ → Harukas 300 (ราคาอ้างอิง ณ 20 ธ.ค. 2569)",
+     "descLen": 145,
+     "descGraphemes": 134,
+     "ogTitle": "บัตร Osaka Amazing Pass วิธีใช้ + แผน 1 วัน",
+     "ogTitleLen": 43,
+     "titleDelta": 8,
+     "descDelta": 0,
+     "brandSuffix": "| DPick.net",
+     "descEndsWithEllipsis": false
+    },
+    "changed": true,
+    "changedFields": [
+     "title",
+     "og:title",
+     "twitter:title"
+    ],
+    "htmlReplacements": [
+     {
+      "field": "title",
+      "find": "<title>บัตร Osaka Amazing Pass วิธีใช้ + แพลนเที่ยวโอซาก้า 1 วัน | 디픽넷</title>",
+      "replace": "<title>บัตร Osaka Amazing Pass วิธีใช้ + แผน 1 วัน | DPick.net</title>"
+     },
+     {
+      "field": "og:title",
+      "find": "<meta property=\"og:title\" content=\"บัตร Osaka Amazing Pass วิธีใช้ + แพลนเที่ยวโอซาก้า 1 วัน\" />",
+      "replace": "<meta property=\"og:title\" content=\"บัตร Osaka Amazing Pass วิธีใช้ + แผน 1 วัน\" />"
+     },
+     {
+      "field": "twitter:title",
+      "find": "<meta name=\"twitter:title\" content=\"บัตร Osaka Amazing Pass วิธีใช้ + แพลนเที่ยวโอซาก้า 1 วัน\" />",
+      "replace": "<meta name=\"twitter:title\" content=\"บัตร Osaka Amazing Pass วิธีใช้ + แผน 1 วัน\" />"
+     }
+    ],
+    "note": "제목만 재작성(설명은 153자 완결 문장으로 기준 이내 — 유지) / og:title·twitter:title은 기존 패턴대로 브랜드 접미를 뺀 제목(아티클 규칙)"
+   },
+   {
+    "slug": "articles/bangkok-hotel-chaophraya-dinner-cruise",
+    "url": "https://dpick.net/th/articles/bangkok-hotel-chaophraya-dinner-cruise",
+    "role": "article",
+    "before": {
+     "title": "โรงแรมกรุงเทพราคาถูก + ล่องเรือดินเนอร์เจ้าพระยา: แพลนเที่ยวกรุงเทพ 1 วัน | 디픽넷",
+     "titleLen": 79,
+     "titleGraphemes": 68,
+     "description": "เปรียบเทียบทำเลโรงแรมกรุงเทพ ราคาอ้างอิงล่องเรือดินเนอร์เจ้าพระยา และแพลน 1 วัน: พระบรมมหาราชวัง–วัดพระแก้ว–สปา–ล่องเรือ (ราคาอ้างอิง ณ 20 ธ.ค. 2569)",
+     "descLen": 149,
+     "descGraphemes": 131,
+     "ogTitle": "โรงแรมกรุงเทพราคาถูก + ล่องเรือดินเนอร์เจ้าพระยา: แพลนเที่ยวกรุงเทพ 1 วัน",
+     "ogTitleLen": 73,
+     "ogDescLen": 149,
+     "brandSuffix": "| 디픽넷",
+     "descEndsWithEllipsis": false
+    },
+    "after": {
+     "title": "โรงแรมกรุงเทพ + ล่องเรือดินเนอร์เจ้าพระยา 1 วัน | DPick.net",
+     "titleLen": 59,
+     "titleGraphemes": 52,
+     "description": "เปรียบเทียบทำเลโรงแรมกรุงเทพ ราคาอ้างอิงล่องเรือดินเนอร์เจ้าพระยา และแพลน 1 วัน: พระบรมมหาราชวัง–วัดพระแก้ว–สปา–ล่องเรือ (ราคาอ้างอิง ณ 20 ธ.ค. 2569)",
+     "descLen": 149,
+     "descGraphemes": 131,
+     "ogTitle": "โรงแรมกรุงเทพ + ล่องเรือดินเนอร์เจ้าพระยา 1 วัน",
+     "ogTitleLen": 47,
+     "titleDelta": 20,
+     "descDelta": 0,
+     "brandSuffix": "| DPick.net",
+     "descEndsWithEllipsis": false
+    },
+    "changed": true,
+    "changedFields": [
+     "title",
+     "og:title",
+     "twitter:title"
+    ],
+    "htmlReplacements": [
+     {
+      "field": "title",
+      "find": "<title>โรงแรมกรุงเทพราคาถูก + ล่องเรือดินเนอร์เจ้าพระยา: แพลนเที่ยวกรุงเทพ 1 วัน | 디픽넷</title>",
+      "replace": "<title>โรงแรมกรุงเทพ + ล่องเรือดินเนอร์เจ้าพระยา 1 วัน | DPick.net</title>"
+     },
+     {
+      "field": "og:title",
+      "find": "<meta property=\"og:title\" content=\"โรงแรมกรุงเทพราคาถูก + ล่องเรือดินเนอร์เจ้าพระยา: แพลนเที่ยวกรุงเทพ 1 วัน\" />",
+      "replace": "<meta property=\"og:title\" content=\"โรงแรมกรุงเทพ + ล่องเรือดินเนอร์เจ้าพระยา 1 วัน\" />"
+     },
+     {
+      "field": "twitter:title",
+      "find": "<meta name=\"twitter:title\" content=\"โรงแรมกรุงเทพราคาถูก + ล่องเรือดินเนอร์เจ้าพระยา: แพลนเที่ยวกรุงเทพ 1 วัน\" />",
+      "replace": "<meta name=\"twitter:title\" content=\"โรงแรมกรุงเทพ + ล่องเรือดินเนอร์เจ้าพระยา 1 วัน\" />"
+     }
+    ],
+    "note": "제목만 재작성(설명은 153자 완결 문장으로 기준 이내 — 유지) / og:title·twitter:title은 기존 패턴대로 브랜드 접미를 뺀 제목(아티클 규칙)"
+   },
+   {
+    "slug": "articles/korea-online-shopping-foreigner-checklist",
+    "url": "https://dpick.net/th/articles/korea-online-shopping-foreigner-checklist",
+    "role": "article",
+    "before": {
+     "title": "ช้อป Coupang และ Lotte On ในเกาหลีแบบคนต่างชาติ: เช็ก 220V, KC, การชำระเงิน และการจัดส่งก่อนกดสั่ง | 디픽넷",
+     "titleLen": 104,
+     "titleGraphemes": 93,
+     "description": "ช้อป Coupang และ Lotte On ในเกาหลี: เช็กปลั๊ก 220V 60Hz แบบ C/F, เครื่องหมาย KC, การยืนยันตัวตนและวิธีชำระเงิน, การจัดส่งในเกาหลี และวิธีอ่านราคา 최대혜택가 พร…",
+     "descLen": 155,
+     "descGraphemes": 136,
+     "ogTitle": "ช้อป Coupang และ Lotte On ในเกาหลีแบบคนต่างชาติ: เช็ก 220V, KC, การชำระเงิน และการจัดส่งก่อนกดสั่ง",
+     "ogTitleLen": 98,
+     "ogDescLen": 155,
+     "brandSuffix": "| 디픽넷",
+     "descEndsWithEllipsis": true
+    },
+    "after": {
+     "title": "ช้อป Coupang·Lotte On ในเกาหลี: 220V KC | DPick.net",
+     "titleLen": 51,
+     "titleGraphemes": 49,
+     "description": "ช้อป Coupang และ Lotte On ในเกาหลี: ปลั๊ก 220V 60Hz แบบ C/F เครื่องหมาย KC การยืนยันตัวตน วิธีชำระเงิน การจัดส่ง และวิธีอ่านราคาส่วนลดสูงสุด",
+     "descLen": 140,
+     "descGraphemes": 120,
+     "ogTitle": "ช้อป Coupang·Lotte On ในเกาหลี: 220V KC",
+     "ogTitleLen": 39,
+     "titleDelta": 53,
+     "descDelta": 15,
+     "brandSuffix": "| DPick.net",
+     "descEndsWithEllipsis": false
+    },
+    "changed": true,
+    "changedFields": [
+     "title",
+     "description",
+     "og:title",
+     "og:description",
+     "twitter:title",
+     "twitter:description"
+    ],
+    "htmlReplacements": [
+     {
+      "field": "title",
+      "find": "<title>ช้อป Coupang และ Lotte On ในเกาหลีแบบคนต่างชาติ: เช็ก 220V, KC, การชำระเงิน และการจัดส่งก่อนกดสั่ง | 디픽넷</title>",
+      "replace": "<title>ช้อป Coupang·Lotte On ในเกาหลี: 220V KC | DPick.net</title>"
+     },
+     {
+      "field": "description",
+      "find": "<meta name=\"description\" content=\"ช้อป Coupang และ Lotte On ในเกาหลี: เช็กปลั๊ก 220V 60Hz แบบ C/F, เครื่องหมาย KC, การยืนยันตัวตนและวิธีชำระเงิน, การจัดส่งในเกาหลี และวิธีอ่านราคา 최대혜택가 พร…\" />",
+      "replace": "<meta name=\"description\" content=\"ช้อป Coupang และ Lotte On ในเกาหลี: ปลั๊ก 220V 60Hz แบบ C/F เครื่องหมาย KC การยืนยันตัวตน วิธีชำระเงิน การจัดส่ง และวิธีอ่านราคาส่วนลดสูงสุด\" />"
+     },
+     {
+      "field": "og:title",
+      "find": "<meta property=\"og:title\" content=\"ช้อป Coupang และ Lotte On ในเกาหลีแบบคนต่างชาติ: เช็ก 220V, KC, การชำระเงิน และการจัดส่งก่อนกดสั่ง\" />",
+      "replace": "<meta property=\"og:title\" content=\"ช้อป Coupang·Lotte On ในเกาหลี: 220V KC\" />"
+     },
+     {
+      "field": "og:description",
+      "find": "<meta property=\"og:description\" content=\"ช้อป Coupang และ Lotte On ในเกาหลี: เช็กปลั๊ก 220V 60Hz แบบ C/F, เครื่องหมาย KC, การยืนยันตัวตนและวิธีชำระเงิน, การจัดส่งในเกาหลี และวิธีอ่านราคา 최대혜택가 พร…\" />",
+      "replace": "<meta property=\"og:description\" content=\"ช้อป Coupang และ Lotte On ในเกาหลี: ปลั๊ก 220V 60Hz แบบ C/F เครื่องหมาย KC การยืนยันตัวตน วิธีชำระเงิน การจัดส่ง และวิธีอ่านราคาส่วนลดสูงสุด\" />"
+     },
+     {
+      "field": "twitter:title",
+      "find": "<meta name=\"twitter:title\" content=\"ช้อป Coupang และ Lotte On ในเกาหลีแบบคนต่างชาติ: เช็ก 220V, KC, การชำระเงิน และการจัดส่งก่อนกดสั่ง\" />",
+      "replace": "<meta name=\"twitter:title\" content=\"ช้อป Coupang·Lotte On ในเกาหลี: 220V KC\" />"
+     },
+     {
+      "field": "twitter:description",
+      "find": "<meta name=\"twitter:description\" content=\"ช้อป Coupang และ Lotte On ในเกาหลี: เช็กปลั๊ก 220V 60Hz แบบ C/F, เครื่องหมาย KC, การยืนยันตัวตนและวิธีชำระเงิน, การจัดส่งในเกาหลี และวิธีอ่านราคา 최대혜택가 พร…\" />",
+      "replace": "<meta name=\"twitter:description\" content=\"ช้อป Coupang และ Lotte On ในเกาหลี: ปลั๊ก 220V 60Hz แบบ C/F เครื่องหมาย KC การยืนยันตัวตน วิธีชำระเงิน การจัดส่ง และวิธีอ่านราคาส่วนลดสูงสุด\" />"
+     }
+    ],
+    "note": "제목·설명 모두 재작성 / og:title·twitter:title은 기존 패턴대로 브랜드 접미를 뺀 제목(아티클 규칙)"
+   },
+   {
+    "slug": "articles/bangkok-trip-checklist-hotel-cruise-esim",
+    "url": "https://dpick.net/th/articles/bangkok-trip-checklist-hotel-cruise-esim",
+    "role": "article",
+    "before": {
+     "title": "เช็กอีกรอบก่อนไปกรุงเทพฯ: จองโรงแรม ล่องเรือดินเนอร์เจ้าพระยา และ eSIM ให้ครบในที่เดียว | 디픽넷",
+     "titleLen": 93,
+     "titleGraphemes": 80,
+     "description": "เช็กอีกรอบก่อนไปกรุงเทพฯ: โรงแรม (Agoda) ล่องเรือดินเนอร์เจ้าพระยา + ทัวร์พระบรมมหาราชวัง (Klook) และ eSIM 5GB/7 วัน (Airalo) ราคาอ้างอิง ณ 20 ธ.ค. 2569 ร…",
+     "descLen": 155,
+     "descGraphemes": 140,
+     "ogTitle": "เช็กอีกรอบก่อนไปกรุงเทพฯ: จองโรงแรม ล่องเรือดินเนอร์เจ้าพระยา และ eSIM ให้ครบในที่เดียว",
+     "ogTitleLen": 87,
+     "ogDescLen": 155,
+     "brandSuffix": "| 디픽넷",
+     "descEndsWithEllipsis": true
+    },
+    "after": {
+     "title": "เช็กอีกรอบก่อนไปกรุงเทพฯ: โรงแรม เรือ eSIM | DPick.net",
+     "titleLen": 54,
+     "titleGraphemes": 49,
+     "description": "เช็กอีกรอบก่อนไปกรุงเทพฯ: โรงแรม (Agoda) ล่องเรือดินเนอร์เจ้าพระยา ทัวร์พระบรมมหาราชวัง (Klook) eSIM ไทย 5GB/7 วัน (Airalo) รวม USD 66.84 (20 ธ.ค. 2569)",
+     "descLen": 152,
+     "descGraphemes": 139,
+     "ogTitle": "เช็กอีกรอบก่อนไปกรุงเทพฯ: โรงแรม เรือ eSIM",
+     "ogTitleLen": 42,
+     "titleDelta": 39,
+     "descDelta": 3,
+     "brandSuffix": "| DPick.net",
+     "descEndsWithEllipsis": false
+    },
+    "changed": true,
+    "changedFields": [
+     "title",
+     "description",
+     "og:title",
+     "og:description",
+     "twitter:title",
+     "twitter:description"
+    ],
+    "htmlReplacements": [
+     {
+      "field": "title",
+      "find": "<title>เช็กอีกรอบก่อนไปกรุงเทพฯ: จองโรงแรม ล่องเรือดินเนอร์เจ้าพระยา และ eSIM ให้ครบในที่เดียว | 디픽넷</title>",
+      "replace": "<title>เช็กอีกรอบก่อนไปกรุงเทพฯ: โรงแรม เรือ eSIM | DPick.net</title>"
+     },
+     {
+      "field": "description",
+      "find": "<meta name=\"description\" content=\"เช็กอีกรอบก่อนไปกรุงเทพฯ: โรงแรม (Agoda) ล่องเรือดินเนอร์เจ้าพระยา + ทัวร์พระบรมมหาราชวัง (Klook) และ eSIM 5GB/7 วัน (Airalo) ราคาอ้างอิง ณ 20 ธ.ค. 2569 ร…\" />",
+      "replace": "<meta name=\"description\" content=\"เช็กอีกรอบก่อนไปกรุงเทพฯ: โรงแรม (Agoda) ล่องเรือดินเนอร์เจ้าพระยา ทัวร์พระบรมมหาราชวัง (Klook) eSIM ไทย 5GB/7 วัน (Airalo) รวม USD 66.84 (20 ธ.ค. 2569)\" />"
+     },
+     {
+      "field": "og:title",
+      "find": "<meta property=\"og:title\" content=\"เช็กอีกรอบก่อนไปกรุงเทพฯ: จองโรงแรม ล่องเรือดินเนอร์เจ้าพระยา และ eSIM ให้ครบในที่เดียว\" />",
+      "replace": "<meta property=\"og:title\" content=\"เช็กอีกรอบก่อนไปกรุงเทพฯ: โรงแรม เรือ eSIM\" />"
+     },
+     {
+      "field": "og:description",
+      "find": "<meta property=\"og:description\" content=\"เช็กอีกรอบก่อนไปกรุงเทพฯ: โรงแรม (Agoda) ล่องเรือดินเนอร์เจ้าพระยา + ทัวร์พระบรมมหาราชวัง (Klook) และ eSIM 5GB/7 วัน (Airalo) ราคาอ้างอิง ณ 20 ธ.ค. 2569 ร…\" />",
+      "replace": "<meta property=\"og:description\" content=\"เช็กอีกรอบก่อนไปกรุงเทพฯ: โรงแรม (Agoda) ล่องเรือดินเนอร์เจ้าพระยา ทัวร์พระบรมมหาราชวัง (Klook) eSIM ไทย 5GB/7 วัน (Airalo) รวม USD 66.84 (20 ธ.ค. 2569)\" />"
+     },
+     {
+      "field": "twitter:title",
+      "find": "<meta name=\"twitter:title\" content=\"เช็กอีกรอบก่อนไปกรุงเทพฯ: จองโรงแรม ล่องเรือดินเนอร์เจ้าพระยา และ eSIM ให้ครบในที่เดียว\" />",
+      "replace": "<meta name=\"twitter:title\" content=\"เช็กอีกรอบก่อนไปกรุงเทพฯ: โรงแรม เรือ eSIM\" />"
+     },
+     {
+      "field": "twitter:description",
+      "find": "<meta name=\"twitter:description\" content=\"เช็กอีกรอบก่อนไปกรุงเทพฯ: โรงแรม (Agoda) ล่องเรือดินเนอร์เจ้าพระยา + ทัวร์พระบรมมหาราชวัง (Klook) และ eSIM 5GB/7 วัน (Airalo) ราคาอ้างอิง ณ 20 ธ.ค. 2569 ร…\" />",
+      "replace": "<meta name=\"twitter:description\" content=\"เช็กอีกรอบก่อนไปกรุงเทพฯ: โรงแรม (Agoda) ล่องเรือดินเนอร์เจ้าพระยา ทัวร์พระบรมมหาราชวัง (Klook) eSIM ไทย 5GB/7 วัน (Airalo) รวม USD 66.84 (20 ธ.ค. 2569)\" />"
+     }
+    ],
+    "note": "제목·설명 모두 재작성 / og:title·twitter:title은 기존 패턴대로 브랜드 접미를 뺀 제목(아티클 규칙)"
+   },
+   {
+    "slug": "articles/korea-net-salary-severance-calculator-2026",
+    "url": "https://dpick.net/th/articles/korea-net-salary-severance-calculator-2026",
+    "role": "article",
+    "before": {
+     "title": "เงินเดือนสุทธิเกาหลี 2569 + เงินชดเชยการออกจากงาน (퇴직금): วิธีคำนวณประกันสังคมและภาษี | 디픽넷",
+     "titleLen": 90,
+     "titleGraphemes": 79,
+     "description": "เงินเดือนสุทธิเกาหลี 2569 และเงินชดเชยการออกจากงาน (퇴직금): อัตราประกันสังคม 4 ประเภท NPS 4.75% ประกันสุขภาพ 3.595% ภาษีเงินได้ ตัวอย่างเงินเดือน 50 ล้านวอน…",
+     "descLen": 155,
+     "descGraphemes": 136,
+     "ogTitle": "เงินเดือนสุทธิเกาหลี 2569 + เงินชดเชยการออกจากงาน (퇴직금): วิธีคำนวณประกันสังคมและภาษี",
+     "ogTitleLen": 84,
+     "ogDescLen": 155,
+     "brandSuffix": "| 디픽넷",
+     "descEndsWithEllipsis": true
+    },
+    "after": {
+     "title": "เงินเดือนสุทธิเกาหลี 2569 + เงินชดเชยออกจากงาน | DPick.net",
+     "titleLen": 58,
+     "titleGraphemes": 52,
+     "description": "เงินเดือนสุทธิเกาหลี 2569 และเงินชดเชยออกจากงาน: ประกันสังคม 4 ประเภท NPS 4.75% สุขภาพ 3.595% ภาษีเงินได้ เงินเดือน 50 ล้านวอนเหลือประมาณ 3,533,169 วอน",
+     "descLen": 151,
+     "descGraphemes": 135,
+     "ogTitle": "เงินเดือนสุทธิเกาหลี 2569 + เงินชดเชยออกจากงาน",
+     "ogTitleLen": 46,
+     "titleDelta": 32,
+     "descDelta": 4,
+     "brandSuffix": "| DPick.net",
+     "descEndsWithEllipsis": false
+    },
+    "changed": true,
+    "changedFields": [
+     "title",
+     "description",
+     "og:title",
+     "og:description",
+     "twitter:title",
+     "twitter:description"
+    ],
+    "htmlReplacements": [
+     {
+      "field": "title",
+      "find": "<title>เงินเดือนสุทธิเกาหลี 2569 + เงินชดเชยการออกจากงาน (퇴직금): วิธีคำนวณประกันสังคมและภาษี | 디픽넷</title>",
+      "replace": "<title>เงินเดือนสุทธิเกาหลี 2569 + เงินชดเชยออกจากงาน | DPick.net</title>"
+     },
+     {
+      "field": "description",
+      "find": "<meta name=\"description\" content=\"เงินเดือนสุทธิเกาหลี 2569 และเงินชดเชยการออกจากงาน (퇴직금): อัตราประกันสังคม 4 ประเภท NPS 4.75% ประกันสุขภาพ 3.595% ภาษีเงินได้ ตัวอย่างเงินเดือน 50 ล้านวอน…\" />",
+      "replace": "<meta name=\"description\" content=\"เงินเดือนสุทธิเกาหลี 2569 และเงินชดเชยออกจากงาน: ประกันสังคม 4 ประเภท NPS 4.75% สุขภาพ 3.595% ภาษีเงินได้ เงินเดือน 50 ล้านวอนเหลือประมาณ 3,533,169 วอน\" />"
+     },
+     {
+      "field": "og:title",
+      "find": "<meta property=\"og:title\" content=\"เงินเดือนสุทธิเกาหลี 2569 + เงินชดเชยการออกจากงาน (퇴직금): วิธีคำนวณประกันสังคมและภาษี\" />",
+      "replace": "<meta property=\"og:title\" content=\"เงินเดือนสุทธิเกาหลี 2569 + เงินชดเชยออกจากงาน\" />"
+     },
+     {
+      "field": "og:description",
+      "find": "<meta property=\"og:description\" content=\"เงินเดือนสุทธิเกาหลี 2569 และเงินชดเชยการออกจากงาน (퇴직금): อัตราประกันสังคม 4 ประเภท NPS 4.75% ประกันสุขภาพ 3.595% ภาษีเงินได้ ตัวอย่างเงินเดือน 50 ล้านวอน…\" />",
+      "replace": "<meta property=\"og:description\" content=\"เงินเดือนสุทธิเกาหลี 2569 และเงินชดเชยออกจากงาน: ประกันสังคม 4 ประเภท NPS 4.75% สุขภาพ 3.595% ภาษีเงินได้ เงินเดือน 50 ล้านวอนเหลือประมาณ 3,533,169 วอน\" />"
+     },
+     {
+      "field": "twitter:title",
+      "find": "<meta name=\"twitter:title\" content=\"เงินเดือนสุทธิเกาหลี 2569 + เงินชดเชยการออกจากงาน (퇴직금): วิธีคำนวณประกันสังคมและภาษี\" />",
+      "replace": "<meta name=\"twitter:title\" content=\"เงินเดือนสุทธิเกาหลี 2569 + เงินชดเชยออกจากงาน\" />"
+     },
+     {
+      "field": "twitter:description",
+      "find": "<meta name=\"twitter:description\" content=\"เงินเดือนสุทธิเกาหลี 2569 และเงินชดเชยการออกจากงาน (퇴직금): อัตราประกันสังคม 4 ประเภท NPS 4.75% ประกันสุขภาพ 3.595% ภาษีเงินได้ ตัวอย่างเงินเดือน 50 ล้านวอน…\" />",
+      "replace": "<meta name=\"twitter:description\" content=\"เงินเดือนสุทธิเกาหลี 2569 และเงินชดเชยออกจากงาน: ประกันสังคม 4 ประเภท NPS 4.75% สุขภาพ 3.595% ภาษีเงินได้ เงินเดือน 50 ล้านวอนเหลือประมาณ 3,533,169 วอน\" />"
+     }
+    ],
+    "note": "제목·설명 모두 재작성 / og:title·twitter:title은 기존 패턴대로 브랜드 접미를 뺀 제목(아티클 규칙)"
+   },
+   {
+    "slug": "pickle/fcn9p2ht3qdn",
+    "url": "https://dpick.net/th/pickle/fcn9p2ht3qdn",
+    "role": "pickle-invite",
+    "before": {
+     "title": "ลิงก์เชิญ Pickle — ผู้ช่วย AI ส่วนตัว จัดการธุระประจำวัน",
+     "titleLen": 56,
+     "titleGraphemes": 45,
+     "description": "Pickle (พิกเคิล) คือผู้ช่วย AI ส่วนตัวที่สั่งงานด้วยคำพูดและช่วยจัดธุระประจำวันให้คุณ สมัครผ่านลิงก์เชิญนี้ ทั้งผู้เชิญและผู้สมัครได้ตั๋วรีเซ็ตแบบเต็ม",
+     "descLen": 150,
+     "descGraphemes": 109,
+     "ogTitle": "ลิงก์เชิญ Pickle — ผู้ช่วย AI ส่วนตัว จัดการธุระประจำวัน",
+     "ogTitleLen": 56,
+     "ogDescLen": 150,
+     "brandSuffix": null,
+     "descEndsWithEllipsis": false
+    },
+    "after": null,
+    "changed": false,
+    "note": "title 51~59자·description 142~150자로 이미 기준 이내(접미 없음 유지, P2-1 pickle 예외 규칙). 변경 없음."
+   },
+   {
+    "slug": "pickle/wnf8f434xm4n",
+    "url": "https://dpick.net/th/pickle/wnf8f434xm4n",
+    "role": "pickle-invite",
+    "before": {
+     "title": "ลิงก์เชิญ Pickle — AI ช่วยเที่ยวและใช้ชีวิตในเกาหลี",
+     "titleLen": 51,
+     "titleGraphemes": 41,
+     "description": "เมื่อภาษาในเกาหลีขวางหน้า ถามเป็นภาษาของคุณได้เลย Pickle ช่วยวางแผนเที่ยวและยืนยันการจอง สมัครผ่านลิงก์เชิญนี้ ทั้งสองฝ่ายได้ตั๋วรีเซ็ตแบบเต็ม",
+     "descLen": 142,
+     "descGraphemes": 114,
+     "ogTitle": "ลิงก์เชิญ Pickle — AI ช่วยเที่ยวและใช้ชีวิตในเกาหลี",
+     "ogTitleLen": 51,
+     "ogDescLen": 142,
+     "brandSuffix": null,
+     "descEndsWithEllipsis": false
+    },
+    "after": null,
+    "changed": false,
+    "note": "title 51~59자·description 142~150자로 이미 기준 이내(접미 없음 유지, P2-1 pickle 예외 규칙). 변경 없음."
+   },
+   {
+    "slug": "pickle/fztwtr6bv69n",
+    "url": "https://dpick.net/th/pickle/fztwtr6bv69n",
+    "role": "pickle-invite",
+    "before": {
+     "title": "ลิงก์เชิญ Pickle — พาร์ตเนอร์ AI บรีฟเช้าและกิจวัตรประจำวัน",
+     "titleLen": 59,
+     "titleGraphemes": 49,
+     "description": "Pickle ส่งบรีฟสามบรรทัดเรื่องอากาศ ตาราง และอัตราแลกเปลี่ยนตามเวลาที่คุณตั้ง และดูแลกิจวัตรซ้ำๆ สมัครผ่านลิงก์เชิญนี้ ทั้งสองฝ่ายได้ตั๋วรีเซ็ตแบบเต็ม",
+     "descLen": 149,
+     "descGraphemes": 116,
+     "ogTitle": "ลิงก์เชิญ Pickle — พาร์ตเนอร์ AI บรีฟเช้าและกิจวัตรประจำวัน",
+     "ogTitleLen": 59,
+     "ogDescLen": 149,
+     "brandSuffix": null,
+     "descEndsWithEllipsis": false
+    },
+    "after": null,
+    "changed": false,
+    "note": "title 51~59자·description 142~150자로 이미 기준 이내(접미 없음 유지, P2-1 pickle 예외 규칙). 변경 없음."
+   }
+  ],
+  "jsonLdImageFix": {
+   "note": "브리프 1의 \"Article JSON-LD image 이중 경로 404\" 실측. /th/ 5개 페이지(가이드 4 + living-cost)에서 Article.image 2개씩 총 10 URL이 404다. 같은 슬러그의 ko·en 10개 페이지에도 같은 이중 경로가 있어 합계 15개 페이지·30 URL이 같은 버그다(ko/en 패치는 이 팩 범위 밖, 생성기 수정 권장).",
+   "affectedThPages": 5,
+   "affectedThImageUrls": 10,
+   "affectedKoEnPages": 10,
+   "affectedKoEnImageUrls": 20,
+   "rootCauseGuess": "JSON-LD image 조립 시 base(\"/assets/img/articles/\") + article.image(\"assets/img/…\")를 결합하는데 image 필드가 이미 \"assets/img/…\"로 시작해 경로가 중복됨. HTML <img>·og:image는 단일 경로.",
+   "items": [
+    {
+     "slug": "start-korea",
+     "url": "https://dpick.net/th/start-korea",
+     "jsonLdPath": "Article.image (JSON-LD @graph Article)",
+     "before": "\"image\": [\"https://dpick.net/assets/img/articles/assets/img/dpick-money-20261221-startkorea-01a.webp\", \"https://dpick.net/assets/img/articles/assets/img/dpick-money-20261221-startkorea-01b.webp\"]",
+     "after": "\"image\": [\"https://dpick.net/assets/img/articles/dpick-money-20261221-startkorea-01a.webp\", \"https://dpick.net/assets/img/articles/dpick-money-20261221-startkorea-01b.webp\"]",
+     "beforeUrls": [
+      "https://dpick.net/assets/img/articles/assets/img/dpick-money-20261221-startkorea-01a.webp",
+      "https://dpick.net/assets/img/articles/assets/img/dpick-money-20261221-startkorea-01b.webp"
+     ],
+     "afterUrls": [
+      "https://dpick.net/assets/img/articles/dpick-money-20261221-startkorea-01a.webp",
+      "https://dpick.net/assets/img/articles/dpick-money-20261221-startkorea-01b.webp"
+     ],
+     "beforeStatus": 404,
+     "afterStatus": 200,
+     "ogImage": "https://dpick.net/assets/img/articles/dpick-money-20261221-startkorea-01a.webp",
+     "note": "og:image는 이미 단일 경로(200). JSON-LD만 경로가 한 번 더 붙어(/assets/img/articles/assets/img/…) 404. 아래 find→replace 1회 치환으로 2개 URL 모두 200이 된다.",
+     "afterStatusChecked": {
+      "https://dpick.net/assets/img/articles/dpick-money-20261221-startkorea-01a.webp": 200,
+      "https://dpick.net/assets/img/articles/dpick-money-20261221-startkorea-01b.webp": 200
+     },
+     "beforeStatusChecked": {
+      "https://dpick.net/assets/img/articles/assets/img/dpick-money-20261221-startkorea-01a.webp": 404,
+      "https://dpick.net/assets/img/articles/assets/img/dpick-money-20261221-startkorea-01b.webp": 404
+     }
+    },
+    {
+     "slug": "incheon-airport-to-seoul",
+     "url": "https://dpick.net/th/incheon-airport-to-seoul",
+     "jsonLdPath": "Article.image (JSON-LD @graph Article)",
+     "before": "\"image\": [\"https://dpick.net/assets/img/articles/assets/img/dpick-inbound-20261223-airportseoul-01a.webp\", \"https://dpick.net/assets/img/articles/assets/img/dpick-inbound-20261223-airportseoul-01b.webp\"]",
+     "after": "\"image\": [\"https://dpick.net/assets/img/articles/dpick-inbound-20261223-airportseoul-01a.webp\", \"https://dpick.net/assets/img/articles/dpick-inbound-20261223-airportseoul-01b.webp\"]",
+     "beforeUrls": [
+      "https://dpick.net/assets/img/articles/assets/img/dpick-inbound-20261223-airportseoul-01a.webp",
+      "https://dpick.net/assets/img/articles/assets/img/dpick-inbound-20261223-airportseoul-01b.webp"
+     ],
+     "afterUrls": [
+      "https://dpick.net/assets/img/articles/dpick-inbound-20261223-airportseoul-01a.webp",
+      "https://dpick.net/assets/img/articles/dpick-inbound-20261223-airportseoul-01b.webp"
+     ],
+     "beforeStatus": 404,
+     "afterStatus": 200,
+     "ogImage": "https://dpick.net/assets/img/articles/dpick-inbound-20261223-airportseoul-01a.webp",
+     "note": "og:image는 이미 단일 경로(200). JSON-LD만 경로가 한 번 더 붙어(/assets/img/articles/assets/img/…) 404. 아래 find→replace 1회 치환으로 2개 URL 모두 200이 된다.",
+     "afterStatusChecked": {
+      "https://dpick.net/assets/img/articles/dpick-inbound-20261223-airportseoul-01a.webp": 200,
+      "https://dpick.net/assets/img/articles/dpick-inbound-20261223-airportseoul-01b.webp": 200
+     },
+     "beforeStatusChecked": {
+      "https://dpick.net/assets/img/articles/assets/img/dpick-inbound-20261223-airportseoul-01a.webp": 404,
+      "https://dpick.net/assets/img/articles/assets/img/dpick-inbound-20261223-airportseoul-01b.webp": 404
+     }
+    },
+    {
+     "slug": "korea-convenience-store-guide",
+     "url": "https://dpick.net/th/korea-convenience-store-guide",
+     "jsonLdPath": "Article.image (JSON-LD @graph Article)",
+     "before": "\"image\": [\"https://dpick.net/assets/img/articles/assets/img/dpick-inbound-20261223-convenience-01a.webp\", \"https://dpick.net/assets/img/articles/assets/img/dpick-inbound-20261223-convenience-01b.webp\"]",
+     "after": "\"image\": [\"https://dpick.net/assets/img/articles/dpick-inbound-20261223-convenience-01a.webp\", \"https://dpick.net/assets/img/articles/dpick-inbound-20261223-convenience-01b.webp\"]",
+     "beforeUrls": [
+      "https://dpick.net/assets/img/articles/assets/img/dpick-inbound-20261223-convenience-01a.webp",
+      "https://dpick.net/assets/img/articles/assets/img/dpick-inbound-20261223-convenience-01b.webp"
+     ],
+     "afterUrls": [
+      "https://dpick.net/assets/img/articles/dpick-inbound-20261223-convenience-01a.webp",
+      "https://dpick.net/assets/img/articles/dpick-inbound-20261223-convenience-01b.webp"
+     ],
+     "beforeStatus": 404,
+     "afterStatus": 200,
+     "ogImage": "https://dpick.net/assets/img/articles/dpick-inbound-20261223-convenience-01a.webp",
+     "note": "og:image는 이미 단일 경로(200). JSON-LD만 경로가 한 번 더 붙어(/assets/img/articles/assets/img/…) 404. 아래 find→replace 1회 치환으로 2개 URL 모두 200이 된다.",
+     "afterStatusChecked": {
+      "https://dpick.net/assets/img/articles/dpick-inbound-20261223-convenience-01a.webp": 200,
+      "https://dpick.net/assets/img/articles/dpick-inbound-20261223-convenience-01b.webp": 200
+     },
+     "beforeStatusChecked": {
+      "https://dpick.net/assets/img/articles/assets/img/dpick-inbound-20261223-convenience-01a.webp": 404,
+      "https://dpick.net/assets/img/articles/assets/img/dpick-inbound-20261223-convenience-01b.webp": 404
+     }
+    },
+    {
+     "slug": "korea-shopping-tax-refund",
+     "url": "https://dpick.net/th/korea-shopping-tax-refund",
+     "jsonLdPath": "Article.image (JSON-LD @graph Article)",
+     "before": "\"image\": [\"https://dpick.net/assets/img/articles/assets/img/dpick-inbound-20261223-taxrefund-01a.webp\", \"https://dpick.net/assets/img/articles/assets/img/dpick-inbound-20261223-taxrefund-01b.webp\"]",
+     "after": "\"image\": [\"https://dpick.net/assets/img/articles/dpick-inbound-20261223-taxrefund-01a.webp\", \"https://dpick.net/assets/img/articles/dpick-inbound-20261223-taxrefund-01b.webp\"]",
+     "beforeUrls": [
+      "https://dpick.net/assets/img/articles/assets/img/dpick-inbound-20261223-taxrefund-01a.webp",
+      "https://dpick.net/assets/img/articles/assets/img/dpick-inbound-20261223-taxrefund-01b.webp"
+     ],
+     "afterUrls": [
+      "https://dpick.net/assets/img/articles/dpick-inbound-20261223-taxrefund-01a.webp",
+      "https://dpick.net/assets/img/articles/dpick-inbound-20261223-taxrefund-01b.webp"
+     ],
+     "beforeStatus": 404,
+     "afterStatus": 200,
+     "ogImage": "https://dpick.net/assets/img/articles/dpick-inbound-20261223-taxrefund-01a.webp",
+     "note": "og:image는 이미 단일 경로(200). JSON-LD만 경로가 한 번 더 붙어(/assets/img/articles/assets/img/…) 404. 아래 find→replace 1회 치환으로 2개 URL 모두 200이 된다.",
+     "afterStatusChecked": {
+      "https://dpick.net/assets/img/articles/dpick-inbound-20261223-taxrefund-01a.webp": 200,
+      "https://dpick.net/assets/img/articles/dpick-inbound-20261223-taxrefund-01b.webp": 200
+     },
+     "beforeStatusChecked": {
+      "https://dpick.net/assets/img/articles/assets/img/dpick-inbound-20261223-taxrefund-01a.webp": 404,
+      "https://dpick.net/assets/img/articles/assets/img/dpick-inbound-20261223-taxrefund-01b.webp": 404
+     }
+    },
+    {
+     "slug": "calc/living-cost",
+     "url": "https://dpick.net/th/calc/living-cost",
+     "jsonLdPath": "Article.image (JSON-LD @graph Article)",
+     "before": "\"image\": [\"https://dpick.net/assets/img/articles/assets/img/dpick-money-20261221-livingcost-01a.webp\", \"https://dpick.net/assets/img/articles/assets/img/dpick-money-20261221-livingcost-01b.webp\"]",
+     "after": "\"image\": [\"https://dpick.net/assets/img/articles/dpick-money-20261221-livingcost-01a.webp\", \"https://dpick.net/assets/img/articles/dpick-money-20261221-livingcost-01b.webp\"]",
+     "beforeUrls": [
+      "https://dpick.net/assets/img/articles/assets/img/dpick-money-20261221-livingcost-01a.webp",
+      "https://dpick.net/assets/img/articles/assets/img/dpick-money-20261221-livingcost-01b.webp"
+     ],
+     "afterUrls": [
+      "https://dpick.net/assets/img/articles/dpick-money-20261221-livingcost-01a.webp",
+      "https://dpick.net/assets/img/articles/dpick-money-20261221-livingcost-01b.webp"
+     ],
+     "beforeStatus": 404,
+     "afterStatus": 200,
+     "ogImage": "https://dpick.net/assets/img/articles/dpick-money-20261221-livingcost-01a.webp",
+     "note": "og:image는 이미 단일 경로(200). JSON-LD만 경로가 한 번 더 붙어(/assets/img/articles/assets/img/…) 404. 아래 find→replace 1회 치환으로 2개 URL 모두 200이 된다.",
+     "afterStatusChecked": {
+      "https://dpick.net/assets/img/articles/dpick-money-20261221-livingcost-01a.webp": 200,
+      "https://dpick.net/assets/img/articles/dpick-money-20261221-livingcost-01b.webp": 200
+     },
+     "beforeStatusChecked": {
+      "https://dpick.net/assets/img/articles/assets/img/dpick-money-20261221-livingcost-01a.webp": 404,
+      "https://dpick.net/assets/img/articles/assets/img/dpick-money-20261221-livingcost-01b.webp": 404
+     }
+    }
+   ]
+  },
+  "mpLangbar": {
+   "note": "감사 P2-3(홈 언어 전환 UI 없음) + P1-1. 실측 2027-01-01: /th/ 홈·아티클 7편·그랜드세일에는 mp-langbar가 없고, 가이드 8 + living-cost 9개에는 있다(ko·th·en 3링크, th에 aria-current). 그랜드세일은 전용 header.lang-tabs(ko/th/en)를 따로 갖는다. 기존 가이드 langbar는 손대지 않는다.",
+   "home": {
+    "targetUrl": "https://dpick.net/th/",
+    "presentBefore": false,
+    "insertAfter": "<main id=\"main\">",
+    "langbarHtml": "<nav class=\"mp-langbar\" aria-label=\"เลือกภาษา\"><a href=\"/\" hreflang=\"ko\" lang=\"ko\">한국어</a><a href=\"/en/\" hreflang=\"en\" lang=\"en\">English</a><a href=\"/ja/\" hreflang=\"ja\" lang=\"ja\">日本語</a><a href=\"/zh/\" hreflang=\"zh\" lang=\"zh-CN\">中文</a><a href=\"/th/\" hreflang=\"th\" lang=\"th\" aria-current=\"page\">ไทย</a><a href=\"/lo/\" hreflang=\"lo\" lang=\"lo\">ລາວ</a><a href=\"/km/\" hreflang=\"km\" lang=\"km\">ខ្មែរ</a><a href=\"/fr/\" hreflang=\"fr\" lang=\"fr\">Français</a><a href=\"/ru/\" hreflang=\"ru\" lang=\"ru\">Русский</a><a href=\"/vi/\" hreflang=\"vi\" lang=\"vi\">Tiếng Việt</a><a href=\"/mn/\" hreflang=\"mn\" lang=\"mn\">Монгол</a></nav>",
+    "alternates": [
+     "ko",
+     "en",
+     "ja",
+     "zh",
+     "th",
+     "lo",
+     "km",
+     "fr",
+     "ru",
+     "vi",
+     "mn"
+    ],
+    "note": "홈 hreflang 11개 언어(ko·en·ja·zh·th·lo·km·fr·ru·vi·mn)와 같은 순서·같은 라벨. th에 aria-current=\"page\"."
+   },
+   "guidePagesExisting": [
+    {
+     "slug": "esim-korea",
+     "url": "https://dpick.net/th/esim-korea",
+     "present": true,
+     "html": "<nav class=\"mp-langbar\" aria-label=\"เลือกภาษา\"><a href=\"/esim-korea\" hreflang=\"ko\" lang=\"ko\">한국어</a><a href=\"/th/esim-korea\" hreflang=\"th\" lang=\"th\" aria-current=\"page\">ไทย</a><a href=\"/en/esim-korea\" hreflang=\"en\" lang=\"en\">English</a></nav>"
+    },
+    {
+     "slug": "korea-transport",
+     "url": "https://dpick.net/th/korea-transport",
+     "present": true,
+     "html": "<nav class=\"mp-langbar\" aria-label=\"เลือกภาษา\"><a href=\"/korea-transport\" hreflang=\"ko\" lang=\"ko\">한국어</a><a href=\"/th/korea-transport\" hreflang=\"th\" lang=\"th\" aria-current=\"page\">ไทย</a><a href=\"/en/korea-transport\" hreflang=\"en\" lang=\"en\">English</a></nav>"
+    },
+    {
+     "slug": "korea-travel-insurance",
+     "url": "https://dpick.net/th/korea-travel-insurance",
+     "present": true,
+     "html": "<nav class=\"mp-langbar\" aria-label=\"เลือกภาษา\"><a href=\"/korea-travel-insurance\" hreflang=\"ko\" lang=\"ko\">한국어</a><a href=\"/th/korea-travel-insurance\" hreflang=\"th\" lang=\"th\" aria-current=\"page\">ไทย</a><a href=\"/en/korea-travel-insurance\" hreflang=\"en\" lang=\"en\">English</a></nav>"
+    },
+    {
+     "slug": "start-korea",
+     "url": "https://dpick.net/th/start-korea",
+     "present": true,
+     "html": "<nav class=\"mp-langbar\" aria-label=\"เลือกภาษา\"><a href=\"/start-korea\" hreflang=\"ko\" lang=\"ko\">한국어</a><a href=\"/th/start-korea\" hreflang=\"th\" lang=\"th\" aria-current=\"page\">ไทย</a><a href=\"/en/start-korea\" hreflang=\"en\" lang=\"en\">English</a></nav>"
+    },
+    {
+     "slug": "incheon-airport-to-seoul",
+     "url": "https://dpick.net/th/incheon-airport-to-seoul",
+     "present": true,
+     "html": "<nav class=\"mp-langbar\" aria-label=\"เลือกภาษา\"><a href=\"/incheon-airport-to-seoul\" hreflang=\"ko\" lang=\"ko\">한국어</a><a href=\"/th/incheon-airport-to-seoul\" hreflang=\"th\" lang=\"th\" aria-current=\"page\">ไทย</a><a href=\"/en/incheon-airport-to-seoul\" hreflang=\"en\" lang=\"en\">English</a></nav>"
+    },
+    {
+     "slug": "korea-convenience-store-guide",
+     "url": "https://dpick.net/th/korea-convenience-store-guide",
+     "present": true,
+     "html": "<nav class=\"mp-langbar\" aria-label=\"เลือกภาษา\"><a href=\"/korea-convenience-store-guide\" hreflang=\"ko\" lang=\"ko\">한국어</a><a href=\"/th/korea-convenience-store-guide\" hreflang=\"th\" lang=\"th\" aria-current=\"page\">ไทย</a><a href=\"/en/korea-convenience-store-guide\" hreflang=\"en\" lang=\"en\">English</a></nav>"
+    },
+    {
+     "slug": "korea-shopping-tax-refund",
+     "url": "https://dpick.net/th/korea-shopping-tax-refund",
+     "present": true,
+     "html": "<nav class=\"mp-langbar\" aria-label=\"เลือกภาษา\"><a href=\"/korea-shopping-tax-refund\" hreflang=\"ko\" lang=\"ko\">한국어</a><a href=\"/th/korea-shopping-tax-refund\" hreflang=\"th\" lang=\"th\" aria-current=\"page\">ไทย</a><a href=\"/en/korea-shopping-tax-refund\" hreflang=\"en\" lang=\"en\">English</a></nav>"
+    },
+    {
+     "slug": "calc/living-cost",
+     "url": "https://dpick.net/th/calc/living-cost",
+     "present": true,
+     "html": "<nav class=\"mp-langbar\" aria-label=\"เลือกภาษา\"><a href=\"/calc/living-cost\" hreflang=\"ko\" lang=\"ko\">한국어</a><a href=\"/th/calc/living-cost\" hreflang=\"th\" lang=\"th\" aria-current=\"page\">ไทย</a><a href=\"/en/calc/living-cost\" hreflang=\"en\" lang=\"en\">English</a></nav>"
+    }
+   ],
+   "articles": [
+    {
+     "slug": "articles/korea-housing-acquisition-tax-calculator",
+     "url": "https://dpick.net/th/articles/korea-housing-acquisition-tax-calculator",
+     "present": false,
+     "currentHtml": null,
+     "insertAfter": "<div class=\"container art-container\">",
+     "insertAfterOccurrences": 1,
+     "langbarHtml": "<nav class=\"mp-langbar\" aria-label=\"เลือกภาษา\"><a href=\"/th/articles/korea-housing-acquisition-tax-calculator\" hreflang=\"th\" lang=\"th\" aria-current=\"page\">ไทย</a><a href=\"/en/articles/korea-housing-acquisition-tax-calculator\" hreflang=\"en\" lang=\"en\">English</a></nav>",
+     "alternates": [
+      "th",
+      "en"
+     ]
+    },
+    {
+     "slug": "articles/korea-severance-pay-minimum-wage-calculator",
+     "url": "https://dpick.net/th/articles/korea-severance-pay-minimum-wage-calculator",
+     "present": false,
+     "currentHtml": null,
+     "insertAfter": "<div class=\"container art-container\">",
+     "insertAfterOccurrences": 1,
+     "langbarHtml": "<nav class=\"mp-langbar\" aria-label=\"เลือกภาษา\"><a href=\"/th/articles/korea-severance-pay-minimum-wage-calculator\" hreflang=\"th\" lang=\"th\" aria-current=\"page\">ไทย</a><a href=\"/en/articles/korea-severance-pay-minimum-wage-calculator\" hreflang=\"en\" lang=\"en\">English</a></nav>",
+     "alternates": [
+      "th",
+      "en"
+     ]
+    },
+    {
+     "slug": "articles/osaka-amazing-pass-guide",
+     "url": "https://dpick.net/th/articles/osaka-amazing-pass-guide",
+     "present": false,
+     "currentHtml": null,
+     "insertAfter": "<div class=\"container art-container\">",
+     "insertAfterOccurrences": 1,
+     "langbarHtml": "<nav class=\"mp-langbar\" aria-label=\"เลือกภาษา\"><a href=\"/articles/dpick-travel-20261220-02-osaka-amazing-pass\" hreflang=\"ko\" lang=\"ko\">한국어</a><a href=\"/th/articles/osaka-amazing-pass-guide\" hreflang=\"th\" lang=\"th\" aria-current=\"page\">ไทย</a><a href=\"/en/articles/osaka-amazing-pass-guide\" hreflang=\"en\" lang=\"en\">English</a></nav>",
+     "alternates": [
+      "ko",
+      "th",
+      "en"
+     ]
+    },
+    {
+     "slug": "articles/bangkok-hotel-chaophraya-dinner-cruise",
+     "url": "https://dpick.net/th/articles/bangkok-hotel-chaophraya-dinner-cruise",
+     "present": false,
+     "currentHtml": null,
+     "insertAfter": "<div class=\"container art-container\">",
+     "insertAfterOccurrences": 1,
+     "langbarHtml": "<nav class=\"mp-langbar\" aria-label=\"เลือกภาษา\"><a href=\"/articles/dpick-travel-20261220-03-bangkok-chaophraya-cruise\" hreflang=\"ko\" lang=\"ko\">한국어</a><a href=\"/th/articles/bangkok-hotel-chaophraya-dinner-cruise\" hreflang=\"th\" lang=\"th\" aria-current=\"page\">ไทย</a><a href=\"/en/articles/bangkok-hotel-chaophraya-dinner-cruise\" hreflang=\"en\" lang=\"en\">English</a></nav>",
+     "alternates": [
+      "ko",
+      "th",
+      "en"
+     ]
+    },
+    {
+     "slug": "articles/korea-online-shopping-foreigner-checklist",
+     "url": "https://dpick.net/th/articles/korea-online-shopping-foreigner-checklist",
+     "present": false,
+     "currentHtml": null,
+     "insertAfter": "<div class=\"container art-container\">",
+     "insertAfterOccurrences": 1,
+     "langbarHtml": "<nav class=\"mp-langbar\" aria-label=\"เลือกภาษา\"><a href=\"/articles/korea-online-shopping-foreigner-checklist\" hreflang=\"ko\" lang=\"ko\">한국어</a><a href=\"/th/articles/korea-online-shopping-foreigner-checklist\" hreflang=\"th\" lang=\"th\" aria-current=\"page\">ไทย</a><a href=\"/en/articles/korea-online-shopping-foreigner-checklist\" hreflang=\"en\" lang=\"en\">English</a></nav>",
+     "alternates": [
+      "ko",
+      "th",
+      "en"
+     ]
+    },
+    {
+     "slug": "articles/bangkok-trip-checklist-hotel-cruise-esim",
+     "url": "https://dpick.net/th/articles/bangkok-trip-checklist-hotel-cruise-esim",
+     "present": false,
+     "currentHtml": null,
+     "insertAfter": "<div class=\"container art-container\">",
+     "insertAfterOccurrences": 1,
+     "langbarHtml": "<nav class=\"mp-langbar\" aria-label=\"เลือกภาษา\"><a href=\"/articles/bangkok-trip-checklist-hotel-cruise-esim\" hreflang=\"ko\" lang=\"ko\">한국어</a><a href=\"/th/articles/bangkok-trip-checklist-hotel-cruise-esim\" hreflang=\"th\" lang=\"th\" aria-current=\"page\">ไทย</a><a href=\"/en/articles/bangkok-trip-checklist-hotel-cruise-esim\" hreflang=\"en\" lang=\"en\">English</a></nav>",
+     "alternates": [
+      "ko",
+      "th",
+      "en"
+     ]
+    },
+    {
+     "slug": "articles/korea-net-salary-severance-calculator-2026",
+     "url": "https://dpick.net/th/articles/korea-net-salary-severance-calculator-2026",
+     "present": false,
+     "currentHtml": null,
+     "insertAfter": "<div class=\"container art-container\">",
+     "insertAfterOccurrences": 1,
+     "langbarHtml": "<nav class=\"mp-langbar\" aria-label=\"เลือกภาษา\"><a href=\"/articles/korea-net-salary-severance-calculator-2026\" hreflang=\"ko\" lang=\"ko\">한국어</a><a href=\"/th/articles/korea-net-salary-severance-calculator-2026\" hreflang=\"th\" lang=\"th\" aria-current=\"page\">ไทย</a><a href=\"/en/articles/korea-net-salary-severance-calculator-2026\" hreflang=\"en\" lang=\"en\">English</a></nav>",
+     "alternates": [
+      "ko",
+      "th",
+      "en"
+     ]
+    }
+   ],
+   "grandSale": {
+    "slug": "korea-grand-sale-2027",
+    "url": "https://dpick.net/th/korea-grand-sale-2027",
+    "mpLangbarPresent": false,
+    "existingSwitcherHtml": "<nav class=\"lang-tabs\" aria-label=\"Language\"><a href=\"https://dpick.net/korea-grand-sale-2027\">한국어</a><a href=\"https://dpick.net/th/korea-grand-sale-2027\" class=\"is-active\" aria-current=\"page\">ไทย</a><a href=\"https://dpick.net/en/korea-grand-sale-2027\">English</a></nav>",
+    "note": "전용 템플릿 header.lang-tabs가 이미 언어 전환을 제공(ko/th/en, rel/hreflang 속성 없음). mp-langbar를 중복 삽입하지 않고 lang-tabs 링크에 hreflang·lang 속성만 보완하는 것을 권장.",
+    "langTabsSuggested": "<nav class=\"lang-tabs\" aria-label=\"เลือกภาษา\"><a href=\"https://dpick.net/korea-grand-sale-2027\" hreflang=\"ko\" lang=\"ko\">한국어</a><a href=\"https://dpick.net/th/korea-grand-sale-2027\" hreflang=\"th\" lang=\"th\" class=\"is-active\" aria-current=\"page\">ไทย</a><a href=\"https://dpick.net/en/korea-grand-sale-2027\" hreflang=\"en\" lang=\"en\">English</a></nav>"
+   }
+  },
+  "homeHubSection": {
+   "note": "감사 P0-2: 실측 2027-01-01 /th/ 홈은 내부링크 294개 중 /th/ 로컬라이즈 링크가 0개다(가이드 링크는 footer에 한국어 URL로만 존재). <main> 안에 가이드 9개 카드 허브 섹션을 추가한다. 9개 모두 /th/ 200 확인(2027-01-01 04:36 KST).",
+   "placement": "/th/ 홈 — <main id=\"main\"> 안, 마지막 </section>(view-calc) 뒤 · </main> 앞에 삽입",
+   "insertBefore": "</main>",
+   "html": "<section class=\"container th-guide-hub\" id=\"thGuideHub\" aria-labelledby=\"thGuideHubTitle\">\n      <style>\n        #thGuideHub{margin:26px auto 34px;padding:0 16px}\n        #thGuideHub .th-guide-head{display:flex;flex-direction:column;gap:6px;margin-bottom:14px}\n        #thGuideHub h2{font-size:20px;line-height:1.35;margin:0}\n        #thGuideHub .th-guide-desc{font-size:13px;color:var(--muted,#6b7280);margin:0}\n        #thGuideHub .th-guide-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}\n        #thGuideHub .th-guide-card{display:flex;flex-direction:column;gap:4px;padding:16px;border-radius:16px;background:var(--card,#fff);border:1px solid var(--line,#e5e7eb);text-decoration:none;color:inherit}\n        #thGuideHub .th-guide-card strong{font-size:16px;line-height:1.35}\n        #thGuideHub .th-guide-card span{font-size:13px;line-height:1.45;color:var(--muted,#6b7280)}\n      </style>\n      <div class=\"th-guide-head\">\n        <h2 id=\"thGuideHubTitle\">คู่มือท่องเที่ยว·ใช้ชีวิตในเกาหลี</h2>\n        <p class=\"th-guide-desc\">คู่มือภาษาไทยสำหรับเดินทาง ท่องเที่ยว ช้อปปิ้ง และใช้ชีวิตในเกาหลี</p>\n      </div>\n      <div class=\"th-guide-grid\">\n        <a class=\"th-guide-card\" href=\"/th/incheon-airport-to-seoul\"><strong>สนามบินอินชอน → โซล</strong><span>AREX รถบัส แท็กซี่ รถเมล์กลางคืน ตามเวลาที่ถึง</span></a>\n        <a class=\"th-guide-card\" href=\"/th/esim-korea\"><strong>เทียบราคา eSIM เกาหลี</strong><span>Airalo·Ubigi·ซิมสนามบิน ราคา FUP และวิธีติดตั้ง</span></a>\n        <a class=\"th-guide-card\" href=\"/th/korea-convenience-store-guide\"><strong>ร้านสะดวกซื้อเกาหลี</strong><span>CU·GS25·7-Eleven ของที่ซื้อบ่อย T-money คืนภาษีทันที</span></a>\n        <a class=\"th-guide-card\" href=\"/th/korea-shopping-tax-refund\"><strong>ช้อปปิ้ง·ขอคืนภาษีเกาหลี</strong><span>Olive Young ร้านปลอดภาษี เงื่อนไขและวงเงินคืนภาษี</span></a>\n        <a class=\"th-guide-card\" href=\"/th/korea-transport\"><strong>การเดินทาง·บัตรโดยสาร</strong><span>T-money WOWPASS Climate Card และเช่ารถ</span></a>\n        <a class=\"th-guide-card\" href=\"/th/korea-travel-insurance\"><strong>ประกันเดินทางเกาหลี</strong><span>SafetyWing·EKTA และเงื่อนไข NHIS</span></a>\n        <a class=\"th-guide-card\" href=\"/th/start-korea\"><strong>90 วันแรกในเกาหลี</strong><span>ขึ้นทะเบียน เปิดบัญชี มือถือ ประกันสุขภาพ</span></a>\n        <a class=\"th-guide-card\" href=\"/th/korea-grand-sale-2027\"><strong>Korea Grand Sale 2027</strong><span>23 ธ.ค. 2026–13 ก.พ. 2027 รวม 53 วัน</span></a>\n        <a class=\"th-guide-card\" href=\"/th/calc/living-cost\"><strong>คำนวณค่าครองชีพเกาหลี</strong><span>ค่าแรงขั้นต่ำ ประกันสังคม ค่าเช่า ค่าส่งเงิน</span></a>\n      </div>\n    </section>",
+   "cardsHtml": "<a class=\"th-guide-card\" href=\"/th/incheon-airport-to-seoul\"><strong>สนามบินอินชอน → โซล</strong><span>AREX รถบัส แท็กซี่ รถเมล์กลางคืน ตามเวลาที่ถึง</span></a>\n<a class=\"th-guide-card\" href=\"/th/esim-korea\"><strong>เทียบราคา eSIM เกาหลี</strong><span>Airalo·Ubigi·ซิมสนามบิน ราคา FUP และวิธีติดตั้ง</span></a>\n<a class=\"th-guide-card\" href=\"/th/korea-convenience-store-guide\"><strong>ร้านสะดวกซื้อเกาหลี</strong><span>CU·GS25·7-Eleven ของที่ซื้อบ่อย T-money คืนภาษีทันที</span></a>\n<a class=\"th-guide-card\" href=\"/th/korea-shopping-tax-refund\"><strong>ช้อปปิ้ง·ขอคืนภาษีเกาหลี</strong><span>Olive Young ร้านปลอดภาษี เงื่อนไขและวงเงินคืนภาษี</span></a>\n<a class=\"th-guide-card\" href=\"/th/korea-transport\"><strong>การเดินทาง·บัตรโดยสาร</strong><span>T-money WOWPASS Climate Card และเช่ารถ</span></a>\n<a class=\"th-guide-card\" href=\"/th/korea-travel-insurance\"><strong>ประกันเดินทางเกาหลี</strong><span>SafetyWing·EKTA และเงื่อนไข NHIS</span></a>\n<a class=\"th-guide-card\" href=\"/th/start-korea\"><strong>90 วันแรกในเกาหลี</strong><span>ขึ้นทะเบียน เปิดบัญชี มือถือ ประกันสุขภาพ</span></a>\n<a class=\"th-guide-card\" href=\"/th/korea-grand-sale-2027\"><strong>Korea Grand Sale 2027</strong><span>23 ธ.ค. 2026–13 ก.พ. 2027 รวม 53 วัน</span></a>\n<a class=\"th-guide-card\" href=\"/th/calc/living-cost\"><strong>คำนวณค่าครองชีพเกาหลี</strong><span>ค่าแรงขั้นต่ำ ประกันสังคม ค่าเช่า ค่าส่งเงิน</span></a>",
+   "cards": [
+    {
+     "href": "/th/incheon-airport-to-seoul",
+     "title": "สนามบินอินชอน → โซล",
+     "desc": "AREX รถบัส แท็กซี่ รถเมล์กลางคืน ตามเวลาที่ถึง"
+    },
+    {
+     "href": "/th/esim-korea",
+     "title": "เทียบราคา eSIM เกาหลี",
+     "desc": "Airalo·Ubigi·ซิมสนามบิน ราคา FUP และวิธีติดตั้ง"
+    },
+    {
+     "href": "/th/korea-convenience-store-guide",
+     "title": "ร้านสะดวกซื้อเกาหลี",
+     "desc": "CU·GS25·7-Eleven ของที่ซื้อบ่อย T-money คืนภาษีทันที"
+    },
+    {
+     "href": "/th/korea-shopping-tax-refund",
+     "title": "ช้อปปิ้ง·ขอคืนภาษีเกาหลี",
+     "desc": "Olive Young ร้านปลอดภาษี เงื่อนไขและวงเงินคืนภาษี"
+    },
+    {
+     "href": "/th/korea-transport",
+     "title": "การเดินทาง·บัตรโดยสาร",
+     "desc": "T-money WOWPASS Climate Card และเช่ารถ"
+    },
+    {
+     "href": "/th/korea-travel-insurance",
+     "title": "ประกันเดินทางเกาหลี",
+     "desc": "SafetyWing·EKTA และเงื่อนไข NHIS"
+    },
+    {
+     "href": "/th/start-korea",
+     "title": "90 วันแรกในเกาหลี",
+     "desc": "ขึ้นทะเบียน เปิดบัญชี มือถือ ประกันสุขภาพ"
+    },
+    {
+     "href": "/th/korea-grand-sale-2027",
+     "title": "Korea Grand Sale 2027",
+     "desc": "23 ธ.ค. 2026–13 ก.พ. 2027 รวม 53 วัน"
+    },
+    {
+     "href": "/th/calc/living-cost",
+     "title": "คำนวณค่าครองชีพเกาหลี",
+     "desc": "ค่าแรงขั้นต่ำ ประกันสังคม ค่าเช่า ค่าส่งเงิน"
+    }
+   ],
+   "styleNote": "기존 CSS 변수(--card·--line·--muted)를 쓰고 #thGuideHub로 범위를 한정한 <style>을 섹션 안에 포함 — 별도 CSS 배포 없이 붙여넣기만 하면 되는 형태. 사이트 공통 클래스로 옮길 경우 <style> 블록은 제거 가능.",
+   "expectedLinksAfter": {
+    "before": 0,
+    "afterHubCards": 9,
+    "afterLangbar": 1
+   }
+  },
+  "articleTemplateLocalization": {
+   "note": "감사 P1-1: /th/articles/* 7편 <main> 안 breadcrumb·kicker·byline·공유 버튼·이미지 캡션·핵심 요약 라벨이 한국어다(아티클당 main 한국어 토큰 82~258). 로컬라이즈 가이드가 이미 쓰는 태국어 문구(บรรณาธิการ DPick · อ่าน 6 นาที · คัดลอกลิงก์แล้ว · แชร์หน้านี้ · จุดสำคัญ · หน้าแรก DPick)와 같은 말로 맞춘 템플릿 문자열 치환표다. 모든 치환은 아티클 공통 템플릿 문자열이며 7편 모두에 그대로 적용된다.",
+   "commonReplacements": [
+    {
+     "find": "<nav class=\"art-breadcrumb\" aria-label=\"위치\">",
+     "replace": "<nav class=\"art-breadcrumb\" aria-label=\"ตำแหน่งหน้า\">",
+     "label": "breadcrumb aria-label"
+    },
+    {
+     "find": "<a href=\"/\">디픽넷 홈</a>",
+     "replace": "<a href=\"/th/\">หน้าแรก DPick</a>",
+     "label": "breadcrumb 홈 링크(한국어 홈 → /th/)"
+    },
+    {
+     "find": "<a href=\"/original\">디픽매거진</a>",
+     "replace": "<a href=\"/original\">DPick Magazine</a>",
+     "label": "breadcrumb 매거진 라벨"
+    },
+    {
+     "find": "<span class=\"art-kicker\">디픽매거진 · 에디터 직접 작성</span>",
+     "replace": "<span class=\"art-kicker\">DPick Magazine · บรรณาธิการ DPick เขียนเอง</span>",
+     "label": "kicker"
+    },
+    {
+     "find": "<span>에디터 직접 작성</span>",
+     "replace": "<span>บรรณาธิการ DPick</span>",
+     "label": "byline"
+    },
+    {
+     "find": "data-share-copied=\"링크가 복사되었어요\" data-share-failed=\"주소를 복사하지 못했어요. 주소창의 링크를 복사해 주세요.\" aria-label=\"공유하기\"",
+     "replace": "data-share-copied=\"คัดลอกลิงก์แล้ว\" data-share-failed=\"คัดลอกอัตโนมัติไม่สำเร็จ โปรดคัดลอกลิงก์จากแถบที่อยู่\" aria-label=\"แชร์หน้านี้\"",
+     "label": "공유 버튼 데이터·aria(가이드 페이지와 동일 문구)"
+    },
+    {
+     "find": "<span class=\"art-share-label\" data-i18n=\"공유\">공유</span>",
+     "replace": "<span class=\"art-share-label\">แชร์</span>",
+     "label": "공유 라벨"
+    },
+    {
+     "find": "<figcaption class=\"article-img-note\">AI 생성 연출 이미지이며 실제 상품·시설과 다를 수 있습니다</figcaption>",
+     "replace": "<figcaption class=\"article-img-note\">ภาพประกอบเชิงสาธิตที่สร้างด้วย AI อาจต่างจากสินค้า·สถานที่จริง</figcaption>",
+     "label": "AI 이미지 캡션"
+    },
+    {
+     "find": "aria-label=\"핵심 요약\"",
+     "replace": "aria-label=\"สรุปสั้น\"",
+     "label": "요약 박스 aria-label"
+    },
+    {
+     "find": "</svg>핵심 요약</div>",
+     "replace": "</svg>สรุปสั้น</div>",
+     "label": "요약 박스 제목"
+    },
+    {
+     "find": "</svg>핵심 포인트</div>",
+     "replace": "</svg>จุดสำคัญ</div>",
+     "label": "핵심 포인트 제목"
+    },
+    {
+     "find": "aria-label=\"다른 디픽매거진 글\"",
+     "replace": "aria-label=\"บทความ DPick Magazine อื่นๆ\"",
+     "label": "관련 글 섹션 aria-label"
+    },
+    {
+     "find": "</svg>다른 디픽매거진</h2>",
+     "replace": "</svg>DPick Magazine อื่นๆ</h2>",
+     "label": "관련 글 제목"
+    },
+    {
+     "find": ">전체 보기<",
+     "replace": ">ดูทั้งหมด<",
+     "label": "관련 글 전체 보기"
+    },
+    {
+     "find": ">생활꿀팁 글 더 보기<",
+     "replace": ">ดูบทความเคล็ดลับเพิ่มเติม<",
+     "label": "카테고리 더 보기"
+    },
+    {
+     "find": "디픽넷 홈으로 돌아가기",
+     "replace": "กลับหน้าแรก DPick",
+     "label": "하단 뒤로 버튼"
+    },
+    {
+     "find": "href=\"/\"><svg aria-hidden=\"true\"><use href=\"#i-arrow-left\"/></svg>กลับหน้าแรก DPick",
+     "replace": "href=\"/th/\"><svg aria-hidden=\"true\"><use href=\"#i-arrow-left\"/></svg>กลับหน้าแรก DPick",
+     "label": "하단 뒤로 버튼 링크 /th/"
+    },
+    {
+     "find": "디픽매거진 더 보기",
+     "replace": "ดู DPick Magazine เพิ่มเติม",
+     "label": "하단 매거진 더 보기"
+    },
+    {
+     "find": "쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+     "replace": "ในฐานะส่วนหนึ่งของกิจกรรม Coupang Partners เราได้รับค่าคอมมิชชันจากคำสั่งซื้อที่เข้าเงื่อนไข",
+     "label": "쿠팡 파트너스 고지(홈 태국어 문구와 동일)"
+    },
+    {
+     "find": "AI 생성 연출 이미지 — ",
+     "replace": "ภาพประกอบสร้างโดย AI — ",
+     "label": "관련 카드 alt 접두"
+    },
+    {
+     "find": "title=\"쿠팡 고객 관심 기반 추천 배너\"",
+     "replace": "title=\"แบนเนอร์ Coupang แนะนำตามความสนใจของลูกค้า\"",
+     "label": "쿠팡 배너 iframe title(홈 태국어 문구와 동일)"
+    },
+    {
+     "find": "aria-label=\"쿠팡 생활·살림 특가 배너\"",
+     "replace": "aria-label=\"แบนเนอร์ดีล Coupang\"",
+     "label": "쿠팡 배너 aria-label"
+    }
+   ],
+   "regexReplacements": [
+    {
+     "findPattern": ">2026년 (\\d+)월 (\\d+)일 (\\d\\d:\\d\\d)<",
+     "replaceTemplate": ">{d} {mThai} 2026 {time}<",
+     "label": "발행 일시 표기(7편 서로 다름)",
+     "examples": []
+    },
+    {
+     "findPattern": "<span>(\\d+)분 읽기</span>",
+     "replaceTemplate": "<span>อ่าน \\1 นาที</span>",
+     "label": "읽는 시간(가이드와 동일 문구)"
+    },
+    {
+     "findPattern": "<span class=\"orig-card-meta\">(\\d+)분 · ",
+     "replaceTemplate": "<span class=\"orig-card-meta\">\\1 นาที · ",
+     "label": "관련 카드 읽는 시간"
+    }
+   ],
+   "datePerArticle": [
+    {
+     "slug": "articles/korea-housing-acquisition-tax-calculator",
+     "find": ">2026년 12월 21일 00:25</time>",
+     "replace": ">21 ธันวาคม 2026 00:25</time>",
+     "readTimeFind": "<span>6분 읽기</span>",
+     "readTimeReplace": "<span>อ่าน 6 นาที</span>"
+    },
+    {
+     "slug": "articles/korea-severance-pay-minimum-wage-calculator",
+     "find": ">2026년 12월 21일 00:20</time>",
+     "replace": ">21 ธันวาคม 2026 00:20</time>",
+     "readTimeFind": "<span>6분 읽기</span>",
+     "readTimeReplace": "<span>อ่าน 6 นาที</span>"
+    },
+    {
+     "slug": "articles/osaka-amazing-pass-guide",
+     "find": ">2026년 12월 21일 00:10</time>",
+     "replace": ">21 ธันวาคม 2026 00:10</time>",
+     "readTimeFind": "<span>6분 읽기</span>",
+     "readTimeReplace": "<span>อ่าน 6 นาที</span>"
+    },
+    {
+     "slug": "articles/bangkok-hotel-chaophraya-dinner-cruise",
+     "find": ">2026년 12월 21일 00:05</time>",
+     "replace": ">21 ธันวาคม 2026 00:05</time>",
+     "readTimeFind": "<span>6분 읽기</span>",
+     "readTimeReplace": "<span>อ่าน 6 นาที</span>"
+    },
+    {
+     "slug": "articles/korea-online-shopping-foreigner-checklist",
+     "find": ">2026년 12월 21일 00:00</time>",
+     "replace": ">21 ธันวาคม 2026 00:00</time>",
+     "readTimeFind": "<span>9분 읽기</span>",
+     "readTimeReplace": "<span>อ่าน 9 นาที</span>"
+    },
+    {
+     "slug": "articles/bangkok-trip-checklist-hotel-cruise-esim",
+     "find": ">2026년 12월 20일 23:55</time>",
+     "replace": ">20 ธันวาคม 2026 23:55</time>",
+     "readTimeFind": "<span>7분 읽기</span>",
+     "readTimeReplace": "<span>อ่าน 7 นาที</span>"
+    },
+    {
+     "slug": "articles/korea-net-salary-severance-calculator-2026",
+     "find": ">2026년 12월 20일 23:50</time>",
+     "replace": ">20 ธันวาคม 2026 23:50</time>",
+     "readTimeFind": "<span>10분 읽기</span>",
+     "readTimeReplace": "<span>อ่าน 10 นาที</span>"
+    }
+   ],
+   "remainingAfterTemplate": [
+    {
+     "slug": "articles/korea-housing-acquisition-tax-calculator",
+     "mainKoBefore": 82,
+     "mainKoAfterTemplateOnly": 17,
+     "categories": [
+      "본문 속 한국어 용어 병기(퇴직금·최대혜택가·근속연수 등 — 태국어 독자용 주석, 편집 판단)",
+      "CTA 메모·계산기 카드 라벨(articles.json의 ko 필드가 그대로 렌더: 아고다/클룩 제휴 메모, 자체 계산기 라벨)",
+      "관련 카드(다른 디픽매거진)의 한국어 기사 제목·요약(ko 풀에서 가져옴)"
+     ]
+    },
+    {
+     "slug": "articles/korea-severance-pay-minimum-wage-calculator",
+     "mainKoBefore": 119,
+     "mainKoAfterTemplateOnly": 54,
+     "categories": [
+      "본문 속 한국어 용어 병기(퇴직금·최대혜택가·근속연수 등 — 태국어 독자용 주석, 편집 판단)",
+      "CTA 메모·계산기 카드 라벨(articles.json의 ko 필드가 그대로 렌더: 아고다/클룩 제휴 메모, 자체 계산기 라벨)",
+      "관련 카드(다른 디픽매거진)의 한국어 기사 제목·요약(ko 풀에서 가져옴)"
+     ]
+    },
+    {
+     "slug": "articles/osaka-amazing-pass-guide",
+     "mainKoBefore": 86,
+     "mainKoAfterTemplateOnly": 22,
+     "categories": [
+      "본문 속 한국어 용어 병기(퇴직금·최대혜택가·근속연수 등 — 태국어 독자용 주석, 편집 판단)",
+      "CTA 메모·계산기 카드 라벨(articles.json의 ko 필드가 그대로 렌더: 아고다/클룩 제휴 메모, 자체 계산기 라벨)",
+      "관련 카드(다른 디픽매거진)의 한국어 기사 제목·요약(ko 풀에서 가져옴)"
+     ]
+    },
+    {
+     "slug": "articles/bangkok-hotel-chaophraya-dinner-cruise",
+     "mainKoBefore": 92,
+     "mainKoAfterTemplateOnly": 28,
+     "categories": [
+      "본문 속 한국어 용어 병기(퇴직금·최대혜택가·근속연수 등 — 태국어 독자용 주석, 편집 판단)",
+      "CTA 메모·계산기 카드 라벨(articles.json의 ko 필드가 그대로 렌더: 아고다/클룩 제휴 메모, 자체 계산기 라벨)",
+      "관련 카드(다른 디픽매거진)의 한국어 기사 제목·요약(ko 풀에서 가져옴)"
+     ]
+    },
+    {
+     "slug": "articles/korea-online-shopping-foreigner-checklist",
+     "mainKoBefore": 130,
+     "mainKoAfterTemplateOnly": 66,
+     "categories": [
+      "본문 속 한국어 용어 병기(퇴직금·최대혜택가·근속연수 등 — 태국어 독자용 주석, 편집 판단)",
+      "CTA 메모·계산기 카드 라벨(articles.json의 ko 필드가 그대로 렌더: 아고다/클룩 제휴 메모, 자체 계산기 라벨)",
+      "관련 카드(다른 디픽매거진)의 한국어 기사 제목·요약(ko 풀에서 가져옴)"
+     ]
+    },
+    {
+     "slug": "articles/bangkok-trip-checklist-hotel-cruise-esim",
+     "mainKoBefore": 148,
+     "mainKoAfterTemplateOnly": 84,
+     "categories": [
+      "본문 속 한국어 용어 병기(퇴직금·최대혜택가·근속연수 등 — 태국어 독자용 주석, 편집 판단)",
+      "CTA 메모·계산기 카드 라벨(articles.json의 ko 필드가 그대로 렌더: 아고다/클룩 제휴 메모, 자체 계산기 라벨)",
+      "관련 카드(다른 디픽매거진)의 한국어 기사 제목·요약(ko 풀에서 가져옴)"
+     ]
+    },
+    {
+     "slug": "articles/korea-net-salary-severance-calculator-2026",
+     "mainKoBefore": 258,
+     "mainKoAfterTemplateOnly": 194,
+     "categories": [
+      "본문 속 한국어 용어 병기(퇴직금·최대혜택가·근속연수 등 — 태국어 독자용 주석, 편집 판단)",
+      "CTA 메모·계산기 카드 라벨(articles.json의 ko 필드가 그대로 렌더: 아고다/클룩 제휴 메모, 자체 계산기 라벨)",
+      "관련 카드(다른 디픽매거진)의 한국어 기사 제목·요약(ko 풀에서 가져옴)"
+     ]
+    }
+   ]
+  },
+  "hreflangTh": {
+   "note": "감사 P0-1 4종 규칙 중 hreflang=\"th\". 실측 2027-01-01: /th/ 20 URL 전부 자기참조 hreflang=\"th\" 보유, x-default 20/20, 목적지 전부 200(감사 12-31 실측 76/76 200). 이 팩은 hreflang 줄을 새로 넣지 않고(이미 정상) 생성기·템플릿이 유지해야 할 정확한 줄과 페이지별 현재 블록을 기록한다. 신규 /th/ 페이지를 추가할 때는 ko/en 페이지 head에 아래와 같은 th 줄을 함께 넣는다.",
+   "template": "<!-- /th/<slug> 신규 페이지 <head> (ko·en·th 3개 언어 세트 기준) -->\n<link rel=\"alternate\" hreflang=\"ko\" href=\"https://dpick.net/<slug>\" />\n<link rel=\"alternate\" hreflang=\"th\" href=\"https://dpick.net/th/<slug>\" />\n<link rel=\"alternate\" hreflang=\"en\" href=\"https://dpick.net/en/<slug>\" />\n<link rel=\"alternate\" hreflang=\"x-default\" href=\"https://dpick.net/<slug>\" />\n<!-- 기존 ko·en 페이지에도 같은 4줄이 있어야 상호참조 성립(현재 th 가이드 9종은 4줄 완비) -->",
+   "summary": {
+    "pages": 20,
+    "thSelfReference": 20,
+    "totalHreflangLinks": 110,
+    "xDefaultPresent": 20
+   },
+   "anomalies": [
+    {
+     "slug": "articles/korea-housing-acquisition-tax-calculator",
+     "type": "no-ko-alternate",
+     "note": "ko 번역판 없음 — en·th·x-default(en URL) 3줄. 규격 위반 아님."
+    },
+    {
+     "slug": "articles/korea-severance-pay-minimum-wage-calculator",
+     "type": "no-ko-alternate",
+     "note": "ko 번역판 없음 — en·th·x-default(en URL) 3줄. 규격 위반 아님."
+    },
+    {
+     "slug": "articles/osaka-amazing-pass-guide",
+     "type": "ko-alternate-different-slug",
+     "ko": "https://dpick.net/articles/dpick-travel-20261220-02-osaka-amazing-pass",
+     "note": "ko hreflang이 슬러그형이 아닌 원본 slug로 연결됨(둘 다 200 확인)."
+    },
+    {
+     "slug": "articles/bangkok-hotel-chaophraya-dinner-cruise",
+     "type": "ko-alternate-different-slug",
+     "ko": "https://dpick.net/articles/dpick-travel-20261220-03-bangkok-chaophraya-cruise",
+     "note": "ko hreflang이 슬러그형이 아닌 원본 slug로 연결됨(둘 다 200 확인)."
+    }
+   ],
+   "pages": [
+    {
+     "slug": "home",
+     "url": "https://dpick.net/th/",
+     "hreflangCount": 12,
+     "codes": [
+      "ko",
+      "en",
+      "ja",
+      "zh",
+      "th",
+      "lo",
+      "km",
+      "fr",
+      "ru",
+      "vi",
+      "mn"
+     ],
+     "thSelfReference": true,
+     "xDefault": "https://dpick.net/",
+     "thLine": "<link rel=\"alternate\" hreflang=\"th\" href=\"https://dpick.net/th/\" />",
+     "blockHtml": "<link rel=\"alternate\" hreflang=\"ko\" href=\"https://dpick.net/\" />\n<link rel=\"alternate\" hreflang=\"en\" href=\"https://dpick.net/en/\" />\n<link rel=\"alternate\" hreflang=\"ja\" href=\"https://dpick.net/ja/\" />\n<link rel=\"alternate\" hreflang=\"zh\" href=\"https://dpick.net/zh/\" />\n<link rel=\"alternate\" hreflang=\"th\" href=\"https://dpick.net/th/\" />\n<link rel=\"alternate\" hreflang=\"lo\" href=\"https://dpick.net/lo/\" />\n<link rel=\"alternate\" hreflang=\"km\" href=\"https://dpick.net/km/\" />\n<link rel=\"alternate\" hreflang=\"fr\" href=\"https://dpick.net/fr/\" />\n<link rel=\"alternate\" hreflang=\"ru\" href=\"https://dpick.net/ru/\" />\n<link rel=\"alternate\" hreflang=\"vi\" href=\"https://dpick.net/vi/\" />\n<link rel=\"alternate\" hreflang=\"mn\" href=\"https://dpick.net/mn/\" />\n<link rel=\"alternate\" hreflang=\"x-default\" href=\"https://dpick.net/\" />",
+     "ko": "https://dpick.net/",
+     "en": "https://dpick.net/en/"
+    },
+    {
+     "slug": "esim-korea",
+     "url": "https://dpick.net/th/esim-korea",
+     "hreflangCount": 4,
+     "codes": [
+      "ko",
+      "th",
+      "en"
+     ],
+     "thSelfReference": true,
+     "xDefault": "https://dpick.net/esim-korea",
+     "thLine": "<link rel=\"alternate\" hreflang=\"th\" href=\"https://dpick.net/th/esim-korea\" />",
+     "blockHtml": "<link rel=\"alternate\" hreflang=\"ko\" href=\"https://dpick.net/esim-korea\" />\n<link rel=\"alternate\" hreflang=\"th\" href=\"https://dpick.net/th/esim-korea\" />\n<link rel=\"alternate\" hreflang=\"en\" href=\"https://dpick.net/en/esim-korea\" />\n<link rel=\"alternate\" hreflang=\"x-default\" href=\"https://dpick.net/esim-korea\" />",
+     "ko": "https://dpick.net/esim-korea",
+     "en": "https://dpick.net/en/esim-korea"
+    },
+    {
+     "slug": "korea-transport",
+     "url": "https://dpick.net/th/korea-transport",
+     "hreflangCount": 4,
+     "codes": [
+      "ko",
+      "th",
+      "en"
+     ],
+     "thSelfReference": true,
+     "xDefault": "https://dpick.net/korea-transport",
+     "thLine": "<link rel=\"alternate\" hreflang=\"th\" href=\"https://dpick.net/th/korea-transport\" />",
+     "blockHtml": "<link rel=\"alternate\" hreflang=\"ko\" href=\"https://dpick.net/korea-transport\" />\n<link rel=\"alternate\" hreflang=\"th\" href=\"https://dpick.net/th/korea-transport\" />\n<link rel=\"alternate\" hreflang=\"en\" href=\"https://dpick.net/en/korea-transport\" />\n<link rel=\"alternate\" hreflang=\"x-default\" href=\"https://dpick.net/korea-transport\" />",
+     "ko": "https://dpick.net/korea-transport",
+     "en": "https://dpick.net/en/korea-transport"
+    },
+    {
+     "slug": "korea-travel-insurance",
+     "url": "https://dpick.net/th/korea-travel-insurance",
+     "hreflangCount": 4,
+     "codes": [
+      "ko",
+      "th",
+      "en"
+     ],
+     "thSelfReference": true,
+     "xDefault": "https://dpick.net/korea-travel-insurance",
+     "thLine": "<link rel=\"alternate\" hreflang=\"th\" href=\"https://dpick.net/th/korea-travel-insurance\" />",
+     "blockHtml": "<link rel=\"alternate\" hreflang=\"ko\" href=\"https://dpick.net/korea-travel-insurance\" />\n<link rel=\"alternate\" hreflang=\"th\" href=\"https://dpick.net/th/korea-travel-insurance\" />\n<link rel=\"alternate\" hreflang=\"en\" href=\"https://dpick.net/en/korea-travel-insurance\" />\n<link rel=\"alternate\" hreflang=\"x-default\" href=\"https://dpick.net/korea-travel-insurance\" />",
+     "ko": "https://dpick.net/korea-travel-insurance",
+     "en": "https://dpick.net/en/korea-travel-insurance"
+    },
+    {
+     "slug": "start-korea",
+     "url": "https://dpick.net/th/start-korea",
+     "hreflangCount": 4,
+     "codes": [
+      "ko",
+      "th",
+      "en"
+     ],
+     "thSelfReference": true,
+     "xDefault": "https://dpick.net/start-korea",
+     "thLine": "<link rel=\"alternate\" hreflang=\"th\" href=\"https://dpick.net/th/start-korea\" />",
+     "blockHtml": "<link rel=\"alternate\" hreflang=\"ko\" href=\"https://dpick.net/start-korea\" />\n<link rel=\"alternate\" hreflang=\"th\" href=\"https://dpick.net/th/start-korea\" />\n<link rel=\"alternate\" hreflang=\"en\" href=\"https://dpick.net/en/start-korea\" />\n<link rel=\"alternate\" hreflang=\"x-default\" href=\"https://dpick.net/start-korea\" />",
+     "ko": "https://dpick.net/start-korea",
+     "en": "https://dpick.net/en/start-korea"
+    },
+    {
+     "slug": "incheon-airport-to-seoul",
+     "url": "https://dpick.net/th/incheon-airport-to-seoul",
+     "hreflangCount": 4,
+     "codes": [
+      "ko",
+      "th",
+      "en"
+     ],
+     "thSelfReference": true,
+     "xDefault": "https://dpick.net/incheon-airport-to-seoul",
+     "thLine": "<link rel=\"alternate\" hreflang=\"th\" href=\"https://dpick.net/th/incheon-airport-to-seoul\" />",
+     "blockHtml": "<link rel=\"alternate\" hreflang=\"ko\" href=\"https://dpick.net/incheon-airport-to-seoul\" />\n<link rel=\"alternate\" hreflang=\"th\" href=\"https://dpick.net/th/incheon-airport-to-seoul\" />\n<link rel=\"alternate\" hreflang=\"en\" href=\"https://dpick.net/en/incheon-airport-to-seoul\" />\n<link rel=\"alternate\" hreflang=\"x-default\" href=\"https://dpick.net/incheon-airport-to-seoul\" />",
+     "ko": "https://dpick.net/incheon-airport-to-seoul",
+     "en": "https://dpick.net/en/incheon-airport-to-seoul"
+    },
+    {
+     "slug": "korea-convenience-store-guide",
+     "url": "https://dpick.net/th/korea-convenience-store-guide",
+     "hreflangCount": 4,
+     "codes": [
+      "ko",
+      "th",
+      "en"
+     ],
+     "thSelfReference": true,
+     "xDefault": "https://dpick.net/korea-convenience-store-guide",
+     "thLine": "<link rel=\"alternate\" hreflang=\"th\" href=\"https://dpick.net/th/korea-convenience-store-guide\" />",
+     "blockHtml": "<link rel=\"alternate\" hreflang=\"ko\" href=\"https://dpick.net/korea-convenience-store-guide\" />\n<link rel=\"alternate\" hreflang=\"th\" href=\"https://dpick.net/th/korea-convenience-store-guide\" />\n<link rel=\"alternate\" hreflang=\"en\" href=\"https://dpick.net/en/korea-convenience-store-guide\" />\n<link rel=\"alternate\" hreflang=\"x-default\" href=\"https://dpick.net/korea-convenience-store-guide\" />",
+     "ko": "https://dpick.net/korea-convenience-store-guide",
+     "en": "https://dpick.net/en/korea-convenience-store-guide"
+    },
+    {
+     "slug": "korea-shopping-tax-refund",
+     "url": "https://dpick.net/th/korea-shopping-tax-refund",
+     "hreflangCount": 4,
+     "codes": [
+      "ko",
+      "th",
+      "en"
+     ],
+     "thSelfReference": true,
+     "xDefault": "https://dpick.net/korea-shopping-tax-refund",
+     "thLine": "<link rel=\"alternate\" hreflang=\"th\" href=\"https://dpick.net/th/korea-shopping-tax-refund\" />",
+     "blockHtml": "<link rel=\"alternate\" hreflang=\"ko\" href=\"https://dpick.net/korea-shopping-tax-refund\" />\n<link rel=\"alternate\" hreflang=\"th\" href=\"https://dpick.net/th/korea-shopping-tax-refund\" />\n<link rel=\"alternate\" hreflang=\"en\" href=\"https://dpick.net/en/korea-shopping-tax-refund\" />\n<link rel=\"alternate\" hreflang=\"x-default\" href=\"https://dpick.net/korea-shopping-tax-refund\" />",
+     "ko": "https://dpick.net/korea-shopping-tax-refund",
+     "en": "https://dpick.net/en/korea-shopping-tax-refund"
+    },
+    {
+     "slug": "korea-grand-sale-2027",
+     "url": "https://dpick.net/th/korea-grand-sale-2027",
+     "hreflangCount": 4,
+     "codes": [
+      "ko",
+      "th",
+      "en"
+     ],
+     "thSelfReference": true,
+     "xDefault": "https://dpick.net/korea-grand-sale-2027",
+     "thLine": "<link rel=\"alternate\" hreflang=\"th\" href=\"https://dpick.net/th/korea-grand-sale-2027\" />",
+     "blockHtml": "<link rel=\"alternate\" hreflang=\"ko\" href=\"https://dpick.net/korea-grand-sale-2027\" />\n<link rel=\"alternate\" hreflang=\"th\" href=\"https://dpick.net/th/korea-grand-sale-2027\" />\n<link rel=\"alternate\" hreflang=\"en\" href=\"https://dpick.net/en/korea-grand-sale-2027\" />\n<link rel=\"alternate\" hreflang=\"x-default\" href=\"https://dpick.net/korea-grand-sale-2027\" />",
+     "ko": "https://dpick.net/korea-grand-sale-2027",
+     "en": "https://dpick.net/en/korea-grand-sale-2027"
+    },
+    {
+     "slug": "calc/living-cost",
+     "url": "https://dpick.net/th/calc/living-cost",
+     "hreflangCount": 4,
+     "codes": [
+      "ko",
+      "th",
+      "en"
+     ],
+     "thSelfReference": true,
+     "xDefault": "https://dpick.net/calc/living-cost",
+     "thLine": "<link rel=\"alternate\" hreflang=\"th\" href=\"https://dpick.net/th/calc/living-cost\" />",
+     "blockHtml": "<link rel=\"alternate\" hreflang=\"ko\" href=\"https://dpick.net/calc/living-cost\" />\n<link rel=\"alternate\" hreflang=\"th\" href=\"https://dpick.net/th/calc/living-cost\" />\n<link rel=\"alternate\" hreflang=\"en\" href=\"https://dpick.net/en/calc/living-cost\" />\n<link rel=\"alternate\" hreflang=\"x-default\" href=\"https://dpick.net/calc/living-cost\" />",
+     "ko": "https://dpick.net/calc/living-cost",
+     "en": "https://dpick.net/en/calc/living-cost"
+    },
+    {
+     "slug": "articles/korea-housing-acquisition-tax-calculator",
+     "url": "https://dpick.net/th/articles/korea-housing-acquisition-tax-calculator",
+     "hreflangCount": 3,
+     "codes": [
+      "en",
+      "th"
+     ],
+     "thSelfReference": true,
+     "xDefault": "https://dpick.net/en/articles/korea-housing-acquisition-tax-calculator",
+     "thLine": "<link rel=\"alternate\" hreflang=\"th\" href=\"https://dpick.net/th/articles/korea-housing-acquisition-tax-calculator\" />",
+     "blockHtml": "<link rel=\"alternate\" hreflang=\"en\" href=\"https://dpick.net/en/articles/korea-housing-acquisition-tax-calculator\" />\n<link rel=\"alternate\" hreflang=\"th\" href=\"https://dpick.net/th/articles/korea-housing-acquisition-tax-calculator\" />\n<link rel=\"alternate\" hreflang=\"x-default\" href=\"https://dpick.net/en/articles/korea-housing-acquisition-tax-calculator\" />",
+     "ko": null,
+     "en": "https://dpick.net/en/articles/korea-housing-acquisition-tax-calculator"
+    },
+    {
+     "slug": "articles/korea-severance-pay-minimum-wage-calculator",
+     "url": "https://dpick.net/th/articles/korea-severance-pay-minimum-wage-calculator",
+     "hreflangCount": 3,
+     "codes": [
+      "en",
+      "th"
+     ],
+     "thSelfReference": true,
+     "xDefault": "https://dpick.net/en/articles/korea-severance-pay-minimum-wage-calculator",
+     "thLine": "<link rel=\"alternate\" hreflang=\"th\" href=\"https://dpick.net/th/articles/korea-severance-pay-minimum-wage-calculator\" />",
+     "blockHtml": "<link rel=\"alternate\" hreflang=\"en\" href=\"https://dpick.net/en/articles/korea-severance-pay-minimum-wage-calculator\" />\n<link rel=\"alternate\" hreflang=\"th\" href=\"https://dpick.net/th/articles/korea-severance-pay-minimum-wage-calculator\" />\n<link rel=\"alternate\" hreflang=\"x-default\" href=\"https://dpick.net/en/articles/korea-severance-pay-minimum-wage-calculator\" />",
+     "ko": null,
+     "en": "https://dpick.net/en/articles/korea-severance-pay-minimum-wage-calculator"
+    },
+    {
+     "slug": "articles/osaka-amazing-pass-guide",
+     "url": "https://dpick.net/th/articles/osaka-amazing-pass-guide",
+     "hreflangCount": 4,
+     "codes": [
+      "ko",
+      "en",
+      "th"
+     ],
+     "thSelfReference": true,
+     "xDefault": "https://dpick.net/articles/dpick-travel-20261220-02-osaka-amazing-pass",
+     "thLine": "<link rel=\"alternate\" hreflang=\"th\" href=\"https://dpick.net/th/articles/osaka-amazing-pass-guide\" />",
+     "blockHtml": "<link rel=\"alternate\" hreflang=\"ko\" href=\"https://dpick.net/articles/dpick-travel-20261220-02-osaka-amazing-pass\" />\n<link rel=\"alternate\" hreflang=\"en\" href=\"https://dpick.net/en/articles/osaka-amazing-pass-guide\" />\n<link rel=\"alternate\" hreflang=\"th\" href=\"https://dpick.net/th/articles/osaka-amazing-pass-guide\" />\n<link rel=\"alternate\" hreflang=\"x-default\" href=\"https://dpick.net/articles/dpick-travel-20261220-02-osaka-amazing-pass\" />",
+     "ko": "https://dpick.net/articles/dpick-travel-20261220-02-osaka-amazing-pass",
+     "en": "https://dpick.net/en/articles/osaka-amazing-pass-guide"
+    },
+    {
+     "slug": "articles/bangkok-hotel-chaophraya-dinner-cruise",
+     "url": "https://dpick.net/th/articles/bangkok-hotel-chaophraya-dinner-cruise",
+     "hreflangCount": 4,
+     "codes": [
+      "ko",
+      "en",
+      "th"
+     ],
+     "thSelfReference": true,
+     "xDefault": "https://dpick.net/articles/dpick-travel-20261220-03-bangkok-chaophraya-cruise",
+     "thLine": "<link rel=\"alternate\" hreflang=\"th\" href=\"https://dpick.net/th/articles/bangkok-hotel-chaophraya-dinner-cruise\" />",
+     "blockHtml": "<link rel=\"alternate\" hreflang=\"ko\" href=\"https://dpick.net/articles/dpick-travel-20261220-03-bangkok-chaophraya-cruise\" />\n<link rel=\"alternate\" hreflang=\"en\" href=\"https://dpick.net/en/articles/bangkok-hotel-chaophraya-dinner-cruise\" />\n<link rel=\"alternate\" hreflang=\"th\" href=\"https://dpick.net/th/articles/bangkok-hotel-chaophraya-dinner-cruise\" />\n<link rel=\"alternate\" hreflang=\"x-default\" href=\"https://dpick.net/articles/dpick-travel-20261220-03-bangkok-chaophraya-cruise\" />",
+     "ko": "https://dpick.net/articles/dpick-travel-20261220-03-bangkok-chaophraya-cruise",
+     "en": "https://dpick.net/en/articles/bangkok-hotel-chaophraya-dinner-cruise"
+    },
+    {
+     "slug": "articles/korea-online-shopping-foreigner-checklist",
+     "url": "https://dpick.net/th/articles/korea-online-shopping-foreigner-checklist",
+     "hreflangCount": 4,
+     "codes": [
+      "ko",
+      "en",
+      "th"
+     ],
+     "thSelfReference": true,
+     "xDefault": "https://dpick.net/articles/korea-online-shopping-foreigner-checklist",
+     "thLine": "<link rel=\"alternate\" hreflang=\"th\" href=\"https://dpick.net/th/articles/korea-online-shopping-foreigner-checklist\" />",
+     "blockHtml": "<link rel=\"alternate\" hreflang=\"ko\" href=\"https://dpick.net/articles/korea-online-shopping-foreigner-checklist\" />\n<link rel=\"alternate\" hreflang=\"en\" href=\"https://dpick.net/en/articles/korea-online-shopping-foreigner-checklist\" />\n<link rel=\"alternate\" hreflang=\"th\" href=\"https://dpick.net/th/articles/korea-online-shopping-foreigner-checklist\" />\n<link rel=\"alternate\" hreflang=\"x-default\" href=\"https://dpick.net/articles/korea-online-shopping-foreigner-checklist\" />",
+     "ko": "https://dpick.net/articles/korea-online-shopping-foreigner-checklist",
+     "en": "https://dpick.net/en/articles/korea-online-shopping-foreigner-checklist"
+    },
+    {
+     "slug": "articles/bangkok-trip-checklist-hotel-cruise-esim",
+     "url": "https://dpick.net/th/articles/bangkok-trip-checklist-hotel-cruise-esim",
+     "hreflangCount": 4,
+     "codes": [
+      "ko",
+      "en",
+      "th"
+     ],
+     "thSelfReference": true,
+     "xDefault": "https://dpick.net/articles/bangkok-trip-checklist-hotel-cruise-esim",
+     "thLine": "<link rel=\"alternate\" hreflang=\"th\" href=\"https://dpick.net/th/articles/bangkok-trip-checklist-hotel-cruise-esim\" />",
+     "blockHtml": "<link rel=\"alternate\" hreflang=\"ko\" href=\"https://dpick.net/articles/bangkok-trip-checklist-hotel-cruise-esim\" />\n<link rel=\"alternate\" hreflang=\"en\" href=\"https://dpick.net/en/articles/bangkok-trip-checklist-hotel-cruise-esim\" />\n<link rel=\"alternate\" hreflang=\"th\" href=\"https://dpick.net/th/articles/bangkok-trip-checklist-hotel-cruise-esim\" />\n<link rel=\"alternate\" hreflang=\"x-default\" href=\"https://dpick.net/articles/bangkok-trip-checklist-hotel-cruise-esim\" />",
+     "ko": "https://dpick.net/articles/bangkok-trip-checklist-hotel-cruise-esim",
+     "en": "https://dpick.net/en/articles/bangkok-trip-checklist-hotel-cruise-esim"
+    },
+    {
+     "slug": "articles/korea-net-salary-severance-calculator-2026",
+     "url": "https://dpick.net/th/articles/korea-net-salary-severance-calculator-2026",
+     "hreflangCount": 4,
+     "codes": [
+      "ko",
+      "en",
+      "th"
+     ],
+     "thSelfReference": true,
+     "xDefault": "https://dpick.net/articles/korea-net-salary-severance-calculator-2026",
+     "thLine": "<link rel=\"alternate\" hreflang=\"th\" href=\"https://dpick.net/th/articles/korea-net-salary-severance-calculator-2026\" />",
+     "blockHtml": "<link rel=\"alternate\" hreflang=\"ko\" href=\"https://dpick.net/articles/korea-net-salary-severance-calculator-2026\" />\n<link rel=\"alternate\" hreflang=\"en\" href=\"https://dpick.net/en/articles/korea-net-salary-severance-calculator-2026\" />\n<link rel=\"alternate\" hreflang=\"th\" href=\"https://dpick.net/th/articles/korea-net-salary-severance-calculator-2026\" />\n<link rel=\"alternate\" hreflang=\"x-default\" href=\"https://dpick.net/articles/korea-net-salary-severance-calculator-2026\" />",
+     "ko": "https://dpick.net/articles/korea-net-salary-severance-calculator-2026",
+     "en": "https://dpick.net/en/articles/korea-net-salary-severance-calculator-2026"
+    },
+    {
+     "slug": "pickle/fcn9p2ht3qdn",
+     "url": "https://dpick.net/th/pickle/fcn9p2ht3qdn",
+     "hreflangCount": 12,
+     "codes": [
+      "ko",
+      "en",
+      "th",
+      "ja",
+      "zh",
+      "vi",
+      "lo",
+      "fr",
+      "ru",
+      "km",
+      "mn"
+     ],
+     "thSelfReference": true,
+     "xDefault": "https://dpick.net/pickle/fcn9p2ht3qdn",
+     "thLine": "<link rel=\"alternate\" hreflang=\"th\" href=\"https://dpick.net/th/pickle/fcn9p2ht3qdn\" />",
+     "blockHtml": "<link rel=\"alternate\" hreflang=\"ko\" href=\"https://dpick.net/pickle/fcn9p2ht3qdn\" />\n<link rel=\"alternate\" hreflang=\"en\" href=\"https://dpick.net/en/pickle/fcn9p2ht3qdn\" />\n<link rel=\"alternate\" hreflang=\"th\" href=\"https://dpick.net/th/pickle/fcn9p2ht3qdn\" />\n<link rel=\"alternate\" hreflang=\"ja\" href=\"https://dpick.net/ja/pickle/fcn9p2ht3qdn\" />\n<link rel=\"alternate\" hreflang=\"zh\" href=\"https://dpick.net/zh/pickle/fcn9p2ht3qdn\" />\n<link rel=\"alternate\" hreflang=\"vi\" href=\"https://dpick.net/vi/pickle/fcn9p2ht3qdn\" />\n<link rel=\"alternate\" hreflang=\"lo\" href=\"https://dpick.net/lo/pickle/fcn9p2ht3qdn\" />\n<link rel=\"alternate\" hreflang=\"fr\" href=\"https://dpick.net/fr/pickle/fcn9p2ht3qdn\" />\n<link rel=\"alternate\" hreflang=\"ru\" href=\"https://dpick.net/ru/pickle/fcn9p2ht3qdn\" />\n<link rel=\"alternate\" hreflang=\"km\" href=\"https://dpick.net/km/pickle/fcn9p2ht3qdn\" />\n<link rel=\"alternate\" hreflang=\"mn\" href=\"https://dpick.net/mn/pickle/fcn9p2ht3qdn\" />\n<link rel=\"alternate\" hreflang=\"x-default\" href=\"https://dpick.net/pickle/fcn9p2ht3qdn\" />",
+     "ko": "https://dpick.net/pickle/fcn9p2ht3qdn",
+     "en": "https://dpick.net/en/pickle/fcn9p2ht3qdn"
+    },
+    {
+     "slug": "pickle/wnf8f434xm4n",
+     "url": "https://dpick.net/th/pickle/wnf8f434xm4n",
+     "hreflangCount": 12,
+     "codes": [
+      "ko",
+      "en",
+      "th",
+      "ja",
+      "zh",
+      "vi",
+      "lo",
+      "fr",
+      "ru",
+      "km",
+      "mn"
+     ],
+     "thSelfReference": true,
+     "xDefault": "https://dpick.net/pickle/wnf8f434xm4n",
+     "thLine": "<link rel=\"alternate\" hreflang=\"th\" href=\"https://dpick.net/th/pickle/wnf8f434xm4n\" />",
+     "blockHtml": "<link rel=\"alternate\" hreflang=\"ko\" href=\"https://dpick.net/pickle/wnf8f434xm4n\" />\n<link rel=\"alternate\" hreflang=\"en\" href=\"https://dpick.net/en/pickle/wnf8f434xm4n\" />\n<link rel=\"alternate\" hreflang=\"th\" href=\"https://dpick.net/th/pickle/wnf8f434xm4n\" />\n<link rel=\"alternate\" hreflang=\"ja\" href=\"https://dpick.net/ja/pickle/wnf8f434xm4n\" />\n<link rel=\"alternate\" hreflang=\"zh\" href=\"https://dpick.net/zh/pickle/wnf8f434xm4n\" />\n<link rel=\"alternate\" hreflang=\"vi\" href=\"https://dpick.net/vi/pickle/wnf8f434xm4n\" />\n<link rel=\"alternate\" hreflang=\"lo\" href=\"https://dpick.net/lo/pickle/wnf8f434xm4n\" />\n<link rel=\"alternate\" hreflang=\"fr\" href=\"https://dpick.net/fr/pickle/wnf8f434xm4n\" />\n<link rel=\"alternate\" hreflang=\"ru\" href=\"https://dpick.net/ru/pickle/wnf8f434xm4n\" />\n<link rel=\"alternate\" hreflang=\"km\" href=\"https://dpick.net/km/pickle/wnf8f434xm4n\" />\n<link rel=\"alternate\" hreflang=\"mn\" href=\"https://dpick.net/mn/pickle/wnf8f434xm4n\" />\n<link rel=\"alternate\" hreflang=\"x-default\" href=\"https://dpick.net/pickle/wnf8f434xm4n\" />",
+     "ko": "https://dpick.net/pickle/wnf8f434xm4n",
+     "en": "https://dpick.net/en/pickle/wnf8f434xm4n"
+    },
+    {
+     "slug": "pickle/fztwtr6bv69n",
+     "url": "https://dpick.net/th/pickle/fztwtr6bv69n",
+     "hreflangCount": 12,
+     "codes": [
+      "ko",
+      "en",
+      "th",
+      "ja",
+      "zh",
+      "vi",
+      "lo",
+      "fr",
+      "ru",
+      "km",
+      "mn"
+     ],
+     "thSelfReference": true,
+     "xDefault": "https://dpick.net/pickle/fztwtr6bv69n",
+     "thLine": "<link rel=\"alternate\" hreflang=\"th\" href=\"https://dpick.net/th/pickle/fztwtr6bv69n\" />",
+     "blockHtml": "<link rel=\"alternate\" hreflang=\"ko\" href=\"https://dpick.net/pickle/fztwtr6bv69n\" />\n<link rel=\"alternate\" hreflang=\"en\" href=\"https://dpick.net/en/pickle/fztwtr6bv69n\" />\n<link rel=\"alternate\" hreflang=\"th\" href=\"https://dpick.net/th/pickle/fztwtr6bv69n\" />\n<link rel=\"alternate\" hreflang=\"ja\" href=\"https://dpick.net/ja/pickle/fztwtr6bv69n\" />\n<link rel=\"alternate\" hreflang=\"zh\" href=\"https://dpick.net/zh/pickle/fztwtr6bv69n\" />\n<link rel=\"alternate\" hreflang=\"vi\" href=\"https://dpick.net/vi/pickle/fztwtr6bv69n\" />\n<link rel=\"alternate\" hreflang=\"lo\" href=\"https://dpick.net/lo/pickle/fztwtr6bv69n\" />\n<link rel=\"alternate\" hreflang=\"fr\" href=\"https://dpick.net/fr/pickle/fztwtr6bv69n\" />\n<link rel=\"alternate\" hreflang=\"ru\" href=\"https://dpick.net/ru/pickle/fztwtr6bv69n\" />\n<link rel=\"alternate\" hreflang=\"km\" href=\"https://dpick.net/km/pickle/fztwtr6bv69n\" />\n<link rel=\"alternate\" hreflang=\"mn\" href=\"https://dpick.net/mn/pickle/fztwtr6bv69n\" />\n<link rel=\"alternate\" hreflang=\"x-default\" href=\"https://dpick.net/pickle/fztwtr6bv69n\" />",
+     "ko": "https://dpick.net/pickle/fztwtr6bv69n",
+     "en": "https://dpick.net/en/pickle/fztwtr6bv69n"
+    }
+   ]
+  }
+ },
+ "verification": {
+  "metaLengths": [
+   {
+    "slug": "home",
+    "url": "https://dpick.net/th/",
+    "role": "home",
+    "titleLen": 52,
+    "titleOk": true,
+    "descLen": 119,
+    "descOk": true,
+    "footerKoBefore": 0,
+    "footerKoAfter": 0,
+    "mainKoBefore": 0,
+    "mainKoAfter": 1,
+    "thLinksBefore": 0,
+    "thLinksAfter": 19,
+    "langbarAfter": true,
+    "ogTitleMatchesTitle": true,
+    "ogDescMatchesDesc": true
+   },
+   {
+    "slug": "esim-korea",
+    "url": "https://dpick.net/th/esim-korea",
+    "role": "guide",
+    "titleLen": 53,
+    "titleOk": true,
+    "descLen": 147,
+    "descOk": true,
+    "footerKoBefore": 40,
+    "footerKoAfter": 0,
+    "mainKoBefore": 1,
+    "mainKoAfter": 1,
+    "thLinksBefore": 8,
+    "thLinksAfter": 17,
+    "langbarAfter": true,
+    "ogTitleMatchesTitle": true,
+    "ogDescMatchesDesc": true
+   },
+   {
+    "slug": "korea-transport",
+    "url": "https://dpick.net/th/korea-transport",
+    "role": "guide",
+    "titleLen": 56,
+    "titleOk": true,
+    "descLen": 153,
+    "descOk": true,
+    "footerKoBefore": 40,
+    "footerKoAfter": 0,
+    "mainKoBefore": 1,
+    "mainKoAfter": 1,
+    "thLinksBefore": 8,
+    "thLinksAfter": 17,
+    "langbarAfter": true,
+    "ogTitleMatchesTitle": true,
+    "ogDescMatchesDesc": true
+   },
+   {
+    "slug": "korea-travel-insurance",
+    "url": "https://dpick.net/th/korea-travel-insurance",
+    "role": "guide",
+    "titleLen": 60,
+    "titleOk": true,
+    "descLen": 153,
+    "descOk": true,
+    "footerKoBefore": 40,
+    "footerKoAfter": 0,
+    "mainKoBefore": 1,
+    "mainKoAfter": 1,
+    "thLinksBefore": 8,
+    "thLinksAfter": 17,
+    "langbarAfter": true,
+    "ogTitleMatchesTitle": true,
+    "ogDescMatchesDesc": true
+   },
+   {
+    "slug": "start-korea",
+    "url": "https://dpick.net/th/start-korea",
+    "role": "guide",
+    "titleLen": 60,
+    "titleOk": true,
+    "descLen": 138,
+    "descOk": true,
+    "footerKoBefore": 40,
+    "footerKoAfter": 0,
+    "mainKoBefore": 1,
+    "mainKoAfter": 1,
+    "thLinksBefore": 10,
+    "thLinksAfter": 19,
+    "langbarAfter": true,
+    "ogTitleMatchesTitle": true,
+    "ogDescMatchesDesc": true
+   },
+   {
+    "slug": "incheon-airport-to-seoul",
+    "url": "https://dpick.net/th/incheon-airport-to-seoul",
+    "role": "guide",
+    "titleLen": 53,
+    "titleOk": true,
+    "descLen": 153,
+    "descOk": true,
+    "footerKoBefore": 40,
+    "footerKoAfter": 0,
+    "mainKoBefore": 1,
+    "mainKoAfter": 1,
+    "thLinksBefore": 12,
+    "thLinksAfter": 21,
+    "langbarAfter": true,
+    "ogTitleMatchesTitle": true,
+    "ogDescMatchesDesc": true
+   },
+   {
+    "slug": "korea-convenience-store-guide",
+    "url": "https://dpick.net/th/korea-convenience-store-guide",
+    "role": "guide",
+    "titleLen": 53,
+    "titleOk": true,
+    "descLen": 155,
+    "descOk": true,
+    "footerKoBefore": 40,
+    "footerKoAfter": 0,
+    "mainKoBefore": 1,
+    "mainKoAfter": 1,
+    "thLinksBefore": 12,
+    "thLinksAfter": 21,
+    "langbarAfter": true,
+    "ogTitleMatchesTitle": true,
+    "ogDescMatchesDesc": true
+   },
+   {
+    "slug": "korea-shopping-tax-refund",
+    "url": "https://dpick.net/th/korea-shopping-tax-refund",
+    "role": "guide",
+    "titleLen": 58,
+    "titleOk": true,
+    "descLen": 154,
+    "descOk": true,
+    "footerKoBefore": 40,
+    "footerKoAfter": 0,
+    "mainKoBefore": 1,
+    "mainKoAfter": 1,
+    "thLinksBefore": 12,
+    "thLinksAfter": 21,
+    "langbarAfter": true,
+    "ogTitleMatchesTitle": true,
+    "ogDescMatchesDesc": true
+   },
+   {
+    "slug": "korea-grand-sale-2027",
+    "url": "https://dpick.net/th/korea-grand-sale-2027",
+    "role": "guide-standalone",
+    "titleLen": 56,
+    "titleOk": true,
+    "descLen": 143,
+    "descOk": true,
+    "footerKoBefore": 8,
+    "footerKoAfter": 0,
+    "mainKoBefore": 8,
+    "mainKoAfter": 0,
+    "thLinksBefore": 8,
+    "thLinksAfter": 8,
+    "langbarAfter": false,
+    "ogTitleMatchesTitle": true,
+    "ogDescMatchesDesc": true
+   },
+   {
+    "slug": "calc/living-cost",
+    "url": "https://dpick.net/th/calc/living-cost",
+    "role": "calculator-guide",
+    "titleLen": 57,
+    "titleOk": true,
+    "descLen": 154,
+    "descOk": true,
+    "footerKoBefore": 40,
+    "footerKoAfter": 0,
+    "mainKoBefore": 1,
+    "mainKoAfter": 1,
+    "thLinksBefore": 10,
+    "thLinksAfter": 19,
+    "langbarAfter": true,
+    "ogTitleMatchesTitle": true,
+    "ogDescMatchesDesc": true
+   },
+   {
+    "slug": "articles/korea-housing-acquisition-tax-calculator",
+    "url": "https://dpick.net/th/articles/korea-housing-acquisition-tax-calculator",
+    "role": "article",
+    "titleLen": 49,
+    "titleOk": true,
+    "descLen": 154,
+    "descOk": true,
+    "footerKoBefore": 67,
+    "footerKoAfter": 0,
+    "mainKoBefore": 82,
+    "mainKoAfter": 17,
+    "thLinksBefore": 2,
+    "thLinksAfter": 15,
+    "langbarAfter": true,
+    "ogTitleMatchesTitle": false,
+    "ogDescMatchesDesc": true
+   },
+   {
+    "slug": "articles/korea-severance-pay-minimum-wage-calculator",
+    "url": "https://dpick.net/th/articles/korea-severance-pay-minimum-wage-calculator",
+    "role": "article",
+    "titleLen": 49,
+    "titleOk": true,
+    "descLen": 155,
+    "descOk": true,
+    "footerKoBefore": 67,
+    "footerKoAfter": 0,
+    "mainKoBefore": 119,
+    "mainKoAfter": 54,
+    "thLinksBefore": 2,
+    "thLinksAfter": 15,
+    "langbarAfter": true,
+    "ogTitleMatchesTitle": false,
+    "ogDescMatchesDesc": true
+   },
+   {
+    "slug": "articles/osaka-amazing-pass-guide",
+    "url": "https://dpick.net/th/articles/osaka-amazing-pass-guide",
+    "role": "article",
+    "titleLen": 55,
+    "titleOk": true,
+    "descLen": 145,
+    "descOk": true,
+    "footerKoBefore": 67,
+    "footerKoAfter": 0,
+    "mainKoBefore": 86,
+    "mainKoAfter": 22,
+    "thLinksBefore": 2,
+    "thLinksAfter": 15,
+    "langbarAfter": true,
+    "ogTitleMatchesTitle": false,
+    "ogDescMatchesDesc": true
+   },
+   {
+    "slug": "articles/bangkok-hotel-chaophraya-dinner-cruise",
+    "url": "https://dpick.net/th/articles/bangkok-hotel-chaophraya-dinner-cruise",
+    "role": "article",
+    "titleLen": 59,
+    "titleOk": true,
+    "descLen": 149,
+    "descOk": true,
+    "footerKoBefore": 67,
+    "footerKoAfter": 0,
+    "mainKoBefore": 92,
+    "mainKoAfter": 28,
+    "thLinksBefore": 2,
+    "thLinksAfter": 15,
+    "langbarAfter": true,
+    "ogTitleMatchesTitle": false,
+    "ogDescMatchesDesc": true
+   },
+   {
+    "slug": "articles/korea-online-shopping-foreigner-checklist",
+    "url": "https://dpick.net/th/articles/korea-online-shopping-foreigner-checklist",
+    "role": "article",
+    "titleLen": 51,
+    "titleOk": true,
+    "descLen": 140,
+    "descOk": true,
+    "footerKoBefore": 67,
+    "footerKoAfter": 0,
+    "mainKoBefore": 130,
+    "mainKoAfter": 66,
+    "thLinksBefore": 2,
+    "thLinksAfter": 15,
+    "langbarAfter": true,
+    "ogTitleMatchesTitle": false,
+    "ogDescMatchesDesc": true
+   },
+   {
+    "slug": "articles/bangkok-trip-checklist-hotel-cruise-esim",
+    "url": "https://dpick.net/th/articles/bangkok-trip-checklist-hotel-cruise-esim",
+    "role": "article",
+    "titleLen": 54,
+    "titleOk": true,
+    "descLen": 152,
+    "descOk": true,
+    "footerKoBefore": 67,
+    "footerKoAfter": 0,
+    "mainKoBefore": 148,
+    "mainKoAfter": 84,
+    "thLinksBefore": 1,
+    "thLinksAfter": 14,
+    "langbarAfter": true,
+    "ogTitleMatchesTitle": false,
+    "ogDescMatchesDesc": true
+   },
+   {
+    "slug": "articles/korea-net-salary-severance-calculator-2026",
+    "url": "https://dpick.net/th/articles/korea-net-salary-severance-calculator-2026",
+    "role": "article",
+    "titleLen": 58,
+    "titleOk": true,
+    "descLen": 151,
+    "descOk": true,
+    "footerKoBefore": 67,
+    "footerKoAfter": 0,
+    "mainKoBefore": 258,
+    "mainKoAfter": 194,
+    "thLinksBefore": 0,
+    "thLinksAfter": 13,
+    "langbarAfter": true,
+    "ogTitleMatchesTitle": false,
+    "ogDescMatchesDesc": true
+   },
+   {
+    "slug": "pickle/fcn9p2ht3qdn",
+    "url": "https://dpick.net/th/pickle/fcn9p2ht3qdn",
+    "role": "pickle-invite",
+    "titleLen": 56,
+    "titleOk": true,
+    "descLen": 150,
+    "descOk": true,
+    "footerKoBefore": 0,
+    "footerKoAfter": 0,
+    "mainKoBefore": 1,
+    "mainKoAfter": 1,
+    "thLinksBefore": 0,
+    "thLinksAfter": 0,
+    "langbarAfter": false,
+    "ogTitleMatchesTitle": true,
+    "ogDescMatchesDesc": true
+   },
+   {
+    "slug": "pickle/wnf8f434xm4n",
+    "url": "https://dpick.net/th/pickle/wnf8f434xm4n",
+    "role": "pickle-invite",
+    "titleLen": 51,
+    "titleOk": true,
+    "descLen": 142,
+    "descOk": true,
+    "footerKoBefore": 0,
+    "footerKoAfter": 0,
+    "mainKoBefore": 1,
+    "mainKoAfter": 1,
+    "thLinksBefore": 0,
+    "thLinksAfter": 0,
+    "langbarAfter": false,
+    "ogTitleMatchesTitle": true,
+    "ogDescMatchesDesc": true
+   },
+   {
+    "slug": "pickle/fztwtr6bv69n",
+    "url": "https://dpick.net/th/pickle/fztwtr6bv69n",
+    "role": "pickle-invite",
+    "titleLen": 59,
+    "titleOk": true,
+    "descLen": 149,
+    "descOk": true,
+    "footerKoBefore": 0,
+    "footerKoAfter": 0,
+    "mainKoBefore": 1,
+    "mainKoAfter": 1,
+    "thLinksBefore": 0,
+    "thLinksAfter": 0,
+    "langbarAfter": false,
+    "ogTitleMatchesTitle": true,
+    "ogDescMatchesDesc": true
+   }
+  ],
+  "summary": {
+   "pagesAudited": 20,
+   "http200": 20,
+   "indexablePages": 17,
+   "picklePagesNoChange": 3,
+   "titleOver60Before": 17,
+   "descOver160Before": 9,
+   "descEllipsisBefore": 5,
+   "koreanBrandSuffixBefore": 16,
+   "metaPatched": 17,
+   "titleOver60After": 0,
+   "descOver160After": 0,
+   "footerKoreanPagesBefore": 16,
+   "footerKoreanPagesAfter": 0,
+   "jsonLdImageBrokenUrlsBefore": 10,
+   "homeThLinksBefore": 0,
+   "homeThLinksAfter": 19,
+   "langbarMissingBefore": 8,
+   "simulationAllGreen": true
+  },
+  "compliance": {
+   "forbiddenWordsChecked": [
+    "최저가",
+    "최저가격",
+    "최고가",
+    "완벽",
+    "100% 보장",
+    "무료나눔",
+    "챗지피티",
+    "제미나이",
+    "클로드",
+    "AI 도움",
+    "ราคาถูกที่สุด",
+    "ถูกที่สุด",
+    "ราคาต่ำที่สุด",
+    "ราคาถูก",
+    "ดีที่สุด",
+    "คุ้มที่สุด",
+    "ราคาที่ดีที่สุด"
+   ],
+   "forbiddenTopicWordsChecked": [
+    "연예",
+    "엔터테인먼트",
+    "타임캡슐",
+    "타임머신",
+    "timecapsule",
+    "onthisday",
+    "บันเทิง",
+    "ดารา",
+    "ศิลปิน",
+    "capsule"
+   ],
+   "residenceWordsChecked": [
+    "해남",
+    "광주",
+    "전남",
+    "목포",
+    "전라",
+    "남도",
+    "Haenam",
+    "Gwangju",
+    "Jeonnam",
+    "Namdo",
+    "gjcity"
+   ],
+   "internalNameWordsChecked": [
+    "모모",
+    "지니",
+    "유나",
+    "강비서",
+    "김비서",
+    "모팀",
+    "유팀",
+    "Momo",
+    "Jini",
+    "Yuna"
+   ],
+   "hitsByWord": {},
+   "forbiddenTotal": 0,
+   "piiPatternHits": {
+    "email": 0,
+    "phone_kr": 0,
+    "rrc": 0
+   },
+   "piiTotal": 0,
+   "scannedChars": 111078,
+   "note": "라이브 원문(before 스니펫)에 포함된 한국어 단어(최저임금의 어간 \"최저\" 등)는 금지어로 보지 않는다. \"최저가\"·가격 단정·연예·타임캡슐·거주지명·내부 호칭을 검사했다.",
+   "scannedScope": "이 팩이 새로 쓰는 문안 전체 — 재작성 title·description·og/twitter, footer afterHtml, articleTemplate replace 값, langbar·허브 카드 HTML, JSON-LD after, findings·openItems·applyGuide 본문 (before 원문 스니펫 제외)",
+   "liveBeforeSnippetHits": {
+    "TH_cheap_price_phrase(live title only)": 5
+   },
+   "liveBeforeSnippetNote": "전체 팩(before 원문 포함)에서 잡힌 표현은 라이브 원문 인용뿐이다: /th/articles/bangkok-hotel-chaophraya-dinner-cruise 현재 제목의 \"싼 가격\" 계열 태국어 표현(5회, before 스니펫 5곳)이며 이 팩의 재작성 제목에서 제거된다. 새로 쓰는 문안에는 0건."
+  },
+  "checkedAtKst": "2027-01-01 05:05 KST"
+ },
+ "applyGuide": {
+  "site": "https://dpick.net",
+  "liveUntouched": [
+   "dpick.net/*",
+   "dpick.net/data/manifest.json",
+   "modu-kr/dpick-assets의 기존 파일 전부"
+  ],
+  "files": [
+   "data/dpick-th-seo-pack1-20270101.json",
+   "data/dpick-th-seo-pack1-20270101.md"
+  ],
+  "howToApply": [
+   "① patches.footerGuides.homeFooterGuides.beforeHtml → afterHtml (/th/ 홈 footer-guides 블록, href 9개 /th/로)",
+   "② patches.footerGuides.guideCalcFooterGuides.beforeHtml → afterHtml (가이드 8 + living-cost 9개 footer-guides 태국어 블록)",
+   "③ patches.footerGuides.articleFooter.beforeHtml → afterHtml (아티클 7편 footer 전체)",
+   "④ patches.footerGuides.grandSaleFooter.beforeHtml → afterHtml (그랜드세일 panel-footer)",
+   "⑤ patches.metaPatches[].htmlReplacements.find → replace (17개 페이지 × 3~6줄: title·description·og·twitter)",
+   "⑥ patches.jsonLdImageFix.items[].before → after (5개 페이지 Article.image 이중 경로)",
+   "⑦ patches.mpLangbar.home / articles[].langbarHtml 삽입(홈은 <main id=\"main\"> 바로 뒤, 아티클은 <div class=\"container art-container\"> 바로 뒤)",
+   "⑧ patches.homeHubSection.html 을 /th/ 홈 </main> 앞에 삽입",
+   "⑨ patches.articleTemplateLocalization.commonReplacements·datePerArticle 치환(아티클 7편 템플릿 한국어)",
+   "⑩ 배포 후 verification.metaLengths의 titleLen·descLen·footerKoAfter=0·thLinksAfter·JSON-LD image 200을 재측정"
+  ],
+  "generatorNote": "가이드·계산기·아티클 footer 파셜, 아티클 breadcrumb·byline·공유·요약 라벨, JSON-LD image 조립부, 홈 footer-guides href, 홈 허브 섹션을 생성기 쪽에서 고치면 재발이 없다. 이 팩은 라이브 HTML 기준 before→after 스니펫이다."
+ },
+ "openItems": [
+  {
+   "id": "TH-1",
+   "item": "아티클 7편 main 잔여 한국어 — articles.json ko 데이터 필드가 th 렌더에 그대로 노출",
+   "owner": "발행 담당",
+   "detail": [
+    "템플릿 치환(이 팩) 후에도 아티클당 main 한국어 토큰이 17~193개 남는다(원래 82~258). 남는 것은 ① 제휴 CTA 메모(아고다/클룩 문장, orig-action-note) ② 자체 계산기 카드 라벨(바로 계산해 보세요·주택 취득세 계산기 등) ③ 관련 카드(다른 디픽매거진)의 한국어 기사 제목·요약 ④ 본문 속 한국어 용어 병기(퇴직금·최대혜택가·근속연수 등 — 태국어 독자용 주석).",
+    "①~③은 articles.json에 th 문안 필드를 두거나 th 렌더에서 ko 값을 빼야 한다. ④는 편집 판단(용어집 유지 여부)으로 남긴다."
+   ],
+   "measured": [
+    {
+     "slug": "articles/korea-housing-acquisition-tax-calculator",
+     "mainKoBefore": 82,
+     "mainKoAfterTemplateOnly": 17
+    },
+    {
+     "slug": "articles/korea-severance-pay-minimum-wage-calculator",
+     "mainKoBefore": 119,
+     "mainKoAfterTemplateOnly": 54
+    },
+    {
+     "slug": "articles/osaka-amazing-pass-guide",
+     "mainKoBefore": 86,
+     "mainKoAfterTemplateOnly": 22
+    },
+    {
+     "slug": "articles/bangkok-hotel-chaophraya-dinner-cruise",
+     "mainKoBefore": 92,
+     "mainKoAfterTemplateOnly": 28
+    },
+    {
+     "slug": "articles/korea-online-shopping-foreigner-checklist",
+     "mainKoBefore": 130,
+     "mainKoAfterTemplateOnly": 66
+    },
+    {
+     "slug": "articles/bangkok-trip-checklist-hotel-cruise-esim",
+     "mainKoBefore": 148,
+     "mainKoAfterTemplateOnly": 84
+    },
+    {
+     "slug": "articles/korea-net-salary-severance-calculator-2026",
+     "mainKoBefore": 258,
+     "mainKoAfterTemplateOnly": 194
+    }
+   ]
+  },
+  {
+   "id": "TH-2",
+   "item": "홈 footer 서비스·계산기 링크는 /th/ 페이지 부재로 한국어 URL 유지",
+   "owner": "다음 팩",
+   "detail": [
+    "/community /ranking /deals /original /gov /calc /about /privacy /terms /contact 등 /th/ 404. /th/about·/th/privacy·/th/terms·/th/contact 정책 4쌍은 감사 P1-2(정책 hreflang)와 함께 다룬다.",
+    "footer-calcs 22개 링크는 /calc/* 한국어 페이지로 연결된다(계산기 허브는 en 전용 문제 P1-5와 별개)."
+   ]
+  },
+  {
+   "id": "TH-3",
+   "item": "가이드 footer-bottom의 /about·/privacy·/terms·/contact 링크",
+   "owner": "다음 팩",
+   "detail": "/th/ 정책 페이지가 없어(404) 한국어 URL 유지. 태국어 페이지가 생기면 /th/about 등으로 치환."
+  },
+  {
+   "id": "TH-4",
+   "item": "같은 JSON-LD image 이중 경로가 ko·en 10개 페이지에도 있음",
+   "owner": "생성기 수정",
+   "detail": [
+    "5개 슬러그(calc/living-cost, incheon-airport-to-seoul, korea-convenience-store-guide, korea-shopping-tax-refund, start-korea) × ko·en = 10 페이지, 총 20 URL이 404.",
+    "JSON-LD 생성기의 경로 결합을 단일 경로(/assets/img/articles/…)로 고치면 ko·en·th 15페이지가 한 번에 낫는다."
+   ]
+  },
+  {
+   "id": "TH-5",
+   "item": "그랜드세일 전용 템플릿의 한국어 header 라벨·lang-tabs hreflang",
+   "owner": "발행 담당",
+   "detail": [
+    "header.topbar aria-label=\"디픽넷 홈\", \"메뉴 열기\", brand \"디픽넷 (DPick)\" 등 한국어 토큰이 남는다.",
+    "zlang-tabs 링크에 hreflang·lang 속성을 추가(patches.mpLangbar.grandSale.langTabsSuggested)."
+   ]
+  },
+  {
+   "id": "TH-6",
+   "item": "아티클 ko hreflang 대상 표기 혼재 + x-default=en(ko 없는 글)",
+   "owner": "운영 판단",
+   "detail": [
+    "2편(bangkok-hotel-chaophraya-dinner-cruise, osaka-amazing-pass-guide) ko hreflang이 /articles/dpick-travel-… 원본 slug를 가리킨다(둘 다 200).",
+    "ko 번역판이 없는 2편은 x-default가 /en/ URL이다. 감사 P2-2(x-default 정책)와 함께 결정."
+   ]
+  },
+  {
+   "id": "TH-7",
+   "item": "JSON-LD inLanguage 혼재(th vs th-TH)",
+   "owner": "발행 담당",
+   "detail": "홈·아티클은 th-TH, 가이드·living-cost는 th. th-TH로 통일 권장."
+  },
+  {
+   "id": "TH-8",
+   "item": "배포 후 sitemap.xml lastmod 갱신",
+   "owner": "발행 담당",
+   "detail": "/th/ 17개 색인 URL의 lastmod를 반영일로 갱신(현재 2026-12-20~2026-12-26). sitemap-index의 sitemap.xml lastmod도 함께."
+  }
+ ],
+ "sources": [
+  "https://dpick.net/th/",
+  "https://dpick.net/th/esim-korea",
+  "https://dpick.net/th/korea-transport",
+  "https://dpick.net/th/korea-travel-insurance",
+  "https://dpick.net/th/start-korea",
+  "https://dpick.net/th/incheon-airport-to-seoul",
+  "https://dpick.net/th/korea-convenience-store-guide",
+  "https://dpick.net/th/korea-shopping-tax-refund",
+  "https://dpick.net/th/korea-grand-sale-2027",
+  "https://dpick.net/th/calc/living-cost",
+  "https://dpick.net/th/articles/korea-housing-acquisition-tax-calculator",
+  "https://dpick.net/th/articles/korea-severance-pay-minimum-wage-calculator",
+  "https://dpick.net/th/articles/osaka-amazing-pass-guide",
+  "https://dpick.net/th/articles/bangkok-hotel-chaophraya-dinner-cruise",
+  "https://dpick.net/th/articles/korea-online-shopping-foreigner-checklist",
+  "https://dpick.net/th/articles/bangkok-trip-checklist-hotel-cruise-esim",
+  "https://dpick.net/th/articles/korea-net-salary-severance-calculator-2026",
+  "https://dpick.net/th/pickle/fcn9p2ht3qdn",
+  "https://dpick.net/th/pickle/wnf8f434xm4n",
+  "https://dpick.net/th/pickle/fztwtr6bv69n",
+  "tmpwork/dpick-i18n-seo-audit-20261231.md"
+ ],
+ "pushedFiles": [
+  "data/dpick-th-seo-pack1-20270101.json",
+  "data/dpick-th-seo-pack1-20270101.md"
+ ]
+}
