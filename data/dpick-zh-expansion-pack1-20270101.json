@@ -1,0 +1,5481 @@
+{
+ "schema": "dpick-pack/zh-expansion-pack1-v1",
+ "packId": "dpick-zh-expansion-pack1-20270101",
+ "version": "1.0.0",
+ "kind": "staging-i18n-expansion-pack",
+ "generatedAtKst": "2027-01-01 04:40 KST",
+ "asOfDate": "2027-01-01",
+ "visibility": "staging-only",
+ "liveUntouchedNote": "라이브 사이트(dpick.net)와 data/manifest.json은 무변경. 이 팩은 modu-kr/dpick-assets main에 추가 전용 커밋으로만 올라간다.",
+ "brief": "다국어 SEO 실측 감사(tmpwork/dpick-i18n-seo-audit-20261231.md) P0-1(다국어 검색 확장) — 일본어(/ja/) 다음 우선순위인 중국어 간체(/zh/) 확장 1차 팩 스테이징",
+ "locale": {
+  "code": "zh",
+  "name": "简体中文 (Simplified Chinese)",
+  "htmlLang": "zh-CN",
+  "hreflang": "zh",
+  "urlPrefix": "/zh",
+  "ogLocale": "zh_CN",
+  "ogLocaleAlternates": [
+   "ko_KR",
+   "th_TH",
+   "en_US"
+  ],
+  "jsonLdInLanguage": "zh-CN",
+  "dir": "ltr",
+  "brand": "DPick / DPick.net",
+  "titleSuffixRule": "zh 신규 페이지 title 접미는 \"| DPick\" (감사 P2-1 권장: ja·zh는 | DPick). 기존 /zh/ 홈 제목의 \"DPick 迪皮克 — …\" 표기는 이번 범위에서 바꾸지 않는다.",
+  "hreflangRule": "기존 zh 규격 그대로 hreflang=\"zh\" + <html lang=\"zh-CN\"> + og:locale zh_CN + /zh-tw/ 301→/zh/. hreflang을 zh-Hans나 zh-CN으로 바꾸지 않는다(전면 통일 전까지 현행 유지).",
+  "titleMax": 60,
+  "descriptionMax": 155
+ },
+ "basis": {
+  "audit": "tmpwork/dpick-i18n-seo-audit-20261231.md (P0-1, P0-2, P1-1)",
+  "liveBuildMarker": "v20261230a193",
+  "snapshotCheckedAtKst": "2027-01-01 04:08~04:35 KST",
+  "sourcePages": [
+   {
+    "url": "https://dpick.net/zh/",
+    "role": "zh 홈 — 현재 footer-guides가 한국어 URL로 연결됨(P0-2 확인)"
+   },
+   {
+    "url": "https://dpick.net/en/esim-korea",
+    "role": "en 가이드 원본(2026-12-21)"
+   },
+   {
+    "url": "https://dpick.net/en/incheon-airport-to-seoul",
+    "role": "en 가이드 원본(2026-12-22)"
+   },
+   {
+    "url": "https://dpick.net/en/korea-convenience-store-guide",
+    "role": "en 가이드 원본(2026-12-22)"
+   },
+   {
+    "url": "https://dpick.net/en/korea-shopping-tax-refund",
+    "role": "en 가이드 원본(2026-12-22)"
+   },
+   {
+    "url": "https://dpick.net/en/korea-grand-sale-2027",
+    "role": "en 그랜드세일 원본(2026-12-22, 전용 템플릿)"
+   },
+   {
+    "url": "https://dpick.net/en/calc/living-cost",
+    "role": "en 생활비/송금 가이드 원본(2026-12-21)"
+   },
+   {
+    "url": "https://dpick.net/ko/calc/living-cost (실제 /calc/living-cost)",
+    "role": "ko 원본 — zh 사전 키 원문"
+   },
+   {
+    "url": "https://dpick.net/sitemap.xml",
+    "role": "기존 18개 블록·xhtml:link 구조 캡처(감사 캐시)"
+   }
+  ],
+  "zhDictionaryRef": "tmpwork/i18n-zh-20261224/calculators.json + ui.json (ko key → zh value)"
+ },
+ "summary": {
+  "newZhPages": 6,
+  "guideDrafts": 5,
+  "livingCostSpec": 1,
+  "existingPagesToPatch": 18,
+  "sitemapNewBlocks": 6,
+  "sitemapPatchedBlocks": 18,
+  "footerLinksSwitched": 6,
+  "footerLinksPending": 3,
+  "homeHubCards": 6
+ },
+ "guides": [
+  {
+   "id": "esim-korea",
+   "slug": "esim-korea",
+   "zhPath": "/zh/esim-korea",
+   "sourcePaths": {
+    "ko": "/esim-korea",
+    "en": "/en/esim-korea",
+    "th": "/th/esim-korea"
+   },
+   "sitemap": {
+    "changefreq": "monthly",
+    "priority": "0.9",
+    "sourceLastmod": "2026-12-21"
+   },
+   "imageBase": "https://dpick.net/assets/img/articles/",
+   "images": [
+    "dpick-money-20261221-esim-01a.webp",
+    "dpick-money-20261221-esim-01b.webp"
+   ],
+   "articleSection": "Travel",
+   "guideName": "韩国 eSIM 指南",
+   "meta": {
+    "title": "韩国 eSIM 对比 2026 — Airalo·Ubigi 与机场 SIM 价格 | DPick",
+    "description": "韩国上网怎么选：Airalo 5GB/7天 US$10、Ubigi 10GB/7天 US$12，三大运营商机场 7 天 LTE 为 35,000 韩元。限速规则、010 号码与开通步骤一次看清。2026-12-21 核对官方资料。",
+    "keywords": [
+     "韩国 eSIM",
+     "韩国电话卡",
+     "韩国上网卡",
+     "Airalo 韩国",
+     "Ubigi 韩国",
+     "仁川机场 SIM",
+     "韩国 eSIM 价格",
+     "韩国 MVNO"
+    ],
+    "ogTitle": "韩国 eSIM 对比 2026 — Airalo·Ubigi 与机场 SIM 价格 | DPick",
+    "ogDescription": "韩国上网怎么选：Airalo 5GB/7天 US$10、Ubigi 10GB/7天 US$12，三大运营商机场 7 天 LTE 为 35,000 韩元。限速规则、010 号码与开通步骤一次看清。2026-12-21 核对官方资料。",
+    "twitterTitle": "韩国 eSIM 对比 2026 — Airalo·Ubigi 与机场 SIM 价格 | DPick",
+    "twitterDescription": "韩国上网怎么选：Airalo 5GB/7天 US$10、Ubigi 10GB/7天 US$12，三大运营商机场 7 天 LTE 为 35,000 韩元。限速规则、010 号码与开通步骤一次看清。2026-12-21 核对官方资料。",
+    "ogLocale": "zh_CN",
+    "ogLocaleAlternates": [
+     "ko_KR",
+     "th_TH",
+     "en_US"
+    ],
+    "titleLength": 49,
+    "descriptionLength": 115,
+    "keywordCount": 8
+   },
+   "h1": "韩国 eSIM 对比 2026 — 5GB/7天价格与开通方法",
+   "kicker": "DPick 指南 · 以官方资料为准",
+   "metaLine": {
+    "updated": "更新于 2026-12-21",
+    "author": "DPick 编辑",
+    "readTime": "6 分钟阅读",
+    "share": "分享"
+   },
+   "summary": "我们以各官方页面为准，在 2026 年 12 月 21 日对比了韩国上网方案：Airalo 和 Ubigi 的 eSIM、SKT·KT·LG U+ 的机场预付费 SIM，以及面向外国人的 MVNO 月租套餐。只需要流量就选 eSIM；需要韩国 010 号码就选运营商的机场产品。",
+   "disclosure": "本页包含联盟营销链接。读者通过这些链接完成购买时，DPick 会获得佣金。价格与条件以 2026 年 12 月 21 日核对的官方页面为准，可能随汇率或促销变化。",
+   "keyPoints": [
+    "7 天纯流量价格：Airalo 5GB US$10（约 13,500 韩元），Ubigi 10GB US$12（约 16,200 韩元）；三大运营商 7 天 LTE 流量 35,000 韩元。（参考汇率 US$1 = 1,350 韩元）",
+    "需要韩国 010 号码接电话、收短信时：SKT（2 天 12,000 韩元起；LTE Royal Palace Pass 3 天 18,000 韩元·7 天 35,000 韩元）、KT Data & Voice（3 天 23,500 韩元，含约 60 分钟通话）、LG U+ Data + Voice（7 天 35,000 韩元，语音需另行充值）。",
+    "不限量套餐的限速规则各不相同：Airalo 每天用满 3GB 后降速至 1Mbps、每 24 小时重置；Ubigi 7 天 25GB 或 30 天 60GB 后降速至 2Mbps；KT 每天 11GB 后降速至 5Mbps。",
+    "Airalo 和 Ubigi 只有 QR/eSIM，机场没有柜台，官方条款也不要求护照或外国人登录证。三大运营商在仁川机场 T1·T2 设有 24 小时柜台。",
+    "拿到外国人登录证（ARC）后，MVNO 月租更便宜：U+ U Mobile 4GB 7,500 韩元、kt M Mobile 10GB 10,400 韩元、外国人专用的 Tplus 7GB+3Mbps 13,900 韩元。",
+    "eSIM 收不到韩国银行或政府身份验证所需的短信（运营商的游客产品也一样）。出发前请确认手机支持 eSIM（EID）且没有国家锁定。"
+   ],
+   "sections": [
+    {
+     "id": "sec-choose",
+     "h2": "该选哪一种？",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "1~10 天的行程、只需要地图、聊天和视频通话时，Airalo 和 Ubigi 的 eSIM 比运营商的机场套餐便宜。7 天 Airalo 5GB 为 US$10（约 13,500 韩元），Ubigi 10GB 为 US$12（约 16,200 韩元），而三大运营商 7 天的 LTE 流量为 35,000 韩元。eSIM 不用去机场柜台，也不需要外国人登录证（ARC）。"
+      },
+      {
+       "type": "p",
+       "text": "需要韩国 010 号码接电话或收预约短信时，选运营商产品。SKT 的 2 天套餐（12,000 韩元）已含语音和短信，3 天起有 Royal Palace Pass；KT Data & Voice 含约 60 分钟通话，但只能在机场漫游中心购买；LG U+ Data + Voice 与纯流量 eSIM 同价，语音需另行充值。"
+      },
+      {
+       "type": "p",
+       "text": "停留超过 90 天并拿到 ARC 后，MVNO 月租便宜得多：U+ U Mobile 4GB 7,500 韩元、kt M Mobile 10GB 10,400 韩元、外国人专用的 Tplus 7GB+3Mbps 13,900 韩元。ARC 下来之前，可以先用只验护照的 KT LTE Welcome Prepaid（30 天 35,000 韩元起）。"
+      },
+      {
+       "type": "table",
+       "caption": "韩国 eSIM 与机场 SIM 价格对比（2026-12-21 为准）",
+       "headers": [
+        "提供商·套餐",
+        "流量·限速",
+        "有效期",
+        "官方价格",
+        "约合韩元",
+        "韩国 010 号码",
+        "领取方式",
+        "需要 ARC"
+       ],
+       "rows": [
+        [
+         "Airalo 5GB",
+         "5GB",
+         "7 天",
+         "US$10.00",
+         "约 13,500 韩元",
+         "无（纯流量）",
+         "QR/eSIM",
+         "不需要"
+        ],
+        [
+         "Airalo 10GB",
+         "10GB",
+         "7 天",
+         "US$15.00",
+         "约 20,250 韩元",
+         "无",
+         "QR/eSIM",
+         "不需要"
+        ],
+        [
+         "Airalo 10GB",
+         "10GB",
+         "30 天",
+         "US$19.00",
+         "约 25,650 韩元",
+         "无",
+         "QR/eSIM",
+         "不需要"
+        ],
+        [
+         "Airalo 不限量",
+         "不限量·每天 3GB 后 1Mbps",
+         "7 天",
+         "US$22.00",
+         "约 29,700 韩元",
+         "无",
+         "QR/eSIM",
+         "不需要"
+        ],
+        [
+         "Airalo 不限量",
+         "不限量·每天 3GB 后 1Mbps",
+         "30 天",
+         "US$59.00",
+         "约 79,650 韩元",
+         "无",
+         "QR/eSIM",
+         "不需要"
+        ],
+        [
+         "Ubigi 10GB",
+         "10GB",
+         "7 天",
+         "US$12.00",
+         "约 16,200 韩元",
+         "无",
+         "QR/eSIM",
+         "不需要"
+        ],
+        [
+         "Ubigi 10GB",
+         "10GB",
+         "30 天",
+         "US$14.00",
+         "约 18,900 韩元",
+         "无",
+         "QR/eSIM",
+         "不需要"
+        ],
+        [
+         "Ubigi 25GB",
+         "25GB",
+         "30 天",
+         "US$25.00",
+         "约 33,750 韩元",
+         "无",
+         "QR/eSIM",
+         "不需要"
+        ],
+        [
+         "Ubigi 不限量",
+         "不限量·7 天 25GB 后 2Mbps",
+         "7 天",
+         "US$25.00",
+         "约 33,750 韩元",
+         "无",
+         "QR/eSIM",
+         "不需要"
+        ],
+        [
+         "Ubigi 不限量",
+         "不限量·30 天 60GB 后 2Mbps",
+         "30 天",
+         "US$49.00",
+         "约 66,150 韩元",
+         "无",
+         "QR/eSIM",
+         "不需要"
+        ],
+        [
+         "SKT LTE Royal Palace Pass",
+         "不限量 LTE（最高 100Mbps）",
+         "7 天",
+         "KRW 35,000",
+         "—",
+         "有（免费接听，充值后可拨打）",
+         "eSIM 或机场柜台",
+         "不需要"
+        ],
+        [
+         "KT Data eSIM",
+         "不限量（每天 11GB 后 5Mbps）",
+         "7 天",
+         "KRW 35,000",
+         "—",
+         "无（纯流量）",
+         "QR/eSIM 或机场漫游中心",
+         "不需要"
+        ],
+        [
+         "KT Data & Voice eSIM",
+         "不限量（每天 11GB 后 5Mbps）",
+         "7 天",
+         "KRW 40,500",
+         "—",
+         "有（含约 60 分钟）",
+         "机场漫游中心",
+         "不需要"
+        ],
+        [
+         "LG U+ LTE Data eSIM",
+         "不限量 LTE",
+         "7 天",
+         "KRW 35,000",
+         "—",
+         "无",
+         "QR/eSIM",
+         "不需要"
+        ]
+       ]
+      },
+      {
+       "type": "note",
+       "text": "US$1 = 1,350 韩元的参考汇率由 DPick 自行换算，可能与发卡行的实际扣款不同。"
+      },
+      {
+       "type": "note",
+       "text": "三大运营商的 LTE 资费几乎相同：1 天 6,500 · 2 天 12,000 · 3 天 18,000 · 5 天 27,500 · 7 天 35,000 · 10 天 38,500 · 15 天 55,000 · 30 天 71,500 韩元。LG U+ eSIM 没有 1 天套餐。SKT Royal Palace Pass 的 12 处景点和 T-money 权益需登记，并在 2026-12-31 前使用。"
+      }
+     ]
+    },
+    {
+     "id": "sec-esim",
+     "h2": "Airalo 与 Ubigi — 价格和限速规则",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Airalo 的韩国套餐使用 SK 网络，有不限量（3·5·7·10·15·30 天）和 1GB 到 50GB 的固定流量套餐。不限量每天用满 3GB 后降速至 1Mbps，每 24 小时重置，热点共享设备数不限。固定套餐从 1GB/3 天 US$4 到 50GB/30 天 US$45。"
+      },
+      {
+       "type": "p",
+       "text": "Ubigi 的韩国套餐使用 LG U+ 和 SK Telecom 网络，从 1GB/7 天 US$3 到 25GB/30 天 US$25。不限量在 7 天内用满 25GB 或 30 天内用满 60GB 后降速至 2Mbps。Ubigi 到达后手机连上网络会自动激活（Smart Start），所有套餐都包含热点共享。"
+      },
+      {
+       "type": "p",
+       "text": "两家都只有流量、不发韩国手机号。购买前请确认手机支持 eSIM（EID）且不是国家锁定版本。"
+      }
+     ]
+    },
+    {
+     "id": "sec-airport",
+     "h2": "机场三大运营商 — 什么时候需要 010 号码",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "SKT、KT、LG U+ 为外国游客销售预付费 eSIM 和 USIM，三家都只验护照、不需要 ARC。仁川机场 T1 和 T2 设有 24 小时漫游中心，金浦和金海也有柜台（金海 KT·LG U+ 的细节未核实）。"
+      },
+      {
+       "type": "p",
+       "text": "SKT 护照验证后可免费接听来电，充值后可拨出；须在购买后 180 天内扫描 QR，且不接受韩国发行的信用卡或借记卡。KT 每天 11GB 高速流量后转为 5Mbps 不限量，须在购买后 90 天内安装，eSIM 不退款。LG U+ 一本护照最多购买 3 次，须在付款后 60 天内开始使用，eSIM 不退款也不补发。退款规则不同：SKT 仅在当天未使用等有限情况下可退，KT 和 LG U+ 的 eSIM 不可退款（部分实体 SIM 产品另有条款）。"
+      },
+      {
+       "type": "p",
+       "text": "三家都说明游客产品无法接收银行或政府身份验证所需的短信。长期停留请在 ARC 下来之后改用 MVNO。"
+      }
+     ]
+    },
+    {
+     "id": "sec-install",
+     "h2": "安装与激活检查清单",
+     "blocks": [
+      {
+       "type": "checks",
+       "items": [
+        "出发前：确认手机支持 eSIM（EID）→ 解除国家锁定 → 提前在稳定网络下安装 Airalo 或 Ubigi 的 QR → 确认运营商 QR 的有效期（SKT 180 天·KT 90 天·LG U+ 付款后 60 天）。",
+        "到达后：打开数据漫游 → 选择韩国 eSIM 线路 → 确认 APN 已自动设置 → 连不上时查看运营商 App 或机场柜台。",
+        "实体 SIM 在仁川 T1·T2 的漫游中心 24 小时有售。",
+        "ARC 下来前可用只验护照的 KT LTE Welcome Prepaid（30 天 35,000 韩元起，最长 90 天）。",
+        "游客 eSIM 和运营商游客产品都收不到银行、政府验证短信，不要把它当韩国手机号使用。",
+        "落地后怎么进城，见《仁川机场到首尔 — 按到达时间选交通方式》。"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "sec-mvno",
+     "h2": "长期停留的 MVNO 月租 — 需要外国人登录证（ARC）",
+     "blocks": [
+      {
+       "type": "table",
+       "caption": "面向外国人的 MVNO 月租（2026-12-21 核对）",
+       "headers": [
+        "套餐",
+        "网络",
+        "月租",
+        "流量",
+        "通话/短信",
+        "外国人办理"
+       ],
+       "rows": [
+        [
+         "U+ U Mobile LTE 4GB",
+         "LG U+ LTE",
+         "KRW 7,500",
+         "4GB（超出另计）",
+         "包含（另含 50 分钟）",
+         "不可自助开通·网上/电话"
+        ],
+        [
+         "kt M Mobile 10GB",
+         "KT LTE",
+         "KRW 10,400",
+         "10GB（超出另计）",
+         "不限量/不限量",
+         "不可自助开通·代理商开通"
+        ],
+        [
+         "Tplus 外国人 7GB+3Mbps",
+         "LG U+ LTE",
+         "KRW 13,900",
+         "7GB + 最高 3Mbps",
+         "500 分钟/500 条",
+         "外国人专用·可自助开通"
+        ],
+        [
+         "Siwol Mobile Global 500min 7GB+",
+         "LG U+ LTE",
+         "KRW 16,500",
+         "7GB+3Mbps",
+         "500 分钟/500 条",
+         "外国人专用·自助开通未核实"
+        ],
+        [
+         "LG HelloMobile USIM 7GB",
+         "LG U+ LTE",
+         "KRW 22,900",
+         "7GB+3Mbps",
+         "500 分钟/500 条",
+         "外国人专用·有条件自助开通"
+        ],
+        [
+         "Chingu Mobile M Budget 1.5GB",
+         "KT LTE",
+         "KRW 5,500",
+         "1.5GB（超出另计）",
+         "100 分钟/100 条",
+         "外国人专用·最少 183 天"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "text": "需要 ARC、本人名义的韩国信用卡/借记卡或银行账户，以及身份验证方式。SIM 卡费另计（Tplus 5,500·kt M Mobile 6,600·LG HelloMobile 8,800 韩元）。"
+      }
+     ]
+    }
+   ],
+   "cautions": [
+    "价格以 2026-12-21 官方页面为准，可能随汇率或促销变化。",
+    "运营商机场产品面向短期访问（90 天以内），超过 91 天的停留可能受限。",
+    "不限量套餐达到一定用量后仍会降速，“不限量”不等于全程高速。",
+    "Airalo 和 Ubigi 的退款政策未能在官方页面核实，购买前请在 App 内确认。",
+    "MVNO 后付费月租需要 ARC、本人名义的韩国卡或银行账户，以及身份验证。",
+    "US$1 = 1,350 韩元的参考汇率可能与实际扣款不同。"
+   ],
+   "faq": [
+    {
+     "q": "eSIM 能拿到韩国手机号（010）吗？",
+     "a": "Airalo 和 Ubigi 的 eSIM 只有流量，没有韩国手机号。需要 010 号码时，在机场用护照验证后购买 SKT、KT 或 LG U+ 的游客产品。三家都说明游客产品无法接收银行或政府身份验证短信。"
+    },
+    {
+     "q": "eSIM 比机场 SIM 便宜吗？",
+     "a": "只用流量的话更便宜：7 天 Airalo 5GB 为 US$10（约 13,500 韩元）、Ubigi 10GB 为 US$12（约 16,200 韩元），而三大运营商 7 天的 LTE 流量为 35,000 韩元。需要通话和短信则选运营商产品更合适。"
+    },
+    {
+     "q": "没有外国人登录证（ARC）也能用吗？",
+     "a": "Airalo、Ubigi 的 eSIM 和运营商机场产品都只验护照，不需要 ARC。MVNO 后付费月租需要 ARC、本人名义的韩国卡或银行账户和身份验证。"
+    },
+    {
+     "q": "不限量 eSIM 会一直保持高速吗？",
+     "a": "不会。Airalo 不限量每天用满 3GB 后降速至 1Mbps，每 24 小时重置；Ubigi 不限量 7 天 25GB 或 30 天 60GB 后降速至 2Mbps；KT 每天 11GB 高速流量后转为 5Mbps。"
+    },
+    {
+     "q": "什么时候安装、激活 eSIM？",
+     "a": "Airalo 可以提前在稳定网络下安装，到达后自动连接。Ubigi 到达后手机连上支持的网络会自动激活。运营商的 QR 有期限：SKT 购买后 180 天内扫描，KT 90 天内安装，LG U+ 付款后 60 天内开始使用。"
+    },
+    {
+     "q": "eSIM 可以退款吗？",
+     "a": "本次核对未能在官方页面确认 Airalo 和 Ubigi 的退款政策。SKT 仅在当天未使用等有限情况下可退，KT 和 LG U+ 说明 eSIM 不可退款或补发。"
+    },
+    {
+     "q": "停留超过 30 天，用哪个套餐好？",
+     "a": "ARC 下来后选 MVNO 月租：U+ U Mobile 4GB 7,500 韩元、kt M Mobile 10GB 10,400 韩元、Tplus 7GB+3Mbps 13,900 韩元。ARC 之前可以用 KT LTE Welcome Prepaid（30 天 35,000 韩元起，最长 90 天）或 30 天 eSIM，例如 Ubigi 25GB US$25。"
+    }
+   ],
+   "related": [
+    {
+     "href": "/zh/incheon-airport-to-seoul",
+     "label": "仁川机场到首尔 — 按到达时间选交通方式"
+    },
+    {
+     "href": "/zh/korea-convenience-store-guide",
+     "label": "韩国便利店指南 — T-money 购买充值与即时退税"
+    }
+   ],
+   "relatedCalcs": [
+    {
+     "href": "/zh/calc/living-cost",
+     "label": "韩国月生活费计算 — 最低工资·四大保险·房租·汇款"
+    }
+   ],
+   "canonical": "https://dpick.net/zh/esim-korea",
+   "sourceUrls": {
+    "ko": "https://dpick.net/esim-korea",
+    "en": "https://dpick.net/en/esim-korea",
+    "th": "https://dpick.net/th/esim-korea"
+   },
+   "hreflang": [
+    {
+     "hreflang": "ko",
+     "href": "https://dpick.net/esim-korea"
+    },
+    {
+     "hreflang": "th",
+     "href": "https://dpick.net/th/esim-korea"
+    },
+    {
+     "hreflang": "en",
+     "href": "https://dpick.net/en/esim-korea"
+    },
+    {
+     "hreflang": "zh",
+     "href": "https://dpick.net/zh/esim-korea"
+    },
+    {
+     "hreflang": "x-default",
+     "href": "https://dpick.net/esim-korea"
+    }
+   ],
+   "hreflangOptionalJa": {
+    "hreflang": "ja",
+    "href": "https://dpick.net/ja/esim-korea",
+    "note": "ja 확장 팩(/ja/<slug>)이 같은 사이트맵에 반영될 때만 zh 앞에 추가한다. 단독 반영 시 넣지 않는다."
+   },
+   "articleJsonLd": {
+    "@type": "Article",
+    "@id": "https://dpick.net/zh/esim-korea#article",
+    "headline": "韩国 eSIM 对比 2026 — 5GB/7天价格与开通方法",
+    "description": "韩国上网怎么选：Airalo 5GB/7天 US$10、Ubigi 10GB/7天 US$12，三大运营商机场 7 天 LTE 为 35,000 韩元。限速规则、010 号码与开通步骤一次看清。2026-12-21 核对官方资料。",
+    "datePublished": "2027-01-01T00:00:00+09:00",
+    "dateModified": "2027-01-01T00:00:00+09:00",
+    "inLanguage": "zh-CN",
+    "articleSection": "Travel",
+    "keywords": "韩国 eSIM, 韩国电话卡, 韩国上网卡, Airalo 韩国, Ubigi 韩国, 仁川机场 SIM, 韩国 eSIM 价格, 韩国 MVNO",
+    "isBasedOn": "https://dpick.net/esim-korea",
+    "author": {
+     "@type": "Organization",
+     "name": "DPick.net (DPick)",
+     "url": "https://dpick.net/",
+     "alternateName": [
+      "DPick",
+      "DPick.net"
+     ],
+     "@id": "https://dpick.net/#organization"
+    },
+    "publisher": {
+     "@type": "Organization",
+     "name": "DPick.net (DPick)",
+     "url": "https://dpick.net/",
+     "logo": {
+      "@type": "ImageObject",
+      "url": "https://dpick.net/assets/icon-512.png"
+     },
+     "alternateName": [
+      "DPick",
+      "DPick.net"
+     ],
+     "@id": "https://dpick.net/#organization"
+    },
+    "mainEntityOfPage": {
+     "@type": "WebPage",
+     "@id": "https://dpick.net/zh/esim-korea"
+    },
+    "image": [
+     "https://dpick.net/assets/img/articles/dpick-money-20261221-esim-01a.webp",
+     "https://dpick.net/assets/img/articles/dpick-money-20261221-esim-01b.webp"
+    ],
+    "isPartOf": {
+     "@type": "WebSite",
+     "name": "DPick.net (DPick)",
+     "url": "https://dpick.net/",
+     "alternateName": [
+      "DPick",
+      "DPick.net"
+     ],
+     "@id": "https://dpick.net/#website"
+    }
+   },
+   "breadcrumbJsonLd": {
+    "@type": "BreadcrumbList",
+    "@id": "https://dpick.net/zh/esim-korea#breadcrumb",
+    "itemListElement": [
+     {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "DPick 首页",
+      "item": "https://dpick.net/zh/"
+     },
+     {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "韩国 eSIM 指南",
+      "item": "https://dpick.net/zh/esim-korea"
+     }
+    ]
+   },
+   "faqJsonLd": {
+    "@type": "FAQPage",
+    "@id": "https://dpick.net/zh/esim-korea#faq",
+    "inLanguage": "zh-CN",
+    "mainEntity": [
+     {
+      "@type": "Question",
+      "name": "eSIM 能拿到韩国手机号（010）吗？",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Airalo 和 Ubigi 的 eSIM 只有流量，没有韩国手机号。需要 010 号码时，在机场用护照验证后购买 SKT、KT 或 LG U+ 的游客产品。三家都说明游客产品无法接收银行或政府身份验证短信。"
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "eSIM 比机场 SIM 便宜吗？",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "只用流量的话更便宜：7 天 Airalo 5GB 为 US$10（约 13,500 韩元）、Ubigi 10GB 为 US$12（约 16,200 韩元），而三大运营商 7 天的 LTE 流量为 35,000 韩元。需要通话和短信则选运营商产品更合适。"
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "没有外国人登录证（ARC）也能用吗？",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Airalo、Ubigi 的 eSIM 和运营商机场产品都只验护照，不需要 ARC。MVNO 后付费月租需要 ARC、本人名义的韩国卡或银行账户和身份验证。"
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "不限量 eSIM 会一直保持高速吗？",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "不会。Airalo 不限量每天用满 3GB 后降速至 1Mbps，每 24 小时重置；Ubigi 不限量 7 天 25GB 或 30 天 60GB 后降速至 2Mbps；KT 每天 11GB 高速流量后转为 5Mbps。"
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "什么时候安装、激活 eSIM？",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Airalo 可以提前在稳定网络下安装，到达后自动连接。Ubigi 到达后手机连上支持的网络会自动激活。运营商的 QR 有期限：SKT 购买后 180 天内扫描，KT 90 天内安装，LG U+ 付款后 60 天内开始使用。"
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "eSIM 可以退款吗？",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "本次核对未能在官方页面确认 Airalo 和 Ubigi 的退款政策。SKT 仅在当天未使用等有限情况下可退，KT 和 LG U+ 说明 eSIM 不可退款或补发。"
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "停留超过 30 天，用哪个套餐好？",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "ARC 下来后选 MVNO 月租：U+ U Mobile 4GB 7,500 韩元、kt M Mobile 10GB 10,400 韩元、Tplus 7GB+3Mbps 13,900 韩元。ARC 之前可以用 KT LTE Welcome Prepaid（30 天 35,000 韩元起，最长 90 天）或 30 天 eSIM，例如 Ubigi 25GB US$25。"
+      }
+     }
+    ]
+   },
+   "jsonLd": {
+    "articleFaqGraph": {
+     "@context": "https://schema.org",
+     "@graph": [
+      {
+       "@type": "Article",
+       "@id": "https://dpick.net/zh/esim-korea#article",
+       "headline": "韩国 eSIM 对比 2026 — 5GB/7天价格与开通方法",
+       "description": "韩国上网怎么选：Airalo 5GB/7天 US$10、Ubigi 10GB/7天 US$12，三大运营商机场 7 天 LTE 为 35,000 韩元。限速规则、010 号码与开通步骤一次看清。2026-12-21 核对官方资料。",
+       "datePublished": "2027-01-01T00:00:00+09:00",
+       "dateModified": "2027-01-01T00:00:00+09:00",
+       "inLanguage": "zh-CN",
+       "articleSection": "Travel",
+       "keywords": "韩国 eSIM, 韩国电话卡, 韩国上网卡, Airalo 韩国, Ubigi 韩国, 仁川机场 SIM, 韩国 eSIM 价格, 韩国 MVNO",
+       "isBasedOn": "https://dpick.net/esim-korea",
+       "author": {
+        "@type": "Organization",
+        "name": "DPick.net (DPick)",
+        "url": "https://dpick.net/",
+        "alternateName": [
+         "DPick",
+         "DPick.net"
+        ],
+        "@id": "https://dpick.net/#organization"
+       },
+       "publisher": {
+        "@type": "Organization",
+        "name": "DPick.net (DPick)",
+        "url": "https://dpick.net/",
+        "logo": {
+         "@type": "ImageObject",
+         "url": "https://dpick.net/assets/icon-512.png"
+        },
+        "alternateName": [
+         "DPick",
+         "DPick.net"
+        ],
+        "@id": "https://dpick.net/#organization"
+       },
+       "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://dpick.net/zh/esim-korea"
+       },
+       "image": [
+        "https://dpick.net/assets/img/articles/dpick-money-20261221-esim-01a.webp",
+        "https://dpick.net/assets/img/articles/dpick-money-20261221-esim-01b.webp"
+       ],
+       "isPartOf": {
+        "@type": "WebSite",
+        "name": "DPick.net (DPick)",
+        "url": "https://dpick.net/",
+        "alternateName": [
+         "DPick",
+         "DPick.net"
+        ],
+        "@id": "https://dpick.net/#website"
+       }
+      },
+      {
+       "@type": "FAQPage",
+       "@id": "https://dpick.net/zh/esim-korea#faq",
+       "inLanguage": "zh-CN",
+       "mainEntity": [
+        {
+         "@type": "Question",
+         "name": "eSIM 能拿到韩国手机号（010）吗？",
+         "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Airalo 和 Ubigi 的 eSIM 只有流量，没有韩国手机号。需要 010 号码时，在机场用护照验证后购买 SKT、KT 或 LG U+ 的游客产品。三家都说明游客产品无法接收银行或政府身份验证短信。"
+         }
+        },
+        {
+         "@type": "Question",
+         "name": "eSIM 比机场 SIM 便宜吗？",
+         "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "只用流量的话更便宜：7 天 Airalo 5GB 为 US$10（约 13,500 韩元）、Ubigi 10GB 为 US$12（约 16,200 韩元），而三大运营商 7 天的 LTE 流量为 35,000 韩元。需要通话和短信则选运营商产品更合适。"
+         }
+        },
+        {
+         "@type": "Question",
+         "name": "没有外国人登录证（ARC）也能用吗？",
+         "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Airalo、Ubigi 的 eSIM 和运营商机场产品都只验护照，不需要 ARC。MVNO 后付费月租需要 ARC、本人名义的韩国卡或银行账户和身份验证。"
+         }
+        },
+        {
+         "@type": "Question",
+         "name": "不限量 eSIM 会一直保持高速吗？",
+         "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "不会。Airalo 不限量每天用满 3GB 后降速至 1Mbps，每 24 小时重置；Ubigi 不限量 7 天 25GB 或 30 天 60GB 后降速至 2Mbps；KT 每天 11GB 高速流量后转为 5Mbps。"
+         }
+        },
+        {
+         "@type": "Question",
+         "name": "什么时候安装、激活 eSIM？",
+         "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Airalo 可以提前在稳定网络下安装，到达后自动连接。Ubigi 到达后手机连上支持的网络会自动激活。运营商的 QR 有期限：SKT 购买后 180 天内扫描，KT 90 天内安装，LG U+ 付款后 60 天内开始使用。"
+         }
+        },
+        {
+         "@type": "Question",
+         "name": "eSIM 可以退款吗？",
+         "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "本次核对未能在官方页面确认 Airalo 和 Ubigi 的退款政策。SKT 仅在当天未使用等有限情况下可退，KT 和 LG U+ 说明 eSIM 不可退款或补发。"
+         }
+        },
+        {
+         "@type": "Question",
+         "name": "停留超过 30 天，用哪个套餐好？",
+         "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "ARC 下来后选 MVNO 月租：U+ U Mobile 4GB 7,500 韩元、kt M Mobile 10GB 10,400 韩元、Tplus 7GB+3Mbps 13,900 韩元。ARC 之前可以用 KT LTE Welcome Prepaid（30 天 35,000 韩元起，最长 90 天）或 30 天 eSIM，例如 Ubigi 25GB US$25。"
+         }
+        }
+       ]
+      }
+     ]
+    },
+    "breadcrumbList": {
+     "@context": "https://schema.org",
+     "@type": "BreadcrumbList",
+     "@id": "https://dpick.net/zh/esim-korea#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "DPick 首页",
+       "item": "https://dpick.net/zh/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "韩国 eSIM 指南",
+       "item": "https://dpick.net/zh/esim-korea"
+      }
+     ]
+    }
+   },
+   "sources": [
+    {
+     "name": "Airalo South Korea eSIM (USD)",
+     "url": "https://www.airalo.com/south-korea-esim?currency=USD",
+     "checkedAtKst": "2026-12-21 13:45 KST"
+    },
+    {
+     "name": "Airalo South Korea fixed-data plan page",
+     "url": "https://www.airalo.com/south-korea-esim/jang-7days-5gb?currency=USD",
+     "checkedAtKst": "2026-12-21 00:51 KST"
+    },
+    {
+     "name": "Airalo Unlimited Data Plans — Fair Use Policy",
+     "url": "https://www.airalo.com/m/resources/unlimited-data-plans-fair-use-policy/",
+     "checkedAtKst": "2026-12-21 13:46 KST"
+    },
+    {
+     "name": "Ubigi eSIM South Korea",
+     "url": "https://cellulardata.ubigi.com/esim-south-korea/",
+     "checkedAtKst": "2026-12-21 13:46 KST"
+    },
+    {
+     "name": "Ubigi unlimited 7 days",
+     "url": "https://cellulardata.ubigi.com/rates-and-coverage/south-korea-data-plans/south-korea-unlimited-7-days/",
+     "checkedAtKst": "2026-12-21 00:59 KST"
+    },
+    {
+     "name": "Ubigi unlimited 30 days",
+     "url": "https://cellulardata.ubigi.com/rates-and-coverage/south-korea-data-plans/south-korea-unlimited-30-days/",
+     "checkedAtKst": "2026-12-21 00:59 KST"
+    },
+    {
+     "name": "skroaming.com",
+     "url": "https://www.skroaming.com/esim/esim",
+     "checkedAtKst": "2026-12-21 00:49 KST"
+    },
+    {
+     "name": "skroaming.com",
+     "url": "https://www.skroaming.com/esim/detail/palace-all-3day",
+     "checkedAtKst": "2026-12-21 00:49 KST"
+    },
+    {
+     "name": "skroaming.com",
+     "url": "https://www.skroaming.com/esim/detail/5g-palace-all-3day",
+     "checkedAtKst": "2026-12-21 00:49 KST"
+    },
+    {
+     "name": "skroaming.com",
+     "url": "https://www.skroaming.com/roaming/info",
+     "checkedAtKst": "2026-12-21 00:52 KST"
+    },
+    {
+     "name": "roaming.kt.com",
+     "url": "https://roaming.kt.com/kor/esim",
+     "checkedAtKst": "2026-12-21 00:51 KST"
+    },
+    {
+     "name": "roaming.kt.com",
+     "url": "https://roaming.kt.com/kor/main",
+     "checkedAtKst": "2026-12-21 00:52 KST"
+    },
+    {
+     "name": "lguplus.com",
+     "url": "https://www.lguplus.com/korea-sim/kor/pc/product/esim?tab=data",
+     "checkedAtKst": "2026-12-21 00:50 KST"
+    },
+    {
+     "name": "lguplus.com",
+     "url": "https://www.lguplus.com/korea-sim/kor/pc/product/simcard?tab=data-voice",
+     "checkedAtKst": "2026-12-21 00:50 KST"
+    },
+    {
+     "name": "lguplus.com",
+     "url": "https://www.lguplus.com/korea-sim/kor/pc/support/customer-service?tab=icn-t1",
+     "checkedAtKst": "2026-12-21 00:55 KST"
+    },
+    {
+     "name": "tplusmobile.com",
+     "url": "https://tplusmobile.com/main/rate/plan_details?seq=4B2DE9CAEC1BDC2D68DD543E1064B98B636EE493BBF4751FD4EF175B5AEB00E510A8516C92D4D7B012FF732A06AF9F0235947CD19E52ECA6993787ADAD3675C6",
+     "checkedAtKst": "2026-12-21 00:57 KST"
+    },
+    {
+     "name": "lg.co.kr",
+     "url": "https://www.lg.co.kr/media/release/30796",
+     "checkedAtKst": "2026-12-21 00:56 KST"
+    },
+    {
+     "name": "direct.lghellovision.net",
+     "url": "https://direct.lghellovision.net/rate/rateViewUsim.do?pgNum=0301&rateGubun=U&telecomGubun=LGU&menuGubun=LTE",
+     "checkedAtKst": "2026-12-21 00:56 KST"
+    },
+    {
+     "name": "siwolmobile.com",
+     "url": "https://siwolmobile.com/rateplan_view.do?type=T002&subtype=&no=2521",
+     "checkedAtKst": "2026-12-21 00:57 KST"
+    },
+    {
+     "name": "chingumobile.com",
+     "url": "https://chingumobile.com/ko/plans/detail/1849",
+     "checkedAtKst": "2026-12-21 00:57 KST"
+    },
+    {
+     "name": "ktmmobile.com",
+     "url": "https://www.ktmmobile.com/rate/rateProductDetail.do?rateAdsvcCd=PL21CL644&rateAdsvcGdncSeq=207",
+     "checkedAtKst": "2026-12-21 00:58 KST"
+    },
+    {
+     "name": "ktmmobile.com",
+     "url": "https://www.ktmmobile.com/appForm/appFormDesignView.do?prdtIndCd=",
+     "checkedAtKst": "2026-12-21 00:51 KST"
+    },
+    {
+     "name": "uplusumobile.com",
+     "url": "https://www.uplusumobile.com/product/pric/pricDetail?devKdCd=003&seq=299&upPpnCd=003",
+     "checkedAtKst": "2026-12-21 00:58 KST"
+    },
+    {
+     "name": "support.uplusumobile.com",
+     "url": "https://support.uplusumobile.com/hc/ko/articles/4411561657615",
+     "checkedAtKst": "2026-12-21 00:51 KST"
+    },
+    {
+     "name": "globalshop.kt.com",
+     "url": "https://globalshop.kt.com/mobile/mobileLteWelcomePrepaid.do",
+     "checkedAtKst": "2026-12-21 00:54 KST"
+    },
+    {
+     "name": "product.kt.com",
+     "url": "https://product.kt.com/wDic/productDetail.do?ItemCode=1612",
+     "checkedAtKst": "2026-12-21 00:54 KST"
+    },
+    {
+     "name": "pyungyo.com",
+     "url": "https://pyungyo.com/filter/foreigner-ok/",
+     "checkedAtKst": "2026-12-21 00:56 KST"
+    },
+    {
+     "name": "lacha.co.kr",
+     "url": "https://lacha.co.kr/korea-guide/ko/korea-sim-esim-airport/",
+     "checkedAtKst": "2026-12-21 00:51 KST"
+    }
+   ],
+   "metrics": {
+    "sections": 5,
+    "tables": 2,
+    "checksLists": 1,
+    "checklistItems": 6,
+    "paragraphs": 10,
+    "keyPoints": 6,
+    "faq": 7,
+    "cautions": 6,
+    "officialSources": 28,
+    "relatedGuides": 2,
+    "zhCharCount": 5727
+   }
+  },
+  {
+   "id": "incheon-airport-to-seoul",
+   "slug": "incheon-airport-to-seoul",
+   "zhPath": "/zh/incheon-airport-to-seoul",
+   "sourcePaths": {
+    "ko": "/incheon-airport-to-seoul",
+    "en": "/en/incheon-airport-to-seoul",
+    "th": "/th/incheon-airport-to-seoul"
+   },
+   "sitemap": {
+    "changefreq": "monthly",
+    "priority": "0.8",
+    "sourceLastmod": "2026-12-22"
+   },
+   "imageBase": "https://dpick.net/assets/img/articles/",
+   "images": [
+    "dpick-inbound-20261223-airportseoul-01a.webp",
+    "dpick-inbound-20261223-airportseoul-01b.webp"
+   ],
+   "articleSection": "Travel",
+   "guideName": "仁川机场 → 首尔指南",
+   "meta": {
+    "title": "仁川机场到首尔 — 按到达时间选交通方式 2026 | DPick",
+    "description": "按落地时间选路线：AREX 直通列车 13,000 韩元（43 分钟）、普通列车 4,750 韩元（59 分钟）、机场大巴 17,000 韩元、深夜巴士 N6000·N6002·N6701·N6703，出租车起步价 4,800 韩元与固定价 70,000~95,000 韩元。2026-12-22 核对。",
+    "keywords": [
+     "仁川机场到首尔",
+     "仁川机场 机场铁路 AREX",
+     "AREX 票价",
+     "仁川机场大巴 票价",
+     "仁川机场 深夜巴士 N6000",
+     "仁川机场 出租车 费用",
+     "国际出租车 固定价",
+     "首尔站 机场铁路"
+    ],
+    "ogTitle": "仁川机场到首尔 — 按到达时间选交通方式 2026 | DPick",
+    "ogDescription": "按落地时间选路线：AREX 直通列车 13,000 韩元（43 分钟）、普通列车 4,750 韩元（59 分钟）、机场大巴 17,000 韩元、深夜巴士 N6000·N6002·N6701·N6703，出租车起步价 4,800 韩元与固定价 70,000~95,000 韩元。2026-12-22 核对。",
+    "twitterTitle": "仁川机场到首尔 — 按到达时间选交通方式 2026 | DPick",
+    "twitterDescription": "按落地时间选路线：AREX 直通列车 13,000 韩元（43 分钟）、普通列车 4,750 韩元（59 分钟）、机场大巴 17,000 韩元、深夜巴士 N6000·N6002·N6701·N6703，出租车起步价 4,800 韩元与固定价 70,000~95,000 韩元。2026-12-22 核对。",
+    "ogLocale": "zh_CN",
+    "ogLocaleAlternates": [
+     "ko_KR",
+     "th_TH",
+     "en_US"
+    ],
+    "titleLength": 33,
+    "descriptionLength": 152,
+    "keywordCount": 8
+   },
+   "h1": "仁川机场到首尔 — 按到达时间选交通方式（AREX·机场大巴·出租车·深夜巴士）",
+   "kicker": "DPick 指南 · 以官方资料为准",
+   "metaLine": {
+    "updated": "更新于 2026-12-22",
+    "author": "DPick 编辑",
+    "readTime": "8 分钟阅读",
+    "share": "分享"
+   },
+   "summary": "去首尔怎么走最合适，取决于落地时间、行李多少和住在哪里。AREX 直通列车成人 13,000 韩元，到 T1 需 43 分钟、T2 需 51 分钟；普通列车用交通卡从首尔站到 T1 为 4,750 韩元；机场大巴到首尔市中心 17,000 韩元；深夜巴士 N6000、N6002、N6701、N6703 在 23:40~04:50 之间发车。出租车起步价 4,800 韩元，22:00~04:00 夜间加成 20~40%，到首尔的固定价为 70,000~95,000 韩元。内容以 2026 年 12 月 22 日核对的 AREX 与仁川机场官方信息为准。",
+   "disclosure": "本页不含联盟营销链接。DPick 不代办交通或住宿预订；票价和时刻请以官方公告为准。",
+   "keyPoints": [
+    "AREX 直通列车：成人 13,000 韩元（儿童 9,500）·首尔站–T1 43 分钟·T2 51 分钟·不停靠·指定座席·需另购车票",
+    "AREX 普通列车：首尔站–T1 4,750 韩元·T2 5,350 韩元（交通卡）·T1 59 分钟·T2 66 分钟·单程票加收 100 韩元并收 500 韩元押金",
+    "首末班车：机场→首尔站 直通 T2 05:16–22:40·T1 05:24–22:48；普通 到首尔站 T1 05:14–23:38·T2 05:08–23:32",
+    "机场大巴（豪华巴士）：到首尔市中心 成人 17,000 韩元·儿童 12,000 韩元·T1 1 楼路边·T2 B1 交通中心·车上不收外国信用卡",
+    "出租车：起步价 4,800 韩元·23:00~02:00 夜间加价 40%·国际出租车区域固定价 首尔 A 区 70,000~E 区 95,000 韩元（含过路费）",
+    "深夜巴士：N6000、N6002 成人 17,000 韩元，N6701、N6703 成人 18,000 韩元·T1 23:40~04:50 发车"
+   ],
+   "sections": [
+    {
+     "id": "sec-overview",
+     "h2": "一眼看懂",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "从仁川机场到首尔主要有四种方式：机场铁路 AREX、机场大巴（豪华巴士）、出租车，以及过了午夜仍在运行的深夜巴士。哪种最好，取决于落地时间、行李数量和住宿位置。"
+      },
+      {
+       "type": "p",
+       "text": "仁川机场建议落地后预留 1~2 小时办理入境，再安排交通。"
+      },
+      {
+       "type": "table",
+       "caption": "仁川机场→首尔 交通方式对比（成人单程·2026-12-22 核对）",
+       "headers": [
+        "方式",
+        "票价（成人单程）",
+        "所需时间",
+        "上车地点·支付",
+        "备注"
+       ],
+       "rows": [
+        [
+         "AREX 直通列车",
+         "KRW 13,000（儿童 9,500）",
+         "T1 43 分钟·T2 51 分钟",
+         "首尔站 B2 或各航站楼 B1 交通中心 AREX 窗口·另购车票",
+         "不停靠·指定座席·免费 Wi-Fi·标准票价 18,500（T1）/19,100（T2）韩元，现按优惠价 13,000 韩元出售"
+        ],
+        [
+         "AREX 普通列车",
+         "KRW 4,750（T1）·KRW 5,350（T2）",
+         "T1 59 分钟·T2 66 分钟（部分车次多 2~6 分钟）",
+         "刷交通卡·单程票加收 100 韩元并收 500 韩元押金",
+         "停靠弘大入口、孔德、金浦机场等·首尔站–弘大入口 1,550 韩元·金浦机场 1,750 韩元"
+        ],
+        [
+         "机场大巴（豪华巴士）",
+         "KRW 17,000（儿童 12,000）",
+         "视路线和路况而定",
+         "T1 1 楼出口外·T2 B1 公交站·现金或韩国交通卡",
+         "经金浦机场 16,000 韩元·不接受预约，先到先上·不能用气候同行卡和外国卡"
+        ],
+        [
+         "普通出租车（打表）",
+         "起步 KRW 4,800（1.6km）+ 每 131m 100 韩元",
+         "视目的地和路况而定",
+         "T1 5C·6C·6D·T2 7C",
+         "22:00–23:00、02:00–04:00 加 20%，23:00–02:00 加 40%·过路费另计"
+        ],
+        [
+         "高级·大型出租车（打表）",
+         "起步 KRW 7,000（3km）+ 每 151m 200 韩元",
+         "视目的地和路况而定",
+         "T1 7C·8C·T2 7D",
+         "22:00–04:00 加 20%·含 9 座车"
+        ],
+        [
+         "国际出租车（区域固定价）",
+         "普通 KRW 70,000–95,000·高级/大型 KRW 100,000–140,000",
+         "按区域固定（不受堵车影响）",
+         "T1 4C·T2 3C·提供外语服务的指定车辆",
+         "含过路费·首尔 A–E 区·咨询 1644-2255"
+        ]
+       ]
+      },
+      {
+       "type": "note",
+       "text": "票价与时刻以 2026 年 12 月 22 日核对的官方信息为准。国际出租车和 Smart Taxi 站台（T1 4C、T2 3C）提供官方区域固定价和外语服务。"
+      }
+     ]
+    },
+    {
+     "id": "sec-by-time",
+     "h2": "按到达时间选",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "05:00–22:30 落地，去首尔站、明洞、孔德或龙山：AREX 直通列车（快、有座）或普通列车（更便宜）。去弘大、金浦机场或数码媒体城：AREX 普通列车直达。",
+        "想一趟到酒店门口、3~4 人同行或行李多：机场大巴，或国际出租车区域固定价（首尔各区 70,000~95,000 韩元）。",
+        "22:30–24:00 落地：错过末班直通列车（T1 22:48）后，坐普通列车到首尔站（T1 23:38·T2 23:32）；再晚就坐深夜巴士或出租车。",
+        "00:00–05:00 落地：深夜巴士 N6000、N6002、N6701、N6703，或出租车。"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "sec-arex",
+     "h2": "AREX 直通列车与普通列车的区别和购票",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "直通列车只在首尔站和仁川机场 T1、T2 停靠。成人 13,000 韩元、儿童 9,500 韩元，到 T1 需 43 分钟、到 T2 需 51 分钟。车内设指定座席，配有乘务员和免费 Wi-Fi，也可以免费使用首尔站城市机场航站楼。车票在首尔站 B2 的 AREX 窗口或各航站楼 B1 交通中心购买，也可使用自助售票机。不能用交通卡直接刷卡上车。AREX 标示的标准票价为 18,500（T1）·19,100（T2）韩元，目前按 13,000 韩元的优惠价出售。"
+      },
+      {
+       "type": "p",
+       "text": "普通列车是每站停靠的广域地铁。用交通卡从首尔站到 T1 为 4,750 韩元、到 T2 为 5,350 韩元，分别需要 59 分钟和 66 分钟（部分车次多 2~6 分钟）。在首尔市内下车便宜得多：弘大入口、孔德各 1,550 韩元，金浦机场 1,750 韩元。单程票加收 100 韩元并收 500 韩元押金，在到达站退还。"
+      },
+      {
+       "type": "p",
+       "text": "时刻：直通列车首尔站 06:00–23:00 发车，从机场出发 T2 05:16–22:40、T1 05:24–22:48。普通列车首尔站 05:20–23:40 发车，机场→首尔站 T1 05:14–23:38、T2 05:08–23:32。之后的 23:56（T1）和 23:50（T2）末班车只到数码媒体城，所以要去首尔站、孔德或弘大，必须在 23:38 前通过闸机。"
+      }
+     ]
+    },
+    {
+     "id": "sec-bus",
+     "h2": "机场大巴（豪华巴士）— 路线、票价、支付",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "到首尔市中心的豪华巴士成人 17,000 韩元、儿童 12,000 韩元；经金浦机场的路线 16,000 韩元（儿童 12,000 韩元）。代表路线有 6001（首尔站·明洞·东大门）、6002（清凉里·钟路·新村·合井）、6015（明洞·忠正路·孔德·麻浦）、6005（光化门·市厅·弘济·数码媒体城）和 6007（汝矣岛）。"
+      },
+      {
+       "type": "p",
+       "text": "上车地点因航站楼而异。T1 在 1 楼出口外上车，T2 在交通中心 B1 公交站上车。T1 人工售票处位于 1 楼 4、6、9、11 号门（05:40–22:20，4 号门只在 01:30–03:30 关闭），自助售票机 24 小时开放。T2 售票处在 B1，04:00–24:00。"
+      },
+      {
+       "type": "p",
+       "text": "机场往市区方向，持票乘客优先上车。例外：T1 的 6001、6002、6015 路线按先后顺序，现金、交通卡、车票都可以上车；T2 所有路线都必须先买票。不接受预约。车上只收现金或韩国交通卡（T-money 等），不能用气候同行卡和外国信用卡、借记卡。行李每人免费 2 件（每件 28 英寸以内、20kg 以内、三边之和 158cm 以内），超出部分每件 8,000 韩元（金浦机场 4,000 韩元）。"
+      }
+     ]
+    },
+    {
+     "id": "sec-taxi",
+     "h2": "出租车 — 打表价、夜间加成、区域固定价",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "普通（中型）出租车起步价 4,800 韩元（1.6km），之后每 131m 或慢行每 30 秒加收 100 韩元。高级·大型（9 座）出租车起步价 7,000 韩元（3km），之后每 151m 加收 200 韩元。据仁川机场公告，普通出租车夜间加成为 22:00–23:00 和 02:00–04:00 加 20%、23:00–02:00 加 40%；高级·大型出租车 22:00–04:00 加 20%。从仁川机场到首尔、仁川和京畿 6 个市（富川、光明、金浦、高阳等）不收跨市加价。"
+      },
+      {
+       "type": "p",
+       "text": "想提前知道价格，就用国际出租车（International Taxi）或 Smart Taxi 的首尔区域固定价。按首尔官方价目表，普通出租车 A 区江西区（麻谷·金浦机场附近）70,000 韩元、B 区麻浦·弘大 75,000 韩元、C 区中区·钟路（明洞·首尔站）85,000 韩元、D 区江南 90,000 韩元、E 区蚕室 95,000 韩元；高级·大型出租车 100,000~140,000 韩元，均含过路费。这些是提供外语服务的官方指定出租车，在 T1 4C、T2 3C 站台上车。预约和咨询：1644-2255。"
+      },
+      {
+       "type": "p",
+       "text": "普通出租车在 T1 5C·6C·6D（首尔）、6D（京畿）、5D（仁川）站台，高级·大型在 7C·8C；T2 普通出租车首尔 7C、京畿 6D、仁川 5D，高级·大型 7D。请在官方站台上车，避开机场提醒的“冒充出租车的叫车面包车”。"
+      },
+      {
+       "type": "table",
+       "caption": "首尔出租车区域固定价（仁川机场↔首尔，含过路费）",
+       "headers": [
+        "区域",
+        "首尔各区（热门地区）",
+        "普通出租车",
+        "高级·大型出租车"
+       ],
+       "rows": [
+        [
+         "A",
+         "江西区（麻谷、金浦机场附近）",
+         "KRW 70,000",
+         "KRW 100,000"
+        ],
+        [
+         "B",
+         "阳川区、九老区、永登浦区、麻浦区、恩平区、西大门区（弘大、汝矣岛、新村）",
+         "KRW 75,000",
+         "KRW 110,000"
+        ],
+        [
+         "C",
+         "衿川区、冠岳区、铜雀区、龙山区、中区、钟路区（明洞、首尔站、梨泰院、仁寺洞）",
+         "KRW 85,000",
+         "KRW 120,000"
+        ],
+        [
+         "D",
+         "瑞草区、江南区、城东区、东大门区、城北区、江北区（江南、圣水）",
+         "KRW 90,000",
+         "KRW 130,000"
+        ],
+        [
+         "E",
+         "松坡区、江东区、广津区、中浪区、芦原区、道峰区（蚕室）",
+         "KRW 95,000",
+         "KRW 140,000"
+        ]
+       ]
+      },
+      {
+       "type": "note",
+       "text": "依据首尔市官方出租车票价页面（2026-10-14 更新）的国际出租车区域价。按车计价、单程、含过路费。建议至少提前 48 小时预约，也可当天在机场站台上车。"
+      }
+     ]
+    },
+    {
+     "id": "sec-night",
+     "h2": "深夜到达 — 深夜巴士与末班车",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "临近午夜时，深夜巴士通常比出租车便宜。从 T1 出发：N6000（江南高速巴士客运站）和 N6002（清凉里）成人 17,000 韩元、儿童 10,000 韩元；N6701（东大门设计广场）和 N6703（广渡口站）成人 18,000 韩元、儿童 12,000 韩元。23:40~04:50 发车，车票在售票处和自助售票机购买。到松亭站的票价为 10,000 韩元。"
+      },
+      {
+       "type": "p",
+       "text": "算末班车要按离开航站楼的时间，而不是落地时间。直通列车末班为 T1 22:48，到首尔站的普通列车末班为 T1 23:38。之后的 23:56 普通列车只到数码媒体城，所以必须在 23:38 前通过闸机。T2 的末班时间是直通 22:40、普通 23:32。"
+      },
+      {
+       "type": "table",
+       "caption": "仁川机场深夜巴士到首尔 — 路线·票价·发车时间（T1）",
+       "headers": [
+        "路线",
+        "目的地（主要停靠站·所需时间）",
+        "成人/儿童票价",
+        "T1 发车时刻",
+        "到达终点"
+       ],
+       "rows": [
+        [
+         "N6000",
+         "江南高速巴士客运站（松亭 40 分钟·盐仓 50 分钟）",
+         "KRW 17,000 / 10,000",
+         "00:10, 00:50, 01:30, 02:10, 03:40, 04:20",
+         "70 分钟"
+        ],
+        [
+         "N6002",
+         "清凉里（弘大 45 分钟·兴仁之门 75 分钟）",
+         "KRW 17,000 / 10,000",
+         "00:00, 00:30, 01:00, 01:40, 04:00, 04:40",
+         "90 分钟"
+        ],
+        [
+         "N6701",
+         "东大门设计广场（麻浦 50 分钟·首尔站 60 分钟）",
+         "KRW 18,000 / 12,000",
+         "23:50, 00:40, 01:40, 03:45, 04:40",
+         "70 分钟"
+        ],
+        [
+         "N6703",
+         "广渡口站（西来 50 分钟·COEX 65 分钟·蚕室乐天世界 70 分钟）",
+         "KRW 18,000 / 12,000",
+         "23:40, 00:20, 01:05, 01:45, 03:50, 04:50",
+         "85 分钟"
+        ]
+       ]
+      },
+      {
+       "type": "note",
+       "text": "依据仁川机场深夜巴士页面。车票在售票处或自助售票机购买（部分路线可通过 T-money GO App 购买）。到松亭站成人 10,000 韩元、儿童 6,000 韩元。T2 的发车时刻请查官方信息。"
+      }
+     ]
+    },
+    {
+     "id": "sec-after-landing",
+     "h2": "落地后立刻要做的三件事",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "准备交通卡：在机场便利店买 T-money（约 3,000 韩元）或 T-money 旅游卡（4,000 韩元），用韩元现金充值后即可乘坐地铁、公交和部分出租车。",
+        "行李多或想直接到酒店：比较国际出租车固定价与豪华巴士；去首尔站、明洞或弘大，先看 AREX。",
+        "手机流量（eSIM/SIM）见《韩国 eSIM 对比》，便利店与 T-money 见《韩国便利店指南》，生活费与汇款见《韩国月生活费计算》（下方链接）。"
+       ]
+      }
+     ]
+    }
+   ],
+   "cautions": [
+    "票价、时刻和加价以 2026 年 12 月 22 日核对的官方信息为准，可能因新公告或路况变化。出发前请再确认 AREX、仁川机场和机场大巴的公告。",
+    "13,000 韩元的 AREX 直通列车票价是现行优惠价，不是标准票价（T1 18,500·T2 19,100 韩元）。请留意官方公告。",
+    "末班普通列车（T1 23:56·T2 23:50）只到数码媒体城。",
+    "机场大巴不接受预约（先到先上），车上不能使用气候同行卡和外国信用卡、借记卡。",
+    "出租车费用随口表、过路费和夜间加成变化；固定价只适用于国际出租车等首尔批准的区域价出租车。",
+    "请避开官方站台外“冒充出租车的叫车面包车”，只在指定出租车站台上车。",
+    "本页不含联盟营销链接，也不代办预订。"
+   ],
+   "faq": [
+    {
+     "q": "从仁川机场到首尔站最快的方法是什么？",
+     "a": "AREX 直通列车到 T1 需 43 分钟、到 T2 需 51 分钟，成人 13,000 韩元，中途不停靠并有指定座席。普通列车用交通卡到 T1 为 4,750 韩元、到 T2 为 5,350 韩元，需要 59~66 分钟。"
+    },
+    {
+     "q": "深夜到达，还有进首尔的列车吗？",
+     "a": "直通列车末班 T1 22:48、T2 22:40。到首尔站的普通列车末班 T1 23:38、T2 23:32；之后的 23:56（T1）和 23:50（T2）列车只到数码媒体城。再晚就坐深夜巴士 N6000、N6002、N6701、N6703 或出租车。"
+    },
+    {
+     "q": "该坐机场大巴还是机场铁路？",
+     "a": "去首尔站、明洞、孔德或弘大，AREX 快且时间稳定。想一趟到酒店门口、3~4 人同行或行李多，坐机场大巴（17,000 韩元）或国际出租车固定价更方便。"
+    },
+    {
+     "q": "出租车要多少钱？",
+     "a": "普通出租车起步价 4,800 韩元（1.6km），之后每 131m 100 韩元，23:00~02:00 加收 40% 夜间加成。国际出租车到首尔的固定价为普通车 70,000~95,000 韩元、高级或大型车 100,000~140,000 韩元，含过路费。实际打表价取决于目的地、路况和过路费。"
+    },
+    {
+     "q": "什么时候用国际出租车固定价？",
+     "a": "想避免打表价随路况波动，或 3~4 人同行时。票价按首尔 A–E 区划分并含过路费。在 T1 4C 或 T2 3C 站台上车，预约电话 1644-2255。"
+    },
+    {
+     "q": "没有交通卡怎么坐车？",
+     "a": "在 AREX 车站的自助售票机买单程交通卡（交通卡票价 + 100 韩元，其中 500 韩元押金在到达站退还）。坐机场大巴请在售票处或自助机买票，T1 部分路线可付现金。最省事的还是在机场便利店买 T-money 并充值。"
+    },
+    {
+     "q": "深夜巴士在哪里坐、多少钱？",
+     "a": "深夜巴士从 T1 在 23:40~04:50 发车。N6000（江南高速巴士客运站）和 N6002（清凉里）成人 17,000 韩元；N6701（东大门设计广场）和 N6703（广渡口站）成人 18,000 韩元。在售票处或自助机买票。T2 的发车时刻请查官方信息。"
+    }
+   ],
+   "related": [
+    {
+     "href": "/zh/korea-convenience-store-guide",
+     "label": "韩国便利店指南 — T-money 购买充值与即时退税"
+    },
+    {
+     "href": "/zh/korea-shopping-tax-refund",
+     "label": "韩国购物退税指南 — Olive Young、免税店与退税额度"
+    },
+    {
+     "href": "/zh/korea-grand-sale-2027",
+     "label": "2027 韩国购物季 — 53 天优惠指南"
+    },
+    {
+     "href": "/zh/esim-korea",
+     "label": "韩国 eSIM 对比 — 价格与开通方法"
+    }
+   ],
+   "relatedCalcs": [
+    {
+     "href": "/zh/calc/living-cost",
+     "label": "韩国月生活费计算 — 最低工资·四大保险·房租·汇款"
+    }
+   ],
+   "canonical": "https://dpick.net/zh/incheon-airport-to-seoul",
+   "sourceUrls": {
+    "ko": "https://dpick.net/incheon-airport-to-seoul",
+    "en": "https://dpick.net/en/incheon-airport-to-seoul",
+    "th": "https://dpick.net/th/incheon-airport-to-seoul"
+   },
+   "hreflang": [
+    {
+     "hreflang": "ko",
+     "href": "https://dpick.net/incheon-airport-to-seoul"
+    },
+    {
+     "hreflang": "th",
+     "href": "https://dpick.net/th/incheon-airport-to-seoul"
+    },
+    {
+     "hreflang": "en",
+     "href": "https://dpick.net/en/incheon-airport-to-seoul"
+    },
+    {
+     "hreflang": "zh",
+     "href": "https://dpick.net/zh/incheon-airport-to-seoul"
+    },
+    {
+     "hreflang": "x-default",
+     "href": "https://dpick.net/incheon-airport-to-seoul"
+    }
+   ],
+   "hreflangOptionalJa": {
+    "hreflang": "ja",
+    "href": "https://dpick.net/ja/incheon-airport-to-seoul",
+    "note": "ja 확장 팩(/ja/<slug>)이 같은 사이트맵에 반영될 때만 zh 앞에 추가한다. 단독 반영 시 넣지 않는다."
+   },
+   "articleJsonLd": {
+    "@type": "Article",
+    "@id": "https://dpick.net/zh/incheon-airport-to-seoul#article",
+    "headline": "仁川机场到首尔 — 按到达时间选交通方式（AREX·机场大巴·出租车·深夜巴士）",
+    "description": "按落地时间选路线：AREX 直通列车 13,000 韩元（43 分钟）、普通列车 4,750 韩元（59 分钟）、机场大巴 17,000 韩元、深夜巴士 N6000·N6002·N6701·N6703，出租车起步价 4,800 韩元与固定价 70,000~95,000 韩元。2026-12-22 核对。",
+    "datePublished": "2027-01-01T00:00:00+09:00",
+    "dateModified": "2027-01-01T00:00:00+09:00",
+    "inLanguage": "zh-CN",
+    "articleSection": "Travel",
+    "keywords": "仁川机场到首尔, 仁川机场 机场铁路 AREX, AREX 票价, 仁川机场大巴 票价, 仁川机场 深夜巴士 N6000, 仁川机场 出租车 费用, 国际出租车 固定价, 首尔站 机场铁路",
+    "isBasedOn": "https://dpick.net/incheon-airport-to-seoul",
+    "author": {
+     "@type": "Organization",
+     "name": "DPick.net (DPick)",
+     "url": "https://dpick.net/",
+     "alternateName": [
+      "DPick",
+      "DPick.net"
+     ],
+     "@id": "https://dpick.net/#organization"
+    },
+    "publisher": {
+     "@type": "Organization",
+     "name": "DPick.net (DPick)",
+     "url": "https://dpick.net/",
+     "logo": {
+      "@type": "ImageObject",
+      "url": "https://dpick.net/assets/icon-512.png"
+     },
+     "alternateName": [
+      "DPick",
+      "DPick.net"
+     ],
+     "@id": "https://dpick.net/#organization"
+    },
+    "mainEntityOfPage": {
+     "@type": "WebPage",
+     "@id": "https://dpick.net/zh/incheon-airport-to-seoul"
+    },
+    "image": [
+     "https://dpick.net/assets/img/articles/dpick-inbound-20261223-airportseoul-01a.webp",
+     "https://dpick.net/assets/img/articles/dpick-inbound-20261223-airportseoul-01b.webp"
+    ],
+    "isPartOf": {
+     "@type": "WebSite",
+     "name": "DPick.net (DPick)",
+     "url": "https://dpick.net/",
+     "alternateName": [
+      "DPick",
+      "DPick.net"
+     ],
+     "@id": "https://dpick.net/#website"
+    }
+   },
+   "breadcrumbJsonLd": {
+    "@type": "BreadcrumbList",
+    "@id": "https://dpick.net/zh/incheon-airport-to-seoul#breadcrumb",
+    "itemListElement": [
+     {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "DPick 首页",
+      "item": "https://dpick.net/zh/"
+     },
+     {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "仁川机场 → 首尔指南",
+      "item": "https://dpick.net/zh/incheon-airport-to-seoul"
+     }
+    ]
+   },
+   "faqJsonLd": {
+    "@type": "FAQPage",
+    "@id": "https://dpick.net/zh/incheon-airport-to-seoul#faq",
+    "inLanguage": "zh-CN",
+    "mainEntity": [
+     {
+      "@type": "Question",
+      "name": "从仁川机场到首尔站最快的方法是什么？",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "AREX 直通列车到 T1 需 43 分钟、到 T2 需 51 分钟，成人 13,000 韩元，中途不停靠并有指定座席。普通列车用交通卡到 T1 为 4,750 韩元、到 T2 为 5,350 韩元，需要 59~66 分钟。"
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "深夜到达，还有进首尔的列车吗？",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "直通列车末班 T1 22:48、T2 22:40。到首尔站的普通列车末班 T1 23:38、T2 23:32；之后的 23:56（T1）和 23:50（T2）列车只到数码媒体城。再晚就坐深夜巴士 N6000、N6002、N6701、N6703 或出租车。"
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "该坐机场大巴还是机场铁路？",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "去首尔站、明洞、孔德或弘大，AREX 快且时间稳定。想一趟到酒店门口、3~4 人同行或行李多，坐机场大巴（17,000 韩元）或国际出租车固定价更方便。"
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "出租车要多少钱？",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "普通出租车起步价 4,800 韩元（1.6km），之后每 131m 100 韩元，23:00~02:00 加收 40% 夜间加成。国际出租车到首尔的固定价为普通车 70,000~95,000 韩元、高级或大型车 100,000~140,000 韩元，含过路费。实际打表价取决于目的地、路况和过路费。"
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "什么时候用国际出租车固定价？",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "想避免打表价随路况波动，或 3~4 人同行时。票价按首尔 A–E 区划分并含过路费。在 T1 4C 或 T2 3C 站台上车，预约电话 1644-2255。"
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "没有交通卡怎么坐车？",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "在 AREX 车站的自助售票机买单程交通卡（交通卡票价 + 100 韩元，其中 500 韩元押金在到达站退还）。坐机场大巴请在售票处或自助机买票，T1 部分路线可付现金。最省事的还是在机场便利店买 T-money 并充值。"
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "深夜巴士在哪里坐、多少钱？",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "深夜巴士从 T1 在 23:40~04:50 发车。N6000（江南高速巴士客运站）和 N6002（清凉里）成人 17,000 韩元；N6701（东大门设计广场）和 N6703（广渡口站）成人 18,000 韩元。在售票处或自助机买票。T2 的发车时刻请查官方信息。"
+      }
+     }
+    ]
+   },
+   "jsonLd": {
+    "articleFaqGraph": {
+     "@context": "https://schema.org",
+     "@graph": [
+      {
+       "@type": "Article",
+       "@id": "https://dpick.net/zh/incheon-airport-to-seoul#article",
+       "headline": "仁川机场到首尔 — 按到达时间选交通方式（AREX·机场大巴·出租车·深夜巴士）",
+       "description": "按落地时间选路线：AREX 直通列车 13,000 韩元（43 分钟）、普通列车 4,750 韩元（59 分钟）、机场大巴 17,000 韩元、深夜巴士 N6000·N6002·N6701·N6703，出租车起步价 4,800 韩元与固定价 70,000~95,000 韩元。2026-12-22 核对。",
+       "datePublished": "2027-01-01T00:00:00+09:00",
+       "dateModified": "2027-01-01T00:00:00+09:00",
+       "inLanguage": "zh-CN",
+       "articleSection": "Travel",
+       "keywords": "仁川机场到首尔, 仁川机场 机场铁路 AREX, AREX 票价, 仁川机场大巴 票价, 仁川机场 深夜巴士 N6000, 仁川机场 出租车 费用, 国际出租车 固定价, 首尔站 机场铁路",
+       "isBasedOn": "https://dpick.net/incheon-airport-to-seoul",
+       "author": {
+        "@type": "Organization",
+        "name": "DPick.net (DPick)",
+        "url": "https://dpick.net/",
+        "alternateName": [
+         "DPick",
+         "DPick.net"
+        ],
+        "@id": "https://dpick.net/#organization"
+       },
+       "publisher": {
+        "@type": "Organization",
+        "name": "DPick.net (DPick)",
+        "url": "https://dpick.net/",
+        "logo": {
+         "@type": "ImageObject",
+         "url": "https://dpick.net/assets/icon-512.png"
+        },
+        "alternateName": [
+         "DPick",
+         "DPick.net"
+        ],
+        "@id": "https://dpick.net/#organization"
+       },
+       "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://dpick.net/zh/incheon-airport-to-seoul"
+       },
+       "image": [
+        "https://dpick.net/assets/img/articles/dpick-inbound-20261223-airportseoul-01a.webp",
+        "https://dpick.net/assets/img/articles/dpick-inbound-20261223-airportseoul-01b.webp"
+       ],
+       "isPartOf": {
+        "@type": "WebSite",
+        "name": "DPick.net (DPick)",
+        "url": "https://dpick.net/",
+        "alternateName": [
+         "DPick",
+         "DPick.net"
+        ],
+        "@id": "https://dpick.net/#website"
+       }
+      },
+      {
+       "@type": "FAQPage",
+       "@id": "https://dpick.net/zh/incheon-airport-to-seoul#faq",
+       "inLanguage": "zh-CN",
+       "mainEntity": [
+        {
+         "@type": "Question",
+         "name": "从仁川机场到首尔站最快的方法是什么？",
+         "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "AREX 直通列车到 T1 需 43 分钟、到 T2 需 51 分钟，成人 13,000 韩元，中途不停靠并有指定座席。普通列车用交通卡到 T1 为 4,750 韩元、到 T2 为 5,350 韩元，需要 59~66 分钟。"
+         }
+        },
+        {
+         "@type": "Question",
+         "name": "深夜到达，还有进首尔的列车吗？",
+         "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "直通列车末班 T1 22:48、T2 22:40。到首尔站的普通列车末班 T1 23:38、T2 23:32；之后的 23:56（T1）和 23:50（T2）列车只到数码媒体城。再晚就坐深夜巴士 N6000、N6002、N6701、N6703 或出租车。"
+         }
+        },
+        {
+         "@type": "Question",
+         "name": "该坐机场大巴还是机场铁路？",
+         "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "去首尔站、明洞、孔德或弘大，AREX 快且时间稳定。想一趟到酒店门口、3~4 人同行或行李多，坐机场大巴（17,000 韩元）或国际出租车固定价更方便。"
+         }
+        },
+        {
+         "@type": "Question",
+         "name": "出租车要多少钱？",
+         "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "普通出租车起步价 4,800 韩元（1.6km），之后每 131m 100 韩元，23:00~02:00 加收 40% 夜间加成。国际出租车到首尔的固定价为普通车 70,000~95,000 韩元、高级或大型车 100,000~140,000 韩元，含过路费。实际打表价取决于目的地、路况和过路费。"
+         }
+        },
+        {
+         "@type": "Question",
+         "name": "什么时候用国际出租车固定价？",
+         "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "想避免打表价随路况波动，或 3~4 人同行时。票价按首尔 A–E 区划分并含过路费。在 T1 4C 或 T2 3C 站台上车，预约电话 1644-2255。"
+         }
+        },
+        {
+         "@type": "Question",
+         "name": "没有交通卡怎么坐车？",
+         "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "在 AREX 车站的自助售票机买单程交通卡（交通卡票价 + 100 韩元，其中 500 韩元押金在到达站退还）。坐机场大巴请在售票处或自助机买票，T1 部分路线可付现金。最省事的还是在机场便利店买 T-money 并充值。"
+         }
+        },
+        {
+         "@type": "Question",
+         "name": "深夜巴士在哪里坐、多少钱？",
+         "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "深夜巴士从 T1 在 23:40~04:50 发车。N6000（江南高速巴士客运站）和 N6002（清凉里）成人 17,000 韩元；N6701（东大门设计广场）和 N6703（广渡口站）成人 18,000 韩元。在售票处或自助机买票。T2 的发车时刻请查官方信息。"
+         }
+        }
+       ]
+      }
+     ]
+    },
+    "breadcrumbList": {
+     "@context": "https://schema.org",
+     "@type": "BreadcrumbList",
+     "@id": "https://dpick.net/zh/incheon-airport-to-seoul#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "DPick 首页",
+       "item": "https://dpick.net/zh/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "仁川机场 → 首尔指南",
+       "item": "https://dpick.net/zh/incheon-airport-to-seoul"
+      }
+     ]
+    }
+   },
+   "sources": [
+    {
+     "name": "AREX “Express Train overview”",
+     "url": "https://www.airportrailroad.com/train/express/introduce",
+     "checkedAtKst": "2026-12-22 23:32 KST"
+    },
+    {
+     "name": "AREX “All-stop train fares”",
+     "url": "https://www.airportrailroad.com/train/normal/fare",
+     "checkedAtKst": "2026-12-22 23:32 KST"
+    },
+    {
+     "name": "AREX “Express timetable”",
+     "url": "https://www.airportrailroad.com/train/express/info",
+     "checkedAtKst": "2026-12-22 23:33 KST"
+    },
+    {
+     "name": "AREX official portal (arex.or.kr)",
+     "url": "https://www.arex.or.kr/",
+     "checkedAtKst": "2026-12-22 23:32 KST"
+    },
+    {
+     "name": "Incheon Airport “Taxi guide”",
+     "url": "https://www.airport.kr/ap_ko/986/subview.do",
+     "checkedAtKst": "2026-12-22 23:33 KST"
+    },
+    {
+     "name": "Incheon Airport “Late-night buses to Seoul”",
+     "url": "https://airinfo.airport.kr/ap_ko/979/subview.do",
+     "checkedAtKst": "2026-12-22 23:33 KST"
+    },
+    {
+     "name": "Airport Limousine “Standard fares”",
+     "url": "https://www.airportlimousine.co.kr/sub/sub02_01.php",
+     "checkedAtKst": "2026-12-22 23:34 KST"
+    },
+    {
+     "name": "Airport Limousine “Boarding points and ticket offices”",
+     "url": "https://www.airportlimousine.co.kr/sub/sub02_02.php",
+     "checkedAtKst": "2026-12-22 23:34 KST"
+    },
+    {
+     "name": "Airport Limousine “Passenger guidelines”",
+     "url": "https://www.airportlimousine.co.kr/index.php",
+     "checkedAtKst": "2026-12-22 23:35 KST"
+    },
+    {
+     "name": "Seoul Metropolitan Government “Seoul taxi fares” (updated Oct 14, 2026)",
+     "url": "https://news.seoul.go.kr/traffic/archives/1659",
+     "checkedAtKst": "2026-12-22 23:35 KST"
+    },
+    {
+     "name": "Seoul price information “Taxi”",
+     "url": "https://sftc.seoul.go.kr/seoul/mulga/main/contents.do?menuNo=200023",
+     "checkedAtKst": "2026-12-22 23:36 KST"
+    },
+    {
+     "name": "Incheon Airport “Terminal 1” guide",
+     "url": "https://www.airport.kr/ap_ko/972/subview.do",
+     "checkedAtKst": "2026-12-22 23:36 KST"
+    },
+    {
+     "name": "ICN Info “Incheon Airport railroad guide” (summarizing AREX official timetable checked Dec 17, 2026)",
+     "url": "https://www.icn-info.co.kr/guide/airport-railroad",
+     "checkedAtKst": "2026-12-22 23:37 KST"
+    }
+   ],
+   "metrics": {
+    "sections": 7,
+    "tables": 3,
+    "checksLists": 0,
+    "checklistItems": 0,
+    "paragraphs": 13,
+    "keyPoints": 6,
+    "faq": 7,
+    "cautions": 7,
+    "officialSources": 13,
+    "relatedGuides": 4,
+    "zhCharCount": 6832
+   }
+  },
+  {
+   "id": "korea-convenience-store-guide",
+   "slug": "korea-convenience-store-guide",
+   "zhPath": "/zh/korea-convenience-store-guide",
+   "sourcePaths": {
+    "ko": "/korea-convenience-store-guide",
+    "en": "/en/korea-convenience-store-guide",
+    "th": "/th/korea-convenience-store-guide"
+   },
+   "sitemap": {
+    "changefreq": "monthly",
+    "priority": "0.8",
+    "sourceLastmod": "2026-12-22"
+   },
+   "imageBase": "https://dpick.net/assets/img/articles/",
+   "images": [
+    "dpick-inbound-20261223-convenience-01a.webp",
+    "dpick-inbound-20261223-convenience-01b.webp"
+   ],
+   "articleSection": "Travel",
+   "guideName": "韩国便利店·T-money 指南",
+   "meta": {
+    "title": "韩国便利店指南 2026 — CU·GS25·T-money 与即时退税 | DPick",
+    "description": "外国游客在韩国便利店（CU、GS25、7-Eleven）买什么：即食餐、零食、K-beauty、旅行用品，T-money 与旅游卡的购买和充值方法，以及 15,000 韩元起现场即时退税规则。2026-12-22 核对。",
+    "keywords": [
+     "韩国便利店",
+     "CU GS25 7-Eleven",
+     "韩国便利店 零食",
+     "T-money 购买 充值",
+     "T-money 旅游卡",
+     "便利店 即时退税",
+     "韩国 即时退税",
+     "韩国旅行 必备"
+    ],
+    "ogTitle": "韩国便利店指南 2026 — CU·GS25·T-money 与即时退税 | DPick",
+    "ogDescription": "外国游客在韩国便利店（CU、GS25、7-Eleven）买什么：即食餐、零食、K-beauty、旅行用品，T-money 与旅游卡的购买和充值方法，以及 15,000 韩元起现场即时退税规则。2026-12-22 核对。",
+    "twitterTitle": "韩国便利店指南 2026 — CU·GS25·T-money 与即时退税 | DPick",
+    "twitterDescription": "外国游客在韩国便利店（CU、GS25、7-Eleven）买什么：即食餐、零食、K-beauty、旅行用品，T-money 与旅游卡的购买和充值方法，以及 15,000 韩元起现场即时退税规则。2026-12-22 核对。",
+    "ogLocale": "zh_CN",
+    "ogLocaleAlternates": [
+     "ko_KR",
+     "th_TH",
+     "en_US"
+    ],
+    "titleLength": 44,
+    "descriptionLength": 110,
+    "keywordCount": 8
+   },
+   "h1": "韩国便利店全攻略 — 在 CU、GS25、7-Eleven 买什么、T-money 与即时退税",
+   "kicker": "DPick 指南 · 以官方资料为准",
+   "metaLine": {
+    "updated": "更新于 2026-12-22",
+    "author": "DPick 编辑",
+    "readTime": "7 分钟阅读",
+    "share": "分享"
+   },
+   "summary": "韩国大部分便利店 24 小时营业，晚到也能在一个地方解决水、零食、洗漱用品和交通卡。全国便利店超过 5 万家，CU、GS25、7-Eleven 三大连锁中约 2,000 家提供现场即时退税（Tax Refund），集中在首尔、济州、釜山等游客区。本指南没有品牌赞助或联盟链接，使用截至 2026 年 12 月 22 日核对的官方与业界资料。",
+   "disclosure": "本页不含联盟营销链接。品牌和商品名称仅作信息说明，与任何品牌都没有合作或赞助关系。",
+   "keyPoints": [
+    "全国 24 小时营业：截至 2026 年 7 月，四大连锁便利店共 53,458 家（产业通商资源部·业界报道数据）",
+    "旅行必备：即食食品（三角紫菜包饭、盒饭、杯面）、零食、香蕉牛奶和咖啡等饮料、K-beauty（面膜、润唇膏）、充电器、充电宝、雨伞",
+    "T-money：普通 T-money 卡约 3,000 韩元（按设计不同）、T-money 旅游卡 4,000 韩元、Travel Card+ 6,000 韩元，便利店有售。用韩元现金以 1,000 韩元为单位充值 1,000~90,000 韩元",
+    "现场即时退税：贴有“Tax Refund”标识的店，单笔 15,000 韩元以上、100 万韩元以下，停留期间合计不超过 500 万韩元。出示实体护照或 Trip.PASS 手机护照",
+    "不予退税：烟酒、免税商品（纯牛奶、水果、蔬菜、卫生巾等）、店内现做熟食、交通卡充值",
+    "品牌名称（CU、GS25、7-Eleven 等）是各公司的商标，仅作信息说明。本文不含联盟链接"
+   ],
+   "sections": [
+    {
+     "id": "sec-first-day",
+     "h2": "第一天在便利店解决的 5 件事",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "无论落在仁川机场还是来到首尔市区，住处附近的便利店往往都是韩国的第一站。下面的 5 件事大多可以一次办完。"
+      },
+      {
+       "type": "list",
+       "items": [
+        "交通卡：买 T-money（约 3,000 韩元）或 T-money 旅游卡（4,000 韩元），用韩元现金充值。",
+        "水、零食和第二天的早餐：瓶装水、香蕉牛奶、三角紫菜包饭、杯面、咖啡。",
+        "电子配件：确认 220V 插头，充电线、充电宝和转换插头在这里补齐。",
+        "小件 K-beauty：面膜、润唇膏、护手霜。店里有即时退税时，凑到 15,000 韩元以上一次付款。",
+        "生活应急：雨伞、湿巾、旅行洗漱用品和常用药。"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "sec-tmoney",
+     "h2": "T-money 怎么买、怎么充值",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "在收银台说 “T-money card” 或 “T-money Travel Card”，把卡费和充值金额一起用韩元现金支付。新卡没有余额，充值要另外付。在贴有 T-money 标识的便利店或地铁站机器充值，以 1,000 韩元为单位，1,000~90,000 韩元；一张卡的最高余额为 500,000 韩元。"
+      },
+      {
+       "type": "p",
+       "text": "余额可在便利店或地铁站客服中心退还，收 500 韩元手续费，卡费不退。T-money 指南（2026-08-21）建议 3 晚 4 天的行程充值 30,000~40,000 韩元。只在首尔活动、每天坐地铁和公交 4 次以上时，可以比较气候同行卡短期券（1 天 5,000 至 7 天 20,000 韩元，实体卡另加 3,000 韩元）。注意气候同行卡短期券不能在仁川机场上车。"
+      },
+      {
+       "type": "table",
+       "caption": "韩国三大便利店连锁 — 游客视角",
+       "headers": [
+        "品牌",
+        "门店数（2025 年底）",
+        "退税门店（2026-11 报道）",
+        "游客小贴士"
+       ],
+       "rows": [
+        [
+         "CU",
+         "18,711",
+         "约 800 家",
+         "曾与韩国观光公社、Trip.PASS 合作举办现场即时退税返现活动。明洞、弘大等游客区门店多。"
+        ],
+        [
+         "GS25",
+         "18,005",
+         "690 家（2026 年 10 月底）",
+         "希腊酸奶、香蕉牛奶、迪拜风味巧克力在游客即时退税购买中排名靠前。"
+        ],
+        [
+         "7-Eleven",
+         "11,040",
+         "约 500 家",
+         "角色联名和独家商品多；计划把即时退税门店扩大到 1,000 家。"
+        ]
+       ]
+      },
+      {
+       "type": "note",
+       "text": "门店数来自 2026-12-07 引用公平交易委员会加盟披露（2025 年底）的报道；退税门店数来自 2026-11 的报道。数字经常变化，付款前请认准店内的 “Tax Refund” 标识。"
+      },
+      {
+       "type": "table",
+       "caption": "外国游客在韩国便利店常买的东西",
+       "headers": [
+        "类别",
+        "例子",
+        "购买提示"
+       ],
+       "rows": [
+        [
+         "即食餐",
+         "三角紫菜包饭、盒饭、杯面、鱼饼",
+         "微波炉和热水免费使用。注意烫手，盒饭记得拿筷子。"
+        ],
+        [
+         "零食与饮料",
+         "香蕉牛奶、咖啡糖、希腊酸奶、巧克力、冰淇淋",
+         "2026 年 1~10 月，咖啡糖、希腊酸奶、香蕉牛奶、迪拜风味巧克力在游客即时退税购买中排名靠前（业界报道）。"
+        ],
+        [
+         "K-beauty 与健康",
+         "面膜、润唇膏、护手霜、常用药",
+         "不少小包装也可即时退税；各店库存不同。"
+        ],
+        [
+         "旅行用品",
+         "充电宝、充电线、雨伞、湿巾、旅行收纳袋",
+         "价格和品牌各店不同。韩国使用 220V 插座，可能需要转换插头。"
+        ],
+        [
+         "交通卡",
+         "T-money、T-money 旅游卡",
+         "在收银台说要买卡并同时充值。用韩元现金充值最稳妥。"
+        ]
+       ]
+      },
+      {
+       "type": "table",
+       "caption": "T-money 卡种类与价格（2026 年 12 月）",
+       "headers": [
+        "卡种",
+        "价格",
+        "购买·充值地点",
+        "特点"
+       ],
+       "rows": [
+        [
+         "T-money（普通）",
+         "约 KRW 3,000（按设计不同）",
+         "GS25、CU、7-Eleven、Emart24 等便利店；地铁站",
+         "全国地铁和公交、部分出租车及便利店支付。退款手续费 500 韩元（卡费不退）"
+        ],
+        [
+         "T-money 旅游卡",
+         "KRW 4,000",
+         "便利店；仁川机场大巴售票处",
+         "面向外国游客。首尔、京畿、釜山的交通及合作商户优惠"
+        ],
+        [
+         "T-money Travel Card+",
+         "KRW 6,000",
+         "便利店",
+         "交通余额与 WOWPASS IC 支付余额分开；可连接 WOWPASS App"
+        ],
+        [
+         "Korea Tour Card",
+         "已停售",
+         "—",
+         "不再销售。已有卡仍可使用，合作优惠与旅游卡相同"
+        ]
+       ]
+      },
+      {
+       "type": "note",
+       "text": "依据 T-money 官方信息。一次充值 1,000~90,000 韩元；卡片最高余额 500,000 韩元。在便利店用韩元现金充值最稳妥，外国信用卡不能用于充值。"
+      }
+     ]
+    },
+    {
+     "id": "sec-refund",
+     "h2": "现场即时退税 — 便利店 15,000 韩元起",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "在贴有 “Tax Refund” 标识的店，付款前出示实体护照（或 Trip.PASS 手机护照），购买符合条件的商品合计 15,000 韩元以上，就可以按扣除增值税后的价格付款。上限为单笔含税 100 万韩元以下、停留期间合计 500 万韩元。退税额按金额区间和退税运营商不同，公布的退税表上，50,000 韩元约退 3,000 韩元、100,000 韩元约退 7,000 韩元。"
+      },
+      {
+       "type": "p",
+       "text": "烟酒、免税商品（纯牛奶、水果、蔬菜、卫生巾等）、店内现做熟食和交通卡充值可能不在即时退税范围内。停留 6 个月以上的人、在韩国工作的人、外交官和驻韩美军人员不适用。"
+      },
+      {
+       "type": "p",
+       "text": "如果没走即时退税而是全额付款，请保留收据和护照，离境前在机场或市区的退税柜台办理一般退税。店和金额都符合条件时，结账时直接扣掉比在机场排队更省事。"
+      }
+     ]
+    },
+    {
+     "id": "sec-payment",
+     "h2": "支付、实用提示与无人店",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "大多数便利店接受信用卡（Visa、Mastercard、JCB、Amex、UnionPay 等），但各连锁、各门店不同，请看收银台标识。给 T-money 充值最稳妥的是韩元现金，部分地铁站机器只收现金。随身带 10,000~30,000 韩元现金比较方便。"
+      },
+      {
+       "type": "p",
+       "text": "现场即时退税通常只在有人工收银台的店办理。无人店或自助结账通道可能没有护照扫描器，要退税请走人工柜台。店内用餐或使用微波炉请遵守店内告示，塑料袋是否收费请问店员。大部分店 24 小时营业，但各店营业时间不同。"
+      }
+     ]
+    },
+    {
+     "id": "sec-brands",
+     "h2": "关于品牌与商标",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "CU、GS25、7-Eleven 是由不同公司运营的便利店品牌。本文不推荐任何特定品牌，也没有合作或赞助关系；品牌名称仅作信息说明。门店数、退税门店和商品种类会随公司政策和时期变化，请以你到访的门店及其官方网站为准。"
+      }
+     ]
+    }
+   ],
+   "cautions": [
+    "门店数和即时退税门店数基于截至 2026 年 12 月 22 日核对的公开披露和报道，经常变化。",
+    "T-money 卡价、退款手续费和充值上限因卡种和销售点而异。",
+    "即时退税的适用商品和退税比例因门店、退税运营商和金额区间而异，付款前请在收银台确认。",
+    "品牌名称（CU、GS25、7-Eleven 等）是各公司的商标，仅作信息说明，没有合作或赞助关系。",
+    "商品价格和库存各店不同，本文不含联盟营销链接。",
+    "本文是一般信息，不构成法律或税务咨询。退税规则请以韩国关税厅、国税厅和韩国观光公社的官方公告为准。"
+   ],
+   "faq": [
+    {
+     "q": "韩国便利店 24 小时营业吗？",
+     "a": "大部分是，但营业时间因店而异。韩国观光公社也介绍韩国便利店 24 小时营业。深夜有些店可能是无人店，请看店内告示。"
+    },
+    {
+     "q": "在便利店怎么买 T-money 卡？",
+     "a": "在收银台说 “T-money card”（或 “T-money Travel Card”），把卡费和充值金额一起用韩元现金支付。T-money 约 3,000 韩元、旅游卡 4,000 韩元、Travel Card+ 6,000 韩元。以 1,000 韩元为单位充值 1,000~90,000 韩元；卡片最高余额 500,000 韩元。"
+    },
+    {
+     "q": "便利店可以退税吗？",
+     "a": "可以。在贴有 “Tax Refund” 标识的店出示实体护照（或 Trip.PASS 手机护照）后付款。三大连锁中约 2,000 家支持，集中在首尔、济州、釜山等游客区。"
+    },
+    {
+     "q": "现场即时退税的最低购买额是多少？",
+     "a": "单笔购买符合条件的商品合计 15,000 韩元以上、含税 100 万韩元以下。停留期间即时退税购买合计不能超过 500 万韩元。烟酒、免税商品和店内现做熟食除外。"
+    },
+    {
+     "q": "零食买什么好？",
+     "a": "2026 年 1~10 月，咖啡糖、希腊酸奶、香蕉牛奶、迪拜风味巧克力和角色周边商品在游客即时退税购买中排名靠前。三角紫菜包饭、杯面和盒饭可以用店内的微波炉和热水马上吃。"
+    },
+    {
+     "q": "便利店可以用外国信用卡给 T-money 充值吗？",
+     "a": "用韩元现金最稳妥，便利店不能用外国信用卡充值。这一点与首尔部分较新的地铁站机器不同，那些机器可用外国卡购买气候同行卡短期券。"
+    },
+    {
+     "q": "烟酒可以退税吗？",
+     "a": "烟和部分酒类不在即时退税范围内。纯牛奶、水果、蔬菜、卫生巾等免税商品以及店内现做熟食也可能除外。付款前请在收银台确认。"
+    }
+   ],
+   "related": [
+    {
+     "href": "/zh/korea-shopping-tax-refund",
+     "label": "韩国购物退税指南 — Olive Young、免税店与退税额度"
+    },
+    {
+     "href": "/zh/incheon-airport-to-seoul",
+     "label": "仁川机场到首尔 — 按到达时间选交通方式"
+    },
+    {
+     "href": "/zh/korea-grand-sale-2027",
+     "label": "2027 韩国购物季 — 53 天优惠指南"
+    },
+    {
+     "href": "/zh/esim-korea",
+     "label": "韩国 eSIM 对比 — 价格与开通方法"
+    }
+   ],
+   "relatedCalcs": [
+    {
+     "href": "/zh/calc/living-cost",
+     "label": "韩国月生活费计算 — 最低工资·四大保险·房租·汇款"
+    }
+   ],
+   "canonical": "https://dpick.net/zh/korea-convenience-store-guide",
+   "sourceUrls": {
+    "ko": "https://dpick.net/korea-convenience-store-guide",
+    "en": "https://dpick.net/en/korea-convenience-store-guide",
+    "th": "https://dpick.net/th/korea-convenience-store-guide"
+   },
+   "hreflang": [
+    {
+     "hreflang": "ko",
+     "href": "https://dpick.net/korea-convenience-store-guide"
+    },
+    {
+     "hreflang": "th",
+     "href": "https://dpick.net/th/korea-convenience-store-guide"
+    },
+    {
+     "hreflang": "en",
+     "href": "https://dpick.net/en/korea-convenience-store-guide"
+    },
+    {
+     "hreflang": "zh",
+     "href": "https://dpick.net/zh/korea-convenience-store-guide"
+    },
+    {
+     "hreflang": "x-default",
+     "href": "https://dpick.net/korea-convenience-store-guide"
+    }
+   ],
+   "hreflangOptionalJa": {
+    "hreflang": "ja",
+    "href": "https://dpick.net/ja/korea-convenience-store-guide",
+    "note": "ja 확장 팩(/ja/<slug>)이 같은 사이트맵에 반영될 때만 zh 앞에 추가한다. 단독 반영 시 넣지 않는다."
+   },
+   "articleJsonLd": {
+    "@type": "Article",
+    "@id": "https://dpick.net/zh/korea-convenience-store-guide#article",
+    "headline": "韩国便利店全攻略 — 在 CU、GS25、7-Eleven 买什么、T-money 与即时退税",
+    "description": "外国游客在韩国便利店（CU、GS25、7-Eleven）买什么：即食餐、零食、K-beauty、旅行用品，T-money 与旅游卡的购买和充值方法，以及 15,000 韩元起现场即时退税规则。2026-12-22 核对。",
+    "datePublished": "2027-01-01T00:00:00+09:00",
+    "dateModified": "2027-01-01T00:00:00+09:00",
+    "inLanguage": "zh-CN",
+    "articleSection": "Travel",
+    "keywords": "韩国便利店, CU GS25 7-Eleven, 韩国便利店 零食, T-money 购买 充值, T-money 旅游卡, 便利店 即时退税, 韩国 即时退税, 韩国旅行 必备",
+    "isBasedOn": "https://dpick.net/korea-convenience-store-guide",
+    "author": {
+     "@type": "Organization",
+     "name": "DPick.net (DPick)",
+     "url": "https://dpick.net/",
+     "alternateName": [
+      "DPick",
+      "DPick.net"
+     ],
+     "@id": "https://dpick.net/#organization"
+    },
+    "publisher": {
+     "@type": "Organization",
+     "name": "DPick.net (DPick)",
+     "url": "https://dpick.net/",
+     "logo": {
+      "@type": "ImageObject",
+      "url": "https://dpick.net/assets/icon-512.png"
+     },
+     "alternateName": [
+      "DPick",
+      "DPick.net"
+     ],
+     "@id": "https://dpick.net/#organization"
+    },
+    "mainEntityOfPage": {
+     "@type": "WebPage",
+     "@id": "https://dpick.net/zh/korea-convenience-store-guide"
+    },
+    "image": [
+     "https://dpick.net/assets/img/articles/dpick-inbound-20261223-convenience-01a.webp",
+     "https://dpick.net/assets/img/articles/dpick-inbound-20261223-convenience-01b.webp"
+    ],
+    "isPartOf": {
+     "@type": "WebSite",
+     "name": "DPick.net (DPick)",
+     "url": "https://dpick.net/",
+     "alternateName": [
+      "DPick",
+      "DPick.net"
+     ],
+     "@id": "https://dpick.net/#website"
+    }
+   },
+   "breadcrumbJsonLd": {
+    "@type": "BreadcrumbList",
+    "@id": "https://dpick.net/zh/korea-convenience-store-guide#breadcrumb",
+    "itemListElement": [
+     {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "DPick 首页",
+      "item": "https://dpick.net/zh/"
+     },
+     {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "韩国便利店·T-money 指南",
+      "item": "https://dpick.net/zh/korea-convenience-store-guide"
+     }
+    ]
+   },
+   "faqJsonLd": {
+    "@type": "FAQPage",
+    "@id": "https://dpick.net/zh/korea-convenience-store-guide#faq",
+    "inLanguage": "zh-CN",
+    "mainEntity": [
+     {
+      "@type": "Question",
+      "name": "韩国便利店 24 小时营业吗？",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "大部分是，但营业时间因店而异。韩国观光公社也介绍韩国便利店 24 小时营业。深夜有些店可能是无人店，请看店内告示。"
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "在便利店怎么买 T-money 卡？",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "在收银台说 “T-money card”（或 “T-money Travel Card”），把卡费和充值金额一起用韩元现金支付。T-money 约 3,000 韩元、旅游卡 4,000 韩元、Travel Card+ 6,000 韩元。以 1,000 韩元为单位充值 1,000~90,000 韩元；卡片最高余额 500,000 韩元。"
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "便利店可以退税吗？",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "可以。在贴有 “Tax Refund” 标识的店出示实体护照（或 Trip.PASS 手机护照）后付款。三大连锁中约 2,000 家支持，集中在首尔、济州、釜山等游客区。"
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "现场即时退税的最低购买额是多少？",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "单笔购买符合条件的商品合计 15,000 韩元以上、含税 100 万韩元以下。停留期间即时退税购买合计不能超过 500 万韩元。烟酒、免税商品和店内现做熟食除外。"
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "零食买什么好？",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "2026 年 1~10 月，咖啡糖、希腊酸奶、香蕉牛奶、迪拜风味巧克力和角色周边商品在游客即时退税购买中排名靠前。三角紫菜包饭、杯面和盒饭可以用店内的微波炉和热水马上吃。"
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "便利店可以用外国信用卡给 T-money 充值吗？",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "用韩元现金最稳妥，便利店不能用外国信用卡充值。这一点与首尔部分较新的地铁站机器不同，那些机器可用外国卡购买气候同行卡短期券。"
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "烟酒可以退税吗？",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "烟和部分酒类不在即时退税范围内。纯牛奶、水果、蔬菜、卫生巾等免税商品以及店内现做熟食也可能除外。付款前请在收银台确认。"
+      }
+     }
+    ]
+   },
+   "jsonLd": {
+    "articleFaqGraph": {
+     "@context": "https://schema.org",
+     "@graph": [
+      {
+       "@type": "Article",
+       "@id": "https://dpick.net/zh/korea-convenience-store-guide#article",
+       "headline": "韩国便利店全攻略 — 在 CU、GS25、7-Eleven 买什么、T-money 与即时退税",
+       "description": "外国游客在韩国便利店（CU、GS25、7-Eleven）买什么：即食餐、零食、K-beauty、旅行用品，T-money 与旅游卡的购买和充值方法，以及 15,000 韩元起现场即时退税规则。2026-12-22 核对。",
+       "datePublished": "2027-01-01T00:00:00+09:00",
+       "dateModified": "2027-01-01T00:00:00+09:00",
+       "inLanguage": "zh-CN",
+       "articleSection": "Travel",
+       "keywords": "韩国便利店, CU GS25 7-Eleven, 韩国便利店 零食, T-money 购买 充值, T-money 旅游卡, 便利店 即时退税, 韩国 即时退税, 韩国旅行 必备",
+       "isBasedOn": "https://dpick.net/korea-convenience-store-guide",
+       "author": {
+        "@type": "Organization",
+        "name": "DPick.net (DPick)",
+        "url": "https://dpick.net/",
+        "alternateName": [
+         "DPick",
+         "DPick.net"
+        ],
+        "@id": "https://dpick.net/#organization"
+       },
+       "publisher": {
+        "@type": "Organization",
+        "name": "DPick.net (DPick)",
+        "url": "https://dpick.net/",
+        "logo": {
+         "@type": "ImageObject",
+         "url": "https://dpick.net/assets/icon-512.png"
+        },
+        "alternateName": [
+         "DPick",
+         "DPick.net"
+        ],
+        "@id": "https://dpick.net/#organization"
+       },
+       "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://dpick.net/zh/korea-convenience-store-guide"
+       },
+       "image": [
+        "https://dpick.net/assets/img/articles/dpick-inbound-20261223-convenience-01a.webp",
+        "https://dpick.net/assets/img/articles/dpick-inbound-20261223-convenience-01b.webp"
+       ],
+       "isPartOf": {
+        "@type": "WebSite",
+        "name": "DPick.net (DPick)",
+        "url": "https://dpick.net/",
+        "alternateName": [
+         "DPick",
+         "DPick.net"
+        ],
+        "@id": "https://dpick.net/#website"
+       }
+      },
+      {
+       "@type": "FAQPage",
+       "@id": "https://dpick.net/zh/korea-convenience-store-guide#faq",
+       "inLanguage": "zh-CN",
+       "mainEntity": [
+        {
+         "@type": "Question",
+         "name": "韩国便利店 24 小时营业吗？",
+         "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "大部分是，但营业时间因店而异。韩国观光公社也介绍韩国便利店 24 小时营业。深夜有些店可能是无人店，请看店内告示。"
+         }
+        },
+        {
+         "@type": "Question",
+         "name": "在便利店怎么买 T-money 卡？",
+         "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "在收银台说 “T-money card”（或 “T-money Travel Card”），把卡费和充值金额一起用韩元现金支付。T-money 约 3,000 韩元、旅游卡 4,000 韩元、Travel Card+ 6,000 韩元。以 1,000 韩元为单位充值 1,000~90,000 韩元；卡片最高余额 500,000 韩元。"
+         }
+        },
+        {
+         "@type": "Question",
+         "name": "便利店可以退税吗？",
+         "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "可以。在贴有 “Tax Refund” 标识的店出示实体护照（或 Trip.PASS 手机护照）后付款。三大连锁中约 2,000 家支持，集中在首尔、济州、釜山等游客区。"
+         }
+        },
+        {
+         "@type": "Question",
+         "name": "现场即时退税的最低购买额是多少？",
+         "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "单笔购买符合条件的商品合计 15,000 韩元以上、含税 100 万韩元以下。停留期间即时退税购买合计不能超过 500 万韩元。烟酒、免税商品和店内现做熟食除外。"
+         }
+        },
+        {
+         "@type": "Question",
+         "name": "零食买什么好？",
+         "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "2026 年 1~10 月，咖啡糖、希腊酸奶、香蕉牛奶、迪拜风味巧克力和角色周边商品在游客即时退税购买中排名靠前。三角紫菜包饭、杯面和盒饭可以用店内的微波炉和热水马上吃。"
+         }
+        },
+        {
+         "@type": "Question",
+         "name": "便利店可以用外国信用卡给 T-money 充值吗？",
+         "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "用韩元现金最稳妥，便利店不能用外国信用卡充值。这一点与首尔部分较新的地铁站机器不同，那些机器可用外国卡购买气候同行卡短期券。"
+         }
+        },
+        {
+         "@type": "Question",
+         "name": "烟酒可以退税吗？",
+         "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "烟和部分酒类不在即时退税范围内。纯牛奶、水果、蔬菜、卫生巾等免税商品以及店内现做熟食也可能除外。付款前请在收银台确认。"
+         }
+        }
+       ]
+      }
+     ]
+    },
+    "breadcrumbList": {
+     "@context": "https://schema.org",
+     "@type": "BreadcrumbList",
+     "@id": "https://dpick.net/zh/korea-convenience-store-guide#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "DPick 首页",
+       "item": "https://dpick.net/zh/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "韩国便利店·T-money 指南",
+       "item": "https://dpick.net/zh/korea-convenience-store-guide"
+      }
+     ]
+    }
+   },
+   "sources": [
+    {
+     "name": "Korea Tourism Organization VisitKorea “Korean Convenience Stores” (Dec 4, 2026)",
+     "url": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=1597173",
+     "checkedAtKst": "2026-12-22 23:37 KST"
+    },
+    {
+     "name": "Korea Tourism Organization “Comprehensive Tax Refund Guide” (Oct 20, 2025)",
+     "url": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=248765",
+     "checkedAtKst": "2026-12-22 23:37 KST"
+    },
+    {
+     "name": "National Law Information Center, Special Regulation on VAT/ICT for Foreign Tourists (in force Jan 2, 2026)",
+     "url": "https://www.law.go.kr/LSW/lsInfoR.do?ancYnChk=0&chrClsCd=010202&efYd=20260102&lsiSeq=280877&urlMode=lsInfoP",
+     "checkedAtKst": "2026-12-22 23:38 KST"
+    },
+    {
+     "name": "National Law Information Center, Enforcement Rule of the Special Regulation (in force Jan 2, 2026)",
+     "url": "https://www.law.go.kr/LSW/lsInfoR.do?efYd=20260102&lsiSeq=282663",
+     "checkedAtKst": "2026-12-22 23:38 KST"
+    },
+    {
+     "name": "T-money “Cards for foreign visitors”",
+     "url": "https://tmoney.co.kr/aeb/biz/bridge/foreignTravel.dev",
+     "checkedAtKst": "2026-12-22 23:39 KST"
+    },
+    {
+     "name": "Seoul Economic Daily on convenience store immediate refunds (Nov 17, 2026)",
+     "url": "https://www.sedaily.com/article/20115544",
+     "checkedAtKst": "2026-12-22 23:40 KST"
+    },
+    {
+     "name": "Korea Customs Service Incheon Airport — TAX-REFUND (VAT refund confirmation for foreign tourists)",
+     "url": "https://customs.go.kr/incheon_airport/cm/cntnts/cntntsView.do?cntntsId=6688&mi=12547",
+     "checkedAtKst": "2026-12-30 06:15 KST"
+    },
+    {
+     "name": "GS Retail Newsroom “GS25, a summer destination for foreign visitors — foreign sales at coastal stores up 136.9%” (Jul 21, 2026)",
+     "url": "https://www.gsretail.com/news/press-releases/detail?prrSeqno=4299",
+     "checkedAtKst": "2026-12-30 06:15 KST"
+    },
+    {
+     "name": "Sae Economy on 2025 year-end store counts (Dec 7, 2026)",
+     "url": "https://www.sateconomy.co.kr/news/view/1065596589617766",
+     "checkedAtKst": "2026-12-22 23:41 KST"
+    },
+    {
+     "name": "BGF Retail BGF Live “CU–KTO tax refund” (Sep 22, 2025)",
+     "url": "https://www.bgf.co.kr/bgflive/view/?categoryId=1&id=1689",
+     "checkedAtKst": "2026-12-22 23:41 KST"
+    },
+    {
+     "name": "Seoul “Climate Card short-term pass”",
+     "url": "https://news.seoul.go.kr/traffic/archives/510651",
+     "checkedAtKst": "2026-12-22 23:42 KST"
+    },
+    {
+     "name": "Seoul Economic Daily on convenience store store counts (Sep 1, 2026)",
+     "url": "https://www.sedaily.com/article/20085992",
+     "checkedAtKst": "2026-12-22 23:42 KST"
+    }
+   ],
+   "metrics": {
+    "sections": 5,
+    "tables": 3,
+    "checksLists": 0,
+    "checklistItems": 0,
+    "paragraphs": 9,
+    "keyPoints": 6,
+    "faq": 7,
+    "cautions": 6,
+    "officialSources": 12,
+    "relatedGuides": 4,
+    "zhCharCount": 4273
+   }
+  },
+  {
+   "id": "korea-shopping-tax-refund",
+   "slug": "korea-shopping-tax-refund",
+   "zhPath": "/zh/korea-shopping-tax-refund",
+   "sourcePaths": {
+    "ko": "/korea-shopping-tax-refund",
+    "en": "/en/korea-shopping-tax-refund",
+    "th": "/th/korea-shopping-tax-refund"
+   },
+   "sitemap": {
+    "changefreq": "monthly",
+    "priority": "0.8",
+    "sourceLastmod": "2026-12-22"
+   },
+   "imageBase": "https://dpick.net/assets/img/articles/",
+   "images": [
+    "dpick-inbound-20261223-taxrefund-01a.webp",
+    "dpick-inbound-20261223-taxrefund-01b.webp"
+   ],
+   "articleSection": "Travel",
+   "guideName": "韩国购物·退税指南",
+   "meta": {
+    "title": "韩国购物退税指南 2026 — Olive Young、免税店与额度 | DPick",
+    "description": "韩国退税与免税的区别：单笔 15,000 韩元起现场即时退税（单笔 100 万韩元以下、停留期间合计 500 万韩元），市区一般退税每笔最高 600 万韩元，入境免税额 800 美元。附 Olive Young 与机场退税步骤，2026-12-22 核对。",
+    "keywords": [
+     "韩国退税",
+     "韩国 退税 条件",
+     "即时退税 额度",
+     "Olive Young 退税",
+     "免税 额度 800 美元",
+     "仁川机场 退税",
+     "机场退税柜台",
+     "韩国购物"
+    ],
+    "ogTitle": "韩国购物退税指南 2026 — Olive Young、免税店与额度 | DPick",
+    "ogDescription": "韩国退税与免税的区别：单笔 15,000 韩元起现场即时退税（单笔 100 万韩元以下、停留期间合计 500 万韩元），市区一般退税每笔最高 600 万韩元，入境免税额 800 美元。附 Olive Young 与机场退税步骤，2026-12-22 核对。",
+    "twitterTitle": "韩国购物退税指南 2026 — Olive Young、免税店与额度 | DPick",
+    "twitterDescription": "韩国退税与免税的区别：单笔 15,000 韩元起现场即时退税（单笔 100 万韩元以下、停留期间合计 500 万韩元），市区一般退税每笔最高 600 万韩元，入境免税额 800 美元。附 Olive Young 与机场退税步骤，2026-12-22 核对。",
+    "ogLocale": "zh_CN",
+    "ogLocaleAlternates": [
+     "ko_KR",
+     "th_TH",
+     "en_US"
+    ],
+    "titleLength": 42,
+    "descriptionLength": 128,
+    "keywordCount": 8
+   },
+   "h1": "韩国购物退税指南 — Olive Young、免税店与即时退税额度",
+   "kicker": "DPick 指南 · 以官方资料为准",
+   "metaLine": {
+    "updated": "更新于 2026-12-22",
+    "author": "DPick 编辑",
+    "readTime": "9 分钟阅读",
+    "share": "分享"
+   },
+   "summary": "在韩国拿回增值税主要有三种方式：结账时直接扣除的即时退税，离境前在市区或机场办理的一般退税，以及一开始就不含税的免税店。即时退税单笔 15,000 韩元以上、100 万韩元以下，停留期间合计不超过 500 万韩元；免税店购买的商品不能再办退税。以截至 2026 年 12 月 22 日核对的韩国观光公社、韩国关税厅、国家法令信息和 CJ Olive Young 公告为准。",
+   "disclosure": "本页不含联盟营销链接。品牌和商号仅作信息说明，与任何品牌都没有合作或赞助关系。",
+   "keyPoints": [
+    "适用对象：停留不到 6 个月的外国游客（无韩国收入），以及海外居住 2 年以上、停留不到 3 个月的海外韩裔。商品须在购买后 3 个月内带出境",
+    "最低购买额：每张小票 15,000 韩元以上",
+    "即时退税：单笔 100 万韩元以下，入境后合计不超过 500 万韩元",
+    "一般退税：市区每笔最高 600 万韩元；机场或港口柜台没有购物上限。离境时需海关出境确认",
+    "实际退税额：不是全额 10% 增值税，而是扣除运营商手续费后的金额（公布退税表例：50,000→3,000、100,000→7,000、1,000,000→75,000 韩元）",
+    "免税店：机场、市区、入境免税店。入境免税额 800 美元 + 酒 2L + 400 美元 + 香烟 200 支 + 香水 100ml"
+   ],
+   "sections": [
+    {
+     "id": "sec-eligible",
+     "h2": "谁能退税，期限多久",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "在韩国停留不到 6 个月的外国游客（无韩国收入的非居民）可以退税；在海外居住 2 年以上、停留不到 3 个月的海外韩裔也可以。停留 6 个月以上的人、在韩国工作的人、外交官、驻韩美军人员，以及以公司名义或通过代理人购买的商品不适用。"
+      },
+      {
+       "type": "p",
+       "text": "商品必须在购买后 3 个月内带出境，且不能开封或使用。熟食、海关无法核实的服务（如按摩）、免税商品和法律规定禁止的物品不在退税范围内。"
+      }
+     ]
+    },
+    {
+     "id": "sec-immediate",
+     "h2": "即时退税 — 结账时直接扣除",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "在贴有 “Tax Free·Tax Refund” 标识的店（Olive Young、大创、百货店、化妆品店等），付款前出示护照并要求退税。店员核对护照后，按扣除增值税后的价格收款。最低 15,000 韩元，单笔上限为含税 100 万韩元以下，入境后即时退税购买合计不得超过 500 万韩元。"
+      },
+      {
+       "type": "p",
+       "text": "退税额按金额区间而不是固定比例计算，且因运营商（Global Tax Free、Global Blue、Easy Tax Refund 等）而异。按公布的退税表，15,000 韩元退 1,000 韩元、50,000 韩元退 3,000 韩元、100,000 韩元退 7,000 韩元、1,000,000 韩元退 75,000 韩元。"
+      },
+      {
+       "type": "p",
+       "text": "即使已经现场即时退税，离境时仍要向海关出示商品和购买记录接受出境确认。海关可能对照销售记录抽查商品，所以不要开封或使用，并保留收据。"
+      },
+      {
+       "type": "table",
+       "caption": "按购买金额的退税示例（运营商公布表·仅供参考）",
+       "headers": [
+        "购买金额（含税）",
+        "退税示例",
+        "实际比例",
+        "备注"
+       ],
+       "rows": [
+        [
+         "KRW 15,000",
+         "KRW 1,000",
+         "6.7%",
+         "最低购买额"
+        ],
+        [
+         "KRW 50,000",
+         "KRW 3,000",
+         "6.0%",
+         "区间表"
+        ],
+        [
+         "KRW 100,000",
+         "KRW 7,000",
+         "7.0%",
+         "区间表"
+        ],
+        [
+         "KRW 500,000",
+         "KRW 35,000",
+         "7.0%",
+         "区间表"
+        ],
+        [
+         "KRW 1,000,000",
+         "KRW 75,000",
+         "7.5%",
+         "不符合即时退税（单笔上限），仅可机场/一般退税"
+        ]
+       ]
+      },
+      {
+       "type": "note",
+       "text": "退税额按金额区间而非固定比例计算，因运营商（Global Tax Free、Global Blue 等）而异。本表是公布退税表的示例，实际金额以收据和退税柜台为准。"
+      }
+     ]
+    },
+    {
+     "id": "sec-general",
+     "h2": "一般退税 — 市区、机场、信箱、手机",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "市区退税以信用卡作担保，在市区退税柜台或自助退税机领取，离境时需海关出境确认；每张小票上限为 600 万韩元。机场和港口退税没有购物上限：离境前先办海关确认，通过安检后在柜台或自助机领取退税款。信箱退税和手机退税是在海关盖章的退税单投入离境信箱，或通过 App 提交。"
+      },
+      {
+       "type": "p",
+       "text": "仁川 T1 的海关在 3 楼 E、J 柜台附近，退税柜台在 3 楼 28 号登机口附近（人工 07:00–22:00，无人 24 小时）。T2 海关在 3 楼 F、G 柜台附近，退税处在 225、249、274 号登机口附近（人工 07:30–21:30，无人 24 小时）。金浦 06:30–20:00，金海 06:30–21:00，济州 06:00–22:00。"
+      },
+      {
+       "type": "table",
+       "caption": "退税方式：额度与办理地点",
+       "headers": [
+        "方式",
+        "额度",
+        "地点·时间",
+        "需要携带"
+       ],
+       "rows": [
+        [
+         "即时退税",
+         "单笔 100 万韩元以下·合计 500 万韩元",
+         "结账时在店内直接扣除",
+         "实体护照（或 Trip.PASS 手机护照）。离境时海关可能抽查"
+        ],
+        [
+         "一般退税（市区）",
+         "每张小票最高 600 万韩元",
+         "市区退税柜台或自助退税机",
+         "护照、退税单，以及作担保的信用卡。离境时需海关出境确认"
+        ],
+        [
+         "一般退税（机场/港口）",
+         "无购物上限",
+         "离境前海关确认 → 安检后的退税柜台或自助机",
+         "护照、退税单和商品"
+        ],
+        [
+         "信箱/手机退税",
+         "最低 15,000 韩元购买",
+         "海关确认后，使用离境信箱或手机 App",
+         "退税单上填写的购买人信息和退税方式"
+        ]
+       ]
+      },
+      {
+       "type": "note",
+       "text": "依据《对外国游客等增值税及个别消费税特例规定》（第 6 条、第 10 条之 4）和韩国观光公社指南。即使已经即时退税，离境时仍需海关出境确认，海关可能对照记录抽查商品。"
+      }
+     ]
+    },
+    {
+     "id": "sec-dutyfree",
+     "h2": "免税店与退税的区别",
+     "blocks": [
+      {
+       "type": "table",
+       "caption": "免税店与退税的区别",
+       "headers": [
+        "项目",
+        "免税店",
+        "退税"
+       ],
+       "rows": [
+        [
+         "地点",
+         "机场出境、市区和入境免税店",
+         "贴有 “Tax Free·Tax Refund” 标识的市区商店（Olive Young、大创、百货店、化妆品店等）"
+        ],
+        [
+         "税金",
+         "一开始就免除关税和增值税",
+         "先按含税价购买，再退回增值税和个别消费税"
+        ],
+        [
+         "条件",
+         "出示护照和航班信息。市区免税品在离境当天到机场提货处领取",
+         "单笔 15,000 韩元以上，停留不到 6 个月的游客，购买后 3 个月内带出境"
+        ],
+        [
+         "额度",
+         "入境时基本免税额 800 美元（烟、酒、香水另算）",
+         "即时退税单笔 100 万韩元以下、合计 500 万韩元 / 市区一般退税每笔最高 600 万韩元 / 机场或港口柜台无购物上限"
+        ],
+        [
+         "范围",
+         "免税商品不能再办退税",
+         "免税商品、已开封或使用的商品、熟食和服务除外"
+        ]
+       ]
+      },
+      {
+       "type": "note",
+       "text": "依据韩国观光公社退税指南和韩国关税厅免税公告。免税商品和可退税商品不重叠。"
+      },
+      {
+       "type": "p",
+       "text": "免税店从一开始就不收关税和增值税。购买时出示护照和航班信息；市区和网上免税品在离境当天到机场提货处领取。免税商品不能再办退税，在免税店买的化妆品也不能再申请退税。"
+      },
+      {
+       "type": "p",
+       "text": "每位入境旅客的基本免税额为 800 美元（含在国内免税店购买的商品）。此外，酒类合计 2L 且不超过 400 美元、香烟 200 支、香水 100ml 可免税。未满 19 岁没有烟酒免税额度。超过免税额度的部分要缴税。"
+      },
+      {
+       "type": "p",
+       "text": "仁川机场设有入境免税店：T1 两家、T2 一家（2019-05-31 起营业）。在入境免税店的消费计入 800 美元免税额，在入境免税店购买的韩国产商品先从免税额中扣除。"
+      }
+     ]
+    },
+    {
+     "id": "sec-oliveyoung",
+     "h2": "在 Olive Young 购物 — 要知道的事",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Olive Young 截至 2026 年第一季度末在韩国共有 1,369 家门店，2026 年 8 月外国游客占其线下销售额的 33%。151 家全球游客区门店配有更多能提供外语服务的店员和多语言告示。明洞的 Central Myeongdong Town 卖场约 950 坪，有 1,000 多个品牌、约 15,000 种商品和 22 个人工收银台。"
+      },
+      {
+       "type": "p",
+       "text": "外国游客买得最多的是护肤、彩妆和护发；功效护肤（+78%）和内在美（+64%）增长很快，护手霜销售的 40% 来自游客。游客平均一次买 6 件商品，三分之一（35%）单次消费超过 100,000 韩元。"
+      },
+      {
+       "type": "p",
+       "text": "即时退税只在“主要门店”提供，付款前请看店内标识并询问收银台，并带上实体护照。退税额按使用店内优惠券和折扣后的实际支付金额计算。拆开结账可能让每张小票低于 15,000 韩元而无法退税，所以请一次付清。"
+      },
+      {
+       "type": "table",
+       "caption": "Olive Young — 游客购物规模与提示（2026）",
+       "headers": [
+        "项目",
+        "内容",
+        "来源日期"
+       ],
+       "rows": [
+        [
+         "门店",
+         "全国 1,369 家",
+         "2026 年第一季度末·公开报道（2026-05-31）"
+        ],
+        [
+         "全球游客区门店",
+         "151 家 — 配备更多外语店员和多语言告示",
+         "2026 年 8 月·CJ Olive Young（2026-08-31）"
+        ],
+        [
+         "游客销售额",
+         "2026 年 1~8 月超过 1 万亿韩元；占线下销售额 33%（2026 年 8 月）",
+         "CJ Olive Young（2026-08-31）"
+        ],
+        [
+         "热门品类",
+         "护肤、彩妆、护发。人均 6 件；35% 单次消费 100,000 韩元以上",
+         "CJ Olive Young（2026-08-31）"
+        ],
+        [
+         "明洞 Central Myeongdong Town",
+         "约 950 坪、1,000 多个品牌、约 15,000 种商品、22 个人工收银台",
+         "CJ Olive Young（2026-03-26）"
+        ],
+        [
+         "退税",
+         "主要门店提供即时退税和退税柜台（各店不同）",
+         "CJ Olive Young 公告·以店内标识为准"
+        ]
+       ]
+      },
+      {
+       "type": "note",
+       "text": "门店数、游客销售额和参与门店以公告日期为准。到店前请查看店内告示和官方网站，确认是否支持即时退税。"
+      }
+     ]
+    },
+    {
+     "id": "sec-checklist",
+     "h2": "购物前检查清单",
+     "blocks": [
+      {
+       "type": "checks",
+       "items": [
+        "随身带实体护照（接受 Trip.PASS 手机护照的店会另行标识）",
+        "把购买集中在一张小票凑到 15,000 韩元以上，而不是分到几家店",
+        "免税店购买和退税购买分开结算",
+        "不要开封或使用商品，保留到离境（购买后 3 个月内）",
+        "注意单笔 100 万韩元、停留期间合计 500 万韩元的上限",
+        "行程里给机场海关和退税柜台留出时间"
+       ]
+      }
+     ]
+    }
+   ],
+   "cautions": [
+    "退税规则和额度可能随国税厅、关税厅、企划财政部的公告和相关法律变化。以 2026 年 12 月 22 日核对为准，付款前请在店内和官方公告再确认。",
+    "退税额不是全额 10% 增值税，会扣除运营商手续费。表中金额是示例，实际以收据和退税表为准。",
+    "800 美元入境免税额把海外购买和国内免税店购买的商品合并计算。超过免税额的部分由海关征税。",
+    "免税商品、已开封或使用的商品、熟食和服务，以及以公司名义或通过代理购买的商品不能退税。",
+    "Olive Young 门店数、即时退税门店和销售数据以公告日期为准，到店前请查看店内告示。",
+    "品牌和商号仅作信息说明，本文不含联盟营销链接。本文是一般信息，不构成法律或税务咨询。"
+   ],
+   "faq": [
+    {
+     "q": "外国游客在韩国可以退税吗？",
+     "a": "可以。停留不到 6 个月的外国游客（无韩国收入），以及海外居住 2 年以上、停留不到 3 个月的海外韩裔可以退税。一次购买 15,000 韩元以上，并在购买后 3 个月内将商品带出境。"
+    },
+    {
+     "q": "现场即时退税的最低购买额是多少？",
+     "a": "单笔购买符合条件的商品合计 15,000 韩元以上、含税 100 万韩元以下。停留期间即时退税购买合计不能超过 500 万韩元。"
+    },
+    {
+     "q": "买 100,000 韩元能退多少？",
+     "a": "按公布的退税表，100,000 韩元约退 7,000 韩元。15,000 韩元退 1,000 韩元、50,000 韩元退 3,000 韩元、1,000,000 韩元退 75,000 韩元；金额因运营商和金额区间而异。"
+    },
+    {
+     "q": "免税店买的商品也能退税吗？",
+     "a": "不能。免税商品不能再办退税。免税店和退税是两套不同的制度，同一件商品不能重复适用。"
+    },
+    {
+     "q": "在机场怎么办理退税？",
+     "a": "离境前带退税单、商品和护照到海关办理出境确认，通过安检后在退税柜台或自助退税机领取退税款。仁川 T1 的退税柜台在 3 楼 28 号登机口附近（人工 07:00–22:00，自助机 24 小时）。"
+    },
+    {
+     "q": "Olive Young 可以现场即时退税吗？",
+     "a": "主要门店提供即时退税，并非所有门店都有。付款前请看店内标识并询问收银台，并出示实体护照。使用店内优惠券或折扣后的实际支付金额需达到 15,000 韩元以上。"
+    },
+    {
+     "q": "在韩国居住 6 个月以上的人可以退税吗？",
+     "a": "不能。停留 6 个月以上的人、在韩国工作的人、外交官、驻韩美军人员，以及以公司名义或通过代理购买的商品不适用。"
+    }
+   ],
+   "related": [
+    {
+     "href": "/zh/korea-convenience-store-guide",
+     "label": "韩国便利店指南 — T-money 购买充值与即时退税"
+    },
+    {
+     "href": "/zh/incheon-airport-to-seoul",
+     "label": "仁川机场到首尔 — 按到达时间选交通方式"
+    },
+    {
+     "href": "/zh/korea-grand-sale-2027",
+     "label": "2027 韩国购物季 — 53 天优惠指南"
+    },
+    {
+     "href": "/zh/esim-korea",
+     "label": "韩国 eSIM 对比 — 价格与开通方法"
+    }
+   ],
+   "relatedCalcs": [
+    {
+     "href": "/zh/calc/living-cost",
+     "label": "韩国月生活费计算 — 最低工资·四大保险·房租·汇款"
+    }
+   ],
+   "canonical": "https://dpick.net/zh/korea-shopping-tax-refund",
+   "sourceUrls": {
+    "ko": "https://dpick.net/korea-shopping-tax-refund",
+    "en": "https://dpick.net/en/korea-shopping-tax-refund",
+    "th": "https://dpick.net/th/korea-shopping-tax-refund"
+   },
+   "hreflang": [
+    {
+     "hreflang": "ko",
+     "href": "https://dpick.net/korea-shopping-tax-refund"
+    },
+    {
+     "hreflang": "th",
+     "href": "https://dpick.net/th/korea-shopping-tax-refund"
+    },
+    {
+     "hreflang": "en",
+     "href": "https://dpick.net/en/korea-shopping-tax-refund"
+    },
+    {
+     "hreflang": "zh",
+     "href": "https://dpick.net/zh/korea-shopping-tax-refund"
+    },
+    {
+     "hreflang": "x-default",
+     "href": "https://dpick.net/korea-shopping-tax-refund"
+    }
+   ],
+   "hreflangOptionalJa": {
+    "hreflang": "ja",
+    "href": "https://dpick.net/ja/korea-shopping-tax-refund",
+    "note": "ja 확장 팩(/ja/<slug>)이 같은 사이트맵에 반영될 때만 zh 앞에 추가한다. 단독 반영 시 넣지 않는다."
+   },
+   "articleJsonLd": {
+    "@type": "Article",
+    "@id": "https://dpick.net/zh/korea-shopping-tax-refund#article",
+    "headline": "韩国购物退税指南 — Olive Young、免税店与即时退税额度",
+    "description": "韩国退税与免税的区别：单笔 15,000 韩元起现场即时退税（单笔 100 万韩元以下、停留期间合计 500 万韩元），市区一般退税每笔最高 600 万韩元，入境免税额 800 美元。附 Olive Young 与机场退税步骤，2026-12-22 核对。",
+    "datePublished": "2027-01-01T00:00:00+09:00",
+    "dateModified": "2027-01-01T00:00:00+09:00",
+    "inLanguage": "zh-CN",
+    "articleSection": "Travel",
+    "keywords": "韩国退税, 韩国 退税 条件, 即时退税 额度, Olive Young 退税, 免税 额度 800 美元, 仁川机场 退税, 机场退税柜台, 韩国购物",
+    "isBasedOn": "https://dpick.net/korea-shopping-tax-refund",
+    "author": {
+     "@type": "Organization",
+     "name": "DPick.net (DPick)",
+     "url": "https://dpick.net/",
+     "alternateName": [
+      "DPick",
+      "DPick.net"
+     ],
+     "@id": "https://dpick.net/#organization"
+    },
+    "publisher": {
+     "@type": "Organization",
+     "name": "DPick.net (DPick)",
+     "url": "https://dpick.net/",
+     "logo": {
+      "@type": "ImageObject",
+      "url": "https://dpick.net/assets/icon-512.png"
+     },
+     "alternateName": [
+      "DPick",
+      "DPick.net"
+     ],
+     "@id": "https://dpick.net/#organization"
+    },
+    "mainEntityOfPage": {
+     "@type": "WebPage",
+     "@id": "https://dpick.net/zh/korea-shopping-tax-refund"
+    },
+    "image": [
+     "https://dpick.net/assets/img/articles/dpick-inbound-20261223-taxrefund-01a.webp",
+     "https://dpick.net/assets/img/articles/dpick-inbound-20261223-taxrefund-01b.webp"
+    ],
+    "isPartOf": {
+     "@type": "WebSite",
+     "name": "DPick.net (DPick)",
+     "url": "https://dpick.net/",
+     "alternateName": [
+      "DPick",
+      "DPick.net"
+     ],
+     "@id": "https://dpick.net/#website"
+    }
+   },
+   "breadcrumbJsonLd": {
+    "@type": "BreadcrumbList",
+    "@id": "https://dpick.net/zh/korea-shopping-tax-refund#breadcrumb",
+    "itemListElement": [
+     {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "DPick 首页",
+      "item": "https://dpick.net/zh/"
+     },
+     {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "韩国购物·退税指南",
+      "item": "https://dpick.net/zh/korea-shopping-tax-refund"
+     }
+    ]
+   },
+   "faqJsonLd": {
+    "@type": "FAQPage",
+    "@id": "https://dpick.net/zh/korea-shopping-tax-refund#faq",
+    "inLanguage": "zh-CN",
+    "mainEntity": [
+     {
+      "@type": "Question",
+      "name": "外国游客在韩国可以退税吗？",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "可以。停留不到 6 个月的外国游客（无韩国收入），以及海外居住 2 年以上、停留不到 3 个月的海外韩裔可以退税。一次购买 15,000 韩元以上，并在购买后 3 个月内将商品带出境。"
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "现场即时退税的最低购买额是多少？",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "单笔购买符合条件的商品合计 15,000 韩元以上、含税 100 万韩元以下。停留期间即时退税购买合计不能超过 500 万韩元。"
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "买 100,000 韩元能退多少？",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "按公布的退税表，100,000 韩元约退 7,000 韩元。15,000 韩元退 1,000 韩元、50,000 韩元退 3,000 韩元、1,000,000 韩元退 75,000 韩元；金额因运营商和金额区间而异。"
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "免税店买的商品也能退税吗？",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "不能。免税商品不能再办退税。免税店和退税是两套不同的制度，同一件商品不能重复适用。"
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "在机场怎么办理退税？",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "离境前带退税单、商品和护照到海关办理出境确认，通过安检后在退税柜台或自助退税机领取退税款。仁川 T1 的退税柜台在 3 楼 28 号登机口附近（人工 07:00–22:00，自助机 24 小时）。"
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Olive Young 可以现场即时退税吗？",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "主要门店提供即时退税，并非所有门店都有。付款前请看店内标识并询问收银台，并出示实体护照。使用店内优惠券或折扣后的实际支付金额需达到 15,000 韩元以上。"
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "在韩国居住 6 个月以上的人可以退税吗？",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "不能。停留 6 个月以上的人、在韩国工作的人、外交官、驻韩美军人员，以及以公司名义或通过代理购买的商品不适用。"
+      }
+     }
+    ]
+   },
+   "jsonLd": {
+    "articleFaqGraph": {
+     "@context": "https://schema.org",
+     "@graph": [
+      {
+       "@type": "Article",
+       "@id": "https://dpick.net/zh/korea-shopping-tax-refund#article",
+       "headline": "韩国购物退税指南 — Olive Young、免税店与即时退税额度",
+       "description": "韩国退税与免税的区别：单笔 15,000 韩元起现场即时退税（单笔 100 万韩元以下、停留期间合计 500 万韩元），市区一般退税每笔最高 600 万韩元，入境免税额 800 美元。附 Olive Young 与机场退税步骤，2026-12-22 核对。",
+       "datePublished": "2027-01-01T00:00:00+09:00",
+       "dateModified": "2027-01-01T00:00:00+09:00",
+       "inLanguage": "zh-CN",
+       "articleSection": "Travel",
+       "keywords": "韩国退税, 韩国 退税 条件, 即时退税 额度, Olive Young 退税, 免税 额度 800 美元, 仁川机场 退税, 机场退税柜台, 韩国购物",
+       "isBasedOn": "https://dpick.net/korea-shopping-tax-refund",
+       "author": {
+        "@type": "Organization",
+        "name": "DPick.net (DPick)",
+        "url": "https://dpick.net/",
+        "alternateName": [
+         "DPick",
+         "DPick.net"
+        ],
+        "@id": "https://dpick.net/#organization"
+       },
+       "publisher": {
+        "@type": "Organization",
+        "name": "DPick.net (DPick)",
+        "url": "https://dpick.net/",
+        "logo": {
+         "@type": "ImageObject",
+         "url": "https://dpick.net/assets/icon-512.png"
+        },
+        "alternateName": [
+         "DPick",
+         "DPick.net"
+        ],
+        "@id": "https://dpick.net/#organization"
+       },
+       "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://dpick.net/zh/korea-shopping-tax-refund"
+       },
+       "image": [
+        "https://dpick.net/assets/img/articles/dpick-inbound-20261223-taxrefund-01a.webp",
+        "https://dpick.net/assets/img/articles/dpick-inbound-20261223-taxrefund-01b.webp"
+       ],
+       "isPartOf": {
+        "@type": "WebSite",
+        "name": "DPick.net (DPick)",
+        "url": "https://dpick.net/",
+        "alternateName": [
+         "DPick",
+         "DPick.net"
+        ],
+        "@id": "https://dpick.net/#website"
+       }
+      },
+      {
+       "@type": "FAQPage",
+       "@id": "https://dpick.net/zh/korea-shopping-tax-refund#faq",
+       "inLanguage": "zh-CN",
+       "mainEntity": [
+        {
+         "@type": "Question",
+         "name": "外国游客在韩国可以退税吗？",
+         "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "可以。停留不到 6 个月的外国游客（无韩国收入），以及海外居住 2 年以上、停留不到 3 个月的海外韩裔可以退税。一次购买 15,000 韩元以上，并在购买后 3 个月内将商品带出境。"
+         }
+        },
+        {
+         "@type": "Question",
+         "name": "现场即时退税的最低购买额是多少？",
+         "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "单笔购买符合条件的商品合计 15,000 韩元以上、含税 100 万韩元以下。停留期间即时退税购买合计不能超过 500 万韩元。"
+         }
+        },
+        {
+         "@type": "Question",
+         "name": "买 100,000 韩元能退多少？",
+         "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "按公布的退税表，100,000 韩元约退 7,000 韩元。15,000 韩元退 1,000 韩元、50,000 韩元退 3,000 韩元、1,000,000 韩元退 75,000 韩元；金额因运营商和金额区间而异。"
+         }
+        },
+        {
+         "@type": "Question",
+         "name": "免税店买的商品也能退税吗？",
+         "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "不能。免税商品不能再办退税。免税店和退税是两套不同的制度，同一件商品不能重复适用。"
+         }
+        },
+        {
+         "@type": "Question",
+         "name": "在机场怎么办理退税？",
+         "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "离境前带退税单、商品和护照到海关办理出境确认，通过安检后在退税柜台或自助退税机领取退税款。仁川 T1 的退税柜台在 3 楼 28 号登机口附近（人工 07:00–22:00，自助机 24 小时）。"
+         }
+        },
+        {
+         "@type": "Question",
+         "name": "Olive Young 可以现场即时退税吗？",
+         "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "主要门店提供即时退税，并非所有门店都有。付款前请看店内标识并询问收银台，并出示实体护照。使用店内优惠券或折扣后的实际支付金额需达到 15,000 韩元以上。"
+         }
+        },
+        {
+         "@type": "Question",
+         "name": "在韩国居住 6 个月以上的人可以退税吗？",
+         "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "不能。停留 6 个月以上的人、在韩国工作的人、外交官、驻韩美军人员，以及以公司名义或通过代理购买的商品不适用。"
+         }
+        }
+       ]
+      }
+     ]
+    },
+    "breadcrumbList": {
+     "@context": "https://schema.org",
+     "@type": "BreadcrumbList",
+     "@id": "https://dpick.net/zh/korea-shopping-tax-refund#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "DPick 首页",
+       "item": "https://dpick.net/zh/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "韩国购物·退税指南",
+       "item": "https://dpick.net/zh/korea-shopping-tax-refund"
+      }
+     ]
+    }
+   },
+   "sources": [
+    {
+     "name": "Korea Tourism Organization “Comprehensive Tax Refund Guide” (Oct 20, 2025)",
+     "url": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=248765",
+     "checkedAtKst": "2026-12-22 23:37 KST"
+    },
+    {
+     "name": "National Law Information Center, Special Regulation on VAT/ICT for Foreign Tourists (in force Jan 2, 2026)",
+     "url": "https://www.law.go.kr/LSW/lsInfoR.do?ancYnChk=0&chrClsCd=010202&efYd=20260102&lsiSeq=280877&urlMode=lsInfoP",
+     "checkedAtKst": "2026-12-22 23:38 KST"
+    },
+    {
+     "name": "National Law Information Center, Enforcement Rule of the Special Regulation (in force Jan 2, 2026)",
+     "url": "https://www.law.go.kr/LSW/lsInfoR.do?efYd=20260102&lsiSeq=282663",
+     "checkedAtKst": "2026-12-22 23:38 KST"
+    },
+    {
+     "name": "Korea Customs Service “Arrival duty-free shops”",
+     "url": "https://www.customs.go.kr/kcs/cm/cntnts/cntntsView.do?cntntsId=829&mi=2838",
+     "checkedAtKst": "2026-12-22 23:43 KST"
+    },
+    {
+     "name": "Korea Customs Service “Arrival duty-free essentials”",
+     "url": "https://www.customs.go.kr/kcs/cm/cntnts/cntntsView.do?cntntsId=830&mi=2894",
+     "checkedAtKst": "2026-12-22 23:43 KST"
+    },
+    {
+     "name": "Easy Living Law “Duty-free shopping” (Nov 15, 2026)",
+     "url": "https://www.easylaw.go.kr/CSP/csp1/lifeLawDetail/getLifeLawDetail.do?csmfldClsfSeq=9&csmfldSeq=715&itrfldNo=2&itritmNo=1&itrrlNo=1&lang=ko",
+     "checkedAtKst": "2026-12-22 23:44 KST"
+    },
+    {
+     "name": "Korea Duty Free Shops Association “Duty-free guide”",
+     "url": "https://www.kdfa.or.kr/ko/dutyfree/guide.php",
+     "checkedAtKst": "2026-12-22 23:44 KST"
+    },
+    {
+     "name": "CJ Olive Young “Visitor sales reach KRW 1 trillion” (Aug 31, 2026)",
+     "url": "https://corp.oliveyoung.com/ko/newsroom/press/139",
+     "checkedAtKst": "2026-12-22 23:45 KST"
+    },
+    {
+     "name": "CJ Olive Young editorial (Nov 4, 2026)",
+     "url": "https://corp.oliveyoung.com/ko/newsroom/editorial/339",
+     "checkedAtKst": "2026-12-22 23:45 KST"
+    },
+    {
+     "name": "CJ Olive Young “Central Myeongdong Town opening” (Mar 26, 2026)",
+     "url": "https://corp.oliveyoung.com/ko/newsroom/press/110",
+     "checkedAtKst": "2026-12-22 23:46 KST"
+    },
+    {
+     "name": "LACHA “Olive Young tips for foreign shoppers” (Oct 1, 2026)",
+     "url": "https://lacha.co.kr/korea-guide/ko/olive-young-foreigner-shopping-tips/",
+     "checkedAtKst": "2026-12-22 23:46 KST"
+    },
+    {
+     "name": "Seoulstart tax refund calculator (citing Global Tax Free table, checked Dec 1, 2026)",
+     "url": "https://seoulstart.com/ko/tools/tourist-tax-refund-calculator",
+     "checkedAtKst": "2026-12-22 23:47 KST"
+    }
+   ],
+   "metrics": {
+    "sections": 6,
+    "tables": 4,
+    "checksLists": 1,
+    "checklistItems": 6,
+    "paragraphs": 13,
+    "keyPoints": 6,
+    "faq": 7,
+    "cautions": 6,
+    "officialSources": 12,
+    "relatedGuides": 4,
+    "zhCharCount": 5048
+   }
+  },
+  {
+   "id": "korea-grand-sale-2027",
+   "slug": "korea-grand-sale-2027",
+   "zhPath": "/zh/korea-grand-sale-2027",
+   "sourcePaths": {
+    "ko": "/korea-grand-sale-2027",
+    "en": "/en/korea-grand-sale-2027",
+    "th": "/th/korea-grand-sale-2027"
+   },
+   "sitemap": {
+    "changefreq": "monthly",
+    "priority": "0.9",
+    "sourceLastmod": "2026-12-23"
+   },
+   "imageBase": "https://dpick.net/assets/img/",
+   "images": [
+    "dpick-kgs27-01a.webp",
+    "dpick-kgs27-01b.webp"
+   ],
+   "articleSection": "Travel",
+   "guideName": "2027 韩国购物季",
+   "meta": {
+    "title": "2027 韩国购物季 — 日期、优惠与明洞欢迎中心 | DPick",
+    "description": "2027 韩国购物季（Korea Grand Sale）2026-12-23 至 2027-02-13 举行，共 53 天，面向外国游客。活动日期、航空·住宿·购物·餐饮·美妆优惠类别与明洞欢迎中心开放时间。2026-12-22 核对。",
+    "keywords": [
+     "韩国购物季",
+     "Korea Grand Sale 2027",
+     "2027 韩国购物季 日期",
+     "明洞欢迎中心",
+     "韩国购物季 优惠",
+     "韩国 游客 优惠",
+     "春节 韩国 旅行"
+    ],
+    "ogTitle": "2027 韩国购物季 — 日期、优惠与明洞欢迎中心 | DPick",
+    "ogDescription": "2027 韩国购物季（Korea Grand Sale）2026-12-23 至 2027-02-13 举行，共 53 天，面向外国游客。活动日期、航空·住宿·购物·餐饮·美妆优惠类别与明洞欢迎中心开放时间。2026-12-22 核对。",
+    "twitterTitle": "2027 韩国购物季 — 日期、优惠与明洞欢迎中心 | DPick",
+    "twitterDescription": "2027 韩国购物季（Korea Grand Sale）2026-12-23 至 2027-02-13 举行，共 53 天，面向外国游客。活动日期、航空·住宿·购物·餐饮·美妆优惠类别与明洞欢迎中心开放时间。2026-12-22 核对。",
+    "ogLocale": "zh_CN",
+    "ogLocaleAlternates": [
+     "ko_KR",
+     "th_TH",
+     "en_US"
+    ],
+    "titleLength": 33,
+    "descriptionLength": 118,
+    "keywordCount": 7
+   },
+   "h1": "2027 韩国购物季 — 面向外国游客的 53 天优惠指南（2026.12.23 – 2027.2.13）",
+   "kicker": "活动概要",
+   "metaLine": {
+    "updated": "更新于 2026-12-22",
+    "author": "DPick 编辑",
+    "readTime": "4 分钟阅读",
+    "share": "分享"
+   },
+   "summary": "2027 韩国购物季（Korea Grand Sale）从 2026 年 12 月 23 日（周三）持续到 2027 年 2 月 13 日（周六），共 53 天，是面向外国游客的购物、文化和旅游节庆，优惠覆盖航空与交通、住宿、购物、餐饮、美妆健康、体验和便利服务。2027 年的特别主题是“美食”。",
+   "disclosure": "本页不含联盟营销链接。DPick 不代办酒店、机票或旅游产品的预订；请在官方网站列出的参与企业或 OTA 处预订和付款。商品价格、优惠和汇率可能随时间变化。",
+   "heroFacts": [
+    {
+     "label": "活动期间",
+     "value": "2026-12-23 – 2027-02-13，共 53 天"
+    },
+    {
+     "label": "对象",
+     "value": "外国游客"
+    },
+    {
+     "label": "明洞欢迎中心",
+     "value": "每天 11:00–20:00，免费"
+    },
+    {
+     "label": "咨询",
+     "value": "1644-7855 / 1330"
+    }
+   ],
+   "keyPoints": [
+    "活动期间：2026-12-23（周三）– 2027-02-13（周六），共 53 天，包含春节假期（2027-02-06~09）",
+    "对象：外国游客。主办：文化体育观光部；承办：韩国访问年委员会",
+    "主欢迎中心：首尔中区明洞街 14 明洞 N 广场 1 楼大厅（明洞欢迎中心）。活动期间每天 11:00–20:00，免费",
+    "优惠类别：航空·交通、购物、住宿、餐饮、美妆·健康、体验、便利服务。2027 年特别主题是“美食”",
+    "巡回欢迎中心：包括江原、庆南的全国巡回，日期各地区不同",
+    "咨询：1644-7855 · 官方网站 en.koreagrandsale.co.kr（英语、日语、简繁中文、韩语）"
+   ],
+   "sections": [
+    {
+     "id": "sec-facts",
+     "h2": "活动事实（2026-12-22 核对）",
+     "blocks": [
+      {
+       "type": "table",
+       "caption": "2027 韩国购物季 活动概要",
+       "headers": [
+        "项目",
+        "内容"
+       ],
+       "rows": [
+        [
+         "活动",
+         "2027 韩国购物季（Korea Grand Sale 2027）"
+        ],
+        [
+         "日期",
+         "2026-12-23（周三）– 2027-02-13（周六），共 53 天，包含春节假期（2027-02-06~09）"
+        ],
+        [
+         "主办/承办",
+         "主办：文化体育观光部 · 承办：韩国访问年委员会"
+        ],
+        [
+         "地点",
+         "明洞 N 广场 1 楼（明洞欢迎中心）/ 全国、线上和现场"
+        ],
+        [
+         "明洞欢迎中心",
+         "首尔中区明洞街 14（明洞 2 街）· 2026-12-23 – 2027-02-13 每天 11:00–20:00 · 免费"
+        ],
+        [
+         "巡回欢迎中心",
+         "包括江原、庆南的全国巡回 · 日期各地区不同"
+        ],
+        [
+         "咨询/费用",
+         "1644-7855 · 免费"
+        ],
+        [
+         "官方网站",
+         "en.koreagrandsale.co.kr（英语、日语、简繁中文、韩语）"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "sec-benefits",
+     "h2": "优惠类别与查询地点",
+     "blocks": [
+      {
+       "type": "table",
+       "caption": "2027 韩国购物季 优惠类别",
+       "headers": [
+        "类别",
+        "活动概要列出的内容",
+        "查询·使用地点"
+       ],
+       "rows": [
+        [
+         "航空与交通",
+         "来韩航班折扣与附加服务；交通优惠",
+         "官方网站（参与企业）"
+        ],
+        [
+         "住宿",
+         "国内酒店连锁和 OTA 的房价折扣与优惠",
+         "官方网站 · OTA"
+        ],
+        [
+         "购物",
+         "百货店、免税店、品牌，以及活动购物优惠券",
+         "官方网站 · 明洞欢迎中心"
+        ],
+        [
+         "餐饮",
+         "餐厅和咖啡厅折扣、支付优惠、K-food 体验（2027 特别主题）",
+         "官方网站 · 欢迎中心"
+        ],
+        [
+         "美妆与健康",
+         "参与美妆、健康企业的优惠",
+         "官方网站"
+        ],
+        [
+         "体验与旅游",
+         "全球 OTA 的韩国旅游产品与体验折扣",
+         "官方网站 · OTA"
+        ],
+        [
+         "奖励与活动",
+         "即时退税、收据活动、抽奖、体验项目",
+         "明洞及巡回欢迎中心"
+        ],
+        [
+         "便利服务",
+         "活动信息、购物与旅游咨询、翻译、免费网络/WiFi",
+         "欢迎中心"
+        ]
+       ]
+      },
+      {
+       "type": "note",
+       "text": "* 参与企业、日期和金额因优惠而异。请以官方网站和现场告示为准。本表根据 2026 年 12 月 22 日核对的活动概要和韩国观光公社资料整理。"
+      }
+     ]
+    },
+    {
+     "id": "sec-welcome",
+     "h2": "欢迎中心对比 — 明洞主中心与巡回中心",
+     "blocks": [
+      {
+       "type": "table",
+       "caption": "明洞主欢迎中心与巡回欢迎中心",
+       "headers": [
+        "项目",
+        "主欢迎中心",
+        "巡回欢迎中心"
+       ],
+       "rows": [
+        [
+         "地点",
+         "首尔中区明洞街 14（明洞 2 街）明洞 N 广场 1 楼大厅",
+         "包括江原、庆南的全国巡回"
+        ],
+        [
+         "日期·时间",
+         "2026-12-23 – 2027-02-13，每天 11:00–20:00（53 天）",
+         "日期各地区不同"
+        ],
+        [
+         "现场内容",
+         "活动与购物旅游咨询、体验项目、地区购物奖励（收据奖励等）、抽奖、参与企业优惠信息、活动优惠券册",
+         "体验项目、地区购物奖励（收据奖励等）、抽奖"
+        ],
+        [
+         "费用",
+         "免费",
+         "免费"
+        ],
+        [
+         "咨询",
+         "1644-7855",
+         "1644-7855"
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "cautions": [
+    "活动日期、地点、时间和优惠基于 2026 年 12 月 22 日核对的官方资料（韩国观光公社、韩国访问年委员会、官方网站），可能变化；出行或预订前请在官方网站确认。",
+    "参与企业、日期、折扣和资格因活动而异。本页只整理活动概要列出的类别，不对任何具体企业的折扣作出保证。",
+    "价格、汇率和支付手续费取决于查询时间和你的卡片或支付方式。请在销售方确认价格。",
+    "本页图片是 AI 生成的示意图，不是官方海报、标志或参与企业标识。",
+    "1330 热线部分语言（包括泰语）在 08:00–19:00 提供。官方网站提供五种语言（英语、日语、简繁中文、韩语）。",
+    "预约或登记优惠券时填写的个人信息适用该服务商的隐私政策。DPick 不代办预订。",
+    "活动面向外国游客。资格以现场和官方告示为准。",
+    "本页不含联盟营销链接。"
+   ],
+   "faq": [
+    {
+     "q": "2027 韩国购物季什么时候举行？",
+     "a": "从 2026 年 12 月 23 日（周三）到 2027 年 2 月 13 日（周六），共 53 天，包含春节假期（2027 年 2 月 6~9 日）。"
+    },
+    {
+     "q": "谁可以参加？",
+     "a": "活动面向外国游客。各参与企业和优惠的资格可能不同，使用优惠前请在官方网站确认。"
+    },
+    {
+     "q": "在哪里查看优惠？",
+     "a": "请在官方网站（en.koreagrandsale.co.kr）、明洞欢迎中心和韩国访问年委员会的官方社交渠道查看。欢迎中心提供活动优惠券册和优惠信息。"
+    },
+    {
+     "q": "明洞欢迎中心在哪里，什么时候开放？",
+     "a": "位于首尔中区明洞街 14（明洞 2 街）明洞 N 广场 1 楼大厅。2026 年 12 月 23 日至 2027 年 2 月 13 日每天 11:00–20:00 开放，免费入场。"
+    },
+    {
+     "q": "怎么领取优惠券册？",
+     "a": "到明洞欢迎中心可以拿到活动信息、购物和旅游咨询，以及韩国购物季优惠券册等优惠详情。优惠券的使用地点和期限请在现场和官方网站确认。"
+    },
+    {
+     "q": "在哪里预订机票和酒店折扣？",
+     "a": "请查看官方网站列出的参与企业和 OTA。本页不代办预订，价格和预订条件取决于查询时间和销售方。"
+    },
+    {
+     "q": "春节期间也能用优惠吗？",
+     "a": "活动持续到 2027 年 2 月 13 日，覆盖春节假期。个别促销的时间可能不同，出行前请在官方网站确认每项优惠的日期。"
+    },
+    {
+     "q": "在哪里咨询？",
+     "a": "活动咨询请拨打 1644-7855。旅游咨询和翻译请拨打 1330（韩国境内 1330；海外 +82-2-1330）。部分语言（包括泰语）在 08:00–19:00 提供。"
+    }
+   ],
+   "related": [
+    {
+     "href": "/zh/incheon-airport-to-seoul",
+     "label": "仁川机场到首尔 — 按到达时间选交通方式"
+    },
+    {
+     "href": "/zh/esim-korea",
+     "label": "韩国 eSIM 对比 — 价格与开通方法"
+    },
+    {
+     "href": "/zh/korea-shopping-tax-refund",
+     "label": "韩国购物退税指南 — Olive Young、免税店与退税额度"
+    },
+    {
+     "href": "/zh/korea-convenience-store-guide",
+     "label": "韩国便利店指南 — T-money 购买充值与即时退税"
+    }
+   ],
+   "relatedCalcs": [
+    {
+     "href": "/zh/calc/living-cost",
+     "label": "韩国月生活费计算 — 最低工资·四大保险·房租·汇款"
+    }
+   ],
+   "canonical": "https://dpick.net/zh/korea-grand-sale-2027",
+   "sourceUrls": {
+    "ko": "https://dpick.net/korea-grand-sale-2027",
+    "en": "https://dpick.net/en/korea-grand-sale-2027",
+    "th": "https://dpick.net/th/korea-grand-sale-2027"
+   },
+   "hreflang": [
+    {
+     "hreflang": "ko",
+     "href": "https://dpick.net/korea-grand-sale-2027"
+    },
+    {
+     "hreflang": "th",
+     "href": "https://dpick.net/th/korea-grand-sale-2027"
+    },
+    {
+     "hreflang": "en",
+     "href": "https://dpick.net/en/korea-grand-sale-2027"
+    },
+    {
+     "hreflang": "zh",
+     "href": "https://dpick.net/zh/korea-grand-sale-2027"
+    },
+    {
+     "hreflang": "x-default",
+     "href": "https://dpick.net/korea-grand-sale-2027"
+    }
+   ],
+   "hreflangOptionalJa": {
+    "hreflang": "ja",
+    "href": "https://dpick.net/ja/korea-grand-sale-2027",
+    "note": "ja 확장 팩(/ja/<slug>)이 같은 사이트맵에 반영될 때만 zh 앞에 추가한다. 단독 반영 시 넣지 않는다."
+   },
+   "articleJsonLd": {
+    "@type": "Article",
+    "@id": "https://dpick.net/zh/korea-grand-sale-2027#article",
+    "headline": "2027 韩国购物季 — 面向外国游客的 53 天优惠指南（2026.12.23 – 2027.2.13）",
+    "description": "2027 韩国购物季（Korea Grand Sale）2026-12-23 至 2027-02-13 举行，共 53 天，面向外国游客。活动日期、航空·住宿·购物·餐饮·美妆优惠类别与明洞欢迎中心开放时间。2026-12-22 核对。",
+    "datePublished": "2027-01-01T00:00:00+09:00",
+    "dateModified": "2027-01-01T00:00:00+09:00",
+    "inLanguage": "zh-CN",
+    "articleSection": "Travel",
+    "keywords": "韩国购物季, Korea Grand Sale 2027, 2027 韩国购物季 日期, 明洞欢迎中心, 韩国购物季 优惠, 韩国 游客 优惠, 春节 韩国 旅行",
+    "isBasedOn": "https://dpick.net/korea-grand-sale-2027",
+    "author": {
+     "@type": "Organization",
+     "name": "DPick.net (DPick)",
+     "url": "https://dpick.net/",
+     "alternateName": [
+      "DPick",
+      "DPick.net"
+     ],
+     "@id": "https://dpick.net/#organization"
+    },
+    "publisher": {
+     "@type": "Organization",
+     "name": "DPick.net (DPick)",
+     "url": "https://dpick.net/",
+     "logo": {
+      "@type": "ImageObject",
+      "url": "https://dpick.net/assets/icon-512.png"
+     },
+     "alternateName": [
+      "DPick",
+      "DPick.net"
+     ],
+     "@id": "https://dpick.net/#organization"
+    },
+    "mainEntityOfPage": {
+     "@type": "WebPage",
+     "@id": "https://dpick.net/zh/korea-grand-sale-2027"
+    },
+    "image": [
+     "https://dpick.net/assets/img/dpick-kgs27-01a.webp",
+     "https://dpick.net/assets/img/dpick-kgs27-01b.webp"
+    ],
+    "isPartOf": {
+     "@type": "WebSite",
+     "name": "DPick.net (DPick)",
+     "url": "https://dpick.net/",
+     "alternateName": [
+      "DPick",
+      "DPick.net"
+     ],
+     "@id": "https://dpick.net/#website"
+    }
+   },
+   "breadcrumbJsonLd": {
+    "@type": "BreadcrumbList",
+    "@id": "https://dpick.net/zh/korea-grand-sale-2027#breadcrumb",
+    "itemListElement": [
+     {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "DPick 首页",
+      "item": "https://dpick.net/zh/"
+     },
+     {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "2027 韩国购物季",
+      "item": "https://dpick.net/zh/korea-grand-sale-2027"
+     }
+    ]
+   },
+   "faqJsonLd": {
+    "@type": "FAQPage",
+    "@id": "https://dpick.net/zh/korea-grand-sale-2027#faq",
+    "inLanguage": "zh-CN",
+    "mainEntity": [
+     {
+      "@type": "Question",
+      "name": "2027 韩国购物季什么时候举行？",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "从 2026 年 12 月 23 日（周三）到 2027 年 2 月 13 日（周六），共 53 天，包含春节假期（2027 年 2 月 6~9 日）。"
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "谁可以参加？",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "活动面向外国游客。各参与企业和优惠的资格可能不同，使用优惠前请在官方网站确认。"
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "在哪里查看优惠？",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "请在官方网站（en.koreagrandsale.co.kr）、明洞欢迎中心和韩国访问年委员会的官方社交渠道查看。欢迎中心提供活动优惠券册和优惠信息。"
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "明洞欢迎中心在哪里，什么时候开放？",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "位于首尔中区明洞街 14（明洞 2 街）明洞 N 广场 1 楼大厅。2026 年 12 月 23 日至 2027 年 2 月 13 日每天 11:00–20:00 开放，免费入场。"
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "怎么领取优惠券册？",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "到明洞欢迎中心可以拿到活动信息、购物和旅游咨询，以及韩国购物季优惠券册等优惠详情。优惠券的使用地点和期限请在现场和官方网站确认。"
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "在哪里预订机票和酒店折扣？",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "请查看官方网站列出的参与企业和 OTA。本页不代办预订，价格和预订条件取决于查询时间和销售方。"
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "春节期间也能用优惠吗？",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "活动持续到 2027 年 2 月 13 日，覆盖春节假期。个别促销的时间可能不同，出行前请在官方网站确认每项优惠的日期。"
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "在哪里咨询？",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "活动咨询请拨打 1644-7855。旅游咨询和翻译请拨打 1330（韩国境内 1330；海外 +82-2-1330）。部分语言（包括泰语）在 08:00–19:00 提供。"
+      }
+     }
+    ]
+   },
+   "jsonLd": {
+    "articleFaqGraph": {
+     "@context": "https://schema.org",
+     "@graph": [
+      {
+       "@type": "Article",
+       "@id": "https://dpick.net/zh/korea-grand-sale-2027#article",
+       "headline": "2027 韩国购物季 — 面向外国游客的 53 天优惠指南（2026.12.23 – 2027.2.13）",
+       "description": "2027 韩国购物季（Korea Grand Sale）2026-12-23 至 2027-02-13 举行，共 53 天，面向外国游客。活动日期、航空·住宿·购物·餐饮·美妆优惠类别与明洞欢迎中心开放时间。2026-12-22 核对。",
+       "datePublished": "2027-01-01T00:00:00+09:00",
+       "dateModified": "2027-01-01T00:00:00+09:00",
+       "inLanguage": "zh-CN",
+       "articleSection": "Travel",
+       "keywords": "韩国购物季, Korea Grand Sale 2027, 2027 韩国购物季 日期, 明洞欢迎中心, 韩国购物季 优惠, 韩国 游客 优惠, 春节 韩国 旅行",
+       "isBasedOn": "https://dpick.net/korea-grand-sale-2027",
+       "author": {
+        "@type": "Organization",
+        "name": "DPick.net (DPick)",
+        "url": "https://dpick.net/",
+        "alternateName": [
+         "DPick",
+         "DPick.net"
+        ],
+        "@id": "https://dpick.net/#organization"
+       },
+       "publisher": {
+        "@type": "Organization",
+        "name": "DPick.net (DPick)",
+        "url": "https://dpick.net/",
+        "logo": {
+         "@type": "ImageObject",
+         "url": "https://dpick.net/assets/icon-512.png"
+        },
+        "alternateName": [
+         "DPick",
+         "DPick.net"
+        ],
+        "@id": "https://dpick.net/#organization"
+       },
+       "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://dpick.net/zh/korea-grand-sale-2027"
+       },
+       "image": [
+        "https://dpick.net/assets/img/dpick-kgs27-01a.webp",
+        "https://dpick.net/assets/img/dpick-kgs27-01b.webp"
+       ],
+       "isPartOf": {
+        "@type": "WebSite",
+        "name": "DPick.net (DPick)",
+        "url": "https://dpick.net/",
+        "alternateName": [
+         "DPick",
+         "DPick.net"
+        ],
+        "@id": "https://dpick.net/#website"
+       }
+      },
+      {
+       "@type": "FAQPage",
+       "@id": "https://dpick.net/zh/korea-grand-sale-2027#faq",
+       "inLanguage": "zh-CN",
+       "mainEntity": [
+        {
+         "@type": "Question",
+         "name": "2027 韩国购物季什么时候举行？",
+         "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "从 2026 年 12 月 23 日（周三）到 2027 年 2 月 13 日（周六），共 53 天，包含春节假期（2027 年 2 月 6~9 日）。"
+         }
+        },
+        {
+         "@type": "Question",
+         "name": "谁可以参加？",
+         "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "活动面向外国游客。各参与企业和优惠的资格可能不同，使用优惠前请在官方网站确认。"
+         }
+        },
+        {
+         "@type": "Question",
+         "name": "在哪里查看优惠？",
+         "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "请在官方网站（en.koreagrandsale.co.kr）、明洞欢迎中心和韩国访问年委员会的官方社交渠道查看。欢迎中心提供活动优惠券册和优惠信息。"
+         }
+        },
+        {
+         "@type": "Question",
+         "name": "明洞欢迎中心在哪里，什么时候开放？",
+         "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "位于首尔中区明洞街 14（明洞 2 街）明洞 N 广场 1 楼大厅。2026 年 12 月 23 日至 2027 年 2 月 13 日每天 11:00–20:00 开放，免费入场。"
+         }
+        },
+        {
+         "@type": "Question",
+         "name": "怎么领取优惠券册？",
+         "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "到明洞欢迎中心可以拿到活动信息、购物和旅游咨询，以及韩国购物季优惠券册等优惠详情。优惠券的使用地点和期限请在现场和官方网站确认。"
+         }
+        },
+        {
+         "@type": "Question",
+         "name": "在哪里预订机票和酒店折扣？",
+         "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "请查看官方网站列出的参与企业和 OTA。本页不代办预订，价格和预订条件取决于查询时间和销售方。"
+         }
+        },
+        {
+         "@type": "Question",
+         "name": "春节期间也能用优惠吗？",
+         "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "活动持续到 2027 年 2 月 13 日，覆盖春节假期。个别促销的时间可能不同，出行前请在官方网站确认每项优惠的日期。"
+         }
+        },
+        {
+         "@type": "Question",
+         "name": "在哪里咨询？",
+         "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "活动咨询请拨打 1644-7855。旅游咨询和翻译请拨打 1330（韩国境内 1330；海外 +82-2-1330）。部分语言（包括泰语）在 08:00–19:00 提供。"
+         }
+        }
+       ]
+      }
+     ]
+    },
+    "breadcrumbList": {
+     "@context": "https://schema.org",
+     "@type": "BreadcrumbList",
+     "@id": "https://dpick.net/zh/korea-grand-sale-2027#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "DPick 首页",
+       "item": "https://dpick.net/zh/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "2027 韩国购物季",
+       "item": "https://dpick.net/zh/korea-grand-sale-2027"
+      }
+     ]
+    }
+   },
+   "sources": [
+    {
+     "name": "Korea Tourism Organization VisitKorea — Korea Grand Sale 2027",
+     "url": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=61248",
+     "checkedAtKst": "2026-12-22 (page footer)"
+    },
+    {
+     "name": "Visit Korea Committee — Korea Grand Sale overview",
+     "url": "https://vkc.or.kr/content/shopping_grandsale/",
+     "checkedAtKst": "2026-12-22 (page footer)"
+    },
+    {
+     "name": "Korea Grand Sale official website",
+     "url": "https://en.koreagrandsale.co.kr/",
+     "checkedAtKst": "2026-12-22 (page footer)"
+    },
+    {
+     "name": "Korea Tourism Organization — 1330 Travel Helpline",
+     "url": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=140632",
+     "checkedAtKst": "2026-12-22 (page footer)"
+    },
+    {
+     "name": "Korea Policy Briefing — 2027 calendar announcement (2026-06-29)",
+     "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156768474",
+     "checkedAtKst": "2026-12-22 (page footer)"
+    },
+    {
+     "name": "Korea Tourism Organization customer service standards (1330 languages and hours)",
+     "url": "https://kto.visitkorea.or.kr/coding/popup/popCustomerStandard.jsp",
+     "checkedAtKst": "2026-12-22 (page footer)"
+    },
+    {
+     "name": "2027 Korea Grand Sale event outline (Visit Korea Committee, Sep 2026)",
+     "url": "https://kcia.or.kr/inc/down.php?dir=BOARD&file_name=202609_179066335378346_1.pdf",
+     "checkedAtKst": "2026-12-22 (page footer)"
+    }
+   ],
+   "metrics": {
+    "sections": 3,
+    "tables": 3,
+    "checksLists": 0,
+    "checklistItems": 0,
+    "paragraphs": 0,
+    "keyPoints": 6,
+    "faq": 8,
+    "cautions": 8,
+    "officialSources": 7,
+    "relatedGuides": 4,
+    "zhCharCount": 2783
+   }
+  }
+ ],
+ "livingCost": {
+  "id": "calc/living-cost",
+  "slug": "calc/living-cost",
+  "zhPath": "/zh/calc/living-cost",
+  "sourcePaths": {
+   "ko": "/calc/living-cost",
+   "en": "/en/calc/living-cost",
+   "th": "/th/calc/living-cost"
+  },
+  "sitemap": {
+   "changefreq": "monthly",
+   "priority": "0.9",
+   "sourceLastmod": "2026-12-21"
+  },
+  "imageBase": "https://dpick.net/assets/img/articles/",
+  "images": [
+   "dpick-money-20261221-livingcost-01a.webp",
+   "dpick-money-20261221-livingcost-01b.webp"
+  ],
+  "articleSection": "Living & Finance",
+  "guideName": "韩国生活费·汇款指南",
+  "pageType": "guide-article template (/calc/<slug> SSR article, same template as /en/calc/living-cost and /th/calc/living-cost; no interactive input widget in SSR — verified 2027-01-01 KST)",
+  "meta": {
+   "title": "韩国生活费·汇款指南 2026 — 工资还能剩多少 | DPick",
+   "description": "以 2026 年 12 月 21 日官方资料为准，整理在韩国工作的外国人月生活费：2026 年最低工资月 2,156,880 韩元、四大保险费率、电费·燃气·自来水、首尔单间月租，以及汇往中国的汇款手续费比较。",
+   "keywords": [
+    "韩国生活费",
+    "韩国月生活费",
+    "韩国最低工资 2026",
+    "首尔单间月租",
+    "韩国四大保险",
+    "韩国汇款中国",
+    "韩国生活费计算器"
+   ],
+   "ogLocale": "zh_CN",
+   "ogLocaleAlternates": [
+    "ko_KR",
+    "th_TH",
+    "en_US"
+   ],
+   "ogTitle": "韩国生活费·汇款指南 2026 — 工资还能剩多少 | DPick",
+   "ogDescription": "以 2026 年 12 月 21 日官方资料为准，整理在韩国工作的外国人月生活费：2026 年最低工资月 2,156,880 韩元、四大保险费率、电费·燃气·自来水、首尔单间月租，以及汇往中国的汇款手续费比较。",
+   "twitterTitle": "韩国生活费·汇款指南 2026 — 工资还能剩多少 | DPick",
+   "twitterDescription": "以 2026 年 12 月 21 日官方资料为准，整理在韩国工作的外国人月生活费：2026 年最低工资月 2,156,880 韩元、四大保险费率、电费·燃气·自来水、首尔单间月租，以及汇往中国的汇款手续费比较。",
+   "titleLength": 33,
+   "descriptionLength": 105
+  },
+  "h1": "韩国生活费·汇款指南 2026 — 工资还能剩多少",
+  "kicker": "DPick 指南 · 以官方资料为准",
+  "metaLine": {
+   "updated": "更新于 2026-12-21",
+   "author": "DPick 编辑",
+   "readTime": "8 分钟阅读",
+   "share": "分享"
+  },
+  "summary": "为在韩国工作和生活的外国人，以 2026 年 12 月 21 日官方资料整理月生活费结构：2026 年最低工资月 2,156,880 韩元、工资中扣除的四大保险费率、电费·城市燃气·自来水·交通费、首尔单间月租统计，以及从韩国汇款的费用和限额。",
+  "disclosure": "本页包含联盟营销链接。读者通过这些链接完成购买时，DPick 会获得佣金。价格与条件以 2026 年 12 月 21 日核对的官方页面为准，可能变动。",
+  "uiStrings": {
+   "htmlLang": "zh-CN",
+   "langbarAriaLabel": "语言",
+   "langbarLabels": {
+    "ko": "한국어",
+    "th": "ไทย",
+    "en": "English",
+    "zh": "简体中文"
+   },
+   "breadcrumbAriaLabel": "DPick 首页",
+   "breadcrumbHome": "DPick 首页",
+   "breadcrumbCurrent": "韩国生活费·汇款指南",
+   "badge": "韩国生活费·汇款指南",
+   "kicker": "DPick 指南 · 以官方资料为准",
+   "updatedPrefix": "更新于",
+   "updatedValue": "2026-12-21",
+   "author": "DPick 编辑",
+   "readTime": "8 分钟阅读",
+   "shareButton": "分享",
+   "shareAriaLabel": "分享本页",
+   "shareCopied": "链接已复制",
+   "shareFailed": "无法自动复制，请从地址栏复制链接。",
+   "keyPointsTitle": "要点速览",
+   "affiliateLinkLabel": "合作链接",
+   "affiliateCta": "抵达韩国前确认 Airalo eSIM",
+   "affiliateNote": "价格和库存可能因销售方情况而异。请在付款前于官方页面确认最终金额。",
+   "pleaseCheckTitle": "请务必确认",
+   "faqTitle": "常见问题",
+   "sourcesTitle": "官方来源",
+   "relatedGuidesTitle": "推荐一起查看的指南",
+   "relatedCalcsTitle": "相关计算器",
+   "backHome": "返回 DPick 首页",
+   "footerGuidesTitle": "海外·韩国生活指南",
+   "footerContentTitle": "DPick.net 内容",
+   "imageAltMain": "在小单间计算月生活费的样子（AI 生成示意图）",
+   "imageAltSecond": "从韩国汇款的场景（AI 生成示意图）",
+   "aiImageNotice": "本页图片为 AI 生成的示意图。",
+   "errorFallback": "加载失败，请稍后再试。",
+   "copyLink": "复制链接",
+   "openInNewTab": "在新窗口打开"
+  },
+  "existingDictionary": {
+   "note": "本页正文（标题·导语·要点·表格·正文段落·FAQ 答案·来源）的简体中文翻译已存在于 zh 字典（ko 원문 키 → zh 값）。/zh/calc/living-cost SSR 발행 시 이 값을 그대로 쓰고, 아래 bodySectionKeys 의 제목으로 섹션을 구성한다.",
+   "source": "tmpwork/i18n-zh-20261224/calculators.json + ui.json (ko key → zh value)",
+   "coveredCheck": "ko living-cost 177개 라인 중 99개 라인(제목·설명·FAQ·표 셀·본문) 키 일치 확인 (2027-01-01)",
+   "bodySectionKeys": [
+    {
+     "ko": "한 달 생활비 계산 순서",
+     "zh": "月生活费计算顺序"
+    },
+    {
+     "ko": "2026년 최저임금과 급여 공제",
+     "zh": "2026年最低工资与工资扣除"
+    },
+    {
+     "ko": "주거비 — 월세·관리비·보증금",
+     "zh": "居住费 — 月租·管理费·保证金"
+    },
+    {
+     "ko": "전기·가스·수도·휴대폰·교통",
+     "zh": "电·燃气·自来水·手机·交通"
+    },
+    {
+     "ko": "해외송금 — 수수료보다 최종 수취액",
+     "zh": "海外汇款 — 比手续费更看最终到账额"
+    },
+    {
+     "ko": "월급 250만원·서울 원룸 가정 예시",
+     "zh": "月薪250万韩元·首尔单间假定示例"
+    },
+    {
+     "ko": "공식 확인처",
+     "zh": "官方确认处"
+    },
+    {
+     "ko": "꼭 확인하세요",
+     "zh": "请务必确认"
+    },
+    {
+     "ko": "자주 묻는 질문",
+     "zh": "常见问题"
+    },
+    {
+     "ko": "공식 출처",
+     "zh": "官方来源"
+    },
+    {
+     "ko": "관련 계산기",
+     "zh": "相关计算器"
+    },
+    {
+     "ko": "함께 보면 좋은 가이드",
+     "zh": "推荐一起查看的指南"
+    }
+   ]
+  },
+  "corridorNote": {
+   "issue": "ko·en·th 3개 언어 본문의 해외송금 섹션은 '한국→태국' 노선 전용 수치(E9pay 태국 계좌송금 건당 5,000원, 신한은행 100바트 송금, KB 764회차 태국 바트 환율 등)를 담고 있다. 중국어 독자에게는 '한국→중국' 노선이 필요하다.",
+   "verifiedGeneralFactsReusable": [
+    "Hanpass: 수수료 무료~건당 최대 5,000원(국가·수취 방법에 따라 다름, 앱에서 확인), 평균 약 3분, 중개·수취 수수료 없음",
+    "WireBarley: 2026-09-08 보도 기준 한국발 50만원 이상 수수료 면제·50만원 미만 최대 5,000원, 한국에서 중국·태국·인도 송금 실시간 처리(보도)",
+    "SentBe: 외국인·한국 국적 비거주자 건당 US$5,000·연 US$50,000 한도",
+    "Wise: 한국 원화 계좌에서 외화로 직접 송금 불가",
+    "송금 비용은 수수료+환율 스프레드+수취 수수료 3부분 → 최종 수취액·실효 환율 비교"
+   ],
+   "mustRecheckBeforePublish": [
+    "한국→중국 노선 각 서비스(한패스·WireBarley·E9pay·SentBe·은행)의 공식 수수료·한도·환율 페이지를 발행 전에 다시 확인해 zh 본문 표를 중국 노선 수치로 교체",
+    "E9pay 중국 노선 수수료/한도 수치 미확보",
+    "은행별 중국 노선 수수료·환율 수치 미확보(KB 764회차는 태국 바트 기준이므로 삭제)"
+   ],
+   "status": "zh FAQ Q6·메타 설명은 확인된 일반 사실만으로 작성했다. 해외송금 섹션의 중국 노선 수치를 채우기 전에는 zh 페이지의 해외송금 표를 발행하지 말고, ko/en/th 요금표를 그대로 번역해 쓰지 않는다."
+  },
+  "articleJsonLd": {
+   "@type": "Article",
+   "@id": "https://dpick.net/zh/calc/living-cost#article",
+   "headline": "韩国生活费·汇款指南 2026 — 工资还能剩多少",
+   "description": "以 2026 年 12 月 21 日官方资料为准，整理在韩国工作的外国人月生活费：2026 年最低工资月 2,156,880 韩元、四大保险费率、电费·燃气·自来水、首尔单间月租，以及汇往中国的汇款手续费比较。",
+   "datePublished": "2027-01-01T00:00:00+09:00",
+   "dateModified": "2027-01-01T00:00:00+09:00",
+   "inLanguage": "zh-CN",
+   "articleSection": "Living & Finance",
+   "keywords": "韩国生活费, 韩国月生活费, 韩国最低工资 2026, 首尔单间月租, 韩国四大保险, 韩国汇款中国, 韩国生活费计算器",
+   "isBasedOn": "https://dpick.net/calc/living-cost",
+   "image": [
+    "https://dpick.net/assets/img/articles/dpick-money-20261221-livingcost-01a.webp",
+    "https://dpick.net/assets/img/articles/dpick-money-20261221-livingcost-01b.webp"
+   ],
+   "author": {
+    "@type": "Organization",
+    "name": "DPick.net (DPick)",
+    "url": "https://dpick.net/",
+    "alternateName": [
+     "DPick",
+     "DPick.net"
+    ],
+    "@id": "https://dpick.net/#organization"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "name": "DPick.net (DPick)",
+    "url": "https://dpick.net/",
+    "logo": {
+     "@type": "ImageObject",
+     "url": "https://dpick.net/assets/icon-512.png"
+    },
+    "alternateName": [
+     "DPick",
+     "DPick.net"
+    ],
+    "@id": "https://dpick.net/#organization"
+   },
+   "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://dpick.net/zh/calc/living-cost"
+   },
+   "isPartOf": {
+    "@type": "WebSite",
+    "name": "DPick.net (DPick)",
+    "url": "https://dpick.net/",
+    "alternateName": [
+     "DPick",
+     "DPick.net"
+    ],
+    "@id": "https://dpick.net/#website"
+   }
+  },
+  "breadcrumbJsonLd": {
+   "@type": "BreadcrumbList",
+   "@id": "https://dpick.net/zh/calc/living-cost#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "DPick 首页",
+     "item": "https://dpick.net/zh/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "韩国生活费·汇款指南",
+     "item": "https://dpick.net/zh/calc/living-cost"
+    }
+   ]
+  },
+  "faq": [
+   {
+    "q": "2026年韩国最低工资是多少？",
+    "a": "2026年1月1日至12月31日时薪为10,320韩元。每天8小时日薪82,560韩元，按每周40小时·月209小时折算为2,156,880韩元。"
+   },
+   {
+    "q": "最低工资月薪中四大保险扣多少？",
+    "a": "劳动者负担率为国民年金4.75%、健康保险3.595%、长期疗养(健康保险费的13.14%)、失业保险0.9%，合计约9.7%。以月2,156,880韩元为基准约209,500韩元，所得税·地方所得税另按家庭数与免税津贴而异。"
+   },
+   {
+    "q": "在韩国独自生活月生活费是多少？",
+    "a": "官方家计动向调查(2026年第三季度)全国每户月均消费支出为303万韩元，但并非单人户标准。首尔单间平均月租以2026年9月民间分析为准为71万韩元(保证金1,000万韩元)。请按项目输入月租·管理费·餐饮费·交通·通信·保险计算。"
+   },
+   {
+    "q": "首尔单间月租是多少？",
+    "a": "有报道称，2026年9月首尔专有面积33㎡以下联排·多户单间平均月租以保证金1,000万韩元计为71万韩元。江南区97万韩元，道峰区48万韩元，地区差异很大。"
+   },
+   {
+    "q": "韩国电费是多少？",
+    "a": "住宅用低压·其他季节基准：200kWh以下基本910韩元·120.0韩元/kWh，201~400kWh 1,600韩元·214.6韩元/kWh，超过400kWh 7,300韩元·307.3韩元/kWh。加计气候环境费9.0韩元/kWh、2026年第四季度燃料费调整+5.0韩元/kWh、增值税10%、电力产业基础基金2.7%，使用350kWh时约70,640韩元。"
+   },
+   {
+    "q": "从韩国汇款到中国，哪项服务更划算？",
+    "a": "不要只看手续费，要比较最终到账金额。Hanpass 每笔手续费从免费到最高 5,000 韩元（因国家、收款方式而异，请在 App 内确认），平均约 3 分钟，无中间行和收款手续费；WireBarley 据 2026-09-08 报道，汇出 50 万韩元以上免手续费、不足 50 万韩元最高 5,000 韩元，从韩国汇往中国、泰国、印度实时处理（报道）；SentBe 对外国人和非居住者的限额为每笔 US$5,000、每年 US$50,000。Wise 不能从韩国韩元账户直接汇出外币。实际汇率各服务不同，请在转账画面输入同一韩元金额，比较实际到账的人民币。",
+    "note": "중국 노선 전용 수수료(note 필드)는 발행 전 공식 페이지 재확인 필요 — corridorNote.mustRecheckBeforePublish 참조."
+   },
+   {
+    "q": "外国人也参加四大保险吗？",
+    "a": "在事业场就业时国民年金·健康保险·失业保险原则上适用。国民年金对留学(D-2)等部分居留资格及相互主义20个国家除外，泰国在事业场当然适用·地区适用除外国名单中。健康保险对停留6个月以上的外国人当然以地区参保者加入。"
+   },
+   {
+    "q": "月租签约后必须做的事情有哪些？",
+    "a": "搬家须自迁入日起15天内办理居留地变更申报(无手续费)。凭租赁合同取得确定日期，保证金6千万韩元或月租金超过30万韩元的合同为30天内住宅租赁合同申报对象。"
+   }
+  ],
+  "relatedGuides": [
+   {
+    "href": "/zh/esim-korea",
+    "label": "韩国 eSIM 对比 — 价格与开通方法"
+   },
+   {
+    "href": "/zh/incheon-airport-to-seoul",
+    "label": "仁川机场到首尔 — 按到达时间选交通方式"
+   },
+   {
+    "href": "/zh/korea-convenience-store-guide",
+    "label": "韩国便利店指南 — T-money 购买充值与即时退税"
+   },
+   {
+    "href": "/zh/korea-shopping-tax-refund",
+    "label": "韩国购物退税指南 — Olive Young、免税店与退税额度"
+   }
+  ],
+  "relatedCalcs": [
+   {
+    "href": "/zh/korea-grand-sale-2027",
+    "label": "2027 韩国购物季 — 53 天优惠指南"
+   }
+  ],
+  "cautions": [
+   "本文是 DPick 根据公开官方资料整理的信息摘要，不构成投资、税务或法律咨询。",
+   "最低工资、保险费率、公共事业费、汇率和房租以 2026-12-21 为准，可能变动。",
+   "家计动向调查金额是全国 1 人以上户的月均数值，不是单人户标准，因地区、收入和家庭构成而异。",
+   "汇款手续费、汇率和限额以 App 最终显示为准；外国人限额因国籍、居留资格和银行而异。",
+   "本页的联盟营销链接（Airalo）附有明确的佣金说明。尚未成为 DPick 合作方的服务（包括 WireBarley 等）不以联盟链接形式提供。"
+  ],
+  "canonical": "https://dpick.net/zh/calc/living-cost",
+  "sourceUrls": {
+   "ko": "https://dpick.net/calc/living-cost",
+   "en": "https://dpick.net/en/calc/living-cost",
+   "th": "https://dpick.net/th/calc/living-cost"
+  },
+  "hreflang": [
+   {
+    "hreflang": "ko",
+    "href": "https://dpick.net/calc/living-cost"
+   },
+   {
+    "hreflang": "th",
+    "href": "https://dpick.net/th/calc/living-cost"
+   },
+   {
+    "hreflang": "en",
+    "href": "https://dpick.net/en/calc/living-cost"
+   },
+   {
+    "hreflang": "zh",
+    "href": "https://dpick.net/zh/calc/living-cost"
+   },
+   {
+    "hreflang": "x-default",
+    "href": "https://dpick.net/calc/living-cost"
+   }
+  ],
+  "hreflangOptionalJa": {
+   "hreflang": "ja",
+   "href": "https://dpick.net/ja/calc/living-cost",
+   "note": "ja 확장 팩 반영 시 zh 앞에 추가."
+  },
+  "faqJsonLd": {
+   "@type": "FAQPage",
+   "@id": "https://dpick.net/zh/calc/living-cost#faq",
+   "inLanguage": "zh-CN",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "2026年韩国最低工资是多少？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "2026年1月1日至12月31日时薪为10,320韩元。每天8小时日薪82,560韩元，按每周40小时·月209小时折算为2,156,880韩元。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "最低工资月薪中四大保险扣多少？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "劳动者负担率为国民年金4.75%、健康保险3.595%、长期疗养(健康保险费的13.14%)、失业保险0.9%，合计约9.7%。以月2,156,880韩元为基准约209,500韩元，所得税·地方所得税另按家庭数与免税津贴而异。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "在韩国独自生活月生活费是多少？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "官方家计动向调查(2026年第三季度)全国每户月均消费支出为303万韩元，但并非单人户标准。首尔单间平均月租以2026年9月民间分析为准为71万韩元(保证金1,000万韩元)。请按项目输入月租·管理费·餐饮费·交通·通信·保险计算。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "首尔单间月租是多少？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "有报道称，2026年9月首尔专有面积33㎡以下联排·多户单间平均月租以保证金1,000万韩元计为71万韩元。江南区97万韩元，道峰区48万韩元，地区差异很大。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "韩国电费是多少？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "住宅用低压·其他季节基准：200kWh以下基本910韩元·120.0韩元/kWh，201~400kWh 1,600韩元·214.6韩元/kWh，超过400kWh 7,300韩元·307.3韩元/kWh。加计气候环境费9.0韩元/kWh、2026年第四季度燃料费调整+5.0韩元/kWh、增值税10%、电力产业基础基金2.7%，使用350kWh时约70,640韩元。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "从韩国汇款到中国，哪项服务更划算？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "不要只看手续费，要比较最终到账金额。Hanpass 每笔手续费从免费到最高 5,000 韩元（因国家、收款方式而异，请在 App 内确认），平均约 3 分钟，无中间行和收款手续费；WireBarley 据 2026-09-08 报道，汇出 50 万韩元以上免手续费、不足 50 万韩元最高 5,000 韩元，从韩国汇往中国、泰国、印度实时处理（报道）；SentBe 对外国人和非居住者的限额为每笔 US$5,000、每年 US$50,000。Wise 不能从韩国韩元账户直接汇出外币。实际汇率各服务不同，请在转账画面输入同一韩元金额，比较实际到账的人民币。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "外国人也参加四大保险吗？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "在事业场就业时国民年金·健康保险·失业保险原则上适用。国民年金对留学(D-2)等部分居留资格及相互主义20个国家除外，泰国在事业场当然适用·地区适用除外国名单中。健康保险对停留6个月以上的外国人当然以地区参保者加入。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "月租签约后必须做的事情有哪些？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "搬家须自迁入日起15天内办理居留地变更申报(无手续费)。凭租赁合同取得确定日期，保证金6千万韩元或月租金超过30万韩元的合同为30天内住宅租赁合同申报对象。"
+     }
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "Minimum Wage Council — 2026 minimum wage notice",
+    "url": "https://www.minimumwage.go.kr/customer/notice/view.do?bultnId=4657",
+    "checkedAtKst": "2026-12-21 18:28 KST"
+   },
+   {
+    "name": "Ministry of Employment and Labor Labor Portal — minimum wage",
+    "url": "https://labor.moel.go.kr/minwonSysInfo/minwagesys.do",
+    "checkedAtKst": "2026-12-21 18:28 KST"
+   },
+   {
+    "name": "National Health Insurance Service — 2026 premium rate notice",
+    "url": "https://www.nhis.or.kr/nhis/etc/20251204_banner_pop01.do",
+    "checkedAtKst": "2026-12-21 18:30 KST"
+   },
+   {
+    "name": "Social Insurance Information Center — contribution calculator",
+    "url": "https://www.4insure.or.kr/pbiz/ntcn/inscSmlCalcView.do",
+    "checkedAtKst": "2026-12-21 18:30 KST"
+   },
+   {
+    "name": "National Pension Service — social insurance deduction guide",
+    "url": "https://www.nps.or.kr/pnsinfo/ntpsklg/getOHAF0097M0.do?menuId=MN24001131",
+    "checkedAtKst": "2026-12-21 18:30 KST"
+   },
+   {
+    "name": "Statistics Korea — Household Income and Expenditure Survey Q3 2026",
+    "url": "https://www.mods.go.kr/board.es?act=view&bid=214&list_no=448110&mid=a10301040400",
+    "checkedAtKst": "2026-12-21 18:38 KST"
+   },
+   {
+    "name": "Ministry of Land, Infrastructure and Transport — 2025 Korea Housing Survey",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156789623",
+    "checkedAtKst": "2026-12-21 18:38 KST"
+   },
+   {
+    "name": "Seoul Economic Daily — Seoul studio monthly rent report (October 22, 2026)",
+    "url": "https://www.sedaily.com/article/20104923",
+    "checkedAtKst": "2026-12-21 18:38 KST"
+   },
+   {
+    "name": "Gwangju City — moving checklist (address report, fixed date, lease report, foreign address change)",
+    "url": "https://www.gjcity.go.kr/portal/contents.do?mId=0410110200",
+    "checkedAtKst": "2026-12-21 18:38 KST"
+   },
+   {
+    "name": "Seoul Price Information — city gas consumer rates by use",
+    "url": "https://sftc.seoul.go.kr/seoul/mulga/main/contents.do?menuNo=200012",
+    "checkedAtKst": "2026-12-21 18:32 KST"
+   },
+   {
+    "name": "Seoul Arisu — water tariff table by use",
+    "url": "https://i121.seoul.go.kr/cyber/front/cgcalc/NR_chargeTypeTariffInfo.do",
+    "checkedAtKst": "2026-12-21 18:32 KST"
+   },
+   {
+    "name": "Ministry of Government Legislation — electricity charges",
+    "url": "https://www.easylaw.go.kr/CSA/template/hwp/csm/1008/2-1-1-16/parsed/content.view.html?v=20261127",
+    "checkedAtKst": "2026-12-21 18:32 KST"
+   },
+   {
+    "name": "Korea Electric Power Corporation — Q4 2026 fuel adjustment price",
+    "url": "https://www.kepco.co.kr/home/media/newsroom/notice/boardView.do?boardMngNo=14&boardNo=2759",
+    "checkedAtKst": "2026-12-21 18:32 KST"
+   },
+   {
+    "name": "Korea Electric Power Corporation — simple bill calculator",
+    "url": "https://cyber.kepco.co.kr/ckepco/mobile/cy_calculator/simple_cal_list.jsp",
+    "checkedAtKst": "2026-12-21 18:32 KST"
+   },
+   {
+    "name": "2026 residential electricity reference (climate fee, VAT, fund, 350 kWh example)",
+    "url": "https://electric.opyeb.com/",
+    "checkedAtKst": "2026-12-21 18:32 KST"
+   },
+   {
+    "name": "Seoul City — Climate Card short-term pass",
+    "url": "https://news.seoul.go.kr/traffic/archives/510651",
+    "checkedAtKst": "2026-12-21 13:48 KST"
+   },
+   {
+    "name": "Seoul City — Climate Card 30-day pass discontinuation FAQ",
+    "url": "https://news.seoul.go.kr/traffic/public/climatecard-faq/faq-stop",
+    "checkedAtKst": "2026-12-21 13:48 KST"
+   },
+   {
+    "name": "T-money — foreign visitor guide",
+    "url": "https://pay.tmoney.co.kr/ncs/pct/ugd/ReadFrgnGd.dev",
+    "checkedAtKst": "2026-12-21 13:48 KST"
+   },
+   {
+    "name": "WOWPASS — official FAQ",
+    "url": "https://wowpass.oopy.io/kr",
+    "checkedAtKst": "2026-12-21 13:48 KST"
+   },
+   {
+    "name": "WireBarley — send money from Korea to Thailand",
+    "url": "https://www.wirebarley.com/ko/kr/send-money/thailand",
+    "checkedAtKst": "2026-12-21 18:35 KST"
+   },
+   {
+    "name": "Fintech Times — WireBarley fee report (September 8, 2026)",
+    "url": "https://www.fintechtimes.co.kr/news/article.html?no=58443",
+    "checkedAtKst": "2026-12-21 18:35 KST"
+   },
+   {
+    "name": "Hanpass — Korea to Thailand remittance guide",
+    "url": "https://www.hanpass.com/kr/business/remittance/guide/thailand",
+    "checkedAtKst": "2026-12-21 18:35 KST"
+   },
+   {
+    "name": "Hanpass Help Center — remittance fee",
+    "url": "https://hanpasssupport.zendesk.com/hc/ko-kr/articles/40460824501399-%EC%86%A1%EA%B8%88-%EC%88%98%EC%88%98%EB%A3%8C%EB%8A%94-%EC%96%BC%EB%A7%88%EC%9D%B8%EA%B0%80%EC%9A%94",
+    "checkedAtKst": "2026-12-21 18:35 KST"
+   },
+   {
+    "name": "E9pay — overseas remittance",
+    "url": "https://www.e9pay.co.kr/service/outbound",
+    "checkedAtKst": "2026-12-21 18:35 KST"
+   },
+   {
+    "name": "SentBe — transfer limits by country",
+    "url": "https://help.sentbe.com/en/support/solutions/articles/67000752446-%EA%B5%AD%EA%B0%80%EB%B3%84-%EC%86%A1%EA%B8%88-%ED%95%9C%EB%8F%84%EB%A5%BC-%EC%95%8C%EA%B3%A0-%EC%8B%B6%EC%96%B4%EC%9A%94-",
+    "checkedAtKst": "2026-12-21 18:35 KST"
+   },
+   {
+    "name": "SentBe — per-transfer limit",
+    "url": "https://help.sentbe.com/en/support/solutions/articles/67000748868-%EC%86%A1%EA%B8%88%EA%B1%B4-%EB%B3%84-%EC%96%BC%EB%A7%88%EB%82%98-%EB%B3%B4%EB%82%BC-%EC%88%98-%EC%9E%88%EB%82%98%EC%9A%94-",
+    "checkedAtKst": "2026-12-21 18:35 KST"
+   },
+   {
+    "name": "KB Kookmin Bank — foreign currency remittance fees",
+    "url": "https://obank1.kbstar.com/quics?page=C104041",
+    "checkedAtKst": "2026-12-21 01:04 KST"
+   },
+   {
+    "name": "KB Kookmin Bank — exchange rate notice (Thai baht)",
+    "url": "https://obank.kbstar.com/quics?page=C023485",
+    "checkedAtKst": "2026-12-21 01:04 KST"
+   },
+   {
+    "name": "Shinhan Bank — remittance fees (as of November 19, 2026)",
+    "url": "https://solgit.shinhan.com/sc26110230.html",
+    "checkedAtKst": "2026-12-21 01:04 KST"
+   },
+   {
+    "name": "Shinhan Bank — 100 baht remittance (foreign residents)",
+    "url": "https://solgit.shinhan.com/sc26080132.html",
+    "checkedAtKst": "2026-12-21 01:04 KST"
+   },
+   {
+    "name": "KakaoBank — overseas account transfer and send in won",
+    "url": "https://www.kakaobank.com/products/foreignRemittanceSend",
+    "checkedAtKst": "2026-12-21 01:04 KST"
+   },
+   {
+    "name": "Wise — Guide to KRW transfers",
+    "url": "https://wise.com/help/articles/2932331/guide-to-krw-transfers",
+    "checkedAtKst": "2026-12-21 01:04 KST"
+   },
+   {
+    "name": "Bank of Korea — base rate history",
+    "url": "https://www.bok.or.kr/portal/singl/baseRate/list.do?menuNo=200761",
+    "checkedAtKst": "2026-12-21 01:04 KST"
+   },
+   {
+    "name": "National Law Information Center — Housing Lease Protection Act Article 7-2",
+    "url": "https://www.law.go.kr/LSW/lsLinkProc.do?efYd=20260102&joNo=000702&lsNm=%EC%A3%BC%ED%83%9D%EC%9E%84%EB%8C%80%EC%B0%A8%EB%B3%B4%ED%98%B8%EB%B2%95&mode=11",
+    "checkedAtKst": "2026-12-21 01:04 KST"
+   },
+   {
+    "name": "National Law Information Center — Immigration Act Article 36 (address change report)",
+    "url": "https://www.law.go.kr/LSW/lsLinkProc.do?joNo=003600000&lsNm=%EC%B6%9C%EC%9E%85%EA%B5%AD%EA%B4%80%EB%A6%AC%EB%B2%95&mode=2",
+    "checkedAtKst": "2026-12-21 18:40 KST"
+   },
+   {
+    "name": "Gov24 — foreigner address change report",
+    "url": "https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=12700000026&HighCtgCD=A01010",
+    "checkedAtKst": "2026-12-21 18:40 KST"
+   },
+   {
+    "name": "Gov24 — alien registration service guide",
+    "url": "https://www.gov.kr/main?CappBizCD=12700000025&HighCtgCD=A01010&a=AA020InfoCappViewApp",
+    "checkedAtKst": "2026-12-21 18:40 KST"
+   },
+   {
+    "name": "Ministry of Justice — registration card fee increase notice (January 1, 2025)",
+    "url": "https://www.immigration.go.kr/bbs/moj/184/590301/artclView.do",
+    "checkedAtKst": "2026-12-21 18:40 KST"
+   },
+   {
+    "name": "National Law Information Center — Immigration Act Enforcement Rule Article 72 (fees)",
+    "url": "https://www.law.go.kr/lsLinkCommonInfo.do?lsJoLnkSeq=1031815779",
+    "checkedAtKst": "2026-12-21 18:40 KST"
+   },
+   {
+    "name": "National Tax Service — year-end tax settlement for foreign employees (January 7, 2026)",
+    "url": "https://www.nts.go.kr/nts/na/ntt/selectNttInfo.do?mi=&nttSn=1347723",
+    "checkedAtKst": "2026-12-21 18:46 KST"
+   },
+   {
+    "name": "National Tax Service — 2025 foreign employee year-end settlement manual",
+    "url": "https://www.nts.go.kr/comm/nttFileDownload.do?fileKey=8f098736feba935b415c2ab3f3052f3c",
+    "checkedAtKst": "2026-12-21 18:46 KST"
+   },
+   {
+    "name": "National Law Information Center — Restriction of Special Taxation Act Article 18-2",
+    "url": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?lsJoLnkSeq=1033251637",
+    "checkedAtKst": "2026-12-21 18:46 KST"
+   },
+   {
+    "name": "Ministry of Justice — Foreigner Information Center 1345",
+    "url": "https://www.moj.go.kr/bbs/moj/189/600163/artclView.do",
+    "checkedAtKst": "2026-12-21 18:46 KST"
+   },
+   {
+    "name": "Ministry of Employment and Labor Customer Center 1350",
+    "url": "https://1350.moel.go.kr/home/hp/main/main.do",
+    "checkedAtKst": "2026-12-21 18:46 KST"
+   },
+   {
+    "name": "Airalo South Korea eSIM (USD)",
+    "url": "https://www.airalo.com/south-korea-esim?currency=USD",
+    "checkedAtKst": "2026-12-21 13:50 KST"
+   },
+   {
+    "name": "KT — LTE Welcome Prepaid (foreign visitors)",
+    "url": "https://globalshop.kt.com/mobile/mobileLteWelcomePrepaid.do",
+    "checkedAtKst": "2026-12-21 13:50 KST"
+   },
+   {
+    "name": "U+ Umobile — LTE 4 GB plan",
+    "url": "https://www.uplusumobile.com/product/pric/pricDetail?devKdCd=003&seq=299&upPpnCd=003",
+    "checkedAtKst": "2026-12-21 13:50 KST"
+   },
+   {
+    "name": "kt M mobile — 10 GB unlimited calls plan",
+    "url": "https://www.ktmmobile.com/rate/rateProductDetail.do?rateAdsvcCd=PL21CL644&rateAdsvcGdncSeq=207",
+    "checkedAtKst": "2026-12-21 13:50 KST"
+   },
+   {
+    "name": "Tplus — foreigner 7 GB + 3 Mbps plan",
+    "url": "https://tplusmobile.com/main/rate/plan_details?seq=4B2DE9CAEC1BDC2D68DD543E1064B98B636EE493BBF4751FD4EF175B5AEB00E510A8516C92D4D7B012FF732A06AF9F0235947CD19E52ECA6993787ADAD3675C6",
+    "checkedAtKst": "2026-12-21 13:50 KST"
+   }
+  ],
+  "jsonLd": {
+   "articleFaqGraph": {
+    "@context": "https://schema.org",
+    "@graph": [
+     {
+      "@type": "Article",
+      "@id": "https://dpick.net/zh/calc/living-cost#article",
+      "headline": "韩国生活费·汇款指南 2026 — 工资还能剩多少",
+      "description": "以 2026 年 12 月 21 日官方资料为准，整理在韩国工作的外国人月生活费：2026 年最低工资月 2,156,880 韩元、四大保险费率、电费·燃气·自来水、首尔单间月租，以及汇往中国的汇款手续费比较。",
+      "datePublished": "2027-01-01T00:00:00+09:00",
+      "dateModified": "2027-01-01T00:00:00+09:00",
+      "inLanguage": "zh-CN",
+      "articleSection": "Living & Finance",
+      "keywords": "韩国生活费, 韩国月生活费, 韩国最低工资 2026, 首尔单间月租, 韩国四大保险, 韩国汇款中国, 韩国生活费计算器",
+      "isBasedOn": "https://dpick.net/calc/living-cost",
+      "image": [
+       "https://dpick.net/assets/img/articles/dpick-money-20261221-livingcost-01a.webp",
+       "https://dpick.net/assets/img/articles/dpick-money-20261221-livingcost-01b.webp"
+      ],
+      "author": {
+       "@type": "Organization",
+       "name": "DPick.net (DPick)",
+       "url": "https://dpick.net/",
+       "alternateName": [
+        "DPick",
+        "DPick.net"
+       ],
+       "@id": "https://dpick.net/#organization"
+      },
+      "publisher": {
+       "@type": "Organization",
+       "name": "DPick.net (DPick)",
+       "url": "https://dpick.net/",
+       "logo": {
+        "@type": "ImageObject",
+        "url": "https://dpick.net/assets/icon-512.png"
+       },
+       "alternateName": [
+        "DPick",
+        "DPick.net"
+       ],
+       "@id": "https://dpick.net/#organization"
+      },
+      "mainEntityOfPage": {
+       "@type": "WebPage",
+       "@id": "https://dpick.net/zh/calc/living-cost"
+      },
+      "isPartOf": {
+       "@type": "WebSite",
+       "name": "DPick.net (DPick)",
+       "url": "https://dpick.net/",
+       "alternateName": [
+        "DPick",
+        "DPick.net"
+       ],
+       "@id": "https://dpick.net/#website"
+      }
+     },
+     {
+      "@type": "FAQPage",
+      "@id": "https://dpick.net/zh/calc/living-cost#faq",
+      "inLanguage": "zh-CN",
+      "mainEntity": [
+       {
+        "@type": "Question",
+        "name": "2026年韩国最低工资是多少？",
+        "acceptedAnswer": {
+         "@type": "Answer",
+         "text": "2026年1月1日至12月31日时薪为10,320韩元。每天8小时日薪82,560韩元，按每周40小时·月209小时折算为2,156,880韩元。"
+        }
+       },
+       {
+        "@type": "Question",
+        "name": "最低工资月薪中四大保险扣多少？",
+        "acceptedAnswer": {
+         "@type": "Answer",
+         "text": "劳动者负担率为国民年金4.75%、健康保险3.595%、长期疗养(健康保险费的13.14%)、失业保险0.9%，合计约9.7%。以月2,156,880韩元为基准约209,500韩元，所得税·地方所得税另按家庭数与免税津贴而异。"
+        }
+       },
+       {
+        "@type": "Question",
+        "name": "在韩国独自生活月生活费是多少？",
+        "acceptedAnswer": {
+         "@type": "Answer",
+         "text": "官方家计动向调查(2026年第三季度)全国每户月均消费支出为303万韩元，但并非单人户标准。首尔单间平均月租以2026年9月民间分析为准为71万韩元(保证金1,000万韩元)。请按项目输入月租·管理费·餐饮费·交通·通信·保险计算。"
+        }
+       },
+       {
+        "@type": "Question",
+        "name": "首尔单间月租是多少？",
+        "acceptedAnswer": {
+         "@type": "Answer",
+         "text": "有报道称，2026年9月首尔专有面积33㎡以下联排·多户单间平均月租以保证金1,000万韩元计为71万韩元。江南区97万韩元，道峰区48万韩元，地区差异很大。"
+        }
+       },
+       {
+        "@type": "Question",
+        "name": "韩国电费是多少？",
+        "acceptedAnswer": {
+         "@type": "Answer",
+         "text": "住宅用低压·其他季节基准：200kWh以下基本910韩元·120.0韩元/kWh，201~400kWh 1,600韩元·214.6韩元/kWh，超过400kWh 7,300韩元·307.3韩元/kWh。加计气候环境费9.0韩元/kWh、2026年第四季度燃料费调整+5.0韩元/kWh、增值税10%、电力产业基础基金2.7%，使用350kWh时约70,640韩元。"
+        }
+       },
+       {
+        "@type": "Question",
+        "name": "从韩国汇款到中国，哪项服务更划算？",
+        "acceptedAnswer": {
+         "@type": "Answer",
+         "text": "不要只看手续费，要比较最终到账金额。Hanpass 每笔手续费从免费到最高 5,000 韩元（因国家、收款方式而异，请在 App 内确认），平均约 3 分钟，无中间行和收款手续费；WireBarley 据 2026-09-08 报道，汇出 50 万韩元以上免手续费、不足 50 万韩元最高 5,000 韩元，从韩国汇往中国、泰国、印度实时处理（报道）；SentBe 对外国人和非居住者的限额为每笔 US$5,000、每年 US$50,000。Wise 不能从韩国韩元账户直接汇出外币。实际汇率各服务不同，请在转账画面输入同一韩元金额，比较实际到账的人民币。"
+        }
+       },
+       {
+        "@type": "Question",
+        "name": "外国人也参加四大保险吗？",
+        "acceptedAnswer": {
+         "@type": "Answer",
+         "text": "在事业场就业时国民年金·健康保险·失业保险原则上适用。国民年金对留学(D-2)等部分居留资格及相互主义20个国家除外，泰国在事业场当然适用·地区适用除外国名单中。健康保险对停留6个月以上的外国人当然以地区参保者加入。"
+        }
+       },
+       {
+        "@type": "Question",
+        "name": "月租签约后必须做的事情有哪些？",
+        "acceptedAnswer": {
+         "@type": "Answer",
+         "text": "搬家须自迁入日起15天内办理居留地变更申报(无手续费)。凭租赁合同取得确定日期，保证金6千万韩元或月租金超过30万韩元的合同为30天内住宅租赁合同申报对象。"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "breadcrumbList": {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "@id": "https://dpick.net/zh/calc/living-cost#breadcrumb",
+    "itemListElement": [
+     {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "DPick 首页",
+      "item": "https://dpick.net/zh/"
+     },
+     {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "韩国生活费·汇款指南",
+      "item": "https://dpick.net/zh/calc/living-cost"
+     }
+    ]
+   }
+  },
+  "metrics": {
+   "faq": 8,
+   "uiStringKeys": 34,
+   "bodySectionKeys": 12,
+   "officialSources": 49,
+   "zhCharCount": 1737
+  }
+ },
+ "snippets": {
+  "headNewZhPages": {
+   "note": "zh 신규 6개 페이지 <head>에 넣는 canonical·hreflang 블록. hreflang 코드는 기존 규격과 같은 \"zh\"(zh-Hans/zh-CN으로 바꾸지 않는다). <html lang=\"zh-CN\">, og:locale zh_CN.",
+   "pages": [
+    {
+     "page": "/zh/esim-korea",
+     "lines": [
+      "<link rel=\"canonical\" href=\"https://dpick.net/zh/esim-korea\" />",
+      "<link rel=\"alternate\" hreflang=\"ko\" href=\"https://dpick.net/esim-korea\" />",
+      "<link rel=\"alternate\" hreflang=\"th\" href=\"https://dpick.net/th/esim-korea\" />",
+      "<link rel=\"alternate\" hreflang=\"en\" href=\"https://dpick.net/en/esim-korea\" />",
+      "<!-- ja 확장 팩 반영 시: <link rel=\"alternate\" hreflang=\"ja\" href=\"https://dpick.net/ja/esim-korea\" /> -->",
+      "<link rel=\"alternate\" hreflang=\"zh\" href=\"https://dpick.net/zh/esim-korea\" />",
+      "<link rel=\"alternate\" hreflang=\"x-default\" href=\"https://dpick.net/esim-korea\" />"
+     ],
+     "htmlAria": "<html lang=\"zh-CN\" data-theme=\"light\">",
+     "ogLocale": "zh_CN",
+     "ogLocaleAlternates": [
+      "ko_KR",
+      "th_TH",
+      "en_US"
+     ]
+    },
+    {
+     "page": "/zh/incheon-airport-to-seoul",
+     "lines": [
+      "<link rel=\"canonical\" href=\"https://dpick.net/zh/incheon-airport-to-seoul\" />",
+      "<link rel=\"alternate\" hreflang=\"ko\" href=\"https://dpick.net/incheon-airport-to-seoul\" />",
+      "<link rel=\"alternate\" hreflang=\"th\" href=\"https://dpick.net/th/incheon-airport-to-seoul\" />",
+      "<link rel=\"alternate\" hreflang=\"en\" href=\"https://dpick.net/en/incheon-airport-to-seoul\" />",
+      "<!-- ja 확장 팩 반영 시: <link rel=\"alternate\" hreflang=\"ja\" href=\"https://dpick.net/ja/incheon-airport-to-seoul\" /> -->",
+      "<link rel=\"alternate\" hreflang=\"zh\" href=\"https://dpick.net/zh/incheon-airport-to-seoul\" />",
+      "<link rel=\"alternate\" hreflang=\"x-default\" href=\"https://dpick.net/incheon-airport-to-seoul\" />"
+     ],
+     "htmlAria": "<html lang=\"zh-CN\" data-theme=\"light\">",
+     "ogLocale": "zh_CN",
+     "ogLocaleAlternates": [
+      "ko_KR",
+      "th_TH",
+      "en_US"
+     ]
+    },
+    {
+     "page": "/zh/korea-convenience-store-guide",
+     "lines": [
+      "<link rel=\"canonical\" href=\"https://dpick.net/zh/korea-convenience-store-guide\" />",
+      "<link rel=\"alternate\" hreflang=\"ko\" href=\"https://dpick.net/korea-convenience-store-guide\" />",
+      "<link rel=\"alternate\" hreflang=\"th\" href=\"https://dpick.net/th/korea-convenience-store-guide\" />",
+      "<link rel=\"alternate\" hreflang=\"en\" href=\"https://dpick.net/en/korea-convenience-store-guide\" />",
+      "<!-- ja 확장 팩 반영 시: <link rel=\"alternate\" hreflang=\"ja\" href=\"https://dpick.net/ja/korea-convenience-store-guide\" /> -->",
+      "<link rel=\"alternate\" hreflang=\"zh\" href=\"https://dpick.net/zh/korea-convenience-store-guide\" />",
+      "<link rel=\"alternate\" hreflang=\"x-default\" href=\"https://dpick.net/korea-convenience-store-guide\" />"
+     ],
+     "htmlAria": "<html lang=\"zh-CN\" data-theme=\"light\">",
+     "ogLocale": "zh_CN",
+     "ogLocaleAlternates": [
+      "ko_KR",
+      "th_TH",
+      "en_US"
+     ]
+    },
+    {
+     "page": "/zh/korea-shopping-tax-refund",
+     "lines": [
+      "<link rel=\"canonical\" href=\"https://dpick.net/zh/korea-shopping-tax-refund\" />",
+      "<link rel=\"alternate\" hreflang=\"ko\" href=\"https://dpick.net/korea-shopping-tax-refund\" />",
+      "<link rel=\"alternate\" hreflang=\"th\" href=\"https://dpick.net/th/korea-shopping-tax-refund\" />",
+      "<link rel=\"alternate\" hreflang=\"en\" href=\"https://dpick.net/en/korea-shopping-tax-refund\" />",
+      "<!-- ja 확장 팩 반영 시: <link rel=\"alternate\" hreflang=\"ja\" href=\"https://dpick.net/ja/korea-shopping-tax-refund\" /> -->",
+      "<link rel=\"alternate\" hreflang=\"zh\" href=\"https://dpick.net/zh/korea-shopping-tax-refund\" />",
+      "<link rel=\"alternate\" hreflang=\"x-default\" href=\"https://dpick.net/korea-shopping-tax-refund\" />"
+     ],
+     "htmlAria": "<html lang=\"zh-CN\" data-theme=\"light\">",
+     "ogLocale": "zh_CN",
+     "ogLocaleAlternates": [
+      "ko_KR",
+      "th_TH",
+      "en_US"
+     ]
+    },
+    {
+     "page": "/zh/korea-grand-sale-2027",
+     "lines": [
+      "<link rel=\"canonical\" href=\"https://dpick.net/zh/korea-grand-sale-2027\" />",
+      "<link rel=\"alternate\" hreflang=\"ko\" href=\"https://dpick.net/korea-grand-sale-2027\" />",
+      "<link rel=\"alternate\" hreflang=\"th\" href=\"https://dpick.net/th/korea-grand-sale-2027\" />",
+      "<link rel=\"alternate\" hreflang=\"en\" href=\"https://dpick.net/en/korea-grand-sale-2027\" />",
+      "<!-- ja 확장 팩 반영 시: <link rel=\"alternate\" hreflang=\"ja\" href=\"https://dpick.net/ja/korea-grand-sale-2027\" /> -->",
+      "<link rel=\"alternate\" hreflang=\"zh\" href=\"https://dpick.net/zh/korea-grand-sale-2027\" />",
+      "<link rel=\"alternate\" hreflang=\"x-default\" href=\"https://dpick.net/korea-grand-sale-2027\" />"
+     ],
+     "htmlAria": "<html lang=\"zh-CN\" data-theme=\"light\">",
+     "ogLocale": "zh_CN",
+     "ogLocaleAlternates": [
+      "ko_KR",
+      "th_TH",
+      "en_US"
+     ]
+    },
+    {
+     "page": "/zh/calc/living-cost",
+     "lines": [
+      "<link rel=\"canonical\" href=\"https://dpick.net/zh/calc/living-cost\" />",
+      "<link rel=\"alternate\" hreflang=\"ko\" href=\"https://dpick.net/calc/living-cost\" />",
+      "<link rel=\"alternate\" hreflang=\"th\" href=\"https://dpick.net/th/calc/living-cost\" />",
+      "<link rel=\"alternate\" hreflang=\"en\" href=\"https://dpick.net/en/calc/living-cost\" />",
+      "<!-- ja 확장 팩 반영 시: <link rel=\"alternate\" hreflang=\"ja\" href=\"https://dpick.net/ja/calc/living-cost\" /> -->",
+      "<link rel=\"alternate\" hreflang=\"zh\" href=\"https://dpick.net/zh/calc/living-cost\" />",
+      "<link rel=\"alternate\" hreflang=\"x-default\" href=\"https://dpick.net/calc/living-cost\" />"
+     ],
+     "htmlAria": "<html lang=\"zh-CN\" data-theme=\"light\">",
+     "ogLocale": "zh_CN",
+     "ogLocaleAlternates": [
+      "ko_KR",
+      "th_TH",
+      "en_US"
+     ]
+    }
+   ]
+  },
+  "headExistingPagesAddZhLine": {
+   "note": "기존 ko·en·th 18개 페이지 <head>의 x-default 줄 바로 앞에 hreflang=\"zh\" 1줄을 추가(상호참조 유지). 추가를 빠뜨리면 zh 쪽 역방향 참조가 끊긴다.",
+   "count": 18,
+   "items": [
+    {
+     "page": "https://dpick.net/esim-korea",
+     "insertBefore": "<link rel=\"alternate\" hreflang=\"x-default\" href=\"https://dpick.net/esim-korea\" />",
+     "addLine": "<link rel=\"alternate\" hreflang=\"zh\" href=\"https://dpick.net/zh/esim-korea\" />"
+    },
+    {
+     "page": "https://dpick.net/en/esim-korea",
+     "insertBefore": "<link rel=\"alternate\" hreflang=\"x-default\" href=\"https://dpick.net/esim-korea\" />",
+     "addLine": "<link rel=\"alternate\" hreflang=\"zh\" href=\"https://dpick.net/zh/esim-korea\" />"
+    },
+    {
+     "page": "https://dpick.net/th/esim-korea",
+     "insertBefore": "<link rel=\"alternate\" hreflang=\"x-default\" href=\"https://dpick.net/esim-korea\" />",
+     "addLine": "<link rel=\"alternate\" hreflang=\"zh\" href=\"https://dpick.net/zh/esim-korea\" />"
+    },
+    {
+     "page": "https://dpick.net/incheon-airport-to-seoul",
+     "insertBefore": "<link rel=\"alternate\" hreflang=\"x-default\" href=\"https://dpick.net/incheon-airport-to-seoul\" />",
+     "addLine": "<link rel=\"alternate\" hreflang=\"zh\" href=\"https://dpick.net/zh/incheon-airport-to-seoul\" />"
+    },
+    {
+     "page": "https://dpick.net/en/incheon-airport-to-seoul",
+     "insertBefore": "<link rel=\"alternate\" hreflang=\"x-default\" href=\"https://dpick.net/incheon-airport-to-seoul\" />",
+     "addLine": "<link rel=\"alternate\" hreflang=\"zh\" href=\"https://dpick.net/zh/incheon-airport-to-seoul\" />"
+    },
+    {
+     "page": "https://dpick.net/th/incheon-airport-to-seoul",
+     "insertBefore": "<link rel=\"alternate\" hreflang=\"x-default\" href=\"https://dpick.net/incheon-airport-to-seoul\" />",
+     "addLine": "<link rel=\"alternate\" hreflang=\"zh\" href=\"https://dpick.net/zh/incheon-airport-to-seoul\" />"
+    },
+    {
+     "page": "https://dpick.net/korea-convenience-store-guide",
+     "insertBefore": "<link rel=\"alternate\" hreflang=\"x-default\" href=\"https://dpick.net/korea-convenience-store-guide\" />",
+     "addLine": "<link rel=\"alternate\" hreflang=\"zh\" href=\"https://dpick.net/zh/korea-convenience-store-guide\" />"
+    },
+    {
+     "page": "https://dpick.net/en/korea-convenience-store-guide",
+     "insertBefore": "<link rel=\"alternate\" hreflang=\"x-default\" href=\"https://dpick.net/korea-convenience-store-guide\" />",
+     "addLine": "<link rel=\"alternate\" hreflang=\"zh\" href=\"https://dpick.net/zh/korea-convenience-store-guide\" />"
+    },
+    {
+     "page": "https://dpick.net/th/korea-convenience-store-guide",
+     "insertBefore": "<link rel=\"alternate\" hreflang=\"x-default\" href=\"https://dpick.net/korea-convenience-store-guide\" />",
+     "addLine": "<link rel=\"alternate\" hreflang=\"zh\" href=\"https://dpick.net/zh/korea-convenience-store-guide\" />"
+    },
+    {
+     "page": "https://dpick.net/korea-shopping-tax-refund",
+     "insertBefore": "<link rel=\"alternate\" hreflang=\"x-default\" href=\"https://dpick.net/korea-shopping-tax-refund\" />",
+     "addLine": "<link rel=\"alternate\" hreflang=\"zh\" href=\"https://dpick.net/zh/korea-shopping-tax-refund\" />"
+    },
+    {
+     "page": "https://dpick.net/en/korea-shopping-tax-refund",
+     "insertBefore": "<link rel=\"alternate\" hreflang=\"x-default\" href=\"https://dpick.net/korea-shopping-tax-refund\" />",
+     "addLine": "<link rel=\"alternate\" hreflang=\"zh\" href=\"https://dpick.net/zh/korea-shopping-tax-refund\" />"
+    },
+    {
+     "page": "https://dpick.net/th/korea-shopping-tax-refund",
+     "insertBefore": "<link rel=\"alternate\" hreflang=\"x-default\" href=\"https://dpick.net/korea-shopping-tax-refund\" />",
+     "addLine": "<link rel=\"alternate\" hreflang=\"zh\" href=\"https://dpick.net/zh/korea-shopping-tax-refund\" />"
+    },
+    {
+     "page": "https://dpick.net/korea-grand-sale-2027",
+     "insertBefore": "<link rel=\"alternate\" hreflang=\"x-default\" href=\"https://dpick.net/korea-grand-sale-2027\" />",
+     "addLine": "<link rel=\"alternate\" hreflang=\"zh\" href=\"https://dpick.net/zh/korea-grand-sale-2027\" />"
+    },
+    {
+     "page": "https://dpick.net/en/korea-grand-sale-2027",
+     "insertBefore": "<link rel=\"alternate\" hreflang=\"x-default\" href=\"https://dpick.net/korea-grand-sale-2027\" />",
+     "addLine": "<link rel=\"alternate\" hreflang=\"zh\" href=\"https://dpick.net/zh/korea-grand-sale-2027\" />"
+    },
+    {
+     "page": "https://dpick.net/th/korea-grand-sale-2027",
+     "insertBefore": "<link rel=\"alternate\" hreflang=\"x-default\" href=\"https://dpick.net/korea-grand-sale-2027\" />",
+     "addLine": "<link rel=\"alternate\" hreflang=\"zh\" href=\"https://dpick.net/zh/korea-grand-sale-2027\" />"
+    },
+    {
+     "page": "https://dpick.net/calc/living-cost",
+     "insertBefore": "<link rel=\"alternate\" hreflang=\"x-default\" href=\"https://dpick.net/calc/living-cost\" />",
+     "addLine": "<link rel=\"alternate\" hreflang=\"zh\" href=\"https://dpick.net/zh/calc/living-cost\" />"
+    },
+    {
+     "page": "https://dpick.net/en/calc/living-cost",
+     "insertBefore": "<link rel=\"alternate\" hreflang=\"x-default\" href=\"https://dpick.net/calc/living-cost\" />",
+     "addLine": "<link rel=\"alternate\" hreflang=\"zh\" href=\"https://dpick.net/zh/calc/living-cost\" />"
+    },
+    {
+     "page": "https://dpick.net/th/calc/living-cost",
+     "insertBefore": "<link rel=\"alternate\" hreflang=\"x-default\" href=\"https://dpick.net/calc/living-cost\" />",
+     "addLine": "<link rel=\"alternate\" hreflang=\"zh\" href=\"https://dpick.net/zh/calc/living-cost\" />"
+    }
+   ]
+  },
+  "sitemapNewZhBlocks": {
+   "note": "sitemap.xml에 새로 추가하는 zh 6개 <url> 블록.",
+   "blocks": [
+    {
+     "loc": "https://dpick.net/zh/esim-korea",
+     "xml": "<url>\n    <loc>https://dpick.net/zh/esim-korea</loc>\n    <lastmod>2027-01-01</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>0.9</priority>\n    <xhtml:link rel=\"alternate\" hreflang=\"ko\" href=\"https://dpick.net/esim-korea\"/>\n    <xhtml:link rel=\"alternate\" hreflang=\"th\" href=\"https://dpick.net/th/esim-korea\"/>\n    <xhtml:link rel=\"alternate\" hreflang=\"en\" href=\"https://dpick.net/en/esim-korea\"/>\n    <xhtml:link rel=\"alternate\" hreflang=\"zh\" href=\"https://dpick.net/zh/esim-korea\"/>\n    <xhtml:link rel=\"alternate\" hreflang=\"x-default\" href=\"https://dpick.net/esim-korea\"/>\n  </url>"
+    },
+    {
+     "loc": "https://dpick.net/zh/incheon-airport-to-seoul",
+     "xml": "<url>\n    <loc>https://dpick.net/zh/incheon-airport-to-seoul</loc>\n    <lastmod>2027-01-01</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n    <xhtml:link rel=\"alternate\" hreflang=\"ko\" href=\"https://dpick.net/incheon-airport-to-seoul\"/>\n    <xhtml:link rel=\"alternate\" hreflang=\"th\" href=\"https://dpick.net/th/incheon-airport-to-seoul\"/>\n    <xhtml:link rel=\"alternate\" hreflang=\"en\" href=\"https://dpick.net/en/incheon-airport-to-seoul\"/>\n    <xhtml:link rel=\"alternate\" hreflang=\"zh\" href=\"https://dpick.net/zh/incheon-airport-to-seoul\"/>\n    <xhtml:link rel=\"alternate\" hreflang=\"x-default\" href=\"https://dpick.net/incheon-airport-to-seoul\"/>\n  </url>"
+    },
+    {
+     "loc": "https://dpick.net/zh/korea-convenience-store-guide",
+     "xml": "<url>\n    <loc>https://dpick.net/zh/korea-convenience-store-guide</loc>\n    <lastmod>2027-01-01</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n    <xhtml:link rel=\"alternate\" hreflang=\"ko\" href=\"https://dpick.net/korea-convenience-store-guide\"/>\n    <xhtml:link rel=\"alternate\" hreflang=\"th\" href=\"https://dpick.net/th/korea-convenience-store-guide\"/>\n    <xhtml:link rel=\"alternate\" hreflang=\"en\" href=\"https://dpick.net/en/korea-convenience-store-guide\"/>\n    <xhtml:link rel=\"alternate\" hreflang=\"zh\" href=\"https://dpick.net/zh/korea-convenience-store-guide\"/>\n    <xhtml:link rel=\"alternate\" hreflang=\"x-default\" href=\"https://dpick.net/korea-convenience-store-guide\"/>\n  </url>"
+    },
+    {
+     "loc": "https://dpick.net/zh/korea-shopping-tax-refund",
+     "xml": "<url>\n    <loc>https://dpick.net/zh/korea-shopping-tax-refund</loc>\n    <lastmod>2027-01-01</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n    <xhtml:link rel=\"alternate\" hreflang=\"ko\" href=\"https://dpick.net/korea-shopping-tax-refund\"/>\n    <xhtml:link rel=\"alternate\" hreflang=\"th\" href=\"https://dpick.net/th/korea-shopping-tax-refund\"/>\n    <xhtml:link rel=\"alternate\" hreflang=\"en\" href=\"https://dpick.net/en/korea-shopping-tax-refund\"/>\n    <xhtml:link rel=\"alternate\" hreflang=\"zh\" href=\"https://dpick.net/zh/korea-shopping-tax-refund\"/>\n    <xhtml:link rel=\"alternate\" hreflang=\"x-default\" href=\"https://dpick.net/korea-shopping-tax-refund\"/>\n  </url>"
+    },
+    {
+     "loc": "https://dpick.net/zh/korea-grand-sale-2027",
+     "xml": "<url>\n    <loc>https://dpick.net/zh/korea-grand-sale-2027</loc>\n    <lastmod>2027-01-01</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>0.9</priority>\n    <xhtml:link rel=\"alternate\" hreflang=\"ko\" href=\"https://dpick.net/korea-grand-sale-2027\"/>\n    <xhtml:link rel=\"alternate\" hreflang=\"th\" href=\"https://dpick.net/th/korea-grand-sale-2027\"/>\n    <xhtml:link rel=\"alternate\" hreflang=\"en\" href=\"https://dpick.net/en/korea-grand-sale-2027\"/>\n    <xhtml:link rel=\"alternate\" hreflang=\"zh\" href=\"https://dpick.net/zh/korea-grand-sale-2027\"/>\n    <xhtml:link rel=\"alternate\" hreflang=\"x-default\" href=\"https://dpick.net/korea-grand-sale-2027\"/>\n  </url>"
+    },
+    {
+     "loc": "https://dpick.net/zh/calc/living-cost",
+     "xml": "<url>\n    <loc>https://dpick.net/zh/calc/living-cost</loc>\n    <lastmod>2027-01-01</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>0.9</priority>\n    <xhtml:link rel=\"alternate\" hreflang=\"ko\" href=\"https://dpick.net/calc/living-cost\"/>\n    <xhtml:link rel=\"alternate\" hreflang=\"th\" href=\"https://dpick.net/th/calc/living-cost\"/>\n    <xhtml:link rel=\"alternate\" hreflang=\"en\" href=\"https://dpick.net/en/calc/living-cost\"/>\n    <xhtml:link rel=\"alternate\" hreflang=\"zh\" href=\"https://dpick.net/zh/calc/living-cost\"/>\n    <xhtml:link rel=\"alternate\" hreflang=\"x-default\" href=\"https://dpick.net/calc/living-cost\"/>\n  </url>"
+    }
+   ]
+  },
+  "sitemapExistingBlocksAddZh": {
+   "note": "기존 ko·th·en 18개 블록의 x-default 줄 앞에 zh xhtml:link 1줄 추가. 페이지 HTML이 바뀌므로 lastmod를 2027-01-01로 올리는 것을 권장.",
+   "count": 18,
+   "items": [
+    {
+     "loc": "https://dpick.net/esim-korea",
+     "insertBefore": "<xhtml:link rel=\"alternate\" hreflang=\"x-default\" href=\"https://dpick.net/esim-korea\"/>",
+     "addLine": "<xhtml:link rel=\"alternate\" hreflang=\"zh\" href=\"https://dpick.net/zh/esim-korea\"/>",
+     "lastmodSuggest": "2027-01-01"
+    },
+    {
+     "loc": "https://dpick.net/th/esim-korea",
+     "insertBefore": "<xhtml:link rel=\"alternate\" hreflang=\"x-default\" href=\"https://dpick.net/esim-korea\"/>",
+     "addLine": "<xhtml:link rel=\"alternate\" hreflang=\"zh\" href=\"https://dpick.net/zh/esim-korea\"/>",
+     "lastmodSuggest": "2027-01-01"
+    },
+    {
+     "loc": "https://dpick.net/en/esim-korea",
+     "insertBefore": "<xhtml:link rel=\"alternate\" hreflang=\"x-default\" href=\"https://dpick.net/esim-korea\"/>",
+     "addLine": "<xhtml:link rel=\"alternate\" hreflang=\"zh\" href=\"https://dpick.net/zh/esim-korea\"/>",
+     "lastmodSuggest": "2027-01-01"
+    },
+    {
+     "loc": "https://dpick.net/incheon-airport-to-seoul",
+     "insertBefore": "<xhtml:link rel=\"alternate\" hreflang=\"x-default\" href=\"https://dpick.net/incheon-airport-to-seoul\"/>",
+     "addLine": "<xhtml:link rel=\"alternate\" hreflang=\"zh\" href=\"https://dpick.net/zh/incheon-airport-to-seoul\"/>",
+     "lastmodSuggest": "2027-01-01"
+    },
+    {
+     "loc": "https://dpick.net/th/incheon-airport-to-seoul",
+     "insertBefore": "<xhtml:link rel=\"alternate\" hreflang=\"x-default\" href=\"https://dpick.net/incheon-airport-to-seoul\"/>",
+     "addLine": "<xhtml:link rel=\"alternate\" hreflang=\"zh\" href=\"https://dpick.net/zh/incheon-airport-to-seoul\"/>",
+     "lastmodSuggest": "2027-01-01"
+    },
+    {
+     "loc": "https://dpick.net/en/incheon-airport-to-seoul",
+     "insertBefore": "<xhtml:link rel=\"alternate\" hreflang=\"x-default\" href=\"https://dpick.net/incheon-airport-to-seoul\"/>",
+     "addLine": "<xhtml:link rel=\"alternate\" hreflang=\"zh\" href=\"https://dpick.net/zh/incheon-airport-to-seoul\"/>",
+     "lastmodSuggest": "2027-01-01"
+    },
+    {
+     "loc": "https://dpick.net/korea-convenience-store-guide",
+     "insertBefore": "<xhtml:link rel=\"alternate\" hreflang=\"x-default\" href=\"https://dpick.net/korea-convenience-store-guide\"/>",
+     "addLine": "<xhtml:link rel=\"alternate\" hreflang=\"zh\" href=\"https://dpick.net/zh/korea-convenience-store-guide\"/>",
+     "lastmodSuggest": "2027-01-01"
+    },
+    {
+     "loc": "https://dpick.net/th/korea-convenience-store-guide",
+     "insertBefore": "<xhtml:link rel=\"alternate\" hreflang=\"x-default\" href=\"https://dpick.net/korea-convenience-store-guide\"/>",
+     "addLine": "<xhtml:link rel=\"alternate\" hreflang=\"zh\" href=\"https://dpick.net/zh/korea-convenience-store-guide\"/>",
+     "lastmodSuggest": "2027-01-01"
+    },
+    {
+     "loc": "https://dpick.net/en/korea-convenience-store-guide",
+     "insertBefore": "<xhtml:link rel=\"alternate\" hreflang=\"x-default\" href=\"https://dpick.net/korea-convenience-store-guide\"/>",
+     "addLine": "<xhtml:link rel=\"alternate\" hreflang=\"zh\" href=\"https://dpick.net/zh/korea-convenience-store-guide\"/>",
+     "lastmodSuggest": "2027-01-01"
+    },
+    {
+     "loc": "https://dpick.net/korea-shopping-tax-refund",
+     "insertBefore": "<xhtml:link rel=\"alternate\" hreflang=\"x-default\" href=\"https://dpick.net/korea-shopping-tax-refund\"/>",
+     "addLine": "<xhtml:link rel=\"alternate\" hreflang=\"zh\" href=\"https://dpick.net/zh/korea-shopping-tax-refund\"/>",
+     "lastmodSuggest": "2027-01-01"
+    },
+    {
+     "loc": "https://dpick.net/th/korea-shopping-tax-refund",
+     "insertBefore": "<xhtml:link rel=\"alternate\" hreflang=\"x-default\" href=\"https://dpick.net/korea-shopping-tax-refund\"/>",
+     "addLine": "<xhtml:link rel=\"alternate\" hreflang=\"zh\" href=\"https://dpick.net/zh/korea-shopping-tax-refund\"/>",
+     "lastmodSuggest": "2027-01-01"
+    },
+    {
+     "loc": "https://dpick.net/en/korea-shopping-tax-refund",
+     "insertBefore": "<xhtml:link rel=\"alternate\" hreflang=\"x-default\" href=\"https://dpick.net/korea-shopping-tax-refund\"/>",
+     "addLine": "<xhtml:link rel=\"alternate\" hreflang=\"zh\" href=\"https://dpick.net/zh/korea-shopping-tax-refund\"/>",
+     "lastmodSuggest": "2027-01-01"
+    },
+    {
+     "loc": "https://dpick.net/korea-grand-sale-2027",
+     "insertBefore": "<xhtml:link rel=\"alternate\" hreflang=\"x-default\" href=\"https://dpick.net/korea-grand-sale-2027\"/>",
+     "addLine": "<xhtml:link rel=\"alternate\" hreflang=\"zh\" href=\"https://dpick.net/zh/korea-grand-sale-2027\"/>",
+     "lastmodSuggest": "2027-01-01"
+    },
+    {
+     "loc": "https://dpick.net/th/korea-grand-sale-2027",
+     "insertBefore": "<xhtml:link rel=\"alternate\" hreflang=\"x-default\" href=\"https://dpick.net/korea-grand-sale-2027\"/>",
+     "addLine": "<xhtml:link rel=\"alternate\" hreflang=\"zh\" href=\"https://dpick.net/zh/korea-grand-sale-2027\"/>",
+     "lastmodSuggest": "2027-01-01"
+    },
+    {
+     "loc": "https://dpick.net/en/korea-grand-sale-2027",
+     "insertBefore": "<xhtml:link rel=\"alternate\" hreflang=\"x-default\" href=\"https://dpick.net/korea-grand-sale-2027\"/>",
+     "addLine": "<xhtml:link rel=\"alternate\" hreflang=\"zh\" href=\"https://dpick.net/zh/korea-grand-sale-2027\"/>",
+     "lastmodSuggest": "2027-01-01"
+    },
+    {
+     "loc": "https://dpick.net/calc/living-cost",
+     "insertBefore": "<xhtml:link rel=\"alternate\" hreflang=\"x-default\" href=\"https://dpick.net/calc/living-cost\"/>",
+     "addLine": "<xhtml:link rel=\"alternate\" hreflang=\"zh\" href=\"https://dpick.net/zh/calc/living-cost\"/>",
+     "lastmodSuggest": "2027-01-01"
+    },
+    {
+     "loc": "https://dpick.net/th/calc/living-cost",
+     "insertBefore": "<xhtml:link rel=\"alternate\" hreflang=\"x-default\" href=\"https://dpick.net/calc/living-cost\"/>",
+     "addLine": "<xhtml:link rel=\"alternate\" hreflang=\"zh\" href=\"https://dpick.net/zh/calc/living-cost\"/>",
+     "lastmodSuggest": "2027-01-01"
+    },
+    {
+     "loc": "https://dpick.net/en/calc/living-cost",
+     "insertBefore": "<xhtml:link rel=\"alternate\" hreflang=\"x-default\" href=\"https://dpick.net/calc/living-cost\"/>",
+     "addLine": "<xhtml:link rel=\"alternate\" hreflang=\"zh\" href=\"https://dpick.net/zh/calc/living-cost\"/>",
+     "lastmodSuggest": "2027-01-01"
+    }
+   ],
+   "sitemapIndexNote": "sitemap.xml 및 sitemap-index.xml의 sitemap.xml lastmod를 2027-01-01로 갱신."
+  },
+  "langbar": {
+   "note": "가이드 템플릿은 <main> 첫 nav.mp-langbar. 기존 페이지에는 </nav> 앞에 링크 1줄 추가(ja 팩 반영 시 ja 링크를 zh 앞에). 라벨은 pickle 페이지의 \"中文\" 대신 더 분명한 \"简体中文\"를 쓴다(둘 다 가능).",
+   "pages": [
+    {
+     "slug": "esim-korea",
+     "zhPageLangbarHtml": "<nav class=\"mp-langbar\" aria-label=\"语言\"><a href=\"/esim-korea\" hreflang=\"ko\" lang=\"ko\">한국어</a><a href=\"/th/esim-korea\" hreflang=\"th\" lang=\"th\">ไทย</a><a href=\"/en/esim-korea\" hreflang=\"en\" lang=\"en\">English</a><a href=\"/zh/esim-korea\" hreflang=\"zh\" lang=\"zh-CN\" aria-current=\"page\">简体中文</a></nav>",
+     "existingPagesAddLink": "<a href=\"/zh/esim-korea\" hreflang=\"zh\" lang=\"zh-CN\">简体中文</a>",
+     "grandSaleTemplateNote": null
+    },
+    {
+     "slug": "incheon-airport-to-seoul",
+     "zhPageLangbarHtml": "<nav class=\"mp-langbar\" aria-label=\"语言\"><a href=\"/incheon-airport-to-seoul\" hreflang=\"ko\" lang=\"ko\">한국어</a><a href=\"/th/incheon-airport-to-seoul\" hreflang=\"th\" lang=\"th\">ไทย</a><a href=\"/en/incheon-airport-to-seoul\" hreflang=\"en\" lang=\"en\">English</a><a href=\"/zh/incheon-airport-to-seoul\" hreflang=\"zh\" lang=\"zh-CN\" aria-current=\"page\">简体中文</a></nav>",
+     "existingPagesAddLink": "<a href=\"/zh/incheon-airport-to-seoul\" hreflang=\"zh\" lang=\"zh-CN\">简体中文</a>",
+     "grandSaleTemplateNote": null
+    },
+    {
+     "slug": "korea-convenience-store-guide",
+     "zhPageLangbarHtml": "<nav class=\"mp-langbar\" aria-label=\"语言\"><a href=\"/korea-convenience-store-guide\" hreflang=\"ko\" lang=\"ko\">한국어</a><a href=\"/th/korea-convenience-store-guide\" hreflang=\"th\" lang=\"th\">ไทย</a><a href=\"/en/korea-convenience-store-guide\" hreflang=\"en\" lang=\"en\">English</a><a href=\"/zh/korea-convenience-store-guide\" hreflang=\"zh\" lang=\"zh-CN\" aria-current=\"page\">简体中文</a></nav>",
+     "existingPagesAddLink": "<a href=\"/zh/korea-convenience-store-guide\" hreflang=\"zh\" lang=\"zh-CN\">简体中文</a>",
+     "grandSaleTemplateNote": null
+    },
+    {
+     "slug": "korea-shopping-tax-refund",
+     "zhPageLangbarHtml": "<nav class=\"mp-langbar\" aria-label=\"语言\"><a href=\"/korea-shopping-tax-refund\" hreflang=\"ko\" lang=\"ko\">한국어</a><a href=\"/th/korea-shopping-tax-refund\" hreflang=\"th\" lang=\"th\">ไทย</a><a href=\"/en/korea-shopping-tax-refund\" hreflang=\"en\" lang=\"en\">English</a><a href=\"/zh/korea-shopping-tax-refund\" hreflang=\"zh\" lang=\"zh-CN\" aria-current=\"page\">简体中文</a></nav>",
+     "existingPagesAddLink": "<a href=\"/zh/korea-shopping-tax-refund\" hreflang=\"zh\" lang=\"zh-CN\">简体中文</a>",
+     "grandSaleTemplateNote": null
+    },
+    {
+     "slug": "korea-grand-sale-2027",
+     "zhPageLangbarHtml": "<nav class=\"mp-langbar\" aria-label=\"语言\"><a href=\"/korea-grand-sale-2027\" hreflang=\"ko\" lang=\"ko\">한국어</a><a href=\"/th/korea-grand-sale-2027\" hreflang=\"th\" lang=\"th\">ไทย</a><a href=\"/en/korea-grand-sale-2027\" hreflang=\"en\" lang=\"en\">English</a><a href=\"/zh/korea-grand-sale-2027\" hreflang=\"zh\" lang=\"zh-CN\" aria-current=\"page\">简体中文</a></nav>",
+     "existingPagesAddLink": "<a href=\"/zh/korea-grand-sale-2027\" hreflang=\"zh\" lang=\"zh-CN\">简体中文</a>",
+     "grandSaleTemplateNote": "이 슬러그는 전용 템플릿(실측 2027-01-01: mp-langbar 없음)이라 zh 페이지에 mp-langbar를 신설하고 기존 3개 언어 페이지에도 같이 넣어야 한다."
+    },
+    {
+     "slug": "calc/living-cost",
+     "zhPageLangbarHtml": "<nav class=\"mp-langbar\" aria-label=\"语言\"><a href=\"/calc/living-cost\" hreflang=\"ko\" lang=\"ko\">한국어</a><a href=\"/th/calc/living-cost\" hreflang=\"th\" lang=\"th\">ไทย</a><a href=\"/en/calc/living-cost\" hreflang=\"en\" lang=\"en\">English</a><a href=\"/zh/calc/living-cost\" hreflang=\"zh\" lang=\"zh-CN\" aria-current=\"page\">简体中文</a></nav>",
+     "existingPagesAddLink": "<a href=\"/zh/calc/living-cost\" hreflang=\"zh\" lang=\"zh-CN\">简体中文</a>",
+     "grandSaleTemplateNote": null
+    }
+   ]
+  },
+  "footer": {
+   "note": "/zh/ 홈·가이드·계산기 페이지 공통 footer-guides. 이 팩에서 zh 페이지가 생기는 6개 링크만 /zh/로 치환하고, 나머지 3개(korea-transport·korea-travel-insurance·start-korea)는 404를 만들지 않도록 한국어 URL을 유지한다.",
+   "zhHomeFooterHtml": "<nav class=\"footer-guides\" aria-label=\"DPick.net 内容·指南\">\n        <a href=\"/playground\">游乐园</a>\n        <a href=\"/recipe\">食谱</a>\n        <a href=\"/hobby\">爱好</a>\n        <a href=\"/festival\">庆典</a>\n        <a href=\"/zh/korea-grand-sale-2027\">2027 韩国购物季</a>\n        <a href=\"/pickle\">Pickle·Muse 邀请函</a>\n      </nav>\n      <nav class=\"footer-guides\" aria-label=\"海外·韩国生活指南\">\n        <a href=\"/zh/calc/living-cost\">韩国月生活费计算</a>\n        <a href=\"/zh/esim-korea\">韩国eSIM比较</a>\n        <a href=\"/korea-transport\">仁川机场→首尔 交通·交通卡</a>\n        <a href=\"/korea-travel-insurance\">韩国旅行者保险</a>\n        <a href=\"/start-korea\">韩国首个90天清单</a>\n        <a href=\"/zh/incheon-airport-to-seoul\">仁川机场→首尔出行指南</a>\n        <a href=\"/zh/korea-shopping-tax-refund\">韩国购物·退税</a>\n        <a href=\"/zh/korea-convenience-store-guide\">韩国便利店指南</a>\n      </nav>",
+   "hrefReplacements": [
+    {
+     "from": "/calc/living-cost",
+     "to": "/zh/calc/living-cost",
+     "label": "韩国月生活费计算"
+    },
+    {
+     "from": "/esim-korea",
+     "to": "/zh/esim-korea",
+     "label": "韩国eSIM比较"
+    },
+    {
+     "from": "/incheon-airport-to-seoul",
+     "to": "/zh/incheon-airport-to-seoul",
+     "label": "仁川机场→首尔出行指南"
+    },
+    {
+     "from": "/korea-shopping-tax-refund",
+     "to": "/zh/korea-shopping-tax-refund",
+     "label": "韩国购物·退税"
+    },
+    {
+     "from": "/korea-convenience-store-guide",
+     "to": "/zh/korea-convenience-store-guide",
+     "label": "韩国便利店指南"
+    },
+    {
+     "from": "/korea-grand-sale-2027",
+     "to": "/zh/korea-grand-sale-2027",
+     "label": "2027 韩国购物季"
+    }
+   ],
+   "pendingKoreanUrls": [
+    {
+     "from": "/korea-transport",
+     "label": "仁川机场→首尔 交通·交通卡",
+     "note": "zh 페이지 없음 — 2차 팩까지 한국어 URL 유지"
+    },
+    {
+     "from": "/korea-travel-insurance",
+     "label": "韩国旅行者保险",
+     "note": "zh 페이지 없음 — 2차 팩까지 한국어 URL 유지"
+    },
+    {
+     "from": "/start-korea",
+     "label": "韩国首个90天清单",
+     "note": "zh 페이지 없음 — 2차 팩까지 한국어 URL 유지"
+    }
+   ],
+   "templateNote": "로컬라이즈 가이드·계산기 템플릿이 한국어 footer 파셜을 쓰는 문제(감사 P1-1)와 같은 수정이다. zh 페이지에도 같은 zh footer를 넣는다."
+  },
+  "homeHubSection": {
+   "note": "/zh/ 홈 <main> 안(피드 아래, footer 앞)에 넣는 \"韩国旅行·生活指南\" 허브 섹션. zh 페이지가 있는 6개만 카드로 연결(404 방지). 감사 P0-2의 \"홈 <main>에 로컬라이즈 가이드 섹션 추가\" 이행분.",
+   "placement": "/zh/ home — inside <main>, after the feed and before <footer class=\"site-footer\">",
+   "html": "<section class=\"container section-block zh-guide-hub\" id=\"zhGuideHub\" aria-labelledby=\"zhGuideHubTitle\">\n      <div class=\"section-head\">\n        <h2 class=\"section-title\" id=\"zhGuideHubTitle\">韩国旅行·生活指南</h2>\n        <p class=\"section-desc\">用中文整理的韩国入境、交通、上网、购物退税与生活费指南。</p>\n      </div>\n      <div class=\"zh-guide-grid\">\n        <a class=\"zh-guide-card\" href=\"/zh/incheon-airport-to-seoul\"><strong>仁川机场到首尔</strong><span>按到达时间选 AREX、机场大巴、出租车和深夜巴士</span></a>\n        <a class=\"zh-guide-card\" href=\"/zh/esim-korea\"><strong>韩国 eSIM 对比</strong><span>Airalo、Ubigi 与机场 SIM 的价格、限速和开通方法</span></a>\n        <a class=\"zh-guide-card\" href=\"/zh/korea-convenience-store-guide\"><strong>韩国便利店指南</strong><span>CU·GS25·7-Eleven 买什么，T-money 购买充值与即时退税</span></a>\n        <a class=\"zh-guide-card\" href=\"/zh/korea-shopping-tax-refund\"><strong>韩国购物退税指南</strong><span>Olive Young、免税店与即时退税、一般退税额度</span></a>\n        <a class=\"zh-guide-card\" href=\"/zh/korea-grand-sale-2027\"><strong>2027 韩国购物季</strong><span>53 天优惠类别与明洞欢迎中心（至 2027-02-13）</span></a>\n        <a class=\"zh-guide-card\" href=\"/zh/calc/living-cost\"><strong>韩国月生活费计算</strong><span>最低工资、四大保险、房租、公共事业费与汇款</span></a>\n      </div>\n    </section>",
+   "cards": [
+    {
+     "href": "/zh/incheon-airport-to-seoul",
+     "title": "仁川机场到首尔",
+     "desc": "按到达时间选 AREX、机场大巴、出租车和深夜巴士"
+    },
+    {
+     "href": "/zh/esim-korea",
+     "title": "韩国 eSIM 对比",
+     "desc": "Airalo、Ubigi 与机场 SIM 的价格、限速和开通方法"
+    },
+    {
+     "href": "/zh/korea-convenience-store-guide",
+     "title": "韩国便利店指南",
+     "desc": "CU·GS25·7-Eleven 买什么，T-money 购买充值与即时退税"
+    },
+    {
+     "href": "/zh/korea-shopping-tax-refund",
+     "title": "韩国购物退税指南",
+     "desc": "Olive Young、免税店与即时退税、一般退税额度"
+    },
+    {
+     "href": "/zh/korea-grand-sale-2027",
+     "title": "2027 韩国购物季",
+     "desc": "53 天优惠类别与明洞欢迎中心（至 2027-02-13）"
+    },
+    {
+     "href": "/zh/calc/living-cost",
+     "title": "韩国月生活费计算",
+     "desc": "最低工资、四大保险、房租、公共事业费与汇款"
+    }
+   ],
+   "cssNote": ".zh-guide-hub .zh-guide-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px} .zh-guide-card{display:flex;flex-direction:column;gap:4px;padding:16px;border-radius:16px;background:var(--card,#fff);border:1px solid var(--line,#e5e7eb);text-decoration:none} .zh-guide-card strong{font-size:16px} .zh-guide-card span{font-size:13px;color:var(--muted,#6b7280)} (기존 홈 카드 토큰에 맞춰 조정)",
+   "pendingCards": [
+    {
+     "href": "/korea-transport",
+     "title": "仁川机场→首尔 交通·交通卡"
+    },
+    {
+     "href": "/korea-travel-insurance",
+     "title": "韩国旅行者保险"
+    },
+    {
+     "href": "/start-korea",
+     "title": "韩国首个90天清单"
+    }
+   ]
+  }
+ },
+ "verification": {
+  "metaLengths": [
+   {
+    "page": "/zh/esim-korea",
+    "title": 49,
+    "titleOk": true,
+    "description": 115,
+    "descriptionOk": true
+   },
+   {
+    "page": "/zh/incheon-airport-to-seoul",
+    "title": 33,
+    "titleOk": true,
+    "description": 152,
+    "descriptionOk": true
+   },
+   {
+    "page": "/zh/korea-convenience-store-guide",
+    "title": 44,
+    "titleOk": true,
+    "description": 110,
+    "descriptionOk": true
+   },
+   {
+    "page": "/zh/korea-shopping-tax-refund",
+    "title": 42,
+    "titleOk": true,
+    "description": 128,
+    "descriptionOk": true
+   },
+   {
+    "page": "/zh/korea-grand-sale-2027",
+    "title": 33,
+    "titleOk": true,
+    "description": 118,
+    "descriptionOk": true
+   },
+   {
+    "page": "/zh/calc/living-cost",
+    "title": 33,
+    "titleOk": true,
+    "description": 105,
+    "descriptionOk": true
+   }
+  ],
+  "jsonLd": [
+   {
+    "page": "/zh/esim-korea",
+    "article": true,
+    "breadcrumb": true,
+    "faq": 7,
+    "faqJsonLdItems": 7
+   },
+   {
+    "page": "/zh/incheon-airport-to-seoul",
+    "article": true,
+    "breadcrumb": true,
+    "faq": 7,
+    "faqJsonLdItems": 7
+   },
+   {
+    "page": "/zh/korea-convenience-store-guide",
+    "article": true,
+    "breadcrumb": true,
+    "faq": 7,
+    "faqJsonLdItems": 7
+   },
+   {
+    "page": "/zh/korea-shopping-tax-refund",
+    "article": true,
+    "breadcrumb": true,
+    "faq": 7,
+    "faqJsonLdItems": 7
+   },
+   {
+    "page": "/zh/korea-grand-sale-2027",
+    "article": true,
+    "breadcrumb": true,
+    "faq": 8,
+    "faqJsonLdItems": 8
+   },
+   {
+    "page": "/zh/calc/living-cost",
+    "article": true,
+    "breadcrumb": true,
+    "faq": 8,
+    "faqJsonLdItems": 8
+   }
+  ],
+  "hreflangConsistency": {
+   "newPages": 6,
+   "existingPagesPatched": 18,
+   "codes": [
+    "ko",
+    "th",
+    "en",
+    "zh",
+    "x-default"
+   ],
+   "optionalJa": "ja 팩이 함께 반영될 때만 ja 줄 추가",
+   "xDefault": "ko URL 유지(현행 정책)"
+  },
+  "compliance": {
+   "forbiddenWordsChecked": [
+    "최저가",
+    "모모",
+    "지니",
+    "유나",
+    "강비서",
+    "김비서",
+    "챗지피티",
+    "제미나이",
+    "클로드",
+    "AI 도움",
+    "AI가 ",
+    "AI를",
+    "AI로",
+    "最低价",
+    "最低價格",
+    "最低价格",
+    "最便宜",
+    "全网最低",
+    "最低價"
+   ],
+   "forbiddenTopicWordsChecked": [
+    "연예",
+    "엔터",
+    "타임캡슐",
+    "타임머신",
+    "娱乐",
+    "明星",
+    "偶像",
+    "时间胶囊"
+   ],
+   "residenceWordsChecked": [
+    "해남",
+    "광주",
+    "전남",
+    "海南",
+    "光州"
+   ],
+   "internalNameWordsChecked": [
+    "모모",
+    "지니",
+    "유나",
+    "강비서",
+    "김비서",
+    "팀장",
+    "모팀",
+    "유팀"
+   ],
+   "hitsByWord": {},
+   "forbiddenTotal": 0,
+   "piiPatternHits": {
+    "email": 0,
+    "phone_kr": 0,
+    "rrc": 0
+   },
+   "piiTotal": 0,
+   "scannedScope": "발행될 zh 문안 전체(가이드 5종 메타·본문·표·FAQ·출처 이름 + living-cost 스펙 + zh 스니펫 라벨)",
+   "scannedChars": 34384,
+   "scannedPieces": 930,
+   "checkedAtKst": "2027-01-01 04:40 KST"
+  },
+  "knownIssuesFoundDuringCheck": [
+   "기존 en/ko 가이드 3종(incheon-airport-to-seoul, korea-convenience-store-guide, korea-shopping-tax-refund)과 /en/calc/living-cost의 Article JSON-LD image URL이 중복 경로(/assets/img/articles/assets/img/…)로 404다. 이 팩의 zh JSON-LD는 200인 단일 경로로 넣었다. 기존 페이지 수정은 이 팩 범위 밖(발행 시 함께 고칠 것을 권장).",
+   "/en/calc/living-cost Article JSON-LD image 2건(위와 같은 중복 경로), Grand Sale 페이지는 mp-langbar 컴포넌트가 없다(전용 템플릿).",
+   "ko/en/th living-cost 본문의 해외송금 수치는 한국→태국 노선 전용이다 — zh에는 중국 노선 공식 수치를 발행 전에 확인해야 한다(livingCost.corridorNote)."
+  ]
+ },
+ "openItems": [
+  {
+   "id": "ZH-1",
+   "item": "living-cost 해외송금 섹션 중국 노선 수치 재확인(공식 페이지)",
+   "owner": "발행 담당",
+   "detail": [
+    "한국→중국 노선 각 서비스(한패스·WireBarley·E9pay·SentBe·은행)의 공식 수수료·한도·환율 페이지를 발행 전에 다시 확인해 zh 본문 표를 중국 노선 수치로 교체",
+    "E9pay 중국 노선 수수료/한도 수치 미확보",
+    "은행별 중국 노선 수수료·환율 수치 미확보(KB 764회차는 태국 바트 기준이므로 삭제)"
+   ]
+  },
+  {
+   "id": "ZH-2",
+   "item": "korea-transport · korea-travel-insurance · start-korea 3종 zh 확장은 2차 팩",
+   "owner": "다음 팩",
+   "detail": "이번 footer·허브는 404 방지를 위해 이 3개 링크를 한국어 URL로 유지한다."
+  },
+  {
+   "id": "ZH-3",
+   "item": "ja 확장 팩과 hreflang 교차",
+   "owner": "발행 담당",
+   "detail": "ja 팩의 /ja/<slug>가 같은 사이트맵에 들어오면 zh·ko·en·th 각 페이지 hreflang과 사이트맵에 ja 줄을 함께 추가한다."
+  },
+  {
+   "id": "ZH-4",
+   "item": "그랜드세일 전용 템플릿에 mp-langbar 없음",
+   "owner": "지니(발행)",
+   "detail": "zh 그랜드세일 페이지에 언어 전환 컴포넌트를 신설하고 기존 ko/en/th 그랜드세일 페이지에도 추가."
+  },
+  {
+   "id": "ZH-5",
+   "item": "기존 3개 가이드 + living-cost Article image URL 중복 경로 404",
+   "owner": "지니(발행)",
+   "detail": "이 팩의 zh 이미지 URL은 200 확인. 기존 페이지는 별도 패치 필요."
+  },
+  {
+   "id": "ZH-6",
+   "item": "sitemap.xml lastmod·sitemap-index 갱신",
+   "owner": "지니(발행)",
+   "detail": "신규 6개 + 수정 18개 블록 lastmod 2027-01-01, sitemap-index의 sitemap.xml lastmod 2027-01-01."
+  }
+ ],
+ "pushedFiles": [
+  "data/dpick-zh-expansion-pack1-20270101.json",
+  "data/dpick-zh-expansion-pack1-20270101.md"
+ ]
+}
