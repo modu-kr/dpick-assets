@@ -1,0 +1,1968 @@
+{
+ "schema": "dpick-patch/missing-sources-p2-pack-v1",
+ "kind": "missing-sources-p2-batch4",
+ "batch": 4,
+ "title": "디픽넷 출처(sources) 없는 P2 기사 4차 공식 출처 보강 팩 (2026-12-31)",
+ "site": "https://dpick.net",
+ "generatedAtKst": "2026-12-31 19:36 KST",
+ "verifiedAtKst": "2026-12-31 19:35 KST",
+ "author": "디픽넷 편집팀",
+ "status": "staged-for-dev (스테이징 보강안 · 라이브 articles.json / manifest.json 무변경)",
+ "source": {
+  "liveArticlesUrl": "https://dpick.net/data/articles.json",
+  "liveArticlesHttp": 200,
+  "liveArticlesSha256": "a98571689d5c1bb42d70f54cb9b410e2b307a0deca15a6b39b0c42828adfb1ba",
+  "updatedAt": "2026-12-31T08:31:39Z",
+  "generatedAtKst": "2026-12-21 13:55 KST",
+  "articleCount": 447,
+  "fetchedAtKst": "2026-12-31 19:36 KST",
+  "triageFile": "data/dpick-missing-sources-triage-20261231.json",
+  "triageCommit": "6ab7c9f3e00cd6df5cc2d28d79fe85967ae61f3a",
+  "triageSha256": "3073d1f0a2ddc8bab7244f9da4743456394681b91cf7498fa1b2eaf83a4a4ef4",
+  "triageBuildSnapshotSha256": "d96da2589f161f51b6a4768f34328b8880ca9cda152cf0e2826aef64e3f36c36",
+  "triageBuildSnapshotNote": "분류 문서(6ab7c9f3)는 444편 스냅샷(d96da258…) 기준으로 작성됐고, 이 팩은 2026-12-31 17:31 KST 갱신된 라이브 447편(a9857168…)의 현재 상태를 기준으로 한다. 선정 10편은 두 스냅샷 모두에서 sources 0건·P2로 동일하다.",
+  "previousPacks": [
+   "data/dpick-missing-sources-p1-batch1-20261231.json (commit 8f6310b670)",
+   "data/dpick-missing-sources-p1-batch2-20261231.json (commit 43ee0a1f55)",
+   "data/dpick-missing-sources-p1-batch3-20261231.json (commit 7cd2d560a4)",
+   "data/dpick-missing-sources-p1-batch4-20261231.json (commit bc232c906c)",
+   "data/dpick-missing-sources-p2-batch1-20261231.json (commit e6a2374069)",
+   "data/dpick-missing-sources-p2-batch2-20261231.json (commit c1c651bbc0)",
+   "data/dpick-missing-sources-p2-batch3-20261231.json (commit f158d750a2)"
+  ],
+  "thinExpandBatches": [
+   "1차: commit 63f72b6737, 5편",
+   "2차: commit b7709eef94, 5편",
+   "3차: commit 96992a0efc, 5편",
+   "4차: commit 4696435e4d, 5편",
+   "5차: commit 4277900dc3, 5편",
+   "6차: commit 0ec3897249, 5편",
+   "7차: commit 27ba5dcb44, 5편",
+   "8차: commit ee3979c35c, 5편",
+   "9차: commit b19e1e8227, 5편",
+   "10차: commit 72f9d7ef9b, 5편",
+   "11차: commit bbe0d336b7, 1편"
+  ],
+  "auditRef": "data/dpick-adsense-readiness-audit-20261231.json (articles.sources.articlesWithoutSources = 136)"
+ },
+ "policy": {
+  "scope": "라이브 기사·manifest 는 수정하지 않는다. 기사 id 별로 sources 바닥 패치(sourcesPatch)만 제출한다.",
+  "sources": "본문 수치·일정·요금·제도에 대응하는 1차 공공·공식 출처만 사용. 전 URL curl HTTP 200·페이지 키워드 실측 확인, checkedAtKst 및 기준일 명시. 한국 공공·지역 기관(종로구주민소통센터·종로구립 종로노인종합복지관), 해외 공공·공식 기관(미국 NIH ODS·NIH MedlinePlus·영국 NHS·ISAPP·케임브리지 대학출판부 Cambridge English·Cambridge Dictionary·태국 왕실재산국 The Grand Palace·Gardens by the Bay·Mandai Night Safari·오사카 주유패스·오사카성 천수각·아베노 하루카스), 기업·시설 공식 페이지(Trip.com·Chao Phraya Princess·Airalo)만 사용(언론사·커뮤니티·제휴 링크 0건).",
+  "perArticle": "기사당 최소 2건 이상 (이번 배치는 3~4건, 합계 39건, 고유 URL 29개).",
+  "noOverlap": "P1 출처 보강 팩 1~4차(31편), P2 1차 팩(e6a23740, 10편), P2 2차 팩(c1c651bb, 10편), P2 3차 팩(f158d750, 10편), 애드센스 짧은 기사 보강 thin-expand 1~11차 기사 id 와 중복 0건. P2 3차 이후 남은 28건(shop 20·travel 6·issue 2) 중 travel 6건·issue 2건·shop 2건을 선정하고, 나머지 18건(shop 18)은 다음 배치로 남겼다.",
+  "compliance": "금지 언론사 0건 · 내부 명칭 0건 · 엔터테인먼트/타임 계열 0건 · 가격 과장 표현 0건 · PII 0건."
+ },
+ "selection": {
+  "criteria": "data/dpick-missing-sources-triage-20261231.json 의 P2(공식 판매처·기관 확인 필요) 83건이 모집단이다. 이 중 라이브에 sources 가 이미 채워진 24건과, P2 잔여 59건 중 thin-expand 11차가 다룬 1건(dpick-issue-20261220-07)을 제외한 58건에서 P2 1차 팩(e6a23740) 10건·P2 2차 팩(c1c651bb) 10건·P2 3차 팩(f158d750) 10건을 뺀 28건(shop 20·travel 6·issue 2)이 이번 배치 후보다. 이 가운데 (1) 라이브 sources 0건·P2·index 상태, (2) 본문의 수치·일정·요금·규정이 1차 공공·공식 출처로 실측 검증 가능한 기사, (3) 남은 travel·issue 를 먼저 소진하고 검증 가능한 shop 을 더한다는 기준에 따라 travel 6건(방콕 체크리스트 EN·TH, 방콕 호텔·크루즈 TH, 오사카 주유패스 TH, 트립닷컴, KKday), issue 2건(서촌 얀바밍, 2026 올해의 단어 human), shop 2건(아이허브 LactoBif 프로바이오틱스, CollagenUP 콜라겐)을 선정했다.",
+  "poolP2": 83,
+  "poolP2ByKind": {
+   "issue": 23,
+   "shop": 31,
+   "travel": 29
+  },
+  "p2AlreadyWithLiveSources": 24,
+  "p2RemainingWithoutSources": 59,
+  "p2RemainingByKind": {
+   "issue": 12,
+   "shop": 23,
+   "travel": 24
+  },
+  "excludedOverlapWithThinExpand": [
+   "dpick-issue-20261220-07"
+  ],
+  "excludedPreviousPacks": {
+   "batch1": [
+    "dpick-issue-20261223-06",
+    "dpick-issue-20261223-04",
+    "dpick-issue-20261222-09",
+    "dpick-issue-20261222-06",
+    "dpick-issue-20261220-05",
+    "dpick-issue-20261221-04"
+   ],
+   "batch2": [
+    "dpick-coupang-20261220-05-bullsone-coolant-3l",
+    "dpick-ali-batch2-20261220-03-ugreen-100w-gan-6in1-desktop-charger",
+    "dpick-coupang-winter-20261221-04-philips-hd9318-cordless-kettle",
+    "dpick-coupang-winter-20261221-07-shinil-sehw800s-quartz-heater",
+    "dpick-finance-tips-20261220-01-yearend-card-rent-medical",
+    "dpick-finance-tips-20261220-02-isa-2026-2027",
+    "dpick-finance-tips-20261220-04-severance-irp",
+    "dpick-finance-tips-20261220-05-acqtax-first-home-newlywed"
+   ],
+   "batch3": [
+    "korea-net-salary-severance-calculator-2026",
+    "korea-net-salary-severance-calculator-2026-en",
+    "korea-net-salary-severance-calculator-2026-th",
+    "korea-online-shopping-foreigner-checklist",
+    "korea-online-shopping-foreigner-checklist-en",
+    "korea-online-shopping-foreigner-checklist-th",
+    "korea-severance-pay-minimum-wage-calculator-en",
+    "korea-severance-pay-minimum-wage-calculator-th",
+    "korea-housing-acquisition-tax-calculator-en",
+    "korea-housing-acquisition-tax-calculator-th"
+   ],
+   "batch4": [
+    "dpick-issue-20261220-03",
+    "dpick-issue-20261220-09",
+    "dpick-issue-20261223-02",
+    "dpick-issue-20261223-05",
+    "dpick-original-20261220-winter-car-care",
+    "dpick-finance-tips-20261220-03-deposit-100m-split",
+    "dpick-original-20261221-lunch-tip"
+   ]
+  },
+  "excludedPreviousP2Batch1": [
+   "dpick-issue-20261220-02",
+   "dpick-issue-20261220-04",
+   "dpick-issue-20261220-06",
+   "dpick-issue-20261220-08",
+   "dpick-issue-20261222-10",
+   "dpick-travel-batch2-20261220-01-seoul-winter-hotel-arex-esim",
+   "dpick-travel-batch2-20261220-02-jeju-winter-tangerine-hallasan",
+   "dpick-travel-batch2-20261220-05-sapporo-snow-festival-biei-tour",
+   "dpick-inbound-kr-20261220-01-busan-winter-sea-blueline-gwangalli",
+   "dpick-inbound-kr-20261220-03-seoul-palace-hanbok-bukchon-insadong"
+  ],
+  "excludedPreviousP2Batch2": [
+   "dpick-issue-20261222-07",
+   "dpick-issue-20261223-03",
+   "dpick-issue-20261221-06",
+   "dpick-issue-20261221-09",
+   "dpick-agoda-winter-20261221-03-pyeongchang-monayongpyeong-ski-resort",
+   "dpick-inbound-kr-20261220-02-gangwon-winter-nami-island-ski-daytrip",
+   "dpick-inbound-kr-20261220-04-seongsu-coex-seoul-shopping-esim-pass",
+   "dpick-agoda-winter-20261221-02-sokcho-seorak-onsen-winter-sea",
+   "dpick-agoda-winter-20261221-04-okinawa-winter-family-resort",
+   "dpick-travel-batch2-20261220-04-danang-hoian-resort-banahill"
+  ],
+  "excludedPreviousP2Batch3": [
+   "dpick-agoda-winter-20261221-01-gangneung-winter-sea-oceanview",
+   "dpick-agoda-winter-20261221-05-nhatrang-winter-resort",
+   "dpick-agoda-winter-20261221-06-phuket-winter-beach-resort",
+   "dpick-travel-batch2-20261220-03-fukuoka-yufuin-onsen-ryokan",
+   "osaka-amazing-pass-guide-en",
+   "bangkok-trip-checklist-hotel-cruise-esim",
+   "bangkok-hotel-chaophraya-dinner-cruise-en",
+   "dpick-iherb-20261220-01-winter-immunity-vitamin-c-d3",
+   "dpick-iherb-20261220-02-omega3-retg-eye-lutein",
+   "dpick-iherb-20261220-05-office-fatigue-magnesium-b-complex"
+  ],
+  "excludedExpandedBatches": {
+   "1차": {
+    "commit": "63f72b6737",
+    "count": 5,
+    "ids": [
+     "dpick-issue-20261230-trend-01",
+     "dpick-issue-20261230-trend-03",
+     "dpick-issue-20261230-trend-04",
+     "dpick-issue-20261230-trend-05",
+     "dpick-issue-20261230-trend-09"
+    ]
+   },
+   "2차": {
+    "commit": "b7709eef94",
+    "count": 5,
+    "ids": [
+     "dpick-mag-20261226-1900-2027-national-scholarship-jan7-5bracket",
+     "dpick-festival-20261226-batch3-gyeongbuk-buncheon-santa-village",
+     "dpick-festival-20261226-batch1-gyeonggi-morningcalm-five-color-light-garden",
+     "dpick-mag-20261226-2100-2027-yearend-academy-fee-night-allowance",
+     "dpick-mag-20261225-0900-jeonse-loan-guarantee-ratio-2027"
+    ]
+   },
+   "3차": {
+    "commit": "96992a0efc",
+    "count": 5,
+    "ids": [
+     "dpick-issue-20261221-07",
+     "dpick-issue-20261221-02",
+     "dpick-issue-20261221-03",
+     "dpick-issue-20261221-01",
+     "dpick-ali-20261220-05-timemore-basic3-coffee-scale"
+    ]
+   },
+   "4차": {
+    "commit": "4696435e4d",
+    "count": 5,
+    "ids": [
+     "dpick-issue-20261221-05",
+     "dpick-issue-20261230-trend-06",
+     "dpick-issue-20261230-trend-07",
+     "dpick-issue-20261222-01",
+     "dpick-issue-20261226-07"
+    ]
+   },
+   "5차": {
+    "commit": "4277900dc3",
+    "count": 5,
+    "ids": [
+     "dpick-issue-20261223-01",
+     "dpick-issue-20261226-02",
+     "dpick-issue-20261229-04",
+     "dpick-issue-20261222-02",
+     "dpick-issue-20261220-01"
+    ]
+   },
+   "6차": {
+    "commit": "0ec3897249",
+    "count": 5,
+    "ids": [
+     "dpick-issue-20261222-03",
+     "dpick-issue-20261222-08",
+     "dpick-issue-20261222-05",
+     "dpick-travel-20261220-04-taipei-101-maokong",
+     "dpick-travel-20261220-05-singapore-uss-night-safari"
+    ]
+   },
+   "7차": {
+    "commit": "27ba5dcb44",
+    "count": 5,
+    "ids": [
+     "dpick-ali-20261220-03-baseus-bowie-mc2-air",
+     "dpick-ali-20261220-01-baseus-45w-powerbank",
+     "dpick-coupang-20261220-03-xiaomi-mini-vacuum-ssxcq01xy",
+     "dpick-coupang-20261220-06-philips-na220-airfryer",
+     "dpick-ali-20261220-02-etenwolf-zephyr-s3-inflator"
+    ]
+   },
+   "8차": {
+    "commit": "ee3979c35c",
+    "count": 5,
+    "ids": [
+     "dpick-travel-20261220-01-tokyo-disney-winter",
+     "dpick-travel-20261220-02-osaka-amazing-pass",
+     "dpick-travel-20261220-03-bangkok-chaophraya-cruise",
+     "dpick-issue-20261229-02",
+     "dpick-coupang-20261220-04-morui-tl30t-powerbank"
+    ]
+   },
+   "9차": {
+    "commit": "b19e1e8227",
+    "count": 5,
+    "ids": [
+     "dpick-issue-20261222-06",
+     "dpick-issue-20261221-04",
+     "dpick-recipe-20261230-16-yeongeunjorim",
+     "dpick-original-20261220-year-end-checklist",
+     "dpick-coupang-20261220-05-bullsone-coolant-3l"
+    ]
+   },
+   "10차": {
+    "commit": "72f9d7ef9b",
+    "count": 5,
+    "ids": [
+     "dpick-ali-20261220-04-doco-high-speed-hairdryer",
+     "dpick-coupang-20261220-02-homeplanet-humidifier-4l",
+     "dpick-coupang-winter-20261221-02-anotherd-peach-fleece-pajama",
+     "dpick-issue-20261222-04",
+     "dpick-issue-20261224-10"
+    ]
+   },
+   "11차": {
+    "commit": "bbe0d336b7",
+    "count": 1,
+    "ids": [
+     "dpick-issue-20261220-07"
+    ]
+   }
+  },
+  "overlapWithPreviousPacks": 0,
+  "overlapWithPreviousP2Batch1": 0,
+  "overlapWithPreviousP2Batch2": 0,
+  "overlapWithPreviousP2Batch3": 0,
+  "overlapWithExpandedBatches": 0,
+  "selectablePoolAfterExclusion": 58,
+  "remainingAfterPreviousP2Batch2": 38,
+  "remainingAfterPreviousP2Batch2ByKind": {
+   "issue": 2,
+   "shop": 23,
+   "travel": 13
+  },
+  "remainingAfterPreviousP2Batch3": 28,
+  "remainingAfterPreviousP2Batch3ByKind": {
+   "issue": 2,
+   "shop": 20,
+   "travel": 6
+  },
+  "selected": [
+   "dpick-issue-20261220-10",
+   "dpick-issue-20261221-08",
+   "dpick-iherb-20261220-03-probiotics-gut-immunity",
+   "dpick-iherb-20261220-04-collagen-winter-skin",
+   "dpick-adpick-20261220-01-tripcom-winter-flight-hotel",
+   "dpick-adpick-20261220-02-kkday-japan-southeast-asia-tickets-tours",
+   "bangkok-trip-checklist-hotel-cruise-esim-en",
+   "bangkok-trip-checklist-hotel-cruise-esim-th",
+   "bangkok-hotel-chaophraya-dinner-cruise-th",
+   "osaka-amazing-pass-guide-th"
+  ],
+  "selectedCount": 10,
+  "selectedByKind": {
+   "issue": 2,
+   "shop": 2,
+   "travel": 6
+  },
+  "selectedByLang": {
+   "ko": 6,
+   "en": 1,
+   "th": 3
+  },
+  "deferredToNextBatchCount": 18,
+  "deferredToNextBatchByKind": {
+   "shop": 18
+  },
+  "deferredToNextBatchIds": [
+   "dpick-coupang-20261220-01-hanil-hl-d205-electric-blanket",
+   "dpick-ali-batch2-20261220-01-magcubic-hy300-pro-projector",
+   "dpick-adpick-20261220-03-gmarket-bulk-essentials",
+   "dpick-ali-batch2-20261220-02-utrai-1500a-jump-starter-air-pump",
+   "dpick-adpick-20261220-04-11st-winter-appliances-overseas-shopping",
+   "dpick-adpick-20261220-05-ssg-shinsegae-premium-food-gift",
+   "dpick-ali-batch2-20261220-04-homefish-usb-mug-warmer-coaster",
+   "dpick-ali-batch2-20261220-05-moslighting-9900-camping-lantern",
+   "dpick-coupang-winter-20261221-01-alorikorea-wm503-handwarmer",
+   "dpick-adpick-batch2-20261221-01-himart-winter-heating-appliances",
+   "dpick-adpick-batch2-20261221-02-emart-homeparty-mealkit-grocery",
+   "dpick-adpick-batch2-20261221-03-gmarket-desk-setup-digital-life-gadgets",
+   "dpick-adpick-batch2-20261221-04-lotteon-winter-skincare-gift-sets",
+   "dpick-adpick-batch2-20261221-05-yes24-2027-diary-selfhelp-finance-books",
+   "dpick-coupang-winter-20261221-03-ufa-ekw915ws-waffle-maker",
+   "dpick-coupang-winter-20261221-05-relaxspa-j230-neck-massager",
+   "dpick-coupang-winter-20261221-06-hululu-heated-car-seat",
+   "dpick-coupang-winter-20261221-08-analog-tv-christmas-ornament-lamp"
+  ],
+  "excludedNote": "P1 팩 1~4차(31편), P2 1차 팩(e6a23740, 10편), P2 2차 팩(c1c651bb, 10편), P2 3차 팩(f158d750, 10편), thin-expand 1~11차 기사 id 전부와 기계적으로 대조해 선정 10건은 겹침 0건이다. P2 83건 중 24건은 라이브에 sources 가 이미 채워져 있고, 59건 중 thin-expand 11차가 다룬 1건을 제외한 58건에서 P2 1·2·3차 팩이 30건을 가져간 뒤 남은 28건에서 이번 배치 10건을 골랐다. 나머지 18건(shop 18)은 다음 P2 배치 후보로 남긴다."
+ },
+ "summary": {
+  "selectedCount": 10,
+  "totalSources": 39,
+  "perArticleSources": {
+   "dpick-issue-20261220-10": 4,
+   "dpick-issue-20261221-08": 3,
+   "dpick-iherb-20261220-03-probiotics-gut-immunity": 4,
+   "dpick-iherb-20261220-04-collagen-winter-skin": 4,
+   "dpick-adpick-20261220-01-tripcom-winter-flight-hotel": 4,
+   "dpick-adpick-20261220-02-kkday-japan-southeast-asia-tickets-tours": 4,
+   "bangkok-trip-checklist-hotel-cruise-esim-en": 4,
+   "bangkok-trip-checklist-hotel-cruise-esim-th": 4,
+   "bangkok-hotel-chaophraya-dinner-cruise-th": 4,
+   "osaka-amazing-pass-guide-th": 4
+  },
+  "uniqueSourceUrls": 29,
+  "sourceUrlsHttp200": "29/29",
+  "sourceKeywordsFound": "29/29",
+  "complianceErrors": 0,
+  "manifestTouched": false
+ },
+ "unverifiedSourceCandidates": [
+  {
+   "articleId": "dpick-issue-20261221-08",
+   "organization": "Cambridge University Press & Assessment (cambridge.org 뉴스)",
+   "reason": "cambridge.org/news-and-insights/human-is-Cambridge-dictionary-word-of-the-year-2026 가 HTTP 403으로 차단되어 사용하지 못했고, 대신 같은 발표를 담은 cambridgeenglish.org 공식 뉴스·dictionaryblog.cambridge.org 공식 블로그·dictionary.cambridge.org 뜻풀이 페이지로 검증했다."
+  },
+  {
+   "articleId": "dpick-iherb-20261220-03-probiotics-gut-immunity",
+   "organization": "iHerb 제품 페이지(LactoBif 30·5) · California Gold Nutrition 공식 사이트",
+   "reason": "iHerb 제품 페이지(아이허브 64009·64006)와 californiagoldnutrition.com 이 HTTP 403(Cloudflare 봇 차단)으로 열리지 않아 제품 라벨 수치를 원문으로 대조하지 못했고, CFU·균주·면역 약자 주의·항생제 관련 기준은 NIH ODS·NHS·ISAPP 1차 기관 자료로 검증했다."
+  },
+  {
+   "articleId": "dpick-iherb-20261220-04-collagen-winter-skin",
+   "organization": "iHerb 제품 페이지(CollagenUP 206g·464g) · California Gold Nutrition 공식 사이트",
+   "reason": "iHerb 제품 페이지(아이허브 64903·64902)와 californiagoldnutrition.com 이 HTTP 403으로 차단되어 라벨 수치(마린 콜라겐 5g·히알루론산 60mg·비타민C 90mg)를 제품 페이지로 확인하지 못했고, 콜라겐 펩타이드 안전성·비타민C 90mg·생선 알레르기 기준은 NIH MedlinePlus·NIH ODS 1차 자료로 검증했다."
+  },
+  {
+   "articleId": "dpick-adpick-20261220-01-tripcom-winter-flight-hotel",
+   "organization": "Trip.com Map View 도움말 (www.trip.com)",
+   "reason": "www.trip.com/ask/questions/trip.com-map-view.html 이 HTTP 404여서 같은 내용의 us.trip.com 도움말 페이지를 사용했다."
+  },
+  {
+   "articleId": "dpick-adpick-20261220-02-kkday-japan-southeast-asia-tickets-tours",
+   "organization": "USJ(유니버설 스튜디오 재팬) · 도쿄 디즈니 리조트 · 시부야 스카이 공식 페이지",
+   "reason": "USJ 공식 페이지(usj.co.jp)와 시부야 스카이 공식 티켓 페이지는 HTTP 200이지만 자바스크립트 껍데기만 내려와 본문 키워드 확인이 불가능했고, 도쿄 디즈니 리조트 공식 페이지(tokyodisneyresort.jp)는 응답 없음(000), 썬월드 바나힐(banahills.sunworld.vn/en/)은 HTTP 404였다. 대신 기사에서 소개한 가든스 바이 더 베이·나이트 사파리·Chao Phraya Princess·오사카 주유패스 공식 페이지로 검증했다."
+  },
+  {
+   "articleId": "dpick-iherb-20261220-04-collagen-winter-skin",
+   "organization": "MedlinePlus Fish Allergy (medlineplus.gov/fishallergy.html)",
+   "reason": "해당 URL이 HTTP 404여서 같은 기관의 MedlinePlus Food Allergy(식품 알레르기) 페이지로 대체했다."
+  },
+  {
+   "articleId": "dpick-issue-20261220-10",
+   "organization": "종로구청 보도자료 · 시네코 스튜디오 인스타그램 공지",
+   "reason": "2026-2027 서촌 얀바밍의 전시 기간(2027-01-30)과 55그루·70여 명 수치를 직접 담은 종로구청 공개 보도자료를 찾지 못했고(사이트 검색 0건), 인스타그램 공지는 로그인 벽으로 원문 확인이 불가능했다. 종로구주민소통센터 공식 기록(모집 공지·2026 후기·마을 아카이브)과 종로구립 종로노인종합복지관 공식 소식으로 프로젝트·협업 기관·2023년 시작·2026년 경복궁 돌담길 참여를 검증했다."
+  }
+ ],
+ "articles": [
+  {
+   "id": "dpick-issue-20261220-10",
+   "url": "https://dpick.net/articles/dpick-issue-20261220-10",
+   "lang": "ko",
+   "kind": "issue",
+   "category": "라이프스타일·겨울 취미",
+   "title": "뜨개질에 차 한 잔…집에서 즐기는 '얀바밍'과 '30일 티 챌린지'",
+   "publishedAt": "2026-12-20T18:00:00Z",
+   "triagePriority": "P2",
+   "triageReasonCode": "ISSUE_PRIMARY_CHECK",
+   "apply": "id로 라이브 기사를 찾아 sourcesPatch.sources[] 를 sources 필드에 병합하고 checkedAtKst 를 sourcesPatch.checkedAtKst 로 설정(본문·이미지·제목 등 다른 필드는 변경하지 않는다)",
+   "changedFields": [
+    "sources",
+    "checkedAtKst"
+   ],
+   "before": {
+    "sources": 0,
+    "checkedAtKst": null,
+    "bodyCharsNoSpace": 1073,
+    "bodyCharsWithSpace": 1394,
+    "triageLengthNoSpace": 1073,
+    "thin": false
+   },
+   "after": {
+    "sources": 4,
+    "checkedAtKst": "2026-12-31 19:35 KST",
+    "bodyCharsNoSpace": 1073,
+    "bodyCharsWithSpace": 1394
+   },
+   "sourcesPatch": {
+    "id": "dpick-issue-20261220-10",
+    "sources": [
+     {
+      "organization": "종로구주민소통센터",
+      "title": "모집 [종로구주민소통센터 x 시네코 스튜디오] 서촌 얀바밍 SEOCHON YARNBOMBING 참여자 모집",
+      "url": "https://jongnomaja.kr/notice/?bmode=view&idx=167294704",
+      "publishedDate": "2025-08-12",
+      "checkedAtKst": "2026-12-31 19:35 KST",
+      "usedFor": "종로구주민소통센터와 시네코 스튜디오가 함께하는 서촌 얀바밍 프로젝트가 직접 뜬 뜨개 작품으로 가로수를 꾸미는 참여형 공공예술이며, 뜨개질에 관심 있는 종로구민 누구나 참여한다는 공식 안내"
+     },
+     {
+      "organization": "종로구주민소통센터",
+      "title": "주민과 함께 만든 '서촌 얀바밍 프로젝트' 후기(2026.2.28.)",
+      "url": "https://jongnomaja.kr/news/?bmode=view&idx=170283607",
+      "publishedDate": "2026-02-28",
+      "checkedAtKst": "2026-12-31 19:35 KST",
+      "usedFor": "종로구주민소통센터가 시네코 스튜디오·로컬 브랜드 댄싱그랜마·상명대·서촌 주민을 연결해 얀바밍 프로젝트를 진행했고, 얀바밍이 뜨개 작품으로 거리의 나무를 감싸는 활동이라는 설명"
+     },
+     {
+      "organization": "종로구주민소통센터 마을 아카이브",
+      "title": "[기록] 겨울 나뭇가지에 손끝에서 피어난 예술의 온기 (기록: 김소연, 이경옥)",
+      "url": "https://jongnomaja.kr/writing/?bmode=view&idx=168809393",
+      "publishedDate": "2025-11-28",
+      "checkedAtKst": "2026-12-31 19:35 KST",
+      "usedFor": "시네코 스튜디오 허신혜 대표가 2022년 뉴욕 여행에서 얀바밍에 영감을 받았고 2023년 11월부터 서촌 얀바밍을 시작했으며 종로구 주민소통센터·댄싱그랜마가 지원했다는 인터뷰 기록"
+     },
+     {
+      "organization": "종로구립 종로노인종합복지관",
+      "title": "[지역복지활성화] 경희궁자이3단지경로당 회원과 이웃이 함께한 '얀바밍 프로젝트'",
+      "url": "https://www.jongnonoin.or.kr/bbs/board.php?bo_table=0707&wr_id=2976",
+      "publishedDate": "2026-11-26",
+      "checkedAtKst": "2026-12-31 19:35 KST",
+      "usedFor": "2026년에도 경로당 뜨개질 모임 어르신과 지역주민이 종로구주민소통센터와 연계한 '서촌 얀바밍' 캠페인에 동참해 경복궁 돌담길 가로수에 작품을 설치했다는 소식"
+     }
+    ],
+    "checkedAtKst": "2026-12-31 19:35 KST"
+   }
+  },
+  {
+   "id": "dpick-issue-20261221-08",
+   "url": "https://dpick.net/articles/dpick-issue-20261221-08",
+   "lang": "ko",
+   "kind": "issue",
+   "category": "글로벌 문화·트렌드",
+   "title": "2026 올해의 단어 '휴먼(Human)'…AI 콘텐츠 홍수 속 다시 귀해진 '사람의 손길'",
+   "publishedAt": "2026-12-21T07:00:00Z",
+   "triagePriority": "P2",
+   "triageReasonCode": "ISSUE_PRIMARY_CHECK",
+   "apply": "id로 라이브 기사를 찾아 sourcesPatch.sources[] 를 sources 필드에 병합하고 checkedAtKst 를 sourcesPatch.checkedAtKst 로 설정(본문·이미지·제목 등 다른 필드는 변경하지 않는다)",
+   "changedFields": [
+    "sources",
+    "checkedAtKst"
+   ],
+   "before": {
+    "sources": 0,
+    "checkedAtKst": null,
+    "bodyCharsNoSpace": 572,
+    "bodyCharsWithSpace": 759,
+    "triageLengthNoSpace": 572,
+    "thin": true
+   },
+   "after": {
+    "sources": 3,
+    "checkedAtKst": "2026-12-31 19:35 KST",
+    "bodyCharsNoSpace": 572,
+    "bodyCharsWithSpace": 759
+   },
+   "sourcesPatch": {
+    "id": "dpick-issue-20261221-08",
+    "sources": [
+     {
+      "organization": "Cambridge University Press & Assessment (Cambridge English)",
+      "title": "Human is the Cambridge Dictionary Word of the Year 2026",
+      "url": "https://www.cambridgeenglish.org/news/view/human-is-the-cambridge-dictionary-word-of-the-year-2026/",
+      "publishedDate": "2026-11-18",
+      "checkedAtKst": "2026-12-31 19:35 KST",
+      "usedFor": "케임브리지 사전이 'human'을 2026 올해의 단어로 선정했고, AI가 사람과 기계의 경계를 흐리는 가운데 '인간'을 다시 묻는 흐름을 반영했다는 공식 발표"
+     },
+     {
+      "organization": "Cambridge Dictionary Blog (Cambridge University Press & Assessment)",
+      "title": "Cambridge Dictionary Word of the Year 2026: Human",
+      "url": "https://dictionaryblog.cambridge.org/2026/11/18/word-of-the-year-2026/",
+      "publishedDate": "2026-11-18",
+      "checkedAtKst": "2026-12-31 19:35 KST",
+      "usedFor": "케임브리지 사전 편집팀이 2026년 올해의 단어로 'human'을 발표하며 AI 시대에 인간의 창의성·연결·진정성이 다시 주목받는다고 설명한 공식 블로그"
+     },
+     {
+      "organization": "Cambridge Dictionary",
+      "title": "human adjective — definition, pictures, pronunciation and usage notes",
+      "url": "https://dictionary.cambridge.org/dictionary/english/human",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 19:35 KST",
+      "usedFor": "케임브리지 사전의 human 뜻풀이 — '신·동물·기계와 대비되는, 사람이 지닌 특성과 결점, 감정을 가진'"
+     }
+    ],
+    "checkedAtKst": "2026-12-31 19:35 KST"
+   }
+  },
+  {
+   "id": "dpick-iherb-20261220-03-probiotics-gut-immunity",
+   "url": "https://dpick.net/articles/dpick-iherb-20261220-03-probiotics-gut-immunity",
+   "lang": "ko",
+   "kind": "shop",
+   "category": "쇼핑·추천템",
+   "title": "LactoBif 30(30억 CFU)·LactoBif 5(5억 CFU) — 아이허브 프로바이오틱스 60캡슐 함량·보관·복용 간격",
+   "publishedAt": "2026-12-20T13:50:00Z",
+   "triagePriority": "P2",
+   "triageReasonCode": "SHOP_SELLER_CHECK",
+   "apply": "id로 라이브 기사를 찾아 sourcesPatch.sources[] 를 sources 필드에 병합하고 checkedAtKst 를 sourcesPatch.checkedAtKst 로 설정(본문·이미지·제목 등 다른 필드는 변경하지 않는다)",
+   "changedFields": [
+    "sources",
+    "checkedAtKst"
+   ],
+   "before": {
+    "sources": 0,
+    "checkedAtKst": null,
+    "bodyCharsNoSpace": 1931,
+    "bodyCharsWithSpace": 2456,
+    "triageLengthNoSpace": 1931,
+    "thin": false
+   },
+   "after": {
+    "sources": 4,
+    "checkedAtKst": "2026-12-31 19:35 KST",
+    "bodyCharsNoSpace": 1931,
+    "bodyCharsWithSpace": 2456
+   },
+   "sourcesPatch": {
+    "id": "dpick-iherb-20261220-03-probiotics-gut-immunity",
+    "sources": [
+     {
+      "organization": "미국 국립보건원 식이보충제 사무국(NIH ODS)",
+      "title": "Probiotics — Health Professional Fact Sheet",
+      "url": "https://ods.od.nih.gov/factsheets/Probiotics-HealthProfessional/",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 19:35 KST",
+      "usedFor": "유산균의 생존 균수는 라벨의 CFU(콜로니 형성 단위)로 표시되며, 균주·함량·복용법 표기가 제품마다 달라 해석에 주의가 필요하다는 NIH ODS 전문가용 팩트시트"
+     },
+     {
+      "organization": "미국 국립보건원 식이보충제 사무국(NIH ODS)",
+      "title": "Probiotics — Consumer Fact Sheet",
+      "url": "https://ods.od.nih.gov/factsheets/Probiotics-Consumer/",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 19:35 KST",
+      "usedFor": "CFU 표기가 제품의 활성 미생물 수를 나타내며, 면역 체계가 약하거나 중증 질환이 있는 사람은 세균 감염 등 문제가 생길 수 있어 주의가 필요하다는 소비자용 팩트시트"
+     },
+     {
+      "organization": "영국 국민보건서비스(NHS)",
+      "title": "Probiotics — NHS",
+      "url": "https://www.nhs.uk/conditions/probiotics/",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 19:35 KST",
+      "usedFor": "유산균은 살아 있는 박테리아와 효모이며, 기존 질환이 있거나 면역 체계가 약한 사람은 유산균 보충제를 먹기 전 의사와 상의하라는 NHS 안내"
+     },
+     {
+      "organization": "국제 프로바이오틱스·프리바이오틱스 과학협회(ISAPP)",
+      "title": "Probiotics — ISAPP resource (Updated December 16, 2026)",
+      "url": "https://isappscience.org/resource/probiotics/",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 19:35 KST",
+      "usedFor": "ISAPP이 정의한 프로바이오틱스 — 충분한 양을 섭취했을 때 건강상 이점을 주는 살아 있는 미생물 균주라는 설명"
+     }
+    ],
+    "checkedAtKst": "2026-12-31 19:35 KST"
+   }
+  },
+  {
+   "id": "dpick-iherb-20261220-04-collagen-winter-skin",
+   "url": "https://dpick.net/articles/dpick-iherb-20261220-04-collagen-winter-skin",
+   "lang": "ko",
+   "kind": "shop",
+   "category": "쇼핑·추천템",
+   "title": "CollagenUP 마린 콜라겐 5g·히알루론산 60mg·비타민C 90mg — 206g·464g 용량과 섭취 방법",
+   "publishedAt": "2026-12-20T13:55:00Z",
+   "triagePriority": "P2",
+   "triageReasonCode": "SHOP_SELLER_CHECK",
+   "apply": "id로 라이브 기사를 찾아 sourcesPatch.sources[] 를 sources 필드에 병합하고 checkedAtKst 를 sourcesPatch.checkedAtKst 로 설정(본문·이미지·제목 등 다른 필드는 변경하지 않는다)",
+   "changedFields": [
+    "sources",
+    "checkedAtKst"
+   ],
+   "before": {
+    "sources": 0,
+    "checkedAtKst": null,
+    "bodyCharsNoSpace": 1894,
+    "bodyCharsWithSpace": 2418,
+    "triageLengthNoSpace": 1894,
+    "thin": false
+   },
+   "after": {
+    "sources": 4,
+    "checkedAtKst": "2026-12-31 19:35 KST",
+    "bodyCharsNoSpace": 1894,
+    "bodyCharsWithSpace": 2418
+   },
+   "sourcesPatch": {
+    "id": "dpick-iherb-20261220-04-collagen-winter-skin",
+    "sources": [
+     {
+      "organization": "미국 국립의학도서관 MedlinePlus (NIH)",
+      "title": "Collagen Peptides: MedlinePlus Supplements",
+      "url": "https://medlineplus.gov/druginfo/natural/1606.html",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 19:35 KST",
+      "usedFor": "콜라겐 펩타이드는 경구 섭취 시 하루 최대 10g·6개월까지 안전하게 사용될 만큼 대체로 안전하며, 노인·건조한 피부의 피부 수분·탄력 개선에 '아마도 효과 있음'으로 평가된다는 NIH MedlinePlus 정보"
+     },
+     {
+      "organization": "미국 국립보건원 식이보충제 사무국(NIH ODS)",
+      "title": "Vitamin C — Health Professional Fact Sheet",
+      "url": "https://ods.od.nih.gov/factsheets/VitaminC-HealthProfessional/",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 19:35 KST",
+      "usedFor": "비타민C가 콜라겐 생합성에 필요하며 성인 남성 권장섭취량(RDA)이 90mg/일이고, FDA의 성인·4세 이상 비타민C 일일 기준값(DV)도 90mg이라는 NIH ODS 팩트시트"
+     },
+     {
+      "organization": "미국 국립보건원 식이보충제 사무국(NIH ODS)",
+      "title": "Vitamin C — Consumer Fact Sheet",
+      "url": "https://ods.od.nih.gov/factsheets/VitaminC-Consumer/",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 19:35 KST",
+      "usedFor": "성인 남성 비타민C 하루 권장량 90mg, 성인 여성 75mg 안내"
+     },
+     {
+      "organization": "미국 국립의학도서관 MedlinePlus (NIH)",
+      "title": "Food Allergy: MedlinePlus",
+      "url": "https://medlineplus.gov/foodallergy.html",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 19:35 KST",
+      "usedFor": "생선이 주요 식품 알레르기 원인 중 하나로, 알레르기가 있으면 해당 식품을 피하는 것이 유일한 예방법이라는 NIH MedlinePlus 안내"
+     }
+    ],
+    "checkedAtKst": "2026-12-31 19:35 KST"
+   }
+  },
+  {
+   "id": "dpick-adpick-20261220-01-tripcom-winter-flight-hotel",
+   "url": "https://dpick.net/articles/dpick-adpick-20261220-01-tripcom-winter-flight-hotel",
+   "lang": "ko",
+   "kind": "travel",
+   "category": "여행",
+   "title": "겨울 항공권·호텔, 따로 찾다 비싸질까 봐 — 트립닷컴에서 한 번에 비교하는 법",
+   "publishedAt": "2026-12-20T13:45:00Z",
+   "triagePriority": "P2",
+   "triageReasonCode": "TRAVEL_OFFICIAL_CHECK",
+   "apply": "id로 라이브 기사를 찾아 sourcesPatch.sources[] 를 sources 필드에 병합하고 checkedAtKst 를 sourcesPatch.checkedAtKst 로 설정(본문·이미지·제목 등 다른 필드는 변경하지 않는다)",
+   "changedFields": [
+    "sources",
+    "checkedAtKst"
+   ],
+   "before": {
+    "sources": 0,
+    "checkedAtKst": null,
+    "bodyCharsNoSpace": 1373,
+    "bodyCharsWithSpace": 1805,
+    "triageLengthNoSpace": 1373,
+    "thin": false
+   },
+   "after": {
+    "sources": 4,
+    "checkedAtKst": "2026-12-31 19:35 KST",
+    "bodyCharsNoSpace": 1373,
+    "bodyCharsWithSpace": 1805
+   },
+   "sourcesPatch": {
+    "id": "dpick-adpick-20261220-01-tripcom-winter-flight-hotel",
+    "sources": [
+     {
+      "organization": "Trip.com 공식",
+      "title": "Customer Service Guarantee | Trip.com",
+      "url": "https://www.trip.com/pages/customer-service/",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 19:35 KST",
+      "usedFor": "트립닷컴이 24/7 고객지원, 결제 후 예약 금액 보장(Price Guarantee), 항공+호텔 무료취소 보장, 도착 시 객실 미제공 시 첫날 1박 요금 한도 차액 보상 등을 공식 안내"
+     },
+     {
+      "organization": "Trip.com 공식",
+      "title": "6 ways Trip.com offers outstanding service | Trip.com",
+      "url": "https://www.trip.com/pages/service/",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 19:35 KST",
+      "usedFor": "트립닷컴 고객지원이 한국어를 포함한 여러 언어로 연중무휴 24시간 운영된다는 공식 안내"
+     },
+     {
+      "organization": "Trip.com 공식",
+      "title": "How to Set Price Alert and Save on Cheap Flights | Trip.com",
+      "url": "https://www.trip.com/ask/questions/trip.com-price-alert.html",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 19:35 KST",
+      "usedFor": "트립닷컴 무료 가격 알림 기능 — 희망 노선·날짜·목표가를 설정하면 가격이 내려갈 때 앱 푸시·이메일로 알려준다는 안내"
+     },
+     {
+      "organization": "Trip.com 공식",
+      "title": "How to Find Cheap Flights with Trip.com Map View? | Trip.com",
+      "url": "https://us.trip.com/ask/questions/trip.com-map-view.html",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 19:35 KST",
+      "usedFor": "트립닷컴 지도(Map View)에서 여러 목적지의 실시간 항공권 가격을 한 화면에 비교하고 가격 알림과 함께 쓸 수 있다는 안내"
+     }
+    ],
+    "checkedAtKst": "2026-12-31 19:35 KST"
+   }
+  },
+  {
+   "id": "dpick-adpick-20261220-02-kkday-japan-southeast-asia-tickets-tours",
+   "url": "https://dpick.net/articles/dpick-adpick-20261220-02-kkday-japan-southeast-asia-tickets-tours",
+   "lang": "ko",
+   "kind": "travel",
+   "category": "여행",
+   "title": "일본·동남아 입장권·투어는 도착 전에 미리 — KKday로 줄 서는 시간 줄이는 법",
+   "publishedAt": "2026-12-20T13:50:00Z",
+   "triagePriority": "P2",
+   "triageReasonCode": "TRAVEL_OFFICIAL_CHECK",
+   "apply": "id로 라이브 기사를 찾아 sourcesPatch.sources[] 를 sources 필드에 병합하고 checkedAtKst 를 sourcesPatch.checkedAtKst 로 설정(본문·이미지·제목 등 다른 필드는 변경하지 않는다)",
+   "changedFields": [
+    "sources",
+    "checkedAtKst"
+   ],
+   "before": {
+    "sources": 0,
+    "checkedAtKst": null,
+    "bodyCharsNoSpace": 1336,
+    "bodyCharsWithSpace": 1719,
+    "triageLengthNoSpace": 1336,
+    "thin": false
+   },
+   "after": {
+    "sources": 4,
+    "checkedAtKst": "2026-12-31 19:35 KST",
+    "bodyCharsNoSpace": 1336,
+    "bodyCharsWithSpace": 1719
+   },
+   "sourcesPatch": {
+    "id": "dpick-adpick-20261220-02-kkday-japan-southeast-asia-tickets-tours",
+    "sources": [
+     {
+      "organization": "Gardens by the Bay(싱가포르 국립정원) 공식",
+      "title": "Flower Dome | Gardens by the Bay",
+      "url": "https://www.gardensbythebay.com.sg/en/things-to-do/attractions/flower-dome.html",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 19:35 KST",
+      "usedFor": "가든스 바이 더 베이 플라워돔 공식 안내(입장권·운영시간·정원 전시) — 기사에서 소개한 가든스 바이 더 베이 입장권 상품의 대상 시설"
+     },
+     {
+      "organization": "Mandai Wildlife Reserve 나이트 사파리 공식",
+      "title": "Night Safari Singapore | Mandai Wildlife Reserve",
+      "url": "https://www.mandai.com/en/night-safari.html",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 19:35 KST",
+      "usedFor": "싱가포르 나이트 사파리 공식 안내(야간 동물원 입장권·운영 정보)"
+     },
+     {
+      "organization": "Chao Phraya Princess(Tristar Floating Restaurant) 공식",
+      "title": "Chao Phraya Princess Dinner Cruise Thailand — Bangkok Cruise",
+      "url": "https://www.chaophrayaprincess.com/",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 19:35 KST",
+      "usedFor": "짜오프라야 프린세스 디너 크루즈 공식 안내 — 기사에서 소개한 방콕 차오프라야 프린세스 리버크루즈+디너 뷔페 상품의 대상(짜오프라야강 야경 크루즈, 라이브 음악·국제 뷔페 포함)"
+     },
+     {
+      "organization": "스루토 간사이(SURUTTO KANSAI) 오사카 주유패스 공식",
+      "title": "SURUTTO KANSAI【OSAKA AMAZING PASS】 — 공식 사이트",
+      "url": "https://osaka-amazing-pass.com/en/",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 19:35 KST",
+      "usedFor": "오사카 주유패스 공식 사이트 — 기사에서 소개한 오사카 주유패스 1일권·2일권 상품의 대상(약 40개 관광지 입장, 전철·버스 승차 포함)"
+     }
+    ],
+    "checkedAtKst": "2026-12-31 19:35 KST"
+   }
+  },
+  {
+   "id": "bangkok-trip-checklist-hotel-cruise-esim-en",
+   "url": "https://dpick.net/en/articles/bangkok-trip-checklist-hotel-cruise-esim",
+   "lang": "en",
+   "kind": "travel",
+   "category": "Travel",
+   "title": "Bangkok Pre-Trip Checklist: Hotel, Chao Phraya Dinner Cruise & eSIM in One Place",
+   "publishedAt": "2026-12-20T14:55:00Z",
+   "triagePriority": "P2",
+   "triageReasonCode": "TRAVEL_MULTILANG_CHECK",
+   "apply": "id로 라이브 기사를 찾아 sourcesPatch.sources[] 를 sources 필드에 병합하고 checkedAtKst 를 sourcesPatch.checkedAtKst 로 설정(본문·이미지·제목 등 다른 필드는 변경하지 않는다)",
+   "changedFields": [
+    "sources",
+    "checkedAtKst"
+   ],
+   "before": {
+    "sources": 0,
+    "checkedAtKst": null,
+    "bodyCharsNoSpace": 4010,
+    "bodyCharsWithSpace": 4889,
+    "triageLengthNoSpace": 4010,
+    "thin": false
+   },
+   "after": {
+    "sources": 4,
+    "checkedAtKst": "2026-12-31 19:35 KST",
+    "bodyCharsNoSpace": 4010,
+    "bodyCharsWithSpace": 4889
+   },
+   "sourcesPatch": {
+    "id": "bangkok-trip-checklist-hotel-cruise-esim-en",
+    "sources": [
+     {
+      "organization": "태국 왕실재산국 The Grand Palace 공식",
+      "title": "Practical Information | The Grand Palace — Dress Code·Opening Hours",
+      "url": "https://www.royalgrandpalace.th/en/visit/practical-information",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 19:35 KST",
+      "usedFor": "그랜드 팰리스 복장 규정(민소매·반바지·찢어진 바지 등 불가)과 개방시간(매일 8:30~15:30) 공식 안내"
+     },
+     {
+      "organization": "태국 왕실재산국 The Grand Palace 공식",
+      "title": "4 Ways to sell tickets | The Grand Palace — 500 Baht for Foreigners",
+      "url": "https://www.royalgrandpalace.th/en/buy-ticket",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 19:35 KST",
+      "usedFor": "외국인 입장권 500바트에 그랜드 팰리스·왓 프라깨우(에메랄드 사원)·퀸 시리킷 직물박물관 관람이 포함된다는 공식 안내"
+     },
+     {
+      "organization": "Chao Phraya Princess(Tristar Floating Restaurant) 공식",
+      "title": "Chao Phraya Princess Dinner Cruise Thailand — Bangkok Cruise",
+      "url": "https://www.chaophrayaprincess.com/",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 19:35 KST",
+      "usedFor": "짜오프라야 프린세스 디너 크루즈 공식 안내 — 기사에서 소개한 방콕 차오프라야 프린세스 리버크루즈+디너 뷔페 상품의 대상(짜오프라야강 야경 크루즈, 라이브 음악·국제 뷔페 포함)"
+     },
+     {
+      "organization": "Airalo 공식",
+      "title": "Thailand eSIM — Airalo 공식 상품 페이지",
+      "url": "https://www.airalo.com/thailand-esim",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 19:35 KST",
+      "usedFor": "태국 eSIM 공식 상품 페이지(7일 등 기간별 요금제 판매 확인 — 기사 참고가는 2026-12-20 기준으로 결제 시점에 달라질 수 있음)"
+     }
+    ],
+    "checkedAtKst": "2026-12-31 19:35 KST"
+   }
+  },
+  {
+   "id": "bangkok-trip-checklist-hotel-cruise-esim-th",
+   "url": "https://dpick.net/th/articles/bangkok-trip-checklist-hotel-cruise-esim",
+   "lang": "th",
+   "kind": "travel",
+   "category": "ท่องเที่ยว",
+   "title": "เช็กอีกรอบก่อนไปกรุงเทพฯ: จองโรงแรม ล่องเรือดินเนอร์เจ้าพระยา และ eSIM ให้ครบในที่เดียว",
+   "publishedAt": "2026-12-20T14:55:00Z",
+   "triagePriority": "P2",
+   "triageReasonCode": "TRAVEL_MULTILANG_CHECK",
+   "apply": "id로 라이브 기사를 찾아 sourcesPatch.sources[] 를 sources 필드에 병합하고 checkedAtKst 를 sourcesPatch.checkedAtKst 로 설정(본문·이미지·제목 등 다른 필드는 변경하지 않는다)",
+   "changedFields": [
+    "sources",
+    "checkedAtKst"
+   ],
+   "before": {
+    "sources": 0,
+    "checkedAtKst": null,
+    "bodyCharsNoSpace": 4074,
+    "bodyCharsWithSpace": 4572,
+    "triageLengthNoSpace": 4074,
+    "thin": false
+   },
+   "after": {
+    "sources": 4,
+    "checkedAtKst": "2026-12-31 19:35 KST",
+    "bodyCharsNoSpace": 4074,
+    "bodyCharsWithSpace": 4572
+   },
+   "sourcesPatch": {
+    "id": "bangkok-trip-checklist-hotel-cruise-esim-th",
+    "sources": [
+     {
+      "organization": "태국 왕실재산국 The Grand Palace 공식",
+      "title": "Practical Information | The Grand Palace — Dress Code·Opening Hours",
+      "url": "https://www.royalgrandpalace.th/en/visit/practical-information",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 19:35 KST",
+      "usedFor": "그랜드 팰리스 복장 규정(민소매·반바지·찢어진 바지 등 불가)과 개방시간(매일 8:30~15:30) 공식 안내"
+     },
+     {
+      "organization": "태국 왕실재산국 The Grand Palace 공식",
+      "title": "4 Ways to sell tickets | The Grand Palace — 500 Baht for Foreigners",
+      "url": "https://www.royalgrandpalace.th/en/buy-ticket",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 19:35 KST",
+      "usedFor": "외국인 입장권 500바트에 그랜드 팰리스·왓 프라깨우(에메랄드 사원)·퀸 시리킷 직물박물관 관람이 포함된다는 공식 안내"
+     },
+     {
+      "organization": "Chao Phraya Princess(Tristar Floating Restaurant) 공식",
+      "title": "Chao Phraya Princess Dinner Cruise Thailand — Bangkok Cruise",
+      "url": "https://www.chaophrayaprincess.com/",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 19:35 KST",
+      "usedFor": "짜오프라야 프린세스 디너 크루즈 공식 안내 — 기사에서 소개한 방콕 차오프라야 프린세스 리버크루즈+디너 뷔페 상품의 대상(짜오프라야강 야경 크루즈, 라이브 음악·국제 뷔페 포함)"
+     },
+     {
+      "organization": "Airalo 공식",
+      "title": "Thailand eSIM — Airalo 공식 상품 페이지",
+      "url": "https://www.airalo.com/thailand-esim",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 19:35 KST",
+      "usedFor": "태국 eSIM 공식 상품 페이지(7일 등 기간별 요금제 판매 확인 — 기사 참고가는 2026-12-20 기준으로 결제 시점에 달라질 수 있음)"
+     }
+    ],
+    "checkedAtKst": "2026-12-31 19:35 KST"
+   }
+  },
+  {
+   "id": "bangkok-hotel-chaophraya-dinner-cruise-th",
+   "url": "https://dpick.net/th/articles/bangkok-hotel-chaophraya-dinner-cruise",
+   "lang": "th",
+   "kind": "travel",
+   "category": "ท่องเที่ยว",
+   "title": "โรงแรมกรุงเทพราคาถูก + ล่องเรือดินเนอร์เจ้าพระยา: แพลนเที่ยวกรุงเทพ 1 วัน",
+   "publishedAt": "2026-12-20T15:05:00Z",
+   "triagePriority": "P2",
+   "triageReasonCode": "TRAVEL_MULTILANG_CHECK",
+   "apply": "id로 라이브 기사를 찾아 sourcesPatch.sources[] 를 sources 필드에 병합하고 checkedAtKst 를 sourcesPatch.checkedAtKst 로 설정(본문·이미지·제목 등 다른 필드는 변경하지 않는다)",
+   "changedFields": [
+    "sources",
+    "checkedAtKst"
+   ],
+   "before": {
+    "sources": 0,
+    "checkedAtKst": null,
+    "bodyCharsNoSpace": 3332,
+    "bodyCharsWithSpace": 3706,
+    "triageLengthNoSpace": 3332,
+    "thin": false
+   },
+   "after": {
+    "sources": 4,
+    "checkedAtKst": "2026-12-31 19:35 KST",
+    "bodyCharsNoSpace": 3332,
+    "bodyCharsWithSpace": 3706
+   },
+   "sourcesPatch": {
+    "id": "bangkok-hotel-chaophraya-dinner-cruise-th",
+    "sources": [
+     {
+      "organization": "태국 왕실재산국 The Grand Palace 공식",
+      "title": "Practical Information | The Grand Palace — Dress Code·Opening Hours",
+      "url": "https://www.royalgrandpalace.th/en/visit/practical-information",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 19:35 KST",
+      "usedFor": "그랜드 팰리스 복장 규정(민소매·반바지·찢어진 바지 등 불가)과 개방시간(매일 8:30~15:30) 공식 안내"
+     },
+     {
+      "organization": "태국 왕실재산국 The Grand Palace 공식",
+      "title": "4 Ways to sell tickets | The Grand Palace — 500 Baht for Foreigners",
+      "url": "https://www.royalgrandpalace.th/en/buy-ticket",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 19:35 KST",
+      "usedFor": "외국인 입장권 500바트에 그랜드 팰리스·왓 프라깨우(에메랄드 사원)·퀸 시리킷 직물박물관 관람이 포함된다는 공식 안내"
+     },
+     {
+      "organization": "Chao Phraya Princess(Tristar Floating Restaurant) 공식",
+      "title": "Chao Phraya Princess Dinner Cruise Thailand — Bangkok Cruise",
+      "url": "https://www.chaophrayaprincess.com/",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 19:35 KST",
+      "usedFor": "짜오프라야 프린세스 디너 크루즈 공식 안내 — 기사에서 소개한 방콕 차오프라야 프린세스 리버크루즈+디너 뷔페 상품의 대상(짜오프라야강 야경 크루즈, 라이브 음악·국제 뷔페 포함)"
+     },
+     {
+      "organization": "Airalo 공식",
+      "title": "Thailand eSIM — Airalo 공식 상품 페이지",
+      "url": "https://www.airalo.com/thailand-esim",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 19:35 KST",
+      "usedFor": "태국 eSIM 공식 상품 페이지(7일 등 기간별 요금제 판매 확인 — 기사 참고가는 2026-12-20 기준으로 결제 시점에 달라질 수 있음)"
+     }
+    ],
+    "checkedAtKst": "2026-12-31 19:35 KST"
+   }
+  },
+  {
+   "id": "osaka-amazing-pass-guide-th",
+   "url": "https://dpick.net/th/articles/osaka-amazing-pass-guide",
+   "lang": "th",
+   "kind": "travel",
+   "category": "ท่องเที่ยว",
+   "title": "บัตร Osaka Amazing Pass วิธีใช้ + แพลนเที่ยวโอซาก้า 1 วัน",
+   "publishedAt": "2026-12-20T15:10:00Z",
+   "triagePriority": "P2",
+   "triageReasonCode": "TRAVEL_MULTILANG_CHECK",
+   "apply": "id로 라이브 기사를 찾아 sourcesPatch.sources[] 를 sources 필드에 병합하고 checkedAtKst 를 sourcesPatch.checkedAtKst 로 설정(본문·이미지·제목 등 다른 필드는 변경하지 않는다)",
+   "changedFields": [
+    "sources",
+    "checkedAtKst"
+   ],
+   "before": {
+    "sources": 0,
+    "checkedAtKst": null,
+    "bodyCharsNoSpace": 2816,
+    "bodyCharsWithSpace": 3147,
+    "triageLengthNoSpace": 2816,
+    "thin": false
+   },
+   "after": {
+    "sources": 4,
+    "checkedAtKst": "2026-12-31 19:35 KST",
+    "bodyCharsNoSpace": 2816,
+    "bodyCharsWithSpace": 3147
+   },
+   "sourcesPatch": {
+    "id": "osaka-amazing-pass-guide-th",
+    "sources": [
+     {
+      "organization": "스루토 간사이(SURUTTO KANSAI) 오사카 주유패스 공식",
+      "title": "1day/2day | OSAKA AMAZING PASS",
+      "url": "https://osaka-amazing-pass.com/en/howto_about_1day.html",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 19:35 KST",
+      "usedFor": "1day ¥3,500·2day ¥5,000, 오사카 메트로·오사카 시영버스 등 무제한 승차와 약 40곳 관광시설 입장, 이용일 3:00~다음 날 2:59 유효"
+     },
+     {
+      "organization": "스루토 간사이(SURUTTO KANSAI) 오사카 주유패스 공식",
+      "title": "SURUTTO KANSAI【OSAKA AMAZING PASS】 — 공식 사이트",
+      "url": "https://osaka-amazing-pass.com/en/",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 19:35 KST",
+      "usedFor": "오사카 주유패스 공식 사이트 — 기사에서 소개한 오사카 주유패스 1일권·2일권 상품의 대상(약 40개 관광지 입장, 전철·버스 승차 포함)"
+     },
+     {
+      "organization": "오사카성 천수각(大阪城天守閣) 공식",
+      "title": "大阪城天守閣 — 오사카성 천수각 공식 안내",
+      "url": "https://www.osakacastle.net/?lang=en",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 19:35 KST",
+      "usedFor": "오사카성 천수각 공식 운영 안내(오전 9시~오후 6시, 마지막 입장 17:30, 12/28~1/1 휴관)"
+     },
+     {
+      "organization": "아베노 하루카스(긴테쓰부동산) 공식",
+      "title": "Facility information | ABENO HARUKAS OBSERVATORY (Harukas 300)",
+      "url": "https://www.abenoharukas-300.jp/en/observatory/guide.html",
+      "publishedDate": null,
+      "checkedAtKst": "2026-12-31 19:35 KST",
+      "usedFor": "하루카스 300 전망대가 지상 약 300m 아베노 하루카스 58~60층에 있으며 60층에서 오사카 전경을 360도로 볼 수 있다는 공식 안내"
+     }
+    ],
+    "checkedAtKst": "2026-12-31 19:35 KST"
+   }
+  }
+ ],
+ "urlVerification": [
+  {
+   "url": "https://jongnomaja.kr/notice/?bmode=view&idx=167294704",
+   "http": "200",
+   "effectiveUrl": "https://jongnomaja.kr/notice/?bmode=view&idx=167294704",
+   "bytes": 322685,
+   "sha256": "13f40baae4b18151c1e527ce62369247fc378b35780f87ebe943db2dab47a3eb",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "🌳🧶 [종로구주민소통센터 x 시네코 스튜디오]서촌 얀바밍 SEOCHON YARNBOMBING 참여자 모집 : 종로구주민소통센터",
+   "jsTitle": "",
+   "keywordChecked": [
+    "서촌 얀바밍",
+    "종로구주민소통센터",
+    "시네코 스튜디오",
+    "가로수"
+   ],
+   "keywordFound": {
+    "서촌 얀바밍": true,
+    "종로구주민소통센터": true,
+    "시네코 스튜디오": true,
+    "가로수": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-issue-20261220-10"
+   ],
+   "checkedAtKst": "2026-12-31 19:35 KST",
+   "error": ""
+  },
+  {
+   "url": "https://jongnomaja.kr/news/?bmode=view&idx=170283607",
+   "http": "200",
+   "effectiveUrl": "https://jongnomaja.kr/news/?bmode=view&idx=170283607",
+   "bytes": 331806,
+   "sha256": "fd1e286a0c2f354b1775ab560fe0ad7adf7b61bf1e152cae673720043a400045",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "주민과 함께 만든'서촌 얀바밍 프로젝트' 후기(2026.2.28.) : 종로구주민소통센터",
+   "jsTitle": "",
+   "keywordChecked": [
+    "서촌 얀바밍",
+    "댄싱그랜마",
+    "뜨개 작품",
+    "종로구주민소통센터"
+   ],
+   "keywordFound": {
+    "서촌 얀바밍": true,
+    "댄싱그랜마": true,
+    "뜨개 작품": true,
+    "종로구주민소통센터": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-issue-20261220-10"
+   ],
+   "checkedAtKst": "2026-12-31 19:35 KST",
+   "error": ""
+  },
+  {
+   "url": "https://jongnomaja.kr/writing/?bmode=view&idx=168809393",
+   "http": "200",
+   "effectiveUrl": "https://jongnomaja.kr/writing/?bmode=view&idx=168809393",
+   "bytes": 427995,
+   "sha256": "2ff6c32a0aeed322f88b41b81ed8e5eeab6c1b1f4a47c1fb545c807e1edd5024",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "[기록] 겨울 나뭇가지에 손끝에서 피어난 예술의 온기 (기록: 김소연, 이경옥) : 마을 아카이브",
+   "jsTitle": "",
+   "keywordChecked": [
+    "2023년 11월",
+    "서촌 얀바밍",
+    "주민소통센터",
+    "댄싱그랜마"
+   ],
+   "keywordFound": {
+    "2023년 11월": true,
+    "서촌 얀바밍": true,
+    "주민소통센터": true,
+    "댄싱그랜마": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-issue-20261220-10"
+   ],
+   "checkedAtKst": "2026-12-31 19:35 KST",
+   "error": ""
+  },
+  {
+   "url": "https://www.jongnonoin.or.kr/bbs/board.php?bo_table=0707&wr_id=2976",
+   "http": "200",
+   "effectiveUrl": "https://www.jongnonoin.or.kr/bbs/board.php?bo_table=0707&wr_id=2976",
+   "bytes": 42624,
+   "sha256": "a3dffcff72b5fdc163db64c43228b8a94252b00a557073ca80a7435e6348d8af",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "[지역복지활성화] 경희궁자이3단지경로당 회원과 이웃이 함께한 ‘얀바밍 프로젝트’ > 복지관 동향 | 종로구립 종로노인종합복지관",
+   "jsTitle": "",
+   "keywordChecked": [
+    "서촌 얀바밍",
+    "경복궁",
+    "가로수",
+    "얀바밍"
+   ],
+   "keywordFound": {
+    "서촌 얀바밍": true,
+    "경복궁": true,
+    "가로수": true,
+    "얀바밍": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-issue-20261220-10"
+   ],
+   "checkedAtKst": "2026-12-31 19:35 KST",
+   "error": ""
+  },
+  {
+   "url": "https://www.cambridgeenglish.org/news/view/human-is-the-cambridge-dictionary-word-of-the-year-2026/",
+   "http": "200",
+   "effectiveUrl": "https://www.cambridgeenglish.org/news/view/human-is-the-cambridge-dictionary-word-of-the-year-2026/",
+   "bytes": 72299,
+   "sha256": "8d1cd8164f2b679a29f4764cc14ca8b3f62aef8166fc243144ae0dafad80707e",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "Human is the Cambridge Dictionary Word of the Year 2026",
+   "jsTitle": "",
+   "keywordChecked": [
+    "human",
+    "Word of the Year 2026",
+    "qualities, faults, and feelings"
+   ],
+   "keywordFound": {
+    "human": true,
+    "Word of the Year 2026": true,
+    "qualities, faults, and feelings": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-issue-20261221-08"
+   ],
+   "checkedAtKst": "2026-12-31 19:35 KST",
+   "error": ""
+  },
+  {
+   "url": "https://dictionaryblog.cambridge.org/2026/11/18/word-of-the-year-2026/",
+   "http": "200",
+   "effectiveUrl": "https://dictionaryblog.cambridge.org/2026/11/18/word-of-the-year-2026/",
+   "bytes": 64306,
+   "sha256": "ff197a8a443912a963ff665ef1c16145f31271debe32bb403ef110ab87a8abc2",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "Cambridge Dictionary Word of the Year 2026: Human",
+   "jsTitle": "",
+   "keywordChecked": [
+    "human",
+    "Word of the Year 2026",
+    "Cambridge Dictionary"
+   ],
+   "keywordFound": {
+    "human": true,
+    "Word of the Year 2026": true,
+    "Cambridge Dictionary": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-issue-20261221-08"
+   ],
+   "checkedAtKst": "2026-12-31 19:35 KST",
+   "error": ""
+  },
+  {
+   "url": "https://dictionary.cambridge.org/dictionary/english/human",
+   "http": "200",
+   "effectiveUrl": "https://dictionary.cambridge.org/dictionary/english/human",
+   "bytes": 368648,
+   "sha256": "cc1922bf3a05f0017919578eadbbe066b91679c3aa4a1ce2294144e7f81f83ba",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "HUMAN | English meaning - Cambridge Dictionary",
+   "jsTitle": "",
+   "keywordChecked": [
+    "qualities",
+    "faults",
+    "feelings",
+    "machines"
+   ],
+   "keywordFound": {
+    "qualities": true,
+    "faults": true,
+    "feelings": true,
+    "machines": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-issue-20261221-08"
+   ],
+   "checkedAtKst": "2026-12-31 19:35 KST",
+   "error": ""
+  },
+  {
+   "url": "https://ods.od.nih.gov/factsheets/Probiotics-HealthProfessional/",
+   "http": "200",
+   "effectiveUrl": "https://ods.od.nih.gov/factsheets/Probiotics-HealthProfessional/",
+   "bytes": 301015,
+   "sha256": "b468b9f3daa7936b57e17bc516a536330eb019520ab892e0d143001de17bb070",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "Probiotics - Health Professional Fact Sheet",
+   "jsTitle": "",
+   "keywordChecked": [
+    "CFU",
+    "colony-forming units",
+    "probiotics"
+   ],
+   "keywordFound": {
+    "CFU": true,
+    "colony-forming units": true,
+    "probiotics": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-iherb-20261220-03-probiotics-gut-immunity"
+   ],
+   "checkedAtKst": "2026-12-31 19:35 KST",
+   "error": ""
+  },
+  {
+   "url": "https://ods.od.nih.gov/factsheets/Probiotics-Consumer/",
+   "http": "200",
+   "effectiveUrl": "https://ods.od.nih.gov/factsheets/Probiotics-Consumer/",
+   "bytes": 133252,
+   "sha256": "cdfd8a499b611a16eff576e1d731609549cdbe3d282a05f9eef2a3935ea9008f",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "Probiotics - Consumer",
+   "jsTitle": "",
+   "keywordChecked": [
+    "CFU",
+    "weak immune systems",
+    "probiotics"
+   ],
+   "keywordFound": {
+    "CFU": true,
+    "weak immune systems": true,
+    "probiotics": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-iherb-20261220-03-probiotics-gut-immunity"
+   ],
+   "checkedAtKst": "2026-12-31 19:35 KST",
+   "error": ""
+  },
+  {
+   "url": "https://www.nhs.uk/conditions/probiotics/",
+   "http": "200",
+   "effectiveUrl": "https://www.nhs.uk/tests-and-treatments/probiotics/",
+   "bytes": 21512,
+   "sha256": "02c43fb933325570f827b648e32a9f8722da794f8e5e3b6477c8d055abd2cfe9",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "Probiotics - NHS",
+   "jsTitle": "",
+   "keywordChecked": [
+    "live bacteria",
+    "weakened immune system",
+    "talk to a doctor"
+   ],
+   "keywordFound": {
+    "live bacteria": true,
+    "weakened immune system": true,
+    "talk to a doctor": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-iherb-20261220-03-probiotics-gut-immunity"
+   ],
+   "checkedAtKst": "2026-12-31 19:35 KST",
+   "error": ""
+  },
+  {
+   "url": "https://isappscience.org/resource/probiotics/",
+   "http": "200",
+   "effectiveUrl": "https://isappscience.org/resource/probiotics/",
+   "bytes": 232507,
+   "sha256": "a76b2195008133f8513ad26f66df93c0bd5d55b0d3767e2dd4158c7aca7a293b",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "Probiotics - International Scientific Association for Probiotics and Prebiotics (ISAPP)",
+   "jsTitle": "",
+   "keywordChecked": [
+    "live microorganisms",
+    "health benefit",
+    "probiotics"
+   ],
+   "keywordFound": {
+    "live microorganisms": true,
+    "health benefit": true,
+    "probiotics": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-iherb-20261220-03-probiotics-gut-immunity"
+   ],
+   "checkedAtKst": "2026-12-31 19:35 KST",
+   "error": ""
+  },
+  {
+   "url": "https://medlineplus.gov/druginfo/natural/1606.html",
+   "http": "200",
+   "effectiveUrl": "https://medlineplus.gov/druginfo/natural/1606.html",
+   "bytes": 65701,
+   "sha256": "6fc19ac9333ad5aae35ee3a40949923348022c5b24c95c4eb55830d084d08e36",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "Collagen Peptides: MedlinePlus Supplements",
+   "jsTitle": "",
+   "keywordChecked": [
+    "Collagen peptides",
+    "10 grams",
+    "skin hydration"
+   ],
+   "keywordFound": {
+    "Collagen peptides": true,
+    "10 grams": true,
+    "skin hydration": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-iherb-20261220-04-collagen-winter-skin"
+   ],
+   "checkedAtKst": "2026-12-31 19:35 KST",
+   "error": ""
+  },
+  {
+   "url": "https://ods.od.nih.gov/factsheets/VitaminC-HealthProfessional/",
+   "http": "200",
+   "effectiveUrl": "https://ods.od.nih.gov/factsheets/VitaminC-HealthProfessional/",
+   "bytes": 314736,
+   "sha256": "2d3b3ba93149a138992f0053b17f6ab1ac50c534b6246ce982512bc3189ce2b8",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "Vitamin C - Health Professional Fact Sheet",
+   "jsTitle": "",
+   "keywordChecked": [
+    "collagen",
+    "90 mg",
+    "Recommended Dietary Allowances"
+   ],
+   "keywordFound": {
+    "collagen": true,
+    "90 mg": true,
+    "Recommended Dietary Allowances": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-iherb-20261220-04-collagen-winter-skin"
+   ],
+   "checkedAtKst": "2026-12-31 19:35 KST",
+   "error": ""
+  },
+  {
+   "url": "https://ods.od.nih.gov/factsheets/VitaminC-Consumer/",
+   "http": "200",
+   "effectiveUrl": "https://ods.od.nih.gov/factsheets/VitaminC-Consumer/",
+   "bytes": 153216,
+   "sha256": "6c709002e2847efcbda78888d1b6701440ae7eb027a4aeef2c93159d1814c55f",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "Vitamin C - Consumer",
+   "jsTitle": "",
+   "keywordChecked": [
+    "90 mg",
+    "75 mg",
+    "collagen"
+   ],
+   "keywordFound": {
+    "90 mg": true,
+    "75 mg": true,
+    "collagen": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-iherb-20261220-04-collagen-winter-skin"
+   ],
+   "checkedAtKst": "2026-12-31 19:35 KST",
+   "error": ""
+  },
+  {
+   "url": "https://medlineplus.gov/foodallergy.html",
+   "http": "200",
+   "effectiveUrl": "https://medlineplus.gov/foodallergy.html",
+   "bytes": 156482,
+   "sha256": "9dab5cd93a42e0e0a124873c8f9092e7402f741149285348c9f598ef40d3cd90",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "Food Allergy | Anaphylaxis | Food Allergies | MedlinePlus",
+   "jsTitle": "",
+   "keywordChecked": [
+    "Fish",
+    "food allergy",
+    "avoid eating the food"
+   ],
+   "keywordFound": {
+    "Fish": true,
+    "food allergy": true,
+    "avoid eating the food": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-iherb-20261220-04-collagen-winter-skin"
+   ],
+   "checkedAtKst": "2026-12-31 19:35 KST",
+   "error": ""
+  },
+  {
+   "url": "https://www.trip.com/pages/customer-service/",
+   "http": "200",
+   "effectiveUrl": "https://www.trip.com/pages/customer-service/",
+   "bytes": 467102,
+   "sha256": "eae9164b7a2ea3918d0173e84572abf37ea5e77e2713838ba0c2ddcb479432d1",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "Customer Service Guarantee | Trip.com",
+   "jsTitle": "",
+   "keywordChecked": [
+    "24/7",
+    "Price Guarantee",
+    "Flight + Hotel Guarantee",
+    "first night"
+   ],
+   "keywordFound": {
+    "24/7": true,
+    "Price Guarantee": true,
+    "Flight + Hotel Guarantee": true,
+    "first night": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-adpick-20261220-01-tripcom-winter-flight-hotel"
+   ],
+   "checkedAtKst": "2026-12-31 19:35 KST",
+   "error": ""
+  },
+  {
+   "url": "https://www.trip.com/pages/service/",
+   "http": "200",
+   "effectiveUrl": "https://www.trip.com/pages/service/",
+   "bytes": 51722,
+   "sha256": "2595013f9f6afd10f0e749f2b5d88ceb2b889152b6cd5e1bfc3900a0d6b38bec",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "6 ways Trip.com offers outstanding service",
+   "jsTitle": "",
+   "keywordChecked": [
+    "24/7",
+    "Korean"
+   ],
+   "keywordFound": {
+    "24/7": true,
+    "Korean": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-adpick-20261220-01-tripcom-winter-flight-hotel"
+   ],
+   "checkedAtKst": "2026-12-31 19:35 KST",
+   "error": ""
+  },
+  {
+   "url": "https://www.trip.com/ask/questions/trip.com-price-alert.html",
+   "http": "200",
+   "effectiveUrl": "https://www.trip.com/ask/questions/trip.com-price-alert.html",
+   "bytes": 573918,
+   "sha256": "b17769663332bea5e5c131a3648e2d3d0b8b8d1f598ea869a1ffcd2c038cd949",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "How to Set Price Alert and Save on Cheap Flights | Trip.com",
+   "jsTitle": "",
+   "keywordChecked": [
+    "Price Alert",
+    "price drop",
+    "notifications"
+   ],
+   "keywordFound": {
+    "Price Alert": true,
+    "price drop": true,
+    "notifications": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-adpick-20261220-01-tripcom-winter-flight-hotel"
+   ],
+   "checkedAtKst": "2026-12-31 19:35 KST",
+   "error": ""
+  },
+  {
+   "url": "https://us.trip.com/ask/questions/trip.com-map-view.html",
+   "http": "200",
+   "effectiveUrl": "https://us.trip.com/ask/questions/trip.com-map-view.html",
+   "bytes": 468211,
+   "sha256": "b884bc681f0fe274678ad27fe7b54a3b493044013c3711d58cf6c6f9b507c802",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "How to Find Cheap Flights with Trip.com Map View? | Trip.com",
+   "jsTitle": "",
+   "keywordChecked": [
+    "Map View",
+    "real time",
+    "price alerts"
+   ],
+   "keywordFound": {
+    "Map View": true,
+    "real time": true,
+    "price alerts": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-adpick-20261220-01-tripcom-winter-flight-hotel"
+   ],
+   "checkedAtKst": "2026-12-31 19:35 KST",
+   "error": ""
+  },
+  {
+   "url": "https://www.gardensbythebay.com.sg/en/things-to-do/attractions/flower-dome.html",
+   "http": "200",
+   "effectiveUrl": "https://www.gardensbythebay.com.sg/en/things-to-do/attractions/flower-dome.html",
+   "bytes": 181511,
+   "sha256": "4bdddb7c48282f46f17aaa9caa7460e4a9f9dbe3d3fdbf5757c01a8e150f006f",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "Flower Dome",
+   "jsTitle": "",
+   "keywordChecked": [
+    "Flower Dome",
+    "admission",
+    "ticket"
+   ],
+   "keywordFound": {
+    "Flower Dome": true,
+    "admission": true,
+    "ticket": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-adpick-20261220-02-kkday-japan-southeast-asia-tickets-tours"
+   ],
+   "checkedAtKst": "2026-12-31 19:35 KST",
+   "error": ""
+  },
+  {
+   "url": "https://www.mandai.com/en/night-safari.html",
+   "http": "200",
+   "effectiveUrl": "https://www.mandai.com/en/night-safari.html",
+   "bytes": 200585,
+   "sha256": "7414d5ae65648b949e39e7d27243556c86815fb7a75b14770d16b4f8cf776f07",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "Night Safari Singapore | Mandai Wildlife Reserve",
+   "jsTitle": "",
+   "keywordChecked": [
+    "Night Safari",
+    "ticket"
+   ],
+   "keywordFound": {
+    "Night Safari": true,
+    "ticket": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-adpick-20261220-02-kkday-japan-southeast-asia-tickets-tours"
+   ],
+   "checkedAtKst": "2026-12-31 19:35 KST",
+   "error": ""
+  },
+  {
+   "url": "https://www.chaophrayaprincess.com/",
+   "http": "200",
+   "effectiveUrl": "https://www.chaophrayaprincess.com/",
+   "bytes": 39443,
+   "sha256": "d6ffcbfd8049ccaa97725572802637d75040b459d9a0f1a6bb2214619e28be2a",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "Chao Phraya Princess Dinner Cruise Thailand - Bangkok Cruise,Thailand",
+   "jsTitle": "",
+   "keywordChecked": [
+    "Chao Phraya Princess",
+    "Dinner Cruise",
+    "Chao Phraya"
+   ],
+   "keywordFound": {
+    "Chao Phraya Princess": true,
+    "Dinner Cruise": true,
+    "Chao Phraya": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "bangkok-hotel-chaophraya-dinner-cruise-th",
+    "bangkok-trip-checklist-hotel-cruise-esim-en",
+    "bangkok-trip-checklist-hotel-cruise-esim-th",
+    "dpick-adpick-20261220-02-kkday-japan-southeast-asia-tickets-tours"
+   ],
+   "checkedAtKst": "2026-12-31 19:35 KST",
+   "error": ""
+  },
+  {
+   "url": "https://osaka-amazing-pass.com/en/",
+   "http": "200",
+   "effectiveUrl": "https://osaka-amazing-pass.com/en/",
+   "bytes": 17222,
+   "sha256": "3a68641db0d4223623af8764874f765c672b90aab8333cb9216a3aca39e1c9e0",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "Allows you entry into approximately 40 sightseeing spots! Allows you one-day free ride on buses and trains! | SURUTTO KANSAI【OSAKA AMAZING PASS】",
+   "jsTitle": "",
+   "keywordChecked": [
+    "OSAKA AMAZING PASS",
+    "sightseeing"
+   ],
+   "keywordFound": {
+    "OSAKA AMAZING PASS": true,
+    "sightseeing": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "dpick-adpick-20261220-02-kkday-japan-southeast-asia-tickets-tours",
+    "osaka-amazing-pass-guide-th"
+   ],
+   "checkedAtKst": "2026-12-31 19:35 KST",
+   "error": ""
+  },
+  {
+   "url": "https://www.royalgrandpalace.th/en/visit/practical-information",
+   "http": "200",
+   "effectiveUrl": "https://www.royalgrandpalace.th/en/visit/practical-information",
+   "bytes": 84750,
+   "sha256": "624267c405c352798c5e0459d6313249d27948320e6bf1dc5049352bdbc5151c",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "Practical Information | The Grand Palace",
+   "jsTitle": "",
+   "keywordChecked": [
+    "Dress Code",
+    "sleeveless",
+    "8:30 AM",
+    "Grand Palace"
+   ],
+   "keywordFound": {
+    "Dress Code": true,
+    "sleeveless": true,
+    "8:30 AM": true,
+    "Grand Palace": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "bangkok-hotel-chaophraya-dinner-cruise-th",
+    "bangkok-trip-checklist-hotel-cruise-esim-en",
+    "bangkok-trip-checklist-hotel-cruise-esim-th"
+   ],
+   "checkedAtKst": "2026-12-31 19:35 KST",
+   "error": ""
+  },
+  {
+   "url": "https://www.royalgrandpalace.th/en/buy-ticket",
+   "http": "200",
+   "effectiveUrl": "https://www.royalgrandpalace.th/en/buy-ticket",
+   "bytes": 77636,
+   "sha256": "734337fdfe0152f2522f79a36898d22cde4606cb769706c3f38618999775eb7b",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "4 Ways to sell tickets | The Grand Palace",
+   "jsTitle": "",
+   "keywordChecked": [
+    "500 Baht",
+    "Wat Phra Kaew",
+    "Grand Palace"
+   ],
+   "keywordFound": {
+    "500 Baht": true,
+    "Wat Phra Kaew": true,
+    "Grand Palace": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "bangkok-hotel-chaophraya-dinner-cruise-th",
+    "bangkok-trip-checklist-hotel-cruise-esim-en",
+    "bangkok-trip-checklist-hotel-cruise-esim-th"
+   ],
+   "checkedAtKst": "2026-12-31 19:35 KST",
+   "error": ""
+  },
+  {
+   "url": "https://www.airalo.com/thailand-esim",
+   "http": "200",
+   "effectiveUrl": "https://www.airalo.com/thailand-esim",
+   "bytes": 663654,
+   "sha256": "0132654bdcb14aad8a37babc10949a092e369a6bc97b5e15a4be10d8b127dd1c",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "Thailand eSIM, from $4.00 USD | World’s first eSIM store · Airalo",
+   "jsTitle": "",
+   "keywordChecked": [
+    "Thailand eSIM",
+    "7 days",
+    "eSIM"
+   ],
+   "keywordFound": {
+    "Thailand eSIM": true,
+    "7 days": true,
+    "eSIM": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "bangkok-hotel-chaophraya-dinner-cruise-th",
+    "bangkok-trip-checklist-hotel-cruise-esim-en",
+    "bangkok-trip-checklist-hotel-cruise-esim-th"
+   ],
+   "checkedAtKst": "2026-12-31 19:35 KST",
+   "error": ""
+  },
+  {
+   "url": "https://osaka-amazing-pass.com/en/howto_about_1day.html",
+   "http": "200",
+   "effectiveUrl": "https://osaka-amazing-pass.com/en/howto_about_1day.html",
+   "bytes": 18671,
+   "sha256": "56c9a401dbe3592cc3995cd35814cad6e7c76bf70043330d999277a7d1e472d1",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "1day/2day | 【OSAKA AMAZING PASS】",
+   "jsTitle": "",
+   "keywordChecked": [
+    "Osaka Metro",
+    "1day",
+    "Unlimited",
+    "3,500"
+   ],
+   "keywordFound": {
+    "Osaka Metro": true,
+    "1day": true,
+    "Unlimited": true,
+    "3,500": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "osaka-amazing-pass-guide-th"
+   ],
+   "checkedAtKst": "2026-12-31 19:35 KST",
+   "error": ""
+  },
+  {
+   "url": "https://www.osakacastle.net/?lang=en",
+   "http": "200",
+   "effectiveUrl": "https://www.osakacastle.net/?lang=en",
+   "bytes": 14139,
+   "sha256": "109405778d0daae7713207ea6aa4c6fe5bc53f40376a8cf3e6d01bb21a4f49a1",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "大阪城天守閣",
+   "jsTitle": "",
+   "keywordChecked": [
+    "大阪城",
+    "天守閣"
+   ],
+   "keywordFound": {
+    "大阪城": true,
+    "天守閣": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "osaka-amazing-pass-guide-th"
+   ],
+   "checkedAtKst": "2026-12-31 19:35 KST",
+   "error": ""
+  },
+  {
+   "url": "https://www.abenoharukas-300.jp/en/observatory/guide.html",
+   "http": "200",
+   "effectiveUrl": "https://www.abenoharukas-300.jp/en/observatory/guide.html",
+   "bytes": 41725,
+   "sha256": "1221664dac5787db53ba95335a24c64f165788fe6a6638e79775306f46aca0ff",
+   "contentType": "html",
+   "pdfPages": null,
+   "htmlTitle": "Facility information | ABENO HARUKAS OBSERVATORY | ABENO HARUKAS",
+   "jsTitle": "",
+   "keywordChecked": [
+    "HARUKAS",
+    "300",
+    "58th",
+    "60th"
+   ],
+   "keywordFound": {
+    "HARUKAS": true,
+    "300": true,
+    "58th": true,
+    "60th": true
+   },
+   "keywordAllFound": true,
+   "articleIds": [
+    "osaka-amazing-pass-guide-th"
+   ],
+   "checkedAtKst": "2026-12-31 19:35 KST",
+   "error": ""
+  }
+ ],
+ "compliance": {
+  "checkedTokens": {
+   "koreanInternalNames": 12,
+   "englishInternalNames": 4,
+   "bannedPress": 41,
+   "bannedKeywords": 10
+  },
+  "results": {
+   "koreanInternalNameHits": 0,
+   "englishInternalNameHits": 0,
+   "forbiddenPressHits": 0,
+   "bannedKeywordHits": 0,
+   "piiHits": 0
+  },
+  "sourceHosts": [
+   "dictionary.cambridge.org",
+   "dictionaryblog.cambridge.org",
+   "isappscience.org",
+   "jongnomaja.kr",
+   "medlineplus.gov",
+   "ods.od.nih.gov",
+   "osaka-amazing-pass.com",
+   "us.trip.com",
+   "www.abenoharukas-300.jp",
+   "www.airalo.com",
+   "www.cambridgeenglish.org",
+   "www.chaophrayaprincess.com",
+   "www.gardensbythebay.com.sg",
+   "www.jongnonoin.or.kr",
+   "www.mandai.com",
+   "www.nhs.uk",
+   "www.osakacastle.net",
+   "www.royalgrandpalace.th",
+   "www.trip.com"
+  ],
+  "publicInstitutionHosts": [
+   "ods.od.nih.gov",
+   "medlineplus.gov",
+   "www.nhs.uk",
+   "www.royalgrandpalace.th"
+  ],
+  "publicOfficialOrgHosts": [
+   "jongnomaja.kr",
+   "www.jongnonoin.or.kr",
+   "www.cambridgeenglish.org",
+   "dictionaryblog.cambridge.org",
+   "dictionary.cambridge.org",
+   "isappscience.org",
+   "www.gardensbythebay.com.sg",
+   "www.mandai.com"
+  ],
+  "corporateOfficialHosts": [
+   "www.trip.com",
+   "us.trip.com",
+   "www.chaophrayaprincess.com",
+   "www.airalo.com",
+   "osaka-amazing-pass.com",
+   "www.osakacastle.net",
+   "www.abenoharukas-300.jp"
+  ],
+  "note": "출처 호스트는 한국 공공·지역 기관(종로구주민소통센터·종로구립 종로노인종합복지관), 해외 공공·공식 기관(미국 NIH ODS·NIH MedlinePlus·영국 NHS·ISAPP·케임브리지 대학출판부 Cambridge English·Cambridge Dictionary·태국 왕실재산국 The Grand Palace·Gardens by the Bay·Mandai Night Safari·오사카 주유패스·오사카성 천수각·아베노 하루카스), 기업·시설 공식 페이지(Trip.com·Chao Phraya Princess·Airalo)만 사용했다. 언론사·커뮤니티·가격비교 도메인 0건이다."
+ },
+ "validation": {
+  "liveArticlesSha256": "a98571689d5c1bb42d70f54cb9b410e2b307a0deca15a6b39b0c42828adfb1ba",
+  "triageBuildSnapshotSha256": "d96da2589f161f51b6a4768f34328b8880ca9cda152cf0e2826aef64e3f36c36",
+  "sameAsTriageSnapshot": false,
+  "selectedWithoutSourcesInLive": true,
+  "selectedAllP2": true,
+  "selectedAllIndex": true,
+  "manifestNote": "data/manifest.json 무변경 — 이 패치는 data/dpick-missing-sources-p2-batch4-20261231.json·.md 두 파일만 추가한다.",
+  "scanPending": false,
+  "scan": {
+   "scope": "작성 JSON·MD 전체(공개 기사 id 슬러그는 검사 전에 <ARTICLE_ID>로 가림)",
+   "koreanInternalNames": {
+    "tokens": 12,
+    "hits": 0
+   },
+   "englishInternalNames": {
+    "tokens": 4,
+    "hits": 0
+   },
+   "forbiddenPress": {
+    "tokens": 41,
+    "hits": 0
+   },
+   "bannedKeywords": {
+    "tokens": 10,
+    "hits": 0
+   },
+   "pii": {
+    "hits": 0
+   },
+   "errors": 0
+  }
+ }
+}
