@@ -147,15 +147,16 @@
 
 | 경로 | JSON HTTP·bytes·sha256 | MD HTTP·bytes·sha256 | 판정 |
 |---|---|---|---|
-| `raw.githubusercontent.com/modu-kr/dpick-assets@c55b243a…` | 200 · 82,847 · `ff3ba64e1944…` | 200 · 21,xxx · `(MD 본문 해시)` | 일치 |
-| `cdn.jsdelivr.net/gh/modu-kr/dpick-assets@c55b243a…` | 200 · 82,847 · `ff3ba64e1944…` | 200 · `(MD)` | 일치 |
-| `cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main` | 200 · 82,847 · `ff3ba64e1944…` | 200 · `(MD)` | 일치 |
-| `modu-kr.github.io/dpick-assets` | 200 · 82,847 · `ff3ba64e1944…` | 200 · `(MD)` | 일치 |
+| `raw.githubusercontent.com/modu-kr/dpick-assets@c55b243a…` | 200 · 82,847 · `ff3ba64e1944…` | 200 · 19,957 · `5e50d401…` | 일치 |
+| `cdn.jsdelivr.net/gh/modu-kr/dpick-assets@c55b243a…` | 200 · 82,847 · `ff3ba64e1944…` | 200 · 19,957 · `5e50d401…` | 일치 |
+| `cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main` | 200 · 82,847 · `ff3ba64e1944…` | 200 · 19,957 · `5e50d401…` | 일치 |
+| `modu-kr.github.io/dpick-assets` | 200 · 82,847 · `ff3ba64e1944…` | 200 · 19,957 · `5e50d401…` | 일치 |
 
 - **v1.1 JSON 전체 SHA-256**: `ff3ba64e194489b5228902da03b7979dbb3c2aa38040539ae1e869f75307a6fc` (82,847 bytes)
+- **v1.1 커밋(`c55b243a`) 시점 MD**: 19,957 bytes · sha256 `5e50d401cab0b7605f44b635a9e9026c9cdd92eca94f9506ce4d1d39385f6ffd` (이후 §7 기록 커밋에서 MD만 갱신, JSON 불변)
 - **v1.0 JSON SHA-256(이력)**: `a6d9936d79b68a5ca82ed2398482a95cbb8b80b2b31c5a501a714067c4d5b3b3` (79,433 bytes)
 - 이 문서(§7 기록 갱신 커밋)에서 MD 해시는 바뀌며(JSON 불변), 최종 MD sha256과 HEAD 커밋 SHA는 납품 보고에 기재.
-- **참고**: GitHub Pages는 커밋 직후 404/구버전이었다가 Pages 빌드 후 200으로 전환됩니다(약 1분 내외). jsDelivr @main은 반영 지연 시 purge 후 재확인.
+- **참고**: GitHub Pages는 커밋 직후 404/구버전이었다가 Pages 빌드 후 200으로 전환됩니다(약 1분 내외). jsDelivr @main은 엣지별 캐시로 구버전이 잠시 남을 수 있어 purge 후 재확인했고, 2027-01-02 04:50 KST 기준 JSON은 전 엣지 최신(`ff3ba64e…`), MD는 purge 후 최신 버전으로 확인됐습니다.
 - **고정 핀 CDN URL (v1.1·뮤즈 이미지 확정·라이브 반영 시 사용 권장)**
   - `https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@c55b243ac3f80696d2a30232ecfbdf05b1f4f180/data/dpick-lifestyle-v2-batch2-20270102.json`
   - `https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@c55b243ac3f80696d2a30232ecfbdf05b1f4f180/data/dpick-lifestyle-v2-batch2-20270102.md`
