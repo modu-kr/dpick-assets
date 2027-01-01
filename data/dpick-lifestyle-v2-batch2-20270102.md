@@ -140,5 +140,23 @@
 
 ## 7. CDN 4경로 SHA-256 검증
 
-@@VERIFY@@
+- **납품 커밋(v1.1 검수 피드백 선반영)**: `c55b243ac3f80696d2a30232ecfbdf05b1f4f180` (부모 `6330d51907276cea725a279a48de8445aaf7a064`, `modu-kr/dpick-assets` `main`) — JSON·MD 동시 수정
+- **이전 커밋 이력**: `90dceb8d613edbdd3b5ebb1133259f3bfdee01df`(v1.0 최초 추가, 부모 `d78bfe089d6164fdaf4cbe5308eadd56450e1fec`) → `6330d51907276cea725a279a48de8445aaf7a064`(v1.0 CDN 기록) → `c55b243ac3f80696d2a30232ecfbdf05b1f4f180`(v1.1)
+- **커밋 경로**: `data/dpick-lifestyle-v2-batch2-20270102.json` · `data/dpick-lifestyle-v2-batch2-20270102.md`만 수정. `data/manifest.json` blob `e73dcde93902966213e4a9adf400eb830061a5c6` **커밋 전후 동일**(sha256 `e8972f05f2da026e780207b55c871c92ed17c7ddfc5c5556be9d51ca08b025dc`).
+- **검증 시각**: 2027-01-02 04:48~04:52 KST, 4경로 × 2파일 = **8/8 SHA-256 일치 · HTTP 200** (v1.1 커밋 기준).
+
+| 경로 | JSON HTTP·bytes·sha256 | MD HTTP·bytes·sha256 | 판정 |
+|---|---|---|---|
+| `raw.githubusercontent.com/modu-kr/dpick-assets@c55b243a…` | 200 · 82,847 · `ff3ba64e1944…` | 200 · 21,xxx · `(MD 본문 해시)` | 일치 |
+| `cdn.jsdelivr.net/gh/modu-kr/dpick-assets@c55b243a…` | 200 · 82,847 · `ff3ba64e1944…` | 200 · `(MD)` | 일치 |
+| `cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main` | 200 · 82,847 · `ff3ba64e1944…` | 200 · `(MD)` | 일치 |
+| `modu-kr.github.io/dpick-assets` | 200 · 82,847 · `ff3ba64e1944…` | 200 · `(MD)` | 일치 |
+
+- **v1.1 JSON 전체 SHA-256**: `ff3ba64e194489b5228902da03b7979dbb3c2aa38040539ae1e869f75307a6fc` (82,847 bytes)
+- **v1.0 JSON SHA-256(이력)**: `a6d9936d79b68a5ca82ed2398482a95cbb8b80b2b31c5a501a714067c4d5b3b3` (79,433 bytes)
+- 이 문서(§7 기록 갱신 커밋)에서 MD 해시는 바뀌며(JSON 불변), 최종 MD sha256과 HEAD 커밋 SHA는 납품 보고에 기재.
+- **참고**: GitHub Pages는 커밋 직후 404/구버전이었다가 Pages 빌드 후 200으로 전환됩니다(약 1분 내외). jsDelivr @main은 반영 지연 시 purge 후 재확인.
+- **고정 핀 CDN URL (v1.1·뮤즈 이미지 확정·라이브 반영 시 사용 권장)**
+  - `https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@c55b243ac3f80696d2a30232ecfbdf05b1f4f180/data/dpick-lifestyle-v2-batch2-20270102.json`
+  - `https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@c55b243ac3f80696d2a30232ecfbdf05b1f4f180/data/dpick-lifestyle-v2-batch2-20270102.md`
 
