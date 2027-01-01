@@ -1,0 +1,270 @@
+{
+  "project": "디픽넷 놀이터 숨은그림찾기 랜덤 풀 전환 — 투명 누끼 소품 4차 10종(캠핑 5 + 스포츠 5)",
+  "patchId": "dpick-hidden-props-batch4-20270101",
+  "generatedAt": "2027-01-01T13:58:39+09:00",
+  "generatedBy": "DPick.net Editorial",
+  "staging": true,
+  "batch": "batch4",
+  "count": 10,
+  "task": "DP-20261231-79",
+  "basedOn": {
+    "repo": "modu-kr/dpick-assets",
+    "branch": "main",
+    "note": "숨은그림찾기 랜덤 풀용 투명 누끼 소품 4차분(캠핑 5 + 스포츠 5). 추가 전용 스테이징이며 data/manifest.json과 라이브 dpick.net 게임 파일은 수정하지 않았다."
+  },
+  "paths": {
+    "baseDir": "assets/playground/hidden-props/batch4/",
+    "meta": "data/dpick-hidden-props-batch4-20270101.json"
+  },
+  "imageCommitSha": "d095a0fd0698e1d37aca509179135b49ba858dbb",
+  "cdnBases": {
+    "pinnedJsdelivr": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@d095a0fd0698e1d37aca509179135b49ba858dbb/assets/playground/hidden-props/batch4/",
+    "pinnedRaw": "https://raw.githubusercontent.com/modu-kr/dpick-assets/d095a0fd0698e1d37aca509179135b49ba858dbb/assets/playground/hidden-props/batch4/",
+    "mainJsdelivr": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/playground/hidden-props/batch4/",
+    "mainRaw": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/assets/playground/hidden-props/batch4/"
+  },
+  "spec": {
+    "format": "PNG RGBA 8-bit, straight (non-premultiplied) alpha",
+    "size": "512x512 정사각, 오브젝트 타이트 크롭 후 최장변 410px(각 변 10% 여백) 중앙 배치",
+    "background": "투명(alpha 0). 배경 제거는 흰 배경(#FFFFFF) 스튜디오 원본 생성 → isnet-general-use 매팅 → alpha 정리(0.18 이하 잔shadow 제거, 0.82 이상 불투명) → 경계색 디컨태미네이션(인접 불투명 내부색) → 프리멀티플라이드 LANCZOS 다운스케일",
+    "contentRules": "단일 사물·명확한 실루엣, 텍스트·로고·워터마크 0건, 칫솔류·일반 공류 0건",
+    "alphaCoverage": "512x512 캔버스에서 alpha>=128 픽셀 비율(0~1)"
+  },
+  "verification": {
+    "visualInspection": "체커보드/어두운 배경/밝은 배경 접촉시트 + 2x 확대 육안 10/10 검수 완료(흰 테두리 잔상·구멍·절단·문자·로고 0건)",
+    "manifestUntouched": true,
+    "manifestBlobShaBeforeAfter": "e73dcde93902966213e4a9adf400eb830061a5c6"
+  },
+  "items": [
+    {
+      "order": 1,
+      "id": "camping-01-brass-lantern",
+      "category": "camping",
+      "categoryKo": "캠핑",
+      "labelKo": "황동 랜턴",
+      "labelEn": "Brass Lantern",
+      "path": "assets/playground/hidden-props/batch4/camping-01-brass-lantern.png",
+      "width": 512,
+      "height": 512,
+      "sha256": "a0d97b03738b8ce6c5fc2090ec4df235dc5bb026716be9f9fc46991d2d3facff",
+      "bytes": 120008,
+      "alphaCoverage": 0.162,
+      "cdnPinned": {
+        "jsdelivr": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@d095a0fd0698e1d37aca509179135b49ba858dbb/assets/playground/hidden-props/batch4/camping-01-brass-lantern.png",
+        "raw": "https://raw.githubusercontent.com/modu-kr/dpick-assets/d095a0fd0698e1d37aca509179135b49ba858dbb/assets/playground/hidden-props/batch4/camping-01-brass-lantern.png"
+      },
+      "cdnMain": {
+        "jsdelivr": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/playground/hidden-props/batch4/camping-01-brass-lantern.png",
+        "raw": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/assets/playground/hidden-props/batch4/camping-01-brass-lantern.png"
+      },
+      "imageCommitSha": "d095a0fd0698e1d37aca509179135b49ba858dbb"
+    },
+    {
+      "order": 2,
+      "id": "camping-02-folding-steel-cup",
+      "category": "camping",
+      "categoryKo": "캠핑",
+      "labelKo": "접이식 스테인리스 컵",
+      "labelEn": "Folding Stainless Steel Cup",
+      "path": "assets/playground/hidden-props/batch4/camping-02-folding-steel-cup.png",
+      "width": 512,
+      "height": 512,
+      "sha256": "20f279a051ee269870649516874a62325841138545385eec0e32b08721f5ba01",
+      "bytes": 187144,
+      "alphaCoverage": 0.3428,
+      "cdnPinned": {
+        "jsdelivr": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@d095a0fd0698e1d37aca509179135b49ba858dbb/assets/playground/hidden-props/batch4/camping-02-folding-steel-cup.png",
+        "raw": "https://raw.githubusercontent.com/modu-kr/dpick-assets/d095a0fd0698e1d37aca509179135b49ba858dbb/assets/playground/hidden-props/batch4/camping-02-folding-steel-cup.png"
+      },
+      "cdnMain": {
+        "jsdelivr": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/playground/hidden-props/batch4/camping-02-folding-steel-cup.png",
+        "raw": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/assets/playground/hidden-props/batch4/camping-02-folding-steel-cup.png"
+      },
+      "imageCommitSha": "d095a0fd0698e1d37aca509179135b49ba858dbb"
+    },
+    {
+      "order": 3,
+      "id": "camping-03-red-thermos",
+      "category": "camping",
+      "categoryKo": "캠핑",
+      "labelKo": "빨간 보온병",
+      "labelEn": "Red Thermos",
+      "path": "assets/playground/hidden-props/batch4/camping-03-red-thermos.png",
+      "width": 512,
+      "height": 512,
+      "sha256": "7477b7ae8ec90eb931a5df8047eadc42148cc40f96fb87156fd4becf721d369e",
+      "bytes": 92526,
+      "alphaCoverage": 0.1909,
+      "cdnPinned": {
+        "jsdelivr": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@d095a0fd0698e1d37aca509179135b49ba858dbb/assets/playground/hidden-props/batch4/camping-03-red-thermos.png",
+        "raw": "https://raw.githubusercontent.com/modu-kr/dpick-assets/d095a0fd0698e1d37aca509179135b49ba858dbb/assets/playground/hidden-props/batch4/camping-03-red-thermos.png"
+      },
+      "cdnMain": {
+        "jsdelivr": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/playground/hidden-props/batch4/camping-03-red-thermos.png",
+        "raw": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/assets/playground/hidden-props/batch4/camping-03-red-thermos.png"
+      },
+      "imageCommitSha": "d095a0fd0698e1d37aca509179135b49ba858dbb"
+    },
+    {
+      "order": 4,
+      "id": "camping-04-blue-carabiner",
+      "category": "camping",
+      "categoryKo": "캠핑",
+      "labelKo": "파란 카라비너",
+      "labelEn": "Blue Carabiner",
+      "path": "assets/playground/hidden-props/batch4/camping-04-blue-carabiner.png",
+      "width": 512,
+      "height": 512,
+      "sha256": "8e8e96e1560d2adfaf597b3fbc37214b313babc8efaf8ae7298daa139791b52c",
+      "bytes": 124025,
+      "alphaCoverage": 0.1726,
+      "cdnPinned": {
+        "jsdelivr": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@d095a0fd0698e1d37aca509179135b49ba858dbb/assets/playground/hidden-props/batch4/camping-04-blue-carabiner.png",
+        "raw": "https://raw.githubusercontent.com/modu-kr/dpick-assets/d095a0fd0698e1d37aca509179135b49ba858dbb/assets/playground/hidden-props/batch4/camping-04-blue-carabiner.png"
+      },
+      "cdnMain": {
+        "jsdelivr": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/playground/hidden-props/batch4/camping-04-blue-carabiner.png",
+        "raw": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/assets/playground/hidden-props/batch4/camping-04-blue-carabiner.png"
+      },
+      "imageCommitSha": "d095a0fd0698e1d37aca509179135b49ba858dbb"
+    },
+    {
+      "order": 5,
+      "id": "camping-05-brass-whistle",
+      "category": "camping",
+      "categoryKo": "캠핑",
+      "labelKo": "황동 호루라기",
+      "labelEn": "Brass Whistle",
+      "path": "assets/playground/hidden-props/batch4/camping-05-brass-whistle.png",
+      "width": 512,
+      "height": 512,
+      "sha256": "440e1892682d55bea122d1f563830e587e814452ebeec835606290b9e4fb4f30",
+      "bytes": 153994,
+      "alphaCoverage": 0.2587,
+      "cdnPinned": {
+        "jsdelivr": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@d095a0fd0698e1d37aca509179135b49ba858dbb/assets/playground/hidden-props/batch4/camping-05-brass-whistle.png",
+        "raw": "https://raw.githubusercontent.com/modu-kr/dpick-assets/d095a0fd0698e1d37aca509179135b49ba858dbb/assets/playground/hidden-props/batch4/camping-05-brass-whistle.png"
+      },
+      "cdnMain": {
+        "jsdelivr": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/playground/hidden-props/batch4/camping-05-brass-whistle.png",
+        "raw": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/assets/playground/hidden-props/batch4/camping-05-brass-whistle.png"
+      },
+      "imageCommitSha": "d095a0fd0698e1d37aca509179135b49ba858dbb"
+    },
+    {
+      "order": 6,
+      "id": "sports-01-badminton-shuttlecock",
+      "category": "sports",
+      "categoryKo": "스포츠",
+      "labelKo": "배드민턴 셔틀콕",
+      "labelEn": "Badminton Shuttlecock",
+      "path": "assets/playground/hidden-props/batch4/sports-01-badminton-shuttlecock.png",
+      "width": 512,
+      "height": 512,
+      "sha256": "7500c3205b0b4b058108e3fc275b1d71282939744b384b86dce1c3ce246f0f37",
+      "bytes": 162612,
+      "alphaCoverage": 0.3149,
+      "cdnPinned": {
+        "jsdelivr": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@d095a0fd0698e1d37aca509179135b49ba858dbb/assets/playground/hidden-props/batch4/sports-01-badminton-shuttlecock.png",
+        "raw": "https://raw.githubusercontent.com/modu-kr/dpick-assets/d095a0fd0698e1d37aca509179135b49ba858dbb/assets/playground/hidden-props/batch4/sports-01-badminton-shuttlecock.png"
+      },
+      "cdnMain": {
+        "jsdelivr": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/playground/hidden-props/batch4/sports-01-badminton-shuttlecock.png",
+        "raw": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/assets/playground/hidden-props/batch4/sports-01-badminton-shuttlecock.png"
+      },
+      "imageCommitSha": "d095a0fd0698e1d37aca509179135b49ba858dbb"
+    },
+    {
+      "order": 7,
+      "id": "sports-02-pingpong-paddle",
+      "category": "sports",
+      "categoryKo": "스포츠",
+      "labelKo": "탁구 라켓",
+      "labelEn": "Ping Pong Paddle",
+      "path": "assets/playground/hidden-props/batch4/sports-02-pingpong-paddle.png",
+      "width": 512,
+      "height": 512,
+      "sha256": "cfa66c1794f2917f95cdf807f72ee70241c9da2f9ad72728c55ff83822563bdd",
+      "bytes": 101913,
+      "alphaCoverage": 0.199,
+      "cdnPinned": {
+        "jsdelivr": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@d095a0fd0698e1d37aca509179135b49ba858dbb/assets/playground/hidden-props/batch4/sports-02-pingpong-paddle.png",
+        "raw": "https://raw.githubusercontent.com/modu-kr/dpick-assets/d095a0fd0698e1d37aca509179135b49ba858dbb/assets/playground/hidden-props/batch4/sports-02-pingpong-paddle.png"
+      },
+      "cdnMain": {
+        "jsdelivr": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/playground/hidden-props/batch4/sports-02-pingpong-paddle.png",
+        "raw": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/assets/playground/hidden-props/batch4/sports-02-pingpong-paddle.png"
+      },
+      "imageCommitSha": "d095a0fd0698e1d37aca509179135b49ba858dbb"
+    },
+    {
+      "order": 8,
+      "id": "sports-03-silver-stopwatch",
+      "category": "sports",
+      "categoryKo": "스포츠",
+      "labelKo": "은색 스톱워치",
+      "labelEn": "Silver Stopwatch",
+      "path": "assets/playground/hidden-props/batch4/sports-03-silver-stopwatch.png",
+      "width": 512,
+      "height": 512,
+      "sha256": "6d8c97eb19f68a6f6875aa1f412e3116e56ef3a80141eb7b1403235437cec3e9",
+      "bytes": 168059,
+      "alphaCoverage": 0.3175,
+      "cdnPinned": {
+        "jsdelivr": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@d095a0fd0698e1d37aca509179135b49ba858dbb/assets/playground/hidden-props/batch4/sports-03-silver-stopwatch.png",
+        "raw": "https://raw.githubusercontent.com/modu-kr/dpick-assets/d095a0fd0698e1d37aca509179135b49ba858dbb/assets/playground/hidden-props/batch4/sports-03-silver-stopwatch.png"
+      },
+      "cdnMain": {
+        "jsdelivr": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/playground/hidden-props/batch4/sports-03-silver-stopwatch.png",
+        "raw": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/assets/playground/hidden-props/batch4/sports-03-silver-stopwatch.png"
+      },
+      "imageCommitSha": "d095a0fd0698e1d37aca509179135b49ba858dbb"
+    },
+    {
+      "order": 9,
+      "id": "sports-04-red-referee-whistle",
+      "category": "sports",
+      "categoryKo": "스포츠",
+      "labelKo": "빨간 심판 호각",
+      "labelEn": "Red Referee Whistle",
+      "path": "assets/playground/hidden-props/batch4/sports-04-red-referee-whistle.png",
+      "width": 512,
+      "height": 512,
+      "sha256": "929fa781833b8d7b0311eaee8786b726d21d389df6f568a20f2809b30b2a230b",
+      "bytes": 135748,
+      "alphaCoverage": 0.256,
+      "cdnPinned": {
+        "jsdelivr": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@d095a0fd0698e1d37aca509179135b49ba858dbb/assets/playground/hidden-props/batch4/sports-04-red-referee-whistle.png",
+        "raw": "https://raw.githubusercontent.com/modu-kr/dpick-assets/d095a0fd0698e1d37aca509179135b49ba858dbb/assets/playground/hidden-props/batch4/sports-04-red-referee-whistle.png"
+      },
+      "cdnMain": {
+        "jsdelivr": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/playground/hidden-props/batch4/sports-04-red-referee-whistle.png",
+        "raw": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/assets/playground/hidden-props/batch4/sports-04-red-referee-whistle.png"
+      },
+      "imageCommitSha": "d095a0fd0698e1d37aca509179135b49ba858dbb"
+    },
+    {
+      "order": 10,
+      "id": "sports-05-mini-skateboard",
+      "category": "sports",
+      "categoryKo": "스포츠",
+      "labelKo": "스케이트보드 미니어처",
+      "labelEn": "Mini Skateboard",
+      "path": "assets/playground/hidden-props/batch4/sports-05-mini-skateboard.png",
+      "width": 512,
+      "height": 512,
+      "sha256": "481d6d989b4c459c40da0d50614ff25f451e82c2f4d923bd108faa7eee715657",
+      "bytes": 89177,
+      "alphaCoverage": 0.1226,
+      "cdnPinned": {
+        "jsdelivr": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@d095a0fd0698e1d37aca509179135b49ba858dbb/assets/playground/hidden-props/batch4/sports-05-mini-skateboard.png",
+        "raw": "https://raw.githubusercontent.com/modu-kr/dpick-assets/d095a0fd0698e1d37aca509179135b49ba858dbb/assets/playground/hidden-props/batch4/sports-05-mini-skateboard.png"
+      },
+      "cdnMain": {
+        "jsdelivr": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/playground/hidden-props/batch4/sports-05-mini-skateboard.png",
+        "raw": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/assets/playground/hidden-props/batch4/sports-05-mini-skateboard.png"
+      },
+      "imageCommitSha": "d095a0fd0698e1d37aca509179135b49ba858dbb"
+    }
+  ]
+}
