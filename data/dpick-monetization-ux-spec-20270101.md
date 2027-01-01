@@ -1,7 +1,7 @@
-# 디픽넷 수익화 전환 UX 스펙 — 고의도 계산기 26종·영문 40종·새해 가이드·허브 7곳 복붙 패치 (2027-01-01 · v1.1.0)
+# 디픽넷 수익화 전환 UX 스펙 — 고의도 계산기 26종·영문 40종·새해 가이드·허브 7곳 복붙 패치 (2027-01-01 · v1.2.0)
 
-- **버전**: `v1.1.0` (초판 `v1.0.0` 수정 반영 · 기준 커밋 `20b798a87795777a653f3bb1f3515bc040b92cc2`)
-- **수정 시각**: 2027-01-01 13:20 KST · **수정 근거**: 독립 교차검수 (2027-01-01 08:59~09:30 KST (읽기 전용 공개 HTTP GET))
+- **버전**: `v1.2.0` (초판 `v1.0.0` → `v1.1.0` → `v1.2.0` 수정 반영 · 기준 커밋 `e85bb6bfcf1af527941fb6e49bb8bd4a1c178c8f`)
+- **수정 시각**: 2027-01-01 14:25 KST · **수정 근거**: 독립 교차검수(재검수) (2027-01-01 13:56~14:05 KST (읽기 전용 공개 HTTP GET) · R-19 본문 문장 라이브 재확인 14:15~14:25 KST)
 - **성격**: 스테이징 스펙(추가·수정 전용). 라이브 사이트(dpick.net)·`data/articles.json`·`data/manifest.json` 무변경.
 - **기준 스냅샷**: 2027-01-01 05:03~05:12 KST 라이브 읽기 전용 실측 · 자산 버전 `v=20261230a193`
 - **항목 수**: 20개 (P0 5 · P1 8 · P2 7) · 상태: open 13, decision 1, info 6
@@ -9,7 +9,7 @@
 - **적용 전 확인**: 각 항목 `before`가 현재 라이브/생성기와 다르면 그 항목만 건너뛰고 보고한다.
 - **수익 누수**: 15건(LEAK-01~LEAK-15) → 항목 매핑은 1장 표.
 
-## 0-A. v1.1.0 수정 반영 내역 — 독립 교차검수 18건 전량 반영
+## 0-A. v1.2.0 수정 반영 내역 — 독립 교차검수 재검수 7건 반영 (누적 R-01~R-25)
 
 | ID | 심각도 | 관련 항목 | 반영 내용 |
 |---|---|---|---|
@@ -31,8 +31,15 @@
 | R-16 | P3 | P1-05 | 국문 CTA '온라인 할인가 보기' → '온라인 요금 보기'(중립 표현). 기존 korea-transport·start-korea 라벨 통일은 별건 권장으로 기록. |
 | R-17 | P3 | P0-01 | '하단 내비 없다' → 레거시 8종에도 bottom-nav 5탭은 있고, 없는 것은 art-foot(계산기 전체 보기/홈으로 버튼) 블록으로 정정. |
 | R-18 | P3 | P2-03, P2-05, baseline | 보충 확인 반영: /muse 200, /en/calc/living-cost 200(109,908 B), 라이브 articles.json 448편(스냅샷 447 + 2027-01-01 08:52 KST 신규 1편). |
+| R-19 | P1 | P0-05, P1-05, P2-04 | 4페이지 본문에 남은 '제휴 링크 없음' 문장 6개를 2027-01-01 14:15~14:19 KST 라이브 HTML에서 직접 확인·인용하고 P0-05 ④·P1-05 ③에 변경 전→후 교체 문장으로 추가(상단 #artDisclosure 교체와 같은 배포). 실측 위치: incheon ko/en 각 1=section.art-cautions 마지막 li, korea-travel-insurance ko/en 각 2=div.orig-points 마지막 li 1 + section.art-cautions 마지막 li 1(검수 리포트는 6문장을 모두 art-cautions로 적었으나 insurance 2문장은 orig-points 쪽). 검증 grep을 #artDisclosure 스코프·문장 단위로 한정. P2-04에도 본문 2곳 교체 명시. |
+| R-20 | P3 | P0-02 | 스크립트 17페이지(표준 15+mp 2) 중 #calcNext 실제 렌더는 16페이지(esim-data는 CALC_NEXT 미등재) — after② 라벨·apply·acceptance를 '16/17(esim-data 제외)'로 정정, evidence에 scriptPages·calcNextRenderPages 추가. |
+| R-21 | P3 | P1-01 | 교체 링크 7개 중 축약·의역 4개(minwage·unit-price·year-end-refund 2편)의 라벨을 라이브 h1 제목 그대로 교체(2027-01-01 14:19 KST 7/7 일치 재확인). acceptance 근거 보강. |
+| R-22 | P3 | P0-01 | '같은 링크 표' 표현을 '같은 링크 집합'으로 정정하고 실측을 붙임 — 링크·라벨은 8/8 동일, 순서는 7/8종에서 NEXT와 다름(gift-tax만 동일 순서. 검수 리포트의 6/8·dday 일치 표기보다 1종 많음). 링크·스니펫 변경 없음. |
+| R-23 | P3 | P1-03 | P1-03 after① 스니펫에 기존 Related calculators와 같은 h2.art-section-title(아이콘 #i-doc) + div.mp-related-list 래퍼 추가(라이브 /en/calc/paycheck-take-home 구조·아이콘 실재 확인). |
+| R-24 | P3 | P0-05 | 초대 링크만 새로 붙는 6페이지(esim-korea·korea-transport·start-korea ko/en)의 #artDisclosure는 현행 '제휴 마케팅 링크' 문구 유지 — 초대 고지는 aside 안 링크 앞 배지+티켓 문장으로 별도 고지됨을 compliance·P0-05 apply·policyCheck에 명시(표현 통일은 다음 배포 선택). |
+| R-25 | P3 | P1-05 | P1-05 before①의 /en/incheon-airport-to-seoul 인용을 라이브 영문 h2(class=art-h 'AREX Express vs all-stop train — differences and tickets')와 영문 문단으로 교체(국문 h2 인용 제거). |
 
-> 교차검수 요약: P0 2 · P1 2 · P2 3 · P3 11 = 18건, 전량 반영. 공개 문서 표기는 "독립 교차검수"로 통일.
+> 교차검수 요약: v1.1.0 반영 18건(R-01~R-18)은 전량 해소 판정 · v1.2.0 재검수 반영 P0 0 · P1 1 · P2 0 · P3 6 = 7건. 공개 문서 표기는 "독립 교차검수"로 통일.
 
 ## 0. 기준 스냅샷
 
@@ -46,6 +53,7 @@
 | 새해 가이드 3편 | `data/dpick-newyear-guides-20270101.json` 스테이징만 존재 · 라이브 404 |
 | 초대 랜딩 | 랜딩 4개(코드 문자열 노출 0) · 본문(/main) 링크 보유 11페이지(랜딩+SPA 셸 6곳) · 계산기·가이드 0 · 본문 밖 전역 링크: 푸터 /pickle 1 + 드로어 초대 2 · 기사 2편 코드 노출 위반 |
 | 교차검수 보충 확인 | /muse 200 · /en/calc/living-cost 200(109,908 B) · 라이브 articles.json 448편(스냅샷 447 + 08:52 KST 신규 1편) |
+| v1.2.0 재검수 확인(14:15~14:25 KST) | 본문 '제휴 링크 없음' 문장 6개 확인(incheon ko/en 각 1 · insurance ko/en 각 2, 위치 見 compliance) · 링크 글 제목 h1 7/7 일치 · /en/incheon h2 영문 · /en/calc/paycheck-take-home mp-related 래퍼(h2+div.mp-related-list) · /en/* noindex 등 라이브 드리프트 메모 |
 
 ### 계산기 26종 실측 매트릭스
 
@@ -174,7 +182,7 @@ body.ads-active .ad-slot{display:block}
 </style>
 ```
 
-2. ② 페이지 끝: disclaimer 뒤, hub-banner 앞에 '함께 보면 좋은 글' + 광고 슬롯 삽입. 아래 '다음 단계' 블록은 P0-02의 CALC_NEXT와 같은 링크
+2. ② 페이지 끝: disclaimer 뒤, hub-banner 앞에 '함께 보면 좋은 글' + 광고 슬롯 삽입. 아래 '다음 단계' 블록은 P0-02의 CALC_NEXT와 같은 링크 집합(링크·라벨 8/8 동일, 순서는 7/8종에서 NEXT와 다름 — gift-tax만 동일 순서, R-22)
 
 ```html
     </div>
@@ -228,7 +236,7 @@ body.ads-active .ad-slot{display:block}
 </script>
 ```
 
-4. ④ 페이지별 '함께 보면 좋은 글' 링크(8종 전부) — 기존 .sec/.chips/.chip 클래스 재사용, 새 CSS 불필요. /calc/rent-conversion·/calc/dday 2종은 아래 ⑤ 초대 카드+고지도 함께 넣는다(초대 7/7 배달)
+4. ④ 페이지별 '함께 보면 좋은 글' 링크(8종 전부) — 기존 .sec/.chips/.chip 클래스 재사용, 새 CSS 불필요. /calc/rent-conversion·/calc/dday 2종은 아래 ⑤ 초대 카드+고지도 함께 넣는다(초대 7/7 배달) — 링크 집합·라벨은 P0-02 NEXT와 8/8 동일하고 순서만 7/8종에서 다르다(기능 영향 없음, R-22)
 
 ```json
 {
@@ -357,7 +365,7 @@ body.ads-active .ad-slot{display:block}
 
 - **적용**: 8개 레거시 계산기 템플릿 생성기에 ①~⑤를 반영해 재빌드. 페이지별 data-game 값(calc-rent-conversion … calc-dday)과 ④의 링크 표만 치환한다. ⑤ 초대 카드+대가성 고지는 /calc/rent-conversion·/calc/dday 2종에만 넣는다(calc-next.js를 붙이지 않는 레거시라 정적 블록으로 배달 — P0-02 calc-next.js의 invite 블록과 같은 문구·순서, 초대 7/7). ③ 렌더 스크립트는 이 페이지들의 config.js가 defer라 파싱 중 실행하면 window.DPICK_CONFIG가 없으므로 반드시 DOMContentLoaded 이후에 실행한다. article.js는 이 8종에 추가하지 않는다(article.js는 app.css의 .ali-block 등 스타일과 전역 동작을 전제하므로 인라인 CSS·스크립트가 부작용이 적다).
 - **검증**: `for c in rent-conversion gift-tax medical-bill electricity annual-leave housing-score customs-duty dday; do curl -s https://dpick.net/calc/$c | grep -c 'id="articleAdSlot"'; done  # 8/8 각 1` / `curl -s https://dpick.net/calc/rent-conversion | grep -c 'dp-adslot-css'  # 1` / `curl -s https://dpick.net/calc/rent-conversion | grep -c '함께 보면 좋은 글'  # >=1` / `for c in rent-conversion dday; do curl -s https://dpick.net/calc/$c | grep -c '/pickle/fcn9p2ht3qdn'; done  # 각 1 (⑤ 초대 카드)` / `for c in rent-conversion dday; do curl -s https://dpick.net/calc/$c | grep -c 'calc-next-disc'; done  # 각 1 (⑤ 고지 문단)` / `# 승인 시뮬레이션(브라우저 콘솔·10페이지 공통): DPICK_CONFIG.adsense.slots.article 에 값을 채워 새로고침 → 이 8종 각각` / `#   document.querySelectorAll('#articleAdSlot ins.adsbygoogle').length === 1 && document.body.classList.contains('ads-active')  (DOMContentLoaded 이후 렌더 확인)`
-- **수용 기준**: 8/8 페이지 200 · articleAdSlot 1 · 광고 CSS 1 · 함께 보면 좋은 글 1 · hub-banner 유지 · 승인 시뮬레이션(slots.article 값 주입)에서 8/8 ins.adsbygoogle 1 · 초대 카드 rent-conversion·dday 각 1(고지 문단이 링크 앞) · 모바일 360px에서 레이아웃 깨짐 0(스크린샷 확인).
+- **수용 기준**: 8/8 페이지 200 · articleAdSlot 1 · 광고 CSS 1 · 함께 보면 좋은 글 1 · hub-banner 유지 · 승인 시뮬레이션(slots.article 값 주입)에서 8/8 ins.adsbygoogle 1 · 초대 카드 rent-conversion·dday 각 1(고지 문단이 링크 앞) · 모바일 360px에서 레이아웃 깨짐 0(스크린샷 확인). 링크 집합·라벨은 P0-02 NEXT와 동일(세 링크의 순서는 페이지별로 다를 수 있음).
 - **정책 체크**: 광고 박스에 'Sponsored' 라벨 유지 · 광고 클릭을 유도하는 문구 없음 · '최저…' 가격 최상급 표현 0 · 초대(제휴) 링크는 경로만 사용 · '제휴 링크' 배지+고지 문장이 링크 앞(rent-conversion·dday)
 - **연관 항목**: P1-01, P1-04
 
@@ -368,7 +376,7 @@ body.ads-active .ad-slot{display:block}
 - **분류**: result-cta / internal-link
 - **대상**: `/calc/salary`, `/calc/minwage`, `/calc/unemployment`, `/calc/severance`, `/calc/rent-conversion`, `/calc/card`, `/calc/year-end-refund`, `/calc/unit-price`
 - **영향 파일**: assets/js/calc-next.js (신규) / assets/css/app.css (선택: .calc-next 2줄) / 계산기 페이지 26종 공통 템플릿(<script defer>)
-- **실측 증거**: `{"resultLinksAnyCalc": {"esim-data": 3, "others": 0}, "browserCheck": {"url": "/calc/salary", "resultId": "sl-result", "resultLinks": 0, "calcMonetize": 0}, "spaModalHasCalcMonetize": true, "sampleRelated": {"salary": [["/calc/minwage", "최저시급·주휴수당 계산기"], ["/calc/card", "연말정산 카드 공제 계산기"], ["/calc/year-end-refund", "연말정산 환급액 계산기"]]}}`
+- **실측 증거**: `{"resultLinksAnyCalc": {"esim-data": 3, "others": 0}, "browserCheck": {"url": "/calc/salary", "resultId": "sl-result", "resultLinks": 0, "calcMonetize": 0}, "spaModalHasCalcMonetize": true, "sampleRelated": {"salary": [["/calc/minwage", "최저시급·주휴수당 계산기"], ["/calc/card", "연말정산 카드 공제 계산기"], ["/calc/year-end-refund", "연말정산 환급액 계산기"]]}, "scriptPages": 17, "calcNextRenderPages": 16, "calcNextNotRendered": ["esim-data"]}`
 
 **진단**
 
@@ -856,7 +864,7 @@ body.ads-active .ad-slot{display:block}
 </section>
 ```
 
-3. ③ 공통 템플릿에 <script defer> 1줄 추가 (표준 15종 + mp계산기 2종·living-cost 제외 26→17 페이지. 레거시 8종은 P0-01의 정적 블록으로 처리)
+3. ③ 공통 템플릿에 <script defer> 1줄 추가 (표준 15종 + mp계산기 2종 = 17페이지. 이 중 #calcNext 블록이 실제로 렌더되는 것은 16페이지 — esim-data는 CALC_NEXT 미등재라 스크립트는 붙어도 블록이 생성되지 않는다. living-cost 제외. 레거시 8종은 P0-01의 정적 블록으로 처리)
 
 ```html
 <script defer src="/assets/js/calc-next.js?v=20270101a"></script>
@@ -870,9 +878,9 @@ body.ads-active .ad-slot{display:block}
 .calc-next .calc-seo-chips{margin-top:0}
 ```
 
-- **적용**: ① 파일 추가 → ②(생성 예시 확인) → ③ 템플릿 <script defer>(config.js·article.js 뒤, calculators.js 앞뒤 무관) → 재빌드. CALC_NEXT 매핑 24종은 부록 A와 같고, esim-data는 결과 안에 이미 제휴 CTA+가이드 2링크가 있어 제외한다. invite:true 7종 중 표준 템플릿 5종(salary·minwage·unemployment·severance·year-end-refund)에만 초대 카드 링크와 고지 문장을 붙인다. 레거시 2종(rent-conversion·dday)은 이 스크립트를 로드하지 않으므로 P0-01 ④⑤의 정적 블록이 같은 문구·순서로 배달한다(초대 7/7). 대가성 고지 문단은 '제휴 링크' 배지 + 13px 본문 색 + '디픽넷(링크 주인)' 명시 문구를 쓴다. 링크는 모두 라이브 200 확인(2027-01-01 05:15 KST, 교체 링크는 v1.1.0에서 재확인).
+- **적용**: ① 파일 추가 → ②(생성 예시 확인) → ③ 템플릿 <script defer>(config.js·article.js 뒤, calculators.js 앞뒤 무관) → 재빌드. CALC_NEXT 매핑 24종은 부록 A와 같고, esim-data는 결과 안에 이미 제휴 CTA+가이드 2링크가 있어 제외한다. invite:true 7종 중 표준 템플릿 5종(salary·minwage·unemployment·severance·year-end-refund)에만 초대 카드 링크와 고지 문장을 붙인다. 레거시 2종(rent-conversion·dday)은 이 스크립트를 로드하지 않으므로 P0-01 ④⑤의 정적 블록이 같은 문구·순서로 배달한다(초대 7/7). 대가성 고지 문단은 '제휴 링크' 배지 + 13px 본문 색 + '디픽넷(링크 주인)' 명시 문구를 쓴다. 링크는 모두 라이브 200 확인(2027-01-01 05:15 KST, 교체 링크는 v1.1.0에서 재확인). 스크립트는 17페이지(표준 15+mp 2)에 붙지만 esim-data는 CALC_NEXT에 없어 블록이 생성되지 않으므로 실제 렌더는 16페이지다(R-20).
 - **검증**: `curl -s https://dpick.net/calc/salary | grep -c 'calc-next.js'  # 1` / `curl -sI https://dpick.net/assets/js/calc-next.js?v=20270101a | head -1  # 200` / `# 브라우저에서 /calc/salary 열고: document.querySelectorAll('#calcNext a').length  # 4 (링크3+초대1)` / `# /calc/salary 결과 직후 블록 노출·모바일 1열 확인` / `for c in rent-conversion dday; do curl -s https://dpick.net/calc/$c | grep -c '/pickle/fcn9p2ht3qdn'; done  # 각 1 (P0-01 ⑤ 정적 블록)`
-- **수용 기준**: 표준 15 + mp계산기 2 페이지에서 #calcNext 1회 렌더, 결과 컨테이너 바로 아래 위치, 링크 200, 초대 카드 7종(표준 5종 #calcNext + 레거시 2종 P0-01 ⑤)에 랜딩 링크 1개씩, 고지 배지·문장이 링크 앞에 존재, 콘솔 오류 0.
+- **수용 기준**: 스크립트 17페이지(표준 15+mp 2) 중 16페이지(표준 14 + mp 2, esim-data 제외)에서 #calcNext 1회 렌더, 결과 컨테이너 바로 아래 위치, 링크 200, 초대 카드 7종(표준 5종 #calcNext + 레거시 2종 P0-01 ⑤)에 랜딩 링크 1개씩, 고지 배지·문장이 링크 앞에 존재, 콘솔 오류 0.
 - **정책 체크**: 광고 아님(내부 링크 블록) · 광고 클릭 유도 문구 0 · 초대 링크는 경로(/pickle/fcn9p2ht3qdn)만 사용 — 코드 문자열 본문 표시 0 · 대가성 고지: '제휴 링크' 배지 + 13px 본문 색 문단 + '디픽넷(링크 주인)' 명시, 링크 앞에 배치 · '최저…' 가격 최상급 표현 0
 - **연관 항목**: P0-05, P0-01, P1-04
 
@@ -1101,7 +1109,7 @@ body.ads-active .ad-slot{display:block}
 // 레거시 2종(rent-conversion·dday)은 calc-next.js 미탑재 → P0-01 ⑤ 정적 블록(.chips/.chip)으로 같은 고지 문장·순서로 삽입
 ```
 
-4. ④ 기존 #artDisclosure가 '제휴 마케팅 링크가 포함되어 있지 않습니다'인 4페이지(incheon-airport-to-seoul ko/en·korea-travel-insurance ko/en)는 같은 배포에서 상단 고지 문구를 교체 — 본문에 제휴/초대 링크를 넣으면서 '포함되어 있지 않습니다' 고지가 남는 자기모순 제거(표시광고법·공정위 추천보증 심사지침)
+4. ④ 기존 #artDisclosure가 '제휴 마케팅 링크가 포함되어 있지 않습니다'인 4페이지(incheon-airport-to-seoul ko/en·korea-travel-insurance ko/en)는 같은 배포에서 상단 고지 4문장을 교체하고, 같은 4페이지 본문에 남은 '제휴 링크 없음' 문장 6개(R-19 · 라이브 실측: incheon ko/en 각 1=section.art-cautions 마지막 li, korea-travel-insurance ko/en 각 2=div.orig-points 마지막 li 1 + section.art-cautions 마지막 li 1)도 아래 교체 문장으로 바꾼다 — 본문에 제휴/초대 링크를 넣으면서 '없습니다' 고지가 남는 자기모순 제거(표시광고법·공정위 추천보증 심사지침)
 
 ```html
 <!-- ▼ /incheon-airport-to-seoul : <p class="deal-modal-disclosure art-disclosure art-disclosure-top" id="artDisclosure"> 텍스트를 아래 문장으로 교체 -->
@@ -1115,12 +1123,37 @@ This page contains affiliate and invite links. DPick receives a commission when 
 
 <!-- ▼ /en/korea-travel-insurance : 같은 p#artDisclosure 텍스트 교체 -->
 DPick prepared this guide from public official sources; eligibility and claims depend on each insurer's policy terms and review. This page contains affiliate and invite links; DPick receives a commission when a reader completes a sign-up through these links.
+
+<!-- ── (R-19) 아래 6개는 4페이지 '본문'에 남아 있는 '제휴 링크 없음' 문장이다. 위 #artDisclosure 교체와 같은 배포에서 반드시 함께 교체한다. ── -->
+<!-- ▼ /incheon-airport-to-seoul : <section class="art-cautions"> 목록의 마지막 <li> 교체 -->
+[변경 전] <li>이 페이지에는 제휴 마케팅 링크가 없으며, 예약을 대행하지 않습니다.</li>
+[변경 후] <li>이 페이지에는 제휴 링크와 초대 링크가 포함되어 있으며, 예약을 대행하지 않습니다.</li>
+
+<!-- ▼ /en/incheon-airport-to-seoul : <section class="art-cautions"> 목록의 마지막 <li> 교체 -->
+[변경 전] <li>This page has no affiliate marketing links and does not make bookings on your behalf.</li>
+[변경 후] <li>This page includes affiliate and invite links and does not make bookings on your behalf.</li>
+
+<!-- ▼ /korea-travel-insurance : <div class="orig-points"> 핵심 포인트 목록의 마지막 <li> 교체 -->
+[변경 전] <li>이 페이지에는 현재 제휴 링크가 없습니다. 제휴 승인 전까지 각 보험사 공식 링크로만 연결하며, 보험료·담보·면책은 가입 시점의 약관과 개인 조건에 따라 달라집니다.</li>
+[변경 후] <li>이 페이지에는 초대 링크(제휴 링크)가 포함되어 있습니다. 보험 제휴 승인 전까지 각 보험사 공식 링크로만 연결하며, 보험료·담보·면책은 가입 시점의 약관과 개인 조건에 따라 달라집니다.</li>
+
+<!-- ▼ /korea-travel-insurance : <section class="art-cautions"> 목록의 마지막 <li> 교체 -->
+[변경 전] <li>이 페이지에는 현재 제휴 링크가 없습니다. 제휴 링크가 생기면 제휴 수수료 수취 사실을 확정형으로 고지합니다.</li>
+[변경 후] <li>이 페이지에는 초대 링크(제휴 링크)가 포함되어 있습니다. 보험 제휴 링크가 생기면 제휴 수수료 수취 사실을 확정형으로 고지합니다.</li>
+
+<!-- ▼ /en/korea-travel-insurance : <div class="orig-points"> Key points 목록의 마지막 <li> 교체 -->
+[변경 전] <li>This page has no affiliate links at present and links only to each insurer's official page until partner approval. Premiums, cover and exclusions depend on the policy terms and your personal details at sign-up.</li>
+[변경 후] <li>This page includes an invite (affiliate) link. Until insurance partner approval, it links only to each insurer's official page. Premiums, cover and exclusions depend on the policy terms and your personal details at sign-up.</li>
+
+<!-- ▼ /en/korea-travel-insurance : <section class="art-cautions"> 목록의 마지막 <li> 교체 -->
+[변경 전] <li>This page has no affiliate links at present. If affiliate links are added later, the commission arrangement will be disclosed in definitive terms.</li>
+[변경 후] <li>This page includes an invite (affiliate) link. If insurance affiliate links are added later, the commission arrangement will be disclosed in definitive terms.</li>
 ```
 
-- **적용**: ①②를 각 템플릿(ko/en)에 반영하고 ③은 P0-02·P0-01과 함께, ④는 ①②와 같은 배포에서 반드시 함께 한다(4페이지 #artDisclosure 교체). 링크는 경로만 쓰고 코드 문자열(대문자 코드·pickle.com/i/… 직접 링크)을 본문에 쓰지 않는다. 링크 텍스트에는 '초대 카드'·'초대 링크'만 쓰고 코드를 적지 않는다. 랜딩 페이지에는 광고 스크립트를 넣지 않는다(현행 유지). 대가성 고지는 '제휴 링크' 배지 + 13px 본문 색 문단 + '디픽넷(링크 주인)' 명시로 통일한다.
-- **검증**: `curl -s https://dpick.net/esim-korea | grep -c '/pickle/wnf8f434xm4n'  # 1` / `curl -s https://dpick.net/en/esim-korea | grep -c '/en/pickle/wnf8f434xm4n'  # 1` / `curl -s https://dpick.net/calc/salary | grep -c '/pickle/fcn9p2ht3qdn'  # 1 (P0-02 배포 후)` / `for c in rent-conversion dday; do curl -s https://dpick.net/calc/$c | grep -c '/pickle/fcn9p2ht3qdn'; done  # 각 1 (P0-01 ⑤ 배포 후)` / `for u in /incheon-airport-to-seoul /korea-travel-insurance; do curl -s https://dpick.net$u | grep -c '포함되어 있지 않습니다'; done  # 각 0` / `for u in /en/incheon-airport-to-seoul /en/korea-travel-insurance; do curl -s https://dpick.net$u | grep -c 'no affiliate marketing links'; done  # 각 0` / `# 코드 문자열 노출 0 확인(대문자 코드 3종이 <main> 텍스트에 없어야 함)`
-- **수용 기준**: 여행 가이드 10(ko+en) + 계산기 7종(표준 5 + 레거시 2)에 랜딩 링크 1개씩, 고지 배지·문장이 링크 앞에 존재, 코드 문자열 표시 0건, 랜딩 200, 4페이지(#artDisclosure)의 '제휴 마케팅 링크가 포함되어 있지 않습니다/no affiliate marketing links' 문구 0건.
-- **정책 체크**: 공정위 제휴 고지: 링크 앞 '제휴 링크' 배지 + 13px 본문 색 문장(확정형) 배치, '디픽넷(링크 주인)' 명시 · 기존 '제휴 링크 없음' 고지 4페이지는 같은 배포에서 문구 교체(자기모순 고지 0) · 코드 문자열 본문 표시 0 — 경로 링크·버튼만 · 초대 랜딩에 광고(AdSense) 삽입하지 않음(현행 유지)
+- **적용**: ①②를 각 템플릿(ko/en)에 반영하고 ③은 P0-02·P0-01과 함께, ④는 ①②와 같은 배포에서 반드시 함께 한다(4페이지 #artDisclosure 교체). 링크는 경로만 쓰고 코드 문자열(대문자 코드·pickle.com/i/… 직접 링크)을 본문에 쓰지 않는다. 링크 텍스트에는 '초대 카드'·'초대 링크'만 쓰고 코드를 적지 않는다. 랜딩 페이지에는 광고 스크립트를 넣지 않는다(현행 유지). 대가성 고지는 '제휴 링크' 배지 + 13px 본문 색 문단 + '디픽넷(링크 주인)' 명시로 통일한다. ④는 상단 #artDisclosure 4문장과 본문 '제휴 링크 없음' 문장 6개(R-19)를 모두 같은 배포에서 교체한다(상단만 바꾸고 본문을 두면 페이지 안에서 고지가 서로 반대말이 된다). 초대 링크만 새로 붙는 나머지 6페이지(esim-korea·korea-transport·start-korea ko/en)의 #artDisclosure는 현행 '제휴 마케팅 링크' 문구를 유지한다 — 초대 링크에는 aside 안에 '제휴 링크' 배지 + 티켓 고지 문장이 링크 앞에 따로 있고 거짓 문장이 아니므로 위법 소지는 낮다(R-24). 4페이지 문장('제휴·초대 링크')과 표현을 통일하는 것은 다음 배포에서 선택 적용한다.
+- **검증**: `curl -s https://dpick.net/esim-korea | grep -c '/pickle/wnf8f434xm4n'  # 1` / `curl -s https://dpick.net/en/esim-korea | grep -c '/en/pickle/wnf8f434xm4n'  # 1` / `curl -s https://dpick.net/calc/salary | grep -c '/pickle/fcn9p2ht3qdn'  # 1 (P0-02 배포 후)` / `for c in rent-conversion dday; do curl -s https://dpick.net/calc/$c | grep -c '/pickle/fcn9p2ht3qdn'; done  # 각 1 (P0-01 ⑤ 배포 후)` / `# (R-19) 상단 고지(#artDisclosure)만 스코프로 확인 — 페이지 전체 grep -c 는 본문 문장 때문에 실패한다(교체 전 en/incheon 은 2)` / `for u in /incheon-airport-to-seoul /korea-travel-insurance; do curl -s https://dpick.net$u | grep -o 'id="artDisclosure"[^<]*' | grep -c '포함되어 있지 않습니다'; done  # 각 0` / `for u in /en/incheon-airport-to-seoul /en/korea-travel-insurance; do curl -s https://dpick.net$u | grep -o 'id="artDisclosure"[^<]*' | grep -c 'no affiliate marketing links'; done  # 각 0` / `# (R-19) 본문에 남은 '제휴 링크 없음' 문장 6개 교체 확인 — 교체 전 실측: incheon ko 1·en 1 / insurance ko 2·en 2` / `for u in /incheon-airport-to-seoul /korea-travel-insurance; do curl -s https://dpick.net$u | grep -oE '제휴 링크가 없습니다|제휴 마케팅 링크가 없으며' | wc -l; done  # 각 0` / `for u in /en/incheon-airport-to-seoul /en/korea-travel-insurance; do curl -s https://dpick.net$u | grep -oE 'no affiliate links at present|has no affiliate marketing links and does not make bookings' | wc -l; done  # 각 0` / `# 코드 문자열 노출 0 확인(대문자 코드 3종이 <main> 텍스트에 없어야 함)`
+- **수용 기준**: 여행 가이드 10(ko+en) + 계산기 7종(표준 5 + 레거시 2)에 랜딩 링크 1개씩, 고지 배지·문장이 링크 앞에 존재, 코드 문자열 표시 0건, 랜딩 200, 4페이지(#artDisclosure)의 '제휴 마케팅 링크가 포함되어 있지 않습니다/no affiliate marketing links' 문구 0건 · 같은 4페이지 본문의 '제휴 링크 없음' 문장 6곳(incheon ko/en 각 1, insurance ko/en 각 2) 0건(R-19).
+- **정책 체크**: 공정위 제휴 고지: 링크 앞 '제휴 링크' 배지 + 13px 본문 색 문장(확정형) 배치, '디픽넷(링크 주인)' 명시 · 기존 '제휴 링크 없음' 고지 4페이지는 같은 배포에서 문구 교체(자기모순 고지 0) — 상단 #artDisclosure 4문장 + 본문 6문장 · 코드 문자열 본문 표시 0 — 경로 링크·버튼만 · 초대 랜딩에 광고(AdSense) 삽입하지 않음(현행 유지) · 초대 링크만 새로 붙는 6페이지(esim-korea·korea-transport·start-korea ko/en)는 상단 고지 유지 + aside 안 링크 앞 배지·티켓 고지로 별도 고지(R-24)
 - **연관 항목**: P0-02, P1-08
 
 ---
@@ -1130,7 +1163,7 @@ DPick prepared this guide from public official sources; eligibility and claims d
 - **분류**: internal-link / related-articles
 - **대상**: `/calc/acqtax`, `/calc/averaging`, `/calc/minwage`, `/calc/severance`, `/calc/unit-price`, `/calc/year-end-refund`, `/calc/rent-conversion`, `/calc/gift-tax`, `/calc/housing-score`, `/calc/customs-duty`, `/calc/medical-bill`, `/calc/electricity`, `/calc/annual-leave`, `/calc/dday`
 - **영향 파일**: 계산기 페이지 템플릿(calc-seo-sec '함께 보면 좋은 글' 섹션)
-- **실측 증거**: `{"withRelatedArticles": 11, "missing": 14, "candidatesCheckedHttp200": true}`
+- **실측 증거**: `{"withRelatedArticles": 11, "missing": 14, "candidatesCheckedHttp200": true, "linkTitlesMatchLiveH1": "7/7 (2027-01-01 14:19 KST 라이브 h1 대조)", "titlesCorrectedInV120": ["minwage", "unit-price", "year-end-refund(2편)"]}`
 
 **진단**
 
@@ -1146,7 +1179,7 @@ DPick prepared this guide from public official sources; eligibility and claims d
 
 **after (적용안 — 복붙)**
 
-1. 신 템플릿 6종에 넣을 링크(참고 자료 섹션 앞, 위 구조 그대로. 링크 텍스트는 글 제목으로). P0-02 calc-next(NEXT)에 이미 있는 글은 제외하고 6종 모두 다른 라이브 글로 교체(중복 링크 0)
+1. 신 템플릿 6종에 넣을 링크(참고 자료 섹션 앞, 위 구조 그대로. 링크 텍스트는 라이브 글 h1 제목 그대로 — 2027-01-01 14:19 KST 재확인 7/7 일치). P0-02 calc-next(NEXT)에 이미 있는 글은 제외하고 6종 모두 다른 라이브 글로 교체(중복 링크 0)
 
 ```json
 {
@@ -1165,7 +1198,7 @@ DPick prepared this guide from public official sources; eligibility and claims d
  "/calc/minwage": [
   {
    "href": "/articles/dpick-jan2027-15-unemployment-benefit-2027-rates",
-   "title": "2027년 실업급여 하한액·상한액 총정리"
+   "title": "2027년 실업급여 하한액·상한액 총정리 — 1월 1일 이후 이직 하루 68,480원, 상한 70,568원은 공포 전"
   }
  ],
  "/calc/severance": [
@@ -1177,17 +1210,17 @@ DPick prepared this guide from public official sources; eligibility and claims d
  "/calc/unit-price": [
   {
    "href": "/articles/dpick-issue-20261227-07",
-   "title": "호떡·핫도그·고구마까지 줄줄이 뛰었다 — 겨울 간식 물가와 장보기 팁"
+   "title": "\"호떡·핫도그·고구마까지 줄줄이 뛰었다\"…한국소비자원 참가격이 보여준 올겨울 간식 물가 상승과 장보기 팁"
   }
  ],
  "/calc/year-end-refund": [
   {
    "href": "/articles/dpick-jan2027-02-yearend-refund-payment-checklist",
-   "title": "연말정산 환급금 언제 들어오나 — 2월 급여·4월 9일 기한"
+   "title": "2026년 귀속 연말정산 환급금 언제 들어오나 — 2월 급여·3월 10일 지급명세서·4월 9일 법정 기한·더 돌려받는 체크리스트"
   },
   {
    "href": "/articles/dpick-mag-20270105-0700-national-growth-fund-income-deduction-2027",
-   "title": "국민성장펀드 소득공제 40%…1월 15일 연말정산 간소화 개통"
+   "title": "국민성장펀드 소득공제 40%…1월 15일 연말정산 간소화 개통, 납입액 자료 포함"
   }
  ]
 }
@@ -1314,7 +1347,7 @@ DPick prepared this guide from public official sources; eligibility and claims d
 
 - **적용**: 신 템플릿 6종 생성기의 '함께 보면 좋은 글' 목록에 위 링크를 추가. 레거시 8종은 P0-01에서 함께 처리. P0-02 calc-next(NEXT)와 같은 글을 두 번 링크하지 않는다 — 6종 링크를 서로 겹치지 않는 다른 라이브 글로 교체했다. 제목은 글이 바뀌면 같이 갱신(하드코딩보다 articles.json 참조 권장).
 - **검증**: `for c in acqtax averaging minwage severance unit-price year-end-refund; do curl -s https://dpick.net/calc/$c | grep -c '함께 보면 좋은 글'; done  # 각 1` / `for u in /articles/dpick-batch-20261226-07-01-housing-finance-bogumjari-newborn-bueteumok-dsr-refinance /articles/dpick-finance-tips-20261220-02-isa-2026-2027 /articles/dpick-jan2027-15-unemployment-benefit-2027-rates /articles/dpick-mag-20270117-1100-youth-irp-dc-tax-credit-15-2027 /articles/dpick-issue-20261227-07 /articles/dpick-jan2027-02-yearend-refund-payment-checklist /articles/dpick-mag-20270105-0700-national-growth-fund-income-deduction-2027; do curl -so /dev/null -w '%{http_code}' https://dpick.net$u; done  # 전부 200` / `# 같은 페이지의 #calcNext 링크와 '함께 보면 좋은 글' 링크에 같은 href가 없어야 한다(6종 중복 0)`
-- **수용 기준**: 14종 모두 '함께 보면 좋은 글' ≥1 · 링크 200 · 같은 페이지의 calc-next(NEXT) 링크와 중복 0 · 문구는 글 제목 그대로.
+- **수용 기준**: 14종 모두 '함께 보면 좋은 글' ≥1 · 링크 200 · 같은 페이지의 calc-next(NEXT) 링크와 중복 0 · 문구는 글 제목 그대로(신 템플릿 6종 링크 7개 = 라이브 h1 7/7 일치, 2027-01-01 재확인).
 - **정책 체크**: 내부 링크만 · 가격 최상급 표현 0 · 광고 아님
 - **연관 항목**: P0-01, P0-02
 
@@ -1392,12 +1425,15 @@ DPick prepared this guide from public official sources; eligibility and claims d
 
 **after (적용안 — 복붙)**
 
-1. 토픽이 맞는 6종에 'More from DPick' 2링크 블록 추가(예: /en/calc/paycheck-take-home). 영문 기사 3편은 국문 /calc/* 대신 ?lang=en 링크 병기
+1. 토픽이 맞는 6종에 'More from DPick' 2링크 블록 추가(예: /en/calc/paycheck-take-home). 기존 Related calculators와 같은 mp-related 구조(h2.art-section-title + div.mp-related-list 래퍼, 아이콘 #i-doc)로 카드 간 8px 간격을 유지한다(R-23). 영문 기사 3편은 국문 /calc/* 대신 ?lang=en 링크 병기
 
 ```html
 <nav class="mp-related" aria-label="Related guides">
-  <a class="mp-related-card" href="/en/articles/korea-net-salary-severance-calculator-2026"><span>Korea net salary &amp; severance pay guide (2026)</span><svg aria-hidden="true"><use href="#i-arrow-right"/></svg></a>
-  <a class="mp-related-card" href="/en/calc/living-cost"><span>Cost of Living in Korea 2026 &mdash; monthly budget</span><svg aria-hidden="true"><use href="#i-arrow-right"/></svg></a>
+  <h2 class="art-section-title"><svg aria-hidden="true"><use href="#i-doc"/></svg>More from DPick</h2>
+  <div class="mp-related-list">
+    <a class="mp-related-card" href="/en/articles/korea-net-salary-severance-calculator-2026"><span>Korea net salary &amp; severance pay guide (2026)</span><svg aria-hidden="true"><use href="#i-arrow-right"/></svg></a>
+    <a class="mp-related-card" href="/en/calc/living-cost"><span>Cost of Living in Korea 2026 &mdash; monthly budget</span><svg aria-hidden="true"><use href="#i-arrow-right"/></svg></a>
+  </div>
 </nav>
 ```
 
@@ -1434,7 +1470,7 @@ DPick prepared this guide from public official sources; eligibility and claims d
 
 - **적용**: 우선 6종에만 More-from-DPick 2링크를 추가한다(무리한 링크 확장 금지 — 관련성 없는 계산기→가이드 링크는 품질·애드센스 심사에 불리). 영문 기사 relatedCalculator 링크가 국문 /calc/*를 가리키는 건 언어 전환 여부 확인 후 ?lang=en 병기(선택).
 - **검증**: `curl -s https://dpick.net/en/calc/paycheck-take-home | grep -c '/en/articles/korea-net-salary-severance-calculator-2026'  # >=1` / `curl -s https://dpick.net/en/calc/living-cost | grep -c 'articleAdSlot'  # 1`
-- **수용 기준**: 선정 6종에 링크 2개 · 200 · 기존 Related calculators 유지.
+- **수용 기준**: 선정 6종에 링크 2개 · 200 · 기존 Related calculators 유지 · 새 블록은 기존과 같은 h2.art-section-title + div.mp-related-list 래퍼 사용(money.css .mp-related-list gap 8px 적용, 2027-01-01 라이브 /en/calc/paycheck-take-home 구조 대조).
 - **정책 체크**: 내부 링크만 · 광고 아님 · 클릭 유도 문구 0
 - **연관 항목**: P0-03, P1-02
 
@@ -1503,11 +1539,11 @@ try{(window.adsbygoogle=window.adsbygoogle||[]).push({});}catch(e){}})();
 
 **before (라이브 현재)**
 
-1. /en/incheon-airport-to-seoul — AREX 섹션에 제휴 CTA 없음(본문 링크는 공항철도 공식 등만)
+1. /en/incheon-airport-to-seoul — AREX 섹션에 제휴 CTA 없음(본문 링크는 공항철도 공식 등만). 2027-01-01 14:19 KST 라이브 영문 h2·문단 인용(R-25)
 
 ```html
-<h2>AREX 직통열차와 일반열차 — 차이와 승차권</h2>
-<p>…공항철도 AREX 공식 요금·시간표…</p>
+<h2 class="art-h">AREX Express vs all-stop train &mdash; differences and tickets</h2>
+<p class="art-para">The Express train stops only at Seoul Station and Incheon Airport Terminals 1 and 2. It costs KRW 13,000 for adults and KRW 9,500 for children, taking 43 minutes to Terminal 1 and 51 minutes to Terminal 2. …</p>
 ```
 
 **after (적용안 — 복붙)**
@@ -1534,7 +1570,7 @@ try{(window.adsbygoogle=window.adsbygoogle||[]).push({});}catch(e){}})();
         </aside>
 ```
 
-3. ③ (선행 필수) incheon ko/en 상단 #artDisclosure 교체 — 지금은 '제휴 마케팅 링크가 포함되어 있지 않습니다 / no affiliate marketing links'라서 이 CTA·P0-05 초대 링크와 자기모순. P0-05 ④와 같은 문장으로 교체
+3. ③ (선행 필수) incheon ko/en 상단 #artDisclosure 교체 + 본문 art-cautions의 '제휴 링크 없음' 문장 2개 교체(R-19) — 지금은 '제휴 마케팅 링크가 포함되어 있지 않습니다 / no affiliate marketing links'라서 이 CTA·P0-05 초대 링크와 자기모순. P0-05 ④와 같은 문장으로 교체
 
 ```html
 <!-- ▼ /incheon-airport-to-seoul : <p class="deal-modal-disclosure art-disclosure art-disclosure-top" id="artDisclosure"> 텍스트 교체 -->
@@ -1542,6 +1578,15 @@ try{(window.adsbygoogle=window.adsbygoogle||[]).push({});}catch(e){}})();
 
 <!-- ▼ /en/incheon-airport-to-seoul : 같은 p#artDisclosure 텍스트 교체 -->
 This page contains affiliate and invite links. DPick receives a commission when a reader completes a purchase or sign-up through these links. DPick does not make transport or accommodation bookings; check official notices for fares and schedules.
+
+<!-- ── (R-19) incheon ko/en 본문 art-cautions에 남아 있는 '제휴 링크 없음' 문장 2개. 위 #artDisclosure 교체·P0-05 ④의 부분집합이므로 같은 배포에서 함께 교체한다. ── -->
+<!-- ▼ /incheon-airport-to-seoul : <section class="art-cautions"> 목록의 마지막 <li> 교체 -->
+[변경 전] <li>이 페이지에는 제휴 마케팅 링크가 없으며, 예약을 대행하지 않습니다.</li>
+[변경 후] <li>이 페이지에는 제휴 링크와 초대 링크가 포함되어 있으며, 예약을 대행하지 않습니다.</li>
+
+<!-- ▼ /en/incheon-airport-to-seoul : <section class="art-cautions"> 목록의 마지막 <li> 교체 -->
+[변경 전] <li>This page has no affiliate marketing links and does not make bookings on your behalf.</li>
+[변경 후] <li>This page includes affiliate and invite links and does not make bookings on your behalf.</li>
 ```
 
 4. ④ 제휴 없는 3종(en)은 내부 링크만: 관련 계산기·가이드 1개씩 추가
@@ -1563,9 +1608,9 @@ This page contains affiliate and invite links. DPick receives a commission when 
 }
 ```
 
-- **적용**: Klook AREX는 이미 /en/korea-transport·en/start-korea에서 쓰는 승인 링크 규격 그대로(같은 aid=148742, aff_label1만 incheon-klook-…). CTA는 페이지에 이미 있는 mp-cta 패턴(배지 → 링크 → 안내)으로 넣고, ③ 상단 #artDisclosure 교체를 같은 배포에서 반드시 함께 한다(P0-05 ④와 동일 문장 — P0-05를 먼저 적용했으면 중복 교체는 생략). 국문 CTA는 '온라인 할인가 보기' 대신 중립 표현 '클룩에서 AREX 직통열차 온라인 요금 보기'를 쓴다(할인·가격 비교 주장 없음). 기존 라이브 /korea-transport·/start-korea의 같은 국문 CTA 라벨도 다음 카피 정리에서 '온라인 요금 보기'로 맞추면 일관된다(별건). 나머지 3종은 승인 쇼핑 제휴사가 생기기 전까지 제휴 링크를 넣지 않는다(현재 문구 'no affiliate links at present' 유지).
-- **검증**: `curl -s https://dpick.net/en/incheon-airport-to-seoul | grep -c 'affiliate.klook.com'  # 1` / `curl -s https://dpick.net/en/incheon-airport-to-seoul | grep -c 'aff_label1=dpick-incheon-klook-arex-en'  # 1` / `curl -s https://dpick.net/incheon-airport-to-seoul | grep -c '온라인 할인가'  # 0` / `curl -s https://dpick.net/incheon-airport-to-seoul | grep -c '포함되어 있지 않습니다'  # 0 (③ 고지 교체 후)` / `curl -s https://dpick.net/en/incheon-airport-to-seoul | grep -c 'no affiliate marketing links'  # 0` / `# 고지 문단·배지가 링크보다 앞(index 비교)`
-- **수용 기준**: incheon ko/en 각각 제휴 링크 1(main a[rel~=sponsored]) · rel=sponsored · 배지·고지가 링크 앞 · 200 · incheon ko/en #artDisclosure '포함되어 있지 않습니다/no affiliate marketing links' 0건 · 다른 가이드의 제휴 링크 수 변동 0.
+- **적용**: Klook AREX는 이미 /en/korea-transport·en/start-korea에서 쓰는 승인 링크 규격 그대로(같은 aid=148742, aff_label1만 incheon-klook-…). CTA는 페이지에 이미 있는 mp-cta 패턴(배지 → 링크 → 안내)으로 넣고, ③ 상단 #artDisclosure 교체를 같은 배포에서 반드시 함께 한다(P0-05 ④와 동일 문장 — P0-05를 먼저 적용했으면 중복 교체는 생략). ③에는 incheon ko/en 본문 art-cautions의 '제휴 링크 없음' 문장 2개 교체(R-19)도 포함되며 P0-05 ④의 부분집합이다 — 상단만 바꾸고 본문을 두면 페이지 안에서 고지가 서로 반대말이 된다. 국문 CTA는 '온라인 할인가 보기' 대신 중립 표현 '클룩에서 AREX 직통열차 온라인 요금 보기'를 쓴다(할인·가격 비교 주장 없음). 기존 라이브 /korea-transport·/start-korea의 같은 국문 CTA 라벨도 다음 카피 정리에서 '온라인 요금 보기'로 맞추면 일관된다(별건). 나머지 3종은 승인 쇼핑 제휴사가 생기기 전까지 제휴 링크를 넣지 않는다(현재 문구 'no affiliate links at present' 유지).
+- **검증**: `curl -s https://dpick.net/en/incheon-airport-to-seoul | grep -c 'affiliate.klook.com'  # 1` / `curl -s https://dpick.net/en/incheon-airport-to-seoul | grep -c 'aff_label1=dpick-incheon-klook-arex-en'  # 1` / `curl -s https://dpick.net/incheon-airport-to-seoul | grep -c '온라인 할인가'  # 0` / `# (R-19) 상단 고지(#artDisclosure)만 스코프로 확인 — 교체 전 실측: incheon ko 1 / en 2줄(상단+본문)` / `for u in /incheon-airport-to-seoul /en/incheon-airport-to-seoul; do curl -s https://dpick.net$u | grep -oE 'id="artDisclosure"[^<]*' | grep -c '포함되어 있지 않습니다|no affiliate marketing links'; done  # 각 0 (③ 교체 후)` / `# (R-19) 본문 art-cautions의 '제휴 링크 없음' 문장 2개 교체 확인` / `for u in /incheon-airport-to-seoul /en/incheon-airport-to-seoul; do curl -s https://dpick.net$u | grep -oE '제휴 마케팅 링크가 없으며|has no affiliate marketing links and does not make bookings' | wc -l; done  # 각 0 (③ 교체 후)` / `# 고지 문단·배지가 링크보다 앞(index 비교)`
+- **수용 기준**: incheon ko/en 각각 제휴 링크 1(main a[rel~=sponsored]) · rel=sponsored · 배지·고지가 링크 앞 · 200 · incheon ko/en #artDisclosure '포함되어 있지 않습니다/no affiliate marketing links' 0건 · 본문 art-cautions '제휴 링크 없음' 문장 0건(R-19) · 다른 가이드의 제휴 링크 수 변동 0.
 - **정책 체크**: 표시광고법: 링크 앞 '제휴 링크' 배지 + 상단 #artDisclosure 확정형 고지(수수료 제공받음) · 추적 파라미터는 파트너 공식 링크(aff_label1)만 · 자체 추적 도입 없음 · '최저…'·'할인' 가격 주장 0 — 중립 표현('온라인 요금 보기')만 사용
 - **연관 항목**: P0-05, P1-02
 
@@ -1792,16 +1837,16 @@ This page contains affiliate and invite links. DPick receives a commission when 
 - **분류**: affiliate / dependency
 - **대상**: `/korea-travel-insurance`, `/en/korea-travel-insurance`
 - **영향 파일**: korea-travel-insurance 템플릿(2개 링크의 data-placement=insure-safetywing·insure-ekta)
-- **실측 증거**: `{"affAnchors": "본문 a[rel~=sponsored] 0(전체 문서 2 = 드로어 초대 링크 2)", "dataPlacement": ["insure-safetywing", "insure-ekta", "insure-nhis"]}`
+- **실측 증거**: `{"affAnchors": "본문 a[rel~=sponsored] 0(전체 문서 2 = 드로어 초대 링크 2)", "dataPlacement": ["insure-safetywing", "insure-ekta", "insure-nhis"], "bodyStatements": {"ko": {"origPoints": "이 페이지에는 현재 제휴 링크가 없습니다. 제휴 승인 전까지 각 보험사 공식 링크로만 연결하며, …", "artCautions": "이 페이지에는 현재 제휴 링크가 없습니다. 제휴 링크가 생기면 제휴 수수료 수취 사실을 확정형으로 고지합니다."}, "en": {"origPoints": "This page has no affiliate links at present and links only to each insurer's official page until partner approval. …", "artCautions": "This page has no affiliate links at present. If affiliate links are added later, the commission arrangement will be disclosed in definitive terms."}, "fix": "P0-05 ④(R-19)에서 새 문장으로 교체 — 보험 제휴 링크 0은 그대로(각 보험사 공식 링크만), 초대 링크(제휴 링크)만 포함 문장으로."}}`
 
 **진단**
 
-실측: 두 페이지에 '이 페이지에는 현재 제휴 링크가 없습니다 / This page has no affiliate links at present' 문구가 있고, SafetyWing·EKTA·NHIS 링크는 rel=sponsored 없이 공식 페이지 링크(data-placement=insure-safetywing·insure-ekta·insure-nhis, data-outbound)로만 연결된다. 보험 제휴 파트너 미승인 상태이므로 보험 제휴 링크는 현행 유지가 맞다. 단 P0-05가 이 2페이지에 피클 초대(WNF8) aside를 넣으므로 같은 배포에서 #artDisclosure 문구를 P0-05 ④(제휴·초대 링크 포함)로 교체해야 한다 — 보험 제휴 링크 0과 초대 링크 1은 별개다. 보험 제휴 승인 시: 링크 rel=sponsored + data-aff + 고지 문장(링크 앞)으로 바꾼다.
+실측: 두 페이지에 '이 페이지에는 현재 제휴 링크가 없습니다 / This page has no affiliate links at present' 문구가 있고, SafetyWing·EKTA·NHIS 링크는 rel=sponsored 없이 공식 페이지 링크(data-placement=insure-safetywing·insure-ekta·insure-nhis, data-outbound)로만 연결된다. 보험 제휴 파트너 미승인 상태이므로 보험 제휴 링크는 현행 유지가 맞다. 단 P0-05가 이 2페이지에 피클 초대(WNF8) aside를 넣으므로 같은 배포에서 #artDisclosure 문구를 P0-05 ④(제휴·초대 링크 포함)로 교체하고, 본문의 '제휴 링크 없음' 문장 2곳(div.orig-points 1 + section.art-cautions 1, ko/en 각각)도 P0-05 ④의 교체 문장으로 바꿔야 한다(R-19) — 보험 제휴 링크 0과 초대 링크 1은 별개다. 보험 제휴 승인 시: 링크 rel=sponsored + data-aff + 고지 문장(링크 앞)으로 바꾼다.
 
-- **적용**: 보험 제휴 링크는 승인 전까지 현행 유지. P0-05 적용 시 이 페이지의 #artDisclosure는 P0-05 ④ 문구로 함께 교체(필수). 보험 제휴 승인 알림 시 P1-05와 같은 규격으로 링크 속성·고지만 교체.
+- **적용**: 보험 제휴 링크는 승인 전까지 현행 유지. P0-05 적용 시 이 페이지의 #artDisclosure는 P0-05 ④ 문구로 함께 교체(필수). 본문 '제휴 링크 없음' 문장 2곳(ko/en 각각 — div.orig-points 1·section.art-cautions 1)도 P0-05 ④에서 함께 교체(필수). 보험 제휴 승인 알림 시 P1-05와 같은 규격으로 링크 속성·고지만 교체.
 - **검증**: —
 - **수용 기준**: 정보 항목 — 조치 불요.
-- **정책 체크**: 승인 전 보험 제휴 링크 무표시 유지(잘못된 대가성 고지 0) · P0-05 초대 링크 추가 시 #artDisclosure를 함께 교체(자기모순 고지 0)
+- **정책 체크**: 승인 전 보험 제휴 링크 무표시 유지(잘못된 대가성 고지 0) · P0-05 초대 링크 추가 시 #artDisclosure + 본문 '제휴 링크 없음' 문장 2곳을 함께 교체(자기모순 고지 0)
 - **연관 항목**: P1-05
 
 ---
@@ -1926,25 +1971,26 @@ calculators.js 결과 렌더 안 <table> 보유 15종(deposit·minwage·salary·
 | /calc 허브 템플릿 | P1-06 |
 | /festival·/recipe 허브 템플릿 | P1-07 |
 | data/articles.json 2편 | P1-08 |
-| 여행 가이드 5종 ko/en의 #artDisclosure(4페이지 교체) | P0-05, P1-05 |
+| 여행 가이드 5종 ko/en의 #artDisclosure + 본문 '제휴 링크 없음' 문장(4페이지·6곳 교체, R-19) | P0-05, P1-05 |
 
 **중복·선후 주의**
 
-- P0-02의 calc-next 블록과 P0-01의 레거시 정적 블록은 같은 링크 표(CALC_NEXT / LEGACY_RELATED)를 쓰므로 문구를 통일한다. 레거시 8종에는 calc-next.js를 붙이지 않는다(중복 방지).
+- P0-02의 calc-next 블록과 P0-01의 레거시 정적 블록은 같은 링크 집합(CALC_NEXT 해당 항목과 LEGACY_RELATED — 링크·라벨 8/8 동일, 순서는 7/8종에서 NEXT와 다름, R-22)을 쓰므로 라벨·문구를 통일한다. 레거시 8종에는 calc-next.js를 붙이지 않는다(중복 방지).
 - P0-03(글로벌 광고 해제)은 P1-04(calculator 슬롯)와 별개 표면 — 둘 다 적용해도 페이지당 슬롯은 article+calculator 2개로 제한된다.
 - data/dpick-hub-faq-jsonld-pack-20270101.json의 허브 SSR 작업과 P1-06/P1-07 허브 블록은 같은 SSR 지점을 쓰므로 함께 배치하면 편하다(충돌 없음).
 - data/dpick-seo-ai-i18n-patch-20270101.json P1-05(/en/calc 허브 영어화)와 P1-03은 같은 파일(en/calc 허브)을 고치지만 링크 추가만 하므로 충돌 없음.
 - P2-01(새해 가이드)은 발행 후에만 적용한다 — 지금 라이브 404.
 - P0-01 ⑤(레거시 rent-conversion·dday 초대 카드)와 P0-02 calc-next.js(invite:true)는 같은 고지 문구·순서를 쓴다. 레거시 8종에는 calc-next.js를 붙이지 않으므로 두 레거시의 초대는 P0-01 ⑤가 유일한 배달 경로다(초대 7/7).
-- P0-05 ④와 P1-05 ③은 같은 4페이지 #artDisclosure 교체다 — P0-05를 먼저 적용하면 P1-05 ③은 중복 교체를 생략한다.
+- P0-05 ④(4페이지)와 P1-05 ③(incheon ko/en 2페이지)은 같은 #artDisclosure 교체의 부분집합이다 — 상단 문장뿐 아니라 본문에 남은 '제휴 링크 없음' 문장(R-19)도 함께 교체한다(상단만 바꾸면 해당 페이지 안에서 고지가 서로 반대말이 된다). P0-05를 먼저 적용하면 P1-05 ③은 중복 교체를 생략한다.
 - P1-04 calculator 슬롯은 고유 클래스 calc-adwrap만 사용한다 — .deal-modal-ad.art-ad/.art-ad 클래스를 붙이면 article.js dedupeAliArt()·initGlobalAds()와 충돌한다.
 
 ## 6. 규정·정책 가드레일 (0건 기준)
 
 - **제휴 고지**: 제휴(초대 포함) 링크·배너는 고지 문장이 링크보다 먼저 나와야 한다(공정위 확정형 문구).
 - **사이트 고지 문구**: 기존 라이브 문구 예: "이 페이지에는 제휴 마케팅 링크가 포함되어 있으며, 디픽넷은 독자가 해당 링크를 통해 구매를 완료할 경우 제휴 수수료를 제공받습니다." / 초대: '제휴 링크' 배지 + "링크로 가입(문자 인증까지) 완료하면 디픽넷(링크 주인)과 가입자 모두 전체 초기화 티켓 1장을 받습니다." — 고지 문단은 13px 본문 색 인라인 스타일(페이지 CSS 미정의 페이지에서도 동일하게 보이도록).
-- **감사 결과**: 라이브 제휴 앵커를 셀렉터별로 재측정: main a[rel~="sponsored"] 기준 esim-korea 5·korea-transport 1·start-korea 2·korea-travel-insurance 0·incheon 0·living-cost 1·en articles 3편×3, 전체 문서 a[rel~="sponsored"] 기준(모든 페이지 공통 드로어 초대 링크 2개 포함) esim-korea 7·korea-transport 3·start-korea 4·korea-travel-insurance 2·incheon 2 — 모두 rel=sponsored·data-aff + 앞선 고지 확인. 스펙이 새로 넣는 제휴 링크는 P1-05 Klook AREX(incheon ko/en) 1건과 초대 경로 링크(P0-01·P0-02·P0-05)뿐이며 모두 고지(배지+문장)를 링크 앞에 둔다. incheon ko/en·korea-travel-insurance ko/en 4페이지는 기존 #artDisclosure("제휴 마케팅 링크가 포함되어 있지 않습니다")를 같은 배포에서 교체한다(P0-05 ④·P1-05 ③). 참고: 라이브 드로어 고지 p.dp-tl-inv-disc는 링크 뒤에 있음 — 기존 패턴도 링크 앞으로 정리 권장.
-- **고지 교체 대상 4페이지**: `/incheon-airport-to-seoul`, `/en/incheon-airport-to-seoul`, `/korea-travel-insurance`, `/en/korea-travel-insurance` — P0-05 ④(및 P1-05 ③)에서 교체
+- **감사 결과**: 라이브 제휴 앵커를 셀렉터별로 재측정: main a[rel~="sponsored"] 기준 esim-korea 5·korea-transport 1·start-korea 2·korea-travel-insurance 0·incheon 0·living-cost 1·en articles 3편×3, 전체 문서 a[rel~="sponsored"] 기준(모든 페이지 공통 드로어 초대 링크 2개 포함) esim-korea 7·korea-transport 3·start-korea 4·korea-travel-insurance 2·incheon 2 — 모두 rel=sponsored·data-aff + 앞선 고지 확인. 스펙이 새로 넣는 제휴 링크는 P1-05 Klook AREX(incheon ko/en) 1건과 초대 경로 링크(P0-01·P0-02·P0-05)뿐이며 모두 고지(배지+문장)를 링크 앞에 둔다. incheon ko/en·korea-travel-insurance ko/en 4페이지는 기존 #artDisclosure("제휴 마케팅 링크가 포함되어 있지 않습니다")를 같은 배포에서 교체한다(P0-05 ④·P1-05 ③). 참고: 라이브 드로어 고지 p.dp-tl-inv-disc는 링크 뒤에 있음 — 기존 패턴도 링크 앞으로 정리 권장. [v1.2.0 재검수 반영] 4페이지 본문에 남아 있던 '제휴 링크 없음' 문장 6개(2027-01-01 14:15~14:19 KST 라이브 실측 — incheon ko/en 각 1: section.art-cautions 마지막 li, korea-travel-insurance ko/en 각 2: div.orig-points 마지막 li 1 + section.art-cautions 마지막 li 1)를 P0-05 ④·P1-05 ③의 교체 문장(초대/제휴 링크 포함, 보험 제휴는 승인 전까지 공식 링크만)으로 함께 바꾼다 — 상단 #artDisclosure만 바꾸면 페이지 안에서 고지가 서로 반대말이 된다.
+- **고지 교체 대상 4페이지**: `/incheon-airport-to-seoul`, `/en/incheon-airport-to-seoul`, `/korea-travel-insurance`, `/en/korea-travel-insurance` — P0-05 ④(상단 4문장 + 본문 6문장) · P1-05 ③(상단 2문장 + 본문 2문장)에서 같은 배포로 교체
+- **초대 고지 문구 메모(6페이지)**: 초대 링크만 새로 붙는 6페이지(esim-korea·korea-transport·start-korea ko/en)의 상단 #artDisclosure는 현행 '제휴 마케팅 링크가 포함되어 있으며 … 구매를 완료할 경우 제휴 수수료를 제공받습니다' 문구를 유지한다(R-24) — 거짓 문장이 아니고, 초대 링크에는 aside 안에 '제휴 링크' 배지 + 티켓 고지 문장이 링크 앞에 따로 있어 별도 고지된다. 4페이지 교체 문장('제휴·초대 링크')과 표현을 통일하려면 다음 배포에서 위 6페이지도 '제휴·초대 링크' 표현으로 맞춘다(선택 — 이 스펙에서는 문구 변경 없음).
 - **가격 최상급 표현**: 모든 제안 문구에서 가격 최상급 표현을 쓰지 않는다. 판매처 가격은 "판매처에서 확인"·"공식 페이지에서 확인"만 쓴다.
 - **애드센스 정책**
   - 클릭 유도: 0 — 광고를 누르라는 문구, 광고 영역을 가리키는 화살표·버튼 없음. calc-next 블록은 <a> 내부 링크(콘텐츠)이며 Sponsored 라벨·광고 스타일을 쓰지 않는다.
@@ -1956,7 +2002,8 @@ calculators.js 결과 렌더 안 <table> 보유 15종(deposit·minwage·salary·
 
 ## 7. 검증 결과
 
-- 버전: `v1.1.0` · 독립 교차검수 18건 전량 반영(R-01, R-02, R-03, R-04, R-05, R-06, R-07, R-08, R-09, R-10, R-11, R-12, R-13, R-14, R-15, R-16, R-17, R-18)
+- 버전: `v1.2.0` · 수정 이력 25건(R-01~R-25) 전량 반영
+- 최신 라운드 v1.2.0: 7건 (P0 0 · P1 1 · P2 0 · P3 6)
 - 필수 필드: 20개 항목 점검 · 누락 0
 - 우선순위 정렬: PASS
 - 내부 링크 확인: 58개 중 HTTP 200 58개 · 비200 없음
@@ -1996,6 +2043,8 @@ calculators.js 결과 렌더 안 <table> 보유 15종(deposit·minwage·salary·
 - https://dpick.net/articles/dpick-original-20261222-pickle-invite-2 · dpick-original-20261220-pickle-invite · dpick-original-20261225-pickle-assistant-usage-guide (코드 노출 점검)
 - https://dpick.net/calc/living-cost의 en 버전(/en/calc/living-cost) · /muse (2027-01-01 08:59~09:30 KST 교차검수 확인: 각 200)
 - 독립 교차검수(2027-01-01 08:59~09:30 KST, 읽기 전용 공개 HTTP GET · 라이브·저장소 무변경)
+- 독립 교차검수 재검수(2027-01-01 13:56~14:05 KST, 읽기 전용 공개 HTTP GET · 라이브·저장소 무변경) — R-19~R-25
+- 2027-01-01 14:15~14:19 KST 라이브 재확인(공개 HTTP GET): /incheon-airport-to-seoul · /en/incheon-airport-to-seoul · /korea-travel-insurance · /en/korea-travel-insurance 본문 '제휴 링크 없음' 문장 6개 · /en/calc/paycheck-take-home mp-related 구조 · 링크 글 제목 h1 7/7
 
 **관련 스테이징 팩**
 - `data/dpick-seo-ai-i18n-patch-20270101.json (P1-05 /en/calc 허브, P1-11 허브 FAQ)`
@@ -2004,4 +2053,4 @@ calculators.js 결과 렌더 안 <table> 보유 15종(deposit·minwage·salary·
 - `data/dpick-adsense-eeat-max-spec-20261231.json`
 - `data/dpick-adsense-final-polish-patch-20261231.json`
 
-**가드레일**: 조회만 했다(브라우저 DOM 점검 2회 포함, 로그인·폼 제출·외부 제출 없음). 브라우저 세션은 종료했다. 이 문서에는 내부 인명·팀명, 거주지명, 가격 최상급 표현, 금지 언론사, PII가 없다. v1.1.0 수정은 독립 교차검수 18건 반영이며, 새로 넣은 대체 링크 7개의 HTTP 200만 공개 GET으로 재확인했다(그 외 라이브 재수집 없음).
+**가드레일**: 조회만 했다(브라우저 DOM 점검 2회 포함, 로그인·폼 제출·외부 제출 없음). 브라우저 세션은 종료했다. 이 문서에는 내부 인명·팀명, 거주지명, 가격 최상급 표현, 금지 언론사, PII가 없다. v1.1.0 수정은 독립 교차검수 18건 반영이며, 새로 넣은 대체 링크 7개의 HTTP 200만 공개 GET으로 재확인했다(그 외 라이브 재수집 없음). v1.2.0 수정은 독립 교차검수 재검수 7건(R-19~R-25) 반영이며, 라이브는 4페이지·en 계산기 1페이지·글 7편 공개 GET 재확인만 했다(쓰기 없음).
