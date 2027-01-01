@@ -1,0 +1,270 @@
+{
+  "project": "디픽넷 놀이터 숨은그림찾기 랜덤 풀 전환 — 투명 누끼 소품 3차 10종(레트로 5 + 장난감 5)",
+  "patchId": "dpick-hidden-props-batch3-20270101",
+  "generatedAt": "2027-01-01T14:00:38+09:00",
+  "generatedBy": "DPick.net Editorial",
+  "staging": true,
+  "batch": "batch3",
+  "count": 10,
+  "task": "DP-20261231-79",
+  "basedOn": {
+    "repo": "modu-kr/dpick-assets",
+    "branch": "main",
+    "note": "숨은그림찾기 랜덤 풀용 투명 누끼 소품 3차분(레트로 5 + 장난감 5). 추가 전용 스테이징이며 data/manifest.json과 라이브 dpick.net 게임 파일은 수정하지 않았다."
+  },
+  "paths": {
+    "baseDir": "assets/playground/hidden-props/batch3/",
+    "meta": "data/dpick-hidden-props-batch3-20270101.json"
+  },
+  "imageCommitSha": "9e3f017668fdb5bc5a28a1682985dbcee4ac7808",
+  "cdnBases": {
+    "pinnedJsdelivr": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@9e3f017668fdb5bc5a28a1682985dbcee4ac7808/assets/playground/hidden-props/batch3/",
+    "pinnedRaw": "https://raw.githubusercontent.com/modu-kr/dpick-assets/9e3f017668fdb5bc5a28a1682985dbcee4ac7808/assets/playground/hidden-props/batch3/",
+    "mainJsdelivr": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/playground/hidden-props/batch3/",
+    "mainRaw": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/assets/playground/hidden-props/batch3/"
+  },
+  "spec": {
+    "format": "PNG RGBA 8-bit, straight (non-premultiplied) alpha",
+    "size": "512x512 정사각, 오브젝트 타이트 크롭 후 최장변 410px(각 변 10% 여백) 중앙 배치",
+    "background": "투명(alpha 0). 흰 배경(#FFFFFF) 스튜디오 원본 생성 → isnet-general-use 매팅 → 배경 관통 구멍(손잡이 고리·바퀴/다리 사이·카세트 릴 허브·창문)은 투명 유지, 흰 다이얼·카세트 라벨 등 개체 내부는 불투명 복원 → alpha 정리(0.18 이하 잔shadow 제거, 0.82 이상 불투명) → 흰 테두리(rembg 마스크 1~2px 외곽 여유분)를 흰배경 매트 식으로 트림 → 경계색 디컨태미네이션(인접 불투명 내부색) → 프리멀티플라이드 LANCZOS 다운스케일",
+    "contentRules": "단일 사물·명확한 실루엣, 텍스트·로고·워터마크 0건, 칫솔류·일반 공류 0건. retro-04는 뚜껑·방위눈금(컴퍼스 로즈)이 있는 원형 항해 나침반(제도용 컴퍼스 아님)",
+    "alphaCoverage": "512x512 캔버스에서 alpha>=128 픽셀 비율(0~1)"
+  },
+  "verification": {
+    "visualInspection": "체커보드/어두운 배경/밝은 배경 접촉시트 + 2배 확대 컷 육안 10/10 검수 완료(흰 테두리 잔상·구멍 오류·절단·문자·로고 0건)",
+    "manifestUntouched": true,
+    "manifestBlobShaBeforeAfter": "e73dcde93902966213e4a9adf400eb830061a5c6"
+  },
+  "items": [
+    {
+      "order": 1,
+      "id": "retro-01-vintage-film-camera",
+      "category": "retro",
+      "categoryKo": "레트로",
+      "labelKo": "빈티지 필름 카메라",
+      "labelEn": "Vintage Film Camera",
+      "path": "assets/playground/hidden-props/batch3/retro-01-vintage-film-camera.png",
+      "width": 512,
+      "height": 512,
+      "sha256": "1ac7be9e68e92ac9dcbfc6b0375cf6075e80da87995ee3ac3d83e17f7b8d7cc5",
+      "bytes": 218071,
+      "alphaCoverage": 0.3486,
+      "cdnPinned": {
+        "jsdelivr": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@9e3f017668fdb5bc5a28a1682985dbcee4ac7808/assets/playground/hidden-props/batch3/retro-01-vintage-film-camera.png",
+        "raw": "https://raw.githubusercontent.com/modu-kr/dpick-assets/9e3f017668fdb5bc5a28a1682985dbcee4ac7808/assets/playground/hidden-props/batch3/retro-01-vintage-film-camera.png"
+      },
+      "cdnMain": {
+        "jsdelivr": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/playground/hidden-props/batch3/retro-01-vintage-film-camera.png",
+        "raw": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/assets/playground/hidden-props/batch3/retro-01-vintage-film-camera.png"
+      },
+      "imageCommitSha": "9e3f017668fdb5bc5a28a1682985dbcee4ac7808"
+    },
+    {
+      "order": 2,
+      "id": "retro-02-cassette-tape",
+      "category": "retro",
+      "categoryKo": "레트로",
+      "labelKo": "카세트테이프",
+      "labelEn": "Cassette Tape",
+      "path": "assets/playground/hidden-props/batch3/retro-02-cassette-tape.png",
+      "width": 512,
+      "height": 512,
+      "sha256": "b7be5eda77f65e00fff3326977c7aca233722ad010fd438771a6f2a5dccef83b",
+      "bytes": 239972,
+      "alphaCoverage": 0.445,
+      "cdnPinned": {
+        "jsdelivr": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@9e3f017668fdb5bc5a28a1682985dbcee4ac7808/assets/playground/hidden-props/batch3/retro-02-cassette-tape.png",
+        "raw": "https://raw.githubusercontent.com/modu-kr/dpick-assets/9e3f017668fdb5bc5a28a1682985dbcee4ac7808/assets/playground/hidden-props/batch3/retro-02-cassette-tape.png"
+      },
+      "cdnMain": {
+        "jsdelivr": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/playground/hidden-props/batch3/retro-02-cassette-tape.png",
+        "raw": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/assets/playground/hidden-props/batch3/retro-02-cassette-tape.png"
+      },
+      "imageCommitSha": "9e3f017668fdb5bc5a28a1682985dbcee4ac7808"
+    },
+    {
+      "order": 3,
+      "id": "retro-03-pocket-watch",
+      "category": "retro",
+      "categoryKo": "레트로",
+      "labelKo": "회중시계",
+      "labelEn": "Pocket Watch",
+      "path": "assets/playground/hidden-props/batch3/retro-03-pocket-watch.png",
+      "width": 512,
+      "height": 512,
+      "sha256": "6dea6cd26fb95207b47fdf7bdbd10debeccd2cb731b5027555429f6ecb7e39da",
+      "bytes": 186327,
+      "alphaCoverage": 0.3293,
+      "cdnPinned": {
+        "jsdelivr": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@9e3f017668fdb5bc5a28a1682985dbcee4ac7808/assets/playground/hidden-props/batch3/retro-03-pocket-watch.png",
+        "raw": "https://raw.githubusercontent.com/modu-kr/dpick-assets/9e3f017668fdb5bc5a28a1682985dbcee4ac7808/assets/playground/hidden-props/batch3/retro-03-pocket-watch.png"
+      },
+      "cdnMain": {
+        "jsdelivr": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/playground/hidden-props/batch3/retro-03-pocket-watch.png",
+        "raw": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/assets/playground/hidden-props/batch3/retro-03-pocket-watch.png"
+      },
+      "imageCommitSha": "9e3f017668fdb5bc5a28a1682985dbcee4ac7808"
+    },
+    {
+      "order": 4,
+      "id": "retro-04-brass-compass",
+      "category": "retro",
+      "categoryKo": "레트로",
+      "labelKo": "황동 나침반",
+      "labelEn": "Brass Compass",
+      "path": "assets/playground/hidden-props/batch3/retro-04-brass-compass.png",
+      "width": 512,
+      "height": 512,
+      "sha256": "eb275403832b4189638c7b1e3c80f9e760776dcf4c2a0f069ba285442c0de955",
+      "bytes": 225276,
+      "alphaCoverage": 0.3095,
+      "cdnPinned": {
+        "jsdelivr": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@9e3f017668fdb5bc5a28a1682985dbcee4ac7808/assets/playground/hidden-props/batch3/retro-04-brass-compass.png",
+        "raw": "https://raw.githubusercontent.com/modu-kr/dpick-assets/9e3f017668fdb5bc5a28a1682985dbcee4ac7808/assets/playground/hidden-props/batch3/retro-04-brass-compass.png"
+      },
+      "cdnMain": {
+        "jsdelivr": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/playground/hidden-props/batch3/retro-04-brass-compass.png",
+        "raw": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/assets/playground/hidden-props/batch3/retro-04-brass-compass.png"
+      },
+      "imageCommitSha": "9e3f017668fdb5bc5a28a1682985dbcee4ac7808"
+    },
+    {
+      "order": 5,
+      "id": "retro-05-rotary-telephone",
+      "category": "retro",
+      "categoryKo": "레트로",
+      "labelKo": "다이얼 전화기 미니어처",
+      "labelEn": "Rotary Telephone Miniature",
+      "path": "assets/playground/hidden-props/batch3/retro-05-rotary-telephone.png",
+      "width": 512,
+      "height": 512,
+      "sha256": "84b731e09431af1f4cfaf80db0850d9ee22ea36eca7a736a203b49ce0296defc",
+      "bytes": 186941,
+      "alphaCoverage": 0.3138,
+      "cdnPinned": {
+        "jsdelivr": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@9e3f017668fdb5bc5a28a1682985dbcee4ac7808/assets/playground/hidden-props/batch3/retro-05-rotary-telephone.png",
+        "raw": "https://raw.githubusercontent.com/modu-kr/dpick-assets/9e3f017668fdb5bc5a28a1682985dbcee4ac7808/assets/playground/hidden-props/batch3/retro-05-rotary-telephone.png"
+      },
+      "cdnMain": {
+        "jsdelivr": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/playground/hidden-props/batch3/retro-05-rotary-telephone.png",
+        "raw": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/assets/playground/hidden-props/batch3/retro-05-rotary-telephone.png"
+      },
+      "imageCommitSha": "9e3f017668fdb5bc5a28a1682985dbcee4ac7808"
+    },
+    {
+      "order": 6,
+      "id": "toy-01-wooden-spinning-top",
+      "category": "toy",
+      "categoryKo": "장난감",
+      "labelKo": "나무 팽이",
+      "labelEn": "Wooden Spinning Top",
+      "path": "assets/playground/hidden-props/batch3/toy-01-wooden-spinning-top.png",
+      "width": 512,
+      "height": 512,
+      "sha256": "964f512f8af2502b69be80ecf7de8854bbd8d8b3a8b032217ce73b744aa8ee15",
+      "bytes": 137870,
+      "alphaCoverage": 0.2252,
+      "cdnPinned": {
+        "jsdelivr": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@9e3f017668fdb5bc5a28a1682985dbcee4ac7808/assets/playground/hidden-props/batch3/toy-01-wooden-spinning-top.png",
+        "raw": "https://raw.githubusercontent.com/modu-kr/dpick-assets/9e3f017668fdb5bc5a28a1682985dbcee4ac7808/assets/playground/hidden-props/batch3/toy-01-wooden-spinning-top.png"
+      },
+      "cdnMain": {
+        "jsdelivr": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/playground/hidden-props/batch3/toy-01-wooden-spinning-top.png",
+        "raw": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/assets/playground/hidden-props/batch3/toy-01-wooden-spinning-top.png"
+      },
+      "imageCommitSha": "9e3f017668fdb5bc5a28a1682985dbcee4ac7808"
+    },
+    {
+      "order": 7,
+      "id": "toy-02-red-toy-train",
+      "category": "toy",
+      "categoryKo": "장난감",
+      "labelKo": "빨간 장난감 기차",
+      "labelEn": "Red Toy Train",
+      "path": "assets/playground/hidden-props/batch3/toy-02-red-toy-train.png",
+      "width": 512,
+      "height": 512,
+      "sha256": "2cc31e79ff5089a24b433eb78e5ec351b0fc9caeecc4a6e4f9117899c881e2af",
+      "bytes": 186653,
+      "alphaCoverage": 0.2921,
+      "cdnPinned": {
+        "jsdelivr": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@9e3f017668fdb5bc5a28a1682985dbcee4ac7808/assets/playground/hidden-props/batch3/toy-02-red-toy-train.png",
+        "raw": "https://raw.githubusercontent.com/modu-kr/dpick-assets/9e3f017668fdb5bc5a28a1682985dbcee4ac7808/assets/playground/hidden-props/batch3/toy-02-red-toy-train.png"
+      },
+      "cdnMain": {
+        "jsdelivr": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/playground/hidden-props/batch3/toy-02-red-toy-train.png",
+        "raw": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/assets/playground/hidden-props/batch3/toy-02-red-toy-train.png"
+      },
+      "imageCommitSha": "9e3f017668fdb5bc5a28a1682985dbcee4ac7808"
+    },
+    {
+      "order": 8,
+      "id": "toy-03-windup-robot",
+      "category": "toy",
+      "categoryKo": "장난감",
+      "labelKo": "태엽 로봇",
+      "labelEn": "Wind-Up Robot",
+      "path": "assets/playground/hidden-props/batch3/toy-03-windup-robot.png",
+      "width": 512,
+      "height": 512,
+      "sha256": "c607532c25731ebfd3543a76fb09ec9723fc3b3ccb18f37e2ffa1bfceafd2b32",
+      "bytes": 152203,
+      "alphaCoverage": 0.2088,
+      "cdnPinned": {
+        "jsdelivr": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@9e3f017668fdb5bc5a28a1682985dbcee4ac7808/assets/playground/hidden-props/batch3/toy-03-windup-robot.png",
+        "raw": "https://raw.githubusercontent.com/modu-kr/dpick-assets/9e3f017668fdb5bc5a28a1682985dbcee4ac7808/assets/playground/hidden-props/batch3/toy-03-windup-robot.png"
+      },
+      "cdnMain": {
+        "jsdelivr": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/playground/hidden-props/batch3/toy-03-windup-robot.png",
+        "raw": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/assets/playground/hidden-props/batch3/toy-03-windup-robot.png"
+      },
+      "imageCommitSha": "9e3f017668fdb5bc5a28a1682985dbcee4ac7808"
+    },
+    {
+      "order": 9,
+      "id": "toy-04-paper-pinwheel",
+      "category": "toy",
+      "categoryKo": "장난감",
+      "labelKo": "종이바람개비",
+      "labelEn": "Paper Pinwheel",
+      "path": "assets/playground/hidden-props/batch3/toy-04-paper-pinwheel.png",
+      "width": 512,
+      "height": 512,
+      "sha256": "21cebfc18a611647e8520e9b3fe2d89f979988b1d1766ca08d92b2457dcfda49",
+      "bytes": 87714,
+      "alphaCoverage": 0.1391,
+      "cdnPinned": {
+        "jsdelivr": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@9e3f017668fdb5bc5a28a1682985dbcee4ac7808/assets/playground/hidden-props/batch3/toy-04-paper-pinwheel.png",
+        "raw": "https://raw.githubusercontent.com/modu-kr/dpick-assets/9e3f017668fdb5bc5a28a1682985dbcee4ac7808/assets/playground/hidden-props/batch3/toy-04-paper-pinwheel.png"
+      },
+      "cdnMain": {
+        "jsdelivr": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/playground/hidden-props/batch3/toy-04-paper-pinwheel.png",
+        "raw": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/assets/playground/hidden-props/batch3/toy-04-paper-pinwheel.png"
+      },
+      "imageCommitSha": "9e3f017668fdb5bc5a28a1682985dbcee4ac7808"
+    },
+    {
+      "order": 10,
+      "id": "toy-05-rocking-horse",
+      "category": "toy",
+      "categoryKo": "장난감",
+      "labelKo": "목마 피규어",
+      "labelEn": "Rocking Horse Figurine",
+      "path": "assets/playground/hidden-props/batch3/toy-05-rocking-horse.png",
+      "width": 512,
+      "height": 512,
+      "sha256": "212b0632dbd54287b221057471c0c64f2d0dc6203b992932ad0e4d652c13a16c",
+      "bytes": 143932,
+      "alphaCoverage": 0.2337,
+      "cdnPinned": {
+        "jsdelivr": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@9e3f017668fdb5bc5a28a1682985dbcee4ac7808/assets/playground/hidden-props/batch3/toy-05-rocking-horse.png",
+        "raw": "https://raw.githubusercontent.com/modu-kr/dpick-assets/9e3f017668fdb5bc5a28a1682985dbcee4ac7808/assets/playground/hidden-props/batch3/toy-05-rocking-horse.png"
+      },
+      "cdnMain": {
+        "jsdelivr": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/playground/hidden-props/batch3/toy-05-rocking-horse.png",
+        "raw": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/assets/playground/hidden-props/batch3/toy-05-rocking-horse.png"
+      },
+      "imageCommitSha": "9e3f017668fdb5bc5a28a1682985dbcee4ac7808"
+    }
+  ]
+}
