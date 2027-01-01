@@ -9,7 +9,6 @@
  "site": "https://dpick.net",
  "locale": "ko-KR",
  "visibility": "public — modu-kr/dpick-assets main data/ 에 추가 전용 스테이징(라이브·manifest.json 무변경)",
- "brief": "handoffs/🧮-omni-고의도-계산기-5차-신규-3종-2027-공식-법령/plan.md",
  "standards": {
   "model": "DP-20261231-72 — Omni Calculator 모델(계산기+다국어+광고, 고의도 금융·생활·세무 계산기 확장) — 1~4차 팩에 이은 5차",
   "contentQuality": "DP-20261231-69 — 1,200~1,800자(공백 제외), 짧은 호흡(1~2줄 문단), 핵심 요약 표, 체크리스트 3줄, FAQ 5개, 1차 공식 출처, 금지어 0건, shareCardSpec 포함",
@@ -229,7 +228,7 @@
   ],
   "priorLocalSpecBatches": [
    {
-    "file": "tmpwork/dpick-new-calcs-spec-20261222.json",
+    "batch": "2026-12-22 신규 계산기 로컬 스펙 배치(비게시)",
     "calculatorIds": [
      "pension-credit",
      "unemployment",
@@ -240,7 +239,7 @@
     "status": "5종 모두 라이브 반영 완료(/calc/*)"
    },
    {
-    "file": "tmpwork/dpick-new-calcs-batch2-spec-20261223.json",
+    "batch": "2026-12-23 신규 계산기 로컬 스펙 배치 2(비게시)",
     "calculatorIds": [
      "rent-convert",
      "prepayment-fee",
@@ -5571,7 +5570,7 @@
  },
  "testResults": {
   "executedAtKst": "2027-01-02 04:18 KST",
-  "engine": "Python 3 기준 엔진(engine.py) + dukpy(Duktape) JS logicJs 교차검산",
+  "engine": "Python 3 기준 엔진 + dukpy(Duktape) JS logicJs 교차검산",
   "jsRuntime": "dukpy 0.6.0",
   "summary": {
    "cases": 55,
@@ -7405,11 +7404,7 @@
   "checkedAtKst": "2027-01-02 04:26 KST",
   "forbiddenWordsChecked": [
    "최저가",
-   "모모",
-   "지니",
-   "유나",
-   "강비서",
-   "김비서",
+   "내부 관계자 호칭(비공개)",
    "챗지피티",
    "제미나이",
    "클로드",

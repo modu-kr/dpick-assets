@@ -3,7 +3,6 @@
 - **packId**: `dpick-calc-omni-pack5-20270102` · **version**: `2027-01-02.5`
 - **generatedAtKst**: 2027-01-02 04:26 KST
 - **visibility**: public — modu-kr/dpick-assets main data/ 에 추가 전용 스테이징(라이브·manifest.json 무변경)
-- **근거**: `handoffs/🧮-omni-고의도-계산기-5차-신규-3종-2027-공식-법령/plan.md`
 - **기준 모델**: DP-20261231-72 — Omni Calculator 모델(계산기+다국어+광고, 고의도 금융·생활·세무 계산기 확장) — 1~4차 팩에 이은 5차
 - **콘텐츠 기준**: DP-20261231-69 — 1,200~1,800자(공백 제외), 짧은 호흡(1~2줄 문단), 핵심 요약 표, 체크리스트 3줄, FAQ 5개, 1차 공식 출처, 금지어 0건, shareCardSpec 포함
 - **라이브·manifest**: 무변경(추가 전용, data/ 2파일)
