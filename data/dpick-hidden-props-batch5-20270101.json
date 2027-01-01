@@ -1,0 +1,270 @@
+{
+  "project": "디픽넷 놀이터 숨은그림찾기 랜덤 풀 전환 — 투명 누끼 소품 5차 10종(액세서리 5 + 생활잡화 5), 누적 50/50 완결",
+  "patchId": "dpick-hidden-props-batch5-20270101",
+  "generatedAt": "2027-01-01T14:03:52+09:00",
+  "generatedBy": "DPick.net Editorial",
+  "staging": true,
+  "batch": "batch5",
+  "count": 10,
+  "task": "DP-20261231-79",
+  "basedOn": {
+    "repo": "modu-kr/dpick-assets",
+    "branch": "main",
+    "note": "숨은그림찾기 랜덤 풀용 투명 누끼 소품 5차분(액세서리 5 + 생활잡화 5)으로 모모 담당 50종이 모두 채워졌다. 추가 전용 스테이징이며 data/manifest.json과 라이브 dpick.net 게임 파일은 수정하지 않았다."
+  },
+  "paths": {
+    "baseDir": "assets/playground/hidden-props/batch5/",
+    "meta": "data/dpick-hidden-props-batch5-20270101.json"
+  },
+  "imageCommitSha": "832041d4824f011310dfe460df1eb62680d6108a",
+  "cdnBases": {
+    "pinnedJsdelivr": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@832041d4824f011310dfe460df1eb62680d6108a/assets/playground/hidden-props/batch5/",
+    "pinnedRaw": "https://raw.githubusercontent.com/modu-kr/dpick-assets/832041d4824f011310dfe460df1eb62680d6108a/assets/playground/hidden-props/batch5/",
+    "mainJsdelivr": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/playground/hidden-props/batch5/",
+    "mainRaw": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/assets/playground/hidden-props/batch5/"
+  },
+  "spec": {
+    "format": "PNG RGBA 8-bit, straight (non-premultiplied) alpha",
+    "size": "512x512 정사각, 오브젝트 타이트 크롭 후 최장변 410px(각 변 10% 여백) 중앙 배치",
+    "background": "투명(alpha 0). 배경 제거는 흰 배경(#FFFFFF) 스튜디오 원본 생성 → isnet-general-use 매팅 → alpha 정리(0.18 이하 제거, 0.82 이상 불투명) → 경계색 디컨태미네이션(가장 가까운 불투명 내부색 확장) → 프리멀티플라이드 LANCZOS 다운스케일",
+    "contentRules": "단일 사물·명확한 실루엣, 텍스트·로고·워터마크 0건, 칫솔류·일반 공류 0건",
+    "alphaCoverage": "512x512 캔버스에서 alpha>=128 픽셀 비율(0~1)"
+  },
+  "verification": {
+    "visualInspection": "체커보드/어두운 배경/밝은 배경 접촉시트 + 2x 확대 크롭 육안 10/10 검수 완료(흰 테두리 잔상·절단·문자·로고 0건; 안경 렌즈 내부·열쇠 고리/열쇠머리 구멍·옷걸이 훅 틈과 삼각 여백·물뿌리개 손잡이 구멍·거울 손잡이 투각은 정상 투명 처리, 거울 유리와 진주 하이라이트는 불투명 유지 확인)",
+    "manifestUntouched": true,
+    "manifestBlobShaBeforeAfter": "e73dcde93902966213e4a9adf400eb830061a5c6"
+  },
+  "items": [
+    {
+      "order": 1,
+      "id": "accessory-01-pearl-brooch",
+      "category": "accessory",
+      "categoryKo": "액세서리",
+      "labelKo": "진주 브로치",
+      "labelEn": "Pearl Brooch",
+      "path": "assets/playground/hidden-props/batch5/accessory-01-pearl-brooch.png",
+      "width": 512,
+      "height": 512,
+      "sha256": "5843b79dd2e1837999119fdf45a4b4ab153bde0bf8fc4e87d6ef2253cad7760b",
+      "bytes": 276700,
+      "alphaCoverage": 0.3785,
+      "cdnPinned": {
+        "jsdelivr": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@832041d4824f011310dfe460df1eb62680d6108a/assets/playground/hidden-props/batch5/accessory-01-pearl-brooch.png",
+        "raw": "https://raw.githubusercontent.com/modu-kr/dpick-assets/832041d4824f011310dfe460df1eb62680d6108a/assets/playground/hidden-props/batch5/accessory-01-pearl-brooch.png"
+      },
+      "cdnMain": {
+        "jsdelivr": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/playground/hidden-props/batch5/accessory-01-pearl-brooch.png",
+        "raw": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/assets/playground/hidden-props/batch5/accessory-01-pearl-brooch.png"
+      },
+      "imageCommitSha": "832041d4824f011310dfe460df1eb62680d6108a"
+    },
+    {
+      "order": 2,
+      "id": "accessory-02-horn-rimmed-glasses",
+      "category": "accessory",
+      "categoryKo": "액세서리",
+      "labelKo": "뿔테 안경",
+      "labelEn": "Horn-rimmed Glasses",
+      "path": "assets/playground/hidden-props/batch5/accessory-02-horn-rimmed-glasses.png",
+      "width": 512,
+      "height": 512,
+      "sha256": "d6211c84b0968543287dde13e890bae37dca77e3b07fc0048baf7c97c2a0c4e3",
+      "bytes": 43692,
+      "alphaCoverage": 0.0558,
+      "cdnPinned": {
+        "jsdelivr": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@832041d4824f011310dfe460df1eb62680d6108a/assets/playground/hidden-props/batch5/accessory-02-horn-rimmed-glasses.png",
+        "raw": "https://raw.githubusercontent.com/modu-kr/dpick-assets/832041d4824f011310dfe460df1eb62680d6108a/assets/playground/hidden-props/batch5/accessory-02-horn-rimmed-glasses.png"
+      },
+      "cdnMain": {
+        "jsdelivr": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/playground/hidden-props/batch5/accessory-02-horn-rimmed-glasses.png",
+        "raw": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/assets/playground/hidden-props/batch5/accessory-02-horn-rimmed-glasses.png"
+      },
+      "imageCommitSha": "832041d4824f011310dfe460df1eb62680d6108a"
+    },
+    {
+      "order": 3,
+      "id": "accessory-03-leather-wristwatch",
+      "category": "accessory",
+      "categoryKo": "액세서리",
+      "labelKo": "가죽 손목시계",
+      "labelEn": "Leather Wristwatch",
+      "path": "assets/playground/hidden-props/batch5/accessory-03-leather-wristwatch.png",
+      "width": 512,
+      "height": 512,
+      "sha256": "0fa54b1391629ba697d76cfbc3fdff05c6e4c9c86bbe97d83573edfc3a6b22e3",
+      "bytes": 175486,
+      "alphaCoverage": 0.2972,
+      "cdnPinned": {
+        "jsdelivr": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@832041d4824f011310dfe460df1eb62680d6108a/assets/playground/hidden-props/batch5/accessory-03-leather-wristwatch.png",
+        "raw": "https://raw.githubusercontent.com/modu-kr/dpick-assets/832041d4824f011310dfe460df1eb62680d6108a/assets/playground/hidden-props/batch5/accessory-03-leather-wristwatch.png"
+      },
+      "cdnMain": {
+        "jsdelivr": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/playground/hidden-props/batch5/accessory-03-leather-wristwatch.png",
+        "raw": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/assets/playground/hidden-props/batch5/accessory-03-leather-wristwatch.png"
+      },
+      "imageCommitSha": "832041d4824f011310dfe460df1eb62680d6108a"
+    },
+    {
+      "order": 4,
+      "id": "accessory-04-silk-scarf",
+      "category": "accessory",
+      "categoryKo": "액세서리",
+      "labelKo": "실크 스카프",
+      "labelEn": "Silk Scarf",
+      "path": "assets/playground/hidden-props/batch5/accessory-04-silk-scarf.png",
+      "width": 512,
+      "height": 512,
+      "sha256": "cbce4c8608e6f2eea70e3f106de3481d49d3569a6a5062b76defd2e6075d483a",
+      "bytes": 168990,
+      "alphaCoverage": 0.2251,
+      "cdnPinned": {
+        "jsdelivr": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@832041d4824f011310dfe460df1eb62680d6108a/assets/playground/hidden-props/batch5/accessory-04-silk-scarf.png",
+        "raw": "https://raw.githubusercontent.com/modu-kr/dpick-assets/832041d4824f011310dfe460df1eb62680d6108a/assets/playground/hidden-props/batch5/accessory-04-silk-scarf.png"
+      },
+      "cdnMain": {
+        "jsdelivr": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/playground/hidden-props/batch5/accessory-04-silk-scarf.png",
+        "raw": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/assets/playground/hidden-props/batch5/accessory-04-silk-scarf.png"
+      },
+      "imageCommitSha": "832041d4824f011310dfe460df1eb62680d6108a"
+    },
+    {
+      "order": 5,
+      "id": "accessory-05-brass-keys",
+      "category": "accessory",
+      "categoryKo": "액세서리",
+      "labelKo": "황동 열쇠 뭉치",
+      "labelEn": "Brass Keys",
+      "path": "assets/playground/hidden-props/batch5/accessory-05-brass-keys.png",
+      "width": 512,
+      "height": 512,
+      "sha256": "47a55062ed92e49a39d612b8674bcc6cccb4e70c17cc91389c647189868fd352",
+      "bytes": 109977,
+      "alphaCoverage": 0.127,
+      "cdnPinned": {
+        "jsdelivr": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@832041d4824f011310dfe460df1eb62680d6108a/assets/playground/hidden-props/batch5/accessory-05-brass-keys.png",
+        "raw": "https://raw.githubusercontent.com/modu-kr/dpick-assets/832041d4824f011310dfe460df1eb62680d6108a/assets/playground/hidden-props/batch5/accessory-05-brass-keys.png"
+      },
+      "cdnMain": {
+        "jsdelivr": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/playground/hidden-props/batch5/accessory-05-brass-keys.png",
+        "raw": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/assets/playground/hidden-props/batch5/accessory-05-brass-keys.png"
+      },
+      "imageCommitSha": "832041d4824f011310dfe460df1eb62680d6108a"
+    },
+    {
+      "order": 6,
+      "id": "daily-01-wooden-hanger",
+      "category": "daily",
+      "categoryKo": "생활잡화",
+      "labelKo": "나무 옷걸이",
+      "labelEn": "Wooden Hanger",
+      "path": "assets/playground/hidden-props/batch5/daily-01-wooden-hanger.png",
+      "width": 512,
+      "height": 512,
+      "sha256": "c71b5540157861796f2915b8b81d3fc8985feeb43a2a74a686643075bf435cfb",
+      "bytes": 47780,
+      "alphaCoverage": 0.0648,
+      "cdnPinned": {
+        "jsdelivr": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@832041d4824f011310dfe460df1eb62680d6108a/assets/playground/hidden-props/batch5/daily-01-wooden-hanger.png",
+        "raw": "https://raw.githubusercontent.com/modu-kr/dpick-assets/832041d4824f011310dfe460df1eb62680d6108a/assets/playground/hidden-props/batch5/daily-01-wooden-hanger.png"
+      },
+      "cdnMain": {
+        "jsdelivr": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/playground/hidden-props/batch5/daily-01-wooden-hanger.png",
+        "raw": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/assets/playground/hidden-props/batch5/daily-01-wooden-hanger.png"
+      },
+      "imageCommitSha": "832041d4824f011310dfe460df1eb62680d6108a"
+    },
+    {
+      "order": 7,
+      "id": "daily-02-brass-desk-bell",
+      "category": "daily",
+      "categoryKo": "생활잡화",
+      "labelKo": "황동 탁상벨",
+      "labelEn": "Brass Desk Bell",
+      "path": "assets/playground/hidden-props/batch5/daily-02-brass-desk-bell.png",
+      "width": 512,
+      "height": 512,
+      "sha256": "3901a64bb3ea870e714fd9611b2811f22a9c28540922375a1e7f94238a96b4d3",
+      "bytes": 173588,
+      "alphaCoverage": 0.3526,
+      "cdnPinned": {
+        "jsdelivr": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@832041d4824f011310dfe460df1eb62680d6108a/assets/playground/hidden-props/batch5/daily-02-brass-desk-bell.png",
+        "raw": "https://raw.githubusercontent.com/modu-kr/dpick-assets/832041d4824f011310dfe460df1eb62680d6108a/assets/playground/hidden-props/batch5/daily-02-brass-desk-bell.png"
+      },
+      "cdnMain": {
+        "jsdelivr": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/playground/hidden-props/batch5/daily-02-brass-desk-bell.png",
+        "raw": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/assets/playground/hidden-props/batch5/daily-02-brass-desk-bell.png"
+      },
+      "imageCommitSha": "832041d4824f011310dfe460df1eb62680d6108a"
+    },
+    {
+      "order": 8,
+      "id": "daily-03-purple-folding-umbrella",
+      "category": "daily",
+      "categoryKo": "생활잡화",
+      "labelKo": "보라 접이식 우산",
+      "labelEn": "Purple Folding Umbrella",
+      "path": "assets/playground/hidden-props/batch5/daily-03-purple-folding-umbrella.png",
+      "width": 512,
+      "height": 512,
+      "sha256": "68e9f1b0bafc9d78ce67ba07335ea3d8badfdb9376964c053fcf4a8f0b4cd21a",
+      "bytes": 55069,
+      "alphaCoverage": 0.0779,
+      "cdnPinned": {
+        "jsdelivr": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@832041d4824f011310dfe460df1eb62680d6108a/assets/playground/hidden-props/batch5/daily-03-purple-folding-umbrella.png",
+        "raw": "https://raw.githubusercontent.com/modu-kr/dpick-assets/832041d4824f011310dfe460df1eb62680d6108a/assets/playground/hidden-props/batch5/daily-03-purple-folding-umbrella.png"
+      },
+      "cdnMain": {
+        "jsdelivr": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/playground/hidden-props/batch5/daily-03-purple-folding-umbrella.png",
+        "raw": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/assets/playground/hidden-props/batch5/daily-03-purple-folding-umbrella.png"
+      },
+      "imageCommitSha": "832041d4824f011310dfe460df1eb62680d6108a"
+    },
+    {
+      "order": 9,
+      "id": "daily-04-hand-mirror",
+      "category": "daily",
+      "categoryKo": "생활잡화",
+      "labelKo": "손거울",
+      "labelEn": "Hand Mirror",
+      "path": "assets/playground/hidden-props/batch5/daily-04-hand-mirror.png",
+      "width": 512,
+      "height": 512,
+      "sha256": "ccf1ca94604199ec09f9249cc379f3b40d0372969fafa77add0631fb5bd7df46",
+      "bytes": 102565,
+      "alphaCoverage": 0.147,
+      "cdnPinned": {
+        "jsdelivr": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@832041d4824f011310dfe460df1eb62680d6108a/assets/playground/hidden-props/batch5/daily-04-hand-mirror.png",
+        "raw": "https://raw.githubusercontent.com/modu-kr/dpick-assets/832041d4824f011310dfe460df1eb62680d6108a/assets/playground/hidden-props/batch5/daily-04-hand-mirror.png"
+      },
+      "cdnMain": {
+        "jsdelivr": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/playground/hidden-props/batch5/daily-04-hand-mirror.png",
+        "raw": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/assets/playground/hidden-props/batch5/daily-04-hand-mirror.png"
+      },
+      "imageCommitSha": "832041d4824f011310dfe460df1eb62680d6108a"
+    },
+    {
+      "order": 10,
+      "id": "daily-05-green-watering-can",
+      "category": "daily",
+      "categoryKo": "생활잡화",
+      "labelKo": "초록 물뿌리개",
+      "labelEn": "Green Watering Can",
+      "path": "assets/playground/hidden-props/batch5/daily-05-green-watering-can.png",
+      "width": 512,
+      "height": 512,
+      "sha256": "104ae28d4fe94b83a2d283796935a4afbd5a2781fb762614421a03232661a258",
+      "bytes": 135459,
+      "alphaCoverage": 0.2319,
+      "cdnPinned": {
+        "jsdelivr": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@832041d4824f011310dfe460df1eb62680d6108a/assets/playground/hidden-props/batch5/daily-05-green-watering-can.png",
+        "raw": "https://raw.githubusercontent.com/modu-kr/dpick-assets/832041d4824f011310dfe460df1eb62680d6108a/assets/playground/hidden-props/batch5/daily-05-green-watering-can.png"
+      },
+      "cdnMain": {
+        "jsdelivr": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/playground/hidden-props/batch5/daily-05-green-watering-can.png",
+        "raw": "https://raw.githubusercontent.com/modu-kr/dpick-assets/main/assets/playground/hidden-props/batch5/daily-05-green-watering-can.png"
+      },
+      "imageCommitSha": "832041d4824f011310dfe460df1eb62680d6108a"
+    }
+  ]
+}
