@@ -120,4 +120,21 @@
 
 ## 7. CDN 4경로 SHA-256 검증
 
-__CDN_SECTION__
+- **납품 커밋(본문 추가)**: `ad139281ed25cc777375f6e1fe66f614e8adece9` (부모 `921b49c3eb9b402cf4d253ae98c4999aba9902b6`, `modu-kr/dpick-assets` `main`)
+- **커밋 경로**: `data/dpick-lifestyle-v2-batch3-20270102.json` · `data/dpick-lifestyle-v2-batch3-20270102.md` 추가 전용, `data/manifest.json` blob 무변경(`e73dcde93902966213e4a9adf400eb830061a5c6`).
+- **검증 시각**: 2027-01-02 04:47~04:49 KST, 4경로 × 2파일 = **8/8 SHA-256 일치 · HTTP 200**.
+
+| 경로 | JSON HTTP·bytes·sha256 | MD HTTP·bytes·sha256 | 판정 |
+|---|---|---|---|
+| `raw.githubusercontent.com/modu-kr/dpick-assets@ad139281…` | 200 · 100,728 · `c3c7c9a44587…` | 200 · 19,963 · `7a8532595652…` | 일치 |
+| `cdn.jsdelivr.net/gh/modu-kr/dpick-assets@ad139281…` | 200 · 100,728 · `c3c7c9a44587…` | 200 · 19,963 · `7a8532595652…` | 일치 |
+| `cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main` | 200 · 100,728 · `c3c7c9a44587…` | 200 · 19,963 · `7a8532595652…` | 일치 |
+| `modu-kr.github.io/dpick-assets` | 200 · 100,728 · `c3c7c9a44587…` | 200 · 19,963 · `7a8532595652…` | 일치 |
+
+- **전체 SHA-256**
+  - JSON: `c3c7c9a445873d83700d021b38921c8d4984c28e0a78d41472c981f5017924b9`
+  - MD(본문 추가 커밋 `ad139281` 시점): `7a85325956522be22c8362632240f7c258717d4365d9dc89da1b8f7e1a154641`
+  - 본 MD의 CDN 기록 갱신 커밋에서 MD 해시는 바뀌며(JSON 불변), 최종 HEAD 커밋 SHA·최종 MD sha256은 납품 보고에 기재.
+- **고정 핀 CDN URL (뮤즈 이미지 확정·라이브 반영 시 사용 권장)**
+  - `https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@ad139281ed25cc777375f6e1fe66f614e8adece9/data/dpick-lifestyle-v2-batch3-20270102.json`
+  - `https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@ad139281ed25cc777375f6e1fe66f614e8adece9/data/dpick-lifestyle-v2-batch3-20270102.md`
