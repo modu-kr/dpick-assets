@@ -4,20 +4,35 @@
  "kind": "welfare-expiry-and-calc-additional-defects-patch",
  "title": "디픽넷 /welfare 마감 잔존(W-01~06) + 계산기 26종 추가 결함(C-01~10) 복붙 패치 팩 (2027-01-01)",
  "site": "https://dpick.net",
- "generatedAtKst": "2027-01-01 05:30 KST",
+ "generatedAtKst": "2027-01-01 13:20 KST",
  "status": "staging-patch-only",
  "readOnly": true,
- "note": "라이브(dpick.net)·data/manifest.json은 수정하지 않았다. 2027-01-01 04:49~05:03 KST 읽기 전용 감사(tmpwork/dpick-welfare-calc-audit-20270101.md)의 W-01~06·C-01~10을 복붙 가능한 before→after 편집으로 스테이징한 문서다. 2027 수치 동기화 팩(fef75746)과 중복되지 않는 추가 결함만 담았고, NUM-xx와 이어지는 C-02·C-03·C-04·C-05·C-06·C-10은 적용 순서를 applyGuide에 적었다.",
+ "note": "라이브(dpick.net)·data/manifest.json은 수정하지 않았다. 2027-01-01 04:49~05:03 KST 읽기 전용 감사로 만든 v1.0.0(d1770f52)을 독립 교차검수 수정요청(P1 2·P2 4·P3 4)에 따라 개정한 v1.1.0이다. 2027 수치 동기화 팩 v1.1.0(53e74a39, NUM-01~22)을 먼저 적용한 뒤 이 팩 순서로 적용하며, W-02 e1·W-05는 2027-01-01 12:58 KST 라이브 API 실측(소상공인 2027년 13건 모집 중), C-09는 pension-credit·card·calculators.js의 기준일, C-03은 53e74a39 이후 남은 제목 6곳만 다룬다.",
+ "version": "1.1.0",
+ "revision": "독립 교차검수 수정요청 전량 반영 개정 v1.1.0 (2027-01-01) — P1 2(W-02 e1·W-05 2027 API 실측 재작성, 선행 53e74a39 의존 해소 확인) · P2 4(C-09 기준일 edit 추가, C-02 verify 입력 정정, NC-04 정합 확인, C-03 잔존 0 확인) · P3 4(C-05 인과·수수료 출처, C-06 법률번호, postCheck 표기, 내부 경로 제거). 항목 16 · edit 49 · data edit 22. 라이브·manifest.json 무변경(스테이징 문서 갱신 전용).",
+ "supersedes": {
+  "version": "1.0.0",
+  "commit": "d1770f52a531cf911e208034d3a504e2e09d8911",
+  "jsonSha256": "f87b49b0579dd15b3eb872bc2afbbba8849fa37afec35ec41f0dd963dfec432b",
+  "mdSha256": "f9b4fa1afc2fe4bbcedb5432fed58da83cbfaba4808981ccea9ff283abe7b64d"
+ },
+ "predecessorPack": {
+  "packId": "dpick-2027-numbers-sync-pack-20270101",
+  "version": "1.1.0",
+  "commit": "53e74a39b01bf6a41291e3f6d45495d56a9587e8",
+  "jsonSha256": "0418ac2c926ed56952eda6d8ecafa5fb1e05f6a064945e0d302f94ebbc8d73b4",
+  "note": "v1.0.0이 의존하던 fef75746(NUM-01~21)은 직전 교차검수 P1 6건 미수정 판본이었다. 53e74a39(v1.1.0, NUM-01~22, edit 305)가 그 수정을 반영했고, 이 팩은 53e74a39 선적용 후 순차 적용 49/49 일치를 시뮬레이션으로 확인했다."
+ },
  "baseline": {
-  "capturedAtKst": "2027-01-01 05:06~05:20 KST (라이브 GET, 전부 HTTP 200)",
+  "capturedAtKst": "2027-01-01 12:58~13:04 KST (라이브 GET, 전부 HTTP 200)",
   "deployHint": "a193",
   "files": [
    {
     "url": "https://dpick.net/welfare",
     "snapshot": "welfare.html",
     "http": 200,
-    "bytes": 82594,
-    "sha256": "9443b601bc8b1254c6e7e14896c30435ae3a77142d4e14eff6e3eda4bd50ec03"
+    "bytes": 83486,
+    "sha256": "cd4a6a01d79e011fc071e979d4863bd86213fd55177f69d1af283be1908ee8d6"
    },
    {
     "url": "https://dpick.net/data/scholarships.json",
@@ -51,67 +66,67 @@
     "url": "https://dpick.net/calc/unemployment",
     "snapshot": "calc_unemployment.html",
     "http": 200,
-    "bytes": 74669,
-    "sha256": "3b135c6893aef33c595de2e1fa95dd6db9a4cd4633476cf7498a4aee6bef64b8"
+    "bytes": 75561,
+    "sha256": "3029fa836bdb3a54b0e644b4f51f6486297508e1366290c53183f04a8b9d3023"
    },
    {
     "url": "https://dpick.net/calc/medical-bill",
     "snapshot": "calc_medical-bill.html",
     "http": 200,
-    "bytes": 102974,
-    "sha256": "6be20e684f27ba4c4a7ef1d29230c38f28ca9cfee44a64e67bd93c883f3bc69d"
+    "bytes": 103866,
+    "sha256": "7d2d4cdbfaa88ec39a9e005ade56c4e2bbb7a2feb8c6bb7192028c1c318d5206"
    },
    {
     "url": "https://dpick.net/calc/customs-duty",
     "snapshot": "calc_customs-duty.html",
     "http": 200,
-    "bytes": 95892,
-    "sha256": "5c9fd3ca75441c5b29093564cf8347e889be4745ad28b347b0f77831ccccae07"
+    "bytes": 96784,
+    "sha256": "19bf6cef03d0bb63451f67a394d444e1b552c3146d927516f6bc7f02da16d47a"
    },
    {
     "url": "https://dpick.net/calc/year-end-refund",
     "snapshot": "calc_year-end-refund.html",
     "http": 200,
-    "bytes": 69200,
-    "sha256": "b8368798ee37de3dcf2e8b570566c643f72227df7ff72a9eb219b0160bcd9bdb"
+    "bytes": 70092,
+    "sha256": "033aebde6294f31905810f7a3122991cd90f214c68af3d6df8c21b4fb2230b02"
    },
    {
     "url": "https://dpick.net/calc/card",
     "snapshot": "calc_card.html",
     "http": 200,
-    "bytes": 70954,
-    "sha256": "d435257be4cd212983228081fd2490b6c7331b89abc3ce30050ba1fa143f2223"
+    "bytes": 71846,
+    "sha256": "c207d68b9a325c50fabbe8589a01dedf5290031d1d9f87d0d4da906b7d32b630"
    },
    {
     "url": "https://dpick.net/calc/pension-credit",
     "snapshot": "calc_pension-credit.html",
     "http": 200,
-    "bytes": 73532,
-    "sha256": "ffceee3c18dc0cffa559ee2ba3afd7cb56dc3f5de629de8ea3288bd3d2e0c145"
+    "bytes": 74424,
+    "sha256": "a49c7104ffa740c3ca2fe31b21cf3020559af2784bde4721b3b2aec88ca954e7"
    },
    {
     "url": "https://dpick.net/calc/dday",
     "snapshot": "calc_dday.html",
     "http": 200,
-    "bytes": 76459,
-    "sha256": "e1a088ba87d1c907e43ad49bdb6b1510c3e6896d505ffbab8da2fd017ce627af"
+    "bytes": 77351,
+    "sha256": "b795cb8b0e73ebdb6efc69b87de3cfd03bb6e52dfe5cb64fd5c973f4c3843d59"
    },
    {
     "url": "https://dpick.net/calc/salary",
     "snapshot": "calc_salary.html",
     "http": 200,
-    "bytes": 76059,
-    "sha256": "11b93255e76dc3c828b76aff7ebffb41fc1df832de6678317364b6824d269524"
+    "bytes": 76951,
+    "sha256": "fc30ee1408c151c577de91094e873ee457e0d37514facef31fad4bed837b54d5"
    },
    {
     "url": "https://dpick.net/calc/minwage",
     "snapshot": "calc_minwage.html",
     "http": 200,
-    "bytes": 69075,
-    "sha256": "23e7d5d48096cb6ed5fc96b6bf18347cc8240fad23483a118c085b854d8856db"
+    "bytes": 69967,
+    "sha256": "969dacf206e38406ee1307e7277e790b9dc614f4c888ed95c4bb20dab2fabeb6"
    }
   ],
-  "note": "fef75746 수치 동기화 팩은 05:20 KST 현재 라이브에 아직 적용되지 않았다(calculators.js·year-end-refund.js·scholarships.json 해시가 감사 보고서와 동일). /welfare·/calc/* HTML 해시는 스냅샷 시점 기준이며, 이후 재조회 시 Cloudflare 챌린지 토큰 값만 달라지고 본문은 동일함을 확인했다(2027-01-01 05:5x KST)."
+  "note": "v1.0.0 스냅샷(05:06~05:20 KST)과 비교해 HTML 10장이 모두 +892 B(전역 <script id=\"dpLangHiddenFlag\">·<style id=\"dpLangHiddenCss\"> 삽입) 달라졌고, calculators.js·year-end-refund.js·api-corners.js·scholarships.json 4개는 바이트·SHA 동일하다. Cloudflare 챌린지 토큰 값은 요청마다 달라진다. 53e74a39 수치 동기화 팩은 이 시점 라이브에 아직 적용되지 않았다."
  },
  "summary": {
   "itemsTotal": 16,
@@ -142,7 +157,7 @@
    "계산기-연금저축·카드 제목": 1,
    "계산기-연봉·D-day·관부가세": 1
   },
-  "editsTotal": 50,
+  "editsTotal": 49,
   "editsWithMultipleOccurrences": 5,
   "dataEditsTotal": 22,
   "opsOnlyItems": [
@@ -150,10 +165,10 @@
    "W-06"
   ],
   "anchorCheck": {
-   "liveSnapshotMatched": 49,
+   "liveSnapshotMatched": 48,
    "deferredAfterNumbersPack": 1,
-   "afterNumbersPackMatched": 50,
-   "editsTotal": 50
+   "afterNumbersPackMatched": 49,
+   "editsTotal": 49
   },
   "simulationChecks": {
    "welfare": {
@@ -649,8 +664,8 @@
    "priority": "P1",
    "status": "open",
    "category": "복지-장학금·소상공인",
-   "title": "/welfare <noscript> '대표 항목'에 만료 8건(장학금 5 + 소상공인 3) 잔존 — 2027-01-01 모집 중 6+1건으로 교체",
-   "impact": "자바스크립트 없이 크롤러·미리보기가 읽는 정적 요약(<noscript>)에 2026년에 끝난 장학금 5건과 소상공인 공고 3건이 그대로 노출된다. 검색·생성형 검색 스니펫이 만료 공고를 대표 항목으로 인용할 수 있다.",
+   "title": "/welfare <noscript> '대표 항목'에 만료 8건(장학금 5 + 소상공인 3) 잔존 — 2027-01-01 모집 중 6+13건으로 교체",
+   "impact": "자바스크립트 없이 크롤러·미리보기가 읽는 정적 요약(<noscript>)에 2026년에 끝난 장학금 5건과 소상공인 공고 3건이 그대로 노출되고, 요약 문단 수치(중앙부처 461·지자체 4,838·보조금24 10,852·소상공인 118건)도 현재 API 응답(458·4,786·10,847·13건)과 어긋난다. 검색·생성형 검색 스니펫이 만료 공고와 옛 수치를 대표 항목으로 인용할 수 있다.",
    "affected": {
     "liveUrls": [
      "https://dpick.net/welfare"
@@ -669,7 +684,12 @@
     {
      "label": "소상공인 대표 항목",
      "before": "3건 전부 만료(소담스퀘어 당산·부산·대구)",
-     "after": "1건 모집 중(202616050500 '26년 중소기업제품전용판매장(면세장), ~2027-03-31)"
+     "after": "2027년 응답 13건 전부 모집 중(202703010100~202703011200·202716010100) 중 대표 6건 수록(마감 임박 순)"
+    },
+    {
+     "label": "noscript 요약 문단 수치",
+     "before": "중앙부처 461건·지자체 4,838건·보조금24 10,852건·소상공인 118건",
+     "after": "중앙부처 458건·지자체 4,786건·보조금24 10,847건·소상공인 13건(2027년 공고)"
     },
     {
      "label": "중앙부처·지자체·보조금24 대표 항목",
@@ -680,13 +700,19 @@
    "evidence": [
     {
      "org": "디픽넷 라이브",
-     "doc": "/welfare HTML 82,594 B sha256 9443b601… — noscript 안 장학금 ul 5건, 소상공인 ul 3건 모두 end<=2026-12-31(또는 12-28)",
+     "doc": "/welfare HTML 83,486 B sha256 cd4a6a01… — noscript 안 장학금 ul 5건, 소상공인 ul 3건 모두 end<=2026-12-31(또는 12-28). 요약 문단은 정적 빌드 시점 수치(중앙부처 461·지자체 4,838·보조금24 10,852·소상공인 118건)",
      "date": "2027-01-01",
      "http": 200
     },
     {
      "org": "디픽넷 라이브",
-     "doc": "data/scholarships.json 2027-01-01 기준 isOpen 6건(high-1155, college-315·321·322·323, high-410) / /api/public/welfare/smallbiz?size=100 중 start<=2027-01-01<=end 1건(202616050500)",
+     "doc": "data/scholarships.json 2027-01-01 기준 isOpen 6건(high-1155, college-315·321·322·323, high-410) / GET /api/public/welfare/smallbiz?size=100 (2027-01-01 12:58 KST) — total 13, year 2027, meta.builtAt 2027-01-01 04:50, revalidated true, last-modified 2026-12-31 19:50:08 GMT. 13건(202703010100~202703011200·202716010100) 모두 start<=2027-01-01<=end, 202616050500은 목록에 없음(같은 사업이 202716010100으로 대체)",
+     "date": "2027-01-01",
+     "http": 200
+    },
+    {
+     "org": "디픽넷 라이브",
+     "doc": "GET /api/public/welfare/{central,local,benefit24}?size=50 (2027-01-01 12:59 KST) — total central 458(builtAt 2027-01-01 04:50)·local 4,786(08:53)·benefit24 10,847(04:50), 모두 revalidated true",
      "date": "2027-01-01",
      "http": 200
     }
@@ -701,20 +727,26 @@
     {
      "where": "/welfare <noscript> 소상공인 지원사업 대표 항목 UL 교체",
      "find": "<ul style=\"margin:0 0 8px;padding-left:18px;line-height:1.7\"><li><a href=\"https://fanfandaero.kr/portal/v2/preSprtBizPbancDetail.do?sprtBizCd=202603010100\" target=\"_blank\" rel=\"noopener noreferrer\">2026 디지털커머스 전문기관(소담스퀘어 in 당산)</a> — 한국중소벤처기업유통원 · 2025-12-31 ~ 2026-12-31</li><li><a href=\"https://fanfandaero.kr/portal/v2/preSprtBizPbancDetail.do?sprtBizCd=202603010200\" target=\"_blank\" rel=\"noopener noreferrer\">2026 디지털커머스 전문기관(소담스퀘어 in 부산)</a> — 한국중소벤처기업유통원 · 2025-12-31 ~ 2026-12-31</li><li><a href=\"https://fanfandaero.kr/portal/v2/preSprtBizPbancDetail.do?sprtBizCd=202603010400\" target=\"_blank\" rel=\"noopener noreferrer\">2026 디지털커머스 전문기관(소담스퀘어 in 대구)</a> — 한국중소벤처기업유통원 · 2025-12-31 ~ 2026-12-31</li></ul>",
-     "replace": "<ul style=\"margin:0 0 8px;padding-left:18px;line-height:1.7\"><li><a href=\"https://fanfandaero.kr/portal/v2/preSprtBizPbancDetail.do?sprtBizCd=202616050500\" target=\"_blank\" rel=\"noopener noreferrer\">&#x27;26년 중소기업제품전용판매장(면세장)</a> — 한국중소벤처기업유통원 · 2026-09-01 ~ 2027-03-31</li></ul>",
-     "note": "소상공인 118건 중 2027-01-01 현재 모집 중은 202616050500 1건뿐이다. 나머지 117건은 모두 end<=2026-12-31. W-05(2027년 공고 수집 재개) 후 빌드 스크립트에서 자동 재생성되면 이 수동 교체는 덮어써져도 좋다."
+     "replace": "<ul style=\"margin:0 0 8px;padding-left:18px;line-height:1.7\"><li><a href=\"https://fanfandaero.kr/portal/v2/preSprtBizPbancDetail.do?sprtBizCd=202703010200\" target=\"_blank\" rel=\"noopener noreferrer\">2027 소담상회 with LOTTE ON</a> — 한국중소벤처기업유통원 · 2026-12-30 ~ 2027-01-24</li><li><a href=\"https://fanfandaero.kr/portal/v2/preSprtBizPbancDetail.do?sprtBizCd=202716010100\" target=\"_blank\" rel=\"noopener noreferrer\">&#x27;27년 중소기업제품전용판매장(면세장)</a> — 한국중소벤처기업유통원 · 2026-09-01 ~ 2027-03-31</li><li><a href=\"https://fanfandaero.kr/portal/v2/preSprtBizPbancDetail.do?sprtBizCd=202703010100\" target=\"_blank\" rel=\"noopener noreferrer\">2027 소담상회 with 무신사</a> — 한국중소벤처기업유통원 · 2026-12-30 ~ 2027-12-31</li><li><a href=\"https://fanfandaero.kr/portal/v2/preSprtBizPbancDetail.do?sprtBizCd=202703010300\" target=\"_blank\" rel=\"noopener noreferrer\">2027 소담스퀘어 in 강원</a> — 한국중소벤처기업유통원 · 2027-01-01 ~ 2027-12-31</li><li><a href=\"https://fanfandaero.kr/portal/v2/preSprtBizPbancDetail.do?sprtBizCd=202703010500\" target=\"_blank\" rel=\"noopener noreferrer\">2027 소담스퀘어 in 당산</a> — 한국중소벤처기업유통원 · 2027-01-01 ~ 2027-12-31</li><li><a href=\"https://fanfandaero.kr/portal/v2/preSprtBizPbancDetail.do?sprtBizCd=202703010600\" target=\"_blank\" rel=\"noopener noreferrer\">2027 소담스퀘어 in 대구</a> — 한국중소벤처기업유통원 · 2027-01-01 ~ 2027-12-31</li></ul>",
+     "note": "소상공인 2027년 응답 13건(202703010100~202703011200·202716010100)이 모두 2027-01-01 모집 중이다. '대표 항목' 자리에 마감 임박 순 대표 6건(소담상회 with LOTTE ON · 면세장 · 소담상회 with 무신사 · 소담스퀘어 강원·당산·대구)을 실었고, 나머지 7건(소담스퀘어)은 JS 소상공인 탭에서 전체 표시된다. 2026년 공고 202616050500은 2027년 목록에 없다. 제목·기간·기관은 API 원문을 그대로 옮겼다."
+    },
+    {
+     "where": "/welfare <noscript> 요약 문단 — API total 수치 갱신(중앙·지자체·보조금24·소상공인)",
+     "find": "한국장학재단 장학금 3,172건(대학생 1,944건·고등학생 1,228건), 복지로 중앙부처 복지서비스 461건, 지자체 복지서비스 4,838건, 행정안전부 보조금24 10,852건, 소상공인 지원사업 118건을 공공데이터포털(data.go.kr) 공개 데이터로 정리했습니다.",
+     "replace": "한국장학재단 장학금 3,172건(대학생 1,944건·고등학생 1,228건), 복지로 중앙부처 복지서비스 458건, 지자체 복지서비스 4,786건, 행정안전부 보조금24 10,847건, 소상공인 지원사업 13건(2027년 공고)을 공공데이터포털(data.go.kr) 공개 데이터로 정리했습니다.",
+     "note": "수치는 2027-01-01 12:58~12:59 KST 각 API 응답의 total(중앙부처 458·지자체 4,786·보조금24 10,847·소상공인 13). 장학금 3,172건(대학생 1,944·고등학생 1,228)은 data/scholarships.json counts 그대로다."
     }
    ],
-   "verify": "치환 후 /welfare HTML을 태그 제거 없이 검색: noscript 안 ① scholarship/college-218·324·550, high-699·76, sprBizCd=202603010100/200/400 0건 ② scholarship/high-1155, college-315·321·322·323, high-410 각 1건 ③ sprBizCd=202616050500 1건.",
-   "notes": "noscript 요약은 빌드 시점에 정적 생성되므로 원천적으로는 scripts/build_*에서 '빌드일 기준 isOpen'으로 뽑아야 재발하지 않는다(W-01 B안과 같은 처리)."
+   "verify": "치환 후 /welfare HTML을 태그 제거 없이 검색: noscript 안 ① scholarship/college-218·324·550, high-699·76, sprBizCd=202603010100/200/400 0건 ② scholarship/high-1155, college-315·321·322·323, high-410 각 1건 ③ sprBizCd=202703010200·202716010100·202703010100·202703010300·202703010500·202703010600 각 1건(202616050500 0건) ④ 요약 문단이 '중앙부처 복지서비스 458건, 지자체 복지서비스 4,786건, 행정안전부 보조금24 10,847건, 소상공인 지원사업 13건(2027년 공고)'인지 확인.",
+   "notes": "noscript 요약은 빌드 시점에 정적 생성되므로 원천적으로는 생성기에서 '빌드일 기준 isOpen'과 API total로 뽑아야 재발하지 않는다(W-01 B안과 같은 처리). 소상공인 대표 6건은 2027년 응답 13건 중 마감 임박 순으로 골랐다."
   },
   {
    "id": "W-03",
    "priority": "P1",
    "status": "open",
    "category": "복지-소상공인",
-   "title": "/welfare/smallbiz/{id} 상세 경로가 404/503 — 소상공인 카드 100건 진입 불가. detailHref를 공식 공고 URL(o.link)로 분기(임시조치)",
-   "impact": "허브 detailHref()가 모든 종류를 /welfare/{kind}/{id}로 보내는데 소상공인 상세 정적 페이지가 없어(202603010100·202616050500·202601020000 04:51 404 → 05:03~05:20 404/503, sitemap.xml에 welfare/smallbiz/ 0건) 허브 소상공인 카드의 제목 링크·'상세 보기'·카드 클릭이 전부 깨진다. 허브 적재 100건(원자료 118건)이 전부 해당.",
+   "title": "/welfare/smallbiz/{id} 상세 경로가 404/503 — 소상공인 카드 13건(2027년 응답 기준) 진입 불가. detailHref를 공식 공고 URL(o.link)로 분기(임시조치)",
+   "impact": "허브 detailHref()가 모든 종류를 /welfare/{kind}/{id}로 보내는데 소상공인 상세 페이지가 불안정하다(2026년 ID 404, 2027년 ID도 2027-01-01 13:04 KST 재확인 시 13건 중 8건 200·5건 503, sitemap.xml에 welfare/smallbiz/ 0건). 허브 소상공인 카드 13건(2027년 응답 기준, SNAPSHOT 폴백 변형은 118건)의 제목 링크·'상세 보기'·카드 클릭이 깨지거나 간헐 503으로 떨어진다.",
    "affected": {
     "liveUrls": [
      "https://dpick.net/welfare",
@@ -728,31 +760,31 @@
    "numbers": [
     {
      "label": "깨진 카드 링크",
-     "before": "smallbiz 적재 100건 전부 /welfare/smallbiz/{id} (404/503)",
-     "after": "공식 공고 URL(fanfandaero.kr …?sprtBizCd={id}, 100/100 link 존재)"
+     "before": "smallbiz 적재 13건 전부 /welfare/smallbiz/{id} (2026년 ID 404 · 2027년 ID 13건 중 5건 503)",
+     "after": "공식 공고 URL(fanfandaero.kr …?sprtBizCd={id}, 13/13 link 존재)"
     },
     {
      "label": "smallbiz 상세 URL",
-     "before": "404/503 (2026-12-31 확인)",
-     "after": "0건(임시조치) 또는 118건 정적 생성(근본)"
+     "before": "불안정 — 2027-01-01 13:04 KST 13건 중 8건 200(x-dp-seo-detail 1)·5건 503(2302 B, retry-after 300), 2026년 ID 404",
+     "after": "0건(임시조치) 또는 13건 정적 생성(근본)"
     }
    ],
    "evidence": [
     {
      "org": "디픽넷 라이브",
-     "doc": "GET /welfare/smallbiz/202603010100 → 404, /welfare/smallbiz/202616050500 → 503 (2027-01-01 05:18 KST). 같은 시각 /welfare/scholarship/college-315, /welfare/central/WLF00000026, /welfare/benefit24/105100000001, /welfare/local/WLF00000001 → 200",
+     "doc": "GET /welfare/smallbiz/202603010100 → 404, /welfare/smallbiz/202616050500 → 404 (2027-01-01 13:04 KST). 2027년 13건 중 202703010100·010200·010400·010500·010700·010800·010900·011000은 200(x-dp-seo-detail 1, 동적 상세 렌더), 202703010300·010600·011100·011200·202716010100은 503(2,302 B, retry-after 300). 같은 시각 /welfare/scholarship/high-1155·college-315, /welfare/central/WLF00000026, /welfare/benefit24/105100000001, /welfare/local/WLF00000001 → 200",
      "date": "2027-01-01",
-     "http": "404/503"
+     "http": "200/503/404"
     },
     {
      "org": "디픽넷 라이브",
-     "doc": "/api/public/welfare/smallbiz?size=100 — 100건 모두 link 필드가 https://fanfandaero.kr/portal/v2/preSprtBizPbancDetail.do?sprtBizCd={id} 형식으로 존재(빈 link 0건)",
+     "doc": "/api/public/welfare/smallbiz?size=100 — 13건 모두 link 필드가 https://fanfandaero.kr/portal/v2/preSprtBizPbancDetail.do?sprtBizCd={id} 형식으로 존재(빈 link 0건)",
      "date": "2027-01-01",
      "http": 200
     },
     {
      "org": "디픽넷 라이브",
-     "doc": "sitemap.xml 206,642 B — welfare/smallbiz/ URL 0건",
+     "doc": "sitemap.xml 114,438 B — welfare/smallbiz/ URL 0건",
      "date": "2027-01-01",
      "http": 200
     }
@@ -780,11 +812,11 @@
     }
    ],
    "opsActions": [
-    "근본 해결(권장): 정적 상세 페이지 생성 대상에 smallbiz 118건 추가 — /welfare/smallbiz/{id}.html, central 상세 템플릿의 smallbiz 분기(purpose·target·period·region·type·stage) 사용, sitemap.xml에 118 URL 등록(현재 0건). 그 뒤 위 detailHref 분기를 되돌려 /welfare/smallbiz/{id}로 복원.",
-    "임시조치(위 edits)만 적용할 때는 smallbiz 카드가 외부 공고 원문(fanfandaero.kr)으로 바로 나가므로 허브 체류·내부링크가 줄어든다. 상세 페이지 생성 전까지만 유지 권장."
+    "근본 해결(권장): 동적/정적 상세 페이지 생성이 13건 모두 안정적으로 200을 반환하도록 고친 뒤(/welfare/smallbiz/{id}, sitemap.xml 등록) 위 detailHref 분기를 되돌려 /welfare/smallbiz/{id}로 복원한다. 2027-01-01 13:04 KST 기준 동적 상세 렌더러(x-dp-seo-detail)가 13건 중 8건만 200, 5건은 503이다.",
+    "임시조치(위 edits)만 적용할 때는 smallbiz 카드가 외부 공고 원문(fanfandaero.kr)으로 바로 나가므로 허브 체류·내부링크가 줄어든다. 상세 페이지가 13건 모두 안정화되기 전까지만 유지 권장."
    ],
    "verify": "치환 후 /welfare 소상공인 탭(또는 전체 탭 하단)에서 카드 클릭·제목 링크 href가 https://fanfandaero.kr/portal/v2/preSprtBizPbancDetail.do?sprtBizCd={id}인지 확인. data-href에도 같은 외부 URL이 들어가고, '상세 보기' 버튼은 smallbiz 카드에만 사라진다. 장학금·중앙부처·지자체·보조금24 카드는 기존 /welfare/{kind}/{id} 그대로.",
-   "notes": "detailHref() 반환값은 cardHtml의 data-href·제목 href·(비-smallbiz) 상세 보기 버튼 3곳에만 쓰인다. smallbiz는 link가 100/100 존재하지만 만약을 위해 fallback /welfare?tab=smallbiz를 둔다."
+   "notes": "detailHref() 반환값은 cardHtml의 data-href·제목 href·(비-smallbiz) 상세 보기 버튼 3곳에만 쓰인다. smallbiz는 link가 13/13 존재하지만 만약을 위해 fallback /welfare?tab=smallbiz를 둔다."
   },
   {
    "id": "W-04",
@@ -859,8 +891,8 @@
    "priority": "P2",
    "status": "open",
    "category": "복지-데이터 신선도",
-   "title": "허브 기준일·원자료 스냅샷 5일 경과 — 복지 API 4종 builtAt 2026-12-27 14:41(snapshot=true), smallbiz year=2026(모집 중 1/118건)",
-   "impact": "복지로 중앙부처·지자체·보조금24·소상공인 API 응답이 2026-12-27 14:41 스냅샷으로 고정되어 허브 기준일이 2026-12-27로 표시된다. smallbiz 원자료 year=2026, 118건 중 2027-01-01 모집 중은 1건뿐이라 소상공인 탭이 사실상 전멸이다(2026-12-31 종료 13건 포함 99건이 12-31 이하 종료).",
+   "title": "복지 API 4종 신선도 — 정상 응답은 2027-01-01 04:50 revalidated(소상공인 2027년 13건 모집 중)이나, 캐시 키 변형(?size=100&page=1)에서 2026 스냅샷 폴백(total 118·year 2026·builtAt 2026-12-27 14:41·snapshot=true)이 간헐 노출",
+   "impact": "정상 응답 4종은 2027-01-01 기준으로 갱신돼 있다(중앙부처 458·지자체 4,786·보조금24 10,847·소상공인 13건, builtAt 2027-01-01 04:50(지자체 08:53), revalidated true). 다만 같은 API를 다른 캐시 키(?size=100&page=1)로 부르면 2026-12-27 14:41 스냅샷(SNAPSHOT, smallbiz year=2026·total 118)이 간헐 반환된다(2027-01-01 08:53 KST 교차검수 관측). 이 폴백이 페이지에 실리면 허브 기준일이 2026-12-27로 내려가고 소상공인 탭이 2026년 공고(모집 중 1/118건)로 바뀐다. 캐시 키 정규화·폴백 재수집으로 정상 응답만 쓰도록 고정해야 한다.",
    "affected": {
     "liveUrls": [
      "https://dpick.net/welfare",
@@ -872,18 +904,18 @@
     "locales": [
      "ko"
     ],
-    "component": "공공데이터 수집·스냅샷 파이프라인(운영 이슈, 허브 코드 아님) + 수집기 smallbiz year=2027"
+    "component": "공공데이터 수집·스냅샷 파이프라인·엣지 캐시 키(운영 이슈, 허브 코드 아님)"
    },
    "numbers": [
     {
-     "label": "API meta.builtAt",
-     "before": "2026-12-27 14:41 (snapshot=true, ttl=86400)",
-     "after": "2027-01-01 이후 수집 시각으로 갱신"
+     "label": "API meta.builtAt(정상 응답)",
+     "before": "폴백 변형: 2026-12-27 14:41 (snapshot=true)",
+     "after": "정상 응답 확인: 2027-01-01 04:50(지자체 08:53), revalidated true"
     },
     {
      "label": "smallbiz year / 모집 중",
-     "before": "year=2026 · 1/118건(202616050500)",
-     "after": "year=2027 공고 수집 후 재계산"
+     "before": "폴백: year=2026 · 1/118건(202616050500) / 정상: year=2027 · 13/13건(2027-01-01 기준)",
+     "after": "정상 응답(2027) 고정 — 폴백(SNAPSHOT) 차단"
     },
     {
      "label": "scholarships baseDate",
@@ -894,25 +926,31 @@
    "evidence": [
     {
      "org": "디픽넷 라이브",
-     "doc": "/api/public/welfare/{central,local,benefit24,smallbiz}?size=50/100 — meta.builtAt '2026-12-27 14:41', meta.snapshot true, meta.snapshotAt '2026-12-27 14:41 KST'",
+     "doc": "GET /api/public/welfare/smallbiz?size=100 (2027-01-01 12:58 KST) — x-dp-cache EDGE-HIT, total 13, year '2027', meta.builtAt 2027-01-01 04:50, revalidated true, last-modified 2026-12-31 19:50:08 GMT. 13건 모두 start<=2027-01-01<=end(202703010100~202703011200·202716010100), 202616050500 없음. ?size=100&page=1 변형도 total 13·builtAt 2027-01-01 08:54로 같은 정상 목록",
      "date": "2027-01-01",
      "http": 200
     },
     {
      "org": "디픽넷 라이브",
-     "doc": "/api/public/welfare/smallbiz?size=100 — total 118, year '2026'. start<=2027-01-01<=end 1건(202616050500, 2026-09-01~2027-03-31), end<=2026-12-31 99건",
+     "doc": "GET /api/public/welfare/{central,local,benefit24}?size=50 (2027-01-01 12:59 KST) — central total 458·builtAt 2027-01-01 04:50, local total 4,786·08:53, benefit24 total 10,847·04:50, 모두 revalidated true(스냅샷 아님)",
+     "date": "2027-01-01",
+     "http": 200
+    },
+    {
+     "org": "디픽넷 라이브(교차검수 관측)",
+     "doc": "2027-01-01 08:53 KST ?size=100&page=1 캐시 키에서 x-dp-cache SNAPSHOT·builtAt 2026-12-27 14:41·smallbiz total 118·year 2026 변형이 간헐 반환됨",
      "date": "2027-01-01",
      "http": 200
     }
    ],
    "edits": [],
    "opsActions": [
-    "smallbiz 수집기 year=2026 고정을 2027년 공고 수집으로 전환(2026년 118건은 마감 이력으로 보존). 2027-01-01 현재 모집 중 1건뿐이라 수집기 미전환 시 소상공인 탭이 사실상 빈 화면이 된다.",
-    "복지 API 4종 스냅샷 재수집(snapshot=false 또는 builtAt 갱신) 후 ttl 86400 재계산. 허브 기준일은 setStats()가 불러온 자료의 최신 builtAt/baseDate를 보여주므로 스냅샷을 갱신하면 자동으로 오늘 날짜로 바뀐다.",
+    "엣지 캐시 키 정규화: /api/public/welfare/smallbiz?size=100 과 ?size=100&page=1 이 다른 캐시 항목으로 저장돼 SNAPSHOT 폴백이 섞여 나온다. 쿼리 정규화 또는 SNAPSHOT 응답을 정상 응답으로 덮어쓰기해 정상 2027 응답만 제공되게 한다.",
+    "복지 API 4종 스냅샷 폴백 응답(snapshot=true)이 남아 있는지 확인하고 재수집. 허브 기준일은 setStats()가 불러온 자료의 최신 builtAt/baseDate를 보여주므로 정상 응답이면 2027-01-01로 표시된다.",
     "W-01 B안(scripts/build_scholarships.py 일일 재계산)과 함께 배포하면 기준일·D-day·모집 중 표시가 매일 자동으로 맞는다."
    ],
-   "verify": "수집 갱신 후 /welfare 하단 기준일이 2027-01-01 이상인지, 소상공인 탭 '모집 중만' 결과가 1건 초과인지 확인. API 응답 meta.builtAt·snapshot 값 확인.",
-   "notes": "코드 결함이 아닌 수집·운영 이슈. 위 edits 없음(허브 코드는 정상 동작)."
+   "verify": "정상 응답 4종 meta.builtAt 2027-01-01 04:50 이상·revalidated true, smallbiz year 2027·13건. x-dp-cache가 SNAPSHOT인 응답이 다시 관측되지 않는지 확인. /welfare 소상공인 탭 13건·'모집 중만' 13건, 허브 하단 기준일 2027-01-01.",
+   "notes": "코드 결함이 아닌 수집·캐시 운영 이슈. 위 edits 없음(허브 코드는 정상 동작). v1.0.0의 '4종 2026-12-27 스냅샷 고정·smallbiz year=2026' 진단은 폴백 변형 관측을 정상 응답으로 오인한 것이라 v1.1.0에서 정정했다."
   },
   {
    "id": "W-06",
@@ -1089,7 +1127,7 @@
      "replace": "'<tr><td>상한액 (' + esc(r.upperRegimeApplied) + ')</td><td>' + won(Math.floor(r.upperDaily)) + '</td></tr>' +"
     }
    ],
-   "verify": "NUM-02 적용 후 이직일 2027-01-15·3개월 4,500,000원·8시간 기본 입력에서 1일 구직급여일액 70,568원, 그래프 '60% 산정액 70,568원', '1일 상한액 70,568원', 표 '60% 산정액 70,568원 / 상한액 (2027년 시행령(확정)) 70,568원'으로 모두 일치하는지 확인.",
+   "verify": "NUM-02(53e74a39) 적용 후 이직일 2027-01-15·3개월 12,000,000원·90일·8시간 기본 입력에서 1일 구직급여일액 70,568원, 그래프 '60% 산정액 70,568원', '1일 상한액 70,568원', 표 '60% 산정액 70,568원 / 상한액 (2027년 시행령(확정)) 70,568원'으로 모두 일치하는지 확인. (3개월 4,500,000원 입력은 60% 산정액 30,000원·하한 적용 68,480원이 정답이다.)",
    "notes": "하한액·적용 1일 급여는 이미 exact 값(68,480원 / Math.floor)이라 변경 없음. r.lowerDaily 하한 그래프의 Math.round는 68,480 정수라 영향 없음(그대로 둠)."
   },
   {
@@ -1097,8 +1135,8 @@
    "priority": "P1",
    "status": "open",
    "category": "계산기-실업급여(정적 본문)",
-   "title": "/calc/unemployment 계산 예시 1의 68,100원 잔존 문구 3곳 교체 + 같은 페이지에 남은 제목·메타·FAQ·계산 방식·근거 카드의 '현행 68,100원/공포 전' 문구 보완",
-   "impact": "NUM-02가 계산기 코드와 9개 본문을 고쳐도 계산 예시 1의 '현행 상한 68,100원보다 높음 / 하한액 68,480원 / 상한액 68,100원 / 개정안 공포 시 달라질 수 있음' 3문장이 남아 확정된 70,568원과 모순된다. 같은 페이지 제목·메타(11곳)·FAQ(JSON-LD+본문 2곳)·계산 방식 3줄·근거 카드에도 '상한 68,100원(개정안 70,568원)'·'공포 전'이 남아 있어 재스캔에서 함께 확인했다.",
+   "title": "/calc/unemployment 제목·headline 6곳의 '상한 68,100원' 잔존 — NUM-02 v1.1.0(53e74a39)이 본문·메타·FAQ를 정리한 뒤 남은 마지막 상한 표기",
+   "impact": "2027 수치 동기화 팩 v1.1.0(53e74a39)의 NUM-02가 계산 예시 1·메타 설명·FAQ·계산 방식·근거 카드·기준일을 2027년 기준으로 이미 정리했다. 그러나 <title>·og:title·og:image:alt·twitter:title·twitter:image:alt·JSON-LD Article.headline 6곳은 '2027 실업급여 모의계산기 — 하한 68,480원·상한 68,100원·소정급여일수'로 남아, 같은 페이지 메타 설명의 '상한 70,568원(확정, 대통령령 제37052호)'과 모순된다.",
    "affected": {
     "liveUrls": [
      "https://dpick.net/calc/unemployment"
@@ -1106,34 +1144,35 @@
     "locales": [
      "ko"
     ],
-    "component": "/calc/unemployment 정적 HTML(계산 예시 1, <title>·메타, FAQ JSON-LD+본문, 계산 방식, 기준과 근거)"
+    "component": "/calc/unemployment 정적 HTML <title>·og·twitter·JSON-LD headline 6곳"
    },
    "numbers": [
-    {
-     "label": "계산 예시 1 하한 문구",
-     "before": "68,480원 (현행 상한 68,100원보다 높음)",
-     "after": "68,480원 (2027년 상한 70,568원 이하)"
-    },
-    {
-     "label": "계산 예시 1 요약",
-     "before": "하한액 68,480원 / 상한액 68,100원",
-     "after": "하한액 68,480원 / 상한액 70,568원"
-    },
     {
      "label": "제목(tag·og·twitter·headline 6곳)",
      "before": "하한 68,480원·상한 68,100원·소정급여일수",
      "after": "하한 68,480원·상한 70,568원·소정급여일수"
     },
     {
-     "label": "메타 설명(5곳)",
-     "before": "하한 68,480원·현행 상한 68,100원(개정안 70,568원)으로",
-     "after": "하한 68,480원·상한 70,568원으로"
+     "label": "계산 예시 1·메타·FAQ·계산 방식·근거 카드",
+     "before": "v1.0.0 시점 68,100원·공포 전 잔존",
+     "after": "NUM-02 v1.1.0(53e74a39)이 이미 2027년 기준으로 치환 — 이 팩 추가 편집 없음"
+    },
+    {
+     "label": "잔존 '68,100'(적용 후)",
+     "before": "4곳(v1.0.0 기준)",
+     "after": "3곳 — 모두 2026년 이전 이직 문맥(입력표 종전 시행령·계산 방식·근거 카드 부칙)"
     }
    ],
    "evidence": [
     {
      "org": "디픽넷 라이브",
-     "doc": "/calc/unemployment 74,669 B — 예시 1 3문장, title/og/twitter/headline 6곳, description 5곳, FAQ 2곳(JSON-LD answer.text + details p), 계산 방식 3줄, 근거 카드 '고용보험법 시행령 개정안(…공고 제2026-446호…)'·'상한 최저임금 연동(공포 전)'",
+     "doc": "/calc/unemployment 75,561 B — title·og:title·og:image:alt·twitter:title·twitter:image:alt·Article.headline 6곳이 '2027 실업급여 모의계산기 — 하한 68,480원·상한 68,100원·소정급여일수 | 디픽넷'",
+     "date": "2027-01-01",
+     "http": 200
+    },
+    {
+     "org": "디픽넷 라이브",
+     "doc": "2027 수치 동기화 팩 v1.1.0(NUM-02, 53e74a39) 선적용 시뮬레이션 — 메타 설명 '하한 68,480원·상한 70,568원(확정, 대통령령 제37052호)', 예시 1 '하한액 68,480원 / 상한액 70,568원', '공포 전' 0건, '2026-12-22 기준' 0건(JSON-LD datePublished/dateModified 2곳만 유지), '68,100' 3곳",
      "date": "2027-01-01",
      "http": 200
     },
@@ -1146,61 +1185,14 @@
    ],
    "edits": [
     {
-     "where": "/calc/unemployment 계산 예시 1 — 하한 문구(감사 C-03)",
-     "find": "하한액 = 10,700 × 8시간 × 80% = 68,480원 (현행 상한 68,100원보다 높음)",
-     "replace": "하한액 = 10,700 × 8시간 × 80% = 68,480원 (2027년 상한 70,568원 이하)"
-    },
-    {
-     "where": "/calc/unemployment 계산 예시 1 — 요약 하한/상한(감사 C-03)",
-     "find": "하한액 68,480원 / 상한액 68,100원",
-     "replace": "하한액 68,480원 / 상한액 70,568원"
-    },
-    {
-     "where": "/calc/unemployment 계산 예시 1 — 마무리 문장(감사 C-03)",
-     "find": "2027년에는 하한이 현행 상한보다 높아 8시간 근무자는 임금과 무관하게 하루 68,480원이 적용됩니다(개정안 공포 시 상한 적용으로 달라질 수 있음).",
-     "replace": "2027년 1월 1일 이후 이직한 8시간 근무자는 68,480원~70,568원 구간에서 지급됩니다(고용보험법 시행령 제68조제1항, 대통령령 제37052호, 2026-12-31 공포). 이 예시는 60% 산정액이 60,000원이라 하한 68,480원이 적용됩니다."
-    },
-    {
-     "where": "/calc/unemployment 제목·headline 6곳 일괄(보완 — NUM-02·C-03 후 재스캔)",
+     "where": "/calc/unemployment 제목·headline 6곳 일괄 — '상한 68,100원'을 '상한 70,568원'으로",
      "find": "2027 실업급여 모의계산기 — 하한 68,480원·상한 68,100원·소정급여일수",
      "replace": "2027 실업급여 모의계산기 — 하한 68,480원·상한 70,568원·소정급여일수",
-     "note": "발생 6곳 모두 치환: <title>, og:title, og:image:alt, twitter:title, twitter:image:alt, JSON-LD Article.headline."
-    },
-    {
-     "where": "/calc/unemployment 메타 설명 5곳 일괄(보완)",
-     "find": "하한 68,480원·현행 상한 68,100원(개정안 70,568원)으로",
-     "replace": "하한 68,480원·상한 70,568원으로",
-     "note": "발생 5곳 모두 치환: meta description, og:description, twitter:description, JSON-LD WebApplication.description, Article.description."
-    },
-    {
-     "where": "/calc/unemployment FAQ(JSON-LD + 본문) 2곳 일괄(보완)",
-     "find": "1일 소정근로시간 8시간 기준 하한액은 2027년 최저임금 10,700원×8시간×80% = 68,480원입니다. 현행 상한액 68,100원보다 하한이 380원 높아, 고용보험법 제46조②에 따라 8시간 근무자는 임금 수준과 무관하게 하루 68,480원을 받습니다. 상한을 최저임금에 연동하는 시행령 개정안이 공포되면 상한이 하루 약 70,568원으로 올라갑니다(2026-12-22 기준 공포 전).",
-     "replace": "1일 소정근로시간 8시간 기준 하한액은 2027년 최저임금 10,700원×8시간×80% = 68,480원이고, 상한액은 기초일액 117,614.4원×60% = 70,568원입니다(고용보험법 시행령 제68조제1항, 대통령령 제37052호, 2026-12-31 공포·2027-01-01 시행). 2027-01-01 이후 이직한 8시간 근무자는 68,480원~70,568원 구간에서 지급됩니다.",
-     "note": "발생 2곳 모두 치환: FAQPage JSON-LD acceptedAnswer.text + 본문 <details><p>."
-    },
-    {
-     "where": "/calc/unemployment 계산 방식 — 기초일액 상한 줄(보완)",
-     "find": "— 현행 113,500원 / 개정안(2027-01-01 이후 이직·공포 시) 117,614.4원(= 10,700×8×1.374)",
-     "replace": "— 2027-01-01 이후 이직 117,614.4원(= 10,700×8×1.374) / 2026년 이전 이직 113,500원"
-    },
-    {
-     "where": "/calc/unemployment 계산 방식 — 60% 산정액 줄(보완)",
-     "find": "min(기초일액, 상한) × 60% (현행 상한 68,100원, 개정안 70,568.64원)",
-     "replace": "min(기초일액, 상한) × 60% (2027년 1일 상한 70,568.64원, 2026년 이전 이직 68,100원)"
-    },
-    {
-     "where": "/calc/unemployment 계산 방식 — 1일 구직급여일액 줄(보완)",
-     "find": "2027년 현행 상한에서는 하한이 상한보다 높아 8시간 근무자는 모두 68,480원",
-     "replace": "2027년 1월 1일 이후 이직자는 60% 산정액과 하한(68,480원) 중 큰 금액을 받으며, 상한은 70,568원입니다"
-    },
-    {
-     "where": "/calc/unemployment 기준과 근거 카드 — 시행령 개정안(공포 전) 카드 교체(보완)",
-     "find": "<strong>고용보험법 시행령 개정안(고용노동부공고 제2026-446호, 2026-09-22 입법예고)</strong><span>상한 최저임금 연동(공포 전)</span>",
-     "replace": "<strong>고용보험법 시행령 제68조제1항(대통령령 제37052호, 2026-12-31 공포, 2027-01-01 시행)</strong><span>기초일액 상한 = 이직일 최저임금×8시간×1.374(2027년 117,614.4원), 1일 상한 70,568원. 2027-01-01 전 이직자는 종전 113,500원·68,100원</span>"
+     "note": "발생 6곳 모두 치환: <title>, og:title, og:image:alt, twitter:title, twitter:image:alt, JSON-LD Article.headline. NUM-02 v1.1.0 적용 전후 모두 같은 find가 일치한다."
     }
    ],
-   "verify": "NUM-02 + 위 edits 후 /calc/unemployment에서 '68,100'이 남는 곳은 4곳(입력표 '2026년 이전 이직 (68,100원)', 계산 방식 '2026년 이전 이직 68,100원', 근거 카드 '종전 113,500원·68,100원', 확인 필요 목록 '기초일액 113,500원·상한 68,100원')뿐이고 모두 2026년 이전 이직자 설명인지 확인. '공포 전' 0건. 예시 1 '하한액 68,480원 / 상한액 70,568원' 확인(시뮬레이션 결과 수록).",
-   "notes": "뒤 7개 edit은 감사 보고서 C-03이 지목한 예시 1 3문장 외에 같은 페이지 잔존 문구를 재스캔해 추가한 보완이다(감사 C-03 범위 안의 같은 결함). 출처 링크 목록의 '고용보험법 시행령 개정안 입법예고' 링크는 역사 자료로 남겨 두었다."
+   "verify": "NUM-02 v1.1.0(53e74a39) → 이 edit 순서로 적용 후 /calc/unemployment에서 <title>이 '2027 실업급여 모의계산기 — 하한 68,480원·상한 70,568원·소정급여일수 | 디픽넷'이고 '상한 68,100원' 0건. '68,100'은 3곳(입력표 '종전 시행령(68,100원)', 계산 방식 '2027-01-01 전 이직 68,100원', 근거 카드 부칙 '종전 68,100원')만 남으며 모두 2026년 이전 이직 문맥. '공포 전' 0건, '2026-12-22 기준' 0건. 예시 1 '하한액 68,480원 / 상한액 70,568원' 확인.",
+   "notes": "v1.0.0의 C-03 edit 10건 중 9건(예시 1 3문장, 메타 설명, FAQ, 계산 방식 3줄, 근거 카드)은 53e74a39 NUM-02 v1.1.0이 같은 내용으로 이미 치환해 find가 사라졌다. 남은 1건(제목·headline 6곳)만 이 팩에서 치환한다. NUM-02 e31이 출처 링크의 '시행령 개정 입법예고' 항목도 시행령 제68조 개정 링크로 교체했다."
   },
   {
    "id": "C-04",
@@ -1318,7 +1310,7 @@
    "status": "open",
    "category": "계산기-해외직구 관부가세",
    "title": "/calc/customs-duty — 2027-01-01 시행 전자상거래물품 특별통관(전용 통관목록 DKX·일회용 인증번호) 안내 누락",
-   "impact": "2026-12-31로 기존 통관목록(936) 거래유형 A 유예가 끝나 2027-01-01 신고분부터 전자상거래물품(직구·구매대행·배송대행)은 전용 통관목록(DKX)으로 제출해야 하고 개인통관고유부호·주문별 6자리 일회용 인증번호 검증이 적용된다. 인증이 빠지면 일반 수입신고로 전환되어 미국 발송 200달러 면세 특례 대신 150달러 기준이 적용되고 관세사 통관수수료(약 3,300원)가 붙을 수 있다. 계산기의 '미국 목록통관 200달러' 로직 자체는 유효하지만 이 안내가 어디에도 없다.",
+   "impact": "2026-12-31로 기존 통관목록(936) 거래유형 A 유예가 끝나 2027-01-01 신고분부터 전자상거래물품(직구·구매대행·배송대행)은 전용 통관목록(DKX)으로 제출해야 하고 개인통관고유부호·주문별 6자리 일회용 인증번호 검증이 적용된다. 인증번호가 일치하지 않으면 통관목록·수입신고가 접수되지 않고(관세청고시 제2026-51호 제13조⑤), DKX 제출이 어려우면 일반 수입신고를 할 수 있다. 일반 수입신고로 가면 미국 발송 200달러 면세 특례 대신 150달러 기준이 적용되고 일반통관 수수료(배송대행사 공지 기준 3,300원, 업체·건별로 다를 수 있음)가 붙을 수 있다. 계산기의 '미국 목록통관 200달러' 로직 자체는 유효하지만 이 안내가 어디에도 없다.",
    "affected": {
     "liveUrls": [
      "https://dpick.net/calc/customs-duty"
@@ -1340,9 +1332,9 @@
      "after": "주문별 6자리, 2026-08-28 이후 개인통관고유부호 발급·변경·갱신·재발급자부터 순차 적용"
     },
     {
-     "label": "일반 수입신고 전환 시 미국발 면세",
+     "label": "일반 수입신고 이용 시 미국발 면세",
      "before": "200달러 특례 그대로 안내",
-     "after": "150달러 기준 + 통관수수료(관세사 약 3,300원) 가능"
+     "after": "150달러 기준 + 일반통관 수수료(배송대행사 공지 기준 3,300원, 업체별 차이 있음) 가능"
     }
    ],
    "evidence": [
@@ -1365,23 +1357,30 @@
      "url": "https://unipass.customs.go.kr/ecb/dmst/custsppt/NtarMtCtr/openECB0107007Q.do?ntarId=2026122312",
      "date": "2026-12-23",
      "http": 200
+    },
+    {
+     "org": "배송대행사 공지(가지다)",
+     "doc": "「전자상거래 통관 제도 시행에 따른 신청서 작성 방법 및 유의사항 안내」(2026-12-29): 인증정보 누락 시 일반통관 전환 가능, 일반통관 수수료 3,300원 별도 청구 안내(업체·건별 상이)",
+     "url": "https://gajida.net/service/announcements?noticeId=809",
+     "date": "2026-12-29",
+     "http": 200
     }
    ],
    "edits": [
     {
      "where": "/calc/customs-duty render() — 목록통관 선택 시 2027 특별통관 안내 배너 추가",
      "find": "    if (r.fromUS && r.clearance === \"list\") {\n      html += '<div class=\"msg\">미국에서 보낸 목록통관 특송물품은 200달러까지 면세입니다(한·미 FTA 특송 특례). 일반 수입신고나 목록통관 배제 품목은 150달러 기준입니다.</div>';\n    }",
-     "replace": "    if (r.fromUS && r.clearance === \"list\") {\n      html += '<div class=\"msg\">미국에서 보낸 목록통관 특송물품은 200달러까지 면세입니다(한·미 FTA 특송 특례). 일반 수입신고나 목록통관 배제 품목은 150달러 기준입니다.</div>';\n    }\n    if (r.clearance === \"list\") {\n      html += '<div class=\"msg\">2027-01-01 신고분부터 전자상거래물품(직구·구매대행·배송대행)은 기존 통관목록(936) 대신 전용 통관목록(DKX)으로 제출해야 합니다. 개인통관고유부호와 주문별 6자리 일회용 인증번호 검증이 적용되며(2026-08-28 이후 개인통관고유부호를 발급·변경·갱신·재발급한 사람부터 순차), 인증이 빠지면 일반 수입신고로 전환되어 미국 발송 200달러 면세 대신 150달러 기준이 적용되고 통관수수료(관세사 약 3,300원)가 붙을 수 있습니다(관세청 고시 제2026-51호·2026-12-23 공지).</div>';\n    }",
+     "replace": "    if (r.fromUS && r.clearance === \"list\") {\n      html += '<div class=\"msg\">미국에서 보낸 목록통관 특송물품은 200달러까지 면세입니다(한·미 FTA 특송 특례). 일반 수입신고나 목록통관 배제 품목은 150달러 기준입니다.</div>';\n    }\n    if (r.clearance === \"list\") {\n      html += '<div class=\"msg\">2027-01-01 신고분부터 전자상거래물품(직구·구매대행·배송대행)은 기존 통관목록(936) 대신 전용 통관목록(DKX)으로 제출해야 합니다. 개인통관고유부호와 주문별 6자리 일회용 인증번호가 일치하지 않으면 통관목록·수입신고가 접수되지 않으며(관세청고시 제2026-51호 제13조⑤, 인증번호는 2026-08-28 이후 개인통관고유부호를 발급·변경·갱신·재발급한 사람부터 순차 적용), DKX 제출이 어려우면 일반 수입신고를 할 수 있습니다. 일반 수입신고로 가면 미국 발송 200달러 면세 대신 150달러 기준이 적용되고 일반통관 수수료(배송대행사 공지 기준 3,300원, 업체·건별로 다를 수 있음)가 붙을 수 있습니다(관세청 2026-12-23 공지).</div>';\n    }",
      "note": "미국 발송+목록통관인 경우 기존 200달러 안내 바로 아래에 이 배너가 이어 붙는다. 그 외 국가 목록통관에서도 같은 규정이 적용되므로 clearance==='list' 전체에 표시한다."
     },
     {
      "where": "/calc/customs-duty '꼭 확인하세요' — 2027 전자상거래 특별통관 항목 추가",
      "find": "<li>이 계산 결과는 참고용 추정치이며 세무·법률 자문이 아닙니다. 실제 세액은 관세청 해외직구물품 예상세액 조회나 관세청 고객지원센터(125)에서 확인하세요.</li>",
-     "replace": "<li>2027년 1월 1일 신고분부터 전자상거래물품(직구·구매대행·배송대행)은 기존 통관목록(936) 대신 전용 통관목록(DKX)으로 제출해야 하며, 개인통관고유부호와 주문별 6자리 일회용 인증번호가 검증됩니다(관세청 고시 제2026-51호·2026-12-23 공지, 인증번호는 2026-08-28 이후 개인통관고유부호 발급·변경·갱신·재발급자부터 순차 적용). 전용 통관목록을 내기 어려우면 일반 수입신고를 할 수 있고, 이때 미국 발송 200달러 면세 대신 150달러 기준이 적용되며 관세사 통관수수료(약 3,300원)가 붙을 수 있습니다.</li><li>이 계산 결과는 참고용 추정치이며 세무·법률 자문이 아닙니다. 실제 세액은 관세청 해외직구물품 예상세액 조회나 관세청 고객지원센터(125)에서 확인하세요.</li>"
+     "replace": "<li>2027년 1월 1일 신고분부터 전자상거래물품(직구·구매대행·배송대행)은 기존 통관목록(936) 대신 전용 통관목록(DKX)으로 제출해야 하며, 개인통관고유부호와 주문별 6자리 일회용 인증번호가 일치해야 통관목록·수입신고가 접수됩니다(관세청고시 제2026-51호 제13조⑤·2026-12-23 공지, 인증번호는 2026-08-28 이후 개인통관고유부호를 발급·변경·갱신·재발급한 사람부터 순차 적용). DKX 제출이 어려우면 일반 수입신고를 할 수 있고, 이때 미국 발송 200달러 면세 대신 150달러 기준이 적용되며 일반통관 수수료(배송대행사 공지 기준 3,300원, 업체·건별로 다를 수 있음)가 붙을 수 있습니다.</li><li>이 계산 결과는 참고용 추정치이며 세무·법률 자문이 아닙니다. 실제 세액은 관세청 해외직구물품 예상세액 조회나 관세청 고객지원센터(125)에서 확인하세요.</li>"
     }
    ],
    "verify": "치환 후 /calc/customs-duty에서 목록통관(기본값) 선택 시 결과 상단 메시지에 'DKX'·'2027-01-01 신고분부터' 배너 표시(미국 선택 시 200달러 안내 + 배너 2개). 일반 수입신고 선택 시 배너 없음. '꼭 확인하세요' 목록에 새 항목 표시.",
-   "notes": "계산 로직·면세 한도(미국 목록통관 200달러)는 그대로 유효하다. 일회용 인증번호는 전자상거래 전용 통관플랫폼 개통 이후 개인통관고유부호를 발급·변경·갱신·재발급한 사람부터 순차 적용(고시 부칙 제2조③)이라 '모든 사람에게 2027-01-01부터 즉시 의무'로 쓰지 않았다."
+   "notes": "계산 로직·면세 한도(미국 목록통관 200달러)는 그대로 유효하다. 일회용 인증번호는 전자상거래 전용 통관플랫폼 개통 이후 개인통관고유부호를 발급·변경·갱신·재발급한 사람부터 순차 적용(고시 부칙 제2조③)이라 '모든 사람에게 2027-01-01부터 즉시 의무'로 쓰지 않았다. P3-1에 따라 '인증 누락 → 일반 수입신고 전환'이라는 인과를 고시 제13조⑤ 문언대로 '일치하지 않으면 접수되지 않음 + DKX 제출이 어려우면 일반 수입신고 가능'으로 정밀화했고, 3,300원은 배송대행사 공지 기준임을 병기했다."
   },
   {
    "id": "C-06",
@@ -1425,7 +1424,7 @@
    "evidence": [
     {
      "org": "국가법령정보센터",
-     "doc": "조세특례제한법 제58조①(시행 2027-01-01, 법률 제22159호, 2026-12-22): 3권역 10~20만원 50%, 4권역 10~20만원 50%, 4권역 20만원 초과 25%(15% 유지 3권역). 지방우대권역은 시행령에서 정함",
+     "doc": "조세특례제한법 제58조①(시행 2027-01-01, 법률 제22152호(일부개정), 2026-12-22): 3권역 10~20만원 50%, 4권역 10~20만원 50%, 4권역 20만원 초과 25%(15% 유지 3권역). 지방우대권역은 시행령에서 정함",
      "url": "https://www.law.go.kr/lsLinkCommonInfo.do?lsJoLnkSeq=1025814561",
      "http": 200
     },
@@ -1579,8 +1578,8 @@
    "priority": "P3",
    "status": "open",
    "category": "계산기-연금저축·카드 제목",
-   "title": "2027-01-01 기준 지난 시즌 문구 — 연금저축 계산기 '12월 31일 전에 넣으면'(H1·공유), 카드 계산기 제목 '12월 31일 전 확인할 금액' + 연금저축 기본 귀속연도가 2026으로 고정",
-   "impact": "2027-01-01 현재 연금저축·IRP 세액공제 계산기 H1이 '12월 31일 전에 넣으면 얼마 돌려받나', 카드 공제 계산기 <title>·og·twitter·headline(6곳)이 '2026년 귀속, 12월 31일 전 확인할 금액'이라 지난 시즌 문구로 보인다. 또한 연금저축 계산기 기본 귀속연도가 2026(is-active·state)이라 2027-01-01 이후 납입분은 2027년 탭이 최신인데도 2026년이 선택된 채 열린다.",
+   "title": "2027-01-01 기준 지난 시즌 문구·기준일 잔존 — 연금저축 계산기 '12월 31일 전에 넣으면'(H1·공유), 카드 계산기 제목 '12월 31일 전 확인할 금액', 연금저축 기본 귀속연도 2026 고정 + pension-credit·card 헤더·안내와 calculators.js 결과 주석의 '기준일 2026-12-22'",
+   "impact": "2027-01-01 현재 연금저축·IRP 세액공제 계산기 H1이 '12월 31일 전에 넣으면 얼마 돌려받나', 카드 공제 계산기 <title>·og·twitter·headline(6곳)이 '2026년 귀속, 12월 31일 전 확인할 금액'이라 지난 시즌 문구로 보인다. 또한 연금저축 계산기 기본 귀속연도가 2026(is-active·state)이라 2027-01-01 이후 납입분은 2027년 탭이 최신인데도 2026년이 선택된 채 열린다. 또한 /calc/pension-credit·/calc/card 헤더 '기준일 2026-12-22', 두 페이지의 계산 안내 문구, calculators.js 결과 주석의 '기준일 2026-12-22'(10곳)·'계산 기준 (2026-12-22)'(5곳)가 2027-01-01 기준에 맞지 않는다.",
    "affected": {
     "liveUrls": [
      "https://dpick.net/calc/pension-credit",
@@ -1590,7 +1589,7 @@
     "locales": [
      "ko"
     ],
-    "component": "/calc/pension-credit H1·공유·예시·활용·입력표 + /calc/card SEO 제목 6곳 + calculators.js id=\"pension-credit\" 기본 상태·버튼·결과 주석"
+    "component": "/calc/pension-credit H1·공유·예시·활용·입력표·헤더 기준일 + /calc/card SEO 제목 6곳·헤더 기준일 + calculators.js id=\"pension-credit\" 기본 상태·버튼·결과 주석·기준일"
    },
    "numbers": [
     {
@@ -1607,6 +1606,21 @@
      "label": "카드 계산기 SEO 제목 6곳",
      "before": "연말정산 카드 공제 계산기 — 2026년 귀속, 12월 31일 전 확인할 금액",
      "after": "연말정산 카드 공제 계산기 — 2026년 귀속, 2027년 1~2월 연말정산"
+    },
+    {
+     "label": "기준일 표기(pension-credit·card 헤더, calculators.js 결과 주석)",
+     "before": "기준일 2026-12-22 — 헤더 2곳 + calculators.js 10곳(NUM-18 적용 후에도 잔존)",
+     "after": "기준일 2027-01-01 — calculators.js는 NUM-02가 실업급여 2곳을 먼저 처리하고 남은 8곳 치환"
+    },
+    {
+     "label": "계산 기준 제목(calculators.js)",
+     "before": "계산 기준 (2026-12-22) 5곳",
+     "after": "계산 기준 (2027-01-01) 5곳 — NUM-02가 퇴직금 1곳을 먼저 처리하고 남은 4곳 치환"
+    },
+    {
+     "label": "pension-credit·card 계산 안내 문구",
+     "before": "입력값과 2026-12-22 기준 공개된 법령·요율 / 기준일·반올림 2026-12-22 기준",
+     "after": "2027-01-01 기준"
     }
    ],
    "evidence": [
@@ -1632,6 +1646,18 @@
      "org": "국가법령정보센터",
      "doc": "소득세법 제59조의3①(법률 제22151호, 2026-12-22 공포, 2027-01-01 시행) — 2027년 납입분부터 청년 퇴직연금 15% 적용, 2027년 귀속이 최신",
      "url": "https://www.law.go.kr/lsRvsRsnListP.do?lsId=001565",
+     "http": 200
+    },
+    {
+     "org": "디픽넷 라이브",
+     "doc": "/calc/pension-credit — art-meta '기준일 2026-12-22' 1곳, calc-page-note '입력값과 2026-12-22 기준 공개된 법령·요율' 1곳, 기준일·반올림 카드 '2026-12-22 기준' 1곳. /calc/card — art-meta 1곳, calc-page-note 1곳. NUM-18 e8('기준일 2026-12-22')의 affected는 10개 계산기(gift-tax·acqtax·housing-score·deposit·annual-leave·dday·rent-conversion·cartax·electricity·minwage)뿐이라 이 3개 문서는 치환되지 않는다",
+     "date": "2027-01-01",
+     "http": 200
+    },
+    {
+     "org": "디픽넷 라이브",
+     "doc": "calculators.js — '기준일 2026-12-22' 10곳(결과 주석 9곳 + 공통 as-of 안내 1곳), '계산 기준 (2026-12-22)' 5곳(연금저축·퇴직금·자동차세·eSIM 데이터·육아휴직). NUM-02(53e74a39) e10·e11·e12가 퇴직금 제목 1곳과 실업급여 주석 2곳을 먼저 치환하면 각각 4곳·8곳이 남는다",
+     "date": "2027-01-01",
      "http": 200
     }
    ],
@@ -1677,10 +1703,50 @@
      "find": "연말정산 카드 공제 계산기 — 2026년 귀속, 12월 31일 전 확인할 금액",
      "replace": "연말정산 카드 공제 계산기 — 2026년 귀속, 2027년 1~2월 연말정산",
      "note": "발생 6곳 모두 치환: <title>, og:title, og:image:alt, twitter:title, twitter:image:alt, JSON-LD Article.headline. 카드 계산기의 H1('내 카드 사용액으로 얼마 돌려받을까')은 시즌 문구가 없어 그대로."
+    },
+    {
+     "where": "calculators.js 결과 주석·공통 as-of 안내 — '기준일 2026-12-22' 일괄 치환(NUM-02 선적용 후 남은 8곳)",
+     "find": "기준일 2026-12-22",
+     "replace": "기준일 2027-01-01",
+     "note": "발생 8곳 모두 치환(replaceAll): pension-credit·cartax·electricity(연납)·esim-data 2곳·parental-leave·severance·공통 as-of 안내. NUM-02 e11·e12가 실업급여 주석 2곳을 먼저 치환하므로 NUM 적용 전(10곳)과 후(8곳) 모두 같은 find가 일치한다."
+    },
+    {
+     "where": "calculators.js 계산 기준 제목 — '계산 기준 (2026-12-22)' 일괄 치환(NUM-02 선적용 후 남은 4곳)",
+     "find": "계산 기준 (2026-12-22)",
+     "replace": "계산 기준 (2027-01-01)",
+     "note": "발생 4곳 모두 치환(replaceAll): pension-credit·cartax·esim-data·parental-leave. NUM-02 e10이 퇴직금 제목 1곳을 먼저 치환한다. 코드 주석 '// 11~15. 신규 계산기 5종 (2026-12-22 기준)'과 법률 공포일 인용은 그대로 둔다."
+    },
+    {
+     "where": "/calc/pension-credit art-meta — 헤더 기준일",
+     "find": "<span>기준일 2026-12-22</span>",
+     "replace": "<span>기준일 2027-01-01</span>",
+     "note": "발생 1곳. datePublished·dateModified(2026-12-22T…)와 '법률 제22151호, 2026-12-22 공포' 인용은 그대로 둔다."
+    },
+    {
+     "where": "/calc/pension-credit 페이지 하단 기준 문구",
+     "find": "입력값과 2026-12-22 기준 공개된 법령·요율",
+     "replace": "입력값과 2027-01-01 기준 공개된 법령·요율"
+    },
+    {
+     "where": "/calc/pension-credit 기준과 근거 카드 — 기준일·반올림",
+     "find": "<strong>기준일·반올림</strong><span>2026-12-22 기준",
+     "replace": "<strong>기준일·반올림</strong><span>2027-01-01 기준",
+     "note": "발생 1곳. FAQ의 '2026-12-22 기준 시행령 공포 전이다'는 법률 공포일 시점 서술이라 유지한다."
+    },
+    {
+     "where": "/calc/card art-meta — 헤더 기준일",
+     "find": "<span>기준일 2026-12-22</span>",
+     "replace": "<span>기준일 2027-01-01</span>",
+     "note": "발생 1곳. datePublished·dateModified(2026-12-22T…)는 그대로 둔다."
+    },
+    {
+     "where": "/calc/card 페이지 하단 기준 문구",
+     "find": "입력값과 2026-12-22 기준 공개된 법령·요율",
+     "replace": "입력값과 2027-01-01 기준 공개된 법령·요율"
     }
    ],
-   "verify": "치환 후 /calc/pension-credit 열면 '2027년' 버튼이 활성화되고 결과가 2027년 기준(청년 체크박스 표시, ISA 전환 경고 문구 표시)으로 계산됨. H1·공유 제목에 '12월 31일 전' 0건. /calc/card <title>이 '2026년 귀속, 2027년 1~2월 연말정산 | 디픽넷'이고 '12월 31일 전' 0건. 2026년 탭 클릭 시 기존 2026년 계산 그대로.",
-   "notes": "연금저축 계산기 결과 주석의 '기준일 2026-12-22'는 NUM-18 기준일 일괄 치환 대상(계산기 페이지 공통)이라 이 팩에서 별도 편집하지 않았다. 기본값 변경으로 2027년 탭의 경고문(생산적금융 ISA 전환 추가한도 등)이 기본 노출되지만 계산 결과·안내 모두 2027년 기준으로 맞다."
+   "verify": "치환 후 /calc/pension-credit 열면 '2027년' 버튼이 활성화되고 결과가 2027년 기준(청년 체크박스 표시, ISA 전환 경고 문구 표시)으로 계산됨. H1·공유 제목에 '12월 31일 전' 0건. /calc/card <title>이 '2026년 귀속, 2027년 1~2월 연말정산 | 디픽넷'이고 '12월 31일 전' 0건. 2026년 탭 클릭 시 기존 2026년 계산 그대로. pension-credit·card 헤더에 '기준일 2026-12-22' 0건(기준일 2027-01-01), pension-credit의 calc-page-note·기준일·반올림 카드와 card의 calc-page-note 모두 2027-01-01 기준(pension-credit FAQ의 '2026-12-22 기준 시행령 공포 전' 1곳은 법률 공포일 시점 역사 서술이라 유지), calculators.js에 '기준일 2026-12-22'·'계산 기준 (2026-12-22)' 0건.",
+   "notes": "기본값 변경으로 2027년 탭의 경고문(생산적금융 ISA 전환 추가한도 등)이 기본 노출되지만 계산 결과·안내 모두 2027년 기준으로 맞다. v1.0.0에서는 기준일 '2026-12-22'가 NUM-18 일괄 치환 대상이라고 적었으나 NUM-18 e8의 affected는 10개 계산기뿐이라 pension-credit·card·calculators.js는 치환되지 않는다. v1.1.0에서 기준일 edit 7건을 추가했다. datePublished/dateModified(ISO)와 '법률 제22151호·제22152호, 2026-12-22 공포' 인용, 코드 주석은 역사적 사실이라 유지한다."
   },
   {
    "id": "C-10",
@@ -1774,7 +1840,7 @@
   {
    "id": "NC-04",
    "target": "calculators.js id=\"unemployment\" NUM-02 상한 선택 버튼",
-   "finding": "NUM-02 적용 후 state.upperRegime 기본값 'amended' — 2027년 이직에 'legacy' 버튼을 눌러도 amendedApplies = sep >= '2027-01-01' 로 70,568원 적용(감사 재확인 결과 동작 문제 없음). 변경 없음."
+   "finding": "2027 수치 동기화 팩 v1.1.0(53e74a39)의 NUM-02 e5~e8이 '2027년 상한액 기준' 토글 UI·state.upperRegime·bindSegGroup 바인딩을 제거하고 이직일로 자동 적용(sep >= '2027-01-01')하도록 바꿨다. v1.0.0이 '눌러도 숫자가 안 바뀌는 버튼이 남는다'고 적은 문제는 해소됐다(시뮬레이션 확인: 토글 없음, 2027-01-15 이직 70,568원 / 2026년 이직은 종전 68,100원). 변경 없음."
   },
   {
    "id": "NC-05",
@@ -1830,13 +1896,15 @@
   }
  ],
  "validation": {
+  "version": "1.1.0",
   "beforeAnchorCheck": {
-   "editsTotal": 50,
-   "matchedInLiveSnapshot": 49,
+   "editsTotal": 49,
+   "matchedInLiveSnapshot": 48,
    "deferredAfterNumbersPack": 1,
-   "matchedAfterNumbersPack": 50,
+   "matchedAfterNumbersPack": 49,
    "unmatched": [],
-   "note": "find 문자열을 2027-01-01 05:06~05:20 KST 라이브 스냅샷에서 검색·순차 치환한 결과. C-06 edit 0(find가 NUM-20 치환 문장)만 라이브가 아니라 NUM-20 적용 후 스냅샷에서 일치 확인."
+   "numbersPackAppliedInFiles": 68,
+   "note": "find 문자열을 2027-01-01 12:58~13:04 KST 라이브 스냅샷에서 검색·순차 치환한 결과와, 2027 수치 동기화 팩 v1.1.0(53e74a39)을 항목별 affected 범위로 먼저 적용한 뒤 순차 치환한 결과. C-06 edit 0(find가 NUM-20 치환 문장)만 라이브가 아니라 NUM-20 적용 후 스냅샷에서 일치 확인."
   },
   "testChecks": {
    "runner": "quickjs(DOM 목·연산 엔진 직접 실행)",
@@ -1857,9 +1925,11 @@
    },
    "C-02": {
     "pass": true,
+    "input": "이직일 2027-01-15·3개월 12,000,000원·90일·8시간",
     "beforeHas70569": true,
     "afterHas70569": false,
-    "afterHas70568": true
+    "afterHas70568": true,
+    "after4500000Has68480": true
    },
    "C-04": {
     "pass": true,
@@ -1967,6 +2037,27 @@
      "scholar:high-410"
     ]
    },
+   "W-02": {
+    "pass": true,
+    "expiredInNoscript": 0,
+    "newScholarCounts": {
+     "high-1155": 1,
+     "college-315": 1,
+     "college-321": 1,
+     "college-322": 1,
+     "college-323": 1,
+     "high-410": 1
+    },
+    "newSmallbizCounts": {
+     "202703010200": 1,
+     "202716010100": 1,
+     "202703010100": 1,
+     "202703010300": 1,
+     "202703010500": 1,
+     "202703010600": 1
+    },
+    "summaryUpdated": true
+   },
    "W-03": {
     "pass": true
    },
@@ -1982,24 +2073,44 @@
      "US_list": {
       "hasDKX": true,
       "has2027": true,
-      "msgCount": 2
+      "msgCount": 2,
+      "hasNotAccepted": true,
+      "hasFeeAttribution": true
      },
      "US_formal": {
       "hasDKX": false,
       "has2027": false,
-      "msgCount": 2
+      "msgCount": 2,
+      "hasNotAccepted": false,
+      "hasFeeAttribution": false
      },
      "CN_list": {
       "hasDKX": true,
       "has2027": true,
-      "msgCount": 2
+      "msgCount": 2,
+      "hasNotAccepted": true,
+      "hasFeeAttribution": true
      }
     }
    },
    "C-03Residual": {
     "pass": true,
     "gongpoJeon": 0,
-    "count68100": 4
+    "count68100": 3,
+    "count20261222Base": 0,
+    "titleFixed6": true
+   },
+   "C-09_dates": {
+    "js_basicDate2026": 0,
+    "js_basicDate2027": 10,
+    "js_calcBasis2026": 0,
+    "js_calcBasis2027": 5,
+    "pc_basicDate2026": 0,
+    "pc_basicDate2027": 1,
+    "pc_20261222Base": 1,
+    "card_basicDate2026": 0,
+    "card_20261222Base": 0,
+    "pass": true
    },
    "staticChecks": {
     "C-06": true,
@@ -2027,22 +2138,22 @@
    "hits": 0
   },
   "liveUnchanged": true,
-  "liveUnchangedNote": "작성 시점 라이브 파일 해시가 감사 보고서(05:03 KST)와 동일함을 재확인. 이 커밋은 data/ 2개 파일만 추가하며 data/manifest.json은 건드리지 않는다(푸시 결과에 전후 blob 기록)."
+  "liveUnchangedNote": "v1.1.0 작성 시점(13:0x KST) 라이브 14파일을 재수집해 baseline에 기록했다(HTML 10장은 v1.0.0 대비 +892 B dpLangHiddenFlag 스크립트 삽입, JS·JSON 4개 동일). 이 커밋은 data/ 2개 파일만 갱신하며 data/manifest.json은 건드리지 않는다."
  },
  "guardrails": [
-  "라이브 사이트(dpick.net)·data/articles.json·data/manifest.json 무변경. 이 팩은 modu-kr/dpick-assets main에 추가 전용 커밋한 스테이징 문서 2개뿐이다.",
+  "라이브 사이트(dpick.net)·data/articles.json·data/manifest.json 무변경. 이 팩은 modu-kr/dpick-assets main의 스테이징 문서 2개(data/dpick-welfare-calc-patch-20270101.json·.md)만 v1.1.0으로 갱신한다.",
   "각 항목의 find가 적용 시점 라이브와 다르면 그 항목만 건너뛰고 보고한다(이미 다른 배포가 반영했거나 문구가 바뀐 경우).",
   "수치는 1차 공식 출처(법령·고시·공고·공단 안내·라이브 실측)로 확인한 값만 after에 넣었다. 미확정·해석 필요 항목은 unconfirmed/optionalFollowUp으로 분리하고 단정하지 않았다.",
   "개인정보·내부 명칭·금지 표현·거주지명 0건. 외부에 공개된 공식 기관 명칭·법령 번호만 인용한다.",
   "W-01 데이터 edits의 before 값은 라이브 scholarships.json 원문에서 읽은 값이며, 16건 만료 판정은 2027-01-01 KST 기준이다."
  ],
  "applyGuide": {
-  "order": "① 2027 수치 동기화 팩(fef75746, NUM-01~21) 먼저 적용 → ② 이 팩 W-01(데이터·scholarItems) → W-02~04 → C-01~C-10. C-06의 /calc/year-end-refund edit 1개만 NUM-20 적용 후 문장을 find로 갖는다(그 외 전 edit는 NUM-01~21 적용 전·후 모두 같은 find가 일치 — 시뮬레이션 확인).",
-  "checkBeforeApply": "각 edit.find가 현재 라이브에 존재하는지 먼저 확인한다. 없으면 그 edit만 건너뛰고 보고한다(NUM-02·NUM-18 등 다른 배포가 먼저 반영된 경우 정상).",
-  "multipleOccurrences": "count가 1 초과인 edit는 note에 적은 대로 전역 치환(replaceAll)한다: C-03 e3(6곳)·e4(5곳)·e5(2곳), C-09 e3(2곳)·e7(6곳).",
+  "order": "① 2027 수치 동기화 팩 v1.1.0(53e74a39, NUM-01~22)을 각 항목 affected.liveUrls 범위로 먼저 적용 → ② 이 팩 W-01(데이터·scholarItems) → W-02~04 → C-01~C-10. 53e74a39 선적용 시뮬레이션에서 이 팩 edit 49건 전부 일치(49/49). C-06의 /calc/year-end-refund edit 1건은 NUM-20 치환 후 문장을 find로 갖는다(appliesAfter: NUM-20).",
+  "checkBeforeApply": "각 edit.find가 현재 라이브에 존재하는지 먼저 확인한다. 없으면 그 edit만 건너뛰고 보고한다(NUM-02·NUM-18 등 다른 배포가 먼저 반영된 경우 정상). 53e74a39를 먼저 적용했다면 이 팩의 모든 find가 일치해야 정상이다.",
+  "multipleOccurrences": "count가 1 초과인 edit는 note에 적은 대로 전역 치환(replaceAll)한다: C-03 e0(6곳), C-09 e3(2곳)·e7(6곳)·e8(8곳, NUM 적용 전 10곳)·e9(4곳, NUM 적용 전 5곳).",
   "rebuild": "정적 페이지 HTML·인라인 스크립트는 생성기/템플릿에서, /assets/js/calculators.js는 id 블록에서, year-end-refund.js는 원본 모듈에서 수정 후 재빌드·배포한다. 캐시 버전 쿼리(현재 v=20261230a193)를 갱신한다.",
   "dataPatch": "W-01 dataEdits는 data/scholarships.json(sha256 5b167eaa…)에 적용한다. 16건 isOpen false, 22건 dday 재계산, meta.openCounts {college:4, high:2}, meta.builtAt 갱신. 근본은 scripts/build_scholarships.py 일일 재계산(B안).",
-  "postCheck": "항목별 verify 문장을 라이브에서 검색하고, C-01·C-02·C-04·C-07·C-08·C-09·C-10은 test_results.json의 입력→출력으로 대조한다. /welfare는 모집 중만 6건·첫 카드 high-1155 D-55 확인."
+  "postCheck": "항목별 verify 문장을 라이브에서 검색하고, C-01·C-02·C-04·C-07·C-08·C-09·C-10은 validation.testChecks의 입력→출력(및 MD §4.2)으로 대조한다. /welfare는 모집 중만 6건·첫 카드 high-1155 D-55, 소상공인 탭 13건 확인."
  },
  "sources": [
   {
@@ -2109,8 +2220,15 @@
    "http": 200
   },
   {
+   "org": "배송대행사 공지(가지다)",
+   "doc": "「전자상거래 통관 제도 시행에 따른 신청서 작성 방법 및 유의사항 안내」(2026-12-29): 인증정보 누락 시 일반통관 전환 가능, 일반통관 수수료 3,300원 별도 청구 안내(업체·건별 상이)",
+   "date": "2026-12-29",
+   "url": "https://gajida.net/service/announcements?noticeId=809",
+   "http": 200
+  },
+  {
    "org": "국가법령정보센터",
-   "doc": "조세특례제한법 제58조①(시행 2027-01-01, 법률 제22159호, 2026-12-22): 3권역 10~20만원 50%, 4권역 10~20만원 50%, 4권역 20만원 초과 25%(15% 유지 3권역). 지방우대권역은 시행령에서 정함",
+   "doc": "조세특례제한법 제58조①(시행 2027-01-01, 법률 제22152호(일부개정), 2026-12-22): 3권역 10~20만원 50%, 4권역 10~20만원 50%, 4권역 20만원 초과 25%(15% 유지 3권역). 지방우대권역은 시행령에서 정함",
    "date": null,
    "url": "https://www.law.go.kr/lsLinkCommonInfo.do?lsJoLnkSeq=1025814561",
    "http": 200
@@ -2159,7 +2277,7 @@
   },
   {
    "org": "국가법령정보센터",
-   "doc": "조세특례제한법 제58조①(시행 2027-01-01, 법률 제22159호) — 지방우대권역별 공제율: 1·2권역 10~20만원 40%·20만원 초과 15%, 3·4권역 10~20만원 50%, 4권역 20만원 초과 25%(3권역 15%)",
+   "doc": "조세특례제한법 제58조①(시행 2027-01-01, 법률 제22152호 일부개정) — 지방우대권역별 공제율: 1·2권역 10~20만원 40%·20만원 초과 15%, 3·4권역 10~20만원 50%, 4권역 20만원 초과 25%(3권역 15%)",
    "url": "https://www.law.go.kr/lsLinkCommonInfo.do?lsJoLnkSeq=1025814561",
    "http": 200
   },
@@ -2183,5 +2301,83 @@
    "url": "https://www.moel.go.kr/news/enews/report/enewsView.do?news_seq=19744",
    "http": 200
   }
- ]
+ ],
+ "reviewResolution": {
+  "reviewer": "독립 교차검수(읽기 전용)",
+  "reviewedTarget": "d1770f52a531cf911e208034d3a504e2e09d8911 v1.0.0",
+  "resolvedCounts": {
+   "P1": 2,
+   "P2": 4,
+   "P3": 4
+  },
+  "findings": [
+   {
+    "id": "P1-1",
+    "item": "W-02 e1 / W-05",
+    "status": "resolved",
+    "resolution": "2027-01-01 12:58 KST 라이브 API 실측( /api/public/welfare/smallbiz?size=100 → total 13·year 2027·builtAt 2027-01-01 04:50·revalidated true·13건 전부 모집 중) 기준으로 W-02 e1 소상공인 UL을 2027년 공고 대표 6건(마감 임박 순)으로 재작성, W-02 numbers·verify·evidence 갱신, noscript 요약 문단 수치 edit 추가(461·4,838·10,852·118 → 458·4,786·10,847·13). W-05는 정상 응답 fresh 4종과 간헐 SNAPSHOT 폴백 변형(?size=100&page=1)을 구분해 재진단하고 캐시 키 정규화 opsAction을 추가."
+   },
+   {
+    "id": "P1-2",
+    "item": "선행 NUM 팩 의존",
+    "status": "resolved",
+    "resolution": "선행 2027 수치 동기화 팩은 v1.1.0(53e74a39, NUM-01~22, edit 305)로 수정·푸시됐다. 53e74a39를 항목별 affected 범위로 먼저 적용한 뒤 이 팩 49건을 순차 적용한 시뮬레이션이 49/49 일치. applyGuide.order·predecessorPack 갱신. NUM-02 v1.1.0이 C-03의 본문·메타·FAQ를 먼저 정리해 C-03은 남은 제목 6곳 1 edit로 축소."
+   },
+   {
+    "id": "P2-1",
+    "item": "C-09 기준일",
+    "status": "resolved",
+    "resolution": "C-09에 기준일 edit 7건 추가 — calculators.js '기준일 2026-12-22'(NUM-02 선적용 후 8곳)·'계산 기준 (2026-12-22)'(4곳), /calc/pension-credit art-meta·calc-page-note·기준일·반올림 카드, /calc/card art-meta·calc-page-note. 시뮬레이션 후 calculators.js·pension-credit·card에 '기준일 2026-12-22' 0건(역사적 인용·datePublished/Modified는 유지)."
+   },
+   {
+    "id": "P2-2",
+    "item": "C-02 verify",
+    "status": "resolved",
+    "resolution": "verify 입력을 '이직일 2027-01-15·3개월 12,000,000원·90일·8시간'으로 정정(실행 결과 60% 산정액 70,568원·1일 상한액 70,568원). 3개월 4,500,000원 입력은 60% 30,000원·하한 적용 68,480원임을 함께 명시."
+   },
+   {
+    "id": "P2-3",
+    "item": "NC-04",
+    "status": "resolved",
+    "resolution": "53e74a39 NUM-02 e5~e8이 상한액 기준 토글 UI·상태·바인딩을 제거하고 이직일 자동 적용으로 바꿨다. NC-04 문구를 '토글 제거로 문제 해소 — 정합 확인, 변경 없음'으로 정정."
+   },
+   {
+    "id": "P2-4",
+    "item": "C-03 /calc/unemployment 잔존",
+    "status": "resolved",
+    "resolution": "53e74a39 NUM-02 e15·e22가 calc-page-note와 기준일·반올림 카드의 '2026-12-22 기준'을 이미 2027-01-01로 치환한다. 선적용 시뮬레이션에서 '2026-12-22 기준' 0건(JSON-LD datePublished/dateModified 2곳만 유지) 확인 — 이 팩 추가 edit 없음."
+   },
+   {
+    "id": "P3-1",
+    "item": "C-05 문구",
+    "status": "resolved",
+    "resolution": "C-05 e0·e1 문구를 고시 제13조⑤ 문언대로 '인증번호가 일치하지 않으면 통관목록·수입신고가 접수되지 않음 + DKX 제출이 어려우면 일반 수입신고 가능'으로 정밀화하고, 3,300원은 '배송대행사 공지 기준(업체·건별 다를 수 있음)'으로 출처(가지다 2026-12-29 공지)를 병기·출처 목록에 추가."
+   },
+   {
+    "id": "P3-2",
+    "item": "C-06 출처",
+    "status": "resolved",
+    "resolution": "조세특례제한법 제58조 개정 법률번호를 법률 제22152호(일부개정)로 통일(C-06 evidence와 sources 2곳의 타법개정 번호 표기를 제22152호로 수정)."
+   },
+   {
+    "id": "P3-3",
+    "item": "applyGuide.postCheck",
+    "status": "resolved",
+    "resolution": "외부 파일 참조를 'validation.testChecks의 입력→출력(및 MD §4.2)' 표기로 변경."
+   },
+   {
+    "id": "P3-4",
+    "item": "내부 경로·스크립트명",
+    "status": "resolved",
+    "resolution": "JSON note와 MD §1·§4.1·§10에 있던 내부 작업 경로·작업 스크립트명 표기를 제거하고, 검증 결과는 문서 안의 표(§4·validation)로만 안내한다(내부 명칭·PII·거주지명 0건 재스캔)."
+   }
+  ]
+ },
+ "liveRecheck": {
+  "checkedAtKst": "2027-01-01 12:58~13:05 KST",
+  "targets": "라이브 14파일 + 복지 API 5회 호출(smallbiz?size=100, smallbiz?size=100&page=1, central·local·benefit24?size=50)",
+  "http200": "14/14 파일 + API 5/5",
+  "diffVsBaseline": "calculators.js·year-end-refund.js·api-corners.js·scholarships.json 4개 바이트·SHA 동일. HTML 10장은 모두 +892 B(<script id=\"dpLangHiddenFlag\">·<style id=\"dpLangHiddenCss\"> 삽입) 외 본문 차이 0(Cloudflare 챌린지 토큰 변동분 제외).",
+  "liveNote": "같은 시각 /welfare/smallbiz/{id} 13건이 8건 200(x-dp-seo-detail 1)·5건 503(retry-after 300)으로 혼재하고 sitemap.xml이 114,438 B(welfare/smallbiz/ 0건)로 바뀐 것을 W-03 evidence에 반영했다."
+ }
 }
