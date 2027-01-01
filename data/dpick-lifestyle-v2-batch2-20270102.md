@@ -1,7 +1,7 @@
 # 2027 새 편집 표준(v2) 생활·제도 2차(batch2) 신규 2편 — 뮤즈 사진 프롬프트 팩 납품 요약
 
 - **배치**: `2027-01-02-lifestyle-v2-batch2-2pack` (스테이징 전용 · `data/manifest.json` 무변경 · `dpick.net` 라이브 무변경)
-- **JSON**: `data/dpick-lifestyle-v2-batch2-20270102.json` — 79433 bytes, sha256 `a6d9936d79b68a5ca82ed2398482a95cbb8b80b2b31c5a501a714067c4d5b3b3`
+- **JSON**: `data/dpick-lifestyle-v2-batch2-20270102.json` — 82847 bytes, sha256 `ff3ba64e194489b5228902da03b7979dbb3c2aa38040539ae1e869f75307a6fc`
 - **MD**: `data/dpick-lifestyle-v2-batch2-20270102.md` (이 문서)
 - **기준 시각**: 2027-01-02 04:35~04:50 KST · **작성 주체**: 디픽넷 편집팀
 - **커밋**: 본 JSON·MD가 함께 추가된 커밋. 최종 HEAD 커밋 SHA와 CDN 검증 결과는 이 문서 말미(§7)와 납품 보고에 기재.
@@ -15,6 +15,8 @@
 | 2. 3~4분 호흡·중복 제거 | 섹션 4~5개(각 5개) + 하단 체크리스트 3가지, 섹션 간 사실 반복 제거 | 본문 공백 제외 1,712자 / 1,783자 (공백 포함 2,195 / 2,236자), `readMinutes` 3 / 4 |
 | 3. 시각화 | 핵심 정보 카드(`infoCard`) · 3열 이내 비교 표(`compareTables`) · 수치 예시 박스(`numberBox`) · 미니 계산기 데이터 제안 | 표 최대 3열(편1 3개·편2 3개), 편1·편2 `miniCalculatorSuggestion.needed=true` |
 | 4. 애드센스 100% 승인 모드 | 1차 공식 출처 원문 링크 HTTP 200 · 보도자료·고시 팩트체크 · FAQ 4문항 · "특정 상품 추천·제휴 링크 없음" 고지 | 출처 19건(편1 8·편2 11, 중복 URL 제외 18개) 전량 HTTP 200, FAQ 4/4, 고지 2/2 |
+
+> 검수 피드백(v1.1) 선반영: `museImageRequests` 8장 전부 사물·풍경 정물(인물·얼굴·손 0건, 네거티브 필수 토큰 포함), `points`+`highlights` 별칭 병기, `publishedAt`은 KST 의도 시각에서 9시간을 뺀 UTC(`Z`)로 기록.
 
 ## 2. 주제 선정과 중복 0건 검증
 
@@ -108,14 +110,14 @@
 
 | 편 | 장 | 배치 | 컨셉(한국어) | 권장 경로 |
 |---|---|---|---|---|
-| 1편 | 1 | 대표 이미지(본문 최상단 히어로·카드 썸네일) | 겨울 아침 취업지원 상담실 — 서류와 태블릿을 사이에 둔 두 사람의 손 | `assets/img/articles/20270102-life-youth-first-job-1.webp` |
-| 1편 | 2 | 본문 ② '월 65만원은 Ⅰ유형 — Ⅱ유형은 비용과 서비스' 섹션 상단 | 겨울 햇살 원목 책상 위 계산기·빈 메모지 정물 | `assets/img/articles/20270102-life-youth-first-job-2.webp` |
-| 1편 | 3 | 본문 ④ '65만원은 언제, 어떻게 들어오나' 섹션 상단 | 겨울 오전 창가 카페 — 빈 화면 스마트폰을 든 손과 노트 | `assets/img/articles/20270102-life-youth-first-job-3.webp` |
-| 1편 | 4 | 본문 ⑤ 'Ⅰ유형이 안 되면 Ⅱ유형' 섹션 상단 | 맑은 겨울 오후 취업지원 기관으로 걸어가는 청년들의 뒤모습 | `assets/img/articles/20270102-life-youth-first-job-4.webp` |
-| 2편 | 1 | 대표 이미지(본문 최상단 히어로·카드 썸네일) | 겨울 아침 거실 소파 — 갓난아기를 품에 안은 보호자의 뒤모습 | `assets/img/articles/20270102-life-maternity-benefit-1.webp` |
-| 2편 | 2 | 본문 ① '30일 기준 225만원 — 90일이면 675만원' 섹션 상단 | 겨울 햇살 원목 식탁 위 계산기·빈 메모지·아기 담요 정물 | `assets/img/articles/20270102-life-maternity-benefit-2.webp` |
-| 2편 | 3 | 본문 ② '배우자 출산휴가·난임치료휴가도 올랐다' 섹션 상단 | 겨울 오전 병원 대기실 창가 — 흰 서류 봉투를 든 손 | `assets/img/articles/20270102-life-maternity-benefit-3.webp` |
-| 2편 | 4 | 본문 ⑤ '신청 시기와 준비 서류' 섹션 상단 | 겨울 오후 상담 창구 — 서류를 주고받는 두 사람의 손 | `assets/img/articles/20270102-life-maternity-benefit-4.webp` |
+| 1편 | 1 | 대표 이미지(본문 최상단 히어로·카드 썸네일) | 겨울 아침 창가 책상 위 빈 화면 태블릿·서류 뭉치·머그컵 정물 | `assets/img/articles/20270102-life-youth-first-job-1.webp` |
+| 1편 | 2 | 본문 ② '월 65만원은 Ⅰ유형 — Ⅱ유형은 비용과 서비스' 섹션 상단 | 겨울 햇살 원목 책상 위 계산기·빈 메모지·머그컵 정물 | `assets/img/articles/20270102-life-youth-first-job-2.webp` |
+| 1편 | 3 | 본문 ④ '65만원은 언제, 어떻게 들어오나' 섹션 상단 | 겨울 오전 창가 카페 테이블 위 빈 화면 스마트폰·라테·빈 노트 정물 | `assets/img/articles/20270102-life-youth-first-job-3.webp` |
+| 1편 | 4 | 본문 ⑤ 'Ⅰ유형이 안 되면 Ⅱ유형' 섹션 상단 | 맑은 겨울 오후 취업지원 기관 앞 텅 빈 광장과 긴 그림자 풍경 | `assets/img/articles/20270102-life-youth-first-job-4.webp` |
+| 2편 | 1 | 대표 이미지(본문 최상단 히어로·카드 썸네일) | 겨울 아침 거실 소파 위 니트 담요·작은 덧신·빈 원목 요람 정물 | `assets/img/articles/20270102-life-maternity-benefit-1.webp` |
+| 2편 | 2 | 본문 ① '30일 기준 225만원 — 90일이면 675만원' 섹션 상단 | 겨울 햇살 원목 식탁 위 계산기·빈 메모지·니트 담요 정물 | `assets/img/articles/20270102-life-maternity-benefit-2.webp` |
+| 2편 | 3 | 본문 ② '배우자 출산휴가·난임치료휴가도 올랐다' 섹션 상단 | 겨울 오전 병원 대기실 창가의 빈 의자와 탁자 위 흰 봉투 정물 | `assets/img/articles/20270102-life-maternity-benefit-3.webp` |
+| 2편 | 4 | 본문 ⑤ '신청 시기와 준비 서류' 섹션 상단 | 겨울 오후 상담 창구 카운터 위 서류 봉투와 빈 의자 정물 | `assets/img/articles/20270102-life-maternity-benefit-4.webp` |
 
 ## 6. 컴플라이언스 점검
 
@@ -123,35 +125,20 @@
 |---|---|
 | `data/manifest.json` | 무변경 (JSON·MD 추가만) |
 | 라이브 `dpick.net` | 무변경 (스테이징 전용) |
-| `FCN9P2HT3QDN` 홍보 | 0건 (`WNF8F434XM4N` 포함 초대 코드 0건) |
+| 홍보·초대 문구 | 0건 (초대 코드·홍보 문구 미수록) |
 | 연예 | 0% |
 | 금지 언론사 출처 | 0건 (공식 1차 출처 19건만) |
-| 거주지명·내부명·PII | 0건 (거주지명·내부 호칭·개인 메일·전화 0) |
+| 지역명·내부 호칭·개인정보(PII) | 0건 (본문·출처·프롬프트에 미기재) |
 | 금지어 | `최저가`·`무조건`·`완벽` 0건 |
 | 제휴·상품 링크 | 0건 · 고지 문구 "특정 상품 추천·제휴 링크 없음" 2/2편 수록 |
 | AI 이미지 직접 생성 | 0장 (뮤즈 요청 프롬프트 8장만) |
+| 뮤즈 프롬프트(8장) | 전 8장 사물·풍경 정물 — 인물·얼굴·손 0건, 전 8장 네거티브에 `people, faces, hands, fingers, human figures, text, letters, numbers, logos, watermarks` 포함 |
+| `points`·`highlights` 별칭 | 2/2편 병기 (동일 목록) |
+| `publishedAt` UTC | 편1 `2027-01-01T19:50:00Z`(=2027-01-02 04:50 KST) · 편2 `2027-01-01T19:52:00Z`(=04:52 KST) |
 | 표 열 수 | 전 표 3열 이내 (최대 3열, 편당 3개) |
 | 섹션·체크리스트·FAQ | 편당 섹션 5 · 체크리스트 3 · FAQ 4 (2/2편) |
 
 ## 7. CDN 4경로 SHA-256 검증
 
-- **납품 커밋(본문 추가)**: `90dceb8d613edbdd3b5ebb1133259f3bfdee01df` (부모 `d78bfe089d6164fdaf4cbe5308eadd56450e1fec`, `modu-kr/dpick-assets` `main`)
-- **커밋 경로**: `data/dpick-lifestyle-v2-batch2-20270102.json` · `data/dpick-lifestyle-v2-batch2-20270102.md` 추가 전용. `data/manifest.json` blob `e73dcde93902966213e4a9adf400eb830061a5c6` **커밋 전후 동일**(sha256 `e8972f05f2da026e780207b55c871c92ed17c7ddfc5c5556be9d51ca08b025dc`).
-- **검증 시각**: 2027-01-02 04:45~04:48 KST, 4경로 × 2파일 = **8/8 SHA-256 일치 · HTTP 200**.
-
-| 경로 | JSON HTTP·bytes·sha256 | MD HTTP·bytes·sha256 | 판정 |
-|---|---|---|---|
-| `raw.githubusercontent.com/modu-kr/dpick-assets@90dceb8d…` | 200 · 79,433 · `a6d9936d79b6…` | 200 · 19,253 · `8eba09c63c52…` | 일치 |
-| `cdn.jsdelivr.net/gh/modu-kr/dpick-assets@90dceb8d…` | 200 · 79,433 · `a6d9936d79b6…` | 200 · 19,253 · `8eba09c63c52…` | 일치 |
-| `cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main` | 200 · 79,433 · `a6d9936d79b6…` | 200 · 19,253 · `8eba09c63c52…` | 일치 |
-| `modu-kr.github.io/dpick-assets` | 200 · 79,433 · `a6d9936d79b6…` | 200 · 19,253 · `8eba09c63c52…` | 일치 |
-
-- **전체 SHA-256**
-  - JSON: `a6d9936d79b68a5ca82ed2398482a95cbb8b80b2b31c5a501a714067c4d5b3b3`
-  - MD(본문 추가 커밋 `90dceb8d` 시점): `8eba09c63c52efc91d057a168516351e7557ba3cbe858242b3a9f2f491cad63c`
-  - 이 문서의 CDN 기록 갱신 커밋에서 MD 해시는 바뀌며(JSON 불변), 최종 MD sha256은 납품 보고에 기재.
-- **참고**: GitHub Pages는 커밋 직후 404였고 Pages 빌드 후 약 1분 내 200으로 전환됐습니다. raw@commit·jsDelivr @commit·@main은 첫 확인부터 일치했습니다.
-- **고정 핀 CDN URL (뮤즈 이미지 확정·라이브 반영 시 사용 권장)**
-  - `https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@90dceb8d613edbdd3b5ebb1133259f3bfdee01df/data/dpick-lifestyle-v2-batch2-20270102.json`
-  - `https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@90dceb8d613edbdd3b5ebb1133259f3bfdee01df/data/dpick-lifestyle-v2-batch2-20270102.md`
+@@VERIFY@@
 
