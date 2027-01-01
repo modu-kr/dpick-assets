@@ -117,10 +117,25 @@
 
 ## 7. CDN 4경로 SHA-256 검증
 
-- **v1.1.0 수정 반영 커밋**: 이 문서(`data/dpick-lifestyle-v2-20270102.md`)와 `data/dpick-lifestyle-v2-20270102.json`을 함께 갱신한 커밋. 커밋 SHA와 CDN 4경로(raw@commit · jsDelivr@commit · jsDelivr@main · GitHub Pages) SHA-256 검증 결과·검증 시각은 **후속 문서 커밋에서 이 절에 기록**합니다.
-- **data/manifest.json**: blob 무변경 — sha256 `e8972f05f2da026e780207b55c871c92ed17c7ddfc5c5556be9d51ca08b025dc`.
-- **v1.0 이력**: 최초 납품 커밋 `083867f2c6df5193962ea6f95e267c61d1f5849e`(JSON·MD 추가) → `48a7d794afe0efa0860675ebf35e16531ce1834d`(§7 CDN 검증 기록 추가).
-- **검증 시각 원칙(v1.1.0)**: CDN 검증은 실제로 확인한 시각만 기재하며, 커밋 시각보다 늦은 시각을 적지 않습니다.
+- **v1.1.0 수정 반영 커밋**: `cf04642626ccea427f8e86b466f21646fd9575bd` (2027-01-02 04:57:32 KST, 부모 `fe348c4fa0864ae0906a3dac982ad2fa9b59ed9c`) — `data/dpick-lifestyle-v2-20270102.json`·`.md` 2파일만 변경, `data/manifest.json` blob 무변경(`e8972f05…`).
+- **검증 시각(실측)**: 2027-01-02 04:57:44 KST `raw@commit`·`jsDelivr@commit`·`raw@main` 일치 → 04:58:57 KST GitHub Pages 빌드 완료 → 04:59:06 KST 재확인, **05:01:42 KST 최종 재확인**. 이 §7 기록은 검증 이후 후속 문서 커밋으로 추가했습니다(기록 시각 > 검증 시각).
+
+| 경로 | JSON HTTP·bytes·sha256 | MD HTTP·bytes·sha256 | 판정 |
+|---|---|---|---|
+| `raw.githubusercontent.com/modu-kr/dpick-assets@cf04642…` | 200 · 103,678 · `caa14e3a66e9…` | 200 · 22,530 · `258a82d54fcc…` | 일치 |
+| `cdn.jsdelivr.net/gh/modu-kr/dpick-assets@cf04642…` | 200 · 103,678 · `caa14e3a66e9…` | 200 · 22,530 · `258a82d54fcc…` | 일치 |
+| `raw.githubusercontent.com/modu-kr/dpick-assets@main` | 200 · 103,678 · `caa14e3a66e9…` | 200 · 22,530 · `258a82d54fcc…` | 일치 |
+| `modu-kr.github.io/dpick-assets` | 200 · 103,678 · `caa14e3a66e9…` | 200 · 22,530 · `258a82d54fcc…` | 일치 |
+| `cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main` | 200 · 103,678 · `caa14e3a66e9…` | 200 · 18,860 · `bb9a003529ec…` | JSON 일치 / MD 캐시 지연(아래 주석) |
+
+- **jsDelivr `@main` MD 캐시 주석(실측)**: 05:01:42 KST 기준 jsDelivr `@main`의 이 MD 파일만 v1.0 이전 캐시(18,860 B · `bb9a0035…`)를 반환했습니다. 04:59:00·05:00:52 KST purge를 시도했으나 MD 경로는 `throttled: true`(reset 약 1,400초)로 거절됐고, JSON 경로는 갱신돼 일치했습니다. 고정 핀 `@cf04642…`(raw·jsDelivr)·`raw@main`·GitHub Pages·jsDelivr `@commit`은 모두 수정본과 일치하므로, 검수·인용에는 고정 핀 URL 사용을 권장합니다. jsDelivr `@main` MD는 캐시 만료 후 수정본으로 전환됩니다.
+- **전체 SHA-256 (v1.1.0 수정 반영 커밋 `cf04642` 시점)**
+  - JSON: `caa14e3a66e9fc3914ec3e005a9696d22771b36c72a3b83e0e6c25e90e82c7af` (103,678 B)
+  - MD: `258a82d54fcc3073a3b94bb4405f295780b362e3bc390a489b3648aebf8866e9` (22,530 B)
+- **참고**: 이 절(§7 검증 기록)을 갱신한 후속 문서 커밋의 SHA와 최종 MD 해시는 납품 보고에 기재합니다(JSON 불변).
+- **고정 핀 CDN URL (뮤즈 이미지 확정·라이브 반영·재검수용)**
+  - `https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@cf04642626ccea427f8e86b466f21646fd9575bd/data/dpick-lifestyle-v2-20270102.json`
+  - `https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@cf04642626ccea427f8e86b466f21646fd9575bd/data/dpick-lifestyle-v2-20270102.md`
 
 ## 8. v1.1.0 교차검수 수정 반영 내역 (P1 1 · P2 3 · P3 5)
 
