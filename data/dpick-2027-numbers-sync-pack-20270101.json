@@ -3,7 +3,7 @@
  "kind": "2027-numbers-sync-patch",
  "title": "디픽넷 2027년 수치 동기화 감사·패치 팩 — 계산기·에버그린 가이드·정책 글 (2027-01-01)",
  "site": "https://dpick.net",
- "generatedAtKst": "2027-01-01 14:12 KST",
+ "generatedAtKst": "2027-01-01 14:16 KST",
  "status": "staging-patch-only",
  "readOnly": true,
  "note": "라이브(dpick.net)·manifest.json은 수정하지 않았다. 2026년 기준 수치가 남은 계산기·에버그린 가이드(ko/en/th)·정책 글을 2027-01-01 공식 확정 수치로 교정하는 before→after 패치 명세 v1.2.0(3차 재검수 P1 3·P2 3·P3 4 전량 반영, NUM-23 신설). 각 edit는 affected.liveUrls 페이지에서만, 배열 순서대로 1회 적용하며 find가 현재 라이브와 다르면 그 edit만 건너뛴다.",
@@ -4344,7 +4344,7 @@
     "matchedInLiveSnapshot": 305
    },
    "newEditsV120": 73,
-   "note": "2027-01-01 14:1x KST 라이브 재수집 스냅샷(48 HTML + calculators.js)에 각 edit의 find를 affected.liveUrls 페이지에 한해 배열 순서대로 적용한 시뮬레이션. v1.1.0 305건(1건은 문맥 4건으로 분리)+v1.2.0 신규 전건 매치, 누락 0·no-op 0."
+   "note": "2027-01-01 14:12 KST 라이브 재수집 스냅샷(48 HTML + calculators.js)에 각 edit의 find를 affected.liveUrls 페이지에 한해 배열 순서대로 적용한 시뮬레이션. v1.1.0 305건(1건은 문맥 4건으로 분리)+v1.2.0 신규 전건 매치, 누락 0·no-op 0."
   },
   "destructiveSimulation": {
    "editsApplied": 378,
@@ -4667,7 +4667,7 @@
     "id": "P1-1",
     "item": "NUM-03",
     "status": "resolved",
-    "resolution": "calc/living-cost ko/en/th 최저임금 2026 라벨 전수 정정(22 edits): ko 메타 설명 4필드 \"2026 최저임금 월 2,236,300원\"→2027, FAQ 질문·답변(본문+JSON-LD 2곳씩) 2027, 출처 사용 문구 2건(최저임금위원회·노동포털) 연도 2027·고시번호 제2025-47호→제2026-60호, 링크 제목 2027년 적용 최저임금 고시(ko/en/th)+링크 URL bultnId 4657→4774(2027년 고시 원문, HTTP 200 실측), en FAQ 2027, en H1·data-share-title은 \"&amp;\" 포함 문자열(\"Living Cost &amp; Remittance Guide 2026\"), en art-summary 2문장, en keywords \"Korea minimum wage 2026\"→2027, th H2·FAQ 질문·공고번호(ฉบับที่ 2025-47→2026-60)·노동포털 문구 2027."
+    "resolution": "calc/living-cost ko/en/th 최저임금 2026 라벨 전수 정정(20 edits): ko 메타 설명 4필드 \"2026 최저임금 월 2,236,300원\"→2027, FAQ 질문·답변(본문+JSON-LD 2곳씩) 2027, 출처 사용 문구 2건(최저임금위원회·노동포털) 연도 2027·고시번호 제2025-47호→제2026-60호, 링크 제목 2027년 적용 최저임금 고시(ko/en/th)+링크 URL bultnId 4657→4774(2027년 고시 원문, HTTP 200 실측), en FAQ 2027, en H1·data-share-title은 \"&amp;\" 포함 문자열(\"Living Cost &amp; Remittance Guide 2026\"), en art-summary 2문장, en keywords \"Korea minimum wage 2026\"→2027, th H2·FAQ 질문·공고번호(ฉบับที่ 2025-47→2026-60)·노동포털 문구 2027."
    },
    {
     "id": "P1-2",
@@ -4721,7 +4721,7 @@
     "id": "P3-4",
     "item": "liveRecheck",
     "status": "resolved",
-    "resolution": "diffVsBaseline 문구를 2027-01-01 14:1x KST 재수집 실측으로 갱신: HTML 기준선 대비 +1017~+1262 B(전 페이지 공통 신규 인라인 스크립트 dpLangHiddenFlag 660 B + Cloudflare beacon 재배치·해시 변동), calculators.js 바이트·SHA 동일(64a4f247…), 앵커 전건 유지."
+    "resolution": "diffVsBaseline 문구를 2027-01-01 14:12 KST 재수집 실측으로 갱신: HTML 기준선 대비 +1017~+1262 B(전 페이지 공통 신규 인라인 스크립트 dpLangHiddenFlag 660 B + Cloudflare beacon 재배치·해시 변동), calculators.js 바이트·SHA 동일(64a4f247…), 앵커 전건 유지."
    }
   ],
   "decisions": [
@@ -4732,7 +4732,7 @@
   ]
  },
  "liveRecheck": {
-  "checkedAtKst": "2027-01-01 14:12 KST",
+  "checkedAtKst": "2027-01-01 14:16 KST",
   "targets": "수정 대상 48개 HTML + /assets/js/calculators.js (총 49개 문서)",
   "http200": "48/48 HTML + JS 200",
   "diffVsBaseline": "HTML 전 페이지 기준선 대비 +1017~+1262 B(전 페이지 공통 신규 인라인 스크립트 dpLangHiddenFlag 660 B + Cloudflare beacon 재배치·해시 변동) · 어떤 find와도 겹치지 않아 앵커 유지 · calculators.js 바이트·SHA 동일(64a4f247…)",

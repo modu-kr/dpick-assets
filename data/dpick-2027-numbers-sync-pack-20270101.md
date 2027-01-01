@@ -2,7 +2,7 @@
 
 - **버전**: **v1.2.0** (2027-01-01) — 3차 독립 재검수 수정요청 **P1 3 · P2 3 · P3 4 전량 반영**, NUM-23(korea-travel-insurance 2027 가이드 승격) 신설. 이전 v1.1.0(커밋 `53e74a39…`)을 대체한다.
 - **성격**: 스테이징 패치 명세(추가 전용). 라이브 사이트(dpick.net)·`data/manifest.json` 무변경.
-- **생성**: 2027-01-01 14:12 KST · **기준 스냅샷**: 2027-01-01 04:30~05:10 KST 라이브 GET(HTTP 200) · **재확인**: 2027-01-01 14:12 KST 수정 대상 48개 HTML + calculators.js 200(HTML 기준선 대비 +1017~+1262 B: 신규 dpLangHiddenFlag 스크립트 660 B + Cloudflare beacon 재배치 외 본문 차이 0) · 배포 힌트 `a194`
+- **생성**: 2027-01-01 14:16 KST · **기준 스냅샷**: 2027-01-01 04:30~05:10 KST 라이브 GET(HTTP 200) · **재확인**: 2027-01-01 14:16 KST 수정 대상 48개 HTML + calculators.js 200(HTML 기준선 대비 +1017~+1262 B: 신규 dpLangHiddenFlag 스크립트 660 B + Cloudflare beacon 재배치 외 본문 차이 0) · 배포 힌트 `a194`
 - **항목 수**: 23개 (P0 8 · P1 13 · P2 2) · edit 378건 · 신설 NUM-23
 - **적용 규칙**: 각 항목의 `affected.liveUrls` 페이지만(사이트 전역 치환 금지), edits 배열 순서대로 1회. `find`가 현재 라이브와 다르면 그 edit만 건너뛴다.
 
@@ -10,7 +10,7 @@
 
 | 지적 | 대상 | 처리 |
 |---|---|---|
-| P1-1 | NUM-03 | calc/living-cost ko/en/th 최저임금 2026 라벨 전수 정정(22 edits): ko 메타 설명 4필드 "2026 최저임금 월 2,236,300원"→2027, FAQ 질문·답변(본문+JSON-LD 2곳씩) 2027, 출처 사용 문구 2건(최저임금위원회·노동포털) 연도 2027·고시번호 제2025-47호→제2026-60호, 링크 제목 2027년 적용 최저임금 고시(ko/en/th)+링크 URL bultnId 4657→4774(2027년 고시 원문, HTTP 200 실측), en FAQ 2027, en H1·data-share-title은 "&amp;" 포함 문자열("Living Cost &amp; Remittance Guide 2026"), en art-summary 2문장, en keywords "Korea minimum wage 2026"→2027, th H2·FAQ 질문·공고번호(ฉบับที่ 2025-47→2026-60)·노동포털 문구 2027. |
+| P1-1 | NUM-03 | calc/living-cost ko/en/th 최저임금 2026 라벨 전수 정정(20 edits): ko 메타 설명 4필드 "2026 최저임금 월 2,236,300원"→2027, FAQ 질문·답변(본문+JSON-LD 2곳씩) 2027, 출처 사용 문구 2건(최저임금위원회·노동포털) 연도 2027·고시번호 제2025-47호→제2026-60호, 링크 제목 2027년 적용 최저임금 고시(ko/en/th)+링크 URL bultnId 4657→4774(2027년 고시 원문, HTTP 200 실측), en FAQ 2027, en H1·data-share-title은 "&amp;" 포함 문자열("Living Cost &amp; Remittance Guide 2026"), en art-summary 2문장, en keywords "Korea minimum wage 2026"→2027, th H2·FAQ 질문·공고번호(ฉบับที่ 2025-47→2026-60)·노동포털 문구 2027. |
 | P1-2 | NUM-03 · NUM-22 | 4대보험 출처 사용 문구 9문장(3언어×3문장) 라벨을 2027로(ko 2026년 기준→2027년 기준·2026년 1월 기준→2027년 1월 기준·2026년 직장가입자→2027년 직장가입자, en 2026 basis→2027 basis·as of January 2026→January 2027·2026 employee health→2027, th ข้อมูลปี 2026→2027·ณ มกราคม 2026→2027·ปี 2026 อัตราเบี้ยประกันสุขภาพลูกจ้าง→2027) + 합산율 8.1348%→8.1894%·4.0674%→4.0947%(3개 언어, 7.19%×1.139=8.18941%·절반 4.094705%). 같은 출처 항목의 NHIS 링크 제목·URL도 2026년도 공지(20251204_banner_pop01.do)에서 2027년도 건강·장기요양 보험료율 안내(articleNo=11015744, HTTP 200)로 갱신 — living-cost는 NUM-03, start-korea는 NUM-22에 동일 edit. |
 | P1-3 | NUM-05 | 평균보험료 문형별 연도 라벨 정정(7 edits): ko "2026년 평균보험료"→2027(여행자보험 4곳)·"2026 외국인 평균보험료"→2027(start-korea 2곳), en "2026 average premium"→2027(3곳)·"2026 foreign average monthly premium"→2027(2곳)·"in 2026 is KRW 167,030"→2027(1곳), th "ค่าเบี้ยเฉลี่ยปี 2026"→2027(3곳)·"ปี 2026 เท่ากับ 167,030"→2027(3곳). 적용 후 158,630 및 2026년 라벨 0건. |
 | P2-1 | NUM-13 · NUM-18 | 메타 설명 4계산기 18필드 연도 정정: medical-bill "2026년 기준 본인부담률…"(4필드)→2027년 기준, deposit "2026년 기준 세율…"(5필드)→2027년 기준, gift-tax "2026년 시행 상속세 및 증여세법 기준으로"(4필드)→"2027년 기준 상속세 및 증여세법으로" + JSON-LD 앱 이름 2곳(2026 시행→2027년 기준), acqtax "2026년 지방세법 기준으로"(5필드)→2027년 지방세법. 법령 시행일(2026-01-02 등) 표기는 본문·출처에 그대로 두었다(2027년 세율·법령 변경 없음, NC-08). |
@@ -19,7 +19,7 @@
 | P3-1 | liveRecheck | "수정 대상 49개 HTML URL + calculators.js" → "수정 대상 48개 HTML + /assets/js/calculators.js (총 49개 문서)"로 정정(affected.liveUrls 합집합 48 HTML + JS 1 = 49). |
 | P3-2 | applyGuide.postCheck | 값 안에 들어 있던 이중 인용부호 제거(평문 문자열로 정리) 및 v1.2.0 확인 항목 추가. |
 | P3-3 | 전반(중복 find) | 중복 find 그룹을 전수 재감사해 validation.duplicateFinds에 기록: 모든 그룹 치환문 동일(충돌 0)·같은 페이지가 두 항목에 모두 걸리는 4그룹도 치환문이 같아 두 번째 edit는 no-op이며 시뮬레이션 후 원 find 0건 확인·나머지는 페이지 집합 분리. v1.1.0의 305개 앵커 find는 재작성하지 않고(앵커 변형 위험), applyGuide.duplicateFindPolicy에 무해 근거를 명시. |
-| P3-4 | liveRecheck | diffVsBaseline 문구를 2027-01-01 14:1x KST 재수집 실측으로 갱신: HTML 기준선 대비 +1017~+1262 B(전 페이지 공통 신규 인라인 스크립트 dpLangHiddenFlag 660 B + Cloudflare beacon 재배치·해시 변동), calculators.js 바이트·SHA 동일(64a4f247…), 앵커 전건 유지. |
+| P3-4 | liveRecheck | diffVsBaseline 문구를 2027-01-01 14:12 KST 재수집 실측으로 갱신: HTML 기준선 대비 +1017~+1262 B(전 페이지 공통 신규 인라인 스크립트 dpLangHiddenFlag 660 B + Cloudflare beacon 재배치·해시 변동), calculators.js 바이트·SHA 동일(64a4f247…), 앵커 전건 유지. |
 
 **판단 기록**
 - P2-3: korea-travel-insurance를 2026 가이드로 두지 않고 2027 가이드로 승격(NUM-23) — 다른 에버그린 가이드(NUM-15~17)와 일관되고 2027-01-01 기준 사이트에 2026 평균보험료 라벨이 남지 않게 한다.
