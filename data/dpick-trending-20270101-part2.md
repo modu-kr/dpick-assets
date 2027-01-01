@@ -4,10 +4,10 @@
 - 이미지 커밋: `051d068c305d6f326fd07abf52362e8d00925e37` (8장, 1344×756 RGB WebP q82, EXIF 0)
   - `assets/img/articles/20270101-kw2-himart-{1,2,3,4}.webp` — 쇼핑·추천템: 롯데하이마트 새해엔 하이마트로 가요
   - `assets/img/articles/20270101-kw2-jeongmi-sheep-{1,2,3,4}.webp` — 이슈·트렌드: 2027 정미년 붉은 양의 해
-- JSON 커밋: `b068c10aba94ea65b4ce3985cb5c38970ae96807` → 시각 정정 `c8db6a3fcce4a06c31bc4d512586e5e27cd39557`(부모 `b068c10a…`, 내용 동일·`generatedAtKst`/`checkedAtKst`를 커밋 시각보다 앞선 값으로 정정)
-  - `data/dpick-trending-20270101-part2.json` (91,455 bytes, sha256 `110faa9d36588423…`, git blob `a6b342fb81…`)
+- JSON 커밋: `b068c10aba94ea65b4ce3985cb5c38970ae96807` → 시각 정정 `c8db6a3fcce4a06c31bc4d512586e5e27cd39557` → 문구 정밀화 `f25e67b08d1e06bff46186e22947c5c7be589c99`(0원 구독 조건을 공식 기획전 표기대로 '대부분 안심케어1 포함'으로 수정)
+  - `data/dpick-trending-20270101-part2.json` (91,554 bytes, sha256 `f4f72b5a1ecdde8d…`, git blob `d26b078559…`)
   - `imageCommitSha` = `051d068c305d6f326fd07abf52362e8d00925e37`, `cdnBasePinned` = jsDelivr `@051d068c…`
-- MD 커밋: 이 파일을 담은 별도 커밋(JSON 정정 커밋 `c8db6a3f…` 다음).
+- MD 커밋: 이 파일을 담은 별도 커밋(문구 정밀화 커밋 `f25e67b0…` 다음).
 - `data/manifest.json` blob `e73dcde93902966213e4a9adf400eb830061a5c6` — 푸시 전후 동일(무변경). 라이브 `dpick.net` · `data/articles.json` 무변경.
 - 시각: `generatedAtKst` `2027-01-01 13:47 KST`, `checkedAtKst` `2027-01-01 13:40~13:47 KST`(두 편·출처 7건 모두 같은 범위). JSON 커밋(13:51:12 KST)보다 앞선다.
 
@@ -52,6 +52,6 @@
 
 ## 검증 (verify_final.py → verify_results.json·verify_results_final.json)
 - 이미지 8장 × 5경로(jsDelivr@pinned, jsDelivr@main, raw@pinned, raw@main, GitHub Pages) **40/40 SHA-256 일치**.
-- JSON 5경로 전부 일치(91,455 bytes, sha256 `110faa9d…`).
-- MD 5경로 결과는 `verify_results_final.json` 참고.
+- JSON 5경로 전부 일치(91,554 bytes, sha256 `f4f72b5a…`), MD 5경로 전부 일치.
+- 검증 상세는 `verify_results_final.json` 참고.
 - `data/manifest.json` blob `e73dcde9…` 푸시 전후 동일(무변경), 라이브 `articles.json` 453편 무변경.
