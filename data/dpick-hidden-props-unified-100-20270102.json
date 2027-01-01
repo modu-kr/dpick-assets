@@ -1,7 +1,7 @@
 {
   "project": "디픽넷 놀이터 「관광지 숨은그림찾기」 랜덤 풀 — 투명 누끼 소품 100종 통합 매니페스트",
   "patchId": "dpick-hidden-props-unified-100-20270102",
-  "generatedAt": "2027-01-02T04:55:00+09:00",
+  "generatedAt": "2027-01-02T04:49:19+09:00",
   "generatedBy": "DPick.net Editorial",
   "staging": true,
   "status": "staging-only; data/manifest.json and live dpick.net untouched",
@@ -115,7 +115,8 @@
     "uniqueIds": 100,
     "uniqueLabelKo": 100,
     "uniqueLabelEn": 100,
-    "cdnUrlsChecked": "pool A (50) only — pool B PNG는 저장소 업로드 후 CDN 검증 예정"
+    "cdnUrlsChecked": "pool A (50) only — pool B PNG는 저장소 업로드 후 CDN 검증 예정",
+    "poolBReplacementInProgress": 3
   },
   "audit": {
     "duplicateIds": [],
@@ -247,7 +248,7 @@
         "sharedWordEn": "ribbon"
       }
     ],
-    "nearDuplicateNoteKo": "영문 라벨 마지막 단어가 같은 쌍(예: wristwatch, camera, stapler, lantern)은 색·형태가 다른 별개 자산이므로 중복 ID/이름은 아님. 게임 내 동시 배치 시 혼동 방지 권장.",
+    "nearDuplicateNoteKo": "영문 라벨 마지막 단어가 같은 쌍은 색·형태가 다른 별개 자산이므로 중복 ID/이름은 아님. 그중 풀 A↔풀 B 동종 4쌍은 audit.crossPoolSameKindDuplicates 참조(1쌍 교체 완료, 3쌍 교체 진행 중).",
     "forbiddenRuleAllowlist": [
       {
         "id": "craft-yarn-ball-pink-01",
@@ -313,6 +314,75 @@
           "sha256": "309cb0c48dd20e60815ca03aad29e74c46aefd2dbb1f074b91e02f7000358bd6",
           "reasonKo": "파란 칫솔은 칫솔류 반복 지적 저촉",
           "confirmedFrom": "pool-B replacement manifest"
+        }
+      ]
+    },
+    "replacementRequests": {
+      "noteKo": "교차 풀 동종 중복 3쌍(손목시계·필름카메라·스테이플러)에 대한 풀 B 교체 요청. 최종 교체 ID 확정, 실파일 제작 진행 중.",
+      "status": "replacement_in_progress_20270102",
+      "count": 3,
+      "items": [
+        {
+          "requestedId": "tech-watch-analog-01",
+          "requestedLabelKo": "가죽 스트랩 아날로그 손목시계",
+          "requestedLabelEn": "Leather-Strap Analog Wristwatch",
+          "duplicateWithPoolA": "accessory-03-leather-wristwatch",
+          "replacementTargetId": "tech-headphones-red-01",
+          "replacementTargetKo": "빨간 무지 오버이어 헤드폰 (글자·로고 없음)",
+          "replacementTargetEn": "Plain Red Over-Ear Headphones",
+          "status": "replacement_in_progress_20270102",
+          "noteKo": "교체 확정 ID. 실파일(PNG)은 제작 완료 후 수령 예정 — 수령 시 해당 항목을 교체하고 sha256·bytes를 확정 기록한다."
+        },
+        {
+          "requestedId": "tech-camera-retro-01",
+          "requestedLabelKo": "소형 클래식 필름 카메라",
+          "requestedLabelEn": "Compact Classic Film Camera",
+          "duplicateWithPoolA": "retro-01-vintage-film-camera",
+          "replacementTargetId": "tech-mouse-wireless-coral-01",
+          "replacementTargetKo": "코랄 무선 마우스",
+          "replacementTargetEn": "Coral Wireless Mouse",
+          "status": "replacement_in_progress_20270102",
+          "noteKo": "교체 확정 ID. 실파일(PNG)은 제작 완료 후 수령 예정 — 수령 시 해당 항목을 교체하고 sha256·bytes를 확정 기록한다."
+        },
+        {
+          "requestedId": "office-stapler-blue-01",
+          "requestedLabelKo": "파란색 미니 스테이플러",
+          "requestedLabelEn": "Blue Mini Stapler",
+          "duplicateWithPoolA": "stationery-01-red-stapler",
+          "replacementTargetId": "office-tape-dispenser-yellow-01",
+          "replacementTargetKo": "노란 미니 테이프 디스펜서",
+          "replacementTargetEn": "Yellow Mini Tape Dispenser",
+          "status": "replacement_in_progress_20270102",
+          "noteKo": "교체 확정 ID. 실파일(PNG)은 제작 완료 후 수령 예정 — 수령 시 해당 항목을 교체하고 sha256·bytes를 확정 기록한다."
+        }
+      ]
+    },
+    "crossPoolSameKindDuplicates": {
+      "noteKo": "풀 A ↔ 풀 B 동종 중복 4쌍. 나침반은 교체 완료(travel-binoculars-black-01), 나머지 3쌍은 교체 진행 중.",
+      "items": [
+        {
+          "poolAId": "retro-04-brass-compass",
+          "poolBId": "travel-compass-brass-01",
+          "status": "resolved_by_replacement",
+          "resolvedTo": "travel-binoculars-black-01"
+        },
+        {
+          "poolAId": "accessory-03-leather-wristwatch",
+          "poolBId": "tech-watch-analog-01",
+          "status": "replacement_in_progress_20270102",
+          "replacementTargetId": "tech-headphones-red-01"
+        },
+        {
+          "poolAId": "retro-01-vintage-film-camera",
+          "poolBId": "tech-camera-retro-01",
+          "status": "replacement_in_progress_20270102",
+          "replacementTargetId": "tech-mouse-wireless-coral-01"
+        },
+        {
+          "poolAId": "stationery-01-red-stapler",
+          "poolBId": "office-stapler-blue-01",
+          "status": "replacement_in_progress_20270102",
+          "replacementTargetId": "office-tape-dispenser-yellow-01"
         }
       ]
     }
@@ -2246,7 +2316,13 @@
       "cdnMain": null,
       "rawPinned": null,
       "rawMain": null,
-      "verification": "verified-from-source-manifest-pending-repo-upload"
+      "verification": "verified-from-source-manifest-pending-repo-upload",
+      "replaceStatus": "replacement_in_progress_20270102",
+      "replacementTargetId": "tech-mouse-wireless-coral-01",
+      "replacementTargetKo": "코랄 무선 마우스",
+      "replacementTargetEn": "Coral Wireless Mouse",
+      "duplicateWithPoolA": "retro-01-vintage-film-camera",
+      "replacementReasonKo": "둘 다 은/검정 레인지파인더형 클래식 필름 카메라로 동종 — 풀 B 교체 요청"
     },
     {
       "id": "tech-watch-analog-01",
@@ -2284,7 +2360,13 @@
       "cdnMain": null,
       "rawPinned": null,
       "rawMain": null,
-      "verification": "verified-from-source-manifest-pending-repo-upload"
+      "verification": "verified-from-source-manifest-pending-repo-upload",
+      "replaceStatus": "replacement_in_progress_20270102",
+      "replacementTargetId": "tech-headphones-red-01",
+      "replacementTargetKo": "빨간 무지 오버이어 헤드폰 (글자·로고 없음)",
+      "replacementTargetEn": "Plain Red Over-Ear Headphones",
+      "duplicateWithPoolA": "accessory-03-leather-wristwatch",
+      "replacementReasonKo": "둘 다 갈색 가죽 스트랩 아날로그 손목시계로 동종 — 풀 B 교체 요청"
     },
     {
       "id": "tech-alarm-clock-red-01",
@@ -2944,7 +3026,13 @@
       "cdnMain": null,
       "rawPinned": null,
       "rawMain": null,
-      "verification": "verified-from-source-manifest-pending-repo-upload"
+      "verification": "verified-from-source-manifest-pending-repo-upload",
+      "replaceStatus": "replacement_in_progress_20270102",
+      "replacementTargetId": "office-tape-dispenser-yellow-01",
+      "replacementTargetKo": "노란 미니 테이프 디스펜서",
+      "replacementTargetEn": "Yellow Mini Tape Dispenser",
+      "duplicateWithPoolA": "stationery-01-red-stapler",
+      "replacementReasonKo": "같은 모델(빨강 vs 파랑) 스테이플러로 동종 — 풀 B 교체 요청"
     },
     {
       "id": "office-sticky-note-yellow-01",
@@ -3487,8 +3575,8 @@
     "poolBAssetPngsUploaded": false
   },
   "noteKo": "이 매니페스트는 추가 전용 스테이징 문서다. 기존 batch1~5 JSON/PNG, data/manifest.json, dpick.net 라이브는 수정하지 않았다. 풀 B PNG 파일은 아직 저장소에 업로드되지 않았다.",
-  "revision": 2,
-  "revisionNoteKo": "v2: 풀 B 50종을 실제 원본 매니페스트(교체 2종 포함)의 실측 메타데이터로 채우고, 교체 5종(크로마키 회피 3 + 중복·피드백 저촉 2)의 실제 파일명·SHA-256을 확정 기록. 풀 A 50종 항목과 기존 batch1~5 파일은 변경 없음.",
+  "revision": 3,
+  "revisionNoteKo": "v2/v3: 풀 B 50종을 실제 원본 매니페스트(교체 2종 포함)의 실측 메타데이터로 채우고, 교체 5종(크로마키 회피 3 + 중복·피드백 저촉 2)의 실제 파일명·SHA-256을 확정 기록. 풀 A 50종 항목과 기존 batch1~5 파일은 변경 없음. v3: 교차검수 P1-1 반영 — 풀 A↔풀 B 동종 중복 3쌍(tech-watch-analog-01, tech-camera-retro-01, office-stapler-blue-01)에 replaceStatus \"replacement_in_progress_20270102\"와 replacementTargetId를 기록.",
   "poolBSourceManifests": {
     "batches": [
       {

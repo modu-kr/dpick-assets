@@ -1,7 +1,7 @@
 {
   "project": "디픽넷 놀이터 「관광지 숨은그림찾기」 — 1~10탄 한국 관광지 배경 풀 뮤즈(Muse) 제작 스펙",
   "patchId": "dpick-hidden-bg-muse-spec-20270102",
-  "generatedAt": "2027-01-02T04:25:00+09:00",
+  "generatedAt": "2027-01-02T04:51:45+09:00",
   "generatedBy": "DPick.net Editorial",
   "staging": true,
   "status": "staging-only; data/manifest.json and live dpick.net untouched; no background images generated here",
@@ -34,7 +34,7 @@
     "deliverableImageSpec": {
       "finalFile": "1248×1872 WebP q82~85, RGB 100% 불투명(알파 없음), sRGB, EXIF·GPS 0, 파일 크기 250~650KB 권장",
       "prep": "뮤즈 원본이 1248×1872보다 크면 고해상도 원본에서 다운스케일(2:3 크롭)해 선명도 확보",
-      "variantsPerStage": "기본 1컷 + 대체 1컷(altPrompt) = 단계당 최대 2컷. 반려 시 altPrompt로 재요청."
+      "variantsPerStage": "단계당 4컷 — backgrounds bg-01.webp(기본, musePrompt.prompt) + bg-02~04.webp(대체·변주, musePrompt.altPrompt 기반, 다른 시드/시간대). 각 배경마다 zones.json의 backgrounds[] 항목에 safe/forbidden 존을 기록한다."
     },
     "globalForbidden": [
       "AI 티 나는 과한 대비·플라스틱 질감",
@@ -52,7 +52,7 @@
     "stepsKo": [
       "1) 단계별 musePrompt.prompt + negativePrompt로 이미지 생성(세로 2:3, 1248×1872 이상).",
       "2) 1248×1872로 크롭·다운스케일 → WebP(q82~85, RGB 불투명, EXIF 제거).",
-      "3) imageFiles.webp 경로에 저장, zones.json은 safePlacementZones/forbiddenZones를 그대로 사용.",
+      "3) 단계 폴더에 bg-01.webp~bg-04.webp 저장, zones.json은 backgrounds[4] 구조(xn/yn/wn/hn 0~1·x/y/w/h px·minScale/maxScale)로 작성하고 11~20 납품 zones.json과 동일한 스키마를 쓴다.",
       "4) 검수 체크리스트(qcChecklist)로 육안 확인 후 통과분만 커밋."
     ],
     "promptLanguage": "English (image model에게 그대로 입력)",
@@ -206,31 +206,35 @@
         "band": "beginner",
         "targetCount": 4,
         "maxPropLongAxisPctOfWidth": 7.5,
-        "minSeparationPct": 12
+        "minSeparationPct": 12,
+        "minPropLongAxisPctOfWidth": 4.0
       },
       {
         "stages": "4~6",
         "band": "standard",
         "targetCount": 5,
         "maxPropLongAxisPctOfWidth": 6.5,
-        "minSeparationPct": 10
+        "minSeparationPct": 10,
+        "minPropLongAxisPctOfWidth": 3.5
       },
       {
         "stages": "7~8",
         "band": "challenge",
         "targetCount": 6,
         "maxPropLongAxisPctOfWidth": 5.5,
-        "minSeparationPct": 9
+        "minSeparationPct": 9,
+        "minPropLongAxisPctOfWidth": 3.0
       },
       {
         "stages": "9~10",
         "band": "advanced",
         "targetCount": 7,
         "maxPropLongAxisPctOfWidth": 5.0,
-        "minSeparationPct": 8
+        "minSeparationPct": 8,
+        "minPropLongAxisPctOfWidth": 3.0
       }
     ],
-    "noteKo": "targetCount는 해당 단계에서 랜덤 풀 소품 중 뽑아 배치할 정답 수. 소품 최장변은 1248px 폭 기준 비율이며, 512×512 누끼 원본의 실제 사물 크기(최장변 약 410px)를 배경 위 목표 픽셀로 축소해 합성한다."
+    "noteKo": "targetCount는 해당 단계에서 랜덤 풀 소품 중 뽑아 배치할 정답 수. 소품 최장변은 1248px 폭 기준 비율이며 합성 시 각 PNG의 alpha bbox 최장변 실측값으로 정규화한다 — 풀 A 50종은 약 410px(80% 정규화), 풀 B 50종은 440~474px(92% 정규화)이므로 고정 410px 환산을 쓰지 않고 소품별 실측 bbox로 목표 픽셀을 계산한다. 크기 범위는 단계별 하한(minPropLongAxisPctOfWidth)~상한(maxPropLongAxisPctOfWidth)이며, approved v3(1탄·14탄)는 정답 5개 고정이었으나 랜덤 풀은 개수를 4→7개로 단계별로 늘리고 크기를 줄이는 새 기준을 쓴다. 환산: 목표_긴변_px = pct/100 × 1248px, 소품_스케일 = 목표_긴변_px / alpha_bbox_긴변_px. 11~20 납품 zones.json의 minScale/maxScale 배율은 1.0 = 긴변 96px@1248w 기준이며 scale = pct × 0.13로 변환한다. beginner 상한 7.5%는 승인 14탄 최대 실측 7.37%를 넘지 않도록 맞췄다."
   },
   "stages": [
     {
@@ -248,7 +252,8 @@
         "level": 1,
         "targetCount": 4,
         "maxPropLongAxisPctOfWidth": 7.5,
-        "minSeparationPct": 12
+        "minSeparationPct": 12,
+        "minPropLongAxisPctOfWidth": 4.0
       },
       "shot": {
         "cameraPositionKo": "근정전 정면 마당에서 낮은 눈높이(약 1.4m), 중앙 돌계단 축을 약간 왼쪽에 둔 대칭 구도",
@@ -274,7 +279,7 @@
       "musePrompt": {
         "prompt": "Ultra-photorealistic editorial travel photograph, vertical portrait composition 2:3 (final 1248 x 1872), captured on a full-frame DSLR with a 35mm lens at f/5.6, ISO 100, natural daylight only, tack-sharp edge to edge, deep realistic shadow detail, true-to-life color science, subtle fine film grain, magazine-quality framing. Geunjeongjeon Hall of Gyeongbokgung Palace in Seoul, viewed from the lower granite courtyard with the two-tier stone terrace and central staircase rising in the middle of the frame. Warm late-afternoon sunlight rakes in from the upper left across grey-beige granite flagstones with crisp joints and mottled weathering. The dark tiled hip-and-gable roof with painted dancheong eaves fills the top quarter, its wooden plaque completely blank with no lettering. Carved stone balustrades, a row of small blank rank stones, weathered stone terrace blocks and a dark bronze brazier add layered mid-ground detail. A couple of tiny distant visitors from behind near the far left terrace edge, soft focus. Dense 3-4x environmental detail: individual roof tiles, chipped stone edges, moss in the joints, long natural shadows across the pavement, clean empty foreground flagstones with no loose objects.",
         "negativePrompt": "illustration, painting, anime, cartoon, watercolor, sketch, 3D render, CGI, digital art, over-processed HDR, oversaturated colors, blurry, out of focus, low resolution, motion blur, distorted architecture, warped straight lines, melted details, oversmooth plastic textures, text, letters, numbers, Korean hangul, hanja, signage, signboards, plaques, banners, labels, logos, brand marks, watermarks, signatures, license plates, UI elements, timestamps, close-up faces, portraits, recognizable people, children, foreground tourists, selfies, floating objects, cutout stickers, collage, heavy vignette, excessive lens flare, tilted horizon, borders, frames, split screen, duplicate objects",
-        "altPrompt": "Ultra-photorealistic editorial travel photograph, vertical portrait composition 2:3 (final 1248 x 1872), captured on a full-frame DSLR with a 35mm lens at f/5.6, ISO 100, natural daylight only, tack-sharp edge to edge, deep realistic shadow detail, true-to-life color science, subtle fine film grain, magazine-quality framing. Same palace courtyard from a three-quarter front-left angle, early-morning soft cool light from the right, long quiet shadows, pale blue sky, same clean-plate and no-text rules, vertical 2:3.",
+        "altPrompt": "Ultra-photorealistic editorial travel photograph, vertical portrait composition 2:3 (final 1248 x 1872), captured on a full-frame DSLR with a 35mm lens at f/5.6, ISO 100, natural daylight only, tack-sharp edge to edge, deep realistic shadow detail, true-to-life color science, subtle fine film grain, magazine-quality framing. Geunjeongjeon Hall of Gyeongbokgung Palace from a three-quarter front-left angle: the two-tier stone terrace and the sweeping grey tiled hip-and-gable roof with dancheong painted eaves as the clear main landmark filling the upper half of the frame, broad granite flagstone courtyard and rank stones in the foreground, pale early-morning blue sky. Cool soft light from the right, long quiet shadows across the stones. All plaques, doors and signboards are blank with no lettering, no text, no logos and no watermarks. No close-up faces and no people near the camera — at most one or two tiny distant visitors seen from behind far across the courtyard. Extremely dense 3-4x texture in granite joints, roof tiles, dancheong paint and weathered wood; clean foreground flagstones with no loose objects. Vertical 2:3 portrait.",
         "altNegativePrompt": "illustration, painting, anime, cartoon, watercolor, sketch, 3D render, CGI, digital art, over-processed HDR, oversaturated colors, blurry, out of focus, low resolution, motion blur, distorted architecture, warped straight lines, melted details, oversmooth plastic textures, text, letters, numbers, Korean hangul, hanja, signage, signboards, plaques, banners, labels, logos, brand marks, watermarks, signatures, license plates, UI elements, timestamps, close-up faces, portraits, recognizable people, children, foreground tourists, selfies, floating objects, cutout stickers, collage, heavy vignette, excessive lens flare, tilted horizon, borders, frames, split screen, duplicate objects"
       },
       "densityBoosters": [
@@ -327,9 +332,19 @@
           ],
           "propScalePctOfWidth": [
             6.0,
-            8.0
+            7.5
           ],
-          "notesKo": "반듯한 석판 위 접지 그림자가 또렷해야 함. 가로로 눕힌 소품 적합."
+          "notesKo": "반듯한 석판 위 접지 그림자가 또렷해야 함. 가로로 눕힌 소품 적합.",
+          "minScale": 0.78,
+          "maxScale": 0.975,
+          "xn": 0.055,
+          "yn": 0.7,
+          "wn": 0.31,
+          "hn": 0.235,
+          "x": 69,
+          "y": 1310,
+          "w": 387,
+          "h": 440
         },
         {
           "id": "z2-courtyard-right-shade",
@@ -354,7 +369,8 @@
           "recommendedCategories": [
             "camping",
             "kitchen",
-            "accessory"
+            "accessory",
+            "daily"
           ],
           "samplePropIds": [
             "camping-01-brass-lantern",
@@ -364,9 +380,19 @@
           ],
           "propScalePctOfWidth": [
             6.0,
-            8.0
+            7.5
           ],
-          "notesKo": "그늘 빛에 맞춰 채도를 낮춘 소품이 잘 숨음. 흰색 소품은 밝은 판석과 대비되니 지양."
+          "notesKo": "그늘 빛에 맞춰 채도를 낮춘 소품이 잘 숨음. 흰색 소품은 밝은 판석과 대비되니 지양.",
+          "minScale": 0.78,
+          "maxScale": 0.975,
+          "xn": 0.63,
+          "yn": 0.73,
+          "wn": 0.3,
+          "hn": 0.215,
+          "x": 786,
+          "y": 1367,
+          "w": 374,
+          "h": 402
         },
         {
           "id": "z3-stair-base-left",
@@ -402,7 +428,17 @@
             5.0,
             7.0
           ],
-          "notesKo": "수직 석면에 기대거나 모서리에 얹힌 형태. 원근에 맞게 약간 기울임 허용(-8~+8도)."
+          "notesKo": "수직 석면에 기대거나 모서리에 얹힌 형태. 원근에 맞게 약간 기울임 허용(-8~+8도).",
+          "minScale": 0.65,
+          "maxScale": 0.91,
+          "xn": 0.11,
+          "yn": 0.52,
+          "wn": 0.2,
+          "hn": 0.15,
+          "x": 137,
+          "y": 973,
+          "w": 250,
+          "h": 281
         },
         {
           "id": "z4-terrace-balustrade-right",
@@ -433,13 +469,23 @@
             "accessory-01-pearl-brooch",
             "accessory-03-leather-wristwatch",
             "instrument-03-silver-flute",
-            "craft-02-wooden-button"
+            "craft-button-gold-01"
           ],
           "propScalePctOfWidth": [
             4.5,
             6.5
           ],
-          "notesKo": "난간 하단 좁은 선반면. 작은 소품만 배치, 난간 동자를 가리지 않게."
+          "notesKo": "난간 하단 좁은 선반면. 작은 소품만 배치, 난간 동자를 가리지 않게.",
+          "minScale": 0.585,
+          "maxScale": 0.845,
+          "xn": 0.6,
+          "yn": 0.455,
+          "wn": 0.265,
+          "hn": 0.14,
+          "x": 749,
+          "y": 852,
+          "w": 331,
+          "h": 262
         },
         {
           "id": "z5-rank-stone-left-mid",
@@ -469,13 +515,23 @@
           "samplePropIds": [
             "toy-01-wooden-spinning-top",
             "daily-04-hand-mirror",
-            "puzzle-01-rubiks-cube"
+            "game-rubik-cube-01"
           ],
           "propScalePctOfWidth": [
             4.5,
             6.0
           ],
-          "notesKo": "석재와 유사한 회색·갈색 소품은 위장 효과가 큼(고난도). 고채도 소품은 쉬움."
+          "notesKo": "석재와 유사한 회색·갈색 소품은 위장 효과가 큼(고난도). 고채도 소품은 쉬움.",
+          "minScale": 0.585,
+          "maxScale": 0.78,
+          "xn": 0.33,
+          "yn": 0.56,
+          "wn": 0.14,
+          "hn": 0.13,
+          "x": 412,
+          "y": 1048,
+          "w": 175,
+          "h": 243
         },
         {
           "id": "z6-terrace-corner-right-mid",
@@ -503,15 +559,25 @@
             "food_dessert"
           ],
           "samplePropIds": [
-            "season-04-gold-star-ornament",
-            "nature-03-acorn",
-            "food-02-pink-macaron"
+            "season-bell-gold-01",
+            "nature-acorn-01",
+            "food-macaron-berry-01"
           ],
           "propScalePctOfWidth": [
             4.5,
             6.0
           ],
-          "notesKo": "그늘진 석면이라 채도 높은 소품도 가라앉아 보임. 작은 크기부터 배치."
+          "notesKo": "그늘진 석면이라 채도 높은 소품도 가라앉아 보임. 작은 크기부터 배치.",
+          "minScale": 0.585,
+          "maxScale": 0.78,
+          "xn": 0.52,
+          "yn": 0.6,
+          "wn": 0.21,
+          "hn": 0.12,
+          "x": 649,
+          "y": 1123,
+          "w": 262,
+          "h": 225
         }
       ],
       "forbiddenZones": [
@@ -530,7 +596,15 @@
             1248,
             505
           ],
-          "reasonKo": "부양 불가 영역, 랜드마크 실루엣 보존"
+          "reasonKo": "부양 불가 영역, 랜드마크 실루엣 보존",
+          "xn": 0.0,
+          "yn": 0.0,
+          "wn": 1.0,
+          "hn": 0.27,
+          "x": 0,
+          "y": 0,
+          "w": 1248,
+          "h": 505
         },
         {
           "id": "f2-central-plaque-door",
@@ -547,7 +621,15 @@
             730,
             889
           ],
-          "reasonKo": "현판 무문자 원칙 및 랜드마크 핵심부"
+          "reasonKo": "현판 무문자 원칙 및 랜드마크 핵심부",
+          "xn": 0.395,
+          "yn": 0.3,
+          "wn": 0.19,
+          "hn": 0.175,
+          "x": 493,
+          "y": 562,
+          "w": 237,
+          "h": 328
         },
         {
           "id": "f3-central-axis",
@@ -564,7 +646,15 @@
             768,
             1844
           ],
-          "reasonKo": "시선 유도 축·원근 중심 보존"
+          "reasonKo": "시선 유도 축·원근 중심 보존",
+          "xn": 0.38,
+          "yn": 0.725,
+          "wn": 0.235,
+          "hn": 0.26,
+          "x": 474,
+          "y": 1357,
+          "w": 293,
+          "h": 487
         }
       ],
       "toneMatchGuide": {
@@ -584,10 +674,48 @@
       },
       "zonesJsonFile": "assets/playground/hidden-v2/kr-tour-01-geunjeongjeon/zones.json",
       "imageFiles": {
-        "webp": "assets/playground/hidden-v2/kr-tour-01-geunjeongjeon/kr-tour-01-geunjeongjeon-bg.webp",
-        "altWebp": "assets/playground/hidden-v2/kr-tour-01-geunjeongjeon/kr-tour-01-geunjeongjeon-bg-alt.webp",
+        "webp": "assets/playground/hidden-v2/kr-tour-01-geunjeongjeon/bg-01.webp",
+        "altWebp": "assets/playground/hidden-v2/kr-tour-01-geunjeongjeon/bg-02.webp",
+        "variantWebp": [
+          "assets/playground/hidden-v2/kr-tour-01-geunjeongjeon/bg-03.webp",
+          "assets/playground/hidden-v2/kr-tour-01-geunjeongjeon/bg-04.webp"
+        ],
+        "legacyMainWebp": "assets/playground/hidden-v2/kr-tour-01-geunjeongjeon/kr-tour-01-geunjeongjeon-bg.webp",
+        "legacyAltWebp": "assets/playground/hidden-v2/kr-tour-01-geunjeongjeon/kr-tour-01-geunjeongjeon-bg-alt.webp",
         "metaJson": "data/dpick-hidden-v2-kr-tour-01-geunjeongjeon-bg-20270102.json"
-      }
+      },
+      "backgrounds": [
+        {
+          "key": "bg-01",
+          "file": "bg-01.webp",
+          "role": "primary",
+          "promptSource": "musePrompt.prompt",
+          "lightDirection": "upper-left"
+        },
+        {
+          "key": "bg-02",
+          "file": "bg-02.webp",
+          "role": "alt",
+          "promptSource": "musePrompt.altPrompt",
+          "lightDirection": "upper-left"
+        },
+        {
+          "key": "bg-03",
+          "file": "bg-03.webp",
+          "role": "variant-2",
+          "promptSource": "musePrompt.altPrompt (different seed/time)",
+          "lightDirection": "upper-left"
+        },
+        {
+          "key": "bg-04",
+          "file": "bg-04.webp",
+          "role": "variant-3",
+          "promptSource": "musePrompt.altPrompt (different seed/time)",
+          "lightDirection": "upper-left"
+        }
+      ],
+      "zonesJsonSchemaVersion": "dpick-hidden-bg-zones/2.0",
+      "backgroundsNoteKo": "각 배경 생성 후 safePlacementZones/forbiddenZones 템플릿을 결과에 맞춰 재확인하고 backgrounds[]에 기록한다."
     },
     {
       "stage": 2,
@@ -604,11 +732,12 @@
         "level": 2,
         "targetCount": 4,
         "maxPropLongAxisPctOfWidth": 7.5,
-        "minSeparationPct": 12
+        "minSeparationPct": 12,
+        "minPropLongAxisPctOfWidth": 4.0
       },
       "shot": {
-        "cameraPositionKo": "골목 입구에서 눈높이로 골목 안쪽을 바라보는 세로 구도",
-        "framingKo": "상단에 겹겹이 이어지는 기와지붕, 좌우에 회벽·목 창살 담장, 중단에 처마와 장독대, 하단에 돌길과 나무 평상",
+        "cameraPositionKo": "한옥 마당 안에서 눈높이로 장독대·평상·툇마루 너머 기와지붕을 바라보는 구도(골목은 왼쪽 끝에만 살짝)",
+        "framingKo": "상단에 겹겹이 오르는 기와지붕, 중단에 회벽·목 창살 담장과 장독대, 하단에 젖은 화강암 마당 판석·나무 평상",
         "timeOfDayKo": "이른 아침 07:30~08:30 부드러운 사광",
         "seasonKo": "봄 또는 초가을(맑은 날)",
         "lightDirection": "upper-right",
@@ -628,9 +757,9 @@
         "dominantKo": "따뜻한 목재 갈색, 회색 기와, 회벽 베이지, 장독 갈색, 처마 그늘"
       },
       "musePrompt": {
-        "prompt": "Ultra-photorealistic editorial travel photograph, vertical portrait composition 2:3 (final 1248 x 1872), captured on a full-frame DSLR with a 35mm lens at f/5.6, ISO 100, natural daylight only, tack-sharp edge to edge, deep realistic shadow detail, true-to-life color science, subtle fine film grain, magazine-quality framing. A quiet narrow alley in Jeonju Hanok Village, vertical view looking down the lane. Traditional hanok houses line both sides with layered curved grey giwa tile roofs overhead, dark wooden lattice windows, beige plaster and stone walls, wooden veranda edges, a low stone wall, a row of brown glazed earthenware jars on a stone platform, a weathered wooden bench and potted green plants. Soft early-morning sunlight filters from the upper right, casting gentle reflections on the damp flagstones. All doors, plaques and walls are completely blank with no lettering. One or two very small distant blurred figures from behind at the far end of the alley. Rich 3-4x detail in tile ridges, wood grain, plaster cracks, jar glazes and stone paving; clean empty foreground paving stones with no loose objects.",
+        "prompt": "Ultra-photorealistic editorial travel photograph, vertical portrait composition 2:3 (final 1248 x 1872), captured on a full-frame DSLR with a 35mm lens at f/5.6, ISO 100, natural daylight only, tack-sharp edge to edge, deep realistic shadow detail, true-to-life color science, subtle fine film grain, magazine-quality framing. A traditional hanok courtyard in Jeonju Hanok Village seen from the yard: a row of brown glazed onggi jars on a low stone platform in the right middle ground, a weathered wooden bench, a low stone-and-plaster wall, a wooden veranda and dark lattice windows, with layered curved grey giwa tile roofs rising across the upper half of the frame; only a narrow glimpse of the lane opens at the far left. Soft early-morning sunlight from the upper right, gentle shadows on damp granite flagstones. All doors, plaques, walls and signs are completely blank with no lettering. No close-up faces and no people near the camera; at most one tiny distant blurred figure from behind at the far doorway. Rich 3-4x detail in tile ridges, wood grain, plaster cracks, jar glazes and stone paving; clean empty foreground courtyard stones with no loose objects. Vertical 2:3 portrait.",
         "negativePrompt": "illustration, painting, anime, cartoon, watercolor, sketch, 3D render, CGI, digital art, over-processed HDR, oversaturated colors, blurry, out of focus, low resolution, motion blur, distorted architecture, warped straight lines, melted details, oversmooth plastic textures, text, letters, numbers, Korean hangul, hanja, signage, signboards, plaques, banners, labels, logos, brand marks, watermarks, signatures, license plates, UI elements, timestamps, close-up faces, portraits, recognizable people, children, foreground tourists, selfies, floating objects, cutout stickers, collage, heavy vignette, excessive lens flare, tilted horizon, borders, frames, split screen, duplicate objects",
-        "altPrompt": "Ultra-photorealistic editorial travel photograph, vertical portrait composition 2:3 (final 1248 x 1872), captured on a full-frame DSLR with a 35mm lens at f/5.6, ISO 100, natural daylight only, tack-sharp edge to edge, deep realistic shadow detail, true-to-life color science, subtle fine film grain, magazine-quality framing. Same Jeonju hanok alley in overcast late-afternoon light, wet flagstones reflecting warm window lamps, same clean-plate and no-text rules, vertical 2:3.",
+        "altPrompt": "Ultra-photorealistic editorial travel photograph, vertical portrait composition 2:3 (final 1248 x 1872), captured on a full-frame DSLR with a 35mm lens at f/5.6, ISO 100, natural daylight only, tack-sharp edge to edge, deep realistic shadow detail, true-to-life color science, subtle fine film grain, magazine-quality framing. Jeonju Hanok Village courtyard in overcast late-afternoon light after rain: a row of brown glazed onggi jars on a low stone platform, a weathered wooden bench, beige plaster-and-stone walls with dark wooden lattice windows, and layered curved grey giwa tile roofs as the main landmark across the upper-middle of the frame; wet flagstones reflect warm window light. All doors, plaques, walls and signs are blank with no lettering, no text, no logos and no watermarks. No close-up faces and no people near the camera — at most one tiny distant blurred figure from behind near the far doorway. Extremely dense 3-4x detail in tile ridges, jar glazes, plaster cracks and wet stone; clean foreground paving with no loose objects. Vertical 2:3 portrait.",
         "altNegativePrompt": "illustration, painting, anime, cartoon, watercolor, sketch, 3D render, CGI, digital art, over-processed HDR, oversaturated colors, blurry, out of focus, low resolution, motion blur, distorted architecture, warped straight lines, melted details, oversmooth plastic textures, text, letters, numbers, Korean hangul, hanja, signage, signboards, plaques, banners, labels, logos, brand marks, watermarks, signatures, license plates, UI elements, timestamps, close-up faces, portraits, recognizable people, children, foreground tourists, selfies, floating objects, cutout stickers, collage, heavy vignette, excessive lens flare, tilted horizon, borders, frames, split screen, duplicate objects"
       },
       "densityBoosters": [
@@ -681,9 +810,19 @@
           ],
           "propScalePctOfWidth": [
             6.0,
-            8.0
+            7.5
           ],
-          "notesKo": "돌길 이음새 방향에 맞춰 소품을 약간 기울이면 자연스러움."
+          "notesKo": "돌길 이음새 방향에 맞춰 소품을 약간 기울이면 자연스러움.",
+          "minScale": 0.78,
+          "maxScale": 0.975,
+          "xn": 0.05,
+          "yn": 0.69,
+          "wn": 0.32,
+          "hn": 0.25,
+          "x": 62,
+          "y": 1292,
+          "w": 399,
+          "h": 468
         },
         {
           "id": "z2-wooden-bench-right",
@@ -717,9 +856,19 @@
           ],
           "propScalePctOfWidth": [
             6.0,
-            8.0
+            7.5
           ],
-          "notesKo": "나무 판자 위 접지 그림자. 목재와 비슷한 갈색 소품은 위장."
+          "notesKo": "나무 판자 위 접지 그림자. 목재와 비슷한 갈색 소품은 위장.",
+          "minScale": 0.78,
+          "maxScale": 0.975,
+          "xn": 0.64,
+          "yn": 0.69,
+          "wn": 0.3,
+          "hn": 0.21,
+          "x": 799,
+          "y": 1292,
+          "w": 374,
+          "h": 393
         },
         {
           "id": "z3-jar-platform-right-mid",
@@ -748,14 +897,24 @@
           ],
           "samplePropIds": [
             "kitchen-05-brass-mortar-pestle",
-            "food-01-croissant",
-            "table-01-ceramic-teapot"
+            "food-croissant-01",
+            "tableware-teapot-01"
           ],
           "propScalePctOfWidth": [
             5.0,
             7.0
           ],
-          "notesKo": "장독 사이 좁은 빈 면에 배치. 장독을 가리지 말 것."
+          "notesKo": "장독 사이 좁은 빈 면에 배치. 장독을 가리지 말 것.",
+          "minScale": 0.65,
+          "maxScale": 0.91,
+          "xn": 0.64,
+          "yn": 0.5,
+          "wn": 0.3,
+          "hn": 0.16,
+          "x": 799,
+          "y": 936,
+          "w": 374,
+          "h": 300
         },
         {
           "id": "z4-low-wall-base-left-mid",
@@ -780,18 +939,29 @@
           "recommendedCategories": [
             "flora_nature",
             "craft_sewing",
-            "toy"
+            "toy",
+            "sea_travel"
           ],
           "samplePropIds": [
-            "nature-05-seashell",
-            "craft-04-thimble",
+            "travel-seashell-01",
+            "craft-thimble-brass-01",
             "toy-01-wooden-spinning-top"
           ],
           "propScalePctOfWidth": [
             5.0,
             6.5
           ],
-          "notesKo": "담장 하단 좁은 턱. 작은 자연물·장난감이 잘 어울림."
+          "notesKo": "담장 하단 좁은 턱. 작은 자연물·장난감이 잘 어울림.",
+          "minScale": 0.65,
+          "maxScale": 0.845,
+          "xn": 0.08,
+          "yn": 0.52,
+          "wn": 0.24,
+          "hn": 0.15,
+          "x": 100,
+          "y": 973,
+          "w": 300,
+          "h": 281
         },
         {
           "id": "z5-hanok-doorstep-center",
@@ -820,14 +990,24 @@
           ],
           "samplePropIds": [
             "instrument-04-wood-metronome",
-            "study-03-mini-globe",
-            "puzzle-03-chess-knight"
+            "office-globe-mini-01",
+            "game-chess-knight-01"
           ],
           "propScalePctOfWidth": [
             4.5,
             6.0
           ],
-          "notesKo": "처마 그늘 아래. 채도가 낮게 보이므로 밝은 색 소품도 무난."
+          "notesKo": "처마 그늘 아래. 채도가 낮게 보이므로 밝은 색 소품도 무난.",
+          "minScale": 0.585,
+          "maxScale": 0.78,
+          "xn": 0.36,
+          "yn": 0.43,
+          "wn": 0.26,
+          "hn": 0.12,
+          "x": 449,
+          "y": 805,
+          "w": 324,
+          "h": 225
         },
         {
           "id": "z6-veranda-edge-right-upper",
@@ -855,15 +1035,25 @@
             "seasonal_memorial"
           ],
           "samplePropIds": [
-            "table-05-kitchen-timer",
-            "bath-04-glass-perfume-bottle",
-            "season-02-blue-gift-box"
+            "tableware-fork-01",
+            "bath-perfume-bottle-01",
+            "season-giftbox-red-01"
           ],
           "propScalePctOfWidth": [
             4.5,
             6.0
           ],
-          "notesKo": "기와 처마와 맞닿은 좁은 면. 작은 소품 위주, 처마선 침범 금지."
+          "notesKo": "기와 처마와 맞닿은 좁은 면. 작은 소품 위주, 처마선 침범 금지.",
+          "minScale": 0.585,
+          "maxScale": 0.78,
+          "xn": 0.65,
+          "yn": 0.35,
+          "wn": 0.29,
+          "hn": 0.13,
+          "x": 811,
+          "y": 655,
+          "w": 362,
+          "h": 243
         }
       ],
       "forbiddenZones": [
@@ -882,7 +1072,15 @@
             1248,
             599
           ],
-          "reasonKo": "부양 불가·지붕 곡선 보존"
+          "reasonKo": "부양 불가·지붕 곡선 보존",
+          "xn": 0.0,
+          "yn": 0.0,
+          "wn": 1.0,
+          "hn": 0.32,
+          "x": 0,
+          "y": 0,
+          "w": 1248,
+          "h": 599
         },
         {
           "id": "f2-alley-center",
@@ -899,7 +1097,15 @@
             786,
             1760
           ],
-          "reasonKo": "원경 보행자·시선 축 보존"
+          "reasonKo": "원경 보행자·시선 축 보존",
+          "xn": 0.38,
+          "yn": 0.56,
+          "wn": 0.25,
+          "hn": 0.38,
+          "x": 474,
+          "y": 1048,
+          "w": 312,
+          "h": 711
         }
       ],
       "toneMatchGuide": {
@@ -908,7 +1114,7 @@
           "회색·흰빛 소품은 회벽·돌담 하단에서 위장"
         ],
         "pop": [
-          "파란 머그·빨간 실타래·노란 빗은 회벽과 돌길에서 강한 대비"
+          "빨간 립스틱·빨간 실타래·노란 포스티잇은 회벽과 돌길에서 강한 대비"
         ],
         "avoid": [
           "어두운 검정 소품을 처마 그늘(z5)에 두면 실루엣이 뭉개짐"
@@ -916,10 +1122,48 @@
       },
       "zonesJsonFile": "assets/playground/hidden-v2/kr-tour-02-jeonju-hanok/zones.json",
       "imageFiles": {
-        "webp": "assets/playground/hidden-v2/kr-tour-02-jeonju-hanok/kr-tour-02-jeonju-hanok-bg.webp",
-        "altWebp": "assets/playground/hidden-v2/kr-tour-02-jeonju-hanok/kr-tour-02-jeonju-hanok-bg-alt.webp",
+        "webp": "assets/playground/hidden-v2/kr-tour-02-jeonju-hanok/bg-01.webp",
+        "altWebp": "assets/playground/hidden-v2/kr-tour-02-jeonju-hanok/bg-02.webp",
+        "variantWebp": [
+          "assets/playground/hidden-v2/kr-tour-02-jeonju-hanok/bg-03.webp",
+          "assets/playground/hidden-v2/kr-tour-02-jeonju-hanok/bg-04.webp"
+        ],
+        "legacyMainWebp": "assets/playground/hidden-v2/kr-tour-02-jeonju-hanok/kr-tour-02-jeonju-hanok-bg.webp",
+        "legacyAltWebp": "assets/playground/hidden-v2/kr-tour-02-jeonju-hanok/kr-tour-02-jeonju-hanok-bg-alt.webp",
         "metaJson": "data/dpick-hidden-v2-kr-tour-02-jeonju-hanok-bg-20270102.json"
-      }
+      },
+      "backgrounds": [
+        {
+          "key": "bg-01",
+          "file": "bg-01.webp",
+          "role": "primary",
+          "promptSource": "musePrompt.prompt",
+          "lightDirection": "upper-right"
+        },
+        {
+          "key": "bg-02",
+          "file": "bg-02.webp",
+          "role": "alt",
+          "promptSource": "musePrompt.altPrompt",
+          "lightDirection": "upper-right"
+        },
+        {
+          "key": "bg-03",
+          "file": "bg-03.webp",
+          "role": "variant-2",
+          "promptSource": "musePrompt.altPrompt (different seed/time)",
+          "lightDirection": "upper-right"
+        },
+        {
+          "key": "bg-04",
+          "file": "bg-04.webp",
+          "role": "variant-3",
+          "promptSource": "musePrompt.altPrompt (different seed/time)",
+          "lightDirection": "upper-right"
+        }
+      ],
+      "zonesJsonSchemaVersion": "dpick-hidden-bg-zones/2.0",
+      "backgroundsNoteKo": "각 배경 생성 후 safePlacementZones/forbiddenZones 템플릿을 결과에 맞춰 재확인하고 backgrounds[]에 기록한다."
     },
     {
       "stage": 3,
@@ -936,7 +1180,8 @@
         "level": 3,
         "targetCount": 4,
         "maxPropLongAxisPctOfWidth": 7.5,
-        "minSeparationPct": 12
+        "minSeparationPct": 12,
+        "minPropLongAxisPctOfWidth": 4.0
       },
       "shot": {
         "cameraPositionKo": "계단 아래에서 위쪽 골목을 올려다보는 눈높이 세로 구도",
@@ -962,7 +1207,7 @@
       "musePrompt": {
         "prompt": "Ultra-photorealistic editorial travel photograph, vertical portrait composition 2:3 (final 1248 x 1872), captured on a full-frame DSLR with a 35mm lens at f/5.6, ISO 100, natural daylight only, tack-sharp edge to edge, deep realistic shadow detail, true-to-life color science, subtle fine film grain, magazine-quality framing. Gamcheon Culture Village in Busan, a steep hillside maze of stacked small houses painted faded mint, sky blue, mustard, coral and cream, seen from the lower concrete stairway looking up, vertical 2:3. Concrete steps with chipped edges and a painted curb rise in the foreground, potted plants and small green shrubs line the steps, flat rooftops with railings, water tanks and tangled cables fill the mid-ground, a narrow glimpse of the harbor and distant hills in the upper right. Bright clear morning sunlight from the upper left, crisp shadows. Every wall is blank: no murals with text, no lettering, no signs. A tiny distant silhouette of a resident from behind on the far stairs. Dense 3-4x detail in peeling paint, stair joints, window frames, pipes and potted leaves; clean foreground steps with no loose objects.",
         "negativePrompt": "illustration, painting, anime, cartoon, watercolor, sketch, 3D render, CGI, digital art, over-processed HDR, oversaturated colors, blurry, out of focus, low resolution, motion blur, distorted architecture, warped straight lines, melted details, oversmooth plastic textures, text, letters, numbers, Korean hangul, hanja, signage, signboards, plaques, banners, labels, logos, brand marks, watermarks, signatures, license plates, UI elements, timestamps, close-up faces, portraits, recognizable people, children, foreground tourists, selfies, floating objects, cutout stickers, collage, heavy vignette, excessive lens flare, tilted horizon, borders, frames, split screen, duplicate objects",
-        "altPrompt": "Ultra-photorealistic editorial travel photograph, vertical portrait composition 2:3 (final 1248 x 1872), captured on a full-frame DSLR with a 35mm lens at f/5.6, ISO 100, natural daylight only, tack-sharp edge to edge, deep realistic shadow detail, true-to-life color science, subtle fine film grain, magazine-quality framing. Same hillside village at golden hour from a rooftop terrace looking down the stepped alleys, warm light from the right, same clean-plate and no-text rules, vertical 2:3.",
+        "altPrompt": "Ultra-photorealistic editorial travel photograph, vertical portrait composition 2:3 (final 1248 x 1872), captured on a full-frame DSLR with a 35mm lens at f/5.6, ISO 100, natural daylight only, tack-sharp edge to edge, deep realistic shadow detail, true-to-life color science, subtle fine film grain, magazine-quality framing. Gamcheon Culture Village hillside in golden-hour light, seen from a small rooftop terrace looking down the stepped alleys: stacked pastel houses with mint, sky-blue, mustard and coral walls and small blank windows as the clear landmark across the upper frame, concrete stairways and painted curbs in the foreground, warm light from the right. All walls, windows, doors and signs are blank with no lettering, no text, no logos and no watermarks. No close-up faces and no people near the camera — at most one tiny distant silhouette from behind far down the steps. Extremely dense 3-4x detail in chipped paint, concrete steps, metal railings and roof tiles; clean foreground landings with no loose objects. Vertical 2:3 portrait.",
         "altNegativePrompt": "illustration, painting, anime, cartoon, watercolor, sketch, 3D render, CGI, digital art, over-processed HDR, oversaturated colors, blurry, out of focus, low resolution, motion blur, distorted architecture, warped straight lines, melted details, oversmooth plastic textures, text, letters, numbers, Korean hangul, hanja, signage, signboards, plaques, banners, labels, logos, brand marks, watermarks, signatures, license plates, UI elements, timestamps, close-up faces, portraits, recognizable people, children, foreground tourists, selfies, floating objects, cutout stickers, collage, heavy vignette, excessive lens flare, tilted horizon, borders, frames, split screen, duplicate objects"
       },
       "densityBoosters": [
@@ -1012,9 +1257,19 @@
           ],
           "propScalePctOfWidth": [
             6.0,
-            8.0
+            7.5
           ],
-          "notesKo": "계단 단 위에 놓인 듯한 접지면 확보. 계단 수평선과 맞춤."
+          "notesKo": "계단 단 위에 놓인 듯한 접지면 확보. 계단 수평선과 맞춤.",
+          "minScale": 0.78,
+          "maxScale": 0.975,
+          "xn": 0.05,
+          "yn": 0.7,
+          "wn": 0.31,
+          "hn": 0.24,
+          "x": 62,
+          "y": 1310,
+          "w": 387,
+          "h": 449
         },
         {
           "id": "z2-terrace-roof-right-mid",
@@ -1044,13 +1299,23 @@
           "samplePropIds": [
             "kitchen-02-wood-whisk",
             "camping-02-folding-steel-cup",
-            "bath-01-rubber-duck"
+            "bath-rubber-duck-01"
           ],
           "propScalePctOfWidth": [
             5.0,
             7.0
           ],
-          "notesKo": "옥상 난간 안쪽 바닥. 난간 밖으로 나가지 않게."
+          "notesKo": "옥상 난간 안쪽 바닥. 난간 밖으로 나가지 않게.",
+          "minScale": 0.65,
+          "maxScale": 0.91,
+          "xn": 0.65,
+          "yn": 0.52,
+          "wn": 0.29,
+          "hn": 0.18,
+          "x": 811,
+          "y": 973,
+          "w": 362,
+          "h": 337
         },
         {
           "id": "z3-painted-wall-left-mid",
@@ -1080,13 +1345,23 @@
           "samplePropIds": [
             "accessory-04-silk-scarf",
             "stationery-01-red-stapler",
-            "craft-01-red-thread-spool"
+            "craft-spool-red-01"
           ],
           "propScalePctOfWidth": [
             5.0,
             7.0
           ],
-          "notesKo": "벽에 기댄/벽면 부착형처럼 보이게. 벽면 질감 유지."
+          "notesKo": "벽에 기댄/벽면 부착형처럼 보이게. 벽면 질감 유지.",
+          "minScale": 0.65,
+          "maxScale": 0.91,
+          "xn": 0.07,
+          "yn": 0.47,
+          "wn": 0.25,
+          "hn": 0.19,
+          "x": 87,
+          "y": 880,
+          "w": 312,
+          "h": 356
         },
         {
           "id": "z4-stair-landing-center",
@@ -1114,15 +1389,25 @@
             "board_puzzle"
           ],
           "samplePropIds": [
-            "food-04-cupcake",
-            "table-02-wooden-cutting-board",
-            "puzzle-02-die"
+            "food-donut-pink-01",
+            "tableware-plate-blue-01",
+            "game-dice-red-01"
           ],
           "propScalePctOfWidth": [
             5.0,
             6.5
           ],
-          "notesKo": "계단참 평면. 다음 계단과 겹치지 않게 여유 확보."
+          "notesKo": "계단참 평면. 다음 계단과 겹치지 않게 여유 확보.",
+          "minScale": 0.65,
+          "maxScale": 0.845,
+          "xn": 0.37,
+          "yn": 0.56,
+          "wn": 0.25,
+          "hn": 0.19,
+          "x": 462,
+          "y": 1048,
+          "w": 312,
+          "h": 356
         },
         {
           "id": "z5-painted-curb-right-lower",
@@ -1150,15 +1435,25 @@
             "electronics_gadget"
           ],
           "samplePropIds": [
-            "nature-02-sunflower",
-            "season-05-heart-padlock",
-            "tech-01-earbuds-case"
+            "nature-rose-head-pink-01",
+            "season-snowglobe-01",
+            "tech-earbuds-case-01"
           ],
           "propScalePctOfWidth": [
             5.0,
             6.5
           ],
-          "notesKo": "턱 위 좁은 면. 작은 소품 위주."
+          "notesKo": "턱 위 좁은 면. 작은 소품 위주.",
+          "minScale": 0.65,
+          "maxScale": 0.845,
+          "xn": 0.65,
+          "yn": 0.72,
+          "wn": 0.29,
+          "hn": 0.2,
+          "x": 811,
+          "y": 1348,
+          "w": 362,
+          "h": 374
         },
         {
           "id": "z6-balcony-rail-left-upper",
@@ -1185,14 +1480,24 @@
             "sea_travel"
           ],
           "samplePropIds": [
-            "study-04-highlighter",
-            "travel-03-mini-life-ring"
+            "office-sticky-note-yellow-01",
+            "travel-binoculars-black-01"
           ],
           "propScalePctOfWidth": [
             4.0,
             5.5
           ],
-          "notesKo": "난간 상판 폭 좁음. 아주 작은 소품만, 난간 밖 부양 금지."
+          "notesKo": "난간 상판 폭 좁음. 아주 작은 소품만, 난간 밖 부양 금지.",
+          "minScale": 0.52,
+          "maxScale": 0.715,
+          "xn": 0.12,
+          "yn": 0.32,
+          "wn": 0.23,
+          "hn": 0.13,
+          "x": 150,
+          "y": 599,
+          "w": 287,
+          "h": 243
         }
       ],
       "forbiddenZones": [
@@ -1211,7 +1516,15 @@
             1248,
             449
           ],
-          "reasonKo": "부양 불가"
+          "reasonKo": "부양 불가",
+          "xn": 0.0,
+          "yn": 0.0,
+          "wn": 1.0,
+          "hn": 0.24,
+          "x": 0,
+          "y": 0,
+          "w": 1248,
+          "h": 449
         },
         {
           "id": "f2-sea-gap",
@@ -1228,7 +1541,15 @@
             724,
             1030
           ],
-          "reasonKo": "원경 초점 보존"
+          "reasonKo": "원경 초점 보존",
+          "xn": 0.43,
+          "yn": 0.33,
+          "wn": 0.15,
+          "hn": 0.22,
+          "x": 537,
+          "y": 618,
+          "w": 187,
+          "h": 412
         },
         {
           "id": "f3-distant-houses",
@@ -1245,7 +1566,15 @@
             1248,
             955
           ],
-          "reasonKo": "배경 층위 보존"
+          "reasonKo": "배경 층위 보존",
+          "xn": 0.62,
+          "yn": 0.33,
+          "wn": 0.38,
+          "hn": 0.18,
+          "x": 774,
+          "y": 618,
+          "w": 474,
+          "h": 337
         }
       ],
       "toneMatchGuide": {
@@ -1263,10 +1592,48 @@
       },
       "zonesJsonFile": "assets/playground/hidden-v2/kr-tour-03-gamcheon/zones.json",
       "imageFiles": {
-        "webp": "assets/playground/hidden-v2/kr-tour-03-gamcheon/kr-tour-03-gamcheon-bg.webp",
-        "altWebp": "assets/playground/hidden-v2/kr-tour-03-gamcheon/kr-tour-03-gamcheon-bg-alt.webp",
+        "webp": "assets/playground/hidden-v2/kr-tour-03-gamcheon/bg-01.webp",
+        "altWebp": "assets/playground/hidden-v2/kr-tour-03-gamcheon/bg-02.webp",
+        "variantWebp": [
+          "assets/playground/hidden-v2/kr-tour-03-gamcheon/bg-03.webp",
+          "assets/playground/hidden-v2/kr-tour-03-gamcheon/bg-04.webp"
+        ],
+        "legacyMainWebp": "assets/playground/hidden-v2/kr-tour-03-gamcheon/kr-tour-03-gamcheon-bg.webp",
+        "legacyAltWebp": "assets/playground/hidden-v2/kr-tour-03-gamcheon/kr-tour-03-gamcheon-bg-alt.webp",
         "metaJson": "data/dpick-hidden-v2-kr-tour-03-gamcheon-bg-20270102.json"
-      }
+      },
+      "backgrounds": [
+        {
+          "key": "bg-01",
+          "file": "bg-01.webp",
+          "role": "primary",
+          "promptSource": "musePrompt.prompt",
+          "lightDirection": "upper-left"
+        },
+        {
+          "key": "bg-02",
+          "file": "bg-02.webp",
+          "role": "alt",
+          "promptSource": "musePrompt.altPrompt",
+          "lightDirection": "upper-left"
+        },
+        {
+          "key": "bg-03",
+          "file": "bg-03.webp",
+          "role": "variant-2",
+          "promptSource": "musePrompt.altPrompt (different seed/time)",
+          "lightDirection": "upper-left"
+        },
+        {
+          "key": "bg-04",
+          "file": "bg-04.webp",
+          "role": "variant-3",
+          "promptSource": "musePrompt.altPrompt (different seed/time)",
+          "lightDirection": "upper-left"
+        }
+      ],
+      "zonesJsonSchemaVersion": "dpick-hidden-bg-zones/2.0",
+      "backgroundsNoteKo": "각 배경 생성 후 safePlacementZones/forbiddenZones 템플릿을 결과에 맞춰 재확인하고 backgrounds[]에 기록한다."
     },
     {
       "stage": 4,
@@ -1283,7 +1650,8 @@
         "level": 4,
         "targetCount": 5,
         "maxPropLongAxisPctOfWidth": 6.5,
-        "minSeparationPct": 10
+        "minSeparationPct": 10,
+        "minPropLongAxisPctOfWidth": 3.5
       },
       "shot": {
         "cameraPositionKo": "첨성대 왼쪽 대각선 앞에서 약간 올려다보는 눈높이 세로 구도",
@@ -1308,7 +1676,7 @@
       "musePrompt": {
         "prompt": "Ultra-photorealistic editorial travel photograph, vertical portrait composition 2:3 (final 1248 x 1872), captured on a full-frame DSLR with a 35mm lens at f/5.6, ISO 100, natural daylight only, tack-sharp edge to edge, deep realistic shadow detail, true-to-life color science, subtle fine film grain, magazine-quality framing. Cheomseongdae stone observatory in Gyeongju, the 7th-century granite bottle-shaped tower centered slightly left in the upper middle of the frame, its 27 tiers of granite blocks sharply defined. A golden-green barley field surrounds the base, crossed by a pale gravel path at the lower right; soft golden late-afternoon sunlight comes from the upper left, casting long gentle shadows across the grass and the stone. Distant low hills and a few pine trees on the horizon under a pale clear sky. Vertical 2:3 portrait composition, no people near camera, no signage, no plaque lettering. Extremely dense natural texture: individual grass blades, weathered granite seams, pebbles on the path, subtle stone moss; clean empty field and path foreground with no loose objects.",
         "negativePrompt": "illustration, painting, anime, cartoon, watercolor, sketch, 3D render, CGI, digital art, over-processed HDR, oversaturated colors, blurry, out of focus, low resolution, motion blur, distorted architecture, warped straight lines, melted details, oversmooth plastic textures, text, letters, numbers, Korean hangul, hanja, signage, signboards, plaques, banners, labels, logos, brand marks, watermarks, signatures, license plates, UI elements, timestamps, close-up faces, portraits, recognizable people, children, foreground tourists, selfies, floating objects, cutout stickers, collage, heavy vignette, excessive lens flare, tilted horizon, borders, frames, split screen, duplicate objects",
-        "altPrompt": "Ultra-photorealistic editorial travel photograph, vertical portrait composition 2:3 (final 1248 x 1872), captured on a full-frame DSLR with a 35mm lens at f/5.6, ISO 100, natural daylight only, tack-sharp edge to edge, deep realistic shadow detail, true-to-life color science, subtle fine film grain, magazine-quality framing. Same observatory from the front-right at sunrise with soft pink-gold light and dew on the grass, same clean-plate and no-text rules, vertical 2:3.",
+        "altPrompt": "Ultra-photorealistic editorial travel photograph, vertical portrait composition 2:3 (final 1248 x 1872), captured on a full-frame DSLR with a 35mm lens at f/5.6, ISO 100, natural daylight only, tack-sharp edge to edge, deep realistic shadow detail, true-to-life color science, subtle fine film grain, magazine-quality framing. Cheomseongdae Observatory in Gyeongju from the front-right at sunrise: the full rounded granite tower body in clear view in the upper-middle of the frame, soft pink-gold light from the left, dew on the golden barley field, a gravel path and low stone bench in the foreground. All plaques and signs are blank with no lettering, no text, no logos and no watermarks. No close-up faces and no people near the camera — at most one tiny distant figure from behind on the far path. Extremely dense 3-4x detail in granite block joints, field stalks, gravel and stone weathering; clean foreground grass and gravel with no loose objects. Vertical 2:3 portrait.",
         "altNegativePrompt": "illustration, painting, anime, cartoon, watercolor, sketch, 3D render, CGI, digital art, over-processed HDR, oversaturated colors, blurry, out of focus, low resolution, motion blur, distorted architecture, warped straight lines, melted details, oversmooth plastic textures, text, letters, numbers, Korean hangul, hanja, signage, signboards, plaques, banners, labels, logos, brand marks, watermarks, signatures, license plates, UI elements, timestamps, close-up faces, portraits, recognizable people, children, foreground tourists, selfies, floating objects, cutout stickers, collage, heavy vignette, excessive lens flare, tilted horizon, borders, frames, split screen, duplicate objects"
       },
       "densityBoosters": [
@@ -1351,15 +1719,25 @@
             "toy"
           ],
           "samplePropIds": [
-            "nature-03-acorn",
-            "food-05-banana",
+            "nature-acorn-01",
+            "food-banana-01",
             "toy-01-wooden-spinning-top"
           ],
           "propScalePctOfWidth": [
             5.5,
-            7.0
+            6.5
           ],
-          "notesKo": "작물 사이에 부분적으로 가려지는 배치 가능. 줄기 위 부양 금지."
+          "notesKo": "작물 사이에 부분적으로 가려지는 배치 가능. 줄기 위 부양 금지.",
+          "minScale": 0.715,
+          "maxScale": 0.845,
+          "xn": 0.05,
+          "yn": 0.73,
+          "wn": 0.31,
+          "hn": 0.22,
+          "x": 62,
+          "y": 1367,
+          "w": 387,
+          "h": 412
         },
         {
           "id": "z2-gravel-path-right",
@@ -1393,9 +1771,19 @@
           ],
           "propScalePctOfWidth": [
             5.5,
-            7.0
+            6.5
           ],
-          "notesKo": "자갈 위 또렷한 접지 그림자. 가로로 긴 소품 적합."
+          "notesKo": "자갈 위 또렷한 접지 그림자. 가로로 긴 소품 적합.",
+          "minScale": 0.715,
+          "maxScale": 0.845,
+          "xn": 0.65,
+          "yn": 0.77,
+          "wn": 0.29,
+          "hn": 0.17,
+          "x": 811,
+          "y": 1441,
+          "w": 362,
+          "h": 318
         },
         {
           "id": "z3-observatory-base-right",
@@ -1423,7 +1811,7 @@
             "accessory"
           ],
           "samplePropIds": [
-            "craft-03-blue-scissors",
+            "craft-safety-pin-01",
             "stationery-02-feather-fountain-pen",
             "accessory-01-pearl-brooch"
           ],
@@ -1431,7 +1819,17 @@
             4.5,
             6.0
           ],
-          "notesKo": "초석 위 평평한 면. 첨성대 몸체 줄눈은 침범 금지."
+          "notesKo": "초석 위 평평한 면. 첨성대 몸체 줄눈은 침범 금지.",
+          "minScale": 0.585,
+          "maxScale": 0.78,
+          "xn": 0.62,
+          "yn": 0.46,
+          "wn": 0.32,
+          "hn": 0.14,
+          "x": 774,
+          "y": 861,
+          "w": 399,
+          "h": 262
         },
         {
           "id": "z4-field-mid-left",
@@ -1459,15 +1857,25 @@
             "bath_beauty"
           ],
           "samplePropIds": [
-            "nature-04-maple-leaf",
-            "season-03-white-origami-crane",
-            "bath-04-glass-perfume-bottle"
+            "nature-feather-blue-01",
+            "season-paper-crane-01",
+            "bath-perfume-bottle-01"
           ],
           "propScalePctOfWidth": [
             5.0,
             6.5
           ],
-          "notesKo": "풀숲 속 작은 소품. 밝은 색은 풀에 가려지듯 배치."
+          "notesKo": "풀숲 속 작은 소품. 밝은 색은 풀에 가려지듯 배치.",
+          "minScale": 0.65,
+          "maxScale": 0.845,
+          "xn": 0.07,
+          "yn": 0.48,
+          "wn": 0.25,
+          "hn": 0.17,
+          "x": 87,
+          "y": 899,
+          "w": 312,
+          "h": 318
         },
         {
           "id": "z5-stone-bench-center",
@@ -1496,14 +1904,24 @@
           ],
           "samplePropIds": [
             "retro-03-pocket-watch",
-            "puzzle-04-domino-tile",
-            "study-02-magnet-clip"
+            "game-domino-01",
+            "office-binder-clip-01"
           ],
           "propScalePctOfWidth": [
             5.0,
             6.5
           ],
-          "notesKo": "석대 윗면에 놓인 소품. 첨성대와 겹치지 않는 높이."
+          "notesKo": "석대 윗면에 놓인 소품. 첨성대와 겹치지 않는 높이.",
+          "minScale": 0.65,
+          "maxScale": 0.845,
+          "xn": 0.36,
+          "yn": 0.6,
+          "wn": 0.25,
+          "hn": 0.13,
+          "x": 449,
+          "y": 1123,
+          "w": 312,
+          "h": 243
         },
         {
           "id": "z6-low-wall-right-mid",
@@ -1531,15 +1949,25 @@
             "sea_travel"
           ],
           "samplePropIds": [
-            "table-05-kitchen-timer",
-            "tech-05-power-bank",
-            "travel-05-hourglass"
+            "tableware-fork-01",
+            "tech-usb-drive-01",
+            "travel-starfish-orange-01"
           ],
           "propScalePctOfWidth": [
             4.5,
             6.0
           ],
-          "notesKo": "담장 돌 위 좁은 면. 작은 소품만."
+          "notesKo": "담장 돌 위 좁은 면. 작은 소품만.",
+          "minScale": 0.585,
+          "maxScale": 0.78,
+          "xn": 0.65,
+          "yn": 0.62,
+          "wn": 0.29,
+          "hn": 0.13,
+          "x": 811,
+          "y": 1161,
+          "w": 362,
+          "h": 243
         }
       ],
       "forbiddenZones": [
@@ -1558,7 +1986,15 @@
             1248,
             487
           ],
-          "reasonKo": "부양 불가"
+          "reasonKo": "부양 불가",
+          "xn": 0.0,
+          "yn": 0.0,
+          "wn": 1.0,
+          "hn": 0.26,
+          "x": 0,
+          "y": 0,
+          "w": 1248,
+          "h": 487
         },
         {
           "id": "f2-observatory-body",
@@ -1575,7 +2011,15 @@
             774,
             973
           ],
-          "reasonKo": "랜드마크 형태 보존·줄눈 훼손 금지"
+          "reasonKo": "랜드마크 형태 보존·줄눈 훼손 금지",
+          "xn": 0.39,
+          "yn": 0.19,
+          "wn": 0.23,
+          "hn": 0.33,
+          "x": 487,
+          "y": 356,
+          "w": 287,
+          "h": 618
         },
         {
           "id": "f3-center-path",
@@ -1592,7 +2036,15 @@
             736,
             1835
           ],
-          "reasonKo": "시선 축 보존"
+          "reasonKo": "시선 축 보존",
+          "xn": 0.39,
+          "yn": 0.735,
+          "wn": 0.2,
+          "hn": 0.245,
+          "x": 487,
+          "y": 1376,
+          "w": 250,
+          "h": 459
         }
       ],
       "toneMatchGuide": {
@@ -1602,7 +2054,7 @@
         ],
         "pop": [
           "파란 가위·빨간 소품은 초록 들녘에서 강한 대비",
-          "흰 종이학은 어두운 돌담보다 풀숲에 두면 은은"
+          "빨간 종이학은 어두운 돌담보다 풀숲에 두면 은은"
         ],
         "avoid": [
           "초록 식물 소품을 풀숲 중앙에 두면 배경과 융합되어 과도하게 어려움"
@@ -1610,10 +2062,48 @@
       },
       "zonesJsonFile": "assets/playground/hidden-v2/kr-tour-04-cheomseongdae/zones.json",
       "imageFiles": {
-        "webp": "assets/playground/hidden-v2/kr-tour-04-cheomseongdae/kr-tour-04-cheomseongdae-bg.webp",
-        "altWebp": "assets/playground/hidden-v2/kr-tour-04-cheomseongdae/kr-tour-04-cheomseongdae-bg-alt.webp",
+        "webp": "assets/playground/hidden-v2/kr-tour-04-cheomseongdae/bg-01.webp",
+        "altWebp": "assets/playground/hidden-v2/kr-tour-04-cheomseongdae/bg-02.webp",
+        "variantWebp": [
+          "assets/playground/hidden-v2/kr-tour-04-cheomseongdae/bg-03.webp",
+          "assets/playground/hidden-v2/kr-tour-04-cheomseongdae/bg-04.webp"
+        ],
+        "legacyMainWebp": "assets/playground/hidden-v2/kr-tour-04-cheomseongdae/kr-tour-04-cheomseongdae-bg.webp",
+        "legacyAltWebp": "assets/playground/hidden-v2/kr-tour-04-cheomseongdae/kr-tour-04-cheomseongdae-bg-alt.webp",
         "metaJson": "data/dpick-hidden-v2-kr-tour-04-cheomseongdae-bg-20270102.json"
-      }
+      },
+      "backgrounds": [
+        {
+          "key": "bg-01",
+          "file": "bg-01.webp",
+          "role": "primary",
+          "promptSource": "musePrompt.prompt",
+          "lightDirection": "upper-left"
+        },
+        {
+          "key": "bg-02",
+          "file": "bg-02.webp",
+          "role": "alt",
+          "promptSource": "musePrompt.altPrompt",
+          "lightDirection": "upper-left"
+        },
+        {
+          "key": "bg-03",
+          "file": "bg-03.webp",
+          "role": "variant-2",
+          "promptSource": "musePrompt.altPrompt (different seed/time)",
+          "lightDirection": "upper-left"
+        },
+        {
+          "key": "bg-04",
+          "file": "bg-04.webp",
+          "role": "variant-3",
+          "promptSource": "musePrompt.altPrompt (different seed/time)",
+          "lightDirection": "upper-left"
+        }
+      ],
+      "zonesJsonSchemaVersion": "dpick-hidden-bg-zones/2.0",
+      "backgroundsNoteKo": "각 배경 생성 후 safePlacementZones/forbiddenZones 템플릿을 결과에 맞춰 재확인하고 backgrounds[]에 기록한다."
     },
     {
       "stage": 5,
@@ -1630,7 +2120,8 @@
         "level": 5,
         "targetCount": 5,
         "maxPropLongAxisPctOfWidth": 6.5,
-        "minSeparationPct": 10
+        "minSeparationPct": 10,
+        "minPropLongAxisPctOfWidth": 3.5
       },
       "shot": {
         "cameraPositionKo": "일출봉 서쪽 잔디 산책로에서 눈높이로 동쪽 능선을 바라보는 세로 구도",
@@ -1656,7 +2147,7 @@
       "musePrompt": {
         "prompt": "Ultra-photorealistic editorial travel photograph, vertical portrait composition 2:3 (final 1248 x 1872), captured on a full-frame DSLR with a 35mm lens at f/5.6, ISO 100, natural daylight only, tack-sharp edge to edge, deep realistic shadow detail, true-to-life color science, subtle fine film grain, magazine-quality framing. Seongsan Ilchulbong tuff cone on Jeju Island rising in the upper left above a bright green coastal meadow, its steep vegetated cliffs and layered volcanic rock clearly visible. In the foreground black basalt rock clusters, a weathered wooden fence on the right and a pale pebble path; on the right side calm blue sea reaching a soft horizon. Fresh early-morning sunlight from the upper right with a gentle sunrise glow, dew on the grass. Vertical 2:3 portrait composition, no people near the camera, no signage, no lettering. Extremely rich natural texture: porous basalt holes, individual grass blades, weathered fence wood grain, small pebbles, distant sea sparkle; clean foreground rocks and path with no loose objects.",
         "negativePrompt": "illustration, painting, anime, cartoon, watercolor, sketch, 3D render, CGI, digital art, over-processed HDR, oversaturated colors, blurry, out of focus, low resolution, motion blur, distorted architecture, warped straight lines, melted details, oversmooth plastic textures, text, letters, numbers, Korean hangul, hanja, signage, signboards, plaques, banners, labels, logos, brand marks, watermarks, signatures, license plates, UI elements, timestamps, close-up faces, portraits, recognizable people, children, foreground tourists, selfies, floating objects, cutout stickers, collage, heavy vignette, excessive lens flare, tilted horizon, borders, frames, split screen, duplicate objects",
-        "altPrompt": "Ultra-photorealistic editorial travel photograph, vertical portrait composition 2:3 (final 1248 x 1872), captured on a full-frame DSLR with a 35mm lens at f/5.6, ISO 100, natural daylight only, tack-sharp edge to edge, deep realistic shadow detail, true-to-life color science, subtle fine film grain, magazine-quality framing. Same coastal view at late-afternoon with warm side light from the left and a deeper blue sea, same clean-plate and no-text rules, vertical 2:3.",
+        "altPrompt": "Ultra-photorealistic editorial travel photograph, vertical portrait composition 2:3 (final 1248 x 1872), captured on a full-frame DSLR with a 35mm lens at f/5.6, ISO 100, natural daylight only, tack-sharp edge to edge, deep realistic shadow detail, true-to-life color science, subtle fine film grain, magazine-quality framing. Seongsan Ilchulbong on Jeju in late-afternoon warm side light from the left: the green tuff cone ridge with its crater rim clearly visible in the upper-left, deeper blue sea on the right, black basalt rocks, grass slope and an old wooden fence in the foreground. All plaques and signs are blank with no lettering, no text, no logos and no watermarks. No close-up faces and no people near the camera — at most one tiny distant silhouette from behind on the far ridge path. Extremely dense 3-4x detail in basalt pores, grass blades, weathered fence wood and sea sparkle; clean foreground grass and pebble path with no loose objects. Vertical 2:3 portrait.",
         "altNegativePrompt": "illustration, painting, anime, cartoon, watercolor, sketch, 3D render, CGI, digital art, over-processed HDR, oversaturated colors, blurry, out of focus, low resolution, motion blur, distorted architecture, warped straight lines, melted details, oversmooth plastic textures, text, letters, numbers, Korean hangul, hanja, signage, signboards, plaques, banners, labels, logos, brand marks, watermarks, signatures, license plates, UI elements, timestamps, close-up faces, portraits, recognizable people, children, foreground tourists, selfies, floating objects, cutout stickers, collage, heavy vignette, excessive lens flare, tilted horizon, borders, frames, split screen, duplicate objects"
       },
       "densityBoosters": [
@@ -1705,9 +2196,19 @@
           ],
           "propScalePctOfWidth": [
             5.5,
-            7.0
+            6.5
           ],
-          "notesKo": "어두운 현무암 위. 황동·노란 소품이 잘 보이고 검은 소품은 위장."
+          "notesKo": "어두운 현무암 위. 황동·노란 소품이 잘 보이고 검은 소품은 위장.",
+          "minScale": 0.715,
+          "maxScale": 0.845,
+          "xn": 0.05,
+          "yn": 0.7,
+          "wn": 0.32,
+          "hn": 0.25,
+          "x": 62,
+          "y": 1310,
+          "w": 399,
+          "h": 468
         },
         {
           "id": "z2-grass-slope-left-mid",
@@ -1735,7 +2236,7 @@
             "toy"
           ],
           "samplePropIds": [
-            "nature-02-sunflower",
+            "nature-rose-head-pink-01",
             "sports-01-badminton-shuttlecock",
             "toy-05-rocking-horse"
           ],
@@ -1743,7 +2244,17 @@
             5.0,
             6.5
           ],
-          "notesKo": "풀숲 속 배치. 초록과 비슷한 소품은 위장."
+          "notesKo": "풀숲 속 배치. 초록과 비슷한 소품은 위장.",
+          "minScale": 0.65,
+          "maxScale": 0.845,
+          "xn": 0.07,
+          "yn": 0.49,
+          "wn": 0.26,
+          "hn": 0.18,
+          "x": 87,
+          "y": 917,
+          "w": 324,
+          "h": 337
         },
         {
           "id": "z3-wooden-fence-right-lower",
@@ -1773,13 +2284,23 @@
           "samplePropIds": [
             "daily-01-wooden-hanger",
             "kitchen-04-silver-ladle",
-            "table-02-wooden-cutting-board"
+            "tableware-plate-blue-01"
           ],
           "propScalePctOfWidth": [
             5.5,
-            7.0
+            6.5
           ],
-          "notesKo": "울타리 기둥 옆 풀밭. 울타리 판자를 넘지 않게."
+          "notesKo": "울타리 기둥 옆 풀밭. 울타리 판자를 넘지 않게.",
+          "minScale": 0.715,
+          "maxScale": 0.845,
+          "xn": 0.65,
+          "yn": 0.7,
+          "wn": 0.3,
+          "hn": 0.24,
+          "x": 811,
+          "y": 1310,
+          "w": 374,
+          "h": 449
         },
         {
           "id": "z4-pebble-path-center",
@@ -1808,14 +2329,24 @@
           ],
           "samplePropIds": [
             "accessory-03-leather-wristwatch",
-            "study-01-eraser",
-            "puzzle-05-jigsaw-piece"
+            "office-paperclip-red-01",
+            "game-playing-card-01"
           ],
           "propScalePctOfWidth": [
             5.0,
             6.5
           ],
-          "notesKo": "자갈길 중앙. 너무 밝은 소품은 그림자로 구분."
+          "notesKo": "자갈길 중앙. 너무 밝은 소품은 그림자로 구분.",
+          "minScale": 0.65,
+          "maxScale": 0.845,
+          "xn": 0.385,
+          "yn": 0.72,
+          "wn": 0.235,
+          "hn": 0.2,
+          "x": 480,
+          "y": 1348,
+          "w": 293,
+          "h": 374
         },
         {
           "id": "z5-stone-wall-center-mid",
@@ -1843,15 +2374,25 @@
             "seasonal_memorial"
           ],
           "samplePropIds": [
-            "craft-01-red-thread-spool",
-            "bath-02-yellow-comb",
-            "season-01-mini-santa-hat"
+            "craft-spool-red-01",
+            "bath-comb-wood-01",
+            "season-lantern-red-01"
           ],
           "propScalePctOfWidth": [
             5.0,
             6.0
           ],
-          "notesKo": "돌담 위 평평한 돌. 작은 소품 위주."
+          "notesKo": "돌담 위 평평한 돌. 작은 소품 위주.",
+          "minScale": 0.65,
+          "maxScale": 0.78,
+          "xn": 0.35,
+          "yn": 0.52,
+          "wn": 0.24,
+          "hn": 0.15,
+          "x": 437,
+          "y": 973,
+          "w": 300,
+          "h": 281
         },
         {
           "id": "z6-grass-terrace-right-mid",
@@ -1879,15 +2420,25 @@
             "sea_travel"
           ],
           "samplePropIds": [
-            "food-03-pizza-slice",
-            "tech-02-blue-usb-drive",
-            "travel-04-red-frame-sunglasses"
+            "food-strawberry-01",
+            "tech-usb-drive-01",
+            "travel-luggage-tag-01"
           ],
           "propScalePctOfWidth": [
             5.0,
             6.5
           ],
-          "notesKo": "바다와 잔디 경계 안쪽. 수평선 침범 금지."
+          "notesKo": "바다와 잔디 경계 안쪽. 수평선 침범 금지.",
+          "minScale": 0.65,
+          "maxScale": 0.845,
+          "xn": 0.66,
+          "yn": 0.47,
+          "wn": 0.29,
+          "hn": 0.19,
+          "x": 824,
+          "y": 880,
+          "w": 362,
+          "h": 356
         }
       ],
       "forbiddenZones": [
@@ -1906,7 +2457,15 @@
             1248,
             505
           ],
-          "reasonKo": "부양 불가·수평선 보존"
+          "reasonKo": "부양 불가·수평선 보존",
+          "xn": 0.0,
+          "yn": 0.0,
+          "wn": 1.0,
+          "hn": 0.27,
+          "x": 0,
+          "y": 0,
+          "w": 1248,
+          "h": 505
         },
         {
           "id": "f2-tuff-cone",
@@ -1923,7 +2482,15 @@
             836,
             824
           ],
-          "reasonKo": "랜드마크 핵심부 보존"
+          "reasonKo": "랜드마크 핵심부 보존",
+          "xn": 0.15,
+          "yn": 0.12,
+          "wn": 0.52,
+          "hn": 0.32,
+          "x": 187,
+          "y": 225,
+          "w": 649,
+          "h": 599
         },
         {
           "id": "f3-ocean-right",
@@ -1940,7 +2507,15 @@
             1248,
             842
           ],
-          "reasonKo": "수면 반사·수평선 보존"
+          "reasonKo": "수면 반사·수평선 보존",
+          "xn": 0.62,
+          "yn": 0.3,
+          "wn": 0.38,
+          "hn": 0.15,
+          "x": 774,
+          "y": 562,
+          "w": 474,
+          "h": 281
         }
       ],
       "toneMatchGuide": {
@@ -1950,7 +2525,7 @@
           "갈색 목재 소품은 울타리 옆에서 위장"
         ],
         "pop": [
-          "노란 빗·빨간 선글라스·파란 USB는 검은 돌밭에서 강한 대비",
+          "빨간 립스틱·빨간 종이학·은색 USB는 검은 돌밭에서 강한 대비",
           "흰색 소품은 초록 잔디에서 도드라짐"
         ],
         "avoid": [
@@ -1959,10 +2534,48 @@
       },
       "zonesJsonFile": "assets/playground/hidden-v2/kr-tour-05-seongsan-ilchulbong/zones.json",
       "imageFiles": {
-        "webp": "assets/playground/hidden-v2/kr-tour-05-seongsan-ilchulbong/kr-tour-05-seongsan-ilchulbong-bg.webp",
-        "altWebp": "assets/playground/hidden-v2/kr-tour-05-seongsan-ilchulbong/kr-tour-05-seongsan-ilchulbong-bg-alt.webp",
+        "webp": "assets/playground/hidden-v2/kr-tour-05-seongsan-ilchulbong/bg-01.webp",
+        "altWebp": "assets/playground/hidden-v2/kr-tour-05-seongsan-ilchulbong/bg-02.webp",
+        "variantWebp": [
+          "assets/playground/hidden-v2/kr-tour-05-seongsan-ilchulbong/bg-03.webp",
+          "assets/playground/hidden-v2/kr-tour-05-seongsan-ilchulbong/bg-04.webp"
+        ],
+        "legacyMainWebp": "assets/playground/hidden-v2/kr-tour-05-seongsan-ilchulbong/kr-tour-05-seongsan-ilchulbong-bg.webp",
+        "legacyAltWebp": "assets/playground/hidden-v2/kr-tour-05-seongsan-ilchulbong/kr-tour-05-seongsan-ilchulbong-bg-alt.webp",
         "metaJson": "data/dpick-hidden-v2-kr-tour-05-seongsan-ilchulbong-bg-20270102.json"
-      }
+      },
+      "backgrounds": [
+        {
+          "key": "bg-01",
+          "file": "bg-01.webp",
+          "role": "primary",
+          "promptSource": "musePrompt.prompt",
+          "lightDirection": "upper-right"
+        },
+        {
+          "key": "bg-02",
+          "file": "bg-02.webp",
+          "role": "alt",
+          "promptSource": "musePrompt.altPrompt",
+          "lightDirection": "upper-right"
+        },
+        {
+          "key": "bg-03",
+          "file": "bg-03.webp",
+          "role": "variant-2",
+          "promptSource": "musePrompt.altPrompt (different seed/time)",
+          "lightDirection": "upper-right"
+        },
+        {
+          "key": "bg-04",
+          "file": "bg-04.webp",
+          "role": "variant-3",
+          "promptSource": "musePrompt.altPrompt (different seed/time)",
+          "lightDirection": "upper-right"
+        }
+      ],
+      "zonesJsonSchemaVersion": "dpick-hidden-bg-zones/2.0",
+      "backgroundsNoteKo": "각 배경 생성 후 safePlacementZones/forbiddenZones 템플릿을 결과에 맞춰 재확인하고 backgrounds[]에 기록한다."
     },
     {
       "stage": 6,
@@ -1979,11 +2592,12 @@
         "level": 6,
         "targetCount": 5,
         "maxPropLongAxisPctOfWidth": 6.5,
-        "minSeparationPct": 10
+        "minSeparationPct": 10,
+        "minPropLongAxisPctOfWidth": 3.5
       },
       "shot": {
-        "cameraPositionKo": "가파른 골목 위쪽에서 아래로 내려다보는 눈높이 세로 구도",
-        "framingKo": "상단에 겹겹이 내려오는 기와지붕과 먼 도심 스카이라인, 좌우에 한옥 담장·대문, 중단에 골목 원근, 하단에 화강암 돌계단",
+        "cameraPositionKo": "가파른 돌계단 골목 꼭대기에서 아래로 내려다보며 겹겹이 낮아지는 기와지붕과 먼 도심을 조망하는 높은 시점",
+        "framingKo": "상단에 계단식으로 낮아지는 기와지붕과 먼 도심 스카이라인, 좌우에 한옥 담장·대문, 하단에 젖은 화강암 돌계단",
         "timeOfDayKo": "이른 오전 08:00~09:00 따뜻한 사광",
         "seasonKo": "봄~가을(맑은 날)",
         "lightDirection": "upper-left",
@@ -2003,9 +2617,9 @@
         "dominantKo": "회색 기와, 회벽·화강암 담장, 목재 대문, 먼 도심의 연회색 빌딩"
       },
       "musePrompt": {
-        "prompt": "Ultra-photorealistic editorial travel photograph, vertical portrait composition 2:3 (final 1248 x 1872), captured on a full-frame DSLR with a 35mm lens at f/5.6, ISO 100, natural daylight only, tack-sharp edge to edge, deep realistic shadow detail, true-to-life color science, subtle fine film grain, magazine-quality framing. A steep narrow hanok alley in Bukchon Hanok Village, Seoul, looking down the lane from the upper end, vertical 2:3. Layered grey giwa tile roofs step down toward a faint modern Seoul skyline in the far upper background (plain city buildings only, no towers or broadcast mast). Plaster-and-stone hanok walls, a weathered wooden gate, stone steps, potted plants and a small planting ledge line the alley. Warm soft morning sunlight from the upper left. Every wall, gate plaque and door is blank with no lettering or signs. At most one tiny distant blurred figure from behind far down the alley. Extremely dense 3-4x detail in roof tile rows, plaster texture, granite blocks, wood grain and plant leaves; clean empty foreground stone steps with no loose objects.",
+        "prompt": "Ultra-photorealistic editorial travel photograph, vertical portrait composition 2:3 (final 1248 x 1872), captured on a full-frame DSLR with a 35mm lens at f/5.6, ISO 100, natural daylight only, tack-sharp edge to edge, deep realistic shadow detail, true-to-life color science, subtle fine film grain, magazine-quality framing. A steep stone stair-alley in Bukchon Hanok Village, Seoul, seen from an elevated viewpoint at the top of the steps looking down over stacked grey giwa tile roofs toward a faint modern Seoul skyline in the far upper background (plain low city buildings only, no towers and no broadcast mast). A weathered wooden gate, plaster-and-stone hanok walls, granite blocks and a small planting ledge frame the descending steps. Warm soft morning sunlight from the upper left. Every wall, gate plaque and door is blank with no lettering or signs. No close-up faces; at most one tiny distant blurred figure from behind far down the steps. Extremely dense 3-4x detail in roof tile rows, plaster texture, granite blocks, wood grain and plant leaves; clean empty foreground stone steps with no loose objects. Vertical 2:3 portrait.",
         "negativePrompt": "illustration, painting, anime, cartoon, watercolor, sketch, 3D render, CGI, digital art, over-processed HDR, oversaturated colors, blurry, out of focus, low resolution, motion blur, distorted architecture, warped straight lines, melted details, oversmooth plastic textures, text, letters, numbers, Korean hangul, hanja, signage, signboards, plaques, banners, labels, logos, brand marks, watermarks, signatures, license plates, UI elements, timestamps, close-up faces, portraits, recognizable people, children, foreground tourists, selfies, floating objects, cutout stickers, collage, heavy vignette, excessive lens flare, tilted horizon, borders, frames, split screen, duplicate objects",
-        "altPrompt": "Ultra-photorealistic editorial travel photograph, vertical portrait composition 2:3 (final 1248 x 1872), captured on a full-frame DSLR with a 35mm lens at f/5.6, ISO 100, natural daylight only, tack-sharp edge to edge, deep realistic shadow detail, true-to-life color science, subtle fine film grain, magazine-quality framing. Same Bukchon alley after light rain, wet cobblestones and soft overcast light, same clean-plate and no-text rules, vertical 2:3.",
+        "altPrompt": "Ultra-photorealistic editorial travel photograph, vertical portrait composition 2:3 (final 1248 x 1872), captured on a full-frame DSLR with a 35mm lens at f/5.6, ISO 100, natural daylight only, tack-sharp edge to edge, deep realistic shadow detail, true-to-life color science, subtle fine film grain, magazine-quality framing. Bukchon Hanok Village steep stair-alley after light rain from the top of the steps looking down: wet grey cobblestones reflecting soft overcast light, layered giwa tile roofs stepping down toward a faint plain city skyline with no towers and no broadcast mast, plaster-and-stone hanok walls, a weathered wooden gate and granite steps in the foreground. All walls, gates, plaques and signs are blank with no lettering, no text, no logos and no watermarks. No close-up faces and no people near the camera — at most one tiny distant blurred figure from behind far down the slope. Extremely dense 3-4x detail in wet cobblestones, roof tiles, plaster and wooden lattice; clean foreground steps with no loose objects. Vertical 2:3 portrait.",
         "altNegativePrompt": "illustration, painting, anime, cartoon, watercolor, sketch, 3D render, CGI, digital art, over-processed HDR, oversaturated colors, blurry, out of focus, low resolution, motion blur, distorted architecture, warped straight lines, melted details, oversmooth plastic textures, text, letters, numbers, Korean hangul, hanja, signage, signboards, plaques, banners, labels, logos, brand marks, watermarks, signatures, license plates, UI elements, timestamps, close-up faces, portraits, recognizable people, children, foreground tourists, selfies, floating objects, cutout stickers, collage, heavy vignette, excessive lens flare, tilted horizon, borders, frames, split screen, duplicate objects"
       },
       "densityBoosters": [
@@ -2054,9 +2668,19 @@
           ],
           "propScalePctOfWidth": [
             5.5,
-            7.0
+            6.5
           ],
-          "notesKo": "돌바닥 이음새 방향에 맞춘 배치."
+          "notesKo": "돌바닥 이음새 방향에 맞춘 배치.",
+          "minScale": 0.715,
+          "maxScale": 0.845,
+          "xn": 0.05,
+          "yn": 0.7,
+          "wn": 0.33,
+          "hn": 0.24,
+          "x": 62,
+          "y": 1310,
+          "w": 412,
+          "h": 449
         },
         {
           "id": "z2-hanok-wall-right-mid",
@@ -2085,14 +2709,24 @@
           ],
           "samplePropIds": [
             "stationery-01-red-stapler",
-            "craft-05-pincushion",
-            "bath-03-pink-hair-dryer"
+            "craft-yarn-ball-pink-01",
+            "bath-lipstick-red-01"
           ],
           "propScalePctOfWidth": [
             5.0,
             6.5
           ],
-          "notesKo": "담장 기단 턱. 담장을 가리지 않게."
+          "notesKo": "담장 기단 턱. 담장을 가리지 않게.",
+          "minScale": 0.65,
+          "maxScale": 0.845,
+          "xn": 0.65,
+          "yn": 0.5,
+          "wn": 0.3,
+          "hn": 0.18,
+          "x": 811,
+          "y": 936,
+          "w": 374,
+          "h": 337
         },
         {
           "id": "z3-wooden-gate-step-right-lower",
@@ -2121,14 +2755,24 @@
           ],
           "samplePropIds": [
             "kitchen-03-blue-enamel-mug",
-            "table-03-red-enamel-pot",
-            "puzzle-02-die"
+            "tableware-mug-ceramic-01",
+            "game-dice-red-01"
           ],
           "propScalePctOfWidth": [
             5.5,
-            7.0
+            6.5
           ],
-          "notesKo": "석계단 위. 대문 문틀과 겹치지 않게."
+          "notesKo": "석계단 위. 대문 문틀과 겹치지 않게.",
+          "minScale": 0.715,
+          "maxScale": 0.845,
+          "xn": 0.65,
+          "yn": 0.72,
+          "wn": 0.3,
+          "hn": 0.21,
+          "x": 811,
+          "y": 1348,
+          "w": 374,
+          "h": 393
         },
         {
           "id": "z4-planting-ledge-left-mid",
@@ -2156,15 +2800,25 @@
             "seasonal_memorial"
           ],
           "samplePropIds": [
-            "nature-01-small-cactus-pot",
+            "nature-pinecone-01",
             "toy-03-windup-robot",
-            "season-02-blue-gift-box"
+            "season-giftbox-red-01"
           ],
           "propScalePctOfWidth": [
             5.0,
             6.5
           ],
-          "notesKo": "화분 사이 빈 면. 식물을 가리지 않게."
+          "notesKo": "화분 사이 빈 면. 식물을 가리지 않게.",
+          "minScale": 0.65,
+          "maxScale": 0.845,
+          "xn": 0.07,
+          "yn": 0.48,
+          "wn": 0.25,
+          "hn": 0.19,
+          "x": 87,
+          "y": 899,
+          "w": 312,
+          "h": 356
         },
         {
           "id": "z5-eave-ledge-left-upper",
@@ -2193,14 +2847,24 @@
           ],
           "samplePropIds": [
             "instrument-04-wood-metronome",
-            "study-05-glass-paperweight",
-            "tech-04-retro-gamepad"
+            "office-globe-mini-01",
+            "tech-earbuds-case-01"
           ],
           "propScalePctOfWidth": [
             4.5,
             6.0
           ],
-          "notesKo": "처마 그늘. 작은 소품 위주, 기와선 침범 금지."
+          "notesKo": "처마 그늘. 작은 소품 위주, 기와선 침범 금지.",
+          "minScale": 0.585,
+          "maxScale": 0.78,
+          "xn": 0.09,
+          "yn": 0.33,
+          "wn": 0.26,
+          "hn": 0.13,
+          "x": 112,
+          "y": 618,
+          "w": 324,
+          "h": 243
         },
         {
           "id": "z6-stone-step-center-lower",
@@ -2228,7 +2892,7 @@
             "camping"
           ],
           "samplePropIds": [
-            "food-01-croissant",
+            "food-croissant-01",
             "sports-03-silver-stopwatch",
             "camping-05-brass-whistle"
           ],
@@ -2236,7 +2900,17 @@
             5.0,
             6.5
           ],
-          "notesKo": "계단 단 위. 원근에 맞게 뒤로 갈수록 작게."
+          "notesKo": "계단 단 위. 원근에 맞게 뒤로 갈수록 작게.",
+          "minScale": 0.65,
+          "maxScale": 0.845,
+          "xn": 0.38,
+          "yn": 0.72,
+          "wn": 0.24,
+          "hn": 0.19,
+          "x": 474,
+          "y": 1348,
+          "w": 300,
+          "h": 356
         }
       ],
       "forbiddenZones": [
@@ -2255,7 +2929,15 @@
             1248,
             562
           ],
-          "reasonKo": "부양 불가·원경 보존"
+          "reasonKo": "부양 불가·원경 보존",
+          "xn": 0.0,
+          "yn": 0.0,
+          "wn": 1.0,
+          "hn": 0.3,
+          "x": 0,
+          "y": 0,
+          "w": 1248,
+          "h": 562
         },
         {
           "id": "f2-alley-perspective",
@@ -2272,7 +2954,15 @@
             774,
             1310
           ],
-          "reasonKo": "원경 보행자·시선 축 보존"
+          "reasonKo": "원경 보행자·시선 축 보존",
+          "xn": 0.36,
+          "yn": 0.54,
+          "wn": 0.26,
+          "hn": 0.16,
+          "x": 449,
+          "y": 1011,
+          "w": 324,
+          "h": 300
         }
       ],
       "toneMatchGuide": {
@@ -2281,7 +2971,7 @@
           "베이지 소품은 회벽 담장에서 위장"
         ],
         "pop": [
-          "빨간 스테이플러·파란 머그·노란 빗은 회벽에서 강한 대비"
+          "빨간 스테이플러·파란 에나멜 머그·빨간 립스틱은 회벽에서 강한 대비"
         ],
         "avoid": [
           "짙은 회색 소품을 처마 그늘(z5)에 두면 윤곽이 사라짐"
@@ -2289,10 +2979,48 @@
       },
       "zonesJsonFile": "assets/playground/hidden-v2/kr-tour-06-bukchon-hanok/zones.json",
       "imageFiles": {
-        "webp": "assets/playground/hidden-v2/kr-tour-06-bukchon-hanok/kr-tour-06-bukchon-hanok-bg.webp",
-        "altWebp": "assets/playground/hidden-v2/kr-tour-06-bukchon-hanok/kr-tour-06-bukchon-hanok-bg-alt.webp",
+        "webp": "assets/playground/hidden-v2/kr-tour-06-bukchon-hanok/bg-01.webp",
+        "altWebp": "assets/playground/hidden-v2/kr-tour-06-bukchon-hanok/bg-02.webp",
+        "variantWebp": [
+          "assets/playground/hidden-v2/kr-tour-06-bukchon-hanok/bg-03.webp",
+          "assets/playground/hidden-v2/kr-tour-06-bukchon-hanok/bg-04.webp"
+        ],
+        "legacyMainWebp": "assets/playground/hidden-v2/kr-tour-06-bukchon-hanok/kr-tour-06-bukchon-hanok-bg.webp",
+        "legacyAltWebp": "assets/playground/hidden-v2/kr-tour-06-bukchon-hanok/kr-tour-06-bukchon-hanok-bg-alt.webp",
         "metaJson": "data/dpick-hidden-v2-kr-tour-06-bukchon-hanok-bg-20270102.json"
-      }
+      },
+      "backgrounds": [
+        {
+          "key": "bg-01",
+          "file": "bg-01.webp",
+          "role": "primary",
+          "promptSource": "musePrompt.prompt",
+          "lightDirection": "upper-left"
+        },
+        {
+          "key": "bg-02",
+          "file": "bg-02.webp",
+          "role": "alt",
+          "promptSource": "musePrompt.altPrompt",
+          "lightDirection": "upper-left"
+        },
+        {
+          "key": "bg-03",
+          "file": "bg-03.webp",
+          "role": "variant-2",
+          "promptSource": "musePrompt.altPrompt (different seed/time)",
+          "lightDirection": "upper-left"
+        },
+        {
+          "key": "bg-04",
+          "file": "bg-04.webp",
+          "role": "variant-3",
+          "promptSource": "musePrompt.altPrompt (different seed/time)",
+          "lightDirection": "upper-left"
+        }
+      ],
+      "zonesJsonSchemaVersion": "dpick-hidden-bg-zones/2.0",
+      "backgroundsNoteKo": "각 배경 생성 후 safePlacementZones/forbiddenZones 템플릿을 결과에 맞춰 재확인하고 backgrounds[]에 기록한다."
     },
     {
       "stage": 7,
@@ -2309,7 +3037,8 @@
         "level": 7,
         "targetCount": 6,
         "maxPropLongAxisPctOfWidth": 5.5,
-        "minSeparationPct": 9
+        "minSeparationPct": 9,
+        "minPropLongAxisPctOfWidth": 3.0
       },
       "shot": {
         "cameraPositionKo": "성벽 아래 잔디 해자 쪽에서 성벽을 오른쪽 위로 올려다보는 세로 구도",
@@ -2334,7 +3063,7 @@
       "musePrompt": {
         "prompt": "Ultra-photorealistic editorial travel photograph, vertical portrait composition 2:3 (final 1248 x 1872), captured on a full-frame DSLR with a 35mm lens at f/5.6, ISO 100, natural daylight only, tack-sharp edge to edge, deep realistic shadow detail, true-to-life color science, subtle fine film grain, magazine-quality framing. Suwon Hwaseong Fortress, a long curving stone-and-brick fortress wall sweeping from the lower right toward the upper left, its crenellated brick parapet and granite block courses crisply detailed. In the upper left distance a traditional Korean pavilion roof silhouette, its signboard blank with no lettering; old pine trees frame the right edge. Below the wall a dry autumn grass moat and a dirt path fill the lower left. Warm late-afternoon sunlight from the upper left highlights the rough granite faces and long mortar joints. Vertical 2:3 portrait composition, no people near the camera, no signs, no plaque lettering. Extremely dense 3-4x texture in individual stone blocks, brick rows, dry grass stalks, pine needles; clean foreground grass and path with no loose objects.",
         "negativePrompt": "illustration, painting, anime, cartoon, watercolor, sketch, 3D render, CGI, digital art, over-processed HDR, oversaturated colors, blurry, out of focus, low resolution, motion blur, distorted architecture, warped straight lines, melted details, oversmooth plastic textures, text, letters, numbers, Korean hangul, hanja, signage, signboards, plaques, banners, labels, logos, brand marks, watermarks, signatures, license plates, UI elements, timestamps, close-up faces, portraits, recognizable people, children, foreground tourists, selfies, floating objects, cutout stickers, collage, heavy vignette, excessive lens flare, tilted horizon, borders, frames, split screen, duplicate objects",
-        "altPrompt": "Ultra-photorealistic editorial travel photograph, vertical portrait composition 2:3 (final 1248 x 1872), captured on a full-frame DSLR with a 35mm lens at f/5.6, ISO 100, natural daylight only, tack-sharp edge to edge, deep realistic shadow detail, true-to-life color science, subtle fine film grain, magazine-quality framing. Same fortress wall from below at clear midday with cool bright light from the right, same clean-plate and no-text rules, vertical 2:3.",
+        "altPrompt": "Ultra-photorealistic editorial travel photograph, vertical portrait composition 2:3 (final 1248 x 1872), captured on a full-frame DSLR with a 35mm lens at f/5.6, ISO 100, natural daylight only, tack-sharp edge to edge, deep realistic shadow detail, true-to-life color science, subtle fine film grain, magazine-quality framing. Suwon Hwaseong Fortress wall seen from below at clear midday with cool bright light from the right: the long curved grey stone wall with brick battlements and the gate pavilion roof as the clear landmark across the upper half of the frame, dry grass slope and granite base stones in the foreground, crisp blue sky. All plaques, pavilion boards and signs are blank with no lettering, no text, no logos and no watermarks. No close-up faces and no people near the camera — at most one tiny distant figure from behind on the wall path. Extremely dense 3-4x detail in granite blocks, brick courses, roof tiles and dry grass; clean foreground grass and stone with no loose objects. Vertical 2:3 portrait.",
         "altNegativePrompt": "illustration, painting, anime, cartoon, watercolor, sketch, 3D render, CGI, digital art, over-processed HDR, oversaturated colors, blurry, out of focus, low resolution, motion blur, distorted architecture, warped straight lines, melted details, oversmooth plastic textures, text, letters, numbers, Korean hangul, hanja, signage, signboards, plaques, banners, labels, logos, brand marks, watermarks, signatures, license plates, UI elements, timestamps, close-up faces, portraits, recognizable people, children, foreground tourists, selfies, floating objects, cutout stickers, collage, heavy vignette, excessive lens flare, tilted horizon, borders, frames, split screen, duplicate objects"
       },
       "densityBoosters": [
@@ -2378,14 +3107,24 @@
           ],
           "samplePropIds": [
             "camping-03-red-thermos",
-            "nature-03-acorn",
+            "nature-acorn-01",
             "tool-03-wood-screwdriver"
           ],
           "propScalePctOfWidth": [
             4.5,
-            6.0
+            5.5
           ],
-          "notesKo": "마른 풀 사이 부분 은폐 배치."
+          "notesKo": "마른 풀 사이 부분 은폐 배치.",
+          "minScale": 0.585,
+          "maxScale": 0.715,
+          "xn": 0.05,
+          "yn": 0.74,
+          "wn": 0.31,
+          "hn": 0.21,
+          "x": 62,
+          "y": 1385,
+          "w": 387,
+          "h": 393
         },
         {
           "id": "z2-wall-face-right-mid",
@@ -2415,13 +3154,23 @@
           "samplePropIds": [
             "accessory-02-horn-rimmed-glasses",
             "stationery-04-brass-compass",
-            "craft-02-wooden-button"
+            "craft-button-gold-01"
           ],
           "propScalePctOfWidth": [
             4.5,
             5.5
           ],
-          "notesKo": "수직 석면. 기댄 형태(-8~+8도)로."
+          "notesKo": "수직 석면. 기댄 형태(-8~+8도)로.",
+          "minScale": 0.585,
+          "maxScale": 0.715,
+          "xn": 0.65,
+          "yn": 0.46,
+          "wn": 0.3,
+          "hn": 0.2,
+          "x": 811,
+          "y": 861,
+          "w": 374,
+          "h": 374
         },
         {
           "id": "z3-brick-parapet-right-lower",
@@ -2451,13 +3200,23 @@
           "samplePropIds": [
             "daily-01-wooden-hanger",
             "retro-02-cassette-tape",
-            "puzzle-04-domino-tile"
+            "game-domino-01"
           ],
           "propScalePctOfWidth": [
             4.5,
-            6.0
+            5.5
           ],
-          "notesKo": "벽돌 줄눈 사이 턱. 벽돌 패턴을 가리지 않게."
+          "notesKo": "벽돌 줄눈 사이 턱. 벽돌 패턴을 가리지 않게.",
+          "minScale": 0.585,
+          "maxScale": 0.715,
+          "xn": 0.65,
+          "yn": 0.69,
+          "wn": 0.3,
+          "hn": 0.22,
+          "x": 811,
+          "y": 1292,
+          "w": 374,
+          "h": 412
         },
         {
           "id": "z4-wall-base-left-mid",
@@ -2486,14 +3245,24 @@
           ],
           "samplePropIds": [
             "kitchen-01-cast-iron-kettle",
-            "table-05-kitchen-timer",
-            "study-03-mini-globe"
+            "tableware-fork-01",
+            "office-globe-mini-01"
           ],
           "propScalePctOfWidth": [
             4.5,
             5.5
           ],
-          "notesKo": "기단석 위. 성벽 하단을 가리지 않게."
+          "notesKo": "기단석 위. 성벽 하단을 가리지 않게.",
+          "minScale": 0.585,
+          "maxScale": 0.715,
+          "xn": 0.07,
+          "yn": 0.5,
+          "wn": 0.25,
+          "hn": 0.18,
+          "x": 87,
+          "y": 936,
+          "w": 312,
+          "h": 337
         },
         {
           "id": "z5-stone-step-center-lower",
@@ -2523,13 +3292,23 @@
           "samplePropIds": [
             "sports-01-badminton-shuttlecock",
             "toy-01-wooden-spinning-top",
-            "bath-02-yellow-comb"
+            "bath-comb-wood-01"
           ],
           "propScalePctOfWidth": [
             4.5,
             5.5
           ],
-          "notesKo": "석계단 위. 뒤로 갈수록 작게."
+          "notesKo": "석계단 위. 뒤로 갈수록 작게.",
+          "minScale": 0.585,
+          "maxScale": 0.715,
+          "xn": 0.37,
+          "yn": 0.79,
+          "wn": 0.25,
+          "hn": 0.16,
+          "x": 462,
+          "y": 1479,
+          "w": 312,
+          "h": 300
         },
         {
           "id": "z6-wall-ledge-center-mid",
@@ -2557,15 +3336,65 @@
             "electronics_gadget"
           ],
           "samplePropIds": [
-            "food-02-pink-macaron",
-            "season-04-gold-star-ornament",
-            "tech-03-mini-drone"
+            "food-macaron-berry-01",
+            "season-bell-gold-01",
+            "tech-alarm-clock-red-01"
           ],
           "propScalePctOfWidth": [
             4.0,
             5.5
           ],
-          "notesKo": "석재 선반. 석벽 질감 유지."
+          "notesKo": "석재 선반. 석벽 질감 유지.",
+          "minScale": 0.52,
+          "maxScale": 0.715,
+          "xn": 0.36,
+          "yn": 0.56,
+          "wn": 0.25,
+          "hn": 0.16,
+          "x": 449,
+          "y": 1048,
+          "w": 312,
+          "h": 300
+        },
+        {
+          "id": "z7-center-stone-terrace",
+          "labelKo": "성벽 앞 중앙 석재 터",
+          "labelEn": "stone terrace before fortress wall, center",
+          "rectNorm": [
+            340,
+            420,
+            300,
+            130
+          ],
+          "surfaceKo": "화강암 성벽 앞 판석",
+          "toneHex": "#A69C8B",
+          "light": "sunlit",
+          "recommendedCategories": [
+            "retro",
+            "office_study",
+            "bath_beauty"
+          ],
+          "samplePropIds": [
+            "retro-03-pocket-watch",
+            "office-globe-mini-01",
+            "bath-comb-wood-01"
+          ],
+          "propScalePctOfWidth": [
+            4.0,
+            5.5
+          ],
+          "notesKo": "성벽 그늘 경계의 평평한 판석 터. 세로로 선 소품보다 눕힌 소품이 자연스럽다.",
+          "minScale": 0.52,
+          "maxScale": 0.715,
+          "xn": 0.34,
+          "yn": 0.42,
+          "wn": 0.3,
+          "hn": 0.13,
+          "x": 424,
+          "y": 786,
+          "w": 374,
+          "h": 243,
+          "areaPctOfFrame": 3.9
         }
       ],
       "forbiddenZones": [
@@ -2584,7 +3413,15 @@
             1248,
             524
           ],
-          "reasonKo": "부양 불가"
+          "reasonKo": "부양 불가",
+          "xn": 0.0,
+          "yn": 0.0,
+          "wn": 1.0,
+          "hn": 0.28,
+          "x": 0,
+          "y": 0,
+          "w": 1248,
+          "h": 524
         },
         {
           "id": "f2-pavilion",
@@ -2601,7 +3438,15 @@
             998,
             749
           ],
-          "reasonKo": "랜드마크 실루엣·현판 보존"
+          "reasonKo": "랜드마크 실루엣·현판 보존",
+          "xn": 0.2,
+          "yn": 0.1,
+          "wn": 0.6,
+          "hn": 0.3,
+          "x": 250,
+          "y": 187,
+          "w": 749,
+          "h": 562
         },
         {
           "id": "f3-pine-canopy",
@@ -2618,7 +3463,15 @@
             1248,
             711
           ],
-          "reasonKo": "수관 형태 보존"
+          "reasonKo": "수관 형태 보존",
+          "xn": 0.7,
+          "yn": 0.06,
+          "wn": 0.3,
+          "hn": 0.32,
+          "x": 874,
+          "y": 112,
+          "w": 374,
+          "h": 599
         },
         {
           "id": "f4-gate-opening",
@@ -2635,7 +3488,15 @@
             736,
             1460
           ],
-          "reasonKo": "시선 축 보존"
+          "reasonKo": "시선 축 보존",
+          "xn": 0.39,
+          "yn": 0.72,
+          "wn": 0.2,
+          "hn": 0.06,
+          "x": 487,
+          "y": 1348,
+          "w": 250,
+          "h": 112
         }
       ],
       "toneMatchGuide": {
@@ -2645,7 +3506,7 @@
         ],
         "pop": [
           "빨간 보온병·파란 소품은 마른 잔디에서 강한 대비",
-          "노란 빗·주황 소품은 벽돌 여장에서 눈에 띔"
+          "노란 포스티잇·주황 불가사리는 벽돌 여장에서 눈에 띔"
         ],
         "avoid": [
           "붉은 벽돌과 비슷한 붉은 갈색 소품은 여장 위에서 위장되므로 고난도에 권장"
@@ -2653,10 +3514,48 @@
       },
       "zonesJsonFile": "assets/playground/hidden-v2/kr-tour-07-suwon-hwaseong/zones.json",
       "imageFiles": {
-        "webp": "assets/playground/hidden-v2/kr-tour-07-suwon-hwaseong/kr-tour-07-suwon-hwaseong-bg.webp",
-        "altWebp": "assets/playground/hidden-v2/kr-tour-07-suwon-hwaseong/kr-tour-07-suwon-hwaseong-bg-alt.webp",
+        "webp": "assets/playground/hidden-v2/kr-tour-07-suwon-hwaseong/bg-01.webp",
+        "altWebp": "assets/playground/hidden-v2/kr-tour-07-suwon-hwaseong/bg-02.webp",
+        "variantWebp": [
+          "assets/playground/hidden-v2/kr-tour-07-suwon-hwaseong/bg-03.webp",
+          "assets/playground/hidden-v2/kr-tour-07-suwon-hwaseong/bg-04.webp"
+        ],
+        "legacyMainWebp": "assets/playground/hidden-v2/kr-tour-07-suwon-hwaseong/kr-tour-07-suwon-hwaseong-bg.webp",
+        "legacyAltWebp": "assets/playground/hidden-v2/kr-tour-07-suwon-hwaseong/kr-tour-07-suwon-hwaseong-bg-alt.webp",
         "metaJson": "data/dpick-hidden-v2-kr-tour-07-suwon-hwaseong-bg-20270102.json"
-      }
+      },
+      "backgrounds": [
+        {
+          "key": "bg-01",
+          "file": "bg-01.webp",
+          "role": "primary",
+          "promptSource": "musePrompt.prompt",
+          "lightDirection": "upper-left"
+        },
+        {
+          "key": "bg-02",
+          "file": "bg-02.webp",
+          "role": "alt",
+          "promptSource": "musePrompt.altPrompt",
+          "lightDirection": "upper-left"
+        },
+        {
+          "key": "bg-03",
+          "file": "bg-03.webp",
+          "role": "variant-2",
+          "promptSource": "musePrompt.altPrompt (different seed/time)",
+          "lightDirection": "upper-left"
+        },
+        {
+          "key": "bg-04",
+          "file": "bg-04.webp",
+          "role": "variant-3",
+          "promptSource": "musePrompt.altPrompt (different seed/time)",
+          "lightDirection": "upper-left"
+        }
+      ],
+      "zonesJsonSchemaVersion": "dpick-hidden-bg-zones/2.0",
+      "backgroundsNoteKo": "각 배경 생성 후 safePlacementZones/forbiddenZones 템플릿을 결과에 맞춰 재확인하고 backgrounds[]에 기록한다."
     },
     {
       "stage": 8,
@@ -2673,7 +3572,8 @@
         "level": 8,
         "targetCount": 6,
         "maxPropLongAxisPctOfWidth": 5.5,
-        "minSeparationPct": 9
+        "minSeparationPct": 9,
+        "minPropLongAxisPctOfWidth": 3.0
       },
       "shot": {
         "cameraPositionKo": "넓은 마당에서 초가집과 느티나무를 바라보는 눈높이 세로 구도",
@@ -2699,7 +3599,7 @@
       "musePrompt": {
         "prompt": "Ultra-photorealistic editorial travel photograph, vertical portrait composition 2:3 (final 1248 x 1872), captured on a full-frame DSLR with a 35mm lens at f/5.6, ISO 100, natural daylight only, tack-sharp edge to edge, deep realistic shadow detail, true-to-life color science, subtle fine film grain, magazine-quality framing. Hahoe Folk Village in Andong, traditional thatched-roof houses with thick golden straw roofs and pale earth-and-plaster walls, wide sandy yard in the foreground, earthenware jars on a stone platform, a low granite wall and a huge old zelkova tree at the right edge, distant river bend and low hills behind. Soft golden late-afternoon sunlight from the upper left, long gentle shadows on the sand. Vertical 2:3 portrait composition, no people near the camera, no signs, no lettering on any gate or plaque. Extremely dense 3-4x texture in individual straw bundles, woven roof edges, sand ripples, clay jars, stone blocks and tree bark; clean foreground sand with no loose objects.",
         "negativePrompt": "illustration, painting, anime, cartoon, watercolor, sketch, 3D render, CGI, digital art, over-processed HDR, oversaturated colors, blurry, out of focus, low resolution, motion blur, distorted architecture, warped straight lines, melted details, oversmooth plastic textures, text, letters, numbers, Korean hangul, hanja, signage, signboards, plaques, banners, labels, logos, brand marks, watermarks, signatures, license plates, UI elements, timestamps, close-up faces, portraits, recognizable people, children, foreground tourists, selfies, floating objects, cutout stickers, collage, heavy vignette, excessive lens flare, tilted horizon, borders, frames, split screen, duplicate objects",
-        "altPrompt": "Ultra-photorealistic editorial travel photograph, vertical portrait composition 2:3 (final 1248 x 1872), captured on a full-frame DSLR with a 35mm lens at f/5.6, ISO 100, natural daylight only, tack-sharp edge to edge, deep realistic shadow detail, true-to-life color science, subtle fine film grain, magazine-quality framing. Same village yard in hazy morning light from the right with mist near the river, same clean-plate and no-text rules, vertical 2:3.",
+        "altPrompt": "Ultra-photorealistic editorial travel photograph, vertical portrait composition 2:3 (final 1248 x 1872), captured on a full-frame DSLR with a 35mm lens at f/5.6, ISO 100, natural daylight only, tack-sharp edge to edge, deep realistic shadow detail, true-to-life color science, subtle fine film grain, magazine-quality framing. Hahoe Folk Village yard in hazy morning light from the right with thin mist near the river: the thatched-roof house and its earthen walls as the clear landmark in the upper-middle, a great old zelkova tree canopy on the right, a sandy yard, a jar platform and a wooden veranda in the foreground. All plaques, doors and signs are blank with no lettering, no text, no logos and no watermarks. No close-up faces and no people near the camera — at most one tiny distant figure from behind far across the yard. Extremely dense 3-4x detail in thatch strands, mud wall texture, tree bark, jar glazes and sand ripples; clean foreground sand with no loose objects. Vertical 2:3 portrait.",
         "altNegativePrompt": "illustration, painting, anime, cartoon, watercolor, sketch, 3D render, CGI, digital art, over-processed HDR, oversaturated colors, blurry, out of focus, low resolution, motion blur, distorted architecture, warped straight lines, melted details, oversmooth plastic textures, text, letters, numbers, Korean hangul, hanja, signage, signboards, plaques, banners, labels, logos, brand marks, watermarks, signatures, license plates, UI elements, timestamps, close-up faces, portraits, recognizable people, children, foreground tourists, selfies, floating objects, cutout stickers, collage, heavy vignette, excessive lens flare, tilted horizon, borders, frames, split screen, duplicate objects"
       },
       "densityBoosters": [
@@ -2748,9 +3648,19 @@
           ],
           "propScalePctOfWidth": [
             4.5,
-            6.0
+            5.5
           ],
-          "notesKo": "모래 위 부드러운 접지 그림자. 소품이 살짝 묻힌 듯."
+          "notesKo": "모래 위 부드러운 접지 그림자. 소품이 살짝 묻힌 듯.",
+          "minScale": 0.585,
+          "maxScale": 0.715,
+          "xn": 0.05,
+          "yn": 0.7,
+          "wn": 0.33,
+          "hn": 0.24,
+          "x": 62,
+          "y": 1310,
+          "w": 412,
+          "h": 449
         },
         {
           "id": "z2-stone-wall-right-mid",
@@ -2779,14 +3689,24 @@
           ],
           "samplePropIds": [
             "stationery-05-wood-clipboard",
-            "craft-04-thimble",
+            "craft-thimble-brass-01",
             "accessory-01-pearl-brooch"
           ],
           "propScalePctOfWidth": [
             4.0,
             5.5
           ],
-          "notesKo": "돌담 기단 턱. 작은 소품 위주."
+          "notesKo": "돌담 기단 턱. 작은 소품 위주.",
+          "minScale": 0.52,
+          "maxScale": 0.715,
+          "xn": 0.65,
+          "yn": 0.5,
+          "wn": 0.3,
+          "hn": 0.18,
+          "x": 811,
+          "y": 936,
+          "w": 374,
+          "h": 337
         },
         {
           "id": "z3-jar-platform-right-lower",
@@ -2815,14 +3735,24 @@
           ],
           "samplePropIds": [
             "kitchen-02-wood-whisk",
-            "table-02-wooden-cutting-board",
-            "food-05-banana"
+            "tableware-plate-blue-01",
+            "food-banana-01"
           ],
           "propScalePctOfWidth": [
             4.5,
-            6.0
+            5.5
           ],
-          "notesKo": "장독 사이 빈 돌단. 장독을 가리지 않게."
+          "notesKo": "장독 사이 빈 돌단. 장독을 가리지 않게.",
+          "minScale": 0.585,
+          "maxScale": 0.715,
+          "xn": 0.65,
+          "yn": 0.71,
+          "wn": 0.3,
+          "hn": 0.21,
+          "x": 811,
+          "y": 1329,
+          "w": 374,
+          "h": 393
         },
         {
           "id": "z4-veranda-left-mid",
@@ -2852,13 +3782,23 @@
           "samplePropIds": [
             "instrument-02-ukulele",
             "retro-05-rotary-telephone",
-            "puzzle-03-chess-knight"
+            "game-chess-knight-01"
           ],
           "propScalePctOfWidth": [
             4.5,
-            6.0
+            5.5
           ],
-          "notesKo": "처마 그늘 아래 툇마루. 작은 소품 위주."
+          "notesKo": "처마 그늘 아래 툇마루. 작은 소품 위주.",
+          "minScale": 0.585,
+          "maxScale": 0.715,
+          "xn": 0.07,
+          "yn": 0.48,
+          "wn": 0.25,
+          "hn": 0.19,
+          "x": 87,
+          "y": 899,
+          "w": 312,
+          "h": 356
         },
         {
           "id": "z5-gate-step-center-mid",
@@ -2886,15 +3826,25 @@
             "seasonal_memorial"
           ],
           "samplePropIds": [
-            "bath-04-glass-perfume-bottle",
-            "study-02-magnet-clip",
-            "season-03-white-origami-crane"
+            "bath-perfume-bottle-01",
+            "office-binder-clip-01",
+            "season-paper-crane-01"
           ],
           "propScalePctOfWidth": [
             4.0,
             5.5
           ],
-          "notesKo": "문턱 위 좁은 면. 문짝을 가리지 않게."
+          "notesKo": "문턱 위 좁은 면. 문짝을 가리지 않게.",
+          "minScale": 0.52,
+          "maxScale": 0.715,
+          "xn": 0.36,
+          "yn": 0.52,
+          "wn": 0.24,
+          "hn": 0.12,
+          "x": 449,
+          "y": 973,
+          "w": 300,
+          "h": 225
         },
         {
           "id": "z6-sandy-path-center-lower",
@@ -2923,14 +3873,64 @@
           ],
           "samplePropIds": [
             "camping-05-brass-whistle",
-            "tech-01-earbuds-case",
-            "nature-04-maple-leaf"
+            "tech-earbuds-case-01",
+            "nature-feather-blue-01"
           ],
           "propScalePctOfWidth": [
             4.0,
             5.5
           ],
-          "notesKo": "흙길 가운데 홈. 뒤로 갈수록 작게."
+          "notesKo": "흙길 가운데 홈. 뒤로 갈수록 작게.",
+          "minScale": 0.52,
+          "maxScale": 0.715,
+          "xn": 0.38,
+          "yn": 0.75,
+          "wn": 0.24,
+          "hn": 0.16,
+          "x": 474,
+          "y": 1404,
+          "w": 300,
+          "h": 300
+        },
+        {
+          "id": "z7-center-plaster-wall-base",
+          "labelKo": "흙벽 하단 중앙",
+          "labelEn": "lower mud-plaster wall, center",
+          "rectNorm": [
+            340,
+            340,
+            300,
+            170
+          ],
+          "surfaceKo": "흙벽·회벽 하단",
+          "toneHex": "#B8A98C",
+          "light": "shade",
+          "recommendedCategories": [
+            "stationery",
+            "instrument",
+            "food_dessert"
+          ],
+          "samplePropIds": [
+            "stationery-02-feather-fountain-pen",
+            "instrument-05-maracas",
+            "food-banana-01"
+          ],
+          "propScalePctOfWidth": [
+            4.0,
+            5.5
+          ],
+          "notesKo": "초가 아래 흙벽 하단의 그늘진 벽면. 배경 질감에 묻히는 낮은 채도 소품 권장.",
+          "minScale": 0.52,
+          "maxScale": 0.715,
+          "xn": 0.34,
+          "yn": 0.34,
+          "wn": 0.3,
+          "hn": 0.17,
+          "x": 424,
+          "y": 636,
+          "w": 374,
+          "h": 318,
+          "areaPctOfFrame": 5.1
         }
       ],
       "forbiddenZones": [
@@ -2949,7 +3949,15 @@
             1248,
             524
           ],
-          "reasonKo": "부양 불가·원경 보존"
+          "reasonKo": "부양 불가·원경 보존",
+          "xn": 0.0,
+          "yn": 0.0,
+          "wn": 1.0,
+          "hn": 0.28,
+          "x": 0,
+          "y": 0,
+          "w": 1248,
+          "h": 524
         },
         {
           "id": "f2-thatch-roof",
@@ -2966,7 +3974,15 @@
             998,
             599
           ],
-          "reasonKo": "랜드마크 형태 보존"
+          "reasonKo": "랜드마크 형태 보존",
+          "xn": 0.2,
+          "yn": 0.1,
+          "wn": 0.6,
+          "hn": 0.22,
+          "x": 250,
+          "y": 187,
+          "w": 749,
+          "h": 412
         },
         {
           "id": "f3-zelkova-tree",
@@ -2983,7 +3999,15 @@
             1248,
             749
           ],
-          "reasonKo": "고목 형태 보존"
+          "reasonKo": "고목 형태 보존",
+          "xn": 0.7,
+          "yn": 0.06,
+          "wn": 0.3,
+          "hn": 0.34,
+          "x": 874,
+          "y": 112,
+          "w": 374,
+          "h": 636
         },
         {
           "id": "f4-center-walkway",
@@ -3000,7 +4024,15 @@
             774,
             1404
           ],
-          "reasonKo": "시선 축 보존"
+          "reasonKo": "시선 축 보존",
+          "xn": 0.38,
+          "yn": 0.65,
+          "wn": 0.24,
+          "hn": 0.1,
+          "x": 474,
+          "y": 1217,
+          "w": 300,
+          "h": 187
         }
       ],
       "toneMatchGuide": {
@@ -3009,8 +4041,8 @@
           "회색 소품은 돌담에서 위장"
         ],
         "pop": [
-          "파란 리본 상자·빨간 소품은 모래 마당에서 강한 대비",
-          "흰 종이학은 흙벽 앞에서 은은하게"
+          "빨간 선물상자·빨간 소품은 모래 마당에서 강한 대비",
+          "분홍 마카롱은 흙벽 앞에서 은은하게"
         ],
         "avoid": [
           "모래색과 같은 베이지 소품은 모래 마당 한가운데에서 과도하게 위장"
@@ -3018,10 +4050,48 @@
       },
       "zonesJsonFile": "assets/playground/hidden-v2/kr-tour-08-hahoe/zones.json",
       "imageFiles": {
-        "webp": "assets/playground/hidden-v2/kr-tour-08-hahoe/kr-tour-08-hahoe-bg.webp",
-        "altWebp": "assets/playground/hidden-v2/kr-tour-08-hahoe/kr-tour-08-hahoe-bg-alt.webp",
+        "webp": "assets/playground/hidden-v2/kr-tour-08-hahoe/bg-01.webp",
+        "altWebp": "assets/playground/hidden-v2/kr-tour-08-hahoe/bg-02.webp",
+        "variantWebp": [
+          "assets/playground/hidden-v2/kr-tour-08-hahoe/bg-03.webp",
+          "assets/playground/hidden-v2/kr-tour-08-hahoe/bg-04.webp"
+        ],
+        "legacyMainWebp": "assets/playground/hidden-v2/kr-tour-08-hahoe/kr-tour-08-hahoe-bg.webp",
+        "legacyAltWebp": "assets/playground/hidden-v2/kr-tour-08-hahoe/kr-tour-08-hahoe-bg-alt.webp",
         "metaJson": "data/dpick-hidden-v2-kr-tour-08-hahoe-bg-20270102.json"
-      }
+      },
+      "backgrounds": [
+        {
+          "key": "bg-01",
+          "file": "bg-01.webp",
+          "role": "primary",
+          "promptSource": "musePrompt.prompt",
+          "lightDirection": "upper-left"
+        },
+        {
+          "key": "bg-02",
+          "file": "bg-02.webp",
+          "role": "alt",
+          "promptSource": "musePrompt.altPrompt",
+          "lightDirection": "upper-left"
+        },
+        {
+          "key": "bg-03",
+          "file": "bg-03.webp",
+          "role": "variant-2",
+          "promptSource": "musePrompt.altPrompt (different seed/time)",
+          "lightDirection": "upper-left"
+        },
+        {
+          "key": "bg-04",
+          "file": "bg-04.webp",
+          "role": "variant-3",
+          "promptSource": "musePrompt.altPrompt (different seed/time)",
+          "lightDirection": "upper-left"
+        }
+      ],
+      "zonesJsonSchemaVersion": "dpick-hidden-bg-zones/2.0",
+      "backgroundsNoteKo": "각 배경 생성 후 safePlacementZones/forbiddenZones 템플릿을 결과에 맞춰 재확인하고 backgrounds[]에 기록한다."
     },
     {
       "stage": 9,
@@ -3038,7 +4108,8 @@
         "level": 9,
         "targetCount": 7,
         "maxPropLongAxisPctOfWidth": 5.0,
-        "minSeparationPct": 8
+        "minSeparationPct": 8,
+        "minPropLongAxisPctOfWidth": 3.0
       },
       "shot": {
         "cameraPositionKo": "섬 안쪽 산책로에서 바다 쪽으로 트인 지점, 눈높이 세로 구도",
@@ -3062,9 +4133,9 @@
         "dominantKo": "나무 데크 갈색, 동백 짙은 초록과 빨간 꽃, 회색 바위, 푸른 바다"
       },
       "musePrompt": {
-        "prompt": "Ultra-photorealistic editorial travel photograph, vertical portrait composition 2:3 (final 1248 x 1872), captured on a full-frame DSLR with a 35mm lens at f/5.6, ISO 100, natural daylight only, tack-sharp edge to edge, deep realistic shadow detail, true-to-life color science, subtle fine film grain, magazine-quality framing. Odongdo Island in Yeosu, a weathered wooden boardwalk leading through a dense evergreen camellia grove with scattered red blossoms, a rocky shore and calm blue sea opening on the right, stone steps on the left, two tiny distant marine cable-car cabins crossing the pale sky far away. Bright clear morning sunlight from the upper left filtering through the leaves, dappled shadows on the boardwalk. Vertical 2:3 portrait composition, no people near the camera, no signage, no lettering. Extremely dense 3-4x texture in boardwalk planks and nails, camellia leaf gloss, rock surfaces, sea sparkle and cushion moss; clean foreground boardwalk with no loose objects.",
+        "prompt": "Ultra-photorealistic editorial travel photograph, vertical portrait composition 2:3 (final 1248 x 1872), captured on a full-frame DSLR with a 35mm lens at f/5.6, ISO 100, natural daylight only, tack-sharp edge to edge, deep realistic shadow detail, true-to-life color science, subtle fine film grain, magazine-quality framing. Odongdo Island in Yeosu: the Yeosu Marine Cable Car is the clear landmark — large white-and-blue gondola cabins with red accent stripes, fully visible mid-size on taut steel cables crossing the upper third of the frame from a tall lattice pylon on the left ridge toward the island station, all cabins plain with no lettering or logos. Below, a weathered wooden boardwalk leads through a dense evergreen camellia grove with red blossoms, stone steps on the left, a rocky shore and calm blue sea opening on the right. Bright clear morning sunlight from the upper left filtering through leaves, dappled shadows on the boardwalk. No people near the camera, no close-up faces; no signage, no lettering anywhere. Extremely dense 3-4x texture in boardwalk planks and nails, camellia leaf gloss, rock surfaces, sea sparkle and cushion moss; clean foreground boardwalk with no loose objects. Vertical 2:3 portrait.",
         "negativePrompt": "illustration, painting, anime, cartoon, watercolor, sketch, 3D render, CGI, digital art, over-processed HDR, oversaturated colors, blurry, out of focus, low resolution, motion blur, distorted architecture, warped straight lines, melted details, oversmooth plastic textures, text, letters, numbers, Korean hangul, hanja, signage, signboards, plaques, banners, labels, logos, brand marks, watermarks, signatures, license plates, UI elements, timestamps, close-up faces, portraits, recognizable people, children, foreground tourists, selfies, floating objects, cutout stickers, collage, heavy vignette, excessive lens flare, tilted horizon, borders, frames, split screen, duplicate objects",
-        "altPrompt": "Ultra-photorealistic editorial travel photograph, vertical portrait composition 2:3 (final 1248 x 1872), captured on a full-frame DSLR with a 35mm lens at f/5.6, ISO 100, natural daylight only, tack-sharp edge to edge, deep realistic shadow detail, true-to-life color science, subtle fine film grain, magazine-quality framing. Same island path in soft overcast light with misty sea and wet boardwalk, same clean-plate and no-text rules, vertical 2:3.",
+        "altPrompt": "Ultra-photorealistic editorial travel photograph, vertical portrait composition 2:3 (final 1248 x 1872), captured on a full-frame DSLR with a 35mm lens at f/5.6, ISO 100, natural daylight only, tack-sharp edge to edge, deep realistic shadow detail, true-to-life color science, subtle fine film grain, magazine-quality framing. Odongdo Island path in soft overcast light with a misty sea and wet boardwalk: the Yeosu Marine Cable Car gondola cabins, large and clearly visible mid-size on taut steel cables crossing the upper third of the frame below a tall lattice pylon, camellia grove and rocky shore beside the wooden boardwalk, plain cabins with no lettering or logos. No lettering, no text, no signage, no logos and no watermarks anywhere. No close-up faces and no people near the camera — at most one tiny distant silhouette from behind far along the path. Extremely dense 3-4x detail in wet deck planks, camellia leaves, rock moss and seawater sheen; clean foreground boardwalk with no loose objects. Vertical 2:3 portrait.",
         "altNegativePrompt": "illustration, painting, anime, cartoon, watercolor, sketch, 3D render, CGI, digital art, over-processed HDR, oversaturated colors, blurry, out of focus, low resolution, motion blur, distorted architecture, warped straight lines, melted details, oversmooth plastic textures, text, letters, numbers, Korean hangul, hanja, signage, signboards, plaques, banners, labels, logos, brand marks, watermarks, signatures, license plates, UI elements, timestamps, close-up faces, portraits, recognizable people, children, foreground tourists, selfies, floating objects, cutout stickers, collage, heavy vignette, excessive lens flare, tilted horizon, borders, frames, split screen, duplicate objects"
       },
       "densityBoosters": [
@@ -3077,7 +4148,7 @@
       "decoyEnvironmentElements": [
         "데크 난간 볼트",
         "바위 틈 조약돌",
-        "동백 꽃잎 떨어진 것",
+        "갯바위 표면 지의류 반점",
         "이끼 낀 돌"
       ],
       "safePlacementZones": [
@@ -3107,15 +4178,25 @@
             "food_dessert"
           ],
           "samplePropIds": [
-            "travel-03-mini-life-ring",
+            "travel-binoculars-black-01",
             "daily-03-purple-folding-umbrella",
-            "food-04-cupcake"
+            "food-donut-pink-01"
           ],
           "propScalePctOfWidth": [
             4.0,
             5.0
           ],
-          "notesKo": "데크 판자 결 방향에 맞춤."
+          "notesKo": "데크 판자 결 방향에 맞춤.",
+          "minScale": 0.52,
+          "maxScale": 0.65,
+          "xn": 0.05,
+          "yn": 0.72,
+          "wn": 0.33,
+          "hn": 0.22,
+          "x": 62,
+          "y": 1348,
+          "w": 412,
+          "h": 412
         },
         {
           "id": "z2-stone-steps-left-mid",
@@ -3145,13 +4226,23 @@
           "samplePropIds": [
             "accessory-03-leather-wristwatch",
             "stationery-03-yellow-tape-measure",
-            "craft-01-red-thread-spool"
+            "craft-spool-red-01"
           ],
           "propScalePctOfWidth": [
             4.0,
             5.0
           ],
-          "notesKo": "계단 단 위. 수평선 유지."
+          "notesKo": "계단 단 위. 수평선 유지.",
+          "minScale": 0.52,
+          "maxScale": 0.65,
+          "xn": 0.07,
+          "yn": 0.48,
+          "wn": 0.25,
+          "hn": 0.2,
+          "x": 87,
+          "y": 899,
+          "w": 312,
+          "h": 374
         },
         {
           "id": "z3-rock-right-lower",
@@ -3187,7 +4278,17 @@
             4.0,
             5.0
           ],
-          "notesKo": "바위 평평한 윗면. 이끼 낀 면은 피함."
+          "notesKo": "바위 평평한 윗면. 이끼 낀 면은 피함.",
+          "minScale": 0.52,
+          "maxScale": 0.65,
+          "xn": 0.65,
+          "yn": 0.72,
+          "wn": 0.3,
+          "hn": 0.2,
+          "x": 811,
+          "y": 1348,
+          "w": 374,
+          "h": 374
         },
         {
           "id": "z4-wooden-railing-right-mid",
@@ -3217,13 +4318,23 @@
           "samplePropIds": [
             "instrument-03-silver-flute",
             "retro-02-cassette-tape",
-            "study-01-eraser"
+            "office-paperclip-red-01"
           ],
           "propScalePctOfWidth": [
             3.5,
             5.0
           ],
-          "notesKo": "난간 상판 좁음. 아주 작은 소품만."
+          "notesKo": "난간 상판 좁음. 아주 작은 소품만.",
+          "minScale": 0.455,
+          "maxScale": 0.65,
+          "xn": 0.66,
+          "yn": 0.51,
+          "wn": 0.29,
+          "hn": 0.18,
+          "x": 824,
+          "y": 955,
+          "w": 362,
+          "h": 337
         },
         {
           "id": "z5-camellia-bush-base-center",
@@ -3251,15 +4362,25 @@
             "bath_beauty"
           ],
           "samplePropIds": [
-            "nature-04-maple-leaf",
-            "season-05-heart-padlock",
-            "bath-04-glass-perfume-bottle"
+            "nature-feather-blue-01",
+            "season-snowglobe-01",
+            "bath-perfume-bottle-01"
           ],
           "propScalePctOfWidth": [
             4.0,
             5.0
           ],
-          "notesKo": "나무 아래 낙엽 사이 부분 은폐."
+          "notesKo": "나무 아래 낙엽 사이 부분 은폐.",
+          "minScale": 0.52,
+          "maxScale": 0.65,
+          "xn": 0.385,
+          "yn": 0.69,
+          "wn": 0.235,
+          "hn": 0.19,
+          "x": 480,
+          "y": 1292,
+          "w": 293,
+          "h": 356
         },
         {
           "id": "z6-stone-path-center-mid",
@@ -3287,15 +4408,25 @@
             "board_puzzle"
           ],
           "samplePropIds": [
-            "table-05-kitchen-timer",
-            "tech-05-power-bank",
-            "puzzle-05-jigsaw-piece"
+            "tableware-fork-01",
+            "tech-usb-drive-01",
+            "game-playing-card-01"
           ],
           "propScalePctOfWidth": [
             3.5,
             5.0
           ],
-          "notesKo": "산책로 바닥. 데크와 겹치지 않게."
+          "notesKo": "산책로 바닥. 데크와 겹치지 않게.",
+          "minScale": 0.455,
+          "maxScale": 0.65,
+          "xn": 0.37,
+          "yn": 0.52,
+          "wn": 0.25,
+          "hn": 0.14,
+          "x": 462,
+          "y": 973,
+          "w": 312,
+          "h": 262
         },
         {
           "id": "z7-shore-edge-lower-center",
@@ -3323,15 +4454,65 @@
             "toy"
           ],
           "samplePropIds": [
-            "craft-03-blue-scissors",
-            "food-05-banana",
+            "craft-safety-pin-01",
+            "food-banana-01",
             "toy-02-red-toy-train"
           ],
           "propScalePctOfWidth": [
             3.5,
             4.5
           ],
-          "notesKo": "화면 맨 아래 좁은 바위 턱. 아주 작은 소품만."
+          "notesKo": "화면 맨 아래 좁은 바위 턱. 아주 작은 소품만.",
+          "minScale": 0.455,
+          "maxScale": 0.585,
+          "xn": 0.385,
+          "yn": 0.89,
+          "wn": 0.235,
+          "hn": 0.07,
+          "x": 480,
+          "y": 1666,
+          "w": 293,
+          "h": 131
+        },
+        {
+          "id": "z8-eye-level-stone-ledge-center-upper",
+          "labelKo": "중앙 상단 난간 아래 석재 턱",
+          "labelEn": "stone ledge under railing, center upper",
+          "rectNorm": [
+            430,
+            430,
+            220,
+            80
+          ],
+          "surfaceKo": "화강암 난간 하부 턱",
+          "toneHex": "#8C877B",
+          "light": "soft",
+          "recommendedCategories": [
+            "retro",
+            "instrument",
+            "office_study"
+          ],
+          "samplePropIds": [
+            "retro-02-cassette-tape",
+            "instrument-03-silver-flute",
+            "office-binder-clip-01"
+          ],
+          "propScalePctOfWidth": [
+            3.5,
+            5.0
+          ],
+          "notesKo": "해상케이블카 동선 아래, 난간이 걸린 낮은 석재 턱. 여유 존 1곳으로 사용.",
+          "minScale": 0.455,
+          "maxScale": 0.65,
+          "xn": 0.43,
+          "yn": 0.43,
+          "wn": 0.22,
+          "hn": 0.08,
+          "x": 537,
+          "y": 805,
+          "w": 275,
+          "h": 150,
+          "areaPctOfFrame": 1.76
         }
       ],
       "forbiddenZones": [
@@ -3350,7 +4531,15 @@
             1248,
             562
           ],
-          "reasonKo": "부양 불가·케이블카 원경 보존"
+          "reasonKo": "부양 불가·케이블카 원경 보존",
+          "xn": 0.0,
+          "yn": 0.0,
+          "wn": 1.0,
+          "hn": 0.3,
+          "x": 0,
+          "y": 0,
+          "w": 1248,
+          "h": 562
         },
         {
           "id": "f2-ocean-horizon",
@@ -3367,7 +4556,15 @@
             1248,
             786
           ],
-          "reasonKo": "수평선·수면 반사 보존"
+          "reasonKo": "수평선·수면 반사 보존",
+          "xn": 0.0,
+          "yn": 0.3,
+          "wn": 1.0,
+          "hn": 0.12,
+          "x": 0,
+          "y": 562,
+          "w": 1248,
+          "h": 225
         },
         {
           "id": "f3-camellia-canopy",
@@ -3384,7 +4581,15 @@
             524,
             805
           ],
-          "reasonKo": "수관·꽃 보존"
+          "reasonKo": "수관·꽃 보존",
+          "xn": 0.06,
+          "yn": 0.15,
+          "wn": 0.36,
+          "hn": 0.28,
+          "x": 75,
+          "y": 281,
+          "w": 449,
+          "h": 524
         }
       ],
       "toneMatchGuide": {
@@ -3403,10 +4608,48 @@
       },
       "zonesJsonFile": "assets/playground/hidden-v2/kr-tour-09-odongdo/zones.json",
       "imageFiles": {
-        "webp": "assets/playground/hidden-v2/kr-tour-09-odongdo/kr-tour-09-odongdo-bg.webp",
-        "altWebp": "assets/playground/hidden-v2/kr-tour-09-odongdo/kr-tour-09-odongdo-bg-alt.webp",
+        "webp": "assets/playground/hidden-v2/kr-tour-09-odongdo/bg-01.webp",
+        "altWebp": "assets/playground/hidden-v2/kr-tour-09-odongdo/bg-02.webp",
+        "variantWebp": [
+          "assets/playground/hidden-v2/kr-tour-09-odongdo/bg-03.webp",
+          "assets/playground/hidden-v2/kr-tour-09-odongdo/bg-04.webp"
+        ],
+        "legacyMainWebp": "assets/playground/hidden-v2/kr-tour-09-odongdo/kr-tour-09-odongdo-bg.webp",
+        "legacyAltWebp": "assets/playground/hidden-v2/kr-tour-09-odongdo/kr-tour-09-odongdo-bg-alt.webp",
         "metaJson": "data/dpick-hidden-v2-kr-tour-09-odongdo-bg-20270102.json"
-      }
+      },
+      "backgrounds": [
+        {
+          "key": "bg-01",
+          "file": "bg-01.webp",
+          "role": "primary",
+          "promptSource": "musePrompt.prompt",
+          "lightDirection": "upper-left"
+        },
+        {
+          "key": "bg-02",
+          "file": "bg-02.webp",
+          "role": "alt",
+          "promptSource": "musePrompt.altPrompt",
+          "lightDirection": "upper-left"
+        },
+        {
+          "key": "bg-03",
+          "file": "bg-03.webp",
+          "role": "variant-2",
+          "promptSource": "musePrompt.altPrompt (different seed/time)",
+          "lightDirection": "upper-left"
+        },
+        {
+          "key": "bg-04",
+          "file": "bg-04.webp",
+          "role": "variant-3",
+          "promptSource": "musePrompt.altPrompt (different seed/time)",
+          "lightDirection": "upper-left"
+        }
+      ],
+      "zonesJsonSchemaVersion": "dpick-hidden-bg-zones/2.0",
+      "backgroundsNoteKo": "각 배경 생성 후 safePlacementZones/forbiddenZones 템플릿을 결과에 맞춰 재확인하고 backgrounds[]에 기록한다."
     },
     {
       "stage": 10,
@@ -3423,7 +4666,8 @@
         "level": 10,
         "targetCount": 7,
         "maxPropLongAxisPctOfWidth": 5.0,
-        "minSeparationPct": 8
+        "minSeparationPct": 8,
+        "minPropLongAxisPctOfWidth": 3.0
       },
       "shot": {
         "cameraPositionKo": "탐방로 입구 데크에서 갈대밭 S자 물길을 내려다보는 눈높이 세로 구도",
@@ -3449,7 +4693,7 @@
       "musePrompt": {
         "prompt": "Ultra-photorealistic editorial travel photograph, vertical portrait composition 2:3 (final 1248 x 1872), captured on a full-frame DSLR with a 35mm lens at f/5.6, ISO 100, natural daylight only, tack-sharp edge to edge, deep realistic shadow detail, true-to-life color science, subtle fine film grain, magazine-quality framing. Suncheonman Wetland, an S-shaped weathered wooden boardwalk winding through vast golden reed beds, shallow tidal mudflat and narrow water channels glinting in the late-afternoon sun, distant low hills and a pale clear sky. Golden late-afternoon light from the upper left backlights the reed plumes, long shadows across the boardwalk planks and wooden posts. A few tiny distant birds in flight. Vertical 2:3 portrait composition, no people near the camera, no signage, no information boards, no lettering. Extremely dense 3-4x texture in individual reed stalks and fluffy plumes, weathered boardwalk planks, rope railings, cracked mud and water reflections; clean foreground boardwalk with no loose objects.",
         "negativePrompt": "illustration, painting, anime, cartoon, watercolor, sketch, 3D render, CGI, digital art, over-processed HDR, oversaturated colors, blurry, out of focus, low resolution, motion blur, distorted architecture, warped straight lines, melted details, oversmooth plastic textures, text, letters, numbers, Korean hangul, hanja, signage, signboards, plaques, banners, labels, logos, brand marks, watermarks, signatures, license plates, UI elements, timestamps, close-up faces, portraits, recognizable people, children, foreground tourists, selfies, floating objects, cutout stickers, collage, heavy vignette, excessive lens flare, tilted horizon, borders, frames, split screen, duplicate objects",
-        "altPrompt": "Ultra-photorealistic editorial travel photograph, vertical portrait composition 2:3 (final 1248 x 1872), captured on a full-frame DSLR with a 35mm lens at f/5.6, ISO 100, natural daylight only, tack-sharp edge to edge, deep realistic shadow detail, true-to-life color science, subtle fine film grain, magazine-quality framing. Same wetland at sunrise with soft mist rising from the water channels and pale pink light from the right, same clean-plate and no-text rules, vertical 2:3.",
+        "altPrompt": "Ultra-photorealistic editorial travel photograph, vertical portrait composition 2:3 (final 1248 x 1872), captured on a full-frame DSLR with a 35mm lens at f/5.6, ISO 100, natural daylight only, tack-sharp edge to edge, deep realistic shadow detail, true-to-life color science, subtle fine film grain, magazine-quality framing. Suncheonman Wetland at sunrise with soft mist rising from the water channels and pale pink light from the right: the S-curved wooden boardwalk leading into the reed beds as the clear landmark, golden reed plumes, mudflat edges and shallow water channels in the foreground, distant low hills under a pale sky. No lettering, no text, no signage, no logos and no watermarks anywhere. No close-up faces and no people near the camera — at most one tiny distant figure from behind far on the boardwalk. Extremely dense 3-4x detail in reed stalks, wet wood planks, mudflat ripples and water reflections; clean foreground boardwalk with no loose objects. Vertical 2:3 portrait.",
         "altNegativePrompt": "illustration, painting, anime, cartoon, watercolor, sketch, 3D render, CGI, digital art, over-processed HDR, oversaturated colors, blurry, out of focus, low resolution, motion blur, distorted architecture, warped straight lines, melted details, oversmooth plastic textures, text, letters, numbers, Korean hangul, hanja, signage, signboards, plaques, banners, labels, logos, brand marks, watermarks, signatures, license plates, UI elements, timestamps, close-up faces, portraits, recognizable people, children, foreground tourists, selfies, floating objects, cutout stickers, collage, heavy vignette, excessive lens flare, tilted horizon, borders, frames, split screen, duplicate objects"
       },
       "densityBoosters": [
@@ -3494,13 +4738,23 @@
           "samplePropIds": [
             "daily-05-green-watering-can",
             "camping-04-blue-carabiner",
-            "travel-01-mini-suitcase"
+            "travel-passport-blue-01"
           ],
           "propScalePctOfWidth": [
             3.5,
             5.0
           ],
-          "notesKo": "데크 판자 결 방향."
+          "notesKo": "데크 판자 결 방향.",
+          "minScale": 0.455,
+          "maxScale": 0.65,
+          "xn": 0.05,
+          "yn": 0.72,
+          "wn": 0.33,
+          "hn": 0.21,
+          "x": 62,
+          "y": 1348,
+          "w": 412,
+          "h": 393
         },
         {
           "id": "z2-reed-edge-left-mid",
@@ -3525,18 +4779,29 @@
           "recommendedCategories": [
             "flora_nature",
             "food_dessert",
-            "bath_beauty"
+            "bath_beauty",
+            "sea_travel"
           ],
           "samplePropIds": [
-            "nature-05-seashell",
-            "food-01-croissant",
-            "bath-01-rubber-duck"
+            "travel-seashell-01",
+            "food-croissant-01",
+            "bath-rubber-duck-01"
           ],
           "propScalePctOfWidth": [
             4.0,
             5.0
           ],
-          "notesKo": "갈대 사이 부분 은폐. 줄기 위 부양 금지."
+          "notesKo": "갈대 사이 부분 은폐. 줄기 위 부양 금지.",
+          "minScale": 0.52,
+          "maxScale": 0.65,
+          "xn": 0.07,
+          "yn": 0.48,
+          "wn": 0.26,
+          "hn": 0.2,
+          "x": 87,
+          "y": 899,
+          "w": 324,
+          "h": 374
         },
         {
           "id": "z3-mudflat-right-lower",
@@ -3564,15 +4829,25 @@
             "tool"
           ],
           "samplePropIds": [
-            "travel-05-hourglass",
-            "craft-02-wooden-button",
+            "travel-starfish-orange-01",
+            "craft-button-gold-01",
             "tool-04-spirit-level"
           ],
           "propScalePctOfWidth": [
             3.5,
             5.0
           ],
-          "notesKo": "갯벌 위 접지. 반사 하이라이트 유지."
+          "notesKo": "갯벌 위 접지. 반사 하이라이트 유지.",
+          "minScale": 0.455,
+          "maxScale": 0.65,
+          "xn": 0.65,
+          "yn": 0.73,
+          "wn": 0.3,
+          "hn": 0.19,
+          "x": 811,
+          "y": 1367,
+          "w": 374,
+          "h": 356
         },
         {
           "id": "z4-wooden-railing-right-mid",
@@ -3602,13 +4877,23 @@
           "samplePropIds": [
             "accessory-02-horn-rimmed-glasses",
             "stationery-04-brass-compass",
-            "puzzle-04-domino-tile"
+            "game-domino-01"
           ],
           "propScalePctOfWidth": [
             3.5,
             4.5
           ],
-          "notesKo": "난간 상판 좁음. 작은 소품만."
+          "notesKo": "난간 상판 좁음. 작은 소품만.",
+          "minScale": 0.455,
+          "maxScale": 0.585,
+          "xn": 0.66,
+          "yn": 0.51,
+          "wn": 0.29,
+          "hn": 0.18,
+          "x": 824,
+          "y": 955,
+          "w": 362,
+          "h": 337
         },
         {
           "id": "z5-boardwalk-landing-center",
@@ -3637,14 +4922,24 @@
           ],
           "samplePropIds": [
             "kitchen-03-blue-enamel-mug",
-            "table-01-ceramic-teapot",
+            "tableware-teapot-01",
             "retro-03-pocket-watch"
           ],
           "propScalePctOfWidth": [
             3.5,
             5.0
           ],
-          "notesKo": "데크 평면. 다음 데크와 겹치지 않게."
+          "notesKo": "데크 평면. 다음 데크와 겹치지 않게.",
+          "minScale": 0.455,
+          "maxScale": 0.65,
+          "xn": 0.38,
+          "yn": 0.7,
+          "wn": 0.24,
+          "hn": 0.18,
+          "x": 474,
+          "y": 1310,
+          "w": 300,
+          "h": 337
         },
         {
           "id": "z6-reed-clump-center-mid",
@@ -3672,15 +4967,25 @@
             "electronics_gadget"
           ],
           "samplePropIds": [
-            "study-03-mini-globe",
-            "season-03-white-origami-crane",
-            "tech-02-blue-usb-drive"
+            "office-globe-mini-01",
+            "season-paper-crane-01",
+            "tech-usb-drive-01"
           ],
           "propScalePctOfWidth": [
             3.5,
             4.5
           ],
-          "notesKo": "갈대 줄기 사이 아주 작은 소품만."
+          "notesKo": "갈대 줄기 사이 아주 작은 소품만.",
+          "minScale": 0.455,
+          "maxScale": 0.585,
+          "xn": 0.37,
+          "yn": 0.52,
+          "wn": 0.25,
+          "hn": 0.13,
+          "x": 462,
+          "y": 973,
+          "w": 312,
+          "h": 243
         },
         {
           "id": "z7-mudflat-edge-bottom-center",
@@ -3716,7 +5021,57 @@
             3.0,
             4.5
           ],
-          "notesKo": "화면 맨 아래 좁은 갯벌 턱. 아주 작은 소품만."
+          "notesKo": "화면 맨 아래 좁은 갯벌 턱. 아주 작은 소품만.",
+          "minScale": 0.39,
+          "maxScale": 0.585,
+          "xn": 0.38,
+          "yn": 0.89,
+          "wn": 0.24,
+          "hn": 0.07,
+          "x": 474,
+          "y": 1666,
+          "w": 300,
+          "h": 131
+        },
+        {
+          "id": "z8-right-reed-bank-upper",
+          "labelKo": "오른쪽 갈대밭 상단 둔덕",
+          "labelEn": "upper reed bank on the right",
+          "rectNorm": [
+            580,
+            320,
+            300,
+            170
+          ],
+          "surfaceKo": "갈대·풀둔덕",
+          "toneHex": "#B79F63",
+          "light": "sunlit",
+          "recommendedCategories": [
+            "flora_nature",
+            "craft_sewing",
+            "bath_beauty"
+          ],
+          "samplePropIds": [
+            "nature-pinecone-01",
+            "craft-safety-pin-01",
+            "bath-soap-bar-pink-01"
+          ],
+          "propScalePctOfWidth": [
+            3.5,
+            5.0
+          ],
+          "notesKo": "갈대밭 상단 햇살 받는 둔덕. 여유 존 1곳으로 사용.",
+          "minScale": 0.455,
+          "maxScale": 0.65,
+          "xn": 0.58,
+          "yn": 0.32,
+          "wn": 0.3,
+          "hn": 0.17,
+          "x": 724,
+          "y": 599,
+          "w": 374,
+          "h": 318,
+          "areaPctOfFrame": 5.1
         }
       ],
       "forbiddenZones": [
@@ -3735,7 +5090,15 @@
             1248,
             562
           ],
-          "reasonKo": "부양 불가·원경 보존"
+          "reasonKo": "부양 불가·원경 보존",
+          "xn": 0.0,
+          "yn": 0.0,
+          "wn": 1.0,
+          "hn": 0.3,
+          "x": 0,
+          "y": 0,
+          "w": 1248,
+          "h": 562
         },
         {
           "id": "f2-boardwalk-vanish",
@@ -3752,7 +5115,15 @@
             711,
             955
           ],
-          "reasonKo": "시선 축 보존"
+          "reasonKo": "시선 축 보존",
+          "xn": 0.44,
+          "yn": 0.42,
+          "wn": 0.13,
+          "hn": 0.09,
+          "x": 549,
+          "y": 786,
+          "w": 162,
+          "h": 168
         }
       ],
       "toneMatchGuide": {
@@ -3762,7 +5133,7 @@
         ],
         "pop": [
           "파란 카라비너·빨간 소품은 황금 갈대밭에서 강한 대비",
-          "흰 종이학은 갯벌 어두운 면에서 도드라짐"
+          "빨간 종이학은 갯벌 어두운 면에서 도드라짐"
         ],
         "avoid": [
           "노란·베이지 소품은 갈대 이삭과 같은 색이라 고난도에서만 사용"
@@ -3770,29 +5141,85 @@
       },
       "zonesJsonFile": "assets/playground/hidden-v2/kr-tour-10-suncheonman/zones.json",
       "imageFiles": {
-        "webp": "assets/playground/hidden-v2/kr-tour-10-suncheonman/kr-tour-10-suncheonman-bg.webp",
-        "altWebp": "assets/playground/hidden-v2/kr-tour-10-suncheonman/kr-tour-10-suncheonman-bg-alt.webp",
+        "webp": "assets/playground/hidden-v2/kr-tour-10-suncheonman/bg-01.webp",
+        "altWebp": "assets/playground/hidden-v2/kr-tour-10-suncheonman/bg-02.webp",
+        "variantWebp": [
+          "assets/playground/hidden-v2/kr-tour-10-suncheonman/bg-03.webp",
+          "assets/playground/hidden-v2/kr-tour-10-suncheonman/bg-04.webp"
+        ],
+        "legacyMainWebp": "assets/playground/hidden-v2/kr-tour-10-suncheonman/kr-tour-10-suncheonman-bg.webp",
+        "legacyAltWebp": "assets/playground/hidden-v2/kr-tour-10-suncheonman/kr-tour-10-suncheonman-bg-alt.webp",
         "metaJson": "data/dpick-hidden-v2-kr-tour-10-suncheonman-bg-20270102.json"
-      }
+      },
+      "backgrounds": [
+        {
+          "key": "bg-01",
+          "file": "bg-01.webp",
+          "role": "primary",
+          "promptSource": "musePrompt.prompt",
+          "lightDirection": "upper-left"
+        },
+        {
+          "key": "bg-02",
+          "file": "bg-02.webp",
+          "role": "alt",
+          "promptSource": "musePrompt.altPrompt",
+          "lightDirection": "upper-left"
+        },
+        {
+          "key": "bg-03",
+          "file": "bg-03.webp",
+          "role": "variant-2",
+          "promptSource": "musePrompt.altPrompt (different seed/time)",
+          "lightDirection": "upper-left"
+        },
+        {
+          "key": "bg-04",
+          "file": "bg-04.webp",
+          "role": "variant-3",
+          "promptSource": "musePrompt.altPrompt (different seed/time)",
+          "lightDirection": "upper-left"
+        }
+      ],
+      "zonesJsonSchemaVersion": "dpick-hidden-bg-zones/2.0",
+      "backgroundsNoteKo": "각 배경 생성 후 safePlacementZones/forbiddenZones 템플릿을 결과에 맞춰 재확인하고 backgrounds[]에 기록한다."
     }
   ],
   "zonesJsonSchema": {
-    "$schema": "dpick-hidden-bg-zones/1.0",
-    "description": "배경 1장당 1개 zones.json. 좌표는 0~1000 정규화(x 오른쪽, y 아래, 좌상단 원점)이며 1248×1872 픽셀 좌표는 rectPx로 병기.",
-    "fields": {
-      "stage": "int 1~10",
+    "schemaVersion": "2.0",
+    "alignedWith": "delivered kr-tour-11~20 zones.json — backgrounds[4], bg-01~04.webp, xn/yn/wn/hn 0~1 decimals + x/y/w/h px, minScale/maxScale multiplier",
+    "location": "assets/playground/hidden-v2/kr-tour-{NN}-{slug}/zones.json (11~20 납품과 동일 경로)",
+    "coordinateSystem": "normalized-0-1-origin-top-left (xn,yn,wn,hn 0~1 소수 4자리) + px (x,y,w,h @1248x1872 정수)",
+    "scaleSemantics": "minScale/maxScale: multiplier, 1.0 = long side 96px at 1248w (1% of width = 0.13)",
+    "topLevelFields": {
       "id": "kr-tour-{NN}-{slug}",
-      "image": "배경 WebP 파일명",
+      "stage": "int 1~10",
+      "title": "관광지 한글명",
+      "titleEn": "관광지 영문명",
+      "purpose": "게임 내 배경 역할 한 줄 설명",
       "width": 1248,
       "height": 1872,
-      "aspect": "2:3",
-      "coordinateSystem": "normalized-0-1000-origin-top-left",
+      "coordinateSystem": "normalized-0-1-origin-top-left",
+      "scaleSemantics": "minScale/maxScale multiplier — 1.0 = long side 96px at 1248w",
+      "sourceResolution": {
+        "width": 1248,
+        "height": 1872
+      },
+      "backgrounds": "배열 4개(bg-01~bg-04.webp). 각 항목이 key·file·role·lightDirection·safePlacementZones·forbiddenZones·placementRules를 가진다."
+    },
+    "backgroundFields": {
+      "key": "bg-01 | bg-02 | bg-03 | bg-04",
+      "file": "bg-01.webp | bg-02.webp | bg-03.webp | bg-04.webp (단계 폴더 기준 상대 파일명)",
+      "role": "primary | alt | variant-2 | variant-3",
       "lightDirection": "upper-left | upper-right",
-      "safePlacementZones": "배치 가능 영역 배열 (rectNorm [x,y,w,h], surfaceKo, toneHex, light, recommendedCategories, propScalePctOfWidth, notesKo)",
-      "forbiddenZones": "배치 금지 영역 배열 (rectNorm, reasonKo)",
+      "safePlacementZones": "배치 가능 영역 배열 (아래 safeZoneFields)",
+      "forbiddenZones": "배치 금지 영역 배열 (id, labelKo, reasonKo, xn, yn, wn, hn, x, y, w, h)",
       "placementRules": {
         "targetCount": "단계별 목표 개수",
+        "minPropLongAxisPctOfWidth": "소품 최장변 최소 크기(% of 1248)",
         "maxPropLongAxisPctOfWidth": "소품 최장변 최대 크기(% of 1248)",
+        "minScale": "단계 하한의 배율 환산값 = minPct × 0.13",
+        "maxScale": "단계 상한의 배율 환산값 = maxPct × 0.13",
         "minSeparationPct": "소품 간 최소 중심 거리(% of 1248)",
         "rotationDegRange": [
           -12,
@@ -3803,306 +5230,513 @@
         "clampToSafeZone": true,
         "avoidForbiddenZones": true
       }
+    },
+    "safeZoneFields": {
+      "id": "존 고유 id",
+      "labelKo": "존 설명(한글)",
+      "labelEn": "존 설명(영문)",
+      "xn": "0~1 소수 = rectNorm[0]/1000",
+      "yn": "0~1 소수 = rectNorm[1]/1000",
+      "wn": "0~1 소수 = rectNorm[2]/1000",
+      "hn": "0~1 소수 = rectNorm[3]/1000",
+      "x": "int px = round(xn×1248)",
+      "y": "int px = round(yn×1872)",
+      "w": "int px = round(wn×1248)",
+      "h": "int px = round(hn×1872)",
+      "minScale": "배율 하한 = propScalePctOfWidth[0] × 0.13 (1.0 = 96px long side @1248w)",
+      "maxScale": "배율 상한 = propScalePctOfWidth[1] × 0.13 — 단계 상한 이하로 클램핑",
+      "rectNorm": "legacy 호환 [x,y,w,h] 0~1000 정수",
+      "rectPx": "legacy 호환 [x1,y1,x2,y2] px",
+      "areaPctOfFrame": "면적 %",
+      "surfaceKo": "바닥·재질",
+      "toneHex": "#RRGGBB",
+      "light": "sunlit | soft | shade",
+      "recommendedCategories": "추천 카테고리 코드 배열(모든 samplePropIds의 카테고리를 포함)",
+      "samplePropIds": "예시 소품 id (통합 100종 매니페스트에 존재하는 id만)",
+      "propScalePctOfWidth": "legacy 호환 [minPct,maxPct] (% of 1248)",
+      "notesKo": "배치 메모"
+    },
+    "conversion": {
+      "rectNormToFraction": "xn = rectNorm[0]/1000, yn = rectNorm[1]/1000, wn = rectNorm[2]/1000, hn = rectNorm[3]/1000",
+      "fractionToPx": "x = round(xn×1248), y = round(yn×1872), w = round(wn×1248), h = round(hn×1872)",
+      "pctToScale": "minScale = round(minPct × 0.13, 3), maxScale = round(maxPct × 0.13, 3) — 1.0 = 96px long side @1248w",
+      "noteKo": "1~10탄 zones.json은 11~20 납품 형식과 같은 구조(backgrounds[4]·bg-01~04.webp·xn/yn/wn/hn 0~1·x/y/w/h px·minScale/maxScale)로 작성한다. rectNorm/rectPx/propScalePctOfWidth는 구버전 호환용으로 함께 남긴다."
     }
   },
   "zonesJsonTemplateStage1": {
-    "$schema": "dpick-hidden-bg-zones/1.0",
     "stage": 1,
     "id": "kr-tour-01-geunjeongjeon",
-    "image": "kr-tour-01-geunjeongjeon-bg.webp",
+    "title": "경복궁 근정전",
+    "titleEn": "Geunjeongjeon Hall, Gyeongbokgung Palace",
+    "purpose": "숨은그림찾기 1탄 배경 — 랜덤 풀 소품 배치 구역 정의 (11~20 납품 zones.json과 동일 스키마)",
     "width": 1248,
     "height": 1872,
-    "aspect": "2:3",
-    "coordinateSystem": "normalized-0-1000-origin-top-left",
-    "lightDirection": "upper-left",
-    "safePlacementZones": [
+    "coordinateSystem": "normalized-0-1-origin-top-left",
+    "scaleSemantics": "minScale/maxScale multiplier — 1.0 = long side 96px at 1248w",
+    "sourceResolution": {
+      "width": 1248,
+      "height": 1872
+    },
+    "backgrounds": [
       {
-        "id": "z1-courtyard-left",
-        "labelKo": "마당 왼쪽 화강암 판석(햇살)",
-        "labelEn": "sunlit courtyard flagstones, left",
-        "rectNorm": [
-          55,
-          700,
-          310,
-          235
+        "key": "bg-01",
+        "file": "bg-01.webp",
+        "role": "primary",
+        "lightDirection": "upper-left",
+        "safePlacementZones": [
+          {
+            "id": "z1-courtyard-left",
+            "labelKo": "마당 왼쪽 화강암 판석(햇살)",
+            "labelEn": "sunlit courtyard flagstones, left",
+            "rectNorm": [
+              55,
+              700,
+              310,
+              235
+            ],
+            "rectPx": [
+              69,
+              1310,
+              456,
+              1750
+            ],
+            "areaPctOfFrame": 7.29,
+            "surfaceKo": "화강암 판석 바닥",
+            "toneHex": "#C3BBA9",
+            "light": "sunlit",
+            "recommendedCategories": [
+              "daily",
+              "stationery",
+              "sports",
+              "toy"
+            ],
+            "samplePropIds": [
+              "daily-03-purple-folding-umbrella",
+              "stationery-03-yellow-tape-measure",
+              "sports-02-pingpong-paddle",
+              "toy-04-paper-pinwheel"
+            ],
+            "propScalePctOfWidth": [
+              6.0,
+              7.5
+            ],
+            "notesKo": "반듯한 석판 위 접지 그림자가 또렷해야 함. 가로로 눕힌 소품 적합.",
+            "minScale": 0.78,
+            "maxScale": 0.975,
+            "xn": 0.055,
+            "yn": 0.7,
+            "wn": 0.31,
+            "hn": 0.235,
+            "x": 69,
+            "y": 1310,
+            "w": 387,
+            "h": 440
+          },
+          {
+            "id": "z2-courtyard-right-shade",
+            "labelKo": "마당 오른쪽 그늘 판석",
+            "labelEn": "shaded courtyard flagstones, right",
+            "rectNorm": [
+              630,
+              730,
+              300,
+              215
+            ],
+            "rectPx": [
+              786,
+              1367,
+              1161,
+              1769
+            ],
+            "areaPctOfFrame": 6.45,
+            "surfaceKo": "화강암 판석(월대 그늘)",
+            "toneHex": "#8B8577",
+            "light": "shade",
+            "recommendedCategories": [
+              "camping",
+              "kitchen",
+              "accessory",
+              "daily"
+            ],
+            "samplePropIds": [
+              "camping-01-brass-lantern",
+              "camping-03-red-thermos",
+              "daily-02-brass-desk-bell",
+              "accessory-05-brass-keys"
+            ],
+            "propScalePctOfWidth": [
+              6.0,
+              7.5
+            ],
+            "notesKo": "그늘 빛에 맞춰 채도를 낮춘 소품이 잘 숨음. 흰색 소품은 밝은 판석과 대비되니 지양.",
+            "minScale": 0.78,
+            "maxScale": 0.975,
+            "xn": 0.63,
+            "yn": 0.73,
+            "wn": 0.3,
+            "hn": 0.215,
+            "x": 786,
+            "y": 1367,
+            "w": 374,
+            "h": 402
+          },
+          {
+            "id": "z3-stair-base-left",
+            "labelKo": "계단 왼쪽 석조 측벽",
+            "labelEn": "stone stair cheek wall, left",
+            "rectNorm": [
+              110,
+              520,
+              200,
+              150
+            ],
+            "rectPx": [
+              137,
+              973,
+              387,
+              1254
+            ],
+            "areaPctOfFrame": 3.0,
+            "surfaceKo": "화강암 계단 측면",
+            "toneHex": "#A69D8B",
+            "light": "soft",
+            "recommendedCategories": [
+              "stationery",
+              "retro",
+              "tool"
+            ],
+            "samplePropIds": [
+              "stationery-04-brass-compass",
+              "retro-03-pocket-watch",
+              "tool-03-wood-screwdriver"
+            ],
+            "propScalePctOfWidth": [
+              5.0,
+              7.0
+            ],
+            "notesKo": "수직 석면에 기대거나 모서리에 얹힌 형태. 원근에 맞게 약간 기울임 허용(-8~+8도).",
+            "minScale": 0.65,
+            "maxScale": 0.91,
+            "xn": 0.11,
+            "yn": 0.52,
+            "wn": 0.2,
+            "hn": 0.15,
+            "x": 137,
+            "y": 973,
+            "w": 250,
+            "h": 281
+          },
+          {
+            "id": "z4-terrace-balustrade-right",
+            "labelKo": "월대 오른쪽 난간 하단",
+            "labelEn": "terrace balustrade base, right",
+            "rectNorm": [
+              600,
+              455,
+              265,
+              140
+            ],
+            "rectPx": [
+              749,
+              852,
+              1080,
+              1114
+            ],
+            "areaPctOfFrame": 3.71,
+            "surfaceKo": "석조 난간·석대",
+            "toneHex": "#B7AE9D",
+            "light": "soft",
+            "recommendedCategories": [
+              "accessory",
+              "instrument",
+              "craft_sewing"
+            ],
+            "samplePropIds": [
+              "accessory-01-pearl-brooch",
+              "accessory-03-leather-wristwatch",
+              "instrument-03-silver-flute",
+              "craft-button-gold-01"
+            ],
+            "propScalePctOfWidth": [
+              4.5,
+              6.5
+            ],
+            "notesKo": "난간 하단 좁은 선반면. 작은 소품만 배치, 난간 동자를 가리지 않게.",
+            "minScale": 0.585,
+            "maxScale": 0.845,
+            "xn": 0.6,
+            "yn": 0.455,
+            "wn": 0.265,
+            "hn": 0.14,
+            "x": 749,
+            "y": 852,
+            "w": 331,
+            "h": 262
+          },
+          {
+            "id": "z5-rank-stone-left-mid",
+            "labelKo": "품계석 앞쪽 모서리(왼쪽 중단)",
+            "labelEn": "rank stone base, left-mid",
+            "rectNorm": [
+              330,
+              560,
+              140,
+              130
+            ],
+            "rectPx": [
+              412,
+              1048,
+              587,
+              1292
+            ],
+            "areaPctOfFrame": 1.82,
+            "surfaceKo": "작은 석조 블록",
+            "toneHex": "#9A9282",
+            "light": "soft",
+            "recommendedCategories": [
+              "toy",
+              "daily",
+              "board_puzzle"
+            ],
+            "samplePropIds": [
+              "toy-01-wooden-spinning-top",
+              "daily-04-hand-mirror",
+              "game-rubik-cube-01"
+            ],
+            "propScalePctOfWidth": [
+              4.5,
+              6.0
+            ],
+            "notesKo": "석재와 유사한 회색·갈색 소품은 위장 효과가 큼(고난도). 고채도 소품은 쉬움.",
+            "minScale": 0.585,
+            "maxScale": 0.78,
+            "xn": 0.33,
+            "yn": 0.56,
+            "wn": 0.14,
+            "hn": 0.13,
+            "x": 412,
+            "y": 1048,
+            "w": 175,
+            "h": 243
+          },
+          {
+            "id": "z6-terrace-corner-right-mid",
+            "labelKo": "월대 모서리 오른쪽 중단",
+            "labelEn": "terrace corner edge, right-mid",
+            "rectNorm": [
+              520,
+              600,
+              210,
+              120
+            ],
+            "rectPx": [
+              649,
+              1123,
+              911,
+              1348
+            ],
+            "areaPctOfFrame": 2.52,
+            "surfaceKo": "월대 측면 석재·화로 주변",
+            "toneHex": "#8F8776",
+            "light": "shade",
+            "recommendedCategories": [
+              "seasonal_memorial",
+              "flora_nature",
+              "food_dessert"
+            ],
+            "samplePropIds": [
+              "season-bell-gold-01",
+              "nature-acorn-01",
+              "food-macaron-berry-01"
+            ],
+            "propScalePctOfWidth": [
+              4.5,
+              6.0
+            ],
+            "notesKo": "그늘진 석면이라 채도 높은 소품도 가라앉아 보임. 작은 크기부터 배치.",
+            "minScale": 0.585,
+            "maxScale": 0.78,
+            "xn": 0.52,
+            "yn": 0.6,
+            "wn": 0.21,
+            "hn": 0.12,
+            "x": 649,
+            "y": 1123,
+            "w": 262,
+            "h": 225
+          }
         ],
-        "rectPx": [
-          69,
-          1310,
-          456,
-          1750
+        "forbiddenZones": [
+          {
+            "id": "f1-sky-roof",
+            "labelKo": "하늘·지붕 능선",
+            "rectNorm": [
+              0,
+              0,
+              1000,
+              270
+            ],
+            "rectPx": [
+              0,
+              0,
+              1248,
+              505
+            ],
+            "reasonKo": "부양 불가 영역, 랜드마크 실루엣 보존",
+            "xn": 0.0,
+            "yn": 0.0,
+            "wn": 1.0,
+            "hn": 0.27,
+            "x": 0,
+            "y": 0,
+            "w": 1248,
+            "h": 505
+          },
+          {
+            "id": "f2-central-plaque-door",
+            "labelKo": "중앙 어칸·현판",
+            "rectNorm": [
+              395,
+              300,
+              190,
+              175
+            ],
+            "rectPx": [
+              493,
+              562,
+              730,
+              889
+            ],
+            "reasonKo": "현판 무문자 원칙 및 랜드마크 핵심부",
+            "xn": 0.395,
+            "yn": 0.3,
+            "wn": 0.19,
+            "hn": 0.175,
+            "x": 493,
+            "y": 562,
+            "w": 237,
+            "h": 328
+          },
+          {
+            "id": "f3-central-axis",
+            "labelKo": "중앙 진입 축",
+            "rectNorm": [
+              380,
+              725,
+              235,
+              260
+            ],
+            "rectPx": [
+              474,
+              1357,
+              768,
+              1844
+            ],
+            "reasonKo": "시선 유도 축·원근 중심 보존",
+            "xn": 0.38,
+            "yn": 0.725,
+            "wn": 0.235,
+            "hn": 0.26,
+            "x": 474,
+            "y": 1357,
+            "w": 293,
+            "h": 487
+          }
         ],
-        "areaPctOfFrame": 7.29,
-        "surfaceKo": "화강암 판석 바닥",
-        "toneHex": "#C3BBA9",
-        "light": "sunlit",
-        "recommendedCategories": [
-          "daily",
-          "stationery",
-          "sports",
-          "toy"
-        ],
-        "samplePropIds": [
-          "daily-03-purple-folding-umbrella",
-          "stationery-03-yellow-tape-measure",
-          "sports-02-pingpong-paddle",
-          "toy-04-paper-pinwheel"
-        ],
-        "propScalePctOfWidth": [
-          6.0,
-          8.0
-        ],
-        "notesKo": "반듯한 석판 위 접지 그림자가 또렷해야 함. 가로로 눕힌 소품 적합."
+        "placementRules": {
+          "targetCount": 4,
+          "minPropLongAxisPctOfWidth": 4.0,
+          "maxPropLongAxisPctOfWidth": 7.5,
+          "minScale": 0.52,
+          "maxScale": 0.975,
+          "minSeparationPct": 12,
+          "rotationDegRange": [
+            -12,
+            12
+          ],
+          "onePropPerZonePreferred": true,
+          "shadow": "soft contact shadow under prop, direction matches lightDirection",
+          "clampToSafeZone": true,
+          "avoidForbiddenZones": true
+        },
+        "noteKo": "기본 배치 존 예시(1단계 전체)."
       },
       {
-        "id": "z2-courtyard-right-shade",
-        "labelKo": "마당 오른쪽 그늘 판석",
-        "labelEn": "shaded courtyard flagstones, right",
-        "rectNorm": [
-          630,
-          730,
-          300,
-          215
-        ],
-        "rectPx": [
-          786,
-          1367,
-          1161,
-          1769
-        ],
-        "areaPctOfFrame": 6.45,
-        "surfaceKo": "화강암 판석(월대 그늘)",
-        "toneHex": "#8B8577",
-        "light": "shade",
-        "recommendedCategories": [
-          "camping",
-          "kitchen",
-          "accessory"
-        ],
-        "samplePropIds": [
-          "camping-01-brass-lantern",
-          "camping-03-red-thermos",
-          "daily-02-brass-desk-bell",
-          "accessory-05-brass-keys"
-        ],
-        "propScalePctOfWidth": [
-          6.0,
-          8.0
-        ],
-        "notesKo": "그늘 빛에 맞춰 채도를 낮춘 소품이 잘 숨음. 흰색 소품은 밝은 판석과 대비되니 지양."
+        "key": "bg-02",
+        "file": "bg-02.webp",
+        "role": "alt",
+        "lightDirection": "upper-left",
+        "safePlacementZones": [],
+        "forbiddenZones": [],
+        "placementRules": {
+          "targetCount": 4,
+          "minPropLongAxisPctOfWidth": 4.0,
+          "maxPropLongAxisPctOfWidth": 7.5,
+          "minScale": 0.52,
+          "maxScale": 0.975,
+          "minSeparationPct": 12,
+          "rotationDegRange": [
+            -12,
+            12
+          ],
+          "onePropPerZonePreferred": true,
+          "shadow": "soft contact shadow under prop, direction matches lightDirection",
+          "clampToSafeZone": true,
+          "avoidForbiddenZones": true
+        },
+        "noteKo": "bg-01은 1단계 기본 배치 존 전체 예시. bg-02~04는 같은 템플릿을 기준으로 각 생성 컷에 맞춰 존을 재확인해 같은 필드 형식으로 채운다."
       },
       {
-        "id": "z3-stair-base-left",
-        "labelKo": "계단 왼쪽 석조 측벽",
-        "labelEn": "stone stair cheek wall, left",
-        "rectNorm": [
-          110,
-          520,
-          200,
-          150
-        ],
-        "rectPx": [
-          137,
-          973,
-          387,
-          1254
-        ],
-        "areaPctOfFrame": 3.0,
-        "surfaceKo": "화강암 계단 측면",
-        "toneHex": "#A69D8B",
-        "light": "soft",
-        "recommendedCategories": [
-          "stationery",
-          "retro",
-          "tool"
-        ],
-        "samplePropIds": [
-          "stationery-04-brass-compass",
-          "retro-03-pocket-watch",
-          "tool-03-wood-screwdriver"
-        ],
-        "propScalePctOfWidth": [
-          5.0,
-          7.0
-        ],
-        "notesKo": "수직 석면에 기대거나 모서리에 얹힌 형태. 원근에 맞게 약간 기울임 허용(-8~+8도)."
+        "key": "bg-03",
+        "file": "bg-03.webp",
+        "role": "variant-2",
+        "lightDirection": "upper-left",
+        "safePlacementZones": [],
+        "forbiddenZones": [],
+        "placementRules": {
+          "targetCount": 4,
+          "minPropLongAxisPctOfWidth": 4.0,
+          "maxPropLongAxisPctOfWidth": 7.5,
+          "minScale": 0.52,
+          "maxScale": 0.975,
+          "minSeparationPct": 12,
+          "rotationDegRange": [
+            -12,
+            12
+          ],
+          "onePropPerZonePreferred": true,
+          "shadow": "soft contact shadow under prop, direction matches lightDirection",
+          "clampToSafeZone": true,
+          "avoidForbiddenZones": true
+        },
+        "noteKo": "bg-01은 1단계 기본 배치 존 전체 예시. bg-02~04는 같은 템플릿을 기준으로 각 생성 컷에 맞춰 존을 재확인해 같은 필드 형식으로 채운다."
       },
       {
-        "id": "z4-terrace-balustrade-right",
-        "labelKo": "월대 오른쪽 난간 하단",
-        "labelEn": "terrace balustrade base, right",
-        "rectNorm": [
-          600,
-          455,
-          265,
-          140
-        ],
-        "rectPx": [
-          749,
-          852,
-          1080,
-          1114
-        ],
-        "areaPctOfFrame": 3.71,
-        "surfaceKo": "석조 난간·석대",
-        "toneHex": "#B7AE9D",
-        "light": "soft",
-        "recommendedCategories": [
-          "accessory",
-          "instrument",
-          "craft_sewing"
-        ],
-        "samplePropIds": [
-          "accessory-01-pearl-brooch",
-          "accessory-03-leather-wristwatch",
-          "instrument-03-silver-flute",
-          "craft-02-wooden-button"
-        ],
-        "propScalePctOfWidth": [
-          4.5,
-          6.5
-        ],
-        "notesKo": "난간 하단 좁은 선반면. 작은 소품만 배치, 난간 동자를 가리지 않게."
-      },
-      {
-        "id": "z5-rank-stone-left-mid",
-        "labelKo": "품계석 앞쪽 모서리(왼쪽 중단)",
-        "labelEn": "rank stone base, left-mid",
-        "rectNorm": [
-          330,
-          560,
-          140,
-          130
-        ],
-        "rectPx": [
-          412,
-          1048,
-          587,
-          1292
-        ],
-        "areaPctOfFrame": 1.82,
-        "surfaceKo": "작은 석조 블록",
-        "toneHex": "#9A9282",
-        "light": "soft",
-        "recommendedCategories": [
-          "toy",
-          "daily",
-          "board_puzzle"
-        ],
-        "samplePropIds": [
-          "toy-01-wooden-spinning-top",
-          "daily-04-hand-mirror",
-          "puzzle-01-rubiks-cube"
-        ],
-        "propScalePctOfWidth": [
-          4.5,
-          6.0
-        ],
-        "notesKo": "석재와 유사한 회색·갈색 소품은 위장 효과가 큼(고난도). 고채도 소품은 쉬움."
-      },
-      {
-        "id": "z6-terrace-corner-right-mid",
-        "labelKo": "월대 모서리 오른쪽 중단",
-        "labelEn": "terrace corner edge, right-mid",
-        "rectNorm": [
-          520,
-          600,
-          210,
-          120
-        ],
-        "rectPx": [
-          649,
-          1123,
-          911,
-          1348
-        ],
-        "areaPctOfFrame": 2.52,
-        "surfaceKo": "월대 측면 석재·화로 주변",
-        "toneHex": "#8F8776",
-        "light": "shade",
-        "recommendedCategories": [
-          "seasonal_memorial",
-          "flora_nature",
-          "food_dessert"
-        ],
-        "samplePropIds": [
-          "season-04-gold-star-ornament",
-          "nature-03-acorn",
-          "food-02-pink-macaron"
-        ],
-        "propScalePctOfWidth": [
-          4.5,
-          6.0
-        ],
-        "notesKo": "그늘진 석면이라 채도 높은 소품도 가라앉아 보임. 작은 크기부터 배치."
+        "key": "bg-04",
+        "file": "bg-04.webp",
+        "role": "variant-3",
+        "lightDirection": "upper-left",
+        "safePlacementZones": [],
+        "forbiddenZones": [],
+        "placementRules": {
+          "targetCount": 4,
+          "minPropLongAxisPctOfWidth": 4.0,
+          "maxPropLongAxisPctOfWidth": 7.5,
+          "minScale": 0.52,
+          "maxScale": 0.975,
+          "minSeparationPct": 12,
+          "rotationDegRange": [
+            -12,
+            12
+          ],
+          "onePropPerZonePreferred": true,
+          "shadow": "soft contact shadow under prop, direction matches lightDirection",
+          "clampToSafeZone": true,
+          "avoidForbiddenZones": true
+        },
+        "noteKo": "bg-01은 1단계 기본 배치 존 전체 예시. bg-02~04는 같은 템플릿을 기준으로 각 생성 컷에 맞춰 존을 재확인해 같은 필드 형식으로 채운다."
       }
-    ],
-    "forbiddenZones": [
-      {
-        "id": "f1-sky-roof",
-        "labelKo": "하늘·지붕 능선",
-        "rectNorm": [
-          0,
-          0,
-          1000,
-          270
-        ],
-        "rectPx": [
-          0,
-          0,
-          1248,
-          505
-        ],
-        "reasonKo": "부양 불가 영역, 랜드마크 실루엣 보존"
-      },
-      {
-        "id": "f2-central-plaque-door",
-        "labelKo": "중앙 어칸·현판",
-        "rectNorm": [
-          395,
-          300,
-          190,
-          175
-        ],
-        "rectPx": [
-          493,
-          562,
-          730,
-          889
-        ],
-        "reasonKo": "현판 무문자 원칙 및 랜드마크 핵심부"
-      },
-      {
-        "id": "f3-central-axis",
-        "labelKo": "중앙 진입 축",
-        "rectNorm": [
-          380,
-          725,
-          235,
-          260
-        ],
-        "rectPx": [
-          474,
-          1357,
-          768,
-          1844
-        ],
-        "reasonKo": "시선 유도 축·원근 중심 보존"
-      }
-    ],
-    "placementRules": {
-      "targetCount": 4,
-      "maxPropLongAxisPctOfWidth": 7.5,
-      "minSeparationPct": 12,
-      "rotationDegRange": [
-        -12,
-        12
-      ],
-      "onePropPerZonePreferred": true,
-      "shadow": "soft contact shadow under prop, direction matches lightDirection",
-      "clampToSafeZone": true,
-      "avoidForbiddenZones": true
-    }
+    ]
   },
   "qcChecklist": [
     "해상도 1248×1872, 세로 2:3, RGB 100% 불투명, EXIF 0, WebP q82~85",
@@ -4113,9 +5747,9 @@
     "건축선·수평선 왜곡 0건, 좌우 대칭 건축물은 직선 확인",
     "배경 밀도 3~4배 — 전경·중경·원경 3층위와 재질 미세 질감 확인",
     "깨끗한 플레이트 — 풀 소품 100종과 동일한 느슨한 사물 0건",
-    "safePlacementZones 6곳 모두 소품을 얹었을 때 접지면·원근·광원이 자연스러운지 확인",
+    "safePlacementZones(단계별 6~7곳 — 9·10탄은 7곳, 7~10탄은 여유 존 1곳 포함) 모두 소품을 얹었을 때 접지면·원근·광원이 자연스러운지 확인",
     "forbiddenZones(하늘·수평선·현판·인물 축) 침범 0건",
-    "zones.json의 rectNorm 0~1000 범위·상호 겹침 0건 자체 검증"
+    "zones.json의 xn/yn/wn/hn 0~1 범위·x/y/w/h px 일치·상호 겹침 0건 자체 검증"
   ],
   "rejectionCriteriaMapping": [
     {
@@ -4149,10 +5783,12 @@
   ],
   "fileNaming": {
     "imageDirTemplate": "assets/playground/hidden-v2/kr-tour-{NN}-{slug}/",
-    "imageNameTemplate": "kr-tour-{NN}-{slug}-bg.webp (대체컷: -bg-alt.webp)",
+    "imageNameTemplate": "bg-{NN}.webp (bg-01.webp~bg-04.webp, 단계당 4장)",
     "zonesJson": "assets/playground/hidden-v2/kr-tour-{NN}-{slug}/zones.json",
     "metaJson": "data/dpick-hidden-v2-kr-tour-{NN}-{slug}-bg-20270102.json",
-    "addOnly": "추가 전용. 기존 hidden-v2 샘플·data/manifest.json·라이브 dpick.net 무변경."
+    "addOnly": "추가 전용. 기존 hidden-v2 샘플·data/manifest.json·라이브 dpick.net 무변경.",
+    "legacyImageNameTemplate": "kr-tour-{NN}-{slug}-bg.webp / -bg-alt.webp (초안 명칭, v3에서 bg-01/bg-02로 대체)",
+    "zonesJsonSchema": "dpick-hidden-bg-zones/2.0 — 11~20 납품 zones.json과 동일 스키마(backgrounds[4], xn/yn/wn/hn, x/y/w/h, minScale/maxScale)"
   },
   "apply": {
     "stagingOnly": true,
@@ -4161,5 +5797,8 @@
     "backgroundImagesGeneratedHere": false
   },
   "noteKo": "이 문서는 뮤즈 제작 요청용 스펙이다. 여기서 배경 이미지를 직접 생성하지 않는다.",
-  "updatedAt": "2027-01-02T04:55:00+09:00"
+  "updatedAt": "2027-01-02T04:51:45+09:00",
+  "zonesJsonSchemaVersion": "dpick-hidden-bg-zones/2.0 (aligned with delivered kr-tour-11~20 zones.json)",
+  "revision": 2,
+  "revisionNoteKo": "v2: 교차검수 16건 반영 — P1-3 zones.json을 11~20 납품 스키마(backgrounds[4]·bg-01~04.webp·xn/yn/wn/hn 0~1·x/y/w/h px·minScale/maxScale)로 정합 + 변환식 명시, P2-1 존 배율 상한 클램핑, P2-2 altPrompt 10건 보강, P2-3 alpha bbox 실측 정규화 문구, P2-4 9탄 케이블카·2·6탄 구도 차별화, P3-1~8 반영(시각 정리·verification.cdn 참조 제거·safePlacementZones 개수 문구·1탄 z2 daily 카테고리·7~10탄 여유 존 1곳 추가·overlapCheck 20곳 전수 갱신·최소 크기 하한·9탄 decoy 조정). samplePropIds를 실납품 풀 B ID로 재매핑."
 }
