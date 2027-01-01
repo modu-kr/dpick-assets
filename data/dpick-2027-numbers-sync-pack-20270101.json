@@ -3,10 +3,10 @@
  "kind": "2027-numbers-sync-patch",
  "title": "디픽넷 2027년 수치 동기화 감사·패치 팩 — 계산기·에버그린 가이드·정책 글 (2027-01-01)",
  "site": "https://dpick.net",
- "generatedAtKst": "2027-01-01 09:05 KST",
+ "generatedAtKst": "2027-01-01 14:12 KST",
  "status": "staging-patch-only",
  "readOnly": true,
- "note": "라이브(dpick.net)·manifest.json은 수정하지 않았다. 2026년 기준 수치가 남은 계산기·에버그린 가이드(ko/en/th)·정책 글을 2027-01-01 공식 확정 수치로 교정하는 before→after 패치 명세 v1.1.0(교차검수 P1 6·P2 7·P3 7 전량 반영). 각 edit는 affected.liveUrls 페이지에서만, 배열 순서대로 1회 적용하며 find가 현재 라이브와 다르면 그 edit만 건너뛴다.",
+ "note": "라이브(dpick.net)·manifest.json은 수정하지 않았다. 2026년 기준 수치가 남은 계산기·에버그린 가이드(ko/en/th)·정책 글을 2027-01-01 공식 확정 수치로 교정하는 before→after 패치 명세 v1.2.0(3차 재검수 P1 3·P2 3·P3 4 전량 반영, NUM-23 신설). 각 edit는 affected.liveUrls 페이지에서만, 배열 순서대로 1회 적용하며 find가 현재 라이브와 다르면 그 edit만 건너뛴다.",
  "baseline": {
   "capturedAtKst": "2027-01-01 04:45 KST",
   "deployHint": "a194",
@@ -379,14 +379,14 @@
   "note": "2027-01-01 04:30~05:10 KST 라이브 GET 스냅샷(HTTP 200) 기준. calculators.js는 /assets/js/calculators.js?v=20261230a193."
  },
  "summary": {
-  "itemsTotal": 22,
+  "itemsTotal": 23,
   "byPriority": {
    "P0": 8,
    "P1": 13,
-   "P2": 1
+   "P2": 2
   },
   "byStatus": {
-   "open": 22
+   "open": 23
   },
   "byCategory": {
    "계산기-급여": 1,
@@ -410,18 +410,19 @@
    "계산기-전월세 전환율": 1,
    "계산기-연말정산·카드": 1,
    "계산기-청약가점": 1,
-   "에버그린 가이드-외국인 4대보험(3개 언어)": 1
+   "에버그린 가이드-외국인 4대보험(3개 언어)": 1,
+   "에버그린 가이드-여행자보험(3개 언어)": 1
   },
   "localeMentions": {
-   "ko": 22,
-   "en": 9,
-   "th": 9
+   "ko": 23,
+   "en": 10,
+   "th": 10
   },
-  "editsTotal": 305,
+  "editsTotal": 378,
   "confirmedTableRows": 19,
-  "version": "1.1.0",
+  "version": "1.2.0",
   "newItems": [
-   "NUM-22"
+   "NUM-23"
   ]
  },
  "confirmed2027": [
@@ -1478,6 +1479,222 @@
      "where": "th 기준일 표기(art-meta)",
      "find": "อัปเดต 2026-12-21",
      "replace": "อัปเดต 2027-01-01"
+    },
+    {
+     "where": "ko 메타 설명 4필드(description·og·twitter·JSON-LD description)",
+     "find": "2026 최저임금 월 2,236,300원",
+     "replace": "2027 최저임금 월 2,236,300원",
+     "note": "P1-1: 검색 스니펫 연도 라벨"
+    },
+    {
+     "where": "ko FAQ 질문(본문·JSON-LD 2곳)",
+     "find": "2026년 한국 최저임금은 얼마인가요?",
+     "replace": "2027년 한국 최저임금은 얼마인가요?",
+     "note": "P1-1"
+    },
+    {
+     "where": "ko FAQ 답변(본문·JSON-LD 2곳)",
+     "find": "2026년 1월 1일부터 12월 31일까지 시간급 10,700원입니다.",
+     "replace": "2027년 1월 1일부터 12월 31일까지 시간급 10,700원입니다.",
+     "note": "P1-1"
+    },
+    {
+     "where": "ko 출처 링크 제목(최저임금위원회)",
+     "find": "최저임금위원회 — 2026년 적용 최저임금 고시",
+     "replace": "최저임금위원회 — 2027년 적용 최저임금 고시",
+     "note": "P1-1"
+    },
+    {
+     "where": "ko/en/th 출처 링크 URL(최저임금위원회 2027년 고시)",
+     "find": "https://www.minimumwage.go.kr/customer/notice/view.do?bultnId=4657",
+     "replace": "https://www.minimumwage.go.kr/customer/notice/view.do?bultnId=4774",
+     "note": "P1-1: 4657은 2026년 고시(제2025-47호·10,320원), 4774가 2027년 고시(제2026-60호·10,700원) 원문(HTTP 200 확인)"
+    },
+    {
+     "where": "ko 출처 사용 문구(최저임금위원회)",
+     "find": "2026년 1월 1일~12월 31일 적용. 시간급 10,700원, 일급 85,600원(8시간), 월 환산 2,236,300원(주 40시간·월 209시간). 고용노동부 고시 제2025-47호.",
+     "replace": "2027년 1월 1일~12월 31일 적용. 시간급 10,700원, 일급 85,600원(8시간), 월 환산 2,236,300원(주 40시간·월 209시간). 고용노동부 고시 제2026-60호.",
+     "note": "P1-1: 고용노동부고시 제2026-60호(2026-08-05) 공식 확인"
+    },
+    {
+     "where": "ko 출처 사용 문구(고용노동부 노동포털)",
+     "find": "2026년 1월 1일~12월 31일 시간급 10,700원.",
+     "replace": "2027년 1월 1일~12월 31일 시간급 10,700원.",
+     "note": "P1-1"
+    },
+    {
+     "where": "en FAQ 질문(본문·JSON-LD 2곳)",
+     "find": "What is the minimum wage in Korea in 2026?",
+     "replace": "What is the minimum wage in Korea in 2027?",
+     "note": "P1-1"
+    },
+    {
+     "where": "en H1·data-share-title(&amp; 포함 문자열)",
+     "find": "Living Cost &amp; Remittance Guide 2026",
+     "replace": "Living Cost &amp; Remittance Guide 2027",
+     "note": "P1-1: v1.1.0 e25는 &amp; 때문에 H1·공유 제목에 미매치"
+    },
+    {
+     "where": "en 요약(art-summary) 첫 문장",
+     "find": "A 2026 guide for foreign residents in Korea",
+     "replace": "A 2027 guide for foreign residents in Korea",
+     "note": "P1-1"
+    },
+    {
+     "where": "en 요약(art-summary) 최저임금 문장",
+     "find": "Compare the 2026 monthly minimum wage of KRW 2,236,300",
+     "replace": "Compare the 2027 monthly minimum wage of KRW 2,236,300",
+     "note": "P1-1"
+    },
+    {
+     "where": "en 출처 링크 제목(Minimum Wage Council)",
+     "find": "Minimum Wage Council — 2026 minimum wage notice",
+     "replace": "Minimum Wage Council — 2027 minimum wage notice",
+     "note": "P1-1"
+    },
+    {
+     "where": "en 출처 사용 문구(Minimum Wage Council)",
+     "find": "Applies January 1 to December 31, 2026. Hourly KRW 10,700, daily KRW 85,600 (8 hours), monthly KRW 2,236,300 (40 hours per week, 209 hours per month). Ministry of Employment and Labor Notice No. 2025-47.",
+     "replace": "Applies January 1 to December 31, 2027. Hourly KRW 10,700, daily KRW 85,600 (8 hours), monthly KRW 2,236,300 (40 hours per week, 209 hours per month). Ministry of Employment and Labor Notice No. 2026-60.",
+     "note": "P1-1"
+    },
+    {
+     "where": "en 출처 사용 문구(Labor Portal)",
+     "find": "January 1 to December 31, 2026, hourly KRW 10,700.",
+     "replace": "January 1 to December 31, 2027, hourly KRW 10,700.",
+     "note": "P1-1"
+    },
+    {
+     "where": "en 메타 keywords·JSON-LD keywords",
+     "find": "Korea minimum wage 2026",
+     "replace": "Korea minimum wage 2027",
+     "note": "P1-1: 키워드 연도 라벨"
+    },
+    {
+     "where": "th H2 섹션 제목",
+     "find": "ค่าแรงขั้นต่ำและรายการหักจากเงินเดือนปี 2026",
+     "replace": "ค่าแรงขั้นต่ำและรายการหักจากเงินเดือนปี 2027",
+     "note": "P1-1"
+    },
+    {
+     "where": "th FAQ 질문(본문·JSON-LD 2곳)",
+     "find": "ค่าแรงขั้นต่ำเกาหลีปี 2026 เท่าไร",
+     "replace": "ค่าแรงขั้นต่ำเกาหลีปี 2027 เท่าไร",
+     "note": "P1-1"
+    },
+    {
+     "where": "th 출처 링크 제목",
+     "find": "ประกาศค่าจ้างขั้นต่ำปี 2026",
+     "replace": "ประกาศค่าจ้างขั้นต่ำปี 2027",
+     "note": "P1-1"
+    },
+    {
+     "where": "th 출처 사용 문구 공고번호",
+     "find": "ฉบับที่ 2025-47",
+     "replace": "ฉบับที่ 2026-60",
+     "note": "P1-1"
+    },
+    {
+     "where": "th 출처 사용 문구(노동포털)",
+     "find": "ปี 2026 ตั้งแต่วันที่ 1 มกราคม ถึง 31 ธันวาคม ค่าจ้างรายชั่วโมง 10,700 วอน",
+     "replace": "ปี 2027 ตั้งแต่วันที่ 1 มกราคม ถึง 31 ธันวาคม ค่าจ้างรายชั่วโมง 10,700 วอน",
+     "note": "P1-1"
+    },
+    {
+     "where": "ko 4대보험 출처 사용 문구 1(4대사회보험 정보연계센터)",
+     "find": "2026년 기준. 국민연금 10%",
+     "replace": "2027년 기준. 국민연금 10%",
+     "note": "P1-2"
+    },
+    {
+     "where": "ko 4대보험 출처 사용 문구 2(국민연금공단) 연도",
+     "find": "2026년 1월 기준 4대보험료율:",
+     "replace": "2027년 1월 기준 4대보험료율:",
+     "note": "P1-2"
+    },
+    {
+     "where": "ko 4대보험 출처 사용 문구 2 합산율",
+     "find": "건강보험(장기요양 포함) 8.1348%(근로자 4.0674%)",
+     "replace": "건강보험(장기요양 포함) 8.1894%(근로자 4.0947%)",
+     "note": "P1-2: 7.19%×(1+0.1390)=8.18941%, 절반 4.094705%"
+    },
+    {
+     "where": "ko 4대보험 출처 사용 문구 3(국민건강보험공단)",
+     "find": "2026년 직장가입자 건강보험료율 7.19%",
+     "replace": "2027년 직장가입자 건강보험료율 7.19%",
+     "note": "P1-2"
+    },
+    {
+     "where": "en 4대보험 출처 사용 문구 1(contribution calculator)",
+     "find": "2026 basis. National pension 10%",
+     "replace": "2027 basis. National pension 10%",
+     "note": "P1-2"
+    },
+    {
+     "where": "en 4대보험 출처 사용 문구 2(National Pension Service) 연도",
+     "find": "Social insurance rates as of January 2026:",
+     "replace": "Social insurance rates as of January 2027:",
+     "note": "P1-2"
+    },
+    {
+     "where": "en 4대보험 출처 사용 문구 2 합산율",
+     "find": "health including long-term care 8.1348% (employee 4.0674%)",
+     "replace": "health including long-term care 8.1894% (employee 4.0947%)",
+     "note": "P1-2"
+    },
+    {
+     "where": "en 4대보험 출처 사용 문구 3(NHIS)",
+     "find": "2026 employee health insurance rate 7.19%",
+     "replace": "2027 employee health insurance rate 7.19%",
+     "note": "P1-2"
+    },
+    {
+     "where": "th 4대보험 출처 사용 문구 1",
+     "find": "ข้อมูลปี 2026 เบี้ยประกันบำนาญแห่งชาติ",
+     "replace": "ข้อมูลปี 2027 เบี้ยประกันบำนาญแห่งชาติ",
+     "note": "P1-2"
+    },
+    {
+     "where": "th 4대보험 출처 사용 문구 2 연도",
+     "find": "อัตราประกันสังคม 4 ประเภท ณ มกราคม 2026:",
+     "replace": "อัตราประกันสังคม 4 ประเภท ณ มกราคม 2027:",
+     "note": "P1-2"
+    },
+    {
+     "where": "th 4대보험 출처 사용 문구 2 합산율",
+     "find": "ประกันสุขภาพรวมดูแลระยะยาว 8.1348% (ลูกจ้าง 4.0674%)",
+     "replace": "ประกันสุขภาพรวมดูแลระยะยาว 8.1894% (ลูกจ้าง 4.0947%)",
+     "note": "P1-2"
+    },
+    {
+     "where": "th 4대보험 출처 사용 문구 3(NHIS)",
+     "find": "ปี 2026 อัตราเบี้ยประกันสุขภาพลูกจ้าง 7.19%",
+     "replace": "ปี 2027 อัตราเบี้ยประกันสุขภาพลูกจ้าง 7.19%",
+     "note": "P1-2"
+    },
+    {
+     "where": "ko 출처 링크 제목(NHIS)",
+     "find": "국민건강보험공단 — 2026년도 보험료율 인상 안내",
+     "replace": "국민건강보험공단 — 2027년도 건강·장기요양 보험료율 안내",
+     "note": "P1-2: 2027년도 보험료율 안내(2026-12-08) 제목"
+    },
+    {
+     "where": "en 출처 링크 제목(NHIS)",
+     "find": "National Health Insurance Service — 2026 premium rate notice",
+     "replace": "National Health Insurance Service — 2027 health and long-term care premium rate notice",
+     "note": "P1-2"
+    },
+    {
+     "where": "th 출처 링크 제목(NHIS)",
+     "find": "สำนักงานประกันสุขภาพแห่งชาติ — ประกาศอัตราเบี้ยประกันปี 2026",
+     "replace": "สำนักงานประกันสุขภาพแห่งชาติ — ประกาศอัตราเบี้ยประกันปี 2027",
+     "note": "P1-2"
+    },
+    {
+     "where": "ko/en/th 출처 링크 URL(NHIS 2027년도 보험료율 안내)",
+     "find": "https://www.nhis.or.kr/nhis/etc/20251204_banner_pop01.do",
+     "replace": "https://www.nhis.or.kr/nhis/together/wbhaea01000m01.do?mode=view&amp;articleNo=11015744",
+     "note": "P1-2: 2026년도 공지(20251204) → 2027년도 건강·장기요양 보험료율 안내(articleNo=11015744, HTTP 200 확인)"
     }
    ],
    "evidence": [
@@ -1534,7 +1751,7 @@
     }
    ],
    "verify": "세 페이지 모두 제목·본문·표·FAQ에 10,700 / 2,236,300 / 5.0 / 13.90 / 1.0 / 10.1 / 225,700 / 9,990이 보이고 10,320·4.75·13.14·0.9%·209,500·9,440이 남지 않았는지 확인. 수도권 RIR \"19.7%\"와 \"합계 약 10.1%\"가 함께 그대로인지 확인. 기준일 표기(2027-01-01)와 datePublished/dateModified(2026-12-21)·확인 스탬프는 그대로인지 확인. \"기준소득월액 2026.7~2027.6 상한 659만·하한 41만원\"은 유지.",
-   "notes": "역사적 사실(2025년 주거실태조사, 2026년 9월 서울 원룸 월세, 2026년 3분기 가계동향, 2026년 4분기 이전 표기)과 출처 확인 시점 문구(\"2026년 12월 21일 공식 자료 기준\" 등)·src-meta 확인 스탬프는 그대로 두고 최저임금·요율·제목 연도·기준일 표기만 2027년으로 바꾼다. 에셋 버전 쿼리(?v=20261230a193)는 건드리지 말 것. 예시 4대보험 합계 225,700원은 계산기와 같은 끝수 처리(국민연금 111,800 + 건강 80,390 + 장기요양 11,170 + 고용 22,360 = 225,720)를 반올림한 값. P1-1: 9.7%→10.1%는 \"합계 약/approximately/probably\" 문맥 find로만 치환(19.7% 보호)."
+   "notes": "역사적 사실(2025년 주거실태조사, 2026년 9월 서울 원룸 월세, 2026년 3분기 가계동향, 2026년 4분기 이전 표기)과 출처 확인 시점 문구(\"2026년 12월 21일 공식 자료 기준\" 등)·src-meta 확인 스탬프는 그대로 두고 최저임금·요율·제목 연도·기준일 표기만 2027년으로 바꾼다. 에셋 버전 쿼리(?v=20261230a193)는 건드리지 말 것. 예시 4대보험 합계 225,700원은 계산기와 같은 끝수 처리(국민연금 111,800 + 건강 80,390 + 장기요양 11,170 + 고용 22,360 = 225,720)를 반올림한 값. P1-1: 9.7%→10.1%는 \"합계 약/approximately/probably\" 문맥 find로만 치환(19.7% 보호). v1.2.0: 최저임금 라벨(메타·FAQ·출처·링크 제목·고시 제2026-60호·노동포털)·en H1(&amp;)·th H2·키워드를 2027로(링크 URL은 2027년 고시 bultnId=4774), 4대보험 출처 9문장 라벨 2027·합산율 8.1894%/4.0947%, NHIS 링크를 2027년도 안내로 갱신(P1-1·P1-2)."
   },
   {
    "id": "NUM-04",
@@ -1762,6 +1979,48 @@
      "where": "태국어 해당 문장",
      "find": "ค่าเฉลี่ยปี 2026",
      "replace": "ค่าเฉลี่ยปี 2027"
+    },
+    {
+     "where": "ko korea-travel-insurance 평균보험료 연도 라벨(핵심포인트·표·본문·출처 4곳)",
+     "find": "2026년 평균보험료",
+     "replace": "2027년 평균보험료",
+     "note": "P1-3: 2027년 값 167,030원이 2026년 값으로 읽히지 않게 연도 라벨 갱신"
+    },
+    {
+     "where": "ko start-korea 표 행 연도 라벨(2곳)",
+     "find": "2026 외국인 평균보험료",
+     "replace": "2027 외국인 평균보험료",
+     "note": "P1-3"
+    },
+    {
+     "where": "en korea-travel-insurance 평균보험료 연도 라벨(핵심포인트·표·본문 3곳)",
+     "find": "2026 average premium",
+     "replace": "2027 average premium",
+     "note": "P1-3"
+    },
+    {
+     "where": "en start-korea 표 행 연도 라벨(2곳)",
+     "find": "2026 foreign average monthly premium",
+     "replace": "2027 foreign average monthly premium",
+     "note": "P1-3"
+    },
+    {
+     "where": "en start-korea 출처 사용 문구",
+     "find": "in 2026 is KRW 167,030",
+     "replace": "in 2027 is KRW 167,030",
+     "note": "P1-3"
+    },
+    {
+     "where": "th korea-travel-insurance 평균보험료 연도 라벨(3곳)",
+     "find": "ค่าเบี้ยเฉลี่ยปี 2026",
+     "replace": "ค่าเบี้ยเฉลี่ยปี 2027",
+     "note": "P1-3"
+    },
+    {
+     "where": "th start-korea 표·본문·출처 연도 라벨(3곳)",
+     "find": "ปี 2026 เท่ากับ 167,030",
+     "replace": "ปี 2027 เท่ากับ 167,030",
+     "note": "P1-3"
     }
    ],
    "evidence": [
@@ -1775,7 +2034,7 @@
     }
    ],
    "verify": "세 가이드에서 167,030 / 146,650 / 20,380이 보이고 158,630이 남지 않았는지 확인.",
-   "notes": "2027년 1월분부터 적용(납기 2026-12-25 고지서). 유학생 50%·종교 30% 경감 구조와 F-5·F-6 제외는 그대로."
+   "notes": "2027년 1월분부터 적용(납기 2026-12-25 고지서). 유학생 50%·종교 30% 경감 구조와 F-5·F-6 제외는 그대로. v1.2.0: 평균보험료 연도 라벨 2027 정정(P1-3). korea-travel-insurance 페이지 전체는 NUM-23에서 2027 가이드로 승격."
   },
   {
    "id": "NUM-06",
@@ -2588,14 +2847,39 @@
      "replace": "병원비 본인부담금·실손보험 계산기 2027"
     },
     {
-     "where": "/calc/medical-bill 기준일",
-     "find": "2026-12-23",
-     "replace": "2027-01-01"
+     "where": "/calc/medical-bill 기준일(art-meta)",
+     "find": "<span>기준일 2026-12-23</span>",
+     "replace": "<span>기준일 2027-01-01</span>",
+     "note": "P2-2: v1.1.0 e1의 단독 ISO find를 문맥 4건으로 분리 — CSS 주석 3곳(2026-12-23 디자인 변경 이력)은 보존"
+    },
+    {
+     "where": "/calc/medical-bill 푸터 기준일",
+     "find": "기준일 2026-12-23</div>",
+     "replace": "기준일 2027-01-01</div>",
+     "note": "P2-2"
+    },
+    {
+     "where": "/calc/medical-bill 결과 안내 문장",
+     "find": "입력값과 2026-12-23 기준으로 공개된 법령·요율을",
+     "replace": "입력값과 2027-01-01 기준으로 공개된 법령·요율을",
+     "note": "P2-2"
+    },
+    {
+     "where": "/calc/medical-bill 고지 문장",
+     "find": "입력값과 2026-12-23 기준으로 공개된 국민건강보험법",
+     "replace": "입력값과 2027-01-01 기준으로 공개된 국민건강보험법",
+     "note": "P2-2"
     },
     {
      "where": "/calc/medical-bill 꼭 확인하세요 목록에 추가",
      "find": "외래 본인부담률 (국민건강보험법 시행령 제19조·별표 2, 2026.2.19 개정)",
      "replace": "외래 본인부담률 (국민건강보험법 시행령 제19조·별표 2, 2026.2.19 개정). 2027-01-01부터 연간 외래진료 횟수가 300회를 넘으면 301회째부터 요양급여비용 총액의 90%를 본인이 부담합니다(아동·임산부·산정특례 대상 등 예외). 지역별 요양급여 가산에 따른 본인부담 증가분은 면제됩니다."
+    },
+    {
+     "where": "/calc/medical-bill 메타 설명 4필드(description·og·twitter·JSON-LD)",
+     "find": "2026년 기준 본인부담률과 자기부담금 공제 규칙을 반영합니다.",
+     "replace": "2027년 기준 본인부담률과 자기부담금 공제 규칙을 반영합니다.",
+     "note": "P2-1: 제목 2027 ↔ 메타 2026년 기준 불일치 해소"
     }
    ],
    "evidence": [
@@ -2609,7 +2893,7 @@
     }
    ],
    "verify": "제목이 2027이고, 300회 기준·90%·지역 가산분 면제 문구가 본문에 있는지 확인.",
-   "notes": "외래 일반 본인부담률(의원 30%·병원 40%·종합병원 50%·상급종합 60% 등)은 2027-01-01 기준 변경 없음. P3-7: 출처를 대통령령 제36675호(2026-09-15, 별표 2 제5호의2) + 보건복지부고시 제2026-259호(2026-12-15)로 정정(2026-12-29 국무회의 의결 제37051호는 별건)."
+   "notes": "외래 일반 본인부담률(의원 30%·병원 40%·종합병원 50%·상급종합 60% 등)은 2027-01-01 기준 변경 없음. P3-7: 출처를 대통령령 제36675호(2026-09-15, 별표 2 제5호의2) + 보건복지부고시 제2026-259호(2026-12-15)로 정정(2026-12-29 국무회의 의결 제37051호는 별건). v1.2.0: 단독 ISO find(2026-12-23)를 문맥 4건으로 분리해 CSS 주석 3곳(디자인 이력)을 보존(P2-2), 메타 설명 2026년 기준→2027년 기준(P2-1)."
   },
   {
    "id": "NUM-14",
@@ -3315,6 +3599,30 @@
      "where": "/calc/dday 예시",
      "find": "오늘이 2026년 12월 23일인 경우",
      "replace": "오늘이 2027년 1월 1일인 경우"
+    },
+    {
+     "where": "/calc/deposit 메타 설명 5필드(description·og·twitter·JSON-LD 2)",
+     "find": "2026년 기준 세율(일반과세 15.4%·세금우대 9.5%·비과세 0%)로",
+     "replace": "2027년 기준 세율(일반과세 15.4%·세금우대 9.5%·비과세 0%)로",
+     "note": "P2-1: 제목 2027 ↔ 메타 2026년 기준 불일치 해소(세율 변경 없음)"
+    },
+    {
+     "where": "/calc/gift-tax 메타 설명 4필드(description·og·twitter·JSON-LD)",
+     "find": "2026년 시행 상속세 및 증여세법 기준으로",
+     "replace": "2027년 기준 상속세 및 증여세법으로",
+     "note": "P2-1: 2027년 변경 없음(NC-08). 법령 시행일(2026-01-02, 법률 제21065호) 표기는 본문·출처에 그대로 둔다"
+    },
+    {
+     "where": "/calc/gift-tax JSON-LD 앱 이름 2곳(app name·ListItem name)",
+     "find": "증여세 계산기 (2026 시행 상속세 및 증여세법)",
+     "replace": "증여세 계산기 (2027년 기준 상속세 및 증여세법)",
+     "note": "P2-1"
+    },
+    {
+     "where": "/calc/acqtax 메타 설명 5필드(description·og·twitter·JSON-LD 2)",
+     "find": "2026년 지방세법 기준으로",
+     "replace": "2027년 지방세법 기준으로",
+     "note": "P2-1: 취득세율·감면 2027년 변경 없음(NC-08)"
     }
    ],
    "evidence": [
@@ -3337,7 +3645,7 @@
     }
    ],
    "verify": "각 계산기 제목·기준일이 2027로 바뀌었고 세율·한도 수치는 그대로인지 확인.",
-   "notes": "증여세율·공제한도(배우자 6억, 직계존속 5천만 등)와 취득세율·생애최초 감면(2028-12-31까지)은 2027년 변경 없음. 자동차세 연납·연금저축·육아휴직·최저임금 계산기는 이미 2027 기준으로 반영되어 변경 없음. P3-2: 중복된 /calc/cartax 기준일 edit와 영향 페이지가 아닌 /calc/year-end-refund 기준일 edit(NUM-20에서 처리)를 제거했다. 기준일 edit은 페이지별 1회만 적용된다."
+   "notes": "증여세율·공제한도(배우자 6억, 직계존속 5천만 등)와 취득세율·생애최초 감면(2028-12-31까지)은 2027년 변경 없음. 자동차세 연납·연금저축·육아휴직·최저임금 계산기는 이미 2027 기준으로 반영되어 변경 없음. P3-2: 중복된 /calc/cartax 기준일 edit와 영향 페이지가 아닌 /calc/year-end-refund 기준일 edit(NUM-20에서 처리)를 제거했다. 기준일 edit은 페이지별 1회만 적용된다. v1.2.0: 메타 설명 연도를 2027로 정정(P2-1: medical-bill 외 deposit·gift-tax·acqtax). 2027년 세율·법령 변경 없음(NC-08)."
   },
   {
    "id": "NUM-19",
@@ -3664,6 +3972,30 @@
      "find": "9.5%",
      "replace": "10%",
      "note": "국민연금 총 요율(남은 표·FAQ·본문)"
+    },
+    {
+     "where": "ko 출처 링크 제목(NHIS)",
+     "find": "국민건강보험공단 — 2026년도 보험료율 인상 안내",
+     "replace": "국민건강보험공단 — 2027년도 건강·장기요양 보험료율 안내",
+     "note": "P1-2: NUM-03(living-cost)과 동일 편집 — start-korea NHIS 출처 링크 제목"
+    },
+    {
+     "where": "en 출처 링크 제목(NHIS)",
+     "find": "National Health Insurance Service — 2026 premium rate notice",
+     "replace": "National Health Insurance Service — 2027 health and long-term care premium rate notice",
+     "note": "P1-2"
+    },
+    {
+     "where": "th 출처 링크 제목(NHIS)",
+     "find": "สำนักงานประกันสุขภาพแห่งชาติ — ประกาศอัตราเบี้ยประกันปี 2026",
+     "replace": "สำนักงานประกันสุขภาพแห่งชาติ — ประกาศอัตราเบี้ยประกันปี 2027",
+     "note": "P1-2"
+    },
+    {
+     "where": "ko/en/th 출처 링크 URL(NHIS 2027년도 보험료율 안내)",
+     "find": "https://www.nhis.or.kr/nhis/etc/20251204_banner_pop01.do",
+     "replace": "https://www.nhis.or.kr/nhis/together/wbhaea01000m01.do?mode=view&amp;articleNo=11015744",
+     "note": "P1-2: NUM-03(living-cost)과 동일 편집"
     }
    ],
    "evidence": [
@@ -3701,7 +4033,162 @@
     }
    ],
    "verify": "start-korea 3개 언어 본문·표·FAQ·출처에 10%·5.0%·13.90%·0.9994%·2.0%·1.0%·9,990이 반영되고 4.75%·9.5%·13.14%·0.9448%·1.8%·0.9%·9,440이 남지 않았는지 확인. 건강보험 7.19%·3.595%는 동결 값으로 유지. 외국인 평균보험료 167,030원(NUM-05)과 충돌 없는지 확인.",
-   "notes": "P1-5 신설 항목. NUM-04·05·17과 같은 페이지를 다루므로 NUM-01~21 다음에 적용한다(페이지별 1회 규칙). 출처 사용 문구는 2026년 공지 원문을 2027년 값으로 정리한 것이며, 2026-12-21 확인 스탬프는 원래 날짜 유지. 국민연금은 2027년 10%로 인상(법률 제20903호 부칙), 건강보험은 7.19% 동결, 장기요양은 13.90%·0.9994%(대통령령 제37003호), 고용보험(실업급여)은 2.0%·근로자 1.0%(대통령령 제37053호)다. 임의 추가 정정(표·FAQ 잔여 숫자)은 공통 숫자 치환으로 처리한다."
+   "notes": "P1-5 신설 항목. NUM-04·05·17과 같은 페이지를 다루므로 NUM-01~21 다음에 적용한다(페이지별 1회 규칙). 출처 사용 문구는 2026년 공지 원문을 2027년 값으로 정리한 것이며, 2026-12-21 확인 스탬프는 원래 날짜 유지. 국민연금은 2027년 10%로 인상(법률 제20903호 부칙), 건강보험은 7.19% 동결, 장기요양은 13.90%·0.9994%(대통령령 제37003호), 고용보험(실업급여)은 2.0%·근로자 1.0%(대통령령 제37053호)다. 임의 추가 정정(표·FAQ 잔여 숫자)은 공통 숫자 치환으로 처리한다. v1.2.0: NHIS 출처 링크 제목·URL을 2027년도 건강·장기요양 보험료율 안내(articleNo=11015744)로 갱신 — living-cost(NUM-03)와 동일 편집(P1-2)."
+  },
+  {
+   "id": "NUM-23",
+   "priority": "P2",
+   "status": "open",
+   "category": "에버그린 가이드-여행자보험(3개 언어)",
+   "title": "한국 출국·방문 여행자보험 가이드 3개 언어 2027 승격 — 제목·H1·메타·기준일 2026→2027 (외국인 평균보험료 167,030원은 2027년 값)",
+   "impact": "P2-3: korea-travel-insurance는 제목·H1·메타 설명·기준일이 모두 2026 가이드로 남아 있는데 NUM-05가 평균보험료만 2027년 값(167,030원)으로 바꿔 페이지 안에서 연도가 어긋난다. 다른 에버그린 가이드(NUM-15~17)와 같은 방식으로 제목·H1·메타·표시 기준일을 2027로 올려 일관성을 맞춘다.",
+   "affected": {
+    "liveUrls": [
+     "https://dpick.net/korea-travel-insurance",
+     "https://dpick.net/en/korea-travel-insurance",
+     "https://dpick.net/th/korea-travel-insurance"
+    ],
+    "locales": [
+     "ko",
+     "en",
+     "th"
+    ],
+    "component": "여행자보험 가이드 제목·H1·메타 설명·요약·표 캡션·표시 기준일"
+   },
+   "numbers": [
+    {
+     "label": "가이드 연도(제목·H1·메타·요약)",
+     "before": "2026 가이드",
+     "after": "2027 가이드"
+    },
+    {
+     "label": "표시 기준일",
+     "before": "2026-12-21 / December 21, 2026 / 21 ธันวาคม 2026",
+     "after": "2027-01-01 / January 1, 2027 / 1 มกราคม 2027"
+    }
+   ],
+   "edits": [
+    {
+     "where": "ko 제목·og:title·twitter:title·JSON-LD headline·H1·data-share-title(6곳)",
+     "find": "한국 출국·방문 여행자보험 비교 2026 — 외국인·장기체류자 안내",
+     "replace": "한국 출국·방문 여행자보험 비교 2027 — 외국인·장기체류자 안내",
+     "note": "P2-3: 2027 가이드 승격"
+    },
+    {
+     "where": "ko 메타 설명 4필드·art-summary(5곳)",
+     "find": "2026년 12월 21일 공식 자료 기준으로",
+     "replace": "2027년 1월 1일 공식 자료 기준으로",
+     "note": "P2-3"
+    },
+    {
+     "where": "ko 기준일(art-meta)",
+     "find": "기준일 2026-12-21",
+     "replace": "기준일 2027-01-01",
+     "note": "P2-3: datePublished·dateModified·확인 스탬프는 무변경"
+    },
+    {
+     "where": "ko 표 캡션",
+     "find": "(2026-12-21 기준)",
+     "replace": "(2027-01-01 기준)",
+     "note": "P2-3"
+    },
+    {
+     "where": "ko 꼭 확인하세요 목록",
+     "find": "가격·한도는 2026년 12월 21일 공식 페이지 기준이며",
+     "replace": "가격·한도는 2027년 1월 1일 공식 페이지 기준이며",
+     "note": "P2-3"
+    },
+    {
+     "where": "ko mp-checked 안내",
+     "find": "기준일: 2026년 12월 21일.",
+     "replace": "기준일: 2027년 1월 1일.",
+     "note": "P2-3"
+    },
+    {
+     "where": "en 제목·og:title·twitter:title(3곳)",
+     "find": "Travel Insurance for Foreigners in Korea 2026",
+     "replace": "Travel Insurance for Foreigners in Korea 2027",
+     "note": "P2-3"
+    },
+    {
+     "where": "en JSON-LD headline(1곳)",
+     "find": "Travel Insurance from Korea 2026: Plans for Foreign Residents & Visitors",
+     "replace": "Travel Insurance from Korea 2027: Plans for Foreign Residents & Visitors",
+     "note": "P2-3"
+    },
+    {
+     "where": "en H1·data-share-title(&amp; 포함 2곳)",
+     "find": "Travel Insurance from Korea 2026: Plans for Foreign Residents &amp; Visitors",
+     "replace": "Travel Insurance from Korea 2027: Plans for Foreign Residents &amp; Visitors",
+     "note": "P2-3"
+    },
+    {
+     "where": "en 메타 설명 4필드",
+     "find": "checked December 21, 2026",
+     "replace": "checked January 1, 2027",
+     "note": "P2-3"
+    },
+    {
+     "where": "en art-summary",
+     "find": "checked on December 21, 2026",
+     "replace": "checked on January 1, 2027",
+     "note": "P2-3"
+    },
+    {
+     "where": "en 표 캡션·꼭 확인하세요 목록(2곳)",
+     "find": "as of December 21, 2026",
+     "replace": "as of January 1, 2027",
+     "note": "P2-3"
+    },
+    {
+     "where": "en mp-checked 안내",
+     "find": "As of December 21, 2026.",
+     "replace": "As of January 1, 2027.",
+     "note": "P2-3"
+    },
+    {
+     "where": "en 기준일(art-meta)",
+     "find": "Updated 2026-12-21",
+     "replace": "Updated 2027-01-01",
+     "note": "P2-3"
+    },
+    {
+     "where": "th 제목·og:title·twitter:title(3곳)",
+     "find": "ประกันเดินทางสำหรับคนต่างชาติในเกาหลี 2026 — เทียบแผนและเงื่อนไข",
+     "replace": "ประกันเดินทางสำหรับคนต่างชาติในเกาหลี 2027 — เทียบแผนและเงื่อนไข",
+     "note": "P2-3"
+    },
+    {
+     "where": "th JSON-LD headline·H1·data-share-title(3곳)",
+     "find": "ประกันเดินทางสำหรับคนต่างชาติในเกาหลี 2026 — คนพักอาศัยและผู้มาเยือน",
+     "replace": "ประกันเดินทางสำหรับคนต่างชาติในเกาหลี 2027 — คนพักอาศัยและผู้มาเยือน",
+     "note": "P2-3"
+    },
+    {
+     "where": "th 메타 설명 4필드·art-summary·캡션·목록·mp-checked(8곳)",
+     "find": "21 ธันวาคม 2026",
+     "replace": "1 มกราคม 2027",
+     "note": "P2-3"
+    },
+    {
+     "where": "th 기준일(art-meta)",
+     "find": "อัปเดต 2026-12-21",
+     "replace": "อัปเดต 2027-01-01",
+     "note": "P2-3"
+    }
+   ],
+   "evidence": [
+    {
+     "org": "국민건강보험공단",
+     "doc": "2027년도 건강·장기요양 보험료율 안내 — 외국인 지역가입자 평균보험료 167,030원(건강 146,650 + 장기요양 20,380)",
+     "date": "2026-12-08",
+     "effective": "2027-01-01",
+     "url": "https://www.nhis.or.kr/nhis/together/wbhaea01000m01.do?mode=view&articleNo=11015744",
+     "http": 200
+    }
+   ],
+   "verify": "세 페이지 제목·H1·og/twitter·JSON-LD headline·메타 설명·요약·표 캡션·기준일 표시가 2027로 바뀌고, 표시 날짜 \"2026년 12월 21일\"·\"December 21, 2026\"·\"21 ธันวาคม 2026\"이 남지 않았는지 확인한다(출처 확인 스탬프 확인/Checked/ตรวจสอบ 2026-12-21과 datePublished/dateModified 2026-12-21T05:00:00Z는 그대로). 2027년 평균보험료 167,030원과 146,650·20,380원이 유지되는지 확인.",
+   "notes": "P2-3 결정: 2026 가이드 유지(값 원복) 대신 2027 가이드로 승격 — NUM-15~17(다른 에버그린 가이드 3개 언어)과 동일 방식. datePublished/dateModified(2026-12-21T05:00:00Z)와 출처 확인 스탬프(확인 2026-12-21 …)는 그대로 두고, 에셋 버전 쿼리·이미지 파일명(…20261221-insurance-…webp)도 건드리지 않는다. SafetyWing·EKTA 요금은 2026-12-21 확인값을 그대로 옮긴 것이며 표시 기준일만 2027-01-01로 동기화한다."
   }
  ],
  "noChangeFindings": [
@@ -3845,44 +4332,78 @@
   }
  ],
  "validation": {
-  "version": "1.1.0",
+  "version": "1.2.0",
   "beforeAnchorCheck": {
-   "editsTotal": 305,
-   "matchedInLiveSnapshot": 305,
+   "editsTotal": 378,
+   "matchedInLiveSnapshot": 378,
    "unmatched": [],
-   "note": "2027-01-01 08:50 KST 라이브 재수집 스냅샷(HTML 원문 + calculators.js)에 각 edit의 find를 affected.liveUrls 페이지에 한해 배열 순서대로 적용한 시뮬레이션. 0건 누락."
+   "legacyV110": {
+    "editsTotal": 305,
+    "unchanged": 304,
+    "splitInto": 4,
+    "matchedInLiveSnapshot": 305
+   },
+   "newEditsV120": 73,
+   "note": "2027-01-01 14:1x KST 라이브 재수집 스냅샷(48 HTML + calculators.js)에 각 edit의 find를 affected.liveUrls 페이지에 한해 배열 순서대로 적용한 시뮬레이션. v1.1.0 305건(1건은 문맥 4건으로 분리)+v1.2.0 신규 전건 매치, 누락 0·no-op 0."
   },
   "destructiveSimulation": {
-   "editsApplied": 305,
+   "editsApplied": 378,
    "corruptedNumbers": 0,
    "checks": {
-    "corrupted_7.21%": [],
-    "corrupted_110.1%": [],
-    "sewer_2026usage_left": [],
-    "num06_공포전": 0,
-    "num06_공포되지않": 0,
-    "num06_아니요": 0,
-    "num07_공포전": 0,
-    "num02_공포전_html": 0,
-    "num03_현행요율_left": {
+    "p1_1_minwage_2026_labels_left": {
      "calc__living-cost.html": {},
      "guide__en__calc-living-cost.html": {},
      "guide__th__calc-living-cost.html": {}
     },
-    "num22_startkorea_2026rates_left": {
+    "p1_2_living_cost_labels_left": {
+     "calc__living-cost.html": {},
+     "guide__en__calc-living-cost.html": {},
+     "guide__th__calc-living-cost.html": {},
      "guide__start-korea.html": {},
      "guide__en__start-korea.html": {},
      "guide__th__start-korea.html": {}
     },
-    "num04_19pct_non_7.19_left": {
-     "guide__start-korea.html": [],
-     "guide__en__start-korea.html": [],
-     "guide__th__start-korea.html": []
+    "p1_3_premium_2026_labels_left": {
+     "guide__korea-travel-insurance.html": {},
+     "guide__en__korea-travel-insurance.html": {},
+     "guide__th__korea-travel-insurance.html": {},
+     "guide__start-korea.html": {},
+     "guide__en__start-korea.html": {},
+     "guide__th__start-korea.html": {}
+    },
+    "p2_1_meta_2026_left": {
+     "calc__medical-bill.html": {},
+     "calc__deposit.html": {},
+     "calc__gift-tax.html": {},
+     "calc__acqtax.html": {}
+    },
+    "p2_2_css_comment_2026_12_23_preserved": 3,
+    "p2_2_medical_bill_2026_12_23_total": 3,
+    "p2_3_travel_insurance_2026_display_dates_left": {
+     "guide__korea-travel-insurance.html": {},
+     "guide__en__korea-travel-insurance.html": {},
+     "guide__th__korea-travel-insurance.html": {}
+    },
+    "corrupted_7.21%": {},
+    "corrupted_110.1%": {},
+    "sewer_2026usage_left": {},
+    "num06_공포전": 0,
+    "num02_공포전_html": 0,
+    "num07_공포전": 0,
+    "rir_19.7%_preserved": {
+     "guide__start-korea.html": 0,
+     "guide__en__start-korea.html": 0,
+     "guide__th__start-korea.html": 0
+    },
+    "nhis_7.19%_preserved": {
+     "guide__start-korea.html": 3,
+     "guide__en__start-korea.html": 3,
+     "guide__th__start-korea.html": 3
     }
    }
   },
   "dateMetadataUnchanged": {
-   "pagesChecked": 49,
+   "pagesChecked": 48,
    "datePublishedOrModifiedChanged": [],
    "verifyStampDelta": {
     "확인 2026-12-21": 0,
@@ -3894,12 +4415,64 @@
    }
   },
   "welfarePatchC06Sequential": {
-   "patch": "data/dpick-welfare-calc-patch-20270101.json @ d1770f52",
+   "patch": "data/dpick-welfare-calc-patch-20270101.json v1.1.0 (commit 83998031, SHA-256 492bff280911e0e9cb9cf33a0fec82bd2d544ca869d9f0e2f3918406380ebb9a)",
    "c06EditHitsAfterThisPack": [
     1,
     1
    ],
-   "note": "NUM-01~22 적용 후 C-06 edit 2건 모두 find 일치(순차 호환)."
+   "c04EditHitsAfterThisPack": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "legacyD1770f52C06EditHitsAfterThisPack": [
+    1,
+    1
+   ],
+   "note": "v1.2.0 적용 후 welfare v1.1.0(83998031) C-06 edit 2건(year-end-refund·card)·C-04 edit 7건(medical-bill) 모두 find 일치(순차 호환). 직전 d1770f52 C-06 2건도 일치."
+  },
+  "duplicateFinds": {
+   "groups": 24,
+   "conflictingReplaces": 0,
+   "samePageOverlapGroups": [
+    {
+     "find": "기준일 2026-12-22",
+     "pages": [
+      "calc__electricity.html"
+     ]
+    },
+    {
+     "find": "158,630",
+     "pages": [
+      "calc__living-cost.html",
+      "guide__en__calc-living-cost.html",
+      "guide__th__calc-living-cost.html"
+     ]
+    },
+    {
+     "find": "140,210",
+     "pages": [
+      "calc__living-cost.html",
+      "guide__en__calc-living-cost.html",
+      "guide__th__calc-living-cost.html"
+     ]
+    },
+    {
+     "find": "18,420",
+     "pages": [
+      "calc__living-cost.html",
+      "guide__en__calc-living-cost.html",
+      "guide__th__calc-living-cost.html"
+     ]
+    }
+   ],
+   "samePageOverlapResidual": [],
+   "editsWithMultiHitOnOnePageCount": 145,
+   "note": "중복 find는 모두 치환문이 동일하다(충돌 0). 일부 그룹(4개)은 같은 페이지가 두 항목의 affected.liveUrls에 모두 들어 있으나 치환문이 같아 순차 적용 때 두 번째 edit는 no-op이며, 시뮬레이션 후 해당 페이지에 원래 find가 0건임을 확인했다. 나머지 중복 find는 페이지 집합이 서로 분리돼 있다. 한 페이지에서 여러 번 매치되는 edit(editsWithMultiHitOnOnePageCount)는 메타 설명 4필드·표 반복 등 의도된 다중 치환이다. v1.1.0의 305개 앵커 find는 재작성하지 않는다(P3-3)."
   },
   "forbiddenWords": {
    "checkedCount": 28,
@@ -3918,23 +4491,24 @@
   "liveUnchanged": true
  },
  "guardrails": [
-  "라이브 사이트(dpick.net)·data/articles.json·data/manifest.json 무변경. 이 팩은 modu-kr/dpick-assets main의 스테이징 문서 2개(data/dpick-2027-numbers-sync-pack-20270101.json/.md)만 갱신한다(추가 전용 커밋).",
+  "라이브 사이트(dpick.net)·data/articles.json·data/manifest.json 무변경. 이 팩은 modu-kr/dpick-assets main의 스테이징 문서 2개(data/dpick-2027-numbers-sync-pack-20270101.json/.md)만 갱신한다(동일 경로 새 커밋, 추가 전용).",
   "적용 범위는 각 항목 affected.liveUrls 페이지로 한정한다(페이지 단위 적용, 사이트 전역 치환 금지). 배열 순서대로 1회 적용하고, find가 현재 라이브와 다르면 그 edit만 건너뛴다.",
-  "ISO 날짜(datePublished·dateModified)와 출처 확인 스탬프(확인/Checked/ตรวจสอบ 2026-12-…)는 수정하지 않는다. 기준일 표기는 \"기준일 2026-12-21\" 같은 문맥 find로만 바꾼다.",
+  "ISO 날짜(datePublished·dateModified)와 출처 확인 스탬프(확인/Checked/ตรวจสอบ 2026-12-…)는 수정하지 않는다. 기준일 표기는 \"기준일 2026-12-21\" 같은 문맥 find로만 바꾼다. v1.2.0은 CSS 주석의 날짜까지 건드리지 않도록 ISO 날짜 단독 find를 쓰지 않는다.",
   "확정 수치는 1차 공식 출처(법령·고시·공고·공단 안내) HTTP 200 확인분만 after에 넣었다. 미확정 항목은 unconfirmed에 분리했고 after에 추정값을 넣지 않았다.",
   "개인정보·내부 명칭·금지 표현 0건. 외부에 공개된 공식 기관 명칭·법령 번호만 인용한다.",
   "수치를 다시 계산해야 하는 예시(연봉 실수령액·생활비 4대보험)는 같은 계산식·끝수 처리(10원 미만 절사·원 단위 반올림)를 적용해 before→after를 산출했다.",
-  "v1.1.0은 v1.0.0(커밋 fef75746)을 대체한다. 같은 파일 경로를 갱신하므로 후속 패치(data/dpick-welfare-calc-patch-20270101.json C-06)는 v1.1.0을 먼저 적용한 뒤 순차 적용한다."
+  "v1.2.0은 v1.1.0(커밋 53e74a39)을 대체한다. 같은 파일 경로를 갱신하므로 후속 패치(data/dpick-welfare-calc-patch-20270101.json v1.1.0 @ 83998031 C-06·C-04)는 v1.2.0을 먼저 적용한 뒤 순차 적용한다."
  ],
  "applyGuide": {
-  "order": "NUM-01 → NUM-22 순(각 항목 edits 배열 순서). NUM-22는 NUM-04·05·17과 같은 start-korea 페이지를 다루므로 마지막에 적용한다.",
-  "scope": "페이지 단위 적용 — 각 항목의 affected.liveUrls로 한정하고 사이트 전역 치환은 금지한다. 짧은 숫자·날짜 토큰은 반드시 문맥이 붙은 find(예: \"합계 약 9.7%\", \"기준일 2026-12-21\")로만 치환한다.",
+  "order": "NUM-01 → NUM-23 순(각 항목 edits 배열 순서). NUM-22는 NUM-03·04·05·17과 같은 start-korea 페이지를 다루므로 끝에, NUM-23은 korea-travel-insurance 3개 언어를 다루므로 마지막에 적용한다.",
+  "scope": "페이지 단위 적용 — 각 항목의 affected.liveUrls로 한정하고 사이트 전역 치환은 금지한다. 짧은 숫자·날짜 토큰은 반드시 문맥이 붙은 find(예: \"합계 약 9.7%\", \"<span>기준일 2026-12-23</span>\")로만 치환한다.",
   "perPageOnce": "같은 find가 여러 항목에 나와도 치환문이 같다. 페이지별 1회 적용되며 이미 치환된 페이지에서는 no-op이다.",
+  "duplicateFindPolicy": "중복 find는 모두 치환문 동일·적용 페이지 집합 분리(같은 페이지 겹침 0)를 시뮬레이션으로 확인했다(validation.duplicateFinds). 기존 305앵커의 find는 재작성하지 않는다.",
   "dateRule": "datePublished·dateModified(ISO)와 출처 확인 스탬프(확인/Checked/ตรวจสอบ 2026-12-…)는 건드리지 않는다. 기준일 표기·기준일 문장만 갱신한다. 출처별 확인 스탬프는 실제 재확인한 출처에 한해 별도로 갱신한다.",
   "checkBeforeApply": "각 항목 edits[].find가 현재 라이브 HTML/JS에 존재하는지 먼저 확인한다. 없으면 그 edit는 건너뛴다.",
   "rebuild": "정적 계산기 본문은 생성기/템플릿에서, 계산식은 /assets/js/calculators.js id 블록에서 수정 후 재빌드·배포. 배포 후 캐시 버전 쿼리 갱신.",
-  "postCheck": "\"항목별 verify 문구를 라이브에서 검색하고, calc/salary·calc/unemployment는 실제 입력값으로 결과 숫자를 대조한다. v1.1.0의 P1-1·P1-2·P1-6는 치환 후 19.7%·7.19%·2027년 사용분 문장이 그대로인지 확인한다.\"",
-  "compatibility": "data/dpick-welfare-calc-patch-20270101.json(d1770f52) C-06은 이 팩(NUM-20 등)을 먼저 적용한 뒤 순차 적용한다(시뮬레이션에서 C-06 edit 2건 모두 일치 확인)."
+  "postCheck": "항목별 verify 문구를 라이브에서 검색하고, calc/salary·calc/unemployment는 실제 입력값으로 결과 숫자를 대조한다. v1.2.0은 치환 후 2026년 최저임금·제2025-47호·8.1348%·4.0674%·2026년 평균보험료·2026 average premium·ค่าเบี้ยเฉลี่ยปี 2026이 0건인지 확인한다. 직전 v1.1.0의 P1-1·P1-2·P1-6 확인(19.7%·7.19%·2027년 사용분 문장 유지)도 함께 본다.",
+  "compatibility": "data/dpick-welfare-calc-patch-20270101.json v1.1.0(커밋 83998031, SHA-256 492bff28…) C-06 edit 2건(year-end-refund·card)과 C-04 edit 7건(medical-bill)은 이 팩(NUM-13·18·20 등)을 먼저 적용한 뒤 순차 적용한다(시뮬레이션에서 전건 일치 확인)."
  },
  "sources": [
   {
@@ -4071,154 +4645,237 @@
   }
  ],
  "packId": "dpick-2027-numbers-sync-pack-20270101",
- "version": "1.1.0",
- "revision": "독립 교차검수 수정요청 전량 반영 개정 v1.1.0 (2027-01-01) — P1 6 · P2 7 · P3 7 해소, NUM-22(start-korea 4대보험 요율) 신설, 항목 22·edit 305건. 라이브·manifest.json 무변경(스테이징 문서 갱신 전용).",
+ "version": "1.2.0",
+ "revision": "독립 재검수(3차) 수정요청 전량 반영 개정 v1.2.0 (2027-01-01) — P1 3(최저임금 라벨·4대보험 출처 9문장·평균보험료 라벨) · P2 3 · P3 4 해소, NUM-23(korea-travel-insurance 2027 가이드 승격) 신설, 항목 23·edit 378건. 라이브·manifest.json 무변경(스테이징 문서 갱신 전용).",
  "supersedes": {
-  "version": "1.0.0",
-  "commit": "fef757464c821b30db38d14003b9aeded19a5671",
-  "jsonSha256": "41b24f7ff9dd1add5243c01a055d439684599487b4beb081411232123c0f5278",
-  "mdSha256": "06c560e59e3dd69846a1ab1e6d69bc3e9805187c80e1ba196a4da30e9b24d617"
+  "version": "1.1.0",
+  "commit": "53e74a39b01bf6a41291e3f6d45495d56a9587e8",
+  "jsonSha256": "0418ac2c926ed56952eda6d8ecafa5fb1e05f6a064945e0d302f94ebbc8d73b4",
+  "mdSha256": "09c267f15d41cdf16f0758e861e470dfb9fe0a4f3e9e900e40641b974cab0f2a"
  },
  "reviewResolution": {
-  "reviewer": "독립 교차검수(읽기 전용)",
-  "reviewReport": "2027-01-01 04:49~05:02 KST (P0 0 · P1 6 · P2 7 · P3 7)",
+  "reviewer": "3팀 UNA(@una78) 독립 재검수(읽기 전용)",
+  "reviewedVersion": "1.1.0 (commit 53e74a39)",
+  "reviewReport": "2027-01-01 13:54~14:05 KST (P0 0 · P1 3 · P2 3 · P3 4)",
   "resolvedCounts": {
-   "P1": 6,
-   "P2": 7,
-   "P3": 7
+   "P1": 3,
+   "P2": 3,
+   "P3": 4
   },
   "findings": [
    {
     "id": "P1-1",
     "item": "NUM-03",
     "status": "resolved",
-    "resolution": "\"9.7%\" 단독 find 제거 → ko \"합계 약 9.7%\"·en \"about 9.7%\"·th \"ประมาณ 9.7%\" 문맥 find 3건으로 분리(각 3곳 치환). 수도권 RIR 19.7%(각 4곳) 보존, 110.1% 생성 0."
+    "resolution": "calc/living-cost ko/en/th 최저임금 2026 라벨 전수 정정(22 edits): ko 메타 설명 4필드 \"2026 최저임금 월 2,236,300원\"→2027, FAQ 질문·답변(본문+JSON-LD 2곳씩) 2027, 출처 사용 문구 2건(최저임금위원회·노동포털) 연도 2027·고시번호 제2025-47호→제2026-60호, 링크 제목 2027년 적용 최저임금 고시(ko/en/th)+링크 URL bultnId 4657→4774(2027년 고시 원문, HTTP 200 실측), en FAQ 2027, en H1·data-share-title은 \"&amp;\" 포함 문자열(\"Living Cost &amp; Remittance Guide 2026\"), en art-summary 2문장, en keywords \"Korea minimum wage 2026\"→2027, th H2·FAQ 질문·공고번호(ฉบับที่ 2025-47→2026-60)·노동포털 문구 2027."
    },
    {
     "id": "P1-2",
-    "item": "NUM-04",
+    "item": "NUM-03 · NUM-22",
     "status": "resolved",
-    "resolution": "\"19%\" 단독 find 제거 → \"19% 단일세율\"·\"19% flat\"·\"อัตราภาษีเดียว 19%\" 등 문맥 find로 분리. 건강보험료율 7.19%(3개 언어 각 2곳) 보존, 7.21% 생성 0. EN/TH의 기한 \"December 31, 2026\"·\"31 ธันวาคม 2026\"(단일세율 문맥)도 2029로 함께 갱신."
+    "resolution": "4대보험 출처 사용 문구 9문장(3언어×3문장) 라벨을 2027로(ko 2026년 기준→2027년 기준·2026년 1월 기준→2027년 1월 기준·2026년 직장가입자→2027년 직장가입자, en 2026 basis→2027 basis·as of January 2026→January 2027·2026 employee health→2027, th ข้อมูลปี 2026→2027·ณ มกราคม 2026→2027·ปี 2026 อัตราเบี้ยประกันสุขภาพลูกจ้าง→2027) + 합산율 8.1348%→8.1894%·4.0674%→4.0947%(3개 언어, 7.19%×1.139=8.18941%·절반 4.094705%). 같은 출처 항목의 NHIS 링크 제목·URL도 2026년도 공지(20251204_banner_pop01.do)에서 2027년도 건강·장기요양 보험료율 안내(articleNo=11015744, HTTP 200)로 갱신 — living-cost는 NUM-03, start-korea는 NUM-22에 동일 edit."
    },
    {
     "id": "P1-3",
-    "item": "NUM-14",
+    "item": "NUM-05",
     "status": "resolved",
-    "resolution": "리뷰 권고 ① 채택: 2026년 가이드 유지. v1.0.0 e3~e6(본문 최저시급 10,320→10,700 교체, \"2026년 4대보험:\" 라벨 변경) 삭제, \"2027년 변경\" 예고 줄(e0~e2)만 확정 수치(장기요양 13.90%·0.9994%, 고용보험 2.0%·1.0%)로 정정하고 \"10,700원 예정\"→\"확정\", 기준 안내·참고 문장 갱신."
-   },
-   {
-    "id": "P1-4",
-    "item": "NUM-06",
-    "status": "resolved",
-    "resolution": "편집 6→37건으로 확대: 제목·메타 설명·요약·핵심 포인트 3개·하루 금액표·비교표(머리글+2행)·③④⑤ 본문·목록·FAQ 4문항(JSON-LD 포함)·꼭 확인하세요·출처 라벨, 새 출처 2건(대통령령 제37052·37053호). 적용 후 공포 전 0·공포되지 않 0·아니요 0·현행 보험료율 1.8%/0.9% 0(역사 서술 \"1.8%→2.0%\"만 유지), 미확정은 주 6일 지급에만."
-   },
-   {
-    "id": "P1-5",
-    "item": "NUM-22 신설",
-    "status": "resolved",
-    "resolution": "start-korea ko/en/th 4대보험 요율 동기화 항목 신설: 국민연금 10%(근로자 5.0%)·장기요양 13.90%(0.9994%)·고용보험 2.0%(근로자 1.0%)·보수월액 200만원 장기요양 9,440→9,990원·건강+장기요양 8.1348→8.1894%. 본문·표·FAQ(JSON-LD)·출처 사용 문구·표 캡션 갱신(23 edits)."
-   },
-   {
-    "id": "P1-6",
-    "item": "NUM-11",
-    "status": "resolved",
-    "resolution": "하수도 표 셀은 셀 문장 전체 교체(단가 480→560원/㎥ + 적용 기준 \"2026년 사용분 (2027년 560원 예정)\"→\"2027년 1월 1일 사용분부터\", en/th 동일). 치환 순서를 ①수도 문단·출처(e9~e11) → ②표 셀(e6~e8)로 재배열하고 edit note에 명시. 전기 분기 표기는 ko/en/th 모두 2027년 1분기로 통일."
+    "resolution": "평균보험료 문형별 연도 라벨 정정(7 edits): ko \"2026년 평균보험료\"→2027(여행자보험 4곳)·\"2026 외국인 평균보험료\"→2027(start-korea 2곳), en \"2026 average premium\"→2027(3곳)·\"2026 foreign average monthly premium\"→2027(2곳)·\"in 2026 is KRW 167,030\"→2027(1곳), th \"ค่าเบี้ยเฉลี่ยปี 2026\"→2027(3곳)·\"ปี 2026 เท่ากับ 167,030\"→2027(3곳). 적용 후 158,630 및 2026년 라벨 0건."
    },
    {
     "id": "P2-1",
-    "item": "NUM-15/16/17",
+    "item": "NUM-13 · NUM-18",
     "status": "resolved",
-    "resolution": "\"2026\" 단독 find 삭제 → 제목·H1 문자열을 언어별로 직접 지정(예: \"한국 eSIM 비교 2026\"→2027, \"Korea eSIM Comparison 2026\"→2027, \"eSIM เกาหลี 2026\"→2027). 메타 설명 날짜는 별도 edit. 에셋 버전 쿼리·이미지 파일명·날짜 무변경."
+    "resolution": "메타 설명 4계산기 18필드 연도 정정: medical-bill \"2026년 기준 본인부담률…\"(4필드)→2027년 기준, deposit \"2026년 기준 세율…\"(5필드)→2027년 기준, gift-tax \"2026년 시행 상속세 및 증여세법 기준으로\"(4필드)→\"2027년 기준 상속세 및 증여세법으로\" + JSON-LD 앱 이름 2곳(2026 시행→2027년 기준), acqtax \"2026년 지방세법 기준으로\"(5필드)→2027년 지방세법. 법령 시행일(2026-01-02 등) 표기는 본문·출처에 그대로 두었다(2027년 세율·법령 변경 없음, NC-08)."
    },
    {
     "id": "P2-2",
-    "item": "NUM-03/15/16/17",
+    "item": "NUM-13",
     "status": "resolved",
-    "resolution": "ISO 날짜 앵커(\"2026-12-21\"·\"2026-12-22\" 단독) 제거 → \"기준일 2026-12-21\"·\"Updated 2026-12-21\"·\"อัปเดต 2026-12-21\" 등 기준일 문맥으로 좁힘. datePublished/dateModified·확인 스탬프는 무변경(시뮬레이션에서 전 문서 불변 확인). 자연어 기준일 문장은 본문·메타에 적용하되 living-cost 송금 화면 캡처 예시 날짜는 보호. applyGuide에 원칙 명시."
+    "resolution": "v1.1.0 e1(\"2026-12-23\" 단독 find) 제거 → 문맥 4건으로 분리: \"<span>기준일 2026-12-23</span>\"(art-meta), \"기준일 2026-12-23</div>\"(푸터), \"입력값과 2026-12-23 기준으로 공개된 법령·요율을\", \"입력값과 2026-12-23 기준으로 공개된 국민건강보험법\". CSS 주석 3곳(2026-12-23 모바일 메뉴 드로어·지시·P2-1 이력)은 보존(적용 후 medical-bill 잔존 2026-12-23 = 3, 전부 CSS 주석)."
    },
    {
     "id": "P2-3",
-    "item": "NUM-02",
+    "item": "NUM-23 신설",
     "status": "resolved",
-    "resolution": "FAQ·입력표·기준 카드·기준일·반올림·예시 1 등 잔존 \"공포 전\"을 전수 정리(NUM-02 재작성, 32 edits). 적용 후 calc/unemployment HTML 공포 전 0·개정안 0·현행 0."
-   },
-   {
-    "id": "P2-4",
-    "item": "NUM-02",
-    "status": "resolved",
-    "resolution": "upperRegime 토글 제거(id=\"ue-regime\" 버튼 → \"이직일로 자동 적용\" 안내), 상한은 이직일(2027-01-01)로만 결정(대통령령 제37052호 부칙 제2조). 경고문도 확정 시행령·부칙 제2조로 갱신."
-   },
-   {
-    "id": "P2-5",
-    "item": "NUM-07",
-    "status": "resolved",
-    "resolution": "\"2026년 12월 25일 기준 … 80만 원을 담은 개정 시행령은 아직 공포되지 않았습니다.\" 문장을 확정 문구로 edit 추가. 적용 후 해당 기사 공포 전 0·공포되지 않 0."
-   },
-   {
-    "id": "P2-6",
-    "item": "NUM-17",
-    "status": "resolved(narrowed)",
-    "resolution": "리뷰 허용 옵션 채택: 2027년 여행 변경 5건은 ko korea-transport 본문(하단 기준일 문단)에만 추가하고 제목·verify를 ko 한정으로 정정. en/th 3개 가이드는 제목·기준일만 동기화하며 5건 번역 문단은 후속 번역 과제로 notes에 명시. e3 find를 korea-transport 하단 문장 전체로 좁혀 first-90-days 페이지에 잘못 들어가지 않게 보정."
-   },
-   {
-    "id": "P2-7",
-    "item": "NUM-16/17",
-    "status": "resolved",
-    "resolution": "EN/TH 표시 날짜 edit 추가: \"December 22, 2026\"→\"January 1, 2027\", \"22 ธันวาคม 2026\"→\"1 มกราคม 2027\"(편의점·택스리펀드·인천공항 각 8~9곳), \"December 21, 2026\"→\"January 1, 2027\", \"21 ธันวาคม 2026\"→\"1 มกราคม 2027\", 약어 \"Dec 21, 2026\"→\"Jan 1, 2027\"·\"21 ธ.ค. 2026\"→\"1 ม.ค. 2027\"(eSIM·교통), \"Dec 21, 2026\" 메타 설명 포함."
+    "resolution": "결정: 2026 가이드 유지(값 원복) 대신 2027 가이드로 승격(NUM-15~17과 동일 방식). korea-travel-insurance 3개 언어 제목·H1·og/twitter·JSON-LD headline·메타 설명·요약·표 캡션·표시 기준일을 2027로 동기화(18 edits). 표시 날짜 \"2026년 12월 21일\"/\"December 21, 2026\"/\"21 ธันวาคม 2026\" 0건, datePublished/dateModified·확인 스탬프·에셋 쿼리·이미지 파일명은 무변경."
    },
    {
     "id": "P3-1",
-    "item": "NUM-20",
+    "item": "liveRecheck",
     "status": "resolved",
-    "resolution": "numbers[0].after \"그대로 유지(2026년 소득)}\" → \"그대로 유지(2026년 소득 기준)\"."
+    "resolution": "\"수정 대상 49개 HTML URL + calculators.js\" → \"수정 대상 48개 HTML + /assets/js/calculators.js (총 49개 문서)\"로 정정(affected.liveUrls 합집합 48 HTML + JS 1 = 49)."
    },
    {
     "id": "P3-2",
-    "item": "NUM-10/18/19",
+    "item": "applyGuide.postCheck",
     "status": "resolved",
-    "resolution": "중복 edit 제거: NUM-10 e2(동일 find), NUM-18의 /calc/cartax 기준일 중복 및 영향 밖 /calc/year-end-refund 기준일(NUM-20에서 처리), NUM-19의 /calc/rent-conversion 기준일(NUM-18 e9에서 처리). applyGuide에 \"페이지별 1회 적용(이미 치환된 페이지는 no-op)\" 명시."
+    "resolution": "값 안에 들어 있던 이중 인용부호 제거(평문 문자열로 정리) 및 v1.2.0 확인 항목 추가."
    },
    {
     "id": "P3-3",
-    "item": "NUM-04",
-    "status": "resolved",
-    "resolution": "3개 언어 모두 지방소득세 포함 23.1% 병기 edit 추가(ko 3곳·en 2곳·th 2곳). verify 문구와 일치."
+    "item": "전반(중복 find)",
+    "status": "resolved(documented)",
+    "resolution": "중복 find 그룹을 전수 재감사해 validation.duplicateFinds에 기록: 모든 그룹 치환문 동일(충돌 0)·같은 페이지가 두 항목에 모두 걸리는 4그룹도 치환문이 같아 두 번째 edit는 no-op이며 시뮬레이션 후 원 find 0건 확인·나머지는 페이지 집합 분리. v1.1.0의 305개 앵커 find는 재작성하지 않고(앵커 변형 위험), applyGuide.duplicateFindPolicy에 무해 근거를 명시."
    },
    {
     "id": "P3-4",
-    "item": "NUM-02",
+    "item": "liveRecheck",
     "status": "resolved",
-    "resolution": "calcUnemployment 경고 \"시행령 개정안 부칙상\" → \"대통령령 제37052호 부칙 제2조\" 문구로 갱신(시행 2027-01-01 전 이직자 종전 규정)."
-   },
-   {
-    "id": "P3-5",
-    "item": "전반(applyGuide)",
-    "status": "resolved",
-    "resolution": "applyGuide.scope에 \"페이지 단위 적용 — affected.liveUrls로 한정, 사이트 전역 치환 금지, 짧은 숫자 토큰은 문맥 find\" 명시. P1-1·P1-2·P1-6의 짧은 숫자 find는 모두 문맥 find로 교체."
-   },
-   {
-    "id": "P3-6",
-    "item": "NUM-14",
-    "status": "resolved",
-    "resolution": "\"최저시급 10,700원 예정\"→\"확정\"(ko), 기준 안내·참고 문장을 \"2026년 요율은 2026년 기준, 2027년 변경분은 2027년 1월 1일 기준 확정\"으로 갱신(3개 언어)."
-   },
-   {
-    "id": "P3-7",
-    "item": "NUM-13",
-    "status": "resolved",
-    "resolution": "evidence를 대통령령 제36675호(2026-09-15, 별표 2 제5호의2) + 보건복지부고시 제2026-259호(2026-12-15)로 정정. confirmed2027의 medical_visits 행도 같은 내용으로 정정(2026-12-29 국무회의 제37051호는 별건)."
+    "resolution": "diffVsBaseline 문구를 2027-01-01 14:1x KST 재수집 실측으로 갱신: HTML 기준선 대비 +1017~+1262 B(전 페이지 공통 신규 인라인 스크립트 dpLangHiddenFlag 660 B + Cloudflare beacon 재배치·해시 변동), calculators.js 바이트·SHA 동일(64a4f247…), 앵커 전건 유지."
    }
   ],
   "decisions": [
-   "NUM-14: 2026년 가이드 유지(리뷰 권고 ①) — 2027년 요율은 \"2027년 변경\" 예고 줄에서만 확정 값으로 안내",
-   "NUM-17: 2027년 여행 변경 5건은 ko korea-transport 한정(리뷰 허용 옵션) — en/th 번역 문단은 후속 과제",
-   "NUM-02: 상한액 토글 제거·이직일 자동 적용(리뷰 권고) — 계산 로직은 sep >= \"2027-01-01\"로만 결정"
+   "P2-3: korea-travel-insurance를 2026 가이드로 두지 않고 2027 가이드로 승격(NUM-23) — 다른 에버그린 가이드(NUM-15~17)와 일관되고 2027-01-01 기준 사이트에 2026 평균보험료 라벨이 남지 않게 한다.",
+   "P1-1 고시 링크: 제목뿐 아니라 URL도 2027년 고시(bultnId=4774, 제2026-60호)로 교체했다. 4657은 2026년 고시(제2025-47호·10,320원) 원문임을 실측 확인했다.",
+   "P1-2 NHIS 링크: living-cost(NUM-03)와 start-korea(NUM-22) 모두 NHIS 2027년도 보험료율 안내(articleNo=11015744, 2026-12-08)로 제목·URL을 갱신했다.",
+   "P3-3 중복 find: 기존 305개 앵커 find를 재작성하지 않고 치환문 동일·페이지 분리 검증으로 무해함을 문서화했다."
   ]
  },
  "liveRecheck": {
-  "checkedAtKst": "2027-01-01 08:51 KST",
-  "targets": "수정 대상 49개 HTML URL + /assets/js/calculators.js?v=20261230a193",
-  "http200": "49/49 HTML + JS 200",
-  "diffVsBaseline": "HTML 전 페이지 +367 B(Cloudflare cloudflareinsights beacon 1개) 외 본문 차이 0 · calculators.js 바이트·SHA 동일(64a4f247…)"
- }
+  "checkedAtKst": "2027-01-01 14:12 KST",
+  "targets": "수정 대상 48개 HTML + /assets/js/calculators.js (총 49개 문서)",
+  "http200": "48/48 HTML + JS 200",
+  "diffVsBaseline": "HTML 전 페이지 기준선 대비 +1017~+1262 B(전 페이지 공통 신규 인라인 스크립트 dpLangHiddenFlag 660 B + Cloudflare beacon 재배치·해시 변동) · 어떤 find와도 겹치지 않아 앵커 유지 · calculators.js 바이트·SHA 동일(64a4f247…)",
+  "liveDriftNote": "현재 라이브 HTML은 팩 baseline(2027-01-01 04:45 KST) 대비 커졌지만 본문 차이는 없고, v1.1.0 305앵커와 v1.2.0 신규·수정 edit 전건이 그대로 매치된다."
+ },
+ "reviewHistory": [
+  {
+   "version": "1.1.0",
+   "reviewedVersion": "1.0.0 (commit fef75746)",
+   "reviewer": "독립 교차검수(읽기 전용)",
+   "reviewReport": "2027-01-01 04:49~05:02 KST (P0 0 · P1 6 · P2 7 · P3 7)",
+   "resolvedCounts": {
+    "P1": 6,
+    "P2": 7,
+    "P3": 7
+   },
+   "findings": [
+    {
+     "id": "P1-1",
+     "item": "NUM-03",
+     "status": "resolved",
+     "resolution": "\"9.7%\" 단독 find 제거 → ko \"합계 약 9.7%\"·en \"about 9.7%\"·th \"ประมาณ 9.7%\" 문맥 find 3건으로 분리(각 3곳 치환). 수도권 RIR 19.7%(각 4곳) 보존, 110.1% 생성 0."
+    },
+    {
+     "id": "P1-2",
+     "item": "NUM-04",
+     "status": "resolved",
+     "resolution": "\"19%\" 단독 find 제거 → \"19% 단일세율\"·\"19% flat\"·\"อัตราภาษีเดียว 19%\" 등 문맥 find로 분리. 건강보험료율 7.19%(3개 언어 각 2곳) 보존, 7.21% 생성 0. EN/TH의 기한 \"December 31, 2026\"·\"31 ธันวาคม 2026\"(단일세율 문맥)도 2029로 함께 갱신."
+    },
+    {
+     "id": "P1-3",
+     "item": "NUM-14",
+     "status": "resolved",
+     "resolution": "리뷰 권고 ① 채택: 2026년 가이드 유지. v1.0.0 e3~e6(본문 최저시급 10,320→10,700 교체, \"2026년 4대보험:\" 라벨 변경) 삭제, \"2027년 변경\" 예고 줄(e0~e2)만 확정 수치(장기요양 13.90%·0.9994%, 고용보험 2.0%·1.0%)로 정정하고 \"10,700원 예정\"→\"확정\", 기준 안내·참고 문장 갱신."
+    },
+    {
+     "id": "P1-4",
+     "item": "NUM-06",
+     "status": "resolved",
+     "resolution": "편집 6→37건으로 확대: 제목·메타 설명·요약·핵심 포인트 3개·하루 금액표·비교표(머리글+2행)·③④⑤ 본문·목록·FAQ 4문항(JSON-LD 포함)·꼭 확인하세요·출처 라벨, 새 출처 2건(대통령령 제37052·37053호). 적용 후 공포 전 0·공포되지 않 0·아니요 0·현행 보험료율 1.8%/0.9% 0(역사 서술 \"1.8%→2.0%\"만 유지), 미확정은 주 6일 지급에만."
+    },
+    {
+     "id": "P1-5",
+     "item": "NUM-22 신설",
+     "status": "resolved",
+     "resolution": "start-korea ko/en/th 4대보험 요율 동기화 항목 신설: 국민연금 10%(근로자 5.0%)·장기요양 13.90%(0.9994%)·고용보험 2.0%(근로자 1.0%)·보수월액 200만원 장기요양 9,440→9,990원·건강+장기요양 8.1348→8.1894%. 본문·표·FAQ(JSON-LD)·출처 사용 문구·표 캡션 갱신(23 edits)."
+    },
+    {
+     "id": "P1-6",
+     "item": "NUM-11",
+     "status": "resolved",
+     "resolution": "하수도 표 셀은 셀 문장 전체 교체(단가 480→560원/㎥ + 적용 기준 \"2026년 사용분 (2027년 560원 예정)\"→\"2027년 1월 1일 사용분부터\", en/th 동일). 치환 순서를 ①수도 문단·출처(e9~e11) → ②표 셀(e6~e8)로 재배열하고 edit note에 명시. 전기 분기 표기는 ko/en/th 모두 2027년 1분기로 통일."
+    },
+    {
+     "id": "P2-1",
+     "item": "NUM-15/16/17",
+     "status": "resolved",
+     "resolution": "\"2026\" 단독 find 삭제 → 제목·H1 문자열을 언어별로 직접 지정(예: \"한국 eSIM 비교 2026\"→2027, \"Korea eSIM Comparison 2026\"→2027, \"eSIM เกาหลี 2026\"→2027). 메타 설명 날짜는 별도 edit. 에셋 버전 쿼리·이미지 파일명·날짜 무변경."
+    },
+    {
+     "id": "P2-2",
+     "item": "NUM-03/15/16/17",
+     "status": "resolved",
+     "resolution": "ISO 날짜 앵커(\"2026-12-21\"·\"2026-12-22\" 단독) 제거 → \"기준일 2026-12-21\"·\"Updated 2026-12-21\"·\"อัปเดต 2026-12-21\" 등 기준일 문맥으로 좁힘. datePublished/dateModified·확인 스탬프는 무변경(시뮬레이션에서 전 문서 불변 확인). 자연어 기준일 문장은 본문·메타에 적용하되 living-cost 송금 화면 캡처 예시 날짜는 보호. applyGuide에 원칙 명시."
+    },
+    {
+     "id": "P2-3",
+     "item": "NUM-02",
+     "status": "resolved",
+     "resolution": "FAQ·입력표·기준 카드·기준일·반올림·예시 1 등 잔존 \"공포 전\"을 전수 정리(NUM-02 재작성, 32 edits). 적용 후 calc/unemployment HTML 공포 전 0·개정안 0·현행 0."
+    },
+    {
+     "id": "P2-4",
+     "item": "NUM-02",
+     "status": "resolved",
+     "resolution": "upperRegime 토글 제거(id=\"ue-regime\" 버튼 → \"이직일로 자동 적용\" 안내), 상한은 이직일(2027-01-01)로만 결정(대통령령 제37052호 부칙 제2조). 경고문도 확정 시행령·부칙 제2조로 갱신."
+    },
+    {
+     "id": "P2-5",
+     "item": "NUM-07",
+     "status": "resolved",
+     "resolution": "\"2026년 12월 25일 기준 … 80만 원을 담은 개정 시행령은 아직 공포되지 않았습니다.\" 문장을 확정 문구로 edit 추가. 적용 후 해당 기사 공포 전 0·공포되지 않 0."
+    },
+    {
+     "id": "P2-6",
+     "item": "NUM-17",
+     "status": "resolved(narrowed)",
+     "resolution": "리뷰 허용 옵션 채택: 2027년 여행 변경 5건은 ko korea-transport 본문(하단 기준일 문단)에만 추가하고 제목·verify를 ko 한정으로 정정. en/th 3개 가이드는 제목·기준일만 동기화하며 5건 번역 문단은 후속 번역 과제로 notes에 명시. e3 find를 korea-transport 하단 문장 전체로 좁혀 first-90-days 페이지에 잘못 들어가지 않게 보정."
+    },
+    {
+     "id": "P2-7",
+     "item": "NUM-16/17",
+     "status": "resolved",
+     "resolution": "EN/TH 표시 날짜 edit 추가: \"December 22, 2026\"→\"January 1, 2027\", \"22 ธันวาคม 2026\"→\"1 มกราคม 2027\"(편의점·택스리펀드·인천공항 각 8~9곳), \"December 21, 2026\"→\"January 1, 2027\", \"21 ธันวาคม 2026\"→\"1 มกราคม 2027\", 약어 \"Dec 21, 2026\"→\"Jan 1, 2027\"·\"21 ธ.ค. 2026\"→\"1 ม.ค. 2027\"(eSIM·교통), \"Dec 21, 2026\" 메타 설명 포함."
+    },
+    {
+     "id": "P3-1",
+     "item": "NUM-20",
+     "status": "resolved",
+     "resolution": "numbers[0].after \"그대로 유지(2026년 소득)}\" → \"그대로 유지(2026년 소득 기준)\"."
+    },
+    {
+     "id": "P3-2",
+     "item": "NUM-10/18/19",
+     "status": "resolved",
+     "resolution": "중복 edit 제거: NUM-10 e2(동일 find), NUM-18의 /calc/cartax 기준일 중복 및 영향 밖 /calc/year-end-refund 기준일(NUM-20에서 처리), NUM-19의 /calc/rent-conversion 기준일(NUM-18 e9에서 처리). applyGuide에 \"페이지별 1회 적용(이미 치환된 페이지는 no-op)\" 명시."
+    },
+    {
+     "id": "P3-3",
+     "item": "NUM-04",
+     "status": "resolved",
+     "resolution": "3개 언어 모두 지방소득세 포함 23.1% 병기 edit 추가(ko 3곳·en 2곳·th 2곳). verify 문구와 일치."
+    },
+    {
+     "id": "P3-4",
+     "item": "NUM-02",
+     "status": "resolved",
+     "resolution": "calcUnemployment 경고 \"시행령 개정안 부칙상\" → \"대통령령 제37052호 부칙 제2조\" 문구로 갱신(시행 2027-01-01 전 이직자 종전 규정)."
+    },
+    {
+     "id": "P3-5",
+     "item": "전반(applyGuide)",
+     "status": "resolved",
+     "resolution": "applyGuide.scope에 \"페이지 단위 적용 — affected.liveUrls로 한정, 사이트 전역 치환 금지, 짧은 숫자 토큰은 문맥 find\" 명시. P1-1·P1-2·P1-6의 짧은 숫자 find는 모두 문맥 find로 교체."
+    },
+    {
+     "id": "P3-6",
+     "item": "NUM-14",
+     "status": "resolved",
+     "resolution": "\"최저시급 10,700원 예정\"→\"확정\"(ko), 기준 안내·참고 문장을 \"2026년 요율은 2026년 기준, 2027년 변경분은 2027년 1월 1일 기준 확정\"으로 갱신(3개 언어)."
+    },
+    {
+     "id": "P3-7",
+     "item": "NUM-13",
+     "status": "resolved",
+     "resolution": "evidence를 대통령령 제36675호(2026-09-15, 별표 2 제5호의2) + 보건복지부고시 제2026-259호(2026-12-15)로 정정. confirmed2027의 medical_visits 행도 같은 내용으로 정정(2026-12-29 국무회의 제37051호는 별건)."
+    }
+   ],
+   "decisions": [
+    "NUM-14: 2026년 가이드 유지(리뷰 권고 ①) — 2027년 요율은 \"2027년 변경\" 예고 줄에서만 확정 값으로 안내",
+    "NUM-17: 2027년 여행 변경 5건은 ko korea-transport 한정(리뷰 허용 옵션) — en/th 번역 문단은 후속 과제",
+    "NUM-02: 상한액 토글 제거·이직일 자동 적용(리뷰 권고) — 계산 로직은 sep >= \"2027-01-01\"로만 결정"
+   ]
+  }
+ ]
 }
