@@ -115,11 +115,30 @@
 | AI 이미지 생성 | 8장(편당 4장) — 전량 육안 검수 통과, 인물·얼굴·손·읽히는 글자·숫자·로고·워터마크 0건, 고정 핀 `@bc7181fc…` 연결(스테이징 전용, 라이브 미반영) |
 | 표 열 수 | 전 표 3열 이내 (최대 3열) |
 
-## 7. CDN 4경로 SHA-256 검증
+## 7. CDN 5경로 SHA-256 검증 (v1.2.0)
 
-- **이미지 커밋**: `bc7181fc52c4fe9aab199d2bf5f7b5fae027c2e5` (2027-01-02 09:05:18 KST) — `assets/img/articles/20270102-life-*.webp` 8장 추가, `data/manifest.json` blob 무변경.
-- **v1.2.0 JSON·MD 커밋**: 이 문서를 갱신한 커밋(아래 후속 문서 커밋에서 SHA·검증 시각·해시 확정). JSON·MD 2파일만 변경하며 `data/manifest.json`·라이브는 무변경.
-- **검증 시각·결과**: 이미지 8장과 JSON·MD의 CDN 4경로 SHA-256 검증 결과는 검증 직후의 후속 문서 커밋에서 이 절에 실측값으로 기록합니다(JSON 불변).
+- **이미지 커밋**: `bc7181fc52c4fe9aab199d2bf5f7b5fae027c2e5` (2027-01-02 09:05:18 KST, 부모 `faf85cdb917707003947125c5084e3a38cd1a6a1`) — `assets/img/articles/20270102-life-*.webp` 8장 추가, `data/manifest.json` blob 무변경.
+- **v1.2.0 JSON·MD 커밋**: `a7434568bd28305ebd119430d07a23e32aa4b2bb` (2027-01-02 09:08:53 KST, 부모 `2f66f0f146ba02bc9cd6eab30b1e6fcfafdeb63e`) — `data/dpick-lifestyle-v2-20270102.json`·`.md` 2파일만 변경, `data/manifest.json` blob 무변경.
+- **검증 시각(실측)**: 2027-01-02 09:09:03~09:09:46 KST 1차(raw@commit·jsDelivr@commit·raw@main 일치 / jsDelivr@main·Pages 캐시 지연) → 09:11:05 KST jsDelivr `@main` purge 2건 접수(`throttled: false`) → 09:11:40 KST 재확인 시 **5경로 전량 일치**. 이미지 8장 5경로도 09:12 KST 재확인 8/8 일치.
+
+| 경로 | JSON HTTP·bytes·sha256 | MD(이 기록 커밋 이전, `a743456` 시점) HTTP·bytes·sha256 | 이미지 8장 | 판정 |
+|---|---|---|---|---|
+| GitHub blob (`api.github.com/.../git/blobs`, `blob/main`) | 200 · 114,804 · `9e91b5520d14…` | 200 · 25,863 · `54381decb7d9…` | 8/8 (`4867207`·`c524fa0`·`42efa2d`·`7a443b5`·`e266377`·`1eac86e`·`5791e8a`·`f61826c`) | 일치 |
+| `raw.githubusercontent.com/modu-kr/dpick-assets@a743456…` | 200 · 114,804 · `d4063857bd6a…` | 200 · 25,863 · `8a2ce73e8289…` | 8/8 (raw@`bc7181f`) | 일치 |
+| `cdn.jsdelivr.net/gh/modu-kr/dpick-assets@a743456…` | 200 · 114,804 · `d4063857bd6a…` | 200 · 25,863 · `8a2ce73e8289…` | 8/8 (jsDelivr@`bc7181f`) | 일치 |
+| `raw.githubusercontent.com/modu-kr/dpick-assets@main` | 200 · 114,804 · `d4063857bd6a…` | 200 · 25,863 · `8a2ce73e8289…` | 8/8 | 일치 |
+| `cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main` | 200 · 114,804 · `d4063857bd6a…` | 200 · 25,863 · `8a2ce73e8289…` | 8/8 | 일치 |
+| `modu-kr.github.io/dpick-assets` (GitHub Pages) | 200 · 114,804 · `d4063857bd6a…` | 200 · 25,863 · `8a2ce73e8289…` | 8/8 | 일치 |
+
+- **캐시 지연 주석(실측)**: 09:09:03~09:09:46 KST 시점 jsDelivr `@main`은 JSON 103,678 B(`caa14e3a`·v1.1.0)·MD 18,860 B(`bb9a0035`·v1.0), GitHub Pages는 JSON 103,678 B·MD 24,496 B(`e1a28769`·v1.1.0)를 반환했습니다. 09:11:05 KST jsDelivr purge 접수 후 09:11:40 KST에 두 경로 모두 v1.2.0과 일치. GitHub Pages는 빌드 완료 후 자동 갱신됐습니다.
+- **전체 SHA-256 (`a743456` 시점)**
+  - JSON: `d4063857bd6ac90a590d3c9cd386fb212b43bf686a21c0d8c60b7649f8f2f136` (114,804 B)
+  - MD: `8a2ce73e8289e59579c14d0fdbb2e5ffe26ecb2b252d5c3373a075689b7d679d` (25,863 B)
+- **참고**: 이 §7 기록을 넣은 후속 문서 커밋(JSON 불변)의 SHA와 최종 MD 해시는 납품 보고에 기재합니다.
+- **고정 핀 CDN URL (라이브 반영·재검수용)**
+  - JSON `https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@a7434568bd28305ebd119430d07a23e32aa4b2bb/data/dpick-lifestyle-v2-20270102.json`
+  - MD `https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@a7434568bd28305ebd119430d07a23e32aa4b2bb/data/dpick-lifestyle-v2-20270102.md`
+  - 이미지 `https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@bc7181fc52c4fe9aab199d2bf5f7b5fae027c2e5/assets/img/articles/{20270102-life-110-hotline-1~4,20270102-life-activity-support-1~4}.webp`
 
 ## 8. v1.1.0 교차검수 수정 반영 내역 (P1 1 · P2 3 · P3 5)
 
