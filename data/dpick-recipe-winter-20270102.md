@@ -70,17 +70,17 @@
 
 | # | HTTP | 기관·자료 | URL |
 |---|---|---|---|
-| 1 | 200 | 시래기된장국(시래기국) | 농사로 | https://www.nongsaro.go.kr/portal/ps/psr/psrc/areaCkRyDtl.ps?cntntsNo=90763&menuId=PS03934 |
+| 1 | 200 | 시래기된장국(시래기국) · 농사로 | https://www.nongsaro.go.kr/portal/ps/psr/psrc/areaCkRyDtl.ps?cntntsNo=90763&menuId=PS03934 |
 | 2 | 200 | 음식(식재료 view) - 농사로 농업기술포털 | https://www.nongsaro.go.kr/portal/ps/psr/psrb/monthFdmtDtl.ps?cntntsNo=200103&menuId= |
 | 3 | 200 | 그린매거진 | https://rda.go.kr/webzine/2021/11/sub4-3.html |
-| 4 | 200 | 시래기국 — 전북 향토음식 | 전북특별자치도 음식문화플라자 | https://jbfood.go.kr/ai/food/816.html |
+| 4 | 200 | 시래기국 — 전북 향토음식 · 전북특별자치도 음식문화플라자 | https://jbfood.go.kr/ai/food/816.html |
 | 5 | 200 | 이달의 이슈 농업기술 | https://www.rda.go.kr/middlePopOpenPopNongsaroDBView.do?no=1489 |
-| 6 | 200 | 부산아귀찜(생아귀찜, 아구찜, 해물생아귀찜) | 농사로 | https://www.nongsaro.go.kr/portal/ps/psr/psrc/fdNmDtl.ps?cntntsNo=91604&menuId=PS03933 |
-| 7 | 200 | 마산아귀찜(건아귀찜, 아구찜) | 농사로 | https://www.nongsaro.go.kr/portal/ps/psr/psrc/fdNmDtl.ps?cntntsNo=91603&menuId=PS03933 |
+| 6 | 200 | 부산아귀찜(생아귀찜, 아구찜, 해물생아귀찜) · 농사로 | https://www.nongsaro.go.kr/portal/ps/psr/psrc/fdNmDtl.ps?cntntsNo=91604&menuId=PS03933 |
+| 7 | 200 | 마산아귀찜(건아귀찜, 아구찜) · 농사로 | https://www.nongsaro.go.kr/portal/ps/psr/psrc/fdNmDtl.ps?cntntsNo=91603&menuId=PS03933 |
 | 8 | 200 | - | https://www.fsis.go.kr/front/contents/cmsView.do?cate_id=0301&cnts_id=19599 |
 | 9 | 200 | - | https://www.foodsafetykorea.go.kr/portal/cookrcp/cookrcpInfoDtl.do?menu_grp=MENU_NEW03&menu_no=3608&rcp_seq=240 |
-| 10 | 200 | 농(農)영상 | 농사로 | https://nongsaro.go.kr/portal/ps/psb/psby/vodPlay.ps?cntntsNo=217614&menuId=PS65512&mvpNo=1526 |
-| 11 | 200 | 고구마 맛탕 — 이주의 음식 레시피 | 전북특별자치도 음식문화플라자 | https://jbfood.go.kr/ai/recipe/tbf_news-26145.html |
+| 10 | 200 | 농(農)영상 · 농사로 | https://nongsaro.go.kr/portal/ps/psb/psby/vodPlay.ps?cntntsNo=217614&menuId=PS65512&mvpNo=1526 |
+| 11 | 200 | 고구마 맛탕 — 이주의 음식 레시피 · 전북특별자치도 음식문화플라자 | https://jbfood.go.kr/ai/recipe/tbf_news-26145.html |
 | 12 | 200 | 음식(식재료 view) - 농사로 농업기술포털 | https://www.nongsaro.go.kr/portal/ps/psr/psrb/monthFdmtDtl.ps?cntntsNo=99043&menuId= |
 | 13 | 200 | 농식품 올바로 | https://www.nics.go.kr/food/kfi/fct/fctFoodSrch/detailOne?customQnt=100&fdNms=x&foodCodes=B0060000000a&reformNo=-1 |
 
