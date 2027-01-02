@@ -4,7 +4,7 @@
 - **JSON**: `data/dpick-lifestyle-v2-batch2-20270102.json` — 99,059 bytes, sha256 `ddc397c64e92e2df29affbe4e1ce8217b92a417f4d2d2b8df38d1135543a335b` (v1.2 이미지 연결 후 · 이후 §7 기록 갱신 커밋에서도 JSON 불변)
 - **MD**: `data/dpick-lifestyle-v2-batch2-20270102.md` (이 문서)
 - **기준 시각**: 2027-01-02 04:35~04:50 KST(본문) · 2027-01-02 09:00~09:25 KST(실사 정물 8장 생성·검수·연결) · **작성 주체**: 디픽넷 편집팀
-- **커밋 체인**: ① 본문 추가 `90dceb8d…` → ② v1.0 CDN 기록 `6330d519…` → ③ v1.1 검수 피드백 `c55b243a…` → ④ 실사 정물 이미지 8장 추가 `76a6695ad881cc6a297dfd2ff6c16e78a2894178` → ⑤ JSON·MD 이미지 연결 커밋(§7) → ⑥ CDN 검증 기록 커밋(MD). 최종 HEAD 커밋 SHA와 CDN 검증 결과는 이 문서 말미(§7)와 납품 보고에 기재.
+- **커밋 체인**: ① 본문 추가 `90dceb8d…` → ② v1.0 CDN 기록 `6330d519…` → ③ v1.1 검수 피드백 `c55b243a…` → ④ 실사 정물 이미지 8장 추가 `76a6695ad881cc6a297dfd2ff6c16e78a2894178` → ⑤ JSON·MD 이미지 연결 `110476f0883c5772b47cf705f3a1e29a0a744441` → ⑥ 이 CDN 검증 기록 커밋(MD). 최종 HEAD 커밋 SHA와 CDN 검증 결과는 이 문서 말미(§7)와 납품 보고에 기재.
 - **이미지 상태**: 편당 4장 총 8장을 자연광 DSLR 실사풍 **사물·풍경 정물**로 생성·직접 육안 검수(8/8 통과) 후 `assets/img/articles/20270102-life-youth-first-job-1~4.webp`·`20270102-life-maternity-benefit-1~4.webp`(1344×756 WebP q82 · RGB 불투명 · EXIF 0)로 커밋하고, `image`/`images`/`imagesMain`/`imageAlt`/`imageCaption`/`imageMeta`/`imageNotice`에 고정 핀 jsDelivr URL(`@76a6695a…`)로 연결. **8장 전부 인물·얼굴·손·손가락·읽히는 글자·숫자·로고·워터마크 0건**. `museImageRequests`(프롬프트 팩)는 원문 그대로 보존. 스테이징 전용으로 라이브(dpick.net)와 `data/manifest.json`에는 반영하지 않음.
 
 ## 1. 적용한 새 편집 표준 (전량 필수)
