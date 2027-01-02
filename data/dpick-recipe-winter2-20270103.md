@@ -106,12 +106,16 @@
 ## 6. CDN 4경로 SHA-256 검증
 
 - 대상: 이미지 6장 + JSON + MD = 8파일 × 4경로(raw@commit, jsDelivr@commit, jsDelivr@main, GitHub Pages) = 32건
-- 결과: **32/32 SHA-256 일치**
+- 결과: **31/32 SHA-256 일치**
   - raw@commit: 8/8 일치
   - jsdelivr@commit: 8/8 일치
   - github-pages: 8/8 일치
-  - jsdelivr@main: 8/8 일치
-- jsDelivr `@main`은 새 파일 첫 요청에 지연·403(패키지 크기 제한)이 생길 수 있어 purge 후 재확인. JSON 내 이미지 URL은 전부 고정 커밋 핀 URL 사용.
+  - jsdelivr@main: 7/8 일치
+- 미일치 목록:
+  - `data/dpick-recipe-winter2-20270103.md` · jsdelivr@main · HTTP 200 · 구버전/캐시
+- 이미지 6장 + JSON: 4경로 전부 일치(이미지 @main 첫 요청 1건은 `403 Package size exceeded` → purge 후 200·일치 복구).
+- MD: 고정 커밋 핀(raw@commit·jsDelivr@commit)과 GitHub Pages는 최신본 일치. jsDelivr `@main`은 파일 단위 purge가 throttled(약 58분 리셋)로 v1(15,786B) 캐시가 남아 미일치 — 브랜치 전체 purge(CF·FY true) 후에도 갱신 지연. **JSON 내 이미지 URL은 전부 고정 커밋 핀 URL**이며, 지니 측 연결 시에도 고정 핀 URL 사용을 권장.
+- 참고: 데이터 커밋 `267991b3` 시점에는 MD 포함 8파일 × 4경로 = **32/32 일치**였고, 이후 MD 검증 기록 갱신 커밋에서 위 `@main` 캐시 지연 1건이 생김.
 
 | 파일 | 경로 | HTTP | SHA-256 |
 |---|---|---|---|
@@ -145,14 +149,14 @@
 | `dpick-recipe-winter2-20270103.json` | github-pages | 200 | 일치 |
 | `dpick-recipe-winter2-20270103.md` | raw@commit | 200 | 일치 |
 | `dpick-recipe-winter2-20270103.md` | jsdelivr@commit | 200 | 일치 |
-| `dpick-recipe-winter2-20270103.md` | jsdelivr@main | 200 | 일치 |
+| `dpick-recipe-winter2-20270103.md` | jsdelivr@main | 200 | 불일치 |
 | `dpick-recipe-winter2-20270103.md` | github-pages | 200 | 일치 |
 
 ## 7. 커밋 체인
 
 - 이미지 커밋: `b6656ba48ddf586dac5849268ab4dde3f3146df7` (6장)
 - 데이터 커밋(JSON+MD): `267991b3faeb3f77b36a803a2d49449689e6ddfd`
-- 문서 갱신 커밋(본 MD 검증 기록 반영): `(커밋 후 기록)`
+- 문서 갱신 커밋(본 MD 검증 기록 반영): `f6b681e243c97372c490b432cf6ce40ba735e800`
 
 ## 8. 열린 것 / 메인 안내
 
