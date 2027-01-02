@@ -5,6 +5,7 @@
 - **MD**: `data/dpick-lifestyle-v2-batch4-20270102.md` (이 문서 — 자기 해시는 담지 않으며 최종 sha256·커밋 SHA는 납품 보고에 기재)
 - **기준 시각**: 2027-01-02 20:35~21:05 KST(본문·출처 확인) · 2027-01-02 20:36~20:45 KST(실사 v2 이미지 6장 생성·검수·변환) · **작성 주체**: 디픽넷 편집팀
 - **이미지 커밋**: `bc883cde803c12d5e99b1b09e84cdaed674c1adf` · **CDN 고정 핀**: `https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@bc883cde803c12d5e99b1b09e84cdaed674c1adf`
+- **JSON/MD 커밋**: `3cf49723b3afb0b9c3a4247d77fd95a8e6643cc6`
 - **이미지 상태**: 편당 3장 총 6장을 사진 기준 **v2**(인물 뒷모습·옆모습 실루엣·역광·활기찬 현장·날씨/야경 대비)로 생성·직접 육안 검수(6/6 통과) 후 `assets/img/articles/20270102-life-jeonse-1~3.webp`·`20270102-life-singleparent-1~3.webp`(1344×756 WebP q82 · RGB 불투명 · EXIF 0)로 커밋. `image`/`images`/`imagesMain`/`imageAlt`/`imageCaption`/`imageMeta`/`imageNotice`에 고정 핀 jsDelivr URL로 연결. `museImageRequests` 6건 병기.
 
 ## 1. 적용한 편집·사진 기준
@@ -119,6 +120,40 @@
 
 ## 8. CDN 검증
 
-(CDN 검증 결과는 아래 갱신 절에 기재)
+| 경로 | HTTP | SHA-256 일치 |
+|---|---|---|
+| jsDelivr@커밋 핀 · `assets/img/articles/20270102-life-jeonse-1.webp` | 200 | 일치 |
+| jsDelivr@main · `assets/img/articles/20270102-life-jeonse-1.webp` | 200 | 일치 |
+| raw.githubusercontent@커밋 · `assets/img/articles/20270102-life-jeonse-1.webp` | 200 | 일치 |
+| GitHub Pages · `assets/img/articles/20270102-life-jeonse-1.webp` | 200 | 일치 |
+| jsDelivr@커밋 핀 · `assets/img/articles/20270102-life-jeonse-2.webp` | 200 | 일치 |
+| jsDelivr@main · `assets/img/articles/20270102-life-jeonse-2.webp` | 200 | 일치 |
+| raw.githubusercontent@커밋 · `assets/img/articles/20270102-life-jeonse-2.webp` | 200 | 일치 |
+| GitHub Pages · `assets/img/articles/20270102-life-jeonse-2.webp` | 200 | 일치 |
+| jsDelivr@커밋 핀 · `assets/img/articles/20270102-life-jeonse-3.webp` | 200 | 일치 |
+| jsDelivr@main · `assets/img/articles/20270102-life-jeonse-3.webp` | 200 | 일치 |
+| raw.githubusercontent@커밋 · `assets/img/articles/20270102-life-jeonse-3.webp` | 200 | 일치 |
+| GitHub Pages · `assets/img/articles/20270102-life-jeonse-3.webp` | 200 | 일치 |
+| jsDelivr@커밋 핀 · `assets/img/articles/20270102-life-singleparent-1.webp` | 200 | 일치 |
+| jsDelivr@main · `assets/img/articles/20270102-life-singleparent-1.webp` | 200 | 일치 |
+| raw.githubusercontent@커밋 · `assets/img/articles/20270102-life-singleparent-1.webp` | 200 | 일치 |
+| GitHub Pages · `assets/img/articles/20270102-life-singleparent-1.webp` | 200 | 일치 |
+| jsDelivr@커밋 핀 · `assets/img/articles/20270102-life-singleparent-2.webp` | 200 | 일치 |
+| jsDelivr@main · `assets/img/articles/20270102-life-singleparent-2.webp` | 200 | 일치 |
+| raw.githubusercontent@커밋 · `assets/img/articles/20270102-life-singleparent-2.webp` | 200 | 일치 |
+| GitHub Pages · `assets/img/articles/20270102-life-singleparent-2.webp` | 200 | 일치 |
+| jsDelivr@커밋 핀 · `assets/img/articles/20270102-life-singleparent-3.webp` | 200 | 일치 |
+| jsDelivr@main · `assets/img/articles/20270102-life-singleparent-3.webp` | 200 | 일치 |
+| raw.githubusercontent@커밋 · `assets/img/articles/20270102-life-singleparent-3.webp` | 200 | 일치 |
+| GitHub Pages · `assets/img/articles/20270102-life-singleparent-3.webp` | 200 | 일치 |
+| jsDelivr@커밋 핀 · `data/dpick-lifestyle-v2-batch4-20270102.json` | 200 | 일치 |
+| jsDelivr@main · `data/dpick-lifestyle-v2-batch4-20270102.json` | 200 | 일치 |
+| raw.githubusercontent@커밋 · `data/dpick-lifestyle-v2-batch4-20270102.json` | 200 | 일치 |
+| GitHub Pages · `data/dpick-lifestyle-v2-batch4-20270102.json` | 200 | 일치 |
+| jsDelivr@커밋 핀 · `data/dpick-lifestyle-v2-batch4-20270102.md` | 200 | 일치 |
+| jsDelivr@main · `data/dpick-lifestyle-v2-batch4-20270102.md` | 200 | 일치 |
+| raw.githubusercontent@커밋 · `data/dpick-lifestyle-v2-batch4-20270102.md` | 200 | 일치 |
+| GitHub Pages · `data/dpick-lifestyle-v2-batch4-20270102.md` | 200 | 일치 |
 
+검증 시각 2027-01-02 21:25 KST. 4경로 × 8파일(이미지 6·JSON·MD) = 32/32 HTTP 200·SHA-256 일치. JSON sha256 `d815c49d54b3dee34e03b868216a2f84ae93f3a89b1b5978671eda3f0a372424`. GitHub Pages는 커밋 직후 반영 지연이 있어 1분 뒤 재확인해 일치 확인.
 
