@@ -1,11 +1,11 @@
-# 2027 새 편집 표준(v2) 생활·제도 2차(batch2) 신규 2편 — 뮤즈 사진 프롬프트 팩 납품 요약
+# 2027 새 편집 표준(v2) 생활·제도 2차(batch2) 신규 2편 — 뮤즈 사진 프롬프트 팩 + 실사 정물 이미지 8장 연결 요약
 
 - **배치**: `2027-01-02-lifestyle-v2-batch2-2pack` (스테이징 전용 · `data/manifest.json` 무변경 · `dpick.net` 라이브 무변경)
-- **JSON**: `data/dpick-lifestyle-v2-batch2-20270102.json` — 82847 bytes, sha256 `ff3ba64e194489b5228902da03b7979dbb3c2aa38040539ae1e869f75307a6fc`
+- **JSON**: `data/dpick-lifestyle-v2-batch2-20270102.json` — 99,059 bytes, sha256 `ddc397c64e92e2df29affbe4e1ce8217b92a417f4d2d2b8df38d1135543a335b` (v1.2 이미지 연결 후 · 이후 §7 기록 갱신 커밋에서도 JSON 불변)
 - **MD**: `data/dpick-lifestyle-v2-batch2-20270102.md` (이 문서)
-- **기준 시각**: 2027-01-02 04:35~04:50 KST · **작성 주체**: 디픽넷 편집팀
-- **커밋**: 본 JSON·MD가 함께 추가된 커밋. 최종 HEAD 커밋 SHA와 CDN 검증 결과는 이 문서 말미(§7)와 납품 보고에 기재.
-- **이미지 상태**: 직접 AI 이미지 생성 없음. 편당 4장 `museImageRequests`(총 8장)만 구조화 — 뮤즈(Muse) 제작 요청용 프롬프트 팩. 이미지 확정 전 라이브 반영 금지.
+- **기준 시각**: 2027-01-02 04:35~04:50 KST(본문) · 2027-01-02 09:00~09:25 KST(실사 정물 8장 생성·검수·연결) · **작성 주체**: 디픽넷 편집팀
+- **커밋 체인**: ① 본문 추가 `90dceb8d…` → ② v1.0 CDN 기록 `6330d519…` → ③ v1.1 검수 피드백 `c55b243a…` → ④ 실사 정물 이미지 8장 추가 `76a6695ad881cc6a297dfd2ff6c16e78a2894178` → ⑤ JSON·MD 이미지 연결 커밋(§7) → ⑥ CDN 검증 기록 커밋(MD). 최종 HEAD 커밋 SHA와 CDN 검증 결과는 이 문서 말미(§7)와 납품 보고에 기재.
+- **이미지 상태**: 편당 4장 총 8장을 자연광 DSLR 실사풍 **사물·풍경 정물**로 생성·직접 육안 검수(8/8 통과) 후 `assets/img/articles/20270102-life-youth-first-job-1~4.webp`·`20270102-life-maternity-benefit-1~4.webp`(1344×756 WebP q82 · RGB 불투명 · EXIF 0)로 커밋하고, `image`/`images`/`imagesMain`/`imageAlt`/`imageCaption`/`imageMeta`/`imageNotice`에 고정 핀 jsDelivr URL(`@76a6695a…`)로 연결. **8장 전부 인물·얼굴·손·손가락·읽히는 글자·숫자·로고·워터마크 0건**. `museImageRequests`(프롬프트 팩)는 원문 그대로 보존. 스테이징 전용으로 라이브(dpick.net)와 `data/manifest.json`에는 반영하지 않음.
 
 ## 1. 적용한 새 편집 표준 (전량 필수)
 
@@ -108,6 +108,8 @@
 
 공통 사양: **1344×756 (16:9)**, WebP q82~85·RGB 불투명·EXIF 제거, 자연광 DSLR 잡지급 실사풍. 각 항목에 한국어 설명(`descriptionKo`) + 영문 프롬프트(`promptEn`) + 네거티브 프롬프트(`negativePromptEn`) + 배치(`placement`) + alt/caption 초안 + 권장 경로(`suggestedPath`)를 구조화. 전 항목 텍스트·워터마크·로고·얼굴 클로즈업 금지.
 
+> **실사 정물 이미지 8장 생성·연결 완료**: 아래 8개 프롬프트로 1344×756 실사풍 정물을 생성해 직접 육안 검수(인물·손·글자·숫자·로고·왜곡 0건) 후 `suggestedPath` 그대로 `assets/img/articles/`에 WebP q82(EXIF 0)로 커밋(이미지 커밋 `76a6695a…`)하고, JSON의 `image`/`images`/`imageMeta`·MD 캡션에 고정 핀 jsDelivr URL(`@76a6695a…`)로 연결했다. 파일별 크기·sha256은 8절 참조.
+
 | 편 | 장 | 배치 | 컨셉(한국어) | 권장 경로 |
 |---|---|---|---|---|
 | 1편 | 1 | 대표 이미지(본문 최상단 히어로·카드 썸네일) | 겨울 아침 창가 책상 위 빈 화면 태블릿·서류 뭉치·머그컵 정물 | `assets/img/articles/20270102-life-youth-first-job-1.webp` |
@@ -131,7 +133,8 @@
 | 지역명·내부 호칭·개인정보(PII) | 0건 (본문·출처·프롬프트에 미기재) |
 | 금지어 | `최저가`·`무조건`·`완벽` 0건 |
 | 제휴·상품 링크 | 0건 · 고지 문구 "특정 상품 추천·제휴 링크 없음" 2/2편 수록 |
-| AI 이미지 직접 생성 | 0장 (뮤즈 요청 프롬프트 8장만) |
+| AI 이미지 생성 | 8장 (편당 4장 실사풍 정물 · 1344×756 WebP q82 · 인물·얼굴·손·읽히는 글자·숫자·로고·워터마크 0건 · 육안 검수 8/8) |
+| 이미지 연결 | 고정 핀 jsDelivr `@76a6695a…` 8장 · `image`/`images`/`imagesMain`/`imageMeta`/`imageNotice` 2/2편 · AI 연출 라벨·고지 유지 |
 | 뮤즈 프롬프트(8장) | 전 8장 사물·풍경 정물 — 인물·얼굴·손 0건, 전 8장 네거티브에 `people, faces, hands, fingers, human figures, text, letters, numbers, logos, watermarks` 포함 |
 | `points`·`highlights` 별칭 | 2/2편 병기 (동일 목록) |
 | `publishedAt` UTC | 편1 `2027-01-01T19:50:00Z`(=2027-01-02 04:50 KST) · 편2 `2027-01-01T19:52:00Z`(=04:52 KST) |
@@ -141,11 +144,13 @@
 ## 7. CDN 4경로 SHA-256 검증
 
 - **납품 커밋(v1.1 검수 피드백 선반영)**: `c55b243ac3f80696d2a30232ecfbdf05b1f4f180` (부모 `6330d51907276cea725a279a48de8445aaf7a064`, `modu-kr/dpick-assets` `main`) — JSON·MD 동시 수정
-- **이전 커밋 이력**: `90dceb8d613edbdd3b5ebb1133259f3bfdee01df`(v1.0 최초 추가, 부모 `d78bfe089d6164fdaf4cbe5308eadd56450e1fec`) → `6330d51907276cea725a279a48de8445aaf7a064`(v1.0 CDN 기록) → `c55b243ac3f80696d2a30232ecfbdf05b1f4f180`(v1.1)
-- **커밋 경로**: `data/dpick-lifestyle-v2-batch2-20270102.json` · `data/dpick-lifestyle-v2-batch2-20270102.md`만 수정. `data/manifest.json` blob `e73dcde93902966213e4a9adf400eb830061a5c6` **커밋 전후 동일**(sha256 `e8972f05f2da026e780207b55c871c92ed17c7ddfc5c5556be9d51ca08b025dc`).
-- **검증 시각**: 2027-01-02 04:48~04:52 KST, 4경로 × 2파일 = **8/8 SHA-256 일치 · HTTP 200** (v1.1 커밋 기준).
+- **이미지 커밋(실사 정물 8장)**: `76a6695ad881cc6a297dfd2ff6c16e78a2894178` (부모 `a7434568bd28305ebd119430d07a23e32aa4b2bb`) — `assets/img/articles/` 8장 추가만, `data/manifest.json` blob 커밋 전후 동일
+- **이미지 연결 커밋(v1.2)**: JSON·MD 동시 수정 — 커밋 SHA·4경로 검증 결과는 아래 표(이 문서 개정 커밋에서 기록)
+- **이전 커밋 이력**: `90dceb8d613edbdd3b5ebb1133259f3bfdee01df`(v1.0 최초 추가, 부모 `d78bfe089d6164fdaf4cbe5308eadd56450e1fec`) → `6330d51907276cea725a279a48de8445aaf7a064`(v1.0 CDN 기록) → `c55b243ac3f80696d2a30232ecfbdf05b1f4f180`(v1.1) → `76a6695ad881cc6a297dfd2ff6c16e78a2894178`(이미지 8장)
+- **커밋 경로**: `data/dpick-lifestyle-v2-batch2-20270102.json` · `data/dpick-lifestyle-v2-batch2-20270102.md` · `assets/img/articles/20270102-life-*.webp`만 수정. `data/manifest.json`은 **커밋 전후 동일**(sha256 `e8972f05f2da026e780207b55c871c92ed17c7ddfc5c5556be9d51ca08b025dc`).
+- **검증 결과**: 아래 표(v1.2 기준) — 4경로 × 2파일 + 8장 이미지.
 
-| 경로 | JSON HTTP·bytes·sha256 | MD HTTP·bytes·sha256 | 판정 |
+| 경로 (v1.1 이력) | JSON HTTP·bytes·sha256 | MD HTTP·bytes·sha256 | 판정 |
 |---|---|---|---|
 | `raw.githubusercontent.com/modu-kr/dpick-assets@c55b243a…` | 200 · 82,847 · `ff3ba64e1944…` | 200 · 19,957 · `5e50d401…` | 일치 |
 | `cdn.jsdelivr.net/gh/modu-kr/dpick-assets@c55b243a…` | 200 · 82,847 · `ff3ba64e1944…` | 200 · 19,957 · `5e50d401…` | 일치 |
@@ -157,7 +162,34 @@
 - **v1.0 JSON SHA-256(이력)**: `a6d9936d79b68a5ca82ed2398482a95cbb8b80b2b31c5a501a714067c4d5b3b3` (79,433 bytes)
 - 이 문서(§7 기록 갱신 커밋)에서 MD 해시는 바뀌며(JSON 불변), 최종 MD sha256과 HEAD 커밋 SHA는 납품 보고에 기재.
 - **참고**: GitHub Pages는 커밋 직후 404/구버전이었다가 Pages 빌드 후 200으로 전환됩니다(약 1분 내외). jsDelivr @main은 엣지별 캐시로 구버전이 잠시 남을 수 있어 purge 후 재확인했고, 2027-01-02 04:50 KST 기준 JSON은 전 엣지 최신(`ff3ba64e…`), MD는 purge 후 최신 버전으로 확인됐습니다.
-- **고정 핀 CDN URL (v1.1·뮤즈 이미지 확정·라이브 반영 시 사용 권장)**
-  - `https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@c55b243ac3f80696d2a30232ecfbdf05b1f4f180/data/dpick-lifestyle-v2-batch2-20270102.json`
-  - `https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@c55b243ac3f80696d2a30232ecfbdf05b1f4f180/data/dpick-lifestyle-v2-batch2-20270102.md`
+- **고정 핀 CDN URL (v1.2·이미지 연결본)**
+  - JSON: `https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@76a6695ad881cc6a297dfd2ff6c16e78a2894178/data/dpick-lifestyle-v2-batch2-20270102.json` (핀은 **이미지 커밋** `76a6695a…` — JSON 안의 이미지 URL과 동일 핀)
+  - MD: `https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@76a6695ad881cc6a297dfd2ff6c16e78a2894178/data/dpick-lifestyle-v2-batch2-20270102.md`
+  - 이미지 8장: `https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@76a6695a…/assets/img/articles/20270102-life-*.webp`
+- **v1.1 시점 고정 핀(이력)**: `…@c55b243ac3f80696d2a30232ecfbdf05b1f4f180/data/dpick-lifestyle-v2-batch2-20270102.json` · `….md`
+
+## 8. 실사 정물 이미지 8장 — 생성·육안 검수·연결
+
+- 생성: `images` 명령(자연광 DSLR 실사풍 · 1344×756) → PIL로 WebP q82 · RGB 불투명 · EXIF/메타데이터 0으로 변환. RIFF 청크를 직접 파싱해 `VP8 ` 단일 청크(EXIF·XMP 청크 0)임을 확인했다.
+- 육안 검수: 생성 원본 PNG 8장을 전부 직접 열어 확인하고, 손글씨·숫자·간판 위험 부위 6곳을 2배 확대 크롭으로 재확인. **인물 0 · 얼굴 0 · 손/손가락 0 · 읽히는 글자·숫자 0 · 로고·브랜드·워터마크 0 · 왜곡 0**.
+  - 계산기 2장(1편 2·2편 2)은 디스플레이·키 전부 무지(無地)로 생성됨(확대 크롭 확인). 화면이 나오는 정물 2장(1편 1 태블릿, 1편 3 스마트폰)은 모두 빈 흰 화면이다.
+  - 서류·봉투·서류 트레이(1편 1, 2편 4)는 무지 용지로만 표현, 책등·표지판·병원/기관 표지는 판독 가능한 문자 0건.
+  - 2편 1(요람)은 실제로 빈 요람이며 아기·사람 0건.
+- 연결: JSON 각 기사에 `image`(1장=hero) · `images`(4장, 고정 핀) · `imagesMain`(4장, `@main`) · `imageAlt`(4) · `imageCaption`(4) · `imageMeta`(4: slot·role·placement·path·url·urlMain·width·height·format·quality·alt·caption·bytes·sha256) · `imageNotice`/`aiImageNotice` 추가.
+  - 최상위: `imageStatus`(ai-still-life-linked) · `imageCommitSha` · `cdnBasePinned` · `cdnBaseMain` · `imageLabel`("AI 연출 이미지") · `aiImageNotice`. `museImageRequestsSummary` 각 항목에는 `imageUrl`·`status` 추가.
+  - 기존 `museImageRequests`·본문·출처·표·FAQ·`points`/`highlights` 등은 원문 보존.
+
+| 편 | 장 | 파일 | 크기(bytes) | 해상도·포맷 | sha256 | 육안 검수 |
+|---|---|---|---|---|---|---|
+| 1편 | 1(hero) | `assets/img/articles/20270102-life-youth-first-job-1.webp` | 76,596 | 1344×756 WebP q82 EXIF 0 | `b35ccd5d035e821fe6611987d26e2cb35ff2e03dd541425d07e77ae2edfb25f0` | 통과 (빈 화면 테이블릿·무지 서류, 책등 글자 0·사람 0) |
+| 1편 | 2 | `assets/img/articles/20270102-life-youth-first-job-2.webp` | 117,842 | 1344×756 WebP q82 EXIF 0 | `9a3892235d90c6842dbe4108acf784f191ebfa67abc3606d1e4afd2535316e1a` | 통과 (계산기 버튼·디스플레이 전부 공란, 숫자 0) |
+| 1편 | 3 | `assets/img/articles/20270102-life-youth-first-job-3.webp` | 95,496 | 1344×756 WebP q82 EXIF 0 | `52798c934b29bfb55ccb119cf9d7acb9ca5e23da25910fd87ab00bc7ec1b8194` | 통과 (스마트폰 빈 흰 화면·무지 노트, 글자 0) |
+| 1편 | 4 | `assets/img/articles/20270102-life-youth-first-job-4.webp` | 140,304 | 1344×756 WebP q82 EXIF 0 | `d88cbcf8b31a502985dafcdb9d476d498646bc6021745d0d097718f39d5d76aa` | 통과 (빈 광장·나무 벤치, 유리·출입문 확대 확인 간판 0·사람 0) |
+| 2편 | 1(hero) | `assets/img/articles/20270102-life-maternity-benefit-1.webp` | 115,498 | 1344×756 WebP q82 EXIF 0 | `62c096ebe3b7fc2d26f08f3435f70d8c3c1816b0902f2d664637d444237e602a` | 통과 (니트 담요·덧신·빈 요람, 창밖 확대 확인 글자 0·아기 0) |
+| 2편 | 2 | `assets/img/articles/20270102-life-maternity-benefit-2.webp` | 116,114 | 1344×756 WebP q82 EXIF 0 | `62ea5f3eb88ec652a9fb3b83bf67d199e1d1fc8472722fc41e5f144236c07a53` | 통과 (계산기 무지 버튼·빈 디스플레이, 숫자 0) |
+| 2편 | 3 | `assets/img/articles/20270102-life-maternity-benefit-3.webp` | 55,384 | 1344×756 WebP q82 EXIF 0 | `24383dc1d72b4d56890da896900277134c984b435cb419a3268e4b26c68e59f9` | 통과 (빈 대기 의자·무지 봉투, 창밖 확대 확인 표지 0) |
+| 2편 | 4 | `assets/img/articles/20270102-life-maternity-benefit-4.webp` | 69,590 | 1344×756 WebP q82 EXIF 0 | `94a42080b86b9149af55aaf69b34fe5c3c238d536d01ae427a1b73f9134f2429` | 통과 (서류 트레이·봉투 무지 확대 확인, 글자 0) |
+
+- 위 크기·sha256은 이미지 커밋 `76a6695ad881cc6a297dfd2ff6c16e78a2894178` 의 blob과 로컬 파일이 동일함을 확인한 값. CDN 4경로 검증 결과는 §7.
+- AI 연출 고지: 2/2편 `imageNotice`·`aiImageNotice`·`imageAlt`/`imageCaption` 문구에 "AI 생성 연출 이미지" 라벨 유지 — 실물·실제 시설로 오인되지 않게 한다.
 
