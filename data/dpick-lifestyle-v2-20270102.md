@@ -131,6 +131,7 @@
 | `modu-kr.github.io/dpick-assets` (GitHub Pages) | 200 · 114,804 · `d4063857bd6a…` | 200 · 25,863 · `8a2ce73e8289…` | 8/8 | 일치 |
 
 - **캐시 지연 주석(실측)**: 09:09:03~09:09:46 KST 시점 jsDelivr `@main`은 JSON 103,678 B(`caa14e3a`·v1.1.0)·MD 18,860 B(`bb9a0035`·v1.0), GitHub Pages는 JSON 103,678 B·MD 24,496 B(`e1a28769`·v1.1.0)를 반환했습니다. 09:11:05 KST jsDelivr purge 접수 후 09:11:40 KST에 두 경로 모두 v1.2.0과 일치. GitHub Pages는 빌드 완료 후 자동 갱신됐습니다.
+- **재확인 주석(실측, 2027-01-02 09:18:14~09:19:04 KST)**: 위 표의 09:11:40 일치 이후, jsDelivr `@main`이 다시 이전 버전(JSON 103,678 B `caa14e3a…` = v1.1.0, MD 25,863 B `8a2ce73e…` = `a743456` 버전)을 반환하는 현상을 3회 연속 확인했습니다. 같은 경로에 대해 09:11:05·09:13:28·09:15:50 KST purge 3건이 모두 `throttled: false`로 접수됐음에도 엣지 캐시가 되돌아갔습니다. 따라서 **인용·검수·라이브 반영에는 고정 핀 URL(`@a743456…`·이미지 `@bc7181fc…`)과 `raw.githubusercontent.com@main`, GitHub Pages를 사용**하고, jsDelivr `@main`은 캐시 만료 후 갱신되는 것으로 봅니다(이 시점 sd@main JSON·MD 불일치).
 - **전체 SHA-256 (`a743456` 시점)**
   - JSON: `d4063857bd6ac90a590d3c9cd386fb212b43bf686a21c0d8c60b7649f8f2f136` (114,804 B)
   - MD: `8a2ce73e8289e59579c14d0fdbb2e5ffe26ecb2b252d5c3373a075689b7d679d` (25,863 B)
