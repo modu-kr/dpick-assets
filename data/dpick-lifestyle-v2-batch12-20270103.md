@@ -3,10 +3,10 @@
 - **배치**: `2027-01-03-lifestyle-v2-batch12-2pack` (스테이징 전용 · `data/manifest.json` 무변경 · `dpick.net` 라이브 무변경)
 - **JSON**: `data/dpick-lifestyle-v2-batch12-20270103.json` — 103870 bytes, sha256 `87850f34fb9d1a79fe514ca651767858cdf783f1b364a8f55432026f923d3b03`
 - **MD**: `data/dpick-lifestyle-v2-batch12-20270103.md` (이 문서 — 자기 해시는 담지 않으며 최종 sha256·커밋 SHA는 납품 보고에 기재)
-- **기준 시각**: 2027-01-03 06:19~06:22 KST(본문·출처 확인) · 2027-01-03 06:10~06:18 KST(v3 사진 6장 생성) · **작성 주체**: 디픽넷 편집팀
+- **기준 시각**: 2027-01-03 06:19~06:22 KST(본문·출처 확인) · 2027-01-03 06:13~06:16 KST(v3 사진 6장 생성) · **작성 주체**: 디픽넷 편집팀
 - **이미지 커밋**: `5b68db9ad49756f101f3580afa2e257aad33e62e` · **CDN 고정 핀**: `https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@5b68db9ad49756f101f3580afa2e257aad33e62e`
 - **JSON 커밋**: `86edb04ea29ff16a447b7deb329fdc8cbf44ee27`
-- **MD 최종 갱신 커밋(직전)**: `f21e8a23eafcffb3594281064207ca931d0e92ae`
+- **MD 최종 갱신 커밋(직전)**: `04922134827d578f36907c91c587d69df2b1a110`
 - **이미지 상태**: 편당 3장 총 6장. 사진 기준 **2027-01-03 v3**에 따라 제목만 봐도 주제가 보이는 주제 직결 사물·공간·행동·자연스러운 한국인 앞/옆모습으로 구성하고, 6장 전체의 색감·구도·배경·시간대를 서로 다르게 만들었습니다. 전수 육안 검수 + 얼굴·손·사물 확대 크롭 검사 + contact sheet 확인(6/6 PASS) 후 `assets/img/articles/20270103-life12-youthsaving-1~3.webp`·`20270103-life12-blueseed-1~3.webp`(1344×756 WebP q82 · RGB 불투명 · EXIF 0)로 커밋. `image`/`images`/`imagesMain`/`imageAlt`/`imageCaption`/`imageMeta`/`imageNotice`에 고정 핀 jsDelivr URL로 연결. `museImageRequests` 6건 병기(네거티브 `distorted faces, uncanny expression, extra fingers, text, letters, numbers, logos, watermarks, back view, sunset silhouette, empty table still life`).
 
 ## 1. 적용한 편집·사진 기준
