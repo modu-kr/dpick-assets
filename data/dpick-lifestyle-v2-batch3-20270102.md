@@ -190,7 +190,7 @@
 
 ## 10. v2 대표컷(Hero) 교체 내역 — `photoStandard: "2027-01-02-v2"`
 
-- **배경**: 2027-01-02 10:49 KST `chris` 님 피드백(사진 기준 `v2` 개편)에 따라, 기존 정물(still-life) 대표 이미지를 **인물 뒷모습·옆모습 실루엣, 역광, 활기찬 실제 현장, 날씨 대비, 얕은 심도** 구도의 v2 대표컷으로 교체했다.
+- **배경**: 2027-01-02 10:49 KST 운영자 피드백(사진 기준 `v2` 개편)에 따라, 기존 정물(still-life) 대표 이미지를 **인물 뒷모습·옆모습 실루엣, 역광, 활기찬 실제 현장, 날씨 대비, 얕은 심도** 구도의 v2 대표컷으로 교체했다.
 - **이미지 커밋**: `c3a2104c30dbb70237d383eecde6cad2cfe29d15` — `assets/img/articles/20270102-life-*-v2-hero.webp` 6장(이 배치 2장) 추가. `data/manifest.json` 무변경·라이브 `dpick.net` 무변경(스테이징 전용).
 - **고정 핀 CDN base**: `https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@c3a2104c30dbb70237d383eecde6cad2cfe29d15`
 - **교체 필드(편별)**: `image`(hero) · `images[0]` · `imagesMain[0]` · `imageAlt[0]` · `imageMeta[0]`의 URL/alt/path만 새 v2 hero로 교체. 기존 정물 hero URL은 각 기사 `legacyHeroImage` 필드에 그대로 보존했고, `photoStandard: "2027-01-02-v2"`를 최상위·기사에 병기했다. `heroImageCommitSha` = `c3a2104c30dbb70237d383eecde6cad2cfe29d15`, `heroCdnBasePinned`, `heroV2Images`, `heroImageStatus`, `heroImageV2` 추가.
@@ -204,7 +204,7 @@
 
 ## 11. v3 대표컷(Hero) 교체 내역 — `photoStandard: "2027-01-03-v3"`
 
-- **배경**: 2027-01-02 21:11 KST `chris` 님 긴급 피드백에 따라 사진 기준 `v2`(뒷모습·노을·역광 실루엣 클리셰, 빈 테이블·창문·머그컵·하얀 태블릿 정물, 베이지 창가 반복)를 즉시 폐기하고, **제목만 봐도 0.5초 만에 주제가 보이는 사진 기준 `v3`**로 대표컷 6장을 전면 재제작했다. 글 주제와 직결되는 사물·공간·행동·자연스러운 한국인 앞/옆모습으로 구성하고, 6장을 나란히 놓았을 때 색감·구도·배경·시간대가 서로 확연히 다르게 보이도록 만들었다.
+- **배경**: 2027-01-02 21:11 KST 운영자 긴급 피드백에 따라 사진 기준 `v2`(뒷모습·노을·역광 실루엣 클리셰, 빈 테이블·창문·머그컵·하얀 태블릿 정물, 베이지 창가 반복)를 즉시 폐기하고, **제목만 봐도 0.5초 만에 주제가 보이는 사진 기준 `v3`**로 대표컷 6장을 전면 재제작했다. 글 주제와 직결되는 사물·공간·행동·자연스러운 한국인 앞/옆모습으로 구성하고, 6장을 나란히 놓았을 때 색감·구도·배경·시간대가 서로 확연히 다르게 보이도록 만들었다.
 - **이미지 커밋**: `bc08ffb05c097a76fbc4f3f6deccefcd503c3f8a` — `assets/img/articles/20270102-life-*-v3-hero.webp` 6장(이 배치 2장) 추가. `data/manifest.json` 무변경·라이브 `dpick.net` 무변경(스테이징 전용).
 - **고정 핀 CDN base**: `https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@bc08ffb05c097a76fbc4f3f6deccefcd503c3f8a`
 - **교체 필드(편별)**: `image`(hero) · `images[0]` · `imagesMain[0]` · `imageAlt[0]` · `imageMeta[0]`의 URL/alt/path/bytes/sha256을 새 v3 hero로 교체하고, `heroImage`(고정 핀 URL)·`heroImageV3` 객체를 추가했다. 직전 v2 hero URL은 각 기사 `legacyHeroImageV2`와 `legacyHeroImages` 배열(최초 정물 hero + v2 hero)에 보존했고, `photoStandard: "2027-01-03-v3"`를 최상위·기사에 병기했다. 최상위 `heroImageCommitSha`·`heroCdnBasePinned`·`heroV3Images`·`heroImageStatus`·`photoStandardHistory` 갱신, 기존 `heroV2Images`·`heroImageV2`·`legacyHeroImage`는 이력으로 유지.
@@ -218,7 +218,7 @@
 
 ## 11. v3 본문 이미지(Body 2~4) 교체 내역 — `photoStandard: "2027-01-03-v3"`
 
-- **배경**: 2027-01-03 04:00 KST 크레딧 리필 후 `2027-01-02 21:11 KST` `chris` 님 v3 사진 기준(뒷모습·노을·역광 실루엣·빈 테이블·창가 머그컵 정물·베이지 창가 반복 폐기 → 제목만 봐도 0.5초 만에 주제가 보이는 실사, 자연스러운 한국인 앞/옆모습)으로 본문 이미지 3장×2편=6장을 `images` CLI로만 전면 재생성했다(무료 대체 경로 미사용).
+- **배경**: 2027-01-03 04:00 KST 크레딧 리필 후 `2027-01-02 21:11 KST` 운영자 v3 사진 기준(뒷모습·노을·역광 실루엣·빈 테이블·창가 머그컵 정물·베이지 창가 반복 폐기 → 제목만 봐도 0.5초 만에 주제가 보이는 실사, 자연스러운 한국인 앞/옆모습)으로 본문 이미지 3장×2편=6장을 `images` CLI로만 전면 재생성했다(무료 대체 경로 미사용).
 - **이미지 커밋**: `4b5807cfa27af8aeb625a2ae5ddec883e682e7ac` — `assets/img/articles/20270102-life-*-v3-body-{2,3,4}.webp` 6장(전체 6편 18장) 추가. `data/manifest.json` 무변경·라이브 `dpick.net` 무변경(스테이징 전용).
 - **교체 필드(편별)**: `images[1..3]` · `imagesMain[1..3]` · `imageAlt[1..3]` · `imageMeta[1..3]`(path·url·urlMain·alt·bytes·sha256)만 새 고정 핀 `@4b5807cf…`으로 교체, `museImageRequests` 2~4번·`museImageRequestsSummary` 2~4번의 suggestedPath·설명·프롬프트 갱신. 직전 본문 이미지 URL은 각 기사 `legacyBodyImages`에 보존하고 `bodyImageV3` 객체를 추가했다. 최상위 `bodyImageCommitSha`·`bodyCdnBasePinned`·`bodyV3Images`·`bodyImageStatus` 추가, `imageCommitSha`·`cdnBasePinned`를 새 본문 이미지 커밋으로 갱신.
 - **보존(대표컷 v3 태스크 필드 — 무변경)**: `image` · `images[0]` · `imagesMain[0]` · `imageAlt[0]` · `imageCaption[0]` · `imageMeta[0]` · `heroImage` · `heroImageV3` · `legacyHeroImages` · `heroV3Images` · `heroImageCommitSha` · `photoStandard: "2027-01-03-v3"`.
