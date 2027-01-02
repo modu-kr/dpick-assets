@@ -108,12 +108,15 @@
 ## 6. CDN 4경로 SHA-256 검증
 
 - 대상: 이미지 6장 + JSON + MD = 8파일 × 4경로(raw@commit, jsDelivr@commit, jsDelivr@main, GitHub Pages) = 32건
-- 결과: **32/32 SHA-256 일치**
+- 결과: **31/32 SHA-256 일치**
   - raw@commit: 8/8 일치
   - jsdelivr@commit: 8/8 일치
   - github-pages: 8/8 일치
-  - jsdelivr@main: 8/8 일치
+  - jsdelivr@main: 7/8 일치
+- 미일치 목록:
+  - `data/dpick-recipe-winter4-20270103.md` · jsdelivr@main · HTTP 200 · 구버전/캐시
 - JSON 내 이미지 URL은 전부 고정 커밋 핀 URL이며, 발행 반영 시에도 고정 핀 URL 사용을 권장합니다.
+- 최종 상태: 이미지 6장·JSON은 4경로 전부 일치(28/28). MD는 고정 핀·raw@commit·jsDelivr@commit·GitHub Pages 최신 일치, jsDelivr `@main`만 직전 버전 캐시 반환(파일 단위 purge throttled). JSON 내 이미지 URL은 전부 고정 커밋 핀(`@8865496a…`)이라 발행 연결에는 영향 없습니다.
 
 | 파일 | 경로 | HTTP | SHA-256 |
 |---|---|---|---|
@@ -147,14 +150,15 @@
 | `dpick-recipe-winter4-20270103.json` | github-pages | 200 | 일치 |
 | `dpick-recipe-winter4-20270103.md` | raw@commit | 200 | 일치 |
 | `dpick-recipe-winter4-20270103.md` | jsdelivr@commit | 200 | 일치 |
-| `dpick-recipe-winter4-20270103.md` | jsdelivr@main | 200 | 일치 |
+| `dpick-recipe-winter4-20270103.md` | jsdelivr@main | 200 | 불일치 |
 | `dpick-recipe-winter4-20270103.md` | github-pages | 200 | 일치 |
 
 ## 7. 커밋 체인
 
 - 이미지 커밋: `8865496ab47f55e49213bac86f9c01a41230bdf6` (6장)
 - 데이터 커밋(JSON+MD): `8cecffd916096e00207216fa366ece5d50047d81`
-- 문서 갱신 커밋(본 MD 검증 기록 반영): `8fda77eebc9d932a436c398b89cf0ff2ddccfeb8`
+- 문서 갱신 커밋(본 MD 검증 기록 반영): `fc16ef34b2ccca0f31a4987499244f8fb2d38687`
+- 체인: 이미지 `8865496a…` → 데이터 `8cecffd9…` → MD 검증표기 `8fda77ee…` → MD 커밋 체인 `fc16ef34…` → 본 갱신 커밋(현재 main HEAD)
 
 ## 8. 열린 것 / 발행 담당 안내
 
