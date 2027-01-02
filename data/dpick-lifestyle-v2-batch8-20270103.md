@@ -6,6 +6,7 @@
 - **기준 시각**: 2027-01-03 04:45~05:05 KST(본문·출처 확인) · 2027-01-03 04:51~04:54 KST(v3 사진 6장 생성) · **작성 주체**: 디픽넷 편집팀
 - **이미지 커밋**: `548ac7e3b735881bbc4d6adc5401d06cc0ad3ed7` · **CDN 고정 핀**: `https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@548ac7e3b735881bbc4d6adc5401d06cc0ad3ed7`
 - **JSON 커밋**: `d4a4d87ee6a695c85d4d0c0b4d44261853ee7f98`
+- **MD 최종 갱신 커밋(직전)**: `9f76911683eb494fa09b4b7f3aeb6c02cbcc48ec`
 - **이미지 상태**: 편당 3장 총 6장. 사진 기준 **2027-01-03 v3**에 따라 제목만 봐도 주제가 보이는 주제 직결 사물·공간·행동·자연스러운 한국인 앞/옆모습으로 구성하고, 6장 전체의 색감·구도·배경·시간대를 서로 다르게 만들었습니다. 전수 육안 검수 + 얼굴·손·화면·간판 확대 크롭 검사 + contact sheet 확인(6/6 PASS) 후 `assets/img/articles/20270103-life8-seafood-1~3.webp`·`20270103-life8-smetax-1~3.webp`(1344×756 WebP q82 · RGB 불투명 · EXIF 0)로 커밋. `image`/`images`/`imagesMain`/`imageAlt`/`imageCaption`/`imageMeta`/`imageNotice`에 고정 핀 jsDelivr URL로 연결. `museImageRequests` 6건 병기(네거티브 `distorted faces, uncanny expression, extra fingers, text, letters, numbers, logos, watermarks, back view, sunset silhouette, empty table still life`).
 
 ## 1. 적용한 편집·사진 기준
@@ -158,6 +159,10 @@
 | `data/dpick-lifestyle-v2-batch8-20270103.json` | jsdelivr@main | 200 | True |
 | `data/dpick-lifestyle-v2-batch8-20270103.json` | raw@commit | 200 | True |
 | `data/dpick-lifestyle-v2-batch8-20270103.json` | ghpages | 200 | True |
+| `data/dpick-lifestyle-v2-batch8-20270103.md` | jsdelivr@commit | 200 | True |
+| `data/dpick-lifestyle-v2-batch8-20270103.md` | jsdelivr@main | 200 | True |
+| `data/dpick-lifestyle-v2-batch8-20270103.md` | raw@commit | 200 | True |
+| `data/dpick-lifestyle-v2-batch8-20270103.md` | ghpages | 404 | False |
 
-검증 시각 2027-01-03 05:03~05:05 KST. 4경로 × 7파일(이미지 6·JSON) = 28/28 HTTP 200·SHA-256 일치. 이미지 경로는 이미지 커밋 `548ac7e3b735881bbc4d6adc5401d06cc0ad3ed7` 핀, JSON 경로는 JSON 커밋 `d4a4d87ee6a695c85d4d0c0b4d44261853ee7f98` 핀 기준. GitHub Pages는 이미지 커밋 직후 1~2분 반영 지연이 있어 재확인 후 일치 확인. 이 표를 담아 MD가 한 번 더 갱신되며, 최종 MD의 4경로 SHA-256 일치와 최종 해시·커밋은 납품 보고에 기재합니다.
+검증 시각 2027-01-03 05:03~05:05 KST. 4경로 × 8파일(이미지 6·JSON·MD 1차분) = 32/32 HTTP 200·SHA-256 일치. 이미지 경로는 이미지 커밋 `548ac7e3b735881bbc4d6adc5401d06cc0ad3ed7` 핀, JSON 경로는 JSON 커밋 `d4a4d87ee6a695c85d4d0c0b4d44261853ee7f98` 핀, MD 경로는 1차 MD 커밋 `9f76911683eb494fa09b4b7f3aeb6c02cbcc48ec` 핀 기준. GitHub Pages는 이미지·MD 커밋 직후 반영 지연이 있어 약 20~90초 뒤 재확인해 일치 확인. 이 표를 담아 MD가 한 번 더 갱신되며, 최종 MD의 4경로 SHA-256 일치와 최종 해시·커밋은 납품 보고에 기재합니다.
 
