@@ -91,11 +91,11 @@
 
 | 편 | 장 | 배치 | 컨셉(한국어) | 권장 경로 |
 |---|---|---|---|---|
-| 1편 | 1 | 대표 이미지(본문 최상단 히어로·카드 썸네일) | 겨울 아침 민원실 안내 데스크 — 수화기를 올려둔 무지 유선 전화기와 작은 화분 정물, 뒤로 사람 없는 안내 창구 | `assets/img/articles/20270102-life-110-hotline-1.webp` |
+| 1편 | 1 | 대표 이미지(본문 최상단 히어로·카드 썸네일) | 햇살 드는 민원실 로비에 선 사람의 뒷모습 — 유리창 역광과 긴 그림자 (v2 사진 기준) | `assets/img/articles/20270102-life-110-hotline-v2-hero.webp` |
 | 1편 | 2 | 본문 ② '110에 묶이는 15개 기관' 섹션 상단 | 맑은 겨울 오전, 유리와 밝은 석재의 정부청사 로비 — 사람 없는 안내 데스크와 빈 대기 의자, 긴 그림자 | `assets/img/articles/20270102-life-110-hotline-2.webp` |
 | 1편 | 3 | 본문 ③ '무료·365일 24시간' 섹션 상단 | 따뜻한 겨울 오후 햇살 드는 원목 책상 — 빈 화면 스마트폰·머그컵·글씨 없는 노트·작은 화분 정물 (v1.0 장면 유지) | `assets/img/articles/20270102-life-110-hotline-3.webp` |
 | 1편 | 4 | 본문 ⑤ '이럴 때 110이 시간을 아껴 준다' 섹션 상단 | 겨울 아침 공항 대합실 유리창 앞 선반 위 빈 화면 스마트폰과 창밖 활주로의 여객기 — 사람 없음 | `assets/img/articles/20270102-life-110-hotline-4.webp` |
-| 2편 | 1 | 대표 이미지(본문 최상단 히어로·카드 썸네일) | 겨울 아침 햇살 드는 아파트 거실 — 원목 테이블에 차려진 따뜻한 차·아침 식사와 옆의 빈 휠체어(사람 없음) | `assets/img/articles/20270102-life-activity-support-1.webp` |
+| 2편 | 1 | 대표 이미지(본문 최상단 히어로·카드 썸네일) | 노을 지는 공원 산책로에서 휠체어를 밀며 걷는 뒷모습 — 역광과 긴 그림자 (v2 사진 기준) | `assets/img/articles/20270102-life-activity-support-v2-hero.webp` |
 | 2편 | 2 | 본문 ① '활동보조 시간당 17,960원' 표 아래 | 겨울 오후 햇살 드는 원목 책상 — 숫자 표시 없는 계산기·빈 메모지·볼펜·따뜻한 차 한 잔 정물 (v1.0 장면 유지) | `assets/img/articles/20270102-life-activity-support-2.webp` |
 | 2편 | 3 | 본문 ② '월 한도액 15개 구간' 표 위 | 햇살 드는 복지관 상담 창구 — 글자 없는 서류와 펜이 놓인 데스크, 뒤편 빈 의자와 빈 휠체어(사람 없음) | `assets/img/articles/20270102-life-activity-support-3.webp` |
 | 2편 | 4 | 본문 ④ '누가 신청하나' 섹션 상단 | 맑은 겨울 오후 눈이 살짝 남은 공원 산책로 — 길가에 멈춰 선 빈 휠체어와 긴 그림자, 파란 하늘 | `assets/img/articles/20270102-life-activity-support-4.webp` |
@@ -176,3 +176,17 @@
 | 2편 | 2 | `20270102-life-activity-support-2.webp` | 80,312 B | `6836fa19c852…` | 원목 책상 위 빈 표시 계산기·빈 메모지·볼펜·머그컵 |
 | 2편 | 3 | `20270102-life-activity-support-3.webp` | 80,352 B | `ba83fcd5033d…` | 복지관 상담 창구의 빈 서류·펜과 빈 휠체어 |
 | 2편 | 4 | `20270102-life-activity-support-4.webp` | 335,160 B | `51a64badabdf…` | 눈 남은 공원 산책로 길가의 빈 휠체어 |
+
+## 10. v2 대표컷(Hero) 교체 내역 — `photoStandard: "2027-01-02-v2"`
+
+- **배경**: 2027-01-02 10:49 KST `chris` 님 피드백(사진 기준 `v2` 개편)에 따라, 기존 정물(still-life) 대표 이미지를 **인물 뒷모습·옆모습 실루엣, 역광, 활기찬 실제 현장, 날씨 대비, 얕은 심도** 구도의 v2 대표컷으로 교체했다.
+- **이미지 커밋**: `c3a2104c30dbb70237d383eecde6cad2cfe29d15` — `assets/img/articles/20270102-life-*-v2-hero.webp` 6장(이 배치 2장) 추가. `data/manifest.json` 무변경·라이브 `dpick.net` 무변경(스테이징 전용).
+- **고정 핀 CDN base**: `https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@c3a2104c30dbb70237d383eecde6cad2cfe29d15`
+- **교체 필드(편별)**: `image`(hero) · `images[0]` · `imagesMain[0]` · `imageAlt[0]` · `imageMeta[0]`의 URL/alt/path만 새 v2 hero로 교체. 기존 정물 hero URL은 각 기사 `legacyHeroImage` 필드에 그대로 보존했고, `photoStandard: "2027-01-02-v2"`를 최상위·기사에 병기했다. `heroImageCommitSha` = `c3a2104c30dbb70237d383eecde6cad2cfe29d15`, `heroCdnBasePinned`, `heroV2Images`, `heroImageStatus`, `heroImageV2` 추가.
+- **불변**: 나머지 본문 이미지 3장(2~4번), `museImageRequests`, 본문·출처·표·FAQ·`publishedAt` UTC.
+- **규격·검수**: 1344×756 RGB WebP q82 · EXIF 0 · 6장 전수 `read_file` 육안 검수 + 2배 확대 크롭 확인(뒷모습/실루엣·역광·현장감 확인, 어색한 정면 얼굴 0, 왜곡 손가락 0, 판독 가능한 가짜 한글·영문·숫자·로고·워터마크 0).
+
+| 편 | 기존 정물 hero (`legacyHeroImage`) | 새 v2 hero 파일 | 크기 | sha256 | 장면·구도 | 육안 검수 |
+|---|---|---|---|---|---|---:|---|
+| 1편 | `20270102-life-110-hotline-1.webp` (`legacyHeroImage` 보존) | `assets/img/articles/20270102-life-110-hotline-v2-hero.webp` | 93,896 B | `7b6140b46211b3a50658b52471634a7c6f44dd86a2abf1f5d2753b89e6f51ac2` | 햇살 드는 민원실 로비에 선 사람의 뒷모습 — 유리창 역광과 긴 그림자 | 통과 (뒷모습·역광·실루엣, 정면 얼굴 0·글자/숫자/로고/워터마크 0) |
+| 2편 | `20270102-life-activity-support-1.webp` (`legacyHeroImage` 보존) | `assets/img/articles/20270102-life-activity-support-v2-hero.webp` | 266,192 B | `e9af65bc0466d2175d39b60b295d390726f3cba78b4e3a8ce96aea282358140d` | 노을 지는 공원 산책로에서 휠체어를 밀며 걷는 뒷모습 — 역광과 긴 그림자 | 통과 (뒷모습·역광·실루엣, 정면 얼굴 0·글자/숫자/로고/워터마크 0) |

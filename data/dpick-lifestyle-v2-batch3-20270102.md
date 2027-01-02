@@ -94,11 +94,11 @@
 
 | 편 | 장 | 배치 | 컨셉(한국어) | 권장 경로 |
 |---|---|---|---|---|
-| 1편 | 1 | 대표 이미지(본문 최상단 히어로·카드 썸네일) | 겨울 아침 햇살이 길게 드는 공공도서관 창가 원목 테이블 정물. 작은 무지 파우치와 무지 틴 케이스, 김 오르는 따뜻한 차 머… | `assets/img/articles/20270102-life-pad-1.webp` |
+| 1편 | 1 | 대표 이미지(본문 최상단 히어로·카드 썸네일) | 아침 햇살이 쏟아지는 도서관 로비를 걷는 여성의 뒷모습 — 긴 빛줄기 (v2 사진 기준) | `assets/img/articles/20270102-life-pad-v2-hero.webp` |
 | 1편 | 2 | 본문 ① '2월부터 전국으로' 섹션 상단 | 겨울 오전 햇살이 드는 주민자치센터(행정복지센터) 출입구. 유리문과 밝은 나무 복도, 창밖의 앙상한 겨울 나무, 바닥에 길게 … | `assets/img/articles/20270102-life-pad-2.webp` |
 | 1편 | 3 | 본문 ③ '지급기 위치와 재고는 누리집에서 확인' 섹션 상단 | 겨울 오후 햇살이 비치는 공공도서관 창가 책상. 스마트폰이 받침대에 기대어 화면이 빈 흰색으로 켜져 있고, 옆에 스테인리스 텀… | `assets/img/articles/20270102-life-pad-3.webp` |
 | 1편 | 4 | 본문 ⑤ '이용할 때 주의할 점' 섹션 상단 | 맑은 겨울 오후, 햇살 드는 공공도서관 출입구 바깥 풍경. 유리문 앞 빈 나무 벤치와 맑은 하늘, 앙상한 나뭇가지, 바닥에 길… | `assets/img/articles/20270102-life-pad-4.webp` |
-| 2편 | 1 | 대표 이미지(본문 최상단 히어로·카드 썸네일) | 겨울 오전 햇살이 쏟아지는 작은 사무실 창가 정물. 창가 의자 옆에 놓인 작은 여행 가방과 접힌 무지 지도, 따뜻한 차 머그컵… | `assets/img/articles/20270102-life-vacation-1.webp` |
+| 2편 | 1 | 대표 이미지(본문 최상단 히어로·카드 썸네일) | 노을 지는 겨울 바닷가 산책로를 여행 가방을 끌고 걷는 뒷모습 — 구름과 파도 대비 (v2 사진 기준) | `assets/img/articles/20270102-life-vacation-v2-hero.webp` |
 | 2편 | 2 | 본문 ① '이름도 대상도 바뀐다' 섹션 상단 | 동네 작은 가게(소상공인) 카운터, 따뜻한 겨울 오전 햇살. 카운터 위 계산기와 빈 메모지, 머그컵, 뒤편 창밖으로 보이는 조… | `assets/img/articles/20270102-life-vacation-2.webp` |
 | 2편 | 3 | 본문 ② '20·10·10, 40만 원 포인트' 섹션 아래 | 겨울 오후 햇살이 드는 원목 식탁 위. 화면이 빈 흰색인 스마트폰, 머그컵, 글자 없는 접힌 종이 지도, 작은 여행 가방의 핸… | `assets/img/articles/20270102-life-vacation-3.webp` |
 | 2편 | 4 | 본문 ④ '예산은 220억 원' 섹션 상단 | 겨울 오후, 눈이 살짝 덮인 산과 잔잔한 호수를 지나는 기차 창가 풍경. 창턱에 놓인 스테인리스 텀블러, 맑은 하늘과 부드러운… | `assets/img/articles/20270102-life-vacation-4.webp` |
@@ -187,3 +187,17 @@
   - 이 MD(④ 갱신본)의 최종 sha256과 ④ 커밋 SHA는 납품 보고에 기재(자기 해시는 문서에 담지 않음).
 - **캐시 참고(정직 기록)**: 최초 확인(09:12 KST) 때 `jsdelivr@main`은 직전 캐시(v1 JSON 100,728 bytes `c3c7c9a4…` / 1차 연결 MD 26,062 bytes `32143036…`)를 잠시 제공했고, `github-pages`는 푸시 직후 1~2분 지연(이미지 404·이전 JSON)을 보였다. 09:18:45 KST `purge.jsdelivr.net`로 `@main` 캐시를 비운 뒤 위 표와 같이 전량 일치. **고정 핀 URL(`@3fbeb84c…`, `@4b2e6e40…`)은 캐시와 무관하게 즉시 일치**했으므로 라이브 반영 시 고정 핀 URL 사용을 권장.
 - **파일명 확정**: 2편 이미지 4장은 `museImageRequests.suggestedPath`와 동일한 `20270102-life-vacation-1~4.webp`로 커밋(②). 초기 푸시의 축약 파일명 `20270102-life-vac-*.webp` 4개는 ②에서 삭제되어 저장소에 남아 있지 않음.
+
+## 10. v2 대표컷(Hero) 교체 내역 — `photoStandard: "2027-01-02-v2"`
+
+- **배경**: 2027-01-02 10:49 KST `chris` 님 피드백(사진 기준 `v2` 개편)에 따라, 기존 정물(still-life) 대표 이미지를 **인물 뒷모습·옆모습 실루엣, 역광, 활기찬 실제 현장, 날씨 대비, 얕은 심도** 구도의 v2 대표컷으로 교체했다.
+- **이미지 커밋**: `c3a2104c30dbb70237d383eecde6cad2cfe29d15` — `assets/img/articles/20270102-life-*-v2-hero.webp` 6장(이 배치 2장) 추가. `data/manifest.json` 무변경·라이브 `dpick.net` 무변경(스테이징 전용).
+- **고정 핀 CDN base**: `https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@c3a2104c30dbb70237d383eecde6cad2cfe29d15`
+- **교체 필드(편별)**: `image`(hero) · `images[0]` · `imagesMain[0]` · `imageAlt[0]` · `imageMeta[0]`의 URL/alt/path만 새 v2 hero로 교체. 기존 정물 hero URL은 각 기사 `legacyHeroImage` 필드에 그대로 보존했고, `photoStandard: "2027-01-02-v2"`를 최상위·기사에 병기했다. `heroImageCommitSha` = `c3a2104c30dbb70237d383eecde6cad2cfe29d15`, `heroCdnBasePinned`, `heroV2Images`, `heroImageStatus`, `heroImageV2` 추가.
+- **불변**: 나머지 본문 이미지 3장(2~4번), `museImageRequests`, 본문·출처·표·FAQ·`publishedAt` UTC.
+- **규격·검수**: 1344×756 RGB WebP q82 · EXIF 0 · 6장 전수 `read_file` 육안 검수 + 2배 확대 크롭 확인(뒷모습/실루엣·역광·현장감 확인, 어색한 정면 얼굴 0, 왜곡 손가락 0, 판독 가능한 가짜 한글·영문·숫자·로고·워터마크 0).
+
+| 편 | 기존 정물 hero (`legacyHeroImage`) | 새 v2 hero 파일 | 크기 | sha256 | 장면·구도 | 육안 검수 |
+|---|---|---|---|---|---|---:|---|
+| 1편 | `20270102-life-pad-1.webp` (`legacyHeroImage` 보존) | `assets/img/articles/20270102-life-pad-v2-hero.webp` | 112,440 B | `14be3065a673d903f5d076645fa6eedc3218b39e4c7175ca07ceb456ae9a6c51` | 아침 햇살이 쏟아지는 도서관 로비를 걷는 여성의 뒷모습 — 긴 빛줄기 | 통과 (뒷모습·역광·실루엣, 정면 얼굴 0·글자/숫자/로고/워터마크 0) |
+| 2편 | `20270102-life-vacation-1.webp` (`legacyHeroImage` 보존) | `assets/img/articles/20270102-life-vacation-v2-hero.webp` | 96,572 B | `10bd8ace16ca90a58082d54793f0df68c19bd3a68d0f17da55877183508452cc` | 노을 지는 겨울 바닷가 산책로를 여행 가방을 끌고 걷는 뒷모습 — 구름과 파도 대비 | 통과 (뒷모습·역광·실루엣, 정면 얼굴 0·글자/숫자/로고/워터마크 0) |

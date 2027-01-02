@@ -112,11 +112,11 @@
 
 | 편 | 장 | 배치 | 컨셉(한국어) | 권장 경로 |
 |---|---|---|---|---|
-| 1편 | 1 | 대표 이미지(본문 최상단 히어로·카드 썸네일) | 겨울 아침 창가 책상 위 빈 화면 태블릿·서류 뭉치·머그컵 정물 | `assets/img/articles/20270102-life-youth-first-job-1.webp` |
+| 1편 | 1 | 대표 이미지(본문 최상단 히어로·카드 썸네일) | 겨울 아침 횡단보도에 선 청년의 뒷모습 — 아침 햇살 역광과 지나가는 행인들 (v2 사진 기준) | `assets/img/articles/20270102-life-youth-first-job-v2-hero.webp` |
 | 1편 | 2 | 본문 ② '월 65만원은 Ⅰ유형 — Ⅱ유형은 비용과 서비스' 섹션 상단 | 겨울 햇살 원목 책상 위 계산기·빈 메모지·머그컵 정물 | `assets/img/articles/20270102-life-youth-first-job-2.webp` |
 | 1편 | 3 | 본문 ④ '65만원은 언제, 어떻게 들어오나' 섹션 상단 | 겨울 오전 창가 카페 테이블 위 빈 화면 스마트폰·라테·빈 노트 정물 | `assets/img/articles/20270102-life-youth-first-job-3.webp` |
 | 1편 | 4 | 본문 ⑤ 'Ⅰ유형이 안 되면 Ⅱ유형' 섹션 상단 | 맑은 겨울 오후 취업지원 기관 앞 텅 빈 광장과 긴 그림자 풍경 | `assets/img/articles/20270102-life-youth-first-job-4.webp` |
-| 2편 | 1 | 대표 이미지(본문 최상단 히어로·카드 썸네일) | 겨울 아침 거실 소파 위 니트 담요·작은 덧신·빈 원목 요람 정물 | `assets/img/articles/20270102-life-maternity-benefit-1.webp` |
+| 2편 | 1 | 대표 이미지(본문 최상단 히어로·카드 썸네일) | 노을 지는 거실 창가에서 아기를 안고 서 있는 부부의 뒷모습 실루엣 (v2 사진 기준) | `assets/img/articles/20270102-life-maternity-benefit-v2-hero.webp` |
 | 2편 | 2 | 본문 ① '30일 기준 225만원 — 90일이면 675만원' 섹션 상단 | 겨울 햇살 원목 식탁 위 계산기·빈 메모지·니트 담요 정물 | `assets/img/articles/20270102-life-maternity-benefit-2.webp` |
 | 2편 | 3 | 본문 ② '배우자 출산휴가·난임치료휴가도 올랐다' 섹션 상단 | 겨울 오전 병원 대기실 창가의 빈 의자와 탁자 위 흰 봉투 정물 | `assets/img/articles/20270102-life-maternity-benefit-3.webp` |
 | 2편 | 4 | 본문 ⑤ '신청 시기와 준비 서류' 섹션 상단 | 겨울 오후 상담 창구 카운터 위 서류 봉투와 빈 의자 정물 | `assets/img/articles/20270102-life-maternity-benefit-4.webp` |
@@ -208,3 +208,16 @@
 - 위 크기·sha256은 이미지 커밋 `76a6695ad881cc6a297dfd2ff6c16e78a2894178` 의 blob과 로컬 파일이 동일함을 확인한 값. CDN 4경로 검증 결과는 §7.
 - AI 연출 고지: 2/2편 `imageNotice`·`aiImageNotice`·`imageAlt`/`imageCaption` 문구에 "AI 생성 연출 이미지" 라벨 유지 — 실물·실제 시설로 오인되지 않게 한다.
 
+## 9. v2 대표컷(Hero) 교체 내역 — `photoStandard: "2027-01-02-v2"`
+
+- **배경**: 2027-01-02 10:49 KST `chris` 님 피드백(사진 기준 `v2` 개편)에 따라, 기존 정물(still-life) 대표 이미지를 **인물 뒷모습·옆모습 실루엣, 역광, 활기찬 실제 현장, 날씨 대비, 얕은 심도** 구도의 v2 대표컷으로 교체했다.
+- **이미지 커밋**: `c3a2104c30dbb70237d383eecde6cad2cfe29d15` — `assets/img/articles/20270102-life-*-v2-hero.webp` 6장(이 배치 2장) 추가. `data/manifest.json` 무변경·라이브 `dpick.net` 무변경(스테이징 전용).
+- **고정 핀 CDN base**: `https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@c3a2104c30dbb70237d383eecde6cad2cfe29d15`
+- **교체 필드(편별)**: `image`(hero) · `images[0]` · `imagesMain[0]` · `imageAlt[0]` · `imageMeta[0]`의 URL/alt/path만 새 v2 hero로 교체. 기존 정물 hero URL은 각 기사 `legacyHeroImage` 필드에 그대로 보존했고, `photoStandard: "2027-01-02-v2"`를 최상위·기사에 병기했다. `heroImageCommitSha` = `c3a2104c30dbb70237d383eecde6cad2cfe29d15`, `heroCdnBasePinned`, `heroV2Images`, `heroImageStatus`, `heroImageV2` 추가.
+- **불변**: 나머지 본문 이미지 3장(2~4번), `museImageRequests`, 본문·출처·표·FAQ·`publishedAt` UTC.
+- **규격·검수**: 1344×756 RGB WebP q82 · EXIF 0 · 6장 전수 `read_file` 육안 검수 + 2배 확대 크롭 확인(뒷모습/실루엣·역광·현장감 확인, 어색한 정면 얼굴 0, 왜곡 손가락 0, 판독 가능한 가짜 한글·영문·숫자·로고·워터마크 0).
+
+| 편 | 기존 정물 hero (`legacyHeroImage`) | 새 v2 hero 파일 | 크기 | sha256 | 장면·구도 | 육안 검수 |
+|---|---|---|---|---|---|---:|---|
+| 1편 | `20270102-life-youth-first-job-1.webp` (`legacyHeroImage` 보존) | `assets/img/articles/20270102-life-youth-first-job-v2-hero.webp` | 161,188 B | `c9d63326df3a0eff8a1977abbe2158d3a90ce1ea40f8fa19ff65ef5786ee023f` | 겨울 아침 횡단보도에 선 청년의 뒷모습 — 아침 햇살 역광과 지나가는 행인들 | 통과 (뒷모습·역광·실루엣, 정면 얼굴 0·글자/숫자/로고/워터마크 0) |
+| 2편 | `20270102-life-maternity-benefit-1.webp` (`legacyHeroImage` 보존) | `assets/img/articles/20270102-life-maternity-benefit-v2-hero.webp` | 43,554 B | `15ff4a216ab60c6d876d65f454e8768b726730ec9b626fea2375a527a27632f8` | 노을 지는 거실 창가에서 아기를 안고 서 있는 부부의 뒷모습 실루엣 | 통과 (뒷모습·역광·실루엣, 정면 얼굴 0·글자/숫자/로고/워터마크 0) |
