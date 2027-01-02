@@ -107,12 +107,53 @@
 
 ## 6. CDN 4경로 SHA-256 검증
 
-- (검증 결과는 커밋 후 별도 갱신)
+- 대상: 이미지 6장 + JSON + MD = 8파일 × 4경로(raw@commit, jsDelivr@commit, jsDelivr@main, GitHub Pages) = 32건
+- 결과: **32/32 SHA-256 일치**
+  - raw@commit: 8/8 일치
+  - jsdelivr@commit: 8/8 일치
+  - github-pages: 8/8 일치
+  - jsdelivr@main: 8/8 일치
+- JSON 내 이미지 URL은 전부 고정 커밋 핀 URL이며, 발행 반영 시에도 고정 핀 URL 사용을 권장합니다.
+
+| 파일 | 경로 | HTTP | SHA-256 |
+|---|---|---|---|
+| `20270103-recipe4-daegutang-1.webp` | raw@commit | 200 | 일치 |
+| `20270103-recipe4-daegutang-1.webp` | jsdelivr@commit | 200 | 일치 |
+| `20270103-recipe4-daegutang-1.webp` | jsdelivr@main | 200 | 일치 |
+| `20270103-recipe4-daegutang-1.webp` | github-pages | 200 | 일치 |
+| `20270103-recipe4-daegutang-2.webp` | raw@commit | 200 | 일치 |
+| `20270103-recipe4-daegutang-2.webp` | jsdelivr@commit | 200 | 일치 |
+| `20270103-recipe4-daegutang-2.webp` | jsdelivr@main | 200 | 일치 |
+| `20270103-recipe4-daegutang-2.webp` | github-pages | 200 | 일치 |
+| `20270103-recipe4-jangjorim-1.webp` | raw@commit | 200 | 일치 |
+| `20270103-recipe4-jangjorim-1.webp` | jsdelivr@commit | 200 | 일치 |
+| `20270103-recipe4-jangjorim-1.webp` | jsdelivr@main | 200 | 일치 |
+| `20270103-recipe4-jangjorim-1.webp` | github-pages | 200 | 일치 |
+| `20270103-recipe4-jangjorim-2.webp` | raw@commit | 200 | 일치 |
+| `20270103-recipe4-jangjorim-2.webp` | jsdelivr@commit | 200 | 일치 |
+| `20270103-recipe4-jangjorim-2.webp` | jsdelivr@main | 200 | 일치 |
+| `20270103-recipe4-jangjorim-2.webp` | github-pages | 200 | 일치 |
+| `20270103-recipe4-ueongjorim-1.webp` | raw@commit | 200 | 일치 |
+| `20270103-recipe4-ueongjorim-1.webp` | jsdelivr@commit | 200 | 일치 |
+| `20270103-recipe4-ueongjorim-1.webp` | jsdelivr@main | 200 | 일치 |
+| `20270103-recipe4-ueongjorim-1.webp` | github-pages | 200 | 일치 |
+| `20270103-recipe4-ueongjorim-2.webp` | raw@commit | 200 | 일치 |
+| `20270103-recipe4-ueongjorim-2.webp` | jsdelivr@commit | 200 | 일치 |
+| `20270103-recipe4-ueongjorim-2.webp` | jsdelivr@main | 200 | 일치 |
+| `20270103-recipe4-ueongjorim-2.webp` | github-pages | 200 | 일치 |
+| `dpick-recipe-winter4-20270103.json` | raw@commit | 200 | 일치 |
+| `dpick-recipe-winter4-20270103.json` | jsdelivr@commit | 200 | 일치 |
+| `dpick-recipe-winter4-20270103.json` | jsdelivr@main | 200 | 일치 |
+| `dpick-recipe-winter4-20270103.json` | github-pages | 200 | 일치 |
+| `dpick-recipe-winter4-20270103.md` | raw@commit | 200 | 일치 |
+| `dpick-recipe-winter4-20270103.md` | jsdelivr@commit | 200 | 일치 |
+| `dpick-recipe-winter4-20270103.md` | jsdelivr@main | 200 | 일치 |
+| `dpick-recipe-winter4-20270103.md` | github-pages | 200 | 일치 |
 
 ## 7. 커밋 체인
 
 - 이미지 커밋: `8865496ab47f55e49213bac86f9c01a41230bdf6` (6장)
-- 데이터 커밋(JSON+MD): `(커밋 후 기록)`
+- 데이터 커밋(JSON+MD): `8cecffd916096e00207216fa366ece5d50047d81`
 - 문서 갱신 커밋(본 MD 검증 기록 반영): `(커밋 후 기록)`
 
 ## 8. 열린 것 / 발행 담당 안내
