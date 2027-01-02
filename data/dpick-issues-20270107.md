@@ -1,9 +1,9 @@
-# 디픽매거진 오리지널 이슈 10건 — 2027-01-07(목) · v2
+# 디픽매거진 오리지널 이슈 10건 — 2027-01-07(목) · v2.1
 
-- **버전**: v2 — 2027 새 편집 표준(짧은 제목·강조 1단어·2~3줄 리드·섹션 4개·표 1개·체크리스트 3줄·FAQ 4문항·points/highlights 병기·publishedAt UTC)
-- **데이터**: `data/dpick-issues-20270107.json` (schema `dpick-original-issues/v1`, 143,790 B, SHA-256 `bc97f524e789da2fcd4a706bccaa9525c79dfbb7020db5075f7c66cb0fe31705`)
+- **버전**: v2.1 — 08번 본문 국립산림치유원 소재지 정정(경북) 외 v2와 동일. v2 — 2027 새 편집 표준(짧은 제목·강조 1단어·2~3줄 리드·섹션 4개·표 1개·체크리스트 3줄·FAQ 4문항·points/highlights 병기·publishedAt UTC)
+- **데이터**: `data/dpick-issues-20270107.json` (schema `dpick-original-issues/v1`, 143,891 B, SHA-256 `da7526367918ba71508fcc7a8098f79741e41f7ba15b4e66a4c5b35e5735d375`)
 - **이미지 커밋**: `9489d7cf4e967edc4196aec2847a48bbfab6ea35` — 20장(`assets/img/dpick-issue-20270107-01-1.webp`~`-10-2.webp`, 1344×756 WebP quality 82, EXIF 0, 37.4~294.2 KB)
-- **작성**: 디픽넷 편집팀 · AI 연출 이미지 라벨 포함 · 검증 시각 2027-01-02 08:55 KST (`checkedAtKst 2027-01-02T08:55:08+09:00`)
+- **작성**: 디픽넷 편집팀 · AI 연출 이미지 라벨 포함 · 검증 시각 2027-01-02 09:01 KST (`checkedAtKst 2027-01-02T09:01:59+09:00`)
 - **발행 예정**: 2027-01-07 08:30 KST (`publishedAt 2027-01-06T23:30:00Z`) · `data/manifest.json` 및 `dpick.net` 라이브 무변경(스테이징 전용)
 - **출처**: 100% 1차 공식 출처 12건 전수 HTTP 200 + 본문 키워드 일치 확인(모두 `korea.kr` 정책브리핑 보도자료, 언론사 인용 0건)
 - **중복 검사**: 기발행 이슈 20개 호(`20261220`~`20270106`, `20261230-trend`·`20261231-trend`) + 스테이징(`lifestyle-v2` 1~3차·`trending-20270101` 1~2차·`newyear-guides-20270101`·`winter-special-20270101`·`gov-20270104`·`gov-20270106`) + 라이브 `articles.json` 456편 제목 대조에서 주제 중복 0건
