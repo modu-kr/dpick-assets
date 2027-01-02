@@ -1,11 +1,11 @@
 # 2027 새 편집 표준(v2) 생활·제도 신규 2편(3차) — 뮤즈 사진 프롬프트 팩 + 실사 정물 이미지 8장 연결 요약
 
 - **배치**: `2027-01-02-lifestyle-v2-batch3-2pack` (스테이징 전용 · `data/manifest.json` 무변경 · `dpick.net` 라이브 무변경)
-- **JSON**: `data/dpick-lifestyle-v2-batch3-20270102.json` — 110825 bytes, sha256 `3578e76a032d0672bc42cee0a675861916b027507a98a75981b23f5b34ca2578` (이미지 연결 후, v1.1 · JSON은 CDN 기록 갱신 커밋에서도 불변)
+- **JSON**: `data/dpick-lifestyle-v2-batch3-20270102.json` — 110825 bytes, sha256 `eef3bc7b82198a4c885cc9afd9607c4e942b599f42dc639397eceafbf6d8ea61` (이미지 연결 후, v1.1 · JSON은 CDN 기록 갱신 커밋에서도 불변)
 - **MD**: `data/dpick-lifestyle-v2-batch3-20270102.md` (이 문서 — 자기 해시는 담지 않으며 최종 sha256·커밋 SHA는 납품 보고에 기재)
 - **기준 시각**: 2027-01-02 04:40~05:05 KST(본문) · 2027-01-02 09:00~09:40 KST(실사 정물 이미지 8장 생성·검수·연결) · **작성 주체**: 디픽넷 편집팀
-- **커밋 체인**: ① 본문 추가 `ad139281ed25cc777375f6e1fe66f614e8adece9` → ② 이미지 8장 추가 `faf85cdb917707003947125c5084e3a38cd1a6a1` → ③ JSON·MD 이미지 연결 커밋(7절) → ④ CDN 기록 갱신 커밋(MD). 최종 HEAD 커밋 SHA와 CDN 검증 결과는 이 문서 말미와 납품 보고에 기재.
-- **이미지 상태**: 편당 4장 총 8장을 자연광 DSLR 실사풍 **사물·풍경 정물**로 생성·직접 육안 검수(8/8 통과) 후 `assets/img/articles/20270102-life-pad-1~4.webp`·`20270102-life-vacation-1~4.webp`(1344×756 WebP q82 · RGB 불투명 · EXIF 0)로 커밋하고, `image`/`images`/`imagesMain`/`imageAlt`/`imageCaption`/`imageMeta`/`imageNotice`에 고정 핀 jsDelivr URL(`@faf85cdb…`)로 연결. **8장 전부 인물·얼굴·손·손가락·읽히는 글자·숫자·로고·워터마크 0건**. `museImageRequests`(프롬프트 팩)는 원문 그대로 보존. 스테이징 전용으로 라이브(dpick.net)와 `data/manifest.json`에는 반영하지 않음.
+- **커밋 체인**: ① 본문 추가 `ad139281ed25cc777375f6e1fe66f614e8adece9` → ② 이미지 8장 추가 `3fbeb84c93765bb1dab54e99d7b508fbb170a6cc` → ③ JSON·MD 이미지 연결 커밋(7절) → ④ CDN 기록 갱신 커밋(MD). 최종 HEAD 커밋 SHA와 CDN 검증 결과는 이 문서 말미와 납품 보고에 기재.
+- **이미지 상태**: 편당 4장 총 8장을 자연광 DSLR 실사풍 **사물·풍경 정물**로 생성·직접 육안 검수(8/8 통과) 후 `assets/img/articles/20270102-life-pad-1~4.webp`·`20270102-life-vacation-1~4.webp`(1344×756 WebP q82 · RGB 불투명 · EXIF 0)로 커밋하고, `image`/`images`/`imagesMain`/`imageAlt`/`imageCaption`/`imageMeta`/`imageNotice`에 고정 핀 jsDelivr URL(`@3fbeb84c…`)로 연결. **8장 전부 인물·얼굴·손·손가락·읽히는 글자·숫자·로고·워터마크 0건**. `museImageRequests`(프롬프트 팩)는 원문 그대로 보존. 스테이징 전용으로 라이브(dpick.net)와 `data/manifest.json`에는 반영하지 않음.
 
 ## 1. 적용한 새 편집 표준 (전량 필수)
 
@@ -90,7 +90,7 @@
 
 공통 사양: **1344×756 (16:9)**, WebP q82~85·RGB 불투명·EXIF 제거, 자연광 DSLR 잡지급 실사풍 **사물·풍경 정물**. **8장 전부 인물·얼굴·손 없음**이며, 각 항목의 `negativePromptEn`에 `people, faces, hands, fingers, human figures, text, letters, numbers, logos, watermarks`를 필수 포함. 각 항목에 한국어 설명(`descriptionKo`) + 영문 프롬프트(`promptEn`) + 네거티브 프롬프트(`negativePromptEn`) + 배치(`placement`) + alt/caption 초안 + 권장 경로(`suggestedPath`)를 구조화. 전 항목 텍스트·워터마크·로고 금지.
 
-> **실사 정물 이미지 8장 생성·연결 완료**: 아래 8개 프롬프트로 1344×756 실사풍 정물을 생성해 직접 육안 검수(인물·손·글자·숫자·로고·왜곡 0건) 후 `suggestedPath` 그대로 `assets/img/articles/`에 WebP q82(EXIF 0)로 커밋(이미지 커밋 `faf85cdb…`)하고, JSON의 `image`/`images`/`imageMeta`·MD 캡션에 고정 핀 jsDelivr URL(`@faf85cdb…`)로 연결했다. 파일별 크기·sha256은 8절 참조.
+> **실사 정물 이미지 8장 생성·연결 완료**: 아래 8개 프롬프트로 1344×756 실사풍 정물을 생성해 직접 육안 검수(인물·손·글자·숫자·로고·왜곡 0건) 후 `suggestedPath` 그대로 `assets/img/articles/`에 WebP q82(EXIF 0)로 커밋(이미지 커밋 `3fbeb84c…`)하고, JSON의 `image`/`images`/`imageMeta`·MD 캡션에 고정 핀 jsDelivr URL(`@3fbeb84c…`)로 연결했다. 파일별 크기·sha256은 8절 참조.
 
 | 편 | 장 | 배치 | 컨셉(한국어) | 권장 경로 |
 |---|---|---|---|---|
@@ -116,7 +116,7 @@
 | 금지어 | 최상급·과장 표현 0건 |
 | 제휴·상품 링크 | 0건 · 고지 문구 "특정 상품 추천·제휴 링크 없음" 2/2편 수록 |
 | AI 이미지 생성 | 8장 (편당 4장 실사풍 정물 · 1344×756 WebP q82 · 인물·얼굴·손·읽히는 글자·숫자·로고·워터마크 0건 · 육안 검수 8/8) |
-| 이미지 연결 | 고정 핀 jsDelivr `@faf85cdb…` 8장 · `image`/`images`/`imagesMain`/`imageMeta`/`imageNotice` 2/2편 · AI 연출 라벨·고지 유지 |
+| 이미지 연결 | 고정 핀 jsDelivr `@3fbeb84c…` 8장 · `image`/`images`/`imagesMain`/`imageMeta`/`imageNotice` 2/2편 · AI 연출 라벨·고지 유지 |
 | 표 열 수 | 전 표 3열 이내 (최대 3열) |
 | `highlights` 별칭 | 2/2편 `points`와 동일 배열 병기 |
 | `publishedAt` | UTC 표기 2/2편 (`2027-01-01T20:10:00Z`·`2027-01-01T20:20:00Z`) |
@@ -125,7 +125,7 @@
 
 - **커밋 체인 (`modu-kr/dpick-assets` `main`, 스테이징 전용)**
   - ① 본문 추가: `ad139281ed25cc777375f6e1fe66f614e8adece9` (부모 `921b49c3eb9b402cf4d253ae98c4999aba9902b6`)
-  - ② 이미지 8장 추가: `faf85cdb917707003947125c5084e3a38cd1a6a1` (부모 `bef2ff72bb85031c78de824a88322ea53efb5a10`) — `assets/img/articles/20270102-life-{pad,vacation}-{1..4}.webp` 8장 전부 신규 추가
+  - ② 이미지 8장 추가: `3fbeb84c93765bb1dab54e99d7b508fbb170a6cc` (부모 `b9b6d4982e38a326b4a8cee27cc8f118c77b9771`) — `assets/img/articles/20270102-life-pad-1~4.webp`·`20270102-life-vacation-1~4.webp` 8장 (suggestedPath와 동일 파일명)
   - ③ JSON·MD 이미지 연결 커밋: ②의 트리 위에 JSON·MD 갱신(커밋 SHA는 9절 기재)
   - ④ CDN 기록 갱신 커밋(MD만): 9절 기재(최종 HEAD, SHA는 납품 보고)
 - **`data/manifest.json`**: 무변경 — blob `e73dcde93902966213e4a9adf400eb830061a5c6` 유지.
@@ -134,9 +134,9 @@
 
 ### 7-1. 고정 핀 CDN URL
 
-- JSON: `https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@faf85cdb…/data/dpick-lifestyle-v2-batch3-20270102.json` (핀은 ③ JSON·MD 연결 커밋이 아닌 **이미지 커밋** `faf85cdb…` — JSON 안의 이미지 URL과 동일 핀)
-- MD: `https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@faf85cdb…/data/dpick-lifestyle-v2-batch3-20270102.md`
-- 이미지 8장: `https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@faf85cdb…/assets/img/articles/20270102-life-*.webp`
+- JSON: `https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@3fbeb84c…/data/dpick-lifestyle-v2-batch3-20270102.json` (핀은 ③ JSON·MD 연결 커밋이 아닌 **이미지 커밋** `3fbeb84c…` — JSON 안의 이미지 URL과 동일 핀)
+- MD: `https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@3fbeb84c…/data/dpick-lifestyle-v2-batch3-20270102.md`
+- 이미지 8장: `https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@3fbeb84c…/assets/img/articles/20270102-life-*.webp`
 
 ## 8. 실사 정물 이미지 8장 — 생성·육안 검수·연결
 
@@ -159,4 +159,4 @@
 | 2편 | 3 | `assets/img/articles/20270102-life-vacation-3.webp` | 97,786 | 1344×756 WebP q82 EXIF 0 | `c2a1f9cc1c4751142da6c54007d518517e641a9bd31441cca694f4e77200249b` | 통과 (빈 흰 화면 스마트폰·무지 지도, 글자 0) |
 | 2편 | 4 | `assets/img/articles/20270102-life-vacation-4.webp` | 120,580 | 1344×756 WebP q82 EXIF 0 | `456081f8b05a3fb5a82ddf0f85a37097f45e3490421f2b9a64ef94eb89bcfb47` | 통과 (기차 창가 호수·설산, 글자 0) |
 
-- 위 크기·sha256은 이미지 커밋 `faf85cdb917707003947125c5084e3a38cd1a6a1` 의 blob과 로컬 파일이 동일함을 확인한 값. CDN 4경로 검증 결과는 9절.
+- 위 크기·sha256은 이미지 커밋 `3fbeb84c93765bb1dab54e99d7b508fbb170a6cc` 의 blob과 로컬 파일이 동일함을 확인한 값. CDN 4경로 검증 결과는 9절.
