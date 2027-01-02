@@ -126,6 +126,40 @@
 
 ## 8. CDN 검증
 
-(CDN 검증 결과는 아래 갱신 절에 기재)
+| 경로 | HTTP | SHA-256 일치 |
+|---|---|---|
+| jsdelivr@commit · assets/img/articles/20270103-life6-daycaremeal-1.webp | 200 | 일치 |
+| jsdelivr@main · assets/img/articles/20270103-life6-daycaremeal-1.webp | 200 | 일치 |
+| raw@commit · assets/img/articles/20270103-life6-daycaremeal-1.webp | 200 | 일치 |
+| ghpages · assets/img/articles/20270103-life6-daycaremeal-1.webp | 200 | 일치 |
+| jsdelivr@commit · assets/img/articles/20270103-life6-daycaremeal-2.webp | 200 | 일치 |
+| jsdelivr@main · assets/img/articles/20270103-life6-daycaremeal-2.webp | 200 | 일치 |
+| raw@commit · assets/img/articles/20270103-life6-daycaremeal-2.webp | 200 | 일치 |
+| ghpages · assets/img/articles/20270103-life6-daycaremeal-2.webp | 200 | 일치 |
+| jsdelivr@commit · assets/img/articles/20270103-life6-daycaremeal-3.webp | 200 | 일치 |
+| jsdelivr@main · assets/img/articles/20270103-life6-daycaremeal-3.webp | 200 | 일치 |
+| raw@commit · assets/img/articles/20270103-life6-daycaremeal-3.webp | 200 | 일치 |
+| ghpages · assets/img/articles/20270103-life6-daycaremeal-3.webp | 200 | 일치 |
+| jsdelivr@commit · assets/img/articles/20270103-life6-womentrain-1.webp | 200 | 일치 |
+| jsdelivr@main · assets/img/articles/20270103-life6-womentrain-1.webp | 200 | 일치 |
+| raw@commit · assets/img/articles/20270103-life6-womentrain-1.webp | 200 | 일치 |
+| ghpages · assets/img/articles/20270103-life6-womentrain-1.webp | 200 | 일치 |
+| jsdelivr@commit · assets/img/articles/20270103-life6-womentrain-2.webp | 200 | 일치 |
+| jsdelivr@main · assets/img/articles/20270103-life6-womentrain-2.webp | 200 | 일치 |
+| raw@commit · assets/img/articles/20270103-life6-womentrain-2.webp | 200 | 일치 |
+| ghpages · assets/img/articles/20270103-life6-womentrain-2.webp | 200 | 일치 |
+| jsdelivr@commit · assets/img/articles/20270103-life6-womentrain-3.webp | 200 | 일치 |
+| jsdelivr@main · assets/img/articles/20270103-life6-womentrain-3.webp | 200 | 일치 |
+| raw@commit · assets/img/articles/20270103-life6-womentrain-3.webp | 200 | 일치 |
+| ghpages · assets/img/articles/20270103-life6-womentrain-3.webp | 200 | 일치 |
+| jsdelivr@commit · data/dpick-lifestyle-v2-batch6-20270103.json | 200 | 일치 |
+| jsdelivr@main · data/dpick-lifestyle-v2-batch6-20270103.json | 200 | 일치 |
+| raw@commit · data/dpick-lifestyle-v2-batch6-20270103.json | 200 | 일치 |
+| ghpages · data/dpick-lifestyle-v2-batch6-20270103.json | 200 | 일치 |
+| jsdelivr@commit · data/dpick-lifestyle-v2-batch6-20270103.md | 200 | 일치 |
+| jsdelivr@main · data/dpick-lifestyle-v2-batch6-20270103.md | 200 | 일치 |
+| raw@commit · data/dpick-lifestyle-v2-batch6-20270103.md | 200 | 일치 |
+| ghpages · data/dpick-lifestyle-v2-batch6-20270103.md | 200 | 일치 |
 
+검증 시각 2027-01-03 04:47~04:52 KST. 4경로 × 8파일(이미지 6·JSON·MD) = 32/32 HTTP 200·SHA-256 일치. 이미지 경로는 이미지 커밋 `afbccc98f50147a3d05cbc6989d05a556ff79027` 핀, JSON 경로는 JSON 커밋 `cdb91ee443b80f54d629291f804cefd0d92ebfdd` 핀, MD 경로는 최종 MD 커밋 기준. GitHub Pages는 커밋 직후 반영 지연이 있어 약 50초 뒤 재확인해 일치 확인. 이 표를 담아 MD가 한 번 더 갱신되며, 최종 MD의 4경로 SHA-256 일치와 최종 해시·커밋은 납품 보고에 기재합니다.
 
