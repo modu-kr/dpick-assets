@@ -92,13 +92,13 @@
 | 편 | 장 | 배치 | 컨셉(한국어) | 권장 경로 |
 |---|---|---|---|---|
 | 1편 | 1 | 대표 이미지(본문 최상단 히어로·카드 썸네일) | 헤드셋을 쓰고 밝게 안내하는 민원 상담원 — 밝은 상담 콜센터의 옆모습 (v3 사진 기준) | `assets/img/articles/20270102-life-110-hotline-v3-hero.webp` |
-| 1편 | 2 | 본문 ② '110에 묶이는 15개 기관' 섹션 상단 | 맑은 겨울 오전, 유리와 밝은 석재의 정부청사 로비 — 사람 없는 안내 데스크와 빈 대기 의자, 긴 그림자 | `assets/img/articles/20270102-life-110-hotline-2.webp` |
-| 1편 | 3 | 본문 ③ '무료·365일 24시간' 섹션 상단 | 따뜻한 겨울 오후 햇살 드는 원목 책상 — 빈 화면 스마트폰·머그컵·글씨 없는 노트·작은 화분 정물 (v1.0 장면 유지) | `assets/img/articles/20270102-life-110-hotline-3.webp` |
-| 1편 | 4 | 본문 ⑤ '이럴 때 110이 시간을 아껴 준다' 섹션 상단 | 겨울 아침 공항 대합실 유리창 앞 선반 위 빈 화면 스마트폰과 창밖 활주로의 여객기 — 사람 없음 | `assets/img/articles/20270102-life-110-hotline-4.webp` |
+| 1편 | 2 | 본문 ② '110에 묶이는 15개 기관' 섹션 상단 | 민원실 창구 상담, 공무원 반측면·시민 앞모습 — 쿨 그레이·네이비 (오전 자연광) (v3 실사) | `assets/img/articles/20270102-life-110-hotline-v3-body-2.webp` |
+| 1편 | 3 | 본문 ③ '무료·365일 24시간' 섹션 상단 | 24시간 110 상담 콜센터, 헤드셋 상담원 앞모습 — 쿨 블루·화이트 (야간 사무실) (v3 실사) | `assets/img/articles/20270102-life-110-hotline-v3-body-3.webp` |
+| 1편 | 4 | 본문 ⑤ '이럴 때 110이 시간을 아껴 준다' 섹션 상단 | 공항 대합실 창가 통화, 활주로 여객기 너머 남성 옆모습 — 쿨 블루·실버 (이른 아침 자연광) (v3 실사) | `assets/img/articles/20270102-life-110-hotline-v3-body-4.webp` |
 | 2편 | 1 | 대표 이미지(본문 최상단 히어로·카드 썸네일) | 푸른 낮 공원 산책로에서 휠체어를 밀며 나란히 걷는 활동지원사와 이용자 (v3 사진 기준) | `assets/img/articles/20270102-life-activity-support-v3-hero.webp` |
-| 2편 | 2 | 본문 ① '활동보조 시간당 17,960원' 표 아래 | 겨울 오후 햇살 드는 원목 책상 — 숫자 표시 없는 계산기·빈 메모지·볼펜·따뜻한 차 한 잔 정물 (v1.0 장면 유지) | `assets/img/articles/20270102-life-activity-support-2.webp` |
-| 2편 | 3 | 본문 ② '월 한도액 15개 구간' 표 위 | 햇살 드는 복지관 상담 창구 — 글자 없는 서류와 펜이 놓인 데스크, 뒤편 빈 의자와 빈 휠체어(사람 없음) | `assets/img/articles/20270102-life-activity-support-3.webp` |
-| 2편 | 4 | 본문 ④ '누가 신청하나' 섹션 상단 | 맑은 겨울 오후 눈이 살짝 남은 공원 산책로 — 길가에 멈춰 선 빈 휠체어와 긴 그림자, 파란 하늘 | `assets/img/articles/20270102-life-activity-support-4.webp` |
+| 2편 | 2 | 본문 ① '활동보조 시간당 17,960원' 표 아래 | 햇살 거실, 활동지원사가 휠체어 남성에게 차 전달 (앞·옆모습) — 웜 우드·틸그린 (오후 실내광) (v3 실사) | `assets/img/articles/20270102-life-activity-support-v3-body-2.webp` |
+| 2편 | 3 | 본문 ② '월 한도액 15개 구간' 표 위 | 맑은 낮 공원 산책로, 휠체어 동행 (측면) — 그린·스카이블루 (한낮 야외) (v3 실사) | `assets/img/articles/20270102-life-activity-support-v3-body-3.webp` |
+| 2편 | 4 | 본문 ④ '누가 신청하나' 섹션 상단 | 복지센터 상담 데스크, 휠체어 여성과 직원 (앞·옆모습) — 크림·옐로 (낮 실내광) (v3 실사) | `assets/img/articles/20270102-life-activity-support-v3-body-4.webp` |
 
 ## 6. 컴플라이언스 점검
 
@@ -204,3 +204,20 @@
 |---|---|---|---|---|---|---:|
 | 1편 | `20270102-life-110-hotline-v2-hero.webp` (`legacyHeroImageV2` 보존) | `assets/img/articles/20270102-life-110-hotline-v3-hero.webp` | 62,638 B | `7d2fb0394c48d7bae861d0e7a6aa5ebfbc1bb7703c64e7359ac4e1de42bf055f` | 헤드셋을 쓰고 밝게 안내하는 민원 상담원 — 밝은 상담 콜센터의 옆모습 — 상담 콜센터 실내, 헤드셋 상담원 옆모습·안내 손짓 | 통과 (자연스러운 옆모습·왼손 5지 정상, 모니터·배경 판독 가능 글자 0) |
 | 2편 | `20270102-life-activity-support-v2-hero.webp` (`legacyHeroImageV2` 보존) | `assets/img/articles/20270102-life-activity-support-v3-hero.webp` | 281,286 B | `c46605f3b2db9e5e4b9f707be08ca4e1f4782e7c8d5b68710bed551e8cd6635f` | 푸른 낮 공원 산책로에서 휠체어를 밀며 나란히 걷는 활동지원사와 이용자 — 공원 산책로, 휠체어 이용자와 활동지원사 나란히 걷는 현장 | 통과 (두 사람 자연스러운 얼굴·손, 휠체어 구조 정상, 판독 가능 글자·로고 0) |
+
+## 11. v3 본문 이미지(Body 2~4) 교체 내역 — `photoStandard: "2027-01-03-v3"`
+
+- **배경**: 2027-01-03 04:00 KST 크레딧 리필 후 `2027-01-02 21:11 KST` `chris` 님 v3 사진 기준(뒷모습·노을·역광 실루엣·빈 테이블·창가 머그컵 정물·베이지 창가 반복 폐기 → 제목만 봐도 0.5초 만에 주제가 보이는 실사, 자연스러운 한국인 앞/옆모습)으로 본문 이미지 3장×2편=6장을 `images` CLI로만 전면 재생성했다(무료 대체 경로 미사용).
+- **이미지 커밋**: `4b5807cfa27af8aeb625a2ae5ddec883e682e7ac` — `assets/img/articles/20270102-life-*-v3-body-{2,3,4}.webp` 6장(전체 6편 18장) 추가. `data/manifest.json` 무변경·라이브 `dpick.net` 무변경(스테이징 전용).
+- **교체 필드(편별)**: `images[1..3]` · `imagesMain[1..3]` · `imageAlt[1..3]` · `imageMeta[1..3]`(path·url·urlMain·alt·bytes·sha256)만 새 고정 핀 `@4b5807cf…`으로 교체, `museImageRequests` 2~4번·`museImageRequestsSummary` 2~4번의 suggestedPath·설명·프롬프트 갱신. 직전 본문 이미지 URL은 각 기사 `legacyBodyImages`에 보존하고 `bodyImageV3` 객체를 추가했다. 최상위 `bodyImageCommitSha`·`bodyCdnBasePinned`·`bodyV3Images`·`bodyImageStatus` 추가, `imageCommitSha`·`cdnBasePinned`를 새 본문 이미지 커밋으로 갱신.
+- **보존(대표컷 v3 태스크 필드 — 무변경)**: `image` · `images[0]` · `imagesMain[0]` · `imageAlt[0]` · `imageCaption[0]` · `imageMeta[0]` · `heroImage` · `heroImageV3` · `legacyHeroImages` · `heroV3Images` · `heroImageCommitSha` · `photoStandard: "2027-01-03-v3"`.
+- **규격·검수**: 1344×756 RGB WebP q82 · EXIF 0 · 18장 전수 `read_file` 육안 검수 + 확대 크롭 확인(자연스러운 얼굴·눈, 손가락 정상, 판독 가능 글자·숫자·로고·워터마크 0, 6편 색감·구도·배경·시간대 확연히 다름).
+
+| 편 | 슬롯 | 기존 본문 이미지 (`legacyBodyImages` 보존) | 새 v3 본문 파일 | 크기 | sha256 | 장면·구도 | 색감·광선 | 육안 검수 |
+|---|---|---|---|---|---|---|---|---|
+| 1편 | 2 | `20270102-life-110-hotline-2.webp` | `assets/img/articles/20270102-life-110-hotline-v3-body-2.webp` | 69,034 B | `2cd3b9d2b05d95d9dbd3ff7cc8419f942773883a2e8beab8ffc8968c3f2db57c` | 민원실 창구 상담, 공무원 반측면·시민 앞모습 | 쿨 그레이·네이비 (오전 자연광) | 통과 (얼굴·눈 자연스러움, 손가락 정상, 판독 가능 글자·숫자·로고·워터마크 0) |
+| 1편 | 3 | `20270102-life-110-hotline-3.webp` | `assets/img/articles/20270102-life-110-hotline-v3-body-3.webp` | 68,478 B | `94527298bea927f89974a259e74e4acbcf44a777ee85f9bccafe9977f1eb2bc7` | 24시간 110 상담 콜센터, 헤드셋 상담원 앞모습 | 쿨 블루·화이트 (야간 사무실) | 통과 (얼굴·눈 자연스러움, 손가락 정상, 판독 가능 글자·숫자·로고·워터마크 0) |
+| 1편 | 4 | `20270102-life-110-hotline-4.webp` | `assets/img/articles/20270102-life-110-hotline-v3-body-4.webp` | 59,048 B | `7cc38438c544a09dfe98eb28fad892b3e8fac45255a3bc10ba69150b41ed28f5` | 공항 대합실 창가 통화, 활주로 여객기 너머 남성 옆모습 | 쿨 블루·실버 (이른 아침 자연광) | 통과 (얼굴·눈 자연스러움, 손가락 정상, 판독 가능 글자·숫자·로고·워터마크 0) |
+| 2편 | 2 | `20270102-life-activity-support-2.webp` | `assets/img/articles/20270102-life-activity-support-v3-body-2.webp` | 102,340 B | `2cfc3c165d15f62fa2a8f1489a4fae4bf1463d1af7402a00a255ff335f38480f` | 햇살 거실, 활동지원사가 휠체어 남성에게 차 전달 (앞·옆모습) | 웜 우드·틸그린 (오후 실내광) | 통과 (얼굴·눈 자연스러움, 손가락 정상, 판독 가능 글자·숫자·로고·워터마크 0) |
+| 2편 | 3 | `20270102-life-activity-support-3.webp` | `assets/img/articles/20270102-life-activity-support-v3-body-3.webp` | 229,576 B | `22b9bd7b0673856abf6c014cacd4815a3b4da534a5a9268be245ba68e067fa18` | 맑은 낮 공원 산책로, 휠체어 동행 (측면) | 그린·스카이블루 (한낮 야외) | 통과 (얼굴·눈 자연스러움, 손가락 정상, 판독 가능 글자·숫자·로고·워터마크 0) |
+| 2편 | 4 | `20270102-life-activity-support-4.webp` | `assets/img/articles/20270102-life-activity-support-v3-body-4.webp` | 81,662 B | `cf0c7cdca64fb39cca39affbdd7e4bfa58113396fa1ec4282fbe9078d06f808a` | 복지센터 상담 데스크, 휠체어 여성과 직원 (앞·옆모습) | 크림·옐로 (낮 실내광) | 통과 (얼굴·눈 자연스러움, 손가락 정상, 판독 가능 글자·숫자·로고·워터마크 0) |

@@ -113,13 +113,13 @@
 | 편 | 장 | 배치 | 컨셉(한국어) | 권장 경로 |
 |---|---|---|---|---|
 | 1편 | 1 | 대표 이미지(본문 최상단 히어로·카드 썸네일) | 아침 햇살 드는 사무실 건물 입구에서 환하게 웃는 첫 출근 청년 (v3 사진 기준) | `assets/img/articles/20270102-life-youth-first-job-v3-hero.webp` |
-| 1편 | 2 | 본문 ② '월 65만원은 Ⅰ유형 — Ⅱ유형은 비용과 서비스' 섹션 상단 | 겨울 햇살 원목 책상 위 계산기·빈 메모지·머그컵 정물 | `assets/img/articles/20270102-life-youth-first-job-2.webp` |
-| 1편 | 3 | 본문 ④ '65만원은 언제, 어떻게 들어오나' 섹션 상단 | 겨울 오전 창가 카페 테이블 위 빈 화면 스마트폰·라테·빈 노트 정물 | `assets/img/articles/20270102-life-youth-first-job-3.webp` |
-| 1편 | 4 | 본문 ⑤ 'Ⅰ유형이 안 되면 Ⅱ유형' 섹션 상단 | 맑은 겨울 오후 취업지원 기관 앞 텅 빈 광장과 긴 그림자 풍경 | `assets/img/articles/20270102-life-youth-first-job-4.webp` |
+| 1편 | 2 | 본문 ② '월 65만원은 Ⅰ유형 — Ⅱ유형은 비용과 서비스' 섹션 상단 | 취업지원센터 상담 책상, 청년 반측면 — 화이트·쿨블루 (오전 자연광) (v3 실사) | `assets/img/articles/20270102-life-youth-first-job-v3-body-2.webp` |
+| 1편 | 3 | 본문 ④ '65만원은 언제, 어떻게 들어오나' 섹션 상단 | 취업지원 공간에서 계획 작성, 청년 앞모습 — 파스텔 그린·옐로·우드 (오전 자연광) (v3 실사) | `assets/img/articles/20270102-life-youth-first-job-v3-body-3.webp` |
+| 1편 | 4 | 본문 ⑤ 'Ⅰ유형이 안 되면 Ⅱ유형' 섹션 상단 | 직업훈련 교실, 강사 지도 받는 청년 (앞·반측면) — 그린·우드 (오전 교실광) (v3 실사) | `assets/img/articles/20270102-life-youth-first-job-v3-body-4.webp` |
 | 2편 | 1 | 대표 이미지(본문 최상단 히어로·카드 썸네일) | 분홍빛 아기방에서 신생아를 안고 함께 웃는 부모의 앞모습 (v3 사진 기준) | `assets/img/articles/20270102-life-maternity-benefit-v3-hero.webp` |
-| 2편 | 2 | 본문 ① '30일 기준 225만원 — 90일이면 675만원' 섹션 상단 | 겨울 햇살 원목 식탁 위 계산기·빈 메모지·니트 담요 정물 | `assets/img/articles/20270102-life-maternity-benefit-2.webp` |
-| 2편 | 3 | 본문 ② '배우자 출산휴가·난임치료휴가도 올랐다' 섹션 상단 | 겨울 오전 병원 대기실 창가의 빈 의자와 탁자 위 흰 봉투 정물 | `assets/img/articles/20270102-life-maternity-benefit-3.webp` |
-| 2편 | 4 | 본문 ⑤ '신청 시기와 준비 서류' 섹션 상단 | 겨울 오후 상담 창구 카운터 위 서류 봉투와 빈 의자 정물 | `assets/img/articles/20270102-life-maternity-benefit-4.webp` |
+| 2편 | 2 | 본문 ① '30일 기준 225만원 — 90일이면 675만원' 섹션 상단 | 분홍 병실, 신생아를 안은 부모 앞모습 — 화이트·소프트핑크 (낮 병실광) (v3 실사) | `assets/img/articles/20270102-life-maternity-benefit-v3-body-2.webp` |
+| 2편 | 3 | 본문 ② '배우자 출산휴가·난임치료휴가도 올랐다' 섹션 상단 | 밝은 거실, 신생아를 안은 아버지 반측면 — 소프트그레이·옐로 (낮 실내광) (v3 실사) | `assets/img/articles/20270102-life-maternity-benefit-v3-body-3.webp` |
+| 2편 | 4 | 본문 ⑤ '신청 시기와 준비 서류' 섹션 상단 | 고용센터 창구 서류 제출, 옆·앞모습 — 화이트·네이비 (낮 사무실광) (v3 실사) | `assets/img/articles/20270102-life-maternity-benefit-v3-body-4.webp` |
 
 ## 6. 컴플라이언스 점검
 
@@ -235,3 +235,20 @@
 |---|---|---|---|---|---|---:|
 | 1편 | `20270102-life-youth-first-job-v2-hero.webp` (`legacyHeroImageV2` 보존) | `assets/img/articles/20270102-life-youth-first-job-v3-hero.webp` | 83,064 B | `f4b8e4358534a2ba288875bfdab44d68e2d4eaa7dd9f8c42795b145299d14bce` | 아침 햇살 드는 사무실 건물 입구에서 환하게 웃는 첫 출근 청년 — 사무실 건물 유리 출입구, 첫 출근 청년 앞모습 | 통과 (자연스러운 앞모습·손 정상, 배경 출입구 판독 가능 글자 0) |
 | 2편 | `20270102-life-maternity-benefit-v2-hero.webp` (`legacyHeroImageV2` 보존) | `assets/img/articles/20270102-life-maternity-benefit-v3-hero.webp` | 88,476 B | `2d9a71a15bc747dd3209eb14568c830d2bac07ff9ab03c662fe69a6d1f27ccf6` | 분홍빛 아기방에서 신생아를 안고 함께 웃는 부모의 앞모습 — 분홍 아기방, 신생아를 안고 함께 웃는 부모 앞모습 | 통과 (부모·아기 얼굴 자연스러움, 신생아 손 5지·엄마 손 정상, 판독 가능 글자 0) |
+
+## 11. v3 본문 이미지(Body 2~4) 교체 내역 — `photoStandard: "2027-01-03-v3"`
+
+- **배경**: 2027-01-03 04:00 KST 크레딧 리필 후 `2027-01-02 21:11 KST` `chris` 님 v3 사진 기준(뒷모습·노을·역광 실루엣·빈 테이블·창가 머그컵 정물·베이지 창가 반복 폐기 → 제목만 봐도 0.5초 만에 주제가 보이는 실사, 자연스러운 한국인 앞/옆모습)으로 본문 이미지 3장×2편=6장을 `images` CLI로만 전면 재생성했다(무료 대체 경로 미사용).
+- **이미지 커밋**: `4b5807cfa27af8aeb625a2ae5ddec883e682e7ac` — `assets/img/articles/20270102-life-*-v3-body-{2,3,4}.webp` 6장(전체 6편 18장) 추가. `data/manifest.json` 무변경·라이브 `dpick.net` 무변경(스테이징 전용).
+- **교체 필드(편별)**: `images[1..3]` · `imagesMain[1..3]` · `imageAlt[1..3]` · `imageMeta[1..3]`(path·url·urlMain·alt·bytes·sha256)만 새 고정 핀 `@4b5807cf…`으로 교체, `museImageRequests` 2~4번·`museImageRequestsSummary` 2~4번의 suggestedPath·설명·프롬프트 갱신. 직전 본문 이미지 URL은 각 기사 `legacyBodyImages`에 보존하고 `bodyImageV3` 객체를 추가했다. 최상위 `bodyImageCommitSha`·`bodyCdnBasePinned`·`bodyV3Images`·`bodyImageStatus` 추가, `imageCommitSha`·`cdnBasePinned`를 새 본문 이미지 커밋으로 갱신.
+- **보존(대표컷 v3 태스크 필드 — 무변경)**: `image` · `images[0]` · `imagesMain[0]` · `imageAlt[0]` · `imageCaption[0]` · `imageMeta[0]` · `heroImage` · `heroImageV3` · `legacyHeroImages` · `heroV3Images` · `heroImageCommitSha` · `photoStandard: "2027-01-03-v3"`.
+- **규격·검수**: 1344×756 RGB WebP q82 · EXIF 0 · 18장 전수 `read_file` 육안 검수 + 확대 크롭 확인(자연스러운 얼굴·눈, 손가락 정상, 판독 가능 글자·숫자·로고·워터마크 0, 6편 색감·구도·배경·시간대 확연히 다름).
+
+| 편 | 슬롯 | 기존 본문 이미지 (`legacyBodyImages` 보존) | 새 v3 본문 파일 | 크기 | sha256 | 장면·구도 | 색감·광선 | 육안 검수 |
+|---|---|---|---|---|---|---|---|---|
+| 1편 | 2 | `20270102-life-youth-first-job-2.webp` | `assets/img/articles/20270102-life-youth-first-job-v3-body-2.webp` | 86,714 B | `e817d5621a05af692bfe852328f2b424864f68ad2e6cd46a7d1051afa405a425` | 취업지원센터 상담 책상, 청년 반측면 | 화이트·쿨블루 (오전 자연광) | 통과 (얼굴·눈 자연스러움, 손가락 정상, 판독 가능 글자·숫자·로고·워터마크 0) |
+| 1편 | 3 | `20270102-life-youth-first-job-3.webp` | `assets/img/articles/20270102-life-youth-first-job-v3-body-3.webp` | 80,882 B | `c92c3505718d668bde93372d66724cd8d804109422e31c1b0298affb45a1d91d` | 취업지원 공간에서 계획 작성, 청년 앞모습 | 파스텔 그린·옐로·우드 (오전 자연광) | 통과 (얼굴·눈 자연스러움, 손가락 정상, 판독 가능 글자·숫자·로고·워터마크 0) |
+| 1편 | 4 | `20270102-life-youth-first-job-4.webp` | `assets/img/articles/20270102-life-youth-first-job-v3-body-4.webp` | 85,536 B | `1d6b0fb44d99e85719dc78d67f4a2c754e376e97448394074567683e482e35ea` | 직업훈련 교실, 강사 지도 받는 청년 (앞·반측면) | 그린·우드 (오전 교실광) | 통과 (얼굴·눈 자연스러움, 손가락 정상, 판독 가능 글자·숫자·로고·워터마크 0) |
+| 2편 | 2 | `20270102-life-maternity-benefit-2.webp` | `assets/img/articles/20270102-life-maternity-benefit-v3-body-2.webp` | 68,658 B | `153c2bee5f6180f9a4d9c1d88cce1246a13f5d58556e6bb82173dbd475789938` | 분홍 병실, 신생아를 안은 부모 앞모습 | 화이트·소프트핑크 (낮 병실광) | 통과 (얼굴·눈 자연스러움, 손가락 정상, 판독 가능 글자·숫자·로고·워터마크 0) |
+| 2편 | 3 | `20270102-life-maternity-benefit-3.webp` | `assets/img/articles/20270102-life-maternity-benefit-v3-body-3.webp` | 81,038 B | `b338889fcaac8aa9c493333d26cc4ac280c2afa14985d48fc367ee0ec33a6dc2` | 밝은 거실, 신생아를 안은 아버지 반측면 | 소프트그레이·옐로 (낮 실내광) | 통과 (얼굴·눈 자연스러움, 손가락 정상, 판독 가능 글자·숫자·로고·워터마크 0) |
+| 2편 | 4 | `20270102-life-maternity-benefit-4.webp` | `assets/img/articles/20270102-life-maternity-benefit-v3-body-4.webp` | 67,206 B | `4a978793b1e9f25343cd7a8f64e2a497b35271ceda3597b87d32cc3d4e577dae` | 고용센터 창구 서류 제출, 옆·앞모습 | 화이트·네이비 (낮 사무실광) | 통과 (얼굴·눈 자연스러움, 손가락 정상, 판독 가능 글자·숫자·로고·워터마크 0) |

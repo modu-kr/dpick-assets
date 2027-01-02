@@ -95,13 +95,13 @@
 | 편 | 장 | 배치 | 컨셉(한국어) | 권장 경로 |
 |---|---|---|---|---|
 | 1편 | 1 | 대표 이미지(본문 최상단 히어로·카드 썸네일) | 민트색 타일 벽에 걸린 무료 생리대 비치함에서 생리대를 꺼내는 손 (v3 사진 기준) | `assets/img/articles/20270102-life-pad-v3-hero.webp` |
-| 1편 | 2 | 본문 ① '2월부터 전국으로' 섹션 상단 | 겨울 오전 햇살이 드는 주민자치센터(행정복지센터) 출입구. 유리문과 밝은 나무 복도, 창밖의 앙상한 겨울 나무, 바닥에 길게 … | `assets/img/articles/20270102-life-pad-2.webp` |
-| 1편 | 3 | 본문 ③ '지급기 위치와 재고는 누리집에서 확인' 섹션 상단 | 겨울 오후 햇살이 비치는 공공도서관 창가 책상. 스마트폰이 받침대에 기대어 화면이 빈 흰색으로 켜져 있고, 옆에 스테인리스 텀… | `assets/img/articles/20270102-life-pad-3.webp` |
-| 1편 | 4 | 본문 ⑤ '이용할 때 주의할 점' 섹션 상단 | 맑은 겨울 오후, 햇살 드는 공공도서관 출입구 바깥 풍경. 유리문 앞 빈 나무 벤치와 맑은 하늘, 앙상한 나뭇가지, 바닥에 길… | `assets/img/articles/20270102-life-pad-4.webp` |
+| 1편 | 2 | 본문 ① '2월부터 전국으로' 섹션 상단 | 도서관 복도 생리대 지급함, 여성 반측면 — 민트·화이트 (낮 복도광) (v3 실사) | `assets/img/articles/20270102-life-pad-v3-body-2.webp` |
+| 1편 | 3 | 본문 ③ '지급기 위치와 재고는 누리집에서 확인' 섹션 상단 | 도서관 책상 휴대전화 확인, 여성 앞모습 — 라이트블루·우드 (낮 도서관광) (v3 실사) | `assets/img/articles/20270102-life-pad-v3-body-3.webp` |
+| 1편 | 4 | 본문 ⑤ '이용할 때 주의할 점' 섹션 상단 | 복도에서 생리대 1팩을 든 여성 정면 — 화이트·민트 (낮 복도광) (v3 실사) | `assets/img/articles/20270102-life-pad-v3-body-4.webp` |
 | 2편 | 1 | 대표 이미지(본문 최상단 히어로·카드 썸네일) | 푸른 초록 풍경이 흐르는 기차 창가에 앉아 설레는 여행자 (v3 사진 기준) | `assets/img/articles/20270102-life-vacation-v3-hero.webp` |
-| 2편 | 2 | 본문 ① '이름도 대상도 바뀐다' 섹션 상단 | 동네 작은 가게(소상공인) 카운터, 따뜻한 겨울 오전 햇살. 카운터 위 계산기와 빈 메모지, 머그컵, 뒤편 창밖으로 보이는 조… | `assets/img/articles/20270102-life-vacation-2.webp` |
-| 2편 | 3 | 본문 ② '20·10·10, 40만 원 포인트' 섹션 아래 | 겨울 오후 햇살이 드는 원목 식탁 위. 화면이 빈 흰색인 스마트폰, 머그컵, 글자 없는 접힌 종이 지도, 작은 여행 가방의 핸… | `assets/img/articles/20270102-life-vacation-3.webp` |
-| 2편 | 4 | 본문 ④ '예산은 220억 원' 섹션 상단 | 겨울 오후, 눈이 살짝 덮인 산과 잔잔한 호수를 지나는 기차 창가 풍경. 창턱에 놓인 스테인리스 텀블러, 맑은 하늘과 부드러운… | `assets/img/articles/20270102-life-vacation-4.webp` |
+| 2편 | 2 | 본문 ① '이름도 대상도 바뀐다' 섹션 상단 | 낮 기차역 승강장 여행객, 반측면 — 레드·스카이블루 (한낮 야외) (v3 실사) | `assets/img/articles/20270102-life-vacation-v3-body-2.webp` |
+| 2편 | 3 | 본문 ② '20·10·10, 40만 원 포인트' 섹션 아래 | 거실 캐리어 짐 싸기, 부부 앞모습 — 웜그린·우드 (낮 실내광) (v3 실사) | `assets/img/articles/20270102-life-vacation-v3-body-3.webp` |
+| 2편 | 4 | 본문 ④ '예산은 220억 원' 섹션 상단 | 낮 해안 전망대 여행객, 정면 — 딥블루·스카이블루 (한낮 해안) (v3 실사) | `assets/img/articles/20270102-life-vacation-v3-body-4.webp` |
 
 ## 6. 컴플라이언스 점검
 
@@ -215,3 +215,20 @@
 |---|---|---|---|---|---|---:|
 | 1편 | `20270102-life-pad-v2-hero.webp` (`legacyHeroImageV2` 보존) | `assets/img/articles/20270102-life-pad-v3-hero.webp` | 34,350 B | `f4a43e35b5906b92e3965525c52a07cc2f560bc1604e5b45ff3034a0240e778a` | 민트색 타일 벽에 걸린 무료 생리대 비치함에서 생리대를 꺼내는 손 — 공공시설 민트 타일 화장실, 무료 생리대 비치함에서 꺼내는 손 | 통과 (손가락 정상, 포장·비치함 판독 가능 글자·로고·워터마크 0, 도서관·해외 풍경 아님) |
 | 2편 | `20270102-life-vacation-v2-hero.webp` (`legacyHeroImageV2` 보존) | `assets/img/articles/20270102-life-vacation-v3-hero.webp` | 98,448 B | `eaf1e48cf44f14ee00c35b83a138ec70f844c815aa1f983a1d3efe7ccd158c58` | 푸른 초록 풍경이 흐르는 기차 창가에 앉아 설레는 여행자 — 고속열차 실내, 창밖 초록 들판을 바라보며 웃는 여행자 옆모습 | 통과 (자연스러운 옆모습·손 정상, 창밖·차내 판독 가능 글자·로고 0) |
+
+## 11. v3 본문 이미지(Body 2~4) 교체 내역 — `photoStandard: "2027-01-03-v3"`
+
+- **배경**: 2027-01-03 04:00 KST 크레딧 리필 후 `2027-01-02 21:11 KST` `chris` 님 v3 사진 기준(뒷모습·노을·역광 실루엣·빈 테이블·창가 머그컵 정물·베이지 창가 반복 폐기 → 제목만 봐도 0.5초 만에 주제가 보이는 실사, 자연스러운 한국인 앞/옆모습)으로 본문 이미지 3장×2편=6장을 `images` CLI로만 전면 재생성했다(무료 대체 경로 미사용).
+- **이미지 커밋**: `4b5807cfa27af8aeb625a2ae5ddec883e682e7ac` — `assets/img/articles/20270102-life-*-v3-body-{2,3,4}.webp` 6장(전체 6편 18장) 추가. `data/manifest.json` 무변경·라이브 `dpick.net` 무변경(스테이징 전용).
+- **교체 필드(편별)**: `images[1..3]` · `imagesMain[1..3]` · `imageAlt[1..3]` · `imageMeta[1..3]`(path·url·urlMain·alt·bytes·sha256)만 새 고정 핀 `@4b5807cf…`으로 교체, `museImageRequests` 2~4번·`museImageRequestsSummary` 2~4번의 suggestedPath·설명·프롬프트 갱신. 직전 본문 이미지 URL은 각 기사 `legacyBodyImages`에 보존하고 `bodyImageV3` 객체를 추가했다. 최상위 `bodyImageCommitSha`·`bodyCdnBasePinned`·`bodyV3Images`·`bodyImageStatus` 추가, `imageCommitSha`·`cdnBasePinned`를 새 본문 이미지 커밋으로 갱신.
+- **보존(대표컷 v3 태스크 필드 — 무변경)**: `image` · `images[0]` · `imagesMain[0]` · `imageAlt[0]` · `imageCaption[0]` · `imageMeta[0]` · `heroImage` · `heroImageV3` · `legacyHeroImages` · `heroV3Images` · `heroImageCommitSha` · `photoStandard: "2027-01-03-v3"`.
+- **규격·검수**: 1344×756 RGB WebP q82 · EXIF 0 · 18장 전수 `read_file` 육안 검수 + 확대 크롭 확인(자연스러운 얼굴·눈, 손가락 정상, 판독 가능 글자·숫자·로고·워터마크 0, 6편 색감·구도·배경·시간대 확연히 다름).
+
+| 편 | 슬롯 | 기존 본문 이미지 (`legacyBodyImages` 보존) | 새 v3 본문 파일 | 크기 | sha256 | 장면·구도 | 색감·광선 | 육안 검수 |
+|---|---|---|---|---|---|---|---|---|
+| 1편 | 2 | `20270102-life-pad-2.webp` | `assets/img/articles/20270102-life-pad-v3-body-2.webp` | 48,072 B | `341b0716c541300b6d24a5afb9cfe518bfea87cc0cb2fae2fbc0d5c8c8da2fb8` | 도서관 복도 생리대 지급함, 여성 반측면 | 민트·화이트 (낮 복도광) | 통과 (얼굴·눈 자연스러움, 손가락 정상, 판독 가능 글자·숫자·로고·워터마크 0) |
+| 1편 | 3 | `20270102-life-pad-3.webp` | `assets/img/articles/20270102-life-pad-v3-body-3.webp` | 82,416 B | `2acde099c41bb4c8cdf91a3dce3d8e0cc972271d09a8243f98473f931e25021f` | 도서관 책상 휴대전화 확인, 여성 앞모습 | 라이트블루·우드 (낮 도서관광) | 통과 (얼굴·눈 자연스러움, 손가락 정상, 판독 가능 글자·숫자·로고·워터마크 0) |
+| 1편 | 4 | `20270102-life-pad-4.webp` | `assets/img/articles/20270102-life-pad-v3-body-4.webp` | 41,974 B | `be5f264b5484f64df0ff14f2381d41ab6e794e3409a4dfde19680c885e5a3c21` | 복도에서 생리대 1팩을 든 여성 정면 | 화이트·민트 (낮 복도광) | 통과 (얼굴·눈 자연스러움, 손가락 정상, 판독 가능 글자·숫자·로고·워터마크 0) |
+| 2편 | 2 | `20270102-life-vacation-2.webp` | `assets/img/articles/20270102-life-vacation-v3-body-2.webp` | 115,078 B | `495561e7fce5646034a4a2f084e737e5520d2edfa173f5c4546dad1f3868e166` | 낮 기차역 승강장 여행객, 반측면 | 레드·스카이블루 (한낮 야외) | 통과 (얼굴·눈 자연스러움, 손가락 정상, 판독 가능 글자·숫자·로고·워터마크 0) |
+| 2편 | 3 | `20270102-life-vacation-3.webp` | `assets/img/articles/20270102-life-vacation-v3-body-3.webp` | 97,476 B | `889be8a39d2b4565fe67406964e16802bef86f2cca98e4b6fb3c72ef2d37f7a8` | 거실 캐리어 짐 싸기, 부부 앞모습 | 웜그린·우드 (낮 실내광) | 통과 (얼굴·눈 자연스러움, 손가락 정상, 판독 가능 글자·숫자·로고·워터마크 0) |
+| 2편 | 4 | `20270102-life-vacation-4.webp` | `assets/img/articles/20270102-life-vacation-v3-body-4.webp` | 78,228 B | `b27df3b6df70c22fbbcfb7d0f4cbfce17cad12480ba748e2cd39754e2cc40ddf` | 낮 해안 전망대 여행객, 정면 | 딥블루·스카이블루 (한낮 해안) | 통과 (얼굴·눈 자연스러움, 손가락 정상, 판독 가능 글자·숫자·로고·워터마크 0) |
