@@ -5,6 +5,8 @@
 - **MD**: `data/dpick-lifestyle-v2-batch9-20270103.md` (이 문서 — 자기 해시는 담지 않으며 최종 sha256·커밋 SHA는 납품 보고에 기재)
 - **기준 시각**: 2027-01-03 05:34 KST (본문·출처 확인·작성) · 2027-01-03 05:28~05:31 KST(v3 사진 6장 생성·검수) · **작성 주체**: 디픽넷 편집팀
 - **이미지 커밋**: `551b2f79690b48f24387caa6f0d7536f48ad044d` · **CDN 고정 핀**: `https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@551b2f79690b48f24387caa6f0d7536f48ad044d`
+- **JSON 커밋**: `b62b4221b18b38cd2622e5602d576d9c69b6879e`
+- **MD 최종 갱신 커밋(직전)**: `8f2adf359f072441e929ea862e3d8428ce0502d7`
 - **이미지 상태**: 편당 3장 총 6장. 사진 기준 **2027-01-03 v3**에 따라 제목만 봐도 주제가 보이는 주제 직결 사물·공간·행동·자연스러운 한국인 앞/옆모습으로 구성하고, 6장 전체의 색감·구도·배경·시간대를 서로 다르게 만들었습니다. 전수 육안 검수 + 얼굴·손·종이·태극기·기념비 확대 크롭 검사 + contact sheet 확인(6/6 PASS) 후 `assets/img/articles/20270103-life9-youthjob-1~3.webp`·`20270103-life9-indep-1~3.webp`(1344×756 WebP q82 · RGB 불투명 · EXIF 0)로 커밋. `image`/`images`/`imagesMain`/`imageAlt`/`imageCaption`/`imageMeta`/`imageNotice`에 고정 핀 jsDelivr URL로 연결. `museImageRequests` 6건 병기(네거티브 `distorted faces, uncanny expression, extra fingers, text, letters, numbers, logos, watermarks, back view, sunset silhouette, empty table still life`).
 
 ## 1. 적용한 편집·사진 기준
@@ -129,6 +131,40 @@
 
 ## 8. CDN 검증
 
-(CDN 검증 결과는 아래 갱신 절에 기재)
+| 파일 | 경로 | HTTP | SHA-256 일치 |
+|---|---|---|---|
+| `assets/img/articles/20270103-life9-youthjob-1.webp` | jsdelivr@commit | 200 | True |
+| `assets/img/articles/20270103-life9-youthjob-1.webp` | jsdelivr@main | 200 | True |
+| `assets/img/articles/20270103-life9-youthjob-1.webp` | raw@commit | 200 | True |
+| `assets/img/articles/20270103-life9-youthjob-1.webp` | ghpages | 200 | True |
+| `assets/img/articles/20270103-life9-youthjob-2.webp` | jsdelivr@commit | 200 | True |
+| `assets/img/articles/20270103-life9-youthjob-2.webp` | jsdelivr@main | 200 | True |
+| `assets/img/articles/20270103-life9-youthjob-2.webp` | raw@commit | 200 | True |
+| `assets/img/articles/20270103-life9-youthjob-2.webp` | ghpages | 200 | True |
+| `assets/img/articles/20270103-life9-youthjob-3.webp` | jsdelivr@commit | 200 | True |
+| `assets/img/articles/20270103-life9-youthjob-3.webp` | jsdelivr@main | 200 | True |
+| `assets/img/articles/20270103-life9-youthjob-3.webp` | raw@commit | 200 | True |
+| `assets/img/articles/20270103-life9-youthjob-3.webp` | ghpages | 200 | True |
+| `assets/img/articles/20270103-life9-indep-1.webp` | jsdelivr@commit | 200 | True |
+| `assets/img/articles/20270103-life9-indep-1.webp` | jsdelivr@main | 200 | True |
+| `assets/img/articles/20270103-life9-indep-1.webp` | raw@commit | 200 | True |
+| `assets/img/articles/20270103-life9-indep-1.webp` | ghpages | 200 | True |
+| `assets/img/articles/20270103-life9-indep-2.webp` | jsdelivr@commit | 200 | True |
+| `assets/img/articles/20270103-life9-indep-2.webp` | jsdelivr@main | 200 | True |
+| `assets/img/articles/20270103-life9-indep-2.webp` | raw@commit | 200 | True |
+| `assets/img/articles/20270103-life9-indep-2.webp` | ghpages | 200 | True |
+| `assets/img/articles/20270103-life9-indep-3.webp` | jsdelivr@commit | 200 | True |
+| `assets/img/articles/20270103-life9-indep-3.webp` | jsdelivr@main | 200 | True |
+| `assets/img/articles/20270103-life9-indep-3.webp` | raw@commit | 200 | True |
+| `assets/img/articles/20270103-life9-indep-3.webp` | ghpages | 200 | True |
+| `data/dpick-lifestyle-v2-batch9-20270103.json` | jsdelivr@commit | 200 | True |
+| `data/dpick-lifestyle-v2-batch9-20270103.json` | jsdelivr@main | 200 | True |
+| `data/dpick-lifestyle-v2-batch9-20270103.json` | raw@commit | 200 | True |
+| `data/dpick-lifestyle-v2-batch9-20270103.json` | ghpages | 200 | True |
+| `data/dpick-lifestyle-v2-batch9-20270103.md` | jsdelivr@commit | 200 | True |
+| `data/dpick-lifestyle-v2-batch9-20270103.md` | jsdelivr@main | 200 | True |
+| `data/dpick-lifestyle-v2-batch9-20270103.md` | raw@commit | 200 | True |
+| `data/dpick-lifestyle-v2-batch9-20270103.md` | ghpages | 200 | True |
 
+→ 8파일(이미지 6 · JSON · MD) × 4경로(jsDelivr@commit · jsDelivr@main · raw@commit · GitHub Pages) = **32/32 HTTP 200 · SHA-256 일치**. jsDelivr@commit·raw@commit은 커밋 트리 기준, GitHub Pages·jsDelivr@main은 커밋 직후 캐시 지연이 있어 15~90초 뒤 재확인해 일치했습니다.
 
