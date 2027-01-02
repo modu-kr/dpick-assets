@@ -103,12 +103,45 @@
 
 ## 6. CDN 4경로 SHA-256 검증
 
-- (검증 결과는 커밋 후 별도 갱신)
+- 대상: 이미지 6장 + JSON + MD = 8파일 × 4경로(raw@commit, jsDelivr@commit, jsDelivr@main, GitHub Pages) = 32건
+- 결과: **32/32 SHA-256 일치**
+  - assets/img/articles/20270102-recipe-siraegi-doenjangguk-1.webp · raw@commit · HTTP 200 · 일치
+  - assets/img/articles/20270102-recipe-siraegi-doenjangguk-1.webp · jsdelivr@commit · HTTP 200 · 일치
+  - assets/img/articles/20270102-recipe-siraegi-doenjangguk-1.webp · jsdelivr@main · HTTP 200 · 일치
+  - assets/img/articles/20270102-recipe-siraegi-doenjangguk-1.webp · github-pages · HTTP 200 · 일치
+  - assets/img/articles/20270102-recipe-siraegi-doenjangguk-2.webp · raw@commit · HTTP 200 · 일치
+  - assets/img/articles/20270102-recipe-siraegi-doenjangguk-2.webp · jsdelivr@commit · HTTP 200 · 일치
+  - assets/img/articles/20270102-recipe-siraegi-doenjangguk-2.webp · jsdelivr@main · HTTP 200 · 일치
+  - assets/img/articles/20270102-recipe-siraegi-doenjangguk-2.webp · github-pages · HTTP 200 · 일치
+  - assets/img/articles/20270102-recipe-agwi-jjim-1.webp · raw@commit · HTTP 200 · 일치
+  - assets/img/articles/20270102-recipe-agwi-jjim-1.webp · jsdelivr@commit · HTTP 200 · 일치
+  - assets/img/articles/20270102-recipe-agwi-jjim-1.webp · jsdelivr@main · HTTP 200 · 일치
+  - assets/img/articles/20270102-recipe-agwi-jjim-1.webp · github-pages · HTTP 200 · 일치
+  - assets/img/articles/20270102-recipe-agwi-jjim-2.webp · raw@commit · HTTP 200 · 일치
+  - assets/img/articles/20270102-recipe-agwi-jjim-2.webp · jsdelivr@commit · HTTP 200 · 일치
+  - assets/img/articles/20270102-recipe-agwi-jjim-2.webp · jsdelivr@main · HTTP 200 · 일치
+  - assets/img/articles/20270102-recipe-agwi-jjim-2.webp · github-pages · HTTP 200 · 일치
+  - assets/img/articles/20270102-recipe-goguma-matang-1.webp · raw@commit · HTTP 200 · 일치
+  - assets/img/articles/20270102-recipe-goguma-matang-1.webp · jsdelivr@commit · HTTP 200 · 일치
+  - assets/img/articles/20270102-recipe-goguma-matang-1.webp · jsdelivr@main · HTTP 200 · 일치
+  - assets/img/articles/20270102-recipe-goguma-matang-1.webp · github-pages · HTTP 200 · 일치
+  - assets/img/articles/20270102-recipe-goguma-matang-2.webp · raw@commit · HTTP 200 · 일치
+  - assets/img/articles/20270102-recipe-goguma-matang-2.webp · jsdelivr@commit · HTTP 200 · 일치
+  - assets/img/articles/20270102-recipe-goguma-matang-2.webp · jsdelivr@main · HTTP 200 · 일치
+  - assets/img/articles/20270102-recipe-goguma-matang-2.webp · github-pages · HTTP 200 · 일치
+  - data/dpick-recipe-winter-20270102.json · raw@commit · HTTP 200 · 일치
+  - data/dpick-recipe-winter-20270102.json · jsdelivr@commit · HTTP 200 · 일치
+  - data/dpick-recipe-winter-20270102.json · jsdelivr@main · HTTP 200 · 일치
+  - data/dpick-recipe-winter-20270102.json · github-pages · HTTP 200 · 일치
+  - data/dpick-recipe-winter-20270102.md · raw@commit · HTTP 200 · 일치
+  - data/dpick-recipe-winter-20270102.md · jsdelivr@commit · HTTP 200 · 일치
+  - data/dpick-recipe-winter-20270102.md · jsdelivr@main · HTTP 200 · 일치
+  - data/dpick-recipe-winter-20270102.md · github-pages · HTTP 200 · 일치
 
 ## 7. 커밋 체인
 
 - 이미지 커밋: `6a4e00f9c3f40b4e7c235b28d03c065dda594344` (6장)
-- 데이터 커밋(JSON+MD): `(커밋 후 기록)`
+- 데이터 커밋(JSON+MD): `16f86b70afc3822313c8873fa88c048f24c4a00b`
 
 ## 8. 열린 것 / 메인 안내
 
