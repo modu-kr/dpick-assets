@@ -1,7 +1,7 @@
 # 🧮 Omni형 신규 고의도 계산기 5차 팩(3종) — 2027-01-02 공식 법령 검산 스테이징
 
-- **packId**: `dpick-calc-omni-pack5-20270102` · **version**: `2027-01-02.5`
-- **generatedAtKst**: 2027-01-02 04:26 KST
+- **packId**: `dpick-calc-omni-pack5-20270102` · **version**: `2027-01-02.5.1`
+- **generatedAtKst**: 2027-01-02 13:06 KST
 - **visibility**: public — modu-kr/dpick-assets main data/ 에 추가 전용 스테이징(라이브·manifest.json 무변경)
 - **기준 모델**: DP-20261231-72 — Omni Calculator 모델(계산기+다국어+광고, 고의도 금융·생활·세무 계산기 확장) — 1~4차 팩에 이은 5차
 - **콘텐츠 기준**: DP-20261231-69 — 1,200~1,800자(공백 제외), 짧은 호흡(1~2줄 문단), 핵심 요약 표, 체크리스트 3줄, FAQ 5개, 1차 공식 출처, 금지어 0건, shareCardSpec 포함
@@ -9,7 +9,7 @@
 
 ## 1. 라이브·중복 점검 요약
 
-- 라이브 점검: 2027-01-02 04:26 KST
+- 라이브 점검: 2027-01-02 13:06 KST
 - 한국어 계산기 **26종**: acqtax, annual-leave, averaging, card, cartax, compound, customs-duty, dday, deposit, electricity, esim-data, gift-tax, housing-score, isa, living-cost, loan, medical-bill, minwage, parental-leave, pension-credit, rent-conversion, salary, severance, unemployment, unit-price, year-end-refund
 - 영문 계산기 링크 **40개** (/en/calc HTML에서 확인)
 - 기존 신규 계산기 스펙 16종: savings-early-withdrawal, prepayment-fee, freelance-tax, social-insurance, eitc, inheritance-tax, brokerage-fee, us-stock-tax, card-picking-rate, mvno-24m-total, dividend-after-tax, jeonse-vs-wolse-total, moving-estimate, rent-tax-credit, child-benefit-2027, vat-simplified
@@ -61,15 +61,15 @@
 
 ## 2. 검산·출처 요약
 
-- **테스트**: 70개(본 55 + 보충 15) · 통과 **70/70** · 오차 **0원** · JS(dukpy) 교차검증 불일치 **0** (교차확인 필드 1445개)
-- **출처**: 27개 전량 HTTP 200 (2027-01-02 04:20 KST)
+- **테스트**: 77개(본 56 + 보충 21) · 통과 **77/77** · 오차 **0원** · JS(dukpy) 교차검증 불일치 **0** (교차확인 필드 1698개)
+- **출처**: 31개 전량 HTTP 200 (2027-01-02 13:06 KST)
 - **컴플라이언스**: 금지어 0 · 거주 지역명 0 · 엔터테인먼트 0 · 금지 보도 매체 0 · 단독 브랜드 표기 0 · PII 0
 
 ### 계산기별 본문·검산
 
 | id | 본문 글자(공백 제외) | 문단 | FAQ | 체크리스트 | 표 | 테스트 통과 | 출처 200 |
 |---|---|---|---|---|---|---|---|
-| `transfer-tax` | 1799 | 15 | 5 | 3 | 1 | 25/25 | 12/12 |
+| `transfer-tax` | 1791 | 14 | 5 | 3 | 1 | 32/32 | 16/16 |
 | `retirement-income-tax` | 1585 | 14 | 5 | 3 | 1 | 25/25 | 7/7 |
 | `rental-income-tax` | 1604 | 15 | 5 | 3 | 1 | 20/20 | 8/8 |
 
@@ -80,32 +80,33 @@
 - **라우트**: `/calc/transfer-tax` · 영문 `/en/calc/transfer-tax` · 해시 `#calc-transfer-tax`
 - **seoTitle** (42자): 2027 양도소득세 계산기 — 1주택 12억 비과세·중과 +5%p | 디픽넷
 - **seoDescription** (115자): 2027년 주택 양도소득세를 계산합니다. 1세대 1주택 12억 비과세, 고가주택 초과분 과세, 장기보유특별공제 최대 80%, 장기거주 기본공제 2,500만 원, 다주택 중과 +5%p·+10%p, 지방세까지.
-- **oneLiner**: 양도가액·취득가액·필요경비·보유·거주기간·주택 수·조정대상지역 여부를 넣으면 2027년 양도 기준 양도차익, 장기보유특별공제, 양도소득 기본공제(최대 2,500만 원), 양도소득세와 지방소득세를 계산합니다.
-- **본문 글자(공백 제외)**: 1799자 (with spaces 2211) · 문단 15 · FAQ 5 · 체크리스트 3 · 표 1
+- **oneLiner**: 양도가액·취득가액·필요경비·보유·거주기간·주택 수·양도일과 취득 당시 조정대상지역 여부를 넣으면 2027년 양도 기준 양도차익, 장기보유특별공제, 양도소득 기본공제(최대 2,500만 원), 양도소득세와 지방소득세를 계산합니다.
+- **본문 글자(공백 제외)**: 1791자 (with spaces 2211) · 문단 14 · FAQ 5 · 체크리스트 3 · 표 1
 
 ### 입력 필드
 
 | name | label | type | unit | default | min~max | help |
 |---|---|---|---|---|---|---|
-| `salePrice` | 양도가액 (매도 가격) | text | 원 | 1500000000 | 0~1000000000000 | 주택을 판 실제 가격입니다. 12억 원 이하 1세대 1주택은 비과세, 12억 원을 넘으면 초과분 비율만큼 과세합니다. |
+| `salePrice` | 양도가액 (매도 가격) | text | 원 | 1500000000 | 0~1000000000000 | 주택을 판 실제 가격입니다. 12억 원 이하 1세대 1주택은 비과세, 12억 원을 넘으면 비과세 요건을 충족할 때만 초과분 비율만큼 과세합니다. |
 | `acquisitionPrice` | 취득가액 (산 가격) | text | 원 | 800000000 | 0~1000000000000 | 취득 당시 실지거래가액입니다. 상속·증여로 받았다면 피상속인·증여자의 취득가액을 기준으로 합니다. |
 | `expenses` | 필요경비 (자본적지출·양도비) | text | 원 | 10000000 | 0~1000000000000 | 리모델링·확장 등 자본적지출과 중개보수·세금 등 양도비입니다. 없으면 0을 입력하세요. |
-| `holdingYears` | 보유기간 (년) | text | 년 | 10 | 0~100 | 취득일부터 양도일까지의 기간입니다. 1년 미만은 70%, 1~2년은 60% 단기세율, 3년부터 장기보유특별공제가 적용됩니다. |
-| `residenceYears` | 거주기간 (년) | text | 년 | 10 | 0~100 | 1세대 1주택의 거주기간별 장기보유특별공제(2년 8%부터 10년 이상 40%)와 장기거주 기본공제(10년 이상)에 쓰입니다. |
+| `holdingYears` | 보유기간 (년) | text | 년 | 10 | 0~100 | 취득일부터 양도일까지의 기간입니다. 2년 이상이어야 1세대 1주택 비과세·고가주택 비율과세 대상이고, 1년 미만은 70%, 1~2년은 60% 단기세율, 3년부터 장기보유특별공제가 적용됩니다. |
+| `residenceYears` | 거주기간 (년) | text | 년 | 10 | 0~100 | 취득 당시 조정대상지역 주택은 비과세를 위해 거주 2년 이상이 필요합니다. 표2 장기보유특별공제(거주 2년 8%부터 10년 이상 40%)와 장기거주 기본공제(10년 이상)에도 쓰입니다. |
 | `houseCount` | 양도일 현재 1세대 주택 수 | segment | - | 1 | -~- | 1세대 1주택은 비과세·표2 공제, 2채 이상은 중과(조정대상지역)와 표1 공제 대상입니다. 조합원입주권·분양권도 주택 수에 포함됩니다. |
-| `isAdjustmentArea` | 양도일 현재 조정대상지역 소재 | segment | - | no | -~- | 조정대상지역의 다주택 주택만 중과 대상입니다. 1세대 1주택은 해당되지 않습니다. |
+| `isAdjustmentArea` | 양도일 현재 조정대상지역 소재 | segment | - | no | -~- | 양도일 현재 조정대상지역이면 1세대 2주택 이상 중과(+5%p·+10%p) 대상입니다. 1세대 1주택은 해당되지 않으며, 1세대 1주택의 거주요건은 '취득 당시' 조정대상지역 여부로 따로 판정합니다. |
+| `acquiredInAdjustmentArea` | 취득 당시 조정대상지역 소재 | segment | - | no | -~- | 취득 당시 조정대상지역에 있던 주택은 1세대 1주택 비과세를 받으려면 보유기간 중 2년 이상 거주해야 합니다(시행령 §154①). 나중에 조정대상지역에서 해제돼도 취득 당시 기준으로 봅니다. |
 
 ### 공식
 
 | id | 식 | 비고 |
 |---|---|---|
 | `F1_gain` | capitalGain = max(0, salePrice − acquisitionPrice − expenses) | 소득세법 §97 — 양도차익. |
-| `F2_exempt` | exempt = (houseCount=1) && (salePrice ≤ 12억) && (holdingYears ≥ 2) | §89①3·시행령 §154① — 1세대 1주택 비과세(2년 이상 보유, 조정대상지역 취득분 거주요건은 충족 가정). |
-| `F3_high_price` | taxableGain = houseCount=1 && salePrice>12억 ? floor(capitalGain × (salePrice−12억)/salePrice) : capitalGain | 시행령 §160①1 — 고가주택은 12억 원 초과 양도가액 비율만큼만 과세. |
-| `F4_lthd_rate` | 1세대1주택·3년 이상: 표2 보유율 + 표2 거주율(거주 2년 이상) / 그 외 3년 이상: 표1 / 조정대상지역 다주택(§104⑦): 0 | §95② 표1·표2, 같은 항 '제104조제7항 각 호 자산 제외' — 중과 대상은 장기보유특별공제 배제. |
-| `F5_lthd` | lthdAmount = floor(capitalGain × lthdRate/100) → 고가주택은 × (salePrice−12억)/salePrice | 시행령 §160①2 — 고가주택 장기보유특별공제액. |
+| `F2_exempt` | eligible = (houseCount=1) && (holdingYears ≥ 2) && (!acquiredInAdjustmentArea // residenceYears ≥ 2); exempt = eligible && (salePrice > 0) && (salePrice ≤ 12억) | §89①3·시행령 §154① — 1세대 1주택 비과세 요건(보유 2년 이상, 취득 당시 조정대상지역 주택은 거주 2년 이상). 요건을 충족하지 못하면 비과세 없음. |
+| `F3_high_price` | proportional = eligible && salePrice>12억; taxableGain = exempt ? 0 : proportional ? floor(capitalGain × (salePrice−12억)/salePrice) : capitalGain | §95③·시행령 §160①1 — 고가주택 비율과세는 1세대 1주택 비과세 요건(eligible)을 충족한 주택이 12억 원을 초과할 때만 적용. 요건 미충족이면 양도차익 전액 과세(비율 계산 안 함). |
+| `F4_lthd_rate` | 3년 이상일 때: houseCount=1 && residenceYears ≥ 2 → 표2 보유율 + 표2 거주율 / 그 외 표1 / 조정대상지역 다주택(§104⑦): 0 / 3년 미만: 0 | §95② 표1·표2, 시행령 §159의4(표2는 1주택 보유 + 보유기간 중 거주 2년 이상) — 거주 2년 미만은 표1, 제104조제7항 각 호 자산은 장기보유특별공제 배제. |
+| `F5_lthd` | lthdAmount = floor(capitalGain × lthdRate/100) → 고가주택 비율과세 적용 시 × (salePrice−12억)/salePrice | 시행령 §160①2 — 고가주택 장기보유특별공제액. |
 | `F6_income` | capitalGainIncome = taxableGain − lthdAmount | §95① — 양도소득금액. |
-| `F7_deduction` | basicDeduction = min(houseCount=1 && residenceYears≥10 && salePrice≤30억 && holdingYears≥10 ? 2,500만 : 250만, capitalGainIncome) | §103① 단서 — 장기거주주택 기본공제 2,500만 원(특수관계인 양도 제외, 2027.1.1. 양도분부터). 공제는 양도소득금액 한도. |
+| `F7_deduction` | basicDeduction = min(houseCount=1 && residenceYears≥10 && salePrice≤30억 && holdingYears≥10 ? 2,500만 : 250만, capitalGainIncome) | §103① 단서 — 장기거주주택 기본공제 2,500만 원(특수관계인 양도 제외, 2027.1.1. 양도분부터). 공제는 양도소득금액 한도(거주 10년 이상이면 시행령 §154①의 보유·거주 요건도 충족). |
 | `F8_tax_base` | taxBase = max(0, capitalGainIncome − basicDeduction) | 양도소득 과세표준. |
 | `F9_basic_tax` | basicTax = §55① 누진세율(1,400만 6% … 10억 초과 45%) | §104①1 — 기본세율. |
 | `F10_short` | shortTax = taxBase × (holdingYears<1 ? 70% : holdingYears<2 ? 60% : 없음) | §104①2·3 — 주택 단기세율. |
@@ -121,7 +122,7 @@
 | 본 | TC3 | 1세대 1주택 정확히 12억·2년 보유 — 비과세 경계(이하이므로 비과세) | exempt=True, highPriceHouse=False, taxMode=exempt, transferTax=0 | §89①3 '12억원을 초과하는 고가주택은 제외' → 정확히 12억은 비과세. 1원이라도 넘으면 고가주택으로 과세 |
 | 본 | TC4 | 1세대 1주택 12억 1원·10년 보유·2년 거주 — 고가주택 경계(초과분만 과세) | exempt=False, highPriceHouse=True, lthdRatePct=0, taxableGain=0, lthdAmount=0 | 12억 1원 초과 → 고가주택 판정(true). 과세대상 양도차익=floor(양도차익×1/1,200,000,001)=0(양도차익 5억) → 과세표준 0·세액 0 |
 | 본 | TC5 | 1세대 1주택 3년 보유·2년 거주 — LTHD 12%+8%=20% | highPriceHouse=True, lthdRatePct=20, lthdAmount=7692307, taxableGain=38461538, capitalGainIncome=30769231 | 표2 보유 3~4년 12% + 거주 2~3년 8% = 20%. 보유 3년 미만이면 거주 공제 없음 |
-| 본 | TC6 | 1세대 1주택 10년 보유·1년 거주 — 거주 2년 미만은 거주 공제 0(보유 40%만) | lthdRatePct=40, lthdAmount=48000000, longResidenceHouse=False, basicDeduction=2500000, taxBase=69500000 | 표2 거주기간 공제는 2년 이상부터(2~3년 8%) → 1년 거주는 0%. 보유 40%만. 거주 1년이라 장기거주 기본공제(2,500만)도 미적용 |
+| 본 | TC6 | 1세대 1주택 15억·10년 보유·1년 거주 — 거주 2년 미만은 표2 미적용(시행령 §159의4) → 표1 20% | oneHouseEligible=True, highPriceHouse=True, lthdRatePct=20, lthdAmount=24000000, longResidenceHouse=False | 취득 당시 비조정대상지역 1세대 1주택·보유 2년 이상 → 비과세 요건 충족·고가주택 비율과세. 다만 표2는 거주 2년 이상 필요(시행령 §159의4) → 거주 1년은 표1 10년 20% 적용: 양도차익 6억×20%=1억 2,000만, 비율 3/15 → 2,400만. 양도소득금액 1억 2,000만−2,400만=9,600만, 기본공제 250만 → 과세표준 9,350만 → 1,536만+(9,350만−8,800만)×35%=1,728만 5,000 |
 | 본 | TC7 | 1세대 1주택 15억·2년 보유 — 고가주택이지만 LTHD 3년 미만 0% | highPriceHouse=True, lthdRatePct=0, lthdAmount=0, taxableGain=100000000, basicDeduction=2500000 | 양도차익 5억 × 3/15 = 1억 과세대상. 보유 2년(<3년)이라 LTHD 0. 기본공제 250만 |
 | 본 | TC8 | 1세대 1주택 20억·15년 보유·10년 거주 — 장기거주주택 기본공제 2,500만 | longResidenceHouse=True, lthdRatePct=80, taxableGain=400000000, lthdAmount=320000000, capitalGainIncome=80000000 | 양도가액 20억 ≤ 30억·거주 10년 → §103① 단서 기본공제 2,500만(2027.1.1. 양도분부터). LTHD 40%+40%=80%. 고가주택 과세대상 양도차익 = 10억×8/20=4억 |
 | 본 | TC9 | 1세대 1주택 35억·15년 보유·10년 거주 — 30억 초과로 장기거주 기본공제 미적용 | longResidenceHouse=False, lthdRatePct=80, basicDeduction=2500000, taxBase=260357143, transferTax=78995714 | 양도가액 35억 > 30억 → 장기거주 기본공제 미적용, 일반 250만. LTHD 80%는 그대로 |
@@ -130,17 +131,24 @@
 | 본 | TC12 | 비조정대상지역 2주택·10년 보유 — 중과 없음·표1 LTHD 20% | surchargeTarget=False, lthdRatePct=20, lthdAmount=100000000, taxMode=basic, transferTax=133060000 | 비조정대상지역 다주택은 중과 아님 → 표1 10~11년 20% 적용, 기본세율 |
 | 본 | TC13 | 조정대상지역 3주택 이상·1년 보유 — 단기 60%와 중과(+10%p) 중 큰 세액 | surchargeTarget=True, surchargePct=30, lthdRatePct=0, taxMode=surcharge, appliedShortTermRatePct=0 | §104⑨ 보유 2년 미만이면 §104⑦·⑧ 세율 산출세액과 단기 60% 중 큰 세액. 2년 미만은 완화(§104⑧) 대상 아님 → §104⑦ +30%p: 1억7,306만+과표×30%(1억4,925만)=3억2,231만 > 단기 2억9,850만 → 중과(+30%p) |
 | 본 | TC14 | 조정대상지역 2주택·정확히 2년 보유 — 중과 적용 최소 보유기간 경계 | surchargeTarget=True, surchargePct=5, taxMode=surcharge, appliedSurchargePct=5, transferTax=107985000 | 보유 2년 이상 → §104⑧ 중과 완화(+5%p) 적용. LTHD는 2년(<3년)이라 어차피 0 |
-| 본 | TC15 | 1세대 1주택 15억·1년 보유 — 비과세 미충족·단기 60% | exempt=False, highPriceHouse=True, lthdRatePct=0, taxMode=short, appliedShortTermRatePct=60 | 보유 2년 미만 → 1세대 1주택 비과세 미충족(시행령 §154①). 고가주택 과세대상 양도차익 5억×3/15=1억 − 기본공제 250만=9,750만 × 60% 단기세율=5,850만 |
+| 본 | TC15 | 1세대 1주택 15억·1년 보유 — 비과세 요건 미충족 → 비율과세 없이 양도차익 전액 과세·단기 60% | oneHouseEligible=False, exempt=False, highPriceHouse=False, taxableGain=500000000, lthdRatePct=0 | 보유 2년 미만 → 시행령 §154① 비과세 요건 미충족(oneHouseEligible=false). §95③·시행령 §160 비율과세는 비과세 요건을 충족한 고가주택에만 적용 → 12억 초과여도 과세대상 양도차익은 양도차익 5억 원 전액. LTHD 0(3년 미만), 기본공제 250만 → 과세표준 4억 9,750만 × 단기 60%(§104①2)=2억 9,850만, 지방세 2,985만 → 합계 3억 2,835만(종전 비율과세 오산출 5,850만·합계 6,435만 → 과소 2억 6,400만) |
 | 본 | TC16 | 1세대 1주택 8억·1년 보유 — 12억 이하지만 보유 2년 미만이라 단기 60% | exempt=False, highPriceHouse=False, taxableGain=300000000, lthdAmount=0, basicDeduction=2500000 | 양도차익 3억 − 기본공제 250만=2억9,750만, 60% 단기세율(§104①2 주택)=1억7,850만 |
 | 본 | TC17 | 양도차익 0원(양도가액=취득가액) — 세액 0 | capitalGain=0, taxableGain=0, basicDeduction=0, taxBase=0, taxMode=none | 양도차익 0 → 과세표준 0·세액 0(taxMode none) |
 | 본 | TC18 | 음수·문자 입력 — 0과 기본값으로 보정 | salePrice=0, acquisitionPrice=0, expenses=0, holdingYears=0, residenceYears=0 | 음수·NaN → 0, 주택 수 미지정 → '1', 조정대상지역 'maybe' → false. 양도가액 0 → 과세 0 |
 | 본 | TC19 | 조정대상지역 2주택·1년 미만 보유 — 단기 70%와 중과(+5%p) 중 큰 세액 | taxMode=short, appliedShortTermRatePct=70, appliedSurchargePct=0, transferTax=208250000, totalTax=229075000 | 1년 미만 단기 70%(§104①3) vs §104⑦ +20%p(기본 9,311만+과표×20% 5,950만=1억5,261만) 중 큰 세액 → 단기 70% 2억825만 |
 | 본 | TC20 | 1세대 1주택 12억 5,000만·15년 보유·10년 거주 — 고가주택 비율·반올림 경계 | highPriceHouse=True, lthdRatePct=80, taxableGain=21506172, lthdAmount=17204938, capitalGainIncome=4301234 | 양도차익 5억3,765만 4,322 × 5,000만/12억 5,000만(원 단위 버림). LTHD 80%, 장기거주 기본공제 2,500만 |
+| 본 | TC21 | 1세대 1주택 정확히 12억·1년 보유 — 12억 경계라도 보유 2년 미만이면 비과세 없음·양도차익 전액 과세 | oneHouseEligible=False, exempt=False, highPriceHouse=False, taxableGain=500000000, lthdRatePct=0 | 양도가액 12억 원 이하라도 보유 2년 미만이라 비과세 요건(시행령 §154①) 미충족 → 과세. 양도차익 5억 전액 − 기본공제 250만=4억 9,750만 × 단기 60%=2억 9,850만, 지방세 2,985만 → 합계 3억 2,835만 |
 | 보충 | SC1 | 1세대 1주택 양도가액 정확히 30억·거주 10년 — 장기거주 기본공제 적용 경계(이하) | longResidenceHouse=True, basicDeduction=25000000, lthdRatePct=80, transferTax=17810000 | §103① 단서 '양도가액 30억원 이하' → 정확히 30억은 2,500만 원 공제. 1원 초과면 250만 원 |
 | 보충 | SC2 | 1세대 1주택 10년 보유·9년 거주 — 거주 9~10년 36%+보유 40%=76% | lthdRatePct=76, lthdAmount=106400000, longResidenceHouse=False, basicDeduction=2500000, transferTax=3405000 | 표2 거주 9~10년 36% → 40+36=76%. 거주 9년이라 장기거주 기본공제(10년) 미적용 → 250만 |
 | 보충 | SC3 | 비조정대상지역 2주택·4년 보유 — 표1 8% | lthdRatePct=8, lthdAmount=40000000, taxMode=basic, taxBase=457500000, transferTax=157060000 | 표1 4~5년 8% → 양도차익 5억×8%=4,000만. 기본세율 |
 | 보충 | SC4 | 주택 수 값 '3'·조정대상지역 ' YES ' — 3주택 이상·중과 적용 | houseCount=3plus, isAdjustmentArea=True, surchargePct=10, taxMode=surcharge, transferTax=222810000 | '3' → '3plus', ' YES ' → true. 3주택 이상 +10%p |
 | 보충 | SC5 | 조정대상지역 3주택 이상·15년 보유 — 과세표준 10억 초과 구간 +10%p | surchargeTarget=True, lthdAmount=0, taxBase=1997500000, appliedMarginalRatePct=55, transferTax=1032685000 | LTHD 0, 과세표준 19억9,750만 → 기본세율 45% 구간, 중과 +10%p → 55% |
+| 보충 | SC6 | 1세대 1주택 15억·정확히 2년 보유·2년 거주 — 보유 2년 경계: 비과세 요건 충족 → 고가주택 비율과세 적용 | oneHouseEligible=True, exempt=False, highPriceHouse=True, taxableGain=100000000, lthdRatePct=0 | 보유 2년(경계 이상) → 시행령 §154① 요건 충족 → 고가주택 비율과세 적용. 과세대상 양도차익 5억×3/15=1억, LTHD 0(3년 미만), 과세표준 9,750만 → 기본세율 35% 1,536만+(9,750만−8,800만)×35%=1,868만 5,000 |
+| 보충 | SC7 | 취득 당시 조정대상지역 1세대 1주택 15억·5년 보유·거주 1년 — 거주 2년 요건 미충족 → 비과세·비율과세 배제·전액 과세·표1 10% | oneHouseEligible=False, exempt=False, highPriceHouse=False, taxableGain=500000000, lthdRatePct=10 | 취득 당시 조정대상지역 주택은 보유 2년 이상·거주 2년 이상 필요(시행령 §154①) → 거주 1년은 미충족. 과세대상 양도차익 5억 전액(12억 초과분 비율 미적용), 표2 대신 표1 5년 10%=5,000만 → 양도소득금액 4억 5,000만−250만=과세표준 4억 4,750만 → 9,406만+(4억 4,750만−3억)×40%=1억 5,306만 |
+| 보충 | SC8 | 취득 당시 조정대상지역 1세대 1주택 15억·5년 보유·거주 2년 — 거주 2년 경계 충족 → 비율과세·표2 28%(20%+8%) | oneHouseEligible=True, exempt=False, highPriceHouse=True, taxableGain=100000000, lthdRatePct=28 | 거주 2년(경계) → 요건 충족 → 과세대상 양도차익 5억×3/15=1억. 표2 보유 5년 20%+거주 2년 8%=28% → 장특공 5억×28%×3/15=2,800만. 양도소득금액 7,200만−250만=6,950만 → 624만+(6,950만−5,000만)×24%=1,092만 |
+| 보충 | SC9 | 양도일 현재 조정대상지역(취득 당시 비조정) 1세대 1주택 15억·5년 보유·거주 0년 — 1세대 1주택 거주요건 없음 → 비율과세, 표2는 거주 2년 미달이라 표1 10% | oneHouseEligible=True, isAdjustmentArea=True, acquiredInAdjustmentArea=False, highPriceHouse=True, taxableGain=100000000 | 양도일 현재 조정대상지역 여부는 다주택 중과(§104⑦) 판정에만 쓰고, 1세대 1주택 거주요건은 취득 당시 기준(시행령 §154①) → 취득 당시 비조정이면 거주 0년이어도 요건 충족. 과세대상 1억, 표1 5년 10% × 3/15=1,000만 → 과세표준 8,750만 → 624만+(8,750만−5,000만)×24%=1,524만 |
+| 보충 | SC10 | 취득 당시 조정대상지역 1세대 1주택 10억(12억 이하)·5년 보유·거주 1년 — 12억 이하여도 거주요건 미충족이면 전액 과세 | oneHouseEligible=False, exempt=False, highPriceHouse=False, taxableGain=400000000, lthdRatePct=10 | 양도가액 10억≤12억이어도 거주 2년 요건 미충족으로 비과세 배제. 양도차익 4억 전액 과세, 표1 5년 10%=4,000만 → 양도소득금액 3억 6,000만−250만=과세표준 3억 5,750만 → 9,406만+(3억 5,750만−3억)×40%=1억 1,706만 |
+| 보충 | SC11 | 취득 당시 조정대상지역 1세대 1주택 15억·2년 보유·거주 1년 — 보유 2년은 충족해도 거주 2년 미달 → 전액 과세·기본세율 | oneHouseEligible=False, exempt=False, highPriceHouse=False, taxableGain=500000000, lthdRatePct=0 | 보유 2년 이상이라 단기세율(§104①2·3)은 아님. 그러나 거주 2년 미달로 비과세·비율과세 배제 → 양도차익 5억 전액, LTHD 0(3년 미만), 과세표준 4억 9,750만 → 기본세율 40% 9,406만+(4억 9,750만−3억)×40%=1억 7,306만 |
 
 ### 핵심 요약 비교표
 
@@ -157,26 +165,26 @@
 ### 체크리스트
 
 1. 양도가액 12억 원 이하라면 1세대 1주택 비과세 요건(2년 이상 보유, 조정대상지역 취득분은 2년 이상 거주)을 확인하세요.
-2. 양도일 현재 주택 수와 조정대상지역 여부로 중과세율(+5%p·+10%p)과 장기보유특별공제 배제 여부가 갈립니다.
+2. 양도일 현재 주택 수와 조정대상지역 여부로 중과세율(+5%p·+10%p)과 장기보유특별공제 배제가 갈립니다.
 3. 거주 10년 이상·양도가액 30억 원 이하 1세대 1주택은 기본공제 2,500만 원을 꼭 챙기세요.
 
 ### FAQ
 
 - **Q. 2027년에 집을 팔면 기본공제 2,500만 원을 받을 수 있나요?**
-  A. 네. 2027년 1월 1일 양도분부터 적용됩니다. 거주 10년 이상, 양도가액 30억 원 이하 1세대 1주택이 대상이며 특수관계인 양도는 제외됩니다.
+  A. 네. 2027년 양도분부터 거주 10년 이상·양도가액 30억 원 이하 1세대 1주택이 대상이고, 특수관계인 양도는 제외됩니다.
 - **Q. 1세대 1주택인데 15억 원에 팔면 세금이 얼마인가요?**
-  A. 양도차익 전체가 아니라 12억 원 초과 비율만큼만 과세합니다. 양도차익 6억 9,000만 원이면 초과 비율 20%인 1억 3,800만 원이 과세대상 양도차익이고, 여기에 장기보유특별공제(최대 80%)와 기본공제를 적용합니다.
+  A. 비과세 요건을 갖췄다면 12억 원 초과 비율만큼만 과세합니다. 양도차익 6억 9,000만 원이면 20%인 1억 3,800만 원이 과세대상이고, 여기에 장기보유특별공제(최대 80%)와 기본공제를 적용합니다.
 - **Q. 다주택 중과세율은 2027년에 어떻게 바뀌나요?**
-  A. 조정대상지역 1세대 2주택은 기본세율에 5%p, 3주택 이상은 10%p를 더합니다. 2028년에는 10%p·15%p, 2029년부터는 종전 20%p·30%p로 돌아갑니다. 완화 대상은 대통령령으로 정하는 주택(정부 발표 기준 보유 2년 이상)입니다.
+  A. 조정대상지역 1세대 2주택은 기본세율에 5%p, 3주택 이상은 10%p를 더합니다. 2028년은 10%p·15%p, 2029년부터 종전 20%p·30%p로 돌아갑니다. 완화 대상은 대통령령으로 정하는 주택(정부 발표 기준 보유 2년 이상)입니다.
 - **Q. 장기보유특별공제는 최대 얼마인가요?**
-  A. 1세대 1주택은 보유기간별(3년 12%부터 10년 이상 40%)과 거주기간별(2년 8%부터 10년 이상 40%)을 더해 최대 80%입니다. 다주택·일반 자산은 3년 6%부터 15년 이상 30%, 중과 대상은 공제가 배제됩니다.
+  A. 1세대 1주택은 거주 2년 이상일 때 보유기간별(3년 12%부터 10년 이상 40%)과 거주기간별(2년 8%부터 10년 이상 40%)을 더해 최대 80%입니다. 거주 2년 미만은 표1, 중과 대상은 공제가 배제됩니다.
 - **Q. 보유 2년 미만이면 세율이 어떻게 되나요?**
-  A. 1년 이상 2년 미만 보유하면 양도소득 과세표준의 60%, 1년 미만이면 70%를 단기세율로 적용합니다. 1세대 1주택 비과세(2년 이상 보유)에도 해당하지 않습니다.
+  A. 1년 이상 2년 미만은 과세표준의 60%, 1년 미만은 70% 단기세율입니다. 비과세도 안 되고 12억 원을 넘어도 비율 과세 없이 양도차익 전액이 과세됩니다.
 
 ### 주의 문구
 
 - 이 계산기는 주택(주택에 딸린 토지 포함)의 일반 양도만 계산합니다. 토지·상가·분양권·조합원입주권, 비사업용 토지, 미등기 양도, 각종 감면은 별도입니다.
-- 1세대 1주택 비과세 요건과 비조정대상지역 주택 보유를 가정합니다. 일시적 2주택·상속주택·농어촌주택 특례, 조정대상지역 취득 주택의 거주요건은 판정하지 않습니다.
+- 1세대 1주택 비과세 요건(보유 2년 이상, 취득 당시 조정대상지역 주택은 거주 2년 이상)은 입력값으로 판정합니다. 일시적 2주택·상속주택·농어촌주택 등 주택 수 특례, 세대 구성, 실제 거주 여부는 반영하지 않습니다.
 - 2027년 중과 완화(§104⑧) 대상은 대통령령으로 정하는 주택으로, 시행령 공포 전인 2027년 1월 2일 현재는 보유 2년 이상을 가정해 계산합니다.
 
 ### 결과 공유 카드 (shareCardSpec)
@@ -207,11 +215,15 @@
 | `TT-LAW-55` | 법제처 국가법령정보센터 | 소득세법 제55조(세율 — 기본세율표) | 시행 2027. 1. 1. [법률 제22151호] | https://www.law.go.kr/LSW/lsLinkProc.do?efYd=20270101&joNo=005500&lsNm=%EC%86%8C%EB%93%9D%EC%84%B8%EB%B2%95&mode=11 | 200 | 5412 |
 | `TT-DECREE-160` | 법제처 국가법령정보센터 | 소득세법 시행령 제160조(고가주택에 대한 양도차익 등의 계산) | 시행 2027. 1. 1. [대통령령 제37050호, 2026. 12. 31.] | https://www.law.go.kr/LSW/lsLinkProc.do?efYd=20270101&joNo=016000&lsNm=%EC%86%8C%EB%93%9D%EC%84%B8%EB%B2%95%20%EC%8B%9C%ED%96%89%EB%A0%B9&mode=11 | 200 | 5894 |
 | `TT-DECREE-154` | 법제처 국가법령정보센터 | 소득세법 시행령 제154조(1세대 1주택의 범위) | 시행 2027. 1. 1. [대통령령 제37050호] | https://www.law.go.kr/LSW/lsLinkProc.do?efYd=20270101&joNo=015400&lsNm=%EC%86%8C%EB%93%9D%EC%84%B8%EB%B2%95%20%EC%8B%9C%ED%96%89%EB%A0%B9&mode=11 | 200 | 14604 |
+| `TT-DECREE-159-4` | 법제처 국가법령정보센터 | 소득세법 시행령 제159조의4(장기보유특별공제 — 표2 적용 대상 1세대 1주택) | 시행 2027. 1. 1. [대통령령 제37050호] | https://www.law.go.kr/LSW/lsLinkProc.do?efYd=20270101&joNo=015904&lsNm=%EC%86%8C%EB%93%9D%EC%84%B8%EB%B2%95%20%EC%8B%9C%ED%96%89%EB%A0%B9&mode=11 | 200 | 5609 |
+| `TT-DECREE-156` | 법제처 국가법령정보센터 | 소득세법 시행령 제156조(고가주택의 범위) | 시행 2027. 1. 1. [대통령령 제37050호] | https://www.law.go.kr/LSW/lsLinkProc.do?efYd=20270101&joNo=015600&lsNm=%EC%86%8C%EB%93%9D%EC%84%B8%EB%B2%95%20%EC%8B%9C%ED%96%89%EB%A0%B9&mode=11 | 200 | 5542 |
 | `TT-LOCAL-103-3` | 법제처 국가법령정보센터 | 지방세법 제103조의3(양도소득에 대한 개인지방소득세 세율) | 시행 2027. 1. 1. [법률 제22177호, 2026. 12. 31.] | https://www.law.go.kr/LSW/lsLinkProc.do?efYd=20270101&joNo=010303&lsNm=%EC%A7%80%EB%B0%A9%EC%84%B8%EB%B2%95&mode=11 | 200 | 17124 |
 | `TT-NTS-RATE` | 국세청 | 국세청 — 양도소득세 세율 변동 연혁표 | 2026년 확인 (2023년 이후 기본세율 적용) | https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=7711&mi=2227 | 200 | 219149 |
 | `TT-NTS-FLOW` | 국세청 | 국세청 — 양도소득세 세액계산 흐름도 (납부 종합 안내) | 2026년 확인 | https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=7709&mi=2356 | 200 | 204123 |
 | `TT-NTS-PRESS` | 국세청 부동산납세과 | 국세청 보도참고자료 — 다주택 중과유예 종료, 전용 신고·상담창구 운영 (2026. 3. 1.) | 2026. 3. 1. | https://www.nts.go.kr/nts/na/ntt/selectNttInfo.do?bbsId=1028&mi=2201&nttSn=1349339 | 200 | 182200 |
 | `TT-LAW-REASON` | 법제처 국가법령정보센터 | 소득세법 전체 제정·개정이유 [시행 2027. 1. 1.] [법률 제22151호] | 2026. 12. 22. 공포 | https://www.law.go.kr/lsRvsRsnListP.do?lsId=001565 | 200 | 358840 |
+| `TT-NTS-CALC` | 국세청 | 국세청 — 세액계산요령: 1세대 1주택 고가주택의 양도소득금액 계산 | 2026년 확인 | https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=8799&mi=12271 | 200 | 197583 |
+| `TT-NTS-QNA` | 국세청 | 국세청 — 자주묻는Q&A: 1세대 1주택 비과세(보유·거주기간, 고가주택) | 2026년 확인 | https://call.nts.go.kr/call/qna/selectQnaInfo.do?mi=2013 | 200 | 83075 |
 
 ### 공식 확인 대기 (pendingOfficialConfirmations)
 
@@ -223,7 +235,7 @@
 
 - registry 필드: id, order, title, shortTitle, slug, path, canonicalUrl, enPath, h1, seoTitle, seoDescription, oneLiner …
 - JSON-LD: `jsonLd.ko` WebApplication+FAQPage — 페이지 생성 시 주입
-- i18n: `i18nKeys.keyCount`=85, sampleEn 포함
+- i18n: `i18nKeys.keyCount`=90, sampleEn 포함
 - logicJs: dukpy(Duktape) 교차검산 통과 (Python 기준 엔진과 오차 0)
 
 ---
@@ -521,7 +533,7 @@
 - 금지어(내부명·도구 언급·최상급): 0건
 - 거주 지역명: 0건 · 엔터테인먼트: 0건 · 금지 보도 매체: 0건 · 단독 브랜드 표기: 0건
 - PII 패턴: 이메일 0 · 휴대전화 0 · 주민번호 0
-- 최종 검사 시각: 2027-01-02 04:26 KST
+- 최종 검사 시각: 2027-01-02 13:06 KST
 
 ## 5. 푸시 파일
 
