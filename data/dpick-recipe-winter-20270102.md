@@ -104,44 +104,54 @@
 ## 6. CDN 4경로 SHA-256 검증
 
 - 대상: 이미지 6장 + JSON + MD = 8파일 × 4경로(raw@commit, jsDelivr@commit, jsDelivr@main, GitHub Pages) = 32건
-- 결과: **32/32 SHA-256 일치**
-  - assets/img/articles/20270102-recipe-siraegi-doenjangguk-1.webp · raw@commit · HTTP 200 · 일치
-  - assets/img/articles/20270102-recipe-siraegi-doenjangguk-1.webp · jsdelivr@commit · HTTP 200 · 일치
-  - assets/img/articles/20270102-recipe-siraegi-doenjangguk-1.webp · jsdelivr@main · HTTP 200 · 일치
-  - assets/img/articles/20270102-recipe-siraegi-doenjangguk-1.webp · github-pages · HTTP 200 · 일치
-  - assets/img/articles/20270102-recipe-siraegi-doenjangguk-2.webp · raw@commit · HTTP 200 · 일치
-  - assets/img/articles/20270102-recipe-siraegi-doenjangguk-2.webp · jsdelivr@commit · HTTP 200 · 일치
-  - assets/img/articles/20270102-recipe-siraegi-doenjangguk-2.webp · jsdelivr@main · HTTP 200 · 일치
-  - assets/img/articles/20270102-recipe-siraegi-doenjangguk-2.webp · github-pages · HTTP 200 · 일치
-  - assets/img/articles/20270102-recipe-agwi-jjim-1.webp · raw@commit · HTTP 200 · 일치
-  - assets/img/articles/20270102-recipe-agwi-jjim-1.webp · jsdelivr@commit · HTTP 200 · 일치
-  - assets/img/articles/20270102-recipe-agwi-jjim-1.webp · jsdelivr@main · HTTP 200 · 일치
-  - assets/img/articles/20270102-recipe-agwi-jjim-1.webp · github-pages · HTTP 200 · 일치
-  - assets/img/articles/20270102-recipe-agwi-jjim-2.webp · raw@commit · HTTP 200 · 일치
-  - assets/img/articles/20270102-recipe-agwi-jjim-2.webp · jsdelivr@commit · HTTP 200 · 일치
-  - assets/img/articles/20270102-recipe-agwi-jjim-2.webp · jsdelivr@main · HTTP 200 · 일치
-  - assets/img/articles/20270102-recipe-agwi-jjim-2.webp · github-pages · HTTP 200 · 일치
-  - assets/img/articles/20270102-recipe-goguma-matang-1.webp · raw@commit · HTTP 200 · 일치
-  - assets/img/articles/20270102-recipe-goguma-matang-1.webp · jsdelivr@commit · HTTP 200 · 일치
-  - assets/img/articles/20270102-recipe-goguma-matang-1.webp · jsdelivr@main · HTTP 200 · 일치
-  - assets/img/articles/20270102-recipe-goguma-matang-1.webp · github-pages · HTTP 200 · 일치
-  - assets/img/articles/20270102-recipe-goguma-matang-2.webp · raw@commit · HTTP 200 · 일치
-  - assets/img/articles/20270102-recipe-goguma-matang-2.webp · jsdelivr@commit · HTTP 200 · 일치
-  - assets/img/articles/20270102-recipe-goguma-matang-2.webp · jsdelivr@main · HTTP 200 · 일치
-  - assets/img/articles/20270102-recipe-goguma-matang-2.webp · github-pages · HTTP 200 · 일치
-  - data/dpick-recipe-winter-20270102.json · raw@commit · HTTP 200 · 일치
-  - data/dpick-recipe-winter-20270102.json · jsdelivr@commit · HTTP 200 · 일치
-  - data/dpick-recipe-winter-20270102.json · jsdelivr@main · HTTP 200 · 일치
-  - data/dpick-recipe-winter-20270102.json · github-pages · HTTP 200 · 일치
-  - data/dpick-recipe-winter-20270102.md · raw@commit · HTTP 200 · 일치
-  - data/dpick-recipe-winter-20270102.md · jsdelivr@commit · HTTP 200 · 일치
-  - data/dpick-recipe-winter-20270102.md · jsdelivr@main · HTTP 200 · 일치
-  - data/dpick-recipe-winter-20270102.md · github-pages · HTTP 200 · 일치
+- 결과: **31/32 SHA-256 일치**
+  - raw@commit: 8/8 일치
+  - jsdelivr@commit: 8/8 일치
+  - github-pages: 8/8 일치
+  - jsdelivr@main: 7/8 일치
+- 미일치 1건: `data/dpick-recipe-winter-20270102.md`의 `jsDelivr@main` — HTTP 200이지만 구버전(v1, 13,274B, git blob `7302ff9710`)을 반환. purge(단건·브랜치 전체)를 10회 이상 반복해도 갱신되지 않는 jsDelivr @main 캐시 스로틀(새 파일 @main 반영 지연) 확인. **고정 커밋 핀(raw@commit·jsDelivr@commit)·GitHub Pages는 8/8 일치**하므로 라이브 연결 시 고정 핀 URL 사용 권장(JSON 내 이미지 URL은 전부 고정 핀).
+- 참고: jsDelivr는 이 저장소가 50MB 패키지 제한을 넘어 새 경로 첫 요청이 `403 Package size exceeded`를 반환할 때가 있음(6장 중 3건·MD 1건에서 발생) → purge 호출 직후 200·일치로 복구됨. 고정 핀 URL도 첫 요청 403 가능성이 있으니 지니 측 라이브 연결 전 워밍(purge) 권장.
+
+| 파일 | 경로 | HTTP | SHA-256 |
+|---|---|---|---|
+| `20270102-recipe-siraegi-doenjangguk-1.webp` | raw@commit | 200 | 일치 |
+| `20270102-recipe-siraegi-doenjangguk-1.webp` | jsdelivr@commit | 200 | 일치 |
+| `20270102-recipe-siraegi-doenjangguk-1.webp` | jsdelivr@main | 200 | 일치 |
+| `20270102-recipe-siraegi-doenjangguk-1.webp` | github-pages | 200 | 일치 |
+| `20270102-recipe-siraegi-doenjangguk-2.webp` | raw@commit | 200 | 일치 |
+| `20270102-recipe-siraegi-doenjangguk-2.webp` | jsdelivr@commit | 200 | 일치 |
+| `20270102-recipe-siraegi-doenjangguk-2.webp` | jsdelivr@main | 200 | 일치 |
+| `20270102-recipe-siraegi-doenjangguk-2.webp` | github-pages | 200 | 일치 |
+| `20270102-recipe-agwi-jjim-1.webp` | raw@commit | 200 | 일치 |
+| `20270102-recipe-agwi-jjim-1.webp` | jsdelivr@commit | 200 | 일치 |
+| `20270102-recipe-agwi-jjim-1.webp` | jsdelivr@main | 200 | 일치 |
+| `20270102-recipe-agwi-jjim-1.webp` | github-pages | 200 | 일치 |
+| `20270102-recipe-agwi-jjim-2.webp` | raw@commit | 200 | 일치 |
+| `20270102-recipe-agwi-jjim-2.webp` | jsdelivr@commit | 200 | 일치 |
+| `20270102-recipe-agwi-jjim-2.webp` | jsdelivr@main | 200 | 일치 |
+| `20270102-recipe-agwi-jjim-2.webp` | github-pages | 200 | 일치 |
+| `20270102-recipe-goguma-matang-1.webp` | raw@commit | 200 | 일치 |
+| `20270102-recipe-goguma-matang-1.webp` | jsdelivr@commit | 200 | 일치 |
+| `20270102-recipe-goguma-matang-1.webp` | jsdelivr@main | 200 | 일치 |
+| `20270102-recipe-goguma-matang-1.webp` | github-pages | 200 | 일치 |
+| `20270102-recipe-goguma-matang-2.webp` | raw@commit | 200 | 일치 |
+| `20270102-recipe-goguma-matang-2.webp` | jsdelivr@commit | 200 | 일치 |
+| `20270102-recipe-goguma-matang-2.webp` | jsdelivr@main | 200 | 일치 |
+| `20270102-recipe-goguma-matang-2.webp` | github-pages | 200 | 일치 |
+| `dpick-recipe-winter-20270102.json` | raw@commit | 200 | 일치 |
+| `dpick-recipe-winter-20270102.json` | jsdelivr@commit | 200 | 일치 |
+| `dpick-recipe-winter-20270102.json` | jsdelivr@main | 200 | 일치 |
+| `dpick-recipe-winter-20270102.json` | github-pages | 200 | 일치 |
+| `dpick-recipe-winter-20270102.md` | raw@commit | 200 | 일치 |
+| `dpick-recipe-winter-20270102.md` | jsdelivr@commit | 200 | 일치 |
+| `dpick-recipe-winter-20270102.md` | jsdelivr@main | 200 | 불일치(구버전 캐시) |
+| `dpick-recipe-winter-20270102.md` | github-pages | 200 | 일치 |
 
 ## 7. 커밋 체인
 
 - 이미지 커밋: `6a4e00f9c3f40b4e7c235b28d03c065dda594344` (6장)
 - 데이터 커밋(JSON+MD): `16f86b70afc3822313c8873fa88c048f24c4a00b`
+- 문서 갱신 커밋: 본 MD 검증 기록을 담은 커밋(JSON·이미지 blob 무변경)
 
 ## 8. 열린 것 / 메인 안내
 
