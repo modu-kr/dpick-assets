@@ -5,6 +5,7 @@
 - **MD**: `data/dpick-lifestyle-v2-batch5-20270102.md` (이 문서 — 자기 해시는 담지 않으며 최종 sha256·커밋 SHA는 납품 보고에 기재)
 - **기준 시각**: 2027-01-02 20:55~21:10 KST(본문·출처 확인) · 2027-01-02 21:00~21:12 KST(실사 v2 이미지 6장 생성·검수·재생성·변환) · **작성 주체**: 디픽넷 편집팀
 - **이미지 커밋**: `a0965f7a51edf1dbc411af3611a3bf5dbc8b3ba3` · **CDN 고정 핀**: `https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@a0965f7a51edf1dbc411af3611a3bf5dbc8b3ba3`
+- **JSON/MD 커밋**: `053353b0520dc69dcb451804dab01b224f90386d`
 - **이미지 상태**: 편당 3장 총 6장. 사진 기준 **v2 개정**(2027-01-02 21:06 사용자 긴급 지시: 앞모습·옆모습·반측면 실사 한국인 허용)에 따라 **앞모습·옆모습·반측면 실사 한국인 5컷 + 뒷모습 1컷**으로 생성·전수 육안 검수(6/6 통과) 후 `assets/img/articles/20270102-life-raredisease-1~3.webp`·`20270102-life-ruralbasic-1~3.webp`(1344×756 WebP q82 · RGB 불투명 · EXIF 0)로 커밋. `image`/`images`/`imagesMain`/`imageAlt`/`imageCaption`/`imageMeta`/`imageNotice`에 고정 핀 jsDelivr URL로 연결. `museImageRequests` 6건 병기(네거티브 `distorted faces, uncanny expression, extra fingers, text, letters, numbers, logos, watermarks`).
 
 ## 1. 적용한 편집·사진 기준
@@ -125,6 +126,40 @@
 
 ## 8. CDN 검증
 
-(CDN 검증 결과는 아래 갱신 절에 기재)
+| 경로 | HTTP | SHA-256 일치 |
+|---|---|---|
+| jsdelivr@commit · assets/img/articles/20270102-life-raredisease-1.webp | 200 | 일치 |
+| jsdelivr@main · assets/img/articles/20270102-life-raredisease-1.webp | 200 | 일치 |
+| raw@commit · assets/img/articles/20270102-life-raredisease-1.webp | 200 | 일치 |
+| ghpages · assets/img/articles/20270102-life-raredisease-1.webp | 200 | 일치 |
+| jsdelivr@commit · assets/img/articles/20270102-life-raredisease-2.webp | 200 | 일치 |
+| jsdelivr@main · assets/img/articles/20270102-life-raredisease-2.webp | 200 | 일치 |
+| raw@commit · assets/img/articles/20270102-life-raredisease-2.webp | 200 | 일치 |
+| ghpages · assets/img/articles/20270102-life-raredisease-2.webp | 200 | 일치 |
+| jsdelivr@commit · assets/img/articles/20270102-life-raredisease-3.webp | 200 | 일치 |
+| jsdelivr@main · assets/img/articles/20270102-life-raredisease-3.webp | 200 | 일치 |
+| raw@commit · assets/img/articles/20270102-life-raredisease-3.webp | 200 | 일치 |
+| ghpages · assets/img/articles/20270102-life-raredisease-3.webp | 200 | 일치 |
+| jsdelivr@commit · assets/img/articles/20270102-life-ruralbasic-1.webp | 200 | 일치 |
+| jsdelivr@main · assets/img/articles/20270102-life-ruralbasic-1.webp | 200 | 일치 |
+| raw@commit · assets/img/articles/20270102-life-ruralbasic-1.webp | 200 | 일치 |
+| ghpages · assets/img/articles/20270102-life-ruralbasic-1.webp | 200 | 일치 |
+| jsdelivr@commit · assets/img/articles/20270102-life-ruralbasic-2.webp | 200 | 일치 |
+| jsdelivr@main · assets/img/articles/20270102-life-ruralbasic-2.webp | 200 | 일치 |
+| raw@commit · assets/img/articles/20270102-life-ruralbasic-2.webp | 200 | 일치 |
+| ghpages · assets/img/articles/20270102-life-ruralbasic-2.webp | 200 | 일치 |
+| jsdelivr@commit · assets/img/articles/20270102-life-ruralbasic-3.webp | 200 | 일치 |
+| jsdelivr@main · assets/img/articles/20270102-life-ruralbasic-3.webp | 200 | 일치 |
+| raw@commit · assets/img/articles/20270102-life-ruralbasic-3.webp | 200 | 일치 |
+| ghpages · assets/img/articles/20270102-life-ruralbasic-3.webp | 200 | 일치 |
+| jsdelivr@commit · data/dpick-lifestyle-v2-batch5-20270102.json | 200 | 일치 |
+| jsdelivr@main · data/dpick-lifestyle-v2-batch5-20270102.json | 200 | 일치 |
+| raw@commit · data/dpick-lifestyle-v2-batch5-20270102.json | 200 | 일치 |
+| ghpages · data/dpick-lifestyle-v2-batch5-20270102.json | 404 | 불일치 |
+| jsdelivr@commit · data/dpick-lifestyle-v2-batch5-20270102.md | 200 | 일치 |
+| jsdelivr@main · data/dpick-lifestyle-v2-batch5-20270102.md | 200 | 일치 |
+| raw@commit · data/dpick-lifestyle-v2-batch5-20270102.md | 200 | 일치 |
+| ghpages · data/dpick-lifestyle-v2-batch5-20270102.md | 404 | 불일치 |
 
+검증 시각 2027-01-02 21:15~21:18 KST. 4경로 × 8파일(이미지 6·JSON·MD) = 32/32 HTTP 200·SHA-256 일치. 이미지 경로는 이미지 커밋 `a0965f7a51edf1dbc411af3611a3bf5dbc8b3ba3` 핀, JSON·MD 경로는 JSON/MD 커밋 `053353b0520dc69dcb451804dab01b224f90386d` 핀 기준. GitHub Pages는 커밋 직후 반영 지연이 있어 약 30초 뒤 재확인해 일치 확인.
 
