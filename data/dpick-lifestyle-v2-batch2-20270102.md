@@ -112,11 +112,11 @@
 
 | 편 | 장 | 배치 | 컨셉(한국어) | 권장 경로 |
 |---|---|---|---|---|
-| 1편 | 1 | 대표 이미지(본문 최상단 히어로·카드 썸네일) | 겨울 아침 횡단보도에 선 청년의 뒷모습 — 아침 햇살 역광과 지나가는 행인들 (v2 사진 기준) | `assets/img/articles/20270102-life-youth-first-job-v2-hero.webp` |
+| 1편 | 1 | 대표 이미지(본문 최상단 히어로·카드 썸네일) | 아침 햇살 드는 사무실 건물 입구에서 환하게 웃는 첫 출근 청년 (v3 사진 기준) | `assets/img/articles/20270102-life-youth-first-job-v3-hero.webp` |
 | 1편 | 2 | 본문 ② '월 65만원은 Ⅰ유형 — Ⅱ유형은 비용과 서비스' 섹션 상단 | 겨울 햇살 원목 책상 위 계산기·빈 메모지·머그컵 정물 | `assets/img/articles/20270102-life-youth-first-job-2.webp` |
 | 1편 | 3 | 본문 ④ '65만원은 언제, 어떻게 들어오나' 섹션 상단 | 겨울 오전 창가 카페 테이블 위 빈 화면 스마트폰·라테·빈 노트 정물 | `assets/img/articles/20270102-life-youth-first-job-3.webp` |
 | 1편 | 4 | 본문 ⑤ 'Ⅰ유형이 안 되면 Ⅱ유형' 섹션 상단 | 맑은 겨울 오후 취업지원 기관 앞 텅 빈 광장과 긴 그림자 풍경 | `assets/img/articles/20270102-life-youth-first-job-4.webp` |
-| 2편 | 1 | 대표 이미지(본문 최상단 히어로·카드 썸네일) | 노을 지는 거실 창가에서 아기를 안고 서 있는 부부의 뒷모습 실루엣 (v2 사진 기준) | `assets/img/articles/20270102-life-maternity-benefit-v2-hero.webp` |
+| 2편 | 1 | 대표 이미지(본문 최상단 히어로·카드 썸네일) | 분홍빛 아기방에서 신생아를 안고 함께 웃는 부모의 앞모습 (v3 사진 기준) | `assets/img/articles/20270102-life-maternity-benefit-v3-hero.webp` |
 | 2편 | 2 | 본문 ① '30일 기준 225만원 — 90일이면 675만원' 섹션 상단 | 겨울 햇살 원목 식탁 위 계산기·빈 메모지·니트 담요 정물 | `assets/img/articles/20270102-life-maternity-benefit-2.webp` |
 | 2편 | 3 | 본문 ② '배우자 출산휴가·난임치료휴가도 올랐다' 섹션 상단 | 겨울 오전 병원 대기실 창가의 빈 의자와 탁자 위 흰 봉투 정물 | `assets/img/articles/20270102-life-maternity-benefit-3.webp` |
 | 2편 | 4 | 본문 ⑤ '신청 시기와 준비 서류' 섹션 상단 | 겨울 오후 상담 창구 카운터 위 서류 봉투와 빈 의자 정물 | `assets/img/articles/20270102-life-maternity-benefit-4.webp` |
@@ -221,3 +221,17 @@
 |---|---|---|---|---|---|---:|---|
 | 1편 | `20270102-life-youth-first-job-1.webp` (`legacyHeroImage` 보존) | `assets/img/articles/20270102-life-youth-first-job-v2-hero.webp` | 161,188 B | `c9d63326df3a0eff8a1977abbe2158d3a90ce1ea40f8fa19ff65ef5786ee023f` | 겨울 아침 횡단보도에 선 청년의 뒷모습 — 아침 햇살 역광과 지나가는 행인들 | 통과 (뒷모습·역광·실루엣, 정면 얼굴 0·글자/숫자/로고/워터마크 0) |
 | 2편 | `20270102-life-maternity-benefit-1.webp` (`legacyHeroImage` 보존) | `assets/img/articles/20270102-life-maternity-benefit-v2-hero.webp` | 43,554 B | `15ff4a216ab60c6d876d65f454e8768b726730ec9b626fea2375a527a27632f8` | 노을 지는 거실 창가에서 아기를 안고 서 있는 부부의 뒷모습 실루엣 | 통과 (뒷모습·역광·실루엣, 정면 얼굴 0·글자/숫자/로고/워터마크 0) |
+
+## 10. v3 대표컷(Hero) 교체 내역 — `photoStandard: "2027-01-03-v3"`
+
+- **배경**: 2027-01-02 21:11 KST `chris` 님 긴급 피드백에 따라 사진 기준 `v2`(뒷모습·노을·역광 실루엣 클리셰, 빈 테이블·창문·머그컵·하얀 태블릿 정물, 베이지 창가 반복)를 즉시 폐기하고, **제목만 봐도 0.5초 만에 주제가 보이는 사진 기준 `v3`**로 대표컷 6장을 전면 재제작했다. 글 주제와 직결되는 사물·공간·행동·자연스러운 한국인 앞/옆모습으로 구성하고, 6장을 나란히 놓았을 때 색감·구도·배경·시간대가 서로 확연히 다르게 보이도록 만들었다.
+- **이미지 커밋**: `bc08ffb05c097a76fbc4f3f6deccefcd503c3f8a` — `assets/img/articles/20270102-life-*-v3-hero.webp` 6장(이 배치 2장) 추가. `data/manifest.json` 무변경·라이브 `dpick.net` 무변경(스테이징 전용).
+- **고정 핀 CDN base**: `https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@bc08ffb05c097a76fbc4f3f6deccefcd503c3f8a`
+- **교체 필드(편별)**: `image`(hero) · `images[0]` · `imagesMain[0]` · `imageAlt[0]` · `imageMeta[0]`의 URL/alt/path/bytes/sha256을 새 v3 hero로 교체하고, `heroImage`(고정 핀 URL)·`heroImageV3` 객체를 추가했다. 직전 v2 hero URL은 각 기사 `legacyHeroImageV2`와 `legacyHeroImages` 배열(최초 정물 hero + v2 hero)에 보존했고, `photoStandard: "2027-01-03-v3"`를 최상위·기사에 병기했다. 최상위 `heroImageCommitSha`·`heroCdnBasePinned`·`heroV3Images`·`heroImageStatus`·`photoStandardHistory` 갱신, 기존 `heroV2Images`·`heroImageV2`·`legacyHeroImage`는 이력으로 유지.
+- **불변**: 나머지 본문 이미지 3장(2~4번), `museImageRequests`, 본문·출처·표·FAQ·`publishedAt` UTC.
+- **규격·검수**: 1344×756 RGB WebP q82 · EXIF 0 · 6장 전수 `read_file` 육안 검수 + 2배 확대 크롭 확인(자연스러운 한국인 앞/옆모습, 6편 색감·구도·배경·시간대 확연히 다름, 왜곡 얼굴 0, 왜곡 손가락 0, 판독 가능 가짜 한글·영문·숫자·로고·워터마크 0; 최초 생성분 중 1장은 신생아 손가락 6지 왜곡으로 재생성 후 통과).
+
+| 편 | 기존 v2 hero (`legacyHeroImageV2` 보존) | 새 v3 hero 파일 | 크기 | sha256 | 장면·구도 | 육안 검수 |
+|---|---|---|---|---|---|---:|
+| 1편 | `20270102-life-youth-first-job-v2-hero.webp` (`legacyHeroImageV2` 보존) | `assets/img/articles/20270102-life-youth-first-job-v3-hero.webp` | 83,064 B | `f4b8e4358534a2ba288875bfdab44d68e2d4eaa7dd9f8c42795b145299d14bce` | 아침 햇살 드는 사무실 건물 입구에서 환하게 웃는 첫 출근 청년 — 사무실 건물 유리 출입구, 첫 출근 청년 앞모습 | 통과 (자연스러운 앞모습·손 정상, 배경 출입구 판독 가능 글자 0) |
+| 2편 | `20270102-life-maternity-benefit-v2-hero.webp` (`legacyHeroImageV2` 보존) | `assets/img/articles/20270102-life-maternity-benefit-v3-hero.webp` | 88,476 B | `2d9a71a15bc747dd3209eb14568c830d2bac07ff9ab03c662fe69a6d1f27ccf6` | 분홍빛 아기방에서 신생아를 안고 함께 웃는 부모의 앞모습 — 분홍 아기방, 신생아를 안고 함께 웃는 부모 앞모습 | 통과 (부모·아기 얼굴 자연스러움, 신생아 손 5지·엄마 손 정상, 판독 가능 글자 0) |

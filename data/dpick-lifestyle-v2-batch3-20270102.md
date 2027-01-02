@@ -94,11 +94,11 @@
 
 | 편 | 장 | 배치 | 컨셉(한국어) | 권장 경로 |
 |---|---|---|---|---|
-| 1편 | 1 | 대표 이미지(본문 최상단 히어로·카드 썸네일) | 아침 햇살이 쏟아지는 도서관 로비를 걷는 여성의 뒷모습 — 긴 빛줄기 (v2 사진 기준) | `assets/img/articles/20270102-life-pad-v2-hero.webp` |
+| 1편 | 1 | 대표 이미지(본문 최상단 히어로·카드 썸네일) | 민트색 타일 벽에 걸린 무료 생리대 비치함에서 생리대를 꺼내는 손 (v3 사진 기준) | `assets/img/articles/20270102-life-pad-v3-hero.webp` |
 | 1편 | 2 | 본문 ① '2월부터 전국으로' 섹션 상단 | 겨울 오전 햇살이 드는 주민자치센터(행정복지센터) 출입구. 유리문과 밝은 나무 복도, 창밖의 앙상한 겨울 나무, 바닥에 길게 … | `assets/img/articles/20270102-life-pad-2.webp` |
 | 1편 | 3 | 본문 ③ '지급기 위치와 재고는 누리집에서 확인' 섹션 상단 | 겨울 오후 햇살이 비치는 공공도서관 창가 책상. 스마트폰이 받침대에 기대어 화면이 빈 흰색으로 켜져 있고, 옆에 스테인리스 텀… | `assets/img/articles/20270102-life-pad-3.webp` |
 | 1편 | 4 | 본문 ⑤ '이용할 때 주의할 점' 섹션 상단 | 맑은 겨울 오후, 햇살 드는 공공도서관 출입구 바깥 풍경. 유리문 앞 빈 나무 벤치와 맑은 하늘, 앙상한 나뭇가지, 바닥에 길… | `assets/img/articles/20270102-life-pad-4.webp` |
-| 2편 | 1 | 대표 이미지(본문 최상단 히어로·카드 썸네일) | 노을 지는 겨울 바닷가 산책로를 여행 가방을 끌고 걷는 뒷모습 — 구름과 파도 대비 (v2 사진 기준) | `assets/img/articles/20270102-life-vacation-v2-hero.webp` |
+| 2편 | 1 | 대표 이미지(본문 최상단 히어로·카드 썸네일) | 푸른 초록 풍경이 흐르는 기차 창가에 앉아 설레는 여행자 (v3 사진 기준) | `assets/img/articles/20270102-life-vacation-v3-hero.webp` |
 | 2편 | 2 | 본문 ① '이름도 대상도 바뀐다' 섹션 상단 | 동네 작은 가게(소상공인) 카운터, 따뜻한 겨울 오전 햇살. 카운터 위 계산기와 빈 메모지, 머그컵, 뒤편 창밖으로 보이는 조… | `assets/img/articles/20270102-life-vacation-2.webp` |
 | 2편 | 3 | 본문 ② '20·10·10, 40만 원 포인트' 섹션 아래 | 겨울 오후 햇살이 드는 원목 식탁 위. 화면이 빈 흰색인 스마트폰, 머그컵, 글자 없는 접힌 종이 지도, 작은 여행 가방의 핸… | `assets/img/articles/20270102-life-vacation-3.webp` |
 | 2편 | 4 | 본문 ④ '예산은 220억 원' 섹션 상단 | 겨울 오후, 눈이 살짝 덮인 산과 잔잔한 호수를 지나는 기차 창가 풍경. 창턱에 놓인 스테인리스 텀블러, 맑은 하늘과 부드러운… | `assets/img/articles/20270102-life-vacation-4.webp` |
@@ -201,3 +201,17 @@
 |---|---|---|---|---|---|---:|---|
 | 1편 | `20270102-life-pad-1.webp` (`legacyHeroImage` 보존) | `assets/img/articles/20270102-life-pad-v2-hero.webp` | 112,440 B | `14be3065a673d903f5d076645fa6eedc3218b39e4c7175ca07ceb456ae9a6c51` | 아침 햇살이 쏟아지는 도서관 로비를 걷는 여성의 뒷모습 — 긴 빛줄기 | 통과 (뒷모습·역광·실루엣, 정면 얼굴 0·글자/숫자/로고/워터마크 0) |
 | 2편 | `20270102-life-vacation-1.webp` (`legacyHeroImage` 보존) | `assets/img/articles/20270102-life-vacation-v2-hero.webp` | 96,572 B | `10bd8ace16ca90a58082d54793f0df68c19bd3a68d0f17da55877183508452cc` | 노을 지는 겨울 바닷가 산책로를 여행 가방을 끌고 걷는 뒷모습 — 구름과 파도 대비 | 통과 (뒷모습·역광·실루엣, 정면 얼굴 0·글자/숫자/로고/워터마크 0) |
+
+## 11. v3 대표컷(Hero) 교체 내역 — `photoStandard: "2027-01-03-v3"`
+
+- **배경**: 2027-01-02 21:11 KST `chris` 님 긴급 피드백에 따라 사진 기준 `v2`(뒷모습·노을·역광 실루엣 클리셰, 빈 테이블·창문·머그컵·하얀 태블릿 정물, 베이지 창가 반복)를 즉시 폐기하고, **제목만 봐도 0.5초 만에 주제가 보이는 사진 기준 `v3`**로 대표컷 6장을 전면 재제작했다. 글 주제와 직결되는 사물·공간·행동·자연스러운 한국인 앞/옆모습으로 구성하고, 6장을 나란히 놓았을 때 색감·구도·배경·시간대가 서로 확연히 다르게 보이도록 만들었다.
+- **이미지 커밋**: `bc08ffb05c097a76fbc4f3f6deccefcd503c3f8a` — `assets/img/articles/20270102-life-*-v3-hero.webp` 6장(이 배치 2장) 추가. `data/manifest.json` 무변경·라이브 `dpick.net` 무변경(스테이징 전용).
+- **고정 핀 CDN base**: `https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@bc08ffb05c097a76fbc4f3f6deccefcd503c3f8a`
+- **교체 필드(편별)**: `image`(hero) · `images[0]` · `imagesMain[0]` · `imageAlt[0]` · `imageMeta[0]`의 URL/alt/path/bytes/sha256을 새 v3 hero로 교체하고, `heroImage`(고정 핀 URL)·`heroImageV3` 객체를 추가했다. 직전 v2 hero URL은 각 기사 `legacyHeroImageV2`와 `legacyHeroImages` 배열(최초 정물 hero + v2 hero)에 보존했고, `photoStandard: "2027-01-03-v3"`를 최상위·기사에 병기했다. 최상위 `heroImageCommitSha`·`heroCdnBasePinned`·`heroV3Images`·`heroImageStatus`·`photoStandardHistory` 갱신, 기존 `heroV2Images`·`heroImageV2`·`legacyHeroImage`는 이력으로 유지.
+- **불변**: 나머지 본문 이미지 3장(2~4번), `museImageRequests`, 본문·출처·표·FAQ·`publishedAt` UTC.
+- **규격·검수**: 1344×756 RGB WebP q82 · EXIF 0 · 6장 전수 `read_file` 육안 검수 + 2배 확대 크롭 확인(자연스러운 한국인 앞/옆모습, 6편 색감·구도·배경·시간대 확연히 다름, 왜곡 얼굴 0, 왜곡 손가락 0, 판독 가능 가짜 한글·영문·숫자·로고·워터마크 0; 최초 생성분 중 1장은 신생아 손가락 6지 왜곡으로 재생성 후 통과).
+
+| 편 | 기존 v2 hero (`legacyHeroImageV2` 보존) | 새 v3 hero 파일 | 크기 | sha256 | 장면·구도 | 육안 검수 |
+|---|---|---|---|---|---|---:|
+| 1편 | `20270102-life-pad-v2-hero.webp` (`legacyHeroImageV2` 보존) | `assets/img/articles/20270102-life-pad-v3-hero.webp` | 34,350 B | `f4a43e35b5906b92e3965525c52a07cc2f560bc1604e5b45ff3034a0240e778a` | 민트색 타일 벽에 걸린 무료 생리대 비치함에서 생리대를 꺼내는 손 — 공공시설 민트 타일 화장실, 무료 생리대 비치함에서 꺼내는 손 | 통과 (손가락 정상, 포장·비치함 판독 가능 글자·로고·워터마크 0, 도서관·해외 풍경 아님) |
+| 2편 | `20270102-life-vacation-v2-hero.webp` (`legacyHeroImageV2` 보존) | `assets/img/articles/20270102-life-vacation-v3-hero.webp` | 98,448 B | `eaf1e48cf44f14ee00c35b83a138ec70f844c815aa1f983a1d3efe7ccd158c58` | 푸른 초록 풍경이 흐르는 기차 창가에 앉아 설레는 여행자 — 고속열차 실내, 창밖 초록 들판을 바라보며 웃는 여행자 옆모습 | 통과 (자연스러운 옆모습·손 정상, 창밖·차내 판독 가능 글자·로고 0) |

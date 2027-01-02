@@ -91,11 +91,11 @@
 
 | 편 | 장 | 배치 | 컨셉(한국어) | 권장 경로 |
 |---|---|---|---|---|
-| 1편 | 1 | 대표 이미지(본문 최상단 히어로·카드 썸네일) | 햇살 드는 민원실 로비에 선 사람의 뒷모습 — 유리창 역광과 긴 그림자 (v2 사진 기준) | `assets/img/articles/20270102-life-110-hotline-v2-hero.webp` |
+| 1편 | 1 | 대표 이미지(본문 최상단 히어로·카드 썸네일) | 헤드셋을 쓰고 밝게 안내하는 민원 상담원 — 밝은 상담 콜센터의 옆모습 (v3 사진 기준) | `assets/img/articles/20270102-life-110-hotline-v3-hero.webp` |
 | 1편 | 2 | 본문 ② '110에 묶이는 15개 기관' 섹션 상단 | 맑은 겨울 오전, 유리와 밝은 석재의 정부청사 로비 — 사람 없는 안내 데스크와 빈 대기 의자, 긴 그림자 | `assets/img/articles/20270102-life-110-hotline-2.webp` |
 | 1편 | 3 | 본문 ③ '무료·365일 24시간' 섹션 상단 | 따뜻한 겨울 오후 햇살 드는 원목 책상 — 빈 화면 스마트폰·머그컵·글씨 없는 노트·작은 화분 정물 (v1.0 장면 유지) | `assets/img/articles/20270102-life-110-hotline-3.webp` |
 | 1편 | 4 | 본문 ⑤ '이럴 때 110이 시간을 아껴 준다' 섹션 상단 | 겨울 아침 공항 대합실 유리창 앞 선반 위 빈 화면 스마트폰과 창밖 활주로의 여객기 — 사람 없음 | `assets/img/articles/20270102-life-110-hotline-4.webp` |
-| 2편 | 1 | 대표 이미지(본문 최상단 히어로·카드 썸네일) | 노을 지는 공원 산책로에서 휠체어를 밀며 걷는 뒷모습 — 역광과 긴 그림자 (v2 사진 기준) | `assets/img/articles/20270102-life-activity-support-v2-hero.webp` |
+| 2편 | 1 | 대표 이미지(본문 최상단 히어로·카드 썸네일) | 푸른 낮 공원 산책로에서 휠체어를 밀며 나란히 걷는 활동지원사와 이용자 (v3 사진 기준) | `assets/img/articles/20270102-life-activity-support-v3-hero.webp` |
 | 2편 | 2 | 본문 ① '활동보조 시간당 17,960원' 표 아래 | 겨울 오후 햇살 드는 원목 책상 — 숫자 표시 없는 계산기·빈 메모지·볼펜·따뜻한 차 한 잔 정물 (v1.0 장면 유지) | `assets/img/articles/20270102-life-activity-support-2.webp` |
 | 2편 | 3 | 본문 ② '월 한도액 15개 구간' 표 위 | 햇살 드는 복지관 상담 창구 — 글자 없는 서류와 펜이 놓인 데스크, 뒤편 빈 의자와 빈 휠체어(사람 없음) | `assets/img/articles/20270102-life-activity-support-3.webp` |
 | 2편 | 4 | 본문 ④ '누가 신청하나' 섹션 상단 | 맑은 겨울 오후 눈이 살짝 남은 공원 산책로 — 길가에 멈춰 선 빈 휠체어와 긴 그림자, 파란 하늘 | `assets/img/articles/20270102-life-activity-support-4.webp` |
@@ -190,3 +190,17 @@
 |---|---|---|---|---|---|---:|---|
 | 1편 | `20270102-life-110-hotline-1.webp` (`legacyHeroImage` 보존) | `assets/img/articles/20270102-life-110-hotline-v2-hero.webp` | 93,896 B | `7b6140b46211b3a50658b52471634a7c6f44dd86a2abf1f5d2753b89e6f51ac2` | 햇살 드는 민원실 로비에 선 사람의 뒷모습 — 유리창 역광과 긴 그림자 | 통과 (뒷모습·역광·실루엣, 정면 얼굴 0·글자/숫자/로고/워터마크 0) |
 | 2편 | `20270102-life-activity-support-1.webp` (`legacyHeroImage` 보존) | `assets/img/articles/20270102-life-activity-support-v2-hero.webp` | 266,192 B | `e9af65bc0466d2175d39b60b295d390726f3cba78b4e3a8ce96aea282358140d` | 노을 지는 공원 산책로에서 휠체어를 밀며 걷는 뒷모습 — 역광과 긴 그림자 | 통과 (뒷모습·역광·실루엣, 정면 얼굴 0·글자/숫자/로고/워터마크 0) |
+
+## 11. v3 대표컷(Hero) 교체 내역 — `photoStandard: "2027-01-03-v3"`
+
+- **배경**: 2027-01-02 21:11 KST `chris` 님 긴급 피드백에 따라 사진 기준 `v2`(뒷모습·노을·역광 실루엣 클리셰, 빈 테이블·창문·머그컵·하얀 태블릿 정물, 베이지 창가 반복)를 즉시 폐기하고, **제목만 봐도 0.5초 만에 주제가 보이는 사진 기준 `v3`**로 대표컷 6장을 전면 재제작했다. 글 주제와 직결되는 사물·공간·행동·자연스러운 한국인 앞/옆모습으로 구성하고, 6장을 나란히 놓았을 때 색감·구도·배경·시간대가 서로 확연히 다르게 보이도록 만들었다.
+- **이미지 커밋**: `bc08ffb05c097a76fbc4f3f6deccefcd503c3f8a` — `assets/img/articles/20270102-life-*-v3-hero.webp` 6장(이 배치 2장) 추가. `data/manifest.json` 무변경·라이브 `dpick.net` 무변경(스테이징 전용).
+- **고정 핀 CDN base**: `https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@bc08ffb05c097a76fbc4f3f6deccefcd503c3f8a`
+- **교체 필드(편별)**: `image`(hero) · `images[0]` · `imagesMain[0]` · `imageAlt[0]` · `imageMeta[0]`의 URL/alt/path/bytes/sha256을 새 v3 hero로 교체하고, `heroImage`(고정 핀 URL)·`heroImageV3` 객체를 추가했다. 직전 v2 hero URL은 각 기사 `legacyHeroImageV2`와 `legacyHeroImages` 배열(최초 정물 hero + v2 hero)에 보존했고, `photoStandard: "2027-01-03-v3"`를 최상위·기사에 병기했다. 최상위 `heroImageCommitSha`·`heroCdnBasePinned`·`heroV3Images`·`heroImageStatus`·`photoStandardHistory` 갱신, 기존 `heroV2Images`·`heroImageV2`·`legacyHeroImage`는 이력으로 유지.
+- **불변**: 나머지 본문 이미지 3장(2~4번), `museImageRequests`, 본문·출처·표·FAQ·`publishedAt` UTC.
+- **규격·검수**: 1344×756 RGB WebP q82 · EXIF 0 · 6장 전수 `read_file` 육안 검수 + 2배 확대 크롭 확인(자연스러운 한국인 앞/옆모습, 6편 색감·구도·배경·시간대 확연히 다름, 왜곡 얼굴 0, 왜곡 손가락 0, 판독 가능 가짜 한글·영문·숫자·로고·워터마크 0; 최초 생성분 중 1장은 신생아 손가락 6지 왜곡으로 재생성 후 통과).
+
+| 편 | 기존 v2 hero (`legacyHeroImageV2` 보존) | 새 v3 hero 파일 | 크기 | sha256 | 장면·구도 | 육안 검수 |
+|---|---|---|---|---|---|---:|
+| 1편 | `20270102-life-110-hotline-v2-hero.webp` (`legacyHeroImageV2` 보존) | `assets/img/articles/20270102-life-110-hotline-v3-hero.webp` | 62,638 B | `7d2fb0394c48d7bae861d0e7a6aa5ebfbc1bb7703c64e7359ac4e1de42bf055f` | 헤드셋을 쓰고 밝게 안내하는 민원 상담원 — 밝은 상담 콜센터의 옆모습 — 상담 콜센터 실내, 헤드셋 상담원 옆모습·안내 손짓 | 통과 (자연스러운 옆모습·왼손 5지 정상, 모니터·배경 판독 가능 글자 0) |
+| 2편 | `20270102-life-activity-support-v2-hero.webp` (`legacyHeroImageV2` 보존) | `assets/img/articles/20270102-life-activity-support-v3-hero.webp` | 281,286 B | `c46605f3b2db9e5e4b9f707be08ca4e1f4782e7c8d5b68710bed551e8cd6635f` | 푸른 낮 공원 산책로에서 휠체어를 밀며 나란히 걷는 활동지원사와 이용자 — 공원 산책로, 휠체어 이용자와 활동지원사 나란히 걷는 현장 | 통과 (두 사람 자연스러운 얼굴·손, 휠체어 구조 정상, 판독 가능 글자·로고 0) |
