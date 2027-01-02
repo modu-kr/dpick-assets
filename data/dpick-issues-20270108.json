@@ -1,0 +1,2135 @@
+{
+ "schema": "dpick-original-issues/v1",
+ "date": "2027-01-08",
+ "site": "https://dpick.net",
+ "kind": "dpick-original-issues",
+ "brand": "디픽매거진",
+ "count": 10,
+ "editorialStandard": {
+  "name": "디픽매거진 새 편집 표준 v2 (2027-01-01 확정)",
+  "rules": [
+   "짧고 강한 제목 + 강조 1단어(titleEmphasis) + 2~3줄 핵심 리드(lead)",
+   "섹션 4개 · 모바일 2~3줄 짧은 문단(글자 벽 금지) · 체크리스트 3줄",
+   "비교표 1개(3열, 4~6행) · FAQ 4문항 · points/highlights 병기(각 4개)",
+   "100% 1차 공식 출처(korea.kr) HTTP 200 확인 · 언론사 인용 0건 · 제휴 링크 없음",
+   "실사풍 AI 연출 이미지 2장(1344×756 WebP q82, 인물·얼굴·손·문자·로고 0건) + museImageRequests 병기",
+   "publishedAt UTC 표기, generatedAtKst는 커밋 이전 시각, data/manifest.json 무변경"
+  ]
+ },
+ "generatedAtKst": "2027-01-02 20:46 KST",
+ "author": "디픽넷 편집팀",
+ "aiAssisted": true,
+ "checkedAt": "2027-01-02",
+ "checkedAtKst": "2027-01-02T20:46:48+09:00",
+ "publishedAt": "2027-01-07T23:30:00Z",
+ "publishedAtKst": "2027-01-08 08:30 KST",
+ "revision": "v2 (2027-01-02) — 디픽매거진 2027 새 편집 표준 v2 + 새 사진 기준 v2 적용 신규 10건: 짧은 제목·강조 1단어·2~3줄 리드·섹션 4개·비교표 1개(3열)·체크리스트 3줄·FAQ 4문항·points/highlights 병기·museImageRequests 20건 병기. 사진은 빈 방·빈 책상 정물 대신 인물 뒷모습·옆모습 실루엣, 역광, 시장·거리·음식 클로즈업, 겨울·야경 대비의 에디토리얼 실사 20장(1344×756 WebP q82·EXIF 0·가짜 글자/로고/워터마크 0). 2027-01-08 주제 10건은 농촌진흥청(배추 깨씨무늬·반려견 진짜 나이), 식약처(축산물 위생규칙), 복지부(대장암 등 치료제 급여 확대), 고용부(산재보험료율 1.47%), 농식품부(농업법인 과세특례·면세유), 산림청(2027 산림정책), 중기부(중소기업실태조사), 국가유산청(경복궁 AI 해설), 문체부(무장애 관광 표준조례안). data/manifest.json 및 dpick.net 라이브 무변경(스테이징 전용).",
+ "imageCommitSha": "121b77a801051d9be0a4e0fc14f290092f6bffda",
+ "cdnBasePinned": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@121b77a801051d9be0a4e0fc14f290092f6bffda",
+ "cdnBaseMain": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main",
+ "imageCaption": "본 이미지는 이해를 돕기 위한 AI 생성 연출 이미지입니다.",
+ "imageNotice": "본 이미지는 이해를 돕기 위한 참고용 AI 생성 연출 이미지입니다.",
+ "issues": [
+  {
+   "id": "dpick-issue-20270108-01",
+   "kind": "original",
+   "badge": "디픽매거진",
+   "category": "소비자안전·식품",
+   "title": "\"배추 검은 점, 도려내지 마세요\"…농진청, 깨씨무늬는 병해충 아니다",
+   "titleEmphasis": "깨씨무늬",
+   "lead": [
+    "겨울 배추 잎맥에 깨알 같은 검은 점이 보여도 버리지 않아도 됩니다.",
+    "농촌진흥청은 병원균·해충이 아닌 생리장해 \"깨씨무늬\"라며 그대로 먹거나 김치를 담가도 문제없다고 밝혔어요.",
+    "다만 잎이 물러지거나 곰팡이·이상한 냄새가 나면 변질일 수 있어 먹지 말아야 해요."
+   ],
+   "summary": "농촌진흥청이 배추 잎맥 주변에 깨알을 뿌린 듯 생기는 검은 반점 \"깨씨무늬\"는 병원균이나 해충과 무관한 생리장해라고 밝혔다. 질소 양분 균형이 깨질 때 나타나며 도려낼 필요 없이 그대로 먹거나 김치를 담가도 문제없다. 다만 증상이 심하면 저장성이 떨어질 수 있어 신선할 때 먹어야 한다.",
+   "metaDescription": "배추 검은 점 \"깨씨무늬\"는 병해충이 아닌 질소 양분 불균형 생리장해입니다. 도려낼 필요 없이 먹어도 되고 김치도 OK. 변질된 배추와 구분하는 법까지 정리했습니다.",
+   "keywords": [
+    "배추 깨씨무늬",
+    "배추 검은 점",
+    "배추 생리장해",
+    "김치 배추",
+    "농촌진흥청",
+    "배추 보관",
+    "질소 비료",
+    "겨울 배추"
+   ],
+   "hook": [
+    "겨울 배추 잎맥에 깨알 같은 검은 점이 생겼다면, 도려낼 필요 없이 그대로 먹어도 됩니다.",
+    "농촌진흥청은 병원균·해충과 무관한 생리장해 \"깨씨무늬\"라며 김치를 담가도 문제없다고 밝혔어요."
+   ],
+   "points": [
+    "농촌진흥청은 배춧잎 가운데 굵고 흰 잎맥을 중심으로 깨알을 흩뿌린 듯 나타나는 검은 반점을 \"깨씨무늬\"라고 설명했다",
+    "깨씨무늬는 배추가 자라는 동안 양분 균형이 깨질 때 생기는 생리장해로, 병원균이나 해충과는 관련이 없다",
+    "도려낼 필요 없이 그대로 먹거나 김치를 담가도 전혀 문제없다. 다만 증상이 심하면 저장성이 떨어질 수 있어 신선할 때 먹는 것이 좋다",
+    "잎이 물러졌거나 곰팡이가 보이고 평소와 다른 냄새가 나면 변질일 수 있으므로 먹지 않아야 한다"
+   ],
+   "highlights": [
+    "배추 검은 점 \"깨씨무늬\"는 병해충이 아닌 생리장해.",
+    "도려낼 필요 없이 그대로 먹거나 김치를 담가도 OK.",
+    "심하면 저장성이 떨어져 오래 두지 말고 빨리 먹기.",
+    "잎이 물러지고 냄새가 나면 변질…먹지 않기."
+   ],
+   "table": {
+    "title": "배추 검은 점, 깨씨무늬와 변질 구분법",
+    "columns": [
+     "구분",
+     "깨씨무늬(정상)",
+     "변질(주의)"
+    ],
+    "rows": [
+     [
+      "원인",
+      "질소 양분 불균형 생리장해",
+      "세균·곰팡이 등 부패"
+     ],
+     [
+      "모양",
+      "흰 잎맥 주변 깨알 같은 작은 점",
+      "잎이 물러지고 검게 번짐"
+     ],
+     [
+      "냄새",
+      "배추 고유 냄새",
+      "평소와 다른 불쾌한 냄새"
+     ],
+     [
+      "먹어도 되나",
+      "도려낼 필요 없음, 김치 OK",
+      "먹지 말 것"
+     ],
+     [
+      "보관",
+      "심하면 저장성↓, 빨리 먹기",
+      "분리해 폐기"
+     ]
+    ],
+    "note": "농촌진흥청 「배추 검은 점 \"깨씨무늬\", 안심하고 드셔도 됩니다」(2026-12-31) 기준. 개인별 소화·보관 상태에 따라 다를 수 있습니다."
+   },
+   "checklist": [
+    "흰 잎맥 주변 점이 작고 깨알처럼 흩어져 있는지 보기",
+    "손으로 만져 잎이 단단하고 물러지지 않았는지 확인하기",
+    "증상이 심한 배추는 오래 두지 말고 김치나 겉절이로 빨리 먹기"
+   ],
+   "faq": [
+    {
+     "q": "깨씨무늬 배추, 먹어도 되나요?",
+     "a": "네. 병원균·해충과 무관한 생리장해라 도려낼 필요 없이 그대로 먹거나 김치를 담가도 됩니다."
+    },
+    {
+     "q": "왜 생기나요?",
+     "a": "배추가 속을 채우는 결구기에 질소 비료가 한꺼번에 많이 주어지거나, 반대로 질소가 부족할 때 양분 균형이 깨지며 생깁니다."
+    },
+    {
+     "q": "모든 검은 점이 깨씨무늬인가요?",
+     "a": "아닙니다. 잎이 물러졌거나 곰팡이가 보이고 평소와 다른 냄새가 나면 변질일 수 있으니 먹지 말아야 합니다."
+    },
+    {
+     "q": "보관은 어떻게 하나요?",
+     "a": "깨씨무늬가 심하면 저장성이 떨어질 수 있으므로 오래 보관하기보다 신선할 때 먹는 것이 좋습니다."
+    }
+   ],
+   "body": [
+    {
+     "heading": "흰 잎맥에 깨알 뿌린 듯…이름은 깨씨무늬",
+     "paragraphs": [
+      "겨울철 배추를 사다 놓고 펼쳐 보면, 흰 잎맥 주변에 작은 검은 점이 콕콕 박혀 있을 때가 있습니다.",
+      "깨알을 흩뿌린 것처럼 보인다고 해서 이름이 \"깨씨무늬\"입니다. 노란 속잎이나 초록 잎에 나타나기도 해요.",
+      "배추 소비가 늘어나는 겨울에는 이 검은 점 때문에 품질 이상이나 벌레 피해를 걱정하는 문의가 이어집니다.",
+      "농촌진흥청은 소비자 불안을 줄이기 위해 깨씨무늬의 원인과 특징을 알기 쉽게 안내했습니다.",
+      "특히 김장철이 지나고 배추를 겉절이나 국거리로 자주 손질하는 겨울에 이런 문의가 많습니다."
+     ]
+    },
+    {
+     "heading": "원인은 질소 양분 불균형…벌레·균 아니다",
+     "paragraphs": [
+      "농촌진흥청은 깨씨무늬가 병원균이나 해충과는 관련이 없다고 밝혔습니다.",
+      "배추는 뿌리로 흡수한 질산태 질소를 아미노산으로 바꿔 쓰는데, 잎이 겹치며 속이 차는 결구기에는 햇빛이 닿지 않는 어린 속잎에서 이 과정이 느려져요.",
+      "이때 질소 비료를 한꺼번에 많이 주면 쓰이지 못한 질산태 질소가 잎자루에 쌓이며 검은 점이 생길 수 있습니다.",
+      "반대로 결구 후기에 질소가 부족해도 겉잎의 양분이 어린 속잎으로 옮겨가며 깨씨무늬가 나타납니다."
+     ]
+    },
+    {
+     "heading": "도려내지 않아도 된다…단 심하면 빨리 먹어야",
+     "paragraphs": [
+      "그래서 깨씨무늬가 있는 부분은 도려낼 필요 없이 그대로 먹어도 됩니다. 김치를 담가도 아무 문제가 없어요.",
+      "국립원예특작과학원 장윤아 과장은 \"깨씨무늬가 나타났다고 해서 독성물질이 생기거나 영양적 가치가 크게 떨어지는 것은 아니\"라고 설명했습니다.",
+      "다만 증상이 심한 배추는 저장성이 떨어질 수 있습니다. 오래 두고 먹기보다 신선할 때 먹는 편이 좋아요.",
+      "김장용으로 많이 샀다면, 깨씨무늬가 심한 배추부터 먼저 손질해 김치나 겉절이로 쓰면 됩니다."
+     ]
+    },
+    {
+     "heading": "물러지고 냄새 나면 변질…이렇게 구분하세요",
+     "paragraphs": [
+      "배추에 생기는 검은 점이 모두 깨씨무늬는 아닙니다. 손질할 때 점 주변 상태를 함께 봐야 합니다.",
+      "잎이 물러졌거나 곰팡이가 보이고, 평소와 다른 냄새가 난다면 변질됐을 수 있어 먹지 않는 것이 좋습니다.",
+      "깨씨무늬는 잎맥을 따라 작고 촘촘히 흩어져 있고, 잎 자체는 단단한 경우가 많아요.",
+      "이번 안내는 농촌진흥청 보도자료를 바탕으로 정리했으며, 자세한 내용은 농촌진흥청 배포 자료에서 확인할 수 있습니다."
+     ]
+    }
+   ],
+   "imageAlt": [
+    "새벽 전통시장에서 배추 좌판을 바라보는 겨울 외투 입은 사람의 뒷모습",
+    "흰 잎맥을 따라 깨알 같은 검은 점이 박힌 배추 잎의 근접 촬영"
+   ],
+   "imagePrompts": [
+    "Back-view silhouette of a shopper in a thick dark winter coat standing at a bustling traditional market alley at dawn, crates of fresh napa cabbages piled in the foreground, steam rising from a street food stall, warm hanging lanterns glowing against the deep blue cold morning, frosty breath in the air Editorial photojournalism, 35mm full-frame DSLR, natural light, shallow depth of field, cinematic contrast, backlit rim light, rich texture, horizontal 16:9 composition, no visible face, no identifiable person, no distorted hands, no text, no letters, no numbers, no signage, no price tags, no labels, no logos, no brand marks, no emblems, no watermark.",
+    "Extreme close-up of frost-dusted napa cabbage leaves with tiny black pepper-like specks scattered along the thick white ribs, cold blue winter morning light, shallow depth of field, blurred wooden market crates in the background, crisp natural texture Editorial photojournalism, 35mm full-frame DSLR, natural light, shallow depth of field, cinematic contrast, backlit rim light, rich texture, horizontal 16:9 composition, no visible face, no identifiable person, no distorted hands, no text, no letters, no numbers, no signage, no price tags, no labels, no logos, no brand marks, no emblems, no watermark."
+   ],
+   "museImageRequests": [
+    {
+     "slot": 1,
+     "role": "hero",
+     "placement": "대표 이미지(본문 최상단 히어로·카드 썸네일)",
+     "width": 1344,
+     "height": 756,
+     "ratio": "16:9",
+     "format": "WebP q82, RGB 불투명, EXIF 제거",
+     "suggestedPath": "assets/img/dpick-issue-20270108-01-1.webp",
+     "descriptionKo": "새벽 전통시장에서 배추 좌판을 바라보는 겨울 외투 입은 사람의 뒷모습과 김이 오르는 노점",
+     "promptEn": "Back-view silhouette of a shopper in a thick dark winter coat standing at a bustling traditional market alley at dawn, crates of fresh napa cabbages piled in the foreground, steam rising from a street food stall, warm hanging lanterns glowing against the deep blue cold morning, frosty breath in the air",
+     "negativePromptEn": "visible faces, close-up face, identifiable person, distorted hands, extra fingers, text, letters, numbers, logos, watermarks, brand marks, signage, price tags, cartoon, illustration, 3D render, blurry, low resolution, oversaturated, empty still life, flat lighting",
+     "alt": "새벽 전통시장에서 배추 좌판을 바라보는 겨울 외투 입은 사람의 뒷모습",
+     "caption": "겨울 배추와 깨씨무늬 (AI 생성 연출 이미지, 실제 시장과 무관)"
+    },
+    {
+     "slot": 2,
+     "role": "section",
+     "placement": "본문 ① ＂흰 잎맥에 깨알 뿌린 듯＂ 섹션 상단",
+     "width": 1344,
+     "height": 756,
+     "ratio": "16:9",
+     "format": "WebP q82, RGB 불투명, EXIF 제거",
+     "suggestedPath": "assets/img/dpick-issue-20270108-01-2.webp",
+     "descriptionKo": "흰 잎맥을 따라 깨알 같은 검은 점이 박힌 서리 덮인 배추 잎 근접",
+     "promptEn": "Extreme close-up of frost-dusted napa cabbage leaves with tiny black pepper-like specks scattered along the thick white ribs, cold blue winter morning light, shallow depth of field, blurred wooden market crates in the background, crisp natural texture",
+     "negativePromptEn": "visible faces, close-up face, identifiable person, distorted hands, extra fingers, text, letters, numbers, logos, watermarks, brand marks, signage, price tags, cartoon, illustration, 3D render, blurry, low resolution, oversaturated, empty still life, flat lighting",
+     "alt": "흰 잎맥을 따라 깨알 같은 검은 점이 박힌 배추 잎의 근접 촬영",
+     "caption": "깨씨무늬 증상 예시 (AI 생성 연출 이미지)"
+    }
+   ],
+   "readMinutes": 3,
+   "publishedAt": "2027-01-07T23:30:00Z",
+   "publishedAtKst": "2027-01-08 08:30 KST",
+   "author": "디픽넷 편집팀",
+   "byline": "디픽넷 편집팀",
+   "aiAssisted": true,
+   "checkedAt": "2027-01-02",
+   "checkedAtKst": "2027-01-02T20:46:48+09:00",
+   "disclosure": "이 글은 농촌진흥청 공개 보도자료를 바탕으로 디픽넷 편집팀이 정리한 참고용 정보입니다. 특정 상품 추천·제휴 링크 없음. 이 글에는 제휴 링크가 포함되지 않았습니다.",
+   "editorialNote": "디픽매거진 소비자안전·식품. 작성: 디픽넷 편집팀. 2027년 1월 2일 확인한 농촌진흥청 「배추 검은 점 ‘깨씨무늬’, 안심하고 드셔도 됩니다」(2026-12-31)을 근거로 정리했습니다.",
+   "sources": [
+    "농촌진흥청 「배추 검은 점 ‘깨씨무늬’, 안심하고 드셔도 됩니다」(2026-12-31)"
+   ],
+   "sourceLinks": [
+    {
+     "org": "농촌진흥청",
+     "title": "배추 검은 점 ‘깨씨무늬’, 안심하고 드셔도 됩니다",
+     "date": "2026-12-31",
+     "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796197"
+    }
+   ],
+   "imageCaption": "본 이미지는 이해를 돕기 위한 AI 생성 연출 이미지입니다.",
+   "imageNotice": "본 이미지는 이해를 돕기 위한 참고용 AI 생성 연출 이미지입니다.",
+   "image": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@121b77a801051d9be0a4e0fc14f290092f6bffda/assets/img/dpick-issue-20270108-01-1.webp",
+   "images": [
+    "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@121b77a801051d9be0a4e0fc14f290092f6bffda/assets/img/dpick-issue-20270108-01-1.webp",
+    "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@121b77a801051d9be0a4e0fc14f290092f6bffda/assets/img/dpick-issue-20270108-01-2.webp"
+   ],
+   "imagesMain": [
+    "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-issue-20270108-01-1.webp",
+    "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-issue-20270108-01-2.webp"
+   ]
+  },
+  {
+   "id": "dpick-issue-20270108-02",
+   "kind": "original",
+   "badge": "디픽매거진",
+   "category": "소비자안전·축산물",
+   "title": "\"달걀 살모넬라 검사 의무화\"…축산물 위생규칙 31일부터",
+   "titleEmphasis": "살모넬라",
+   "lead": [
+    "앞으로 식용란선별포장업체도 달걀 자가품질검사를 받아야 하고, 검사 항목에 살모넬라가 들어갑니다.",
+    "식약처는 축산물 위생관리법 시행령·시행규칙 개정안이 12월 31일부터 시행된다고 밝혔어요.",
+    "식품제조시설 위탁 허용, 위해 축산물 20일 내 검사명령, 소상공인 과태료 1/2 감경도 함께 시행됩니다."
+   ],
+   "summary": "식품의약품안전처가 축산물 위생관리법 시행령·시행규칙 개정안을 공포하고 2026년 12월 31일부터 시행한다. 식용란선별포장업의 자가품질검사를 의무화하고 살모넬라균 3종을 검사 항목에 추가했다. 위해 축산물 검사명령제와 소상공인 과태료 감경기준도 새로 도입된다.",
+   "metaDescription": "12월 31일부터 축산물 위생관리법 시행령·시행규칙이 시행됩니다. 달걀 살모넬라 자가품질검사 의무화, 위해 축산물 20일 내 검사명령, 소상공인 과태료 감경까지 정리했습니다.",
+   "keywords": [
+    "축산물 위생관리법",
+    "달걀 살모넬라",
+    "식용란선별포장업",
+    "자가품질검사",
+    "축산물 검사명령",
+    "식품의약품안전처",
+    "소상공인 과태료",
+    "축산물 위생규칙"
+   ],
+   "hook": [
+    "앞으로 달걀을 선별·포장해 파는 업체도 자가품질검사를 받아야 하고, 검사 항목에 살모넬라가 더해집니다.",
+    "식약처는 축산물 위생관리법 시행령·시행규칙 개정안이 12월 31일부터 시행된다고 밝혔어요."
+   ],
+   "points": [
+    "식약처는 축산물 위생관리법 시행령(제36966호)과 시행규칙(제2195호) 일부개정령을 공포하고 2026년 12월 31일부터 시행한다고 밝혔다",
+    "식용란선별포장업의 자가품질검사를 의무화하고, 검사 항목에 주요 식중독 원인균인 살모넬라균 3종을 추가했다",
+    "유해물질이 검출되거나 위해 우려가 제기된 축산물에 대해 20일 내 시험검사기관 검사를 받도록 하는 \"검사명령제\"를 도입했다",
+    "식품제조가공업 시설에도 축산물 생산공정을 위탁할 수 있게 하고, 고의·중과실 없는 소상공인은 과태료를 1/2 범위에서 감경한다"
+   ],
+   "highlights": [
+    "축산물 위생관리법 시행령·시행규칙, 12월 31일부터 시행.",
+    "달걀 자가품질검사 의무화·살모넬라균 3종 추가.",
+    "위해 축산물은 20일 내 시험검사기관 검사 명령.",
+    "소상공인 과태료 1/2 범위 감경, HACCP 중복규제 폐지."
+   ],
+   "table": {
+    "title": "축산물 위생규칙, 5가지가 바뀐다",
+    "columns": [
+     "구분",
+     "바뀐 내용",
+     "기대 효과"
+    ],
+    "rows": [
+     [
+      "생산 위탁",
+      "식품제조가공업 시설도 축산물 가공 위탁 가능",
+      "시설비 부담·선택권 확대"
+     ],
+     [
+      "자체위생",
+      "HACCP 의무 작업장 자체위생관리기준 폐지",
+      "중복 규제 해소"
+     ],
+     [
+      "달걀 검사",
+      "식용란선별포장업 자가품질검사 의무·살모넬라 추가",
+      "식중독 예방"
+     ],
+     [
+      "위해 축산물",
+      "20일 내 시험검사기관 검사 명령",
+      "유통 사전 차단"
+     ],
+     [
+      "과태료",
+      "고의·중과실 없는 소상공인 1/2 범위 감경",
+      "영업 부담 완화"
+     ]
+    ],
+    "note": "식품의약품안전처 「축산물 현장 부담은 낮추고, 안전기준은 높인다」(2026-12-31) 기준. 시행령은 12월 22일, 시행규칙은 12월 30일 공포됐습니다."
+   },
+   "checklist": [
+    "달걀을 살 때 포장 상태와 보관 온도, 유통기한 확인하기",
+    "달걀을 만진 뒤 손을 씻고 충분히 익혀 먹기",
+    "축산물 영업자라면 HACCP·자가품질검사 의무 변경 내용 확인하기"
+   ],
+   "faq": [
+    {
+     "q": "언제부터 시행되나요?",
+     "a": "2026년 12월 31일부터입니다. 시행령은 12월 22일, 시행규칙은 12월 30일 공포됐습니다."
+    },
+    {
+     "q": "달걀 검사 항목은 무엇인가요?",
+     "a": "기존 항생제·농약 등에 살모넬라균(S. Enteritidis, S. Typhimurium, S. Thompson) 3종이 추가됐습니다."
+    },
+    {
+     "q": "식용란선별포장업은 무엇인가요?",
+     "a": "달걀 생산농장에서 직접 수집한 달걀을 선별·포장해 판매하는 영업입니다. 그동안 자가품질검사 없이 판매할 수 있었습니다."
+    },
+    {
+     "q": "소상공인 과태료 감경은 어떻게 되나요?",
+     "a": "고의·중과실이 없는 소상공인의 위반행위에 대해 감경 필요성이 인정되면 과태료 금액의 1/2 범위에서 감경할 수 있습니다."
+    }
+   ],
+   "body": [
+    {
+     "heading": "달걀 유통의 빈틈 막는다…선별포장업 검사 의무화",
+     "paragraphs": [
+      "그동안 식용란선별포장업 영업자는 달걀 생산농장에서 직접 모은 달걀을 자가품질검사 없이 팔 수 있었습니다.",
+      "달걀이 유통되는 과정에 안전 공백이 생길 수 있었던 대목입니다. 이번 개정으로 이 업종에도 자가품질검사가 의무화됐어요.",
+      "검사 항목에는 주요 식중독 원인균인 살모넬라균 3종이 새로 들어갔습니다. 기존 항생제·농약 검사에 더해지는 항목입니다.",
+      "식약처는 이번 정비로 식중독 발생이 줄고, 더 안전한 달걀을 소비할 수 있는 환경이 조성될 것으로 기대했습니다."
+     ]
+    },
+    {
+     "heading": "위해 축산물엔 20일 내 검사명령",
+     "paragraphs": [
+      "국내외에서 유해물질이 검출되거나 위해 발생 우려가 제기된 축산물에는 \"검사명령제\"가 새로 도입됩니다.",
+      "영업자는 일정 기간인 20일 안에 시험검사기관에서 검사를 받아야 합니다.",
+      "문제가 있는 축산물의 유통을 미리 막아 소비자 피해를 예방하겠다는 취지입니다.",
+      "검사 결과에 따라 사후 조치가 이뤄지기 때문에, 위험 축산물이 시장에 오래 머물지 않게 됩니다."
+     ]
+    },
+    {
+     "heading": "식품공장 위탁 허용·HACCP 중복규제 폐지",
+     "paragraphs": [
+      "축산물영업자가 일부 공정의 처리 능력이 부족할 때, 그동안은 축산물 관련 영업자 시설에만 가공을 맡길 수 있었습니다.",
+      "이제는 축산물과 공정이 비슷한 식품제조가공업 시설에도 위탁할 수 있게 됩니다. 시설 선택권이 넓어지고 비용 부담도 줄어요.",
+      "또 HACCP을 의무 적용받는 도축업·집유업·축산물가공업·식용란선별포장업 등은 자체위생관리기준을 따로 만들 필요가 없어졌습니다.",
+      "위생관리 항목이 HACCP에 이미 포함돼 있는데도 두 번 작성해야 했던 중복 규제를 없앤 것입니다."
+     ]
+    },
+    {
+     "heading": "고의·중과실 없는 소상공인 과태료 1/2 감경",
+     "paragraphs": [
+      "경제적으로 어려운 소상공인 영업자의 부담을 덜기 위한 조항도 들어갔습니다.",
+      "고의나 중과실이 없는 소상공인의 위반행위에는 과태료 금액의 1/2 범위에서 감경할 수 있는 기준이 새로 생겼어요.",
+      "식약처는 현장의 불편·부담은 줄이고 축산물 검사는 강화하는 방향으로 이번 개정을 마련했다고 설명했습니다.",
+      "달걀과 고기 등 축산물을 구입할 때는 보관 온도와 유통기한을 확인하고, 달걀은 충분히 익혀 먹는 것이 안전합니다."
+     ]
+    }
+   ],
+   "imageAlt": [
+    "겨울 아침 매장에서 달걀 진열대를 살피는 패딩 입은 사람의 뒷모습",
+    "깨끗한 달걀 선별 시설의 스테인리스 작업대 위에 놓인 갈색 달걀 한 판"
+   ],
+   "imagePrompts": [
+    "Back-view silhouette of a shopper in a long padded coat reaching toward a neat wall of plain egg cartons in a bright winter morning grocery aisle, low golden sunbeam cutting across the cool interior, shopping basket in the other hand, shallow depth of field Editorial photojournalism, 35mm full-frame DSLR, natural light, shallow depth of field, cinematic contrast, backlit rim light, rich texture, horizontal 16:9 composition, no visible face, no identifiable person, no distorted hands, no text, no letters, no numbers, no signage, no price tags, no labels, no logos, no brand marks, no emblems, no watermark.",
+    "Close-up of a tray of brown eggs on a brushed stainless steel counter in a clean egg sorting facility, a shaft of early morning sunlight across the shells, blurred worker silhouette in a hairnet and apron far in the background, cool steel and warm light contrast Editorial photojournalism, 35mm full-frame DSLR, natural light, shallow depth of field, cinematic contrast, backlit rim light, rich texture, horizontal 16:9 composition, no visible face, no identifiable person, no distorted hands, no text, no letters, no numbers, no signage, no price tags, no labels, no logos, no brand marks, no emblems, no watermark."
+   ],
+   "museImageRequests": [
+    {
+     "slot": 1,
+     "role": "hero",
+     "placement": "대표 이미지(본문 최상단 히어로·카드 썸네일)",
+     "width": 1344,
+     "height": 756,
+     "ratio": "16:9",
+     "format": "WebP q82, RGB 불투명, EXIF 제거",
+     "suggestedPath": "assets/img/dpick-issue-20270108-02-1.webp",
+     "descriptionKo": "겨울 아침 매장에서 달걀 진열대를 살피는 패딩 입은 사람의 뒷모습",
+     "promptEn": "Back-view silhouette of a shopper in a long padded coat reaching toward a neat wall of plain egg cartons in a bright winter morning grocery aisle, low golden sunbeam cutting across the cool interior, shopping basket in the other hand, shallow depth of field",
+     "negativePromptEn": "visible faces, close-up face, identifiable person, distorted hands, extra fingers, text, letters, numbers, logos, watermarks, brand marks, signage, price tags, cartoon, illustration, 3D render, blurry, low resolution, oversaturated, empty still life, flat lighting",
+     "alt": "겨울 아침 매장에서 달걀 진열대를 살피는 패딩 입은 사람의 뒷모습",
+     "caption": "달걀 살모넬라 검사 의무화 (AI 생성 연출 이미지, 실제 매장과 무관)"
+    },
+    {
+     "slot": 2,
+     "role": "section",
+     "placement": "본문 ① ＂달걀 유통의 빈틈 막는다＂ 섹션 상단",
+     "width": 1344,
+     "height": 756,
+     "ratio": "16:9",
+     "format": "WebP q82, RGB 불투명, EXIF 제거",
+     "suggestedPath": "assets/img/dpick-issue-20270108-02-2.webp",
+     "descriptionKo": "깨끗한 달걀 선별 시설의 스테인리스 작업대 위에 놓인 갈색 달걀 한 판과 아침 햇살",
+     "promptEn": "Close-up of a tray of brown eggs on a brushed stainless steel counter in a clean egg sorting facility, a shaft of early morning sunlight across the shells, blurred worker silhouette in a hairnet and apron far in the background, cool steel and warm light contrast",
+     "negativePromptEn": "visible faces, close-up face, identifiable person, distorted hands, extra fingers, text, letters, numbers, logos, watermarks, brand marks, signage, price tags, cartoon, illustration, 3D render, blurry, low resolution, oversaturated, empty still life, flat lighting",
+     "alt": "깨끗한 달걀 선별 시설의 스테인리스 작업대 위에 놓인 갈색 달걀 한 판",
+     "caption": "달걀 자가품질검사 항목에 살모넬라 추가 (AI 생성 연출 이미지)"
+    }
+   ],
+   "readMinutes": 3,
+   "publishedAt": "2027-01-07T23:30:00Z",
+   "publishedAtKst": "2027-01-08 08:30 KST",
+   "author": "디픽넷 편집팀",
+   "byline": "디픽넷 편집팀",
+   "aiAssisted": true,
+   "checkedAt": "2027-01-02",
+   "checkedAtKst": "2027-01-02T20:46:48+09:00",
+   "disclosure": "이 글은 식품의약품안전처 공개 보도자료를 바탕으로 디픽넷 편집팀이 정리한 참고용 정보입니다. 특정 상품 추천·제휴 링크 없음. 이 글에는 제휴 링크가 포함되지 않았습니다.",
+   "editorialNote": "디픽매거진 소비자안전·축산물. 작성: 디픽넷 편집팀. 2027년 1월 2일 확인한 식품의약품안전처 「축산물 현장 부담은 낮추고, 안전기준은 높인다」(2026-12-31)를 근거로 정리했습니다.",
+   "sources": [
+    "식품의약품안전처 「축산물 현장 부담은 낮추고, 안전기준은 높인다」(2026-12-31)"
+   ],
+   "sourceLinks": [
+    {
+     "org": "식품의약품안전처",
+     "title": "축산물 현장 부담은 낮추고, 안전기준은 높인다",
+     "date": "2026-12-31",
+     "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796207"
+    }
+   ],
+   "imageCaption": "본 이미지는 이해를 돕기 위한 AI 생성 연출 이미지입니다.",
+   "imageNotice": "본 이미지는 이해를 돕기 위한 참고용 AI 생성 연출 이미지입니다.",
+   "image": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@121b77a801051d9be0a4e0fc14f290092f6bffda/assets/img/dpick-issue-20270108-02-1.webp",
+   "images": [
+    "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@121b77a801051d9be0a4e0fc14f290092f6bffda/assets/img/dpick-issue-20270108-02-1.webp",
+    "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@121b77a801051d9be0a4e0fc14f290092f6bffda/assets/img/dpick-issue-20270108-02-2.webp"
+   ],
+   "imagesMain": [
+    "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-issue-20270108-02-1.webp",
+    "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-issue-20270108-02-2.webp"
+   ]
+  },
+  {
+   "id": "dpick-issue-20270108-03",
+   "kind": "original",
+   "badge": "디픽매거진",
+   "category": "건강·의료",
+   "title": "\"3차 치료제도 보험으로\"…전이성 대장암·다발골수종·폐섬유증 급여 확대",
+   "titleEmphasis": "3차 치료제",
+   "lead": [
+    "새해 첫날부터 전이성 대장암 3차 이상 치료제 \"프루자클라캡슐\"에 건강보험이 적용됩니다.",
+    "재발·불응성 다발골수종 치료제 \"텍베일리주\"도 새로 급여 대상이 됐고, 특발성 폐섬유증엔 \"오페브 연질캡슐\"이 확대됩니다.",
+    "그동안 비용 부담으로 치료를 멈춰야 했던 환자 약 2천 명씩이 치료를 이어갈 수 있게 됐어요."
+   ],
+   "summary": "보건복지부가 2027년 1월 1일부터 3차 이상 전이성 대장암 치료제 프루자클라캡슐, 5차 이상 재발·불응성 다발골수종 치료제 텍베일리주, 특발성 폐섬유증 치료제 오페브 연질캡슐에 대한 건강보험 적용을 확대한다고 밝혔다. 그동안 보험 약제가 없어 치료를 멈춰야 했던 약 2천 명씩의 환자가 혜택을 받게 된다.",
+   "metaDescription": "2027년 1월 1일부터 전이성 대장암 프루자클라캡슐, 다발골수종 텍베일리주, 특발성 폐섬유증 오페브 연질캡슐의 건강보험이 확대됩니다. 대상과 달라지는 점을 정리했습니다.",
+   "keywords": [
+    "전이성 대장암 치료제",
+    "프루자클라캡슐",
+    "텍베일리주",
+    "다발골수종",
+    "특발성 폐섬유증",
+    "오페브 연질캡슐",
+    "건강보험 급여 확대",
+    "보건복지부"
+   ],
+   "hook": [
+    "2027년 1월 1일부터 전이성 대장암 3차 이상 치료제 \"프루자클라캡슐\"에 건강보험이 적용됩니다.",
+    "재발·불응성 다발골수종엔 \"텍베일리주\", 특발성 폐섬유증엔 \"오페브 연질캡슐\"이 새롭게 급여 대상이 됐어요."
+   ],
+   "points": [
+    "보건복지부는 건강보험정책심의위원회 심의에 따라 2027년 1월 1일부터 3차 이상 전이성 대장암 등 중증·희귀질환 치료제의 건강보험을 확대 적용한다고 밝혔다",
+    "전이성 대장암 치료제 프루자클라캡슐은 이전 1·2차 치료제에 효과가 없던 환자에게 적용되며, 약 2천 명이 혜택을 받는다",
+    "재발 또는 불응성 다발골수종 치료제 텍베일리주는 암세포와 면역세포를 연결하는 새 기전의 표적항암제다",
+    "특발성 폐섬유증 치료제 오페브 연질캡슐은 기존 만성 섬유성 간질성 폐질환 등에서 특발성 폐섬유증으로 적용 대상이 확대된다"
+   ],
+   "highlights": [
+    "1월 1일부터 전이성 대장암 3차 이상에 프루자클라캡슐 급여.",
+    "다발골수종 텍베일리주 신규 급여, 새 기전 표적항암제.",
+    "특발성 폐섬유증에 오페브 연질캡슐 급여 확대.",
+    "대장암 5년 상대생존율 67.0%→75.6%, 환자 약 2천 명씩 혜택."
+   ],
+   "table": {
+    "title": "1월 1일부터 건강보험 적용이 확대되는 치료제",
+    "columns": [
+     "치료제",
+     "대상 질환",
+     "달라지는 점"
+    ],
+    "rows": [
+     [
+      "프루자클라캡슐",
+      "3차 이상 전이성 대장암",
+      "신규 급여, 약 2천 명 대상"
+     ],
+     [
+      "텍베일리주",
+      "5차 이상 재발·불응성 다발골수종",
+      "신규 급여, 표적항암제"
+     ],
+     [
+      "오페브 연질캡슐",
+      "특발성 폐섬유증",
+      "급여 대상 확대, 약 2천 명 대상"
+     ],
+     [
+      "오페브 기존 범위",
+      "만성 섬유성 간질성 폐질환 등",
+      "기존 급여 유지"
+     ]
+    ],
+    "note": "보건복지부 「전이성 대장암 등 중증·희귀질환 치료제 건강보험 적용 확대」(2026-12-31) 기준. 실제 급여 여부와 본인부담은 진료 후 병원·심평원에서 확인해야 합니다."
+   },
+   "checklist": [
+    "복용 중인 약이 1월 1일부터 급여 대상에 들어갔는지 주치의에게 묻기",
+    "급여 적용 조건(치료 차수·재발 여부)에 해당하는지 진료기록 확인하기",
+    "약제비 본인부담 변경분을 다음 진료비 영수증에서 확인하기"
+   ],
+   "faq": [
+    {
+     "q": "언제부터 적용되나요?",
+     "a": "2027년 1월 1일부터입니다. 건강보험정책심의위원회 심의를 거쳐 결정됐습니다."
+    },
+    {
+     "q": "프루자클라캡슐은 어떤 약인가요?",
+     "a": "이전 1·2차 치료제에 효과가 없던 전이성 대장암(전이성 직장·결장암) 환자에게 쓰는 신약입니다. 약 2천 명의 환자가 혜택을 받게 됩니다."
+    },
+    {
+     "q": "텍베일리주는 어떤 약인가요?",
+     "a": "5차 이상 재발하거나 불응성인 다발골수종 환자를 위한 신약 표적항암제로, 암세포 표면 항원과 면역세포를 연결해 면역세포가 암세포를 공격하도록 합니다."
+    },
+    {
+     "q": "특발성 폐섬유증은 어떤 병인가요?",
+     "a": "뚜렷한 원인 없이 폐가 딱딱하게 굳어 호흡곤란을 일으키는 희귀질환입니다. 진단 후 평균 생존 기간이 3~5년에 불과해 오페브 연질캡슐 급여 확대로 약 2천 명이 치료 기회를 얻습니다."
+    }
+   ],
+   "body": [
+    {
+     "heading": "대장암 3차 치료, 보험 약제가 없었다",
+     "paragraphs": [
+      "대장암은 국내에서 갑상선암 다음으로 발병률이 높은 암입니다. 폐암·간암에 이어 세 번째 사망 원인이기도 하죠.",
+      "조기 진단과 치료 기술이 좋아지면서 5년 상대생존율은 2001~2005년 67.0%에서 2019~2023년 75.6%로 올랐습니다.",
+      "하지만 1·2차 치료가 실패한 뒤 3차 이상에서는 건강보험이 적용되는 약이 없어 환자들이 치료 중단 위기에 놓여 있었습니다.",
+      "1월 1일부터 신약 프루자클라캡슐이 급여로 들어오며, 약 2천 명의 환자가 비용 부담이나 치료 공백 없이 치료를 이어가게 됐습니다."
+     ]
+    },
+    {
+     "heading": "다발골수종에 새 기전 표적항암제",
+     "paragraphs": [
+      "다발골수종은 항체를 만드는 세포가 비정상적으로 늘어나는 혈액암입니다. 골절·빈혈·신장 기능 이상·고칼슘혈증·감염이 반복돼 삶의 질을 떨어뜨려요.",
+      "기존 치료에 효과가 없거나 재발한 환자를 위해 신약 텍베일리주가 1월 1일부터 건강보험에 들어갑니다.",
+      "이 약은 암세포 표면의 항원과 면역세포를 서로 연결해, 면역세포가 암세포를 공격하도록 돕는 새로운 기전의 표적항암제입니다.",
+      "기존 약제와 비교해 질병 진행을 늦추고 전체 생존 기간을 늘리는 효과가 우수한 것으로 평가됐습니다."
+     ]
+    },
+    {
+     "heading": "\"폐가 굳는\" 특발성 폐섬유증, 생존 3~5년",
+     "paragraphs": [
+      "특발성 폐섬유증은 뚜렷한 원인 없이 폐가 딱딱하게 굳으면서 호흡곤란을 일으키는 희귀질환입니다.",
+      "진단 후 평균 생존 기간이 3~5년에 불과할 만큼 치명적이어서 치료 선택지가 중요합니다.",
+      "오페브 연질캡슐은 그동안 만성 섬유성 간질성 폐질환 등에만 보험이 적용됐는데, 이제 특발성 폐섬유증에도 급여가 확대됩니다.",
+      "기존 치료에 반응이 없거나 부작용이 심했던 약 2천 명의 환자가 치료비 부담을 덜고 새로운 치료 기회를 얻을 전망입니다."
+     ]
+    },
+    {
+     "heading": "복지부 \"2027년에도 보장성 강화\"",
+     "paragraphs": [
+      "이형훈 제2차관은 \"기존 치료제의 한계와 비용 부담으로 어려움을 겪었던 난치성 중증·희귀질환자에게 새로운 치료 기회가 열렸다\"고 평가했습니다.",
+      "이어 \"2027년에도 희귀·중증질환 치료제에 대한 건강보험 보장성 강화를 위해 노력하겠다\"고 밝혔습니다.",
+      "환자라면 자신의 치료 차수와 처방 약이 급여 대상인지 주치의와 상의해 확인하는 것이 좋습니다.",
+      "이번 조치는 보건복지부 보도자료를 바탕으로 정리했으며, 세부 급여 기준은 건강보험심사평가원 안내를 확인해야 합니다."
+     ]
+    }
+   ],
+   "imageAlt": [
+    "겨울 아침 햇살이 쏟아지는 병원 복도를 걸어가는 환자의 뒷모습",
+    "큰 창가 옆에 놓인 병원 수액 의자와 역광에 빛나는 수액 걸이"
+   ],
+   "imagePrompts": [
+    "Back-view silhouette of a patient in a winter coat walking down a long hospital corridor toward tall windows flooded with low winter sunrise light, long shadows on the polished floor, wheelchairs and handrails along the wall, quiet hopeful mood Editorial photojournalism, 35mm full-frame DSLR, natural light, shallow depth of field, cinematic contrast, backlit rim light, rich texture, horizontal 16:9 composition, no visible face, no identifiable person, no distorted hands, no text, no letters, no numbers, no signage, no price tags, no labels, no logos, no brand marks, no emblems, no watermark.",
+    "An infusion chair beside a tall hospital window silhouetted against bright winter morning sun, an IV stand with a hanging bag glowing in the backlight, soft warm light spilling across an empty blanket, calm and quiet, shallow depth of field Editorial photojournalism, 35mm full-frame DSLR, natural light, shallow depth of field, cinematic contrast, backlit rim light, rich texture, horizontal 16:9 composition, no visible face, no identifiable person, no distorted hands, no text, no letters, no numbers, no signage, no price tags, no labels, no logos, no brand marks, no emblems, no watermark."
+   ],
+   "museImageRequests": [
+    {
+     "slot": 1,
+     "role": "hero",
+     "placement": "대표 이미지(본문 최상단 히어로·카드 썸네일)",
+     "width": 1344,
+     "height": 756,
+     "ratio": "16:9",
+     "format": "WebP q82, RGB 불투명, EXIF 제거",
+     "suggestedPath": "assets/img/dpick-issue-20270108-03-1.webp",
+     "descriptionKo": "겨울 아침 햇살이 쏟아지는 긴 병원 복도를 걸어가는 환자의 뒷모습",
+     "promptEn": "Back-view silhouette of a patient in a winter coat walking down a long hospital corridor toward tall windows flooded with low winter sunrise light, long shadows on the polished floor, wheelchairs and handrails along the wall, quiet hopeful mood",
+     "negativePromptEn": "visible faces, close-up face, identifiable person, distorted hands, extra fingers, text, letters, numbers, logos, watermarks, brand marks, signage, price tags, cartoon, illustration, 3D render, blurry, low resolution, oversaturated, empty still life, flat lighting",
+     "alt": "겨울 아침 햇살이 쏟아지는 병원 복도를 걸어가는 환자의 뒷모습",
+     "caption": "전이성 대장암 등 치료제 건강보험 확대 (AI 생성 연출 이미지, 실제 병원과 무관)"
+    },
+    {
+     "slot": 2,
+     "role": "section",
+     "placement": "본문 ① ＂대장암 3차 치료＂ 섹션 상단",
+     "width": 1344,
+     "height": 756,
+     "ratio": "16:9",
+     "format": "WebP q82, RGB 불투명, EXIF 제거",
+     "suggestedPath": "assets/img/dpick-issue-20270108-03-2.webp",
+     "descriptionKo": "큰 창가 옆 병원 수액 의자와 역광에 빛나는 수액 걸이",
+     "promptEn": "An infusion chair beside a tall hospital window silhouetted against bright winter morning sun, an IV stand with a hanging bag glowing in the backlight, soft warm light spilling across an empty blanket, calm and quiet, shallow depth of field",
+     "negativePromptEn": "visible faces, close-up face, identifiable person, distorted hands, extra fingers, text, letters, numbers, logos, watermarks, brand marks, signage, price tags, cartoon, illustration, 3D render, blurry, low resolution, oversaturated, empty still life, flat lighting",
+     "alt": "큰 창가 옆에 놓인 병원 수액 의자와 역광에 빛나는 수액 걸이",
+     "caption": "1월 1일부터 건강보험 적용 확대 (AI 생성 연출 이미지)"
+    }
+   ],
+   "readMinutes": 3,
+   "publishedAt": "2027-01-07T23:30:00Z",
+   "publishedAtKst": "2027-01-08 08:30 KST",
+   "author": "디픽넷 편집팀",
+   "byline": "디픽넷 편집팀",
+   "aiAssisted": true,
+   "checkedAt": "2027-01-02",
+   "checkedAtKst": "2027-01-02T20:46:48+09:00",
+   "disclosure": "이 글은 보건복지부 공개 보도자료를 바탕으로 디픽넷 편집팀이 정리한 참고용 정보입니다. 특정 상품 추천·제휴 링크 없음. 이 글에는 제휴 링크가 포함되지 않았습니다.",
+   "editorialNote": "디픽매거진 건강·의료. 작성: 디픽넷 편집팀. 2027년 1월 2일 확인한 보건복지부 「비용 부담으로 치료 중단 겪던 전이성 대장암 등 중증·희귀질환 치료제 건강보험 적용 확대」(2026-12-31)를 근거로 정리했습니다.",
+   "sources": [
+    "보건복지부 「비용 부담으로 치료 중단 겪던 전이성 대장암 등 중증·희귀질환 치료제 건강보험 적용 확대」(2026-12-31)"
+   ],
+   "sourceLinks": [
+    {
+     "org": "보건복지부",
+     "title": "비용 부담으로 치료 중단 겪던 전이성 대장암 등 중증·희귀질환 치료제 건강보험 적용 확대",
+     "date": "2026-12-31",
+     "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796233"
+    }
+   ],
+   "imageCaption": "본 이미지는 이해를 돕기 위한 AI 생성 연출 이미지입니다.",
+   "imageNotice": "본 이미지는 이해를 돕기 위한 참고용 AI 생성 연출 이미지입니다.",
+   "image": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@121b77a801051d9be0a4e0fc14f290092f6bffda/assets/img/dpick-issue-20270108-03-1.webp",
+   "images": [
+    "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@121b77a801051d9be0a4e0fc14f290092f6bffda/assets/img/dpick-issue-20270108-03-1.webp",
+    "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@121b77a801051d9be0a4e0fc14f290092f6bffda/assets/img/dpick-issue-20270108-03-2.webp"
+   ],
+   "imagesMain": [
+    "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-issue-20270108-03-1.webp",
+    "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-issue-20270108-03-2.webp"
+   ]
+  },
+  {
+   "id": "dpick-issue-20270108-04",
+   "kind": "original",
+   "badge": "디픽매거진",
+   "category": "노동·경제",
+   "title": "\"산재보험료율 1.47% 동결\"…퀵서비스·캐디는 0.1%p 올랐다",
+   "titleEmphasis": "1.47%",
+   "lead": [
+    "2027년 업종별 평균 산재보험료율이 올해와 같은 1.47%로 동결됐어요.",
+    "퀵서비스기사(1.7→1.8%)·골프장캐디(0.5→0.6%)·가전제품설치기사(0.7→0.8%)는 오르고, 학습지 방문강사는 내렸어요.",
+    "교통사고조사원(0.5%)이 노무제공자 직종에 새로 들어갔습니다."
+   ],
+   "summary": "고용노동부가 「2027년 산재보험료율」을 고시했다. 2027년 업종별 평균 산재보험료율은 1.47%로 2026년과 같은 수준이다. 노무제공자 직종별 요율은 퀵서비스기사·골프장캐디·가전제품설치기사가 0.1%p 오르고 학습지·교육교구 방문강사가 내렸으며 교통사고조사원이 신설됐다.",
+   "metaDescription": "2027년 산재보험료율이 1.47%로 동결됐습니다. 퀵서비스기사 1.8%, 골프장캐디 0.6%, 가전제품설치기사 0.8%로 오르고 방문강사는 0.6%로 내렸습니다. 직종별 요율을 정리했습니다.",
+   "keywords": [
+    "산재보험료율",
+    "2027년 산재보험료율",
+    "1.47%",
+    "노무제공자",
+    "퀵서비스기사",
+    "골프장캐디",
+    "가전제품설치기사",
+    "고용노동부"
+   ],
+   "hook": [
+    "2027년 업종별 평균 산재보험료율은 1.47%로 2026년과 똑같습니다.",
+    "퀵서비스기사·골프장캐디·가전제품설치기사는 0.1%p 오르고, 학습지 방문강사는 0.1%p 내렸어요."
+   ],
+   "points": [
+    "고용노동부는 12월 31일 「2027년 산재보험료율」을 고시하고, 2027년 업종별 평균 산재보험료율을 2026년과 같은 1.47%로 유지한다고 밝혔다",
+    "사업종류별(28개) 요율 평균 1.41%와 출퇴근재해요율 0.06%를 합친 수치로, 2024년부터 4년째 같은 수준이다",
+    "노무제공자 직종별(20개) 요율은 퀵서비스기사(1.7→1.8%), 골프장캐디(0.5→0.6%), 가전제품설치기사(0.7→0.8%)가 오르고 학습지·교육교구 방문강사(0.7→0.6%)가 내렸다",
+    "교통사고조사원 요율이 0.5%로 신설됐으며, 12월 14일 산업재해보상보험및예방심의위원회 심의·의결을 거쳤다"
+   ],
+   "highlights": [
+    "2027년 업종별 평균 산재보험료율 1.47% 동결.",
+    "사업종류별 평균 1.41% + 출퇴근재해요율 0.06%.",
+    "퀵서비스·골프장캐디·가전제품설치기사 0.1%p 인상.",
+    "학습지·교육교구 방문강사 0.6% 인하, 교통사고조사원 0.5% 신설."
+   ],
+   "table": {
+    "title": "2027년 노무제공자 직종별 산재보험료율 변화",
+    "columns": [
+     "직종",
+     "2026년",
+     "2027년"
+    ],
+    "rows": [
+     [
+      "가전제품설치기사",
+      "0.7%",
+      "0.8%"
+     ],
+     [
+      "골프장캐디",
+      "0.5%",
+      "0.6%"
+     ],
+     [
+      "퀵서비스기사",
+      "1.7%",
+      "1.8%"
+     ],
+     [
+      "학습지·교육교구 방문강사",
+      "0.7%",
+      "0.6%"
+     ],
+     [
+      "교통사고조사원",
+      "-",
+      "0.5%(신설)"
+     ]
+    ],
+    "note": "고용노동부 「2027년 업종별 평균 산재보험료율(1.47%) 동결」(2026-12-31) 고시 기준. 요율은 천분율(‰) 기준이며, 사업종류·직종 세부 내용은 고용노동부 누리집에서 확인할 수 있습니다."
+   },
+   "checklist": [
+    "내 사업장 업종의 2027년 산재보험료율이 바뀌었는지 고용노동부 고시 확인하기",
+    "노무제공자라면 내 직종이 인상·인하·신설 대상인지 확인하기",
+    "1월 고지서에서 산재보험료 증감 확인하기"
+   ],
+   "faq": [
+    {
+     "q": "평균 산재보험료율은 얼마인가요?",
+     "a": "사업종류별 평균 1.41%에 출퇴근재해요율 0.06%를 더한 1.47%로, 2026년과 같습니다."
+    },
+    {
+     "q": "요율이 오른 직종은 무엇인가요?",
+     "a": "가전제품설치기사(0.7→0.8%), 골프장캐디(0.5→0.6%), 퀵서비스기사(1.7→1.8%)입니다."
+    },
+    {
+     "q": "요율이 내린 직종은 무엇인가요?",
+     "a": "학습지·교육교구 방문강사가 0.7%에서 0.6%로 내렸습니다."
+    },
+    {
+     "q": "새로 생긴 직종은 무엇인가요?",
+     "a": "교통사고조사원이 0.5%로 신설됐습니다."
+    }
+   ],
+   "body": [
+    {
+     "heading": "평균 1.47%, 2024년부터 4년째 같은 수준",
+     "paragraphs": [
+      "고용노동부는 12월 31일 「2027년 산재보험료율」을 고시했습니다. 업종별 평균 산재보험료율은 1.47%로 2026년과 같습니다.",
+      "연도별 평균 요율은 2018년 1.80%로 가장 높았고, 2021~2023년 1.53%, 2024년부터는 1.47%를 유지하고 있어요.",
+      "산재보험료율은 보험급여 지급, 재해 예방, 재해노동자 복지 증진에 드는 비용을 고려해 매년 정해집니다.",
+      "평균 요율은 일반 사업장의 사업종류별(28개) 요율 평균 1.41%와 출퇴근재해요율 0.06%를 더한 수치입니다."
+     ]
+    },
+    {
+     "heading": "사업종류별·출퇴근재해요율은 그대로",
+     "paragraphs": [
+      "사업종류별 요율과 출퇴근재해요율은 기금 운영 상황과 경제 여건을 종합적으로 고려해 2026년과 같은 수준으로 유지됩니다.",
+      "출퇴근 중 발생한 재해를 보상하는 출퇴근재해요율은 모든 사업종류와 직종에 0.6‰으로 똑같이 적용됩니다.",
+      "업종별로는 광업·제조업·건설업 등 위험도에 따라 요율 차이가 큽니다. 건설업은 35‰, 금융·보험업은 5‰ 수준이에요.",
+      "사업종류 예시표와 세부 요율은 고용노동부 누리집과 근로복지공단 누리집에서 확인할 수 있습니다."
+     ]
+    },
+    {
+     "heading": "퀵서비스·캐디·가전설치 오르고, 방문강사 내렸다",
+     "paragraphs": [
+      "노무제공자 직종별(20개) 요율은 2023년 7월부터 사업종류별 요율과 따로 산정합니다.",
+      "이전 3년간(2023년 7월~2026년 6월) 보험수지율을 고려해 일부 직종 요율을 0.1%p씩 조정했습니다.",
+      "가전제품설치기사는 0.7%에서 0.8%, 골프장캐디는 0.5%에서 0.6%, 퀵서비스기사는 1.7%에서 1.8%로 오릅니다.",
+      "반대로 학습지·교육교구 방문강사는 0.7%에서 0.6%로 내렸고, 교통사고조사원은 0.5%로 새로 신설됐어요."
+     ]
+    },
+    {
+     "heading": "12월 14일 심의·의결…고시는 누리집에서",
+     "paragraphs": [
+      "이번 요율은 노사와 공익위원으로 구성된 산업재해보상보험및예방심의위원회가 12월 14일 심의·의결했습니다.",
+      "류현철 산업안전보건본부장은 \"산재 기금 운용 상황과 경제 여건을 종합적으로 고려해 평균 요율은 동결하고 일부 직종 요율은 소폭 조정했다\"고 말했습니다.",
+      "노무제공자로 일한다면 내 직종 요율이 오르거나 내렸는지 미리 확인해 두는 것이 좋습니다.",
+      "이번 내용은 고용노동부 보도자료와 고시를 바탕으로 정리했습니다."
+     ]
+    }
+   ],
+   "imageAlt": [
+    "해 뜨기 전 도심 교차로에서 빨간 후미등을 켠 채 신호를 기다리는 배달 라이더의 뒷모습",
+    "서리 내린 골프장 페어웨이를 골프백을 끌며 걸어가는 캐디의 옆 실루엣"
+   ],
+   "imagePrompts": [
+    "Back-view silhouette of a delivery rider in a helmet and padded jacket on a scooter waiting at a city crosswalk before sunrise, red tail light glowing, cold blue dawn streets, warm shop window lights reflected on the wet asphalt, breath of steam in the air Editorial photojournalism, 35mm full-frame DSLR, natural light, shallow depth of field, cinematic contrast, backlit rim light, rich texture, horizontal 16:9 composition, no visible face, no identifiable person, no distorted hands, no text, no letters, no numbers, no signage, no price tags, no labels, no logos, no brand marks, no emblems, no watermark.",
+    "Side silhouette of a golf caddy in a winter cap pulling a golf bag along a frost-covered fairway at sunrise, low golden sun flaring behind bare trees, long shadow on the pale frozen grass, morning mist drifting, wide editorial landscape Editorial photojournalism, 35mm full-frame DSLR, natural light, shallow depth of field, cinematic contrast, backlit rim light, rich texture, horizontal 16:9 composition, no visible face, no identifiable person, no distorted hands, no text, no letters, no numbers, no signage, no price tags, no labels, no logos, no brand marks, no emblems, no watermark."
+   ],
+   "museImageRequests": [
+    {
+     "slot": 1,
+     "role": "hero",
+     "placement": "대표 이미지(본문 최상단 히어로·카드 썸네일)",
+     "width": 1344,
+     "height": 756,
+     "ratio": "16:9",
+     "format": "WebP q82, RGB 불투명, EXIF 제거",
+     "suggestedPath": "assets/img/dpick-issue-20270108-04-1.webp",
+     "descriptionKo": "해 뜨기 전 도심 교차로에서 빨간 후미등을 켠 배달 라이더의 뒷모습",
+     "promptEn": "Back-view silhouette of a delivery rider in a helmet and padded jacket on a scooter waiting at a city crosswalk before sunrise, red tail light glowing, cold blue dawn streets, warm shop window lights reflected on the wet asphalt, breath of steam in the air",
+     "negativePromptEn": "visible faces, close-up face, identifiable person, distorted hands, extra fingers, text, letters, numbers, logos, watermarks, brand marks, signage, price tags, cartoon, illustration, 3D render, blurry, low resolution, oversaturated, empty still life, flat lighting",
+     "alt": "해 뜨기 전 도심 교차로에서 빨간 후미등을 켠 채 신호를 기다리는 배달 라이더의 뒷모습",
+     "caption": "2027년 산재보험료율 1.47% 동결 (AI 생성 연출 이미지, 실제 인물·업체와 무관)"
+    },
+    {
+     "slot": 2,
+     "role": "section",
+     "placement": "본문 ③ ＂퀵서비스·캐디·가전설치＂ 섹션 상단",
+     "width": 1344,
+     "height": 756,
+     "ratio": "16:9",
+     "format": "WebP q82, RGB 불투명, EXIF 제거",
+     "suggestedPath": "assets/img/dpick-issue-20270108-04-2.webp",
+     "descriptionKo": "서리 내린 골프장 페어웨이에서 골프백을 끌고 가는 캐디의 옆 실루엣과 일출",
+     "promptEn": "Side silhouette of a golf caddy in a winter cap pulling a golf bag along a frost-covered fairway at sunrise, low golden sun flaring behind bare trees, long shadow on the pale frozen grass, morning mist drifting, wide editorial landscape",
+     "negativePromptEn": "visible faces, close-up face, identifiable person, distorted hands, extra fingers, text, letters, numbers, logos, watermarks, brand marks, signage, price tags, cartoon, illustration, 3D render, blurry, low resolution, oversaturated, empty still life, flat lighting",
+     "alt": "서리 내린 골프장 페어웨이를 골프백을 끌며 걸어가는 캐디의 옆 실루엣",
+     "caption": "골프장캐디 요율 0.5%→0.6% (AI 생성 연출 이미지)"
+    }
+   ],
+   "readMinutes": 3,
+   "publishedAt": "2027-01-07T23:30:00Z",
+   "publishedAtKst": "2027-01-08 08:30 KST",
+   "author": "디픽넷 편집팀",
+   "byline": "디픽넷 편집팀",
+   "aiAssisted": true,
+   "checkedAt": "2027-01-02",
+   "checkedAtKst": "2027-01-02T20:46:48+09:00",
+   "disclosure": "이 글은 고용노동부 공개 보도자료를 바탕으로 디픽넷 편집팀이 정리한 참고용 정보입니다. 특정 상품 추천·제휴 링크 없음. 이 글에는 제휴 링크가 포함되지 않았습니다.",
+   "editorialNote": "디픽매거진 노동·경제. 작성: 디픽넷 편집팀. 2027년 1월 2일 확인한 고용노동부 「2027년 업종별 평균 산재보험료율(1.47%) 동결」(2026-12-31)을 근거로 정리했습니다.",
+   "sources": [
+    "고용노동부 「2027년 업종별 평균 산재보험료율(1.47%) 동결」(2026-12-31)"
+   ],
+   "sourceLinks": [
+    {
+     "org": "고용노동부",
+     "title": "2027년 업종별 평균 산재보험료율(1.47%) 동결",
+     "date": "2026-12-31",
+     "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796178"
+    }
+   ],
+   "imageCaption": "본 이미지는 이해를 돕기 위한 AI 생성 연출 이미지입니다.",
+   "imageNotice": "본 이미지는 이해를 돕기 위한 참고용 AI 생성 연출 이미지입니다.",
+   "image": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@121b77a801051d9be0a4e0fc14f290092f6bffda/assets/img/dpick-issue-20270108-04-1.webp",
+   "images": [
+    "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@121b77a801051d9be0a4e0fc14f290092f6bffda/assets/img/dpick-issue-20270108-04-1.webp",
+    "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@121b77a801051d9be0a4e0fc14f290092f6bffda/assets/img/dpick-issue-20270108-04-2.webp"
+   ],
+   "imagesMain": [
+    "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-issue-20270108-04-1.webp",
+    "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-issue-20270108-04-2.webp"
+   ]
+  },
+  {
+   "id": "dpick-issue-20270108-05",
+   "kind": "original",
+   "badge": "디픽매거진",
+   "category": "농업·세제",
+   "title": "\"농업용 면세유 3년 더\"…농업법인 과세특례는 기한 없이 상시화",
+   "titleEmphasis": "면세유 3년",
+   "lead": [
+    "농업용 석유류 간접세 면제가 2029년까지 3년 연장되고, 농업법인 과세특례는 일몰 없이 상시화됩니다.",
+    "농식품부는 국세 11건·지방세 9건의 농업 분야 조세감면 개정안이 1월 1일부터 시행된다고 밝혔어요.",
+    "과표 2억 원 이하 음식점업의 농·축산물 의제매입세액공제율은 8/108에서 9/109로 오릅니다."
+   ],
+   "summary": "농림축산식품부가 2027년 1월 1일부터 시행되는 농업 분야 국세 11건·지방세 9건의 조세특례 개정 내용을 발표했다. 농업법인 과세특례는 상시화되고, 농업용 석유류 간접세 면제는 2029년까지 3년 연장된다. 농지·농기계 등 지방세 감면 9건도 2029년까지 연장된다.",
+   "metaDescription": "2027년 1월 1일부터 농업법인 과세특례가 상시화되고 농업용 면세유 간접세 면제가 2029년까지 3년 연장됩니다. 국세 11건·지방세 9건 변경 내용을 정리했습니다.",
+   "keywords": [
+    "농업용 면세유",
+    "농업법인 과세특례",
+    "농업 세제",
+    "의제매입세액공제",
+    "농지 취득세",
+    "임업직불금",
+    "농림축산식품부",
+    "조세특례"
+   ],
+   "hook": [
+    "농업용 면세유 혜택이 2029년까지 3년 더 이어지고, 농업법인 과세특례는 일몰 없이 상시로 바뀝니다.",
+    "과표 2억 원 이하 음식점업의 농·축산물 의제매입세액공제율은 8/108에서 9/109로 오릅니다."
+   ],
+   "points": [
+    "농림축산식품부는 국세 세법 개정안과 지방세특례제한법 개정안이 국회를 통과해 2027년 1월 1일부터 시행된다고 밝혔다",
+    "농업법인 법인세 감면, 출자자·조합원 배당소득 감면, 현물출자 양도소득세 이월과세 등이 기한 제한 없이 상시 적용된다",
+    "농업·임업·어업용 석유류 간접세 면제는 2029년까지 3년, 과표 2억 원 이하 음식점업 의제매입세액공제율 상향은 2028년까지 2년 연장된다",
+    "농지·농업시설 취득세 50% 경감, 농기계류 취득세 면제 등 지방세 특례 9건도 2029년 12월 31일까지 3년 연장된다"
+   ],
+   "highlights": [
+    "농업법인 과세특례 상시화, 준조합원까지 배당 감면 확대.",
+    "농업용 면세유 간접세 면제 2029년까지 3년 연장.",
+    "음식점 의제매입세액공제율 8/108→9/109, 2028년까지.",
+    "농지·농기계 등 지방세 감면 9건 2029년까지 연장."
+   ],
+   "table": {
+    "title": "2027년 1월 1일부터 달라지는 농업 세제",
+    "columns": [
+     "구분",
+     "내용",
+     "기한"
+    ],
+    "rows": [
+     [
+      "농업법인 과세특례",
+      "법인세·배당 감면, 현물출자 양도세 이월",
+      "상시(일몰 삭제)"
+     ],
+     [
+      "농업용 면세유",
+      "농업·임업·어업용 석유류 간접세 면제",
+      "3년 연장(~2029)"
+     ],
+     [
+      "의제매입세액공제",
+      "과표 2억 원 이하 음식점 8/108→9/109",
+      "2년 연장(~2028)"
+     ],
+     [
+      "농지·농기계 지방세",
+      "농지·농업시설 취득세 50% 경감, 농기계 면제",
+      "3년 연장(~2029)"
+     ],
+     [
+      "축사 양도소득세",
+      "8년 이상 사용한 축사용지 면제",
+      "상시화"
+     ]
+    ],
+    "note": "농림축산식품부 「농업법인 과세특례, 농업용 면세유 등 국세·지방세 특례 상시화 및 일몰 연장」(2026-12-31) 기준. 개인별 적용 여부는 세무서·지자체에서 확인해야 합니다."
+   },
+   "checklist": [
+    "농업법인·영농조합원이라면 배당소득 감면 대상(준조합원 포함) 확인하기",
+    "음식점을 운영하면 과표 2억 원 이하 의제매입세액공제율 상향 반영 확인하기",
+    "농기계·농지 취득 예정이라면 취득세 감면 연장분 확인하기"
+   ],
+   "faq": [
+    {
+     "q": "언제부터 시행되나요?",
+     "a": "2027년 1월 1일부터입니다. 국세 11건, 지방세 9건의 특례가 개정·시행됩니다."
+    },
+    {
+     "q": "농업용 면세유는 얼마나 연장됐나요?",
+     "a": "농업·임업·어업용 석유류에 대한 부가가치세 등 간접세 면제가 2029년까지 3년 연장됐습니다."
+    },
+    {
+     "q": "농업법인 세제는 어떻게 바뀌나요?",
+     "a": "법인세 감면, 출자자·조합원 배당소득 감면, 현물출자 양도소득세 이월과세가 기한 제한 없이 상시 적용됩니다. 배당 감면은 준조합원까지 넓어졌습니다."
+    },
+    {
+     "q": "음식점 의제매입세액공제는요?",
+     "a": "과세표준 2억 원 이하 개인음식점 사업자의 농·축산물 의제매입세액공제율이 8/108에서 9/109로 상향돼 2028년까지 연장됩니다."
+    }
+   ],
+   "body": [
+    {
+     "heading": "농업법인 과세특례, 일몰 사라지고 \"상시\"로",
+     "paragraphs": [
+      "올해 말로 특례가 끝날 예정이던 농업법인 과세특례가 기한 제한 없는 상시 제도로 바뀝니다.",
+      "농업법인에 대한 법인세 감면, 출자자·조합원의 배당소득 소득세 감면, 농업인이 농업법인에 현물출자할 때의 양도소득세 이월과세가 계속 적용됩니다.",
+      "그동안은 영농조합법인 조합원만 배당소득 감면을 받았는데, 이제 준조합원도 혜택을 받게 됐어요.",
+      "식량작물재배업 배당소득은 전액 면제되고, 그 외 배당소득은 일정 한도 안에서 14% 분리과세됩니다. 이자·배당이 2,000만 원을 넘어도 종합과세 대신 특례가 적용됩니다."
+     ]
+    },
+    {
+     "heading": "농업용 면세유 2029년까지…축사·기자재도 상시",
+     "paragraphs": [
+      "농업용 면세유 혜택이 2029년까지 3년 더 이어집니다. 농업·임업·어업용 석유류에 붙는 간접세가 면제돼요.",
+      "8년 이상 사용한 축사용지 양도소득세 면제, 농업인이 직접 수입하는 농업용 기자재 부가가치세 면제, 농업법인이 공급하는 농업경영·작업 대행 용역 부가가치세 면제도 상시 특례로 전환됩니다.",
+      "3년 이상 자경한 농지이양은퇴직불 대상 농지 양도세 면제와 농업인 융자·예금 인지세 면제 등은 1년 더 연장됐어요.",
+      "농지은행사업 등 인지세 면제도 1년 연장되고, 경영회생 지원을 위한 농지 매매 양도세 과세특례는 2029년까지 새로 생겼습니다."
+     ]
+    },
+    {
+     "heading": "음식점 의제매입세액공제 9/109, 2년 연장",
+     "paragraphs": [
+      "음식점을 운영하는 소규모 사업자에게도 달라지는 점이 있습니다.",
+      "과세표준 2억 원 이하 개인음식점 사업자가 농·축산물을 사들이면 적용되는 의제매입세액공제율이 8/108에서 9/109로 올라갑니다.",
+      "이 조항은 2028년까지 2년 연장돼 지역 음식점의 세 부담이 조금 덜어질 전망입니다.",
+      "농식품부는 이번 조세특례 연장과 상시화가 농업인의 경영 부담을 덜고 투자 확대에 보탬이 되길 기대했습니다."
+     ]
+    },
+    {
+     "heading": "농지·농기계 지방세 9건, 2029년까지 3년 연장",
+     "paragraphs": [
+      "지방세 특례도 일몰이 도래한 9건 모두 2029년 12월 31일까지 3년 연장됐습니다.",
+      "자경농민의 농지와 농업시설(고정식 온실, 축사 시설 등) 취득세 50% 경감, 농업용 농기계류 취득세 면제가 계속됩니다.",
+      "농업법인이 설립 2년 이내(청년 농업법인은 4년)에 취득하는 영농용 부동산은 취득세 75%를 감면받습니다.",
+      "김정주 농업정책관은 \"급변하는 농업 경영환경 속에서 이번 조치가 경영 부담을 덜고 안정적인 영농활동을 이어가는 데 보탬이 되기를 기대한다\"고 밝혔습니다."
+     ]
+    }
+   ],
+   "imageAlt": [
+    "서리 내린 겨울 논길을 따라 비닐하우스로 걸어가는 농부의 뒷모습",
+    "해 질 무렵 불 켜진 비닐하우스 옆에 선 붉은 트랙터와 농부의 옆 실루엣"
+   ],
+   "imagePrompts": [
+    "Back-view silhouette of a farmer in a padded jacket walking along a frost-covered winter field toward a long plastic greenhouse, low golden sunrise backlight, breath vapor, rows of frozen soil catching the light Editorial photojournalism, 35mm full-frame DSLR, natural light, shallow depth of field, cinematic contrast, backlit rim light, rich texture, horizontal 16:9 composition, no visible face, no identifiable person, no distorted hands, no text, no letters, no numbers, no signage, no price tags, no labels, no logos, no brand marks, no emblems, no watermark.",
+    "Side silhouette of a red farm tractor parked beside a greenhouse at golden dusk, a farmer in a warm jacket standing next to it seen from behind, warm lamp light glowing from the greenhouse plastic against the deep blue evening sky Editorial photojournalism, 35mm full-frame DSLR, natural light, shallow depth of field, cinematic contrast, backlit rim light, rich texture, horizontal 16:9 composition, no visible face, no identifiable person, no distorted hands, no text, no letters, no numbers, no signage, no price tags, no labels, no logos, no brand marks, no emblems, no watermark."
+   ],
+   "museImageRequests": [
+    {
+     "slot": 1,
+     "role": "hero",
+     "placement": "대표 이미지(본문 최상단 히어로·카드 썸네일)",
+     "width": 1344,
+     "height": 756,
+     "ratio": "16:9",
+     "format": "WebP q82, RGB 불투명, EXIF 제거",
+     "suggestedPath": "assets/img/dpick-issue-20270108-05-1.webp",
+     "descriptionKo": "서리 내린 겨울 논길을 따라 비닐하우스로 걸어가는 농부의 뒷모습과 일출",
+     "promptEn": "Back-view silhouette of a farmer in a padded jacket walking along a frost-covered winter field toward a long plastic greenhouse, low golden sunrise backlight, breath vapor, rows of frozen soil catching the light",
+     "negativePromptEn": "visible faces, close-up face, identifiable person, distorted hands, extra fingers, text, letters, numbers, logos, watermarks, brand marks, signage, price tags, cartoon, illustration, 3D render, blurry, low resolution, oversaturated, empty still life, flat lighting",
+     "alt": "서리 내린 겨울 논길을 따라 비닐하우스로 걸어가는 농부의 뒷모습",
+     "caption": "농업용 면세유 3년 연장 (AI 생성 연출 이미지, 실제 농가와 무관)"
+    },
+    {
+     "slot": 2,
+     "role": "section",
+     "placement": "본문 ② ＂농업용 면세유 2029년까지＂ 섹션 상단",
+     "width": 1344,
+     "height": 756,
+     "ratio": "16:9",
+     "format": "WebP q82, RGB 불투명, EXIF 제거",
+     "suggestedPath": "assets/img/dpick-issue-20270108-05-2.webp",
+     "descriptionKo": "해 질 무렵 불 켜진 비닐하우스 옆에 선 붉은 트랙터와 농부의 옆 실루엣",
+     "promptEn": "Side silhouette of a red farm tractor parked beside a greenhouse at golden dusk, a farmer in a warm jacket standing next to it seen from behind, warm lamp light glowing from the greenhouse plastic against the deep blue evening sky",
+     "negativePromptEn": "visible faces, close-up face, identifiable person, distorted hands, extra fingers, text, letters, numbers, logos, watermarks, brand marks, signage, price tags, cartoon, illustration, 3D render, blurry, low resolution, oversaturated, empty still life, flat lighting",
+     "alt": "해 질 무렵 불 켜진 비닐하우스 옆에 선 붉은 트랙터와 농부의 옆 실루엣",
+     "caption": "농업법인 과세특례 상시화 (AI 생성 연출 이미지)"
+    }
+   ],
+   "readMinutes": 3,
+   "publishedAt": "2027-01-07T23:30:00Z",
+   "publishedAtKst": "2027-01-08 08:30 KST",
+   "author": "디픽넷 편집팀",
+   "byline": "디픽넷 편집팀",
+   "aiAssisted": true,
+   "checkedAt": "2027-01-02",
+   "checkedAtKst": "2027-01-02T20:46:48+09:00",
+   "disclosure": "이 글은 농림축산식품부 공개 보도자료를 바탕으로 디픽넷 편집팀이 정리한 참고용 정보입니다. 특정 상품 추천·제휴 링크 없음. 이 글에는 제휴 링크가 포함되지 않았습니다.",
+   "editorialNote": "디픽매거진 농업·세제. 작성: 디픽넷 편집팀. 2027년 1월 2일 확인한 농림축산식품부 「농업법인 과세특례, 농업용 면세유 등 국세·지방세 특례 상시화 및 일몰 연장」(2026-12-31)을 근거로 정리했습니다.",
+   "sources": [
+    "농림축산식품부 「농업법인 과세특례, 농업용 면세유 등 국세·지방세 특례 상시화 및 일몰 연장」(2026-12-31)"
+   ],
+   "sourceLinks": [
+    {
+     "org": "농림축산식품부",
+     "title": "농업법인 과세특례, 농업용 면세유 등 국세·지방세 특례 상시화 및 일몰 연장",
+     "date": "2026-12-31",
+     "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796220"
+    }
+   ],
+   "imageCaption": "본 이미지는 이해를 돕기 위한 AI 생성 연출 이미지입니다.",
+   "imageNotice": "본 이미지는 이해를 돕기 위한 참고용 AI 생성 연출 이미지입니다.",
+   "image": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@121b77a801051d9be0a4e0fc14f290092f6bffda/assets/img/dpick-issue-20270108-05-1.webp",
+   "images": [
+    "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@121b77a801051d9be0a4e0fc14f290092f6bffda/assets/img/dpick-issue-20270108-05-1.webp",
+    "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@121b77a801051d9be0a4e0fc14f290092f6bffda/assets/img/dpick-issue-20270108-05-2.webp"
+   ],
+   "imagesMain": [
+    "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-issue-20270108-05-1.webp",
+    "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-issue-20270108-05-2.webp"
+   ]
+  },
+  {
+   "id": "dpick-issue-20270108-06",
+   "kind": "original",
+   "badge": "디픽매거진",
+   "category": "산림·정책",
+   "title": "\"임업직불금 최대 36% 인상\"…올해부터 달라지는 산림정책",
+   "titleEmphasis": "36% 인상",
+   "lead": [
+    "올해부터 임업직불금 단가가 지난해보다 최대 36% 오릅니다.",
+    "산림청은 임업인 지원 확대와 산사태·재선충병 대응을 담은 2027년 산림정책을 발표했어요.",
+    "국민이 신청한 지역에도 산사태 기초조사를 하고, 노후 사방댐은 2년마다 정밀 점검합니다."
+   ],
+   "summary": "산림청이 개청 60주년을 맞는 2027년부터 달라지는 산림 분야 정책을 발표했다. 임업직불금 단가는 전년 대비 최대 36% 인상되고, 산림공익가치 보전지불제가 시행된다. 3ha 미만 보전산지 해제 권한은 시·도지사로 위임되며, 노후 사방댐 2년 주기 정밀 점검과 산사태 기초조사 신청제도 도입된다.",
+   "metaDescription": "2027년 임업직불금이 최대 36% 인상되고 산림공익가치 보전지불제가 시행됩니다. 산사태 기초조사 신청제, 노후 사방댐 2년 점검 등 달라지는 산림정책을 정리했습니다.",
+   "keywords": [
+    "임업직불금",
+    "2027 산림정책",
+    "산림공익가치 보전지불제",
+    "산사태 기초조사",
+    "사방댐 정밀 점검",
+    "보전산지",
+    "소나무재선충병",
+    "산림청"
+   ],
+   "hook": [
+    "2027년부터 임업직불금 단가가 전년보다 최대 36% 오르고, 산림보호구역 산주에겐 보전지불제가 시행됩니다.",
+    "국민이 신청한 지역에도 산사태 기초조사를 하고, 노후 사방댐은 2년마다 정밀 점검합니다."
+   ],
+   "points": [
+    "산림청은 개청 60주년을 맞는 2027년부터 달라지는 산림분야 정책과 제도를 발표했다",
+    "2027년부터 전년 대비 최대 36% 인상된 임업직불금 단가를 적용하고, 산림보호구역 산주에게 보상하는 산림공익가치 보전지불제를 시행한다",
+    "3ha 미만 보전산지 해제 권한을 산림청장에서 시·도지사로 위임하고, 숲길 쉼터·매점·임산물판매장 설치 근거와 지방·민간정원 재정지원 근거를 마련한다",
+    "국민이 신청한 지역에도 산사태 기초조사를 실시하고 노후 사방댐 2년 주기 정밀 점검을 의무화하며, 소나무재선충병 위험목·피해목을 제거한다"
+   ],
+   "highlights": [
+    "임업직불금 단가 전년 대비 최대 36% 인상.",
+    "산림공익가치 보전지불제 시행, 산림보호구역 산주 보상.",
+    "3ha 미만 보전산지 해제 권한 시·도지사로 위임.",
+    "산사태 기초조사 신청제·노후 사방댐 2년 점검 의무화."
+   ],
+   "table": {
+    "title": "2027년 달라지는 산림정책 한눈에",
+    "columns": [
+     "분야",
+     "내용",
+     "대상"
+    ],
+    "rows": [
+     [
+      "임업 지원",
+      "임업직불금 최대 36% 인상",
+      "임업인·산주"
+     ],
+     [
+      "공익 보상",
+      "산림공익가치 보전지불제 시행",
+      "산림보호구역 산주"
+     ],
+     [
+      "권한 위임",
+      "3ha 미만 보전산지 해제 권한 시·도지사",
+      "지자체"
+     ],
+     [
+      "산림 안전",
+      "숲가꾸기 현장대리인 1명당 1개 사업장",
+      "산림사업 현장"
+     ],
+     [
+      "재난 대응",
+      "노후 사방댐 2년 주기 정밀 점검 의무화",
+      "산사태 취약지"
+     ]
+    ],
+    "note": "산림청 「숲으로 국민 행복 증진하고, 산림재난 대응 강화한다···달라지는 산림정책」(2026-12-31) 기준. 세부 시행 기준은 산림청 누리집에서 확인할 수 있습니다."
+   },
+   "checklist": [
+    "임업인이라면 인상된 2027년 임업직불금 단가와 신청 일정 확인하기",
+    "내 집 주변 산사태 취약지가 기초조사 신청 대상인지 지자체에 문의하기",
+    "5월 시행 임도법과 산림재난방지법 변경 내용 확인하기"
+   ],
+   "faq": [
+    {
+     "q": "임업직불금은 얼마나 오르나요?",
+     "a": "2027년부터 전년 대비 최대 36% 인상된 단가가 적용됩니다."
+    },
+    {
+     "q": "산림공익가치 보전지불제는 무엇인가요?",
+     "a": "산림의 공익적 가치를 지켜온 산림보호구역 산주에게 보상을 제공하는 제도로, 2027년부터 시행됩니다."
+    },
+    {
+     "q": "산사태 대책은 무엇인가요?",
+     "a": "국민이 신청한 지역에 대해서도 산사태 기초조사를 실시하고, 노후 사방댐은 2년 주기 정밀 점검을 의무화합니다."
+    },
+    {
+     "q": "임도 관련 제도는 어떻게 바뀌나요?",
+     "a": "5월 시행되는 임도의 설치 및 관리에 관한 법률에 따라 임도 예정노선 내 토지 수용·사용과 임도관리 등급제가 새로 도입됩니다."
+    }
+   ],
+   "body": [
+    {
+     "heading": "임업직불금 36% 오르고, 산주엔 \"공익 보전지불제\"",
+     "paragraphs": [
+      "산림청은 개청 60주년을 맞는 2027년을 앞두고 새해 달라지는 산림정책을 내놓았습니다. 기치는 \"푸른 60년, 더 푸른 미래로\"입니다.",
+      "가장 눈에 띄는 건 임업인 소득 지원입니다. 2027년부터 전년 대비 최대 36% 인상된 임업직불금 단가가 적용돼요.",
+      "청년 임업인과 임산물 스마트팜을 조성하려는 임업인에 대한 정책자금 융자 지원도 확대됩니다.",
+      "산림의 공익적 가치를 지켜온 산림보호구역 산주에게 보상하는 \"산림공익가치 보전지불제\"도 새로 시행됩니다."
+     ]
+    },
+    {
+     "heading": "3ha 미만 보전산지 해제 권한 시·도로",
+     "paragraphs": [
+      "지역이 숲을 더 자율적으로 활용할 수 있도록 3ha 미만 보전산지 해제 권한이 산림청장에서 시·도지사로 넘어갑니다.",
+      "지역 주민과 임업인의 소득을 높이고 숲길 이용객의 편의를 돕기 위해 숲길 쉼터·매점·임산물판매장을 설치할 수 있는 법적 근거도 마련됐어요.",
+      "지방정원과 민간정원의 조성·운영을 지원하는 재정 지원 근거도 새로 생깁니다.",
+      "산림경영 지원이나 재해방지에 필요한 일부 행위는 산지 일시사용 허가·신고 절차를 면제해 현장 부담을 줄입니다."
+     ]
+    },
+    {
+     "heading": "현장대리인 1명당 사업장 1개로…기계장비 40대 보급",
+     "paragraphs": [
+      "5월 시행을 앞둔 \"임도의 설치 및 관리에 관한 법률\"에 따라 임도 예정노선 안의 토지 수용·사용, 임도관리 등급제가 새로 도입됩니다.",
+      "숲가꾸기 현장대리인 한 명이 관리하는 사업장은 3개에서 1개로 줄어듭니다. 안전사고 위험을 낮추겠다는 취지입니다.",
+      "나무를 베는 작업자의 위험을 줄이기 위해 기계톱을 대신할 기계장비 40대도 보급됩니다.",
+      "산림사업 현장의 불공정 행위를 막기 위한 산림기술 신고포상금제가 신설되고, 공정신고 상담센터도 운영됩니다."
+     ]
+    },
+    {
+     "heading": "산사태 조사 신청제·사방댐 2년 점검…재선충병 위험목 제거",
+     "paragraphs": [
+      "재난 대응도 강화됩니다. 국민이 신청한 지역에 대해서도 산사태 기초조사를 실시하고, 노후 사방댐은 2년 주기로 정밀 점검을 받아야 합니다.",
+      "산림 내 소나무재선충병 위험목과 피해목을 제거해 안전 공간을 넓히고, 베어낸 나무를 자원으로 쓰는 기반 시설도 확충합니다.",
+      "2026년 11월 시행된 개정 산림재난방지법에 따라 시·군 단위 산림재난 주민대피계획 수립도 자리를 잡게 됩니다.",
+      "박은식 산림청장은 \"임업인이 필요한 지원을 제때 받고 임산업이 경쟁력을 갖출 수 있도록 정책과 제도를 개선하고 있다\"고 밝혔습니다."
+     ]
+    }
+   ],
+   "imageAlt": [
+    "눈이 얇게 덮인 숲길을 걷는 두 등산객의 뒷모습과 나무 사이로 쏟아지는 아침 햇살",
+    "소나무 숲을 굽어 지나는 눈 덮인 임도와 멀리 보이는 산림 작업자의 뒷모습"
+   ],
+   "imagePrompts": [
+    "Back-view silhouettes of two hikers in winter jackets walking a snow-dusted forest trail between tall straight pine trees, golden morning sun bursting through the trunks in visible rays, frost sparkling on the path, misty depth Editorial photojournalism, 35mm full-frame DSLR, natural light, shallow depth of field, cinematic contrast, backlit rim light, rich texture, horizontal 16:9 composition, no visible face, no identifiable person, no distorted hands, no text, no letters, no numbers, no signage, no price tags, no labels, no logos, no brand marks, no emblems, no watermark.",
+    "A narrow winding forest road curving through snow-dusted pine forest at sunrise, a lone forestry worker in a safety helmet seen from behind far down the road, warm golden light breaking over a ridge, cool blue shadows on the snow, wide cinematic view Editorial photojournalism, 35mm full-frame DSLR, natural light, shallow depth of field, cinematic contrast, backlit rim light, rich texture, horizontal 16:9 composition, no visible face, no identifiable person, no distorted hands, no text, no letters, no numbers, no signage, no price tags, no labels, no logos, no brand marks, no emblems, no watermark."
+   ],
+   "museImageRequests": [
+    {
+     "slot": 1,
+     "role": "hero",
+     "placement": "대표 이미지(본문 최상단 히어로·카드 썸네일)",
+     "width": 1344,
+     "height": 756,
+     "ratio": "16:9",
+     "format": "WebP q82, RGB 불투명, EXIF 제거",
+     "suggestedPath": "assets/img/dpick-issue-20270108-06-1.webp",
+     "descriptionKo": "눈이 얇게 덮인 숲길을 걷는 두 등산객의 뒷모습과 나무 사이로 쏟아지는 아침 햇살",
+     "promptEn": "Back-view silhouettes of two hikers in winter jackets walking a snow-dusted forest trail between tall straight pine trees, golden morning sun bursting through the trunks in visible rays, frost sparkling on the path, misty depth",
+     "negativePromptEn": "visible faces, close-up face, identifiable person, distorted hands, extra fingers, text, letters, numbers, logos, watermarks, brand marks, signage, price tags, cartoon, illustration, 3D render, blurry, low resolution, oversaturated, empty still life, flat lighting",
+     "alt": "눈이 얇게 덮인 숲길을 걷는 두 등산객의 뒷모습과 나무 사이로 쏟아지는 아침 햇살",
+     "caption": "2027년 달라지는 산림정책 (AI 생성 연출 이미지, 실제 산림과 무관)"
+    },
+    {
+     "slot": 2,
+     "role": "section",
+     "placement": "본문 ③ ＂현장대리인 1명당 사업장 1개로＂ 섹션 상단",
+     "width": 1344,
+     "height": 756,
+     "ratio": "16:9",
+     "format": "WebP q82, RGB 불투명, EXIF 제거",
+     "suggestedPath": "assets/img/dpick-issue-20270108-06-2.webp",
+     "descriptionKo": "소나무 숲을 굽어 지나는 눈 덮인 임도와 멀리 보이는 산림 작업자",
+     "promptEn": "A narrow winding forest road curving through snow-dusted pine forest at sunrise, a lone forestry worker in a safety helmet seen from behind far down the road, warm golden light breaking over a ridge, cool blue shadows on the snow, wide cinematic view",
+     "negativePromptEn": "visible faces, close-up face, identifiable person, distorted hands, extra fingers, text, letters, numbers, logos, watermarks, brand marks, signage, price tags, cartoon, illustration, 3D render, blurry, low resolution, oversaturated, empty still life, flat lighting",
+     "alt": "소나무 숲을 굽어 지나는 눈 덮인 임도와 멀리 보이는 산림 작업자의 뒷모습",
+     "caption": "임도법 5월 시행 (AI 생성 연출 이미지)"
+    }
+   ],
+   "readMinutes": 3,
+   "publishedAt": "2027-01-07T23:30:00Z",
+   "publishedAtKst": "2027-01-08 08:30 KST",
+   "author": "디픽넷 편집팀",
+   "byline": "디픽넷 편집팀",
+   "aiAssisted": true,
+   "checkedAt": "2027-01-02",
+   "checkedAtKst": "2027-01-02T20:46:48+09:00",
+   "disclosure": "이 글은 산림청 공개 보도자료를 바탕으로 디픽넷 편집팀이 정리한 참고용 정보입니다. 특정 상품 추천·제휴 링크 없음. 이 글에는 제휴 링크가 포함되지 않았습니다.",
+   "editorialNote": "디픽매거진 산림·정책. 작성: 디픽넷 편집팀. 2027년 1월 2일 확인한 산림청 「숲으로 국민 행복 증진하고, 산림재난 대응 강화한다···달라지는 산림정책」(2026-12-31)을 근거로 정리했습니다.",
+   "sources": [
+    "산림청 「숲으로 국민 행복 증진하고, 산림재난 대응 강화한다···달라지는 산림정책」(2026-12-31)"
+   ],
+   "sourceLinks": [
+    {
+     "org": "산림청",
+     "title": "숲으로 국민 행복 증진하고, 산림재난 대응 강화한다···달라지는 산림정책",
+     "date": "2026-12-31",
+     "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796252"
+    }
+   ],
+   "imageCaption": "본 이미지는 이해를 돕기 위한 AI 생성 연출 이미지입니다.",
+   "imageNotice": "본 이미지는 이해를 돕기 위한 참고용 AI 생성 연출 이미지입니다.",
+   "image": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@121b77a801051d9be0a4e0fc14f290092f6bffda/assets/img/dpick-issue-20270108-06-1.webp",
+   "images": [
+    "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@121b77a801051d9be0a4e0fc14f290092f6bffda/assets/img/dpick-issue-20270108-06-1.webp",
+    "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@121b77a801051d9be0a4e0fc14f290092f6bffda/assets/img/dpick-issue-20270108-06-2.webp"
+   ],
+   "imagesMain": [
+    "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-issue-20270108-06-1.webp",
+    "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-issue-20270108-06-2.webp"
+   ]
+  },
+  {
+   "id": "dpick-issue-20270108-07",
+   "kind": "original",
+   "badge": "디픽매거진",
+   "category": "경제·중소기업",
+   "title": "\"매출 2,104조 원·영업이익률 4.67%\"…중소기업 종사자는 21만 6천 명 줄었다",
+   "titleEmphasis": "2,104조",
+   "lead": [
+    "2025년 중소기업(소상공인 제외) 매출은 2,104조 원으로 1년 전보다 0.9% 늘었어요.",
+    "영업이익률은 4.67%로 0.62%p 올랐지만, 종사자 수는 21만 6천 명(2.7%) 줄었습니다.",
+    "경영자 평균 연령은 55.6세, 60세 이상 비중은 35.2%로 높아졌어요."
+   ],
+   "summary": "중소벤처기업부가 「2025년 기준 중소기업실태조사」 결과를 발표했다. 중소기업 매출은 2,104조 원으로 0.9% 늘고 영업이익률은 4.67%로 0.62%p 올랐지만, 종사자 수는 770만 2천 명으로 2.7% 줄었다. 경영자 평균 연령은 55.6세, 60세 이상 비중은 35.2%다.",
+   "metaDescription": "2025년 중소기업 매출 2,104조 원(+0.9%), 영업이익률 4.67%, 종사자 770만 2천 명(-2.7%). 중기업과 소기업의 온도차, 경영자 연령까지 숫자로 정리했습니다.",
+   "keywords": [
+    "중소기업실태조사",
+    "중소기업 매출",
+    "영업이익률",
+    "중소기업 종사자",
+    "중기업",
+    "소기업",
+    "경영자 평균 연령",
+    "중소벤처기업부"
+   ],
+   "hook": [
+    "2025년 중소기업 매출은 2,104조 원으로 0.9% 늘었지만, 종사자 수는 770만 2천 명으로 2.7% 줄었습니다.",
+    "영업이익률은 4.67%로 0.62%p 올랐고, 경영자 60세 이상 비중은 35.2%로 높아졌어요."
+   ],
+   "points": [
+    "중소벤처기업부는 「2025년 기준 중소기업실태조사」에서 중소기업(소상공인 제외) 매출액이 2,104조 원으로 전년보다 19조 원(0.9%) 늘었다고 밝혔다",
+    "종사자 수는 770만 2천 명으로 21만 6천 명(2.7%) 줄었고, 영업이익률은 4.67%로 0.62%p 상승했다",
+    "중기업은 매출이 4.0% 늘고 영업이익률이 4.03%에서 4.97%로 오른 반면, 소기업은 매출이 6.5% 줄고 영업이익률이 3.89%로 낮아졌다",
+    "경영자 평균 연령은 55.6세로 0.6세 높아졌고, 60세 이상 비중은 35.2%로 상승했다. 제조업에서는 47.7%가 60세 이상이다"
+   ],
+   "highlights": [
+    "2025년 중소기업 매출 2,104조 원(+0.9%), 영업이익률 4.67%.",
+    "종사자 770만 2천 명으로 21만 6천 명(-2.7%) 감소.",
+    "중기업 매출 +4.0% vs 소기업 -6.5%로 온도차.",
+    "경영자 평균 55.6세, 60세 이상 35.2%·제조업 47.7%."
+   ],
+   "table": {
+    "title": "2025년 기준 중소기업 주요 지표",
+    "columns": [
+     "지표",
+     "2025년",
+     "전년 대비"
+    ],
+    "rows": [
+     [
+      "매출액",
+      "2,104조 원",
+      "+0.9%"
+     ],
+     [
+      "종사자 수",
+      "770만 2천 명",
+      "-2.7%"
+     ],
+     [
+      "영업이익률",
+      "4.67%",
+      "+0.62%p"
+     ],
+     [
+      "자산총액",
+      "2,180조 원",
+      "+7.6%"
+     ],
+     [
+      "경영자 평균 연령",
+      "55.6세",
+      "+0.6세"
+     ],
+     [
+      "설비투자액",
+      "67조 원",
+      "-17.8조 원"
+     ]
+    ],
+    "note": "중소벤처기업부 「2025년 기준 중소기업실태조사」(2026-12-31) 기준. 소상공인을 제외한 16개 업종 중소기업 약 2만 개 표본, 국가승인통계 제142001호입니다."
+   },
+   "checklist": [
+    "중기업(+4.0%)과 소기업(-6.5%)의 매출 온도차 확인하기",
+    "제조업 수급기업 비중 48.9%와 공정거래 응답 46.0% 함께 보기",
+    "우리 회사 업종·규모가 전체 평균과 비교해 어디인지 확인하기"
+   ],
+   "faq": [
+    {
+     "q": "조사 대상은 무엇인가요?",
+     "a": "소상공인을 제외한 16개 업종 중소기업 약 2만 개 표본을 조사한 2025년 기준 자료로, 국가승인통계(제142001호)입니다."
+    },
+    {
+     "q": "매출은 늘었는데 종사자는 왜 줄었나요?",
+     "a": "매출은 0.9% 늘었지만 종사자 수는 770만 2천 명으로 2.7% 줄었습니다. 중기업 매출은 4.0% 늘고 소기업은 6.5% 줄어 규모별 온도차가 컸습니다."
+    },
+    {
+     "q": "영업이익률은 얼마인가요?",
+     "a": "4.67%로 전년보다 0.62%p 올랐습니다. 중기업은 4.97%, 소기업은 3.89%입니다."
+    },
+    {
+     "q": "거래 공정성은 좋아졌나요?",
+     "a": "위탁기업과의 거래가 공정하다고 응답한 수급기업 비중은 46.0%로 9.2%p 올랐고, 불공정 응답은 5.6%로 내렸습니다."
+    }
+   ],
+   "body": [
+    {
+     "heading": "매출 2,104조 원…증가폭은 0.9% 그쳐",
+     "paragraphs": [
+      "2025년 중소기업(소상공인 제외) 매출은 2,104조 원으로 전년보다 19조 원, 0.9% 늘었습니다.",
+      "같은 기간 종사자 수는 770만 2천 명으로 21만 6천 명(2.7%) 줄었어요. 매출은 늘었는데 일자리는 줄어든 모습입니다.",
+      "업종별로는 도·소매업이 653조 원, 제조업이 647조 원으로 전체 매출의 61.8%를 차지했습니다.",
+      "두 업종의 매출은 비슷했지만, 종사자는 제조업이 198만 6천 명으로 도·소매업(94만 8천 명)의 두 배를 넘었습니다."
+     ]
+    },
+    {
+     "heading": "중기업 웃고 소기업 울었다…영업이익률 4.67%",
+     "paragraphs": [
+      "중소기업 전체 영업이익률은 4.67%로 전년보다 0.62%p 올랐습니다.",
+      "하지만 규모별로 가르면 온도차가 큽니다. 중기업은 매출이 4.0% 늘고 영업이익률도 4.03%에서 4.97%로 올랐어요.",
+      "반대로 소기업은 매출이 6.5% 줄고, 영업이익률은 4.09%에서 3.89%로 내려앉았습니다.",
+      "자산총액은 7.6% 늘어난 2,180조 원으로, 제조업이 35.1%(765조 원)로 가장 큰 비중을 차지했습니다."
+     ]
+    },
+    {
+     "heading": "경영자 평균 55.6세, 제조업 절반이 60세 이상",
+     "paragraphs": [
+      "중소기업 경영자의 평균 연령은 55.6세로 전년보다 0.6세 높아졌습니다.",
+      "50세 이상 경영자가 72.9%를 차지했고, 60세 이상 비중은 33.3%에서 35.2%로 1.9%p 올랐어요.",
+      "특히 제조업에서는 경영자의 47.7%, 절반 가까이가 60세 이상입니다. 기업승계가 중요한 과제로 떠오르는 대목입니다.",
+      "평균 업력은 14.2년으로 전년(14.3년)과 비슷했고, 업력 10년 이상 기업 비중은 61.1%로 높아졌습니다."
+     ]
+    },
+    {
+     "heading": "설비투자 17.8조 원 줄고…수·위탁거래 \"공정\" 46%",
+     "paragraphs": [
+      "설비투자를 한 중소기업 비중은 53.6%로 전년과 비슷했지만, 투자액은 67조 원으로 17.8조 원 줄었습니다.",
+      "연구개발을 수행한 기업 비중은 15.3%로 0.2%p 올랐고, 연구개발비는 16.9조 원으로 0.5조 원 늘었어요.",
+      "수급기업 비중은 17.1%였고, 제조업에서는 두 곳 중 한 곳꼴(48.9%)이 수급기업이었습니다.",
+      "위탁기업과 거래가 공정하다고 답한 수급기업은 46.0%로 9.2%p 올랐고, 불공정 응답은 9.3%에서 5.6%로 내렸습니다."
+     ]
+    }
+   ],
+   "imageAlt": [
+    "해 질 무렵 파란 창가에서 증기 오르는 솥을 젓는 작은 식당 주인의 옆 실루엣",
+    "아침 햇살이 드는 작은 제조 공장 작업대에서 일하는 작업자의 뒷모습"
+   ],
+   "imagePrompts": [
+    "Side silhouette of a small neighborhood restaurant owner cooking over a steaming pot in a cozy kitchen at dusk, bright flame glow warming the face-free profile, blue evening light through the window, steam and warm tungsten light contrast Editorial photojournalism, 35mm full-frame DSLR, natural light, shallow depth of field, cinematic contrast, backlit rim light, rich texture, horizontal 16:9 composition, no visible face, no identifiable person, no distorted hands, no text, no letters, no numbers, no signage, no price tags, no labels, no logos, no brand marks, no emblems, no watermark.",
+    "Back-view silhouette of a worker in a small manufacturing workshop standing at a metal bench under a warm hanging lamp, morning sunlight streaming through dusty windows, neat stacks of parts, sparks of light on steel, shallow depth of field Editorial photojournalism, 35mm full-frame DSLR, natural light, shallow depth of field, cinematic contrast, backlit rim light, rich texture, horizontal 16:9 composition, no visible face, no identifiable person, no distorted hands, no text, no letters, no numbers, no signage, no price tags, no labels, no logos, no brand marks, no emblems, no watermark."
+   ],
+   "museImageRequests": [
+    {
+     "slot": 1,
+     "role": "hero",
+     "placement": "대표 이미지(본문 최상단 히어로·카드 썸네일)",
+     "width": 1344,
+     "height": 756,
+     "ratio": "16:9",
+     "format": "WebP q82, RGB 불투명, EXIF 제거",
+     "suggestedPath": "assets/img/dpick-issue-20270108-07-1.webp",
+     "descriptionKo": "해 질 무렵 파란 창가에서 증기 오르는 솥을 젓는 작은 식당 주인의 옆 실루엣",
+     "promptEn": "Side silhouette of a small neighborhood restaurant owner cooking over a steaming pot in a cozy kitchen at dusk, bright flame glow warming the face-free profile, blue evening light through the window, steam and warm tungsten light contrast",
+     "negativePromptEn": "visible faces, close-up face, identifiable person, distorted hands, extra fingers, text, letters, numbers, logos, watermarks, brand marks, signage, price tags, cartoon, illustration, 3D render, blurry, low resolution, oversaturated, empty still life, flat lighting",
+     "alt": "해 질 무렵 파란 창가에서 증기 오르는 솥을 젓는 작은 식당 주인의 옆 실루엣",
+     "caption": "2025년 중소기업 매출 2,104조 원 (AI 생성 연출 이미지, 실제 업체와 무관)"
+    },
+    {
+     "slot": 2,
+     "role": "section",
+     "placement": "본문 ① ＂매출 2,104조 원＂ 섹션 상단",
+     "width": 1344,
+     "height": 756,
+     "ratio": "16:9",
+     "format": "WebP q82, RGB 불투명, EXIF 제거",
+     "suggestedPath": "assets/img/dpick-issue-20270108-07-2.webp",
+     "descriptionKo": "아침 햇살이 드는 작은 제조 공장 작업대에서 일하는 작업자의 뒷모습",
+     "promptEn": "Back-view silhouette of a worker in a small manufacturing workshop standing at a metal bench under a warm hanging lamp, morning sunlight streaming through dusty windows, neat stacks of parts, sparks of light on steel, shallow depth of field",
+     "negativePromptEn": "visible faces, close-up face, identifiable person, distorted hands, extra fingers, text, letters, numbers, logos, watermarks, brand marks, signage, price tags, cartoon, illustration, 3D render, blurry, low resolution, oversaturated, empty still life, flat lighting",
+     "alt": "아침 햇살이 드는 작은 제조 공장 작업대에서 일하는 작업자의 뒷모습",
+     "caption": "중소기업 종사자 770만 2천 명 (AI 생성 연출 이미지)"
+    }
+   ],
+   "readMinutes": 3,
+   "publishedAt": "2027-01-07T23:30:00Z",
+   "publishedAtKst": "2027-01-08 08:30 KST",
+   "author": "디픽넷 편집팀",
+   "byline": "디픽넷 편집팀",
+   "aiAssisted": true,
+   "checkedAt": "2027-01-02",
+   "checkedAtKst": "2027-01-02T20:46:48+09:00",
+   "disclosure": "이 글은 중소벤처기업부 공개 보도자료를 바탕으로 디픽넷 편집팀이 정리한 참고용 정보입니다. 특정 상품 추천·제휴 링크 없음. 이 글에는 제휴 링크가 포함되지 않았습니다.",
+   "editorialNote": "디픽매거진 경제·중소기업. 작성: 디픽넷 편집팀. 2027년 1월 2일 확인한 중소벤처기업부 「「2025년 기준 중소기업실태조사」 결과 발표」(2026-12-31)를 근거로 정리했습니다.",
+   "sources": [
+    "중소벤처기업부 「「2025년 기준 중소기업실태조사」 결과 발표」(2026-12-31)"
+   ],
+   "sourceLinks": [
+    {
+     "org": "중소벤처기업부",
+     "title": "「2025년 기준 중소기업실태조사」 결과 발표",
+     "date": "2026-12-31",
+     "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796162"
+    }
+   ],
+   "imageCaption": "본 이미지는 이해를 돕기 위한 AI 생성 연출 이미지입니다.",
+   "imageNotice": "본 이미지는 이해를 돕기 위한 참고용 AI 생성 연출 이미지입니다.",
+   "image": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@121b77a801051d9be0a4e0fc14f290092f6bffda/assets/img/dpick-issue-20270108-07-1.webp",
+   "images": [
+    "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@121b77a801051d9be0a4e0fc14f290092f6bffda/assets/img/dpick-issue-20270108-07-1.webp",
+    "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@121b77a801051d9be0a4e0fc14f290092f6bffda/assets/img/dpick-issue-20270108-07-2.webp"
+   ],
+   "imagesMain": [
+    "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-issue-20270108-07-1.webp",
+    "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-issue-20270108-07-2.webp"
+   ]
+  },
+  {
+   "id": "dpick-issue-20270108-08",
+   "kind": "original",
+   "badge": "디픽매거진",
+   "category": "여행·문화유산",
+   "title": "\"경복궁에서 QR 찍으면 AI 해설\"…국가유산청 시범 운영, 4월 4대 궁·종묘로",
+   "titleEmphasis": "AI 해설",
+   "lead": [
+    "경복궁 안내 배너의 QR코드를 찍으면 AI가 연령·언어·위치에 맞춰 궁궐을 설명해 줍니다.",
+    "국가유산청이 12월 30일부터 시범 운영에 들어갔고, 4월에는 창덕궁·창경궁·덕수궁·종묘로 넓혀요.",
+    "한국어·영어·중국어·일본어 해설과 자유 질의응답, 위치기반 동행모드까지 쓸 수 있습니다."
+   ],
+   "summary": "국가유산청이 12월 30일부터 경복궁에서 인공지능(AI) 국가유산 해설서비스 시범 운영을 시작했다. 안내 배너의 QR코드를 찍으면 수준별·다국어 해설, 위치기반 동행모드, 자유 질의응답을 이용할 수 있다. 2027년 4월에는 4대 궁과 종묘로, 12월에는 조선왕릉으로 확대된다.",
+   "metaDescription": "경복궁에서 QR코드만 찍으면 AI가 연령·언어·위치에 맞춰 궁궐을 해설합니다. 국가유산청 시범 운영 기능과 4월 4대 궁·종묘 확대 일정을 정리했습니다.",
+   "keywords": [
+    "경복궁 AI 해설",
+    "국가유산청",
+    "경복궁 QR코드",
+    "위치기반 동행모드",
+    "창덕궁 창경궁 덕수궁 종묘",
+    "조선왕릉",
+    "AI 민생 10대 프로젝트",
+    "궁궐 여행"
+   ],
+   "hook": [
+    "경복궁 배너의 QR코드를 찍으면 AI가 어린이·전문가 눈높이와 4개 언어로 궁궐을 해설합니다.",
+    "12월 30일 시범 운영을 시작으로 4월엔 4대 궁·종묘, 12월엔 조선왕릉까지 넓어집니다."
+   ],
+   "points": [
+    "국가유산청은 12월 30일 경복궁에서 인공지능(AI)을 활용한 국가유산 해설서비스 시범 운영을 시작했다",
+    "경복궁 안내 홍보물(배너)의 QR코드를 촬영하면 누구나 이용할 수 있고, 일반사용자·어린이·전문사용자 수준별 맞춤형 해설을 제공한다",
+    "한국어·영어·중국어·일본어 다국어 해설, 이동 경로에 따른 전각별 위치기반 동행모드, 자유 질의응답 기능을 갖췄다",
+    "2027년 4월부터 창덕궁·창경궁·덕수궁 등 4대 궁과 종묘로 확대하고, 12월에는 조선왕릉까지 서비스를 넓힌다"
+   ],
+   "highlights": [
+    "12월 30일 경복궁에서 AI 국가유산 해설 시범 운영 시작.",
+    "QR코드 촬영으로 어린이·전문가·외국인 맞춤 해설.",
+    "위치기반 동행모드로 걷는 대로 전각 해설.",
+    "4월 4대 궁·종묘, 12월 조선왕릉까지 확대."
+   ],
+   "table": {
+    "title": "경복궁 AI 해설서비스 이렇게 씁니다",
+    "columns": [
+     "기능",
+     "내용",
+     "이용 팁"
+    ],
+    "rows": [
+     [
+      "수준별 해설",
+      "일반·어린이·전문사용자 맞춤",
+      "아이와 함께면 어린이 모드"
+     ],
+     [
+      "다국어 해설",
+      "한국어·영어·중국어·일본어",
+      "외국인 동행 시 유용"
+     ],
+     [
+      "위치기반 동행모드",
+      "이동 경로에 따라 전각별 해설",
+      "전각 안내 배너 QR 확인"
+     ],
+     [
+      "자유 질의응답",
+      "국가유산 관련 궁금증 질문",
+      "해설사 대기 없이 바로"
+     ],
+     [
+      "확대 일정",
+      "4월 4대 궁·종묘, 12월 조선왕릉",
+      "봄 나들이 계획에 참고"
+     ]
+    ],
+    "note": "국가유산청 「국가유산청, 경복궁에서 인공지능(AI) 해설서비스 시범 운영」(2026-12-31) 기준. 현장 운영 상황에 따라 이용 방법이 달라질 수 있습니다."
+   },
+   "checklist": [
+    "경복궁 입장 전 스마트폰 데이터와 카메라 권한 확인하기",
+    "안내 배너 QR코드를 찍고 연령·언어 모드 고르기",
+    "4월 확대 전까지는 경복궁에서만 시범 운영되는 점 기억하기"
+   ],
+   "faq": [
+    {
+     "q": "어디서 이용하나요?",
+     "a": "경복궁 내 안내 홍보물(배너)의 QR코드를 촬영하면 누구나 이용할 수 있습니다."
+    },
+    {
+     "q": "어떤 기능이 있나요?",
+     "a": "수준별 맞춤 해설, 한국어·영어·중국어·일본어 다국어 해설, 이동 경로에 따른 위치기반 동행모드, 자유 질의응답을 제공합니다."
+    },
+    {
+     "q": "언제 확대되나요?",
+     "a": "2027년 4월부터 창덕궁·창경궁·덕수궁 등 4대 궁과 종묘로 확대하고, 12월에는 조선왕릉까지 넓힐 계획입니다."
+    },
+    {
+     "q": "누가 만드나요?",
+     "a": "국가유산청이 AI 민생 10대 프로젝트의 일환으로 과학기술정보통신부·정보통신산업진흥원(NIPA)과 협력해 2027년까지 추진합니다."
+    }
+   ],
+   "body": [
+    {
+     "heading": "QR 한 번 찍으면 문 앞 해설사",
+     "paragraphs": [
+      "겨울 궁궐 나들이가 조금 더 쉬워집니다. 국가유산청이 12월 30일 경복궁에서 AI 국가유산 해설서비스 시범 운영을 시작했습니다.",
+      "경복궁 안에 설치된 안내 홍보물(배너)의 QR코드를 스마트폰으로 찍으면 누구나 바로 쓸 수 있어요.",
+      "그동안 현장 해설은 시간과 인력에 제약이 있었습니다. 이 서비스는 그런 제약을 보완하고 관람객 눈높이에 맞춘 설명을 제공합니다.",
+      "국가유산청은 시범 운영을 통해 이용 편의성과 개선점을 점검할 계획입니다."
+     ]
+    },
+    {
+     "heading": "어린이·전문가·외국인까지 눈높이 해설",
+     "paragraphs": [
+      "서비스는 먼저 관람객 수준에 맞춘 해설을 제공합니다. 일반사용자, 어린이, 전문사용자 중 고르면 됩니다.",
+      "언어도 한국어·영어·중국어·일본어 4개로 지원돼 외국인 동행이나 해외 여행객에게도 유용합니다.",
+      "궁궐 건물마다 다른 설명을 듣고 싶다면 걷는 경로에 따라 전각별 해설을 들려주는 \"위치기반 동행모드\"를 쓰면 됩니다.",
+      "국가유산에 대해 궁금한 점을 자유롭게 물어보고 답을 받는 질의응답 기능도 들어 있습니다."
+     ]
+    },
+    {
+     "heading": "걷는 대로 전각 설명…위치기반 동행모드",
+     "paragraphs": [
+      "경복궁은 넓어서 어디서부터 봐야 할지 막막할 때가 있습니다. 위치기반 동행모드는 현재 위치에 맞는 전각 설명을 이어 줍니다.",
+      "해설사 앞에서 줄을 서서 기다리지 않아도 되고, 들리지 않을까 아쉬울 일도 줄어듭니다.",
+      "이 사업은 정부의 \"AI 민생 10대 프로젝트\" 일환으로 과학기술정보통신부, 정보통신산업진흥원(NIPA)과 협력해 2027년까지 추진됩니다.",
+      "현장 상황에 따라 운영 방식이 바뀔 수 있으니, 방문 전 경복궁 안내를 확인하는 것이 좋습니다."
+     ]
+    },
+    {
+     "heading": "4월 4대 궁·종묘, 12월 조선왕릉까지",
+     "paragraphs": [
+      "국가유산청은 2027년 4월부터 창덕궁·창경궁·덕수궁 등 4대 궁과 종묘로 서비스를 확대합니다.",
+      "국가유산 사이 이동 경로와 주변 음식점을 연계한 관광 경로 추천 기능도 새로 도입됩니다.",
+      "같은 해 12월에는 조선왕릉까지 서비스 범위가 넓어질 예정입니다.",
+      "국가유산청은 \"국민 누구나 국가유산을 보다 쉽고 편리하게 이해하고 누릴 수 있도록 관련 서비스를 확대하겠다\"고 밝혔습니다."
+     ]
+    }
+   ],
+   "imageAlt": [
+    "겨울 아침 햇살 속 경복궁 근정전을 올려다보는 관람객의 뒷모습",
+    "서리 내린 궁궐 담장 옆을 걷는 겨울 코트 차림 관람객의 옆 실루엣"
+   ],
+   "imagePrompts": [
+    "Back-view silhouette of a visitor in a winter coat standing in the stone courtyard of Gyeongbokgung Palace looking up at the grand wooden palace hall, low golden winter sunrise flaring behind the curved tiled roof, long shadows across the flagstones, frosty air Editorial photojournalism, 35mm full-frame DSLR, natural light, shallow depth of field, cinematic contrast, backlit rim light, rich texture, horizontal 16:9 composition, no visible face, no identifiable person, no distorted hands, no text, no letters, no numbers, no signage, no price tags, no labels, no logos, no brand marks, no emblems, no watermark.",
+    "Side silhouette of a visitor in a long coat walking along the frost-dusted stone wall of a Korean palace at early morning, dramatic eaves and tiled roof overhead, warm sunlight rimming the silhouette, bare winter trees and mist in the courtyard Editorial photojournalism, 35mm full-frame DSLR, natural light, shallow depth of field, cinematic contrast, backlit rim light, rich texture, horizontal 16:9 composition, no visible face, no identifiable person, no distorted hands, no text, no letters, no numbers, no signage, no price tags, no labels, no logos, no brand marks, no emblems, no watermark."
+   ],
+   "museImageRequests": [
+    {
+     "slot": 1,
+     "role": "hero",
+     "placement": "대표 이미지(본문 최상단 히어로·카드 썸네일)",
+     "width": 1344,
+     "height": 756,
+     "ratio": "16:9",
+     "format": "WebP q82, RGB 불투명, EXIF 제거",
+     "suggestedPath": "assets/img/dpick-issue-20270108-08-1.webp",
+     "descriptionKo": "겨울 아침 햇살 속 경복궁 근정전을 올려다보는 관람객의 뒷모습",
+     "promptEn": "Back-view silhouette of a visitor in a winter coat standing in the stone courtyard of Gyeongbokgung Palace looking up at the grand wooden palace hall, low golden winter sunrise flaring behind the curved tiled roof, long shadows across the flagstones, frosty air",
+     "negativePromptEn": "visible faces, close-up face, identifiable person, distorted hands, extra fingers, text, letters, numbers, logos, watermarks, brand marks, signage, price tags, cartoon, illustration, 3D render, blurry, low resolution, oversaturated, empty still life, flat lighting",
+     "alt": "겨울 아침 햇살 속 경복궁 근정전을 올려다보는 관람객의 뒷모습",
+     "caption": "경복궁 AI 해설서비스 시범 운영 (AI 생성 연출 이미지, 실제 현장과 무관)"
+    },
+    {
+     "slot": 2,
+     "role": "section",
+     "placement": "본문 ① ＂QR 한 번 찍으면 문 앞 해설사＂ 섹션 상단",
+     "width": 1344,
+     "height": 756,
+     "ratio": "16:9",
+     "format": "WebP q82, RGB 불투명, EXIF 제거",
+     "suggestedPath": "assets/img/dpick-issue-20270108-08-2.webp",
+     "descriptionKo": "서리 내린 궁궐 담장 옆을 걷는 겨울 코트 차림 관람객의 옆 실루엣",
+     "promptEn": "Side silhouette of a visitor in a long coat walking along the frost-dusted stone wall of a Korean palace at early morning, dramatic eaves and tiled roof overhead, warm sunlight rimming the silhouette, bare winter trees and mist in the courtyard",
+     "negativePromptEn": "visible faces, close-up face, identifiable person, distorted hands, extra fingers, text, letters, numbers, logos, watermarks, brand marks, signage, price tags, cartoon, illustration, 3D render, blurry, low resolution, oversaturated, empty still life, flat lighting",
+     "alt": "서리 내린 궁궐 담장 옆을 걷는 겨울 코트 차림 관람객의 옆 실루엣",
+     "caption": "4월 4대 궁·종묘로 확대 (AI 생성 연출 이미지)"
+    }
+   ],
+   "readMinutes": 3,
+   "publishedAt": "2027-01-07T23:30:00Z",
+   "publishedAtKst": "2027-01-08 08:30 KST",
+   "author": "디픽넷 편집팀",
+   "byline": "디픽넷 편집팀",
+   "aiAssisted": true,
+   "checkedAt": "2027-01-02",
+   "checkedAtKst": "2027-01-02T20:46:48+09:00",
+   "disclosure": "이 글은 국가유산청 공개 보도자료를 바탕으로 디픽넷 편집팀이 정리한 참고용 정보입니다. 특정 상품 추천·제휴 링크 없음. 이 글에는 제휴 링크가 포함되지 않았습니다.",
+   "editorialNote": "디픽매거진 여행·문화유산. 작성: 디픽넷 편집팀. 2027년 1월 2일 확인한 국가유산청 「국가유산청, 경복궁에서 인공지능(AI) 해설서비스 시범 운영」(2026-12-31)을 근거로 정리했습니다.",
+   "sources": [
+    "국가유산청 「국가유산청, 경복궁에서 인공지능(AI) 해설서비스 시범 운영」(2026-12-31)"
+   ],
+   "sourceLinks": [
+    {
+     "org": "국가유산청",
+     "title": "국가유산청, 경복궁에서 인공지능(AI) 해설서비스 시범 운영",
+     "date": "2026-12-31",
+     "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796173"
+    }
+   ],
+   "imageCaption": "본 이미지는 이해를 돕기 위한 AI 생성 연출 이미지입니다.",
+   "imageNotice": "본 이미지는 이해를 돕기 위한 참고용 AI 생성 연출 이미지입니다.",
+   "image": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@121b77a801051d9be0a4e0fc14f290092f6bffda/assets/img/dpick-issue-20270108-08-1.webp",
+   "images": [
+    "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@121b77a801051d9be0a4e0fc14f290092f6bffda/assets/img/dpick-issue-20270108-08-1.webp",
+    "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@121b77a801051d9be0a4e0fc14f290092f6bffda/assets/img/dpick-issue-20270108-08-2.webp"
+   ],
+   "imagesMain": [
+    "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-issue-20270108-08-1.webp",
+    "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-issue-20270108-08-2.webp"
+   ]
+  },
+  {
+   "id": "dpick-issue-20270108-09",
+   "kind": "original",
+   "badge": "디픽매거진",
+   "category": "여행·복지",
+   "title": "\"누구나 차별 없이 여행\"…문체부, 무장애 관광 표준조례안 첫 마련",
+   "titleEmphasis": "무장애 관광",
+   "lead": [
+    "장애·고령·임신·영유아 동반까지, 여행에 어려움이 있는 사람을 위한 \"무장애 관광 표준조례안\"이 처음 나왔어요.",
+    "문체부와 한국소비자원이 함께 만들어 지자체가 조례를 제·개정할 때 활용하도록 권장합니다.",
+    "지금 전국 243개 지자체 중 무장애 관광 조례가 있는 곳은 97곳, 약 40%뿐이에요."
+   ],
+   "summary": "문화체육관광부가 한국소비자원과 함께 \"무장애 관광 표준조례안\"을 처음 마련했다. 무장애 관광 기본계획과 연도별 시행계획 수립, 무장애관광지원센터 운영, 관광취약계층 범위 확대(장애·고령·임신·영유아 동반 등), 정보 접근성 강화를 담았다. 현재 관련 조례가 있는 지자체는 243곳 중 97곳이다.",
+   "metaDescription": "문체부와 한국소비자원이 무장애 관광 표준조례안을 처음 마련했습니다. 기본계획·지원센터·취약계층 범위 확대와 지자체 조례 현황(243곳 중 97곳)을 정리했습니다.",
+   "keywords": [
+    "무장애 관광",
+    "무장애 관광 표준조례안",
+    "관광취약계층",
+    "무장애관광지원센터",
+    "문화체육관광부",
+    "한국소비자원",
+    "장애인 여행",
+    "지자체 조례"
+   ],
+   "hook": [
+    "여행에 어려움이 있는 사람도 차별 없이 다닐 수 있도록 문체부가 \"무장애 관광 표준조례안\"을 처음 만들었습니다.",
+    "전국 243개 지자체 중 무장애 관광 조례가 있는 곳은 97곳, 약 40%에 그쳤어요."
+   ],
+   "points": [
+    "문화체육관광부는 한국소비자원과 함께 누구나 차별 없이 여행할 수 있도록 \"무장애 관광 표준조례안\"을 최초로 마련했다",
+    "무장애 관광 기본계획(5년 주기)과 연도별 시행계획 수립 등 지방자치단체의 책무를 명시하고, 무장애관광지원센터 설치·운영 근거를 담았다",
+    "관광취약계층 범위를 장애·고령·임신·영유아 동반 등 영구적·일시적으로 관광활동이 어려운 사람까지 넓혔다",
+    "현재 무장애 관광 관련 조례가 있는 지자체는 전체 243개 중 97곳(약 40%)이다"
+   ],
+   "highlights": [
+    "무장애 관광 표준조례안 최초 마련.",
+    "지자체에 5년 주기 기본계획·지원센터 근거 제시.",
+    "취약계층 범위를 장애·고령·임신·영유아 동반까지 확대.",
+    "관련 조례 있는 지자체 243곳 중 97곳(40%)."
+   ],
+   "table": {
+    "title": "무장애 관광 표준조례안 주요 내용",
+    "columns": [
+     "항목",
+     "내용",
+     "효과"
+    ],
+    "rows": [
+     [
+      "기본계획",
+      "5년 주기 기본계획·연도별 시행계획",
+      "지자체 책무 명시"
+     ],
+     [
+      "취약계층 범위",
+      "장애·고령·임신·영유아 동반 등",
+      "사각지대 축소"
+     ],
+     [
+      "지원센터",
+      "무장애관광지원센터 설치·운영",
+      "사업 추진력 강화"
+     ],
+     [
+      "협력체계",
+      "관광취약계층·유관기관 참여",
+      "경험을 정책에 반영"
+     ],
+     [
+      "정보 제공",
+      "무장애 관광 정보 온·오프라인 제공",
+      "정보 접근성 향상"
+     ]
+    ],
+    "note": "문화체육관광부 「누구나 차별 없이 여행할 수 있도록 \"무장애 관광 표준조례안\" 최초 마련」(2026-12-31) 기준. 조례 제·개정은 지자체 의회 절차에 따라 달라집니다."
+   },
+   "checklist": [
+    "내 지역에 무장애 관광 조례가 있는지 지자체 누리집에서 확인하기",
+    "여행 전 무장애 관광 정보(경사로·화장실·대여) 미리 확인하기",
+    "관광취약계층과 동행하면 지자체·관광기관 의견 창구 활용하기"
+   ],
+   "faq": [
+    {
+     "q": "표준조례안은 무엇인가요?",
+     "a": "지자체가 무장애 관광 조례를 만들거나 고칠 때 참고할 수 있도록 문체부와 한국소비자원이 처음 마련한 표준안입니다."
+    },
+    {
+     "q": "무장애 관광이란 무엇인가요?",
+     "a": "관광 활동에 어려움이 있는 사람들이 물리적·사회적 장벽 없이 접근할 수 있는 관광을 말합니다(관광진흥법 제2조 제13호)."
+    },
+    {
+     "q": "누가 대상인가요?",
+     "a": "장애, 고령, 임신, 영유아 동반 등 영구적·일시적으로 관광활동이 어려운 사람까지 범위를 넓혔습니다."
+    },
+    {
+     "q": "조례가 있는 지자체는 몇 곳인가요?",
+     "a": "전체 243개 중 97곳(약 40%)입니다. 문체부는 지자체 조례 제·개정을 독려할 예정입니다."
+    }
+   ],
+   "body": [
+    {
+     "heading": "표준조례안이 처음 생겼다",
+     "paragraphs": [
+      "문체부는 누구나 차별 없이 여행할 수 있도록 한국소비자원과 함께 \"무장애 관광 표준조례안\"을 처음으로 마련했습니다.",
+      "무장애 관광은 관광 활동에 어려움이 있는 사람이 물리적·사회적 장벽 없이 접근할 수 있는 관광을 뜻합니다.",
+      "그동안 문체부는 무장애 관광환경 조성 사업으로 물리적 기반을 넓혀 왔지만, 지자체마다 기준이 달랐어요.",
+      "유관기관 협력체계가 없거나 선언적 규정에 그쳐 실효성이 낮다는 한계도 있었습니다."
+     ]
+    },
+    {
+     "heading": "기본계획·지원센터·협력체계, 지자체 책무로",
+     "paragraphs": [
+      "표준조례안은 무장애 관광 기본계획을 5년 주기로 세우고 연도별 시행계획을 수립·시행하도록 지자체의 책무를 명시했습니다.",
+      "무장애 관광환경 조성 사업을 효율적으로 추진할 수 있도록 \"무장애관광지원센터\"를 설치·운영하는 근거도 담겼습니다.",
+      "다른 지자체, 지역 관광기관, 관광취약계층과 협력체계를 만들어 관광취약계층의 경험을 정책에 반영하도록 했어요.",
+      "기존에는 법령에 정한 관광취약계층만 다뤘다면, 이제는 영구적·일시적으로 관광활동이 어려운 사람까지 범위가 넓어집니다."
+     ]
+    },
+    {
+     "heading": "정보 접근성 높인다…장애·고령·임신·영유아 동반",
+     "paragraphs": [
+      "장애, 고령, 임신, 영유아 동반까지 고려한 점이 눈에 띕니다. 여행이 어려운 이유는 사람마다 다르기 때문입니다.",
+      "조례안은 관광취약계층의 정보 접근성을 높이기 위해 무장애 관광 관련 정보를 온·오프라인 매체로 제공하도록 했습니다.",
+      "경사로나 화장실, 대여 장비처럼 여행 전에 꼭 필요한 정보를 미리 알 수 있게 하겠다는 취지입니다.",
+      "지자체가 조례를 정비할 때 실제 관광객의 목소리를 반영하는 구조를 만들자는 것도 이번 표준안의 핵심입니다."
+     ]
+    },
+    {
+     "heading": "조례 있는 곳 40%뿐…문체부 \"격차 줄일 것\"",
+     "paragraphs": [
+      "현재 무장애 관광 관련 조례가 있는 지자체는 전체 243개 중 97곳, 약 40%에 그칩니다.",
+      "문체부는 앞으로 지자체가 관련 조례를 제·개정할 때 표준조례안을 적극 활용하도록 독려할 예정입니다.",
+      "강동진 관광정책국장은 \"전국 어디서나 누구나 차별 없이 여행할 수 있는 관광환경을 조성하겠다\"고 밝혔습니다.",
+      "표준조례안은 강제 규정이 아니라 지자체가 참고하는 안이므로, 실제 적용 시점은 각 지방의회의 조례 제정에 달려 있습니다."
+     ]
+    }
+   ],
+   "imageAlt": [
+    "겨울 억새가 우거진 나무데크 산책로를 휠체어 이용자와 동행인이 함께 걷는 뒷모습",
+    "해 질 무렵 얼어붙은 호숫가 무장애 데크를 걷는 가족과 휠체어 이용자의 실루엣"
+   ],
+   "imagePrompts": [
+    "Back-view silhouette of a person in a wheelchair and a companion in winter coats traveling together along a wide wooden boardwalk trail through tall golden winter reeds, low afternoon sun backlighting them, warm glow on the horizon, gentle and hopeful mood Editorial photojournalism, 35mm full-frame DSLR, natural light, shallow depth of field, cinematic contrast, backlit rim light, rich texture, horizontal 16:9 composition, no visible face, no identifiable person, no distorted hands, no text, no letters, no numbers, no signage, no price tags, no labels, no logos, no brand marks, no emblems, no watermark.",
+    "Side silhouettes of a family with a stroller and a wheelchair user moving along a gentle accessible ramp toward a frozen winter lake at sunset, orange and pink sky reflecting on the ice, long shadows, calm inclusive atmosphere Editorial photojournalism, 35mm full-frame DSLR, natural light, shallow depth of field, cinematic contrast, backlit rim light, rich texture, horizontal 16:9 composition, no visible face, no identifiable person, no distorted hands, no text, no letters, no numbers, no signage, no price tags, no labels, no logos, no brand marks, no emblems, no watermark."
+   ],
+   "museImageRequests": [
+    {
+     "slot": 1,
+     "role": "hero",
+     "placement": "대표 이미지(본문 최상단 히어로·카드 썸네일)",
+     "width": 1344,
+     "height": 756,
+     "ratio": "16:9",
+     "format": "WebP q82, RGB 불투명, EXIF 제거",
+     "suggestedPath": "assets/img/dpick-issue-20270108-09-1.webp",
+     "descriptionKo": "겨울 억새가 우거진 나무데크 산책로를 휠체어 이용자와 동행인이 함께 걷는 뒷모습",
+     "promptEn": "Back-view silhouette of a person in a wheelchair and a companion in winter coats traveling together along a wide wooden boardwalk trail through tall golden winter reeds, low afternoon sun backlighting them, warm glow on the horizon, gentle and hopeful mood",
+     "negativePromptEn": "visible faces, close-up face, identifiable person, distorted hands, extra fingers, text, letters, numbers, logos, watermarks, brand marks, signage, price tags, cartoon, illustration, 3D render, blurry, low resolution, oversaturated, empty still life, flat lighting",
+     "alt": "겨울 억새가 우거진 나무데크 산책로를 휠체어 이용자와 동행인이 함께 걷는 뒷모습",
+     "caption": "무장애 관광 표준조례안 첫 마련 (AI 생성 연출 이미지, 실제 장소와 무관)"
+    },
+    {
+     "slot": 2,
+     "role": "section",
+     "placement": "본문 ③ ＂정보 접근성 높인다＂ 섹션 상단",
+     "width": 1344,
+     "height": 756,
+     "ratio": "16:9",
+     "format": "WebP q82, RGB 불투명, EXIF 제거",
+     "suggestedPath": "assets/img/dpick-issue-20270108-09-2.webp",
+     "descriptionKo": "해 질 무렵 얼어붙은 호숫가 무장애 데크를 걷는 가족과 휠체어 이용자의 실루엣",
+     "promptEn": "Side silhouettes of a family with a stroller and a wheelchair user moving along a gentle accessible ramp toward a frozen winter lake at sunset, orange and pink sky reflecting on the ice, long shadows, calm inclusive atmosphere",
+     "negativePromptEn": "visible faces, close-up face, identifiable person, distorted hands, extra fingers, text, letters, numbers, logos, watermarks, brand marks, signage, price tags, cartoon, illustration, 3D render, blurry, low resolution, oversaturated, empty still life, flat lighting",
+     "alt": "해 질 무렵 얼어붙은 호숫가 무장애 데크를 걷는 가족과 휠체어 이용자의 실루엣",
+     "caption": "관광취약계층 범위 확대 (AI 생성 연출 이미지)"
+    }
+   ],
+   "readMinutes": 3,
+   "publishedAt": "2027-01-07T23:30:00Z",
+   "publishedAtKst": "2027-01-08 08:30 KST",
+   "author": "디픽넷 편집팀",
+   "byline": "디픽넷 편집팀",
+   "aiAssisted": true,
+   "checkedAt": "2027-01-02",
+   "checkedAtKst": "2027-01-02T20:46:48+09:00",
+   "disclosure": "이 글은 문화체육관광부 공개 보도자료를 바탕으로 디픽넷 편집팀이 정리한 참고용 정보입니다. 특정 상품 추천·제휴 링크 없음. 이 글에는 제휴 링크가 포함되지 않았습니다.",
+   "editorialNote": "디픽매거진 여행·복지. 작성: 디픽넷 편집팀. 2027년 1월 2일 확인한 문화체육관광부 「누구나 차별 없이 여행할 수 있도록 ‘무장애 관광 표준조례안’ 최초 마련」(2026-12-31)을 근거로 정리했습니다.",
+   "sources": [
+    "문화체육관광부 「누구나 차별 없이 여행할 수 있도록 ‘무장애 관광 표준조례안’ 최초 마련」(2026-12-31)"
+   ],
+   "sourceLinks": [
+    {
+     "org": "문화체육관광부",
+     "title": "누구나 차별 없이 여행할 수 있도록 ‘무장애 관광 표준조례안’ 최초 마련",
+     "date": "2026-12-31",
+     "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796158"
+    }
+   ],
+   "imageCaption": "본 이미지는 이해를 돕기 위한 AI 생성 연출 이미지입니다.",
+   "imageNotice": "본 이미지는 이해를 돕기 위한 참고용 AI 생성 연출 이미지입니다.",
+   "image": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@121b77a801051d9be0a4e0fc14f290092f6bffda/assets/img/dpick-issue-20270108-09-1.webp",
+   "images": [
+    "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@121b77a801051d9be0a4e0fc14f290092f6bffda/assets/img/dpick-issue-20270108-09-1.webp",
+    "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@121b77a801051d9be0a4e0fc14f290092f6bffda/assets/img/dpick-issue-20270108-09-2.webp"
+   ],
+   "imagesMain": [
+    "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-issue-20270108-09-1.webp",
+    "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-issue-20270108-09-2.webp"
+   ]
+  },
+  {
+   "id": "dpick-issue-20270108-10",
+   "kind": "original",
+   "badge": "디픽매거진",
+   "category": "반려동물·생활",
+   "title": "\"우리 강아지 진짜 나이는?\"…농진청, DNA로 노화 읽는 안내서 발간",
+   "titleEmphasis": "진짜 나이",
+   "lead": [
+    "같은 8살이라도 몸의 노화 정도는 다를 수 있어요.",
+    "농촌진흥청이 \"달력 나이\"와 혈액 속 DNA로 추정하는 \"신체 나이\"를 구분해 반려견 건강관리법을 담은 안내서를 냈어요.",
+    "신체 나이가 달력 나이보다 높으면 수의사와 상담해 심장·신장·치아 검진 주기를 정하라고 권합니다."
+   ],
+   "summary": "농촌진흥청이 반려견의 노화 특성과 건강관리법을 담은 안내서 \"우리 강아지의 진짜 나이와 건강하게 나이 드는 법\"을 발간했다. 달력 나이와 혈액 속 DNA 변화로 추정하는 신체 나이를 구분하고, 신체 나이가 높게 평가되면 수의사와 상담해 검진 항목과 주기를 정하도록 안내한다.",
+   "metaDescription": "농촌진흥청이 반려견의 달력 나이와 DNA로 추정하는 신체 나이를 설명한 안내서를 발간했습니다. 노화 징후와 수의사 상담 기준, 검진 항목을 정리했습니다.",
+   "keywords": [
+    "반려견 나이",
+    "강아지 신체 나이",
+    "반려견 노화",
+    "농촌진흥청",
+    "국립축산과학원",
+    "반려견 건강검진",
+    "강아지 DNA",
+    "노령견 관리"
+   ],
+   "hook": [
+    "같은 나이의 강아지라도 몸의 노화 정도는 다를 수 있습니다. 혈액 속 DNA로 추정하는 \"신체 나이\"가 기준이 됩니다.",
+    "신체 나이가 달력 나이보다 높게 나오면 수의사와 상담해 심장·신장·치아 검진 주기를 정하라고 권합니다."
+   ],
+   "points": [
+    "농촌진흥청은 반려견의 노화 특성과 개체별 건강관리법을 담은 안내서 \"우리 강아지의 진짜 나이와 건강하게 나이 드는 법\"을 발간했다",
+    "태어난 뒤 흐른 시간인 \"달력 나이\"와 혈액 속 DNA의 노화 관련 변화를 분석해 추정하는 \"신체 나이\"를 구분해 설명했다",
+    "품종·체격별 기대수명과 노화 양상, 근골격계·피부 기능 변화를 담아 보호자가 노화 징후를 살펴볼 수 있게 했다",
+    "신체 나이가 달력 나이보다 높게 평가되면 수의사와 상담해 건강 상태를 점검하고 심장·신장·치아 등 검진 항목과 주기를 정하도록 안내했다"
+   ],
+   "highlights": [
+    "농진청, 반려견 노화·건강관리 안내서 발간.",
+    "달력 나이와 DNA로 추정하는 신체 나이 구분.",
+    "품종·체격별 기대수명과 노화 징후 정리.",
+    "신체 나이 높으면 수의사 상담…검진 주기 결정."
+   ],
+   "table": {
+    "title": "달력 나이와 신체 나이 비교",
+    "columns": [
+     "구분",
+     "달력 나이",
+     "신체 나이"
+    ],
+    "rows": [
+     [
+      "뜻",
+      "태어난 뒤 흐른 시간",
+      "몸의 노화 상태"
+     ],
+     [
+      "알아보는 법",
+      "출생일 기준",
+      "혈액 속 DNA 변화 분석"
+     ],
+     [
+      "같은 나이",
+      "모두 같음",
+      "개체마다 다름"
+     ],
+     [
+      "활용",
+      "기준 나이",
+      "검진 주기·상담 참고"
+     ],
+     [
+      "주의",
+      "노화를 놓치기 쉬움",
+      "높게 나오면 수의사 상담"
+     ]
+    ],
+    "note": "농촌진흥청 「우리 반려견 ‘진짜 나이’ 보는 법, 건강 관리법 안내」(2026-12-31) 기준. 신체 나이는 연구 결과에 기반한 추정치로, 개체 상태에 따라 다를 수 있습니다."
+   },
+   "checklist": [
+    "우리 강아지의 달력 나이와 최근 건강검진 결과 함께 보기",
+    "신체 나이가 높게 평가되면 수의사와 심장·신장·치아 검진 주기 상담하기",
+    "안내서를 농촌진흥청 농업과학도서관 누리집에서 읽어보기"
+   ],
+   "faq": [
+    {
+     "q": "신체 나이는 어떻게 추정하나요?",
+     "a": "혈액 속 DNA에 나타나는 노화 관련 변화를 분석해 추정하는 생물학적 나이입니다."
+    },
+    {
+     "q": "신체 나이가 높게 나오면 어떻게 하나요?",
+     "a": "수의사와 상담해 건강 상태를 점검하고 심장·신장·치아 등 주요 검진 항목과 주기를 정하도록 안내합니다."
+    },
+    {
+     "q": "안내서는 어디서 볼 수 있나요?",
+     "a": "농촌진흥청 농업과학도서관 누리집에서 볼 수 있고, 국회도서관·국립중앙도서관·국가기록원 등에도 배포할 예정입니다."
+    },
+    {
+     "q": "어떤 내용이 담겼나요?",
+     "a": "달력 나이와 신체 나이의 차이, 품종·체격별 기대수명과 노화 양상, 근골격계·피부 기능 변화, 건강관리법을 담았습니다."
+    }
+   ],
+   "body": [
+    {
+     "heading": "같은 나이인데 노화 속도가 다르다",
+     "paragraphs": [
+      "강아지 나이를 사람 나이로 환산할 때 흔히 \"1살은 7살\"처럼 단순 계산을 씁니다. 하지만 실제 노화는 훨씬 개체별로 다릅니다.",
+      "농촌진흥청은 같은 나이의 반려견이라도 활발하고 건강한 개체가 있는가 하면, 질환이나 기능 저하를 겪는 개체도 있다고 설명했습니다.",
+      "그래서 보호자가 알아야 할 것은 달력상 나이만이 아닙니다. 몸이 실제로 얼마나 늙었는지를 함께 봐야 해요.",
+      "농촌진흥청은 이런 내용을 보호자 눈높이에 맞춰 풀어낸 안내서 \"우리 강아지의 진짜 나이와 건강하게 나이 드는 법\"을 발간했습니다."
+     ]
+    },
+    {
+     "heading": "혈액 속 DNA로 읽는 신체 나이",
+     "paragraphs": [
+      "안내서는 먼저 태어난 뒤 시간을 뜻하는 \"달력 나이\"와 몸의 노화 상태를 반영하는 \"신체 나이\"를 구분합니다.",
+      "신체 나이는 혈액 속 DNA에 나타나는 노화 관련 변화를 분석해 추정하는 생물학적 나이입니다.",
+      "같은 달력 나이라도 신체 나이가 높게 나오면 노화가 더 진행됐을 수 있다는 뜻이에요.",
+      "안내서는 신체 나이의 개념과 함께, 이 값이 반려견의 노화 상태를 파악하는 데 어떤 도움이 되는지 설명합니다."
+     ]
+    },
+    {
+     "heading": "품종·체격별 기대수명과 노화 징후",
+     "paragraphs": [
+      "품종과 체격에 따라 기대수명과 노화 양상이 다르다는 점도 짚었습니다.",
+      "나이가 들면서 나타나는 근골격계와 피부 기능 변화를 정리해, 보호자가 집에서도 노화 징후를 살펴볼 수 있게 했어요.",
+      "예를 들어 걷는 속도나 피부 탄력, 털 상태의 변화를 꾸준히 기록해 두면 수의사 상담에 도움이 됩니다.",
+      "안내서는 농촌진흥청 농업과학도서관 누리집에서 볼 수 있고, 국회도서관·국립중앙도서관·국가기록원 등에도 배포할 예정입니다."
+     ]
+    },
+    {
+     "heading": "높게 나오면 수의사 상담…검진 주기 정하기",
+     "paragraphs": [
+      "신체 나이 평가 결과는 수의사와의 상담에 참고하는 용도로 쓰입니다.",
+      "신체 나이가 달력 나이보다 높게 평가되면 수의사와 상담해 건강 상태를 점검하고, 심장·신장·치아 등 주요 검진 항목과 주기를 정하도록 했습니다.",
+      "국립축산과학원 강석진 과장은 \"반려견이 건강하게 나이 들고 보호자와 더 오래 함께할 수 있도록 연구 성과를 알기 쉽게 전달하겠다\"고 밝혔습니다.",
+      "노령견과 함께 산다면 최근 검진 기록을 챙겨 병원에서 상담해 보는 것이 좋습니다. 평소보다 천천히 걷거나 잠이 많아졌다면 노화 신호일 수 있어요."
+     ]
+    }
+   ],
+   "imageAlt": [
+    "눈 내린 저녁 공원길에서 회색 입술의 늙은 개와 산책하는 보호자의 뒷모습",
+    "겨울 아침 햇살을 바라보는 회색 입술의 노령견 얼굴 근접 촬영"
+   ],
+   "imagePrompts": [
+    "Back-view silhouette of a person in a long winter coat walking a gray-muzzled retriever on a leash along a snowy park path at evening, warm streetlamp backlight glowing through falling snow, blue twilight, long shadows on the snow Editorial photojournalism, 35mm full-frame DSLR, natural light, shallow depth of field, cinematic contrast, backlit rim light, rich texture, horizontal 16:9 composition, no visible face, no identifiable person, no distorted hands, no text, no letters, no numbers, no signage, no price tags, no labels, no logos, no brand marks, no emblems, no watermark.",
+    "Close-up of an old dog with a graying muzzle and frosted whiskers looking toward the low winter morning sun, snow-dusted fur glowing in warm rim light, blurred frosty park path behind, shallow depth of field, tender editorial portrait Editorial photojournalism, 35mm full-frame DSLR, natural light, shallow depth of field, cinematic contrast, backlit rim light, rich texture, horizontal 16:9 composition, no visible face, no identifiable person, no distorted hands, no text, no letters, no numbers, no signage, no price tags, no labels, no logos, no brand marks, no emblems, no watermark."
+   ],
+   "museImageRequests": [
+    {
+     "slot": 1,
+     "role": "hero",
+     "placement": "대표 이미지(본문 최상단 히어로·카드 썸네일)",
+     "width": 1344,
+     "height": 756,
+     "ratio": "16:9",
+     "format": "WebP q82, RGB 불투명, EXIF 제거",
+     "suggestedPath": "assets/img/dpick-issue-20270108-10-1.webp",
+     "descriptionKo": "눈 내린 저녁 공원길에서 회색 입술의 늙은 개와 산책하는 보호자의 뒷모습",
+     "promptEn": "Back-view silhouette of a person in a long winter coat walking a gray-muzzled retriever on a leash along a snowy park path at evening, warm streetlamp backlight glowing through falling snow, blue twilight, long shadows on the snow",
+     "negativePromptEn": "visible faces, close-up face, identifiable person, distorted hands, extra fingers, text, letters, numbers, logos, watermarks, brand marks, signage, price tags, cartoon, illustration, 3D render, blurry, low resolution, oversaturated, empty still life, flat lighting",
+     "alt": "눈 내린 저녁 공원길에서 회색 입술의 늙은 개와 산책하는 보호자의 뒷모습",
+     "caption": "반려견 \"진짜 나이\" 보는 법 (AI 생성 연출 이미지, 실제 반려견과 무관)"
+    },
+    {
+     "slot": 2,
+     "role": "section",
+     "placement": "본문 ② ＂혈액 속 DNA로 읽는 신체 나이＂ 섹션 상단",
+     "width": 1344,
+     "height": 756,
+     "ratio": "16:9",
+     "format": "WebP q82, RGB 불투명, EXIF 제거",
+     "suggestedPath": "assets/img/dpick-issue-20270108-10-2.webp",
+     "descriptionKo": "겨울 아침 햇살을 바라보는 회색 입술의 노령견 얼굴 근접",
+     "promptEn": "Close-up of an old dog with a graying muzzle and frosted whiskers looking toward the low winter morning sun, snow-dusted fur glowing in warm rim light, blurred frosty park path behind, shallow depth of field, tender editorial portrait",
+     "negativePromptEn": "visible faces, close-up face, identifiable person, distorted hands, extra fingers, text, letters, numbers, logos, watermarks, brand marks, signage, price tags, cartoon, illustration, 3D render, blurry, low resolution, oversaturated, empty still life, flat lighting",
+     "alt": "겨울 아침 햇살을 바라보는 회색 입술의 노령견 얼굴 근접 촬영",
+     "caption": "신체 나이와 노화 징후 (AI 생성 연출 이미지)"
+    }
+   ],
+   "readMinutes": 3,
+   "publishedAt": "2027-01-07T23:30:00Z",
+   "publishedAtKst": "2027-01-08 08:30 KST",
+   "author": "디픽넷 편집팀",
+   "byline": "디픽넷 편집팀",
+   "aiAssisted": true,
+   "checkedAt": "2027-01-02",
+   "checkedAtKst": "2027-01-02T20:46:48+09:00",
+   "disclosure": "이 글은 농촌진흥청 공개 보도자료를 바탕으로 디픽넷 편집팀이 정리한 참고용 정보입니다. 특정 상품 추천·제휴 링크 없음. 이 글에는 제휴 링크가 포함되지 않았습니다.",
+   "editorialNote": "디픽매거진 반려동물·생활. 작성: 디픽넷 편집팀. 2027년 1월 2일 확인한 농촌진흥청 「우리 반려견 ‘진짜 나이’ 보는 법, 건강 관리법 안내」(2026-12-31)을 근거로 정리했습니다.",
+   "sources": [
+    "농촌진흥청 「우리 반려견 ‘진짜 나이’ 보는 법, 건강 관리법 안내」(2026-12-31)"
+   ],
+   "sourceLinks": [
+    {
+     "org": "농촌진흥청",
+     "title": "우리 반려견 ‘진짜 나이’ 보는 법, 건강 관리법 안내",
+     "date": "2026-12-31",
+     "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796199"
+    }
+   ],
+   "imageCaption": "본 이미지는 이해를 돕기 위한 AI 생성 연출 이미지입니다.",
+   "imageNotice": "본 이미지는 이해를 돕기 위한 참고용 AI 생성 연출 이미지입니다.",
+   "image": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@121b77a801051d9be0a4e0fc14f290092f6bffda/assets/img/dpick-issue-20270108-10-1.webp",
+   "images": [
+    "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@121b77a801051d9be0a4e0fc14f290092f6bffda/assets/img/dpick-issue-20270108-10-1.webp",
+    "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@121b77a801051d9be0a4e0fc14f290092f6bffda/assets/img/dpick-issue-20270108-10-2.webp"
+   ],
+   "imagesMain": [
+    "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-issue-20270108-10-1.webp",
+    "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/dpick-issue-20270108-10-2.webp"
+   ]
+  }
+ ]
+}
