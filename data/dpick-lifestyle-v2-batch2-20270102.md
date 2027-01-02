@@ -145,10 +145,25 @@
 
 - **납품 커밋(v1.1 검수 피드백 선반영)**: `c55b243ac3f80696d2a30232ecfbdf05b1f4f180` (부모 `6330d51907276cea725a279a48de8445aaf7a064`, `modu-kr/dpick-assets` `main`) — JSON·MD 동시 수정
 - **이미지 커밋(실사 정물 8장)**: `76a6695ad881cc6a297dfd2ff6c16e78a2894178` (부모 `a7434568bd28305ebd119430d07a23e32aa4b2bb`) — `assets/img/articles/` 8장 추가만, `data/manifest.json` blob 커밋 전후 동일
-- **이미지 연결 커밋(v1.2)**: JSON·MD 동시 수정 — 커밋 SHA·4경로 검증 결과는 아래 표(이 문서 개정 커밋에서 기록)
+- **이미지 연결 커밋(v1.2)**: `110476f0883c5772b47cf705f3a1e29a0a744441` (부모 `76a6695ad881cc6a297dfd2ff6c16e78a2894178`) — JSON·MD 동시 수정, `data/manifest.json` 무변경. 4경로 검증 결과는 아래 표.
 - **이전 커밋 이력**: `90dceb8d613edbdd3b5ebb1133259f3bfdee01df`(v1.0 최초 추가, 부모 `d78bfe089d6164fdaf4cbe5308eadd56450e1fec`) → `6330d51907276cea725a279a48de8445aaf7a064`(v1.0 CDN 기록) → `c55b243ac3f80696d2a30232ecfbdf05b1f4f180`(v1.1) → `76a6695ad881cc6a297dfd2ff6c16e78a2894178`(이미지 8장)
 - **커밋 경로**: `data/dpick-lifestyle-v2-batch2-20270102.json` · `data/dpick-lifestyle-v2-batch2-20270102.md` · `assets/img/articles/20270102-life-*.webp`만 수정. `data/manifest.json`은 **커밋 전후 동일**(sha256 `e8972f05f2da026e780207b55c871c92ed17c7ddfc5c5556be9d51ca08b025dc`).
-- **검증 결과**: 아래 표(v1.2 기준) — 4경로 × 2파일 + 8장 이미지.
+- **검증 시각**: 2027-01-02 09:24~09:30 KST (v1.2 연결 커밋 `110476f0…` 기준)
+
+| 경로 | JSON (99,059 bytes · `ddc397c6…`) | MD (29,421 bytes · `73fd5d10…`) | 이미지 8장 (76,596~140,304 bytes) | 판정 |
+|---|---|---|---|---|
+| `raw.githubusercontent.com/modu-kr/dpick-assets@…` (직접 형태) | 200 · 99,059 · `ddc397c6…`(1회 확인) | 간헐 404(Fastly 부정 캐시·미확인) | 1장 샘플 200·sha 일치, 나머지 간헐 404 | 부분 확인 |
+| `github.com/modu-kr/dpick-assets/raw/@…` (raw 대체 형태) | 200 · 99,059 · `ddc397c6…` | 200 · 29,421 · `73fd5d10…` | 200 · 8/8 sha256 일치 | **일치** |
+| `cdn.jsdelivr.net/gh/modu-kr/dpick-assets@110476f0…` | 200 · 99,059 · `ddc397c6…` | 200 · 29,421 · `73fd5d10…` | 200 · 8/8 일치 | **일치** |
+| `cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main` | 200 · 99,059 · `ddc397c6…` | 200 · 29,421 · `73fd5d10…` | 200 · 8/8 일치 | **일치** (purge 후) |
+| `modu-kr.github.io/dpick-assets` | 200 · 99,059 · `ddc397c6…` | 200 · 29,421 · `73fd5d10…` | 200 · 8/8 일치 | **일치** (Pages 빌드 후) |
+
+- 이미지 8장은 고정 핀(`@76a6695a…`) 경로에서 8/8 sha256 일치 — JSON `imageMeta`의 `sha256`과 같다.
+- `cdn.jsdelivr.net/@main`은 커밋 직후 구버전(JSON 82,847·MD 22,349 bytes)이 남아 있었고, purge 후 최신으로 전환됐다(전 엣지 일치 확인).
+- `raw.githubusercontent.com` 직접 형태는 요청 버스트 후 Fastly 부정(404) 캐시가 끼어 간헐 404가 떴다(짧은 간격 재요청 시). 같은 시각 `github.com/…/raw/…` 형태와 `refs/heads/main` 형태는 200·sha256 일치로 파일 내용 자체는 정상임을 확인했다.
+- MD 해시는 이 검증 기록 커밋에서 다시 바뀌며(JSON 불변), 최종 MD sha256·HEAD 커밋 SHA는 납품 보고에 기재.
+
+### 7-1. v1.1 시점 검증 표 (이력)
 
 | 경로 (v1.1 이력) | JSON HTTP·bytes·sha256 | MD HTTP·bytes·sha256 | 판정 |
 |---|---|---|---|
@@ -162,10 +177,10 @@
 - **v1.0 JSON SHA-256(이력)**: `a6d9936d79b68a5ca82ed2398482a95cbb8b80b2b31c5a501a714067c4d5b3b3` (79,433 bytes)
 - 이 문서(§7 기록 갱신 커밋)에서 MD 해시는 바뀌며(JSON 불변), 최종 MD sha256과 HEAD 커밋 SHA는 납품 보고에 기재.
 - **참고**: GitHub Pages는 커밋 직후 404/구버전이었다가 Pages 빌드 후 200으로 전환됩니다(약 1분 내외). jsDelivr @main은 엣지별 캐시로 구버전이 잠시 남을 수 있어 purge 후 재확인했고, 2027-01-02 04:50 KST 기준 JSON은 전 엣지 최신(`ff3ba64e…`), MD는 purge 후 최신 버전으로 확인됐습니다.
-- **고정 핀 CDN URL (v1.2·이미지 연결본)**
-  - JSON: `https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@76a6695ad881cc6a297dfd2ff6c16e78a2894178/data/dpick-lifestyle-v2-batch2-20270102.json` (핀은 **이미지 커밋** `76a6695a…` — JSON 안의 이미지 URL과 동일 핀)
-  - MD: `https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@76a6695ad881cc6a297dfd2ff6c16e78a2894178/data/dpick-lifestyle-v2-batch2-20270102.md`
-  - 이미지 8장: `https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@76a6695a…/assets/img/articles/20270102-life-*.webp`
+- **고정 핀 CDN URL (v1.2·이미지 연결본 — 데이터는 연결 커밋 `110476f0`)**
+  - JSON: `https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@110476f0883c5772b47cf705f3a1e29a0a744441/data/dpick-lifestyle-v2-batch2-20270102.json`
+  - MD: `https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@110476f0883c5772b47cf705f3a1e29a0a744441/data/dpick-lifestyle-v2-batch2-20270102.md`
+  - 이미지 8장(JSON 내 `image`/`images`에 박힌 핀): `https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@76a6695ad881cc6a297dfd2ff6c16e78a2894178/assets/img/articles/20270102-life-*.webp`
 - **v1.1 시점 고정 핀(이력)**: `…@c55b243ac3f80696d2a30232ecfbdf05b1f4f180/data/dpick-lifestyle-v2-batch2-20270102.json` · `….md`
 
 ## 8. 실사 정물 이미지 8장 — 생성·육안 검수·연결
