@@ -160,3 +160,30 @@
 | 2편 | 4 | `assets/img/articles/20270102-life-vacation-4.webp` | 120,580 | 1344×756 WebP q82 EXIF 0 | `456081f8b05a3fb5a82ddf0f85a37097f45e3490421f2b9a64ef94eb89bcfb47` | 통과 (기차 창가 호수·설산, 글자 0) |
 
 - 위 크기·sha256은 이미지 커밋 `3fbeb84c93765bb1dab54e99d7b508fbb170a6cc` 의 blob과 로컬 파일이 동일함을 확인한 값. CDN 4경로 검증 결과는 9절.
+
+## 9. CDN 4경로 SHA-256 검증 결과 (이미지 연결 후)
+
+- **검증 시각**: 2027-01-02 09:19:21 KST · 대상 10파일(이미지 8 + JSON + MD) × 4경로 = **40/40 HTTP 200 · bytes·SHA-256 일치**.
+- **커밋 체인**: ② 이미지 8장 `3fbeb84c93765bb1dab54e99d7b508fbb170a6cc` (부모 `b9b6d4982e38a326b4a8cee27cc8f118c77b9771`) → ③ JSON·MD 이미지 연결 `4b2e6e40664a3433ca2ca5081e2315078fc6b813` (부모 `3fbeb84c…`) → ④ 이 MD CDN 기록 갱신 커밋(최종 HEAD, SHA는 납품 보고).
+- **`data/manifest.json`**: blob `e73dcde93902966213e4a9adf400eb830061a5c6` 무변경(②③④ 어느 커밋에도 포함되지 않음) · **라이브 `dpick.net`**: 무변경(스테이징 전용).
+- **검증 경로**: ① `raw.githubusercontent.com/modu-kr/dpick-assets@<커밋>` ② `cdn.jsdelivr.net/gh/modu-kr/dpick-assets@<커밋>` ③ `cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main` ④ `modu-kr.github.io/dpick-assets`. 이미지 8장의 커밋 핀은 `3fbeb84c…`(②), JSON·MD의 커밋 핀은 `4b2e6e40…`(③).
+
+| 대상 | 경로 | 커밋 핀 | raw@커밋 | jsdelivr@커밋 | jsdelivr@main | github-pages | bytes | sha256 |
+|---|---|---|---|---|---|---|---|---:|
+| 1편 1(hero) | `assets/img/articles/20270102-life-pad-1.webp` | `3fbeb84c…` | 200·일치 | 200·일치 | 200·일치 | 200·일치 | 78,660 | `4abc054a94b62ca90c33…` |
+| 1편 2 | `assets/img/articles/20270102-life-pad-2.webp` | `3fbeb84c…` | 200·일치 | 200·일치 | 200·일치 | 200·일치 | 98,192 | `1d82908d2b9d82beaef3…` |
+| 1편 3 | `assets/img/articles/20270102-life-pad-3.webp` | `3fbeb84c…` | 200·일치 | 200·일치 | 200·일치 | 200·일치 | 58,552 | `8bc19038f4286cac42e5…` |
+| 1편 4 | `assets/img/articles/20270102-life-pad-4.webp` | `3fbeb84c…` | 200·일치 | 200·일치 | 200·일치 | 200·일치 | 245,388 | `31ee6392f9645beec96e…` |
+| 2편 1(hero) | `assets/img/articles/20270102-life-vacation-1.webp` | `3fbeb84c…` | 200·일치 | 200·일치 | 200·일치 | 200·일치 | 95,594 | `6b09e42341525962c08d…` |
+| 2편 2 | `assets/img/articles/20270102-life-vacation-2.webp` | `3fbeb84c…` | 200·일치 | 200·일치 | 200·일치 | 200·일치 | 104,684 | `7cef484cbcdfe58323fb…` |
+| 2편 3 | `assets/img/articles/20270102-life-vacation-3.webp` | `3fbeb84c…` | 200·일치 | 200·일치 | 200·일치 | 200·일치 | 97,786 | `c2a1f9cc1c4751142da6…` |
+| 2편 4 | `assets/img/articles/20270102-life-vacation-4.webp` | `3fbeb84c…` | 200·일치 | 200·일치 | 200·일치 | 200·일치 | 120,580 | `456081f8b05a3fb5a82d…` |
+| JSON | `data/dpick-lifestyle-v2-batch3-20270102.json` | `4b2e6e40…` | 200·일치 | 200·일치 | 200·일치 | 200·일치 | 110,825 | `eef3bc7b82198a4c885c…` |
+| MD(③ 시점) | `data/dpick-lifestyle-v2-batch3-20270102.md` | `4b2e6e40…` | 200·일치 | 200·일치 | 200·일치 | 200·일치 | 26,098 | `d9c732df1b7b03313722…` |
+
+- **전체 SHA-256**
+  - JSON(③): `eef3bc7b82198a4c885cc9afd9607c4e942b599f42dc639397eceafbf6d8ea61`
+  - MD(③ 연결 커밋 시점): `d9c732df1b7b03313722358ba8e3c7b6481f8ea4e90cc721c7e3fe7fd37ad9b0`
+  - 이 MD(④ 갱신본)의 최종 sha256과 ④ 커밋 SHA는 납품 보고에 기재(자기 해시는 문서에 담지 않음).
+- **캐시 참고(정직 기록)**: 최초 확인(09:12 KST) 때 `jsdelivr@main`은 직전 캐시(v1 JSON 100,728 bytes `c3c7c9a4…` / 1차 연결 MD 26,062 bytes `32143036…`)를 잠시 제공했고, `github-pages`는 푸시 직후 1~2분 지연(이미지 404·이전 JSON)을 보였다. 09:18:45 KST `purge.jsdelivr.net`로 `@main` 캐시를 비운 뒤 위 표와 같이 전량 일치. **고정 핀 URL(`@3fbeb84c…`, `@4b2e6e40…`)은 캐시와 무관하게 즉시 일치**했으므로 라이브 반영 시 고정 핀 URL 사용을 권장.
+- **파일명 확정**: 2편 이미지 4장은 `museImageRequests.suggestedPath`와 동일한 `20270102-life-vacation-1~4.webp`로 커밋(②). 초기 푸시의 축약 파일명 `20270102-life-vac-*.webp` 4개는 ②에서 삭제되어 저장소에 남아 있지 않음.
