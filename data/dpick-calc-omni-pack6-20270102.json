@@ -2,9 +2,9 @@
  "schema": "dpick-calc-spec-pack/v1",
  "kind": "new-calculator-spec-pack",
  "packId": "dpick-calc-omni-pack6-20270102",
- "version": "2027-01-03.6.2",
- "generatedAt": "2027-01-03T04:24:59+09:00",
- "generatedAtKst": "2027-01-03 04:24 KST",
+ "version": "2027-01-03.6.3",
+ "generatedAt": "2027-01-03T05:05:42+09:00",
+ "generatedAtKst": "2027-01-03 05:05 KST",
  "asOfDate": "2027-01-03",
  "site": "https://dpick.net",
  "locale": "ko-KR",
@@ -15,10 +15,49 @@
   "packScope": "6차 팩 3종(로또 당첨금 세금 / 연장·야간·휴일근로수당 / 민사소송 인지대·송달료) — 라이브 무변경, 애드센스 승인 후 즉시 투입 가능한 고정 수식 명세+해설+FAQ+i18n+JSON-LD+공유카드"
  },
  "changeLog": {
-  "currentVersion": "2027-01-03.6.2",
-  "previousVersion": "2027-01-02.6.1",
-  "previousCommit": "53d2443e1686e58fe7a22ebe278e2949dce46647",
+  "currentVersion": "2027-01-03.6.3",
+  "previousVersion": "2027-01-03.6.2",
+  "previousCommit": "7d9f5173959de0e899787c771fe9f739ac0b0da4",
   "entries": [
+   {
+    "version": "2027-01-03.6.3",
+    "dateKst": "2027-01-03",
+    "kind": "fix",
+    "title": "독립 교차검수 P1-1 수정 — lotto-tax 비과세 시 회차별·첫 회차 실수령액 0원 오류",
+    "fixes": [
+     {
+      "id": "P1-1",
+      "calculator": "lotto-tax",
+      "severity": "P1",
+      "issue": "비과세(200만 원 이하·0원) 입력에서 perPaymentNet(회차별 실수령액)·firstPaymentNet(첫 회차 실수령액)이 0원으로 반환(netPrize는 정상)",
+      "fix": "logicJs 비과세 분기에서 first.net = prize; regular.net = prize;로 회차별·첫 회차 실수령액을 당첨금으로 설정. 영향 8케이스(TC9·TC13·TC14·TC15·TC16·TC22·TC23·SC5)의 기대필드 16개(testCases·testResults) 및 MD 테스트 표 발췌 갱신. 표기 소득세법 §84 제2호 통일, 출처 검증일·생성 시각·dateModified 갱신.",
+      "before": {
+       "TC9_perPaymentNet": 0,
+       "TC9_firstPaymentNet": 0,
+       "TC14_perPaymentNet": 0,
+       "TC14_firstPaymentNet": 0
+      },
+      "after": {
+       "TC9_perPaymentNet": 2000000,
+       "TC9_firstPaymentNet": 2000000,
+       "TC14_perPaymentNet": 50000,
+       "TC14_firstPaymentNet": 50000
+      },
+      "affectedCases": [
+       "TC9",
+       "TC13",
+       "TC14",
+       "TC15",
+       "TC16",
+       "TC22",
+       "TC23",
+       "SC5"
+      ],
+      "affectedFields": 16
+     }
+    ],
+    "verificationSummary": "테스트 112/112 통과(오차 0원), JS↔Python 교차검증 2292필드 불일치 0, 공식 출처 39/39 HTTP 200, 앵커 38/38 일치"
+   },
    {
     "version": "2027-01-03.6.2",
     "dateKst": "2027-01-03",
@@ -352,7 +391,7 @@
    {
     "name": "로또 당첨금 세금 계산기 (lotto-tax)",
     "decision": "선정 (1순위)",
-    "reason": "라이브·기존 스펙 0건. 라이브 /calc/gift-tax(증여세)·/calc/transfer-tax(양도소득세) 등 어느 계산기도 복권 당첨금 세금을 다루지 않음. 소득세법 §21①2·§14③8라목·§129①6·§84②·지방세법 §103조의13①로 고정. 일시금(3억까지 20%·초과분 30%)과 연금식(회차별 22%, 과세최저한은 합계액 기준)을 모두 계산. Suggest \"로또 세금 계산기·로또 1등 세금·연금복권 세금\"."
+    "reason": "라이브·기존 스펙 0건. 라이브 /calc/gift-tax(증여세)·/calc/transfer-tax(양도소득세) 등 어느 계산기도 복권 당첨금 세금을 다루지 않음. 소득세법 §21①2·§14③8라목·§129①6·§84 제2호·지방세법 §103조의13①로 고정. 일시금(3억까지 20%·초과분 30%)과 연금식(회차별 22%, 과세최저한은 합계액 기준)을 모두 계산. Suggest \"로또 세금 계산기·로또 1등 세금·연금복권 세금\"."
    },
    {
     "name": "연장·야간·휴일근로수당 계산기 (overtime-pay)",
@@ -647,7 +686,7 @@
    "4. sitemap 갱신 + manifest.json 갱신(담당 편집자)",
    "5. shareCardSpec으로 결과 PNG 카드 생성 경로 연결(OG 이미지·공유 버튼)",
    "6. 애드센스 승인 전에는 광고 코드 미삽입(본 팩은 배치 제안만)",
-   "7. lotto-tax는 §84② 분할 지급 합계액 기준·구입비 1,000원 필요경비·10원 절사, overtime-pay는 2028년 최저임금 고시 후 상수 교체, court-cost는 1회 송달료 기준금액(2027.1.1.~ 5,940원)·별표1 회수 변경 공지 시 상수 교체"
+   "7. lotto-tax는 §84 제2호 분할 지급 합계액 기준·구입비 1,000원 필요경비·10원 절사, overtime-pay는 2028년 최저임금 고시 후 상수 교체, court-cost는 1회 송달료 기준금액(2027.1.1.~ 5,940원)·별표1 회수 변경 공지 시 상수 교체"
   ]
  },
  "common": {
@@ -658,7 +697,7 @@
   "privacy": "계산은 이용자 브라우저에서만 수행하며 입력값을 서버로 보내지 않습니다. PII·연락처·계좌번호·이메일·주소·사업자번호를 수집하지 않습니다.",
   "benchmarkNote": "1차 팩(eitc·inheritance-tax·brokerage-fee)·2차 팩(us-stock-tax·card-picking-rate·mvno-24m-total)·3차 팩(dividend-after-tax·jeonse-vs-wolse-total·moving-estimate)·4차 팩(rent-tax-credit·child-benefit-2027·vat-simplified)·5차 팩(transfer-tax·retirement-income-tax·rental-income-tax)에 이은 6차 팩. 계획서 예시 중 이미 라이브·스펙에 있는 실업급여(unemployment)·자동차세(cartax)·전월세 전환율(rent-conversion)·부동산 중개보수(pack1 brokerage-fee)·프리랜서 3.3%(freelance-tax 스펙)·상속·증여세(inheritance-tax·gift-tax)·주택청약(housing-score)·육아휴직(parental-leave)은 제외하고, 미구현 고의도 주제 3종(복권 당첨금 세금·연장·야간·휴일수당·민사소송 인지대·송달료)으로 설계했습니다.",
   "contentQuality": {
-   "standard": "DP-20261231-69 + DP-20261231-72 (Omni Calculator 모델) + 1~5차 팩 동일 규격 + 2027-01-03 FIX 3건(v6.2)",
+   "standard": "DP-20261231-69 + DP-20261231-72 (Omni Calculator 모델) + 1~5차 팩 동일 규격 + 2027-01-03 FIX 3건(v6.2) + P1-1 수정(v6.3)",
    "charCountNoSpacesRule": "1,200~1,800자(공백 제외) — contentMetrics.charCountNoSpaces (intro+섹션+표+체크리스트+FAQ 합계)",
    "shortParagraphs": "모든 문단 1~2문장(2줄 호흡)",
    "summaryTable": "comparisonTable 1개 필수",
@@ -682,7 +721,7 @@
    "WebApplication+FAQPage JSON-LD",
    "canonical + hreflang(ko-KR, en)",
    "내부 링크: relatedCalculators 전부",
-   "dateModified 2027-01-02",
+   "dateModified 2027-01-03",
    "shareCardSpec OG 이미지"
   ]
  },
@@ -755,7 +794,7 @@
     },
     {
      "key": "소득세법 §14③8라목 (분리과세기타소득 — 복권 당첨금)",
-     "use": "복권 및 복권기금법 제2조에 따른 복권 당첨금은 종합소득과세표준에 합산하지 않는 분리과세기타소득. 과세최저한의 분할 지급 합계액 기준은 §84②."
+     "use": "복권 및 복권기금법 제2조에 따른 복권 당첨금은 종합소득과세표준에 합산하지 않는 분리과세기타소득. 과세최저한의 분할 지급 합계액 기준은 §84 제2호."
     },
     {
      "key": "소득세법 §37② (기타소득의 필요경비 계산)",
@@ -766,7 +805,7 @@
      "use": "가목: 제14조③8라목 소득금액(기타소득금액)이 3억 원을 초과하면 그 초과분 30%. 라목: 그 밖의 기타소득 20% → 복권 당첨금 3억 원 이하분에 적용. 3억 원 기준은 구입비를 뺀 기타소득금액."
     },
     {
-     "key": "소득세법 §84② (기타소득의 과세최저한 — 복권 당첨금 200만 원 이하)",
+     "key": "소득세법 §84 제2호 (기타소득의 과세최저한 — 복권 당첨금 200만 원 이하)",
      "use": "복권 당첨금(분할 지급 시 지급액 합계액)이 건별 200만 원 이하이면 소득세를 과세하지 않음. 200만 원 기준은 구입비 공제 전 당첨금."
     },
     {
@@ -854,7 +893,7 @@
    "constants": {
     "asOf": "2027년 1월 1일 시행 소득세법 [법률 제22151호, 2026.12.22., 일부개정] · 지방세법 [법률 제22177호, 2026.12.31., 일부개정] · 국고금 관리법 [법률 제21065호, 2025.10.1., 타법개정] · 지방세기본법 [법률 제22176호, 2026.12.31., 일부개정] · 복권 및 복권기금법 [법률 제21065호, 2025.10.1., 타법개정]",
     "thresholdExemption": 2000000,
-    "thresholdBasis": "당첨금(구입비 차감 전) — 분할 지급은 지급액 합계액 기준(§84②2)",
+    "thresholdBasis": "당첨금(구입비 차감 전) — 분할 지급은 지급액 합계액 기준(§84 제2호)",
     "highRateThreshold": 300000000,
     "highRateThresholdBasis": "기타소득금액(당첨금 − 구입비 1,000원) 기준(§129①6가)",
     "lowRatePct": 20,
@@ -875,7 +914,7 @@
     {
      "id": "F2_threshold",
      "expr": "thresholdExempt = totalPrize > 0 && totalPrize ≤ 2,000,000",
-     "note": "소득세법 §84②2 — 복권 당첨금 과세최저한. 구입비 공제 전 당첨금 기준, 분할 지급은 지급액 합계액 기준(괄호)."
+     "note": "소득세법 §84 제2호 — 복권 당첨금 과세최저한. 구입비 공제 전 당첨금 기준, 분할 지급은 지급액 합계액 기준(괄호)."
     },
     {
      "id": "F3_base",
@@ -916,7 +955,7 @@
    ],
    "exceptions": [
     "당첨금 0원이면 모든 세액이 0원이고 과세최저한 해당(false)으로 표시한다.",
-    "합계 200만 원 이하이면 과세최저한(§84②)으로 소득세·지방소득세 0원(로또 4등 5만 원, 5등 5,000원, 3등 100만 원대). 5만 원 초과 소액도 200만 원 이하라 비과세.",
+    "합계 200만 원 이하이면 과세최저한(§84 제2호)으로 소득세·지방소득세 0원(로또 4등 5만 원, 5등 5,000원, 3등 100만 원대). 5만 원 초과 소액도 200만 원 이하라 비과세.",
     "정확히 200만 원은 비과세(이하), 2,000,001원은 당첨금 전액(구입비 1,000원 차감 후)에 과세한다.",
     "3억 원 기준은 구입비 1,000원을 뺀 기타소득금액이다. 당첨금 300,001,000원은 기타소득금액이 정확히 3억 원이라 20%만 적용하고, 300,001,001원부터 초과분에 30%를 적용한다.",
     "소득세·지방소득세는 10원 미만을 버린다. 3억 10원(기타소득금액 299,999,010원)처럼 끝수가 있으면 절사 후 금액이 10원 단위로 떨어진다.",
@@ -1277,7 +1316,7 @@
    ],
    "pendingOfficialConfirmations": [
     {
-     "topic": "연금식 복권의 과세최저한 합계액 기준(§84② 괄호)",
+     "topic": "연금식 복권의 과세최저한 합계액 기준(§84 제2호 괄호)",
      "status": "조문 확인 — 분할 지급은 지급액 합계액으로 200만 원 초과 여부 판정",
      "affects": "F2",
      "action": "연금복권 2등(월 100만 원)처럼 합계가 200만 원을 넘는 경우 매회 22% 과세 확인 유지"
@@ -1491,7 +1530,7 @@
      "200만 원 이하 비과세면 \"세금 0원\" 배지 표시"
     ]
    },
-   "logicJs": "var DPickCalcLottoTax = (function () {\n  // 2027 로또·복권 당첨금 세금 — 소득세법 §21①2(기타소득: 복권·추첨권 당첨금) · §14③8라목(분리과세기타소득: 복권 당첨금)\n  // · §37②(필요경비: 당첨된 복권 구입비 1,000원 — 동행복권 안내) · §129①6(원천징수세율: 기타소득 20%, 복권 당첨금 기타소득금액 3억 초과분 30%)\n  // · §84②(과세최저한: 복권 당첨금 건별 200만 원 이하, 분할지급은 합계액 기준) · 지방세법 §103조의13①(개인지방소득세: 원천징수 소득세의 10%)\n  // · 국고금 관리법 §47①(10원 미만 절사) · 지방세기본법 §59(지방세 끝수 계산 준용)\n  // [소득세법 법률 제22151호, 2026.12.22. / 지방세법 법률 제22177호, 2026.12.31.]\n  var THRESHOLD = 2000000;      // §84②2 — 건별 당첨금(구입비 차감 전) 200만 원 이하\n  var HIGH_BASE = 300000000;     // §129①6가 — 기타소득금액 3억 원 초과분\n  var LOW_PCT = 20;              // §129①6라\n  var HIGH_PCT = 30;             // §129①6가\n  var LOCAL_PCT = 10;            // 지방세법 §103조의13①\n  var PURCHASE_COST = 1000;      // §37② 필요경비 — 복권 1게임/1매 구입비\n  var TRUNC_UNIT = 10;           // 10원 미만 절사\n\n  function num(v) {\n    if (v === null || v === undefined) return 0;\n    var x;\n    if (typeof v === 'number') x = v;\n    else if (typeof v === 'boolean') x = v ? 1 : 0;\n    else {\n      var s = String(v).replace(/,/g, '').replace(/\\s+/g, '');\n      if (s === '') return 0;\n      x = Number(s);\n    }\n    if (!isFinite(x)) return 0;\n    return x;\n  }\n  function intOf(v, lo, hi) {\n    var x = num(v);\n    if (x < lo) x = lo;\n    if (x > hi) x = hi;\n    return Math.floor(x);\n  }\n  function pct2(a, d) { if (d <= 0) return 0; return Math.floor((a * 20000 + d) / (2 * d)) / 100; }\n  function max0(x) { return x > 0 ? x : 0; }\n\n  // 한 회차 지급분의 세금. purchaseCost=1000(첫 회차/일시금) 또는 0(연금식 2회차 이후)\n  function payment(prizeGross, purchaseCost) {\n    var base = max0(prizeGross - purchaseCost);\n    var low = Math.min(base, HIGH_BASE);\n    var high = max0(base - HIGH_BASE);\n    var lowTax = Math.floor(low * LOW_PCT / 100);\n    var highTax = Math.floor(high * HIGH_PCT / 100);\n    // 소득세: 구간별 세율 합산(정확값) 후 10원 미만 절사 — raw100 단위 1/100원\n    var raw100 = low * LOW_PCT + high * HIGH_PCT;\n    var income = Math.floor(raw100 / (100 * TRUNC_UNIT)) * TRUNC_UNIT;\n    // 개인지방소득세: 원천징수하는 소득세의 10%, 10원 미만 절사\n    var local = Math.floor(income * LOCAL_PCT / (100 * TRUNC_UNIT)) * TRUNC_UNIT;\n    return { base: base, low: low, high: high, lowTax: lowTax, highTax: highTax,\n             income: income, local: local, tax: income + local, net: prizeGross - income - local };\n  }\n  function zeros() { return { base: 0, low: 0, high: 0, lowTax: 0, highTax: 0, income: 0, local: 0, tax: 0, net: 0 }; }\n\n  function calc(inp) {\n    inp = inp || {};\n    var mode = String(inp.payoutType === null || inp.payoutType === undefined ? 'lump' : inp.payoutType).replace(/^\\s+|\\s+$/g, '').toLowerCase();\n    var installment = (mode === 'installment' || mode === 'annuity' || mode === 'pension');\n    var payoutType = installment ? 'installment' : 'lump';\n\n    var prize = intOf(inp.prizeAmount, 0, 1000000000000);\n    var count = installment ? intOf(inp.paymentCount, 1, 240) : 1;\n    var totalPrize = prize * count;\n    var thresholdExempt = totalPrize > 0 && totalPrize <= THRESHOLD;\n\n    var first, regular, incomeTax, localIncomeTax, purchaseDeducted;\n    if (thresholdExempt || prize <= 0) {\n      first = zeros(); regular = zeros();\n      incomeTax = 0; localIncomeTax = 0; purchaseDeducted = 0;\n    } else {\n      first = payment(prize, PURCHASE_COST);      // 첫 회차(일시금은 유일한 지급분)\n      regular = payment(prize, 0);                // 연금식 2회차 이후\n      incomeTax = first.income + regular.income * (count - 1);\n      localIncomeTax = first.local + regular.local * (count - 1);\n      purchaseDeducted = Math.min(PURCHASE_COST, prize);\n    }\n\n    var totalTax = incomeTax + localIncomeTax;\n    var netPrize = totalPrize - totalTax;\n    var per = (count > 1) ? regular : first;\n\n    var topRate = 0, over3eok = false;\n    if (!thresholdExempt && prize > 0) {\n      // 연금식 2회차 이후는 구입비 공제가 없어 regular.base(=prize)가 3억 기준\n      var maxBase = (count > 1) ? regular.base : first.base;\n      over3eok = maxBase > HIGH_BASE;\n      topRate = over3eok ? HIGH_PCT : LOW_PCT;\n    }\n\n    return {\n      payoutType: payoutType,\n      prizeAmount: prize,\n      paymentCount: count,\n      totalPrize: totalPrize,\n      thresholdExempt: thresholdExempt,\n      over3eok: over3eok,\n      purchaseCostDeducted: purchaseDeducted,\n      lowRateBase: per.low,\n      highRateBase: per.high,\n      lowTax: per.lowTax,\n      highTax: per.highTax,\n      perPaymentIncomeTax: per.income,\n      perPaymentLocalTax: per.local,\n      perPaymentTax: per.tax,\n      perPaymentNet: per.net,\n      firstPaymentIncomeTax: first.income,\n      firstPaymentLocalTax: first.local,\n      firstPaymentTax: first.tax,\n      firstPaymentNet: first.net,\n      incomeTax: incomeTax,\n      localIncomeTax: localIncomeTax,\n      totalTax: totalTax,\n      netPrize: netPrize,\n      topRatePct: topRate,\n      effectiveRatePct: pct2(totalTax, totalPrize)\n    };\n  }\n  return { calc: calc };\n})();\n",
+   "logicJs": "var DPickCalcLottoTax = (function () {\n  // 2027 로또·복권 당첨금 세금 — 소득세법 §21①2(기타소득: 복권·추첨권 당첨금) · §14③8라목(분리과세기타소득: 복권 당첨금)\n  // · §37②(필요경비: 당첨된 복권 구입비 1,000원 — 동행복권 안내) · §129①6(원천징수세율: 기타소득 20%, 복권 당첨금 기타소득금액 3억 초과분 30%)\n  // · §84 제2호(과세최저한: 복권 당첨금 건별 200만 원 이하, 분할지급은 합계액 기준) · 지방세법 §103조의13①(개인지방소득세: 원천징수 소득세의 10%)\n  // · 국고금 관리법 §47①(10원 미만 절사) · 지방세기본법 §59(지방세 끝수 계산 준용)\n  // [소득세법 법률 제22151호, 2026.12.22. / 지방세법 법률 제22177호, 2026.12.31.]\n  var THRESHOLD = 2000000;      // §84 제2호 — 건별 당첨금(구입비 차감 전) 200만 원 이하\n  var HIGH_BASE = 300000000;     // §129①6가 — 기타소득금액 3억 원 초과분\n  var LOW_PCT = 20;              // §129①6라\n  var HIGH_PCT = 30;             // §129①6가\n  var LOCAL_PCT = 10;            // 지방세법 §103조의13①\n  var PURCHASE_COST = 1000;      // §37② 필요경비 — 복권 1게임/1매 구입비\n  var TRUNC_UNIT = 10;           // 10원 미만 절사\n\n  function num(v) {\n    if (v === null || v === undefined) return 0;\n    var x;\n    if (typeof v === 'number') x = v;\n    else if (typeof v === 'boolean') x = v ? 1 : 0;\n    else {\n      var s = String(v).replace(/,/g, '').replace(/\\s+/g, '');\n      if (s === '') return 0;\n      x = Number(s);\n    }\n    if (!isFinite(x)) return 0;\n    return x;\n  }\n  function intOf(v, lo, hi) {\n    var x = num(v);\n    if (x < lo) x = lo;\n    if (x > hi) x = hi;\n    return Math.floor(x);\n  }\n  function pct2(a, d) { if (d <= 0) return 0; return Math.floor((a * 20000 + d) / (2 * d)) / 100; }\n  function max0(x) { return x > 0 ? x : 0; }\n\n  // 한 회차 지급분의 세금. purchaseCost=1000(첫 회차/일시금) 또는 0(연금식 2회차 이후)\n  function payment(prizeGross, purchaseCost) {\n    var base = max0(prizeGross - purchaseCost);\n    var low = Math.min(base, HIGH_BASE);\n    var high = max0(base - HIGH_BASE);\n    var lowTax = Math.floor(low * LOW_PCT / 100);\n    var highTax = Math.floor(high * HIGH_PCT / 100);\n    // 소득세: 구간별 세율 합산(정확값) 후 10원 미만 절사 — raw100 단위 1/100원\n    var raw100 = low * LOW_PCT + high * HIGH_PCT;\n    var income = Math.floor(raw100 / (100 * TRUNC_UNIT)) * TRUNC_UNIT;\n    // 개인지방소득세: 원천징수하는 소득세의 10%, 10원 미만 절사\n    var local = Math.floor(income * LOCAL_PCT / (100 * TRUNC_UNIT)) * TRUNC_UNIT;\n    return { base: base, low: low, high: high, lowTax: lowTax, highTax: highTax,\n             income: income, local: local, tax: income + local, net: prizeGross - income - local };\n  }\n  function zeros() { return { base: 0, low: 0, high: 0, lowTax: 0, highTax: 0, income: 0, local: 0, tax: 0, net: 0 }; }\n\n  function calc(inp) {\n    inp = inp || {};\n    var mode = String(inp.payoutType === null || inp.payoutType === undefined ? 'lump' : inp.payoutType).replace(/^\\s+|\\s+$/g, '').toLowerCase();\n    var installment = (mode === 'installment' || mode === 'annuity' || mode === 'pension');\n    var payoutType = installment ? 'installment' : 'lump';\n\n    var prize = intOf(inp.prizeAmount, 0, 1000000000000);\n    var count = installment ? intOf(inp.paymentCount, 1, 240) : 1;\n    var totalPrize = prize * count;\n    var thresholdExempt = totalPrize > 0 && totalPrize <= THRESHOLD;\n\n    var first, regular, incomeTax, localIncomeTax, purchaseDeducted;\n    if (thresholdExempt || prize <= 0) {\n      first = zeros(); regular = zeros();\n      first.net = prize; regular.net = prize;\n      incomeTax = 0; localIncomeTax = 0; purchaseDeducted = 0;\n    } else {\n      first = payment(prize, PURCHASE_COST);      // 첫 회차(일시금은 유일한 지급분)\n      regular = payment(prize, 0);                // 연금식 2회차 이후\n      incomeTax = first.income + regular.income * (count - 1);\n      localIncomeTax = first.local + regular.local * (count - 1);\n      purchaseDeducted = Math.min(PURCHASE_COST, prize);\n    }\n\n    var totalTax = incomeTax + localIncomeTax;\n    var netPrize = totalPrize - totalTax;\n    var per = (count > 1) ? regular : first;\n\n    var topRate = 0, over3eok = false;\n    if (!thresholdExempt && prize > 0) {\n      // 연금식 2회차 이후는 구입비 공제가 없어 regular.base(=prize)가 3억 기준\n      var maxBase = (count > 1) ? regular.base : first.base;\n      over3eok = maxBase > HIGH_BASE;\n      topRate = over3eok ? HIGH_PCT : LOW_PCT;\n    }\n\n    return {\n      payoutType: payoutType,\n      prizeAmount: prize,\n      paymentCount: count,\n      totalPrize: totalPrize,\n      thresholdExempt: thresholdExempt,\n      over3eok: over3eok,\n      purchaseCostDeducted: purchaseDeducted,\n      lowRateBase: per.low,\n      highRateBase: per.high,\n      lowTax: per.lowTax,\n      highTax: per.highTax,\n      perPaymentIncomeTax: per.income,\n      perPaymentLocalTax: per.local,\n      perPaymentTax: per.tax,\n      perPaymentNet: per.net,\n      firstPaymentIncomeTax: first.income,\n      firstPaymentLocalTax: first.local,\n      firstPaymentTax: first.tax,\n      firstPaymentNet: first.net,\n      incomeTax: incomeTax,\n      localIncomeTax: localIncomeTax,\n      totalTax: totalTax,\n      netPrize: netPrize,\n      topRatePct: topRate,\n      effectiveRatePct: pct2(totalTax, totalPrize)\n    };\n  }\n  return { calc: calc };\n})();\n",
    "sources": [
     "LT-LAW-21",
     "LT-LAW-14",
@@ -2001,11 +2040,11 @@
       "perPaymentIncomeTax": 0,
       "perPaymentLocalTax": 0,
       "perPaymentTax": 0,
-      "perPaymentNet": 0,
+      "perPaymentNet": 2000000,
       "firstPaymentIncomeTax": 0,
       "firstPaymentLocalTax": 0,
       "firstPaymentTax": 0,
-      "firstPaymentNet": 0,
+      "firstPaymentNet": 2000000,
       "incomeTax": 0,
       "localIncomeTax": 0,
       "totalTax": 0,
@@ -2013,7 +2052,7 @@
       "topRatePct": 0,
       "effectiveRatePct": 0.0
      },
-     "anchor": "§84② 건별 200만 원 이하(구입비 차감 전 당첨금) → 과세 안 함. 소득세·지방세 0, 실수령 200만, thresholdExempt=true",
+     "anchor": "§84 제2호 건별 200만 원 이하(구입비 차감 전 당첨금) → 과세 안 함. 소득세·지방세 0, 실수령 200만, thresholdExempt=true",
      "passed": true,
      "toleranceWon": 0
     },
@@ -2161,11 +2200,11 @@
       "perPaymentIncomeTax": 0,
       "perPaymentLocalTax": 0,
       "perPaymentTax": 0,
-      "perPaymentNet": 0,
+      "perPaymentNet": 1500000,
       "firstPaymentIncomeTax": 0,
       "firstPaymentLocalTax": 0,
       "firstPaymentTax": 0,
-      "firstPaymentNet": 0,
+      "firstPaymentNet": 1500000,
       "incomeTax": 0,
       "localIncomeTax": 0,
       "totalTax": 0,
@@ -2201,11 +2240,11 @@
       "perPaymentIncomeTax": 0,
       "perPaymentLocalTax": 0,
       "perPaymentTax": 0,
-      "perPaymentNet": 0,
+      "perPaymentNet": 50000,
       "firstPaymentIncomeTax": 0,
       "firstPaymentLocalTax": 0,
       "firstPaymentTax": 0,
-      "firstPaymentNet": 0,
+      "firstPaymentNet": 50000,
       "incomeTax": 0,
       "localIncomeTax": 0,
       "totalTax": 0,
@@ -2241,11 +2280,11 @@
       "perPaymentIncomeTax": 0,
       "perPaymentLocalTax": 0,
       "perPaymentTax": 0,
-      "perPaymentNet": 0,
+      "perPaymentNet": 5000,
       "firstPaymentIncomeTax": 0,
       "firstPaymentLocalTax": 0,
       "firstPaymentTax": 0,
-      "firstPaymentNet": 0,
+      "firstPaymentNet": 5000,
       "incomeTax": 0,
       "localIncomeTax": 0,
       "totalTax": 0,
@@ -2281,11 +2320,11 @@
       "perPaymentIncomeTax": 0,
       "perPaymentLocalTax": 0,
       "perPaymentTax": 0,
-      "perPaymentNet": 0,
+      "perPaymentNet": 50001,
       "firstPaymentIncomeTax": 0,
       "firstPaymentLocalTax": 0,
       "firstPaymentTax": 0,
-      "firstPaymentNet": 0,
+      "firstPaymentNet": 50001,
       "incomeTax": 0,
       "localIncomeTax": 0,
       "totalTax": 0,
@@ -2493,7 +2532,7 @@
       "topRatePct": 20,
       "effectiveRatePct": 22.0
      },
-     "anchor": "§84② 괄호: 분할 지급액 합계 1억 2,000만 > 200만 → 과세. 첫 회차 (1,000,000−1,000)×20%=199,800, 지방 19,980 → 219,780·780,220. 2회차~ 200,000+20,000=220,000·780,000. 합계 소득세 23,999,800, 지방 2,399,980, 총 26,399,780, 실수령 93,600,220",
+     "anchor": "§84 제2호 괄호: 분할 지급액 합계 1억 2,000만 > 200만 → 과세. 첫 회차 (1,000,000−1,000)×20%=199,800, 지방 19,980 → 219,780·780,220. 2회차~ 200,000+20,000=220,000·780,000. 합계 소득세 23,999,800, 지방 2,399,980, 총 26,399,780, 실수령 93,600,220",
      "passed": true,
      "toleranceWon": 0
     },
@@ -2521,11 +2560,11 @@
       "perPaymentIncomeTax": 0,
       "perPaymentLocalTax": 0,
       "perPaymentTax": 0,
-      "perPaymentNet": 0,
+      "perPaymentNet": 1000000,
       "firstPaymentIncomeTax": 0,
       "firstPaymentLocalTax": 0,
       "firstPaymentTax": 0,
-      "firstPaymentNet": 0,
+      "firstPaymentNet": 1000000,
       "incomeTax": 0,
       "localIncomeTax": 0,
       "totalTax": 0,
@@ -2561,11 +2600,11 @@
       "perPaymentIncomeTax": 0,
       "perPaymentLocalTax": 0,
       "perPaymentTax": 0,
-      "perPaymentNet": 0,
+      "perPaymentNet": 1000000,
       "firstPaymentIncomeTax": 0,
       "firstPaymentLocalTax": 0,
       "firstPaymentTax": 0,
-      "firstPaymentNet": 0,
+      "firstPaymentNet": 1000000,
       "incomeTax": 0,
       "localIncomeTax": 0,
       "totalTax": 0,
@@ -3001,11 +3040,11 @@
       "perPaymentIncomeTax": 0,
       "perPaymentLocalTax": 0,
       "perPaymentTax": 0,
-      "perPaymentNet": 0,
+      "perPaymentNet": 1000000,
       "firstPaymentIncomeTax": 0,
       "firstPaymentLocalTax": 0,
       "firstPaymentTax": 0,
-      "firstPaymentNet": 0,
+      "firstPaymentNet": 1000000,
       "incomeTax": 0,
       "localIncomeTax": 0,
       "totalTax": 0,
@@ -8495,7 +8534,7 @@
    },
    {
     "calc": "lotto-tax",
-    "anchor": "소득세법 §84② — 복권 당첨금 200만 원 이하 과세최저한(분할지급은 합계액)",
+    "anchor": "소득세법 §84 제2호 — 복권 당첨금 200만 원 이하 과세최저한(분할지급은 합계액)",
     "sourceKey": "LT-LAW-84",
     "matches": true
    },
@@ -8658,7 +8697,7 @@
   ]
  },
  "testResults": {
-  "executedAtKst": "2027-01-03 04:24 KST",
+  "executedAtKst": "2027-01-03 05:05 KST",
   "engine": "Python 3 기준 엔진 + dukpy(Duktape) JS logicJs 교차검산",
   "jsRuntime": "dukpy 0.6.0",
   "summary": {
@@ -9054,11 +9093,11 @@
      "perPaymentIncomeTax": 0,
      "perPaymentLocalTax": 0,
      "perPaymentTax": 0,
-     "perPaymentNet": 0,
+     "perPaymentNet": 2000000,
      "firstPaymentIncomeTax": 0,
      "firstPaymentLocalTax": 0,
      "firstPaymentTax": 0,
-     "firstPaymentNet": 0,
+     "firstPaymentNet": 2000000,
      "incomeTax": 0,
      "localIncomeTax": 0,
      "totalTax": 0,
@@ -9066,7 +9105,7 @@
      "topRatePct": 0,
      "effectiveRatePct": 0.0
     },
-    "anchor": "§84② 건별 200만 원 이하(구입비 차감 전 당첨금) → 과세 안 함. 소득세·지방세 0, 실수령 200만, thresholdExempt=true",
+    "anchor": "§84 제2호 건별 200만 원 이하(구입비 차감 전 당첨금) → 과세 안 함. 소득세·지방세 0, 실수령 200만, thresholdExempt=true",
     "passed": true,
     "toleranceWon": 0,
     "jsMatched": true
@@ -9222,11 +9261,11 @@
      "perPaymentIncomeTax": 0,
      "perPaymentLocalTax": 0,
      "perPaymentTax": 0,
-     "perPaymentNet": 0,
+     "perPaymentNet": 1500000,
      "firstPaymentIncomeTax": 0,
      "firstPaymentLocalTax": 0,
      "firstPaymentTax": 0,
-     "firstPaymentNet": 0,
+     "firstPaymentNet": 1500000,
      "incomeTax": 0,
      "localIncomeTax": 0,
      "totalTax": 0,
@@ -9264,11 +9303,11 @@
      "perPaymentIncomeTax": 0,
      "perPaymentLocalTax": 0,
      "perPaymentTax": 0,
-     "perPaymentNet": 0,
+     "perPaymentNet": 50000,
      "firstPaymentIncomeTax": 0,
      "firstPaymentLocalTax": 0,
      "firstPaymentTax": 0,
-     "firstPaymentNet": 0,
+     "firstPaymentNet": 50000,
      "incomeTax": 0,
      "localIncomeTax": 0,
      "totalTax": 0,
@@ -9306,11 +9345,11 @@
      "perPaymentIncomeTax": 0,
      "perPaymentLocalTax": 0,
      "perPaymentTax": 0,
-     "perPaymentNet": 0,
+     "perPaymentNet": 5000,
      "firstPaymentIncomeTax": 0,
      "firstPaymentLocalTax": 0,
      "firstPaymentTax": 0,
-     "firstPaymentNet": 0,
+     "firstPaymentNet": 5000,
      "incomeTax": 0,
      "localIncomeTax": 0,
      "totalTax": 0,
@@ -9348,11 +9387,11 @@
      "perPaymentIncomeTax": 0,
      "perPaymentLocalTax": 0,
      "perPaymentTax": 0,
-     "perPaymentNet": 0,
+     "perPaymentNet": 50001,
      "firstPaymentIncomeTax": 0,
      "firstPaymentLocalTax": 0,
      "firstPaymentTax": 0,
-     "firstPaymentNet": 0,
+     "firstPaymentNet": 50001,
      "incomeTax": 0,
      "localIncomeTax": 0,
      "totalTax": 0,
@@ -9570,7 +9609,7 @@
      "topRatePct": 20,
      "effectiveRatePct": 22.0
     },
-    "anchor": "§84② 괄호: 분할 지급액 합계 1억 2,000만 > 200만 → 과세. 첫 회차 (1,000,000−1,000)×20%=199,800, 지방 19,980 → 219,780·780,220. 2회차~ 200,000+20,000=220,000·780,000. 합계 소득세 23,999,800, 지방 2,399,980, 총 26,399,780, 실수령 93,600,220",
+    "anchor": "§84 제2호 괄호: 분할 지급액 합계 1억 2,000만 > 200만 → 과세. 첫 회차 (1,000,000−1,000)×20%=199,800, 지방 19,980 → 219,780·780,220. 2회차~ 200,000+20,000=220,000·780,000. 합계 소득세 23,999,800, 지방 2,399,980, 총 26,399,780, 실수령 93,600,220",
     "passed": true,
     "toleranceWon": 0,
     "jsMatched": true
@@ -9600,11 +9639,11 @@
      "perPaymentIncomeTax": 0,
      "perPaymentLocalTax": 0,
      "perPaymentTax": 0,
-     "perPaymentNet": 0,
+     "perPaymentNet": 1000000,
      "firstPaymentIncomeTax": 0,
      "firstPaymentLocalTax": 0,
      "firstPaymentTax": 0,
-     "firstPaymentNet": 0,
+     "firstPaymentNet": 1000000,
      "incomeTax": 0,
      "localIncomeTax": 0,
      "totalTax": 0,
@@ -9642,11 +9681,11 @@
      "perPaymentIncomeTax": 0,
      "perPaymentLocalTax": 0,
      "perPaymentTax": 0,
-     "perPaymentNet": 0,
+     "perPaymentNet": 1000000,
      "firstPaymentIncomeTax": 0,
      "firstPaymentLocalTax": 0,
      "firstPaymentTax": 0,
-     "firstPaymentNet": 0,
+     "firstPaymentNet": 1000000,
      "incomeTax": 0,
      "localIncomeTax": 0,
      "totalTax": 0,
@@ -10104,11 +10143,11 @@
      "perPaymentIncomeTax": 0,
      "perPaymentLocalTax": 0,
      "perPaymentTax": 0,
-     "perPaymentNet": 0,
+     "perPaymentNet": 1000000,
      "firstPaymentIncomeTax": 0,
      "firstPaymentLocalTax": 0,
      "firstPaymentTax": 0,
-     "firstPaymentNet": 0,
+     "firstPaymentNet": 1000000,
      "incomeTax": 0,
      "localIncomeTax": 0,
      "totalTax": 0,
@@ -13124,7 +13163,7 @@
   "data/dpick-calc-omni-pack6-20270102.md"
  ],
  "compliance": {
-  "checkedAtKst": "2027-01-03 04:24 KST",
+  "checkedAtKst": "2027-01-03 05:05 KST",
   "forbiddenWordsChecked": [
    "최저가",
    "내부 관계자 호칭(비공개)",

@@ -1,13 +1,21 @@
-# 🧮 Omni형 신규 고의도 계산기 6차 팩(3종) — 2027-01-03 FIX 3건 반영(v6.2) 스테이징
+# 🧮 Omni형 신규 고의도 계산기 6차 팩(3종) — 2027-01-03 P1-1 수정 반영(v6.3) 스테이징
 
-- **packId**: `dpick-calc-omni-pack6-20270102` · **version**: `2027-01-03.6.2`
-- **generatedAtKst**: 2027-01-03 04:24 KST
+- **packId**: `dpick-calc-omni-pack6-20270102` · **version**: `2027-01-03.6.3`
+- **generatedAtKst**: 2027-01-03 05:05 KST
 - **visibility**: public — modu-kr/dpick-assets main data/ 에 추가 전용 스테이징(라이브·manifest.json 무변경)
 - **기준 모델**: DP-20261231-72 — Omni Calculator 모델(계산기+다국어+광고, 고의도 금융·생활·세무 계산기 확장) — 1~5차 팩에 이은 6차
 - **콘텐츠 기준**: DP-20261231-69 — 1,200~1,800자(공백 제외), 짧은 호흡(1~2줄 문단), 핵심 요약 표, 체크리스트 3줄, FAQ 5개, 1차 공식 출처, 금지어 0건, shareCardSpec 포함
 - **라이브·manifest**: 무변경(추가 전용, data/ 2파일)
 
-## 0. 변경 이력 — 2027-01-03.6.2 (이전 2027-01-02.6.1, `53d2443e1686`)
+## 0. 변경 이력 — 2027-01-03.6.3 (이전 2027-01-03.6.2, `7d9f5173959d`)
+
+### 2027-01-03.6.3 · 독립 교차검수 P1-1 수정 — lotto-tax 비과세 시 회차별·첫 회차 실수령액 0원 오류
+
+| FIX | 계산기 | 심각도 | 문제 | 수정 내용 | 이전 → 이후(대표 수치) |
+|---|---|---|---|---|---|
+| P1-1 | `lotto-tax` | P1 | 비과세(200만 원 이하·0원) 입력에서 perPaymentNet(회차별 실수령액)·firstPaymentNet(첫 회차 실수령액)이 0원으로 반환(netPrize는 정상) | logicJs 비과세 분기에서 first.net = prize; regular.net = prize;로 회차별·첫 회차 실수령액을 당첨금으로 설정. 영향 8케이스(TC9·TC13·TC14·TC15·TC16·TC22·TC23·SC5)의 기대필드 16개(testCases·testResults) 및 MD 테스트 표 발췌 갱신. 표기 소득세법 §84 제2호 통일, 출처 검증일·생성 시각·dateModified 갱신. | TC9 200만 원 회차별·첫 회차 실수령 0 → 2,000,000원 · TC14 5만 원 0 → 50,000원 |
+
+- 검증 요약: 테스트 112/112 통과(오차 0원), JS↔Python 교차검증 2292필드 불일치 0, 공식 출처 39/39 HTTP 200, 앵커 38/38 일치
 
 ### 2027-01-03.6.2 · 배포 보류 후 확정 FIX 3건 반영 (2027-01-03 접수)
 
@@ -39,7 +47,7 @@
 
 | 후보 | 결정 | 사유 |
 |---|---|---|
-| 로또 당첨금 세금 계산기 (lotto-tax) | 선정 (1순위) | 라이브·기존 스펙 0건. 라이브 /calc/gift-tax(증여세)·/calc/transfer-tax(양도소득세) 등 어느 계산기도 복권 당첨금 세금을 다루지 않음. 소득세법 §21①2·§14③8라목·§129①6·§84②·지방세법 §103조의13①로 고정. 일시금(3억까지 20%·초과분 30%)과 연금식(회차별 22%, 과세최저한은 합계액 기준)을 모두 계산. Suggest "로또 세금 계산기·로또 1등 세금·연금복권 세금". |
+| 로또 당첨금 세금 계산기 (lotto-tax) | 선정 (1순위) | 라이브·기존 스펙 0건. 라이브 /calc/gift-tax(증여세)·/calc/transfer-tax(양도소득세) 등 어느 계산기도 복권 당첨금 세금을 다루지 않음. 소득세법 §21①2·§14③8라목·§129①6·§84 제2호·지방세법 §103조의13①로 고정. 일시금(3억까지 20%·초과분 30%)과 연금식(회차별 22%, 과세최저한은 합계액 기준)을 모두 계산. Suggest "로또 세금 계산기·로또 1등 세금·연금복권 세금". |
 | 연장·야간·휴일근로수당 계산기 (overtime-pay) | 선정 (2순위) | 라이브·기존 스펙 0건. 라이브 /calc/minwage는 최저시급·주휴수당, /calc/annual-leave는 연차수당, /calc/severance는 퇴직금으로 의도가 다름. 근로기준법 §56·§11①·§53①, 시행령 §6·§7, 2027년 최저임금 고시(10,700원)와 고용노동부 중복 가산 안내로 고정. Suggest "연장수당 계산기·야간수당 계산기·휴일수당 계산기". |
 | 민사소송 인지대·송달료 계산기 (court-cost) | 선정 (3순위) | 라이브·기존 스펙 0건. 민사소송 등 인지법 §2·§3·§7·§9②, 송달료규칙·대법원재판예규 제1950호 별표1, 1회 송달료 5,940원(2027.1.1.~, e-Post 적용), 소액사건심판규칙 §1조의2로 고정. Suggest "소송비용 계산기·인지대 계산기·송달료 인지대 계산기". |
 | 주휴수당 계산기 | 제외 — 라이브 중복 | 라이브 /calc/minwage가 "최저시급·주휴수당 계산기"로 2027년 최저시급 기준 주휴수당·주급·월급(209시간)·연봉을 이미 제공. |
@@ -83,7 +91,7 @@
 ## 2. 검산·출처 요약
 
 - **테스트**: 112개(본 88 + 보충 24) · 통과 **112/112** · 오차 **0원** · JS(dukpy) 교차검증 불일치 **0** (교차확인 필드 2292개)
-- **출처**: 39개 전량 HTTP 200 (2027-01-02 04:24)
+- **출처**: 39개 전량 HTTP 200 (2027-01-03 04:24)
 - **앵커 검증**: 38/38 일치
 - **컴플라이언스**: 금지어 0 · 거주 지역명 0 · 엔터테인먼트 0 · 금지 보도 매체 0 · 단독 브랜드 표기 0 · PII 0
 
@@ -120,7 +128,7 @@
 | id | 식 | 비고 |
 |---|---|---|
 | `F1_total` | count = 연금식 ? clamp(paymentCount, 1, 240) : 1; totalPrize = prizeAmount × count | 연금식은 회차 지급액에 지급 횟수를 곱해 세전 합계를 구합니다. |
-| `F2_threshold` | thresholdExempt = totalPrize > 0 && totalPrize ≤ 2,000,000 | 소득세법 §84②2 — 복권 당첨금 과세최저한. 구입비 공제 전 당첨금 기준, 분할 지급은 지급액 합계액 기준(괄호). |
+| `F2_threshold` | thresholdExempt = totalPrize > 0 && totalPrize ≤ 2,000,000 | 소득세법 §84 제2호 — 복권 당첨금 과세최저한. 구입비 공제 전 당첨금 기준, 분할 지급은 지급액 합계액 기준(괄호). |
 | `F3_base` | firstBase = max(0, prizeAmount − 1,000); regularBase = prizeAmount (연금식 2회차 이후, count−1회) | 소득세법 §37② 필요경비 — 당첨된 복권 구입비 1,000원을 첫 회차(일시금은 그 지급분)에서만 차감(동행복권 안내). |
 | `F4_split` | lowRateBase = min(base, 300,000,000); highRateBase = max(0, base − 300,000,000) | 소득세법 §129①6 가·라 — 3억 원 기준은 구입비를 뺀 기타소득금액. 3억 원 이하분 20%, 초과분 30%. |
 | `F5_income` | paymentIncomeTax = floor((lowRateBase×20 + highRateBase×30) ÷ 1,000) × 10; incomeTax = firstIncomeTax + regularIncomeTax × (count − 1) | §129①6 원천징수세율. 정확값에서 10원 미만 절사(국고금 관리법 §47①). 과세최저한 해당 시 0원. |
@@ -140,21 +148,21 @@
 | 본 | TC6 | 3억 1,000원 — 경계(구입비 차감 후 정확히 3억 원) | totalPrize=300001000, thresholdExempt=False, perPaymentTax=66000000, perPaymentNet=234001000, incomeTax=60000000, localIncomeTax=6000000 | 기타소득금액 300,001,000−1,000=300,000,000 = 3억 → 초과분 없음. 소득세 60,000,000, 지방 6,000,000, 총 66,000,000, 실수령 234,001,000, 최고세율 20, over3eok=false |
 | 본 | TC7 | 3억 1,001원 — 30% 구간 첫 진입(초과분 1원) | totalPrize=300001001, thresholdExempt=False, perPaymentTax=66000000, perPaymentNet=234001001, incomeTax=60000000, localIncomeTax=6000000 | 기타소득금액 300,000,001 → 초과분 1원×30%=0.3원, 10원 절사 후 소득세 60,000,000. 지방 6,000,000, 총 66,000,000, 실수령 234,001,001, 최고세율 30, over3eok=true |
 | 본 | TC8 | 3억 1,000만 원 — 초과분 9,999,000원에 30% | totalPrize=310000000, thresholdExempt=False, perPaymentTax=69299670, perPaymentNet=240700330, incomeTax=62999700, localIncomeTax=6299970 | 기타소득금액 309,999,000. 소득세 60,000,000 + 9,999,000×30%=2,999,700 → 62,999,700. 지방 6,299,970 → 총 69,299,670, 실수령 240,700,330 |
-| 본 | TC9 | 정확히 200만 원 — 과세최저한(이하) 0원 | totalPrize=2000000, thresholdExempt=True, perPaymentTax=0, perPaymentNet=0, incomeTax=0, localIncomeTax=0 | §84② 건별 200만 원 이하(구입비 차감 전 당첨금) → 과세 안 함. 소득세·지방세 0, 실수령 200만, thresholdExempt=true |
+| 본 | TC9 | 정확히 200만 원 — 과세최저한(이하) 0원 | totalPrize=2000000, thresholdExempt=True, perPaymentTax=0, perPaymentNet=2000000, incomeTax=0, localIncomeTax=0 | §84 제2호 건별 200만 원 이하(구입비 차감 전 당첨금) → 과세 안 함. 소득세·지방세 0, 실수령 200만, thresholdExempt=true |
 | 본 | TC10 | 200만 1원 — 경계 초과, 구입비 차감 후 1,999,001원에 20% | totalPrize=2000001, thresholdExempt=False, perPaymentTax=439780, perPaymentNet=1560221, incomeTax=399800, localIncomeTax=39980 | 기타소득금액 1,999,001×20%=399,800.2 → 10원 절사 399,800. 지방 39,980, 총 439,780, 실수령 1,560,221 |
 | 본 | TC11 | 200만 1,000원 — 구입비 차감 후 정확히 200만 원 | totalPrize=2001000, thresholdExempt=False, perPaymentTax=440000, perPaymentNet=1561000, incomeTax=400000, localIncomeTax=40000 | 기타소득금액 2,000,000×20%=400,000. 지방 40,000, 총 440,000, 실수령 1,561,000 (200만 원 비과세와 561,000원 차이) |
 | 본 | TC12 | 200만 10원 — 소득세 10원 미만 절사 경계 | totalPrize=2000010, thresholdExempt=False, perPaymentTax=439780, perPaymentNet=1560230, incomeTax=399800, localIncomeTax=39980 | 기타소득금액 1,999,010×20%=399,802 → 10원 미만 절사 399,800(절사 없으면 399,802). 지방 39,980 → 총 439,780, 실수령 1,560,230 |
-| 본 | TC13 | 3등 150만 원 — 200만 원 이하 비과세 | totalPrize=1500000, thresholdExempt=True, perPaymentTax=0, perPaymentNet=0, incomeTax=0, localIncomeTax=0 | 150만 ≤ 200만 → 세금 0, 실수령 150만 |
-| 본 | TC14 | 4등 5만 원 — 5만 원 이하 비과세 | totalPrize=50000, thresholdExempt=True, perPaymentTax=0, perPaymentNet=0, incomeTax=0, localIncomeTax=0 | 5만 ≤ 200만 → 세금 0, 실수령 50,000 |
-| 본 | TC15 | 5등 5,000원 — 최소 당첨금 | totalPrize=5000, thresholdExempt=True, perPaymentTax=0, perPaymentNet=0, incomeTax=0, localIncomeTax=0 | 5,000 ≤ 200만 → 세금 0, thresholdExempt=true |
-| 본 | TC16 | 5만 1원 — 옛 기준(5만 원)을 넘어도 200만 원 이하라 비과세 | totalPrize=50001, thresholdExempt=True, perPaymentTax=0, perPaymentNet=0, incomeTax=0, localIncomeTax=0 | 50,001 ≤ 200만 → 세금 0, 실수령 50,001, thresholdExempt=true |
+| 본 | TC13 | 3등 150만 원 — 200만 원 이하 비과세 | totalPrize=1500000, thresholdExempt=True, perPaymentTax=0, perPaymentNet=1500000, incomeTax=0, localIncomeTax=0 | 150만 ≤ 200만 → 세금 0, 실수령 150만 |
+| 본 | TC14 | 4등 5만 원 — 5만 원 이하 비과세 | totalPrize=50000, thresholdExempt=True, perPaymentTax=0, perPaymentNet=50000, incomeTax=0, localIncomeTax=0 | 5만 ≤ 200만 → 세금 0, 실수령 50,000 |
+| 본 | TC15 | 5등 5,000원 — 최소 당첨금 | totalPrize=5000, thresholdExempt=True, perPaymentTax=0, perPaymentNet=5000, incomeTax=0, localIncomeTax=0 | 5,000 ≤ 200만 → 세금 0, thresholdExempt=true |
+| 본 | TC16 | 5만 1원 — 옛 기준(5만 원)을 넘어도 200만 원 이하라 비과세 | totalPrize=50001, thresholdExempt=True, perPaymentTax=0, perPaymentNet=50001, incomeTax=0, localIncomeTax=0 | 50,001 ≤ 200만 → 세금 0, 실수령 50,001, thresholdExempt=true |
 | 본 | TC17 | 당첨금 0원 — 모든 세액 0 | totalPrize=0, thresholdExempt=False, perPaymentTax=0, perPaymentNet=0, incomeTax=0, localIncomeTax=0 | 당첨금 0 → 과세 없음(thresholdExempt=false), 실효세율 0 |
 | 본 | TC18 | 1등 100억 원 — 초과분 96억 9,999만 9,000원에 30% | totalPrize=10000000000, thresholdExempt=False, perPaymentTax=3266999670, perPaymentNet=6733000330, incomeTax=2969999700, localIncomeTax=296999970 | 기타소득금액 9,999,999,000. 소득세 60,000,000 + 9,699,999,000×30%=2,909,999,700 → 2,969,999,700. 지방 296,999,970 → 총 3,266,999,670, 실수령 6,733,000,330 |
 | 본 | TC19 | 3억 10원 — 구입비 차감 후 2억 9,999만 9,010원, 10원 절사 | totalPrize=300000010, thresholdExempt=False, perPaymentTax=65999780, perPaymentNet=234000230, incomeTax=59999800, localIncomeTax=5999980 | 기타소득금액 299,999,010×20%=59,999,802 → 10원 절사 59,999,800. 지방 5,999,980 → 총 65,999,780, 실수령 234,000,230 |
 | 본 | TC20 | 연금복권 1등 월 700만 원 × 240회 — 첫 회차만 구입비 공제 | totalPrize=1680000000, thresholdExempt=False, perPaymentTax=1540000, perPaymentNet=5460000, incomeTax=335999800, localIncomeTax=33599980 | 첫 회차 (7,000,000−1,000)×20%=1,399,800, 지방 139,980 → 세금 1,539,780·실수령 5,460,220. 2회차~ 7,000,000×20%=1,400,000, 지방 140,000 → 세금 1,540,000·실수령 5,460,000. 합계 소득세 335,999,800, 지방 33,599,980, 총 369,599,780, 실수령 1,310,400,220 (동행복권 FAQ와 일치) |
-| 본 | TC21 | 연금복권 2등 월 100만 원 × 120회 — 합계 1억 2,000만으로 과세 | totalPrize=120000000, thresholdExempt=False, perPaymentTax=220000, perPaymentNet=780000, incomeTax=23999800, localIncomeTax=2399980 | §84② 괄호: 분할 지급액 합계 1억 2,000만 > 200만 → 과세. 첫 회차 (1,000,000−1,000)×20%=199,800, 지방 19,980 → 219,780·780,220. 2회차~ 200,000+20,000=220,000·780,000. 합계 소득세 23,999,800, 지방 2,399,980, 총 26,399,780, 실수령 93,600,220 |
-| 본 | TC22 | 연금식 월 100만 원 × 1회 — 합계 100만 원 이하 비과세 | totalPrize=1000000, thresholdExempt=True, perPaymentTax=0, perPaymentNet=0, incomeTax=0, localIncomeTax=0 | 합계 100만 ≤ 200만 → 과세최저한 0원 |
-| 본 | TC23 | 연금식 월 100만 원 × 2회 — 합계 정확히 200만 원(이하) 비과세 | totalPrize=2000000, thresholdExempt=True, perPaymentTax=0, perPaymentNet=0, incomeTax=0, localIncomeTax=0 | 합계 200만 = 경계 → 과세 없음. thresholdExempt=true |
+| 본 | TC21 | 연금복권 2등 월 100만 원 × 120회 — 합계 1억 2,000만으로 과세 | totalPrize=120000000, thresholdExempt=False, perPaymentTax=220000, perPaymentNet=780000, incomeTax=23999800, localIncomeTax=2399980 | §84 제2호 괄호: 분할 지급액 합계 1억 2,000만 > 200만 → 과세. 첫 회차 (1,000,000−1,000)×20%=199,800, 지방 19,980 → 219,780·780,220. 2회차~ 200,000+20,000=220,000·780,000. 합계 소득세 23,999,800, 지방 2,399,980, 총 26,399,780, 실수령 93,600,220 |
+| 본 | TC22 | 연금식 월 100만 원 × 1회 — 합계 100만 원 이하 비과세 | totalPrize=1000000, thresholdExempt=True, perPaymentTax=0, perPaymentNet=1000000, incomeTax=0, localIncomeTax=0 | 합계 100만 ≤ 200만 → 과세최저한 0원 |
+| 본 | TC23 | 연금식 월 100만 원 × 2회 — 합계 정확히 200만 원(이하) 비과세 | totalPrize=2000000, thresholdExempt=True, perPaymentTax=0, perPaymentNet=1000000, incomeTax=0, localIncomeTax=0 | 합계 200만 = 경계 → 과세 없음. thresholdExempt=true |
 | 본 | TC24 | 연금식 월 100만 원 × 3회 — 합계 300만 원으로 과세 | totalPrize=3000000, thresholdExempt=False, perPaymentTax=220000, perPaymentNet=780000, incomeTax=599800, localIncomeTax=59980 | 첫 회차 999,000×20%=199,800·지방 19,980 → 219,780. 2·3회차 각 200,000·20,000 → 220,000. 소득세 599,800, 지방 59,980, 총 659,780, 실수령 2,340,220 |
 | 본 | TC25 | 연금식 회차 지급액 4억 원 — 회차 기준 3억 초과분 30% | totalPrize=400000000, thresholdExempt=False, perPaymentTax=98999670, perPaymentNet=301000330, incomeTax=89999700, localIncomeTax=8999970 | 기타소득금액 399,999,000: 60,000,000 + 99,999,000×30%=29,999,700 → 89,999,700. 지방 8,999,970, 총 98,999,670, 실수령 301,000,330, 최고세율 30 |
 | 본 | TC26 | 연금식 지급 횟수 0회 — 1회로 보정 | totalPrize=7000000, thresholdExempt=False, perPaymentTax=1539780, perPaymentNet=5460220, incomeTax=1399800, localIncomeTax=139980 | paymentCount 0 → clamp 1. 첫 회차만: 1,539,780, 실수령 5,460,220, totalPrize 700만 |
@@ -165,7 +173,7 @@
 | 보충 | SC2 | 연금식 월 700만 × 지급 횟수 300 → 상한 240으로 절단 | totalPrize=1680000000, thresholdExempt=False, perPaymentTax=1540000, perPaymentNet=5460000, incomeTax=335999800, localIncomeTax=33599980 | paymentCount 300 → clamp 240. TC20과 동일: 실수령 1,310,400,220 |
 | 보충 | SC3 | 연금식 회차 1,999,999원 × 2회 — 합계 3,999,998원 과세 | totalPrize=3999998, thresholdExempt=False, perPaymentTax=439980, perPaymentNet=1560019, incomeTax=799780, localIncomeTax=79960 | 첫 회차 1,998,999×20%=399,799.8 → 399,790, 지방 39,970 → 세금 439,760·실수령 1,560,239. 2회차 1,999,999×20%=399,999.8 → 399,990, 지방 39,990 → 세금 439,980·실수령 1,560,019. 합계 소득세 799,780, 지방 79,960, 총 879,740, 실수령 3,120,258 |
 | 보충 | SC4 | 일시금 20억 원과 연금식 회차 20억 원 × 1회는 동일 | totalPrize=2000000000, thresholdExempt=False, perPaymentTax=626999670, perPaymentNet=1373000330, incomeTax=569999700, localIncomeTax=56999970 | 회차 20억: TC1과 동일 총 626,999,670, 실수령 1,373,000,330 |
-| 보충 | SC5 | 일시금인데 지급 횟수 120 입력 — 무시하고 1회 | totalPrize=1000000, thresholdExempt=True, perPaymentTax=0, perPaymentNet=0, incomeTax=0, localIncomeTax=0 | 일시금은 count=1 → 100만 ≤ 200만 → 비과세 0원(연금식이면 합계 1억 2,000만으로 과세) |
+| 보충 | SC5 | 일시금인데 지급 횟수 120 입력 — 무시하고 1회 | totalPrize=1000000, thresholdExempt=True, perPaymentTax=0, perPaymentNet=1000000, incomeTax=0, localIncomeTax=0 | 일시금은 count=1 → 100만 ≤ 200만 → 비과세 0원(연금식이면 합계 1억 2,000만으로 과세) |
 | 보충 | SC6 | 5,000,001원 — 10원 미만 절사 확인 | totalPrize=5000001, thresholdExempt=False, perPaymentTax=1099780, perPaymentNet=3900221, incomeTax=999800, localIncomeTax=99980 | 기타소득금액 4,999,001×20%=999,800.2 → 999,800. 지방 99,980 → 총 1,099,780, 실수령 3,900,221 |
 | 보충 | SC7 | 1억 원 — 22% 구간 대표값 | totalPrize=100000000, thresholdExempt=False, perPaymentTax=21999780, perPaymentNet=78000220, incomeTax=19999800, localIncomeTax=1999980 | 기타소득금액 99,999,000×20%=19,999,800. 지방 1,999,980 → 총 21,999,780, 실수령 78,000,220 |
 | 보충 | SC8 | 1,000만 원 — 22% 구간 | totalPrize=10000000, thresholdExempt=False, perPaymentTax=2199780, perPaymentNet=7800220, incomeTax=1999800, localIncomeTax=199980 | 기타소득금액 9,999,000×20%=1,999,800. 지방 199,980 → 총 2,199,780, 실수령 7,800,220 |
@@ -247,7 +255,7 @@
 
 ### 공식 확인 대기 (pendingOfficialConfirmations)
 
-- **연금식 복권의 과세최저한 합계액 기준(§84② 괄호)** — 조문 확인 — 분할 지급은 지급액 합계액으로 200만 원 초과 여부 판정 (영향: F2, 후속: 연금복권 2등(월 100만 원)처럼 합계가 200만 원을 넘는 경우 매회 22% 과세 확인 유지)
+- **연금식 복권의 과세최저한 합계액 기준(§84 제2호 괄호)** — 조문 확인 — 분할 지급은 지급액 합계액으로 200만 원 초과 여부 판정 (영향: F2, 후속: 연금복권 2등(월 100만 원)처럼 합계가 200만 원을 넘는 경우 매회 22% 과세 확인 유지)
 - **복권 구입비 1,000원 필요경비(§37②)·연금식 첫 회차 공제** — 동행복권 FAQ 계산 예시(10억 원·연금복권 1등·2등·세트)와 일치 확인 (영향: F3·F5, 후속: 구입비(1게임 1,000원, 세트 5,000원) 또는 안내 변경 시 상수·공제 방식 갱신)
 - **3억 원 초과 30% 구간 기준은 기타소득금액(§129①6가)** — 조문 확인 — 구입비 1,000원을 뺀 금액 기준 (영향: F4, 후속: 세율·기준금액 개정 시 상수 교체)
 - **소득세·개인지방소득세 각각 10원 미만 절사** — 국고금 관리법 §47①·지방세기본법 §59 확인 (영향: F5·F6, 후속: 끝수 규정 개정 여부 모니터링)
@@ -592,7 +600,7 @@
 - 4. sitemap 갱신 + manifest.json 갱신(담당 편집자)
 - 5. shareCardSpec으로 결과 PNG 카드 생성 경로 연결(OG 이미지·공유 버튼)
 - 6. 애드센스 승인 전에는 광고 코드 미삽입(본 팩은 배치 제안만)
-- 7. lotto-tax는 §84② 분할 지급 합계액 기준·구입비 1,000원 필요경비·10원 절사, overtime-pay는 2028년 최저임금 고시 후 상수 교체, court-cost는 1회 송달료 기준금액(2027.1.1.~ 5,940원)·별표1 회수 변경 공지 시 상수 교체
+- 7. lotto-tax는 §84 제2호 분할 지급 합계액 기준·구입비 1,000원 필요경비·10원 절사, overtime-pay는 2028년 최저임금 고시 후 상수 교체, court-cost는 1회 송달료 기준금액(2027.1.1.~ 5,940원)·별표1 회수 변경 공지 시 상수 교체
 - manifest: data/manifest.json 무변경(추가 전용). 편집자가 등록할 때 manifest 갱신.
 
 ## 4. 준수·컴플라이언스
@@ -600,7 +608,7 @@
 - 금지어(내부명·도구 언급·최상급): 0건
 - 거주 지역명: 0건 · 엔터테인먼트: 0건 · 금지 보도 매체: 0건 · 단독 브랜드 표기: 0건
 - PII 패턴: 이메일 0 · 전화번호 0 · 주민번호 0
-- 최종 검사 시각: 2027-01-03 04:24 KST
+- 최종 검사 시각: 2027-01-03 05:05 KST
 
 ## 5. 푸시 파일
 
