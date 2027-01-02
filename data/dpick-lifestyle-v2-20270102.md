@@ -1,12 +1,12 @@
-# 2027 새 편집 표준(v2) 생활·제도 신규 2편 — 뮤즈 사진 프롬프트 팩 납품 요약
+# 2027 새 편집 표준(v2) 생활·제도 신규 2편 — 뮤즈 사진 프롬프트 팩 + 실사 정물 이미지 8장 납품 요약
 
 - **배치**: `2027-01-02-lifestyle-v2-2pack` (스테이징 전용 · `data/manifest.json` 무변경 · `dpick.net` 라이브 무변경)
-- **JSON**: `data/dpick-lifestyle-v2-20270102.json` — 103678 bytes, sha256 `caa14e3a66e9fc3914ec3e005a9696d22771b36c72a3b83e0e6c25e90e82c7af` (v1.1.0)
+- **JSON**: `data/dpick-lifestyle-v2-20270102.json` — 114804 bytes, sha256 `d4063857bd6ac90a590d3c9cd386fb212b43bf686a21c0d8c60b7649f8f2f136` (v1.2.0)
 - **MD**: `data/dpick-lifestyle-v2-20270102.md` (이 문서)
-- **버전**: v1.0 (2027-01-02 04:21~04:22 KST 최초 납품) → **v1.1.0 (2027-01-02 04:55 KST 교차검수 수정 반영 — P1 1·P2 3·P3 5 전량)**
-- **기준 시각**: 2027-01-02 04:10~04:26 KST(최초 확인) · 2027-01-02 04:55 KST(v1.1.0 수정) · **작성 주체**: 디픽넷 편집팀
-- **커밋**: v1.1.0 JSON·MD 갱신 커밋과 CDN 4경로 검증 결과는 이 문서 §7·§8과 납품 보고에 기재.
-- **이미지 상태**: 직접 AI 이미지 생성 없음. 편당 4장 `museImageRequests`(총 8장)만 구조화 — 뮤즈(Muse) 제작 요청용 프롬프트 팩. 이미지 확정 전 라이브 반영 금지.
+- **버전**: v1.0 (2027-01-02 04:21~04:22 KST 최초 납품) → v1.1.0 (2027-01-02 04:55 KST 교차검수 수정 반영 — P1 1·P2 3·P3 5 전량) → **v1.2.0 (2027-01-02 09:05 KST 실사 정물 이미지 8장 생성·육안 검수·고정 핀 CDN 연결)**
+- **기준 시각**: 2027-01-02 04:10~04:26 KST(최초 확인) · 2027-01-02 04:55 KST(v1.1.0 수정) · 2027-01-02 09:00~09:08 KST(v1.2.0 이미지 생성·검수·연결) · **작성 주체**: 디픽넷 편집팀
+- **커밋**: 이미지 커밋 `bc7181fc52c4fe9aab199d2bf5f7b5fae027c2e5`(2027-01-02 09:05 KST) · v1.2.0 JSON·MD 갱신 커밋과 CDN 4경로 검증 결과는 이 문서 §7·§9와 납품 보고에 기재.
+- **이미지 상태**: 실사풍 정물 이미지 8장(편당 4장, 1344×756 WebP q82·EXIF 0) 생성·육안 검수 완료 후 `assets/img/articles/`에 커밋하고 고정 핀 CDN URL(`@bc7181fc…`)로 `images`·`image`·`imageCaption`·`imageMeta`·`imageNotice`에 연결. 스테이징 전용이며 라이브 반영 전까지 `dpick.net`·`data/manifest.json` 무변경.
 
 ## 1. 적용한 새 편집 표준 (전량 필수)
 
@@ -87,7 +87,7 @@
 
 ## 5. 뮤즈 사진 제작 요청 프롬프트 8장 요약 (`museImageRequests`)
 
-공통 사양: **1344×756 (16:9)**, WebP q82~85·RGB 불투명·EXIF 제거, 자연광 DSLR 잡지급 실사풍. 각 항목에 한국어 설명(`descriptionKo`) + 영문 프롬프트(`promptEn`) + 네거티브 프롬프트(`negativePromptEn`) + 배치(`placement`) + alt/caption 초안 + 권장 경로(`suggestedPath`)를 구조화. **v1.1.0: 전 8장을 사람·얼굴·손이 없는 사물·공간 정물(자연광 DSLR 에디토리얼 정물)로 재작성**하고, 전 8장 `negativePromptEn`에 `people, faces, hands, fingers, human figures, text, letters, numbers, logos, watermarks`를 명시(텍스트·워터마크·로고·인물·얼굴·손 금지).
+공통 사양: **1344×756 (16:9)**, WebP q82~85·RGB 불투명·EXIF 제거, 자연광 DSLR 잡지급 실사풍. 각 항목에 한국어 설명(`descriptionKo`) + 영문 프롬프트(`promptEn`) + 네거티브 프롬프트(`negativePromptEn`) + 배치(`placement`) + alt/caption 초안 + 권장 경로(`suggestedPath`)를 구조화. **v1.1.0: 전 8장을 사람·얼굴·손이 없는 사물·공간 정물(자연광 DSLR 에디토리얼 정물)로 재작성**하고, 전 8장 `negativePromptEn`에 `people, faces, hands, fingers, human figures, text, letters, numbers, logos, watermarks`를 명시(텍스트·워터마크·로고·인물·얼굴·손 금지). **v1.2.0: 위 8장을 실제 생성·육안 검수(전체 프레임 + 2~4배 확대 크롭) 후 `assets/img/articles/`에 커밋(`bc7181fc…`)하고 고정 핀 CDN URL로 `images`·`image`·`imageAlt`·`imageCaption`·`imageMeta`·`imageNotice`에 연결 완료.**
 
 | 편 | 장 | 배치 | 컨셉(한국어) | 권장 경로 |
 |---|---|---|---|---|
@@ -112,30 +112,14 @@
 | 거주지명·내부명·PII | 0건 (거주지명·내부 호칭·개인 메일·전화 0, 자기 언급 없음) |
 | 금지어 | `최저가`·`무조건`·`완벽` 0건 |
 | 제휴·상품 링크 | 0건 · 고지 문구 “특정 상품 추천·제휴 링크 없음” 2/2편 수록 |
-| AI 이미지 직접 생성 | 0장 (뮤즈 요청 프롬프트 8장만) |
+| AI 이미지 생성 | 8장(편당 4장) — 전량 육안 검수 통과, 인물·얼굴·손·읽히는 글자·숫자·로고·워터마크 0건, 고정 핀 `@bc7181fc…` 연결(스테이징 전용, 라이브 미반영) |
 | 표 열 수 | 전 표 3열 이내 (최대 3열) |
 
 ## 7. CDN 4경로 SHA-256 검증
 
-- **v1.1.0 수정 반영 커밋**: `cf04642626ccea427f8e86b466f21646fd9575bd` (2027-01-02 04:57:32 KST, 부모 `fe348c4fa0864ae0906a3dac982ad2fa9b59ed9c`) — `data/dpick-lifestyle-v2-20270102.json`·`.md` 2파일만 변경, `data/manifest.json` blob 무변경(`e8972f05…`).
-- **검증 시각(실측)**: 2027-01-02 04:57:44 KST `raw@commit`·`jsDelivr@commit`·`raw@main` 일치 → 04:58:57 KST GitHub Pages 빌드 완료 → 04:59:06 KST 재확인, **05:01:42 KST 최종 재확인**. 이 §7 기록은 검증 이후 후속 문서 커밋으로 추가했습니다(기록 시각 > 검증 시각).
-
-| 경로 | JSON HTTP·bytes·sha256 | MD HTTP·bytes·sha256 | 판정 |
-|---|---|---|---|
-| `raw.githubusercontent.com/modu-kr/dpick-assets@cf04642…` | 200 · 103,678 · `caa14e3a66e9…` | 200 · 22,530 · `258a82d54fcc…` | 일치 |
-| `cdn.jsdelivr.net/gh/modu-kr/dpick-assets@cf04642…` | 200 · 103,678 · `caa14e3a66e9…` | 200 · 22,530 · `258a82d54fcc…` | 일치 |
-| `raw.githubusercontent.com/modu-kr/dpick-assets@main` | 200 · 103,678 · `caa14e3a66e9…` | 200 · 22,530 · `258a82d54fcc…` | 일치 |
-| `modu-kr.github.io/dpick-assets` | 200 · 103,678 · `caa14e3a66e9…` | 200 · 22,530 · `258a82d54fcc…` | 일치 |
-| `cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main` | 200 · 103,678 · `caa14e3a66e9…` | 200 · 18,860 · `bb9a003529ec…` | JSON 일치 / MD 캐시 지연(아래 주석) |
-
-- **jsDelivr `@main` MD 캐시 주석(실측)**: 05:01:42 KST 기준 jsDelivr `@main`의 이 MD 파일만 v1.0 이전 캐시(18,860 B · `bb9a0035…`)를 반환했습니다. 04:59:00·05:00:52 KST purge를 시도했으나 MD 경로는 `throttled: true`(reset 약 1,400초)로 거절됐고, JSON 경로는 갱신돼 일치했습니다. 고정 핀 `@cf04642…`(raw·jsDelivr)·`raw@main`·GitHub Pages·jsDelivr `@commit`은 모두 수정본과 일치하므로, 검수·인용에는 고정 핀 URL 사용을 권장합니다. jsDelivr `@main` MD는 캐시 만료 후 수정본으로 전환됩니다.
-- **전체 SHA-256 (v1.1.0 수정 반영 커밋 `cf04642` 시점)**
-  - JSON: `caa14e3a66e9fc3914ec3e005a9696d22771b36c72a3b83e0e6c25e90e82c7af` (103,678 B)
-  - MD: `258a82d54fcc3073a3b94bb4405f295780b362e3bc390a489b3648aebf8866e9` (22,530 B)
-- **참고**: 이 절(§7 검증 기록)을 갱신한 후속 문서 커밋의 SHA와 최종 MD 해시는 납품 보고에 기재합니다(JSON 불변).
-- **고정 핀 CDN URL (뮤즈 이미지 확정·라이브 반영·재검수용)**
-  - `https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@cf04642626ccea427f8e86b466f21646fd9575bd/data/dpick-lifestyle-v2-20270102.json`
-  - `https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@cf04642626ccea427f8e86b466f21646fd9575bd/data/dpick-lifestyle-v2-20270102.md`
+- **이미지 커밋**: `bc7181fc52c4fe9aab199d2bf5f7b5fae027c2e5` (2027-01-02 09:05:18 KST) — `assets/img/articles/20270102-life-*.webp` 8장 추가, `data/manifest.json` blob 무변경.
+- **v1.2.0 JSON·MD 커밋**: 이 문서를 갱신한 커밋(아래 후속 문서 커밋에서 SHA·검증 시각·해시 확정). JSON·MD 2파일만 변경하며 `data/manifest.json`·라이브는 무변경.
+- **검증 시각·결과**: 이미지 8장과 JSON·MD의 CDN 4경로 SHA-256 검증 결과는 검증 직후의 후속 문서 커밋에서 이 절에 실측값으로 기록합니다(JSON 불변).
 
 ## 8. v1.1.0 교차검수 수정 반영 내역 (P1 1 · P2 3 · P3 5)
 
@@ -153,4 +137,22 @@
 
 - **유지 조건**: 기사 본문·표·출처는 P3-3·P3-4 해당분 외 변경 없음. `data/manifest.json`·`dpick.net` 라이브 무변경. 수치·표·기존 출처 URL 13건 불변.
 - **재검증(v1.1.0)**: 본문 공백 제외 1,715자(편1)·1,673자(편2) / 공백 포함 2,157자·2,082자, 섹션 5/5, 체크리스트 3/3, FAQ 4/4, 표 전부 3열 이내, 출처 14건(편1 7·편2 7) 전량 HTTP 200, 금지 토큰·거주지명·내부 호칭·PII·제휴 링크·내부 경로 0건, 문장 중복 0(별칭 `highlights` 제외)·6-gram 이상 3블록 반복 0, 뮤즈 8장 전부 사람·얼굴·손 금지 네거티브 보유.
-- **뮤즈 확정·라이브 반영 순서**: 위 프롬프트 팩으로 뮤즈가 이미지를 생성하고, 검수·확정된 뒤에만 `images` 반영과 라이브 배포를 진행합니다.
+- **뮤즈 확정·라이브 반영 순서**: 위 프롬프트 팩으로 이미지 8장을 생성·검수·스테이징 연결까지 완료(v1.2.0). 라이브 `articles.json` 반영과 `data/manifest.json` 갱신은 별도 라이브 배포 절차에서 진행하며 현재는 무변경입니다.
+
+## 9. v1.2.0 실사 정물 이미지 8장 생성·검수·연결 내역
+
+- **생성**: 2027-01-02 09:00~09:01 KST. `museImageRequests.promptEn` 8종에 `negativePromptEn`의 금지 요소를 결합해 자연광 DSLR 실사풍 정물로 생성. 원본 PNG 1344×756 RGB → WebP q82 변환(EXIF 0, ICC 0, RGB 불투명).
+- **육안 검수**: 8장 전부 `read_file`로 직접 확인 + 2배 확대 크롭 16컷·4배 확대 크롭 2컷 재확인. 인물·얼굴·손·손가락 0건, 읽히는 글자·숫자 0건, 로고·워터마크 0건, 전화기·계산기·휠체어·여객기 왜곡 이상 없음. 재생성 0장.
+- **연결 필드(편별)**: `images`(4) · `image`(1, hero) · `imagesMain`(4, `@main`) · `imageAlt`(4) · `imageCaption`(4) · `imageMeta`(4) · `imageNotice` · `aiImageNotice` · `imageCaptionMain` · `imageLabel` · `imageStatus`. 최상위: `imageCommitSha` · `cdnBasePinned` · `cdnBaseMain` · `imageCaption` · `imageLabel` · `imageStatus` · `aiImageNotice`.
+- **보존**: `museImageRequests` 8건 · `sections` · `highlights`(=`points`) · `sources` · `publishedAt` UTC(편1 `2027-01-02T10:30:00Z`·편2 `2027-01-02T10:40:00Z`) · `body` · 표·FAQ·주의사항 그대로.
+
+| 편 | 장 | 파일(`assets/img/articles/`) | 크기 | sha256 | 장면 |
+|---|---|---|---|---|---|
+| 1편 | 1 | `20270102-life-110-hotline-1.webp` | 62,806 B | `786fbc9ffc60…` | 민원실 안내 데스크 위 무지 유선 전화기와 작은 화분 |
+| 1편 | 2 | `20270102-life-110-hotline-2.webp` | 108,004 B | `3168105a1bab…` | 사람 없는 정부청사 로비 안내 데스크와 대기 의자 |
+| 1편 | 3 | `20270102-life-110-hotline-3.webp` | 99,916 B | `e079e74d3bb1…` | 창가 원목 책상 위 빈 화면 스마트폰·머그컵·노트·화분 |
+| 1편 | 4 | `20270102-life-110-hotline-4.webp` | 60,736 B | `c524e3682cd2…` | 공항 유리창 앞 선반 위 빈 화면 스마트폰과 활주로 여객기 |
+| 2편 | 1 | `20270102-life-activity-support-1.webp` | 116,460 B | `1eeb960f6912…` | 거실 원목 테이블의 차·아침 식사와 옆의 빈 휠체어 |
+| 2편 | 2 | `20270102-life-activity-support-2.webp` | 80,312 B | `6836fa19c852…` | 원목 책상 위 빈 표시 계산기·빈 메모지·볼펜·머그컵 |
+| 2편 | 3 | `20270102-life-activity-support-3.webp` | 80,352 B | `ba83fcd5033d…` | 복지관 상담 창구의 빈 서류·펜과 빈 휠체어 |
+| 2편 | 4 | `20270102-life-activity-support-4.webp` | 335,160 B | `51a64badabdf…` | 눈 남은 공원 산책로 길가의 빈 휠체어 |

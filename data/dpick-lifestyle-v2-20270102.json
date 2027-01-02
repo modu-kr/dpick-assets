@@ -20,8 +20,13 @@
   "author": "디픽넷 편집팀",
   "byline": "디픽넷 편집팀",
   "aiAssisted": true,
-  "imageStatus": "prompt-pack-only",
-  "aiImageNotice": "이 배치의 이미지는 아직 생성되지 않았습니다. museImageRequests는 뮤즈(Muse) 제작 요청용 자연광 DSLR 실사풍 사진 프롬프트 팩이며, 이미지 확정 전까지 라이브(dpick.net)와 data/manifest.json에 반영하지 않습니다.",
+  "imageStatus": "images-ready (8장 생성·검수·고정 핀 연결 @bc7181f; 스테이징 전용 — 라이브·manifest 미반영)",
+  "aiImageNotice": "본 이미지는 AI 생성 연출 이미지이며 이해를 돕기 위한 참고용으로 실제 풍경·기기·공간·화면·인물과 다를 수 있습니다.",
+  "imageCommitSha": "bc7181fc52c4fe9aab199d2bf5f7b5fae027c2e5",
+  "cdnBasePinned": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@bc7181fc52c4fe9aab199d2bf5f7b5fae027c2e5",
+  "cdnBaseMain": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main",
+  "imageCaption": "본 이미지는 AI 생성 연출 이미지이며 이해를 돕기 위한 참고용으로 실제 풍경·기기·공간·화면·인물과 다를 수 있습니다.",
+  "imageLabel": "AI 연출 이미지",
   "liveSiteUntouched": true,
   "manifestUntouched": true,
   "articles": [
@@ -483,8 +488,58 @@
           "p": "어느 부처가 맡는지 모르겠을 때 가장 유용합니다. 부처 이름을 몰라도 110에서 소관 기관을 찾아 줍니다.\n\n정책·제도·행정절차·서비스 이용 방법처럼 일반적인 문의가 110의 주 담당 분야입니다.\n\n여러 기관을 거쳐야 하는 문의라면 1차 상담 뒤 소관 부처 연결로 이어지므로, 전화를 끊고 다시 거는 수고를 줄일 수 있습니다.\n\n해외에 있으면서 한국 정부 정책이 궁금할 때도 110 누리집의 문자·채팅 상담이나 82-2-6196-9110으로 문의할 수 있습니다.\n\n반대로 범죄·재난처럼 즉시 출동이 필요한 일은 112·119가 먼저입니다."
         }
       ],
-      "imageStatus": "prompt-pack-only (museImageRequests 4장; 직접 AI 이미지 생성 안 함)",
-      "images": []
+      "imageStatus": "images-ready (4장 생성·검수·고정 핀 연결 @bc7181f)",
+      "images": [
+        "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@bc7181fc52c4fe9aab199d2bf5f7b5fae027c2e5/assets/img/articles/20270102-life-110-hotline-1.webp",
+        "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@bc7181fc52c4fe9aab199d2bf5f7b5fae027c2e5/assets/img/articles/20270102-life-110-hotline-2.webp",
+        "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@bc7181fc52c4fe9aab199d2bf5f7b5fae027c2e5/assets/img/articles/20270102-life-110-hotline-3.webp",
+        "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@bc7181fc52c4fe9aab199d2bf5f7b5fae027c2e5/assets/img/articles/20270102-life-110-hotline-4.webp"
+      ],
+      "image": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@bc7181fc52c4fe9aab199d2bf5f7b5fae027c2e5/assets/img/articles/20270102-life-110-hotline-1.webp",
+      "imagesMain": [
+        "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/articles/20270102-life-110-hotline-1.webp",
+        "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/articles/20270102-life-110-hotline-2.webp",
+        "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/articles/20270102-life-110-hotline-3.webp",
+        "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/articles/20270102-life-110-hotline-4.webp"
+      ],
+      "imageAlt": [
+        "겨울 아침 햇살 드는 민원실 안내 데스크 위 유선 전화기 (AI 연출 이미지)",
+        "햇살 드는 정부청사 로비의 빈 안내 데스크와 대기 의자 (AI 연출 이미지)",
+        "겨울 햇살 드는 창가 원목 책상 위 빈 화면 스마트폰과 머그컵·노트 (AI 연출 이미지)",
+        "공항 유리창 앞 선반 위 빈 화면 스마트폰과 창밖 활주로의 여객기 (AI 연출 이미지)"
+      ],
+      "imageCaption": [
+        "번호를 몰라도 110 하나면 된다 — 1월부터 15개 중앙행정기관 대표번호 통합 (AI 생성 연출 이미지, 실제 장소·기관과 무관)",
+        "부처 이름을 몰라도 110에서 소관 기관을 찾아 준다 (AI 생성 연출 이미지, 실제 청사와 무관)",
+        "전화가 어렵다면 문자 110·홈페이지 채팅·카카오톡 '국민톡110' (AI 생성 연출 이미지, 실제 기기·화면과 다를 수 있음)",
+        "해외에서는 82-2-6196-9110 — 110 누리집 문자·채팅 상담도 가능 (AI 생성 연출 이미지, 실제 공항 풍경과 다를 수 있음)"
+      ],
+      "imageMeta": [
+        {
+          "url": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@bc7181fc52c4fe9aab199d2bf5f7b5fae027c2e5/assets/img/articles/20270102-life-110-hotline-1.webp",
+          "alt": "겨울 아침 햇살 드는 민원실 안내 데스크 위 유선 전화기 (AI 연출 이미지)",
+          "caption": "번호를 몰라도 110 하나면 된다 — 1월부터 15개 중앙행정기관 대표번호 통합 (AI 생성 연출 이미지, 실제 장소·기관과 무관)"
+        },
+        {
+          "url": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@bc7181fc52c4fe9aab199d2bf5f7b5fae027c2e5/assets/img/articles/20270102-life-110-hotline-2.webp",
+          "alt": "햇살 드는 정부청사 로비의 빈 안내 데스크와 대기 의자 (AI 연출 이미지)",
+          "caption": "부처 이름을 몰라도 110에서 소관 기관을 찾아 준다 (AI 생성 연출 이미지, 실제 청사와 무관)"
+        },
+        {
+          "url": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@bc7181fc52c4fe9aab199d2bf5f7b5fae027c2e5/assets/img/articles/20270102-life-110-hotline-3.webp",
+          "alt": "겨울 햇살 드는 창가 원목 책상 위 빈 화면 스마트폰과 머그컵·노트 (AI 연출 이미지)",
+          "caption": "전화가 어렵다면 문자 110·홈페이지 채팅·카카오톡 '국민톡110' (AI 생성 연출 이미지, 실제 기기·화면과 다를 수 있음)"
+        },
+        {
+          "url": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@bc7181fc52c4fe9aab199d2bf5f7b5fae027c2e5/assets/img/articles/20270102-life-110-hotline-4.webp",
+          "alt": "공항 유리창 앞 선반 위 빈 화면 스마트폰과 창밖 활주로의 여객기 (AI 연출 이미지)",
+          "caption": "해외에서는 82-2-6196-9110 — 110 누리집 문자·채팅 상담도 가능 (AI 생성 연출 이미지, 실제 공항 풍경과 다를 수 있음)"
+        }
+      ],
+      "imageCaptionMain": "본 이미지는 AI 생성 연출 이미지이며 이해를 돕기 위한 참고용으로 실제 풍경·기기·공간·화면·인물과 다를 수 있습니다.",
+      "imageNotice": "본 이미지는 AI 생성 연출 이미지이며 이해를 돕기 위한 참고용으로 실제 풍경·기기·공간·화면·인물과 다를 수 있습니다.",
+      "aiImageNotice": "본 이미지는 AI 생성 연출 이미지이며 이해를 돕기 위한 참고용으로 실제 풍경·기기·공간·화면·인물과 다를 수 있습니다.",
+      "imageLabel": "AI 연출 이미지"
     },
     {
       "id": "dpick-original-20270102-disability-activity-support-2027-rates",
@@ -1074,8 +1129,58 @@
           "p": "고시가 정한 시간당 17,960원은 서비스 제공에 대한 급여비용 단가입니다. 활동지원사가 개인에게 받는 시급과는 다릅니다.\n\n활동지원사의 개인 시급은 고시에 없습니다. 소속 기관과 맺은 근로계약서에 따라 정해집니다.\n\n심야·공휴일 단가는 시간당 26,940원이고, 최중증 수급자를 돕는 활동지원사에게는 가산수당 3,300원(일반)·4,950원(심야·공휴일)이 급여 제공시간에 따라 별도로 지급됩니다.\n\n가산수당은 수급자의 월 한도액과 별도로 계산됩니다.\n\n원거리 교통비는 보건복지부가 정한 지역에서 하루 9,000원 이내로 산정되며, 수급자가 아니라 활동지원사에게 지급됩니다.\n\n단가 인상분이 내 월급에 얼마나 반영됐는지 확인하려면 2027년 1월 급여명세서와 근로계약서를 나란히 놓고 보세요."
         }
       ],
-      "imageStatus": "prompt-pack-only (museImageRequests 4장; 직접 AI 이미지 생성 안 함)",
-      "images": []
+      "imageStatus": "images-ready (4장 생성·검수·고정 핀 연결 @bc7181f)",
+      "images": [
+        "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@bc7181fc52c4fe9aab199d2bf5f7b5fae027c2e5/assets/img/articles/20270102-life-activity-support-1.webp",
+        "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@bc7181fc52c4fe9aab199d2bf5f7b5fae027c2e5/assets/img/articles/20270102-life-activity-support-2.webp",
+        "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@bc7181fc52c4fe9aab199d2bf5f7b5fae027c2e5/assets/img/articles/20270102-life-activity-support-3.webp",
+        "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@bc7181fc52c4fe9aab199d2bf5f7b5fae027c2e5/assets/img/articles/20270102-life-activity-support-4.webp"
+      ],
+      "image": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@bc7181fc52c4fe9aab199d2bf5f7b5fae027c2e5/assets/img/articles/20270102-life-activity-support-1.webp",
+      "imagesMain": [
+        "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/articles/20270102-life-activity-support-1.webp",
+        "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/articles/20270102-life-activity-support-2.webp",
+        "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/articles/20270102-life-activity-support-3.webp",
+        "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/articles/20270102-life-activity-support-4.webp"
+      ],
+      "imageAlt": [
+        "겨울 아침 햇살 드는 거실 원목 테이블의 차와 아침 식사, 옆의 빈 휠체어 (AI 연출 이미지)",
+        "겨울 햇살 드는 원목 책상 위 빈 표시 계산기와 메모지·머그컵 (AI 연출 이미지)",
+        "밝은 복지관 상담 창구 데스크 위 빈 서류와 펜, 옆의 빈 휠체어 (AI 연출 이미지)",
+        "겨울 오후 공원 산책로 길가에 멈춰 선 빈 휠체어와 긴 그림자 (AI 연출 이미지)"
+      ],
+      "imageCaption": [
+        "2027년 1월부터 활동보조 시간당 17,960원 — 같은 비율로 월 한도액도 올랐다 (AI 생성 연출 이미지, 실제 인물·공간과 무관)",
+        "시간당 690원(약 4.0%) 인상 — 구간별 월 한도액도 함께 올랐다 (AI 생성 연출 이미지)",
+        "월 한도액 1구간 8,625,000원·15구간 1,082,000원 — 신청·상담은 주소지 주민센터나 복지로에서 (AI 생성 연출 이미지)",
+        "2027년 지원 대상은 14만 명에서 15만 600명으로 확대 (AI 생성 연출 이미지, 실제 인물·장소와 무관)"
+      ],
+      "imageMeta": [
+        {
+          "url": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@bc7181fc52c4fe9aab199d2bf5f7b5fae027c2e5/assets/img/articles/20270102-life-activity-support-1.webp",
+          "alt": "겨울 아침 햇살 드는 거실 원목 테이블의 차와 아침 식사, 옆의 빈 휠체어 (AI 연출 이미지)",
+          "caption": "2027년 1월부터 활동보조 시간당 17,960원 — 같은 비율로 월 한도액도 올랐다 (AI 생성 연출 이미지, 실제 인물·공간과 무관)"
+        },
+        {
+          "url": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@bc7181fc52c4fe9aab199d2bf5f7b5fae027c2e5/assets/img/articles/20270102-life-activity-support-2.webp",
+          "alt": "겨울 햇살 드는 원목 책상 위 빈 표시 계산기와 메모지·머그컵 (AI 연출 이미지)",
+          "caption": "시간당 690원(약 4.0%) 인상 — 구간별 월 한도액도 함께 올랐다 (AI 생성 연출 이미지)"
+        },
+        {
+          "url": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@bc7181fc52c4fe9aab199d2bf5f7b5fae027c2e5/assets/img/articles/20270102-life-activity-support-3.webp",
+          "alt": "밝은 복지관 상담 창구 데스크 위 빈 서류와 펜, 옆의 빈 휠체어 (AI 연출 이미지)",
+          "caption": "월 한도액 1구간 8,625,000원·15구간 1,082,000원 — 신청·상담은 주소지 주민센터나 복지로에서 (AI 생성 연출 이미지)"
+        },
+        {
+          "url": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@bc7181fc52c4fe9aab199d2bf5f7b5fae027c2e5/assets/img/articles/20270102-life-activity-support-4.webp",
+          "alt": "겨울 오후 공원 산책로 길가에 멈춰 선 빈 휠체어와 긴 그림자 (AI 연출 이미지)",
+          "caption": "2027년 지원 대상은 14만 명에서 15만 600명으로 확대 (AI 생성 연출 이미지, 실제 인물·장소와 무관)"
+        }
+      ],
+      "imageCaptionMain": "본 이미지는 AI 생성 연출 이미지이며 이해를 돕기 위한 참고용으로 실제 풍경·기기·공간·화면·인물과 다를 수 있습니다.",
+      "imageNotice": "본 이미지는 AI 생성 연출 이미지이며 이해를 돕기 위한 참고용으로 실제 풍경·기기·공간·화면·인물과 다를 수 있습니다.",
+      "aiImageNotice": "본 이미지는 AI 생성 연출 이미지이며 이해를 돕기 위한 참고용으로 실제 풍경·기기·공간·화면·인물과 다를 수 있습니다.",
+      "imageLabel": "AI 연출 이미지"
     }
   ],
   "museImageRequestsSummary": [
@@ -1136,5 +1241,5 @@
       "suggestedPath": "assets/img/articles/20270102-life-activity-support-4.webp"
     }
   ],
-  "revision": "v1.1.0 (2027-01-02) — 교차검수 수정 반영: ① 뮤즈 프롬프트 8장을 인물·얼굴·손 없는 사물·풍경 정물로 재작성, 전 8장 negativePromptEn에 people, faces, hands, fingers, human figures, text, letters, numbers, logos, watermarks 명시. ② publishedAt UTC 정정(편1 2027-01-02T10:30:00Z·편2 2027-01-02T10:40:00Z = KST 19:30/19:40). ③ highlights 별칭 추가(points 유지). ④ '당분간' 병행 표현을 '시범운영 기간' 한정으로 정정. ⑤ 국민권익위원회 2026-05-07 보도자료 출처 추가(편1 7건·총 14건 HTTP 200). ⑥ 요약 points를 4개로 축약(P3-5). v1 (2027-01-02) — 2027 새 편집 표준(뮤즈식 3~4분 호흡) 적용 신규 생활·제도 2편. ① 중앙행정기관 대표번호 110 통합(2027년 1월), ② 장애인 활동지원 단가·월 한도액 인상(2027-01-01 시행). 라이브 articles.json 456편·스테이징(이슈·트렌딩·새해가이드·겨울특집·삼세페·돔구장·별도 담당 2편(고향사랑기부·한파 대설))과 주제 중복 0건, 공식 1차 출처 14건 HTTP 200, 직접 AI 이미지 생성 없음(뮤즈 프롬프트 8장), data/manifest.json 무변경."
+  "revision": "v1.2.0 (2027-01-02) — 실사풍 정물 이미지 8장 생성·육안 검수·고정 핀 CDN 연결: 편1(110 통합)·편2(장애인 활동지원) 각 4장, 1344×756 RGB WebP q82·EXIF 0, 인물·얼굴·손·손가락·읽히는 글자·숫자·로고·워터마크 0건. `images`·`image`·`imagesMain`·`imageAlt`·`imageCaption`·`imageMeta`·`imageNotice`·`imageCommitSha`·`cdnBasePinned` 추가 및 `museImageRequests`·`sections`·`highlights`·출처·`publishedAt` UTC 보존. 이미지 커밋 `bc7181fc52c4fe9aab199d2bf5f7b5fae027c2e5` 고정 핀, 스테이징 전용·data/manifest.json 무변경·라이브 dpick.net 무변경. v1.1.0 (2027-01-02) — 교차검수 수정 반영: ① 뮤즈 프롬프트 8장을 인물·얼굴·손 없는 사물·풍경 정물로 재작성, 전 8장 negativePromptEn에 people, faces, hands, fingers, human figures, text, letters, numbers, logos, watermarks 명시. ② publishedAt UTC 정정(편1 2027-01-02T10:30:00Z·편2 2027-01-02T10:40:00Z = KST 19:30/19:40). ③ highlights 별칭 추가(points 유지). ④ '당분간' 병행 표현을 '시범운영 기간' 한정으로 정정. ⑤ 국민권익위원회 2026-05-07 보도자료 출처 추가(편1 7건·총 14건 HTTP 200). ⑥ 요약 points를 4개로 축약(P3-5). v1 (2027-01-02) — 2027 새 편집 표준(뮤즈식 3~4분 호흡) 적용 신규 생활·제도 2편. ① 중앙행정기관 대표번호 110 통합(2027년 1월), ② 장애인 활동지원 단가·월 한도액 인상(2027-01-01 시행). 라이브 articles.json 456편·스테이징(이슈·트렌딩·새해가이드·겨울특집·삼세페·돔구장·별도 담당 2편(고향사랑기부·한파 대설))과 주제 중복 0건, 공식 1차 출처 14건 HTTP 200, 직접 AI 이미지 생성 없음(뮤즈 프롬프트 8장), data/manifest.json 무변경."
 }
