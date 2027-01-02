@@ -6,6 +6,7 @@
 - **기준 시각**: 2027-01-03 05:25~05:40 KST(본문·출처 확인) · 2027-01-03 05:34~05:36 KST(v3 사진 6장 생성) · **작성 주체**: 디픽넷 편집팀
 - **이미지 커밋**: `dcf8736885b1eec489c4cb2d5c37ae29bad8f6ae` · **CDN 고정 핀**: `https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@dcf8736885b1eec489c4cb2d5c37ae29bad8f6ae`
 - **JSON 커밋**: `4c3e5e6edc0df72f9984f7170dcdcacf7b9d2cc9`
+- **MD 최종 갱신 커밋(직전)**: `271f235cc474e9364e3c5dea1ccefde87b1cc0c9`
 - **이미지 상태**: 편당 3장 총 6장. 사진 기준 **2027-01-03 v3**에 따라 제목만 봐도 주제가 보이는 주제 직결 사물·공간·행동·자연스러운 한국인 앞/옆모습으로 구성하고, 6장 전체의 색감·구도·배경·시간대를 서로 다르게 만들었습니다. 전수 육안 검수 + 얼굴·손·서류·장비 확대 크롭 검사 + contact sheet 확인(6/6 PASS) 후 `assets/img/articles/20270103-life10-homesale-1~3.webp`·`20270103-life10-vapeinfo-1~3.webp`(1344×756 WebP q82 · RGB 불투명 · EXIF 0)로 커밋. `image`/`images`/`imagesMain`/`imageAlt`/`imageCaption`/`imageMeta`/`imageNotice`에 고정 핀 jsDelivr URL로 연결. `museImageRequests` 6건 병기(네거티브 `distorted faces, uncanny expression, extra fingers, text, letters, numbers, logos, watermarks, back view, sunset silhouette, empty table still life`).
 
 ## 1. 적용한 편집·사진 기준
@@ -134,6 +135,40 @@
 
 ## 8. CDN 검증
 
-(CDN 검증 결과는 아래 갱신 절에 기재)
+| 파일 | 경로 | HTTP | SHA-256 일치 |
+|---|---|---|---|
+| `assets/img/articles/20270103-life10-homesale-1.webp` | jsdelivr@commit | 200 | True |
+| `assets/img/articles/20270103-life10-homesale-1.webp` | jsdelivr@main | 200 | True |
+| `assets/img/articles/20270103-life10-homesale-1.webp` | raw@commit | 200 | True |
+| `assets/img/articles/20270103-life10-homesale-1.webp` | ghpages | 200 | True |
+| `assets/img/articles/20270103-life10-homesale-2.webp` | jsdelivr@commit | 200 | True |
+| `assets/img/articles/20270103-life10-homesale-2.webp` | jsdelivr@main | 200 | True |
+| `assets/img/articles/20270103-life10-homesale-2.webp` | raw@commit | 200 | True |
+| `assets/img/articles/20270103-life10-homesale-2.webp` | ghpages | 200 | True |
+| `assets/img/articles/20270103-life10-homesale-3.webp` | jsdelivr@commit | 200 | True |
+| `assets/img/articles/20270103-life10-homesale-3.webp` | jsdelivr@main | 200 | True |
+| `assets/img/articles/20270103-life10-homesale-3.webp` | raw@commit | 200 | True |
+| `assets/img/articles/20270103-life10-homesale-3.webp` | ghpages | 200 | True |
+| `assets/img/articles/20270103-life10-vapeinfo-1.webp` | jsdelivr@commit | 200 | True |
+| `assets/img/articles/20270103-life10-vapeinfo-1.webp` | jsdelivr@main | 200 | True |
+| `assets/img/articles/20270103-life10-vapeinfo-1.webp` | raw@commit | 200 | True |
+| `assets/img/articles/20270103-life10-vapeinfo-1.webp` | ghpages | 200 | True |
+| `assets/img/articles/20270103-life10-vapeinfo-2.webp` | jsdelivr@commit | 200 | True |
+| `assets/img/articles/20270103-life10-vapeinfo-2.webp` | jsdelivr@main | 200 | True |
+| `assets/img/articles/20270103-life10-vapeinfo-2.webp` | raw@commit | 200 | True |
+| `assets/img/articles/20270103-life10-vapeinfo-2.webp` | ghpages | 200 | True |
+| `assets/img/articles/20270103-life10-vapeinfo-3.webp` | jsdelivr@commit | 200 | True |
+| `assets/img/articles/20270103-life10-vapeinfo-3.webp` | jsdelivr@main | 200 | True |
+| `assets/img/articles/20270103-life10-vapeinfo-3.webp` | raw@commit | 200 | True |
+| `assets/img/articles/20270103-life10-vapeinfo-3.webp` | ghpages | 200 | True |
+| `data/dpick-lifestyle-v2-batch10-20270103.json` | jsdelivr@commit | 200 | True |
+| `data/dpick-lifestyle-v2-batch10-20270103.json` | jsdelivr@main | 200 | True |
+| `data/dpick-lifestyle-v2-batch10-20270103.json` | raw@commit | 200 | True |
+| `data/dpick-lifestyle-v2-batch10-20270103.json` | ghpages | 200 | True |
+| `data/dpick-lifestyle-v2-batch10-20270103.md` | jsdelivr@commit | 200 | True |
+| `data/dpick-lifestyle-v2-batch10-20270103.md` | jsdelivr@main | 200 | True |
+| `data/dpick-lifestyle-v2-batch10-20270103.md` | raw@commit | 200 | True |
+| `data/dpick-lifestyle-v2-batch10-20270103.md` | ghpages | 200 | True |
 
+검증 시각 2027-01-03 05:43 KST. 4경로 × 8파일(이미지 6·JSON·MD 1차분) = 32/32 HTTP 200·SHA-256 일치. 이미지 경로는 이미지 커밋 `dcf8736885b1eec489c4cb2d5c37ae29bad8f6ae` 핀, JSON 경로는 JSON 커밋 `4c3e5e6edc0df72f9984f7170dcdcacf7b9d2cc9` 핀, MD 경로는 1차 MD 커밋 `271f235cc474e9364e3c5dea1ccefde87b1cc0c9` 핀 기준. GitHub Pages 반영을 약 30초 재확인해 32/32 일치를 확인했습니다. 이 표를 담아 MD가 한 번 더 갱신되며, 최종 MD의 4경로 SHA-256 일치와 최종 해시·커밋은 납품 보고에 기재합니다.
 
