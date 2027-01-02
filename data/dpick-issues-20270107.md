@@ -8,7 +8,7 @@
 - **출처**: 100% 1차 공식 출처 12건 전수 HTTP 200 + 본문 키워드 일치 확인(모두 `korea.kr` 정책브리핑 보도자료, 언론사 인용 0건)
 - **중복 검사**: 기발행 이슈 20개 호(`20261220`~`20270106`, `20261230-trend`·`20261231-trend`) + 스테이징(`lifestyle-v2` 1~3차·`trending-20270101` 1~2차·`newyear-guides-20270101`·`winter-special-20270101`·`gov-20270104`·`gov-20270106`) + 라이브 `articles.json` 456편 제목 대조에서 주제 중복 0건
 - **글 구성**: 이슈당 섹션 4개(총 153문단, 문단당 25~108자·평균 61.7자), 비교표 1개(3열·4~6행), 체크리스트 3줄, FAQ 4문항, AI 연출 사진 2장, `museImageRequests` 2장, 본문 분량 1,885~2,539자(공백 제외)
-- **검증**: 출처 12건 HTTP 200+키워드 일치(100% korea.kr 정책브리핑 보도자료, 언론사 인용 0건) · 금지어·언론사·내부명·거주지·연예·`최저가`·bare `디픽` 0건(체커 ERRORS 0 · WARNS 0) · 주제 중복 0건(기발행 20개 호+스테이징 9종+라이브 456편 대조) · 이미지 20장 × 4경로(raw@커밋 · jsDelivr@커밋 · jsDelivr@main · GitHub Pages) 80/80 SHA-256 일치 · JSON·MD는 raw@커밋 · jsDelivr@커밋 · raw@main · GitHub Pages 4경로 일치(jsDelivr@main은 퍼지 제한으로 직전 리비전을 반환할 수 있어 고정 핀 `@bef2ff72` 사용) · `data/manifest.json` 무변경(99,990 B, sha256 `e8972f05f2da026e…`)
+- **검증**: 출처 12건 HTTP 200+키워드 일치(100% korea.kr 정책브리핑 보도자료, 언론사 인용 0건) · 금지어·언론사·내부명·거주지·연예·`최저가`·bare `디픽` 0건(체커 ERRORS 0 · WARNS 0) · 주제 중복 0건(기발행 20개 호+스테이징 9종+라이브 456편 대조) · 이미지 20장 × 4경로(raw@커밋 · jsDelivr@커밋 · jsDelivr@main · GitHub Pages) 80/80 SHA-256 일치 · JSON·MD는 raw@커밋 · jsDelivr@커밋 · raw@main · GitHub Pages 4경로 일치(jsDelivr@main은 퍼지 제한으로 직전 리비전을 반환할 수 있어 JSON은 고정 핀 `@bef2ff72`, MD는 `raw@main`·GitHub Pages 사용 권장) · `data/manifest.json` 무변경(99,990 B, sha256 `e8972f05f2da026e…`)
 
 ## 10건 목록
 
