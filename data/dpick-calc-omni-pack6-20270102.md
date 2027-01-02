@@ -1,7 +1,7 @@
 # 🧮 Omni형 신규 고의도 계산기 6차 팩(3종) — 2027-01-03 FIX 3건 반영(v6.2) 스테이징
 
 - **packId**: `dpick-calc-omni-pack6-20270102` · **version**: `2027-01-03.6.2`
-- **generatedAtKst**: 2027-01-03 04:21 KST
+- **generatedAtKst**: 2027-01-03 04:24 KST
 - **visibility**: public — modu-kr/dpick-assets main data/ 에 추가 전용 스테이징(라이브·manifest.json 무변경)
 - **기준 모델**: DP-20261231-72 — Omni Calculator 모델(계산기+다국어+광고, 고의도 금융·생활·세무 계산기 확장) — 1~5차 팩에 이은 6차
 - **콘텐츠 기준**: DP-20261231-69 — 1,200~1,800자(공백 제외), 짧은 호흡(1~2줄 문단), 핵심 요약 표, 체크리스트 3줄, FAQ 5개, 1차 공식 출처, 금지어 0건, shareCardSpec 포함
@@ -15,13 +15,13 @@
 |---|---|---|---|---|---|
 | FIX-1 | `court-cost` | 치명 | 2027.1.1.부터 1회 송달료 인상 미반영 — e-Post 5,640원 → 5,940원, e-Post 미적용 5,420원 → 5,720원 | 단가 상수(5,940/5,720)·설명·법령 근거·출처·공식·모든 테스트케이스·기대값과 JS/Python 참조 구현을 전수 갱신. 근거: 의정부지방법원 2026.12.28. 공지(대법원 전국법원소식), 과학기술정보통신부 고시 제2026-92호(등기·선택등기 수수료 2,400원 → 2,700원, 2027.1.1. 시행). | 1회 송달료 5,640원 → 5,940원(미적용 5,420 → 5,720) · 소가 1억·2명 합계 624,200원 → 633,200원 |
 | FIX-2 | `lotto-tax` | 치명 | 복권 구입비 1,000원 필요경비 차감 누락, 소득세·개인지방소득세 각각 10원 미만 절사 누락, 3억 원 기준이 당첨금 기준으로 계산됨 | 기타소득금액 = 당첨금 − 구입비 1,000원(소득세법 §37②, 동행복권 FAQ, 연금식은 첫 회차만)으로 변경. 3억 원 초과 30% 구간 기준을 기타소득금액(§129①6가)으로 변경. 소득세는 정확값에서 10원 미만 절사(국고금 관리법 §47①), 개인지방소득세는 원천징수 소득세의 10%에서 다시 10원 미만 절사(지방세기본법 §59). 경계 케이스 추가: 3억 원·3억 1,000원·3억 1,001원·200만 원·200만 1,000원·5만 원 이하·10억 원·1조 원·연금복권 1등/2등·1,999,999원×2회 등. | 10억 총세금 297,000,000 → 296,999,670원(실수령 703,000,000 → 703,000,330원) · 3억 총세금 66,000,000 → 65,999,780원 · 20억 627,000,000 → 626,999,670원 · 연금 1등 총세금 369,600,000 → 369,599,780원 |
-| FIX-3 | `overtime-pay` | 경미 | 근로시간 1.005시간이 부동소수점 오차로 1.00시간으로 내림(반올림 누락) | JS·Python 모두 10진 문자열 자릿수 기반 half-up 반올림으로 동일 규칙 적용(1.004 → 1.00, 1.005 → 1.01, 2.335 → 2.34, 휴일 8.005 → 8.01). 경계 테스트 TC27·TC28·SC6~SC9 추가. | 1.005시간 → 1.01시간(연장수당 10,700원 시급 16,050 → 16,210원) |
+| FIX-3 | `overtime-pay` | 경미 | 근로시간 1.005시간이 부동소수점 오차로 1.00시간으로 내림(반올림 누락) | JS·Python 모두 10진 문자열 자릿수 기반 half-up 반올림으로 동일 규칙 적용(1.004 → 1.00, 1.005 → 1.01, 1.015 → 1.02, 2.335 → 2.34, 휴일 8.005 → 8.01). 경계 테스트 TC27·TC28·SC6~SC10 추가. | 1.005시간 → 1.01시간(연장수당 10,700원 시급 16,050 → 16,210원) |
 
-- 검증 요약: 테스트 111/111 통과(오차 0원), JS↔Python 교차검증 2269필드 불일치 0, 공식 출처 39/39 HTTP 200, 앵커 38/38 일치
+- 검증 요약: 테스트 112/112 통과(오차 0원), JS↔Python 교차검증 2292필드 불일치 0, 공식 출처 39/39 HTTP 200, 앵커 38/38 일치
 
 ## 1. 라이브·중복 점검 요약
 
-- 라이브 점검: 2027-01-03 04:21 KST
+- 라이브 점검: 2027-01-03 04:24 KST
 - 한국어 계산기 **29종**: acqtax, annual-leave, averaging, card, cartax, compound, customs-duty, dday, deposit, electricity, esim-data, gift-tax, housing-score, isa, living-cost, loan, medical-bill, minwage, parental-leave, pension-credit, rent-conversion, rental-income-tax, retirement-income-tax, salary, severance, transfer-tax, unemployment, unit-price, year-end-refund
 - 영문 계산기 링크 **40개** (/en/calc HTML에서 확인)
 - 기존 신규 계산기 스펙 19종: savings-early-withdrawal, prepayment-fee, freelance-tax, social-insurance, eitc, inheritance-tax, brokerage-fee, us-stock-tax, card-picking-rate, mvno-24m-total, dividend-after-tax, jeonse-vs-wolse-total, moving-estimate, rent-tax-credit, child-benefit-2027, vat-simplified, transfer-tax, retirement-income-tax, rental-income-tax
@@ -82,8 +82,8 @@
 
 ## 2. 검산·출처 요약
 
-- **테스트**: 111개(본 88 + 보충 23) · 통과 **111/111** · 오차 **0원** · JS(dukpy) 교차검증 불일치 **0** (교차확인 필드 2269개)
-- **출처**: 39개 전량 HTTP 200 (2027-01-02 04:21)
+- **테스트**: 112개(본 88 + 보충 24) · 통과 **112/112** · 오차 **0원** · JS(dukpy) 교차검증 불일치 **0** (교차확인 필드 2292개)
+- **출처**: 39개 전량 HTTP 200 (2027-01-02 04:24)
 - **앵커 검증**: 38/38 일치
 - **컴플라이언스**: 금지어 0 · 거주 지역명 0 · 엔터테인먼트 0 · 금지 보도 매체 0 · 단독 브랜드 표기 0 · PII 0
 
@@ -92,7 +92,7 @@
 | id | 본문 글자(공백 제외) | 문단 | FAQ | 체크리스트 | 표 | 테스트 통과 | 출처 200 |
 |---|---|---|---|---|---|---|---|
 | `lotto-tax` | 1795 | 12 | 5 | 3 | 1 | 38/38 | 14/14 |
-| `overtime-pay` | 1436 | 12 | 5 | 3 | 1 | 37/37 | 12/12 |
+| `overtime-pay` | 1436 | 12 | 5 | 3 | 1 | 38/38 | 12/12 |
 | `court-cost` | 1615 | 12 | 5 | 3 | 1 | 36/36 | 13/13 |
 
 ---
@@ -339,10 +339,11 @@
 | 보충 | SC5 | 월 통상임금 0원 — 통상시급 0 | hourlyOrdinaryWage=0, overtimePay=0, holidayPay=0, premiumPay=0, totalPay=0, averageRatePct=0 | hourly 0 → 수당 0, 최저임금 미달(false), 부족 10,700원 |
 | 본 | TC27 | 연장 1.005시간 — half-up 경계(1.005 → 1.01) | hourlyOrdinaryWage=10700, overtimePay=16210, holidayPay=0, premiumPay=5403, totalPay=16210, averageRatePct=150.0 | 1.005×100=100.4999… 부동소수점 오차 없이 half-up → 1.01시간. 기본 10,807, 연장 floor(10,700×1.01×1.5)=16,210, 가산 5,403 |
 | 본 | TC28 | 연장 1.004시간 — 1.00시간으로 내림 | hourlyOrdinaryWage=10700, overtimePay=16050, holidayPay=0, premiumPay=5350, totalPay=16050, averageRatePct=150.0 | 1.004 → 1.00시간. 기본 10,700, 연장 floor(10,700×1.00×1.5)=16,050, 가산 5,350 |
-| 보충 | SC6 | 연장 2.335시간 — half-up 2.34시간 | hourlyOrdinaryWage=10700, overtimePay=37557, holidayPay=0, premiumPay=12519, totalPay=37557, averageRatePct=150.0 | 2.335 → 2.34시간(종전 부동소수점 오차로 2.33). 기본 25,038, 연장 floor(10,700×2.34×1.5)=37,557, 가산 12,519 |
+| 보충 | SC6 | 연장 2.335시간 — half-up 2.34시간 | hourlyOrdinaryWage=10700, overtimePay=37557, holidayPay=0, premiumPay=12519, totalPay=37557, averageRatePct=150.0 | 2.335 → 2.34시간. 기본 25,038, 연장 floor(10,700×2.34×1.5)=37,557, 가산 12,519 |
 | 보충 | SC7 | 휴일 8.005시간 — 8시간 경계가 8.01로 올라 초과분 0.01시간 발생 | hourlyOrdinaryWage=10700, overtimePay=0, holidayPay=128667, premiumPay=42960, totalPay=128667, averageRatePct=150.12 | 8.005 → 8.01시간: 8시간 128,400 + 0.01×10,700×2.5=267.5→267 = 128,667. 기본 85,707, 가산 42,960 |
 | 보충 | SC8 | 휴일 8.004시간 — 8.00시간으로 내림(초과분 없음) | hourlyOrdinaryWage=10700, overtimePay=0, holidayPay=128400, premiumPay=42800, totalPay=128400, averageRatePct=150.0 | 8.004 → 8.00시간: 8×10,700×1.5=128,400. 기본 85,600, 가산 42,800 |
 | 보충 | SC9 | 연장 1.006시간 — 1.01시간으로 올림 | hourlyOrdinaryWage=10700, overtimePay=16210, holidayPay=0, premiumPay=5403, totalPay=16210, averageRatePct=150.0 | 1.006 → 1.01시간. 기본 10,807, 연장 16,210, 가산 5,403(TC27과 동일) |
+| 보충 | SC10 | 연장 1.015시간 — 종전 부동소수점 오차(1.01)가 나던 경계 | hourlyOrdinaryWage=10700, overtimePay=16371, holidayPay=0, premiumPay=5457, totalPay=16371, averageRatePct=150.0 | 1.015×100=101.4999… → half-up 1.02시간. 기본 10,914, 연장 floor(10,700×1.02×1.5)=16,371, 가산 5,457 |
 
 ### 핵심 요약 비교표
 
@@ -599,7 +600,7 @@
 - 금지어(내부명·도구 언급·최상급): 0건
 - 거주 지역명: 0건 · 엔터테인먼트: 0건 · 금지 보도 매체: 0건 · 단독 브랜드 표기: 0건
 - PII 패턴: 이메일 0 · 전화번호 0 · 주민번호 0
-- 최종 검사 시각: 2027-01-03 04:21 KST
+- 최종 검사 시각: 2027-01-03 04:24 KST
 
 ## 5. 푸시 파일
 

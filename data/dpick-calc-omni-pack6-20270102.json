@@ -3,8 +3,8 @@
  "kind": "new-calculator-spec-pack",
  "packId": "dpick-calc-omni-pack6-20270102",
  "version": "2027-01-03.6.2",
- "generatedAt": "2027-01-03T04:21:40+09:00",
- "generatedAtKst": "2027-01-03 04:21 KST",
+ "generatedAt": "2027-01-03T04:24:59+09:00",
+ "generatedAtKst": "2027-01-03 04:24 KST",
  "asOfDate": "2027-01-03",
  "site": "https://dpick.net",
  "locale": "ko-KR",
@@ -76,7 +76,7 @@
       "calculator": "overtime-pay",
       "severity": "경미",
       "issue": "근로시간 1.005시간이 부동소수점 오차로 1.00시간으로 내림(반올림 누락)",
-      "fix": "JS·Python 모두 10진 문자열 자릿수 기반 half-up 반올림으로 동일 규칙 적용(1.004 → 1.00, 1.005 → 1.01, 2.335 → 2.34, 휴일 8.005 → 8.01). 경계 테스트 TC27·TC28·SC6~SC9 추가.",
+      "fix": "JS·Python 모두 10진 문자열 자릿수 기반 half-up 반올림으로 동일 규칙 적용(1.004 → 1.00, 1.005 → 1.01, 1.015 → 1.02, 2.335 → 2.34, 휴일 8.005 → 8.01). 경계 테스트 TC27·TC28·SC6~SC10 추가.",
       "before": {
        "overtimeHours_1.005": 1.0,
        "overtimePay_1.005_hourly10700": 16050
@@ -87,12 +87,12 @@
       }
      }
     ],
-    "verificationSummary": "테스트 111/111 통과(오차 0원), JS↔Python 교차검증 2269필드 불일치 0, 공식 출처 39/39 HTTP 200, 앵커 38/38 일치"
+    "verificationSummary": "테스트 112/112 통과(오차 0원), JS↔Python 교차검증 2292필드 불일치 0, 공식 출처 39/39 HTTP 200, 앵커 38/38 일치"
    }
   ]
  },
  "liveAudit": {
-  "checkedAtKst": "2027-01-03 04:21 KST",
+  "checkedAtKst": "2027-01-03 04:24 KST",
   "endpoints": [
    {
     "url": "https://dpick.net/calc",
@@ -198,7 +198,7 @@
   "note": "라이브·manifest.json 무변경. 라이브 한국어 계산기 목록 29종(2027-01-02 관측, 5차 팩 3종 포함) 기준 중복 0건 확인."
  },
  "existingSpecAudit": {
-  "checkedAtKst": "2027-01-03 04:21 KST",
+  "checkedAtKst": "2027-01-03 04:24 KST",
   "repoHeadAtAudit": "20f0c2eeca66be34c3fe360b1dbf70264f46dc0d",
   "dpickAssetsDataFiles": [
    {
@@ -442,7 +442,7 @@
   ],
   "zeroOverlapStatement": "선정 3종의 id(lotto-tax·overtime-pay·court-cost)와 slug(/calc/lotto-tax·/calc/overtime-pay·/calc/court-cost)가 라이브 한국어 계산기 29종·영문 계산기 40개·기존 신규 스펙 19종·2026-12-23 로컬 스펙 배치 어디에도 없음(대소문자 무시 완전 일치 0건). 라이브 /calc/minwage(주휴수당 포함)·pack1 brokerage-fee(부동산 중개보수)·로컬 스펙 freelance-tax는 중복으로 제외했다.",
   "searchDemandEvidence": {
-   "capturedAtKst": "2027-01-03 04:21 KST",
+   "capturedAtKst": "2027-01-03 04:24 KST",
    "source": "Google Suggest (suggestqueries.google.com, hl=ko, client=firefox)",
    "suggestions": {
     "로또 세금 계산기": [
@@ -5720,7 +5720,7 @@
       "minimumWageShortfallPerHour": 0,
       "minimumWage2027": 10700
      },
-     "anchor": "2.335 → 2.34시간(종전 부동소수점 오차로 2.33). 기본 25,038, 연장 floor(10,700×2.34×1.5)=37,557, 가산 12,519",
+     "anchor": "2.335 → 2.34시간. 기본 25,038, 연장 floor(10,700×2.34×1.5)=37,557, 가산 12,519",
      "passed": true,
      "toleranceWon": 0
     },
@@ -5853,6 +5853,50 @@
       "minimumWage2027": 10700
      },
      "anchor": "1.006 → 1.01시간. 기본 10,807, 연장 16,210, 가산 5,403(TC27과 동일)",
+     "passed": true,
+     "toleranceWon": 0
+    },
+    {
+     "id": "SC10",
+     "kind": "supplementary",
+     "title": "연장 1.015시간 — 종전 부동소수점 오차(1.01)가 나던 경계",
+     "inputs": {
+      "wageType": "hourly",
+      "hourlyWage": 10700,
+      "monthlyWage": 2236300,
+      "overtimeHours": 1.015,
+      "nightHours": 0,
+      "nightOvertimeHours": 0,
+      "holidayHours": 0,
+      "holidayNightHours": 0,
+      "workplaceSize": "over5"
+     },
+     "expected": {
+      "wageType": "hourly",
+      "workplaceSize": "over5",
+      "premiumApplied": true,
+      "hourlyOrdinaryWage": 10700,
+      "monthlyOrdinaryWage": 2236300,
+      "totalHours": 1.02,
+      "overtimeHours": 1.02,
+      "nightHours": 0.0,
+      "nightOvertimeHours": 0.0,
+      "holidayHours": 0.0,
+      "holidayNightHours": 0.0,
+      "basePay": 10914,
+      "overtimePay": 16371,
+      "nightPay": 0,
+      "nightOvertimePay": 0,
+      "holidayPay": 0,
+      "holidayNightPay": 0,
+      "premiumPay": 5457,
+      "totalPay": 16371,
+      "averageRatePct": 150.0,
+      "minimumWageCompliant": true,
+      "minimumWageShortfallPerHour": 0,
+      "minimumWage2027": 10700
+     },
+     "anchor": "1.015×100=101.4999… → half-up 1.02시간. 기본 10,914, 연장 floor(10,700×1.02×1.5)=16,371, 가산 5,457",
      "passed": true,
      "toleranceWon": 0
     }
@@ -7816,7 +7860,7 @@
  ],
  "verification": {
   "method": "urllib.request GET (User-Agent: Mozilla/5.0 (dpick-calc-source-check)), follow redirects, HTTP status recorded",
-  "checkedAtKst": "2027-01-03 04:21 KST",
+  "checkedAtKst": "2027-01-03 04:24 KST",
   "total": 39,
   "ok": 39,
   "allOk": true,
@@ -7844,7 +7888,7 @@
     "url": "https://www.law.go.kr/LSW/lsLinkProc.do?efYd=20270101&joNo=002100&lsNm=%EC%86%8C%EB%93%9D%EC%84%B8%EB%B2%95&mode=11",
     "httpStatus": 200,
     "bytes": 13538,
-    "sha256_16": "3ef089ce831d8f6f",
+    "sha256_16": "bf7469fd7f34fbc6",
     "contentType": "text/html;charset=UTF-8",
     "ok": true,
     "use": "①2 — 복권, 경품권, 그 밖의 추첨권에 당첨되어 받는 금품을 기타소득으로 규정."
@@ -7858,7 +7902,7 @@
     "url": "https://www.law.go.kr/LSW/lsLinkProc.do?efYd=20270101&joNo=001400&lsNm=%EC%86%8C%EB%93%9D%EC%84%B8%EB%B2%95&mode=11",
     "httpStatus": 200,
     "bytes": 10330,
-    "sha256_16": "faa22087c15c253a",
+    "sha256_16": "fedf53526955b318",
     "contentType": "text/html;charset=UTF-8",
     "ok": true,
     "use": "③8라목 — 복권 및 복권기금법 제2조에 따른 복권 당첨금은 종합소득과세표준에 합산하지 않는 분리과세기타소득."
@@ -7872,7 +7916,7 @@
     "url": "https://www.law.go.kr/LSW/lsLinkProc.do?efYd=20270101&joNo=003700&lsNm=%EC%86%8C%EB%93%9D%EC%84%B8%EB%B2%95&mode=11",
     "httpStatus": 200,
     "bytes": 6185,
-    "sha256_16": "597ff685b433b454",
+    "sha256_16": "db1b614d1db6bcce",
     "contentType": "text/html;charset=UTF-8",
     "ok": true,
     "use": "② — 제1항이 적용되는 경우 외에는 총수입금액에 대응하는 비용으로서 일반적으로 용인되는 통상적인 것의 합계액을 필요경비에 산입. 당첨된 복권 구입비 1,000원을 기타소득금액에서 공제(동행복권 안내)."
@@ -7886,7 +7930,7 @@
     "url": "https://www.law.go.kr/LSW/lsLinkProc.do?efYd=20270101&joNo=012900&lsNm=%EC%86%8C%EB%93%9D%EC%84%B8%EB%B2%95&mode=11",
     "httpStatus": 200,
     "bytes": 16769,
-    "sha256_16": "1dc8e60398932176",
+    "sha256_16": "13bd82e6286dd205",
     "contentType": "text/html;charset=UTF-8",
     "ok": true,
     "use": "①6가 — 제14조③8호라목 소득금액(기타소득금액)이 3억 원을 초과하는 경우 그 초과분 30%. ①6라 — 그 밖의 기타소득 20%(복권 당첨금 3억 원 이하분). 3억 기준은 구입비를 뺀 기타소득금액."
@@ -7900,7 +7944,7 @@
     "url": "https://www.law.go.kr/LSW/lsLinkProc.do?efYd=20270101&joNo=008400&lsNm=%EC%86%8C%EB%93%9D%EC%84%B8%EB%B2%95&mode=11",
     "httpStatus": 200,
     "bytes": 5717,
-    "sha256_16": "b15eb69014c8487d",
+    "sha256_16": "2585cee4b710322e",
     "contentType": "text/html;charset=UTF-8",
     "ok": true,
     "use": "제2호 — 복권 당첨금(분할하여 지급받는 경우 지급받는 금액의 합계액)이 건별로 200만 원 이하이면 소득세를 과세하지 않음. 200만 기준은 구입비 공제 전 당첨금."
@@ -7914,7 +7958,7 @@
     "url": "https://www.law.go.kr/LSW/lsLinkProc.do?efYd=20270101&joNo=010313&lsNm=%EC%A7%80%EB%B0%A9%EC%84%B8%EB%B2%95&mode=11",
     "httpStatus": 200,
     "bytes": 7003,
-    "sha256_16": "e949d9e49c4f7b17",
+    "sha256_16": "b5a520079e587825",
     "contentType": "text/html;charset=UTF-8",
     "ok": true,
     "use": "① — 원천징수하는 소득세의 100분의 10에 해당하는 금액을 소득세 원천징수와 동시에 개인지방소득세로 특별징수."
@@ -7928,7 +7972,7 @@
     "url": "https://www.law.go.kr/LSW/lsLinkProc.do?efYd=20270101&joNo=004700&lsNm=%EA%B5%AD%EA%B3%A0%EA%B8%88%20%EA%B4%80%EB%A6%AC%EB%B2%95&mode=11",
     "httpStatus": 200,
     "bytes": 5177,
-    "sha256_16": "6825f6c4dccd1284",
+    "sha256_16": "79c5eb366ed383ca",
     "contentType": "text/html;charset=UTF-8",
     "ok": true,
     "use": "① — 국고금의 수입 또는 지출에서 10원 미만의 끝수가 있을 때에는 그 끝수는 계산하지 아니한다 → 소득세 10원 미만 절사."
@@ -7942,7 +7986,7 @@
     "url": "https://www.law.go.kr/LSW/lsLinkProc.do?efYd=20270101&joNo=005900&lsNm=%EC%A7%80%EB%B0%A9%EC%84%B8%EA%B8%B0%EB%B3%B8%EB%B2%95&mode=11",
     "httpStatus": 200,
     "bytes": 4498,
-    "sha256_16": "00b754880d2c49b8",
+    "sha256_16": "2fa7673c136de648",
     "contentType": "text/html;charset=UTF-8",
     "ok": true,
     "use": "지방자치단체의 징수금의 끝수 계산에 관하여는 국고금 관리법 제47조를 준용 → 개인지방소득세 10원 미만 절사."
@@ -7970,7 +8014,7 @@
     "url": "https://www.dhlottery.co.kr/guide/wnrGuide",
     "httpStatus": 200,
     "bytes": 172042,
-    "sha256_16": "9580ee74d7c216f7",
+    "sha256_16": "b85d37caf41608b4",
     "contentType": "text/html; charset=UTF-8",
     "ok": true,
     "use": "원천징수 세율: 기타소득금액 200만 원 초과~3억 원 이하 22%(소득세 20%+주민세 2%), 3억 원 초과 33%(소득세 30%+주민세 3%). 연금형식 연금복권 1등은 22% 적용."
@@ -7984,7 +8028,7 @@
     "url": "https://www.law.go.kr/LSW/lsLinkProc.do?efYd=20270101&joNo=000200&lsNm=%EB%B3%B5%EA%B6%8C%20%EB%B0%8F%20%EB%B3%B5%EA%B6%8C%EA%B8%B0%EA%B8%88%EB%B2%95&mode=11",
     "httpStatus": 200,
     "bytes": 7469,
-    "sha256_16": "8d6f36165ed46b01",
+    "sha256_16": "382be895df4f08e8",
     "contentType": "text/html;charset=UTF-8",
     "ok": true,
     "use": "\"복권\"의 정의 — 추첨식·즉석식 인쇄복권, 추첨식·즉석식 전자복권. 복권 당첨금 판단의 기준."
@@ -8040,7 +8084,7 @@
     "url": "https://www.law.go.kr/LSW/lsLinkProc.do?efYd=20270101&joNo=005600&lsNm=%EA%B7%BC%EB%A1%9C%EA%B8%B0%EC%A4%80%EB%B2%95&mode=11",
     "httpStatus": 200,
     "bytes": 5366,
-    "sha256_16": "27863e4100f5b77c",
+    "sha256_16": "224eb050f273c9ac",
     "contentType": "text/html;charset=UTF-8",
     "ok": true,
     "use": "① 연장근로 50% 이상 가산, ② 휴일근로 8시간 이내 50%·8시간 초과 100% 이상 가산, ③ 야간근로(22:00~06:00) 50% 이상 가산."
@@ -8054,7 +8098,7 @@
     "url": "https://www.law.go.kr/LSW/lsLinkProc.do?efYd=20270101&joNo=005300&lsNm=%EA%B7%BC%EB%A1%9C%EA%B8%B0%EC%A4%80%EB%B2%95&mode=11",
     "httpStatus": 200,
     "bytes": 6930,
-    "sha256_16": "18950cf13e906cd1",
+    "sha256_16": "c09ba338d3e04626",
     "contentType": "text/html;charset=UTF-8",
     "ok": true,
     "use": "① 당사자 간 합의하면 1주 간 12시간을 한도로 연장근로 가능."
@@ -8068,7 +8112,7 @@
     "url": "https://www.law.go.kr/LSW/lsLinkProc.do?efYd=20270101&joNo=001100&lsNm=%EA%B7%BC%EB%A1%9C%EA%B8%B0%EC%A4%80%EB%B2%95&mode=11",
     "httpStatus": 200,
     "bytes": 4978,
-    "sha256_16": "740c580243c38d4a",
+    "sha256_16": "ba91122cda454ce5",
     "contentType": "text/html;charset=UTF-8",
     "ok": true,
     "use": "① 상시 5명 이상의 근로자를 사용하는 모든 사업·사업장에 적용. ② 상시 4명 이하는 대통령령으로 정하는 일부 규정만 적용."
@@ -8082,7 +8126,7 @@
     "url": "https://www.law.go.kr/LSW/lsLinkProc.do?efYd=20270101&joNo=000600&lsNm=%EA%B7%BC%EB%A1%9C%EA%B8%B0%EC%A4%80%EB%B2%95%20%EC%8B%9C%ED%96%89%EB%A0%B9&mode=11",
     "httpStatus": 200,
     "bytes": 6546,
-    "sha256_16": "cdc23976dcac03f2",
+    "sha256_16": "44b0325d808e76bf",
     "contentType": "text/html;charset=UTF-8",
     "ok": true,
     "use": "① 통상임금 정의, ②4 월급 금액은 월의 통상임금 산정 기준시간 수로 나눈 시간급 금액."
@@ -8096,7 +8140,7 @@
     "url": "https://www.law.go.kr/LSW/lsLinkProc.do?efYd=20270101&joNo=000700&lsNm=%EA%B7%BC%EB%A1%9C%EA%B8%B0%EC%A4%80%EB%B2%95%20%EC%8B%9C%ED%96%89%EB%A0%B9&mode=11",
     "httpStatus": 200,
     "bytes": 4431,
-    "sha256_16": "69a1100661814015",
+    "sha256_16": "fd4889f94fa6aab0",
     "contentType": "text/html;charset=UTF-8",
     "ok": true,
     "use": "법 제11조②에 따라 상시 4명 이하 사업에 적용되는 법 규정은 별표 1과 같음 — 제56조 가산수당은 제외."
@@ -8110,7 +8154,7 @@
     "url": "https://www.law.go.kr/LSW/lsLinkProc.do?efYd=20270101&joNo=000600&lsNm=%EC%B5%9C%EC%A0%80%EC%9E%84%EA%B8%88%EB%B2%95&mode=11",
     "httpStatus": 200,
     "bytes": 8474,
-    "sha256_16": "0f898b03d2dadb70",
+    "sha256_16": "e5b8957f8ed459cc",
     "contentType": "text/html;charset=UTF-8",
     "ok": true,
     "use": "① 사용자는 최저임금액 이상의 임금을 지급, ③ 최저임금에 미치지 못하는 임금 부분은 무효."
@@ -8124,7 +8168,7 @@
     "url": "https://www.law.go.kr/admRulInfoP.do?admRulSeq=2100000283564",
     "httpStatus": 200,
     "bytes": 85256,
-    "sha256_16": "64278602fc0842d8",
+    "sha256_16": "0d7454eba8c62ba9",
     "contentType": "text/html;charset=UTF-8",
     "ok": true,
     "use": "2027.1.1.~12.31. 적용 최저임금 시간급 10,700원, 월 환산액 2,236,300원(월 209시간 기준)."
@@ -8138,7 +8182,7 @@
     "url": "https://www.minimumwage.go.kr/customer/news/view.do?bultnId=4774",
     "httpStatus": 200,
     "bytes": 38627,
-    "sha256_16": "24151c7d07c244ff",
+    "sha256_16": "3b5d48ae644256a4",
     "contentType": "text/html;charset=utf-8",
     "ok": true,
     "use": "2026.8.5. 고용노동부장관이 2027년 적용 최저임금을 10,700원(시간급)으로 고시(제2026-60호)."
@@ -8152,7 +8196,7 @@
     "url": "https://www.moel.go.kr/minwon/fastcounsel/fastcounselView.do?inetDcssMngId=202501081218321630413",
     "httpStatus": 200,
     "bytes": 244618,
-    "sha256_16": "21a501f73373a983",
+    "sha256_16": "55125ed5851ef012",
     "contentType": "text/html; charset=UTF-8",
     "ok": true,
     "use": "휴일근로가 연장근로에 해당하더라도 휴일 가산을 지급하고, 휴일근로 8시간 초과분에 대해서만 연장가산수당을 합하여 지급. 연장 또는 휴일근로가 야간에 해당하면 각 사유별 할증률을 합산."
@@ -8166,7 +8210,7 @@
     "url": "https://www.moel.go.kr/minwon/fastcounsel/fastcounselView.do?inetDcssMngId=202206031323570511000",
     "httpStatus": 200,
     "bytes": 245267,
-    "sha256_16": "ed8f57908d8e1b8d",
+    "sha256_16": "a77bee5ab9512924",
     "contentType": "text/html; charset=UTF-8",
     "ok": true,
     "use": "동일한 시간이 연장·야간·휴일에 각각 해당하면 그 각각의 가산수당을 중복해서 지급. 5인 미만 사업장은 시간외 근로의 가산수당 지급의무가 없음."
@@ -8180,7 +8224,7 @@
     "url": "https://www.moel.go.kr/minwon/fastcounsel/fastcounselView.do?inetDcssMngId=202503141123556640815",
     "httpStatus": 200,
     "bytes": 245412,
-    "sha256_16": "6de0e3b0b65cb1e3",
+    "sha256_16": "1d4f1152f51701fb",
     "contentType": "text/html; charset=UTF-8",
     "ok": true,
     "use": "월급금액 ÷ {[1주 소정근로 40시간 + 주휴 8시간] × 365/7 ÷ 12} = 월급금액 ÷ 209시간으로 시간급 통상임금 산정. 연장근로수당 = 통상시급 × 근무시간 × 150%."
@@ -8208,7 +8252,7 @@
     "url": "https://www.law.go.kr/LSW/lsLinkProc.do?efYd=20270101&joNo=000200&lsNm=%EB%AF%BC%EC%82%AC%EC%86%8C%EC%86%A1%20%EB%93%B1%20%EC%9D%B8%EC%A7%80%EB%B2%95&mode=11",
     "httpStatus": 200,
     "bytes": 6236,
-    "sha256_16": "de3e8d2ff868e305",
+    "sha256_16": "01911f8c91aab40e",
     "contentType": "text/html;charset=UTF-8",
     "ok": true,
     "use": "① 소가별 인지액(1천만 미만 0.5%, 1천만~1억 0.45%+5,000원, 1억~10억 0.4%+55,000원, 10억 이상 0.35%+555,000원), ② 1천 원 미만은 1천 원·1천 원 이상은 100원 미만 절사."
@@ -8222,7 +8266,7 @@
     "url": "https://www.law.go.kr/LSW/lsLinkProc.do?efYd=20270101&joNo=000300&lsNm=%EB%AF%BC%EC%82%AC%EC%86%8C%EC%86%A1%20%EB%93%B1%20%EC%9D%B8%EC%A7%80%EB%B2%95&mode=11",
     "httpStatus": 200,
     "bytes": 4647,
-    "sha256_16": "dd2ec4c199a28b9e",
+    "sha256_16": "0adbaf1b56f56e1d",
     "contentType": "text/html;charset=UTF-8",
     "ok": true,
     "use": "항소장은 제2조 인지액의 1.5배, 상고장은 2배를 붙임."
@@ -8236,7 +8280,7 @@
     "url": "https://www.law.go.kr/LSW/lsLinkProc.do?efYd=20270101&joNo=000700&lsNm=%EB%AF%BC%EC%82%AC%EC%86%8C%EC%86%A1%20%EB%93%B1%20%EC%9D%B8%EC%A7%80%EB%B2%95&mode=11",
     "httpStatus": 200,
     "bytes": 5181,
-    "sha256_16": "46f91b93b2e625c7",
+    "sha256_16": "f3cd60721615d77a",
     "contentType": "text/html;charset=UTF-8",
     "ok": true,
     "use": "① 화해신청서는 제2조 인지액의 1/5, ② 지급명령신청서는 1/10, ④ 제1항·제2항 인지액에는 제2조제2항 준용."
@@ -8250,7 +8294,7 @@
     "url": "https://www.law.go.kr/LSW/lsLinkProc.do?efYd=20270101&joNo=000900&lsNm=%EB%AF%BC%EC%82%AC%EC%86%8C%EC%86%A1%20%EB%93%B1%20%EC%9D%B8%EC%A7%80%EB%B2%95&mode=11",
     "httpStatus": 200,
     "bytes": 7934,
-    "sha256_16": "daeb9a63339f20b0",
+    "sha256_16": "b34010c1c6826e63",
     "contentType": "text/html;charset=UTF-8",
     "ok": true,
     "use": "② 가압류·가처분 신청서 1만 원. 다만 임시의 지위를 정하기 위한 가처분 신청은 본안의 소 인지액의 1/2, 상한 50만 원."
@@ -8264,7 +8308,7 @@
     "url": "https://www.law.go.kr/LSW/lsLinkProc.do?efYd=20270101&lsNm=%EC%86%A1%EB%8B%AC%EB%A3%8C%20%EA%B7%9C%EC%B9%99&mode=11",
     "httpStatus": 200,
     "bytes": 24644,
-    "sha256_16": "b9b6760c1589fabe",
+    "sha256_16": "616cedd8d3328435",
     "contentType": "text/html;charset=UTF-8",
     "ok": true,
     "use": "제2조 — 송달료는 당해 심급절차의 개시를 구하는 당사자가 예납."
@@ -8306,7 +8350,7 @@
     "url": "https://www.scourt.go.kr/portal/dcboard/DcNewsViewAction.work?cbub_code=000600&gubun=41&seqnum=20986",
     "httpStatus": 200,
     "bytes": 61889,
-    "sha256_16": "8e952dc388a24357",
+    "sha256_16": "e465be781c5f720b",
     "contentType": "text/html; charset=euc-kr",
     "ok": true,
     "use": "종전 기준: e-Post 적용 사건 1회 송달료 5,500원 → 5,640원, e-Post 미적용 5,280원 → 5,420원 (과학기술정보통신부 고시 제2026-17호 개정). 2027.1.1.부터는 5,940원·5,720원으로 인상."
@@ -8320,7 +8364,7 @@
     "url": "https://uijeongbu.scourt.go.kr/dcboard/new/DcNewsViewAction.work?cbub_code=000214&gubun=41&pageIndex=1&searchWord=&seqnum=21727",
     "httpStatus": 200,
     "bytes": 27460,
-    "sha256_16": "bda1bf9dde7cd236",
+    "sha256_16": "a8d044dc6b2c6e42",
     "contentType": "text/html; charset=euc-kr",
     "ok": true,
     "use": "2027. 1. 1.부터 등기 수수료 인상에 따라 1회 송달료 기준금액 인상: e-Post 적용 사건 5,640원 ⇒ 5,940원, e-Post 미적용 사건(공탁, 등기 등 우표가 사용되는 업무) 5,420원 ⇒ 5,720원 (공지 안내문 이미지)."
@@ -8334,7 +8378,7 @@
     "url": "https://www.scourt.go.kr/portal/dcboard/DcNewsViewAction.work?cbub_code=000214&gubun=41&seqnum=21727",
     "httpStatus": 200,
     "bytes": 53428,
-    "sha256_16": "ae2b8d617d54296b",
+    "sha256_16": "28a2b6c3285495f0",
     "contentType": "text/html; charset=euc-kr",
     "ok": true,
     "use": "대법원 전국법원소식에 게시된 같은 인상 안내(게시자 의정부지방법원, 게시일 2026-12-28) — 2027.1.1.부터 e-Post 5,940원·미적용 5,720원."
@@ -8376,7 +8420,7 @@
     "url": "https://www.law.go.kr/LSW/lsLinkProc.do?efYd=20270101&lsNm=%EC%86%8C%EC%95%A1%EC%82%AC%EA%B1%B4%EC%8B%AC%ED%8C%90%EA%B7%9C%EC%B9%99&mode=11",
     "httpStatus": 200,
     "bytes": 12890,
-    "sha256_16": "ac95eb33754017d2",
+    "sha256_16": "b76dee8ef41ef4f5",
     "contentType": "text/html;charset=UTF-8",
     "ok": true,
     "use": "소액사건 — 제소한 때의 소송목적의 값이 3,000만 원을 초과하지 아니하는 금전 기타 대체물·유가증권 지급 목적 제1심 민사사건."
@@ -8614,16 +8658,16 @@
   ]
  },
  "testResults": {
-  "executedAtKst": "2027-01-03 04:21 KST",
+  "executedAtKst": "2027-01-03 04:24 KST",
   "engine": "Python 3 기준 엔진 + dukpy(Duktape) JS logicJs 교차검산",
   "jsRuntime": "dukpy 0.6.0",
   "summary": {
    "cases": 88,
-   "supplementary": 23,
-   "passed": 111,
-   "total": 111,
+   "supplementary": 24,
+   "passed": 112,
+   "total": 112,
    "toleranceWon": 0,
-   "jsFieldsCrossChecked": 2269,
+   "jsFieldsCrossChecked": 2292,
    "jsCrossCheckMismatches": 0,
    "pyExpectedMismatches": 0,
    "mismatchDetails": []
@@ -8637,8 +8681,8 @@
    },
    "overtime-pay": {
     "cases": 28,
-    "supplementary": 9,
-    "passed": 37,
+    "supplementary": 10,
+    "passed": 38,
     "jsCrossCheckMismatches": 0
    },
    "court-cost": {
@@ -11804,7 +11848,7 @@
      "minimumWageShortfallPerHour": 0,
      "minimumWage2027": 10700
     },
-    "anchor": "2.335 → 2.34시간(종전 부동소수점 오차로 2.33). 기본 25,038, 연장 floor(10,700×2.34×1.5)=37,557, 가산 12,519",
+    "anchor": "2.335 → 2.34시간. 기본 25,038, 연장 floor(10,700×2.34×1.5)=37,557, 가산 12,519",
     "passed": true,
     "toleranceWon": 0,
     "jsMatched": true
@@ -11943,6 +11987,52 @@
      "minimumWage2027": 10700
     },
     "anchor": "1.006 → 1.01시간. 기본 10,807, 연장 16,210, 가산 5,403(TC27과 동일)",
+    "passed": true,
+    "toleranceWon": 0,
+    "jsMatched": true
+   },
+   {
+    "calculator": "overtime-pay",
+    "id": "SC10",
+    "kind": "supplementary",
+    "title": "연장 1.015시간 — 종전 부동소수점 오차(1.01)가 나던 경계",
+    "inputs": {
+     "wageType": "hourly",
+     "hourlyWage": 10700,
+     "monthlyWage": 2236300,
+     "overtimeHours": 1.015,
+     "nightHours": 0,
+     "nightOvertimeHours": 0,
+     "holidayHours": 0,
+     "holidayNightHours": 0,
+     "workplaceSize": "over5"
+    },
+    "expected": {
+     "wageType": "hourly",
+     "workplaceSize": "over5",
+     "premiumApplied": true,
+     "hourlyOrdinaryWage": 10700,
+     "monthlyOrdinaryWage": 2236300,
+     "totalHours": 1.02,
+     "overtimeHours": 1.02,
+     "nightHours": 0.0,
+     "nightOvertimeHours": 0.0,
+     "holidayHours": 0.0,
+     "holidayNightHours": 0.0,
+     "basePay": 10914,
+     "overtimePay": 16371,
+     "nightPay": 0,
+     "nightOvertimePay": 0,
+     "holidayPay": 0,
+     "holidayNightPay": 0,
+     "premiumPay": 5457,
+     "totalPay": 16371,
+     "averageRatePct": 150.0,
+     "minimumWageCompliant": true,
+     "minimumWageShortfallPerHour": 0,
+     "minimumWage2027": 10700
+    },
+    "anchor": "1.015×100=101.4999… → half-up 1.02시간. 기본 10,914, 연장 floor(10,700×1.02×1.5)=16,371, 가산 5,457",
     "passed": true,
     "toleranceWon": 0,
     "jsMatched": true
@@ -13034,7 +13124,7 @@
   "data/dpick-calc-omni-pack6-20270102.md"
  ],
  "compliance": {
-  "checkedAtKst": "2027-01-03 04:21 KST",
+  "checkedAtKst": "2027-01-03 04:24 KST",
   "forbiddenWordsChecked": [
    "최저가",
    "내부 관계자 호칭(비공개)",
