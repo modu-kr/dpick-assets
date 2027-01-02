@@ -1,0 +1,1769 @@
+{
+  "schema": "dpick-original-content-batch/v1",
+  "deliverable": "data/dpick-recipe-winter-20270102.json + .md + assets/img/articles/20270102-recipe-*.webp 6장",
+  "date": "2027-01-02",
+  "site": "https://dpick.net",
+  "kind": "recipe",
+  "batch": "2027-01-02-recipe-winter-3pack",
+  "series": "디픽넷 레시피",
+  "recipeNumbers": [
+    18,
+    19,
+    20
+  ],
+  "count": 3,
+  "editorialStandard": {
+    "name": "2027 새 편집 표준 + 사진 기준 v2 (2027-01-02)",
+    "rules": [
+      "글자 벽 금지 · 첫 2줄 훅 · 모바일 2~3줄 짧은 문단 · 쉬운 말투 · 정직한 제목",
+      "재료 계량표 1개(1인·2인·4인) + 조리 단계(번호별 1~5) + 실패 방지 체크리스트 3줄 + 보관·응용 FAQ 3개",
+      "작성 주체 '디픽넷 (DPick) 에디터' · 기준일 2027-01-02 · AI 생성 연출 이미지 고지 · 제휴 링크 없음",
+      "공백 제외 1,400~1,900자(본문 body 문단 기준) · 모든 수치는 1차 공공 출처 원문 대조 · 의학적 효능 과장 금지",
+      "사진 기준 v2(2027-01-02) — 김이 모락모락 나는 음식 클로즈업, 뚝배기·냄비·따뜻한 조명·역광, 먹음직스러운 식감과 색감 대비. 정면 얼굴·왜곡 손가락·가짜 한글/숫자·로고·워터마크 금지. 편당 2장 = 총 6장 · 1344×756 WebP q82 · EXIF 0 · 전수 육안 검수 필수 · museImageRequests 6건 병기"
+    ]
+  },
+  "photoStandard": "2027-01-02-v2",
+  "generatedAtKst": "2027-01-02 21:25 KST",
+  "checkedAt": "2027-01-02",
+  "author": "디픽넷 (DPick) 에디터",
+  "byline": "디픽넷 (DPick) 에디터",
+  "aiAssisted": true,
+  "imageStatus": "ai-v2-linked (편당 2장 총 6장 · WebP 1344×756 q82 · EXIF 0 · RGB 불투명 · 김 오르는 음식 클로즈업·뚝배기/냄비·따뜻한 역광·식감/색감 대비 · 정면 얼굴·손가락·글자·숫자·로고·워터마크 0건 · 육안 검수 6/6 · 고정 핀 jsDelivr 연결 · 스테이징 전용)",
+  "imageNotice": "본 이미지는 이해를 돕기 위한 AI 생성 연출 이미지입니다.",
+  "aiImageNotice": "본문 사진은 AI 생성 연출 이미지이며 실제 조리 결과·그릇·장소와 다를 수 있습니다.",
+  "imageLabel": "AI 연출 이미지",
+  "imageCommitSha": "6a4e00f9c3f40b4e7c235b28d03c065dda594344",
+  "cdnBasePinned": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@6a4e00f9c3f40b4e7c235b28d03c065dda594344",
+  "cdnBaseMain": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main",
+  "imagesRepoPath": "assets/img/articles",
+  "liveSiteUntouched": true,
+  "manifestUntouched": true,
+  "articles": [
+    {
+      "id": "dpick-recipe-20270102-18-siraegi-doenjangguk",
+      "series": "디픽넷 레시피",
+      "recipeNumber": 18,
+      "kind": "recipe",
+      "badge": "디픽레시피",
+      "author": "디픽넷 (DPick) 에디터",
+      "byline": "디픽넷 (DPick) 에디터",
+      "title": "시래기된장국 황금레시피 — 시래기 60g·멸치 8g·물 1L·된장 2T로 50분, 텁텁하지 않고 구수하게 끓이는 법",
+      "summary": "말린 무청 시래기 60g과 멸치 8g, 물 1L로 2인분을 만드는 시래기된장국 레시피다. 시래기는 따뜻한 물에 불려 꼭 짠 뒤 된장 2T와 조물조물 버무려 멸치 육수에 넣고 약불에서 20분 끓인다. 간은 소금으로만 보정하고, 대파 5g과 다진 마늘 8g(2t)은 마지막에 넣어 향을 살린다. 1인분과 4인분 계량은 표로 정리했다.",
+      "points": [
+        "2인분 · 불리기 20~30분 + 조리 30~35분(총 50~60분) · 난이도 쉬움",
+        "주재료: 시래기(말린 무청) 60g, 멸치 8g(4마리), 물 1L, 된장 36g(2T), 대파 5g, 다진 마늘 8g(2t)",
+        "황금 비율: 시래기 60g : 물 1L : 된장 36g(2T) : 멸치 8g(4마리) : 다진 마늘 8g(2t) (2인분 기준)",
+        "조리 흐름: 시래기 불려 3~4cm로 썰기 → 멸치 육수 10분 → 된장 2T와 시래기 버무리기 → 약불 20분 → 대파·다진 마늘·소금 마무리",
+        "실패 방지 3줄: ① 시래기는 충분히 불려 꼭 짜기 ② 된장은 시래기에 먼저 버무리기 ③ 간은 소금으로만, 마지막에",
+        "1인분은 절반(시래기 30g·물 500ml·된장 1T), 4인분은 두 배(시래기 120g·물 2L·된장 4T)",
+        "남은 국은 빨리 식혀 냉장 1~2일, 데울 때는 물 100ml를 더해 중불로 끓이기"
+      ],
+      "recipeMeta": {
+        "servings": "2인분 (물 1L 기준)",
+        "prepTimeMinutes": 25,
+        "cookTimeMinutes": 32,
+        "totalTimeMinutes": 55,
+        "totalTimeText": "약 50~60분 (시래기 불리기 20~30분 포함, 조리 30~35분)",
+        "difficulty": "쉬움",
+        "spiciness": "없음 (청양고추를 넣으면 약간 매콤)",
+        "mainIngredient": "시래기(말린 무청) 60g + 멸치 8g + 된장 36g(2T)",
+        "cookingTool": "냄비(18~20cm) 또는 뚝배기, 체 또는 면보, 가스레인지·인덕션",
+        "estimatedKcalPerServing": "약 50~80 kcal (1인분 국물 약 350~400ml 기준, 전북특별자치도 음식문화플라자 시래기국 57kcal 안내와 된장·멸치·참기름 배합으로 환산한 참고용 추정치)",
+        "measureNote": "1T = 밥숟가락 가득 1스푼(약 15ml), 1t = 작은술(약 5ml). g·ml 환산은 가정용 기준의 참고값입니다."
+      },
+      "ingredients": {
+        "main": [
+          {
+            "name": "시래기(말린 무청)",
+            "amount": "60g",
+            "metric": "2인분 기준, 불리면 약 240~300g",
+            "note": "줄기와 잎이 너무 질기지 않고 푸른빛이 도는 것이 좋음(농사로)"
+          },
+          {
+            "name": "멸치",
+            "amount": "8g",
+            "metric": "마른 멸치 4마리",
+            "note": "내장을 떼어 넣으면 국물이 개운함"
+          },
+          {
+            "name": "물",
+            "amount": "1L",
+            "metric": "종이컵 5컵",
+            "note": "쌀뜨물 100ml를 섞으면 더 구수함"
+          },
+          {
+            "name": "된장",
+            "amount": "36g",
+            "metric": "큰술 2T",
+            "note": "시래기에 먼저 버무려 넣기"
+          },
+          {
+            "name": "대파",
+            "amount": "5g",
+            "metric": "약 1/8뿌리, 어슷썰기",
+            "note": "마지막에 넣어 향을 살림"
+          },
+          {
+            "name": "다진 마늘",
+            "amount": "8g",
+            "metric": "작은술 2t",
+            "note": "마지막에 넣기"
+          }
+        ],
+        "sub": [
+          {
+            "name": "소금",
+            "amount": "약간",
+            "metric": "-",
+            "note": "마지막 간 보정(된장 염도에 따라)"
+          },
+          {
+            "name": "청양고추(선택)",
+            "amount": "1개",
+            "metric": "약 8g, 어슷썰기",
+            "note": "칼칼한 맛을 원할 때"
+          },
+          {
+            "name": "참기름(선택)",
+            "amount": "1t",
+            "metric": "약 5g",
+            "note": "마무리 향"
+          },
+          {
+            "name": "다시마(선택)",
+            "amount": "5g",
+            "metric": "5×5cm 1장",
+            "note": "멸치 육수에 함께 넣고 10분 뒤 건지기"
+          }
+        ],
+        "substitutions": [
+          {
+            "from": "시래기 말린 것 60g",
+            "to": "삶은 시래기 180g",
+            "note": "부른 뒤 물기를 짠 삶은 시래기를 쓰면 불리는 시간을 20~30분 아낄 수 있음. 농촌진흥청 그린매거진은 삶은 시래기 300g 기준 배합을 안내함"
+          },
+          {
+            "from": "된장 2T",
+            "to": "된장 2T + 고추장 ½T",
+            "note": "전북 향토 시래기국처럼 매콤하고 걸쭉한 맛을 더하고 싶을 때"
+          },
+          {
+            "from": "물 1L",
+            "to": "쌀뜨물 1L",
+            "note": "쌀뜨물을 국물로 쓰면 시래기가 부드럽고 국맛이 더 구수해짐(전북 음식문화플라자·그린매거진)"
+          },
+          {
+            "from": "대파 5g",
+            "to": "쪽파 2대",
+            "note": "향은 비슷하고 색이 더 연해짐"
+          }
+        ]
+      },
+      "sauceTable": {
+        "title": "계량표 — 시래기된장국 1인·2인·4인 배합 (농사로 향토음식 배합을 2인분 기준으로 환산)",
+        "ratio": "시래기(말린 무청) 60g : 물 1L : 된장 36g(2T) : 멸치 8g(4마리) : 다진 마늘 8g(2t) : 대파 5g (2인분 기준)",
+        "measureNote": "1T = 밥숟가락 가득 1스푼(약 15ml), 1t = 작은술(약 5ml). g·ml 환산은 가정용 기준의 참고값입니다.",
+        "columns": [
+          "재료",
+          "1인분",
+          "2인분(기준)",
+          "4인분"
+        ],
+        "rows": [
+          {
+            "ingredient": "시래기(말린 무청)",
+            "one": "30g",
+            "two": "60g",
+            "four": "120g",
+            "role": "주재료"
+          },
+          {
+            "ingredient": "물",
+            "one": "500ml",
+            "two": "1L",
+            "four": "2L",
+            "role": "국물"
+          },
+          {
+            "ingredient": "멸치",
+            "one": "4g(2마리)",
+            "two": "8g(4마리)",
+            "four": "16g(8마리)",
+            "role": "육수"
+          },
+          {
+            "ingredient": "된장",
+            "one": "18g(1T)",
+            "two": "36g(2T)",
+            "four": "72g(4T)",
+            "role": "간·구수한 맛"
+          },
+          {
+            "ingredient": "다진 마늘",
+            "one": "4g(1t)",
+            "two": "8g(2t)",
+            "four": "16g(1T+1t)",
+            "role": "향"
+          },
+          {
+            "ingredient": "대파",
+            "one": "3g",
+            "two": "5g",
+            "four": "10g",
+            "role": "마무리 향"
+          },
+          {
+            "ingredient": "소금",
+            "one": "약간",
+            "two": "약간",
+            "four": "약간",
+            "role": "마지막 간 보정"
+          },
+          {
+            "ingredient": "청양고추(선택)",
+            "one": "½개",
+            "two": "1개",
+            "four": "2개",
+            "role": "칼칼한 맛"
+          }
+        ],
+        "scalingNote": "된장은 시래기 60g당 2T가 기준입니다. 브랜드마다 짠맛이 달라 소금은 대파·마늘을 넣은 뒤 0.2t씩 추가하며 맞춥니다. 4인분은 냄비를 24cm 이상으로 넓혀 끓이세요.",
+        "finishNote": "청양고추 1개를 어슷썰어 넣으면 칼칼한 맛이 더해집니다(전북 향토음식 시래기국 참고). 참기름 1t를 마지막에 두르면 향이 살아납니다."
+      },
+      "steps": [
+        {
+          "step": 1,
+          "title": "시래기 불리고 썰기",
+          "time": "20~30분(불리기)",
+          "heat": "-",
+          "water": "따뜻한 물",
+          "text": "말린 무청 60g을 따뜻한 물에 담가 20~30분 충분히 불린다. 여러 번 헹군 뒤 물기를 꼭 짜고 3~4cm 길이로 썬다.",
+          "tip": "줄기가 굵으면 불리는 시간을 10분 더 늘립니다. 삶은 시래기를 쓰면 180g을 씻어 바로 썰면 됩니다(농사로·그린매거진)."
+        },
+        {
+          "step": 2,
+          "title": "멸치 육수 내기",
+          "time": "10분",
+          "heat": "중불 → 약불",
+          "water": "물 1L",
+          "text": "냄비에 물 1L와 내장을 뗀 멸치 8g(4마리)을 넣고 끓어오르면 약불로 줄여 10분 끓인다. 체나 면보에 걸러 멸치를 건진다.",
+          "tip": "멸치는 마른 팬에 1분 볶으면 비린내가 줄고 국물이 더 고소해집니다. 다시마 5g을 함께 넣으면 10분 뒤 건져 주세요."
+        },
+        {
+          "step": 3,
+          "title": "된장 버무린 시래기 끓이기",
+          "time": "20분",
+          "heat": "약불",
+          "water": "멸치 육수 1L",
+          "text": "불린 시래기에 된장 36g(2T)을 넣고 손으로 조물조물 버무린다. 멸치 육수에 풀어 넣고 약불에서 20분 이상 뭉근하게 끓인다.",
+          "tip": "된장을 먼저 시래기에 버무리면 국물에 된장 덩어리가 생기지 않고 시래기 속까지 간이 뱁니다(농사로 조리법)."
+        },
+        {
+          "step": 4,
+          "title": "대파·마늘 넣고 간 맞추기",
+          "time": "2~3분",
+          "heat": "약불",
+          "water": "-",
+          "text": "어슷썬 대파 5g과 다진 마늘 8g(2t)을 넣고 2~3분 더 끓인 뒤 소금으로 간을 맞춘다. 그릇에 담고 참기름 1t를 두르면 완성이다.",
+          "tip": "간은 국물 한 숟가락을 맛본 뒤 소금 0.2t씩 추가하세요. 된장 브랜드마다 짠맛이 달라 소금 없이도 맞을 수 있습니다."
+        }
+      ],
+      "tips": [
+        {
+          "title": "시래기는 '충분히 불려 꼭 짜기'가 절반",
+          "text": "말린 시래기는 20분 이상 불려 헹군 뒤 물기를 꼭 짜야 텁텁한 맛과 잡냄새가 빠집니다. 농사로는 물에 불리거나 데쳐서 헹군 뒤 용도에 맞게 자르라고 안내합니다."
+        },
+        {
+          "title": "된장은 시래기에 먼저 버무린다",
+          "text": "농사로 조리법처럼 된장을 시래기에 손으로 주물러 버무린 뒤 육수에 넣으면 풀어지지 않고 구수가 깊게 뱁니다."
+        },
+        {
+          "title": "마늘·대파는 마지막에",
+          "text": "다진 마늘과 대파를 처음부터 오래 끓이면 향이 날아갑니다. 불을 끄기 2~3분 전에 넣어 향을 살리세요."
+        },
+        {
+          "title": "쌀뜨물·청양고추로 맛을 더하기",
+          "text": "쌀뜨물을 국물로 쓰면 시래기가 부드럽고 구수해집니다(전북·그린매거진). 청양고추 1개를 어슷썰어 넣으면 칼칼한 맛이 더해집니다."
+        },
+        {
+          "title": "국내산 시래기는 줄기가 굵고 푸른빛",
+          "text": "농사로는 줄기와 잎이 너무 질기지 않고 푸른빛을 띠는 시래기를 좋은 것으로 봅니다. 국내산은 줄기가 굵고 부서진 부분이 적습니다."
+        },
+        {
+          "title": "1인·4인은 계량표 그대로",
+          "text": "1인분은 재료 절반(시래기 30g·물 500ml·된장 1T), 4인분은 두 배(시래기 120g·물 2L·된장 4T)로 늘리면 비율이 그대로 유지됩니다."
+        }
+      ],
+      "faq": [
+        {
+          "q": "남은 시래기된장국은 어떻게 보관하나요?",
+          "a": "한소끔 끓인 국은 2시간 안에 식혀 밀폐 용기에 담아 냉장 보관하고 1~2일 안에 드세요. 데울 때는 물 100ml를 더해 중불에서 끓이고 간은 싱겁게 보정합니다. 삶은 시래기 자체는 물기를 살짝 남긴 채 밀봉해 냉동하면 두고두고 국·찌개에 넣을 수 있습니다(농촌진흥청)."
+        },
+        {
+          "q": "시래기 대신 생무청이나 삶은 시래기를 써도 되나요?",
+          "a": "됩니다. 삶은 시래기 180g을 쓰면 불리는 시간을 20~30분 아낄 수 있습니다. 생무청은 뜨거운 물에 데쳐 헹군 뒤 잘게 썰어 넣으면 되지만, 말린 시래기처럼 구수한 맛은 덜합니다."
+        },
+        {
+          "q": "남은 시래기와 국물을 다른 요리에 쓸 수 있나요?",
+          "a": "불린 시래기 100g에 된장 1T를 넣고 멸치 육수 200ml로 자작하게 졸이면 시래기 된장지짐이 됩니다. 시래기 60g을 불려 쌀 1.5컵과 함께 지으면 시래기밥이 되고, 남은 국물 200ml는 칼국수·라면 육수에 섞어 써도 구수합니다."
+        }
+      ],
+      "image": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@6a4e00f9c3f40b4e7c235b28d03c065dda594344/assets/img/articles/20270102-recipe-siraegi-doenjangguk-1.webp",
+      "images": [
+        {
+          "slot": 1,
+          "role": "hero",
+          "stage": "완성 컷 (Hero) — 김 오르는 뚝배기 클로즈업",
+          "file": "20270102-recipe-siraegi-doenjangguk-1.webp",
+          "suggestedCdnFile": "20270102-recipe-siraegi-doenjangguk-1.webp",
+          "prompt": "Photorealistic Korean home-cooking food photography, horizontal 16:9 composition: extreme close-up of a steaming glazed earthenware pot (ttukbaegi) filled with Korean dried radish greens soybean paste soup (siraegi doenjangguk) — deep green wilted radish leaves and tender stems braised in rich earthy brown soybean paste broth, sliced scallions, faint bean paste swirl, thick white steam rising and curling, glossy broth surface with gentle bubbles, pot resting on a dark wooden dining table, warm low winter window backlight glowing from behind rim-lighting the steam, brass spoon and a small bowl of white rice and napa cabbage kimchi softly blurred in the background, cozy warm tungsten and golden backlight, shallow depth of field, 50mm macro lens f/2.0, rich natural texture, velvety green and warm amber color contrast, cozy Korean winter home kitchen mood, no people, no faces, no hands, no fingers, no text, no letters, no hangul, no numbers, no logos, no brand marks, no watermark, no packaging, no signage",
+          "negativePrompt": "people, faces, hands, fingers, human figures, text, letters, hangul, numbers, logos, brand marks, watermarks, signage, packaging, labels, embossed lettering, cartoon, illustration, 3D render, plastic food, blurry, low quality",
+          "alt": "김 오르는 뚝배기에 담긴 시래기된장국 — 구수한 된장 국물에 삶은 무청 시래기와 어슷썬 대파, 창가 역광 아래 놓인 밥그릇과 배추김치 (AI 연출 이미지)",
+          "caption": "된장을 먼저 버무린 시래기를 멸치 육수에 넣고 약불에서 20분 끓인 시래기된장국 — 대파·다진 마늘·소금으로 마무리합니다. (AI 생성 연출 이미지)",
+          "format": "webp",
+          "aspectRatio": "16:9",
+          "width": 1344,
+          "height": 756,
+          "quality": 82,
+          "bytes": 105756,
+          "sha256": "20134f1423dc3b6d4d9bac8c53cc4817ba5e29178705ada5350d337f69c39f21",
+          "src": "/assets/img/articles/20270102-recipe-siraegi-doenjangguk-1.webp",
+          "repoPath": "assets/img/articles/20270102-recipe-siraegi-doenjangguk-1.webp",
+          "cdnUrlPinned": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@6a4e00f9c3f40b4e7c235b28d03c065dda594344/assets/img/articles/20270102-recipe-siraegi-doenjangguk-1.webp",
+          "cdnUrlMain": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/articles/20270102-recipe-siraegi-doenjangguk-1.webp"
+        },
+        {
+          "slot": 2,
+          "role": "body",
+          "stage": "조리 중 컷 — 가스불 위 뚝배기 끓이는 장면",
+          "file": "20270102-recipe-siraegi-doenjangguk-2.webp",
+          "suggestedCdnFile": "20270102-recipe-siraegi-doenjangguk-2.webp",
+          "prompt": "Extreme close-up of an earthenware pot simmering on a gas flame at a Korean home stove: thick earthy brown soybean paste broth bubbling gently around deep green wilted radish greens and tender stems, sliced scallions floating, thick white steam rising and backlit by warm golden kitchen light. In the softly blurred background on the wooden counter, a glass bowl of dried radish greens soaking in water and a small ceramic dish of tiny dried anchovies. Deep green leaves against amber broth, glossy bubbling surface, warm tungsten lamp glow at dusk. Photorealistic Korean home-cooking food photography, editorial food magazine quality, 50mm macro lens f/2.0, shallow depth of field, rich natural texture, warm golden backlight, cozy Korean winter home kitchen mood, 16:9 horizontal composition, no people, no faces, no hands, no fingers, no text, no letters, no hangul, no numbers, no logos, no brand marks, no watermark, no packaging, no signage.",
+          "negativePrompt": "people, faces, hands, fingers, human figures, text, letters, hangul, numbers, logos, brand marks, watermarks, signage, packaging, labels, embossed lettering, cartoon, illustration, 3D render, plastic food, blurry, low quality",
+          "alt": "가스불 위 뚝배기에서 시래기된장국이 보글보글 끓는 모습 — 김 오르는 된장 국물과 녹색 시래기, 뒤편으로 불려 둔 시래기와 멸치 (AI 연출 이미지)",
+          "caption": "멸치 육수에 된장 버무린 시래기를 풀어 넣고 약불로 20분 끓이는 단계 — 뚝배기가 끓어오르면 김과 함께 구수한 향이 올라옵니다. (AI 생성 연출 이미지)",
+          "format": "webp",
+          "aspectRatio": "16:9",
+          "width": 1344,
+          "height": 756,
+          "quality": 82,
+          "bytes": 102232,
+          "sha256": "c9fb24ca202df83b195ae3edc5fd04c5c1e3b9295ec2f0beb7a8637cb552dec1",
+          "src": "/assets/img/articles/20270102-recipe-siraegi-doenjangguk-2.webp",
+          "repoPath": "assets/img/articles/20270102-recipe-siraegi-doenjangguk-2.webp",
+          "cdnUrlPinned": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@6a4e00f9c3f40b4e7c235b28d03c065dda594344/assets/img/articles/20270102-recipe-siraegi-doenjangguk-2.webp",
+          "cdnUrlMain": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/articles/20270102-recipe-siraegi-doenjangguk-2.webp"
+        }
+      ],
+      "imageAlt": [
+        "김 오르는 뚝배기에 담긴 시래기된장국 — 구수한 된장 국물에 삶은 무청 시래기와 어슷썬 대파, 창가 역광 아래 놓인 밥그릇과 배추김치 (AI 연출 이미지)",
+        "가스불 위 뚝배기에서 시래기된장국이 보글보글 끓는 모습 — 김 오르는 된장 국물과 녹색 시래기, 뒤편으로 불려 둔 시래기와 멸치 (AI 연출 이미지)"
+      ],
+      "imageCaption": [
+        "된장을 먼저 버무린 시래기를 멸치 육수에 넣고 약불에서 20분 끓인 시래기된장국 — 대파·다진 마늘·소금으로 마무리합니다. (AI 생성 연출 이미지)",
+        "멸치 육수에 된장 버무린 시래기를 풀어 넣고 약불로 20분 끓이는 단계 — 뚝배기가 끓어오르면 김과 함께 구수한 향이 올라옵니다. (AI 생성 연출 이미지)"
+      ],
+      "cautions": [
+        "계량 기준: 밥숟가락 1T = 약 15ml, 작은술 1t = 약 5ml입니다. g·ml 환산과 열량은 가정용 기준의 참고값이며 숟가락 모양·재료 크기·브랜드에 따라 달라질 수 있습니다.",
+        "이 레시피는 시래기(말린 무청) 60g·물 1L·2인분 기준입니다. 시래기의 굵기와 불림 정도, 냄비 크기와 불 세기에 따라 물 양과 조리 시간을 조절하세요.",
+        "된장·멸치는 소금기가 있습니다. 국물을 많이 먹으면 나트륨 섭취가 늘 수 있으니 간을 싱겁게 맞추고 국물 양을 조절하세요.",
+        "알레르기: 대두(된장), 멸치(어류), 참깨(참기름), 밀(된장 제품에 따라) 성분이 들어 있을 수 있으니 제품 표시를 확인하세요.",
+        "시래기는 서늘하고 통풍이 잘되는 곳에 보관하고, 삶은 시래기는 습기를 남긴 채 밀봉해 냉동 보관하세요. 습기가 높으면 곰팡이가 생길 수 있습니다.",
+        "끓는 국물이 넘칠 수 있으니 냄비에 70% 이상 채우지 말고, 뚜껑을 열 때 뜨거운 김에 데지 않도록 주의하세요.",
+        "이 레시피는 디픽넷이 농촌진흥청 농사로 등 1차 공식 자료를 참고해 자체 조리 기준으로 정리한 안내이며, 특정 브랜드·제품의 구매를 권유하지 않습니다."
+      ],
+      "sources": [
+        {
+          "organization": "농촌진흥청 농사로",
+          "title": "시래기된장국(시래기국) — 지역별 조리법",
+          "url": "https://www.nongsaro.go.kr/portal/ps/psr/psrc/areaCkRyDtl.ps?cntntsNo=90763&menuId=PS03934",
+          "publishedDate": null,
+          "checkedAtKst": "2027-01-02 20:40~21:10 KST",
+          "usedFor": "무청(말린 것) 100g·멸치 12g·물 1.6L·된장 60g(3⅓큰술)·대파 8g·다진 마늘 12g(1큰술) 배합과 멸치 육수→된장 버무린 시래기 약불에 오래 끓이기→대파·마늘·소금 간 순서"
+        },
+        {
+          "organization": "농촌진흥청 농사로",
+          "title": "이달의 식재료 — 시래기 (구입·보관·손질·섭취)",
+          "url": "https://www.nongsaro.go.kr/portal/ps/psr/psrb/monthFdmtDtl.ps?cntntsNo=200103&menuId=",
+          "publishedDate": null,
+          "checkedAtKst": "2027-01-02 20:40~21:10 KST",
+          "usedFor": "시래기 유래(겨울철 먹거리), 구입요령(줄기와 잎이 질기지 않고 푸른빛), 국내산·중국산 특징, 보관법(서늘·통풍 또는 데쳐 물기 짜서 냉동), 손질법(물에 불리거나 데쳐 헹군 뒤 용도대로 자르기), 시래기(된장)국 섭취 안내"
+        },
+        {
+          "organization": "농촌진흥청 그린매거진(농가맛집 마이담 레시피)",
+          "title": "몸을 녹여주는 뜨끈한 시래기 된장국",
+          "url": "https://rda.go.kr/webzine/2021/11/sub4-3.html",
+          "publishedDate": null,
+          "checkedAtKst": "2027-01-02 20:40~21:10 KST",
+          "usedFor": "삶은 시래기 300g·멸치 5마리·된장 3큰술·대파 1개·마늘 5개·쌀뜨물 2L·청양고추 1개 배합, 쌀뜨물 사용, 물이 끓으면 약불로 20분 더 끓이기"
+        },
+        {
+          "organization": "전북특별자치도 음식문화플라자",
+          "title": "시래기국 — 전북 향토음식",
+          "url": "https://jbfood.go.kr/ai/food/816.html",
+          "publishedDate": null,
+          "checkedAtKst": "2027-01-02 20:40~21:10 KST",
+          "usedFor": "시래기 말린 것 100g·멸치 20g·된장 2큰술·고추장 등 전북 배합, '쌀뜨물을 받아 국물로 이용하면 시래기가 부드럽고 국맛이 더욱 구수해진다'는 팁, 열량 57kcal 참고"
+        },
+        {
+          "organization": "농촌진흥청",
+          "title": "겨울철 식탁 위의 건강지킴이 '시래기' (이달의 이슈 농업기술)",
+          "url": "https://www.rda.go.kr/middlePopOpenPopNongsaroDBView.do?no=1489",
+          "publishedDate": null,
+          "checkedAtKst": "2027-01-02 20:40~21:10 KST",
+          "usedFor": "시래기 만드는 법(10~12월 무청을 겨우내 얼었다 녹으며 마름), 삶은 시래기를 물기를 살짝 남긴 채 밀봉해 냉동 보관하면 연하면서 맛있다는 보관 요령"
+        }
+      ],
+      "body": [
+        {
+          "h": "시래기된장국, 시래기에 된장을 먼저 버무리면 구수가 두 배",
+          "p": "겨울 식탁에서 가장 먼저 생각나는 국물이 시래기된장국이다. 무청을 말린 시래기는 겨울 내내 구수한 맛을 더하는 제철 재료다.\n\n국물 맛은 두 가지에서 갈린다. 시래기를 얼마나 충분히 불려 물기를 꼭 짰는지, 그리고 된장을 시래기에 먼저 버무렸는지다.\n\n농촌진흥청 농사로의 향토음식 조리법은 멸치 육수에 된장을 넣어 손으로 시래기를 주물러 놓은 뒤 약한 불에서 오래 끓이는 순서를 권한다. 전북 음식문화플라자와 그린매거진은 쌀뜨물과 청양고추를 더해 구수함과 칼칼함을 살린다.\n\n이 글은 농사로 배합(무청 100g·멸치 12g·물 1.6L·된장 3⅓큰술)을 2인분으로 환산해 1인·2인·4인 계량을 표 하나로 정리했다.\n\n농사로는 시래기를 무김치나 동치미를 담고 남은 무청을 말린 겨울 저장 채소로 설명한다. 겨우내 얼었다 녹기를 반복하며 저절로 익는 것이 시래기다.\n\n시래기된장국은 1인분에 50~80kcal로 가벼워, 밥 한 공기와 함께 겨울 한 끼로 든든하다.\n\n국물이 맑고 구수한 집은 멸치 육수를 충분히 우려낸 뒤 된장을 시래기에 버무려 넣는다. 순서만 바꿔도 텁텁함이 줄어든다."
+        },
+        {
+          "h": "재료와 계량 — 2인분(물 1L) 기준, 1인·4인은 표로",
+          "p": "시래기 60g, 멸치 8g(4마리), 물 1L, 된장 36g(2T)이 기본이다. 여기에 다진 마늘 8g(2t), 대파 5g, 소금 약간이 들어간다.\n\n시래기는 불리면 4~5배로 늘어난다. 말린 60g이 약 240~300g이 되니, 삶은 시래기 180g으로 바꿔도 된다.\n\n여기에 물 1L면 2인분 국물이 약 700~800ml로 넉넉하다. 청양고추와 참기름, 다시마는 꼭 넣지 않아도 되지만 넣으면 맛의 층이 달라진다.\n\n다진 마늘은 2t(약 8g)로 향을 살짝 얹는 정도가 좋다. 마늘을 많이 넣으면 시래기 특유의 구수한 향이 가려진다."
+        },
+        {
+          "h": "된장 비율 — 시래기 60g : 물 1L : 된장 2T : 멸치 4마리",
+          "p": "된장은 시래기 60g당 2T가 기준이다. 멸치는 물 1L에 4마리, 다진 마늘은 2t다.\n\n싱겁게 먹고 싶다면 된장을 1½T로 줄이고, 소금 대신 청양고추로 칼칼한 맛을 낸다.\n\n국물이 텁텁하면 된장을 늘리지 말고 시래기를 한 번 더 헹궈 물기를 짠 뒤 넣는다. 쌀뜨물 100ml를 섞으면 구수함이 더해지고, 청양고추 1개를 어슷썰어 넣으면 칼칼해진다.\n\n멸치 4마리는 내장을 떼고 마른 팬에 살짝 볶아 쓰면 비린내가 줄어든다. 다시마 5g을 함께 넣었다면 10분 뒤 건진다."
+        },
+        {
+          "h": "단계별 만드는 법 — 불리기 20~30분 + 조리 30~35분",
+          "p": "① 시래기 60g을 따뜻한 물에 20~30분 불려 헹구고, 꼭 짠 뒤 3~4cm로 썬다.\n\n② 물 1L에 멸치 8g을 넣고 끓어오르면 약불로 줄여 10분 끓인 뒤 건져 걸러낸다.\n\n③ 시래기에 된장 2T를 버무려 육수에 넣고 약불에서 20분 이상 끓인다.\n\n④ 대파 5g과 다진 마늘 8g(2t)을 넣고 2~3분 더 끓인 뒤 소금으로 간을 맞춘다.\n\n시래기는 삶지 않고 불리기만 해도 국에 넣으면 부드럽게 익는다. 삶은 시래기를 쓰면 180g으로 양을 맞춘다.\n\n④에서 소금을 넣기 전에 국물을 한 숟가락 맛본다. 된장 브랜드에 따라 짠맛이 달라 소금은 0.2t씩만 더한다."
+        },
+        {
+          "h": "실패 방지 체크리스트 3줄",
+          "p": "① 시래기는 20분 이상 충분히 불려 헹군 뒤 물기를 꼭 짠다.\n\n② 된장은 국물에 바로 풀지 말고 시래기에 먼저 버무린다.\n\n③ 소금은 대파·마늘을 넣은 뒤 국물을 맛보고 0.2t씩 더한다.\n\n된장을 국물에 그냥 풀면 덩어리가 남고 간이 고루 배지 않는다. 버무린 뒤 넣으면 시래기 속까지 간이 스며 국물은 맑게 유지된다.\n\n국물이 줄면 뜨거운 물 100ml를 보충하면 농도가 묽어지지 않는다. 간을 다시 볼 때도 소금은 조금씩만 더한다."
+        },
+        {
+          "h": "보관·응용 자주 묻는 질문 3가지 — 보관·대체 재료·다른 요리",
+          "p": "Q. 남은 시래기된장국은 어떻게 보관하나요? A. 2시간 안에 식혀 냉장 보관하고 1~2일 안에 드세요. 데울 때는 물 100ml를 더해 간을 싱겁게 보정합니다.\n\nQ. 시래기 대신 생무청이나 삶은 시래기를 써도 되나요? A. 삶은 시래기 180g을 쓰면 불리는 시간을 20~30분 아낄 수 있습니다. 삶은 시래기는 물기를 살짝 남겨 냉동하면 두고두고 쓰기 좋습니다.\n\nQ. 남은 시래기와 국물을 다른 요리에 쓸 수 있나요? A. 된장 1T와 멸치 육수 200ml로 졸이면 시래기 된장지짐, 쌀과 함께 지으면 시래기밥이 됩니다."
+        },
+        {
+          "h": "한 끼 영양과 알레르기 — 국물 양으로 나트륨을 조절",
+          "p": "시래기된장국 한 그릇(약 350~400ml)은 50~80kcal로 가볍다. 전북 음식문화플라자는 시래기국 열량을 57kcal로 안내한다.\n\n된장과 멸치에서 나트륨이 나오므로 국물을 적게 먹거나 간을 싱겁게 맞추면 더 가볍게 즐길 수 있다.\n\n알레르기가 있는 사람은 된장(대두·밀), 멸치(어류), 참기름(참깨) 표시를 확인한다."
+        }
+      ],
+      "disclosure": "이 레시피는 디픽넷이 농촌진흥청 농사로 등 1차 공식 자료를 참고해 자체 조리 기준으로 정리한 요리 안내입니다. 시래기의 종류와 불림 정도, 된장 브랜드에 따라 맛이 달라질 수 있습니다. 남은 음식은 보관 기간을 지켜 충분히 데워 드세요. 이 글에는 제휴 링크가 포함되지 않습니다.",
+      "readMinutes": 4,
+      "publishedAt": "2027-01-02T12:10:00Z",
+      "keywords": [
+        "시래기된장국 황금레시피",
+        "시래기국",
+        "시래기국 끓이는 법",
+        "시래기 된장국",
+        "무청 시래기 요리",
+        "겨울 시래기국",
+        "시래기 불리는 법",
+        "시래기국 칼로리",
+        "남은 시래기 보관",
+        "시래기 된장지짐"
+      ],
+      "imagesMain": [
+        "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/articles/20270102-recipe-siraegi-doenjangguk-1.webp",
+        "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/articles/20270102-recipe-siraegi-doenjangguk-2.webp"
+      ],
+      "imageCaptionMain": [
+        "된장을 먼저 버무린 시래기를 멸치 육수에 넣고 약불에서 20분 끓인 시래기된장국 — 대파·다진 마늘·소금으로 마무리합니다. (AI 생성 연출 이미지)",
+        "멸치 육수에 된장 버무린 시래기를 풀어 넣고 약불로 20분 끓이는 단계 — 뚝배기가 끓어오르면 김과 함께 구수한 향이 올라옵니다. (AI 생성 연출 이미지)"
+      ],
+      "imageMeta": [
+        {
+          "url": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@6a4e00f9c3f40b4e7c235b28d03c065dda594344/assets/img/articles/20270102-recipe-siraegi-doenjangguk-1.webp",
+          "urlMain": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/articles/20270102-recipe-siraegi-doenjangguk-1.webp",
+          "path": "assets/img/articles/20270102-recipe-siraegi-doenjangguk-1.webp",
+          "alt": "김 오르는 뚝배기에 담긴 시래기된장국 — 구수한 된장 국물에 삶은 무청 시래기와 어슷썬 대파, 창가 역광 아래 놓인 밥그릇과 배추김치 (AI 연출 이미지)",
+          "caption": "된장을 먼저 버무린 시래기를 멸치 육수에 넣고 약불에서 20분 끓인 시래기된장국 — 대파·다진 마늘·소금으로 마무리합니다. (AI 생성 연출 이미지)",
+          "label": "AI 연출 이미지"
+        },
+        {
+          "url": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@6a4e00f9c3f40b4e7c235b28d03c065dda594344/assets/img/articles/20270102-recipe-siraegi-doenjangguk-2.webp",
+          "urlMain": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/articles/20270102-recipe-siraegi-doenjangguk-2.webp",
+          "path": "assets/img/articles/20270102-recipe-siraegi-doenjangguk-2.webp",
+          "alt": "가스불 위 뚝배기에서 시래기된장국이 보글보글 끓는 모습 — 김 오르는 된장 국물과 녹색 시래기, 뒤편으로 불려 둔 시래기와 멸치 (AI 연출 이미지)",
+          "caption": "멸치 육수에 된장 버무린 시래기를 풀어 넣고 약불로 20분 끓이는 단계 — 뚝배기가 끓어오르면 김과 함께 구수한 향이 올라옵니다. (AI 생성 연출 이미지)",
+          "label": "AI 연출 이미지"
+        }
+      ],
+      "imageNotice": "본 이미지는 이해를 돕기 위한 AI 생성 연출 이미지입니다.",
+      "aiImageNotice": "본문 사진은 AI 생성 연출 이미지이며 실제 조리 결과·그릇·장소와 다를 수 있습니다.",
+      "imageLabel": "AI 연출 이미지",
+      "photoStandard": "2027-01-02-v2",
+      "photoV2Images": [
+        {
+          "slot": 1,
+          "path": "assets/img/articles/20270102-recipe-siraegi-doenjangguk-1.webp",
+          "url": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@6a4e00f9c3f40b4e7c235b28d03c065dda594344/assets/img/articles/20270102-recipe-siraegi-doenjangguk-1.webp",
+          "urlMain": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/articles/20270102-recipe-siraegi-doenjangguk-1.webp",
+          "width": 1344,
+          "height": 756,
+          "format": "webp",
+          "quality": 82,
+          "bytes": 105756,
+          "sha256": "20134f1423dc3b6d4d9bac8c53cc4817ba5e29178705ada5350d337f69c39f21",
+          "alt": "김 오르는 뚝배기에 담긴 시래기된장국 — 구수한 된장 국물에 삶은 무청 시래기와 어슷썬 대파, 창가 역광 아래 놓인 밥그릇과 배추김치 (AI 연출 이미지)",
+          "sceneKo": "창가 역광 아래 김 오르는 뚝배기 시래기된장국, 밥그릇·배추김치",
+          "imageCommitSha": "6a4e00f9c3f40b4e7c235b28d03c065dda594344"
+        },
+        {
+          "slot": 2,
+          "path": "assets/img/articles/20270102-recipe-siraegi-doenjangguk-2.webp",
+          "url": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@6a4e00f9c3f40b4e7c235b28d03c065dda594344/assets/img/articles/20270102-recipe-siraegi-doenjangguk-2.webp",
+          "urlMain": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/articles/20270102-recipe-siraegi-doenjangguk-2.webp",
+          "width": 1344,
+          "height": 756,
+          "format": "webp",
+          "quality": 82,
+          "bytes": 102232,
+          "sha256": "c9fb24ca202df83b195ae3edc5fd04c5c1e3b9295ec2f0beb7a8637cb552dec1",
+          "alt": "가스불 위 뚝배기에서 시래기된장국이 보글보글 끓는 모습 — 김 오르는 된장 국물과 녹색 시래기, 뒤편으로 불려 둔 시래기와 멸치 (AI 연출 이미지)",
+          "sceneKo": "가스불 위 뚝배기 끓는 시래기된장국, 불린 시래기·멸치",
+          "imageCommitSha": "6a4e00f9c3f40b4e7c235b28d03c065dda594344"
+        }
+      ],
+      "museImageRequests": [
+        {
+          "slot": 1,
+          "role": "hero",
+          "placement": "대표 이미지(본문 최상단 히어로·카드 썸네일)",
+          "width": 1344,
+          "height": 756,
+          "ratio": "16:9",
+          "format": "WebP q82~85, RGB 불투명, EXIF 제거",
+          "suggestedPath": "assets/img/articles/20270102-recipe-siraegi-doenjangguk-1.webp",
+          "descriptionKo": "겨울 창가의 따뜻한 역광을 받으며 김이 모락모락 오르는 뚝배기 시래기된장국 클로즈업. 구수한 갈색 된장 국물에 삶은 무청 시래기와 어슷썬 대파가 어우러지고, 뒤로 밥그릇과 배추김치, 놋숟가락이 부드럽게 흐려진다.",
+          "promptEn": "Photorealistic Korean home-cooking food photography, horizontal 16:9 composition: extreme close-up of a steaming glazed earthenware pot (ttukbaegi) filled with Korean dried radish greens soybean paste soup (siraegi doenjangguk) — deep green wilted radish leaves and tender stems braised in rich earthy brown soybean paste broth, sliced scallions, faint bean paste swirl, thick white steam rising and curling, glossy broth surface with gentle bubbles, pot resting on a dark wooden dining table, warm low winter window backlight glowing from behind rim-lighting the steam, brass spoon and a small bowl of white rice and napa cabbage kimchi softly blurred in the background, cozy warm tungsten and golden backlight, shallow depth of field, 50mm macro lens f/2.0, rich natural texture, velvety green and warm amber color contrast, cozy Korean winter home kitchen mood, no people, no faces, no hands, no fingers, no text, no letters, no hangul, no numbers, no logos, no brand marks, no watermark, no packaging, no signage",
+          "negativePromptEn": "people, faces, hands, fingers, human figures, text, letters, hangul, numbers, logos, brand marks, watermarks, signage, packaging, labels, embossed lettering, cartoon, illustration, 3D render, plastic food, blurry, low quality",
+          "alt": "김 오르는 뚝배기에 담긴 시래기된장국 — 구수한 된장 국물에 삶은 무청 시래기와 어슷썬 대파, 창가 역광 아래 놓인 밥그릇과 배추김치 (AI 연출 이미지)",
+          "caption": "된장을 먼저 버무린 시래기를 멸치 육수에 넣고 약불에서 20분 끓인 시래기된장국 — 대파·다진 마늘·소금으로 마무리합니다. (AI 생성 연출 이미지)"
+        },
+        {
+          "slot": 2,
+          "role": "body",
+          "placement": "본문 조리 단계 섹션 상단",
+          "width": 1344,
+          "height": 756,
+          "ratio": "16:9",
+          "format": "WebP q82~85, RGB 불투명, EXIF 제거",
+          "suggestedPath": "assets/img/articles/20270102-recipe-siraegi-doenjangguk-2.webp",
+          "descriptionKo": "가스레인지 불 위에서 뚝배기 시래기된장국이 보글보글 끓으며 김이 황금빛 역광을 받는 조리 중 클로즈업. 뒤편 나무 조리대에 물에 불려 둔 시래기와 멸치를 담은 그릇이 흐릿하게 보인다.",
+          "promptEn": "Extreme close-up of an earthenware pot simmering on a gas flame at a Korean home stove: thick earthy brown soybean paste broth bubbling gently around deep green wilted radish greens and tender stems, sliced scallions floating, thick white steam rising and backlit by warm golden kitchen light. In the softly blurred background on the wooden counter, a glass bowl of dried radish greens soaking in water and a small ceramic dish of tiny dried anchovies. Deep green leaves against amber broth, glossy bubbling surface, warm tungsten lamp glow at dusk. Photorealistic Korean home-cooking food photography, editorial food magazine quality, 50mm macro lens f/2.0, shallow depth of field, rich natural texture, warm golden backlight, cozy Korean winter home kitchen mood, 16:9 horizontal composition, no people, no faces, no hands, no fingers, no text, no letters, no hangul, no numbers, no logos, no brand marks, no watermark, no packaging, no signage.",
+          "negativePromptEn": "people, faces, hands, fingers, human figures, text, letters, hangul, numbers, logos, brand marks, watermarks, signage, packaging, labels, embossed lettering, cartoon, illustration, 3D render, plastic food, blurry, low quality",
+          "alt": "가스불 위 뚝배기에서 시래기된장국이 보글보글 끓는 모습 — 김 오르는 된장 국물과 녹색 시래기, 뒤편으로 불려 둔 시래기와 멸치 (AI 연출 이미지)",
+          "caption": "멸치 육수에 된장 버무린 시래기를 풀어 넣고 약불로 20분 끓이는 단계 — 뚝배기가 끓어오르면 김과 함께 구수한 향이 올라옵니다. (AI 생성 연출 이미지)"
+        }
+      ],
+      "aiAssisted": true,
+      "aiAssistNote": "조리법은 농촌진흥청 농사로·수산물안전정보서비스·식품안전나라 등 1차 공공 자료를 참고해 디픽넷이 자체 기준으로 정리했습니다. 본문 사진은 AI 생성 연출 이미지입니다.",
+      "checkedAt": "2027-01-02",
+      "editorialNote": "작성 주체: 디픽넷 (DPick) 에디터 · 기준일: 2027-01-02 · 사진: AI 생성 연출 이미지(AI 연출 이미지 라벨 병기) · 제휴 링크 없음",
+      "imageStatus": "ai-v2-linked (편당 2장 · WebP 1344×756 q82 · EXIF 0 · RGB 불투명 · 육안 검수 통과 · 고정 핀 jsDelivr 연결 · 스테이징 전용)",
+      "handoff": "2027-01-02 겨울 제철 집밥·국물 레시피 3편 (v2 사진 6장)",
+      "revision": "v1 (2027-01-02) — 2027 새 편집 표준 + 사진 기준 v2 적용 겨울 제철 레시피 18호(시래기된장국). 농촌진흥청 농사로 향토음식 배합(무청 100g·멸치 12g·물 1.6L·된장 3⅓큰술)을 2인분으로 환산해 1인·2인·4인 계량표로 정리. 공식 1차 출처 5건 HTTP 200, v2 음식 클로즈업 이미지 2장 생성·육안 검수 후 고정 핀 jsDelivr 연결, 라이브 articles.json·dpick-assets 데이터와 메뉴·주재료 중복 0건. 스테이징 전용, data/manifest.json 무변경."
+    },
+    {
+      "id": "dpick-recipe-20270102-19-agwi-jjim",
+      "series": "디픽넷 레시피",
+      "recipeNumber": 19,
+      "kind": "recipe",
+      "badge": "디픽레시피",
+      "author": "디픽넷 (DPick) 에디터",
+      "byline": "디픽넷 (DPick) 에디터",
+      "title": "아귀찜 황금레시피 — 아귀 300g·콩나물 250g·고춧가루 2T로 30분, 살 안 부서지게 찌는 법",
+      "summary": "손질한 생아귀 300g과 콩나물 250g, 고춧가루 2T로 2인분을 만드는 아귀찜 레시피다. 콩나물을 깔고 아귀와 대파를 얹어 육수 150ml를 붓고 뚜껑을 덮어 센 불에서 8~10분 찐 뒤, 고춧가루·간장·마늘 양념과 감자전분 2T를 넣어 30초 뜸을 들인다. 아귀는 12~2월이 제철이며, 농촌진흥청 농사로의 부산아귀찜 배합을 2인분으로 환산했다.",
+      "points": [
+        "2인분 · 준비 14분 + 조리 12~14분(총 26~28분) · 난이도 보통",
+        "주재료: 손질한 생아귀 300g, 콩나물 250g, 미나리 30g, 대파 25g, 육수 150ml",
+        "양념 비율: 고춧가루 2T : 간장 1T : 다진 마늘 1T : 설탕 ½t : 들깻가루 ½t : 감자전분 2T (아귀 300g 기준)",
+        "조리 흐름: 아귀 5cm 토막·점액 제거 → 콩나물·미나리·대파 손질 → 육수에 콩나물·아귀·대파 얹고 뚜껑 덮어 센 불 8~10분 → 양념·감자전분 30초 뜸 → 미나리·참기름·깨소금",
+        "실패 방지 3줄: ① 아귀는 5cm로 크게 토막 내 10분만 찌기 ② 감자전분은 물에 풀어 뿌리듯 넣기 ③ 간장은 아귀가 익은 뒤 넣고 소금으로 보정",
+        "1인분은 절반(아귀 150g·콩나물 125g·고춧가루 1T), 4인분은 두 배(아귀 600g·콩나물 500g·고춧가루 4T)",
+        "남은 아귀찜은 속을 펴서 1시간 안에 식혀 냉장 하루 안에, 남은 양념은 볶음밥에 활용"
+      ],
+      "recipeMeta": {
+        "servings": "2인분 (아귀 300g·콩나물 250g 기준)",
+        "prepTimeMinutes": 14,
+        "cookTimeMinutes": 14,
+        "totalTimeMinutes": 28,
+        "totalTimeText": "약 26~28분 (손질·양념 14분 + 조리 12~14분)",
+        "difficulty": "보통",
+        "spiciness": "보통 (고춧가루 2T 기준, 청양고추를 넣으면 더 매콤)",
+        "mainIngredient": "손질한 생아귀 300g + 콩나물 250g",
+        "cookingTool": "넓은 냄비 또는 전골냄비(24~26cm), 가스레인지·인덕션",
+        "estimatedKcalPerServing": "약 150~220 kcal (1인분 기준, 식품안전나라 간장아귀찜 영양성분 100.5kcal와 아귀·콩나물·양념 배합으로 환산한 참고용 추정치)",
+        "measureNote": "1T = 밥숟가락 가득 1스푼(약 15ml), 1t = 작은술(약 5ml). g·ml 환산은 가정용 기준의 참고값입니다."
+      },
+      "ingredients": {
+        "main": [
+          {
+            "name": "손질한 생아귀(아귀살)",
+            "amount": "300g",
+            "metric": "5cm 크기 토막",
+            "note": "내장을 정리한 아귀살. 냉동 아귀는 찬물에 30분 해동"
+          },
+          {
+            "name": "콩나물",
+            "amount": "250g",
+            "metric": "머리·뿌리를 다듬어",
+            "note": "냄비 바닥에 깔아 아귀가 눌어붙지 않게 함"
+          },
+          {
+            "name": "미나리",
+            "amount": "30g",
+            "metric": "5cm 길이",
+            "note": "마지막에 고명으로 얹기"
+          },
+          {
+            "name": "대파",
+            "amount": "25g",
+            "metric": "약 ¾뿌리, 큼직하게 어슷썰기",
+            "note": "아귀와 함께 얹어 익히기"
+          },
+          {
+            "name": "육수",
+            "amount": "150ml",
+            "metric": "종이컵 ¾컵",
+            "note": "멸치·다시마 육수 또는 물 150ml"
+          }
+        ],
+        "sub": [
+          {
+            "name": "고춧가루",
+            "amount": "2T",
+            "metric": "약 12g",
+            "note": "매운맛 조절"
+          },
+          {
+            "name": "다진 마늘",
+            "amount": "1T",
+            "metric": "약 12g",
+            "note": "양념장"
+          },
+          {
+            "name": "간장",
+            "amount": "1T",
+            "metric": "약 15g",
+            "note": "아귀가 익은 뒤 넣기"
+          },
+          {
+            "name": "설탕",
+            "amount": "½t",
+            "metric": "약 2g",
+            "note": "단맛을 살짝 더함"
+          },
+          {
+            "name": "들깻가루",
+            "amount": "½t",
+            "metric": "약 2g",
+            "note": "고소한 향"
+          },
+          {
+            "name": "감자전분",
+            "amount": "2T",
+            "metric": "약 12g, 물 4T에 풀어 쓰기",
+            "note": "양념을 재료에 엉기게 함"
+          },
+          {
+            "name": "참기름",
+            "amount": "1T",
+            "metric": "약 6g",
+            "note": "마무리 향"
+          },
+          {
+            "name": "깨소금",
+            "amount": "1t",
+            "metric": "약 4g",
+            "note": "마무리 고명"
+          },
+          {
+            "name": "식용유",
+            "amount": "1T",
+            "metric": "약 6g",
+            "note": "냄비에 두르기"
+          },
+          {
+            "name": "후춧가루",
+            "amount": "약간",
+            "metric": "-",
+            "note": "양념장"
+          },
+          {
+            "name": "소금",
+            "amount": "약간",
+            "metric": "-",
+            "note": "마지막 간 보정"
+          }
+        ],
+        "substitutions": [
+          {
+            "from": "생아귀 300g",
+            "to": "건아귀(말린 아귀) 60g",
+            "note": "농사로 마산아귀찜은 말린 아귀 100g을 5시간 이상 불려 쓰는 배합. 건아귀는 불린 뒤 3cm로 썰어 된장물에 먼저 익힘"
+          },
+          {
+            "from": "육수 150ml",
+            "to": "미더덕·새우살·홍합 등 해물 추가",
+            "note": "부산아귀찜 원문에는 미더덕 100g·새우살 50g·홍합 50g·아귀간 50g이 들어감. 없는 재료는 빼고 육수만으로도 충분"
+          },
+          {
+            "from": "감자전분 2T",
+            "to": "찹쌀가루 2T",
+            "note": "마산아귀찜은 찹쌀가루 2T로 걸쭉하게 만들며 쫀득한 맛이 더해짐"
+          },
+          {
+            "from": "고춧가루 2T",
+            "to": "고춧가루 1T + 저염간장 1T",
+            "note": "덜 맵게 만들려면 식품안전나라 간장아귀찜처럼 고추장 대신 저염간장과 다시마물로 간을 잡음"
+          }
+        ]
+      },
+      "sauceTable": {
+        "title": "양념·전분 계량표 — 아귀찜 1인·2인·4인 배합 (농사로 부산아귀찜 배합을 2인분 기준으로 환산)",
+        "ratio": "고춧가루 2T : 간장 1T : 다진 마늘 1T : 설탕 ½t : 들깻가루 ½t : 감자전분 2T : 육수 150ml (아귀 300g·2인분 기준)",
+        "measureNote": "1T = 밥숟가락 가득 1스푼(약 15ml), 1t = 작은술(약 5ml). g·ml 환산은 가정용 기준의 참고값입니다.",
+        "columns": [
+          "재료",
+          "1인분",
+          "2인분(기준)",
+          "4인분"
+        ],
+        "rows": [
+          {
+            "ingredient": "손질한 생아귀",
+            "one": "150g",
+            "two": "300g",
+            "four": "600g",
+            "role": "주재료"
+          },
+          {
+            "ingredient": "콩나물",
+            "one": "125g",
+            "two": "250g",
+            "four": "500g",
+            "role": "바닥 깔기"
+          },
+          {
+            "ingredient": "미나리",
+            "one": "15g",
+            "two": "30g",
+            "four": "60g",
+            "role": "고명"
+          },
+          {
+            "ingredient": "대파",
+            "one": "12g",
+            "two": "25g",
+            "four": "50g",
+            "role": "향·단맛"
+          },
+          {
+            "ingredient": "육수",
+            "one": "75ml",
+            "two": "150ml",
+            "four": "300ml",
+            "role": "찌는 국물"
+          },
+          {
+            "ingredient": "고춧가루",
+            "one": "1T",
+            "two": "2T",
+            "four": "4T",
+            "role": "매운맛·색"
+          },
+          {
+            "ingredient": "간장",
+            "one": "½T",
+            "two": "1T",
+            "four": "2T",
+            "role": "간"
+          },
+          {
+            "ingredient": "다진 마늘",
+            "one": "½T",
+            "two": "1T",
+            "four": "2T",
+            "role": "향·감칠맛"
+          },
+          {
+            "ingredient": "설탕",
+            "one": "¼t",
+            "two": "½t",
+            "four": "1t",
+            "role": "단맛 완충"
+          },
+          {
+            "ingredient": "들깻가루",
+            "one": "¼t",
+            "two": "½t",
+            "four": "1t",
+            "role": "고소한 향"
+          },
+          {
+            "ingredient": "감자전분",
+            "one": "1T",
+            "two": "2T",
+            "four": "4T",
+            "role": "농도·엉김"
+          },
+          {
+            "ingredient": "참기름",
+            "one": "½T",
+            "two": "1T",
+            "four": "2T",
+            "role": "마무리 향"
+          },
+          {
+            "ingredient": "식용유",
+            "one": "½T",
+            "two": "1T",
+            "four": "2T",
+            "role": "냄비에 두르기"
+          },
+          {
+            "ingredient": "깨소금",
+            "one": "½t",
+            "two": "1t",
+            "four": "2t",
+            "role": "고명"
+          }
+        ],
+        "scalingNote": "농촌진흥청 부산아귀찜 원문은 아귀 550g·콩나물 500g·고춧가루 4큰술·감자전분 4큰술·육수 200mL·다진 마늘 2큰술·간장 2큰술·설탕 1작은술·들깻가루 1작은술 배합으로 이 표의 4인분과 거의 같습니다. 냄비가 작으면 2인분부터 만드세요.",
+        "finishNote": "간장은 아귀가 익은 뒤에 넣어야 짠맛이 도드라지지 않습니다. 소금은 맛을 본 뒤에만 조금씩 추가하세요."
+      },
+      "steps": [
+        {
+          "step": 1,
+          "title": "아귀 손질하기",
+          "time": "8분",
+          "heat": "-",
+          "water": "-",
+          "text": "손질한 생아귀 300g은 흐르는 물에 씻어 5cm 크기로 토막 낸다. 표면의 끈적한 점액은 굵은소금으로 문질러 씻고 물기를 뺀다.",
+          "tip": "아귀는 살이 흐물흐물해 너무 작게 자르면 익는 동안 부서집니다. 5cm 크기를 지키세요(농사로 원문). 칼등으로 점질물을 긁어내도 됩니다(수산물안전정보서비스)."
+        },
+        {
+          "step": 2,
+          "title": "콩나물·채소 준비",
+          "time": "4분",
+          "heat": "-",
+          "water": "-",
+          "text": "콩나물 250g은 머리와 뿌리를 다듬어 씻는다. 미나리 30g은 5cm 길이로, 대파 25g은 큼직하게 어슷썬다.",
+          "tip": "콩나물은 물기를 빼고 냄비 바닥에 깔아야 아귀가 눌어붙지 않습니다."
+        },
+        {
+          "step": 3,
+          "title": "양념장 만들기",
+          "time": "2분",
+          "heat": "-",
+          "water": "-",
+          "text": "고춧가루 2T, 다진 마늘 1T, 설탕 ½t, 들깻가루 ½t, 후춧가루 약간을 섞고 간장 1T와 참기름 ½T를 넣어 양념장을 만든다.",
+          "tip": "간장은 아귀가 익은 뒤 넣어도 됩니다. 미리 넣으면 고춧가루의 붉은빛이 살짝 죽습니다."
+        },
+        {
+          "step": 4,
+          "title": "뚜껑 덮고 센 불에서 찌기",
+          "time": "8~10분",
+          "heat": "센 불",
+          "water": "육수 150ml",
+          "text": "넓은 냄비에 식용유 1T를 두르고 육수 150ml를 붓는다. 콩나물 250g, 아귀 300g, 대파 25g 순서로 얹고 뚜껑을 덮어 센 불에서 8~10분 찐다.",
+          "tip": "농사로 부산아귀찜은 끓는 육수에 아귀와 콩나물을 넣고 뚜껑을 덮어 센 불에서 10분 정도 익힙니다."
+        },
+        {
+          "step": 5,
+          "title": "양념·전분 넣고 30초 뜸",
+          "time": "2분",
+          "heat": "중불 → 약불",
+          "water": "-",
+          "text": "중불로 줄이고 양념장을 넣어 골고루 섞는다. 감자전분 2T를 물 4T에 풀어 뿌리듯 넣고 30초 뚜껑을 덮어 뜸을 들인 뒤 미나리 30g, 참기름 ½T, 깨소금 1t를 올린다.",
+          "tip": "감자전분은 물에 풀어 넣으면 뭉치지 않고 양념이 재료에 고루 엉겨 붙습니다."
+        }
+      ],
+      "tips": [
+        {
+          "title": "아귀는 12~2월이 제철",
+          "text": "수산물안전정보서비스는 아귀의 산란기를 4~8월, 제철을 한겨울인 12~2월로 안내합니다. 살이 단단하고 몸 빛이 검으며 냄새가 나지 않는 것을 고르세요."
+        },
+        {
+          "title": "아귀는 5cm 크기로 크게 토막",
+          "text": "살이 흐물흐물해 작게 자르면 익는 동안 부서집니다. 5cm 크기를 지키고 뚜껑을 덮어 센 불에서 8~10분만 찌세요."
+        },
+        {
+          "title": "콩나물은 바닥에 깔고 뚜껑 덮어 10분",
+          "text": "콩나물이 받침이 되어 아귀가 눌어붙지 않고, 아귀 즙이 콩나물에 배어 국물이 시원해집니다."
+        },
+        {
+          "title": "감자전분으로 국물을 걸쭉하게",
+          "text": "전분 2T를 물 4T에 풀어 뿌리듯 넣고 30초만 뜸을 들이면 양념이 아귀와 콩나물에 고루 엉겨 붙습니다."
+        },
+        {
+          "title": "덜 맵게는 저염간장으로",
+          "text": "고춧가루를 1T로 줄이고 식품안전나라 간장아귀찜처럼 저염간장과 다시마물로 간을 내면 맵기와 짠맛을 함께 줄일 수 있습니다."
+        },
+        {
+          "title": "건아귀로 하려면 5시간 불리기",
+          "text": "농사로 마산아귀찜은 말린 아귀 100g을 찬물에 5시간 정도 불려 된장물에 넣고 콩나물·대파와 함께 찌는 방법을 안내합니다."
+        }
+      ],
+      "faq": [
+        {
+          "q": "남은 아귀찜은 어떻게 보관하나요?",
+          "a": "먹다 남은 것은 속을 펼쳐 1시간 안에 식힌 뒤 밀폐해 냉장 보관하고 하루 안에 드세요. 데울 때는 물 2~3T를 넣고 중불에서 3~4분 끓이면 양념이 타지 않습니다. 콩나물은 다시 데우면 숨이 죽으니 먼저 먹는 편이 좋습니다."
+        },
+        {
+          "q": "남은 양념과 국물은 응용할 수 있나요?",
+          "a": "남은 양념·국물 3~4T에 밥 1공기, 참기름 1t, 김가루를 넣고 센 불에서 2분 볶으면 아귀찜 볶음밥이 됩니다. 국물이 짜니 간은 볶은 뒤 맛을 보고 맞추세요."
+        },
+        {
+          "q": "매운맛을 줄이려면 어떻게 하나요?",
+          "a": "고춧가루를 1T로 줄이고 식품안전나라 간장아귀찜처럼 저염간장과 다시마물로 간을 내면 덜 맵고 짠맛도 줄어듭니다. 청양고추를 빼고 홍고추만 어슷썰어 올려도 색과 향이 살아납니다."
+        }
+      ],
+      "image": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@6a4e00f9c3f40b4e7c235b28d03c065dda594344/assets/img/articles/20270102-recipe-agwi-jjim-1.webp",
+      "images": [
+        {
+          "slot": 1,
+          "role": "hero",
+          "stage": "완성 컷 (Hero) — 김 오르는 아귀찜",
+          "file": "20270102-recipe-agwi-jjim-1.webp",
+          "suggestedCdnFile": "20270102-recipe-agwi-jjim-1.webp",
+          "prompt": "Extreme close-up of spicy Korean braised monkfish (agwi-jjim) heaped in a plain round black earthenware braising dish, no handles in frame, smooth plain rim with no lettering or embossing: chunky pieces of firm white monkfish coated in glossy deep-red chili sauce, a tall mound of crisp white bean sprouts, fresh green minari water dropwort and thick scallion slices piled on top, toasted sesame seeds and a dusting of perilla seed powder, thick steam rising from the hot dish and glowing in warm window backlight, sauce bubbling at the edges. Dark wooden dining table, brass chopsticks resting beside a bowl of white rice softly blurred in the background, vivid red sauce against white bean sprouts and bright green herbs, glossy appetizing texture, cozy winter evening light. Photorealistic Korean home-cooking food photography, editorial food magazine quality, 50mm macro lens f/2.0, shallow depth of field, rich natural texture, warm golden backlight, cozy Korean winter home kitchen mood, 16:9 horizontal composition, no people, no faces, no hands, no fingers, no text, no letters, no hangul, no numbers, no logos, no brand marks, no watermark, no packaging, no signage.",
+          "negativePrompt": "people, faces, hands, fingers, human figures, text, letters, hangul, numbers, logos, brand marks, watermarks, signage, packaging, labels, embossed lettering, cartoon, illustration, 3D render, plastic food, blurry, low quality",
+          "alt": "뚝배기에 수북이 담겨 김이 오르는 아귀찜 — 붉은 고춧가루 양념에 코팅된 아귀살과 콩나물, 미나리·대파·깨소금을 올린 완성 접시 (AI 연출 이미지)",
+          "caption": "콩나물을 깔고 아귀를 얹어 뚜껑 덮어 10분 찐 뒤 양념·감자전분 2T로 30초 뜸을 들인 아귀찜 — 미나리와 깨소금을 올려 냅니다. (AI 생성 연출 이미지)",
+          "format": "webp",
+          "aspectRatio": "16:9",
+          "width": 1344,
+          "height": 756,
+          "quality": 82,
+          "bytes": 129656,
+          "sha256": "d86940a35170e9932c262b68a1c7a665b3acebc9120f7c4f4ec6748e968ade89",
+          "src": "/assets/img/articles/20270102-recipe-agwi-jjim-1.webp",
+          "repoPath": "assets/img/articles/20270102-recipe-agwi-jjim-1.webp",
+          "cdnUrlPinned": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@6a4e00f9c3f40b4e7c235b28d03c065dda594344/assets/img/articles/20270102-recipe-agwi-jjim-1.webp",
+          "cdnUrlMain": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/articles/20270102-recipe-agwi-jjim-1.webp"
+        },
+        {
+          "slot": 2,
+          "role": "body",
+          "stage": "조리 중 컷 — 양념장·감자전분 붓는 장면",
+          "file": "20270102-recipe-agwi-jjim-2.webp",
+          "suggestedCdnFile": "20270102-recipe-agwi-jjim-2.webp",
+          "prompt": "Close-up of a wide shallow black pot on a Korean home stove while making spicy braised monkfish: fresh white monkfish chunks and trimmed white bean sprouts arranged in the pot, a thick glossy red chili sauce and pale potato starch slurry being ladled over with a wooden ladle, steam curling into warm golden backlight, gentle bubbles rising at the edge of the sauce. On the counter beside the stove, a plate of fresh green minari and sliced scallions, small ceramic bowls of red chili powder and crushed garlic, warm cozy kitchen glow at dusk, rich red and white contrast. Photorealistic Korean home-cooking food photography, editorial food magazine quality, 50mm macro lens f/2.0, shallow depth of field, rich natural texture, warm golden backlight, cozy Korean winter home kitchen mood, 16:9 horizontal composition, no people, no faces, no hands, no fingers, no text, no letters, no hangul, no numbers, no logos, no brand marks, no watermark, no packaging, no signage.",
+          "negativePrompt": "people, faces, hands, fingers, human figures, text, letters, hangul, numbers, logos, brand marks, watermarks, signage, packaging, labels, embossed lettering, cartoon, illustration, 3D render, plastic food, blurry, low quality",
+          "alt": "넓은 냄비에 콩나물과 아귀를 얹고 붉은 양념과 감자전분물을 부어 끓이는 아귀찜 조리 장면 — 창가 역광 속 김 오르는 냄비 (AI 연출 이미지)",
+          "caption": "육수 150ml에 콩나물·아귀·대파를 순서대로 얹고 양념장과 감자전분물을 넣는 단계 — 센 불에서 뚜껑을 덮어 8~10분 찌면 살이 부드럽게 익습니다. (AI 생성 연출 이미지)",
+          "format": "webp",
+          "aspectRatio": "16:9",
+          "width": 1344,
+          "height": 756,
+          "quality": 82,
+          "bytes": 110166,
+          "sha256": "d5b3f3002a02859749bb41170834ba02bcf4c340ecf2e5fd6c05a45931165a35",
+          "src": "/assets/img/articles/20270102-recipe-agwi-jjim-2.webp",
+          "repoPath": "assets/img/articles/20270102-recipe-agwi-jjim-2.webp",
+          "cdnUrlPinned": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@6a4e00f9c3f40b4e7c235b28d03c065dda594344/assets/img/articles/20270102-recipe-agwi-jjim-2.webp",
+          "cdnUrlMain": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/articles/20270102-recipe-agwi-jjim-2.webp"
+        }
+      ],
+      "imageAlt": [
+        "뚝배기에 수북이 담겨 김이 오르는 아귀찜 — 붉은 고춧가루 양념에 코팅된 아귀살과 콩나물, 미나리·대파·깨소금을 올린 완성 접시 (AI 연출 이미지)",
+        "넓은 냄비에 콩나물과 아귀를 얹고 붉은 양념과 감자전분물을 부어 끓이는 아귀찜 조리 장면 — 창가 역광 속 김 오르는 냄비 (AI 연출 이미지)"
+      ],
+      "imageCaption": [
+        "콩나물을 깔고 아귀를 얹어 뚜껑 덮어 10분 찐 뒤 양념·감자전분 2T로 30초 뜸을 들인 아귀찜 — 미나리와 깨소금을 올려 냅니다. (AI 생성 연출 이미지)",
+        "육수 150ml에 콩나물·아귀·대파를 순서대로 얹고 양념장과 감자전분물을 넣는 단계 — 센 불에서 뚜껑을 덮어 8~10분 찌면 살이 부드럽게 익습니다. (AI 생성 연출 이미지)"
+      ],
+      "cautions": [
+        "계량 기준: 밥숟가락 1T = 약 15ml, 작은술 1t = 약 5ml입니다. g·ml 환산과 열량은 가정용 기준의 참고값이며 숟가락 모양·재료 크기·브랜드에 따라 달라질 수 있습니다.",
+        "이 레시피는 손질한 생아귀 300g·콩나물 250g·2인분 기준입니다. 아귀 크기와 냄비 지름, 불 세기에 따라 육수 양과 조리 시간을 조절하세요.",
+        "아귀는 중심까지 충분히 익혀 드세요. 아귀 특유의 단단한 턱뼈와 가시가 있으니 먹을 때 주의하세요.",
+        "고춧가루·간장으로 나트륨이 높아질 수 있으니 국물 섭취량을 조절하고, 혈압 관리가 필요하면 고춧가루와 간장 양을 줄여 싱겁게 맞추세요.",
+        "알레르기: 어류(아귀), 대두·밀(간장·들깻가루 제품에 따라), 참깨, 조개류(육수에 따라) 성분이 들어 있을 수 있으니 제품 표시를 확인하세요.",
+        "뜨거운 냄비와 김에 데지 않도록 뚜껑을 열 때 주의하고, 남은 음식은 1시간 안에 식혀 냉장 보관해 하루 안에 드세요.",
+        "이 레시피는 디픽넷이 농촌진흥청 농사로 등 1차 공식 자료를 참고해 자체 조리 기준으로 정리한 안내이며, 특정 브랜드·제품의 구매를 권유하지 않습니다."
+      ],
+      "sources": [
+        {
+          "organization": "농촌진흥청 농사로",
+          "title": "부산아귀찜(생아귀찜, 아구찜, 해물생아귀찜) — 향토음식",
+          "url": "https://www.nongsaro.go.kr/portal/ps/psr/psrc/fdNmDtl.ps?cntntsNo=91604&menuId=PS03933",
+          "publishedDate": null,
+          "checkedAtKst": "2027-01-02 20:40~21:10 KST",
+          "usedFor": "아귀 550g·콩나물 500g·미나리 50g·대파 50g·고춧가루 4큰술·감자전분 4큰술·육수 200mL·다진 마늘 2큰술·간장 2큰술·들깻가루 1작은술·설탕 1작은술 배합과 육수에 아귀·콩나물 넣어 뚜껑 덮어 센 불 10분→양념 섞고 전분 뿌려 30초 뜸→미나리·참기름·깨소금 마무리 순서"
+        },
+        {
+          "organization": "농촌진흥청 농사로",
+          "title": "마산아귀찜(건아귀찜, 아구찜) — 향토음식",
+          "url": "https://www.nongsaro.go.kr/portal/ps/psr/psrc/fdNmDtl.ps?cntntsNo=91603&menuId=PS03933",
+          "publishedDate": null,
+          "checkedAtKst": "2027-01-02 20:40~21:10 KST",
+          "usedFor": "말린 아귀 100g·콩나물 300g·된장 3큰술·고춧가루 3큰술·들깻가루 2큰술·찹쌀가루 2큰술 배합과 건아귀를 5시간 정도 물에 불리는 대체 조리법"
+        },
+        {
+          "organization": "수산물안전정보서비스(국립수산물품질관리원)",
+          "title": "12월 제철수산물 — 바다의 종합 영양제 '아귀'",
+          "url": "https://www.fsis.go.kr/front/contents/cmsView.do?cate_id=0301&cnts_id=19599",
+          "publishedDate": null,
+          "checkedAtKst": "2027-01-02 20:40~21:10 KST",
+          "usedFor": "산란기 4~8월·한겨울 12~2월이 제철, 구입요령(살이 단단하고 몸 색이 검으며 냄새가 나지 않는 것), 손질(칼등으로 체표 점질물 제거), 생아귀찜 조리법"
+        },
+        {
+          "organization": "식품안전나라(식품의약품안전처)",
+          "title": "간장아귀찜 — 저염 조리법",
+          "url": "https://www.foodsafetykorea.go.kr/portal/cookrcp/cookrcpInfoDtl.do?menu_grp=MENU_NEW03&menu_no=3608&rcp_seq=240",
+          "publishedDate": null,
+          "checkedAtKst": "2027-01-02 20:40~21:10 KST",
+          "usedFor": "고추장 대신 저염간장·다시마물로 간을 낮춘 조리법과 영양성분(100.5kcal, 단백질 15.1g) 참고"
+        }
+      ],
+      "body": [
+        {
+          "h": "아귀찜, 겨울 아귀를 콩나물 위에 얹고 뚜껑 덮어 10분",
+          "p": "겨울 찬바람이 불면 생각나는 매콤한 찜이 아귀찜이다. 아귀는 한겨울인 12~2월이 제철로, 수산물안전정보서비스는 아귀를 '바다의 종합 영양제'라고 소개한다.\n\n아귀찜은 살이 흐물흐물해서 불 조절이 관건이다. 콩나물을 바닥에 깔고 아귀를 얹어 뚜껑을 덮어 센 불에서 10분, 감자전분으로 양념을 엉기게 하면 살이 부서지지 않는다.\n\n농촌진흥청 농사로의 부산아귀찜 조리법을 2인분으로 환산하고, 집에서 구하기 어려운 내장·미더덕·새우살·홍합은 빼고 정리했다.\n\n아귀는 지방이 적고 담백한 흰살 생선이다. 겨울철 살이 올라 담백한 맛이 좋아 집밥 찜으로 알맞다.\n\n부산아귀찜은 1970년대부터 부산에서 생아귀에 채소를 얹어 찜으로 만들기 시작한 향토음식이다(농사로).\n\n마산아귀찜은 겨울 바람에 말린 아귀로 만드는 반면, 부산식은 생아귀로 만든다. 이 레시피는 집에서 하기 쉬운 생아귀를 쓴다."
+        },
+        {
+          "h": "재료와 계량 — 2인분(아귀 300g·콩나물 250g) 기준",
+          "p": "아귀 300g, 콩나물 250g, 미나리 30g, 대파 25g, 육수 150ml가 기본이다. 양념은 고춧가루 2T, 간장 1T, 다진 마늘 1T, 설탕 ½t, 들깻가루 ½t, 감자전분 2T다.\n\n손질된 아귀살을 쓰면 준비 시간이 10분 더 빨라진다.\n\n부산아귀찜 원문에는 아귀내장 50g, 삶은 아귀간 50g, 미더덕 100g, 새우살 50g, 홍합 50g도 들어간다. 구하기 어려운 재료라 생략했다.\n\n완성 후 남는 양념국물은 밥과 비벼도 좋다."
+        },
+        {
+          "h": "양념 비율 — 고춧가루 2T : 간장 1T : 마늘 1T : 전분 2T",
+          "p": "부산아귀찜 원문은 고춧가루 4큰술·간장 2큰술·다진 마늘 2큰술·감자전분 4큰술·육수 200mL를 쓴다.\n\n이를 4인분 기준으로 보고 2인분은 절반으로 줄였다. 설탕과 들깻가루는 각각 ½t만 넣어 단맛과 고소함을 살짝 더한다.\n\n고춧가루는 굵은 것보다 고운 것을 쓰면 양념이 매끈하게 코팅된다."
+        },
+        {
+          "h": "단계별 만드는 법 — 준비 14분 + 조리 12~14분",
+          "p": "① 아귀 300g은 5cm로 토막 내고 끈적한 점액을 씻어 물기를 뺀다.\n\n② 콩나물 250g은 거두절미하고, 미나리 30g은 5cm, 대파 25g은 큼직하게 어슷썬다.\n\n③ 고춧가루 2T·마늘 1T·설탕 ½t·들깻가루 ½t·후춧가루로 양념장을 만든다.\n\n④ 냄비에 식용유 1T와 육수 150ml를 붓고 콩나물→아귀→대파 순으로 얹어 뚜껑을 덮고 센 불에서 8~10분 찐다.\n\n⑤ 양념장을 넣어 섞고 감자전분 2T를 물 4T에 풀어 뿌리듯 넣은 뒤 30초 뜸을 들이고 미나리·참기름·깨소금으로 마무리한다.\n\n아귀를 냄비에 넣기 전에 콩나물을 깔면 아귀가 바닥에 눌어붙지 않고 즙이 콩나물로 스며든다.\n\n센 불에서 8~10분을 넘기면 아귀 살이 풀어지므로, 뚜껑을 열어 살이 하얗게 익은 것을 확인하고 바로 양념 단계로 넘어간다."
+        },
+        {
+          "h": "실패 방지 체크리스트 3줄",
+          "p": "① 아귀는 5cm로 크게 토막 내고 10분만 쪄야 살이 부서지지 않는다.\n\n② 감자전분 2T는 물 4T에 풀어 뿌리듯 넣어야 덩어리가 생기지 않는다.\n\n③ 간장은 아귀가 익은 뒤에 넣고, 싱거우면 소금으로만 보정한다.\n\n감자전분을 그대로 넣으면 덩어리가 된다. 물 4T에 미리 풀어 두면 양념 국물이 고루 걸쭉해진다.\n\n간장은 아귀가 익은 뒤에 넣어야 짠맛이 도드라지지 않는다. 소금은 맛을 본 뒤에만 조금씩 더한다.\n\n콩나물은 250g을 넉넉히 깔아야 냄비 바닥에 양념이 눌어붙지 않고, 아귀에서 나온 국물을 모두 흡수해 아삭한 맛을 살린다."
+        },
+        {
+          "h": "보관·응용 자주 묻는 질문 3가지 — 보관·볶음밥·덜 맵게",
+          "p": "Q. 남은 아귀찜은 어떻게 보관하나요? A. 속을 펴서 1시간 안에 식혀 냉장 보관하고 하루 안에 드세요.\n\nQ. 남은 양념과 국물은 응용할 수 있나요? A. 밥 1공기·참기름 1t·김가루와 함께 2분 볶으면 아귀찜 볶음밥이 됩니다.\n\nQ. 매운맛을 줄이려면 어떻게 하나요? A. 고춧가루를 1T로 줄이고 저염간장과 다시마물로 간을 내면 됩니다."
+        },
+        {
+          "h": "한 끼 영양과 알레르기 — 국물 섭취량으로 나트륨 조절",
+          "p": "아귀는 지방이 적고 단백질이 많은 흰살 생선이다. 식품안전나라 간장아귀찜의 영양성분은 100.5kcal이다.\n\n다만 고춧가루·간장·깨소금이 들어가 국물의 나트륨이 높을 수 있다. 국물은 적게 먹고 콩나물과 아귀 살 위주로 드시길 권한다.\n\n어류와 대두, 참깨 알레르기가 있으면 제품 표시를 확인한다. 아귀를 냉동했다면 찬물에 30분 해동해 살이 으스러지지 않게 쓴다."
+        }
+      ],
+      "disclosure": "이 레시피는 디픽넷이 농촌진흥청 농사로 등 1차 공식 자료를 참고해 자체 조리 기준으로 정리한 요리 안내입니다. 아귀의 크기와 신선도, 냄비 두께와 불 세기에 따라 결과가 달라질 수 있습니다. 아귀는 중심까지 충분히 익혀 드시고, 남은 음식은 보관 기간을 지켜 주세요. 이 글에는 제휴 링크가 포함되지 않습니다.",
+      "readMinutes": 5,
+      "publishedAt": "2027-01-02T12:20:00Z",
+      "keywords": [
+        "아귀찜 황금레시피",
+        "아귀찜 레시피",
+        "생아귀찜",
+        "아구찜",
+        "아귀찜 양념 비율",
+        "겨울 아귀 제철",
+        "부산아귀찜",
+        "아귀찜 감자전분",
+        "아귀찜 칼로리",
+        "남은 아귀찜 보관"
+      ],
+      "imagesMain": [
+        "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/articles/20270102-recipe-agwi-jjim-1.webp",
+        "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/articles/20270102-recipe-agwi-jjim-2.webp"
+      ],
+      "imageCaptionMain": [
+        "콩나물을 깔고 아귀를 얹어 뚜껑 덮어 10분 찐 뒤 양념·감자전분 2T로 30초 뜸을 들인 아귀찜 — 미나리와 깨소금을 올려 냅니다. (AI 생성 연출 이미지)",
+        "육수 150ml에 콩나물·아귀·대파를 순서대로 얹고 양념장과 감자전분물을 넣는 단계 — 센 불에서 뚜껑을 덮어 8~10분 찌면 살이 부드럽게 익습니다. (AI 생성 연출 이미지)"
+      ],
+      "imageMeta": [
+        {
+          "url": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@6a4e00f9c3f40b4e7c235b28d03c065dda594344/assets/img/articles/20270102-recipe-agwi-jjim-1.webp",
+          "urlMain": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/articles/20270102-recipe-agwi-jjim-1.webp",
+          "path": "assets/img/articles/20270102-recipe-agwi-jjim-1.webp",
+          "alt": "뚝배기에 수북이 담겨 김이 오르는 아귀찜 — 붉은 고춧가루 양념에 코팅된 아귀살과 콩나물, 미나리·대파·깨소금을 올린 완성 접시 (AI 연출 이미지)",
+          "caption": "콩나물을 깔고 아귀를 얹어 뚜껑 덮어 10분 찐 뒤 양념·감자전분 2T로 30초 뜸을 들인 아귀찜 — 미나리와 깨소금을 올려 냅니다. (AI 생성 연출 이미지)",
+          "label": "AI 연출 이미지"
+        },
+        {
+          "url": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@6a4e00f9c3f40b4e7c235b28d03c065dda594344/assets/img/articles/20270102-recipe-agwi-jjim-2.webp",
+          "urlMain": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/articles/20270102-recipe-agwi-jjim-2.webp",
+          "path": "assets/img/articles/20270102-recipe-agwi-jjim-2.webp",
+          "alt": "넓은 냄비에 콩나물과 아귀를 얹고 붉은 양념과 감자전분물을 부어 끓이는 아귀찜 조리 장면 — 창가 역광 속 김 오르는 냄비 (AI 연출 이미지)",
+          "caption": "육수 150ml에 콩나물·아귀·대파를 순서대로 얹고 양념장과 감자전분물을 넣는 단계 — 센 불에서 뚜껑을 덮어 8~10분 찌면 살이 부드럽게 익습니다. (AI 생성 연출 이미지)",
+          "label": "AI 연출 이미지"
+        }
+      ],
+      "imageNotice": "본 이미지는 이해를 돕기 위한 AI 생성 연출 이미지입니다.",
+      "aiImageNotice": "본문 사진은 AI 생성 연출 이미지이며 실제 조리 결과·그릇·장소와 다를 수 있습니다.",
+      "imageLabel": "AI 연출 이미지",
+      "photoStandard": "2027-01-02-v2",
+      "photoV2Images": [
+        {
+          "slot": 1,
+          "path": "assets/img/articles/20270102-recipe-agwi-jjim-1.webp",
+          "url": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@6a4e00f9c3f40b4e7c235b28d03c065dda594344/assets/img/articles/20270102-recipe-agwi-jjim-1.webp",
+          "urlMain": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/articles/20270102-recipe-agwi-jjim-1.webp",
+          "width": 1344,
+          "height": 756,
+          "format": "webp",
+          "quality": 82,
+          "bytes": 129656,
+          "sha256": "d86940a35170e9932c262b68a1c7a665b3acebc9120f7c4f4ec6748e968ade89",
+          "alt": "뚝배기에 수북이 담겨 김이 오르는 아귀찜 — 붉은 고춧가루 양념에 코팅된 아귀살과 콩나물, 미나리·대파·깨소금을 올린 완성 접시 (AI 연출 이미지)",
+          "sceneKo": "김 오르는 붉은 아귀찜 한 상, 콩나물·미나리·깨소금",
+          "imageCommitSha": "6a4e00f9c3f40b4e7c235b28d03c065dda594344"
+        },
+        {
+          "slot": 2,
+          "path": "assets/img/articles/20270102-recipe-agwi-jjim-2.webp",
+          "url": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@6a4e00f9c3f40b4e7c235b28d03c065dda594344/assets/img/articles/20270102-recipe-agwi-jjim-2.webp",
+          "urlMain": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/articles/20270102-recipe-agwi-jjim-2.webp",
+          "width": 1344,
+          "height": 756,
+          "format": "webp",
+          "quality": 82,
+          "bytes": 110166,
+          "sha256": "d5b3f3002a02859749bb41170834ba02bcf4c340ecf2e5fd6c05a45931165a35",
+          "alt": "넓은 냄비에 콩나물과 아귀를 얹고 붉은 양념과 감자전분물을 부어 끓이는 아귀찜 조리 장면 — 창가 역광 속 김 오르는 냄비 (AI 연출 이미지)",
+          "sceneKo": "냄비에 양념장 붓는 아귀찜 조리, 콩나물·아귀살·창가 역광",
+          "imageCommitSha": "6a4e00f9c3f40b4e7c235b28d03c065dda594344"
+        }
+      ],
+      "museImageRequests": [
+        {
+          "slot": 1,
+          "role": "hero",
+          "placement": "대표 이미지(본문 최상단 히어로·카드 썸네일)",
+          "width": 1344,
+          "height": 756,
+          "ratio": "16:9",
+          "format": "WebP q82~85, RGB 불투명, EXIF 제거",
+          "suggestedPath": "assets/img/articles/20270102-recipe-agwi-jjim-1.webp",
+          "descriptionKo": "검은 둥근 뚝배기에 수북이 담겨 김이 오르는 아귀찜 클로즈업. 붉은 고춧가루 양념에 윤기 나게 코팅된 흰 아귀살, 산처럼 쌓인 콩나물, 미나리와 대파, 깨소금과 들깻가루가 어우러지고 창가 역광이 김을 비춘다.",
+          "promptEn": "Extreme close-up of spicy Korean braised monkfish (agwi-jjim) heaped in a plain round black earthenware braising dish, no handles in frame, smooth plain rim with no lettering or embossing: chunky pieces of firm white monkfish coated in glossy deep-red chili sauce, a tall mound of crisp white bean sprouts, fresh green minari water dropwort and thick scallion slices piled on top, toasted sesame seeds and a dusting of perilla seed powder, thick steam rising from the hot dish and glowing in warm window backlight, sauce bubbling at the edges. Dark wooden dining table, brass chopsticks resting beside a bowl of white rice softly blurred in the background, vivid red sauce against white bean sprouts and bright green herbs, glossy appetizing texture, cozy winter evening light. Photorealistic Korean home-cooking food photography, editorial food magazine quality, 50mm macro lens f/2.0, shallow depth of field, rich natural texture, warm golden backlight, cozy Korean winter home kitchen mood, 16:9 horizontal composition, no people, no faces, no hands, no fingers, no text, no letters, no hangul, no numbers, no logos, no brand marks, no watermark, no packaging, no signage.",
+          "negativePromptEn": "people, faces, hands, fingers, human figures, text, letters, hangul, numbers, logos, brand marks, watermarks, signage, packaging, labels, embossed lettering, cartoon, illustration, 3D render, plastic food, blurry, low quality",
+          "alt": "뚝배기에 수북이 담겨 김이 오르는 아귀찜 — 붉은 고춧가루 양념에 코팅된 아귀살과 콩나물, 미나리·대파·깨소금을 올린 완성 접시 (AI 연출 이미지)",
+          "caption": "콩나물을 깔고 아귀를 얹어 뚜껑 덮어 10분 찐 뒤 양념·감자전분 2T로 30초 뜸을 들인 아귀찜 — 미나리와 깨소금을 올려 냅니다. (AI 생성 연출 이미지)"
+        },
+        {
+          "slot": 2,
+          "role": "body",
+          "placement": "본문 조리 단계 섹션 상단",
+          "width": 1344,
+          "height": 756,
+          "ratio": "16:9",
+          "format": "WebP q82~85, RGB 불투명, EXIF 제거",
+          "suggestedPath": "assets/img/articles/20270102-recipe-agwi-jjim-2.webp",
+          "descriptionKo": "넓은 냄비에 콩나물과 흰 아귀살을 깔고 나무 국자로 붉은 양념장과 감자전분물을 부어 넣는 조리 클로즈업. 창가에서 들어오는 역광 속에 김이 오르고, 조리대에는 미나리·대파·고춧가루·다진 마늘 그릇이 놓여 있다.",
+          "promptEn": "Close-up of a wide shallow black pot on a Korean home stove while making spicy braised monkfish: fresh white monkfish chunks and trimmed white bean sprouts arranged in the pot, a thick glossy red chili sauce and pale potato starch slurry being ladled over with a wooden ladle, steam curling into warm golden backlight, gentle bubbles rising at the edge of the sauce. On the counter beside the stove, a plate of fresh green minari and sliced scallions, small ceramic bowls of red chili powder and crushed garlic, warm cozy kitchen glow at dusk, rich red and white contrast. Photorealistic Korean home-cooking food photography, editorial food magazine quality, 50mm macro lens f/2.0, shallow depth of field, rich natural texture, warm golden backlight, cozy Korean winter home kitchen mood, 16:9 horizontal composition, no people, no faces, no hands, no fingers, no text, no letters, no hangul, no numbers, no logos, no brand marks, no watermark, no packaging, no signage.",
+          "negativePromptEn": "people, faces, hands, fingers, human figures, text, letters, hangul, numbers, logos, brand marks, watermarks, signage, packaging, labels, embossed lettering, cartoon, illustration, 3D render, plastic food, blurry, low quality",
+          "alt": "넓은 냄비에 콩나물과 아귀를 얹고 붉은 양념과 감자전분물을 부어 끓이는 아귀찜 조리 장면 — 창가 역광 속 김 오르는 냄비 (AI 연출 이미지)",
+          "caption": "육수 150ml에 콩나물·아귀·대파를 순서대로 얹고 양념장과 감자전분물을 넣는 단계 — 센 불에서 뚜껑을 덮어 8~10분 찌면 살이 부드럽게 익습니다. (AI 생성 연출 이미지)"
+        }
+      ],
+      "aiAssisted": true,
+      "aiAssistNote": "조리법은 농촌진흥청 농사로·수산물안전정보서비스·식품안전나라 등 1차 공공 자료를 참고해 디픽넷이 자체 기준으로 정리했습니다. 본문 사진은 AI 생성 연출 이미지입니다.",
+      "checkedAt": "2027-01-02",
+      "editorialNote": "작성 주체: 디픽넷 (DPick) 에디터 · 기준일: 2027-01-02 · 사진: AI 생성 연출 이미지(AI 연출 이미지 라벨 병기) · 제휴 링크 없음",
+      "imageStatus": "ai-v2-linked (편당 2장 · WebP 1344×756 q82 · EXIF 0 · RGB 불투명 · 육안 검수 통과 · 고정 핀 jsDelivr 연결 · 스테이징 전용)",
+      "handoff": "2027-01-02 겨울 제철 집밥·국물 레시피 3편 (v2 사진 6장)",
+      "revision": "v1 (2027-01-02) — 2027 새 편집 표준 + 사진 기준 v2 적용 겨울 제철 레시피 19호(아귀찜). 농촌진흥청 농사로 부산아귀찜 배합(아귀 550g·콩나물 500g·고춧가루 4큰술·감자전분 4큰술)을 2인분으로 환산해 1인·2인·4인 계량표로 정리. 공식 1차 출처 4건 HTTP 200, v2 음식 클로즈업 이미지 2장 생성·육안 검수 후 고정 핀 jsDelivr 연결, 라이브 articles.json·dpick-assets 데이터와 메뉴·주재료 중복 0건. 스테이징 전용, data/manifest.json 무변경."
+    },
+    {
+      "id": "dpick-recipe-20270102-20-goguma-matang",
+      "series": "디픽넷 레시피",
+      "recipeNumber": 20,
+      "kind": "recipe",
+      "badge": "디픽레시피",
+      "author": "디픽넷 (DPick) 에디터",
+      "byline": "디픽넷 (DPick) 에디터",
+      "title": "고구마 맛탕 황금레시피 — 고구마 300g·설탕 3T·포도씨유 3T로 20분, 눌어붙지 않고 윤기 나게 만드는 법",
+      "summary": "고구마 300g(중간 크기 2개)과 설탕 3T, 포도씨유 3T로 2인분을 만드는 고구마 맛탕 레시피다. 껍질을 벗긴 고구마를 한 입 크기로 썰어 프라이팬에 기름과 설탕을 넣고 뚜껑을 덮어 센 불에서 익히다 연기가 나면 뚜껑을 열고 약불에서 뒤집는다. 물엿 1T와 물 1T로 시럽을 입히고 견과류 1T를 뿌려 식히면 겉은 바삭하고 속은 촉촉한 겨울 간식이 된다.",
+      "points": [
+        "2인분 · 준비 8분 + 조리 10~12분(총 18~20분) · 난이도 쉬움",
+        "주재료: 고구마 300g(중간 크기 2개), 포도씨유(또는 식용유) 3T, 설탕 3T, 물엿 1T, 견과류 1T",
+        "비율: 고구마 300g : 설탕 3T : 포도씨유 3T : 물엿 1T : 물 1T (2인분 기준)",
+        "조리 흐름: 껍질 벗겨 한 입 크기로 썰기 → 찬물에 5분 담가 전분 빼기 → 팬에 기름·고구마·설탕 넣고 뚜껑 덮어 센 불 → 연기 나면 뚜껑 열고 약불에서 뒤집기 → 물엿 시럽 버무려 견과류",
+        "실패 방지 3줄: ① 고구마는 겹치지 않게 한 겹으로 깔기 ② 뚜껑을 연 뒤에는 약불에서만 뒤집기 ③ 시럽은 불을 끄기 직전에 버무리기",
+        "1인분은 절반(고구마 150g·설탕 1½T·기름 1½T), 4인분은 두 배(고구마 600g·설탕 6T·기름 6T)",
+        "식힌 맛탕은 밀폐해 실온 하루, 냉장 2~3일. 데울 때는 팬에 약불 1분"
+      ],
+      "recipeMeta": {
+        "servings": "2인분 (고구마 300g 기준)",
+        "prepTimeMinutes": 8,
+        "cookTimeMinutes": 11,
+        "totalTimeMinutes": 19,
+        "totalTimeText": "약 18~20분 (손질·전분 빼기 8분 + 조리 10~12분)",
+        "difficulty": "쉬움",
+        "spiciness": "없음",
+        "mainIngredient": "고구마 300g + 설탕 3T + 포도씨유 3T",
+        "cookingTool": "프라이팬(24~26cm, 뚜껑이 있는 것), 가스레인지·인덕션",
+        "estimatedKcalPerServing": "약 280~360 kcal (1인분 기준, 농식품올바로 고구마 생것 100g당 147kcal와 설탕·기름 배합으로 환산한 참고용 추정치)",
+        "measureNote": "1T = 밥숟가락 가득 1스푼(약 15ml), 1t = 작은술(약 5ml). g·ml 환산은 가정용 기준의 참고값입니다."
+      },
+      "ingredients": {
+        "main": [
+          {
+            "name": "고구마",
+            "amount": "300g",
+            "metric": "중간 크기 2개, 껍질을 벗겨 3cm 한 입 크기",
+            "note": "모양이 고르고 표면이 매끈하고 단단하며 흠집이 없는 것(농사로)"
+          },
+          {
+            "name": "포도씨유(또는 식용유)",
+            "amount": "3T",
+            "metric": "약 24g",
+            "note": "냄새가 진하지 않은 기름"
+          },
+          {
+            "name": "설탕",
+            "amount": "3T",
+            "metric": "약 36g",
+            "note": "흰 설탕 기준, 뚜껑 덮기 전에 골고루 뿌리기"
+          },
+          {
+            "name": "물엿",
+            "amount": "1T",
+            "metric": "약 15g",
+            "note": "윤기가 오래가게 함"
+          },
+          {
+            "name": "견과류(호두·아몬드 등)",
+            "amount": "1T",
+            "metric": "약 8g, 잘게 부순 것",
+            "note": "마무리 고명"
+          }
+        ],
+        "sub": [
+          {
+            "name": "물",
+            "amount": "1T",
+            "metric": "약 15ml",
+            "note": "물엿과 함께 시럽용"
+          },
+          {
+            "name": "통깨 또는 검은깨",
+            "amount": "1t",
+            "metric": "약 2g",
+            "note": "고명"
+          },
+          {
+            "name": "계피가루(선택)",
+            "amount": "약간",
+            "metric": "-",
+            "note": "취향껏"
+          },
+          {
+            "name": "소금",
+            "amount": "1꼬집",
+            "metric": "약 0.5g",
+            "note": "단맛을 둥글게"
+          }
+        ],
+        "substitutions": [
+          {
+            "from": "포도씨유 3T",
+            "to": "식용유 3T",
+            "note": "농촌진흥청 농영상은 포도씨유 2큰술·설탕 3큰술·고구마 중간 크기 2개를 기준으로 함"
+          },
+          {
+            "from": "설탕 3T",
+            "to": "설탕 2T + 물엿 2T",
+            "note": "전북 음식문화플라자의 고구마 맛탕은 설탕 2큰술·물엿 2큰술·식용유 3큰술로 시럽을 만듦. 덜 달게 하고 싶을 때"
+          },
+          {
+            "from": "프라이팬 조리",
+            "to": "전자레인지 5분 → 팬 굽기",
+            "note": "전북 음식문화플라자는 고구마에 랩을 씌워 전자레인지에서 5분 돌린 뒤 노릇하게 구워 시럽을 버무림. 시간을 줄이고 싶을 때"
+          },
+          {
+            "from": "견과류 1T",
+            "to": "통깨 1t",
+            "note": "견과류가 없으면 통깨·검은깨만으로도 고명이 됨"
+          }
+        ]
+      },
+      "sauceTable": {
+        "title": "계량표 — 고구마 맛탕 1인·2인·4인 배합 (농촌진흥청 농영상 배합을 2인분 기준으로 정리)",
+        "ratio": "고구마 300g : 설탕 3T : 포도씨유 3T : 물엿 1T : 물 1T : 견과류 1T (2인분 기준)",
+        "measureNote": "1T = 밥숟가락 가득 1스푼(약 15ml), 1t = 작은술(약 5ml). g·ml 환산은 가정용 기준의 참고값입니다.",
+        "columns": [
+          "재료",
+          "1인분",
+          "2인분(기준)",
+          "4인분"
+        ],
+        "rows": [
+          {
+            "ingredient": "고구마(껍질 벗긴 것)",
+            "one": "150g",
+            "two": "300g",
+            "four": "600g",
+            "role": "주재료"
+          },
+          {
+            "ingredient": "포도씨유(또는 식용유)",
+            "one": "1½T",
+            "two": "3T",
+            "four": "6T",
+            "role": "튀김 대용 기름"
+          },
+          {
+            "ingredient": "설탕",
+            "one": "1½T",
+            "two": "3T",
+            "four": "6T",
+            "role": "캐러멜 코팅"
+          },
+          {
+            "ingredient": "물엿",
+            "one": "½T",
+            "two": "1T",
+            "four": "2T",
+            "role": "윤기·점도"
+          },
+          {
+            "ingredient": "물",
+            "one": "½T",
+            "two": "1T",
+            "four": "2T",
+            "role": "시럽 농도 조절"
+          },
+          {
+            "ingredient": "견과류",
+            "one": "½T",
+            "two": "1T",
+            "four": "2T",
+            "role": "고명"
+          },
+          {
+            "ingredient": "통깨",
+            "one": "½t",
+            "two": "1t",
+            "four": "2t",
+            "role": "고명"
+          },
+          {
+            "ingredient": "소금",
+            "one": "1꼬집",
+            "two": "1꼬집",
+            "four": "2꼬집",
+            "role": "단맛 완충"
+          }
+        ],
+        "scalingNote": "농촌진흥청 농영상은 고구마 중간 크기 2개·포도씨유 2큰술·설탕 3큰술을 기준으로 합니다. 4인분은 프라이팬에 한 겹으로 들어가지 않으므로 두 번에 나눠 굽는 편이 좋습니다.",
+        "finishNote": "맛탕은 식으면서 겉이 바삭해집니다. 종이호일이나 넓은 접시에 겹치지 않게 펼쳐 식히세요."
+      },
+      "steps": [
+        {
+          "step": 1,
+          "title": "고구마 손질하고 전분 빼기",
+          "time": "8분",
+          "heat": "-",
+          "water": "찬물 500ml",
+          "text": "고구마 300g은 깨끗이 씻어 껍질을 벗기고 3cm 한 입 크기로 썬다. 찬물에 5분 담가 표면 전분을 빼고 체에 밭쳐 물기를 완전히 뺀다.",
+          "tip": "껍질을 벗긴 고구마는 엷은 설탕물에 담가 두면 갈변이 줄어듭니다(농사로). 물기를 빼야 기름이 튀지 않습니다."
+        },
+        {
+          "step": 2,
+          "title": "뚜껑 덮어 센 불에서 익히기",
+          "time": "5~6분",
+          "heat": "센 불",
+          "water": "-",
+          "text": "프라이팬에 포도씨유 3T를 두르고 고구마를 한 겹으로 깐다. 설탕 3T를 골고루 뿌리고 뚜껑을 덮어 센 불에서 익힌다. 연기가 나면 뚜껑을 연다.",
+          "tip": "농촌진흥청 농영상 순서 그대로입니다. 뚜껑을 열 때 기름이 튈 수 있으니 손을 멀리하고 뚜껑을 몸쪽으로 기울여 여세요."
+        },
+        {
+          "step": 3,
+          "title": "약불에서 뒤집고 시럽 입히기",
+          "time": "3~4분",
+          "heat": "약불",
+          "water": "물 1T",
+          "text": "약불로 줄여 뒤집개로 고구마를 으깨지 않게 뒤집는다. 고구마가 노릇해지면 물엿 1T와 물 1T, 소금 1꼬집을 넣고 윤기가 돌 때까지 1~2분 버무리듯 굴린다.",
+          "tip": "설탕이 팬에서 캐러멜이 되어 고구마를 코팅합니다. 시럽을 넣은 뒤에는 불을 세게 올리지 마세요."
+        },
+        {
+          "step": 4,
+          "title": "견과류 올려 식히기",
+          "time": "1~2분",
+          "heat": "불 끔",
+          "water": "-",
+          "text": "불을 끄고 통깨 1t와 견과류 1T를 뿌려 접시에 담는다. 종이호일 위에 겹치지 않게 펼쳐 3~5분 식히면 겉이 바삭해진다.",
+          "tip": "뜨거울 때 고구마끼리 붙으니 바로 펼쳐 식히세요."
+        }
+      ],
+      "tips": [
+        {
+          "title": "고구마는 온도가 낮지 않은 곳에 보관",
+          "text": "농사로는 고구마가 싹이 트거나 냉해를 입으면 부패하기 쉬워 직사광선이 들지 않고 통기가 잘되며 온도가 낮지 않은 곳에 저장하라고 안내합니다. 겨울철 베란다 보관은 피하세요."
+        },
+        {
+          "title": "고구마는 한 겹으로 깐다",
+          "text": "겹치면 수분이 차서 눌어붙고 골고루 노릇해지지 않습니다. 프라이팬이 작으면 두 번에 나눠 굽습니다."
+        },
+        {
+          "title": "연기 나면 뚜껑 열고 약불",
+          "text": "뚜껑을 덮은 센 불은 설탕을 녹여 캐러멜을 만드는 과정입니다. 연기가 나면 뚜껑을 열고 약불로 줄여 뒤집으세요."
+        },
+        {
+          "title": "물엿 1T로 윤기를 오래",
+          "text": "설탕만 쓰면 식으면서 하얗게 굳기 쉽습니다. 물엿 1T와 물 1T를 넣으면 윤기가 오래가고 겉이 매끈해집니다."
+        },
+        {
+          "title": "전자레인지 5분으로 시간 줄이기",
+          "text": "전북 음식문화플라자처럼 고구마에 랩을 씌워 전자레인지에서 5분 돌린 뒤 팬에 노릇하게 구워 시럽을 버무리면 조리 시간을 아낄 수 있습니다."
+        }
+      ],
+      "faq": [
+        {
+          "q": "남은 고구마 맛탕은 어떻게 보관하고 데우나요?",
+          "a": "완전히 식힌 뒤 밀폐 용기에 담아 실온에서 하루, 냉장에서 2~3일 안에 드세요. 데울 때는 팬에 약불로 1분 돌리면 윤기가 살아나고, 전자레인지는 20~30초만 돌립니다. 오래 데우면 고구마가 물러집니다."
+        },
+        {
+          "q": "맛탕이 서로 붙고 굳으면 어떻게 하나요?",
+          "a": "식으면서 설탕 시럽이 굳어 붙는 것은 정상입니다. 팬에 물 1t를 넣고 약불에서 1분만 흔들어 주면 다시 윤기가 돌아옵니다. 종이호일에 겹치지 않게 펴서 식히면 덩어리지는 것을 줄일 수 있습니다."
+        },
+        {
+          "q": "고구마 외에 다른 재료로 응용할 수 있나요?",
+          "a": "같은 방법으로 밤·연근·단호박을 한 입 크기로 썰어 만들면 겨울 별미가 됩니다. 남은 맛탕 3~4조각을 잘게 썰어 우유 200ml와 함께 데워 으깨면 고구마 라떼가 되고, 요거트에 올려도 좋습니다."
+        }
+      ],
+      "image": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@6a4e00f9c3f40b4e7c235b28d03c065dda594344/assets/img/articles/20270102-recipe-goguma-matang-1.webp",
+      "images": [
+        {
+          "slot": 1,
+          "role": "hero",
+          "stage": "완성 컷 (Hero) — 윤기 나는 고구마 맛탕",
+          "file": "20270102-recipe-goguma-matang-1.webp",
+          "suggestedCdnFile": "20270102-recipe-goguma-matang-1.webp",
+          "prompt": "Extreme close-up of Korean sweet potato mat-tang: bite-sized golden-orange sweet potato chunks coated in shiny caramelized amber sugar glaze, glossy syrup strands stretching delicately, sprinkled with toasted sesame seeds and crushed walnuts, soft steam rising from the hot candy-coated sweet potatoes, warm golden backlight rim-lighting the glossy glaze, served on a dark rustic ceramic plate on a wooden table, a plain ceramic mug blurred in the background, cozy winter cafe-at-home mood, glowing amber and warm orange tones, crispy caramelized edge texture. Photorealistic Korean home-cooking food photography, editorial food magazine quality, 50mm macro lens f/2.0, shallow depth of field, rich natural texture, warm golden backlight, cozy Korean winter home kitchen mood, 16:9 horizontal composition, no people, no faces, no hands, no fingers, no text, no letters, no hangul, no numbers, no logos, no brand marks, no watermark, no packaging, no signage.",
+          "negativePrompt": "people, faces, hands, fingers, human figures, text, letters, hangul, numbers, logos, brand marks, watermarks, signage, packaging, labels, embossed lettering, cartoon, illustration, 3D render, plastic food, blurry, low quality",
+          "alt": "겉이 바삭하고 속은 촉촉한 고구마 맛탕 — 캐러멜 시럽이 실처럼 늘어나는 노릇한 고구마 조각에 참깨와 견과류를 뿌린 접시 (AI 연출 이미지)",
+          "caption": "설탕 3T가 캐러멜이 되어 고구마를 코팅한 뒤 물엿 1T와 물 1T로 윤기를 입힌 고구마 맛탕 — 견과류와 통깨를 올려 냅니다. (AI 생성 연출 이미지)",
+          "format": "webp",
+          "aspectRatio": "16:9",
+          "width": 1344,
+          "height": 756,
+          "quality": 82,
+          "bytes": 118356,
+          "sha256": "72fa72f0177e0df97ad4433d4386d6a820e7efc5fea5f7e10e7e24fbbc77ee99",
+          "src": "/assets/img/articles/20270102-recipe-goguma-matang-1.webp",
+          "repoPath": "assets/img/articles/20270102-recipe-goguma-matang-1.webp",
+          "cdnUrlPinned": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@6a4e00f9c3f40b4e7c235b28d03c065dda594344/assets/img/articles/20270102-recipe-goguma-matang-1.webp",
+          "cdnUrlMain": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/articles/20270102-recipe-goguma-matang-1.webp"
+        },
+        {
+          "slot": 2,
+          "role": "body",
+          "stage": "조리 중 컷 — 프라이팬 캐러멜 시럽에 고구마 굴리기",
+          "file": "20270102-recipe-goguma-matang-2.webp",
+          "suggestedCdnFile": "20270102-recipe-goguma-matang-2.webp",
+          "prompt": "Close-up of sweet potato chunks sizzling in a black cast-iron skillet: golden-orange sweet potato pieces frying in shimmering oil with melted sugar turning into a glossy amber caramel, syrup bubbling softly around the pieces, steam rising and glowing in warm kitchen backlight, sesame seeds scattered on top, wooden kitchen counter with a bowl of raw peeled sweet potatoes blurred in the background, warm tungsten lamp glow, cozy winter evening home kitchen, rich caramelized texture and warm golden color contrast. Photorealistic Korean home-cooking food photography, editorial food magazine quality, 50mm macro lens f/2.0, shallow depth of field, rich natural texture, warm golden backlight, cozy Korean winter home kitchen mood, 16:9 horizontal composition, no people, no faces, no hands, no fingers, no text, no letters, no hangul, no numbers, no logos, no brand marks, no watermark, no packaging, no signage.",
+          "negativePrompt": "people, faces, hands, fingers, human figures, text, letters, hangul, numbers, logos, brand marks, watermarks, signage, packaging, labels, embossed lettering, cartoon, illustration, 3D render, plastic food, blurry, low quality",
+          "alt": "프라이팬에서 캐러멜 시럽이 보글보글 끓며 고구마 조각을 윤기 있게 코팅하는 모습 — 김 오르는 조리 장면 (AI 연출 이미지)",
+          "caption": "뚜껑을 연 뒤 약불에서 약 3~4분 뒤집으며 노릇하게 익히는 단계 — 시럽을 넣은 뒤에는 불을 세게 올리지 않습니다. (AI 생성 연출 이미지)",
+          "format": "webp",
+          "aspectRatio": "16:9",
+          "width": 1344,
+          "height": 756,
+          "quality": 82,
+          "bytes": 162202,
+          "sha256": "e92717419f13e946c1aa7269950027f99723f2f54b34df7f7e61b04f3028916a",
+          "src": "/assets/img/articles/20270102-recipe-goguma-matang-2.webp",
+          "repoPath": "assets/img/articles/20270102-recipe-goguma-matang-2.webp",
+          "cdnUrlPinned": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@6a4e00f9c3f40b4e7c235b28d03c065dda594344/assets/img/articles/20270102-recipe-goguma-matang-2.webp",
+          "cdnUrlMain": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/articles/20270102-recipe-goguma-matang-2.webp"
+        }
+      ],
+      "imageAlt": [
+        "겉이 바삭하고 속은 촉촉한 고구마 맛탕 — 캐러멜 시럽이 실처럼 늘어나는 노릇한 고구마 조각에 참깨와 견과류를 뿌린 접시 (AI 연출 이미지)",
+        "프라이팬에서 캐러멜 시럽이 보글보글 끓며 고구마 조각을 윤기 있게 코팅하는 모습 — 김 오르는 조리 장면 (AI 연출 이미지)"
+      ],
+      "imageCaption": [
+        "설탕 3T가 캐러멜이 되어 고구마를 코팅한 뒤 물엿 1T와 물 1T로 윤기를 입힌 고구마 맛탕 — 견과류와 통깨를 올려 냅니다. (AI 생성 연출 이미지)",
+        "뚜껑을 연 뒤 약불에서 약 3~4분 뒤집으며 노릇하게 익히는 단계 — 시럽을 넣은 뒤에는 불을 세게 올리지 않습니다. (AI 생성 연출 이미지)"
+      ],
+      "cautions": [
+        "계량 기준: 밥숟가락 1T = 약 15ml, 작은술 1t = 약 5ml입니다. g·ml 환산과 열량은 가정용 기준의 참고값이며 숟가락 모양·재료 크기·브랜드에 따라 달라질 수 있습니다.",
+        "이 레시피는 고구마 300g·2인분 기준입니다. 고구마 품종과 크기, 프라이팬 두께에 따라 조리 시간과 불 세기를 조절하세요.",
+        "뜨거운 기름과 설탕 시럽에 화상 위험이 있습니다. 특히 뚜껑을 열 때 기름이 튈 수 있으니 손을 멀리하고 뚜껑을 몸쪽으로 기울여 여세요(농촌진흥청 농영상).",
+        "고구마는 중심까지 부드럽게 익었는지 확인하세요. 겉만 노릇하고 속이 단단하면 약불에서 1~2분 더 익힙니다.",
+        "설탕·물엿으로 당류가 들어갑니다. 당 섭취를 조절해야 하는 분은 설탕을 1~2T로 줄이고 견과류로 고소함을 더해 보세요.",
+        "알레르기: 견과류(호두·아몬드 등), 참깨 성분이 들어갈 수 있으니 제품 표시를 확인하세요.",
+        "이 레시피는 디픽넷이 농촌진흥청 농사로 등 1차 공식 자료를 참고해 자체 조리 기준으로 정리한 안내이며, 특정 브랜드·제품의 구매를 권유하지 않습니다."
+      ],
+      "sources": [
+        {
+          "organization": "농촌진흥청 농사로 농(農)영상(국립원예특작과학원)",
+          "title": "건강한 고구마 맛탕 만들기 (2019)",
+          "url": "https://nongsaro.go.kr/portal/ps/psb/psby/vodPlay.ps?cntntsNo=217614&menuId=PS65512&mvpNo=1526",
+          "publishedDate": "2019-01-01",
+          "checkedAtKst": "2027-01-02 20:40~21:10 KST",
+          "usedFor": "고구마 중간 크기 2개·포도씨유 2큰술·설탕 3큰술 배합, 한 입 크기로 썰기→기름 두르고 고구마·설탕 넣고 뚜껑 덮어 센 불→연기 나면 뚜껑 열기(기름 튐 주의)→약불에서 뒤집기→견과류 뿌려 마무리 순서"
+        },
+        {
+          "organization": "전북특별자치도 음식문화플라자",
+          "title": "고구마 맛탕 — 이주의 음식 레시피",
+          "url": "https://jbfood.go.kr/ai/recipe/tbf_news-26145.html",
+          "publishedDate": null,
+          "checkedAtKst": "2027-01-02 20:40~21:10 KST",
+          "usedFor": "고구마 3개·설탕 2큰술·물엿 2큰술·식용유 3큰술 배합, 전자레인지 5분→노릇하게 굽기→설탕·물엿 시럽 버무리기→종이호일에 식히기"
+        },
+        {
+          "organization": "농촌진흥청 농사로",
+          "title": "이달의 식재료 — 고구마 (구입·보관·손질)",
+          "url": "https://www.nongsaro.go.kr/portal/ps/psr/psrb/monthFdmtDtl.ps?cntntsNo=99043&menuId=",
+          "publishedDate": null,
+          "checkedAtKst": "2027-01-02 20:40~21:10 KST",
+          "usedFor": "구입요령(모양이 고르고 표면이 매끈·단단·흠집 없음), 보관법(직사광선 피하고 통기 잘되고 온도가 낮지 않은 곳, 겨울철 베란다 보관 부적합), 손질법(껍질을 벗기면 엷은 설탕물에 담가 갈변 방지)"
+        },
+        {
+          "organization": "농촌진흥청 국립식량과학원 농식품올바로",
+          "title": "식품성분 DB — 고구마, 생것(100g당)",
+          "url": "https://www.nics.go.kr/food/kfi/fct/fctFoodSrch/detailOne?customQnt=100&fdNms=x&foodCodes=B0060000000a&reformNo=-1",
+          "publishedDate": null,
+          "checkedAtKst": "2027-01-02 20:40~21:10 KST",
+          "usedFor": "고구마 생것 100g당 열량 147kcal, 수분 62.2g, 탄수화물 35.52g 참고값"
+        }
+      ],
+      "body": [
+        {
+          "h": "고구마 맛탕, 뚜껑 덮은 프라이팬에서 설탕이 캐러멜이 된다",
+          "p": "겨울 간식으로 가장 먼저 떠오르는 것이 윤기 나는 고구마 맛탕이다. 튀기지 않고 프라이팬에서 설탕과 함께 굽는 방법이 있어 집에서도 어렵지 않다.\n\n핵심은 뚜껑을 덮고 센 불에서 익히다 연기가 나면 열어 약불로 줄이는 것이다. 설탕이 고구마 즙과 만나 캐러멜이 되면서 윤기 있게 코팅된다.\n\n농촌진흥청 국립원예특작과학원의 '건강한 고구마 맛탕 만들기' 영상 자료를 바탕으로 2인분 배합과 1인·4인 계량을 정리했다.\n\n\n\n고구마는 가을에 수확해 겨울 내내 저장해 먹는 작물이다. 수분이 줄면서 단맛이 올라가 겨울 간식으로 알맞다.\n\n농촌진흥청 농영상은 프라이팬 한 개와 뚜껑만으로 맛탕을 만드는 방법을 소개한다. 튀김옷 없이 설탕이 녹아 고구마 표면을 코팅하는 방식이다.\n\n맛탕은 졸인 설탕 시럽에 튀긴 고구마를 버무려 식히는 한국 전통 간식이다. 겉이 바삭하고 속은 촉촉하며, 식으면서 시럽이 얇게 굳어 단맛을 오래 머금는다.\n\n설탕 3T가 키워내는 캐러멜이 고구마의 단맛을 한층 진하게 만든다."
+        },
+        {
+          "h": "재료와 계량 — 2인분(고구마 300g) 기준",
+          "p": "고구마 중간 크기 2개(약 300g), 포도씨유 3T, 설탕 3T가 기본이다. 물엿 1T와 물 1T를 더하면 시럽에 윤기가 오래간다.\n\n견과류 1T와 통깨 1t는 고명용이다.\n\n고구마는 껍질을 벗긴 뒤 3cm 크기로 균일하게 썬다. 크기가 다르면 작은 조각이 먼저 타거나 으깨진다.\n\n물엿과 물은 고명을 뿌리기 전에 시럽을 부드럽게 만드는 역할을 한다. 설탕만 쓰면 식는 순간 하얗게 굳어 겉이 뻑뻑해질 수 있다."
+        },
+        {
+          "h": "비율 — 고구마 300g : 설탕 3T : 포도씨유 3T : 물엿 1T",
+          "p": "농촌진흥청 농영상은 고구마 중간 크기 2개에 포도씨유 2큰술, 설탕 3큰술을 기준으로 한다.\n\n전북 음식문화플라자는 설탕 2큰술에 물엿 2큰술을 더해 시럽을 만든다. 이 레시피는 두 자료를 참고해 설탕 3T에 물엿 1T를 더한 배합을 쓴다.\n\n설탕 3T는 고구마 300g 기준으로 달콤하지만 부담스럽지 않은 양이다. 더 달게 원하면 설탕을 1T 늘리고, 덜 달게 원하면 2T로 줄여 물엿 1T를 유지한다."
+        },
+        {
+          "h": "단계별 만드는 법 — 준비 8분 + 조리 10~12분",
+          "p": "① 고구마 300g은 껍질을 벗겨 3cm 한 입 크기로 썰고 찬물에 5분 담갔다가 물기를 뺀다.\n\n② 프라이팬에 포도씨유 3T를 두르고 고구마를 한 겹으로 깐 뒤 설탕 3T를 골고루 뿌린다.\n\n③ 뚜껑을 덮어 센 불에서 익히다 연기가 나면 뚜껑을 열고 약불에서 뒤집는다.\n\n④ 고구마가 노릇해지면 물엿 1T와 물 1T를 넣고 1~2분 버무린 뒤 불을 끄고 견과류와 통깨를 뿌려 식힌다.\n\n고구마에 전분이 남으면 팬에 눌어붙는다. 찬물에 5분 담가 씻은 뒤 물기를 완전히 빼는 것이 중요하다.\n\n뚜껑을 덮은 동안에도 기름이 튈 수 있으므로 프라이팬 옆을 비우고 서서 지켜본다.\n\n설탕이 녹으며 거품이 생기면 곧 캐러멜이 된다. 색이 바뀌기 시작하면 불을 줄인다."
+        },
+        {
+          "h": "실패 방지 체크리스트 3줄",
+          "p": "① 고구마는 겹치지 않게 한 겹으로 깔아야 골고루 익는다.\n\n② 뚜껑을 연 뒤에는 반드시 약불로 줄여 뒤집는다.\n\n③ 물엿 시럽은 불을 끄기 직전에 넣고 오래 볶지 않는다.\n\n설탕을 넣은 뒤 불을 세게 유지하면 설탕이 타서 쓴맛이 난다. 뚜껑을 연 뒤에는 약불을 지킨다.\n\n약불에서 뒤집개를 세워 고구마를 굴리듯 뒤집으면 으스러지지 않는다."
+        },
+        {
+          "h": "보관·응용 자주 묻는 질문 3가지 — 보관·굳음·다른 재료",
+          "p": "Q. 남은 고구마 맛탕은 어떻게 보관하고 데우나요? A. 완전히 식혀 밀폐 보관하고 실온 하루, 냉장 2~3일 안에 드세요.\n\nQ. 맛탕이 서로 붙고 굳으면 어떻게 하나요? A. 팬에 물 1t를 넣고 약불에서 1분만 흔들면 윤기가 돌아옵니다.\n\nQ. 고구마 외에 다른 재료로 응용할 수 있나요? A. 밤·연근·단호박을 같은 크기로 썰어 같은 방법으로 만들 수 있습니다."
+        },
+        {
+          "h": "한 끼 영양과 알레르기 — 1인분 열량과 당류 조절",
+          "p": "농식품올바로 기준 고구마 생것 100g은 147kcal, 구운 것은 188kcal다. 고구마 300g과 설탕·기름을 더한 이 맛탕은 1인분 약 280~360kcal로 추정한다.\n\n단맛은 설탕과 물엿에서 나오므로, 당 조절이 필요하면 설탕을 줄이고 견과류로 고소함을 보완한다.\n\n견과류나 참깨 알레르기가 있으면 고명을 생략하거나 다른 재료로 바꾼다. 전자레인지로 데울 때는 20~30초씩 나눠 돌리면 굳지 않는다.\n\n농식품올바로 기준 고구마 생것 100g에는 수분 62.2g, 탄수화물 35.52g, 식이섬유 2.4g이 들어 있다."
+        }
+      ],
+      "disclosure": "이 레시피는 디픽넷이 농촌진흥청 농사로 등 1차 공식 자료를 참고해 자체 조리 기준으로 정리한 요리 안내입니다. 고구마의 품종과 크기, 불 세기에 따라 결과가 달라질 수 있습니다. 뜨거운 기름과 설탕 시럽에 데지 않도록 주의하고, 남은 음식은 보관 기간을 지켜 드세요. 이 글에는 제휴 링크가 포함되지 않습니다.",
+      "readMinutes": 4,
+      "publishedAt": "2027-01-02T12:30:00Z",
+      "keywords": [
+        "고구마 맛탕 황금레시피",
+        "고구마 맛탕",
+        "고구마 맛탕 만드는 법",
+        "프라이팬 고구마 맛탕",
+        "겨울 간식 고구마",
+        "고구마 맛탕 칼로리",
+        "고구마 맛탕 설탕 비율",
+        "고구마 맛탕 보관",
+        "군고구마 대신",
+        "고구마 요리"
+      ],
+      "imagesMain": [
+        "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/articles/20270102-recipe-goguma-matang-1.webp",
+        "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/articles/20270102-recipe-goguma-matang-2.webp"
+      ],
+      "imageCaptionMain": [
+        "설탕 3T가 캐러멜이 되어 고구마를 코팅한 뒤 물엿 1T와 물 1T로 윤기를 입힌 고구마 맛탕 — 견과류와 통깨를 올려 냅니다. (AI 생성 연출 이미지)",
+        "뚜껑을 연 뒤 약불에서 약 3~4분 뒤집으며 노릇하게 익히는 단계 — 시럽을 넣은 뒤에는 불을 세게 올리지 않습니다. (AI 생성 연출 이미지)"
+      ],
+      "imageMeta": [
+        {
+          "url": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@6a4e00f9c3f40b4e7c235b28d03c065dda594344/assets/img/articles/20270102-recipe-goguma-matang-1.webp",
+          "urlMain": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/articles/20270102-recipe-goguma-matang-1.webp",
+          "path": "assets/img/articles/20270102-recipe-goguma-matang-1.webp",
+          "alt": "겉이 바삭하고 속은 촉촉한 고구마 맛탕 — 캐러멜 시럽이 실처럼 늘어나는 노릇한 고구마 조각에 참깨와 견과류를 뿌린 접시 (AI 연출 이미지)",
+          "caption": "설탕 3T가 캐러멜이 되어 고구마를 코팅한 뒤 물엿 1T와 물 1T로 윤기를 입힌 고구마 맛탕 — 견과류와 통깨를 올려 냅니다. (AI 생성 연출 이미지)",
+          "label": "AI 연출 이미지"
+        },
+        {
+          "url": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@6a4e00f9c3f40b4e7c235b28d03c065dda594344/assets/img/articles/20270102-recipe-goguma-matang-2.webp",
+          "urlMain": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/articles/20270102-recipe-goguma-matang-2.webp",
+          "path": "assets/img/articles/20270102-recipe-goguma-matang-2.webp",
+          "alt": "프라이팬에서 캐러멜 시럽이 보글보글 끓며 고구마 조각을 윤기 있게 코팅하는 모습 — 김 오르는 조리 장면 (AI 연출 이미지)",
+          "caption": "뚜껑을 연 뒤 약불에서 약 3~4분 뒤집으며 노릇하게 익히는 단계 — 시럽을 넣은 뒤에는 불을 세게 올리지 않습니다. (AI 생성 연출 이미지)",
+          "label": "AI 연출 이미지"
+        }
+      ],
+      "imageNotice": "본 이미지는 이해를 돕기 위한 AI 생성 연출 이미지입니다.",
+      "aiImageNotice": "본문 사진은 AI 생성 연출 이미지이며 실제 조리 결과·그릇·장소와 다를 수 있습니다.",
+      "imageLabel": "AI 연출 이미지",
+      "photoStandard": "2027-01-02-v2",
+      "photoV2Images": [
+        {
+          "slot": 1,
+          "path": "assets/img/articles/20270102-recipe-goguma-matang-1.webp",
+          "url": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@6a4e00f9c3f40b4e7c235b28d03c065dda594344/assets/img/articles/20270102-recipe-goguma-matang-1.webp",
+          "urlMain": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/articles/20270102-recipe-goguma-matang-1.webp",
+          "width": 1344,
+          "height": 756,
+          "format": "webp",
+          "quality": 82,
+          "bytes": 118356,
+          "sha256": "72fa72f0177e0df97ad4433d4386d6a820e7efc5fea5f7e10e7e24fbbc77ee99",
+          "alt": "겉이 바삭하고 속은 촉촉한 고구마 맛탕 — 캐러멜 시럽이 실처럼 늘어나는 노릇한 고구마 조각에 참깨와 견과류를 뿌린 접시 (AI 연출 이미지)",
+          "sceneKo": "캐러멜 시럽이 실처럼 늘어나는 고구마 맛탕 접시",
+          "imageCommitSha": "6a4e00f9c3f40b4e7c235b28d03c065dda594344"
+        },
+        {
+          "slot": 2,
+          "path": "assets/img/articles/20270102-recipe-goguma-matang-2.webp",
+          "url": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@6a4e00f9c3f40b4e7c235b28d03c065dda594344/assets/img/articles/20270102-recipe-goguma-matang-2.webp",
+          "urlMain": "https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@main/assets/img/articles/20270102-recipe-goguma-matang-2.webp",
+          "width": 1344,
+          "height": 756,
+          "format": "webp",
+          "quality": 82,
+          "bytes": 162202,
+          "sha256": "e92717419f13e946c1aa7269950027f99723f2f54b34df7f7e61b04f3028916a",
+          "alt": "프라이팬에서 캐러멜 시럽이 보글보글 끓며 고구마 조각을 윤기 있게 코팅하는 모습 — 김 오르는 조리 장면 (AI 연출 이미지)",
+          "sceneKo": "프라이팬에서 보글보글 끓는 캐러멜 시럽 속 고구마 조각",
+          "imageCommitSha": "6a4e00f9c3f40b4e7c235b28d03c065dda594344"
+        }
+      ],
+      "museImageRequests": [
+        {
+          "slot": 1,
+          "role": "hero",
+          "placement": "대표 이미지(본문 최상단 히어로·카드 썸네일)",
+          "width": 1344,
+          "height": 756,
+          "ratio": "16:9",
+          "format": "WebP q82~85, RGB 불투명, EXIF 제거",
+          "suggestedPath": "assets/img/articles/20270102-recipe-goguma-matang-1.webp",
+          "descriptionKo": "노릇한 고구마 조각에 캐러멜 시럽이 얇은 실처럼 늘어나는 고구마 맛탕 클로즈업. 반짝이는 호박빛 유약에 통깨와 부순 견과류가 뿌려지고 따뜻한 역광이 윤기를 강조한다.",
+          "promptEn": "Extreme close-up of Korean sweet potato mat-tang: bite-sized golden-orange sweet potato chunks coated in shiny caramelized amber sugar glaze, glossy syrup strands stretching delicately, sprinkled with toasted sesame seeds and crushed walnuts, soft steam rising from the hot candy-coated sweet potatoes, warm golden backlight rim-lighting the glossy glaze, served on a dark rustic ceramic plate on a wooden table, a plain ceramic mug blurred in the background, cozy winter cafe-at-home mood, glowing amber and warm orange tones, crispy caramelized edge texture. Photorealistic Korean home-cooking food photography, editorial food magazine quality, 50mm macro lens f/2.0, shallow depth of field, rich natural texture, warm golden backlight, cozy Korean winter home kitchen mood, 16:9 horizontal composition, no people, no faces, no hands, no fingers, no text, no letters, no hangul, no numbers, no logos, no brand marks, no watermark, no packaging, no signage.",
+          "negativePromptEn": "people, faces, hands, fingers, human figures, text, letters, hangul, numbers, logos, brand marks, watermarks, signage, packaging, labels, embossed lettering, cartoon, illustration, 3D render, plastic food, blurry, low quality",
+          "alt": "겉이 바삭하고 속은 촉촉한 고구마 맛탕 — 캐러멜 시럽이 실처럼 늘어나는 노릇한 고구마 조각에 참깨와 견과류를 뿌린 접시 (AI 연출 이미지)",
+          "caption": "설탕 3T가 캐러멜이 되어 고구마를 코팅한 뒤 물엿 1T와 물 1T로 윤기를 입힌 고구마 맛탕 — 견과류와 통깨를 올려 냅니다. (AI 생성 연출 이미지)"
+        },
+        {
+          "slot": 2,
+          "role": "body",
+          "placement": "본문 조리 단계 섹션 상단",
+          "width": 1344,
+          "height": 756,
+          "ratio": "16:9",
+          "format": "WebP q82~85, RGB 불투명, EXIF 제거",
+          "suggestedPath": "assets/img/articles/20270102-recipe-goguma-matang-2.webp",
+          "descriptionKo": "검은 프라이팬에서 캐러멜 시럽이 보글보글 끓으며 노릇한 고구마 조각을 윤기 있게 코팅하는 조리 중 클로즈업. 김이 따뜻한 역광을 받고, 뒤편 그릇에 껍질 벗긴 생고구마가 보인다.",
+          "promptEn": "Close-up of sweet potato chunks sizzling in a black cast-iron skillet: golden-orange sweet potato pieces frying in shimmering oil with melted sugar turning into a glossy amber caramel, syrup bubbling softly around the pieces, steam rising and glowing in warm kitchen backlight, sesame seeds scattered on top, wooden kitchen counter with a bowl of raw peeled sweet potatoes blurred in the background, warm tungsten lamp glow, cozy winter evening home kitchen, rich caramelized texture and warm golden color contrast. Photorealistic Korean home-cooking food photography, editorial food magazine quality, 50mm macro lens f/2.0, shallow depth of field, rich natural texture, warm golden backlight, cozy Korean winter home kitchen mood, 16:9 horizontal composition, no people, no faces, no hands, no fingers, no text, no letters, no hangul, no numbers, no logos, no brand marks, no watermark, no packaging, no signage.",
+          "negativePromptEn": "people, faces, hands, fingers, human figures, text, letters, hangul, numbers, logos, brand marks, watermarks, signage, packaging, labels, embossed lettering, cartoon, illustration, 3D render, plastic food, blurry, low quality",
+          "alt": "프라이팬에서 캐러멜 시럽이 보글보글 끓며 고구마 조각을 윤기 있게 코팅하는 모습 — 김 오르는 조리 장면 (AI 연출 이미지)",
+          "caption": "뚜껑을 연 뒤 약불에서 약 3~4분 뒤집으며 노릇하게 익히는 단계 — 시럽을 넣은 뒤에는 불을 세게 올리지 않습니다. (AI 생성 연출 이미지)"
+        }
+      ],
+      "aiAssisted": true,
+      "aiAssistNote": "조리법은 농촌진흥청 농사로·수산물안전정보서비스·식품안전나라 등 1차 공공 자료를 참고해 디픽넷이 자체 기준으로 정리했습니다. 본문 사진은 AI 생성 연출 이미지입니다.",
+      "checkedAt": "2027-01-02",
+      "editorialNote": "작성 주체: 디픽넷 (DPick) 에디터 · 기준일: 2027-01-02 · 사진: AI 생성 연출 이미지(AI 연출 이미지 라벨 병기) · 제휴 링크 없음",
+      "imageStatus": "ai-v2-linked (편당 2장 · WebP 1344×756 q82 · EXIF 0 · RGB 불투명 · 육안 검수 통과 · 고정 핀 jsDelivr 연결 · 스테이징 전용)",
+      "handoff": "2027-01-02 겨울 제철 집밥·국물 레시피 3편 (v2 사진 6장)",
+      "revision": "v1 (2027-01-02) — 2027 새 편집 표준 + 사진 기준 v2 적용 겨울 제철 레시피 20호(고구마 맛탕). 농촌진흥청 농업기술포털 농(農)영상 '건강한 고구마 맛탕 만들기' 배합(고구마 중간 크기 2개·포도씨유·설탕 3큰술)을 2인분 기준으로 정리하고 전북 음식문화플라자 배합을 참고해 1인·2인·4인 계량표 수록. 공식 1차 출처 4건 HTTP 200, v2 음식 클로즈업 이미지 2장 생성·육안 검수 후 고정 핀 jsDelivr 연결, 라이브 articles.json·dpick-assets 데이터와 메뉴·주재료 중복 0건. 스테이징 전용, data/manifest.json 무변경."
+    }
+  ],
+  "museImageRequestsSummary": [
+    {
+      "articleId": "dpick-recipe-20270102-18-siraegi-doenjangguk",
+      "slot": 1,
+      "placement": "대표 이미지(본문 최상단 히어로·카드 썸네일)",
+      "conceptKo": "창가 역광 아래 김 오르는 뚝배기 시래기된장국, 밥그릇·배추김치",
+      "suggestedPath": "assets/img/articles/20270102-recipe-siraegi-doenjangguk-1.webp"
+    },
+    {
+      "articleId": "dpick-recipe-20270102-18-siraegi-doenjangguk",
+      "slot": 2,
+      "placement": "본문 조리 단계 섹션 상단",
+      "conceptKo": "가스불 위 뚝배기 끓는 시래기된장국, 불린 시래기·멸치",
+      "suggestedPath": "assets/img/articles/20270102-recipe-siraegi-doenjangguk-2.webp"
+    },
+    {
+      "articleId": "dpick-recipe-20270102-19-agwi-jjim",
+      "slot": 1,
+      "placement": "대표 이미지(본문 최상단 히어로·카드 썸네일)",
+      "conceptKo": "김 오르는 붉은 아귀찜 한 상, 콩나물·미나리·깨소금",
+      "suggestedPath": "assets/img/articles/20270102-recipe-agwi-jjim-1.webp"
+    },
+    {
+      "articleId": "dpick-recipe-20270102-19-agwi-jjim",
+      "slot": 2,
+      "placement": "본문 조리 단계 섹션 상단",
+      "conceptKo": "냄비에 양념장 붓는 아귀찜 조리, 콩나물·아귀살·창가 역광",
+      "suggestedPath": "assets/img/articles/20270102-recipe-agwi-jjim-2.webp"
+    },
+    {
+      "articleId": "dpick-recipe-20270102-20-goguma-matang",
+      "slot": 1,
+      "placement": "대표 이미지(본문 최상단 히어로·카드 썸네일)",
+      "conceptKo": "캐러멜 시럽이 실처럼 늘어나는 고구마 맛탕 접시",
+      "suggestedPath": "assets/img/articles/20270102-recipe-goguma-matang-1.webp"
+    },
+    {
+      "articleId": "dpick-recipe-20270102-20-goguma-matang",
+      "slot": 2,
+      "placement": "본문 조리 단계 섹션 상단",
+      "conceptKo": "프라이팬에서 보글보글 끓는 캐러멜 시럽 속 고구마 조각",
+      "suggestedPath": "assets/img/articles/20270102-recipe-goguma-matang-2.webp"
+    }
+  ],
+  "duplicateCheck": {
+    "checkedAgainst": [
+      "https://dpick.net/data/articles.json (라이브 462편)",
+      "modu-kr/dpick-assets data/ 기존 레시피 배치 2건(13~14호·15~16호)",
+      "라이브 레시피 1~17호(찌개·국·조림·전·볶음·떡국 등 기존 메뉴 전수)"
+    ],
+    "result": "메뉴·주재료 중복 0건 — 18호 시래기된장국(시래기·멸치·된장), 19호 아귀찜(생아귀·콩나물), 20호 고구마 맛탕(고구마) 모두 기존 레시피 1~17호와 주재료·조리법이 겹치지 않음"
+  },
+  "complianceScan": {
+    "regionNameHits": 0,
+    "priceClaimHits": 0,
+    "internalNameHits": 0,
+    "piiPatternHits": 0,
+    "categoryPolicyHits": 0,
+    "note": "자동 스캔 결과와 상세 목록은 .md 검증 섹션 참조"
+  },
+  "bodyStats": [
+    {
+      "id": "dpick-recipe-20270102-18-siraegi-doenjangguk",
+      "recipeNumber": 18,
+      "bodyNoSpaceChars": 1628,
+      "bodyWithSpaceChars": 2162,
+      "blocks": 7,
+      "steps": 4,
+      "tips": 6,
+      "faq": 3,
+      "sources": 5,
+      "maxParagraphNoSpace": 96
+    },
+    {
+      "id": "dpick-recipe-20270102-19-agwi-jjim",
+      "recipeNumber": 19,
+      "bodyNoSpaceChars": 1497,
+      "bodyWithSpaceChars": 1964,
+      "blocks": 7,
+      "steps": 5,
+      "tips": 6,
+      "faq": 3,
+      "sources": 4,
+      "maxParagraphNoSpace": 83
+    },
+    {
+      "id": "dpick-recipe-20270102-20-goguma-matang",
+      "recipeNumber": 20,
+      "bodyNoSpaceChars": 1504,
+      "bodyWithSpaceChars": 2020,
+      "blocks": 7,
+      "steps": 4,
+      "tips": 5,
+      "faq": 3,
+      "sources": 4,
+      "maxParagraphNoSpace": 80
+    }
+  ],
+  "revision": "v1 (2027-01-02) — 2027 새 편집 표준 + 사진 기준 v2로 만든 겨울 제철 집밥·국물 레시피 3편(18호 시래기된장국·19호 아귀찜·20호 고구마 맛탕). 편당 2장 총 6장 v2 실사 이미지(1344×756 WebP q82, EXIF 0)를 먼저 커밋(6a4e00f9)한 뒤 고정 핀 jsDelivr URL로 연결. 공식 1차 출처 13건 전수 HTTP 200, 메뉴·주재료 중복 0건, data/manifest.json·dpick.net 라이브 무변경(스테이징 전용)."
+}
