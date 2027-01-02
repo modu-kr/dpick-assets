@@ -6,6 +6,7 @@
 - **기준 시각**: 2027-01-03 04:40~05:05 KST(본문·출처 확인) · 2027-01-03 04:42~04:48 KST(v3 사진 6장 생성) · **작성 주체**: 디픽넷 편집팀
 - **이미지 커밋**: `a1620b32fbce2840779de9c2d8426a4fdfed2a69` · **CDN 고정 핀**: `https://cdn.jsdelivr.net/gh/modu-kr/dpick-assets@a1620b32fbce2840779de9c2d8426a4fdfed2a69`
 - **JSON 커밋**: `549782aff859684e601de4eff256939b39b985c8`
+- **MD 최종 갱신 커밋**: `b81cc19154ec88fd4d09321d267270b0622934e2`
 - **이미지 상태**: 편당 3장 총 6장. 사진 기준 **2027-01-03 v3**에 따라 제목만 봐도 주제가 보이는 주제 직결 사물·공간·행동·자연스러운 한국인 앞/옆모습으로 구성하고, 6장 전체의 색감·구도·배경·시간대를 서로 다르게 만들었습니다. 전수 육안 검수 + 얼굴·손·기계·휠체어 확대 크롭 검사 + contact sheet 확인(6/6 PASS) 후 `assets/img/articles/20270103-life7-disabledwork-1~3.webp`·`20270103-life7-farmgrant-1~3.webp`(1344×756 WebP q82 · RGB 불투명 · EXIF 0)로 커밋. `image`/`images`/`imagesMain`/`imageAlt`/`imageCaption`/`imageMeta`/`imageNotice`에 고정 핀 jsDelivr URL로 연결. `museImageRequests` 6건 병기(네거티브 `distorted faces, uncanny expression, extra fingers, text, letters, numbers, logos, watermarks, back view, sunset silhouette, empty table still life`).
 
 ## 1. 적용한 편집·사진 기준
@@ -125,6 +126,40 @@
 
 ## 8. CDN 검증
 
-(CDN 검증 결과는 아래 갱신 절에 기재)
+| 경로 | HTTP | SHA-256 일치 |
+|---|---|---|
+| jsdelivr@commit · assets/img/articles/20270103-life7-disabledwork-1.webp | 200 | 일치 |
+| jsdelivr@main · assets/img/articles/20270103-life7-disabledwork-1.webp | 200 | 일치 |
+| raw@commit · assets/img/articles/20270103-life7-disabledwork-1.webp | 200 | 일치 |
+| ghpages · assets/img/articles/20270103-life7-disabledwork-1.webp | 200 | 일치 |
+| jsdelivr@commit · assets/img/articles/20270103-life7-disabledwork-2.webp | 200 | 일치 |
+| jsdelivr@main · assets/img/articles/20270103-life7-disabledwork-2.webp | 200 | 일치 |
+| raw@commit · assets/img/articles/20270103-life7-disabledwork-2.webp | 200 | 일치 |
+| ghpages · assets/img/articles/20270103-life7-disabledwork-2.webp | 200 | 일치 |
+| jsdelivr@commit · assets/img/articles/20270103-life7-disabledwork-3.webp | 200 | 일치 |
+| jsdelivr@main · assets/img/articles/20270103-life7-disabledwork-3.webp | 200 | 일치 |
+| raw@commit · assets/img/articles/20270103-life7-disabledwork-3.webp | 200 | 일치 |
+| ghpages · assets/img/articles/20270103-life7-disabledwork-3.webp | 200 | 일치 |
+| jsdelivr@commit · assets/img/articles/20270103-life7-farmgrant-1.webp | 200 | 일치 |
+| jsdelivr@main · assets/img/articles/20270103-life7-farmgrant-1.webp | 200 | 일치 |
+| raw@commit · assets/img/articles/20270103-life7-farmgrant-1.webp | 200 | 일치 |
+| ghpages · assets/img/articles/20270103-life7-farmgrant-1.webp | 200 | 일치 |
+| jsdelivr@commit · assets/img/articles/20270103-life7-farmgrant-2.webp | 200 | 일치 |
+| jsdelivr@main · assets/img/articles/20270103-life7-farmgrant-2.webp | 200 | 일치 |
+| raw@commit · assets/img/articles/20270103-life7-farmgrant-2.webp | 200 | 일치 |
+| ghpages · assets/img/articles/20270103-life7-farmgrant-2.webp | 200 | 일치 |
+| jsdelivr@commit · assets/img/articles/20270103-life7-farmgrant-3.webp | 200 | 일치 |
+| jsdelivr@main · assets/img/articles/20270103-life7-farmgrant-3.webp | 200 | 일치 |
+| raw@commit · assets/img/articles/20270103-life7-farmgrant-3.webp | 200 | 일치 |
+| ghpages · assets/img/articles/20270103-life7-farmgrant-3.webp | 200 | 일치 |
+| jsdelivr@commit · data/dpick-lifestyle-v2-batch7-20270103.json | 200 | 일치 |
+| jsdelivr@main · data/dpick-lifestyle-v2-batch7-20270103.json | 200 | 일치 |
+| raw@commit · data/dpick-lifestyle-v2-batch7-20270103.json | 200 | 일치 |
+| ghpages · data/dpick-lifestyle-v2-batch7-20270103.json | 200 | 일치 |
+| jsdelivr@commit · data/dpick-lifestyle-v2-batch7-20270103.md | 200 | 일치 |
+| jsdelivr@main · data/dpick-lifestyle-v2-batch7-20270103.md | 200 | 일치 |
+| raw@commit · data/dpick-lifestyle-v2-batch7-20270103.md | 200 | 일치 |
+| ghpages · data/dpick-lifestyle-v2-batch7-20270103.md | 200 | 일치 |
 
+검증 시각 2027-01-03 05:00~05:08 KST. 4경로 × 8파일(이미지 6·JSON·MD) = 32/32 HTTP 200·SHA-256 일치. 이미지 경로는 이미지 커밋 `a1620b32fbce2840779de9c2d8426a4fdfed2a69` 핀, JSON 경로는 JSON 커밋 `549782aff859684e601de4eff256939b39b985c8` 핀, MD 경로는 이 표를 담기 직전 MD 커밋 `b81cc19154ec88fd4d09321d267270b0622934e2` 기준으로 검증했습니다(GitHub Pages 반영 지연 약 1분 후 재확인). 이 표를 담아 MD를 한 번 더 갱신하며, 최종 MD의 4경로 SHA-256 일치·최종 해시·커밋은 납품 보고에 기재합니다.
 
